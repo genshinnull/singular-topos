@@ -10979,7 +10979,7 @@ var _monsterskill = {
         "Desc": "The DMG dealt to all summons is taken by Penacony Boss instead.<br>In Phases 1 and 2, has 4 summons and has @3# layers of @8# Toughness.<br>In Phase 3, has no summons and has @9# layers of @4# Toughness.<br>When each layer of Toughness is broken, triggers Break DMG and stacks <1> Shield to all characters ``(shared by all)`.<br>When all layers of Toughness is broken, enters the Broken state, and action is delayed by @75%#. (@200%# in Phase 3)<br>When summons are Weakness Broken, action is delayed by @100%#.",
         "SP": 0,
         "DMG": [
-            3.5
+            3.3
         ],
         "DEFIgnore": 1
     },

@@ -10979,7 +10979,7 @@ var _monsterskill = {
         "Desc": "",
         "SP": 0,
         "DMG": [
-            3.5
+            3.3
         ],
         "DEFIgnore": 1
     },
