@@ -9361,20 +9361,29 @@ var _monsterskill = {
         "Name": "Ability 1",
         "Desc": "지정된 단일 아군에게 소량의 허수 속성 피해를 가한다",
         "SP": 10.0,
-        "Elem": "Imaginary"
+        "Elem": "Imaginary",
+        "DMG": [
+            3
+        ]
     },
     "302501002": {
         "Key": "Skill02",
         "Name": "Ability 2",
         "Desc": "모든 아군에게 허수 속성 피해를 가한다",
         "SP": 10.0,
-        "Elem": "Imaginary"
+        "Elem": "Imaginary",
+        "DMG": [
+            4
+        ]
     },
     "302501003": {
         "Key": "Skill03",
         "Name": "Ability 3",
         "Desc": "높은 확률로 지정된 단일 아군을 [이몽] 상태에 빠트린다",
-        "SP": 0
+        "SP": 0,
+        "Status": [
+            230250105
+        ]
     },
     "302501004": {
         "Key": "Skill04",
@@ -9393,7 +9402,10 @@ var _monsterskill = {
         "Name": "Ability 5",
         "Desc": "행동 가능한 모든 소환물이 지정된 단일 아군에게 허수 속성 피해를 가하도록 한다. 스킬 발동 후, 소환물의 강인성을 회복한다",
         "SP": 0,
-        "Threat": true
+        "Threat": true,
+        "DMG": [
+            3
+        ]
     },
     "302501007": {
         "Key": "Skill052",
@@ -9407,7 +9419,11 @@ var _monsterskill = {
         "Desc": "모든 아군에게 허수 속성 피해를 가하고, 행동 가능한 모든 소환물이 모든 아군에게 허수 속성 피해를 가하도록 한다. 스킬 발동 후, 소환물의 강인성을 회복한다",
         "SP": 15.0,
         "Elem": "Imaginary",
-        "Threat": true
+        "Threat": true,
+        "DMG": [
+            5,
+            1
+        ]
     },
     "302501009": {
         "Key": "Skill07",
@@ -9433,7 +9449,11 @@ var _monsterskill = {
         "Desc": "모든 아군에게 대량의 허수 속성 피해를 가한다. 해당 피해는 목표의 방어력을 100% 무시한다",
         "SP": 15.0,
         "Elem": "Imaginary",
-        "Threat": true
+        "Threat": true,
+        "DEFIgnore": 1,
+        "DMG": [
+            9.75
+        ]
     },
     "302501013": {
         "Key": "SkillP01",
@@ -9445,7 +9465,11 @@ var _monsterskill = {
         "Key": "SkillP02",
         "Name": "Talent 1",
         "Desc": "소환물이 받는 피해를 전부 페나코니 Boss가 받게 된다. 자신과 소환물의 약점이 격파되면 행동 게이지가 감소한다. 또한, 자신의 강인성이 1스택 소모될 때마다 아군에게 [실드 상태]를 부여한다",
-        "SP": 0
+        "SP": 0,
+        "DMG": [
+            3.5
+        ],
+        "DEFIgnore": 1
     },
     "302501101": {
         "Key": "Skill01",
@@ -10849,20 +10873,29 @@ var _monsterskill = {
         "Name": "Ability 1",
         "Desc": "",
         "SP": 10.0,
-        "Elem": "Imaginary"
+        "Elem": "Imaginary",
+        "DMG": [
+            3
+        ]
     },
     "302501202": {
         "Key": "Skill02",
         "Name": "Ability 2",
         "Desc": "",
         "SP": 10.0,
-        "Elem": "Imaginary"
+        "Elem": "Imaginary",
+        "DMG": [
+            4
+        ]
     },
     "302501203": {
         "Key": "Skill03",
         "Name": "Ability 3",
         "Desc": "",
-        "SP": 0
+        "SP": 0,
+        "Status": [
+            230250105
+        ]
     },
     "302501204": {
         "Key": "Skill04",
@@ -10881,7 +10914,10 @@ var _monsterskill = {
         "Name": "Ability 5",
         "Desc": "",
         "SP": 0,
-        "Threat": true
+        "Threat": true,
+        "DMG": [
+            3
+        ]
     },
     "302501207": {
         "Key": "Skill052",
@@ -10895,7 +10931,11 @@ var _monsterskill = {
         "Desc": "",
         "SP": 15.0,
         "Elem": "Imaginary",
-        "Threat": true
+        "Threat": true,
+        "DMG": [
+            5,
+            1
+        ]
     },
     "302501209": {
         "Key": "Skill07",
@@ -10921,7 +10961,11 @@ var _monsterskill = {
         "Desc": "",
         "SP": 15.0,
         "Elem": "Imaginary",
-        "Threat": true
+        "Threat": true,
+        "DEFIgnore": 1,
+        "DMG": [
+            10.4
+        ]
     },
     "302501213": {
         "Key": "SkillP01",
@@ -10933,7 +10977,11 @@ var _monsterskill = {
         "Key": "SkillP02",
         "Name": "Talent 1",
         "Desc": "",
-        "SP": 0
+        "SP": 0,
+        "DMG": [
+            3.5
+        ],
+        "DEFIgnore": 1
     },
     "300401002": {
         "Key": "Skill01",

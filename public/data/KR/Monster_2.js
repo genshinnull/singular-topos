@@ -40,9 +40,6 @@ var _monster_2 = {
         "Camp": 0,
         "Icon": "mostericon/Monster_1002011.png",
         "Figure": "monsterfigure/Monster_1002011.png",
-        "AllSkills": [
-            100201101
-        ],
         "Csxylic": "SCNonCategorized/1002011"
     },
     "100201201": {
@@ -84,9 +81,6 @@ var _monster_2 = {
         "Camp": 0,
         "Icon": "mostericon/Monster_1002011.png",
         "Figure": "monsterfigure/Monster_1002012.png",
-        "AllSkills": [
-            100201201
-        ],
         "Csxylic": "SCNonCategorized/1002012"
     },
     "100201501": {
@@ -134,9 +128,6 @@ var _monster_2 = {
         "Camp": 0,
         "Icon": "mostericon/Monster_1002011.png",
         "Figure": "monsterfigure/Monster_1002011.png",
-        "AllSkills": [
-            100201501
-        ],
         "IsIllusion": 1
     },
     "100201601": {
@@ -184,9 +175,6 @@ var _monster_2 = {
         "Camp": 0,
         "Icon": "mostericon/Monster_1002011.png",
         "Figure": "monsterfigure/Monster_1002012.png",
-        "AllSkills": [
-            100201601
-        ],
         "IsIllusion": 1
     },
     "100201702": {
@@ -234,9 +222,6 @@ var _monster_2 = {
         "Camp": 0,
         "Icon": "mostericon/Monster_1002017.png",
         "Figure": "monsterfigure/Monster_1002013.png",
-        "AllSkills": [
-            100201701
-        ],
         "Csxylic": "SCNonCategorized/1002017",
         "IsIllusion": 1
     },
@@ -285,9 +270,6 @@ var _monster_2 = {
         "Camp": 0,
         "Icon": "mostericon/Monster_1002017.png",
         "Figure": "monsterfigure/Monster_1002014.png",
-        "AllSkills": [
-            100201801
-        ],
         "Csxylic": "SCNonCategorized/1002018",
         "IsIllusion": 1
     },
@@ -331,10 +313,6 @@ var _monster_2 = {
         "Status": [
             210020201
         ],
-        "AllSkills": [
-            100202001,
-            100202002
-        ],
         "Csxylic": "SCJarilo-VI/1002020"
     },
     "100202002": {
@@ -376,10 +354,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_1002020.png",
         "Status": [
             210020201
-        ],
-        "AllSkills": [
-            100202001,
-            100202002
         ],
         "Csxylic": "SCJarilo-VI/1002020"
     },
@@ -423,10 +397,6 @@ var _monster_2 = {
         "Status": [
             210020201
         ],
-        "AllSkills": [
-            100202001,
-            100202002
-        ],
         "Csxylic": "SCJarilo-VI/1002020"
     },
     "100202004": {
@@ -468,10 +438,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_1002020.png",
         "Status": [
             210020201
-        ],
-        "AllSkills": [
-            100202001,
-            100202002
         ],
         "Csxylic": "SCJarilo-VI/1002020"
     },
@@ -518,10 +484,6 @@ var _monster_2 = {
         "Status": [
             210020201
         ],
-        "AllSkills": [
-            100202001,
-            100202002
-        ],
         "Csxylic": "SCJarilo-VI/1002020"
     },
     "100202006": {
@@ -563,10 +525,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_1002020.png",
         "Status": [
             210020201
-        ],
-        "AllSkills": [
-            100202001,
-            100202002
         ],
         "Csxylic": "SCJarilo-VI/1002020"
     },
@@ -610,10 +568,6 @@ var _monster_2 = {
         "Status": [
             210020201
         ],
-        "AllSkills": [
-            100202001,
-            100202002
-        ],
         "Csxylic": "SCJarilo-VI/1002020"
     },
     "100202008": {
@@ -656,10 +610,6 @@ var _monster_2 = {
         "Status": [
             210020201
         ],
-        "AllSkills": [
-            100202001,
-            100202002
-        ],
         "Csxylic": "SCJarilo-VI/1002020"
     },
     "100202009": {
@@ -701,10 +651,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_1002020.png",
         "Status": [
             210020201
-        ],
-        "AllSkills": [
-            100202001,
-            100202002
         ],
         "Csxylic": "SCJarilo-VI/1002020"
     },
@@ -751,10 +697,6 @@ var _monster_2 = {
         "Status": [
             210020201
         ],
-        "AllSkills": [
-            100202001,
-            100202002
-        ],
         "Csxylic": "SCJarilo-VI/1002020"
     },
     "100202011": {
@@ -796,10 +738,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_1002020.png",
         "Status": [
             210020201
-        ],
-        "AllSkills": [
-            100202001,
-            100202002
         ],
         "Csxylic": "SCJarilo-VI/1002020"
     },
@@ -843,10 +781,6 @@ var _monster_2 = {
         "Status": [
             210020201
         ],
-        "AllSkills": [
-            100202001,
-            100202002
-        ],
         "Csxylic": "SCJarilo-VI/1002020"
     },
     "100202013": {
@@ -888,10 +822,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_1002020.png",
         "Status": [
             210020201
-        ],
-        "AllSkills": [
-            100202001,
-            100202002
         ],
         "Csxylic": "SCJarilo-VI/1002020"
     },
@@ -938,10 +868,6 @@ var _monster_2 = {
         "Status": [
             210020201
         ],
-        "AllSkills": [
-            100202001,
-            100202002
-        ],
         "Csxylic": "SCJarilo-VI/1002020"
     },
     "100202015": {
@@ -984,10 +910,6 @@ var _monster_2 = {
         "Status": [
             210020201
         ],
-        "AllSkills": [
-            100202001,
-            100202002
-        ],
         "Csxylic": "SCJarilo-VI/1002020"
     },
     "100202016": {
@@ -1029,10 +951,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_1002020.png",
         "Status": [
             210020201
-        ],
-        "AllSkills": [
-            100202001,
-            100202002
         ],
         "Csxylic": "SCJarilo-VI/1002020"
     },
@@ -1079,10 +997,6 @@ var _monster_2 = {
         "Status": [
             210020201
         ],
-        "AllSkills": [
-            100202001,
-            100202002
-        ],
         "Csxylic": "SCJarilo-VI/1002020"
     },
     "100202019": {
@@ -1128,10 +1042,6 @@ var _monster_2 = {
         "Status": [
             210020201
         ],
-        "AllSkills": [
-            100202001,
-            100202002
-        ],
         "Csxylic": "SCJarilo-VI/1002020"
     },
     "100202020": {
@@ -1174,10 +1084,6 @@ var _monster_2 = {
         "Status": [
             210020201
         ],
-        "AllSkills": [
-            100202001,
-            100202002
-        ],
         "Csxylic": "SCJarilo-VI/1002020"
     },
     "100202101": {
@@ -1219,11 +1125,7 @@ var _monster_2 = {
         "Rank": "MinionLv2",
         "Camp": 0,
         "Icon": "mostericon/Monster_1002020.png",
-        "Figure": "monsterfigure/Monster_1002020.png",
-        "AllSkills": [
-            100202101,
-            100202102
-        ]
+        "Figure": "monsterfigure/Monster_1002020.png"
     },
     "100203001": {
         "_id": 100203001,
@@ -1271,10 +1173,6 @@ var _monster_2 = {
         "Status": [
             210020301,
             210020302
-        ],
-        "AllSkills": [
-            100203001,
-            100203002
         ],
         "Csxylic": "SCJarilo-VI/1002030"
     },
@@ -1325,10 +1223,6 @@ var _monster_2 = {
             210020301,
             210020302
         ],
-        "AllSkills": [
-            100203001,
-            100203002
-        ],
         "Csxylic": "SCJarilo-VI/1002030"
     },
     "100203003": {
@@ -1377,10 +1271,6 @@ var _monster_2 = {
         "Status": [
             210020301,
             210020302
-        ],
-        "AllSkills": [
-            100203001,
-            100203002
         ],
         "Csxylic": "SCJarilo-VI/1002030"
     },
@@ -1434,10 +1324,6 @@ var _monster_2 = {
             210020301,
             210020302
         ],
-        "AllSkills": [
-            100203001,
-            100203002
-        ],
         "Csxylic": "SCJarilo-VI/1002030"
     },
     "100203005": {
@@ -1487,10 +1373,6 @@ var _monster_2 = {
             210020301,
             210020302
         ],
-        "AllSkills": [
-            100203001,
-            100203002
-        ],
         "Csxylic": "SCJarilo-VI/1002030"
     },
     "100203006": {
@@ -1539,10 +1421,6 @@ var _monster_2 = {
         "Status": [
             210020301,
             210020302
-        ],
-        "AllSkills": [
-            100203001,
-            100203002
         ],
         "Csxylic": "SCJarilo-VI/1002030"
     },
@@ -1596,10 +1474,6 @@ var _monster_2 = {
             210020301,
             210020302
         ],
-        "AllSkills": [
-            100203001,
-            100203002
-        ],
         "Csxylic": "SCJarilo-VI/1002030"
     },
     "100203008": {
@@ -1648,10 +1522,6 @@ var _monster_2 = {
         "Status": [
             210020301,
             210020302
-        ],
-        "AllSkills": [
-            100203001,
-            100203002
         ],
         "Csxylic": "SCJarilo-VI/1002030"
     },
@@ -1705,10 +1575,6 @@ var _monster_2 = {
             210020301,
             210020302
         ],
-        "AllSkills": [
-            100203001,
-            100203002
-        ],
         "Csxylic": "SCJarilo-VI/1002030"
     },
     "100203010": {
@@ -1760,10 +1626,6 @@ var _monster_2 = {
         "Status": [
             210020301,
             210020302
-        ],
-        "AllSkills": [
-            100203001,
-            100203002
         ],
         "Csxylic": "SCJarilo-VI/1002030"
     },
@@ -1817,10 +1679,6 @@ var _monster_2 = {
             210020301,
             210020302
         ],
-        "AllSkills": [
-            100203001,
-            100203002
-        ],
         "Csxylic": "SCJarilo-VI/1002030"
     },
     "100203012": {
@@ -1869,10 +1727,6 @@ var _monster_2 = {
         "Status": [
             210020301,
             210020302
-        ],
-        "AllSkills": [
-            100203001,
-            100203002
         ],
         "Csxylic": "SCJarilo-VI/1002030",
         "IsIllusion": 1
@@ -1927,10 +1781,6 @@ var _monster_2 = {
             210020301,
             210020302
         ],
-        "AllSkills": [
-            100203001,
-            100203002
-        ],
         "Csxylic": "SCJarilo-VI/1002030"
     },
     "100203016": {
@@ -1979,10 +1829,6 @@ var _monster_2 = {
         "Status": [
             210020301,
             210020302
-        ],
-        "AllSkills": [
-            100203001,
-            100203002
         ],
         "Csxylic": "SCJarilo-VI/1002030"
     },
@@ -2036,10 +1882,6 @@ var _monster_2 = {
             210020301,
             210020302
         ],
-        "AllSkills": [
-            100203001,
-            100203002
-        ],
         "Csxylic": "SCJarilo-VI/1002030"
     },
     "100203019": {
@@ -2088,10 +1930,6 @@ var _monster_2 = {
             210020301,
             210020302
         ],
-        "AllSkills": [
-            100203001,
-            100203002
-        ],
         "Csxylic": "SCJarilo-VI/1002030"
     },
     "100204001": {
@@ -2136,9 +1974,6 @@ var _monster_2 = {
         "Status": [
             210010101
         ],
-        "AllSkills": [
-            100204001
-        ],
         "Csxylic": "SCJarilo-VI/1002040"
     },
     "100204002": {
@@ -2179,9 +2014,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_1002040.png",
         "Status": [
             210010101
-        ],
-        "AllSkills": [
-            100204001
         ],
         "Csxylic": "SCJarilo-VI/1002040"
     },
@@ -2224,9 +2056,6 @@ var _monster_2 = {
         "Status": [
             210010101
         ],
-        "AllSkills": [
-            100204001
-        ],
         "Csxylic": "SCJarilo-VI/1002040"
     },
     "100204004": {
@@ -2267,9 +2096,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_1002040.png",
         "Status": [
             210010101
-        ],
-        "AllSkills": [
-            100204001
         ],
         "Csxylic": "SCJarilo-VI/1002040"
     },
@@ -2312,9 +2138,6 @@ var _monster_2 = {
         "Status": [
             210010101
         ],
-        "AllSkills": [
-            100204001
-        ],
         "Csxylic": "SCJarilo-VI/1002040"
     },
     "100204006": {
@@ -2355,9 +2178,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_1002040.png",
         "Status": [
             210010101
-        ],
-        "AllSkills": [
-            100204001
         ],
         "Csxylic": "SCJarilo-VI/1002040"
     },
@@ -2400,9 +2220,6 @@ var _monster_2 = {
         "Status": [
             210010101
         ],
-        "AllSkills": [
-            100204001
-        ],
         "Csxylic": "SCJarilo-VI/1002040"
     },
     "100204008": {
@@ -2437,9 +2254,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_1002040.png",
         "Status": [
             210010101
-        ],
-        "AllSkills": [
-            100204001
         ],
         "Csxylic": "SCJarilo-VI/1002040"
     },
@@ -2479,9 +2293,6 @@ var _monster_2 = {
         "Status": [
             210010101
         ],
-        "AllSkills": [
-            100204001
-        ],
         "Csxylic": "SCJarilo-VI/1002040"
     },
     "100204010": {
@@ -2520,9 +2331,6 @@ var _monster_2 = {
         "Status": [
             210010101
         ],
-        "AllSkills": [
-            100204001
-        ],
         "Csxylic": "SCJarilo-VI/1002040"
     },
     "100204011": {
@@ -2557,9 +2365,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_1002040.png",
         "Status": [
             210010101
-        ],
-        "AllSkills": [
-            100204001
         ],
         "Csxylic": "SCJarilo-VI/1002040"
     },
@@ -2605,9 +2410,6 @@ var _monster_2 = {
         "Status": [
             210010101
         ],
-        "AllSkills": [
-            100204001
-        ],
         "Csxylic": "SCJarilo-VI/1002040"
     },
     "100204013": {
@@ -2649,9 +2451,6 @@ var _monster_2 = {
         "Status": [
             210010101
         ],
-        "AllSkills": [
-            100204001
-        ],
         "Csxylic": "SCJarilo-VI/1002040"
     },
     "100204014": {
@@ -2692,9 +2491,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_1002040.png",
         "Status": [
             210010101
-        ],
-        "AllSkills": [
-            100204001
         ],
         "Csxylic": "SCJarilo-VI/1002040"
     },
@@ -2740,9 +2536,6 @@ var _monster_2 = {
         "Status": [
             210010101
         ],
-        "AllSkills": [
-            100204001
-        ],
         "Csxylic": "SCJarilo-VI/1002040"
     },
     "100204016": {
@@ -2778,9 +2571,6 @@ var _monster_2 = {
         "Status": [
             210010101
         ],
-        "AllSkills": [
-            100204001
-        ],
         "Csxylic": "SCJarilo-VI/1002040"
     },
     "100204017": {
@@ -2815,9 +2605,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_1002040.png",
         "Status": [
             210010101
-        ],
-        "AllSkills": [
-            100204001
         ],
         "Csxylic": "SCJarilo-VI/1002040"
     },
@@ -2859,9 +2646,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_1002040.png",
         "Status": [
             210010101
-        ],
-        "AllSkills": [
-            100204001
         ],
         "Csxylic": "SCJarilo-VI/1002040"
     },
@@ -2907,9 +2691,6 @@ var _monster_2 = {
         "Status": [
             210010101
         ],
-        "AllSkills": [
-            100204001
-        ],
         "Csxylic": "SCJarilo-VI/1002040"
     },
     "100204020": {
@@ -2954,9 +2735,6 @@ var _monster_2 = {
         "Status": [
             210010101
         ],
-        "AllSkills": [
-            100204001
-        ],
         "Csxylic": "SCJarilo-VI/1002040"
     },
     "100204021": {
@@ -2991,9 +2769,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_1002040.png",
         "Status": [
             210010101
-        ],
-        "AllSkills": [
-            100204001
         ],
         "Csxylic": "SCJarilo-VI/1002040"
     },
@@ -3032,9 +2807,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_1002040.png",
         "Status": [
             210010101
-        ],
-        "AllSkills": [
-            100204001
         ],
         "Csxylic": "SCJarilo-VI/1002040"
     },
@@ -3077,9 +2849,6 @@ var _monster_2 = {
         "Status": [
             210010101
         ],
-        "AllSkills": [
-            100204001
-        ],
         "Csxylic": "SCJarilo-VI/1002040"
     },
     "100204024": {
@@ -3120,9 +2889,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_1002040.png",
         "Status": [
             210010101
-        ],
-        "AllSkills": [
-            100204001
         ],
         "Csxylic": "SCJarilo-VI/1002040"
     },
@@ -3165,9 +2931,6 @@ var _monster_2 = {
         "Status": [
             210010101
         ],
-        "AllSkills": [
-            100204001
-        ],
         "Csxylic": "SCJarilo-VI/1002040"
     },
     "100204101": {
@@ -3208,9 +2971,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_1002040.png",
         "Status": [
             210010101
-        ],
-        "AllSkills": [
-            100204101
         ]
     },
     "100205001": {
@@ -3251,9 +3011,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_1002050.png",
         "Status": [
             30020005
-        ],
-        "AllSkills": [
-            100205001
         ],
         "Csxylic": "SCJarilo-VI/1002050"
     },
@@ -3296,9 +3053,6 @@ var _monster_2 = {
         "Status": [
             30020005
         ],
-        "AllSkills": [
-            100205001
-        ],
         "Csxylic": "SCJarilo-VI/1002050"
     },
     "100205003": {
@@ -3339,9 +3093,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_1002050.png",
         "Status": [
             30020005
-        ],
-        "AllSkills": [
-            100205001
         ],
         "Csxylic": "SCJarilo-VI/1002050"
     },
@@ -3384,9 +3135,6 @@ var _monster_2 = {
         "Status": [
             30020005
         ],
-        "AllSkills": [
-            100205001
-        ],
         "Csxylic": "SCJarilo-VI/1002050"
     },
     "100205005": {
@@ -3427,9 +3175,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_1002050.png",
         "Status": [
             30020005
-        ],
-        "AllSkills": [
-            100205001
         ],
         "Csxylic": "SCJarilo-VI/1002050"
     },
@@ -3472,9 +3217,6 @@ var _monster_2 = {
         "Status": [
             30020005
         ],
-        "AllSkills": [
-            100205001
-        ],
         "Csxylic": "SCJarilo-VI/1002050"
     },
     "100205007": {
@@ -3510,9 +3252,6 @@ var _monster_2 = {
         "Status": [
             30020005
         ],
-        "AllSkills": [
-            100205001
-        ],
         "Csxylic": "SCJarilo-VI/1002050"
     },
     "100205008": {
@@ -3547,9 +3286,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_1002050.png",
         "Status": [
             30020005
-        ],
-        "AllSkills": [
-            100205001
         ],
         "Csxylic": "SCJarilo-VI/1002050"
     },
@@ -3595,9 +3331,6 @@ var _monster_2 = {
         "Status": [
             30020005
         ],
-        "AllSkills": [
-            100205001
-        ],
         "Csxylic": "SCJarilo-VI/1002050"
     },
     "100205010": {
@@ -3639,9 +3372,6 @@ var _monster_2 = {
         "Status": [
             30020005
         ],
-        "AllSkills": [
-            100205001
-        ],
         "Csxylic": "SCJarilo-VI/1002050"
     },
     "100205011": {
@@ -3682,9 +3412,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_1002050.png",
         "Status": [
             30020005
-        ],
-        "AllSkills": [
-            100205001
         ],
         "Csxylic": "SCJarilo-VI/1002050"
     },
@@ -3730,9 +3457,6 @@ var _monster_2 = {
         "Status": [
             30020005
         ],
-        "AllSkills": [
-            100205001
-        ],
         "Csxylic": "SCJarilo-VI/1002050"
     },
     "100205013": {
@@ -3777,9 +3501,6 @@ var _monster_2 = {
         "Status": [
             30020005
         ],
-        "AllSkills": [
-            100205001
-        ],
         "Csxylic": "SCJarilo-VI/1002050"
     },
     "100205014": {
@@ -3820,9 +3541,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_1002050.png",
         "Status": [
             30020005
-        ],
-        "AllSkills": [
-            100205001
         ],
         "Csxylic": "SCJarilo-VI/1002050"
     },
@@ -3868,9 +3586,6 @@ var _monster_2 = {
         "Status": [
             30020005
         ],
-        "AllSkills": [
-            100205001
-        ],
         "Csxylic": "SCJarilo-VI/1002050"
     },
     "100205016": {
@@ -3915,9 +3630,6 @@ var _monster_2 = {
         "Status": [
             30020005
         ],
-        "AllSkills": [
-            100205001
-        ],
         "Csxylic": "SCJarilo-VI/1002050"
     },
     "100205017": {
@@ -3958,9 +3670,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_1002050.png",
         "Status": [
             30020005
-        ],
-        "AllSkills": [
-            100205001
         ],
         "Csxylic": "SCJarilo-VI/1002050"
     },
@@ -4003,9 +3712,6 @@ var _monster_2 = {
         "Status": [
             30020005
         ],
-        "AllSkills": [
-            100205001
-        ],
         "Csxylic": "SCJarilo-VI/1002050"
     },
     "100205019": {
@@ -4046,9 +3752,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_1002050.png",
         "Status": [
             30020005
-        ],
-        "AllSkills": [
-            100205001
         ],
         "Csxylic": "SCJarilo-VI/1002050"
     },
@@ -4094,9 +3797,6 @@ var _monster_2 = {
         "Status": [
             30020005
         ],
-        "AllSkills": [
-            100205001
-        ],
         "Csxylic": "SCJarilo-VI/1002050"
     },
     "100205021": {
@@ -4137,9 +3837,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_1002050.png",
         "Status": [
             30020005
-        ],
-        "AllSkills": [
-            100205001
         ],
         "Csxylic": "SCJarilo-VI/1002050"
     },
@@ -4185,12 +3882,6 @@ var _monster_2 = {
         "Status": [
             210030102
         ],
-        "AllSkills": [
-            100301001,
-            100301002,
-            100301003,
-            100301004
-        ],
         "Csxylic": "SCJarilo-VI/1003010"
     },
     "100301002": {
@@ -4235,12 +3926,6 @@ var _monster_2 = {
         "Status": [
             210030102
         ],
-        "AllSkills": [
-            100301001,
-            100301002,
-            100301003,
-            100301004
-        ],
         "Csxylic": "SCJarilo-VI/1003010"
     },
     "100301003": {
@@ -4284,12 +3969,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_1003010.png",
         "Status": [
             210030102
-        ],
-        "AllSkills": [
-            100301001,
-            100301002,
-            100301003,
-            100301004
         ],
         "Csxylic": "SCJarilo-VI/1003010"
     },
@@ -4337,12 +4016,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_1003010.png",
         "Status": [
             210030102
-        ],
-        "AllSkills": [
-            100301001,
-            100301002,
-            100301003,
-            100301004
         ],
         "Csxylic": "SCJarilo-VI/1003010"
     },
@@ -4392,12 +4065,6 @@ var _monster_2 = {
         "Status": [
             210030102
         ],
-        "AllSkills": [
-            100301001,
-            100301002,
-            100301003,
-            100301004
-        ],
         "Csxylic": "SCJarilo-VI/1003010"
     },
     "100301006": {
@@ -4445,12 +4112,6 @@ var _monster_2 = {
         "Status": [
             210030102
         ],
-        "AllSkills": [
-            100301001,
-            100301002,
-            100301003,
-            100301004
-        ],
         "Csxylic": "SCJarilo-VI/1003010"
     },
     "100301007": {
@@ -4495,12 +4156,6 @@ var _monster_2 = {
         "Status": [
             210030102
         ],
-        "AllSkills": [
-            100301001,
-            100301002,
-            100301003,
-            100301004
-        ],
         "Csxylic": "SCJarilo-VI/1003010"
     },
     "100301008": {
@@ -4544,12 +4199,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_1003010.png",
         "Status": [
             210030102
-        ],
-        "AllSkills": [
-            100301001,
-            100301002,
-            100301003,
-            100301004
         ],
         "Csxylic": "SCJarilo-VI/1003010"
     },
@@ -4599,12 +4248,6 @@ var _monster_2 = {
         "Status": [
             210030102
         ],
-        "AllSkills": [
-            100301001,
-            100301002,
-            100301003,
-            100301004
-        ],
         "Csxylic": "SCJarilo-VI/1003010"
     },
     "100301010": {
@@ -4651,12 +4294,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_1003010.png",
         "Status": [
             210030102
-        ],
-        "AllSkills": [
-            100301001,
-            100301002,
-            100301003,
-            100301004
         ],
         "Csxylic": "SCJarilo-VI/1003010"
     },
@@ -4705,12 +4342,6 @@ var _monster_2 = {
         "Status": [
             210030102
         ],
-        "AllSkills": [
-            100301001,
-            100301002,
-            100301003,
-            100301004
-        ],
         "Csxylic": "SCJarilo-VI/1003010"
     },
     "100301012": {
@@ -4758,12 +4389,6 @@ var _monster_2 = {
         "Status": [
             210030102
         ],
-        "AllSkills": [
-            100301001,
-            100301002,
-            100301003,
-            100301004
-        ],
         "Csxylic": "SCJarilo-VI/1003010"
     },
     "100301013": {
@@ -4810,12 +4435,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_1003010.png",
         "Status": [
             210030102
-        ],
-        "AllSkills": [
-            100301001,
-            100301002,
-            100301003,
-            100301004
         ],
         "Csxylic": "SCJarilo-VI/1003010"
     },
@@ -4865,12 +4484,6 @@ var _monster_2 = {
         "Status": [
             210030102
         ],
-        "AllSkills": [
-            100301001,
-            100301002,
-            100301003,
-            100301004
-        ],
         "Csxylic": "SCJarilo-VI/1003010"
     },
     "100301015": {
@@ -4918,12 +4531,6 @@ var _monster_2 = {
         "Status": [
             210030102
         ],
-        "AllSkills": [
-            100301001,
-            100301002,
-            100301003,
-            100301004
-        ],
         "Csxylic": "SCJarilo-VI/1003010"
     },
     "100301016": {
@@ -4968,12 +4575,6 @@ var _monster_2 = {
         "Status": [
             210030102
         ],
-        "AllSkills": [
-            100301001,
-            100301002,
-            100301003,
-            100301004
-        ],
         "Csxylic": "SCJarilo-VI/1003010"
     },
     "100301017": {
@@ -5017,12 +4618,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_1003010.png",
         "Status": [
             210030102
-        ],
-        "AllSkills": [
-            100301001,
-            100301002,
-            100301003,
-            100301004
         ],
         "Csxylic": "SCJarilo-VI/1003010"
     },
@@ -5071,12 +4666,6 @@ var _monster_2 = {
         "Status": [
             210030102
         ],
-        "AllSkills": [
-            100301001,
-            100301002,
-            100301003,
-            100301004
-        ],
         "Csxylic": "SCJarilo-VI/1003010"
     },
     "100301019": {
@@ -5123,12 +4712,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_1003010.png",
         "Status": [
             210030102
-        ],
-        "AllSkills": [
-            100301001,
-            100301002,
-            100301003,
-            100301004
         ],
         "Csxylic": "SCJarilo-VI/1003010"
     },
@@ -5178,12 +4761,6 @@ var _monster_2 = {
         "Status": [
             210030102
         ],
-        "AllSkills": [
-            100301001,
-            100301002,
-            100301003,
-            100301004
-        ],
         "Csxylic": "SCJarilo-VI/1003010"
     },
     "100301021": {
@@ -5227,12 +4804,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_1003010.png",
         "Status": [
             210030102
-        ],
-        "AllSkills": [
-            100301001,
-            100301002,
-            100301003,
-            100301004
         ],
         "Csxylic": "SCJarilo-VI/1003010"
     },
@@ -5281,12 +4852,6 @@ var _monster_2 = {
         "Status": [
             210030102
         ],
-        "AllSkills": [
-            100301001,
-            100301002,
-            100301003,
-            100301004
-        ],
         "Csxylic": "SCJarilo-VI/1003010"
     },
     "100301023": {
@@ -5330,12 +4895,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_1003010.png",
         "Status": [
             210030102
-        ],
-        "AllSkills": [
-            100301001,
-            100301002,
-            100301003,
-            100301004
         ],
         "Csxylic": "SCJarilo-VI/1003010"
     },
@@ -5385,13 +4944,6 @@ var _monster_2 = {
         "Status": [
             210020201,
             210030102
-        ],
-        "AllSkills": [
-            100301101,
-            100301102,
-            100301103,
-            100301104,
-            100301105
         ],
         "IsBug": 1
     },
@@ -5452,13 +5004,6 @@ var _monster_2 = {
             30020012,
             210040114
         ],
-        "AllSkills": [
-            100401001,
-            100401002,
-            100401003,
-            100401004,
-            100401005
-        ],
         "Csxylic": "SCJarilo-VI/1004010"
     },
     "100401002": {
@@ -5518,13 +5063,6 @@ var _monster_2 = {
             30020012,
             210040114
         ],
-        "AllSkills": [
-            100401001,
-            100401002,
-            100401003,
-            100401004,
-            100401005
-        ],
         "Csxylic": "SCJarilo-VI/1004010"
     },
     "100401003": {
@@ -5580,13 +5118,6 @@ var _monster_2 = {
         "Status": [
             30020012,
             210040114
-        ],
-        "AllSkills": [
-            100401001,
-            100401002,
-            100401003,
-            100401004,
-            100401005
         ],
         "Csxylic": "SCJarilo-VI/1004010"
     },
@@ -5647,13 +5178,6 @@ var _monster_2 = {
             30020012,
             210040114
         ],
-        "AllSkills": [
-            100401001,
-            100401002,
-            100401003,
-            100401004,
-            100401005
-        ],
         "Csxylic": "SCJarilo-VI/1004010"
     },
     "100401005": {
@@ -5709,13 +5233,6 @@ var _monster_2 = {
         "Status": [
             30020012,
             210040114
-        ],
-        "AllSkills": [
-            100401001,
-            100401002,
-            100401003,
-            100401004,
-            100401005
         ],
         "Csxylic": "SCJarilo-VI/1004010"
     },
@@ -5777,13 +5294,6 @@ var _monster_2 = {
             30020012,
             210040114
         ],
-        "AllSkills": [
-            100401001,
-            100401002,
-            100401003,
-            100401004,
-            100401005
-        ],
         "Csxylic": "SCJarilo-VI/1004010"
     },
     "100401007": {
@@ -5844,13 +5354,6 @@ var _monster_2 = {
             30020012,
             210040114
         ],
-        "AllSkills": [
-            100401001,
-            100401002,
-            100401003,
-            100401004,
-            100401005
-        ],
         "Csxylic": "SCJarilo-VI/1004010"
     },
     "100402001": {
@@ -5903,13 +5406,6 @@ var _monster_2 = {
             210030201,
             210030204
         ],
-        "AllSkills": [
-            100402001,
-            100402002,
-            100402003,
-            100402004,
-            100402005
-        ],
         "Csxylic": "SCJarilo-VI/1004020"
     },
     "100402002": {
@@ -5961,13 +5457,6 @@ var _monster_2 = {
         "Status": [
             210030201,
             210030204
-        ],
-        "AllSkills": [
-            100402001,
-            100402002,
-            100402003,
-            100402004,
-            100402005
         ],
         "Csxylic": "SCJarilo-VI/1004020"
     },
@@ -6028,13 +5517,6 @@ var _monster_2 = {
             210030201,
             210030204
         ],
-        "AllSkills": [
-            100402001,
-            100402002,
-            100402003,
-            100402004,
-            100402005
-        ],
         "Csxylic": "SCJarilo-VI/1004020"
     },
     "100402004": {
@@ -6083,13 +5565,6 @@ var _monster_2 = {
         "Status": [
             210030201,
             210030204
-        ],
-        "AllSkills": [
-            100402001,
-            100402002,
-            100402003,
-            100402004,
-            100402005
         ],
         "Csxylic": "SCJarilo-VI/1004020"
     },
@@ -6143,13 +5618,6 @@ var _monster_2 = {
             210030201,
             210030204
         ],
-        "AllSkills": [
-            100402001,
-            100402002,
-            100402003,
-            100402004,
-            100402005
-        ],
         "Csxylic": "SCJarilo-VI/1004020"
     },
     "100402006": {
@@ -6198,13 +5666,6 @@ var _monster_2 = {
         "Status": [
             210030201,
             210030204
-        ],
-        "AllSkills": [
-            100402001,
-            100402002,
-            100402003,
-            100402004,
-            100402005
         ],
         "Csxylic": "SCJarilo-VI/1004020"
     },
@@ -6255,13 +5716,6 @@ var _monster_2 = {
         "Status": [
             210030201,
             210030204
-        ],
-        "AllSkills": [
-            100402001,
-            100402002,
-            100402003,
-            100402004,
-            100402005
         ],
         "Csxylic": "SCJarilo-VI/1004020"
     },
@@ -6316,13 +5770,6 @@ var _monster_2 = {
             210030201,
             210030204
         ],
-        "AllSkills": [
-            100402001,
-            100402002,
-            100402003,
-            100402004,
-            100402005
-        ],
         "Csxylic": "SCJarilo-VI/1004020"
     },
     "100402009": {
@@ -6375,13 +5822,6 @@ var _monster_2 = {
         "Status": [
             210030201,
             210030204
-        ],
-        "AllSkills": [
-            100402001,
-            100402002,
-            100402003,
-            100402004,
-            100402005
         ],
         "Csxylic": "SCJarilo-VI/1004020"
     },
@@ -6473,17 +5913,6 @@ var _monster_2 = {
             210040223,
             210040224
         ],
-        "AllSkills": [
-            100402201,
-            100402202,
-            100402204,
-            100402205,
-            100402208,
-            100402209,
-            100402203,
-            100402210,
-            100402211
-        ],
         "IsComplete": 1
     },
     "100402701": {
@@ -6553,17 +5982,7 @@ var _monster_2 = {
         "Rank": "LittleBoss",
         "Camp": 0,
         "Icon": "mostericon/Monster_1003020.png",
-        "Figure": "monsterfigure/Monster_1004020.png",
-        "AllSkills": [
-            100402701,
-            100402702,
-            100402704,
-            100402705,
-            100402708,
-            100402709,
-            100402703,
-            100402710
-        ]
+        "Figure": "monsterfigure/Monster_1004020.png"
     },
     "100402702": {
         "_id": 100402702,
@@ -6632,17 +6051,7 @@ var _monster_2 = {
         "Rank": "LittleBoss",
         "Camp": 0,
         "Icon": "mostericon/Monster_1003020.png",
-        "Figure": "monsterfigure/Monster_1004020.png",
-        "AllSkills": [
-            100402701,
-            100402702,
-            100402704,
-            100402705,
-            100402708,
-            100402709,
-            100402703,
-            100402710
-        ]
+        "Figure": "monsterfigure/Monster_1004020.png"
     },
     "100403001": {
         "_id": 100403001,
@@ -6689,12 +6098,6 @@ var _monster_2 = {
         "Camp": 1,
         "Icon": "mostericon/Monster_1004030.png",
         "Figure": "monsterfigure/Monster_1004030.png",
-        "AllSkills": [
-            100403001,
-            100403002,
-            100403003,
-            100403004
-        ],
         "Csxylic": "SCJarilo-VI/1004030"
     },
     "100403002": {
@@ -6742,12 +6145,6 @@ var _monster_2 = {
         "Camp": 1,
         "Icon": "mostericon/Monster_1004030.png",
         "Figure": "monsterfigure/Monster_1004030.png",
-        "AllSkills": [
-            100403001,
-            100403002,
-            100403003,
-            100403004
-        ],
         "Csxylic": "SCJarilo-VI/1004030"
     },
     "100403003": {
@@ -6796,12 +6193,6 @@ var _monster_2 = {
         "Camp": 1,
         "Icon": "mostericon/Monster_1004030.png",
         "Figure": "monsterfigure/Monster_1004030.png",
-        "AllSkills": [
-            100403001,
-            100403002,
-            100403003,
-            100403004
-        ],
         "Csxylic": "SCJarilo-VI/1004030"
     },
     "100403004": {
@@ -6846,12 +6237,6 @@ var _monster_2 = {
         "Camp": 1,
         "Icon": "mostericon/Monster_1004030.png",
         "Figure": "monsterfigure/Monster_1004030.png",
-        "AllSkills": [
-            100403001,
-            100403002,
-            100403003,
-            100403004
-        ],
         "Csxylic": "SCJarilo-VI/1004030"
     },
     "100403005": {
@@ -6900,12 +6285,6 @@ var _monster_2 = {
         "Camp": 1,
         "Icon": "mostericon/Monster_1004030.png",
         "Figure": "monsterfigure/Monster_1004030.png",
-        "AllSkills": [
-            100403001,
-            100403002,
-            100403003,
-            100403004
-        ],
         "Csxylic": "SCJarilo-VI/1004030"
     },
     "100403101": {
@@ -6958,11 +6337,6 @@ var _monster_2 = {
         "Camp": 0,
         "Icon": "mostericon/Monster_1004030.png",
         "Figure": "monsterfigure/Monster_1004030.png",
-        "AllSkills": [
-            100403101,
-            100403102,
-            100403104
-        ],
         "IsComplete": 1
     },
     "101201001": {
@@ -7002,10 +6376,6 @@ var _monster_2 = {
         "Camp": 1,
         "Icon": "mostericon/Monster_1012010.png",
         "Figure": "monsterfigure/Monster_1012010.png",
-        "AllSkills": [
-            101201001,
-            101201002
-        ],
         "Csxylic": "SCJarilo-VI/1012010"
     },
     "101201002": {
@@ -7045,10 +6415,6 @@ var _monster_2 = {
         "Camp": 1,
         "Icon": "mostericon/Monster_1012010.png",
         "Figure": "monsterfigure/Monster_1012010.png",
-        "AllSkills": [
-            101201001,
-            101201002
-        ],
         "Csxylic": "SCJarilo-VI/1012010"
     },
     "101201003": {
@@ -7088,10 +6454,6 @@ var _monster_2 = {
         "Camp": 1,
         "Icon": "mostericon/Monster_1012010.png",
         "Figure": "monsterfigure/Monster_1012010.png",
-        "AllSkills": [
-            101201001,
-            101201002
-        ],
         "Csxylic": "SCJarilo-VI/1012010"
     },
     "101201004": {
@@ -7131,10 +6493,6 @@ var _monster_2 = {
         "Camp": 1,
         "Icon": "mostericon/Monster_1012010.png",
         "Figure": "monsterfigure/Monster_1012010.png",
-        "AllSkills": [
-            101201001,
-            101201002
-        ],
         "Csxylic": "SCJarilo-VI/1012010"
     },
     "101201005": {
@@ -7174,10 +6532,6 @@ var _monster_2 = {
         "Camp": 1,
         "Icon": "mostericon/Monster_1012010.png",
         "Figure": "monsterfigure/Monster_1012010.png",
-        "AllSkills": [
-            101201001,
-            101201002
-        ],
         "Csxylic": "SCJarilo-VI/1012010"
     },
     "101201006": {
@@ -7217,10 +6571,6 @@ var _monster_2 = {
         "Camp": 1,
         "Icon": "mostericon/Monster_1012010.png",
         "Figure": "monsterfigure/Monster_1012010.png",
-        "AllSkills": [
-            101201001,
-            101201002
-        ],
         "Csxylic": "SCJarilo-VI/1012010"
     },
     "101201007": {
@@ -7260,10 +6610,6 @@ var _monster_2 = {
         "Camp": 1,
         "Icon": "mostericon/Monster_1012010.png",
         "Figure": "monsterfigure/Monster_1012010.png",
-        "AllSkills": [
-            101201001,
-            101201002
-        ],
         "Csxylic": "SCJarilo-VI/1012010"
     },
     "101201008": {
@@ -7303,10 +6649,6 @@ var _monster_2 = {
         "Camp": 1,
         "Icon": "mostericon/Monster_1012010.png",
         "Figure": "monsterfigure/Monster_1012010.png",
-        "AllSkills": [
-            101201001,
-            101201002
-        ],
         "Csxylic": "SCJarilo-VI/1012010"
     },
     "101201009": {
@@ -7346,10 +6688,6 @@ var _monster_2 = {
         "Camp": 1,
         "Icon": "mostericon/Monster_1012010.png",
         "Figure": "monsterfigure/Monster_1012010.png",
-        "AllSkills": [
-            101201001,
-            101201002
-        ],
         "Csxylic": "SCJarilo-VI/1012010"
     },
     "101201010": {
@@ -7392,10 +6730,6 @@ var _monster_2 = {
         "Camp": 1,
         "Icon": "mostericon/Monster_1012010.png",
         "Figure": "monsterfigure/Monster_1012010.png",
-        "AllSkills": [
-            101201001,
-            101201002
-        ],
         "Csxylic": "SCJarilo-VI/1012010"
     },
     "101201011": {
@@ -7435,10 +6769,6 @@ var _monster_2 = {
         "Camp": 1,
         "Icon": "mostericon/Monster_1012010.png",
         "Figure": "monsterfigure/Monster_1012010.png",
-        "AllSkills": [
-            101201001,
-            101201002
-        ],
         "Csxylic": "SCJarilo-VI/1012010"
     },
     "101201012": {
@@ -7481,10 +6811,6 @@ var _monster_2 = {
         "Camp": 1,
         "Icon": "mostericon/Monster_1012010.png",
         "Figure": "monsterfigure/Monster_1012010.png",
-        "AllSkills": [
-            101201001,
-            101201002
-        ],
         "Csxylic": "SCJarilo-VI/1012010"
     },
     "101201013": {
@@ -7527,10 +6853,6 @@ var _monster_2 = {
         "Camp": 1,
         "Icon": "mostericon/Monster_1012010.png",
         "Figure": "monsterfigure/Monster_1012010.png",
-        "AllSkills": [
-            101201001,
-            101201002
-        ],
         "Csxylic": "SCJarilo-VI/1012010"
     },
     "101201014": {
@@ -7573,10 +6895,6 @@ var _monster_2 = {
         "Camp": 1,
         "Icon": "mostericon/Monster_1012010.png",
         "Figure": "monsterfigure/Monster_1012010.png",
-        "AllSkills": [
-            101201001,
-            101201002
-        ],
         "Csxylic": "SCJarilo-VI/1012010"
     },
     "101201015": {
@@ -7616,10 +6934,6 @@ var _monster_2 = {
         "Camp": 1,
         "Icon": "mostericon/Monster_1012010.png",
         "Figure": "monsterfigure/Monster_1012010.png",
-        "AllSkills": [
-            101201001,
-            101201002
-        ],
         "Csxylic": "SCJarilo-VI/1012010"
     },
     "101201016": {
@@ -7659,10 +6973,6 @@ var _monster_2 = {
         "Camp": 1,
         "Icon": "mostericon/Monster_1012010.png",
         "Figure": "monsterfigure/Monster_1012010.png",
-        "AllSkills": [
-            101201001,
-            101201002
-        ],
         "Csxylic": "SCJarilo-VI/1012010"
     },
     "101201017": {
@@ -7702,10 +7012,6 @@ var _monster_2 = {
         "Camp": 1,
         "Icon": "mostericon/Monster_1012010.png",
         "Figure": "monsterfigure/Monster_1012010.png",
-        "AllSkills": [
-            101201001,
-            101201002
-        ],
         "Csxylic": "SCJarilo-VI/1012010"
     },
     "101202001": {
@@ -7756,12 +7062,6 @@ var _monster_2 = {
         "Camp": 1,
         "Icon": "mostericon/Monster_1012020.png",
         "Figure": "monsterfigure/Monster_1012020.png",
-        "AllSkills": [
-            101202001,
-            101202002,
-            101202003,
-            101202004
-        ],
         "Csxylic": "SCJarilo-VI/1012020"
     },
     "101202002": {
@@ -7812,12 +7112,6 @@ var _monster_2 = {
         "Camp": 1,
         "Icon": "mostericon/Monster_1012020.png",
         "Figure": "monsterfigure/Monster_1012020.png",
-        "AllSkills": [
-            101202001,
-            101202002,
-            101202003,
-            101202004
-        ],
         "Csxylic": "SCJarilo-VI/1012020"
     },
     "101202003": {
@@ -7865,12 +7159,6 @@ var _monster_2 = {
         "Camp": 1,
         "Icon": "mostericon/Monster_1012020.png",
         "Figure": "monsterfigure/Monster_1012020.png",
-        "AllSkills": [
-            101202001,
-            101202002,
-            101202003,
-            101202004
-        ],
         "Csxylic": "SCJarilo-VI/1012020"
     },
     "101202101": {
@@ -7916,12 +7204,7 @@ var _monster_2 = {
         "Rank": "MinionLv2",
         "Camp": 0,
         "Icon": "mostericon/Monster_1012020.png",
-        "Figure": "monsterfigure/Monster_1012020.png",
-        "AllSkills": [
-            101202102,
-            101202103,
-            101202104
-        ]
+        "Figure": "monsterfigure/Monster_1012020.png"
     },
     "101202102": {
         "_id": 101202102,
@@ -7966,12 +7249,7 @@ var _monster_2 = {
         "Rank": "MinionLv2",
         "Camp": 0,
         "Icon": "mostericon/Monster_1012020.png",
-        "Figure": "monsterfigure/Monster_1012020.png",
-        "AllSkills": [
-            101202102,
-            101202103,
-            101202104
-        ]
+        "Figure": "monsterfigure/Monster_1012020.png"
     },
     "101202103": {
         "_id": 101202103,
@@ -8016,12 +7294,7 @@ var _monster_2 = {
         "Rank": "MinionLv2",
         "Camp": 0,
         "Icon": "mostericon/Monster_1012020.png",
-        "Figure": "monsterfigure/Monster_1012020.png",
-        "AllSkills": [
-            101202102,
-            101202103,
-            101202104
-        ]
+        "Figure": "monsterfigure/Monster_1012020.png"
     },
     "101202104": {
         "_id": 101202104,
@@ -8070,12 +7343,7 @@ var _monster_2 = {
         "Rank": "MinionLv2",
         "Camp": 0,
         "Icon": "mostericon/Monster_1012020.png",
-        "Figure": "monsterfigure/Monster_1012020.png",
-        "AllSkills": [
-            101202102,
-            101202103,
-            101202104
-        ]
+        "Figure": "monsterfigure/Monster_1012020.png"
     },
     "101202105": {
         "_id": 101202105,
@@ -8120,12 +7388,7 @@ var _monster_2 = {
         "Rank": "MinionLv2",
         "Camp": 0,
         "Icon": "mostericon/Monster_1012020.png",
-        "Figure": "monsterfigure/Monster_1012020.png",
-        "AllSkills": [
-            101202102,
-            101202103,
-            101202104
-        ]
+        "Figure": "monsterfigure/Monster_1012020.png"
     },
     "101202106": {
         "_id": 101202106,
@@ -8170,12 +7433,7 @@ var _monster_2 = {
         "Rank": "MinionLv2",
         "Camp": 0,
         "Icon": "mostericon/Monster_1012020.png",
-        "Figure": "monsterfigure/Monster_1012020.png",
-        "AllSkills": [
-            101202102,
-            101202103,
-            101202104
-        ]
+        "Figure": "monsterfigure/Monster_1012020.png"
     },
     "101202107": {
         "_id": 101202107,
@@ -8224,12 +7482,7 @@ var _monster_2 = {
         "Rank": "MinionLv2",
         "Camp": 0,
         "Icon": "mostericon/Monster_1012020.png",
-        "Figure": "monsterfigure/Monster_1012020.png",
-        "AllSkills": [
-            101202102,
-            101202103,
-            101202104
-        ]
+        "Figure": "monsterfigure/Monster_1012020.png"
     },
     "101202108": {
         "_id": 101202108,
@@ -8274,12 +7527,7 @@ var _monster_2 = {
         "Rank": "MinionLv2",
         "Camp": 0,
         "Icon": "mostericon/Monster_1012020.png",
-        "Figure": "monsterfigure/Monster_1012020.png",
-        "AllSkills": [
-            101202102,
-            101202103,
-            101202104
-        ]
+        "Figure": "monsterfigure/Monster_1012020.png"
     },
     "101202109": {
         "_id": 101202109,
@@ -8324,12 +7572,7 @@ var _monster_2 = {
         "Rank": "MinionLv2",
         "Camp": 0,
         "Icon": "mostericon/Monster_1012020.png",
-        "Figure": "monsterfigure/Monster_1012020.png",
-        "AllSkills": [
-            101202102,
-            101202103,
-            101202104
-        ]
+        "Figure": "monsterfigure/Monster_1012020.png"
     },
     "101202110": {
         "_id": 101202110,
@@ -8374,12 +7617,7 @@ var _monster_2 = {
         "Rank": "MinionLv2",
         "Camp": 0,
         "Icon": "mostericon/Monster_1012020.png",
-        "Figure": "monsterfigure/Monster_1012020.png",
-        "AllSkills": [
-            101202102,
-            101202103,
-            101202104
-        ]
+        "Figure": "monsterfigure/Monster_1012020.png"
     },
     "101202111": {
         "_id": 101202111,
@@ -8424,12 +7662,7 @@ var _monster_2 = {
         "Rank": "MinionLv2",
         "Camp": 0,
         "Icon": "mostericon/Monster_1012020.png",
-        "Figure": "monsterfigure/Monster_1012020.png",
-        "AllSkills": [
-            101202102,
-            101202103,
-            101202104
-        ]
+        "Figure": "monsterfigure/Monster_1012020.png"
     },
     "101203001": {
         "_id": 101203001,
@@ -8474,9 +7707,6 @@ var _monster_2 = {
         "Camp": 1,
         "Icon": "mostericon/Monster_1012030.png",
         "Figure": "monsterfigure/Monster_1012030.png",
-        "AllSkills": [
-            101203001
-        ],
         "Csxylic": "SCJarilo-VI/1012030"
     },
     "101203002": {
@@ -8522,9 +7752,6 @@ var _monster_2 = {
         "Camp": 1,
         "Icon": "mostericon/Monster_1012030.png",
         "Figure": "monsterfigure/Monster_1012030.png",
-        "AllSkills": [
-            101203001
-        ],
         "Csxylic": "SCJarilo-VI/1012030"
     },
     "101203003": {
@@ -8566,9 +7793,6 @@ var _monster_2 = {
         "Camp": 1,
         "Icon": "mostericon/Monster_1012030.png",
         "Figure": "monsterfigure/Monster_1012030.png",
-        "AllSkills": [
-            101203001
-        ],
         "Csxylic": "SCJarilo-VI/1012030"
     },
     "101203004": {
@@ -8607,9 +7831,6 @@ var _monster_2 = {
         "Camp": 1,
         "Icon": "mostericon/Monster_1012030.png",
         "Figure": "monsterfigure/Monster_1012030.png",
-        "AllSkills": [
-            101203001
-        ],
         "Csxylic": "SCJarilo-VI/1012030"
     },
     "101203005": {
@@ -8648,9 +7869,6 @@ var _monster_2 = {
         "Camp": 1,
         "Icon": "mostericon/Monster_1012030.png",
         "Figure": "monsterfigure/Monster_1012030.png",
-        "AllSkills": [
-            101203001
-        ],
         "Csxylic": "SCJarilo-VI/1012030"
     },
     "101203006": {
@@ -8689,9 +7907,6 @@ var _monster_2 = {
         "Camp": 1,
         "Icon": "mostericon/Monster_1012030.png",
         "Figure": "monsterfigure/Monster_1012030.png",
-        "AllSkills": [
-            101203001
-        ],
         "Csxylic": "SCJarilo-VI/1012030"
     },
     "101203007": {
@@ -8730,9 +7945,6 @@ var _monster_2 = {
         "Camp": 1,
         "Icon": "mostericon/Monster_1012030.png",
         "Figure": "monsterfigure/Monster_1012030.png",
-        "AllSkills": [
-            101203001
-        ],
         "Csxylic": "SCJarilo-VI/1012030"
     },
     "101203008": {
@@ -8771,9 +7983,6 @@ var _monster_2 = {
         "Camp": 1,
         "Icon": "mostericon/Monster_1012030.png",
         "Figure": "monsterfigure/Monster_1012030.png",
-        "AllSkills": [
-            101203001
-        ],
         "Csxylic": "SCJarilo-VI/1012030"
     },
     "101203009": {
@@ -8812,9 +8021,6 @@ var _monster_2 = {
         "Camp": 1,
         "Icon": "mostericon/Monster_1012030.png",
         "Figure": "monsterfigure/Monster_1012030.png",
-        "AllSkills": [
-            101203001
-        ],
         "Csxylic": "SCJarilo-VI/1012030"
     },
     "101203010": {
@@ -8853,9 +8059,6 @@ var _monster_2 = {
         "Camp": 1,
         "Icon": "mostericon/Monster_1012030.png",
         "Figure": "monsterfigure/Monster_1012030.png",
-        "AllSkills": [
-            101203001
-        ],
         "Csxylic": "SCJarilo-VI/1012030"
     },
     "101203011": {
@@ -8894,9 +8097,6 @@ var _monster_2 = {
         "Camp": 1,
         "Icon": "mostericon/Monster_1012030.png",
         "Figure": "monsterfigure/Monster_1012030.png",
-        "AllSkills": [
-            101203001
-        ],
         "Csxylic": "SCJarilo-VI/1012030"
     },
     "101203012": {
@@ -8935,9 +8135,6 @@ var _monster_2 = {
         "Camp": 1,
         "Icon": "mostericon/Monster_1012030.png",
         "Figure": "monsterfigure/Monster_1012030.png",
-        "AllSkills": [
-            101203001
-        ],
         "Csxylic": "SCJarilo-VI/1012030"
     },
     "101203013": {
@@ -8976,9 +8173,6 @@ var _monster_2 = {
         "Camp": 1,
         "Icon": "mostericon/Monster_1012030.png",
         "Figure": "monsterfigure/Monster_1012030.png",
-        "AllSkills": [
-            101203001
-        ],
         "Csxylic": "SCJarilo-VI/1012030"
     },
     "101203014": {
@@ -9017,9 +8211,6 @@ var _monster_2 = {
         "Camp": 1,
         "Icon": "mostericon/Monster_1012030.png",
         "Figure": "monsterfigure/Monster_1012030.png",
-        "AllSkills": [
-            101203001
-        ],
         "Csxylic": "SCJarilo-VI/1012030"
     },
     "101203015": {
@@ -9058,9 +8249,6 @@ var _monster_2 = {
         "Camp": 1,
         "Icon": "mostericon/Monster_1012030.png",
         "Figure": "monsterfigure/Monster_1012030.png",
-        "AllSkills": [
-            101203001
-        ],
         "Csxylic": "SCJarilo-VI/1012030"
     },
     "101203016": {
@@ -9099,9 +8287,6 @@ var _monster_2 = {
         "Camp": 1,
         "Icon": "mostericon/Monster_1012030.png",
         "Figure": "monsterfigure/Monster_1012030.png",
-        "AllSkills": [
-            101203001
-        ],
         "Csxylic": "SCJarilo-VI/1012030"
     },
     "101301001": {
@@ -9163,13 +8348,6 @@ var _monster_2 = {
         "Status": [
             30020010
         ],
-        "AllSkills": [
-            101301001,
-            101301002,
-            101301003,
-            101301004,
-            101301009
-        ],
         "Csxylic": "SCJarilo-VI/1013010"
     },
     "101301002": {
@@ -9224,13 +8402,6 @@ var _monster_2 = {
         "Status": [
             30020010
         ],
-        "AllSkills": [
-            101301001,
-            101301002,
-            101301003,
-            101301004,
-            101301009
-        ],
         "Csxylic": "SCJarilo-VI/1013010"
     },
     "101301003": {
@@ -9281,13 +8452,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_1013010.png",
         "Status": [
             30020010
-        ],
-        "AllSkills": [
-            101301001,
-            101301002,
-            101301003,
-            101301004,
-            101301009
         ],
         "Csxylic": "SCJarilo-VI/1013010"
     },
@@ -9350,13 +8514,6 @@ var _monster_2 = {
         "Status": [
             30020010
         ],
-        "AllSkills": [
-            101301001,
-            101301002,
-            101301003,
-            101301004,
-            101301009
-        ],
         "Csxylic": "SCJarilo-VI/1013010"
     },
     "101301005": {
@@ -9407,13 +8564,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_1013010.png",
         "Status": [
             30020010
-        ],
-        "AllSkills": [
-            101301001,
-            101301002,
-            101301003,
-            101301004,
-            101301009
         ],
         "Csxylic": "SCJarilo-VI/1013010"
     },
@@ -9466,13 +8616,6 @@ var _monster_2 = {
         "Status": [
             30020010
         ],
-        "AllSkills": [
-            101301001,
-            101301002,
-            101301003,
-            101301004,
-            101301009
-        ],
         "Csxylic": "SCJarilo-VI/1013010"
     },
     "101301007": {
@@ -9524,13 +8667,6 @@ var _monster_2 = {
         "Status": [
             30020010
         ],
-        "AllSkills": [
-            101301001,
-            101301002,
-            101301003,
-            101301004,
-            101301009
-        ],
         "Csxylic": "SCJarilo-VI/1013010"
     },
     "101301008": {
@@ -9581,13 +8717,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_1013010.png",
         "Status": [
             30020010
-        ],
-        "AllSkills": [
-            101301001,
-            101301002,
-            101301003,
-            101301004,
-            101301009
         ],
         "Csxylic": "SCJarilo-VI/1013010"
     },
@@ -9643,13 +8772,6 @@ var _monster_2 = {
         "Status": [
             30020010
         ],
-        "AllSkills": [
-            101301001,
-            101301002,
-            101301003,
-            101301004,
-            101301009
-        ],
         "Csxylic": "SCJarilo-VI/1013010"
     },
     "101301010": {
@@ -9704,13 +8826,6 @@ var _monster_2 = {
         "Status": [
             30020010
         ],
-        "AllSkills": [
-            101301001,
-            101301002,
-            101301003,
-            101301004,
-            101301009
-        ],
         "Csxylic": "SCJarilo-VI/1013010"
     },
     "101301011": {
@@ -9762,13 +8877,6 @@ var _monster_2 = {
         "Status": [
             30020010
         ],
-        "AllSkills": [
-            101301001,
-            101301002,
-            101301003,
-            101301004,
-            101301009
-        ],
         "Csxylic": "SCJarilo-VI/1013010"
     },
     "101301012": {
@@ -9819,13 +8927,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_1013010.png",
         "Status": [
             30020010
-        ],
-        "AllSkills": [
-            101301001,
-            101301002,
-            101301003,
-            101301004,
-            101301009
         ],
         "Csxylic": "SCJarilo-VI/1013010"
     },
@@ -9881,13 +8982,6 @@ var _monster_2 = {
         "Status": [
             30020010
         ],
-        "AllSkills": [
-            101301001,
-            101301002,
-            101301003,
-            101301004,
-            101301009
-        ],
         "Csxylic": "SCJarilo-VI/1013010"
     },
     "101301014": {
@@ -9938,13 +9032,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_1013010.png",
         "Status": [
             30020010
-        ],
-        "AllSkills": [
-            101301001,
-            101301002,
-            101301003,
-            101301004,
-            101301009
         ],
         "Csxylic": "SCJarilo-VI/1013010"
     },
@@ -10000,13 +9087,6 @@ var _monster_2 = {
         "Status": [
             30020010
         ],
-        "AllSkills": [
-            101301001,
-            101301002,
-            101301003,
-            101301004,
-            101301009
-        ],
         "Csxylic": "SCJarilo-VI/1013010"
     },
     "101301016": {
@@ -10060,13 +9140,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_1013010.png",
         "Status": [
             30020010
-        ],
-        "AllSkills": [
-            101301001,
-            101301002,
-            101301003,
-            101301004,
-            101301009
         ],
         "Csxylic": "SCJarilo-VI/1013010"
     },
@@ -10122,13 +9195,6 @@ var _monster_2 = {
         "Status": [
             30020010
         ],
-        "AllSkills": [
-            101301001,
-            101301002,
-            101301003,
-            101301004,
-            101301009
-        ],
         "Csxylic": "SCJarilo-VI/1013010"
     },
     "101301018": {
@@ -10179,13 +9245,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_1013010.png",
         "Status": [
             30020010
-        ],
-        "AllSkills": [
-            101301001,
-            101301002,
-            101301003,
-            101301004,
-            101301009
         ],
         "Csxylic": "SCJarilo-VI/1013010"
     },
@@ -10241,13 +9300,6 @@ var _monster_2 = {
         "Status": [
             30020010
         ],
-        "AllSkills": [
-            101301001,
-            101301002,
-            101301003,
-            101301004,
-            101301009
-        ],
         "Csxylic": "SCJarilo-VI/1013010"
     },
     "101301020": {
@@ -10298,13 +9350,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_1013010.png",
         "Status": [
             30020010
-        ],
-        "AllSkills": [
-            101301001,
-            101301002,
-            101301003,
-            101301004,
-            101301009
         ],
         "Csxylic": "SCJarilo-VI/1013010"
     },
@@ -10360,13 +9405,6 @@ var _monster_2 = {
         "Status": [
             30020010
         ],
-        "AllSkills": [
-            101301001,
-            101301002,
-            101301003,
-            101301004,
-            101301009
-        ],
         "Csxylic": "SCJarilo-VI/1013010"
     },
     "101301022": {
@@ -10420,13 +9458,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_1013010.png",
         "Status": [
             30020010
-        ],
-        "AllSkills": [
-            101301001,
-            101301002,
-            101301003,
-            101301004,
-            101301009
         ],
         "Csxylic": "SCJarilo-VI/1013010"
     },
@@ -10482,13 +9513,6 @@ var _monster_2 = {
         "Status": [
             30020010
         ],
-        "AllSkills": [
-            101301001,
-            101301002,
-            101301003,
-            101301004,
-            101301009
-        ],
         "Csxylic": "SCJarilo-VI/1013010"
     },
     "101301024": {
@@ -10539,13 +9563,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_1013010.png",
         "Status": [
             30020010
-        ],
-        "AllSkills": [
-            101301001,
-            101301002,
-            101301003,
-            101301004,
-            101301009
         ],
         "Csxylic": "SCJarilo-VI/1013010"
     },
@@ -10602,13 +9619,6 @@ var _monster_2 = {
             30020010,
             210130101
         ],
-        "AllSkills": [
-            101301101,
-            101301102,
-            101301103,
-            101301104,
-            101301109
-        ],
         "IsBug": 1
     },
     "101302001": {
@@ -10656,12 +9666,6 @@ var _monster_2 = {
         "Status": [
             210130201,
             210130202
-        ],
-        "AllSkills": [
-            101302001,
-            101302002,
-            101302003,
-            101302004
         ],
         "Csxylic": "SCJarilo-VI/1013020"
     },
@@ -10712,12 +9716,6 @@ var _monster_2 = {
             210130201,
             210130202
         ],
-        "AllSkills": [
-            101302001,
-            101302002,
-            101302003,
-            101302004
-        ],
         "Csxylic": "SCJarilo-VI/1013020"
     },
     "101302003": {
@@ -10767,12 +9765,6 @@ var _monster_2 = {
             210130201,
             210130202
         ],
-        "AllSkills": [
-            101302001,
-            101302002,
-            101302003,
-            101302004
-        ],
         "Csxylic": "SCJarilo-VI/1013020"
     },
     "101302004": {
@@ -10818,12 +9810,6 @@ var _monster_2 = {
             210130201,
             210130202
         ],
-        "AllSkills": [
-            101302001,
-            101302002,
-            101302003,
-            101302004
-        ],
         "Csxylic": "SCJarilo-VI/1013020"
     },
     "101302005": {
@@ -10868,12 +9854,6 @@ var _monster_2 = {
         "Status": [
             210130201,
             210130202
-        ],
-        "AllSkills": [
-            101302001,
-            101302002,
-            101302003,
-            101302004
         ],
         "Csxylic": "SCJarilo-VI/1013020"
     },
@@ -10922,12 +9902,6 @@ var _monster_2 = {
         "Status": [
             210130201,
             210130202
-        ],
-        "AllSkills": [
-            101302001,
-            101302002,
-            101302003,
-            101302004
         ],
         "Csxylic": "SCJarilo-VI/1013020"
     },
@@ -10978,12 +9952,6 @@ var _monster_2 = {
             210130201,
             210130202
         ],
-        "AllSkills": [
-            101302001,
-            101302002,
-            101302003,
-            101302004
-        ],
         "Csxylic": "SCJarilo-VI/1013020"
     },
     "101302008": {
@@ -11031,12 +9999,6 @@ var _monster_2 = {
         "Status": [
             210130201,
             210130202
-        ],
-        "AllSkills": [
-            101302001,
-            101302002,
-            101302003,
-            101302004
         ],
         "Csxylic": "SCJarilo-VI/1013020"
     },
@@ -11093,12 +10055,6 @@ var _monster_2 = {
             210130201,
             210130202
         ],
-        "AllSkills": [
-            101302001,
-            101302002,
-            101302003,
-            101302004
-        ],
         "Csxylic": "SCJarilo-VI/1013020"
     },
     "101302010": {
@@ -11143,12 +10099,6 @@ var _monster_2 = {
         "Status": [
             210130201,
             210130202
-        ],
-        "AllSkills": [
-            101302001,
-            101302002,
-            101302003,
-            101302004
         ],
         "Csxylic": "SCJarilo-VI/1013020"
     },
@@ -11195,12 +10145,6 @@ var _monster_2 = {
             210130201,
             210130202
         ],
-        "AllSkills": [
-            101302001,
-            101302002,
-            101302003,
-            101302004
-        ],
         "Csxylic": "SCJarilo-VI/1013020"
     },
     "101302012": {
@@ -11245,12 +10189,6 @@ var _monster_2 = {
         "Status": [
             210130201,
             210130202
-        ],
-        "AllSkills": [
-            101302001,
-            101302002,
-            101302003,
-            101302004
         ],
         "Csxylic": "SCJarilo-VI/1013020"
     },
@@ -11297,12 +10235,6 @@ var _monster_2 = {
             210130201,
             210130202
         ],
-        "AllSkills": [
-            101302001,
-            101302002,
-            101302003,
-            101302004
-        ],
         "Csxylic": "SCJarilo-VI/1013020"
     },
     "101302014": {
@@ -11347,12 +10279,6 @@ var _monster_2 = {
         "Status": [
             210130201,
             210130202
-        ],
-        "AllSkills": [
-            101302001,
-            101302002,
-            101302003,
-            101302004
         ],
         "Csxylic": "SCJarilo-VI/1013020"
     },
@@ -11403,12 +10329,6 @@ var _monster_2 = {
             210130201,
             210130202
         ],
-        "AllSkills": [
-            101302001,
-            101302002,
-            101302003,
-            101302004
-        ],
         "Csxylic": "SCJarilo-VI/1013020"
     },
     "101302020": {
@@ -11458,12 +10378,6 @@ var _monster_2 = {
             210130201,
             210130202
         ],
-        "AllSkills": [
-            101302001,
-            101302002,
-            101302003,
-            101302004
-        ],
         "Csxylic": "SCJarilo-VI/1013020"
     },
     "101302021": {
@@ -11511,12 +10425,6 @@ var _monster_2 = {
         "Status": [
             210130201,
             210130202
-        ],
-        "AllSkills": [
-            101302001,
-            101302002,
-            101302003,
-            101302004
         ],
         "Csxylic": "SCJarilo-VI/1013020"
     },
@@ -11566,12 +10474,6 @@ var _monster_2 = {
             210130201,
             210130202
         ],
-        "AllSkills": [
-            101302001,
-            101302002,
-            101302003,
-            101302004
-        ],
         "Csxylic": "SCJarilo-VI/1013020"
     },
     "101302023": {
@@ -11616,12 +10518,6 @@ var _monster_2 = {
         "Status": [
             210130201,
             210130202
-        ],
-        "AllSkills": [
-            101302001,
-            101302002,
-            101302003,
-            101302004
         ],
         "Csxylic": "SCJarilo-VI/1013020"
     },
@@ -11671,12 +10567,6 @@ var _monster_2 = {
             210130201,
             210130202
         ],
-        "AllSkills": [
-            101302001,
-            101302002,
-            101302003,
-            101302004
-        ],
         "Csxylic": "SCJarilo-VI/1013020"
     },
     "101302025": {
@@ -11721,12 +10611,6 @@ var _monster_2 = {
         "Status": [
             210130201,
             210130202
-        ],
-        "AllSkills": [
-            101302001,
-            101302002,
-            101302003,
-            101302004
         ],
         "Csxylic": "SCJarilo-VI/1013020"
     },
@@ -11777,12 +10661,6 @@ var _monster_2 = {
             210130201,
             210130202
         ],
-        "AllSkills": [
-            101302001,
-            101302002,
-            101302003,
-            101302004
-        ],
         "Csxylic": "SCJarilo-VI/1013020"
     },
     "101302027": {
@@ -11830,12 +10708,6 @@ var _monster_2 = {
         "Status": [
             210130201,
             210130202
-        ],
-        "AllSkills": [
-            101302001,
-            101302002,
-            101302003,
-            101302004
         ],
         "Csxylic": "SCJarilo-VI/1013020"
     },
@@ -11885,12 +10757,6 @@ var _monster_2 = {
             210130201,
             210130202
         ],
-        "AllSkills": [
-            101302001,
-            101302002,
-            101302003,
-            101302004
-        ],
         "Csxylic": "SCJarilo-VI/1013020"
     },
     "101302029": {
@@ -11938,12 +10804,6 @@ var _monster_2 = {
         "Status": [
             210130201,
             210130202
-        ],
-        "AllSkills": [
-            101302001,
-            101302002,
-            101302003,
-            101302004
         ],
         "Csxylic": "SCJarilo-VI/1013020"
     },
@@ -12005,12 +10865,6 @@ var _monster_2 = {
             30010006,
             210040204,
             210120401
-        ],
-        "AllSkills": [
-            101401001,
-            101401002,
-            101401004,
-            101401007
         ],
         "Csxylic": "SCJarilo-VI/1014010"
     },
@@ -12076,12 +10930,6 @@ var _monster_2 = {
             210040204,
             210120401
         ],
-        "AllSkills": [
-            101401001,
-            101401002,
-            101401004,
-            101401007
-        ],
         "Csxylic": "SCJarilo-VI/1014010"
     },
     "101401003": {
@@ -12143,12 +10991,6 @@ var _monster_2 = {
             210040204,
             210120401
         ],
-        "AllSkills": [
-            101401001,
-            101401002,
-            101401004,
-            101401007
-        ],
         "Csxylic": "SCJarilo-VI/1014010"
     },
     "101401004": {
@@ -12209,12 +11051,6 @@ var _monster_2 = {
             30010006,
             210040204,
             210120401
-        ],
-        "AllSkills": [
-            101401001,
-            101401002,
-            101401004,
-            101401007
         ],
         "Csxylic": "SCJarilo-VI/1014010"
     },
@@ -12280,12 +11116,6 @@ var _monster_2 = {
             210040204,
             210120401
         ],
-        "AllSkills": [
-            101401001,
-            101401002,
-            101401004,
-            101401007
-        ],
         "Csxylic": "SCJarilo-VI/1014010"
     },
     "101401006": {
@@ -12350,12 +11180,6 @@ var _monster_2 = {
             210040204,
             210120401
         ],
-        "AllSkills": [
-            101401001,
-            101401002,
-            101401004,
-            101401007
-        ],
         "Csxylic": "SCJarilo-VI/1014010"
     },
     "101401007": {
@@ -12416,12 +11240,6 @@ var _monster_2 = {
             30010006,
             210040204,
             210120401
-        ],
-        "AllSkills": [
-            101401001,
-            101401002,
-            101401004,
-            101401007
         ],
         "Csxylic": "SCJarilo-VI/1014010"
     },
@@ -12484,12 +11302,6 @@ var _monster_2 = {
             210040204,
             210120401
         ],
-        "AllSkills": [
-            101401001,
-            101401002,
-            101401004,
-            101401007
-        ],
         "Csxylic": "SCJarilo-VI/1014010"
     },
     "101401009": {
@@ -12550,12 +11362,6 @@ var _monster_2 = {
             30010006,
             210040204,
             210120401
-        ],
-        "AllSkills": [
-            101401001,
-            101401002,
-            101401004,
-            101401007
         ],
         "Csxylic": "SCJarilo-VI/1014010"
     },
@@ -12622,12 +11428,6 @@ var _monster_2 = {
             210040204,
             210120401
         ],
-        "AllSkills": [
-            101401001,
-            101401002,
-            101401004,
-            101401007
-        ],
         "Csxylic": "SCJarilo-VI/1014010"
     },
     "101401011": {
@@ -12688,12 +11488,6 @@ var _monster_2 = {
             30010006,
             210040204,
             210120401
-        ],
-        "AllSkills": [
-            101401001,
-            101401002,
-            101401004,
-            101401007
         ],
         "Csxylic": "SCJarilo-VI/1014010"
     },
@@ -12778,15 +11572,6 @@ var _monster_2 = {
             30010006,
             210040113,
             210120411
-        ],
-        "AllSkills": [
-            101401201,
-            101401202,
-            101401212,
-            101401213,
-            101401204,
-            101401214,
-            101401207
         ],
         "IsComplete": 1
     },
@@ -12874,15 +11659,6 @@ var _monster_2 = {
             30010006,
             210040113,
             210120411
-        ],
-        "AllSkills": [
-            101401101,
-            101401102,
-            101401112,
-            101401113,
-            101401104,
-            101401114,
-            101401107
         ]
     },
     "101401302": {
@@ -12969,15 +11745,6 @@ var _monster_2 = {
             30010006,
             210040113,
             210120411
-        ],
-        "AllSkills": [
-            101401101,
-            101401102,
-            101401112,
-            101401113,
-            101401104,
-            101401114,
-            101401107
         ]
     },
     "102201001": {
@@ -13019,9 +11786,6 @@ var _monster_2 = {
         "Camp": 3,
         "Icon": "mostericon/Monster_9002400.png",
         "Figure": "monsterfigure/Monster_1022010.png",
-        "AllSkills": [
-            102201001
-        ],
         "Csxylic": "SCFragmentumMonsters/1022010"
     },
     "102201002": {
@@ -13063,9 +11827,6 @@ var _monster_2 = {
         "Camp": 3,
         "Icon": "mostericon/Monster_9002400.png",
         "Figure": "monsterfigure/Monster_1022010.png",
-        "AllSkills": [
-            102201001
-        ],
         "Csxylic": "SCFragmentumMonsters/1022010"
     },
     "102201003": {
@@ -13110,9 +11871,6 @@ var _monster_2 = {
         "Camp": 3,
         "Icon": "mostericon/Monster_9002400.png",
         "Figure": "monsterfigure/Monster_1022010.png",
-        "AllSkills": [
-            102201001
-        ],
         "Csxylic": "SCFragmentumMonsters/1022010"
     },
     "102201004": {
@@ -13154,9 +11912,6 @@ var _monster_2 = {
         "Camp": 3,
         "Icon": "mostericon/Monster_9002400.png",
         "Figure": "monsterfigure/Monster_1022010.png",
-        "AllSkills": [
-            102201001
-        ],
         "Csxylic": "SCFragmentumMonsters/1022010"
     },
     "102201005": {
@@ -13198,9 +11953,6 @@ var _monster_2 = {
         "Camp": 3,
         "Icon": "mostericon/Monster_9002400.png",
         "Figure": "monsterfigure/Monster_1022010.png",
-        "AllSkills": [
-            102201001
-        ],
         "Csxylic": "SCFragmentumMonsters/1022010"
     },
     "102201006": {
@@ -13245,9 +11997,6 @@ var _monster_2 = {
         "Camp": 3,
         "Icon": "mostericon/Monster_9002400.png",
         "Figure": "monsterfigure/Monster_1022010.png",
-        "AllSkills": [
-            102201001
-        ],
         "Csxylic": "SCFragmentumMonsters/1022010"
     },
     "102201007": {
@@ -13289,9 +12038,6 @@ var _monster_2 = {
         "Camp": 3,
         "Icon": "mostericon/Monster_9002400.png",
         "Figure": "monsterfigure/Monster_1022010.png",
-        "AllSkills": [
-            102201001
-        ],
         "Csxylic": "SCFragmentumMonsters/1022010"
     },
     "102201008": {
@@ -13333,9 +12079,6 @@ var _monster_2 = {
         "Camp": 3,
         "Icon": "mostericon/Monster_9002400.png",
         "Figure": "monsterfigure/Monster_1022010.png",
-        "AllSkills": [
-            102201001
-        ],
         "Csxylic": "SCFragmentumMonsters/1022010"
     },
     "102201009": {
@@ -13377,9 +12120,6 @@ var _monster_2 = {
         "Camp": 3,
         "Icon": "mostericon/Monster_9002400.png",
         "Figure": "monsterfigure/Monster_1022010.png",
-        "AllSkills": [
-            102201001
-        ],
         "Csxylic": "SCFragmentumMonsters/1022010"
     },
     "102201010": {
@@ -13421,9 +12161,6 @@ var _monster_2 = {
         "Camp": 3,
         "Icon": "mostericon/Monster_9002400.png",
         "Figure": "monsterfigure/Monster_1022010.png",
-        "AllSkills": [
-            102201001
-        ],
         "Csxylic": "SCFragmentumMonsters/1022010"
     },
     "102201011": {
@@ -13465,9 +12202,6 @@ var _monster_2 = {
         "Camp": 3,
         "Icon": "mostericon/Monster_9002400.png",
         "Figure": "monsterfigure/Monster_1022010.png",
-        "AllSkills": [
-            102201001
-        ],
         "Csxylic": "SCFragmentumMonsters/1022010"
     },
     "102201012": {
@@ -13509,9 +12243,6 @@ var _monster_2 = {
         "Camp": 3,
         "Icon": "mostericon/Monster_9002400.png",
         "Figure": "monsterfigure/Monster_1022010.png",
-        "AllSkills": [
-            102201001
-        ],
         "Csxylic": "SCFragmentumMonsters/1022010"
     },
     "102201013": {
@@ -13553,9 +12284,6 @@ var _monster_2 = {
         "Camp": 3,
         "Icon": "mostericon/Monster_9002400.png",
         "Figure": "monsterfigure/Monster_1022010.png",
-        "AllSkills": [
-            102201001
-        ],
         "Csxylic": "SCFragmentumMonsters/1022010"
     },
     "102202001": {
@@ -13600,9 +12328,6 @@ var _monster_2 = {
         "Status": [
             30020002
         ],
-        "AllSkills": [
-            102202001
-        ],
         "Csxylic": "SCFragmentumMonsters/1022020"
     },
     "102202002": {
@@ -13646,9 +12371,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_1022020.png",
         "Status": [
             30020002
-        ],
-        "AllSkills": [
-            102202001
         ],
         "Csxylic": "SCFragmentumMonsters/1022020"
     },
@@ -13697,9 +12419,6 @@ var _monster_2 = {
         "Status": [
             30020002
         ],
-        "AllSkills": [
-            102202001
-        ],
         "Csxylic": "SCFragmentumMonsters/1022020"
     },
     "102202004": {
@@ -13743,9 +12462,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_1022020.png",
         "Status": [
             30020002
-        ],
-        "AllSkills": [
-            102202001
         ],
         "Csxylic": "SCFragmentumMonsters/1022020"
     },
@@ -13791,9 +12507,6 @@ var _monster_2 = {
         "Status": [
             30020002
         ],
-        "AllSkills": [
-            102202001
-        ],
         "Csxylic": "SCFragmentumMonsters/1022020"
     },
     "102202006": {
@@ -13837,9 +12550,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_1022020.png",
         "Status": [
             30020002
-        ],
-        "AllSkills": [
-            102202001
         ],
         "Csxylic": "SCFragmentumMonsters/1022020"
     },
@@ -13888,9 +12598,6 @@ var _monster_2 = {
         "Status": [
             30020002
         ],
-        "AllSkills": [
-            102202001
-        ],
         "Csxylic": "SCFragmentumMonsters/1022020"
     },
     "102202008": {
@@ -13934,9 +12641,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_1022020.png",
         "Status": [
             30020002
-        ],
-        "AllSkills": [
-            102202001
         ],
         "Csxylic": "SCFragmentumMonsters/1022020"
     },
@@ -13982,9 +12686,6 @@ var _monster_2 = {
         "Status": [
             30020002
         ],
-        "AllSkills": [
-            102202001
-        ],
         "Csxylic": "SCFragmentumMonsters/1022020"
     },
     "102202010": {
@@ -14028,9 +12729,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_1022020.png",
         "Status": [
             30020002
-        ],
-        "AllSkills": [
-            102202001
         ],
         "Csxylic": "SCFragmentumMonsters/1022020"
     },
@@ -14076,9 +12774,6 @@ var _monster_2 = {
         "Status": [
             30020002
         ],
-        "AllSkills": [
-            102202001
-        ],
         "Csxylic": "SCFragmentumMonsters/1022020"
     },
     "102202012": {
@@ -14122,9 +12817,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_1022020.png",
         "Status": [
             30020002
-        ],
-        "AllSkills": [
-            102202001
         ],
         "Csxylic": "SCFragmentumMonsters/1022020"
     },
@@ -14170,9 +12862,6 @@ var _monster_2 = {
         "Status": [
             30020002
         ],
-        "AllSkills": [
-            102202001
-        ],
         "Csxylic": "SCFragmentumMonsters/1022020"
     },
     "102202014": {
@@ -14216,9 +12905,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_1022020.png",
         "Status": [
             30020002
-        ],
-        "AllSkills": [
-            102202001
         ],
         "Csxylic": "SCFragmentumMonsters/1022020"
     },
@@ -14264,9 +12950,6 @@ var _monster_2 = {
         "Status": [
             30020002
         ],
-        "AllSkills": [
-            102202001
-        ],
         "Csxylic": "SCFragmentumMonsters/1022020"
     },
     "102202016": {
@@ -14310,9 +12993,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_1022020.png",
         "Status": [
             30020002
-        ],
-        "AllSkills": [
-            102202001
         ],
         "Csxylic": "SCFragmentumMonsters/1022020"
     },
@@ -14358,9 +13038,6 @@ var _monster_2 = {
         "Status": [
             30020002
         ],
-        "AllSkills": [
-            102202001
-        ],
         "Csxylic": "SCFragmentumMonsters/1022020"
     },
     "102202018": {
@@ -14404,9 +13081,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_1022020.png",
         "Status": [
             30020002
-        ],
-        "AllSkills": [
-            102202001
         ],
         "Csxylic": "SCFragmentumMonsters/1022020"
     },
@@ -14452,9 +13126,6 @@ var _monster_2 = {
         "Status": [
             30020002
         ],
-        "AllSkills": [
-            102202001
-        ],
         "Csxylic": "SCFragmentumMonsters/1022020"
     },
     "102202020": {
@@ -14498,9 +13169,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_1022020.png",
         "Status": [
             30020002
-        ],
-        "AllSkills": [
-            102202001
         ],
         "Csxylic": "SCFragmentumMonsters/1022020"
     },
@@ -14546,9 +13214,6 @@ var _monster_2 = {
         "Status": [
             30020002
         ],
-        "AllSkills": [
-            102202001
-        ],
         "Csxylic": "SCFragmentumMonsters/1022020"
     },
     "102202022": {
@@ -14592,9 +13257,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_1022020.png",
         "Status": [
             30020002
-        ],
-        "AllSkills": [
-            102202001
         ],
         "Csxylic": "SCFragmentumMonsters/1022020"
     },
@@ -14640,9 +13302,6 @@ var _monster_2 = {
         "Status": [
             30020002
         ],
-        "AllSkills": [
-            102202001
-        ],
         "Csxylic": "SCFragmentumMonsters/1022020"
     },
     "102202024": {
@@ -14687,9 +13346,6 @@ var _monster_2 = {
         "Status": [
             30020002
         ],
-        "AllSkills": [
-            102202001
-        ],
         "Csxylic": "SCFragmentumMonsters/1022020"
     },
     "102202025": {
@@ -14733,9 +13389,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_1022020.png",
         "Status": [
             30020002
-        ],
-        "AllSkills": [
-            102202001
         ],
         "Csxylic": "SCFragmentumMonsters/1022020"
     },
@@ -14791,13 +13444,6 @@ var _monster_2 = {
             210230101,
             210230102
         ],
-        "AllSkills": [
-            102301001,
-            102301002,
-            102301003,
-            102301004,
-            102301005
-        ],
         "Csxylic": "SCFragmentumMonsters/1023010"
     },
     "102301002": {
@@ -14852,13 +13498,6 @@ var _monster_2 = {
             210230101,
             210230102
         ],
-        "AllSkills": [
-            102301001,
-            102301002,
-            102301003,
-            102301004,
-            102301005
-        ],
         "Csxylic": "SCFragmentumMonsters/1023010"
     },
     "102301003": {
@@ -14909,13 +13548,6 @@ var _monster_2 = {
             210230101,
             210230102
         ],
-        "AllSkills": [
-            102301001,
-            102301002,
-            102301003,
-            102301004,
-            102301005
-        ],
         "Csxylic": "SCFragmentumMonsters/1023010"
     },
     "102301004": {
@@ -14965,13 +13597,6 @@ var _monster_2 = {
             30020002,
             210230101,
             210230102
-        ],
-        "AllSkills": [
-            102301001,
-            102301002,
-            102301003,
-            102301004,
-            102301005
         ],
         "Csxylic": "SCFragmentumMonsters/1023010"
     },
@@ -15027,13 +13652,6 @@ var _monster_2 = {
             210230101,
             210230102
         ],
-        "AllSkills": [
-            102301001,
-            102301002,
-            102301003,
-            102301004,
-            102301005
-        ],
         "Csxylic": "SCFragmentumMonsters/1023010"
     },
     "102301006": {
@@ -15087,13 +13705,6 @@ var _monster_2 = {
             30020002,
             210230101,
             210230102
-        ],
-        "AllSkills": [
-            102301001,
-            102301002,
-            102301003,
-            102301004,
-            102301005
         ],
         "Csxylic": "SCFragmentumMonsters/1023010"
     },
@@ -15149,13 +13760,6 @@ var _monster_2 = {
             210230101,
             210230102
         ],
-        "AllSkills": [
-            102301001,
-            102301002,
-            102301003,
-            102301004,
-            102301005
-        ],
         "Csxylic": "SCFragmentumMonsters/1023010"
     },
     "102301008": {
@@ -15206,13 +13810,6 @@ var _monster_2 = {
             210230101,
             210230102
         ],
-        "AllSkills": [
-            102301001,
-            102301002,
-            102301003,
-            102301004,
-            102301005
-        ],
         "Csxylic": "SCFragmentumMonsters/1023010"
     },
     "102301009": {
@@ -15262,13 +13859,6 @@ var _monster_2 = {
             30020002,
             210230101,
             210230102
-        ],
-        "AllSkills": [
-            102301001,
-            102301002,
-            102301003,
-            102301004,
-            102301005
         ],
         "Csxylic": "SCFragmentumMonsters/1023010"
     },
@@ -15323,13 +13913,6 @@ var _monster_2 = {
             210230101,
             210230102
         ],
-        "AllSkills": [
-            102301001,
-            102301002,
-            102301003,
-            102301004,
-            102301005
-        ],
         "Csxylic": "SCFragmentumMonsters/1023010"
     },
     "102301011": {
@@ -15380,13 +13963,6 @@ var _monster_2 = {
             210230101,
             210230102
         ],
-        "AllSkills": [
-            102301001,
-            102301002,
-            102301003,
-            102301004,
-            102301005
-        ],
         "Csxylic": "SCFragmentumMonsters/1023010"
     },
     "102301012": {
@@ -15436,13 +14012,6 @@ var _monster_2 = {
             30020002,
             210230101,
             210230102
-        ],
-        "AllSkills": [
-            102301001,
-            102301002,
-            102301003,
-            102301004,
-            102301005
         ],
         "Csxylic": "SCFragmentumMonsters/1023010"
     },
@@ -15497,13 +14066,6 @@ var _monster_2 = {
             210230101,
             210230102
         ],
-        "AllSkills": [
-            102301001,
-            102301002,
-            102301003,
-            102301004,
-            102301005
-        ],
         "Csxylic": "SCFragmentumMonsters/1023010"
     },
     "102301014": {
@@ -15556,13 +14118,6 @@ var _monster_2 = {
             30020002,
             210230101,
             210230102
-        ],
-        "AllSkills": [
-            102301001,
-            102301002,
-            102301003,
-            102301004,
-            102301005
         ],
         "Csxylic": "SCFragmentumMonsters/1023010"
     },
@@ -15618,13 +14173,6 @@ var _monster_2 = {
             210230101,
             210230102
         ],
-        "AllSkills": [
-            102301001,
-            102301002,
-            102301003,
-            102301004,
-            102301005
-        ],
         "Csxylic": "SCFragmentumMonsters/1023010"
     },
     "102301016": {
@@ -15678,13 +14226,6 @@ var _monster_2 = {
             210230101,
             210230102
         ],
-        "AllSkills": [
-            102301001,
-            102301002,
-            102301003,
-            102301004,
-            102301005
-        ],
         "Csxylic": "SCFragmentumMonsters/1023010"
     },
     "102301017": {
@@ -15737,13 +14278,6 @@ var _monster_2 = {
             30020002,
             210230101,
             210230102
-        ],
-        "AllSkills": [
-            102301001,
-            102301002,
-            102301003,
-            102301004,
-            102301005
         ],
         "Csxylic": "SCFragmentumMonsters/1023010"
     },
@@ -15803,13 +14337,6 @@ var _monster_2 = {
             210230207,
             210230208
         ],
-        "AllSkills": [
-            102302001,
-            102302005,
-            102302006,
-            102302007,
-            102302009
-        ],
         "Csxylic": "SCFragmentumMonsters/1023020"
     },
     "102302002": {
@@ -15867,13 +14394,6 @@ var _monster_2 = {
             210230203,
             210230207,
             210230208
-        ],
-        "AllSkills": [
-            102302001,
-            102302005,
-            102302006,
-            102302007,
-            102302009
         ],
         "Csxylic": "SCFragmentumMonsters/1023020"
     },
@@ -15935,13 +14455,6 @@ var _monster_2 = {
             210230203,
             210230207,
             210230208
-        ],
-        "AllSkills": [
-            102302001,
-            102302005,
-            102302006,
-            102302007,
-            102302009
         ],
         "Csxylic": "SCFragmentumMonsters/1023020"
     },
@@ -16005,13 +14518,6 @@ var _monster_2 = {
             210230207,
             210230208
         ],
-        "AllSkills": [
-            102302001,
-            102302005,
-            102302006,
-            102302007,
-            102302009
-        ],
         "Csxylic": "SCFragmentumMonsters/1023020"
     },
     "102302005": {
@@ -16069,13 +14575,6 @@ var _monster_2 = {
             210230203,
             210230207,
             210230208
-        ],
-        "AllSkills": [
-            102302001,
-            102302005,
-            102302006,
-            102302007,
-            102302009
         ],
         "Csxylic": "SCFragmentumMonsters/1023020"
     },
@@ -16140,13 +14639,6 @@ var _monster_2 = {
             210230203,
             210230207
         ],
-        "AllSkills": [
-            102302101,
-            102302105,
-            102302106,
-            102302110,
-            102302111
-        ],
         "IsBug": 1
     },
     "200201001": {
@@ -16195,9 +14687,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_2002010.png",
         "Status": [
             30010041
-        ],
-        "AllSkills": [
-            200201001
         ],
         "Csxylic": "SCTheXianzhouLuofu/2002010"
     },
@@ -16251,9 +14740,6 @@ var _monster_2 = {
         "Status": [
             30010041
         ],
-        "AllSkills": [
-            200201001
-        ],
         "Csxylic": "SCTheXianzhouLuofu/2002010"
     },
     "200201003": {
@@ -16302,9 +14788,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_2002010.png",
         "Status": [
             30010041
-        ],
-        "AllSkills": [
-            200201001
         ],
         "Csxylic": "SCTheXianzhouLuofu/2002010"
     },
@@ -16358,9 +14841,6 @@ var _monster_2 = {
         "Status": [
             30010041
         ],
-        "AllSkills": [
-            200201001
-        ],
         "Csxylic": "SCTheXianzhouLuofu/2002010"
     },
     "200201005": {
@@ -16409,9 +14889,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_2002010.png",
         "Status": [
             30010041
-        ],
-        "AllSkills": [
-            200201001
         ],
         "Csxylic": "SCTheXianzhouLuofu/2002010"
     },
@@ -16465,9 +14942,6 @@ var _monster_2 = {
         "Status": [
             30010041
         ],
-        "AllSkills": [
-            200201001
-        ],
         "Csxylic": "SCTheXianzhouLuofu/2002010"
     },
     "200202001": {
@@ -16509,9 +14983,6 @@ var _monster_2 = {
         "Camp": 0,
         "Icon": "mostericon/Monster_2002020.png",
         "Figure": "monsterfigure/BossIconTemporary.png",
-        "AllSkills": [
-            200202001
-        ],
         "Csxylic": "SCNonCategorized/2002020"
     },
     "200202002": {
@@ -16553,9 +15024,6 @@ var _monster_2 = {
         "Camp": 0,
         "Icon": "mostericon/Monster_2002020.png",
         "Figure": "monsterfigure/BossIconTemporary.png",
-        "AllSkills": [
-            200202001
-        ],
         "Csxylic": "SCNonCategorized/2002020"
     },
     "200202003": {
@@ -16600,9 +15068,6 @@ var _monster_2 = {
         "Camp": 0,
         "Icon": "mostericon/Monster_2002020.png",
         "Figure": "monsterfigure/BossIconTemporary.png",
-        "AllSkills": [
-            200202001
-        ],
         "Csxylic": "SCNonCategorized/2002020",
         "IsIllusion": 1
     },
@@ -16644,10 +15109,7 @@ var _monster_2 = {
         "Rank": "MinionLv2",
         "Camp": 0,
         "Icon": "mostericon/Monster_2002020.png",
-        "Figure": "monsterfigure/BossIconTemporary.png",
-        "AllSkills": [
-            200202101
-        ]
+        "Figure": "monsterfigure/BossIconTemporary.png"
     },
     "200202102": {
         "_id": 200202102,
@@ -16687,10 +15149,7 @@ var _monster_2 = {
         "Rank": "MinionLv2",
         "Camp": 0,
         "Icon": "mostericon/Monster_2002020.png",
-        "Figure": "monsterfigure/BossIconTemporary.png",
-        "AllSkills": [
-            200202101
-        ]
+        "Figure": "monsterfigure/BossIconTemporary.png"
     },
     "200202103": {
         "_id": 200202103,
@@ -16734,9 +15193,6 @@ var _monster_2 = {
         "Camp": 0,
         "Icon": "mostericon/Monster_2002020.png",
         "Figure": "monsterfigure/BossIconTemporary.png",
-        "AllSkills": [
-            200202101
-        ],
         "IsIllusion": 1
     },
     "200203001": {
@@ -16778,9 +15234,6 @@ var _monster_2 = {
         "Status": [
             220020301,
             220020302
-        ],
-        "AllSkills": [
-            200203001
         ],
         "Csxylic": "SCTheXianzhouLuofu/2002030"
     },
@@ -16824,9 +15277,6 @@ var _monster_2 = {
             220020301,
             220020302
         ],
-        "AllSkills": [
-            200203001
-        ],
         "Csxylic": "SCTheXianzhouLuofu/2002030"
     },
     "200203003": {
@@ -16868,9 +15318,6 @@ var _monster_2 = {
         "Status": [
             220020301,
             220020302
-        ],
-        "AllSkills": [
-            200203001
         ],
         "Csxylic": "SCTheXianzhouLuofu/2002030"
     },
@@ -16914,9 +15361,6 @@ var _monster_2 = {
             220020301,
             220020302
         ],
-        "AllSkills": [
-            200203001
-        ],
         "Csxylic": "SCTheXianzhouLuofu/2002030"
     },
     "200203201": {
@@ -16958,9 +15402,6 @@ var _monster_2 = {
         "Status": [
             220020301,
             220020302
-        ],
-        "AllSkills": [
-            200203201
         ]
     },
     "200203202": {
@@ -17002,9 +15443,6 @@ var _monster_2 = {
         "Status": [
             220020301,
             220020302
-        ],
-        "AllSkills": [
-            200203201
         ]
     },
     "200401001": {
@@ -17058,14 +15496,6 @@ var _monster_2 = {
             30020004,
             30020028
         ],
-        "AllSkills": [
-            200401001,
-            200401002,
-            200401003,
-            200401004,
-            200401005,
-            200401006
-        ],
         "Csxylic": "SCStellaronHunters/2004010"
     },
     "200401002": {
@@ -17115,14 +15545,6 @@ var _monster_2 = {
         "Status": [
             30020004,
             30020028
-        ],
-        "AllSkills": [
-            200401001,
-            200401002,
-            200401003,
-            200401004,
-            200401005,
-            200401006
         ],
         "Csxylic": "SCStellaronHunters/2004010"
     },
@@ -17174,14 +15596,6 @@ var _monster_2 = {
             30020004,
             30020028
         ],
-        "AllSkills": [
-            200401001,
-            200401002,
-            200401003,
-            200401004,
-            200401005,
-            200401006
-        ],
         "Csxylic": "SCStellaronHunters/2004010"
     },
     "200401004": {
@@ -17231,14 +15645,6 @@ var _monster_2 = {
         "Status": [
             30020004,
             30020028
-        ],
-        "AllSkills": [
-            200401001,
-            200401002,
-            200401003,
-            200401004,
-            200401005,
-            200401006
         ],
         "Csxylic": "SCStellaronHunters/2004010"
     },
@@ -17293,14 +15699,6 @@ var _monster_2 = {
             30020004,
             30020028
         ],
-        "AllSkills": [
-            200401001,
-            200401002,
-            200401003,
-            200401004,
-            200401005,
-            200401006
-        ],
         "Csxylic": "SCStellaronHunters/2004010"
     },
     "200401006": {
@@ -17350,14 +15748,6 @@ var _monster_2 = {
         "Status": [
             30020004,
             30020028
-        ],
-        "AllSkills": [
-            200401001,
-            200401002,
-            200401003,
-            200401004,
-            200401005,
-            200401006
         ],
         "Csxylic": "SCStellaronHunters/2004010"
     },
@@ -17421,14 +15811,6 @@ var _monster_2 = {
             220040201,
             220040204
         ],
-        "AllSkills": [
-            200402001,
-            200402002,
-            200402003,
-            200402004,
-            200402005,
-            200402006
-        ],
         "Csxylic": "SCTheXianzhouLuofu/2004020"
     },
     "200402002": {
@@ -17486,14 +15868,6 @@ var _monster_2 = {
         "Status": [
             220040201,
             220040204
-        ],
-        "AllSkills": [
-            200402001,
-            200402002,
-            200402003,
-            200402004,
-            200402005,
-            200402006
         ],
         "Csxylic": "SCTheXianzhouLuofu/2004020"
     },
@@ -17553,14 +15927,6 @@ var _monster_2 = {
             220040201,
             220040204
         ],
-        "AllSkills": [
-            200402001,
-            200402002,
-            200402003,
-            200402004,
-            200402005,
-            200402006
-        ],
         "Csxylic": "SCTheXianzhouLuofu/2004020"
     },
     "200402004": {
@@ -17618,14 +15984,6 @@ var _monster_2 = {
         "Status": [
             220040201,
             220040204
-        ],
-        "AllSkills": [
-            200402001,
-            200402002,
-            200402003,
-            200402004,
-            200402005,
-            200402006
         ],
         "Csxylic": "SCTheXianzhouLuofu/2004020"
     },
@@ -17685,14 +16043,6 @@ var _monster_2 = {
             220040201,
             220040204
         ],
-        "AllSkills": [
-            200402001,
-            200402002,
-            200402003,
-            200402004,
-            200402005,
-            200402006
-        ],
         "Csxylic": "SCTheXianzhouLuofu/2004020"
     },
     "200402006": {
@@ -17750,14 +16100,6 @@ var _monster_2 = {
         "Status": [
             220040201,
             220040204
-        ],
-        "AllSkills": [
-            200402001,
-            200402002,
-            200402003,
-            200402004,
-            200402005,
-            200402006
         ],
         "Csxylic": "SCTheXianzhouLuofu/2004020"
     },
@@ -17820,14 +16162,6 @@ var _monster_2 = {
         "Status": [
             220040201,
             220040204
-        ],
-        "AllSkills": [
-            200402001,
-            200402002,
-            200402003,
-            200402004,
-            200402005,
-            200402006
         ],
         "Csxylic": "SCTheXianzhouLuofu/2004020"
     },
@@ -17907,16 +16241,6 @@ var _monster_2 = {
         "Camp": 0,
         "Icon": "mostericon/Monster_2004020.png",
         "Figure": "monsterfigure/Monster_2004020.png",
-        "AllSkills": [
-            200402201,
-            200402203,
-            200402204,
-            200402205,
-            200402206,
-            200402202,
-            200402207,
-            200402208
-        ],
         "IsComplete": 1
     },
     "200402202": {
@@ -17999,16 +16323,6 @@ var _monster_2 = {
         "Camp": 0,
         "Icon": "mostericon/Monster_2004020.png",
         "Figure": "monsterfigure/Monster_2004020.png",
-        "AllSkills": [
-            200402201,
-            200402203,
-            200402204,
-            200402205,
-            200402206,
-            200402202,
-            200402207,
-            200402208
-        ],
         "IsComplete": 1
     },
     "200402401": {
@@ -18079,15 +16393,7 @@ var _monster_2 = {
         "Rank": "LittleBoss",
         "Camp": 0,
         "Icon": "mostericon/Monster_2004020.png",
-        "Figure": "monsterfigure/Monster_2004020.png",
-        "AllSkills": [
-            200402401,
-            200402403,
-            200402404,
-            200402405,
-            200402406,
-            200402402
-        ]
+        "Figure": "monsterfigure/Monster_2004020.png"
     },
     "201101001": {
         "_id": 201101001,
@@ -18131,9 +16437,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_2011010.png",
         "Status": [
             30010017
-        ],
-        "AllSkills": [
-            201101001
         ],
         "Csxylic": "SCTheXianzhouLuofu/2011010"
     },
@@ -18179,9 +16482,6 @@ var _monster_2 = {
         "Status": [
             30010017
         ],
-        "AllSkills": [
-            201101001
-        ],
         "Csxylic": "SCTheXianzhouLuofu/2011010"
     },
     "201101003": {
@@ -18222,9 +16522,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_2011010.png",
         "Status": [
             30010017
-        ],
-        "AllSkills": [
-            201101001
         ],
         "Csxylic": "SCTheXianzhouLuofu/2011010"
     },
@@ -18271,9 +16568,6 @@ var _monster_2 = {
         "Status": [
             30010067
         ],
-        "AllSkills": [
-            201102001
-        ],
         "Csxylic": "SCTheXianzhouLuofu/2011020"
     },
     "201102002": {
@@ -18318,9 +16612,6 @@ var _monster_2 = {
         "Status": [
             30010067
         ],
-        "AllSkills": [
-            201102001
-        ],
         "Csxylic": "SCTheXianzhouLuofu/2011020"
     },
     "201102003": {
@@ -18361,9 +16652,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_2011020.png",
         "Status": [
             30010067
-        ],
-        "AllSkills": [
-            201102001
         ],
         "Csxylic": "SCTheXianzhouLuofu/2011020"
     },
@@ -18406,10 +16694,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_2012010.png",
         "Status": [
             30010006
-        ],
-        "AllSkills": [
-            201201001,
-            201201002
         ],
         "Csxylic": "SCTheXianzhouLuofu/2012010"
     },
@@ -18456,10 +16740,6 @@ var _monster_2 = {
         "Status": [
             30010006
         ],
-        "AllSkills": [
-            201201001,
-            201201002
-        ],
         "Csxylic": "SCTheXianzhouLuofu/2012010"
     },
     "201201003": {
@@ -18501,10 +16781,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_2012010.png",
         "Status": [
             30010006
-        ],
-        "AllSkills": [
-            201201001,
-            201201002
         ],
         "Csxylic": "SCTheXianzhouLuofu/2012010"
     },
@@ -18548,10 +16824,6 @@ var _monster_2 = {
         "Status": [
             30010006
         ],
-        "AllSkills": [
-            201201001,
-            201201002
-        ],
         "Csxylic": "SCTheXianzhouLuofu/2012010"
     },
     "201201005": {
@@ -18593,10 +16865,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_2012010.png",
         "Status": [
             30010006
-        ],
-        "AllSkills": [
-            201201001,
-            201201002
         ],
         "Csxylic": "SCTheXianzhouLuofu/2012010"
     },
@@ -18643,10 +16911,6 @@ var _monster_2 = {
         "Status": [
             30010006
         ],
-        "AllSkills": [
-            201201001,
-            201201002
-        ],
         "Csxylic": "SCTheXianzhouLuofu/2012010"
     },
     "201201007": {
@@ -18692,10 +16956,6 @@ var _monster_2 = {
         "Status": [
             30010006
         ],
-        "AllSkills": [
-            201201001,
-            201201002
-        ],
         "Csxylic": "SCTheXianzhouLuofu/2012010"
     },
     "201201008": {
@@ -18737,10 +16997,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_2012010.png",
         "Status": [
             30010006
-        ],
-        "AllSkills": [
-            201201001,
-            201201002
         ],
         "Csxylic": "SCTheXianzhouLuofu/2012010"
     },
@@ -18787,12 +17043,6 @@ var _monster_2 = {
             30010017,
             220130102
         ],
-        "AllSkills": [
-            201301001,
-            201301002,
-            201301003,
-            201301004
-        ],
         "Csxylic": "SCTheXianzhouLuofu/2013010"
     },
     "201301002": {
@@ -18837,12 +17087,6 @@ var _monster_2 = {
         "Status": [
             30010017,
             220130102
-        ],
-        "AllSkills": [
-            201301001,
-            201301002,
-            201301003,
-            201301004
         ],
         "Csxylic": "SCTheXianzhouLuofu/2013010"
     },
@@ -18892,12 +17136,6 @@ var _monster_2 = {
             30010017,
             220130102
         ],
-        "AllSkills": [
-            201301001,
-            201301002,
-            201301003,
-            201301004
-        ],
         "Csxylic": "SCTheXianzhouLuofu/2013010"
     },
     "201301004": {
@@ -18942,12 +17180,6 @@ var _monster_2 = {
         "Status": [
             30010017,
             220130102
-        ],
-        "AllSkills": [
-            201301001,
-            201301002,
-            201301003,
-            201301004
         ],
         "Csxylic": "SCTheXianzhouLuofu/2013010"
     },
@@ -18994,12 +17226,6 @@ var _monster_2 = {
             30010017,
             220130102
         ],
-        "AllSkills": [
-            201301001,
-            201301002,
-            201301003,
-            201301004
-        ],
         "Csxylic": "SCTheXianzhouLuofu/2013010"
     },
     "201301006": {
@@ -19045,12 +17271,6 @@ var _monster_2 = {
             30010017,
             220130102
         ],
-        "AllSkills": [
-            201301001,
-            201301002,
-            201301003,
-            201301004
-        ],
         "Csxylic": "SCTheXianzhouLuofu/2013010"
     },
     "201301007": {
@@ -19095,12 +17315,6 @@ var _monster_2 = {
         "Status": [
             30010017,
             220130102
-        ],
-        "AllSkills": [
-            201301001,
-            201301002,
-            201301003,
-            201301004
         ],
         "Csxylic": "SCTheXianzhouLuofu/2013010"
     },
@@ -19154,13 +17368,6 @@ var _monster_2 = {
             220020301,
             220020302
         ],
-        "AllSkills": [
-            201302001,
-            201302002,
-            201302003,
-            201302004,
-            201302005
-        ],
         "Csxylic": "SCTheXianzhouLuofu/2013020"
     },
     "201302002": {
@@ -19212,13 +17419,6 @@ var _monster_2 = {
         "Status": [
             220020301,
             220020302
-        ],
-        "AllSkills": [
-            201302001,
-            201302002,
-            201302003,
-            201302004,
-            201302005
         ],
         "Csxylic": "SCTheXianzhouLuofu/2013020"
     },
@@ -19272,13 +17472,6 @@ var _monster_2 = {
             220020301,
             220020302
         ],
-        "AllSkills": [
-            201302001,
-            201302002,
-            201302003,
-            201302004,
-            201302005
-        ],
         "Csxylic": "SCTheXianzhouLuofu/2013020"
     },
     "201302004": {
@@ -19330,13 +17523,6 @@ var _monster_2 = {
         "Status": [
             220020301,
             220020302
-        ],
-        "AllSkills": [
-            201302001,
-            201302002,
-            201302003,
-            201302004,
-            201302005
         ],
         "Csxylic": "SCTheXianzhouLuofu/2013020"
     },
@@ -19393,13 +17579,6 @@ var _monster_2 = {
             220020301,
             220020302
         ],
-        "AllSkills": [
-            201302001,
-            201302002,
-            201302003,
-            201302004,
-            201302005
-        ],
         "Csxylic": "SCTheXianzhouLuofu/2013020"
     },
     "201302007": {
@@ -19455,13 +17634,6 @@ var _monster_2 = {
             220020301,
             220020302
         ],
-        "AllSkills": [
-            201302001,
-            201302002,
-            201302003,
-            201302004,
-            201302005
-        ],
         "Csxylic": "SCTheXianzhouLuofu/2013020"
     },
     "202201001": {
@@ -19511,10 +17683,6 @@ var _monster_2 = {
             30020003,
             220220101,
             220220102
-        ],
-        "AllSkills": [
-            202201001,
-            202201002
         ],
         "Csxylic": "SCTheXianzhouLuofu/2022010"
     },
@@ -19569,10 +17737,6 @@ var _monster_2 = {
             220220101,
             220220102
         ],
-        "AllSkills": [
-            202201001,
-            202201002
-        ],
         "Csxylic": "SCTheXianzhouLuofu/2022010"
     },
     "202201003": {
@@ -19622,10 +17786,6 @@ var _monster_2 = {
             30020003,
             220220101,
             220220102
-        ],
-        "AllSkills": [
-            202201001,
-            202201002
         ],
         "Csxylic": "SCTheXianzhouLuofu/2022010"
     },
@@ -19677,10 +17837,6 @@ var _monster_2 = {
             220220101,
             220220102
         ],
-        "AllSkills": [
-            202201001,
-            202201002
-        ],
         "Csxylic": "SCTheXianzhouLuofu/2022010"
     },
     "202201005": {
@@ -19730,10 +17886,6 @@ var _monster_2 = {
             30020003,
             220220101,
             220220102
-        ],
-        "AllSkills": [
-            202201001,
-            202201002
         ],
         "Csxylic": "SCTheXianzhouLuofu/2022010"
     },
@@ -19785,10 +17937,6 @@ var _monster_2 = {
             220220101,
             220220102
         ],
-        "AllSkills": [
-            202201001,
-            202201002
-        ],
         "Csxylic": "SCTheXianzhouLuofu/2022010"
     },
     "202201007": {
@@ -19838,10 +17986,6 @@ var _monster_2 = {
             30020003,
             220220101,
             220220102
-        ],
-        "AllSkills": [
-            202201001,
-            202201002
         ],
         "Csxylic": "SCTheXianzhouLuofu/2022010"
     },
@@ -19893,10 +18037,6 @@ var _monster_2 = {
             220220101,
             220220102
         ],
-        "AllSkills": [
-            202201001,
-            202201002
-        ],
         "Csxylic": "SCTheXianzhouLuofu/2022010"
     },
     "202201009": {
@@ -19946,10 +18086,6 @@ var _monster_2 = {
             30020003,
             220220101,
             220220102
-        ],
-        "AllSkills": [
-            202201001,
-            202201002
         ],
         "Csxylic": "SCTheXianzhouLuofu/2022010"
     },
@@ -20001,10 +18137,6 @@ var _monster_2 = {
             220220101,
             220220102
         ],
-        "AllSkills": [
-            202201001,
-            202201002
-        ],
         "Csxylic": "SCTheXianzhouLuofu/2022010"
     },
     "202201011": {
@@ -20055,10 +18187,6 @@ var _monster_2 = {
             220220101,
             220220102
         ],
-        "AllSkills": [
-            202201001,
-            202201002
-        ],
         "Csxylic": "SCTheXianzhouLuofu/2022010"
     },
     "202202001": {
@@ -20103,11 +18231,6 @@ var _monster_2 = {
             220220203,
             220220204
         ],
-        "AllSkills": [
-            202202001,
-            202202002,
-            202202003
-        ],
         "Csxylic": "SCTheXianzhouLuofu/2022020"
     },
     "202202002": {
@@ -20151,11 +18274,6 @@ var _monster_2 = {
         "Status": [
             220220203,
             220220204
-        ],
-        "AllSkills": [
-            202202001,
-            202202002,
-            202202003
         ],
         "Csxylic": "SCTheXianzhouLuofu/2022020"
     },
@@ -20205,11 +18323,6 @@ var _monster_2 = {
             220220203,
             220220204
         ],
-        "AllSkills": [
-            202202001,
-            202202002,
-            202202003
-        ],
         "Csxylic": "SCTheXianzhouLuofu/2022020"
     },
     "202202004": {
@@ -20253,11 +18366,6 @@ var _monster_2 = {
         "Status": [
             220220203,
             220220204
-        ],
-        "AllSkills": [
-            202202001,
-            202202002,
-            202202003
         ],
         "Csxylic": "SCTheXianzhouLuofu/2022020"
     },
@@ -20303,11 +18411,6 @@ var _monster_2 = {
             220220203,
             220220204
         ],
-        "AllSkills": [
-            202202001,
-            202202002,
-            202202003
-        ],
         "Csxylic": "SCTheXianzhouLuofu/2022020"
     },
     "202202006": {
@@ -20351,11 +18454,6 @@ var _monster_2 = {
         "Status": [
             220220203,
             220220204
-        ],
-        "AllSkills": [
-            202202001,
-            202202002,
-            202202003
         ],
         "Csxylic": "SCTheXianzhouLuofu/2022020"
     },
@@ -20401,11 +18499,6 @@ var _monster_2 = {
             220220203,
             220220204
         ],
-        "AllSkills": [
-            202202001,
-            202202002,
-            202202003
-        ],
         "Csxylic": "SCTheXianzhouLuofu/2022020"
     },
     "202202008": {
@@ -20449,11 +18542,6 @@ var _monster_2 = {
         "Status": [
             220220203,
             220220204
-        ],
-        "AllSkills": [
-            202202001,
-            202202002,
-            202202003
         ],
         "Csxylic": "SCTheXianzhouLuofu/2022020"
     },
@@ -20499,11 +18587,6 @@ var _monster_2 = {
             220220203,
             220220204
         ],
-        "AllSkills": [
-            202202001,
-            202202002,
-            202202003
-        ],
         "Csxylic": "SCTheXianzhouLuofu/2022020"
     },
     "202204001": {
@@ -20543,10 +18626,6 @@ var _monster_2 = {
         "Camp": 2,
         "Icon": "mostericon/Monster_2022040.png",
         "Figure": "monsterfigure/Monster_2022040.png",
-        "AllSkills": [
-            202204001,
-            202204002
-        ],
         "Csxylic": "SCTheXianzhouLuofu/2022040"
     },
     "202204002": {
@@ -20586,10 +18665,6 @@ var _monster_2 = {
         "Camp": 2,
         "Icon": "mostericon/Monster_2022040.png",
         "Figure": "monsterfigure/Monster_2022040.png",
-        "AllSkills": [
-            202204001,
-            202204002
-        ],
         "Csxylic": "SCTheXianzhouLuofu/2022040"
     },
     "202204003": {
@@ -20629,10 +18704,6 @@ var _monster_2 = {
         "Camp": 2,
         "Icon": "mostericon/Monster_2022040.png",
         "Figure": "monsterfigure/Monster_2022040.png",
-        "AllSkills": [
-            202204001,
-            202204002
-        ],
         "Csxylic": "SCTheXianzhouLuofu/2022040"
     },
     "202204004": {
@@ -20672,10 +18743,6 @@ var _monster_2 = {
         "Camp": 2,
         "Icon": "mostericon/Monster_2022040.png",
         "Figure": "monsterfigure/Monster_2022040.png",
-        "AllSkills": [
-            202204001,
-            202204002
-        ],
         "Csxylic": "SCTheXianzhouLuofu/2022040"
     },
     "202205001": {
@@ -20723,10 +18790,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_2022050.png",
         "Status": [
             30020004
-        ],
-        "AllSkills": [
-            202205001,
-            202205002
         ],
         "Csxylic": "SCTheXianzhouLuofu/2022050"
     },
@@ -20776,10 +18839,6 @@ var _monster_2 = {
         "Status": [
             30020004
         ],
-        "AllSkills": [
-            202205001,
-            202205002
-        ],
         "Csxylic": "SCTheXianzhouLuofu/2022050"
     },
     "202205003": {
@@ -20827,10 +18886,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_2022050.png",
         "Status": [
             30020004
-        ],
-        "AllSkills": [
-            202205001,
-            202205002
         ],
         "Csxylic": "SCTheXianzhouLuofu/2022050"
     },
@@ -20880,10 +18935,6 @@ var _monster_2 = {
         "Status": [
             30020004
         ],
-        "AllSkills": [
-            202205001,
-            202205002
-        ],
         "Csxylic": "SCTheXianzhouLuofu/2022050"
     },
     "202206001": {
@@ -20922,9 +18973,6 @@ var _monster_2 = {
         "Camp": 2,
         "Icon": "mostericon/Monster_2022060.png",
         "Figure": "monsterfigure/Monster_2022060.png",
-        "AllSkills": [
-            202206001
-        ],
         "Csxylic": "SCTheXianzhouLuofu/2022060"
     },
     "202206002": {
@@ -20963,9 +19011,6 @@ var _monster_2 = {
         "Camp": 2,
         "Icon": "mostericon/Monster_2022060.png",
         "Figure": "monsterfigure/Monster_2022060.png",
-        "AllSkills": [
-            202206001
-        ],
         "Csxylic": "SCTheXianzhouLuofu/2022060"
     },
     "202206003": {
@@ -21004,9 +19049,6 @@ var _monster_2 = {
         "Camp": 2,
         "Icon": "mostericon/Monster_2022060.png",
         "Figure": "monsterfigure/Monster_2022060.png",
-        "AllSkills": [
-            202206001
-        ],
         "Csxylic": "SCTheXianzhouLuofu/2022060"
     },
     "202206004": {
@@ -21045,9 +19087,6 @@ var _monster_2 = {
         "Camp": 2,
         "Icon": "mostericon/Monster_2022060.png",
         "Figure": "monsterfigure/Monster_2022060.png",
-        "AllSkills": [
-            202206001
-        ],
         "Csxylic": "SCTheXianzhouLuofu/2022060"
     },
     "202206005": {
@@ -21086,9 +19125,6 @@ var _monster_2 = {
         "Camp": 2,
         "Icon": "mostericon/Monster_2022060.png",
         "Figure": "monsterfigure/Monster_2022060.png",
-        "AllSkills": [
-            202206001
-        ],
         "Csxylic": "SCTheXianzhouLuofu/2022060"
     },
     "202206006": {
@@ -21127,9 +19163,6 @@ var _monster_2 = {
         "Camp": 2,
         "Icon": "mostericon/Monster_2022060.png",
         "Figure": "monsterfigure/Monster_2022060.png",
-        "AllSkills": [
-            202206001
-        ],
         "Csxylic": "SCTheXianzhouLuofu/2022060"
     },
     "202207001": {
@@ -21170,9 +19203,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_2022070.png",
         "Status": [
             30020029
-        ],
-        "AllSkills": [
-            202207001
         ],
         "Csxylic": "SCNonCategorized/2022070"
     },
@@ -21215,9 +19245,6 @@ var _monster_2 = {
         "Status": [
             30020003,
             30020029
-        ],
-        "AllSkills": [
-            202207101
         ],
         "IsIllusion": 1
     },
@@ -21262,11 +19289,6 @@ var _monster_2 = {
         "Status": [
             220220801,
             220220802
-        ],
-        "AllSkills": [
-            202208001,
-            202208002,
-            202208003
         ],
         "Csxylic": "SCNonCategorized/2022080"
     },
@@ -21316,11 +19338,6 @@ var _monster_2 = {
             220220801,
             220220802
         ],
-        "AllSkills": [
-            202208101,
-            202208102,
-            202208103
-        ],
         "IsIllusion": 1
     },
     "202209101": {
@@ -21359,9 +19376,6 @@ var _monster_2 = {
         "Camp": 0,
         "Icon": "mostericon/Monster_2022090.png",
         "Figure": "monsterfigure/Monster_2022090.png",
-        "AllSkills": [
-            202209101
-        ],
         "IsIllusion": 1
     },
     "202210101": {
@@ -21403,10 +19417,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_2022100.png",
         "Status": [
             220221001
-        ],
-        "AllSkills": [
-            202210101,
-            202210102
         ],
         "IsIllusion": 1
     },
@@ -21451,11 +19461,6 @@ var _monster_2 = {
         "Status": [
             220221101
         ],
-        "AllSkills": [
-            202211001,
-            202211002,
-            202211003
-        ],
         "Csxylic": "SCTheXianzhouLuofu/2022110"
     },
     "202211002": {
@@ -21498,11 +19503,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_2022110.png",
         "Status": [
             220221101
-        ],
-        "AllSkills": [
-            202211001,
-            202211002,
-            202211003
         ],
         "Csxylic": "SCTheXianzhouLuofu/2022110"
     },
@@ -21547,11 +19547,6 @@ var _monster_2 = {
         "Status": [
             220221101
         ],
-        "AllSkills": [
-            202211001,
-            202211002,
-            202211003
-        ],
         "Csxylic": "SCTheXianzhouLuofu/2022110"
     },
     "202211004": {
@@ -21594,11 +19589,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_2022110.png",
         "Status": [
             220221101
-        ],
-        "AllSkills": [
-            202211001,
-            202211002,
-            202211003
         ],
         "Csxylic": "SCTheXianzhouLuofu/2022110"
     },
@@ -21649,13 +19639,6 @@ var _monster_2 = {
             220220101,
             220230101
         ],
-        "AllSkills": [
-            202301001,
-            202301002,
-            202301003,
-            202301004,
-            202301005
-        ],
         "Csxylic": "SCTheXianzhouLuofu/2023010"
     },
     "202301002": {
@@ -21705,13 +19688,6 @@ var _monster_2 = {
             220220101,
             220230101
         ],
-        "AllSkills": [
-            202301001,
-            202301002,
-            202301003,
-            202301004,
-            202301005
-        ],
         "Csxylic": "SCTheXianzhouLuofu/2023010"
     },
     "202301003": {
@@ -21757,13 +19733,6 @@ var _monster_2 = {
         "Status": [
             220220101,
             220230101
-        ],
-        "AllSkills": [
-            202301001,
-            202301002,
-            202301003,
-            202301004,
-            202301005
         ],
         "Csxylic": "SCTheXianzhouLuofu/2023010"
     },
@@ -21814,13 +19783,6 @@ var _monster_2 = {
             220220101,
             220230101
         ],
-        "AllSkills": [
-            202301001,
-            202301002,
-            202301003,
-            202301004,
-            202301005
-        ],
         "Csxylic": "SCTheXianzhouLuofu/2023010"
     },
     "202301005": {
@@ -21869,13 +19831,6 @@ var _monster_2 = {
         "Status": [
             220220101,
             220230101
-        ],
-        "AllSkills": [
-            202301001,
-            202301002,
-            202301003,
-            202301004,
-            202301005
         ],
         "Csxylic": "SCTheXianzhouLuofu/2023010"
     },
@@ -21926,13 +19881,6 @@ var _monster_2 = {
             220220101,
             220230101
         ],
-        "AllSkills": [
-            202301001,
-            202301002,
-            202301003,
-            202301004,
-            202301005
-        ],
         "Csxylic": "SCTheXianzhouLuofu/2023010"
     },
     "202301007": {
@@ -21978,13 +19926,6 @@ var _monster_2 = {
         "Status": [
             220220101,
             220230101
-        ],
-        "AllSkills": [
-            202301001,
-            202301002,
-            202301003,
-            202301004,
-            202301005
         ],
         "Csxylic": "SCTheXianzhouLuofu/2023010"
     },
@@ -22032,13 +19973,6 @@ var _monster_2 = {
             220220101,
             220230101
         ],
-        "AllSkills": [
-            202301001,
-            202301002,
-            202301003,
-            202301004,
-            202301005
-        ],
         "Csxylic": "SCTheXianzhouLuofu/2023010"
     },
     "202301009": {
@@ -22084,13 +20018,6 @@ var _monster_2 = {
         "Status": [
             220220101,
             220230101
-        ],
-        "AllSkills": [
-            202301001,
-            202301002,
-            202301003,
-            202301004,
-            202301005
         ],
         "Csxylic": "SCTheXianzhouLuofu/2023010"
     },
@@ -22138,13 +20065,6 @@ var _monster_2 = {
             220220101,
             220230101
         ],
-        "AllSkills": [
-            202301001,
-            202301002,
-            202301003,
-            202301004,
-            202301005
-        ],
         "Csxylic": "SCTheXianzhouLuofu/2023010"
     },
     "202301011": {
@@ -22191,13 +20111,6 @@ var _monster_2 = {
             220220101,
             220230101
         ],
-        "AllSkills": [
-            202301001,
-            202301002,
-            202301003,
-            202301004,
-            202301005
-        ],
         "Csxylic": "SCTheXianzhouLuofu/2023010"
     },
     "202301012": {
@@ -22243,13 +20156,6 @@ var _monster_2 = {
         "Status": [
             220220101,
             220230101
-        ],
-        "AllSkills": [
-            202301001,
-            202301002,
-            202301003,
-            202301004,
-            202301005
         ],
         "Csxylic": "SCTheXianzhouLuofu/2023010"
     },
@@ -22302,13 +20208,6 @@ var _monster_2 = {
         "Status": [
             220220101,
             220230101
-        ],
-        "AllSkills": [
-            202301101,
-            202301102,
-            202301103,
-            202301105,
-            202301106
         ],
         "IsBug": 1
     },
@@ -22366,11 +20265,6 @@ var _monster_2 = {
             220230204,
             220230205
         ],
-        "AllSkills": [
-            202302001,
-            202302003,
-            202302004
-        ],
         "Csxylic": "SCTheXianzhouLuofu/2023020"
     },
     "202302002": {
@@ -22423,11 +20317,6 @@ var _monster_2 = {
             220230201,
             220230204,
             220230205
-        ],
-        "AllSkills": [
-            202302001,
-            202302003,
-            202302004
         ],
         "Csxylic": "SCTheXianzhouLuofu/2023020"
     },
@@ -22482,11 +20371,6 @@ var _monster_2 = {
             220230204,
             220230205
         ],
-        "AllSkills": [
-            202302001,
-            202302003,
-            202302004
-        ],
         "Csxylic": "SCTheXianzhouLuofu/2023020"
     },
     "202302004": {
@@ -22539,11 +20423,6 @@ var _monster_2 = {
             220230201,
             220230204,
             220230205
-        ],
-        "AllSkills": [
-            202302001,
-            202302003,
-            202302004
         ],
         "Csxylic": "SCTheXianzhouLuofu/2023020"
     },
@@ -22598,11 +20477,6 @@ var _monster_2 = {
             220230204,
             220230205
         ],
-        "AllSkills": [
-            202302001,
-            202302003,
-            202302004
-        ],
         "Csxylic": "SCTheXianzhouLuofu/2023020"
     },
     "202302006": {
@@ -22655,11 +20529,6 @@ var _monster_2 = {
             220230201,
             220230204,
             220230205
-        ],
-        "AllSkills": [
-            202302001,
-            202302003,
-            202302004
         ],
         "Csxylic": "SCTheXianzhouLuofu/2023020"
     },
@@ -22717,11 +20586,6 @@ var _monster_2 = {
             220230204,
             220230205
         ],
-        "AllSkills": [
-            202302001,
-            202302003,
-            202302004
-        ],
         "Csxylic": "SCTheXianzhouLuofu/2023020"
     },
     "202302008": {
@@ -22778,11 +20642,6 @@ var _monster_2 = {
             220230204,
             220230205
         ],
-        "AllSkills": [
-            202302001,
-            202302003,
-            202302004
-        ],
         "Csxylic": "SCTheXianzhouLuofu/2023020"
     },
     "202303001": {
@@ -22829,13 +20688,6 @@ var _monster_2 = {
             30020003,
             30020030,
             280030603
-        ],
-        "AllSkills": [
-            202303001,
-            202303002,
-            202303003,
-            202303004,
-            202303005
         ],
         "Csxylic": "SCTheXianzhouLuofu/2023030"
     },
@@ -22887,13 +20739,6 @@ var _monster_2 = {
             30020030,
             280030603
         ],
-        "AllSkills": [
-            202303001,
-            202303002,
-            202303003,
-            202303004,
-            202303005
-        ],
         "Csxylic": "SCTheXianzhouLuofu/2023030"
     },
     "202303003": {
@@ -22940,13 +20785,6 @@ var _monster_2 = {
             30020003,
             30020030,
             280030603
-        ],
-        "AllSkills": [
-            202303001,
-            202303002,
-            202303003,
-            202303004,
-            202303005
         ],
         "Csxylic": "SCTheXianzhouLuofu/2023030"
     },
@@ -22995,13 +20833,6 @@ var _monster_2 = {
             30020030,
             280030603
         ],
-        "AllSkills": [
-            202303001,
-            202303002,
-            202303003,
-            202303004,
-            202303005
-        ],
         "Csxylic": "SCTheXianzhouLuofu/2023030"
     },
     "202303005": {
@@ -23048,13 +20879,6 @@ var _monster_2 = {
             30020003,
             30020030,
             280030603
-        ],
-        "AllSkills": [
-            202303001,
-            202303002,
-            202303003,
-            202303004,
-            202303005
         ],
         "Csxylic": "SCTheXianzhouLuofu/2023030"
     },
@@ -23103,13 +20927,6 @@ var _monster_2 = {
             30020030,
             280030603
         ],
-        "AllSkills": [
-            202303001,
-            202303002,
-            202303003,
-            202303004,
-            202303005
-        ],
         "Csxylic": "SCTheXianzhouLuofu/2023030"
     },
     "202303007": {
@@ -23157,13 +20974,6 @@ var _monster_2 = {
             30020030,
             280030603
         ],
-        "AllSkills": [
-            202303001,
-            202303002,
-            202303003,
-            202303004,
-            202303005
-        ],
         "Csxylic": "SCTheXianzhouLuofu/2023030"
     },
     "202303008": {
@@ -23210,13 +21020,6 @@ var _monster_2 = {
             30020003,
             30020030,
             280030603
-        ],
-        "AllSkills": [
-            202303001,
-            202303002,
-            202303003,
-            202303004,
-            202303005
         ],
         "Csxylic": "SCTheXianzhouLuofu/2023030"
     },
@@ -23268,13 +21071,6 @@ var _monster_2 = {
             30020030,
             280030603
         ],
-        "AllSkills": [
-            202303001,
-            202303002,
-            202303003,
-            202303004,
-            202303005
-        ],
         "Csxylic": "SCTheXianzhouLuofu/2023030"
     },
     "202303010": {
@@ -23325,13 +21121,6 @@ var _monster_2 = {
             30020030,
             280030603
         ],
-        "AllSkills": [
-            202303001,
-            202303002,
-            202303003,
-            202303004,
-            202303005
-        ],
         "Csxylic": "SCTheXianzhouLuofu/2023030"
     },
     "202303011": {
@@ -23378,13 +21167,6 @@ var _monster_2 = {
             30020003,
             30020030,
             280030603
-        ],
-        "AllSkills": [
-            202303001,
-            202303002,
-            202303003,
-            202303004,
-            202303005
         ],
         "Csxylic": "SCTheXianzhouLuofu/2023030"
     },
@@ -23455,16 +21237,6 @@ var _monster_2 = {
             220221001,
             220240101
         ],
-        "AllSkills": [
-            202401001,
-            202401002,
-            202401005,
-            202401006,
-            202401003,
-            202401004,
-            202401007,
-            202401008
-        ],
         "Csxylic": "SCTheXianzhouLuofu/2024010"
     },
     "202401002": {
@@ -23533,16 +21305,6 @@ var _monster_2 = {
         "Status": [
             220221001,
             220240101
-        ],
-        "AllSkills": [
-            202401001,
-            202401002,
-            202401005,
-            202401006,
-            202401003,
-            202401004,
-            202401007,
-            202401008
         ],
         "Csxylic": "SCTheXianzhouLuofu/2024010"
     },
@@ -23617,16 +21379,6 @@ var _monster_2 = {
             220221001,
             220240101
         ],
-        "AllSkills": [
-            202401001,
-            202401002,
-            202401005,
-            202401006,
-            202401003,
-            202401004,
-            202401007,
-            202401008
-        ],
         "Csxylic": "SCTheXianzhouLuofu/2024010"
     },
     "202401006": {
@@ -23699,16 +21451,6 @@ var _monster_2 = {
         "Status": [
             220221001,
             220240101
-        ],
-        "AllSkills": [
-            202401001,
-            202401002,
-            202401005,
-            202401006,
-            202401003,
-            202401004,
-            202401007,
-            202401008
         ],
         "Csxylic": "SCTheXianzhouLuofu/2024010"
     },
@@ -23797,18 +21539,6 @@ var _monster_2 = {
             220240111,
             220240112
         ],
-        "AllSkills": [
-            202401205,
-            202401206,
-            202401210,
-            202401211,
-            202401214,
-            202401209,
-            202401212,
-            202401207,
-            202401208,
-            202401213
-        ],
         "IsComplete": 1
     },
     "202401401": {
@@ -23863,17 +21593,7 @@ var _monster_2 = {
         "Rank": "LittleBoss",
         "Camp": 0,
         "Icon": "mostericon/Monster_2024010.png",
-        "Figure": "monsterfigure/Monster_2024010.png",
-        "AllSkills": [
-            202401401,
-            202401402,
-            202401403,
-            202401404,
-            202401405,
-            202401406,
-            202401407,
-            202401408
-        ]
+        "Figure": "monsterfigure/Monster_2024010.png"
     },
     "202401403": {
         "_id": 202401403,
@@ -23931,17 +21651,7 @@ var _monster_2 = {
         "Rank": "LittleBoss",
         "Camp": 0,
         "Icon": "mostericon/Monster_2024010.png",
-        "Figure": "monsterfigure/Monster_2024010.png",
-        "AllSkills": [
-            202401401,
-            202401402,
-            202401403,
-            202401404,
-            202401405,
-            202401406,
-            202401407,
-            202401408
-        ]
+        "Figure": "monsterfigure/Monster_2024010.png"
     },
     "202401404": {
         "_id": 202401404,
@@ -23999,17 +21709,7 @@ var _monster_2 = {
         "Rank": "LittleBoss",
         "Camp": 0,
         "Icon": "mostericon/Monster_2024010.png",
-        "Figure": "monsterfigure/Monster_2024010.png",
-        "AllSkills": [
-            202401401,
-            202401402,
-            202401403,
-            202401404,
-            202401405,
-            202401406,
-            202401407,
-            202401408
-        ]
+        "Figure": "monsterfigure/Monster_2024010.png"
     },
     "202402001": {
         "_id": 202402001,
@@ -24046,11 +21746,6 @@ var _monster_2 = {
         "Camp": 2,
         "Icon": "mostericon/Monster_2024020.png",
         "Figure": "monsterfigure/Monster_2024020.png",
-        "AllSkills": [
-            202402001,
-            202402002,
-            202402003
-        ],
         "Csxylic": "SCTheXianzhouLuofu/2024020"
     },
     "202402002": {
@@ -24085,11 +21780,6 @@ var _monster_2 = {
         "Camp": 2,
         "Icon": "mostericon/Monster_2024020.png",
         "Figure": "monsterfigure/Monster_2024020.png",
-        "AllSkills": [
-            202402001,
-            202402002,
-            202402003
-        ],
         "Csxylic": "SCTheXianzhouLuofu/2024020"
     },
     "202402003": {
@@ -24124,11 +21814,6 @@ var _monster_2 = {
         "Camp": 2,
         "Icon": "mostericon/Monster_2024020.png",
         "Figure": "monsterfigure/Monster_2024020.png",
-        "AllSkills": [
-            202402001,
-            202402002,
-            202402003
-        ],
         "Csxylic": "SCTheXianzhouLuofu/2024020"
     },
     "202402004": {
@@ -24163,11 +21848,6 @@ var _monster_2 = {
         "Camp": 2,
         "Icon": "mostericon/Monster_2024020.png",
         "Figure": "monsterfigure/Monster_2024020.png",
-        "AllSkills": [
-            202402001,
-            202402002,
-            202402003
-        ],
         "Csxylic": "SCTheXianzhouLuofu/2024020"
     },
     "202402005": {
@@ -24202,11 +21882,6 @@ var _monster_2 = {
         "Camp": 2,
         "Icon": "mostericon/Monster_2024020.png",
         "Figure": "monsterfigure/Monster_2024020.png",
-        "AllSkills": [
-            202402001,
-            202402002,
-            202402003
-        ],
         "Csxylic": "SCTheXianzhouLuofu/2024020"
     },
     "202402006": {
@@ -24244,11 +21919,6 @@ var _monster_2 = {
         "Camp": 2,
         "Icon": "mostericon/Monster_2024020.png",
         "Figure": "monsterfigure/Monster_2024020.png",
-        "AllSkills": [
-            202402001,
-            202402002,
-            202402003
-        ],
         "Csxylic": "SCTheXianzhouLuofu/2024020"
     },
     "300101001": {
@@ -24289,9 +21959,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_3001010.png",
         "Status": [
             230010101
-        ],
-        "AllSkills": [
-            300101001
         ],
         "Csxylic": "SCDreamjoltTroupe/3001010"
     },
@@ -24337,9 +22004,6 @@ var _monster_2 = {
         "Status": [
             230010101
         ],
-        "AllSkills": [
-            300101001
-        ],
         "Csxylic": "SCDreamjoltTroupe/3001010"
     },
     "300101003": {
@@ -24383,9 +22047,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_3001010.png",
         "Status": [
             230010101
-        ],
-        "AllSkills": [
-            300101001
         ],
         "Csxylic": "SCDreamjoltTroupe/3001010"
     },
@@ -24431,9 +22092,6 @@ var _monster_2 = {
         "Status": [
             230010101
         ],
-        "AllSkills": [
-            300101001
-        ],
         "Csxylic": "SCDreamjoltTroupe/3001010"
     },
     "300102001": {
@@ -24472,9 +22130,6 @@ var _monster_2 = {
         "Camp": 10,
         "Icon": "mostericon/Monster_3001020.png",
         "Figure": "monsterfigure/Monster_3001020.png",
-        "AllSkills": [
-            300102001
-        ],
         "Csxylic": "SCDreamjoltTroupe/3001020"
     },
     "300102002": {
@@ -24513,9 +22168,6 @@ var _monster_2 = {
         "Camp": 10,
         "Icon": "mostericon/Monster_3001020.png",
         "Figure": "monsterfigure/Monster_3001020.png",
-        "AllSkills": [
-            300102001
-        ],
         "Csxylic": "SCDreamjoltTroupe/3001020"
     },
     "300102003": {
@@ -24554,9 +22206,6 @@ var _monster_2 = {
         "Camp": 10,
         "Icon": "mostericon/Monster_3001020.png",
         "Figure": "monsterfigure/Monster_3001020.png",
-        "AllSkills": [
-            300102001
-        ],
         "Csxylic": "SCDreamjoltTroupe/3001020"
     },
     "300102004": {
@@ -24595,9 +22244,6 @@ var _monster_2 = {
         "Camp": 10,
         "Icon": "mostericon/Monster_3001020.png",
         "Figure": "monsterfigure/Monster_3001020.png",
-        "AllSkills": [
-            300102001
-        ],
         "Csxylic": "SCDreamjoltTroupe/3001020"
     },
     "300201001": {
@@ -24648,12 +22294,6 @@ var _monster_2 = {
         "Status": [
             230020101,
             230020102
-        ],
-        "AllSkills": [
-            300201001,
-            300201002,
-            300201003,
-            300201004
         ],
         "Csxylic": "SCDreamjoltTroupe/3002010"
     },
@@ -24706,12 +22346,6 @@ var _monster_2 = {
             230020101,
             230020102
         ],
-        "AllSkills": [
-            300201001,
-            300201002,
-            300201003,
-            300201004
-        ],
         "Csxylic": "SCDreamjoltTroupe/3002010"
     },
     "300201003": {
@@ -24756,12 +22390,6 @@ var _monster_2 = {
         "Status": [
             230020101,
             230020102
-        ],
-        "AllSkills": [
-            300201001,
-            300201002,
-            300201003,
-            300201004
         ],
         "Csxylic": "SCDreamjoltTroupe/3002010"
     },
@@ -24808,12 +22436,6 @@ var _monster_2 = {
             230020101,
             230020102
         ],
-        "AllSkills": [
-            300201001,
-            300201002,
-            300201003,
-            300201004
-        ],
         "Csxylic": "SCDreamjoltTroupe/3002010"
     },
     "300203001": {
@@ -24857,11 +22479,6 @@ var _monster_2 = {
         "Status": [
             230020301
         ],
-        "AllSkills": [
-            300203001,
-            300203002,
-            300203003
-        ],
         "Csxylic": "SCDreamjoltTroupe/3002030"
     },
     "300203002": {
@@ -24904,11 +22521,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_3002030.png",
         "Status": [
             230020301
-        ],
-        "AllSkills": [
-            300203001,
-            300203002,
-            300203003
         ],
         "Csxylic": "SCDreamjoltTroupe/3002030"
     },
@@ -24956,11 +22568,6 @@ var _monster_2 = {
         "Status": [
             230020301
         ],
-        "AllSkills": [
-            300203001,
-            300203002,
-            300203003
-        ],
         "Csxylic": "SCDreamjoltTroupe/3002030"
     },
     "300203004": {
@@ -25003,11 +22610,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_3002030.png",
         "Status": [
             230020301
-        ],
-        "AllSkills": [
-            300203001,
-            300203002,
-            300203003
         ],
         "Csxylic": "SCDreamjoltTroupe/3002030"
     },
@@ -25052,11 +22654,6 @@ var _monster_2 = {
         "Status": [
             230020301
         ],
-        "AllSkills": [
-            300203001,
-            300203002,
-            300203003
-        ],
         "Csxylic": "SCDreamjoltTroupe/3002030"
     },
     "300203006": {
@@ -25100,11 +22697,6 @@ var _monster_2 = {
         "Status": [
             230020301
         ],
-        "AllSkills": [
-            300203001,
-            300203002,
-            300203003
-        ],
         "Csxylic": "SCDreamjoltTroupe/3002030"
     },
     "300204001": {
@@ -25144,12 +22736,7 @@ var _monster_2 = {
         "Rank": "MinionLv2",
         "Camp": 10,
         "Icon": "mostericon/Monster_3002040.png",
-        "Figure": "monsterfigure/Monster_3002040.png",
-        "AllSkills": [
-            300204001,
-            300204002,
-            300204003
-        ]
+        "Figure": "monsterfigure/Monster_3002040.png"
     },
     "300205002": {
         "_id": 300205002,
@@ -25183,11 +22770,6 @@ var _monster_2 = {
         "Camp": 7,
         "Icon": "mostericon/Monster_3002050.png",
         "Figure": "monsterfigure/Monster_3002050.png",
-        "AllSkills": [
-            300205001,
-            300205002,
-            300205003
-        ],
         "Csxylic": "SCCosmos/3002050"
     },
     "300301001": {
@@ -25235,15 +22817,6 @@ var _monster_2 = {
         "Status": [
             230030104,
             230030105
-        ],
-        "AllSkills": [
-            300301001,
-            300301002,
-            300301003,
-            300301004,
-            300301005,
-            300301006,
-            300301007
         ],
         "Csxylic": "SCDreamjoltTroupe/3003010"
     },
@@ -25296,15 +22869,6 @@ var _monster_2 = {
             230030104,
             230030105
         ],
-        "AllSkills": [
-            300301001,
-            300301002,
-            300301003,
-            300301004,
-            300301005,
-            300301006,
-            300301007
-        ],
         "Csxylic": "SCDreamjoltTroupe/3003010"
     },
     "300301003": {
@@ -25355,15 +22919,6 @@ var _monster_2 = {
         "Status": [
             230030104,
             230030105
-        ],
-        "AllSkills": [
-            300301001,
-            300301002,
-            300301003,
-            300301004,
-            300301005,
-            300301006,
-            300301007
         ],
         "Csxylic": "SCDreamjoltTroupe/3003010"
     },
@@ -25416,15 +22971,6 @@ var _monster_2 = {
             230030104,
             230030105
         ],
-        "AllSkills": [
-            300301001,
-            300301002,
-            300301003,
-            300301004,
-            300301005,
-            300301006,
-            300301007
-        ],
         "Csxylic": "SCDreamjoltTroupe/3003010"
     },
     "300301101": {
@@ -25467,15 +23013,6 @@ var _monster_2 = {
         "Status": [
             230030104,
             230030105
-        ],
-        "AllSkills": [
-            300301101,
-            300301102,
-            300301103,
-            300301104,
-            300301105,
-            300301106,
-            300301107
         ]
     },
     "300302001": {
@@ -25517,12 +23054,6 @@ var _monster_2 = {
         "Camp": 10,
         "Icon": "mostericon/Monster_3003020.png",
         "Figure": "monsterfigure/Monster_3003020.png",
-        "AllSkills": [
-            300302001,
-            300302002,
-            300302003,
-            300302004
-        ],
         "Csxylic": "SCDreamjoltTroupe/3003020"
     },
     "300302002": {
@@ -25568,12 +23099,6 @@ var _monster_2 = {
         "Camp": 10,
         "Icon": "mostericon/Monster_3003020.png",
         "Figure": "monsterfigure/Monster_3003020.png",
-        "AllSkills": [
-            300302001,
-            300302002,
-            300302003,
-            300302004
-        ],
         "Csxylic": "SCDreamjoltTroupe/3003020"
     },
     "300302003": {
@@ -25618,12 +23143,6 @@ var _monster_2 = {
         "Camp": 10,
         "Icon": "mostericon/Monster_3003020.png",
         "Figure": "monsterfigure/Monster_3003020.png",
-        "AllSkills": [
-            300302001,
-            300302002,
-            300302003,
-            300302004
-        ],
         "Csxylic": "SCDreamjoltTroupe/3003020"
     },
     "300305001": {
@@ -25675,13 +23194,7 @@ var _monster_2 = {
         "Rank": "Elite",
         "Camp": 10,
         "Icon": "mostericon/Monster_3003050.png",
-        "Figure": "monsterfigure/Monster_3003050.png",
-        "AllSkills": [
-            300305001,
-            300305002,
-            300305004,
-            300305005
-        ]
+        "Figure": "monsterfigure/Monster_3003050.png"
     },
     "300401001": {
         "_id": 300401001,
@@ -25720,14 +23233,7 @@ var _monster_2 = {
         "Rank": "LittleBoss",
         "Camp": 10,
         "Icon": "mostericon/BattleEvent_Marionette.png",
-        "Figure": "monsterfigure/Monster_Marionette.png",
-        "AllSkills": [
-            300401001,
-            300401002,
-            300401003,
-            300401004,
-            300401005
-        ]
+        "Figure": "monsterfigure/Monster_Marionette.png"
     },
     "301201001": {
         "_id": 301201001,
@@ -25770,10 +23276,7 @@ var _monster_2 = {
         "Rank": "MinionLv2",
         "Camp": 11,
         "Icon": "mostericon/Monster_3012010.png",
-        "Figure": "monsterfigure/Monster_3012010.png",
-        "AllSkills": [
-            301201001
-        ]
+        "Figure": "monsterfigure/Monster_3012010.png"
     },
     "301202001": {
         "_id": 301202001,
@@ -25814,10 +23317,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_3012020.png",
         "Status": [
             230120201
-        ],
-        "AllSkills": [
-            301202001,
-            301202002
         ],
         "Csxylic": "SCMemoryZoneMeme/3012020"
     },
@@ -25866,13 +23365,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_3013010.png",
         "Status": [
             230130101
-        ],
-        "AllSkills": [
-            301301001,
-            301301002,
-            301301003,
-            301301004,
-            301301005
         ]
     },
     "301402001": {
@@ -25943,16 +23435,6 @@ var _monster_2 = {
             230140202,
             230140204,
             230140207
-        ],
-        "AllSkills": [
-            301402001,
-            301402002,
-            301402003,
-            301402004,
-            301402005,
-            301402009,
-            301402006,
-            301402007
         ],
         "Csxylic": "SCMemoryZoneMeme/3014020"
     },
@@ -26025,16 +23507,6 @@ var _monster_2 = {
             230140204,
             230140207
         ],
-        "AllSkills": [
-            301402001,
-            301402002,
-            301402003,
-            301402004,
-            301402005,
-            301402009,
-            301402006,
-            301402007
-        ],
         "Csxylic": "SCMemoryZoneMeme/3014020"
     },
     "301402003": {
@@ -26105,16 +23577,6 @@ var _monster_2 = {
             230140202,
             230140204,
             230140207
-        ],
-        "AllSkills": [
-            301402001,
-            301402002,
-            301402003,
-            301402004,
-            301402005,
-            301402009,
-            301402006,
-            301402007
         ],
         "Csxylic": "SCMemoryZoneMeme/3014020"
     },
@@ -26191,16 +23653,6 @@ var _monster_2 = {
             230140204,
             230140207
         ],
-        "AllSkills": [
-            301402001,
-            301402002,
-            301402003,
-            301402004,
-            301402005,
-            301402009,
-            301402006,
-            301402007
-        ],
         "Csxylic": "SCMemoryZoneMeme/3014020"
     },
     "301402005": {
@@ -26271,16 +23723,6 @@ var _monster_2 = {
             230140202,
             230140204,
             230140207
-        ],
-        "AllSkills": [
-            301402001,
-            301402002,
-            301402003,
-            301402004,
-            301402005,
-            301402009,
-            301402006,
-            301402007
         ],
         "Csxylic": "SCMemoryZoneMeme/3014020"
     },
@@ -26364,16 +23806,6 @@ var _monster_2 = {
         "Camp": 0,
         "Icon": "mostericon/Monster_3014020.png",
         "Figure": "monsterfigure/Monster_3014020.png",
-        "AllSkills": [
-            301402201,
-            301402202,
-            301402203,
-            301402204,
-            301402205,
-            301402209,
-            301402206,
-            301402207
-        ],
         "IsComplete": 1
     },
     "302102001": {
@@ -26416,10 +23848,6 @@ var _monster_2 = {
         "Status": [
             230240102
         ],
-        "AllSkills": [
-            302102001,
-            302102002
-        ],
         "Csxylic": "SCNonCategorized/3021020"
     },
     "302103001": {
@@ -26459,10 +23887,6 @@ var _monster_2 = {
         "Camp": 0,
         "Icon": "mostericon/Monster_3021030.png",
         "Figure": "monsterfigure/Monster_3021030.png",
-        "AllSkills": [
-            302103001,
-            302103002
-        ],
         "Csxylic": "SCNonCategorized/3021030"
     },
     "302104001": {
@@ -26504,10 +23928,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_3021040.png",
         "Status": [
             220230203
-        ],
-        "AllSkills": [
-            302104001,
-            302104002
         ],
         "Csxylic": "SCNonCategorized/3021040"
     },
@@ -26574,13 +23994,6 @@ var _monster_2 = {
         "Status": [
             230240101
         ],
-        "AllSkills": [
-            302401001,
-            302401002,
-            302401003,
-            302401004,
-            302401005
-        ],
         "Csxylic": "SCCosmos/3024010"
     },
     "302401002": {
@@ -26645,13 +24058,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_3024010.png",
         "Status": [
             230240101
-        ],
-        "AllSkills": [
-            302401001,
-            302401002,
-            302401003,
-            302401004,
-            302401005
         ],
         "Csxylic": "SCCosmos/3024010"
     },
@@ -26718,13 +24124,6 @@ var _monster_2 = {
         "Status": [
             230240101
         ],
-        "AllSkills": [
-            302401001,
-            302401002,
-            302401003,
-            302401004,
-            302401005
-        ],
         "Csxylic": "SCCosmos/3024010"
     },
     "302401004": {
@@ -26789,13 +24188,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_3024010.png",
         "Status": [
             230240101
-        ],
-        "AllSkills": [
-            302401001,
-            302401002,
-            302401003,
-            302401004,
-            302401005
         ],
         "Csxylic": "SCCosmos/3024010"
     },
@@ -26866,13 +24258,6 @@ var _monster_2 = {
         "Status": [
             230240101
         ],
-        "AllSkills": [
-            302401001,
-            302401002,
-            302401003,
-            302401004,
-            302401005
-        ],
         "Csxylic": "SCCosmos/3024010"
     },
     "302401008": {
@@ -26941,13 +24326,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_3024010.png",
         "Status": [
             230240101
-        ],
-        "AllSkills": [
-            302401001,
-            302401002,
-            302401003,
-            302401004,
-            302401005
         ],
         "Csxylic": "SCCosmos/3024010"
     },
@@ -27026,16 +24404,6 @@ var _monster_2 = {
         "Camp": 0,
         "Icon": "mostericon/Monster_3024010.png",
         "Figure": "monsterfigure/Monster_3024010.png",
-        "AllSkills": [
-            302401101,
-            302401102,
-            302401103,
-            302401104,
-            302401105,
-            302401110,
-            302401106,
-            302401108
-        ],
         "IsComplete": 1
     },
     "302401201": {
@@ -27086,14 +24454,7 @@ var _monster_2 = {
         "Rank": "LittleBoss",
         "Camp": 0,
         "Icon": "mostericon/Monster_3024010.png",
-        "Figure": "monsterfigure/Monster_3024010.png",
-        "AllSkills": [
-            302401201,
-            302401202,
-            302401203,
-            302401204,
-            302401205
-        ]
+        "Figure": "monsterfigure/Monster_3024010.png"
     },
     "302401202": {
         "_id": 302401202,
@@ -27147,14 +24508,7 @@ var _monster_2 = {
         "Rank": "LittleBoss",
         "Camp": 0,
         "Icon": "mostericon/Monster_3024010.png",
-        "Figure": "monsterfigure/Monster_3024010.png",
-        "AllSkills": [
-            302401201,
-            302401202,
-            302401203,
-            302401204,
-            302401205
-        ]
+        "Figure": "monsterfigure/Monster_3024010.png"
     },
     "302402001": {
         "_id": 302402001,
@@ -27206,15 +24560,6 @@ var _monster_2 = {
             230240202,
             230240203,
             230240204
-        ],
-        "AllSkills": [
-            302402001,
-            302402002,
-            302402003,
-            302402004,
-            302402005,
-            302402006,
-            302402007
         ],
         "Csxylic": "SCStellaronHunters/3024020"
     },
@@ -27268,15 +24613,6 @@ var _monster_2 = {
             230240202,
             230240203,
             230240204
-        ],
-        "AllSkills": [
-            302402001,
-            302402002,
-            302402003,
-            302402004,
-            302402005,
-            302402006,
-            302402007
         ],
         "Csxylic": "SCStellaronHunters/3024020"
     },
@@ -27341,16 +24677,7 @@ var _monster_2 = {
         "Rank": "LittleBoss",
         "Camp": 0,
         "Icon": "mostericon/Monster_3024020.png",
-        "Figure": "monsterfigure/Monster_3024020.png",
-        "AllSkills": [
-            302402201,
-            302402202,
-            302402203,
-            302402204,
-            302402205,
-            302402206,
-            302402207
-        ]
+        "Figure": "monsterfigure/Monster_3024020.png"
     },
     "302501001": {
         "_id": 302501001,
@@ -27424,20 +24751,7 @@ var _monster_2 = {
         "Rank": "BigBoss",
         "Camp": 5,
         "Icon": "mostericon/Monster_3025010.png",
-        "Figure": "monsterfigure/Monster_3025010.png",
-        "AllSkills": [
-            302501001,
-            302501002,
-            302501003,
-            302501004,
-            302501006,
-            302501014,
-            302501005,
-            302501008,
-            302501009,
-            302501011,
-            302501012
-        ]
+        "Figure": "monsterfigure/Monster_3025010.png"
     },
     "800101001": {
         "_id": 800101001,
@@ -27478,9 +24792,6 @@ var _monster_2 = {
         "Camp": 3,
         "Icon": "mostericon/Monster_9001020.png",
         "Figure": "monsterfigure/Monster_8001010.png",
-        "AllSkills": [
-            800101001
-        ],
         "Csxylic": "SCFragmentumMonsters/8001010"
     },
     "800101002": {
@@ -27525,9 +24836,6 @@ var _monster_2 = {
         "Camp": 3,
         "Icon": "mostericon/Monster_9001020.png",
         "Figure": "monsterfigure/Monster_8001010.png",
-        "AllSkills": [
-            800101001
-        ],
         "Csxylic": "SCFragmentumMonsters/8001010"
     },
     "800101003": {
@@ -27569,9 +24877,6 @@ var _monster_2 = {
         "Camp": 3,
         "Icon": "mostericon/Monster_9001020.png",
         "Figure": "monsterfigure/Monster_8001010.png",
-        "AllSkills": [
-            800101001
-        ],
         "Csxylic": "SCFragmentumMonsters/8001010"
     },
     "800101004": {
@@ -27616,9 +24921,6 @@ var _monster_2 = {
         "Camp": 3,
         "Icon": "mostericon/Monster_9001020.png",
         "Figure": "monsterfigure/Monster_8001010.png",
-        "AllSkills": [
-            800101001
-        ],
         "Csxylic": "SCFragmentumMonsters/8001010"
     },
     "800101005": {
@@ -27663,9 +24965,6 @@ var _monster_2 = {
         "Camp": 3,
         "Icon": "mostericon/Monster_9001020.png",
         "Figure": "monsterfigure/Monster_8001010.png",
-        "AllSkills": [
-            800101001
-        ],
         "Csxylic": "SCFragmentumMonsters/8001010"
     },
     "800101006": {
@@ -27710,9 +25009,6 @@ var _monster_2 = {
         "Camp": 3,
         "Icon": "mostericon/Monster_9001020.png",
         "Figure": "monsterfigure/Monster_8001010.png",
-        "AllSkills": [
-            800101001
-        ],
         "Csxylic": "SCFragmentumMonsters/8001010"
     },
     "800101007": {
@@ -27757,9 +25053,6 @@ var _monster_2 = {
         "Camp": 3,
         "Icon": "mostericon/Monster_9001020.png",
         "Figure": "monsterfigure/Monster_8001010.png",
-        "AllSkills": [
-            800101001
-        ],
         "Csxylic": "SCFragmentumMonsters/8001010"
     },
     "800101008": {
@@ -27801,9 +25094,6 @@ var _monster_2 = {
         "Camp": 3,
         "Icon": "mostericon/Monster_9001020.png",
         "Figure": "monsterfigure/Monster_8001010.png",
-        "AllSkills": [
-            800101001
-        ],
         "Csxylic": "SCFragmentumMonsters/8001010"
     },
     "800101009": {
@@ -27845,9 +25135,6 @@ var _monster_2 = {
         "Camp": 3,
         "Icon": "mostericon/Monster_9001020.png",
         "Figure": "monsterfigure/Monster_8001010.png",
-        "AllSkills": [
-            800101001
-        ],
         "Csxylic": "SCFragmentumMonsters/8001010"
     },
     "800101010": {
@@ -27889,9 +25176,6 @@ var _monster_2 = {
         "Camp": 3,
         "Icon": "mostericon/Monster_9001020.png",
         "Figure": "monsterfigure/Monster_8001010.png",
-        "AllSkills": [
-            800101001
-        ],
         "Csxylic": "SCFragmentumMonsters/8001010"
     },
     "800101011": {
@@ -27933,9 +25217,6 @@ var _monster_2 = {
         "Camp": 3,
         "Icon": "mostericon/Monster_9001020.png",
         "Figure": "monsterfigure/Monster_8001010.png",
-        "AllSkills": [
-            800101001
-        ],
         "Csxylic": "SCFragmentumMonsters/8001010"
     },
     "800101012": {
@@ -27977,9 +25258,6 @@ var _monster_2 = {
         "Camp": 3,
         "Icon": "mostericon/Monster_9001020.png",
         "Figure": "monsterfigure/Monster_8001010.png",
-        "AllSkills": [
-            800101001
-        ],
         "Csxylic": "SCFragmentumMonsters/8001010"
     },
     "800101013": {
@@ -28021,9 +25299,6 @@ var _monster_2 = {
         "Camp": 3,
         "Icon": "mostericon/Monster_9001020.png",
         "Figure": "monsterfigure/Monster_8001010.png",
-        "AllSkills": [
-            800101001
-        ],
         "Csxylic": "SCFragmentumMonsters/8001010"
     },
     "800101014": {
@@ -28068,9 +25343,6 @@ var _monster_2 = {
         "Camp": 3,
         "Icon": "mostericon/Monster_9001020.png",
         "Figure": "monsterfigure/Monster_8001010.png",
-        "AllSkills": [
-            800101001
-        ],
         "Csxylic": "SCFragmentumMonsters/8001010"
     },
     "800101015": {
@@ -28112,9 +25384,6 @@ var _monster_2 = {
         "Camp": 3,
         "Icon": "mostericon/Monster_9001020.png",
         "Figure": "monsterfigure/Monster_8001010.png",
-        "AllSkills": [
-            800101001
-        ],
         "Csxylic": "SCFragmentumMonsters/8001010"
     },
     "800101016": {
@@ -28156,9 +25425,6 @@ var _monster_2 = {
         "Camp": 3,
         "Icon": "mostericon/Monster_9001020.png",
         "Figure": "monsterfigure/Monster_8001010.png",
-        "AllSkills": [
-            800101001
-        ],
         "Csxylic": "SCFragmentumMonsters/8001010"
     },
     "800101017": {
@@ -28200,9 +25466,6 @@ var _monster_2 = {
         "Camp": 3,
         "Icon": "mostericon/Monster_9001020.png",
         "Figure": "monsterfigure/Monster_8001010.png",
-        "AllSkills": [
-            800101001
-        ],
         "Csxylic": "SCFragmentumMonsters/8001010"
     },
     "800101018": {
@@ -28244,9 +25507,6 @@ var _monster_2 = {
         "Camp": 3,
         "Icon": "mostericon/Monster_9001020.png",
         "Figure": "monsterfigure/Monster_8001010.png",
-        "AllSkills": [
-            800101001
-        ],
         "Csxylic": "SCFragmentumMonsters/8001010"
     },
     "800102001": {
@@ -28288,9 +25548,6 @@ var _monster_2 = {
         "Camp": 3,
         "Icon": "mostericon/Monster_9001030.png",
         "Figure": "monsterfigure/Monster_8001020.png",
-        "AllSkills": [
-            800102001
-        ],
         "Csxylic": "SCFragmentumMonsters/8001020"
     },
     "800102002": {
@@ -28335,9 +25592,6 @@ var _monster_2 = {
         "Camp": 3,
         "Icon": "mostericon/Monster_9001030.png",
         "Figure": "monsterfigure/Monster_8001020.png",
-        "AllSkills": [
-            800102001
-        ],
         "Csxylic": "SCFragmentumMonsters/8001020"
     },
     "800102003": {
@@ -28382,9 +25636,6 @@ var _monster_2 = {
         "Camp": 3,
         "Icon": "mostericon/Monster_9001030.png",
         "Figure": "monsterfigure/Monster_8001020.png",
-        "AllSkills": [
-            800102001
-        ],
         "Csxylic": "SCFragmentumMonsters/8001020"
     },
     "800102004": {
@@ -28426,9 +25677,6 @@ var _monster_2 = {
         "Camp": 3,
         "Icon": "mostericon/Monster_9001030.png",
         "Figure": "monsterfigure/Monster_8001020.png",
-        "AllSkills": [
-            800102001
-        ],
         "Csxylic": "SCFragmentumMonsters/8001020"
     },
     "800102005": {
@@ -28473,9 +25721,6 @@ var _monster_2 = {
         "Camp": 3,
         "Icon": "mostericon/Monster_9001030.png",
         "Figure": "monsterfigure/Monster_8001020.png",
-        "AllSkills": [
-            800102001
-        ],
         "Csxylic": "SCFragmentumMonsters/8001020"
     },
     "800102006": {
@@ -28520,9 +25765,6 @@ var _monster_2 = {
         "Camp": 3,
         "Icon": "mostericon/Monster_9001030.png",
         "Figure": "monsterfigure/Monster_8001020.png",
-        "AllSkills": [
-            800102001
-        ],
         "Csxylic": "SCFragmentumMonsters/8001020"
     },
     "800102007": {
@@ -28564,9 +25806,6 @@ var _monster_2 = {
         "Camp": 3,
         "Icon": "mostericon/Monster_9001030.png",
         "Figure": "monsterfigure/Monster_8001020.png",
-        "AllSkills": [
-            800102001
-        ],
         "Csxylic": "SCFragmentumMonsters/8001020"
     },
     "800102008": {
@@ -28611,9 +25850,6 @@ var _monster_2 = {
         "Camp": 3,
         "Icon": "mostericon/Monster_9001030.png",
         "Figure": "monsterfigure/Monster_8001020.png",
-        "AllSkills": [
-            800102001
-        ],
         "Csxylic": "SCFragmentumMonsters/8001020"
     },
     "800102009": {
@@ -28658,9 +25894,6 @@ var _monster_2 = {
         "Camp": 3,
         "Icon": "mostericon/Monster_9001030.png",
         "Figure": "monsterfigure/Monster_8001020.png",
-        "AllSkills": [
-            800102001
-        ],
         "Csxylic": "SCFragmentumMonsters/8001020"
     },
     "800102010": {
@@ -28702,9 +25935,6 @@ var _monster_2 = {
         "Camp": 3,
         "Icon": "mostericon/Monster_9001030.png",
         "Figure": "monsterfigure/Monster_8001020.png",
-        "AllSkills": [
-            800102001
-        ],
         "Csxylic": "SCFragmentumMonsters/8001020"
     },
     "800102011": {
@@ -28746,9 +25976,6 @@ var _monster_2 = {
         "Camp": 3,
         "Icon": "mostericon/Monster_9001030.png",
         "Figure": "monsterfigure/Monster_8001020.png",
-        "AllSkills": [
-            800102001
-        ],
         "Csxylic": "SCFragmentumMonsters/8001020"
     },
     "800102012": {
@@ -28793,9 +26020,6 @@ var _monster_2 = {
         "Camp": 3,
         "Icon": "mostericon/Monster_9001030.png",
         "Figure": "monsterfigure/Monster_8001020.png",
-        "AllSkills": [
-            800102001
-        ],
         "Csxylic": "SCFragmentumMonsters/8001020"
     },
     "800102013": {
@@ -28837,9 +26061,6 @@ var _monster_2 = {
         "Camp": 3,
         "Icon": "mostericon/Monster_9001030.png",
         "Figure": "monsterfigure/Monster_8001020.png",
-        "AllSkills": [
-            800102001
-        ],
         "Csxylic": "SCFragmentumMonsters/8001020"
     },
     "800102014": {
@@ -28881,9 +26102,6 @@ var _monster_2 = {
         "Camp": 3,
         "Icon": "mostericon/Monster_9001030.png",
         "Figure": "monsterfigure/Monster_8001020.png",
-        "AllSkills": [
-            800102001
-        ],
         "Csxylic": "SCFragmentumMonsters/8001020"
     },
     "800102015": {
@@ -28925,9 +26143,6 @@ var _monster_2 = {
         "Camp": 3,
         "Icon": "mostericon/Monster_9001030.png",
         "Figure": "monsterfigure/Monster_8001020.png",
-        "AllSkills": [
-            800102001
-        ],
         "Csxylic": "SCFragmentumMonsters/8001020"
     },
     "800102016": {
@@ -28969,9 +26184,6 @@ var _monster_2 = {
         "Camp": 3,
         "Icon": "mostericon/Monster_9001030.png",
         "Figure": "monsterfigure/Monster_8001020.png",
-        "AllSkills": [
-            800102001
-        ],
         "Csxylic": "SCFragmentumMonsters/8001020"
     },
     "800103001": {
@@ -29017,11 +26229,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_8001030.png",
         "Status": [
             280010301
-        ],
-        "AllSkills": [
-            800103001,
-            800103002,
-            800103003
         ],
         "Csxylic": "SCFragmentumMonsters/8001030"
     },
@@ -29069,11 +26276,6 @@ var _monster_2 = {
         "Status": [
             280010301
         ],
-        "AllSkills": [
-            800103001,
-            800103002,
-            800103003
-        ],
         "Csxylic": "SCFragmentumMonsters/8001030"
     },
     "800103003": {
@@ -29116,11 +26318,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_8001030.png",
         "Status": [
             280010301
-        ],
-        "AllSkills": [
-            800103001,
-            800103002,
-            800103003
         ],
         "Csxylic": "SCFragmentumMonsters/8001030"
     },
@@ -29165,11 +26362,6 @@ var _monster_2 = {
         "Status": [
             280010301
         ],
-        "AllSkills": [
-            800103001,
-            800103002,
-            800103003
-        ],
         "Csxylic": "SCFragmentumMonsters/8001030"
     },
     "800103005": {
@@ -29212,11 +26404,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_8001030.png",
         "Status": [
             280010301
-        ],
-        "AllSkills": [
-            800103001,
-            800103002,
-            800103003
         ],
         "Csxylic": "SCFragmentumMonsters/8001030"
     },
@@ -29261,11 +26448,6 @@ var _monster_2 = {
         "Status": [
             280010301
         ],
-        "AllSkills": [
-            800103001,
-            800103002,
-            800103003
-        ],
         "Csxylic": "SCFragmentumMonsters/8001030"
     },
     "800103007": {
@@ -29309,11 +26491,6 @@ var _monster_2 = {
         "Status": [
             280010301
         ],
-        "AllSkills": [
-            800103001,
-            800103002,
-            800103003
-        ],
         "Csxylic": "SCFragmentumMonsters/8001030"
     },
     "800103008": {
@@ -29356,11 +26533,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_8001030.png",
         "Status": [
             280010301
-        ],
-        "AllSkills": [
-            800103001,
-            800103002,
-            800103003
         ],
         "Csxylic": "SCFragmentumMonsters/8001030"
     },
@@ -29409,9 +26581,6 @@ var _monster_2 = {
         "Status": [
             30020004
         ],
-        "AllSkills": [
-            800104001
-        ],
         "Csxylic": "SCFragmentumMonsters/8001040"
     },
     "800104002": {
@@ -29459,9 +26628,6 @@ var _monster_2 = {
         "Status": [
             30020004
         ],
-        "AllSkills": [
-            800104001
-        ],
         "Csxylic": "SCFragmentumMonsters/8001040"
     },
     "800104003": {
@@ -29505,9 +26671,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_8001040.png",
         "Status": [
             30020004
-        ],
-        "AllSkills": [
-            800104001
         ],
         "Csxylic": "SCFragmentumMonsters/8001040"
     },
@@ -29556,9 +26719,6 @@ var _monster_2 = {
         "Status": [
             30020003
         ],
-        "AllSkills": [
-            800105001
-        ],
         "Csxylic": "SCFragmentumMonsters/8001050"
     },
     "800105002": {
@@ -29606,9 +26766,6 @@ var _monster_2 = {
         "Status": [
             30020003
         ],
-        "AllSkills": [
-            800105001
-        ],
         "Csxylic": "SCFragmentumMonsters/8001050"
     },
     "800105003": {
@@ -29652,9 +26809,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_8001050.png",
         "Status": [
             30020003
-        ],
-        "AllSkills": [
-            800105001
         ],
         "Csxylic": "SCFragmentumMonsters/8001050"
     },
@@ -29703,9 +26857,6 @@ var _monster_2 = {
         "Status": [
             30020003
         ],
-        "AllSkills": [
-            800105001
-        ],
         "Csxylic": "SCFragmentumMonsters/8001050"
     },
     "800105005": {
@@ -29752,9 +26903,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_8001050.png",
         "Status": [
             30020003
-        ],
-        "AllSkills": [
-            800105001
         ],
         "Csxylic": "SCFragmentumMonsters/8001050"
     },
@@ -29805,11 +26953,6 @@ var _monster_2 = {
         "Status": [
             280020102
         ],
-        "AllSkills": [
-            800201001,
-            800201002,
-            800201003
-        ],
         "Csxylic": "SCFragmentumMonsters/8002010"
     },
     "800201002": {
@@ -29858,11 +27001,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_8002010.png",
         "Status": [
             280020102
-        ],
-        "AllSkills": [
-            800201001,
-            800201002,
-            800201003
         ],
         "Csxylic": "SCFragmentumMonsters/8002010"
     },
@@ -29915,11 +27053,6 @@ var _monster_2 = {
         "Status": [
             280020102
         ],
-        "AllSkills": [
-            800201001,
-            800201002,
-            800201003
-        ],
         "Csxylic": "SCFragmentumMonsters/8002010"
     },
     "800201004": {
@@ -29970,11 +27103,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_8002010.png",
         "Status": [
             280020102
-        ],
-        "AllSkills": [
-            800201001,
-            800201002,
-            800201003
         ],
         "Csxylic": "SCFragmentumMonsters/8002010"
     },
@@ -30028,11 +27156,6 @@ var _monster_2 = {
         "Status": [
             280020102
         ],
-        "AllSkills": [
-            800201001,
-            800201002,
-            800201003
-        ],
         "Csxylic": "SCFragmentumMonsters/8002010"
     },
     "800201006": {
@@ -30081,11 +27204,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_8002010.png",
         "Status": [
             280020102
-        ],
-        "AllSkills": [
-            800201001,
-            800201002,
-            800201003
         ],
         "Csxylic": "SCFragmentumMonsters/8002010"
     },
@@ -30136,11 +27254,6 @@ var _monster_2 = {
         "Status": [
             280020102
         ],
-        "AllSkills": [
-            800201001,
-            800201002,
-            800201003
-        ],
         "Csxylic": "SCFragmentumMonsters/8002010"
     },
     "800201008": {
@@ -30189,11 +27302,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_8002010.png",
         "Status": [
             280020102
-        ],
-        "AllSkills": [
-            800201001,
-            800201002,
-            800201003
         ],
         "Csxylic": "SCFragmentumMonsters/8002010"
     },
@@ -30247,11 +27355,6 @@ var _monster_2 = {
         "Status": [
             280020102
         ],
-        "AllSkills": [
-            800201001,
-            800201002,
-            800201003
-        ],
         "Csxylic": "SCFragmentumMonsters/8002010"
     },
     "800201012": {
@@ -30304,11 +27407,6 @@ var _monster_2 = {
         "Status": [
             280020102
         ],
-        "AllSkills": [
-            800201001,
-            800201002,
-            800201003
-        ],
         "Csxylic": "SCFragmentumMonsters/8002010"
     },
     "800201015": {
@@ -30357,11 +27455,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_8002010.png",
         "Status": [
             280020102
-        ],
-        "AllSkills": [
-            800201001,
-            800201002,
-            800201003
         ],
         "Csxylic": "SCFragmentumMonsters/8002010"
     },
@@ -30412,11 +27505,6 @@ var _monster_2 = {
         "Status": [
             280020102
         ],
-        "AllSkills": [
-            800201001,
-            800201002,
-            800201003
-        ],
         "Csxylic": "SCFragmentumMonsters/8002010"
     },
     "800204001": {
@@ -30460,11 +27548,6 @@ var _monster_2 = {
         "Camp": 7,
         "Icon": "mostericon/Monster_8002040.png",
         "Figure": "monsterfigure/Monster_8002040.png",
-        "AllSkills": [
-            800204001,
-            800204002,
-            800204003
-        ],
         "Csxylic": "SCCosmos/8002040"
     },
     "800204002": {
@@ -30508,11 +27591,6 @@ var _monster_2 = {
         "Camp": 7,
         "Icon": "mostericon/Monster_8002040.png",
         "Figure": "monsterfigure/Monster_8002040.png",
-        "AllSkills": [
-            800204001,
-            800204002,
-            800204003
-        ],
         "Csxylic": "SCCosmos/8002040"
     },
     "800204003": {
@@ -30553,11 +27631,6 @@ var _monster_2 = {
         "Camp": 7,
         "Icon": "mostericon/Monster_8002040.png",
         "Figure": "monsterfigure/Monster_8002040.png",
-        "AllSkills": [
-            800204001,
-            800204002,
-            800204003
-        ],
         "Csxylic": "SCCosmos/8002040"
     },
     "800204004": {
@@ -30598,11 +27671,6 @@ var _monster_2 = {
         "Camp": 7,
         "Icon": "mostericon/Monster_8002040.png",
         "Figure": "monsterfigure/Monster_8002040.png",
-        "AllSkills": [
-            800204001,
-            800204002,
-            800204003
-        ],
         "Csxylic": "SCCosmos/8002040"
     },
     "800205001": {
@@ -30646,11 +27714,6 @@ var _monster_2 = {
         "Camp": 4,
         "Icon": "mostericon/Monster_8002050.png",
         "Figure": "monsterfigure/Monster_8002050.png",
-        "AllSkills": [
-            800205001,
-            800205002,
-            800205003
-        ],
         "Csxylic": "SCCosmos/8002050"
     },
     "800205002": {
@@ -30695,11 +27758,6 @@ var _monster_2 = {
         "Camp": 4,
         "Icon": "mostericon/Monster_8002050.png",
         "Figure": "monsterfigure/Monster_8002050.png",
-        "AllSkills": [
-            800205001,
-            800205002,
-            800205003
-        ],
         "Csxylic": "SCCosmos/8002050"
     },
     "800205003": {
@@ -30743,11 +27801,6 @@ var _monster_2 = {
         "Camp": 4,
         "Icon": "mostericon/Monster_8002050.png",
         "Figure": "monsterfigure/Monster_8002050.png",
-        "AllSkills": [
-            800205001,
-            800205002,
-            800205003
-        ],
         "Csxylic": "SCCosmos/8002050"
     },
     "800205004": {
@@ -30791,11 +27844,6 @@ var _monster_2 = {
         "Camp": 4,
         "Icon": "mostericon/Monster_8002050.png",
         "Figure": "monsterfigure/Monster_8002050.png",
-        "AllSkills": [
-            800205001,
-            800205002,
-            800205003
-        ],
         "Csxylic": "SCCosmos/8002050"
     },
     "800205005": {
@@ -30839,11 +27887,6 @@ var _monster_2 = {
         "Camp": 4,
         "Icon": "mostericon/Monster_8002050.png",
         "Figure": "monsterfigure/Monster_8002050.png",
-        "AllSkills": [
-            800205001,
-            800205002,
-            800205003
-        ],
         "Csxylic": "SCCosmos/8002050"
     },
     "800205006": {
@@ -30887,11 +27930,6 @@ var _monster_2 = {
         "Camp": 4,
         "Icon": "mostericon/Monster_8002050.png",
         "Figure": "monsterfigure/Monster_8002050.png",
-        "AllSkills": [
-            800205001,
-            800205002,
-            800205003
-        ],
         "Csxylic": "SCCosmos/8002050"
     },
     "800205007": {
@@ -30935,11 +27973,6 @@ var _monster_2 = {
         "Camp": 4,
         "Icon": "mostericon/Monster_8002050.png",
         "Figure": "monsterfigure/Monster_8002050.png",
-        "AllSkills": [
-            800205001,
-            800205002,
-            800205003
-        ],
         "Csxylic": "SCCosmos/8002050"
     },
     "800205008": {
@@ -30983,11 +28016,6 @@ var _monster_2 = {
         "Camp": 4,
         "Icon": "mostericon/Monster_8002050.png",
         "Figure": "monsterfigure/Monster_8002050.png",
-        "AllSkills": [
-            800205001,
-            800205002,
-            800205003
-        ],
         "Csxylic": "SCCosmos/8002050"
     },
     "800205009": {
@@ -31031,11 +28059,6 @@ var _monster_2 = {
         "Camp": 4,
         "Icon": "mostericon/Monster_8002050.png",
         "Figure": "monsterfigure/Monster_8002050.png",
-        "AllSkills": [
-            800205001,
-            800205002,
-            800205003
-        ],
         "Csxylic": "SCCosmos/8002050"
     },
     "800205010": {
@@ -31079,11 +28102,6 @@ var _monster_2 = {
         "Camp": 4,
         "Icon": "mostericon/Monster_8002050.png",
         "Figure": "monsterfigure/Monster_8002050.png",
-        "AllSkills": [
-            800205001,
-            800205002,
-            800205003
-        ],
         "Csxylic": "SCCosmos/8002050"
     },
     "800205011": {
@@ -31127,11 +28145,6 @@ var _monster_2 = {
         "Camp": 4,
         "Icon": "mostericon/Monster_8002050.png",
         "Figure": "monsterfigure/Monster_8002050.png",
-        "AllSkills": [
-            800205001,
-            800205002,
-            800205003
-        ],
         "Csxylic": "SCCosmos/8002050"
     },
     "800205012": {
@@ -31175,11 +28188,6 @@ var _monster_2 = {
         "Camp": 4,
         "Icon": "mostericon/Monster_8002050.png",
         "Figure": "monsterfigure/Monster_8002050.png",
-        "AllSkills": [
-            800205001,
-            800205002,
-            800205003
-        ],
         "Csxylic": "SCCosmos/8002050"
     },
     "800205013": {
@@ -31223,11 +28231,6 @@ var _monster_2 = {
         "Camp": 4,
         "Icon": "mostericon/Monster_8002050.png",
         "Figure": "monsterfigure/Monster_8002050.png",
-        "AllSkills": [
-            800205001,
-            800205002,
-            800205003
-        ],
         "Csxylic": "SCCosmos/8002050"
     },
     "800205014": {
@@ -31271,11 +28274,6 @@ var _monster_2 = {
         "Camp": 4,
         "Icon": "mostericon/Monster_8002050.png",
         "Figure": "monsterfigure/Monster_8002050.png",
-        "AllSkills": [
-            800205001,
-            800205002,
-            800205003
-        ],
         "Csxylic": "SCCosmos/8002050"
     },
     "800205015": {
@@ -31319,11 +28317,6 @@ var _monster_2 = {
         "Camp": 4,
         "Icon": "mostericon/Monster_8002050.png",
         "Figure": "monsterfigure/Monster_8002050.png",
-        "AllSkills": [
-            800205001,
-            800205002,
-            800205003
-        ],
         "Csxylic": "SCCosmos/8002050"
     },
     "800205016": {
@@ -31367,11 +28360,6 @@ var _monster_2 = {
         "Camp": 4,
         "Icon": "mostericon/Monster_8002050.png",
         "Figure": "monsterfigure/Monster_8002050.png",
-        "AllSkills": [
-            800205001,
-            800205002,
-            800205003
-        ],
         "Csxylic": "SCCosmos/8002050"
     },
     "800205017": {
@@ -31415,11 +28403,6 @@ var _monster_2 = {
         "Camp": 4,
         "Icon": "mostericon/Monster_8002050.png",
         "Figure": "monsterfigure/Monster_8002050.png",
-        "AllSkills": [
-            800205001,
-            800205002,
-            800205003
-        ],
         "Csxylic": "SCCosmos/8002050"
     },
     "800205018": {
@@ -31463,11 +28446,6 @@ var _monster_2 = {
         "Camp": 4,
         "Icon": "mostericon/Monster_8002050.png",
         "Figure": "monsterfigure/Monster_8002050.png",
-        "AllSkills": [
-            800205001,
-            800205002,
-            800205003
-        ],
         "Csxylic": "SCCosmos/8002050"
     },
     "800205019": {
@@ -31511,11 +28489,6 @@ var _monster_2 = {
         "Camp": 4,
         "Icon": "mostericon/Monster_8002050.png",
         "Figure": "monsterfigure/Monster_8002050.png",
-        "AllSkills": [
-            800205001,
-            800205002,
-            800205003
-        ],
         "Csxylic": "SCCosmos/8002050"
     },
     "800205020": {
@@ -31559,11 +28532,6 @@ var _monster_2 = {
         "Camp": 4,
         "Icon": "mostericon/Monster_8002050.png",
         "Figure": "monsterfigure/Monster_8002050.png",
-        "AllSkills": [
-            800205001,
-            800205002,
-            800205003
-        ],
         "Csxylic": "SCCosmos/8002050"
     },
     "800205021": {
@@ -31607,11 +28575,6 @@ var _monster_2 = {
         "Camp": 4,
         "Icon": "mostericon/Monster_8002050.png",
         "Figure": "monsterfigure/Monster_8002050.png",
-        "AllSkills": [
-            800205001,
-            800205002,
-            800205003
-        ],
         "Csxylic": "SCCosmos/8002050"
     },
     "800205022": {
@@ -31655,11 +28618,6 @@ var _monster_2 = {
         "Camp": 4,
         "Icon": "mostericon/Monster_8002050.png",
         "Figure": "monsterfigure/Monster_8002050.png",
-        "AllSkills": [
-            800205001,
-            800205002,
-            800205003
-        ],
         "Csxylic": "SCCosmos/8002050"
     },
     "800205023": {
@@ -31703,11 +28661,6 @@ var _monster_2 = {
         "Camp": 4,
         "Icon": "mostericon/Monster_8002050.png",
         "Figure": "monsterfigure/Monster_8002050.png",
-        "AllSkills": [
-            800205001,
-            800205002,
-            800205003
-        ],
         "Csxylic": "SCCosmos/8002050"
     },
     "800205024": {
@@ -31751,11 +28704,6 @@ var _monster_2 = {
         "Camp": 4,
         "Icon": "mostericon/Monster_8002050.png",
         "Figure": "monsterfigure/Monster_8002050.png",
-        "AllSkills": [
-            800205001,
-            800205002,
-            800205003
-        ],
         "Csxylic": "SCCosmos/8002050"
     },
     "800205025": {
@@ -31799,11 +28747,6 @@ var _monster_2 = {
         "Camp": 4,
         "Icon": "mostericon/Monster_8002050.png",
         "Figure": "monsterfigure/Monster_8002050.png",
-        "AllSkills": [
-            800205001,
-            800205002,
-            800205003
-        ],
         "Csxylic": "SCCosmos/8002050"
     },
     "800205026": {
@@ -31847,11 +28790,6 @@ var _monster_2 = {
         "Camp": 4,
         "Icon": "mostericon/Monster_8002050.png",
         "Figure": "monsterfigure/Monster_8002050.png",
-        "AllSkills": [
-            800205001,
-            800205002,
-            800205003
-        ],
         "Csxylic": "SCCosmos/8002050"
     },
     "800205027": {
@@ -31895,11 +28833,6 @@ var _monster_2 = {
         "Camp": 4,
         "Icon": "mostericon/Monster_8002050.png",
         "Figure": "monsterfigure/Monster_8002050.png",
-        "AllSkills": [
-            800205001,
-            800205002,
-            800205003
-        ],
         "Csxylic": "SCCosmos/8002050"
     },
     "800205028": {
@@ -31943,11 +28876,6 @@ var _monster_2 = {
         "Camp": 4,
         "Icon": "mostericon/Monster_8002050.png",
         "Figure": "monsterfigure/Monster_8002050.png",
-        "AllSkills": [
-            800205001,
-            800205002,
-            800205003
-        ],
         "Csxylic": "SCCosmos/8002050"
     },
     "800205029": {
@@ -31991,11 +28919,6 @@ var _monster_2 = {
         "Camp": 4,
         "Icon": "mostericon/Monster_8002050.png",
         "Figure": "monsterfigure/Monster_8002050.png",
-        "AllSkills": [
-            800205001,
-            800205002,
-            800205003
-        ],
         "Csxylic": "SCCosmos/8002050"
     },
     "800205030": {
@@ -32039,11 +28962,6 @@ var _monster_2 = {
         "Camp": 4,
         "Icon": "mostericon/Monster_8002050.png",
         "Figure": "monsterfigure/Monster_8002050.png",
-        "AllSkills": [
-            800205001,
-            800205002,
-            800205003
-        ],
         "Csxylic": "SCCosmos/8002050"
     },
     "800205031": {
@@ -32087,11 +29005,6 @@ var _monster_2 = {
         "Camp": 4,
         "Icon": "mostericon/Monster_8002050.png",
         "Figure": "monsterfigure/Monster_8002050.png",
-        "AllSkills": [
-            800205001,
-            800205002,
-            800205003
-        ],
         "Csxylic": "SCCosmos/8002050"
     },
     "800205032": {
@@ -32135,11 +29048,6 @@ var _monster_2 = {
         "Camp": 4,
         "Icon": "mostericon/Monster_8002050.png",
         "Figure": "monsterfigure/Monster_8002050.png",
-        "AllSkills": [
-            800205001,
-            800205002,
-            800205003
-        ],
         "Csxylic": "SCCosmos/8002050"
     },
     "800205033": {
@@ -32183,11 +29091,6 @@ var _monster_2 = {
         "Camp": 4,
         "Icon": "mostericon/Monster_8002050.png",
         "Figure": "monsterfigure/Monster_8002050.png",
-        "AllSkills": [
-            800205001,
-            800205002,
-            800205003
-        ],
         "Csxylic": "SCCosmos/8002050"
     },
     "800205034": {
@@ -32231,11 +29134,6 @@ var _monster_2 = {
         "Camp": 4,
         "Icon": "mostericon/Monster_8002050.png",
         "Figure": "monsterfigure/Monster_8002050.png",
-        "AllSkills": [
-            800205001,
-            800205002,
-            800205003
-        ],
         "Csxylic": "SCCosmos/8002050"
     },
     "800205035": {
@@ -32279,11 +29177,6 @@ var _monster_2 = {
         "Camp": 4,
         "Icon": "mostericon/Monster_8002050.png",
         "Figure": "monsterfigure/Monster_8002050.png",
-        "AllSkills": [
-            800205001,
-            800205002,
-            800205003
-        ],
         "Csxylic": "SCCosmos/8002050"
     },
     "800205036": {
@@ -32327,11 +29220,6 @@ var _monster_2 = {
         "Camp": 4,
         "Icon": "mostericon/Monster_8002050.png",
         "Figure": "monsterfigure/Monster_8002050.png",
-        "AllSkills": [
-            800205001,
-            800205002,
-            800205003
-        ],
         "Csxylic": "SCCosmos/8002050"
     },
     "800205037": {
@@ -32375,11 +29263,6 @@ var _monster_2 = {
         "Camp": 4,
         "Icon": "mostericon/Monster_8002050.png",
         "Figure": "monsterfigure/Monster_8002050.png",
-        "AllSkills": [
-            800205001,
-            800205002,
-            800205003
-        ],
         "Csxylic": "SCCosmos/8002050"
     },
     "800205038": {
@@ -32423,11 +29306,6 @@ var _monster_2 = {
         "Camp": 4,
         "Icon": "mostericon/Monster_8002050.png",
         "Figure": "monsterfigure/Monster_8002050.png",
-        "AllSkills": [
-            800205001,
-            800205002,
-            800205003
-        ],
         "Csxylic": "SCCosmos/8002050"
     },
     "800205039": {
@@ -32471,11 +29349,6 @@ var _monster_2 = {
         "Camp": 4,
         "Icon": "mostericon/Monster_8002050.png",
         "Figure": "monsterfigure/Monster_8002050.png",
-        "AllSkills": [
-            800205001,
-            800205002,
-            800205003
-        ],
         "Csxylic": "SCCosmos/8002050"
     },
     "800205040": {
@@ -32519,11 +29392,6 @@ var _monster_2 = {
         "Camp": 4,
         "Icon": "mostericon/Monster_8002050.png",
         "Figure": "monsterfigure/Monster_8002050.png",
-        "AllSkills": [
-            800205001,
-            800205002,
-            800205003
-        ],
         "Csxylic": "SCCosmos/8002050"
     },
     "800205041": {
@@ -32567,11 +29435,6 @@ var _monster_2 = {
         "Camp": 4,
         "Icon": "mostericon/Monster_8002050.png",
         "Figure": "monsterfigure/Monster_8002050.png",
-        "AllSkills": [
-            800205001,
-            800205002,
-            800205003
-        ],
         "Csxylic": "SCCosmos/8002050"
     },
     "800205042": {
@@ -32615,11 +29478,6 @@ var _monster_2 = {
         "Camp": 4,
         "Icon": "mostericon/Monster_8002050.png",
         "Figure": "monsterfigure/Monster_8002050.png",
-        "AllSkills": [
-            800205001,
-            800205002,
-            800205003
-        ],
         "Csxylic": "SCCosmos/8002050"
     },
     "800205043": {
@@ -32663,11 +29521,6 @@ var _monster_2 = {
         "Camp": 4,
         "Icon": "mostericon/Monster_8002050.png",
         "Figure": "monsterfigure/Monster_8002050.png",
-        "AllSkills": [
-            800205001,
-            800205002,
-            800205003
-        ],
         "Csxylic": "SCCosmos/8002050"
     },
     "800205044": {
@@ -32712,11 +29565,6 @@ var _monster_2 = {
         "Camp": 4,
         "Icon": "mostericon/Monster_8002050.png",
         "Figure": "monsterfigure/Monster_8002050.png",
-        "AllSkills": [
-            800205001,
-            800205002,
-            800205003
-        ],
         "Csxylic": "SCCosmos/8002050"
     },
     "800205045": {
@@ -32757,11 +29605,6 @@ var _monster_2 = {
         "Camp": 4,
         "Icon": "mostericon/Monster_8002050.png",
         "Figure": "monsterfigure/Monster_8002050.png",
-        "AllSkills": [
-            800205001,
-            800205002,
-            800205003
-        ],
         "Csxylic": "SCCosmos/8002050"
     },
     "800205046": {
@@ -32802,11 +29645,6 @@ var _monster_2 = {
         "Camp": 4,
         "Icon": "mostericon/Monster_8002050.png",
         "Figure": "monsterfigure/Monster_8002050.png",
-        "AllSkills": [
-            800205001,
-            800205002,
-            800205003
-        ],
         "Csxylic": "SCCosmos/8002050"
     },
     "800205047": {
@@ -32847,11 +29685,6 @@ var _monster_2 = {
         "Camp": 4,
         "Icon": "mostericon/Monster_8002050.png",
         "Figure": "monsterfigure/Monster_8002050.png",
-        "AllSkills": [
-            800205001,
-            800205002,
-            800205003
-        ],
         "Csxylic": "SCCosmos/8002050"
     },
     "800205048": {
@@ -32892,11 +29725,6 @@ var _monster_2 = {
         "Camp": 4,
         "Icon": "mostericon/Monster_8002050.png",
         "Figure": "monsterfigure/Monster_8002050.png",
-        "AllSkills": [
-            800205001,
-            800205002,
-            800205003
-        ],
         "Csxylic": "SCCosmos/8002050"
     },
     "800205049": {
@@ -32937,11 +29765,6 @@ var _monster_2 = {
         "Camp": 4,
         "Icon": "mostericon/Monster_8002050.png",
         "Figure": "monsterfigure/Monster_8002050.png",
-        "AllSkills": [
-            800205001,
-            800205002,
-            800205003
-        ],
         "Csxylic": "SCCosmos/8002050"
     },
     "800205050": {
@@ -32982,11 +29805,6 @@ var _monster_2 = {
         "Camp": 4,
         "Icon": "mostericon/Monster_8002050.png",
         "Figure": "monsterfigure/Monster_8002050.png",
-        "AllSkills": [
-            800205001,
-            800205002,
-            800205003
-        ],
         "Csxylic": "SCCosmos/8002050"
     },
     "800205051": {
@@ -33027,11 +29845,6 @@ var _monster_2 = {
         "Camp": 4,
         "Icon": "mostericon/Monster_8002050.png",
         "Figure": "monsterfigure/Monster_8002050.png",
-        "AllSkills": [
-            800205001,
-            800205002,
-            800205003
-        ],
         "Csxylic": "SCCosmos/8002050"
     },
     "800205052": {
@@ -33072,11 +29885,6 @@ var _monster_2 = {
         "Camp": 4,
         "Icon": "mostericon/Monster_8002050.png",
         "Figure": "monsterfigure/Monster_8002050.png",
-        "AllSkills": [
-            800205001,
-            800205002,
-            800205003
-        ],
         "Csxylic": "SCCosmos/8002050"
     },
     "800205053": {
@@ -33120,11 +29928,6 @@ var _monster_2 = {
         "Camp": 4,
         "Icon": "mostericon/Monster_8002050.png",
         "Figure": "monsterfigure/Monster_8002050.png",
-        "AllSkills": [
-            800205001,
-            800205002,
-            800205003
-        ],
         "Csxylic": "SCCosmos/8002050"
     },
     "800205054": {
@@ -33168,11 +29971,6 @@ var _monster_2 = {
         "Camp": 4,
         "Icon": "mostericon/Monster_8002050.png",
         "Figure": "monsterfigure/Monster_8002050.png",
-        "AllSkills": [
-            800205001,
-            800205002,
-            800205003
-        ],
         "Csxylic": "SCCosmos/8002050"
     },
     "800205055": {
@@ -33216,11 +30014,6 @@ var _monster_2 = {
         "Camp": 4,
         "Icon": "mostericon/Monster_8002050.png",
         "Figure": "monsterfigure/Monster_8002050.png",
-        "AllSkills": [
-            800205001,
-            800205002,
-            800205003
-        ],
         "Csxylic": "SCCosmos/8002050"
     },
     "800205056": {
@@ -33264,11 +30057,6 @@ var _monster_2 = {
         "Camp": 4,
         "Icon": "mostericon/Monster_8002050.png",
         "Figure": "monsterfigure/Monster_8002050.png",
-        "AllSkills": [
-            800205001,
-            800205002,
-            800205003
-        ],
         "Csxylic": "SCCosmos/8002050"
     },
     "800205057": {
@@ -33312,11 +30100,6 @@ var _monster_2 = {
         "Camp": 4,
         "Icon": "mostericon/Monster_8002050.png",
         "Figure": "monsterfigure/Monster_8002050.png",
-        "AllSkills": [
-            800205001,
-            800205002,
-            800205003
-        ],
         "Csxylic": "SCCosmos/8002050"
     },
     "800205058": {
@@ -33360,11 +30143,6 @@ var _monster_2 = {
         "Camp": 4,
         "Icon": "mostericon/Monster_8002050.png",
         "Figure": "monsterfigure/Monster_8002050.png",
-        "AllSkills": [
-            800205001,
-            800205002,
-            800205003
-        ],
         "Csxylic": "SCCosmos/8002050"
     },
     "800205059": {
@@ -33408,11 +30186,6 @@ var _monster_2 = {
         "Camp": 4,
         "Icon": "mostericon/Monster_8002050.png",
         "Figure": "monsterfigure/Monster_8002050.png",
-        "AllSkills": [
-            800205001,
-            800205002,
-            800205003
-        ],
         "Csxylic": "SCCosmos/8002050"
     },
     "800205060": {
@@ -33456,11 +30229,6 @@ var _monster_2 = {
         "Camp": 4,
         "Icon": "mostericon/Monster_8002050.png",
         "Figure": "monsterfigure/Monster_8002050.png",
-        "AllSkills": [
-            800205001,
-            800205002,
-            800205003
-        ],
         "Csxylic": "SCCosmos/8002050"
     },
     "800205061": {
@@ -33504,11 +30272,6 @@ var _monster_2 = {
         "Camp": 4,
         "Icon": "mostericon/Monster_8002050.png",
         "Figure": "monsterfigure/Monster_8002050.png",
-        "AllSkills": [
-            800205001,
-            800205002,
-            800205003
-        ],
         "Csxylic": "SCCosmos/8002050"
     },
     "800205062": {
@@ -33552,11 +30315,6 @@ var _monster_2 = {
         "Camp": 4,
         "Icon": "mostericon/Monster_8002050.png",
         "Figure": "monsterfigure/Monster_8002050.png",
-        "AllSkills": [
-            800205001,
-            800205002,
-            800205003
-        ],
         "Csxylic": "SCCosmos/8002050"
     },
     "800205063": {
@@ -33600,11 +30358,6 @@ var _monster_2 = {
         "Camp": 4,
         "Icon": "mostericon/Monster_8002050.png",
         "Figure": "monsterfigure/Monster_8002050.png",
-        "AllSkills": [
-            800205001,
-            800205002,
-            800205003
-        ],
         "Csxylic": "SCCosmos/8002050"
     },
     "800208101": {
@@ -33651,12 +30404,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_8002050.png",
         "Status": [
             280020801
-        ],
-        "AllSkills": [
-            800208101,
-            800208102,
-            800208103,
-            800208104
         ]
     },
     "800301001": {
@@ -33713,11 +30460,6 @@ var _monster_2 = {
             30020012,
             280030101
         ],
-        "AllSkills": [
-            800301001,
-            800301002,
-            800301003
-        ],
         "Csxylic": "SCFragmentumMonsters/8003010"
     },
     "800301002": {
@@ -33773,11 +30515,6 @@ var _monster_2 = {
             30020012,
             280030101
         ],
-        "AllSkills": [
-            800301001,
-            800301002,
-            800301003
-        ],
         "Csxylic": "SCFragmentumMonsters/8003010"
     },
     "800301003": {
@@ -33830,11 +30567,6 @@ var _monster_2 = {
         "Status": [
             30020012,
             280030101
-        ],
-        "AllSkills": [
-            800301001,
-            800301002,
-            800301003
         ],
         "Csxylic": "SCFragmentumMonsters/8003010"
     },
@@ -33889,11 +30621,6 @@ var _monster_2 = {
             30020012,
             280030101
         ],
-        "AllSkills": [
-            800301001,
-            800301002,
-            800301003
-        ],
         "Csxylic": "SCFragmentumMonsters/8003010"
     },
     "800301005": {
@@ -33946,11 +30673,6 @@ var _monster_2 = {
         "Status": [
             30020012,
             280030101
-        ],
-        "AllSkills": [
-            800301001,
-            800301002,
-            800301003
         ],
         "Csxylic": "SCFragmentumMonsters/8003010"
     },
@@ -34008,11 +30730,6 @@ var _monster_2 = {
             30020012,
             280030101
         ],
-        "AllSkills": [
-            800301001,
-            800301002,
-            800301003
-        ],
         "Csxylic": "SCFragmentumMonsters/8003010"
     },
     "800301007": {
@@ -34068,11 +30785,6 @@ var _monster_2 = {
         "Status": [
             30020012,
             280030101
-        ],
-        "AllSkills": [
-            800301001,
-            800301002,
-            800301003
         ],
         "Csxylic": "SCFragmentumMonsters/8003010"
     },
@@ -34131,11 +30843,6 @@ var _monster_2 = {
             30020012,
             280030101
         ],
-        "AllSkills": [
-            800301001,
-            800301002,
-            800301003
-        ],
         "Csxylic": "SCFragmentumMonsters/8003010"
     },
     "800301009": {
@@ -34188,11 +30895,6 @@ var _monster_2 = {
         "Status": [
             30020012,
             280030101
-        ],
-        "AllSkills": [
-            800301001,
-            800301002,
-            800301003
         ],
         "Csxylic": "SCFragmentumMonsters/8003010"
     },
@@ -34249,11 +30951,6 @@ var _monster_2 = {
         "Status": [
             30020012,
             280030101
-        ],
-        "AllSkills": [
-            800301001,
-            800301002,
-            800301003
         ],
         "Csxylic": "SCFragmentumMonsters/8003010"
     },
@@ -34312,11 +31009,6 @@ var _monster_2 = {
             30020012,
             280030101
         ],
-        "AllSkills": [
-            800301001,
-            800301002,
-            800301003
-        ],
         "Csxylic": "SCFragmentumMonsters/8003010"
     },
     "800301012": {
@@ -34374,11 +31066,6 @@ var _monster_2 = {
             30020012,
             280030101
         ],
-        "AllSkills": [
-            800301001,
-            800301002,
-            800301003
-        ],
         "Csxylic": "SCFragmentumMonsters/8003010"
     },
     "800301013": {
@@ -34435,11 +31122,6 @@ var _monster_2 = {
             30020012,
             280030101
         ],
-        "AllSkills": [
-            800301001,
-            800301002,
-            800301003
-        ],
         "Csxylic": "SCFragmentumMonsters/8003010"
     },
     "800301014": {
@@ -34492,11 +31174,6 @@ var _monster_2 = {
         "Status": [
             30020012,
             280030101
-        ],
-        "AllSkills": [
-            800301001,
-            800301002,
-            800301003
         ],
         "Csxylic": "SCFragmentumMonsters/8003010"
     },
@@ -34555,11 +31232,6 @@ var _monster_2 = {
             30020012,
             280030101
         ],
-        "AllSkills": [
-            800301001,
-            800301002,
-            800301003
-        ],
         "Csxylic": "SCFragmentumMonsters/8003010"
     },
     "800301016": {
@@ -34617,11 +31289,6 @@ var _monster_2 = {
             30020012,
             280030101
         ],
-        "AllSkills": [
-            800301001,
-            800301002,
-            800301003
-        ],
         "Csxylic": "SCFragmentumMonsters/8003010"
     },
     "800302001": {
@@ -34672,12 +31339,6 @@ var _monster_2 = {
         "Status": [
             280030202,
             280030203
-        ],
-        "AllSkills": [
-            800302001,
-            800302002,
-            800302003,
-            800302004
         ],
         "Csxylic": "SCFragmentumMonsters/8003020"
     },
@@ -34730,12 +31391,6 @@ var _monster_2 = {
             280030202,
             280030203
         ],
-        "AllSkills": [
-            800302001,
-            800302002,
-            800302003,
-            800302004
-        ],
         "Csxylic": "SCFragmentumMonsters/8003020"
     },
     "800302003": {
@@ -34783,12 +31438,6 @@ var _monster_2 = {
         "Status": [
             280030202,
             280030203
-        ],
-        "AllSkills": [
-            800302001,
-            800302002,
-            800302003,
-            800302004
         ],
         "Csxylic": "SCFragmentumMonsters/8003020"
     },
@@ -34838,12 +31487,6 @@ var _monster_2 = {
             280030202,
             280030203
         ],
-        "AllSkills": [
-            800302001,
-            800302002,
-            800302003,
-            800302004
-        ],
         "Csxylic": "SCFragmentumMonsters/8003020"
     },
     "800302005": {
@@ -34892,12 +31535,6 @@ var _monster_2 = {
             280030202,
             280030203
         ],
-        "AllSkills": [
-            800302001,
-            800302002,
-            800302003,
-            800302004
-        ],
         "Csxylic": "SCFragmentumMonsters/8003020"
     },
     "800302006": {
@@ -34945,12 +31582,6 @@ var _monster_2 = {
         "Status": [
             280030202,
             280030203
-        ],
-        "AllSkills": [
-            800302001,
-            800302002,
-            800302003,
-            800302004
         ],
         "Csxylic": "SCFragmentumMonsters/8003020"
     },
@@ -35003,12 +31634,6 @@ var _monster_2 = {
             280030202,
             280030203
         ],
-        "AllSkills": [
-            800302001,
-            800302002,
-            800302003,
-            800302004
-        ],
         "Csxylic": "SCFragmentumMonsters/8003020"
     },
     "800302008": {
@@ -35056,12 +31681,6 @@ var _monster_2 = {
         "Status": [
             280030202,
             280030203
-        ],
-        "AllSkills": [
-            800302001,
-            800302002,
-            800302003,
-            800302004
         ],
         "Csxylic": "SCFragmentumMonsters/8003020"
     },
@@ -35114,12 +31733,6 @@ var _monster_2 = {
             280030202,
             280030203
         ],
-        "AllSkills": [
-            800302001,
-            800302002,
-            800302003,
-            800302004
-        ],
         "Csxylic": "SCFragmentumMonsters/8003020"
     },
     "800302010": {
@@ -35170,12 +31783,6 @@ var _monster_2 = {
         "Status": [
             280030202,
             280030203
-        ],
-        "AllSkills": [
-            800302001,
-            800302002,
-            800302003,
-            800302004
         ],
         "Csxylic": "SCFragmentumMonsters/8003020"
     },
@@ -35228,12 +31835,6 @@ var _monster_2 = {
             280030202,
             280030203
         ],
-        "AllSkills": [
-            800302001,
-            800302002,
-            800302003,
-            800302004
-        ],
         "Csxylic": "SCFragmentumMonsters/8003020"
     },
     "800302012": {
@@ -35284,12 +31885,6 @@ var _monster_2 = {
         "Status": [
             280030202,
             280030203
-        ],
-        "AllSkills": [
-            800302001,
-            800302002,
-            800302003,
-            800302004
         ],
         "Csxylic": "SCFragmentumMonsters/8003020"
     },
@@ -35342,12 +31937,6 @@ var _monster_2 = {
             280030202,
             280030203
         ],
-        "AllSkills": [
-            800302001,
-            800302002,
-            800302003,
-            800302004
-        ],
         "Csxylic": "SCFragmentumMonsters/8003020"
     },
     "800302014": {
@@ -35395,12 +31984,6 @@ var _monster_2 = {
         "Status": [
             280030202,
             280030203
-        ],
-        "AllSkills": [
-            800302001,
-            800302002,
-            800302003,
-            800302004
         ],
         "Csxylic": "SCFragmentumMonsters/8003020"
     },
@@ -35452,12 +32035,6 @@ var _monster_2 = {
         "Status": [
             280030202,
             280030203
-        ],
-        "AllSkills": [
-            800302001,
-            800302002,
-            800302003,
-            800302004
         ],
         "Csxylic": "SCFragmentumMonsters/8003020"
     },
@@ -35511,12 +32088,6 @@ var _monster_2 = {
             280030202,
             280030203
         ],
-        "AllSkills": [
-            800302001,
-            800302002,
-            800302003,
-            800302004
-        ],
         "Csxylic": "SCFragmentumMonsters/8003020"
     },
     "800302017": {
@@ -35564,12 +32135,6 @@ var _monster_2 = {
         "Status": [
             280030202,
             280030203
-        ],
-        "AllSkills": [
-            800302001,
-            800302002,
-            800302003,
-            800302004
         ],
         "Csxylic": "SCFragmentumMonsters/8003020"
     },
@@ -35621,12 +32186,6 @@ var _monster_2 = {
         "Status": [
             280030202,
             280030203
-        ],
-        "AllSkills": [
-            800302001,
-            800302002,
-            800302003,
-            800302004
         ],
         "Csxylic": "SCFragmentumMonsters/8003020"
     },
@@ -35688,15 +32247,6 @@ var _monster_2 = {
             280030303,
             280030306
         ],
-        "AllSkills": [
-            800303001,
-            800303002,
-            800303003,
-            800303004,
-            800303005,
-            800303006,
-            800303007
-        ],
         "Csxylic": "SCFragmentumMonsters/8003030"
     },
     "800303002": {
@@ -35756,15 +32306,6 @@ var _monster_2 = {
             280030302,
             280030303,
             280030306
-        ],
-        "AllSkills": [
-            800303001,
-            800303002,
-            800303003,
-            800303004,
-            800303005,
-            800303006,
-            800303007
         ],
         "Csxylic": "SCFragmentumMonsters/8003030"
     },
@@ -35826,15 +32367,6 @@ var _monster_2 = {
             280030303,
             280030306
         ],
-        "AllSkills": [
-            800303001,
-            800303002,
-            800303003,
-            800303004,
-            800303005,
-            800303006,
-            800303007
-        ],
         "Csxylic": "SCFragmentumMonsters/8003030"
     },
     "800303004": {
@@ -35891,15 +32423,6 @@ var _monster_2 = {
             280030302,
             280030303,
             280030306
-        ],
-        "AllSkills": [
-            800303001,
-            800303002,
-            800303003,
-            800303004,
-            800303005,
-            800303006,
-            800303007
         ],
         "Csxylic": "SCFragmentumMonsters/8003030"
     },
@@ -35958,15 +32481,6 @@ var _monster_2 = {
             280030303,
             280030306
         ],
-        "AllSkills": [
-            800303001,
-            800303002,
-            800303003,
-            800303004,
-            800303005,
-            800303006,
-            800303007
-        ],
         "Csxylic": "SCFragmentumMonsters/8003030"
     },
     "800303006": {
@@ -36023,15 +32537,6 @@ var _monster_2 = {
             280030302,
             280030303,
             280030306
-        ],
-        "AllSkills": [
-            800303001,
-            800303002,
-            800303003,
-            800303004,
-            800303005,
-            800303006,
-            800303007
         ],
         "Csxylic": "SCFragmentumMonsters/8003030"
     },
@@ -36093,15 +32598,6 @@ var _monster_2 = {
             280030303,
             280030306
         ],
-        "AllSkills": [
-            800303001,
-            800303002,
-            800303003,
-            800303004,
-            800303005,
-            800303006,
-            800303007
-        ],
         "Csxylic": "SCFragmentumMonsters/8003030"
     },
     "800303008": {
@@ -36162,15 +32658,6 @@ var _monster_2 = {
             280030303,
             280030306
         ],
-        "AllSkills": [
-            800303001,
-            800303002,
-            800303003,
-            800303004,
-            800303005,
-            800303006,
-            800303007
-        ],
         "Csxylic": "SCFragmentumMonsters/8003030"
     },
     "800303009": {
@@ -36228,15 +32715,6 @@ var _monster_2 = {
             280030303,
             280030306
         ],
-        "AllSkills": [
-            800303001,
-            800303002,
-            800303003,
-            800303004,
-            800303005,
-            800303006,
-            800303007
-        ],
         "Csxylic": "SCFragmentumMonsters/8003030"
     },
     "800303010": {
@@ -36293,15 +32771,6 @@ var _monster_2 = {
             280030302,
             280030303,
             280030306
-        ],
-        "AllSkills": [
-            800303001,
-            800303002,
-            800303003,
-            800303004,
-            800303005,
-            800303006,
-            800303007
         ],
         "Csxylic": "SCFragmentumMonsters/8003030"
     },
@@ -36364,15 +32833,6 @@ var _monster_2 = {
             280030303,
             280030306
         ],
-        "AllSkills": [
-            800303001,
-            800303002,
-            800303003,
-            800303004,
-            800303005,
-            800303006,
-            800303007
-        ],
         "Csxylic": "SCFragmentumMonsters/8003030"
     },
     "800303012": {
@@ -36432,15 +32892,6 @@ var _monster_2 = {
             280030302,
             280030303,
             280030306
-        ],
-        "AllSkills": [
-            800303001,
-            800303002,
-            800303003,
-            800303004,
-            800303005,
-            800303006,
-            800303007
         ],
         "Csxylic": "SCFragmentumMonsters/8003030"
     },
@@ -36502,15 +32953,6 @@ var _monster_2 = {
             280030303,
             280030306
         ],
-        "AllSkills": [
-            800303001,
-            800303002,
-            800303003,
-            800303004,
-            800303005,
-            800303006,
-            800303007
-        ],
         "Csxylic": "SCFragmentumMonsters/8003030"
     },
     "800303015": {
@@ -36570,15 +33012,6 @@ var _monster_2 = {
             280030302,
             280030303,
             280030306
-        ],
-        "AllSkills": [
-            800303001,
-            800303002,
-            800303003,
-            800303004,
-            800303005,
-            800303006,
-            800303007
         ],
         "Csxylic": "SCFragmentumMonsters/8003030"
     },
@@ -36640,15 +33073,6 @@ var _monster_2 = {
             280030303,
             280030306
         ],
-        "AllSkills": [
-            800303001,
-            800303002,
-            800303003,
-            800303004,
-            800303005,
-            800303006,
-            800303007
-        ],
         "Csxylic": "SCFragmentumMonsters/8003030"
     },
     "800303017": {
@@ -36705,15 +33129,6 @@ var _monster_2 = {
             280030302,
             280030303,
             280030306
-        ],
-        "AllSkills": [
-            800303001,
-            800303002,
-            800303003,
-            800303004,
-            800303005,
-            800303006,
-            800303007
         ],
         "Csxylic": "SCFragmentumMonsters/8003030"
     },
@@ -36774,15 +33189,6 @@ var _monster_2 = {
             280030302,
             280030303
         ],
-        "AllSkills": [
-            800303101,
-            800303102,
-            800303103,
-            800303104,
-            800303105,
-            800303106,
-            800303107
-        ],
         "IsBug": 1
     },
     "800304001": {
@@ -36838,13 +33244,6 @@ var _monster_2 = {
         "Status": [
             30020013,
             280030405
-        ],
-        "AllSkills": [
-            800304002,
-            800304003,
-            800304004,
-            800304005,
-            800304006
         ],
         "Csxylic": "SCFragmentumMonsters/8003040"
     },
@@ -36902,13 +33301,6 @@ var _monster_2 = {
             30020013,
             280030405
         ],
-        "AllSkills": [
-            800304002,
-            800304003,
-            800304004,
-            800304005,
-            800304006
-        ],
         "Csxylic": "SCFragmentumMonsters/8003040"
     },
     "800304003": {
@@ -36965,13 +33357,6 @@ var _monster_2 = {
             30020013,
             280030405
         ],
-        "AllSkills": [
-            800304002,
-            800304003,
-            800304004,
-            800304005,
-            800304006
-        ],
         "Csxylic": "SCFragmentumMonsters/8003040"
     },
     "800304004": {
@@ -37024,13 +33409,6 @@ var _monster_2 = {
         "Status": [
             30020013,
             280030405
-        ],
-        "AllSkills": [
-            800304002,
-            800304003,
-            800304004,
-            800304005,
-            800304006
         ],
         "Csxylic": "SCFragmentumMonsters/8003040"
     },
@@ -37088,13 +33466,6 @@ var _monster_2 = {
             30020013,
             280030405
         ],
-        "AllSkills": [
-            800304002,
-            800304003,
-            800304004,
-            800304005,
-            800304006
-        ],
         "Csxylic": "SCFragmentumMonsters/8003040"
     },
     "800304006": {
@@ -37150,13 +33521,6 @@ var _monster_2 = {
         "Status": [
             30020013,
             280030405
-        ],
-        "AllSkills": [
-            800304002,
-            800304003,
-            800304004,
-            800304005,
-            800304006
         ],
         "Csxylic": "SCFragmentumMonsters/8003040"
     },
@@ -37214,13 +33578,6 @@ var _monster_2 = {
             30020013,
             280030405
         ],
-        "AllSkills": [
-            800304002,
-            800304003,
-            800304004,
-            800304005,
-            800304006
-        ],
         "Csxylic": "SCFragmentumMonsters/8003040"
     },
     "800304008": {
@@ -37276,13 +33633,6 @@ var _monster_2 = {
         "Status": [
             30020013,
             280030405
-        ],
-        "AllSkills": [
-            800304002,
-            800304003,
-            800304004,
-            800304005,
-            800304006
         ],
         "Csxylic": "SCFragmentumMonsters/8003040"
     },
@@ -37341,13 +33691,6 @@ var _monster_2 = {
             30020013,
             280030405
         ],
-        "AllSkills": [
-            800304002,
-            800304003,
-            800304004,
-            800304005,
-            800304006
-        ],
         "Csxylic": "SCFragmentumMonsters/8003040"
     },
     "800304010": {
@@ -37405,13 +33748,6 @@ var _monster_2 = {
             30020013,
             280030405
         ],
-        "AllSkills": [
-            800304002,
-            800304003,
-            800304004,
-            800304005,
-            800304006
-        ],
         "Csxylic": "SCFragmentumMonsters/8003040"
     },
     "800304011": {
@@ -37464,13 +33800,6 @@ var _monster_2 = {
         "Status": [
             30020013,
             280030405
-        ],
-        "AllSkills": [
-            800304002,
-            800304003,
-            800304004,
-            800304005,
-            800304006
         ],
         "Csxylic": "SCFragmentumMonsters/8003040"
     },
@@ -37528,13 +33857,6 @@ var _monster_2 = {
             30020013,
             280030405
         ],
-        "AllSkills": [
-            800304002,
-            800304003,
-            800304004,
-            800304005,
-            800304006
-        ],
         "Csxylic": "SCFragmentumMonsters/8003040"
     },
     "800305001": {
@@ -37590,13 +33912,6 @@ var _monster_2 = {
             30020003,
             280130201,
             280130202
-        ],
-        "AllSkills": [
-            800305001,
-            800305002,
-            800305003,
-            800305004,
-            800305005
         ],
         "Csxylic": "SCFragmentumMonsters/8003050"
     },
@@ -37654,13 +33969,6 @@ var _monster_2 = {
             280130201,
             280130202
         ],
-        "AllSkills": [
-            800305001,
-            800305002,
-            800305003,
-            800305004,
-            800305005
-        ],
         "Csxylic": "SCFragmentumMonsters/8003050"
     },
     "800305003": {
@@ -37717,13 +34025,6 @@ var _monster_2 = {
             280130201,
             280130202
         ],
-        "AllSkills": [
-            800305001,
-            800305002,
-            800305003,
-            800305004,
-            800305005
-        ],
         "Csxylic": "SCFragmentumMonsters/8003050"
     },
     "800305004": {
@@ -37779,13 +34080,6 @@ var _monster_2 = {
             280130201,
             280130202
         ],
-        "AllSkills": [
-            800305001,
-            800305002,
-            800305003,
-            800305004,
-            800305005
-        ],
         "Csxylic": "SCFragmentumMonsters/8003050"
     },
     "800305005": {
@@ -37840,13 +34134,6 @@ var _monster_2 = {
             30020003,
             280130201,
             280130202
-        ],
-        "AllSkills": [
-            800305001,
-            800305002,
-            800305003,
-            800305004,
-            800305005
         ],
         "Csxylic": "SCFragmentumMonsters/8003050"
     },
@@ -37904,13 +34191,6 @@ var _monster_2 = {
             280130201,
             280130202
         ],
-        "AllSkills": [
-            800305001,
-            800305002,
-            800305003,
-            800305004,
-            800305005
-        ],
         "Csxylic": "SCFragmentumMonsters/8003050"
     },
     "800305007": {
@@ -37963,13 +34243,6 @@ var _monster_2 = {
             30020003,
             280130201,
             280130202
-        ],
-        "AllSkills": [
-            800305001,
-            800305002,
-            800305003,
-            800305004,
-            800305005
         ],
         "Csxylic": "SCFragmentumMonsters/8003050"
     },
@@ -38026,13 +34299,6 @@ var _monster_2 = {
             30020003,
             280130201,
             280130202
-        ],
-        "AllSkills": [
-            800305001,
-            800305002,
-            800305003,
-            800305004,
-            800305005
         ],
         "Csxylic": "SCFragmentumMonsters/8003050"
     },
@@ -38091,13 +34357,6 @@ var _monster_2 = {
             280130201,
             280130202
         ],
-        "AllSkills": [
-            800305001,
-            800305002,
-            800305003,
-            800305004,
-            800305005
-        ],
         "Csxylic": "SCFragmentumMonsters/8003050"
     },
     "800305010": {
@@ -38153,13 +34412,6 @@ var _monster_2 = {
             30020003,
             280130201,
             280130202
-        ],
-        "AllSkills": [
-            800305001,
-            800305002,
-            800305003,
-            800305004,
-            800305005
         ],
         "Csxylic": "SCFragmentumMonsters/8003050"
     },
@@ -38217,13 +34469,6 @@ var _monster_2 = {
             280130201,
             280130202
         ],
-        "AllSkills": [
-            800305001,
-            800305002,
-            800305003,
-            800305004,
-            800305005
-        ],
         "Csxylic": "SCFragmentumMonsters/8003050"
     },
     "800305012": {
@@ -38280,13 +34525,6 @@ var _monster_2 = {
             280130201,
             280130202
         ],
-        "AllSkills": [
-            800305001,
-            800305002,
-            800305003,
-            800305004,
-            800305005
-        ],
         "Csxylic": "SCFragmentumMonsters/8003050"
     },
     "800305015": {
@@ -38339,13 +34577,6 @@ var _monster_2 = {
             30020003,
             280130201,
             280130202
-        ],
-        "AllSkills": [
-            800305001,
-            800305002,
-            800305003,
-            800305004,
-            800305005
         ],
         "Csxylic": "SCFragmentumMonsters/8003050"
     },
@@ -38403,13 +34634,6 @@ var _monster_2 = {
             280130201,
             280130202
         ],
-        "AllSkills": [
-            800305001,
-            800305002,
-            800305003,
-            800305004,
-            800305005
-        ],
         "Csxylic": "SCFragmentumMonsters/8003050"
     },
     "801101001": {
@@ -38448,9 +34672,6 @@ var _monster_2 = {
         "Camp": 6,
         "Icon": "mostericon/Monster_8011010.png",
         "Figure": "monsterfigure/Monster_8011010.png",
-        "AllSkills": [
-            801101001
-        ],
         "Csxylic": "SCAntimatterRegion/8011010"
     },
     "801101002": {
@@ -38489,9 +34710,6 @@ var _monster_2 = {
         "Camp": 6,
         "Icon": "mostericon/Monster_8011010.png",
         "Figure": "monsterfigure/Monster_8011010.png",
-        "AllSkills": [
-            801101001
-        ],
         "Csxylic": "SCAntimatterRegion/8011010"
     },
     "801101003": {
@@ -38530,9 +34748,6 @@ var _monster_2 = {
         "Camp": 6,
         "Icon": "mostericon/Monster_8011010.png",
         "Figure": "monsterfigure/Monster_8011010.png",
-        "AllSkills": [
-            801101001
-        ],
         "Csxylic": "SCAntimatterRegion/8011010"
     },
     "801101004": {
@@ -38571,9 +34786,6 @@ var _monster_2 = {
         "Camp": 6,
         "Icon": "mostericon/Monster_8011010.png",
         "Figure": "monsterfigure/Monster_8011010.png",
-        "AllSkills": [
-            801101001
-        ],
         "Csxylic": "SCAntimatterRegion/8011010"
     },
     "801101005": {
@@ -38615,9 +34827,6 @@ var _monster_2 = {
         "Camp": 6,
         "Icon": "mostericon/Monster_8011010.png",
         "Figure": "monsterfigure/Monster_8011010.png",
-        "AllSkills": [
-            801101001
-        ],
         "Csxylic": "SCAntimatterRegion/8011010"
     },
     "801101006": {
@@ -38656,9 +34865,6 @@ var _monster_2 = {
         "Camp": 6,
         "Icon": "mostericon/Monster_8011010.png",
         "Figure": "monsterfigure/Monster_8011010.png",
-        "AllSkills": [
-            801101001
-        ],
         "Csxylic": "SCAntimatterRegion/8011010"
     },
     "801101007": {
@@ -38697,9 +34903,6 @@ var _monster_2 = {
         "Camp": 6,
         "Icon": "mostericon/Monster_8011010.png",
         "Figure": "monsterfigure/Monster_8011010.png",
-        "AllSkills": [
-            801101001
-        ],
         "Csxylic": "SCAntimatterRegion/8011010"
     },
     "801101008": {
@@ -38738,9 +34941,6 @@ var _monster_2 = {
         "Camp": 6,
         "Icon": "mostericon/Monster_8011010.png",
         "Figure": "monsterfigure/Monster_8011010.png",
-        "AllSkills": [
-            801101001
-        ],
         "Csxylic": "SCAntimatterRegion/8011010"
     },
     "801101009": {
@@ -38779,9 +34979,6 @@ var _monster_2 = {
         "Camp": 6,
         "Icon": "mostericon/Monster_8011010.png",
         "Figure": "monsterfigure/Monster_8011010.png",
-        "AllSkills": [
-            801101001
-        ],
         "Csxylic": "SCAntimatterRegion/8011010"
     },
     "801102001": {
@@ -38820,9 +35017,6 @@ var _monster_2 = {
         "Camp": 6,
         "Icon": "mostericon/Monster_8011020.png",
         "Figure": "monsterfigure/Monster_8011020.png",
-        "AllSkills": [
-            801102001
-        ],
         "Csxylic": "SCAntimatterRegion/8011020"
     },
     "801102002": {
@@ -38864,9 +35058,6 @@ var _monster_2 = {
         "Camp": 6,
         "Icon": "mostericon/Monster_8011020.png",
         "Figure": "monsterfigure/Monster_8011020.png",
-        "AllSkills": [
-            801102001
-        ],
         "Csxylic": "SCAntimatterRegion/8011020"
     },
     "801102003": {
@@ -38905,9 +35096,6 @@ var _monster_2 = {
         "Camp": 6,
         "Icon": "mostericon/Monster_8011020.png",
         "Figure": "monsterfigure/Monster_8011020.png",
-        "AllSkills": [
-            801102001
-        ],
         "Csxylic": "SCAntimatterRegion/8011020"
     },
     "801102004": {
@@ -38946,9 +35134,6 @@ var _monster_2 = {
         "Camp": 6,
         "Icon": "mostericon/Monster_8011020.png",
         "Figure": "monsterfigure/Monster_8011020.png",
-        "AllSkills": [
-            801102001
-        ],
         "Csxylic": "SCAntimatterRegion/8011020"
     },
     "801102005": {
@@ -38990,9 +35175,6 @@ var _monster_2 = {
         "Camp": 6,
         "Icon": "mostericon/Monster_8011020.png",
         "Figure": "monsterfigure/Monster_8011020.png",
-        "AllSkills": [
-            801102001
-        ],
         "Csxylic": "SCAntimatterRegion/8011020"
     },
     "801102007": {
@@ -39031,9 +35213,6 @@ var _monster_2 = {
         "Camp": 6,
         "Icon": "mostericon/Monster_8011020.png",
         "Figure": "monsterfigure/Monster_8011020.png",
-        "AllSkills": [
-            801102001
-        ],
         "Csxylic": "SCAntimatterRegion/8011020"
     },
     "801102008": {
@@ -39072,9 +35251,6 @@ var _monster_2 = {
         "Camp": 6,
         "Icon": "mostericon/Monster_8011020.png",
         "Figure": "monsterfigure/Monster_8011020.png",
-        "AllSkills": [
-            801102001
-        ],
         "Csxylic": "SCAntimatterRegion/8011020"
     },
     "801102009": {
@@ -39112,9 +35288,6 @@ var _monster_2 = {
         "Camp": 6,
         "Icon": "mostericon/Monster_8011020.png",
         "Figure": "monsterfigure/Monster_8011020.png",
-        "AllSkills": [
-            801102001
-        ],
         "Csxylic": "SCAntimatterRegion/8011020"
     },
     "801201001": {
@@ -39162,10 +35335,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_8012010.png",
         "Status": [
             280120101
-        ],
-        "AllSkills": [
-            801201001,
-            801201002
         ],
         "Csxylic": "SCAntimatterRegion/8012010"
     },
@@ -39215,10 +35384,6 @@ var _monster_2 = {
         "Status": [
             280120101
         ],
-        "AllSkills": [
-            801201001,
-            801201002
-        ],
         "Csxylic": "SCAntimatterRegion/8012010"
     },
     "801201003": {
@@ -39267,10 +35432,6 @@ var _monster_2 = {
         "Status": [
             280120101
         ],
-        "AllSkills": [
-            801201001,
-            801201002
-        ],
         "Csxylic": "SCAntimatterRegion/8012010"
     },
     "801201004": {
@@ -39318,10 +35479,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_8012010.png",
         "Status": [
             280120101
-        ],
-        "AllSkills": [
-            801201001,
-            801201002
         ],
         "Csxylic": "SCAntimatterRegion/8012010"
     },
@@ -39375,10 +35532,6 @@ var _monster_2 = {
         "Status": [
             280120101
         ],
-        "AllSkills": [
-            801201001,
-            801201002
-        ],
         "Csxylic": "SCAntimatterRegion/8012010"
     },
     "801201006": {
@@ -39426,10 +35579,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_8012010.png",
         "Status": [
             280120101
-        ],
-        "AllSkills": [
-            801201001,
-            801201002
         ],
         "Csxylic": "SCAntimatterRegion/8012010"
     },
@@ -39482,10 +35631,6 @@ var _monster_2 = {
         "Status": [
             280120101
         ],
-        "AllSkills": [
-            801201001,
-            801201002
-        ],
         "Csxylic": "SCAntimatterRegion/8012010"
     },
     "801201008": {
@@ -39534,10 +35679,6 @@ var _monster_2 = {
         "Status": [
             280120101
         ],
-        "AllSkills": [
-            801201001,
-            801201002
-        ],
         "Csxylic": "SCAntimatterRegion/8012010"
     },
     "801201009": {
@@ -39585,10 +35726,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_8012010.png",
         "Status": [
             280120101
-        ],
-        "AllSkills": [
-            801201001,
-            801201002
         ],
         "Csxylic": "SCAntimatterRegion/8012010"
     },
@@ -39641,10 +35778,6 @@ var _monster_2 = {
         "Status": [
             280120101
         ],
-        "AllSkills": [
-            801201001,
-            801201002
-        ],
         "Csxylic": "SCAntimatterRegion/8012010"
     },
     "801201011": {
@@ -39692,10 +35825,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_8012010.png",
         "Status": [
             280120101
-        ],
-        "AllSkills": [
-            801201001,
-            801201002
         ],
         "Csxylic": "SCAntimatterRegion/8012010"
     },
@@ -39745,10 +35874,6 @@ var _monster_2 = {
         "Status": [
             280120101
         ],
-        "AllSkills": [
-            801201001,
-            801201002
-        ],
         "Csxylic": "SCAntimatterRegion/8012010"
     },
     "801201013": {
@@ -39796,10 +35921,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_8012010.png",
         "Status": [
             280120101
-        ],
-        "AllSkills": [
-            801201001,
-            801201002
         ],
         "Csxylic": "SCAntimatterRegion/8012010"
     },
@@ -39852,10 +35973,6 @@ var _monster_2 = {
         "Status": [
             280120101
         ],
-        "AllSkills": [
-            801201001,
-            801201002
-        ],
         "Csxylic": "SCAntimatterRegion/8012010"
     },
     "801201015": {
@@ -39906,10 +36023,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_8012010.png",
         "Status": [
             280120101
-        ],
-        "AllSkills": [
-            801201001,
-            801201002
         ],
         "Csxylic": "SCAntimatterRegion/8012010"
     },
@@ -39962,10 +36075,6 @@ var _monster_2 = {
         "Status": [
             280120101
         ],
-        "AllSkills": [
-            801201001,
-            801201002
-        ],
         "Csxylic": "SCAntimatterRegion/8012010"
     },
     "801201017": {
@@ -40017,10 +36126,6 @@ var _monster_2 = {
         "Status": [
             280120101
         ],
-        "AllSkills": [
-            801201001,
-            801201002
-        ],
         "Csxylic": "SCAntimatterRegion/8012010"
     },
     "801201018": {
@@ -40068,10 +36173,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_8012010.png",
         "Status": [
             280120101
-        ],
-        "AllSkills": [
-            801201001,
-            801201002
         ],
         "Csxylic": "SCAntimatterRegion/8012010"
     },
@@ -40121,10 +36222,6 @@ var _monster_2 = {
         "Status": [
             280120101
         ],
-        "AllSkills": [
-            801201001,
-            801201002
-        ],
         "Csxylic": "SCAntimatterRegion/8012010"
     },
     "801201020": {
@@ -40172,10 +36269,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_8012010.png",
         "Status": [
             280120101
-        ],
-        "AllSkills": [
-            801201001,
-            801201002
         ],
         "Csxylic": "SCAntimatterRegion/8012010"
     },
@@ -40225,10 +36318,6 @@ var _monster_2 = {
         "Status": [
             280120101
         ],
-        "AllSkills": [
-            801201001,
-            801201002
-        ],
         "Csxylic": "SCAntimatterRegion/8012010"
     },
     "801201023": {
@@ -40276,10 +36365,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_8012010.png",
         "Status": [
             280120101
-        ],
-        "AllSkills": [
-            801201001,
-            801201002
         ],
         "Csxylic": "SCAntimatterRegion/8012010"
     },
@@ -40329,10 +36414,6 @@ var _monster_2 = {
         "Status": [
             280120101
         ],
-        "AllSkills": [
-            801201001,
-            801201002
-        ],
         "Csxylic": "SCAntimatterRegion/8012010"
     },
     "801201025": {
@@ -40380,10 +36461,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_8012010.png",
         "Status": [
             280120101
-        ],
-        "AllSkills": [
-            801201001,
-            801201002
         ],
         "Csxylic": "SCAntimatterRegion/8012010"
     },
@@ -40436,10 +36513,6 @@ var _monster_2 = {
         "Status": [
             280120101
         ],
-        "AllSkills": [
-            801201001,
-            801201002
-        ],
         "Csxylic": "SCAntimatterRegion/8012010"
     },
     "801201027": {
@@ -40488,10 +36561,6 @@ var _monster_2 = {
         "Status": [
             280120101
         ],
-        "AllSkills": [
-            801201001,
-            801201002
-        ],
         "Csxylic": "SCAntimatterRegion/8012010"
     },
     "801201028": {
@@ -40539,10 +36608,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_8012010.png",
         "Status": [
             280120101
-        ],
-        "AllSkills": [
-            801201001,
-            801201002
         ],
         "Csxylic": "SCAntimatterRegion/8012010"
     },
@@ -40593,10 +36658,6 @@ var _monster_2 = {
         "Status": [
             280120101
         ],
-        "AllSkills": [
-            801201001,
-            801201002
-        ],
         "Csxylic": "SCAntimatterRegion/8012010"
     },
     "801202001": {
@@ -40638,10 +36699,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_8012020.png",
         "Status": [
             280120201
-        ],
-        "AllSkills": [
-            801202001,
-            801202002
         ],
         "Csxylic": "SCAntimatterRegion/8012020"
     },
@@ -40685,10 +36742,6 @@ var _monster_2 = {
         "Status": [
             280120201
         ],
-        "AllSkills": [
-            801202001,
-            801202002
-        ],
         "Csxylic": "SCAntimatterRegion/8012020"
     },
     "801202003": {
@@ -40730,10 +36783,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_8012020.png",
         "Status": [
             280120201
-        ],
-        "AllSkills": [
-            801202001,
-            801202002
         ],
         "Csxylic": "SCAntimatterRegion/8012020"
     },
@@ -40777,10 +36826,6 @@ var _monster_2 = {
         "Status": [
             280120201
         ],
-        "AllSkills": [
-            801202001,
-            801202002
-        ],
         "Csxylic": "SCAntimatterRegion/8012020"
     },
     "801202005": {
@@ -40823,10 +36868,6 @@ var _monster_2 = {
         "Status": [
             280120201
         ],
-        "AllSkills": [
-            801202001,
-            801202002
-        ],
         "Csxylic": "SCAntimatterRegion/8012020"
     },
     "801202006": {
@@ -40868,10 +36909,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_8012020.png",
         "Status": [
             280120201
-        ],
-        "AllSkills": [
-            801202001,
-            801202002
         ],
         "Csxylic": "SCAntimatterRegion/8012020"
     },
@@ -40918,10 +36955,6 @@ var _monster_2 = {
         "Status": [
             280120201
         ],
-        "AllSkills": [
-            801202001,
-            801202002
-        ],
         "Csxylic": "SCAntimatterRegion/8012020"
     },
     "801202008": {
@@ -40967,10 +37000,6 @@ var _monster_2 = {
         "Status": [
             280120201
         ],
-        "AllSkills": [
-            801202001,
-            801202002
-        ],
         "Csxylic": "SCAntimatterRegion/8012020"
     },
     "801202009": {
@@ -41012,10 +37041,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_8012020.png",
         "Status": [
             280120201
-        ],
-        "AllSkills": [
-            801202001,
-            801202002
         ],
         "Csxylic": "SCAntimatterRegion/8012020"
     },
@@ -41062,10 +37087,6 @@ var _monster_2 = {
         "Status": [
             280120201
         ],
-        "AllSkills": [
-            801202001,
-            801202002
-        ],
         "Csxylic": "SCAntimatterRegion/8012020"
     },
     "801202011": {
@@ -41107,10 +37128,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_8012020.png",
         "Status": [
             280120201
-        ],
-        "AllSkills": [
-            801202001,
-            801202002
         ],
         "Csxylic": "SCAntimatterRegion/8012020"
     },
@@ -41154,10 +37171,6 @@ var _monster_2 = {
         "Status": [
             280120201
         ],
-        "AllSkills": [
-            801202001,
-            801202002
-        ],
         "Csxylic": "SCAntimatterRegion/8012020"
     },
     "801202013": {
@@ -41199,10 +37212,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_8012020.png",
         "Status": [
             280120201
-        ],
-        "AllSkills": [
-            801202001,
-            801202002
         ],
         "Csxylic": "SCAntimatterRegion/8012020"
     },
@@ -41248,10 +37257,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_8012020.png",
         "Status": [
             280120201
-        ],
-        "AllSkills": [
-            801202101,
-            801202102
         ]
     },
     "801202102": {
@@ -41296,10 +37301,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_8012020.png",
         "Status": [
             280120201
-        ],
-        "AllSkills": [
-            801202101,
-            801202102
         ]
     },
     "801202103": {
@@ -41341,10 +37342,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_8012020.png",
         "Status": [
             280120201
-        ],
-        "AllSkills": [
-            801202101,
-            801202102
         ]
     },
     "801203001": {
@@ -41388,10 +37385,6 @@ var _monster_2 = {
             280120301,
             280120302
         ],
-        "AllSkills": [
-            801203001,
-            801203002
-        ],
         "Csxylic": "SCAntimatterRegion/8012030"
     },
     "801203002": {
@@ -41434,10 +37427,6 @@ var _monster_2 = {
         "Status": [
             280120301,
             280120302
-        ],
-        "AllSkills": [
-            801203001,
-            801203002
         ],
         "Csxylic": "SCAntimatterRegion/8012030"
     },
@@ -41485,10 +37474,6 @@ var _monster_2 = {
             280120301,
             280120302
         ],
-        "AllSkills": [
-            801203001,
-            801203002
-        ],
         "Csxylic": "SCAntimatterRegion/8012030"
     },
     "801203004": {
@@ -41532,10 +37517,6 @@ var _monster_2 = {
             280120301,
             280120302
         ],
-        "AllSkills": [
-            801203001,
-            801203002
-        ],
         "Csxylic": "SCAntimatterRegion/8012030"
     },
     "801203005": {
@@ -41578,10 +37559,6 @@ var _monster_2 = {
         "Status": [
             280120301,
             280120302
-        ],
-        "AllSkills": [
-            801203001,
-            801203002
         ],
         "Csxylic": "SCAntimatterRegion/8012030"
     },
@@ -41629,10 +37606,6 @@ var _monster_2 = {
             280120301,
             280120302
         ],
-        "AllSkills": [
-            801203001,
-            801203002
-        ],
         "Csxylic": "SCAntimatterRegion/8012030"
     },
     "801203007": {
@@ -41675,10 +37648,6 @@ var _monster_2 = {
         "Status": [
             280120301,
             280120302
-        ],
-        "AllSkills": [
-            801203001,
-            801203002
         ],
         "Csxylic": "SCAntimatterRegion/8012030"
     },
@@ -41726,10 +37695,6 @@ var _monster_2 = {
             280120301,
             280120302
         ],
-        "AllSkills": [
-            801203001,
-            801203002
-        ],
         "Csxylic": "SCAntimatterRegion/8012030"
     },
     "801301001": {
@@ -41775,13 +37740,6 @@ var _monster_2 = {
         "Status": [
             30020027,
             280130101
-        ],
-        "AllSkills": [
-            801301001,
-            801301002,
-            801301003,
-            801301004,
-            801301005
         ],
         "Csxylic": "SCAntimatterRegion/8013010"
     },
@@ -41829,13 +37787,6 @@ var _monster_2 = {
             30020027,
             280130101
         ],
-        "AllSkills": [
-            801301001,
-            801301002,
-            801301003,
-            801301004,
-            801301005
-        ],
         "Csxylic": "SCAntimatterRegion/8013010"
     },
     "801301003": {
@@ -41881,13 +37832,6 @@ var _monster_2 = {
         "Status": [
             30020027,
             280130101
-        ],
-        "AllSkills": [
-            801301001,
-            801301002,
-            801301003,
-            801301004,
-            801301005
         ],
         "Csxylic": "SCAntimatterRegion/8013010"
     },
@@ -41935,13 +37879,6 @@ var _monster_2 = {
             30020027,
             280130101
         ],
-        "AllSkills": [
-            801301001,
-            801301002,
-            801301003,
-            801301004,
-            801301005
-        ],
         "Csxylic": "SCAntimatterRegion/8013010"
     },
     "801301005": {
@@ -41987,13 +37924,6 @@ var _monster_2 = {
         "Status": [
             30020027,
             280130101
-        ],
-        "AllSkills": [
-            801301001,
-            801301002,
-            801301003,
-            801301004,
-            801301005
         ],
         "Csxylic": "SCAntimatterRegion/8013010"
     },
@@ -42041,13 +37971,6 @@ var _monster_2 = {
             30020027,
             280130101
         ],
-        "AllSkills": [
-            801301001,
-            801301002,
-            801301003,
-            801301004,
-            801301005
-        ],
         "Csxylic": "SCAntimatterRegion/8013010"
     },
     "801301007": {
@@ -42093,13 +38016,6 @@ var _monster_2 = {
         "Status": [
             30020027,
             280130101
-        ],
-        "AllSkills": [
-            801301001,
-            801301002,
-            801301003,
-            801301004,
-            801301005
         ],
         "Csxylic": "SCAntimatterRegion/8013010"
     },
@@ -42147,13 +38063,6 @@ var _monster_2 = {
             30020027,
             280130101
         ],
-        "AllSkills": [
-            801301001,
-            801301002,
-            801301003,
-            801301004,
-            801301005
-        ],
         "Csxylic": "SCAntimatterRegion/8013010"
     },
     "801301009": {
@@ -42200,13 +38109,6 @@ var _monster_2 = {
             30020027,
             280130101
         ],
-        "AllSkills": [
-            801301001,
-            801301002,
-            801301003,
-            801301004,
-            801301005
-        ],
         "Csxylic": "SCAntimatterRegion/8013010"
     },
     "801301010": {
@@ -42252,13 +38154,6 @@ var _monster_2 = {
         "Status": [
             30020027,
             280130101
-        ],
-        "AllSkills": [
-            801301001,
-            801301002,
-            801301003,
-            801301004,
-            801301005
         ],
         "Csxylic": "SCAntimatterRegion/8013010"
     },
@@ -42310,13 +38205,6 @@ var _monster_2 = {
             30020027,
             280130101
         ],
-        "AllSkills": [
-            801301001,
-            801301002,
-            801301003,
-            801301004,
-            801301005
-        ],
         "Csxylic": "SCAntimatterRegion/8013010"
     },
     "801301012": {
@@ -42365,13 +38253,6 @@ var _monster_2 = {
         "Status": [
             30020027,
             280130101
-        ],
-        "AllSkills": [
-            801301001,
-            801301002,
-            801301003,
-            801301004,
-            801301005
         ],
         "Csxylic": "SCAntimatterRegion/8013010"
     },
@@ -42423,13 +38304,6 @@ var _monster_2 = {
             30020027,
             280130101
         ],
-        "AllSkills": [
-            801301001,
-            801301002,
-            801301003,
-            801301004,
-            801301005
-        ],
         "Csxylic": "SCAntimatterRegion/8013010"
     },
     "801301014": {
@@ -42480,13 +38354,6 @@ var _monster_2 = {
             30020027,
             280130101
         ],
-        "AllSkills": [
-            801301001,
-            801301002,
-            801301003,
-            801301004,
-            801301005
-        ],
         "Csxylic": "SCAntimatterRegion/8013010"
     },
     "801301015": {
@@ -42535,13 +38402,6 @@ var _monster_2 = {
         "Status": [
             30020027,
             280130101
-        ],
-        "AllSkills": [
-            801301001,
-            801301002,
-            801301003,
-            801301004,
-            801301005
         ],
         "Csxylic": "SCAntimatterRegion/8013010"
     },
@@ -42592,13 +38452,6 @@ var _monster_2 = {
             30020027,
             280130101
         ],
-        "AllSkills": [
-            801301001,
-            801301002,
-            801301003,
-            801301004,
-            801301005
-        ],
         "Csxylic": "SCAntimatterRegion/8013010"
     },
     "801301018": {
@@ -42644,13 +38497,6 @@ var _monster_2 = {
         "Status": [
             30020027,
             280130101
-        ],
-        "AllSkills": [
-            801301001,
-            801301002,
-            801301003,
-            801301004,
-            801301005
         ],
         "Csxylic": "SCAntimatterRegion/8013010"
     },
@@ -42701,13 +38547,6 @@ var _monster_2 = {
             30020027,
             280130101
         ],
-        "AllSkills": [
-            801301001,
-            801301002,
-            801301003,
-            801301004,
-            801301005
-        ],
         "Csxylic": "SCAntimatterRegion/8013010"
     },
     "801301021": {
@@ -42756,13 +38595,6 @@ var _monster_2 = {
         "Status": [
             30020027,
             280130101
-        ],
-        "AllSkills": [
-            801301001,
-            801301002,
-            801301003,
-            801301004,
-            801301005
         ],
         "Csxylic": "SCAntimatterRegion/8013010"
     },
@@ -42815,11 +38647,6 @@ var _monster_2 = {
             280240103,
             280240104,
             280240105
-        ],
-        "AllSkills": [
-            802201001,
-            802201002,
-            802201004
         ],
         "Csxylic": "SCTheSwarm/8022010"
     },
@@ -42877,11 +38704,6 @@ var _monster_2 = {
             30020029,
             280240103
         ],
-        "AllSkills": [
-            802202001,
-            802202002,
-            802202004
-        ],
         "Csxylic": "SCTheSwarm/8022020"
     },
     "802202002": {
@@ -42935,11 +38757,6 @@ var _monster_2 = {
             30020029,
             280240103
         ],
-        "AllSkills": [
-            802202001,
-            802202002,
-            802202004
-        ],
         "Csxylic": "SCTheSwarm/8022020"
     },
     "802202003": {
@@ -42992,11 +38809,6 @@ var _monster_2 = {
         "Status": [
             30020029,
             280240103
-        ],
-        "AllSkills": [
-            802202001,
-            802202002,
-            802202004
         ],
         "Csxylic": "SCTheSwarm/8022020"
     },
@@ -43066,15 +38878,6 @@ var _monster_2 = {
             280240102,
             280240103
         ],
-        "AllSkills": [
-            802401101,
-            802401102,
-            802401103,
-            802401104,
-            802401105,
-            802401106,
-            802401109
-        ],
         "Csxylic": "SCTheSwarm/8024011"
     },
     "802501001": {
@@ -43137,14 +38940,6 @@ var _monster_2 = {
         "Camp": 8,
         "Icon": "mostericon/Monster_8025010.png",
         "Figure": "monsterfigure/Monster_8025010.png",
-        "AllSkills": [
-            802501001,
-            802501002,
-            802501003,
-            802501005,
-            802501006,
-            802501007
-        ],
         "Csxylic": "SCTheSwarm/8025010"
     },
     "803201001": {
@@ -43192,10 +38987,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_8032010.png",
         "Status": [
             280330101
-        ],
-        "AllSkills": [
-            803201001,
-            803201002
         ],
         "Csxylic": "SCInterastralPeaceCorporation/8032010"
     },
@@ -43245,10 +39036,6 @@ var _monster_2 = {
         "Status": [
             280330101
         ],
-        "AllSkills": [
-            803201001,
-            803201002
-        ],
         "Csxylic": "SCInterastralPeaceCorporation/8032010"
     },
     "803201003": {
@@ -43296,10 +39083,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_8032010.png",
         "Status": [
             280330101
-        ],
-        "AllSkills": [
-            803201001,
-            803201002
         ],
         "Csxylic": "SCInterastralPeaceCorporation/8032010",
         "IsIllusion": 1
@@ -43349,10 +39132,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_8032010.png",
         "Status": [
             280330101
-        ],
-        "AllSkills": [
-            803201001,
-            803201002
         ],
         "Csxylic": "SCInterastralPeaceCorporation/8032010",
         "IsIllusion": 1
@@ -43407,10 +39186,6 @@ var _monster_2 = {
         "Status": [
             280330101
         ],
-        "AllSkills": [
-            803201001,
-            803201002
-        ],
         "Csxylic": "SCInterastralPeaceCorporation/8032010"
     },
     "803201006": {
@@ -43458,10 +39233,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_8032010.png",
         "Status": [
             280330101
-        ],
-        "AllSkills": [
-            803201001,
-            803201002
         ],
         "Csxylic": "SCInterastralPeaceCorporation/8032010"
     },
@@ -43511,10 +39282,6 @@ var _monster_2 = {
         "Status": [
             280330101
         ],
-        "AllSkills": [
-            803202001,
-            803202002
-        ],
         "Csxylic": "SCInterastralPeaceCorporation/8032020"
     },
     "803202002": {
@@ -43562,10 +39329,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_8032020.png",
         "Status": [
             280330101
-        ],
-        "AllSkills": [
-            803202001,
-            803202002
         ],
         "Csxylic": "SCInterastralPeaceCorporation/8032020"
     },
@@ -43615,10 +39378,6 @@ var _monster_2 = {
         "Status": [
             280330101
         ],
-        "AllSkills": [
-            803202001,
-            803202002
-        ],
         "Csxylic": "SCInterastralPeaceCorporation/8032020",
         "IsIllusion": 1
     },
@@ -43667,10 +39426,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_8032020.png",
         "Status": [
             280330101
-        ],
-        "AllSkills": [
-            803202001,
-            803202002
         ],
         "Csxylic": "SCInterastralPeaceCorporation/8032020"
     },
@@ -43723,10 +39478,6 @@ var _monster_2 = {
         "Status": [
             280330101
         ],
-        "AllSkills": [
-            803202001,
-            803202002
-        ],
         "Csxylic": "SCInterastralPeaceCorporation/8032020"
     },
     "803202006": {
@@ -43775,10 +39526,6 @@ var _monster_2 = {
         "Status": [
             280330101
         ],
-        "AllSkills": [
-            803202001,
-            803202002
-        ],
         "Csxylic": "SCInterastralPeaceCorporation/8032020"
     },
     "803301001": {
@@ -43825,15 +39572,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_8033010.png",
         "Status": [
             280330101
-        ],
-        "AllSkills": [
-            803301001,
-            803301002,
-            803301003,
-            803301004,
-            803301005,
-            803301006,
-            803301007
         ],
         "Csxylic": "SCInterastralPeaceCorporation/8033010"
     },
@@ -43884,15 +39622,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_8033010.png",
         "Status": [
             280330101
-        ],
-        "AllSkills": [
-            803301001,
-            803301002,
-            803301003,
-            803301004,
-            803301005,
-            803301006,
-            803301007
         ],
         "Csxylic": "SCInterastralPeaceCorporation/8033010",
         "IsIllusion": 1
@@ -43945,15 +39674,6 @@ var _monster_2 = {
         "Status": [
             280330101
         ],
-        "AllSkills": [
-            803301001,
-            803301002,
-            803301003,
-            803301004,
-            803301005,
-            803301006,
-            803301007
-        ],
         "Csxylic": "SCInterastralPeaceCorporation/8033010"
     },
     "803301004": {
@@ -44005,15 +39725,6 @@ var _monster_2 = {
         "Status": [
             280330101
         ],
-        "AllSkills": [
-            803301001,
-            803301002,
-            803301003,
-            803301004,
-            803301005,
-            803301006,
-            803301007
-        ],
         "Csxylic": "SCInterastralPeaceCorporation/8033010"
     },
     "803301005": {
@@ -44060,15 +39771,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_8033010.png",
         "Status": [
             280330101
-        ],
-        "AllSkills": [
-            803301001,
-            803301002,
-            803301003,
-            803301004,
-            803301005,
-            803301006,
-            803301007
         ],
         "Csxylic": "SCInterastralPeaceCorporation/8033010"
     },
@@ -44126,15 +39828,6 @@ var _monster_2 = {
         "Status": [
             280330101
         ],
-        "AllSkills": [
-            803301101,
-            803301102,
-            803301103,
-            803301104,
-            803301105,
-            803301106,
-            803301108
-        ],
         "IsBug": 1
     },
     "803301202": {
@@ -44188,13 +39881,6 @@ var _monster_2 = {
         "Camp": 0,
         "Icon": "mostericon/Monster_8033010.png",
         "Figure": "monsterfigure/Monster_8033010.png",
-        "AllSkills": [
-            803301201,
-            803301202,
-            803301203,
-            803301204,
-            803301207
-        ],
         "IsIllusion": 1
     },
     "803401001": {
@@ -44258,17 +39944,7 @@ var _monster_2 = {
         "Rank": "LittleBoss",
         "Camp": 9,
         "Icon": "mostericon/Monster_8034010.png",
-        "Figure": "monsterfigure/Monster_8034010.png",
-        "AllSkills": [
-            803401001,
-            803401002,
-            803401003,
-            803401004,
-            803401006,
-            803401008,
-            803401005,
-            803401007
-        ]
+        "Figure": "monsterfigure/Monster_8034010.png"
     },
     "803401002": {
         "_id": 803401002,
@@ -44335,17 +40011,7 @@ var _monster_2 = {
         "Rank": "LittleBoss",
         "Camp": 9,
         "Icon": "mostericon/Monster_8034010.png",
-        "Figure": "monsterfigure/Monster_8034010.png",
-        "AllSkills": [
-            803401001,
-            803401002,
-            803401003,
-            803401004,
-            803401006,
-            803401008,
-            803401005,
-            803401007
-        ]
+        "Figure": "monsterfigure/Monster_8034010.png"
     },
     "803401003": {
         "_id": 803401003,
@@ -44412,16 +40078,6 @@ var _monster_2 = {
         "Rank": "LittleBoss",
         "Camp": 9,
         "Icon": "mostericon/Monster_8034010.png",
-        "Figure": "monsterfigure/Monster_8034010.png",
-        "AllSkills": [
-            803401001,
-            803401002,
-            803401003,
-            803401004,
-            803401006,
-            803401008,
-            803401005,
-            803401007
-        ]
+        "Figure": "monsterfigure/Monster_8034010.png"
     }
 }

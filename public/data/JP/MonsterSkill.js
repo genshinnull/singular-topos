@@ -9361,20 +9361,29 @@ var _monsterskill = {
         "Name": "Ability 1",
         "Desc": "指定した味方単体に少量の虚数属性ダメージを与える。",
         "SP": 10.0,
-        "Elem": "Imaginary"
+        "Elem": "Imaginary",
+        "DMG": [
+            3
+        ]
     },
     "302501002": {
         "Key": "Skill02",
         "Name": "Ability 2",
         "Desc": "味方全体に虚数属性ダメージを与える。",
         "SP": 10.0,
-        "Elem": "Imaginary"
+        "Elem": "Imaginary",
+        "DMG": [
+            4
+        ]
     },
     "302501003": {
         "Key": "Skill03",
         "Name": "Ability 3",
         "Desc": "指定した味方単体を高確率で「異夢」状態にする。",
-        "SP": 0
+        "SP": 0,
+        "Status": [
+            230250105
+        ]
     },
     "302501004": {
         "Key": "Skill04",
@@ -9393,7 +9402,10 @@ var _monsterskill = {
         "Name": "Ability 5",
         "Desc": "行動可能なすべての召喚物が指定した味方単体に虚数属性ダメージを与える。スキル発動後、召喚物の靭性が回復する。",
         "SP": 0,
-        "Threat": true
+        "Threat": true,
+        "DMG": [
+            3
+        ]
     },
     "302501007": {
         "Key": "Skill052",
@@ -9407,7 +9419,11 @@ var _monsterskill = {
         "Desc": "味方全体に虚数属性ダメージを与え、さらに行動可能なすべての召喚物が味方全体に虚数属性ダメージを与える。スキル発動後、召喚物の靭性が回復する。",
         "SP": 15.0,
         "Elem": "Imaginary",
-        "Threat": true
+        "Threat": true,
+        "DMG": [
+            5,
+            1
+        ]
     },
     "302501009": {
         "Key": "Skill07",
@@ -9433,7 +9449,11 @@ var _monsterskill = {
         "Desc": "味方全体に大量の虚数属性ダメージを与える。このダメージはターゲットの防御力を 100% 無視する。",
         "SP": 15.0,
         "Elem": "Imaginary",
-        "Threat": true
+        "Threat": true,
+        "DEFIgnore": 1,
+        "DMG": [
+            9.75
+        ]
     },
     "302501013": {
         "Key": "SkillP01",
@@ -9445,7 +9465,11 @@ var _monsterskill = {
         "Key": "SkillP02",
         "Name": "Talent 1",
         "Desc": "召喚物が受けるダメージはすべてピノコニーボスが負担する。自身と召喚物が弱点撃破された時、行動がさらに遅延する。さらに自身の靭性が1層撃破されるごとに、味方に「バリア状態」を付与する。",
-        "SP": 0
+        "SP": 0,
+        "DMG": [
+            3.5
+        ],
+        "DEFIgnore": 1
     },
     "302501101": {
         "Key": "Skill01",
@@ -10849,20 +10873,29 @@ var _monsterskill = {
         "Name": "Ability 1",
         "Desc": "",
         "SP": 10.0,
-        "Elem": "Imaginary"
+        "Elem": "Imaginary",
+        "DMG": [
+            3
+        ]
     },
     "302501202": {
         "Key": "Skill02",
         "Name": "Ability 2",
         "Desc": "",
         "SP": 10.0,
-        "Elem": "Imaginary"
+        "Elem": "Imaginary",
+        "DMG": [
+            4
+        ]
     },
     "302501203": {
         "Key": "Skill03",
         "Name": "Ability 3",
         "Desc": "",
-        "SP": 0
+        "SP": 0,
+        "Status": [
+            230250105
+        ]
     },
     "302501204": {
         "Key": "Skill04",
@@ -10881,7 +10914,10 @@ var _monsterskill = {
         "Name": "Ability 5",
         "Desc": "",
         "SP": 0,
-        "Threat": true
+        "Threat": true,
+        "DMG": [
+            3
+        ]
     },
     "302501207": {
         "Key": "Skill052",
@@ -10895,7 +10931,11 @@ var _monsterskill = {
         "Desc": "",
         "SP": 15.0,
         "Elem": "Imaginary",
-        "Threat": true
+        "Threat": true,
+        "DMG": [
+            5,
+            1
+        ]
     },
     "302501209": {
         "Key": "Skill07",
@@ -10921,7 +10961,11 @@ var _monsterskill = {
         "Desc": "",
         "SP": 15.0,
         "Elem": "Imaginary",
-        "Threat": true
+        "Threat": true,
+        "DEFIgnore": 1,
+        "DMG": [
+            10.4
+        ]
     },
     "302501213": {
         "Key": "SkillP01",
@@ -10933,7 +10977,11 @@ var _monsterskill = {
         "Key": "SkillP02",
         "Name": "Talent 1",
         "Desc": "",
-        "SP": 0
+        "SP": 0,
+        "DMG": [
+            3.5
+        ],
+        "DEFIgnore": 1
     },
     "300401002": {
         "Key": "Skill01",

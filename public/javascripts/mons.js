@@ -686,7 +686,8 @@ $(function () {
                                     var v5 = skill.DMG[4] ? skill.DMG[4]: 0
                                 }
                                 if (IS_DMG) {
-                                    var defcoeff = (10 * LV + 200) / (10 * LV + 200 + DEF)
+                                    var ignoredef = skill.DEFIgnore ? skill.DEFIgnore : 0
+                                    var defcoeff = (10 * LV + 200) / (10 * LV + 200 + (1 - ignoredef) * DEF)
                                     var atk = cur_mon.Stats.ATK * _elitegroup[EG].AttackRatio * _hardlevelgroup[HLG][LV - 1].ATK + (cur_mon.StatsExtra ? (cur_mon.StatsExtra.ATK ? cur_mon.StatsExtra.ATK : 0) : 0)
                                     var s1 = '<color style="color:#' + COL +  ';"><b>' + Math.floor(v1 * atk * defcoeff) + '</b></color>'
                                     var s2 = '<color style="color:#' + COL +  ';"><b>' + Math.floor(v2 * atk * defcoeff) + '</b></color>'

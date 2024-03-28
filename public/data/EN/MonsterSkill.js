@@ -9359,22 +9359,31 @@ var _monsterskill = {
     "302501001": {
         "Key": "Skill01",
         "Name": "Ability 1",
-        "Desc": "Deals minor Imaginary DMG to a single target.",
+        "Desc": "Deals <1> Imaginary DMG to a single target.",
         "SP": 10.0,
-        "Elem": "Imaginary"
+        "Elem": "Imaginary",
+        "DMG": [
+            3
+        ]
     },
     "302501002": {
         "Key": "Skill02",
         "Name": "Ability 2",
-        "Desc": "Deals Imaginary DMG to all targets.",
+        "Desc": "Deals <1> Imaginary DMG to all targets.",
         "SP": 10.0,
-        "Elem": "Imaginary"
+        "Elem": "Imaginary",
+        "DMG": [
+            4
+        ]
     },
     "302501003": {
         "Key": "Skill03",
         "Name": "Ability 3",
-        "Desc": "Makes a single target have a high chance of entering Alien Dream.",
-        "SP": 0
+        "Desc": "Applies @Alien Dream# to a single target with @200%# Base Chance, lasting @2# turns.<br>Alien Dream: Cannot take action. Heal @5%# HP at the start of every turn. When attacked, increase DMG taken by @100%# and dispels this effect.",
+        "SP": 0,
+        "Status": [
+            230250105
+        ]
     },
     "302501004": {
         "Key": "Skill04",
@@ -9391,9 +9400,12 @@ var _monsterskill = {
     "302501006": {
         "Key": "Skill05",
         "Name": "Ability 5",
-        "Desc": "Makes all summons that can take action deal Imaginary DMG to a single target. After using an ability, restores Toughness for summons.",
+        "Desc": "Makes all summons that can take action deal <1> Imaginary DMG to a single target. Then, restores Toughness for summons.",
         "SP": 0,
-        "Threat": true
+        "Threat": true,
+        "DMG": [
+            3
+        ]
     },
     "302501007": {
         "Key": "Skill052",
@@ -9404,15 +9416,19 @@ var _monsterskill = {
     "302501008": {
         "Key": "Skill06",
         "Name": "Ability 6",
-        "Desc": "Deals Imaginary DMG to all targets, and makes all summons that can take action deal Imaginary DMG to all targets. After using an ability, restores Toughness for summons.",
+        "Desc": "Deals <1> Imaginary DMG to all targets, and makes all summons that can take action deal <2> Imaginary DMG to all targets. After using an ability, restores Toughness for summons.",
         "SP": 15.0,
         "Elem": "Imaginary",
-        "Threat": true
+        "Threat": true,
+        "DMG": [
+            5,
+            1
+        ]
     },
     "302501009": {
         "Key": "Skill07",
         "Name": "Ability 7",
-        "Desc": "Enters the Buff State, gains a Shield, increases the DMG dealt, decreases the DMG taken, and makes Toughness immune to reduction.",
+        "Desc": "Enters the Buff State, gains a Shield based on @12.5%# of Max HP, increases DMG dealt by @75%#, decreases the DMG taken by @30%#, and makes Toughness immune to reduction.",
         "SP": 0
     },
     "302501010": {
@@ -9424,16 +9440,20 @@ var _monsterskill = {
     "302501011": {
         "Key": "Skill09",
         "Name": "Ability 9",
-        "Desc": "Enters the Charge state. After 7 turns, uses \"Ability 10\".",
+        "Desc": "Enters the Charge state. After 7 turns taken by characters, uses \"Ability 10\".",
         "SP": 0
     },
     "302501012": {
         "Key": "Skill10",
         "Name": "Ability 10",
-        "Desc": "Deals massive Imaginary DMG to all targets. This DMG application ignores 100% of the targets' DEF.",
+        "Desc": "Deals <1> Imaginary DMG to all targets. This DMG application ignores @100%# of the targets' DEF.",
         "SP": 15.0,
         "Elem": "Imaginary",
-        "Threat": true
+        "Threat": true,
+        "DEFIgnore": 1,
+        "DMG": [
+            9.75
+        ]
     },
     "302501013": {
         "Key": "SkillP01",
@@ -9444,8 +9464,12 @@ var _monsterskill = {
     "302501014": {
         "Key": "SkillP02",
         "Name": "Talent 1",
-        "Desc": "The DMG dealt to the summons is taken by Penacony Boss instead. When this unit and the summons get Weakness Broken, additionally delays action. For every stack of this unit's Toughness that is broken, applies Shield state to friendly units.",
-        "SP": 0
+        "Desc": "The DMG dealt to all summons is taken by Penacony Boss instead.<br>In Phases 1 and 2, has 4 summons and has @3# layers of @8# Toughness.<br>In Phase 3, has no summons and has @9# layers of @4# Toughness.<br>When every layer of Toughness is broken, triggers Break DMG and provides <1> Shield to all characters.<br>When all layers of Toughness is broken, enters the Broken state, and action is delayed by @75%#. (@200%# in Phase 3)<br>When summons are Weakness Broken, action is delayed by @100%#.",
+        "SP": 0,
+        "DMG": [
+            3.5
+        ],
+        "DEFIgnore": 1
     },
     "302501101": {
         "Key": "Skill01",
@@ -10847,41 +10871,53 @@ var _monsterskill = {
     "302501201": {
         "Key": "Skill01",
         "Name": "Ability 1",
-        "Desc": "",
+        "Desc": "Deals <1> Imaginary DMG to a single target.",
         "SP": 10.0,
-        "Elem": "Imaginary"
+        "Elem": "Imaginary",
+        "DMG": [
+            3
+        ]
     },
     "302501202": {
         "Key": "Skill02",
         "Name": "Ability 2",
-        "Desc": "",
+        "Desc": "Deals <1> Imaginary DMG to all targets.",
         "SP": 10.0,
-        "Elem": "Imaginary"
+        "Elem": "Imaginary",
+        "DMG": [
+            4
+        ]
     },
     "302501203": {
         "Key": "Skill03",
         "Name": "Ability 3",
-        "Desc": "",
-        "SP": 0
+        "Desc": "Applies @Alien Dream# to a single target with @200%# Base Chance, lasting @2# turns.<br>Alien Dream: Cannot take action. Heal @5%# HP at the start of every turn. When attacked, increase DMG taken by @100%# and dispels this effect.",
+        "SP": 0,
+        "Status": [
+            230250105
+        ]
     },
     "302501204": {
         "Key": "Skill04",
         "Name": "Ability 4",
-        "Desc": "",
+        "Desc": "Enters the Charge state. Uses \"Ability 5\" in the next turn.",
         "SP": 0
     },
     "302501205": {
         "Key": "Skill042",
         "Name": "Ability 8",
-        "Desc": "",
+        "Desc": "Enters the Charge state. Uses \"Ability 6\" in the next turn.",
         "SP": 0
     },
     "302501206": {
         "Key": "Skill05",
         "Name": "Ability 5",
-        "Desc": "",
+        "Desc": "Makes all summons that can take action deal <1> Imaginary DMG to a single target. Then, restores Toughness for summons.",
         "SP": 0,
-        "Threat": true
+        "Threat": true,
+        "DMG": [
+            3
+        ]
     },
     "302501207": {
         "Key": "Skill052",
@@ -10892,15 +10928,19 @@ var _monsterskill = {
     "302501208": {
         "Key": "Skill06",
         "Name": "Ability 6",
-        "Desc": "",
+        "Desc": "Deals <1> Imaginary DMG to all targets, and makes all summons that can take action deal <2> Imaginary DMG to all targets. After using an ability, restores Toughness for summons.",
         "SP": 15.0,
         "Elem": "Imaginary",
-        "Threat": true
+        "Threat": true,
+        "DMG": [
+            5,
+            1
+        ]
     },
     "302501209": {
         "Key": "Skill07",
         "Name": "Ability 7",
-        "Desc": "",
+        "Desc": "Enters the Buff State, gains a Shield based on @12.5%# of Max HP, increases DMG dealt by @75%#, decreases the DMG taken by @30%#, and makes Toughness immune to reduction.",
         "SP": 0
     },
     "302501210": {
@@ -10912,16 +10952,20 @@ var _monsterskill = {
     "302501211": {
         "Key": "Skill09",
         "Name": "Ability 9",
-        "Desc": "",
+        "Desc": "Enters the Charge state. After 7 turns taken by characters, uses \"Ability 10\".",
         "SP": 0
     },
     "302501212": {
         "Key": "Skill10",
         "Name": "Ability 10",
-        "Desc": "",
+        "Desc": "Deals <1> Imaginary DMG to all targets. This DMG application ignores @100%# of the targets' DEF.",
         "SP": 15.0,
         "Elem": "Imaginary",
-        "Threat": true
+        "Threat": true,
+        "DEFIgnore": 1,
+        "DMG": [
+            10.4
+        ]
     },
     "302501213": {
         "Key": "SkillP01",
@@ -10932,8 +10976,12 @@ var _monsterskill = {
     "302501214": {
         "Key": "SkillP02",
         "Name": "Talent 1",
-        "Desc": "",
-        "SP": 0
+        "Desc": "The DMG dealt to all summons is taken by Penacony Boss instead.<br>In Phases 1 and 2, has 4 summons and has @3# layers of @8# Toughness.<br>In Phase 3, has no summons and has @9# layers of @4# Toughness.<br>When every layer of Toughness is broken, triggers Break DMG and provides <1> Shield to all characters.<br>When all layers of Toughness is broken, enters the Broken state, and action is delayed by @75%#. (@200%# in Phase 3)<br>When summons are Weakness Broken, action is delayed by @100%#.",
+        "SP": 0,
+        "DMG": [
+            3.5
+        ],
+        "DEFIgnore": 1
     },
     "300401002": {
         "Key": "Skill01",
