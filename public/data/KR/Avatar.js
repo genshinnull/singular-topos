@@ -3879,7 +3879,15 @@ var _hidden = [
         "Notes": [
             {
                 "Title": "Pictures",
-                "Desc": "Will be able to switch between 2 pictures in battle. Is the only character that can switch pictures."
+                "Desc": "Will be able to switch between 2 pictures in battle. Is currently the only character that can switch pictures."
+            },
+            {
+                "Title": "Technique",
+                "Desc": "Immediately transforms into the Molten Knight, lasting for some time.<br>When transformed, cannot be spotted by enemies and block all incoming attacks; move speed is greatly increased, and ignores all enemies while moving.<br>When transformed, pressing the Normal ATK or Technique buttons will immediately attack all enemies in a large area. The AoE is the same as Kafka and Argenti."
+            },
+            {
+                "Title": "Overworld Attack",
+                "Desc": "Melee attack with small range, similar to Sparkle's attack AoE."
             }
         ]
     },
@@ -4000,11 +4008,7 @@ var _hidden = [
             },
             {
                 "Title": "Technique",
-                "Desc": "Enters a special state: Moves swiftly for some time, during which you can control her direction. While moving, ignores enemies, cannot be spotted by enemies and blocks all incoming attacks.<br>Using Technique again will exit this state and immediately attack all enemies in a large area.<br>Upon entering combat this way, has a fixed chance to insert a Fire Weakness to all enemies without Fire Weakness and reduce their Fire RES, lasting for some turns. Then, deals Fire DMG to all enemies."
-            },
-            {
-                "Title": "Overworld Attack",
-                "Desc": "Melee attack with small range, similar to Sparkle's attack AoE."
+                "Desc": "Upon entering combat this way, has a fixed chance to insert a Fire Weakness to all enemies without Fire Weakness and reduce their Fire RES, lasting for some turns. Then, deals Fire DMG to all enemies."
             }
         ]
     },
