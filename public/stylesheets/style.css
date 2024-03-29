@@ -54,7 +54,7 @@
     top: -3px;
 }
 
-body {
+.bg {
     background: url('../images/bg.jpg') no-repeat right center/cover;
 }
 

@@ -461,6 +461,26 @@ app.get('/sr/rec', async (req, res) => {
     res.render('rec', result);
 });
 
+app.get('/sr/map/', async (req, res) => {
+    let result = {};
+    let { lang = '', id = '' } = req.query;
+    result.lang = lang;
+    result.avid = id;
+    result.imgpre = '../../';
+    result.title = 'HomDGCat Wiki';
+    res.render('map', result);
+});
+
+app.get('/sr/map', async (req, res) => {
+    let result = {};
+    let { lang = '', id = '' } = req.query;
+    result.lang = lang;
+    result.avid = id;
+    result.imgpre = '../';
+    result.title = 'HomDGCat Wiki';
+    res.render('map', result);
+});
+
 app.get('/sr/mission/', async (req, res) => {
     let result = {};
     let { lang = '', id = '' } = req.query;

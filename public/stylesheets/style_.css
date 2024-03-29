@@ -74,7 +74,7 @@ html {
     overflow: hidden;
 }
 
-body {
+.bg {
     background: #29105a url('/images/bg.jpg') no-repeat center center;
     background-size: cover;
 }

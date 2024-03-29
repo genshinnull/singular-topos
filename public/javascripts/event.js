@@ -78,6 +78,8 @@ $(function () {
         })
     
         renderEvents()
+
+        $('body').addClass('bg')
     }
 
     $('body').on('click', '.rar schedule', function () {

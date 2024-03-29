@@ -107,6 +107,8 @@ $(function() {
     if (GAME == 'GI') renderGI()
     if (GAME == 'SR') renderSR()
 
+    $('body').addClass('bg')
+
     function renderGI() {
         $('.below').empty().render({
             template: {

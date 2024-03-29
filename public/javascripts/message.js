@@ -145,6 +145,8 @@ $(function () {
         $('.y').hide()
         $('.z').hide()
 
+        $('body').addClass('bg')
+
     }
 
     $('body').on('click', '.ww', function (d) {

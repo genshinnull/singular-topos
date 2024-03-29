@@ -91,6 +91,8 @@ $(function () {
         $('kingdom').hide()
         $('.kingdom').css('padding-bottom', '2px')
 
+        $('body').addClass('bg')
+
     }
 
     $('.com_result .calculate').click(function () {

@@ -57,6 +57,8 @@ $(function () {
             }],
             class: 'content'
         })
+
+        $('body').addClass('bg')
     }
 
     function achTable() {

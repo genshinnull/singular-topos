@@ -126,6 +126,8 @@ $(function () {
         }
 
         monsterRender(9999)
+
+        $('body').addClass('bg')
     }
 
     function monsterRender(kid) {

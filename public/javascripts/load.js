@@ -83,6 +83,8 @@ $(function () {
 
         $('.ach-table').render(achTable(cur_ver, cur_group))
 
+        $('body').addClass('bg')
+
     }
 
     $('body').on('click', '.showtop', function () {

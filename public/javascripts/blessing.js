@@ -107,6 +107,8 @@ $(function () {
 
         $('.path schedule:last-child').addClass('active')
         blessingRender()
+
+        $('body').addClass('bg')
     }
 
     $('body').on('click', '.star schedule', function () {

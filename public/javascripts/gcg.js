@@ -144,6 +144,8 @@ $(function () {
 
         renderItems()
 
+        $('body').addClass('bg')
+
     }
 
     $('body').on('click', '.a_w_r schedule', function () {

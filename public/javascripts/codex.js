@@ -63,6 +63,8 @@ $(function () {
 
         $('.path schedule:last-child').addClass('active')
         blessingRender()
+
+        $('body').addClass('bg')
     }
 
     function blessingRender () {

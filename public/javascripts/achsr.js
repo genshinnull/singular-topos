@@ -121,6 +121,8 @@ $(function () {
         if ($('#ID').val()) {
             $("div[data-id='" + $('#ID').val() + "']").click()
         }
+
+        $('body').addClass('bg')
     }
 
     $('body').on('click', '.series', function () {

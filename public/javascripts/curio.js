@@ -70,6 +70,8 @@ $(function () {
     
         $('.ver schedule:nth-child(1)').addClass('active')
         miracleRender('All')
+
+        $('body').addClass('bg')
     
     }
 

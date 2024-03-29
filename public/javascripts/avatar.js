@@ -345,6 +345,8 @@ $(function () {
         $('.stat_ver_choose_w').empty().render(SVW(cur_weapon_affix_id))
         $('select').val(weapon_stat_ver)
 
+        $('body').addClass('bg')
+
     }
 
     function renderContent(r) {

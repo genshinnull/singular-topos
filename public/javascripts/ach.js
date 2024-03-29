@@ -161,6 +161,8 @@ $(function () {
             $("tr[data-id='t_" + $('#ID').val() + "']").click()
         }
 
+        $('body').addClass('bg')
+
     }
 
     function popAch(t, l) {

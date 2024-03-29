@@ -306,6 +306,8 @@ $(function () {
         renderCL($('.changelog select').val() || 0)
         renderUp()
         renderHN()
+
+        $('body').addClass('bg')
     }
 
     function renderCL(v) {

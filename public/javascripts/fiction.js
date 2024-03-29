@@ -226,6 +226,8 @@ $(function () {
         })
 
         writeVer()
+
+        $('body').addClass('bg')
     }
 
     function writeVer() {

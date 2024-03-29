@@ -134,6 +134,8 @@ $(function () {
             $('h3 .tlsub').html(computer_.MiscText.Translate_)
         }
 
+        $('body').addClass('bg')
+
     }
 
 

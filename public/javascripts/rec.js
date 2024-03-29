@@ -75,6 +75,8 @@ $(function () {
         })
 
         renderREC()
+
+        $('body').addClass('bg')
     }
 
     function renderREC() {

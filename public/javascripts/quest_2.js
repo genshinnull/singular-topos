@@ -246,6 +246,8 @@ $(function () {
             })
         })
 
+        $('body').addClass('bg')
+
     }
 
     $('body').on('click', '.switch_2', function () {

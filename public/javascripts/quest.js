@@ -72,6 +72,8 @@ $(function () {
 
         renderItems()
 
+        $('body').addClass('bg')
+
     }
 
     $('body').on('click', '.path schedule', function () {

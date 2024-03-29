@@ -58,6 +58,8 @@ $(function () {
             class: 'content'
         })
 
+        $('body').addClass('bg')
+
     }
 
 })

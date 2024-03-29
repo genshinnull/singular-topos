@@ -72,6 +72,8 @@ $(function () {
             class: 'content'
         })
 
+        $('body').addClass('bg')
+
     }
 
     function MSTable(i) {
