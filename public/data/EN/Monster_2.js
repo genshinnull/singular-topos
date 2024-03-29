@@ -24751,7 +24751,10 @@ var _monster_2 = {
         "Rank": "BigBoss",
         "Camp": 5,
         "Icon": "mostericon/Monster_3025010.png",
-        "Figure": "monsterfigure/Monster_3025010.png"
+        "Figure": "monsterfigure/Monster_3025010.png",
+        "Status": [
+            230250105
+        ]
     },
     "800101001": {
         "_id": 800101001,

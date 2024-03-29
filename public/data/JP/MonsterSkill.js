@@ -9383,6 +9383,10 @@ var _monsterskill = {
         "SP": 0,
         "Status": [
             230250105
+        ],
+        "NEE": true,
+        "EE": [
+            23025011
         ]
     },
     "302501004": {
@@ -9489,7 +9493,10 @@ var _monsterskill = {
         "Key": "Skill03",
         "Name": "Ability 3",
         "Desc": "",
-        "SP": 0
+        "SP": 0,
+        "EE": [
+            23025011
+        ]
     },
     "202401315": {
         "Key": "Skill15",
@@ -9948,14 +9955,22 @@ var _monsterskill = {
         "Name": "Precious Blood Shed For You",
         "Desc": "指定する味方1体を高確率で【盲目の宴】または【宴の罪】状態にする。",
         "SP": 5.0,
-        "Elem": "Wind"
+        "Elem": "Wind",
+        "EE": [
+            23003051,
+            23003052
+        ]
     },
     "300305002": {
         "Key": "Skill02",
         "Name": "Feast That Is Set For You",
         "Desc": "指定する味方全員を高確率で【宴荒らしの罪】または【宴の罪】状態にする。",
         "SP": 10.0,
-        "Elem": "Wind"
+        "Elem": "Wind",
+        "EE": [
+            23003051,
+            23003052
+        ]
     },
     "300305003": {
         "Key": "Skill03",
@@ -9969,7 +9984,11 @@ var _monsterskill = {
         "Name": "A Cup Runneth Over For You",
         "Desc": "チャージ状態になり、味方全員を高確率で【宴荒らしの罪】または【宴の罪】状態にする。次の行動で【君がため一切の罪をすすぐ】を発動する。",
         "SP": 10.0,
-        "Elem": "Wind"
+        "Elem": "Wind",
+        "EE": [
+            23003051,
+            23003052
+        ]
     },
     "300305005": {
         "Key": "Skill05",
@@ -10547,14 +10566,22 @@ var _monsterskill = {
         "Name": "Precious Blood Shed For You",
         "Desc": "指定する味方1体を高確率で【盲目の宴】または【宴の罪】状態にする。",
         "SP": 5.0,
-        "Elem": "Wind"
+        "Elem": "Wind",
+        "EE": [
+            23003051,
+            23003052
+        ]
     },
     "300305102": {
         "Key": "Skill02",
         "Name": "Feast That Is Set For You",
         "Desc": "指定する味方全員を高確率で【宴荒らしの罪】または【宴の罪】状態にする。",
         "SP": 10.0,
-        "Elem": "Wind"
+        "Elem": "Wind",
+        "EE": [
+            23003051,
+            23003052
+        ]
     },
     "300305103": {
         "Key": "Skill03",
@@ -10568,7 +10595,11 @@ var _monsterskill = {
         "Name": "A Cup Runneth Over For You",
         "Desc": "チャージ状態になり、味方全員を高確率で【宴荒らしの罪】または【宴の罪】状態にする。次の行動で【君がため一切の罪をすすぐ】を発動する。",
         "SP": 10.0,
-        "Elem": "Wind"
+        "Elem": "Wind",
+        "EE": [
+            23003051,
+            23003052
+        ]
     },
     "300305105": {
         "Key": "Skill05",
@@ -10895,6 +10926,10 @@ var _monsterskill = {
         "SP": 0,
         "Status": [
             230250105
+        ],
+        "NEE": true,
+        "EE": [
+            23025011
         ]
     },
     "302501204": {
@@ -11067,7 +11102,11 @@ var _monsterskill = {
         "Name": "",
         "Desc": "",
         "SP": 0,
-        "Threat": true
+        "Threat": true,
+        "EE": [
+            23003051,
+            23003052
+        ]
     },
     "100402701": {
         "Key": "Skill01",
@@ -11296,5 +11335,20 @@ var _monsterskill = {
         "Name": "Attunement",
         "Desc": "Lightning Stiletto's attacks have an @80%# Base Chance to inflict @Distunement#: DMG taken increases by @0.8%# and ATK decreases by @1%#, lasting @3# turns.<br>If Distunement stacks to 10 layers and is not dispelled, the target will lose @74% Max HP# at the beginning of their next turn, and Distunement will be dispelled.",
         "Elem": "Elec"
+    }
+}
+
+var _ee = {
+    "23025011": {
+        "N": "異夢",
+        "D": "行動不能。ターンが回って来るたび少量のHPとEPを回復する。攻撃を受けると被ダメージが大幅にアップし、その後【異夢】状態が解除される。"
+    },
+    "23003052": {
+        "N": "",
+        "D": ""
+    },
+    "23003051": {
+        "N": "",
+        "D": ""
     }
 }

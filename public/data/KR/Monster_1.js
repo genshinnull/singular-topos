@@ -8482,7 +8482,11 @@ var _monster = {
         "Rank": "BigBoss",
         "Camp": 5,
         "Icon": "mostericon/Monster_3025010.png",
-        "Figure": "monsterfigure/Monster_3025010.png"
+        "Figure": "monsterfigure/Monster_3025010.png",
+        "Status": [
+            230250105
+        ],
+        "New": true
     },
     "3025011": {
         "_id": 3025011,
@@ -8609,7 +8613,9 @@ var _monster = {
         "Camp": 0,
         "Icon": "mostericon/Monster_3025010.png",
         "Figure": "monsterfigure/Monster_3025010.png",
-        "New": true
+        "Status": [
+            230250105
+        ]
     },
     "8001010": {
         "_id": 8001010,
@@ -12599,7 +12605,7 @@ var _monsterlist = [
     3003050,
     3002020,
     3012040,
-    3025012,
+    3025010,
     3025011,
     3022010,
     1000042,
@@ -13270,8 +13276,8 @@ var _monsterlist = [
     3024021,
     3024022,
     302402201,
-    3025010,
     302501001,
+    3025012,
     8001010,
     800101001,
     800101002,
@@ -14263,6 +14269,12 @@ var _status = {
         "Name": "취약",
         "Modifier": "Monster_W3_Sam_00_TakenDamage",
         "Desc": "받는 피해가 <color style='color:#f29e38;'>[MDF_DamageTakenUpRatio_PerLayer]</color> 증가한다. 해당 효과는 샘이 약점 격파 상태에서 회복될 때 사라진다",
+        "Type": "Debuff"
+    },
+    "230250105": {
+        "Name": "이상한 꿈",
+        "Modifier": "MCommon_CTRL_Sleep",
+        "Desc": "행동할 수 없다. 턴마다 소량의 HP와 에너지를 회복한다. 피격 시 받는 피해가 대폭 증가하고 [이상한 꿈] 상태가 해제된다",
         "Type": "Debuff"
     },
     "280010301": {

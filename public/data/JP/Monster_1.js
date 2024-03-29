@@ -8482,7 +8482,11 @@ var _monster = {
         "Rank": "BigBoss",
         "Camp": 5,
         "Icon": "mostericon/Monster_3025010.png",
-        "Figure": "monsterfigure/Monster_3025010.png"
+        "Figure": "monsterfigure/Monster_3025010.png",
+        "Status": [
+            230250105
+        ],
+        "New": true
     },
     "3025011": {
         "_id": 3025011,
@@ -8609,7 +8613,9 @@ var _monster = {
         "Camp": 0,
         "Icon": "mostericon/Monster_3025010.png",
         "Figure": "monsterfigure/Monster_3025010.png",
-        "New": true
+        "Status": [
+            230250105
+        ]
     },
     "8001010": {
         "_id": 8001010,
@@ -12599,7 +12605,7 @@ var _monsterlist = [
     3003050,
     3002020,
     3012040,
-    3025012,
+    3025010,
     3025011,
     3022010,
     1000042,
@@ -13270,8 +13276,8 @@ var _monsterlist = [
     3024021,
     3024022,
     302402201,
-    3025010,
     302501001,
+    3025012,
     8001010,
     800101001,
     800101002,
@@ -14263,6 +14269,12 @@ var _status = {
         "Name": "被ダメージアップ",
         "Modifier": "Monster_W3_Sam_00_TakenDamage",
         "Desc": "被ダメージ+<color style='color:#f29e38;'> [MDF_DamageTakenUpRatio_PerLayer] </color>、この効果はサムが弱点撃破状態から回復した時に解除される。",
+        "Type": "Debuff"
+    },
+    "230250105": {
+        "Name": "異夢",
+        "Modifier": "MCommon_CTRL_Sleep",
+        "Desc": "行動不能。ターンが回って来るたび少量のHPとEPを回復する。攻撃を受けると被ダメージが大幅にアップし、その後【異夢】状態が解除される。",
         "Type": "Debuff"
     },
     "280010301": {

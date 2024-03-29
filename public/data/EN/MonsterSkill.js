@@ -9379,10 +9379,14 @@ var _monsterskill = {
     "302501003": {
         "Key": "Skill03",
         "Name": "Ability 3",
-        "Desc": "Applies @Alien Dream# to a single target with @200%# Base Chance, lasting @2# turns.<br>Alien Dream: Cannot take action. Heal @5%# HP at the start of every turn. When attacked, increase DMG taken by @100%# and dispels this effect.",
+        "Desc": "Applies @Alien Dream# to a single target with @200%# Base Chance, lasting @2# turns.<br><br>``@Alien Dream#`<br>Cannot take action. Heal @5%# HP at the start of every turn. When attacked, increase DMG taken by @100%# and dispels this effect.",
         "SP": 0,
         "Status": [
             230250105
+        ],
+        "NEE": true,
+        "EE": [
+            23025011
         ]
     },
     "302501004": {
@@ -9489,7 +9493,10 @@ var _monsterskill = {
         "Key": "Skill03",
         "Name": "Ability 3",
         "Desc": "",
-        "SP": 0
+        "SP": 0,
+        "EE": [
+            23025011
+        ]
     },
     "202401315": {
         "Key": "Skill15",
@@ -9948,14 +9955,22 @@ var _monsterskill = {
         "Name": "Precious Blood Shed For You",
         "Desc": "High chance of inflicting Carousal of Wantonness or Carousal of Revelry to a single target.",
         "SP": 5.0,
-        "Elem": "Wind"
+        "Elem": "Wind",
+        "EE": [
+            23003051,
+            23003052
+        ]
     },
     "300305002": {
         "Key": "Skill02",
         "Name": "Feast That Is Set For You",
         "Desc": "High chance of inflicting Carousal of Wantonness or Carousal of Revelry to all targets.",
         "SP": 10.0,
-        "Elem": "Wind"
+        "Elem": "Wind",
+        "EE": [
+            23003051,
+            23003052
+        ]
     },
     "300305003": {
         "Key": "Skill03",
@@ -9969,7 +9984,11 @@ var _monsterskill = {
         "Name": "A Cup Runneth Over For You",
         "Desc": "Enters the Charge state, with a high chance of inflicting Carousal of Wantonness or Carousal of Revelry to all targets. In the next Action, use Wash Away All Sins For You.",
         "SP": 10.0,
-        "Elem": "Wind"
+        "Elem": "Wind",
+        "EE": [
+            23003051,
+            23003052
+        ]
     },
     "300305005": {
         "Key": "Skill05",
@@ -10547,14 +10566,22 @@ var _monsterskill = {
         "Name": "Precious Blood Shed For You",
         "Desc": "High chance of inflicting Carousal of Wantonness or Carousal of Revelry to a single target.",
         "SP": 5.0,
-        "Elem": "Wind"
+        "Elem": "Wind",
+        "EE": [
+            23003051,
+            23003052
+        ]
     },
     "300305102": {
         "Key": "Skill02",
         "Name": "Feast That Is Set For You",
         "Desc": "High chance of inflicting Carousal of Wantonness or Carousal of Revelry to all targets.",
         "SP": 10.0,
-        "Elem": "Wind"
+        "Elem": "Wind",
+        "EE": [
+            23003051,
+            23003052
+        ]
     },
     "300305103": {
         "Key": "Skill03",
@@ -10568,7 +10595,11 @@ var _monsterskill = {
         "Name": "A Cup Runneth Over For You",
         "Desc": "Enters the Charge state, with a high chance of inflicting Carousal of Wantonness or Carousal of Revelry to all targets. In the next Action, use Wash Away All Sins For You.",
         "SP": 10.0,
-        "Elem": "Wind"
+        "Elem": "Wind",
+        "EE": [
+            23003051,
+            23003052
+        ]
     },
     "300305105": {
         "Key": "Skill05",
@@ -10891,10 +10922,14 @@ var _monsterskill = {
     "302501203": {
         "Key": "Skill03",
         "Name": "Ability 3",
-        "Desc": "Applies @Alien Dream# to a single target with @200%# Base Chance, lasting @2# turns.<br>Alien Dream: Cannot take action. Heal @5%# HP at the start of every turn. When attacked, increase DMG taken by @100%# and dispels this effect.",
+        "Desc": "Applies @Alien Dream# to a single target with @200%# Base Chance, lasting @2# turns.<br><br>``@Alien Dream#`<br>Cannot take action. Heal @5%# HP at the start of every turn. When attacked, increase DMG taken by @100%# and dispels this effect.",
         "SP": 0,
         "Status": [
             230250105
+        ],
+        "NEE": true,
+        "EE": [
+            23025011
         ]
     },
     "302501204": {
@@ -11067,7 +11102,11 @@ var _monsterskill = {
         "Name": "",
         "Desc": "",
         "SP": 0,
-        "Threat": true
+        "Threat": true,
+        "EE": [
+            23003051,
+            23003052
+        ]
     },
     "100402701": {
         "Key": "Skill01",
@@ -11296,5 +11335,20 @@ var _monsterskill = {
         "Name": "Attunement",
         "Desc": "Lightning Stiletto's attacks have an @80%# Base Chance to inflict @Distunement#: DMG taken increases by @0.8%# and ATK decreases by @1%#, lasting @3# turns.<br>If Distunement stacks to 10 layers and is not dispelled, the target will lose @74% Max HP# at the beginning of their next turn, and Distunement will be dispelled.",
         "Elem": "Elec"
+    }
+}
+
+var _ee = {
+    "23025011": {
+        "N": "Alien Dream",
+        "D": "Cannot take action. Regenerate a minor amount of HP and Energy every turn. When attacked, greatly increases the amount of DMG received, then dispels the Alien Dream state."
+    },
+    "23003052": {
+        "N": "",
+        "D": ""
+    },
+    "23003051": {
+        "N": "",
+        "D": ""
     }
 }
