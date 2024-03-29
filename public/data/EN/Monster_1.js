@@ -8537,7 +8537,7 @@ var _monster = {
         "Rank": "BigBoss",
         "Camp": 0,
         "Icon": "mostericon/Monster_3025010.png",
-        "Figure": "monsterfigure/Monster_3025010.png",
+        "Figure": "monsterfigure/Monster_3025011.png",
         "New": true
     },
     "3025012": {
@@ -8612,7 +8612,7 @@ var _monster = {
         "Rank": "BigBoss",
         "Camp": 0,
         "Icon": "mostericon/Monster_3025010.png",
-        "Figure": "monsterfigure/Monster_3025010.png",
+        "Figure": "monsterfigure/Monster_3025011.png",
         "Status": [
             230250105
         ],
