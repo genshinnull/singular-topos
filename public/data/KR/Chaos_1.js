@@ -6,7 +6,12 @@ var _chaos = [
         "Name": "현 외의 소리",
         "Buff": {
             "Name": "기억의 와류",
-            "Desc": "웨이브 혹은 라운드가 시작될 때마다 저금통 1기를 필드 위에 소환하고, 저금통의 약점이 격파되면 즉시 처치된다.<br>저금통 처치 후 공격자의 행동 게이지가 <color style='color:#f29e38;'>100.0%</color> 증가하며, 그 후 [기억의 표식]을 모든 아군에게 부여한다. [기억의 표식] 스택마다 목표의 공격력이 <color style='color:#f29e38;'>20.0%</color> 증가하고, 격파 특수효과가 <color style='color:#f29e38;'>30.0%</color> 증가한다. 최대 중첩수: <color style='color:#f29e38;'>4.0</color>스택"
+            "Desc": "웨이브 혹은 라운드가 시작될 때마다 저금통 1기를 필드 위에 소환하고, 저금통의 약점이 격파되면 즉시 처치된다.<br>저금통 처치 후 공격자의 행동 게이지가 <color style='color:#f29e38;'>100.0%</color> 증가하며, 그 후 [기억의 표식]을 모든 아군에게 부여한다. [기억의 표식] 스택마다 목표의 공격력이 <color style='color:#f29e38;'>20.0%</color> 증가하고, 격파 특수효과가 <color style='color:#f29e38;'>30.0%</color> 증가한다. 최대 중첩수: <color style='color:#f29e38;'>4.0</color>스택",
+            "Extra": [
+                {
+                    "Name": "This Trotter only has 2 weakness elements: the <b>recommended elements</b> of each chamber."
+                }
+            ]
         },
         "Floors": [
             {

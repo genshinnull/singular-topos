@@ -6,7 +6,12 @@ var _chaos = [
         "Name": "弦ならぬ音",
         "Buff": {
             "Name": "記憶の乱流",
-            "Desc": "各ウェーブまたはラウンド開始時、プーマンを1体フィールドに召喚する。プーマンは弱点撃破された後に倒される。<br>プーマンが倒された後、攻撃者の行動順を<color style='color:#f29e38;'> 100.0% </color>早め、味方全体に「記憶の印」を付与する。「記憶の印」1層につき、攻撃力+<color style='color:#f29e38;'> 20.0% </color>、撃破特効+<color style='color:#f29e38;'> 30.0% </color>、最大で<color style='color:#f29e38;'> 4.0 </color>層累積できる。"
+            "Desc": "各ウェーブまたはラウンド開始時、プーマンを1体フィールドに召喚する。プーマンは弱点撃破された後に倒される。<br>プーマンが倒された後、攻撃者の行動順を<color style='color:#f29e38;'> 100.0% </color>早め、味方全体に「記憶の印」を付与する。「記憶の印」1層につき、攻撃力+<color style='color:#f29e38;'> 20.0% </color>、撃破特効+<color style='color:#f29e38;'> 30.0% </color>、最大で<color style='color:#f29e38;'> 4.0 </color>層累積できる。",
+            "Extra": [
+                {
+                    "Name": "This Trotter only has 2 weakness elements: the <b>recommended elements</b> of each chamber."
+                }
+            ]
         },
         "Floors": [
             {

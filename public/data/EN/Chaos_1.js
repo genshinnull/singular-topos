@@ -6,7 +6,12 @@ var _chaos = [
         "Name": "A Song's True Theme",
         "Buff": {
             "Name": "Memory Turbulence",
-            "Desc": "At the start of every wave of Cycle, summon 1 Trotter onto the field. The Trotter will be immediately defeated when it is Weakness Broken.<br>After the Trotter is defeated, Advance the attacker's Action Forward by <color style='color:#f29e38;'>100.0%</color>, then apply Memory Imprint to all allies. Every stack of Memory Imprint increases the target's ATK by <color style='color:#f29e38;'>20.0%</color> and Break Effect by <color style='color:#f29e38;'>30.0%</color>, up to a max of <color style='color:#f29e38;'>4.0</color> stack(s)."
+            "Desc": "At the start of every wave of Cycle, summon 1 Trotter onto the field. The Trotter will be immediately defeated when it is Weakness Broken.<br>After the Trotter is defeated, Advance the attacker's Action Forward by <color style='color:#f29e38;'>100.0%</color>, then apply Memory Imprint to all allies. Every stack of Memory Imprint increases the target's ATK by <color style='color:#f29e38;'>20.0%</color> and Break Effect by <color style='color:#f29e38;'>30.0%</color>, up to a max of <color style='color:#f29e38;'>4.0</color> stack(s).",
+            "Extra": [
+                {
+                    "Name": "This Trotter only has 2 weakness elements: the <b>recommended elements</b> of each chamber."
+                }
+            ]
         },
         "Floors": [
             {

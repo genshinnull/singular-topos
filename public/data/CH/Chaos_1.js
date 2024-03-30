@@ -6,7 +6,12 @@ var _chaos = [
         "Name": "弦外之声",
         "Buff": {
             "Name": "记忆紊流",
-            "Desc": "每个波次或轮开始时，召唤1只扑满到场上，扑满的弱点被击破时会立刻被消灭。<br>扑满被消灭后，使攻击者行动提前<color style='color:#f29e38;'> 100.0% </color>，随后为我方全体施加【记忆印记】。每层【记忆印记】使目标的攻击力提高<color style='color:#f29e38;'> 20.0% </color>，击破特攻提高<color style='color:#f29e38;'> 30.0% </color>，最多叠加<color style='color:#f29e38;'> 4.0 </color>层。"
+            "Desc": "每个波次或轮开始时，召唤1只扑满到场上，扑满的弱点被击破时会立刻被消灭。<br>扑满被消灭后，使攻击者行动提前<color style='color:#f29e38;'> 100.0% </color>，随后为我方全体施加【记忆印记】。每层【记忆印记】使目标的攻击力提高<color style='color:#f29e38;'> 20.0% </color>，击破特攻提高<color style='color:#f29e38;'> 30.0% </color>，最多叠加<color style='color:#f29e38;'> 4.0 </color>层。",
+            "Extra": [
+                {
+                    "Name": "此扑满的弱点只有 2 个属性，和每间的【推荐属性】相同。"
+                }
+            ]
         },
         "Floors": [
             {
