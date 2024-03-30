@@ -4,7 +4,7 @@ var _data = [
     {
         "Ver": "2.2v1",
         "Talk": {
-            "Talk Select": 2738,
+            "Talk Options": 2738,
             "サンデー": 302,
             "ホタル": 291,
             "三月なのか": 214,

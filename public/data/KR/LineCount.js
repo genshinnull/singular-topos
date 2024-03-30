@@ -4,7 +4,7 @@ var _data = [
     {
         "Ver": "2.2v1",
         "Talk": {
-            "Talk Select": 2594,
+            "Talk Options": 2594,
             "선데이": 302,
             "반디": 291,
             "Mar. 7th": 214,
