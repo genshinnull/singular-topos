@@ -51,7 +51,11 @@ var _avatar = [
         "ISN": "",
         "ISD": "",
         "Data": [
-            "When a new enemy wave spawns, Concerto countdown's Action Value will be reset."
+            "When a new enemy wave spawns, Concerto countdown's Action Value will be reset.",
+            "During Concerto, Robin is not immune to Force Controls. (Svarog \"Restrain\", Something Unto Death \"Morbid Dream\", etc.)<br>If Robin is Force Controlled, Concerto will end immediately.",
+            "When casting her Ultimate, she will not cause allies' summons to take action immediately.",
+            "During Concerto, when Robin deals Additional DMG, she is not considered to have performed an attack.",
+            "Concerto does not account for secondary conversion: If Robin received an ATK boost from anyone based on a percentage of some stat, this ATK boost will be ignored by Concerto."
         ]
     },
     {
@@ -105,6 +109,8 @@ var _avatar = [
         "ISN": "",
         "ISD": "",
         "Data": [
+            "The extra DMG dealt by Pocket Trickshot deals ``1` Toughness DMG. With max stacks, Enhenced Basic ATK will deal ``5` Toughness DMG, the highest among all characters.",
+            "After breaking Weakness, Standoff will only be dispelled after all DMG is dealt. Therefore the ATK that triggered Weakness Break, and the Break DMG that was triggered, will both be boosted by the DMG increase provided by Standoff.",
             "How is Talent's extra Break DMG calculated?<br>Physical Break DMG is:<br><b>``(Break Base DMG) * (1 + Enemy Toughness / 2) * (1 + Break Effect)`</b><br>Boothill's Physical Break DMG is based on this value. The Talent's extra Break DMG is usually (at Lv10) 56% of this Break DMG, except that the Enemy Toughness in the above formula cannot exceed 16 times the Toughness DMG of Basic ATK. So for enemies with very high Toughness, Talent's Break DMG can be lower than 56% of Boothill's Physical Break DMG."
         ]
     },
@@ -149,12 +155,12 @@ var _avatar = [
             "Aggro": 100.0
         },
         "CV": [
-            "秦且歌",
-            "Caleb Yen",
-            "榎木淳弥",
-            "김명준"
+            "",
+            "",
+            "",
+            ""
         ],
-        "Camp": 100,
+        "Camp": 0,
         "ISN": "",
         "ISD": "",
         "Data": [
@@ -203,12 +209,12 @@ var _avatar = [
             "Aggro": 100.0
         },
         "CV": [
-            "陈婷婷",
-            "Rachael Chau",
-            "石川由依",
-            "김하루"
+            "",
+            "",
+            "",
+            ""
         ],
-        "Camp": 100,
+        "Camp": 0,
         "ISN": "",
         "ISD": "",
         "Data": [
@@ -2680,12 +2686,12 @@ var _avatar = [
             "Aggro": 150.0
         },
         "CV": [
-            "秦且歌",
-            "Caleb Yen",
-            "榎木淳弥",
-            "김명준"
+            "",
+            "",
+            "",
+            ""
         ],
-        "Camp": 100,
+        "Camp": 0,
         "ISN": "",
         "ISD": ""
     },
@@ -2731,12 +2737,12 @@ var _avatar = [
             "Aggro": 150.0
         },
         "CV": [
-            "陈婷婷",
-            "Rachael Chau",
-            "石川由依",
-            "김하루"
+            "",
+            "",
+            "",
+            ""
         ],
-        "Camp": 100,
+        "Camp": 0,
         "ISN": "",
         "ISD": ""
     }
@@ -3850,13 +3856,19 @@ var _changelog2 = [
         "Name": "Robin",
         "Color": "Phys",
         "Notes": [
-            "When a new enemy wave spawns, Concerto countdown's Action Value will be reset."
+            "When a new enemy wave spawns, Concerto countdown's Action Value will be reset.",
+            "During Concerto, Robin is not immune to Force Controls. (Svarog \"Restrain\", Something Unto Death \"Morbid Dream\", etc.)<br>If Robin is Force Controlled, Concerto will end immediately.",
+            "When casting her Ultimate, she will not cause allies' summons to take action immediately.",
+            "During Concerto, when Robin deals Additional DMG, she is not considered to have performed an attack.",
+            "Concerto does not account for secondary conversion: If Robin received an ATK boost from anyone based on a percentage of some stat, this ATK boost will be ignored by Concerto."
         ]
     },
     {
         "Name": "Boothill",
         "Color": "Phys",
         "Notes": [
+            "The extra DMG dealt by Pocket Trickshot deals ``1` Toughness DMG. With max stacks, Enhenced Basic ATK will deal ``5` Toughness DMG, the highest among all characters.",
+            "After breaking Weakness, Standoff will only be dispelled after all DMG is dealt. Therefore the ATK that triggered Weakness Break, and the Break DMG that was triggered, will both be boosted by the DMG increase provided by Standoff.",
             "How is Talent's extra Break DMG calculated?<br>Physical Break DMG is:<br><b>``(Break Base DMG) * (1 + Enemy Toughness / 2) * (1 + Break Effect)`</b><br>Boothill's Physical Break DMG is based on this value. The Talent's extra Break DMG is usually (at Lv10) 56% of this Break DMG, except that the Enemy Toughness in the above formula cannot exceed 16 times the Toughness DMG of Basic ATK. So for enemies with very high Toughness, Talent's Break DMG can be lower than 56% of Boothill's Physical Break DMG."
         ]
     },

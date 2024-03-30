@@ -919,12 +919,16 @@ $(function () {
             if (loaded.includes(this_avatar._id)) {
                 renderAvatarAfter(i)
             } else {
-                $('.lt').show()
+                var cnt = 0
                 check_interval = setInterval(function () {
+                    cnt += 1
                     if (loaded.includes(this_avatar._id)) {
                         $('.lt').hide()
                         clearInterval(check_interval)
                         renderAvatarAfter(i)
+                    }
+                    if (cnt >= 7) {
+                        $('.lt').show()
                     }
                 }, 200)
             }
@@ -1078,73 +1082,9 @@ $(function () {
                                 'padding-top': '6px',
                                 color: "#" + elemcolor[this_avatar.Element],
                             }
-                        },
-                        {
-                            div: [
-                                {
-                                    div: [
-                                        {
-                                            img: imgpre + 'images/Misc/_HP.png'
-                                        },
-                                        {
-                                            span: (window.innerWidth >= 800 ? props.HP[lang] : '') + ' <b>' + stats.HP.toFixed(1) + '</b> '
-                                        }
-                                    ],
-                                    class: 'addprop'
-                                },
-                                {
-                                    div: [
-                                        {
-                                            img: imgpre + 'images/Misc/_ATK.png'
-                                        },
-                                        {
-                                            span: (window.innerWidth >= 800 ? props.ATK[lang] : '') + ' <b>' + stats.ATK.toFixed(2) + '</b> '
-                                        }
-                                    ],
-                                    class: 'addprop'
-                                },
-                                {
-                                    div: [
-                                        {
-                                            img: imgpre + 'images/Misc/_DEF.png'
-                                        },
-                                        {
-                                            span: (window.innerWidth >= 800 ? props.DEF[lang] : '') + ' <b>' + stats.DEF.toFixed(2) + '</b> '
-                                        }
-                                    ],
-                                    class: 'addprop'
-                                },
-                                {
-                                    div: [
-                                        {
-                                            img: imgpre + 'images/Misc/_SPD.png'
-                                        },
-                                        {
-                                            span: (window.innerWidth >= 800 ? props.SPD[lang] : '') + ' <b>' + stats.SPD.toFixed(0) + '</b> '
-                                        }
-                                    ],
-                                    class: 'addprop'
-                                },
-                                {
-                                    div: [
-                                        {
-                                            img: imgpre + 'images/Misc/IconMonsterTaunted.png'
-                                        },
-                                        {
-                                            span: (window.innerWidth >= 800 ? txt.Avatar_Aggro[lang] : '') + ' <b>' + stats.Aggro.toFixed(0) + '</b> '
-                                        }
-                                    ],
-                                    class: 'addprop'
-                                }
-                            ],
-                            class: 'a_section_content mon_head',
-                            style: {
-                                'margin-bottom': '20px',
-                                'margin-top': '-10px'
-                            }
                         }
                     ],
-                    class: 'a_section',
+                    class: 'a_section after_1',
                 },
                 {
                     div: [
@@ -1158,124 +1098,9 @@ $(function () {
                                 'padding-top': '6px',
                                 color: "#" + elemcolor[this_avatar.Element],
                             }
-                        },
-                        {
-                            div: [
-                                {
-                                    div: [
-                                        {   
-                                            img: imgpre + "images/" + _item[mats[0] - 2].Icon,
-                                            a: {
-                                                'data-id': mats[0] - 2
-                                            }
-                                        },
-                                        {
-                                            img: imgpre + "images/" + _item[mats[0] - 1].Icon,
-                                            a: {
-                                                'data-id': mats[0] - 1
-                                            }
-                                        },
-                                        {
-                                            img: imgpre + "images/" + _item[mats[0]].Icon,
-                                            a: {
-                                                'data-id': mats[0]
-                                            }
-                                        },
-                                        {
-                                            p: _item[mats[0]].Name,
-                                            style: {
-                                                'font-weight': 'bold'
-                                            }
-                                        },
-                                        {
-                                            p: (this_avatar.Rarity == 5) ? 'x56 / x71 / x73' : 'x40 / x55 / x54',
-                                        }
-                                    ],
-                                    class: 'avatar_mat',
-                                },
-                                {
-                                    div: [
-                                        {
-                                            img: imgpre + "images/" + _item[mats[1]].Icon,
-                                            a: {
-                                                'data-id': mats[1]
-                                            }
-                                        },
-                                        {
-                                            p: _item[mats[1]].Name,
-                                            style: {
-                                                'font-weight': 'bold'
-                                            }
-                                        },
-                                        {
-                                            p: (this_avatar.Rarity == 5) ? 'x65' : 'x50',
-                                        }
-                                    ],
-                                    class: 'avatar_mat',
-                                },
-                                {
-                                    div: [
-                                        {
-                                            img: imgpre + "images/" + _item[mats[2] - 2].Icon,
-                                            a: {
-                                                'data-id': mats[2] - 2
-                                            }
-                                        },
-                                        {
-                                            img: imgpre + "images/" + _item[mats[2] - 1].Icon,
-                                            a: {
-                                                'data-id': mats[2] - 1
-                                            }
-                                        },
-                                        {
-                                            img: imgpre + "images/" + _item[mats[2]].Icon,
-                                            a: {
-                                                'data-id': mats[2]
-                                            }
-                                        },
-                                        {
-                                            p: _item[mats[2]].Name,
-                                            style: {
-                                                'font-weight': 'bold'
-                                            }
-                                        },
-                                        {
-                                            p: (this_avatar.Rarity == 5) ? 'x18 / x69 / x139' : 'x12 / x54 / x105',
-                                        }
-                                    ],
-                                    class: 'avatar_mat',
-                                },
-                                {
-                                    div: [
-                                        {
-                                            img: imgpre + "images/" + _item[mats[3]].Icon,
-                                            a: {
-                                                'data-id': mats[3]
-                                            }
-                                        },
-                                        {
-                                            p: _item[mats[3]].Name,
-                                            style: {
-                                                'font-weight': 'bold'
-                                            }
-                                        },
-                                        {
-                                            p: (this_avatar.Rarity == 5) ? 'x12' : 'x12',
-                                        }
-                                    ],
-                                    class: 'avatar_mat',
-                                },
-                            ],
-                            class: 'a_section_content',
-                            style: {
-                                'overflow-x': 'hidden',
-                                display: 'flex',
-                                'justify-content': 'space-evenly',
-                                'flex-wrap': 'wrap',
-                            }
-                        },
+                        }
                     ],
-                    class: 'a_section',
+                    class: 'a_section after_2',
                     when: this_avatar.Mat
                 },
                 {
@@ -1290,15 +1115,9 @@ $(function () {
                                 'padding-top': '6px',
                                 color: "#" + elemcolor[this_avatar.Element],
                             }
-                        },
-                        {
-                            div: {
-                                p: this_avatar.ISD ? this_avatar.ISD : ''
-                            },
-                            class: 'a_section_content',
                         }
                     ],
-                    class: 'a_section',
+                    class: 'a_section after_3',
                     when: this_avatar.ISN.length || this_avatar.ISD.length 
                 },
                 {
@@ -1313,99 +1132,9 @@ $(function () {
                                 'padding-top': '6px',
                                 color: "#" + elemcolor[this_avatar.Element],
                             }
-                        },
-                        {
-                            div: [
-                                {
-                                    div: [
-                                        {
-                                            p: 'CN',
-                                            style: {
-                                                'font-size': '13px',
-                                                color: '#eeeeee'
-                                            }
-                                        },
-                                        {
-                                            p: cv[0],
-                                            style: {
-                                                'font-weight': 'bold'
-                                            }
-                                        }
-                                    ],
-                                    style: {
-                                        margin: '10px'
-                                    }
-                                },
-                                {
-                                    div: [
-                                        {
-                                            p: 'EN',
-                                            style: {
-                                                'font-size': '13px',
-                                                color: '#eeeeee'
-                                            }
-                                        },
-                                        {
-                                            p: cv[1],
-                                            style: {
-                                                'font-weight': 'bold'
-                                            }
-                                        }
-                                    ],
-                                    style: {
-                                        margin: '10px'
-                                    }
-                                },
-                                {
-                                    div: [
-                                        {
-                                            p: 'JP',
-                                            style: {
-                                                'font-size': '13px',
-                                                color: '#eeeeee'
-                                            }
-                                        },
-                                        {
-                                            p: cv[2],
-                                            style: {
-                                                'font-weight': 'bold'
-                                            }
-                                        }
-                                    ],
-                                    style: {
-                                        margin: '10px'
-                                    }
-                                },
-                                {
-                                    div: [
-                                        {
-                                            p: 'KR',
-                                            style: {
-                                                'font-size': '13px',
-                                                color: '#eeeeee'
-                                            }
-                                        },
-                                        {
-                                            p: cv[3],
-                                            style: {
-                                                'font-weight': 'bold'
-                                            }
-                                        }
-                                    ],
-                                    style: {
-                                        margin: '10px'
-                                    }
-                                }
-                            ],
-                            class: 'a_section_content mon_head',
-                            style: {
-                                'padding-bottom': '10px',
-                                'text-align': 'center'
-                            },
-                            when: this_avatar.CV
                         }
                     ],
-                    class: 'a_section'
+                    class: 'a_section after_4'
                 },
             ])
             var fu = setInterval(function () {
@@ -1420,6 +1149,281 @@ $(function () {
                         style: {
                             width: '100%'
                         }
+                    })
+                    $('.after_1').render({
+                        div: [
+                            {
+                                div: [
+                                    {
+                                        img: imgpre + 'images/Misc/_HP.png'
+                                    },
+                                    {
+                                        span: (window.innerWidth >= 800 ? props.HP[lang] : '') + ' <b>' + stats.HP.toFixed(1) + '</b> '
+                                    }
+                                ],
+                                class: 'addprop'
+                            },
+                            {
+                                div: [
+                                    {
+                                        img: imgpre + 'images/Misc/_ATK.png'
+                                    },
+                                    {
+                                        span: (window.innerWidth >= 800 ? props.ATK[lang] : '') + ' <b>' + stats.ATK.toFixed(2) + '</b> '
+                                    }
+                                ],
+                                class: 'addprop'
+                            },
+                            {
+                                div: [
+                                    {
+                                        img: imgpre + 'images/Misc/_DEF.png'
+                                    },
+                                    {
+                                        span: (window.innerWidth >= 800 ? props.DEF[lang] : '') + ' <b>' + stats.DEF.toFixed(2) + '</b> '
+                                    }
+                                ],
+                                class: 'addprop'
+                            },
+                            {
+                                div: [
+                                    {
+                                        img: imgpre + 'images/Misc/_SPD.png'
+                                    },
+                                    {
+                                        span: (window.innerWidth >= 800 ? props.SPD[lang] : '') + ' <b>' + stats.SPD.toFixed(0) + '</b> '
+                                    }
+                                ],
+                                class: 'addprop'
+                            },
+                            {
+                                div: [
+                                    {
+                                        img: imgpre + 'images/Misc/IconMonsterTaunted.png'
+                                    },
+                                    {
+                                        span: (window.innerWidth >= 800 ? txt.Avatar_Aggro[lang] : '') + ' <b>' + stats.Aggro.toFixed(0) + '</b> '
+                                    }
+                                ],
+                                class: 'addprop'
+                            }
+                        ],
+                        class: 'a_section_content mon_head',
+                        style: {
+                            'margin-bottom': '20px',
+                            'margin-top': '-10px'
+                        }
+                    })
+                    $('.after_2').render({
+                        div: [
+                            {
+                                div: [
+                                    {   
+                                        img: imgpre + "images/" + _item[mats[0] - 2].Icon,
+                                        a: {
+                                            'data-id': mats[0] - 2
+                                        }
+                                    },
+                                    {
+                                        img: imgpre + "images/" + _item[mats[0] - 1].Icon,
+                                        a: {
+                                            'data-id': mats[0] - 1
+                                        }
+                                    },
+                                    {
+                                        img: imgpre + "images/" + _item[mats[0]].Icon,
+                                        a: {
+                                            'data-id': mats[0]
+                                        }
+                                    },
+                                    {
+                                        p: _item[mats[0]].Name,
+                                        style: {
+                                            'font-weight': 'bold'
+                                        }
+                                    },
+                                    {
+                                        p: (this_avatar.Rarity == 5) ? 'x56 / x71 / x73' : 'x40 / x55 / x54',
+                                    }
+                                ],
+                                class: 'avatar_mat',
+                            },
+                            {
+                                div: [
+                                    {
+                                        img: imgpre + "images/" + _item[mats[1]].Icon,
+                                        a: {
+                                            'data-id': mats[1]
+                                        }
+                                    },
+                                    {
+                                        p: _item[mats[1]].Name,
+                                        style: {
+                                            'font-weight': 'bold'
+                                        }
+                                    },
+                                    {
+                                        p: (this_avatar.Rarity == 5) ? 'x65' : 'x50',
+                                    }
+                                ],
+                                class: 'avatar_mat',
+                            },
+                            {
+                                div: [
+                                    {
+                                        img: imgpre + "images/" + _item[mats[2] - 2].Icon,
+                                        a: {
+                                            'data-id': mats[2] - 2
+                                        }
+                                    },
+                                    {
+                                        img: imgpre + "images/" + _item[mats[2] - 1].Icon,
+                                        a: {
+                                            'data-id': mats[2] - 1
+                                        }
+                                    },
+                                    {
+                                        img: imgpre + "images/" + _item[mats[2]].Icon,
+                                        a: {
+                                            'data-id': mats[2]
+                                        }
+                                    },
+                                    {
+                                        p: _item[mats[2]].Name,
+                                        style: {
+                                            'font-weight': 'bold'
+                                        }
+                                    },
+                                    {
+                                        p: (this_avatar.Rarity == 5) ? 'x18 / x69 / x139' : 'x12 / x54 / x105',
+                                    }
+                                ],
+                                class: 'avatar_mat',
+                            },
+                            {
+                                div: [
+                                    {
+                                        img: imgpre + "images/" + _item[mats[3]].Icon,
+                                        a: {
+                                            'data-id': mats[3]
+                                        }
+                                    },
+                                    {
+                                        p: _item[mats[3]].Name,
+                                        style: {
+                                            'font-weight': 'bold'
+                                        }
+                                    },
+                                    {
+                                        p: (this_avatar.Rarity == 5) ? 'x12' : 'x12',
+                                    }
+                                ],
+                                class: 'avatar_mat',
+                            },
+                        ],
+                        class: 'a_section_content',
+                        style: {
+                            'overflow-x': 'hidden',
+                            display: 'flex',
+                            'justify-content': 'space-evenly',
+                            'flex-wrap': 'wrap',
+                        }
+                    })
+                    $('.after_3').render({
+                        div: {
+                            p: this_avatar.ISD ? this_avatar.ISD : ''
+                        },
+                        class: 'a_section_content',
+                    })
+                    $('.after_4').render({
+                        div: [
+                            {
+                                div: [
+                                    {
+                                        p: 'CN',
+                                        style: {
+                                            'font-size': '13px',
+                                            color: '#eeeeee'
+                                        }
+                                    },
+                                    {
+                                        p: cv[0],
+                                        style: {
+                                            'font-weight': 'bold'
+                                        }
+                                    }
+                                ],
+                                style: {
+                                    margin: '10px'
+                                }
+                            },
+                            {
+                                div: [
+                                    {
+                                        p: 'EN',
+                                        style: {
+                                            'font-size': '13px',
+                                            color: '#eeeeee'
+                                        }
+                                    },
+                                    {
+                                        p: cv[1],
+                                        style: {
+                                            'font-weight': 'bold'
+                                        }
+                                    }
+                                ],
+                                style: {
+                                    margin: '10px'
+                                }
+                            },
+                            {
+                                div: [
+                                    {
+                                        p: 'JP',
+                                        style: {
+                                            'font-size': '13px',
+                                            color: '#eeeeee'
+                                        }
+                                    },
+                                    {
+                                        p: cv[2],
+                                        style: {
+                                            'font-weight': 'bold'
+                                        }
+                                    }
+                                ],
+                                style: {
+                                    margin: '10px'
+                                }
+                            },
+                            {
+                                div: [
+                                    {
+                                        p: 'KR',
+                                        style: {
+                                            'font-size': '13px',
+                                            color: '#eeeeee'
+                                        }
+                                    },
+                                    {
+                                        p: cv[3],
+                                        style: {
+                                            'font-weight': 'bold'
+                                        }
+                                    }
+                                ],
+                                style: {
+                                    margin: '10px'
+                                }
+                            }
+                        ],
+                        class: 'a_section_content mon_head',
+                        style: {
+                            'padding-bottom': '10px',
+                            'text-align': 'center'
+                        },
+                        when: this_avatar.CV
                     })
                     clearInterval(fu)
                 }
