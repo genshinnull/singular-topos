@@ -109,7 +109,7 @@ var _avatar = [
         "ISN": "",
         "ISD": "",
         "Data": [
-            "The extra DMG dealt by Pocket Trickshot deals ``1` Toughness DMG. With max stacks, Enhenced Basic ATK will deal ``5` Toughness DMG, the highest among all characters.",
+            "The extra DMG dealt by Pocket Trickshot deals ``1` Toughness DMG. With max stacks, Enhanced Basic ATK will deal ``5` Toughness DMG, the highest among all characters.",
             "After breaking Weakness, Standoff will only be dispelled after all DMG is dealt. Therefore the ATK that triggered Weakness Break, and the Break DMG that was triggered, will both be boosted by the DMG increase provided by Standoff.",
             "How is Talent's extra Break DMG calculated?<br>Physical Break DMG is:<br><b>``(Break Base DMG) * (1 + Enemy Toughness / 2) * (1 + Break Effect)`</b><br>Boothill's Physical Break DMG is based on this value. The Talent's extra Break DMG is usually (at Lv10) 56% of this Break DMG, except that the Enemy Toughness in the above formula cannot exceed 16 times the Toughness DMG of Basic ATK. So for enemies with very high Toughness, Talent's Break DMG can be lower than 56% of Boothill's Physical Break DMG."
         ]
@@ -3867,7 +3867,7 @@ var _changelog2 = [
         "Name": "Boothill",
         "Color": "Phys",
         "Notes": [
-            "The extra DMG dealt by Pocket Trickshot deals ``1` Toughness DMG. With max stacks, Enhenced Basic ATK will deal ``5` Toughness DMG, the highest among all characters.",
+            "The extra DMG dealt by Pocket Trickshot deals ``1` Toughness DMG. With max stacks, Enhanced Basic ATK will deal ``5` Toughness DMG, the highest among all characters.",
             "After breaking Weakness, Standoff will only be dispelled after all DMG is dealt. Therefore the ATK that triggered Weakness Break, and the Break DMG that was triggered, will both be boosted by the DMG increase provided by Standoff.",
             "How is Talent's extra Break DMG calculated?<br>Physical Break DMG is:<br><b>``(Break Base DMG) * (1 + Enemy Toughness / 2) * (1 + Break Effect)`</b><br>Boothill's Physical Break DMG is based on this value. The Talent's extra Break DMG is usually (at Lv10) 56% of this Break DMG, except that the Enemy Toughness in the above formula cannot exceed 16 times the Toughness DMG of Basic ATK. So for enemies with very high Toughness, Talent's Break DMG can be lower than 56% of Boothill's Physical Break DMG."
         ]
