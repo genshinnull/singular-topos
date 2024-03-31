@@ -2223,7 +2223,7 @@ var _tut = {
     },
     "812204": {
         "Desc": "Betting Scene allows you to draw different results in Dreamy Slots, potentially granting a large amount of Audience Emotion",
-        "Img": "TutorialPage_210202.png"
+        "Img": "TutorialPage_812204.png"
     },
     "709001": {
         "Desc": "If you want to temporarily exit the game or end the transformation, you can interact with the shrinking machine again or teleport using the Map.",
