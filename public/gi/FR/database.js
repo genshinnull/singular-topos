@@ -6682,6 +6682,46 @@ var _Monsters = {
         "HP": 42,
         "HPCurve": 1,
         "Name": "Keqing - Looming Monolith"
+    },
+    "4660501": {
+        "Color": "Rock",
+        "_id": 4660501,
+        "Icon": [
+            "pg"
+        ],
+        "HP": 68.04,
+        "HPCurve": 2,
+        "Name": "Wintry Primo Geovishap"
+    },
+    "4660202": {
+        "Color": "Fire",
+        "_id": 4660202,
+        "Icon": [
+            "pr"
+        ],
+        "HP": 0,
+        "HPCurve": 1,
+        "Name": "Pyro Regisvine"
+    },
+    "4661101": {
+        "Color": "Grass",
+        "_id": 4661101,
+        "Icon": [
+            "jpt"
+        ],
+        "HP": 0,
+        "HPCurve": 2,
+        "Name": "Jadeplume Terrorshroom"
+    },
+    "4661801": {
+        "Color": "Elec",
+        "_id": 4661801,
+        "Icon": [
+            "UI_MonsterIcon_SeaHorse_Primo_Electric"
+        ],
+        "HP": 0,
+        "HPCurve": 2,
+        "Name": "Millennial Pearl Seahorse"
     }
 }
 

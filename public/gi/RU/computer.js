@@ -652,30 +652,16 @@ var _Kingdoms = [
     },
     {
         "ID": 11,
-        "Name": "<b>Новые в 4.4</b>",
+        "Name": "<b>4.6 Событие</b>",
         "Classes": [
             {
                 "ID": 99990,
                 "Name": "Событие",
                 "Monsters": [
-                    43
-                ]
-            },
-            {
-                "ID": 99991,
-                "Name": "Долина Чэньюй",
-                "Monsters": [
-                    61902,
-                    61901,
-                    80221
-                ]
-            },
-            {
-                "ID": 99992,
-                "Name": "Легенды",
-                "Monsters": [
-                    60406,
-                    60407
+                    4660501,
+                    4660202,
+                    4661101,
+                    4661801
                 ]
             }
         ]
@@ -1361,6 +1347,12 @@ var _RESStateDescTextConfig = {
     },
     "Apep_Provender": {
         "Text": "Providing Nourishment"
+    },
+    "4660501_Ice": {
+        "Text": "Stern Frost"
+    },
+    "4660501_Water": {
+        "Text": "Clear Ripples"
     }
 }
 
@@ -18195,6 +18187,113 @@ var _Monsters = {
         "Grade": 4,
         "Weight": 0,
         "EndureTemplateID": 0
+    },
+    "4660501": {
+        "_id": 4660501,
+        "KingdomID": 6,
+        "ClassID": 10603,
+        "Name": "Wintry Primo Geovishap",
+        "Title": [
+            "Round Tummy Tum Tum"
+        ],
+        "Desc": "Highest difficulty: No character buffs, time limit 90s.<br>Every 45s, will switch between the Cryo \"Stern Frost\" and the Hydro \"Clear Ripples\" states. Initially under \"Stern Frost\".<br>Every 60s, will unleash \"Primordial Shower\", dealing massive DMG. If the character has a shield, this will only deal 20% of the original DMG. If the shield is not broken by the DMG, the Primo Geovishap will lose 10% HP.",
+        "Color": "Rock",
+        "HP": 68.04,
+        "HPCurve": 2,
+        "ATK": 187.5,
+        "ATKCurve": 40,
+        "RESBase": {
+            "Phys": 0.3,
+            "Geo": 0.7
+        },
+        "RESState": [
+            {
+                "State": "4660501_Ice",
+                "Ice": 0.6
+            },
+            {
+                "State": "4660501_Water",
+                "Water": 0.6
+            }
+        ],
+        "Ball": {},
+        "Icon": [
+            "pg"
+        ],
+        "Grade": 3,
+        "Weight": 300,
+        "EndureTemplateID": 4000
+    },
+    "4660202": {
+        "_id": 4660202,
+        "KingdomID": 6,
+        "ClassID": 10602,
+        "Name": "Pyro Regisvine",
+        "Title": [
+            "Raging Fireflower"
+        ],
+        "Desc": "",
+        "Color": "Fire",
+        "HP": 0,
+        "HPCurve": 1,
+        "ATK": 0,
+        "ATKCurve": 3,
+        "RESBase": {},
+        "RESState": [],
+        "Ball": {},
+        "Icon": [
+            "pr"
+        ],
+        "Grade": 3,
+        "Weight": 300,
+        "EndureTemplateID": 4000
+    },
+    "4661101": {
+        "_id": 4661101,
+        "KingdomID": 6,
+        "ClassID": 10611,
+        "Name": "Jadeplume Terrorshroom",
+        "Title": [
+            "The Beloved King of Fungi"
+        ],
+        "Desc": "",
+        "Color": "Grass",
+        "HP": 0,
+        "HPCurve": 2,
+        "ATK": 0,
+        "ATKCurve": 4,
+        "RESBase": {},
+        "RESState": [],
+        "Ball": {},
+        "Icon": [
+            "jpt"
+        ],
+        "Grade": 3,
+        "Weight": 250,
+        "EndureTemplateID": 4000
+    },
+    "4661801": {
+        "_id": 4661801,
+        "KingdomID": 6,
+        "ClassID": 10617,
+        "Name": "Millennial Pearl Seahorse",
+        "Title": [
+            "Nameless Lord of the Great Lake"
+        ],
+        "Desc": "",
+        "Color": "Elec",
+        "HP": 0,
+        "HPCurve": 2,
+        "ATK": 0,
+        "ATKCurve": 4,
+        "RESBase": {},
+        "RESState": [],
+        "Icon": [
+            "UI_MonsterIcon_SeaHorse_Primo_Electric"
+        ],
+        "Grade": 3,
+        "Weight": 250,
+        "EndureTemplateID": 400
     }
 }
 
