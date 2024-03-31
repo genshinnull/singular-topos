@@ -6701,7 +6701,7 @@ var _Monsters = {
         ],
         "HP": 0,
         "HPCurve": 1,
-        "Name": "爆炎树"
+        "Name": "焚天爆炎树"
     },
     "4661101": {
         "Color": "Grass",
@@ -6711,7 +6711,7 @@ var _Monsters = {
         ],
         "HP": 0,
         "HPCurve": 2,
-        "Name": "翠翎恐蕈"
+        "Name": "亚稳态翠翎恐蕈"
     },
     "4661801": {
         "Color": "Elec",
@@ -6721,7 +6721,7 @@ var _Monsters = {
         ],
         "HP": 0,
         "HPCurve": 2,
-        "Name": "千年珍珠骏麟"
+        "Name": "千年珍珠骏麟 · 升怒"
     }
 }
 

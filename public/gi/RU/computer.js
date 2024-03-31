@@ -18196,7 +18196,7 @@ var _Monsters = {
         "Title": [
             "Round Tummy Tum Tum"
         ],
-        "Desc": "Highest difficulty: No character buffs, time limit 90s.<br>Every 45s, will switch between the Cryo \"Stern Frost\" and the Hydro \"Clear Ripples\" states. Initially under \"Stern Frost\".<br>Every 60s, will unleash \"Primordial Shower\", dealing massive DMG. If the character has a shield, this will only deal 20% of the original DMG. If the shield is not broken by the DMG, the Primo Geovishap will lose 10% HP.",
+        "Desc": "Highest difficulty: No character buffs, time limit 90s.<br>Every 40s, will switch between the Cryo \"Stern Frost\" and the Hydro \"Clear Ripples\" states. Initially under \"Stern Frost\", and the first switch is 10s into te battle.<br>Every 40s, will unleash \"Primordial Shower\", dealing massive DMG. If the character has a shield, this will only deal 20% of the original DMG. If the shield is not broken by the DMG, the Primo Geovishap will lose 10% HP.",
         "Color": "Rock",
         "HP": 68.04,
         "HPCurve": 2,
@@ -18217,6 +18217,14 @@ var _Monsters = {
             }
         ],
         "Ball": {},
+        "SkillDMG": [
+            {
+                "Name": "Primordial Shower",
+                "DMG": [
+                    29.856
+                ]
+            }
+        ],
         "Icon": [
             "pg"
         ],
@@ -18228,11 +18236,11 @@ var _Monsters = {
         "_id": 4660202,
         "KingdomID": 6,
         "ClassID": 10602,
-        "Name": "Pyro Regisvine",
+        "Name": "Sky-Searing Pyro Regisvine",
         "Title": [
-            "Raging Fireflower"
+            "Gentle Potential Companion"
         ],
-        "Desc": "",
+        "Desc": "Highest difficulty: No character buffs, time limit 90s.",
         "Color": "Fire",
         "HP": 0,
         "HPCurve": 1,
@@ -18252,11 +18260,11 @@ var _Monsters = {
         "_id": 4661101,
         "KingdomID": 6,
         "ClassID": 10611,
-        "Name": "Jadeplume Terrorshroom",
+        "Name": "Metastable Jadeplume Terrorshroom",
         "Title": [
-            "The Beloved King of Fungi"
+            "Hates Pyro Regisvine Fruits"
         ],
-        "Desc": "",
+        "Desc": "Highest difficulty: No character buffs, time limit 90s.",
         "Color": "Grass",
         "HP": 0,
         "HPCurve": 2,
@@ -18276,11 +18284,11 @@ var _Monsters = {
         "_id": 4661801,
         "KingdomID": 6,
         "ClassID": 10617,
-        "Name": "Millennial Pearl Seahorse",
+        "Name": "ENraged Millennial Pearl Seahorse",
         "Title": [
-            "Nameless Lord of the Great Lake"
+            "Best Ride"
         ],
-        "Desc": "",
+        "Desc": "Highest difficulty: No character buffs, time limit 90s.",
         "Color": "Elec",
         "HP": 0,
         "HPCurve": 2,

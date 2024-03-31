@@ -6701,7 +6701,7 @@ var _Monsters = {
         ],
         "HP": 0,
         "HPCurve": 1,
-        "Name": "Pyro Regisvine"
+        "Name": "Sky-Searing Pyro Regisvine"
     },
     "4661101": {
         "Color": "Grass",
@@ -6711,7 +6711,7 @@ var _Monsters = {
         ],
         "HP": 0,
         "HPCurve": 2,
-        "Name": "Jadeplume Terrorshroom"
+        "Name": "Metastable Jadeplume Terrorshroom"
     },
     "4661801": {
         "Color": "Elec",
@@ -6721,7 +6721,7 @@ var _Monsters = {
         ],
         "HP": 0,
         "HPCurve": 2,
-        "Name": "Millennial Pearl Seahorse"
+        "Name": "ENraged Millennial Pearl Seahorse"
     }
 }
 
