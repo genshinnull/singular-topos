@@ -18190,8 +18190,8 @@ var _Monsters = {
     },
     "4660501": {
         "_id": 4660501,
-        "KingdomID": 6,
-        "ClassID": 10603,
+        "KingdomID": 11,
+        "ClassID": 99990,
         "Name": "Wintry Primo Geovishap",
         "Title": [
             "Round Tummy Tum Tum"
@@ -18233,8 +18233,8 @@ var _Monsters = {
     },
     "4660202": {
         "_id": 4660202,
-        "KingdomID": 6,
-        "ClassID": 10602,
+        "KingdomID": 11,
+        "ClassID": 99990,
         "Name": "Sky-Searing Pyro Regisvine",
         "Title": [
             "Gentle Potential Companion"
@@ -18254,8 +18254,8 @@ var _Monsters = {
     },
     "4661101": {
         "_id": 4661101,
-        "KingdomID": 6,
-        "ClassID": 10611,
+        "KingdomID": 11,
+        "ClassID": 99990,
         "Name": "Metastable Jadeplume Terrorshroom",
         "Title": [
             "Hates Pyro Regisvine Fruits"
@@ -18275,8 +18275,8 @@ var _Monsters = {
     },
     "4661801": {
         "_id": 4661801,
-        "KingdomID": 6,
-        "ClassID": 10617,
+        "KingdomID": 11,
+        "ClassID": 99990,
         "Name": "ENraged Millennial Pearl Seahorse",
         "Title": [
             "Best Ride"
