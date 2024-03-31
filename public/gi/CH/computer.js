@@ -18200,8 +18200,8 @@ var _Monsters = {
         "Color": "Rock",
         "HP": 68.04,
         "HPCurve": 2,
-        "ATK": 187.5,
-        "ATKCurve": 40,
+        "ATK": 14.928,
+        "ATKCurve": 4,
         "RESBase": {
             "Phys": 0.3,
             "Rock": 0.7
