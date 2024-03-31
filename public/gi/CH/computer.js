@@ -652,30 +652,16 @@ var _Kingdoms = [
     },
     {
         "ID": 11,
-        "Name": "<b>4.4 新增</b>",
+        "Name": "<b>4.6 活动</b>",
         "Classes": [
             {
                 "ID": 99990,
                 "Name": "活动",
                 "Monsters": [
-                    43
-                ]
-            },
-            {
-                "ID": 99991,
-                "Name": "沉玉谷",
-                "Monsters": [
-                    61902,
-                    61901,
-                    80221
-                ]
-            },
-            {
-                "ID": 99992,
-                "Name": "地方传奇",
-                "Monsters": [
-                    60406,
-                    60407
+                    4660501,
+                    4660202,
+                    4661101,
+                    4661801
                 ]
             }
         ]
@@ -1361,6 +1347,12 @@ var _RESStateDescTextConfig = {
     },
     "Apep_Provender": {
         "Text": "提供养育"
+    },
+    "4660501_Ice": {
+        "Text": "青霜"
+    },
+    "4660501_Water": {
+        "Text": "清涟"
     }
 }
 
@@ -18195,6 +18187,113 @@ var _Monsters = {
         "Grade": 4,
         "Weight": 0,
         "EndureTemplateID": 0
+    },
+    "4660501": {
+        "_id": 4660501,
+        "KingdomID": 6,
+        "ClassID": 10603,
+        "Name": "古岩龙蜥 · 溟冬",
+        "Title": [
+            "圆滚滚肚皮"
+        ],
+        "Desc": "最高难度：角色无增益词条，时间限制 90s<br>大约每 45s 会切换冰属性的「青霜」与水属性的「清涟」状态，初始为「青霜」状态。<br>大约每 60s 会施放「原岩喷吐」造成大量伤害。若角色具有护盾，则只会造成原本 20% 的伤害。如果护盾未被击破，古岩龙蜥损失 10% 生命值。",
+        "Color": "Rock",
+        "HP": 68.04,
+        "HPCurve": 2,
+        "ATK": 187.5,
+        "ATKCurve": 40,
+        "RESBase": {
+            "Phys": 0.3,
+            "Geo": 0.7
+        },
+        "RESState": [
+            {
+                "State": "4660501_Ice",
+                "Ice": 0.6
+            },
+            {
+                "State": "4660501_Water",
+                "Water": 0.6
+            }
+        ],
+        "Ball": {},
+        "Icon": [
+            "pg"
+        ],
+        "Grade": 3,
+        "Weight": 300,
+        "EndureTemplateID": 4000
+    },
+    "4660202": {
+        "_id": 4660202,
+        "KingdomID": 6,
+        "ClassID": 10602,
+        "Name": "爆炎树",
+        "Title": [
+            "怒放的火之花"
+        ],
+        "Desc": "",
+        "Color": "Fire",
+        "HP": 0,
+        "HPCurve": 1,
+        "ATK": 0,
+        "ATKCurve": 3,
+        "RESBase": {},
+        "RESState": [],
+        "Ball": {},
+        "Icon": [
+            "pr"
+        ],
+        "Grade": 3,
+        "Weight": 300,
+        "EndureTemplateID": 4000
+    },
+    "4661101": {
+        "_id": 4661101,
+        "KingdomID": 6,
+        "ClassID": 10611,
+        "Name": "翠翎恐蕈",
+        "Title": [
+            "菌族拥趸的王者"
+        ],
+        "Desc": "",
+        "Color": "Grass",
+        "HP": 0,
+        "HPCurve": 2,
+        "ATK": 0,
+        "ATKCurve": 4,
+        "RESBase": {},
+        "RESState": [],
+        "Ball": {},
+        "Icon": [
+            "jpt"
+        ],
+        "Grade": 3,
+        "Weight": 250,
+        "EndureTemplateID": 4000
+    },
+    "4661801": {
+        "_id": 4661801,
+        "KingdomID": 6,
+        "ClassID": 10617,
+        "Name": "千年珍珠骏麟",
+        "Title": [
+            "陆上大湖的无名之主"
+        ],
+        "Desc": "",
+        "Color": "Elec",
+        "HP": 0,
+        "HPCurve": 2,
+        "ATK": 0,
+        "ATKCurve": 4,
+        "RESBase": {},
+        "RESState": [],
+        "Icon": [
+            "UI_MonsterIcon_SeaHorse_Primo_Electric"
+        ],
+        "Grade": 3,
+        "Weight": 250,
+        "EndureTemplateID": 400
     }
 }
 
