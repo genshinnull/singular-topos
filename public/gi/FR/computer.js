@@ -18204,7 +18204,7 @@ var _Monsters = {
         "ATKCurve": 40,
         "RESBase": {
             "Phys": 0.3,
-            "Geo": 0.7
+            "Rock": 0.7
         },
         "RESState": [
             {
@@ -18216,7 +18216,6 @@ var _Monsters = {
                 "Water": 0.6
             }
         ],
-        "Ball": {},
         "SkillDMG": [
             {
                 "Name": "Primordial Shower",
@@ -18246,9 +18245,6 @@ var _Monsters = {
         "HPCurve": 1,
         "ATK": 0,
         "ATKCurve": 3,
-        "RESBase": {},
-        "RESState": [],
-        "Ball": {},
         "Icon": [
             "pr"
         ],
@@ -18270,9 +18266,6 @@ var _Monsters = {
         "HPCurve": 2,
         "ATK": 0,
         "ATKCurve": 4,
-        "RESBase": {},
-        "RESState": [],
-        "Ball": {},
         "Icon": [
             "jpt"
         ],
@@ -18294,8 +18287,6 @@ var _Monsters = {
         "HPCurve": 2,
         "ATK": 0,
         "ATKCurve": 4,
-        "RESBase": {},
-        "RESState": [],
         "Icon": [
             "UI_MonsterIcon_SeaHorse_Primo_Electric"
         ],
