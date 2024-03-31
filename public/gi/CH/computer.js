@@ -18190,8 +18190,8 @@ var _Monsters = {
     },
     "4660501": {
         "_id": 4660501,
-        "KingdomID": 6,
-        "ClassID": 10603,
+        "KingdomID": 11,
+        "ClassID": 99990,
         "Name": "古岩龙蜥 · 溟冬",
         "Title": [
             "圆滚滚肚皮"
@@ -18233,8 +18233,8 @@ var _Monsters = {
     },
     "4660202": {
         "_id": 4660202,
-        "KingdomID": 6,
-        "ClassID": 10602,
+        "KingdomID": 11,
+        "ClassID": 99990,
         "Name": "焚天爆炎树",
         "Title": [
             "温顺的潜在伙伴"
@@ -18254,8 +18254,8 @@ var _Monsters = {
     },
     "4661101": {
         "_id": 4661101,
-        "KingdomID": 6,
-        "ClassID": 10611,
+        "KingdomID": 11,
+        "ClassID": 99990,
         "Name": "亚稳态翠翎恐蕈",
         "Title": [
             "讨厌爆炎树果实"
@@ -18275,8 +18275,8 @@ var _Monsters = {
     },
     "4661801": {
         "_id": 4661801,
-        "KingdomID": 6,
-        "ClassID": 10617,
+        "KingdomID": 11,
+        "ClassID": 99990,
         "Name": "千年珍珠骏麟 · 升怒",
         "Title": [
             "最好的骑宠"
