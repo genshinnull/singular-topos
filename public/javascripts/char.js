@@ -922,13 +922,13 @@ $(function () {
                 var cnt = 0
                 check_interval = setInterval(function () {
                     cnt += 1
+                    if (cnt >= 7) {
+                        $('.lt').show()
+                    }
                     if (loaded.includes(this_avatar._id)) {
                         $('.lt').hide()
                         clearInterval(check_interval)
                         renderAvatarAfter(i)
-                    }
-                    if (cnt >= 7) {
-                        $('.lt').show()
                     }
                 }, 200)
             }
