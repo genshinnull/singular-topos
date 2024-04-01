@@ -874,7 +874,7 @@ $(function () {
         cur_avatar_page = 2
         this_avatar = _avatar[ai]
         $('.content').hide()
-        $('.content_2').empty().show().render({
+        $('.content_2').empty().render({
             template: [
                 {
                     section: function (k) {
@@ -910,6 +910,7 @@ $(function () {
                 },
             ]
         })
+        $('.content_2').fadeIn(1000)
         renderAvatar(cur_avatar_page)
         if (!loaded.includes(this_avatar._id)) {
             let script_computer_a = document.createElement('script')
@@ -2025,7 +2026,7 @@ $(function () {
             }
         }
         $('.content').hide()
-        $('.content_2').empty().show().render({
+        $('.content_2').empty().render({
             template: [
                 {
                     section: {
@@ -2231,7 +2232,7 @@ $(function () {
                 },
             ]
         })
-
+        $('.content_2').fadeIn(1000)
         if (!loaded.includes(this_weapon._id)) {
             let script_computer_a = document.createElement('script')
             script_computer_a.src = '/data/' + lang3 + '/Weapon/' + this_weapon._id + '.js'
