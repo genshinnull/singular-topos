@@ -2274,7 +2274,7 @@ $(function () {
                 class: 'a_section_content weapon_skill'
             },
         ])
-        $('.weaponleft').render({
+        $('.weapon_left').render({
             img: imgpre + 'images/lightconemaxfigures/' + this_weapon.Pic,
             event: {
                 error: function (d) {
