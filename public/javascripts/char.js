@@ -2051,14 +2051,7 @@ $(function () {
                             div: {
                                 div: [
                                     {
-                                        div: {
-                                            img: imgpre + 'images/lightconemaxfigures/' + this_weapon.Pic,
-                                            event: {
-                                                error: function (d) {
-                                                    $(d.sender).remove()
-                                                }
-                                            }
-                                        },
+                                        div: '',
                                         class: 'weapon_left'
                                     },
                                     {
@@ -2281,6 +2274,14 @@ $(function () {
                 class: 'a_section_content weapon_skill'
             },
         ])
+        $('.weaponleft').render({
+            img: imgpre + 'images/lightconemaxfigures/' + this_weapon.Pic,
+            event: {
+                error: function (d) {
+                    $(d.sender).remove()
+                }
+            }
+        })
         $('.stat_ver_choose_w select').val(this_weapon_cur_ver)
     }
 
