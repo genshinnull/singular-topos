@@ -897,7 +897,10 @@ $(function () {
                             })
                         })
                     },
-                    class: 'mon_head'
+                    class: 'mon_head',
+                    style: {
+                        'margin-bottom': '15px'
+                    }
                 },
                 {
                     div: '',
@@ -2034,7 +2037,10 @@ $(function () {
                             }
                         },
                     },
-                    class: 'mon_head'
+                    class: 'mon_head',
+                    style: {
+                        'margin-bottom': '15px'
+                    }
                 },
                 {
                     div: [
