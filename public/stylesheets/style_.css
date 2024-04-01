@@ -604,6 +604,9 @@ img {
 .yuhengcup schedule {
     width: calc((100% - 20px))
 }
+.menu_CTRL schedule {
+    width: calc((100% - 60px) / 3)
+}
 
 h3>span.title {
     font-size: 40px;
@@ -632,6 +635,29 @@ h3 .tlsub {
     margin-right: 10px;
 }
 
+.menu_CTRL, .menu_GI, .menu_SR {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    width: 100%;
+    margin: 0px auto 60px;
+}
+
+.menu_CTRL .hover-shadow, .menu_GI .hover-shadow, .menu_SR .hover-shadow {
+    text-align: center;
+    padding: 10px 0px;
+    border: 1px solid #333;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 5px;
+}
+
+.menu_CTRL a, .menu_GI a, .menu_SR a {
+    display: block;
+    text-decoration: none;
+    color: black;
+}
+
 @media screen and (min-width: 500px) and (max-width: 800px) {
     container {
         margin: 40px auto 0;
@@ -656,6 +682,9 @@ h3 .tlsub {
     .yuhengcup schedule {
         width: calc((100% - 40px) / 2)
     }
+    .menu_CTRL schedule {
+        width: calc((100% - 60px) / 3)
+    }
 }
 
 @media screen and (min-width: 800px) {
@@ -672,6 +701,9 @@ h3 .tlsub {
     }
 
     .yuhengcup schedule {
+        width: calc((100% - 60px) / 3)
+    }
+    .menu_CTRL schedule {
         width: calc((100% - 60px) / 3)
     }
 

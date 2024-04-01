@@ -522,6 +522,110 @@ app.get('/sr/linecount', async (req, res) => {
     res.render('message', result);
 });
 
+app.get('/sr/map/', async (req, res) => {
+    let result = {};
+    let { lang = '', id = '' } = req.query;
+    result.lang = lang;
+    result.avid = id;
+    result.imgpre = '../../';
+    result.title = 'HomDGCat Wiki';
+    res.render('map', result);
+});
+
+app.get('/sr/map', async (req, res) => {
+    let result = {};
+    let { lang = '', id = '' } = req.query;
+    result.lang = lang;
+    result.avid = id;
+    result.imgpre = '../';
+    result.title = 'HomDGCat Wiki';
+    res.render('map', result);
+});
+
+app.get('/sr/message/', async (req, res) => {
+    let result = {};
+    let { lang = '', id = '' } = req.query;
+    result.lang = lang;
+    result.avid = id;
+    result.imgpre = '../../';
+    result.title = 'HomDGCat Wiki';
+    res.render('msg', result);
+});
+
+
+app.get('/sr/message', async (req, res) => {
+    let result = {};
+    let { lang = '', id = '' } = req.query;
+    result.lang = lang;
+    result.avid = id;
+    result.imgpre = '../';
+    result.title = 'HomDGCat Wiki';
+    res.render('msg', result);
+});
+
+app.get('/sr/msg/', async (req, res) => {
+    let result = {};
+    let { lang = '', id = '' } = req.query;
+    result.lang = lang;
+    result.avid = id;
+    result.imgpre = '../../';
+    result.title = 'HomDGCat Wiki';
+    res.render('msg', result);
+});
+
+
+app.get('/sr/msg', async (req, res) => {
+    let result = {};
+    let { lang = '', id = '' } = req.query;
+    result.lang = lang;
+    result.avid = id;
+    result.imgpre = '../';
+    result.title = 'HomDGCat Wiki';
+    res.render('msg', result);
+});
+
+app.get('/sr/tut/', async (req, res) => {
+    let result = {};
+    let { lang = '', id = '' } = req.query;
+    result.lang = lang;
+    result.avid = id;
+    result.imgpre = '../../';
+    result.title = 'HomDGCat Wiki';
+    res.render('tut_sr', result);
+});
+
+
+app.get('/sr/tut', async (req, res) => {
+    let result = {};
+    let { lang = '', id = '' } = req.query;
+    result.lang = lang;
+    result.avid = id;
+    result.imgpre = '../';
+    result.title = 'HomDGCat Wiki';
+    res.render('tut_sr', result);
+});
+
+app.get('/sr/tutorial/', async (req, res) => {
+    let result = {};
+    let { lang = '', id = '' } = req.query;
+    result.lang = lang;
+    result.avid = id;
+    result.imgpre = '../../';
+    result.title = 'HomDGCat Wiki';
+    res.render('tut_sr', result);
+});
+
+
+app.get('/sr/tutorial', async (req, res) => {
+    let result = {};
+    let { lang = '', id = '' } = req.query;
+    result.lang = lang;
+    result.avid = id;
+    result.imgpre = '../';
+    result.title = 'HomDGCat Wiki';
+    res.render('tut_sr', result);
+});
+
 app.get('/gi/monster/', async (req, res) => {
     let result = {};
     let { id = '', level = '', lang = '' } = req.query;
@@ -943,6 +1047,42 @@ app.get('/gi/teapot', async (req, res) => {
     result.avid = id;
     result.imgpre = '../';
     res.render('teapot', result);
+});
+
+app.get('/gi/tut/', async (req, res) => {
+    let result = {};
+    let { lang = '', id = '' } = req.query;
+    result.lang = lang;
+    result.avid = id;
+    result.imgpre = '../../';
+    res.render('tut_gi', result);
+});
+
+app.get('/gi/tut', async (req, res) => {
+    let result = {};
+    let { lang = '', id = '' } = req.query;
+    result.lang = lang;
+    result.avid = id;
+    result.imgpre = '../';
+    res.render('tut_gi', result);
+});
+
+app.get('/gi/tutorial/', async (req, res) => {
+    let result = {};
+    let { lang = '', id = '' } = req.query;
+    result.lang = lang;
+    result.avid = id;
+    result.imgpre = '../../';
+    res.render('tut_gi', result);
+});
+
+app.get('/gi/tutorial', async (req, res) => {
+    let result = {};
+    let { lang = '', id = '' } = req.query;
+    result.lang = lang;
+    result.avid = id;
+    result.imgpre = '../';
+    res.render('tut_gi', result);
 });
 
 const PORT = process.env.PORT | 8080

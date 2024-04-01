@@ -536,129 +536,269 @@ var props = {
     },
 }
 
-var links = [
-    {
-        "Name": {
+var links = {
+    "Head": [
+        {
             "CH": "<b>主页</b>",
-            "EN": "<b>Main Page</b>"
+            "EN": "<b>Home</b>",
+            "RU": "<b>Главная</b>"
         },
-        "Link": "/sr"
-    },
-    {
-        "Name": {
+        {
             "CH": "<b>原神</b>",
-            "EN": "<b>Genshin Impact</b>"
+            "EN": "<b>GI</b>",
+            "RU": "<b>GI</b>"
         },
-        "Link": "/gi"
-    },
-    {
-        "Name": {
-            "CH": "<b>妮可少女</b>",
-            "EN": "<b>HomDGCat</b>"
+        {
+            "CH": "<b>星穹铁道</b>",
+            "EN": "<b>HSR</b>",
+            "RU": "<b>HSR</b>"
+        }
+    ],
+    "GI": [
+        {
+            "Name": {
+                "CH": "怪物",
+                "EN": "Monsters",
+                "RU": "Противники"
+            },
+            "Link": "/gi/monster"
         },
-        "Link": "https://t.me/homdgcat"
-    },
-    {
-        "Name": {
-            "CH": "怪物",
-            "EN": "Monsters"
+        {
+            "Name": {
+                "CH": "角色 武器 圣遗物",
+                "EN": "<color style='font-size:17px;'>Characters Weapons Artifacts</color>",
+                "RU": "<color style='font-size:17px;'>Персонажи Оружие Артефакты</color>"
+            },
+            "Link": "/gi/char"
         },
-        "Link": "/sr/monster"
-    },
-    {
-        "Name": {
-            "CH": "角色 光锥 遗器",
-            "EN": "Characters Lightcones Relics"
+        {
+            "Name": {
+                "CH": "角色更新日志",
+                "EN": "Track Updates"
+            },
+            "Link": "/gi/change"
         },
-        "Link": "/sr/char"
-    },
-    {
-        "Name": {
-            "CH": "混沌回忆",
-            "EN": "Memory of Chaos"
+        {
+            "Name": {
+                "CH": "深境螺旋",
+                "EN": "Spiral Abyss",
+                "RU": "Витая Бездна"
+            },
+            "Link": "/gi/abyss"
         },
-        "Link" : "/sr/chaos"
-    },
-    {
-        "Name": {
-            "CH": "虚构叙事",
-            "EN": "Pure Fiction"
+        {
+            "Name": {
+                "CH": "地理志",
+                "EN": "Geography Codex",
+                "RU": "География"
+            },
+            "Link": "/gi/geo"
         },
-        "Link" : "/sr/fiction"
-    },
-    {
-        "Name": {
-            "CH": "任务剧情",
-            "EN": "Missions Stories"
+        {
+            "Name": {
+                "CH": "任务剧情",
+                "EN": "Quest Stories",
+                "RU": "Задания, Истории"
+            },
+            "Link": "/gi/quest"
         },
-        "Link" : "/sr/mission"
-    },
-    {
-        "Name": {
-            "CH": "活动",
-            "EN": "Events"
+        {
+            "Name": {
+                "CH": "活动",
+                "EN": "Events",
+                "RU": "Событие"
+            },
+            "Link": "/gi/event"
         },
-        "Link" : "/sr/event"
-    },
-    {
-        "Name": {
-            "CH": "物品",
-            "EN": "Items"
+        {
+            "Name": {
+                "CH": "材料 食物 名片",
+                "EN": "<color style='font-size:17px;'>Materials Food Namecards</color>",
+                "RU": "<color style='font-size:17px;'>Материал, Еда, Именные карта</color>"
+            },
+            "Link": "/gi/item"
         },
-        "Link" : "/sr/item"
-    },
-    {
-        "Name": {
-            "CH": "台词数统计",
-            "EN": "Line Count"
+        {
+            "Name": {
+                "CH": "七圣召唤",
+                "EN": "<color style='font-size:17px;'>Genius Invocation TCG</color>",
+                "RU": "<color style='font-size:17px;'>Священный призыв семерых</color>"
+            },
+            "Link": "/gi/gcg"
         },
-        "Link" : "/sr/linecount"
-    },
-    {
-        "Name": {
-            "CH": "成就",
-            "EN": "Achievements"
+        {
+            "Name": {
+                "CH": "成就",
+                "EN": "Achievements",
+                "RU": "Достижения"
+            },
+            "Link": "/gi/ach"
         },
-        "Link" : "/sr/ach"
-    },
-    {
-        "Name": {
-            "CH": "加载提示",
-            "EN": "Loading Tips"
+        {
+            "Name": {
+                "CH": "教程",
+                "EN": "Tutorials",
+                "RU": "Обучение"
+            },
+            "Link": "/gi/tut"
+
         },
-        "Link" : "/sr/load"
-    },
-    {
-        "Name": {
-            "CH": "模拟宇宙 · 祝福",
-            "EN": "SU Blessings"
+        {
+            "Name": {
+                "CH": "加载提示",
+                "EN": "Loading Tips",
+                "RU": "Подсказки на экране загрузки"
+            },
+            "Link": "/gi/load",
         },
-        "Link" : "/sr/blessing"
-    },
-    {
-        "Name": {
-            "CH": "模拟宇宙 · 奇物",
-            "EN": "SU Curios"
+        {
+            "Name": {
+                "CH": "尘歌壶",
+                "EN": "Serenitea Pot",
+                "RU": "Чайник безмятежности"
+            },
+            "Link": "/gi/teapot"
         },
-        "Link" : "/sr/curio"
-    },
-    {
-        "Name": {
-            "CH": "留声机碟片",
-            "EN": "Phonograph Records"
+        {
+            "Name": {
+                "CH": "怪物护盾",
+                "EN": "Monster Shields",
+                "RU": "Щиты противников"
+            },
+            "Link": "/gi/shield"
+        }
+    ],
+    "SR": [
+        {
+            "Name": {
+                "CH": "怪物",
+                "EN": "Monsters"
+            },
+            "Link": "/sr/monster"
         },
-        "Link" : "/sr/rec"
-    },
-]
+        {
+            "Name": {
+                "CH": "角色 光锥 遗器",
+                "EN": "<color style='font-size:17px;'>Characters Lightcones Relics</color>"
+            },
+            "Link": "/sr/char"
+        },
+        {
+            "Name": {
+                "CH": "角色更新日志",
+                "EN": "Track Updates"
+            },
+            "Link": "/sr/change"
+        },
+        {
+            "Name": {
+                "CH": "混沌回忆",
+                "EN": "Memory of Chaos"
+            },
+            "Link" : "/sr/chaos"
+        },
+        {
+            "Name": {
+                "CH": "虚构叙事",
+                "EN": "Pure Fiction"
+            },
+            "Link" : "/sr/fiction"
+        },
+        {
+            "Name": {
+                "CH": "任务剧情",
+                "EN": "Missions Stories"
+            },
+            "Link" : "/sr/mission"
+        },
+        {
+            "Name": {
+                "CH": "活动",
+                "EN": "Events"
+            },
+            "Link" : "/sr/event"
+        },
+        {
+            "Name": {
+                "CH": "物品",
+                "EN": "Items"
+            },
+            "Link" : "/sr/item"
+        },
+        {
+            "Name": {
+                "CH": "台词数统计",
+                "EN": "Line Count"
+            },
+            "Link" : "/sr/linecount"
+        },
+        {
+            "Name": {
+                "CH": "成就",
+                "EN": "Achievements"
+            },
+            "Link" : "/sr/ach"
+        },
+        {
+            "Name": {
+                "CH": "教程",
+                "EN": "Tutorials"
+            },
+            "Link" : "/sr/tut"
+        },
+        {
+            "Name": {
+                "CH": "加载提示",
+                "EN": "Loading Tips"
+            },
+            "Link" : "/sr/load"
+        },
+        {
+            "Name": {
+                "CH": "地图",
+                "EN": "Map"
+            },
+            "Link" : "/sr/map"
+        },
+        {
+            "Name": {
+                "CH": "短信",
+                "EN": "Messages"
+            },
+            "Link" : "/sr/msg"
+        },
+        {
+            "Name": {
+                "CH": "模拟宇宙 · 祝福",
+                "EN": "SU Blessings"
+            },
+            "Link" : "/sr/blessing"
+        },
+        {
+            "Name": {
+                "CH": "模拟宇宙 · 奇物",
+                "EN": "SU Curios"
+            },
+            "Link" : "/sr/curio"
+        },
+        {
+            "Name": {
+                "CH": "留声机碟片",
+                "EN": "Phonograph Records"
+            },
+            "Link" : "/sr/rec"
+        },
+    ]
+}
 
 function popLinks(l) {
     poplayer({
-        header: '',
+        header: '<color style=\'color:#fff\'>HomDGCat</color>',
         class: 'yuhengcup',
         width: '95%',
         template: [
             {
-                h3: txt.Title[l] ? txt.Title[l] : txt.Title['EN'],
+                h3: txt.Title[l],
                 style: {
                     color: '#27363E',
                     'margin-top': '15px',
@@ -667,61 +807,107 @@ function popLinks(l) {
                 }
             },
             {
-                p: txt.ChooseTitle[l] ? txt.ChooseTitle[l] : txt.ChooseTitle['EN'],
+                section: [
+                    {
+                        schedule: {
+                            a: '/sr?lang=' + l,
+                            t: {
+                                span: links.Head[0][l],
+                                style: {
+                                    'font-size': '16px',
+                                    'margin': 'auto'
+                                }
+                            },
+                        }
+                    },
+                    {
+                        schedule: {
+                            span: links.Head[1][l],
+                            style: {
+                                'font-size': '16px',
+                                'margin': 'auto'
+                            }
+                        },
+                        event: {
+                            click: function (d) {
+                                $('.menu_GI').show()
+                                $('.menu_SR').hide()
+                                $(d.sender).addClass('active')
+                                $(d.sender).siblings().removeClass('active')
+                            }
+                        }
+                    },
+                    {
+                        schedule: {
+                            span: links.Head[2][l],
+                            style: {
+                                'font-size': '16px',
+                                'margin': 'auto'
+                            }
+                        },
+                        event: {
+                            click: function (d) {
+                                $('.menu_GI').hide()
+                                $('.menu_SR').show()
+                                $(d.sender).addClass('active')
+                                $(d.sender).siblings().removeClass('active')
+                            }
+                        },
+                        class: 'active'
+                    }
+                ],
+                class: 'menu_CTRL',
                 style: {
-                    color: '#27363E',
-                    'margin-top': '-28px',
-                    'margin-bottom': '22px',
-                    'font-size': '23px',
-                    'text-align': 'center'
-                },
+                    'margin-bottom': '30px'
+                }
             },
             {
                 section: function (g) {
-                    $(g.container).render({
-                        data: links,
-                        template: {
-                            schedule: {
-                                a: function (d) {
-                                    return d.data.Link + '?lang=' + l
-                                },
-                                t: {
-                                    span: function (j) {
-                                        return j.data.Name[l] ? j.data.Name[l] : j.data.Name.EN
-                                    },
-                                    style: {
-                                        'font-size': '19px',
-                                        'margin': 'auto'
+                    links.GI.forEach(function (j) {
+                        $(g.container).render({
+                            template: {
+                                schedule: {
+                                    a: j.Link + '?lang=' + l,
+                                    t: {
+                                        span: j.Name[l],
+                                        style: {
+                                            'font-size': '19px',
+                                            'margin': 'auto'
+                                        }
                                     }
                                 },
-                                style: {
-                                    display: 'block',
-                                    'text-decoration': 'none',
-                                    'color': 'black'
-                                }
-                            },
-                            class: 'hover-shadow',
-                            style: {
-                                'text-align': 'center',
-                                padding: '10px 0px',
-                                border: '1px solid #333',
-                                'border-radius': '5px',
-                                cursor: 'pointer',
-                                margin: '5px',
+                                class: 'hover-shadow'
                             }
-                        }
+                        })
                     })
                 },
-                style: {
-                    display: 'flex',
-                    'flex-wrap': 'wrap',
-                    'justify-content': 'space-evenly',
-                    width: '100%',
-                    margin: '0px auto 60px',
-                }
+                class: 'menu_GI'
+            },
+            {
+                section: function (g) {
+                    links.SR.forEach(function (j) {
+                        $(g.container).render({
+                            template: {
+                                schedule: {
+                                    a: j.Link + '?lang=' + l,
+                                    t: {
+                                        span: j.Name[l],
+                                        style: {
+                                            'font-size': '19px',
+                                            'margin': 'auto'
+                                        }
+                                    }
+                                },
+                                class: 'hover-shadow'
+                            }
+                        })
+                    })
+                },
+                class: 'menu_SR'
             }
         ]
     })
+    $('.menu_GI').hide()
 }
 
 var Loading_Template = {

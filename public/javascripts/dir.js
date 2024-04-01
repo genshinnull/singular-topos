@@ -201,6 +201,19 @@ var GI = [
     },
     {
         "Title": {
+            "CH": "教程",
+            "EN": "Tutorials",
+            "RU": "Обучение"
+        },
+        "Features": [],
+        "Href": {
+            "CH": "/gi/tut",
+            "EN": "/gi/tut",
+            "RU": "/gi/tut"
+        }
+    },
+    {
+        "Title": {
             "CH": "加载提示",
             "EN": "Loading Tips",
             "RU": "Подсказки на экране загрузки"
@@ -397,6 +410,17 @@ var SR = [
     },
     {
         "Title": {
+            "CH": "教程",
+            "EN": "Tutorials",
+        },
+        "Features": [],
+        "Href": {
+            "CH": "/sr/tut",
+            "EN": "/sr/tut",
+        }
+    },
+    {
+        "Title": {
             "CH": "加载提示",
             "EN": "Loading Tips"
         },
@@ -404,6 +428,28 @@ var SR = [
         "Href": {
             "CH": "/sr/load",
             "EN": "/sr/load"
+        }
+    },
+    {
+        "Title": {
+            "CH": "地图",
+            "EN": "Map"
+        },
+        "Features": [],
+        "Href": {
+            "CH": "/sr/map",
+            "EN": "/sr/map"
+        }
+    },
+    {
+        "Title": {
+            "CH": "短信",
+            "EN": "Messages"
+        },
+        "Features": [],
+        "Href": {
+            "CH": "/sr/msg",
+            "EN": "/sr/msg"
         }
     },
     {
