@@ -615,8 +615,8 @@ var _SpiralAbyssSchedule = [
         ]
     },
     {
-        "Name": "4.6v2",
-        "Show": "4.6v2",
+        "Name": "4.6v4",
+        "Show": "4.6v4",
         "Generation": 4,
         "OpenTime": "2024/05/01 - 2024/06/15",
         "Phases": [
@@ -1127,7 +1127,7 @@ var _SpiralAbyssDPSData = [
                 "DPS": 1721835
             },
             {
-                "Ver": "4.6v2",
+                "Ver": "4.6v4",
                 "DPS": 1819982
             }
         ]
@@ -1255,7 +1255,7 @@ var _SpiralAbyssDPSData = [
                 "DPS": 18078432
             },
             {
-                "Ver": "4.6v2",
+                "Ver": "4.6v4",
                 "DPS": 21419867
             }
         ]
@@ -1384,7 +1384,7 @@ var _SpiralAbyssDPSData = [
                 "DPS": 4043151
             },
             {
-                "Ver": "4.6v2",
+                "Ver": "4.6v4",
                 "DPS": 3835673
             }
         ]
@@ -1513,7 +1513,7 @@ var _SpiralAbyssDPSData = [
                 "DPS": 3912229
             },
             {
-                "Ver": "4.6v2",
+                "Ver": "4.6v4",
                 "DPS": 3062535
             }
         ]
@@ -1642,7 +1642,7 @@ var _SpiralAbyssDPSData = [
                 "DPS": 4187321
             },
             {
-                "Ver": "4.6v2",
+                "Ver": "4.6v4",
                 "DPS": 3944822
             }
         ]
@@ -6699,8 +6699,8 @@ var _Monsters = {
         "Icon": [
             "pr"
         ],
-        "HP": 0,
-        "HPCurve": 1,
+        "HP": 43.2,
+        "HPCurve": 2,
         "Name": "焚天爆炎树"
     },
     "4661101": {
@@ -6709,7 +6709,7 @@ var _Monsters = {
         "Icon": [
             "jpt"
         ],
-        "HP": 0,
+        "HP": 43.2,
         "HPCurve": 2,
         "Name": "亚稳态翠翎恐蕈"
     },
@@ -12750,7 +12750,9 @@ var _SpiralAbyssFloorConfig = {
         "Disorder": "队伍中所有角色获得75%火元素伤害加成。",
         "ShowVers": [
             1,
-            2
+            2,
+            3,
+            4
         ],
         "Chambers": [
             {
@@ -13205,7 +13207,9 @@ var _SpiralAbyssFloorConfig = {
         "Disorder": "仅在此层，地脉的涌流平缓通顺。",
         "ShowVers": [
             1,
-            2
+            2,
+            3,
+            4
         ],
         "Chambers": [
             {
@@ -13557,7 +13561,9 @@ var _SpiralAbyssFloorConfig = {
                     ]
                 },
                 "DPS": {
-                    "1": 2990468
+                    "1": 2990468,
+                    "2": 3944822,
+                    "3": 3944822
                 },
                 "Center": -10,
                 "Upper": [
@@ -13667,7 +13673,9 @@ var _SpiralAbyssFloorConfig = {
                     {
                         "WaveDesc": 1,
                         "Vers": [
-                            2
+                            2,
+                            3,
+                            4
                         ],
                         "Monsters": [
                             {
@@ -13689,7 +13697,9 @@ var _SpiralAbyssFloorConfig = {
                     {
                         "WaveDesc": 2,
                         "Vers": [
-                            2
+                            2,
+                            3,
+                            4
                         ],
                         "Monsters": [
                             {
@@ -13721,7 +13731,9 @@ var _SpiralAbyssFloorConfig = {
                     {
                         "WaveDesc": 3,
                         "Vers": [
-                            2
+                            2,
+                            3,
+                            4
                         ],
                         "Monsters": [
                             {
@@ -13746,7 +13758,9 @@ var _SpiralAbyssFloorConfig = {
                     {
                         "WaveDesc": 4,
                         "Vers": [
-                            2
+                            2,
+                            3,
+                            4
                         ],
                         "Monsters": [
                             {
