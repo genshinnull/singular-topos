@@ -59,7 +59,7 @@ body {
 }
 
 .bg {
-    background: url('../images/bg.jpg') no-repeat right center/cover;
+    background: #29105a url('../images/bg.jpg') no-repeat right center/cover;
 }
 
 h3 {
