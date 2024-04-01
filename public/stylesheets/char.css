@@ -33,7 +33,7 @@ popbody {
 }
 
 popbodyy div {
-    margin: 15px 0;
+    margin: 8px 0;
 }
 
 .scroller {
@@ -262,6 +262,10 @@ schedule {
     justify-content: space-evenly;
     flex-wrap: wrap;
     width: 100%;
+}
+.content_2 .mon_body {
+    margin: 0px 5px;
+    width: calc(100% - 10px);
 }
 
 .mon_head schedule {
