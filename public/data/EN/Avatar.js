@@ -3,7 +3,7 @@
 var _avatar = [
     {
         "_id": 1309,
-        "Ver": "2.2v1",
+        "Ver": "2.2v2",
         "Name": "Robin",
         "Desc": "A Halovian singer born in Penacony and rose to cosmic fame. An elegant and demure young lady.<br>This time, she has been invited home by The Family to grace everyone with song during the Charmony Festival.<br>She can use the power of \"Harmony\" to broadcast her music, manifesting \"resonance\" among not only her fans but all manner of lifeforms.",
         "Rarity": 5,
@@ -60,7 +60,7 @@ var _avatar = [
     },
     {
         "_id": 1315,
-        "Ver": "2.2v1",
+        "Ver": "2.2v2",
         "Name": "Boothill",
         "Desc": "A cyborg cowboy drifting among the stars. Extremely optimistic and unrestrained.<br>He is a member of the Galaxy Rangers who swore to punish the wretched by any and all means...<br>His flamboyant and brash actions were all to draw the attention of the Interastral Peace Corporation — the target of his revenge.",
         "Rarity": 5,
@@ -116,7 +116,7 @@ var _avatar = [
     },
     {
         "_id": 8005,
-        "Ver": "2.2v1",
+        "Ver": "2.2v2",
         "Name": "Trailblazer",
         "Desc": "A {F#girl}{M#boy} who boarded the Astral Express.<br>They chose to travel with the Astral Express to eliminate the dangers posed by the Stellaron.",
         "Rarity": 5,
@@ -170,7 +170,7 @@ var _avatar = [
     },
     {
         "_id": 8006,
-        "Ver": "2.2v1",
+        "Ver": "2.2v2",
         "Name": "Trailblazer",
         "Desc": "A {F#girl}{M#boy} who boarded the Astral Express.<br>They chose to travel with the Astral Express to eliminate the dangers posed by the Stellaron.",
         "Rarity": 5,
@@ -3716,136 +3716,38 @@ var _search_relic = {
 
 var _changelog = [
     {
-        "Ver": "2.1v4",
+        "Ver": "2.2v2",
         "Logs": [
             {
-                "Name": "Acheron",
-                "Color": "Elec",
-                "Notes": [
-                    "``Eidolon #1`The stacking of Quadrivalent Ascendance changed to part of Acheron's Trace, this Eidolon does not have this effect any more",
-                    "``Eidolon #4`Ult Vulnerability 12% → 8%",
-                    "``Eidolon #6`Ult's CRIT DMG +60% → Ult's All-Type RES Penetration +20%, and Basic ATK and Skill's DMG will also deal Toughness DMG regardless of the enemy's Weakness Type."
-                ]
+                "Name": "Robin",
+                "Color": "Phys",
+                "Notes": []
             },
             {
-                "Name": "Aventurine",
+                "Name": "Boothill",
+                "Color": "Phys",
+                "Notes": []
+            },
+            {
+                "Name": "Trailblazer",
                 "Color": "Imaginary",
-                "Notes": [
-                    "``Skill`Lv10 Shield: 27% DEF + 360 → 24% DEF + 320",
-                    "``Talent`Aventurine resist control: Can be triggered once every 2 turns → Can be triggered again after 2 turns"
-                ]
+                "Notes": []
             },
             {
-                "Name": "Gallagher",
-                "Color": "Fire",
-                "Notes": [
-                    "``Character Introduction` The current head of the Bloodhound Family at Penacony → The Security Officer of the Bloodhound Family at Penacony (Only CN version changed as of v4)"
-                ]
+                "Name": "Flowing Nightglow",
+                "Notes": []
             },
             {
-                "Name": "Sigonia, the Unclaimed Desolation",
-                "Notes": [
-                    "``Added`Crit Rate is increased by 4%"
-                ]
+                "Name": "Sailing Towards a Second Life",
+                "Notes": []
             },
             {
-                "Name": "Ten Stonehearts: Aventurine of Stratagems",
-                "Color": "Imaginary",
-                "Mon": true,
-                "Notes": [
-                    "``Distributed Investment`DMG 120% x5~8 → 110% x5~8",
-                    "``The Loser's Time Is Over`DMG 620% → 570%",
-                    "``The Winner Takes It All`DMG 620% → 570%"
-                ]
+                "Name": "For Tomorrow's Journey",
+                "Notes": []
             },
             {
-                "Name": "Memory Zone Meme \"Shell of Faded Rage\"",
-                "Color": "Quantum",
-                "Mon": true,
-                "Notes": [
-                    "``SPD`158 → 145 (at high levels)",
-                    "``Tide of Enduring Grudges`DMG 200% → 180%",
-                    "``Bonepiercing Odium`DMG 220% x3~8 → 200% x3~8"
-                ]
-            }
-        ]
-    },
-    {
-        "Ver": "2.1v3",
-        "Logs": [
-            {
-                "Name": "Memory of Chaos: Memory Turbulence",
-                "Notes": [
-                    "When Memory Imprint reaches max 6 stacks, deals percentage DMG to all enemies:<br>Previous: Minions 75%, Elite/BOSS 20%<br>Now: Minions 60%, Elite/BOSS 15%"
-                ]
-            },
-            {
-                "Name": "Acheron",
-                "Color": "Elec",
-                "Notes": [
-                    "``Eidolon #1`Added this effect: When Slashed Dream is at max, every stack of Slashed Dream that goes over grants a stack of Quadrivalent Ascendance, which can stack up to <color style='color:#f29e38'>3.0`</b> times.",
-                    "``Eidolon #4`Ult Vulnerability Effect: Triggered when Acheron casts her Ult, lasting 3 turns → Triggers when the enemy appears, lasts permanently"
-                ]
-            },
-            {
-                "Name": "Aventurine",
-                "Color": "Imaginary",
-                "Notes": [
-                    "``Skill`Changed the Max Shield provided by Skill to 200% of the Shield provided by Skill. Below Lv10 this is a buff. Above Lv10 this is a nerf.",
-                    "``Technique`Duration: 2 turns → 3 turns. When used again, keeps the (newest → best) effect.",
-                    "``Trace #1`DEF convert to Crit Rate upper limit: 40% → 48%",
-                    "``Trace #3`Max trigger times: 1 → 3",
-                    "``Eidolon #1`<br>Increases CRIT DMG for allies with Fortified Wager by <b><color style='color:#f29e38'>20.0%`</b>. The Blind Bet effect obtained from the Trace \"Bingo!\" no longer has a trigger limit. Requires the Trace \"Bingo!\" to be unlocked first.<br>↓<br>Increases the CRIT DMG of allies with Fortified Wager by <b><color style='color:#f29e38'>20.0%`</b>. Provide a Fortified Wager Shield to the entire team. The Shield effect equals to <b><color style='color:#f29e38'>100.0%`</b> as that provided by the Skill, lasting for <b><color style='color:#f29e38'>3.0`</b> turn(s).",
-                    "``Eidolon #4`Talent's follow-up attack additionally increases by (1 → 3) hits"
-                ]
-            },
-            {
-                "Name": "Inherently Unjust Destiny",
-                "Notes": [
-                    "DEF Boost buffed by 4% DEF. Vulnerability buffed by 2% DMG."
-                ]
-            },
-            {
-                "Name": "Gallagher",
-                "Color": "Fire",
-                "Notes": [
-                    "Base HP 1058 → 1305 ; Base ATK 653 → 529",
-                    "``Talent`Every time a Besotted target is attacked by an ally, the attacker heals (520 → 640) HP.",
-                    "``Trace #1`Healing Bonus is increased by (30% → 50%) of Break Effect. Upper limit 75% unchanged.",
-                    "``Trace Stat Boost`<br>HP 10% → 18%<br>Effect RES 18% → 28%<br>Break Effect 37.3% → 13.3%",
-                    "``Eidolon #2`<br>Increases Break DMG dealt to targets in the Besotted state by <b><color style='color:#f29e38'>8.0%`</b>.<br>↓<br>The Skill removes <b><color style='color:#f29e38'>1.0`</b> debuff(s) from a target ally. At the same time, it increases Effect RES by <b><color style='color:#f29e38'>30.0%`</b> for <b><color style='color:#f29e38'>2.0`</b> turn(s)."
-                ]
-            },
-            {
-                "Name": "Concert for Two",
-                "Notes": [
-                    "Base HP 847 → 953 ; Base DEF 529 → 463"
-                ]
-            }
-        ]
-    },
-    {
-        "Ver": "2.1v2",
-        "Logs": [
-            {
-                "Name": "Acheron",
-                "Color": "Elec",
-                "Notes": [
-                    "``Trace #1:` At the start of battle, immediately gain 4 → 5 points of Slashed Dream and apply 4 → 5 stacks of Crimson Knot to a random enemy.",
-                    "``Eidolon #4:` When casting Ult, all enemies' Ult DMG Vulnerability duration 2 → 3 turns.",
-                    "``Ultimate:` When Crimson Knot is removed, the DMG multiplier increase effect counts at most 4 stacks.",
-                    "``Technique:` <br>After entering battle, deal 80% ATK DMG to all enemies and 2 Thunder Toughness Break <br>   ↓<br> At the start of every wave, deal 200% ATK DMG to all enemies and 2 All-Type Toughness Break.",
-                    "``Technique:` <br>After entering battle, gain 2 points of Slashed Dream and inflict 2 stacks of Crimson Knot on a random target <br>   ↓<br> At the start of every wave, after Acheron casts her next Ult, gain 1 point of Slashed Dream and inflict 1 stack of Crimson Knot on a random target."
-                ]
-            },
-            {
-                "Name": "Aventurine",
-                "Color": "Imaginary",
-                "Notes": [
-                    "``Eidolon #6:` Added an upper limit - counts at most 6 shielded allies.",
-                    "``Technique:` After entering battle, Aventurine's DEF increases → All allies' DEF increases. Swapped the DEF increase of normal chance and high chance.",
-                    "``Talent:` Skill Name changed - Sights Aimed Right → Shot Loaded Right."
-                ]
+                "Name": "Boundless Choreo",
+                "Notes": []
             }
         ]
     }
@@ -4107,9 +4009,7 @@ var _hidden = [
 ]
 
 var cl_select = {
-    "2.1v4": 0,
-    "2.1v3": 1,
-    "2.1v2": 2
+    "2.2v2": 0
 }
 
 var _weapon = [

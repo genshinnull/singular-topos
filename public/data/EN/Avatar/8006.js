@@ -46,10 +46,133 @@ var _avatarskill_ = {
                 0.0
             ],
             "Icon": "SkillIcon_8005_Normal"
+        },
+        "v2": {
+            "Name": "Swing Dance Etiquette",
+            "MaxLevel": 9,
+            "Type": "Basic ATK",
+            "Tag": "Single Target",
+            "Desc": "Deals Imaginary DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of the Trailblazer's ATK to a single enemy.",
+            "Params": [
+                [
+                    0.5
+                ],
+                [
+                    0.6
+                ],
+                [
+                    0.7
+                ],
+                [
+                    0.8
+                ],
+                [
+                    0.9
+                ],
+                [
+                    1.0
+                ],
+                [
+                    1.1
+                ],
+                [
+                    1.2
+                ],
+                [
+                    1.3
+                ]
+            ],
+            "BP": 1,
+            "SPAdd": 20.0,
+            "AttackType": "Normal",
+            "Stance": [
+                1.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_8005_Normal"
         }
     },
     "800602": {
         "v1": {
+            "Name": "Halftime to Make It Rain",
+            "MaxLevel": 15,
+            "Type": "Skill",
+            "Tag": "Bounce",
+            "Desc": "Deals Imaginary DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Trailblazer's ATK to a single enemy and deals DMG for 4 extra times, dealing Imaginary DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Trailblazer's ATK to a random enemy each time.<br>Hidden Stat: #2[f]",
+            "Params": [
+                [
+                    0.25,
+                    2.0
+                ],
+                [
+                    0.275,
+                    2.0
+                ],
+                [
+                    0.3,
+                    2.0
+                ],
+                [
+                    0.325,
+                    2.0
+                ],
+                [
+                    0.35,
+                    2.0
+                ],
+                [
+                    0.375,
+                    2.0
+                ],
+                [
+                    0.40625,
+                    2.0
+                ],
+                [
+                    0.4375,
+                    2.0
+                ],
+                [
+                    0.46875,
+                    2.0
+                ],
+                [
+                    0.5,
+                    2.0
+                ],
+                [
+                    0.525,
+                    2.0
+                ],
+                [
+                    0.55,
+                    2.0
+                ],
+                [
+                    0.575,
+                    2.0
+                ],
+                [
+                    0.6,
+                    2.0
+                ],
+                [
+                    0.625,
+                    2.0
+                ]
+            ],
+            "BP": -1,
+            "SPAdd": 6.0,
+            "AttackType": "BPSkill",
+            "Stance": [
+                1.0,
+                0.0,
+                1.0
+            ],
+            "Icon": "SkillIcon_8005_BP"
+        },
+        "v2": {
             "Name": "Halftime to Make It Rain",
             "MaxLevel": 15,
             "Type": "Skill",
@@ -207,10 +330,151 @@ var _avatarskill_ = {
                 0.0
             ],
             "Icon": "SkillIcon_8005_Ultra"
+        },
+        "v2": {
+            "Name": "All-Out Footlight Parade",
+            "MaxLevel": 15,
+            "Type": "Ultimate",
+            "Tag": "Support",
+            "Desc": "Applies the Backup Dancer effect to all allies, lasting for <b>#1[f]</b> turn(s). Decreases its duration by 1 turn at the start of Trailblazer's every turn. When allied targets with Backup Dancer attack an enemy in the <u>Weakness Broken state</u>, they will deal <u>Break DMG</u> 1 additional time based on <color style='color:#f29e38;'><b>#2[p]</b></color> of the attacker's Break DMG and the current attack's Toughness-Reducing DMG.<br><br><color style='color:#f29e38;'><b>Weakness Break State</b></color><br>When enemy targets' Toughness is reduced to 0, they will enter the Weakness Break State, which delays their actions.<br><br><color style='color:#f29e38;'><b>Break DMG</b></color><br>Damage type that is not affected by any stat aside from Break Effect. The higher the character level and the target's max Toughness, the higher the Break DMG.",
+            "Params": [
+                [
+                    3.0,
+                    0.6
+                ],
+                [
+                    3.0,
+                    0.64
+                ],
+                [
+                    3.0,
+                    0.68
+                ],
+                [
+                    3.0,
+                    0.72
+                ],
+                [
+                    3.0,
+                    0.76
+                ],
+                [
+                    3.0,
+                    0.8
+                ],
+                [
+                    3.0,
+                    0.85
+                ],
+                [
+                    3.0,
+                    0.9
+                ],
+                [
+                    3.0,
+                    0.95
+                ],
+                [
+                    3.0,
+                    1.0
+                ],
+                [
+                    3.0,
+                    1.04
+                ],
+                [
+                    3.0,
+                    1.08
+                ],
+                [
+                    3.0,
+                    1.12
+                ],
+                [
+                    3.0,
+                    1.16
+                ],
+                [
+                    3.0,
+                    1.2
+                ]
+            ],
+            "BP": 0,
+            "SPAdd": 5.0,
+            "SPNeed": 140.0,
+            "AttackType": "Ultra",
+            "Stance": [
+                0.0,
+                1.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_8005_Ultra"
         }
     },
     "800604": {
         "v1": {
+            "Name": "Full-on Aerial Dance",
+            "MaxLevel": 15,
+            "Type": "Talent",
+            "Tag": "Impair",
+            "Desc": "The Trailblazer immediately regenerates <color style='color:#f29e38;'><b>#1[f]</b></color> Energy when an enemy target's Weakness is Broken.",
+            "Params": [
+                [
+                    5.0
+                ],
+                [
+                    5.5
+                ],
+                [
+                    6.0
+                ],
+                [
+                    6.5
+                ],
+                [
+                    7.0
+                ],
+                [
+                    7.5
+                ],
+                [
+                    8.125
+                ],
+                [
+                    8.75
+                ],
+                [
+                    9.375
+                ],
+                [
+                    10.0
+                ],
+                [
+                    10.5
+                ],
+                [
+                    11.0
+                ],
+                [
+                    11.5
+                ],
+                [
+                    12.0
+                ],
+                [
+                    12.5
+                ]
+            ],
+            "BP": 0,
+            "SPAdd": 0,
+            "Stance": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_8005_Passive"
+        },
+        "v2": {
             "Name": "Full-on Aerial Dance",
             "MaxLevel": 15,
             "Type": "Talent",
@@ -292,10 +556,51 @@ var _avatarskill_ = {
                 0.0
             ],
             "Icon": "SkillIcon_8005_Normal"
+        },
+        "v2": {
+            "Name": "Attack",
+            "MaxLevel": 1,
+            "Type": "",
+            "Tag": "",
+            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Params": [
+                []
+            ],
+            "BP": 0,
+            "SPAdd": 0,
+            "AttackType": "MazeNormal",
+            "Stance": [
+                1.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_8005_Normal"
         }
     },
     "800607": {
         "v1": {
+            "Name": "Now! I'm the Band!",
+            "MaxLevel": 1,
+            "Type": "Technique",
+            "Tag": "Support",
+            "Desc": "After using the Technique, at the start of the next battle, all allies' Break Effect increases by <b>#1[p]</b>, lasting for <b>#2[f]</b> turn(s).",
+            "Params": [
+                [
+                    0.3,
+                    2.0
+                ]
+            ],
+            "BP": 0,
+            "SPAdd": 0,
+            "AttackType": "Maze",
+            "Stance": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_8005_Maze"
+        },
+        "v2": {
             "Name": "Now! I'm the Band!",
             "MaxLevel": 1,
             "Type": "Technique",
@@ -343,6 +648,28 @@ var _avatarskilltree_ = {
                 "Desc": "Additionally delays the enemy target's action by <b><color style='color:#f29e38'>30.0%</color></b> when teammates Break enemy Weaknesses.",
                 "Icon": "SkillIcon_8005_SkillTree3"
             }
+        },
+        "v2": {
+            "Add": {
+                "BreakDamageAddedRatioBase": 0.373,
+                "ImaginaryAddedRatio": 0.144,
+                "StatusResistanceBase": 0.1
+            },
+            "Tree1": {
+                "Name": "Dance With the One",
+                "Desc": "When there are 5 or more enemy targets, the Break DMG triggered by the Backup Dancer effect increases by <b><color style='color:#f29e38'>30.0%</color></b>. For every enemy target reduced, the Break DMG triggered by the Backup Dancer effect additionally increases by <b><color style='color:#f29e38'>10.0%</color></b>.",
+                "Icon": "SkillIcon_8005_SkillTree1"
+            },
+            "Tree2": {
+                "Name": "Shuffle Along",
+                "Desc": "Additionally increases the first Toughness-Reducing DMG inflicted by the Skill in a battle by <b><color style='color:#f29e38'>100.0%</color></b>.",
+                "Icon": "SkillIcon_8005_SkillTree2"
+            },
+            "Tree3": {
+                "Name": "Hat of the Theater",
+                "Desc": "Additionally delays the enemy target's action by <b><color style='color:#f29e38'>30.0%</color></b> when teammates Break enemy Weaknesses.",
+                "Icon": "SkillIcon_8005_SkillTree3"
+            }
         }
     }
 }
@@ -350,6 +677,12 @@ var _avatarskilltree_ = {
 var _avatarrank_ = {
     "800601": {
         "v1": {
+            "Rank": 1,
+            "Name": "Best Seat in the House",
+            "Desc": "Recovers <b><color style='color:#f29e38'>1.0</color></b> Skill Point(s) after using the Skill for the first time in a battle.",
+            "Icon": "SkillIcon_8005_Rank1"
+        },
+        "v2": {
             "Rank": 1,
             "Name": "Best Seat in the House",
             "Desc": "Recovers <b><color style='color:#f29e38'>1.0</color></b> Skill Point(s) after using the Skill for the first time in a battle.",
@@ -362,10 +695,22 @@ var _avatarrank_ = {
             "Name": "Jailbreaking Rainbowwalk",
             "Desc": "At the start of the battle, the Trailblazer's Energy Regeneration Rate increases by <b><color style='color:#f29e38'>25.0%</color></b>, lasting for <b><color style='color:#f29e38'>3.0</color></b> turn(s).",
             "Icon": "SkillIcon_8005_Rank2"
+        },
+        "v2": {
+            "Rank": 2,
+            "Name": "Jailbreaking Rainbowwalk",
+            "Desc": "At the start of the battle, the Trailblazer's Energy Regeneration Rate increases by <b><color style='color:#f29e38'>25.0%</color></b>, lasting for <b><color style='color:#f29e38'>3.0</color></b> turn(s).",
+            "Icon": "SkillIcon_8005_Rank2"
         }
     },
     "800603": {
         "v1": {
+            "Rank": 3,
+            "Name": "Sanatorium for Rest Notes",
+            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>. Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Icon": "SkillIcon_8005_BP"
+        },
+        "v2": {
             "Rank": 3,
             "Name": "Sanatorium for Rest Notes",
             "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>. Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
@@ -378,6 +723,12 @@ var _avatarrank_ = {
             "Name": "Dove in Tophat",
             "Desc": "Increases the Break Effect of all allies except the Trailblazer. The increase is equal to <b><color style='color:#f29e38'>15.0%</color></b> of the Trailblazer's Break Effect plus <b><color style='color:#f29e38'>30.0%</color></b>.",
             "Icon": "SkillIcon_8005_Rank4"
+        },
+        "v2": {
+            "Rank": 4,
+            "Name": "Dove in Tophat",
+            "Desc": "Increases the Break Effect of all allies except the Trailblazer. The increase is equal to <b><color style='color:#f29e38'>15.0%</color></b> of the Trailblazer's Break Effect plus <b><color style='color:#f29e38'>30.0%</color></b>.",
+            "Icon": "SkillIcon_8005_Rank4"
         }
     },
     "800605": {
@@ -386,10 +737,22 @@ var _avatarrank_ = {
             "Name": "Poem Favors Rhythms of Old",
             "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>. Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
             "Icon": "SkillIcon_8005_Ultra"
+        },
+        "v2": {
+            "Rank": 5,
+            "Name": "Poem Favors Rhythms of Old",
+            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>. Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Icon": "SkillIcon_8005_Ultra"
         }
     },
     "800606": {
         "v1": {
+            "Rank": 6,
+            "Name": "Tomorrow, Rest in Spotlight",
+            "Desc": "Increases the Skill's additional DMG by <b><color style='color:#f29e38'>2.0</color></b> hit(s).",
+            "Icon": "SkillIcon_8005_Rank6"
+        },
+        "v2": {
             "Rank": 6,
             "Name": "Tomorrow, Rest in Spotlight",
             "Desc": "Increases the Skill's additional DMG by <b><color style='color:#f29e38'>2.0</color></b> hit(s).",

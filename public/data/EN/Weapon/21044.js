@@ -11,6 +11,12 @@ var _weaponskill_ = {
             "Desc": [
                 "Increase the wearer's CRIT Rate by <color style='color:#f29e38;'>8.0%</color> / <color style='color:#f29e38;'>10.0%</color> / <color style='color:#f29e38;'>12.0%</color> / <color style='color:#f29e38;'>14.0%</color> / <color style='color:#f29e38;'>16.0%</color> . The wearer deals <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>30.0%</color> / <color style='color:#f29e38;'>36.0%</color> / <color style='color:#f29e38;'>42.0%</color> / <color style='color:#f29e38;'>48.0%</color>  more CRIT DMG to enemies that are currently DEF reduced or Slowed."
             ]
+        },
+        "v2": {
+            "Name": "Scrutinize",
+            "Desc": [
+                "Increase the wearer's CRIT Rate by <color style='color:#f29e38;'>8.0%</color> / <color style='color:#f29e38;'>10.0%</color> / <color style='color:#f29e38;'>12.0%</color> / <color style='color:#f29e38;'>14.0%</color> / <color style='color:#f29e38;'>16.0%</color> . The wearer deals <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>30.0%</color> / <color style='color:#f29e38;'>36.0%</color> / <color style='color:#f29e38;'>42.0%</color> / <color style='color:#f29e38;'>48.0%</color>  more CRIT DMG to enemies that are currently DEF reduced or Slowed."
+            ]
         }
     }
 }

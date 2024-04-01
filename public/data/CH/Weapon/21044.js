@@ -11,6 +11,12 @@ var _weaponskill_ = {
             "Desc": [
                 "使装备者的暴击率提高 <color style='color:#f29e38;'>8.0%</color> / <color style='color:#f29e38;'>10.0%</color> / <color style='color:#f29e38;'>12.0%</color> / <color style='color:#f29e38;'>14.0%</color> / <color style='color:#f29e38;'>16.0%</color> 。装备者对处于防御降低或减速状态下的敌人造成的暴击伤害提高 <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>30.0%</color> / <color style='color:#f29e38;'>36.0%</color> / <color style='color:#f29e38;'>42.0%</color> / <color style='color:#f29e38;'>48.0%</color> 。"
             ]
+        },
+        "v2": {
+            "Name": "试探",
+            "Desc": [
+                "使装备者的暴击率提高 <color style='color:#f29e38;'>8.0%</color> / <color style='color:#f29e38;'>10.0%</color> / <color style='color:#f29e38;'>12.0%</color> / <color style='color:#f29e38;'>14.0%</color> / <color style='color:#f29e38;'>16.0%</color> 。装备者对处于防御降低或减速状态下的敌人造成的暴击伤害提高 <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>30.0%</color> / <color style='color:#f29e38;'>36.0%</color> / <color style='color:#f29e38;'>42.0%</color> / <color style='color:#f29e38;'>48.0%</color> 。"
+            ]
         }
     }
 }

@@ -3,7 +3,7 @@
 var _avatar = [
     {
         "_id": 1309,
-        "Ver": "2.2v1",
+        "Ver": "2.2v2",
         "Name": "ロビン",
         "Desc": "銀河で有名なピノコニー出身の天環族の歌手。優雅で落ち着いた雰囲気の少女。<br>今回はファミリーの招待を受け、故郷に戻り「調和セレモニー」で歌を披露することになった。<br>「調和」の力で歌声を届け、ファンだけでなく世界中の生命に「共感」を与えることができる。",
         "Rarity": 5,
@@ -60,7 +60,7 @@ var _avatar = [
     },
     {
         "_id": 1315,
-        "Ver": "2.2v1",
+        "Ver": "2.2v2",
         "Name": "ブートヒル",
         "Desc": "宇宙を放浪するサイボーグカウボーイ。かなり楽観的で、自由奔放。<br>「巡海レンジャー」の一員で、悪を懲らしめるためなら手段を選ばない——<br>その派手な行動は、復讐の対象である「スターピースカンパニー」の注意を引くためである。",
         "Rarity": 5,
@@ -116,7 +116,7 @@ var _avatar = [
     },
     {
         "_id": 8005,
-        "Ver": "2.2v1",
+        "Ver": "2.2v2",
         "Name": "{NICKNAME}",
         "Desc": "星穹列車に乗車した{F#少女}{M#少年}。<br>星核がもたらす危機を回避するため、星穹列車に同行することを選択した。",
         "Rarity": 5,
@@ -170,7 +170,7 @@ var _avatar = [
     },
     {
         "_id": 8006,
-        "Ver": "2.2v1",
+        "Ver": "2.2v2",
         "Name": "{NICKNAME}",
         "Desc": "星穹列車に乗車した{F#少女}{M#少年}。<br>星核がもたらす危機を回避するため、星穹列車に同行することを選択した。",
         "Rarity": 5,
@@ -326,7 +326,7 @@ var _avatar = [
     {
         "_id": 1308,
         "Ver": "2.1v4",
-        "Name": "{RUBY_B#よみ}黄泉{RUBY_E#}",
+        "Name": "よみ黄泉",
         "Desc": "「巡海レンジャー」を自称する旅人、本名は不明。<br>長い刀を携え、1人で銀河を旅している。",
         "Rarity": 5,
         "Element": "Elec",
@@ -383,7 +383,7 @@ var _avatar = [
     {
         "_id": 1306,
         "Ver": "2.0",
-        "Name": "{RUBY_B#はなび}花火{RUBY_E#}",
+        "Name": "はなび花火",
         "Desc": "「仮面の愚者」の1人。つかみどころがなく、手段を選ばない人物。<br>危険な演劇のマスターで、役作りに夢中になっている。千の仮面を持ち、万の顔を演じることができる。<br>富、地位、権力…これらは花火にとって重要ではない。彼女を動かせるのは「愉しいこと」だけである。",
         "Rarity": 5,
         "Element": "Quantum",
@@ -533,7 +533,7 @@ var _avatar = [
     {
         "_id": 1214,
         "Ver": "1.6",
-        "Name": "{RUBY_B#セツイ}雪衣{RUBY_E#}",
+        "Name": "セツイ雪衣",
         "Desc": "仙舟「羅浮」で生死を監察する機構「十王司」の判官。<br>その身が死んでから長い時が経つが、人形の体を借りて「還陽」し、使命を全うする。",
         "Rarity": 4,
         "Element": "Quantum",
@@ -683,7 +683,7 @@ var _avatar = [
     {
         "_id": 1215,
         "Ver": "1.5",
-        "Name": "{RUBY_B#カンア}寒鴉{RUBY_E#}",
+        "Name": "カンア寒鴉",
         "Desc": "仙舟「羅浮」十王司の判官の一人。<br>十王の命を受け、冥兆天筆を使って様々な罪業を読み取り、判決を下す。",
         "Rarity": 4,
         "Element": "Phys",
@@ -884,7 +884,7 @@ var _avatar = [
     {
         "_id": 1210,
         "Ver": "1.4",
-        "Name": "{RUBY_B#ケイナイフン}桂乃芬{RUBY_E#}",
+        "Name": "ケイナイフン桂乃芬",
         "Desc": "仙舟「羅浮」に滞在するパフォーマンスアーティスト——あるいは、大道芸人。<br>衣食住を賄うついでに、羅浮での新生活を送っている。",
         "Rarity": 4,
         "Element": "Fire",
@@ -934,7 +934,7 @@ var _avatar = [
     {
         "_id": 1212,
         "Ver": "1.4",
-        "Name": "{RUBY_B#ケイリュウ}鏡流{RUBY_E#}",
+        "Name": "ケイリュウ鏡流",
         "Desc": "かつての羅浮の剣首、雲騎常勝の伝説を築いた者。<br>しかし今、その名は抹消され、魔陰の境を歩く仙舟の裏切り者となっている。",
         "Rarity": 5,
         "Element": "Ice",
@@ -1035,7 +1035,7 @@ var _avatar = [
     {
         "_id": 1208,
         "Ver": "1.3",
-        "Name": "{RUBY_B#フゲン}符玄{RUBY_E#}",
+        "Name": "フゲン符玄",
         "Desc": "仙舟「羅浮」太卜司の長。<br>第三の目と窮観の陣を用いて、仙舟の航路を占い、物事の吉凶を予見する。",
         "Rarity": 5,
         "Element": "Quantum",
@@ -1085,7 +1085,7 @@ var _avatar = [
     {
         "_id": 1213,
         "Ver": "1.3",
-        "Name": "{RUBY_B#タンコウ}丹恒{RUBY_E#}・{RUBY_B#インゲツ}飲月{RUBY_E#}",
+        "Name": "タンコウ丹恒・インゲツ飲月",
         "Desc": "持明族としての丹恒の本相、その前世である「飲月君」が残した力。<br>崢嶸たる角冠を受け継いだ以上、咎人の功罪をすべて受け継がなければならない。",
         "Rarity": 5,
         "Element": "Imaginary",
@@ -1240,7 +1240,7 @@ var _avatar = [
     {
         "_id": 1205,
         "Ver": "1.2",
-        "Name": "{RUBY_B#ジン}刃{RUBY_E#}",
+        "Name": "ジン刃",
         "Desc": "「星核ハンター」のメンバー。己が身を顧みず、刃にさらす剣客。<br>「運命の奴隷」に仕え、怖ろしい自己回復力を持つ。",
         "Rarity": 5,
         "Element": "Wind",
@@ -1291,7 +1291,7 @@ var _avatar = [
     {
         "_id": 1006,
         "Ver": "1.1",
-        "Name": "{RUBY_B#ぎんろう}銀狼{RUBY_E#}",
+        "Name": "ぎんろう銀狼",
         "Desc": "「星核ハンター」のメンバーで、凄腕のハッカー。<br>宇宙を大きなシミュレーションゲームと見なして楽しんでいる。<br>リアルデータを修正できる「エーテル編集」を習得している。",
         "Rarity": 5,
         "Element": "Quantum",
@@ -1341,7 +1341,7 @@ var _avatar = [
     {
         "_id": 1203,
         "Ver": "1.1",
-        "Name": "{RUBY_B#ラセツ}羅刹{RUBY_E#}",
+        "Name": "ラセツ羅刹",
         "Desc": "棺を肌身離さず持ち歩いている、空の彼方からやってきた殊俗の行商人。<br>優れた医療技術を持つ。",
         "Rarity": 5,
         "Element": "Imaginary",
@@ -1391,7 +1391,7 @@ var _avatar = [
     {
         "_id": 1207,
         "Ver": "1.1",
-        "Name": "{RUBY_B#ギョクウ}御空{RUBY_E#}",
+        "Name": "ギョクウ御空",
         "Desc": "仙舟「羅浮」の天舶司のリーダー。百戦錬磨の飛行士で弓の使い手。<br>だが今は膨大な公務に追われ、忙しくしている。",
         "Rarity": 4,
         "Element": "Imaginary",
@@ -1441,7 +1441,7 @@ var _avatar = [
     {
         "_id": 1001,
         "Ver": "1.0",
-        "Name": "{RUBY_B#みつき}三月{RUBY_E#}なのか",
+        "Name": "みつき三月なのか",
         "Desc": "かつて恒氷の中で眠っていた少女。すべての記憶を失っている。<br>本当の自分を見つけるために、列車に乗って旅をすることを決めた。<br>約 67 種の「身の上話」を用意しているらしい。",
         "Rarity": 4,
         "Element": "Ice",
@@ -1491,7 +1491,7 @@ var _avatar = [
     {
         "_id": 1002,
         "Ver": "1.0",
-        "Name": "{RUBY_B#タンコウ}丹恒{RUBY_E#}",
+        "Name": "タンコウ丹恒",
         "Desc": "自分の過去をひた隠しにしている、凛とした無口な青年。<br>同族を避けるため、星穹列車に同行することを決めた。",
         "Rarity": 4,
         "Element": "Wind",
@@ -1541,7 +1541,7 @@ var _avatar = [
     {
         "_id": 1003,
         "Ver": "1.0",
-        "Name": "{RUBY_B#ひめこ}姫子{RUBY_E#}",
+        "Name": "ひめこ姫子",
         "Desc": "星穹列車の修復者。<br>広い星空を見るため、星穹列車に乗ることを決めた。<br>趣味は自分で豆を挽いてコーヒーを淹れること。",
         "Rarity": 5,
         "Element": "Fire",
@@ -2242,7 +2242,7 @@ var _avatar = [
     {
         "_id": 1201,
         "Ver": "1.0",
-        "Name": "{RUBY_B#セイジャク}青雀{RUBY_E#}",
+        "Name": "セイジャク青雀",
         "Desc": "仙舟「羅浮」の太卜司の卜者、兼書庫の管理員。<br>普段から仕事をサボっているため、これ以上降格の余地がなく、じきに「門番」になる予定。",
         "Rarity": 4,
         "Element": "Quantum",
@@ -2293,7 +2293,7 @@ var _avatar = [
     {
         "_id": 1202,
         "Ver": "1.0",
-        "Name": "{RUBY_B#テイウン}停雲{RUBY_E#}",
+        "Name": "テイウン停雲",
         "Desc": "仙舟「羅浮」の天舶司の接渡使。<br>商団と共に多くの世界に足を運び、貿易関係や同盟を結んでいる。",
         "Rarity": 4,
         "Element": "Elec",
@@ -2343,7 +2343,7 @@ var _avatar = [
     {
         "_id": 1204,
         "Ver": "1.0",
-        "Name": "{RUBY_B#ケイゲン}景元{RUBY_E#}",
+        "Name": "ケイゲン景元",
         "Desc": "仙舟同盟帝弓七天将の1人。仙舟「羅浮」の雲騎軍を率いる「神策将軍」。<br>先代の「羅浮」剣首に師事していたが、武力で名をはせてはいない。",
         "Rarity": 5,
         "Element": "Elec",
@@ -2393,7 +2393,7 @@ var _avatar = [
     {
         "_id": 1206,
         "Ver": "1.0",
-        "Name": "{RUBY_B#スショウ}素裳{RUBY_E#}",
+        "Name": "スショウ素裳",
         "Desc": "仙舟「曜青」で生まれ、「羅浮」の雲騎軍で訓練を受けている新兵。<br>彼女は母から贈られた家伝の剣を手に、これから訪れる未来に期待を膨らませている。",
         "Rarity": 4,
         "Element": "Phys",
@@ -2443,7 +2443,7 @@ var _avatar = [
     {
         "_id": 1209,
         "Ver": "1.0",
-        "Name": "{RUBY_B#ゲンキョウ}彦卿{RUBY_E#}",
+        "Name": "ゲンキョウ彦卿",
         "Desc": "将軍景元の護衛であり、まだ総角の歳に過ぎない剣の天才。<br>剣を手にすれば無敵である。",
         "Rarity": 5,
         "Element": "Ice",
@@ -2493,7 +2493,7 @@ var _avatar = [
     {
         "_id": 1211,
         "Ver": "1.0",
-        "Name": "{RUBY_B#ビャクロ}白露{RUBY_E#}",
+        "Name": "ビャクロ白露",
         "Desc": "仙舟「羅浮」の持明族の尊長、「啣薬の龍女」と称される医士。<br>彼女は独自の医療知識と、龍脈を持つ者にしか行えない「医療手段」で人々の傷や病を治している。",
         "Rarity": 5,
         "Element": "Elec",
@@ -3716,136 +3716,38 @@ var _search_relic = {
 
 var _changelog = [
     {
-        "Ver": "2.1v4",
+        "Ver": "2.2v2",
         "Logs": [
             {
-                "Name": "Acheron",
-                "Color": "Elec",
-                "Notes": [
-                    "``Eidolon #1`The stacking of Quadrivalent Ascendance changed to part of Acheron's Trace, this Eidolon does not have this effect any more",
-                    "``Eidolon #4`Ult Vulnerability 12% → 8%",
-                    "``Eidolon #6`Ult's CRIT DMG +60% → Ult's All-Type RES Penetration +20%, and Basic ATK and Skill's DMG will also deal Toughness DMG regardless of the enemy's Weakness Type."
-                ]
+                "Name": "Robin",
+                "Color": "Phys",
+                "Notes": []
             },
             {
-                "Name": "Aventurine",
+                "Name": "Boothill",
+                "Color": "Phys",
+                "Notes": []
+            },
+            {
+                "Name": "Trailblazer",
                 "Color": "Imaginary",
-                "Notes": [
-                    "``Skill`Lv10 Shield: 27% DEF + 360 → 24% DEF + 320",
-                    "``Talent`Aventurine resist control: Can be triggered once every 2 turns → Can be triggered again after 2 turns"
-                ]
+                "Notes": []
             },
             {
-                "Name": "Gallagher",
-                "Color": "Fire",
-                "Notes": [
-                    "``Character Introduction` The current head of the Bloodhound Family at Penacony → The Security Officer of the Bloodhound Family at Penacony (Only CN version changed as of v4)"
-                ]
+                "Name": "Flowing Nightglow",
+                "Notes": []
             },
             {
-                "Name": "Sigonia, the Unclaimed Desolation",
-                "Notes": [
-                    "``Added`Crit Rate is increased by 4%"
-                ]
+                "Name": "Sailing Towards a Second Life",
+                "Notes": []
             },
             {
-                "Name": "Ten Stonehearts: Aventurine of Stratagems",
-                "Color": "Imaginary",
-                "Mon": true,
-                "Notes": [
-                    "``Distributed Investment`DMG 120% x5~8 → 110% x5~8",
-                    "``The Loser's Time Is Over`DMG 620% → 570%",
-                    "``The Winner Takes It All`DMG 620% → 570%"
-                ]
+                "Name": "For Tomorrow's Journey",
+                "Notes": []
             },
             {
-                "Name": "Memory Zone Meme \"Shell of Faded Rage\"",
-                "Color": "Quantum",
-                "Mon": true,
-                "Notes": [
-                    "``SPD`158 → 145 (at high levels)",
-                    "``Tide of Enduring Grudges`DMG 200% → 180%",
-                    "``Bonepiercing Odium`DMG 220% x3~8 → 200% x3~8"
-                ]
-            }
-        ]
-    },
-    {
-        "Ver": "2.1v3",
-        "Logs": [
-            {
-                "Name": "Memory of Chaos: Memory Turbulence",
-                "Notes": [
-                    "When Memory Imprint reaches max 6 stacks, deals percentage DMG to all enemies:<br>Previous: Minions 75%, Elite/BOSS 20%<br>Now: Minions 60%, Elite/BOSS 15%"
-                ]
-            },
-            {
-                "Name": "Acheron",
-                "Color": "Elec",
-                "Notes": [
-                    "``Eidolon #1`Added this effect: When Slashed Dream is at max, every stack of Slashed Dream that goes over grants a stack of Quadrivalent Ascendance, which can stack up to <color style='color:#f29e38'>3.0`</b> times.",
-                    "``Eidolon #4`Ult Vulnerability Effect: Triggered when Acheron casts her Ult, lasting 3 turns → Triggers when the enemy appears, lasts permanently"
-                ]
-            },
-            {
-                "Name": "Aventurine",
-                "Color": "Imaginary",
-                "Notes": [
-                    "``Skill`Changed the Max Shield provided by Skill to 200% of the Shield provided by Skill. Below Lv10 this is a buff. Above Lv10 this is a nerf.",
-                    "``Technique`Duration: 2 turns → 3 turns. When used again, keeps the (newest → best) effect.",
-                    "``Trace #1`DEF convert to Crit Rate upper limit: 40% → 48%",
-                    "``Trace #3`Max trigger times: 1 → 3",
-                    "``Eidolon #1`<br>Increases CRIT DMG for allies with Fortified Wager by <b><color style='color:#f29e38'>20.0%`</b>. The Blind Bet effect obtained from the Trace \"Bingo!\" no longer has a trigger limit. Requires the Trace \"Bingo!\" to be unlocked first.<br>↓<br>Increases the CRIT DMG of allies with Fortified Wager by <b><color style='color:#f29e38'>20.0%`</b>. Provide a Fortified Wager Shield to the entire team. The Shield effect equals to <b><color style='color:#f29e38'>100.0%`</b> as that provided by the Skill, lasting for <b><color style='color:#f29e38'>3.0`</b> turn(s).",
-                    "``Eidolon #4`Talent's follow-up attack additionally increases by (1 → 3) hits"
-                ]
-            },
-            {
-                "Name": "Inherently Unjust Destiny",
-                "Notes": [
-                    "DEF Boost buffed by 4% DEF. Vulnerability buffed by 2% DMG."
-                ]
-            },
-            {
-                "Name": "Gallagher",
-                "Color": "Fire",
-                "Notes": [
-                    "Base HP 1058 → 1305 ; Base ATK 653 → 529",
-                    "``Talent`Every time a Besotted target is attacked by an ally, the attacker heals (520 → 640) HP.",
-                    "``Trace #1`Healing Bonus is increased by (30% → 50%) of Break Effect. Upper limit 75% unchanged.",
-                    "``Trace Stat Boost`<br>HP 10% → 18%<br>Effect RES 18% → 28%<br>Break Effect 37.3% → 13.3%",
-                    "``Eidolon #2`<br>Increases Break DMG dealt to targets in the Besotted state by <b><color style='color:#f29e38'>8.0%`</b>.<br>↓<br>The Skill removes <b><color style='color:#f29e38'>1.0`</b> debuff(s) from a target ally. At the same time, it increases Effect RES by <b><color style='color:#f29e38'>30.0%`</b> for <b><color style='color:#f29e38'>2.0`</b> turn(s)."
-                ]
-            },
-            {
-                "Name": "Concert for Two",
-                "Notes": [
-                    "Base HP 847 → 953 ; Base DEF 529 → 463"
-                ]
-            }
-        ]
-    },
-    {
-        "Ver": "2.1v2",
-        "Logs": [
-            {
-                "Name": "Acheron",
-                "Color": "Elec",
-                "Notes": [
-                    "``Trace #1:` At the start of battle, immediately gain 4 → 5 points of Slashed Dream and apply 4 → 5 stacks of Crimson Knot to a random enemy.",
-                    "``Eidolon #4:` When casting Ult, all enemies' Ult DMG Vulnerability duration 2 → 3 turns.",
-                    "``Ultimate:` When Crimson Knot is removed, the DMG multiplier increase effect counts at most 4 stacks.",
-                    "``Technique:` <br>After entering battle, deal 80% ATK DMG to all enemies and 2 Thunder Toughness Break <br>   ↓<br> At the start of every wave, deal 200% ATK DMG to all enemies and 2 All-Type Toughness Break.",
-                    "``Technique:` <br>After entering battle, gain 2 points of Slashed Dream and inflict 2 stacks of Crimson Knot on a random target <br>   ↓<br> At the start of every wave, after Acheron casts her next Ult, gain 1 point of Slashed Dream and inflict 1 stack of Crimson Knot on a random target."
-                ]
-            },
-            {
-                "Name": "Aventurine",
-                "Color": "Imaginary",
-                "Notes": [
-                    "``Eidolon #6:` Added an upper limit - counts at most 6 shielded allies.",
-                    "``Technique:` After entering battle, Aventurine's DEF increases → All allies' DEF increases. Swapped the DEF increase of normal chance and high chance.",
-                    "``Talent:` Skill Name changed - Sights Aimed Right → Shot Loaded Right."
-                ]
+                "Name": "Boundless Choreo",
+                "Notes": []
             }
         ]
     }
@@ -4107,9 +4009,7 @@ var _hidden = [
 ]
 
 var cl_select = {
-    "2.1v4": 0,
-    "2.1v3": 1,
-    "2.1v2": 2
+    "2.2v2": 0
 }
 
 var _weapon = [

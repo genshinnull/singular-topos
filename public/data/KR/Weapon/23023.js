@@ -13,9 +13,9 @@ var _weaponskill_ = {
             ]
         },
         "v2": {
-            "Name": "All-In",
+            "Name": "올인",
             "Desc": [
-                "Increases the wearer's DEF by <color style='color:#f29e38;'>36.0%</color> / <color style='color:#f29e38;'>42.0%</color> / <color style='color:#f29e38;'>48.0%</color> / <color style='color:#f29e38;'>54.0%</color> / <color style='color:#f29e38;'>60.0%</color> . When the wearer provides a Shield to an ally, the wearer's CRIT DMG increases by <color style='color:#f29e38;'>40.0%</color> / <color style='color:#f29e38;'>46.0%</color> / <color style='color:#f29e38;'>52.0%</color> / <color style='color:#f29e38;'>58.0%</color> / <color style='color:#f29e38;'>64.0%</color> , lasting for <b>2.0</b> turn(s). When the wearer uses a follow-up attack, there is a <b>100.0%</b> base chance to increase the DMG taken by the attacked enemy by <color style='color:#f29e38;'>8.0%</color> / <color style='color:#f29e38;'>9.0%</color> / <color style='color:#f29e38;'>10.0%</color> / <color style='color:#f29e38;'>11.0%</color> / <color style='color:#f29e38;'>12.0%</color> , lasting for <b>2.0</b> turn(s)."
+                "장착한 캐릭터의 방어력이  <color style='color:#f29e38;'>40.0%</color> / <color style='color:#f29e38;'>46.0%</color> / <color style='color:#f29e38;'>52.0%</color> / <color style='color:#f29e38;'>58.0%</color> / <color style='color:#f29e38;'>64.0%</color>  증가한다. 장착한 캐릭터가 아군에게 실드 제공 시 장착한 캐릭터의 치명타 피해가  <color style='color:#f29e38;'>40.0%</color> / <color style='color:#f29e38;'>46.0%</color> / <color style='color:#f29e38;'>52.0%</color> / <color style='color:#f29e38;'>58.0%</color> / <color style='color:#f29e38;'>64.0%</color>  증가한다. 지속 시간: <b>2.0</b>턴. 장착한 캐릭터가 추가 공격을 발동해 적을 명중하면  <color style='color:#f29e38;'>100.0%</color> / <color style='color:#f29e38;'>115.0%</color> / <color style='color:#f29e38;'>130.0%</color> / <color style='color:#f29e38;'>145.0%</color> / <color style='color:#f29e38;'>160.0%</color> 의 기본 확률로 피격된 적이 받는 피해가  <color style='color:#f29e38;'>10.0%</color> / <color style='color:#f29e38;'>11.5%</color> / <color style='color:#f29e38;'>13.0%</color> / <color style='color:#f29e38;'>14.5%</color> / <color style='color:#f29e38;'>16.0%</color>  증가한다. 지속 시간: <b>2.0</b>턴"
             ]
         },
         "v3": {
