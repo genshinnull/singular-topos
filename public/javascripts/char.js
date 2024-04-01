@@ -905,9 +905,6 @@ $(function () {
                 {
                     div: '',
                     class: 'mon_body',
-                    style: {
-                        'min-height': '600px'
-                    }
                 },
             ]
         })
