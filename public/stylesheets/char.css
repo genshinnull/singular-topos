@@ -11,8 +11,6 @@ container {
     width: 100%;
     background-color: rgba(255, 255, 255, 1);
     display: block;
-}
-.content {
     min-height: 600px;
 }
 
@@ -32,10 +30,6 @@ popheader {
 
 popbody {
     max-height: calc(100% - 40px) !important
-}
-
-popbodyy {
-    min-height: 600px;
 }
 
 popbodyy div {

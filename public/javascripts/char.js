@@ -287,6 +287,8 @@ $(function () {
                 },
             ]
         })
+
+        $('.content_2').hide()
     
         if (avid) {
             avid = avid.replaceAll("_", "").replaceAll("-", "").replaceAll(" ", "").replaceAll("'", "").replaceAll("·", "").toUpperCase()
@@ -872,7 +874,7 @@ $(function () {
         cur_avatar_page = 2
         this_avatar = _avatar[ai]
         $('.content').hide()
-        $('.content_2').empty().render({
+        $('.content_2').empty().show().render({
             template: [
                 {
                     section: function (k) {
@@ -926,7 +928,7 @@ $(function () {
 
     function renderAvatar(i) {
         if (i == 1) {
-            $('.content_2').empty()
+            $('.content_2').empty().hide()
             $('.content').show()
             $('container').scrollTop(0)
             return
@@ -2023,7 +2025,7 @@ $(function () {
             }
         }
         $('.content').hide()
-        $('.content_2').empty().render({
+        $('.content_2').empty().show().render({
             template: [
                 {
                     section: {
