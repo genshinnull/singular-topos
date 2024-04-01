@@ -337,7 +337,7 @@ $(function () {
                         div: {
                             ul: {
                                 li: function (k) {
-                                    return k.data.replaceAll("``", "<color style='color:#f29d38'>").replaceAll("`", "</color> ")
+                                    return k.data.replaceAll("``", "<color style='color:#f29d38'>").replaceAll("`", "</color> ").replaceAll("@", "<color style='color:#f29d38'>").replaceAll("#", "</color> ")
                                 },
                                 data: t.Notes,
                                 style: {
