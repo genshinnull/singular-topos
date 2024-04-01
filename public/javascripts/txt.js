@@ -310,6 +310,10 @@ var txt = {
     },
     "Avatar_Head": [
         {
+            "CH": "⇐ <b>返回</b>",
+            "EN": "⇐ <b>Back</b>"
+        },
+        {
             "CH": "基本信息",
             "EN": "Basic Info"
         },
@@ -336,7 +340,7 @@ var txt = {
         {
             "CH": "妮可少女的研究",
             "EN": "HomDGCat's Notes"
-        }
+        },
     ],
     "Avatar_Mats": {
         "CH": "角色材料",

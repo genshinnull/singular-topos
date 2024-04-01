@@ -33,7 +33,7 @@ $(function () {
     var this_avatar = 0
     var this_weapon = 0
     var this_relic = 0
-    var cur_avatar_page = 1
+    var cur_avatar_page = 2
 
     var this_avatar_vers = 0
     var this_avatar_cur_ver = 0
@@ -80,206 +80,212 @@ $(function () {
         hn_show = 0
 
         $('container').render({
-            template: {
-                div: [
-                    {
-                        section: [
-                            {
-                                schedule: txt.Changelog[lang],
-                                click: function (p) {
-                                    cl_show = 1 - cl_show
-                                    up_show = 0
-                                    hn_show = 0
-                                    $('.up_all').hide()
-                                    $('.hn_all').hide()
-                                    if (cl_show) {
-                                        show_cl()
-                                    } else {
-                                        hide_cl()
-                                    }
-                                },
-                                style: {
-                                    width: 'max-content',
-                                    padding: '10px 20px',
-                                    'font-weight': 'bold',
-                                    border: '2px solid #df903b',
-                                    'background-color': cl_show ? '#27363E' : '#fff',
-                                    'color': cl_show ? '#ddd' : '#000',
-                                },
-                                class: '__cl'
-                            },
-                            {
-                                schedule: txt.Upcoming[lang],
-                                click: function (p) {
-                                    up_show = 1 - up_show
-                                    cl_show = 0
-                                    hn_show = 0
-                                    $('.cl_all').hide()
-                                    $('.hn_all').hide()
-                                    if (up_show) {
-                                        show_up()
-                                    } else {
-                                        hide_up()
-                                    }
-                                },
-                                style: {
-                                    width: 'max-content',
-                                    padding: '10px 20px',
-                                    'font-weight': 'bold',
-                                    border: '2px solid #df903b',
-                                    'background-color': up_show ? '#27363E' : '#fff',
-                                    'color': up_show ? '#ddd' : '#000',
-                                },
-                                class: '__up'
-                            },
-                            {
-                                schedule: txt.HNotes[lang],
-                                click: function (p) {
-                                    hn_show = 1 - hn_show
-                                    cl_show = 0
-                                    up_show = 0
-                                    $('.up_all').hide()
-                                    $('.cl_all').hide()
-                                    if (hn_show) {
-                                        show_hn()
-                                    } else {
-                                        hide_hn()
-                                    }
-                                },
-                                style: {
-                                    width: 'max-content',
-                                    padding: '10px 20px',
-                                    'font-weight': 'bold',
-                                    border: '2px solid #df903b',
-                                    'background-color': hn_show ? '#27363E' : '#fff',
-                                    'color': hn_show ? '#ddd' : '#000',
-                                },
-                                class: '__hn'
-                            },
-                        ],
-                        class: 'cl'
-                    },
-                    {
-                        div: [
-                            {
-                                div: {
-                                    select: '',
-                                    options: cl_select,
+            template: [
+                {
+                    div: [
+                        {
+                            section: [
+                                {
+                                    schedule: txt.Changelog[lang],
+                                    click: function (p) {
+                                        cl_show = 1 - cl_show
+                                        up_show = 0
+                                        hn_show = 0
+                                        $('.up_all').hide()
+                                        $('.hn_all').hide()
+                                        if (cl_show) {
+                                            show_cl()
+                                        } else {
+                                            hide_cl()
+                                        }
+                                    },
                                     style: {
-                                        border: '2px solid black',
-                                        'border-radius': '5px'
+                                        width: 'max-content',
+                                        padding: '10px 20px',
+                                        'font-weight': 'bold',
+                                        border: '2px solid #df903b',
+                                        'background-color': cl_show ? '#27363E' : '#fff',
+                                        'color': cl_show ? '#ddd' : '#000',
+                                    },
+                                    class: '__cl'
+                                },
+                                {
+                                    schedule: txt.Upcoming[lang],
+                                    click: function (p) {
+                                        up_show = 1 - up_show
+                                        cl_show = 0
+                                        hn_show = 0
+                                        $('.cl_all').hide()
+                                        $('.hn_all').hide()
+                                        if (up_show) {
+                                            show_up()
+                                        } else {
+                                            hide_up()
+                                        }
+                                    },
+                                    style: {
+                                        width: 'max-content',
+                                        padding: '10px 20px',
+                                        'font-weight': 'bold',
+                                        border: '2px solid #df903b',
+                                        'background-color': up_show ? '#27363E' : '#fff',
+                                        'color': up_show ? '#ddd' : '#000',
+                                    },
+                                    class: '__up'
+                                },
+                                {
+                                    schedule: txt.HNotes[lang],
+                                    click: function (p) {
+                                        hn_show = 1 - hn_show
+                                        cl_show = 0
+                                        up_show = 0
+                                        $('.up_all').hide()
+                                        $('.cl_all').hide()
+                                        if (hn_show) {
+                                            show_hn()
+                                        } else {
+                                            hide_hn()
+                                        }
+                                    },
+                                    style: {
+                                        width: 'max-content',
+                                        padding: '10px 20px',
+                                        'font-weight': 'bold',
+                                        border: '2px solid #df903b',
+                                        'background-color': hn_show ? '#27363E' : '#fff',
+                                        'color': hn_show ? '#ddd' : '#000',
+                                    },
+                                    class: '__hn'
+                                },
+                            ],
+                            class: 'cl'
+                        },
+                        {
+                            div: [
+                                {
+                                    div: {
+                                        select: '',
+                                        options: cl_select,
+                                        style: {
+                                            border: '2px solid black',
+                                            'border-radius': '5px'
+                                        }
+                                    },
+                                    class: 'changelog'
+                                },
+                                {
+                                    div: [],
+                                    class: 'cl_data',
+                                }
+                            ],
+                            class: 'cl_all',
+                            style: {
+                                display: cl_show ? '' : 'none',
+                            }
+                        },
+                        {
+                            div: [
+                                {
+                                    div: [],
+                                    class: 'up_data',
+                                    style: {
+                                        'margin-top': '-10px'
+                                    }
+                                }
+                            ],
+                            class: 'up_all',
+                            style: {
+                                display: up_show ? '' : 'none'
+                            }
+                        },
+                        {
+                            div: [
+                                {
+                                    div: [],
+                                    class: 'hn_data',
+                                    style: {
+                                        'margin-top': '-10px'
+                                    }
+                                }
+                            ],
+                            class: 'hn_all',
+                            style: {
+                                display: hn_show ? '' : 'none'
+                            }
+                        },
+                        {
+                            hr: '',
+                            style: {
+                                margin: '20px 0px',
+                            }
+                        },
+                        {
+                            section: [
+                                {
+                                    schedule: {
+                                        img: imgpre + 'images/Misc/IconAvatarDetail.png',
+                                    },
+                                    class: 'active _a'
+                                },
+                                {
+                                    schedule: {
+                                        img: imgpre + 'images/Misc/IconAvatarLightCone.png',
+                                    },
+                                    class: '_w'
+                                },
+                                {
+                                    schedule: {
+                                        img: imgpre + 'images/Misc/IconRelicFoot.png',
+                                    },
+                                    class: '_r1'
+                                },
+                                {
+                                    schedule: {
+                                        img: imgpre + 'images/Misc/IconAvatarRelic.png',
+                                    },
+                                    class: '_r2'
+                                }
+                            ],
+                            class: 'a_w_r'
+                        },
+                        {
+                            section: [
+                                {
+                                    schedule: '5★',
+                                    class: 'active _r5',
+                                    a: {
+                                        'data-id': 5
                                     }
                                 },
-                                class: 'changelog'
-                            },
-                            {
-                                div: [],
-                                class: 'cl_data',
-                            }
-                        ],
-                        class: 'cl_all',
-                        style: {
-                            display: cl_show ? '' : 'none',
-                        }
-                    },
-                    {
-                        div: [
-                            {
-                                div: [],
-                                class: 'up_data',
-                                style: {
-                                    'margin-top': '-10px'
-                                }
-                            }
-                        ],
-                        class: 'up_all',
-                        style: {
-                            display: up_show ? '' : 'none'
-                        }
-                    },
-                    {
-                        div: [
-                            {
-                                div: [],
-                                class: 'hn_data',
-                                style: {
-                                    'margin-top': '-10px'
-                                }
-                            }
-                        ],
-                        class: 'hn_all',
-                        style: {
-                            display: hn_show ? '' : 'none'
-                        }
-                    },
-                    {
-                        hr: '',
-                        style: {
-                            margin: '20px 0px',
-                        }
-                    },
-                    {
-                        section: [
-                            {
-                                schedule: {
-                                    img: imgpre + 'images/Misc/IconAvatarDetail.png',
+                                {
+                                    schedule: '4★',
+                                    class: '_r4',
+                                    a: {
+                                        'data-id': 4
+                                    }
                                 },
-                                class: 'active _a'
-                            },
-                            {
-                                schedule: {
-                                    img: imgpre + 'images/Misc/IconAvatarLightCone.png',
-                                },
-                                class: '_w'
-                            },
-                            {
-                                schedule: {
-                                    img: imgpre + 'images/Misc/IconRelicFoot.png',
-                                },
-                                class: '_r1'
-                            },
-                            {
-                                schedule: {
-                                    img: imgpre + 'images/Misc/IconAvatarRelic.png',
-                                },
-                                class: '_r2'
-                            }
-                        ],
-                        class: 'a_w_r'
-                    },
-                    {
-                        section: [
-                            {
-                                schedule: '5★',
-                                class: 'active _r5',
-                                a: {
-                                    'data-id': 5
+                                {
+                                    schedule: '3★',
+                                    class: '_r3',
+                                    a: {
+                                        'data-id': 3
+                                    }
                                 }
-                            },
-                            {
-                                schedule: '4★',
-                                class: '_r4',
-                                a: {
-                                    'data-id': 4
-                                }
-                            },
-                            {
-                                schedule: '3★',
-                                class: '_r3',
-                                a: {
-                                    'data-id': 3
-                                }
-                            }
-                        ],
-                        class: 'rar'
-                    },
-                    {
-                        div: [],
-                        class: 'area'
-                    }
-                ],
-                class: 'content'
-            }
+                            ],
+                            class: 'rar'
+                        },
+                        {
+                            div: [],
+                            class: 'area'
+                        }
+                    ],
+                    class: 'content'
+                },
+                {
+                    popbodyy: '',
+                    class: 'content_2'
+                },
+            ]
         })
     
         if (avid) {
@@ -690,6 +696,7 @@ $(function () {
                     },
                     click: function (p) {
                         popAvatar(i)
+                        $('container').scrollTop(0)
                     }
                 }
             })
@@ -816,6 +823,7 @@ $(function () {
                     },
                     click: function (p) {
                         popWeapon(i)
+                        $('container').scrollTop(0)
                     }
                 }
             })
@@ -827,29 +835,31 @@ $(function () {
         _relic.forEach(function (t, i) {
             if (t.Skills.length == tp) return
             $('.area').render({
-                div: [
-                    {
-                        img: imgpre + 'images/itemfigures/' + t.Icon,
-                        event: {
-                            error: function (d) {
-                                $(d.sender).remove()
-                            }
+                template: {
+                    div: [
+                        {
+                            img: imgpre + 'images/itemfigures/' + t.Icon,
+                            event: {
+                                error: function (d) {
+                                    $(d.sender).remove()
+                                }
+                            },
+                            class: 'icon',
                         },
-                        class: 'icon'
-                    },
-                    {
-                        p: t.Name,
-                        class: 'name'
-                    },
-                    {
-                        p: `[[.]]`,
-                        class: 'desc',
-                        data: t.Skills
-                    },
-                ],
-                class: 'curio hover-shadow',
-                click: function (p) {
-                    popRelic(i)
+                        {
+                            p: t.Name,
+                            class: 'name'
+                        },
+                        {
+                            p: `[[.]]`,
+                            class: 'desc',
+                            data: t.Skills
+                        },
+                    ],
+                    class: 'curio hover-shadow',
+                    click: function (p) {
+                        popRelic(i)
+                    }
                 }
             })
         })
@@ -859,18 +869,17 @@ $(function () {
         unchanged = 1
         cur_level = 80
         cur_promote = 1
-        cur_avatar_page = 1
+        cur_avatar_page = 2
         this_avatar = _avatar[ai]
-        poplayer({
-            header: this_avatar.Name + txt.Affix[lang],
-            width: '100%',
+        $('.content').hide()
+        $('.content_2').empty().render({
             template: [
                 {
                     section: function (k) {
                         txt.Avatar_Head.forEach(function (t, i) {
                             $(k.container).render({
                                 schedule: t[lang],
-                                class: 'mon_head_option' + (i ? '' : ' active'),
+                                class: 'mon_head_option' + ((i != 1) ? '' : ' active'),
                                 a: {
                                     'data-id': i + 1,
                                     'data-tu': t.EN
@@ -913,9 +922,15 @@ $(function () {
     }
 
     function renderAvatar(i) {
+        if (i == 1) {
+            $('.content_2').empty()
+            $('.content').show()
+            $('container').scrollTop(0)
+            return
+        }
         clearInterval(check_interval)
         $('.lt').hide()
-        if (i > 1 && i < 7) {
+        if (i > 2 && i < 6) {
             if (loaded.includes(this_avatar._id)) {
                 renderAvatarAfter(i)
             } else {
@@ -962,7 +977,7 @@ $(function () {
             cv = [{}, {}, {}, {}]
         }
         $('.mon_body').empty()
-        if (i == 1) {
+        if (i == 2) {
             $('.mon_body').render([
                 {
                     div: [
@@ -1428,8 +1443,7 @@ $(function () {
                     clearInterval(fu)
                 }
             }, 200)
-        }
-        if (i == 2) {
+        } else {
             $('.mon_body').render([
                 {
                     div: {
@@ -1502,6 +1516,8 @@ $(function () {
                     when: !this_avatar.Rarity
                 }
             ])
+        }
+        if (i == 3) {
             $('.stat_ver_choose select').val(this_avatar_cur_ver)
             var skill_id = (this_avatar._id > 8000) ? ((this_avatar._id % 2 == 1) ? this_avatar._id : this_avatar._id - 1) : this_avatar._id
             this_avatar.Skills.forEach(function (s, i) {
@@ -1667,80 +1683,8 @@ $(function () {
                 })
             })
         }
-        if (i == 3) {
+        if (i == 4 || i == 3) {
             var skill_id = (this_avatar._id > 8000) ? ((this_avatar._id % 2 == 1) ? this_avatar._id : this_avatar._id - 1) : this_avatar._id
-            $('.mon_body').render([
-                {
-                    div: {
-                        div: [
-                            {
-                                p: this_avatar.Name,
-                                style: {
-                                    'text-align': 'center',
-                                    margin: '0px auto 15px',
-                                    width: '100%',
-                                    color: "#" + elemcolor[this_avatar.Element],
-                                    'font-weight': 'bold'
-                                }
-                            },
-                            {
-                                p: txt.Chart_Subtitle[lang],
-                                style: {
-                                    margin: '-5px auto 15px',
-                                    'font-size': '14px',
-                                    'text-align': 'center',
-                                    'color': '#f29e38',
-                                    width: '100%',
-                                    'font-weight': 'normal'
-                                }
-                            },
-                            {
-                                span: txt.StatVerChoose[lang]
-                            },
-                            {
-                                span: {
-                                    select: '',
-                                    options: this_avatar_vers[0]
-                                },
-                                class: 'stat_ver_choose'
-                            }
-                        ],
-                        class: 'a_section_head stat_ver_choose_wrap'
-                    },
-                    class: 'a_section',
-                    when: this_avatar.Rarity
-                },
-                {
-                    div: [
-                        {
-                            p: this_avatar.Name,
-                            style: {
-                                'text-align': 'center',
-                                margin: '15px auto',
-                                'font-size': '1.3em',
-                                color: "#" + elemcolor[this_avatar.Element],
-                                'font-weight': 'bold'
-                            }
-                        },
-                        {
-                            p: txt.Chart_Subtitle[lang],
-                            style: {
-                                margin: '2px auto',
-                                'font-size': '14px',
-                                'text-align': 'center',
-                                'color': '#f29e38',
-                                width: '100%',
-                            }
-                        },
-                        {
-                            p: txt.DEV[lang],
-                            class: "-dev"
-                        }
-                    ],
-                    class: 'a_section',
-                    when: !this_avatar.Rarity
-                }
-            ])
             $('.stat_ver_choose select').val(this_avatar_cur_ver)
             ST = _avatarskilltree[this_avatar._id][this_avatar_cur_ver]
             $('.mon_body').render([
@@ -1894,79 +1838,7 @@ $(function () {
                 }
             ])
         }
-        if (i == 4) {
-            $('.mon_body').render([
-                {
-                    div: {
-                        div: [
-                            {
-                                p: this_avatar.Name,
-                                style: {
-                                    'text-align': 'center',
-                                    margin: '0px auto 15px',
-                                    width: '100%',
-                                    color: "#" + elemcolor[this_avatar.Element],
-                                    'font-weight': 'bold'
-                                }
-                            },
-                            {
-                                p: txt.Chart_Subtitle[lang],
-                                style: {
-                                    margin: '-5px auto 15px',
-                                    'font-size': '14px',
-                                    'text-align': 'center',
-                                    'color': '#f29e38',
-                                    width: '100%',
-                                    'font-weight': 'normal'
-                                }
-                            },
-                            {
-                                span: txt.StatVerChoose[lang]
-                            },
-                            {
-                                span: {
-                                    select: '',
-                                    options: this_avatar_vers[0]
-                                },
-                                class: 'stat_ver_choose'
-                            }
-                        ],
-                        class: 'a_section_head stat_ver_choose_wrap'
-                    },
-                    class: 'a_section',
-                    when: this_avatar.Rarity
-                },
-                {
-                    div: [
-                        {
-                            p: this_avatar.Name,
-                            style: {
-                                'text-align': 'center',
-                                margin: '15px auto',
-                                'font-size': '1.3em',
-                                color: "#" + elemcolor[this_avatar.Element],
-                                'font-weight': 'bold'
-                            }
-                        },
-                        {
-                            p: txt.Chart_Subtitle[lang],
-                            style: {
-                                margin: '2px auto',
-                                'font-size': '14px',
-                                'text-align': 'center',
-                                'color': '#f29e38',
-                                width: '100%',
-                            }
-                        },
-                        {
-                            p: txt.DEV[lang],
-                            class: "-dev"
-                        }
-                    ],
-                    class: 'a_section',
-                    when: !this_avatar.Rarity
-                }
-            ])
+        if (i == 5 || i == 3) {
             $('.stat_ver_choose select').val(this_avatar_cur_ver)
             this_avatar.Ranks.forEach(function (s, i) {
                 var S = _avatarrank[s]
@@ -2035,7 +1907,7 @@ $(function () {
                 })
             })
         }
-        if (i == 5) {
+        if (i == 6) {
             $('.mon_body').render({
                 div: [
                     {
@@ -2058,7 +1930,7 @@ $(function () {
                 data: _story[this_avatar._id]
             })
         }
-        if (i == 6) {
+        if (i == 7) {
             $('.mon_body').render({
                 div: [
                     {
@@ -2081,12 +1953,12 @@ $(function () {
                 data: _voice[this_avatar._id]
             })
         }
-        if (i == 7) {
+        if (i == 8) {
             $('.mon_body').render({
                 div: [
                     {
                         div: {
-                            p: txt.Avatar_Head[6][lang]
+                            p: txt.Avatar_Head[7][lang]
                         },
                         class: 'a_section_head',
                         style: {
@@ -2147,10 +2019,23 @@ $(function () {
                 DEF: 0
             }
         }
-        poplayer({
-            header: this_weapon.Name + txt.Affix[lang],
-            width: '100%',
+        $('.content').hide()
+        $('.content_2').empty().render({
             template: [
+                {
+                    section: {
+                        schedule: txt.Avatar_Head[0][lang],
+                        class: 'mon_head_option',
+                        event: {
+                            click: function (d) {
+                                $('.content_2').empty()
+                                $('.content').show()
+                                $('container').scrollTop(0)
+                            }
+                        },
+                    },
+                    class: 'mon_head'
+                },
                 {
                     div: [
                         {

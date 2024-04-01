@@ -6,11 +6,12 @@ container {
     display: block;
 }
 
-.content {
+.content, .content_2 {
     padding: 20px 0px;
     width: 100%;
     background-color: rgba(255, 255, 255, 1);
     min-height: 600px;
+    display: block;
 }
 
 popdialog {
@@ -29,6 +30,10 @@ popheader {
 
 popbody {
     max-height: calc(100% - 40px) !important
+}
+
+popbodyy div {
+    margin: 15px 0;
 }
 
 .scroller {
@@ -143,15 +148,12 @@ schedule {
     display: flex;
     justify-content: space-evenly;
     flex-wrap: wrap;
+    margin: 0 15px;
 }
 
 .mon_head schedule {
     font-size: 14px;
     margin: 1%;
-}
-
-.mon_head, .mon_head section {
-    margin: 0px;
 }
 
 .addprop {
