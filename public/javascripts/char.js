@@ -936,7 +936,7 @@ $(function () {
         }
         clearInterval(check_interval)
         $('.lt').hide()
-        if (i > 2 && i < 8) {
+        if ((i > 2 && i < 8) || (i == 9)) {
             if (loaded.includes(this_avatar._id)) {
                 renderAvatarAfter(i)
             } else {
@@ -983,7 +983,7 @@ $(function () {
             cv = [{}, {}, {}, {}]
         }
         $('.mon_body').empty()
-        if (i == 2) {
+        if (i == 2 || i == 9) {
             $('.mon_body').render([
                 {
                     div: [
@@ -1155,7 +1155,8 @@ $(function () {
                             }
                         }
                     ],
-                    class: 'a_section after_4'
+                    class: 'a_section after_4',
+                    when: (i != 9)
                 },
             ])
             var fu = setInterval(function () {
@@ -1220,7 +1221,8 @@ $(function () {
                             {
                                 div: [
                                     {
-                                        img: imgpre + 'images/Misc/IconMonsterTaunted.png'
+                                        img: imgpre + 'images/Misc/IconMonsterTaunted.png',
+                                        class: 'special'
                                     },
                                     {
                                         span: (window.innerWidth >= 800 ? txt.Avatar_Aggro[lang] : '') + ' <b>' + stats.Aggro.toFixed(0) + '</b> '
@@ -1449,7 +1451,8 @@ $(function () {
                     clearInterval(fu)
                 }
             }, 200)
-        } else {
+        }
+        if (i > 2) {
             $('.mon_body').render([
                 {
                     div: {
@@ -1523,7 +1526,7 @@ $(function () {
                 }
             ])
         }
-        if (i == 3) {
+        if (i == 3 || i == 9) {
             $('.stat_ver_choose select').val(this_avatar_cur_ver)
             var skill_id = (this_avatar._id > 8000) ? ((this_avatar._id % 2 == 1) ? this_avatar._id : this_avatar._id - 1) : this_avatar._id
             this_avatar.Skills.forEach(function (s, i) {
@@ -1689,7 +1692,7 @@ $(function () {
                 })
             })
         }
-        if (i == 4 || i == 3) {
+        if (i == 4 || i == 3 || i == 9) {
             var skill_id = (this_avatar._id > 8000) ? ((this_avatar._id % 2 == 1) ? this_avatar._id : this_avatar._id - 1) : this_avatar._id
             $('.stat_ver_choose select').val(this_avatar_cur_ver)
             ST = _avatarskilltree[this_avatar._id][this_avatar_cur_ver]
@@ -1844,7 +1847,7 @@ $(function () {
                 }
             ])
         }
-        if (i == 5 || i == 3) {
+        if (i == 5 || i == 3 || i == 9) {
             $('.stat_ver_choose select').val(this_avatar_cur_ver)
             this_avatar.Ranks.forEach(function (s, i) {
                 var S = _avatarrank[s]
@@ -1985,6 +1988,10 @@ $(function () {
             })
         }
     }
+
+    $('body').on('dblclick', ".special", function () {
+        renderAvatar(9)
+    })
 
     $('body').on('click', '.avatar_mat img', function () {
         window.open('/sr/item/' + $(this).attr('data-id') + '?lang=' + lang3)
