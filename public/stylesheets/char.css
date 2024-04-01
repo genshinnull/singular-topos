@@ -33,6 +33,9 @@ popbody {
 }
 
 popbodyy div {
+    margin: 15px 0;
+}
+.content_2 .mon_body>div {
     margin: 8px 0;
 }
 
