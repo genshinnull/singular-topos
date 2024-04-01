@@ -3,7 +3,7 @@
 var _avatar = [
     {
         "_id": 1309,
-        "Ver": "2.2v2",
+        "Ver": "2.2v1",
         "Name": "로빈",
         "Desc": "페나코니에서 태어난 은하에서 유명한 헤일로족 가수. 차분하고 우아한 분위기의 소녀다.<br>이번에 가족의 초대를 받고 고향으로 돌아와 「조화의 축제」에서 손님들을 위해 노래를 부르게 되었다.<br>「화합」의 힘을 빌려 노랫소리를 전하고, 팬들뿐만 아니라 만계의 생령들에게 「공명」을 일으킬 수 있다",
         "Rarity": 5,
@@ -60,7 +60,7 @@ var _avatar = [
     },
     {
         "_id": 1315,
-        "Ver": "2.2v2",
+        "Ver": "2.2v1",
         "Name": "부트힐",
         "Desc": "은하를 떠도는 개조 인간 카우보이. 극도로 낙관적이고 자유분방하다.<br>「갤럭시 레인저」의 일원으로, 악을 처단하기 위해서라면 무슨 짓이든 할 수 있다——<br>그의 대담한 행동은 복수의 대상인 「스타피스 컴퍼니」의 이목을 끌기 위함이다",
         "Rarity": 5,
@@ -116,7 +116,7 @@ var _avatar = [
     },
     {
         "_id": 8005,
-        "Ver": "2.2v2",
+        "Ver": "2.2v1",
         "Name": "{NICKNAME}",
         "Desc": "은하열차에 탑승한 {F#소녀}{M#소년}<br>스텔라론이 가져온 위기를 해결하기 위해, 은하열차와의 동행을 선택한다",
         "Rarity": 5,
@@ -170,7 +170,7 @@ var _avatar = [
     },
     {
         "_id": 8006,
-        "Ver": "2.2v2",
+        "Ver": "2.2v1",
         "Name": "{NICKNAME}",
         "Desc": "은하열차에 탑승한 {F#소녀}{M#소년}<br>스텔라론이 가져온 위기를 해결하기 위해, 은하열차와의 동행을 선택한다",
         "Rarity": 5,
@@ -3721,33 +3721,54 @@ var _changelog = [
             {
                 "Name": "Robin",
                 "Color": "Phys",
-                "Notes": []
+                "Notes": [
+                    "",
+                    ""
+                ]
             },
             {
                 "Name": "Boothill",
                 "Color": "Phys",
-                "Notes": []
+                "Notes": [
+                    "",
+                    ""
+                ]
             },
             {
                 "Name": "Trailblazer",
                 "Color": "Imaginary",
-                "Notes": []
+                "Notes": [
+                    "",
+                    ""
+                ]
             },
             {
                 "Name": "Flowing Nightglow",
-                "Notes": []
+                "Notes": [
+                    "",
+                    ""
+                ]
             },
             {
                 "Name": "Sailing Towards a Second Life",
-                "Notes": []
+                "Notes": [
+                    "",
+                    ""
+                ]
             },
             {
                 "Name": "For Tomorrow's Journey",
-                "Notes": []
+                "Notes": [
+                    "",
+                    ""
+                ]
             },
             {
                 "Name": "Boundless Choreo",
-                "Notes": []
+                "Notes": [
+                    "",
+                    ""
+                ]
             }
         ]
     }

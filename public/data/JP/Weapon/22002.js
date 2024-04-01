@@ -11,12 +11,6 @@ var _weaponskill_ = {
             "Desc": [
                 "装備キャラの攻撃力+ <color style='color:#f29e38;'>16.0%</color> / <color style='color:#f29e38;'>20.0%</color> / <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>28.0%</color> / <color style='color:#f29e38;'>32.0%</color> 。装備キャラが必殺技を発動した後、与ダメージ+ <color style='color:#f29e38;'>18.0%</color> / <color style='color:#f29e38;'>21.0%</color> / <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>27.0%</color> / <color style='color:#f29e38;'>30.0%</color> 、 <b>1.0</b> ターン継続。"
             ]
-        },
-        "v2": {
-            "Name": "連結",
-            "Desc": [
-                "装備キャラの攻撃力+ <color style='color:#f29e38;'>16.0%</color> / <color style='color:#f29e38;'>20.0%</color> / <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>28.0%</color> / <color style='color:#f29e38;'>32.0%</color> 。装備キャラが必殺技を発動した後、与ダメージ+ <color style='color:#f29e38;'>18.0%</color> / <color style='color:#f29e38;'>21.0%</color> / <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>27.0%</color> / <color style='color:#f29e38;'>30.0%</color> 、 <b>1.0</b> ターン継続。"
-            ]
         }
     }
 }

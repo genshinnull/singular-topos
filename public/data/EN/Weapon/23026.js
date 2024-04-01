@@ -11,12 +11,6 @@ var _weaponskill_ = {
             "Desc": [
                 "The wearer gains 1 stack of Cantillation every time any ally attacks. Each stack of Cantillation increases the wearer's Energy Regeneration Rate by <color style='color:#f29e38;'>3.0%</color> / <color style='color:#f29e38;'>3.5%</color> / <color style='color:#f29e38;'>4.0%</color> / <color style='color:#f29e38;'>4.5%</color> / <color style='color:#f29e38;'>5.0%</color> , up to <b>5.0</b> stacks. When the wearer uses their Ultimate, removes Cantillation and gains Cadenza. Cadenza increases the Wearer's ATK by <color style='color:#f29e38;'>48.0%</color> / <color style='color:#f29e38;'>56.0%</color> / <color style='color:#f29e38;'>64.0%</color> / <color style='color:#f29e38;'>72.0%</color> / <color style='color:#f29e38;'>80.0%</color>  and all allies' DMG dealt by <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>28.0%</color> / <color style='color:#f29e38;'>32.0%</color> / <color style='color:#f29e38;'>36.0%</color> / <color style='color:#f29e38;'>40.0%</color> , lasting for <b>1.0</b> turn(s)."
             ]
-        },
-        "v2": {
-            "Name": "Pacify",
-            "Desc": [
-                "The wearer gains 1 stack of Cantillation every time any ally attacks. Each stack of Cantillation increases the wearer's Energy Regeneration Rate by <color style='color:#f29e38;'>3.0%</color> / <color style='color:#f29e38;'>3.5%</color> / <color style='color:#f29e38;'>4.0%</color> / <color style='color:#f29e38;'>4.5%</color> / <color style='color:#f29e38;'>5.0%</color> , up to <b>5.0</b> stacks. When the wearer uses their Ultimate, removes Cantillation and gains Cadenza. Cadenza increases the Wearer's ATK by <color style='color:#f29e38;'>48.0%</color> / <color style='color:#f29e38;'>56.0%</color> / <color style='color:#f29e38;'>64.0%</color> / <color style='color:#f29e38;'>72.0%</color> / <color style='color:#f29e38;'>80.0%</color>  and all allies' DMG dealt by <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>28.0%</color> / <color style='color:#f29e38;'>32.0%</color> / <color style='color:#f29e38;'>36.0%</color> / <color style='color:#f29e38;'>40.0%</color> , lasting for <b>1.0</b> turn(s)."
-            ]
         }
     }
 }

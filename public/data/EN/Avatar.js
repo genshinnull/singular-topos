@@ -3,7 +3,7 @@
 var _avatar = [
     {
         "_id": 1309,
-        "Ver": "2.2v2",
+        "Ver": "2.2v1",
         "Name": "Robin",
         "Desc": "A Halovian singer born in Penacony and rose to cosmic fame. An elegant and demure young lady.<br>This time, she has been invited home by The Family to grace everyone with song during the Charmony Festival.<br>She can use the power of \"Harmony\" to broadcast her music, manifesting \"resonance\" among not only her fans but all manner of lifeforms.",
         "Rarity": 5,
@@ -60,7 +60,7 @@ var _avatar = [
     },
     {
         "_id": 1315,
-        "Ver": "2.2v2",
+        "Ver": "2.2v1",
         "Name": "Boothill",
         "Desc": "A cyborg cowboy drifting among the stars. Extremely optimistic and unrestrained.<br>He is a member of the Galaxy Rangers who swore to punish the wretched by any and all means...<br>His flamboyant and brash actions were all to draw the attention of the Interastral Peace Corporation — the target of his revenge.",
         "Rarity": 5,
@@ -116,7 +116,7 @@ var _avatar = [
     },
     {
         "_id": 8005,
-        "Ver": "2.2v2",
+        "Ver": "2.2v1",
         "Name": "Trailblazer",
         "Desc": "A {F#girl}{M#boy} who boarded the Astral Express.<br>They chose to travel with the Astral Express to eliminate the dangers posed by the Stellaron.",
         "Rarity": 5,
@@ -170,7 +170,7 @@ var _avatar = [
     },
     {
         "_id": 8006,
-        "Ver": "2.2v2",
+        "Ver": "2.2v1",
         "Name": "Trailblazer",
         "Desc": "A {F#girl}{M#boy} who boarded the Astral Express.<br>They chose to travel with the Astral Express to eliminate the dangers posed by the Stellaron.",
         "Rarity": 5,
@@ -3721,33 +3721,54 @@ var _changelog = [
             {
                 "Name": "Robin",
                 "Color": "Phys",
-                "Notes": []
+                "Notes": [
+                    "",
+                    ""
+                ]
             },
             {
                 "Name": "Boothill",
                 "Color": "Phys",
-                "Notes": []
+                "Notes": [
+                    "",
+                    ""
+                ]
             },
             {
                 "Name": "Trailblazer",
                 "Color": "Imaginary",
-                "Notes": []
+                "Notes": [
+                    "",
+                    ""
+                ]
             },
             {
                 "Name": "Flowing Nightglow",
-                "Notes": []
+                "Notes": [
+                    "",
+                    ""
+                ]
             },
             {
                 "Name": "Sailing Towards a Second Life",
-                "Notes": []
+                "Notes": [
+                    "",
+                    ""
+                ]
             },
             {
                 "Name": "For Tomorrow's Journey",
-                "Notes": []
+                "Notes": [
+                    "",
+                    ""
+                ]
             },
             {
                 "Name": "Boundless Choreo",
-                "Notes": []
+                "Notes": [
+                    "",
+                    ""
+                ]
             }
         ]
     }
