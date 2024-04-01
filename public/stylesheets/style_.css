@@ -74,6 +74,10 @@ html {
     overflow: hidden;
 }
 
+body {
+    background-color: #29105a
+}
+
 .bg {
     background: #29105a url('/images/bg.jpg') no-repeat center center;
     background-size: cover;

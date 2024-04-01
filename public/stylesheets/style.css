@@ -54,6 +54,10 @@
     top: -3px;
 }
 
+body {
+    background-color: #29105a
+}
+
 .bg {
     background: url('../images/bg.jpg') no-repeat right center/cover;
 }
