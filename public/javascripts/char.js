@@ -5,7 +5,7 @@ $(function () {
     var imgpre = $('#IMGPRE').val()
     var avid = $('#AVID').val()
 
-    if (lang == 'CH') document.title = '玉衡杯数据库'
+    document.title = txt.Title[lang]
 
     if (lang == 'EN') { $('body').css('font-family', "'Segoe UI', sans-serif") }
     else { $('body').css('font-family', "'Microsoft YaHei', sans-serif") }
