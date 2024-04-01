@@ -2225,7 +2225,10 @@ $(function () {
                             }
                         },
                     ],
-                    class: 'mon_body'
+                    class: 'mon_body',
+                    style: {
+                        'min-height': '600px'
+                    }
                 },
             ]
         })
