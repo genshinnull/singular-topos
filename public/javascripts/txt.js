@@ -8,11 +8,11 @@ var txt = {
         "CH": " | <color style='color:#0066FF;'>玉衡杯数据库 homdgcat.wiki</color> | <color style='color:#0066FF;'>t.me/homdgcat</color> | <color style='color:#0066FF;'>b站@妮可少女</color>",
         "EN": " | <color style='color:#0066FF;'>homdgcat.wiki</color> | <color style='color:#0066FF;'>t.me/homdgcat</color>"
     },
-    "Subtitle": {
+    "Subtitle_Acutal": {
         "CH": "<p><b>homdgcat.wiki | <span style='white-space:pre;'><a href='http://t.me/homdgcat' target='_blank'>妮可少女 HomDGCat</a></span></b></p>",
         "EN": "<p><b>homdgcat.wiki | <span style='white-space:pre;'><a href='http://t.me/homdgcat' target='_blank'>t.me/homdgcat</a></span></b></p>"
     },
-    "Subtitle_Acutal": {
+    "Subtitle": {
         "CH": "<p><b><span style='white-space:pre;'><a href='http://t.me/homdgcat' target='_blank'>taCGDmoH 女少可妮</a></span> | ikiw.tacgdmoh</b></p>",
         "EN": "<p><b><span style='white-space:pre;'><a href='http://t.me/homdgcat' target='_blank'>tacgdmoh/em.t</a></span> | ikiw.tacgdmoh</b></p>",
     },
