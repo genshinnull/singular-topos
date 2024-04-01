@@ -904,7 +904,10 @@ $(function () {
                 },
                 {
                     div: '',
-                    class: 'mon_body'
+                    class: 'mon_body',
+                    style: {
+                        'min-height': '600px'
+                    }
                 },
             ]
         })
@@ -933,7 +936,7 @@ $(function () {
         }
         clearInterval(check_interval)
         $('.lt').hide()
-        if (i > 2 && i < 6) {
+        if (i > 2 && i < 8) {
             if (loaded.includes(this_avatar._id)) {
                 renderAvatarAfter(i)
             } else {
@@ -2225,10 +2228,7 @@ $(function () {
                             }
                         },
                     ],
-                    class: 'mon_body',
-                    style: {
-                        'min-height': '600px'
-                    }
+                    class: 'mon_body'
                 },
             ]
         })
