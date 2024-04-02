@@ -6,7 +6,7 @@ var _chaos = [
         "Name": "A Song's True Theme",
         "Buff": {
             "Name": "Memory Turbulence",
-            "Desc": "At the start of every wave of Cycle, summon 1 Trotter onto the field. The Trotter will be immediately defeated when it is Weakness Broken.<br>After the Trotter is defeated, Advance the attacker's Action Forward by <color style='color:#f29e38;'>100.0%</color>, then apply Memory Imprint to all allies. Every stack of Memory Imprint increases the target's ATK by <color style='color:#f29e38;'>20.0%</color> and Break Effect by <color style='color:#f29e38;'>30.0%</color>, up to a max of <color style='color:#f29e38;'>4.0</color> stack(s).",
+            "Desc": "At the start of every wave of Cycle, summon 1 Trotter onto the field. The Trotter will be immediately defeated when it is Weakness Broken.<br>After the Trotter is defeated, Advance the attacker's Action Forward by <color style='color:#f29e38;'>100.0%</color>, then apply Memory Imprint to all allies. Every stack of Memory Imprint increases the target's ATK by <color style='color:#f29e38;'>20.0%</color> and Break Effect by <color style='color:#f29e38;'>30.0%</color>, up to a max of <color style='color:#f29e38;'>5.0</color> stack(s).",
             "Extra": [
                 {
                     "Name": "This Trotter only has 2 weakness elements: the <b>recommended elements</b> of each chamber."
@@ -1079,7 +1079,7 @@ var _chaos = [
                                     "ID": 3012040,
                                     "HP": 41124,
                                     "SPD": 198,
-                                    "Stance": 1
+                                    "Stance": 3
                                 },
                                 {
                                     "ID": 2013020,
@@ -1097,7 +1097,7 @@ var _chaos = [
                                     "ID": 3012040,
                                     "HP": 41124,
                                     "SPD": 198,
-                                    "Stance": 1
+                                    "Stance": 3
                                 }
                             ],
                             [
@@ -1204,7 +1204,7 @@ var _chaos = [
                             [
                                 {
                                     "ID": 3004010,
-                                    "HP": 1508362,
+                                    "HP": 1382665,
                                     "HPCount": 2,
                                     "SPD": 0,
                                     "Stance": 0
@@ -1212,19 +1212,19 @@ var _chaos = [
                                 {
                                     "ID": 3003051,
                                     "HP": 502787,
-                                    "SPD": 158,
+                                    "SPD": 145,
                                     "Stance": 7
                                 },
                                 {
                                     "ID": 3003041,
                                     "HP": 502787,
-                                    "SPD": 132,
+                                    "SPD": 119,
                                     "Stance": 8
                                 },
                                 {
                                     "ID": 3003031,
                                     "HP": 502787,
-                                    "SPD": 132,
+                                    "SPD": 119,
                                     "Stance": 7
                                 }
                             ]
@@ -7186,7 +7186,7 @@ var _monster = {
             "Fire"
         ],
         "3": 1,
-        "4": ""
+        "4": "Memory Zone Meme \"Insatiable Vanity\""
     },
     "3012020": {
         "1": "monsterfigure/Monster_3012020.png",

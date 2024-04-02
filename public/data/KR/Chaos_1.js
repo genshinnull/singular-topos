@@ -6,7 +6,7 @@ var _chaos = [
         "Name": "현 외의 소리",
         "Buff": {
             "Name": "기억의 와류",
-            "Desc": "웨이브 혹은 라운드가 시작될 때마다 저금통 1기를 필드 위에 소환하고, 저금통의 약점이 격파되면 즉시 처치된다.<br>저금통 처치 후 공격자의 행동 게이지가 <color style='color:#f29e38;'>100.0%</color> 증가하며, 그 후 [기억의 표식]을 모든 아군에게 부여한다. [기억의 표식] 스택마다 목표의 공격력이 <color style='color:#f29e38;'>20.0%</color> 증가하고, 격파 특수효과가 <color style='color:#f29e38;'>30.0%</color> 증가한다. 최대 중첩수: <color style='color:#f29e38;'>4.0</color>스택",
+            "Desc": "웨이브 혹은 라운드가 시작될 때마다 저금통 1기를 필드 위에 소환하고, 저금통의 약점이 격파되면 즉시 처치된다.<br>저금통 처치 후 공격자의 행동 게이지가 <color style='color:#f29e38;'>100.0%</color> 증가하며, 그 후 [기억의 표식]을 모든 아군에게 부여한다. [기억의 표식] 스택마다 목표의 공격력이 <color style='color:#f29e38;'>20.0%</color> 증가하고, 격파 특수효과가 <color style='color:#f29e38;'>30.0%</color> 증가한다. 최대 중첩수: <color style='color:#f29e38;'>5.0</color>스택",
             "Extra": [
                 {
                     "Name": "This Trotter only has 2 weakness elements: the <b>recommended elements</b> of each chamber."
@@ -1079,7 +1079,7 @@ var _chaos = [
                                     "ID": 3012040,
                                     "HP": 41124,
                                     "SPD": 198,
-                                    "Stance": 1
+                                    "Stance": 3
                                 },
                                 {
                                     "ID": 2013020,
@@ -1097,7 +1097,7 @@ var _chaos = [
                                     "ID": 3012040,
                                     "HP": 41124,
                                     "SPD": 198,
-                                    "Stance": 1
+                                    "Stance": 3
                                 }
                             ],
                             [
@@ -1204,7 +1204,7 @@ var _chaos = [
                             [
                                 {
                                     "ID": 3004010,
-                                    "HP": 1508362,
+                                    "HP": 1382665,
                                     "HPCount": 2,
                                     "SPD": 0,
                                     "Stance": 0
@@ -1212,19 +1212,19 @@ var _chaos = [
                                 {
                                     "ID": 3003051,
                                     "HP": 502787,
-                                    "SPD": 158,
+                                    "SPD": 145,
                                     "Stance": 7
                                 },
                                 {
                                     "ID": 3003041,
                                     "HP": 502787,
-                                    "SPD": 132,
+                                    "SPD": 119,
                                     "Stance": 8
                                 },
                                 {
                                     "ID": 3003031,
                                     "HP": 502787,
-                                    "SPD": 132,
+                                    "SPD": 119,
                                     "Stance": 7
                                 }
                             ]
@@ -7186,7 +7186,7 @@ var _monster = {
             "Fire"
         ],
         "3": 1,
-        "4": ""
+        "4": "Memory Zone Meme \"Insatiable Vanity\""
     },
     "3012020": {
         "1": "monsterfigure/Monster_3012020.png",

@@ -7309,7 +7309,7 @@ var _monster = {
         "1": "mostericon/Monster_2004010.png",
         "2": [
             "Phys",
-            "Fire",
+            "Wind",
             "Imaginary"
         ],
         "3": 1

@@ -10022,7 +10022,7 @@ var _monsterskill = {
     },
     "300202001": {
         "Key": "Skill04",
-        "Name": "Hotluck",
+        "Name": "Lottery Warmup",
         "Desc": "Deals Physical DMG to a single target.",
         "SP": 15.0,
         "Elem": "Phys"
@@ -10035,13 +10035,13 @@ var _monsterskill = {
     },
     "300202003": {
         "Key": "Skill01",
-        "Name": "You Lose!",
+        "Name": "Lost the 50/50!",
         "Desc": "After suffering a killing blow from a Basic ATK, recovers Skill Points.",
         "SP": 0
     },
     "300202004": {
         "Key": "Skill02",
-        "Name": "Guaranteed!",
+        "Name": "Hit the Guarantee!",
         "Desc": "After suffering a killing blow from a Skill or follow-up attack, regenerate Energy.",
         "SP": 0
     },
@@ -10078,7 +10078,7 @@ var _monsterskill = {
     },
     "301204001": {
         "Key": "Skill01",
-        "Name": "",
+        "Name": "Crowned in Mortal Name",
         "Desc": "",
         "SP": 0
     },
@@ -10090,7 +10090,7 @@ var _monsterskill = {
     },
     "301204003": {
         "Key": "SkillP01",
-        "Name": "",
+        "Name": "The Authentic Plunges",
         "Desc": "",
         "SP": 0
     },
@@ -11020,25 +11020,25 @@ var _monsterskill = {
     },
     "300401002": {
         "Key": "Skill01",
-        "Name": "Rise, By Divine Grace",
+        "Name": "Appeal, Singular Grace",
         "Desc": "When entering battle, chose a target to become Sacrosanct, granting them an extra action each turn and a small increase to their SPD. When the target's Weakness is Broken, causes their action to be delayed, and reselects another Puppet of the Order to be Sacrosanct. If at this time all Puppets of the Order are Weakness Broken, they will deal DMG to themselves and delay all Puppets' actions while also increasing the DMG they receive. When any Puppet recovers from being Weakness Broken, they will be designated as the new Sacrosanct.",
         "SP": 0
     },
     "300401004": {
         "Key": "Skill02",
-        "Name": "Rise, Heed Thy Command",
+        "Name": "Enact, Heed Thy Command",
         "Desc": "Adds Commandment to the action bar. Every time Commandment acts, dispels all Crowd Control debuffs and Weakness Broken states afflicting the Puppets of the Order and causes \"Present Inebriated in Revelry\" to immediately take action, unleashing Dance for the Unity. When a Puppet of the Order is Weakness Broken, the Commandment will suffer a slight action delay.",
         "SP": 0
     },
     "300401003": {
         "Key": "Skill03",
-        "Name": "Fall, By the People's Voice",
+        "Name": "Decree, Unified with Divine",
         "Desc": "Causes all Puppets of the Order to become Sacrosanct, granting them an extra action each turn and a small increase to their SPD. When the target's Weakness is Broken, causes their action to be delayed. If at this time all Puppets of the Order are Weakness Broken, they will deal DMG to themselves and delay all Puppets' actions while also increasing the DMG they receive. When a Puppet recovers from being Weakness Broken, they will be designated as the new Sacrosanct.",
         "SP": 0
     },
     "300401001": {
         "Key": "Skill04",
-        "Name": "Unify, Become One",
+        "Name": "Hearing, Together As One",
         "Desc": "In this battle, The Past, Present, and Eternal Show shares HP with the Order's Puppets.",
         "SP": 0
     },
@@ -11099,7 +11099,7 @@ var _monsterskill = {
     },
     "300401005": {
         "Key": "Skill05",
-        "Name": "",
+        "Name": "Dance for the Unity",
         "Desc": "",
         "SP": 0,
         "Threat": true,
@@ -11107,6 +11107,67 @@ var _monsterskill = {
             23003051,
             23003052
         ]
+    },
+    "200402401": {
+        "Key": "Skill01",
+        "Name": "",
+        "Desc": "",
+        "SP": 10.0,
+        "Elem": "Ice"
+    },
+    "200402402": {
+        "Key": "Skill02",
+        "Name": "Swallow Return",
+        "Desc": "",
+        "SP": 10.0
+    },
+    "200402403": {
+        "Key": "Skill03",
+        "Name": "Ironthorn",
+        "Desc": "",
+        "SP": 15.0,
+        "Elem": "Ice"
+    },
+    "200402404": {
+        "Key": "Skill04",
+        "Name": "Ballad of Formation Breaker",
+        "Desc": "",
+        "SP": 10.0,
+        "Elem": "Ice"
+    },
+    "200402405": {
+        "Key": "Skill05",
+        "Name": "Qi Advance",
+        "Desc": "",
+        "SP": 10.0
+    },
+    "200402406": {
+        "Key": "Skill06",
+        "Name": "Cascading Laceration",
+        "Desc": "",
+        "SP": 10.0,
+        "Elem": "Ice",
+        "Threat": true
+    },
+    "200402407": {
+        "Key": "Skill07",
+        "Name": "Qi Converge",
+        "Desc": "",
+        "SP": 0
+    },
+    "200402408": {
+        "Key": "Skill08",
+        "Name": "Aethereal Dreamflux",
+        "Desc": "",
+        "SP": 15.0,
+        "Elem": "Ice",
+        "Threat": true
+    },
+    "200402409": {
+        "Key": "SkillP01",
+        "Name": "",
+        "Desc": "",
+        "SP": 15.0
     },
     "100402701": {
         "Key": "Skill01",
@@ -11173,67 +11234,6 @@ var _monsterskill = {
         "Name": "",
         "Desc": "",
         "SP": 0
-    },
-    "200402401": {
-        "Key": "Skill01",
-        "Name": "",
-        "Desc": "",
-        "SP": 10.0,
-        "Elem": "Ice"
-    },
-    "200402402": {
-        "Key": "Skill02",
-        "Name": "",
-        "Desc": "",
-        "SP": 10.0
-    },
-    "200402403": {
-        "Key": "Skill03",
-        "Name": "",
-        "Desc": "",
-        "SP": 15.0,
-        "Elem": "Ice"
-    },
-    "200402404": {
-        "Key": "Skill04",
-        "Name": "",
-        "Desc": "",
-        "SP": 10.0,
-        "Elem": "Ice"
-    },
-    "200402405": {
-        "Key": "Skill05",
-        "Name": "",
-        "Desc": "",
-        "SP": 10.0
-    },
-    "200402406": {
-        "Key": "Skill06",
-        "Name": "",
-        "Desc": "",
-        "SP": 10.0,
-        "Elem": "Ice",
-        "Threat": true
-    },
-    "200402407": {
-        "Key": "Skill07",
-        "Name": "",
-        "Desc": "",
-        "SP": 0
-    },
-    "200402408": {
-        "Key": "Skill08",
-        "Name": "",
-        "Desc": "",
-        "SP": 15.0,
-        "Elem": "Ice",
-        "Threat": true
-    },
-    "200402409": {
-        "Key": "SkillP01",
-        "Name": "",
-        "Desc": "",
-        "SP": 15.0
     },
     "104201": {
         "Name": "Yunlai Swordsmanship",

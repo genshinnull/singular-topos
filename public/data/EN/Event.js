@@ -206,7 +206,7 @@ var _event = [
         "Icon": "BtnClockPark.png",
         "Name": "<i>Clockie: Dreamjoy Memoir</i>",
         "Desc": "Clock Studios, the production company behind the \"Clockie\" animation series, is facing a crisis. The theme park has been damaged, Clockie's copyright has expired, and The Family is stirring up trouble... Under immense pressure, they are preparing to step up the production of a series of films titled \"Dreamjoy Memoir.\" However, the director of the film is currently missing...",
-        "Story": "◆ Introduction ◆<br>Due to the disappearance of the Watchmaker, Clock Studios is facing a production crisis. Quickly help them complete the editing work of the Clockie blockbuster <i>Dreamjoy Memoir</i>!<br><br>◆ Film Editing ◆<br>● Complete the Adventure Mission \"Once Upon a Time in Dreamville...\" to start editing the film of <i>Dreamjoy Memoir</i>.<br>● Pushing the editing progress will help earn sponsorship. Upon reaching 100%, you can hold a premiere event to revive the theme park. The sponsorship obtained after a successful screening will be used to repair the damaged screens in the theme park.<br>● As the film editing progresses, the crew will also get opportunities to shoot \"Commercials.\" Complete Commercial Missions to earn rewards.<br>● Push the editing progress of <i>Dreamjoy Memoir</i> to unlock more Commercials.<br><br>◆ Film Editing ◆<br>● The crux of film editing lies in the ability to use Time Dice wisely. Allocating Time Dice to different tropes will result in more shots in the corresponding tropes and different audience reactions, thus bring changes to the thrilling, comedic, and dramatic emotions of the film. These three audience emotions are crucial to the success of the film.<br>● Before completion, the film will undergo an internal screening, and different films have varying screening criteria. Only when specific requirements are met can the film be deemed passable during the internal screening.<br>● Any film that fails to meet the criteria during the internal screening stage will be deemed an editing failure. Additionally, if any of the three audience emotions for the film reaches 0, the film's content will be deemed problematic, which also counts as an editing failure.<br><br>◆ Extra Story ◆<br>● During the film's editing process, successful completion of the film editing will earn you the film reel of supporting characters' extra stories. Successfully shooting story snippets that contain previews for extra stories will unlock the corresponding extra stories' film and help animators throughout the cinema complete the stories of the supporting characters!<br><br>◆ Regular Rewards ◆<br>● During editing, there are also opportunities to try different plot developments, which may result in completely different endings from the original storyline. Complete different endings to earn corresponding rewards in Clockie Paycheck.",
+        "Story": "◆ Introduction ◆<br>Due to the disappearance of the Watchmaker, Clock Studios is facing a production crisis. Quickly help them complete the editing work of the Clockie blockbuster <i>Dreamjoy Memoir</i>!<br><br>◆ Film Editing ◆<br>● Complete the Adventure Mission \"Once Upon a Time in Dreamville...\" to start editing the film <i>Dreamjoy Memoir</i>.<br>● Pushing the editing progress will help earn sponsorship. Upon reaching 100%, you can hold a premiere event to revive the theme park. The sponsorship obtained after a successful screening will be used to repair the damaged screens in the theme park.<br>● As the film editing progresses, the crew will also get opportunities to shoot \"Commercials.\" Complete Commercial Missions to earn rewards.<br>● Push the editing progress of <i>Dreamjoy Memoir</i> to unlock more Commercials.<br><br>◆ Film Editing ◆<br>● The crux of film editing lies in the ability to use Time Dice wisely. Allocating Time Dice to different tropes will result in more shots in the corresponding tropes and different audience reactions, thus bringing changes to the thrilling, comedic, and dramatic emotions of the film. These three Audience Emotions are crucial to the success of the film.<br>● Before completion, the film will undergo an internal screening, and different films have varying screening criteria. Only when specific requirements are met can the film be deemed passable during the internal screening.<br>● Any film that fails to meet the criteria during the internal screening stage will be deemed an editing failure. Additionally, if any of the three Audience Emotions for the film reaches 0, the film's content will be deemed problematic, which also counts as an editing failure.<br><br>◆ Extra Story ◆<br>● During the film's editing process, successful completion of the film editing will earn you the film reel of supporting characters' extra stories. Successfully shooting story snippets that contain previews for extra stories will unlock the corresponding extra stories' film and help animators throughout the cinema complete the stories of the supporting characters!<br><br>◆ Regular Rewards ◆<br>● During editing, there are also opportunities to try different plot developments, which may result in completely different endings from the original storyline. Complete different endings to earn corresponding rewards in Clockie Paycheck.",
         "Reward": [
             236,
             241,
@@ -1789,13 +1789,13 @@ var _item = {
     "220005": {
         "_id": 220005,
         "Rarity": 4,
-        "Name": "Theme Park Dreamchase",
+        "Name": "Cinematic Dreamchase",
         "Desc": "Chat Box for Message and Chat. Once obtained, they can be used in the Message or Chat functions",
         "Story": "\"Your portrayal of Hamster Ball Knight's animation character is absolutely delightful!\"<br>\"Welcome to join the Dreamjoy Memoir animation crew!\"",
         "Icon": "chatbubble/220005.png",
         "Pic": "chatbubble/220005.png",
         "Src": [
-            "Obtained from the <i>Clockie: Dreamjoy Memoir</i> event"
+            "Chat Box obtained from the \"Dreamjoy Memoir\" event"
         ]
     },
     "402017": {
@@ -2110,11 +2110,11 @@ var _tut = {
         "Img": "TutorialPage_811202.png"
     },
     "814001": {
-        "Desc": "Defeat as many enemies as possible to raise your team's level within the alloted cycles.<br>After your Team Level goes up, you be able to choose one of the randomly drawn weapons or Accessories.",
+        "Desc": "Defeat as many enemies as possible to raise your team's level within the allotted Cycles.<br>After your Team Level goes up, you be able to choose one of the randomly drawn weapons or Accessories.",
         "Img": "TutorialPage_814001.png"
     },
     "814002": {
-        "Desc": "Remember to prioritize weapon upgrades and find the corresponding Resonance Accessories.<br>After obtaining a Lv. 8 weapon and its corresponding Resonance Accessory, you can then begin the final ascent to obtain a Legendary Weapon.",
+        "Desc": "Remember to prioritize weapon upgrades and find the corresponding Resonance Accessories.<br>After obtaining a Lv. 8 weapon and its corresponding Resonance Accessory, you can then select to ascend it to an impressive Legendary Weapon.",
         "Img": "TutorialPage_814002.png"
     },
     "814003": {
@@ -2122,7 +2122,7 @@ var _tut = {
         "Img": "TutorialPage_814003.png"
     },
     "814004": {
-        "Desc": "Make reasonable weapon-Accessory combinations to obtain stronger combo effects.",
+        "Desc": "Make reasonable Weapon-Accessory combinations to obtain stronger combo effects.",
         "Img": "TutorialPage_814004.png"
     },
     "814005": {
@@ -2134,7 +2134,7 @@ var _tut = {
         "Img": "TutorialPage_814101.png"
     },
     "814102": {
-        "Desc": "Recommended Weapon Combo:<br>Summon Weapons: Everyone For Me, The Despicable's Kindness, Icy Fire Extinguisher, and Storm Gale Hammer<br>Related Accessory: Everyone For Me (Increases SPD of Summon Weapon) and Icefire Talisman (Increases Fire and Ice DMG)",
+        "Desc": "Recommended Weapon Combo:<br>Summon-Type: Everyone For Me, The Despicable's Kindness, Icy Fire Extinguisher, and Storm Gale Hammer<br>Related Accessory: Me For Everyone (Increases SPD of Summon Weapon) and Icefire Talisman (Increases Fire and Ice DMG)",
         "Img": "TutorialPage_814102.png"
     },
     "814201": {
@@ -2142,7 +2142,7 @@ var _tut = {
         "Img": "TutorialPage_814201.png"
     },
     "814202": {
-        "Desc": "Recommended Weapon Combo:<br>Lightning Weapon: Thunderbolt Thorns and Ranger's Longbow<br>Elimination Triggered Weapons: Storm Gale Hammer and Sweet Slumber<br>Related Accessory: Lightning Storm Shackles (Increases Lightning DMG)",
+        "Desc": "Recommended Weapon Combo:<br>Wind and Lightning-Type: Thunderbolt Thorns, Storm Gale Hammer, Ranger's Longbow<br>Triggered by Defeating Enemy Targets: Storm Gale Hammer and Sweet Slumber<br>Related Accessory: Lightning Storm Shackles (Increases Wind and Lightning DMG)",
         "Img": "TutorialPage_814202.png"
     },
     "814301": {
@@ -2150,15 +2150,15 @@ var _tut = {
         "Img": "TutorialPage_814301.png"
     },
     "814302": {
-        "Desc": "Recommended Weapon Combo:<br>Elimination Triggered Weapons: Sweet Slumber and Storm Gale Hammer<br>Voidful Weapon: Sweet Slumber and Lucky Roulette<br>Action Triggered Weapon: Prayers of Beauty and Rainbow Bat",
+        "Desc": "Recommended Weapon Combo:<br>Triggered by Defeating Enemy Targets: Sweet Slumber and Storm Gale Hammer<br>Quantum, Imaginary, and Physical-Type: Sweet Slumber and Lucky Roulette<br>Action Triggered Weapon: Prayers of Beauty and Rainbow Bat",
         "Img": "TutorialPage_814302.png"
     },
     "814401": {
-        "Desc": "This Stage's Starting Weapon: <color=#f29e38ff>Prayers of Beauty</color><br>Prayers of Beauty grants buffs at a fixed SPD, increasing the DMG dealt by all allies, Advancing actions, regenerating Energy, and restoring Skill Points.<br>Prioritize the upgrade of starting <color=#f29e38ff>weapon levels</color> and obtain <color=#f29e38ff>Resonance Accessories</color> to ascend your weapon to a <color=#f29e38ff>legendary weapon</color>!",
+        "Desc": "This Stage's Starting Weapon: <color=#f29e38ff>Prayers of Beauty</color><br>Prayers of Beauty grants buffs at a fixed SPD, increasing the DMG dealt by all allies, Advancing actions, regenerating Energy, and restoring Skill Points.<br>Prioritize upgrading the starting <color=#f29e38ff>weapon levels</color> and obtain <color=#f29e38ff>Resonance Accessories</color> to ascend your weapon to a <color=#f29e38ff>legendary weapon</color>!",
         "Img": "TutorialPage_814401.png"
     },
     "814402": {
-        "Desc": "Recommended Weapon Combo:<br>Action-Triggered Weapon: Prayers of Beauty, Ranger's Longbow, Rainbow Bat, and Will of Architects",
+        "Desc": "Recommended Weapon Combo:<br>Action-Triggered: Prayers of Beauty, Ranger's Longbow, Rainbow Bat, and Will of Architects",
         "Img": "TutorialPage_814402.png"
     },
     "814501": {
@@ -2166,15 +2166,15 @@ var _tut = {
         "Img": "TutorialPage_814501.png"
     },
     "814502": {
-        "Desc": "Recommended Weapon Combo:<br>Action-Triggered Weapon: Prayers of Beauty, Ranger's Longbow, Rainbow Bat, and Will of Architects<br>Frost-Fire Weapons: Everyone For Me, The Despicable's Kindness, and Icy Fire Extinguisher",
+        "Desc": "Recommended Weapon Combo:<br>Action-Triggered Weapon: Prayers of Beauty, Ranger's Longbow, Rainbow Bat, and Will of Architects<br>Frost-Fire-Type: Everyone For Me, The Despicable's Kindness, and Icy Fire Extinguisher",
         "Img": "TutorialPage_814502.png"
     },
     "814601": {
-        "Desc": "This Stage's Starting Weapon: <color=#f29e38ff>Nihility's Warning</color><br>There is a chance of inflicting Chagrined when an ally attacks an enemy. Enemy will also succumb to Chagrined when affected by other debuffs. When Chagrined reaches a certain number of stacks, Nihility's Warning will unleash Quantum Dagger and clear the Chagrined stacks.<br>Prioritize the upgrade of starting <color=#f29e38ff>weapon levels</color> and obtain <color=#f29e38ff>Resonance Accessories</color> to ascend your weapon to a <color=#f29e38ff>legendary weapon</color>!",
+        "Desc": "This Stage's Starting Weapon: <color=#f29e38ff>Nihility's Warning</color><br>There is a chance of inflicting Chagrined when an ally hits an enemy. Enemy will also succumb to Chagrined when they become afflicted by other debuffs. When Chagrined reaches a certain number of stacks, Nihility's Warning will unleash Quantum Dagger at the target and clear the Chagrined stacks.<br>Prioritize upgrading the starting <color=#f29e38ff>weapon levels</color> and obtain <color=#f29e38ff>Resonance Accessories</color> to ascend your weapon to a <color=#f29e38ff>legendary weapon</color>!",
         "Img": "TutorialPage_814601.png"
     },
     "814602": {
-        "Desc": "Recommended Weapon Combo:<br>Debuff Weapons: Nihility's Warning and Icy Fire Extinguisher<br>Ultimate Triggered Weapons: Prayers of Beauty and Ranger's Longbow",
+        "Desc": "Recommended Weapon Combo:<br>Debuff State: Nihility's Warning and Icy Fire Extinguisher<br>Triggered By Ultimate: Prayers of Beauty and Ranger's Longbow",
         "Img": "TutorialPage_814602.png"
     },
     "812001": {
@@ -2334,11 +2334,11 @@ var _tut = {
         "Img": "TutorialPage_321309.png"
     },
     "321501": {
-        "Desc": "View the stage-clearing lineups used by your friends for Treasures Lightward",
+        "Desc": "View the clearance lineups used by your friends for Treasures Lightward",
         "Img": "TutorialPage_321501.png"
     },
     "321502": {
-        "Desc": "If you don't want your stage-clearing lineups to be viewed by your friends, you can select not to showcase your lineups for Treasures Lightward",
+        "Desc": "If you don't want your clearance data to be viewed by your friends, you can select not to display your lineups for Treasures Lightward",
         "Img": "TutorialPage_321502.png"
     }
 }

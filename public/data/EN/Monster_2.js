@@ -15715,13 +15715,13 @@ var _monster_2 = {
         },
         "Weak": [
             "Phys",
-            "Fire",
+            "Wind",
             "Imaginary"
         ],
         "RESBase": {
             "Fire": 0.2,
             "Ice": 0.2,
-            "Elec": 0.2,
+            "Elec": 0.4,
             "Quantum": 0.2
         },
         "StatusRESBase": 0.2,
@@ -23145,6 +23145,54 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_3003020.png",
         "Csxylic": "SCDreamjoltTroupe/3003020"
     },
+    "300303001": {
+        "_id": 300303001,
+        "Key": "Monster_W3_Figure_02_Config",
+        "Name": "\"Past Confined and Caged\"",
+        "Desc": "An artist playing the role of the prisoner in the Sweet Dreams Troupe. It should be performing in the Charmony Festival, but it is now bound by Order and keeps performing scenes of the \"Past.\" The bygone days form endless chains that light calm flames within the cage, using the candlelight to attract the powerful ones who control the prison.",
+        "Stats": {
+            "HP": 12.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 10.0
+        },
+        "Weak": [
+            "Fire",
+            "Elec",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "Skills": [
+            {
+                "Phase": 1,
+                "Skills": [
+                    300303001,
+                    300303002,
+                    300303003,
+                    300303004
+                ]
+            },
+            {
+                "Phase": 0,
+                "Skills": [
+                    300303005,
+                    300303006,
+                    300303007
+                ]
+            }
+        ],
+        "Rank": "Elite",
+        "Camp": 10,
+        "Icon": "mostericon/Monster_3003030.png",
+        "Figure": "monsterfigure/Monster_3003030.png"
+    },
     "300305001": {
         "_id": 300305001,
         "Key": "Monster_W3_Figure_01_Config",
@@ -23200,9 +23248,9 @@ var _monster_2 = {
         "_id": 300401001,
         "Key": "Monster_W3_FigureBoss_00_Config",
         "Name": "The Past, Present, and Eternal Show",
-        "Desc": "The actors of the Sweet Dreams Troupe have accepted the grace of the Order and become law-marked puppets. They dance under the supreme commandments, beginning a show that will welcome the coming of paradise.",
+        "Desc": "The actors of the Sweet Dreams Troupe have accepted the grace of the Order and become puppets that declare the law. They dance under the supreme commandments, beginning a show that will welcome the coming of paradise.",
         "Stats": {
-            "HP": 67.5,
+            "HP": 55.0,
             "ATK": 18.0,
             "DEF": 1.0,
             "SPD": 0.0,
@@ -24682,7 +24730,7 @@ var _monster_2 = {
     "302501001": {
         "_id": 302501001,
         "Key": "Monster_W3_Sunday_00_Config",
-        "Name": "",
+        "Name": "\"Embryo of Philosophy\" Sunday",
         "Desc": "...",
         "Stats": {
             "HP": 60.0,
@@ -39893,7 +39941,7 @@ var _monster_2 = {
         "Desc": "A senior manager in the IPC Strategic Investment Department and one of the Ten Stonehearts. Using his Cornerstone, he obtained a share of the authority of an Emanator of Preservation. He throws his own body into the game as a die, ready to face death in order to walk away alive.",
         "Stats": {
             "HP": 36.0,
-            "ATK": 21.68676,
+            "ATK": 18.0,
             "DEF": 1.0,
             "SPD": 120.0,
             "Stance": 15.0

@@ -367,10 +367,6 @@ var _item = {
             "Story": "<i>감독이라면 뭐든 할 수 있어야죠. 그럼 촬영팀 중에 대체 불가능한 인력이 없을 거예요</i>",
             "Icon": "270001.png",
             "Pic": "SpriteOutput/ItemIcon/270001.png",
-            "Src": [
-                "",
-                ""
-            ],
             "Ver": "2.2"
         },
         {
@@ -382,9 +378,6 @@ var _item = {
             "Story": "<i>시계 소년의 과거는 「그」의 과거인 동시에 이 좋은꿈의 과거이다</i>",
             "Icon": "281001.png",
             "Pic": "SpriteOutput/ItemIcon/281001.png",
-            "Src": [
-                ""
-            ],
             "Ver": "2.2"
         }
     ],
@@ -7210,7 +7203,7 @@ var _item = {
             "Rarity": 3,
             "Name": "알 수 없는 꿈 건축 조각",
             "Desc": "",
-            "Story": "이 조각은 어떤 꿈 건축 퍼즐의 일부인 것 같다.<br>혼란, 두려움, 슬픔, 그리고 거의 느껴지지 않을 정도로 미세한, 죽음조차 두려워하지 않는 결심이 느껴진다",
+            "Story": "",
             "Icon": "140400.png",
             "Pic": "140400.png",
             "Ver": "2.0"
@@ -8046,7 +8039,7 @@ var _item = {
             "Rarity": 3,
             "Name": "「꿈 건축가 아카이브」",
             "Desc": "",
-            "Story": "Sir Whittaker always kept the files containing information about the legendary Dreamweavers of the past.",
+            "Story": "",
             "Icon": "190002.png",
             "Pic": "190002.png",
             "Ver": "2.2"
@@ -8057,7 +8050,7 @@ var _item = {
             "Rarity": 3,
             "Name": "Photo From the Archives",
             "Desc": "",
-            "Story": "An old photograph. It looks dated, with four young figures printed on its faded yellow photo paper.",
+            "Story": "",
             "Icon": "140478.png",
             "Pic": "140478.png",
             "Ver": "2.2"
@@ -8068,7 +8061,7 @@ var _item = {
             "Rarity": 3,
             "Name": "Dreamweavers' Group Photo",
             "Desc": "",
-            "Story": "A familiar photo bearing the images of four legendary Dreamweavers. You once used it to unlock Dr. Blues's heart.",
+            "Story": "",
             "Icon": "140478.png",
             "Pic": "140478.png",
             "Ver": "2.2"
@@ -8871,7 +8864,7 @@ var _item = {
             "Rarity": 3,
             "Name": "거대 미스터리 시계의 부서진 심장•1",
             "Desc": "",
-            "Story": "…",
+            "Story": "",
             "Icon": "140493.png",
             "Pic": "140493.png",
             "Ver": "2.2"
@@ -8882,7 +8875,7 @@ var _item = {
             "Rarity": 3,
             "Name": "거대 미스터리 시계의 부서진 심장•2",
             "Desc": "",
-            "Story": "…",
+            "Story": "",
             "Icon": "140493.png",
             "Pic": "140493.png",
             "Ver": "2.2"
@@ -8893,7 +8886,7 @@ var _item = {
             "Rarity": 3,
             "Name": "거대 미스터리 시계의 부서진 심장•3",
             "Desc": "",
-            "Story": "…",
+            "Story": "",
             "Icon": "140493.png",
             "Pic": "140493.png",
             "Ver": "2.2"
@@ -8915,7 +8908,7 @@ var _item = {
             "Rarity": 4,
             "Name": "Dreamy Cone (Three Flavors)",
             "Desc": "",
-            "Story": "What does the taste of a sweet dream resemble? This question lacks a definitive answer. Hence, Dreamy Cones were introduced with an initial offering of over twenty distinct flavors. However, as time passed, only three prominent flavors endured, each representing a popular scenario found in dreams.<br><br><i>\"So, the three most popular scenarios are... memory loss, car crash, and terminal illness?\"</i>",
+            "Story": "",
             "Icon": "408801.png",
             "Pic": "SpriteOutput/ItemIcon/408801.png",
             "Ver": "2.2"
@@ -8926,7 +8919,7 @@ var _item = {
             "Rarity": 3,
             "Name": "Floatdisc Burger",
             "Desc": "",
-            "Story": "This burger earns its name from the crunchy disc-shaped flaky chip nestled between the buns, and only a few individuals can consume it in a dignified way. In certain taverns, devouring a Floatdisc Burger without using your hands has become somewhat of a legendary challenge.<br><br><i>\"Why is it that some Halovians always find fault with its appearance?\"</i>",
+            "Story": "",
             "Icon": "408609.png",
             "Pic": "SpriteOutput/ItemIcon/408609.png",
             "Ver": "2.2"
@@ -8937,7 +8930,7 @@ var _item = {
             "Rarity": 3,
             "Name": "Clockie Pizza (Whole)",
             "Desc": "",
-            "Story": "Resembling a clock, this pizza is precisely divided into twelve equal-sized slices, making it the perfect food for parties.<br><br><i>\"What is the meaning behind the unique shape of this food? Some believe it pays homage to a mysterious wealthy individual, while others see it as a reminder to cherish each passing moment.\"</i>",
+            "Story": "",
             "Icon": "408610.png",
             "Pic": "SpriteOutput/ItemIcon/408610.png",
             "Ver": "2.2"
@@ -8948,7 +8941,7 @@ var _item = {
             "Rarity": 3,
             "Name": "Potato Fries Sundae",
             "Desc": "",
-            "Story": "Strictly, the Potato Fries Sundae is not merely a food but a unique culinary experience that can only be realized within a dream world. In this realm, potato fries never go soft because of cooling down, and the ice cream never melts because of warming up. Cold and heat achieve perfect harmony here.<br><br><i>\"Finally, no more upset stomachs.\"</i>",
+            "Story": "",
             "Icon": "408611.png",
             "Pic": "SpriteOutput/ItemIcon/408611.png",
             "Ver": "2.2"
@@ -8959,7 +8952,7 @@ var _item = {
             "Rarity": 3,
             "Name": "Oak Cake Rolls",
             "Desc": "",
-            "Story": "Legend has it that poor inhabitants of border planets would add wood chips to their bread to satiate their hunger. Over time, this practice evolved into a peculiar tradition among aristocrats, symbolizing a \"reverence\" for the humble past.<br>This product features a variety of botanical additives, closely resembling an oak branch in terms of both appearance and composition, and only the most ambitious and determined individuals can consume it.<br><br><i>\"Politicians from the Oak Family take pride in eating it without flinching, for they believe it to be a formidable feat.\"</i>",
+            "Story": "",
             "Icon": "408612.png",
             "Pic": "SpriteOutput/ItemIcon/408612.png",
             "Ver": "2.2"
@@ -11314,7 +11307,7 @@ var _item = {
             "Rarity": 4,
             "Name": "하누 형제",
             "Desc": "모든 꼬마 하누의 작전 완료 시 획득",
-            "Story": "공세를 퍼붓는 잔인한 하누 형제.<br><br><i>「흥, 흥! (로켓 발사기, 준비!)」</i>",
+            "Story": "공세를 퍼붓는 잔인한 하누 형제.<br><br><i>「쳇, 쳇! (로켓 발사기, 준비!)」</i>",
             "Icon": "avatarhead/IconHead_202012.png",
             "Pic": "avatarhead/IconHead_202012.png",
             "Ver": "2.0"

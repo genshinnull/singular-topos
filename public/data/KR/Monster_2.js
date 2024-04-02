@@ -15715,13 +15715,13 @@ var _monster_2 = {
         },
         "Weak": [
             "Phys",
-            "Fire",
+            "Wind",
             "Imaginary"
         ],
         "RESBase": {
             "Fire": 0.2,
             "Ice": 0.2,
-            "Elec": 0.2,
+            "Elec": 0.4,
             "Quantum": 0.2
         },
         "StatusRESBase": 0.2,
@@ -23145,6 +23145,54 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_3003020.png",
         "Csxylic": "SCDreamjoltTroupe/3003020"
     },
+    "300303001": {
+        "_id": 300303001,
+        "Key": "Monster_W3_Figure_02_Config",
+        "Name": "「새장에 갇힌 과거」",
+        "Desc": "좋은꿈 극단에서 죄수로 분장한 엔터테이너. 원래 「조화의 축제」에서 공연해야 하지만 「질서」에 속박되어 「과거」에 관한 연극을 하고 있다. 과거는 불멸의 쇠사슬이다. 평온한 불씨를 켜고 촛불로 감옥의 권신을 부른다",
+        "Stats": {
+            "HP": 12.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 10.0
+        },
+        "Weak": [
+            "Fire",
+            "Elec",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "Skills": [
+            {
+                "Phase": 1,
+                "Skills": [
+                    300303001,
+                    300303002,
+                    300303003,
+                    300303004
+                ]
+            },
+            {
+                "Phase": 0,
+                "Skills": [
+                    300303005,
+                    300303006,
+                    300303007
+                ]
+            }
+        ],
+        "Rank": "Elite",
+        "Camp": 10,
+        "Icon": "mostericon/Monster_3003030.png",
+        "Figure": "monsterfigure/Monster_3003030.png"
+    },
     "300305001": {
         "_id": 300305001,
         "Key": "Monster_W3_Figure_01_Config",
@@ -23202,7 +23250,7 @@ var _monster_2 = {
         "Name": "과거, 현재, 영원히 존재하는 연극",
         "Desc": "좋은꿈 극단의 배우들은 「질서」의 은혜를 받아 법도를 널리 알리는 꼭두각시가 되었다. 그들은 지고의 명령 아래 춤을 추며 낙원을 맞이하는 연극을 펼쳤다",
         "Stats": {
-            "HP": 67.5,
+            "HP": 55.0,
             "ATK": 18.0,
             "DEF": 1.0,
             "SPD": 0.0,
@@ -24682,7 +24730,7 @@ var _monster_2 = {
     "302501001": {
         "_id": 302501001,
         "Key": "Monster_W3_Sunday_00_Config",
-        "Name": "",
+        "Name": "\"Embryo of Philosophy\" Sunday",
         "Desc": "...",
         "Stats": {
             "HP": 60.0,
@@ -39893,7 +39941,7 @@ var _monster_2 = {
         "Desc": "스타피스 컴퍼니 「전략투자부」의 고위 간부. 「10인의 스톤하트」 중 한 명이다. 초석을 통해 「보존」 사도의 권능을 나눠 받았으며, 자신의 몸을 주사위로 삼고 전장에 뛰어들어 극단적인 승리를 만들어 낸다",
         "Stats": {
             "HP": 36.0,
-            "ATK": 21.68676,
+            "ATK": 18.0,
             "DEF": 1.0,
             "SPD": 120.0,
             "Stance": 15.0

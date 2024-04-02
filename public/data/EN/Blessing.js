@@ -1153,7 +1153,7 @@ var _blessing = [
         "Name": "Catastrophic Constellation",
         "Desc": [
             "At the end of a character's turn, their next action is Advanced Forward by <color style='color:#f29e38;'>8.0%</color>.",
-            ""
+            "At the end of a character's turn, their next action is Advanced Forward by <color style='color:#f29e38;'>12.0%</color>."
         ],
         "SimpleDesc": [
             "When a character's turn ends, their action is Advanced Forward.",
@@ -2605,7 +2605,7 @@ var _blessing = [
         ],
         "SimpleDesc": [
             "After a character uses an Ultimate, when a Skill Point is consumed, it is considered as additionally consuming 1 Skill Point. The more Skill Points a character consumes, the higher their CRIT DMG.",
-            "After a character uses an Ultimate, when a Skill Point is consumed or recovered, it is considered as additionally consuming or recovering 1 Skill Point. The more Skill Points a character consumes, the higher their CRIT DMG."
+            "After a character uses an Ultimate, when a Skill Point is consumed or recovered, it is considered as additionally consuming or recovering 1 Skill Point. The more Skill Points a character consumes or recovers, the higher their CRIT DMG."
         ],
         "Effects": []
     },

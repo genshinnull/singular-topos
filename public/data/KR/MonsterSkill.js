@@ -9478,21 +9478,21 @@ var _monsterskill = {
     "302501101": {
         "Key": "Skill01",
         "Name": "Ability 1",
-        "Desc": "",
+        "Desc": "Deals minor Imaginary DMG to a single target.",
         "SP": 10.0,
         "Elem": "Imaginary"
     },
     "302501102": {
         "Key": "Skill02",
         "Name": "Ability 2",
-        "Desc": "",
+        "Desc": "Deals Imaginary DMG to all targets.",
         "SP": 10.0,
         "Elem": "Imaginary"
     },
     "302501103": {
         "Key": "Skill03",
         "Name": "Ability 3",
-        "Desc": "",
+        "Desc": "Makes a single target have a high chance of entering Alien Dream.",
         "SP": 0,
         "EE": [
             23025011
@@ -10022,7 +10022,7 @@ var _monsterskill = {
     },
     "300202001": {
         "Key": "Skill04",
-        "Name": "Hotluck",
+        "Name": "Lottery Warmup",
         "Desc": "단일 아군에게 물리 속성 피해를 가한다",
         "SP": 15.0,
         "Elem": "Phys"
@@ -10035,13 +10035,13 @@ var _monsterskill = {
     },
     "300202003": {
         "Key": "Skill01",
-        "Name": "You Lose!",
+        "Name": "Lost the 50/50!",
         "Desc": "일반 공격으로 인한 치명적인 공격을 받을 시, 아군의 전투 스킬 포인트을 회복시킨다",
         "SP": 0
     },
     "300202004": {
         "Key": "Skill02",
-        "Name": "Guaranteed!",
+        "Name": "Hit the Guarantee!",
         "Desc": "전투 스킬 또는 추가 공격으로 인한 치명적인 공격을 받을 시, 모든 아군의 에너지를 회복시킨다",
         "SP": 0
     },
@@ -10078,8 +10078,8 @@ var _monsterskill = {
     },
     "301204001": {
         "Key": "Skill01",
-        "Name": "",
-        "Desc": "",
+        "Name": "Crowned in Mortal Name",
+        "Desc": "Possesses a single enemy target and applies the Deception's Crown state, dispels the target's control effect and restoring their Toughness.",
         "SP": 0
     },
     "301204002": {
@@ -10090,8 +10090,8 @@ var _monsterskill = {
     },
     "301204003": {
         "Key": "SkillP01",
-        "Name": "",
-        "Desc": "",
+        "Name": "The Authentic Plunges",
+        "Desc": "Enemies in the Deception's Crown state restore HP after being attacked but additionally gain Physical and Fire-Type Weaknesses, and take increased Break DMG. When this target is defeated or Weakness Broken, dispels the Deception's Crown state and defeats Insatiable Vanity.",
         "SP": 0
     },
     "300301101": {
@@ -10627,26 +10627,26 @@ var _monsterskill = {
     "302501104": {
         "Key": "Skill04",
         "Name": "Ability 4",
-        "Desc": "",
+        "Desc": "Enters the Charge state. Uses \"Footloose\" in the next turn.",
         "SP": 0
     },
     "302501105": {
         "Key": "Skill05",
         "Name": "Ability 5",
-        "Desc": "",
+        "Desc": "Makes all Echoes of Faded Dreams that can take action deal Imaginary DMG to a single target. After using an ability, restores Toughness for Echoes of Faded Dreams.",
         "SP": 0,
         "Threat": true
     },
     "302501106": {
         "Key": "Skill052",
         "Name": "Ability 5",
-        "Desc": "",
+        "Desc": "Makes all Echoes of Faded Dreams that can take action deal Imaginary DMG to a single target. After using an ability, restores Toughness for Echoes of Faded Dreams.",
         "SP": 0
     },
     "302501107": {
         "Key": "SkillP02",
         "Name": "Talent 1",
-        "Desc": "",
+        "Desc": "The DMG dealt to the Echoes of Faded Dreams is taken by the Harmonious Choirinstead. When this unit and Echoes of Faded Dreams get Weakness Broken, additionally delays action. For every stack of this unit's Toughness that is broken, applies the Walk in Light state to friendly units.",
         "SP": 0
     },
     "300302001": {
@@ -10902,7 +10902,7 @@ var _monsterskill = {
     "302501201": {
         "Key": "Skill01",
         "Name": "Ability 1",
-        "Desc": "",
+        "Desc": "Deals minor Imaginary DMG to a single target.",
         "SP": 10.0,
         "Elem": "Imaginary",
         "DMG": [
@@ -10912,7 +10912,7 @@ var _monsterskill = {
     "302501202": {
         "Key": "Skill02",
         "Name": "Ability 2",
-        "Desc": "",
+        "Desc": "Deals Imaginary DMG to all targets.",
         "SP": 10.0,
         "Elem": "Imaginary",
         "DMG": [
@@ -10922,7 +10922,7 @@ var _monsterskill = {
     "302501203": {
         "Key": "Skill03",
         "Name": "Ability 3",
-        "Desc": "",
+        "Desc": "Makes a single target have a high chance of entering Alien Dream.",
         "SP": 0,
         "Status": [
             230250105
@@ -10935,19 +10935,19 @@ var _monsterskill = {
     "302501204": {
         "Key": "Skill04",
         "Name": "Ability 4",
-        "Desc": "",
+        "Desc": "Enters the Charge state. Uses \"Footloose\" in the next turn.",
         "SP": 0
     },
     "302501205": {
         "Key": "Skill042",
         "Name": "Ability 8",
-        "Desc": "",
+        "Desc": "Enters the Charge state. Uses \"Stormfall\" in the next turn.",
         "SP": 0
     },
     "302501206": {
         "Key": "Skill05",
         "Name": "Ability 5",
-        "Desc": "",
+        "Desc": "Makes all Echoes of Faded Dreams that can take action deal Imaginary DMG to a single target. After using an ability, restores Toughness for Echoes of Faded Dreams.",
         "SP": 0,
         "Threat": true,
         "DMG": [
@@ -10957,13 +10957,13 @@ var _monsterskill = {
     "302501207": {
         "Key": "Skill052",
         "Name": "Ability 5",
-        "Desc": "",
+        "Desc": "Makes all Echoes of Faded Dreams that can take action deal Imaginary DMG to a single target. After using an ability, restores Toughness for Echoes of Faded Dreams.",
         "SP": 0
     },
     "302501208": {
         "Key": "Skill06",
         "Name": "Ability 6",
-        "Desc": "",
+        "Desc": "Deals Imaginary DMG to all targets, and makes all Echoes of Faded Dreams that can take action deal Imaginary DMG to all targets. After using an ability, restores Toughness for Echoes of Faded Dreams.",
         "SP": 15.0,
         "Elem": "Imaginary",
         "Threat": true,
@@ -10975,7 +10975,7 @@ var _monsterskill = {
     "302501209": {
         "Key": "Skill07",
         "Name": "Ability 7",
-        "Desc": "",
+        "Desc": "Enters the Thus Does Radiance Bask State, gains a Shield, increases the DMG dealt, decreases the DMG taken, and makes Toughness immune to reduction.",
         "SP": 0
     },
     "302501210": {
@@ -10987,13 +10987,13 @@ var _monsterskill = {
     "302501211": {
         "Key": "Skill09",
         "Name": "Ability 9",
-        "Desc": "",
+        "Desc": "Enters the Charge state. After 7 turns, uses \"Primordial Promise.\"",
         "SP": 0
     },
     "302501212": {
         "Key": "Skill10",
         "Name": "Ability 10",
-        "Desc": "",
+        "Desc": "Deals massive Imaginary DMG to all targets. This DMG application ignores 100% of the targets' DEF.",
         "SP": 15.0,
         "Elem": "Imaginary",
         "Threat": true,
@@ -11011,7 +11011,7 @@ var _monsterskill = {
     "302501214": {
         "Key": "SkillP02",
         "Name": "Talent 1",
-        "Desc": "",
+        "Desc": "The DMG dealt to the Echoes of Faded Dreams is taken by the Harmonious Choirinstead. When this unit and Echoes of Faded Dreams get Weakness Broken, additionally delays action. For every stack of this unit's Toughness that is broken, applies the Walk in Light state to friendly units.",
         "SP": 0,
         "DMG": [
             3.3
@@ -11020,25 +11020,25 @@ var _monsterskill = {
     },
     "300401002": {
         "Key": "Skill01",
-        "Name": "Rise, By Divine Grace",
+        "Name": "Appeal, Singular Grace",
         "Desc": "전투 진입 시, 아군 1명을 선택하여 [악장]으로 만든다. 매턴마다 재행동할 수 있으며, [악장]의 속도를 소폭 증가시킨다. 목표의 약점이 격파되면 행동 게이지가 감소하며, 「질서의 꼭두각시」 1기를 다시 선택하여 [악장]으로 만든다. 만약 이때 모든 「질서의 꼭두각시」가 약점 격파 상태일 시, 자신에게 피해를 가하고 추가로 모든 「질서의 꼭두각시」의 행동 게이지가 감소하며, 해당 목표가 받는 피해가 증가한다. 임의의 「질서의 꼭두각시」가 약점 격파 상태에서 회복될 시, [악장]으로 다시 선택된다",
         "SP": 0
     },
     "300401004": {
         "Key": "Skill02",
-        "Name": "Rise, Heed Thy Command",
+        "Name": "Enact, Heed Thy Command",
         "Desc": "행동 게이지에 [선계]가 추가된다. [선계]가 행동할 때마다 필드 위 모든 「질서의 꼭두각시」의 제어류 디버프 상태와 약점 격파 상태가 해제되고, 「축제에 취한 현재」가 즉시 행동하며, [오직 음률을 위해 춤을 바치리]를 발동한다. 약점이 격파된 「질서의 꼭두각시」가 1기 있을 때마다 [선계]의 행동 게이지가 소폭 감소한다",
         "SP": 0
     },
     "300401003": {
         "Key": "Skill03",
-        "Name": "Fall, By the People's Voice",
+        "Name": "Decree, Unified with Divine",
         "Desc": "모든 「질서의 꼭두각시」가 [악장]이 된다. 매턴마다 재행동할 수 있으며, [악장]의 속도를 소폭 증가시킨다. 목표의 약점이 격파되면 행동 게이지가 감소한다. 만약 이때 모든 「질서의 꼭두각시」가 약점 격파 상태일 시, 자신에게 피해를 가하고 추가로 모든 「질서의 꼭두각시」의 행동 게이지가 감소하며, 해당 목표가 받는 피해가 증가한다. 「질서의 꼭두각시」가 약점 격파 상태에서 회복될 시, [악장]으로 다시 선택된다",
         "SP": 0
     },
     "300401001": {
         "Key": "Skill04",
-        "Name": "Unify, Become One",
+        "Name": "Hearing, Together As One",
         "Desc": "이번 전투에서 「과거, 현재, 영원히 존재하는 연극」과 모든 「질서의 꼭두각시」는 HP가 공유된다",
         "SP": 0
     },
@@ -11099,14 +11099,75 @@ var _monsterskill = {
     },
     "300401005": {
         "Key": "Skill05",
-        "Name": "",
-        "Desc": "",
+        "Name": "Dance for the Unity",
+        "Desc": "High chance of inflicting <u>Carousal of Wantonness</u> or <u>Carousal of Revelry</u> to all targets with a high chance of inflicting the Alien Dream state on all targets, dealing massive Physical DMG.",
         "SP": 0,
         "Threat": true,
         "EE": [
             23003051,
             23003052
         ]
+    },
+    "200402401": {
+        "Key": "Skill01",
+        "Name": "",
+        "Desc": "",
+        "SP": 10.0,
+        "Elem": "Ice"
+    },
+    "200402402": {
+        "Key": "Skill02",
+        "Name": "Swallow Return",
+        "Desc": "",
+        "SP": 10.0
+    },
+    "200402403": {
+        "Key": "Skill03",
+        "Name": "Ironthorn",
+        "Desc": "Deals Ice DMG to a single target, with a high chance to Freeze the target.",
+        "SP": 15.0,
+        "Elem": "Ice"
+    },
+    "200402404": {
+        "Key": "Skill04",
+        "Name": "Ballad of Formation Breaker",
+        "Desc": "Deals Ice DMG to a single target and units adjacent to the target.",
+        "SP": 10.0,
+        "Elem": "Ice"
+    },
+    "200402405": {
+        "Key": "Skill05",
+        "Name": "Qi Advance",
+        "Desc": "Enters the Charge state. Cast Cascading Laceration on all targets in the next action.",
+        "SP": 10.0
+    },
+    "200402406": {
+        "Key": "Skill06",
+        "Name": "Cascading Laceration",
+        "Desc": "Deals massive Ice DMG to all targets.",
+        "SP": 10.0,
+        "Elem": "Ice",
+        "Threat": true
+    },
+    "200402407": {
+        "Key": "Skill07",
+        "Name": "Qi Converge",
+        "Desc": "Locks on to a single target. After 2 turns, use Aethereal Dreamflux on the target.",
+        "SP": 0
+    },
+    "200402408": {
+        "Key": "Skill08",
+        "Name": "Aethereal Dreamflux",
+        "Desc": "Continuously deals Ice DMG to a target. After using this ability, additionally deals DMG for a number of times equal to the number of Flying Swords on the field. After using this ability, remove all Flying Swords on the field.",
+        "SP": 15.0,
+        "Elem": "Ice",
+        "Threat": true
+    },
+    "200402409": {
+        "Key": "SkillP01",
+        "Name": "",
+        "Desc": "",
+        "SP": 15.0
     },
     "100402701": {
         "Key": "Skill01",
@@ -11173,67 +11234,6 @@ var _monsterskill = {
         "Name": "",
         "Desc": "",
         "SP": 0
-    },
-    "200402401": {
-        "Key": "Skill01",
-        "Name": "",
-        "Desc": "",
-        "SP": 10.0,
-        "Elem": "Ice"
-    },
-    "200402402": {
-        "Key": "Skill02",
-        "Name": "",
-        "Desc": "",
-        "SP": 10.0
-    },
-    "200402403": {
-        "Key": "Skill03",
-        "Name": "",
-        "Desc": "",
-        "SP": 15.0,
-        "Elem": "Ice"
-    },
-    "200402404": {
-        "Key": "Skill04",
-        "Name": "",
-        "Desc": "",
-        "SP": 10.0,
-        "Elem": "Ice"
-    },
-    "200402405": {
-        "Key": "Skill05",
-        "Name": "",
-        "Desc": "",
-        "SP": 10.0
-    },
-    "200402406": {
-        "Key": "Skill06",
-        "Name": "",
-        "Desc": "",
-        "SP": 10.0,
-        "Elem": "Ice",
-        "Threat": true
-    },
-    "200402407": {
-        "Key": "Skill07",
-        "Name": "",
-        "Desc": "",
-        "SP": 0
-    },
-    "200402408": {
-        "Key": "Skill08",
-        "Name": "",
-        "Desc": "",
-        "SP": 15.0,
-        "Elem": "Ice",
-        "Threat": true
-    },
-    "200402409": {
-        "Key": "SkillP01",
-        "Name": "",
-        "Desc": "",
-        "SP": 15.0
     },
     "104201": {
         "Name": "Yunlai Swordsmanship",

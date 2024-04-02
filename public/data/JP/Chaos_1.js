@@ -6,7 +6,7 @@ var _chaos = [
         "Name": "弦ならぬ音",
         "Buff": {
             "Name": "記憶の乱流",
-            "Desc": "各ウェーブまたはラウンド開始時、プーマンを1体フィールドに召喚する。プーマンは弱点撃破された後に倒される。<br>プーマンが倒された後、攻撃者の行動順を<color style='color:#f29e38;'> 100.0% </color>早め、味方全体に「記憶の印」を付与する。「記憶の印」1層につき、攻撃力+<color style='color:#f29e38;'> 20.0% </color>、撃破特効+<color style='color:#f29e38;'> 30.0% </color>、最大で<color style='color:#f29e38;'> 4.0 </color>層累積できる。",
+            "Desc": "各ウェーブまたはラウンド開始時、プーマンを1体フィールドに召喚する。プーマンは弱点撃破された後に倒される。<br>プーマンが倒された後、攻撃者の行動順を<color style='color:#f29e38;'> 100.0% </color>早め、味方全体に「記憶の印」を付与する。「記憶の印」1層につき、攻撃力+<color style='color:#f29e38;'> 20.0% </color>、撃破特効+<color style='color:#f29e38;'> 30.0% </color>、最大で<color style='color:#f29e38;'> 5.0 </color>層累積できる。",
             "Extra": [
                 {
                     "Name": "This Trotter only has 2 weakness elements: the <b>recommended elements</b> of each chamber."
@@ -1079,7 +1079,7 @@ var _chaos = [
                                     "ID": 3012040,
                                     "HP": 41124,
                                     "SPD": 198,
-                                    "Stance": 1
+                                    "Stance": 3
                                 },
                                 {
                                     "ID": 2013020,
@@ -1097,7 +1097,7 @@ var _chaos = [
                                     "ID": 3012040,
                                     "HP": 41124,
                                     "SPD": 198,
-                                    "Stance": 1
+                                    "Stance": 3
                                 }
                             ],
                             [
@@ -1204,7 +1204,7 @@ var _chaos = [
                             [
                                 {
                                     "ID": 3004010,
-                                    "HP": 1508362,
+                                    "HP": 1382665,
                                     "HPCount": 2,
                                     "SPD": 0,
                                     "Stance": 0
@@ -1212,19 +1212,19 @@ var _chaos = [
                                 {
                                     "ID": 3003051,
                                     "HP": 502787,
-                                    "SPD": 158,
+                                    "SPD": 145,
                                     "Stance": 7
                                 },
                                 {
                                     "ID": 3003041,
                                     "HP": 502787,
-                                    "SPD": 132,
+                                    "SPD": 119,
                                     "Stance": 8
                                 },
                                 {
                                     "ID": 3003031,
                                     "HP": 502787,
-                                    "SPD": 132,
+                                    "SPD": 119,
                                     "Stance": 7
                                 }
                             ]
@@ -7186,7 +7186,7 @@ var _monster = {
             "Fire"
         ],
         "3": 1,
-        "4": ""
+        "4": "記憶域ミーム「満足なき虚栄心」"
     },
     "3012020": {
         "1": "monsterfigure/Monster_3012020.png",

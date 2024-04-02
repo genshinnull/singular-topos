@@ -1613,7 +1613,7 @@ var _item = {
     "221005": {
         "_id": 221005,
         "Rarity": 4,
-        "Name": "開拓伝説～星間旅行スゴロク～",
+        "Name": "星間旅行",
         "Desc": "スマホ壁紙。獲得後、スマホの機能から変更できる",
         "Story": "<i>「『開拓』は止まらない」</i><br><i>「輝ける群星に向かって進もう！」</i>",
         "Icon": "221005.png",
@@ -1795,7 +1795,7 @@ var _item = {
         "Icon": "chatbubble/220005.png",
         "Pic": "chatbubble/220005.png",
         "Src": [
-            "Obtained from the <i>Clockie: Dreamjoy Memoir</i> event"
+            "Chat Box obtained from the \"Dreamjoy Memoir\" event"
         ]
     },
     "402017": {

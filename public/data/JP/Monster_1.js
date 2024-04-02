@@ -1576,8 +1576,8 @@ var _monster = {
     "1004027": {
         "_id": 1004027,
         "Key": "Monster_W1_Gepard_01_Config",
-        "Name": "",
-        "Desc": "",
+        "Name": "ジェパード",
+        "Desc": "シルバーメインの戍衛官。<br>ジェパードは麾下の兵士が集中攻撃を仕掛けるよう命令する。同時に、兵士に攻撃を1回無効化できるバリアを付与する。",
         "Stats": {
             "HP": 11.0,
             "ATK": 18.0,
@@ -3389,7 +3389,7 @@ var _monster = {
         "_id": 1022010,
         "Key": "Monster_W1_Soldier01_02_Config",
         "Name": "{RUBY_B#えいとう}永冬{RUBY_E#}の{RUBY_B#さいえい}災影{RUBY_E#}",
-        "Desc": "寒波が訪れた後、裂界を彷徨う影。それは歪んだ形でシルバーメインの外見を模倣し、甲冑はベロブルグの戦士と変わりないが、頭は目鼻立ちのない氷でできている。<br>戦闘中、永冬の災影は氷の斧を振るい、敵の行動を緩める。",
+        "Desc": "寒波が訪れた後、裂界を彷徨う影。それは歪んだ形でシルバーメインの外見を模倣し、甲冑はベロブルグの戦士と変わりないが、頭は目鼻立ちのない氷でできている。<br>戦闘中、永冬の災影は氷の斧を振るい、敵の行動を遅らせる。",
         "Stats": {
             "HP": 1.5,
             "ATK": 18.0,
@@ -4505,8 +4505,8 @@ var _monster = {
     "2004024": {
         "_id": 2004024,
         "Key": "Monster_W2_Yanqing_03_Config",
-        "Name": "",
-        "Desc": "",
+        "Name": "雲騎驍衛・彦卿",
+        "Desc": "コードが影響を受けた後の正常な投影。将軍景元の護衛であり、まだ総角の歳に過ぎない剣の天才。",
         "Stats": {
             "HP": 10.0,
             "ATK": 18.0,
@@ -6930,7 +6930,7 @@ var _monster = {
             "HP": 12.0,
             "ATK": 18.0,
             "DEF": 1.0,
-            "SPD": 100.0,
+            "SPD": 90.0,
             "Stance": 7.0
         },
         "Weak": [
@@ -7027,7 +7027,7 @@ var _monster = {
             "HP": 12.0,
             "ATK": 18.0,
             "DEF": 1.0,
-            "SPD": 100.0,
+            "SPD": 90.0,
             "Stance": 8.0
         },
         "Weak": [
@@ -7124,7 +7124,7 @@ var _monster = {
             "HP": 12.0,
             "ATK": 18.0,
             "DEF": 1.0,
-            "SPD": 120.0,
+            "SPD": 110.0,
             "Stance": 7.0
         },
         "Weak": [
@@ -7169,7 +7169,7 @@ var _monster = {
         "Name": "過去、今、そして永遠に在る演目",
         "Desc": "スウィート・ドリーム劇団の役者たちは「秩序」の恩典を受け、掟を宣明する傀儡となった。彼らは至高なる戒めのもと、楽園を迎える演目を披露する。",
         "Stats": {
-            "HP": 36.0,
+            "HP": 33.0,
             "ATK": 18.0,
             "DEF": 1.0,
             "SPD": 0.0,
@@ -7430,14 +7430,14 @@ var _monster = {
     "3012040": {
         "_id": 3012040,
         "Key": "Monster_W3_Ghost_00_Config",
-        "Name": "",
+        "Name": "記憶域ミーム「満足なき虚栄心」",
         "Desc": "",
         "Stats": {
             "HP": 1.25,
             "ATK": 18.0,
             "DEF": 1.0,
             "SPD": 150.0,
-            "Stance": 1.0
+            "Stance": 3.0
         },
         "Weak": [
             "Phys",
@@ -8029,7 +8029,7 @@ var _monster = {
             "ATK": 18.0,
             "DEF": 1.0,
             "SPD": 144.0,
-            "Stance": 2.0
+            "Stance": 3.0
         },
         "Weak": [
             "Elec",
@@ -13227,6 +13227,7 @@ var _monsterlist = [
     300302003,
     3003021,
     3003022,
+    300303001,
     3003031,
     3003041,
     300305001,
@@ -14272,12 +14273,6 @@ var _status = {
         "Desc": "被ダメージ+<color style='color:#f29e38;'> [MDF_DamageTakenUpRatio_PerLayer] </color>、この効果はサムが弱点撃破状態から回復した時に解除される。",
         "Type": "Debuff"
     },
-    "230250105": {
-        "Name": "異夢",
-        "Modifier": "MCommon_CTRL_Sleep",
-        "Desc": "行動不能。ターンが回って来るたび少量のHPとEPを回復する。攻撃を受けると被ダメージが大幅にアップし、その後【異夢】状態が解除される。",
-        "Type": "Debuff"
-    },
     "280010301": {
         "Name": "攻撃力アップ",
         "Modifier": "Monster_XP_Minion03_00_Attack",
@@ -14297,7 +14292,7 @@ var _status = {
         "CanNotDispel": true
     },
     "280020701": {
-        "Name": "SpriteOutput/BuffIcon/Buff_RitaC4CDAttack.png",
+        "Name": "な…治してあげる",
         "Modifier": "MMonster_XP_Minion04_03_Introduce",
         "Desc": "「豊穣プーマン」以外の敵が味方の攻撃を受けた後、自身の残りHPを消費して、攻撃を受けた敵のHPを回復する。",
         "CanNotDispel": true
@@ -14512,6 +14507,12 @@ var _status = {
         "Name": "強烈震とう",
         "Modifier": "MCommon_Shake",
         "Desc": "行動が後れ、一定ターンの間行動不能。",
+        "Type": "Debuff"
+    },
+    "230250105": {
+        "Name": "異夢",
+        "Modifier": "MCommon_CTRL_Sleep",
+        "Desc": "行動不能。ターンが回って来るたび少量のHPとEPを回復する。攻撃を受けると被ダメージが大幅にアップし、その後【異夢】状態が解除される。",
         "Type": "Debuff"
     }
 }

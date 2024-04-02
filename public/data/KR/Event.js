@@ -185,7 +185,7 @@ var _event = [
         "_id": 50013,
         "Icon": "SpriteOutput/UI/Quest/ExpeditionAboutBoothill/ImgExpeditionAboutBoothillBanner.png",
         "Name": "부트힐에 관한 모든 것…",
-        "Desc": "관리과 연구원 지드가 우주정거장을 돌아다니며 당신을 찾고 있다. 그녀는 기밀 사항을 알려주며 이 모든 이야기는 어느 시끌벅적한 「우주 카우보이」부터 시작된다고 하는데……",
+        "Desc": "관리과 연구원 지드가 우주정거장을 돌아다니며 당신을 찾고 있다. 그녀는 기밀 사항을 알려주며 이 모든 이야기는 어느 소란스러운 「우주 카우보이」부터 시작된다고 하는데……",
         "Story": "◆ Introduction ◆<br>◆ The researchers at the space station have brought in several assignments from the IPC and handed them over to you. It seems that all of this is related to a certain rambunctious \"interstellar cowboy\"...<br><br>◆ Event Rules ◆<br>◆ When the event begins, 24 assignments will be released. Up to 4 assignments can be accepted at a time.<br>◆ Each assignment requires at least two characters to complete. Assignments will be given ratings in the following descending order: S, A, or B, based on the assignment's rating. Using recommended Paths or higher-level characters can increase the assignment's rating and earn additional bonus rewards.<br>◆ Event assignments do not count toward the regular assignment limit or use up characters from regular assignments. Trailblazers can assign 1 Friend's Support Character to each event assignment.<br><br>◆ Event Rewards ◆<br>◆ During the event, Trailblazers can obtain rewards by assigning characters to complete the event assignments.",
         "Reward": [
             1,
@@ -1795,7 +1795,7 @@ var _item = {
         "Icon": "chatbubble/220005.png",
         "Pic": "chatbubble/220005.png",
         "Src": [
-            "Obtained from the <i>Clockie: Dreamjoy Memoir</i> event"
+            "Chat Box obtained from the \"Dreamjoy Memoir\" event"
         ]
     },
     "402017": {

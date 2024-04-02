@@ -6554,7 +6554,7 @@ var _achievement = [
         "Ver": 2.2,
         "Series": 4,
         "Name": "饱和式轰炸",
-        "Desc": "在一次《小小哈努行动》中一次性击杀5.0个敌人",
+        "Desc": "在一次《小小哈努行动》中一次性击败5.0个石头老板的爪牙",
         "Reward": 5
     },
     {
@@ -6570,7 +6570,7 @@ var _achievement = [
         "Ver": 2.2,
         "Series": 8,
         "Name": "AA制",
-        "Desc": "让波提欧和砂金抢着买单<br><color style='color:#8790ab;'>※在同一场战斗中触发砂金「战技•一」语音与波提欧「角色回合•优势」语音</color>",
+        "Desc": "让波提欧和砂金抢着买单<br><color style='color:#8790ab;'>※在同一场战斗中触发砂金「战技•一」语音与波提欧「战斗开始•弱点击破」语音</color>",
         "Reward": 5
     },
     {

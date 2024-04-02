@@ -1153,7 +1153,7 @@ var _blessing = [
         "Name": "위태로운 천봉성",
         "Desc": [
             "캐릭터 턴 종료 시 행동 게이지가 <color style='color:#f29e38;'>8.0%</color> 증가한다",
-            ""
+            "캐릭터 턴 종료 시 행동 게이지가 <color style='color:#f29e38;'>12.0%</color> 증가한다"
         ],
         "SimpleDesc": [
             "캐릭터 턴 종료 시 행동 게이지가 증가한다",

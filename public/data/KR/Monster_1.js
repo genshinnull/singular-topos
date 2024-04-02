@@ -6930,7 +6930,7 @@ var _monster = {
             "HP": 12.0,
             "ATK": 18.0,
             "DEF": 1.0,
-            "SPD": 100.0,
+            "SPD": 90.0,
             "Stance": 7.0
         },
         "Weak": [
@@ -7027,7 +7027,7 @@ var _monster = {
             "HP": 12.0,
             "ATK": 18.0,
             "DEF": 1.0,
-            "SPD": 100.0,
+            "SPD": 90.0,
             "Stance": 8.0
         },
         "Weak": [
@@ -7124,7 +7124,7 @@ var _monster = {
             "HP": 12.0,
             "ATK": 18.0,
             "DEF": 1.0,
-            "SPD": 120.0,
+            "SPD": 110.0,
             "Stance": 7.0
         },
         "Weak": [
@@ -7169,7 +7169,7 @@ var _monster = {
         "Name": "과거, 현재, 영원히 존재하는 연극",
         "Desc": "좋은꿈 극단의 배우들은 「질서」의 은혜를 받아 법도를 널리 알리는 꼭두각시가 되었다. 그들은 지고의 명령 아래 춤을 추며 낙원을 맞이하는 연극을 펼쳤다",
         "Stats": {
-            "HP": 36.0,
+            "HP": 33.0,
             "ATK": 18.0,
             "DEF": 1.0,
             "SPD": 0.0,
@@ -7430,14 +7430,14 @@ var _monster = {
     "3012040": {
         "_id": 3012040,
         "Key": "Monster_W3_Ghost_00_Config",
-        "Name": "",
+        "Name": "Memory Zone Meme \"Insatiable Vanity\"",
         "Desc": "",
         "Stats": {
             "HP": 1.25,
             "ATK": 18.0,
             "DEF": 1.0,
             "SPD": 150.0,
-            "Stance": 1.0
+            "Stance": 3.0
         },
         "Weak": [
             "Phys",
@@ -8029,7 +8029,7 @@ var _monster = {
             "ATK": 18.0,
             "DEF": 1.0,
             "SPD": 144.0,
-            "Stance": 2.0
+            "Stance": 3.0
         },
         "Weak": [
             "Elec",
@@ -13227,6 +13227,7 @@ var _monsterlist = [
     300302003,
     3003021,
     3003022,
+    300303001,
     3003031,
     3003041,
     300305001,
@@ -14272,12 +14273,6 @@ var _status = {
         "Desc": "받는 피해가 <color style='color:#f29e38;'>[MDF_DamageTakenUpRatio_PerLayer]</color> 증가한다. 해당 효과는 샘이 약점 격파 상태에서 회복될 때 사라진다",
         "Type": "Debuff"
     },
-    "230250105": {
-        "Name": "이상한 꿈",
-        "Modifier": "MCommon_CTRL_Sleep",
-        "Desc": "행동할 수 없다. 턴마다 소량의 HP와 에너지를 회복한다. 피격 시 받는 피해가 대폭 증가하고 [이상한 꿈] 상태가 해제된다",
-        "Type": "Debuff"
-    },
     "280010301": {
         "Name": "공격력 증가",
         "Modifier": "Monster_XP_Minion03_00_Attack",
@@ -14297,7 +14292,7 @@ var _status = {
         "CanNotDispel": true
     },
     "280020701": {
-        "Name": "SpriteOutput/BuffIcon/Buff_RitaC4CDAttack.png",
+        "Name": "치… 치료해줄게",
         "Modifier": "MMonster_XP_Minion04_03_Introduce",
         "Desc": "[풍요 저금통]은 동료가 아군의 공격을 받은 후 자신의 현재 HP를 소모해 공격받은 적의 HP를 회복한다",
         "CanNotDispel": true
@@ -14512,6 +14507,12 @@ var _status = {
         "Name": "강렬한 진탕",
         "Modifier": "MCommon_Shake",
         "Desc": "행동 게이지가 감소하고, 일정 턴 동안 행동할 수 없다",
+        "Type": "Debuff"
+    },
+    "230250105": {
+        "Name": "이상한 꿈",
+        "Modifier": "MCommon_CTRL_Sleep",
+        "Desc": "행동할 수 없다. 턴마다 소량의 HP와 에너지를 회복한다. 피격 시 받는 피해가 대폭 증가하고 [이상한 꿈] 상태가 해제된다",
         "Type": "Debuff"
     }
 }

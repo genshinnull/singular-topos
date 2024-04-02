@@ -1153,7 +1153,7 @@ var _blessing = [
         "Name": "天棓步危",
         "Desc": [
             "角色回合结束时，行动提前<color style='color:#f29e38;'> 8.0% </color>。",
-            ""
+            "角色回合结束时，行动提前<color style='color:#f29e38;'> 12.0% </color>。"
         ],
         "SimpleDesc": [
             "角色回合结束时，行动提前。",

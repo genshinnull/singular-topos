@@ -9478,21 +9478,21 @@ var _monsterskill = {
     "302501101": {
         "Key": "Skill01",
         "Name": "Ability 1",
-        "Desc": "",
+        "Desc": "Deals minor Imaginary DMG to a single target.",
         "SP": 10.0,
         "Elem": "Imaginary"
     },
     "302501102": {
         "Key": "Skill02",
         "Name": "Ability 2",
-        "Desc": "",
+        "Desc": "Deals Imaginary DMG to all targets.",
         "SP": 10.0,
         "Elem": "Imaginary"
     },
     "302501103": {
         "Key": "Skill03",
         "Name": "Ability 3",
-        "Desc": "",
+        "Desc": "Makes a single target have a high chance of entering Alien Dream.",
         "SP": 0,
         "EE": [
             23025011
@@ -9953,7 +9953,7 @@ var _monsterskill = {
     "300305001": {
         "Key": "Skill01",
         "Name": "Precious Blood Shed For You",
-        "Desc": "指定する味方1体を高確率で【盲目の宴】または【宴の罪】状態にする。",
+        "Desc": "指定する味方1体を高確率で【<u>盲目の宴</u>】または【<u>宴の罪</u>】状態にする。",
         "SP": 5.0,
         "Elem": "Wind",
         "EE": [
@@ -9964,7 +9964,7 @@ var _monsterskill = {
     "300305002": {
         "Key": "Skill02",
         "Name": "Feast That Is Set For You",
-        "Desc": "指定する味方全員を高確率で【宴荒らしの罪】または【宴の罪】状態にする。",
+        "Desc": "指定する味方全員を高確率で【<u>宴荒らしの罪</u>】または【<u>宴の罪</u>】状態にする。",
         "SP": 10.0,
         "Elem": "Wind",
         "EE": [
@@ -9982,7 +9982,7 @@ var _monsterskill = {
     "300305004": {
         "Key": "Skill04",
         "Name": "A Cup Runneth Over For You",
-        "Desc": "チャージ状態になり、味方全員を高確率で【宴荒らしの罪】または【宴の罪】状態にする。次の行動で【君がため一切の罪をすすぐ】を発動する。",
+        "Desc": "チャージ状態になり、味方全員を高確率で【<u>宴荒らしの罪</u>】または【<u>宴の罪</u>】状態にする。次の行動で【君がため一切の罪をすすぐ】を発動する。",
         "SP": 10.0,
         "Elem": "Wind",
         "EE": [
@@ -10022,7 +10022,7 @@ var _monsterskill = {
     },
     "300202001": {
         "Key": "Skill04",
-        "Name": "Hotluck",
+        "Name": "Lottery Warmup",
         "Desc": "味方単体に物理ダメージを与える。",
         "SP": 15.0,
         "Elem": "Phys"
@@ -10035,13 +10035,13 @@ var _monsterskill = {
     },
     "300202003": {
         "Key": "Skill01",
-        "Name": "You Lose!",
+        "Name": "Lost the 50/50!",
         "Desc": "通常攻撃で致命攻撃を受けた時、味方のSPを回復する。",
         "SP": 0
     },
     "300202004": {
         "Key": "Skill02",
-        "Name": "Guaranteed!",
+        "Name": "Hit the Guarantee!",
         "Desc": "戦闘スキルまたは追加攻撃で致命攻撃を受けた時、味方全体のEPを回復する。",
         "SP": 0
     },
@@ -10078,8 +10078,8 @@ var _monsterskill = {
     },
     "301204001": {
         "Key": "Skill01",
-        "Name": "",
-        "Desc": "",
+        "Name": "Crowned in Mortal Name",
+        "Desc": "Possesses a single enemy target and applies the Deception's Crown state, dispels the target's control effect and restoring their Toughness.",
         "SP": 0
     },
     "301204002": {
@@ -10090,8 +10090,8 @@ var _monsterskill = {
     },
     "301204003": {
         "Key": "SkillP01",
-        "Name": "",
-        "Desc": "",
+        "Name": "The Authentic Plunges",
+        "Desc": "Enemies in the Deception's Crown state restore HP after being attacked but additionally gain Physical and Fire-Type Weaknesses, and take increased Break DMG. When this target is defeated or Weakness Broken, dispels the Deception's Crown state and defeats Insatiable Vanity.",
         "SP": 0
     },
     "300301101": {
@@ -10564,7 +10564,7 @@ var _monsterskill = {
     "300305101": {
         "Key": "Skill01",
         "Name": "Precious Blood Shed For You",
-        "Desc": "指定する味方1体を高確率で【盲目の宴】または【宴の罪】状態にする。",
+        "Desc": "指定する味方1体を高確率で【<u>盲目の宴</u>】または【<u>宴の罪</u>】状態にする。",
         "SP": 5.0,
         "Elem": "Wind",
         "EE": [
@@ -10575,7 +10575,7 @@ var _monsterskill = {
     "300305102": {
         "Key": "Skill02",
         "Name": "Feast That Is Set For You",
-        "Desc": "指定する味方全員を高確率で【宴荒らしの罪】または【宴の罪】状態にする。",
+        "Desc": "指定する味方全員を高確率で【<u>宴荒らしの罪</u>】または【<u>宴の罪</u>】状態にする。",
         "SP": 10.0,
         "Elem": "Wind",
         "EE": [
@@ -10593,7 +10593,7 @@ var _monsterskill = {
     "300305104": {
         "Key": "Skill04",
         "Name": "A Cup Runneth Over For You",
-        "Desc": "チャージ状態になり、味方全員を高確率で【宴荒らしの罪】または【宴の罪】状態にする。次の行動で【君がため一切の罪をすすぐ】を発動する。",
+        "Desc": "チャージ状態になり、味方全員を高確率で【<u>宴荒らしの罪</u>】または【<u>宴の罪</u>】状態にする。次の行動で【君がため一切の罪をすすぐ】を発動する。",
         "SP": 10.0,
         "Elem": "Wind",
         "EE": [
@@ -10627,26 +10627,26 @@ var _monsterskill = {
     "302501104": {
         "Key": "Skill04",
         "Name": "Ability 4",
-        "Desc": "",
+        "Desc": "Enters the Charge state. Uses \"Footloose\" in the next turn.",
         "SP": 0
     },
     "302501105": {
         "Key": "Skill05",
         "Name": "Ability 5",
-        "Desc": "",
+        "Desc": "Makes all Echoes of Faded Dreams that can take action deal Imaginary DMG to a single target. After using an ability, restores Toughness for Echoes of Faded Dreams.",
         "SP": 0,
         "Threat": true
     },
     "302501106": {
         "Key": "Skill052",
         "Name": "Ability 5",
-        "Desc": "",
+        "Desc": "Makes all Echoes of Faded Dreams that can take action deal Imaginary DMG to a single target. After using an ability, restores Toughness for Echoes of Faded Dreams.",
         "SP": 0
     },
     "302501107": {
         "Key": "SkillP02",
         "Name": "Talent 1",
-        "Desc": "",
+        "Desc": "The DMG dealt to the Echoes of Faded Dreams is taken by the Harmonious Choirinstead. When this unit and Echoes of Faded Dreams get Weakness Broken, additionally delays action. For every stack of this unit's Toughness that is broken, applies the Walk in Light state to friendly units.",
         "SP": 0
     },
     "300302001": {
@@ -10902,7 +10902,7 @@ var _monsterskill = {
     "302501201": {
         "Key": "Skill01",
         "Name": "Ability 1",
-        "Desc": "",
+        "Desc": "Deals minor Imaginary DMG to a single target.",
         "SP": 10.0,
         "Elem": "Imaginary",
         "DMG": [
@@ -10912,7 +10912,7 @@ var _monsterskill = {
     "302501202": {
         "Key": "Skill02",
         "Name": "Ability 2",
-        "Desc": "",
+        "Desc": "Deals Imaginary DMG to all targets.",
         "SP": 10.0,
         "Elem": "Imaginary",
         "DMG": [
@@ -10922,7 +10922,7 @@ var _monsterskill = {
     "302501203": {
         "Key": "Skill03",
         "Name": "Ability 3",
-        "Desc": "",
+        "Desc": "Makes a single target have a high chance of entering Alien Dream.",
         "SP": 0,
         "Status": [
             230250105
@@ -10935,19 +10935,19 @@ var _monsterskill = {
     "302501204": {
         "Key": "Skill04",
         "Name": "Ability 4",
-        "Desc": "",
+        "Desc": "Enters the Charge state. Uses \"Footloose\" in the next turn.",
         "SP": 0
     },
     "302501205": {
         "Key": "Skill042",
         "Name": "Ability 8",
-        "Desc": "",
+        "Desc": "Enters the Charge state. Uses \"Stormfall\" in the next turn.",
         "SP": 0
     },
     "302501206": {
         "Key": "Skill05",
         "Name": "Ability 5",
-        "Desc": "",
+        "Desc": "Makes all Echoes of Faded Dreams that can take action deal Imaginary DMG to a single target. After using an ability, restores Toughness for Echoes of Faded Dreams.",
         "SP": 0,
         "Threat": true,
         "DMG": [
@@ -10957,13 +10957,13 @@ var _monsterskill = {
     "302501207": {
         "Key": "Skill052",
         "Name": "Ability 5",
-        "Desc": "",
+        "Desc": "Makes all Echoes of Faded Dreams that can take action deal Imaginary DMG to a single target. After using an ability, restores Toughness for Echoes of Faded Dreams.",
         "SP": 0
     },
     "302501208": {
         "Key": "Skill06",
         "Name": "Ability 6",
-        "Desc": "",
+        "Desc": "Deals Imaginary DMG to all targets, and makes all Echoes of Faded Dreams that can take action deal Imaginary DMG to all targets. After using an ability, restores Toughness for Echoes of Faded Dreams.",
         "SP": 15.0,
         "Elem": "Imaginary",
         "Threat": true,
@@ -10975,7 +10975,7 @@ var _monsterskill = {
     "302501209": {
         "Key": "Skill07",
         "Name": "Ability 7",
-        "Desc": "",
+        "Desc": "Enters the Thus Does Radiance Bask State, gains a Shield, increases the DMG dealt, decreases the DMG taken, and makes Toughness immune to reduction.",
         "SP": 0
     },
     "302501210": {
@@ -10987,13 +10987,13 @@ var _monsterskill = {
     "302501211": {
         "Key": "Skill09",
         "Name": "Ability 9",
-        "Desc": "",
+        "Desc": "Enters the Charge state. After 7 turns, uses \"Primordial Promise.\"",
         "SP": 0
     },
     "302501212": {
         "Key": "Skill10",
         "Name": "Ability 10",
-        "Desc": "",
+        "Desc": "Deals massive Imaginary DMG to all targets. This DMG application ignores  100%  of the targets' DEF.",
         "SP": 15.0,
         "Elem": "Imaginary",
         "Threat": true,
@@ -11011,7 +11011,7 @@ var _monsterskill = {
     "302501214": {
         "Key": "SkillP02",
         "Name": "Talent 1",
-        "Desc": "",
+        "Desc": "The DMG dealt to the Echoes of Faded Dreams is taken by the Harmonious Choirinstead. When this unit and Echoes of Faded Dreams get Weakness Broken, additionally delays action. For every stack of this unit's Toughness that is broken, applies the Walk in Light state to friendly units.",
         "SP": 0,
         "DMG": [
             3.3
@@ -11020,25 +11020,25 @@ var _monsterskill = {
     },
     "300401002": {
         "Key": "Skill01",
-        "Name": "Rise, By Divine Grace",
+        "Name": "Appeal, Singular Grace",
         "Desc": "戦闘に入る時、味方を1体選んで「司律」にする。「司律」はターンごとに再行動でき、速度が小幅アップする。「司律」が弱点撃破された時、そのターゲットの行動順を遅らせ、再度「秩序の傀儡」を選んで「司律」にする。すべての「秩序の傀儡」が弱点撃破状態になった時、自身にダメージを与え、すべての「秩序の傀儡」の行動順をさらに遅らせ、被ダメージをアップさせる。任意の「秩序の傀儡」が弱点撃破状態から回復した時、再び「司律」に選ばれる。",
         "SP": 0
     },
     "300401004": {
         "Key": "Skill02",
-        "Name": "Rise, Heed Thy Command",
+        "Name": "Enact, Heed Thy Command",
         "Desc": "アクションバーに「戒め」を追加する。「戒め」が行動するたび、フィールド上のすべての「秩序の傀儡」の行動制限系デバフと弱点撃破状態を解除し、「宴に酔いしれる現在」を即座に行動させ、「旋律に捧ぐ舞」を発動する。「秩序の傀儡」が1体弱点撃破されるたび、「戒め」の行動が小幅遅延される。",
         "SP": 0
     },
     "300401003": {
         "Key": "Skill03",
-        "Name": "Fall, By the People's Voice",
+        "Name": "Decree, Unified with Divine",
         "Desc": "すべての「秩序の傀儡」を「司律」にする。「司律」はターンごとに再行動でき、速度が小幅アップする。「司律」が弱点撃破された時、そのターゲットの行動順を遅らせる。すべての「秩序の傀儡」が弱点撃破状態になった時、自身にダメージを与え、すべての「秩序の傀儡」の行動順をさらに遅らせ、被ダメージをアップさせる。「秩序の傀儡」が弱点撃破状態から回復した時、再び「司律」に選ばれる。",
         "SP": 0
     },
     "300401001": {
         "Key": "Skill04",
-        "Name": "Unify, Become One",
+        "Name": "Hearing, Together As One",
         "Desc": "今回の戦闘において、「過去、今、そして永遠に在る演目」は全ての「秩序の傀儡」とHPを共有する。",
         "SP": 0
     },
@@ -11099,8 +11099,8 @@ var _monsterskill = {
     },
     "300401005": {
         "Key": "Skill05",
-        "Name": "",
-        "Desc": "",
+        "Name": "Dance for the Unity",
+        "Desc": "指定する味方全体を高確率で【<u>盲目の宴</u>】または【<u>宴の罪</u>】状態にする。味方全体を高確率で【異夢】状態にし、味方全体に大量の物理ダメージを与える。",
         "SP": 0,
         "Threat": true,
         "EE": [
@@ -11108,30 +11108,91 @@ var _monsterskill = {
             23003052
         ]
     },
+    "200402401": {
+        "Key": "Skill01",
+        "Name": "",
+        "Desc": "指定した味方単体に氷属性ダメージを与える。彦卿とすべての飛剣が「冷光」を1層獲得し、与ダメージが小幅アップする。",
+        "SP": 10.0,
+        "Elem": "Ice"
+    },
+    "200402402": {
+        "Key": "Skill02",
+        "Name": "Swallow Return",
+        "Desc": "「飛剣」を4本召喚して、「剣陣」効果を獲得し、自身の速度がアップする。「飛剣」に「陣眼」を付与する。第三段階の時にこのスキルを発動すると、一定数の「飛剣」が追加で「練磨」を獲得する。",
+        "SP": 10.0
+    },
+    "200402403": {
+        "Key": "Skill03",
+        "Name": "Ironthorn",
+        "Desc": "指定した味方単体に氷属性ダメージを与え、高確率で攻撃された味方を凍結状態にする。",
+        "SP": 15.0,
+        "Elem": "Ice"
+    },
+    "200402404": {
+        "Key": "Skill04",
+        "Name": "Ballad of Formation Breaker",
+        "Desc": "指定した味方単体及び隣接する味方に氷属性ダメージを与える。",
+        "SP": 10.0,
+        "Elem": "Ice"
+    },
+    "200402405": {
+        "Key": "Skill05",
+        "Name": "Qi Advance",
+        "Desc": "チャージ状態に入る。次の行動で味方全体に「天河瀉り」を発動する。",
+        "SP": 10.0
+    },
+    "200402406": {
+        "Key": "Skill06",
+        "Name": "Cascading Laceration",
+        "Desc": "味方全体に大量の氷属性ダメージを与える。",
+        "SP": 10.0,
+        "Elem": "Ice",
+        "Threat": true
+    },
+    "200402407": {
+        "Key": "Skill07",
+        "Name": "Qi Converge",
+        "Desc": "味方単体をロックオンし、2ターン後にロックオンした味方に「風帰りて雲動き、天河瀉りし夢」を発動する。",
+        "SP": 0
+    },
+    "200402408": {
+        "Key": "Skill08",
+        "Name": "Aethereal Dreamflux",
+        "Desc": "指定した味方単体に連続で氷属性ダメージを与える。このスキルを発動する時、追加でダメージを与える。ダメージ回数はフィールドに存在する「飛剣」の数と同じである。スキル発動後、フィールド上のすべての「飛剣」を消す。",
+        "SP": 15.0,
+        "Elem": "Ice",
+        "Threat": true
+    },
+    "200402409": {
+        "Key": "SkillP01",
+        "Name": "",
+        "Desc": "",
+        "SP": 15.0
+    },
     "100402701": {
         "Key": "Skill01",
         "Name": "",
-        "Desc": "",
+        "Desc": "指定した味方単体に少量の氷属性ダメージを与える。",
         "SP": 10.0,
         "Elem": "Ice"
     },
     "100402702": {
         "Key": "Skill02",
         "Name": "",
-        "Desc": "",
+        "Desc": "指定した味方単体に氷属性ダメージを与える。",
         "SP": 15.0,
         "Elem": "Ice"
     },
     "100402703": {
         "Key": "Skill03",
         "Name": "",
-        "Desc": "",
+        "Desc": "「全体バリア」を発動し、敵全体のダメージを防ぐ、さらに敵全体の靭性がダメージを受けなくなる。",
         "SP": 0
     },
     "100402704": {
         "Key": "Skill04",
         "Name": "",
-        "Desc": "",
+        "Desc": "味方全体に氷属性ダメージを与え、自身の与ダメージを小幅アップさせる。ダメージアップ効果は累積できる。",
         "SP": 15.0,
         "Elem": "Ice",
         "Threat": true
@@ -11139,7 +11200,7 @@ var _monsterskill = {
     "100402705": {
         "Key": "Skill05",
         "Name": "",
-        "Desc": "",
+        "Desc": "ジェパードが指定した味方単体をロックオンし、敵全体に集中攻撃するよう命じる。",
         "SP": 0
     },
     "100402707": {
@@ -11152,88 +11213,27 @@ var _monsterskill = {
     "100402708": {
         "Key": "Skill08",
         "Name": "",
-        "Desc": "",
+        "Desc": "カウンター状態に入り、1ターン継続。この状態の時に攻撃を受けると、即座に攻撃者に「霜の処罰」を発動。この効果は最大で1回発動する。",
         "SP": 0,
         "Elem": "Ice"
     },
     "100402709": {
         "Key": "SkillP01",
         "Name": "",
-        "Desc": "",
+        "Desc": "段階開始時、「シルバーメイン・近衛」と「シルバーメイン・砲兵」を召喚する。",
         "SP": 0
     },
     "100402710": {
         "Key": "SkillP01",
         "Name": "",
-        "Desc": "",
+        "Desc": "段階開始時、「シルバーメイン・砲兵」を召喚する。",
         "SP": 0
     },
     "100402711": {
         "Key": "SkillP01",
         "Name": "",
-        "Desc": "",
+        "Desc": "段階開始時、「シルバーメイン・尉官（スペック）」を召喚する。",
         "SP": 0
-    },
-    "200402401": {
-        "Key": "Skill01",
-        "Name": "",
-        "Desc": "",
-        "SP": 10.0,
-        "Elem": "Ice"
-    },
-    "200402402": {
-        "Key": "Skill02",
-        "Name": "",
-        "Desc": "",
-        "SP": 10.0
-    },
-    "200402403": {
-        "Key": "Skill03",
-        "Name": "",
-        "Desc": "",
-        "SP": 15.0,
-        "Elem": "Ice"
-    },
-    "200402404": {
-        "Key": "Skill04",
-        "Name": "",
-        "Desc": "",
-        "SP": 10.0,
-        "Elem": "Ice"
-    },
-    "200402405": {
-        "Key": "Skill05",
-        "Name": "",
-        "Desc": "",
-        "SP": 10.0
-    },
-    "200402406": {
-        "Key": "Skill06",
-        "Name": "",
-        "Desc": "",
-        "SP": 10.0,
-        "Elem": "Ice",
-        "Threat": true
-    },
-    "200402407": {
-        "Key": "Skill07",
-        "Name": "",
-        "Desc": "",
-        "SP": 0
-    },
-    "200402408": {
-        "Key": "Skill08",
-        "Name": "",
-        "Desc": "",
-        "SP": 15.0,
-        "Elem": "Ice",
-        "Threat": true
-    },
-    "200402409": {
-        "Key": "SkillP01",
-        "Name": "",
-        "Desc": "",
-        "SP": 15.0
     },
     "104201": {
         "Name": "Yunlai Swordsmanship",
@@ -11344,11 +11344,11 @@ var _ee = {
         "D": "行動不能。ターンが回って来るたび少量のHPとEPを回復する。攻撃を受けると被ダメージが大幅にアップし、その後【異夢】状態が解除される。"
     },
     "23003052": {
-        "N": "",
-        "D": ""
+        "N": "宴の罪",
+        "D": "数ターンの間、ターンが回ってくるたびに雷属性ダメージを受ける。"
     },
     "23003051": {
-        "N": "",
-        "D": ""
+        "N": "宴荒らしの罪",
+        "D": "数ターンの間、ターンが回ってくるたびに風属性ダメージを受ける。"
     }
 }

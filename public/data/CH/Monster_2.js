@@ -15715,13 +15715,13 @@ var _monster_2 = {
         },
         "Weak": [
             "Phys",
-            "Fire",
+            "Wind",
             "Imaginary"
         ],
         "RESBase": {
             "Fire": 0.2,
             "Ice": 0.2,
-            "Elec": 0.2,
+            "Elec": 0.4,
             "Quantum": 0.2
         },
         "StatusRESBase": 0.2,
@@ -23145,6 +23145,54 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_3003020.png",
         "Csxylic": "SCDreamjoltTroupe/3003020"
     },
+    "300303001": {
+        "_id": 300303001,
+        "Key": "Monster_W3_Figure_02_Config",
+        "Name": "「身陷樊笼的往昔」",
+        "Desc": "美梦剧团中扮饰囚徒的艺者。本应于「谐乐大典」之中献演，如今却被「秩序」所缚，上演着关于「过去」的剧目。往昔是不朽的锁链，安宁的火苗在笼中点亮，以烛光招引司狱的权臣。",
+        "Stats": {
+            "HP": 12.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 10.0
+        },
+        "Weak": [
+            "Fire",
+            "Elec",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "Skills": [
+            {
+                "Phase": 1,
+                "Skills": [
+                    300303001,
+                    300303002,
+                    300303003,
+                    300303004
+                ]
+            },
+            {
+                "Phase": 0,
+                "Skills": [
+                    300303005,
+                    300303006,
+                    300303007
+                ]
+            }
+        ],
+        "Rank": "Elite",
+        "Camp": 10,
+        "Icon": "mostericon/Monster_3003030.png",
+        "Figure": "monsterfigure/Monster_3003030.png"
+    },
     "300305001": {
         "_id": 300305001,
         "Key": "Monster_W3_Figure_01_Config",
@@ -23202,7 +23250,7 @@ var _monster_2 = {
         "Name": "昔在、今在、永在的剧目",
         "Desc": "美梦剧团的演员们蒙受了「秩序」的恩典，化作宣明法度的傀儡。它们在至高的诫命下起舞，献演迎接乐园的剧目。",
         "Stats": {
-            "HP": 67.5,
+            "HP": 55.0,
             "ATK": 18.0,
             "DEF": 1.0,
             "SPD": 0.0,
@@ -39893,7 +39941,7 @@ var _monster_2 = {
         "Desc": "星际和平公司「战略投资部」的高级干部，「石心十人」之一。借由基石分得「存护」令使的权能，以身作骰，置之死地而后生。",
         "Stats": {
             "HP": 36.0,
-            "ATK": 21.68676,
+            "ATK": 18.0,
             "DEF": 1.0,
             "SPD": 120.0,
             "Stance": 15.0

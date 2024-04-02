@@ -6388,8 +6388,8 @@ var _monster = {
     "3002020": {
         "_id": 3002020,
         "Key": "Monster_W1_Mecha01_02_Config",
-        "Name": "Dreamjolt Troupe's Lucky Salesperson",
-        "Desc": "Penacony's service machinery that got out of control due to the emotional interference in the Dreamscape.<br>Originally a prize-drawing robot made to bring surprise to guests, it still bears all kinds of gifts even after losing control, and longs to sacrifice itself it means verifying the fortunes of those who come for it.",
+        "Name": "Dreamjolt Troupe's Fortune Seller",
+        "Desc": "Penacony's service machinery that got out of control due to the emotional interference in the Dreamscape.<br>Originally a prize-drawing robot made to bring surprise to guests, it still bears all kinds of gifts even after losing control, and longs to prove the good luck of the guest by sacrificing itself.",
         "Stats": {
             "HP": 2.25,
             "ATK": 18.0,
@@ -6930,7 +6930,7 @@ var _monster = {
             "HP": 12.0,
             "ATK": 18.0,
             "DEF": 1.0,
-            "SPD": 100.0,
+            "SPD": 90.0,
             "Stance": 7.0
         },
         "Weak": [
@@ -7027,7 +7027,7 @@ var _monster = {
             "HP": 12.0,
             "ATK": 18.0,
             "DEF": 1.0,
-            "SPD": 100.0,
+            "SPD": 90.0,
             "Stance": 8.0
         },
         "Weak": [
@@ -7124,7 +7124,7 @@ var _monster = {
             "HP": 12.0,
             "ATK": 18.0,
             "DEF": 1.0,
-            "SPD": 120.0,
+            "SPD": 110.0,
             "Stance": 7.0
         },
         "Weak": [
@@ -7167,9 +7167,9 @@ var _monster = {
         "_id": 3004010,
         "Key": "Monster_W3_FigureBoss_00_Config",
         "Name": "The Past, Present, and Eternal Show",
-        "Desc": "The actors of the Sweet Dreams Troupe have accepted the grace of the Order and become law-marked puppets. They dance under the supreme commandments, beginning a show that will welcome the coming of paradise.",
+        "Desc": "The actors of the Sweet Dreams Troupe have accepted the grace of the Order and become puppets that declare the law. They dance under the supreme commandments, beginning a show that will welcome the coming of paradise.",
         "Stats": {
-            "HP": 36.0,
+            "HP": 33.0,
             "ATK": 18.0,
             "DEF": 1.0,
             "SPD": 0.0,
@@ -7430,14 +7430,14 @@ var _monster = {
     "3012040": {
         "_id": 3012040,
         "Key": "Monster_W3_Ghost_00_Config",
-        "Name": "",
+        "Name": "Memory Zone Meme \"Insatiable Vanity\"",
         "Desc": "",
         "Stats": {
             "HP": 1.25,
             "ATK": 18.0,
             "DEF": 1.0,
             "SPD": 150.0,
-            "Stance": 1.0
+            "Stance": 3.0
         },
         "Weak": [
             "Phys",
@@ -8029,7 +8029,7 @@ var _monster = {
             "ATK": 18.0,
             "DEF": 1.0,
             "SPD": 144.0,
-            "Stance": 2.0
+            "Stance": 3.0
         },
         "Weak": [
             "Elec",
@@ -13227,6 +13227,7 @@ var _monsterlist = [
     300302003,
     3003021,
     3003022,
+    300303001,
     3003031,
     3003041,
     300305001,
@@ -14208,7 +14209,7 @@ var _status = {
     "230130101": {
         "Name": "Obscure Blaze",
         "Modifier": "MMonster_W3_Dinosaur_01_Common_Growth",
-        "Desc": "Each stack causes Bonepiercing Odium to deal DMG 1 additional time, up to 5 times. This effect is removed when its Weakness is Broken.",
+        "Desc": "Each stack causes Bonepiercing Odium to deal DMG 1 additional time, up to 5 times. This state will be dispelled after being Weakness Broken.",
         "Type": "Buff",
         "CanNotDispel": true
     },
@@ -14272,12 +14273,6 @@ var _status = {
         "Desc": "Takes <color style='color:#f29e38;'>[MDF_DamageTakenUpRatio_PerLayer]</color> more DMG. This effect expires when Sam recovers from Weakness Break state.",
         "Type": "Debuff"
     },
-    "230250105": {
-        "Name": "Alien Dream",
-        "Modifier": "MCommon_CTRL_Sleep",
-        "Desc": "Cannot take action. Regenerate minor amounts of HP and Energy every turn. When this unit is attacked, greatly increase the DMG it takes, then dispel the Alien Dream state.",
-        "Type": "Debuff"
-    },
     "280010301": {
         "Name": "ATK Boost",
         "Modifier": "Monster_XP_Minion03_00_Attack",
@@ -14297,7 +14292,7 @@ var _status = {
         "CanNotDispel": true
     },
     "280020701": {
-        "Name": "SpriteOutput/BuffIcon/Buff_RitaC4CDAttack.png",
+        "Name": "C—Cure You",
         "Modifier": "MMonster_XP_Minion04_03_Introduce",
         "Desc": "When a friendly unit is attacked by a target, Trotter of Abundance consumes its own HP to heal the attacked friendly unit.",
         "CanNotDispel": true
@@ -14512,6 +14507,12 @@ var _status = {
         "Name": "Strong Reverberation",
         "Modifier": "MCommon_Shake",
         "Desc": "Action delayed. Cannot take actions for a certain number of turns.",
+        "Type": "Debuff"
+    },
+    "230250105": {
+        "Name": "Alien Dream",
+        "Modifier": "MCommon_CTRL_Sleep",
+        "Desc": "Cannot take action. Regenerate minor amounts of HP and Energy every turn. When this unit is attacked, greatly increase the DMG it takes, then dispel the Alien Dream state.",
         "Type": "Debuff"
     }
 }

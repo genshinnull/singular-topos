@@ -6462,9 +6462,65 @@ var _elitegroup = {
         "SpeedRatio": 1.0,
         "StanceRatio": 1.0
     },
+    "2110": {
+        "EliteGroup": 2110,
+        "AttackRatio": 0.64,
+        "DefenceRatio": 1.0,
+        "HPRatio": 0.7,
+        "SpeedRatio": 0.9,
+        "StanceRatio": 1.0
+    },
+    "2111": {
+        "EliteGroup": 2111,
+        "AttackRatio": 0.64,
+        "DefenceRatio": 1.0,
+        "HPRatio": 0.7,
+        "SpeedRatio": 0.9,
+        "StanceRatio": 1.0
+    },
+    "2112": {
+        "EliteGroup": 2112,
+        "AttackRatio": 0.68,
+        "DefenceRatio": 1.0,
+        "HPRatio": 0.7,
+        "SpeedRatio": 0.92,
+        "StanceRatio": 1.0
+    },
+    "2113": {
+        "EliteGroup": 2113,
+        "AttackRatio": 0.74,
+        "DefenceRatio": 1.0,
+        "HPRatio": 0.8,
+        "SpeedRatio": 0.94,
+        "StanceRatio": 1.0
+    },
+    "2114": {
+        "EliteGroup": 2114,
+        "AttackRatio": 0.78,
+        "DefenceRatio": 1.0,
+        "HPRatio": 0.8,
+        "SpeedRatio": 0.96,
+        "StanceRatio": 1.0
+    },
+    "2115": {
+        "EliteGroup": 2115,
+        "AttackRatio": 0.84,
+        "DefenceRatio": 1.0,
+        "HPRatio": 0.9,
+        "SpeedRatio": 0.98,
+        "StanceRatio": 1.0
+    },
+    "2116": {
+        "EliteGroup": 2116,
+        "AttackRatio": 1.0,
+        "DefenceRatio": 1.0,
+        "HPRatio": 1.0,
+        "SpeedRatio": 1.0,
+        "StanceRatio": 1.0
+    },
     "2200": {
         "EliteGroup": 2200,
-        "AttackRatio": 0.7,
+        "AttackRatio": 0.6,
         "DefenceRatio": 1.0,
         "HPRatio": 0.8,
         "SpeedRatio": 0.9,
@@ -6472,7 +6528,7 @@ var _elitegroup = {
     },
     "2201": {
         "EliteGroup": 2201,
-        "AttackRatio": 0.7,
+        "AttackRatio": 0.6,
         "DefenceRatio": 1.0,
         "HPRatio": 0.8,
         "SpeedRatio": 0.9,
@@ -6480,7 +6536,7 @@ var _elitegroup = {
     },
     "2202": {
         "EliteGroup": 2202,
-        "AttackRatio": 0.78,
+        "AttackRatio": 0.68,
         "DefenceRatio": 1.0,
         "HPRatio": 0.85,
         "SpeedRatio": 0.92,
@@ -6488,7 +6544,7 @@ var _elitegroup = {
     },
     "2203": {
         "EliteGroup": 2203,
-        "AttackRatio": 0.86,
+        "AttackRatio": 0.76,
         "DefenceRatio": 1.0,
         "HPRatio": 0.9,
         "SpeedRatio": 0.94,
@@ -6496,7 +6552,7 @@ var _elitegroup = {
     },
     "2204": {
         "EliteGroup": 2204,
-        "AttackRatio": 0.9,
+        "AttackRatio": 0.8,
         "DefenceRatio": 1.0,
         "HPRatio": 0.9,
         "SpeedRatio": 0.96,
@@ -6504,7 +6560,7 @@ var _elitegroup = {
     },
     "2205": {
         "EliteGroup": 2205,
-        "AttackRatio": 0.98,
+        "AttackRatio": 0.88,
         "DefenceRatio": 1.0,
         "HPRatio": 0.95,
         "SpeedRatio": 0.98,
@@ -6512,7 +6568,7 @@ var _elitegroup = {
     },
     "2206": {
         "EliteGroup": 2206,
-        "AttackRatio": 1.1,
+        "AttackRatio": 1.0,
         "DefenceRatio": 1.0,
         "HPRatio": 1.0,
         "SpeedRatio": 1.0,

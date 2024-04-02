@@ -6,7 +6,7 @@ var _chaos = [
         "Name": "弦外之声",
         "Buff": {
             "Name": "记忆紊流",
-            "Desc": "每个波次或轮开始时，召唤1只扑满到场上，扑满的弱点被击破时会立刻被消灭。<br>扑满被消灭后，使攻击者行动提前<color style='color:#f29e38;'> 100.0% </color>，随后为我方全体施加【记忆印记】。每层【记忆印记】使目标的攻击力提高<color style='color:#f29e38;'> 20.0% </color>，击破特攻提高<color style='color:#f29e38;'> 30.0% </color>，最多叠加<color style='color:#f29e38;'> 4.0 </color>层。",
+            "Desc": "每个波次或轮开始时，召唤1只扑满到场上，扑满的弱点被击破时会立刻被消灭。<br>扑满被消灭后，使攻击者行动提前<color style='color:#f29e38;'> 100.0% </color>，随后为我方全体施加【记忆印记】。每层【记忆印记】使目标的攻击力提高<color style='color:#f29e38;'> 20.0% </color>，击破特攻提高<color style='color:#f29e38;'> 30.0% </color>，最多叠加<color style='color:#f29e38;'> 5.0 </color>层。",
             "Extra": [
                 {
                     "Name": "此扑满的弱点只有 2 个属性，和每间的【推荐属性】相同。"
@@ -1079,7 +1079,7 @@ var _chaos = [
                                     "ID": 3012040,
                                     "HP": 41124,
                                     "SPD": 198,
-                                    "Stance": 1
+                                    "Stance": 3
                                 },
                                 {
                                     "ID": 2013020,
@@ -1097,7 +1097,7 @@ var _chaos = [
                                     "ID": 3012040,
                                     "HP": 41124,
                                     "SPD": 198,
-                                    "Stance": 1
+                                    "Stance": 3
                                 }
                             ],
                             [
@@ -1204,7 +1204,7 @@ var _chaos = [
                             [
                                 {
                                     "ID": 3004010,
-                                    "HP": 1508362,
+                                    "HP": 1382665,
                                     "HPCount": 2,
                                     "SPD": 0,
                                     "Stance": 0
@@ -1212,19 +1212,19 @@ var _chaos = [
                                 {
                                     "ID": 3003051,
                                     "HP": 502787,
-                                    "SPD": 158,
+                                    "SPD": 145,
                                     "Stance": 7
                                 },
                                 {
                                     "ID": 3003041,
                                     "HP": 502787,
-                                    "SPD": 132,
+                                    "SPD": 119,
                                     "Stance": 8
                                 },
                                 {
                                     "ID": 3003031,
                                     "HP": 502787,
-                                    "SPD": 132,
+                                    "SPD": 119,
                                     "Stance": 7
                                 }
                             ]

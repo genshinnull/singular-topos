@@ -3692,8 +3692,8 @@ var _monster = {
     "1023022": {
         "_id": 1023022,
         "Key": "Config/ConfigCharacter/WhiteBox/Monster/WMonster_W1_Mecha03_03_Config",
-        "Name": "test_深寒徘徊者（特殊）",
-        "Desc": "dev_徘徊在裂界中的机械单元，但毫无疑问这并非人类技术造就的产物，而是裂界扭曲的力量模仿而成的怪物。<br>深寒徘徊者会吸引永冬灾影，同时能降低我方的速度与冰属性抗性。",
+        "Name": "深寒徘徊者",
+        "Desc": "徘徊在裂界中的机械单元，但毫无疑问这并非人类技术造就的产物，而是裂界扭曲的力量模仿而成的怪物。<br>深寒徘徊者会吸引永冬灾影，同时能降低我方的速度与冰属性抗性。",
         "Stats": {
             "HP": 75.0,
             "ATK": 18.0,
@@ -6930,7 +6930,7 @@ var _monster = {
             "HP": 12.0,
             "ATK": 18.0,
             "DEF": 1.0,
-            "SPD": 100.0,
+            "SPD": 90.0,
             "Stance": 7.0
         },
         "Weak": [
@@ -7027,7 +7027,7 @@ var _monster = {
             "HP": 12.0,
             "ATK": 18.0,
             "DEF": 1.0,
-            "SPD": 100.0,
+            "SPD": 90.0,
             "Stance": 8.0
         },
         "Weak": [
@@ -7124,7 +7124,7 @@ var _monster = {
             "HP": 12.0,
             "ATK": 18.0,
             "DEF": 1.0,
-            "SPD": 120.0,
+            "SPD": 110.0,
             "Stance": 7.0
         },
         "Weak": [
@@ -7169,7 +7169,7 @@ var _monster = {
         "Name": "昔在、今在、永在的剧目",
         "Desc": "美梦剧团的演员们蒙受了「秩序」的恩典，化作宣明法度的傀儡。它们在至高的诫命下起舞，献演迎接乐园的剧目。",
         "Stats": {
-            "HP": 36.0,
+            "HP": 33.0,
             "ATK": 18.0,
             "DEF": 1.0,
             "SPD": 0.0,
@@ -7431,13 +7431,13 @@ var _monster = {
         "_id": 3012040,
         "Key": "Monster_W3_Ghost_00_Config",
         "Name": "忆域迷因「虚荣永无餍足」",
-        "Desc": "蕴含特定记忆的实体，由忆域中的潜意识碎片堆积而成。<br>旁人的夸饰、弱者的攀附、佞臣的谄媚…无休的虚荣之心化作模因生命，寻求着贪求名利的宿主。",
+        "Desc": "蕴含特定认知的实体，由忆域中的潜意识碎片堆积而成。<br>旁人的夸饰、弱者的攀附、佞臣的谄媚…无休的虚荣之心化作模因生命，寻求着贪求名利的宿主。",
         "Stats": {
             "HP": 1.25,
             "ATK": 18.0,
             "DEF": 1.0,
             "SPD": 150.0,
-            "Stance": 1.0
+            "Stance": 3.0
         },
         "Weak": [
             "Phys",
@@ -8029,7 +8029,7 @@ var _monster = {
             "ATK": 18.0,
             "DEF": 1.0,
             "SPD": 144.0,
-            "Stance": 2.0
+            "Stance": 3.0
         },
         "Weak": [
             "Elec",
@@ -13227,6 +13227,7 @@ var _monsterlist = [
     300302003,
     3003021,
     3003022,
+    300303001,
     3003031,
     3003041,
     300305001,
@@ -13779,387 +13780,387 @@ var _status = {
         "Type": "Debuff"
     },
     "210010101": {
-        "Name": "DEF Reduction",
+        "Name": "防御降低",
         "Modifier": "Monster_W1_Soldier01_00_DefenceRatioDown",
-        "Desc": "DEF -<color style='color:#f29e38;'> [MDF_PropertyValue] </color>.",
+        "Desc": "防御力降低<color style='color:#f29e38;'> [MDF_PropertyValue] </color>。",
         "Type": "Debuff"
     },
     "210020201": {
-        "Name": "ATK Boost",
+        "Name": "攻击提高",
         "Modifier": "Monster_W1_Soldier01_03_Buff",
-        "Desc": "ATK +<color style='color:#f29e38;'> [Modifier_AttackAddedRatio] </color>.",
+        "Desc": "攻击力提高<color style='color:#f29e38;'> [Modifier_AttackAddedRatio] </color>。",
         "Type": "Buff"
     },
     "210020301": {
-        "Name": "Support",
+        "Name": "支援",
         "Modifier": "MMonster_W1_Soldier04_00_SkillP01_Supporting",
-        "Desc": "When a Supported friendly unit attacks any target, this unit will immediately launch a follow-up attack on the target.",
+        "Desc": "受到自身支援的敌方单体对我方目标施放攻击后，自身立刻对受到攻击的该目标发动1次追加攻击。",
         "Type": "Buff",
         "CanNotDispel": true
     },
     "210020302": {
-        "Name": "Reinforced",
+        "Name": "援军",
         "Modifier": "MMonster_W1_Soldier04_00_SkillP01_Supported",
-        "Desc": "Receives Support from <color style='color:#f29e38;'>%CasterName</color>.",
+        "Desc": "受到<color style='color:#f29e38;'>%CasterName</color>支援。",
         "CanNotDispel": true
     },
     "210030102": {
-        "Name": "Counter",
+        "Name": "反击",
         "Modifier": "MMonster_W1_Soldier03_00_ListenBeingAttacked",
-        "Desc": "Uses a Powerful Counter on the attacker after being attacked.",
+        "Desc": "受到攻击后，立即对攻击者展开强力反击。",
         "Type": "Buff",
         "CanNotDispel": true
     },
     "210030201": {
-        "Name": "Aggravate",
+        "Name": "集火",
         "Modifier": "Monster_Gepard_Attack_Sign",
-        "Desc": "Silvermane Guards will focus their attacks on this target.",
+        "Desc": "被所有银鬃铁卫锁定为攻击目标。",
         "Type": "Debuff"
     },
     "210030204": {
-        "Name": "Barrier",
+        "Name": "屏障",
         "Modifier": "MMonster_W1_Gepard_00_BlockDamage",
-        "Desc": "Nullifies all DMG received except for DoT until after being attacked.",
+        "Desc": "抵抗除持续伤害外的所有伤害，受到攻击后解除。",
         "Type": "Buff"
     },
     "210040111": {
-        "Name": "DMG Boost",
+        "Name": "伤害提高",
         "Modifier": "Monster_W1_CocoliaP1_00_RL_DamageUp",
-        "Desc": "Increases DMG dealt by <color style='color:#f29e38;'> [MDF_DamageUpRatio_PerLayer] </color>. This effect can stack.",
+        "Desc": "造成的伤害提高<color style='color:#f29e38;'> [MDF_DamageUpRatio_PerLayer] </color>，该效果可叠加。",
         "Type": "Buff",
         "CanNotDispel": true
     },
     "210040113": {
-        "Name": "Restrain",
+        "Name": "拘束",
         "Modifier": "Monster_W1_Svarog_00_RL_Control_Modifier",
-        "Desc": "Restrained. Cannot take action.",
+        "Desc": "【拘束】状态下的目标无法行动。",
         "Type": "Debuff",
         "CanNotDispel": true
     },
     "210040114": {
-        "Name": "DMG Boost",
+        "Name": "伤害提高",
         "Modifier": "Monster_W1_CocoliaP1_00_RL_Skill05_Buff",
-        "Desc": "Increases DMG dealt by <color style='color:#f29e38;'> [ModifierDamageUpValue] </color>.",
+        "Desc": "造成的伤害提高<color style='color:#f29e38;'> [ModifierDamageUpValue] </color>。",
         "Type": "Buff"
     },
     "210040204": {
-        "Name": "Restrain",
+        "Name": "拘束",
         "Modifier": "Svarog_Control_Modifier",
-        "Desc": "Restrained. Cannot take action.",
+        "Desc": "【拘束】状态下的目标无法行动。",
         "Type": "Debuff",
         "CanNotDispel": true
     },
     "210040221": {
-        "Name": "DMG Boost",
+        "Name": "伤害提高",
         "Modifier": "Monster_W1_Gepard_00_RL_DamageUP",
-        "Desc": "Increases DMG dealt by <color style='color:#f29e38;'> [MDF_DamageAddedRatio] </color>.",
+        "Desc": "造成的伤害提高<color style='color:#f29e38;'> [MDF_DamageAddedRatio] </color>。",
         "Type": "Buff",
         "CanNotDispel": true
     },
     "210040222": {
-        "Name": "Counter",
+        "Name": "反击",
         "Modifier": "MMonster_W1_Gepard_00_RL_ListenBeingAttacked",
-        "Desc": "Uses a Powerful Counter on the attacker after being attacked.",
+        "Desc": "受到攻击后，立即对攻击者展开强力反击。",
         "Type": "Buff",
         "CanNotDispel": true
     },
     "210040223": {
-        "Name": "Shield for All",
+        "Name": "全体护盾",
         "Modifier": "MAvatar_Gepard_00_RL_ShieldIcon",
-        "Desc": "A Shield that absorbs DMG taken by all enemies. While the Shield persists, allies' attacks will not reduce the Shielded enemies' HP.",
+        "Desc": "能够抵消敌方全体受到伤害的护盾。护盾耗尽或效果消失前我方目标的攻击不会对敌方持有护盾的目标的生命值造成削减。",
         "Type": "Buff",
         "CanNotDispel": true
     },
     "210040224": {
-        "Name": "Weakness Protected",
+        "Name": "弱点无效",
         "Modifier": "MAvatar_Gepard_00_RL_ShieldIcon2",
-        "Desc": "Before Shield for All ends, enemy targets' Toughness cannot be depleted.",
+        "Desc": "在【全体护盾】消失前，敌方目标的韧性无法受到伤害。",
         "Type": "Buff",
         "CanNotDispel": true
     },
     "210050101": {
-        "Name": "Harbinger of Annihilation",
+        "Name": "灭世纪的预兆",
         "Modifier": "MMonster_W1_CocoliaP2_00_Skill10_TargetLock",
-        "Desc": "<color style='color:#f29e38;'>%CasterName</color> will focus attacks on this target.",
+        "Desc": "被<color style='color:#f29e38;'>%CasterName</color>锁定为攻击目标。",
         "CanNotDispel": true
     },
     "210050105": {
-        "Name": "The Creation's Prelude",
+        "Name": "创世纪的前奏",
         "Modifier": "MMonster_W1_CocoliaP2_00_Skill08_Charge",
-        "Desc": "The next attack will cause Last Choir of Genesis to all targets.",
+        "Desc": "下次攻击对我方全体施放【创世绝响】。",
         "CanNotDispel": true
     },
     "210120401": {
-        "Name": "Overload Countdown",
+        "Name": "过载时限",
         "Modifier": "Monster_W1_SvarogPart_00_CountDown",
-        "Desc": "Auxiliary Robot Arm Unit initiates Overload countdown. After the countdown ends, cast Overload Warning.",
+        "Desc": "辅助机械臂单元进入过载倒计时，倒计时结束时施放【过载警告】。",
         "CanNotDispel": true
     },
     "210120402": {
-        "Name": "Overload",
+        "Name": "过载",
         "Modifier": "Monster_W1_SvarogPart_00_Overload",
-        "Desc": "Casts Controlled Blasting in the next action.",
+        "Desc": "下次行动施放【控场起爆】。",
         "CanNotDispel": true
     },
     "210120411": {
-        "Name": "Overload Countdown",
+        "Name": "过载时限",
         "Modifier": "Monster_W1_SvarogPart_00_RL_CountDown",
-        "Desc": "Auxiliary Robot Arm Unit initiates Overload countdown. After the countdown ends, cast Overload Warning.",
+        "Desc": "辅助机械臂单元进入过载倒计时，倒计时结束时施放【过载警告】。",
         "CanNotDispel": true
     },
     "210130101": {
-        "Name": "Charge",
+        "Name": "蓄力",
         "Modifier": "W1_Mecha02_AttackBuff",
-        "Desc": "Increases DMG dealt by <color style='color:#f29e38;'> [ModifierDamageUpValue] </color>.",
+        "Desc": "对我方造成的伤害提高<color style='color:#f29e38;'> [ModifierDamageUpValue] </color>。",
         "Type": "Buff",
         "CanNotDispel": true
     },
     "210130122": {
-        "Name": "DMG Boost",
+        "Name": "伤害提高",
         "Modifier": "Monster_W1_Mecha03_00_RL_Skill03_DamageUp",
-        "Desc": "Increases DMG dealt by <color style='color:#f29e38;'> [MDF_DamageUpRatio_PerLayer] </color>. This effect can stack.",
+        "Desc": "造成的伤害提高<color style='color:#f29e38;'> [MDF_DamageUpRatio_PerLayer] </color>。该效果可叠加。",
         "Type": "Buff",
         "CanNotDispel": true
     },
     "210130201": {
-        "Name": "Lock On",
+        "Name": "锁定",
         "Modifier": "Sign_W1_Mecha02",
-        "Desc": "<color style='color:#f29e38;'>%CasterName</color> will focus attacks on this target.",
+        "Desc": "被<color style='color:#f29e38;'>%CasterName</color>锁定为攻击目标。",
         "CanNotDispel": true
     },
     "210130202": {
-        "Name": "Bleed",
+        "Name": "裂伤",
         "Modifier": "W1_Mecha02_ThunderDOT",
-        "Desc": "For a certain number of turns, receive Physical DMG based on Max HP at the beginning of each turn, stacking up to <color style='color:#f29e38;'> [MDF_MaxLayer] </color> time(s).",
+        "Desc": "一定回合内，每回合开始时受到基于生命上限的物理伤害，最多叠加<color style='color:#f29e38;'> [MDF_MaxLayer] </color>次。",
         "Type": "Debuff"
     },
     "210130221": {
-        "Name": "Combat Speed-Up",
+        "Name": "作战加速",
         "Modifier": "Monster_W1_Mecha04_00_RL_Phase3Passive",
-        "Desc": "Increases SPD by <color style='color:#f29e38;'> [MDF_SpeedAddedRatio] </color>. SPD increases further every time Teamwork Order is used.",
+        "Desc": "速度提高<color style='color:#f29e38;'> [MDF_SpeedAddedRatio] </color>。每次施放【协力指令】时使自身速度进一步提高。",
         "Type": "Buff",
         "CanNotDispel": true
     },
     "210130222": {
-        "Name": "SPD Boost",
+        "Name": "加速",
         "Modifier": "Monster_W1_Mecha04_00_RL_Skill12_SpeedUp",
-        "Desc": "Increases SPD by <color style='color:#f29e38;'> [MDF_SpeedAddedRatio_PerLayer] </color>. This effect can stack.",
+        "Desc": "速度提高<color style='color:#f29e38;'> [MDF_SpeedAddedRatio_PerLayer] </color>。该效果可叠加。",
         "Type": "Buff",
         "CanNotDispel": true
     },
     "210230101": {
-        "Name": "Out of Control",
+        "Name": "失控",
         "Modifier": "Monster_W1_Mecha_Fire_Passive",
-        "Desc": "Increases DMG dealt by <color style='color:#f29e38;'> [ModifierCriticalChanceRatio] </color>. Stack up to 5 times.",
+        "Desc": "造成的伤害提高<color style='color:#f29e38;'> [ModifierCriticalChanceRatio] </color>，最多叠加5层。",
         "Type": "Buff"
     },
     "210230102": {
-        "Name": "Mania",
+        "Name": "狂热",
         "Modifier": "Monster_W1_Mecha_Fire_Burning",
-        "Desc": "Increases ATK by <color style='color:#f29e38;'> [Modifier_AttackAddedRatio] </color> and SPD by <color style='color:#f29e38;'> [Modifier_SpeedDelta] </color> pts.",
+        "Desc": "攻击力提高<color style='color:#f29e38;'> [Modifier_AttackAddedRatio] </color>。速度提高<color style='color:#f29e38;'> [Modifier_SpeedDelta] </color>点。",
         "Type": "Buff"
     },
     "210230202": {
-        "Name": "Deep Freeze",
+        "Name": "深寒",
         "Modifier": "Monster_W1_Mecha03_01_Frozen",
-        "Desc": "Reduces Ice RES by <color style='color:#f29e38;'> [MDF_IceResistanceRatio_PerLayer] </color> and SPD by <color style='color:#f29e38;'> [MDF_SpeedAddedDelta_PerLayer] </color>. Can stack up to <color style='color:#f29e38;'> [MDF_MaxLayer] </color> time(s).",
+        "Desc": "冰属性抗性降低<color style='color:#f29e38;'> [MDF_IceResistanceRatio_PerLayer] </color>，速度降低<color style='color:#f29e38;'> [MDF_SpeedAddedDelta_PerLayer] </color>，最多叠加<color style='color:#f29e38;'> [MDF_MaxLayer] </color>层。",
         "Type": "Debuff"
     },
     "210230203": {
-        "Name": "DEF Reduction",
+        "Name": "防御降低",
         "Modifier": "Monster_W1_Mecha03_01_Overheat",
-        "Desc": "DEF -<color style='color:#f29e38;'> [MDF_DefenceAddedRatio] </color>.",
+        "Desc": "防御力降低<color style='color:#f29e38;'> [MDF_DefenceAddedRatio] </color>。",
         "Type": "Debuff"
     },
     "210230207": {
-        "Name": "Surpass",
+        "Name": "超限",
         "Modifier": "Monster_W1_Mecha03_01_Rage",
-        "Desc": "ATK +<color style='color:#f29e38;'> [MDF_AttackAddedRatio] </color>.",
+        "Desc": "攻击力提高<color style='color:#f29e38;'> [MDF_AttackAddedRatio] </color>。",
         "Type": "Buff"
     },
     "210230208": {
-        "Name": "Lock On",
+        "Name": "锁定",
         "Modifier": "Monster_W1_Mecha03_01_Sign",
-        "Desc": "<color style='color:#f29e38;'>%CasterName</color> will focus attacks on this target.",
+        "Desc": "被<color style='color:#f29e38;'>%CasterName</color>锁定为攻击目标。",
         "CanNotDispel": true
     },
     "220020301": {
-        "Name": "Reverberation",
+        "Name": "震荡",
         "Modifier": "MCommon_Unstable",
-        "Desc": "After receiving an attack, enters Strong Reverberation, then dispels Reverberation.",
+        "Desc": "受到攻击后，陷入【强烈震荡】状态，然后解除【震荡】状态。",
         "Type": "Debuff"
     },
     "220040111": {
-        "Name": "DMG Boost",
+        "Name": "伤害提高",
         "Modifier": "Monster_W2_Kafka_00_RL_DamageUp",
-        "Desc": "Increases DMG dealt by <color style='color:#f29e38;'> [MDF_DamageUpRatio_PerLayer] </color>. This effect can stack.",
+        "Desc": "造成的伤害提高<color style='color:#f29e38;'> [MDF_DamageUpRatio_PerLayer] </color>。该效果可叠加。",
         "Type": "Buff",
         "CanNotDispel": true
     },
     "220040112": {
-        "Name": "Psychological Suggestion",
+        "Name": "心理暗示",
         "Modifier": "Monster_W2_Kafka_00_RL_MindControl_True",
-        "Desc": "Triggered at the next Revelation. Can be removed before that action.",
+        "Desc": "下次【揭晓】时触发。可以被优先解除。",
         "Type": "Debuff"
     },
     "220040201": {
-        "Name": "Formation Core",
+        "Name": "阵眼",
         "Modifier": "MMonster_W2_Yanqing_00_Skill02_UnknownWeakPoint_01",
-        "Desc": "The Weakness of the target enemy is one of the following: Wind, Lightning, Imaginary. Use attacks of the corresponding Types to figure out the real Weakness Type. Inflict Weakness Break on the target to destroy the enemy.",
+        "Desc": "该敌方目标的弱点属性为风、雷、虚数的其中一种，对其施放正确属性的攻击，可以知晓其真实的弱点属性；对该目标造成弱点击破可以直接消灭该目标。",
         "CanNotDispel": true
     },
     "220040204": {
-        "Name": "Sword Formation",
+        "Name": "剑阵",
         "Modifier": "MMonster_W2_Yanqing_00_Skill02_UnknownWeakPoint_Core",
-        "Desc": "Yanqing's Toughness cannot be depleted, and his SPD increases by <color style='color:#f29e38;'> [MDF_SpeedDelta] </color>. Destroy all of Yanqing's Flying Swords to dispel that effect and cause DMG to Yanqing.",
+        "Desc": "彦卿的韧性无法受到伤害且速度提高<color style='color:#f29e38;'> [MDF_SpeedDelta] </color>点。消灭所有的【飞剑】可以解除该效果并对彦卿造成伤害。",
         "CanNotDispel": true
     },
     "220040211": {
-        "Name": "Sword Formation",
+        "Name": "剑阵",
         "Modifier": "MMonster_W2_Yanqing_00_Skill02_UnknownWeakPoint_Core_RL",
-        "Desc": "Yanqing's Toughness cannot be depleted, and his SPD increases by <color style='color:#f29e38;'> [MDF_SpeedDelta] </color>. Destroy all of Yanqing's Flying Swords to dispel this effect and cause DMG to Yanqing.",
+        "Desc": "彦卿的韧性无法受到伤害且速度提高<color style='color:#f29e38;'> [MDF_SpeedDelta] </color>点。消灭所有的【飞剑】可以解除该效果并对彦卿造成伤害。",
         "CanNotDispel": true
     },
     "220040212": {
-        "Name": "Ordeal",
+        "Name": "砥砺",
         "Modifier": "MMonster_W2_Yanqing_00_SwordPowerUp",
-        "Desc": "This summon receives an enhancement and increases Max Toughness. After attacking, there is a high chance of Freezing the target.",
+        "Desc": "该召唤物获得强化，韧性上限提高。施放攻击后，大概率使目标陷入冻结状态。",
         "CanNotDispel": true
     },
     "220040215": {
-        "Name": "Chilling Light",
+        "Name": "寒芒",
         "Modifier": "MMonster_W2_Yanqing_00_Common_Overdrive",
-        "Desc": "DMG dealt increases by <color style='color:#f29e38;'> [MDF_AllDamageTypeAddedRatio] </color>. This effect can stack.",
+        "Desc": "造成的伤害提高<color style='color:#f29e38;'> [MDF_AllDamageTypeAddedRatio] </color>。该效果可叠加。",
         "Type": "Buff",
         "CanNotDispel": true
     },
     "220130102": {
-        "Name": "Sanction Mode",
+        "Name": "罚恶模式",
         "Modifier": "MMonster_W2_Mecha03_00_Overdrive_On",
-        "Desc": "The Aurumaton Gatekeeper's Toughness cannot be damaged. Its SPD increases by <color style='color:#f29e38;'> [MDF_SpeedAddedValue] </color> and it activates the abilities Restraint and Enchainment.",
+        "Desc": "金人司阍的韧性无法受到伤害且速度提高<color style='color:#f29e38;'> [MDF_SpeedAddedValue] </color>点，并开启使用技能：戒退和缚束。",
         "Type": "Buff",
         "CanNotDispel": true
     },
     "220130111": {
-        "Name": "Lock On",
+        "Name": "锁定",
         "Modifier": "Monster_W2_Mecha03_00_Sign",
-        "Desc": "<color style='color:#f29e38;'>%CasterName</color> will focus attacks on this target.",
+        "Desc": "被<color style='color:#f29e38;'>%CasterName</color>锁定为攻击目标。",
         "CanNotDispel": true
     },
     "220130112": {
-        "Name": "Sanction Mode: Punisher",
+        "Name": "罚恶模式•慎刑",
         "Modifier": "Monster_W2_Mecha03_00_Overdrive_On_RLElite",
-        "Desc": "The Aurumaton Gatekeeper's Toughness cannot be damaged. Its SPD increases by <color style='color:#f29e38;'> [MDF_SpeedUpRatio] </color>, and it activates the ability Track Down.",
+        "Desc": "金人司阍的韧性无法受到伤害且速度提高<color style='color:#f29e38;'> [MDF_SpeedUpRatio] </color>，并开启使用技能：追摄。",
         "Type": "Buff",
         "CanNotDispel": true
     },
     "220220101": {
-        "Name": "Rebirth",
+        "Name": "重生",
         "Modifier": "Monster_W2_Abomi01_00_Revive",
-        "Desc": "Upon receiving a killing blow, restores a certain amount of HP.",
+        "Desc": "受到致命攻击时，立即回复一定生命值。",
         "Type": "Buff"
     },
     "220220102": {
-        "Name": "SPD Boost",
+        "Name": "加速",
         "Modifier": "Monster_W2_Abomi01_00_Accelerate",
-        "Desc": "SPD Increased.",
+        "Desc": "速度提高。",
         "Type": "Buff"
     },
     "220220203": {
-        "Name": "Spur of Thunderwoe",
+        "Name": "引动雷劫",
         "Modifier": "Monster_W2_Abomi02_00_Mark",
-        "Desc": "Upon receiving a killing blow, the Disciples of Sanctus Medicus: Internal Alchemist deals DMG 1 time to targets that are inflicted with Spur of Thunderwoe by them.",
+        "Desc": "当「药王秘传」内丹士受到致命攻击时，对所有陷入被其添加的【引动雷劫】状态的我方目标造成1次伤害。",
         "Type": "Debuff"
     },
     "220220204": {
-        "Name": "Core Formation",
+        "Name": "结丹者",
         "Modifier": "Monster_W2_Abomi02_00_TargetList",
-        "Desc": "Upon receiving a killing blow, the unit deals DMG 1 time to targets that are afflicted with Spur of Thunderwoe by them.<br>The current targets who have Spur of Thunderwoe on them are: <color style='color:#f29e38;'>%DynamicTargetName</color>.",
+        "Desc": "受到致命攻击时，对所有陷入被自身添加的【引动雷劫】状态的我方目标造成1次伤害。<br>当前陷入【引动雷劫】状态的我方目标有：<color style='color:#f29e38;'>%DynamicTargetName</color>。",
         "Type": "Buff",
         "CanNotDispel": true
     },
     "220220801": {
-        "Name": "Retaliation",
+        "Name": "复还",
         "Modifier": "MMonster_W2_Xuanlu_02_Counter",
-        "Desc": "When attacked by an enemy, deals DMG to that enemy.",
+        "Desc": "受到攻击后，对攻击者造成伤害。",
         "Type": "Buff"
     },
     "220220802": {
-        "Name": "Engender",
+        "Name": "繁生",
         "Modifier": "MMonster_W2_Xuanlu_02_Buff",
-        "Desc": "Increases ATK.",
+        "Desc": "攻击力提高。",
         "Type": "Buff"
     },
     "220221001": {
-        "Name": "Lavish Fruit",
+        "Name": "嘉实",
         "Modifier": "MMonster_W2_Xuanlu_04_Charge",
-        "Desc": "When there are 2 Lavish Fruits on the field, the Abundant Ebon Deer will immediately use Flamboyant Gore.",
+        "Desc": "当场上存在2个【嘉实】时，丰饶玄鹿会立即施放【班龙触】。",
         "CanNotDispel": true
     },
     "220221101": {
-        "Name": "Maddened",
+        "Name": "嗔恚",
         "Modifier": "MMonster_W2_Valkyrie01_01_SkillP01_ComboAttack",
-        "Desc": "Attack changes to Sawing Evil: Sever.",
+        "Desc": "攻击改为施放【锯恶•斩】。",
         "Type": "Buff"
     },
     "220230101": {
-        "Name": "Draining Hit",
+        "Name": "击中回复",
         "Modifier": "MMonster_W2_Abomi04_00_HitToHeal",
-        "Desc": "When there are other enemy targets with \"Rebirth\" remaining on the field, Disciples of Sanctus Medicus: Shape Shifter will have the following effect — restores its HP when its attack hits.",
+        "Desc": "当场上存在其他带有【重生】效果的敌方目标时，「药王秘传」炼形者具有以下效果：击中我方目标后，回复其自身生命值。",
         "Type": "Buff"
     },
     "220230201": {
-        "Name": "Gusto",
+        "Name": "元气",
         "Modifier": "Monster_W2_Beast02_00_Bullet",
-        "Desc": "Malefic Ape's current Gusto amount.",
+        "Desc": "【长右】当前拥有的【元气】。",
         "CanNotDispel": true
     },
     "220230203": {
-        "Name": "Barrier",
+        "Name": "屏障",
         "Modifier": "MMonster_W2_Beast02_00_BlockDamage",
-        "Desc": "Nullifies all DMG received except DoTs. This status is dispelled after being attacked.",
+        "Desc": "抵抗除持续伤害外的所有伤害，受到攻击后解除。",
         "Type": "Buff"
     },
     "220230204": {
-        "Name": "Monitor",
+        "Name": "监视",
         "Modifier": "Monster_Beast02_Attack_Sign",
-        "Desc": "Marked by <color style='color:#f29e38;'>%CasterName</color> for Monitoring.",
+        "Desc": "被<color style='color:#f29e38;'>%CasterName</color>标记为监视目标。",
         "CanNotDispel": true
     },
     "220230205": {
-        "Name": "DMG Boost",
+        "Name": "伤害提高",
         "Modifier": "Monster_Common_Layer_DamageUP",
-        "Desc": "Increases DMG dealt by <color style='color:#f29e38;'> [MDF_DamageAddedRatio] </color> for up to <color style='color:#f29e38;'> [MDF_MaxLayer] </color> stacks.",
+        "Desc": "造成的伤害提高<color style='color:#f29e38;'> [MDF_DamageAddedRatio] </color>。最多叠加<color style='color:#f29e38;'> [MDF_MaxLayer] </color>层。",
         "Type": "Buff"
     },
     "220230211": {
-        "Name": "Gather Courage",
+        "Name": "鼓勇",
         "Modifier": "MMonster_W2_Beast02_00_RLElite_GennkiMark",
-        "Desc": "<color style='color:#f29e38;'> [MDF_PropertyValue] </color> stacks of Gusto accumulated.",
+        "Desc": "已积攒<color style='color:#f29e38;'> [MDF_PropertyValue] </color>层元气。",
         "CanNotDispel": true
     },
     "220230212": {
-        "Name": "Monitor",
+        "Name": "监视",
         "Modifier": "Monster_W2_Beast02_00_RLElite_Attack_Sign",
-        "Desc": "Marked by <color style='color:#f29e38;'>%CasterName</color> for Monitoring.",
+        "Desc": "被<color style='color:#f29e38;'>%CasterName</color>标记为监视目标。",
         "CanNotDispel": true
     },
     "220240101": {
-        "Name": "Hardy Leaf Sheath",
+        "Name": "蕉覆",
         "Modifier": "MMonster_W2_Xuanlu_00_Skill07_NoWeakness",
-        "Desc": "Increases DEF. Toughness cannot be reduced.",
+        "Desc": "防御力提高，韧性无法受到伤害。",
         "Type": "Buff"
     },
     "220240111": {
-        "Name": "Synwood Renewal",
+        "Name": "若木化生",
         "Modifier": "MMonster_W2_Xuanlu_10_EnergyDrain",
-        "Desc": "In every turn, restores HP equal to <color style='color:#f29e38;'> [MMonster_W2_Xuanlu_10_EnergyDrain_TurnHealRatio] </color> of the unit's Max HP.",
+        "Desc": "每回合回复等同于自身生命上限<color style='color:#f29e38;'> [MMonster_W2_Xuanlu_10_EnergyDrain_TurnHealRatio] </color>的生命值。",
         "Type": "Buff"
     },
     "220240112": {
-        "Name": "Vigor Overflow",
+        "Name": "生机充盈",
         "Modifier": "MMonster_W2_Xuanlu_10_RL_DamageUp",
-        "Desc": "Increases DMG dealt by <color style='color:#f29e38;'> [MDF_DamageUpRatio_PerLayer] </color>. This effect is stackable.",
+        "Desc": "造成的伤害提高<color style='color:#f29e38;'> [MDF_DamageUpRatio_PerLayer] </color>。该效果可叠加。",
         "Type": "Buff",
         "CanNotDispel": true
     },
@@ -14170,348 +14171,348 @@ var _status = {
         "Type": "Debuff"
     },
     "230020101": {
-        "Name": "Surprise Channel",
+        "Name": "惊喜频道",
         "Modifier": "MModifier_Monster_W3_TV_00_Side1",
-        "Desc": "Mr. Domescreen can use the \"Surprise Variety Show\" ability. After it has been attacked, switches to the Fright Channel state.",
+        "Desc": "圆幕先生能够使用【惊喜综艺】技能。受到攻击后转变为【惊吓频道】状态。",
         "CanNotDispel": true
     },
     "230020102": {
-        "Name": "Fright Channel",
+        "Name": "惊吓频道",
         "Modifier": "MModifier_Monster_W3_TV_00_Side2",
-        "Desc": "Mr. Domescreen can use the \"Startling Broadcast\" ability. After it has been attacked, switches to the Surprise Channel state.",
+        "Desc": "圆幕先生能够使用【惊吓播报】技能。受到攻击后转变为【惊喜频道】状态。",
         "CanNotDispel": true
     },
     "230020301": {
-        "Name": "SoulGlad Revel",
+        "Name": "苏乐达陶醉",
         "Modifier": "Monster_W2_Beast01_03_LayerCount",
-        "Desc": "Enhances ability effects, stacking up to <color style='color:#f29e38;'> [MDF_ShowValue] </color> times.",
+        "Desc": "强化技能效果，最多叠加<color style='color:#f29e38;'> [MDF_ShowValue] </color>层。",
         "CanNotDispel": true
     },
     "230030104": {
-        "Name": "Simmer",
+        "Name": "文火",
         "Modifier": "MModifier_Monster_W3_Dinosaur_00_Calm",
-        "Desc": "When this unit is attacked or takes DoT, gain 1 stack of Stove Heating.",
+        "Desc": "当自身受到攻击或持续伤害时，叠加1层【炉灶加温】。",
         "CanNotDispel": true
     },
     "230030105": {
-        "Name": "Boil",
+        "Name": "急火",
         "Modifier": "MModifier_Monster_W3_Dinosaur_00_Fury",
-        "Desc": "When this unit is attacked or takes DoT, gain 1 stack of Stove Heating.",
+        "Desc": "当自身受到攻击或持续伤害时，叠加1层【炉灶加温】。",
         "CanNotDispel": true
     },
     "230120201": {
-        "Name": "Safeguard",
+        "Name": "守备",
         "Modifier": "MCommon_SuperArmor",
-        "Desc": "DMG taken decreases. This effect is removed when Weakness is Broken. This unit's action will be delayed further when it is Weakness Broken and also takes increased DMG.",
+        "Desc": "受到的伤害降低，弱点被击破时解除。弱点被击破时行动额外延后，被击破后受到的伤害提高。",
         "CanNotDispel": true
     },
     "230130101": {
-        "Name": "Obscure Blaze",
+        "Name": "无明火",
         "Modifier": "MMonster_W3_Dinosaur_01_Common_Growth",
-        "Desc": "Each stack causes Bonepiercing Odium to deal DMG 1 additional time, up to 5 times. This effect is removed when its Weakness is Broken.",
+        "Desc": "每层使【痛恶如刺剔骨】额外造成1次伤害，最多叠加5层。弱点被击破时解除。",
         "Type": "Buff",
         "CanNotDispel": true
     },
     "230140201": {
-        "Name": "Morbid Dream",
+        "Name": "梦死",
         "Modifier": "M_Death_CTRL",
-        "Desc": "Cannot be selected, cannot take action.",
+        "Desc": "无法被选定，无法行动。",
         "CanNotDispel": true
     },
     "230140202": {
-        "Name": "Nightfall",
+        "Name": "夜幕将临",
         "Modifier": "Modifier_W3_Death_00_ChargeShoot",
-        "Desc": "Locks on to the next 2 characters who either use their Basic ATK, Skill, or Ultimate.",
+        "Desc": "锁定接下来使用普攻、战技、终结技的2名我方目标。",
         "CanNotDispel": true
     },
     "230140204": {
-        "Name": "Sunset",
+        "Name": "白日西沉",
         "Modifier": "Modifier_W3_Death_00_HuntingMode1",
-        "Desc": "Gained 1 stack of Sunset.",
+        "Desc": "已叠加1层【白日西沉】。",
         "CanNotDispel": true
     },
     "230140207": {
-        "Name": "Biting Obituary",
+        "Name": "锋锐悼词",
         "Modifier": "Monster_W3_Death_00_AllDamageUp",
-        "Desc": "Increases DMG dealt by <color style='color:#f29e38;'> [MDF_ShowValue1] </color>. This effect is removed when this unit becomes Weakness Broken.",
+        "Desc": "造成的伤害提高<color style='color:#f29e38;'> [MDF_ShowValue1] </color>，陷入弱点击破状态后移除。",
         "Type": "Buff"
     },
     "230240101": {
-        "Name": "Soulfreed",
+        "Name": "灵魂释放",
         "Modifier": "MMonster_W2_Argenti_00_Power",
-        "Desc": "The knight's prayers bid the liberation of souls. Abilities have been enhanced.",
+        "Desc": "骑士的祷告将灵魂释放，技能得到了强化。",
         "Type": "Buff"
     },
     "230240102": {
-        "Name": "DMG Boost",
+        "Name": "伤害提高",
         "Modifier": "MMonster_Argenti_DamageUP",
-        "Desc": "DMG dealt increases by <color style='color:#f29e38;'> [MDF_ShowValue1] </color>.",
+        "Desc": "造成的伤害提高<color style='color:#f29e38;'> [MDF_ShowValue1] </color>。",
         "Type": "Buff"
     },
     "230240201": {
-        "Name": "Secondary Combustion",
+        "Name": "次级燃烧",
         "Modifier": "Monster_W3_Sam_00_Enhance",
-        "Desc": "All attacks consume HP. Increases SPD by <color style='color:#f29e38;'> [MDF_SpeedUpRatio] </color> and gains an additional action. When only <color style='color:#f29e38;'> [MDF_CurrentPoint] </color> point(s) of Molten Energy remain, the Secondary Combustion state expires.",
+        "Desc": "攻击时消耗生命值，同时速度提高<color style='color:#f29e38;'> [MDF_SpeedUpRatio] </color>且额外获得一次行动。当前还剩<color style='color:#f29e38;'> [MDF_CurrentPoint] </color>点【熔火能量】解除【次级燃烧】。",
         "CanNotDispel": true
     },
     "230240202": {
-        "Name": "Weakness Protected",
+        "Name": "弱点无效",
         "Modifier": "Monster_W3_Sam_00_WeakPointProtected",
-        "Desc": "Sam cannot lose Toughness before entering the Secondary Combustion state.",
+        "Desc": "进入【次级燃烧】前，萨姆的韧性无法受到伤害。",
         "CanNotDispel": true
     },
     "230240203": {
-        "Name": "Molten Core",
+        "Name": "熔火垓心",
         "Modifier": "Monster_W3_Sam_00_BurningBP",
-        "Desc": "When consuming Combusted Skill Points, the attacking ally loses HP and additionally deals a set amount of Fire DMG equal to <color style='color:#f29e38;'> [MDF_DamageUpRatio] </color> of the original DMG. When they receive healing from other characters, the amount of HP restored is massively reduced.",
+        "Desc": "我方消耗燃烧的战技点时消耗生命值，同时额外造成等同于原伤害<color style='color:#f29e38;'> [MDF_DamageUpRatio] </color>的固定数值火属性伤害，并且接受其他角色的治疗时，生命值回复量大幅降低。",
         "CanNotDispel": true
     },
     "230240204": {
-        "Name": "Vulnerability",
+        "Name": "易伤",
         "Modifier": "Monster_W3_Sam_00_TakenDamage",
-        "Desc": "Takes <color style='color:#f29e38;'> [MDF_DamageTakenUpRatio_PerLayer] </color> more DMG. This effect expires when Sam recovers from Weakness Break state.",
-        "Type": "Debuff"
-    },
-    "230250105": {
-        "Name": "Alien Dream",
-        "Modifier": "MCommon_CTRL_Sleep",
-        "Desc": "Cannot take action. Regenerate minor amounts of HP and Energy every turn. When this unit is attacked, greatly increase the DMG it takes, then dispel the Alien Dream state.",
+        "Desc": "受到的伤害提高<color style='color:#f29e38;'> [MDF_DamageTakenUpRatio_PerLayer] </color>，该效果当萨姆从弱点击破状态恢复时解除。",
         "Type": "Debuff"
     },
     "280010301": {
-        "Name": "ATK Boost",
+        "Name": "攻击提高",
         "Modifier": "Monster_XP_Minion03_00_Attack",
-        "Desc": "ATK +<color style='color:#f29e38;'> [MDF_AttackAddedRatio] </color>.",
+        "Desc": "攻击力提高<color style='color:#f29e38;'> [MDF_AttackAddedRatio] </color>。",
         "Type": "Buff"
     },
     "280020102": {
-        "Name": "Defensive Position",
+        "Name": "后手",
         "Modifier": "XP_Minion02_00_Attack",
-        "Desc": "Uses Carolburst during the next action and increases DMG dealt to targets by <color style='color:#f29e38;'> [MDF_DamageAddedRatio] </color>.",
+        "Desc": "下次行动时施放【颂歌爆发】，对我方目标造成的伤害提高<color style='color:#f29e38;'> [MDF_DamageAddedRatio] </color>。",
         "Type": "Buff"
     },
     "280020601": {
-        "Name": "T—Taking Revenge",
+        "Name": "报…报复你",
         "Modifier": "MMonster_XP_Minion04_02_Introduce",
-        "Desc": "When a friendly unit is attacked, Trotter of Destruction will attack all targets. The attack count is equal to the number of the targets attacked.",
+        "Desc": "当我方目标攻击敌方目标后，【毁灭扑满】对我方全体进行攻击，攻击次数相当于本次攻击击中的敌方目标数量。",
         "CanNotDispel": true
     },
     "280020701": {
-        "Name": "SpriteOutput/BuffIcon/Buff_RitaC4CDAttack.png",
+        "Name": "治…治好你",
         "Modifier": "MMonster_XP_Minion04_03_Introduce",
-        "Desc": "When a friendly unit is attacked by a target, Trotter of Abundance consumes its own HP to heal the attacked friendly unit.",
+        "Desc": "当【丰饶扑满】队友受到我方目标攻击后，消耗自身当前生命值为被受到攻击的敌方目标回复生命值。",
         "CanNotDispel": true
     },
     "280020801": {
-        "Name": "P—Protect You",
+        "Name": "保…保护你",
         "Modifier": "MMonster_XP_Minion04_02_Cunhu_Buff",
-        "Desc": "Each stack of P—Protect You can absorb DMG from 1 incoming hit. P—Protect You stacks are shared across the team.",
+        "Desc": "每层【保…保护你】可抵抗1次伤害，敌方全体共享【保…保护你】层数。",
         "Type": "Buff",
         "CanNotDispel": true
     },
     "280030101": {
-        "Name": "Freezing Point",
+        "Name": "冰点",
         "Modifier": "XP_Ice_Elite_Powerful_Modifier",
-        "Desc": "Ice Out of Space's attack mode is enhanced.",
+        "Desc": "外宇宙之冰的攻击模式得到强化。",
         "CanNotDispel": true
     },
     "280030202": {
-        "Name": "Spontaneous Combustion",
+        "Name": "自燃",
         "Modifier": "XP_Fire_Elite_Burning_Modifier_2",
-        "Desc": "Blaze Out of Space's attack mode is enhanced.",
+        "Desc": "外宇宙之炎的攻击模式得到强化。",
         "CanNotDispel": true
     },
     "280030203": {
-        "Name": "Enkindle",
+        "Name": "焚烧",
         "Modifier": "MMonster_XP_Elite01_00_Burn",
-        "Desc": "Takes Fire DMG at the beginning of each turn for a certain number of turns.",
+        "Desc": "一定回合内，每回合开始时受到火属性伤害。",
         "Type": "Debuff"
     },
     "280030301": {
-        "Name": "Ban",
+        "Name": "禁令",
         "Modifier": "Monster_XP_Elite02_00_Edict01",
-        "Desc": "Whoever attacks <color style='color:#f29e38;'>%CasterName</color> will be attacked 1 time.",
+        "Desc": "攻击<color style='color:#f29e38;'>%CasterName</color>会立即受到1次攻击。",
         "Type": "Debuff"
     },
     "280030302": {
-        "Name": "Ban",
+        "Name": "禁令",
         "Modifier": "Monster_XP_Elite02_00_Edict02",
-        "Desc": "Whoever uses Basic ATK will be attacked 1 time.",
+        "Desc": "施放普攻会立即受到1次攻击。",
         "Type": "Debuff"
     },
     "280030303": {
-        "Name": "Ban",
+        "Name": "禁令",
         "Modifier": "Monster_XP_Elite02_00_Edict03",
-        "Desc": "Whoever uses Skills will be attacked 1 time.",
+        "Desc": "施放战技会立即受到1次攻击。",
         "Type": "Debuff"
     },
     "280030306": {
-        "Name": "",
+        "Name": "dev_debuff减防",
         "Modifier": "Monster_XP_Elite02_00_DebuffEnhanceEffect",
-        "Desc": "",
+        "Desc": "dev_每层使防御力降低<color style='color:#f29e38;'> [MDF_DefenceAddedRatio_PerLayer] </color>，最多叠加<color style='color:#f29e38;'> [MDF_MaxLayer] </color>层",
         "Type": "Debuff",
         "CanNotDispel": true
     },
     "280030405": {
-        "Name": "Gauge Recollection",
+        "Name": "追忆深度",
         "Modifier": "Monster_XP_Elite02_01_EnergyLayer",
-        "Desc": "Current stacks of Gauge Recollection: <color style='color:#f29e38;'> [ModifierLayers] </color>. Loses 1 stack of Gauge Recollection after being hit.",
+        "Desc": "当前拥有<color style='color:#f29e38;'> [ModifierLayers] </color>层【追忆刻度】，每次受到攻击后失去1层【追忆刻度】。",
         "CanNotDispel": true
     },
     "280030603": {
-        "Name": "Japa",
+        "Name": "持咒",
         "Modifier": "Monster_XP_Elite02_02_ChargeEffect",
-        "Desc": "Uses Black Prana's Snare on all targets during the next action.",
+        "Desc": "下次行动对我方全体施放【玄气噬身】。",
         "Type": "Buff",
         "CanNotDispel": true
     },
     "280120101": {
-        "Name": "SPD Boost",
+        "Name": "速度提高",
         "Modifier": "Monster_AML_Minion02_00_SpeedUp",
-        "Desc": "Increases SPD by <color style='color:#f29e38;'> [MDF_SpeedAddedRatio_PerLayer] </color>. Can stack up to <color style='color:#f29e38;'> [MDF_MaxLayer] </color> time(s).",
+        "Desc": "速度提高<color style='color:#f29e38;'> [MDF_SpeedAddedRatio_PerLayer] </color>，最多叠加<color style='color:#f29e38;'> [MDF_MaxLayer] </color>层。",
         "Type": "Buff"
     },
     "280120201": {
-        "Name": "Lock On",
+        "Name": "锁定",
         "Modifier": "MMonster_AML_Minion03_00_Target",
-        "Desc": "<color style='color:#f29e38;'>%CasterName</color> will focus attacks on this target.",
+        "Desc": "被<color style='color:#f29e38;'>%CasterName</color>锁定为攻击目标。",
         "CanNotDispel": true
     },
     "280120301": {
-        "Name": "Detonated",
+        "Name": "起爆",
         "Modifier": "MMonster_AML_Minion04_00_Mark",
-        "Desc": "Has been attached a detonator by <color style='color:#f29e38;'>Voidranger: Eliminator</color>. Takes Additional DMG after being attacked.",
+        "Desc": "被<color style='color:#f29e38;'>虚卒•抹消者</color>附上起爆物，遭到攻击后额外受到1次附加伤害。",
         "Type": "Debuff"
     },
     "280120302": {
-        "Name": "Overloaded",
+        "Name": "超负荷",
         "Modifier": "MMonster_AML_Minion04_00_Overheat",
-        "Desc": "Temporarily unable to attack due to Energy overload.",
+        "Desc": "能量超出负荷，暂时无法施放攻击。",
         "Type": "Debuff",
         "CanNotDispel": true
     },
     "280130101": {
-        "Name": "Lock On",
+        "Name": "锁定",
         "Modifier": "MMonster_AML_Elite01_00_Aim",
-        "Desc": "<color style='color:#f29e38;'>%CasterName</color> will focus attacks on this target.",
+        "Desc": "被<color style='color:#f29e38;'>%CasterName</color>锁定为攻击目标。",
         "CanNotDispel": true
     },
     "280130201": {
-        "Name": "Lock On",
+        "Name": "锁定",
         "Modifier": "MMonster_AML_Elite01_01_DOTAim",
-        "Desc": "<color style='color:#f29e38;'>%CasterName</color> will focus attacks on this target.",
+        "Desc": "被<color style='color:#f29e38;'>%CasterName</color>锁定为攻击目标。",
         "CanNotDispel": true
     },
     "280130202": {
-        "Name": "ATK Boost",
+        "Name": "攻击提高",
         "Modifier": "MMonster_AML_Elite01_01_AttackAdd",
-        "Desc": "Increases ATK by <color style='color:#f29e38;'> [ModifierAttackAddedRatio] </color>, stacking up to <color style='color:#f29e38;'> [ModifierMaxLayer] </color> time(s).",
+        "Desc": "攻击力提高<color style='color:#f29e38;'> [ModifierAttackAddedRatio] </color>，最多叠加<color style='color:#f29e38;'> [ModifierMaxLayer] </color>层。",
         "Type": "Buff"
     },
     "280150102": {
-        "Name": "Lingering Power",
+        "Name": "余威",
         "Modifier": "MMonster_WMonster_W0_Boss_00_Unselectable",
-        "Desc": "Cannot be targeted until Disaster's Right Hand, Dawn's Left Hand, and Antimatter Engine have all been destroyed.",
+        "Desc": "【灾虐的右手】【黎明的左手】【反物质引擎】被全部击溃前无法被指定为攻击目标。",
         "Type": "Buff",
         "CanNotDispel": true
     },
     "280150103": {
-        "Name": "Buff",
+        "Name": "增幅",
         "Modifier": "MMonster_W0_Boss_00_Part2_AttackUp",
-        "Desc": "ATK +<color style='color:#f29e38;'> [MDF_AttackAddedRatio] </color>. Abilities are enhanced.",
+        "Desc": "攻击力提高<color style='color:#f29e38;'> [MDF_AttackAddedRatio] </color>，技能得到强化。",
         "Type": "Buff"
     },
     "280150104": {
-        "Name": "Ascend",
+        "Name": "升变",
         "Modifier": "MMonster_WMonster_W0_Boss_00_Part2_Skill07",
-        "Desc": "Toughness fully regenerates and Weakness Type changes.",
+        "Desc": "韧性完全恢复，弱点发生变化。",
         "Type": "Buff",
         "CanNotDispel": true
     },
     "280150105": {
-        "Name": "Burst",
+        "Name": "爆发",
         "Modifier": "MMonster_W0_Boss_00_Part2_OnPhase3SpeedUp",
-        "Desc": "Speed increased.",
+        "Desc": "速度提高。",
         "Type": "Buff",
         "CanNotDispel": true
     },
     "280150202": {
-        "Name": "Lock On",
+        "Name": "锁定",
         "Modifier": "Monster_W2_Huanlong_00_Sign",
-        "Desc": "<color style='color:#f29e38;'>%CasterName</color> will focus attacks on this target.",
+        "Desc": "被<color style='color:#f29e38;'>%CasterName</color>锁定为攻击目标。",
         "CanNotDispel": true
     },
     "280150203": {
-        "Name": "Vigor",
+        "Name": "愈合",
         "Modifier": "Monster_W2_HuanlongPart_00_Heal",
-        "Desc": "Every action taken restores <color style='color:#f29e38;'> [MDF_HealRatio] </color> HP.",
+        "Desc": "每次行动回复<color style='color:#f29e38;'> [MDF_HealRatio] </color>的生命值。",
         "Type": "Buff"
     },
     "280150204": {
-        "Name": "Bloom",
+        "Name": "绽放",
         "Modifier": "Monster_W2_HuanlongPart_01_Activity",
-        "Desc": "Will use Havoc during the next action. This status can be dispelled by abilities.",
+        "Desc": "下次行动施放【破灭】，该状态可被技能解除。",
         "Type": "Buff"
     },
     "280150205": {
-        "Name": "Vulnerability",
+        "Name": "易伤",
         "Modifier": "Monster_W2_HuanlongPart_01_Success",
-        "Desc": "Increases DMG received by <color style='color:#f29e38;'> [MDF_DamageTakenUpRatio_PerLayer] </color>. This effect is stackable.",
+        "Desc": "受到的伤害提高<color style='color:#f29e38;'> [MDF_DamageTakenUpRatio_PerLayer] </color>，该效果可叠加。",
         "Type": "Debuff"
     },
     "280150206": {
-        "Name": "Repose",
+        "Name": "休眠",
         "Modifier": "Monster_W2_HuanlongPart_01_Dormancy",
-        "Desc": "In Repose.",
+        "Desc": "处于【休眠】状态。",
         "CanNotDispel": true
     },
     "280150208": {
-        "Name": "Weakness Protected",
+        "Name": "弱点无效",
         "Modifier": "Monster_W2_HuanlongPart_01_WeakControl",
-        "Desc": "When Destruction Lotus is not in Bloom, its Toughness cannot be reduced.",
+        "Desc": "当【破灭玄莲】不处于【绽放】状态时，自身韧性无法受到伤害。",
         "CanNotDispel": true
     },
     "280240101": {
-        "Name": "Wind Shear",
+        "Name": "风化",
         "Modifier": "Monster_SW_Boss_00_DOT_Poison",
-        "Desc": "Takes Wind DMG at the start of each turn for a certain number of turns.",
+        "Desc": "一定回合内，每回合开始时受到风属性伤害。",
         "Type": "Debuff"
     },
     "280240102": {
-        "Name": "DMG Boost",
+        "Name": "伤害提高",
         "Modifier": "Monster_SW_Boss_00_DamageUp",
-        "Desc": "Increases DMG dealt by <color style='color:#f29e38;'> [MDF_DamageUpRatio_PerLayer] </color>. This effect is stackable.",
+        "Desc": "造成的伤害提高<color style='color:#f29e38;'> [MDF_DamageUpRatio_PerLayer] </color>，该效果可叠加。",
         "Type": "Buff",
         "CanNotDispel": true
     },
     "280240103": {
-        "Name": "Vulnerability",
+        "Name": "易伤",
         "Modifier": "Monster_SW_Boss_00_DamageTakenUp",
-        "Desc": "Increases DMG received by <color style='color:#f29e38;'> [MDF_DamageTakenUpRatio_PerLayer] </color>. This effect is stackable.",
+        "Desc": "受到的伤害提高<color style='color:#f29e38;'> [MDF_DamageTakenUpRatio_PerLayer] </color>，该效果可叠加。",
         "Type": "Debuff"
     },
     "280240104": {
-        "Name": "Mitosis: Warning",
+        "Name": "分裂•预警",
         "Modifier": "Monster_SW_Minion01_00_Split",
-        "Desc": "Propagate after <color style='color:#f29e38;'> [Modifier_TurnCount] </color> turn(s). Cannot propagate during the turn in which this unit recovers from Weakness Break.",
+        "Desc": "<color style='color:#f29e38;'> [Modifier_TurnCount] </color>回合后进行繁殖，弱点击破效果恢复的回合无法进行繁殖。",
         "CanNotDispel": true
     },
     "280240105": {
-        "Name": "Propagation",
+        "Name": "繁殖",
         "Modifier": "Monster_SW_Minion01_00_SplitEffect",
-        "Desc": "Propagate in the next turn.",
+        "Desc": "下个回合进行繁殖。",
         "CanNotDispel": true
     },
     "280330101": {
-        "Name": "Performance Points",
+        "Name": "绩效点",
         "Modifier": "Monster_Company_Coin",
-        "Desc": "Interastral Peace Corporation's employee Performance Points. Each stack increases DMG dealt by <color style='color:#f29e38;'> [MDF_DamageUpRatio] </color>, stacking up to <color style='color:#f29e38;'> [MaxLayer] </color> time(s). All Performance Points are consumed when this unit uses an attack. Performance Points can be seized by the attacker when this unit's Weakness is Broken or this unit receives a killing blow.",
+        "Desc": "星际和平公司雇员的【绩效点】，每层使持有者造成的伤害提高<color style='color:#f29e38;'> [MDF_DamageUpRatio] </color>，最多叠加<color style='color:#f29e38;'> [MaxLayer] </color>层。攻击时消耗所有【绩效点】。在自身弱点被击破或受到致命攻击时可被攻击者夺取。",
         "Type": "Buff"
     },
     "220020302": {
-        "Name": "Strong Reverberation",
+        "Name": "强烈震荡",
         "Modifier": "MCommon_Shake",
-        "Desc": "Action delayed. Cannot take actions for a certain number of turns.",
+        "Desc": "行动延后，且一定回合内无法行动。",
+        "Type": "Debuff"
+    },
+    "230250105": {
+        "Name": "异梦",
+        "Modifier": "MCommon_CTRL_Sleep",
+        "Desc": "一定回合内无法行动，且每回合开始时回复少量生命值。受到攻击时大幅提高受到的伤害，受到攻击后解除【异梦】状态。",
         "Type": "Debuff"
     }
 }
