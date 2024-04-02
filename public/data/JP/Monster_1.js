@@ -7202,8 +7202,8 @@ var _monster = {
         "Icon": "mostericon/BattleEvent_Marionette.png",
         "Figure": "monsterfigure/Monster_Marionette.png",
         "HPForTrend": [
-            18,
-            12
+            15,
+            11
         ],
         "New": true
     },
