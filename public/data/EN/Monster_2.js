@@ -24802,7 +24802,8 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_3025010.png",
         "Status": [
             230250105
-        ]
+        ],
+        "New": true
     },
     "800101001": {
         "_id": 800101001,
