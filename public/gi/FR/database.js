@@ -1514,7 +1514,7 @@ var _SpiralAbyssDPSData = [
             },
             {
                 "Ver": "4.6v4",
-                "DPS": 3062535
+                "DPS": 3448789
             }
         ]
     },
@@ -13410,9 +13410,19 @@ var _SpiralAbyssFloorConfig = {
                     ]
                 },
                 "Center": -10,
+                "DPS": {
+                    "1": 3062535,
+                    "2": 3062535,
+                    "3": 3062535
+                },
                 "Upper": [
                     {
                         "WaveDesc": 60507,
+                        "Vers": [
+                            1,
+                            2,
+                            3
+                        ],
                         "Monsters": [
                             {
                                 "ID": 60507,
@@ -13444,6 +13454,21 @@ var _SpiralAbyssFloorConfig = {
                                         0,
                                         6
                                     ]
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "WaveDesc": 40701,
+                        "Monsters": [
+                            {
+                                "ID": 40701,
+                                "Note": {
+                                    "Text": "Pneuma<br>Abyss Version"
+                                },
+                                "Num": 1,
+                                "Affix": [
+                                    40701
                                 ]
                             }
                         ]
@@ -13561,9 +13586,7 @@ var _SpiralAbyssFloorConfig = {
                     ]
                 },
                 "DPS": {
-                    "1": 2990468,
-                    "2": 3944822,
-                    "3": 3944822
+                    "1": 2990468
                 },
                 "Center": -10,
                 "Upper": [
