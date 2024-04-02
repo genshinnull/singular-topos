@@ -7342,6 +7342,4 @@ var _monster = {
     }
 }
 
-var _affix = {
-    "200401006": "Pure Fiction Adjusted Kafka: Weakness Changed"
-}
+var _affix = {}
