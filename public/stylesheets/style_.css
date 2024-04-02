@@ -602,7 +602,19 @@ img {
 }
 
 .yuhengcup schedule {
-    width: calc((100% - 20px))
+    width: calc((100% - 20px));
+    display: block;
+    width: calc((100% - 50px) / 3);
+    text-align: center;
+    padding: 10px 5px;
+    border: 1px solid #333;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 5px;
+}
+.yuhengcup schedule.active {
+    background-color: rgb(37, 69, 186);
+    color: #fff;
 }
 .menu_CTRL schedule {
     width: calc((100% - 60px) / 3)
