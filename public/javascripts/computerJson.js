@@ -6365,9 +6365,9 @@ var computer_ = {
 var links = {
     "Head": [
         {
-            "CH": "<b>主页</b>",
-            "EN": "<b>Home</b>",
-            "RU": "<b>Главная</b>"
+            "CH": "<b>妮可少女</b>",
+            "EN": "<b>HomDGCat</b>",
+            "RU": "<b>HomDGCat</b>"
         },
         {
             "CH": "<b>原神</b>",
@@ -6666,7 +6666,7 @@ $('body').on('click', '._menu_', function () {
                 section: [
                     {
                         schedule: {
-                            a: '/gi?lang=' + lang3,
+                            a: 'https://t.me/homdgcat',
                             t: {
                                 span: links.Head[0][lang2],
                                 style: {

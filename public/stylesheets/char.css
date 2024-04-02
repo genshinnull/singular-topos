@@ -371,12 +371,13 @@ schedule {
 
 .control {
     display: flex;
-    margin-top: 0px;
+    margin-bottom: 5px;
+    margin-top: 20px;
 }
 .sbp img {
     height: 36px;
     position: relative;
-    top: 10px;
+    top: 12px;
 }
 .sbp {
     margin-right: 10px;
@@ -537,6 +538,12 @@ schedule {
 .hn_data ul, .hn_data ol, .hn_data li {
     list-style-type: none;
     padding-inline-start: 0px;
+}
+
+.elem_ {
+    position: relative;
+    top: 6.5px;
+    margin-right: 2px;
 }
 
 @media screen and (min-width: 500px) and (max-width: 800px) {

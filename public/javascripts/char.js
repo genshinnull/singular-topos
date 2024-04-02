@@ -1547,7 +1547,7 @@ $(function () {
                 if (S.MaxLevel == 15) recommendLV = 10
                 if (S.MaxLevel == 9) recommendLV = 6
                 if (S.Stance) {
-                    var stanceshow = txt.Avatar_StanceBreak[lang] + (S.Stance[0] ? ('| ' + txt.Avatar_StanceBreak_Specific[0][lang] + "<color style='color:#" + elemcolor[this_avatar.Element] + "'><b>" + S.Stance[0] + '</b></color> ') : '') + (S.Stance[1] ? ('| ' + txt.Avatar_StanceBreak_Specific[1][lang] + "<color style='color:#" + elemcolor[this_avatar.Element] + "'><b>" + S.Stance[1] + '</b></color> ') : '') + (S.Stance[2] ? ('| ' + txt.Avatar_StanceBreak_Specific[2][lang] + "<color style='color:#" + elemcolor[this_avatar.Element] + "'><b>" + S.Stance[2] + '</b></color> ') : '')
+                    var stanceshow = `<img class='elem_' src='${imgpre}images/Element/${this_avatar.Element}.png'>-` + (S.Stance[0] ? ('| ' + txt.Avatar_StanceBreak_Specific[0][lang] + "<color style='color:#" + elemcolor[this_avatar.Element] + "'><b>" + S.Stance[0] + '</b></color> ') : '') + (S.Stance[1] ? ('| ' + txt.Avatar_StanceBreak_Specific[1][lang] + "<color style='color:#" + elemcolor[this_avatar.Element] + "'><b>" + S.Stance[1] + '</b></color> ') : '') + (S.Stance[2] ? ('| ' + txt.Avatar_StanceBreak_Specific[2][lang] + "<color style='color:#" + elemcolor[this_avatar.Element] + "'><b>" + S.Stance[2] + '</b></color> ') : '')
                 } else {
                     var stanceshow = ''
                 }
@@ -1578,6 +1578,92 @@ $(function () {
                         },
                         {
                             div: [
+                                {
+                                    p: [
+                                        {
+                                            span: S.Type ? S.Type : '',
+                                            class: 'sbp',
+                                            style: {
+                                                'font-weight': 'bold',
+                                                //color: "#f29e38"
+                                            },
+                                            when: Boolean(S.Type)
+                                        },
+                                        {
+                                            span: S.Tag ? S.Tag : '',
+                                            class: 'sbp',
+                                            style: {
+                                                'font-weight': 'bold',
+                                                //color: "#f29e38"
+                                            },
+                                            when: Boolean(S.Tag)
+                                        },
+                                        {
+                                            span: [
+                                                {
+                                                    img: imgpre + 'images/Misc/PointBPFull.png'
+                                                },
+                                                {
+                                                    span: (S.BP > 0) ? ('+' + S.BP) : (S.BP ? S.BP.toString() : '')
+                                                }
+                                            ],
+                                            class: 'sbp',
+                                            when: S.BP,
+                                        },
+                                        {
+                                            span: [
+                                                {
+                                                    img: imgpre + 'images/AddProp/IconEnergyLimit.png'
+                                                },
+                                                {
+                                                    span: S.SPNeed ? S.SPNeed.toFixed(0) : ''
+                                                }
+                                            ],
+                                            class: 'sbp',
+                                            when: S.SPNeed
+                                        },
+                                        {
+                                            span: [
+                                                {
+                                                    img: imgpre + 'images/AddProp/IconEnergyRecovery.png'
+                                                },
+                                                {
+                                                    span: (S.SPAdd > 0) ? ('+' + S.SPAdd) : (S.SPAdd ? S.SPAdd.toString() : '')
+                                                }
+                                            ],
+                                            class: 'sbp',
+                                            when: S.SPAdd
+                                        },
+                                        {
+                                            span: [
+                                                {
+                                                    img: imgpre + 'images/AddProp/IconEnergyRecovery.png',
+                                                    style: {
+                                                        opacity: '0'
+                                                    }
+                                                }
+                                            ],
+                                            class: 'sbp',
+                                            when: (!S.SPAdd) && (!S.SPNeed) && (!S.BP)
+                                        },
+                                    ],
+                                    style: {
+                                        'margin-bottom': '12px',
+                                        'margin-top': '-16px'
+                                    },
+                                    when: (S.Type != "") && !S.Type.includes("dev")
+                                },
+                                {
+                                    p: param(S.Desc, S.Params ? S.Params[recommendLV - 1] : []).replaceAll('<br><br>', '<p style="height:0.7em;width:100%;"> </p>'),
+                                    class: 'sd sd-' + s
+                                },
+                                {
+                                    p: stanceshow.replaceAll("-|", " "),
+                                    when: S.Stance && (S.Stance[0] + S.Stance[1] + S.Stance[2]),
+                                    style: {
+                                        'margin-top': '10px'
+                                    }
+                                },
                                 {
                                     div: [
                                         {
@@ -1619,79 +1705,6 @@ $(function () {
                                     class: 'control',
                                     when: S.MaxLevel > 1
                                 },
-                                {
-                                    p: param(S.Desc, S.Params ? S.Params[recommendLV - 1] : []),
-                                    class: 'sd sd-' + s
-                                },
-                                {
-                                    p: stanceshow.replaceAll("：| ", "：").replaceAll(": | ", ": "),
-                                    when: S.Stance && (S.Stance[0] + S.Stance[1] + S.Stance[2]),
-                                    style: {
-                                        'margin-top': '10px'
-                                    }
-                                },
-                                {
-                                    p: [
-                                        {
-                                            span: S.Type ? S.Type : '',
-                                            class: 'sbp',
-                                            style: {
-                                                'font-weight': 'bold',
-                                                color: "#" + elemcolor[this_avatar.Element]
-                                            },
-                                            when: Boolean(S.Type)
-                                        },
-                                        {
-                                            span: S.Tag ? S.Tag : '',
-                                            class: 'sbp',
-                                            style: {
-                                                'font-weight': 'bold',
-                                                color: "#" + elemcolor[this_avatar.Element]
-                                            },
-                                            when: Boolean(S.Tag)
-                                        },
-                                        {
-                                            span: [
-                                                {
-                                                    img: imgpre + 'images/Misc/PointBPFull.png'
-                                                },
-                                                {
-                                                    span: (S.BP > 0) ? ('+' + S.BP) : (S.BP ? S.BP.toString() : '')
-                                                }
-                                            ],
-                                            class: 'sbp',
-                                            when: S.BP,
-                                        },
-                                        {
-                                            span: [
-                                                {
-                                                    img: imgpre + 'images/AddProp/IconEnergyLimit.png'
-                                                },
-                                                {
-                                                    span: S.SPNeed ? S.SPNeed.toFixed(0) : ''
-                                                }
-                                            ],
-                                            class: 'sbp',
-                                            when: S.SPNeed
-                                        },
-                                        {
-                                            span: [
-                                                {
-                                                    img: imgpre + 'images/AddProp/IconEnergyRecovery.png'
-                                                },
-                                                {
-                                                    span: (S.SPAdd > 0) ? ('+' + S.SPAdd) : (S.SPAdd ? S.SPAdd.toString() : '')
-                                                }
-                                            ],
-                                            class: 'sbp',
-                                            when: S.SPAdd
-                                        },
-                                    ],
-                                    style: {
-                                        'margin-top': '10px'
-                                    },
-                                    when: (S.Type != "") && !S.Type.includes("dev")
-                                }
                             ],
                             class: 'a_section_content',
                             a: {

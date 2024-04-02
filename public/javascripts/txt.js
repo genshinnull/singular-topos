@@ -369,11 +369,11 @@ var txt = {
         },
         {
             "CH": "所有 ",
-            "EN": "All  "
+            "EN": "All "
         },
         {
             "CH": "相邻 ",
-            "EN": "Adjacent  "
+            "EN": "Adjacent "
         }
     ],
     "Avatar_Aggro": {
@@ -535,9 +535,9 @@ var props = {
 var links = {
     "Head": [
         {
-            "CH": "<b>主页</b>",
-            "EN": "<b>Home</b>",
-            "RU": "<b>Главная</b>"
+            "CH": "<b>妮可少女</b>",
+            "EN": "<b>HomDGCat</b>",
+            "RU": "<b>HomDGCat</b>"
         },
         {
             "CH": "<b>原神</b>",
@@ -806,7 +806,7 @@ function popLinks(l) {
                 section: [
                     {
                         schedule: {
-                            a: '/sr?lang=' + l,
+                            a: 'https://t.me/homdgcat',
                             t: {
                                 span: links.Head[0][l],
                                 style: {
