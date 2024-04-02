@@ -13460,6 +13460,9 @@ var _SpiralAbyssFloorConfig = {
                     },
                     {
                         "WaveDesc": 40701,
+                        "Vers": [
+                            4
+                        ],
                         "Monsters": [
                             {
                                 "ID": 40701,
@@ -13469,6 +13472,12 @@ var _SpiralAbyssFloorConfig = {
                                 "Num": 1,
                                 "Affix": [
                                     40701
+                                ],
+                                "Pos": [
+                                    [
+                                        0,
+                                        0
+                                    ]
                                 ]
                             }
                         ]
