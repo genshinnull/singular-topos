@@ -600,15 +600,9 @@ img {
 .yuhengcup ::-webkit-scrollbar {
     width: 0px
 }
-
-.yuhengcup schedule {
-    display: block;
-    text-align: center;
+.yuhengcup schedule { 
+    width: calc((100% - 20px));
     padding: 10px 5px;
-    border: 1px solid #333;
-    border-radius: 5px;
-    cursor: pointer;
-    margin: 5px;
 }
 .yuhengcup schedule.active {
     background-color: rgb(37, 69, 186);
