@@ -1,20 +1,16 @@
 var txt = {
     "Title": {
-        "CH": "库据数杯衡玉",
-        "EN": "ikiW taCGDmoH",
-        "RU": "ikiW taCGDmoH"
+        "CH": "玉衡杯数据库",
+        "EN": "HomDGCat Wiki",
+        "RU": "HomDGCat Wiki",
     },
     "Affix": {
         "CH": " | <color style='color:#0066FF;'>玉衡杯数据库 homdgcat.wiki</color> | <color style='color:#0066FF;'>t.me/homdgcat</color> | <color style='color:#0066FF;'>b站@妮可少女</color>",
         "EN": " | <color style='color:#0066FF;'>homdgcat.wiki</color> | <color style='color:#0066FF;'>t.me/homdgcat</color>"
     },
-    "Subtitle_Acutal": {
+    "Subtitle": {
         "CH": "<p><b>homdgcat.wiki | <span style='white-space:pre;'><a href='http://t.me/homdgcat' target='_blank'>妮可少女 HomDGCat</a></span></b></p>",
         "EN": "<p><b>homdgcat.wiki | <span style='white-space:pre;'><a href='http://t.me/homdgcat' target='_blank'>t.me/homdgcat</a></span></b></p>"
-    },
-    "Subtitle": {
-        "CH": "<p><b><span style='white-space:pre;'><a href='http://t.me/homdgcat' target='_blank'>taCGDmoH 女少可妮</a></span> | ikiw.tacgdmoh</b></p>",
-        "EN": "<p><b><span style='white-space:pre;'><a href='http://t.me/homdgcat' target='_blank'>tacgdmoh/em.t</a></span> | ikiw.tacgdmoh</b></p>",
     },
     "ChooseTitle": {
         "CH": "（星穹铁道）",

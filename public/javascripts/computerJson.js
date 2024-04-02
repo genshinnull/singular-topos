@@ -6,14 +6,14 @@ var computer_ = {
             "RU": "homdgcat.wiki | t.me/homdgcat"
         },
         "TITLE": {
-            "CH": "库据数杯衡玉",
-            "EN": "ikiW taCGDmoH",
-            "RU": "ikiW taCGDmoH"
+            "CH": "玉衡杯数据库",
+            "EN": "HomDGCat Wiki",
+            "RU": "HomDGCat Wiki",
         },
         "Title": {
-            "CH": "库据数杯衡玉",
-            "EN": "ikiW taCGDmoH",
-            "RU": "ikiW taCGDmoH"
+            "CH": "玉衡杯数据库",
+            "EN": "HomDGCat Wiki",
+            "RU": "HomDGCat Wiki",
         },
         "Affix": {
             "CH": " | <color style='color:#0066FF;'>玉衡杯数据库 homdgcat.wiki</color> | <color style='color:#0066FF;'>t.me/homdgcat</color> | <color style='color:#0066FF;'>b站@妮可少女</color>",
@@ -21,11 +21,6 @@ var computer_ = {
             "RU": " | <color style='color:#0066FF;'>homdgcat.wiki</color> | <color style='color:#0066FF;'>t.me/homdgcat</color>"
         },
         "Subtitle": {
-            "CH": "<p><b><span style='white-space:pre;'><a href='http://t.me/homdgcat' target='_blank'>tacgdmoh/em.t</a></span> | ikiw.tacgdmoh</b></p>",
-            "EN": "<p><b><span style='white-space:pre;'><a href='http://t.me/homdgcat' target='_blank'>tacgdmoh/em.t</a></span> | ikiw.tacgdmoh</b></p>",
-            "RU": "<p><b><span style='white-space:pre;'><a href='http://t.me/homdgcat' target='_blank'>tacgdmoh/em.t</a></span> | ikiw.tacgdmoh</b></p>",
-        },
-        "Subtitle_Actual": {
             "CH": "<p><b>homdgcat.wiki | <span style='white-space:pre;'><a href='http://t.me/homdgcat' target='_blank'>t.me/homdgcat</a></span></b></p>",
             "EN": "<p><b>homdgcat.wiki | <span style='white-space:pre;'><a href='http://t.me/homdgcat' target='_blank'>t.me/homdgcat</a></span></b></p>",
             "RU": "<p><b>homdgcat.wiki | <span style='white-space:pre;'><a href='http://t.me/homdgcat' target='_blank'>t.me/homdgcat</a></span></b></p>"
