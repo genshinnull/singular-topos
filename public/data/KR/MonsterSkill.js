@@ -9408,7 +9408,7 @@ var _monsterskill = {
         "SP": 0,
         "Threat": true,
         "DMG": [
-            3
+            2.4
         ]
     },
     "302501007": {
@@ -9426,7 +9426,7 @@ var _monsterskill = {
         "Threat": true,
         "DMG": [
             5,
-            1
+            0.75
         ]
     },
     "302501009": {
@@ -9471,7 +9471,7 @@ var _monsterskill = {
         "Desc": "소환물이 받는 피해를 전부 페나코니 Boss가 받게 된다. 자신과 소환물의 약점이 격파되면 행동 게이지가 감소한다. 또한, 자신의 강인성이 1스택 소모될 때마다 아군에게 [실드 상태]를 부여한다",
         "SP": 0,
         "DMG": [
-            3.5
+            4
         ],
         "DEFIgnore": 1
     },
@@ -10951,7 +10951,7 @@ var _monsterskill = {
         "SP": 0,
         "Threat": true,
         "DMG": [
-            3
+            2.4
         ]
     },
     "302501207": {
@@ -10969,7 +10969,7 @@ var _monsterskill = {
         "Threat": true,
         "DMG": [
             5,
-            1
+            0.75
         ]
     },
     "302501209": {
@@ -11014,7 +11014,7 @@ var _monsterskill = {
         "Desc": "The DMG dealt to the Echoes of Faded Dreams is taken by the Harmonious Choirinstead. When this unit and Echoes of Faded Dreams get Weakness Broken, additionally delays action. For every stack of this unit's Toughness that is broken, applies the Walk in Light state to friendly units.",
         "SP": 0,
         "DMG": [
-            3.3
+            4
         ],
         "DEFIgnore": 1
     },

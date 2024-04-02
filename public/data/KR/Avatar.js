@@ -3719,55 +3719,58 @@ var _changelog = [
         "Ver": "2.2v2",
         "Logs": [
             {
-                "Name": "Robin",
-                "Color": "Phys",
+                "Name": "Characters Lightcones",
                 "Notes": [
-                    "",
-                    ""
+                    "No changes."
                 ]
             },
             {
-                "Name": "Boothill",
-                "Color": "Phys",
+                "Name": "MoC Turbulence",
                 "Notes": [
-                    "",
-                    ""
+                    "``Phase 2`Max Stacks 4 → 5"
                 ]
             },
             {
-                "Name": "Trailblazer",
-                "Color": "Imaginary",
+                "Name": "Weekly Boss",
+                "Mon": true,
                 "Notes": [
-                    "",
-                    ""
+                    "``Phase 1 & 2`DMG decreased.",
+                    "``Phase 3`Toughness increased. Shield strength increased. (The Shield given to all characters after breaking Weakness)"
                 ]
             },
             {
-                "Name": "Flowing Nightglow",
+                "Name": "The Past, Present, and Eternal Show",
+                "Mon": true,
                 "Notes": [
-                    "",
-                    ""
+                    "HP: 36 → 33<br>(Unit: Mask of No Thought, a Fragmentum enemy)"
                 ]
             },
             {
-                "Name": "Sailing Towards a Second Life",
+                "Name": "\"Past Confined and Caged\"",
+                "Mon": true,
                 "Notes": [
-                    "",
-                    ""
+                    "SPD: 132 → 119"
                 ]
             },
             {
-                "Name": "For Tomorrow's Journey",
+                "Name": "\"Tomorrow in Harmonious Chords\"",
+                "Mon": true,
                 "Notes": [
-                    "",
-                    ""
+                    "SPD: 132 → 119"
                 ]
             },
             {
-                "Name": "Boundless Choreo",
+                "Name": "\"Present Inebriated in Revelry\"",
+                "Mon": true,
                 "Notes": [
-                    "",
-                    ""
+                    "SPD: 158 → 145"
+                ]
+            },
+            {
+                "Name": "Memory Zone Meme \"Insatiable Vanity\"",
+                "Mon": true,
+                "Notes": [
+                    "Toughness: 1 → 3"
                 ]
             }
         ]

@@ -9408,7 +9408,7 @@ var _monsterskill = {
         "SP": 0,
         "Threat": true,
         "DMG": [
-            3
+            2.4
         ]
     },
     "302501007": {
@@ -9426,7 +9426,7 @@ var _monsterskill = {
         "Threat": true,
         "DMG": [
             5,
-            1
+            0.75
         ]
     },
     "302501009": {
@@ -9468,10 +9468,10 @@ var _monsterskill = {
     "302501014": {
         "Key": "SkillP02",
         "Name": "Talent 1",
-        "Desc": "The DMG dealt to all summons is taken by Penacony Boss instead.<br>In Phases 1 and 2, has 4 summons and has @3# layers of @8# Toughness.<br>In Phase 3, has no summons and has @9# layers of @4# Toughness.<br>When each layer of Toughness is broken, triggers Break DMG and stacks <1> Shield to all characters ``(shared by all)`.<br>When all layers of Toughness is broken, enters the Broken state, and action is delayed by @75%#. (@200%# in Phase 3)<br>When summons are Weakness Broken, action is delayed by @100%#.",
+        "Desc": "The DMG dealt to all summons is taken by Penacony Boss instead.<br>In Phases 1 and 2, has 4 summons and has @3# layers of @6# Toughness.<br>In Phase 3, has no summons and has @9# layers of @3.6# Toughness.<br>When each layer of Toughness is broken, triggers Break DMG and stacks <1> Shield to all characters ``(shared by all)`.<br>When all layers of Toughness is broken, enters the Broken state, and action is delayed by @75%#. (@200%# in Phase 3)<br>When summons are Weakness Broken, action is delayed by @100%#.",
         "SP": 0,
         "DMG": [
-            3.5
+            4
         ],
         "DEFIgnore": 1
     },
@@ -10951,7 +10951,7 @@ var _monsterskill = {
         "SP": 0,
         "Threat": true,
         "DMG": [
-            3
+            2.4
         ]
     },
     "302501207": {
@@ -10969,7 +10969,7 @@ var _monsterskill = {
         "Threat": true,
         "DMG": [
             5,
-            1
+            0.75
         ]
     },
     "302501209": {
@@ -11011,10 +11011,10 @@ var _monsterskill = {
     "302501214": {
         "Key": "SkillP02",
         "Name": "Talent 1",
-        "Desc": "The DMG dealt to all summons is taken by Penacony Boss instead.<br>In Phases 1 and 2, has 4 summons and has @3# layers of @8# Toughness.<br>In Phase 3, has no summons and has @9# layers of @4# Toughness.<br>When each layer of Toughness is broken, triggers Break DMG and stacks <1> Shield to all characters ``(shared by all)`.<br>When all layers of Toughness is broken, enters the Broken state, and action is delayed by @75%#. (@200%# in Phase 3)<br>When summons are Weakness Broken, action is delayed by @100%#.",
+        "Desc": "The DMG dealt to all summons is taken by Penacony Boss instead.<br>In Phases 1 and 2, has 4 summons and has @3# layers of @8# Toughness.<br>In Phase 3, has no summons and has @9# layers of @4.8# Toughness.<br>When each layer of Toughness is broken, triggers Break DMG and stacks <1> Shield to all characters ``(shared by all)`.<br>When all layers of Toughness is broken, enters the Broken state, and action is delayed by @75%#. (@200%# in Phase 3)<br>When summons are Weakness Broken, action is delayed by @100%#.",
         "SP": 0,
         "DMG": [
-            3.3
+            4
         ],
         "DEFIgnore": 1
     },

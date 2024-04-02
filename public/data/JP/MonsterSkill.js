@@ -9408,7 +9408,7 @@ var _monsterskill = {
         "SP": 0,
         "Threat": true,
         "DMG": [
-            3
+            2.4
         ]
     },
     "302501007": {
@@ -9426,7 +9426,7 @@ var _monsterskill = {
         "Threat": true,
         "DMG": [
             5,
-            1
+            0.75
         ]
     },
     "302501009": {
@@ -9471,7 +9471,7 @@ var _monsterskill = {
         "Desc": "召喚物が受けるダメージはすべてピノコニーボスが負担する。自身と召喚物が弱点撃破された時、行動がさらに遅延する。さらに自身の靭性が1層撃破されるごとに、味方に「バリア状態」を付与する。",
         "SP": 0,
         "DMG": [
-            3.5
+            4
         ],
         "DEFIgnore": 1
     },
@@ -10951,7 +10951,7 @@ var _monsterskill = {
         "SP": 0,
         "Threat": true,
         "DMG": [
-            3
+            2.4
         ]
     },
     "302501207": {
@@ -10969,7 +10969,7 @@ var _monsterskill = {
         "Threat": true,
         "DMG": [
             5,
-            1
+            0.75
         ]
     },
     "302501209": {
@@ -11014,7 +11014,7 @@ var _monsterskill = {
         "Desc": "The DMG dealt to the Echoes of Faded Dreams is taken by the Harmonious Choirinstead. When this unit and Echoes of Faded Dreams get Weakness Broken, additionally delays action. For every stack of this unit's Toughness that is broken, applies the Walk in Light state to friendly units.",
         "SP": 0,
         "DMG": [
-            3.3
+            4
         ],
         "DEFIgnore": 1
     },
