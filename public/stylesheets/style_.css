@@ -609,7 +609,14 @@ img {
     color: #fff;
 }
 .menu_CTRL schedule {
-    width: calc((100% - 60px) / 3)
+    width: calc((100% - 60px) / 3);
+    display: block;
+    text-align: center;
+    padding: 10px 5px;
+    border: 1px solid #333;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 5px;
 }
 
 h3>span.title {
