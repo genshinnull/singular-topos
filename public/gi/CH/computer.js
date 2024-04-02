@@ -1209,8 +1209,7 @@ var _Kingdoms = [
                 "Name": "12-2 上半",
                 "Interval": "12-2",
                 "Monsters": [
-                    60507,
-                    60508
+                    40701
                 ]
             },
             {
@@ -1353,6 +1352,12 @@ var _RESStateDescTextConfig = {
     },
     "4660501_Water": {
         "Text": "清涟"
+    },
+    "4661101_NoArmor": {
+        "Text": "无护甲"
+    },
+    "4661101_Weak": {
+        "Text": "瘫痪"
     }
 }
 
@@ -18239,12 +18244,28 @@ var _Monsters = {
         "Title": [
             "温顺的潜在伙伴"
         ],
-        "Desc": "最高难度：角色无增益词条，时间限制 90s 。",
+        "Desc": "最高难度：角色无增益词条，时间限制 90s 。<br>头顶高处的花冠附有<b><color style='color:#FF0000;'>36U</color> 火元素核心</b>，是深渊法师护盾的 3 倍。<br>击破花冠后，根部会生成<b><color style='color:#FF0000;'>4U</color> 火元素核心</b>，同时产生斥力风场阻止角色靠近。<br>击破根部核心后，爆炎树瘫痪 18s ，期间抗性大幅降低。瘫痪恢复后重新生成花冠顶部的核心。",
         "Color": "Fire",
-        "HP": 0,
-        "HPCurve": 1,
-        "ATK": 0,
-        "ATKCurve": 3,
+        "HP": 43.2,
+        "HPCurve": 2,
+        "ATK": 13.933,
+        "ATKCurve": 4,
+        "RESBase": {
+            "Phys": 3.3,
+            "Fire": 3.7,
+            "Water": 3.1,
+            "Elec": 3.1,
+            "Ice": 3.1,
+            "Grass": 3.1,
+            "Wind": 3.1,
+            "Rock": 3.1
+        },
+        "RESState": [
+            {
+                "State": "4661101_Weak",
+                "All": -3
+            }
+        ],
         "Icon": [
             "pr"
         ],
@@ -18260,12 +18281,34 @@ var _Monsters = {
         "Title": [
             "讨厌爆炎树果实"
         ],
-        "Desc": "最高难度：角色无增益词条，时间限制 90s 。",
+        "Desc": "最高难度：角色无增益词条，时间限制 90s 。<br>初始具有 <b><color style='color:#70AD47;'>16U</color> 草元素护甲</b>，使全部抗性提升。破除后失去抗性提升。<br>受到雷元素攻击，或被触发激化反应时，会积累充能。受到火元素攻击时，会失去全部充能。<br>充能满后，会施放强力的终结技，持续 10~20s ，随后瘫痪 20s 。瘫痪恢复后，护甲也会恢复。",
         "Color": "Grass",
-        "HP": 0,
+        "HP": 43.2,
         "HPCurve": 2,
-        "ATK": 0,
+        "ATK": 13.933,
         "ATKCurve": 4,
+        "RESBase": {
+            "Phys": 0.7,
+            "Fire": 0.7,
+            "Water": 0.7,
+            "Elec": 0.7,
+            "Ice": 0.7,
+            "Grass": 1.5,
+            "Wind": 0.7,
+            "Rock": 0.7
+        },
+        "RESState": [
+            {
+                "State": "4661101_NoArmor",
+                "All": -0.4,
+                "Grass": -0.3
+            },
+            {
+                "State": "4661101_Weak",
+                "All": -0.7,
+                "Grass": -0.3
+            }
+        ],
         "Icon": [
             "jpt"
         ],
