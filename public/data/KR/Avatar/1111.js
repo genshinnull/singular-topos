@@ -48,6 +48,62 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1111_Normal"
         }
     },
+    "111108": {
+        "Pre": {
+            "Name": "Sky-Shatter Fist",
+            "MaxLevel": 9,
+            "Type": "Basic ATK",
+            "Tag": "Single Target",
+            "Desc": "Consumes 2 stacks of Fighting Will. First, uses Direct Punch to deal 3 hits, with each hit dealing Physical DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Luka's ATK to a single enemy target.<br>Then, uses Rising Uppercut to deal 1 hit, dealing Physical DMG equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of Luka's ATK to the single enemy target.",
+            "Params": [
+                [
+                    0.1,
+                    0.4
+                ],
+                [
+                    0.12,
+                    0.48
+                ],
+                [
+                    0.14,
+                    0.56
+                ],
+                [
+                    0.16,
+                    0.64
+                ],
+                [
+                    0.18,
+                    0.72
+                ],
+                [
+                    0.2,
+                    0.8
+                ],
+                [
+                    0.22,
+                    0.88
+                ],
+                [
+                    0.24,
+                    0.96
+                ],
+                [
+                    0.26,
+                    1.04
+                ]
+            ],
+            "BP": 1,
+            "SPAdd": 20.0,
+            "AttackType": "Normal",
+            "Stance": [
+                2.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_1111_Normal02"
+        }
+    },
     "111102": {
         "Pre": {
             "Name": "Lacerating Fist",
@@ -421,62 +477,6 @@ var _avatarskill_ = {
                 0.0
             ],
             "Icon": "SkillIcon_1111_Maze"
-        }
-    },
-    "111108": {
-        "Pre": {
-            "Name": "Sky-Shatter Fist",
-            "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Consumes 2 stacks of Fighting Will. First, uses Direct Punch to deal 3 hits, with each hit dealing Physical DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Luka's ATK to a single enemy target.<br>Then, uses Rising Uppercut to deal 1 hit, dealing Physical DMG equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of Luka's ATK to the single enemy target.",
-            "Params": [
-                [
-                    0.1,
-                    0.4
-                ],
-                [
-                    0.12,
-                    0.48
-                ],
-                [
-                    0.14,
-                    0.56
-                ],
-                [
-                    0.16,
-                    0.64
-                ],
-                [
-                    0.18,
-                    0.72
-                ],
-                [
-                    0.2,
-                    0.8
-                ],
-                [
-                    0.22,
-                    0.88
-                ],
-                [
-                    0.24,
-                    0.96
-                ],
-                [
-                    0.26,
-                    1.04
-                ]
-            ],
-            "BP": 1,
-            "SPAdd": 20.0,
-            "AttackType": "Normal",
-            "Stance": [
-                2.0,
-                0.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_1111_Normal02"
         }
     }
 }

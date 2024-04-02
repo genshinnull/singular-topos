@@ -48,114 +48,87 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1205_Normal"
         }
     },
-    "120502": {
+    "120508": {
         "Pre": {
-            "Name": "Hellscape",
-            "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Enhance",
-            "Desc": "Consumes HP equal to <b>#1[p]</b> of Blade's Max HP to enter the Hellscape state.<br>When Hellscape is active, his Skill cannot be used, his DMG dealt increases by <color style='color:#f29e38;'><b>#4[p]</b></color>, and his Basic ATK Shard Sword is enhanced to Forest of Swords for <b>#2[f]</b> turn(s).<br>If Blade's current HP is insufficient, his HP will be reduced to 1 when he uses his Skill.<br>This Skill does not regenerate Energy. Using this Skill does not end the current turn.<br>Hidden Stat: #3[f]",
+            "Name": "Forest of Swords",
+            "MaxLevel": 9,
+            "Type": "Basic ATK",
+            "Tag": "Blast",
+            "Desc": "Consumes HP equal to <b>#1[p]</b> of Blade's Max HP and deals Wind DMG equal to the sum of <color style='color:#f29e38;'><b>#2[p]</b></color> of his ATK and <color style='color:#f29e38;'><b>#4[p]</b></color> of his Max HP to a single enemy. In addition, deals Wind DMG equal to the sum of <color style='color:#f29e38;'><b>#3[p]</b></color> of Blade's ATK and <color style='color:#f29e38;'><b>#5[p]</b></color> of his Max HP to adjacent targets.<br>If Blade's current HP is insufficient, his HP will be reduced to 1 when using Forest of Swords.<br>Forest of Swords cannot regenerate Skill Points.",
             "Params": [
                 [
-                    0.3,
-                    3.0,
-                    1.0,
-                    0.12
+                    0.1,
+                    0.2,
+                    0.08,
+                    0.5,
+                    0.2
                 ],
                 [
-                    0.3,
-                    3.0,
-                    1.0,
-                    0.148
+                    0.1,
+                    0.24,
+                    0.096,
+                    0.6,
+                    0.24
                 ],
                 [
-                    0.3,
-                    3.0,
-                    1.0,
-                    0.176
+                    0.1,
+                    0.28,
+                    0.112,
+                    0.7,
+                    0.28
                 ],
                 [
-                    0.3,
-                    3.0,
-                    1.0,
-                    0.204
+                    0.1,
+                    0.32,
+                    0.128,
+                    0.8,
+                    0.32
                 ],
                 [
-                    0.3,
-                    3.0,
-                    1.0,
-                    0.232
+                    0.1,
+                    0.36,
+                    0.144,
+                    0.9,
+                    0.36
                 ],
                 [
-                    0.3,
-                    3.0,
-                    1.0,
-                    0.26
-                ],
-                [
-                    0.3,
-                    3.0,
-                    1.0,
-                    0.295
-                ],
-                [
-                    0.3,
-                    3.0,
-                    1.0,
-                    0.33
-                ],
-                [
-                    0.3,
-                    3.0,
-                    1.0,
-                    0.365
-                ],
-                [
-                    0.3,
-                    3.0,
+                    0.1,
+                    0.4,
+                    0.16,
                     1.0,
                     0.4
                 ],
                 [
-                    0.3,
-                    3.0,
-                    1.0,
-                    0.428
+                    0.1,
+                    0.44,
+                    0.176,
+                    1.1,
+                    0.44
                 ],
                 [
-                    0.3,
-                    3.0,
-                    1.0,
-                    0.456
+                    0.1,
+                    0.48,
+                    0.192,
+                    1.2,
+                    0.48
                 ],
                 [
-                    0.3,
-                    3.0,
-                    1.0,
-                    0.484
-                ],
-                [
-                    0.3,
-                    3.0,
-                    1.0,
-                    0.512
-                ],
-                [
-                    0.3,
-                    3.0,
-                    1.0,
-                    0.54
+                    0.1,
+                    0.52,
+                    0.208,
+                    1.3,
+                    0.52
                 ]
             ],
-            "BP": -1,
-            "SPAdd": 0,
-            "AttackType": "BPSkill",
+            "BP": 0,
+            "SPAdd": 30.0,
+            "AttackType": "Normal",
             "Stance": [
+                2.0,
                 0.0,
-                0.0,
-                0.0
+                1.0
             ],
-            "Icon": "SkillIcon_1205_BP"
+            "Icon": "SkillIcon_1205_Normal02"
         }
     },
     "120503": {
@@ -314,6 +287,161 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1205_Ultra"
         }
     },
+    "120506": {
+        "Pre": {
+            "Name": "Attack",
+            "MaxLevel": 1,
+            "Type": "",
+            "Tag": "",
+            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Params": [
+                []
+            ],
+            "BP": 0,
+            "SPAdd": 0,
+            "AttackType": "MazeNormal",
+            "Stance": [
+                1.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_1205_Normal"
+        }
+    },
+    "120507": {
+        "Pre": {
+            "Name": "Karma Wind",
+            "MaxLevel": 1,
+            "Type": "Technique",
+            "Tag": "",
+            "Desc": "Immediately attacks the enemy. After entering combat, consumes <b>#2[p]</b> of Blade's Max HP while dealing Wind DMG equal to <b>#1[p]</b> of his Max HP to all enemies.<br>If Blade's current HP is insufficient, his HP will be reduced to 1 when this Technique is used.",
+            "Params": [
+                [
+                    0.4,
+                    0.2
+                ]
+            ],
+            "BP": 0,
+            "SPAdd": 0,
+            "AttackType": "Maze",
+            "Stance": [
+                2.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_1205_Maze"
+        }
+    },
+    "120502": {
+        "Pre": {
+            "Name": "Hellscape",
+            "MaxLevel": 15,
+            "Type": "Skill",
+            "Tag": "Enhance",
+            "Desc": "Consumes HP equal to <b>#1[p]</b> of Blade's Max HP to enter the Hellscape state.<br>When Hellscape is active, his Skill cannot be used, his DMG dealt increases by <color style='color:#f29e38;'><b>#4[p]</b></color>, and his Basic ATK Shard Sword is enhanced to Forest of Swords for <b>#2[f]</b> turn(s).<br>If Blade's current HP is insufficient, his HP will be reduced to 1 when he uses his Skill.<br>This Skill does not regenerate Energy. Using this Skill does not end the current turn.<br>Hidden Stat: #3[f]",
+            "Params": [
+                [
+                    0.3,
+                    3.0,
+                    1.0,
+                    0.12
+                ],
+                [
+                    0.3,
+                    3.0,
+                    1.0,
+                    0.148
+                ],
+                [
+                    0.3,
+                    3.0,
+                    1.0,
+                    0.176
+                ],
+                [
+                    0.3,
+                    3.0,
+                    1.0,
+                    0.204
+                ],
+                [
+                    0.3,
+                    3.0,
+                    1.0,
+                    0.232
+                ],
+                [
+                    0.3,
+                    3.0,
+                    1.0,
+                    0.26
+                ],
+                [
+                    0.3,
+                    3.0,
+                    1.0,
+                    0.295
+                ],
+                [
+                    0.3,
+                    3.0,
+                    1.0,
+                    0.33
+                ],
+                [
+                    0.3,
+                    3.0,
+                    1.0,
+                    0.365
+                ],
+                [
+                    0.3,
+                    3.0,
+                    1.0,
+                    0.4
+                ],
+                [
+                    0.3,
+                    3.0,
+                    1.0,
+                    0.428
+                ],
+                [
+                    0.3,
+                    3.0,
+                    1.0,
+                    0.456
+                ],
+                [
+                    0.3,
+                    3.0,
+                    1.0,
+                    0.484
+                ],
+                [
+                    0.3,
+                    3.0,
+                    1.0,
+                    0.512
+                ],
+                [
+                    0.3,
+                    3.0,
+                    1.0,
+                    0.54
+                ]
+            ],
+            "BP": -1,
+            "SPAdd": 0,
+            "AttackType": "BPSkill",
+            "Stance": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_1205_BP"
+        }
+    },
     "120504": {
         "Pre": {
             "Name": "Shuhu's Gift",
@@ -421,134 +549,6 @@ var _avatarskill_ = {
                 0.0
             ],
             "Icon": "SkillIcon_1205_Passive"
-        }
-    },
-    "120506": {
-        "Pre": {
-            "Name": "Attack",
-            "MaxLevel": 1,
-            "Type": "",
-            "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
-            "Params": [
-                []
-            ],
-            "BP": 0,
-            "SPAdd": 0,
-            "AttackType": "MazeNormal",
-            "Stance": [
-                1.0,
-                0.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_1205_Normal"
-        }
-    },
-    "120507": {
-        "Pre": {
-            "Name": "Karma Wind",
-            "MaxLevel": 1,
-            "Type": "Technique",
-            "Tag": "",
-            "Desc": "Immediately attacks the enemy. After entering combat, consumes <b>#2[p]</b> of Blade's Max HP while dealing Wind DMG equal to <b>#1[p]</b> of his Max HP to all enemies.<br>If Blade's current HP is insufficient, his HP will be reduced to 1 when this Technique is used.",
-            "Params": [
-                [
-                    0.4,
-                    0.2
-                ]
-            ],
-            "BP": 0,
-            "SPAdd": 0,
-            "AttackType": "Maze",
-            "Stance": [
-                2.0,
-                0.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_1205_Maze"
-        }
-    },
-    "120508": {
-        "Pre": {
-            "Name": "Forest of Swords",
-            "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Blast",
-            "Desc": "Consumes HP equal to <b>#1[p]</b> of Blade's Max HP and deals Wind DMG equal to the sum of <color style='color:#f29e38;'><b>#2[p]</b></color> of his ATK and <color style='color:#f29e38;'><b>#4[p]</b></color> of his Max HP to a single enemy. In addition, deals Wind DMG equal to the sum of <color style='color:#f29e38;'><b>#3[p]</b></color> of Blade's ATK and <color style='color:#f29e38;'><b>#5[p]</b></color> of his Max HP to adjacent targets.<br>If Blade's current HP is insufficient, his HP will be reduced to 1 when using Forest of Swords.<br>Forest of Swords cannot regenerate Skill Points.",
-            "Params": [
-                [
-                    0.1,
-                    0.2,
-                    0.08,
-                    0.5,
-                    0.2
-                ],
-                [
-                    0.1,
-                    0.24,
-                    0.096,
-                    0.6,
-                    0.24
-                ],
-                [
-                    0.1,
-                    0.28,
-                    0.112,
-                    0.7,
-                    0.28
-                ],
-                [
-                    0.1,
-                    0.32,
-                    0.128,
-                    0.8,
-                    0.32
-                ],
-                [
-                    0.1,
-                    0.36,
-                    0.144,
-                    0.9,
-                    0.36
-                ],
-                [
-                    0.1,
-                    0.4,
-                    0.16,
-                    1.0,
-                    0.4
-                ],
-                [
-                    0.1,
-                    0.44,
-                    0.176,
-                    1.1,
-                    0.44
-                ],
-                [
-                    0.1,
-                    0.48,
-                    0.192,
-                    1.2,
-                    0.48
-                ],
-                [
-                    0.1,
-                    0.52,
-                    0.208,
-                    1.3,
-                    0.52
-                ]
-            ],
-            "BP": 0,
-            "SPAdd": 30.0,
-            "AttackType": "Normal",
-            "Stance": [
-                2.0,
-                0.0,
-                1.0
-            ],
-            "Icon": "SkillIcon_1205_Normal02"
         }
     }
 }

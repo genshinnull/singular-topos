@@ -1353,6 +1353,12 @@ var _RESStateDescTextConfig = {
     },
     "4660501_Water": {
         "Text": "Clear Ripples"
+    },
+    "4661101_NoArmor": {
+        "Text": "No Armor"
+    },
+    "4661101_Weak": {
+        "Text": "Paralyzed"
     }
 }
 
@@ -18239,12 +18245,28 @@ var _Monsters = {
         "Title": [
             "Gentle Potential Companion"
         ],
-        "Desc": "Highest difficulty: No character buffs, time limit 90s.",
+        "Desc": "Highest difficulty: No character buffs, time limit 90s.<br>High up on its head is a <b><color style='color:#FF0000;'>36U</color> Pyro Primary Core</b>, 3 times the GU of Pyro Abys Mages' shield.<br>After destroying the Primary Core, a <b><color style='color:#FF0000;'>4U</color> Pyro Secondary Core</b> will generate at its root, and it will summon a strong pushing vortex that blows away any characters near its root.<br>After destroying the Secondary Core, it will fall into paralysis for 18s, during which all RES is greatly decreased. After recovering, will regenerate its Primary Core.",
         "Color": "Fire",
-        "HP": 0,
-        "HPCurve": 1,
-        "ATK": 0,
-        "ATKCurve": 3,
+        "HP": 43.2,
+        "HPCurve": 2,
+        "ATK": 13.933,
+        "ATKCurve": 4,
+        "RESBase": {
+            "Phys": 3.3,
+            "Fire": 3.7,
+            "Water": 3.1,
+            "Elec": 3.1,
+            "Ice": 3.1,
+            "Grass": 3.1,
+            "Wind": 3.1,
+            "Rock": 3.1
+        },
+        "RESState": [
+            {
+                "State": "4661101_Weak",
+                "All": -3
+            }
+        ],
         "Icon": [
             "pr"
         ],
@@ -18260,12 +18282,34 @@ var _Monsters = {
         "Title": [
             "Hates Pyro Regisvine Fruits"
         ],
-        "Desc": "Highest difficulty: No character buffs, time limit 90s.",
+        "Desc": "Highest difficulty: No character buffs, time limit 90s.<br>Initially has <b><color style='color:#70AD47;'>16U</color> Dendro Armor</b>, increasing all RES. Destroying the armor will remove the RES increase.<br>When taking Electro DMG or suffering from a Catalysis Reaction, will gain Energy. When taking Pyro DMG, will lose all Energy.<br>When Energy reaches its limit, will unleash powerful attacks for 10s~20s, then fall into paralysis for 20s. After recovering, will regenerate its Dendro Armor.",
         "Color": "Grass",
-        "HP": 0,
+        "HP": 43.2,
         "HPCurve": 2,
-        "ATK": 0,
+        "ATK": 13.933,
         "ATKCurve": 4,
+        "RESBase": {
+            "Phys": 0.7,
+            "Fire": 0.7,
+            "Water": 0.7,
+            "Elec": 0.7,
+            "Ice": 0.7,
+            "Grass": 1.5,
+            "Wind": 0.7,
+            "Rock": 0.7
+        },
+        "RESState": [
+            {
+                "State": "4661101_NoArmor",
+                "All": -0.4,
+                "Grass": -0.3
+            },
+            {
+                "State": "4661101_Weak",
+                "All": -0.7,
+                "Grass": -0.3
+            }
+        ],
         "Icon": [
             "jpt"
         ],

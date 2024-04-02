@@ -48,6 +48,62 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1315_Normal"
         }
     },
+    "131508": {
+        "v1": {
+            "Name": "Fanning the Hammer",
+            "MaxLevel": 9,
+            "Type": "Basic ATK",
+            "Tag": "Single Target",
+            "Desc": "Deals Physical DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Boothill's ATK to a single enemy target. For every stack of Pocket Trickshot, deals an additional hit with Physical DMG equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of Boothill's ATK to the target. This attack cannot regenerate Energy.<br>Fanning the Hammer cannot recover Skill Points, and can only target the enemy currently with Standoff.",
+            "Params": [
+                [
+                    0.9,
+                    0.1
+                ],
+                [
+                    1.08,
+                    0.12
+                ],
+                [
+                    1.26,
+                    0.14
+                ],
+                [
+                    1.44,
+                    0.16
+                ],
+                [
+                    1.62,
+                    0.18
+                ],
+                [
+                    1.8,
+                    0.2
+                ],
+                [
+                    1.98,
+                    0.22
+                ],
+                [
+                    2.16,
+                    0.24
+                ],
+                [
+                    2.34,
+                    0.26
+                ]
+            ],
+            "BP": 0,
+            "SPAdd": 30.0,
+            "AttackType": "Normal",
+            "Stance": [
+                2.0,
+                0.0,
+                1.0
+            ],
+            "Icon": "SkillIcon_1315_Normal02"
+        }
+    },
     "131502": {
         "v1": {
             "Name": "Sizzlin' Tango",
@@ -406,62 +462,6 @@ var _avatarskill_ = {
                 0.0
             ],
             "Icon": "SkillIcon_1315_Maze"
-        }
-    },
-    "131508": {
-        "v1": {
-            "Name": "Fanning the Hammer",
-            "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Physical DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Boothill's ATK to a single enemy target. For every stack of Pocket Trickshot, deals an additional hit with Physical DMG equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of Boothill's ATK to the target. This attack cannot regenerate Energy.<br>Fanning the Hammer cannot recover Skill Points, and can only target the enemy currently with Standoff.",
-            "Params": [
-                [
-                    0.9,
-                    0.1
-                ],
-                [
-                    1.08,
-                    0.12
-                ],
-                [
-                    1.26,
-                    0.14
-                ],
-                [
-                    1.44,
-                    0.16
-                ],
-                [
-                    1.62,
-                    0.18
-                ],
-                [
-                    1.8,
-                    0.2
-                ],
-                [
-                    1.98,
-                    0.22
-                ],
-                [
-                    2.16,
-                    0.24
-                ],
-                [
-                    2.34,
-                    0.26
-                ]
-            ],
-            "BP": 0,
-            "SPAdd": 30.0,
-            "AttackType": "Normal",
-            "Stance": [
-                2.0,
-                0.0,
-                1.0
-            ],
-            "Icon": "SkillIcon_1315_Normal02"
         }
     }
 }

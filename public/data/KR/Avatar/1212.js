@@ -48,6 +48,101 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1212_Normal"
         }
     },
+    "121209": {
+        "Pre": {
+            "Name": "Moon On Glacial River",
+            "MaxLevel": 15,
+            "Type": "Skill",
+            "Tag": "Blast",
+            "Desc": "Deals Ice DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Jingliu's ATK to a single enemy, and deals Ice DMG equal to <color style='color:#f29e38;'><b>#3[p]</b></color> of Jingliu's ATK to adjacent enemies. Consumes <b>#2[f]</b> stack(s) of Syzygy. Using this ability does not consume Skill Points.",
+            "Params": [
+                [
+                    1.25,
+                    1.0,
+                    0.625
+                ],
+                [
+                    1.375,
+                    1.0,
+                    0.6875
+                ],
+                [
+                    1.5,
+                    1.0,
+                    0.75
+                ],
+                [
+                    1.625,
+                    1.0,
+                    0.8125
+                ],
+                [
+                    1.75,
+                    1.0,
+                    0.875
+                ],
+                [
+                    1.875,
+                    1.0,
+                    0.9375
+                ],
+                [
+                    2.03125,
+                    1.0,
+                    1.01562
+                ],
+                [
+                    2.1875,
+                    1.0,
+                    1.09375
+                ],
+                [
+                    2.34375,
+                    1.0,
+                    1.17188
+                ],
+                [
+                    2.5,
+                    1.0,
+                    1.25
+                ],
+                [
+                    2.625,
+                    1.0,
+                    1.3125
+                ],
+                [
+                    2.75,
+                    1.0,
+                    1.375
+                ],
+                [
+                    2.875,
+                    1.0,
+                    1.4375
+                ],
+                [
+                    3.0,
+                    1.0,
+                    1.5
+                ],
+                [
+                    3.125,
+                    1.0,
+                    1.5625
+                ]
+            ],
+            "BP": 0,
+            "SPAdd": 30.0,
+            "AttackType": "BPSkill",
+            "Stance": [
+                2.0,
+                0.0,
+                1.0
+            ],
+            "Icon": "SkillIcon_1212_BP02"
+        }
+    },
     "121202": {
         "Pre": {
             "Name": "Transcendent Flash",
@@ -440,101 +535,6 @@ var _avatarskill_ = {
                 0.0
             ],
             "Icon": "SkillIcon_1212_Maze"
-        }
-    },
-    "121209": {
-        "Pre": {
-            "Name": "Moon On Glacial River",
-            "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Blast",
-            "Desc": "Deals Ice DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Jingliu's ATK to a single enemy, and deals Ice DMG equal to <color style='color:#f29e38;'><b>#3[p]</b></color> of Jingliu's ATK to adjacent enemies. Consumes <b>#2[f]</b> stack(s) of Syzygy. Using this ability does not consume Skill Points.",
-            "Params": [
-                [
-                    1.25,
-                    1.0,
-                    0.625
-                ],
-                [
-                    1.375,
-                    1.0,
-                    0.6875
-                ],
-                [
-                    1.5,
-                    1.0,
-                    0.75
-                ],
-                [
-                    1.625,
-                    1.0,
-                    0.8125
-                ],
-                [
-                    1.75,
-                    1.0,
-                    0.875
-                ],
-                [
-                    1.875,
-                    1.0,
-                    0.9375
-                ],
-                [
-                    2.03125,
-                    1.0,
-                    1.01562
-                ],
-                [
-                    2.1875,
-                    1.0,
-                    1.09375
-                ],
-                [
-                    2.34375,
-                    1.0,
-                    1.17188
-                ],
-                [
-                    2.5,
-                    1.0,
-                    1.25
-                ],
-                [
-                    2.625,
-                    1.0,
-                    1.3125
-                ],
-                [
-                    2.75,
-                    1.0,
-                    1.375
-                ],
-                [
-                    2.875,
-                    1.0,
-                    1.4375
-                ],
-                [
-                    3.0,
-                    1.0,
-                    1.5
-                ],
-                [
-                    3.125,
-                    1.0,
-                    1.5625
-                ]
-            ],
-            "BP": 0,
-            "SPAdd": 30.0,
-            "AttackType": "BPSkill",
-            "Stance": [
-                2.0,
-                0.0,
-                1.0
-            ],
-            "Icon": "SkillIcon_1212_BP02"
         }
     }
 }

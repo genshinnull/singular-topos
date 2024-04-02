@@ -48,6 +48,62 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_8003_Normal"
         }
     },
+    "800308": {
+        "Pre": {
+            "Name": "Ice-Breaking Light",
+            "MaxLevel": 9,
+            "Type": "Basic ATK",
+            "Tag": "Blast",
+            "Desc": "Consumes 4 stacks of Magma Will to enhance Basic ATK, dealing Fire DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of the Trailblazer's ATK to a single enemy and Fire DMG to equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of the Trailblazer's ATK to enemies adjacent to it.",
+            "Params": [
+                [
+                    0.9,
+                    0.36
+                ],
+                [
+                    0.99,
+                    0.396
+                ],
+                [
+                    1.08,
+                    0.432
+                ],
+                [
+                    1.17,
+                    0.468
+                ],
+                [
+                    1.26,
+                    0.504
+                ],
+                [
+                    1.35,
+                    0.54
+                ],
+                [
+                    1.4625,
+                    0.585
+                ],
+                [
+                    1.575,
+                    0.63
+                ],
+                [
+                    1.6875,
+                    0.675
+                ]
+            ],
+            "BP": 1,
+            "SPAdd": 30.0,
+            "AttackType": "Normal",
+            "Stance": [
+                2.0,
+                0.0,
+                1.0
+            ],
+            "Icon": "SkillIcon_8003_Normal"
+        }
+    },
     "800302": {
         "Pre": {
             "Name": "Ever-Burning Amber",
@@ -377,62 +433,6 @@ var _avatarskill_ = {
                 0.0
             ],
             "Icon": "SkillIcon_8003_Maze"
-        }
-    },
-    "800308": {
-        "Pre": {
-            "Name": "Ice-Breaking Light",
-            "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Blast",
-            "Desc": "Consumes 4 stacks of Magma Will to enhance Basic ATK, dealing Fire DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of the Trailblazer's ATK to a single enemy and Fire DMG to equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of the Trailblazer's ATK to enemies adjacent to it.",
-            "Params": [
-                [
-                    0.9,
-                    0.36
-                ],
-                [
-                    0.99,
-                    0.396
-                ],
-                [
-                    1.08,
-                    0.432
-                ],
-                [
-                    1.17,
-                    0.468
-                ],
-                [
-                    1.26,
-                    0.504
-                ],
-                [
-                    1.35,
-                    0.54
-                ],
-                [
-                    1.4625,
-                    0.585
-                ],
-                [
-                    1.575,
-                    0.63
-                ],
-                [
-                    1.6875,
-                    0.675
-                ]
-            ],
-            "BP": 1,
-            "SPAdd": 30.0,
-            "AttackType": "Normal",
-            "Stance": [
-                2.0,
-                0.0,
-                1.0
-            ],
-            "Icon": "SkillIcon_8003_Normal"
         }
     }
 }

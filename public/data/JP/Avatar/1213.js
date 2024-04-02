@@ -48,6 +48,165 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1213_Normal"
         }
     },
+    "121308": {
+        "Pre": {
+            "Name": "Transcendence",
+            "MaxLevel": 9,
+            "Type": "Basic ATK",
+            "Tag": "Single Target",
+            "Desc": "Uses a 3-hit attack and deals Imaginary DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Dan Heng • Imbibitor Lunae's ATK to a single enemy target.",
+            "Params": [
+                [
+                    1.3
+                ],
+                [
+                    1.56
+                ],
+                [
+                    1.82
+                ],
+                [
+                    2.08
+                ],
+                [
+                    2.34
+                ],
+                [
+                    2.6
+                ],
+                [
+                    2.86
+                ],
+                [
+                    3.12
+                ],
+                [
+                    3.38
+                ]
+            ],
+            "BP": -1,
+            "SPAdd": 30.0,
+            "AttackType": "Normal",
+            "Stance": [
+                2.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_1213_Normal02"
+        }
+    },
+    "121310": {
+        "Pre": {
+            "Name": "Divine Spear",
+            "MaxLevel": 9,
+            "Type": "Basic ATK",
+            "Tag": "Blast",
+            "Desc": "Uses a 5-hit attack and deals Imaginary DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Dan Heng • Imbibitor Lunae's ATK to a single enemy target. From the fourth hit onward, simultaneously deals Imaginary DMG equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of Dan Heng • Imbibitor Lunae's ATK to adjacent targets.",
+            "Params": [
+                [
+                    1.9,
+                    0.3
+                ],
+                [
+                    2.28,
+                    0.36
+                ],
+                [
+                    2.66,
+                    0.42
+                ],
+                [
+                    3.04,
+                    0.48
+                ],
+                [
+                    3.42,
+                    0.54
+                ],
+                [
+                    3.8,
+                    0.6
+                ],
+                [
+                    4.18,
+                    0.66
+                ],
+                [
+                    4.56,
+                    0.72
+                ],
+                [
+                    4.94,
+                    0.78
+                ]
+            ],
+            "BP": -2,
+            "SPAdd": 35.0,
+            "AttackType": "Normal",
+            "Stance": [
+                3.0,
+                0.0,
+                1.0
+            ],
+            "Icon": "SkillIcon_1213_Normal03"
+        }
+    },
+    "121312": {
+        "Pre": {
+            "Name": "Fulgurant Leap",
+            "MaxLevel": 9,
+            "Type": "Basic ATK",
+            "Tag": "Blast",
+            "Desc": "Uses a 7-hit attack and deals Imaginary DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Dan Heng • Imbibitor Lunae's ATK to a single enemy target. From the fourth hit onward, simultaneously deal Imaginary DMG equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of Dan Heng • Imbibitor Lunae's ATK to adjacent targets.",
+            "Params": [
+                [
+                    2.5,
+                    0.9
+                ],
+                [
+                    3.0,
+                    1.08
+                ],
+                [
+                    3.5,
+                    1.26
+                ],
+                [
+                    4.0,
+                    1.44
+                ],
+                [
+                    4.5,
+                    1.62
+                ],
+                [
+                    5.0,
+                    1.8
+                ],
+                [
+                    5.5,
+                    1.98
+                ],
+                [
+                    6.0,
+                    2.16
+                ],
+                [
+                    6.5,
+                    2.34
+                ]
+            ],
+            "BP": -3,
+            "SPAdd": 40.0,
+            "AttackType": "Normal",
+            "Stance": [
+                4.0,
+                0.0,
+                2.0
+            ],
+            "Icon": "SkillIcon_1213_Normal04"
+        }
+    },
     "121302": {
         "Pre": {
             "Name": "Dracore Libre",
@@ -364,53 +523,6 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1213_Maze"
         }
     },
-    "121308": {
-        "Pre": {
-            "Name": "Transcendence",
-            "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Uses a 3-hit attack and deals Imaginary DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Dan Heng • Imbibitor Lunae's ATK to a single enemy target.",
-            "Params": [
-                [
-                    1.3
-                ],
-                [
-                    1.56
-                ],
-                [
-                    1.82
-                ],
-                [
-                    2.08
-                ],
-                [
-                    2.34
-                ],
-                [
-                    2.6
-                ],
-                [
-                    2.86
-                ],
-                [
-                    3.12
-                ],
-                [
-                    3.38
-                ]
-            ],
-            "BP": -1,
-            "SPAdd": 30.0,
-            "AttackType": "Normal",
-            "Stance": [
-                2.0,
-                0.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_1213_Normal02"
-        }
-    },
     "121309": {
         "Pre": {
             "Name": "Cancel",
@@ -430,118 +542,6 @@ var _avatarskill_ = {
                 0.0
             ],
             "Icon": "SkillIcon_CommonReturn"
-        }
-    },
-    "121310": {
-        "Pre": {
-            "Name": "Divine Spear",
-            "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Blast",
-            "Desc": "Uses a 5-hit attack and deals Imaginary DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Dan Heng • Imbibitor Lunae's ATK to a single enemy target. From the fourth hit onward, simultaneously deals Imaginary DMG equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of Dan Heng • Imbibitor Lunae's ATK to adjacent targets.",
-            "Params": [
-                [
-                    1.9,
-                    0.3
-                ],
-                [
-                    2.28,
-                    0.36
-                ],
-                [
-                    2.66,
-                    0.42
-                ],
-                [
-                    3.04,
-                    0.48
-                ],
-                [
-                    3.42,
-                    0.54
-                ],
-                [
-                    3.8,
-                    0.6
-                ],
-                [
-                    4.18,
-                    0.66
-                ],
-                [
-                    4.56,
-                    0.72
-                ],
-                [
-                    4.94,
-                    0.78
-                ]
-            ],
-            "BP": -2,
-            "SPAdd": 35.0,
-            "AttackType": "Normal",
-            "Stance": [
-                3.0,
-                0.0,
-                1.0
-            ],
-            "Icon": "SkillIcon_1213_Normal03"
-        }
-    },
-    "121312": {
-        "Pre": {
-            "Name": "Fulgurant Leap",
-            "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Blast",
-            "Desc": "Uses a 7-hit attack and deals Imaginary DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Dan Heng • Imbibitor Lunae's ATK to a single enemy target. From the fourth hit onward, simultaneously deal Imaginary DMG equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of Dan Heng • Imbibitor Lunae's ATK to adjacent targets.",
-            "Params": [
-                [
-                    2.5,
-                    0.9
-                ],
-                [
-                    3.0,
-                    1.08
-                ],
-                [
-                    3.5,
-                    1.26
-                ],
-                [
-                    4.0,
-                    1.44
-                ],
-                [
-                    4.5,
-                    1.62
-                ],
-                [
-                    5.0,
-                    1.8
-                ],
-                [
-                    5.5,
-                    1.98
-                ],
-                [
-                    6.0,
-                    2.16
-                ],
-                [
-                    6.5,
-                    2.34
-                ]
-            ],
-            "BP": -3,
-            "SPAdd": 40.0,
-            "AttackType": "Normal",
-            "Stance": [
-                4.0,
-                0.0,
-                2.0
-            ],
-            "Icon": "SkillIcon_1213_Normal04"
         }
     }
 }

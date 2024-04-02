@@ -899,7 +899,7 @@ $(function () {
                             })
                         })
                     },
-                    class: 'mon_head',
+                    class: 'mon_head delll',
                     style: {
                         'margin-bottom': '15px'
                     }
@@ -910,7 +910,7 @@ $(function () {
                 },
             ]
         })
-        $('.content_2').fadeIn(1000)
+        $('.content_2').show()
         renderAvatar(cur_avatar_page)
         if (!loaded.includes(this_avatar._id)) {
             let script_computer_a = document.createElement('script')
@@ -1210,7 +1210,8 @@ $(function () {
                             {
                                 div: [
                                     {
-                                        img: imgpre + 'images/Misc/_SPD.png'
+                                        img: imgpre + 'images/Misc/_SPD.png',
+                                        class: 'special_2'
                                     },
                                     {
                                         span: (window.innerWidth >= 800 ? props.SPD[lang] : '') + ' <b>' + stats.SPD.toFixed(0) + '</b> '
@@ -1452,7 +1453,7 @@ $(function () {
                 }
             }, 200)
         }
-        if (i > 2) {
+        if (i > 2 && i != 9) {
             $('.mon_body').render([
                 {
                     div: {
@@ -1525,6 +1526,17 @@ $(function () {
                     when: !this_avatar.Rarity
                 }
             ])
+        }
+        if (i == 9) {
+            $('.mon_body').render({
+                hr: '',
+                style: {
+                    'margin': '16px 0',
+                    'background-color': '#27363E',
+                    width: '100%',
+                    height: '1.2px'
+                }
+            })
         }
         if (i == 3 || i == 9) {
             $('.stat_ver_choose select').val(this_avatar_cur_ver)
@@ -1696,6 +1708,17 @@ $(function () {
             var skill_id = (this_avatar._id > 8000) ? ((this_avatar._id % 2 == 1) ? this_avatar._id : this_avatar._id - 1) : this_avatar._id
             $('.stat_ver_choose select').val(this_avatar_cur_ver)
             ST = _avatarskilltree[this_avatar._id][this_avatar_cur_ver]
+            if (i == 3 || i == 9) {
+                $('.mon_body').render({
+                    hr: '',
+                    style: {
+                        'margin': '16px 0',
+                        'background-color': '#27363E',
+                        width: '100%',
+                        height: '1px'
+                    }
+                })
+            }
             $('.mon_body').render([
                 {
                     div: [
@@ -1849,6 +1872,17 @@ $(function () {
         }
         if (i == 5 || i == 3 || i == 9) {
             $('.stat_ver_choose select').val(this_avatar_cur_ver)
+            if (i == 3 || i == 9) {
+                $('.mon_body').render({
+                    hr: '',
+                    style: {
+                        'margin': '16px 0',
+                        'background-color': '#27363E',
+                        width: '100%',
+                        height: '1.2px'
+                    }
+                })
+            }
             this_avatar.Ranks.forEach(function (s, i) {
                 var S = _avatarrank[s]
                 var skill_id = (this_avatar._id > 8000) ? ((this_avatar._id % 2 == 1) ? this_avatar._id : this_avatar._id - 1) : this_avatar._id
@@ -1991,6 +2025,12 @@ $(function () {
 
     $('body').on('dblclick', ".special", function () {
         renderAvatar(9)
+        $('.delll').hide()
+    })
+    $('body').on('dblclick', ".special_2", function () {
+        $('.content_2').empty().hide()
+        $('.content').show()
+        $('container').scrollTop(0)
     })
 
     $('body').on('click', '.avatar_mat img', function () {
@@ -2232,7 +2272,7 @@ $(function () {
                 },
             ]
         })
-        $('.content_2').fadeIn(1000)
+        $('.content_2').show()
         if (!loaded.includes(this_weapon._id)) {
             let script_computer_a = document.createElement('script')
             script_computer_a.src = '/data/' + lang3 + '/Weapon/' + this_weapon._id + '.js'

@@ -1440,174 +1440,6 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1308_Passive"
         }
     },
-    "130806": {
-        "v1": {
-            "Name": "Attack",
-            "MaxLevel": 1,
-            "Type": "",
-            "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
-            "Params": [
-                []
-            ],
-            "BP": 0,
-            "SPAdd": 0,
-            "AttackType": "MazeNormal",
-            "Stance": [
-                1.0,
-                0.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_1308_Normal"
-        },
-        "v2": {
-            "Name": "Attack",
-            "MaxLevel": 1,
-            "Type": "",
-            "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
-            "Params": [
-                []
-            ],
-            "BP": 0,
-            "SPAdd": 0,
-            "AttackType": "MazeNormal",
-            "Stance": [
-                1.0,
-                0.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_1308_Normal"
-        },
-        "v3": {
-            "Name": "Attack",
-            "MaxLevel": 1,
-            "Type": "",
-            "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
-            "Params": [
-                []
-            ],
-            "BP": 0,
-            "SPAdd": 0,
-            "AttackType": "MazeNormal",
-            "Stance": [
-                1.0,
-                0.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_1308_Normal"
-        },
-        "v4": {
-            "Name": "Attack",
-            "MaxLevel": 1,
-            "Type": "",
-            "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
-            "Params": [
-                []
-            ],
-            "BP": 0,
-            "SPAdd": 0,
-            "AttackType": "MazeNormal",
-            "Stance": [
-                1.0,
-                0.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_1308_Normal"
-        }
-    },
-    "130807": {
-        "v1": {
-            "Name": "Quadrivalent Ascendance",
-            "MaxLevel": 1,
-            "Type": "Technique",
-            "Tag": "",
-            "Desc": "Immediately attacks the enemy. After entering battle, Acheron gains <b>#2[f]</b> point(s) of Slashed Dream and deals Lightning DMG equal to <b>#1[p]</b> of Acheron's ATK to all enemies, as well as inflicting <b>#2[f]</b> stack(s) of Crimson Knot on a single random enemy.<br>If the enemy has Red Karma, they will be immediately defeated and will not enter combat. The Technique Point is not spent if the attack does not hit an enemy.",
-            "Params": [
-                [
-                    0.8,
-                    2.0
-                ]
-            ],
-            "BP": 0,
-            "SPAdd": 0,
-            "AttackType": "Maze",
-            "Stance": [
-                2.0,
-                0.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_1308_Maze"
-        },
-        "v2": {
-            "Name": "Quadrivalent Ascendance",
-            "MaxLevel": 1,
-            "Type": "Technique",
-            "Tag": "",
-            "Desc": "Attacks the enemy. After entering battle, at the start of every wave, deals Lightning DMG equal to <b>#1[p]</b> of Acheron's ATK to all enemies, as well as reduces Toughness of all enemies irrespective of Weakness Types, and grants Acheron <color style='color:#f29e38;'><b>#2[f]</b></color> point of Slashed Dream and inflicts <color style='color:#f29e38;'><b>#2[f]</b></color> stack of Crimson Knot on a single random enemy the next time her Ultimate is cast.<br><br>When triggering Weakness Break this way, triggers the Lightning Weakness Break effect.<br><br>If the enemy has Red Karma, they will be immediately defeated and will not enter combat. The Technique Point is not spent if the attack does not hit an enemy.",
-            "Params": [
-                [
-                    2.0,
-                    1.0
-                ]
-            ],
-            "BP": 0,
-            "SPAdd": 0,
-            "AttackType": "Maze",
-            "Stance": [
-                2.0,
-                0.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_1308_Maze"
-        },
-        "v3": {
-            "Name": "Quadrivalent Ascendance",
-            "MaxLevel": 1,
-            "Type": "Technique",
-            "Tag": "",
-            "Desc": "Immediately attacks the enemy, and gains Quadrivalent Ascendance at the start of every wave, dealing Lightning DMG equal to <b>#1[p]</b> of Acheron's ATK to all enemies and reduces Toughness of all enemies irrespective of Weakness Types. When inflicting Weakness Break, triggers the Lightning Weakness Break effect.<br>Quadrivalent Ascendance: The next time Acheron uses her Ultimate, she gains <b>#2[f]</b> points of Slashed Dream and inflicts <b>#2[f]</b> stack(s) of Crimson Knot on a single random enemy.<br>If a normal enemy is attacked, they will be immediately defeated and will not enter combat. The Technique Point is not spent if the attack does not hit an enemy.",
-            "Params": [
-                [
-                    2.0,
-                    1.0
-                ]
-            ],
-            "BP": 0,
-            "SPAdd": 0,
-            "AttackType": "Maze",
-            "Stance": [
-                2.0,
-                0.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_1308_Maze"
-        },
-        "v4": {
-            "Name": "Quadrivalent Ascendance",
-            "MaxLevel": 1,
-            "Type": "Technique",
-            "Tag": "",
-            "Desc": "Immediately attacks the enemy. At the start of each wave, gains Quadrivalent Ascendance, dealing Lightning DMG equal to <b>104201.0%</b> of Acheron's ATK to all enemies and reducing Toughness of all enemies irrespective of Weakness Types. When Weakness is broken, triggers the Lightning Weakness Break effect.<br>Quadrivalent Ascendance: After using the Ultimate, Acheron gains <b>1042.02</b> point(s) of Slashed Dream and inflicts <b>1042.02</b> stack(s) of Crimson Knot on a single random enemy.<br>If attacking a normal enemy, immediately defeats them without entering combat. When not hitting any enemies, no Technique Points are consumed.",
-            "Params": [
-                [
-                    2.0,
-                    1.0
-                ]
-            ],
-            "BP": 0,
-            "SPAdd": 0,
-            "AttackType": "Maze",
-            "Stance": [
-                2.0,
-                0.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_1308_Maze"
-        }
-    },
     "130814": {
         "v1": {
             "Name": "Rainblade",
@@ -2982,6 +2814,174 @@ var _avatarskill_ = {
                 0.0
             ],
             "Icon": "SkillIcon_1308_Ultra"
+        }
+    },
+    "130806": {
+        "v1": {
+            "Name": "Attack",
+            "MaxLevel": 1,
+            "Type": "",
+            "Tag": "",
+            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Params": [
+                []
+            ],
+            "BP": 0,
+            "SPAdd": 0,
+            "AttackType": "MazeNormal",
+            "Stance": [
+                1.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_1308_Normal"
+        },
+        "v2": {
+            "Name": "Attack",
+            "MaxLevel": 1,
+            "Type": "",
+            "Tag": "",
+            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Params": [
+                []
+            ],
+            "BP": 0,
+            "SPAdd": 0,
+            "AttackType": "MazeNormal",
+            "Stance": [
+                1.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_1308_Normal"
+        },
+        "v3": {
+            "Name": "Attack",
+            "MaxLevel": 1,
+            "Type": "",
+            "Tag": "",
+            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Params": [
+                []
+            ],
+            "BP": 0,
+            "SPAdd": 0,
+            "AttackType": "MazeNormal",
+            "Stance": [
+                1.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_1308_Normal"
+        },
+        "v4": {
+            "Name": "Attack",
+            "MaxLevel": 1,
+            "Type": "",
+            "Tag": "",
+            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Params": [
+                []
+            ],
+            "BP": 0,
+            "SPAdd": 0,
+            "AttackType": "MazeNormal",
+            "Stance": [
+                1.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_1308_Normal"
+        }
+    },
+    "130807": {
+        "v1": {
+            "Name": "Quadrivalent Ascendance",
+            "MaxLevel": 1,
+            "Type": "Technique",
+            "Tag": "",
+            "Desc": "Immediately attacks the enemy. After entering battle, Acheron gains <b>#2[f]</b> point(s) of Slashed Dream and deals Lightning DMG equal to <b>#1[p]</b> of Acheron's ATK to all enemies, as well as inflicting <b>#2[f]</b> stack(s) of Crimson Knot on a single random enemy.<br>If the enemy has Red Karma, they will be immediately defeated and will not enter combat. The Technique Point is not spent if the attack does not hit an enemy.",
+            "Params": [
+                [
+                    0.8,
+                    2.0
+                ]
+            ],
+            "BP": 0,
+            "SPAdd": 0,
+            "AttackType": "Maze",
+            "Stance": [
+                2.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_1308_Maze"
+        },
+        "v2": {
+            "Name": "Quadrivalent Ascendance",
+            "MaxLevel": 1,
+            "Type": "Technique",
+            "Tag": "",
+            "Desc": "Attacks the enemy. After entering battle, at the start of every wave, deals Lightning DMG equal to <b>#1[p]</b> of Acheron's ATK to all enemies, as well as reduces Toughness of all enemies irrespective of Weakness Types, and grants Acheron <color style='color:#f29e38;'><b>#2[f]</b></color> point of Slashed Dream and inflicts <color style='color:#f29e38;'><b>#2[f]</b></color> stack of Crimson Knot on a single random enemy the next time her Ultimate is cast.<br><br>When triggering Weakness Break this way, triggers the Lightning Weakness Break effect.<br><br>If the enemy has Red Karma, they will be immediately defeated and will not enter combat. The Technique Point is not spent if the attack does not hit an enemy.",
+            "Params": [
+                [
+                    2.0,
+                    1.0
+                ]
+            ],
+            "BP": 0,
+            "SPAdd": 0,
+            "AttackType": "Maze",
+            "Stance": [
+                2.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_1308_Maze"
+        },
+        "v3": {
+            "Name": "Quadrivalent Ascendance",
+            "MaxLevel": 1,
+            "Type": "Technique",
+            "Tag": "",
+            "Desc": "Immediately attacks the enemy, and gains Quadrivalent Ascendance at the start of every wave, dealing Lightning DMG equal to <b>#1[p]</b> of Acheron's ATK to all enemies and reduces Toughness of all enemies irrespective of Weakness Types. When inflicting Weakness Break, triggers the Lightning Weakness Break effect.<br>Quadrivalent Ascendance: The next time Acheron uses her Ultimate, she gains <b>#2[f]</b> points of Slashed Dream and inflicts <b>#2[f]</b> stack(s) of Crimson Knot on a single random enemy.<br>If a normal enemy is attacked, they will be immediately defeated and will not enter combat. The Technique Point is not spent if the attack does not hit an enemy.",
+            "Params": [
+                [
+                    2.0,
+                    1.0
+                ]
+            ],
+            "BP": 0,
+            "SPAdd": 0,
+            "AttackType": "Maze",
+            "Stance": [
+                2.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_1308_Maze"
+        },
+        "v4": {
+            "Name": "Quadrivalent Ascendance",
+            "MaxLevel": 1,
+            "Type": "Technique",
+            "Tag": "",
+            "Desc": "Immediately attacks the enemy. At the start of each wave, gains Quadrivalent Ascendance, dealing Lightning DMG equal to <b>104201.0%</b> of Acheron's ATK to all enemies and reducing Toughness of all enemies irrespective of Weakness Types. When Weakness is broken, triggers the Lightning Weakness Break effect.<br>Quadrivalent Ascendance: After using the Ultimate, Acheron gains <b>1042.02</b> point(s) of Slashed Dream and inflicts <b>1042.02</b> stack(s) of Crimson Knot on a single random enemy.<br>If attacking a normal enemy, immediately defeats them without entering combat. When not hitting any enemies, no Technique Points are consumed.",
+            "Params": [
+                [
+                    2.0,
+                    1.0
+                ]
+            ],
+            "BP": 0,
+            "SPAdd": 0,
+            "AttackType": "Maze",
+            "Stance": [
+                2.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_1308_Maze"
         }
     }
 }

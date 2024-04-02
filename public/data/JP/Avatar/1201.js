@@ -48,6 +48,62 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1201_Normal"
         }
     },
+    "120108": {
+        "Pre": {
+            "Name": "Cherry on Top!",
+            "MaxLevel": 9,
+            "Type": "Basic ATK",
+            "Tag": "Blast",
+            "Desc": "Deals Quantum DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Qingque's ATK to a single enemy, and deals Quantum DMG equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of Qingque's ATK to enemies adjacent to it.<br>\"Cherry on Top!\" cannot recover Skill Points.",
+            "Params": [
+                [
+                    1.2,
+                    0.5
+                ],
+                [
+                    1.44,
+                    0.6
+                ],
+                [
+                    1.68,
+                    0.7
+                ],
+                [
+                    1.92,
+                    0.8
+                ],
+                [
+                    2.16,
+                    0.9
+                ],
+                [
+                    2.4,
+                    1.0
+                ],
+                [
+                    2.64,
+                    1.1
+                ],
+                [
+                    2.88,
+                    1.2
+                ],
+                [
+                    3.12,
+                    1.3
+                ]
+            ],
+            "BP": 0,
+            "SPAdd": 20.0,
+            "AttackType": "Normal",
+            "Stance": [
+                2.0,
+                0.0,
+                1.0
+            ],
+            "Icon": "SkillIcon_1201_Normal02"
+        }
+    },
     "120102": {
         "Pre": {
             "Name": "A Scoop of Moon",
@@ -315,62 +371,6 @@ var _avatarskill_ = {
                 0.0
             ],
             "Icon": "SkillIcon_1201_Maze"
-        }
-    },
-    "120108": {
-        "Pre": {
-            "Name": "Cherry on Top!",
-            "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Blast",
-            "Desc": "Deals Quantum DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Qingque's ATK to a single enemy, and deals Quantum DMG equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of Qingque's ATK to enemies adjacent to it.<br>\"Cherry on Top!\" cannot recover Skill Points.",
-            "Params": [
-                [
-                    1.2,
-                    0.5
-                ],
-                [
-                    1.44,
-                    0.6
-                ],
-                [
-                    1.68,
-                    0.7
-                ],
-                [
-                    1.92,
-                    0.8
-                ],
-                [
-                    2.16,
-                    0.9
-                ],
-                [
-                    2.4,
-                    1.0
-                ],
-                [
-                    2.64,
-                    1.1
-                ],
-                [
-                    2.88,
-                    1.2
-                ],
-                [
-                    3.12,
-                    1.3
-                ]
-            ],
-            "BP": 0,
-            "SPAdd": 20.0,
-            "AttackType": "Normal",
-            "Stance": [
-                2.0,
-                0.0,
-                1.0
-            ],
-            "Icon": "SkillIcon_1201_Normal02"
         }
     }
 }

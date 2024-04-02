@@ -183,6 +183,260 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1301_Normal"
         }
     },
+    "130108": {
+        "v1": {
+            "Name": "Nectar Blitz",
+            "MaxLevel": 9,
+            "Type": "Basic ATK",
+            "Tag": "Single Target",
+            "Desc": "Deals Fire DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Gallagher's ATK to a single enemy and reduces the target's ATK by <color style='color:#f29e38;'><b>#2[p]</b></color>, lasting for <b>#3[f]</b> turn(s).",
+            "Params": [
+                [
+                    1.25,
+                    0.1,
+                    2.0
+                ],
+                [
+                    1.5,
+                    0.11,
+                    2.0
+                ],
+                [
+                    1.75,
+                    0.12,
+                    2.0
+                ],
+                [
+                    2.0,
+                    0.13,
+                    2.0
+                ],
+                [
+                    2.25,
+                    0.14,
+                    2.0
+                ],
+                [
+                    2.5,
+                    0.15,
+                    2.0
+                ],
+                [
+                    2.75,
+                    0.16,
+                    2.0
+                ],
+                [
+                    3.0,
+                    0.17,
+                    2.0
+                ],
+                [
+                    3.25,
+                    0.18,
+                    2.0
+                ]
+            ],
+            "BP": 1,
+            "SPAdd": 20.0,
+            "AttackType": "Normal",
+            "Stance": [
+                3.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_1301_Normal02"
+        },
+        "v2": {
+            "Name": "Nectar Blitz",
+            "MaxLevel": 9,
+            "Type": "Basic ATK",
+            "Tag": "Single Target",
+            "Desc": "Deals Fire DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Gallagher's ATK to a single enemy and reduces the target's ATK by <color style='color:#f29e38;'><b>#2[p]</b></color>, lasting for <b>#3[f]</b> turn(s).",
+            "Params": [
+                [
+                    1.25,
+                    0.1,
+                    2.0
+                ],
+                [
+                    1.5,
+                    0.11,
+                    2.0
+                ],
+                [
+                    1.75,
+                    0.12,
+                    2.0
+                ],
+                [
+                    2.0,
+                    0.13,
+                    2.0
+                ],
+                [
+                    2.25,
+                    0.14,
+                    2.0
+                ],
+                [
+                    2.5,
+                    0.15,
+                    2.0
+                ],
+                [
+                    2.75,
+                    0.16,
+                    2.0
+                ],
+                [
+                    3.0,
+                    0.17,
+                    2.0
+                ],
+                [
+                    3.25,
+                    0.18,
+                    2.0
+                ]
+            ],
+            "BP": 1,
+            "SPAdd": 20.0,
+            "AttackType": "Normal",
+            "Stance": [
+                3.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_1301_Normal02"
+        },
+        "v3": {
+            "Name": "Nectar Blitz",
+            "MaxLevel": 9,
+            "Type": "Basic ATK",
+            "Tag": "Single Target",
+            "Desc": "Deals Fire DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Gallagher's ATK to a single enemy and reduces the target's ATK by <color style='color:#f29e38;'><b>#2[p]</b></color>, lasting for <b>#3[f]</b> turn(s).",
+            "Params": [
+                [
+                    1.25,
+                    0.1,
+                    2.0
+                ],
+                [
+                    1.5,
+                    0.11,
+                    2.0
+                ],
+                [
+                    1.75,
+                    0.12,
+                    2.0
+                ],
+                [
+                    2.0,
+                    0.13,
+                    2.0
+                ],
+                [
+                    2.25,
+                    0.14,
+                    2.0
+                ],
+                [
+                    2.5,
+                    0.15,
+                    2.0
+                ],
+                [
+                    2.75,
+                    0.16,
+                    2.0
+                ],
+                [
+                    3.0,
+                    0.17,
+                    2.0
+                ],
+                [
+                    3.25,
+                    0.18,
+                    2.0
+                ]
+            ],
+            "BP": 1,
+            "SPAdd": 20.0,
+            "AttackType": "Normal",
+            "Stance": [
+                3.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_1301_Normal02"
+        },
+        "v4": {
+            "Name": "Nectar Blitz",
+            "MaxLevel": 9,
+            "Type": "Basic ATK",
+            "Tag": "Single Target",
+            "Desc": "Deals Fire DMG equal to <color style='color:#f29e38;'><b>104201.0%</b></color> of Gallagher's ATK to a single target enemy. And reduces the target's ATK by <color style='color:#f29e38;'><b>104202.0%</b></color>, lasting for <b>1042.03</b> turn(s).",
+            "Params": [
+                [
+                    1.25,
+                    0.1,
+                    2.0
+                ],
+                [
+                    1.5,
+                    0.11,
+                    2.0
+                ],
+                [
+                    1.75,
+                    0.12,
+                    2.0
+                ],
+                [
+                    2.0,
+                    0.13,
+                    2.0
+                ],
+                [
+                    2.25,
+                    0.14,
+                    2.0
+                ],
+                [
+                    2.5,
+                    0.15,
+                    2.0
+                ],
+                [
+                    2.75,
+                    0.16,
+                    2.0
+                ],
+                [
+                    3.0,
+                    0.17,
+                    2.0
+                ],
+                [
+                    3.25,
+                    0.18,
+                    2.0
+                ]
+            ],
+            "BP": 1,
+            "SPAdd": 20.0,
+            "AttackType": "Normal",
+            "Stance": [
+                3.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_1301_Normal02"
+        }
+    },
     "130102": {
         "v1": {
             "Name": "Special Brew",
@@ -1231,260 +1485,6 @@ var _avatarskill_ = {
                 0.0
             ],
             "Icon": "SkillIcon_1301_Maze"
-        }
-    },
-    "130108": {
-        "v1": {
-            "Name": "Nectar Blitz",
-            "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Fire DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Gallagher's ATK to a single enemy and reduces the target's ATK by <color style='color:#f29e38;'><b>#2[p]</b></color>, lasting for <b>#3[f]</b> turn(s).",
-            "Params": [
-                [
-                    1.25,
-                    0.1,
-                    2.0
-                ],
-                [
-                    1.5,
-                    0.11,
-                    2.0
-                ],
-                [
-                    1.75,
-                    0.12,
-                    2.0
-                ],
-                [
-                    2.0,
-                    0.13,
-                    2.0
-                ],
-                [
-                    2.25,
-                    0.14,
-                    2.0
-                ],
-                [
-                    2.5,
-                    0.15,
-                    2.0
-                ],
-                [
-                    2.75,
-                    0.16,
-                    2.0
-                ],
-                [
-                    3.0,
-                    0.17,
-                    2.0
-                ],
-                [
-                    3.25,
-                    0.18,
-                    2.0
-                ]
-            ],
-            "BP": 1,
-            "SPAdd": 20.0,
-            "AttackType": "Normal",
-            "Stance": [
-                3.0,
-                0.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_1301_Normal02"
-        },
-        "v2": {
-            "Name": "Nectar Blitz",
-            "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Fire DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Gallagher's ATK to a single enemy and reduces the target's ATK by <color style='color:#f29e38;'><b>#2[p]</b></color>, lasting for <b>#3[f]</b> turn(s).",
-            "Params": [
-                [
-                    1.25,
-                    0.1,
-                    2.0
-                ],
-                [
-                    1.5,
-                    0.11,
-                    2.0
-                ],
-                [
-                    1.75,
-                    0.12,
-                    2.0
-                ],
-                [
-                    2.0,
-                    0.13,
-                    2.0
-                ],
-                [
-                    2.25,
-                    0.14,
-                    2.0
-                ],
-                [
-                    2.5,
-                    0.15,
-                    2.0
-                ],
-                [
-                    2.75,
-                    0.16,
-                    2.0
-                ],
-                [
-                    3.0,
-                    0.17,
-                    2.0
-                ],
-                [
-                    3.25,
-                    0.18,
-                    2.0
-                ]
-            ],
-            "BP": 1,
-            "SPAdd": 20.0,
-            "AttackType": "Normal",
-            "Stance": [
-                3.0,
-                0.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_1301_Normal02"
-        },
-        "v3": {
-            "Name": "Nectar Blitz",
-            "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Fire DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Gallagher's ATK to a single enemy and reduces the target's ATK by <color style='color:#f29e38;'><b>#2[p]</b></color>, lasting for <b>#3[f]</b> turn(s).",
-            "Params": [
-                [
-                    1.25,
-                    0.1,
-                    2.0
-                ],
-                [
-                    1.5,
-                    0.11,
-                    2.0
-                ],
-                [
-                    1.75,
-                    0.12,
-                    2.0
-                ],
-                [
-                    2.0,
-                    0.13,
-                    2.0
-                ],
-                [
-                    2.25,
-                    0.14,
-                    2.0
-                ],
-                [
-                    2.5,
-                    0.15,
-                    2.0
-                ],
-                [
-                    2.75,
-                    0.16,
-                    2.0
-                ],
-                [
-                    3.0,
-                    0.17,
-                    2.0
-                ],
-                [
-                    3.25,
-                    0.18,
-                    2.0
-                ]
-            ],
-            "BP": 1,
-            "SPAdd": 20.0,
-            "AttackType": "Normal",
-            "Stance": [
-                3.0,
-                0.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_1301_Normal02"
-        },
-        "v4": {
-            "Name": "Nectar Blitz",
-            "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Fire DMG equal to <color style='color:#f29e38;'><b>104201.0%</b></color> of Gallagher's ATK to a single target enemy. And reduces the target's ATK by <color style='color:#f29e38;'><b>104202.0%</b></color>, lasting for <b>1042.03</b> turn(s).",
-            "Params": [
-                [
-                    1.25,
-                    0.1,
-                    2.0
-                ],
-                [
-                    1.5,
-                    0.11,
-                    2.0
-                ],
-                [
-                    1.75,
-                    0.12,
-                    2.0
-                ],
-                [
-                    2.0,
-                    0.13,
-                    2.0
-                ],
-                [
-                    2.25,
-                    0.14,
-                    2.0
-                ],
-                [
-                    2.5,
-                    0.15,
-                    2.0
-                ],
-                [
-                    2.75,
-                    0.16,
-                    2.0
-                ],
-                [
-                    3.0,
-                    0.17,
-                    2.0
-                ],
-                [
-                    3.25,
-                    0.18,
-                    2.0
-                ]
-            ],
-            "BP": 1,
-            "SPAdd": 20.0,
-            "AttackType": "Normal",
-            "Stance": [
-                3.0,
-                0.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_1301_Normal02"
         }
     }
 }
