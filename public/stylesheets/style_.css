@@ -602,9 +602,7 @@ img {
 }
 
 .yuhengcup schedule {
-    width: calc((100% - 20px));
     display: block;
-    width: calc((100% - 50px) / 3);
     text-align: center;
     padding: 10px 5px;
     border: 1px solid #333;
