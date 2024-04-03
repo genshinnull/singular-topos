@@ -609,7 +609,7 @@ img {
     color: #fff;
 }
 .menu_CTRL schedule {
-    width: calc((100% - 60px) / 3);
+    width: calc((100% - 30px) / 3);
     display: block;
     text-align: center;
     padding: 10px 5px;
