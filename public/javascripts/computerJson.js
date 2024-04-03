@@ -6670,7 +6670,7 @@ $('body').on('click', '._menu_', function () {
                             t: {
                                 span: links.Head[0][lang2],
                                 style: {
-                                    'font-size': '15px',
+                                    'font-size': (lang == 'CH') ? '16px' : '15px',
                                     'margin': 'auto'
                                 }
                             },
