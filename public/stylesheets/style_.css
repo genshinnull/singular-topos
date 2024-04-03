@@ -669,6 +669,14 @@ h3 .tlsub {
     color: black;
 }
 
+.yuhengcup popdialog {
+    width: 95% !important;
+}
+
+closeicon {
+    font-size: 20px;
+}
+
 @media screen and (min-width: 500px) and (max-width: 800px) {
     container {
         margin: 40px auto 0;
@@ -694,7 +702,7 @@ h3 .tlsub {
         width: calc((100% - 40px) / 2)
     }
     .menu_CTRL schedule {
-        width: calc((100% - 60px) / 3)
+        width: calc((100% - 30px) / 3)
     }
 }
 
@@ -715,7 +723,7 @@ h3 .tlsub {
         width: calc((100% - 60px) / 3)
     }
     .menu_CTRL schedule {
-        width: calc((100% - 60px) / 3)
+        width: calc((100% - 30px) / 3)
     }
 
     h3>span.title {

@@ -292,6 +292,10 @@ schedule.active{
     color: black;
 }
 
+closeicon {
+    font-size: 20px;
+}
+
 @media screen and (min-width: 600px) and (max-width: 800px) {
     h3 .lang {
         font-size: 18px;
@@ -308,7 +312,7 @@ schedule.active{
     }
     .yuhengcup schedule { width: calc((100% - 40px) / 2) }
     .menu_CTRL schedule {
-        width: calc((100% - 90px) / 3)
+        width: calc((100% - 60px) / 3)
     }
     .elem {
         height: 20px;
@@ -336,7 +340,7 @@ schedule.active{
     }
     .yuhengcup schedule { width: calc((100% - 60px) / 3) }
     .menu_CTRL schedule {
-        width: calc((100% - 90px) / 3)
+        width: calc((100% - 60px) / 3)
     }
     .elem {
         height: 22px;

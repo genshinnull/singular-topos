@@ -810,7 +810,7 @@ function popLinks(l) {
                             t: {
                                 span: links.Head[0][l],
                                 style: {
-                                    'font-size': '16px',
+                                    'font-size': '15px',
                                     'margin': 'auto'
                                 }
                             },
