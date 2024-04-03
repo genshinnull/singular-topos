@@ -123,6 +123,19 @@ popdialog {
     position: relative
 }
 
+.monnameload {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    left: 0;
+    top: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 12px
+}
+
 .mon_head, .mon_head section {
     margin: 0px;
 }
@@ -489,7 +502,7 @@ input[type=number] {
 
 .monicon_num {
     position: absolute;
-    top: -3px;
+    top: -2px;
     right: 0px;
     background-color: #fff;
     z-index: 1000;
@@ -538,6 +551,9 @@ input[type=number] {
 }
 
 @media screen and (min-width: 500px) and (max-width: 800px) {
+    .monnameload {
+        font-size: 13px;
+    }
     .monright {
         line-height: 1.5;
     }
@@ -607,6 +623,9 @@ input[type=number] {
 }
 
 @media screen and (min-width: 800px) {
+    .monnameload {
+        font-size: 14px;
+    }
     .monright {
         line-height: 1.6;
     }

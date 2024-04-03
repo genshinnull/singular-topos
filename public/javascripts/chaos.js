@@ -252,6 +252,7 @@ $(function () {
                 if (has_2) {
                     $('.lt').hide()
                     writeVerAfter()
+                    clearInterval(ou)
                 }
             }, 200)
         }
