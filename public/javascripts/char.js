@@ -2039,6 +2039,7 @@ $(function () {
     $('body').on('dblclick', ".special", function () {
         renderAvatar(9)
         $('.delll').hide()
+        $('container').scrollTop(0)
     })
     $('body').on('dblclick', ".special_2", function () {
         $('.content_2').empty().hide()
