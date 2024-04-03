@@ -616,7 +616,7 @@ img {
     border: 1px solid #333;
     border-radius: 5px;
     cursor: pointer;
-    margin: 5px;
+    margin: 0px;
 }
 
 h3>span.title {

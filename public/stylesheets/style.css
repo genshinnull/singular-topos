@@ -227,7 +227,7 @@ schedule.active{
 }
 .menu_CTRL schedule {
     width: calc((100% - 60px) / 3);
-    margin: 5px;
+    margin: 0px;
 }
 
 .figure {
