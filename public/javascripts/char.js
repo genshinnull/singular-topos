@@ -48,15 +48,6 @@ $(function () {
 
     var check_interval = 0
     var unchanged = 1
-
-    var _avatarskill = {}
-    var _avatarskilltree = {}
-    var _avatarrank = {}
-    var _story = {}
-    var _voice = {}
-    
-    var _weapondesc = {}
-    var _weaponskill = {}
     
     var _relicitem = {}
 

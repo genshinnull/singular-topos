@@ -3319,105 +3319,105 @@ var _search_weapon = {
     "23026": 1,
     "夜色流光溢彩": 1,
     "FLOWINGNIGHTGLOW": 1,
-    "23024": 2,
-    "行于流逝的岸": 2,
-    "ALONGTHEPASSINGSHORE": 2,
-    "23023": 3,
-    "命运从未公平": 3,
-    "INHERENTLYUNJUSTDESTINY": 3,
-    "23022": 4,
-    "重塑时光之忆": 4,
-    "REFORGEDREMEMBRANCE": 4,
-    "23021": 5,
-    "游戏尘寰": 5,
-    "EARTHLYESCAPADE": 5,
-    "23020": 6,
-    "纯粹思维的洗礼": 6,
-    "BAPTISMOFPURETHOUGHT": 6,
-    "23019": 7,
-    "镜中故我": 7,
-    "PASTSELFINMIRROR": 7,
-    "23018": 8,
-    "片刻，留在眼底": 8,
-    "ANINSTANTBEFOREAGAZE": 8,
-    "23017": 9,
-    "惊魂夜": 9,
-    "NIGHTOFFRIGHT": 9,
-    "23016": 10,
-    "烦恼着，幸福着": 10,
-    "WORRISOME,BLISSFUL": 10,
-    "23015": 11,
-    "比阳光更明亮的": 11,
-    "BRIGHTERTHANTHESUN": 11,
-    "23014": 12,
-    "此身为剑": 12,
-    "ISHALLBEMYOWNSWORD": 12,
-    "23013": 13,
-    "时节不居": 13,
-    "TIMEWAITSFORNOONE": 13,
-    "23012": 14,
-    "如泥酣眠": 14,
-    "SLEEPLIKETHEDEAD": 14,
-    "23011": 15,
-    "她已闭上双眼": 15,
-    "SHEALREADYSHUTHEREYES": 15,
-    "23010": 16,
-    "拂晓之前": 16,
-    "BEFOREDAWN": 16,
-    "23009": 17,
-    "到不了的彼岸": 17,
-    "THEUNREACHABLESIDE": 17,
-    "23008": 18,
-    "棺的回响": 18,
-    "ECHOESOFTHECOFFIN": 18,
-    "23007": 19,
-    "雨一直下": 19,
-    "INCESSANTRAIN": 19,
-    "23006": 20,
-    "只需等待": 20,
-    "PATIENCEISALLYOUNEED": 20,
-    "23005": 21,
-    "制胜的瞬间": 21,
-    "MOMENTOFVICTORY": 21,
-    "23004": 22,
-    "以世界之名": 22,
-    "INTHENAMEOFTHEWORLD": 22,
-    "23003": 23,
-    "但战斗还未结束": 23,
-    "BUTTHEBATTLEISNTOVER": 23,
-    "23002": 24,
-    "无可取代的东西": 24,
-    "SOMETHINGIRREPLACEABLE": 24,
-    "23001": 25,
-    "于夜色中": 25,
-    "INTHENIGHT": 25,
-    "23000": 26,
-    "银河铁道之夜": 26,
-    "NIGHTONTHEMILKYWAY": 26,
-    "24003": 27,
-    "孤独的疗愈": 27,
-    "SOLITARYHEALING": 27,
-    "24002": 28,
-    "记忆的质料": 28,
-    "TEXTUREOFMEMORIES": 28,
-    "24001": 29,
-    "星海巡航": 29,
-    "CRUISINGINTHESTELLARSEA": 29,
-    "24000": 30,
-    "记一位星神的陨落": 30,
-    "ONTHEFALLOFANAEON": 30,
-    "22002": 31,
-    "为了明日的旅途": 31,
-    "FORTOMORROWSJOURNEY": 31,
-    "22001": 32,
-    "嘿，我在这儿": 32,
-    "HEY,OVERHERE": 32,
-    "22000": 33,
-    "新手任务开始前": 33,
-    "BEFORETHETUTORIALMISSIONSTARTS": 33,
-    "21044": 34,
-    "无边曼舞": 34,
-    "BOUNDLESSCHOREO": 34,
+    "22002": 2,
+    "为了明日的旅途": 2,
+    "FORTOMORROWSJOURNEY": 2,
+    "21044": 3,
+    "无边曼舞": 3,
+    "BOUNDLESSCHOREO": 3,
+    "23024": 4,
+    "行于流逝的岸": 4,
+    "ALONGTHEPASSINGSHORE": 4,
+    "23023": 5,
+    "命运从未公平": 5,
+    "INHERENTLYUNJUSTDESTINY": 5,
+    "23022": 6,
+    "重塑时光之忆": 6,
+    "REFORGEDREMEMBRANCE": 6,
+    "23021": 7,
+    "游戏尘寰": 7,
+    "EARTHLYESCAPADE": 7,
+    "23020": 8,
+    "纯粹思维的洗礼": 8,
+    "BAPTISMOFPURETHOUGHT": 8,
+    "23019": 9,
+    "镜中故我": 9,
+    "PASTSELFINMIRROR": 9,
+    "23018": 10,
+    "片刻，留在眼底": 10,
+    "ANINSTANTBEFOREAGAZE": 10,
+    "23017": 11,
+    "惊魂夜": 11,
+    "NIGHTOFFRIGHT": 11,
+    "23016": 12,
+    "烦恼着，幸福着": 12,
+    "WORRISOME,BLISSFUL": 12,
+    "23015": 13,
+    "比阳光更明亮的": 13,
+    "BRIGHTERTHANTHESUN": 13,
+    "23014": 14,
+    "此身为剑": 14,
+    "ISHALLBEMYOWNSWORD": 14,
+    "23013": 15,
+    "时节不居": 15,
+    "TIMEWAITSFORNOONE": 15,
+    "23012": 16,
+    "如泥酣眠": 16,
+    "SLEEPLIKETHEDEAD": 16,
+    "23011": 17,
+    "她已闭上双眼": 17,
+    "SHEALREADYSHUTHEREYES": 17,
+    "23010": 18,
+    "拂晓之前": 18,
+    "BEFOREDAWN": 18,
+    "23009": 19,
+    "到不了的彼岸": 19,
+    "THEUNREACHABLESIDE": 19,
+    "23008": 20,
+    "棺的回响": 20,
+    "ECHOESOFTHECOFFIN": 20,
+    "23007": 21,
+    "雨一直下": 21,
+    "INCESSANTRAIN": 21,
+    "23006": 22,
+    "只需等待": 22,
+    "PATIENCEISALLYOUNEED": 22,
+    "23005": 23,
+    "制胜的瞬间": 23,
+    "MOMENTOFVICTORY": 23,
+    "23004": 24,
+    "以世界之名": 24,
+    "INTHENAMEOFTHEWORLD": 24,
+    "23003": 25,
+    "但战斗还未结束": 25,
+    "BUTTHEBATTLEISNTOVER": 25,
+    "23002": 26,
+    "无可取代的东西": 26,
+    "SOMETHINGIRREPLACEABLE": 26,
+    "23001": 27,
+    "于夜色中": 27,
+    "INTHENIGHT": 27,
+    "23000": 28,
+    "银河铁道之夜": 28,
+    "NIGHTONTHEMILKYWAY": 28,
+    "24003": 29,
+    "孤独的疗愈": 29,
+    "SOLITARYHEALING": 29,
+    "24002": 30,
+    "记忆的质料": 30,
+    "TEXTUREOFMEMORIES": 30,
+    "24001": 31,
+    "星海巡航": 31,
+    "CRUISINGINTHESTELLARSEA": 31,
+    "24000": 32,
+    "记一位星神的陨落": 32,
+    "ONTHEFALLOFANAEON": 32,
+    "22001": 33,
+    "嘿，我在这儿": 33,
+    "HEY,OVERHERE": 33,
+    "22000": 34,
+    "新手任务开始前": 34,
+    "BEFORETHETUTORIALMISSIONSTARTS": 34,
     "21043": 35,
     "两个人的演唱会": 35,
     "CONCERTFORTWO": 35,
@@ -4072,6 +4072,40 @@ var _weapon = [
         }
     },
     {
+        "_id": 22002,
+        "Name": "For Tomorrow's Journey",
+        "Rarity": 4,
+        "Path": "Harmony",
+        "Skill": 22002,
+        "Pic": "22002.png",
+        "Mat": [
+            114003,
+            110233
+        ],
+        "Stats": {
+            "HP": 952.56,
+            "ATK": 476.28,
+            "DEF": 330.75
+        }
+    },
+    {
+        "_id": 21044,
+        "Name": "Boundless Choreo",
+        "Rarity": 4,
+        "Path": "Nihility",
+        "Skill": 21044,
+        "Pic": "21044.png",
+        "Mat": [
+            1,
+            110223
+        ],
+        "Stats": {
+            "HP": 952.56,
+            "ATK": 476.28,
+            "DEF": 330.75
+        }
+    },
+    {
         "_id": 23024,
         "Name": "Along the Passing Shore",
         "Rarity": 5,
@@ -4565,23 +4599,6 @@ var _weapon = [
         }
     },
     {
-        "_id": 22002,
-        "Name": "For Tomorrow's Journey",
-        "Rarity": 4,
-        "Path": "Harmony",
-        "Skill": 22002,
-        "Pic": "22002.png",
-        "Mat": [
-            114003,
-            110233
-        ],
-        "Stats": {
-            "HP": 952.56,
-            "ATK": 476.28,
-            "DEF": 330.75
-        }
-    },
-    {
         "_id": 22001,
         "Name": "Hey, Over Here",
         "Rarity": 4,
@@ -4608,23 +4625,6 @@ var _weapon = [
         "Mat": [
             111003,
             110153
-        ],
-        "Stats": {
-            "HP": 952.56,
-            "ATK": 476.28,
-            "DEF": 330.75
-        }
-    },
-    {
-        "_id": 21044,
-        "Name": "Boundless Choreo",
-        "Rarity": 4,
-        "Path": "Nihility",
-        "Skill": 21044,
-        "Pic": "21044.png",
-        "Mat": [
-            1,
-            110223
         ],
         "Stats": {
             "HP": 952.56,
@@ -6015,3 +6015,4048 @@ var _relic = [
         ]
     }
 ]
+
+var _avatarskill = {
+    "130901": {
+        "v1": {
+            "Name": "Wingflip White Noise",
+            "MaxLevel": 9,
+            "Type": "Basic ATK",
+            "Tag": "Single Target",
+            "Desc": "Deals Physical DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Robin's ATK to a single enemy.",
+            "Params": [
+                [
+                    0.5
+                ],
+                [
+                    0.6
+                ],
+                [
+                    0.7
+                ],
+                [
+                    0.8
+                ],
+                [
+                    0.9
+                ],
+                [
+                    1.0
+                ],
+                [
+                    1.1
+                ],
+                [
+                    1.2
+                ],
+                [
+                    1.3
+                ]
+            ],
+            "BP": 1,
+            "SPAdd": 20.0,
+            "AttackType": "Normal",
+            "Stance": [
+                1.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_1309_Normal"
+        },
+        "v2": {
+            "Name": "Wingflip White Noise",
+            "MaxLevel": 9,
+            "Type": "Basic ATK",
+            "Tag": "Single Target",
+            "Desc": "Deals Physical DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Robin's ATK to a single enemy.",
+            "Params": [
+                [
+                    0.5
+                ],
+                [
+                    0.6
+                ],
+                [
+                    0.7
+                ],
+                [
+                    0.8
+                ],
+                [
+                    0.9
+                ],
+                [
+                    1.0
+                ],
+                [
+                    1.1
+                ],
+                [
+                    1.2
+                ],
+                [
+                    1.3
+                ]
+            ],
+            "BP": 1,
+            "SPAdd": 20.0,
+            "AttackType": "Normal",
+            "Stance": [
+                1.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_1309_Normal"
+        }
+    },
+    "130902": {
+        "v1": {
+            "Name": "Pinion's Aria",
+            "MaxLevel": 15,
+            "Type": "Skill",
+            "Tag": "Support",
+            "Desc": "Increase DMG dealt by all allies by <color style='color:#f29e38;'><b>#1[p]</b></color>, lasting for <b>#2[f]</b> turn(s). This duration decreases by 1 at the start of Robin's turn.",
+            "Params": [
+                [
+                    0.25,
+                    3.0
+                ],
+                [
+                    0.275,
+                    3.0
+                ],
+                [
+                    0.3,
+                    3.0
+                ],
+                [
+                    0.325,
+                    3.0
+                ],
+                [
+                    0.35,
+                    3.0
+                ],
+                [
+                    0.375,
+                    3.0
+                ],
+                [
+                    0.40625,
+                    3.0
+                ],
+                [
+                    0.4375,
+                    3.0
+                ],
+                [
+                    0.46875,
+                    3.0
+                ],
+                [
+                    0.5,
+                    3.0
+                ],
+                [
+                    0.525,
+                    3.0
+                ],
+                [
+                    0.55,
+                    3.0
+                ],
+                [
+                    0.575,
+                    3.0
+                ],
+                [
+                    0.6,
+                    3.0
+                ],
+                [
+                    0.625,
+                    3.0
+                ]
+            ],
+            "BP": -1,
+            "SPAdd": 30.0,
+            "AttackType": "BPSkill",
+            "Stance": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_1309_BP"
+        },
+        "v2": {
+            "Name": "Pinion's Aria",
+            "MaxLevel": 15,
+            "Type": "Skill",
+            "Tag": "Support",
+            "Desc": "Increase DMG dealt by all allies by <color style='color:#f29e38;'><b>#1[p]</b></color>, lasting for <b>#2[f]</b> turn(s). This duration decreases by 1 at the start of Robin's turn.",
+            "Params": [
+                [
+                    0.25,
+                    3.0
+                ],
+                [
+                    0.275,
+                    3.0
+                ],
+                [
+                    0.3,
+                    3.0
+                ],
+                [
+                    0.325,
+                    3.0
+                ],
+                [
+                    0.35,
+                    3.0
+                ],
+                [
+                    0.375,
+                    3.0
+                ],
+                [
+                    0.40625,
+                    3.0
+                ],
+                [
+                    0.4375,
+                    3.0
+                ],
+                [
+                    0.46875,
+                    3.0
+                ],
+                [
+                    0.5,
+                    3.0
+                ],
+                [
+                    0.525,
+                    3.0
+                ],
+                [
+                    0.55,
+                    3.0
+                ],
+                [
+                    0.575,
+                    3.0
+                ],
+                [
+                    0.6,
+                    3.0
+                ],
+                [
+                    0.625,
+                    3.0
+                ]
+            ],
+            "BP": -1,
+            "SPAdd": 30.0,
+            "AttackType": "BPSkill",
+            "Stance": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_1309_BP"
+        }
+    },
+    "130903": {
+        "v1": {
+            "Name": "Vox Harmonique, Opus Cosmique",
+            "MaxLevel": 15,
+            "Type": "Ultimate",
+            "Tag": "Support",
+            "Desc": "Robin enters the Concerto state, increasing all allies' ATK by <color style='color:#f29e38;'><b>#1[p]</b></color> plus <color style='color:#f29e38;'><b>#3[f]</b></color> of Robin's ATK causes all allies except Robin to immediately take action. After every attack by allies, Robin deals <u>Additional</u> Physical DMG equal to <color style='color:#f29e38;'><b>#4[p]</b></color> of her ATK 1 time. The CRIT Rate for this damage is set at <b>#5[p]</b> and CRIT DMG is set at <b>#6[p]</b>.<br>When in the Concerto state, Robin is immune to <u>Crowd Control debuffs</u>, and cannot take turn or action before the Concerto state ends.<br>A Concerto countdown appears on the Action Order bar. When the countdown's turn begins, Robin exits the Concerto state and immediately takes action. The countdown has its own fixed SPD of <b>#2[f]</b>.<br><br><color style='color:#f29e38;'><b>Additional DMG</b></color><br>Causes the target being hit to take extra DMG, which is not considered an attack.<br><br><color style='color:#f29e38;'><b>Crowd Control debuff</b></color><br>Freeze, Entanglement, Imprisonment, Dominated, Outrage, Strong Reverberation, and Alien Dream",
+            "Params": [
+                [
+                    0.152,
+                    90.0,
+                    50.0,
+                    0.72,
+                    1.0,
+                    1.5
+                ],
+                [
+                    0.1596,
+                    90.0,
+                    65.0,
+                    0.768,
+                    1.0,
+                    1.5
+                ],
+                [
+                    0.1672,
+                    90.0,
+                    80.0,
+                    0.816,
+                    1.0,
+                    1.5
+                ],
+                [
+                    0.1748,
+                    90.0,
+                    95.0,
+                    0.864,
+                    1.0,
+                    1.5
+                ],
+                [
+                    0.1824,
+                    90.0,
+                    110.0,
+                    0.912,
+                    1.0,
+                    1.5
+                ],
+                [
+                    0.19,
+                    90.0,
+                    125.0,
+                    0.96,
+                    1.0,
+                    1.5
+                ],
+                [
+                    0.1995,
+                    90.0,
+                    143.75,
+                    1.02,
+                    1.0,
+                    1.5
+                ],
+                [
+                    0.209,
+                    90.0,
+                    162.5,
+                    1.08,
+                    1.0,
+                    1.5
+                ],
+                [
+                    0.2185,
+                    90.0,
+                    181.25,
+                    1.14,
+                    1.0,
+                    1.5
+                ],
+                [
+                    0.228,
+                    90.0,
+                    200.0,
+                    1.2,
+                    1.0,
+                    1.5
+                ],
+                [
+                    0.2356,
+                    90.0,
+                    215.0,
+                    1.248,
+                    1.0,
+                    1.5
+                ],
+                [
+                    0.2432,
+                    90.0,
+                    230.0,
+                    1.296,
+                    1.0,
+                    1.5
+                ],
+                [
+                    0.2508,
+                    90.0,
+                    245.0,
+                    1.344,
+                    1.0,
+                    1.5
+                ],
+                [
+                    0.2584,
+                    90.0,
+                    260.0,
+                    1.392,
+                    1.0,
+                    1.5
+                ],
+                [
+                    0.266,
+                    90.0,
+                    275.0,
+                    1.44,
+                    1.0,
+                    1.5
+                ]
+            ],
+            "BP": 0,
+            "SPAdd": 5.0,
+            "SPNeed": 160.0,
+            "AttackType": "Ultra",
+            "Stance": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_1309_Ultra"
+        },
+        "v2": {
+            "Name": "Vox Harmonique, Opus Cosmique",
+            "MaxLevel": 15,
+            "Type": "Ultimate",
+            "Tag": "Support",
+            "Desc": "Robin enters the Concerto state, increasing all allies' ATK by <color style='color:#f29e38;'><b>#1[p]</b></color> plus <color style='color:#f29e38;'><b>#3[f]</b></color> of Robin's ATK causes all allies except Robin to immediately take action. After every attack by allies, Robin deals <u>Additional</u> Physical DMG equal to <color style='color:#f29e38;'><b>#4[p]</b></color> of her ATK 1 time. The CRIT Rate for this damage is set at <b>#5[p]</b> and CRIT DMG is set at <b>#6[p]</b>.<br>When in the Concerto state, Robin is immune to <u>Crowd Control debuffs</u>, and cannot take turn or action before the Concerto state ends.<br>A Concerto countdown appears on the Action Order bar. When the countdown's turn begins, Robin exits the Concerto state and immediately takes action. The countdown has its own fixed SPD of <b>#2[f]</b>.<br><br><color style='color:#f29e38;'><b>Additional DMG</b></color><br>Causes the target being hit to take extra DMG, which is not considered an attack.<br><br><color style='color:#f29e38;'><b>Crowd Control debuff</b></color><br>Freeze, Entanglement, Imprisonment, Dominated, Outrage, Strong Reverberation, and Alien Dream",
+            "Params": [
+                [
+                    0.152,
+                    90.0,
+                    50.0,
+                    0.72,
+                    1.0,
+                    1.5
+                ],
+                [
+                    0.1596,
+                    90.0,
+                    65.0,
+                    0.768,
+                    1.0,
+                    1.5
+                ],
+                [
+                    0.1672,
+                    90.0,
+                    80.0,
+                    0.816,
+                    1.0,
+                    1.5
+                ],
+                [
+                    0.1748,
+                    90.0,
+                    95.0,
+                    0.864,
+                    1.0,
+                    1.5
+                ],
+                [
+                    0.1824,
+                    90.0,
+                    110.0,
+                    0.912,
+                    1.0,
+                    1.5
+                ],
+                [
+                    0.19,
+                    90.0,
+                    125.0,
+                    0.96,
+                    1.0,
+                    1.5
+                ],
+                [
+                    0.1995,
+                    90.0,
+                    143.75,
+                    1.02,
+                    1.0,
+                    1.5
+                ],
+                [
+                    0.209,
+                    90.0,
+                    162.5,
+                    1.08,
+                    1.0,
+                    1.5
+                ],
+                [
+                    0.2185,
+                    90.0,
+                    181.25,
+                    1.14,
+                    1.0,
+                    1.5
+                ],
+                [
+                    0.228,
+                    90.0,
+                    200.0,
+                    1.2,
+                    1.0,
+                    1.5
+                ],
+                [
+                    0.2356,
+                    90.0,
+                    215.0,
+                    1.248,
+                    1.0,
+                    1.5
+                ],
+                [
+                    0.2432,
+                    90.0,
+                    230.0,
+                    1.296,
+                    1.0,
+                    1.5
+                ],
+                [
+                    0.2508,
+                    90.0,
+                    245.0,
+                    1.344,
+                    1.0,
+                    1.5
+                ],
+                [
+                    0.2584,
+                    90.0,
+                    260.0,
+                    1.392,
+                    1.0,
+                    1.5
+                ],
+                [
+                    0.266,
+                    90.0,
+                    275.0,
+                    1.44,
+                    1.0,
+                    1.5
+                ]
+            ],
+            "BP": 0,
+            "SPAdd": 5.0,
+            "SPNeed": 160.0,
+            "AttackType": "Ultra",
+            "Stance": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_1309_Ultra"
+        }
+    },
+    "130904": {
+        "v1": {
+            "Name": "Tonal Resonance",
+            "MaxLevel": 15,
+            "Type": "Talent",
+            "Tag": "Support",
+            "Desc": "Increase all allies' CRIT DMG by <color style='color:#f29e38;'><b>#1[p]</b></color>. Also, after allies attack enemy targets, Robin additionally regenerates <b>#2[f]</b> Energy for herself.",
+            "Params": [
+                [
+                    0.05,
+                    2.0
+                ],
+                [
+                    0.065,
+                    2.0
+                ],
+                [
+                    0.08,
+                    2.0
+                ],
+                [
+                    0.095,
+                    2.0
+                ],
+                [
+                    0.11,
+                    2.0
+                ],
+                [
+                    0.125,
+                    2.0
+                ],
+                [
+                    0.14375,
+                    2.0
+                ],
+                [
+                    0.1625,
+                    2.0
+                ],
+                [
+                    0.18125,
+                    2.0
+                ],
+                [
+                    0.2,
+                    2.0
+                ],
+                [
+                    0.215,
+                    2.0
+                ],
+                [
+                    0.23,
+                    2.0
+                ],
+                [
+                    0.245,
+                    2.0
+                ],
+                [
+                    0.26,
+                    2.0
+                ],
+                [
+                    0.275,
+                    2.0
+                ]
+            ],
+            "BP": 0,
+            "SPAdd": 0,
+            "Stance": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_1309_Passive"
+        },
+        "v2": {
+            "Name": "Tonal Resonance",
+            "MaxLevel": 15,
+            "Type": "Talent",
+            "Tag": "Support",
+            "Desc": "Increase all allies' CRIT DMG by <color style='color:#f29e38;'><b>#1[p]</b></color>. Also, after allies attack enemy targets, Robin additionally regenerates <b>#2[f]</b> Energy for herself.",
+            "Params": [
+                [
+                    0.05,
+                    2.0
+                ],
+                [
+                    0.065,
+                    2.0
+                ],
+                [
+                    0.08,
+                    2.0
+                ],
+                [
+                    0.095,
+                    2.0
+                ],
+                [
+                    0.11,
+                    2.0
+                ],
+                [
+                    0.125,
+                    2.0
+                ],
+                [
+                    0.14375,
+                    2.0
+                ],
+                [
+                    0.1625,
+                    2.0
+                ],
+                [
+                    0.18125,
+                    2.0
+                ],
+                [
+                    0.2,
+                    2.0
+                ],
+                [
+                    0.215,
+                    2.0
+                ],
+                [
+                    0.23,
+                    2.0
+                ],
+                [
+                    0.245,
+                    2.0
+                ],
+                [
+                    0.26,
+                    2.0
+                ],
+                [
+                    0.275,
+                    2.0
+                ]
+            ],
+            "BP": 0,
+            "SPAdd": 0,
+            "Stance": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_1309_Passive"
+        }
+    },
+    "130906": {
+        "v1": {
+            "Name": "Attack",
+            "MaxLevel": 1,
+            "Type": "",
+            "Tag": "",
+            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Params": [
+                []
+            ],
+            "BP": 0,
+            "SPAdd": 0,
+            "AttackType": "MazeNormal",
+            "Stance": [
+                1.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_1309_Normal"
+        },
+        "v2": {
+            "Name": "Attack",
+            "MaxLevel": 1,
+            "Type": "",
+            "Tag": "",
+            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Params": [
+                []
+            ],
+            "BP": 0,
+            "SPAdd": 0,
+            "AttackType": "MazeNormal",
+            "Stance": [
+                1.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_1309_Normal"
+        }
+    },
+    "130907": {
+        "v1": {
+            "Name": "Overture of Inebriation",
+            "MaxLevel": 1,
+            "Type": "Technique",
+            "Tag": "Support",
+            "Desc": "After using Technique, creates a dimension around the character that lasts for <b>#1[f]</b> seconds. Enemies within this dimension will not attack Robin and will follow Robin while the dimension is active. After entering battle while the dimension is active, Robin additionally regenerates <b>#2[f]</b> Energy at the start of each wave. Only 1 dimension created by allies can exist at the same time.",
+            "Params": [
+                [
+                    15.0,
+                    5.0
+                ]
+            ],
+            "BP": 0,
+            "SPAdd": 0,
+            "AttackType": "Maze",
+            "Stance": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_1309_Maze"
+        },
+        "v2": {
+            "Name": "Overture of Inebriation",
+            "MaxLevel": 1,
+            "Type": "Technique",
+            "Tag": "Support",
+            "Desc": "After using Technique, creates a dimension around the character that lasts for <b>#1[f]</b> seconds. Enemies within this dimension will not attack Robin and will follow Robin while the dimension is active. After entering battle while the dimension is active, Robin additionally regenerates <b>#2[f]</b> Energy at the start of each wave. Only 1 dimension created by allies can exist at the same time.",
+            "Params": [
+                [
+                    15.0,
+                    5.0
+                ]
+            ],
+            "BP": 0,
+            "SPAdd": 0,
+            "AttackType": "Maze",
+            "Stance": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_1309_Maze"
+        }
+    },
+    "131501": {
+        "v1": {
+            "Name": "Skullcrush Spurs",
+            "MaxLevel": 9,
+            "Type": "Basic ATK",
+            "Tag": "Single Target",
+            "Desc": "Deals Physical DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Boothill's ATK to a single enemy.",
+            "Params": [
+                [
+                    0.5
+                ],
+                [
+                    0.6
+                ],
+                [
+                    0.7
+                ],
+                [
+                    0.8
+                ],
+                [
+                    0.9
+                ],
+                [
+                    1.0
+                ],
+                [
+                    1.1
+                ],
+                [
+                    1.2
+                ],
+                [
+                    1.3
+                ]
+            ],
+            "BP": 1,
+            "SPAdd": 20.0,
+            "AttackType": "Normal",
+            "Stance": [
+                1.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_1315_Normal"
+        },
+        "v2": {
+            "Name": "Skullcrush Spurs",
+            "MaxLevel": 9,
+            "Type": "Basic ATK",
+            "Tag": "Single Target",
+            "Desc": "Deals Physical DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Boothill's ATK to a single enemy.",
+            "Params": [
+                [
+                    0.5
+                ],
+                [
+                    0.6
+                ],
+                [
+                    0.7
+                ],
+                [
+                    0.8
+                ],
+                [
+                    0.9
+                ],
+                [
+                    1.0
+                ],
+                [
+                    1.1
+                ],
+                [
+                    1.2
+                ],
+                [
+                    1.3
+                ]
+            ],
+            "BP": 1,
+            "SPAdd": 20.0,
+            "AttackType": "Normal",
+            "Stance": [
+                1.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_1315_Normal"
+        }
+    },
+    "131508": {
+        "v1": {
+            "Name": "Fanning the Hammer",
+            "MaxLevel": 9,
+            "Type": "Basic ATK",
+            "Tag": "Single Target",
+            "Desc": "Deals Physical DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Boothill's ATK to a single enemy target. For every stack of Pocket Trickshot, deals an additional hit with Physical DMG equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of Boothill's ATK to the target. This attack cannot regenerate Energy.<br>Fanning the Hammer cannot recover Skill Points, and can only target the enemy currently with Standoff.",
+            "Params": [
+                [
+                    0.9,
+                    0.1
+                ],
+                [
+                    1.08,
+                    0.12
+                ],
+                [
+                    1.26,
+                    0.14
+                ],
+                [
+                    1.44,
+                    0.16
+                ],
+                [
+                    1.62,
+                    0.18
+                ],
+                [
+                    1.8,
+                    0.2
+                ],
+                [
+                    1.98,
+                    0.22
+                ],
+                [
+                    2.16,
+                    0.24
+                ],
+                [
+                    2.34,
+                    0.26
+                ]
+            ],
+            "BP": 0,
+            "SPAdd": 30.0,
+            "AttackType": "Normal",
+            "Stance": [
+                2.0,
+                0.0,
+                1.0
+            ],
+            "Icon": "SkillIcon_1315_Normal02"
+        },
+        "v2": {
+            "Name": "Fanning the Hammer",
+            "MaxLevel": 9,
+            "Type": "Basic ATK",
+            "Tag": "Single Target",
+            "Desc": "Deals Physical DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Boothill's ATK to a single enemy target. For every stack of Pocket Trickshot, deals an additional hit with Physical DMG equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of Boothill's ATK to the target. This attack cannot regenerate Energy.<br>Fanning the Hammer cannot recover Skill Points, and can only target the enemy currently with Standoff.",
+            "Params": [
+                [
+                    0.9,
+                    0.1
+                ],
+                [
+                    1.08,
+                    0.12
+                ],
+                [
+                    1.26,
+                    0.14
+                ],
+                [
+                    1.44,
+                    0.16
+                ],
+                [
+                    1.62,
+                    0.18
+                ],
+                [
+                    1.8,
+                    0.2
+                ],
+                [
+                    1.98,
+                    0.22
+                ],
+                [
+                    2.16,
+                    0.24
+                ],
+                [
+                    2.34,
+                    0.26
+                ]
+            ],
+            "BP": 0,
+            "SPAdd": 30.0,
+            "AttackType": "Normal",
+            "Stance": [
+                2.0,
+                0.0,
+                1.0
+            ],
+            "Icon": "SkillIcon_1315_Normal02"
+        }
+    },
+    "131502": {
+        "v1": {
+            "Name": "Sizzlin' Tango",
+            "MaxLevel": 15,
+            "Type": "Skill",
+            "Tag": "Impair",
+            "Desc": "Activate Standoff for Boothill and a target enemy, lasting for <b>#3[f]</b> turn(s). When there are no enemy targets on the field that have Standoff and can be attacked, dispel Standoff.<br>When in Standoff, the enemy target is Taunted. Boothill cannot use his Skill and his Basic ATK Skullshatter Horseshoe is enhanced into Fanning the Hammer. When in Standoff, the enemy target / Boothill receives <color style='color:#f29e38;'><b>#1[p]</b></color>/<b>#2[p]</b> more DMG when attacked by the other unit.<br>This Skill cannot regenerate Energy. This turn will not end after using this Skill.",
+            "Params": [
+                [
+                    0.15,
+                    0.15,
+                    2.0
+                ],
+                [
+                    0.165,
+                    0.15,
+                    2.0
+                ],
+                [
+                    0.18,
+                    0.15,
+                    2.0
+                ],
+                [
+                    0.195,
+                    0.15,
+                    2.0
+                ],
+                [
+                    0.21,
+                    0.15,
+                    2.0
+                ],
+                [
+                    0.225,
+                    0.15,
+                    2.0
+                ],
+                [
+                    0.24375,
+                    0.15,
+                    2.0
+                ],
+                [
+                    0.2625,
+                    0.15,
+                    2.0
+                ],
+                [
+                    0.28125,
+                    0.15,
+                    2.0
+                ],
+                [
+                    0.3,
+                    0.15,
+                    2.0
+                ],
+                [
+                    0.315,
+                    0.15,
+                    2.0
+                ],
+                [
+                    0.33,
+                    0.15,
+                    2.0
+                ],
+                [
+                    0.345,
+                    0.15,
+                    2.0
+                ],
+                [
+                    0.36,
+                    0.15,
+                    2.0
+                ],
+                [
+                    0.375,
+                    0.15,
+                    2.0
+                ]
+            ],
+            "BP": -1,
+            "SPAdd": 0,
+            "AttackType": "BPSkill",
+            "Stance": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_1315_BP"
+        },
+        "v2": {
+            "Name": "Sizzlin' Tango",
+            "MaxLevel": 15,
+            "Type": "Skill",
+            "Tag": "Impair",
+            "Desc": "Activate Standoff for Boothill and a target enemy, lasting for <b>#3[f]</b> turn(s). When there are no enemy targets on the field that have Standoff and can be attacked, dispel Standoff.<br>When in Standoff, the enemy target is Taunted. Boothill cannot use his Skill and his Basic ATK Skullshatter Horseshoe is enhanced into Fanning the Hammer. When in Standoff, the enemy target / Boothill receives <color style='color:#f29e38;'><b>#1[p]</b></color>/<b>#2[p]</b> more DMG when attacked by the other unit.<br>This Skill cannot regenerate Energy. This turn will not end after using this Skill.",
+            "Params": [
+                [
+                    0.15,
+                    0.15,
+                    2.0
+                ],
+                [
+                    0.165,
+                    0.15,
+                    2.0
+                ],
+                [
+                    0.18,
+                    0.15,
+                    2.0
+                ],
+                [
+                    0.195,
+                    0.15,
+                    2.0
+                ],
+                [
+                    0.21,
+                    0.15,
+                    2.0
+                ],
+                [
+                    0.225,
+                    0.15,
+                    2.0
+                ],
+                [
+                    0.24375,
+                    0.15,
+                    2.0
+                ],
+                [
+                    0.2625,
+                    0.15,
+                    2.0
+                ],
+                [
+                    0.28125,
+                    0.15,
+                    2.0
+                ],
+                [
+                    0.3,
+                    0.15,
+                    2.0
+                ],
+                [
+                    0.315,
+                    0.15,
+                    2.0
+                ],
+                [
+                    0.33,
+                    0.15,
+                    2.0
+                ],
+                [
+                    0.345,
+                    0.15,
+                    2.0
+                ],
+                [
+                    0.36,
+                    0.15,
+                    2.0
+                ],
+                [
+                    0.375,
+                    0.15,
+                    2.0
+                ]
+            ],
+            "BP": -1,
+            "SPAdd": 0,
+            "AttackType": "BPSkill",
+            "Stance": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_1315_BP"
+        }
+    },
+    "131503": {
+        "v1": {
+            "Name": "Dust Devil's Sunset Rodeo",
+            "MaxLevel": 15,
+            "Type": "Ultimate",
+            "Tag": "Single Target",
+            "Desc": "There is a <b>#5[p]</b> <u>base chance</u> to apply Physical Weakness to a target enemy, lasting for <b>#4[f]</b> turn(s).<br>Deals Physical DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Boothill's ATK and to the target <u>delays their action</u>. The extent of the delay is equal to <b>#2[p]</b> of Boothill's Break Effect plus <b>#3[p]</b>.<br><br><color style='color:#f29e38;'><b>Action delayed</b></color><br>Increases the target's waiting interval before the next action.",
+            "Params": [
+                [
+                    2.4,
+                    0.1,
+                    0.1,
+                    2.0,
+                    1.5
+                ],
+                [
+                    2.56,
+                    0.1,
+                    0.1,
+                    2.0,
+                    1.5
+                ],
+                [
+                    2.72,
+                    0.1,
+                    0.1,
+                    2.0,
+                    1.5
+                ],
+                [
+                    2.88,
+                    0.1,
+                    0.1,
+                    2.0,
+                    1.5
+                ],
+                [
+                    3.04,
+                    0.1,
+                    0.1,
+                    2.0,
+                    1.5
+                ],
+                [
+                    3.2,
+                    0.1,
+                    0.1,
+                    2.0,
+                    1.5
+                ],
+                [
+                    3.4,
+                    0.1,
+                    0.1,
+                    2.0,
+                    1.5
+                ],
+                [
+                    3.6,
+                    0.1,
+                    0.1,
+                    2.0,
+                    1.5
+                ],
+                [
+                    3.8,
+                    0.1,
+                    0.1,
+                    2.0,
+                    1.5
+                ],
+                [
+                    4.0,
+                    0.1,
+                    0.1,
+                    2.0,
+                    1.5
+                ],
+                [
+                    4.16,
+                    0.1,
+                    0.1,
+                    2.0,
+                    1.5
+                ],
+                [
+                    4.32,
+                    0.1,
+                    0.1,
+                    2.0,
+                    1.5
+                ],
+                [
+                    4.48,
+                    0.1,
+                    0.1,
+                    2.0,
+                    1.5
+                ],
+                [
+                    4.64,
+                    0.1,
+                    0.1,
+                    2.0,
+                    1.5
+                ],
+                [
+                    4.8,
+                    0.1,
+                    0.1,
+                    2.0,
+                    1.5
+                ]
+            ],
+            "BP": 0,
+            "SPAdd": 5.0,
+            "SPNeed": 120.0,
+            "AttackType": "Ultra",
+            "Stance": [
+                3.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_1315_Ultra"
+        },
+        "v2": {
+            "Name": "Dust Devil's Sunset Rodeo",
+            "MaxLevel": 15,
+            "Type": "Ultimate",
+            "Tag": "Single Target",
+            "Desc": "There is a <b>#5[p]</b> <u>base chance</u> to apply Physical Weakness to a target enemy, lasting for <b>#4[f]</b> turn(s).<br>Deals Physical DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Boothill's ATK and to the target <u>delays their action</u>. The extent of the delay is equal to <b>#2[p]</b> of Boothill's Break Effect plus <b>#3[p]</b>.<br><br><color style='color:#f29e38;'><b>Action delayed</b></color><br>Increases the target's waiting interval before the next action.",
+            "Params": [
+                [
+                    2.4,
+                    0.1,
+                    0.1,
+                    2.0,
+                    1.5
+                ],
+                [
+                    2.56,
+                    0.1,
+                    0.1,
+                    2.0,
+                    1.5
+                ],
+                [
+                    2.72,
+                    0.1,
+                    0.1,
+                    2.0,
+                    1.5
+                ],
+                [
+                    2.88,
+                    0.1,
+                    0.1,
+                    2.0,
+                    1.5
+                ],
+                [
+                    3.04,
+                    0.1,
+                    0.1,
+                    2.0,
+                    1.5
+                ],
+                [
+                    3.2,
+                    0.1,
+                    0.1,
+                    2.0,
+                    1.5
+                ],
+                [
+                    3.4,
+                    0.1,
+                    0.1,
+                    2.0,
+                    1.5
+                ],
+                [
+                    3.6,
+                    0.1,
+                    0.1,
+                    2.0,
+                    1.5
+                ],
+                [
+                    3.8,
+                    0.1,
+                    0.1,
+                    2.0,
+                    1.5
+                ],
+                [
+                    4.0,
+                    0.1,
+                    0.1,
+                    2.0,
+                    1.5
+                ],
+                [
+                    4.16,
+                    0.1,
+                    0.1,
+                    2.0,
+                    1.5
+                ],
+                [
+                    4.32,
+                    0.1,
+                    0.1,
+                    2.0,
+                    1.5
+                ],
+                [
+                    4.48,
+                    0.1,
+                    0.1,
+                    2.0,
+                    1.5
+                ],
+                [
+                    4.64,
+                    0.1,
+                    0.1,
+                    2.0,
+                    1.5
+                ],
+                [
+                    4.8,
+                    0.1,
+                    0.1,
+                    2.0,
+                    1.5
+                ]
+            ],
+            "BP": 0,
+            "SPAdd": 5.0,
+            "SPNeed": 120.0,
+            "AttackType": "Ultra",
+            "Stance": [
+                3.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_1315_Ultra"
+        }
+    },
+    "131504": {
+        "v1": {
+            "Name": "Five Peas in a Pod",
+            "MaxLevel": 15,
+            "Type": "Talent",
+            "Tag": "Enhance",
+            "Desc": "When the target with Standoff is defeated or Weakness Broken, dispels Standoff and Boothill receives 1 stack of Pocket Trickshot, up to <b>#2[f]</b> stack(s).<br>While using Fanning the Hammer, if the enemy is <u>Weakness Broken</u>, deals Break DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Boothill's Physical <u>Break DMG</u> to this target for every stack of Pocket Trickshot on the basis of the target's max Toughness. The max Toughness cannot exceed <b>#3[p]</b> of the Toughness reduced by a Basic ATK.<br>After winning the battle, Boothill can retain Pocket Advantage for the next battle.<br><br><color style='color:#f29e38;'><b>Weakness Break State</b></color><br>When enemy targets' Toughness is reduced to 0, they will enter the Weakness Break State, which delays their actions.<br><br><color style='color:#f29e38;'><b>Break DMG</b></color><br>Damage type that is not affected by any stat aside from Break Effect. The higher the character level and the target's max Toughness, the higher the Break DMG.",
+            "Params": [
+                [
+                    0.28,
+                    3.0,
+                    16.0
+                ],
+                [
+                    0.308,
+                    3.0,
+                    16.0
+                ],
+                [
+                    0.336,
+                    3.0,
+                    16.0
+                ],
+                [
+                    0.364,
+                    3.0,
+                    16.0
+                ],
+                [
+                    0.392,
+                    3.0,
+                    16.0
+                ],
+                [
+                    0.42,
+                    3.0,
+                    16.0
+                ],
+                [
+                    0.455,
+                    3.0,
+                    16.0
+                ],
+                [
+                    0.49,
+                    3.0,
+                    16.0
+                ],
+                [
+                    0.525,
+                    3.0,
+                    16.0
+                ],
+                [
+                    0.56,
+                    3.0,
+                    16.0
+                ],
+                [
+                    0.588,
+                    3.0,
+                    16.0
+                ],
+                [
+                    0.616,
+                    3.0,
+                    16.0
+                ],
+                [
+                    0.644,
+                    3.0,
+                    16.0
+                ],
+                [
+                    0.672,
+                    3.0,
+                    16.0
+                ],
+                [
+                    0.7,
+                    3.0,
+                    16.0
+                ]
+            ],
+            "BP": 0,
+            "SPAdd": 0,
+            "Stance": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_1315_Passive"
+        },
+        "v2": {
+            "Name": "Five Peas in a Pod",
+            "MaxLevel": 15,
+            "Type": "Talent",
+            "Tag": "Enhance",
+            "Desc": "When the target with Standoff is defeated or Weakness Broken, dispels Standoff and Boothill receives 1 stack of Pocket Trickshot, up to <b>#2[f]</b> stack(s).<br>While using Fanning the Hammer, if the enemy is <u>Weakness Broken</u>, deals <u>Break DMG</u> equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Boothill's Physical Break DMG to this target for every stack of Pocket Trickshot, on the basis of the target's max Toughness. The maximum amount of Toughness taken into consideration cannot exceed <b>#3[p]</b> of the Toughness reduced by a Basic ATK.<br>After winning the battle, Boothill can retain Pocket Advantage for the next battle.<br><br><color style='color:#f29e38;'><b>Weakness Break State</b></color><br>When enemy targets' Toughness is reduced to 0, they will enter the Weakness Break State, which delays their actions.<br><br><color style='color:#f29e38;'><b>Break DMG</b></color><br>Damage type that is not affected by any stat aside from Break Effect. The higher the character level and the target's max Toughness, the higher the Break DMG.",
+            "Params": [
+                [
+                    0.28,
+                    3.0,
+                    16.0
+                ],
+                [
+                    0.308,
+                    3.0,
+                    16.0
+                ],
+                [
+                    0.336,
+                    3.0,
+                    16.0
+                ],
+                [
+                    0.364,
+                    3.0,
+                    16.0
+                ],
+                [
+                    0.392,
+                    3.0,
+                    16.0
+                ],
+                [
+                    0.42,
+                    3.0,
+                    16.0
+                ],
+                [
+                    0.455,
+                    3.0,
+                    16.0
+                ],
+                [
+                    0.49,
+                    3.0,
+                    16.0
+                ],
+                [
+                    0.525,
+                    3.0,
+                    16.0
+                ],
+                [
+                    0.56,
+                    3.0,
+                    16.0
+                ],
+                [
+                    0.588,
+                    3.0,
+                    16.0
+                ],
+                [
+                    0.616,
+                    3.0,
+                    16.0
+                ],
+                [
+                    0.644,
+                    3.0,
+                    16.0
+                ],
+                [
+                    0.672,
+                    3.0,
+                    16.0
+                ],
+                [
+                    0.7,
+                    3.0,
+                    16.0
+                ]
+            ],
+            "BP": 0,
+            "SPAdd": 0,
+            "Stance": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_1315_Passive"
+        }
+    },
+    "131506": {
+        "v1": {
+            "Name": "Attack",
+            "MaxLevel": 1,
+            "Type": "",
+            "Tag": "",
+            "Desc": "Attack an enemy, and when the battle starts, reduce their Toughness of the corresponding Type.",
+            "Params": [
+                []
+            ],
+            "BP": 0,
+            "SPAdd": 0,
+            "AttackType": "MazeNormal",
+            "Stance": [
+                1.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_1315_Normal"
+        },
+        "v2": {
+            "Name": "Attack",
+            "MaxLevel": 1,
+            "Type": "",
+            "Tag": "",
+            "Desc": "Attack an enemy, and when the battle starts, reduce their Toughness of the corresponding Type.",
+            "Params": [
+                []
+            ],
+            "BP": 0,
+            "SPAdd": 0,
+            "AttackType": "MazeNormal",
+            "Stance": [
+                1.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_1315_Normal"
+        }
+    },
+    "131507": {
+        "v1": {
+            "Name": "3-9× Smile",
+            "MaxLevel": 1,
+            "Type": "Technique",
+            "Tag": "Enhance",
+            "Desc": "After the Technique is used and when using this unit's Skill for the first time in the next battle, there is a <b>#1[p]</b> <u>base chance</u> to inflict Physical Weakness equal to the Ultimate to the target, lasting for <b>#2[f]</b> turn(s).",
+            "Params": [
+                [
+                    1.5,
+                    1.0
+                ]
+            ],
+            "BP": 0,
+            "SPAdd": 0,
+            "AttackType": "Maze",
+            "Stance": [
+                2.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_1315_Maze"
+        },
+        "v2": {
+            "Name": "3-9× Smile",
+            "MaxLevel": 1,
+            "Type": "Technique",
+            "Tag": "Enhance",
+            "Desc": "After the Technique is used and when using this unit's Skill for the first time in the next battle, there is a <b>#1[p]</b> <u>base chance</u> to inflict Physical Weakness equal to the Ultimate to the target, lasting for <b>#2[f]</b> turn(s).",
+            "Params": [
+                [
+                    1.5,
+                    1.0
+                ]
+            ],
+            "BP": 0,
+            "SPAdd": 0,
+            "AttackType": "Maze",
+            "Stance": [
+                2.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_1315_Maze"
+        }
+    },
+    "800501": {
+        "v1": {
+            "Name": "Swing Dance Etiquette",
+            "MaxLevel": 9,
+            "Type": "Basic ATK",
+            "Tag": "Single Target",
+            "Desc": "Deals Imaginary DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of the Trailblazer's ATK to a single enemy.",
+            "Params": [
+                [
+                    0.5
+                ],
+                [
+                    0.6
+                ],
+                [
+                    0.7
+                ],
+                [
+                    0.8
+                ],
+                [
+                    0.9
+                ],
+                [
+                    1.0
+                ],
+                [
+                    1.1
+                ],
+                [
+                    1.2
+                ],
+                [
+                    1.3
+                ]
+            ],
+            "BP": 1,
+            "SPAdd": 20.0,
+            "AttackType": "Normal",
+            "Stance": [
+                1.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_8005_Normal"
+        },
+        "v2": {
+            "Name": "Swing Dance Etiquette",
+            "MaxLevel": 9,
+            "Type": "Basic ATK",
+            "Tag": "Single Target",
+            "Desc": "Deals Imaginary DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of the Trailblazer's ATK to a single enemy.",
+            "Params": [
+                [
+                    0.5
+                ],
+                [
+                    0.6
+                ],
+                [
+                    0.7
+                ],
+                [
+                    0.8
+                ],
+                [
+                    0.9
+                ],
+                [
+                    1.0
+                ],
+                [
+                    1.1
+                ],
+                [
+                    1.2
+                ],
+                [
+                    1.3
+                ]
+            ],
+            "BP": 1,
+            "SPAdd": 20.0,
+            "AttackType": "Normal",
+            "Stance": [
+                1.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_8005_Normal"
+        }
+    },
+    "800502": {
+        "v1": {
+            "Name": "Halftime to Make It Rain",
+            "MaxLevel": 15,
+            "Type": "Skill",
+            "Tag": "Bounce",
+            "Desc": "Deals Imaginary DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Trailblazer's ATK to a single enemy and deals DMG for 4 extra times, dealing Imaginary DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Trailblazer's ATK to a random enemy each time.<br>Hidden Stat: #2[f]",
+            "Params": [
+                [
+                    0.25,
+                    2.0
+                ],
+                [
+                    0.275,
+                    2.0
+                ],
+                [
+                    0.3,
+                    2.0
+                ],
+                [
+                    0.325,
+                    2.0
+                ],
+                [
+                    0.35,
+                    2.0
+                ],
+                [
+                    0.375,
+                    2.0
+                ],
+                [
+                    0.40625,
+                    2.0
+                ],
+                [
+                    0.4375,
+                    2.0
+                ],
+                [
+                    0.46875,
+                    2.0
+                ],
+                [
+                    0.5,
+                    2.0
+                ],
+                [
+                    0.525,
+                    2.0
+                ],
+                [
+                    0.55,
+                    2.0
+                ],
+                [
+                    0.575,
+                    2.0
+                ],
+                [
+                    0.6,
+                    2.0
+                ],
+                [
+                    0.625,
+                    2.0
+                ]
+            ],
+            "BP": -1,
+            "SPAdd": 6.0,
+            "AttackType": "BPSkill",
+            "Stance": [
+                1.0,
+                0.0,
+                1.0
+            ],
+            "Icon": "SkillIcon_8005_BP"
+        },
+        "v2": {
+            "Name": "Halftime to Make It Rain",
+            "MaxLevel": 15,
+            "Type": "Skill",
+            "Tag": "Bounce",
+            "Desc": "Deals Imaginary DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Trailblazer's ATK to a single enemy and deals DMG for 4 extra times, dealing Imaginary DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Trailblazer's ATK to a random enemy each time.<br>Hidden Stat: #2[f]",
+            "Params": [
+                [
+                    0.25,
+                    2.0
+                ],
+                [
+                    0.275,
+                    2.0
+                ],
+                [
+                    0.3,
+                    2.0
+                ],
+                [
+                    0.325,
+                    2.0
+                ],
+                [
+                    0.35,
+                    2.0
+                ],
+                [
+                    0.375,
+                    2.0
+                ],
+                [
+                    0.40625,
+                    2.0
+                ],
+                [
+                    0.4375,
+                    2.0
+                ],
+                [
+                    0.46875,
+                    2.0
+                ],
+                [
+                    0.5,
+                    2.0
+                ],
+                [
+                    0.525,
+                    2.0
+                ],
+                [
+                    0.55,
+                    2.0
+                ],
+                [
+                    0.575,
+                    2.0
+                ],
+                [
+                    0.6,
+                    2.0
+                ],
+                [
+                    0.625,
+                    2.0
+                ]
+            ],
+            "BP": -1,
+            "SPAdd": 6.0,
+            "AttackType": "BPSkill",
+            "Stance": [
+                1.0,
+                0.0,
+                1.0
+            ],
+            "Icon": "SkillIcon_8005_BP"
+        }
+    },
+    "800503": {
+        "v1": {
+            "Name": "All-Out Footlight Parade",
+            "MaxLevel": 15,
+            "Type": "Ultimate",
+            "Tag": "Support",
+            "Desc": "Applies the Backup Dancer effect to all allies, lasting for <b>#1[f]</b> turn(s). Decreases its duration by 1 turn at the start of Trailblazer's every turn. When allied targets with Backup Dancer attack an enemy in the <u>Weakness Broken state</u>, they will deal <u>Break DMG</u> 1 additional time based on <color style='color:#f29e38;'><b>#2[p]</b></color> of the attacker's Break DMG and the current attack's Toughness-Reducing DMG.<br><br><color style='color:#f29e38;'><b>Weakness Break State</b></color><br>When enemy targets' Toughness is reduced to 0, they will enter the Weakness Break State, which delays their actions.<br><br><color style='color:#f29e38;'><b>Break DMG</b></color><br>Damage type that is not affected by any stat aside from Break Effect. The higher the character level and the target's max Toughness, the higher the Break DMG.",
+            "Params": [
+                [
+                    3.0,
+                    0.6
+                ],
+                [
+                    3.0,
+                    0.64
+                ],
+                [
+                    3.0,
+                    0.68
+                ],
+                [
+                    3.0,
+                    0.72
+                ],
+                [
+                    3.0,
+                    0.76
+                ],
+                [
+                    3.0,
+                    0.8
+                ],
+                [
+                    3.0,
+                    0.85
+                ],
+                [
+                    3.0,
+                    0.9
+                ],
+                [
+                    3.0,
+                    0.95
+                ],
+                [
+                    3.0,
+                    1.0
+                ],
+                [
+                    3.0,
+                    1.04
+                ],
+                [
+                    3.0,
+                    1.08
+                ],
+                [
+                    3.0,
+                    1.12
+                ],
+                [
+                    3.0,
+                    1.16
+                ],
+                [
+                    3.0,
+                    1.2
+                ]
+            ],
+            "BP": 0,
+            "SPAdd": 5.0,
+            "SPNeed": 140.0,
+            "AttackType": "Ultra",
+            "Stance": [
+                0.0,
+                1.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_8005_Ultra"
+        },
+        "v2": {
+            "Name": "All-Out Footlight Parade",
+            "MaxLevel": 15,
+            "Type": "Ultimate",
+            "Tag": "Support",
+            "Desc": "Applies the Backup Dancer effect to all allies, lasting for <b>#1[f]</b> turn(s). Decreases its duration by 1 turn at the start of Trailblazer's every turn. When allied targets with Backup Dancer attack an enemy in the <u>Weakness Broken state</u>, they will deal <u>Break DMG</u> 1 additional time based on <color style='color:#f29e38;'><b>#2[p]</b></color> of the attacker's Break DMG and the current attack's Toughness-Reducing DMG.<br><br><color style='color:#f29e38;'><b>Weakness Break State</b></color><br>When enemy targets' Toughness is reduced to 0, they will enter the Weakness Break State, which delays their actions.<br><br><color style='color:#f29e38;'><b>Break DMG</b></color><br>Damage type that is not affected by any stat aside from Break Effect. The higher the character level and the target's max Toughness, the higher the Break DMG.",
+            "Params": [
+                [
+                    3.0,
+                    0.6
+                ],
+                [
+                    3.0,
+                    0.64
+                ],
+                [
+                    3.0,
+                    0.68
+                ],
+                [
+                    3.0,
+                    0.72
+                ],
+                [
+                    3.0,
+                    0.76
+                ],
+                [
+                    3.0,
+                    0.8
+                ],
+                [
+                    3.0,
+                    0.85
+                ],
+                [
+                    3.0,
+                    0.9
+                ],
+                [
+                    3.0,
+                    0.95
+                ],
+                [
+                    3.0,
+                    1.0
+                ],
+                [
+                    3.0,
+                    1.04
+                ],
+                [
+                    3.0,
+                    1.08
+                ],
+                [
+                    3.0,
+                    1.12
+                ],
+                [
+                    3.0,
+                    1.16
+                ],
+                [
+                    3.0,
+                    1.2
+                ]
+            ],
+            "BP": 0,
+            "SPAdd": 5.0,
+            "SPNeed": 140.0,
+            "AttackType": "Ultra",
+            "Stance": [
+                0.0,
+                1.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_8005_Ultra"
+        }
+    },
+    "800504": {
+        "v1": {
+            "Name": "Full-on Aerial Dance",
+            "MaxLevel": 15,
+            "Type": "Talent",
+            "Tag": "Impair",
+            "Desc": "The Trailblazer immediately regenerates <color style='color:#f29e38;'><b>#1[f]</b></color> Energy when an enemy target's Weakness is Broken.",
+            "Params": [
+                [
+                    5.0
+                ],
+                [
+                    5.5
+                ],
+                [
+                    6.0
+                ],
+                [
+                    6.5
+                ],
+                [
+                    7.0
+                ],
+                [
+                    7.5
+                ],
+                [
+                    8.125
+                ],
+                [
+                    8.75
+                ],
+                [
+                    9.375
+                ],
+                [
+                    10.0
+                ],
+                [
+                    10.5
+                ],
+                [
+                    11.0
+                ],
+                [
+                    11.5
+                ],
+                [
+                    12.0
+                ],
+                [
+                    12.5
+                ]
+            ],
+            "BP": 0,
+            "SPAdd": 0,
+            "Stance": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_8005_Passive"
+        },
+        "v2": {
+            "Name": "Full-on Aerial Dance",
+            "MaxLevel": 15,
+            "Type": "Talent",
+            "Tag": "Impair",
+            "Desc": "The Trailblazer immediately regenerates <color style='color:#f29e38;'><b>#1[f]</b></color> Energy when an enemy target's Weakness is Broken.",
+            "Params": [
+                [
+                    5.0
+                ],
+                [
+                    5.5
+                ],
+                [
+                    6.0
+                ],
+                [
+                    6.5
+                ],
+                [
+                    7.0
+                ],
+                [
+                    7.5
+                ],
+                [
+                    8.125
+                ],
+                [
+                    8.75
+                ],
+                [
+                    9.375
+                ],
+                [
+                    10.0
+                ],
+                [
+                    10.5
+                ],
+                [
+                    11.0
+                ],
+                [
+                    11.5
+                ],
+                [
+                    12.0
+                ],
+                [
+                    12.5
+                ]
+            ],
+            "BP": 0,
+            "SPAdd": 0,
+            "Stance": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_8005_Passive"
+        }
+    },
+    "800506": {
+        "v1": {
+            "Name": "Attack",
+            "MaxLevel": 1,
+            "Type": "",
+            "Tag": "",
+            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Params": [
+                []
+            ],
+            "BP": 0,
+            "SPAdd": 0,
+            "AttackType": "MazeNormal",
+            "Stance": [
+                1.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_8005_Normal"
+        },
+        "v2": {
+            "Name": "Attack",
+            "MaxLevel": 1,
+            "Type": "",
+            "Tag": "",
+            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Params": [
+                []
+            ],
+            "BP": 0,
+            "SPAdd": 0,
+            "AttackType": "MazeNormal",
+            "Stance": [
+                1.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_8005_Normal"
+        }
+    },
+    "800507": {
+        "v1": {
+            "Name": "Now! I'm the Band!",
+            "MaxLevel": 1,
+            "Type": "Technique",
+            "Tag": "Support",
+            "Desc": "After using the Technique, at the start of the next battle, all allies' Break Effect increases by <b>#1[p]</b>, lasting for <b>#2[f]</b> turn(s).",
+            "Params": [
+                [
+                    0.3,
+                    2.0
+                ]
+            ],
+            "BP": 0,
+            "SPAdd": 0,
+            "AttackType": "Maze",
+            "Stance": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_8005_Maze"
+        },
+        "v2": {
+            "Name": "Now! I'm the Band!",
+            "MaxLevel": 1,
+            "Type": "Technique",
+            "Tag": "Support",
+            "Desc": "After using the Technique, at the start of the next battle, all allies' Break Effect increases by <b>#1[p]</b>, lasting for <b>#2[f]</b> turn(s).",
+            "Params": [
+                [
+                    0.3,
+                    2.0
+                ]
+            ],
+            "BP": 0,
+            "SPAdd": 0,
+            "AttackType": "Maze",
+            "Stance": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_8005_Maze"
+        }
+    },
+    "800601": {
+        "v1": {
+            "Name": "Swing Dance Etiquette",
+            "MaxLevel": 9,
+            "Type": "Basic ATK",
+            "Tag": "Single Target",
+            "Desc": "Deals Imaginary DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of the Trailblazer's ATK to a single enemy.",
+            "Params": [
+                [
+                    0.5
+                ],
+                [
+                    0.6
+                ],
+                [
+                    0.7
+                ],
+                [
+                    0.8
+                ],
+                [
+                    0.9
+                ],
+                [
+                    1.0
+                ],
+                [
+                    1.1
+                ],
+                [
+                    1.2
+                ],
+                [
+                    1.3
+                ]
+            ],
+            "BP": 1,
+            "SPAdd": 20.0,
+            "AttackType": "Normal",
+            "Stance": [
+                1.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_8005_Normal"
+        },
+        "v2": {
+            "Name": "Swing Dance Etiquette",
+            "MaxLevel": 9,
+            "Type": "Basic ATK",
+            "Tag": "Single Target",
+            "Desc": "Deals Imaginary DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of the Trailblazer's ATK to a single enemy.",
+            "Params": [
+                [
+                    0.5
+                ],
+                [
+                    0.6
+                ],
+                [
+                    0.7
+                ],
+                [
+                    0.8
+                ],
+                [
+                    0.9
+                ],
+                [
+                    1.0
+                ],
+                [
+                    1.1
+                ],
+                [
+                    1.2
+                ],
+                [
+                    1.3
+                ]
+            ],
+            "BP": 1,
+            "SPAdd": 20.0,
+            "AttackType": "Normal",
+            "Stance": [
+                1.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_8005_Normal"
+        }
+    },
+    "800602": {
+        "v1": {
+            "Name": "Halftime to Make It Rain",
+            "MaxLevel": 15,
+            "Type": "Skill",
+            "Tag": "Bounce",
+            "Desc": "Deals Imaginary DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Trailblazer's ATK to a single enemy and deals DMG for 4 extra times, dealing Imaginary DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Trailblazer's ATK to a random enemy each time.<br>Hidden Stat: #2[f]",
+            "Params": [
+                [
+                    0.25,
+                    2.0
+                ],
+                [
+                    0.275,
+                    2.0
+                ],
+                [
+                    0.3,
+                    2.0
+                ],
+                [
+                    0.325,
+                    2.0
+                ],
+                [
+                    0.35,
+                    2.0
+                ],
+                [
+                    0.375,
+                    2.0
+                ],
+                [
+                    0.40625,
+                    2.0
+                ],
+                [
+                    0.4375,
+                    2.0
+                ],
+                [
+                    0.46875,
+                    2.0
+                ],
+                [
+                    0.5,
+                    2.0
+                ],
+                [
+                    0.525,
+                    2.0
+                ],
+                [
+                    0.55,
+                    2.0
+                ],
+                [
+                    0.575,
+                    2.0
+                ],
+                [
+                    0.6,
+                    2.0
+                ],
+                [
+                    0.625,
+                    2.0
+                ]
+            ],
+            "BP": -1,
+            "SPAdd": 6.0,
+            "AttackType": "BPSkill",
+            "Stance": [
+                1.0,
+                0.0,
+                1.0
+            ],
+            "Icon": "SkillIcon_8005_BP"
+        },
+        "v2": {
+            "Name": "Halftime to Make It Rain",
+            "MaxLevel": 15,
+            "Type": "Skill",
+            "Tag": "Bounce",
+            "Desc": "Deals Imaginary DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Trailblazer's ATK to a single enemy and deals DMG for 4 extra times, dealing Imaginary DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Trailblazer's ATK to a random enemy each time.<br>Hidden Stat: #2[f]",
+            "Params": [
+                [
+                    0.25,
+                    2.0
+                ],
+                [
+                    0.275,
+                    2.0
+                ],
+                [
+                    0.3,
+                    2.0
+                ],
+                [
+                    0.325,
+                    2.0
+                ],
+                [
+                    0.35,
+                    2.0
+                ],
+                [
+                    0.375,
+                    2.0
+                ],
+                [
+                    0.40625,
+                    2.0
+                ],
+                [
+                    0.4375,
+                    2.0
+                ],
+                [
+                    0.46875,
+                    2.0
+                ],
+                [
+                    0.5,
+                    2.0
+                ],
+                [
+                    0.525,
+                    2.0
+                ],
+                [
+                    0.55,
+                    2.0
+                ],
+                [
+                    0.575,
+                    2.0
+                ],
+                [
+                    0.6,
+                    2.0
+                ],
+                [
+                    0.625,
+                    2.0
+                ]
+            ],
+            "BP": -1,
+            "SPAdd": 6.0,
+            "AttackType": "BPSkill",
+            "Stance": [
+                1.0,
+                0.0,
+                1.0
+            ],
+            "Icon": "SkillIcon_8005_BP"
+        }
+    },
+    "800603": {
+        "v1": {
+            "Name": "All-Out Footlight Parade",
+            "MaxLevel": 15,
+            "Type": "Ultimate",
+            "Tag": "Support",
+            "Desc": "Applies the Backup Dancer effect to all allies, lasting for <b>#1[f]</b> turn(s). Decreases its duration by 1 turn at the start of Trailblazer's every turn. When allied targets with Backup Dancer attack an enemy in the <u>Weakness Broken state</u>, they will deal <u>Break DMG</u> 1 additional time based on <color style='color:#f29e38;'><b>#2[p]</b></color> of the attacker's Break DMG and the current attack's Toughness-Reducing DMG.<br><br><color style='color:#f29e38;'><b>Weakness Break State</b></color><br>When enemy targets' Toughness is reduced to 0, they will enter the Weakness Break State, which delays their actions.<br><br><color style='color:#f29e38;'><b>Break DMG</b></color><br>Damage type that is not affected by any stat aside from Break Effect. The higher the character level and the target's max Toughness, the higher the Break DMG.",
+            "Params": [
+                [
+                    3.0,
+                    0.6
+                ],
+                [
+                    3.0,
+                    0.64
+                ],
+                [
+                    3.0,
+                    0.68
+                ],
+                [
+                    3.0,
+                    0.72
+                ],
+                [
+                    3.0,
+                    0.76
+                ],
+                [
+                    3.0,
+                    0.8
+                ],
+                [
+                    3.0,
+                    0.85
+                ],
+                [
+                    3.0,
+                    0.9
+                ],
+                [
+                    3.0,
+                    0.95
+                ],
+                [
+                    3.0,
+                    1.0
+                ],
+                [
+                    3.0,
+                    1.04
+                ],
+                [
+                    3.0,
+                    1.08
+                ],
+                [
+                    3.0,
+                    1.12
+                ],
+                [
+                    3.0,
+                    1.16
+                ],
+                [
+                    3.0,
+                    1.2
+                ]
+            ],
+            "BP": 0,
+            "SPAdd": 5.0,
+            "SPNeed": 140.0,
+            "AttackType": "Ultra",
+            "Stance": [
+                0.0,
+                1.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_8005_Ultra"
+        },
+        "v2": {
+            "Name": "All-Out Footlight Parade",
+            "MaxLevel": 15,
+            "Type": "Ultimate",
+            "Tag": "Support",
+            "Desc": "Applies the Backup Dancer effect to all allies, lasting for <b>#1[f]</b> turn(s). Decreases its duration by 1 turn at the start of Trailblazer's every turn. When allied targets with Backup Dancer attack an enemy in the <u>Weakness Broken state</u>, they will deal <u>Break DMG</u> 1 additional time based on <color style='color:#f29e38;'><b>#2[p]</b></color> of the attacker's Break DMG and the current attack's Toughness-Reducing DMG.<br><br><color style='color:#f29e38;'><b>Weakness Break State</b></color><br>When enemy targets' Toughness is reduced to 0, they will enter the Weakness Break State, which delays their actions.<br><br><color style='color:#f29e38;'><b>Break DMG</b></color><br>Damage type that is not affected by any stat aside from Break Effect. The higher the character level and the target's max Toughness, the higher the Break DMG.",
+            "Params": [
+                [
+                    3.0,
+                    0.6
+                ],
+                [
+                    3.0,
+                    0.64
+                ],
+                [
+                    3.0,
+                    0.68
+                ],
+                [
+                    3.0,
+                    0.72
+                ],
+                [
+                    3.0,
+                    0.76
+                ],
+                [
+                    3.0,
+                    0.8
+                ],
+                [
+                    3.0,
+                    0.85
+                ],
+                [
+                    3.0,
+                    0.9
+                ],
+                [
+                    3.0,
+                    0.95
+                ],
+                [
+                    3.0,
+                    1.0
+                ],
+                [
+                    3.0,
+                    1.04
+                ],
+                [
+                    3.0,
+                    1.08
+                ],
+                [
+                    3.0,
+                    1.12
+                ],
+                [
+                    3.0,
+                    1.16
+                ],
+                [
+                    3.0,
+                    1.2
+                ]
+            ],
+            "BP": 0,
+            "SPAdd": 5.0,
+            "SPNeed": 140.0,
+            "AttackType": "Ultra",
+            "Stance": [
+                0.0,
+                1.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_8005_Ultra"
+        }
+    },
+    "800604": {
+        "v1": {
+            "Name": "Full-on Aerial Dance",
+            "MaxLevel": 15,
+            "Type": "Talent",
+            "Tag": "Impair",
+            "Desc": "The Trailblazer immediately regenerates <color style='color:#f29e38;'><b>#1[f]</b></color> Energy when an enemy target's Weakness is Broken.",
+            "Params": [
+                [
+                    5.0
+                ],
+                [
+                    5.5
+                ],
+                [
+                    6.0
+                ],
+                [
+                    6.5
+                ],
+                [
+                    7.0
+                ],
+                [
+                    7.5
+                ],
+                [
+                    8.125
+                ],
+                [
+                    8.75
+                ],
+                [
+                    9.375
+                ],
+                [
+                    10.0
+                ],
+                [
+                    10.5
+                ],
+                [
+                    11.0
+                ],
+                [
+                    11.5
+                ],
+                [
+                    12.0
+                ],
+                [
+                    12.5
+                ]
+            ],
+            "BP": 0,
+            "SPAdd": 0,
+            "Stance": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_8005_Passive"
+        },
+        "v2": {
+            "Name": "Full-on Aerial Dance",
+            "MaxLevel": 15,
+            "Type": "Talent",
+            "Tag": "Impair",
+            "Desc": "The Trailblazer immediately regenerates <color style='color:#f29e38;'><b>#1[f]</b></color> Energy when an enemy target's Weakness is Broken.",
+            "Params": [
+                [
+                    5.0
+                ],
+                [
+                    5.5
+                ],
+                [
+                    6.0
+                ],
+                [
+                    6.5
+                ],
+                [
+                    7.0
+                ],
+                [
+                    7.5
+                ],
+                [
+                    8.125
+                ],
+                [
+                    8.75
+                ],
+                [
+                    9.375
+                ],
+                [
+                    10.0
+                ],
+                [
+                    10.5
+                ],
+                [
+                    11.0
+                ],
+                [
+                    11.5
+                ],
+                [
+                    12.0
+                ],
+                [
+                    12.5
+                ]
+            ],
+            "BP": 0,
+            "SPAdd": 0,
+            "Stance": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_8005_Passive"
+        }
+    },
+    "800606": {
+        "v1": {
+            "Name": "Attack",
+            "MaxLevel": 1,
+            "Type": "",
+            "Tag": "",
+            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Params": [
+                []
+            ],
+            "BP": 0,
+            "SPAdd": 0,
+            "AttackType": "MazeNormal",
+            "Stance": [
+                1.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_8005_Normal"
+        },
+        "v2": {
+            "Name": "Attack",
+            "MaxLevel": 1,
+            "Type": "",
+            "Tag": "",
+            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Params": [
+                []
+            ],
+            "BP": 0,
+            "SPAdd": 0,
+            "AttackType": "MazeNormal",
+            "Stance": [
+                1.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_8005_Normal"
+        }
+    },
+    "800607": {
+        "v1": {
+            "Name": "Now! I'm the Band!",
+            "MaxLevel": 1,
+            "Type": "Technique",
+            "Tag": "Support",
+            "Desc": "After using the Technique, at the start of the next battle, all allies' Break Effect increases by <b>#1[p]</b>, lasting for <b>#2[f]</b> turn(s).",
+            "Params": [
+                [
+                    0.3,
+                    2.0
+                ]
+            ],
+            "BP": 0,
+            "SPAdd": 0,
+            "AttackType": "Maze",
+            "Stance": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_8005_Maze"
+        },
+        "v2": {
+            "Name": "Now! I'm the Band!",
+            "MaxLevel": 1,
+            "Type": "Technique",
+            "Tag": "Support",
+            "Desc": "After using the Technique, at the start of the next battle, all allies' Break Effect increases by <b>#1[p]</b>, lasting for <b>#2[f]</b> turn(s).",
+            "Params": [
+                [
+                    0.3,
+                    2.0
+                ]
+            ],
+            "BP": 0,
+            "SPAdd": 0,
+            "AttackType": "Maze",
+            "Stance": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_8005_Maze"
+        }
+    }
+}
+
+var _avatarskilltree = {
+    "1309": {
+        "v1": {
+            "Add": {
+                "AttackAddedRatio": 0.28,
+                "HPAddedRatio": 0.18,
+                "SpeedDelta": 5.0
+            },
+            "Tree1": {
+                "Name": "Coloratura Cadenza",
+                "Desc": "When the battle begins, this character's action is Advanced Forward by <b><color style='color:#f29e38'>25.0%</color></b>.",
+                "Icon": "SkillIcon_1309_SkillTree1"
+            },
+            "Tree2": {
+                "Name": "Impromptu Flourish",
+                "Desc": "While in the Concerto state, all allies' CRIT DMG dealt when launching follow-up attacks increases by <b><color style='color:#f29e38'>10.0%</color></b>.",
+                "Icon": "SkillIcon_1309_SkillTree2"
+            },
+            "Tree3": {
+                "Name": "Sequential Passage",
+                "Desc": "When this character's current HP percentage is <b><color style='color:#f29e38'>50.0%</color></b> or lower, additionally restores HP equal to <b><color style='color:#f29e38'>2.0%</color></b> of the character's Max HP when their Talent is triggered.",
+                "Icon": "SkillIcon_1309_SkillTree3"
+            }
+        },
+        "v2": {
+            "Add": {
+                "AttackAddedRatio": 0.28,
+                "HPAddedRatio": 0.18,
+                "SpeedDelta": 5.0
+            },
+            "Tree1": {
+                "Name": "Coloratura Cadenza",
+                "Desc": "When the battle begins, this character's action is Advanced Forward by <b><color style='color:#f29e38'>25.0%</color></b>.",
+                "Icon": "SkillIcon_1309_SkillTree1"
+            },
+            "Tree2": {
+                "Name": "Impromptu Flourish",
+                "Desc": "While in the Concerto state, all allies' CRIT DMG dealt when launching follow-up attacks increases by <b><color style='color:#f29e38'>10.0%</color></b>.",
+                "Icon": "SkillIcon_1309_SkillTree2"
+            },
+            "Tree3": {
+                "Name": "Sequential Passage",
+                "Desc": "When this character's current HP percentage is <b><color style='color:#f29e38'>50.0%</color></b> or lower, additionally restores HP equal to <b><color style='color:#f29e38'>2.0%</color></b> of the character's Max HP when their Talent is triggered.",
+                "Icon": "SkillIcon_1309_SkillTree3"
+            }
+        }
+    },
+    "1315": {
+        "v1": {
+            "Add": {
+                "BreakDamageAddedRatioBase": 0.373,
+                "AttackAddedRatio": 0.18,
+                "HPAddedRatio": 0.1
+            },
+            "Tree1": {
+                "Name": "Ghost Load",
+                "Desc": "Increase this character's CRIT Rate / CRIT DMG. The amount increased is equal to <b><color style='color:#f29e38'>10.0%</color></b> / <b><color style='color:#f29e38'>50.0%</color></b> of Break Effect. CRIT Rate / CRIT DMG can be increased by a max of <b><color style='color:#f29e38'>30.0%</color></b> / <b><color style='color:#f29e38'>150.0%</color></b>.",
+                "Icon": "SkillIcon_1315_SkillTree1"
+            },
+            "Tree2": {
+                "Name": "Above Snakes",
+                "Desc": "Decreases the DMG this character receives from targets not in Standoff by <b><color style='color:#f29e38'>30.0%</color></b>.",
+                "Icon": "SkillIcon_1315_SkillTree2"
+            },
+            "Tree3": {
+                "Name": "Point Blank",
+                "Desc": "When Pocket Trickshot is obtained via the Talent, regenerates <b><color style='color:#f29e38'>10.0</color></b> Energy. This effect will also be triggered when obtaining Pocket Trickshot stacks that exceed the max.",
+                "Icon": "SkillIcon_1315_SkillTree3"
+            }
+        },
+        "v2": {
+            "Add": {
+                "BreakDamageAddedRatioBase": 0.373,
+                "AttackAddedRatio": 0.18,
+                "HPAddedRatio": 0.1
+            },
+            "Tree1": {
+                "Name": "Ghost Load",
+                "Desc": "Increase this character's CRIT Rate / CRIT DMG. The amount increased is equal to <b><color style='color:#f29e38'>10.0%</color></b> / <b><color style='color:#f29e38'>50.0%</color></b> of Break Effect. CRIT Rate / CRIT DMG can be increased by a max of <b><color style='color:#f29e38'>30.0%</color></b> / <b><color style='color:#f29e38'>150.0%</color></b>.",
+                "Icon": "SkillIcon_1315_SkillTree1"
+            },
+            "Tree2": {
+                "Name": "Above Snakes",
+                "Desc": "Decreases the DMG this character receives from targets not in Standoff by <b><color style='color:#f29e38'>30.0%</color></b>.",
+                "Icon": "SkillIcon_1315_SkillTree2"
+            },
+            "Tree3": {
+                "Name": "Point Blank",
+                "Desc": "When Pocket Trickshot is obtained via the Talent, regenerates <b><color style='color:#f29e38'>10.0</color></b> Energy. This effect will also be triggered when obtaining Pocket Trickshot stacks that exceed the max.",
+                "Icon": "SkillIcon_1315_SkillTree3"
+            }
+        }
+    },
+    "8005": {
+        "v1": {
+            "Add": {
+                "BreakDamageAddedRatioBase": 0.373,
+                "ImaginaryAddedRatio": 0.144,
+                "StatusResistanceBase": 0.1
+            },
+            "Tree1": {
+                "Name": "Dance With the One",
+                "Desc": "When there are 5 or more enemy targets, the Break DMG triggered by the Backup Dancer effect increases by <b><color style='color:#f29e38'>30.0%</color></b>. For every enemy target reduced, the Break DMG triggered by the Backup Dancer effect additionally increases by <b><color style='color:#f29e38'>10.0%</color></b>.",
+                "Icon": "SkillIcon_8005_SkillTree1"
+            },
+            "Tree2": {
+                "Name": "Shuffle Along",
+                "Desc": "Additionally increases the first Toughness-Reducing DMG inflicted by the Skill in a battle by <b><color style='color:#f29e38'>100.0%</color></b>.",
+                "Icon": "SkillIcon_8005_SkillTree2"
+            },
+            "Tree3": {
+                "Name": "Hat of the Theater",
+                "Desc": "Additionally delays the enemy target's action by <b><color style='color:#f29e38'>30.0%</color></b> when teammates Break enemy Weaknesses.",
+                "Icon": "SkillIcon_8005_SkillTree3"
+            }
+        },
+        "v2": {
+            "Add": {
+                "BreakDamageAddedRatioBase": 0.373,
+                "ImaginaryAddedRatio": 0.144,
+                "StatusResistanceBase": 0.1
+            },
+            "Tree1": {
+                "Name": "Dance With the One",
+                "Desc": "If there are 5 or more enemy targets, the Break DMG triggered by the Backup Dancer effect increases by <b><color style='color:#f29e38'>30.0%</color></b>. For each enemy target fewer than 5, the Break DMG triggered by the Backup Dancer effect additionally increases by <b><color style='color:#f29e38'>10.0%</color></b>.",
+                "Icon": "SkillIcon_8005_SkillTree1"
+            },
+            "Tree2": {
+                "Name": "Shuffle Along",
+                "Desc": "Additionally increases the first Toughness-Reducing DMG inflicted by the Skill in a battle by <b><color style='color:#f29e38'>100.0%</color></b>.",
+                "Icon": "SkillIcon_8005_SkillTree2"
+            },
+            "Tree3": {
+                "Name": "Hat of the Theater",
+                "Desc": "Additionally delays the enemy target's action by <b><color style='color:#f29e38'>30.0%</color></b> when teammates Break enemy Weaknesses.",
+                "Icon": "SkillIcon_8005_SkillTree3"
+            }
+        }
+    },
+    "8006": {
+        "v1": {
+            "Add": {
+                "BreakDamageAddedRatioBase": 0.373,
+                "ImaginaryAddedRatio": 0.144,
+                "StatusResistanceBase": 0.1
+            },
+            "Tree1": {
+                "Name": "Dance With the One",
+                "Desc": "When there are 5 or more enemy targets, the Break DMG triggered by the Backup Dancer effect increases by <b><color style='color:#f29e38'>30.0%</color></b>. For every enemy target reduced, the Break DMG triggered by the Backup Dancer effect additionally increases by <b><color style='color:#f29e38'>10.0%</color></b>.",
+                "Icon": "SkillIcon_8005_SkillTree1"
+            },
+            "Tree2": {
+                "Name": "Shuffle Along",
+                "Desc": "Additionally increases the first Toughness-Reducing DMG inflicted by the Skill in a battle by <b><color style='color:#f29e38'>100.0%</color></b>.",
+                "Icon": "SkillIcon_8005_SkillTree2"
+            },
+            "Tree3": {
+                "Name": "Hat of the Theater",
+                "Desc": "Additionally delays the enemy target's action by <b><color style='color:#f29e38'>30.0%</color></b> when teammates Break enemy Weaknesses.",
+                "Icon": "SkillIcon_8005_SkillTree3"
+            }
+        },
+        "v2": {
+            "Add": {
+                "BreakDamageAddedRatioBase": 0.373,
+                "ImaginaryAddedRatio": 0.144,
+                "StatusResistanceBase": 0.1
+            },
+            "Tree1": {
+                "Name": "Dance With the One",
+                "Desc": "If there are 5 or more enemy targets, the Break DMG triggered by the Backup Dancer effect increases by <b><color style='color:#f29e38'>30.0%</color></b>. For each enemy target fewer than 5, the Break DMG triggered by the Backup Dancer effect additionally increases by <b><color style='color:#f29e38'>10.0%</color></b>.",
+                "Icon": "SkillIcon_8005_SkillTree1"
+            },
+            "Tree2": {
+                "Name": "Shuffle Along",
+                "Desc": "Additionally increases the first Toughness-Reducing DMG inflicted by the Skill in a battle by <b><color style='color:#f29e38'>100.0%</color></b>.",
+                "Icon": "SkillIcon_8005_SkillTree2"
+            },
+            "Tree3": {
+                "Name": "Hat of the Theater",
+                "Desc": "Additionally delays the enemy target's action by <b><color style='color:#f29e38'>30.0%</color></b> when teammates Break enemy Weaknesses.",
+                "Icon": "SkillIcon_8005_SkillTree3"
+            }
+        }
+    }
+}
+
+var _avatarrank = {
+    "130901": {
+        "v1": {
+            "Rank": 1,
+            "Name": "Land of Smiles",
+            "Desc": "When Robin is in the Concerto state, all allies who use a Basic ATK, Skill, or Ultimate will gain 1 stack of Ornament. Units with Ornament increase their SPD by <b><color style='color:#f29e38'>15.0%</color></b>, stacking up to <b><color style='color:#f29e38'>2.0</color></b> stack(s), and the Multiplier of the Additional Physical DMG dealt by Robin after this ally attacks increases by <b><color style='color:#f29e38'>72.0%</color></b>.",
+            "Icon": "SkillIcon_1309_Rank1"
+        },
+        "v2": {
+            "Rank": 1,
+            "Name": "Land of Smiles",
+            "Desc": "When Robin is in the Concerto state, all allies who use a Basic ATK, Skill, or Ultimate will gain 1 stack of Ornament. Units with Ornament increase their SPD by <b><color style='color:#f29e38'>15.0%</color></b>, stacking up to <b><color style='color:#f29e38'>2.0</color></b> stack(s), and the Multiplier of the Additional Physical DMG dealt by Robin after this ally attacks increases by <b><color style='color:#f29e38'>72.0%</color></b>.",
+            "Icon": "SkillIcon_1309_Rank1"
+        }
+    },
+    "130902": {
+        "v1": {
+            "Rank": 2,
+            "Name": "Afternoon Tea For Two",
+            "Desc": "Additionally increase the Talent's CRIT DMG Boost effect by <b><color style='color:#f29e38'>20.0%</color></b> and Energy Regeneration effect by<b><color style='color:#f29e38'>1.0</color></b> Energy.",
+            "Icon": "SkillIcon_1309_Rank2"
+        },
+        "v2": {
+            "Rank": 2,
+            "Name": "Afternoon Tea For Two",
+            "Desc": "Additionally increase the Talent's CRIT DMG Boost effect by <b><color style='color:#f29e38'>20.0%</color></b> and Energy Regeneration effect by<b><color style='color:#f29e38'>1.0</color></b> Energy.",
+            "Icon": "SkillIcon_1309_Rank2"
+        }
+    },
+    "130903": {
+        "v1": {
+            "Rank": 3,
+            "Name": "Inverted Tuning",
+            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>. Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Icon": "SkillIcon_1309_BP"
+        },
+        "v2": {
+            "Rank": 3,
+            "Name": "Inverted Tuning",
+            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>. Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Icon": "SkillIcon_1309_BP"
+        }
+    },
+    "130904": {
+        "v1": {
+            "Rank": 4,
+            "Name": "Raindrop Key",
+            "Desc": "When Robin uses her Ultimate, dispels Crowd Control debuffs from all allies and increases the Effect RES of all allies by <b><color style='color:#f29e38'>50.0%</color></b> while Robin is in the Concerto state.",
+            "Icon": "SkillIcon_1309_Rank4"
+        },
+        "v2": {
+            "Rank": 4,
+            "Name": "Raindrop Key",
+            "Desc": "When Robin uses her Ultimate, dispels Crowd Control debuffs from all allies and increases the Effect RES of all allies by <b><color style='color:#f29e38'>50.0%</color></b> while Robin is in the Concerto state.",
+            "Icon": "SkillIcon_1309_Rank4"
+        }
+    },
+    "130905": {
+        "v1": {
+            "Rank": 5,
+            "Name": "Lonestar's Lament",
+            "Desc": "Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Icon": "SkillIcon_1309_Normal"
+        },
+        "v2": {
+            "Rank": 5,
+            "Name": "Lonestar's Lament",
+            "Desc": "Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Icon": "SkillIcon_1309_Normal"
+        }
+    },
+    "130906": {
+        "v1": {
+            "Rank": 6,
+            "Name": "Moonless Midnight",
+            "Desc": "While Robin is in the Concerto state, all allies' All-Type RES PEN increases by <b><color style='color:#f29e38'>20.0%</color></b>. Further, the CRIT DMG of the first <b><color style='color:#f29e38'>6.0</color></b> triggered Additional DMG instances increases by <b><color style='color:#f29e38'>200.0%</color></b>. The trigger count resets after the Ultimate is used.",
+            "Icon": "SkillIcon_1309_Rank6"
+        },
+        "v2": {
+            "Rank": 6,
+            "Name": "Moonless Midnight",
+            "Desc": "While Robin is in the Concerto state, all allies' All-Type RES PEN increases by <b><color style='color:#f29e38'>20.0%</color></b>. Further, the CRIT DMG of the first <b><color style='color:#f29e38'>6.0</color></b> triggered Additional DMG instances increases by <b><color style='color:#f29e38'>200.0%</color></b>. The trigger count resets after the Ultimate is used.",
+            "Icon": "SkillIcon_1309_Rank6"
+        }
+    },
+    "131501": {
+        "v1": {
+            "Rank": 1,
+            "Name": "Dusty Trail's Lone Star",
+            "Desc": "At the start of battle, obtain 1 stack of Pocket Trickshot, allowing Boothill to deal DMG that ignores <b><color style='color:#f29e38'>16.0%</color></b> of enemy target's DEF.",
+            "Icon": "SkillIcon_1315_Rank1"
+        },
+        "v2": {
+            "Rank": 1,
+            "Name": "Dusty Trail's Lone Star",
+            "Desc": "At the start of battle, obtain 1 stack of Pocket Trickshot, allowing Boothill to deal DMG that ignores <b><color style='color:#f29e38'>16.0%</color></b> of enemy target's DEF.",
+            "Icon": "SkillIcon_1315_Rank1"
+        }
+    },
+    "131502": {
+        "v1": {
+            "Rank": 2,
+            "Name": "Milestonemonger",
+            "Desc": "When Pocket Trickshot is obtained via the Talent, regenerates <b><color style='color:#f29e38'>1.0</color></b> Skill Point(s) and increases Break Effect by <b><color style='color:#f29e38'>30.0%</color></b> for <b><color style='color:#f29e38'>2.0</color></b> turn(s). This effect will also be triggered when obtaining Pocket Trickshot stacks that exceed the max.",
+            "Icon": "SkillIcon_1315_Rank2"
+        },
+        "v2": {
+            "Rank": 2,
+            "Name": "Milestonemonger",
+            "Desc": "When Pocket Trickshot is obtained via the Talent, regenerates <b><color style='color:#f29e38'>1.0</color></b> Skill Point(s) and increases Break Effect by <b><color style='color:#f29e38'>30.0%</color></b>, lasting for <b><color style='color:#f29e38'>2.0</color></b> turn(s). This effect will also be triggered when obtaining Pocket Trickshot stacks that exceed the max.",
+            "Icon": "SkillIcon_1315_Rank2"
+        }
+    },
+    "131503": {
+        "v1": {
+            "Rank": 3,
+            "Name": "Marble Orchard's Guard",
+            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>. Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Icon": "SkillIcon_1315_Ultra"
+        },
+        "v2": {
+            "Rank": 3,
+            "Name": "Marble Orchard's Guard",
+            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>. Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Icon": "SkillIcon_1315_Ultra"
+        }
+    },
+    "131504": {
+        "v1": {
+            "Rank": 4,
+            "Name": "Cold Cuts Chef",
+            "Desc": "When the enemy target in Standoff is attacked by Boothill, the DMG they receive increases by <b><color style='color:#f29e38'>12.0%</color></b>. When Boothill is attacked by the enemy target in Standoff, the effect of receiving more DMG is reduced by <b><color style='color:#f29e38'>12.0%</color></b> on him.",
+            "Icon": "SkillIcon_1315_Rank4"
+        },
+        "v2": {
+            "Rank": 4,
+            "Name": "Cold Cuts Chef",
+            "Desc": "When the enemy target in Standoff is attacked by Boothill, the DMG they receive increases by <b><color style='color:#f29e38'>12.0%</color></b>. When Boothill is attacked by the enemy target in Standoff, the effect of receiving more DMG is reduced by <b><color style='color:#f29e38'>12.0%</color></b> on him.",
+            "Icon": "SkillIcon_1315_Rank4"
+        }
+    },
+    "131505": {
+        "v1": {
+            "Rank": 5,
+            "Name": "Stump Speech",
+            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>. Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Icon": "SkillIcon_1315_BP"
+        },
+        "v2": {
+            "Rank": 5,
+            "Name": "Stump Speech",
+            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>. Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Icon": "SkillIcon_1315_BP"
+        }
+    },
+    "131506": {
+        "v1": {
+            "Rank": 6,
+            "Name": "Crowbar Hotel's Raccoon",
+            "Desc": "When dealing Break DMG via the Talent, additionally deals Break DMG to the target equal to <b><color style='color:#f29e38'>35.0%</color></b> of the original DMG multiplier and deals Break DMG o adjacent targets equal to <b><color style='color:#f29e38'>65.0%</color></b> of the original DMG multiplier.",
+            "Icon": "SkillIcon_1315_Rank6"
+        },
+        "v2": {
+            "Rank": 6,
+            "Name": "Crowbar Hotel's Raccoon",
+            "Desc": "When dealing Break DMG via the Talent, additionally deals Break DMG to the target equal to <b><color style='color:#f29e38'>35.0%</color></b> of the original DMG multiplier and deals Break DMG o adjacent targets equal to <b><color style='color:#f29e38'>65.0%</color></b> of the original DMG multiplier.",
+            "Icon": "SkillIcon_1315_Rank6"
+        }
+    },
+    "800501": {
+        "v1": {
+            "Rank": 1,
+            "Name": "Best Seat in the House",
+            "Desc": "Recovers <b><color style='color:#f29e38'>1.0</color></b> Skill Point(s) after using the Skill for the first time in a battle.",
+            "Icon": "SkillIcon_8005_Rank1"
+        },
+        "v2": {
+            "Rank": 1,
+            "Name": "Best Seat in the House",
+            "Desc": "Recovers <b><color style='color:#f29e38'>1.0</color></b> Skill Point(s) after using the Skill for the first time in a battle.",
+            "Icon": "SkillIcon_8005_Rank1"
+        }
+    },
+    "800502": {
+        "v1": {
+            "Rank": 2,
+            "Name": "Jailbreaking Rainbowwalk",
+            "Desc": "At the start of the battle, the Trailblazer's Energy Regeneration Rate increases by <b><color style='color:#f29e38'>25.0%</color></b>, lasting for <b><color style='color:#f29e38'>3.0</color></b> turn(s).",
+            "Icon": "SkillIcon_8005_Rank2"
+        },
+        "v2": {
+            "Rank": 2,
+            "Name": "Jailbreaking Rainbowwalk",
+            "Desc": "At the start of the battle, the Trailblazer's Energy Regeneration Rate increases by <b><color style='color:#f29e38'>25.0%</color></b>, lasting for <b><color style='color:#f29e38'>3.0</color></b> turn(s).",
+            "Icon": "SkillIcon_8005_Rank2"
+        }
+    },
+    "800503": {
+        "v1": {
+            "Rank": 3,
+            "Name": "Sanatorium for Rest Notes",
+            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>. Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Icon": "SkillIcon_8005_BP"
+        },
+        "v2": {
+            "Rank": 3,
+            "Name": "Sanatorium for Rest Notes",
+            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>. Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Icon": "SkillIcon_8005_BP"
+        }
+    },
+    "800504": {
+        "v1": {
+            "Rank": 4,
+            "Name": "Dove in Tophat",
+            "Desc": "Increases the Break Effect of all allies except the Trailblazer. The increase is equal to <b><color style='color:#f29e38'>15.0%</color></b> of the Trailblazer's Break Effect plus <b><color style='color:#f29e38'>30.0%</color></b>.",
+            "Icon": "SkillIcon_8005_Rank4"
+        },
+        "v2": {
+            "Rank": 4,
+            "Name": "Dove in Tophat",
+            "Desc": "Increases the Break Effect of all allies except the Trailblazer. The increase is equal to <b><color style='color:#f29e38'>15.0%</color></b> of the Trailblazer's Break Effect plus <b><color style='color:#f29e38'>30.0%</color></b>.",
+            "Icon": "SkillIcon_8005_Rank4"
+        }
+    },
+    "800505": {
+        "v1": {
+            "Rank": 5,
+            "Name": "Poem Favors Rhythms of Old",
+            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>. Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Icon": "SkillIcon_8005_Ultra"
+        },
+        "v2": {
+            "Rank": 5,
+            "Name": "Poem Favors Rhythms of Old",
+            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>. Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Icon": "SkillIcon_8005_Ultra"
+        }
+    },
+    "800506": {
+        "v1": {
+            "Rank": 6,
+            "Name": "Tomorrow, Rest in Spotlight",
+            "Desc": "Increases the Skill's additional DMG by <b><color style='color:#f29e38'>2.0</color></b> hit(s).",
+            "Icon": "SkillIcon_8005_Rank6"
+        },
+        "v2": {
+            "Rank": 6,
+            "Name": "Tomorrow, Rest in Spotlight",
+            "Desc": "Increases the Skill's additional DMG by <b><color style='color:#f29e38'>2.0</color></b> hit(s).",
+            "Icon": "SkillIcon_8005_Rank6"
+        }
+    },
+    "800601": {
+        "v1": {
+            "Rank": 1,
+            "Name": "Best Seat in the House",
+            "Desc": "Recovers <b><color style='color:#f29e38'>1.0</color></b> Skill Point(s) after using the Skill for the first time in a battle.",
+            "Icon": "SkillIcon_8005_Rank1"
+        },
+        "v2": {
+            "Rank": 1,
+            "Name": "Best Seat in the House",
+            "Desc": "Recovers <b><color style='color:#f29e38'>1.0</color></b> Skill Point(s) after using the Skill for the first time in a battle.",
+            "Icon": "SkillIcon_8005_Rank1"
+        }
+    },
+    "800602": {
+        "v1": {
+            "Rank": 2,
+            "Name": "Jailbreaking Rainbowwalk",
+            "Desc": "At the start of the battle, the Trailblazer's Energy Regeneration Rate increases by <b><color style='color:#f29e38'>25.0%</color></b>, lasting for <b><color style='color:#f29e38'>3.0</color></b> turn(s).",
+            "Icon": "SkillIcon_8005_Rank2"
+        },
+        "v2": {
+            "Rank": 2,
+            "Name": "Jailbreaking Rainbowwalk",
+            "Desc": "At the start of the battle, the Trailblazer's Energy Regeneration Rate increases by <b><color style='color:#f29e38'>25.0%</color></b>, lasting for <b><color style='color:#f29e38'>3.0</color></b> turn(s).",
+            "Icon": "SkillIcon_8005_Rank2"
+        }
+    },
+    "800603": {
+        "v1": {
+            "Rank": 3,
+            "Name": "Sanatorium for Rest Notes",
+            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>. Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Icon": "SkillIcon_8005_BP"
+        },
+        "v2": {
+            "Rank": 3,
+            "Name": "Sanatorium for Rest Notes",
+            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>. Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Icon": "SkillIcon_8005_BP"
+        }
+    },
+    "800604": {
+        "v1": {
+            "Rank": 4,
+            "Name": "Dove in Tophat",
+            "Desc": "Increases the Break Effect of all allies except the Trailblazer. The increase is equal to <b><color style='color:#f29e38'>15.0%</color></b> of the Trailblazer's Break Effect plus <b><color style='color:#f29e38'>30.0%</color></b>.",
+            "Icon": "SkillIcon_8005_Rank4"
+        },
+        "v2": {
+            "Rank": 4,
+            "Name": "Dove in Tophat",
+            "Desc": "Increases the Break Effect of all allies except the Trailblazer. The increase is equal to <b><color style='color:#f29e38'>15.0%</color></b> of the Trailblazer's Break Effect plus <b><color style='color:#f29e38'>30.0%</color></b>.",
+            "Icon": "SkillIcon_8005_Rank4"
+        }
+    },
+    "800605": {
+        "v1": {
+            "Rank": 5,
+            "Name": "Poem Favors Rhythms of Old",
+            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>. Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Icon": "SkillIcon_8005_Ultra"
+        },
+        "v2": {
+            "Rank": 5,
+            "Name": "Poem Favors Rhythms of Old",
+            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>. Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Icon": "SkillIcon_8005_Ultra"
+        }
+    },
+    "800606": {
+        "v1": {
+            "Rank": 6,
+            "Name": "Tomorrow, Rest in Spotlight",
+            "Desc": "Increases the Skill's additional DMG by <b><color style='color:#f29e38'>2.0</color></b> hit(s).",
+            "Icon": "SkillIcon_8005_Rank6"
+        },
+        "v2": {
+            "Rank": 6,
+            "Name": "Tomorrow, Rest in Spotlight",
+            "Desc": "Increases the Skill's additional DMG by <b><color style='color:#f29e38'>2.0</color></b> hit(s).",
+            "Icon": "SkillIcon_8005_Rank6"
+        }
+    }
+}
+
+var _story = {
+    "1309": [],
+    "1315": [],
+    "8005": [
+        {
+            "_id": 11,
+            "Story": "A {F#girl}{M#boy}, Trailblazer, decides to travel with the Astral Express to eliminate the threat of the Stellaron."
+        },
+        {
+            "_id": 12,
+            "Story": "You don't remember much.<br>You're not from around here, nor did you come from elsewhere. You're not really going anywhere—<br>Just then, that indistinct voice whispers into your ear. That sorrowful and tender persuasion, that deceptive goading...<br>The seeds take root. You open your eyes, and the speaker is no longer there.<br><br>But there are more and more voices, and they are getting clearer and clearer.<br>Some give easygoing care, some calmly provide advice, some speak firm support, and some gift gentle direction...<br>You see the silken thread being woven to form tomorrow.<br><br>A huge beast descends from infinity,<br>golden pupils stare down from the darkness,<br>and you are no longer abandoned by the past.<br>You will also set upon a long journey,<br>and the thorns you have stepped on have become your path.<br><br>The train whistles, wishing you a successful journey to the coming future<br>...by your own will."
+        },
+        {
+            "_id": 13,
+            "Story": "You have arrived at the \"City of Preservation.\"<br>Behind the snow curtain, the wind lashes like steel blades, but the kindling burns on.<br>Distant lands won't hear them, and the earth trembles in kind, with only the wailing crowds braving the wind.<br><br>After facing foreign enemies, the Eternal Freeze, and reality's fissures, a rot begins to fester within the fort.<br>You try lending a helping hand, but are forsaken.<br>Some once looked down on you and misunderstood you, but still you stood by their side and helped them find their way.<br>More care about you and worry about you. They face their suffering, and find the cure for the distressed.<br>Eventually, they come to your side.<br><br>In the ice and snow, you are like a fire, protecting the soul of this world<br>...Even though you must scorch yourself day and night."
+        }
+    ],
+    "8006": [
+        {
+            "_id": 11,
+            "Story": "A {F#girl}{M#boy}, Trailblazer, decides to travel with the Astral Express to eliminate the threat of the Stellaron."
+        },
+        {
+            "_id": 12,
+            "Story": "You don't remember much.<br>You're not from around here, nor did you come from elsewhere. You're not really going anywhere—<br>Just then, that indistinct voice whispers into your ear. That sorrowful and tender persuasion, that deceptive goading...<br>The seeds take root. You open your eyes, and the speaker is no longer there.<br><br>But there are more and more voices, and they are getting clearer and clearer.<br>Some give easygoing care, some calmly provide advice, some speak firm support, and some gift gentle direction...<br>You see the silken thread being woven to form tomorrow.<br><br>A huge beast descends from infinity,<br>golden pupils stare down from the darkness,<br>and you are no longer abandoned by the past.<br>You will also set upon a long journey,<br>and the thorns you have stepped on have become your path.<br><br>The train whistles, wishing you a successful journey to the coming future<br>...by your own will."
+        },
+        {
+            "_id": 13,
+            "Story": "You have arrived at the \"City of Preservation.\"<br>Behind the snow curtain, the wind lashes like steel blades, but the kindling burns on.<br>Distant lands won't hear them, and the earth trembles in kind, with only the wailing crowds braving the wind.<br><br>After facing foreign enemies, the Eternal Freeze, and reality's fissures, a rot begins to fester within the fort.<br>You try lending a helping hand, but are forsaken.<br>Some once looked down on you and misunderstood you, but still you stood by their side and helped them find their way.<br>More care about you and worry about you. They face their suffering, and find the cure for the distressed.<br>Eventually, they come to your side.<br><br>In the ice and snow, you are like a fire, protecting the soul of this world<br>...Even though you must scorch yourself day and night."
+        }
+    ]
+}
+
+var _voice = {
+    "1309": [],
+    "1315": [],
+    "8005": [
+        {
+            "Title": "Memory: About Self",
+            "Voice": "When there is the chance to make a choice, make one that you know you won't regret..."
+        },
+        {
+            "Title": "Memory: The Express",
+            "Voice": "What kind of a life would I have lived if I didn't choose to board the Express... No, there is no such possibility."
+        },
+        {
+            "Title": "Memory: Pom-Pom",
+            "Voice": "They may sound annoyed, but their body language is more honest. I should visit Pom-Pom more often."
+        },
+        {
+            "Title": "Memory: Herta Space Station",
+            "Voice": "My weapon is also one of the Curios of the space station. I don't know where it came from, but it must be important if it appeals to Madam Herta."
+        },
+        {
+            "Title": "Memory: Destruction",
+            "Voice": "Just where did the will of Destruction come from? Was it really because of the Stellaron within me...?"
+        },
+        {
+            "Title": "Memory: Belobog",
+            "Voice": "Just like me, the people of Belobog are also seeing the native sky of this planet for the first time."
+        },
+        {
+            "Title": "Memory: Preservation",
+            "Voice": "The seed of Preservation has always been within Belobog, and I simply re-ignited this city's will to live... That will may be weak, but this was not the time for it to go out."
+        },
+        {
+            "Title": "Destruction Eidolon Activation",
+            "Voice": "Choice isn't as elusive as it seems."
+        },
+        {
+            "Title": "Preservation Eidolon Activation",
+            "Voice": "The value of choice lies in unwavering resolve."
+        },
+        {
+            "Title": "Character Ascension",
+            "Voice": "I'm not done yet."
+        },
+        {
+            "Title": "Max Level Reached",
+            "Voice": "Journeys never end."
+        },
+        {
+            "Title": "Destruction Trace Activation",
+            "Voice": "This is... my will."
+        },
+        {
+            "Title": "Preservation Trace Activation",
+            "Voice": "Preservation is determined by our actions."
+        },
+        {
+            "Title": "Added to Team With March 7th",
+            "Voice": "March, lead the counterattack. I believe in you."
+        },
+        {
+            "Title": "Added to Team With Dan Heng",
+            "Voice": "Dan Heng, let's make this quick."
+        },
+        {
+            "Title": "Added to Team With Dan Heng • Imbibitor Lunae",
+            "Voice": "Like always, Dan Heng, let's make this quick!"
+        },
+        {
+            "Title": "Added to Team With Himeko",
+            "Voice": "I'm counting on you to wrap this up, Himeko."
+        },
+        {
+            "Title": "Added to Team With Welt",
+            "Voice": "I'm on it, Wel—... Ahem, Mr. Yang."
+        },
+        {
+            "Title": "Battle Begins: Weakness Break (Destruction)",
+            "Voice": "This is our chance."
+        },
+        {
+            "Title": "Battle Begins: Danger Alert (Destruction)",
+            "Voice": "Stay alert."
+        },
+        {
+            "Title": "Turn Begins 1 (Destruction)",
+            "Voice": "Let's go."
+        },
+        {
+            "Title": "Turn Begins 2 (Destruction)",
+            "Voice": "Let's make it quick."
+        },
+        {
+            "Title": "Turn Idling (Destruction)",
+            "Voice": "Who's next?"
+        },
+        {
+            "Title": "Basic ATK (Destruction)",
+            "Voice": "Batter up."
+        },
+        {
+            "Title": "Skill (Destruction)",
+            "Voice": "How about this!"
+        },
+        {
+            "Title": "Hit by Light Attack (Destruction)",
+            "Voice": "Just a scratch."
+        },
+        {
+            "Title": "Hit by Heavy Attack (Destruction)",
+            "Voice": "It'll take more than that."
+        },
+        {
+            "Title": "Ultimate: Activate (Destruction)",
+            "Voice": "Rules are made to be broken!"
+        },
+        {
+            "Title": "Ultimate: Unleash 1 (Destruction)",
+            "Voice": "You're out!"
+        },
+        {
+            "Title": "Ultimate: Unleash 2 (Destruction)",
+            "Voice": "You've outstayed your welcome!"
+        },
+        {
+            "Title": "Ultimate: Unleash 3 (Destruction)",
+            "Voice": "Decisive strike!"
+        },
+        {
+            "Title": "Downed (Destruction)",
+            "Voice": "So this is... defeat..."
+        },
+        {
+            "Title": "Return to Battle (Destruction)",
+            "Voice": "One more at bat."
+        },
+        {
+            "Title": "Health Recovery (Destruction)",
+            "Voice": "Much better."
+        },
+        {
+            "Title": "Technique (Destruction)",
+            "Voice": "Keep at it."
+        },
+        {
+            "Title": "Weakness Break (Preservation)",
+            "Voice": "Time to go on the offensive."
+        },
+        {
+            "Title": "Battle Begins: Danger Alert (Preservation)",
+            "Voice": "Stay alert."
+        },
+        {
+            "Title": "Turn Begins 1 (Preservation)",
+            "Voice": "Lance at the ready."
+        },
+        {
+            "Title": "Turn Begins 2 (Preservation)",
+            "Voice": "I'm on guard."
+        },
+        {
+            "Title": "Turn Idling (Preservation)",
+            "Voice": "Don't lose momentum."
+        },
+        {
+            "Title": "Basic ATK (Preservation)",
+            "Voice": "To the finish!"
+        },
+        {
+            "Title": "Enhanced Basic ATK (Preservation)",
+            "Voice": "Fracture!"
+        },
+        {
+            "Title": "Skill 1 (Preservation)",
+            "Voice": "Indestructible."
+        },
+        {
+            "Title": "Skill 2 (Preservation)",
+            "Voice": "Defend the weak."
+        },
+        {
+            "Title": "Hit by Light Attack (Preservation)",
+            "Voice": "Not a scratch."
+        },
+        {
+            "Title": "Hit by Heavy Attack (Preservation)",
+            "Voice": "I'm... okay."
+        },
+        {
+            "Title": "Ultimate: Activate (Preservation)",
+            "Voice": "Lance ablaze."
+        },
+        {
+            "Title": "Ultimate: Unleash (Preservation)",
+            "Voice": "Flaming lance! Forward!"
+        },
+        {
+            "Title": "Downed (Preservation)",
+            "Voice": "I... have to keep going..."
+        },
+        {
+            "Title": "Return to Battle (Preservation)",
+            "Voice": "I won't fall back."
+        },
+        {
+            "Title": "Health Recovery (Preservation)",
+            "Voice": "Nice teamwork."
+        },
+        {
+            "Title": "Technique (Preservation)",
+            "Voice": "Will of Preservation!"
+        },
+        {
+            "Title": "Battle Won",
+            "Voice": "Reach the end of the story in your own way."
+        },
+        {
+            "Title": "Treasure Opening 1",
+            "Voice": "Looks good."
+        },
+        {
+            "Title": "Treasure Opening 2",
+            "Voice": "Is that all?"
+        },
+        {
+            "Title": "Precious Treasure Opening",
+            "Voice": "Great, the more the better."
+        },
+        {
+            "Title": "Successful Puzzle-Solving 1",
+            "Voice": "So that's how it works..."
+        },
+        {
+            "Title": "Successful Puzzle-Solving 2",
+            "Voice": "No match for me!"
+        },
+        {
+            "Title": "Enemy Target Found",
+            "Voice": "We need a strategy."
+        },
+        {
+            "Title": "Returning to Town",
+            "Voice": "It's getting late. Where to now?"
+        }
+    ],
+    "8006": [
+        {
+            "Title": "Memory: About Self",
+            "Voice": "When there is the chance to make a choice, make one that you know you won't regret..."
+        },
+        {
+            "Title": "Memory: The Express",
+            "Voice": "What kind of a life would I have lived if I didn't choose to board the Express... No, there is no such possibility."
+        },
+        {
+            "Title": "Memory: Pom-Pom",
+            "Voice": "They may sound annoyed, but their body language is more honest. I should visit Pom-Pom more often."
+        },
+        {
+            "Title": "Memory: Herta Space Station",
+            "Voice": "My weapon is also one of the Curios of the space station. I don't know where it came from, but it must be important if it appeals to Madam Herta."
+        },
+        {
+            "Title": "Memory: Destruction",
+            "Voice": "Just where did the will of Destruction come from? Was it really because of the Stellaron within me...?"
+        },
+        {
+            "Title": "Memory: Belobog",
+            "Voice": "Just like me, the people of Belobog are also seeing the native sky of this planet for the first time."
+        },
+        {
+            "Title": "Memory: Preservation",
+            "Voice": "The seed of Preservation has always been within Belobog, and I simply re-ignited this city's will to live... That will may be weak, but this was not the time for it to go out."
+        },
+        {
+            "Title": "Destruction Eidolon Activation",
+            "Voice": "Choice isn't as elusive as it may appear."
+        },
+        {
+            "Title": "Preservation Eidolon Activation",
+            "Voice": "The value of choice lies in unwavering resolve."
+        },
+        {
+            "Title": "Character Ascension",
+            "Voice": "I'm not done yet."
+        },
+        {
+            "Title": "Max Level Reached",
+            "Voice": "Journeys never end."
+        },
+        {
+            "Title": "Destruction Trace Activation",
+            "Voice": "This is... my will."
+        },
+        {
+            "Title": "Preservation Trace Activation",
+            "Voice": "Preservation is determined by our actions."
+        },
+        {
+            "Title": "Added to Team With March 7th",
+            "Voice": "March, lead the counterattack. I believe in you."
+        },
+        {
+            "Title": "Added to Team With Dan Heng",
+            "Voice": "Dan Heng, let's make this quick."
+        },
+        {
+            "Title": "Added to Team With Dan Heng • Imbibitor Lunae",
+            "Voice": "Like always, Dan Heng, let's make this quick!"
+        },
+        {
+            "Title": "Added to Team With Himeko",
+            "Voice": "I'm counting on you to wrap this up, Himeko."
+        },
+        {
+            "Title": "Added to Team With Welt",
+            "Voice": "I'm on it, Wel—... Ahem, Mr. Yang."
+        },
+        {
+            "Title": "Battle Begins: Weakness Break (Destruction)",
+            "Voice": "This is our chance."
+        },
+        {
+            "Title": "Battle Begins: Danger Alert (Destruction)",
+            "Voice": "Stay alert."
+        },
+        {
+            "Title": "Turn Begins 1 (Destruction)",
+            "Voice": "Let's go."
+        },
+        {
+            "Title": "Turn Begins 2 (Destruction)",
+            "Voice": "Let's make it quick."
+        },
+        {
+            "Title": "Turn Idling (Destruction)",
+            "Voice": "Who's next?"
+        },
+        {
+            "Title": "Basic ATK (Destruction)",
+            "Voice": "Batter up."
+        },
+        {
+            "Title": "Skill (Destruction)",
+            "Voice": "Take this!"
+        },
+        {
+            "Title": "Hit by Light Attack (Destruction)",
+            "Voice": "Just a scratch."
+        },
+        {
+            "Title": "Hit by Heavy Attack (Destruction)",
+            "Voice": "It'll take more than that."
+        },
+        {
+            "Title": "Ultimate: Activate (Destruction)",
+            "Voice": "Rules are made to be broken!"
+        },
+        {
+            "Title": "Ultimate: Unleash 1 (Destruction)",
+            "Voice": "You're out!"
+        },
+        {
+            "Title": "Ultimate: Unleash 2 (Destruction)",
+            "Voice": "You've outstayed your welcome!"
+        },
+        {
+            "Title": "Ultimate: Unleash 3 (Destruction)",
+            "Voice": "Decisive strike!"
+        },
+        {
+            "Title": "Downed (Destruction)",
+            "Voice": "So this is... defeat..."
+        },
+        {
+            "Title": "Return to Battle (Destruction)",
+            "Voice": "One more at bat."
+        },
+        {
+            "Title": "Health Recovery (Destruction)",
+            "Voice": "Much better."
+        },
+        {
+            "Title": "Technique (Destruction)",
+            "Voice": "Keep at it."
+        },
+        {
+            "Title": "Weakness Break (Preservation)",
+            "Voice": "Time to go on the offensive."
+        },
+        {
+            "Title": "Battle Begins: Danger Alert (Preservation)",
+            "Voice": "Stay alert."
+        },
+        {
+            "Title": "Turn Begins 1 (Preservation)",
+            "Voice": "Lance at the ready."
+        },
+        {
+            "Title": "Turn Begins 2 (Preservation)",
+            "Voice": "I'm on guard."
+        },
+        {
+            "Title": "Turn Idling (Preservation)",
+            "Voice": "Don't lose momentum."
+        },
+        {
+            "Title": "Basic ATK (Preservation)",
+            "Voice": "To the finish!"
+        },
+        {
+            "Title": "Enhanced Basic ATK (Preservation)",
+            "Voice": "Fracture!"
+        },
+        {
+            "Title": "Skill 1 (Preservation)",
+            "Voice": "Indestructible."
+        },
+        {
+            "Title": "Skill 2 (Preservation)",
+            "Voice": "Defend the weak."
+        },
+        {
+            "Title": "Hit by Light Attack (Preservation)",
+            "Voice": "Not a scratch."
+        },
+        {
+            "Title": "Hit by Heavy Attack (Preservation)",
+            "Voice": "I'm... okay."
+        },
+        {
+            "Title": "Ultimate: Activate (Preservation)",
+            "Voice": "Lance ablaze."
+        },
+        {
+            "Title": "Ultimate: Unleash (Preservation)",
+            "Voice": "Flaming lance! Forward!"
+        },
+        {
+            "Title": "Downed (Preservation)",
+            "Voice": "I have to keep... going..."
+        },
+        {
+            "Title": "Return to Battle (Preservation)",
+            "Voice": "I won't fall back."
+        },
+        {
+            "Title": "Health Recovery (Preservation)",
+            "Voice": "Nice teamwork."
+        },
+        {
+            "Title": "Technique (Preservation)",
+            "Voice": "Will of Preservation!"
+        },
+        {
+            "Title": "Battle Won",
+            "Voice": "Reach the end of the story in your own way."
+        },
+        {
+            "Title": "Treasure Opening 1",
+            "Voice": "Looks good."
+        },
+        {
+            "Title": "Treasure Opening 2",
+            "Voice": "Is that all?"
+        },
+        {
+            "Title": "Precious Treasure Opening",
+            "Voice": "Great, the more the better."
+        },
+        {
+            "Title": "Successful Puzzle-Solving 1",
+            "Voice": "So that's how it works..."
+        },
+        {
+            "Title": "Successful Puzzle-Solving 2",
+            "Voice": "No match for me!"
+        },
+        {
+            "Title": "Enemy Target Found",
+            "Voice": "We need a strategy."
+        },
+        {
+            "Title": "Returning to Town",
+            "Voice": "It's getting late. Where to now?"
+        }
+    ]
+}
+
+var _weapondesc = {
+    "23027": "He felt as if he had fallen into a deep sea. Everything was departing from him, leaving only his hollow thoughts writhing and struggling all alone.<br><br>Terror, anxiety, loneliness, darkness, rage — these feelings didn't dissipate with his physical body, but remained within the mechanical shell in a different manner — and they were even heavier than before.<br><br>He heard the call of the dead, smelled the scent of something being charred, the whirl of machinery buzzed around his ears, and the new blue blood flew towards his thirsty heart... Some cruel memories resurfaced as the unforgettable hatred turned into a weak light in the darkness. He followed the light to walk toward the end of it all, exerting every ounce of his strength to rise once again to the surface.<br><br>He opened his eyes and a flash of fireworks darted past before hearing the doctor's congratulations — <br><i>\"Welcome to this world, once again.\"</i><br>He balled his hands into fists — hands that were now made of cold iron...<br>He would no longer live for himself.",
+    "23026": "Time flows through the mirror, and the inexperienced little girl has already metamorphosized into a worldly singer.<br>She looks at her figure in the mirror. Time has changed everything, yet her green eyes are still tranquil as a still lake as if recounting an unshakable faith.<br><br><i>\"You look like you're in a great mood today.\"</i><br><i>\"Yes... After all, there's an important 'performance.'\"</i><br><i>\"Indeed. The Charmony Festival's rehearsal is about to start. Please head to the preparation room.\"</i><br>...<br><br>She walks out of the make-up room and leaves the brightly-lit theater behind, moving further and further from it.<br><i>\"This is not my stage.\"</i><br>She closes her eyes and allows the night to swallow her shadow.<br><i>\"From the very first day, my song has always been meant for...\"</i><br><i>\"For those who have lost hope.\"</i>",
+    "22002": "The hands of the compass keep turning until they point to the moment of dreams.<br>The Asdana system, overflowing with memoria, glows with a soft light outside the train's windows. The frontier prison within is currently engulfed in the fires of war.<br><br><i>\"Hey, what do you think the world within the dream would be like? I need to record a thorough and complete map of it!</i><br>The girl puts the surveying instruments away and looks with longing at the new world within their reach.<br><i>\"That place is a mess. You two, don't run off once we get there. If you get kidnapped like the last time, I...\"</i><br>The man dressed like a cowboy finishes polishing his weapon. He holds a glass of beverage and walks to the sofa, then helplessly shakes his head.<br><i>\"The Land of the Dreams has infinite possibilities. We'll definitely make a big name for ourselves... Conductor, will you miss us if we fall in love with this place and never come back?</i><br>The Nameless dressed like a gentleman blinks at Pom-Pom and smiles.<br><i>\"'You can't joke at the conductor's expense like this!' Is that what you want to say, conductor?\" </i>The girl grins mischievously.<br><i>\"You are! So! Mean!\"</i><br>Bubbles drift up and down in the glass as the car fills up with their laughter.<br>...<br>The retreating figures of these young Nameless are gradually swallowed by memoria.<br><i>\"Have a... safe... trip...\"</i><br>When the conductor turns their head, the car is already empty.<br>They freeze in their steps... It feels as if they have experienced such a scene countless times.",
+    "21044": "Light and shadow shift as the dance steps flutter. She takes the other person's hand, and looks with a smile into those forlorn eyes.<br><i>\"Beautiful Ranger... Welcome to Remembrance's stage. At this distance... you're more enchanting than you seem.\"</i><br><br>The surroundings gradually grow dark. A shaft of light pours down from above, following the ever-shifting choreography of the two.<br><i>\"There are some people who should be dancing with us right now, however, they never arrived...\"</i><br><br>In the brief moment of a spin, she approaches that impassive face and grasps those ice-cold hands, and softly asks — <br><i>\"Tell me. What have you done?\"</i><br><br>As the dance steps grow more hurried, the broken fragments of the past rush into her brain through their joined fingertips.<br>In a history that stretches back further and further, she hears the sound of rain and the lament of lives before death. Then, she sees her dance partner before her, and how that person is holding a blood-red paper umbrella under the drizzling rain. Finally, as far as her eyes can see —<br><br>Countless corpses of the drowned are bobbing up and down in a torrential flood.<br><br>Panicking, she tries to withdraw her hand and falls backwards.<br>The surroundings grow bright again, and the hubbub of the party re-surfaces. Her dance partner softly holds her waist, as if completely oblivious to what just happened.<br><i>\"What a lovely dance that was, Memokeeper. Would you like another one?\"</i>"
+}
+
+var _weaponskill = {
+    "23027": {
+        "v1": {
+            "Name": "Rough Water",
+            "Desc": [
+                "Increases the wearer's Break Effect by <color style='color:#f29e38;'>60.0%</color> / <color style='color:#f29e38;'>70.0%</color> / <color style='color:#f29e38;'>80.0%</color> / <color style='color:#f29e38;'>90.0%</color> / <color style='color:#f29e38;'>100.0%</color>  and Break DMG dealt by the wearer ignores <color style='color:#f29e38;'>20.0%</color> / <color style='color:#f29e38;'>23.0%</color> / <color style='color:#f29e38;'>26.0%</color> / <color style='color:#f29e38;'>29.0%</color> / <color style='color:#f29e38;'>32.0%</color>  of the target's DEF. When the wearer hits an enemy target, the target receives <color style='color:#f29e38;'>1.0%</color> / <color style='color:#f29e38;'>1.15%</color> / <color style='color:#f29e38;'>1.3%</color> / <color style='color:#f29e38;'>1.45%</color> / <color style='color:#f29e38;'>1.6%</color>  more DMG. This effect can stack up to a maximum of <b>6.0</b> stacks and is only effective on the most recent target hit by the wearer."
+            ]
+        },
+        "v2": {
+            "Name": "Rough Water",
+            "Desc": [
+                "Increases the wearer's Break Effect by <color style='color:#f29e38;'>60.0%</color> / <color style='color:#f29e38;'>70.0%</color> / <color style='color:#f29e38;'>80.0%</color> / <color style='color:#f29e38;'>90.0%</color> / <color style='color:#f29e38;'>100.0%</color>  and Break DMG dealt by the wearer ignores <color style='color:#f29e38;'>20.0%</color> / <color style='color:#f29e38;'>23.0%</color> / <color style='color:#f29e38;'>26.0%</color> / <color style='color:#f29e38;'>29.0%</color> / <color style='color:#f29e38;'>32.0%</color>  of the target's DEF. When the wearer hits an enemy target, the target receives <color style='color:#f29e38;'>1.0%</color> / <color style='color:#f29e38;'>1.15%</color> / <color style='color:#f29e38;'>1.3%</color> / <color style='color:#f29e38;'>1.45%</color> / <color style='color:#f29e38;'>1.6%</color>  more DMG. This effect can stack up to a maximum of <b>6.0</b> stacks and is only effective on the most recent target hit by the wearer."
+            ]
+        }
+    },
+    "23026": {
+        "v1": {
+            "Name": "Pacify",
+            "Desc": [
+                "The wearer gains 1 stack of Cantillation every time any ally attacks. Each stack of Cantillation increases the wearer's Energy Regeneration Rate by <color style='color:#f29e38;'>3.0%</color> / <color style='color:#f29e38;'>3.5%</color> / <color style='color:#f29e38;'>4.0%</color> / <color style='color:#f29e38;'>4.5%</color> / <color style='color:#f29e38;'>5.0%</color> , up to <b>5.0</b> stacks. When the wearer uses their Ultimate, removes Cantillation and gains Cadenza. Cadenza increases the Wearer's ATK by <color style='color:#f29e38;'>48.0%</color> / <color style='color:#f29e38;'>56.0%</color> / <color style='color:#f29e38;'>64.0%</color> / <color style='color:#f29e38;'>72.0%</color> / <color style='color:#f29e38;'>80.0%</color>  and all allies' DMG dealt by <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>28.0%</color> / <color style='color:#f29e38;'>32.0%</color> / <color style='color:#f29e38;'>36.0%</color> / <color style='color:#f29e38;'>40.0%</color> , lasting for <b>1.0</b> turn(s)."
+            ]
+        },
+        "v2": {
+            "Name": "Pacify",
+            "Desc": [
+                "The wearer gains 1 stack of Cantillation every time any ally attacks. Each stack of Cantillation increases the wearer's Energy Regeneration Rate by <color style='color:#f29e38;'>3.0%</color> / <color style='color:#f29e38;'>3.5%</color> / <color style='color:#f29e38;'>4.0%</color> / <color style='color:#f29e38;'>4.5%</color> / <color style='color:#f29e38;'>5.0%</color> , up to <b>5.0</b> stacks. When the wearer uses their Ultimate, removes Cantillation and gains Cadenza. Cadenza increases the Wearer's ATK by <color style='color:#f29e38;'>48.0%</color> / <color style='color:#f29e38;'>56.0%</color> / <color style='color:#f29e38;'>64.0%</color> / <color style='color:#f29e38;'>72.0%</color> / <color style='color:#f29e38;'>80.0%</color>  and the team's DMG dealt by <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>28.0%</color> / <color style='color:#f29e38;'>32.0%</color> / <color style='color:#f29e38;'>36.0%</color> / <color style='color:#f29e38;'>40.0%</color> , lasting for <b>1.0</b> turn(s)."
+            ]
+        }
+    },
+    "22002": {
+        "v1": {
+            "Name": "Bonds",
+            "Desc": [
+                "Increases the wearer's ATK by <color style='color:#f29e38;'>16.0%</color> / <color style='color:#f29e38;'>20.0%</color> / <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>28.0%</color> / <color style='color:#f29e38;'>32.0%</color> . When the wearer uses their Ultimate, increases their DMG dealt by <color style='color:#f29e38;'>18.0%</color> / <color style='color:#f29e38;'>21.0%</color> / <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>27.0%</color> / <color style='color:#f29e38;'>30.0%</color> , lasting for <b>1.0</b> turn(s)."
+            ]
+        },
+        "v2": {
+            "Name": "Bonds",
+            "Desc": [
+                "Increases the wearer's ATK by <color style='color:#f29e38;'>16.0%</color> / <color style='color:#f29e38;'>20.0%</color> / <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>28.0%</color> / <color style='color:#f29e38;'>32.0%</color> . When the wearer uses their Ultimate, increases the DMG dealt by <color style='color:#f29e38;'>18.0%</color> / <color style='color:#f29e38;'>21.0%</color> / <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>27.0%</color> / <color style='color:#f29e38;'>30.0%</color> , lasting for <b>1.0</b> turn(s)."
+            ]
+        }
+    },
+    "21044": {
+        "v1": {
+            "Name": "Scrutinize",
+            "Desc": [
+                "Increase the wearer's CRIT Rate by <color style='color:#f29e38;'>8.0%</color> / <color style='color:#f29e38;'>10.0%</color> / <color style='color:#f29e38;'>12.0%</color> / <color style='color:#f29e38;'>14.0%</color> / <color style='color:#f29e38;'>16.0%</color> . The wearer deals <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>30.0%</color> / <color style='color:#f29e38;'>36.0%</color> / <color style='color:#f29e38;'>42.0%</color> / <color style='color:#f29e38;'>48.0%</color>  more CRIT DMG to enemies that are currently DEF reduced or Slowed."
+            ]
+        },
+        "v2": {
+            "Name": "Scrutinize",
+            "Desc": [
+                "Increase the wearer's CRIT Rate by <color style='color:#f29e38;'>8.0%</color> / <color style='color:#f29e38;'>10.0%</color> / <color style='color:#f29e38;'>12.0%</color> / <color style='color:#f29e38;'>14.0%</color> / <color style='color:#f29e38;'>16.0%</color> . The wearer deals <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>30.0%</color> / <color style='color:#f29e38;'>36.0%</color> / <color style='color:#f29e38;'>42.0%</color> / <color style='color:#f29e38;'>48.0%</color>  more CRIT DMG to enemies that are currently DEF reduced or Slowed."
+            ]
+        }
+    }
+}
