@@ -8614,8 +8614,7 @@ var _monster = {
         "Rank": "BigBoss",
         "Camp": 0,
         "Icon": "mostericon/Monster_3025010.png",
-        "Figure": "monsterfigure/Monster_3025010.png",
-        "New": true
+        "Figure": "monsterfigure/Monster_3025010.png"
     },
     "3025012": {
         "_id": 3025012,
@@ -12683,9 +12682,8 @@ var _monsterlist = [
     3003050,
     3002020,
     3012040,
-    302501001,
     3025012,
-    3025011,
+    302501001,
     3022010,
     1000042,
     1002011,
@@ -13357,6 +13355,7 @@ var _monsterlist = [
     3024022,
     302402201,
     3025010,
+    3025011,
     8001010,
     800101001,
     800101002,
