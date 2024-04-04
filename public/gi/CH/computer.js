@@ -18324,12 +18324,28 @@ var _Monsters = {
         "Title": [
             "最好的骑宠"
         ],
-        "Desc": "最高难度：角色无增益词条，时间限制 90s 。",
+        "Desc": "最高难度：角色无增益词条，时间限制 90s 。<br>初始带有<b><color style='color:#7030A0;'>22U</color> 雷元素千年珍珠</b>，使全部抗性提升 100% 。<br>千年珍珠被破坏至 7U 后，会施放原海古雷，并召唤 4 枚快速移动的共鸣珊瑚珠，各含有 0.4U 雷元素。<br>若及时破坏所有共鸣珊瑚珠，千年珍珠会损毁，使千年珍珠骏麟失去抗性提升。在 15s 后，将重获千年珍珠。<br>若未能即时破坏所有共鸣珊瑚珠，千年珍珠将恢复元素量。",
         "Color": "Elec",
-        "HP": 0,
+        "HP": 36,
         "HPCurve": 2,
-        "ATK": 0,
+        "ATK": 11.545,
         "ATKCurve": 4,
+        "RESBase": {
+            "Phys": 1.1,
+            "Fire": 1.1,
+            "Water": 1.1,
+            "Elec": 1.6,
+            "Ice": 1.1,
+            "Grass": 1.1,
+            "Wind": 1.1,
+            "Rock": 1.1
+        },
+        "RESState": [
+            {
+                "State": "4661101_NoArmor",
+                "All": -1
+            }
+        ],
         "Icon": [
             "UI_MonsterIcon_SeaHorse_Primo_Electric"
         ],
