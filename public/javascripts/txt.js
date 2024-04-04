@@ -304,10 +304,14 @@ var txt = {
         "EN": "HomDGCat's Notes",
         "RU": "HomDGCat"
     },
+    "Back": {
+        "CH": "⇐ <b>返回</b>",
+        "EN": "⇐ <b>Back</b>"
+    },
     "Avatar_Head": [
         {
-            "CH": "⇐ <b>返回</b>",
-            "EN": "⇐ <b>Back</b>"
+            "CH": "",
+            "EN": ""
         },
         {
             "CH": "基本信息",

@@ -60,6 +60,14 @@ $(function () {
 
     function begin() {
         
+        Object.keys(_avatarskilltree).forEach(function (t) {
+            loaded.push(parseInt(t))
+        })
+        Object.keys(_weapondesc).forEach(function (t) {
+            loaded.push(parseInt(t))
+        })
+        console.log(loaded)
+        
         cl_show = 0 
         if ($("#UPDATE").val() && $("#UPDATE").val() == 1) {
             cl_show = 1
@@ -208,7 +216,8 @@ $(function () {
                             hr: '',
                             style: {
                                 margin: '20px 0px',
-                            }
+                            },
+                            id: 'point1'
                         },
                         {
                             section: [
@@ -689,7 +698,7 @@ $(function () {
                     },
                     click: function (p) {
                         popAvatar(i)
-                        $('container').scrollTop(0)
+                        $('container').scrollTop($('h3').height())
                     }
                 }
             })
@@ -816,7 +825,7 @@ $(function () {
                     },
                     click: function (p) {
                         popWeapon(i)
-                        $('container').scrollTop(0)
+                        $('container').scrollTop($('h3').height())
                     }
                 }
             })
@@ -868,8 +877,26 @@ $(function () {
         $('.content_2').empty().render({
             template: [
                 {
+                    section: {
+                        schedule: txt.Back[lang],
+                        class: 'mon_head_option',
+                        event: {
+                            click: function (d) {
+                                $('.content_2').empty()
+                                $('.content').show()
+                                $('container').scrollTop($('h3').height())
+                            }
+                        },
+                    },
+                    class: 'mon_head',
+                    style: {
+                        'margin-bottom': '8px'
+                    }
+                },
+                {
                     section: function (k) {
                         txt.Avatar_Head.forEach(function (t, i) {
+                            if (!i) return
                             $(k.container).render({
                                 schedule: t[lang],
                                 class: 'mon_head_option' + ((i != 1) ? '' : ' active'),
@@ -919,12 +946,6 @@ $(function () {
     }
 
     function renderAvatar(i) {
-        if (i == 1) {
-            $('.content_2').empty().hide()
-            $('.content').show()
-            $('container').scrollTop(0)
-            return
-        }
         clearInterval(check_interval)
         $('.lt').hide()
         if ((i > 2 && i < 8) || (i == 9)) {
@@ -950,10 +971,8 @@ $(function () {
     }
 
     function renderAvatarAfter(i) {
-        if (loaded.includes(this_avatar._id) && unchanged) {
-            this_avatar_vers = getVer(_avatarskill[this_avatar.Skills[0]])
-            this_avatar_cur_ver = this_avatar_vers[1]
-        }
+        this_avatar_vers = getVerAvatar(this_avatar.V)
+        this_avatar_cur_ver = this_avatar_vers[1]
         cur_avatar_page = i
         var mats = this_avatar.Mat
         if (!mats) {
@@ -1460,20 +1479,6 @@ $(function () {
                                 }
                             },
                             {
-                                p: txt.Chart_Subtitle[lang],
-                                style: {
-                                    margin: '-5px auto 15px',
-                                    'font-size': '14px',
-                                    'text-align': 'center',
-                                    'color': '#f29e38',
-                                    width: '100%',
-                                    'font-weight': 'normal'
-                                }
-                            },
-                            {
-                                span: txt.StatVerChoose[lang]
-                            },
-                            {
                                 span: {
                                     select: '',
                                     options: this_avatar_vers[0]
@@ -1484,38 +1489,7 @@ $(function () {
                         class: 'a_section_head stat_ver_choose_wrap'
                     },
                     class: 'a_section',
-                    when: this_avatar.Rarity
                 },
-                {
-                    div: [
-                        {
-                            p: this_avatar.Name,
-                            style: {
-                                'text-align': 'center',
-                                margin: '15px auto',
-                                'font-size': '1.3em',
-                                color: "#" + elemcolor[this_avatar.Element],
-                                'font-weight': 'bold'
-                            }
-                        },
-                        {
-                            p: txt.Chart_Subtitle[lang],
-                            style: {
-                                margin: '2px auto',
-                                'font-size': '14px',
-                                'text-align': 'center',
-                                'color': '#f29e38',
-                                width: '100%',
-                            }
-                        },
-                        {
-                            p: txt.DEV[lang],
-                            class: "-dev"
-                        }
-                    ],
-                    class: 'a_section',
-                    when: !this_avatar.Rarity
-                }
             ])
         }
         if (i == 9) {
@@ -1530,7 +1504,6 @@ $(function () {
             })
         }
         if (i == 3 || i == 9) {
-            $('.stat_ver_choose select').val(this_avatar_cur_ver)
             var skill_id = (this_avatar._id > 8000) ? ((this_avatar._id % 2 == 1) ? this_avatar._id : this_avatar._id - 1) : this_avatar._id
             this_avatar.Skills.forEach(function (s, i) {
                 var S = _avatarskill[s][this_avatar_cur_ver]
@@ -1578,9 +1551,9 @@ $(function () {
                                                 'font-weight': 'bold',
                                                 //color: "#f29e38"
                                             },
-                                            when: Boolean(S.Type)
+                                            when: Boolean(S.Type),
                                         },
-                                        {
+                                        /*{
                                             span: S.Tag ? S.Tag : '',
                                             class: 'sbp',
                                             style: {
@@ -1588,7 +1561,7 @@ $(function () {
                                                 //color: "#f29e38"
                                             },
                                             when: Boolean(S.Tag)
-                                        },
+                                        },*/
                                         {
                                             span: [
                                                 {
@@ -1640,7 +1613,7 @@ $(function () {
                                     ],
                                     style: {
                                         'margin-bottom': '12px',
-                                        'margin-top': '-16px'
+                                        'margin-top': '-10px'
                                     },
                                     when: (S.Type != "") && !S.Type.includes("dev")
                                 },
@@ -1710,7 +1683,6 @@ $(function () {
         }
         if (i == 4 || i == 3 || i == 9) {
             var skill_id = (this_avatar._id > 8000) ? ((this_avatar._id % 2 == 1) ? this_avatar._id : this_avatar._id - 1) : this_avatar._id
-            $('.stat_ver_choose select').val(this_avatar_cur_ver)
             ST = _avatarskilltree[this_avatar._id][this_avatar_cur_ver]
             if (i == 3 || i == 9) {
                 $('.mon_body').render({
@@ -1875,7 +1847,6 @@ $(function () {
             ])
         }
         if (i == 5 || i == 3 || i == 9) {
-            $('.stat_ver_choose select').val(this_avatar_cur_ver)
             if (i == 3 || i == 9) {
                 $('.mon_body').render({
                     hr: '',
@@ -2025,17 +1996,18 @@ $(function () {
                 class: 'a_section',
             })
         }
+        $('.stat_ver_choose select').val(this_avatar_cur_ver)
     }
 
     $('body').on('dblclick', ".special", function () {
         renderAvatar(9)
         $('.delll').hide()
-        $('container').scrollTop(0)
+        $('container').scrollTop($('h3').height())
     })
     $('body').on('dblclick', ".special_2", function () {
         $('.content_2').empty().hide()
         $('.content').show()
-        $('container').scrollTop(0)
+        $('container').scrollTop($('h3').height())
     })
 
     $('body').on('click', '.avatar_mat img', function () {
@@ -2082,13 +2054,13 @@ $(function () {
             template: [
                 {
                     section: {
-                        schedule: txt.Avatar_Head[0][lang],
+                        schedule: txt.Back[lang],
                         class: 'mon_head_option',
                         event: {
                             click: function (d) {
                                 $('.content_2').empty()
                                 $('.content').show()
-                                $('container').scrollTop(0)
+                                $('container').scrollTop($('h3').height())
                             }
                         },
                     },
@@ -2411,6 +2383,10 @@ $(function () {
 
     function getVer(dic) {
         var di = Object.keys(dic)
+        return getVerAvatar(di)
+    }
+
+    function getVerAvatar(di) {
         var out = {}
         di.forEach(function (k) {
             if (k == "Pre" || k == "Live") {

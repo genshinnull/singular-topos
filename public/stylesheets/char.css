@@ -259,14 +259,14 @@ schedule {
     max-width: 500px;
 }
 
-.mon_body {
+.mon_body, .mon_body_2 {
     margin-top: 0px;
     display: flex;
     justify-content: space-evenly;
     flex-wrap: wrap;
     width: 100%;
 }
-.content_2 .mon_body {
+.content_2 .mon_body, .content_2 .mon_body_2 {
     margin: 0px 5px;
     width: calc(100% - 10px);
 }
@@ -375,9 +375,9 @@ schedule {
     margin-top: 20px;
 }
 .sbp img {
-    height: 36px;
+    height: 28px;
     position: relative;
-    top: 12px;
+    top: 9px;
 }
 .sbp {
     margin-right: 10px;
@@ -542,11 +542,18 @@ schedule {
 
 .elem_ {
     position: relative;
-    top: 6.5px;
+    top: 7px;
     margin-right: 2px;
 }
 
 @media screen and (min-width: 500px) and (max-width: 800px) {
+    .elem_ {
+        top: 8px;
+    }
+    .sbp img {
+        height: 32px;
+        top: 10px;
+    }
     .curio {
         width: calc((100% - 140px) / 2);
     }
@@ -685,6 +692,13 @@ schedule {
 }
 
 @media screen and (min-width: 800px) {
+    .elem_ {
+        top: 8px;
+    }
+    .sbp img {
+        height: 36px;
+        top: 12px;
+    }
     .icon {
         height: 160px;
     }
