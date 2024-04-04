@@ -18281,7 +18281,7 @@ var _Monsters = {
         "Title": [
             "Hates Pyro Regisvine Fruits"
         ],
-        "Desc": "Highest difficulty: No character buffs, time limit 90s.<br>Initially has <b><color style='color:#70AD47;'>16U</color> Dendro Armor</b>, increasing all RES. Destroying the armor will remove the RES increase.<br>When taking Electro DMG or suffering from a Catalysis Reaction, will gain Energy. When taking Pyro DMG, will lose all Energy.<br>When Energy reaches its limit, will unleash powerful attacks for 10s~20s, then fall into paralysis for 20s. After recovering, will regenerate its Dendro Armor.",
+        "Desc": "Highest difficulty: No character buffs, time limit 90s.<br>Initially has <b><color style='color:#70AD47;'>16U</color> Dendro Armor</b>, increasing all RES. Destroying the armor will remove the RES increase.<br>When taking Electro DMG or suffering from a Catalysis Reaction, will gain Energy. When taking Pyro DMG, will lose all Energy.<br>When Energy reaches its limit, will unleash powerful attacks for 10s~20s, then fall into paralysis for 20s, during which it takes 35% increased DMG.<br>After recovering, will regenerate its Dendro Armor.",
         "Color": "Grass",
         "HP": 43.2,
         "HPCurve": 2,
