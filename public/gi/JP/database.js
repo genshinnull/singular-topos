@@ -6719,9 +6719,9 @@ var _Monsters = {
         "Icon": [
             "UI_MonsterIcon_SeaHorse_Primo_Electric"
         ],
-        "HP": 0,
+        "HP": 36,
         "HPCurve": 2,
-        "Name": "ENraged Millennial Pearl Seahorse"
+        "Name": "Enraged Millennial Pearl Seahorse"
     }
 }
 

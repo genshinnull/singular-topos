@@ -16472,7 +16472,7 @@ var _Monsters = {
         "Grade": 3,
         "Weight": 250,
         "EndureTemplateID": 400,
-        "Tutorial": "- Initially, <b>the Millenial Pearl under its head contains<color style='color:#7030A0;'>19U Electro</color></b>: The Pearl will increase its all RES by 60% (Abyss Version 80%), and it will unleash deadly attacks, creating Electrified Areas that deal massive DoT.<br>- When the Pearl's Element drops below 7U, it will call for the Fontemer Hoarthunder, summoning three Hearts of Storm, which contain 0.4U Electro. Destroying each Heart will cause the Pearl to <b>lose a third of its durability</b><br>- During the 15s call, the Fontemer Hoarthunder will continuously descend. If not all Hearts are destroyed in time, each remaining Heart <b>reviving a third of the Pearl's durability plus 2GU</b>.<br>- After the Pearl is destroyed, it will regenerate its Pearl after 30s (Abyss Version 20s). Regenerated Pearl's durability <b>decreases to 11.4GU</b>.",
+        "Tutorial": "- Initially, <b>the Millennial Pearl under its head contains<color style='color:#7030A0;'>19U Electro</color></b>: The Pearl will increase its all RES by 60% (Abyss Version 80%), and it will unleash deadly attacks, creating Electrified Areas that deal massive DoT.<br>- When the Pearl's Element drops below 7U, it will call for the Fontemer Hoarthunder, summoning three Hearts of Storm, which contain 0.4U Electro. Destroying each Heart will cause the Pearl to <b>lose a third of its durability</b><br>- During the 15s call, the Fontemer Hoarthunder will continuously descend. If not all Hearts are destroyed in time, each remaining Heart <b>reviving a third of the Pearl's durability plus 2GU</b>.<br>- After the Pearl is destroyed, it will regenerate its Pearl after 30s (Abyss Version 20s). Regenerated Pearl's durability <b>decreases to 11.4GU</b>.",
         "TutorialPic": [
             "UI_Tutorial_201a",
             "UI_Tutorial_201b"
@@ -18320,16 +18320,32 @@ var _Monsters = {
         "_id": 4661801,
         "KingdomID": 11,
         "ClassID": 99990,
-        "Name": "ENraged Millennial Pearl Seahorse",
+        "Name": "Enraged Millennial Pearl Seahorse",
         "Title": [
             "Best Ride"
         ],
-        "Desc": "Highest difficulty: No character buffs, time limit 90s.",
+        "Desc": "Highest difficulty: No character buffs, time limit 90s.<br>Initially has a <b><color style='color:#7030A0;'>22U</color> Electro Millennial Pearl</b>, increasing all RES by 100%.<br>When Millennial Pearl drops to 7U by reactions, will unleash Fontemer Hoarthunder and summon 4 swiftly moving Electro Cores, each 0.4U Electro.<br>If all Cores are destroyed in time, the Millennial Pearl is destroyed and all RES increase is removed. The Millennial Pearl will respawn after 15s.<br>If the Cores are not destroyed in time, the Millennial Pearl will regenerate Electro GU.",
         "Color": "Elec",
-        "HP": 0,
+        "HP": 36,
         "HPCurve": 2,
-        "ATK": 0,
+        "ATK": 11.545,
         "ATKCurve": 4,
+        "RESBase": {
+            "Phys": 1.1,
+            "Fire": 1.1,
+            "Water": 1.1,
+            "Elec": 1.6,
+            "Ice": 1.1,
+            "Grass": 1.1,
+            "Wind": 1.1,
+            "Rock": 1.1
+        },
+        "RESState": [
+            {
+                "State": "4661101_NoArmor",
+                "All": -1
+            }
+        ],
         "Icon": [
             "UI_MonsterIcon_SeaHorse_Primo_Electric"
         ],
