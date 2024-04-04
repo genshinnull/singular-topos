@@ -18246,7 +18246,7 @@ var _Monsters = {
         ],
         "Desc": "Highest difficulty: No character buffs, time limit 90s.<br>High up on its head is a <b><color style='color:#FF0000;'>36U</color> Pyro Primary Core</b>, 3 times the GU of Pyro Abys Mages' shield.<br>After destroying the Primary Core, a <b><color style='color:#FF0000;'>4U</color> Pyro Secondary Core</b> will generate at its root, and it will summon a strong pushing vortex that blows away any characters near its root.<br>After destroying the Secondary Core, it will fall into paralysis for 18s, during which all RES is greatly decreased. After recovering, will regenerate its Primary Core.",
         "Color": "Fire",
-        "HP": 43.2,
+        "HP": 27,
         "HPCurve": 2,
         "ATK": 13.933,
         "ATKCurve": 4,

@@ -6699,7 +6699,7 @@ var _Monsters = {
         "Icon": [
             "pr"
         ],
-        "HP": 43.2,
+        "HP": 27,
         "HPCurve": 2,
         "Name": "焚天爆炎树"
     },
