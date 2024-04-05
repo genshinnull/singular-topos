@@ -296,10 +296,10 @@ $(function () {
                         class: 'showtop',
                         style: {
                             color: '#ff0000',
-                            'font-size': '45px',
-                            'font-weight': 'bold',
-                            'margin-top': '-26px',
-                            'margin-bottom': '-4px'
+                            'font-size': '40px',
+                            'margin-top': '-18px',
+                            'margin-bottom': '0px',
+                            'line-height': '38px',
                         }
                     },
                     {

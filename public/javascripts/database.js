@@ -69,10 +69,10 @@ $(function () {
                     class: 'showtop',
                     style: {
                         color: '#ff0000',
-                        'font-size': '50px',
-                        'font-weight': 'bold',
-                        'margin-top': '-32px',
-                        'margin-bottom': '0px'
+                        'font-size': '46px',
+                        'margin-top': '-24px',
+                        'margin-bottom': '4px',
+                        'line-height': '38px',
                     }
                 }, {
                     section: function (d) {

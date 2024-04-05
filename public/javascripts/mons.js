@@ -78,12 +78,13 @@ $(function () {
                     {
                         p: '+',
                         style: {
-                            'font-weight': 'bold',
-                            'font-size': '50px',
+                            color: '#ff0000',
+                            'font-size': '40px',
+                            'margin-top': '10px',
+                            'margin-bottom': '-10px',
+                            'line-height': '38px',
                             'text-align': 'center',
-                            margin: '-8px auto -20px',
-                            cursor: 'pointer',
-                            color: '#ff0000'
+                            'cursor': 'pointer'
                         },
                         class: 'toggle'
                     },
