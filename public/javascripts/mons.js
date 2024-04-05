@@ -976,7 +976,7 @@ $(function () {
                     ],
                     class: 'stat_card'
                 },
-                {
+                /*{
                     span: [
                         {
                             img: imgpre + 'images/AddProp/IconDefence.png',
@@ -1001,7 +1001,7 @@ $(function () {
                         }
                     ],
                     class: 'stat_card'
-                },
+                },*/
             ]
         })
     }
