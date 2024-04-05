@@ -53,6 +53,9 @@ $(function () {
 
     var loaded = []
 
+    var ojb = document.getElementsByTagName("container")
+    ojb[0].addEventListener("scroll", update)
+
     let script_computer = document.createElement('script')
     script_computer.src = '/data/' + lang3 + '/Avatar.js'
     document.head.append(script_computer)
@@ -283,6 +286,9 @@ $(function () {
                 },
                 {
                     popbodyy: '',
+                    a: {
+                        id: 'content_2'
+                    },
                     class: 'content_2'
                 },
             ]
@@ -878,20 +884,27 @@ $(function () {
             template: [
                 {
                     section: {
-                        schedule: txt.Back[lang],
-                        class: 'mon_head_option',
-                        event: {
-                            click: function (d) {
-                                $('.content_2').empty()
-                                $('.content').show()
-                                $('container').scrollTop($('h3').height())
-                            }
-                        },
+                        p: txt.Back[lang]
+                    },
+                    event: {
+                        click: returnMain
                     },
                     class: 'mon_head',
-                    style: {
-                        'margin-bottom': '8px'
-                    }
+                    a: {
+                        id: 'back_1',
+                    },
+                },
+                {
+                    section: {
+                        p: txt.Back[lang]
+                    },
+                    event: {
+                        click: returnMain
+                    },
+                    class: 'mon_head',
+                    a: {
+                        id: 'back_2',
+                    },
                 },
                 {
                     section: function (k) {
@@ -929,6 +942,7 @@ $(function () {
             ]
         })
         $('.content_2').show()
+        window.location.hash = '_' + this_avatar.Name
         renderAvatar(cur_avatar_page)
         if (!loaded.includes(this_avatar._id)) {
             let script_computer_a = document.createElement('script')
@@ -1492,17 +1506,6 @@ $(function () {
                 },
             ])
         }
-        if (i == 9) {
-            $('.mon_body').render({
-                hr: '',
-                style: {
-                    'margin': '16px 0',
-                    'background-color': '#27363E',
-                    width: '100%',
-                    height: '1.2px'
-                }
-            })
-        }
         if (i == 3 || i == 9) {
             var skill_id = (this_avatar._id > 8000) ? ((this_avatar._id % 2 == 1) ? this_avatar._id : this_avatar._id - 1) : this_avatar._id
             this_avatar.Skills.forEach(function (s, i) {
@@ -1684,17 +1687,6 @@ $(function () {
         if (i == 4 || i == 3 || i == 9) {
             var skill_id = (this_avatar._id > 8000) ? ((this_avatar._id % 2 == 1) ? this_avatar._id : this_avatar._id - 1) : this_avatar._id
             ST = _avatarskilltree[this_avatar._id][this_avatar_cur_ver]
-            if (i == 3 || i == 9) {
-                $('.mon_body').render({
-                    hr: '',
-                    style: {
-                        'margin': '16px 0',
-                        'background-color': '#27363E',
-                        width: '100%',
-                        height: '1px'
-                    }
-                })
-            }
             $('.mon_body').render([
                 {
                     div: [
@@ -1847,17 +1839,6 @@ $(function () {
             ])
         }
         if (i == 5 || i == 3 || i == 9) {
-            if (i == 3 || i == 9) {
-                $('.mon_body').render({
-                    hr: '',
-                    style: {
-                        'margin': '16px 0',
-                        'background-color': '#27363E',
-                        width: '100%',
-                        height: '1.2px'
-                    }
-                })
-            }
             this_avatar.Ranks.forEach(function (s, i) {
                 var S = _avatarrank[s]
                 var skill_id = (this_avatar._id > 8000) ? ((this_avatar._id % 2 == 1) ? this_avatar._id : this_avatar._id - 1) : this_avatar._id
@@ -2004,11 +1985,7 @@ $(function () {
         $('.delll').hide()
         $('container').scrollTop($('h3').height())
     })
-    $('body').on('dblclick', ".special_2", function () {
-        $('.content_2').empty().hide()
-        $('.content').show()
-        $('container').scrollTop($('h3').height())
-    })
+    $('body').on('dblclick', ".special_2", returnMain)
 
     $('body').on('click', '.avatar_mat img', function () {
         window.open('/sr/item/' + $(this).attr('data-id') + '?lang=' + lang3)
@@ -2054,20 +2031,27 @@ $(function () {
             template: [
                 {
                     section: {
-                        schedule: txt.Back[lang],
-                        class: 'mon_head_option',
-                        event: {
-                            click: function (d) {
-                                $('.content_2').empty()
-                                $('.content').show()
-                                $('container').scrollTop($('h3').height())
-                            }
-                        },
+                        p: txt.Back[lang]
+                    },
+                    event: {
+                        click: returnMain
                     },
                     class: 'mon_head',
-                    style: {
-                        'margin-bottom': '15px'
-                    }
+                    a: {
+                        id: 'back_1',
+                    },
+                },
+                {
+                    section: {
+                        p: txt.Back[lang]
+                    },
+                    event: {
+                        click: returnMain
+                    },
+                    class: 'mon_head',
+                    a: {
+                        id: 'back_2',
+                    },
                 },
                 {
                     div: [
@@ -2250,6 +2234,7 @@ $(function () {
             ]
         })
         $('.content_2').show()
+        window.location.hash = '_' + this_weapon.Name
         if (!loaded.includes(this_weapon._id)) {
             let script_computer_a = document.createElement('script')
             script_computer_a.src = '/data/' + lang3 + '/Weapon/' + this_weapon._id + '.js'
@@ -2494,6 +2479,31 @@ $(function () {
         $('.hn_all').hide()
         $('.__hn').css('background-color', '#fff')
         $('.__hn').css('color', '#000')
+    }
+
+    function update() {
+        var ele = document.getElementById('back_1')
+        if (!ele) return
+        var vo = ele.getBoundingClientRect()
+        var top = vo.top
+        if (top < 0) {
+            $('#back_2').show()
+        } else {
+            $('#back_2').hide()
+        }
+    }
+
+    function returnMain() {
+        $('.content_2').empty()
+        $('.content').show()
+        $('container').scrollTop($('h3').height())
+        window.location.hash = ''
+    }
+
+    window.onhashchange = function() {
+        if (!window.location.hash.includes("_")) {
+            returnMain()
+        }
     }
 
 })

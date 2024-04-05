@@ -546,7 +546,37 @@ schedule {
     margin-right: 2px;
 }
 
+#back_2 {
+    margin: 0;
+    cursor: pointer;
+    background-color: white;
+    position: absolute;
+    width: calc(100%);
+    top: 0;
+    left: 0;
+    padding: 6px 0;
+    z-index: 114514;
+    display: none;
+}
+#back_1 {
+    margin-top: -6px;
+    padding-top: 6px;
+    margin-bottom: 10px;
+    cursor: pointer;
+    background-color: white;
+}
+
+#back_2:hover {
+    color: red
+}
+#back_1:hover {
+    color: red
+}
+
 @media screen and (min-width: 500px) and (max-width: 800px) {
+    #back_2 {
+        width: calc(100% - 10px);
+    }
     .elem_ {
         top: 8px;
     }
@@ -692,6 +722,9 @@ schedule {
 }
 
 @media screen and (min-width: 800px) {
+    #back_2 {
+        width: calc(100% - 10px);
+    }
     .elem_ {
         top: 8px;
     }
