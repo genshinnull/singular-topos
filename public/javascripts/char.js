@@ -1,5 +1,7 @@
 $(function () {
 
+    if (window.location.hash) window.location.hash = ''
+
     var no_skillicon = []
 
     var imgpre = $('#IMGPRE').val()
