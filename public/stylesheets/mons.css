@@ -364,6 +364,13 @@ input[type=number] {
     margin: 5px 5px;
 }
 
+.phase {
+    font-size: 12px;
+    margin-top: -5px;
+    margin-bottom: 5px;
+    font-weight: bold
+}
+
 @media screen and (min-width: 500px) and (max-width: 900px) {
     .base_stat_table {
         font-size: 15px;
@@ -371,6 +378,9 @@ input[type=number] {
 }
 
 @media screen and (min-width: 500px) and (max-width: 800px) {
+    .phase {
+        font-size: 13px;
+    }
     .weakness_single {
         margin: 5px 9px;
     }
@@ -424,6 +434,9 @@ input[type=number] {
 }
 
 @media screen and (min-width: 800px) {
+    .phase {
+        font-size: 14px;
+    }
     .weakness_single {
         margin: 5px 13px;
     }

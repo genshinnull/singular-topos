@@ -5,6 +5,7 @@ var _monsterskill = {
         "Key": "Skill01",
         "Name": "Tireless Charge",
         "Desc": "Deals <1> Physical DMG to a single target, with @100%# Base Chance to reduce the target's DEF by @50%#. Lasts @2# turns.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Phys",
         "Status": [
@@ -18,6 +19,7 @@ var _monsterskill = {
         "Key": "Skill01",
         "Name": "Tireless Charge",
         "Desc": "Deals <1> Physical DMG to a single target, with @100%# Base Chance to reduce the target's DEF by @50%#. Lasts @2# turns.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Phys",
         "Status": [
@@ -31,6 +33,7 @@ var _monsterskill = {
         "Key": "Skill02",
         "Name": "Piercing Grenade",
         "Desc": "Deals <1> Physical DMG to a single target, with @100%# Base Chance to cause ``Bleed` to the target for @2# turns. \nBleed DoT: @15% Self Max HP# Physical DMG, max @1# stack. \n(If @500% Attacker ATK# is lower, then Bleed deals DMG according to this instead)",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Phys",
         "Status": [
@@ -44,6 +47,7 @@ var _monsterskill = {
         "Key": "Skill04",
         "Name": "Icy Wind",
         "Desc": "Deals <1> Ice DMG to all targets.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Ice",
         "DMG": [
@@ -54,6 +58,7 @@ var _monsterskill = {
         "Key": "Skill04",
         "Name": "Icy Wind",
         "Desc": "Deals <1> Ice DMG to all targets.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Ice",
         "DMG": [
@@ -64,6 +69,7 @@ var _monsterskill = {
         "Key": "Skill01",
         "Name": "Everwinter Reverberance",
         "Desc": "Deals <1> Ice DMG to all targets.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Ice",
         "DMG": [
@@ -74,6 +80,7 @@ var _monsterskill = {
         "Key": "Skill01",
         "Name": "Everwinter Reverberance",
         "Desc": "Deals <1> Ice DMG to all targets.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Ice",
         "DMG": [
@@ -84,6 +91,7 @@ var _monsterskill = {
         "Key": "Skill04",
         "Name": "Icy Wind",
         "Desc": "Deals <1> Ice DMG to all targets.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Ice",
         "DMG": [
@@ -94,6 +102,7 @@ var _monsterskill = {
         "Key": "Skill04",
         "Name": "Icy Wind",
         "Desc": "Deals <1> Ice DMG to all targets.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Ice",
         "DMG": [
@@ -104,6 +113,7 @@ var _monsterskill = {
         "Key": "Skill01",
         "Name": "Everwinter Reverberance",
         "Desc": "Deals <1> Ice DMG to all targets.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Ice",
         "DMG": [
@@ -114,6 +124,7 @@ var _monsterskill = {
         "Key": "Skill01",
         "Name": "Everwinter Reverberance",
         "Desc": "Deals <1> Ice DMG to all targets.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Ice",
         "DMG": [
@@ -124,6 +135,7 @@ var _monsterskill = {
         "Key": "Skill01",
         "Name": "Shovel Attack",
         "Desc": "Deals <1> Physical DMG to a single target.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Phys",
         "DMG": [
@@ -134,6 +146,7 @@ var _monsterskill = {
         "Key": "Skill02",
         "Name": "Inspire",
         "Desc": "Causes a friendly unit to act immediately, and increase its ATK by @30%# for @2# turns.",
+        "P": "1",
         "SP": 0,
         "Status": [
             210020201
@@ -143,6 +156,7 @@ var _monsterskill = {
         "Key": "Skill01",
         "Name": "Barrage",
         "Desc": "Deals <1> Physical DMG to a single target and <2> Physical DMG to adjacent units.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Phys",
         "DMG": [
@@ -154,6 +168,7 @@ var _monsterskill = {
         "Key": "Skill02",
         "Name": "Covering Support",
         "Desc": "Provides @Reinforcement# to a friendly unit. When this unit attacks, it performs a follow-up attack that deals <1> Physical DMG to the attacked target and <2> Physical DMG to adjacent units.",
+        "P": "1",
         "SP": 0,
         "Status": [
             210020301,
@@ -164,16 +179,11 @@ var _monsterskill = {
             1.5
         ]
     },
-    "100203003": {
-        "Key": "SkillP01",
-        "Name": "Covering Support",
-        "Desc": "Provides @Reinforcement# to a friendly unit. When this unit attacks, it performs a follow-up attack that deals minor Physical DMG to the attacked target and units adjacent to the target.",
-        "SP": 12.0
-    },
     "100301001": {
         "Key": "Skill01",
         "Name": "Assault",
         "Desc": "Deals <1> Physical DMG to a single target.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Phys",
         "DMG": [
@@ -184,6 +194,7 @@ var _monsterskill = {
         "Key": "Skill06",
         "Name": "Pierce",
         "Desc": "Deals <1> Physical DMG to a single target.",
+        "P": "1",
         "SP": 20.0,
         "Elem": "Phys",
         "Threat": true,
@@ -195,6 +206,7 @@ var _monsterskill = {
         "Key": "Skill07",
         "Name": "Shield Reflect",
         "Desc": "Enters the @Counter# state. When attacked by a single character, acts immediately and casts @\"Pierce\"# on the attacker.",
+        "P": "1",
         "SP": 0,
         "Prepare": [
             100301002
@@ -207,6 +219,7 @@ var _monsterskill = {
         "Key": "Skill08",
         "Name": "Reinforcement",
         "Desc": "Summons @Silvermane Soldier#.",
+        "P": "1",
         "SP": 0,
         "Summon": [
             1002040
@@ -216,6 +229,7 @@ var _monsterskill = {
         "Key": "Skill01",
         "Name": "Assault",
         "Desc": "Deals <1> Physical DMG to a single target.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Phys",
         "DMG": [
@@ -226,6 +240,7 @@ var _monsterskill = {
         "Key": "Skill06",
         "Name": "Pierce",
         "Desc": "Deals <1> Physical DMG to a single target.",
+        "P": "1",
         "SP": 20.0,
         "Elem": "Phys",
         "DMG": [
@@ -236,6 +251,7 @@ var _monsterskill = {
         "Key": "Skill07",
         "Name": "Shield Reflect",
         "Desc": "Goes into the @Counter# state. When attacked by a character, gains 1 extra turn and deals <1> Physical DMG to the target.",
+        "P": "1",
         "SP": 0,
         "Status": [
             210030102
@@ -248,6 +264,7 @@ var _monsterskill = {
         "Key": "Skill08",
         "Name": "Reinforcement",
         "Desc": "Summons @Silvermane Soldier#.",
+        "P": "1",
         "SP": 0,
         "Summon": [
             1002040
@@ -257,6 +274,7 @@ var _monsterskill = {
         "Key": "Skill09",
         "Name": "Rallying",
         "Desc": "Causes all friendly units except self to act immediately. Increase their ATK by @50%# for @1# turn.",
+        "P": "1",
         "SP": 0,
         "Threat": true,
         "Status": [
@@ -267,6 +285,7 @@ var _monsterskill = {
         "Key": "Skill01",
         "Name": "Assault",
         "Desc": "Deals <1> Physical DMG to a single target.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Phys",
         "DMG": [
@@ -277,6 +296,7 @@ var _monsterskill = {
         "Key": "Skill06",
         "Name": "Pierce",
         "Desc": "Deals <1> Physical DMG to a single target.",
+        "P": "1",
         "SP": 20.0,
         "Elem": "Phys",
         "Threat": true,
@@ -284,22 +304,11 @@ var _monsterskill = {
             4.2
         ]
     },
-    "100301203": {
-        "Key": "Skill07",
-        "Name": "Shield Reflect",
-        "Desc": "Enters the Counter state: When attacked, acts immediately and uses Pierce on the attacker.",
-        "SP": 0
-    },
-    "100301204": {
-        "Key": "Skill08",
-        "Name": "Reinforcement",
-        "Desc": "Summons Silvermane Soldier or Silvermane Gunner",
-        "SP": 0
-    },
     "100301301": {
         "Key": "Skill01",
         "Name": "Assault",
         "Desc": "Deals <1> Physical DMG to a single target.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Phys",
         "DMG": [
@@ -310,6 +319,7 @@ var _monsterskill = {
         "Key": "Skill06",
         "Name": "Pierce",
         "Desc": "Deals <1> Physical DMG to a single target.",
+        "P": "1",
         "SP": 20.0,
         "Elem": "Phys",
         "Threat": true,
@@ -317,28 +327,11 @@ var _monsterskill = {
             4.2
         ]
     },
-    "100301303": {
-        "Key": "Skill07",
-        "Name": "Shield Reflect",
-        "Desc": "Enters the @Counter# state: When attacked, acts immediately and uses @Pierce# on the attacker.",
-        "SP": 0,
-        "Prepare": [
-            100301302
-        ],
-        "Status": [
-            210030102
-        ]
-    },
-    "100301304": {
-        "Key": "Skill08",
-        "Name": "Reinforcement",
-        "Desc": "Summons Silvermane Soldier or Silvermane Gunner",
-        "SP": 0
-    },
     "100402001": {
         "Key": "Skill01",
         "Name": "Fist of Conviction",
         "Desc": "Deals <1> Ice DMG to a single target.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Ice",
         "DMG": [
@@ -349,6 +342,7 @@ var _monsterskill = {
         "Key": "Skill02",
         "Name": "Smite of Frost",
         "Desc": "Deals <1> Ice DMG to a single target.",
+        "P": "1",
         "SP": 15.0,
         "Elem": "Ice",
         "DMG": [
@@ -359,6 +353,7 @@ var _monsterskill = {
         "Key": "Skill03",
         "Name": "Garrison Aura Field",
         "Desc": "Grants a @Barrier# to another friendly unit. The Barrier nullifies all DMG received except for DoT until after the friendly unit is attacked.",
+        "P": "1",
         "SP": 0,
         "Status": [
             210030204
@@ -368,6 +363,7 @@ var _monsterskill = {
         "Key": "Skill04",
         "Name": "Frigid Waterfall",
         "Desc": "Deals <1> Ice DMG to all targets.",
+        "P": "1",
         "SP": 15.0,
         "Elem": "Ice",
         "Threat": true,
@@ -379,6 +375,7 @@ var _monsterskill = {
         "Key": "Skill12",
         "Name": "Siege Support",
         "Desc": "Summons @Silvermane Gunners# or @Silvermane Cannoneer# and ``Locks Onto` a single target for all attacks.",
+        "P": "1",
         "SP": 0,
         "Status": [
             210030201
@@ -392,6 +389,7 @@ var _monsterskill = {
         "Key": "Skill01",
         "Name": "Fist of Conviction",
         "Desc": "Deals <1> Ice DMG to a single target.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Ice",
         "DMG": [
@@ -402,6 +400,7 @@ var _monsterskill = {
         "Key": "Skill02",
         "Name": "Smite of Frost",
         "Desc": "Deals <1> Ice DMG to a single target.",
+        "P": "1",
         "SP": 15.0,
         "Elem": "Ice",
         "DMG": [
@@ -412,6 +411,7 @@ var _monsterskill = {
         "Key": "Skill03",
         "Name": "Garrison Aura Field",
         "Desc": "Grants a @Barrier# to another friendly unit. The Barrier nullifies all DMG received except for DoT until after the friendly unit is attacked.",
+        "P": "1",
         "SP": 0,
         "Status": [
             210030204
@@ -421,6 +421,7 @@ var _monsterskill = {
         "Key": "Skill04",
         "Name": "Frigid Waterfall",
         "Desc": "Deals <1> Ice DMG to all targets.",
+        "P": "1",
         "SP": 15.0,
         "Elem": "Ice",
         "Threat": true,
@@ -432,6 +433,7 @@ var _monsterskill = {
         "Key": "Skill12",
         "Name": "Siege Support",
         "Desc": "Summons @Silvermane Gunners# and ``Locks Onto` a single target for all attacks.",
+        "P": "1",
         "SP": 0,
         "Status": [
             210030201
@@ -445,6 +447,7 @@ var _monsterskill = {
         "Key": "Skill01",
         "Name": "Fist of Conviction",
         "Desc": "Deals <1> Ice DMG to a single target.",
+        "P": "1 2 3",
         "SP": 10.0,
         "Elem": "Ice",
         "DMG": [
@@ -455,6 +458,7 @@ var _monsterskill = {
         "Key": "Skill02",
         "Name": "Smite of Frost",
         "Desc": "Deals <1> Ice DMG to a single target.",
+        "P": "1 2 3",
         "SP": 15.0,
         "Elem": "Ice",
         "DMG": [
@@ -465,6 +469,7 @@ var _monsterskill = {
         "Key": "Skill03",
         "Name": "Garrison Aura Field",
         "Desc": "Unleashes @Shield for All#: absorb DMG and lock Toughness for all allies. Base Shield Value is @40% Max HP#; for every other summoned ally on field, Shield increases by @40% Max HP#. When Shield is broken, Gepard and Elite Enemies suffer a @30% Max HP# backfire, lower rank enemies suffer a @50% Max HP# backfire",
+        "P": "2 3",
         "SP": 0,
         "Status": [
             210040223,
@@ -475,6 +480,7 @@ var _monsterskill = {
         "Key": "Skill04",
         "Name": "Frigid Waterfall",
         "Desc": "Deals <1> Ice DMG to all targets. Increases self DMG dealt by @12%#, stackable.",
+        "P": "1 2 3",
         "SP": 15.0,
         "Elem": "Ice",
         "Threat": true,
@@ -489,22 +495,17 @@ var _monsterskill = {
         "Key": "Skill05",
         "Name": "Besiege",
         "Desc": "Gepard ``Locks On` a single target, causing all friendly units to immediately launch coordinated attacks on the target.",
+        "P": "1 2 3",
         "SP": 0,
         "Status": [
             210030201
         ]
     },
-    "100402207": {
-        "Key": "Skill07",
-        "Name": "",
-        "Desc": "",
-        "SP": 10.0,
-        "Elem": "Ice"
-    },
     "100402208": {
         "Key": "Skill08",
         "Name": "Tit for Tat",
         "Desc": "Goes into the @Counter# state for @1# turn. If attacked by a target while in this state, immediately deal <1> Ice DMG to the attacker. This effect can only be triggered @1# time.",
+        "P": "1 2 3",
         "SP": 0,
         "Elem": "Ice",
         "Status": [
@@ -518,6 +519,7 @@ var _monsterskill = {
         "Key": "SkillP01",
         "Name": "Support",
         "Desc": "When the phase starts, immediately summons @Silvermane Soldier# or @Silvermane Cannoneer#.",
+        "P": "1",
         "SP": 0,
         "Summon": [
             1002041,
@@ -528,6 +530,7 @@ var _monsterskill = {
         "Key": "SkillP01",
         "Name": "Support",
         "Desc": "When the phase starts, immediately summons @Silvermane Cannoneer#.",
+        "P": "2",
         "SP": 0,
         "Summon": [
             1002030
@@ -537,6 +540,7 @@ var _monsterskill = {
         "Key": "SkillP01",
         "Name": "Support",
         "Desc": "When the phase starts, immediately summons @Silvermane Lieutenant (Complete)#.",
+        "P": "3",
         "SP": 0,
         "Summon": [
             1003012
@@ -546,6 +550,7 @@ var _monsterskill = {
         "Key": "Skill01",
         "Name": "Fist of Conviction",
         "Desc": "Deals <1> Ice DMG to a single target.",
+        "P": "1 2 3",
         "SP": 10.0,
         "Elem": "Ice",
         "DMG": [
@@ -556,6 +561,7 @@ var _monsterskill = {
         "Key": "Skill02",
         "Name": "Smite of Frost",
         "Desc": "Deals <1> Ice DMG to a single target.",
+        "P": "1 2 3",
         "SP": 15.0,
         "Elem": "Ice",
         "DMG": [
@@ -566,6 +572,7 @@ var _monsterskill = {
         "Key": "Skill03",
         "Name": "Garrison Aura Field",
         "Desc": "Unleashes @Shield for All#: absorb DMG and lock Toughness for all allies. Base Shield Value is @44.33% Max HP# (Phases 1-2) or @29.26% Max HP# (Phase 3); \nFor every other summoned ally on field, Shield increases by 1 Base Value. \nWhen Shield is broken, Gepard and Elite Enemies suffer a @30% Self Max HP# backfire, lower rank enemies suffer a @50% Self Max HP# backfire",
+        "P": "2 3",
         "SP": 0,
         "Status": [
             210040223,
@@ -576,6 +583,7 @@ var _monsterskill = {
         "Key": "Skill04",
         "Name": "Frigid Waterfall",
         "Desc": "Deals <1> Ice DMG to all targets. Increases self DMG dealt by @12%#, stackable.\nPhase 3 Max HP becomes @1.5# times the original.",
+        "P": "1 2 3",
         "SP": 15.0,
         "Elem": "Ice",
         "Threat": true,
@@ -590,22 +598,17 @@ var _monsterskill = {
         "Key": "Skill05",
         "Name": "Besiege",
         "Desc": "Gepard ``Locks On` to a single target, causing all friendly units to immediately attack the target.",
+        "P": "1 2 3",
         "SP": 0,
         "Status": [
             210030201
         ]
     },
-    "100402307": {
-        "Key": "Skill07",
-        "Name": "",
-        "Desc": "",
-        "SP": 10.0,
-        "Elem": "Ice"
-    },
     "100402308": {
         "Key": "Skill08",
         "Name": "Tit for Tat",
         "Desc": "Goes into the @Counter# state for @1# turn. If attacked by a target while in this state, immediately deal <1> Ice DMG to the attacker. This effect can only be triggered @1# time.",
+        "P": "1 2 3",
         "SP": 0,
         "Status": [
             210040222
@@ -618,6 +621,7 @@ var _monsterskill = {
         "Key": "SkillP01",
         "Name": "Support",
         "Desc": "When the phase starts, immediately summons @Silvermane Soldier# and @Silvermane Cannoneer#.",
+        "P": "1",
         "SP": 0,
         "Summon": [
             1002041,
@@ -628,6 +632,7 @@ var _monsterskill = {
         "Key": "SkillP02",
         "Name": "Support",
         "Desc": "When the phase starts, immediately summons @Silvermane Cannoneer#.",
+        "P": "2",
         "SP": 0,
         "Summon": [
             1002030
@@ -637,27 +642,17 @@ var _monsterskill = {
         "Key": "SkillP03",
         "Name": "Support",
         "Desc": "When the phase starts, immediately summons @Silvermane Lieutenant (Complete) 1.2 New#.",
+        "P": "3",
         "SP": 0,
         "Summon": [
             1003013
         ]
     },
-    "100402312": {
-        "Key": "Skill12",
-        "Name": "",
-        "Desc": "",
-        "SP": 0
-    },
-    "100402313": {
-        "Key": "Skill13",
-        "Name": "",
-        "Desc": "",
-        "SP": 0
-    },
     "100401001": {
         "Key": "Skill06",
         "Name": "Chill of Bone-Piercing Coagulation",
         "Desc": "Deals <1> Ice DMG to a single target.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Ice",
         "DMG": [
@@ -668,6 +663,7 @@ var _monsterskill = {
         "Key": "Skill02",
         "Name": "Omen of Everlasting Freeze",
         "Desc": "Summons @Ice Edges#.",
+        "P": "1",
         "SP": 0,
         "Summon": [
             1002011,
@@ -678,6 +674,7 @@ var _monsterskill = {
         "Key": "Skill03",
         "Name": "Punishment of Endless Winter",
         "Desc": "Deals <1> Ice DMG to all targets.",
+        "P": "1",
         "SP": 20.0,
         "Elem": "Ice",
         "Threat": true,
@@ -689,6 +686,7 @@ var _monsterskill = {
         "Key": "Skill04",
         "Name": "Hoarfrost of Eternal Isolation",
         "Desc": "Deals <1> Ice DMG to a single target, with a @100%# Base Chance to ``Freeze` the target for @2# turns. \nFreeze Additional DMG: <2> Ice DMG.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Ice",
         "Status": [
@@ -703,6 +701,7 @@ var _monsterskill = {
         "Key": "Skill05",
         "Name": "Wrath of Winterland Saints",
         "Desc": "Enters the @Charge# state: DMG dealt increased by @25%# for @1# turn. The next action casts @\"Punishment of Endless Winter\"# on all targets.",
+        "P": "1",
         "SP": 0,
         "Prepare": [
             100401003
@@ -711,16 +710,11 @@ var _monsterskill = {
             210040114
         ]
     },
-    "100401006": {
-        "Key": "Skill07",
-        "Name": "",
-        "Desc": "",
-        "SP": 0
-    },
     "100401101": {
         "Key": "Skill01",
         "Name": "Chill of Bone-Piercing Coagulation",
         "Desc": "Deals <1> Ice DMG to a single target.",
+        "P": "1 2 3",
         "SP": 10.0,
         "Elem": "Ice",
         "DMG": [
@@ -731,6 +725,7 @@ var _monsterskill = {
         "Key": "Skill02",
         "Name": "Omen of Everlasting Freeze",
         "Desc": "Summons @Ice Edges#.",
+        "P": "1 2 3",
         "SP": 0,
         "Summon": [
             1002015,
@@ -741,6 +736,7 @@ var _monsterskill = {
         "Key": "Skill03",
         "Name": "Punishment of Endless Winter",
         "Desc": "Deals <1> Ice DMG to all targets.",
+        "P": "2 3",
         "SP": 20.0,
         "Elem": "Ice",
         "Threat": true,
@@ -752,6 +748,7 @@ var _monsterskill = {
         "Key": "Skill04",
         "Name": "Hoarfrost of Eternal Isolation",
         "Desc": "Deals <1> Ice DMG to a single target, with a @100%# Base Chance to ``Freeze` the target for @1# turn. \nFreeze Additional DMG: <2> Ice DMG.",
+        "P": "1 2 3",
         "SP": 10.0,
         "Elem": "Ice",
         "Status": [
@@ -766,6 +763,7 @@ var _monsterskill = {
         "Key": "Skill05",
         "Name": "Wrath of Winterland Saints",
         "Desc": "Enters the @Charge# state: DMG dealt increased by @30%# for @1# turn. The next action casts @\"Punishment of Endless Winter\"# on all targets.",
+        "P": "2 3",
         "SP": 0,
         "Prepare": [
             100401103
@@ -778,6 +776,7 @@ var _monsterskill = {
         "Key": "Skill07",
         "Name": "Reverberating Ice",
         "Desc": "Deals <1> Ice DMG to Frozen targets and <2> Ice DMG to adjacent units. This also removes the target's Frozen state. If the adjacent units are also Frozen, then this ability is used again on the primary target.",
+        "P": "2 3",
         "SP": 10.0,
         "Elem": "Ice",
         "DMG": [
@@ -789,6 +788,7 @@ var _monsterskill = {
         "Key": "PassiveSkill01",
         "Name": "Intensifying Cold",
         "Desc": "Every time Cocolia successfully applies Frozen, DMG dealt by herself and summoned objects is increased by @10%#. This DMG boosting effect is stackable.",
+        "P": "1 2 3",
         "SP": 0,
         "Status": [
             210040111
@@ -798,6 +798,7 @@ var _monsterskill = {
         "Key": "Skill01",
         "Name": "Chill of Bone-Piercing Coagulation",
         "Desc": "Deals <1> Ice DMG to a single target.",
+        "P": "1 2 3",
         "SP": 10.0,
         "Elem": "Ice",
         "DMG": [
@@ -808,6 +809,7 @@ var _monsterskill = {
         "Key": "Skill02",
         "Name": "Omen of Everlasting Freeze",
         "Desc": "Summons @Ice Edges#.",
+        "P": "1 2 3",
         "SP": 0,
         "Summon": [
             1002015,
@@ -818,6 +820,7 @@ var _monsterskill = {
         "Key": "Skill03",
         "Name": "Punishment of Endless Winter",
         "Desc": "Deals <1> Ice DMG to all targets.",
+        "P": "2 3",
         "SP": 20.0,
         "Elem": "Ice",
         "Threat": true,
@@ -829,6 +832,7 @@ var _monsterskill = {
         "Key": "Skill04",
         "Name": "Hoarfrost of Eternal Isolation",
         "Desc": "Deals <1> Ice DMG to a single target, with a @100%# Base Chance to ``Freeze` the target for @1# turn. \nFreeze Additional DMG: <2> Ice DMG.",
+        "P": "1 2 3",
         "SP": 10.0,
         "Elem": "Ice",
         "Status": [
@@ -843,6 +847,7 @@ var _monsterskill = {
         "Key": "Skill05",
         "Name": "Wrath of Winterland Saints",
         "Desc": "Enters the @Charge# state: DMG dealt increased by @30%# for @1# turn. The next action casts @\"Punishment of Endless Winter\"# on all targets.",
+        "P": "2 3",
         "SP": 0,
         "Prepare": [
             100401203
@@ -855,6 +860,7 @@ var _monsterskill = {
         "Key": "Skill07",
         "Name": "Reverberating Ice",
         "Desc": "Deals <1> Ice DMG to Frozen targets and <2> Ice DMG to adjacent units. This also removes the target's Frozen state. If the adjacent units are also Frozen, then this ability is used again on the primary target.",
+        "P": "2 3",
         "SP": 10.0,
         "Elem": "Ice",
         "DMG": [
@@ -866,6 +872,7 @@ var _monsterskill = {
         "Key": "PassiveSkill01",
         "Name": "Intensifying Cold",
         "Desc": "Every time Cocolia successfully applies Frozen, DMG dealt by herself and summoned objects is increased by @10%#. This DMG boosting effect is stackable.\nPhase 3 Max HP becomes @1.66# times the original.\nWhen HP falls below @50%# in Phase 3, blizzard engulfs the battlefield...",
+        "P": "1 2 3",
         "SP": 0,
         "Status": [
             210040111
@@ -875,6 +882,7 @@ var _monsterskill = {
         "Key": "Skill01",
         "Name": "Windrider Bullet",
         "Desc": "Deals <1> Wind DMG to a single target.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Wind",
         "DMG": [
@@ -885,12 +893,14 @@ var _monsterskill = {
         "Key": "Skill02",
         "Name": "Combat Redeployment",
         "Desc": "Dispels all debuffs on an ally, and causes them to take action immediately. Cannot be used on herself.",
+        "P": "1",
         "SP": 0
     },
     "100403003": {
         "Key": "Skill03",
         "Name": "Coordinated Reinforcement",
         "Desc": "Summons @Silvermane Soldier# or @Silvermane Gunner#.",
+        "P": "1",
         "SP": 0,
         "Summon": [
             1002040,
@@ -901,6 +911,7 @@ var _monsterskill = {
         "Key": "Skill04",
         "Name": "Suppressive Fire",
         "Desc": "Deals <1> Wind DMG to a single target and delays their action by @50%#.",
+        "P": "1",
         "SP": 15.0,
         "Elem": "Wind",
         "Threat": true,
@@ -912,6 +923,7 @@ var _monsterskill = {
         "Key": "Skill01",
         "Name": "Windrider Bullet",
         "Desc": "Deals <1> Wind DMG to a single target.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Wind",
         "DMG": [
@@ -922,18 +934,14 @@ var _monsterskill = {
         "Key": "Skill02",
         "Name": "Combat Redeployment",
         "Desc": "Dispels all debuffs on an ally, causes them to take action immediately, and increasing their DMG dealt by @20%# for @1# turn. Cannot be used on herself.",
-        "SP": 0
-    },
-    "100403103": {
-        "Key": "Skill03",
-        "Name": "Coordinated Reinforcement",
-        "Desc": "Summons Silvermane Soldier or Silvermane Gunner",
+        "P": "1",
         "SP": 0
     },
     "100403104": {
         "Key": "Skill04",
         "Name": "Suppressive Fire",
         "Desc": "Deals <1> Wind DMG to a single target and delays their action by @50%#.",
+        "P": "1",
         "SP": 15.0,
         "Elem": "Wind",
         "Threat": true,
@@ -945,6 +953,7 @@ var _monsterskill = {
         "Key": "Skill01",
         "Name": "Bone-Shattering Cold",
         "Desc": "Deals <1> Ice DMG to a single target.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Ice",
         "DMG": [
@@ -955,6 +964,7 @@ var _monsterskill = {
         "Key": "Skill06",
         "Name": "Soulrend Coldstream",
         "Desc": "Deals <1> Ice DMG to a single target.",
+        "P": "1",
         "SP": 20.0,
         "Elem": "Ice",
         "Threat": true,
@@ -962,20 +972,11 @@ var _monsterskill = {
             9.5
         ]
     },
-    "100501003": {
-        "Key": "Skill04",
-        "Name": "Icy Rain of Annihilation",
-        "Desc": "Deals <1> Ice DMG to all targets.",
-        "SP": 10.0,
-        "Elem": "Ice",
-        "DMG": [
-            2.5
-        ]
-    },
     "100501004": {
         "Key": "Skill02",
         "Name": "Heartless Annihilator Call",
         "Desc": "Summons 2 @Lances of the Eternal Freeze#. One of them action delayed by @80%#.",
+        "P": "1",
         "SP": 0,
         "Summon": [
             1002013,
@@ -986,6 +987,7 @@ var _monsterskill = {
         "Key": "Skill07",
         "Name": "Genesis Chord",
         "Desc": "Deals <1> Imaginary DMG to a single target, with a @100%# Base Chance of causing ``Imprisonment`: Action delayed by @50%# for @1# turn.",
+        "P": "2",
         "SP": 10.0,
         "Elem": "Imaginary",
         "Status": [
@@ -999,6 +1001,7 @@ var _monsterskill = {
         "Key": "Skill08",
         "Name": "The Creation's Prelude",
         "Desc": "Enters the @Charge# state. The next action uses @\"Last Choir of Genesis\"# on all targets.",
+        "P": "2",
         "SP": 0,
         "Prepare": [
             100501007
@@ -1011,6 +1014,7 @@ var _monsterskill = {
         "Key": "Skill09",
         "Name": "Last Choir of Genesis",
         "Desc": "Deals <1> Imaginary DMG to all targets.",
+        "P": "2",
         "SP": 20.0,
         "Elem": "Imaginary",
         "Threat": true,
@@ -1022,6 +1026,7 @@ var _monsterskill = {
         "Key": "Skill10",
         "Name": "Harbinger of Annihilation",
         "Desc": "``Locks Onto` a single target. The next action uses @\"Soulrend Coldstream\"#.",
+        "P": "1",
         "SP": 0,
         "Prepare": [
             100501002
@@ -1034,12 +1039,14 @@ var _monsterskill = {
         "Key": "SkillP01",
         "Name": "Creator's Resolve",
         "Desc": "After changing phase, SPD increased by @20#, Max HP changed to @60%# of original, Toughness changed to @88.8%# of original. Deals Imaginary DMG instead when attacking.",
+        "P": "1",
         "SP": 0
     },
     "100501101": {
         "Key": "Skill01",
         "Name": "Bone-Shattering Cold",
         "Desc": "Deals <1> Ice DMG to a single target.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Ice",
         "DMG": [
@@ -1050,6 +1057,7 @@ var _monsterskill = {
         "Key": "Skill06",
         "Name": "Soulrend Coldstream",
         "Desc": "Deals <1> Ice DMG to a single target.",
+        "P": "1",
         "SP": 15.0,
         "Elem": "Ice",
         "Threat": true,
@@ -1057,66 +1065,22 @@ var _monsterskill = {
             9.5
         ]
     },
-    "100501103": {
-        "Key": "Skill04",
-        "Name": "Icy Rain of Annihilation",
-        "Desc": "Deals <1> Ice DMG to all targets.",
-        "SP": 10.0,
-        "Elem": "Ice",
-        "DMG": [
-            1.7
-        ]
-    },
     "100501104": {
         "Key": "Skill02",
         "Name": "Heartless Annihilator Call",
         "Desc": "Summons 2 @Lances of the Eternal Freeze#. One of them action delayed by @80%#.",
+        "P": "1",
         "SP": 0,
         "Summon": [
             1002013,
             1002014
         ]
     },
-    "100501105": {
-        "Key": "Skill07",
-        "Name": "Genesis Chord",
-        "Desc": "Deals <1> Imaginary DMG to a single target, with a @100%# Base Chance of causing ``Imprisonment` for @1# turn. \nImprisonment: Cannot take action, action delayed by @50%# .",
-        "SP": 10.0,
-        "Elem": "Imaginary",
-        "Status": [
-            30020013
-        ],
-        "DMG": [
-            3.0
-        ]
-    },
-    "100501106": {
-        "Key": "Skill08",
-        "Name": "The Creation's Prelude",
-        "Desc": "Enters the @Charge# state. The next action uses @\"Last Choir of Genesis\"# on all targets.",
-        "SP": 0,
-        "Prepare": [
-            100501107
-        ],
-        "Status": [
-            210050105
-        ]
-    },
-    "100501107": {
-        "Key": "Skill09",
-        "Name": "Last Choir of Genesis",
-        "Desc": "Deals <1> Imaginary DMG to all targets.",
-        "SP": 20.0,
-        "Elem": "Imaginary",
-        "Threat": true,
-        "DMG": [
-            6.5
-        ]
-    },
     "100501108": {
         "Key": "Skill10",
         "Name": "Harbinger of Annihilation",
         "Desc": "``Locks Onto` a single target. The next action uses @\"Soulrend Coldstream\"#.",
+        "P": "1",
         "SP": 0,
         "Prepare": [
             100501102
@@ -1125,22 +1089,11 @@ var _monsterskill = {
             210050101
         ]
     },
-    "100501109": {
-        "Key": "SkillP01",
-        "Name": "Creator's Resolve",
-        "Desc": "After changing phase, SPD increased by @20#, Max HP changed to @60%# of original, Toughness changed to @88.8%# of original. Deals Imaginary DMG instead when attacking.",
-        "SP": 0
-    },
-    "100501110": {
-        "Key": "SkillPerform01",
-        "Name": "",
-        "Desc": "",
-        "SP": 0
-    },
     "100501201": {
         "Key": "Skill01",
         "Name": "Bone-Shattering Cold",
         "Desc": "Deals <1> Ice DMG to a single target.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Ice",
         "DMG": [
@@ -1151,6 +1104,7 @@ var _monsterskill = {
         "Key": "Skill06",
         "Name": "Soulrend Coldstream",
         "Desc": "Deals <1> Ice DMG to a single target, with a @100%# Base Chance to ``Freeze` the target for @1# turn. \nFreeze Additional DMG: <2> Ice DMG.",
+        "P": "1",
         "SP": 15.0,
         "Elem": "Ice",
         "Threat": true,
@@ -1159,20 +1113,11 @@ var _monsterskill = {
             1.0
         ]
     },
-    "100501203": {
-        "Key": "Skill04",
-        "Name": "Icy Rain of Annihilation",
-        "Desc": "Deals <1> Ice DMG to all targets.",
-        "SP": 10.0,
-        "Elem": "Ice",
-        "DMG": [
-            2.5
-        ]
-    },
     "100501204": {
         "Key": "Skill02",
         "Name": "Heartless Annihilator Call",
         "Desc": "Summons 2 @Lances of the Eternal Freeze#. Respective have action delayed by @30%# and @80%#.",
+        "P": "1",
         "SP": 0,
         "Summon": [
             1002017,
@@ -1183,6 +1128,7 @@ var _monsterskill = {
         "Key": "Skill07",
         "Name": "Genesis Chord",
         "Desc": "Deals <1> Imaginary DMG to a single target, with a @100%# Base Chance of causing ``Imprisonment` for @1# turn. \nImprisonment: Cannot take action, action delayed by @50%# .",
+        "P": "2",
         "SP": 10.0,
         "Elem": "Imaginary",
         "Status": [
@@ -1196,6 +1142,7 @@ var _monsterskill = {
         "Key": "Skill08",
         "Name": "The Creation's Prelude",
         "Desc": "Enters the @Charge# state. The next action uses @\"Last Choir of Genesis\"# on all targets.",
+        "P": "2",
         "SP": 0,
         "Prepare": [
             100501207
@@ -1208,6 +1155,7 @@ var _monsterskill = {
         "Key": "Skill09",
         "Name": "Last Choir of Genesis",
         "Desc": "Deals <1> Imaginary DMG to all targets.",
+        "P": "2",
         "SP": 20.0,
         "Elem": "Imaginary",
         "Threat": true,
@@ -1219,6 +1167,7 @@ var _monsterskill = {
         "Key": "Skill10",
         "Name": "Harbinger of Annihilation",
         "Desc": "``Locks Onto` a single target. The next action uses @\"Soulrend Coldstream\"#.",
+        "P": "1",
         "SP": 0,
         "Prepare": [
             100501202
@@ -1227,26 +1176,18 @@ var _monsterskill = {
             210050101
         ]
     },
-    "100501209": {
-        "Key": "SkillP02",
-        "Name": "Harbinger's Resolve",
-        "Desc": "Using @Soulrend Coldstream# has a @100%# Base Chance to ``Freeze` the target.",
-        "SP": 0,
-        "Elem": "Ice",
-        "Prepare": [
-            100501202
-        ]
-    },
     "100501210": {
         "Key": "SkillP01",
         "Name": "Creator's Resolve",
         "Desc": "After changing phase, SPD increased by @40#, Max HP changed to @75%# of original, Toughness changed to @88.8%# of original. Deals Imaginary DMG instead when attacking.",
+        "P": "1",
         "SP": 0
     },
     "101201001": {
         "Key": "Skill01",
         "Name": "Vertical Strike",
         "Desc": "Deals <1> Physical DMG to a single target.",
+        "P": "1",
         "SP": 15.0,
         "Elem": "Phys",
         "DMG": [
@@ -1257,28 +1198,21 @@ var _monsterskill = {
         "Key": "Skill05",
         "Name": "Self-Healing Module",
         "Desc": "Immediately recovers @25% Max HP# for all friendly units.",
+        "P": "1",
         "SP": 0
-    },
-    "101201101": {
-        "Key": "Skill01",
-        "Name": "Vertical Strike",
-        "Desc": "Deals <1> Physical DMG to a single target.",
-        "SP": 15.0,
-        "Elem": "Phys",
-        "DMG": [
-            2.5
-        ]
     },
     "101201102": {
         "Key": "Skill05",
         "Name": "Self-Healing Module",
         "Desc": "Immediately recovers @25% Max HP# for all friendly units.",
+        "P": "1",
         "SP": 0
     },
     "101202001": {
         "Key": "Skill01",
         "Name": "Ram",
         "Desc": "Deals <1> Physical DMG to a single target.",
+        "P": "1",
         "SP": 15.0,
         "Elem": "Phys",
         "DMG": [
@@ -1289,6 +1223,7 @@ var _monsterskill = {
         "Key": "Skill02",
         "Name": "Timed Module",
         "Desc": "The next action uses @Self-Exploding Module#.",
+        "P": "1",
         "SP": 0,
         "Prepare": [
             101202003
@@ -1298,6 +1233,7 @@ var _monsterskill = {
         "Key": "Skill03",
         "Name": "Self-Exploding Module",
         "Desc": "Self-destructs, dealing <1> Fire DMG to a single target and units adjacent to the target.",
+        "P": "1",
         "SP": 15.0,
         "Elem": "Fire",
         "Threat": true,
@@ -1309,29 +1245,15 @@ var _monsterskill = {
         "Key": "PassiveSkillInitiate",
         "Name": "Chains of Destruction",
         "Desc": "Deals @120% Self Max HP# Fire DMG and @2.0# Fire Toughness DMG to adjacent units when suffering a killing blow.",
+        "P": "1",
         "SP": 0,
         "Elem": "Fire"
-    },
-    "101202005": {
-        "Key": "Skill04",
-        "Name": "So█rry█ █",
-        "Desc": "",
-        "SP": 0
-    },
-    "101202101": {
-        "Key": "Skill01",
-        "Name": "Ram",
-        "Desc": "Deals <1> Physical DMG to a single target.",
-        "SP": 15.0,
-        "Elem": "Phys",
-        "DMG": [
-            2.0
-        ]
     },
     "101202102": {
         "Key": "Skill02",
         "Name": "Timed Module",
         "Desc": "The next action uses @Self-Exploding Module#.",
+        "P": "1",
         "SP": 0,
         "Prepare": [
             101202103
@@ -1341,6 +1263,7 @@ var _monsterskill = {
         "Key": "Skill03",
         "Name": "Self-Exploding Module",
         "Desc": "Self-destructs, dealing <1> Fire DMG to a single target and units adjacent to the target.",
+        "P": "1",
         "SP": 15.0,
         "Elem": "Fire",
         "Threat": true,
@@ -1352,6 +1275,7 @@ var _monsterskill = {
         "Key": "PassiveSkillInitiate",
         "Name": "Chains of Destruction",
         "Desc": "Deals @120% Self Max HP# Fire DMG and @2.0# Fire Toughness DMG to adjacent units when suffering a killing blow.",
+        "P": "1",
         "SP": 0,
         "Elem": "Fire"
     },
@@ -1359,38 +1283,18 @@ var _monsterskill = {
         "Key": "Skill01",
         "Name": "Unstable Forcefield",
         "Desc": "Deals <1> Physical DMG to a single target, and grants a Barrier to another friendly unit. The Barrier nullifies all DMG received except for DoT until after the friendly unit is attacked.",
+        "P": "1",
         "SP": 15.0,
         "Elem": "Phys",
         "DMG": [
             3.0
         ]
     },
-    "101204001": {
-        "Key": "PassiveSkill02",
-        "Name": "",
-        "Desc": "",
-        "SP": 0
-    },
-    "101204002": {
-        "Key": "PassiveSkill03",
-        "Name": "Oppressive Embrace",
-        "Desc": "Deals @50% Max HP# Physical DMG to @Imprisoned# targets.",
-        "SP": 10.0,
-        "Elem": "Phys",
-        "Status": [
-            210040204
-        ]
-    },
-    "101204003": {
-        "Key": "Skill02",
-        "Name": "Awaiting Orders",
-        "Desc": "",
-        "SP": 0
-    },
     "101204004": {
         "Key": "Skill03",
         "Name": "Oppressive Embrace",
         "Desc": "@Imprisons# a single target, and deals @50% Max HP# Physical DMG once. When this unit has their Weakness Broken, dispels the Imprison status from the target.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Phys",
         "Status": [
@@ -1401,6 +1305,7 @@ var _monsterskill = {
         "Key": "Skill04",
         "Name": "Disabling Field",
         "Desc": "Deals @50% Max HP# Physical DMG to @Imprisoned# targets.",
+        "P": "1",
         "SP": 10.0,
         "Status": [
             210040204
@@ -1410,6 +1315,7 @@ var _monsterskill = {
         "Key": "Skill05",
         "Name": "Controlled Blasting",
         "Desc": "The Auxiliary Robot Arm explodes, dealing <1> Physical DMG to a single target.",
+        "P": "1",
         "SP": 25.0,
         "Elem": "Phys",
         "Threat": true,
@@ -1421,6 +1327,7 @@ var _monsterskill = {
         "Key": "Skill06",
         "Name": "Overload Warning",
         "Desc": "Auxiliary Robot Arm Unit enters @Overload# mode and immediately removes Imprisonment from friendly units. \nWhen entering this mode, Auxiliary Robot Arm Unit will cast @Controlled Blasting# on its next action.",
+        "P": "1",
         "SP": 0,
         "Prepare": [
             101204006
@@ -1430,32 +1337,11 @@ var _monsterskill = {
             210120402
         ]
     },
-    "101204101": {
-        "Key": "PassiveSkill02",
-        "Name": "",
-        "Desc": "",
-        "SP": 0
-    },
-    "101204102": {
-        "Key": "PassiveSkill03",
-        "Name": "Oppressive Embrace",
-        "Desc": "Deals @50% Max HP# Physical DMG to @Imprisoned targets#.",
-        "SP": 10.0,
-        "Elem": "Phys",
-        "Status": [
-            210040113
-        ]
-    },
-    "101204103": {
-        "Key": "Skill02",
-        "Name": "Awaiting Orders",
-        "Desc": "",
-        "SP": 0
-    },
     "101204104": {
         "Key": "Skill03",
         "Name": "Oppressive Embrace",
         "Desc": "@Imprisons# a single target, and deals @50% Max HP# Physical DMG once. When this unit has their Weakness Broken, or their HP falls below @50%#, dispels the Imprison status from the target.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Phys",
         "Status": [
@@ -1466,6 +1352,7 @@ var _monsterskill = {
         "Key": "Skill04",
         "Name": "Disabling Field",
         "Desc": "Deals @50% Max HP# Physical DMG to @Imprisoned# targets.",
+        "P": "1",
         "SP": 10.0,
         "Status": [
             210040113
@@ -1475,6 +1362,7 @@ var _monsterskill = {
         "Key": "Skill05",
         "Name": "Controlled Blasting",
         "Desc": "The Auxiliary Robot Arm explodes, dealing <1> Physical DMG to a single target.",
+        "P": "1",
         "SP": 25.0,
         "Elem": "Phys",
         "Threat": true,
@@ -1486,6 +1374,7 @@ var _monsterskill = {
         "Key": "Skill06",
         "Name": "Overload Warning",
         "Desc": "Auxiliary Robot Arm Unit enters @Overload# mode and immediately removes Imprisonment from friendly units. When entering this mode, Auxiliary Robot Arm Unit will cast @Controlled Blasting# on its next action.",
+        "P": "1",
         "SP": 0,
         "Prepare": [
             101204106
@@ -1495,32 +1384,11 @@ var _monsterskill = {
             210120402
         ]
     },
-    "101204201": {
-        "Key": "PassiveSkill02",
-        "Name": "",
-        "Desc": "",
-        "SP": 0
-    },
-    "101204202": {
-        "Key": "PassiveSkill03",
-        "Name": "Oppressive Embrace",
-        "Desc": "Deals @50% Max HP# Physical DMG to Imprisoned targets.",
-        "SP": 10.0,
-        "Elem": "Phys",
-        "Status": [
-            210040113
-        ]
-    },
-    "101204203": {
-        "Key": "Skill02",
-        "Name": "Awaiting Orders",
-        "Desc": "",
-        "SP": 0
-    },
     "101204204": {
         "Key": "Skill03",
         "Name": "Oppressive Embrace",
         "Desc": "@Imprisons# a single target, and deals @50% Max HP# Physical DMG once. When this unit has their Weakness Broken, or their HP falls below @50%#, dispels the Imprison status from the target.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Phys",
         "Status": [
@@ -1531,6 +1399,7 @@ var _monsterskill = {
         "Key": "Skill04",
         "Name": "Disabling Field",
         "Desc": "Deals @50% Max HP# Physical DMG to @Imprisoned# targets.",
+        "P": "1",
         "SP": 10.0,
         "Status": [
             210040113
@@ -1540,6 +1409,7 @@ var _monsterskill = {
         "Key": "Skill05",
         "Name": "Controlled Blasting",
         "Desc": "The Auxiliary Robot Arm explodes, dealing <1> Physical DMG to a single target.",
+        "P": "1",
         "SP": 25.0,
         "Elem": "Phys",
         "Threat": true,
@@ -1551,6 +1421,7 @@ var _monsterskill = {
         "Key": "Skill06",
         "Name": "Overload Warning",
         "Desc": "Auxiliary Robot Arm Unit enters @Overload# mode and immediately removes Imprisonment from friendly units. When entering this mode, Auxiliary Robot Arm Unit will cast @Controlled Blasting# on its next action.",
+        "P": "1",
         "SP": 0,
         "Prepare": [
             101204206
@@ -1564,6 +1435,7 @@ var _monsterskill = {
         "Key": "Skill05",
         "Name": "Detonation Order",
         "Desc": "Summons @Automaton Spider#.",
+        "P": "1",
         "SP": 0,
         "Summon": [
             1012021
@@ -1573,6 +1445,7 @@ var _monsterskill = {
         "Key": "Skill04",
         "Name": "Enrage Order",
         "Desc": "Has a @50%# Base Chance to ``Taunt` all targets for @2# turns.",
+        "P": "1",
         "SP": 0,
         "Status": [
             30020010
@@ -1582,6 +1455,7 @@ var _monsterskill = {
         "Key": "Skill02",
         "Name": "Overcombust Order",
         "Desc": "Enters the @Charge# state. The next action uses @\"Purge Order\"# on all targets.",
+        "P": "1",
         "SP": 0,
         "Prepare": [
             101301004
@@ -1591,6 +1465,7 @@ var _monsterskill = {
         "Key": "Skill03",
         "Name": "Purge Order",
         "Desc": "Deals <1> Physical DMG to all targets.",
+        "P": "1",
         "SP": 20.0,
         "Elem": "Phys",
         "Threat": true,
@@ -1598,16 +1473,11 @@ var _monsterskill = {
             4.0
         ]
     },
-    "101301005": {
-        "Key": "PassiveSkillInitiate",
-        "Name": "",
-        "Desc": "",
-        "SP": 0
-    },
     "101301009": {
         "Key": "Skill01",
         "Name": "Destruction Order",
         "Desc": "Deals <1> Physical DMG to a single target.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Phys",
         "DMG": [
@@ -1618,6 +1488,7 @@ var _monsterskill = {
         "Key": "Skill05",
         "Name": "Detonation Order",
         "Desc": "Summons @Automaton Spider# and @Automaton Beetle#.",
+        "P": "1",
         "SP": 0,
         "Summon": [
             1012021,
@@ -1628,6 +1499,7 @@ var _monsterskill = {
         "Key": "Skill04",
         "Name": "Enrage Order",
         "Desc": "Has a @100%# Base Chance to ``Taunt` all targets for @2# turns.",
+        "P": "1",
         "SP": 0,
         "Status": [
             30020010
@@ -1637,6 +1509,7 @@ var _monsterskill = {
         "Key": "Skill02",
         "Name": "Overcombust Order",
         "Desc": "Enters the @Charge# state: DMG dealt increased by @50%# for @1# turn. The next action uses @\"Purge Order\"# on all targets.",
+        "P": "1",
         "SP": 0,
         "Prepare": [
             101301104
@@ -1649,6 +1522,7 @@ var _monsterskill = {
         "Key": "Skill03",
         "Name": "Purge Order",
         "Desc": "Deals <1> Physical DMG to all targets.",
+        "P": "1",
         "SP": 20.0,
         "Elem": "Phys",
         "Threat": true,
@@ -1656,16 +1530,11 @@ var _monsterskill = {
             4.0
         ]
     },
-    "101301105": {
-        "Key": "PassiveSkillInitiate",
-        "Name": "",
-        "Desc": "",
-        "SP": 0
-    },
     "101301109": {
         "Key": "Skill01",
         "Name": "Destruction Order",
         "Desc": "Deals <1> Physical DMG to a single target.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Phys",
         "DMG": [
@@ -1676,6 +1545,7 @@ var _monsterskill = {
         "Key": "Skill05",
         "Name": "Detonation Order",
         "Desc": "Summons Automaton Spider.",
+        "P": "1 2 3",
         "SP": 0,
         "Summon": [
             1012020
@@ -1685,6 +1555,7 @@ var _monsterskill = {
         "Key": "Skill04",
         "Name": "Enrage Order",
         "Desc": "Has a @100%# Base Chance to ``Taunt` all targets for @2# turns.",
+        "P": "1 2",
         "SP": 0,
         "Status": [
             30020010
@@ -1694,6 +1565,7 @@ var _monsterskill = {
         "Key": "Skill02",
         "Name": "Overcombust Order",
         "Desc": "Enters the @Charge# state: DMG dealt increased by @50%# for @1# turn. The next action uses @\"Purge Order\"# on all targets.",
+        "P": "1 2 3",
         "SP": 0,
         "Prepare": [
             101301206
@@ -1706,6 +1578,7 @@ var _monsterskill = {
         "Key": "Skill03",
         "Name": "Purge Order",
         "Desc": "Deals <1> Physical DMG to all targets.",
+        "P": "1 2 3",
         "SP": 20.0,
         "Elem": "Phys",
         "Threat": true,
@@ -1713,33 +1586,22 @@ var _monsterskill = {
             4.0
         ]
     },
-    "101301207": {
-        "Key": "PassiveSkillInitiate",
-        "Name": "",
-        "Desc": "",
-        "SP": 0
-    },
     "101301201": {
         "Key": "Skill01",
         "Name": "Destruction Order",
         "Desc": "Deals <1> Physical DMG to a single target.",
+        "P": "1 2 3",
         "SP": 10.0,
         "Elem": "Phys",
         "DMG": [
             3.0
         ]
     },
-    "101301202": {
-        "Key": "Skill06",
-        "Name": "",
-        "Desc": "",
-        "SP": 20.0,
-        "Elem": "Phys"
-    },
     "101301208": {
         "Key": "PassiveSkill01",
         "Name": "Obliteration Order",
         "Desc": "Phase 3's Max HP changed to @2.0# times the original. \nIncreases DMG dealt by another @60%# every time Overcombust Order is unleashed, stackable.",
+        "P": "3",
         "SP": 0,
         "Prepare": [
             101301205
@@ -1752,6 +1614,7 @@ var _monsterskill = {
         "Key": "Skill05",
         "Name": "Detonation Order",
         "Desc": "Summons @Automaton Spider#.",
+        "P": "1 2",
         "SP": 0,
         "Summon": [
             1012020
@@ -1761,6 +1624,7 @@ var _monsterskill = {
         "Key": "Skill04",
         "Name": "Enrage Order",
         "Desc": "Has a @100%# Base Chance to ``Taunt` all targets for @2# turns.",
+        "P": "1 2",
         "SP": 0,
         "Status": [
             30020010
@@ -1770,6 +1634,7 @@ var _monsterskill = {
         "Key": "Skill02",
         "Name": "Overcombust Order",
         "Desc": "Enters the @Charge# state: DMG dealt increased by @50%# for @1# turn. The next action uses @\"Purge Order\"# on all targets.",
+        "P": "1 2",
         "SP": 0,
         "Prepare": [
             101301306
@@ -1782,6 +1647,7 @@ var _monsterskill = {
         "Key": "Skill03",
         "Name": "Purge Order",
         "Desc": "Deals <1> Physical DMG to all targets.",
+        "P": "1 2",
         "SP": 20.0,
         "Elem": "Phys",
         "Threat": true,
@@ -1789,45 +1655,22 @@ var _monsterskill = {
             4.0
         ]
     },
-    "101301307": {
-        "Key": "PassiveSkillInitiate",
-        "Name": "",
-        "Desc": "",
-        "SP": 0
-    },
     "101301301": {
         "Key": "Skill01",
         "Name": "Destruction Order",
         "Desc": "Deals <1> Physical DMG to a single target.",
+        "P": "1 2",
         "SP": 10.0,
         "Elem": "Phys",
         "DMG": [
             3.0
         ]
     },
-    "101301302": {
-        "Key": "Skill06",
-        "Name": "",
-        "Desc": "",
-        "SP": 20.0,
-        "Elem": "Phys"
-    },
-    "101301308": {
-        "Key": "PassiveSkill01",
-        "Name": "Obliteration Order",
-        "Desc": "Phase 3's Max HP changed to @1.5# times the original. \nIncreases DMG dealt by another @50%# every time Overcombust Order is unleashed, stackable.",
-        "SP": 0,
-        "Prepare": [
-            101301305
-        ],
-        "Status": [
-            210130122
-        ]
-    },
     "101302001": {
         "Key": "Skill06",
         "Name": "Felling Order",
         "Desc": "Deals <1> Physical DMG to a single target, and apply ``Bleed` 10 times, each time has a @50%# Base Chance to succeed. If the hit target is not Shielded, then a random ally of theirs suffers @\"Dismantle\"# for 1 time.\nBleed DoT: Every layer deals <2> Physical DMG, lasts @2# turns, max 10 layers.",
+        "P": "1",
         "SP": 20.0,
         "Elem": "Phys",
         "Threat": true,
@@ -1846,6 +1689,7 @@ var _monsterskill = {
         "Key": "Skill07",
         "Name": "Lock On Target",
         "Desc": "``Locks Onto` a single target. The next action on the target will cast @\"Felling Order\"#.",
+        "P": "1",
         "SP": 0,
         "Prepare": [
             101302001
@@ -1858,6 +1702,7 @@ var _monsterskill = {
         "Key": "Skill09",
         "Name": "Disintegration Order",
         "Desc": "Deals <1> Physical DMG to a single target, with a @100%# Base Chance to inflict 1 stack of ``Bleed`. \nBleed DoT: Every layer deals <2> Physical DMG, lasts @2# turns, max 10 layers.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Phys",
         "Status": [
@@ -1872,6 +1717,7 @@ var _monsterskill = {
         "Key": "Skill11",
         "Name": "Dismantle",
         "Desc": "Deals <1> Physical DMG to a single target, with a @100%# Base Chance to inflict 1 stack of ``Bleed`. \nBleed DoT: Every layer deals <2> Physical DMG, lasts @2# turns, max 10 layers.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Phys",
         "Status": [
@@ -1886,6 +1732,7 @@ var _monsterskill = {
         "Key": "Skill06",
         "Name": "Felling Order",
         "Desc": "Deals <1> Physical DMG to a single target, and apply ``Bleed` 10 times, each time has a @80%# Base Chance to succeed. If the hit target is not Shielded, then a random ally of theirs suffers @\"Dismantle\"# for 1 time.\nBleed DoT: Every layer deals <2> Physical DMG, lasts @2# turns, max 10 layers.",
+        "P": "1",
         "SP": 20.0,
         "Elem": "Phys",
         "Threat": true,
@@ -1900,36 +1747,11 @@ var _monsterskill = {
             0.05
         ]
     },
-    "101302102": {
-        "Key": "Skill07",
-        "Name": "Lock On Target",
-        "Desc": "``Locks Onto` a single target. The next action on the target will cast @\"Felling Order.\"#",
-        "SP": 0,
-        "Prepare": [
-            101302101
-        ],
-        "Status": [
-            210130201
-        ]
-    },
     "101302103": {
         "Key": "Skill09",
         "Name": "Disintegration Order",
         "Desc": "Deals <1> Physical DMG to a single target, with a @100%# Base Chance to inflict 1 stack of ``Bleed`. \nBleed DoT: Every layer deals <2> Physical DMG, lasts @2# turns, max 10 layers.",
-        "SP": 10.0,
-        "Elem": "Phys",
-        "Status": [
-            210130202
-        ],
-        "DMG": [
-            2.5,
-            0.05
-        ]
-    },
-    "101302104": {
-        "Key": "Skill11",
-        "Name": "Dismantle",
-        "Desc": "Deals <1> Physical DMG to a single target, with a @100%# Base Chance to inflict 1 stack of ``Bleed`. \nBleed DoT: Every layer deals <2> Physical DMG, lasts @2# turns, max 10 layers.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Phys",
         "Status": [
@@ -1944,6 +1766,7 @@ var _monsterskill = {
         "Key": "Skill12",
         "Name": "Targeting Order",
         "Desc": "``Locks On` to 2 targets and casts @Felling Order# on them in the next action.",
+        "P": "1",
         "SP": 0,
         "Prepare": [
             101302101
@@ -1956,6 +1779,7 @@ var _monsterskill = {
         "Key": "Skill06",
         "Name": "Felling Order",
         "Desc": "Deals <1> Physical DMG to a single target, and apply ``Bleed` 10 times, each time has a @80%# Base Chance to succeed. If the hit target is not Shielded, then a random ally of theirs suffers @\"Dismantle\"# for 1 time.\nBleed DoT: Every layer deals <2> Physical DMG, lasts @2# turns, max 10 layers.",
+        "P": "1 2 3",
         "SP": 20.0,
         "Elem": "Phys",
         "Threat": true,
@@ -1974,6 +1798,7 @@ var _monsterskill = {
         "Key": "Skill07",
         "Name": "Lock On Target",
         "Desc": "``Locks Onto` a single target. The next action on the target will cast @\"Felling Order\"#.",
+        "P": "1",
         "SP": 0,
         "Prepare": [
             101302201
@@ -1986,6 +1811,7 @@ var _monsterskill = {
         "Key": "Skill09",
         "Name": "Disintegration Order",
         "Desc": "Deals <1> Physical DMG to a single target, with a @100%# Base Chance to inflict 1 stack of ``Bleed`. \nBleed DoT: Every layer deals <2> Physical DMG, lasts @2# turns, max 10 layers.",
+        "P": "1 2 3",
         "SP": 10.0,
         "Elem": "Phys",
         "Status": [
@@ -2000,6 +1826,7 @@ var _monsterskill = {
         "Key": "Skill11",
         "Name": "Dismantle",
         "Desc": "Deals <1> Physical DMG to a single target, with a @100%# Base Chance to inflict 1 stack of ``Bleed`. \nBleed DoT: Every layer deals <2> Physical DMG, lasts @2# turns, max 10 layers.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Phys",
         "Status": [
@@ -2014,6 +1841,7 @@ var _monsterskill = {
         "Key": "Skill12",
         "Name": "Targeting Order",
         "Desc": "``Locks On` to 2 targets and casts @Felling Order# on them in the next action.",
+        "P": "3",
         "SP": 0,
         "Prepare": [
             101302201
@@ -2026,6 +1854,7 @@ var _monsterskill = {
         "Key": "Skill10",
         "Name": "Teamwork Order",
         "Desc": "``Locks Onto` 2 targets and casts @\"Felling Order\"# on them in the next action. At the same time, makes Automaton Grizzly enter the Charge state, which will cast @\"Purge Order\"# on all targets in the next action.",
+        "P": "2",
         "SP": 0,
         "Prepare": [
             101302201
@@ -2034,17 +1863,11 @@ var _monsterskill = {
             210130201
         ]
     },
-    "101302207": {
-        "Key": "Skill08",
-        "Name": "",
-        "Desc": "",
-        "SP": 10.0,
-        "Elem": "Phys"
-    },
     "101302208": {
         "Key": "PassiveSkill01",
         "Name": "Combat Speed-Up",
         "Desc": "Phase 3's Max HP is changed to @2.0# times the original. \nIncreases SPD by @60%#. Every time Targeting Order is used, increase SPD by an extra @20%#, stackable.",
+        "P": "3",
         "SP": 0,
         "Status": [
             210130221,
@@ -2055,6 +1878,7 @@ var _monsterskill = {
         "Key": "Skill06",
         "Name": "Felling Order",
         "Desc": "Deals <1> Physical DMG to a single target, and apply ``Bleed` 10 times, each time has a @50%# Base Chance to succeed. If the hit target is not Shielded, then a random ally of theirs suffers @\"Dismantle\"# for 1 time.\nBleed DoT: Every layer deals <2> Physical DMG, lasts @2# turns, max 10 layers.",
+        "P": "1 2",
         "SP": 20.0,
         "Elem": "Phys",
         "Threat": true,
@@ -2073,6 +1897,7 @@ var _monsterskill = {
         "Key": "Skill07",
         "Name": "Lock On Target",
         "Desc": "``Locks Onto` a single target. The next action on the target will cast @\"Felling Order\"#.",
+        "P": "1",
         "SP": 0,
         "Prepare": [
             101302301
@@ -2085,6 +1910,7 @@ var _monsterskill = {
         "Key": "Skill09",
         "Name": "Disintegration Order",
         "Desc": "Deals <1> Physical DMG to a single target, with a @100%# Base Chance to inflict 1 stack of ``Bleed`. \nBleed DoT: Every layer deals <2> Physical DMG, lasts @2# turns, max 10 layers.",
+        "P": "1 2",
         "SP": 10.0,
         "Elem": "Phys",
         "Status": [
@@ -2099,6 +1925,7 @@ var _monsterskill = {
         "Key": "Skill11",
         "Name": "Dismantle",
         "Desc": "Deals <1> Physical DMG to a single target, with a @100%# Base Chance to inflict 1 stack of ``Bleed`. \nBleed DoT: Every layer deals <2> Physical DMG, lasts @2# turns, max 10 layers.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Phys",
         "Status": [
@@ -2113,6 +1940,7 @@ var _monsterskill = {
         "Key": "Skill12",
         "Name": "Targeting Order",
         "Desc": "``Locks On` to 2 targets and casts @Felling Order# on them in the next action.",
+        "P": "2",
         "SP": 0,
         "Prepare": [
             101302301
@@ -2125,6 +1953,7 @@ var _monsterskill = {
         "Key": "Skill10",
         "Name": "Teamwork Order",
         "Desc": "``Locks On` to 2 targets and casts @Felling Order# on them in the next action. At the same time, makes Automaton Grizzly enter the Charge state, which will cast @Purge Order# on all targets in the next action.",
+        "P": "2",
         "SP": 0,
         "Prepare": [
             101302301
@@ -2133,27 +1962,11 @@ var _monsterskill = {
             210130201
         ]
     },
-    "101302307": {
-        "Key": "Skill08",
-        "Name": "",
-        "Desc": "",
-        "SP": 10.0,
-        "Elem": "Phys"
-    },
-    "101302308": {
-        "Key": "PassiveSkill01",
-        "Name": "Combat Speed-Up",
-        "Desc": "Phase 3's Max HP is changed to @2.0# times the original. \nIncreases SPD by @60%#. Every time Targeting Order is used, increase SPD by an extra @20%#, stackable.",
-        "SP": 0,
-        "Status": [
-            210130221,
-            210130222
-        ]
-    },
     "101401001": {
         "Key": "Skill01",
         "Name": "Banishing Punch",
         "Desc": "Deals <1> Physical DMG to a single target.",
+        "P": "1",
         "SP": 15.0,
         "Elem": "Phys",
         "DMG": [
@@ -2164,26 +1977,18 @@ var _monsterskill = {
         "Key": "Skill02",
         "Name": "Burning Beam",
         "Desc": "Deals <1> Physical DMG to a single target and delays their action by @30%#.",
+        "P": "1",
         "SP": 15.0,
         "Elem": "Phys",
         "DMG": [
             3.0
         ]
     },
-    "101401003": {
-        "Key": "Skill03",
-        "Name": "Oppressive Embrace",
-        "Desc": "@Imprisons# a single target, preventing them from taking action or being targeted. At the start of every turn, they take @50% Max HP# Physical DMG. The Imprisonment is dispelled if the Auxiliary Robot Arm Unit suffers Weakness Break.",
-        "SP": 10.0,
-        "Elem": "Phys",
-        "Status": [
-            210040204
-        ]
-    },
     "101401004": {
         "Key": "Skill04",
         "Name": "Shrewd Bombing",
         "Desc": "Deals <1> Physical DMG to all targets, with a high chance to reduce their DEF by @30%# for @2# turns, stackable.",
+        "P": "1",
         "SP": 2.0,
         "Elem": "Phys",
         "Threat": true,
@@ -2194,68 +1999,22 @@ var _monsterskill = {
             2.4
         ]
     },
-    "101401005": {
-        "Key": "Skill05",
-        "Name": "Controlled Blasting",
-        "Desc": "The Auxiliary Robot Arm Unit explodes, dealing <1> Physical DMG to a single target.",
-        "SP": 25.0,
-        "Elem": "Phys",
-        "DMG": [
-            15.0
-        ]
-    },
-    "101401006": {
-        "Key": "Skill06",
-        "Name": "Overload Warning",
-        "Desc": "Auxiliary Robot Arm Unit enters @Overload Countdown#, causing the next action to cast @Controlled Blasting#.",
-        "SP": 0,
-        "Elem": "Phys",
-        "Prepare": [
-            101401005
-        ],
-        "Status": [
-            210120401
-        ]
-    },
     "101401007": {
         "Key": "Skill07",
         "Name": "Boost Deployment",
         "Desc": "Summons @Auxiliary Robot Arm Unit#.",
+        "P": "1",
         "SP": 0,
         "Elem": "Phys",
         "Summon": [
             1012040
         ]
     },
-    "101401008": {
-        "Key": "Skill08",
-        "Name": "",
-        "Desc": "",
-        "SP": 0,
-        "Elem": "Phys"
-    },
-    "101401009": {
-        "Key": "PassiveSkill02",
-        "Name": "",
-        "Desc": "",
-        "SP": 0
-    },
-    "101401010": {
-        "Key": "PassiveSkill04",
-        "Name": "",
-        "Desc": "",
-        "SP": 0
-    },
-    "101401011": {
-        "Key": "PassiveSkill05",
-        "Name": "",
-        "Desc": "",
-        "SP": 0
-    },
     "101401101": {
         "Key": "Skill01",
         "Name": "Banishing Punch",
         "Desc": "Deals <1> Physical DMG to a single target.",
+        "P": "1 2 3",
         "SP": 15.0,
         "Elem": "Phys",
         "DMG": [
@@ -2266,26 +2025,18 @@ var _monsterskill = {
         "Key": "Skill02",
         "Name": "Burning Beam",
         "Desc": "Deals <1> Physical DMG to a single target and delays their action by @50%#.",
+        "P": "1 2 3",
         "SP": 15.0,
         "Elem": "Phys",
         "DMG": [
             3.0
         ]
     },
-    "101401103": {
-        "Key": "Skill03",
-        "Name": "Oppressive Embrace",
-        "Desc": "@Imprisons# a single target, preventing them from taking action or being targeted. At the start of every turn, they take @50% Max HP# Physical DMG. The Imprisonment is dispelled if the Auxiliary Robot Arm Unit suffers Weakness Break.",
-        "SP": 10.0,
-        "Elem": "Phys",
-        "Status": [
-            210040113
-        ]
-    },
     "101401104": {
         "Key": "Skill04",
         "Name": "Oversaturated Bombardment",
         "Desc": "Deals <1> Physical DMG to all targets, with a high chance to reduce their DEF by @20%# for @3# turns, stackable.",
+        "P": "2 3",
         "SP": 2.0,
         "Elem": "Phys",
         "Threat": true,
@@ -2296,71 +2047,28 @@ var _monsterskill = {
             1.8
         ]
     },
-    "101401105": {
-        "Key": "Skill05",
-        "Name": "Controlled Blasting",
-        "Desc": "The Auxiliary Robot Arm Unit explodes, dealing <1> Physical DMG to a single target.",
-        "SP": 25.0,
-        "Elem": "Phys",
-        "DMG": [
-            15.0
-        ]
-    },
-    "101401106": {
-        "Key": "Skill06",
-        "Name": "Overload Warning",
-        "Desc": "Auxiliary Robot Arm Unit enters @Overload Countdown#, causing the next action to cast @Controlled Blasting#.",
-        "SP": 0,
-        "Prepare": [
-            101401105
-        ],
-        "Status": [
-            210120411
-        ]
-    },
     "101401107": {
         "Key": "Skill07",
         "Name": "Boost Deployment",
         "Desc": "Summons @Auxiliary Robot Arm Unit#.",
+        "P": "3",
         "SP": 0,
         "Summon": [
             1012041
         ]
     },
-    "101401108": {
-        "Key": "Skill08",
-        "Name": "",
-        "Desc": "",
-        "SP": 0
-    },
-    "101401109": {
-        "Key": "PassiveSkill02",
-        "Name": "",
-        "Desc": "",
-        "SP": 0
-    },
-    "101401110": {
-        "Key": "PassiveSkill04",
-        "Name": "",
-        "Desc": "",
-        "SP": 0
-    },
-    "101401111": {
-        "Key": "PassiveSkill05",
-        "Name": "",
-        "Desc": "",
-        "SP": 0
-    },
     "101401112": {
         "Key": "Skill09",
         "Name": "Power Amplification",
         "Desc": "Slightly increases the DMG dealt by all friendly units by @15%#. This effect is stackable.",
+        "P": "1 2",
         "SP": 0
     },
     "101401113": {
         "Key": "Skill10",
         "Name": "Emergency Support",
         "Desc": "Summons @Automaton Beetle# and @Automaton Hound# at random.",
+        "P": "1",
         "SP": 0,
         "Summon": [
             1012011,
@@ -2371,6 +2079,7 @@ var _monsterskill = {
         "Key": "Skill11",
         "Name": "Tactical Support",
         "Desc": "Summons @Automaton Direwolf#.",
+        "P": "2",
         "SP": 0,
         "Summon": [
             101302002
@@ -2380,6 +2089,7 @@ var _monsterskill = {
         "Key": "Skill01",
         "Name": "Banishing Punch",
         "Desc": "Deals <1> Physical DMG to a single target.",
+        "P": "1 2 3",
         "SP": 15.0,
         "Elem": "Phys",
         "DMG": [
@@ -2390,26 +2100,18 @@ var _monsterskill = {
         "Key": "Skill02",
         "Name": "Burning Beam",
         "Desc": "Deals <1> Physical DMG to a single target and delays their action by @50%#.",
+        "P": "1 2 3",
         "SP": 15.0,
         "Elem": "Phys",
         "DMG": [
             3.0
         ]
     },
-    "101401203": {
-        "Key": "Skill03",
-        "Name": "Oppressive Embrace",
-        "Desc": "@Imprisons# a single target, preventing them from taking action or being targeted. At the start of every turn, they take @50% Max HP# Physical DMG. The Imprisonment is dispelled if the Auxiliary Robot Arm Unit suffers Weakness Break.",
-        "SP": 10.0,
-        "Elem": "Phys",
-        "Status": [
-            210040113
-        ]
-    },
     "101401204": {
         "Key": "Skill04",
         "Name": "Oversaturated Bombardment",
         "Desc": "Deals <1> Physical DMG to all targets, with a high chance to reduce their DEF by @20%# for @3# turns, stackable.",
+        "P": "2 3",
         "SP": 2.0,
         "Elem": "Phys",
         "Threat": true,
@@ -2420,71 +2122,28 @@ var _monsterskill = {
             1.8
         ]
     },
-    "101401205": {
-        "Key": "Skill05",
-        "Name": "Controlled Blasting",
-        "Desc": "The Auxiliary Robot Arm Unit explodes, dealing <1> Physical DMG to a single target.",
-        "SP": 25.0,
-        "Elem": "Phys",
-        "DMG": [
-            15.0
-        ]
-    },
-    "101401206": {
-        "Key": "Skill06",
-        "Name": "Overload Warning",
-        "Desc": "Auxiliary Robot Arm Unit enters @Overload Countdown#, causing the next action to cast @Controlled Blasting#.",
-        "SP": 0,
-        "Prepare": [
-            101401105
-        ],
-        "Status": [
-            210120411
-        ]
-    },
     "101401207": {
         "Key": "Skill07",
         "Name": "Boost Deployment",
         "Desc": "Summons @Auxiliary Robot Arm Unit#.",
+        "P": "3",
         "SP": 0,
         "Summon": [
             1012041
         ]
     },
-    "101401208": {
-        "Key": "Skill08",
-        "Name": "",
-        "Desc": "",
-        "SP": 0
-    },
-    "101401209": {
-        "Key": "PassiveSkill02",
-        "Name": "",
-        "Desc": "Phase 3's Max HP changed to @1.66# times the original.",
-        "SP": 0
-    },
-    "101401210": {
-        "Key": "PassiveSkill04",
-        "Name": "",
-        "Desc": "",
-        "SP": 0
-    },
-    "101401211": {
-        "Key": "PassiveSkill05",
-        "Name": "",
-        "Desc": "",
-        "SP": 0
-    },
     "101401212": {
         "Key": "Skill09",
         "Name": "Power Amplification",
         "Desc": "Slightly increases the DMG dealt by all friendly units by @15%#. This effect is stackable.\nPhase 3's Max HP changed to @1.66# times the original.",
+        "P": "1 2 3",
         "SP": 0
     },
     "101401213": {
         "Key": "Skill10",
         "Name": "Emergency Support",
         "Desc": "Summons @Automaton Beetle# and @Automaton Hound# at random.",
+        "P": "1",
         "SP": 0,
         "Summon": [
             1012011,
@@ -2495,6 +2154,7 @@ var _monsterskill = {
         "Key": "Skill11",
         "Name": "Tactical Support",
         "Desc": "Summons @Automaton Direwolf#.",
+        "P": "2",
         "SP": 0,
         "Summon": [
             101302002
@@ -2504,6 +2164,7 @@ var _monsterskill = {
         "Key": "Skill01",
         "Name": "Frost Crush",
         "Desc": "Deals <1> Ice DMG to a single target and delays their action by @50%#.",
+        "P": "1",
         "SP": 15.0,
         "Elem": "Ice",
         "DMG": [
@@ -2514,6 +2175,7 @@ var _monsterskill = {
         "Key": "Skill01",
         "Name": "Scorching Crush",
         "Desc": "Deals <1> Fire DMG to a single target, with a @100%# Base Chance to ``Burn` the target.\nBurn DoT: <2> Fire DMG, lasts @3# turns.",
+        "P": "1",
         "SP": 15.0,
         "Elem": "Fire",
         "Status": [
@@ -2528,6 +2190,7 @@ var _monsterskill = {
         "Key": "Skill06",
         "Name": "Crimson Blade",
         "Desc": "Deals <1> Fire DMG to a single target, with a @100%# Base Chance to ``Burn` the target.\nBurn DoT: <2> Fire DMG, lasts @3# turns.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Fire",
         "Status": [
@@ -2542,6 +2205,7 @@ var _monsterskill = {
         "Key": "Skill07",
         "Name": "Combustion Slash",
         "Desc": "Deals <1> Fire DMG to a single target and <2> Fire DMG to adjacent units. This attack prioritizes targets afflicted with Burn.",
+        "P": "1",
         "SP": 15.0,
         "Elem": "Fire",
         "DMG": [
@@ -2553,6 +2217,7 @@ var _monsterskill = {
         "Key": "PassiveSkillInitiate",
         "Name": "Melt",
         "Desc": "After attacking a Burned target, receives @6%# DMG increase for @3# turns. Max @5# stacks.",
+        "P": "1",
         "SP": 0,
         "Status": [
             210230101
@@ -2562,6 +2227,7 @@ var _monsterskill = {
         "Key": "Skill01",
         "Name": "High-Temperature Operation",
         "Desc": "Increases ATK by @20%# and increases SPD by @100#. This buff is dispelled upon Weakness Break.",
+        "P": "1",
         "SP": 0,
         "Status": [
             210230102
@@ -2571,6 +2237,7 @@ var _monsterskill = {
         "Key": "Skill02",
         "Name": "Dancing Cinders",
         "Desc": "Deals <1> Fire DMG to all targets. Targets suffering from Burn are dealt an extra <2> Fire DMG and have Burn removed.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Fire",
         "Threat": true,
@@ -2583,6 +2250,7 @@ var _monsterskill = {
         "Key": "Skill06",
         "Name": "Crimson Blade",
         "Desc": "Deals <1> Fire DMG to a single target, with a @100%# Base Chance to ``Burn` the target.\nBurn DoT: <2> Fire DMG, lasts @3# turns.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Fire",
         "Status": [
@@ -2597,6 +2265,7 @@ var _monsterskill = {
         "Key": "Skill07",
         "Name": "Combustion Slash",
         "Desc": "Deals <1> Fire DMG to a single target and <2> Fire DMG to adjacent units. This attack prioritizes targets afflicted with Burn.",
+        "P": "1",
         "SP": 15.0,
         "Elem": "Fire",
         "DMG": [
@@ -2608,6 +2277,7 @@ var _monsterskill = {
         "Key": "PassiveSkillInitiate",
         "Name": "Melt",
         "Desc": "After attacking a Burned target, receives @6%# DMG increase for @3# turns. Max @5# stacks.",
+        "P": "1",
         "SP": 0,
         "Status": [
             210230101
@@ -2617,6 +2287,7 @@ var _monsterskill = {
         "Key": "Skill01",
         "Name": "High-Temperature Operation",
         "Desc": "Increases ATK by @20%# and increases SPD by @100#. This buff is dispelled upon Weakness Break.",
+        "P": "1",
         "SP": 0,
         "Status": [
             210230102
@@ -2626,6 +2297,7 @@ var _monsterskill = {
         "Key": "Skill02",
         "Name": "Dancing Cinders",
         "Desc": "Deals <1> Fire DMG to all targets. Targets suffering from Burn are dealt an extra <2> Fire DMG and have Burn removed.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Fire",
         "Threat": true,
@@ -2638,6 +2310,7 @@ var _monsterskill = {
         "Key": "Skill08",
         "Name": "Scorching Burst",
         "Desc": "Deals <1> Fire DMG to all targets. Burned target will explode, subsequently dealing <2> Fire DMG to the Burned target and <3> Fire DMG to adjacent units. The central unit's Burn status will be removed.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Fire",
         "Threat": true,
@@ -2651,6 +2324,7 @@ var _monsterskill = {
         "Key": "Skill09",
         "Name": "Augury of Fireburst",
         "Desc": "The next action uses @Scorching Burst#.",
+        "P": "1",
         "SP": 0,
         "Prepare": [
             102301106
@@ -2660,6 +2334,7 @@ var _monsterskill = {
         "Key": "Skill01",
         "Name": "Ice Wheel Fist",
         "Desc": "Deals <1> Ice DMG to a single target.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Ice",
         "DMG": [
@@ -2670,6 +2345,7 @@ var _monsterskill = {
         "Key": "Skill05",
         "Name": "Summon Otherling",
         "Desc": "Summons @2# @Everwinter Shadewalkers#.",
+        "P": "1",
         "SP": 0,
         "Summon": [
             102201002
@@ -2679,6 +2355,7 @@ var _monsterskill = {
         "Key": "Skill06",
         "Name": "Frozen Storm",
         "Desc": "Deals <1> Ice DMG to all targets, with a @100%# Base Chance to @Deep Freeze# the targets.\nDeep Freeze: SPD @-12%#, Ice DMG RES @-20%#, max @3# stacks, lasts forever.",
+        "P": "1",
         "SP": 5.0,
         "Elem": "Ice",
         "Status": [
@@ -2692,26 +2369,17 @@ var _monsterskill = {
         "Key": "Skill07",
         "Name": "Devour Otherling",
         "Desc": "Devours 1 Everwinter Shadewalker to increase ATK by @50%# and ``Locks Onto` a single target. \nIf there are no Everwinter Shadewalkers on the field, DEF is decreased by @50%#.",
+        "P": "1",
         "SP": 0,
         "Status": [
             210230208
-        ]
-    },
-    "102302008": {
-        "Key": "Skill08",
-        "Name": "Devour Otherling",
-        "Desc": "Devours 1 Everwinter Shadewalker to increase ATK by @50%# and ``Locks Onto` a single target. \nIf there are no Everwinter Shadewalkers on the field, DEF is decreased by @50%#.",
-        "SP": 0,
-        "Status": [
-            210230208,
-            210230207,
-            210230203
         ]
     },
     "102302009": {
         "Key": "Skill09",
         "Name": "Ice Wheel Crusher",
         "Desc": "Deals <1> Ice DMG to a single target, with a @500%# Base Chance to @Deep Freeze# the target.\nDeep Freeze: SPD @-12%#, Ice DMG RES @-20%#, max @3# stacks, lasts forever.",
+        "P": "1",
         "SP": 20.0,
         "Elem": "Ice",
         "Threat": true,
@@ -2722,16 +2390,11 @@ var _monsterskill = {
             5.0
         ]
     },
-    "102302010": {
-        "Key": "PassiveSkill01",
-        "Name": "",
-        "Desc": "",
-        "SP": 0
-    },
     "102302101": {
         "Key": "Skill01",
         "Name": "Ice Wheel Fist",
         "Desc": "Deals <1> Ice DMG to a single target.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Ice",
         "DMG": [
@@ -2742,6 +2405,7 @@ var _monsterskill = {
         "Key": "Skill05",
         "Name": "Summon Otherling",
         "Desc": "Summons @4# Everwinter Shadewalkers.",
+        "P": "1",
         "SP": 0,
         "Summon": [
             102201002
@@ -2751,6 +2415,7 @@ var _monsterskill = {
         "Key": "Skill06",
         "Name": "Frozen Storm",
         "Desc": "Deals <1> Ice DMG to all targets, with a @100%# Base Chance to @Deep Freeze# the targets.\nDeep Freeze: SPD @-12%#, Ice DMG RES @-20%#, max @3# stacks, lasts forever.",
+        "P": "1",
         "SP": 5.0,
         "Elem": "Ice",
         "Status": [
@@ -2760,41 +2425,11 @@ var _monsterskill = {
             1.0
         ]
     },
-    "102302107": {
-        "Key": "Skill07",
-        "Name": "Devour Otherling",
-        "Desc": "Deals Ice DMG to a single target, with a high chance to Deep Freeze the target.",
-        "SP": 0
-    },
-    "102302108": {
-        "Key": "Skill08",
-        "Name": "Devour Otherling",
-        "Desc": "",
-        "SP": 0
-    },
-    "102302109": {
-        "Key": "Skill09",
-        "Name": "Ice Wheel Crusher",
-        "Desc": "Deals <1> Ice DMG to a single target, with a @500%# Base Chance to @Deep Freeze# the target.\nDeep Freeze: SPD @-12%#, Ice DMG RES @-20%#, max @3# stacks, lasts forever.",
-        "SP": 20.0,
-        "Elem": "Ice",
-        "Status": [
-            210230202
-        ],
-        "DMG": [
-            5.0
-        ]
-    },
-    "102302112": {
-        "Key": "PassiveSkill01",
-        "Name": "",
-        "Desc": "",
-        "SP": 0
-    },
     "102302110": {
         "Key": "Skill10",
         "Name": "Devour Otherling",
         "Desc": "Devouring Everwinter Shadewalkers increases ATK and unleashes Blazing Freeze in the next action. The more Everwinter Shadewalkers devoured, the more times Blazing Freeze will be used in the next action. If there are no Everwinter Shadewalkers on the field, DEF is decreased.",
+        "P": "1",
         "SP": 0,
         "Prepare": [
             102302111
@@ -2808,6 +2443,7 @@ var _monsterskill = {
         "Key": "Skill11",
         "Name": "Blazing Freeze",
         "Desc": "According to the number of Everwinter Shadewalkers devoured, deal @100%##@300%##@400%##<1> Ice DMG to all targets.\nHas a @100%# Base Chance to @Deep Freeze# the targets.\nDeep Freeze: SPD @-12%#, Ice DMG RES @-20%#, max @3# stacks, lasts forever.",
+        "P": "1",
         "SP": 5.0,
         "Elem": "Ice",
         "Threat": true,
@@ -2822,6 +2458,7 @@ var _monsterskill = {
         "Key": "Skill01",
         "Name": "Cloud Edge",
         "Desc": "Deals <1> Wind DMG to a single target, with a @100%# Base Chance to increase the target's DMG taken by @25%# for @2# turns.",
+        "P": "1",
         "SP": 15.0,
         "Elem": "Wind",
         "Status": [
@@ -2831,29 +2468,11 @@ var _monsterskill = {
             2.5
         ]
     },
-    "200201002": {
-        "Key": "Skill02",
-        "Name": "",
-        "Desc": "",
-        "SP": 0
-    },
-    "200201003": {
-        "Key": "PassiveSkill01",
-        "Name": "",
-        "Desc": "",
-        "SP": 0
-    },
-    "200201004": {
-        "Key": "Skill03",
-        "Name": "",
-        "Desc": "",
-        "SP": 15.0,
-        "Elem": "Phys"
-    },
     "200203001": {
         "Key": "Skill01",
         "Name": "Sawing Evil",
         "Desc": "Deals <1> Physical DMG to a single target and has a @35%# Base Chance to inflict @Reverberation#, lasting @2# turns. \nAfter targets afflicted with Reverberation receive an attack, enters @Strong Reverberation#, then dispel Reverberation. \nStrong Reverberation delays action by @70%#, and renders the character unable to act, lasting @1# turn.",
+        "P": "1",
         "SP": 15.0,
         "Elem": "Phys",
         "Status": [
@@ -2868,6 +2487,7 @@ var _monsterskill = {
         "Key": "Skill01",
         "Name": "Thunderflash",
         "Desc": "Deals <1> Lightning DMG to a single target, with a @100%# Base Chance to ``Shock` the target.\nShock DoT: <2> Lightning DMG, lasts @2# turns, max @1# stack.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Elec",
         "Status": [
@@ -2882,6 +2502,7 @@ var _monsterskill = {
         "Key": "Skill01",
         "Name": "Windpath",
         "Desc": "Deals <1> Wind DMG to a single target, with a @100%# Base Chance to inflict ``Wind Shear`.\nWind Shear DoT: <2> Lightning DMG, lasts @2# turns, max @5# stacks.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Wind",
         "Status": [
@@ -2896,6 +2517,7 @@ var _monsterskill = {
         "Key": "Skill01",
         "Name": "Callous Tailwind",
         "Desc": "Deals <1> Wind DMG to a single target, with a @100%# Base Chance to inflict @2# stacks of ``Wind Shear`.\nWind Shear DoT: <2> Wind DMG, lasts @3# turns, max @5# stacks.",
+        "P": "1",
         "SP": 15.0,
         "Elem": "Wind",
         "Status": [
@@ -2910,30 +2532,18 @@ var _monsterskill = {
         "Key": "PassiveSkill01",
         "Name": "Rejuvenate",
         "Desc": "Upon receiving a killing blow, restores @50% Max HP# and recieve @50%# SPD increase. This effect can only trigger 1 time per battle.",
+        "P": "1",
         "SP": 0,
         "Status": [
             220220101,
             220220102
         ]
     },
-    "202201003": {
-        "Key": "Skill02",
-        "Name": "Callous Tailwind",
-        "Desc": "Deals <1> Wind DMG to a single target, with a @100%# Base Chance to inflict @2# stacks of ``Wind Shear`.\nWind Shear DoT: <2> Wind DMG, lasts @3# turns, max @5# stacks.",
-        "SP": 15.0,
-        "Elem": "Wind",
-        "Status": [
-            30020003
-        ],
-        "DMG": [
-            2.0,
-            0.5
-        ]
-    },
     "202202001": {
         "Key": "Skill01",
         "Name": "Seeding Core",
         "Desc": "Inflicts a single target with @Spur of Thunderwoe#.",
+        "P": "1",
         "SP": 0,
         "Status": [
             220220203
@@ -2943,6 +2553,7 @@ var _monsterskill = {
         "Key": "Skill02",
         "Name": "Thundering Reign",
         "Desc": "Deals <1> Lightning DMG to a single target.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Elec",
         "DMG": [
@@ -2953,6 +2564,7 @@ var _monsterskill = {
         "Key": "PassiveSkill01",
         "Name": "Core Rupture",
         "Desc": "Upon receiving a killing blow, deals <1> Lightning DMG to any targets that were inflicted with Spur of Thunderwoe by them. Afterward, Spur of Thunderwoe on these targets will be removed.",
+        "P": "1",
         "SP": 15.0,
         "Elem": "Elec",
         "Status": [
@@ -2966,6 +2578,7 @@ var _monsterskill = {
         "Key": "Skill01",
         "Name": "Sawing Evil: Chop",
         "Desc": "Deals <1> Wind DMG to a single target.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Wind",
         "DMG": [
@@ -2976,6 +2589,7 @@ var _monsterskill = {
         "Key": "Skill02",
         "Name": "Sawing Evil: Sever",
         "Desc": "Deals <1> Wind DMG to a single target.",
+        "P": "1",
         "SP": 20.0,
         "Elem": "Wind",
         "DMG": [
@@ -2986,6 +2600,7 @@ var _monsterskill = {
         "Key": "SkillP01",
         "Name": "Maddened",
         "Desc": "Enters the @Maddening# state at the start of battle. While in the Maddening state, uses Sawing Evil: Sever.",
+        "P": "1",
         "SP": 0,
         "Status": [
             220221101
@@ -2995,6 +2610,7 @@ var _monsterskill = {
         "Key": "Skill01",
         "Name": "Thunder-Shock",
         "Desc": "Deals <1> Lightning DMG to a single target.",
+        "P": "1",
         "SP": 15.0,
         "Elem": "Elec",
         "DMG": [
@@ -3005,6 +2621,7 @@ var _monsterskill = {
         "Key": "Skill02",
         "Name": "Punishing Bolts",
         "Desc": "Deals <1> Lightning DMG to a single target and units adjacent to the target.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Elec",
         "DMG": [
@@ -3015,6 +2632,7 @@ var _monsterskill = {
         "Key": "Skill03",
         "Name": "Thudding Calamity",
         "Desc": "Deals <1> Lightning DMG to a single target.",
+        "P": "1",
         "SP": 20.0,
         "Elem": "Elec",
         "Threat": true,
@@ -3026,6 +2644,7 @@ var _monsterskill = {
         "Key": "Skill04",
         "Name": "Mara-Summon",
         "Desc": "Consumes @10% Max HP# to summon 2 @Mara-Struck Soldiers#",
+        "P": "1",
         "SP": 0,
         "Summon": [
             2022010
@@ -3035,6 +2654,7 @@ var _monsterskill = {
         "Key": "SkillP01",
         "Name": "Vigor Draining",
         "Desc": "When there are other friendly units with @Rebirth# on the field, they have @Draining Hit#.\n\nDraining Hit:\nThunder-Shock restores @2.5% Max HP#\nPunishing Bolts restores @7.5% Max HP#\nThudding Calamity restores @20% Max HP#",
+        "P": "1",
         "SP": 0,
         "Status": [
             220220101,
@@ -3045,6 +2665,7 @@ var _monsterskill = {
         "Key": "Skill01",
         "Name": "Lion's Roar",
         "Desc": "Deals <1> Fire DMG to a single target, with a @100%# Base Chance to ``Weaken` them.\nWeaken: DMG dealt decreases by @30%#, lasts @2# turns.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Fire",
         "Status": [
@@ -3058,6 +2679,7 @@ var _monsterskill = {
         "Key": "Skill01",
         "Name": "Dense Fog",
         "Desc": "Deals <1> Imaginary DMG to a single target, with a @100%# Base Chance to reduce the target's SPD by @25%#, lasting @2# turns.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Imaginary",
         "Status": [
@@ -3071,6 +2693,7 @@ var _monsterskill = {
         "Key": "Skill01",
         "Name": "Nightly Luminosity",
         "Desc": "Deals <1> Fire DMG to all targets.\nIf there are 3~4 alive characters, randomly choose a maximum of 2 characters whose DEF is not reduced by itself, and tries with a @80%# Base Chance to reduce their DEF by @30%#, lasting @2# turns.\nIf there are 1~2 alive characters, randomly choose 1 character, and tries with a @80%# Base Chance to reduce their DEF by @30%#, lasting @2# turns.",
+        "P": "1",
         "SP": 5.0,
         "Elem": "Fire",
         "Status": [
@@ -3084,6 +2707,7 @@ var _monsterskill = {
         "Key": "SkillP01",
         "Name": "Candle Flame",
         "Desc": "When receiving a killing blow: Deal @40% Self Max HP# Fire DMG and @1.0# Fire Toughness DMG to all friendly units, with a @100%# Base Chance to reduce their DEF by @30%# for @2# turns.",
+        "P": "1",
         "SP": 5.0,
         "Elem": "Fire",
         "Status": [
@@ -3094,6 +2718,7 @@ var _monsterskill = {
         "Key": "Skill01",
         "Name": "Dread",
         "Desc": "Increases Sanction Rate level by @33%# and deals <1> Imaginary DMG to all targets.\nHas a @60%# Base Chance to ``Weaken` them.\nWeaken: DMG dealt decreases by @20%#, lasts @2# turns.",
+        "P": "1",
         "SP": 5.0,
         "Elem": "Imaginary",
         "Status": [
@@ -3107,6 +2732,7 @@ var _monsterskill = {
         "Key": "Skill02",
         "Name": "Restraint",
         "Desc": "Deals <1> Imaginary DMG to a single target.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Imaginary",
         "DMG": [
@@ -3117,6 +2743,7 @@ var _monsterskill = {
         "Key": "Skill03",
         "Name": "Enchainment",
         "Desc": "Deals <1> Imaginary DMG to a single target, with a @100%# Base Chance of inflicting ``Imprisonment` for @1# turn.\nImprisonment: Cannot take action, action delayed by @50%#.",
+        "P": "1",
         "SP": 15.0,
         "Elem": "Imaginary",
         "Threat": true,
@@ -3128,6 +2755,7 @@ var _monsterskill = {
         "Key": "SkillP01",
         "Name": "Farewell Etiquette",
         "Desc": "The Sanction Rate level increases by @33%# when your team uses Skills or Ultimates. \nWhen the Sanction Rate is full, enters Sanction mode, SPD increased by @30#, starts using @Restraint# and @Enchainment#, and summons @2# Entranced Ingenium: Illumination Dragonfish.",
+        "P": "1",
         "SP": 0,
         "Prepare": [
             201301003,
@@ -3144,6 +2772,7 @@ var _monsterskill = {
         "Key": "Skill01",
         "Name": "Adjudicate",
         "Desc": "Deals <1> Physical DMG to a single target.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Phys",
         "DMG": [
@@ -3154,6 +2783,7 @@ var _monsterskill = {
         "Key": "Skill02",
         "Name": "Subdue",
         "Desc": "Deals <1> Physical DMG to a single target and has a @70%# Base Chance to inflict @Reverberation#, lasting @2# turns. \nAfter targets afflicted with Reverberation receive an attack, enters @Strong Reverberation#, then dispel Reverberation. \nStrong Reverberation delays action by @70%#, and renders the character unable to act, lasting @1# turn.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Phys",
         "Status": [
@@ -3168,6 +2798,7 @@ var _monsterskill = {
         "Key": "Skill03",
         "Name": "Revert Yin and Yang",
         "Desc": "Deals <1> Physical DMG to all targets.\nIf there are at least 3 characters not Reverberated, then pick 2 such characters and inflict @Reverberation# with a @35%# Base Chance, lasting @2# turns.\nIf there are at most 2 characters not Reverberated, then pick 1 such character and inflict @Reverberation# with a @35%# Base Chance, lasting @2# turns.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Phys",
         "Status": [
@@ -3182,6 +2813,7 @@ var _monsterskill = {
         "Key": "SkillP01",
         "Name": "Soul Warrant",
         "Desc": "When there are targets afflicted with @Strong Reverberation# on the field, lock on to those targets and during the next action, use @Heaven's Fall on them#",
+        "P": "1",
         "SP": 0,
         "Elem": "Phys",
         "Status": [
@@ -3195,6 +2827,7 @@ var _monsterskill = {
         "Key": "Skill01",
         "Name": "Midnight Tumult",
         "Desc": "Deals <1> Lightning DMG to a single target, with a @100%# Base Chance to ``Shock` the target.\nShock DoT: <2> Lightning DMG, lasts @3# turns, max @1# stack.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Elec",
         "Status": [
@@ -3209,6 +2842,7 @@ var _monsterskill = {
         "Key": "Skill02",
         "Name": "Caressing Moonlight",
         "Desc": "Deals <1> Lightning DMG to a single target and <2> Lightning DMG to adjacent units. \nIf the target is Shocked, inflicts ``Shock` on the adjacent units.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Elec",
         "Status": [
@@ -3223,6 +2857,7 @@ var _monsterskill = {
         "Key": "Skill03",
         "Name": "Silent and Sharp Mockery",
         "Desc": "Deals <1> Lightning DMG to all targets.",
+        "P": "1",
         "SP": 15.0,
         "Elem": "Elec",
         "DMG": [
@@ -3233,6 +2868,7 @@ var _monsterskill = {
         "Key": "Skill05",
         "Name": "Spirit Whisper",
         "Desc": "Has a @120%# Base Chance of @Dominating# a single target for @3# turns, making them attack a random ally of theirs.",
+        "P": "1",
         "SP": 15.0,
         "Threat": true,
         "Status": [
@@ -3243,6 +2879,7 @@ var _monsterskill = {
         "Key": "Skill04",
         "Name": "Tremble",
         "Desc": "If the target is currently Shocked, directly causes Shock DMG 1 time.",
+        "P": "1",
         "SP": 0,
         "Status": [
             30020004
@@ -3252,6 +2889,7 @@ var _monsterskill = {
         "Key": "Skill06",
         "Name": "Cruelty",
         "Desc": "When friendly units (apart from Kafka) or Dominated targets deal DMG to Shocked targets, deal an extra <1> Lightning DMG. This can only be triggered 1 time per turn.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Elec",
         "DMG": [
@@ -3262,6 +2900,7 @@ var _monsterskill = {
         "Key": "Skill01",
         "Name": "Midnight Tumult",
         "Desc": "Deals <1> Lightning DMG to a single target, with a @100%# Base Chance to ``Shock` the target.\nShock DoT: <2> Lightning DMG, lasts @3# turns, max @1# stack.",
+        "P": "1 2",
         "SP": 10.0,
         "Elem": "Elec",
         "Status": [
@@ -3276,6 +2915,7 @@ var _monsterskill = {
         "Key": "Skill02",
         "Name": "Caressing Moonlight",
         "Desc": "Deals <1> Lightning DMG to a single target and <2> Lightning DMG to adjacent units. \nIf the target is Shocked, inflicts ``Shock` on the adjacent units.",
+        "P": "1 2 3",
         "SP": 10.0,
         "Elem": "Elec",
         "Status": [
@@ -3290,6 +2930,7 @@ var _monsterskill = {
         "Key": "Skill03",
         "Name": "Silent and Sharp Mockery",
         "Desc": "Deals <1> Lightning DMG to all targets.",
+        "P": "1 2 3",
         "SP": 15.0,
         "Elem": "Elec",
         "DMG": [
@@ -3300,6 +2941,7 @@ var _monsterskill = {
         "Key": "Skill05",
         "Name": "Spirit Whisper",
         "Desc": "Has a @120%# Base Chance of @Dominating# a single target for @3# turns, making them attack a random ally of theirs.",
+        "P": "1",
         "SP": 15.0,
         "Threat": true,
         "Status": [
@@ -3310,6 +2952,7 @@ var _monsterskill = {
         "Key": "Skill04",
         "Name": "Seething Whisper of the Fallen",
         "Desc": "Deals <1> Lightning DMG to a single target, with a @100%# Base Chance to ``Shock` the target. At the same time, deals <2> Lightning DMG to all other Shocked targets.\nShock DoT: <3> Lightning DMG, lasts @3# turns, max @1# stack.",
+        "P": "3",
         "SP": 10.0,
         "Elem": "Elec",
         "Status": [
@@ -3325,6 +2968,7 @@ var _monsterskill = {
         "Key": "Skill07",
         "Name": "Psychological Suggestion",
         "Desc": "Has a @120%# Base Chance to apply @Psychological Suggestion# to multiple targets, lasting @3# turns. \nAdds @Revelation# onto the action bar. The next time Revelation takes action, any targets with @Psychological Suggestion# will become Dominated.",
+        "P": "2 3",
         "SP": 0,
         "Threat": true,
         "Status": [
@@ -3336,6 +2980,7 @@ var _monsterskill = {
         "Key": "PassiveSkill01",
         "Name": "Tremble",
         "Desc": "If the target is currently Shocked, directly cause Shock DMG 1 time.",
+        "P": "1 2 3",
         "SP": 0,
         "Status": [
             30020004
@@ -3345,6 +2990,7 @@ var _monsterskill = {
         "Key": "Skill06",
         "Name": "Cruelty",
         "Desc": "When friendly units (apart from Kafka) or Dominated targets deal DMG to Shocked targets, deal an extra <1> Lightning DMG. This can only be triggered 1 time per turn.",
+        "P": "1 2 3",
         "SP": 10.0,
         "Elem": "Elec",
         "DMG": [
@@ -3355,6 +3001,7 @@ var _monsterskill = {
         "Key": "PassiveSkill02",
         "Name": "Griever",
         "Desc": "Every time a target triggers their own Shock state's self DoT, DMG dealt by Kafka increases by @2%#, stackable.",
+        "P": "1 2 3",
         "SP": 0,
         "Status": [
             220040111
@@ -3364,6 +3011,7 @@ var _monsterskill = {
         "Key": "Skill01",
         "Name": "Midnight Tumult",
         "Desc": "Deals <1> Lightning DMG to a single target, with a @100%# Base Chance to ``Shock` the target.\nShock DoT: <2> Lightning DMG, lasts @3# turns, max @1# stack.",
+        "P": "1 2",
         "SP": 10.0,
         "Elem": "Elec",
         "Status": [
@@ -3378,6 +3026,7 @@ var _monsterskill = {
         "Key": "Skill02",
         "Name": "Caressing Moonlight",
         "Desc": "Deals <1> Lightning DMG to a single target and <2> Lightning DMG to adjacent units. \nIf the target is Shocked, inflicts ``Shock` on the adjacent units.",
+        "P": "1 2 3",
         "SP": 10.0,
         "Elem": "Elec",
         "Status": [
@@ -3392,6 +3041,7 @@ var _monsterskill = {
         "Key": "Skill03",
         "Name": "Silent and Sharp Mockery",
         "Desc": "Deals <1> Lightning DMG to all targets.",
+        "P": "1 2 3",
         "SP": 15.0,
         "Elem": "Elec",
         "DMG": [
@@ -3402,6 +3052,7 @@ var _monsterskill = {
         "Key": "Skill05",
         "Name": "Spirit Whisper",
         "Desc": "Has a @120%# Base Chance of @Dominating# a single target for @3# turns, making them attack a random ally of theirs.",
+        "P": "1",
         "SP": 15.0,
         "Threat": true,
         "Status": [
@@ -3412,6 +3063,7 @@ var _monsterskill = {
         "Key": "Skill04",
         "Name": "Seething Whisper of the Fallen",
         "Desc": "Deals <1> Lightning DMG to a single target, with a @100%# Base Chance to ``Shock` the target. At the same time, deals <2> Lightning DMG to all other Shocked targets.\nShock DoT: <3> Lightning DMG, lasts @3# turns, max @1# stack.",
+        "P": "3",
         "SP": 10.0,
         "Elem": "Elec",
         "Status": [
@@ -3427,6 +3079,7 @@ var _monsterskill = {
         "Key": "Skill07",
         "Name": "Psychological Suggestion",
         "Desc": "Has a @120%# Base Chance to apply @Psychological Suggestion# to multiple targets, lasting @3# turns. \nAdds @Revelation# onto the action bar. The next time Revelation takes action, any targets with @Psychological Suggestion# will become Dominated.",
+        "P": "2 3",
         "SP": 0,
         "Threat": true,
         "Status": [
@@ -3438,6 +3091,7 @@ var _monsterskill = {
         "Key": "PassiveSkill01",
         "Name": "Tremble",
         "Desc": "If the target is currently Shocked, directly causes Shock DMG 1 time.",
+        "P": "1 2 3",
         "SP": 0,
         "Status": [
             30020004
@@ -3447,6 +3101,7 @@ var _monsterskill = {
         "Key": "Skill06",
         "Name": "Cruelty",
         "Desc": "When friendly units (apart from Kafka) or Dominated targets deal DMG to Shocked targets, deal an extra <1> Lightning DMG. This can only be triggered 1 time per turn.",
+        "P": "1 2 3",
         "SP": 10.0,
         "Elem": "Elec",
         "DMG": [
@@ -3457,6 +3112,7 @@ var _monsterskill = {
         "Key": "PassiveSkill02",
         "Name": "Griever",
         "Desc": "Every time a target triggers their own Shock state's self DoT, DMG dealt by Kafka increases by @2%#, stackable.\nPhase 3's Max HP changed to @1.66# times the original.\nIn Phase 3, when HP first falls below @50%#, act immediately.",
+        "P": "1 2 3",
         "SP": 0,
         "Status": [
             220040111
@@ -3466,6 +3122,7 @@ var _monsterskill = {
         "Key": "Skill01",
         "Name": "Rapturous Wind",
         "Desc": "Deals <1> Ice DMG to a single target.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Ice",
         "DMG": [
@@ -3476,6 +3133,7 @@ var _monsterskill = {
         "Key": "Skill02",
         "Name": "Swallow Return",
         "Desc": "Summons 4 @Flying Swords#, applies @Formation Core# to the Flying Swords.\nYanqing gets @Sword Formation#: SPD increased by @50#. Destroying all Flying Swords will dispel this and cause Yanqing to lose @10% Max HP#.",
+        "P": "1",
         "SP": 10.0,
         "Status": [
             220040204,
@@ -3490,6 +3148,7 @@ var _monsterskill = {
         "Key": "Skill03",
         "Name": "Ironthorn",
         "Desc": "Deals <1> Ice DMG to a single target, with a @100%# Base Chance to ``Freeze` the target for @1# turn.\nFreeze Additional DMG: <2> Ice DMG.",
+        "P": "1",
         "SP": 15.0,
         "Elem": "Ice",
         "DMG": [
@@ -3501,6 +3160,7 @@ var _monsterskill = {
         "Key": "Skill04",
         "Name": "Ballad of Formation Breaker",
         "Desc": "Deals <1> Ice DMG to a single target and <2> Ice DMG to adjacent units.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Ice",
         "DMG": [
@@ -3512,6 +3172,7 @@ var _monsterskill = {
         "Key": "Skill05",
         "Name": "Qi Advance",
         "Desc": "Enters the Charge state. Cast @Cascading Laceration# on all targets in the next action.",
+        "P": "1",
         "SP": 0,
         "Prepare": [
             200402006
@@ -3521,6 +3182,7 @@ var _monsterskill = {
         "Key": "Skill06",
         "Name": "Cascading Laceration",
         "Desc": "Deals <1> Ice DMG to all targets.",
+        "P": "1",
         "SP": 15.0,
         "Elem": "Ice",
         "Threat": true,
@@ -3532,6 +3194,7 @@ var _monsterskill = {
         "Key": "Skill01",
         "Name": "Jadecarve Strike",
         "Desc": "Deals <1> Ice DMG to a single target.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Ice",
         "DMG": [
@@ -3542,6 +3205,7 @@ var _monsterskill = {
         "Key": "Skill01",
         "Name": "Jadecarve Strike",
         "Desc": "Deals <1> Ice DMG to a single target.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Ice",
         "DMG": [
@@ -3552,6 +3216,7 @@ var _monsterskill = {
         "Key": "Skill01",
         "Name": "Pedicel: Wintry Wind",
         "Desc": "Summons Ambrosial Arbor branch @\"Twig of Wintry Wind\"#",
+        "P": "1 2",
         "SP": 0,
         "Summon": [
             2022070
@@ -3561,6 +3226,7 @@ var _monsterskill = {
         "Key": "Skill02",
         "Name": "Pedicel: Marple Leaf",
         "Desc": "Summons Ambrosial Arbor branch @\"Twig of Marple Leaf\"#",
+        "P": "1 2",
         "SP": 0,
         "Summon": [
             2022080
@@ -3570,6 +3236,7 @@ var _monsterskill = {
         "Key": "Skill03",
         "Name": "Pedicel: Glorious Blooms",
         "Desc": "Summons Ambrosial Arbor branch @\"Twig of Glorious Blooms\"#",
+        "P": "2",
         "SP": 0,
         "Summon": [
             2022090
@@ -3579,6 +3246,7 @@ var _monsterskill = {
         "Key": "Skill04",
         "Name": "Pedicel: Lavish Fruits",
         "Desc": "Summons Ambrosial Arbor branch @\"Twig of Lavish Fruits\"#",
+        "P": "2",
         "SP": 0,
         "Summon": [
             2022100
@@ -3588,6 +3256,7 @@ var _monsterskill = {
         "Key": "Skill05",
         "Name": "Wavering Bleat",
         "Desc": "Deals <1> Lightning DMG to a single target.",
+        "P": "1 2",
         "SP": 20.0,
         "Elem": "Elec",
         "DMG": [
@@ -3598,6 +3267,7 @@ var _monsterskill = {
         "Key": "Skill06",
         "Name": "Caress of Wind",
         "Desc": "Deals <1> Wind DMG to all targets.",
+        "P": "1 2",
         "SP": 15.0,
         "Elem": "Wind",
         "DMG": [
@@ -3608,6 +3278,7 @@ var _monsterskill = {
         "Key": "Skill07",
         "Name": "Hardy Leaf Sheath",
         "Desc": "Enters @Hardy Leaf Sheath# state: DEF increased by @200%#, toughness cannot be reduced, lasts @1# turn.",
+        "P": "2",
         "SP": 0,
         "Status": [
             220240101
@@ -3617,6 +3288,7 @@ var _monsterskill = {
         "Key": "Skill08",
         "Name": "Flamboyant Gore",
         "Desc": "Uses this ability immediately when there are 2 Lavish Fruits on the field: Deals <1> Lightning DMG to all targets.\nFor every \"Ambrosial Arbor Branches\" on the field, an extra <2> Lightning DMG is dealt.\nAfter the ability is used, remove all \"Ambrosial Arbor Branches\" on the field.",
+        "P": "2",
         "SP": 20.0,
         "Elem": "Elec",
         "Threat": true,
@@ -3628,52 +3300,11 @@ var _monsterskill = {
             0.25
         ]
     },
-    "202401009": {
-        "Key": "Skill09",
-        "Name": "Rebirth",
-        "Desc": "Absorbs Ambrosial Arbor energy and restores all HP.",
-        "SP": 0
-    },
-    "202401101": {
-        "Key": "Skill01",
-        "Name": "Pedicel: Wintry Wind",
-        "Desc": "Summons Ambrosial Arbor branch @\"Twig of Wintry Wind\"#",
-        "SP": 0,
-        "Summon": [
-            2022071
-        ]
-    },
-    "202401102": {
-        "Key": "Skill02",
-        "Name": "Pedicel: Marple Leaf",
-        "Desc": "Summons Ambrosial Arbor branch @\"Twig of Marple Leaf\"#",
-        "SP": 0,
-        "Summon": [
-            2022081
-        ]
-    },
-    "202401103": {
-        "Key": "Skill03",
-        "Name": "Pedicel: Glorious Blooms",
-        "Desc": "Summons Ambrosial Arbor branch @\"Twig of Glorious Blooms\"#",
-        "SP": 0,
-        "Summon": [
-            2022091
-        ]
-    },
-    "202401104": {
-        "Key": "Skill04",
-        "Name": "Pedicel: Lavish Fruits",
-        "Desc": "Summons Ambrosial Arbor branch @\"Twig of Lavish Fruits\"#",
-        "SP": 0,
-        "Summon": [
-            2022101
-        ]
-    },
     "202401105": {
         "Key": "Skill05",
         "Name": "Wavering Bleat",
         "Desc": "Deals <1> Lightning DMG to a single target.",
+        "P": "1 2 3",
         "SP": 20.0,
         "Elem": "Elec",
         "DMG": [
@@ -3684,6 +3315,7 @@ var _monsterskill = {
         "Key": "Skill06",
         "Name": "Caress of Wind",
         "Desc": "Deals <1> Wind DMG to all targets.",
+        "P": "1 2 3",
         "SP": 15.0,
         "Elem": "Wind",
         "DMG": [
@@ -3694,6 +3326,7 @@ var _monsterskill = {
         "Key": "Skill07",
         "Name": "Hardy Leaf Sheath",
         "Desc": "Enters @Hardy Leaf Sheath# state: DEF increased by @200%#, toughness cannot be reduced, lasts @1# turn.",
+        "P": "3",
         "SP": 0,
         "Status": [
             220240101
@@ -3703,6 +3336,7 @@ var _monsterskill = {
         "Key": "Skill08",
         "Name": "Flamboyant Gore",
         "Desc": "Uses this ability immediately when there are 2 Lavish Fruits on the field: Deals <1> Lightning DMG to all targets.\nFor every \"Ambrosial Arbor Branches\" on the field, an extra <2> Lightning DMG is dealt.\nAfter the ability is used, remove all @Twigs of Lavish Fruits# on the field.",
+        "P": "3",
         "SP": 20.0,
         "Elem": "Elec",
         "Threat": true,
@@ -3718,6 +3352,7 @@ var _monsterskill = {
         "Key": "Skill09",
         "Name": "Everlife",
         "Desc": "Immediately restores @10% Max HP# and gains @1# stack of @Synwood Renewal#.\nSynwood Renewal: Restores @4% Max HP# every turn. Max @5# stacks.",
+        "P": "2",
         "SP": 0,
         "Status": [
             220240111
@@ -3727,6 +3362,7 @@ var _monsterskill = {
         "Key": "Skill10",
         "Name": "Pedicel: Ivy Allure",
         "Desc": "Summons 2 Ambrosial Arbor Branch @\"Twig of Wintry Wind.\"#",
+        "P": "1",
         "SP": 0,
         "Summon": [
             2022071
@@ -3736,6 +3372,7 @@ var _monsterskill = {
         "Key": "Skill11",
         "Name": "Pedicel: Willow Sprig",
         "Desc": "Summons 2 Ambrosial Arbor Branch @\"Twig of Marple Leaf.\"#",
+        "P": "1",
         "SP": 0,
         "Summon": [
             2022081
@@ -3745,6 +3382,7 @@ var _monsterskill = {
         "Key": "Skill12",
         "Name": "Pedicel: Hazel Lush",
         "Desc": "Summons 2 @\"Twig of Marple Leaf\"#, 1 @\"Twig of Wintry Wind\"#, and 1 @\"Twig of Glorious Blooms\"#.",
+        "P": "2",
         "SP": 0,
         "Summon": [
             2022071,
@@ -3756,6 +3394,7 @@ var _monsterskill = {
         "Key": "Skill13",
         "Name": "Pedicel: Entwined Vines",
         "Desc": "Summons 2 @\"Twig of Lavish Fruits\"#, 1 @\"Twig of Marple Leaf\"#, and 1 @\"Twig of Wintry Wind\"#.",
+        "P": "3",
         "SP": 0,
         "Summon": [
             2022071,
@@ -3767,6 +3406,7 @@ var _monsterskill = {
         "Key": "Skill14",
         "Name": "Vigor Overflow",
         "Desc": "For every buff the Abundant Ebon Deer gains, the DMG dealt by the Abundant Ebon Deer and all Ambrosial Arbor Branches increases by @15%#. This effect is stackable.",
+        "P": "1 2 3",
         "SP": 0,
         "Status": [
             220240112
@@ -3776,6 +3416,7 @@ var _monsterskill = {
         "Key": "Skill01",
         "Name": "Outrage",
         "Desc": "Deals <1> Wind DMG to a single target, and has a @100% Base Chance to inflict @Outrage# to the target. \nOutrage: Cannot take action for @2# turns and will use Basic ATK against a random enemy unit.",
+        "P": "1",
         "SP": 15.0,
         "Elem": "Wind",
         "Status": [
@@ -3789,6 +3430,7 @@ var _monsterskill = {
         "Key": "Skill01",
         "Name": "Engender",
         "Desc": "Enhances the Abundant Ebon Deer: Increases its ATK by @20%# for @2# turns.",
+        "P": "1",
         "SP": 0,
         "Status": [
             220220802
@@ -3798,6 +3440,7 @@ var _monsterskill = {
         "Key": "Skill02",
         "Name": "Retaliation",
         "Desc": "Enters the @Counter# state: When attacked, immediately uses \"Leaf Hinging\" on the attacker.",
+        "P": "1",
         "SP": 0,
         "Prepare": [
             202208003
@@ -3810,6 +3453,7 @@ var _monsterskill = {
         "Key": "Skill03",
         "Name": "Leaf Hinging",
         "Desc": "Deals <1> Lightning DMG to a single target.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Elec",
         "DMG": [
@@ -3820,12 +3464,14 @@ var _monsterskill = {
         "Key": "Skill01",
         "Name": "Last Spring",
         "Desc": "Immediately restores all allies' HP by @25% Self Max HP#.",
+        "P": "1",
         "SP": 0
     },
     "202210001": {
         "Key": "Skill01",
         "Name": "Crude Fruits",
         "Desc": "Produces Lavish Fruits to accumulate Energy for the Abundant Ebon Deer to launch Flamboyant Gore.",
+        "P": "1",
         "SP": 0,
         "Status": [
             220221001
@@ -3835,6 +3481,7 @@ var _monsterskill = {
         "Key": "Skill02",
         "Name": "Mellow Fruits",
         "Desc": "Produces Lavish Fruits to accumulate Energy for the Abundant Ebon Deer to launch Flamboyant Gore.",
+        "P": "1",
         "SP": 0,
         "Status": [
             220221001
@@ -3844,6 +3491,7 @@ var _monsterskill = {
         "Key": "Skill01",
         "Name": "Outrage",
         "Desc": "Deals <1> Wind DMG to a single target, has a @100%# Base Chance to inflict @Outrage#, has a @100%# Base Chance to inflict Wind Shear. \nOutrage: Cannot take action for @2# turns and will use Basic ATK against a random enemy unit.\nWind Shear DoT: <2> Wind DMG, lasts @2# turns, max @5# stacks.",
+        "P": "1",
         "SP": 15.0,
         "Elem": "Wind",
         "Status": [
@@ -3859,6 +3507,7 @@ var _monsterskill = {
         "Key": "Skill01",
         "Name": "Engender",
         "Desc": "Enhances the Abundant Ebon Deer: Increases its ATK by @30%# for @2# turns.",
+        "P": "1",
         "SP": 0,
         "Status": [
             220220802
@@ -3868,6 +3517,7 @@ var _monsterskill = {
         "Key": "Skill02",
         "Name": "Retaliation",
         "Desc": "Enters the @Counter# state: When attacked, immediately uses \"Leaf Hinging\" on the attacker.",
+        "P": "1",
         "SP": 0,
         "Prepare": [
             202208103
@@ -3880,6 +3530,7 @@ var _monsterskill = {
         "Key": "Skill03",
         "Name": "Leaf Hinging",
         "Desc": "Deals <1> Lightning DMG to a single target, with a @100%# Base Chance to ``Shock` the target.\nShock DoT: <2> Lightning DMG, lasts @2# turns, max @1# stack.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Elec",
         "Status": [
@@ -3894,12 +3545,14 @@ var _monsterskill = {
         "Key": "Skill01",
         "Name": "Last Spring",
         "Desc": "Immediately restores all allies' HP by @25% Self Max HP#.",
+        "P": "1",
         "SP": 0
     },
     "202210101": {
         "Key": "Skill01",
         "Name": "Crude Fruits",
         "Desc": "Produces Lavish Fruits to accumulate Energy for the Abundant Ebon Deer to launch Flamboyant Gore.",
+        "P": "1",
         "SP": 0,
         "Status": [
             220221001
@@ -3909,6 +3562,7 @@ var _monsterskill = {
         "Key": "Skill02",
         "Name": "Mellow Fruits",
         "Desc": "Produces Lavish Fruits to accumulate Energy for the Abundant Ebon Deer to launch Flamboyant Gore.",
+        "P": "1",
         "SP": 0,
         "Status": [
             220221001
@@ -3918,6 +3572,7 @@ var _monsterskill = {
         "Key": "Skill01",
         "Name": "Distract",
         "Desc": "Deals <1> Fire DMG to a single target.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Fire",
         "DMG": [
@@ -3928,6 +3583,7 @@ var _monsterskill = {
         "Key": "Skill01",
         "Name": "Distract",
         "Desc": "Deals <1> Ice DMG to a single target.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Ice",
         "DMG": [
@@ -3938,6 +3594,7 @@ var _monsterskill = {
         "Key": "Skill01",
         "Name": "Iridescent Beam",
         "Desc": "Deals <1> Imaginary DMG to a single target.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Imaginary",
         "DMG": [
@@ -3948,6 +3605,7 @@ var _monsterskill = {
         "Key": "Skill02",
         "Name": "Focused Charge",
         "Desc": "Increases the ATK of all friendly units by @30%#, lasts @2# turns.",
+        "P": "1",
         "SP": 0,
         "Status": [
             280010301
@@ -3957,12 +3615,14 @@ var _monsterskill = {
         "Key": "PassiveSkill01",
         "Name": "Energy Burst",
         "Desc": "All characters gain @15# Energy after this unit suffers a killing blow.",
+        "P": "1",
         "SP": 0
     },
     "800201001": {
         "Key": "Skill01",
         "Name": "Carolbeam",
         "Desc": "Deals <1> Imaginary DMG to a single target.",
+        "P": "1",
         "SP": 15.0,
         "Elem": "Imaginary",
         "DMG": [
@@ -3973,6 +3633,7 @@ var _monsterskill = {
         "Key": "Skill02",
         "Name": "Carolburst",
         "Desc": "Deals <1> Imaginary DMG to a single target.",
+        "P": "1",
         "SP": 15.0,
         "Elem": "Imaginary",
         "DMG": [
@@ -3983,6 +3644,7 @@ var _monsterskill = {
         "Key": "Skill03",
         "Name": "Reverberating Carol",
         "Desc": "Deals <1> Imaginary DMG to a single target and adjacent units, and enters a @Defensive Position#. \nIn the next turn, use @Carolburst# and increase DMG dealt by @100%#.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Imaginary",
         "Prepare": [
@@ -3995,124 +3657,137 @@ var _monsterskill = {
             2.5
         ]
     },
-    "800201004": {
-        "Key": "PassiveSkillInitiate",
-        "Name": "Imaginary Armor",
-        "Desc": "Receives reduced DMG from non-Weakness Type attacks.",
-        "SP": 0
-    },
     "800204001": {
         "Key": "Skill01",
         "Name": "S—S—S—Scared",
         "Desc": "The Treasure Trotter got spooked and will flee in 2 turns.",
+        "P": "1",
         "SP": 0
     },
     "800204002": {
         "Key": "Skill02",
         "Name": "Run... Run!",
         "Desc": "The Treasure Trotter is panicking and will flee in 1 turn.",
+        "P": "1",
         "SP": 0
     },
     "800204003": {
         "Key": "Skill03",
         "Name": "Phew... Escaped",
         "Desc": "The Trotter flees in an instant.",
+        "P": "1",
         "SP": 0
     },
     "800205001": {
         "Key": "Skill01",
         "Name": "S—S—S—Scared",
         "Desc": "The Treasure Trotter got spooked and will flee in 2 turns.",
+        "P": "1",
         "SP": 0
     },
     "800205002": {
         "Key": "Skill02",
         "Name": "Run... Run!",
         "Desc": "The Treasure Trotter is panicking and will flee in 1 turn.",
+        "P": "1",
         "SP": 0
     },
     "800205003": {
         "Key": "Skill03",
         "Name": "Phew... Escaped",
         "Desc": "The Trotter flees in an instant.",
+        "P": "1",
         "SP": 0
     },
     "800205101": {
         "Key": "Skill01",
         "Name": "S—S—S—Scared",
         "Desc": "The Treasure Trotter got spooked and will flee in 2 turns.",
+        "P": "1",
         "SP": 0
     },
     "800205102": {
         "Key": "Skill02",
         "Name": "Run... Run!",
         "Desc": "The Treasure Trotter is panicking and will flee in 1 turn.",
+        "P": "1",
         "SP": 0
     },
     "800205103": {
         "Key": "Skill03",
         "Name": "Phew... Escaped",
         "Desc": "The Trotter flees in an instant.",
+        "P": "1",
         "SP": 0
     },
     "800205201": {
         "Key": "Skill01",
         "Name": "S—S—S—Scared",
         "Desc": "The Treasure Trotter got spooked and will flee in 2 turns.",
+        "P": "1",
         "SP": 0
     },
     "800205202": {
         "Key": "Skill02",
         "Name": "Run... Run!",
         "Desc": "The Treasure Trotter is panicking and will flee in 1 turn.",
+        "P": "1",
         "SP": 0
     },
     "800205203": {
         "Key": "Skill03",
         "Name": "Phew... Escaped",
         "Desc": "The Trotter flees in an instant.",
+        "P": "1",
         "SP": 0
     },
     "800205301": {
         "Key": "Skill01",
         "Name": "S—S—S—Scared",
         "Desc": "The Treasure Trotter got spooked and will flee in 2 turns.",
+        "P": "1",
         "SP": 0
     },
     "800205302": {
         "Key": "Skill02",
         "Name": "Run... Run!",
         "Desc": "The Treasure Trotter is panicking and will flee in 1 turn.",
+        "P": "1",
         "SP": 0
     },
     "800205303": {
         "Key": "Skill03",
         "Name": "Phew... Escaped",
         "Desc": "The Trotter flees in an instant.",
+        "P": "1",
         "SP": 0
     },
     "800206001": {
         "Key": "Skill01",
         "Name": "S—S—S—Scared",
         "Desc": "The Treasure Trotter got spooked and will flee in 2 turns.",
+        "P": "1",
         "SP": 0
     },
     "800206002": {
         "Key": "Skill02",
         "Name": "Run... Run!",
         "Desc": "The Treasure Trotter is panicking and will flee in 1 turn.",
+        "P": "1",
         "SP": 0
     },
     "800206003": {
         "Key": "Skill03",
         "Name": "Phew... Escaped",
         "Desc": "The Trotter flees in an instant.",
+        "P": "1",
         "SP": 0
     },
     "800206004": {
         "Key": "SkillP01",
         "Name": "T—Taking Revenge",
         "Desc": "When a friendly unit is attacked, this unit will attack all targets. \nFor every unit the character hits, the Trotter deals @55%# DMG once to all characters.",
+        "P": "1",
         "SP": 0,
         "Elem": "Fire",
         "Status": [
@@ -4123,24 +3798,28 @@ var _monsterskill = {
         "Key": "Skill01",
         "Name": "S—S—S—Scared",
         "Desc": "The Treasure Trotter got spooked and will flee in 2 turns.",
+        "P": "1",
         "SP": 0
     },
     "800207002": {
         "Key": "Skill02",
         "Name": "Run... Run!",
         "Desc": "The Treasure Trotter is panicking and will flee in 1 turn.",
+        "P": "1",
         "SP": 0
     },
     "800207003": {
         "Key": "Skill03",
         "Name": "Phew... Escaped",
         "Desc": "The Trotter flees in an instant.",
+        "P": "1",
         "SP": 0
     },
     "800207004": {
         "Key": "SkillP01",
         "Name": "C—Cure You",
         "Desc": "When a friendly unit other than the Trotter of Abundance is attacked, consumes HP to heal the attacked friendly unit.",
+        "P": "1",
         "SP": 0,
         "Status": [
             280020701
@@ -4150,24 +3829,28 @@ var _monsterskill = {
         "Key": "Skill01",
         "Name": "S—S—S—Scared",
         "Desc": "The Treasure Trotter got spooked and will flee in 2 turns.",
+        "P": "1",
         "SP": 0
     },
     "800208002": {
         "Key": "Skill02",
         "Name": "Run... Run!",
         "Desc": "The Treasure Trotter is panicking and will flee in 1 turn.",
+        "P": "1",
         "SP": 0
     },
     "800208003": {
         "Key": "Skill03",
         "Name": "Phew... Escaped",
         "Desc": "The Trotter flees in an instant.",
+        "P": "1",
         "SP": 0
     },
     "800208004": {
         "Key": "SkillP01",
         "Name": "P—Protect You",
         "Desc": "When entering battle, applies @30# stacks of @\"P—Protect You\"# to all friendly units. \nEach stack of \"P—Protect You\" can nullify all DMG received from 1 incoming hit except for DoT. \"P—Protect You\" stacks are shared across the team.",
+        "P": "1",
         "SP": 0,
         "Status": [
             280020801
@@ -4177,24 +3860,28 @@ var _monsterskill = {
         "Key": "Skill01",
         "Name": "S—S—S—Scared",
         "Desc": "The Treasure Trotter got spooked and will flee in 2 turns.",
+        "P": "1",
         "SP": 0
     },
     "800208102": {
         "Key": "Skill02",
         "Name": "Run... Run!",
         "Desc": "The Treasure Trotter is panicking and will flee in 1 turn.",
+        "P": "1",
         "SP": 0
     },
     "800208103": {
         "Key": "Skill03",
         "Name": "Phew... Escaped",
         "Desc": "The Trotter flees in an instant.",
+        "P": "1",
         "SP": 0
     },
     "800208104": {
         "Key": "SkillP01",
         "Name": "P—Protect You",
         "Desc": "When entering battle, applies @20# stacks of @\"P—Protect You\"# to all friendly units. \nEach stack of \"P—Protect You\" can nullify all DMG received from 1 incoming hit except for DoT. \"P—Protect You\" stacks are shared across the team.",
+        "P": "1",
         "SP": 0,
         "Status": [
             280020801
@@ -4204,24 +3891,28 @@ var _monsterskill = {
         "Key": "Skill01",
         "Name": "S—S—S—Scared",
         "Desc": "The Trotter got spooked and will flee in 2 turns.",
+        "P": "1",
         "SP": 0
     },
     "800209002": {
         "Key": "Skill02",
         "Name": "Run... Run!",
         "Desc": "The Trotter is panicking and will flee in 1 turn.",
+        "P": "1",
         "SP": 0
     },
     "800209003": {
         "Key": "Skill03",
         "Name": "Phew... Escaped",
         "Desc": "The Trotter flees in an instant.",
+        "P": "1",
         "SP": 0
     },
     "800301001": {
         "Key": "Skill01",
         "Name": "Chilling Lament",
         "Desc": "Deals <1> Ice DMG to a single target. \nDeals extra <2> Ice DMG to the target if the target is currently Frozen and this unit is in the @Freezing Point# state.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Ice",
         "Status": [
@@ -4237,6 +3928,7 @@ var _monsterskill = {
         "Key": "Skill02",
         "Name": "Frosty Absorption",
         "Desc": "Enters the @Freezing Point# state. Unlocks the skill @Everwinter Rain#.",
+        "P": "1",
         "SP": 0,
         "Elem": "Ice",
         "Prepare": [
@@ -4250,6 +3942,7 @@ var _monsterskill = {
         "Key": "Skill03",
         "Name": "Everwinter Rain",
         "Desc": "Only available while in the @Freezing Point# state. \nDeals <1> Ice DMG to all targets. Choose a maximum of 2 characters currently not Frozen, and tries with @60%# Base Chance to ``Freeze` them for @1# turn.\nFreeze Additional DMG: <2> Ice DMG.",
+        "P": "1",
         "SP": 15.0,
         "Elem": "Ice",
         "Threat": true,
@@ -4262,17 +3955,11 @@ var _monsterskill = {
             1.0
         ]
     },
-    "800301004": {
-        "Key": "Skill04",
-        "Name": "Chilling Lament",
-        "Desc": "Deals Ice DMG to a single target. There is a chance to Freeze the target if the user is in the Freezing Point state.",
-        "SP": 10.0,
-        "Elem": "Ice"
-    },
     "800301101": {
         "Key": "Skill01",
         "Name": "Chilling Lament",
         "Desc": "Deals <1> Ice DMG to a single target. \nDeals extra <2> Ice DMG to the target if the target is currently Frozen and this unit is in the @Freezing Point# state.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Ice",
         "Status": [
@@ -4288,6 +3975,7 @@ var _monsterskill = {
         "Key": "Skill02",
         "Name": "Frosty Absorption",
         "Desc": "Enters the @Freezing Point# state. Unlocks the skill @Everwinter Rain#.",
+        "P": "1",
         "SP": 0,
         "Elem": "Ice",
         "Prepare": [
@@ -4301,6 +3989,7 @@ var _monsterskill = {
         "Key": "Skill03",
         "Name": "Everwinter Rain",
         "Desc": "Only available while in the @Freezing Point# state. \nDeals <1> Ice DMG to all targets. Choose a maximum of 2 characters currently not Frozen, and tries with @80%# Base Chance to ``Freeze` them and delay their action by @100%#.\nFreeze Additional DMG: <2> Ice DMG, lasts @1# turn.",
+        "P": "1",
         "SP": 15.0,
         "Elem": "Ice",
         "Threat": true,
@@ -4313,24 +4002,11 @@ var _monsterskill = {
             1.0
         ]
     },
-    "800301104": {
-        "Key": "Skill04",
-        "Name": "Chilling Lament",
-        "Desc": "Deals Ice DMG to a single target. There is a chance to Freeze the target if the user is in the Freezing Point state.",
-        "SP": 10.0,
-        "Elem": "Ice"
-    },
-    "800301105": {
-        "Key": "Skill05",
-        "Name": "",
-        "Desc": "",
-        "SP": 15.0,
-        "Elem": "Ice"
-    },
     "800301106": {
         "Key": "Skill06",
         "Name": "Freeze Burst",
         "Desc": "Deals <1> Ice DMG to Frozen targets. This also removes their Frozen state and deals <2> Ice DMG to their adjacent units.",
+        "P": "1",
         "SP": 15.0,
         "Elem": "Ice",
         "Threat": true,
@@ -4343,6 +4019,7 @@ var _monsterskill = {
         "Key": "Skill01",
         "Name": "Bellowing Inferno",
         "Desc": "Deals <1> Fire DMG to a single target, has a @100%# Base Chance to inflict @Enkindle#.\nEnkindle: Lasts @2# turns; at the start of every turn, suffer <2> Fire DMG. This effect is stackable.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Fire",
         "Status": [
@@ -4357,6 +4034,7 @@ var _monsterskill = {
         "Key": "Skill03",
         "Name": "Blazing Absorption",
         "Desc": "Enters the @Spontaneous Combustion# state. Unlocks the skill @Rain of Purifying Flames#.",
+        "P": "1",
         "SP": 0,
         "Prepare": [
             800302003
@@ -4369,6 +4047,7 @@ var _monsterskill = {
         "Key": "Skill05",
         "Name": "Rain of Purifying Flames",
         "Desc": "Repeat @5# times: Deal <1> Fire DMG to a random single target, with a @100%# Base Chance to inflict @Enkindle#.\nEnkindle: Lasts @2# turns; at the start of every turn, suffer <2> Fire DMG. This effect is stackable.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Fire",
         "Threat": true,
@@ -4384,12 +4063,14 @@ var _monsterskill = {
         "Key": "Skill07",
         "Name": "Molten Fusion",
         "Desc": "Gains @30%# ATK increase. This buff is dispelled upon Weakness Break.",
+        "P": "1",
         "SP": 0
     },
     "800302101": {
         "Key": "Skill01",
         "Name": "Bellowing Inferno",
         "Desc": "Deals <1> Fire DMG to a single target, has a @100%# Base Chance to inflict @Enkindle#.\nEnkindle: Lasts @2# turns; at the start of every turn, suffer <2> Fire DMG. This effect is stackable.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Fire",
         "Status": [
@@ -4404,6 +4085,7 @@ var _monsterskill = {
         "Key": "Skill03",
         "Name": "Blazing Absorption",
         "Desc": "Enters the @Spontaneous Combustion# state. @Rain of Purifying Flames# can be used in subsequent attacks.",
+        "P": "1",
         "SP": 0,
         "Prepare": [
             800302103
@@ -4416,6 +4098,7 @@ var _monsterskill = {
         "Key": "Skill05",
         "Name": "Rain of Purifying Flames",
         "Desc": "Repeat @5# times: Deal <1> Fire DMG to a random single target, with a @100%# Base Chance to inflict @Enkindle#.\nEnkindle: Lasts @2# turns; at the start of every turn, suffer <2> Fire DMG. This effect is stackable.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Fire",
         "Threat": true,
@@ -4431,12 +4114,14 @@ var _monsterskill = {
         "Key": "Skill07",
         "Name": "Molten Fusion",
         "Desc": "Gains @30%# ATK increase. This buff is dispelled upon Weakness Break.",
+        "P": "1",
         "SP": 0
     },
     "800302105": {
         "Key": "Skill08",
         "Name": "Bomb Warning",
         "Desc": "Absorbs all the @Enkindle# statuses on all targets, and unleash @Bomb en Masse# upon next action.",
+        "P": "1",
         "SP": 0,
         "Prepare": [
             800302106
@@ -4449,6 +4134,7 @@ var _monsterskill = {
         "Key": "Skill09",
         "Name": "Bomb en Masse",
         "Desc": "Deals <1> Fire DMG to all targets, and has a @100%# Base Chance to inflict @Enkindle# to all targets. ",
+        "P": "1",
         "SP": 15.0,
         "Elem": "Fire",
         "Threat": true,
@@ -4463,6 +4149,7 @@ var _monsterskill = {
         "Key": "Skill01",
         "Name": "Lightning Recollection",
         "Desc": "Deals <1> Lightning DMG to a single target.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Elec",
         "DMG": [
@@ -4473,6 +4160,7 @@ var _monsterskill = {
         "Key": "Skill02",
         "Name": "Lightning Condemnation",
         "Desc": "Deals <1> Lightning DMG to a single target and <2> Lightning DMG to adjacent units.",
+        "P": "1",
         "SP": 15.0,
         "Elem": "Elec",
         "DMG": [
@@ -4484,6 +4172,7 @@ var _monsterskill = {
         "Key": "Skill03",
         "Name": "Tranquil Ban",
         "Desc": "Your team is imposed with a ban on attacking the Guardian Shadow. Should anyone do so, they immediately receive @Inevitable Punishment#.",
+        "P": "1",
         "SP": 0,
         "Prepare": [
             800303007
@@ -4496,6 +4185,7 @@ var _monsterskill = {
         "Key": "Skill04",
         "Name": "Disarm Ban",
         "Desc": "Your team is imposed with a ban on using Basic ATK. Should anyone do so, they immediately receive @Inevitable Punishment#.",
+        "P": "1",
         "SP": 0,
         "Prepare": [
             800303007
@@ -4508,6 +4198,7 @@ var _monsterskill = {
         "Key": "Skill05",
         "Name": "Silent Ban",
         "Desc": "Your team is imposed with a ban on using Skill. Should anyone do so, they immediately receive @Inevitable Punishment#.",
+        "P": "1",
         "SP": 0,
         "Prepare": [
             800303007
@@ -4520,6 +4211,7 @@ var _monsterskill = {
         "Key": "Skill06",
         "Name": "Thunderstorm Condemnation",
         "Desc": "Repeat @8# times: Deal <1> Lightning DMG to a random target, with a @50%# Base chance to inflict ``Shock`.\nShock DoT: <2> Lightning DMG, lasts @2# turns, max @1# stack.",
+        "P": "1",
         "SP": 5.0,
         "Elem": "Elec",
         "Threat": true,
@@ -4535,25 +4227,18 @@ var _monsterskill = {
         "Key": "Skill07",
         "Name": "Inevitable Punishment",
         "Desc": "Deals <1> Lightning DMG to whoever violates the ban.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Elec",
         "DMG": [
             3.5
         ]
     },
-    "800303008": {
-        "Key": "PassiveSkill01",
-        "Name": "",
-        "Desc": "",
-        "SP": 0,
-        "Status": [
-            280030306
-        ]
-    },
     "800303101": {
         "Key": "Skill01",
         "Name": "Lightning Recollection",
         "Desc": "Deals <1> Lightning DMG to a single target.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Elec",
         "DMG": [
@@ -4564,6 +4249,7 @@ var _monsterskill = {
         "Key": "Skill02",
         "Name": "Lightning Condemnation",
         "Desc": "Deals <1> Lightning DMG to a single target and <2> Lightning DMG to adjacent units.",
+        "P": "1",
         "SP": 15.0,
         "Elem": "Elec",
         "DMG": [
@@ -4575,6 +4261,7 @@ var _monsterskill = {
         "Key": "Skill03",
         "Name": "Tranquil Ban",
         "Desc": "Your team is imposed with a ban on attacking the Guardian Shadow. Should anyone do so, they immediately receive @Inevitable Punishment#.",
+        "P": "1",
         "SP": 0,
         "Prepare": [
             800303107
@@ -4587,6 +4274,7 @@ var _monsterskill = {
         "Key": "Skill04",
         "Name": "Disarm Ban",
         "Desc": "Your team is imposed with a ban on using Basic ATK. Should anyone do so, they immediately receive @Inevitable Punishment#.",
+        "P": "1",
         "SP": 0,
         "Prepare": [
             800303107
@@ -4599,6 +4287,7 @@ var _monsterskill = {
         "Key": "Skill05",
         "Name": "Silent Ban",
         "Desc": "Your team is imposed with a ban on using Skill. Should anyone do so, they immediately receive @Inevitable Punishment#.",
+        "P": "1",
         "SP": 0,
         "Prepare": [
             800303107
@@ -4611,6 +4300,7 @@ var _monsterskill = {
         "Key": "Skill06",
         "Name": "Thunderstorm Condemnation",
         "Desc": "Repeat @8# times: Deal <1> Lightning DMG to a random target, with a @50%# Base chance to inflict ``Shock`.\nShock DoT: <2> Lightning DMG, lasts @2# turns, max @1# stack.",
+        "P": "1",
         "SP": 5.0,
         "Elem": "Elec",
         "Threat": true,
@@ -4626,6 +4316,7 @@ var _monsterskill = {
         "Key": "Skill07",
         "Name": "Inevitable Punishment",
         "Desc": "Deals <1> Lightning DMG to all targets.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Elec",
         "Threat": true,
@@ -4633,22 +4324,11 @@ var _monsterskill = {
             4.0
         ]
     },
-    "800303108": {
-        "Key": "PassiveSkill01",
-        "Name": "",
-        "Desc": "",
-        "SP": 0
-    },
-    "800304001": {
-        "Key": "Skill01",
-        "Name": "",
-        "Desc": "",
-        "SP": 0
-    },
     "800304002": {
         "Key": "Skill02",
         "Name": "Fleeting Gilded Spikes",
         "Desc": "Deals <1> Imaginary DMG to a single target.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Imaginary",
         "DMG": [
@@ -4659,6 +4339,7 @@ var _monsterskill = {
         "Key": "Skill03",
         "Name": "Fleeting Punishment",
         "Desc": "Deals <1> Imaginary DMG to a single target.",
+        "P": "1",
         "SP": 15.0,
         "Elem": "Imaginary",
         "DMG": [
@@ -4669,6 +4350,7 @@ var _monsterskill = {
         "Key": "Skill04",
         "Name": "Liberation of the Golden Age",
         "Desc": "For every stack of @\"Gauge Recollection\"#, deal <1> Imaginary DMG to a random target, max @9# stacks.\nIf there is no \"Gauge Recollection\", this ability will fail.",
+        "P": "1",
         "SP": 5.0,
         "Elem": "Imaginary",
         "Threat": true,
@@ -4683,6 +4365,7 @@ var _monsterskill = {
         "Key": "PassiveSkill01",
         "Name": "Fleeting Veil",
         "Desc": "Reduces DMG received from Basic ATKs, Skills, Ultimates, and follow-up attacks by @10%#.\nAfter attacking a target, has @20%# Base Chance to inflict ``Imprisonment` for @1# turn.\nImprisonment: Cannot take action, action delays by @50%#.",
+        "P": "1",
         "SP": 0,
         "Status": [
             30020013
@@ -4692,6 +4375,7 @@ var _monsterskill = {
         "Key": "Skill05",
         "Name": "Binding of the Golden Age",
         "Desc": "Enters the Charge state and gains @9# @Gauge Recollection# stacks. Casts @Liberation of the Golden Age# in the next action. Every time this unit is attacked, lose 1 stack of Gauge Recollection.",
+        "P": "1",
         "SP": 0,
         "Prepare": [
             800304005
@@ -4700,22 +4384,11 @@ var _monsterskill = {
             280030405
         ]
     },
-    "800304007": {
-        "Key": "Skill06",
-        "Name": "Liberation of the Golden Age",
-        "Desc": "",
-        "SP": 0
-    },
-    "800304101": {
-        "Key": "Skill01",
-        "Name": "",
-        "Desc": "",
-        "SP": 0
-    },
     "800304102": {
         "Key": "Skill02",
         "Name": "Fleeting Gilded Spikes",
         "Desc": "Deals <1> Imaginary DMG to a single target.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Imaginary",
         "DMG": [
@@ -4726,6 +4399,7 @@ var _monsterskill = {
         "Key": "Skill03",
         "Name": "Fleeting Punishment",
         "Desc": "Deals <1> Imaginary DMG to a single target.",
+        "P": "1",
         "SP": 15.0,
         "Elem": "Imaginary",
         "DMG": [
@@ -4736,6 +4410,7 @@ var _monsterskill = {
         "Key": "Skill04",
         "Name": "Liberation of the Golden Age",
         "Desc": "For every stack of @\"Gauge Recollection\"#, deal <1> Imaginary DMG to a random target, max @9# stacks.\nIf there is no \"Gauge Recollection\", this ability will fail.",
+        "P": "1",
         "SP": 5.0,
         "Elem": "Imaginary",
         "Status": [
@@ -4749,6 +4424,7 @@ var _monsterskill = {
         "Key": "PassiveSkill01",
         "Name": "Fleeting Veil",
         "Desc": "Reduces DMG received from Basic ATKs, Skills, Ultimates, and follow-up attacks by @10%#.\nAfter attacking a target, has @40%# Base Chance to inflict ``Imprisonment` for @1# turn.\nImprisonment: Cannot take action, action delays by @50%#.",
+        "P": "1",
         "SP": 0,
         "Status": [
             30020013
@@ -4758,6 +4434,7 @@ var _monsterskill = {
         "Key": "Skill05",
         "Name": "Binding of the Golden Age",
         "Desc": "Enters the Charge state and gains @9# @Gauge Recollection# stacks. Casts @Liberation of the Golden Age# in the next action. Every time this unit is attacked, lose 1 stack of Gauge Recollection.",
+        "P": "1",
         "SP": 0,
         "Prepare": [
             800304108
@@ -4766,31 +4443,11 @@ var _monsterskill = {
             280030405
         ]
     },
-    "800304107": {
-        "Key": "Skill06",
-        "Name": "Liberation of the Golden Age",
-        "Desc": "",
-        "SP": 0
-    },
-    "800304105": {
-        "Key": "Skill07",
-        "Name": "Liberation of the Golden Age",
-        "Desc": "Deals successive Imaginary DMG to a random target. If there are no Gauge Recollection stacks, this ability will fail.",
-        "SP": 5.0,
-        "Elem": "Imaginary",
-        "Threat": true
-    },
-    "800304109": {
-        "Key": "Skill08",
-        "Name": "Fleeting Gilded Spikes",
-        "Desc": "",
-        "SP": 10.0,
-        "Elem": "Imaginary"
-    },
     "801101001": {
         "Key": "Skill01",
         "Name": "Obliterate",
         "Desc": "Deals <1> Quantum DMG to a single target.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Quantum",
         "DMG": [
@@ -4801,6 +4458,7 @@ var _monsterskill = {
         "Key": "Skill01",
         "Name": "Obliterate",
         "Desc": "Deals <1> Imaginary DMG to a single target.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Imaginary",
         "DMG": [
@@ -4811,6 +4469,7 @@ var _monsterskill = {
         "Key": "Skill01",
         "Name": "Hunting Blade",
         "Desc": "Deals <1> Imaginary DMG to a single target.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Imaginary",
         "DMG": [
@@ -4821,25 +4480,18 @@ var _monsterskill = {
         "Key": "Skill02",
         "Name": "Vortex Leap",
         "Desc": "Deals <1> Imaginary DMG to a single target and units adjacent to the target.",
+        "P": "1",
         "SP": 5.0,
         "Elem": "Imaginary",
         "DMG": [
             1.5
         ]
     },
-    "801201003": {
-        "Key": "PassiveSkill01",
-        "Name": "",
-        "Desc": "After attacking, increases SPD by @35%# for @2# turns, max @3# stacks.",
-        "SP": 0,
-        "Status": [
-            280120101
-        ]
-    },
     "801202001": {
         "Key": "Skill01",
         "Name": "Nihility's Command",
         "Desc": "``Locks Onto` a random unit on your team, making them the target for incoming attacks from all of their enemies, and making all incoming DMG increase by @10%#.",
+        "P": "1",
         "SP": 0,
         "Elem": "Quantum",
         "Status": [
@@ -4850,6 +4502,7 @@ var _monsterskill = {
         "Key": "Skill02",
         "Name": "Shadowless Void Strike",
         "Desc": "Deals <1> Quantum DMG to a single target.",
+        "P": "1",
         "SP": 15.0,
         "Elem": "Quantum",
         "DMG": [
@@ -4860,6 +4513,7 @@ var _monsterskill = {
         "Key": "Skill01",
         "Name": "Nihility's Command",
         "Desc": "``Locks Onto` a random unit on your team, making them the target for incoming attacks from all of their enemies, and making all incoming DMG increase by @10%#.",
+        "P": "1",
         "SP": 0,
         "Elem": "Quantum",
         "Status": [
@@ -4870,6 +4524,7 @@ var _monsterskill = {
         "Key": "Skill02",
         "Name": "Shadowless Void Strike",
         "Desc": "Deals <1> Quantum DMG to a single target.",
+        "P": "1",
         "SP": 15.0,
         "Elem": "Quantum",
         "DMG": [
@@ -4880,6 +4535,7 @@ var _monsterskill = {
         "Key": "Skill01",
         "Name": "Void Cannon",
         "Desc": "Deals <1> Imaginary DMG to a single target, and gets itself @Overloaded#.\n Afflicts the target with @Detonated#: When being hit, suffers from a Pursued Attack dealing <2> Imaginary DMG. This effect lasts @2# turns.",
+        "P": "1",
         "SP": 15.0,
         "Elem": "Imaginary",
         "Status": [
@@ -4895,6 +4551,7 @@ var _monsterskill = {
         "Key": "Skill02",
         "Name": "Thermal Barrier",
         "Desc": "Dispels this unit's @Overloaded# state.",
+        "P": "1",
         "SP": 0,
         "Status": [
             280120302
@@ -4904,6 +4561,7 @@ var _monsterskill = {
         "Key": "Skill01",
         "Name": "Unreal Projection",
         "Desc": "Deals <1> Quantum DMG to a single target.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Quantum",
         "DMG": [
@@ -4914,6 +4572,7 @@ var _monsterskill = {
         "Key": "Skill02",
         "Name": "Rule of Force",
         "Desc": "Deals <1> Quantum DMG to a single target.",
+        "P": "1",
         "SP": 15.0,
         "Elem": "Quantum",
         "DMG": [
@@ -4924,6 +4583,7 @@ var _monsterskill = {
         "Key": "Skill03",
         "Name": "War Trample",
         "Desc": "Deals <1> Quantum DMG to a single target and units adjacent to the target.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Quantum",
         "DMG": [
@@ -4934,6 +4594,7 @@ var _monsterskill = {
         "Key": "Skill04",
         "Name": "Spiral Arrow",
         "Desc": "``Locks On` to a single target. Cast @End of Bow# to this target in the next action.",
+        "P": "1",
         "SP": 0,
         "Elem": "Quantum",
         "Prepare": [
@@ -4947,6 +4608,7 @@ var _monsterskill = {
         "Key": "Skill05",
         "Name": "End of Bow",
         "Desc": "Deals <1> Quantum DMG to a single target, with a @100%# Base Chance to inflict ``Entanglement` for @1# turn.\nEntanglement Base DMG: <2> Quantum DMG, action delayed by @50%#.",
+        "P": "1",
         "SP": 25.0,
         "Elem": "Quantum",
         "Threat": true,
@@ -4962,6 +4624,7 @@ var _monsterskill = {
         "Key": "Skill01",
         "Name": "Unreal Projection",
         "Desc": "Deals <1> Quantum DMG to a single target.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Quantum",
         "DMG": [
@@ -4972,6 +4635,7 @@ var _monsterskill = {
         "Key": "Skill02",
         "Name": "Rule of Force",
         "Desc": "Deals <1> Quantum DMG to a single target.",
+        "P": "1",
         "SP": 15.0,
         "Elem": "Quantum",
         "DMG": [
@@ -4982,6 +4646,7 @@ var _monsterskill = {
         "Key": "Skill03",
         "Name": "War Trample",
         "Desc": "Deals <1> Quantum DMG to a single target and units adjacent to the target.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Quantum",
         "DMG": [
@@ -4992,6 +4657,7 @@ var _monsterskill = {
         "Key": "Skill04",
         "Name": "Spiral Arrow",
         "Desc": "``Locks On` to a single target. Cast @End of Bow# to this target in the next action.",
+        "P": "1",
         "SP": 0,
         "Elem": "Quantum",
         "Prepare": [
@@ -5005,6 +4671,7 @@ var _monsterskill = {
         "Key": "Skill05",
         "Name": "End of Bow",
         "Desc": "Deals <1> Quantum DMG to a single target, with a @100%# Base Chance to inflict ``Entanglement` for @1# turn.\nEntanglement Base DMG: <2> Quantum DMG, action delayed by @100%#.",
+        "P": "1",
         "SP": 25.0,
         "Elem": "Quantum",
         "Threat": true,
@@ -5020,6 +4687,7 @@ var _monsterskill = {
         "Key": "Skill01",
         "Name": "Unreal Projection",
         "Desc": "Deals <1> Quantum DMG to a single target.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Quantum",
         "DMG": [
@@ -5030,6 +4698,7 @@ var _monsterskill = {
         "Key": "Skill02",
         "Name": "Rule of Force",
         "Desc": "Deals <1> Quantum DMG to a single target.",
+        "P": "1",
         "SP": 15.0,
         "Elem": "Quantum",
         "DMG": [
@@ -5040,6 +4709,7 @@ var _monsterskill = {
         "Key": "Skill03",
         "Name": "War Trample",
         "Desc": "Deals <1> Quantum DMG to a single target and units adjacent to the target.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Quantum",
         "DMG": [
@@ -5050,6 +4720,7 @@ var _monsterskill = {
         "Key": "Skill04",
         "Name": "Spiral Arrow",
         "Desc": "``Locks On` to a single target. Cast @End of Bow# to this target in the next action.",
+        "P": "1",
         "SP": 0,
         "Elem": "Quantum",
         "Prepare": [
@@ -5063,6 +4734,7 @@ var _monsterskill = {
         "Key": "Skill05",
         "Name": "End of Bow",
         "Desc": "Deals <1> Quantum DMG to a single target.",
+        "P": "1",
         "SP": 25.0,
         "Elem": "Quantum",
         "Threat": true,
@@ -5074,6 +4746,7 @@ var _monsterskill = {
         "Key": "Skill01",
         "Name": "Acchata: Forming Winds",
         "Desc": "Deals <1> Wind DMG to a single target.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Wind",
         "DMG": [
@@ -5084,6 +4757,7 @@ var _monsterskill = {
         "Key": "Skill02",
         "Name": "Cleansing Sweep",
         "Desc": "Deals <1> Wind DMG to all targets.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Wind",
         "DMG": [
@@ -5094,6 +4768,7 @@ var _monsterskill = {
         "Key": "Skill03",
         "Name": "Weaving Roots",
         "Desc": "Deals <1> Wind DMG to a single target and delays their actionby @30%#.",
+        "P": "1",
         "SP": 15.0,
         "Elem": "Wind",
         "DMG": [
@@ -5104,6 +4779,7 @@ var _monsterskill = {
         "Key": "Skill04",
         "Name": "Burgeoning Bloom",
         "Desc": "Summons @Abundance Lotus#.",
+        "P": "1",
         "SP": 0,
         "Summon": [
             8012200
@@ -5113,6 +4789,7 @@ var _monsterskill = {
         "Key": "Skill05",
         "Name": "Acchata: Roaring Thunder",
         "Desc": "Deals <1> Lightning DMG to a single target.",
+        "P": "2",
         "SP": 10.0,
         "Elem": "Elec",
         "DMG": [
@@ -5123,6 +4800,7 @@ var _monsterskill = {
         "Key": "Skill06",
         "Name": "Starfall, Mooncry",
         "Desc": "Deals <1> Lightning DMG to all targets.",
+        "P": "2",
         "SP": 15.0,
         "Elem": "Elec",
         "Threat": true,
@@ -5134,6 +4812,7 @@ var _monsterskill = {
         "Key": "Skill07",
         "Name": "Kalpa Descend",
         "Desc": "``Lock On` a target and cause Destruction Lotus to @Bloom#. At the same time, dispel Destruction Lotus's @Weakness Protected# effect. \nDestruction Lotus's will use @Havoc# during its next action.",
+        "P": "2",
         "SP": 0,
         "Status": [
             280150202,
@@ -5144,17 +4823,11 @@ var _monsterskill = {
             8012210
         ]
     },
-    "801502008": {
-        "Key": "Skill08",
-        "Name": "",
-        "Desc": "",
-        "SP": 0,
-        "Elem": "Imaginary"
-    },
     "801502009": {
         "Key": "Skill09",
         "Name": "Furor",
         "Desc": "Deals <1> Imaginary DMG to a single target and <2> Imaginary DMG to adjacent targets.",
+        "P": "3",
         "SP": 25.0,
         "Elem": "Imaginary",
         "DMG": [
@@ -5166,6 +4839,7 @@ var _monsterskill = {
         "Key": "Skill10",
         "Name": "Arbor Apotheosis",
         "Desc": "Deals <1> Imaginary DMG to all targets.",
+        "P": "3",
         "SP": 30.0,
         "Elem": "Imaginary",
         "Threat": true,
@@ -5177,6 +4851,7 @@ var _monsterskill = {
         "Key": "Skill11",
         "Name": "Weaving Roots",
         "Desc": "Deals <1> Imaginary DMG to a single target and delays their action by @30%.",
+        "P": "3",
         "SP": 30.0,
         "Elem": "Imaginary",
         "DMG": [
@@ -5187,6 +4862,7 @@ var _monsterskill = {
         "Key": "Skill12",
         "Name": "Burgeoning Bloom",
         "Desc": "Summons @Abundance Lotus#.",
+        "P": "3",
         "SP": 0,
         "Summon": [
             8012201
@@ -5196,6 +4872,7 @@ var _monsterskill = {
         "Key": "Skill13",
         "Name": "Kalpa Descend",
         "Desc": "``Lock On` a target and cause Destruction Lotus to @Bloom#. At the same time, dispel Destruction Lotus's @Weakness Protected# effect. \nDestruction Lotus's will use @Havoc# during its next action.",
+        "P": "3",
         "SP": 0,
         "Status": [
             280150202,
@@ -5206,17 +4883,11 @@ var _monsterskill = {
             8012211
         ]
     },
-    "801502014": {
-        "Key": "Skill14",
-        "Name": "",
-        "Desc": "",
-        "SP": 0,
-        "Elem": "Imaginary"
-    },
     "801502101": {
         "Key": "Skill01",
         "Name": "Acchata: Forming Winds",
         "Desc": "Deals <1> Wind DMG to a single target.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Wind",
         "DMG": [
@@ -5227,6 +4898,7 @@ var _monsterskill = {
         "Key": "Skill02",
         "Name": "Cleansing Sweep",
         "Desc": "Deals <1> Wind DMG to all targets.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Wind",
         "DMG": [
@@ -5237,6 +4909,7 @@ var _monsterskill = {
         "Key": "Skill03",
         "Name": "Weaving Roots",
         "Desc": "Deals <1> Wind DMG to a single target and delays their actionby @30%#.",
+        "P": "1",
         "SP": 15.0,
         "Elem": "Wind",
         "DMG": [
@@ -5247,6 +4920,7 @@ var _monsterskill = {
         "Key": "Skill04",
         "Name": "Burgeoning Bloom",
         "Desc": "Summons @Abundance Lotus#.",
+        "P": "1",
         "SP": 0,
         "Summon": [
             8012200
@@ -5256,6 +4930,7 @@ var _monsterskill = {
         "Key": "Skill05",
         "Name": "Acchata: Roaring Thunder",
         "Desc": "Deals <1> Lightning DMG to a single target.",
+        "P": "2",
         "SP": 10.0,
         "Elem": "Elec",
         "DMG": [
@@ -5266,6 +4941,7 @@ var _monsterskill = {
         "Key": "Skill06",
         "Name": "Starfall, Mooncry",
         "Desc": "Deals <1> Lightning DMG to all targets.",
+        "P": "2",
         "SP": 15.0,
         "Elem": "Elec",
         "Threat": true,
@@ -5277,6 +4953,7 @@ var _monsterskill = {
         "Key": "Skill07",
         "Name": "Kalpa Descend",
         "Desc": "``Lock On` a target and cause Destruction Lotus to @Bloom#. At the same time, dispel Destruction Lotus's @Weakness Protected# effect. \nDestruction Lotus's will use @Havoc# during its next action.",
+        "P": "2",
         "SP": 0,
         "Status": [
             280150202,
@@ -5287,17 +4964,11 @@ var _monsterskill = {
             8012210
         ]
     },
-    "801502108": {
-        "Key": "Skill08",
-        "Name": "",
-        "Desc": "",
-        "SP": 0,
-        "Elem": "Imaginary"
-    },
     "801502109": {
         "Key": "Skill09",
         "Name": "Furor",
         "Desc": "Deals <1> Imaginary DMG to a single target and <2> Imaginary DMG to adjacent targets.",
+        "P": "3",
         "SP": 25.0,
         "Elem": "Imaginary",
         "DMG": [
@@ -5309,6 +4980,7 @@ var _monsterskill = {
         "Key": "Skill10",
         "Name": "Arbor Apotheosis",
         "Desc": "Deals <1> Imaginary DMG to all targets.",
+        "P": "3",
         "SP": 30.0,
         "Elem": "Imaginary",
         "Threat": true,
@@ -5320,6 +4992,7 @@ var _monsterskill = {
         "Key": "Skill11",
         "Name": "Weaving Roots",
         "Desc": "Deals <1> Imaginary DMG to a single target and delays their action by @30%.",
+        "P": "3",
         "SP": 30.0,
         "Elem": "Imaginary",
         "DMG": [
@@ -5330,6 +5003,7 @@ var _monsterskill = {
         "Key": "Skill12",
         "Name": "Burgeoning Bloom",
         "Desc": "Summons @Abundance Lotus#.",
+        "P": "3",
         "SP": 0,
         "Summon": [
             8012201
@@ -5339,6 +5013,7 @@ var _monsterskill = {
         "Key": "Skill13",
         "Name": "Kalpa Descend",
         "Desc": "``Lock On` a target and cause Destruction Lotus to @Bloom#. At the same time, dispel Destruction Lotus's @Weakness Protected# effect. \nDestruction Lotus's will use @Havoc# during its next action.",
+        "P": "3",
         "SP": 0,
         "Status": [
             280150202,
@@ -5349,29 +5024,25 @@ var _monsterskill = {
             8012211
         ]
     },
-    "801502114": {
-        "Key": "Skill14",
-        "Name": "",
-        "Desc": "",
-        "SP": 0,
-        "Elem": "Imaginary"
-    },
     "801220001": {
         "Key": "Skill01",
         "Name": "Samsara",
         "Desc": "Reduces @1# Skill Point of the target.",
+        "P": "1",
         "SP": 0
     },
     "801220003": {
         "Key": "PassiveSkill01",
         "Name": "Moksha",
         "Desc": "After suffering a killing blow, restores @3# Skill Points of the target.",
+        "P": "1",
         "SP": 0
     },
     "801220002": {
         "Key": "PassiveSkill02",
         "Name": "Mend",
         "Desc": "At the start of each turn, restores @50% Max HP#.",
+        "P": "1",
         "SP": 0,
         "Status": [
             280150203
@@ -5381,18 +5052,21 @@ var _monsterskill = {
         "Key": "Skill01",
         "Name": "Samsara",
         "Desc": "Reduces @1# Skill Point of the target.",
+        "P": "1",
         "SP": 0
     },
     "801220103": {
         "Key": "PassiveSkill01",
         "Name": "Moksha",
         "Desc": "After suffering a killing blow, restores @3# Skill Points of the target.",
+        "P": "1",
         "SP": 0
     },
     "801220102": {
         "Key": "PassiveSkill02",
         "Name": "Mend",
         "Desc": "At the start of each turn, restores @50% Max HP#.",
+        "P": "1",
         "SP": 0,
         "Status": [
             280150203
@@ -5402,18 +5076,21 @@ var _monsterskill = {
         "Key": "Skill01",
         "Name": "Samsara",
         "Desc": "Reduces @1# Skill Point of the target.",
+        "P": "1",
         "SP": 0
     },
     "801220203": {
         "Key": "PassiveSkill01",
         "Name": "Moksha",
         "Desc": "After suffering a killing blow, restores @3# Skill Points of the target.",
+        "P": "1",
         "SP": 0
     },
     "801220202": {
         "Key": "PassiveSkill02",
         "Name": "Mend",
         "Desc": "At the start of each turn, restores @50% Max HP#.",
+        "P": "1",
         "SP": 0,
         "Status": [
             280150203
@@ -5423,18 +5100,21 @@ var _monsterskill = {
         "Key": "Skill01",
         "Name": "Samsara",
         "Desc": "Reduces @1# Skill Point of the target.",
+        "P": "1",
         "SP": 0
     },
     "801220303": {
         "Key": "PassiveSkill01",
         "Name": "Moksha",
         "Desc": "After suffering a killing blow, restores @3# Skill Points of the target.",
+        "P": "1",
         "SP": 0
     },
     "801220302": {
         "Key": "PassiveSkill02",
         "Name": "Mend",
         "Desc": "At the start of each turn, restores @50% Max HP#.",
+        "P": "1",
         "SP": 0,
         "Status": [
             280150203
@@ -5444,21 +5124,17 @@ var _monsterskill = {
         "Key": "Skill03",
         "Name": "Black Prana's Snare",
         "Desc": "Has @100%# Base Chance of afflicting a target with @Prana-Siphon# for @2# turns.\nPrana-Siphon: Decreases Maximum Recoverable HP by @40%#.",
+        "P": "1",
         "SP": 10.0,
         "Status": [
             30020030
         ]
     },
-    "801221002": {
-        "Key": "Skill02",
-        "Name": "",
-        "Desc": "",
-        "SP": 0
-    },
     "801221003": {
         "Key": "Skill04",
         "Name": "Havoc",
         "Desc": "Deals @59% Target Max HP# Lightning DMG to a single target. This DMG @ignores the target's DEF#.",
+        "P": "1",
         "SP": 20.0,
         "Elem": "Elec",
         "Threat": true
@@ -5467,6 +5143,7 @@ var _monsterskill = {
         "Key": "PassiveSkill01",
         "Name": "Repose",
         "Desc": "After suffering a killing blow, enters @Repose#.",
+        "P": "1",
         "SP": 0,
         "Status": [
             280150206
@@ -5476,6 +5153,7 @@ var _monsterskill = {
         "Key": "PassiveSkill02",
         "Name": "Bloom",
         "Desc": "When this unit is in the @Bloom# status, it will use @Havoc# in its next action. \nWhen the Destruction Lotus is Weakness Broken, defeated, or having the Bloom dispelled while in Bloom, Phantylia the Undying receives @Vulnerability#: Takes @50%# increased DMG for @1# turn and have their action delayed by @50%#, max @2# stacks.",
+        "P": "1",
         "SP": 0,
         "Status": [
             280150204,
@@ -5487,21 +5165,17 @@ var _monsterskill = {
         "Key": "Skill03",
         "Name": "Black Prana's Snare",
         "Desc": "Has @100%# Base Chance of afflicting a target with @Prana-Siphon# for @2# turns.\nPrana-Siphon: Decreases Maximum Recoverable HP by @40%#.",
+        "P": "1",
         "SP": 20.0,
         "Status": [
             30020030
         ]
     },
-    "801221102": {
-        "Key": "Skill02",
-        "Name": "",
-        "Desc": "",
-        "SP": 0
-    },
     "801221103": {
         "Key": "Skill04",
         "Name": "Havoc",
         "Desc": "Deals @59% Target Max HP# Imaginary DMG to a single target. This DMG @ignores the target's DEF#.",
+        "P": "1",
         "SP": 40.0,
         "Elem": "Imaginary",
         "Threat": true
@@ -5510,6 +5184,7 @@ var _monsterskill = {
         "Key": "PassiveSkill01",
         "Name": "Repose",
         "Desc": "After suffering a killing blow, enters @Repose#.",
+        "P": "1",
         "SP": 0,
         "Status": [
             280150206
@@ -5519,6 +5194,7 @@ var _monsterskill = {
         "Key": "PassiveSkill02",
         "Name": "Bloom",
         "Desc": "When this unit is in the @Bloom# status, it will use @Havoc# in its next action. \nWhen the Destruction Lotus is Weakness Broken, defeated, or having the Bloom dispelled while in Bloom, Phantylia the Undying receives @Vulnerability#: Takes @50%# increased DMG for @1# turn and have their action delayed by @50%#, max @2# stacks.",
+        "P": "1",
         "SP": 0,
         "Status": [
             280150204,
@@ -5530,21 +5206,17 @@ var _monsterskill = {
         "Key": "Skill03",
         "Name": "Black Prana's Snare",
         "Desc": "Has @100%# Base Chance of afflicting a target with @Prana-Siphon# for @2# turns.\nPrana-Siphon: Decreases Maximum Recoverable HP by @40%#.",
+        "P": "1",
         "SP": 10.0,
         "Status": [
             30020030
         ]
     },
-    "801221202": {
-        "Key": "Skill02",
-        "Name": "",
-        "Desc": "",
-        "SP": 0
-    },
     "801221203": {
         "Key": "Skill04",
         "Name": "Havoc",
         "Desc": "Deals @59% Target Max HP# Lightning DMG to a single target. This DMG @ignores the target's DEF#.",
+        "P": "1",
         "SP": 20.0,
         "Elem": "Elec",
         "Threat": true
@@ -5553,6 +5225,7 @@ var _monsterskill = {
         "Key": "PassiveSkill01",
         "Name": "Repose",
         "Desc": "After suffering a killing blow, enters @Repose#.",
+        "P": "1",
         "SP": 0,
         "Status": [
             280150206
@@ -5562,6 +5235,7 @@ var _monsterskill = {
         "Key": "PassiveSkill02",
         "Name": "Bloom",
         "Desc": "When this unit is in the @Bloom# status, it will use @Havoc# in its next action. \nWhen the Destruction Lotus is Weakness Broken, defeated, or having the Bloom dispelled while in Bloom, Phantylia the Undying receives @Vulnerability#: Takes @50%# increased DMG for @1# turn and have their action delayed by @50%#, max @2# stacks.",
+        "P": "1",
         "SP": 0,
         "Status": [
             280150204,
@@ -5573,21 +5247,17 @@ var _monsterskill = {
         "Key": "Skill03",
         "Name": "Black Prana's Snare",
         "Desc": "Has @100%# Base Chance of afflicting a target with @Prana-Siphon# for @2# turns.\nPrana-Siphon: Decreases Maximum Recoverable HP by @40%#.",
+        "P": "1",
         "SP": 20.0,
         "Status": [
             30020030
         ]
     },
-    "801221302": {
-        "Key": "Skill02",
-        "Name": "",
-        "Desc": "",
-        "SP": 0
-    },
     "801221303": {
         "Key": "Skill04",
         "Name": "Havoc",
         "Desc": "Deals @59% Target Max HP# Imaginary DMG to a single target. This DMG @ignores the target's DEF#.",
+        "P": "1",
         "SP": 40.0,
         "Elem": "Imaginary",
         "Threat": true
@@ -5596,6 +5266,7 @@ var _monsterskill = {
         "Key": "PassiveSkill01",
         "Name": "Repose",
         "Desc": "After suffering a killing blow, enters @Repose#.",
+        "P": "1",
         "SP": 0,
         "Status": [
             280150206
@@ -5605,6 +5276,7 @@ var _monsterskill = {
         "Key": "PassiveSkill02",
         "Name": "Bloom",
         "Desc": "When this unit is in the @Bloom# status, it will use @Havoc# in its next action. \nWhen the Destruction Lotus is Weakness Broken, defeated, or having the Bloom dispelled while in Bloom, Phantylia the Undying receives @Vulnerability#: Takes @50%# increased DMG for @1# turn and have their action delayed by @50%#, max @2# stacks.",
+        "P": "1",
         "SP": 0,
         "Status": [
             280150204,
@@ -5616,6 +5288,7 @@ var _monsterskill = {
         "Key": "Skill01",
         "Name": "Wingflap",
         "Desc": "Deals <1> Wind DMG to a single target, with a @100%# Base Chance to inflict @1# stack of ``Wind Shear`.\nWind Shear DoT: <2> Wind DMG, lasts @3# turns, max @5# stacks.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Wind",
         "Status": [
@@ -5630,6 +5303,7 @@ var _monsterskill = {
         "Key": "Skill02",
         "Name": "Meiotic Division",
         "Desc": "Produces 1 spawn of itself. This effect can be triggered again after 2 turns.",
+        "P": "1",
         "SP": 0,
         "Status": [
             280240104,
@@ -5639,17 +5313,11 @@ var _monsterskill = {
             8022010
         ]
     },
-    "802201003": {
-        "Key": "Skill03",
-        "Name": "",
-        "Desc": "",
-        "SP": 10.0,
-        "Elem": "Wind"
-    },
     "802201004": {
         "Key": "PassiveSkill01",
         "Name": "Entomon Eulogy",
         "Desc": "When receiving a killing blow, deals @50% Self Max HP# Wind DMG and @1.0# Wind Toughness DMG to all friendly units, and inflict ``Vulnerability`: DMG taken increased by @10%# for @3# turns, max @10# stacks.",
+        "P": "1",
         "SP": 0,
         "Elem": "Wind",
         "Status": [
@@ -5660,6 +5328,7 @@ var _monsterskill = {
         "Key": "Skill01",
         "Name": "Prepare to Fight",
         "Desc": "Enters the @Charge# state. Uses @Bursting Detonation# for the next action.",
+        "P": "1",
         "SP": 0,
         "Prepare": [
             802202002
@@ -5670,6 +5339,7 @@ var _monsterskill = {
         "Key": "Skill02",
         "Name": "Bursting Detonation",
         "Desc": "Detonates self and deals <1> Wind DMG to a single target and its adjacent targets, with a @100%# Base Chance to cause @Outrage# to the attacked targets for @2# turns.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Wind",
         "Threat": true,
@@ -5680,17 +5350,11 @@ var _monsterskill = {
             3.0
         ]
     },
-    "802202003": {
-        "Key": "Skill03",
-        "Name": "",
-        "Desc": "",
-        "SP": 10.0,
-        "Elem": "Wind"
-    },
     "802202004": {
         "Key": "PassiveSkill01",
         "Name": "Entomon Eulogy",
         "Desc": "When receiving a killing blow, deals @60% Self Max HP# Wind DMG and @1.0# Wind Toughness DMG to all friendly units, and inflict @2# layers of ``Vulnerability`: DMG taken increased by @10%# for @3# turns, max @10# stacks.",
+        "P": "1",
         "SP": 0,
         "Elem": "Wind",
         "Status": [
@@ -5701,6 +5365,7 @@ var _monsterskill = {
         "Key": "Skill01",
         "Name": "Time to Battle",
         "Desc": "Deals <1> Wind DMG to a single target, with a @100%# Base Chance to inflict @2# stacks of ``Wind Shear`.\nWind Shear DoT: <2> Wind DMG, lasts @3# turns, max @5# stacks.",
+        "P": "1 2 3",
         "SP": 10.0,
         "Elem": "Wind",
         "Status": [
@@ -5711,17 +5376,11 @@ var _monsterskill = {
             0.5
         ]
     },
-    "802401010": {
-        "Key": "Skill08",
-        "Name": "",
-        "Desc": "",
-        "SP": 10.0,
-        "Elem": "Wind"
-    },
     "802401002": {
         "Key": "Skill02",
         "Name": "War Gear",
         "Desc": "Deals <1> Wind DMG to a single target. If the target is currently suffering from @Wind Shear#, Wind Shear immediately causes DMG 1 time.",
+        "P": "1 2 3",
         "SP": 20.0,
         "Elem": "Wind",
         "Status": [
@@ -5735,6 +5394,7 @@ var _monsterskill = {
         "Key": "Skill03",
         "Name": "Cyclonic Swarm",
         "Desc": "Deals <1> Wind DMG to a all targets, with a @100%# Base Chance to inflict @1# stack of ``Wind Shear`.\nWind Shear DoT: <2> Wind DMG, lasts @3# turns, max @5# stacks.",
+        "P": "1 2 3",
         "SP": 10.0,
         "Elem": "Wind",
         "Status": [
@@ -5749,6 +5409,7 @@ var _monsterskill = {
         "Key": "Skill04",
         "Name": "Propagation",
         "Desc": "Spawns 2~3 @Juvenile True Sting# or @Lesser True Sting#.\n\nIn Phase 1, spawns 2 Juvenile True Stings.\nIn Phase 2, the first Propagation spawns an extra 1 Lesser True Sting, the next Propagations spawn an extra 1 Juvenile True Sting or Lesser True Sting randomly with 50% chance each.\nIn Phase 3, spawns an extra 1 Lesser True Sting.",
+        "P": "1 2 3",
         "SP": 0,
         "Summon": [
             8022010,
@@ -5759,6 +5420,7 @@ var _monsterskill = {
         "Key": "Skill05",
         "Name": "Ready Order",
         "Desc": "Enters the Charge state. Uses @Swarm Onslaught# for the next action.",
+        "P": "2 3",
         "SP": 0,
         "Prepare": [
             802401006
@@ -5768,6 +5430,7 @@ var _monsterskill = {
         "Key": "Skill06",
         "Name": "Swarm Onslaught",
         "Desc": "Dispels all Crowd Control debuffs and Weakness Break affecting True Stings.\nDeals <1> Wind DMG to all targets. When there are 0#1#2#3#4 other monsters on field, repeat 0#4#5#6#7 times: Deal <2> Wind DMG to a random target.\nEvery time a character takes DMG, there is a @100%# Base Chance of being inflicted with @1# stack of ``Wind Shear`.\nRevive @5# energy for all characters",
+        "P": "2 3",
         "SP": 10.0,
         "Elem": "Wind",
         "Threat": true,
@@ -5776,17 +5439,11 @@ var _monsterskill = {
             1.0
         ]
     },
-    "802401007": {
-        "Key": "Skill07",
-        "Name": "Swarm Onslaught",
-        "Desc": "",
-        "SP": 10.0,
-        "Elem": "Wind"
-    },
     "802401008": {
         "Key": "PassiveSkill01",
         "Name": "Transmission Pheromone",
         "Desc": "Each time a True Sting is spawned, all True Stings increase DMG dealt by @8%#.\nOnly 1 Transmission Pheromone effect can exist in battle at once.",
+        "P": "1 2 3",
         "SP": 0,
         "Status": [
             280240102
@@ -5796,6 +5453,7 @@ var _monsterskill = {
         "Key": "PassiveSkill02",
         "Name": "Entomon Eulogy",
         "Desc": "When receiving a killing blow, deals @20% Self Max HP# Wind DMG and @1.0# Wind Toughness DMG to all friendly units, and inflict @2# layers of ``Vulnerability`: DMG taken increased by @10%# for @3# turns, max @10# stacks.",
+        "P": "3",
         "SP": 0,
         "Elem": "Wind",
         "Status": [
@@ -5806,6 +5464,7 @@ var _monsterskill = {
         "Key": "Skill01",
         "Name": "Clock In",
         "Desc": "Deals <1> Physical DMG to a single target.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Phys",
         "DMG": [
@@ -5816,21 +5475,17 @@ var _monsterskill = {
         "Key": "PassiveSkill01",
         "Name": "Performance Boost",
         "Desc": "Receives 1 @Performance Point# after unleashing an attack, increasing DMG dealt by @50%#.\nPerformance Points can be seized by the attacker when this unit's Weakness is Broken or is defeated.",
+        "P": "1",
         "SP": 0,
         "Status": [
             280330101
         ]
     },
-    "803201003": {
-        "Key": "PassiveSkill02",
-        "Name": "",
-        "Desc": "",
-        "SP": 0
-    },
     "803202001": {
         "Key": "Skill01",
         "Name": "Appeal",
         "Desc": "Deals <1> Physical DMG to a single target and <2> Physical DMG to adjacent units.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Phys",
         "DMG": [
@@ -5842,21 +5497,17 @@ var _monsterskill = {
         "Key": "PassiveSkill01",
         "Name": "Performance Boost",
         "Desc": "Receives 1 @Performance Point# after unleashing an attack, increasing DMG dealt by @50%#.\nPerformance Points can be seized by the attacker when this unit's Weakness is Broken or is defeated.",
+        "P": "1",
         "SP": 0,
         "Status": [
             280330101
         ]
     },
-    "803202003": {
-        "Key": "PassiveSkill02",
-        "Name": "",
-        "Desc": "",
-        "SP": 0
-    },
     "803301001": {
         "Key": "Skill01",
         "Name": "Disciplined",
         "Desc": "Deals <1> Physical DMG to a single target.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Phys",
         "DMG": [
@@ -5867,6 +5518,7 @@ var _monsterskill = {
         "Key": "Skill02",
         "Name": "In Training...",
         "Desc": "Enters the Charge state. Uses @Work Culture Shock# in the next action.",
+        "P": "1",
         "SP": 0,
         "Prepare": [
             803301004
@@ -5876,6 +5528,7 @@ var _monsterskill = {
         "Key": "Skill03",
         "Name": "Work Culture Shock",
         "Desc": "Deals <1> Physical DMG to all targets.",
+        "P": "1",
         "SP": 20.0,
         "Elem": "Phys",
         "Threat": true,
@@ -5887,6 +5540,7 @@ var _monsterskill = {
         "Key": "Skill04",
         "Name": "720-Degree Review",
         "Desc": "Seizes all @Performance Points# from Grunt — Field Personnel and Grunt — Security Personnel.",
+        "P": "1",
         "SP": 0,
         "Status": [
             280330101
@@ -5896,6 +5550,7 @@ var _monsterskill = {
         "Key": "Skill05",
         "Name": "Team Building",
         "Desc": "Summons Interastral Peace Corporation Employee, and gives a @Performance Point# to all of them.",
+        "P": "1",
         "SP": 0,
         "Summon": [
             8032010,
@@ -5906,6 +5561,7 @@ var _monsterskill = {
         "Key": "Skill06",
         "Name": "Cost Reduction",
         "Desc": "Deals <1> Physical DMG to a single target.",
+        "P": "1",
         "SP": 15.0,
         "Elem": "Phys",
         "DMG": [
@@ -5916,6 +5572,7 @@ var _monsterskill = {
         "Key": "PassiveSkillInitiate",
         "Name": "Performance Boost",
         "Desc": "Receives 1 @Performance Point# after unleashing an attack, increasing DMG dealt by @50%#.\nPerformance Points can be seized by the attacker when this unit's Weakness is Broken or is defeated.",
+        "P": "1",
         "SP": 0,
         "Status": [
             280330101
@@ -5925,6 +5582,7 @@ var _monsterskill = {
         "Key": "Skill01",
         "Name": "Watchful Meteor",
         "Desc": "Deals <1> Wind DMG to a single target and has a @100%# Base Chance to inflict ``Wind Shear`.\nWind Shear DoT: <2> Wind DMG per stack. Lasts @2# turns, max @5# stacks.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Wind",
         "Status": [
@@ -5939,6 +5597,7 @@ var _monsterskill = {
         "Key": "Skill03",
         "Name": "Wind Walker",
         "Desc": "Deals <1> Wind DMG to the target and adjacent units, has a @100%# Base Chance to inflict ``Wind Shear`.\nWind Shear DoT: <2> Wind DMG per stack. Lasts @2# turns, max @5# stacks.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Wind",
         "Status": [
@@ -5953,6 +5612,7 @@ var _monsterskill = {
         "Key": "Skill04",
         "Name": "Wind-Twisting Crossbow",
         "Desc": "Enters the @Charge# state and ``Locks On` to all targets currently suffering @Wind Shear#. Cast @Windfall Storm# in the next action.",
+        "P": "1",
         "SP": 0,
         "Prepare": [
             800305004
@@ -5966,6 +5626,7 @@ var _monsterskill = {
         "Key": "Skill05",
         "Name": "Windfall Storm",
         "Desc": "Deals <1> Wind DMG to targets afflicted with Wind Shear. \nThis ability fails if no one on the target team suffers Wind Shear.",
+        "P": "1",
         "SP": 15.0,
         "Elem": "Wind",
         "Threat": true,
@@ -5980,35 +5641,17 @@ var _monsterskill = {
         "Key": "PassiveSkillInitiate",
         "Name": "Storm Cyclone",
         "Desc": "Increases @8%# ATK after attacking a target afflicted with Wind Shear, lasts @2# turns, max @5# stacks. \nThis buff is dispelled upon Weakness Break.",
+        "P": "1",
         "SP": 0,
         "Status": [
             280130202
-        ]
-    },
-    "800305006": {
-        "Key": "Skill06",
-        "Name": "Windfall Storm",
-        "Desc": "Deals Wind DMG to targets afflicted with Wind Shear. This ability fails if no one on the target team suffers Wind Shear.",
-        "SP": 10.0
-    },
-    "800305101": {
-        "Key": "Skill01",
-        "Name": "Watchful Meteor",
-        "Desc": "Deals <1> Wind DMG to a single target and has a @100%# Base Chance to inflict ``Wind Shear`.\nWind Shear DoT: <2> Wind DMG per stack. Lasts @3# turns, max @5# stacks.",
-        "SP": 10.0,
-        "Elem": "Wind",
-        "Status": [
-            30020003
-        ],
-        "DMG": [
-            3.0,
-            0.75
         ]
     },
     "800305102": {
         "Key": "Skill03",
         "Name": "Wind Walker",
         "Desc": "Deals <1> Wind DMG to the target and adjacent units, has a @100%# Base Chance to inflict ``Wind Shear`.\nWind Shear DoT: <2> Wind DMG per stack. Lasts @3# turns, max @5# stacks.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Wind",
         "Status": [
@@ -6023,6 +5666,7 @@ var _monsterskill = {
         "Key": "Skill04",
         "Name": "Wind-Twisting Crossbow",
         "Desc": "Enters the @Charge# state and locks on to all targets currently suffering Wind Shear. Cast @Windfall Storm# in the next action.",
+        "P": "1",
         "SP": 0,
         "Prepare": [
             800305104
@@ -6036,6 +5680,7 @@ var _monsterskill = {
         "Key": "Skill05",
         "Name": "Windfall Storm",
         "Desc": "Deals <1> Wind DMG to targets afflicted with @Wind Shear#, with a @100%# Base Chance to inflict ``Wind Shear` again. \nThis ability fails if no one on the target team suffers Wind Shear.",
+        "P": "1",
         "SP": 15.0,
         "Elem": "Wind",
         "Threat": true,
@@ -6050,34 +5695,17 @@ var _monsterskill = {
         "Key": "PassiveSkillInitiate",
         "Name": "Storm Cyclone",
         "Desc": "Increases @8%# ATK after attacking a target afflicted with Wind Shear, lasts @2# turns, max @10# stacks. \nThis buff is dispelled upon Weakness Break.",
+        "P": "1",
         "SP": 0,
         "Status": [
             280130202
         ]
     },
-    "800305106": {
-        "Key": "Skill06",
-        "Name": "Windfall Storm",
-        "Desc": "Deals Wind DMG to targets afflicted with Wind Shear. This ability fails if no one on the target team suffers Wind Shear.",
-        "SP": 10.0
-    },
-    "800305107": {
-        "Key": "Skill07",
-        "Name": "",
-        "Desc": "",
-        "SP": 0
-    },
-    "800305108": {
-        "Key": "Skill08",
-        "Name": "",
-        "Desc": "",
-        "SP": 15.0,
-        "Elem": "Wind"
-    },
     "800305109": {
         "Key": "Skill09",
         "Name": "Willing Wind",
         "Desc": "Summons @4# @Windspawns#.",
+        "P": "1",
         "SP": 0,
         "Elem": "Wind",
         "Summon": [
@@ -6088,6 +5716,7 @@ var _monsterskill = {
         "Key": "Skill01",
         "Name": "Rite of Great Arbor Metamorphosis",
         "Desc": "Continuously deal <1> Wind DMG to a random target, has a @100%# Base Chance to inflict ``Wind Shear`.\nWind Shear DoT: <2> Wind DMG per stack. Lasts @3# turns, max @5# stacks.",
+        "P": "1",
         "SP": 5.0,
         "Elem": "Wind",
         "Status": [
@@ -6102,6 +5731,7 @@ var _monsterskill = {
         "Key": "Skill02",
         "Name": "Guiding Vulturnus",
         "Desc": "Deals <1> Wind DMG to the targeted and adjacent allies, has a @100%# Base Chance to inflict ``Wind Shear`.\nWind Shear DoT: <2> Wind DMG per stack. Lasts @3# turns, max @5# stacks.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Wind",
         "Status": [
@@ -6116,6 +5746,7 @@ var _monsterskill = {
         "Key": "Skill03",
         "Name": "Arboreal Thorns",
         "Desc": "Deals <1> Wind DMG to a single target, has a @100%# Base Chance to inflict ``Wind Shear`.\nWind Shear DoT: <2> Wind DMG per stack. Lasts @3# turns, max @5# stacks.",
+        "P": "1",
         "SP": 15.0,
         "Elem": "Wind",
         "Status": [
@@ -6130,6 +5761,7 @@ var _monsterskill = {
         "Key": "Skill04",
         "Name": "Rite of Subduing Prana",
         "Desc": "Enters @Japa#. Cast @\"Black Prana's Snare\"# on all targets during the next action.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Wind",
         "Prepare": [
@@ -6143,6 +5775,7 @@ var _monsterskill = {
         "Key": "Skill05",
         "Name": "Black Prana's Snare",
         "Desc": "Has @100%# Base Chance of afflicting all targets with @Prana-Siphon# for @2# turns.\nPrana-Siphon: Decreases Maximum Recoverable HP by @30%#.",
+        "P": "1",
         "SP": 15.0,
         "Elem": "Wind",
         "Threat": true,
@@ -6154,6 +5787,7 @@ var _monsterskill = {
         "Key": "PassiveSkill02",
         "Name": "Leviathan's Lingering Power",
         "Desc": "The Doomsday Beast cannot be attacked until the Antimatter Engine, Disaster's Right Hand, and Dawn's Left Hand have all been destroyed.\nWhile Weakened, damage taken is increased by @900%#.",
+        "P": "1 2",
         "SP": 0,
         "Elem": "Quantum",
         "Status": [
@@ -6169,6 +5803,7 @@ var _monsterskill = {
         "Key": "Skill01",
         "Name": "Calamity Tear",
         "Desc": "Deals <1> Imaginary DMG to all targets.",
+        "P": "1",
         "SP": 5.0,
         "Elem": "Imaginary",
         "DMG": [
@@ -6179,6 +5814,7 @@ var _monsterskill = {
         "Key": "Skill02",
         "Name": "Tough Cuts",
         "Desc": "Deals <1> Imaginary DMG to all targets, with a @20% Base Chance to inflict ``Imprisonment` for @1# turn.\nImprisonment: Cannot take action, SPD decreased by @30%#, action delayed by @20%#.",
+        "P": "1 2",
         "SP": 5.0,
         "Elem": "Imaginary",
         "Status": [
@@ -6192,6 +5828,7 @@ var _monsterskill = {
         "Key": "Skill03",
         "Name": "The Breakdown of Tyranny",
         "Desc": "Deals <1> Imaginary DMG to all targets, with a @25% Base Chance to inflict ``Imprisonment` for @1# turn.\nImprisonment: Cannot take action, SPD decreased by @30%#, action delayed by @20%#.",
+        "P": "2",
         "SP": 10.0,
         "Elem": "Imaginary",
         "Status": [
@@ -6205,6 +5842,7 @@ var _monsterskill = {
         "Key": "Skill07",
         "Name": "Void Fission",
         "Desc": "@Buff# Disaster's Right Hand, restoring Toughness and boosting ATK by @60%# for @2# turns.",
+        "P": "1",
         "SP": 0,
         "Status": [
             280150103
@@ -6214,6 +5852,7 @@ var _monsterskill = {
         "Key": "Skill08",
         "Name": "Calamity Strike",
         "Desc": "@Buff# Dawn's Left Hand, restoring Toughness and boosting ATK by @60%# for @2# turns.",
+        "P": "1",
         "SP": 0,
         "Status": [
             280150103
@@ -6223,6 +5862,7 @@ var _monsterskill = {
         "Key": "Skill09",
         "Name": "Engine Boost",
         "Desc": "@Buffs# all friendly units except the user, restoring Toughness and boosting ATK by @60%# for @2# turns.",
+        "P": "2",
         "SP": 0,
         "Status": [
             280150103
@@ -6232,6 +5872,7 @@ var _monsterskill = {
         "Key": "Skill10",
         "Name": "Total Annihilation",
         "Desc": "Deals <1> Imaginary DMG to a single target.",
+        "P": "1 2",
         "SP": 15.0,
         "Elem": "Imaginary",
         "DMG": [
@@ -6242,6 +5883,7 @@ var _monsterskill = {
         "Key": "Skill11",
         "Name": "Cataclysm Precursor",
         "Desc": "Enters the Charge state. The next action uses @\"Impending Doom\"# on all targets.\nIcreases ATK by @60%# for @1# turn.",
+        "P": "2",
         "SP": 0,
         "Elem": "Quantum",
         "Prepare": [
@@ -6252,6 +5894,7 @@ var _monsterskill = {
         "Key": "Skill12",
         "Name": "Impending Doom",
         "Desc": "Deals <1> Quantum DMG to all targets.",
+        "P": "2",
         "SP": 15.0,
         "Elem": "Quantum",
         "Threat": true,
@@ -6259,21 +5902,11 @@ var _monsterskill = {
             3.6
         ]
     },
-    "801314107": {
-        "Key": "PassiveSkill03",
-        "Name": "Engine Slit",
-        "Desc": "The Antimatter Engine will change its Weakness Type every time it recovers from Weakness Break.\nDuring Phase 2, SPD increased by @40%#.",
-        "SP": 0,
-        "Elem": "Quantum",
-        "Status": [
-            280150104,
-            280150105
-        ]
-    },
     "801214201": {
         "Key": "Skill04",
         "Name": "Fallen Forge Hammer",
         "Desc": "Deals <1> Quantum DMG to a single target.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Quantum",
         "DMG": [
@@ -6284,6 +5917,7 @@ var _monsterskill = {
         "Key": "Skill05",
         "Name": "Fallen Star's Visit",
         "Desc": "Deals <1> Quantum DMG to a single target, with a @30%# Base Chance to inflict ``Entanglement` for @1# turn.\nEntanglement Base DMG: <2> Quantum DMG, action delayed by @30%#.",
+        "P": "1 2",
         "SP": 10.0,
         "Elem": "Quantum",
         "Status": [
@@ -6298,6 +5932,7 @@ var _monsterskill = {
         "Key": "Skill06",
         "Name": "When the Dawn Is Dark",
         "Desc": "Deals <1> Quantum DMG to a single target, with a @50%# Base Chance to inflict ``Entanglement` for @1# turn.\nEntanglement Base DMG: <2> Quantum DMG, action delayed by @30%#.",
+        "P": "2",
         "SP": 15.0,
         "Elem": "Quantum",
         "Status": [
@@ -6312,6 +5947,7 @@ var _monsterskill = {
         "Key": "PassiveSkill02",
         "Name": "Leviathan's Lingering Power",
         "Desc": "The Doomsday Beast cannot be attacked until the Antimatter Engine, Disaster's Right Hand, and Dawn's Left Hand have all been destroyed.\nWhile Weakened, damage taken is increased by @900%#.",
+        "P": "1 2",
         "SP": 0,
         "Elem": "Quantum",
         "Status": [
@@ -6327,6 +5963,7 @@ var _monsterskill = {
         "Key": "Skill01",
         "Name": "Calamity Tear",
         "Desc": "Deals <1> Imaginary DMG to all targets.",
+        "P": "1",
         "SP": 5.0,
         "Elem": "Imaginary",
         "DMG": [
@@ -6337,6 +5974,7 @@ var _monsterskill = {
         "Key": "Skill02",
         "Name": "Tough Cuts",
         "Desc": "Deals <1> Imaginary DMG to all targets.",
+        "P": "1 2",
         "SP": 10.0,
         "Elem": "Imaginary",
         "DMG": [
@@ -6347,6 +5985,7 @@ var _monsterskill = {
         "Key": "Skill03",
         "Name": "The Breakdown of Tyranny",
         "Desc": "Deals <1> Imaginary DMG to all targets.",
+        "P": "2",
         "SP": 15.0,
         "Elem": "Imaginary",
         "DMG": [
@@ -6357,6 +5996,7 @@ var _monsterskill = {
         "Key": "Skill07",
         "Name": "Void Fission",
         "Desc": "@Buff# Disaster's Right Hand, restoring Toughness and boosting ATK by @20%# for @2# turns.",
+        "P": "1",
         "SP": 0,
         "Status": [
             280150103
@@ -6366,6 +6006,7 @@ var _monsterskill = {
         "Key": "Skill08",
         "Name": "Calamity Strike",
         "Desc": "@Buff# Dawn's Left Hand, restoring Toughness and boosting ATK by @20%# for @2# turns.",
+        "P": "1",
         "SP": 0,
         "Status": [
             280150103
@@ -6375,6 +6016,7 @@ var _monsterskill = {
         "Key": "Skill09",
         "Name": "Engine Boost",
         "Desc": "@Buffs# all friendly units except the user, restoring Toughness and boosting ATK by @20%# for @2# turns.",
+        "P": "2",
         "SP": 0,
         "Status": [
             280150103
@@ -6384,6 +6026,7 @@ var _monsterskill = {
         "Key": "Skill10",
         "Name": "Total Annihilation",
         "Desc": "Deals <1> Imaginary DMG to a single target.",
+        "P": "1 2",
         "SP": 20.0,
         "Elem": "Imaginary",
         "DMG": [
@@ -6394,6 +6037,7 @@ var _monsterskill = {
         "Key": "Skill11",
         "Name": "Cataclysm Precursor",
         "Desc": "Enters the Charge state. The next action uses \"Impending Doom\" on all targets.",
+        "P": "2",
         "SP": 0,
         "Elem": "Quantum",
         "Prepare": [
@@ -6404,6 +6048,7 @@ var _monsterskill = {
         "Key": "Skill12",
         "Name": "Impending Doom",
         "Desc": "Deals <1> Quantum DMG to all targets.",
+        "P": "2",
         "SP": 15.0,
         "Elem": "Quantum",
         "Threat": true,
@@ -6411,21 +6056,11 @@ var _monsterskill = {
             3.4
         ]
     },
-    "801314407": {
-        "Key": "PassiveSkill03",
-        "Name": "Engine Slit",
-        "Desc": "The Antimatter Engine will change its Weakness Type every time it recovers from Weakness Break.\nDuring Phase 2, SPD increased by @50%#.",
-        "SP": 0,
-        "Elem": "Quantum",
-        "Status": [
-            280150104,
-            280150105
-        ]
-    },
     "801214501": {
         "Key": "Skill04",
         "Name": "Fallen Forge Hammer",
         "Desc": "Deals <1> Quantum DMG to a single target.",
+        "P": "1",
         "SP": 15.0,
         "Elem": "Quantum",
         "DMG": [
@@ -6436,6 +6071,7 @@ var _monsterskill = {
         "Key": "Skill05",
         "Name": "Fallen Star's Visit",
         "Desc": "Deals <1> Quantum DMG to a single target.",
+        "P": "1 2",
         "SP": 20.0,
         "Elem": "Quantum",
         "DMG": [
@@ -6446,6 +6082,7 @@ var _monsterskill = {
         "Key": "Skill06",
         "Name": "When the Dawn Is Dark",
         "Desc": "Deals <1> Quantum DMG to a single target.",
+        "P": "2",
         "SP": 20.0,
         "Elem": "Quantum",
         "DMG": [
@@ -6456,6 +6093,7 @@ var _monsterskill = {
         "Key": "Skill01",
         "Name": "Horn Gore",
         "Desc": "Deals <1> Wind DMG to a single target.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Wind",
         "DMG": [
@@ -6466,12 +6104,14 @@ var _monsterskill = {
         "Key": "SkillP01",
         "Name": "Rebound Roar",
         "Desc": "Upon receiving a killing blow, causes adjacent friendly units to act immediately.",
+        "P": "1",
         "SP": 0
     },
     "202205001": {
         "Key": "Skill01",
         "Name": "Wolf Predation",
         "Desc": "Deals <1> Lightning DMG to a single target, with a @100%# Base Chance to ``Shock` the target.\nShock DoT: <2> Lightning DMG, lasts @3# turns, max @1# stack.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Elec",
         "Status": [
@@ -6486,21 +6126,17 @@ var _monsterskill = {
         "Key": "Skill02",
         "Name": "Rallying Howl",
         "Desc": "Summons @1# @Shadow Jackhyena# with the same Current HP as itself.",
+        "P": "1",
         "SP": 0,
         "Summon": [
             2022051
         ]
     },
-    "202205003": {
-        "Key": "SkillP01",
-        "Name": "",
-        "Desc": "",
-        "SP": 0
-    },
     "202205101": {
         "Key": "Skill01",
         "Name": "Wolf Predation",
         "Desc": "Deals <1> Lightning DMG to a single target, with a @100%# Base Chance to ``Shock` the target.\nShock DoT: <2> Lightning DMG, lasts @3# turns, max @1# stack.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Elec",
         "Status": [
@@ -6515,6 +6151,7 @@ var _monsterskill = {
         "Key": "Skill01",
         "Name": "Mounted Crossbow",
         "Desc": "Repeat @6# times: Deals <1> Lightning DMG to a random target.",
+        "P": "1",
         "SP": 15.0,
         "Elem": "Elec",
         "DMG": [
@@ -6525,19 +6162,7 @@ var _monsterskill = {
         "Key": "Skill01",
         "Name": "Simian Strike",
         "Desc": "Consumes 1 stack of @Gusto# and deals <1> Quantum DMG to a locked-on target.",
-        "SP": 15.0,
-        "Elem": "Quantum",
-        "Status": [
-            220230201
-        ],
-        "DMG": [
-            4.75
-        ]
-    },
-    "202302002": {
-        "Key": "Skill02",
-        "Name": "Simian Strike",
-        "Desc": "Consumes 1 stack of @Gusto# and deals <1> Quantum DMG to a locked-on target.",
+        "P": "1",
         "SP": 15.0,
         "Elem": "Quantum",
         "Status": [
@@ -6551,6 +6176,7 @@ var _monsterskill = {
         "Key": "Skill03",
         "Name": "Fiery Majesty",
         "Desc": "Increases DMG dealtby @20% for @2# turns. Max @3# stacks.",
+        "P": "1",
         "SP": 0,
         "Status": [
             220230205
@@ -6560,6 +6186,7 @@ var _monsterskill = {
         "Key": "Skill04",
         "Name": "Wrathful Roar",
         "Desc": "Gains @3# stacks of @Gusto# and marks a random target for ``Monitoring`. Until Gusto is exhausted, any target that uses their Skill will become the new Monitored target.",
+        "P": "1",
         "SP": 0,
         "Threat": true,
         "Status": [
@@ -6567,22 +6194,11 @@ var _monsterskill = {
             220230204
         ]
     },
-    "202302005": {
-        "Key": "Skill05",
-        "Name": "",
-        "Desc": "",
-        "SP": 0
-    },
-    "202302006": {
-        "Key": "SkillP01",
-        "Name": "",
-        "Desc": "",
-        "SP": 0
-    },
     "200402101": {
         "Key": "Skill01",
         "Name": "Rapturous Wind",
         "Desc": "Deals <1> Ice DMG to a single target, and applies @Chilling Light# to self and all Flying swords: increase DMG dealt by @10%#, stackable, not dispelable.",
+        "P": "1 2 3",
         "SP": 10.0,
         "Elem": "Ice",
         "Status": [
@@ -6596,6 +6212,7 @@ var _monsterskill = {
         "Key": "Skill02",
         "Name": "Swallow Return",
         "Desc": "Summons 4 @Flying Swords#, applies @Formation Core# to the Flying Swords, and applies the @Sword Formation# effect to self. \nIn Phase 3, additionally grant @Ordeal# to one Flying Sword.\n\nSword Formation: Toughness locked, SPD increased by @60%#. When all Flying Swords are destroyed, dispels this and lose @20%# HP.\nOrdeal: Toughness increased from 1 to 2. When attacking, has a @100%# Base Chance to inflict ``Freeze`. Freeze Additional DMG: <1> Ice DMG, lasts @1# turn.",
+        "P": "2 3",
         "SP": 10.0,
         "Status": [
             220040211,
@@ -6614,6 +6231,7 @@ var _monsterskill = {
         "Key": "Skill03",
         "Name": "Ironthorn",
         "Desc": "Deals <1> Ice DMG to a single target, with a @100%# Base Chance to ``Freeze` the target. Freeze Additional DMG: <2> Ice DMG, lasts @1# turn.",
+        "P": "1 2 3",
         "SP": 15.0,
         "Elem": "Ice",
         "DMG": [
@@ -6625,6 +6243,7 @@ var _monsterskill = {
         "Key": "Skill04",
         "Name": "Ballad of Formation Breaker",
         "Desc": "Deals <1> Ice DMG to a single target and <2> Ice DMG to adjacent units.",
+        "P": "1 2 3",
         "SP": 10.0,
         "Elem": "Ice",
         "DMG": [
@@ -6636,6 +6255,7 @@ var _monsterskill = {
         "Key": "Skill05",
         "Name": "Qi Advance",
         "Desc": "Enters the Charge state. Cast @Cascading Laceration# on all targets in the next action.",
+        "P": "1 2 3",
         "SP": 10.0,
         "Prepare": [
             200402106
@@ -6645,6 +6265,7 @@ var _monsterskill = {
         "Key": "Skill06",
         "Name": "Cascading Laceration",
         "Desc": "Deals <1> Ice DMG to all targets.",
+        "P": "1 2 3",
         "SP": 10.0,
         "Elem": "Ice",
         "Threat": true,
@@ -6656,6 +6277,7 @@ var _monsterskill = {
         "Key": "Skill07",
         "Name": "Qi Converge",
         "Desc": "Locks on to a single target. After 2 turns, use @Aethereal Dreamflux# on the target.",
+        "P": "3",
         "SP": 0,
         "Prepare": [
             200402108
@@ -6665,6 +6287,7 @@ var _monsterskill = {
         "Key": "Skill08",
         "Name": "Aethereal Dreamflux",
         "Desc": "Deals <1> Ice DMG to a target. For every Flying Sword on field, deal an extra <2> Ice DMG. After using this ability, remove all Flying Swords on the field.",
+        "P": "3",
         "SP": 15.0,
         "Elem": "Ice",
         "Threat": true,
@@ -6673,46 +6296,39 @@ var _monsterskill = {
             3.0
         ]
     },
-    "200402109": {
-        "Key": "SkillP01",
-        "Name": "",
-        "Desc": "In Phase 3, Toughness becomes @1.5# times the original, and SPD is increased by @50#.",
-        "SP": 15.0
-    },
     "800204101": {
         "Key": "Skill01",
         "Name": "",
         "Desc": "",
+        "P": "1",
         "SP": 0
     },
     "800204102": {
         "Key": "Skill02",
         "Name": "",
         "Desc": "",
+        "P": "1",
         "SP": 0
     },
     "800204103": {
         "Key": "Skill03",
         "Name": "",
         "Desc": "",
+        "P": "1",
         "SP": 0
     },
     "800204104": {
         "Key": "PassiveSkill01",
         "Name": "",
         "Desc": "",
-        "SP": 0
-    },
-    "802401011": {
-        "Key": "Skill10",
-        "Name": "Propagation",
-        "Desc": "",
+        "P": "1",
         "SP": 0
     },
     "300101001": {
         "Key": "Skill01",
         "Name": "Throw Die",
         "Desc": "Deals <1> Physical DMG to a single target, with a @100%# Base Chance to Weaken them: Status RES decreased by @20%# for @1# turn.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Phys",
         "DMG": [
@@ -6726,6 +6342,7 @@ var _monsterskill = {
         "Key": "Skill01",
         "Name": "Dance Invite",
         "Desc": "Deals <1> Physical DMG to a single target, with a @50%# Base Chance to inflict ``Bleed` on them.\nBleed DoT: Every layer deals <2> Physical DMG, lasts @2# turns, max 10 layers.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Phys",
         "DMG": [
@@ -6737,6 +6354,7 @@ var _monsterskill = {
         "Key": "Skill01",
         "Name": "Dread",
         "Desc": "Increases Sanction Rate level by @33%# and deals <1> Imaginary DMG to all targets.\nHas a @100%# Base Chance to ``Weaken` them.\nWeaken: DMG dealt decreases by @30%#, lasts @2# turns.",
+        "P": "1",
         "SP": 5.0,
         "Elem": "Imaginary",
         "Status": [
@@ -6746,17 +6364,11 @@ var _monsterskill = {
             3.0
         ]
     },
-    "201301103": {
-        "Key": "Skill02",
-        "Name": "",
-        "Desc": "",
-        "SP": 10.0,
-        "Elem": "Imaginary"
-    },
     "201301104": {
         "Key": "Skill03",
         "Name": "Track Down",
         "Desc": "Deals <1> Imaginary DMG to 1 locked on target and removes their Lock On state, with a @100%# Base Chance of causing ``Imprisonment`: Action delayed by @60%# for @1# turn.",
+        "P": "1",
         "SP": 15.0,
         "Elem": "Imaginary",
         "Threat": true,
@@ -6772,6 +6384,7 @@ var _monsterskill = {
         "Key": "SkillP01",
         "Name": "Penal Code",
         "Desc": "Sanction Rate level increases by @33%# when allies use Skills or Ultimates to attack. \nWhen Sanction Rate is full, enters @Sanction Mode: Punisher#, SPD increased by @75%#, ``Locks On` to @3# targets, start using @Track Down#, and summons @2# @Entranced Ingenium: Illumination Dragonfish#.",
+        "P": "1",
         "SP": 0,
         "Prepare": [
             201301104
@@ -6788,6 +6401,7 @@ var _monsterskill = {
         "Key": "Skill01",
         "Name": "Thunder-Shock",
         "Desc": "Deals <1> Lightning DMG to a single target.",
+        "P": "1",
         "SP": 15.0,
         "Elem": "Elec",
         "DMG": [
@@ -6798,6 +6412,7 @@ var _monsterskill = {
         "Key": "Skill02",
         "Name": "Punishing Bolts",
         "Desc": "Deals <1> Lightning DMG to a single target and adjacent units.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Elec",
         "DMG": [
@@ -6808,6 +6423,7 @@ var _monsterskill = {
         "Key": "Skill03",
         "Name": "Thudding Calamity",
         "Desc": "Deals <1> Lightning DMG to a single target.",
+        "P": "1",
         "SP": 20.0,
         "Elem": "Elec",
         "Threat": true,
@@ -6815,16 +6431,11 @@ var _monsterskill = {
             4.5
         ]
     },
-    "202301104": {
-        "Key": "Skill04",
-        "Name": "",
-        "Desc": "",
-        "SP": 0
-    },
     "202301105": {
         "Key": "Skill05",
         "Name": "Sympathicus",
         "Desc": "Consumes @15% Self Max HP# to summon@2# Mara-Struck Soldiers and @2# Disciples of Sanctus Medicus: Internal Alchemist. \nAt the same time, lock on to the target with the lowest current HP percentage and make all friendly units focus their attacks on this target.",
+        "P": "1",
         "SP": 0,
         "Threat": true,
         "Summon": [
@@ -6836,40 +6447,39 @@ var _monsterskill = {
         "Key": "SkillP01",
         "Name": "Vigor Draining",
         "Desc": "When there are other friendly units with @Rebirth# on the field, they have @Draining Hit#.\n\nDraining Hit:\nThunder-Shock restores @3% Max HP#\nPunishing Bolts restores @9% Max HP#\nThudding Calamity restores @24% Max HP#",
+        "P": "1",
         "SP": 0,
         "Status": [
             220220101,
             220230101
         ]
     },
-    "200402007": {
-        "Key": "SkillP01",
-        "Name": "",
-        "Desc": "",
-        "SP": 0
-    },
     "800206101": {
         "Key": "Skill01",
         "Name": "S—S—S—Scared",
         "Desc": "The Trotter got spooked and will flee in 2 turns.",
+        "P": "1",
         "SP": 0
     },
     "800206102": {
         "Key": "Skill02",
         "Name": "Run... Run!",
         "Desc": "The Treasure Trotter is panicking and will flee in 1 turn.",
+        "P": "1",
         "SP": 0
     },
     "800206103": {
         "Key": "Skill03",
         "Name": "Phew... Escaped",
         "Desc": "The Trotter flees in an instant.",
+        "P": "1",
         "SP": 0
     },
     "800206104": {
         "Key": "SkillP01",
         "Name": "T—Taking Revenge",
         "Desc": "When a friendly unit is attacked, this unit will attack all targets. The attack count is equal to the number of friendly units hit by the previous attack.",
+        "P": "1",
         "SP": 0,
         "Elem": "Fire"
     },
@@ -6877,126 +6487,147 @@ var _monsterskill = {
         "Key": "Skill01",
         "Name": "S—S—S—Scared",
         "Desc": "The Trotter got spooked and will flee in 2 turns.",
+        "P": "1",
         "SP": 0
     },
     "800207102": {
         "Key": "Skill02",
         "Name": "Run... Run!",
         "Desc": "The Treasure Trotter is panicking and will flee in 1 turn.",
+        "P": "1",
         "SP": 0
     },
     "800207103": {
         "Key": "Skill03",
         "Name": "Phew... Escaped",
         "Desc": "The Trotter flees in an instant.",
+        "P": "1",
         "SP": 0
     },
     "800207104": {
         "Key": "SkillP01",
         "Name": "C—Cure You",
         "Desc": "When a friendly unit other than the Trotter of Abundance is attacked, consumes this unit's own HP to heal the attacked friendly unit.",
+        "P": "1",
         "SP": 0
     },
     "800208201": {
         "Key": "Skill01",
         "Name": "S—S—S—Scared",
         "Desc": "The Trotter got spooked and will flee in 2 turns.",
+        "P": "1",
         "SP": 0
     },
     "800208202": {
         "Key": "Skill02",
         "Name": "Run... Run!",
         "Desc": "The Treasure Trotter is panicking and will flee in 1 turn.",
+        "P": "1",
         "SP": 0
     },
     "800208203": {
         "Key": "Skill03",
         "Name": "Phew... Escaped",
         "Desc": "The Trotter flees in an instant.",
+        "P": "1",
         "SP": 0
     },
     "800208204": {
         "Key": "SkillP01",
         "Name": "P—Protect You",
         "Desc": "When entering battle, applies \"P—Protect You\" to all friendly units. Each stack of \"P—Protect You\" can nullify all DMG received from 1 incoming hit except for DoTs. \"P—Protect You\" stacks are shared across the team.",
+        "P": "1",
         "SP": 0
     },
     "800205401": {
         "Key": "Skill01",
         "Name": "S—S—S—Scared",
         "Desc": "The Trotter got spooked and will flee in 2 turns.",
+        "P": "1",
         "SP": 0
     },
     "800205402": {
         "Key": "Skill02",
         "Name": "Run... Run!",
         "Desc": "The Treasure Trotter is panicking and will flee in 1 turn.",
+        "P": "1",
         "SP": 0
     },
     "800205403": {
         "Key": "Skill03",
         "Name": "Phew... Escaped",
         "Desc": "The Trotter flees in an instant.",
+        "P": "1",
         "SP": 0
     },
     "800205501": {
         "Key": "Skill01",
         "Name": "S—S—S—Scared",
         "Desc": "The Trotter got spooked and will flee in 2 turns.",
+        "P": "1",
         "SP": 0
     },
     "800205502": {
         "Key": "Skill02",
         "Name": "Run... Run!",
         "Desc": "The Treasure Trotter is panicking and will flee in 1 turn.",
+        "P": "1",
         "SP": 0
     },
     "800205503": {
         "Key": "Skill03",
         "Name": "Phew... Escaped",
         "Desc": "The Trotter flees in an instant.",
+        "P": "1",
         "SP": 0
     },
     "800205601": {
         "Key": "Skill01",
         "Name": "S—S—S—Scared",
         "Desc": "The Trotter got spooked and will flee in 2 turns.",
+        "P": "1",
         "SP": 0
     },
     "800205602": {
         "Key": "Skill02",
         "Name": "Run... Run!",
         "Desc": "The Treasure Trotter is panicking and will flee in 1 turn.",
+        "P": "1",
         "SP": 0
     },
     "800205603": {
         "Key": "Skill03",
         "Name": "Phew... Escaped",
         "Desc": "The Trotter flees in an instant.",
+        "P": "1",
         "SP": 0
     },
     "800205701": {
         "Key": "Skill01",
         "Name": "S—S—S—Scared",
         "Desc": "The Trotter got spooked and will flee in 2 turns.",
+        "P": "1",
         "SP": 0
     },
     "800205702": {
         "Key": "Skill02",
         "Name": "Run... Run!",
         "Desc": "The Treasure Trotter is panicking and will flee in 1 turn.",
+        "P": "1",
         "SP": 0
     },
     "800205703": {
         "Key": "Skill03",
         "Name": "Phew... Escaped",
         "Desc": "The Trotter flees in an instant.",
+        "P": "1",
         "SP": 0
     },
     "300208901": {
         "Key": "Skill01",
         "Name": "",
         "Desc": "",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Phys"
     },
@@ -7004,6 +6635,7 @@ var _monsterskill = {
         "Key": "Skill02",
         "Name": "",
         "Desc": "",
+        "P": "1",
         "SP": 0,
         "Elem": "Phys"
     },
@@ -7011,24 +6643,28 @@ var _monsterskill = {
         "Key": "Skill01",
         "Name": "S—S—S—Scared",
         "Desc": "The Trotter got spooked and will flee in 2 turns.",
+        "P": "1",
         "SP": 0
     },
     "800209102": {
         "Key": "Skill02",
         "Name": "Run... Run!",
         "Desc": "The Treasure Trotter is panicking and will flee in 1 turn.",
+        "P": "1",
         "SP": 0
     },
     "800209103": {
         "Key": "Skill03",
         "Name": "Phew... Escaped",
         "Desc": "The Trotter flees in an instant.",
+        "P": "1",
         "SP": 0
     },
     "800305201": {
         "Key": "Skill01",
         "Name": "Watchful Meteor",
         "Desc": "Deals Wind DMG to a single target and has a high chance to inflict Wind Shear.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Wind"
     },
@@ -7036,6 +6672,7 @@ var _monsterskill = {
         "Key": "Skill03",
         "Name": "Wind Walker",
         "Desc": "Deals minor Wind DMG to the target and units adjacent to the target, with a chance to inflict Wind Shear.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Wind"
     },
@@ -7043,12 +6680,14 @@ var _monsterskill = {
         "Key": "Skill04",
         "Name": "Wind-Twisting Crossbow",
         "Desc": "Enters the Charge state and locks on to all targets currently suffering Wind Shear. Cast Windfall Storm in the next action.",
+        "P": "1",
         "SP": 0
     },
     "800305204": {
         "Key": "Skill05",
         "Name": "Windfall Storm",
         "Desc": "Deals Wind DMG to targets afflicted with Wind Shear. This ability fails if no one on the target team suffers Wind Shear.",
+        "P": "1",
         "SP": 15.0,
         "Elem": "Wind",
         "Threat": true
@@ -7057,18 +6696,14 @@ var _monsterskill = {
         "Key": "PassiveSkillInitiate",
         "Name": "Storm Cyclone",
         "Desc": "Slightly increases ATK after attacking a target afflicted with Wind Shear. This buff is dispelled upon Weakness Break.",
+        "P": "1",
         "SP": 0
-    },
-    "800305206": {
-        "Key": "Skill06",
-        "Name": "Windfall Storm",
-        "Desc": "Deals Wind DMG to targets afflicted with Wind Shear. This ability fails if no one on the target team suffers Wind Shear.",
-        "SP": 10.0
     },
     "801301301": {
         "Key": "Skill01",
         "Name": "Unreal Projection",
         "Desc": "Deals Quantum DMG to a single target.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Quantum"
     },
@@ -7076,6 +6711,7 @@ var _monsterskill = {
         "Key": "Skill02",
         "Name": "Rule of Force",
         "Desc": "Deals Quantum DMG to a single target.",
+        "P": "1",
         "SP": 15.0,
         "Elem": "Quantum"
     },
@@ -7083,6 +6719,7 @@ var _monsterskill = {
         "Key": "Skill03",
         "Name": "War Trample",
         "Desc": "Deals minor Quantum DMG to a single target and units adjacent to the target.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Quantum"
     },
@@ -7090,6 +6727,7 @@ var _monsterskill = {
         "Key": "Skill04",
         "Name": "Spiral Arrow",
         "Desc": "Locks on to a single target. Cast End of Bow to this target in the next action.",
+        "P": "1",
         "SP": 0,
         "Elem": "Quantum"
     },
@@ -7097,6 +6735,7 @@ var _monsterskill = {
         "Key": "Skill05",
         "Name": "End of Bow",
         "Desc": "Deals massive Quantum DMG to a single target, with a high chance to inflict Entanglement.",
+        "P": "1",
         "SP": 25.0,
         "Elem": "Quantum",
         "Threat": true
@@ -7105,6 +6744,7 @@ var _monsterskill = {
         "Key": "Skill01",
         "Name": "Drink Invite",
         "Desc": "Deals <1> Physical DMG to a single target.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Phys",
         "DMG": [
@@ -7115,102 +6755,119 @@ var _monsterskill = {
         "Key": "Skill02",
         "Name": "Libation of Sweetness",
         "Desc": "Upon taking fatal DMG, increases adjacent friendly units' SPD by @30%#, but will deal @1% Max HP# Physical DMG to them and inflict them with Bleed.",
+        "P": "1",
         "SP": 0
     },
     "800205801": {
         "Key": "Skill01",
         "Name": "S—S—S—Scared",
         "Desc": "The Trotter got spooked and will flee in 2 turns.",
+        "P": "1",
         "SP": 0
     },
     "800205802": {
         "Key": "Skill02",
         "Name": "Run... Run!",
         "Desc": "The Treasure Trotter is panicking and will flee in 1 turn.",
+        "P": "1",
         "SP": 0
     },
     "800205803": {
         "Key": "Skill03",
         "Name": "Phew... Escaped",
         "Desc": "The Trotter flees in an instant.",
+        "P": "1",
         "SP": 0
     },
     "800205901": {
         "Key": "Skill01",
         "Name": "S—S—S—Scared",
         "Desc": "The Trotter got spooked and will flee in 2 turns.",
+        "P": "1",
         "SP": 0
     },
     "800205902": {
         "Key": "Skill02",
         "Name": "Run... Run!",
         "Desc": "The Treasure Trotter is panicking and will flee in 1 turn.",
+        "P": "1",
         "SP": 0
     },
     "800205903": {
         "Key": "Skill03",
         "Name": "Phew... Escaped",
         "Desc": "The Trotter flees in an instant.",
+        "P": "1",
         "SP": 0
     },
     "800210001": {
         "Key": "Skill01",
         "Name": "S—S—S—Scared",
         "Desc": "The Trotter got spooked and will flee in 2 turns.",
+        "P": "1",
         "SP": 0
     },
     "800210002": {
         "Key": "Skill02",
         "Name": "Run... Run!",
         "Desc": "The Treasure Trotter is panicking and will flee in 1 turn.",
+        "P": "1",
         "SP": 0
     },
     "800210003": {
         "Key": "Skill03",
         "Name": "Phew... Escaped",
         "Desc": "The Trotter flees in an instant.",
+        "P": "1",
         "SP": 0
     },
     "800210101": {
         "Key": "Skill01",
         "Name": "S—S—S—Scared",
         "Desc": "The Trotter got spooked and will flee in 2 turns.",
+        "P": "1",
         "SP": 0
     },
     "800210102": {
         "Key": "Skill02",
         "Name": "Run... Run!",
         "Desc": "The Treasure Trotter is panicking and will flee in 1 turn.",
+        "P": "1",
         "SP": 0
     },
     "800210103": {
         "Key": "Skill03",
         "Name": "Phew... Escaped",
         "Desc": "The Trotter flees in an instant.",
+        "P": "1",
         "SP": 0
     },
     "800210201": {
         "Key": "Skill01",
         "Name": "S—S—S—Scared",
         "Desc": "The Trotter got spooked and will flee in 2 turns.",
+        "P": "1",
         "SP": 0
     },
     "800210202": {
         "Key": "Skill02",
         "Name": "Run... Run!",
         "Desc": "The Treasure Trotter is panicking and will flee in 1 turn.",
+        "P": "1",
         "SP": 0
     },
     "800210203": {
         "Key": "Skill03",
         "Name": "Phew... Escaped",
         "Desc": "The Trotter flees in an instant.",
+        "P": "1",
         "SP": 0
     },
     "300203003": {
         "Key": "SkillP01",
         "Name": "Hearty Revelry",
         "Desc": "Upon being attacked or taking DMG from DoT effects, gains a stack of SoulGlad Revel: DMG dealt increases by @50%#, max @4# stacks.",
+        "P": "1",
         "SP": 0,
         "Status": [
             230020301
@@ -7220,6 +6877,7 @@ var _monsterskill = {
         "Key": "Skill01",
         "Name": "Piety",
         "Desc": "Deals <1> Physical DMG to a single target.",
+        "P": "1 2",
         "SP": 15.0,
         "Elem": "Phys",
         "DMG": [
@@ -7230,6 +6888,7 @@ var _monsterskill = {
         "Key": "Skill02",
         "Name": "Imbue Devotion",
         "Desc": "Deals <1> Physical DMG to a single target and <2> Physical DMG to adjacent units.",
+        "P": "1 2",
         "SP": 10.0,
         "Elem": "Phys",
         "DMG": [
@@ -7241,6 +6900,7 @@ var _monsterskill = {
         "Key": "Skill03",
         "Name": "Spear & Shield",
         "Desc": "Randomly summons statues of \"Speartip,\" \"The Shield,\" and \"The Honored.\"",
+        "P": "1 2",
         "SP": 0,
         "Summon": [
             3021020,
@@ -7252,6 +6912,7 @@ var _monsterskill = {
         "Key": "Skill04",
         "Name": "Soul of Tenacity",
         "Desc": "Casts a Soul of Beauty from one of the statues. The @Soulfreed# statue's abilities are enhanced, lasting @3# turns.",
+        "P": "1 2",
         "SP": 0,
         "Threat": true,
         "Status": [
@@ -7262,6 +6923,7 @@ var _monsterskill = {
         "Key": "Skill05",
         "Name": "Hymn of Gorgeous Courage",
         "Desc": "Deals <1> Physical DMG to all targets.",
+        "P": "1 2",
         "SP": 10.0,
         "Elem": "Phys",
         "Threat": true,
@@ -7269,21 +6931,11 @@ var _monsterskill = {
             3.6
         ]
     },
-    "302401007": {
-        "Key": "Skill07",
-        "Name": "Spear & Shield",
-        "Desc": "Randomly summons statues of \"Speartip,\" \"The Shield,\" and \"The Honored.\"",
-        "SP": 0,
-        "Summon": [
-            3021020,
-            3021030,
-            3021040
-        ]
-    },
     "202302101": {
         "Key": "Skill01",
         "Name": "Simian Strike",
         "Desc": "Consumes all stacks of @Gusto#, dealing <1> Quantum DMG to the ``Monitored` target. For every stack of @Gusto# consumed, deal an extra <2> Quantum DMG.",
+        "P": "1",
         "SP": 15.0,
         "Elem": "Quantum",
         "Threat": true,
@@ -7300,6 +6952,7 @@ var _monsterskill = {
         "Key": "Skill02",
         "Name": "Wrathful Roar",
         "Desc": "Marks a random target for ``Monitoring`. When a character uses their Skill, Monitoring will be moved to the newest Skill user, and the Ape gains 1 stack of @Gusto#.\nThe next action uses @Simian Strike#, consuming all stacks of Gusto.\nAccumulated Gusto stacks will be cleared when this unit has its Weakness Broken.",
+        "P": "1",
         "SP": 0,
         "Threat": true,
         "Prepare": [
@@ -7310,32 +6963,22 @@ var _monsterskill = {
             220230211
         ]
     },
-    "202302103": {
-        "Key": "Skill03",
-        "Name": "",
-        "Desc": "",
-        "SP": 0
-    },
     "202302104": {
         "Key": "Skill05",
         "Name": "Simian Howl",
         "Desc": "Deals <1> Quantum DMG to all targets.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Quantum",
         "DMG": [
             2.5
         ]
     },
-    "202302105": {
-        "Key": "SkillP01",
-        "Name": "",
-        "Desc": "",
-        "SP": 0
-    },
     "202303101": {
         "Key": "Skill01",
         "Name": "Rite of Great Arbor Metamorphosis",
         "Desc": "Continuously deal <1> Wind DMG to a random target, has a @100%# Base Chance to inflict ``Wind Shear`.\nWind Shear DoT: <2> Wind DMG per stack. Lasts @3# turns, max @5# stacks.",
+        "P": "1",
         "SP": 5.0,
         "Elem": "Wind",
         "Status": [
@@ -7350,6 +6993,7 @@ var _monsterskill = {
         "Key": "Skill02",
         "Name": "Guiding Vulturnus",
         "Desc": "Deals <1> Wind DMG to the targeted and adjacent allies, has a @100%# Base Chance to inflict ``Wind Shear`.\nWind Shear DoT: <2> Wind DMG per stack. Lasts @3# turns, max @5# stacks.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Wind",
         "Status": [
@@ -7364,6 +7008,7 @@ var _monsterskill = {
         "Key": "Skill03",
         "Name": "Arboreal Thorns",
         "Desc": "Deals <1> Wind DMG to a single target, has a @100%# Base Chance to inflict ``Wind Shear`.\nWind Shear DoT: <2> Wind DMG per stack. Lasts @3# turns, max @5# stacks.",
+        "P": "1",
         "SP": 15.0,
         "Elem": "Wind",
         "Status": [
@@ -7378,6 +7023,7 @@ var _monsterskill = {
         "Key": "Skill05",
         "Name": "Black Prana's Snare",
         "Desc": "Has @100%# Base Chance of afflicting all targets with @Stackable Prana-Siphon# for @3# turns.\nStackable Prana-Siphon: Unrecoverable Black HP increases by @20%# every stack, max @50%#. Lasts @3# turns.",
+        "P": "1",
         "SP": 15.0,
         "Elem": "Wind",
         "Threat": true,
@@ -7389,6 +7035,7 @@ var _monsterskill = {
         "Key": "SkillP01",
         "Name": "Vitals Drained",
         "Desc": "After attacking a target with @Stackable Prana-Siphon#, the amount of HP lost in this attack will be added to the @Stackable Prana-Siphon#'s black HP, and refreshes its duration.",
+        "P": "1",
         "SP": 0,
         "Elem": "Wind",
         "Threat": true
@@ -7397,6 +7044,7 @@ var _monsterskill = {
         "Key": "Skill01",
         "Name": "Funereal Kiss",
         "Desc": "Deals <1> Physical DMG to a single target.",
+        "P": "1 2",
         "SP": 15.0,
         "Elem": "Phys",
         "DMG": [
@@ -7407,6 +7055,7 @@ var _monsterskill = {
         "Key": "Skill02",
         "Name": "Sunken Rain",
         "Desc": "Deals <1> Physical DMG to all targets.",
+        "P": "1 2",
         "SP": 10.0,
         "Elem": "Phys",
         "DMG": [
@@ -7417,6 +7066,7 @@ var _monsterskill = {
         "Key": "Skill03",
         "Name": "Biting Obituary",
         "Desc": "Increases DMG dealt by @100%# for 1 turn. This effect is removed when this unit become Weakness Broken.",
+        "P": "1 2",
         "SP": 0,
         "Status": [
             230140207
@@ -7426,6 +7076,7 @@ var _monsterskill = {
         "Key": "Skill04",
         "Name": "Fading Radiance",
         "Desc": "Enters the @Sunset# state. Gains 1 stack each time a character uses Basic ATK, Skill, or Ultimate. When 3 stacks are gained, immediately uses @Losing Eventide Light# on the last-acting character. This effect is removed after using Losing Eventide Light once or after becoming Weakness Broken.",
+        "P": "1",
         "SP": 0,
         "Threat": true,
         "Status": [
@@ -7436,6 +7087,7 @@ var _monsterskill = {
         "Key": "Skill05",
         "Name": "Losing Eventide Light",
         "Desc": "Immediately launches a killing blow on the last-acting character who used Basic ATK, Skill, or Ultimate, and inflicts @Morbid Dream# on them.",
+        "P": "1",
         "SP": 0,
         "Threat": true,
         "Status": [
@@ -7446,6 +7098,7 @@ var _monsterskill = {
         "Key": "Skill06",
         "Name": "Go Into That Good Night",
         "Desc": "Revive all energy for all characters, and enters the @Nightfall# state, locking onto the 2 characters who are due to act next. Uses @Watery Dissolution# in the next action.",
+        "P": "2",
         "SP": 0,
         "Threat": true,
         "Status": [
@@ -7456,51 +7109,37 @@ var _monsterskill = {
         "Key": "Skill07",
         "Name": "Watery Dissolution",
         "Desc": "Immediately deals killing blow to all locked-on targets, making them enter @Morbid Dream#. If no targets are being locked on, randomly lock on to two targets.",
+        "P": "2",
         "SP": 0,
         "Threat": true
-    },
-    "301402008": {
-        "Key": "Skill08",
-        "Name": "",
-        "Desc": "",
-        "SP": 0
     },
     "301402009": {
         "Key": "PassiveSkill02",
         "Name": "Sad True Lover Never Find My Grave",
         "Desc": "Whenever a target enters the @Morbid Dream# state, summons a corresponding @Sombrous Sepulcher#. When all targets enter the Morbid Dream state or are knocked down, this battle will be considered a defeat.",
+        "P": "1 2",
         "SP": 0
     },
     "301402010": {
         "Key": "Skill10",
         "Name": "",
         "Desc": "",
+        "P": "1",
         "SP": 0,
         "Threat": true
-    },
-    "301402011": {
-        "Key": "Skill11",
-        "Name": "",
-        "Desc": "",
-        "SP": 10.0,
-        "Elem": "Phys"
     },
     "301402012": {
         "Key": "PassiveSkill02",
         "Name": "",
         "Desc": "",
-        "SP": 0
-    },
-    "800304201": {
-        "Key": "Skill01",
-        "Name": "",
-        "Desc": "",
+        "P": "1 2",
         "SP": 0
     },
     "800304202": {
         "Key": "Skill02",
         "Name": "Fleeting Gilded Spikes",
         "Desc": "Deals <1> Imaginary DMG to a single target.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Imaginary",
         "DMG": [
@@ -7511,6 +7150,7 @@ var _monsterskill = {
         "Key": "Skill03",
         "Name": "Fleeting Punishment",
         "Desc": "Deals <1> Imaginary DMG to a single target.",
+        "P": "1",
         "SP": 15.0,
         "Elem": "Imaginary",
         "DMG": [
@@ -7521,6 +7161,7 @@ var _monsterskill = {
         "Key": "Skill04",
         "Name": "Liberation of the Golden Age",
         "Desc": "For every stack of @\"Gauge Recollection\"#, deal <1> Imaginary DMG to a random target, max @9# stacks.\nIf there is no \"Gauge Recollection\", this ability will fail.",
+        "P": "1",
         "SP": 5.0,
         "Elem": "Imaginary",
         "Threat": true,
@@ -7535,6 +7176,7 @@ var _monsterskill = {
         "Key": "PassiveSkill01",
         "Name": "Fleeting Veil",
         "Desc": "Reduces DMG received from Basic ATKs, Skills, Ultimates, and follow-up attacks by @10%#.\nAfter attacking a target, has @1%# Base Chance to inflict ``Imprisonment` for @1# turn.\nImprisonment: Cannot take action, action delays by @50%#.",
+        "P": "1",
         "SP": 0,
         "Status": [
             30020013
@@ -7544,6 +7186,7 @@ var _monsterskill = {
         "Key": "Skill05",
         "Name": "Binding of the Golden Age",
         "Desc": "Enters the Charge state and gains @9# @Gauge Recollection# stacks. Casts @Liberation of the Golden Age# in the next action. Every time this unit is attacked, lose 1 stack of Gauge Recollection.",
+        "P": "1",
         "SP": 0,
         "Prepare": [
             800304205
@@ -7552,16 +7195,11 @@ var _monsterskill = {
             280030405
         ]
     },
-    "800304207": {
-        "Key": "Skill06",
-        "Name": "Liberation of the Golden Age",
-        "Desc": "",
-        "SP": 0
-    },
     "200203002": {
         "Key": "Skill01",
         "Name": "Sawing Evil",
         "Desc": "Deals <1> Physical DMG to a single target and has a @0%# Base Chance to inflict Reverberation.",
+        "P": "1",
         "SP": 15.0,
         "Elem": "Phys",
         "DMG": [
@@ -7572,6 +7210,7 @@ var _monsterskill = {
         "Key": "Skill01",
         "Name": "Sawing Evil",
         "Desc": "Deals <1> Physical DMG to a single target.",
+        "P": "1",
         "SP": 15.0,
         "Elem": "Phys",
         "DMG": [
@@ -7582,6 +7221,7 @@ var _monsterskill = {
         "Key": "Skill01",
         "Name": "Time to Battle",
         "Desc": "Deals <1> Wind DMG to a single target, with a @100%# Base Chance to inflict @2# stacks of ``Wind Shear`.\nWind Shear DoT: <2> Wind DMG, lasts @3# turns, max @5# stacks.",
+        "P": "1 2",
         "SP": 10.0,
         "Elem": "Wind",
         "Status": [
@@ -7592,17 +7232,11 @@ var _monsterskill = {
             0.5
         ]
     },
-    "802401110": {
-        "Key": "Skill08",
-        "Name": "",
-        "Desc": "",
-        "SP": 10.0,
-        "Elem": "Wind"
-    },
     "802401102": {
         "Key": "Skill02",
         "Name": "War Gear",
         "Desc": "Deals <1> Wind DMG to a single target. If the target is currently suffering from @Wind Shear#, Wind Shear immediately causes DMG 1 time.",
+        "P": "1 2",
         "SP": 20.0,
         "Elem": "Wind",
         "Status": [
@@ -7616,6 +7250,7 @@ var _monsterskill = {
         "Key": "Skill03",
         "Name": "Cyclonic Swarm",
         "Desc": "Deals <1> Wind DMG to a all targets, with a @100%# Base Chance to inflict @1# stack of ``Wind Shear`.\nWind Shear DoT: <2> Wind DMG, lasts @3# turns, max @5# stacks.",
+        "P": "1 2",
         "SP": 10.0,
         "Elem": "Wind",
         "Status": [
@@ -7630,22 +7265,18 @@ var _monsterskill = {
         "Key": "Skill04",
         "Name": "Propagation",
         "Desc": "Spawns 2~3 @Juvenile True Sting# or @Lesser True Sting#.\n\nIn Phase 1, spawns 2 Juvenile True Stings.\nIn Phase 2, the first Propagation spawns an extra 1 Lesser True Sting, the next Propagations spawn an extra 1 Juvenile True Sting or Lesser True Sting randomly with 50% chance each.",
+        "P": "1 2",
         "SP": 0,
         "Summon": [
             8022010,
             8022020
         ]
     },
-    "802401111": {
-        "Key": "Skill10",
-        "Name": "Propagation",
-        "Desc": "Spawns True Stings.",
-        "SP": 0
-    },
     "802401105": {
         "Key": "Skill05",
         "Name": "Ready Order",
         "Desc": "Enters the Charge state. Uses @Swarm Onslaught# for the next action.",
+        "P": "2",
         "SP": 0,
         "Prepare": [
             802401106
@@ -7655,6 +7286,7 @@ var _monsterskill = {
         "Key": "Skill06",
         "Name": "Swarm Onslaught",
         "Desc": "Dispels all Crowd Control debuffs and Weakness Break affecting True Stings.\nDeals <1> Wind DMG to all targets. When there are 0#1#2#3#4 other monsters on field, repeat 0#4#5#6#7 times: Deal <2> Wind DMG to a random target.\nEvery time a character takes DMG, there is a @100%# Base Chance of being inflicted with @1# stack of ``Wind Shear`.\nRevive @5# energy for all characters",
+        "P": "2",
         "SP": 10.0,
         "Elem": "Wind",
         "Threat": true,
@@ -7663,26 +7295,11 @@ var _monsterskill = {
             1.8
         ]
     },
-    "802401107": {
-        "Key": "Skill07",
-        "Name": "Swarm Onslaught",
-        "Desc": "Dispels all Crowd Control debuffs and Weakness Breaks affecting True Stings. Deals Wind DMG to the target, and causes the target to have a high chance of being inflicted with 1 stack of Wind Shear every time they get attacked.",
-        "SP": 10.0,
-        "Elem": "Wind"
-    },
-    "802401108": {
-        "Key": "PassiveSkill01",
-        "Name": "Transmission Pheromone",
-        "Desc": "Each time a True Sting is spawned, all True Stings increase DMG dealt by @8%#.\nOnly 1 Transmission Pheromone effect can exist in battle at once.",
-        "SP": 0,
-        "Status": [
-            280240102
-        ]
-    },
     "802401109": {
         "Key": "PassiveSkill02",
         "Name": "Entomon Eulogy",
         "Desc": "When receiving a killing blow, deals @40% Self Max HP# Wind DMG and @1.0# Wind Toughness DMG to all friendly units, and inflict @2# layers of ``Vulnerability`: DMG taken increased by @10%# for @3# turns, max @10# stacks.",
+        "P": "2",
         "SP": 0,
         "Elem": "Wind",
         "Status": [
@@ -7693,31 +7310,21 @@ var _monsterskill = {
         "Key": "Skill01",
         "Name": "Slumber Awakening",
         "Desc": "After Sombrous Sepulcher receives a killing blow, the @Morbid Dream# state on the corresponding character will be dispelled, and restores @50% Max HP# and all Energy to this character.",
-        "SP": 0
-    },
-    "301203002": {
-        "Key": "Skill02",
-        "Name": "Temporal Departure",
-        "Desc": "Sombrous Sepulcher will not take action.",
+        "P": "1",
         "SP": 0
     },
     "301203003": {
         "Key": "SkillP01",
         "Name": "Eternal Continuation",
         "Desc": "Sombrous Sepulcher has @5# HP bars. Each time it is attacked, Weakness Broken, or receives DMG from DoT, 1 bar of HP will be depleted.",
+        "P": "1",
         "SP": 0
-    },
-    "301203004": {
-        "Key": "PassiveSkill03",
-        "Name": "",
-        "Desc": "",
-        "SP": 0,
-        "Elem": "Phys"
     },
     "302102001": {
         "Key": "Skill01",
         "Name": "Honors of the Red Queen",
         "Desc": "Applies 1 stack of DMG Boost to enemy Argenti, increasing DMG dealt by @12%#. \nWhen in the Soulfreed state, applies 2 stacks instead.",
+        "P": "1",
         "SP": 0,
         "Status": [
             230240102
@@ -7727,12 +7334,14 @@ var _monsterskill = {
         "Key": "SkillP01",
         "Name": "Stone of Plummeting Foundation",
         "Desc": "When receiving a killing blow, applies 1 stack of DMG Boost to the attacker, increasing DMG dealt by @20%#. \nWhen in the Soulfreed state, applies 2 stacks instead.",
+        "P": "1",
         "SP": 0
     },
     "302103001": {
         "Key": "Skill01",
         "Name": "So Cometh Beauty's Knight",
         "Desc": "Deals <1> Physical DMG to all targets. \nWhen in the Soulfreed state, deals <2> Physical DMG instead.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Phys",
         "DMG": [
@@ -7744,6 +7353,7 @@ var _monsterskill = {
         "Key": "SkillP01",
         "Name": "Amor of Destined Death",
         "Desc": "When receiving a killing blow, deals @60% Self HP# Physical DMG and @1.0# Physical Toughenss DMG to all friendly units. \nWhen in the Soulfreed state, deals @80% Self HP# Physical DMG and @2.0# Physical Toughenss DMG instead.",
+        "P": "1",
         "SP": 0,
         "Elem": "Phys"
     },
@@ -7751,6 +7361,7 @@ var _monsterskill = {
         "Key": "Skill01",
         "Name": "Diadem of the Stale",
         "Desc": "Applies a Barrier to enemy Argenti. Applies Barriers to all friendly units while in the Soulfreed state.",
+        "P": "1",
         "SP": 0,
         "Status": [
             220230203
@@ -7760,6 +7371,7 @@ var _monsterskill = {
         "Key": "SkillP01",
         "Name": "Imitation of Alacritous Desire",
         "Desc": "When receiving a killing blow, applies a Barrier to the attacker. Applies Barriers to all targets while in the Soulfreed state.",
+        "P": "1",
         "SP": 0,
         "Status": [
             220230203
@@ -7769,12 +7381,14 @@ var _monsterskill = {
         "Key": "Skill01",
         "Name": "Surprise Variety Show",
         "Desc": "Regenerates @50%# Energy for a single target. This ability can only be used while under the Surprise Channel state.",
+        "P": "1",
         "SP": 0
     },
     "300201002": {
         "Key": "Skill02",
         "Name": "Startling Broadcast",
         "Desc": "Deals <1> Quantum DMG to all targets and causes all targets to lose @20%# Energy. This ability can only be used while under the Fright Channel state.",
+        "P": "1",
         "SP": 0,
         "Elem": "Quantum",
         "DMG": [
@@ -7785,6 +7399,7 @@ var _monsterskill = {
         "Key": "Skill03",
         "Name": "Channel Switch",
         "Desc": "Switches the Surprise Channel status to the Fright Channel status.",
+        "P": "1",
         "SP": 0,
         "Status": [
             230020101,
@@ -7795,12 +7410,14 @@ var _monsterskill = {
         "Key": "SkillP01",
         "Name": "Channel Crossover",
         "Desc": "Initially, has the Fright Channel status.<br>After being attacked, switch from the Surprise Channel status to the Fright Channel status, or vice versa.",
+        "P": "1",
         "SP": 0
     },
     "802203001": {
         "Key": "Skill01",
         "Name": "Horn Clash",
         "Desc": "Deals Quantum DMG to a single target, prioritizing Entangled targets, and applies one extra stack of Entanglement.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Quantum"
     },
@@ -7808,6 +7425,7 @@ var _monsterskill = {
         "Key": "PassiveSkill01",
         "Name": "Decay Eulogy",
         "Desc": "When receiving a killing blow, deals Quantum DMG to all friendly units and increases their DMG received.",
+        "P": "1",
         "SP": 0,
         "Elem": "Quantum"
     },
@@ -7815,6 +7433,7 @@ var _monsterskill = {
         "Key": "Skill01",
         "Name": "Swarm King Cannon",
         "Desc": "Deals Quantum DMG to a single target",
+        "P": "1 2",
         "SP": 10.0,
         "Elem": "Quantum"
     },
@@ -7822,6 +7441,7 @@ var _monsterskill = {
         "Key": "Skill02",
         "Name": "Radiating Venom",
         "Desc": "Deals Quantum DMG to a single target, with a high chance to inflict Entanglement. Also summons 1 Gnaw Sting.",
+        "P": "1 2",
         "SP": 15.0,
         "Elem": "Quantum"
     },
@@ -7829,25 +7449,22 @@ var _monsterskill = {
         "Key": "Skill03",
         "Name": "Pyrolysis Death Beam",
         "Desc": "Deals Quantum DMG to a single target and units adjacent to the target.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Quantum"
-    },
-    "802501004": {
-        "Key": "Skill07",
-        "Name": "",
-        "Desc": "",
-        "SP": 0
     },
     "802501005": {
         "Key": "Skill04",
         "Name": "Carapace of Begotten Spawn",
         "Desc": "Enter the Multiply state until the next action. During this time, DMG received is greatly reduced, and each attack taken will cause a Gnaw Sting to be summoned. If this unit is Weakness Broken while in the Multiply state, it will deal Toughness-Reducing DMG equal to this unit's Max Toughness to all friendly units and increase the DMG taken by all other friendly units besides the target themselves.",
+        "P": "1",
         "SP": 0
     },
     "802501006": {
         "Key": "Skill06",
         "Name": "Ovum of Collapsed Star",
         "Desc": "Deals massive Quantum DMG to all targets.",
+        "P": "2",
         "SP": 20.0,
         "Elem": "Quantum",
         "Threat": true
@@ -7856,61 +7473,14 @@ var _monsterskill = {
         "Key": "Skill05",
         "Name": "Carapace of Nurtured Disaster",
         "Desc": "Charges and enters the Multiply state until the next action, whereupon Ovum of Collapsed Star will be used on all targets. During the Multiply state, DMG received is greatly reduced, and each attack taken will cause a Gnaw Sting or Lesser Sting to be summoned. If this unit is Weakness Broken while in the Multiply state, it will deal Toughness-Reducing DMG equal to this unit's Max Toughness to all friendly units and increase the DMG taken by all other friendly units besides the target themselves.",
+        "P": "2",
         "SP": 0
-    },
-    "802501008": {
-        "Key": "Skill08",
-        "Name": "",
-        "Desc": "",
-        "SP": 0
-    },
-    "802501009": {
-        "Key": "PassiveSkill01",
-        "Name": "",
-        "Desc": "",
-        "SP": 0,
-        "Elem": "Quantum"
-    },
-    "202401201": {
-        "Key": "Skill01",
-        "Name": "Pedicel: Wintry Wind",
-        "Desc": "Summons Ambrosial Arbor branch @\"Twig of Wintry Wind\"#",
-        "SP": 0,
-        "Summon": [
-            2022071
-        ]
-    },
-    "202401202": {
-        "Key": "Skill02",
-        "Name": "Pedicel: Marple Leaf",
-        "Desc": "Summons Ambrosial Arbor branch @\"Twig of Marple Leaf\"#",
-        "SP": 0,
-        "Summon": [
-            2022081
-        ]
-    },
-    "202401203": {
-        "Key": "Skill03",
-        "Name": "Pedicel: Glorious Blooms",
-        "Desc": "Summons Ambrosial Arbor branch @\"Twig of Glorious Blooms\"#",
-        "SP": 0,
-        "Summon": [
-            2022091
-        ]
-    },
-    "202401204": {
-        "Key": "Skill04",
-        "Name": "Pedicel: Lavish Fruits",
-        "Desc": "Summons Ambrosial Arbor branch @\"Twig of Lavish Fruits\"#",
-        "SP": 0,
-        "Summon": [
-            2022101
-        ]
     },
     "202401205": {
         "Key": "Skill05",
         "Name": "Wavering Bleat",
         "Desc": "Deals <1> Lightning DMG to a single target.",
+        "P": "1 2 3",
         "SP": 20.0,
         "Elem": "Elec",
         "DMG": [
@@ -7921,6 +7491,7 @@ var _monsterskill = {
         "Key": "Skill06",
         "Name": "Caress of Wind",
         "Desc": "Deals <1> Wind DMG to all targets.",
+        "P": "1 2 3",
         "SP": 15.0,
         "Elem": "Wind",
         "DMG": [
@@ -7931,6 +7502,7 @@ var _monsterskill = {
         "Key": "Skill07",
         "Name": "Hardy Leaf Sheath",
         "Desc": "Enters @Hardy Leaf Sheath# state: DEF increased by @200%#, toughness cannot be reduced, lasts @1# turn.",
+        "P": "3",
         "SP": 0,
         "Status": [
             220240101
@@ -7940,6 +7512,7 @@ var _monsterskill = {
         "Key": "Skill08",
         "Name": "Flamboyant Gore",
         "Desc": "Uses this ability immediately when there are 2 Lavish Fruits on the field: Deals <1> Lightning DMG to all targets.\nFor every \"Ambrosial Arbor Branches\" on the field, an extra <2> Lightning DMG is dealt.\nAfter the ability is used, remove all @Twigs of Lavish Fruits# on the field.",
+        "P": "3",
         "SP": 20.0,
         "Elem": "Elec",
         "Threat": true,
@@ -7955,6 +7528,7 @@ var _monsterskill = {
         "Key": "Skill09",
         "Name": "Everlife",
         "Desc": "Immediately restores @10% Max HP# and gains @1# stack of @Synwood Renewal#.\nSynwood Renewal: Restores @4% Max HP# every turn. Max @5# stacks.",
+        "P": "2",
         "SP": 0,
         "Status": [
             220240111
@@ -7964,6 +7538,7 @@ var _monsterskill = {
         "Key": "Skill10",
         "Name": "Pedicel: Ivy Allure",
         "Desc": "Summons 2 Ambrosial Arbor Branch @\"Twig of Wintry Wind.\"#",
+        "P": "1",
         "SP": 0,
         "Summon": [
             2022071
@@ -7973,6 +7548,7 @@ var _monsterskill = {
         "Key": "Skill11",
         "Name": "Pedicel: Willow Sprig",
         "Desc": "Summons 2 Ambrosial Arbor Branch @\"Twig of Marple Leaf.\"#",
+        "P": "1",
         "SP": 0,
         "Summon": [
             2022081
@@ -7982,6 +7558,7 @@ var _monsterskill = {
         "Key": "Skill12",
         "Name": "Pedicel: Hazel Lush",
         "Desc": "Summons 2 @\"Twig of Marple Leaf\"#, 1 @\"Twig of Wintry Wind\"#, and 1 @\"Twig of Glorious Blooms\"#.",
+        "P": "2",
         "SP": 0,
         "Summon": [
             2022071,
@@ -7993,6 +7570,7 @@ var _monsterskill = {
         "Key": "Skill13",
         "Name": "Pedicel: Entwined Vines",
         "Desc": "Summons 2 @\"Twig of Lavish Fruits\"#, 1 @\"Twig of Marple Leaf\"#, and 1 @\"Twig of Wintry Wind\"#.",
+        "P": "3",
         "SP": 0,
         "Summon": [
             2022071,
@@ -8004,6 +7582,7 @@ var _monsterskill = {
         "Key": "Skill14",
         "Name": "Vigor Overflow",
         "Desc": "For every buff the Abundant Ebon Deer gains, the DMG dealt by the Abundant Ebon Deer and all Ambrosial Arbor Branches increases by @15%#. This effect is stackable.\nPhase 3 Max HP becomes @1.66# times the original.",
+        "P": "1 2 3",
         "SP": 0,
         "Status": [
             220240112
@@ -8013,6 +7592,7 @@ var _monsterskill = {
         "Key": "Skill01",
         "Name": "Shovel Attack",
         "Desc": "Deals minor Physical DMG to a single target.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Phys"
     },
@@ -8020,12 +7600,14 @@ var _monsterskill = {
         "Key": "Skill02",
         "Name": "Inspire",
         "Desc": "Increases a friendly unit's ATK and causes them to act immediately.",
+        "P": "1",
         "SP": 0
     },
     "201302101": {
         "Key": "Skill01",
         "Name": "Adjudicate",
         "Desc": "Deals <1> Physical DMG to a single target.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Phys",
         "DMG": [
@@ -8036,6 +7618,7 @@ var _monsterskill = {
         "Key": "Skill02",
         "Name": "Subdue",
         "Desc": "Deals <1> Physical DMG to a single target and has a @70%# Base Chance to inflict @Reverberation#, lasting @2# turns. \nAfter targets suffering from Reverberation receive an attack, enters @Strong Reverberation#, then dispel Reverberation. \nStrong Reverberation delays action by @70%#, and renders the character unable to act, lasting @1# turn.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Phys",
         "Status": [
@@ -8050,6 +7633,7 @@ var _monsterskill = {
         "Key": "Skill03",
         "Name": "Revert Yin and Yang",
         "Desc": "Deals <1> Physical DMG to all targets.\nIf there are at least 3 characters not Reverberated, then pick 2 such characters and inflict @Reverberation# with a @35%# Base Chance, lasting @2# turns.\nIf there are at most 2 characters not Reverberated, then pick 1 such character and inflict @Reverberation# with a @35%# Base Chance, lasting @2# turns.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Phys",
         "Status": [
@@ -8064,6 +7648,7 @@ var _monsterskill = {
         "Key": "SkillP01",
         "Name": "Soul Warrant",
         "Desc": "When there are targets afflicted with @Strong Reverberation# on the field, lock on to those targets and during the next action, use @Heaven's Fall on them#",
+        "P": "1",
         "SP": 0,
         "Elem": "Phys",
         "Status": [
@@ -8077,6 +7662,7 @@ var _monsterskill = {
         "Key": "Skill05",
         "Name": "Summons Prison Guard",
         "Desc": "Summons @Wraith Warden#",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Phys",
         "Summon": [
@@ -8087,6 +7673,7 @@ var _monsterskill = {
         "Key": "Skill01",
         "Name": "Disciplined",
         "Desc": "Deals <1> Physical DMG to a single target.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Phys",
         "DMG": [
@@ -8097,6 +7684,7 @@ var _monsterskill = {
         "Key": "Skill02",
         "Name": "In Training...",
         "Desc": "Enters the Charge state. Uses @Work Culture Shock# in the next action.",
+        "P": "1",
         "SP": 0,
         "Prepare": [
             803301104
@@ -8106,6 +7694,7 @@ var _monsterskill = {
         "Key": "Skill03",
         "Name": "Work Culture Shock",
         "Desc": "Deals <1> Physical DMG to all targets.",
+        "P": "1",
         "SP": 20.0,
         "Elem": "Phys",
         "Threat": true,
@@ -8117,6 +7706,7 @@ var _monsterskill = {
         "Key": "Skill04",
         "Name": "720-Degree Review",
         "Desc": "Seizes all @Performance Points# from Grunt — Field Personnel and Grunt — Security Personnel.",
+        "P": "1",
         "SP": 0,
         "Status": [
             280330101
@@ -8126,6 +7716,7 @@ var _monsterskill = {
         "Key": "Skill05",
         "Name": "Worst Performer Is Fired",
         "Desc": "Eliminates an IPC Employee that has no Performance Points.\nSummons IPC Employee, and gives a @Performance Point# to all of them.",
+        "P": "1",
         "SP": 0,
         "Summon": []
     },
@@ -8133,23 +7724,18 @@ var _monsterskill = {
         "Key": "Skill06",
         "Name": "Cost Reduction",
         "Desc": "Deals <1> Physical DMG to a single target.",
+        "P": "1",
         "SP": 15.0,
         "Elem": "Phys",
         "DMG": [
             3.8
         ]
     },
-    "803301107": {
-        "Key": "Skill07",
-        "Name": "Worst Performer Is Fired",
-        "Desc": "Eliminates an IPC Employee that has no Performance Points.\nSummons IPC Employee, and gives a @Performance Point# to all of them.",
-        "SP": 0,
-        "Summon": []
-    },
     "201301202": {
         "Key": "Skill01",
         "Name": "Dread",
         "Desc": "Increases Sanction Rate level by @33%# and deals <1> Imaginary DMG to all targets.\nHas a @60%# Base Chance to ``Weaken` them.\nWeaken: DMG dealt decreases by @20%#, lasts @2# turns.",
+        "P": "1",
         "SP": 5.0,
         "Elem": "Imaginary",
         "Status": [
@@ -8163,6 +7749,7 @@ var _monsterskill = {
         "Key": "Skill02",
         "Name": "Restraint",
         "Desc": "Deals <1> Imaginary DMG to a single target.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Imaginary",
         "DMG": [
@@ -8173,6 +7760,7 @@ var _monsterskill = {
         "Key": "Skill03",
         "Name": "Enchainment",
         "Desc": "Deals <1> Imaginary DMG to a single target, with a @10%# Base Chance of inflicting ``Imprisonment` for @1# turn.\nImprisonment: Cannot take action, action delayed by @50%#.",
+        "P": "1",
         "SP": 15.0,
         "Elem": "Imaginary",
         "Threat": true,
@@ -8184,6 +7772,7 @@ var _monsterskill = {
         "Key": "SkillP01",
         "Name": "Farewell Etiquette",
         "Desc": "The Sanction Rate level increases by @33%# when your team uses Skills or Ultimates. \nWhen the Sanction Rate is full, enters Sanction mode, SPD increased by @30#, starts using @Restraint# and @Enchainment#, and summons @2# Entranced Ingenium: Illumination Dragonfish.",
+        "P": "1",
         "SP": 0,
         "Prepare": [
             201301203,
@@ -8200,42 +7789,49 @@ var _monsterskill = {
         "Key": "SkillP01",
         "Name": "Soulsplit",
         "Desc": "Cannot be selected or attacked directly. Loses @5%# HP for each other enemy eliminated.",
+        "P": "1",
         "SP": 0
     },
     "202402002": {
         "Key": "Skill01",
         "Name": "Rapid Gambit",
         "Desc": "Advances all targets' action by @100%#.",
+        "P": "1",
         "SP": 0
     },
     "202402003": {
         "Key": "Skill02",
         "Name": "Hesitation",
         "Desc": "Tries to use an ability, but nothing happens.",
+        "P": "1",
         "SP": 0
     },
     "300302003": {
         "Key": "Skill03",
         "Name": "SoulGlad Party",
         "Desc": "Summons 2 Bubble Hounds.",
+        "P": "1",
         "SP": 0
     },
     "300302004": {
         "Key": "Skill04",
         "Name": "Celebration Fountain",
         "Desc": "Enters the Charge stage and gains @Toughness Protection#. Uses @Bottomless Free Drink# during the next action.",
+        "P": "1",
         "SP": 0
     },
     "300302005": {
         "Key": "SkillP01",
         "Name": "",
         "Desc": "",
+        "P": "1",
         "SP": 0
     },
     "803401001": {
         "Key": "Skill01",
         "Name": "Heavy Stakes",
         "Desc": "Deals <1> Imaginary DMG to a single target.",
+        "P": "1 2",
         "SP": 10.0,
         "Elem": "Imaginary",
         "DMG": [
@@ -8246,6 +7842,7 @@ var _monsterskill = {
         "Key": "Skill02",
         "Name": "Distributed Investment",
         "Desc": "Deals @5# (Phase 1) or @8# (Phase 2) instances of <1> Imaginary DMG to random targets.",
+        "P": "1 2",
         "SP": 5.0,
         "Elem": "Imaginary",
         "DMG": [
@@ -8256,6 +7853,7 @@ var _monsterskill = {
         "Key": "Skill03",
         "Name": "Points Fountain",
         "Desc": "Deals <1> Imaginary DMG to all targets and cause all targets to lose @10# Energy.",
+        "P": "1 2",
         "SP": 0,
         "Elem": "Imaginary",
         "DMG": [
@@ -8266,6 +7864,7 @@ var _monsterskill = {
         "Key": "Skill04",
         "Name": "Time For A Bet",
         "Desc": "Summons @2# ``All or Nothing` and makes a single target enter the gamble, and chooses a random number for himself between 2 and 6.<br>During the gamble, Aventurine of Stratagems is unselectable. All or Nothing is always immune to all DMG.<br><br>When the gambling ally attacks All or Nothing, they will receive a random number between 1 and 6, which stacks when hitting multiple.<br><br>After the gambling target has finished their turn, the gamble finishes:<br>· If the gambling ally's number is lower than Aventurine of Stratagems, they lose the bet and will suffer from the skill @The Loser's Time Is Over#.<br>· If the number is higher than Aventurine of Stratagems, they win the bet and their Ultimate is ready.<br><br>``@Look, Don't Speak#`<br>Characters who have not taken part in the gamble will be inflicted with ``Strong Reverberation` until the end of the Gamble, delaying their action by @70%#. This effect cannot be immunized against or resisted.",
+        "P": "1",
         "SP": 0,
         "Threat": true
     },
@@ -8273,6 +7872,7 @@ var _monsterskill = {
         "Key": "Skill05",
         "Name": "Big Spenders' Mad Party",
         "Desc": "Summons @4# ``All or Nothing` and makes all targets enter the gamble, and chooses a random number for himself between 5 and 9.<br>During the gamble, Aventurine of Stratagems is unselectable. All or Nothing is always immune to all DMG.<br><br>When a gambling ally attacks All or Nothing, they will receive a random number between 1 and 6, which stacks when hitting multiple.<br><br>The next time Aventurine of Stratagems takes a turn, the gamble finishes:<br>· Targets with numbers lower than Aventurine of Stratagems will lose the bet and suffer from the skill @The Winner Takes It All#.<br>· Targets with numbers higher than Aventurine of Stratagems win the bet and will have their Ultimate ready.",
+        "P": "2",
         "SP": 0,
         "Threat": true
     },
@@ -8280,6 +7880,7 @@ var _monsterskill = {
         "Key": "Skill06",
         "Name": "The Loser's Time Is Over",
         "Desc": "Deals <1> Imaginary DMG to a target that lost the gamble, with a @100%# Base Chance of inflicting Imprisonment on the attacked target.<br><br>Imprisonment: Cannot take action, action delayed by @30%#.",
+        "P": "1",
         "SP": 20.0,
         "Elem": "Imaginary",
         "DMG": [
@@ -8290,6 +7891,7 @@ var _monsterskill = {
         "Key": "Skill07",
         "Name": "The Winner Takes It All",
         "Desc": "Deals <1> Imaginary DMG to all targets that lost the gamble, with a @100%# Base Chance of inflicting Imprisonment on the attacked targets.<br><br>Imprisonment: Cannot take action, action delayed by @30%#.",
+        "P": "2",
         "SP": 20.0,
         "Elem": "Imaginary",
         "DMG": [
@@ -8300,18 +7902,21 @@ var _monsterskill = {
         "Key": "Skill08",
         "Name": "Stratagems' Wagering",
         "Desc": "Every time a target wins the gamble, they receive the ``Favored by Fortune` effect: increases DMG dealt by @50%#.<br>Every time a target loses the gamble, they receive the ``Down on Your Luck` effect: increases DMG taken by @20%#.",
+        "P": "1 2",
         "SP": 0
     },
     "803203001": {
         "Key": "Skill01",
         "Name": "Fickle Fortune",
         "Desc": "Immune to DMG. When this unit is attacked by a target that has entered the gamble, apply 1 random number (between 1 and 6) to the target.",
+        "P": "1",
         "SP": 0
     },
     "200203201": {
         "Key": "Skill01",
         "Name": "Sawing Evil",
         "Desc": "Deals <1> Physical DMG to a single target and has a @100%# Base Chance to inflict @Reverberation#, lasting @2# turns. \nAfter targets suffering from Reverberation receive an attack, enters @Strong Reverberation#, then dispel Reverberation. \nStrong Reverberation delays action by @70%#, and renders the character unable to act, lasting @1# turn.",
+        "P": "1",
         "SP": 15.0,
         "Elem": "Phys",
         "Status": [
@@ -8322,17 +7927,11 @@ var _monsterskill = {
             2.5
         ]
     },
-    "201302108": {
-        "Key": "Skill07",
-        "Name": "",
-        "Desc": "",
-        "SP": 10.0,
-        "Elem": "Phys"
-    },
     "803301108": {
         "Key": "PassiveSkillInitiate",
         "Name": "Performance Boost",
         "Desc": "Receives 1 @Performance Point# after unleashing an attack, increasing DMG dealt by @50%#.\nPerformance Points can be seized by the attacker when this unit's Weakness is Broken or is defeated.",
+        "P": "1",
         "SP": 0,
         "Status": [
             280330101
@@ -8342,6 +7941,7 @@ var _monsterskill = {
         "Key": "Skill01",
         "Name": "Ladle Swirl",
         "Desc": "Deals <1> Fire DMG to a single target.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Fire",
         "DMG": [
@@ -8352,6 +7952,7 @@ var _monsterskill = {
         "Key": "Skill02",
         "Name": "Tornado Toss",
         "Desc": "Deals <1> Fire DMG to a single target and <2> Fire DMG to adjacent units.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Fire",
         "DMG": [
@@ -8363,6 +7964,7 @@ var _monsterskill = {
         "Key": "Skill06",
         "Name": "Ignite Stove",
         "Desc": "Enters a Charge state. In the next action, uses @Flaming Stir-Fry# if @Stove Overheating# has not reached @6# stacks, then clears all Stove Heating and Stove Overheating stacks.",
+        "P": "1",
         "SP": 0,
         "Elem": "Fire"
     },
@@ -8370,6 +7972,7 @@ var _monsterskill = {
         "Key": "Skill04",
         "Name": "Flaming Stir-Fry",
         "Desc": "Deals <1> Fire DMG to all targets.",
+        "P": "1",
         "SP": 20.0,
         "Elem": "Fire",
         "Threat": true,
@@ -8381,6 +7984,7 @@ var _monsterskill = {
         "Key": "Skill05",
         "Name": "Kitchen Mishap",
         "Desc": "After entering the Charge state, once @Stove Overheating# has @6# stacks, deals @30% Max HP# Fire DMG and @10# Fire Toughness DMG to self, deals @5% Max HP# Fire DMG and @3# Fire Toughness DMG to other friendly units, and decreases own DEF by @50%#.\nThen, clears all Stove Heating and Stove Overheating stacks.",
+        "P": "1",
         "SP": 0,
         "Elem": "Fire"
     },
@@ -8388,12 +7992,14 @@ var _monsterskill = {
         "Key": "Skill03",
         "Name": "Flame-Forged Feast",
         "Desc": "Immediately takes action when @Stove Heating# reaches @6# stacks, and uses @Ignite Stove#.",
+        "P": "1",
         "SP": 0
     },
     "300301007": {
         "Key": "PassiveSkillInitiate",
         "Name": "Inferno Stove",
         "Desc": "When in the ``Simmer` state, receiving attacks or DoT will increase @Stove Heating# by 1 stack. When Stove Heating reaches @6# stacks, enters the ``Boil` state.\nIn ``Boil` state, receiving attacks or DoT will instead increase @Stove Overheating# by 1 stack, and has a @50%# Base Chance to reduce the target's SPD by @20%# when attacking, lasting @2# turns.",
+        "P": "1",
         "SP": 0,
         "Status": [
             230030104,
@@ -8404,18 +8010,21 @@ var _monsterskill = {
         "Key": "Skill01",
         "Name": "Set Alarm",
         "Desc": "Enters the Charge state. Uses @Wake-Up Alarm# for the next action.",
+        "P": "1",
         "SP": 0
     },
     "300204002": {
         "Key": "Skill02",
         "Name": "Wake-Up Alarm",
         "Desc": "Causes all friendly units apart from this unit to immediately take action.",
+        "P": "1",
         "SP": 0
     },
     "300204003": {
         "Key": "Skill03",
         "Name": "Wake-Up Punch",
         "Desc": "Deals <1> Physical DMG to a single target.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Phys",
         "DMG": [
@@ -8426,6 +8035,7 @@ var _monsterskill = {
         "Key": "Skill03",
         "Name": "Structural Deviation",
         "Desc": "Deals <1> Physical DMG to a single target.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Phys",
         "DMG": [
@@ -8436,6 +8046,7 @@ var _monsterskill = {
         "Key": "SkillP01",
         "Name": "Aegis of the Unyielding",
         "Desc": "Enters @Safeguard# state, and reduces DMG received by @60%# when not Weakness Broken. Once it is Weakness Broken, action will be delayed by an extra @75%# and increases DMG received by @50%#.",
+        "P": "1",
         "SP": 0,
         "Status": [
             230120201
@@ -8445,6 +8056,7 @@ var _monsterskill = {
         "Key": "Skill01",
         "Name": "BHF: Fiery Advance",
         "Desc": "Deals <1> Fire DMG to a single target.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Fire",
         "DMG": [
@@ -8455,6 +8067,7 @@ var _monsterskill = {
         "Key": "Skill02",
         "Name": "BHF: Heavenly Fire",
         "Desc": "Deals <1> Fire DMG to a single target and <2> Fire DMG to adjacent units.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Fire",
         "DMG": [
@@ -8466,6 +8079,7 @@ var _monsterskill = {
         "Key": "Skill03",
         "Name": "BBHF: Scorched Earth",
         "Desc": "Deals <1> Fire DMG to all targets.",
+        "P": "1",
         "SP": 15.0,
         "Elem": "Fire",
         "DMG": [
@@ -8476,6 +8090,7 @@ var _monsterskill = {
         "Key": "Skill04",
         "Name": "DHGDR: Secondary Combustion",
         "Desc": "Initially has Weakness Protected. Consumes @3% Max HP# to enter the @Secondary Combustion# state, removes @Weakness Protected# and increases SPD by @50%#. All his subsequent attacks consume @1% Max HP#.",
+        "P": "1",
         "SP": 0,
         "Threat": true
     },
@@ -8483,6 +8098,7 @@ var _monsterskill = {
         "Key": "Skill05",
         "Name": "DHGDR: Supernova Overload",
         "Desc": "Deals <1> Fire DMG to all targets and has @120%# Base Chance of inflicting ``Burn`.\nBurn DoT: <2> Fire DMG, lasing @3# turns.",
+        "P": "1",
         "SP": 20.0,
         "Elem": "Fire",
         "Threat": true,
@@ -8495,6 +8111,7 @@ var _monsterskill = {
         "Key": "PassiveSkill01",
         "Name": "SGE: Molten Core",
         "Desc": "After entering Secondary Combustion, Combusts the area and targets' Skill Points.<br>When consuming any number of Combusted Skill Points @(excluding Alternative Skill Points)#, targets take a fixed <1> Fire DMG, but will additionally deal Fire DMG equal to @30%# of the original DMG.<br>When receiving healing from other characters @(excluding self and Lightcones)#, Healing Bonus is reduced by @90%#.",
+        "P": "1",
         "SP": 0,
         "Elem": "Fire",
         "DMG": [
@@ -8505,6 +8122,7 @@ var _monsterskill = {
         "Key": "Skill01",
         "Name": "Piety",
         "Desc": "Deals Physical DMG to a single target.",
+        "P": "1 2 3",
         "SP": 15.0,
         "Elem": "Phys"
     },
@@ -8512,6 +8130,7 @@ var _monsterskill = {
         "Key": "Skill02",
         "Name": "Imbue Devotion",
         "Desc": "Deals Physical DMG to a single target and units adjacent to the target.",
+        "P": "1 2 3",
         "SP": 10.0,
         "Elem": "Phys"
     },
@@ -8519,12 +8138,14 @@ var _monsterskill = {
         "Key": "Skill03",
         "Name": "Spear & Shield",
         "Desc": "Randomly summons statues of \"Speartip,\" \"The Shield,\" and \"The Honored.\"",
+        "P": "1 2",
         "SP": 0
     },
     "302401104": {
         "Key": "Skill04",
         "Name": "Thus Spoke The Spirit of Love",
         "Desc": "Casts a Soul of Beauty from one of the statues. Causes the ability of the Soulfreed statue to be enhanced and to immediately take action.",
+        "P": "1 2",
         "SP": 0,
         "Threat": true
     },
@@ -8532,32 +8153,30 @@ var _monsterskill = {
         "Key": "Skill05",
         "Name": "Hymn of Gorgeous Courage",
         "Desc": "Deals Physical DMG to all targets.",
+        "P": "2 3",
         "SP": 10.0,
         "Elem": "Phys",
         "Threat": true
-    },
-    "302401107": {
-        "Key": "Skill07",
-        "Name": "",
-        "Desc": "",
-        "SP": 0
     },
     "302102101": {
         "Key": "Skill01",
         "Name": "Honors of the Red Queen",
         "Desc": "Applies 1 stack of stackable DMG Boost effect to enemy Argenti. When in the Soulfreed state, increases the applied DMG Boost stacks.",
+        "P": "1",
         "SP": 0
     },
     "302102102": {
         "Key": "SkillP01",
         "Name": "Stone of Plummeting Foundation",
         "Desc": "When receiving a killing blow, applies 1 stack of stackable DMG Boost effect to the attacker. When in the Soulfreed state, increases the applied DMG Boost stacks.",
+        "P": "1",
         "SP": 0
     },
     "302103101": {
         "Key": "Skill01",
         "Name": "So Cometh Beauty's Knight",
         "Desc": "Deals Physical DMG to all targets. Increases DMG dealt while in the Soulfreed state.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Phys"
     },
@@ -8565,6 +8184,7 @@ var _monsterskill = {
         "Key": "SkillP01",
         "Name": "Amor of Destined Death",
         "Desc": "When receiving a killing blow, deals Physical DMG to all friendly units. Increases DMG dealt while in the Soulfreed state.",
+        "P": "1",
         "SP": 0,
         "Elem": "Phys"
     },
@@ -8572,18 +8192,21 @@ var _monsterskill = {
         "Key": "Skill01",
         "Name": "Diadem of the Stale",
         "Desc": "Applies a Barrier to enemy Argenti. Applies Barriers to all friendly units while in the Soulfreed state.",
+        "P": "1",
         "SP": 0
     },
     "302104102": {
         "Key": "SkillP01",
         "Name": "Imitation of Alacritous Desire",
         "Desc": "When receiving a killing blow, applies a Barrier to the attacker. Applies Barriers to all targets while in the Soulfreed state.",
+        "P": "1",
         "SP": 0
     },
     "200402201": {
         "Key": "Skill01",
         "Name": "Rapturous Wind",
         "Desc": "Deals Ice DMG to a single target. Yanqing and all Flying Swords gain 1 stack of Chilling Light and slightly increases DMG dealt.",
+        "P": "1 2 3",
         "SP": 10.0,
         "Elem": "Ice"
     },
@@ -8591,12 +8214,14 @@ var _monsterskill = {
         "Key": "Skill02",
         "Name": "Swallow Return",
         "Desc": "Summons 4 Flying Swords and gains the Sword Formation effect to increase this unit's SPD, and applies Formation Core to the Flying Swords. During this unit's third phase, additionally grant Ordeal to a certain number of Flying Swords.",
+        "P": "2 3",
         "SP": 10.0
     },
     "200402203": {
         "Key": "Skill03",
         "Name": "Ironthorn",
         "Desc": "Deals Ice DMG to a single target, with a high chance to Freeze the target.",
+        "P": "1 2 3",
         "SP": 15.0,
         "Elem": "Ice"
     },
@@ -8604,6 +8229,7 @@ var _monsterskill = {
         "Key": "Skill04",
         "Name": "Ballad of Formation Breaker",
         "Desc": "Deals Ice DMG to a single target and units adjacent to the target.",
+        "P": "1 2 3",
         "SP": 10.0,
         "Elem": "Ice"
     },
@@ -8611,12 +8237,14 @@ var _monsterskill = {
         "Key": "Skill05",
         "Name": "Qi Advance",
         "Desc": "Enters the Charge state. Cast Cascading Laceration on all targets in the next action.",
+        "P": "1 2 3",
         "SP": 10.0
     },
     "200402206": {
         "Key": "Skill06",
         "Name": "Cascading Laceration",
         "Desc": "Deals massive Ice DMG to all targets.",
+        "P": "1 2 3",
         "SP": 10.0,
         "Elem": "Ice",
         "Threat": true
@@ -8625,26 +8253,23 @@ var _monsterskill = {
         "Key": "Skill07",
         "Name": "Qi Converge",
         "Desc": "Locks on to a single target. After 2 turns, use Aethereal Dreamflux on the target.",
+        "P": "3",
         "SP": 0
     },
     "200402208": {
         "Key": "Skill08",
         "Name": "Aethereal Dreamflux",
         "Desc": "Continuously deals Ice DMG to a target. After using this ability, additionally deals DMG for a number of times equal to the number of Flying Swords on the field. After using this ability, remove all Flying Swords on the field.",
+        "P": "3",
         "SP": 15.0,
         "Elem": "Ice",
         "Threat": true
-    },
-    "200402209": {
-        "Key": "SkillP01",
-        "Name": "",
-        "Desc": "",
-        "SP": 15.0
     },
     "300205001": {
         "Key": "Skill01",
         "Name": "The Can's Trials",
         "Desc": "Deals <1> Physical DMG to a single target.",
+        "P": "1",
         "SP": 0,
         "Elem": "Phys",
         "DMG": [
@@ -8655,70 +8280,66 @@ var _monsterskill = {
         "Key": "Skill02",
         "Name": "The Can's Tribulations",
         "Desc": "Increases own ATK by @2<sup>n</sup>×100%#. This effect is stackable and unremoveable.",
+        "P": "1",
         "SP": 0
     },
     "300205003": {
         "Key": "SkillP01",
         "Name": "The Can's Creed",
         "Desc": "When this unit is Weakness Broken, it will leave the battle. When attacked, a Weakness corresponding to the attack's Type will be implanted, up to 2 Weaknesses.",
+        "P": "1",
         "SP": 0
     },
     "101301403": {
         "Key": "Skill05",
         "Name": "Detonation Order",
         "Desc": "Summons Automaton Spider or Automaton Beetle.",
+        "P": "1 2 3",
         "SP": 0
     },
     "101301404": {
         "Key": "Skill04",
         "Name": "Enrage Order",
         "Desc": "Has a chance to Taunt every single target.",
+        "P": "1 2 3",
         "SP": 0
     },
     "101301405": {
         "Key": "Skill02",
         "Name": "Overcombust Order",
         "Desc": "Enters the Charge state. In the next action, use \"Purge Order\" on all targets.",
+        "P": "1 2 3",
         "SP": 0
     },
     "101301406": {
         "Key": "Skill03",
         "Name": "Purge Order",
         "Desc": "Deals Massive Physical DMG to all targets.",
+        "P": "1 2 3",
         "SP": 20.0,
         "Elem": "Phys",
         "Threat": true
-    },
-    "101301407": {
-        "Key": "PassiveSkillInitiate",
-        "Name": "",
-        "Desc": "",
-        "SP": 0
     },
     "101301401": {
         "Key": "Skill01",
         "Name": "Destruction Order",
         "Desc": "Deals Physical DMG to a single target.",
+        "P": "1 2 3",
         "SP": 10.0,
-        "Elem": "Phys"
-    },
-    "101301402": {
-        "Key": "Skill06",
-        "Name": "",
-        "Desc": "",
-        "SP": 20.0,
         "Elem": "Phys"
     },
     "101301408": {
         "Key": "PassiveSkill01",
         "Name": "Obliteration Order",
         "Desc": "Greatly increases DMG dealt. Each time this unit enters the Charge state, further increase DMG dealt. The DMG boost is stackable.",
+        "P": "3",
         "SP": 0
     },
     "101302401": {
         "Key": "Skill06",
         "Name": "Felling Order",
         "Desc": "Deals massive Physical DMG to a single target, with a chance to afflict Bleed for every hit on the target.",
+        "P": "1 2 3",
         "SP": 20.0,
         "Elem": "Phys",
         "Threat": true
@@ -8727,12 +8348,14 @@ var _monsterskill = {
         "Key": "Skill07",
         "Name": "Lock On Target",
         "Desc": "Locks Onto a single target. In the next action, use \"Felling Order\" on the target.",
+        "P": "1",
         "SP": 0
     },
     "101302405": {
         "Key": "Skill09",
         "Name": "Disintegration Order",
         "Desc": "Deals Physical DMG to a single target, with a high chance to inflict 1 stack of Bleed.",
+        "P": "1 2 3",
         "SP": 10.0,
         "Elem": "Phys"
     },
@@ -8740,57 +8363,43 @@ var _monsterskill = {
         "Key": "Skill11",
         "Name": "Dismantle",
         "Desc": "Deals Physical DMG to a single target, with a high chance to inflict 1 stack of Bleed.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Phys"
-    },
-    "101302403": {
-        "Key": "Skill12",
-        "Name": "Targeting Order",
-        "Desc": "Locks on to 2 targets and casts Felling Order on them in the next action.",
-        "SP": 0
     },
     "101302404": {
         "Key": "Skill10",
         "Name": "Teamwork Order",
         "Desc": "Locks on to 2 targets and casts Felling Order on them in the next action. At the same time, makes Automaton Grizzly enter the Charge state, which will cast Purge Order on all targets in the next action.",
+        "P": "2 3",
         "SP": 0
-    },
-    "101302407": {
-        "Key": "Skill08",
-        "Name": "",
-        "Desc": "",
-        "SP": 10.0,
-        "Elem": "Phys"
     },
     "101302408": {
         "Key": "PassiveSkill01",
         "Name": "Combat Speed-Up",
         "Desc": "Greatly increases SPD. Every time Teamwork Order is used, SPD is slightly increased further. SPD boost is stackable.",
+        "P": "3",
         "SP": 0
     },
     "101301409": {
         "Key": "Skill07",
         "Name": "Firepower Refactor",
         "Desc": "Enters Firepower Recovery state when downed, returning to battle after a certain number of turns and further increasing DMG dealt. The DMG boost effects are stackable.",
+        "P": "2 3",
         "SP": 0
     },
     "101302409": {
         "Key": "Skill13",
         "Name": "Speed Refactor",
         "Desc": "Enters Speedy Recovery state when downed, returning to battle after a certain number of turns and further increasing SPD by a slight amount. The SPD boost is stackable.",
+        "P": "2 3",
         "SP": 0
     },
     "802401201": {
         "Key": "Skill01",
         "Name": "Time to Battle",
         "Desc": "Deals minor Wind DMG to a single target, with a high chance to inflict 2 stacks of Wind Shear.",
-        "SP": 10.0,
-        "Elem": "Wind"
-    },
-    "802401210": {
-        "Key": "Skill08",
-        "Name": "",
-        "Desc": "",
+        "P": "1 2 3",
         "SP": 10.0,
         "Elem": "Wind"
     },
@@ -8798,6 +8407,7 @@ var _monsterskill = {
         "Key": "Skill02",
         "Name": "War Gear",
         "Desc": "Deals minor Wind DMG to a single target. If the target is currently suffering from Wind Shear, Wind Shear immediately causes DMG 1 time.",
+        "P": "1 2 3",
         "SP": 20.0,
         "Elem": "Wind"
     },
@@ -8805,6 +8415,7 @@ var _monsterskill = {
         "Key": "Skill03",
         "Name": "Cyclonic Swarm",
         "Desc": "Deals Wind DMG to all targets, with a high chance to cause Wind Shear.",
+        "P": "1 2 3",
         "SP": 10.0,
         "Elem": "Wind"
     },
@@ -8812,45 +8423,37 @@ var _monsterskill = {
         "Key": "Skill04",
         "Name": "Propagation",
         "Desc": "Spawns True Stings.",
-        "SP": 0
-    },
-    "802401211": {
-        "Key": "Skill10",
-        "Name": "Propagation",
-        "Desc": "Spawns True Stings.",
+        "P": "1 2 3",
         "SP": 0
     },
     "802401205": {
         "Key": "Skill05",
         "Name": "Ready Order",
         "Desc": "Enters the Charge state. Uses Swarm Onslaught for the next action.",
+        "P": "2 3",
         "SP": 0
     },
     "802401206": {
         "Key": "Skill06",
         "Name": "Swarm Onslaught",
         "Desc": "Dispels all Crowd Control debuffs and Weakness Breaks affecting True Stings on the field. Deals Wind DMG to the target, and causes the target to have a high chance of being inflicted with 1 stack of Wind Shear every time they get attacked.",
+        "P": "2 3",
         "SP": 10.0,
         "Elem": "Wind",
         "Threat": true
-    },
-    "802401207": {
-        "Key": "Skill07",
-        "Name": "Swarm Onslaught",
-        "Desc": "Dispels all Crowd Control debuffs and Weakness Breaks affecting True Stings on the field. Deals Wind DMG to the target, and causes the target to have a high chance of being inflicted with 1 stack of Wind Shear every time they get attacked.",
-        "SP": 10.0,
-        "Elem": "Wind"
     },
     "802401208": {
         "Key": "PassiveSkill01",
         "Name": "Transmission Pheromone",
         "Desc": "For every True Stings propagated on the field, all True Stings gain 1 stack of DMG Boost. Only 1 Transmission Pheromone can take effect in battle at a time.",
+        "P": "1 2 3",
         "SP": 0
     },
     "802401209": {
         "Key": "PassiveSkill02",
         "Name": "Entomon Eulogy",
         "Desc": "When receiving a killing blow, deals Wind DMG to all friendly units, with a high chance to slightly increase their DMG received.",
+        "P": "3",
         "SP": 0,
         "Elem": "Wind"
     },
@@ -8858,6 +8461,7 @@ var _monsterskill = {
         "Key": "Skill06",
         "Name": "Sin and Absolution",
         "Desc": "Casts the Souls of Beauty from all statues. Causes the ability of the Soulfreed statue to be enhanced.",
+        "P": "3",
         "SP": 0,
         "Threat": true
     },
@@ -8865,51 +8469,14 @@ var _monsterskill = {
         "Key": "Skill08",
         "Name": "Knights",
         "Desc": "Summons 4 Speartips. If statues are currently present on the field, heal their HP back to full.",
+        "P": "3",
         "SP": 0
-    },
-    "302401109": {
-        "Key": "Skill09",
-        "Name": "",
-        "Desc": "",
-        "SP": 15.0,
-        "Elem": "Phys"
-    },
-    "100201502": {
-        "Key": "SkillP01",
-        "Name": "Frigid Gaze",
-        "Desc": "Locks on to a target. Some of Cocolia (Illusion)'s abilities will be released for one more time on the locked-on target until Ice Edge (Illusion) had their Weakness Broken or defeated.",
-        "SP": 0,
-        "Elem": "Ice",
-        "Threat": true
-    },
-    "100201602": {
-        "Key": "SkillP01",
-        "Name": "Frigid Gaze",
-        "Desc": "Locks on to a target. Some of Cocolia (Illusion)'s abilities will be released for one more time on the locked-on target until Ice Edge (Illusion) had their Weakness Broken or defeated.",
-        "SP": 0,
-        "Elem": "Ice",
-        "Threat": true
-    },
-    "100201702": {
-        "Key": "SkillP01",
-        "Name": "Subzero Pursuit",
-        "Desc": "Locks on to a target. Some of Cocolia, Mother of Deception (Illusion)'s abilities will be released for one more time on the locked-on target until Lance of the Eternal Freeze (Illusion) had their Weakness Broken or defeated.",
-        "SP": 0,
-        "Elem": "Ice",
-        "Threat": true
-    },
-    "100201802": {
-        "Key": "SkillP01",
-        "Name": "Subzero Pursuit",
-        "Desc": "Locks on to a target. Some of Cocolia, Mother of Deception (Illusion)'s abilities will be released for one more time on the locked-on target until Lance of the Eternal Freeze (Illusion) had their Weakness Broken or defeated.",
-        "SP": 0,
-        "Elem": "Ice",
-        "Threat": true
     },
     "100401301": {
         "Key": "Skill01",
         "Name": "Chill of Bone-Piercing Coagulation",
         "Desc": "Deals Ice DMG to a single target.",
+        "P": "1 2",
         "SP": 10.0,
         "Elem": "Ice"
     },
@@ -8917,12 +8484,14 @@ var _monsterskill = {
         "Key": "Skill02",
         "Name": "Omen of Everlasting Freeze",
         "Desc": "Summons Ice Edges (Illusion)",
+        "P": "1 2",
         "SP": 0
     },
     "100401303": {
         "Key": "Skill03",
         "Name": "Punishment of Endless Winter",
         "Desc": "Deals massive Ice DMG to all targets.",
+        "P": "1 2",
         "SP": 20.0,
         "Elem": "Ice",
         "Threat": true
@@ -8931,6 +8500,7 @@ var _monsterskill = {
         "Key": "Skill04",
         "Name": "Hoarfrost of Eternal Isolation",
         "Desc": "Deals Ice DMG to a single target, with a high chance to Freeze the target. This ability will be additionally released on targets locked-on by Ice Edge (Illusion).",
+        "P": "1 2",
         "SP": 10.0,
         "Elem": "Ice",
         "Threat": true
@@ -8939,12 +8509,14 @@ var _monsterskill = {
         "Key": "Skill05",
         "Name": "Wrath of Winterland Saints",
         "Desc": "Enters the Charge state. In the next action, use \"Punishment of Endless Winter\" on all targets.",
+        "P": "1 2",
         "SP": 0
     },
     "100401306": {
         "Key": "Skill07",
         "Name": "Reverberating Ice",
         "Desc": "Deals Ice DMG to Frozen targets and their adjacent units. This also removes the main target's Frozen state. If the adjacent units are frozen, then this ability is used again on the main target.",
+        "P": "1 2",
         "SP": 10.0,
         "Elem": "Ice"
     },
@@ -8952,24 +8524,14 @@ var _monsterskill = {
         "Key": "PassiveSkill01",
         "Name": "Intensifying Cold",
         "Desc": "This unit and all its summoned objects gain increased DMG for each Frozen target on the opposing team.",
-        "SP": 0
-    },
-    "100401308": {
-        "Key": "SkillP01",
-        "Name": "",
-        "Desc": "",
-        "SP": 0
-    },
-    "100401309": {
-        "Key": "SkillP02",
-        "Name": "Shield of the Winterlands",
-        "Desc": "In the second phase, Gepard joins the battle.",
+        "P": "1 2",
         "SP": 0
     },
     "100402401": {
         "Key": "Skill01",
         "Name": "Fist of Conviction",
         "Desc": "Deals minor Ice DMG to a single target.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Ice"
     },
@@ -8977,6 +8539,7 @@ var _monsterskill = {
         "Key": "Skill02",
         "Name": "Smite of Frost",
         "Desc": "Deals Ice DMG to a single target.",
+        "P": "1",
         "SP": 15.0,
         "Elem": "Ice"
     },
@@ -8984,103 +8547,44 @@ var _monsterskill = {
         "Key": "Skill03",
         "Name": "Garrison Aura Field",
         "Desc": "Unleashes Shield for All and absorbs DMG taken by all friendly units, as well as preventing all friendly units from receiving damage to their Toughness.",
+        "P": "1",
         "SP": 0
-    },
-    "100402404": {
-        "Key": "Skill04",
-        "Name": "",
-        "Desc": "",
-        "SP": 15.0,
-        "Elem": "Ice",
-        "Threat": true
-    },
-    "100402405": {
-        "Key": "Skill05",
-        "Name": "",
-        "Desc": "",
-        "SP": 0
-    },
-    "100402407": {
-        "Key": "Skill07",
-        "Name": "",
-        "Desc": "",
-        "SP": 10.0,
-        "Elem": "Ice"
     },
     "100402408": {
         "Key": "Skill08",
         "Name": "Tit for Tat",
         "Desc": "Goes into the Counter state for 1 turn. If attacked by a target while in this state, immediately use \"Smite of Frost\" on the attacker.",
+        "P": "1",
         "SP": 0
-    },
-    "100402409": {
-        "Key": "SkillP01",
-        "Name": "",
-        "Desc": "",
-        "SP": 0
-    },
-    "100402410": {
-        "Key": "SkillP02",
-        "Name": "",
-        "Desc": "",
-        "SP": 0
-    },
-    "100402411": {
-        "Key": "SkillP03",
-        "Name": "",
-        "Desc": "",
-        "SP": 0
-    },
-    "100402412": {
-        "Key": "Skill12",
-        "Name": "",
-        "Desc": "",
-        "SP": 0
-    },
-    "100402413": {
-        "Key": "Skill13",
-        "Name": "",
-        "Desc": "",
-        "SP": 0
-    },
-    "100501301": {
-        "Key": "Skill01",
-        "Name": "Bone-Shattering Cold",
-        "Desc": "Deals Ice DMG to a single target.",
-        "SP": 10.0,
-        "Elem": "Ice"
     },
     "100501302": {
         "Key": "Skill10",
         "Name": "Harbinger of Annihilation",
         "Desc": "Locks Onto a single target. In the next action, use \"Soulrend Coldstream.\"",
+        "P": "1",
         "SP": 0
     },
     "100501303": {
         "Key": "Skill06",
         "Name": "Soulrend Coldstream",
         "Desc": "Deals massive Ice DMG to a single target, with a high chance to Freeze the target. This ability will be additionally released on targets locked-on by Lance of the Eternal Freeze (Illusion).",
+        "P": "1",
         "SP": 15.0,
         "Elem": "Ice",
         "Threat": true
-    },
-    "100501304": {
-        "Key": "Skill04",
-        "Name": "",
-        "Desc": "",
-        "SP": 10.0,
-        "Elem": "Ice"
     },
     "100501305": {
         "Key": "Skill02",
         "Name": "Heartless Annihilator Call",
         "Desc": "Summons Lances of the Eternal Freeze (Illusion).",
+        "P": "1",
         "SP": 0
     },
     "100501306": {
         "Key": "Skill11",
         "Name": "Creator's Resolve",
         "Desc": "Converts to Imaginary-Type, increases SPD and DMG dealt, and removes the Toughness Protection state.",
+        "P": "1",
         "SP": 0,
         "Elem": "Imaginary"
     },
@@ -9088,6 +8592,7 @@ var _monsterskill = {
         "Key": "Skill07",
         "Name": "Genesis Chord",
         "Desc": "Deals Imaginary DMG to a single target, with a high chance to Imprison the target. This ability will be additionally released on targets locked-on by Lance of the Eternal Freeze (Illusion).",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Imaginary",
         "Threat": true
@@ -9096,40 +8601,30 @@ var _monsterskill = {
         "Key": "Skill08",
         "Name": "The Creation's Prelude",
         "Desc": "Enters the Charge state. The next action uses \"Last Choir of Genesis\" on all targets.",
+        "P": "1",
         "SP": 0
     },
     "100501309": {
         "Key": "Skill09",
         "Name": "Last Choir of Genesis",
         "Desc": "Deals massive Imaginary DMG to all targets.",
+        "P": "1",
         "SP": 20.0,
         "Elem": "Imaginary",
         "Threat": true
-    },
-    "100501310": {
-        "Key": "SkillP02",
-        "Name": "",
-        "Desc": "",
-        "SP": 0,
-        "Elem": "Ice"
     },
     "100501311": {
         "Key": "SkillP01",
         "Name": "Blizzardous Crisis",
         "Desc": "This unit and all its summoned objects gain increased DMG for each Frozen or Imprisoned target on the opposing team.",
+        "P": "1",
         "SP": 0
-    },
-    "100501312": {
-        "Key": "SkillP03",
-        "Name": "",
-        "Desc": "",
-        "SP": 0,
-        "Elem": "Ice"
     },
     "200401301": {
         "Key": "Skill01",
         "Name": "Midnight Tumult",
         "Desc": "Deals Lightning DMG to a single target, with a chance to Shock the target.",
+        "P": "1 2",
         "SP": 10.0,
         "Elem": "Elec"
     },
@@ -9137,6 +8632,7 @@ var _monsterskill = {
         "Key": "Skill02",
         "Name": "Caressing Moonlight",
         "Desc": "Deals Lightning DMG to a single target and any adjacent targets. If the main target is Shocked, inflicts Shock on the adjacent targets.",
+        "P": "1 2",
         "SP": 10.0,
         "Elem": "Elec"
     },
@@ -9144,6 +8640,7 @@ var _monsterskill = {
         "Key": "Skill03",
         "Name": "Silent and Sharp Mockery",
         "Desc": "Deals Lightning DMG to all targets.",
+        "P": "1 2",
         "SP": 15.0,
         "Elem": "Elec"
     },
@@ -9151,26 +8648,22 @@ var _monsterskill = {
         "Key": "Skill05",
         "Name": "Spirit Whisper",
         "Desc": "Has a high chance of Dominating a single target and Advancing their action forward to immediately use their Basic ATK on a random ally of theirs.",
+        "P": "1",
         "SP": 15.0,
         "Threat": true
-    },
-    "200401305": {
-        "Key": "Skill04",
-        "Name": "",
-        "Desc": "",
-        "SP": 10.0,
-        "Elem": "Elec"
     },
     "200401306": {
         "Key": "PassiveSkill01",
         "Name": "Oppression",
         "Desc": "Attaches Outsourcing to the action bar. Every time Outsourcing takes action, summons 2.0 IPC Workers. Up to 2.0 IPC Workers can exist on the battlefield at one time.",
+        "P": "1",
         "SP": 0
     },
     "200401307": {
         "Key": "Skill07",
         "Name": "Psychological Suggestion",
         "Desc": "Applies Psychological Suggestion to multiple targets, and adds Revelation onto the action bar. The next time Revelation takes action, any targets with Psychological Suggestion will become Dominated.",
+        "P": "2",
         "SP": 0,
         "Threat": true
     },
@@ -9178,12 +8671,14 @@ var _monsterskill = {
         "Key": "PassiveSkill03",
         "Name": "Tremble",
         "Desc": "If the target is currently Shocked, immediately cause Shock DMG 1 time.",
+        "P": "1 2",
         "SP": 0
     },
     "200401309": {
         "Key": "Skill06",
         "Name": "Cruelty",
         "Desc": "When friendly units (apart from Kafka) or Dominated targets attack the Shocked main target, unleash an extra Lightning attack.",
+        "P": "1 2",
         "SP": 10.0,
         "Elem": "Elec"
     },
@@ -9191,18 +8686,21 @@ var _monsterskill = {
         "Key": "PassiveSkill02",
         "Name": "Griever",
         "Desc": "Every time a target becomes afflicted with Shock, Kafka's DMG increases.",
+        "P": "1 2",
         "SP": 0
     },
     "200401311": {
         "Key": "PassiveSkill04",
         "Name": "Oppression",
         "Desc": "Attaches Outsourcing to the action bar. Every time Outsourcing takes action, summons 4.0 IPC Workers. Up to 4.0 IPC Workers can exist on the battlefield at one time.",
+        "P": "2",
         "SP": 0
     },
     "200401312": {
         "Key": "Skill08",
         "Name": "Deprivation",
         "Desc": "When Kafka acts, if any IPC Workers possess Performance Points, Kafka will seize the points and cast Caressing Moonlight. Seized Performance Points can greatly increase the DMG Kafka deals in this attack.",
+        "P": "1 2",
         "SP": 0,
         "Threat": true
     },
@@ -9210,6 +8708,7 @@ var _monsterskill = {
         "Key": "Skill01",
         "Name": "Rapturous Wind",
         "Desc": "Deals Ice DMG to a single target, and causes all Flying Swords (Illusion) to carry out follow-up attacks that deal extra DMG.",
+        "P": "1 2",
         "SP": 10.0,
         "Elem": "Ice"
     },
@@ -9217,6 +8716,7 @@ var _monsterskill = {
         "Key": "Skill02",
         "Name": "Swallow Return",
         "Desc": "Summons 4 Flying Swords (Illusion) and gains the Sword Formation effect that increases this unit's SPD. Flying Swords (Illusion) can only be destroyed once they are Weakness Broken, and their Weaknesses will be transferred to the remaining Flying Swords. After inflicting Weakness Break on all Flying Swords (Illusion), the Sword Formation effect will be dispelled.",
+        "P": "1",
         "SP": 10.0,
         "Threat": true
     },
@@ -9224,6 +8724,7 @@ var _monsterskill = {
         "Key": "Skill03",
         "Name": "Ironthorn",
         "Desc": "Deals Ice DMG to a single target, with a high chance to Freeze the target.",
+        "P": "1 2",
         "SP": 15.0,
         "Elem": "Ice"
     },
@@ -9231,6 +8732,7 @@ var _monsterskill = {
         "Key": "Skill04",
         "Name": "Ballad of Formation Breaker",
         "Desc": "Deals Ice DMG to a single target and units adjacent to the target.",
+        "P": "1 2",
         "SP": 10.0,
         "Elem": "Ice"
     },
@@ -9238,12 +8740,14 @@ var _monsterskill = {
         "Key": "Skill05",
         "Name": "Qi Advance",
         "Desc": "Enters the Charge state. Cast Cascading Laceration on all targets in the next action.",
+        "P": "1 2",
         "SP": 10.0
     },
     "200402306": {
         "Key": "Skill06",
         "Name": "Cascading Laceration",
         "Desc": "Deals massive Ice DMG to all targets.",
+        "P": "1 2",
         "SP": 10.0,
         "Elem": "Ice",
         "Threat": true
@@ -9252,12 +8756,14 @@ var _monsterskill = {
         "Key": "Skill07",
         "Name": "Qi Converge",
         "Desc": "Locks on to a single target. After 2 turns, use Aethereal Dreamflux on the target.",
+        "P": "2",
         "SP": 0
     },
     "200402308": {
         "Key": "Skill08",
         "Name": "Aethereal Dreamflux",
         "Desc": "Continuously deals massive Ice DMG to a single target.",
+        "P": "2",
         "SP": 15.0,
         "Elem": "Ice",
         "Threat": true
@@ -9266,36 +8772,14 @@ var _monsterskill = {
         "Key": "SkillP03",
         "Name": "Shadowless Sword Swirl",
         "Desc": "All attacks from Yanqing and his Flying Swords (Illusion) inflict the Frostthorn state on the attacked targets, increasing Ice DMG received.",
-        "SP": 0
-    },
-    "202401301": {
-        "Key": "Skill01",
-        "Name": "",
-        "Desc": "",
-        "SP": 0
-    },
-    "202401302": {
-        "Key": "Skill02",
-        "Name": "",
-        "Desc": "",
-        "SP": 0
-    },
-    "202401303": {
-        "Key": "Skill03",
-        "Name": "",
-        "Desc": "",
-        "SP": 0
-    },
-    "202401304": {
-        "Key": "Skill04",
-        "Name": "",
-        "Desc": "",
+        "P": "2",
         "SP": 0
     },
     "202401305": {
         "Key": "Skill05",
         "Name": "Wavering Bleat",
         "Desc": "Deals Lightning DMG to a single target.",
+        "P": "1 2",
         "SP": 20.0,
         "Elem": "Elec"
     },
@@ -9303,63 +8787,45 @@ var _monsterskill = {
         "Key": "Skill06",
         "Name": "Caress of Wind",
         "Desc": "Deals Wind DMG to all targets.",
+        "P": "1 2",
         "SP": 15.0,
         "Elem": "Wind"
-    },
-    "202401307": {
-        "Key": "Skill07",
-        "Name": "",
-        "Desc": "",
-        "SP": 0
     },
     "202401308": {
         "Key": "Skill08",
         "Name": "Flamboyant Gore",
         "Desc": "Uses this ability immediately when there are 2 Lavish Fruits on the field. Deals Lightning DMG to all targets. Deals more DMG for every Ambrosial Arbor Branch (Illusion) on the field. After the ability is used, removes all Twigs of Lavish Fruits (Illusion) on the field.",
+        "P": "2",
         "SP": 20.0,
         "Elem": "Elec",
         "Threat": true
-    },
-    "202401309": {
-        "Key": "Skill09",
-        "Name": "",
-        "Desc": "",
-        "SP": 0
     },
     "202401310": {
         "Key": "Skill10",
         "Name": "Pedicel: Fragrant Verdure",
         "Desc": "Summons Ambrosial Arbor Branches: 2 Twigs of Marple Leaf (Illusion), 1 Twig of Glorious Blooms (Illusion), and 1 Twig of Wintry Wind (Illusion). When Abundant Ebon Deer's Weakness is broken, all the Ambrosial Arbor Branches will be eliminated.",
+        "P": "1",
         "SP": 0
     },
     "202401311": {
         "Key": "Skill11",
         "Name": "Pedicel: Exuberant Shade",
         "Desc": "Summons Ambrosial Arbor Branches: 2 Twigs of Marple Leaf (Illusion), 1 Twig of Lavish Fruits (Illusion), and 1 Twig of Wintry Wind (Illusion). When Abundant Ebon Deer's Weakness is broken, all the Ambrosial Arbor Branches will be eliminated.",
-        "SP": 0
-    },
-    "202401312": {
-        "Key": "Skill12",
-        "Name": "Glorious Blooms",
-        "Desc": "Summons an Ambrosial Arbor Branch: Twig of Glorious Blooms (Illusion). Twig of Glorious Blooms (Illusion) prevents friendly units' Toughness from being depleted. This effect is removed when Ambrosial Arbor Branch: Twig of Glorious Blooms (Illusion) is defeated.",
-        "SP": 0
-    },
-    "202401313": {
-        "Key": "Skill13",
-        "Name": "",
-        "Desc": "",
+        "P": "2",
         "SP": 0
     },
     "202401314": {
         "Key": "Skill14",
         "Name": "Vigor Overflow",
         "Desc": "Every time the Abundant Ebon Deer gains a buff, DMG dealt by the Abundant Ebon Deer and all Ambrosial Arbor branches is slightly increased.",
+        "P": "1 2",
         "SP": 0
     },
     "302501001": {
         "Key": "Skill01",
         "Name": "Ability 1",
         "Desc": "Deals <1> Imaginary DMG to a single target.",
+        "P": "1 2",
         "SP": 10.0,
         "Elem": "Imaginary",
         "DMG": [
@@ -9370,6 +8836,7 @@ var _monsterskill = {
         "Key": "Skill02",
         "Name": "Ability 2",
         "Desc": "Deals <1> Imaginary DMG to all targets.",
+        "P": "1 2",
         "SP": 10.0,
         "Elem": "Imaginary",
         "DMG": [
@@ -9380,6 +8847,7 @@ var _monsterskill = {
         "Key": "Skill03",
         "Name": "Ability 3",
         "Desc": "Applies @Alien Dream# to a single target with @200%# Base Chance, lasting @2# turns.<br><br>``@Alien Dream#`<br>Cannot take action. Heal @5%# HP at the start of every turn. When attacked, increase DMG taken by @100%# and dispels this effect.",
+        "P": "1 2",
         "SP": 0,
         "Status": [
             230250105
@@ -9393,34 +8861,32 @@ var _monsterskill = {
         "Key": "Skill04",
         "Name": "Ability 4",
         "Desc": "Enters the Charge state. Uses \"Ability 5\" in the next turn.",
+        "P": "1",
         "SP": 0
     },
     "302501005": {
         "Key": "Skill042",
         "Name": "Ability 8",
         "Desc": "Enters the Charge state. Uses \"Ability 6\" in the next turn.",
+        "P": "2",
         "SP": 0
     },
     "302501006": {
         "Key": "Skill05",
         "Name": "Ability 5",
         "Desc": "Makes all summons that can take action deal <1> Imaginary DMG to a single target. Then, restores Toughness for summons.",
+        "P": "1",
         "SP": 0,
         "Threat": true,
         "DMG": [
             2.4
         ]
     },
-    "302501007": {
-        "Key": "Skill052",
-        "Name": "Ability 5",
-        "Desc": "Makes all summons that can take action deal Imaginary DMG to a single target. After using an ability, restores Toughness for summons.",
-        "SP": 0
-    },
     "302501008": {
         "Key": "Skill06",
         "Name": "Ability 6",
         "Desc": "Deals <1> Imaginary DMG to all targets, and makes all summons that can take action deal <2> Imaginary DMG to all targets. After using an ability, restores Toughness for summons.",
+        "P": "2",
         "SP": 15.0,
         "Elem": "Imaginary",
         "Threat": true,
@@ -9433,24 +8899,21 @@ var _monsterskill = {
         "Key": "Skill07",
         "Name": "Ability 7",
         "Desc": "Enters the Buff State, gains a Shield based on @12.5%# of Max HP, increases DMG dealt by @75%#, decreases the DMG taken by @30%#, and makes Toughness immune to reduction.",
-        "SP": 0
-    },
-    "302501010": {
-        "Key": "Skill08",
-        "Name": "",
-        "Desc": "",
+        "P": "2",
         "SP": 0
     },
     "302501011": {
         "Key": "Skill09",
         "Name": "Ability 9",
         "Desc": "Enters the Charge state. After 7 turns taken by characters, uses \"Ability 10\".",
+        "P": "3",
         "SP": 0
     },
     "302501012": {
         "Key": "Skill10",
         "Name": "Ability 10",
         "Desc": "Deals <1> Imaginary DMG to all targets. This DMG application ignores @100%# of the targets' DEF.",
+        "P": "3",
         "SP": 15.0,
         "Elem": "Imaginary",
         "Threat": true,
@@ -9459,16 +8922,11 @@ var _monsterskill = {
             9.75
         ]
     },
-    "302501013": {
-        "Key": "SkillP01",
-        "Name": "",
-        "Desc": "",
-        "SP": 0
-    },
     "302501014": {
         "Key": "SkillP02",
         "Name": "Talent 1",
         "Desc": "The DMG dealt to all summons is taken by Penacony Boss instead.<br>In Phases 1 and 2, has 4 summons and has @3# layers of @6# Toughness.<br>In Phase 3, has no summons and has @9# layers of @3.6# Toughness.<br>When each layer of Toughness is broken, triggers Break DMG and stacks <1> Shield to all characters ``(shared by all)`.<br>When all layers of Toughness is broken, enters the Broken state, and action is delayed by @75%#. (@200%# in Phase 3)<br>When summons are Weakness Broken, action is delayed by @100%#.",
+        "P": "1 2 3",
         "SP": 0,
         "DMG": [
             4
@@ -9479,6 +8937,7 @@ var _monsterskill = {
         "Key": "Skill01",
         "Name": "Ability 1",
         "Desc": "",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Imaginary"
     },
@@ -9486,6 +8945,7 @@ var _monsterskill = {
         "Key": "Skill02",
         "Name": "Ability 2",
         "Desc": "",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Imaginary"
     },
@@ -9493,6 +8953,7 @@ var _monsterskill = {
         "Key": "Skill03",
         "Name": "Ability 3",
         "Desc": "",
+        "P": "1",
         "SP": 0,
         "EE": [
             23025011,
@@ -9503,18 +8964,14 @@ var _monsterskill = {
         "Key": "Skill15",
         "Name": "Seeking Immortality",
         "Desc": "Upon summoning Ambrosial Arbor Branch — Twig of Marple Leaf (Illusion), it gains \"Cultivation,\" greatly increasing its Retaliation DMG.",
-        "SP": 0
-    },
-    "200401313": {
-        "Key": "Skill09",
-        "Name": "",
-        "Desc": "",
+        "P": "1 2",
         "SP": 0
     },
     "302201001": {
         "Key": "Skill01",
         "Name": "Ability 1",
         "Desc": "Deals minor Imaginary DMG to a single target and delays their action slightly.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Imaginary"
     },
@@ -9522,12 +8979,14 @@ var _monsterskill = {
         "Key": "SkillP01",
         "Name": "Talent 1",
         "Desc": "The DMG dealt onto this unit is taken by the Penacony Boss instead.",
+        "P": "1",
         "SP": 0
     },
     "100402501": {
         "Key": "Skill01",
         "Name": "Fist of Conviction",
         "Desc": "Deals minor Ice DMG to a single target.",
+        "P": "1 2",
         "SP": 10.0,
         "Elem": "Ice"
     },
@@ -9535,6 +8994,7 @@ var _monsterskill = {
         "Key": "Skill02",
         "Name": "Smite of Frost",
         "Desc": "Deals Ice DMG to a single target.",
+        "P": "1 2",
         "SP": 15.0,
         "Elem": "Ice"
     },
@@ -9542,54 +9002,30 @@ var _monsterskill = {
         "Key": "Skill03",
         "Name": "Garrison Aura Field",
         "Desc": "Grants a Barrier to another friendly unit. The Barrier nullifies all DMG received except for DoT until after the friendly unit is attacked.",
+        "P": "2",
         "SP": 0
     },
     "100402504": {
         "Key": "Skill04",
         "Name": "Frigid Waterfall",
         "Desc": "Deals Ice DMG to all targets.",
+        "P": "1 2",
         "SP": 15.0,
         "Elem": "Ice",
         "Threat": true
-    },
-    "100402513": {
-        "Key": "Skill04Insert",
-        "Name": "Frigid Waterfall",
-        "Desc": "Deals Ice DMG to all targets.",
-        "SP": 15.0,
-        "Elem": "Ice",
-        "Threat": true
-    },
-    "100402505": {
-        "Key": "Skill05",
-        "Name": "",
-        "Desc": "",
-        "SP": 0
-    },
-    "100402506": {
-        "Key": "Skill07",
-        "Name": "",
-        "Desc": "",
-        "SP": 10.0,
-        "Elem": "Ice"
-    },
-    "100402507": {
-        "Key": "Skill08",
-        "Name": "",
-        "Desc": "",
-        "SP": 0,
-        "Elem": "Ice"
     },
     "100402508": {
         "Key": "Skill12",
         "Name": "Siege Support",
         "Desc": "Summons Silvermane Cannoneers and locks onto a single target. All friend units will attack this locked target.",
+        "P": "1 2",
         "SP": 0
     },
     "100402509": {
         "Key": "SkillP04",
         "Name": "Will of Steel",
         "Desc": "Slightly increases Gepard's SPD and ATK at the start of Gepard's turn. This effect is stackable, but is dispelled when Gepard's Weakness is broken.",
+        "P": "1 2",
         "SP": 15.0,
         "Elem": "Wind"
     },
@@ -9597,6 +9033,7 @@ var _monsterskill = {
         "Key": "SkillP01",
         "Name": "Thick and Thin",
         "Desc": "When Bronya is downed, Gepard immediately takes action again and becomes Enhanced, increasing his SPD. When in this state, Frigid Waterfall has a slight chance to Freeze the attacked target.",
+        "P": "1 2",
         "SP": 15.0,
         "Elem": "Wind",
         "Threat": true
@@ -9605,6 +9042,7 @@ var _monsterskill = {
         "Key": "SkillP02",
         "Name": "Balanced Warfare",
         "Desc": "Gepard and Bronya take turns switching between the Main Attacker and Support state. When in the Main Attacker state, their Toughness Protection is removed and they take normal actions. When in Support state, their SPD is reduced, they gain Toughness Protection, and they can only use Siege Support.",
+        "P": "1",
         "SP": 15.0,
         "Elem": "Wind"
     },
@@ -9612,12 +9050,14 @@ var _monsterskill = {
         "Key": "SkillP03",
         "Name": "Balanced Warfare",
         "Desc": "Gepard and Bronya take turns switching between the Main Attacker and Support state. When in the Main Attacker state, their Toughness Protection is removed and they take normal actions. When in Support state, their SPD is reduced, they gain Toughness Protection, and they can only use Garrison Aura Field and Siege Support.",
+        "P": "2",
         "SP": 0
     },
     "100403201": {
         "Key": "Skill01",
         "Name": "Windrider Bullet",
         "Desc": "Deals Wind DMG to a single target.",
+        "P": "1 2",
         "SP": 10.0,
         "Elem": "Wind"
     },
@@ -9625,18 +9065,21 @@ var _monsterskill = {
         "Key": "Skill02",
         "Name": "Combat Redeployment",
         "Desc": "Dispels all debuffs on a friendly unit except Bronya, and causes this unit to take action immediately.",
+        "P": "1 2",
         "SP": 0
     },
     "100403203": {
         "Key": "Skill03",
         "Name": "Coordinated Reinforcement",
         "Desc": "Summons Silvermane Cannoneers.",
+        "P": "1 2",
         "SP": 0
     },
     "100403204": {
         "Key": "Skill04",
         "Name": "Suppressive Fire",
         "Desc": "Deals Wind DMG to a single target and delays their action.",
+        "P": "1 2",
         "SP": 15.0,
         "Elem": "Wind",
         "Threat": true
@@ -9645,12 +9088,14 @@ var _monsterskill = {
         "Key": "Skill05",
         "Name": "Marching Orders",
         "Desc": "Increases SPD of all friendly units.",
+        "P": "2",
         "SP": 0
     },
     "100403206": {
         "Key": "SkillP04",
         "Name": "Carried By Inertia",
         "Desc": "Slightly increases Bronya's SPD and ATK at the start of her turn. This effect is stackable, but is dispelled when Bronya's Weakness is broken.",
+        "P": "1 2",
         "SP": 15.0,
         "Elem": "Wind"
     },
@@ -9658,6 +9103,7 @@ var _monsterskill = {
         "Key": "SkillP01",
         "Name": "Shared Hatred",
         "Desc": "When Gepard is downed, Bronya immediately takes action again and becomes Enhanced, increasing her SPD. When in this state, Bronya will summon even more Silvermane Cannoneers.",
+        "P": "1 2",
         "SP": 15.0,
         "Elem": "Wind",
         "Threat": true
@@ -9666,37 +9112,29 @@ var _monsterskill = {
         "Key": "SkillP02",
         "Name": "Tacit Teamwork",
         "Desc": "Gepard and Bronya take turns switching between the Main Attacker and Support state. When in the Main Attacker state, their Toughness Protection is removed and they take normal actions. When in Support state, their SPD is reduced, they gain Toughness Protection, and they can only use Coordinated Reinforcement and Combat Redeployment.",
+        "P": "1 2",
         "SP": 15.0,
         "Elem": "Wind"
-    },
-    "100403209": {
-        "Key": "SkillP03",
-        "Name": "",
-        "Desc": "",
-        "SP": 0
     },
     "301201001": {
         "Key": "Skill01",
         "Name": "Mirror Cognition",
         "Desc": "Shapeshift into other friendly units and copies their abilities. After shapeshifting, this unit's Base Stats is inherited.",
-        "SP": 0
-    },
-    "301201002": {
-        "Key": "Skill02",
-        "Name": "",
-        "Desc": "",
+        "P": "1",
         "SP": 0
     },
     "302401110": {
         "Key": "SkillP01",
         "Name": "Martyrdom of Grandiosity",
         "Desc": "After every use of Hymn of Gorgeous Courage, increases DMG. This effect is stackable.",
+        "P": "2 3",
         "SP": 0
     },
     "302401201": {
         "Key": "Skill01",
         "Name": "Piety",
         "Desc": "Deals Physical DMG to a single target.",
+        "P": "1",
         "SP": 15.0,
         "Elem": "Phys"
     },
@@ -9704,6 +9142,7 @@ var _monsterskill = {
         "Key": "Skill02",
         "Name": "Imbue Devotion",
         "Desc": "Deals Physical DMG to a single target and units adjacent to the target.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Phys"
     },
@@ -9711,12 +9150,14 @@ var _monsterskill = {
         "Key": "Skill03",
         "Name": "Spear & Shield",
         "Desc": "Randomly summons statues of \"Speartip,\" \"The Shield,\" and \"The Honored.\"",
+        "P": "1",
         "SP": 0
     },
     "302401204": {
         "Key": "Skill04",
         "Name": "Soul of Tenacity",
         "Desc": "Casts a Soul of Beauty from one of the statues and causes the ability of the Soulfreed statue to be enhanced.",
+        "P": "1",
         "SP": 0,
         "Threat": true
     },
@@ -9724,20 +9165,16 @@ var _monsterskill = {
         "Key": "Skill05",
         "Name": "Hymn of Gorgeous Courage",
         "Desc": "Deals Physical DMG to all targets.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Phys",
         "Threat": true
-    },
-    "302401207": {
-        "Key": "Skill07",
-        "Name": "Spear & Shield",
-        "Desc": "Randomly summons statues of \"Speartip,\" \"The Shield,\" and \"The Honored.\"",
-        "SP": 0
     },
     "301101001": {
         "Key": "Skill01",
         "Name": "Glare of the Other",
         "Desc": "Deals <1> Quantum DMG to a single target, with a @100%# Base Chance to delay their action by @20%#.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Quantum",
         "DMG": [
@@ -9748,23 +9185,10 @@ var _monsterskill = {
         "Key": "Skill04",
         "Name": "Heaven's Fall",
         "Desc": "Deals <1> Physical DMG to a single target. If the target is afflicted with Strong Reverberation, they take additional <2> Physical DMG, and Strong Reverberation is then dispelled.",
+        "P": "1",
         "SP": 20.0,
         "Elem": "Phys",
         "Threat": true,
-        "Status": [
-            220020302
-        ],
-        "DMG": [
-            3.0,
-            3.0
-        ]
-    },
-    "201302006": {
-        "Key": "Skill06",
-        "Name": "Heaven's Fall",
-        "Desc": "Deals <1> Physical DMG to a single target. If the target is afflicted with Strong Reverberation, they take additional <2> Physical DMG, and Strong Reverberation is then dispelled.",
-        "SP": 10.0,
-        "Elem": "Phys",
         "Status": [
             220020302
         ],
@@ -9777,23 +9201,10 @@ var _monsterskill = {
         "Key": "Skill04",
         "Name": "Heaven's Fall",
         "Desc": "Deals <1> Physical DMG to a single target. If the target is suffering from Strong Reverberation, they take additional <2> Physical DMG, and Strong Reverberation is then dispelled.",
+        "P": "1",
         "SP": 20.0,
         "Elem": "Phys",
         "Threat": true,
-        "Status": [
-            220020302
-        ],
-        "DMG": [
-            2.8,
-            2.8
-        ]
-    },
-    "201302107": {
-        "Key": "Skill06",
-        "Name": "Heaven's Fall",
-        "Desc": "Deals <1> Physical DMG to a single target. If the target is afflicted with Strong Reverberation, they take additional <2> Physical DMG, and Strong Reverberation is then dispelled.",
-        "SP": 10.0,
-        "Elem": "Phys",
         "Status": [
             220020302
         ],
@@ -9806,6 +9217,7 @@ var _monsterskill = {
         "Key": "Skill01",
         "Name": "Disciplined",
         "Desc": "Deals minor Physical DMG to a single target.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Phys"
     },
@@ -9813,32 +9225,23 @@ var _monsterskill = {
         "Key": "Skill02",
         "Name": "In Training...",
         "Desc": "Enters the Charge state. Uses Work Culture Shock in the next action.",
+        "P": "1",
         "SP": 0
     },
     "803301204": {
         "Key": "Skill03",
         "Name": "Work Culture Shock",
         "Desc": "Deals Physical DMG to all targets.",
+        "P": "1",
         "SP": 20.0,
         "Elem": "Phys",
         "Threat": true
-    },
-    "803301205": {
-        "Key": "Skill04",
-        "Name": "720-Degree Review",
-        "Desc": "Seizes all Performance Points from all Grunt: Field Personnel and Grunt: Security Personnel.",
-        "SP": 0
-    },
-    "803301206": {
-        "Key": "Skill05",
-        "Name": "Team Building",
-        "Desc": "Summons Grunt: Field Personnel or Grunt: Security Personnel, then cause all Grunts: Field Personnel and Grunts: Security Personnel to acquire 1 Performance Point.",
-        "SP": 0
     },
     "803301202": {
         "Key": "Skill06",
         "Name": "Cost Reduction",
         "Desc": "Deals Physical DMG to a single target.",
+        "P": "1",
         "SP": 15.0,
         "Elem": "Phys"
     },
@@ -9846,18 +9249,21 @@ var _monsterskill = {
         "Key": "PassiveSkillInitiate",
         "Name": "Performance Boost",
         "Desc": "Receives 1 Performance Point after unleashing an attack. Performance Points can be seized by the attacker when this unit's Weakness is Broken or this unit receives a killing blow.",
+        "P": "1",
         "SP": 0
     },
     "202401316": {
         "Key": "Skill16",
         "Name": "Surrounded Protection",
         "Desc": "When there are 4 Ambrosial Arbor branches on the field, the Toughness of the Abundant Ebon Deer cannot be depleted. The effect expires when any Ambrosial Arbor branch is defeated.",
+        "P": "1 2",
         "SP": 0
     },
     "300303001": {
         "Key": "Skill01",
         "Name": "Cleansing Flagellation",
         "Desc": "Deals Physical DMG to a single target and slightly delays their action.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Phys"
     },
@@ -9865,6 +9271,7 @@ var _monsterskill = {
         "Key": "Skill03",
         "Name": "Admonishment of the Masses",
         "Desc": "Deals minor Physical DMG to a single target and adjacent targets and slightly delays their action.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Phys"
     },
@@ -9872,6 +9279,7 @@ var _monsterskill = {
         "Key": "Skill04",
         "Name": "Shackle-Bearing Messenger",
         "Desc": "Locks onto one target and enters the Charge state. In the next action, use Desmios Evangelion. During the Charge state, if this unit is attacked by another target, it will also lock onto the attacking target.",
+        "P": "1",
         "SP": 0,
         "Elem": "Phys"
     },
@@ -9879,26 +9287,7 @@ var _monsterskill = {
         "Key": "Skill05",
         "Name": "Desmios Evangelion",
         "Desc": "Deals massive Physical DMG that is equally distributed across all locked targets.",
-        "SP": 15.0,
-        "Elem": "Phys",
-        "Threat": true
-    },
-    "300303005": {
-        "Key": "PassiveSkillInitiate",
-        "Name": "",
-        "Desc": "",
-        "SP": 0
-    },
-    "300303006": {
-        "Key": "Skill06",
-        "Name": "",
-        "Desc": "",
-        "SP": 0
-    },
-    "300303007": {
-        "Key": "Skill07",
-        "Name": "",
-        "Desc": "",
+        "P": "1",
         "SP": 15.0,
         "Elem": "Phys",
         "Threat": true
@@ -9907,6 +9296,7 @@ var _monsterskill = {
         "Key": "Skill01",
         "Name": "All Is Bright",
         "Desc": "Deals Imaginary DMG to a single target.",
+        "P": "1",
         "SP": 5.0,
         "Elem": "Imaginary"
     },
@@ -9914,6 +9304,7 @@ var _monsterskill = {
         "Key": "Skill02",
         "Name": "All Is Calm",
         "Desc": "High chance of inflicting Alien Dream to a single target.",
+        "P": "1",
         "SP": 10.0,
         "EE": [
             23025011
@@ -9923,6 +9314,7 @@ var _monsterskill = {
         "Key": "Skill03",
         "Name": "Redeeming Grace",
         "Desc": "Deals Imaginary DMG to a single target.",
+        "P": "1",
         "SP": 15.0,
         "Elem": "Imaginary"
     },
@@ -9930,37 +9322,25 @@ var _monsterskill = {
         "Key": "Skill04",
         "Name": "Holy Night",
         "Desc": "Enters the Charge state. Uses Sleep In Heavenly Peace for the next action.",
+        "P": "1",
         "SP": 10.0
     },
     "300304005": {
         "Key": "Skill05",
         "Name": "Sleep In Heavenly Peace",
         "Desc": "High chance of inflicting Alien Dream to all targets.",
+        "P": "1",
         "SP": 15.0,
         "Threat": true,
         "EE": [
             23025011
         ]
     },
-    "300304006": {
-        "Key": "PassiveSkillInitiate",
-        "Name": "",
-        "Desc": "",
-        "SP": 0,
-        "Elem": "Imaginary"
-    },
-    "300304007": {
-        "Key": "Skill07",
-        "Name": "",
-        "Desc": "",
-        "SP": 15.0,
-        "Elem": "Imaginary",
-        "Threat": true
-    },
     "300305001": {
         "Key": "Skill01",
         "Name": "Precious Blood Shed For You",
         "Desc": "High chance of inflicting Carousal of Wantonness or Carousal of Revelry to a single target.",
+        "P": "1",
         "SP": 5.0,
         "Elem": "Wind",
         "EE": [
@@ -9972,6 +9352,7 @@ var _monsterskill = {
         "Key": "Skill02",
         "Name": "Feast That Is Set For You",
         "Desc": "High chance of inflicting Carousal of Wantonness or Carousal of Revelry to all targets.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Wind",
         "EE": [
@@ -9979,17 +9360,11 @@ var _monsterskill = {
             23003052
         ]
     },
-    "300305003": {
-        "Key": "Skill03",
-        "Name": "",
-        "Desc": "",
-        "SP": 15.0,
-        "Elem": "Wind"
-    },
     "300305004": {
         "Key": "Skill04",
         "Name": "A Cup Runneth Over For You",
         "Desc": "Enters the Charge state, with a high chance of inflicting Carousal of Wantonness or Carousal of Revelry to all targets. In the next Action, use Wash Away All Sins For You.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Wind",
         "EE": [
@@ -10001,21 +9376,7 @@ var _monsterskill = {
         "Key": "Skill05",
         "Name": "Wash Away All Sins For You",
         "Desc": "Immediately detonate all DoT currently active on all targets and dispel all DoT effects on all targets.",
-        "SP": 15.0,
-        "Elem": "Wind",
-        "Threat": true
-    },
-    "300305006": {
-        "Key": "PassiveSkillInitiate",
-        "Name": "",
-        "Desc": "",
-        "SP": 0,
-        "Elem": "Wind"
-    },
-    "300305007": {
-        "Key": "Skill07",
-        "Name": "",
-        "Desc": "",
+        "P": "1",
         "SP": 15.0,
         "Elem": "Wind",
         "Threat": true
@@ -10024,6 +9385,7 @@ var _monsterskill = {
         "Key": "Skill02_Extra",
         "Name": "Swallow Return",
         "Desc": "Summons 4 Flying Swords (Illusion) and gains the Sword Formation effect that increases this unit's SPD. The Flying Swords' Weaknesses will be hidden initially and are revealed once they are attacked by the correct DMG type. Flying Swords (Illusion) can only be destroyed once they are Weakness Broken, and their Weaknesses will be transferred to the remaining Flying Swords. After inflicting Weakness Break on all Flying Swords (Illusion), the Sword Formation effect will be dispelled.",
+        "P": "2",
         "SP": 10.0,
         "Threat": true
     },
@@ -10031,6 +9393,7 @@ var _monsterskill = {
         "Key": "Skill04",
         "Name": "Lottery Warmup",
         "Desc": "Deals Physical DMG to a single target.",
+        "P": "1",
         "SP": 15.0,
         "Elem": "Phys"
     },
@@ -10038,73 +9401,63 @@ var _monsterskill = {
         "Key": "PassiveSkill02",
         "Name": "Dreamjolt Prizepool",
         "Desc": "When receiving a killing blow from the designated attack type, triggers different effect based on the attack type.",
+        "P": "1",
         "SP": 0
     },
     "300202003": {
         "Key": "Skill01",
         "Name": "Lost the 50/50!",
         "Desc": "After suffering a killing blow from a Basic ATK, recovers Skill Points.",
+        "P": "1",
         "SP": 0
     },
     "300202004": {
         "Key": "Skill02",
         "Name": "Hit the Guarantee!",
         "Desc": "After suffering a killing blow from a Skill or follow-up attack, regenerate Energy.",
+        "P": "1",
         "SP": 0
     },
     "300202005": {
         "Key": "Skill03",
         "Name": "Here Come the Goods!",
         "Desc": "After suffering a killing blow from an Ultimate, regenerate Energy.",
+        "P": "1",
         "SP": 0
     },
     "301203101": {
         "Key": "Skill01",
         "Name": "Slumber Awakening",
         "Desc": "After Sombrous Sepulcher receives a killing blow, the @Morbid Dream# state on the corresponding character will be dispelled, and restores @50% Max HP# and all Energy to this character.",
-        "SP": 0
-    },
-    "301203102": {
-        "Key": "Skill02",
-        "Name": "Temporal Departure",
-        "Desc": "Sombrous Sepulcher will not take action.",
+        "P": "1",
         "SP": 0
     },
     "301203103": {
         "Key": "SkillP01",
         "Name": "Eternal Continuation",
         "Desc": "Sombrous Sepulcher has @5# HP bars. Each time it is attacked, Weakness Broken, or receives DMG from DoT, 1 bar of HP will be depleted.",
+        "P": "1",
         "SP": 0
-    },
-    "301203104": {
-        "Key": "PassiveSkill03",
-        "Name": "",
-        "Desc": "",
-        "SP": 0,
-        "Elem": "Phys"
     },
     "301204001": {
         "Key": "Skill01",
         "Name": "Crowned in Mortal Name",
         "Desc": "",
-        "SP": 0
-    },
-    "301204002": {
-        "Key": "Skill02",
-        "Name": "",
-        "Desc": "",
+        "P": "1",
         "SP": 0
     },
     "301204003": {
         "Key": "SkillP01",
         "Name": "The Authentic Plunges",
         "Desc": "",
+        "P": "1",
         "SP": 0
     },
     "300301101": {
         "Key": "Skill01",
         "Name": "Ladle Swirl",
         "Desc": "Deals <1> Fire DMG to a single target.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Fire",
         "DMG": [
@@ -10115,6 +9468,7 @@ var _monsterskill = {
         "Key": "Skill02",
         "Name": "Tornado Toss",
         "Desc": "Deals <1> Fire DMG to a single target and <2> Fire DMG to adjacent units.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Fire",
         "DMG": [
@@ -10126,6 +9480,7 @@ var _monsterskill = {
         "Key": "Skill06",
         "Name": "Ignite Stove",
         "Desc": "Enters a Charge state. In the next action, uses @Flaming Stir-Fry#, then clears all Stove Heating and Stove Overheating stacks.",
+        "P": "1",
         "SP": 0,
         "Elem": "Fire"
     },
@@ -10133,6 +9488,7 @@ var _monsterskill = {
         "Key": "Skill04",
         "Name": "Flaming Stir-Fry",
         "Desc": "Deals <1> Fire DMG to all targets.",
+        "P": "1",
         "SP": 20.0,
         "Elem": "Fire",
         "Threat": true,
@@ -10144,6 +9500,7 @@ var _monsterskill = {
         "Key": "Skill05",
         "Name": "Kitchen Mishap",
         "Desc": "After entering the Charge state, once Stove Overheating has @9# stacks, deals @33% Max HP# Fire DMG and @10# Fire Toughness DMG to self, deals @2.5% Max HP# Fire DMG and @3# Fire Toughness DMG to other friendly units, and decreases own DEF by @10%#, and revive @50%# Energy for all characters.<br>Then, clears all Stove Heating and Stove Overheating stacks.",
+        "P": "1",
         "SP": 0,
         "Elem": "Fire"
     },
@@ -10151,34 +9508,32 @@ var _monsterskill = {
         "Key": "Skill03",
         "Name": "Flame-Forged Feast",
         "Desc": "Immediately takes action when @Stove Heating# reaches @3# stacks, and uses @Ignite Stove#.",
+        "P": "1",
         "SP": 0
     },
     "300301107": {
         "Key": "PassiveSkillInitiate",
         "Name": "Inferno Stove",
         "Desc": "When in the ``Simmer` state, receiving attacks or DoT will increase @Stove Heating# by 1 stack. When Stove Heating reaches @3# stacks, enters the ``Boil` state. In ``Boil` state, receiving attacks or DoT will increase @Stove Overheating# by 1 stack, and has a @50%# Base Chance to reduce the target's SPD by @20%# when attacking, lasting @2# turns.",
+        "P": "1",
         "SP": 0,
         "Status": [
             230030104,
             230030105
         ]
     },
-    "300302103": {
-        "Key": "Skill03",
-        "Name": "SoulGlad Party",
-        "Desc": "Summons 2 Bubble Hounds.",
-        "SP": 0
-    },
     "300302104": {
         "Key": "Skill04",
         "Name": "Celebration Fountain",
         "Desc": "Enters the Charge stage and gains @Toughness Protection#. Uses @Bottomless Free Drink# during the next action.<br>Will @Mark# a random target. When a character uses their Skill, Mark will be moved to the new Skill user. When attacked, advances own action by @10%#.",
+        "P": "1",
         "SP": 0
     },
     "302402101": {
         "Key": "Skill01",
         "Name": "BHF: Fiery Advance",
         "Desc": "Deals <1> Fire DMG to a single target.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Fire",
         "DMG": [
@@ -10189,6 +9544,7 @@ var _monsterskill = {
         "Key": "Skill02",
         "Name": "BHF: Heavenly Fire",
         "Desc": "Deals <1> Fire DMG to a single target and <2> Fire DMG to adjacent units.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Fire",
         "DMG": [
@@ -10200,6 +9556,7 @@ var _monsterskill = {
         "Key": "Skill03",
         "Name": "BBHF: Scorched Earth",
         "Desc": "Deals <1> Fire DMG to all targets.",
+        "P": "1",
         "SP": 15.0,
         "Elem": "Fire",
         "DMG": [
@@ -10210,6 +9567,7 @@ var _monsterskill = {
         "Key": "Skill04",
         "Name": "DHGDR: Secondary Combustion",
         "Desc": "Initially has Weakness Protected. Consumes @3% Max HP# to enter the @Secondary Combustion# state, removes @Weakness Protected# and increases SPD by @50%#. All his subsequent attacks consume @1% Max HP#.",
+        "P": "1",
         "SP": 0,
         "Threat": true
     },
@@ -10217,6 +9575,7 @@ var _monsterskill = {
         "Key": "Skill05",
         "Name": "DHGDR: Supernova Overload",
         "Desc": "Deals <1> Fire DMG to all targets and has @120%# Base Chance of inflicting ``Burn`.\nBurn DoT: <2> Fire DMG, lasing @3# turns.",
+        "P": "1",
         "SP": 20.0,
         "Elem": "Fire",
         "Threat": true,
@@ -10229,6 +9588,7 @@ var _monsterskill = {
         "Key": "PassiveSkill01",
         "Name": "SGE: Molten Core",
         "Desc": "After entering Secondary Combustion, Combusts the area and targets' Skill Points.<br>When consuming any number of Combusted Skill Points @(excluding Alternative Skill Points)#, targets take a fixed <1> Fire DMG, but will additionally deal Fire DMG equal to @30%# of the original DMG.<br>When receiving healing from other characters @(excluding self and Lightcones)#, Healing Bonus is reduced by @70%#.",
+        "P": "1",
         "SP": 0,
         "DMG": [
             2.4
@@ -10238,30 +9598,35 @@ var _monsterskill = {
         "Key": "Skill01",
         "Name": "Pedicel: Wintry Wind",
         "Desc": "Summons Ambrosial Arbor branch \"Twig of Wintry Wind\"",
+        "P": "1",
         "SP": 0
     },
     "202401402": {
         "Key": "Skill02",
         "Name": "Pedicel: Marple Leaf",
         "Desc": "Summons Ambrosial Arbor branch \"Twig of Marple Leaf\"",
+        "P": "1",
         "SP": 0
     },
     "202401403": {
         "Key": "Skill03",
         "Name": "Pedicel: Glorious Blooms",
         "Desc": "Summons Ambrosial Arbor branch \"Twig of Glorious Blooms\"",
+        "P": "1",
         "SP": 0
     },
     "202401404": {
         "Key": "Skill04",
         "Name": "Pedicel: Lavish Fruits",
         "Desc": "Summons Ambrosial Arbor branch \"Twig of Lavish Fruits.\"",
+        "P": "1",
         "SP": 0
     },
     "202401405": {
         "Key": "Skill05",
         "Name": "Wavering Bleat",
         "Desc": "Deals Lightning DMG to a single target.",
+        "P": "1",
         "SP": 20.0,
         "Elem": "Elec"
     },
@@ -10269,6 +9634,7 @@ var _monsterskill = {
         "Key": "Skill06",
         "Name": "Caress of Wind",
         "Desc": "Deals minor Wind DMG to all targets.",
+        "P": "1",
         "SP": 15.0,
         "Elem": "Wind"
     },
@@ -10276,26 +9642,23 @@ var _monsterskill = {
         "Key": "Skill07",
         "Name": "Hardy Leaf Sheath",
         "Desc": "Increases DEF. Toughness cannot be reduced.",
+        "P": "1",
         "SP": 0
     },
     "202401408": {
         "Key": "Skill08",
         "Name": "Flamboyant Gore",
         "Desc": "Uses this ability immediately when there are 2 Lavish Fruits on the field. Deals Lightning DMG to all targets. Deals more damage for every \"Ambrosial Arbor Branches\" on the field. After the ability is used, remove all \"Ambrosial Arbor Branches\" on the field.",
+        "P": "1",
         "SP": 20.0,
         "Elem": "Elec",
         "Threat": true
-    },
-    "202401409": {
-        "Key": "Skill09",
-        "Name": "Rebirth",
-        "Desc": "",
-        "SP": 0
     },
     "300205101": {
         "Key": "Skill01",
         "Name": "The Can's Trials",
         "Desc": "Deals <1> Physical DMG to a single target.",
+        "P": "1",
         "SP": 0,
         "Elem": "Phys",
         "DMG": [
@@ -10306,18 +9669,21 @@ var _monsterskill = {
         "Key": "Skill02",
         "Name": "The Can's Tribulations",
         "Desc": "Increases own ATK by @2<sup>n</sup>×30%#. This effect is stackable and unremoveable.",
+        "P": "1",
         "SP": 0
     },
     "300205103": {
         "Key": "SkillP01",
         "Name": "The Can's Creed",
         "Desc": "When this unit's Weakness is Broken, Weakness will be Broken for all friendly units except Lordly Trashcan (Projection). At the same time, this unit will exit the battle. When attacked, a Weakness corresponding to the attack's Type will be implanted.",
+        "P": "1",
         "SP": 0
     },
     "301402101": {
         "Key": "Skill01",
         "Name": "Funereal Kiss",
         "Desc": "Deals <1> Physical DMG to a single target.",
+        "P": "1 2",
         "SP": 15.0,
         "Elem": "Phys",
         "DMG": [
@@ -10328,6 +9694,7 @@ var _monsterskill = {
         "Key": "Skill02",
         "Name": "Sunken Rain",
         "Desc": "Deals <1> Physical DMG to all targets.",
+        "P": "1 2",
         "SP": 10.0,
         "Elem": "Phys",
         "DMG": [
@@ -10338,6 +9705,7 @@ var _monsterskill = {
         "Key": "Skill03",
         "Name": "Biting Obituary",
         "Desc": "Increases DMG dealt by @100%# for 1 turn. This effect is removed when this unit become Weakness Broken.",
+        "P": "1 2",
         "SP": 0,
         "Status": [
             230140207
@@ -10347,6 +9715,7 @@ var _monsterskill = {
         "Key": "Skill04",
         "Name": "Fading Radiance",
         "Desc": "Enters the @Sunset# state. Gains 1 stack each time a character uses Basic ATK, Skill, or Ultimate. When 3 stacks are gained, immediately uses @Losing Eventide Light# on the last-acting character. This effect is removed after using Losing Eventide Light once or after becoming Weakness Broken.",
+        "P": "1",
         "SP": 0,
         "Threat": true,
         "Status": [
@@ -10357,6 +9726,7 @@ var _monsterskill = {
         "Key": "Skill05",
         "Name": "Losing Eventide Light",
         "Desc": "Immediately deals a killing blow to the character last used Basic ATK, Skill, or Ultimate, making them enter @Morbid Dream#.",
+        "P": "1",
         "SP": 0,
         "Threat": true,
         "Status": [
@@ -10367,6 +9737,7 @@ var _monsterskill = {
         "Key": "Skill06",
         "Name": "Go Into That Good Night",
         "Desc": "Revive all energy for all characters, and enters the @Nightfall# state, locking onto the 2 characters who are due to act next. Uses @Watery Dissolution# in the next action.",
+        "P": "2",
         "SP": 0,
         "Threat": true,
         "Status": [
@@ -10377,25 +9748,22 @@ var _monsterskill = {
         "Key": "Skill07",
         "Name": "Watery Dissolution",
         "Desc": "Immediately deals killing blow to all locked-on targets, making them enter @Morbid Dream#. If no targets are being locked on, randomly lock on to two targets.",
+        "P": "2",
         "SP": 0,
         "Threat": true
-    },
-    "301402108": {
-        "Key": "Skill08",
-        "Name": "",
-        "Desc": "",
-        "SP": 0
     },
     "301402109": {
         "Key": "PassiveSkill02",
         "Name": "Sad True Lover Never Find My Grave",
         "Desc": "Whenever a target enters the @Morbid Dream# state, summons a corresponding @Sombrous Sepulcher#. When all targets enter the Morbid Dream state or are knocked down, this battle will be considered a defeat.",
+        "P": "1 2",
         "SP": 0
     },
     "301301001": {
         "Key": "Skill01",
         "Name": "Grudging Courtesy",
         "Desc": "Deals <1> Quantum DMG to a single target and gains 1 stack of Obscure Blaze.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Quantum",
         "DMG": [
@@ -10409,6 +9777,7 @@ var _monsterskill = {
         "Key": "Skill04",
         "Name": "Roar of Furious Thunder",
         "Desc": "Gains 3 stacks of Obscure Blaze.",
+        "P": "1",
         "SP": 0,
         "Status": [
             230130101
@@ -10418,6 +9787,7 @@ var _monsterskill = {
         "Key": "Skill06",
         "Name": "Tide of Enduring Grudges",
         "Desc": "Deals <1> Quantum DMG to all targets and gains 1 stack of Obscure Blaze.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Quantum",
         "DMG": [
@@ -10431,6 +9801,7 @@ var _monsterskill = {
         "Key": "Skill07",
         "Name": "Bonepiercing Odium",
         "Desc": "Deals <1> Quantum DMG to a random target @3# times. Each stack of Obscure Blaze additionally deals DMG @1# time.",
+        "P": "1",
         "SP": 5.0,
         "Elem": "Quantum",
         "Threat": true,
@@ -10445,12 +9816,14 @@ var _monsterskill = {
         "Key": "SkillP01",
         "Name": "Disembodied Shell",
         "Desc": "When not Weakness Broken, has the ``Safeguard` state: reduces DMG received by @60%#. Once Weakness is Broken, action will be delayed by @75%#. After Weakness is Broken, increases DMG received by @50%#.",
+        "P": "1",
         "SP": 0
     },
     "302402007": {
         "Key": "Skill06",
         "Name": "SGE: Molten Engine",
         "Desc": "While in Secondary Combustion, Sam possesses @5# Molten Energy. When Sam is hit by characters' skills that consumed Combusted Skill Points @(including Alternative Skill Points)#, Molten Energy will be deducted according to the amount of Skill Points Consumed.<br>When Molten Energy is depleted, all Skill Points are regenerated for allies. Sam will exit Secondary Combustion and be automatically Weakness Broken, during which Sam receives @50%# increased DMG.",
+        "P": "1",
         "SP": 0,
         "Status": [
             230240201,
@@ -10463,6 +9836,7 @@ var _monsterskill = {
         "Key": "Skill06",
         "Name": "SGE: Molten Engine",
         "Desc": "While in Secondary Combustion, Sam possesses @5# Molten Energy. When Sam is hit by characters' skills that consumed Combusted Skill Points @(including Alternative Skill Points)#, Molten Energy will be deducted according to the amount of Skill Points Consumed.<br>When Molten Energy is depleted, all Skill Points are regenerated for allies. Sam will exit Secondary Combustion and be automatically Weakness Broken, during which Sam receives @50%# increased DMG.",
+        "P": "1",
         "SP": 0,
         "Status": [
             230240201,
@@ -10475,6 +9849,7 @@ var _monsterskill = {
         "Key": "Skill01",
         "Name": "Cleansing Flagellation",
         "Desc": "Deals Physical DMG to a single target and slightly delays their action.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Phys"
     },
@@ -10482,6 +9857,7 @@ var _monsterskill = {
         "Key": "Skill03",
         "Name": "Admonishment of the Masses",
         "Desc": "Deals minor Physical DMG to a single target and adjacent targets and slightly delays their action.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Phys"
     },
@@ -10489,6 +9865,7 @@ var _monsterskill = {
         "Key": "Skill04",
         "Name": "Shackle-Bearing Messenger",
         "Desc": "Locks onto one target and enters the Charge state. In the next action, use Desmios Evangelion. During the Charge state, if this unit is attacked by another target, it will also lock onto the attacking target.",
+        "P": "1",
         "SP": 0,
         "Elem": "Phys"
     },
@@ -10496,26 +9873,7 @@ var _monsterskill = {
         "Key": "Skill05",
         "Name": "Desmios Evangelion",
         "Desc": "Deals massive Physical DMG that is equally distributed across all locked targets.",
-        "SP": 15.0,
-        "Elem": "Phys",
-        "Threat": true
-    },
-    "300303105": {
-        "Key": "PassiveSkillInitiate",
-        "Name": "",
-        "Desc": "",
-        "SP": 0
-    },
-    "300303106": {
-        "Key": "Skill06",
-        "Name": "",
-        "Desc": "",
-        "SP": 0
-    },
-    "300303107": {
-        "Key": "Skill07",
-        "Name": "",
-        "Desc": "",
+        "P": "1",
         "SP": 15.0,
         "Elem": "Phys",
         "Threat": true
@@ -10524,6 +9882,7 @@ var _monsterskill = {
         "Key": "Skill01",
         "Name": "All Is Bright",
         "Desc": "Deals Imaginary DMG to a single target.",
+        "P": "1",
         "SP": 5.0,
         "Elem": "Imaginary"
     },
@@ -10531,6 +9890,7 @@ var _monsterskill = {
         "Key": "Skill02",
         "Name": "All Is Calm",
         "Desc": "High chance of inflicting Alien Dream to a single target.",
+        "P": "1",
         "SP": 10.0,
         "EE": [
             23025011
@@ -10540,6 +9900,7 @@ var _monsterskill = {
         "Key": "Skill03",
         "Name": "Redeeming Grace",
         "Desc": "Deals Imaginary DMG to a single target.",
+        "P": "1",
         "SP": 15.0,
         "Elem": "Imaginary"
     },
@@ -10547,37 +9908,25 @@ var _monsterskill = {
         "Key": "Skill04",
         "Name": "Holy Night",
         "Desc": "Enters the Charge state. Uses Sleep In Heavenly Peace for the next action.",
+        "P": "1",
         "SP": 10.0
     },
     "300304105": {
         "Key": "Skill05",
         "Name": "Sleep In Heavenly Peace",
         "Desc": "High chance of inflicting Alien Dream to all targets.",
+        "P": "1",
         "SP": 15.0,
         "Threat": true,
         "EE": [
             23025011
         ]
     },
-    "300304106": {
-        "Key": "PassiveSkillInitiate",
-        "Name": "",
-        "Desc": "",
-        "SP": 0,
-        "Elem": "Imaginary"
-    },
-    "300304107": {
-        "Key": "Skill07",
-        "Name": "",
-        "Desc": "",
-        "SP": 15.0,
-        "Elem": "Imaginary",
-        "Threat": true
-    },
     "300305101": {
         "Key": "Skill01",
         "Name": "Precious Blood Shed For You",
         "Desc": "High chance of inflicting Carousal of Wantonness or Carousal of Revelry to a single target.",
+        "P": "1",
         "SP": 5.0,
         "Elem": "Wind",
         "EE": [
@@ -10589,6 +9938,7 @@ var _monsterskill = {
         "Key": "Skill02",
         "Name": "Feast That Is Set For You",
         "Desc": "High chance of inflicting Carousal of Wantonness or Carousal of Revelry to all targets.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Wind",
         "EE": [
@@ -10596,17 +9946,11 @@ var _monsterskill = {
             23003052
         ]
     },
-    "300305103": {
-        "Key": "Skill03",
-        "Name": "",
-        "Desc": "",
-        "SP": 15.0,
-        "Elem": "Wind"
-    },
     "300305104": {
         "Key": "Skill04",
         "Name": "A Cup Runneth Over For You",
         "Desc": "Enters the Charge state, with a high chance of inflicting Carousal of Wantonness or Carousal of Revelry to all targets. In the next Action, use Wash Away All Sins For You.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Wind",
         "EE": [
@@ -10618,21 +9962,7 @@ var _monsterskill = {
         "Key": "Skill05",
         "Name": "Wash Away All Sins For You",
         "Desc": "Immediately detonate all DoT currently active on all targets and dispel all DoT effects on all targets.",
-        "SP": 15.0,
-        "Elem": "Wind",
-        "Threat": true
-    },
-    "300305106": {
-        "Key": "PassiveSkillInitiate",
-        "Name": "",
-        "Desc": "",
-        "SP": 0,
-        "Elem": "Wind"
-    },
-    "300305107": {
-        "Key": "Skill07",
-        "Name": "",
-        "Desc": "",
+        "P": "1",
         "SP": 15.0,
         "Elem": "Wind",
         "Threat": true
@@ -10641,31 +9971,29 @@ var _monsterskill = {
         "Key": "Skill04",
         "Name": "Ability 4",
         "Desc": "",
+        "P": "1",
         "SP": 0
     },
     "302501105": {
         "Key": "Skill05",
         "Name": "Ability 5",
         "Desc": "",
+        "P": "1",
         "SP": 0,
         "Threat": true
-    },
-    "302501106": {
-        "Key": "Skill052",
-        "Name": "Ability 5",
-        "Desc": "",
-        "SP": 0
     },
     "302501107": {
         "Key": "SkillP02",
         "Name": "Talent 1",
         "Desc": "",
+        "P": "1",
         "SP": 0
     },
     "300302001": {
         "Key": "Skill01",
         "Name": "Limited Free Drinks",
         "Desc": "Deals <1> Ice DMG to a single target. If the target has Shield, will deal @8% Max HP# Ice DMG to self, and has a @150%# Base Chance to decrease self DEF by @20%# for @2# turns.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Ice",
         "DMG": [
@@ -10676,6 +10004,7 @@ var _monsterskill = {
         "Key": "Skill02",
         "Name": "Unlimited Free Drinks",
         "Desc": "Randomly deals <1> Ice DMG 4 times to single targets. After every hit, if the target has Shield, will deal @8% Max HP# Ice DMG to self, and has a @150%# Base Chance to decrease self DEF by @20%# for @2# turns.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Ice",
         "Threat": true,
@@ -10687,6 +10016,7 @@ var _monsterskill = {
         "Key": "Skill01",
         "Name": "Limited Free Drinks",
         "Desc": "Deals <1> Ice DMG to a single target and advance their action by @50%#.\nIf the target has Shield, will deal @20% Max HP# Ice DMG to self, and has a @150%# Base Chance to decrease self DEF by @20%# for @2# turns.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Ice",
         "DMG": [
@@ -10697,6 +10027,7 @@ var _monsterskill = {
         "Key": "Skill02",
         "Name": "Unlimited Free Drinks",
         "Desc": "Deals <1> Ice DMG to the Marked target (in 4 hits) and advance their action by @50%#.\n After every hit, if the target has Shield, will deal @20% Max HP# Ice DMG to self and @1% Max HP# Ice DMG to a random ally, and has a @150%# Base Chance to decrease self DEF by @20%# for @2# turns.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Ice",
         "Threat": true,
@@ -10704,16 +10035,11 @@ var _monsterskill = {
             8
         ]
     },
-    "803401009": {
-        "Key": "PassiveSkillInitiate",
-        "Name": "",
-        "Desc": "",
-        "SP": 0
-    },
     "301402201": {
         "Key": "Skill01",
         "Name": "Funereal Kiss",
         "Desc": "Deals <1> Physical DMG to a single target.",
+        "P": "1 2 3",
         "SP": 15.0,
         "Elem": "Phys",
         "DMG": [
@@ -10724,6 +10050,7 @@ var _monsterskill = {
         "Key": "Skill02",
         "Name": "Sunken Rain",
         "Desc": "Deals <1> Physical DMG to all targets.",
+        "P": "1 2 3",
         "SP": 10.0,
         "Elem": "Phys",
         "DMG": [
@@ -10734,12 +10061,14 @@ var _monsterskill = {
         "Key": "Skill03",
         "Name": "Harrowing Obituary",
         "Desc": "Increases DMG dealt by @50%# for 1 turn. This effect is removed when this unit becomes Weakness Broken.<br>Every time this ability is used, increases DMG dealt by an extra @12%# (permanent and unremoveable), and increases the HP of any subsequently summoned @Sombrous Sepulcher# by @1# bar.",
+        "P": "1 2 3",
         "SP": 0
     },
     "301402204": {
         "Key": "Skill04",
         "Name": "Fading Radiance",
         "Desc": "Enters the @Sunset# state. Gains 1 stack each time a character takes action. When 3 stacks are gained, immediately uses @Losing Eventide Light# on the last-acting character. This effect is removed after using Losing Eventide Light once or after becoming Weakness Broken.",
+        "P": "1 3",
         "SP": 0,
         "Threat": true
     },
@@ -10747,6 +10076,7 @@ var _monsterskill = {
         "Key": "Skill05",
         "Name": "Losing Eventide Light",
         "Desc": "Immediately deals a killing blow to the character that acted last.",
+        "P": "1 3",
         "SP": 0,
         "Threat": true
     },
@@ -10754,6 +10084,7 @@ var _monsterskill = {
         "Key": "Skill06",
         "Name": "Go Into That Good Night",
         "Desc": "Restores @200# energy for all characters.<br>Enters the @Nightfall# state and gains @Weakness Protected#. During this effect, lock on to 2 characters who are due to act next. Uses @Watery Dissolution# in the next action.",
+        "P": "2 3",
         "SP": 0,
         "Threat": true
     },
@@ -10761,25 +10092,22 @@ var _monsterskill = {
         "Key": "Skill07",
         "Name": "Watery Dissolution",
         "Desc": "Immediately deals fatal damage to all locked-on targets. If no targets are being locked on, randomly lock on to two targets.",
+        "P": "2 3",
         "SP": 0,
         "Threat": true
-    },
-    "301402208": {
-        "Key": "Skill08",
-        "Name": "",
-        "Desc": "",
-        "SP": 0
     },
     "301402209": {
         "Key": "PassiveSkill02",
         "Name": "Sad True Lover Never Find My Grave",
         "Desc": "Whenever a target gets inflicted with @Morbid Dream#, summons a corresponding @Sombrous Sepulcher#, starting at @4# HP Points.<br>Every time @Harrowing Obituary# is used, all Sombrous Sepulchers subsequently summoned have their @Max HP +1#.<br>When all targets get inflicted with Morbid Dream or are knocked down, this battle will be considered a defeat.",
+        "P": "1 2 3",
         "SP": 0
     },
     "300301201": {
         "Key": "Skill01",
         "Name": "Ladle Swirl",
         "Desc": "Deals Fire DMG to a single target.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Fire"
     },
@@ -10787,6 +10115,7 @@ var _monsterskill = {
         "Key": "Skill02",
         "Name": "Tornado Toss",
         "Desc": "Deals minor Fire DMG to a single target and adjacent targets.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Fire"
     },
@@ -10794,6 +10123,7 @@ var _monsterskill = {
         "Key": "Skill06",
         "Name": "Stove Detonation",
         "Desc": "Enters the Charge state and increases SPD. Until Stove Heating has reached a certain number of stacks, this unit will use Flaming Stir-Fry at every turn.",
+        "P": "1",
         "SP": 0,
         "Elem": "Fire"
     },
@@ -10801,6 +10131,7 @@ var _monsterskill = {
         "Key": "Skill04",
         "Name": "Flaming Stir-Fry",
         "Desc": "Deals massive Fire DMG to all targets.",
+        "P": "1",
         "SP": 20.0,
         "Elem": "Fire",
         "Threat": true
@@ -10809,6 +10140,7 @@ var _monsterskill = {
         "Key": "Skill05",
         "Name": "Kitchen Mishap",
         "Desc": "After entering the Charge state, deals massive Fire DMG to all friendly units and decreases this unit's DEF if Stove Heating has a certain number of stacks. Then, clears all Stove Heating stacks.",
+        "P": "1",
         "SP": 0,
         "Elem": "Fire"
     },
@@ -10816,18 +10148,21 @@ var _monsterskill = {
         "Key": "Skill03",
         "Name": "Flame-Forged Feast",
         "Desc": "While not under the Charge state, immediately takes action when Stove Heating reaches a certain number of stacks, and uses Stov Detonation.",
+        "P": "1",
         "SP": 0
     },
     "300301207": {
         "Key": "PassiveSkillInitiate",
         "Name": "Inferno Stove",
         "Desc": "When attacking, this unit has a chance to Slow the target. When this unit is attacked or takes DoT, gains 1 stack of Stove Heating.",
+        "P": "1",
         "SP": 0
     },
     "300302201": {
         "Key": "Skill01",
         "Name": "Limitless Free Drinks",
         "Desc": "Deals <1> Ice DMG to a single target.<br>If the target does not have a Shield, has @50%# Base Chance of inflicting Freeze.<br>If the target has Shield, deals @8% Max HP# Ice DMG to self, with an @150%# Base Chance to reduce own DEF by @20%#, lasting @2# turns.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Ice",
         "DMG": [
@@ -10838,6 +10173,7 @@ var _monsterskill = {
         "Key": "Skill02",
         "Name": "Frenzied Free Drinks",
         "Desc": "Consecutively deals <1> Ice DMG to a random target @4# times.<br>After every instance of DMG, if the target does not have a Shield, has @120%# Base Chance of inflicting Freeze.<br>After every instance of DMG, if the target has Shield, deals @8% Max HP# Ice DMG to self, with an @150%# Base Chance to reduce own DEF by @20%#, lasting @2# turns.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Ice",
         "Threat": true,
@@ -10849,18 +10185,21 @@ var _monsterskill = {
         "Key": "Skill03",
         "Name": "SoulGlad Party",
         "Desc": "Summons 2 Bubble Hounds.",
+        "P": "1",
         "SP": 0
     },
     "300302204": {
         "Key": "Skill04",
         "Name": "Celebration Fountain",
         "Desc": "Enters the Charge state and gains @Toughness Protection#. Uses @Frenzied Free Drinks# during the next action.",
+        "P": "1",
         "SP": 0
     },
     "301301101": {
         "Key": "Skill01",
         "Name": "Grudging Courtesy",
         "Desc": "Deals <1> Quantum DMG to a single target and gains 1 stack of Obscure Blaze.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Quantum",
         "DMG": [
@@ -10874,6 +10213,7 @@ var _monsterskill = {
         "Key": "Skill04",
         "Name": "Roar of Furious Thunder",
         "Desc": "Gains 3 stacks of Obscure Blaze.",
+        "P": "1",
         "SP": 0,
         "Status": [
             230130101
@@ -10883,6 +10223,7 @@ var _monsterskill = {
         "Key": "Skill06",
         "Name": "Tide of Enduring Grudges",
         "Desc": "Deals <1> Quantum DMG to all targets and gains 1 stack of Obscure Blaze.",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Quantum",
         "DMG": [
@@ -10896,6 +10237,7 @@ var _monsterskill = {
         "Key": "Skill07",
         "Name": "Bonepiercing Odium",
         "Desc": "Deals <1> Quantum DMG to a random target @3# times. Each stack of Obscure Blaze additionally deals DMG @1# time.",
+        "P": "1",
         "SP": 5.0,
         "Elem": "Quantum",
         "Threat": true,
@@ -10910,12 +10252,14 @@ var _monsterskill = {
         "Key": "SkillP01",
         "Name": "Disembodied Shell",
         "Desc": "When not Weakness Broken, has the ``Safeguard` state: reduces DMG received by @30%#. Once Weakness is Broken, action will be delayed by @75%#. After Weakness is Broken, increases DMG received by @50%#.",
+        "P": "1",
         "SP": 0
     },
     "302501201": {
         "Key": "Skill01",
         "Name": "Ability 1",
         "Desc": "Deals <1> Imaginary DMG to a single target.",
+        "P": "1 2",
         "SP": 10.0,
         "Elem": "Imaginary",
         "DMG": [
@@ -10926,6 +10270,7 @@ var _monsterskill = {
         "Key": "Skill02",
         "Name": "Ability 2",
         "Desc": "Deals <1> Imaginary DMG to all targets.",
+        "P": "1 2",
         "SP": 10.0,
         "Elem": "Imaginary",
         "DMG": [
@@ -10936,6 +10281,7 @@ var _monsterskill = {
         "Key": "Skill03",
         "Name": "Ability 3",
         "Desc": "Applies @Alien Dream# to a single target with @200%# Base Chance, lasting @2# turns.<br><br>``@Alien Dream#`<br>Cannot take action. Heal @5%# HP at the start of every turn. When attacked, increase DMG taken by @100%# and dispels this effect.",
+        "P": "1 2",
         "SP": 0,
         "Status": [
             230250105
@@ -10949,34 +10295,32 @@ var _monsterskill = {
         "Key": "Skill04",
         "Name": "Ability 4",
         "Desc": "Enters the Charge state. Uses \"Ability 5\" in the next turn.",
+        "P": "1",
         "SP": 0
     },
     "302501205": {
         "Key": "Skill042",
         "Name": "Ability 8",
         "Desc": "Enters the Charge state. Uses \"Ability 6\" in the next turn.",
+        "P": "2",
         "SP": 0
     },
     "302501206": {
         "Key": "Skill05",
         "Name": "Ability 5",
         "Desc": "Makes all summons that can take action deal <1> Imaginary DMG to a single target. Then, restores Toughness for summons.",
+        "P": "1",
         "SP": 0,
         "Threat": true,
         "DMG": [
             2.4
         ]
     },
-    "302501207": {
-        "Key": "Skill052",
-        "Name": "Ability 5",
-        "Desc": "",
-        "SP": 0
-    },
     "302501208": {
         "Key": "Skill06",
         "Name": "Ability 6",
         "Desc": "Deals <1> Imaginary DMG to all targets, and makes all summons that can take action deal <2> Imaginary DMG to all targets. After using an ability, restores Toughness for summons.",
+        "P": "2",
         "SP": 15.0,
         "Elem": "Imaginary",
         "Threat": true,
@@ -10989,24 +10333,21 @@ var _monsterskill = {
         "Key": "Skill07",
         "Name": "Ability 7",
         "Desc": "Enters the Buff State, gains a Shield based on @12.5%# of Max HP, increases DMG dealt by @75%#, decreases the DMG taken by @30%#, and makes Toughness immune to reduction.",
-        "SP": 0
-    },
-    "302501210": {
-        "Key": "Skill08",
-        "Name": "",
-        "Desc": "",
+        "P": "2",
         "SP": 0
     },
     "302501211": {
         "Key": "Skill09",
         "Name": "Ability 9",
         "Desc": "Enters the Charge state. After 7 turns taken by characters, uses \"Ability 10\".",
+        "P": "3",
         "SP": 0
     },
     "302501212": {
         "Key": "Skill10",
         "Name": "Ability 10",
         "Desc": "Deals <1> Imaginary DMG to all targets. This DMG application ignores @100%# of the targets' DEF.",
+        "P": "3",
         "SP": 15.0,
         "Elem": "Imaginary",
         "Threat": true,
@@ -11015,16 +10356,11 @@ var _monsterskill = {
             10.4
         ]
     },
-    "302501213": {
-        "Key": "SkillP01",
-        "Name": "",
-        "Desc": "",
-        "SP": 0
-    },
     "302501214": {
         "Key": "SkillP02",
         "Name": "Talent 1",
         "Desc": "The DMG dealt to all summons is taken by Penacony Boss instead.<br>In Phases 1 and 2, has 4 summons and has @3# layers of @8# Toughness.<br>In Phase 3, has no summons and has @9# layers of @4.8# Toughness.<br>When each layer of Toughness is broken, triggers Break DMG and stacks <1> Shield to all characters ``(shared by all)`.<br>When all layers of Toughness is broken, enters the Broken state, and action is delayed by @75%#. (@200%# in Phase 3)<br>When summons are Weakness Broken, action is delayed by @100%#.",
+        "P": "1 2 3",
         "SP": 0,
         "DMG": [
             4
@@ -11035,30 +10371,35 @@ var _monsterskill = {
         "Key": "Skill01",
         "Name": "Appeal, Singular Grace",
         "Desc": "When entering battle, chose a target to become Sacrosanct, granting them an extra action each turn and a small increase to their SPD. When the target's Weakness is Broken, causes their action to be delayed, and reselects another Puppet of the Order to be Sacrosanct. If at this time all Puppets of the Order are Weakness Broken, they will deal DMG to themselves and delay all Puppets' actions while also increasing the DMG they receive. When any Puppet recovers from being Weakness Broken, they will be designated as the new Sacrosanct.",
+        "P": "1",
         "SP": 0
     },
     "300401004": {
         "Key": "Skill02",
         "Name": "Enact, Heed Thy Command",
         "Desc": "Adds Commandment to the action bar. Every time Commandment acts, dispels all Crowd Control debuffs and Weakness Broken states afflicting the Puppets of the Order and causes \"Present Inebriated in Revelry\" to immediately take action, unleashing Dance for the Unity. When a Puppet of the Order is Weakness Broken, the Commandment will suffer a slight action delay.",
+        "P": "2",
         "SP": 0
     },
     "300401003": {
         "Key": "Skill03",
         "Name": "Decree, Unified with Divine",
         "Desc": "Causes all Puppets of the Order to become Sacrosanct, granting them an extra action each turn and a small increase to their SPD. When the target's Weakness is Broken, causes their action to be delayed. If at this time all Puppets of the Order are Weakness Broken, they will deal DMG to themselves and delay all Puppets' actions while also increasing the DMG they receive. When a Puppet recovers from being Weakness Broken, they will be designated as the new Sacrosanct.",
+        "P": "2",
         "SP": 0
     },
     "300401001": {
         "Key": "Skill04",
         "Name": "Hearing, Together As One",
         "Desc": "In this battle, The Past, Present, and Eternal Show shares HP with the Order's Puppets.",
+        "P": "1 2",
         "SP": 0
     },
     "102302201": {
         "Key": "Skill01",
         "Name": "",
         "Desc": "",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Ice"
     },
@@ -11066,6 +10407,7 @@ var _monsterskill = {
         "Key": "Skill01",
         "Name": "BHF: Fiery Advance",
         "Desc": "Deals minor Fire DMG to a single target.",
+        "P": "1 2",
         "SP": 10.0,
         "Elem": "Fire"
     },
@@ -11073,6 +10415,7 @@ var _monsterskill = {
         "Key": "Skill02",
         "Name": "BHF: Heavenly Fire",
         "Desc": "Deals minor Fire DMG to a single target and any adjacent targets.",
+        "P": "1 2",
         "SP": 10.0,
         "Elem": "Fire"
     },
@@ -11080,6 +10423,7 @@ var _monsterskill = {
         "Key": "Skill03",
         "Name": "BBHF: Scorched Earth",
         "Desc": "Deals minor Fire DMG to all targets.",
+        "P": "1 2",
         "SP": 15.0,
         "Elem": "Fire"
     },
@@ -11087,6 +10431,7 @@ var _monsterskill = {
         "Key": "Skill04",
         "Name": "DHGDR: Secondary Combustion",
         "Desc": "Consumes own HP to enter the Secondary Combustion state and dispels the Weakness Protected effect. Becomes significantly more powerful after entering the Secondary Combustion state, but all attacks consume own HP.",
+        "P": "1 2",
         "SP": 0,
         "Threat": true
     },
@@ -11094,6 +10439,7 @@ var _monsterskill = {
         "Key": "Skill05",
         "Name": "DHGDR: Supernova Overload",
         "Desc": "Deals Fire DMG to all targets, with a high chance to Burn them.",
+        "P": "1 2",
         "SP": 20.0,
         "Elem": "Fire",
         "Threat": true
@@ -11102,18 +10448,21 @@ var _monsterskill = {
         "Key": "PassiveSkill01",
         "Name": "SGE: Molten Core",
         "Desc": "After entering Secondary Combustion, Combusts both the area and targets' Skill Points. When consuming Combusted Skill Points, targets lose HP and additionally deal a set amount of Fire DMG equal to a certain percentage of the original DMG. When they receive healing from other characters, the amount of HP restored is massively reduced.",
+        "P": "1 2",
         "SP": 0
     },
     "302402207": {
         "Key": "Skill06",
         "Name": "SGE: Molten Engine",
         "Desc": "While in Secondary Combustion, Sam possesses Molten Energy. When Sam is attacked and the attack consumes Skill Points, a corresponding amount of Molten Energy is reduced. When Molten Energy is depleted or when the Weakness is Broken, dispels Secondary Combustion. When Secondary Combustion is dispelled, Sam receives increased DMG, and recovers all Skill Points for the targets.",
+        "P": "1 2",
         "SP": 0
     },
     "300401005": {
         "Key": "Skill05",
         "Name": "Dance for the Unity",
         "Desc": "",
+        "P": "2",
         "SP": 0,
         "Threat": true,
         "EE": [
@@ -11126,6 +10475,7 @@ var _monsterskill = {
         "Key": "Skill01",
         "Name": "",
         "Desc": "",
+        "P": "1 2",
         "SP": 10.0,
         "Elem": "Ice"
     },
@@ -11133,12 +10483,14 @@ var _monsterskill = {
         "Key": "Skill02",
         "Name": "Swallow Return",
         "Desc": "",
+        "P": "2",
         "SP": 10.0
     },
     "200402403": {
         "Key": "Skill03",
         "Name": "Ironthorn",
         "Desc": "",
+        "P": "1 2",
         "SP": 15.0,
         "Elem": "Ice"
     },
@@ -11146,6 +10498,7 @@ var _monsterskill = {
         "Key": "Skill04",
         "Name": "Ballad of Formation Breaker",
         "Desc": "",
+        "P": "1 2",
         "SP": 10.0,
         "Elem": "Ice"
     },
@@ -11153,40 +10506,23 @@ var _monsterskill = {
         "Key": "Skill05",
         "Name": "Qi Advance",
         "Desc": "",
+        "P": "1 2",
         "SP": 10.0
     },
     "200402406": {
         "Key": "Skill06",
         "Name": "Cascading Laceration",
         "Desc": "",
+        "P": "1 2",
         "SP": 10.0,
         "Elem": "Ice",
         "Threat": true
-    },
-    "200402407": {
-        "Key": "Skill07",
-        "Name": "Qi Converge",
-        "Desc": "",
-        "SP": 0
-    },
-    "200402408": {
-        "Key": "Skill08",
-        "Name": "Aethereal Dreamflux",
-        "Desc": "",
-        "SP": 15.0,
-        "Elem": "Ice",
-        "Threat": true
-    },
-    "200402409": {
-        "Key": "SkillP01",
-        "Name": "",
-        "Desc": "",
-        "SP": 15.0
     },
     "100402701": {
         "Key": "Skill01",
         "Name": "",
         "Desc": "",
+        "P": "1 2",
         "SP": 10.0,
         "Elem": "Ice"
     },
@@ -11194,6 +10530,7 @@ var _monsterskill = {
         "Key": "Skill02",
         "Name": "",
         "Desc": "",
+        "P": "1 2",
         "SP": 15.0,
         "Elem": "Ice"
     },
@@ -11201,12 +10538,14 @@ var _monsterskill = {
         "Key": "Skill03",
         "Name": "",
         "Desc": "",
+        "P": "2",
         "SP": 0
     },
     "100402704": {
         "Key": "Skill04",
         "Name": "",
         "Desc": "",
+        "P": "1 2",
         "SP": 15.0,
         "Elem": "Ice",
         "Threat": true
@@ -11215,19 +10554,14 @@ var _monsterskill = {
         "Key": "Skill05",
         "Name": "",
         "Desc": "",
+        "P": "1 2",
         "SP": 0
-    },
-    "100402707": {
-        "Key": "Skill07",
-        "Name": "",
-        "Desc": "",
-        "SP": 10.0,
-        "Elem": "Ice"
     },
     "100402708": {
         "Key": "Skill08",
         "Name": "",
         "Desc": "",
+        "P": "1 2",
         "SP": 0,
         "Elem": "Ice"
     },
@@ -11235,18 +10569,14 @@ var _monsterskill = {
         "Key": "SkillP01",
         "Name": "",
         "Desc": "",
+        "P": "1",
         "SP": 0
     },
     "100402710": {
         "Key": "SkillP01",
         "Name": "",
         "Desc": "",
-        "SP": 0
-    },
-    "100402711": {
-        "Key": "SkillP01",
-        "Name": "",
-        "Desc": "",
+        "P": "2",
         "SP": 0
     },
     "104201": {

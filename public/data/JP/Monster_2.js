@@ -29,12 +29,7 @@ var _monster_2 = {
             "Frozen": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100201101
-                ]
-            }
+            100201101
         ],
         "Rank": "MinionLv2",
         "Camp": 0,
@@ -70,12 +65,7 @@ var _monster_2 = {
             "Frozen": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100201201
-                ]
-            }
+            100201201
         ],
         "Rank": "MinionLv2",
         "Camp": 0,
@@ -111,18 +101,7 @@ var _monster_2 = {
             "Frozen": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100201501
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    100201502
-                ]
-            }
+            100201501
         ],
         "Rank": "MinionLv2",
         "Camp": 0,
@@ -158,18 +137,7 @@ var _monster_2 = {
             "Frozen": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100201601
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    100201602
-                ]
-            }
+            100201601
         ],
         "Rank": "MinionLv2",
         "Camp": 0,
@@ -205,18 +173,7 @@ var _monster_2 = {
             "Frozen": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100201701
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    100201702
-                ]
-            }
+            100201701
         ],
         "Rank": "MinionLv2",
         "Camp": 0,
@@ -253,18 +210,7 @@ var _monster_2 = {
             "Frozen": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100201801
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    100201802
-                ]
-            }
+            100201801
         ],
         "Rank": "MinionLv2",
         "Camp": 0,
@@ -298,13 +244,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100202001,
-                    100202002
-                ]
-            }
+            100202001,
+            100202002
         ],
         "Rank": "MinionLv2",
         "Camp": 1,
@@ -340,13 +281,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100202001,
-                    100202002
-                ]
-            }
+            100202001,
+            100202002
         ],
         "Rank": "MinionLv2",
         "Camp": 1,
@@ -382,13 +318,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100202001,
-                    100202002
-                ]
-            }
+            100202001,
+            100202002
         ],
         "Rank": "MinionLv2",
         "Camp": 1,
@@ -424,13 +355,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100202001,
-                    100202002
-                ]
-            }
+            100202001,
+            100202002
         ],
         "Rank": "MinionLv2",
         "Camp": 1,
@@ -469,13 +395,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100202001,
-                    100202002
-                ]
-            }
+            100202001,
+            100202002
         ],
         "Rank": "MinionLv2",
         "Camp": 1,
@@ -511,13 +432,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100202001,
-                    100202002
-                ]
-            }
+            100202001,
+            100202002
         ],
         "Rank": "MinionLv2",
         "Camp": 1,
@@ -553,13 +469,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100202001,
-                    100202002
-                ]
-            }
+            100202001,
+            100202002
         ],
         "Rank": "MinionLv2",
         "Camp": 1,
@@ -595,13 +506,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100202001,
-                    100202002
-                ]
-            }
+            100202001,
+            100202002
         ],
         "Rank": "MinionLv2",
         "Camp": 1,
@@ -637,13 +543,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100202001,
-                    100202002
-                ]
-            }
+            100202001,
+            100202002
         ],
         "Rank": "MinionLv2",
         "Camp": 1,
@@ -682,13 +583,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100202001,
-                    100202002
-                ]
-            }
+            100202001,
+            100202002
         ],
         "Rank": "MinionLv2",
         "Camp": 1,
@@ -724,13 +620,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100202001,
-                    100202002
-                ]
-            }
+            100202001,
+            100202002
         ],
         "Rank": "MinionLv2",
         "Camp": 1,
@@ -766,13 +657,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100202001,
-                    100202002
-                ]
-            }
+            100202001,
+            100202002
         ],
         "Rank": "MinionLv2",
         "Camp": 1,
@@ -808,13 +694,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100202001,
-                    100202002
-                ]
-            }
+            100202001,
+            100202002
         ],
         "Rank": "MinionLv2",
         "Camp": 1,
@@ -853,13 +734,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100202001,
-                    100202002
-                ]
-            }
+            100202001,
+            100202002
         ],
         "Rank": "MinionLv2",
         "Camp": 1,
@@ -895,13 +771,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100202001,
-                    100202002
-                ]
-            }
+            100202001,
+            100202002
         ],
         "Rank": "MinionLv2",
         "Camp": 1,
@@ -937,13 +808,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100202001,
-                    100202002
-                ]
-            }
+            100202001,
+            100202002
         ],
         "Rank": "MinionLv2",
         "Camp": 1,
@@ -982,13 +848,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100202001,
-                    100202002
-                ]
-            }
+            100202001,
+            100202002
         ],
         "Rank": "MinionLv2",
         "Camp": 1,
@@ -1027,13 +888,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100202001,
-                    100202002
-                ]
-            }
+            100202001,
+            100202002
         ],
         "Rank": "MinionLv2",
         "Camp": 1,
@@ -1069,13 +925,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100202001,
-                    100202002
-                ]
-            }
+            100202001,
+            100202002
         ],
         "Rank": "MinionLv2",
         "Camp": 1,
@@ -1114,13 +965,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100202101,
-                    100202102
-                ]
-            }
+            100202101,
+            100202102
         ],
         "Rank": "MinionLv2",
         "Camp": 0,
@@ -1152,19 +998,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100203001,
-                    100203002
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    100203003
-                ]
-            }
+            100203001,
+            100203002
         ],
         "Rank": "MinionLv2",
         "Camp": 1,
@@ -1201,19 +1036,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100203001,
-                    100203002
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    100203003
-                ]
-            }
+            100203001,
+            100203002
         ],
         "Rank": "MinionLv2",
         "Camp": 1,
@@ -1250,19 +1074,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100203001,
-                    100203002
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    100203003
-                ]
-            }
+            100203001,
+            100203002
         ],
         "Rank": "MinionLv2",
         "Camp": 1,
@@ -1302,19 +1115,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100203001,
-                    100203002
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    100203003
-                ]
-            }
+            100203001,
+            100203002
         ],
         "Rank": "MinionLv2",
         "Camp": 1,
@@ -1351,19 +1153,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100203001,
-                    100203002
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    100203003
-                ]
-            }
+            100203001,
+            100203002
         ],
         "Rank": "MinionLv2",
         "Camp": 1,
@@ -1400,19 +1191,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100203001,
-                    100203002
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    100203003
-                ]
-            }
+            100203001,
+            100203002
         ],
         "Rank": "MinionLv2",
         "Camp": 1,
@@ -1452,19 +1232,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100203001,
-                    100203002
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    100203003
-                ]
-            }
+            100203001,
+            100203002
         ],
         "Rank": "MinionLv2",
         "Camp": 1,
@@ -1501,19 +1270,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100203001,
-                    100203002
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    100203003
-                ]
-            }
+            100203001,
+            100203002
         ],
         "Rank": "MinionLv2",
         "Camp": 1,
@@ -1553,19 +1311,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100203001,
-                    100203002
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    100203003
-                ]
-            }
+            100203001,
+            100203002
         ],
         "Rank": "MinionLv2",
         "Camp": 1,
@@ -1605,19 +1352,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100203001,
-                    100203002
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    100203003
-                ]
-            }
+            100203001,
+            100203002
         ],
         "Rank": "MinionLv2",
         "Camp": 1,
@@ -1657,19 +1393,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100203001,
-                    100203002
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    100203003
-                ]
-            }
+            100203001,
+            100203002
         ],
         "Rank": "MinionLv2",
         "Camp": 1,
@@ -1706,19 +1431,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100203001,
-                    100203002
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    100203003
-                ]
-            }
+            100203001,
+            100203002
         ],
         "Rank": "MinionLv2",
         "Camp": 1,
@@ -1759,19 +1473,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100203001,
-                    100203002
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    100203003
-                ]
-            }
+            100203001,
+            100203002
         ],
         "Rank": "MinionLv2",
         "Camp": 1,
@@ -1808,19 +1511,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100203001,
-                    100203002
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    100203003
-                ]
-            }
+            100203001,
+            100203002
         ],
         "Rank": "MinionLv2",
         "Camp": 1,
@@ -1860,19 +1552,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100203001,
-                    100203002
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    100203003
-                ]
-            }
+            100203001,
+            100203002
         ],
         "Rank": "MinionLv2",
         "Camp": 1,
@@ -1908,19 +1589,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100203001,
-                    100203002
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    100203003
-                ]
-            }
+            100203001,
+            100203002
         ],
         "Rank": "MinionLv2",
         "Camp": 1,
@@ -1960,12 +1630,7 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100204001
-                ]
-            }
+            100204001
         ],
         "Rank": "MinionLv2",
         "Camp": 1,
@@ -2001,12 +1666,7 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100204001
-                ]
-            }
+            100204001
         ],
         "Rank": "MinionLv2",
         "Camp": 1,
@@ -2042,12 +1702,7 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100204001
-                ]
-            }
+            100204001
         ],
         "Rank": "MinionLv2",
         "Camp": 1,
@@ -2083,12 +1738,7 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100204001
-                ]
-            }
+            100204001
         ],
         "Rank": "MinionLv2",
         "Camp": 1,
@@ -2124,12 +1774,7 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100204001
-                ]
-            }
+            100204001
         ],
         "Rank": "MinionLv2",
         "Camp": 1,
@@ -2165,12 +1810,7 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100204001
-                ]
-            }
+            100204001
         ],
         "Rank": "MinionLv2",
         "Camp": 1,
@@ -2206,12 +1846,7 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100204001
-                ]
-            }
+            100204001
         ],
         "Rank": "MinionLv2",
         "Camp": 1,
@@ -2241,12 +1876,7 @@ var _monster_2 = {
         "RESBase": {},
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100204001
-                ]
-            }
+            100204001
         ],
         "Rank": "MinionLv2",
         "Camp": 1,
@@ -2279,12 +1909,7 @@ var _monster_2 = {
         "RESBase": {},
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100204001
-                ]
-            }
+            100204001
         ],
         "Rank": "MinionLv2",
         "Camp": 1,
@@ -2317,12 +1942,7 @@ var _monster_2 = {
         "RESBase": {},
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100204001
-                ]
-            }
+            100204001
         ],
         "Rank": "MinionLv2",
         "Camp": 1,
@@ -2352,12 +1972,7 @@ var _monster_2 = {
         "RESBase": {},
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100204001
-                ]
-            }
+            100204001
         ],
         "Rank": "MinionLv2",
         "Camp": 1,
@@ -2396,12 +2011,7 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100204001
-                ]
-            }
+            100204001
         ],
         "Rank": "MinionLv2",
         "Camp": 1,
@@ -2437,12 +2047,7 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100204001
-                ]
-            }
+            100204001
         ],
         "Rank": "MinionLv2",
         "Camp": 1,
@@ -2478,12 +2083,7 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100204001
-                ]
-            }
+            100204001
         ],
         "Rank": "MinionLv2",
         "Camp": 1,
@@ -2522,12 +2122,7 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100204001
-                ]
-            }
+            100204001
         ],
         "Rank": "MinionLv2",
         "Camp": 1,
@@ -2557,12 +2152,7 @@ var _monster_2 = {
         "RESBase": {},
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100204001
-                ]
-            }
+            100204001
         ],
         "Rank": "MinionLv2",
         "Camp": 1,
@@ -2592,12 +2182,7 @@ var _monster_2 = {
         "RESBase": {},
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100204001
-                ]
-            }
+            100204001
         ],
         "Rank": "MinionLv2",
         "Camp": 1,
@@ -2633,12 +2218,7 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100204001
-                ]
-            }
+            100204001
         ],
         "Rank": "MinionLv2",
         "Camp": 1,
@@ -2677,12 +2257,7 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100204001
-                ]
-            }
+            100204001
         ],
         "Rank": "MinionLv2",
         "Camp": 1,
@@ -2721,12 +2296,7 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100204001
-                ]
-            }
+            100204001
         ],
         "Rank": "MinionLv2",
         "Camp": 1,
@@ -2756,12 +2326,7 @@ var _monster_2 = {
         "RESBase": {},
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100204001
-                ]
-            }
+            100204001
         ],
         "Rank": "MinionLv2",
         "Camp": 1,
@@ -2794,12 +2359,7 @@ var _monster_2 = {
         "RESBase": {},
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100204001
-                ]
-            }
+            100204001
         ],
         "Rank": "MinionLv2",
         "Camp": 1,
@@ -2835,12 +2395,7 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100204001
-                ]
-            }
+            100204001
         ],
         "Rank": "MinionLv2",
         "Camp": 1,
@@ -2876,12 +2431,7 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100204001
-                ]
-            }
+            100204001
         ],
         "Rank": "MinionLv2",
         "Camp": 1,
@@ -2917,12 +2467,7 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100204001
-                ]
-            }
+            100204001
         ],
         "Rank": "MinionLv2",
         "Camp": 1,
@@ -2958,12 +2503,7 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100204101
-                ]
-            }
+            100204101
         ],
         "Rank": "MinionLv2",
         "Camp": 0,
@@ -2998,12 +2538,7 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100205001
-                ]
-            }
+            100205001
         ],
         "Rank": "MinionLv2",
         "Camp": 1,
@@ -3039,12 +2574,7 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100205001
-                ]
-            }
+            100205001
         ],
         "Rank": "MinionLv2",
         "Camp": 1,
@@ -3080,12 +2610,7 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100205001
-                ]
-            }
+            100205001
         ],
         "Rank": "MinionLv2",
         "Camp": 1,
@@ -3121,12 +2646,7 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100205001
-                ]
-            }
+            100205001
         ],
         "Rank": "MinionLv2",
         "Camp": 1,
@@ -3162,12 +2682,7 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100205001
-                ]
-            }
+            100205001
         ],
         "Rank": "MinionLv2",
         "Camp": 1,
@@ -3203,12 +2718,7 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100205001
-                ]
-            }
+            100205001
         ],
         "Rank": "MinionLv2",
         "Camp": 1,
@@ -3238,12 +2748,7 @@ var _monster_2 = {
         "RESBase": {},
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100205001
-                ]
-            }
+            100205001
         ],
         "Rank": "MinionLv2",
         "Camp": 1,
@@ -3273,12 +2778,7 @@ var _monster_2 = {
         "RESBase": {},
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100205001
-                ]
-            }
+            100205001
         ],
         "Rank": "MinionLv2",
         "Camp": 1,
@@ -3317,12 +2817,7 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100205001
-                ]
-            }
+            100205001
         ],
         "Rank": "MinionLv2",
         "Camp": 1,
@@ -3358,12 +2853,7 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100205001
-                ]
-            }
+            100205001
         ],
         "Rank": "MinionLv2",
         "Camp": 1,
@@ -3399,12 +2889,7 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100205001
-                ]
-            }
+            100205001
         ],
         "Rank": "MinionLv2",
         "Camp": 1,
@@ -3443,12 +2928,7 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100205001
-                ]
-            }
+            100205001
         ],
         "Rank": "MinionLv2",
         "Camp": 1,
@@ -3487,12 +2967,7 @@ var _monster_2 = {
         "RESBase": {},
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100205001
-                ]
-            }
+            100205001
         ],
         "Rank": "MinionLv2",
         "Camp": 1,
@@ -3528,12 +3003,7 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100205001
-                ]
-            }
+            100205001
         ],
         "Rank": "MinionLv2",
         "Camp": 1,
@@ -3572,12 +3042,7 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100205001
-                ]
-            }
+            100205001
         ],
         "Rank": "MinionLv2",
         "Camp": 1,
@@ -3616,12 +3081,7 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100205001
-                ]
-            }
+            100205001
         ],
         "Rank": "MinionLv2",
         "Camp": 1,
@@ -3657,12 +3117,7 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100205001
-                ]
-            }
+            100205001
         ],
         "Rank": "MinionLv2",
         "Camp": 1,
@@ -3698,12 +3153,7 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100205001
-                ]
-            }
+            100205001
         ],
         "Rank": "MinionLv2",
         "Camp": 1,
@@ -3739,12 +3189,7 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100205001
-                ]
-            }
+            100205001
         ],
         "Rank": "MinionLv2",
         "Camp": 1,
@@ -3783,12 +3228,7 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100205001
-                ]
-            }
+            100205001
         ],
         "Rank": "MinionLv2",
         "Camp": 1,
@@ -3824,12 +3264,7 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100205001
-                ]
-            }
+            100205001
         ],
         "Rank": "MinionLv2",
         "Camp": 1,
@@ -3865,15 +3300,10 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100301001,
-                    100301002,
-                    100301003,
-                    100301004
-                ]
-            }
+            100301001,
+            100301002,
+            100301003,
+            100301004
         ],
         "Rank": "Elite",
         "Camp": 1,
@@ -3909,15 +3339,10 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100301001,
-                    100301002,
-                    100301003,
-                    100301004
-                ]
-            }
+            100301001,
+            100301002,
+            100301003,
+            100301004
         ],
         "Rank": "Elite",
         "Camp": 1,
@@ -3953,15 +3378,10 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100301001,
-                    100301002,
-                    100301003,
-                    100301004
-                ]
-            }
+            100301001,
+            100301002,
+            100301003,
+            100301004
         ],
         "Rank": "Elite",
         "Camp": 1,
@@ -4000,15 +3420,10 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100301001,
-                    100301002,
-                    100301003,
-                    100301004
-                ]
-            }
+            100301001,
+            100301002,
+            100301003,
+            100301004
         ],
         "Rank": "Elite",
         "Camp": 1,
@@ -4048,15 +3463,10 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100301001,
-                    100301002,
-                    100301003,
-                    100301004
-                ]
-            }
+            100301001,
+            100301002,
+            100301003,
+            100301004
         ],
         "Rank": "Elite",
         "Camp": 1,
@@ -4095,15 +3505,10 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100301001,
-                    100301002,
-                    100301003,
-                    100301004
-                ]
-            }
+            100301001,
+            100301002,
+            100301003,
+            100301004
         ],
         "Rank": "Elite",
         "Camp": 1,
@@ -4139,15 +3544,10 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100301001,
-                    100301002,
-                    100301003,
-                    100301004
-                ]
-            }
+            100301001,
+            100301002,
+            100301003,
+            100301004
         ],
         "Rank": "Elite",
         "Camp": 1,
@@ -4183,15 +3583,10 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100301001,
-                    100301002,
-                    100301003,
-                    100301004
-                ]
-            }
+            100301001,
+            100301002,
+            100301003,
+            100301004
         ],
         "Rank": "Elite",
         "Camp": 1,
@@ -4231,15 +3626,10 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100301001,
-                    100301002,
-                    100301003,
-                    100301004
-                ]
-            }
+            100301001,
+            100301002,
+            100301003,
+            100301004
         ],
         "Rank": "Elite",
         "Camp": 1,
@@ -4278,15 +3668,10 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100301001,
-                    100301002,
-                    100301003,
-                    100301004
-                ]
-            }
+            100301001,
+            100301002,
+            100301003,
+            100301004
         ],
         "Rank": "Elite",
         "Camp": 1,
@@ -4325,15 +3710,10 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100301001,
-                    100301002,
-                    100301003,
-                    100301004
-                ]
-            }
+            100301001,
+            100301002,
+            100301003,
+            100301004
         ],
         "Rank": "Elite",
         "Camp": 1,
@@ -4372,15 +3752,10 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100301001,
-                    100301002,
-                    100301003,
-                    100301004
-                ]
-            }
+            100301001,
+            100301002,
+            100301003,
+            100301004
         ],
         "Rank": "Elite",
         "Camp": 1,
@@ -4419,15 +3794,10 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100301001,
-                    100301002,
-                    100301003,
-                    100301004
-                ]
-            }
+            100301001,
+            100301002,
+            100301003,
+            100301004
         ],
         "Rank": "Elite",
         "Camp": 1,
@@ -4467,15 +3837,10 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100301001,
-                    100301002,
-                    100301003,
-                    100301004
-                ]
-            }
+            100301001,
+            100301002,
+            100301003,
+            100301004
         ],
         "Rank": "Elite",
         "Camp": 1,
@@ -4514,15 +3879,10 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100301001,
-                    100301002,
-                    100301003,
-                    100301004
-                ]
-            }
+            100301001,
+            100301002,
+            100301003,
+            100301004
         ],
         "Rank": "Elite",
         "Camp": 1,
@@ -4558,15 +3918,10 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100301001,
-                    100301002,
-                    100301003,
-                    100301004
-                ]
-            }
+            100301001,
+            100301002,
+            100301003,
+            100301004
         ],
         "Rank": "Elite",
         "Camp": 1,
@@ -4602,15 +3957,10 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100301001,
-                    100301002,
-                    100301003,
-                    100301004
-                ]
-            }
+            100301001,
+            100301002,
+            100301003,
+            100301004
         ],
         "Rank": "Elite",
         "Camp": 1,
@@ -4649,15 +3999,10 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100301001,
-                    100301002,
-                    100301003,
-                    100301004
-                ]
-            }
+            100301001,
+            100301002,
+            100301003,
+            100301004
         ],
         "Rank": "Elite",
         "Camp": 1,
@@ -4696,15 +4041,10 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100301001,
-                    100301002,
-                    100301003,
-                    100301004
-                ]
-            }
+            100301001,
+            100301002,
+            100301003,
+            100301004
         ],
         "Rank": "Elite",
         "Camp": 1,
@@ -4744,15 +4084,10 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100301001,
-                    100301002,
-                    100301003,
-                    100301004
-                ]
-            }
+            100301001,
+            100301002,
+            100301003,
+            100301004
         ],
         "Rank": "Elite",
         "Camp": 1,
@@ -4788,15 +4123,10 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100301001,
-                    100301002,
-                    100301003,
-                    100301004
-                ]
-            }
+            100301001,
+            100301002,
+            100301003,
+            100301004
         ],
         "Rank": "Elite",
         "Camp": 1,
@@ -4835,15 +4165,10 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100301001,
-                    100301002,
-                    100301003,
-                    100301004
-                ]
-            }
+            100301001,
+            100301002,
+            100301003,
+            100301004
         ],
         "Rank": "Elite",
         "Camp": 1,
@@ -4879,15 +4204,10 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100301001,
-                    100301002,
-                    100301003,
-                    100301004
-                ]
-            }
+            100301001,
+            100301002,
+            100301003,
+            100301004
         ],
         "Rank": "Elite",
         "Camp": 1,
@@ -4926,16 +4246,11 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100301101,
-                    100301102,
-                    100301103,
-                    100301104,
-                    100301105
-                ]
-            }
+            100301101,
+            100301102,
+            100301103,
+            100301104,
+            100301105
         ],
         "Rank": "Elite",
         "Camp": 0,
@@ -4979,22 +4294,11 @@ var _monster_2 = {
             "Frozen": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100401001,
-                    100401002,
-                    100401003,
-                    100401004,
-                    100401005
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    100401006
-                ]
-            }
+            100401001,
+            100401002,
+            100401003,
+            100401004,
+            100401005
         ],
         "Rank": "LittleBoss",
         "Camp": 1,
@@ -5038,22 +4342,11 @@ var _monster_2 = {
             "Frozen": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100401001,
-                    100401002,
-                    100401003,
-                    100401004,
-                    100401005
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    100401006
-                ]
-            }
+            100401001,
+            100401002,
+            100401003,
+            100401004,
+            100401005
         ],
         "Rank": "LittleBoss",
         "Camp": 1,
@@ -5094,22 +4387,11 @@ var _monster_2 = {
             "Frozen": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100401001,
-                    100401002,
-                    100401003,
-                    100401004,
-                    100401005
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    100401006
-                ]
-            }
+            100401001,
+            100401002,
+            100401003,
+            100401004,
+            100401005
         ],
         "Rank": "LittleBoss",
         "Camp": 1,
@@ -5153,22 +4435,11 @@ var _monster_2 = {
             "Frozen": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100401001,
-                    100401002,
-                    100401003,
-                    100401004,
-                    100401005
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    100401006
-                ]
-            }
+            100401001,
+            100401002,
+            100401003,
+            100401004,
+            100401005
         ],
         "Rank": "LittleBoss",
         "Camp": 1,
@@ -5209,22 +4480,11 @@ var _monster_2 = {
             "Frozen": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100401001,
-                    100401002,
-                    100401003,
-                    100401004,
-                    100401005
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    100401006
-                ]
-            }
+            100401001,
+            100401002,
+            100401003,
+            100401004,
+            100401005
         ],
         "Rank": "LittleBoss",
         "Camp": 1,
@@ -5269,22 +4529,11 @@ var _monster_2 = {
             "Frozen": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100401001,
-                    100401002,
-                    100401003,
-                    100401004,
-                    100401005
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    100401006
-                ]
-            }
+            100401001,
+            100401002,
+            100401003,
+            100401004,
+            100401005
         ],
         "Rank": "LittleBoss",
         "Camp": 1,
@@ -5329,22 +4578,11 @@ var _monster_2 = {
             "Frozen": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100401001,
-                    100401002,
-                    100401003,
-                    100401004,
-                    100401005
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    100401006
-                ]
-            }
+            100401001,
+            100401002,
+            100401003,
+            100401004,
+            100401005
         ],
         "Rank": "LittleBoss",
         "Camp": 1,
@@ -5387,16 +4625,11 @@ var _monster_2 = {
             "CTRL": 0.5
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100402001,
-                    100402002,
-                    100402003,
-                    100402004,
-                    100402005
-                ]
-            }
+            100402001,
+            100402002,
+            100402003,
+            100402004,
+            100402005
         ],
         "Rank": "LittleBoss",
         "Camp": 1,
@@ -5439,16 +4672,11 @@ var _monster_2 = {
             "CTRL": 0.5
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100402001,
-                    100402002,
-                    100402003,
-                    100402004,
-                    100402005
-                ]
-            }
+            100402001,
+            100402002,
+            100402003,
+            100402004,
+            100402005
         ],
         "Rank": "LittleBoss",
         "Camp": 1,
@@ -5498,16 +4726,11 @@ var _monster_2 = {
             "CTRL": 0.5
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100402001,
-                    100402002,
-                    100402003,
-                    100402004,
-                    100402005
-                ]
-            }
+            100402001,
+            100402002,
+            100402003,
+            100402004,
+            100402005
         ],
         "Rank": "LittleBoss",
         "Camp": 1,
@@ -5547,16 +4770,11 @@ var _monster_2 = {
             "CTRL": 0.5
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100402001,
-                    100402002,
-                    100402003,
-                    100402004,
-                    100402005
-                ]
-            }
+            100402001,
+            100402002,
+            100402003,
+            100402004,
+            100402005
         ],
         "Rank": "LittleBoss",
         "Camp": 1,
@@ -5599,16 +4817,11 @@ var _monster_2 = {
             "CTRL": 0.5
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100402001,
-                    100402002,
-                    100402003,
-                    100402004,
-                    100402005
-                ]
-            }
+            100402001,
+            100402002,
+            100402003,
+            100402004,
+            100402005
         ],
         "Rank": "LittleBoss",
         "Camp": 1,
@@ -5648,16 +4861,11 @@ var _monster_2 = {
             "CTRL": 0.5
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100402001,
-                    100402002,
-                    100402003,
-                    100402004,
-                    100402005
-                ]
-            }
+            100402001,
+            100402002,
+            100402003,
+            100402004,
+            100402005
         ],
         "Rank": "LittleBoss",
         "Camp": 1,
@@ -5698,16 +4906,11 @@ var _monster_2 = {
             "CTRL": 0.5
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100402001,
-                    100402002,
-                    100402003,
-                    100402004,
-                    100402005
-                ]
-            }
+            100402001,
+            100402002,
+            100402003,
+            100402004,
+            100402005
         ],
         "Rank": "LittleBoss",
         "Camp": 1,
@@ -5751,16 +4954,11 @@ var _monster_2 = {
             "CTRL": 0.5
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100402001,
-                    100402002,
-                    100402003,
-                    100402004,
-                    100402005
-                ]
-            }
+            100402001,
+            100402002,
+            100402003,
+            100402004,
+            100402005
         ],
         "Rank": "LittleBoss",
         "Camp": 1,
@@ -5804,16 +5002,11 @@ var _monster_2 = {
             "CTRL": 0.5
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100402001,
-                    100402002,
-                    100402003,
-                    100402004,
-                    100402005
-                ]
-            }
+            100402001,
+            100402002,
+            100402003,
+            100402004,
+            100402005
         ],
         "Rank": "LittleBoss",
         "Camp": 1,
@@ -5860,47 +5053,15 @@ var _monster_2 = {
         },
         "HPCount": 3,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100402201,
-                    100402202,
-                    100402204,
-                    100402205,
-                    100402208,
-                    100402209
-                ]
-            },
-            {
-                "Phase": 2,
-                "Skills": [
-                    100402201,
-                    100402202,
-                    100402203,
-                    100402204,
-                    100402205,
-                    100402208,
-                    100402210
-                ]
-            },
-            {
-                "Phase": 3,
-                "Skills": [
-                    100402201,
-                    100402202,
-                    100402203,
-                    100402204,
-                    100402205,
-                    100402208,
-                    100402211
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    100402207
-                ]
-            }
+            100402201,
+            100402202,
+            100402203,
+            100402204,
+            100402205,
+            100402208,
+            100402209,
+            100402210,
+            100402211
         ],
         "Rank": "LittleBoss",
         "Camp": 0,
@@ -5948,36 +5109,14 @@ var _monster_2 = {
         },
         "HPCount": 2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100402701,
-                    100402702,
-                    100402704,
-                    100402705,
-                    100402708,
-                    100402709
-                ]
-            },
-            {
-                "Phase": 2,
-                "Skills": [
-                    100402701,
-                    100402702,
-                    100402703,
-                    100402704,
-                    100402705,
-                    100402708,
-                    100402710
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    100402707,
-                    100402711
-                ]
-            }
+            100402701,
+            100402702,
+            100402703,
+            100402704,
+            100402705,
+            100402708,
+            100402709,
+            100402710
         ],
         "Rank": "LittleBoss",
         "Camp": 0,
@@ -6017,36 +5156,14 @@ var _monster_2 = {
         },
         "HPCount": 2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100402701,
-                    100402702,
-                    100402704,
-                    100402705,
-                    100402708,
-                    100402709
-                ]
-            },
-            {
-                "Phase": 2,
-                "Skills": [
-                    100402701,
-                    100402702,
-                    100402703,
-                    100402704,
-                    100402705,
-                    100402708,
-                    100402710
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    100402707,
-                    100402711
-                ]
-            }
+            100402701,
+            100402702,
+            100402703,
+            100402704,
+            100402705,
+            100402708,
+            100402709,
+            100402710
         ],
         "Rank": "LittleBoss",
         "Camp": 0,
@@ -6084,15 +5201,10 @@ var _monster_2 = {
             "CTRL": 0.5
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100403001,
-                    100403002,
-                    100403003,
-                    100403004
-                ]
-            }
+            100403001,
+            100403002,
+            100403003,
+            100403004
         ],
         "Rank": "LittleBoss",
         "Camp": 1,
@@ -6131,15 +5243,10 @@ var _monster_2 = {
             "CTRL": 0.5
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100403001,
-                    100403002,
-                    100403003,
-                    100403004
-                ]
-            }
+            100403001,
+            100403002,
+            100403003,
+            100403004
         ],
         "Rank": "LittleBoss",
         "Camp": 1,
@@ -6179,15 +5286,10 @@ var _monster_2 = {
             "CTRL": 0.5
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100403001,
-                    100403002,
-                    100403003,
-                    100403004
-                ]
-            }
+            100403001,
+            100403002,
+            100403003,
+            100403004
         ],
         "Rank": "LittleBoss",
         "Camp": 1,
@@ -6223,15 +5325,10 @@ var _monster_2 = {
             "CTRL": 0.5
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100403001,
-                    100403002,
-                    100403003,
-                    100403004
-                ]
-            }
+            100403001,
+            100403002,
+            100403003,
+            100403004
         ],
         "Rank": "LittleBoss",
         "Camp": 1,
@@ -6271,15 +5368,10 @@ var _monster_2 = {
             "CTRL": 0.5
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100403001,
-                    100403002,
-                    100403003,
-                    100403004
-                ]
-            }
+            100403001,
+            100403002,
+            100403003,
+            100403004
         ],
         "Rank": "LittleBoss",
         "Camp": 1,
@@ -6318,20 +5410,9 @@ var _monster_2 = {
             "CTRL": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    100403101,
-                    100403102,
-                    100403104
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    100403103
-                ]
-            }
+            100403101,
+            100403102,
+            100403104
         ],
         "Rank": "LittleBoss",
         "Camp": 0,
@@ -6364,13 +5445,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    101201001,
-                    101201002
-                ]
-            }
+            101201001,
+            101201002
         ],
         "Rank": "MinionLv2",
         "Camp": 1,
@@ -6403,13 +5479,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    101201001,
-                    101201002
-                ]
-            }
+            101201001,
+            101201002
         ],
         "Rank": "MinionLv2",
         "Camp": 1,
@@ -6442,13 +5513,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    101201001,
-                    101201002
-                ]
-            }
+            101201001,
+            101201002
         ],
         "Rank": "MinionLv2",
         "Camp": 1,
@@ -6481,13 +5547,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    101201001,
-                    101201002
-                ]
-            }
+            101201001,
+            101201002
         ],
         "Rank": "MinionLv2",
         "Camp": 1,
@@ -6520,13 +5581,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    101201001,
-                    101201002
-                ]
-            }
+            101201001,
+            101201002
         ],
         "Rank": "MinionLv2",
         "Camp": 1,
@@ -6559,13 +5615,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    101201001,
-                    101201002
-                ]
-            }
+            101201001,
+            101201002
         ],
         "Rank": "MinionLv2",
         "Camp": 1,
@@ -6598,13 +5649,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    101201001,
-                    101201002
-                ]
-            }
+            101201001,
+            101201002
         ],
         "Rank": "MinionLv2",
         "Camp": 1,
@@ -6637,13 +5683,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    101201001,
-                    101201002
-                ]
-            }
+            101201001,
+            101201002
         ],
         "Rank": "MinionLv2",
         "Camp": 1,
@@ -6676,13 +5717,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    101201001,
-                    101201002
-                ]
-            }
+            101201001,
+            101201002
         ],
         "Rank": "MinionLv2",
         "Camp": 1,
@@ -6718,13 +5754,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    101201001,
-                    101201002
-                ]
-            }
+            101201001,
+            101201002
         ],
         "Rank": "MinionLv2",
         "Camp": 1,
@@ -6757,13 +5788,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    101201001,
-                    101201002
-                ]
-            }
+            101201001,
+            101201002
         ],
         "Rank": "MinionLv2",
         "Camp": 1,
@@ -6799,13 +5825,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    101201001,
-                    101201002
-                ]
-            }
+            101201001,
+            101201002
         ],
         "Rank": "MinionLv2",
         "Camp": 1,
@@ -6841,13 +5862,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    101201001,
-                    101201002
-                ]
-            }
+            101201001,
+            101201002
         ],
         "Rank": "MinionLv2",
         "Camp": 1,
@@ -6883,13 +5899,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    101201001,
-                    101201002
-                ]
-            }
+            101201001,
+            101201002
         ],
         "Rank": "MinionLv2",
         "Camp": 1,
@@ -6922,13 +5933,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    101201001,
-                    101201002
-                ]
-            }
+            101201001,
+            101201002
         ],
         "Rank": "MinionLv2",
         "Camp": 1,
@@ -6961,13 +5967,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    101201001,
-                    101201002
-                ]
-            }
+            101201001,
+            101201002
         ],
         "Rank": "MinionLv2",
         "Camp": 1,
@@ -7000,13 +6001,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    101201001,
-                    101201002
-                ]
-            }
+            101201001,
+            101201002
         ],
         "Rank": "MinionLv2",
         "Camp": 1,
@@ -7042,21 +6038,10 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    101202001,
-                    101202002,
-                    101202003,
-                    101202004
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    101202005
-                ]
-            }
+            101202001,
+            101202002,
+            101202003,
+            101202004
         ],
         "Rank": "MinionLv2",
         "Camp": 1,
@@ -7092,21 +6077,10 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    101202001,
-                    101202002,
-                    101202003,
-                    101202004
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    101202005
-                ]
-            }
+            101202001,
+            101202002,
+            101202003,
+            101202004
         ],
         "Rank": "MinionLv2",
         "Camp": 1,
@@ -7139,21 +6113,10 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    101202001,
-                    101202002,
-                    101202003,
-                    101202004
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    101202005
-                ]
-            }
+            101202001,
+            101202002,
+            101202003,
+            101202004
         ],
         "Rank": "MinionLv2",
         "Camp": 1,
@@ -7186,20 +6149,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    101202102,
-                    101202103,
-                    101202104
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    101202101
-                ]
-            }
+            101202102,
+            101202103,
+            101202104
         ],
         "Rank": "MinionLv2",
         "Camp": 0,
@@ -7231,20 +6183,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    101202102,
-                    101202103,
-                    101202104
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    101202101
-                ]
-            }
+            101202102,
+            101202103,
+            101202104
         ],
         "Rank": "MinionLv2",
         "Camp": 0,
@@ -7276,20 +6217,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    101202102,
-                    101202103,
-                    101202104
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    101202101
-                ]
-            }
+            101202102,
+            101202103,
+            101202104
         ],
         "Rank": "MinionLv2",
         "Camp": 0,
@@ -7325,20 +6255,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    101202102,
-                    101202103,
-                    101202104
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    101202101
-                ]
-            }
+            101202102,
+            101202103,
+            101202104
         ],
         "Rank": "MinionLv2",
         "Camp": 0,
@@ -7370,20 +6289,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    101202102,
-                    101202103,
-                    101202104
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    101202101
-                ]
-            }
+            101202102,
+            101202103,
+            101202104
         ],
         "Rank": "MinionLv2",
         "Camp": 0,
@@ -7415,20 +6323,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    101202102,
-                    101202103,
-                    101202104
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    101202101
-                ]
-            }
+            101202102,
+            101202103,
+            101202104
         ],
         "Rank": "MinionLv2",
         "Camp": 0,
@@ -7464,20 +6361,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    101202102,
-                    101202103,
-                    101202104
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    101202101
-                ]
-            }
+            101202102,
+            101202103,
+            101202104
         ],
         "Rank": "MinionLv2",
         "Camp": 0,
@@ -7509,20 +6395,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    101202102,
-                    101202103,
-                    101202104
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    101202101
-                ]
-            }
+            101202102,
+            101202103,
+            101202104
         ],
         "Rank": "MinionLv2",
         "Camp": 0,
@@ -7554,20 +6429,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    101202102,
-                    101202103,
-                    101202104
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    101202101
-                ]
-            }
+            101202102,
+            101202103,
+            101202104
         ],
         "Rank": "MinionLv2",
         "Camp": 0,
@@ -7599,20 +6463,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    101202102,
-                    101202103,
-                    101202104
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    101202101
-                ]
-            }
+            101202102,
+            101202103,
+            101202104
         ],
         "Rank": "MinionLv2",
         "Camp": 0,
@@ -7644,20 +6497,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    101202102,
-                    101202103,
-                    101202104
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    101202101
-                ]
-            }
+            101202102,
+            101202103,
+            101202104
         ],
         "Rank": "MinionLv2",
         "Camp": 0,
@@ -7696,12 +6538,7 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    101203001
-                ]
-            }
+            101203001
         ],
         "Rank": "MinionLv2",
         "Camp": 1,
@@ -7741,12 +6578,7 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    101203001
-                ]
-            }
+            101203001
         ],
         "Rank": "MinionLv2",
         "Camp": 1,
@@ -7782,12 +6614,7 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    101203001
-                ]
-            }
+            101203001
         ],
         "Rank": "MinionLv2",
         "Camp": 1,
@@ -7820,12 +6647,7 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    101203001
-                ]
-            }
+            101203001
         ],
         "Rank": "MinionLv2",
         "Camp": 1,
@@ -7858,12 +6680,7 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    101203001
-                ]
-            }
+            101203001
         ],
         "Rank": "MinionLv2",
         "Camp": 1,
@@ -7896,12 +6713,7 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    101203001
-                ]
-            }
+            101203001
         ],
         "Rank": "MinionLv2",
         "Camp": 1,
@@ -7934,12 +6746,7 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    101203001
-                ]
-            }
+            101203001
         ],
         "Rank": "MinionLv2",
         "Camp": 1,
@@ -7972,12 +6779,7 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    101203001
-                ]
-            }
+            101203001
         ],
         "Rank": "MinionLv2",
         "Camp": 1,
@@ -8010,12 +6812,7 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    101203001
-                ]
-            }
+            101203001
         ],
         "Rank": "MinionLv2",
         "Camp": 1,
@@ -8048,12 +6845,7 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    101203001
-                ]
-            }
+            101203001
         ],
         "Rank": "MinionLv2",
         "Camp": 1,
@@ -8086,12 +6878,7 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    101203001
-                ]
-            }
+            101203001
         ],
         "Rank": "MinionLv2",
         "Camp": 1,
@@ -8124,12 +6911,7 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    101203001
-                ]
-            }
+            101203001
         ],
         "Rank": "MinionLv2",
         "Camp": 1,
@@ -8162,12 +6944,7 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    101203001
-                ]
-            }
+            101203001
         ],
         "Rank": "MinionLv2",
         "Camp": 1,
@@ -8200,12 +6977,7 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    101203001
-                ]
-            }
+            101203001
         ],
         "Rank": "MinionLv2",
         "Camp": 1,
@@ -8238,12 +7010,7 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    101203001
-                ]
-            }
+            101203001
         ],
         "Rank": "MinionLv2",
         "Camp": 1,
@@ -8276,12 +7043,7 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    101203001
-                ]
-            }
+            101203001
         ],
         "Rank": "MinionLv2",
         "Camp": 1,
@@ -8324,22 +7086,11 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    101301001,
-                    101301002,
-                    101301003,
-                    101301004,
-                    101301009
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    101301005
-                ]
-            }
+            101301001,
+            101301002,
+            101301003,
+            101301004,
+            101301009
         ],
         "Rank": "Elite",
         "Camp": 1,
@@ -8378,22 +7129,11 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    101301001,
-                    101301002,
-                    101301003,
-                    101301004,
-                    101301009
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    101301005
-                ]
-            }
+            101301001,
+            101301002,
+            101301003,
+            101301004,
+            101301009
         ],
         "Rank": "Elite",
         "Camp": 1,
@@ -8429,22 +7169,11 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    101301001,
-                    101301002,
-                    101301003,
-                    101301004,
-                    101301009
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    101301005
-                ]
-            }
+            101301001,
+            101301002,
+            101301003,
+            101301004,
+            101301009
         ],
         "Rank": "Elite",
         "Camp": 1,
@@ -8490,22 +7219,11 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    101301001,
-                    101301002,
-                    101301003,
-                    101301004,
-                    101301009
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    101301005
-                ]
-            }
+            101301001,
+            101301002,
+            101301003,
+            101301004,
+            101301009
         ],
         "Rank": "Elite",
         "Camp": 1,
@@ -8541,22 +7259,11 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    101301001,
-                    101301002,
-                    101301003,
-                    101301004,
-                    101301009
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    101301005
-                ]
-            }
+            101301001,
+            101301002,
+            101301003,
+            101301004,
+            101301009
         ],
         "Rank": "Elite",
         "Camp": 1,
@@ -8592,22 +7299,11 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    101301001,
-                    101301002,
-                    101301003,
-                    101301004,
-                    101301009
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    101301005
-                ]
-            }
+            101301001,
+            101301002,
+            101301003,
+            101301004,
+            101301009
         ],
         "Rank": "Elite",
         "Camp": 1,
@@ -8643,22 +7339,11 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    101301001,
-                    101301002,
-                    101301003,
-                    101301004,
-                    101301009
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    101301005
-                ]
-            }
+            101301001,
+            101301002,
+            101301003,
+            101301004,
+            101301009
         ],
         "Rank": "Elite",
         "Camp": 1,
@@ -8694,22 +7379,11 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    101301001,
-                    101301002,
-                    101301003,
-                    101301004,
-                    101301009
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    101301005
-                ]
-            }
+            101301001,
+            101301002,
+            101301003,
+            101301004,
+            101301009
         ],
         "Rank": "Elite",
         "Camp": 1,
@@ -8748,22 +7422,11 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    101301001,
-                    101301002,
-                    101301003,
-                    101301004,
-                    101301009
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    101301005
-                ]
-            }
+            101301001,
+            101301002,
+            101301003,
+            101301004,
+            101301009
         ],
         "Rank": "Elite",
         "Camp": 1,
@@ -8802,22 +7465,11 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    101301001,
-                    101301002,
-                    101301003,
-                    101301004,
-                    101301009
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    101301005
-                ]
-            }
+            101301001,
+            101301002,
+            101301003,
+            101301004,
+            101301009
         ],
         "Rank": "Elite",
         "Camp": 1,
@@ -8853,22 +7505,11 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    101301001,
-                    101301002,
-                    101301003,
-                    101301004,
-                    101301009
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    101301005
-                ]
-            }
+            101301001,
+            101301002,
+            101301003,
+            101301004,
+            101301009
         ],
         "Rank": "Elite",
         "Camp": 1,
@@ -8904,22 +7545,11 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    101301001,
-                    101301002,
-                    101301003,
-                    101301004,
-                    101301009
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    101301005
-                ]
-            }
+            101301001,
+            101301002,
+            101301003,
+            101301004,
+            101301009
         ],
         "Rank": "Elite",
         "Camp": 1,
@@ -8958,22 +7588,11 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    101301001,
-                    101301002,
-                    101301003,
-                    101301004,
-                    101301009
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    101301005
-                ]
-            }
+            101301001,
+            101301002,
+            101301003,
+            101301004,
+            101301009
         ],
         "Rank": "Elite",
         "Camp": 1,
@@ -9009,22 +7628,11 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    101301001,
-                    101301002,
-                    101301003,
-                    101301004,
-                    101301009
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    101301005
-                ]
-            }
+            101301001,
+            101301002,
+            101301003,
+            101301004,
+            101301009
         ],
         "Rank": "Elite",
         "Camp": 1,
@@ -9063,22 +7671,11 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    101301001,
-                    101301002,
-                    101301003,
-                    101301004,
-                    101301009
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    101301005
-                ]
-            }
+            101301001,
+            101301002,
+            101301003,
+            101301004,
+            101301009
         ],
         "Rank": "Elite",
         "Camp": 1,
@@ -9117,22 +7714,11 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    101301001,
-                    101301002,
-                    101301003,
-                    101301004,
-                    101301009
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    101301005
-                ]
-            }
+            101301001,
+            101301002,
+            101301003,
+            101301004,
+            101301009
         ],
         "Rank": "Elite",
         "Camp": 1,
@@ -9171,22 +7757,11 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    101301001,
-                    101301002,
-                    101301003,
-                    101301004,
-                    101301009
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    101301005
-                ]
-            }
+            101301001,
+            101301002,
+            101301003,
+            101301004,
+            101301009
         ],
         "Rank": "Elite",
         "Camp": 1,
@@ -9222,22 +7797,11 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    101301001,
-                    101301002,
-                    101301003,
-                    101301004,
-                    101301009
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    101301005
-                ]
-            }
+            101301001,
+            101301002,
+            101301003,
+            101301004,
+            101301009
         ],
         "Rank": "Elite",
         "Camp": 1,
@@ -9276,22 +7840,11 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    101301001,
-                    101301002,
-                    101301003,
-                    101301004,
-                    101301009
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    101301005
-                ]
-            }
+            101301001,
+            101301002,
+            101301003,
+            101301004,
+            101301009
         ],
         "Rank": "Elite",
         "Camp": 1,
@@ -9327,22 +7880,11 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    101301001,
-                    101301002,
-                    101301003,
-                    101301004,
-                    101301009
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    101301005
-                ]
-            }
+            101301001,
+            101301002,
+            101301003,
+            101301004,
+            101301009
         ],
         "Rank": "Elite",
         "Camp": 1,
@@ -9381,22 +7923,11 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    101301001,
-                    101301002,
-                    101301003,
-                    101301004,
-                    101301009
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    101301005
-                ]
-            }
+            101301001,
+            101301002,
+            101301003,
+            101301004,
+            101301009
         ],
         "Rank": "Elite",
         "Camp": 1,
@@ -9435,22 +7966,11 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    101301001,
-                    101301002,
-                    101301003,
-                    101301004,
-                    101301009
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    101301005
-                ]
-            }
+            101301001,
+            101301002,
+            101301003,
+            101301004,
+            101301009
         ],
         "Rank": "Elite",
         "Camp": 1,
@@ -9489,22 +8009,11 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    101301001,
-                    101301002,
-                    101301003,
-                    101301004,
-                    101301009
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    101301005
-                ]
-            }
+            101301001,
+            101301002,
+            101301003,
+            101301004,
+            101301009
         ],
         "Rank": "Elite",
         "Camp": 1,
@@ -9540,22 +8049,11 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    101301001,
-                    101301002,
-                    101301003,
-                    101301004,
-                    101301009
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    101301005
-                ]
-            }
+            101301001,
+            101301002,
+            101301003,
+            101301004,
+            101301009
         ],
         "Rank": "Elite",
         "Camp": 1,
@@ -9594,22 +8092,11 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    101301101,
-                    101301102,
-                    101301103,
-                    101301104,
-                    101301109
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    101301105
-                ]
-            }
+            101301101,
+            101301102,
+            101301103,
+            101301104,
+            101301109
         ],
         "Rank": "Elite",
         "Camp": 0,
@@ -9649,15 +8136,10 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    101302001,
-                    101302002,
-                    101302003,
-                    101302004
-                ]
-            }
+            101302001,
+            101302002,
+            101302003,
+            101302004
         ],
         "Rank": "Elite",
         "Camp": 1,
@@ -9698,15 +8180,10 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    101302001,
-                    101302002,
-                    101302003,
-                    101302004
-                ]
-            }
+            101302001,
+            101302002,
+            101302003,
+            101302004
         ],
         "Rank": "Elite",
         "Camp": 1,
@@ -9747,15 +8224,10 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    101302001,
-                    101302002,
-                    101302003,
-                    101302004
-                ]
-            }
+            101302001,
+            101302002,
+            101302003,
+            101302004
         ],
         "Rank": "Elite",
         "Camp": 1,
@@ -9792,15 +8264,10 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    101302001,
-                    101302002,
-                    101302003,
-                    101302004
-                ]
-            }
+            101302001,
+            101302002,
+            101302003,
+            101302004
         ],
         "Rank": "Elite",
         "Camp": 1,
@@ -9837,15 +8304,10 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    101302001,
-                    101302002,
-                    101302003,
-                    101302004
-                ]
-            }
+            101302001,
+            101302002,
+            101302003,
+            101302004
         ],
         "Rank": "Elite",
         "Camp": 1,
@@ -9885,15 +8347,10 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    101302001,
-                    101302002,
-                    101302003,
-                    101302004
-                ]
-            }
+            101302001,
+            101302002,
+            101302003,
+            101302004
         ],
         "Rank": "Elite",
         "Camp": 1,
@@ -9934,15 +8391,10 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    101302001,
-                    101302002,
-                    101302003,
-                    101302004
-                ]
-            }
+            101302001,
+            101302002,
+            101302003,
+            101302004
         ],
         "Rank": "Elite",
         "Camp": 1,
@@ -9982,15 +8434,10 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    101302001,
-                    101302002,
-                    101302003,
-                    101302004
-                ]
-            }
+            101302001,
+            101302002,
+            101302003,
+            101302004
         ],
         "Rank": "Elite",
         "Camp": 1,
@@ -10037,15 +8484,10 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    101302001,
-                    101302002,
-                    101302003,
-                    101302004
-                ]
-            }
+            101302001,
+            101302002,
+            101302003,
+            101302004
         ],
         "Rank": "Elite",
         "Camp": 1,
@@ -10082,15 +8524,10 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    101302001,
-                    101302002,
-                    101302003,
-                    101302004
-                ]
-            }
+            101302001,
+            101302002,
+            101302003,
+            101302004
         ],
         "Rank": "Elite",
         "Camp": 1,
@@ -10127,15 +8564,10 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    101302001,
-                    101302002,
-                    101302003,
-                    101302004
-                ]
-            }
+            101302001,
+            101302002,
+            101302003,
+            101302004
         ],
         "Rank": "Elite",
         "Camp": 1,
@@ -10172,15 +8604,10 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    101302001,
-                    101302002,
-                    101302003,
-                    101302004
-                ]
-            }
+            101302001,
+            101302002,
+            101302003,
+            101302004
         ],
         "Rank": "Elite",
         "Camp": 1,
@@ -10217,15 +8644,10 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    101302001,
-                    101302002,
-                    101302003,
-                    101302004
-                ]
-            }
+            101302001,
+            101302002,
+            101302003,
+            101302004
         ],
         "Rank": "Elite",
         "Camp": 1,
@@ -10262,15 +8684,10 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    101302001,
-                    101302002,
-                    101302003,
-                    101302004
-                ]
-            }
+            101302001,
+            101302002,
+            101302003,
+            101302004
         ],
         "Rank": "Elite",
         "Camp": 1,
@@ -10311,15 +8728,10 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    101302001,
-                    101302002,
-                    101302003,
-                    101302004
-                ]
-            }
+            101302001,
+            101302002,
+            101302003,
+            101302004
         ],
         "Rank": "Elite",
         "Camp": 1,
@@ -10360,15 +8772,10 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    101302001,
-                    101302002,
-                    101302003,
-                    101302004
-                ]
-            }
+            101302001,
+            101302002,
+            101302003,
+            101302004
         ],
         "Rank": "Elite",
         "Camp": 1,
@@ -10408,15 +8815,10 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    101302001,
-                    101302002,
-                    101302003,
-                    101302004
-                ]
-            }
+            101302001,
+            101302002,
+            101302003,
+            101302004
         ],
         "Rank": "Elite",
         "Camp": 1,
@@ -10456,15 +8858,10 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    101302001,
-                    101302002,
-                    101302003,
-                    101302004
-                ]
-            }
+            101302001,
+            101302002,
+            101302003,
+            101302004
         ],
         "Rank": "Elite",
         "Camp": 1,
@@ -10501,15 +8898,10 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    101302001,
-                    101302002,
-                    101302003,
-                    101302004
-                ]
-            }
+            101302001,
+            101302002,
+            101302003,
+            101302004
         ],
         "Rank": "Elite",
         "Camp": 1,
@@ -10549,15 +8941,10 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    101302001,
-                    101302002,
-                    101302003,
-                    101302004
-                ]
-            }
+            101302001,
+            101302002,
+            101302003,
+            101302004
         ],
         "Rank": "Elite",
         "Camp": 1,
@@ -10594,15 +8981,10 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    101302001,
-                    101302002,
-                    101302003,
-                    101302004
-                ]
-            }
+            101302001,
+            101302002,
+            101302003,
+            101302004
         ],
         "Rank": "Elite",
         "Camp": 1,
@@ -10643,15 +9025,10 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    101302001,
-                    101302002,
-                    101302003,
-                    101302004
-                ]
-            }
+            101302001,
+            101302002,
+            101302003,
+            101302004
         ],
         "Rank": "Elite",
         "Camp": 1,
@@ -10691,15 +9068,10 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    101302001,
-                    101302002,
-                    101302003,
-                    101302004
-                ]
-            }
+            101302001,
+            101302002,
+            101302003,
+            101302004
         ],
         "Rank": "Elite",
         "Camp": 1,
@@ -10739,15 +9111,10 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    101302001,
-                    101302002,
-                    101302003,
-                    101302004
-                ]
-            }
+            101302001,
+            101302002,
+            101302003,
+            101302004
         ],
         "Rank": "Elite",
         "Camp": 1,
@@ -10787,15 +9154,10 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    101302001,
-                    101302002,
-                    101302003,
-                    101302004
-                ]
-            }
+            101302001,
+            101302002,
+            101302003,
+            101302004
         ],
         "Rank": "Elite",
         "Camp": 1,
@@ -10835,36 +9197,17 @@ var _monster_2 = {
             "CTRL": 0.5
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    101401001,
-                    101401002,
-                    101401004,
-                    101401007
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    101401003,
-                    101401005,
-                    101401006,
-                    101401008,
-                    101401009,
-                    101401010,
-                    101401011
-                ]
-            }
+            101401001,
+            101401002,
+            101401004,
+            101401007
         ],
         "Rank": "LittleBoss",
         "Camp": 1,
         "Icon": "mostericon/Monster_1004020.png",
         "Figure": "monsterfigure/Monster_1014010.png",
         "Status": [
-            30010006,
-            210040204,
-            210120401
+            30010006
         ],
         "Csxylic": "SCJarilo-VI/1014010"
     },
@@ -10899,36 +9242,17 @@ var _monster_2 = {
             "CTRL": 0.5
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    101401001,
-                    101401002,
-                    101401004,
-                    101401007
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    101401003,
-                    101401005,
-                    101401006,
-                    101401008,
-                    101401009,
-                    101401010,
-                    101401011
-                ]
-            }
+            101401001,
+            101401002,
+            101401004,
+            101401007
         ],
         "Rank": "LittleBoss",
         "Camp": 1,
         "Icon": "mostericon/Monster_1004020.png",
         "Figure": "monsterfigure/Monster_1014010.png",
         "Status": [
-            30010006,
-            210040204,
-            210120401
+            30010006
         ],
         "Csxylic": "SCJarilo-VI/1014010"
     },
@@ -10960,36 +9284,17 @@ var _monster_2 = {
             "CTRL": 0.5
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    101401001,
-                    101401002,
-                    101401004,
-                    101401007
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    101401003,
-                    101401005,
-                    101401006,
-                    101401008,
-                    101401009,
-                    101401010,
-                    101401011
-                ]
-            }
+            101401001,
+            101401002,
+            101401004,
+            101401007
         ],
         "Rank": "LittleBoss",
         "Camp": 1,
         "Icon": "mostericon/Monster_1004020.png",
         "Figure": "monsterfigure/Monster_1014010.png",
         "Status": [
-            30010006,
-            210040204,
-            210120401
+            30010006
         ],
         "Csxylic": "SCJarilo-VI/1014010"
     },
@@ -11021,36 +9326,17 @@ var _monster_2 = {
             "CTRL": 0.5
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    101401001,
-                    101401002,
-                    101401004,
-                    101401007
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    101401003,
-                    101401005,
-                    101401006,
-                    101401008,
-                    101401009,
-                    101401010,
-                    101401011
-                ]
-            }
+            101401001,
+            101401002,
+            101401004,
+            101401007
         ],
         "Rank": "LittleBoss",
         "Camp": 1,
         "Icon": "mostericon/Monster_1004020.png",
         "Figure": "monsterfigure/Monster_1014010.png",
         "Status": [
-            30010006,
-            210040204,
-            210120401
+            30010006
         ],
         "Csxylic": "SCJarilo-VI/1014010"
     },
@@ -11085,36 +9371,17 @@ var _monster_2 = {
             "CTRL": 0.5
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    101401001,
-                    101401002,
-                    101401004,
-                    101401007
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    101401003,
-                    101401005,
-                    101401006,
-                    101401008,
-                    101401009,
-                    101401010,
-                    101401011
-                ]
-            }
+            101401001,
+            101401002,
+            101401004,
+            101401007
         ],
         "Rank": "LittleBoss",
         "Camp": 1,
         "Icon": "mostericon/Monster_1004020.png",
         "Figure": "monsterfigure/Monster_1014010.png",
         "Status": [
-            30010006,
-            210040204,
-            210120401
+            30010006
         ],
         "Csxylic": "SCJarilo-VI/1014010"
     },
@@ -11149,36 +9416,17 @@ var _monster_2 = {
             "CTRL": 0.5
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    101401001,
-                    101401002,
-                    101401004,
-                    101401007
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    101401003,
-                    101401005,
-                    101401006,
-                    101401008,
-                    101401009,
-                    101401010,
-                    101401011
-                ]
-            }
+            101401001,
+            101401002,
+            101401004,
+            101401007
         ],
         "Rank": "LittleBoss",
         "Camp": 1,
         "Icon": "mostericon/Monster_1004020.png",
         "Figure": "monsterfigure/Monster_1014010.png",
         "Status": [
-            30010006,
-            210040204,
-            210120401
+            30010006
         ],
         "Csxylic": "SCJarilo-VI/1014010"
     },
@@ -11210,36 +9458,17 @@ var _monster_2 = {
             "CTRL": 0.5
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    101401001,
-                    101401002,
-                    101401004,
-                    101401007
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    101401003,
-                    101401005,
-                    101401006,
-                    101401008,
-                    101401009,
-                    101401010,
-                    101401011
-                ]
-            }
+            101401001,
+            101401002,
+            101401004,
+            101401007
         ],
         "Rank": "LittleBoss",
         "Camp": 1,
         "Icon": "mostericon/Monster_1004020.png",
         "Figure": "monsterfigure/Monster_1014010.png",
         "Status": [
-            30010006,
-            210040204,
-            210120401
+            30010006
         ],
         "Csxylic": "SCJarilo-VI/1014010"
     },
@@ -11271,36 +9500,17 @@ var _monster_2 = {
             "CTRL": 0.5
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    101401001,
-                    101401002,
-                    101401004,
-                    101401007
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    101401003,
-                    101401005,
-                    101401006,
-                    101401008,
-                    101401009,
-                    101401010,
-                    101401011
-                ]
-            }
+            101401001,
+            101401002,
+            101401004,
+            101401007
         ],
         "Rank": "LittleBoss",
         "Camp": 1,
         "Icon": "mostericon/Monster_1004020.png",
         "Figure": "monsterfigure/Monster_1014010.png",
         "Status": [
-            30010006,
-            210040204,
-            210120401
+            30010006
         ],
         "Csxylic": "SCJarilo-VI/1014010"
     },
@@ -11332,36 +9542,17 @@ var _monster_2 = {
             "CTRL": 0.5
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    101401001,
-                    101401002,
-                    101401004,
-                    101401007
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    101401003,
-                    101401005,
-                    101401006,
-                    101401008,
-                    101401009,
-                    101401010,
-                    101401011
-                ]
-            }
+            101401001,
+            101401002,
+            101401004,
+            101401007
         ],
         "Rank": "LittleBoss",
         "Camp": 1,
         "Icon": "mostericon/Monster_1004020.png",
         "Figure": "monsterfigure/Monster_1014010.png",
         "Status": [
-            30010006,
-            210040204,
-            210120401
+            30010006
         ],
         "Csxylic": "SCJarilo-VI/1014010"
     },
@@ -11397,36 +9588,17 @@ var _monster_2 = {
             "CTRL": 0.5
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    101401001,
-                    101401002,
-                    101401004,
-                    101401007
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    101401003,
-                    101401005,
-                    101401006,
-                    101401008,
-                    101401009,
-                    101401010,
-                    101401011
-                ]
-            }
+            101401001,
+            101401002,
+            101401004,
+            101401007
         ],
         "Rank": "LittleBoss",
         "Camp": 1,
         "Icon": "mostericon/Monster_1004020.png",
         "Figure": "monsterfigure/Monster_1014010.png",
         "Status": [
-            30010006,
-            210040204,
-            210120401
+            30010006
         ],
         "Csxylic": "SCJarilo-VI/1014010"
     },
@@ -11458,36 +9630,17 @@ var _monster_2 = {
             "CTRL": 0.5
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    101401001,
-                    101401002,
-                    101401004,
-                    101401007
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    101401003,
-                    101401005,
-                    101401006,
-                    101401008,
-                    101401009,
-                    101401010,
-                    101401011
-                ]
-            }
+            101401001,
+            101401002,
+            101401004,
+            101401007
         ],
         "Rank": "LittleBoss",
         "Camp": 1,
         "Icon": "mostericon/Monster_1004020.png",
         "Figure": "monsterfigure/Monster_1014010.png",
         "Status": [
-            30010006,
-            210040204,
-            210120401
+            30010006
         ],
         "Csxylic": "SCJarilo-VI/1014010"
     },
@@ -11522,56 +9675,20 @@ var _monster_2 = {
         },
         "HPCount": 3,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    101401201,
-                    101401202,
-                    101401212,
-                    101401213
-                ]
-            },
-            {
-                "Phase": 2,
-                "Skills": [
-                    101401201,
-                    101401202,
-                    101401204,
-                    101401212,
-                    101401214
-                ]
-            },
-            {
-                "Phase": 3,
-                "Skills": [
-                    101401201,
-                    101401202,
-                    101401204,
-                    101401207,
-                    101401212
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    101401203,
-                    101401205,
-                    101401206,
-                    101401208,
-                    101401209,
-                    101401210,
-                    101401211
-                ]
-            }
+            101401201,
+            101401202,
+            101401204,
+            101401207,
+            101401212,
+            101401213,
+            101401214
         ],
         "Rank": "LittleBoss",
         "Camp": 0,
         "Icon": "mostericon/Monster_1004020.png",
         "Figure": "monsterfigure/Monster_1014010.png",
         "Status": [
-            30010006,
-            210040113,
-            210120411
+            30010006
         ],
         "IsComplete": 1
     },
@@ -11610,55 +9727,20 @@ var _monster_2 = {
         },
         "HPCount": 3,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    101401101,
-                    101401102,
-                    101401112,
-                    101401113
-                ]
-            },
-            {
-                "Phase": 2,
-                "Skills": [
-                    101401101,
-                    101401102,
-                    101401104,
-                    101401112,
-                    101401114
-                ]
-            },
-            {
-                "Phase": 3,
-                "Skills": [
-                    101401101,
-                    101401102,
-                    101401104,
-                    101401107
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    101401103,
-                    101401105,
-                    101401106,
-                    101401108,
-                    101401109,
-                    101401110,
-                    101401111
-                ]
-            }
+            101401101,
+            101401102,
+            101401104,
+            101401107,
+            101401112,
+            101401113,
+            101401114
         ],
         "Rank": "LittleBoss",
         "Camp": 0,
         "Icon": "mostericon/Monster_1004020.png",
         "Figure": "monsterfigure/Monster_1014010.png",
         "Status": [
-            30010006,
-            210040113,
-            210120411
+            30010006
         ]
     },
     "101401302": {
@@ -11696,55 +9778,20 @@ var _monster_2 = {
         },
         "HPCount": 3,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    101401101,
-                    101401102,
-                    101401112,
-                    101401113
-                ]
-            },
-            {
-                "Phase": 2,
-                "Skills": [
-                    101401101,
-                    101401102,
-                    101401104,
-                    101401112,
-                    101401114
-                ]
-            },
-            {
-                "Phase": 3,
-                "Skills": [
-                    101401101,
-                    101401102,
-                    101401104,
-                    101401107
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    101401103,
-                    101401105,
-                    101401106,
-                    101401108,
-                    101401109,
-                    101401110,
-                    101401111
-                ]
-            }
+            101401101,
+            101401102,
+            101401104,
+            101401107,
+            101401112,
+            101401113,
+            101401114
         ],
         "Rank": "LittleBoss",
         "Camp": 0,
         "Icon": "mostericon/Monster_1004020.png",
         "Figure": "monsterfigure/Monster_1014010.png",
         "Status": [
-            30010006,
-            210040113,
-            210120411
+            30010006
         ]
     },
     "102201001": {
@@ -11775,12 +9822,7 @@ var _monster_2 = {
             "Frozen": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    102201001
-                ]
-            }
+            102201001
         ],
         "Rank": "MinionLv2",
         "Camp": 3,
@@ -11816,12 +9858,7 @@ var _monster_2 = {
             "Frozen": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    102201001
-                ]
-            }
+            102201001
         ],
         "Rank": "MinionLv2",
         "Camp": 3,
@@ -11860,12 +9897,7 @@ var _monster_2 = {
             "Frozen": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    102201001
-                ]
-            }
+            102201001
         ],
         "Rank": "MinionLv2",
         "Camp": 3,
@@ -11901,12 +9933,7 @@ var _monster_2 = {
             "Frozen": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    102201001
-                ]
-            }
+            102201001
         ],
         "Rank": "MinionLv2",
         "Camp": 3,
@@ -11942,12 +9969,7 @@ var _monster_2 = {
             "Frozen": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    102201001
-                ]
-            }
+            102201001
         ],
         "Rank": "MinionLv2",
         "Camp": 3,
@@ -11986,12 +10008,7 @@ var _monster_2 = {
             "Frozen": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    102201001
-                ]
-            }
+            102201001
         ],
         "Rank": "MinionLv2",
         "Camp": 3,
@@ -12027,12 +10044,7 @@ var _monster_2 = {
             "Frozen": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    102201001
-                ]
-            }
+            102201001
         ],
         "Rank": "MinionLv2",
         "Camp": 3,
@@ -12068,12 +10080,7 @@ var _monster_2 = {
             "Frozen": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    102201001
-                ]
-            }
+            102201001
         ],
         "Rank": "MinionLv2",
         "Camp": 3,
@@ -12109,12 +10116,7 @@ var _monster_2 = {
             "Frozen": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    102201001
-                ]
-            }
+            102201001
         ],
         "Rank": "MinionLv2",
         "Camp": 3,
@@ -12150,12 +10152,7 @@ var _monster_2 = {
             "Frozen": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    102201001
-                ]
-            }
+            102201001
         ],
         "Rank": "MinionLv2",
         "Camp": 3,
@@ -12191,12 +10188,7 @@ var _monster_2 = {
             "Frozen": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    102201001
-                ]
-            }
+            102201001
         ],
         "Rank": "MinionLv2",
         "Camp": 3,
@@ -12232,12 +10224,7 @@ var _monster_2 = {
             "Frozen": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    102201001
-                ]
-            }
+            102201001
         ],
         "Rank": "MinionLv2",
         "Camp": 3,
@@ -12273,12 +10260,7 @@ var _monster_2 = {
             "Frozen": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    102201001
-                ]
-            }
+            102201001
         ],
         "Rank": "MinionLv2",
         "Camp": 3,
@@ -12314,12 +10296,7 @@ var _monster_2 = {
             "Burn": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    102202001
-                ]
-            }
+            102202001
         ],
         "Rank": "MinionLv2",
         "Camp": 3,
@@ -12358,12 +10335,7 @@ var _monster_2 = {
             "Burn": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    102202001
-                ]
-            }
+            102202001
         ],
         "Rank": "MinionLv2",
         "Camp": 3,
@@ -12405,12 +10377,7 @@ var _monster_2 = {
             "Burn": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    102202001
-                ]
-            }
+            102202001
         ],
         "Rank": "MinionLv2",
         "Camp": 3,
@@ -12449,12 +10416,7 @@ var _monster_2 = {
             "Burn": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    102202001
-                ]
-            }
+            102202001
         ],
         "Rank": "MinionLv2",
         "Camp": 3,
@@ -12493,12 +10455,7 @@ var _monster_2 = {
             "Burn": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    102202001
-                ]
-            }
+            102202001
         ],
         "Rank": "MinionLv2",
         "Camp": 3,
@@ -12537,12 +10494,7 @@ var _monster_2 = {
             "Burn": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    102202001
-                ]
-            }
+            102202001
         ],
         "Rank": "MinionLv2",
         "Camp": 3,
@@ -12584,12 +10536,7 @@ var _monster_2 = {
             "Burn": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    102202001
-                ]
-            }
+            102202001
         ],
         "Rank": "MinionLv2",
         "Camp": 3,
@@ -12628,12 +10575,7 @@ var _monster_2 = {
             "Burn": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    102202001
-                ]
-            }
+            102202001
         ],
         "Rank": "MinionLv2",
         "Camp": 3,
@@ -12672,12 +10614,7 @@ var _monster_2 = {
             "Burn": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    102202001
-                ]
-            }
+            102202001
         ],
         "Rank": "MinionLv2",
         "Camp": 3,
@@ -12716,12 +10653,7 @@ var _monster_2 = {
             "Burn": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    102202001
-                ]
-            }
+            102202001
         ],
         "Rank": "MinionLv2",
         "Camp": 3,
@@ -12760,12 +10692,7 @@ var _monster_2 = {
             "Burn": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    102202001
-                ]
-            }
+            102202001
         ],
         "Rank": "MinionLv2",
         "Camp": 3,
@@ -12804,12 +10731,7 @@ var _monster_2 = {
             "Burn": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    102202001
-                ]
-            }
+            102202001
         ],
         "Rank": "MinionLv2",
         "Camp": 3,
@@ -12848,12 +10770,7 @@ var _monster_2 = {
             "Burn": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    102202001
-                ]
-            }
+            102202001
         ],
         "Rank": "MinionLv2",
         "Camp": 3,
@@ -12892,12 +10809,7 @@ var _monster_2 = {
             "Burn": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    102202001
-                ]
-            }
+            102202001
         ],
         "Rank": "MinionLv2",
         "Camp": 3,
@@ -12936,12 +10848,7 @@ var _monster_2 = {
             "Burn": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    102202001
-                ]
-            }
+            102202001
         ],
         "Rank": "MinionLv2",
         "Camp": 3,
@@ -12980,12 +10887,7 @@ var _monster_2 = {
             "Burn": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    102202001
-                ]
-            }
+            102202001
         ],
         "Rank": "MinionLv2",
         "Camp": 3,
@@ -13024,12 +10926,7 @@ var _monster_2 = {
             "Burn": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    102202001
-                ]
-            }
+            102202001
         ],
         "Rank": "MinionLv2",
         "Camp": 3,
@@ -13068,12 +10965,7 @@ var _monster_2 = {
             "Burn": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    102202001
-                ]
-            }
+            102202001
         ],
         "Rank": "MinionLv2",
         "Camp": 3,
@@ -13112,12 +11004,7 @@ var _monster_2 = {
             "Burn": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    102202001
-                ]
-            }
+            102202001
         ],
         "Rank": "MinionLv2",
         "Camp": 3,
@@ -13156,12 +11043,7 @@ var _monster_2 = {
             "Burn": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    102202001
-                ]
-            }
+            102202001
         ],
         "Rank": "MinionLv2",
         "Camp": 3,
@@ -13200,12 +11082,7 @@ var _monster_2 = {
             "Burn": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    102202001
-                ]
-            }
+            102202001
         ],
         "Rank": "MinionLv2",
         "Camp": 3,
@@ -13244,12 +11121,7 @@ var _monster_2 = {
             "Burn": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    102202001
-                ]
-            }
+            102202001
         ],
         "Rank": "MinionLv2",
         "Camp": 3,
@@ -13288,12 +11160,7 @@ var _monster_2 = {
             "Burn": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    102202001
-                ]
-            }
+            102202001
         ],
         "Rank": "MinionLv2",
         "Camp": 3,
@@ -13332,12 +11199,7 @@ var _monster_2 = {
             "Burn": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    102202001
-                ]
-            }
+            102202001
         ],
         "Rank": "MinionLv2",
         "Camp": 3,
@@ -13376,12 +11238,7 @@ var _monster_2 = {
             "Burn": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    102202001
-                ]
-            }
+            102202001
         ],
         "Rank": "MinionLv2",
         "Camp": 3,
@@ -13424,16 +11281,11 @@ var _monster_2 = {
             "Burn": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    102301001,
-                    102301002,
-                    102301003,
-                    102301004,
-                    102301005
-                ]
-            }
+            102301001,
+            102301002,
+            102301003,
+            102301004,
+            102301005
         ],
         "Rank": "Elite",
         "Camp": 3,
@@ -13478,16 +11330,11 @@ var _monster_2 = {
             "Burn": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    102301001,
-                    102301002,
-                    102301003,
-                    102301004,
-                    102301005
-                ]
-            }
+            102301001,
+            102301002,
+            102301003,
+            102301004,
+            102301005
         ],
         "Rank": "Elite",
         "Camp": 3,
@@ -13528,16 +11375,11 @@ var _monster_2 = {
             "Burn": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    102301001,
-                    102301002,
-                    102301003,
-                    102301004,
-                    102301005
-                ]
-            }
+            102301001,
+            102301002,
+            102301003,
+            102301004,
+            102301005
         ],
         "Rank": "Elite",
         "Camp": 3,
@@ -13578,16 +11420,11 @@ var _monster_2 = {
             "Burn": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    102301001,
-                    102301002,
-                    102301003,
-                    102301004,
-                    102301005
-                ]
-            }
+            102301001,
+            102301002,
+            102301003,
+            102301004,
+            102301005
         ],
         "Rank": "Elite",
         "Camp": 3,
@@ -13632,16 +11469,11 @@ var _monster_2 = {
             "Burn": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    102301001,
-                    102301002,
-                    102301003,
-                    102301004,
-                    102301005
-                ]
-            }
+            102301001,
+            102301002,
+            102301003,
+            102301004,
+            102301005
         ],
         "Rank": "Elite",
         "Camp": 3,
@@ -13686,16 +11518,11 @@ var _monster_2 = {
             "Burn": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    102301001,
-                    102301002,
-                    102301003,
-                    102301004,
-                    102301005
-                ]
-            }
+            102301001,
+            102301002,
+            102301003,
+            102301004,
+            102301005
         ],
         "Rank": "Elite",
         "Camp": 3,
@@ -13740,16 +11567,11 @@ var _monster_2 = {
             "Burn": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    102301001,
-                    102301002,
-                    102301003,
-                    102301004,
-                    102301005
-                ]
-            }
+            102301001,
+            102301002,
+            102301003,
+            102301004,
+            102301005
         ],
         "Rank": "Elite",
         "Camp": 3,
@@ -13790,16 +11612,11 @@ var _monster_2 = {
             "Burn": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    102301001,
-                    102301002,
-                    102301003,
-                    102301004,
-                    102301005
-                ]
-            }
+            102301001,
+            102301002,
+            102301003,
+            102301004,
+            102301005
         ],
         "Rank": "Elite",
         "Camp": 3,
@@ -13840,16 +11657,11 @@ var _monster_2 = {
             "Burn": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    102301001,
-                    102301002,
-                    102301003,
-                    102301004,
-                    102301005
-                ]
-            }
+            102301001,
+            102301002,
+            102301003,
+            102301004,
+            102301005
         ],
         "Rank": "Elite",
         "Camp": 3,
@@ -13893,16 +11705,11 @@ var _monster_2 = {
             "Burn": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    102301001,
-                    102301002,
-                    102301003,
-                    102301004,
-                    102301005
-                ]
-            }
+            102301001,
+            102301002,
+            102301003,
+            102301004,
+            102301005
         ],
         "Rank": "Elite",
         "Camp": 3,
@@ -13943,16 +11750,11 @@ var _monster_2 = {
             "Burn": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    102301001,
-                    102301002,
-                    102301003,
-                    102301004,
-                    102301005
-                ]
-            }
+            102301001,
+            102301002,
+            102301003,
+            102301004,
+            102301005
         ],
         "Rank": "Elite",
         "Camp": 3,
@@ -13993,16 +11795,11 @@ var _monster_2 = {
             "Burn": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    102301001,
-                    102301002,
-                    102301003,
-                    102301004,
-                    102301005
-                ]
-            }
+            102301001,
+            102301002,
+            102301003,
+            102301004,
+            102301005
         ],
         "Rank": "Elite",
         "Camp": 3,
@@ -14046,16 +11843,11 @@ var _monster_2 = {
             "Burn": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    102301001,
-                    102301002,
-                    102301003,
-                    102301004,
-                    102301005
-                ]
-            }
+            102301001,
+            102301002,
+            102301003,
+            102301004,
+            102301005
         ],
         "Rank": "Elite",
         "Camp": 3,
@@ -14099,16 +11891,11 @@ var _monster_2 = {
             "Burn": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    102301001,
-                    102301002,
-                    102301003,
-                    102301004,
-                    102301005
-                ]
-            }
+            102301001,
+            102301002,
+            102301003,
+            102301004,
+            102301005
         ],
         "Rank": "Elite",
         "Camp": 3,
@@ -14153,16 +11940,11 @@ var _monster_2 = {
             "Burn": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    102301001,
-                    102301002,
-                    102301003,
-                    102301004,
-                    102301005
-                ]
-            }
+            102301001,
+            102301002,
+            102301003,
+            102301004,
+            102301005
         ],
         "Rank": "Elite",
         "Camp": 3,
@@ -14206,16 +11988,11 @@ var _monster_2 = {
             "Burn": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    102301001,
-                    102301002,
-                    102301003,
-                    102301004,
-                    102301005
-                ]
-            }
+            102301001,
+            102301002,
+            102301003,
+            102301004,
+            102301005
         ],
         "Rank": "Elite",
         "Camp": 3,
@@ -14259,16 +12036,11 @@ var _monster_2 = {
             "Burn": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    102301001,
-                    102301002,
-                    102301003,
-                    102301004,
-                    102301005
-                ]
-            }
+            102301001,
+            102301002,
+            102301003,
+            102301004,
+            102301005
         ],
         "Rank": "Elite",
         "Camp": 3,
@@ -14309,23 +12081,11 @@ var _monster_2 = {
             "Frozen": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    102302001,
-                    102302005,
-                    102302006,
-                    102302007,
-                    102302009
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    102302008,
-                    102302010
-                ]
-            }
+            102302001,
+            102302005,
+            102302006,
+            102302007,
+            102302009
         ],
         "Rank": "Elite",
         "Camp": 3,
@@ -14333,8 +12093,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_1023020.png",
         "Status": [
             210230202,
-            210230203,
-            210230207,
             210230208
         ],
         "Csxylic": "SCFragmentumMonsters/1023020"
@@ -14367,23 +12125,11 @@ var _monster_2 = {
             "Frozen": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    102302001,
-                    102302005,
-                    102302006,
-                    102302007,
-                    102302009
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    102302008,
-                    102302010
-                ]
-            }
+            102302001,
+            102302005,
+            102302006,
+            102302007,
+            102302009
         ],
         "Rank": "Elite",
         "Camp": 3,
@@ -14391,8 +12137,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_1023020.png",
         "Status": [
             210230202,
-            210230203,
-            210230207,
             210230208
         ],
         "Csxylic": "SCFragmentumMonsters/1023020"
@@ -14428,23 +12172,11 @@ var _monster_2 = {
             "Frozen": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    102302001,
-                    102302005,
-                    102302006,
-                    102302007,
-                    102302009
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    102302008,
-                    102302010
-                ]
-            }
+            102302001,
+            102302005,
+            102302006,
+            102302007,
+            102302009
         ],
         "Rank": "Elite",
         "Camp": 3,
@@ -14452,8 +12184,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_1023020.png",
         "Status": [
             210230202,
-            210230203,
-            210230207,
             210230208
         ],
         "Csxylic": "SCFragmentumMonsters/1023020"
@@ -14490,23 +12220,11 @@ var _monster_2 = {
             "Frozen": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    102302001,
-                    102302005,
-                    102302006,
-                    102302007,
-                    102302009
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    102302008,
-                    102302010
-                ]
-            }
+            102302001,
+            102302005,
+            102302006,
+            102302007,
+            102302009
         ],
         "Rank": "Elite",
         "Camp": 3,
@@ -14514,8 +12232,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_1023020.png",
         "Status": [
             210230202,
-            210230203,
-            210230207,
             210230208
         ],
         "Csxylic": "SCFragmentumMonsters/1023020"
@@ -14548,23 +12264,11 @@ var _monster_2 = {
             "Frozen": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    102302001,
-                    102302005,
-                    102302006,
-                    102302007,
-                    102302009
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    102302008,
-                    102302010
-                ]
-            }
+            102302001,
+            102302005,
+            102302006,
+            102302007,
+            102302009
         ],
         "Rank": "Elite",
         "Camp": 3,
@@ -14572,8 +12276,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_1023020.png",
         "Status": [
             210230202,
-            210230203,
-            210230207,
             210230208
         ],
         "Csxylic": "SCFragmentumMonsters/1023020"
@@ -14610,25 +12312,11 @@ var _monster_2 = {
             "Frozen": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    102302101,
-                    102302105,
-                    102302106,
-                    102302110,
-                    102302111
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    102302107,
-                    102302108,
-                    102302109,
-                    102302112
-                ]
-            }
+            102302101,
+            102302105,
+            102302106,
+            102302110,
+            102302111
         ],
         "Rank": "Elite",
         "Camp": 0,
@@ -14666,20 +12354,7 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    200201001
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    200201002,
-                    200201003,
-                    200201004
-                ]
-            }
+            200201001
         ],
         "Rank": "MinionLv2",
         "Camp": 2,
@@ -14718,20 +12393,7 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    200201001
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    200201002,
-                    200201003,
-                    200201004
-                ]
-            }
+            200201001
         ],
         "Rank": "MinionLv2",
         "Camp": 2,
@@ -14767,20 +12429,7 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    200201001
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    200201002,
-                    200201003,
-                    200201004
-                ]
-            }
+            200201001
         ],
         "Rank": "MinionLv2",
         "Camp": 2,
@@ -14819,20 +12468,7 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    200201001
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    200201002,
-                    200201003,
-                    200201004
-                ]
-            }
+            200201001
         ],
         "Rank": "MinionLv2",
         "Camp": 2,
@@ -14868,20 +12504,7 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    200201001
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    200201002,
-                    200201003,
-                    200201004
-                ]
-            }
+            200201001
         ],
         "Rank": "MinionLv2",
         "Camp": 2,
@@ -14920,20 +12543,7 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    200201001
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    200201002,
-                    200201003,
-                    200201004
-                ]
-            }
+            200201001
         ],
         "Rank": "MinionLv2",
         "Camp": 2,
@@ -14972,12 +12582,7 @@ var _monster_2 = {
             "Frozen": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    200202001
-                ]
-            }
+            200202001
         ],
         "Rank": "MinionLv2",
         "Camp": 0,
@@ -15013,12 +12618,7 @@ var _monster_2 = {
             "Frozen": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    200202001
-                ]
-            }
+            200202001
         ],
         "Rank": "MinionLv2",
         "Camp": 0,
@@ -15057,12 +12657,7 @@ var _monster_2 = {
             "Frozen": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    200202001
-                ]
-            }
+            200202001
         ],
         "Rank": "MinionLv2",
         "Camp": 0,
@@ -15099,12 +12694,7 @@ var _monster_2 = {
             "Frozen": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    200202101
-                ]
-            }
+            200202101
         ],
         "Rank": "MinionLv2",
         "Camp": 0,
@@ -15139,12 +12729,7 @@ var _monster_2 = {
             "Frozen": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    200202101
-                ]
-            }
+            200202101
         ],
         "Rank": "MinionLv2",
         "Camp": 0,
@@ -15182,12 +12767,7 @@ var _monster_2 = {
             "Frozen": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    200202101
-                ]
-            }
+            200202101
         ],
         "Rank": "MinionLv2",
         "Camp": 0,
@@ -15220,12 +12800,7 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    200203001
-                ]
-            }
+            200203001
         ],
         "Rank": "MinionLv2",
         "Camp": 2,
@@ -15262,12 +12837,7 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    200203001
-                ]
-            }
+            200203001
         ],
         "Rank": "MinionLv2",
         "Camp": 2,
@@ -15304,12 +12874,7 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    200203001
-                ]
-            }
+            200203001
         ],
         "Rank": "MinionLv2",
         "Camp": 2,
@@ -15346,12 +12911,7 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    200203001
-                ]
-            }
+            200203001
         ],
         "Rank": "MinionLv2",
         "Camp": 2,
@@ -15388,12 +12948,7 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    200203201
-                ]
-            }
+            200203201
         ],
         "Rank": "MinionLv2",
         "Camp": 0,
@@ -15429,12 +12984,7 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    200203201
-                ]
-            }
+            200203201
         ],
         "Rank": "MinionLv2",
         "Camp": 0,
@@ -15476,17 +13026,12 @@ var _monster_2 = {
             "Frozen": 0.5
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    200401001,
-                    200401002,
-                    200401003,
-                    200401004,
-                    200401005,
-                    200401006
-                ]
-            }
+            200401001,
+            200401002,
+            200401003,
+            200401004,
+            200401005,
+            200401006
         ],
         "Rank": "LittleBoss",
         "Camp": 5,
@@ -15526,17 +13071,12 @@ var _monster_2 = {
             "Frozen": 0.5
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    200401001,
-                    200401002,
-                    200401003,
-                    200401004,
-                    200401005,
-                    200401006
-                ]
-            }
+            200401001,
+            200401002,
+            200401003,
+            200401004,
+            200401005,
+            200401006
         ],
         "Rank": "LittleBoss",
         "Camp": 5,
@@ -15576,17 +13116,12 @@ var _monster_2 = {
             "Frozen": 0.5
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    200401001,
-                    200401002,
-                    200401003,
-                    200401004,
-                    200401005,
-                    200401006
-                ]
-            }
+            200401001,
+            200401002,
+            200401003,
+            200401004,
+            200401005,
+            200401006
         ],
         "Rank": "LittleBoss",
         "Camp": 5,
@@ -15626,17 +13161,12 @@ var _monster_2 = {
             "Frozen": 0.5
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    200401001,
-                    200401002,
-                    200401003,
-                    200401004,
-                    200401005,
-                    200401006
-                ]
-            }
+            200401001,
+            200401002,
+            200401003,
+            200401004,
+            200401005,
+            200401006
         ],
         "Rank": "LittleBoss",
         "Camp": 5,
@@ -15679,17 +13209,12 @@ var _monster_2 = {
             "Frozen": 0.5
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    200401001,
-                    200401002,
-                    200401003,
-                    200401004,
-                    200401005,
-                    200401006
-                ]
-            }
+            200401001,
+            200401002,
+            200401003,
+            200401004,
+            200401005,
+            200401006
         ],
         "Rank": "LittleBoss",
         "Camp": 5,
@@ -15729,17 +13254,12 @@ var _monster_2 = {
             "Frozen": 0.5
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    200401001,
-                    200401002,
-                    200401003,
-                    200401004,
-                    200401005,
-                    200401006
-                ]
-            }
+            200401001,
+            200401002,
+            200401003,
+            200401004,
+            200401005,
+            200401006
         ],
         "Rank": "LittleBoss",
         "Camp": 5,
@@ -15785,23 +13305,12 @@ var _monster_2 = {
             "Entangle": 0.5
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    200402001,
-                    200402002,
-                    200402003,
-                    200402004,
-                    200402005,
-                    200402006
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    200402007
-                ]
-            }
+            200402001,
+            200402002,
+            200402003,
+            200402004,
+            200402005,
+            200402006
         ],
         "Rank": "LittleBoss",
         "Camp": 2,
@@ -15843,23 +13352,12 @@ var _monster_2 = {
             "Entangle": 0.5
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    200402001,
-                    200402002,
-                    200402003,
-                    200402004,
-                    200402005,
-                    200402006
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    200402007
-                ]
-            }
+            200402001,
+            200402002,
+            200402003,
+            200402004,
+            200402005,
+            200402006
         ],
         "Rank": "LittleBoss",
         "Camp": 2,
@@ -15901,23 +13399,12 @@ var _monster_2 = {
             "Entangle": 0.5
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    200402001,
-                    200402002,
-                    200402003,
-                    200402004,
-                    200402005,
-                    200402006
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    200402007
-                ]
-            }
+            200402001,
+            200402002,
+            200402003,
+            200402004,
+            200402005,
+            200402006
         ],
         "Rank": "LittleBoss",
         "Camp": 2,
@@ -15959,23 +13446,12 @@ var _monster_2 = {
             "Entangle": 0.5
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    200402001,
-                    200402002,
-                    200402003,
-                    200402004,
-                    200402005,
-                    200402006
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    200402007
-                ]
-            }
+            200402001,
+            200402002,
+            200402003,
+            200402004,
+            200402005,
+            200402006
         ],
         "Rank": "LittleBoss",
         "Camp": 2,
@@ -16017,23 +13493,12 @@ var _monster_2 = {
             "Entangle": 0.5
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    200402001,
-                    200402002,
-                    200402003,
-                    200402004,
-                    200402005,
-                    200402006
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    200402007
-                ]
-            }
+            200402001,
+            200402002,
+            200402003,
+            200402004,
+            200402005,
+            200402006
         ],
         "Rank": "LittleBoss",
         "Camp": 2,
@@ -16075,23 +13540,12 @@ var _monster_2 = {
             "Entangle": 0.5
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    200402001,
-                    200402002,
-                    200402003,
-                    200402004,
-                    200402005,
-                    200402006
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    200402007
-                ]
-            }
+            200402001,
+            200402002,
+            200402003,
+            200402004,
+            200402005,
+            200402006
         ],
         "Rank": "LittleBoss",
         "Camp": 2,
@@ -16137,23 +13591,12 @@ var _monster_2 = {
             "Entangle": 0.5
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    200402001,
-                    200402002,
-                    200402003,
-                    200402004,
-                    200402005,
-                    200402006
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    200402007
-                ]
-            }
+            200402001,
+            200402002,
+            200402003,
+            200402004,
+            200402005,
+            200402006
         ],
         "Rank": "LittleBoss",
         "Camp": 2,
@@ -16196,46 +13639,14 @@ var _monster_2 = {
         },
         "HPCount": 3,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    200402201,
-                    200402203,
-                    200402204,
-                    200402205,
-                    200402206
-                ]
-            },
-            {
-                "Phase": 2,
-                "Skills": [
-                    200402201,
-                    200402202,
-                    200402203,
-                    200402204,
-                    200402205,
-                    200402206
-                ]
-            },
-            {
-                "Phase": 3,
-                "Skills": [
-                    200402201,
-                    200402202,
-                    200402203,
-                    200402204,
-                    200402205,
-                    200402206,
-                    200402207,
-                    200402208
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    200402209
-                ]
-            }
+            200402201,
+            200402202,
+            200402203,
+            200402204,
+            200402205,
+            200402206,
+            200402207,
+            200402208
         ],
         "Rank": "LittleBoss",
         "Camp": 0,
@@ -16278,46 +13689,14 @@ var _monster_2 = {
         },
         "HPCount": 3,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    200402201,
-                    200402203,
-                    200402204,
-                    200402205,
-                    200402206
-                ]
-            },
-            {
-                "Phase": 2,
-                "Skills": [
-                    200402201,
-                    200402202,
-                    200402203,
-                    200402204,
-                    200402205,
-                    200402206
-                ]
-            },
-            {
-                "Phase": 3,
-                "Skills": [
-                    200402201,
-                    200402202,
-                    200402203,
-                    200402204,
-                    200402205,
-                    200402206,
-                    200402207,
-                    200402208
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    200402209
-                ]
-            }
+            200402201,
+            200402202,
+            200402203,
+            200402204,
+            200402205,
+            200402206,
+            200402207,
+            200402208
         ],
         "Rank": "LittleBoss",
         "Camp": 0,
@@ -16360,35 +13739,12 @@ var _monster_2 = {
         },
         "HPCount": 2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    200402401,
-                    200402403,
-                    200402404,
-                    200402405,
-                    200402406
-                ]
-            },
-            {
-                "Phase": 2,
-                "Skills": [
-                    200402401,
-                    200402402,
-                    200402403,
-                    200402404,
-                    200402405,
-                    200402406
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    200402407,
-                    200402408,
-                    200402409
-                ]
-            }
+            200402401,
+            200402402,
+            200402403,
+            200402404,
+            200402405,
+            200402406
         ],
         "Rank": "LittleBoss",
         "Camp": 0,
@@ -16424,12 +13780,7 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.0,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    201101001
-                ]
-            }
+            201101001
         ],
         "Rank": "Minion",
         "Camp": 2,
@@ -16468,12 +13819,7 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.0,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    201101001
-                ]
-            }
+            201101001
         ],
         "Rank": "Minion",
         "Camp": 2,
@@ -16509,12 +13855,7 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.0,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    201101001
-                ]
-            }
+            201101001
         ],
         "Rank": "Minion",
         "Camp": 2,
@@ -16554,12 +13895,7 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.0,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    201102001
-                ]
-            }
+            201102001
         ],
         "Rank": "Minion",
         "Camp": 2,
@@ -16598,12 +13934,7 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.0,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    201102001
-                ]
-            }
+            201102001
         ],
         "Rank": "Minion",
         "Camp": 2,
@@ -16639,12 +13970,7 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.0,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    201102001
-                ]
-            }
+            201102001
         ],
         "Rank": "Minion",
         "Camp": 2,
@@ -16680,13 +14006,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    201201001,
-                    201201002
-                ]
-            }
+            201201001,
+            201201002
         ],
         "Rank": "MinionLv2",
         "Camp": 2,
@@ -16725,13 +14046,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    201201001,
-                    201201002
-                ]
-            }
+            201201001,
+            201201002
         ],
         "Rank": "MinionLv2",
         "Camp": 2,
@@ -16767,13 +14083,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    201201001,
-                    201201002
-                ]
-            }
+            201201001,
+            201201002
         ],
         "Rank": "MinionLv2",
         "Camp": 2,
@@ -16809,13 +14120,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    201201001,
-                    201201002
-                ]
-            }
+            201201001,
+            201201002
         ],
         "Rank": "MinionLv2",
         "Camp": 2,
@@ -16851,13 +14157,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    201201001,
-                    201201002
-                ]
-            }
+            201201001,
+            201201002
         ],
         "Rank": "MinionLv2",
         "Camp": 2,
@@ -16896,13 +14197,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    201201001,
-                    201201002
-                ]
-            }
+            201201001,
+            201201002
         ],
         "Rank": "MinionLv2",
         "Camp": 2,
@@ -16941,13 +14237,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    201201001,
-                    201201002
-                ]
-            }
+            201201001,
+            201201002
         ],
         "Rank": "MinionLv2",
         "Camp": 2,
@@ -16983,13 +14274,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    201201001,
-                    201201002
-                ]
-            }
+            201201001,
+            201201002
         ],
         "Rank": "MinionLv2",
         "Camp": 2,
@@ -17025,15 +14311,10 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    201301001,
-                    201301002,
-                    201301003,
-                    201301004
-                ]
-            }
+            201301001,
+            201301002,
+            201301003,
+            201301004
         ],
         "Rank": "Elite",
         "Camp": 2,
@@ -17070,15 +14351,10 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    201301001,
-                    201301002,
-                    201301003,
-                    201301004
-                ]
-            }
+            201301001,
+            201301002,
+            201301003,
+            201301004
         ],
         "Rank": "Elite",
         "Camp": 2,
@@ -17118,15 +14394,10 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    201301001,
-                    201301002,
-                    201301003,
-                    201301004
-                ]
-            }
+            201301001,
+            201301002,
+            201301003,
+            201301004
         ],
         "Rank": "Elite",
         "Camp": 2,
@@ -17163,15 +14434,10 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    201301001,
-                    201301002,
-                    201301003,
-                    201301004
-                ]
-            }
+            201301001,
+            201301002,
+            201301003,
+            201301004
         ],
         "Rank": "Elite",
         "Camp": 2,
@@ -17208,15 +14474,10 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    201301001,
-                    201301002,
-                    201301003,
-                    201301004
-                ]
-            }
+            201301001,
+            201301002,
+            201301003,
+            201301004
         ],
         "Rank": "Elite",
         "Camp": 2,
@@ -17253,15 +14514,10 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    201301001,
-                    201301002,
-                    201301003,
-                    201301004
-                ]
-            }
+            201301001,
+            201301002,
+            201301003,
+            201301004
         ],
         "Rank": "Elite",
         "Camp": 2,
@@ -17298,15 +14554,10 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    201301001,
-                    201301002,
-                    201301003,
-                    201301004
-                ]
-            }
+            201301001,
+            201301002,
+            201301003,
+            201301004
         ],
         "Rank": "Elite",
         "Camp": 2,
@@ -17343,22 +14594,11 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    201302001,
-                    201302002,
-                    201302003,
-                    201302004,
-                    201302005
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    201302006
-                ]
-            }
+            201302001,
+            201302002,
+            201302003,
+            201302004,
+            201302005
         ],
         "Rank": "Elite",
         "Camp": 2,
@@ -17395,22 +14635,11 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    201302001,
-                    201302002,
-                    201302003,
-                    201302004,
-                    201302005
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    201302006
-                ]
-            }
+            201302001,
+            201302002,
+            201302003,
+            201302004,
+            201302005
         ],
         "Rank": "Elite",
         "Camp": 2,
@@ -17447,22 +14676,11 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    201302001,
-                    201302002,
-                    201302003,
-                    201302004,
-                    201302005
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    201302006
-                ]
-            }
+            201302001,
+            201302002,
+            201302003,
+            201302004,
+            201302005
         ],
         "Rank": "Elite",
         "Camp": 2,
@@ -17499,22 +14717,11 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    201302001,
-                    201302002,
-                    201302003,
-                    201302004,
-                    201302005
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    201302006
-                ]
-            }
+            201302001,
+            201302002,
+            201302003,
+            201302004,
+            201302005
         ],
         "Rank": "Elite",
         "Camp": 2,
@@ -17554,22 +14761,11 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    201302001,
-                    201302002,
-                    201302003,
-                    201302004,
-                    201302005
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    201302006
-                ]
-            }
+            201302001,
+            201302002,
+            201302003,
+            201302004,
+            201302005
         ],
         "Rank": "Elite",
         "Camp": 2,
@@ -17609,22 +14805,11 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    201302001,
-                    201302002,
-                    201302003,
-                    201302004,
-                    201302005
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    201302006
-                ]
-            }
+            201302001,
+            201302002,
+            201302003,
+            201302004,
+            201302005
         ],
         "Rank": "Elite",
         "Camp": 2,
@@ -17661,19 +14846,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    202201001,
-                    202201002
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    202201003
-                ]
-            }
+            202201001,
+            202201002
         ],
         "Rank": "MinionLv2",
         "Camp": 2,
@@ -17714,19 +14888,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    202201001,
-                    202201002
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    202201003
-                ]
-            }
+            202201001,
+            202201002
         ],
         "Rank": "MinionLv2",
         "Camp": 2,
@@ -17764,19 +14927,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    202201001,
-                    202201002
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    202201003
-                ]
-            }
+            202201001,
+            202201002
         ],
         "Rank": "MinionLv2",
         "Camp": 2,
@@ -17814,19 +14966,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    202201001,
-                    202201002
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    202201003
-                ]
-            }
+            202201001,
+            202201002
         ],
         "Rank": "MinionLv2",
         "Camp": 2,
@@ -17864,19 +15005,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    202201001,
-                    202201002
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    202201003
-                ]
-            }
+            202201001,
+            202201002
         ],
         "Rank": "MinionLv2",
         "Camp": 2,
@@ -17914,19 +15044,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    202201001,
-                    202201002
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    202201003
-                ]
-            }
+            202201001,
+            202201002
         ],
         "Rank": "MinionLv2",
         "Camp": 2,
@@ -17964,19 +15083,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    202201001,
-                    202201002
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    202201003
-                ]
-            }
+            202201001,
+            202201002
         ],
         "Rank": "MinionLv2",
         "Camp": 2,
@@ -18014,19 +15122,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    202201001,
-                    202201002
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    202201003
-                ]
-            }
+            202201001,
+            202201002
         ],
         "Rank": "MinionLv2",
         "Camp": 2,
@@ -18064,19 +15161,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    202201001,
-                    202201002
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    202201003
-                ]
-            }
+            202201001,
+            202201002
         ],
         "Rank": "MinionLv2",
         "Camp": 2,
@@ -18114,19 +15200,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    202201001,
-                    202201002
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    202201003
-                ]
-            }
+            202201001,
+            202201002
         ],
         "Rank": "MinionLv2",
         "Camp": 2,
@@ -18164,19 +15239,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    202201001,
-                    202201002
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    202201003
-                ]
-            }
+            202201001,
+            202201002
         ],
         "Rank": "MinionLv2",
         "Camp": 2,
@@ -18214,14 +15278,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    202202001,
-                    202202002,
-                    202202003
-                ]
-            }
+            202202001,
+            202202002,
+            202202003
         ],
         "Rank": "MinionLv2",
         "Camp": 2,
@@ -18258,14 +15317,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    202202001,
-                    202202002,
-                    202202003
-                ]
-            }
+            202202001,
+            202202002,
+            202202003
         ],
         "Rank": "MinionLv2",
         "Camp": 2,
@@ -18306,14 +15360,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    202202001,
-                    202202002,
-                    202202003
-                ]
-            }
+            202202001,
+            202202002,
+            202202003
         ],
         "Rank": "MinionLv2",
         "Camp": 2,
@@ -18350,14 +15399,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    202202001,
-                    202202002,
-                    202202003
-                ]
-            }
+            202202001,
+            202202002,
+            202202003
         ],
         "Rank": "MinionLv2",
         "Camp": 2,
@@ -18394,14 +15438,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    202202001,
-                    202202002,
-                    202202003
-                ]
-            }
+            202202001,
+            202202002,
+            202202003
         ],
         "Rank": "MinionLv2",
         "Camp": 2,
@@ -18438,14 +15477,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    202202001,
-                    202202002,
-                    202202003
-                ]
-            }
+            202202001,
+            202202002,
+            202202003
         ],
         "Rank": "MinionLv2",
         "Camp": 2,
@@ -18482,14 +15516,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    202202001,
-                    202202002,
-                    202202003
-                ]
-            }
+            202202001,
+            202202002,
+            202202003
         ],
         "Rank": "MinionLv2",
         "Camp": 2,
@@ -18526,14 +15555,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    202202001,
-                    202202002,
-                    202202003
-                ]
-            }
+            202202001,
+            202202002,
+            202202003
         ],
         "Rank": "MinionLv2",
         "Camp": 2,
@@ -18570,14 +15594,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    202202001,
-                    202202002,
-                    202202003
-                ]
-            }
+            202202001,
+            202202002,
+            202202003
         ],
         "Rank": "MinionLv2",
         "Camp": 2,
@@ -18614,13 +15633,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    202204001,
-                    202204002
-                ]
-            }
+            202204001,
+            202204002
         ],
         "Rank": "MinionLv2",
         "Camp": 2,
@@ -18653,13 +15667,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    202204001,
-                    202204002
-                ]
-            }
+            202204001,
+            202204002
         ],
         "Rank": "MinionLv2",
         "Camp": 2,
@@ -18692,13 +15701,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    202204001,
-                    202204002
-                ]
-            }
+            202204001,
+            202204002
         ],
         "Rank": "MinionLv2",
         "Camp": 2,
@@ -18731,13 +15735,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    202204001,
-                    202204002
-                ]
-            }
+            202204001,
+            202204002
         ],
         "Rank": "MinionLv2",
         "Camp": 2,
@@ -18770,19 +15769,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    202205001,
-                    202205002
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    202205003
-                ]
-            }
+            202205001,
+            202205002
         ],
         "Rank": "MinionLv2",
         "Camp": 2,
@@ -18818,19 +15806,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    202205001,
-                    202205002
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    202205003
-                ]
-            }
+            202205001,
+            202205002
         ],
         "Rank": "MinionLv2",
         "Camp": 2,
@@ -18866,19 +15843,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    202205001,
-                    202205002
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    202205003
-                ]
-            }
+            202205001,
+            202205002
         ],
         "Rank": "MinionLv2",
         "Camp": 2,
@@ -18914,19 +15880,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    202205001,
-                    202205002
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    202205003
-                ]
-            }
+            202205001,
+            202205002
         ],
         "Rank": "MinionLv2",
         "Camp": 2,
@@ -18962,12 +15917,7 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    202206001
-                ]
-            }
+            202206001
         ],
         "Rank": "MinionLv2",
         "Camp": 2,
@@ -19000,12 +15950,7 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    202206001
-                ]
-            }
+            202206001
         ],
         "Rank": "MinionLv2",
         "Camp": 2,
@@ -19038,12 +15983,7 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    202206001
-                ]
-            }
+            202206001
         ],
         "Rank": "MinionLv2",
         "Camp": 2,
@@ -19076,12 +16016,7 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    202206001
-                ]
-            }
+            202206001
         ],
         "Rank": "MinionLv2",
         "Camp": 2,
@@ -19114,12 +16049,7 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    202206001
-                ]
-            }
+            202206001
         ],
         "Rank": "MinionLv2",
         "Camp": 2,
@@ -19152,12 +16082,7 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    202206001
-                ]
-            }
+            202206001
         ],
         "Rank": "MinionLv2",
         "Camp": 2,
@@ -19190,12 +16115,7 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.0,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    202207001
-                ]
-            }
+            202207001
         ],
         "Rank": "MinionLv2",
         "Camp": 0,
@@ -19231,12 +16151,7 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.0,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    202207101
-                ]
-            }
+            202207101
         ],
         "Rank": "MinionLv2",
         "Camp": 0,
@@ -19273,14 +16188,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.0,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    202208001,
-                    202208002,
-                    202208003
-                ]
-            }
+            202208001,
+            202208002,
+            202208003
         ],
         "Rank": "MinionLv2",
         "Camp": 0,
@@ -19320,14 +16230,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.0,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    202208101,
-                    202208102,
-                    202208103
-                ]
-            }
+            202208101,
+            202208102,
+            202208103
         ],
         "Rank": "MinionLv2",
         "Camp": 0,
@@ -19365,12 +16270,7 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.0,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    202209101
-                ]
-            }
+            202209101
         ],
         "Rank": "MinionLv2",
         "Camp": 0,
@@ -19403,13 +16303,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.0,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    202210101,
-                    202210102
-                ]
-            }
+            202210101,
+            202210102
         ],
         "Rank": "MinionLv2",
         "Camp": 0,
@@ -19445,14 +16340,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    202211001,
-                    202211002,
-                    202211003
-                ]
-            }
+            202211001,
+            202211002,
+            202211003
         ],
         "Rank": "MinionLv2",
         "Camp": 2,
@@ -19488,14 +16378,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    202211001,
-                    202211002,
-                    202211003
-                ]
-            }
+            202211001,
+            202211002,
+            202211003
         ],
         "Rank": "MinionLv2",
         "Camp": 2,
@@ -19531,14 +16416,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    202211001,
-                    202211002,
-                    202211003
-                ]
-            }
+            202211001,
+            202211002,
+            202211003
         ],
         "Rank": "MinionLv2",
         "Camp": 2,
@@ -19574,14 +16454,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    202211001,
-                    202211002,
-                    202211003
-                ]
-            }
+            202211001,
+            202211002,
+            202211003
         ],
         "Rank": "MinionLv2",
         "Camp": 2,
@@ -19620,16 +16495,11 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    202301001,
-                    202301002,
-                    202301003,
-                    202301004,
-                    202301005
-                ]
-            }
+            202301001,
+            202301002,
+            202301003,
+            202301004,
+            202301005
         ],
         "Rank": "Elite",
         "Camp": 2,
@@ -19669,16 +16539,11 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    202301001,
-                    202301002,
-                    202301003,
-                    202301004,
-                    202301005
-                ]
-            }
+            202301001,
+            202301002,
+            202301003,
+            202301004,
+            202301005
         ],
         "Rank": "Elite",
         "Camp": 2,
@@ -19715,16 +16580,11 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    202301001,
-                    202301002,
-                    202301003,
-                    202301004,
-                    202301005
-                ]
-            }
+            202301001,
+            202301002,
+            202301003,
+            202301004,
+            202301005
         ],
         "Rank": "Elite",
         "Camp": 2,
@@ -19764,16 +16624,11 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    202301001,
-                    202301002,
-                    202301003,
-                    202301004,
-                    202301005
-                ]
-            }
+            202301001,
+            202301002,
+            202301003,
+            202301004,
+            202301005
         ],
         "Rank": "Elite",
         "Camp": 2,
@@ -19813,16 +16668,11 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    202301001,
-                    202301002,
-                    202301003,
-                    202301004,
-                    202301005
-                ]
-            }
+            202301001,
+            202301002,
+            202301003,
+            202301004,
+            202301005
         ],
         "Rank": "Elite",
         "Camp": 2,
@@ -19862,16 +16712,11 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    202301001,
-                    202301002,
-                    202301003,
-                    202301004,
-                    202301005
-                ]
-            }
+            202301001,
+            202301002,
+            202301003,
+            202301004,
+            202301005
         ],
         "Rank": "Elite",
         "Camp": 2,
@@ -19908,16 +16753,11 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    202301001,
-                    202301002,
-                    202301003,
-                    202301004,
-                    202301005
-                ]
-            }
+            202301001,
+            202301002,
+            202301003,
+            202301004,
+            202301005
         ],
         "Rank": "Elite",
         "Camp": 2,
@@ -19954,16 +16794,11 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    202301001,
-                    202301002,
-                    202301003,
-                    202301004,
-                    202301005
-                ]
-            }
+            202301001,
+            202301002,
+            202301003,
+            202301004,
+            202301005
         ],
         "Rank": "Elite",
         "Camp": 2,
@@ -20000,16 +16835,11 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    202301001,
-                    202301002,
-                    202301003,
-                    202301004,
-                    202301005
-                ]
-            }
+            202301001,
+            202301002,
+            202301003,
+            202301004,
+            202301005
         ],
         "Rank": "Elite",
         "Camp": 2,
@@ -20046,16 +16876,11 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    202301001,
-                    202301002,
-                    202301003,
-                    202301004,
-                    202301005
-                ]
-            }
+            202301001,
+            202301002,
+            202301003,
+            202301004,
+            202301005
         ],
         "Rank": "Elite",
         "Camp": 2,
@@ -20092,16 +16917,11 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    202301001,
-                    202301002,
-                    202301003,
-                    202301004,
-                    202301005
-                ]
-            }
+            202301001,
+            202301002,
+            202301003,
+            202301004,
+            202301005
         ],
         "Rank": "Elite",
         "Camp": 2,
@@ -20138,16 +16958,11 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    202301001,
-                    202301002,
-                    202301003,
-                    202301004,
-                    202301005
-                ]
-            }
+            202301001,
+            202301002,
+            202301003,
+            202301004,
+            202301005
         ],
         "Rank": "Elite",
         "Camp": 2,
@@ -20184,22 +16999,11 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    202301101,
-                    202301102,
-                    202301103,
-                    202301105,
-                    202301106
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    202301104
-                ]
-            }
+            202301101,
+            202301102,
+            202301103,
+            202301105,
+            202301106
         ],
         "Rank": "Elite",
         "Camp": 0,
@@ -20239,22 +17043,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    202302001,
-                    202302003,
-                    202302004
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    202302002,
-                    202302005,
-                    202302006
-                ]
-            }
+            202302001,
+            202302003,
+            202302004
         ],
         "Rank": "Elite",
         "Camp": 2,
@@ -20292,22 +17083,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    202302001,
-                    202302003,
-                    202302004
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    202302002,
-                    202302005,
-                    202302006
-                ]
-            }
+            202302001,
+            202302003,
+            202302004
         ],
         "Rank": "Elite",
         "Camp": 2,
@@ -20345,22 +17123,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    202302001,
-                    202302003,
-                    202302004
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    202302002,
-                    202302005,
-                    202302006
-                ]
-            }
+            202302001,
+            202302003,
+            202302004
         ],
         "Rank": "Elite",
         "Camp": 2,
@@ -20398,22 +17163,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    202302001,
-                    202302003,
-                    202302004
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    202302002,
-                    202302005,
-                    202302006
-                ]
-            }
+            202302001,
+            202302003,
+            202302004
         ],
         "Rank": "Elite",
         "Camp": 2,
@@ -20451,22 +17203,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    202302001,
-                    202302003,
-                    202302004
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    202302002,
-                    202302005,
-                    202302006
-                ]
-            }
+            202302001,
+            202302003,
+            202302004
         ],
         "Rank": "Elite",
         "Camp": 2,
@@ -20504,22 +17243,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    202302001,
-                    202302003,
-                    202302004
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    202302002,
-                    202302005,
-                    202302006
-                ]
-            }
+            202302001,
+            202302003,
+            202302004
         ],
         "Rank": "Elite",
         "Camp": 2,
@@ -20560,22 +17286,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    202302001,
-                    202302003,
-                    202302004
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    202302002,
-                    202302005,
-                    202302006
-                ]
-            }
+            202302001,
+            202302003,
+            202302004
         ],
         "Rank": "Elite",
         "Camp": 2,
@@ -20616,22 +17329,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    202302001,
-                    202302003,
-                    202302004
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    202302002,
-                    202302005,
-                    202302006
-                ]
-            }
+            202302001,
+            202302003,
+            202302004
         ],
         "Rank": "Elite",
         "Camp": 2,
@@ -20669,16 +17369,11 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    202303001,
-                    202303002,
-                    202303003,
-                    202303004,
-                    202303005
-                ]
-            }
+            202303001,
+            202303002,
+            202303003,
+            202303004,
+            202303005
         ],
         "Rank": "Elite",
         "Camp": 2,
@@ -20719,16 +17414,11 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    202303001,
-                    202303002,
-                    202303003,
-                    202303004,
-                    202303005
-                ]
-            }
+            202303001,
+            202303002,
+            202303003,
+            202303004,
+            202303005
         ],
         "Rank": "Elite",
         "Camp": 2,
@@ -20766,16 +17456,11 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    202303001,
-                    202303002,
-                    202303003,
-                    202303004,
-                    202303005
-                ]
-            }
+            202303001,
+            202303002,
+            202303003,
+            202303004,
+            202303005
         ],
         "Rank": "Elite",
         "Camp": 2,
@@ -20813,16 +17498,11 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    202303001,
-                    202303002,
-                    202303003,
-                    202303004,
-                    202303005
-                ]
-            }
+            202303001,
+            202303002,
+            202303003,
+            202303004,
+            202303005
         ],
         "Rank": "Elite",
         "Camp": 2,
@@ -20860,16 +17540,11 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    202303001,
-                    202303002,
-                    202303003,
-                    202303004,
-                    202303005
-                ]
-            }
+            202303001,
+            202303002,
+            202303003,
+            202303004,
+            202303005
         ],
         "Rank": "Elite",
         "Camp": 2,
@@ -20907,16 +17582,11 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    202303001,
-                    202303002,
-                    202303003,
-                    202303004,
-                    202303005
-                ]
-            }
+            202303001,
+            202303002,
+            202303003,
+            202303004,
+            202303005
         ],
         "Rank": "Elite",
         "Camp": 2,
@@ -20954,16 +17624,11 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    202303001,
-                    202303002,
-                    202303003,
-                    202303004,
-                    202303005
-                ]
-            }
+            202303001,
+            202303002,
+            202303003,
+            202303004,
+            202303005
         ],
         "Rank": "Elite",
         "Camp": 2,
@@ -21001,16 +17666,11 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    202303001,
-                    202303002,
-                    202303003,
-                    202303004,
-                    202303005
-                ]
-            }
+            202303001,
+            202303002,
+            202303003,
+            202303004,
+            202303005
         ],
         "Rank": "Elite",
         "Camp": 2,
@@ -21051,16 +17711,11 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    202303001,
-                    202303002,
-                    202303003,
-                    202303004,
-                    202303005
-                ]
-            }
+            202303001,
+            202303002,
+            202303003,
+            202303004,
+            202303005
         ],
         "Rank": "Elite",
         "Camp": 2,
@@ -21101,16 +17756,11 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    202303001,
-                    202303002,
-                    202303003,
-                    202303004,
-                    202303005
-                ]
-            }
+            202303001,
+            202303002,
+            202303003,
+            202303004,
+            202303005
         ],
         "Rank": "Elite",
         "Camp": 2,
@@ -21148,16 +17798,11 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    202303001,
-                    202303002,
-                    202303003,
-                    202303004,
-                    202303005
-                ]
-            }
+            202303001,
+            202303002,
+            202303003,
+            202303004,
+            202303005
         ],
         "Rank": "Elite",
         "Camp": 2,
@@ -21200,34 +17845,14 @@ var _monster_2 = {
         },
         "HPCount": 2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    202401001,
-                    202401002,
-                    202401005,
-                    202401006
-                ]
-            },
-            {
-                "Phase": 2,
-                "Skills": [
-                    202401001,
-                    202401002,
-                    202401003,
-                    202401004,
-                    202401005,
-                    202401006,
-                    202401007,
-                    202401008
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    202401009
-                ]
-            }
+            202401001,
+            202401002,
+            202401003,
+            202401004,
+            202401005,
+            202401006,
+            202401007,
+            202401008
         ],
         "Rank": "LittleBoss",
         "Camp": 2,
@@ -21269,34 +17894,14 @@ var _monster_2 = {
         },
         "HPCount": 2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    202401001,
-                    202401002,
-                    202401005,
-                    202401006
-                ]
-            },
-            {
-                "Phase": 2,
-                "Skills": [
-                    202401001,
-                    202401002,
-                    202401003,
-                    202401004,
-                    202401005,
-                    202401006,
-                    202401007,
-                    202401008
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    202401009
-                ]
-            }
+            202401001,
+            202401002,
+            202401003,
+            202401004,
+            202401005,
+            202401006,
+            202401007,
+            202401008
         ],
         "Rank": "LittleBoss",
         "Camp": 2,
@@ -21342,34 +17947,14 @@ var _monster_2 = {
         },
         "HPCount": 2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    202401001,
-                    202401002,
-                    202401005,
-                    202401006
-                ]
-            },
-            {
-                "Phase": 2,
-                "Skills": [
-                    202401001,
-                    202401002,
-                    202401003,
-                    202401004,
-                    202401005,
-                    202401006,
-                    202401007,
-                    202401008
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    202401009
-                ]
-            }
+            202401001,
+            202401002,
+            202401003,
+            202401004,
+            202401005,
+            202401006,
+            202401007,
+            202401008
         ],
         "Rank": "LittleBoss",
         "Camp": 2,
@@ -21415,34 +18000,14 @@ var _monster_2 = {
         },
         "HPCount": 2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    202401001,
-                    202401002,
-                    202401005,
-                    202401006
-                ]
-            },
-            {
-                "Phase": 2,
-                "Skills": [
-                    202401001,
-                    202401002,
-                    202401003,
-                    202401004,
-                    202401005,
-                    202401006,
-                    202401007,
-                    202401008
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    202401009
-                ]
-            }
+            202401001,
+            202401002,
+            202401003,
+            202401004,
+            202401005,
+            202401006,
+            202401007,
+            202401008
         ],
         "Rank": "LittleBoss",
         "Camp": 2,
@@ -21488,46 +18053,16 @@ var _monster_2 = {
         },
         "HPCount": 3,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    202401205,
-                    202401206,
-                    202401210,
-                    202401211,
-                    202401214
-                ]
-            },
-            {
-                "Phase": 2,
-                "Skills": [
-                    202401205,
-                    202401206,
-                    202401209,
-                    202401212,
-                    202401214
-                ]
-            },
-            {
-                "Phase": 3,
-                "Skills": [
-                    202401205,
-                    202401206,
-                    202401207,
-                    202401208,
-                    202401213,
-                    202401214
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    202401201,
-                    202401202,
-                    202401203,
-                    202401204
-                ]
-            }
+            202401205,
+            202401206,
+            202401207,
+            202401208,
+            202401209,
+            202401210,
+            202401211,
+            202401212,
+            202401213,
+            202401214
         ],
         "Rank": "LittleBoss",
         "Camp": 2,
@@ -21570,25 +18105,14 @@ var _monster_2 = {
             "Confine": 0.5
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    202401401,
-                    202401402,
-                    202401403,
-                    202401404,
-                    202401405,
-                    202401406,
-                    202401407,
-                    202401408
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    202401409
-                ]
-            }
+            202401401,
+            202401402,
+            202401403,
+            202401404,
+            202401405,
+            202401406,
+            202401407,
+            202401408
         ],
         "Rank": "LittleBoss",
         "Camp": 0,
@@ -21628,25 +18152,14 @@ var _monster_2 = {
             "Confine": 0.5
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    202401401,
-                    202401402,
-                    202401403,
-                    202401404,
-                    202401405,
-                    202401406,
-                    202401407,
-                    202401408
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    202401409
-                ]
-            }
+            202401401,
+            202401402,
+            202401403,
+            202401404,
+            202401405,
+            202401406,
+            202401407,
+            202401408
         ],
         "Rank": "LittleBoss",
         "Camp": 0,
@@ -21686,25 +18199,14 @@ var _monster_2 = {
             "Confine": 0.5
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    202401401,
-                    202401402,
-                    202401403,
-                    202401404,
-                    202401405,
-                    202401406,
-                    202401407,
-                    202401408
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    202401409
-                ]
-            }
+            202401401,
+            202401402,
+            202401403,
+            202401404,
+            202401405,
+            202401406,
+            202401407,
+            202401408
         ],
         "Rank": "LittleBoss",
         "Camp": 0,
@@ -21733,14 +18235,9 @@ var _monster_2 = {
             "CTRL": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    202402001,
-                    202402002,
-                    202402003
-                ]
-            }
+            202402001,
+            202402002,
+            202402003
         ],
         "Rank": "LittleBoss",
         "Camp": 2,
@@ -21767,14 +18264,9 @@ var _monster_2 = {
             "CTRL": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    202402001,
-                    202402002,
-                    202402003
-                ]
-            }
+            202402001,
+            202402002,
+            202402003
         ],
         "Rank": "LittleBoss",
         "Camp": 2,
@@ -21801,14 +18293,9 @@ var _monster_2 = {
             "CTRL": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    202402001,
-                    202402002,
-                    202402003
-                ]
-            }
+            202402001,
+            202402002,
+            202402003
         ],
         "Rank": "LittleBoss",
         "Camp": 2,
@@ -21835,14 +18322,9 @@ var _monster_2 = {
             "CTRL": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    202402001,
-                    202402002,
-                    202402003
-                ]
-            }
+            202402001,
+            202402002,
+            202402003
         ],
         "Rank": "LittleBoss",
         "Camp": 2,
@@ -21869,14 +18351,9 @@ var _monster_2 = {
             "CTRL": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    202402001,
-                    202402002,
-                    202402003
-                ]
-            }
+            202402001,
+            202402002,
+            202402003
         ],
         "Rank": "LittleBoss",
         "Camp": 2,
@@ -21906,14 +18383,9 @@ var _monster_2 = {
             "CTRL": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    202402001,
-                    202402002,
-                    202402003
-                ]
-            }
+            202402001,
+            202402002,
+            202402003
         ],
         "Rank": "LittleBoss",
         "Camp": 2,
@@ -21946,12 +18418,7 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.0,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    300101001
-                ]
-            }
+            300101001
         ],
         "Rank": "Minion",
         "Camp": 10,
@@ -21990,12 +18457,7 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.0,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    300101001
-                ]
-            }
+            300101001
         ],
         "Rank": "Minion",
         "Camp": 10,
@@ -22034,12 +18496,7 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.0,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    300101001
-                ]
-            }
+            300101001
         ],
         "Rank": "Minion",
         "Camp": 10,
@@ -22078,12 +18535,7 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.0,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    300101001
-                ]
-            }
+            300101001
         ],
         "Rank": "Minion",
         "Camp": 10,
@@ -22119,12 +18571,7 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.0,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    300102001
-                ]
-            }
+            300102001
         ],
         "Rank": "Minion",
         "Camp": 10,
@@ -22157,12 +18604,7 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.0,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    300102001
-                ]
-            }
+            300102001
         ],
         "Rank": "Minion",
         "Camp": 10,
@@ -22195,12 +18637,7 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.0,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    300102001
-                ]
-            }
+            300102001
         ],
         "Rank": "Minion",
         "Camp": 10,
@@ -22233,12 +18670,7 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.0,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    300102001
-                ]
-            }
+            300102001
         ],
         "Rank": "Minion",
         "Camp": 10,
@@ -22277,15 +18709,10 @@ var _monster_2 = {
             "CTRL": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    300201001,
-                    300201002,
-                    300201003,
-                    300201004
-                ]
-            }
+            300201001,
+            300201002,
+            300201003,
+            300201004
         ],
         "Rank": "MinionLv2",
         "Camp": 10,
@@ -22328,15 +18755,10 @@ var _monster_2 = {
             "CTRL": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    300201001,
-                    300201002,
-                    300201003,
-                    300201004
-                ]
-            }
+            300201001,
+            300201002,
+            300201003,
+            300201004
         ],
         "Rank": "MinionLv2",
         "Camp": 10,
@@ -22373,15 +18795,10 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    300201001,
-                    300201002,
-                    300201003,
-                    300201004
-                ]
-            }
+            300201001,
+            300201002,
+            300201003,
+            300201004
         ],
         "Rank": "MinionLv2",
         "Camp": 10,
@@ -22418,15 +18835,10 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    300201001,
-                    300201002,
-                    300201003,
-                    300201004
-                ]
-            }
+            300201001,
+            300201002,
+            300201003,
+            300201004
         ],
         "Rank": "MinionLv2",
         "Camp": 10,
@@ -22463,14 +18875,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    300203001,
-                    300203002,
-                    300203003
-                ]
-            }
+            300203001,
+            300203002,
+            300203003
         ],
         "Rank": "MinionLv2",
         "Camp": 10,
@@ -22506,14 +18913,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    300203001,
-                    300203002,
-                    300203003
-                ]
-            }
+            300203001,
+            300203002,
+            300203003
         ],
         "Rank": "MinionLv2",
         "Camp": 10,
@@ -22552,14 +18954,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    300203001,
-                    300203002,
-                    300203003
-                ]
-            }
+            300203001,
+            300203002,
+            300203003
         ],
         "Rank": "MinionLv2",
         "Camp": 10,
@@ -22595,14 +18992,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    300203001,
-                    300203002,
-                    300203003
-                ]
-            }
+            300203001,
+            300203002,
+            300203003
         ],
         "Rank": "MinionLv2",
         "Camp": 10,
@@ -22638,14 +19030,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    300203001,
-                    300203002,
-                    300203003
-                ]
-            }
+            300203001,
+            300203002,
+            300203003
         ],
         "Rank": "MinionLv2",
         "Camp": 10,
@@ -22681,14 +19068,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    300203001,
-                    300203002,
-                    300203003
-                ]
-            }
+            300203001,
+            300203002,
+            300203003
         ],
         "Rank": "MinionLv2",
         "Camp": 10,
@@ -22724,14 +19106,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    300204001,
-                    300204002,
-                    300204003
-                ]
-            }
+            300204001,
+            300204002,
+            300204003
         ],
         "Rank": "MinionLv2",
         "Camp": 10,
@@ -22757,14 +19134,9 @@ var _monster_2 = {
         "RESBase": {},
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    300205001,
-                    300205002,
-                    300205003
-                ]
-            }
+            300205001,
+            300205002,
+            300205003
         ],
         "Rank": "MinionLv2",
         "Camp": 7,
@@ -22797,18 +19169,13 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    300301001,
-                    300301002,
-                    300301003,
-                    300301004,
-                    300301005,
-                    300301006,
-                    300301007
-                ]
-            }
+            300301001,
+            300301002,
+            300301003,
+            300301004,
+            300301005,
+            300301006,
+            300301007
         ],
         "Rank": "Elite",
         "Camp": 10,
@@ -22848,18 +19215,13 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    300301001,
-                    300301002,
-                    300301003,
-                    300301004,
-                    300301005,
-                    300301006,
-                    300301007
-                ]
-            }
+            300301001,
+            300301002,
+            300301003,
+            300301004,
+            300301005,
+            300301006,
+            300301007
         ],
         "Rank": "Elite",
         "Camp": 10,
@@ -22899,18 +19261,13 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    300301001,
-                    300301002,
-                    300301003,
-                    300301004,
-                    300301005,
-                    300301006,
-                    300301007
-                ]
-            }
+            300301001,
+            300301002,
+            300301003,
+            300301004,
+            300301005,
+            300301006,
+            300301007
         ],
         "Rank": "Elite",
         "Camp": 10,
@@ -22950,18 +19307,13 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    300301001,
-                    300301002,
-                    300301003,
-                    300301004,
-                    300301005,
-                    300301006,
-                    300301007
-                ]
-            }
+            300301001,
+            300301002,
+            300301003,
+            300301004,
+            300301005,
+            300301006,
+            300301007
         ],
         "Rank": "Elite",
         "Camp": 10,
@@ -22993,18 +19345,13 @@ var _monster_2 = {
         "RESBase": {},
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    300301101,
-                    300301102,
-                    300301103,
-                    300301104,
-                    300301105,
-                    300301106,
-                    300301107
-                ]
-            }
+            300301101,
+            300301102,
+            300301103,
+            300301104,
+            300301105,
+            300301106,
+            300301107
         ],
         "Rank": "Elite",
         "Camp": 0,
@@ -23040,15 +19387,10 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    300302001,
-                    300302002,
-                    300302003,
-                    300302004
-                ]
-            }
+            300302001,
+            300302002,
+            300302003,
+            300302004
         ],
         "Rank": "Elite",
         "Camp": 10,
@@ -23085,15 +19427,10 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    300302001,
-                    300302002,
-                    300302003,
-                    300302004
-                ]
-            }
+            300302001,
+            300302002,
+            300302003,
+            300302004
         ],
         "Rank": "Elite",
         "Camp": 10,
@@ -23129,15 +19466,10 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    300302001,
-                    300302002,
-                    300302003,
-                    300302004
-                ]
-            }
+            300302001,
+            300302002,
+            300302003,
+            300302004
         ],
         "Rank": "Elite",
         "Camp": 10,
@@ -23170,23 +19502,10 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    300303001,
-                    300303002,
-                    300303003,
-                    300303004
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    300303005,
-                    300303006,
-                    300303007
-                ]
-            }
+            300303001,
+            300303002,
+            300303003,
+            300303004
         ],
         "Rank": "Elite",
         "Camp": 10,
@@ -23221,23 +19540,10 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    300305001,
-                    300305002,
-                    300305004,
-                    300305005
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    300305003,
-                    300305006,
-                    300305007
-                ]
-            }
+            300305001,
+            300305002,
+            300305004,
+            300305005
         ],
         "Rank": "Elite",
         "Camp": 10,
@@ -23261,22 +19567,11 @@ var _monster_2 = {
         "StatusRESBase": 0.2,
         "HPCount": 2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    300401001,
-                    300401002
-                ]
-            },
-            {
-                "Phase": 2,
-                "Skills": [
-                    300401001,
-                    300401003,
-                    300401004,
-                    300401005
-                ]
-            }
+            300401001,
+            300401002,
+            300401003,
+            300401004,
+            300401005
         ],
         "Rank": "LittleBoss",
         "Camp": 10,
@@ -23308,18 +19603,7 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    301201001
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    301201002
-                ]
-            }
+            301201001
         ],
         "Rank": "MinionLv2",
         "Camp": 11,
@@ -23351,13 +19635,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    301202001,
-                    301202002
-                ]
-            }
+            301202001,
+            301202002
         ],
         "Rank": "MinionLv2",
         "Camp": 11,
@@ -23396,16 +19675,11 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    301301001,
-                    301301002,
-                    301301003,
-                    301301004,
-                    301301005
-                ]
-            }
+            301301001,
+            301301002,
+            301301003,
+            301301004,
+            301301005
         ],
         "Rank": "Elite",
         "Camp": 11,
@@ -23445,34 +19719,14 @@ var _monster_2 = {
         },
         "HPCount": 2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    301402001,
-                    301402002,
-                    301402003,
-                    301402004,
-                    301402005,
-                    301402009
-                ]
-            },
-            {
-                "Phase": 2,
-                "Skills": [
-                    301402001,
-                    301402002,
-                    301402003,
-                    301402006,
-                    301402007,
-                    301402009
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    301402008
-                ]
-            }
+            301402001,
+            301402002,
+            301402003,
+            301402004,
+            301402005,
+            301402006,
+            301402007,
+            301402009
         ],
         "Rank": "LittleBoss",
         "Camp": 11,
@@ -23516,34 +19770,14 @@ var _monster_2 = {
         },
         "HPCount": 2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    301402001,
-                    301402002,
-                    301402003,
-                    301402004,
-                    301402005,
-                    301402009
-                ]
-            },
-            {
-                "Phase": 2,
-                "Skills": [
-                    301402001,
-                    301402002,
-                    301402003,
-                    301402006,
-                    301402007,
-                    301402009
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    301402008
-                ]
-            }
+            301402001,
+            301402002,
+            301402003,
+            301402004,
+            301402005,
+            301402006,
+            301402007,
+            301402009
         ],
         "Rank": "LittleBoss",
         "Camp": 11,
@@ -23587,34 +19821,14 @@ var _monster_2 = {
         },
         "HPCount": 2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    301402001,
-                    301402002,
-                    301402003,
-                    301402004,
-                    301402005,
-                    301402009
-                ]
-            },
-            {
-                "Phase": 2,
-                "Skills": [
-                    301402001,
-                    301402002,
-                    301402003,
-                    301402006,
-                    301402007,
-                    301402009
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    301402008
-                ]
-            }
+            301402001,
+            301402002,
+            301402003,
+            301402004,
+            301402005,
+            301402006,
+            301402007,
+            301402009
         ],
         "Rank": "LittleBoss",
         "Camp": 11,
@@ -23662,34 +19876,14 @@ var _monster_2 = {
         },
         "HPCount": 2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    301402001,
-                    301402002,
-                    301402003,
-                    301402004,
-                    301402005,
-                    301402009
-                ]
-            },
-            {
-                "Phase": 2,
-                "Skills": [
-                    301402001,
-                    301402002,
-                    301402003,
-                    301402006,
-                    301402007,
-                    301402009
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    301402008
-                ]
-            }
+            301402001,
+            301402002,
+            301402003,
+            301402004,
+            301402005,
+            301402006,
+            301402007,
+            301402009
         ],
         "Rank": "LittleBoss",
         "Camp": 11,
@@ -23733,34 +19927,14 @@ var _monster_2 = {
         },
         "HPCount": 2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    301402001,
-                    301402002,
-                    301402003,
-                    301402004,
-                    301402005,
-                    301402009
-                ]
-            },
-            {
-                "Phase": 2,
-                "Skills": [
-                    301402001,
-                    301402002,
-                    301402003,
-                    301402006,
-                    301402007,
-                    301402009
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    301402008
-                ]
-            }
+            301402001,
+            301402002,
+            301402003,
+            301402004,
+            301402005,
+            301402006,
+            301402007,
+            301402009
         ],
         "Rank": "LittleBoss",
         "Camp": 11,
@@ -23808,47 +19982,14 @@ var _monster_2 = {
         },
         "HPCount": 3,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    301402201,
-                    301402202,
-                    301402203,
-                    301402204,
-                    301402205,
-                    301402209
-                ]
-            },
-            {
-                "Phase": 2,
-                "Skills": [
-                    301402201,
-                    301402202,
-                    301402203,
-                    301402206,
-                    301402207,
-                    301402209
-                ]
-            },
-            {
-                "Phase": 3,
-                "Skills": [
-                    301402201,
-                    301402202,
-                    301402203,
-                    301402204,
-                    301402205,
-                    301402206,
-                    301402207,
-                    301402209
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    301402208
-                ]
-            }
+            301402201,
+            301402202,
+            301402203,
+            301402204,
+            301402205,
+            301402206,
+            301402207,
+            301402209
         ],
         "Rank": "LittleBoss",
         "Camp": 0,
@@ -23881,13 +20022,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.3,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    302102001,
-                    302102002
-                ]
-            }
+            302102001,
+            302102002
         ],
         "Rank": "Minion",
         "Camp": 0,
@@ -23923,13 +20059,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.3,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    302103001,
-                    302103002
-                ]
-            }
+            302103001,
+            302103002
         ],
         "Rank": "Minion",
         "Camp": 0,
@@ -23962,13 +20093,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.3,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    302104001,
-                    302104002
-                ]
-            }
+            302104001,
+            302104002
         ],
         "Rank": "Minion",
         "Camp": 0,
@@ -24008,32 +20134,11 @@ var _monster_2 = {
         },
         "HPCount": 2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    302401001,
-                    302401002,
-                    302401003,
-                    302401004,
-                    302401005
-                ]
-            },
-            {
-                "Phase": 2,
-                "Skills": [
-                    302401001,
-                    302401002,
-                    302401003,
-                    302401004,
-                    302401005
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    302401007
-                ]
-            }
+            302401001,
+            302401002,
+            302401003,
+            302401004,
+            302401005
         ],
         "Rank": "LittleBoss",
         "Camp": 7,
@@ -24073,32 +20178,11 @@ var _monster_2 = {
         },
         "HPCount": 2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    302401001,
-                    302401002,
-                    302401003,
-                    302401004,
-                    302401005
-                ]
-            },
-            {
-                "Phase": 2,
-                "Skills": [
-                    302401001,
-                    302401002,
-                    302401003,
-                    302401004,
-                    302401005
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    302401007
-                ]
-            }
+            302401001,
+            302401002,
+            302401003,
+            302401004,
+            302401005
         ],
         "Rank": "LittleBoss",
         "Camp": 7,
@@ -24138,32 +20222,11 @@ var _monster_2 = {
         },
         "HPCount": 2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    302401001,
-                    302401002,
-                    302401003,
-                    302401004,
-                    302401005
-                ]
-            },
-            {
-                "Phase": 2,
-                "Skills": [
-                    302401001,
-                    302401002,
-                    302401003,
-                    302401004,
-                    302401005
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    302401007
-                ]
-            }
+            302401001,
+            302401002,
+            302401003,
+            302401004,
+            302401005
         ],
         "Rank": "LittleBoss",
         "Camp": 7,
@@ -24203,32 +20266,11 @@ var _monster_2 = {
         },
         "HPCount": 2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    302401001,
-                    302401002,
-                    302401003,
-                    302401004,
-                    302401005
-                ]
-            },
-            {
-                "Phase": 2,
-                "Skills": [
-                    302401001,
-                    302401002,
-                    302401003,
-                    302401004,
-                    302401005
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    302401007
-                ]
-            }
+            302401001,
+            302401002,
+            302401003,
+            302401004,
+            302401005
         ],
         "Rank": "LittleBoss",
         "Camp": 7,
@@ -24272,32 +20314,11 @@ var _monster_2 = {
         },
         "HPCount": 2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    302401001,
-                    302401002,
-                    302401003,
-                    302401004,
-                    302401005
-                ]
-            },
-            {
-                "Phase": 2,
-                "Skills": [
-                    302401001,
-                    302401002,
-                    302401003,
-                    302401004,
-                    302401005
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    302401007
-                ]
-            }
+            302401001,
+            302401002,
+            302401003,
+            302401004,
+            302401005
         ],
         "Rank": "LittleBoss",
         "Camp": 7,
@@ -24341,32 +20362,11 @@ var _monster_2 = {
         },
         "HPCount": 2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    302401001,
-                    302401002,
-                    302401003,
-                    302401004,
-                    302401005
-                ]
-            },
-            {
-                "Phase": 2,
-                "Skills": [
-                    302401001,
-                    302401002,
-                    302401003,
-                    302401004,
-                    302401005
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    302401007
-                ]
-            }
+            302401001,
+            302401002,
+            302401003,
+            302401004,
+            302401005
         ],
         "Rank": "LittleBoss",
         "Camp": 7,
@@ -24410,43 +20410,14 @@ var _monster_2 = {
         },
         "HPCount": 3,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    302401101,
-                    302401102,
-                    302401103,
-                    302401104
-                ]
-            },
-            {
-                "Phase": 2,
-                "Skills": [
-                    302401101,
-                    302401102,
-                    302401103,
-                    302401104,
-                    302401105,
-                    302401110
-                ]
-            },
-            {
-                "Phase": 3,
-                "Skills": [
-                    302401101,
-                    302401102,
-                    302401105,
-                    302401106,
-                    302401108,
-                    302401110
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    302401107
-                ]
-            }
+            302401101,
+            302401102,
+            302401103,
+            302401104,
+            302401105,
+            302401106,
+            302401108,
+            302401110
         ],
         "Rank": "LittleBoss",
         "Camp": 0,
@@ -24482,22 +20453,11 @@ var _monster_2 = {
             "CTRL": 0.5
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    302401201,
-                    302401202,
-                    302401203,
-                    302401204,
-                    302401205
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    302401207
-                ]
-            }
+            302401201,
+            302401202,
+            302401203,
+            302401204,
+            302401205
         ],
         "Rank": "LittleBoss",
         "Camp": 0,
@@ -24536,22 +20496,11 @@ var _monster_2 = {
             "CTRL": 0.5
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    302401201,
-                    302401202,
-                    302401203,
-                    302401204,
-                    302401205
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    302401207
-                ]
-            }
+            302401201,
+            302401202,
+            302401203,
+            302401204,
+            302401205
         ],
         "Rank": "LittleBoss",
         "Camp": 0,
@@ -24586,18 +20535,13 @@ var _monster_2 = {
             "CTRL": 0.5
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    302402001,
-                    302402002,
-                    302402003,
-                    302402004,
-                    302402005,
-                    302402006,
-                    302402007
-                ]
-            }
+            302402001,
+            302402002,
+            302402003,
+            302402004,
+            302402005,
+            302402006,
+            302402007
         ],
         "Rank": "LittleBoss",
         "Camp": 5,
@@ -24639,18 +20583,13 @@ var _monster_2 = {
             "CTRL": 0.5
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    302402001,
-                    302402002,
-                    302402003,
-                    302402004,
-                    302402005,
-                    302402006,
-                    302402007
-                ]
-            }
+            302402001,
+            302402002,
+            302402003,
+            302402004,
+            302402005,
+            302402006,
+            302402007
         ],
         "Rank": "LittleBoss",
         "Camp": 5,
@@ -24697,30 +20636,13 @@ var _monster_2 = {
         },
         "HPCount": 2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    302402201,
-                    302402202,
-                    302402203,
-                    302402204,
-                    302402205,
-                    302402206,
-                    302402207
-                ]
-            },
-            {
-                "Phase": 2,
-                "Skills": [
-                    302402201,
-                    302402202,
-                    302402203,
-                    302402204,
-                    302402205,
-                    302402206,
-                    302402207
-                ]
-            }
+            302402201,
+            302402202,
+            302402203,
+            302402204,
+            302402205,
+            302402206,
+            302402207
         ],
         "Rank": "LittleBoss",
         "Camp": 0,
@@ -24755,12 +20677,7 @@ var _monster_2 = {
             "Burn": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800101001
-                ]
-            }
+            800101001
         ],
         "Rank": "Minion",
         "Camp": 3,
@@ -24799,12 +20716,7 @@ var _monster_2 = {
             "Burn": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800101001
-                ]
-            }
+            800101001
         ],
         "Rank": "Minion",
         "Camp": 3,
@@ -24840,12 +20752,7 @@ var _monster_2 = {
             "Burn": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800101001
-                ]
-            }
+            800101001
         ],
         "Rank": "Minion",
         "Camp": 3,
@@ -24884,12 +20791,7 @@ var _monster_2 = {
             "Burn": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800101001
-                ]
-            }
+            800101001
         ],
         "Rank": "Minion",
         "Camp": 3,
@@ -24928,12 +20830,7 @@ var _monster_2 = {
             "Burn": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800101001
-                ]
-            }
+            800101001
         ],
         "Rank": "Minion",
         "Camp": 3,
@@ -24972,12 +20869,7 @@ var _monster_2 = {
             "Burn": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800101001
-                ]
-            }
+            800101001
         ],
         "Rank": "Minion",
         "Camp": 3,
@@ -25016,12 +20908,7 @@ var _monster_2 = {
             "Burn": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800101001
-                ]
-            }
+            800101001
         ],
         "Rank": "Minion",
         "Camp": 3,
@@ -25057,12 +20944,7 @@ var _monster_2 = {
             "Burn": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800101001
-                ]
-            }
+            800101001
         ],
         "Rank": "Minion",
         "Camp": 3,
@@ -25098,12 +20980,7 @@ var _monster_2 = {
             "Burn": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800101001
-                ]
-            }
+            800101001
         ],
         "Rank": "Minion",
         "Camp": 3,
@@ -25139,12 +21016,7 @@ var _monster_2 = {
             "Burn": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800101001
-                ]
-            }
+            800101001
         ],
         "Rank": "Minion",
         "Camp": 3,
@@ -25180,12 +21052,7 @@ var _monster_2 = {
             "Burn": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800101001
-                ]
-            }
+            800101001
         ],
         "Rank": "Minion",
         "Camp": 3,
@@ -25221,12 +21088,7 @@ var _monster_2 = {
             "Burn": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800101001
-                ]
-            }
+            800101001
         ],
         "Rank": "Minion",
         "Camp": 3,
@@ -25262,12 +21124,7 @@ var _monster_2 = {
             "Burn": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800101001
-                ]
-            }
+            800101001
         ],
         "Rank": "Minion",
         "Camp": 3,
@@ -25306,12 +21163,7 @@ var _monster_2 = {
             "Burn": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800101001
-                ]
-            }
+            800101001
         ],
         "Rank": "Minion",
         "Camp": 3,
@@ -25347,12 +21199,7 @@ var _monster_2 = {
             "Burn": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800101001
-                ]
-            }
+            800101001
         ],
         "Rank": "Minion",
         "Camp": 3,
@@ -25388,12 +21235,7 @@ var _monster_2 = {
             "Burn": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800101001
-                ]
-            }
+            800101001
         ],
         "Rank": "Minion",
         "Camp": 3,
@@ -25429,12 +21271,7 @@ var _monster_2 = {
             "Burn": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800101001
-                ]
-            }
+            800101001
         ],
         "Rank": "Minion",
         "Camp": 3,
@@ -25470,12 +21307,7 @@ var _monster_2 = {
             "Burn": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800101001
-                ]
-            }
+            800101001
         ],
         "Rank": "Minion",
         "Camp": 3,
@@ -25511,12 +21343,7 @@ var _monster_2 = {
             "Frozen": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800102001
-                ]
-            }
+            800102001
         ],
         "Rank": "Minion",
         "Camp": 3,
@@ -25555,12 +21382,7 @@ var _monster_2 = {
             "Frozen": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800102001
-                ]
-            }
+            800102001
         ],
         "Rank": "Minion",
         "Camp": 3,
@@ -25599,12 +21421,7 @@ var _monster_2 = {
             "Frozen": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800102001
-                ]
-            }
+            800102001
         ],
         "Rank": "Minion",
         "Camp": 3,
@@ -25640,12 +21457,7 @@ var _monster_2 = {
             "Frozen": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800102001
-                ]
-            }
+            800102001
         ],
         "Rank": "Minion",
         "Camp": 3,
@@ -25684,12 +21496,7 @@ var _monster_2 = {
             "Frozen": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800102001
-                ]
-            }
+            800102001
         ],
         "Rank": "Minion",
         "Camp": 3,
@@ -25728,12 +21535,7 @@ var _monster_2 = {
             "Frozen": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800102001
-                ]
-            }
+            800102001
         ],
         "Rank": "Minion",
         "Camp": 3,
@@ -25769,12 +21571,7 @@ var _monster_2 = {
             "Frozen": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800102001
-                ]
-            }
+            800102001
         ],
         "Rank": "Minion",
         "Camp": 3,
@@ -25813,12 +21610,7 @@ var _monster_2 = {
             "Frozen": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800102001
-                ]
-            }
+            800102001
         ],
         "Rank": "Minion",
         "Camp": 3,
@@ -25857,12 +21649,7 @@ var _monster_2 = {
             "Frozen": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800102001
-                ]
-            }
+            800102001
         ],
         "Rank": "Minion",
         "Camp": 3,
@@ -25898,12 +21685,7 @@ var _monster_2 = {
             "Frozen": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800102001
-                ]
-            }
+            800102001
         ],
         "Rank": "Minion",
         "Camp": 3,
@@ -25939,12 +21721,7 @@ var _monster_2 = {
             "Frozen": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800102001
-                ]
-            }
+            800102001
         ],
         "Rank": "Minion",
         "Camp": 3,
@@ -25983,12 +21760,7 @@ var _monster_2 = {
             "Frozen": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800102001
-                ]
-            }
+            800102001
         ],
         "Rank": "Minion",
         "Camp": 3,
@@ -26024,12 +21796,7 @@ var _monster_2 = {
             "Frozen": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800102001
-                ]
-            }
+            800102001
         ],
         "Rank": "Minion",
         "Camp": 3,
@@ -26065,12 +21832,7 @@ var _monster_2 = {
             "Frozen": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800102001
-                ]
-            }
+            800102001
         ],
         "Rank": "Minion",
         "Camp": 3,
@@ -26106,12 +21868,7 @@ var _monster_2 = {
             "Frozen": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800102001
-                ]
-            }
+            800102001
         ],
         "Rank": "Minion",
         "Camp": 3,
@@ -26147,12 +21904,7 @@ var _monster_2 = {
             "Frozen": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800102001
-                ]
-            }
+            800102001
         ],
         "Rank": "Minion",
         "Camp": 3,
@@ -26188,14 +21940,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.0,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800103001,
-                    800103002,
-                    800103003
-                ]
-            }
+            800103001,
+            800103002,
+            800103003
         ],
         "Rank": "Minion",
         "Camp": 3,
@@ -26234,14 +21981,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.0,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800103001,
-                    800103002,
-                    800103003
-                ]
-            }
+            800103001,
+            800103002,
+            800103003
         ],
         "Rank": "Minion",
         "Camp": 3,
@@ -26277,14 +22019,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.0,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800103001,
-                    800103002,
-                    800103003
-                ]
-            }
+            800103001,
+            800103002,
+            800103003
         ],
         "Rank": "Minion",
         "Camp": 3,
@@ -26320,14 +22057,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.0,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800103001,
-                    800103002,
-                    800103003
-                ]
-            }
+            800103001,
+            800103002,
+            800103003
         ],
         "Rank": "Minion",
         "Camp": 3,
@@ -26363,14 +22095,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.0,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800103001,
-                    800103002,
-                    800103003
-                ]
-            }
+            800103001,
+            800103002,
+            800103003
         ],
         "Rank": "Minion",
         "Camp": 3,
@@ -26406,14 +22133,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.0,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800103001,
-                    800103002,
-                    800103003
-                ]
-            }
+            800103001,
+            800103002,
+            800103003
         ],
         "Rank": "Minion",
         "Camp": 3,
@@ -26449,14 +22171,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.0,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800103001,
-                    800103002,
-                    800103003
-                ]
-            }
+            800103001,
+            800103002,
+            800103003
         ],
         "Rank": "Minion",
         "Camp": 3,
@@ -26492,14 +22209,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.0,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800103001,
-                    800103002,
-                    800103003
-                ]
-            }
+            800103001,
+            800103002,
+            800103003
         ],
         "Rank": "Minion",
         "Camp": 3,
@@ -26541,12 +22253,7 @@ var _monster_2 = {
             "Shock": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800104001
-                ]
-            }
+            800104001
         ],
         "Rank": "Minion",
         "Camp": 3,
@@ -26588,12 +22295,7 @@ var _monster_2 = {
             "Shock": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800104001
-                ]
-            }
+            800104001
         ],
         "Rank": "Minion",
         "Camp": 3,
@@ -26632,12 +22334,7 @@ var _monster_2 = {
             "Shock": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800104001
-                ]
-            }
+            800104001
         ],
         "Rank": "Minion",
         "Camp": 3,
@@ -26679,12 +22376,7 @@ var _monster_2 = {
             "Wind": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800105001
-                ]
-            }
+            800105001
         ],
         "Rank": "Minion",
         "Camp": 3,
@@ -26726,12 +22418,7 @@ var _monster_2 = {
             "Wind": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800105001
-                ]
-            }
+            800105001
         ],
         "Rank": "Minion",
         "Camp": 3,
@@ -26770,12 +22457,7 @@ var _monster_2 = {
             "Wind": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800105001
-                ]
-            }
+            800105001
         ],
         "Rank": "Minion",
         "Camp": 3,
@@ -26817,12 +22499,7 @@ var _monster_2 = {
             "Wind": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800105001
-                ]
-            }
+            800105001
         ],
         "Rank": "Minion",
         "Camp": 3,
@@ -26864,12 +22541,7 @@ var _monster_2 = {
             "Wind": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800105001
-                ]
-            }
+            800105001
         ],
         "Rank": "Minion",
         "Camp": 3,
@@ -26905,20 +22577,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800201001,
-                    800201002,
-                    800201003
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    800201004
-                ]
-            }
+            800201001,
+            800201002,
+            800201003
         ],
         "Rank": "MinionLv2",
         "Camp": 3,
@@ -26954,20 +22615,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800201001,
-                    800201002,
-                    800201003
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    800201004
-                ]
-            }
+            800201001,
+            800201002,
+            800201003
         ],
         "Rank": "MinionLv2",
         "Camp": 3,
@@ -27005,20 +22655,9 @@ var _monster_2 = {
         "RESBase": {},
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800201001,
-                    800201002,
-                    800201003
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    800201004
-                ]
-            }
+            800201001,
+            800201002,
+            800201003
         ],
         "Rank": "MinionLv2",
         "Camp": 3,
@@ -27056,20 +22695,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800201001,
-                    800201002,
-                    800201003
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    800201004
-                ]
-            }
+            800201001,
+            800201002,
+            800201003
         ],
         "Rank": "MinionLv2",
         "Camp": 3,
@@ -27108,20 +22736,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800201001,
-                    800201002,
-                    800201003
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    800201004
-                ]
-            }
+            800201001,
+            800201002,
+            800201003
         ],
         "Rank": "MinionLv2",
         "Camp": 3,
@@ -27157,20 +22774,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800201001,
-                    800201002,
-                    800201003
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    800201004
-                ]
-            }
+            800201001,
+            800201002,
+            800201003
         ],
         "Rank": "MinionLv2",
         "Camp": 3,
@@ -27206,20 +22812,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800201001,
-                    800201002,
-                    800201003
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    800201004
-                ]
-            }
+            800201001,
+            800201002,
+            800201003
         ],
         "Rank": "MinionLv2",
         "Camp": 3,
@@ -27255,20 +22850,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800201001,
-                    800201002,
-                    800201003
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    800201004
-                ]
-            }
+            800201001,
+            800201002,
+            800201003
         ],
         "Rank": "MinionLv2",
         "Camp": 3,
@@ -27307,20 +22891,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800201001,
-                    800201002,
-                    800201003
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    800201004
-                ]
-            }
+            800201001,
+            800201002,
+            800201003
         ],
         "Rank": "MinionLv2",
         "Camp": 3,
@@ -27359,20 +22932,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800201001,
-                    800201002,
-                    800201003
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    800201004
-                ]
-            }
+            800201001,
+            800201002,
+            800201003
         ],
         "Rank": "MinionLv2",
         "Camp": 3,
@@ -27408,20 +22970,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800201001,
-                    800201002,
-                    800201003
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    800201004
-                ]
-            }
+            800201001,
+            800201002,
+            800201003
         ],
         "Rank": "MinionLv2",
         "Camp": 3,
@@ -27457,20 +23008,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800201001,
-                    800201002,
-                    800201003
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    800201004
-                ]
-            }
+            800201001,
+            800201002,
+            800201003
         ],
         "Rank": "MinionLv2",
         "Camp": 3,
@@ -27509,14 +23049,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.0,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800204001,
-                    800204002,
-                    800204003
-                ]
-            }
+            800204001,
+            800204002,
+            800204003
         ],
         "Rank": "MinionLv2",
         "Camp": 7,
@@ -27552,14 +23087,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.0,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800204001,
-                    800204002,
-                    800204003
-                ]
-            }
+            800204001,
+            800204002,
+            800204003
         ],
         "Rank": "MinionLv2",
         "Camp": 7,
@@ -27592,14 +23122,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.0,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800204001,
-                    800204002,
-                    800204003
-                ]
-            }
+            800204001,
+            800204002,
+            800204003
         ],
         "Rank": "MinionLv2",
         "Camp": 7,
@@ -27632,14 +23157,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.0,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800204001,
-                    800204002,
-                    800204003
-                ]
-            }
+            800204001,
+            800204002,
+            800204003
         ],
         "Rank": "MinionLv2",
         "Camp": 7,
@@ -27675,14 +23195,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.0,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800205001,
-                    800205002,
-                    800205003
-                ]
-            }
+            800205001,
+            800205002,
+            800205003
         ],
         "Rank": "MinionLv2",
         "Camp": 4,
@@ -27719,14 +23234,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.0,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800205001,
-                    800205002,
-                    800205003
-                ]
-            }
+            800205001,
+            800205002,
+            800205003
         ],
         "Rank": "MinionLv2",
         "Camp": 4,
@@ -27762,14 +23272,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.0,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800205001,
-                    800205002,
-                    800205003
-                ]
-            }
+            800205001,
+            800205002,
+            800205003
         ],
         "Rank": "MinionLv2",
         "Camp": 4,
@@ -27805,14 +23310,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.0,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800205001,
-                    800205002,
-                    800205003
-                ]
-            }
+            800205001,
+            800205002,
+            800205003
         ],
         "Rank": "MinionLv2",
         "Camp": 4,
@@ -27848,14 +23348,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.0,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800205001,
-                    800205002,
-                    800205003
-                ]
-            }
+            800205001,
+            800205002,
+            800205003
         ],
         "Rank": "MinionLv2",
         "Camp": 4,
@@ -27891,14 +23386,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.0,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800205001,
-                    800205002,
-                    800205003
-                ]
-            }
+            800205001,
+            800205002,
+            800205003
         ],
         "Rank": "MinionLv2",
         "Camp": 4,
@@ -27934,14 +23424,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.0,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800205001,
-                    800205002,
-                    800205003
-                ]
-            }
+            800205001,
+            800205002,
+            800205003
         ],
         "Rank": "MinionLv2",
         "Camp": 4,
@@ -27977,14 +23462,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.0,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800205001,
-                    800205002,
-                    800205003
-                ]
-            }
+            800205001,
+            800205002,
+            800205003
         ],
         "Rank": "MinionLv2",
         "Camp": 4,
@@ -28020,14 +23500,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.0,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800205001,
-                    800205002,
-                    800205003
-                ]
-            }
+            800205001,
+            800205002,
+            800205003
         ],
         "Rank": "MinionLv2",
         "Camp": 4,
@@ -28063,14 +23538,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.0,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800205001,
-                    800205002,
-                    800205003
-                ]
-            }
+            800205001,
+            800205002,
+            800205003
         ],
         "Rank": "MinionLv2",
         "Camp": 4,
@@ -28106,14 +23576,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.0,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800205001,
-                    800205002,
-                    800205003
-                ]
-            }
+            800205001,
+            800205002,
+            800205003
         ],
         "Rank": "MinionLv2",
         "Camp": 4,
@@ -28149,14 +23614,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.0,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800205001,
-                    800205002,
-                    800205003
-                ]
-            }
+            800205001,
+            800205002,
+            800205003
         ],
         "Rank": "MinionLv2",
         "Camp": 4,
@@ -28192,14 +23652,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.0,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800205001,
-                    800205002,
-                    800205003
-                ]
-            }
+            800205001,
+            800205002,
+            800205003
         ],
         "Rank": "MinionLv2",
         "Camp": 4,
@@ -28235,14 +23690,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.0,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800205001,
-                    800205002,
-                    800205003
-                ]
-            }
+            800205001,
+            800205002,
+            800205003
         ],
         "Rank": "MinionLv2",
         "Camp": 4,
@@ -28278,14 +23728,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.0,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800205001,
-                    800205002,
-                    800205003
-                ]
-            }
+            800205001,
+            800205002,
+            800205003
         ],
         "Rank": "MinionLv2",
         "Camp": 4,
@@ -28321,14 +23766,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.0,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800205001,
-                    800205002,
-                    800205003
-                ]
-            }
+            800205001,
+            800205002,
+            800205003
         ],
         "Rank": "MinionLv2",
         "Camp": 4,
@@ -28364,14 +23804,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.0,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800205001,
-                    800205002,
-                    800205003
-                ]
-            }
+            800205001,
+            800205002,
+            800205003
         ],
         "Rank": "MinionLv2",
         "Camp": 4,
@@ -28407,14 +23842,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.0,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800205001,
-                    800205002,
-                    800205003
-                ]
-            }
+            800205001,
+            800205002,
+            800205003
         ],
         "Rank": "MinionLv2",
         "Camp": 4,
@@ -28450,14 +23880,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.0,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800205001,
-                    800205002,
-                    800205003
-                ]
-            }
+            800205001,
+            800205002,
+            800205003
         ],
         "Rank": "MinionLv2",
         "Camp": 4,
@@ -28493,14 +23918,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.0,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800205001,
-                    800205002,
-                    800205003
-                ]
-            }
+            800205001,
+            800205002,
+            800205003
         ],
         "Rank": "MinionLv2",
         "Camp": 4,
@@ -28536,14 +23956,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.0,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800205001,
-                    800205002,
-                    800205003
-                ]
-            }
+            800205001,
+            800205002,
+            800205003
         ],
         "Rank": "MinionLv2",
         "Camp": 4,
@@ -28579,14 +23994,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.0,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800205001,
-                    800205002,
-                    800205003
-                ]
-            }
+            800205001,
+            800205002,
+            800205003
         ],
         "Rank": "MinionLv2",
         "Camp": 4,
@@ -28622,14 +24032,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.0,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800205001,
-                    800205002,
-                    800205003
-                ]
-            }
+            800205001,
+            800205002,
+            800205003
         ],
         "Rank": "MinionLv2",
         "Camp": 4,
@@ -28665,14 +24070,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.0,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800205001,
-                    800205002,
-                    800205003
-                ]
-            }
+            800205001,
+            800205002,
+            800205003
         ],
         "Rank": "MinionLv2",
         "Camp": 4,
@@ -28708,14 +24108,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.0,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800205001,
-                    800205002,
-                    800205003
-                ]
-            }
+            800205001,
+            800205002,
+            800205003
         ],
         "Rank": "MinionLv2",
         "Camp": 4,
@@ -28751,14 +24146,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.0,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800205001,
-                    800205002,
-                    800205003
-                ]
-            }
+            800205001,
+            800205002,
+            800205003
         ],
         "Rank": "MinionLv2",
         "Camp": 4,
@@ -28794,14 +24184,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.0,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800205001,
-                    800205002,
-                    800205003
-                ]
-            }
+            800205001,
+            800205002,
+            800205003
         ],
         "Rank": "MinionLv2",
         "Camp": 4,
@@ -28837,14 +24222,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.0,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800205001,
-                    800205002,
-                    800205003
-                ]
-            }
+            800205001,
+            800205002,
+            800205003
         ],
         "Rank": "MinionLv2",
         "Camp": 4,
@@ -28880,14 +24260,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.0,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800205001,
-                    800205002,
-                    800205003
-                ]
-            }
+            800205001,
+            800205002,
+            800205003
         ],
         "Rank": "MinionLv2",
         "Camp": 4,
@@ -28923,14 +24298,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.0,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800205001,
-                    800205002,
-                    800205003
-                ]
-            }
+            800205001,
+            800205002,
+            800205003
         ],
         "Rank": "MinionLv2",
         "Camp": 4,
@@ -28966,14 +24336,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.0,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800205001,
-                    800205002,
-                    800205003
-                ]
-            }
+            800205001,
+            800205002,
+            800205003
         ],
         "Rank": "MinionLv2",
         "Camp": 4,
@@ -29009,14 +24374,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.0,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800205001,
-                    800205002,
-                    800205003
-                ]
-            }
+            800205001,
+            800205002,
+            800205003
         ],
         "Rank": "MinionLv2",
         "Camp": 4,
@@ -29052,14 +24412,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.0,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800205001,
-                    800205002,
-                    800205003
-                ]
-            }
+            800205001,
+            800205002,
+            800205003
         ],
         "Rank": "MinionLv2",
         "Camp": 4,
@@ -29095,14 +24450,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.0,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800205001,
-                    800205002,
-                    800205003
-                ]
-            }
+            800205001,
+            800205002,
+            800205003
         ],
         "Rank": "MinionLv2",
         "Camp": 4,
@@ -29138,14 +24488,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.0,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800205001,
-                    800205002,
-                    800205003
-                ]
-            }
+            800205001,
+            800205002,
+            800205003
         ],
         "Rank": "MinionLv2",
         "Camp": 4,
@@ -29181,14 +24526,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.0,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800205001,
-                    800205002,
-                    800205003
-                ]
-            }
+            800205001,
+            800205002,
+            800205003
         ],
         "Rank": "MinionLv2",
         "Camp": 4,
@@ -29224,14 +24564,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.0,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800205001,
-                    800205002,
-                    800205003
-                ]
-            }
+            800205001,
+            800205002,
+            800205003
         ],
         "Rank": "MinionLv2",
         "Camp": 4,
@@ -29267,14 +24602,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.0,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800205001,
-                    800205002,
-                    800205003
-                ]
-            }
+            800205001,
+            800205002,
+            800205003
         ],
         "Rank": "MinionLv2",
         "Camp": 4,
@@ -29310,14 +24640,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.0,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800205001,
-                    800205002,
-                    800205003
-                ]
-            }
+            800205001,
+            800205002,
+            800205003
         ],
         "Rank": "MinionLv2",
         "Camp": 4,
@@ -29353,14 +24678,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.0,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800205001,
-                    800205002,
-                    800205003
-                ]
-            }
+            800205001,
+            800205002,
+            800205003
         ],
         "Rank": "MinionLv2",
         "Camp": 4,
@@ -29396,14 +24716,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.0,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800205001,
-                    800205002,
-                    800205003
-                ]
-            }
+            800205001,
+            800205002,
+            800205003
         ],
         "Rank": "MinionLv2",
         "Camp": 4,
@@ -29439,14 +24754,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.0,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800205001,
-                    800205002,
-                    800205003
-                ]
-            }
+            800205001,
+            800205002,
+            800205003
         ],
         "Rank": "MinionLv2",
         "Camp": 4,
@@ -29482,14 +24792,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.0,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800205001,
-                    800205002,
-                    800205003
-                ]
-            }
+            800205001,
+            800205002,
+            800205003
         ],
         "Rank": "MinionLv2",
         "Camp": 4,
@@ -29526,14 +24831,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.0,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800205001,
-                    800205002,
-                    800205003
-                ]
-            }
+            800205001,
+            800205002,
+            800205003
         ],
         "Rank": "MinionLv2",
         "Camp": 4,
@@ -29566,14 +24866,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.0,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800205001,
-                    800205002,
-                    800205003
-                ]
-            }
+            800205001,
+            800205002,
+            800205003
         ],
         "Rank": "MinionLv2",
         "Camp": 4,
@@ -29606,14 +24901,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.0,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800205001,
-                    800205002,
-                    800205003
-                ]
-            }
+            800205001,
+            800205002,
+            800205003
         ],
         "Rank": "MinionLv2",
         "Camp": 4,
@@ -29646,14 +24936,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.0,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800205001,
-                    800205002,
-                    800205003
-                ]
-            }
+            800205001,
+            800205002,
+            800205003
         ],
         "Rank": "MinionLv2",
         "Camp": 4,
@@ -29686,14 +24971,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.0,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800205001,
-                    800205002,
-                    800205003
-                ]
-            }
+            800205001,
+            800205002,
+            800205003
         ],
         "Rank": "MinionLv2",
         "Camp": 4,
@@ -29726,14 +25006,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.0,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800205001,
-                    800205002,
-                    800205003
-                ]
-            }
+            800205001,
+            800205002,
+            800205003
         ],
         "Rank": "MinionLv2",
         "Camp": 4,
@@ -29766,14 +25041,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.0,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800205001,
-                    800205002,
-                    800205003
-                ]
-            }
+            800205001,
+            800205002,
+            800205003
         ],
         "Rank": "MinionLv2",
         "Camp": 4,
@@ -29806,14 +25076,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.0,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800205001,
-                    800205002,
-                    800205003
-                ]
-            }
+            800205001,
+            800205002,
+            800205003
         ],
         "Rank": "MinionLv2",
         "Camp": 4,
@@ -29846,14 +25111,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.0,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800205001,
-                    800205002,
-                    800205003
-                ]
-            }
+            800205001,
+            800205002,
+            800205003
         ],
         "Rank": "MinionLv2",
         "Camp": 4,
@@ -29889,14 +25149,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.0,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800205001,
-                    800205002,
-                    800205003
-                ]
-            }
+            800205001,
+            800205002,
+            800205003
         ],
         "Rank": "MinionLv2",
         "Camp": 4,
@@ -29932,14 +25187,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.0,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800205001,
-                    800205002,
-                    800205003
-                ]
-            }
+            800205001,
+            800205002,
+            800205003
         ],
         "Rank": "MinionLv2",
         "Camp": 4,
@@ -29975,14 +25225,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.0,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800205001,
-                    800205002,
-                    800205003
-                ]
-            }
+            800205001,
+            800205002,
+            800205003
         ],
         "Rank": "MinionLv2",
         "Camp": 4,
@@ -30018,14 +25263,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.0,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800205001,
-                    800205002,
-                    800205003
-                ]
-            }
+            800205001,
+            800205002,
+            800205003
         ],
         "Rank": "MinionLv2",
         "Camp": 4,
@@ -30061,14 +25301,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.0,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800205001,
-                    800205002,
-                    800205003
-                ]
-            }
+            800205001,
+            800205002,
+            800205003
         ],
         "Rank": "MinionLv2",
         "Camp": 4,
@@ -30104,14 +25339,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.0,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800205001,
-                    800205002,
-                    800205003
-                ]
-            }
+            800205001,
+            800205002,
+            800205003
         ],
         "Rank": "MinionLv2",
         "Camp": 4,
@@ -30147,14 +25377,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.0,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800205001,
-                    800205002,
-                    800205003
-                ]
-            }
+            800205001,
+            800205002,
+            800205003
         ],
         "Rank": "MinionLv2",
         "Camp": 4,
@@ -30190,14 +25415,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.0,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800205001,
-                    800205002,
-                    800205003
-                ]
-            }
+            800205001,
+            800205002,
+            800205003
         ],
         "Rank": "MinionLv2",
         "Camp": 4,
@@ -30233,14 +25453,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.0,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800205001,
-                    800205002,
-                    800205003
-                ]
-            }
+            800205001,
+            800205002,
+            800205003
         ],
         "Rank": "MinionLv2",
         "Camp": 4,
@@ -30276,14 +25491,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.0,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800205001,
-                    800205002,
-                    800205003
-                ]
-            }
+            800205001,
+            800205002,
+            800205003
         ],
         "Rank": "MinionLv2",
         "Camp": 4,
@@ -30319,14 +25529,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.0,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800205001,
-                    800205002,
-                    800205003
-                ]
-            }
+            800205001,
+            800205002,
+            800205003
         ],
         "Rank": "MinionLv2",
         "Camp": 4,
@@ -30362,15 +25567,10 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.0,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800208101,
-                    800208102,
-                    800208103,
-                    800208104
-                ]
-            }
+            800208101,
+            800208102,
+            800208103,
+            800208104
         ],
         "Rank": "MinionLv2",
         "Camp": 0,
@@ -30411,20 +25611,9 @@ var _monster_2 = {
             "Frozen": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800301001,
-                    800301002,
-                    800301003
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    800301004
-                ]
-            }
+            800301001,
+            800301002,
+            800301003
         ],
         "Rank": "Elite",
         "Camp": 3,
@@ -30466,20 +25655,9 @@ var _monster_2 = {
             "Frozen": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800301001,
-                    800301002,
-                    800301003
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    800301004
-                ]
-            }
+            800301001,
+            800301002,
+            800301003
         ],
         "Rank": "Elite",
         "Camp": 3,
@@ -30519,20 +25697,9 @@ var _monster_2 = {
             "Frozen": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800301001,
-                    800301002,
-                    800301003
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    800301004
-                ]
-            }
+            800301001,
+            800301002,
+            800301003
         ],
         "Rank": "Elite",
         "Camp": 3,
@@ -30572,20 +25739,9 @@ var _monster_2 = {
             "Frozen": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800301001,
-                    800301002,
-                    800301003
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    800301004
-                ]
-            }
+            800301001,
+            800301002,
+            800301003
         ],
         "Rank": "Elite",
         "Camp": 3,
@@ -30625,20 +25781,9 @@ var _monster_2 = {
             "Frozen": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800301001,
-                    800301002,
-                    800301003
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    800301004
-                ]
-            }
+            800301001,
+            800301002,
+            800301003
         ],
         "Rank": "Elite",
         "Camp": 3,
@@ -30681,20 +25826,9 @@ var _monster_2 = {
             "Frozen": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800301001,
-                    800301002,
-                    800301003
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    800301004
-                ]
-            }
+            800301001,
+            800301002,
+            800301003
         ],
         "Rank": "Elite",
         "Camp": 3,
@@ -30737,20 +25871,9 @@ var _monster_2 = {
             "Frozen": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800301001,
-                    800301002,
-                    800301003
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    800301004
-                ]
-            }
+            800301001,
+            800301002,
+            800301003
         ],
         "Rank": "Elite",
         "Camp": 3,
@@ -30794,20 +25917,9 @@ var _monster_2 = {
             "Frozen": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800301001,
-                    800301002,
-                    800301003
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    800301004
-                ]
-            }
+            800301001,
+            800301002,
+            800301003
         ],
         "Rank": "Elite",
         "Camp": 3,
@@ -30847,20 +25959,9 @@ var _monster_2 = {
             "Frozen": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800301001,
-                    800301002,
-                    800301003
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    800301004
-                ]
-            }
+            800301001,
+            800301002,
+            800301003
         ],
         "Rank": "Elite",
         "Camp": 3,
@@ -30903,20 +26004,9 @@ var _monster_2 = {
             "Frozen": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800301001,
-                    800301002,
-                    800301003
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    800301004
-                ]
-            }
+            800301001,
+            800301002,
+            800301003
         ],
         "Rank": "Elite",
         "Camp": 3,
@@ -30960,20 +26050,9 @@ var _monster_2 = {
             "Frozen": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800301001,
-                    800301002,
-                    800301003
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    800301004
-                ]
-            }
+            800301001,
+            800301002,
+            800301003
         ],
         "Rank": "Elite",
         "Camp": 3,
@@ -31017,20 +26096,9 @@ var _monster_2 = {
             "Frozen": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800301001,
-                    800301002,
-                    800301003
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    800301004
-                ]
-            }
+            800301001,
+            800301002,
+            800301003
         ],
         "Rank": "Elite",
         "Camp": 3,
@@ -31073,20 +26141,9 @@ var _monster_2 = {
             "Frozen": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800301001,
-                    800301002,
-                    800301003
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    800301004
-                ]
-            }
+            800301001,
+            800301002,
+            800301003
         ],
         "Rank": "Elite",
         "Camp": 3,
@@ -31126,20 +26183,9 @@ var _monster_2 = {
             "Frozen": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800301001,
-                    800301002,
-                    800301003
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    800301004
-                ]
-            }
+            800301001,
+            800301002,
+            800301003
         ],
         "Rank": "Elite",
         "Camp": 3,
@@ -31183,20 +26229,9 @@ var _monster_2 = {
             "Frozen": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800301001,
-                    800301002,
-                    800301003
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    800301004
-                ]
-            }
+            800301001,
+            800301002,
+            800301003
         ],
         "Rank": "Elite",
         "Camp": 3,
@@ -31240,20 +26275,9 @@ var _monster_2 = {
             "Frozen": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800301001,
-                    800301002,
-                    800301003
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    800301004
-                ]
-            }
+            800301001,
+            800301002,
+            800301003
         ],
         "Rank": "Elite",
         "Camp": 3,
@@ -31296,15 +26320,10 @@ var _monster_2 = {
             "Burn": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800302001,
-                    800302002,
-                    800302003,
-                    800302004
-                ]
-            }
+            800302001,
+            800302002,
+            800302003,
+            800302004
         ],
         "Rank": "Elite",
         "Camp": 3,
@@ -31347,15 +26366,10 @@ var _monster_2 = {
             "Burn": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800302001,
-                    800302002,
-                    800302003,
-                    800302004
-                ]
-            }
+            800302001,
+            800302002,
+            800302003,
+            800302004
         ],
         "Rank": "Elite",
         "Camp": 3,
@@ -31395,15 +26409,10 @@ var _monster_2 = {
             "Burn": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800302001,
-                    800302002,
-                    800302003,
-                    800302004
-                ]
-            }
+            800302001,
+            800302002,
+            800302003,
+            800302004
         ],
         "Rank": "Elite",
         "Camp": 3,
@@ -31443,15 +26452,10 @@ var _monster_2 = {
             "Burn": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800302001,
-                    800302002,
-                    800302003,
-                    800302004
-                ]
-            }
+            800302001,
+            800302002,
+            800302003,
+            800302004
         ],
         "Rank": "Elite",
         "Camp": 3,
@@ -31491,15 +26495,10 @@ var _monster_2 = {
             "Burn": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800302001,
-                    800302002,
-                    800302003,
-                    800302004
-                ]
-            }
+            800302001,
+            800302002,
+            800302003,
+            800302004
         ],
         "Rank": "Elite",
         "Camp": 3,
@@ -31539,15 +26538,10 @@ var _monster_2 = {
             "Burn": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800302001,
-                    800302002,
-                    800302003,
-                    800302004
-                ]
-            }
+            800302001,
+            800302002,
+            800302003,
+            800302004
         ],
         "Rank": "Elite",
         "Camp": 3,
@@ -31590,15 +26584,10 @@ var _monster_2 = {
             "Burn": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800302001,
-                    800302002,
-                    800302003,
-                    800302004
-                ]
-            }
+            800302001,
+            800302002,
+            800302003,
+            800302004
         ],
         "Rank": "Elite",
         "Camp": 3,
@@ -31638,15 +26627,10 @@ var _monster_2 = {
             "Burn": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800302001,
-                    800302002,
-                    800302003,
-                    800302004
-                ]
-            }
+            800302001,
+            800302002,
+            800302003,
+            800302004
         ],
         "Rank": "Elite",
         "Camp": 3,
@@ -31689,15 +26673,10 @@ var _monster_2 = {
             "Burn": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800302001,
-                    800302002,
-                    800302003,
-                    800302004
-                ]
-            }
+            800302001,
+            800302002,
+            800302003,
+            800302004
         ],
         "Rank": "Elite",
         "Camp": 3,
@@ -31740,15 +26719,10 @@ var _monster_2 = {
             "Burn": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800302001,
-                    800302002,
-                    800302003,
-                    800302004
-                ]
-            }
+            800302001,
+            800302002,
+            800302003,
+            800302004
         ],
         "Rank": "Elite",
         "Camp": 3,
@@ -31791,15 +26765,10 @@ var _monster_2 = {
             "Burn": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800302001,
-                    800302002,
-                    800302003,
-                    800302004
-                ]
-            }
+            800302001,
+            800302002,
+            800302003,
+            800302004
         ],
         "Rank": "Elite",
         "Camp": 3,
@@ -31842,15 +26811,10 @@ var _monster_2 = {
             "Burn": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800302001,
-                    800302002,
-                    800302003,
-                    800302004
-                ]
-            }
+            800302001,
+            800302002,
+            800302003,
+            800302004
         ],
         "Rank": "Elite",
         "Camp": 3,
@@ -31893,15 +26857,10 @@ var _monster_2 = {
             "Burn": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800302001,
-                    800302002,
-                    800302003,
-                    800302004
-                ]
-            }
+            800302001,
+            800302002,
+            800302003,
+            800302004
         ],
         "Rank": "Elite",
         "Camp": 3,
@@ -31941,15 +26900,10 @@ var _monster_2 = {
             "Burn": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800302001,
-                    800302002,
-                    800302003,
-                    800302004
-                ]
-            }
+            800302001,
+            800302002,
+            800302003,
+            800302004
         ],
         "Rank": "Elite",
         "Camp": 3,
@@ -31992,15 +26946,10 @@ var _monster_2 = {
             "Burn": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800302001,
-                    800302002,
-                    800302003,
-                    800302004
-                ]
-            }
+            800302001,
+            800302002,
+            800302003,
+            800302004
         ],
         "Rank": "Elite",
         "Camp": 3,
@@ -32044,15 +26993,10 @@ var _monster_2 = {
             "Burn": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800302001,
-                    800302002,
-                    800302003,
-                    800302004
-                ]
-            }
+            800302001,
+            800302002,
+            800302003,
+            800302004
         ],
         "Rank": "Elite",
         "Camp": 3,
@@ -32092,15 +27036,10 @@ var _monster_2 = {
             "Burn": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800302001,
-                    800302002,
-                    800302003,
-                    800302004
-                ]
-            }
+            800302001,
+            800302002,
+            800302003,
+            800302004
         ],
         "Rank": "Elite",
         "Camp": 3,
@@ -32143,15 +27082,10 @@ var _monster_2 = {
             "Burn": 1.0
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800302001,
-                    800302002,
-                    800302003,
-                    800302004
-                ]
-            }
+            800302001,
+            800302002,
+            800302003,
+            800302004
         ],
         "Rank": "Elite",
         "Camp": 3,
@@ -32191,24 +27125,13 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800303001,
-                    800303002,
-                    800303003,
-                    800303004,
-                    800303005,
-                    800303006,
-                    800303007
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    800303008
-                ]
-            }
+            800303001,
+            800303002,
+            800303003,
+            800303004,
+            800303005,
+            800303006,
+            800303007
         ],
         "Rank": "Elite",
         "Camp": 3,
@@ -32218,8 +27141,7 @@ var _monster_2 = {
             30020004,
             280030301,
             280030302,
-            280030303,
-            280030306
+            280030303
         ],
         "Csxylic": "SCFragmentumMonsters/8003030"
     },
@@ -32251,24 +27173,13 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800303001,
-                    800303002,
-                    800303003,
-                    800303004,
-                    800303005,
-                    800303006,
-                    800303007
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    800303008
-                ]
-            }
+            800303001,
+            800303002,
+            800303003,
+            800303004,
+            800303005,
+            800303006,
+            800303007
         ],
         "Rank": "Elite",
         "Camp": 3,
@@ -32278,8 +27189,7 @@ var _monster_2 = {
             30020004,
             280030301,
             280030302,
-            280030303,
-            280030306
+            280030303
         ],
         "Csxylic": "SCFragmentumMonsters/8003030"
     },
@@ -32311,24 +27221,13 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800303001,
-                    800303002,
-                    800303003,
-                    800303004,
-                    800303005,
-                    800303006,
-                    800303007
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    800303008
-                ]
-            }
+            800303001,
+            800303002,
+            800303003,
+            800303004,
+            800303005,
+            800303006,
+            800303007
         ],
         "Rank": "Elite",
         "Camp": 3,
@@ -32338,8 +27237,7 @@ var _monster_2 = {
             30020004,
             280030301,
             280030302,
-            280030303,
-            280030306
+            280030303
         ],
         "Csxylic": "SCFragmentumMonsters/8003030"
     },
@@ -32368,24 +27266,13 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800303001,
-                    800303002,
-                    800303003,
-                    800303004,
-                    800303005,
-                    800303006,
-                    800303007
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    800303008
-                ]
-            }
+            800303001,
+            800303002,
+            800303003,
+            800303004,
+            800303005,
+            800303006,
+            800303007
         ],
         "Rank": "Elite",
         "Camp": 3,
@@ -32395,8 +27282,7 @@ var _monster_2 = {
             30020004,
             280030301,
             280030302,
-            280030303,
-            280030306
+            280030303
         ],
         "Csxylic": "SCFragmentumMonsters/8003030"
     },
@@ -32425,24 +27311,13 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800303001,
-                    800303002,
-                    800303003,
-                    800303004,
-                    800303005,
-                    800303006,
-                    800303007
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    800303008
-                ]
-            }
+            800303001,
+            800303002,
+            800303003,
+            800303004,
+            800303005,
+            800303006,
+            800303007
         ],
         "Rank": "Elite",
         "Camp": 3,
@@ -32452,8 +27327,7 @@ var _monster_2 = {
             30020004,
             280030301,
             280030302,
-            280030303,
-            280030306
+            280030303
         ],
         "Csxylic": "SCFragmentumMonsters/8003030"
     },
@@ -32482,24 +27356,13 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800303001,
-                    800303002,
-                    800303003,
-                    800303004,
-                    800303005,
-                    800303006,
-                    800303007
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    800303008
-                ]
-            }
+            800303001,
+            800303002,
+            800303003,
+            800303004,
+            800303005,
+            800303006,
+            800303007
         ],
         "Rank": "Elite",
         "Camp": 3,
@@ -32509,8 +27372,7 @@ var _monster_2 = {
             30020004,
             280030301,
             280030302,
-            280030303,
-            280030306
+            280030303
         ],
         "Csxylic": "SCFragmentumMonsters/8003030"
     },
@@ -32542,24 +27404,13 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800303001,
-                    800303002,
-                    800303003,
-                    800303004,
-                    800303005,
-                    800303006,
-                    800303007
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    800303008
-                ]
-            }
+            800303001,
+            800303002,
+            800303003,
+            800303004,
+            800303005,
+            800303006,
+            800303007
         ],
         "Rank": "Elite",
         "Camp": 3,
@@ -32569,8 +27420,7 @@ var _monster_2 = {
             30020004,
             280030301,
             280030302,
-            280030303,
-            280030306
+            280030303
         ],
         "Csxylic": "SCFragmentumMonsters/8003030"
     },
@@ -32602,24 +27452,13 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800303001,
-                    800303002,
-                    800303003,
-                    800303004,
-                    800303005,
-                    800303006,
-                    800303007
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    800303008
-                ]
-            }
+            800303001,
+            800303002,
+            800303003,
+            800303004,
+            800303005,
+            800303006,
+            800303007
         ],
         "Rank": "Elite",
         "Camp": 3,
@@ -32629,8 +27468,7 @@ var _monster_2 = {
             30020004,
             280030301,
             280030302,
-            280030303,
-            280030306
+            280030303
         ],
         "Csxylic": "SCFragmentumMonsters/8003030"
     },
@@ -32659,24 +27497,13 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800303001,
-                    800303002,
-                    800303003,
-                    800303004,
-                    800303005,
-                    800303006,
-                    800303007
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    800303008
-                ]
-            }
+            800303001,
+            800303002,
+            800303003,
+            800303004,
+            800303005,
+            800303006,
+            800303007
         ],
         "Rank": "Elite",
         "Camp": 3,
@@ -32686,8 +27513,7 @@ var _monster_2 = {
             30020004,
             280030301,
             280030302,
-            280030303,
-            280030306
+            280030303
         ],
         "Csxylic": "SCFragmentumMonsters/8003030"
     },
@@ -32716,24 +27542,13 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800303001,
-                    800303002,
-                    800303003,
-                    800303004,
-                    800303005,
-                    800303006,
-                    800303007
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    800303008
-                ]
-            }
+            800303001,
+            800303002,
+            800303003,
+            800303004,
+            800303005,
+            800303006,
+            800303007
         ],
         "Rank": "Elite",
         "Camp": 3,
@@ -32743,8 +27558,7 @@ var _monster_2 = {
             30020004,
             280030301,
             280030302,
-            280030303,
-            280030306
+            280030303
         ],
         "Csxylic": "SCFragmentumMonsters/8003030"
     },
@@ -32777,24 +27591,13 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800303001,
-                    800303002,
-                    800303003,
-                    800303004,
-                    800303005,
-                    800303006,
-                    800303007
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    800303008
-                ]
-            }
+            800303001,
+            800303002,
+            800303003,
+            800303004,
+            800303005,
+            800303006,
+            800303007
         ],
         "Rank": "Elite",
         "Camp": 3,
@@ -32804,8 +27607,7 @@ var _monster_2 = {
             30020004,
             280030301,
             280030302,
-            280030303,
-            280030306
+            280030303
         ],
         "Csxylic": "SCFragmentumMonsters/8003030"
     },
@@ -32837,24 +27639,13 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800303001,
-                    800303002,
-                    800303003,
-                    800303004,
-                    800303005,
-                    800303006,
-                    800303007
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    800303008
-                ]
-            }
+            800303001,
+            800303002,
+            800303003,
+            800303004,
+            800303005,
+            800303006,
+            800303007
         ],
         "Rank": "Elite",
         "Camp": 3,
@@ -32864,8 +27655,7 @@ var _monster_2 = {
             30020004,
             280030301,
             280030302,
-            280030303,
-            280030306
+            280030303
         ],
         "Csxylic": "SCFragmentumMonsters/8003030"
     },
@@ -32897,24 +27687,13 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800303001,
-                    800303002,
-                    800303003,
-                    800303004,
-                    800303005,
-                    800303006,
-                    800303007
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    800303008
-                ]
-            }
+            800303001,
+            800303002,
+            800303003,
+            800303004,
+            800303005,
+            800303006,
+            800303007
         ],
         "Rank": "Elite",
         "Camp": 3,
@@ -32924,8 +27703,7 @@ var _monster_2 = {
             30020004,
             280030301,
             280030302,
-            280030303,
-            280030306
+            280030303
         ],
         "Csxylic": "SCFragmentumMonsters/8003030"
     },
@@ -32957,24 +27735,13 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800303001,
-                    800303002,
-                    800303003,
-                    800303004,
-                    800303005,
-                    800303006,
-                    800303007
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    800303008
-                ]
-            }
+            800303001,
+            800303002,
+            800303003,
+            800303004,
+            800303005,
+            800303006,
+            800303007
         ],
         "Rank": "Elite",
         "Camp": 3,
@@ -32984,8 +27751,7 @@ var _monster_2 = {
             30020004,
             280030301,
             280030302,
-            280030303,
-            280030306
+            280030303
         ],
         "Csxylic": "SCFragmentumMonsters/8003030"
     },
@@ -33017,24 +27783,13 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800303001,
-                    800303002,
-                    800303003,
-                    800303004,
-                    800303005,
-                    800303006,
-                    800303007
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    800303008
-                ]
-            }
+            800303001,
+            800303002,
+            800303003,
+            800303004,
+            800303005,
+            800303006,
+            800303007
         ],
         "Rank": "Elite",
         "Camp": 3,
@@ -33044,8 +27799,7 @@ var _monster_2 = {
             30020004,
             280030301,
             280030302,
-            280030303,
-            280030306
+            280030303
         ],
         "Csxylic": "SCFragmentumMonsters/8003030"
     },
@@ -33074,24 +27828,13 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800303001,
-                    800303002,
-                    800303003,
-                    800303004,
-                    800303005,
-                    800303006,
-                    800303007
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    800303008
-                ]
-            }
+            800303001,
+            800303002,
+            800303003,
+            800303004,
+            800303005,
+            800303006,
+            800303007
         ],
         "Rank": "Elite",
         "Camp": 3,
@@ -33101,8 +27844,7 @@ var _monster_2 = {
             30020004,
             280030301,
             280030302,
-            280030303,
-            280030306
+            280030303
         ],
         "Csxylic": "SCFragmentumMonsters/8003030"
     },
@@ -33134,24 +27876,13 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800303101,
-                    800303102,
-                    800303103,
-                    800303104,
-                    800303105,
-                    800303106,
-                    800303107
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    800303108
-                ]
-            }
+            800303101,
+            800303102,
+            800303103,
+            800303104,
+            800303105,
+            800303106,
+            800303107
         ],
         "Rank": "Elite",
         "Camp": 0,
@@ -33193,23 +27924,11 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800304002,
-                    800304003,
-                    800304004,
-                    800304005,
-                    800304006
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    800304001,
-                    800304007
-                ]
-            }
+            800304002,
+            800304003,
+            800304004,
+            800304005,
+            800304006
         ],
         "Rank": "Elite",
         "Camp": 3,
@@ -33249,23 +27968,11 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800304002,
-                    800304003,
-                    800304004,
-                    800304005,
-                    800304006
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    800304001,
-                    800304007
-                ]
-            }
+            800304002,
+            800304003,
+            800304004,
+            800304005,
+            800304006
         ],
         "Rank": "Elite",
         "Camp": 3,
@@ -33305,23 +28012,11 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800304002,
-                    800304003,
-                    800304004,
-                    800304005,
-                    800304006
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    800304001,
-                    800304007
-                ]
-            }
+            800304002,
+            800304003,
+            800304004,
+            800304005,
+            800304006
         ],
         "Rank": "Elite",
         "Camp": 3,
@@ -33358,23 +28053,11 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800304002,
-                    800304003,
-                    800304004,
-                    800304005,
-                    800304006
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    800304001,
-                    800304007
-                ]
-            }
+            800304002,
+            800304003,
+            800304004,
+            800304005,
+            800304006
         ],
         "Rank": "Elite",
         "Camp": 3,
@@ -33414,23 +28097,11 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800304002,
-                    800304003,
-                    800304004,
-                    800304005,
-                    800304006
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    800304001,
-                    800304007
-                ]
-            }
+            800304002,
+            800304003,
+            800304004,
+            800304005,
+            800304006
         ],
         "Rank": "Elite",
         "Camp": 3,
@@ -33470,23 +28141,11 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800304002,
-                    800304003,
-                    800304004,
-                    800304005,
-                    800304006
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    800304001,
-                    800304007
-                ]
-            }
+            800304002,
+            800304003,
+            800304004,
+            800304005,
+            800304006
         ],
         "Rank": "Elite",
         "Camp": 3,
@@ -33526,23 +28185,11 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800304002,
-                    800304003,
-                    800304004,
-                    800304005,
-                    800304006
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    800304001,
-                    800304007
-                ]
-            }
+            800304002,
+            800304003,
+            800304004,
+            800304005,
+            800304006
         ],
         "Rank": "Elite",
         "Camp": 3,
@@ -33582,23 +28229,11 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800304002,
-                    800304003,
-                    800304004,
-                    800304005,
-                    800304006
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    800304001,
-                    800304007
-                ]
-            }
+            800304002,
+            800304003,
+            800304004,
+            800304005,
+            800304006
         ],
         "Rank": "Elite",
         "Camp": 3,
@@ -33639,23 +28274,11 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800304002,
-                    800304003,
-                    800304004,
-                    800304005,
-                    800304006
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    800304001,
-                    800304007
-                ]
-            }
+            800304002,
+            800304003,
+            800304004,
+            800304005,
+            800304006
         ],
         "Rank": "Elite",
         "Camp": 3,
@@ -33696,23 +28319,11 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800304002,
-                    800304003,
-                    800304004,
-                    800304005,
-                    800304006
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    800304001,
-                    800304007
-                ]
-            }
+            800304002,
+            800304003,
+            800304004,
+            800304005,
+            800304006
         ],
         "Rank": "Elite",
         "Camp": 3,
@@ -33749,23 +28360,11 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800304002,
-                    800304003,
-                    800304004,
-                    800304005,
-                    800304006
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    800304001,
-                    800304007
-                ]
-            }
+            800304002,
+            800304003,
+            800304004,
+            800304005,
+            800304006
         ],
         "Rank": "Elite",
         "Camp": 3,
@@ -33805,23 +28404,11 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800304002,
-                    800304003,
-                    800304004,
-                    800304005,
-                    800304006
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    800304001,
-                    800304007
-                ]
-            }
+            800304002,
+            800304003,
+            800304004,
+            800304005,
+            800304006
         ],
         "Rank": "Elite",
         "Camp": 3,
@@ -33861,22 +28448,11 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800305001,
-                    800305002,
-                    800305003,
-                    800305004,
-                    800305005
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    800305006
-                ]
-            }
+            800305001,
+            800305002,
+            800305003,
+            800305004,
+            800305005
         ],
         "Rank": "Elite",
         "Camp": 3,
@@ -33917,22 +28493,11 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800305001,
-                    800305002,
-                    800305003,
-                    800305004,
-                    800305005
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    800305006
-                ]
-            }
+            800305001,
+            800305002,
+            800305003,
+            800305004,
+            800305005
         ],
         "Rank": "Elite",
         "Camp": 3,
@@ -33973,22 +28538,11 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800305001,
-                    800305002,
-                    800305003,
-                    800305004,
-                    800305005
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    800305006
-                ]
-            }
+            800305001,
+            800305002,
+            800305003,
+            800305004,
+            800305005
         ],
         "Rank": "Elite",
         "Camp": 3,
@@ -34028,22 +28582,11 @@ var _monster_2 = {
         "RESBase": {},
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800305001,
-                    800305002,
-                    800305003,
-                    800305004,
-                    800305005
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    800305006
-                ]
-            }
+            800305001,
+            800305002,
+            800305003,
+            800305004,
+            800305005
         ],
         "Rank": "Elite",
         "Camp": 3,
@@ -34083,22 +28626,11 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800305001,
-                    800305002,
-                    800305003,
-                    800305004,
-                    800305005
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    800305006
-                ]
-            }
+            800305001,
+            800305002,
+            800305003,
+            800305004,
+            800305005
         ],
         "Rank": "Elite",
         "Camp": 3,
@@ -34139,22 +28671,11 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800305001,
-                    800305002,
-                    800305003,
-                    800305004,
-                    800305005
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    800305006
-                ]
-            }
+            800305001,
+            800305002,
+            800305003,
+            800305004,
+            800305005
         ],
         "Rank": "Elite",
         "Camp": 3,
@@ -34192,22 +28713,11 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800305001,
-                    800305002,
-                    800305003,
-                    800305004,
-                    800305005
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    800305006
-                ]
-            }
+            800305001,
+            800305002,
+            800305003,
+            800305004,
+            800305005
         ],
         "Rank": "Elite",
         "Camp": 3,
@@ -34248,22 +28758,11 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800305001,
-                    800305002,
-                    800305003,
-                    800305004,
-                    800305005
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    800305006
-                ]
-            }
+            800305001,
+            800305002,
+            800305003,
+            800305004,
+            800305005
         ],
         "Rank": "Elite",
         "Camp": 3,
@@ -34305,22 +28804,11 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800305001,
-                    800305002,
-                    800305003,
-                    800305004,
-                    800305005
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    800305006
-                ]
-            }
+            800305001,
+            800305002,
+            800305003,
+            800305004,
+            800305005
         ],
         "Rank": "Elite",
         "Camp": 3,
@@ -34361,22 +28849,11 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800305001,
-                    800305002,
-                    800305003,
-                    800305004,
-                    800305005
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    800305006
-                ]
-            }
+            800305001,
+            800305002,
+            800305003,
+            800305004,
+            800305005
         ],
         "Rank": "Elite",
         "Camp": 3,
@@ -34417,22 +28894,11 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800305001,
-                    800305002,
-                    800305003,
-                    800305004,
-                    800305005
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    800305006
-                ]
-            }
+            800305001,
+            800305002,
+            800305003,
+            800305004,
+            800305005
         ],
         "Rank": "Elite",
         "Camp": 3,
@@ -34473,22 +28939,11 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800305001,
-                    800305002,
-                    800305003,
-                    800305004,
-                    800305005
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    800305006
-                ]
-            }
+            800305001,
+            800305002,
+            800305003,
+            800305004,
+            800305005
         ],
         "Rank": "Elite",
         "Camp": 3,
@@ -34526,22 +28981,11 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800305001,
-                    800305002,
-                    800305003,
-                    800305004,
-                    800305005
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    800305006
-                ]
-            }
+            800305001,
+            800305002,
+            800305003,
+            800305004,
+            800305005
         ],
         "Rank": "Elite",
         "Camp": 3,
@@ -34582,22 +29026,11 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    800305001,
-                    800305002,
-                    800305003,
-                    800305004,
-                    800305005
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    800305006
-                ]
-            }
+            800305001,
+            800305002,
+            800305003,
+            800305004,
+            800305005
         ],
         "Rank": "Elite",
         "Camp": 3,
@@ -34635,12 +29068,7 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.0,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    801101001
-                ]
-            }
+            801101001
         ],
         "Rank": "Minion",
         "Camp": 6,
@@ -34673,12 +29101,7 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.0,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    801101001
-                ]
-            }
+            801101001
         ],
         "Rank": "Minion",
         "Camp": 6,
@@ -34711,12 +29134,7 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.0,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    801101001
-                ]
-            }
+            801101001
         ],
         "Rank": "Minion",
         "Camp": 6,
@@ -34749,12 +29167,7 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.0,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    801101001
-                ]
-            }
+            801101001
         ],
         "Rank": "Minion",
         "Camp": 6,
@@ -34790,12 +29203,7 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.0,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    801101001
-                ]
-            }
+            801101001
         ],
         "Rank": "Minion",
         "Camp": 6,
@@ -34828,12 +29236,7 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.0,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    801101001
-                ]
-            }
+            801101001
         ],
         "Rank": "Minion",
         "Camp": 6,
@@ -34866,12 +29269,7 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.0,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    801101001
-                ]
-            }
+            801101001
         ],
         "Rank": "Minion",
         "Camp": 6,
@@ -34904,12 +29302,7 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.0,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    801101001
-                ]
-            }
+            801101001
         ],
         "Rank": "Minion",
         "Camp": 6,
@@ -34942,12 +29335,7 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.0,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    801101001
-                ]
-            }
+            801101001
         ],
         "Rank": "Minion",
         "Camp": 6,
@@ -34980,12 +29368,7 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.0,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    801102001
-                ]
-            }
+            801102001
         ],
         "Rank": "Minion",
         "Camp": 6,
@@ -35021,12 +29404,7 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.0,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    801102001
-                ]
-            }
+            801102001
         ],
         "Rank": "Minion",
         "Camp": 6,
@@ -35059,12 +29437,7 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.0,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    801102001
-                ]
-            }
+            801102001
         ],
         "Rank": "Minion",
         "Camp": 6,
@@ -35097,12 +29470,7 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.0,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    801102001
-                ]
-            }
+            801102001
         ],
         "Rank": "Minion",
         "Camp": 6,
@@ -35138,12 +29506,7 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.0,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    801102001
-                ]
-            }
+            801102001
         ],
         "Rank": "Minion",
         "Camp": 6,
@@ -35176,12 +29539,7 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.0,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    801102001
-                ]
-            }
+            801102001
         ],
         "Rank": "Minion",
         "Camp": 6,
@@ -35214,12 +29572,7 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.0,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    801102001
-                ]
-            }
+            801102001
         ],
         "Rank": "Minion",
         "Camp": 6,
@@ -35251,12 +29604,7 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.0,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    801102001
-                ]
-            }
+            801102001
         ],
         "Rank": "Minion",
         "Camp": 6,
@@ -35289,27 +29637,13 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    801201001,
-                    801201002
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    801201003
-                ]
-            }
+            801201001,
+            801201002
         ],
         "Rank": "MinionLv2",
         "Camp": 6,
         "Icon": "mostericon/Monster_8012010.png",
         "Figure": "monsterfigure/Monster_8012010.png",
-        "Status": [
-            280120101
-        ],
         "Csxylic": "SCAntimatterRegion/8012010"
     },
     "801201002": {
@@ -35337,27 +29671,13 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    801201001,
-                    801201002
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    801201003
-                ]
-            }
+            801201001,
+            801201002
         ],
         "Rank": "MinionLv2",
         "Camp": 6,
         "Icon": "mostericon/Monster_8012010.png",
         "Figure": "monsterfigure/Monster_8012010.png",
-        "Status": [
-            280120101
-        ],
         "Csxylic": "SCAntimatterRegion/8012010"
     },
     "801201003": {
@@ -35385,27 +29705,13 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    801201001,
-                    801201002
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    801201003
-                ]
-            }
+            801201001,
+            801201002
         ],
         "Rank": "MinionLv2",
         "Camp": 6,
         "Icon": "mostericon/Monster_8012010.png",
         "Figure": "monsterfigure/Monster_8012010.png",
-        "Status": [
-            280120101
-        ],
         "Csxylic": "SCAntimatterRegion/8012010"
     },
     "801201004": {
@@ -35433,27 +29739,13 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    801201001,
-                    801201002
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    801201003
-                ]
-            }
+            801201001,
+            801201002
         ],
         "Rank": "MinionLv2",
         "Camp": 6,
         "Icon": "mostericon/Monster_8012010.png",
         "Figure": "monsterfigure/Monster_8012010.png",
-        "Status": [
-            280120101
-        ],
         "Csxylic": "SCAntimatterRegion/8012010"
     },
     "801201005": {
@@ -35485,27 +29777,13 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    801201001,
-                    801201002
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    801201003
-                ]
-            }
+            801201001,
+            801201002
         ],
         "Rank": "MinionLv2",
         "Camp": 6,
         "Icon": "mostericon/Monster_8012010.png",
         "Figure": "monsterfigure/Monster_8012010.png",
-        "Status": [
-            280120101
-        ],
         "Csxylic": "SCAntimatterRegion/8012010"
     },
     "801201006": {
@@ -35533,27 +29811,13 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    801201001,
-                    801201002
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    801201003
-                ]
-            }
+            801201001,
+            801201002
         ],
         "Rank": "MinionLv2",
         "Camp": 6,
         "Icon": "mostericon/Monster_8012010.png",
         "Figure": "monsterfigure/Monster_8012010.png",
-        "Status": [
-            280120101
-        ],
         "Csxylic": "SCAntimatterRegion/8012010"
     },
     "801201007": {
@@ -35584,27 +29848,13 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    801201001,
-                    801201002
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    801201003
-                ]
-            }
+            801201001,
+            801201002
         ],
         "Rank": "MinionLv2",
         "Camp": 6,
         "Icon": "mostericon/Monster_8012010.png",
         "Figure": "monsterfigure/Monster_8012010.png",
-        "Status": [
-            280120101
-        ],
         "Csxylic": "SCAntimatterRegion/8012010"
     },
     "801201008": {
@@ -35632,27 +29882,13 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    801201001,
-                    801201002
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    801201003
-                ]
-            }
+            801201001,
+            801201002
         ],
         "Rank": "MinionLv2",
         "Camp": 6,
         "Icon": "mostericon/Monster_8012010.png",
         "Figure": "monsterfigure/Monster_8012010.png",
-        "Status": [
-            280120101
-        ],
         "Csxylic": "SCAntimatterRegion/8012010"
     },
     "801201009": {
@@ -35680,27 +29916,13 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    801201001,
-                    801201002
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    801201003
-                ]
-            }
+            801201001,
+            801201002
         ],
         "Rank": "MinionLv2",
         "Camp": 6,
         "Icon": "mostericon/Monster_8012010.png",
         "Figure": "monsterfigure/Monster_8012010.png",
-        "Status": [
-            280120101
-        ],
         "Csxylic": "SCAntimatterRegion/8012010"
     },
     "801201010": {
@@ -35731,27 +29953,13 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    801201001,
-                    801201002
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    801201003
-                ]
-            }
+            801201001,
+            801201002
         ],
         "Rank": "MinionLv2",
         "Camp": 6,
         "Icon": "mostericon/Monster_8012010.png",
         "Figure": "monsterfigure/Monster_8012010.png",
-        "Status": [
-            280120101
-        ],
         "Csxylic": "SCAntimatterRegion/8012010"
     },
     "801201011": {
@@ -35779,27 +29987,13 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    801201001,
-                    801201002
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    801201003
-                ]
-            }
+            801201001,
+            801201002
         ],
         "Rank": "MinionLv2",
         "Camp": 6,
         "Icon": "mostericon/Monster_8012010.png",
         "Figure": "monsterfigure/Monster_8012010.png",
-        "Status": [
-            280120101
-        ],
         "Csxylic": "SCAntimatterRegion/8012010"
     },
     "801201012": {
@@ -35827,27 +30021,13 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    801201001,
-                    801201002
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    801201003
-                ]
-            }
+            801201001,
+            801201002
         ],
         "Rank": "MinionLv2",
         "Camp": 6,
         "Icon": "mostericon/Monster_8012010.png",
         "Figure": "monsterfigure/Monster_8012010.png",
-        "Status": [
-            280120101
-        ],
         "Csxylic": "SCAntimatterRegion/8012010"
     },
     "801201013": {
@@ -35875,27 +30055,13 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    801201001,
-                    801201002
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    801201003
-                ]
-            }
+            801201001,
+            801201002
         ],
         "Rank": "MinionLv2",
         "Camp": 6,
         "Icon": "mostericon/Monster_8012010.png",
         "Figure": "monsterfigure/Monster_8012010.png",
-        "Status": [
-            280120101
-        ],
         "Csxylic": "SCAntimatterRegion/8012010"
     },
     "801201014": {
@@ -35926,27 +30092,13 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    801201001,
-                    801201002
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    801201003
-                ]
-            }
+            801201001,
+            801201002
         ],
         "Rank": "MinionLv2",
         "Camp": 6,
         "Icon": "mostericon/Monster_8012010.png",
         "Figure": "monsterfigure/Monster_8012010.png",
-        "Status": [
-            280120101
-        ],
         "Csxylic": "SCAntimatterRegion/8012010"
     },
     "801201015": {
@@ -35977,27 +30129,13 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    801201001,
-                    801201002
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    801201003
-                ]
-            }
+            801201001,
+            801201002
         ],
         "Rank": "MinionLv2",
         "Camp": 6,
         "Icon": "mostericon/Monster_8012010.png",
         "Figure": "monsterfigure/Monster_8012010.png",
-        "Status": [
-            280120101
-        ],
         "Csxylic": "SCAntimatterRegion/8012010"
     },
     "801201016": {
@@ -36028,27 +30166,13 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    801201001,
-                    801201002
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    801201003
-                ]
-            }
+            801201001,
+            801201002
         ],
         "Rank": "MinionLv2",
         "Camp": 6,
         "Icon": "mostericon/Monster_8012010.png",
         "Figure": "monsterfigure/Monster_8012010.png",
-        "Status": [
-            280120101
-        ],
         "Csxylic": "SCAntimatterRegion/8012010"
     },
     "801201017": {
@@ -36079,27 +30203,13 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    801201001,
-                    801201002
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    801201003
-                ]
-            }
+            801201001,
+            801201002
         ],
         "Rank": "MinionLv2",
         "Camp": 6,
         "Icon": "mostericon/Monster_8012010.png",
         "Figure": "monsterfigure/Monster_8012010.png",
-        "Status": [
-            280120101
-        ],
         "Csxylic": "SCAntimatterRegion/8012010"
     },
     "801201018": {
@@ -36127,27 +30237,13 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    801201001,
-                    801201002
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    801201003
-                ]
-            }
+            801201001,
+            801201002
         ],
         "Rank": "MinionLv2",
         "Camp": 6,
         "Icon": "mostericon/Monster_8012010.png",
         "Figure": "monsterfigure/Monster_8012010.png",
-        "Status": [
-            280120101
-        ],
         "Csxylic": "SCAntimatterRegion/8012010"
     },
     "801201019": {
@@ -36175,27 +30271,13 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    801201001,
-                    801201002
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    801201003
-                ]
-            }
+            801201001,
+            801201002
         ],
         "Rank": "MinionLv2",
         "Camp": 6,
         "Icon": "mostericon/Monster_8012010.png",
         "Figure": "monsterfigure/Monster_8012010.png",
-        "Status": [
-            280120101
-        ],
         "Csxylic": "SCAntimatterRegion/8012010"
     },
     "801201020": {
@@ -36223,27 +30305,13 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    801201001,
-                    801201002
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    801201003
-                ]
-            }
+            801201001,
+            801201002
         ],
         "Rank": "MinionLv2",
         "Camp": 6,
         "Icon": "mostericon/Monster_8012010.png",
         "Figure": "monsterfigure/Monster_8012010.png",
-        "Status": [
-            280120101
-        ],
         "Csxylic": "SCAntimatterRegion/8012010"
     },
     "801201021": {
@@ -36271,27 +30339,13 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    801201001,
-                    801201002
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    801201003
-                ]
-            }
+            801201001,
+            801201002
         ],
         "Rank": "MinionLv2",
         "Camp": 6,
         "Icon": "mostericon/Monster_8012010.png",
         "Figure": "monsterfigure/Monster_8012010.png",
-        "Status": [
-            280120101
-        ],
         "Csxylic": "SCAntimatterRegion/8012010"
     },
     "801201023": {
@@ -36319,27 +30373,13 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    801201001,
-                    801201002
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    801201003
-                ]
-            }
+            801201001,
+            801201002
         ],
         "Rank": "MinionLv2",
         "Camp": 6,
         "Icon": "mostericon/Monster_8012010.png",
         "Figure": "monsterfigure/Monster_8012010.png",
-        "Status": [
-            280120101
-        ],
         "Csxylic": "SCAntimatterRegion/8012010"
     },
     "801201024": {
@@ -36367,27 +30407,13 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    801201001,
-                    801201002
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    801201003
-                ]
-            }
+            801201001,
+            801201002
         ],
         "Rank": "MinionLv2",
         "Camp": 6,
         "Icon": "mostericon/Monster_8012010.png",
         "Figure": "monsterfigure/Monster_8012010.png",
-        "Status": [
-            280120101
-        ],
         "Csxylic": "SCAntimatterRegion/8012010"
     },
     "801201025": {
@@ -36415,27 +30441,13 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    801201001,
-                    801201002
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    801201003
-                ]
-            }
+            801201001,
+            801201002
         ],
         "Rank": "MinionLv2",
         "Camp": 6,
         "Icon": "mostericon/Monster_8012010.png",
         "Figure": "monsterfigure/Monster_8012010.png",
-        "Status": [
-            280120101
-        ],
         "Csxylic": "SCAntimatterRegion/8012010"
     },
     "801201026": {
@@ -36466,27 +30478,13 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    801201001,
-                    801201002
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    801201003
-                ]
-            }
+            801201001,
+            801201002
         ],
         "Rank": "MinionLv2",
         "Camp": 6,
         "Icon": "mostericon/Monster_8012010.png",
         "Figure": "monsterfigure/Monster_8012010.png",
-        "Status": [
-            280120101
-        ],
         "Csxylic": "SCAntimatterRegion/8012010"
     },
     "801201027": {
@@ -36514,27 +30512,13 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    801201001,
-                    801201002
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    801201003
-                ]
-            }
+            801201001,
+            801201002
         ],
         "Rank": "MinionLv2",
         "Camp": 6,
         "Icon": "mostericon/Monster_8012010.png",
         "Figure": "monsterfigure/Monster_8012010.png",
-        "Status": [
-            280120101
-        ],
         "Csxylic": "SCAntimatterRegion/8012010"
     },
     "801201028": {
@@ -36562,27 +30546,13 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    801201001,
-                    801201002
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    801201003
-                ]
-            }
+            801201001,
+            801201002
         ],
         "Rank": "MinionLv2",
         "Camp": 6,
         "Icon": "mostericon/Monster_8012010.png",
         "Figure": "monsterfigure/Monster_8012010.png",
-        "Status": [
-            280120101
-        ],
         "Csxylic": "SCAntimatterRegion/8012010"
     },
     "801201029": {
@@ -36611,27 +30581,13 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    801201001,
-                    801201002
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    801201003
-                ]
-            }
+            801201001,
+            801201002
         ],
         "Rank": "MinionLv2",
         "Camp": 6,
         "Icon": "mostericon/Monster_8012010.png",
         "Figure": "monsterfigure/Monster_8012010.png",
-        "Status": [
-            280120101
-        ],
         "Csxylic": "SCAntimatterRegion/8012010"
     },
     "801202001": {
@@ -36659,13 +30615,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    801202001,
-                    801202002
-                ]
-            }
+            801202001,
+            801202002
         ],
         "Rank": "MinionLv2",
         "Camp": 6,
@@ -36701,13 +30652,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    801202001,
-                    801202002
-                ]
-            }
+            801202001,
+            801202002
         ],
         "Rank": "MinionLv2",
         "Camp": 6,
@@ -36743,13 +30689,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    801202001,
-                    801202002
-                ]
-            }
+            801202001,
+            801202002
         ],
         "Rank": "MinionLv2",
         "Camp": 6,
@@ -36785,13 +30726,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    801202001,
-                    801202002
-                ]
-            }
+            801202001,
+            801202002
         ],
         "Rank": "MinionLv2",
         "Camp": 6,
@@ -36827,13 +30763,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    801202001,
-                    801202002
-                ]
-            }
+            801202001,
+            801202002
         ],
         "Rank": "MinionLv2",
         "Camp": 6,
@@ -36869,13 +30800,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    801202001,
-                    801202002
-                ]
-            }
+            801202001,
+            801202002
         ],
         "Rank": "MinionLv2",
         "Camp": 6,
@@ -36914,13 +30840,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    801202001,
-                    801202002
-                ]
-            }
+            801202001,
+            801202002
         ],
         "Rank": "MinionLv2",
         "Camp": 6,
@@ -36959,13 +30880,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    801202001,
-                    801202002
-                ]
-            }
+            801202001,
+            801202002
         ],
         "Rank": "MinionLv2",
         "Camp": 6,
@@ -37001,13 +30917,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    801202001,
-                    801202002
-                ]
-            }
+            801202001,
+            801202002
         ],
         "Rank": "MinionLv2",
         "Camp": 6,
@@ -37046,13 +30957,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    801202001,
-                    801202002
-                ]
-            }
+            801202001,
+            801202002
         ],
         "Rank": "MinionLv2",
         "Camp": 6,
@@ -37088,13 +30994,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    801202001,
-                    801202002
-                ]
-            }
+            801202001,
+            801202002
         ],
         "Rank": "MinionLv2",
         "Camp": 6,
@@ -37130,13 +31031,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    801202001,
-                    801202002
-                ]
-            }
+            801202001,
+            801202002
         ],
         "Rank": "MinionLv2",
         "Camp": 6,
@@ -37172,13 +31068,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    801202001,
-                    801202002
-                ]
-            }
+            801202001,
+            801202002
         ],
         "Rank": "MinionLv2",
         "Camp": 6,
@@ -37217,13 +31108,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    801202101,
-                    801202102
-                ]
-            }
+            801202101,
+            801202102
         ],
         "Rank": "MinionLv2",
         "Camp": 0,
@@ -37261,13 +31147,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    801202101,
-                    801202102
-                ]
-            }
+            801202101,
+            801202102
         ],
         "Rank": "MinionLv2",
         "Camp": 0,
@@ -37302,13 +31183,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    801202101,
-                    801202102
-                ]
-            }
+            801202101,
+            801202102
         ],
         "Rank": "MinionLv2",
         "Camp": 0,
@@ -37343,13 +31219,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    801203001,
-                    801203002
-                ]
-            }
+            801203001,
+            801203002
         ],
         "Rank": "MinionLv2",
         "Camp": 6,
@@ -37386,13 +31257,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    801203001,
-                    801203002
-                ]
-            }
+            801203001,
+            801203002
         ],
         "Rank": "MinionLv2",
         "Camp": 6,
@@ -37432,13 +31298,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    801203001,
-                    801203002
-                ]
-            }
+            801203001,
+            801203002
         ],
         "Rank": "MinionLv2",
         "Camp": 6,
@@ -37475,13 +31336,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    801203001,
-                    801203002
-                ]
-            }
+            801203001,
+            801203002
         ],
         "Rank": "MinionLv2",
         "Camp": 6,
@@ -37518,13 +31374,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    801203001,
-                    801203002
-                ]
-            }
+            801203001,
+            801203002
         ],
         "Rank": "MinionLv2",
         "Camp": 6,
@@ -37564,13 +31415,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    801203001,
-                    801203002
-                ]
-            }
+            801203001,
+            801203002
         ],
         "Rank": "MinionLv2",
         "Camp": 6,
@@ -37607,13 +31453,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    801203001,
-                    801203002
-                ]
-            }
+            801203001,
+            801203002
         ],
         "Rank": "MinionLv2",
         "Camp": 6,
@@ -37653,13 +31494,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    801203001,
-                    801203002
-                ]
-            }
+            801203001,
+            801203002
         ],
         "Rank": "MinionLv2",
         "Camp": 6,
@@ -37696,16 +31532,11 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    801301001,
-                    801301002,
-                    801301003,
-                    801301004,
-                    801301005
-                ]
-            }
+            801301001,
+            801301002,
+            801301003,
+            801301004,
+            801301005
         ],
         "Rank": "Elite",
         "Camp": 6,
@@ -37742,16 +31573,11 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    801301001,
-                    801301002,
-                    801301003,
-                    801301004,
-                    801301005
-                ]
-            }
+            801301001,
+            801301002,
+            801301003,
+            801301004,
+            801301005
         ],
         "Rank": "Elite",
         "Camp": 6,
@@ -37788,16 +31614,11 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    801301001,
-                    801301002,
-                    801301003,
-                    801301004,
-                    801301005
-                ]
-            }
+            801301001,
+            801301002,
+            801301003,
+            801301004,
+            801301005
         ],
         "Rank": "Elite",
         "Camp": 6,
@@ -37834,16 +31655,11 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    801301001,
-                    801301002,
-                    801301003,
-                    801301004,
-                    801301005
-                ]
-            }
+            801301001,
+            801301002,
+            801301003,
+            801301004,
+            801301005
         ],
         "Rank": "Elite",
         "Camp": 6,
@@ -37880,16 +31696,11 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    801301001,
-                    801301002,
-                    801301003,
-                    801301004,
-                    801301005
-                ]
-            }
+            801301001,
+            801301002,
+            801301003,
+            801301004,
+            801301005
         ],
         "Rank": "Elite",
         "Camp": 6,
@@ -37926,16 +31737,11 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    801301001,
-                    801301002,
-                    801301003,
-                    801301004,
-                    801301005
-                ]
-            }
+            801301001,
+            801301002,
+            801301003,
+            801301004,
+            801301005
         ],
         "Rank": "Elite",
         "Camp": 6,
@@ -37972,16 +31778,11 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    801301001,
-                    801301002,
-                    801301003,
-                    801301004,
-                    801301005
-                ]
-            }
+            801301001,
+            801301002,
+            801301003,
+            801301004,
+            801301005
         ],
         "Rank": "Elite",
         "Camp": 6,
@@ -38018,16 +31819,11 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    801301001,
-                    801301002,
-                    801301003,
-                    801301004,
-                    801301005
-                ]
-            }
+            801301001,
+            801301002,
+            801301003,
+            801301004,
+            801301005
         ],
         "Rank": "Elite",
         "Camp": 6,
@@ -38064,16 +31860,11 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    801301001,
-                    801301002,
-                    801301003,
-                    801301004,
-                    801301005
-                ]
-            }
+            801301001,
+            801301002,
+            801301003,
+            801301004,
+            801301005
         ],
         "Rank": "Elite",
         "Camp": 6,
@@ -38110,16 +31901,11 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    801301001,
-                    801301002,
-                    801301003,
-                    801301004,
-                    801301005
-                ]
-            }
+            801301001,
+            801301002,
+            801301003,
+            801301004,
+            801301005
         ],
         "Rank": "Elite",
         "Camp": 6,
@@ -38160,16 +31946,11 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    801301001,
-                    801301002,
-                    801301003,
-                    801301004,
-                    801301005
-                ]
-            }
+            801301001,
+            801301002,
+            801301003,
+            801301004,
+            801301005
         ],
         "Rank": "Elite",
         "Camp": 6,
@@ -38209,16 +31990,11 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    801301001,
-                    801301002,
-                    801301003,
-                    801301004,
-                    801301005
-                ]
-            }
+            801301001,
+            801301002,
+            801301003,
+            801301004,
+            801301005
         ],
         "Rank": "Elite",
         "Camp": 6,
@@ -38259,16 +32035,11 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    801301001,
-                    801301002,
-                    801301003,
-                    801301004,
-                    801301005
-                ]
-            }
+            801301001,
+            801301002,
+            801301003,
+            801301004,
+            801301005
         ],
         "Rank": "Elite",
         "Camp": 6,
@@ -38309,16 +32080,11 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    801301001,
-                    801301002,
-                    801301003,
-                    801301004,
-                    801301005
-                ]
-            }
+            801301001,
+            801301002,
+            801301003,
+            801301004,
+            801301005
         ],
         "Rank": "Elite",
         "Camp": 6,
@@ -38358,16 +32124,11 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    801301001,
-                    801301002,
-                    801301003,
-                    801301004,
-                    801301005
-                ]
-            }
+            801301001,
+            801301002,
+            801301003,
+            801301004,
+            801301005
         ],
         "Rank": "Elite",
         "Camp": 6,
@@ -38407,16 +32168,11 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    801301001,
-                    801301002,
-                    801301003,
-                    801301004,
-                    801301005
-                ]
-            }
+            801301001,
+            801301002,
+            801301003,
+            801301004,
+            801301005
         ],
         "Rank": "Elite",
         "Camp": 6,
@@ -38453,16 +32209,11 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    801301001,
-                    801301002,
-                    801301003,
-                    801301004,
-                    801301005
-                ]
-            }
+            801301001,
+            801301002,
+            801301003,
+            801301004,
+            801301005
         ],
         "Rank": "Elite",
         "Camp": 6,
@@ -38502,16 +32253,11 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    801301001,
-                    801301002,
-                    801301003,
-                    801301004,
-                    801301005
-                ]
-            }
+            801301001,
+            801301002,
+            801301003,
+            801301004,
+            801301005
         ],
         "Rank": "Elite",
         "Camp": 6,
@@ -38551,16 +32297,11 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    801301001,
-                    801301002,
-                    801301003,
-                    801301004,
-                    801301005
-                ]
-            }
+            801301001,
+            801301002,
+            801301003,
+            801301004,
+            801301005
         ],
         "Rank": "Elite",
         "Camp": 6,
@@ -38597,20 +32338,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    802201001,
-                    802201002,
-                    802201004
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    802201003
-                ]
-            }
+            802201001,
+            802201002,
+            802201004
         ],
         "Rank": "MinionLv2",
         "Camp": 8,
@@ -38655,20 +32385,9 @@ var _monster_2 = {
             "Frozen": 0.75
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    802202001,
-                    802202002,
-                    802202004
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    802202003
-                ]
-            }
+            802202001,
+            802202002,
+            802202004
         ],
         "Rank": "MinionLv2",
         "Camp": 8,
@@ -38708,20 +32427,9 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    802202001,
-                    802202002,
-                    802202004
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    802202003
-                ]
-            }
+            802202001,
+            802202002,
+            802202004
         ],
         "Rank": "MinionLv2",
         "Camp": 8,
@@ -38761,20 +32469,9 @@ var _monster_2 = {
             "Frozen": 0.75
         },
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    802202001,
-                    802202002,
-                    802202004
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    802202003
-                ]
-            }
+            802202001,
+            802202002,
+            802202004
         ],
         "Rank": "MinionLv2",
         "Camp": 8,
@@ -38812,36 +32509,13 @@ var _monster_2 = {
         "StatusRESBase": 0.3,
         "HPCount": 2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    802401101,
-                    802401102,
-                    802401103,
-                    802401104
-                ]
-            },
-            {
-                "Phase": 2,
-                "Skills": [
-                    802401101,
-                    802401102,
-                    802401103,
-                    802401104,
-                    802401105,
-                    802401106,
-                    802401109
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    802401107,
-                    802401108,
-                    802401110,
-                    802401111
-                ]
-            }
+            802401101,
+            802401102,
+            802401103,
+            802401104,
+            802401105,
+            802401106,
+            802401109
         ],
         "Rank": "LittleBoss",
         "Camp": 8,
@@ -38849,7 +32523,6 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_8024010.png",
         "Status": [
             280240101,
-            280240102,
             280240103
         ],
         "Csxylic": "SCTheSwarm/8024011"
@@ -38883,32 +32556,12 @@ var _monster_2 = {
         },
         "HPCount": 2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    802501001,
-                    802501002,
-                    802501003,
-                    802501005
-                ]
-            },
-            {
-                "Phase": 2,
-                "Skills": [
-                    802501001,
-                    802501002,
-                    802501006,
-                    802501007
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    802501004,
-                    802501008,
-                    802501009
-                ]
-            }
+            802501001,
+            802501002,
+            802501003,
+            802501005,
+            802501006,
+            802501007
         ],
         "Rank": "BigBoss",
         "Camp": 8,
@@ -38941,19 +32594,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    803201001,
-                    803201002
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    803201003
-                ]
-            }
+            803201001,
+            803201002
         ],
         "Rank": "MinionLv2",
         "Camp": 9,
@@ -38989,19 +32631,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    803201001,
-                    803201002
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    803201003
-                ]
-            }
+            803201001,
+            803201002
         ],
         "Rank": "MinionLv2",
         "Camp": 9,
@@ -39037,19 +32668,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    803201001,
-                    803201002
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    803201003
-                ]
-            }
+            803201001,
+            803201002
         ],
         "Rank": "MinionLv2",
         "Camp": 9,
@@ -39086,19 +32706,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    803201001,
-                    803201002
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    803201003
-                ]
-            }
+            803201001,
+            803201002
         ],
         "Rank": "MinionLv2",
         "Camp": 9,
@@ -39139,19 +32748,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    803201001,
-                    803201002
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    803201003
-                ]
-            }
+            803201001,
+            803201002
         ],
         "Rank": "MinionLv2",
         "Camp": 9,
@@ -39187,19 +32785,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    803201001,
-                    803201002
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    803201003
-                ]
-            }
+            803201001,
+            803201002
         ],
         "Rank": "MinionLv2",
         "Camp": 9,
@@ -39235,19 +32822,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    803202001,
-                    803202002
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    803202003
-                ]
-            }
+            803202001,
+            803202002
         ],
         "Rank": "MinionLv2",
         "Camp": 9,
@@ -39283,19 +32859,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    803202001,
-                    803202002
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    803202003
-                ]
-            }
+            803202001,
+            803202002
         ],
         "Rank": "MinionLv2",
         "Camp": 9,
@@ -39331,19 +32896,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    803202001,
-                    803202002
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    803202003
-                ]
-            }
+            803202001,
+            803202002
         ],
         "Rank": "MinionLv2",
         "Camp": 9,
@@ -39380,19 +32934,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    803202001,
-                    803202002
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    803202003
-                ]
-            }
+            803202001,
+            803202002
         ],
         "Rank": "MinionLv2",
         "Camp": 9,
@@ -39431,19 +32974,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    803202001,
-                    803202002
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    803202003
-                ]
-            }
+            803202001,
+            803202002
         ],
         "Rank": "MinionLv2",
         "Camp": 9,
@@ -39479,19 +33011,8 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.1,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    803202001,
-                    803202002
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    803202003
-                ]
-            }
+            803202001,
+            803202002
         ],
         "Rank": "MinionLv2",
         "Camp": 9,
@@ -39527,18 +33048,13 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    803301001,
-                    803301002,
-                    803301003,
-                    803301004,
-                    803301005,
-                    803301006,
-                    803301007
-                ]
-            }
+            803301001,
+            803301002,
+            803301003,
+            803301004,
+            803301005,
+            803301006,
+            803301007
         ],
         "Rank": "Elite",
         "Camp": 9,
@@ -39577,18 +33093,13 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    803301001,
-                    803301002,
-                    803301003,
-                    803301004,
-                    803301005,
-                    803301006,
-                    803301007
-                ]
-            }
+            803301001,
+            803301002,
+            803301003,
+            803301004,
+            803301005,
+            803301006,
+            803301007
         ],
         "Rank": "Elite",
         "Camp": 9,
@@ -39628,18 +33139,13 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    803301001,
-                    803301002,
-                    803301003,
-                    803301004,
-                    803301005,
-                    803301006,
-                    803301007
-                ]
-            }
+            803301001,
+            803301002,
+            803301003,
+            803301004,
+            803301005,
+            803301006,
+            803301007
         ],
         "Rank": "Elite",
         "Camp": 9,
@@ -39679,18 +33185,13 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    803301001,
-                    803301002,
-                    803301003,
-                    803301004,
-                    803301005,
-                    803301006,
-                    803301007
-                ]
-            }
+            803301001,
+            803301002,
+            803301003,
+            803301004,
+            803301005,
+            803301006,
+            803301007
         ],
         "Rank": "Elite",
         "Camp": 9,
@@ -39726,18 +33227,13 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    803301001,
-                    803301002,
-                    803301003,
-                    803301004,
-                    803301005,
-                    803301006,
-                    803301007
-                ]
-            }
+            803301001,
+            803301002,
+            803301003,
+            803301004,
+            803301005,
+            803301006,
+            803301007
         ],
         "Rank": "Elite",
         "Camp": 9,
@@ -39776,24 +33272,13 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    803301101,
-                    803301102,
-                    803301103,
-                    803301104,
-                    803301105,
-                    803301106,
-                    803301108
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    803301107
-                ]
-            }
+            803301101,
+            803301102,
+            803301103,
+            803301104,
+            803301105,
+            803301106,
+            803301108
         ],
         "Rank": "Elite",
         "Camp": 0,
@@ -39833,23 +33318,11 @@ var _monster_2 = {
         },
         "StatusRESBase": 0.2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    803301201,
-                    803301202,
-                    803301203,
-                    803301204,
-                    803301207
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    803301205,
-                    803301206
-                ]
-            }
+            803301201,
+            803301202,
+            803301203,
+            803301204,
+            803301207
         ],
         "Rank": "Elite",
         "Camp": 0,
@@ -39886,34 +33359,14 @@ var _monster_2 = {
         },
         "HPCount": 2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    803401001,
-                    803401002,
-                    803401003,
-                    803401004,
-                    803401006,
-                    803401008
-                ]
-            },
-            {
-                "Phase": 2,
-                "Skills": [
-                    803401001,
-                    803401002,
-                    803401003,
-                    803401005,
-                    803401007,
-                    803401008
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    803401009
-                ]
-            }
+            803401001,
+            803401002,
+            803401003,
+            803401004,
+            803401005,
+            803401006,
+            803401007,
+            803401008
         ],
         "Rank": "LittleBoss",
         "Camp": 9,
@@ -39953,34 +33406,14 @@ var _monster_2 = {
         },
         "HPCount": 2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    803401001,
-                    803401002,
-                    803401003,
-                    803401004,
-                    803401006,
-                    803401008
-                ]
-            },
-            {
-                "Phase": 2,
-                "Skills": [
-                    803401001,
-                    803401002,
-                    803401003,
-                    803401005,
-                    803401007,
-                    803401008
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    803401009
-                ]
-            }
+            803401001,
+            803401002,
+            803401003,
+            803401004,
+            803401005,
+            803401006,
+            803401007,
+            803401008
         ],
         "Rank": "LittleBoss",
         "Camp": 9,
@@ -40020,34 +33453,14 @@ var _monster_2 = {
         },
         "HPCount": 2,
         "Skills": [
-            {
-                "Phase": 1,
-                "Skills": [
-                    803401001,
-                    803401002,
-                    803401003,
-                    803401004,
-                    803401006,
-                    803401008
-                ]
-            },
-            {
-                "Phase": 2,
-                "Skills": [
-                    803401001,
-                    803401002,
-                    803401003,
-                    803401005,
-                    803401007,
-                    803401008
-                ]
-            },
-            {
-                "Phase": 0,
-                "Skills": [
-                    803401009
-                ]
-            }
+            803401001,
+            803401002,
+            803401003,
+            803401004,
+            803401005,
+            803401006,
+            803401007,
+            803401008
         ],
         "Rank": "LittleBoss",
         "Camp": 9,

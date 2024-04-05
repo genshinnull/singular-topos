@@ -579,46 +579,10 @@ $(function () {
     function renderSkill(cur_mon) {
         $('.mon_body').render({
             template: {
-                section: '',
-                class: 'skill_phase'
-            }
-        })
-        cur_mon.Skills.forEach(function (phase, i) {
-            $('.skill_phase').render({
-                schedule: txt.SkillPhase[phase.Phase][lang],
-                a: {
-                    'data-id': phase.Phase + 1
-                },
-                event: {
-                    click: function (d) {
-                        if ($(d.sender).hasClass('active')) {
-                            return;
-                        }
-                        $(d.sender).addClass('active').siblings('schedule').removeClass('active');
-                        renderSkillPhase(cur_mon, i)
-                    }
-                }
-            })
-        })
-        $('.mon_body').render({
-            template: {
                 div: '',
                 class: 'mon_body_'
             }
         })
-        if (cur_mon.Skills.length) {
-            if ((cur_mon.Skills.length > 1) && (cur_mon.Skills[0].Phase == 0)) {
-                renderSkillPhase(cur_mon, 1)
-                $('.skill_phase schedule:nth-child(2)').addClass('active')
-            } else {
-                renderSkillPhase(cur_mon, 0)
-                $('.skill_phase schedule:nth-child(1)').addClass('active')
-            }
-        }
-        renderStatus(cur_mon.Status)
-    }
-
-    function renderSkillPhase(cur_mon, i) {
         $('.mon_body_').empty()
         $('.mon_body_').render({
             p: txt.Chart_Subtitle[lang],
@@ -630,7 +594,7 @@ $(function () {
                 class: 'dmg_show'
             })
         }
-        var sk = cur_mon.Skills[i].Skills
+        var sk = cur_mon.Skills
         sk.forEach(function (skid) {
             var skill = _monsterskill[skid]
             $('.mon_body_').render({
@@ -674,51 +638,63 @@ $(function () {
                             class: 'a_section_head'
                         },
                         {
-                            div: function () {
-                                var COL = elemcolor[skill.Elem]
-                                if (!skill.DMG) {
-                                    var v1 = 0
-                                    var v2 = 0
-                                    var v3 = 0
-                                    var v4 = 0
-                                    var v5 = 0
-                                } else {
-                                    var v1 = skill.DMG[0] ? skill.DMG[0]: 0
-                                    var v2 = skill.DMG[1] ? skill.DMG[1]: 0
-                                    var v3 = skill.DMG[2] ? skill.DMG[2]: 0
-                                    var v4 = skill.DMG[3] ? skill.DMG[3]: 0
-                                    var v5 = skill.DMG[4] ? skill.DMG[4]: 0
-                                }
-                                if (IS_DMG) {
-                                    var ignoredef = skill.DEFIgnore ? skill.DEFIgnore : 0
-                                    var defcoeff = (10 * LV + 200) / (10 * LV + 200 + (1 - ignoredef) * DEF)
-                                    var atk = cur_mon.Stats.ATK * _elitegroup[EG].AttackRatio * _hardlevelgroup[HLG][LV - 1].ATK + (cur_mon.StatsExtra ? (cur_mon.StatsExtra.ATK ? cur_mon.StatsExtra.ATK : 0) : 0)
-                                    var s1 = '<color style="color:#' + COL +  ';"><b>' + Math.floor(v1 * atk * defcoeff) + '</b></color>'
-                                    var s2 = '<color style="color:#' + COL +  ';"><b>' + Math.floor(v2 * atk * defcoeff) + '</b></color>'
-                                    var s3 = '<color style="color:#' + COL +  ';"><b>' + Math.floor(v3 * atk * defcoeff) + '</b></color>'
-                                    var s4 = '<color style="color:#' + COL +  ';"><b>' + Math.floor(v4 * atk * defcoeff) + '</b></color>'
-                                    var s5 = '<color style="color:#' + COL +  ';"><b>' + Math.floor(v5 * atk * defcoeff) + '</b></color>'
-                                } else {
-                                    var s1 = '<color style="color:#' + COL +  ';"><b>' + (v1 * 100).toFixed(1).replace('.0', '') + '%</b></color>'
-                                    var s2 = '<color style="color:#' + COL +  ';"><b>' + (v2 * 100).toFixed(1).replace('.0', '') + '%</b></color>'
-                                    var s3 = '<color style="color:#' + COL +  ';"><b>' + (v3 * 100).toFixed(1).replace('.0', '') + '%</b></color>'
-                                    var s4 = '<color style="color:#' + COL +  ';"><b>' + (v4 * 100).toFixed(1).replace('.0', '') + '%</b></color>'
-                                    var s5 = '<color style="color:#' + COL +  ';"><b>' + (v5 * 100).toFixed(1).replace('.0', '') + '%</b></color>'
-                                }
-                                var pre = skill.Desc.replaceAll("#", "</color>").replaceAll("@", "<color style='color:#f29e38;'>").replaceAll("``", "<b>").replaceAll("`", "</b>").replaceAll("\n", "<br>").replaceAll('<1>', s1).replaceAll('<2>', s2).replaceAll('<3>', s3).replaceAll('<4>', s4).replaceAll('<5>', s5)
-                                if (skill.EE && skill.EE.length) {
-                                    if (skill.NEE && (lang3 == 'CH' || lang3 == 'EN')) {
-                                        return pre
-                                    } else {
-                                        skill.EE.forEach(function (u) {
-                                            pre += '<p style="height:0.7em;width:100%;margin:0;"> </p><b><color style="color:#f29e38;">' + _ee[u].N + '</color></b><br>' + _ee[u].D
-                                        })
-                                        return pre
+                            div: [
+                                {
+                                    p: txt.Phase[lang3] + skill.P,
+                                    class: 'phase',
+                                    when: (cur_mon.HPCount && (cur_mon.HPCount > 1))
+                                },
+                                {
+                                    div: function () {
+                                        var COL = elemcolor[skill.Elem]
+                                        if (!skill.DMG) {
+                                            var v1 = 0
+                                            var v2 = 0
+                                            var v3 = 0
+                                            var v4 = 0
+                                            var v5 = 0
+                                        } else {
+                                            var v1 = skill.DMG[0] ? skill.DMG[0]: 0
+                                            var v2 = skill.DMG[1] ? skill.DMG[1]: 0
+                                            var v3 = skill.DMG[2] ? skill.DMG[2]: 0
+                                            var v4 = skill.DMG[3] ? skill.DMG[3]: 0
+                                            var v5 = skill.DMG[4] ? skill.DMG[4]: 0
+                                        }
+                                        if (IS_DMG) {
+                                            var ignoredef = skill.DEFIgnore ? skill.DEFIgnore : 0
+                                            var defcoeff = (10 * LV + 200) / (10 * LV + 200 + (1 - ignoredef) * DEF)
+                                            var atk = cur_mon.Stats.ATK * _elitegroup[EG].AttackRatio * _hardlevelgroup[HLG][LV - 1].ATK + (cur_mon.StatsExtra ? (cur_mon.StatsExtra.ATK ? cur_mon.StatsExtra.ATK : 0) : 0)
+                                            var s1 = '<color style="color:#' + COL +  ';"><b>' + Math.floor(v1 * atk * defcoeff) + '</b></color>'
+                                            var s2 = '<color style="color:#' + COL +  ';"><b>' + Math.floor(v2 * atk * defcoeff) + '</b></color>'
+                                            var s3 = '<color style="color:#' + COL +  ';"><b>' + Math.floor(v3 * atk * defcoeff) + '</b></color>'
+                                            var s4 = '<color style="color:#' + COL +  ';"><b>' + Math.floor(v4 * atk * defcoeff) + '</b></color>'
+                                            var s5 = '<color style="color:#' + COL +  ';"><b>' + Math.floor(v5 * atk * defcoeff) + '</b></color>'
+                                        } else {
+                                            var s1 = '<color style="color:#' + COL +  ';"><b>' + (v1 * 100).toFixed(1).replace('.0', '') + '%</b></color>'
+                                            var s2 = '<color style="color:#' + COL +  ';"><b>' + (v2 * 100).toFixed(1).replace('.0', '') + '%</b></color>'
+                                            var s3 = '<color style="color:#' + COL +  ';"><b>' + (v3 * 100).toFixed(1).replace('.0', '') + '%</b></color>'
+                                            var s4 = '<color style="color:#' + COL +  ';"><b>' + (v4 * 100).toFixed(1).replace('.0', '') + '%</b></color>'
+                                            var s5 = '<color style="color:#' + COL +  ';"><b>' + (v5 * 100).toFixed(1).replace('.0', '') + '%</b></color>'
+                                        }
+                                        var pre = skill.Desc.replaceAll("#", "</color>").replaceAll("@", "<color style='color:#f29e38;'>").replaceAll("``", "<b>").replaceAll("`", "</b>").replaceAll("\n", "<br>").replaceAll("<br><br>", '<p style="height:0.7em;width:100%;margin:0;"> </p>').replaceAll('<1>', s1).replaceAll('<2>', s2).replaceAll('<3>', s3).replaceAll('<4>', s4).replaceAll('<5>', s5)
+                                        if (skill.EE && skill.EE.length) {
+                                            if (skill.NEE && (lang3 == 'CH' || lang3 == 'EN')) {
+                                                return pre
+                                            } else {
+                                                skill.EE.forEach(function (u) {
+                                                    pre += '<p style="height:0.7em;width:100%;margin:0;"> </p><b><color style="color:#f29e38;">' + _ee[u].N + '</color></b><br>' + _ee[u].D
+                                                })
+                                                return pre
+                                            }
+                                        } else {
+                                            return pre
+                                        }
+                                    },
+                                    style: {
+                                        'margin': '0'
                                     }
-                                } else {
-                                    return pre
                                 }
-                            },
+                            ],
                             class: 'a_section_content'
                         }
                     ],
@@ -726,6 +702,7 @@ $(function () {
                 }
             })
         })
+        renderStatus(cur_mon.Status)
     }
 
     function renderDMG() {

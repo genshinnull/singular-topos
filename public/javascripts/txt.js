@@ -89,6 +89,12 @@ var txt = {
             "EN": "Phase 3"
         },
     ],
+    "Phase": {
+        "CH": "阶段 ",
+        "EN": "Phase ",
+        "JP": "段階 ",
+        "KR": "단계 "
+    },
     "MonsterDMG": [
         {
             "CH": "敌方等级",
