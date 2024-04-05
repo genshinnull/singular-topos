@@ -28,7 +28,7 @@ $(function () {
     ]);
 
     $('body').on('click', '._menu_', function () {
-        popLinks(lang3)
+        popLinks(lang)
     })
 
     var a_w_r = 1

@@ -6226,7 +6226,7 @@ var _monster = {
             "Elec"
         ],
         "3": 1,
-        "4": "ヴォイドレンジャー・{RUBY_B#りゃくだつ}略奪{RUBY_E#}"
+        "4": "ヴォイドレンジャー・略奪"
     },
     "8012020": {
         "1": "monsterfigure/Monster_8012020.png",
@@ -6235,7 +6235,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "ヴォイドレンジャー・{RUBY_B#かい}改{RUBY_E#}ざん"
+        "4": "ヴォイドレンジャー・改ざん"
     },
     "8011020": {
         "1": "monsterfigure/Monster_8011020.png",
@@ -6244,7 +6244,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 1,
-        "4": "{RUBY_B#はん}反{RUBY_E#}バリオン"
+        "4": "反バリオン"
     },
     "8013010": {
         "1": "monsterfigure/Monster_8013010.png",
@@ -6254,7 +6254,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "ヴォイドレンジャー・{RUBY_B#じゅうりん}蹂躙{RUBY_E#}"
+        "4": "ヴォイドレンジャー・蹂躙"
     },
     "8011010": {
         "1": "monsterfigure/Monster_8011010.png",
@@ -6272,7 +6272,7 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "{RUBY_B#じどうきへい}自動機兵{RUBY_E#}・パウーク"
+        "4": "自動機兵・パウーク"
     },
     "1012010": {
         "1": "monsterfigure/Monster_1012010.png",
@@ -6281,7 +6281,7 @@ var _monster = {
             "Elec"
         ],
         "3": 1,
-        "4": "{RUBY_B#じどうきへい}自動機兵{RUBY_E#}・サバーカ"
+        "4": "自動機兵・サバーカ"
     },
     "1002050": {
         "1": "monsterfigure/Monster_1002050.png",
@@ -6290,7 +6290,7 @@ var _monster = {
             "Ice"
         ],
         "3": 1,
-        "4": "シルバーメイン・{RUBY_B#そげきしゅ}狙撃手{RUBY_E#}"
+        "4": "シルバーメイン・狙撃手"
     },
     "1013020": {
         "1": "monsterfigure/Monster_1013020.png",
@@ -6300,7 +6300,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "{RUBY_B#じどうきへい}自動機兵{RUBY_E#}・ヴォルク"
+        "4": "自動機兵・ヴォルク"
     },
     "8001010": {
         "1": "monsterfigure/Monster_8001010.png",
@@ -6309,7 +6309,7 @@ var _monster = {
             "Ice"
         ],
         "3": 1,
-        "4": "{RUBY_B#ほのお}炎{RUBY_E#}の{RUBY_B#ぞうぶつ}造物{RUBY_E#}"
+        "4": "炎の造物"
     },
     "1022010": {
         "1": "monsterfigure/Monster_1022010.png",
@@ -6319,7 +6319,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 1,
-        "4": "{RUBY_B#えいとう}永冬{RUBY_E#}の{RUBY_B#さいえい}災影{RUBY_E#}"
+        "4": "永冬の災影"
     },
     "8001020": {
         "1": "monsterfigure/Monster_8001020.png",
@@ -6328,7 +6328,7 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "{RUBY_B#しも}霜{RUBY_E#}の{RUBY_B#ぞうぶつ}造物{RUBY_E#}"
+        "4": "霜の造物"
     },
     "8003010": {
         "1": "monsterfigure/Monster_8003010.png",
@@ -6338,7 +6338,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 1,
-        "4": "{RUBY_B#うちゅう}宇宙{RUBY_E#}からの{RUBY_B#こおり}氷{RUBY_E#}"
+        "4": "宇宙からの氷"
     },
     "1002040": {
         "1": "monsterfigure/Monster_1002040.png",
@@ -6347,7 +6347,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 1,
-        "4": "シルバーメイン・{RUBY_B#このえ}近衛{RUBY_E#}"
+        "4": "シルバーメイン・近衛"
     },
     "1004030": {
         "1": "monsterfigure/Monster_1004030.png",
@@ -6367,7 +6367,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "{RUBY_B#じどうきへい}自動機兵{RUBY_E#}・ジューク"
+        "4": "自動機兵・ジューク"
     },
     "1013010": {
         "1": "monsterfigure/Monster_1013010.png",
@@ -6377,7 +6377,7 @@ var _monster = {
             "Elec"
         ],
         "3": 1,
-        "4": "{RUBY_B#じどうきへい}自動機兵{RUBY_E#}・グリズリー"
+        "4": "自動機兵・グリズリー"
     },
     "1022020": {
         "1": "monsterfigure/Monster_1022020.png",
@@ -6387,7 +6387,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "{RUBY_B#ふんか}焚火{RUBY_E#}の{RUBY_B#さいえい}災影{RUBY_E#}"
+        "4": "焚火の災影"
     },
     "1023010": {
         "1": "monsterfigure/Monster_1023010.png",
@@ -6397,7 +6397,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "{RUBY_B#しゃくえんはいかいしゃ}灼焔徘徊者{RUBY_E#}"
+        "4": "灼焔徘徊者"
     },
     "8003020": {
         "1": "monsterfigure/Monster_8003020.png",
@@ -6407,7 +6407,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 1,
-        "4": "{RUBY_B#うちゅう}宇宙{RUBY_E#}からの{RUBY_B#ほのお}炎{RUBY_E#}"
+        "4": "宇宙からの炎"
     },
     "1003010": {
         "1": "monsterfigure/Monster_1003010.png",
@@ -6417,7 +6417,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 1,
-        "4": "シルバーメイン・{RUBY_B#いかん}尉官{RUBY_E#}"
+        "4": "シルバーメイン・尉官"
     },
     "8002010": {
         "1": "monsterfigure/Monster_8002010.png",
@@ -6427,7 +6427,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 1,
-        "4": "{RUBY_B#きょすう}虚数{RUBY_E#}の{RUBY_B#は}葉{RUBY_E#}を{RUBY_B#お}織{RUBY_E#}る{RUBY_B#もの}者{RUBY_E#}"
+        "4": "虚数の葉を織る者"
     },
     "8003030": {
         "1": "monsterfigure/Monster_8003030.png",
@@ -6437,7 +6437,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 1,
-        "4": "{RUBY_B#しゅごしゃ}守護者{RUBY_E#}の{RUBY_B#かげ}影{RUBY_E#}"
+        "4": "守護者の影"
     },
     "1002030": {
         "1": "monsterfigure/Monster_1002030.png",
@@ -6447,7 +6447,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "シルバーメイン・{RUBY_B#ほうへい}砲兵{RUBY_E#}"
+        "4": "シルバーメイン・砲兵"
     },
     "8012030": {
         "1": "monsterfigure/Monster_8012030.png",
@@ -6457,7 +6457,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 1,
-        "4": "ヴォイドレンジャー・{RUBY_B#まっしょう}抹消{RUBY_E#}"
+        "4": "ヴォイドレンジャー・抹消"
     },
     "1023020": {
         "1": "monsterfigure/Monster_1023020.png",
@@ -6467,7 +6467,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 1,
-        "4": "{RUBY_B#れいかんはいかいしゃ}冷寒徘徊者{RUBY_E#}"
+        "4": "冷寒徘徊者"
     },
     "1002020": {
         "1": "monsterfigure/Monster_1002020.png",
@@ -6477,7 +6477,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "{RUBY_B#るろうしゃ}流浪者{RUBY_E#}"
+        "4": "流浪者"
     },
     "1014010": {
         "1": "monsterfigure/Monster_1014010.png",
@@ -6516,7 +6516,7 @@ var _monster = {
             "Elec"
         ],
         "3": 1,
-        "4": "{RUBY_B#かぜ}風{RUBY_E#}の{RUBY_B#ぞうぶつ}造物{RUBY_E#}"
+        "4": "風の造物"
     },
     "2012010": {
         "1": "monsterfigure/Monster_2012010.png",
@@ -6526,7 +6526,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "{RUBY_B#にゅうまきこう}入魔機巧{RUBY_E#}・{RUBY_B#とうかりゅうぎょ}灯火龍魚{RUBY_E#}"
+        "4": "入魔機巧・灯火龍魚"
     },
     "8001040": {
         "1": "monsterfigure/Monster_8001040.png",
@@ -6535,7 +6535,7 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "{RUBY_B#かみなり}雷{RUBY_E#}の{RUBY_B#ぞうぶつ}造物{RUBY_E#}"
+        "4": "雷の造物"
     },
     "2022050": {
         "1": "monsterfigure/Monster_2022050.png",
@@ -6545,7 +6545,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "{RUBY_B#ほうじょう}豊穣{RUBY_E#}の{RUBY_B#れいじゅう}霊獣{RUBY_E#}・{RUBY_B#けいぼく}奎木{RUBY_E#}"
+        "4": "豊穣の霊獣・奎木"
     },
     "2002010": {
         "1": "monsterfigure/Monster_2002010.png",
@@ -6555,7 +6555,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "{RUBY_B#うんきぐん}雲騎軍{RUBY_E#}・{RUBY_B#みまわりへいし}見廻兵士{RUBY_E#}"
+        "4": "雲騎軍・見廻兵士"
     },
     "2022060": {
         "1": "monsterfigure/Monster_2022060.png",
@@ -6565,7 +6565,7 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "{RUBY_B#やくおうひでん}薬王秘伝{RUBY_E#}・{RUBY_B#きげんし}器元士{RUBY_E#}"
+        "4": "薬王秘伝・器元士"
     },
     "2013010": {
         "1": "monsterfigure/Monster_2013010.png",
@@ -6575,7 +6575,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 1,
-        "4": "{RUBY_B#きんじん}金人{RUBY_E#}・{RUBY_B#もんばん}門番{RUBY_E#}"
+        "4": "金人・門番"
     },
     "2004020": {
         "1": "monsterfigure/Monster_2004020.png",
@@ -6585,7 +6585,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "{RUBY_B#うんきぎょうえい}雲騎驍衛{RUBY_E#}・{RUBY_B#げんきょう}彦卿{RUBY_E#}"
+        "4": "雲騎驍衛・彦卿"
     },
     "202202003": {
         "1": "monsterfigure/Monster_2022020.png",
@@ -6594,7 +6594,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 1,
-        "4": "{RUBY_B#やくおうひでん}薬王秘伝{RUBY_E#}・{RUBY_B#ないたんし}内丹士{RUBY_E#}"
+        "4": "薬王秘伝・内丹士"
     },
     "201301002": {
         "1": "monsterfigure/Monster_2013010.png",
@@ -6604,7 +6604,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 1,
-        "4": "{RUBY_B#きんじん}金人{RUBY_E#}・{RUBY_B#もんばん}門番{RUBY_E#}"
+        "4": "金人・門番"
     },
     "202302001": {
         "1": "monsterfigure/Monster_2023020.png",
@@ -6614,7 +6614,7 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "{RUBY_B#ほうじょう}豊穣{RUBY_E#}の{RUBY_B#れいじゅう}霊獣{RUBY_E#}・{RUBY_B#ちょうゆう}長右{RUBY_E#}"
+        "4": "豊穣の霊獣・長右"
     },
     "800101006": {
         "1": "monsterfigure/Monster_8001010.png",
@@ -6623,7 +6623,7 @@ var _monster = {
             "Ice"
         ],
         "3": 1,
-        "4": "{RUBY_B#ほのお}炎{RUBY_E#}の{RUBY_B#ぞうぶつ}造物{RUBY_E#}"
+        "4": "炎の造物"
     },
     "800105001": {
         "1": "monsterfigure/Monster_8001050.png",
@@ -6632,7 +6632,7 @@ var _monster = {
             "Elec"
         ],
         "3": 1,
-        "4": "{RUBY_B#かぜ}風{RUBY_E#}の{RUBY_B#ぞうぶつ}造物{RUBY_E#}"
+        "4": "風の造物"
     },
     "800104001": {
         "1": "monsterfigure/Monster_8001040.png",
@@ -6641,7 +6641,7 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "{RUBY_B#かみなり}雷{RUBY_E#}の{RUBY_B#ぞうぶつ}造物{RUBY_E#}"
+        "4": "雷の造物"
     },
     "800102008": {
         "1": "monsterfigure/Monster_8001020.png",
@@ -6650,7 +6650,7 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "{RUBY_B#しも}霜{RUBY_E#}の{RUBY_B#ぞうぶつ}造物{RUBY_E#}"
+        "4": "霜の造物"
     },
     "2022070": {
         "1": "monsterfigure/Monster_2022070.png",
@@ -6679,7 +6679,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 2,
-        "4": "{RUBY_B#ほうじょう}豊穣{RUBY_E#}の{RUBY_B#げんろく}玄鹿{RUBY_E#}"
+        "4": "豊穣の玄鹿"
     },
     "2022010": {
         "1": "monsterfigure/Monster_2022010.png",
@@ -6689,7 +6689,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 1,
-        "4": "{RUBY_B#まおん}魔陰{RUBY_E#}の{RUBY_B#み}身{RUBY_E#}・{RUBY_B#へいそつ}兵卒{RUBY_E#}"
+        "4": "魔陰の身・兵卒"
     },
     "202301008": {
         "1": "monsterfigure/Monster_2023010.png",
@@ -6699,7 +6699,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "{RUBY_B#やくおうひでん}薬王秘伝{RUBY_E#}・{RUBY_B#たんれんしゃ}鍛錬者{RUBY_E#}"
+        "4": "薬王秘伝・鍛錬者"
     },
     "2022040": {
         "1": "monsterfigure/Monster_2022040.png",
@@ -6709,7 +6709,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 1,
-        "4": "{RUBY_B#ほうじょう}豊穣{RUBY_E#}の{RUBY_B#れいじゅう}霊獣{RUBY_E#}・{RUBY_B#ろうきん}婁金{RUBY_E#}"
+        "4": "豊穣の霊獣・婁金"
     },
     "2023020": {
         "1": "monsterfigure/Monster_2023020.png",
@@ -6719,7 +6719,7 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "{RUBY_B#ほうじょう}豊穣{RUBY_E#}の{RUBY_B#れいじゅう}霊獣{RUBY_E#}・{RUBY_B#ちょうゆう}長右{RUBY_E#}"
+        "4": "豊穣の霊獣・長右"
     },
     "201201003": {
         "1": "monsterfigure/Monster_2012010.png",
@@ -6729,7 +6729,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "{RUBY_B#にゅうまきこう}入魔機巧{RUBY_E#}・{RUBY_B#とうかりゅうぎょ}灯火龍魚{RUBY_E#}"
+        "4": "入魔機巧・灯火龍魚"
     },
     "202303001": {
         "1": "monsterfigure/Monster_2023030.png",
@@ -6739,7 +6739,7 @@ var _monster = {
             "Elec"
         ],
         "3": 1,
-        "4": "{RUBY_B#しょうろてんにん}承露天人{RUBY_E#}"
+        "4": "承露天人"
     },
     "201102001": {
         "1": "monsterfigure/Monster_2011020.png",
@@ -6748,7 +6748,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 1,
-        "4": "{RUBY_B#にゅうまきこう}入魔機巧{RUBY_E#}・{RUBY_B#こくうんきん}黒雲金{RUBY_E#}ガマ"
+        "4": "入魔機巧・黒雲金ガマ"
     },
     "200401003": {
         "1": "monsterfigure/Monster_2004010.png",
@@ -6758,7 +6758,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "「{RUBY_B#せいかく}星核{RUBY_E#}ハンター」カフカ"
+        "4": "「星核ハンター」カフカ"
     },
     "201101001": {
         "1": "monsterfigure/Monster_2011010.png",
@@ -6767,7 +6767,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "{RUBY_B#にゅうまきこう}入魔機巧{RUBY_E#}・{RUBY_B#とうそつさんげい}統率狻猊{RUBY_E#}"
+        "4": "入魔機巧・統率狻猊"
     },
     "8003040": {
         "1": "monsterfigure/Monster_8003040.png",
@@ -6777,7 +6777,7 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "{RUBY_B#さんしょくしゃ}蚕食者{RUBY_E#}の{RUBY_B#かげ}影{RUBY_E#}"
+        "4": "蚕食者の影"
     },
     "8003050": {
         "1": "monsterfigure/Monster_8003050.png",
@@ -6796,7 +6796,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 1,
-        "4": "{RUBY_B#むそうかめん}無想仮面{RUBY_E#}"
+        "4": "無想仮面"
     },
     "2023010": {
         "1": "monsterfigure/Monster_2023010.png",
@@ -6806,7 +6806,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "{RUBY_B#やくおうひでん}薬王秘伝{RUBY_E#}・{RUBY_B#たんれんしゃ}鍛錬者{RUBY_E#}"
+        "4": "薬王秘伝・鍛錬者"
     },
     "2011010": {
         "1": "monsterfigure/Monster_2011010.png",
@@ -6815,7 +6815,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "{RUBY_B#にゅうまきこう}入魔機巧{RUBY_E#}・{RUBY_B#とうそつさんげい}統率狻猊{RUBY_E#}"
+        "4": "入魔機巧・統率狻猊"
     },
     "2011020": {
         "1": "monsterfigure/Monster_2011020.png",
@@ -6824,7 +6824,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 1,
-        "4": "{RUBY_B#にゅうまきこう}入魔機巧{RUBY_E#}・{RUBY_B#こくうんきん}黒雲金{RUBY_E#}ガマ"
+        "4": "入魔機巧・黒雲金ガマ"
     },
     "2004010": {
         "1": "monsterfigure/Monster_2004010.png",
@@ -6834,7 +6834,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "「{RUBY_B#せいかく}星核{RUBY_E#}ハンター」カフカ"
+        "4": "「星核ハンター」カフカ"
     },
     "1012021": {
         "1": "monsterfigure/Monster_1012020.png",
@@ -6852,7 +6852,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "{RUBY_B#やくおうひでん}薬王秘伝{RUBY_E#}・{RUBY_B#ないたんし}内丹士{RUBY_E#}"
+        "4": "薬王秘伝・内丹士"
     },
     "2023030": {
         "1": "monsterfigure/Monster_2023030.png",
@@ -6862,7 +6862,7 @@ var _monster = {
             "Elec"
         ],
         "3": 1,
-        "4": "{RUBY_B#しょうろてんにん}承露天人{RUBY_E#}"
+        "4": "承露天人"
     },
     "200402002": {
         "1": "monsterfigure/Monster_2004020.png",
@@ -6872,7 +6872,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "{RUBY_B#うんきぎょうえい}雲騎驍衛{RUBY_E#}・{RUBY_B#げんきょう}彦卿{RUBY_E#}"
+        "4": "雲騎驍衛・彦卿"
     },
     "8032020": {
         "1": "monsterfigure/Monster_8032020.png",
@@ -6882,7 +6882,7 @@ var _monster = {
             "Ice"
         ],
         "3": 1,
-        "4": "{RUBY_B#ひらしゃいん}平社員{RUBY_E#}・{RUBY_B#けいび}警備{RUBY_E#}"
+        "4": "平社員・警備"
     },
     "8033010": {
         "1": "monsterfigure/Monster_8033010.png",
@@ -6892,7 +6892,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "ベテラン{RUBY_B#しゃいん}社員{RUBY_E#}・チームリーダー"
+        "4": "ベテラン社員・チームリーダー"
     },
     "8032010": {
         "1": "monsterfigure/Monster_8032010.png",
@@ -6901,7 +6901,7 @@ var _monster = {
             "Ice"
         ],
         "3": 1,
-        "4": "{RUBY_B#ひらしゃいん}平社員{RUBY_E#}・{RUBY_B#がいきん}外勤{RUBY_E#}"
+        "4": "平社員・外勤"
     },
     "8024011": {
         "1": "monsterfigure/Monster_8024010.png",
@@ -6911,7 +6911,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 2,
-        "4": "スウォーム・{RUBY_B#しんちっちゅう}真蟄虫{RUBY_E#}"
+        "4": "スウォーム・真蟄虫"
     },
     "2022110": {
         "1": "monsterfigure/Monster_2022110.png",
@@ -6921,7 +6921,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 1,
-        "4": "{RUBY_B#まおんぶべん}魔陰武弁{RUBY_E#}"
+        "4": "魔陰武弁"
     },
     "2002030": {
         "1": "monsterfigure/Monster_2002030.png",
@@ -6931,7 +6931,7 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "{RUBY_B#ゆうふぶべん}幽府武弁{RUBY_E#}"
+        "4": "幽府武弁"
     },
     "2013020": {
         "1": "monsterfigure/Monster_2013020.png",
@@ -6941,7 +6941,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "{RUBY_B#きんじん}金人{RUBY_E#}・{RUBY_B#こうこん}勾魂{RUBY_E#}"
+        "4": "金人・勾魂"
     },
     "3024010": {
         "1": "monsterfigure/Monster_3024010.png",
@@ -6961,7 +6961,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "「{RUBY_B#せいかく}星核{RUBY_E#}ハンター」カフカ"
+        "4": "「星核ハンター」カフカ"
     },
     "3002010": {
         "1": "monsterfigure/Monster_3002010.png",
@@ -6971,7 +6971,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "ナイトメア{RUBY_B#げきだん}劇団{RUBY_E#}・Mr.{RUBY_B#えんまく}円幕{RUBY_E#}"
+        "4": "ナイトメア劇団・Mr.円幕"
     },
     "3003010": {
         "1": "monsterfigure/Monster_3003010.png",
@@ -6981,7 +6981,7 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "ナイトメア{RUBY_B#げきだん}劇団{RUBY_E#}・エクセスウェルダン"
+        "4": "ナイトメア劇団・エクセスウェルダン"
     },
     "3002030": {
         "1": "monsterfigure/Monster_3002030.png",
@@ -6991,7 +6991,7 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "ナイトメア{RUBY_B#げきだん}劇団{RUBY_E#}・ソーダドッグ"
+        "4": "ナイトメア劇団・ソーダドッグ"
     },
     "8022010": {
         "1": "monsterfigure/Monster_8022010.png",
@@ -7000,7 +7000,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "{RUBY_B#ようちっちゅう}幼蟄虫{RUBY_E#}"
+        "4": "幼蟄虫"
     },
     "8022020": {
         "1": "monsterfigure/Monster_8022020.png",
@@ -7010,7 +7010,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "{RUBY_B#じちっちゅう}次蟄虫{RUBY_E#}"
+        "4": "次蟄虫"
     },
     "3001010": {
         "1": "monsterfigure/Monster_3001010.png",
@@ -7019,7 +7019,7 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "ナイトメア{RUBY_B#げきだん}劇団{RUBY_E#}・スプリングディーラー"
+        "4": "ナイトメア劇団・スプリングディーラー"
     },
     "3003020": {
         "1": "monsterfigure/Monster_3003020.png",
@@ -7029,7 +7029,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "ナイトメア{RUBY_B#げきだん}劇団{RUBY_E#}・スウィート・ゴリラ"
+        "4": "ナイトメア劇団・スウィート・ゴリラ"
     },
     "101401009": {
         "1": "monsterfigure/Monster_1014010.png",
@@ -7049,7 +7049,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "「{RUBY_B#せいかく}星核{RUBY_E#}ハンター」サム"
+        "4": "「星核ハンター」サム"
     },
     "100402005": {
         "1": "monsterfigure/Monster_1004020.png",
@@ -7069,7 +7069,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 2,
-        "4": "{RUBY_B#きおくいき}記憶域{RUBY_E#}ミーム「{RUBY_B#し}死{RUBY_E#}へ{RUBY_B#む}向{RUBY_E#}かうのは{RUBY_B#なにもの}何物{RUBY_E#}」"
+        "4": "記憶域ミーム「死へ向かうのは何物」"
     },
     "100401004": {
         "1": "monsterfigure/Monster_1004010.png",
@@ -7089,7 +7089,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "{RUBY_B#うんきぎょうえい}雲騎驍衛{RUBY_E#}・{RUBY_B#げんきょう}彦卿{RUBY_E#}"
+        "4": "雲騎驍衛・彦卿"
     },
     "3013010": {
         "1": "monsterfigure/Monster_3013010.png",
@@ -7099,7 +7099,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "{RUBY_B#きおくいき}記憶域{RUBY_E#}ミーム「{RUBY_B#いか}怒{RUBY_E#}りの{RUBY_B#ぬ}抜{RUBY_E#}け{RUBY_B#がら}殻{RUBY_E#}」"
+        "4": "記憶域ミーム「怒りの抜け殻」"
     },
     "3002040": {
         "1": "monsterfigure/Monster_3002040.png",
@@ -7108,7 +7108,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 1,
-        "4": "ナイトメア{RUBY_B#げきだん}劇団{RUBY_E#}・ゼンマイ{RUBY_B#ぼうと}暴徒{RUBY_E#}"
+        "4": "ナイトメア劇団・ゼンマイ暴徒"
     },
     "100403002": {
         "1": "monsterfigure/Monster_1004030.png",
@@ -7128,7 +7128,7 @@ var _monster = {
             "Elec"
         ],
         "3": 2,
-        "4": "「{RUBY_B#じゅう}十{RUBY_E#}の{RUBY_B#せきしん}石心{RUBY_E#}」{RUBY_B#はくぎ}博戯{RUBY_E#}の{RUBY_B#さきんせき}砂金石{RUBY_E#}"
+        "4": "「十の石心」博戯の砂金石"
     },
     "3003050": {
         "1": "monsterfigure/Monster_3003050.png",
@@ -7148,7 +7148,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "{RUBY_B#きおくいき}記憶域{RUBY_E#}ミーム「{RUBY_B#かがみ}鏡{RUBY_E#}に{RUBY_B#ひそ}潜{RUBY_E#}むのは{RUBY_B#なにもの}何物{RUBY_E#}」"
+        "4": "記憶域ミーム「鏡に潜むのは何物」"
     },
     "3003030": {
         "1": "monsterfigure/Monster_3003030.png",
@@ -7177,7 +7177,7 @@ var _monster = {
             "Elec"
         ],
         "3": 1,
-        "4": "{RUBY_B#きおくいき}記憶域{RUBY_E#}ミーム「{RUBY_B#へんざい}遍在{RUBY_E#}する{RUBY_B#しせん}視線{RUBY_E#}」"
+        "4": "記憶域ミーム「遍在する視線」"
     },
     "3012040": {
         "1": "monsterfigure/Monster_3012040.png",
@@ -7196,7 +7196,7 @@ var _monster = {
             "Elec"
         ],
         "3": 1,
-        "4": "{RUBY_B#きおくいき}記憶域{RUBY_E#}ミーム「{RUBY_B#くだ}砕{RUBY_E#}け{RUBY_B#ち}散{RUBY_E#}った{RUBY_B#こころ}心{RUBY_E#}」"
+        "4": "記憶域ミーム「砕け散った心」"
     },
     "3004010": {
         "1": "monsterfigure/Monster_Marionette.png",

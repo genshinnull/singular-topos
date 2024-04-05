@@ -23,7 +23,7 @@ $(function () {
     ]);
 
     $('body').on('click', '._menu_', function () {
-        popLinks(lang3)
+        popLinks(lang)
     })
 
     $('body').on('click', '._subtitle', function () {

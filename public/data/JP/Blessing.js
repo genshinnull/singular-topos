@@ -6,7 +6,7 @@ var _blessing = [
         "Path": 120,
         "Rarity": 3,
         "Icon": "/IconRogueKnight01.png",
-        "Name": "{RUBY_B#しんせいこうちく}神性構築{RUBY_E#}・{RUBY_B#きょうめいでんたつ}共鳴伝達{RUBY_E#}",
+        "Name": "神性構築・共鳴伝達",
         "Desc": [
             "キャラが攻撃を行った後、攻撃を受けた敵にキャラのバリア耐久値<color style='color:#f29e38;'> 100.0% </color>分の「<u class='infou'>反震</u>」ダメージを与える。",
             "キャラが攻撃を行った後、攻撃を受けた敵にキャラのバリア耐久値<color style='color:#f29e38;'> 100.0% </color>+パーティの総バリア耐久値<color style='color:#f29e38;'> 20.0% </color>分の「<u class='infou'>反震</u>」ダメージを与える。"
@@ -24,7 +24,7 @@ var _blessing = [
         "Path": 120,
         "Rarity": 3,
         "Icon": "/IconRogueKnight01.png",
-        "Name": "{RUBY_B#しんせいこうちく}神性構築{RUBY_E#}・{RUBY_B#ふせいていこうぞう}不静定構造{RUBY_E#}",
+        "Name": "神性構築・不静定構造",
         "Desc": [
             "キャラが攻撃を受けた後、攻撃者に対して、自身のバリア耐久値<color style='color:#f29e38;'> 340.0% </color>分の「<u class='infou'>反震</u>」ダメージを与える。このダメージで敵を倒すことはできない。",
             "キャラが攻撃を受けた後、攻撃者に対して、攻撃を受ける前の自身のバリア耐久値<color style='color:#f29e38;'> 420.0% </color>分の「<u class='infou'>反震</u>」ダメージを与える。このダメージで敵を倒すことはできない。"
@@ -42,7 +42,7 @@ var _blessing = [
         "Path": 120,
         "Rarity": 3,
         "Icon": "/IconRogueKnight02.png",
-        "Name": "{RUBY_B#しんせいこうちく}神性構築{RUBY_E#}・マクロ{RUBY_B#へんせき}偏析{RUBY_E#}",
+        "Name": "神性構築・マクロ偏析",
         "Desc": [
             "戦闘開始時、キャラは最大HP<color style='color:#f29e38;'> 1.0% </color>分の耐久力を持つ特殊バリアを獲得する。他のバリアを獲得した時、この特殊バリアは同量の耐久値をアップする。この特殊バリアは<color style='color:#f29e38;'> 2.0 </color>ターンごとに解除され、その後再度獲得する。",
             "戦闘開始時、キャラは最大HP<color style='color:#f29e38;'> 10.0% </color>分の耐久力を持つ特殊バリアを獲得する。他のバリアを獲得した時、この特殊バリアは、獲得したバリアの耐久値<color style='color:#f29e38;'> 130.0% </color>分の耐久値をアップする。この特殊バリアは<color style='color:#f29e38;'> 2.0 </color>ターンごとに解除され、その後再度獲得する。"
@@ -58,7 +58,7 @@ var _blessing = [
         "Path": 120,
         "Rarity": 2,
         "Icon": "/IconRogueKnight01.png",
-        "Name": "{RUBY_B#せいかんこうちく}星間構築{RUBY_E#}・{RUBY_B#せんだんこうぞう}剪断構造{RUBY_E#}",
+        "Name": "星間構築・剪断構造",
         "Desc": [
             "キャラが敵に与える「<u class='infou'>反震</u>」ダメージ+<color style='color:#f29e38;'> 10.0% </color>、隣接する敵にもメインターゲットに対する<color style='color:#f29e38;'> 25.0% </color>分の「<u class='infou'>反震</u>」ダメージを与える。",
             "キャラが敵に与える「<u class='infou'>反震</u>」ダメージ+<color style='color:#f29e38;'> 15.0% </color>、他の敵にもメインターゲットに対する<color style='color:#f29e38;'> 30.0% </color>分の「<u class='infou'>反震</u>」ダメージを与える。"
@@ -76,7 +76,7 @@ var _blessing = [
         "Path": 120,
         "Rarity": 2,
         "Icon": "/IconRogueKnight01.png",
-        "Name": "{RUBY_B#せいかんこうちく}星間構築{RUBY_E#}・{RUBY_B#こうしけっかん}格子欠陥{RUBY_E#}",
+        "Name": "星間構築・格子欠陥",
         "Desc": [
             "キャラが敵に「<u class='infou'>反震</u>」ダメージを与えた時、<color style='color:#f29e38;'> 65.0% </color>の基礎確率でその敵を裂創状態にする。",
             "キャラが敵に「<u class='infou'>反震</u>」ダメージを与えた時、<color style='color:#f29e38;'> 100.0% </color>の基礎確率でその敵を裂創状態にする。"
@@ -94,7 +94,7 @@ var _blessing = [
         "Path": 120,
         "Rarity": 2,
         "Icon": "/IconRogueKnight01.png",
-        "Name": "{RUBY_B#せいかんこうちく}星間構築{RUBY_E#}・{RUBY_B#こようきょうか}固溶強化{RUBY_E#}",
+        "Name": "星間構築・固溶強化",
         "Desc": [
             "キャラが「<u class='infou'>反震</u>」で敵に与えるダメージが、キャラの現在の防御力<color style='color:#f29e38;'> 80.0% </color>分アップする。",
             "キャラが「<u class='infou'>反震</u>」で敵に与えるダメージが、キャラの現在の防御力<color style='color:#f29e38;'> 120.0% </color>分アップする。"
@@ -112,7 +112,7 @@ var _blessing = [
         "Path": 120,
         "Rarity": 2,
         "Icon": "/IconRogueKnight01.png",
-        "Name": "{RUBY_B#せいかんこうちく}星間構築{RUBY_E#}・{RUBY_B#あんぜんかじゅう}安全荷重{RUBY_E#}",
+        "Name": "星間構築・安全荷重",
         "Desc": [
             "バリアを持つキャラの攻撃力が、自身のバリア耐久値<color style='color:#f29e38;'> 40.0% </color>分アップする。最大で基礎攻撃力の<color style='color:#f29e38;'> 120.0% </color>までアップできる。",
             "バリアを持つキャラの攻撃力が、自身のバリア耐久値<color style='color:#f29e38;'> 60.0% </color>分アップする。最大で基礎攻撃力の<color style='color:#f29e38;'> 160.0% </color>までアップできる。"
@@ -128,7 +128,7 @@ var _blessing = [
         "Path": 120,
         "Rarity": 2,
         "Icon": "/IconRogueKnight02.png",
-        "Name": "{RUBY_B#せいかんこうちく}星間構築{RUBY_E#}・{RUBY_B#はんさようひご}反作用庇護{RUBY_E#}",
+        "Name": "星間構築・反作用庇護",
         "Desc": [
             "ターン終了時、キャラは<color style='color:#f29e38;'> 80.0% </color>の固定確率で自身の最大HP<color style='color:#f29e38;'> 12.0% </color>分の耐久値を持つバリアを獲得する、<color style='color:#f29e38;'> 1.0 </color>ターン継続。",
             "ターン終了時、キャラは自身の最大HP<color style='color:#f29e38;'> 15.0% </color>分の耐久値を持つバリアを獲得する、<color style='color:#f29e38;'> 1.0 </color>ターン継続。"
@@ -144,7 +144,7 @@ var _blessing = [
         "Path": 120,
         "Rarity": 2,
         "Icon": "/IconRogueKnight02.png",
-        "Name": "{RUBY_B#せいかんこうちく}星間構築{RUBY_E#}・{RUBY_B#しかくすい}四角錐{RUBY_E#}",
+        "Name": "星間構築・四角錐",
         "Desc": [
             "キャラが付与するバリアの耐久値+<color style='color:#f29e38;'> 30.0% </color>。",
             "バリアを獲得した時、キャラが獲得するバリアの耐久値+<color style='color:#f29e38;'> 35.0% </color>。"
@@ -160,7 +160,7 @@ var _blessing = [
         "Path": 120,
         "Rarity": 2,
         "Icon": "/IconRogueKnight02.png",
-        "Name": "{RUBY_B#せいかんこうちく}星間構築{RUBY_E#}・{RUBY_B#あきょうしょう}亜共晶{RUBY_E#}",
+        "Name": "星間構築・亜共晶",
         "Desc": [
             "キャラが味方にバリアを付与した時、自身もそのバリアの耐久値<color style='color:#f29e38;'> 24.0% </color>分のバリアを獲得する、<color style='color:#f29e38;'> 2.0 </color>ターン継続。",
             "キャラが味方にバリアを付与した時、自身もそのバリアの耐久値<color style='color:#f29e38;'> 36.0% </color>分のバリアを獲得する、<color style='color:#f29e38;'> 2.0 </color>ターン継続。"
@@ -176,7 +176,7 @@ var _blessing = [
         "Path": 120,
         "Rarity": 1,
         "Icon": "/IconRogueKnight02.png",
-        "Name": "{RUBY_B#こうちく}構築{RUBY_E#}・{RUBY_B#しゅうそ}集塑{RUBY_E#}",
+        "Name": "構築・集塑",
         "Desc": [
             "所持する「存護」の祝福1個につき、キャラの防御力+<color style='color:#f29e38;'> 6.0% </color>、最大で<color style='color:#f29e38;'> 6.0 </color>層累積できる。",
             "所持する「存護」の祝福1個につき、キャラの防御力+<color style='color:#f29e38;'> 8.0% </color>、最大で<color style='color:#f29e38;'> 9.0 </color>層累積できる。"
@@ -192,7 +192,7 @@ var _blessing = [
         "Path": 120,
         "Rarity": 1,
         "Icon": "/IconRogueKnight02.png",
-        "Name": "{RUBY_B#こうちく}構築{RUBY_E#}・{RUBY_B#しょうかい}哨戒{RUBY_E#}",
+        "Name": "構築・哨戒",
         "Desc": [
             "戦闘に入る時、キャラは最大HP<color style='color:#f29e38;'> 16.0% </color>分の耐久値を持つバリアを獲得する、<color style='color:#f29e38;'> 2.0 </color>ターン継続。",
             "戦闘に入る時、キャラは最大HP<color style='color:#f29e38;'> 24.0% </color>分の耐久値を持つバリアを獲得する、<color style='color:#f29e38;'> 2.0 </color>ターン継続。"
@@ -208,7 +208,7 @@ var _blessing = [
         "Path": 120,
         "Rarity": 1,
         "Icon": "/IconRogueKnight02.png",
-        "Name": "{RUBY_B#こうちく}構築{RUBY_E#}・{RUBY_B#ようちゃく}溶着{RUBY_E#}",
+        "Name": "構築・溶着",
         "Desc": [
             "キャラが攻撃を受けた後、その回の攻撃で失ったHP<color style='color:#f29e38;'> 18.0% </color>分の耐久値を持つバリアを獲得する、<color style='color:#f29e38;'> 1.0 </color>ターン継続。",
             "キャラが攻撃を受けた後、その回の攻撃で失ったHP<color style='color:#f29e38;'> 18.0% </color>分の耐久値を持つバリアを獲得する、<color style='color:#f29e38;'> 2.0 </color>ターン継続。"
@@ -224,7 +224,7 @@ var _blessing = [
         "Path": 120,
         "Rarity": 1,
         "Icon": "/IconRogueKnight02.png",
-        "Name": "{RUBY_B#こうちく}構築{RUBY_E#}・{RUBY_B#ほてん}補填{RUBY_E#}",
+        "Name": "構築・補填",
         "Desc": [
             "キャラが敵を弱点撃破した後、最大HP<color style='color:#f29e38;'> 14.0% </color>分の耐久値を持つバリアを獲得する、<color style='color:#f29e38;'> 2.0 </color>ターン継続。",
             "キャラが敵を弱点撃破した後、最大HP<color style='color:#f29e38;'> 18.0% </color>分の耐久値を持つバリアを獲得する、<color style='color:#f29e38;'> 3.0 </color>ターン継続。"
@@ -240,7 +240,7 @@ var _blessing = [
         "Path": 120,
         "Rarity": 1,
         "Icon": "/IconRogueKnight02.png",
-        "Name": "{RUBY_B#こうちく}構築{RUBY_E#}・{RUBY_B#かっこ}確固{RUBY_E#}",
+        "Name": "構築・確固",
         "Desc": [
             "バリアを持つキャラの被ダメージ-<color style='color:#f29e38;'> 16.0% </color>。",
             "バリアを持つキャラの被ダメージ-<color style='color:#f29e38;'> 24.0% </color>。"
@@ -256,7 +256,7 @@ var _blessing = [
         "Path": 120,
         "Rarity": 1,
         "Icon": "/IconRogueKnight02.png",
-        "Name": "{RUBY_B#こうちく}構築{RUBY_E#}・{RUBY_B#かいてん}回転{RUBY_E#}",
+        "Name": "構築・回転",
         "Desc": [
             "キャラがバリアを獲得した時、<color style='color:#f29e38;'> 20.0% </color>の固定確率で自身のデバフを1つ解除する。",
             "キャラがバリアを獲得した時、<color style='color:#f29e38;'> 30.0% </color>の固定確率で自身のデバフを1つ解除する。"
@@ -272,7 +272,7 @@ var _blessing = [
         "Path": 120,
         "Rarity": 1,
         "Icon": "/IconRogueKnight01.png",
-        "Name": "{RUBY_B#こうちく}構築{RUBY_E#}・{RUBY_B#ぼっぱつ}勃発{RUBY_E#}",
+        "Name": "構築・勃発",
         "Desc": [
             "バリアを持つキャラの会心ダメージ+<color style='color:#f29e38;'> 30.0% </color>。",
             "バリアを持つキャラの会心ダメージ+<color style='color:#f29e38;'> 45.0% </color>。"
@@ -288,7 +288,7 @@ var _blessing = [
         "Path": 120,
         "Rarity": 1,
         "Icon": "/IconRogueKnight01.png",
-        "Name": "{RUBY_B#こうちく}構築{RUBY_E#}・{RUBY_B#せんねん}専念{RUBY_E#}",
+        "Name": "構築・専念",
         "Desc": [
             "バリアを持つキャラの会心率+<color style='color:#f29e38;'> 16.0% </color>。",
             "バリアを持つキャラの会心率+<color style='color:#f29e38;'> 24.0% </color>。"
@@ -304,7 +304,7 @@ var _blessing = [
         "Path": 122,
         "Rarity": 3,
         "Icon": "/IconRogueWarlock04.png",
-        "Name": "{RUBY_B#かんかくついほうしゃ}感覚追奉者{RUBY_E#}の{RUBY_B#そうしき}葬式{RUBY_E#}",
+        "Name": "感覚追奉者の葬式",
         "Desc": [
             "敵は持続ダメージを1回受けるたびに、「<u class='infou'>懐疑</u>」効果を<color style='color:#f29e38;'> 1.0 </color>層付与される。",
             "敵は持続ダメージを1回受けるたびに、「<u class='infou'>懐疑</u>」効果を<color style='color:#f29e38;'> 1.0 </color>層付与される。「<u class='infou'>懐疑</u>」効果の層数が減少しなくなる。"
@@ -322,7 +322,7 @@ var _blessing = [
         "Path": 122,
         "Rarity": 3,
         "Icon": "/IconRogueWarlock04.png",
-        "Name": "{RUBY_B#はこ}箱{RUBY_E#}に{RUBY_B#はい}入{RUBY_E#}った{RUBY_B#ひと}人{RUBY_E#}",
+        "Name": "箱に入った人",
         "Desc": [
             "敵は持続ダメージ系デバフを付与されるたびに、「<u class='infou'>懐疑</u>」効果を<color style='color:#f29e38;'> 3.0 </color>層付与される。",
             "敵は持続ダメージ系デバフを付与されるたびに、「<u class='infou'>懐疑</u>」効果を<color style='color:#f29e38;'> 3.0 </color>層付与される。敵に付与された持続ダメージ系デバフが更新された時、「<u class='infou'>懐疑</u>」効果を<color style='color:#f29e38;'> 1.0 </color>層付与される。"
@@ -340,7 +340,7 @@ var _blessing = [
         "Path": 122,
         "Rarity": 3,
         "Icon": "/IconRogueWarlock04.png",
-        "Name": "なぜすべては{RUBY_B#き}消{RUBY_E#}えぬか",
+        "Name": "なぜすべては消えぬか",
         "Desc": [
             "敵のターンが回ってきた時、持続ダメージをさらに<color style='color:#f29e38;'> 1.0 </color>回発生させ、その敵に付与された持続ダメージ系デバフが、本来のダメージ<color style='color:#f29e38;'> 90.0% </color>分のダメージを発生する。",
             "敵のターンが回ってきた時、持続ダメージをさらに<color style='color:#f29e38;'> 1.0 </color>回発生させ、その敵に付与された持続ダメージ系デバフが、本来のダメージ<color style='color:#f29e38;'> 135.0% </color>分のダメージを発生する。"
@@ -356,7 +356,7 @@ var _blessing = [
         "Path": 122,
         "Rarity": 2,
         "Icon": "/IconRogueWarlock05.png",
-        "Name": "{RUBY_B#ほったん}発端{RUBY_E#}と{RUBY_B#けつまつ}結末{RUBY_E#}",
+        "Name": "発端と結末",
         "Desc": [
             "「<u class='infou'>懐疑</u>」効果を付与された敵が倒された時、それ以外のランダム<color style='color:#f29e38;'> 1.0 </color>体の敵は、倒された敵と同じ層数の「<u class='infou'>懐疑</u>」効果を付与される。",
             "「<u class='infou'>懐疑</u>」効果を付与された敵が倒された時、それ以外のランダム<color style='color:#f29e38;'> 2.0 </color>体の敵は、倒された敵と同じ層数の「<u class='infou'>懐疑</u>」効果を付与される。"
@@ -374,7 +374,7 @@ var _blessing = [
         "Path": 122,
         "Rarity": 2,
         "Icon": "/IconRogueWarlock05.png",
-        "Name": "{RUBY_B#じこぎまん}自己欺瞞{RUBY_E#}カフェ",
+        "Name": "自己欺瞞カフェ",
         "Desc": [
             "敵は「<u class='infou'>懐疑</u>」効果を付与される時、さらに<color style='color:#f29e38;'> 1.0 </color>層の「<u class='infou'>懐疑</u>」効果を付与される。",
             "敵は「<u class='infou'>懐疑</u>」効果を付与される時、倍の層数の「<u class='infou'>懐疑</u>」効果を付与される。"
@@ -392,7 +392,7 @@ var _blessing = [
         "Path": 122,
         "Rarity": 2,
         "Icon": "/IconRogueWarlock04.png",
-        "Name": "{RUBY_B#こうや}広野{RUBY_E#}の{RUBY_B#よ}呼{RUBY_E#}び{RUBY_B#ごえ}声{RUBY_E#}",
+        "Name": "広野の呼び声",
         "Desc": [
             "敵全体にある「<u class='infou'>懐疑</u>」効果1層につき、攻撃力-<color style='color:#f29e38;'> 0.3% </color>、最大で-<color style='color:#f29e38;'> 30.0% </color>。",
             "敵全体にある「<u class='infou'>懐疑</u>」効果1層につき、攻撃力-<color style='color:#f29e38;'> 0.4% </color>、最大で-<color style='color:#f29e38;'> 30.0% </color>。効果抵抗-<color style='color:#f29e38;'> 0.4% </color>、最大で-<color style='color:#f29e38;'> 30.0% </color>。"
@@ -410,7 +410,7 @@ var _blessing = [
         "Path": 122,
         "Rarity": 2,
         "Icon": "/IconRogueWarlock03.png",
-        "Name": "{RUBY_B#たきび}焚火{RUBY_E#}の{RUBY_B#そと}外{RUBY_E#}の{RUBY_B#よる}夜{RUBY_E#}",
+        "Name": "焚火の外の夜",
         "Desc": [
             "キャラの弱点撃破効率+<color style='color:#f29e38;'> 30.0% </color>。",
             "キャラの弱点撃破効率+<color style='color:#f29e38;'> 45.0% </color>。"
@@ -426,7 +426,7 @@ var _blessing = [
         "Path": 122,
         "Rarity": 2,
         "Icon": "/IconRogueWarlock05.png",
-        "Name": "{RUBY_B#たにん}他人{RUBY_E#}は{RUBY_B#じごく}地獄{RUBY_E#}",
+        "Name": "他人は地獄",
         "Desc": [
             "キャラが敵を弱点撃破した時、隣接する敵にも同じ属性の弱点撃破効果を触発させる。",
             "キャラが敵を弱点撃破した時、敵全体にも同じ属性の弱点撃破効果を触発させる。"
@@ -442,7 +442,7 @@ var _blessing = [
         "Path": 122,
         "Rarity": 2,
         "Icon": "/IconRogueWarlock04.png",
-        "Name": "{RUBY_B#そんざい}存在{RUBY_E#}の{RUBY_B#たそがれ}黄昏{RUBY_E#}",
+        "Name": "存在の黄昏",
         "Desc": [
             "敵が攻撃を受けた後、弱点撃破状態にある場合、<color style='color:#f29e38;'> 75.0% </color>の基礎確率で燃焼、感電、裂創、風化状態の内1つを付与される、<color style='color:#f29e38;'> 2.0 </color>ターン継続。",
             "敵が攻撃を受けた後、弱点撃破状態にある場合、<color style='color:#f29e38;'> 75.0% </color>の基礎確率で燃焼、感電、裂創、風化状態の内1つを付与される、<color style='color:#f29e38;'> 2.0 </color>ターン継続。そして、攻撃者のデバフを1つ解除する。"
@@ -458,7 +458,7 @@ var _blessing = [
         "Path": 122,
         "Rarity": 2,
         "Icon": "/IconRogueWarlock04.png",
-        "Name": "{RUBY_B#こんきょ}根拠{RUBY_E#}なき{RUBY_B#さんか}賛歌{RUBY_E#}",
+        "Name": "根拠なき賛歌",
         "Desc": [
             "敵が攻撃を受けた後、持続ダメージ系デバフがある場合、ランダムな持続ダメージ系デバフ1つが、本来のダメージ<color style='color:#f29e38;'> 100.0% </color>分のダメージを発生する。",
             "敵が攻撃を受けた後、持続ダメージ系デバフがある場合、ランダムな持続ダメージ系デバフ1つが、本来のダメージ<color style='color:#f29e38;'> 150.0% </color>分のダメージを発生する。"
@@ -474,7 +474,7 @@ var _blessing = [
         "Path": 122,
         "Rarity": 1,
         "Icon": "/IconRogueWarlock01.png",
-        "Name": "{RUBY_B#ばくししゅぎ}漠視主義{RUBY_E#}",
+        "Name": "漠視主義",
         "Desc": [
             "所持する「虚無」の祝福1個につき、キャラの持続与ダメージ+<color style='color:#f29e38;'> 6.0% </color>、この効果は最大で<color style='color:#f29e38;'> 6.0 </color>層累積できる。",
             "所持する「虚無」の祝福1個につき、キャラの持続与ダメージ+<color style='color:#f29e38;'> 8.0% </color>、この効果は最大で<color style='color:#f29e38;'> 9.0 </color>層累積できる。"
@@ -490,7 +490,7 @@ var _blessing = [
         "Path": 122,
         "Rarity": 1,
         "Icon": "/IconRogueWarlock03.png",
-        "Name": "{RUBY_B#いぎ}意義{RUBY_E#}への{RUBY_B#きつもん}詰問{RUBY_E#}",
+        "Name": "意義への詰問",
         "Desc": [
             "キャラの撃破特効+<color style='color:#f29e38;'> 50.0% </color>。",
             "キャラの撃破特効+<color style='color:#f29e38;'> 75.0% </color>。"
@@ -506,7 +506,7 @@ var _blessing = [
         "Path": 122,
         "Rarity": 1,
         "Icon": "/IconRogueWarlock04.png",
-        "Name": "{RUBY_B#もうもく}盲目{RUBY_E#}の{RUBY_B#しかい}視界{RUBY_E#}",
+        "Name": "盲目の視界",
         "Desc": [
             "敵の効果抵抗-<color style='color:#f29e38;'> 12.0% </color>。",
             "敵の効果抵抗-<color style='color:#f29e38;'> 18.0% </color>。"
@@ -522,7 +522,7 @@ var _blessing = [
         "Path": 122,
         "Rarity": 1,
         "Icon": "/IconRogueWarlock04.png",
-        "Name": "{RUBY_B#ひげきこうざ}悲劇講座{RUBY_E#}",
+        "Name": "悲劇講座",
         "Desc": [
             "敵の持続被ダメージ+<color style='color:#f29e38;'> 10.0% </color>。",
             "敵の持続被ダメージ+<color style='color:#f29e38;'> 15.0% </color>。"
@@ -538,7 +538,7 @@ var _blessing = [
         "Path": 122,
         "Rarity": 1,
         "Icon": "/IconRogueWarlock04.png",
-        "Name": "{RUBY_B#ちかく}知覚{RUBY_E#}の{RUBY_B#かべ}壁{RUBY_E#}",
+        "Name": "知覚の壁",
         "Desc": [
             "敵が受ける風化/裂創/感電/燃焼状態の継続時間+<color style='color:#f29e38;'> 1.0 </color>ターン。",
             "敵が受ける風化/裂創/感電/燃焼状態の継続時間+<color style='color:#f29e38;'> 2.0 </color>ターン。"
@@ -554,7 +554,7 @@ var _blessing = [
         "Path": 122,
         "Rarity": 1,
         "Icon": "/IconRogueWarlock04.png",
-        "Name": "{RUBY_B#じょうちょしゃり}情緒捨離{RUBY_E#}",
+        "Name": "情緒捨離",
         "Desc": [
             "敵に付与された持続ダメージ系デバフが1つにつき、被ダメージ+<color style='color:#f29e38;'> 3.0% </color>、この効果は最大で<color style='color:#f29e38;'> 4.0 </color>層累積できる。",
             "敵に付与された持続ダメージ系デバフが1つにつき、被ダメージ+<color style='color:#f29e38;'> 4.0% </color>、この効果は最大で<color style='color:#f29e38;'> 5.0 </color>層累積できる。"
@@ -570,7 +570,7 @@ var _blessing = [
         "Path": 122,
         "Rarity": 1,
         "Icon": "/IconRogueWarlock02.png",
-        "Name": "{RUBY_B#きょもう}虚妄{RUBY_E#}の{RUBY_B#くもつ}供物{RUBY_E#}",
+        "Name": "虚妄の供物",
         "Desc": [
             "敵が持続ダメージを受けるたびに、味方全体のHPをそれぞれの最大HP<color style='color:#f29e38;'> 1.0% </color>分回復する。",
             "敵が持続ダメージを受けるたびに、味方全体のHPをそれぞれの最大HP<color style='color:#f29e38;'> 1.5% </color>分回復する。"
@@ -586,7 +586,7 @@ var _blessing = [
         "Path": 122,
         "Rarity": 1,
         "Icon": "/IconRogueWarlock03.png",
-        "Name": "{RUBY_B#ひ}日{RUBY_E#}の{RUBY_B#で}出{RUBY_E#}{RUBY_B#まえ}前{RUBY_E#}",
+        "Name": "日の出前",
         "Desc": [
             "敵が持続ダメージを受けるたびに、ランダムな味方はEPを<color style='color:#f29e38;'> 2.0 </color>回復する。",
             "敵が持続ダメージを受けるたびに、ランダムな味方はEPを<color style='color:#f29e38;'> 3.0 </color>回復する。"
@@ -602,7 +602,7 @@ var _blessing = [
         "Path": 123,
         "Rarity": 3,
         "Icon": "/IconRoguePirest01.png",
-        "Name": "{RUBY_B#か}彼{RUBY_E#}の{RUBY_B#かれい}遐齢{RUBY_E#}を{RUBY_B#のば}延{RUBY_E#}さん",
+        "Name": "彼の遐齢を延さん",
         "Desc": [
             "キャラが治癒を受けた時、「<u class='infou'>珠露</u>」をチャージする。チャージ量は回復量の<color style='color:#f29e38;'> 100.0% </color>。",
             "キャラが治癒を受けた時、「<u class='infou'>珠露</u>」をチャージする。チャージ量は回復量の<color style='color:#f29e38;'> 100.0% </color>。「<u class='infou'>珠露</u>」の与ダメージ+<color style='color:#f29e38;'> 40.0% </color>。"
@@ -620,7 +620,7 @@ var _blessing = [
         "Path": 123,
         "Rarity": 3,
         "Icon": "/IconRoguePirest01.png",
-        "Name": "{RUBY_B#なんじ}若{RUBY_E#}の{RUBY_B#ざいふく}罪福{RUBY_E#}、{RUBY_B#みな}皆{RUBY_E#}に{RUBY_B#しがん}施願{RUBY_E#}を",
+        "Name": "若の罪福、皆に施願を",
         "Desc": [
             "キャラのターンが回ってきた時、「<u class='infou'>珠露</u>」をチャージする。チャージ量は、キャラの残りHPの<color style='color:#f29e38;'> 60.0% </color>。",
             "キャラのターンが回ってきた時、「<u class='infou'>珠露</u>」をチャージする。チャージ量は、キャラの最大HPの<color style='color:#f29e38;'> 70.0% </color>。"
@@ -638,7 +638,7 @@ var _blessing = [
         "Path": 123,
         "Rarity": 3,
         "Icon": "/IconRoguePirest02.png",
-        "Name": "{RUBY_B#しゅじょう}衆生{RUBY_E#}に{RUBY_B#ほうじょう}豊穣{RUBY_E#}を",
+        "Name": "衆生に豊穣を",
         "Desc": [
             "キャラが治癒を行う時、治癒対象以外の味方も回復量<color style='color:#f29e38;'> 30.0% </color>分のHPを回復する。",
             "キャラが治癒を行う時、治癒対象以外の味方も回復量<color style='color:#f29e38;'> 30.0% </color>分のHPを回復する。味方全体の攻撃力が、回復量<color style='color:#f29e38;'> 15.0% </color>分アップする、この効果は累積できるが、最大でそれぞれの基礎攻撃力の<color style='color:#f29e38;'> 80.0% </color>を超えない、次のターン終了まで継続。"
@@ -654,7 +654,7 @@ var _blessing = [
         "Path": 123,
         "Rarity": 2,
         "Icon": "/IconRoguePirest02.png",
-        "Name": "{RUBY_B#めつざいしょうぜん}滅罪生善{RUBY_E#}",
+        "Name": "滅罪生善",
         "Desc": [
             "「<u class='infou'>珠露</u>」が破裂した時、キャラのHPをチャージ値<color style='color:#f29e38;'> 20.0% </color>分回復する。回復量はキャラの最大HPの<color style='color:#f29e38;'> 18.0% </color>を超えない。",
             "「<u class='infou'>珠露</u>」が破裂した時、キャラのHPをチャージ値<color style='color:#f29e38;'> 20.0% </color>分回復する。回復量はキャラの最大HPの<color style='color:#f29e38;'> 24.0% </color>を超えず、キャラの最大HPの<color style='color:#f29e38;'> 12.0% </color>を下回らない。"
@@ -672,7 +672,7 @@ var _blessing = [
         "Path": 123,
         "Rarity": 2,
         "Icon": "/IconRoguePirest05.png",
-        "Name": "{RUBY_B#てんにんふどうしゅ}天人不動衆{RUBY_E#}",
+        "Name": "天人不動衆",
         "Desc": [
             "キャラのHPが満タンの時、「<u class='infou'>珠露</u>」のチャージ効率+<color style='color:#f29e38;'> 80.0% </color>。",
             "キャラのHPが満タンの時、「<u class='infou'>珠露</u>」のチャージ効率+<color style='color:#f29e38;'> 120.0% </color>。"
@@ -690,7 +690,7 @@ var _blessing = [
         "Path": 123,
         "Rarity": 2,
         "Icon": "/IconRoguePirest02.png",
-        "Name": "{RUBY_B#えかい}慧海{RUBY_E#}を{RUBY_B#わた}渡{RUBY_E#}る{RUBY_B#じこう}慈航{RUBY_E#}",
+        "Name": "慧海を渡る慈航",
         "Desc": [
             "「<u class='infou'>珠露</u>」が1つ破裂するたびに、<color style='color:#f29e38;'> 65.0% </color>の固定確率で自身のデバフを1つ解除する。",
             "「<u class='infou'>珠露</u>」が1つ破裂するたびに、<color style='color:#f29e38;'> 100.0% </color>の固定確率で自身のデバフを1つ解除する。"
@@ -708,7 +708,7 @@ var _blessing = [
         "Path": 123,
         "Rarity": 2,
         "Icon": "/IconRoguePirest01.png",
-        "Name": "{RUBY_B#じつげつ}日月{RUBY_E#}を{RUBY_B#て}燭{RUBY_E#}らす{RUBY_B#ほうこう}宝光{RUBY_E#}",
+        "Name": "日月を燭らす宝光",
         "Desc": [
             "キャラが味方に治癒を行う時、自身と治癒対象の攻撃力+<color style='color:#f29e38;'> 50.0% </color>、<color style='color:#f29e38;'> 1.0 </color>ターン継続。",
             "キャラが味方に治癒を行う時、味方全体の攻撃力+<color style='color:#f29e38;'> 50.0% </color>、<color style='color:#f29e38;'> 1.0 </color>ターン継続。"
@@ -724,7 +724,7 @@ var _blessing = [
         "Path": 123,
         "Rarity": 2,
         "Icon": "/IconRoguePirest01.png",
-        "Name": "{RUBY_B#じゃすい}邪穢{RUBY_E#}の{RUBY_B#く}苦{RUBY_E#}を{RUBY_B#えんり}厭離{RUBY_E#}す",
+        "Name": "邪穢の苦を厭離す",
         "Desc": [
             "キャラが攻撃を行った後、攻撃を受けた敵に、自身の残りHP<color style='color:#f29e38;'> 36.0% </color>分の付加ダメージを与える。",
             "キャラが攻撃を行った後、攻撃を受けた敵に、自身の最大HP<color style='color:#f29e38;'> 42.0% </color>分の付加ダメージを与える。"
@@ -740,7 +740,7 @@ var _blessing = [
         "Path": 123,
         "Rarity": 2,
         "Icon": "/IconRoguePirest02.png",
-        "Name": "{RUBY_B#めいちょうるり}明澄琉璃{RUBY_E#}の{RUBY_B#み}身{RUBY_E#}",
+        "Name": "明澄琉璃の身",
         "Desc": [
             "キャラのHPが満タンの時、被ダメージ-<color style='color:#f29e38;'> 36.0% </color>。",
             "キャラのHPが満タンの時、被ダメージ-<color style='color:#f29e38;'> 36.0% </color>、効果抵抗+<color style='color:#f29e38;'> 27.0% </color>。"
@@ -756,7 +756,7 @@ var _blessing = [
         "Path": 123,
         "Rarity": 2,
         "Icon": "/IconRoguePirest02.png",
-        "Name": "{RUBY_B#たいがん}大愿{RUBY_E#}、{RUBY_B#はんにゃ}般若{RUBY_E#}の{RUBY_B#ふね}船{RUBY_E#}",
+        "Name": "大愿、般若の船",
         "Desc": [
             "キャラが味方の治癒を受けた後、さらに回復量<color style='color:#f29e38;'> 30.0% </color>分のHPを回復する。",
             "キャラが味方の治癒を受けた後、さらに回復量<color style='color:#f29e38;'> 45.0% </color>分のHPを回復する。"
@@ -772,7 +772,7 @@ var _blessing = [
         "Path": 123,
         "Rarity": 1,
         "Icon": "/IconRoguePirest02.png",
-        "Name": "{RUBY_B#ほうう}法雨{RUBY_E#}",
+        "Name": "法雨",
         "Desc": [
             "所持する「豊穣」の祝福1個につき、キャラの最大HP+<color style='color:#f29e38;'> 5.0% </color>、この効果は最大で<color style='color:#f29e38;'> 6.0 </color>層累積できる。",
             "所持する「豊穣」の祝福1個につき、キャラの最大HP+<color style='color:#f29e38;'> 7.0% </color>、この効果は最大で<color style='color:#f29e38;'> 9.0 </color>層累積できる。"
@@ -788,7 +788,7 @@ var _blessing = [
         "Path": 123,
         "Rarity": 1,
         "Icon": "/IconRoguePirest02.png",
-        "Name": "{RUBY_B#かんろ}甘露{RUBY_E#}",
+        "Name": "甘露",
         "Desc": [
             "キャラのHP回復量+<color style='color:#f29e38;'> 12.0% </color>。",
             "キャラのHP回復量+<color style='color:#f29e38;'> 18.0% </color>。"
@@ -804,7 +804,7 @@ var _blessing = [
         "Path": 123,
         "Rarity": 1,
         "Icon": "/IconRoguePirest02.png",
-        "Name": "{RUBY_B#えんじゅ}延寿{RUBY_E#}",
+        "Name": "延寿",
         "Desc": [
             "戦闘に入る時、キャラのHPを最大HP<color style='color:#f29e38;'> 24.0% </color>分回復する。",
             "戦闘に入る時、キャラのHPを最大HP<color style='color:#f29e38;'> 36.0% </color>分回復する。"
@@ -820,7 +820,7 @@ var _blessing = [
         "Path": 123,
         "Rarity": 1,
         "Icon": "/IconRoguePirest02.png",
-        "Name": "{RUBY_B#がんいん}願印{RUBY_E#}",
+        "Name": "願印",
         "Desc": [
             "キャラが敵を弱点撃破した後、HPを最大HP<color style='color:#f29e38;'> 16.0% </color>分回復する。",
             "キャラが敵を弱点撃破した後、HPを最大HP<color style='color:#f29e38;'> 24.0% </color>分回復する。"
@@ -836,7 +836,7 @@ var _blessing = [
         "Path": 123,
         "Rarity": 1,
         "Icon": "/IconRoguePirest02.png",
-        "Name": "{RUBY_B#やくばら}厄払{RUBY_E#}い",
+        "Name": "厄払い",
         "Desc": [
             "キャラが治癒を受けた後、防御力+<color style='color:#f29e38;'> 24.0% </color>、<color style='color:#f29e38;'> 1.0 </color>ターン継続。",
             "キャラが治癒を受けた後、防御力+<color style='color:#f29e38;'> 36.0% </color>、<color style='color:#f29e38;'> 1.0 </color>ターン継続。"
@@ -852,7 +852,7 @@ var _blessing = [
         "Path": 123,
         "Rarity": 1,
         "Icon": "/IconRoguePirest02.png",
-        "Name": "{RUBY_B#かいせい}回生{RUBY_E#}",
+        "Name": "回生",
         "Desc": [
             "キャラが治癒を行った後、HPを最大HP<color style='color:#f29e38;'> 12.0% </color>分回復する、この効果は1回の行動で1回まで発動できる。",
             "キャラが治癒を行った後、HPを最大HP<color style='color:#f29e38;'> 18.0% </color>回復する、この効果は1回の行動で1回まで発動できる。"
@@ -868,7 +868,7 @@ var _blessing = [
         "Path": 123,
         "Rarity": 1,
         "Icon": "/IconRoguePirest03.png",
-        "Name": "{RUBY_B#しょうぐん}勝軍{RUBY_E#}",
+        "Name": "勝軍",
         "Desc": [
             "キャラが治癒を受けた後、速度+<color style='color:#f29e38;'> 10.0% </color>、<color style='color:#f29e38;'> 1.0 </color>ターン継続。",
             "キャラが治癒を受けた後、速度+<color style='color:#f29e38;'> 15.0% </color>、<color style='color:#f29e38;'> 1.0 </color>ターン継続。"
@@ -884,7 +884,7 @@ var _blessing = [
         "Path": 123,
         "Rarity": 1,
         "Icon": "/IconRoguePirest03.png",
-        "Name": "{RUBY_B#かじ}加持{RUBY_E#}",
+        "Name": "加持",
         "Desc": [
             "キャラが治癒を行った後、<color style='color:#f29e38;'> 30.0% </color>の固定確率でSPを1回復する、この効果は1回の行動で1回まで発動できる。",
             "キャラが治癒を行った後、<color style='color:#f29e38;'> 45.0% </color>の固定確率でSPを1回復する、この効果は1回の行動で1回まで発動できる。"
@@ -900,7 +900,7 @@ var _blessing = [
         "Path": 124,
         "Rarity": 3,
         "Icon": "/IconRogueRogue03.png",
-        "Name": "{RUBY_B#ていせい}帝星{RUBY_E#}{RUBY_B#のぞ}臨{RUBY_E#}めば{RUBY_B#きゅうそう}穹桑{RUBY_E#}を{RUBY_B#せい}制{RUBY_E#}す",
+        "Name": "帝星臨めば穹桑を制す",
         "Desc": [
             "キャラのターンが回ってきた時、「<u class='infou'>会心</u>」を<color style='color:#f29e38;'> 1.0 </color>層獲得する。",
             "キャラのターンが回ってきた時、「<u class='infou'>会心</u>」を<color style='color:#f29e38;'> 1.0 </color>層獲得する。「<u class='infou'>会心</u>」の累積上限が<color style='color:#f29e38;'> 12.0 </color>になる。"
@@ -918,7 +918,7 @@ var _blessing = [
         "Path": 124,
         "Rarity": 3,
         "Icon": "/IconRogueRogue03.png",
-        "Name": "{RUBY_B#ひかりこ}光越{RUBY_E#}す{RUBY_B#せいしょう}制勝{RUBY_E#}の{RUBY_B#ていしゃ}帝車{RUBY_E#}",
+        "Name": "光越す制勝の帝車",
         "Desc": [
             "キャラが敵を倒した後、自身の行動順が 100% 早まり、次のターンが回ってきた時に「<u class='infou'>会心</u>」効果を<color style='color:#f29e38;'> 4.0 </color>層獲得する。",
             "キャラが敵を倒した後、自身の行動順が 100% 早まり、次のターンが回ってきた時に「<u class='infou'>会心</u>」効果を<color style='color:#f29e38;'> 7.0 </color>層獲得する。"
@@ -936,7 +936,7 @@ var _blessing = [
         "Path": 124,
         "Rarity": 3,
         "Icon": "/IconRogueRogue03.png",
-        "Name": "{RUBY_B#たいせい}太清{RUBY_E#}を{RUBY_B#とお}徹{RUBY_E#}す{RUBY_B#だんくう}断空{RUBY_E#}の{RUBY_B#ていきゅう}帝弓{RUBY_E#}",
+        "Name": "太清を徹す断空の帝弓",
         "Desc": [
             "キャラが敵を弱点撃破した後、自身の行動順が 100% 早まり、次の攻撃の与ダメージ+<color style='color:#f29e38;'> 50.0% </color>。",
             "キャラが敵を弱点撃破した後、自身の行動順が 100% 早まり、次の攻撃の与ダメージ+<color style='color:#f29e38;'> 75.0% </color>。その敵が精鋭エネミーの場合、味方全体の行動順が 100% 早まる。"
@@ -952,7 +952,7 @@ var _blessing = [
         "Path": 124,
         "Rarity": 2,
         "Icon": "/IconRogueRogue03.png",
-        "Name": "{RUBY_B#しゅくてきおさ}夙敵繳{RUBY_E#}める{RUBY_B#てんしゅう}天舟{RUBY_E#}",
+        "Name": "夙敵繳める天舟",
         "Desc": [
             "キャラの会心率が 100% を超えた時、自身に「<u class='infou'>会心</u>」がある場合、1%超過するにつき、会心ダメージ+<color style='color:#f29e38;'> 3.0% </color>、最大で+<color style='color:#f29e38;'> 150.0% </color>。",
             "キャラの会心率が 100% を超えた時、自身に「<u class='infou'>会心</u>」がある場合、1%超過するにつき、会心ダメージ+<color style='color:#f29e38;'> 3.0% </color>、さらに「<u class='infou'>会心</u>」1層につき会心ダメージ+<color style='color:#f29e38;'> 0.2% </color>、最大で+<color style='color:#f29e38;'> 200.0% </color>。"
@@ -970,7 +970,7 @@ var _blessing = [
         "Path": 124,
         "Rarity": 2,
         "Icon": "/IconRogueRogue02.png",
-        "Name": "{RUBY_B#しゃぎょ}射御{RUBY_E#}を{RUBY_B#けっ}決{RUBY_E#}する{RUBY_B#はくや}白矢{RUBY_E#}",
+        "Name": "射御を決する白矢",
         "Desc": [
             "キャラのターンが回ってきた時、「<u class='infou'>会心</u>」1層につき、HPを最大HP<color style='color:#f29e38;'> 5.0% </color>分回復する。",
             "キャラのターンが回ってきた時、または必殺技を発動した後、「<u class='infou'>会心</u>」1層につき、HPを最大HP<color style='color:#f29e38;'> 5.0% </color>分回復する。"
@@ -988,7 +988,7 @@ var _blessing = [
         "Path": 124,
         "Rarity": 2,
         "Icon": "/IconRogueRogue05.png",
-        "Name": "{RUBY_B#ちいのゆみ}遅彝弓{RUBY_E#}を{RUBY_B#と}執{RUBY_E#}る{RUBY_B#じょし}序師{RUBY_E#}",
+        "Name": "遅彝弓を執る序師",
         "Desc": [
             "味方キャラが必殺技を発動した時、そのキャラは「<u class='infou'>会心</u>」効果を受け継ぎ、「<u class='infou'>会心</u>」の層数+<color style='color:#f29e38;'> 1.0 </color>。",
             "味方キャラが追加攻撃または必殺技を発動した時、そのキャラは「<u class='infou'>会心</u>」効果を受け継ぎ、「<u class='infou'>会心</u>」の層数+<color style='color:#f29e38;'> 1.0 </color>。"
@@ -1006,7 +1006,7 @@ var _blessing = [
         "Path": 124,
         "Rarity": 2,
         "Icon": "/IconRogueRogue01.png",
-        "Name": "{RUBY_B#い}忌{RUBY_E#}み{RUBY_B#もの}物{RUBY_E#}を{RUBY_B#お}追{RUBY_E#}う{RUBY_B#りゅうらん}流嵐{RUBY_E#}",
+        "Name": "忌み物を追う流嵐",
         "Desc": [
             "同じキャラが連続で行動した時、攻撃力+<color style='color:#f29e38;'> 40.0% </color>、この効果は最大で<color style='color:#f29e38;'> 2.0 </color>層累積できる。",
             "同じキャラが連続で行動した時、攻撃力+<color style='color:#f29e38;'> 40.0% </color>、最大で<color style='color:#f29e38;'> 2.0 </color>層累積できる。さらに<color style='color:#f29e38;'> 50.0% </color>の固定確率でSPを1回復する、この効果は重複して発動できない。"
@@ -1022,7 +1022,7 @@ var _blessing = [
         "Path": 124,
         "Rarity": 2,
         "Icon": "/IconRogueRogue03.png",
-        "Name": "{RUBY_B#しゅげつ}狩月{RUBY_E#}を{RUBY_B#たす}助{RUBY_E#}ける{RUBY_B#けいせい}景星{RUBY_E#}",
+        "Name": "狩月を助ける景星",
         "Desc": [
             "キャラが敵を倒した後、EPを<color style='color:#f29e38;'> 60.0% </color>回復する。",
             "キャラが敵を倒した後、EPを<color style='color:#f29e38;'> 100.0% </color>回復する。"
@@ -1038,7 +1038,7 @@ var _blessing = [
         "Path": 124,
         "Rarity": 2,
         "Icon": "/IconRogueRogue03.png",
-        "Name": "{RUBY_B#ほり}歩離{RUBY_E#}を{RUBY_B#くちく}駆逐{RUBY_E#}せし{RUBY_B#うんてき}雲鏑{RUBY_E#}",
+        "Name": "歩離を駆逐せし雲鏑",
         "Desc": [
             "味方全体で<color style='color:#f29e38;'> 6.0 </color>ターン経過するたびに、カウントの<color style='color:#f29e38;'> 6.0 </color>ターン目に行動したキャラは、行動終了後に行動順が 100% 早まる。この効果を同じキャラが連続して発動することはできない。",
             "味方全体で<color style='color:#f29e38;'> 6.0 </color>ターン経過するたびに、カウントの<color style='color:#f29e38;'> 6.0 </color>ターン目に行動したキャラは、行動終了後に行動順が 100% 早まる。この効果を同じキャラが連続して発動することはできない。戦闘に入る時、既に<color style='color:#f29e38;'> 5.0 </color>ターン経過していると見なされる。"
@@ -1054,7 +1054,7 @@ var _blessing = [
         "Path": 124,
         "Rarity": 2,
         "Icon": "/IconRogueRogue02.png",
-        "Name": "{RUBY_B#さくし}鑿齒{RUBY_E#}を{RUBY_B#う}誅{RUBY_E#}つ{RUBY_B#ひこう}飛虹{RUBY_E#}",
+        "Name": "鑿齒を誅つ飛虹",
         "Desc": [
             "キャラが敵を倒した後、HPを最大HP<color style='color:#f29e38;'> 48.0% </color>分回復する。",
             "キャラが敵を弱点撃破した後、HPを最大HP<color style='color:#f29e38;'> 18.0% </color>分回復する。キャラが敵を倒した後、HPを最大HP<color style='color:#f29e38;'> 48.0% </color>分回復する。"
@@ -1070,7 +1070,7 @@ var _blessing = [
         "Path": 124,
         "Rarity": 1,
         "Icon": "/IconRogueRogue03.png",
-        "Name": "{RUBY_B#ひきゅうすや}緋弓素矢{RUBY_E#}",
+        "Name": "緋弓素矢",
         "Desc": [
             "所持する「巡狩」の祝福1個につき、キャラの速度+<color style='color:#f29e38;'> 3.0% </color>、この効果は最大で<color style='color:#f29e38;'> 6.0 </color>層累積できる。",
             "所持する「巡狩」の祝福1個につき、キャラの速度+<color style='color:#f29e38;'> 4.0% </color>、この効果は最大で<color style='color:#f29e38;'> 9.0 </color>層累積できる。"
@@ -1086,7 +1086,7 @@ var _blessing = [
         "Path": 124,
         "Rarity": 1,
         "Icon": "/IconRogueRogue01.png",
-        "Name": "{RUBY_B#はいせいげきし}背生撃死{RUBY_E#}",
+        "Name": "背生撃死",
         "Desc": [
             "キャラの会心率+<color style='color:#f29e38;'> 11.0% </color>。",
             "キャラの会心率+<color style='color:#f29e38;'> 16.0% </color>。"
@@ -1102,7 +1102,7 @@ var _blessing = [
         "Path": 124,
         "Rarity": 1,
         "Icon": "/IconRogueRogue01.png",
-        "Name": "{RUBY_B#はいこげききょ}背孤撃虚{RUBY_E#}",
+        "Name": "背孤撃虚",
         "Desc": [
             "キャラの会心ダメージ+<color style='color:#f29e38;'> 20.0% </color>。",
             "キャラの会心ダメージ+<color style='color:#f29e38;'> 30.0% </color>。"
@@ -1118,7 +1118,7 @@ var _blessing = [
         "Path": 124,
         "Rarity": 1,
         "Icon": "/IconRogueRogue04.png",
-        "Name": "{RUBY_B#らいしゃどうち}雷車動地{RUBY_E#}",
+        "Name": "雷車動地",
         "Desc": [
             "キャラが敵を弱点撃破した後、敵の行動順が<color style='color:#f29e38;'> 20.0% </color>遅延される。",
             "キャラが敵を弱点撃破した後、敵の行動順が<color style='color:#f29e38;'> 30.0% </color>遅延される。"
@@ -1134,7 +1134,7 @@ var _blessing = [
         "Path": 124,
         "Rarity": 1,
         "Icon": "/IconRogueRogue03.png",
-        "Name": "{RUBY_B#ぎゅうと}牛斗{RUBY_E#}{RUBY_B#い}射{RUBY_E#}る{RUBY_B#しでん}紫電{RUBY_E#}",
+        "Name": "牛斗射る紫電",
         "Desc": [
             "戦闘に入る時、キャラの速度+<color style='color:#f29e38;'> 30.0% </color>、効果はそれぞれのキャラが攻撃を受けるまで継続。",
             "戦闘に入る時、キャラの速度+<color style='color:#f29e38;'> 45.0% </color>、効果はそれぞれのキャラが攻撃を受けるまで継続。"
@@ -1150,7 +1150,7 @@ var _blessing = [
         "Path": 124,
         "Rarity": 1,
         "Icon": "/IconRogueRogue03.png",
-        "Name": "{RUBY_B#ききゅう}危宮{RUBY_E#}へ{RUBY_B#あゆ}歩{RUBY_E#}む{RUBY_B#てんほう}天棓{RUBY_E#}",
+        "Name": "危宮へ歩む天棓",
         "Desc": [
             "キャラのターン終了時、行動順が<color style='color:#f29e38;'> 8.0% </color>早まる。",
             "キャラのターン終了時、行動順が<color style='color:#f29e38;'> 12.0% </color>早まる。"
@@ -1166,7 +1166,7 @@ var _blessing = [
         "Path": 124,
         "Rarity": 1,
         "Icon": "/IconRogueRogue03.png",
-        "Name": "{RUBY_B#そうこほうし}桑弧蓬矢{RUBY_E#}",
+        "Name": "桑弧蓬矢",
         "Desc": [
             "キャラのターンが回ってきた時、EPを<color style='color:#f29e38;'> 4.0 </color>回復する。",
             "キャラのターンが回ってきた時、EPを<color style='color:#f29e38;'> 6.0 </color>回復する。"
@@ -1182,7 +1182,7 @@ var _blessing = [
         "Path": 124,
         "Rarity": 1,
         "Icon": "/IconRogueRogue01.png",
-        "Name": "{RUBY_B#おごうきせん}烏号綦箭{RUBY_E#}",
+        "Name": "烏号綦箭",
         "Desc": [
             "キャラのターンが回ってきた時、自身の攻撃力が、一つ前に行動した味方の攻撃力<color style='color:#f29e38;'> 10.0% </color>分アップする、この効果は次のターンが回ってくるまで継続。",
             "キャラのターンが回ってきた時、自身の攻撃力が、一つ前に行動した味方の攻撃力<color style='color:#f29e38;'> 15.0% </color>分アップする、この効果は次のターンが回ってくるまで継続。"
@@ -1198,7 +1198,7 @@ var _blessing = [
         "Path": 125,
         "Rarity": 3,
         "Icon": "/IconRogueWarrior03.png",
-        "Name": "{RUBY_B#はんぶっしつひかぎゃくほうていしき}反物質非可逆方程式{RUBY_E#}",
+        "Name": "反物質非可逆方程式",
         "Desc": [
             "キャラの残りHPが<color style='color:#f29e38;'> 50.0% </color>未満の時、追加で<color style='color:#f29e38;'> 16.0 </color>層の「<u class='infou'>戦意</u>」効果があると見なされる。",
             "キャラの残りHPが<color style='color:#f29e38;'> 50.0% </color>未満の時、追加で<color style='color:#f29e38;'> 20.0 </color>層の「<u class='infou'>戦意</u>」効果があると見なされる。HPがさらに<color style='color:#f29e38;'> 10.0% </color>減少するにつき、さらに追加で<color style='color:#f29e38;'> 2.0 </color>層の「<u class='infou'>戦意</u>」効果があると見なされる。"
@@ -1216,7 +1216,7 @@ var _blessing = [
         "Path": 125,
         "Rarity": 3,
         "Icon": "/IconRogueWarrior03.png",
-        "Name": "{RUBY_B#ねつてきし}熱的死{RUBY_E#}の{RUBY_B#こゆうち}固有値{RUBY_E#}",
+        "Name": "熱的死の固有値",
         "Desc": [
             "キャラが攻撃を受ける、またはHPを消費した後、「<u class='infou'>戦意</u>」効果を<color style='color:#f29e38;'> 4.0 </color>層獲得する。ターン終了時、キャラは「<u class='infou'>戦意</u>」効果を<color style='color:#f29e38;'> 4.0 </color>層失う。",
             "キャラが攻撃を受ける、またはHPを消費した後、「<u class='infou'>戦意</u>」効果を<color style='color:#f29e38;'> 4.0 </color>層獲得し、隣接する味方キャラは「<u class='infou'>戦意</u>」効果を<color style='color:#f29e38;'> 1.0 </color>層獲得する。ターン終了時、キャラは「<u class='infou'>戦意</u>」効果を<color style='color:#f29e38;'> 4.0 </color>層失う。"
@@ -1234,7 +1234,7 @@ var _blessing = [
         "Path": 125,
         "Rarity": 3,
         "Icon": "/IconRogueWarrior02.png",
-        "Name": "{RUBY_B#ついしょうめつかいきふとうしき}対消滅回帰不等式{RUBY_E#}",
+        "Name": "対消滅回帰不等式",
         "Desc": [
             "キャラが攻撃を受けた時、ダメージを味方全体で分担する。",
             "キャラの被ダメージ-<color style='color:#f29e38;'> 15.0% </color>。キャラが攻撃を受けた時、ダメージを味方全体で分担する。"
@@ -1250,7 +1250,7 @@ var _blessing = [
         "Path": 125,
         "Rarity": 2,
         "Icon": "/IconRogueWarrior01.png",
-        "Name": "{RUBY_B#ていぞうてきしゅうまつ}逓増的終末{RUBY_E#}",
+        "Name": "逓増的終末",
         "Desc": [
             "キャラが攻撃を受けた後、「<u class='infou'>戦意</u>」効果1層につき、攻撃者にキャラの攻撃力<color style='color:#f29e38;'> 4.0% </color>分の付加ダメージを与える。このダメージで敵を倒すことはできない。",
             "キャラが攻撃を受けた後、「<u class='infou'>戦意</u>」効果1層につき、攻撃者にキャラの攻撃力<color style='color:#f29e38;'> 4.0% </color>+失ったHP<color style='color:#f29e38;'> 2.0% </color>分の付加ダメージを与える。このダメージで敵を倒すことはできない。"
@@ -1268,7 +1268,7 @@ var _blessing = [
         "Path": 125,
         "Rarity": 2,
         "Icon": "/IconRogueWarrior01.png",
-        "Name": "{RUBY_B#さいなんてききょうしん}災難的共振{RUBY_E#}",
+        "Name": "災難的共振",
         "Desc": [
             "キャラが攻撃を行った後、「<u class='infou'>戦意</u>」効果がある場合、残りHPを<color style='color:#f29e38;'> 10.0% </color>消費して、ターゲットに失ったHP<color style='color:#f29e38;'> 60.0% </color>分の付加ダメージを与える。",
             "キャラが攻撃を行った後、「<u class='infou'>戦意</u>」効果がある場合、残りHPを<color style='color:#f29e38;'> 10.0% </color>消費して、ターゲットに失ったHP<color style='color:#f29e38;'> 60.0% </color>分の付加ダメージを与える。「<u class='infou'>戦意</u>」効果1層につき、さらに失ったHP<color style='color:#f29e38;'> 1.0% </color>分の付加ダメージを与える。"
@@ -1286,7 +1286,7 @@ var _blessing = [
         "Path": 125,
         "Rarity": 2,
         "Icon": "/IconRogueWarrior02.png",
-        "Name": "{RUBY_B#よちょうてきひしゃかいしんど}予兆的被写界深度{RUBY_E#}",
+        "Name": "予兆的被写界深度",
         "Desc": [
             "「<u class='infou'>戦意</u>」効果1層につき、キャラの被ダメージ-<color style='color:#f29e38;'> 0.8% </color>。",
             "「<u class='infou'>戦意</u>」効果1層につき、キャラの被ダメージ-<color style='color:#f29e38;'> 0.8% </color>。「<u class='infou'>戦意</u>」効果が最大で<color style='color:#f29e38;'> 45.0 </color>層累積できるようになる。"
@@ -1304,7 +1304,7 @@ var _blessing = [
         "Path": 125,
         "Rarity": 2,
         "Icon": "/IconRogueWarrior01.png",
-        "Name": "{RUBY_B#かいめつてきこうちゃく}壊滅的降着{RUBY_E#}",
+        "Name": "壊滅的降着",
         "Desc": [
             "キャラはHPを1%失うごとに、攻撃力+<color style='color:#f29e38;'> 0.8% </color>。",
             "キャラはHPを1%失うごとに、攻撃力+<color style='color:#f29e38;'> 0.8% </color>、防御力+<color style='color:#f29e38;'> 0.5% </color>。"
@@ -1320,7 +1320,7 @@ var _blessing = [
         "Path": 125,
         "Rarity": 2,
         "Icon": "/IconRogueWarrior01.png",
-        "Name": "{RUBY_B#はかいてき}破壊的{RUBY_E#}フレア",
+        "Name": "破壊的フレア",
         "Desc": [
             "キャラの残りHPが<color style='color:#f29e38;'> 50.0% </color>未満の時、与ダメージ+<color style='color:#f29e38;'> 40.0% </color>。",
             "キャラの残りHPが<color style='color:#f29e38;'> 50.0% </color>未満の時、与ダメージ+<color style='color:#f29e38;'> 50.0% </color>。<color style='color:#f29e38;'> 35.0% </color>未満の時、さらに与ダメージ+<color style='color:#f29e38;'> 20.0% </color>。"
@@ -1336,7 +1336,7 @@ var _blessing = [
         "Path": 125,
         "Rarity": 2,
         "Icon": "/IconRogueWarrior02.png",
-        "Name": "{RUBY_B#かいりつてき}戒律的{RUBY_E#}フラッシュ",
+        "Name": "戒律的フラッシュ",
         "Desc": [
             "キャラが攻撃を受ける、またはHPを消費した後、残りHPが<color style='color:#f29e38;'> 35.0% </color>未満の場合、HPを最大HP<color style='color:#f29e38;'> 12.0% </color>分回復する。",
             "キャラが攻撃を受ける、またはHPを消費した後、残りHPが<color style='color:#f29e38;'> 35.0% </color>未満の場合、HPを最大HP<color style='color:#f29e38;'> 12.0% </color>分回復する。残りHPの割合が低いほど回復量がアップする、最大で<color style='color:#f29e38;'> 20.0% </color>まで。"
@@ -1352,7 +1352,7 @@ var _blessing = [
         "Path": 125,
         "Rarity": 2,
         "Icon": "/IconRogueWarrior02.png",
-        "Name": "{RUBY_B#きがいてきよこう}危害的余光{RUBY_E#}",
+        "Name": "危害的余光",
         "Desc": [
             "キャラが必殺技を発動した後、失ったHP<color style='color:#f29e38;'> 25.0% </color>分の耐久値を持つバリアを獲得する、<color style='color:#f29e38;'> 2.0 </color>ターン継続。",
             "キャラが必殺技を発動した後、失ったHP<color style='color:#f29e38;'> 25.0% </color>+最大HP<color style='color:#f29e38;'> 7.0% </color>分の耐久値を持つバリアを獲得する、<color style='color:#f29e38;'> 2.0 </color>ターン継続。"
@@ -1368,7 +1368,7 @@ var _blessing = [
         "Path": 125,
         "Rarity": 1,
         "Icon": "/IconRogueWarrior01.png",
-        "Name": "{RUBY_B#げんし}原始{RUBY_E#}ブラックホール",
+        "Name": "原始ブラックホール",
         "Desc": [
             "所持する「壊滅」の祝福1個につき、キャラの攻撃力+<color style='color:#f29e38;'> 5.0% </color>、この効果は最大で<color style='color:#f29e38;'> 6.0 </color>層累積できる。",
             "所持する「壊滅」の祝福1個につき、キャラの攻撃力+<color style='color:#f29e38;'> 7.0% </color>、この効果は最大で<color style='color:#f29e38;'> 9.0 </color>層累積できる。"
@@ -1384,7 +1384,7 @@ var _blessing = [
         "Path": 125,
         "Rarity": 1,
         "Icon": "/IconRogueWarrior02.png",
-        "Name": "{RUBY_B#ひかりかいへん}光壊変{RUBY_E#}",
+        "Name": "光壊変",
         "Desc": [
             "味方はHPが0になる攻撃を受けた時、戦闘不能状態にならず、HPを<color style='color:#f29e38;'> 1.0% </color>まで回復する。この効果は味方全体で、一度の戦闘で<color style='color:#f29e38;'> 1.0 </color>回まで発動できる。",
             "味方はHPが0になる攻撃を受けた時、戦闘不能状態にならず、HPを<color style='color:#f29e38;'> 30.0% </color>まで回復する。この効果は味方全体で、一度の戦闘で<color style='color:#f29e38;'> 1.0 </color>回まで発動できる。"
@@ -1400,7 +1400,7 @@ var _blessing = [
         "Path": 125,
         "Rarity": 1,
         "Icon": "/IconRogueWarrior02.png",
-        "Name": "{RUBY_B#きどうせきほうへんい}軌道赤方偏移{RUBY_E#}",
+        "Name": "軌道赤方偏移",
         "Desc": [
             "キャラの最大HP+<color style='color:#f29e38;'> 16.0% </color>。",
             "キャラの最大HP+<color style='color:#f29e38;'> 24.0% </color>。"
@@ -1416,7 +1416,7 @@ var _blessing = [
         "Path": 125,
         "Rarity": 1,
         "Icon": "/IconRogueWarrior03.png",
-        "Name": "{RUBY_B#ふあんていたい}不安定帯{RUBY_E#}",
+        "Name": "不安定帯",
         "Desc": [
             "キャラが攻撃を受ける、またはHPを消費した後、EPを<color style='color:#f29e38;'> 4.0 </color>回復する。",
             "キャラが攻撃を受ける、またはHPを消費した後、EPを<color style='color:#f29e38;'> 6.0 </color>回復する。"
@@ -1432,7 +1432,7 @@ var _blessing = [
         "Path": 125,
         "Rarity": 1,
         "Icon": "/IconRogueWarrior02.png",
-        "Name": "{RUBY_B#びちくけいりょう}備蓄計量{RUBY_E#}",
+        "Name": "備蓄計量",
         "Desc": [
             "戦闘に入る時、自身が失ったHP<color style='color:#f29e38;'> 36.0% </color>分の耐久値を持つバリアを獲得する、<color style='color:#f29e38;'> 2.0 </color>ターン継続。",
             "戦闘に入る時、自身が失ったHP<color style='color:#f29e38;'> 54.0% </color>分の耐久値を持つバリアを獲得する、<color style='color:#f29e38;'> 2.0 </color>ターン継続。"
@@ -1448,7 +1448,7 @@ var _blessing = [
         "Path": 125,
         "Rarity": 1,
         "Icon": "/IconRogueWarrior02.png",
-        "Name": "{RUBY_B#しょうかいえいせい}哨戒衛星{RUBY_E#}",
+        "Name": "哨戒衛星",
         "Desc": [
             "キャラの残りHPが<color style='color:#f29e38;'> 50.0% </color>未満の時、最大HP<color style='color:#f29e38;'> 20.0% </color>分の耐久値を持つバリアを獲得する、<color style='color:#f29e38;'> 2.0 </color>ターン継続。この効果はキャラ1人につき、一度の戦闘で<color style='color:#f29e38;'> 1.0 </color>回まで発動できる。",
             "キャラの残りHPが<color style='color:#f29e38;'> 50.0% </color>未満の時、最大HP<color style='color:#f29e38;'> 30.0% </color>分の耐久値を持つバリアを獲得する、<color style='color:#f29e38;'> 2.0 </color>ターン継続。この効果はキャラ1人につき、一度の戦闘で<color style='color:#f29e38;'> 1.0 </color>回まで発動できる。"
@@ -1464,7 +1464,7 @@ var _blessing = [
         "Path": 125,
         "Rarity": 1,
         "Icon": "/IconRogueWarrior02.png",
-        "Name": "{RUBY_B#へんこうじゅようたい}偏光受容体{RUBY_E#}",
+        "Name": "偏光受容体",
         "Desc": [
             "キャラはHPを1%失うごとに、防御力+<color style='color:#f29e38;'> 0.4% </color>。",
             "キャラはHPを1%失うごとに、防御力+<color style='color:#f29e38;'> 0.6% </color>。"
@@ -1480,7 +1480,7 @@ var _blessing = [
         "Path": 125,
         "Rarity": 1,
         "Icon": "/IconRogueWarrior03.png",
-        "Name": "{RUBY_B#えいきゅうほうかいてんたい}永久崩壊天体{RUBY_E#}",
+        "Name": "永久崩壊天体",
         "Desc": [
             "キャラはHPを1%失うごとに、効果抵抗+<color style='color:#f29e38;'> 0.3% </color>。",
             "キャラはHPを1%失うごとに、効果抵抗+<color style='color:#f29e38;'> 0.45% </color>。"
@@ -1496,7 +1496,7 @@ var _blessing = [
         "Path": 121,
         "Rarity": 3,
         "Icon": "/IconRogueMemory04.png",
-        "Name": "{RUBY_B#かんぺきたいけん}完璧体験{RUBY_E#}：{RUBY_B#ふり}浮黎{RUBY_E#}",
+        "Name": "完璧体験：浮黎",
         "Desc": [
             "キャラが凍結状態の敵に攻撃を行った後、<color style='color:#f29e38;'> 100.0% </color>の基礎確率で敵を「<u class='infou'>離神</u>」状態にする。<color style='color:#f29e38;'> 1.0 </color>ターン継続。",
             "キャラが凍結状態の敵に攻撃を行った後、<color style='color:#f29e38;'> 100.0% </color>の基礎確率で敵を「<u class='infou'>離神</u>」状態にする、<color style='color:#f29e38;'> 1.0 </color>ターン継続。さらに「<u class='infou'>離神</u>」状態解除時のダメージ<color style='color:#f29e38;'> 20.0% </color>分のダメージを与える。"
@@ -1514,7 +1514,7 @@ var _blessing = [
         "Path": 121,
         "Rarity": 3,
         "Icon": "/IconRogueMemory04.png",
-        "Name": "{RUBY_B#かんぺきたいけん}完璧体験{RUBY_E#}：{RUBY_B#じゅんしん}純真{RUBY_E#}",
+        "Name": "完璧体験：純真",
         "Desc": [
             "キャラが敵を弱点撃破した後、<color style='color:#f29e38;'> 100.0% </color>の基礎確率で敵を「<u class='infou'>離神</u>」状態にする、<color style='color:#f29e38;'> 1.0 </color>ターン継続。",
             "キャラが敵を弱点撃破した後、<color style='color:#f29e38;'> 100.0% </color>の基礎確率で敵を「<u class='infou'>離神</u>」状態にする、<color style='color:#f29e38;'> 1.0 </color>ターン継続。この効果は敵が凍結状態を抵抗する確率を無視する。"
@@ -1532,7 +1532,7 @@ var _blessing = [
         "Path": 121,
         "Rarity": 3,
         "Icon": "/IconRogueMemory04.png",
-        "Name": "{RUBY_B#かんぺきたいけん}完璧体験{RUBY_E#}：{RUBY_B#ちんもく}沈黙{RUBY_E#}",
+        "Name": "完璧体験：沈黙",
         "Desc": [
             "敵は攻撃を<color style='color:#f29e38;'> 6.0 </color>回受けた後、<color style='color:#f29e38;'> 120.0% </color>の基礎確率で凍結状態になる、<color style='color:#f29e38;'> 1.0 </color>ターン継続。",
             "敵は攻撃を<color style='color:#f29e38;'> 5.0 </color>回受けた後、<color style='color:#f29e38;'> 150.0% </color>の基礎確率で凍結状態になる、<color style='color:#f29e38;'> 1.0 </color>ターン継続。"
@@ -1548,7 +1548,7 @@ var _blessing = [
         "Path": 121,
         "Rarity": 2,
         "Icon": "/IconRogueMemory04.png",
-        "Name": "{RUBY_B#きょくたんたいけん}極端体験{RUBY_E#}：{RUBY_B#ぼうぜんじしつ}茫然自失{RUBY_E#}",
+        "Name": "極端体験：茫然自失",
         "Desc": [
             "キャラが「<u class='infou'>離神</u>」状態の敵を攻撃した後、敵の「<u class='infou'>離神</u>」状態を解除する。同時に、「<u class='infou'>離神</u>」状態解除時のダメージが、本来のダメージの<color style='color:#f29e38;'> 150.0% </color>になる。",
             "キャラが「<u class='infou'>離神</u>」状態の敵を攻撃した後、敵の「<u class='infou'>離神</u>」状態を解除する。同時に、「<u class='infou'>離神</u>」状態解除時のダメージが、本来のダメージの<color style='color:#f29e38;'> 200.0% </color>になる。"
@@ -1566,7 +1566,7 @@ var _blessing = [
         "Path": 121,
         "Rarity": 2,
         "Icon": "/IconRogueMemory04.png",
-        "Name": "{RUBY_B#きょくたんたいけん}極端体験{RUBY_E#}：{RUBY_B#めまい}眩暈{RUBY_E#}",
+        "Name": "極端体験：眩暈",
         "Desc": [
             "「<u class='infou'>離神</u>」状態の敵の被ダメージ+<color style='color:#f29e38;'> 36.0% </color>。この効果は「<u class='infou'>離神</u>」状態が解除された後も1ターン継続する。",
             "「<u class='infou'>離神</u>」状態の敵の被ダメージ+<color style='color:#f29e38;'> 54.0% </color>。この効果は「<u class='infou'>離神</u>」状態が解除された後も1ターン継続する。"
@@ -1584,7 +1584,7 @@ var _blessing = [
         "Path": 121,
         "Rarity": 2,
         "Icon": "/IconRogueMemory04.png",
-        "Name": "{RUBY_B#きょくたんたいけん}極端体験{RUBY_E#}：{RUBY_B#むかんかく}無感覚{RUBY_E#}",
+        "Name": "極端体験：無感覚",
         "Desc": [
             "敵の「<u class='infou'>離神</u>」状態が解除された後、敵は<color style='color:#f29e38;'> 50.0% </color>の基礎確率で凍結状態になる。<color style='color:#f29e38;'> 1.0 </color>ターン継続。",
             "敵の「<u class='infou'>離神</u>」状態が解除された後、敵は<color style='color:#f29e38;'> 75.0% </color>の基礎確率で凍結状態になる。<color style='color:#f29e38;'> 1.0 </color>ターン継続。"
@@ -1602,7 +1602,7 @@ var _blessing = [
         "Path": 121,
         "Rarity": 2,
         "Icon": "/IconRogueMemory01.png",
-        "Name": "{RUBY_B#きょくたんたいけん}極端体験{RUBY_E#}：{RUBY_B#たかん}多感{RUBY_E#}",
+        "Name": "極端体験：多感",
         "Desc": [
             "敵が氷属性ダメージを受けた後、隣接する敵も本来のダメージ<color style='color:#f29e38;'> 20.0% </color>分のダメージを受ける。",
             "敵が氷属性ダメージを受けた後、他の敵も本来のダメージ<color style='color:#f29e38;'> 24.0% </color>分のダメージを受ける。"
@@ -1618,7 +1618,7 @@ var _blessing = [
         "Path": 121,
         "Rarity": 2,
         "Icon": "/IconRogueMemory04.png",
-        "Name": "{RUBY_B#きょくたんたいけん}極端体験{RUBY_E#}：{RUBY_B#かんめい}感銘{RUBY_E#}",
+        "Name": "極端体験：感銘",
         "Desc": [
             "キャラが敵にダメージを与えた時、<color style='color:#f29e38;'> 2.0% </color>の基礎確率で敵を凍結状態にする、<color style='color:#f29e38;'> 1.0 </color>ターン継続。",
             "敵が凍結状態を抵抗する確率-<color style='color:#f29e38;'> 20.0% </color>。キャラが敵にダメージを与えた時、<color style='color:#f29e38;'> 2.5% </color>の基礎確率で敵を凍結状態にする、<color style='color:#f29e38;'> 1.0 </color>ターン継続。"
@@ -1634,7 +1634,7 @@ var _blessing = [
         "Path": 121,
         "Rarity": 2,
         "Icon": "/IconRogueMemory05.png",
-        "Name": "{RUBY_B#きょくたんたいけん}極端体験{RUBY_E#}：{RUBY_B#せんりつ}戦慄{RUBY_E#}",
+        "Name": "極端体験：戦慄",
         "Desc": [
             "キャラが必殺技を発動した後、<color style='color:#f29e38;'> 70.0% </color>の基礎確率で氷属性を弱点として、ランダムな敵単体に付与する、<color style='color:#f29e38;'> 2.0 </color>ターン継続。",
             "キャラが必殺技を発動した後、<color style='color:#f29e38;'> 70.0% </color>の基礎確率で氷属性を弱点として、氷属性弱点がないランダムな敵単体に付与する、<color style='color:#f29e38;'> 2.0 </color>ターン継続。"
@@ -1650,7 +1650,7 @@ var _blessing = [
         "Path": 121,
         "Rarity": 2,
         "Icon": "/IconRogueMemory04.png",
-        "Name": "{RUBY_B#きょくたんたいけん}極端体験{RUBY_E#}：{RUBY_B#いたんじ}異端児{RUBY_E#}",
+        "Name": "極端体験：異端児",
         "Desc": [
             "戦闘に入る時、敵単体それぞれが<color style='color:#f29e38;'> 150.0% </color>の基礎確率で凍結状態になる、<color style='color:#f29e38;'> 1.0 </color>ターン継続。",
             "戦闘に入る時、敵単体それぞれが<color style='color:#f29e38;'> 150.0% </color>の基礎確率で凍結状態になり、速度-<color style='color:#f29e38;'> 30.0% </color>、<color style='color:#f29e38;'> 1.0 </color>ターン継続。"
@@ -1666,7 +1666,7 @@ var _blessing = [
         "Path": 121,
         "Rarity": 1,
         "Icon": "/IconRogueMemory04.png",
-        "Name": "{RUBY_B#たいけん}体験{RUBY_E#}：{RUBY_B#い}言{RUBY_E#}えない{RUBY_B#はじ}恥{RUBY_E#}",
+        "Name": "体験：言えない恥",
         "Desc": [
             "所持する「記憶」の祝福1個につき、敵が凍結状態を抵抗する確率-<color style='color:#f29e38;'> 6.0% </color>、最大で<color style='color:#f29e38;'> 6.0 </color>層累積できる。",
             "所持する「記憶」の祝福1個につき、敵が凍結状態を抵抗する確率-<color style='color:#f29e38;'> 8.0% </color>、最大で<color style='color:#f29e38;'> 9.0 </color>層累積できる。"
@@ -1682,7 +1682,7 @@ var _blessing = [
         "Path": 121,
         "Rarity": 1,
         "Icon": "/IconRogueMemory03.png",
-        "Name": "{RUBY_B#たいけん}体験{RUBY_E#}：{RUBY_B#そえん}疎遠{RUBY_E#}の{RUBY_B#くる}苦{RUBY_E#}しみ",
+        "Name": "体験：疎遠の苦しみ",
         "Desc": [
             "キャラの効果命中+<color style='color:#f29e38;'> 16.0% </color>。",
             "キャラの効果命中+<color style='color:#f29e38;'> 24.0% </color>。"
@@ -1698,7 +1698,7 @@ var _blessing = [
         "Path": 121,
         "Rarity": 1,
         "Icon": "/IconRogueMemory04.png",
-        "Name": "{RUBY_B#たいけん}体験{RUBY_E#}：{RUBY_B#うしな}失{RUBY_E#}われた{RUBY_B#きおく}記憶{RUBY_E#}",
+        "Name": "体験：失われた記憶",
         "Desc": [
             "キャラが攻撃を行った後、攻撃を受けた敵の残りHPが初めて<color style='color:#f29e38;'> 50.0% </color>を下回った場合、<color style='color:#f29e38;'> 70.0% </color>の基礎確率でその敵を凍結状態にする、<color style='color:#f29e38;'> 1.0 </color>ターン継続。",
             "キャラが攻撃を行った後、攻撃を受けた敵の残りHPが初めて<color style='color:#f29e38;'> 50.0% </color>を下回った場合、<color style='color:#f29e38;'> 100.0% </color>の基礎確率でその敵を凍結状態にする、<color style='color:#f29e38;'> 1.0 </color>ターン継続。"
@@ -1714,7 +1714,7 @@ var _blessing = [
         "Path": 121,
         "Rarity": 1,
         "Icon": "/IconRogueMemory01.png",
-        "Name": "{RUBY_B#たいけん}体験{RUBY_E#}：{RUBY_B#せいれつ}凄烈{RUBY_E#}な{RUBY_B#ぞうお}憎悪{RUBY_E#}",
+        "Name": "体験：凄烈な憎悪",
         "Desc": [
             "キャラが凍結状態の敵に戦闘スキル、または必殺技を発動した時、与ダメージ+<color style='color:#f29e38;'> 36.0% </color>。",
             "キャラが凍結状態の敵に戦闘スキル、または必殺技を発動した時、与ダメージ+<color style='color:#f29e38;'> 54.0% </color>。"
@@ -1730,7 +1730,7 @@ var _blessing = [
         "Path": 121,
         "Rarity": 1,
         "Icon": "/IconRogueMemory01.png",
-        "Name": "{RUBY_B#たいけん}体験{RUBY_E#}：{RUBY_B#やまい}病{RUBY_E#}の{RUBY_B#さいな}苛{RUBY_E#}み",
+        "Name": "体験：病の苛み",
         "Desc": [
             "敵が凍結状態になった後、その後に受ける攻撃の会心率+ 100% 、最大で<color style='color:#f29e38;'> 1.0 </color>回まで発動する。この効果は凍結状態が解除されると失効する。",
             "敵が凍結状態になった後、その後に受ける攻撃の会心率+ 100% 、最大で<color style='color:#f29e38;'> 2.0 </color>回まで発動する。この効果は凍結状態が解除されると失効する。"
@@ -1746,7 +1746,7 @@ var _blessing = [
         "Path": 121,
         "Rarity": 1,
         "Icon": "/IconRogueMemory04.png",
-        "Name": "{RUBY_B#たいけん}体験{RUBY_E#}：{RUBY_B#げんしょ}原初{RUBY_E#}の{RUBY_B#くちゅう}苦衷{RUBY_E#}",
+        "Name": "体験：原初の苦衷",
         "Desc": [
             "凍結状態の敵の被ダメージ+<color style='color:#f29e38;'> 16.0% </color>。",
             "凍結状態の敵の被ダメージ+<color style='color:#f29e38;'> 24.0% </color>。"
@@ -1762,7 +1762,7 @@ var _blessing = [
         "Path": 121,
         "Rarity": 1,
         "Icon": "/IconRogueMemory03.png",
-        "Name": "{RUBY_B#たいけん}体験{RUBY_E#}：{RUBY_B#じょうしょう}上昇{RUBY_E#}の{RUBY_B#しげき}刺激{RUBY_E#}",
+        "Name": "体験：上昇の刺激",
         "Desc": [
             "キャラが敵に凍結状態を付与した後、自身のEPを<color style='color:#f29e38;'> 8.0 </color>回復する。この効果は1回の行動で1回まで発動できる。",
             "キャラが敵に凍結状態を付与した後、自身のEPを<color style='color:#f29e38;'> 12.0 </color>回復する。この効果は1回の行動で1回まで発動できる。"
@@ -1778,7 +1778,7 @@ var _blessing = [
         "Path": 121,
         "Rarity": 1,
         "Icon": "/IconRogueMemory02.png",
-        "Name": "{RUBY_B#たいけん}体験{RUBY_E#}：{RUBY_B#はんきょう}反響{RUBY_E#}の{RUBY_B#こうふん}興奮{RUBY_E#}",
+        "Name": "体験：反響の興奮",
         "Desc": [
             "キャラが敵に凍結状態を付与した後、自身の最大HP<color style='color:#f29e38;'> 16.0% </color>分の耐久値を持つバリアを獲得する、<color style='color:#f29e38;'> 3.0 </color>ターン継続。",
             "キャラが敵に凍結状態を付与した後、自身の最大HP<color style='color:#f29e38;'> 24.0% </color>分の耐久値を持つバリアを獲得する、<color style='color:#f29e38;'> 3.0 </color>ターン継続。"
@@ -1794,7 +1794,7 @@ var _blessing = [
         "Path": 126,
         "Rarity": 3,
         "Icon": "/IconRogueJoy01.png",
-        "Name": "『{RUBY_B#じどう}自動{RUBY_E#}ハーモニカ・{RUBY_B#ぼうぼう}茫々{RUBY_E#}たる{RUBY_B#びゃくや}白夜{RUBY_E#}』",
+        "Name": "『自動ハーモニカ・茫々たる白夜』",
         "Desc": [
             "キャラが追加攻撃を行った後、攻撃を受けた敵に、自身の攻撃力<color style='color:#f29e38;'> 55.0% </color>分の「<u class='infou'>後味</u>」ダメージを<color style='color:#f29e38;'> 1.0 </color>～<color style='color:#f29e38;'> 3.0 </color>回与える。",
             "キャラが追加攻撃を行った後、攻撃を受けた敵に、自身の攻撃力<color style='color:#f29e38;'> 60.0% </color>分の「<u class='infou'>後味</u>」ダメージを<color style='color:#f29e38;'> 1.0 </color>～<color style='color:#f29e38;'> 3.0 </color>回与える。「<u class='infou'>後味</u>」の与ダメージ+<color style='color:#f29e38;'> 35.0% </color>。"
@@ -1812,7 +1812,7 @@ var _blessing = [
         "Path": 126,
         "Rarity": 3,
         "Icon": "/IconRogueJoy01.png",
-        "Name": "『{RUBY_B#よんばんとちくじょう}四番屠畜場{RUBY_E#}・{RUBY_B#みな}皆{RUBY_E#}{RUBY_B#ねむ}眠{RUBY_E#}りて』",
+        "Name": "『四番屠畜場・皆眠りて』",
         "Desc": [
             "キャラが追加攻撃を行った後、攻撃を受けた敵に、自身の攻撃力<color style='color:#f29e38;'> 80.0% </color>分の「<u class='infou'>後味</u>」ダメージを1回与える。敵が弱点撃破状態の場合、さらにダメージを<color style='color:#f29e38;'> 1.0 </color>回与える。",
             "キャラが追加攻撃を行った後、攻撃を受けた敵に、自身の攻撃力<color style='color:#f29e38;'> 80.0% </color>分の「<u class='infou'>後味</u>」ダメージを1回与える。敵が弱点撃破状態の場合、さらにダメージを<color style='color:#f29e38;'> 2.0 </color>回与える。"
@@ -1830,7 +1830,7 @@ var _blessing = [
         "Path": 126,
         "Rarity": 3,
         "Icon": "/IconRogueJoy01.png",
-        "Name": "『チャンピオンのディナー・{RUBY_B#ねこ}猫{RUBY_E#}のゆりかご』",
+        "Name": "『チャンピオンのディナー・猫のゆりかご』",
         "Desc": [
             "キャラの必殺技が敵にダメージを与えた後、追加攻撃が発動したと見なされる。追加攻撃の与ダメージ+<color style='color:#f29e38;'> 15.0% </color>。",
             "キャラの必殺技が敵にダメージを与えた後、追加攻撃が発動したと見なされる。追加攻撃の与ダメージ+<color style='color:#f29e38;'> 55.0% </color>。"
@@ -1846,7 +1846,7 @@ var _blessing = [
         "Path": 126,
         "Rarity": 2,
         "Icon": "/IconRogueJoy01.png",
-        "Name": "『{RUBY_B#も}燃{RUBY_E#}ゆる{RUBY_B#おとこ}男{RUBY_E#}の{RUBY_B#しょうぞう}肖像{RUBY_E#}』",
+        "Name": "『燃ゆる男の肖像』",
         "Desc": [
             "キャラが敵に「<u class='infou'>後味</u>」ダメージを与えた時、本来のダメージ<color style='color:#f29e38;'> 60.0% </color>分の、異なる属性の「<u class='infou'>後味</u>」ダメージを<color style='color:#f29e38;'> 1.0 </color>回与える。",
             "キャラが敵に「<u class='infou'>後味</u>」ダメージを与えた時、本来のダメージ<color style='color:#f29e38;'> 90.0% </color>分の、異なる属性の「<u class='infou'>後味</u>」ダメージを<color style='color:#f29e38;'> 1.0 </color>回与える。"
@@ -1864,7 +1864,7 @@ var _blessing = [
         "Path": 126,
         "Rarity": 2,
         "Icon": "/IconRogueJoy04.png",
-        "Name": "『{RUBY_B#なが}流{RUBY_E#}れよ{RUBY_B#なんじ}汝{RUBY_E#}が{RUBY_B#なみだ}涙{RUBY_E#}』",
+        "Name": "『流れよ汝が涙』",
         "Desc": [
             "敵が異なる属性の「<u class='infou'>後味</u>」ダメージを受けるごとに、被ダメージ+<color style='color:#f29e38;'> 8.0% </color>、次の行動終了まで継続。",
             "敵が異なる属性の「<u class='infou'>後味</u>」ダメージを受けるごとに、被ダメージ+<color style='color:#f29e38;'> 12.0% </color>、次の行動終了まで継続。"
@@ -1882,7 +1882,7 @@ var _blessing = [
         "Path": 126,
         "Rarity": 2,
         "Icon": "/IconRogueJoy04.png",
-        "Name": "『{RUBY_B#すなどけい}砂時計{RUBY_E#}の{RUBY_B#ようちえん}幼稚園{RUBY_E#}』",
+        "Name": "『砂時計の幼稚園』",
         "Desc": [
             "敵が異なる属性の「<u class='infou'>後味</u>」ダメージを受けるごとに、攻撃力-<color style='color:#f29e38;'> 4.0% </color>、次の行動終了まで継続。",
             "敵が異なる属性の「<u class='infou'>後味</u>」ダメージを受けるごとに、攻撃力-<color style='color:#f29e38;'> 6.0% </color>、次の行動終了まで継続。"
@@ -1900,7 +1900,7 @@ var _blessing = [
         "Path": 126,
         "Rarity": 2,
         "Icon": "/IconRogueJoy01.png",
-        "Name": "『{RUBY_B#よご}汚{RUBY_E#}されたアホウドリ』",
+        "Name": "『汚されたアホウドリ』",
         "Desc": [
             "キャラが追加攻撃を行った後、1体の敵に攻撃が命中するにつき、攻撃が命中したすべての敵にキャラの攻撃力<color style='color:#f29e38;'> 24.0% </color>分の付加ダメージを1回与える。",
             "キャラが追加攻撃を行った後、1体の敵に攻撃が命中するにつき、攻撃が命中したすべての敵にキャラの攻撃力<color style='color:#f29e38;'> 36.0% </color>分の付加ダメージを1回与える。"
@@ -1916,7 +1916,7 @@ var _blessing = [
         "Path": 126,
         "Rarity": 2,
         "Icon": "/IconRogueJoy01.png",
-        "Name": "『{RUBY_B#じゅうに}十二{RUBY_E#}のサルと{RUBY_B#いか}怒{RUBY_E#}れる{RUBY_B#おとこ}男{RUBY_E#}』",
+        "Name": "『十二のサルと怒れる男』",
         "Desc": [
             "キャラが敵に追加攻撃ダメージを与えた時、その回の攻撃の追加攻撃の与ダメージ+<color style='color:#f29e38;'> 4.0% </color>。",
             "キャラが敵に追加攻撃ダメージを与えた時、その回の攻撃の追加攻撃の与ダメージ+<color style='color:#f29e38;'> 6.0% </color>。"
@@ -1932,7 +1932,7 @@ var _blessing = [
         "Path": 126,
         "Rarity": 2,
         "Icon": "/IconRogueJoy04.png",
-        "Name": "『リルタ{RUBY_B#じゅうりょく}重力{RUBY_E#}の{RUBY_B#にじ}虹{RUBY_E#}』",
+        "Name": "『リルタ重力の虹』",
         "Desc": [
             "キャラが敵に追加攻撃を行った後、敵の行動順を<color style='color:#f29e38;'> 12.0% </color>遅延させる。",
             "キャラが敵に追加攻撃を行った後、敵の行動順を<color style='color:#f29e38;'> 12.0% </color>遅延させ、<color style='color:#f29e38;'> 10.0% </color>の基礎確率で敵を禁錮状態にする、<color style='color:#f29e38;'> 1.0 </color>ターン継続。"
@@ -1964,7 +1964,7 @@ var _blessing = [
         "Path": 126,
         "Rarity": 1,
         "Icon": "/IconRogueJoy01.png",
-        "Name": "『{RUBY_B#そこうまんてん}素行満点{RUBY_E#}』",
+        "Name": "『素行満点』",
         "Desc": [
             "所持する「愉悦」の祝福1個につき、キャラの追加攻撃の与ダメージ+<color style='color:#f29e38;'> 9.0% </color>、この効果は最大で<color style='color:#f29e38;'> 6.0 </color>層累積できる。",
             "所持する「愉悦」の祝福1個につき、キャラの追加攻撃の与ダメージ+<color style='color:#f29e38;'> 12.0% </color>、この効果は最大で<color style='color:#f29e38;'> 9.0 </color>層累積できる。"
@@ -1980,7 +1980,7 @@ var _blessing = [
         "Path": 126,
         "Rarity": 1,
         "Icon": "/IconRogueJoy03.png",
-        "Name": "『ほとんど{RUBY_B#ゆうがい}有害{RUBY_E#}』",
+        "Name": "『ほとんど有害』",
         "Desc": [
             "キャラの追加攻撃がダメージを与えた時、弱点撃破効率+<color style='color:#f29e38;'> 35.0% </color>。",
             "キャラの追加攻撃がダメージを与えた時、弱点撃破効率+<color style='color:#f29e38;'> 50.0% </color>。"
@@ -2012,7 +2012,7 @@ var _blessing = [
         "Path": 126,
         "Rarity": 1,
         "Icon": "/IconRogueJoy01.png",
-        "Name": "『{RUBY_B#ほのぐら}仄暗{RUBY_E#}い{RUBY_B#ほのお}炎{RUBY_E#}』",
+        "Name": "『仄暗い炎』",
         "Desc": [
             "キャラの追加攻撃の会心率+<color style='color:#f29e38;'> 26.0% </color>。",
             "キャラの追加攻撃の会心率+<color style='color:#f29e38;'> 39.0% </color>。"
@@ -2028,7 +2028,7 @@ var _blessing = [
         "Path": 126,
         "Rarity": 1,
         "Icon": "/IconRogueJoy03.png",
-        "Name": "『{RUBY_B#とうだい}灯台{RUBY_E#}へ{RUBY_B#もど}戻{RUBY_E#}ろう』",
+        "Name": "『灯台へ戻ろう』",
         "Desc": [
             "キャラの追加攻撃がダメージを与えた時、自身のEP回復効率+<color style='color:#f29e38;'> 24.0% </color>。",
             "キャラの追加攻撃がダメージを与えた時、自身のEP回復効率+<color style='color:#f29e38;'> 36.0% </color>。"
@@ -2044,7 +2044,7 @@ var _blessing = [
         "Path": 126,
         "Rarity": 1,
         "Icon": "/IconRogueJoy02.png",
-        "Name": "『{RUBY_B#いしゃ}医者{RUBY_E#}の{RUBY_B#いじょう}異常{RUBY_E#}な{RUBY_B#あいじょう}愛情{RUBY_E#}』",
+        "Name": "『医者の異常な愛情』",
         "Desc": [
             "キャラが追加攻撃を行った後、HPを最大HP<color style='color:#f29e38;'> 10.0% </color>分回復する。",
             "キャラが追加攻撃を行った後、HPを最大HP<color style='color:#f29e38;'> 15.0% </color>分回復する。"
@@ -2060,7 +2060,7 @@ var _blessing = [
         "Path": 126,
         "Rarity": 1,
         "Icon": "/IconRogueJoy02.png",
-        "Name": "『{RUBY_B#はっきんじだい}白金時代{RUBY_E#}』",
+        "Name": "『白金時代』",
         "Desc": [
             "キャラが追加攻撃を行った後、防御力+<color style='color:#f29e38;'> 40.0% </color>、<color style='color:#f29e38;'> 1.0 </color>ターン継続。",
             "キャラが追加攻撃を行った後、防御力+<color style='color:#f29e38;'> 40.0% </color>、<color style='color:#f29e38;'> 2.0 </color>ターン継続。"
@@ -2076,7 +2076,7 @@ var _blessing = [
         "Path": 126,
         "Rarity": 1,
         "Icon": "/IconRogueJoy03.png",
-        "Name": "『{RUBY_B#とけいじか}時計仕掛{RUBY_E#}けのリンゴ』",
+        "Name": "『時計仕掛けのリンゴ』",
         "Desc": [
             "キャラが追加攻撃を行った後、速度+<color style='color:#f29e38;'> 16.0% </color>、<color style='color:#f29e38;'> 1.0 </color>ターン継続。",
             "キャラが追加攻撃を行った後、速度+<color style='color:#f29e38;'> 16.0% </color>、<color style='color:#f29e38;'> 2.0 </color>ターン継続。"
@@ -2092,7 +2092,7 @@ var _blessing = [
         "Path": 120,
         "Rarity": 3,
         "Icon": "/BgPathsKnight.png",
-        "Name": "{RUBY_B#うんめい}運命{RUBY_E#}の{RUBY_B#はんきょう}反響{RUBY_E#}：「{RUBY_B#そんご}存護{RUBY_E#}」",
+        "Name": "運命の反響：「存護」",
         "Desc": [
             "RPを 100 消費してスキルを発動できる。「存護」の運命と共鳴し、味方全体の総バリア耐久値に応じて、敵全体に物理ダメージを与える。"
         ],
@@ -2106,7 +2106,7 @@ var _blessing = [
         "Path": 120,
         "Rarity": 3,
         "Icon": "/IconRogueKnight01.png",
-        "Name": "{RUBY_B#はんきょうこうおん}反響構音{RUBY_E#}：{RUBY_B#せきしゅつこうか}析出硬化{RUBY_E#}",
+        "Name": "反響構音：析出硬化",
         "Desc": [
             "運命の反響「存護」による攻撃は必ず会心が発生する。パーティ内のバリアを持つキャラ1名につき、会心ダメージ+<color style='color:#f29e38;'> 15.0% </color>。"
         ],
@@ -2120,7 +2120,7 @@ var _blessing = [
         "Path": 120,
         "Rarity": 3,
         "Icon": "/IconRogueKnight02.png",
-        "Name": "{RUBY_B#はんきょうこうおん}反響構音{RUBY_E#}：{RUBY_B#きょうしょうはんのう}共晶反応{RUBY_E#}",
+        "Name": "反響構音：共晶反応",
         "Desc": [
             "運命の反響を発動した時、味方全体にそれぞれの最大HP<color style='color:#f29e38;'> 1.0% </color>分の耐久値を持つバリアを付与する、2ターン継続。同時に味方全体に「<u class='infou'>琥珀</u>」状態を付与する。"
         ],
@@ -2136,7 +2136,7 @@ var _blessing = [
         "Path": 120,
         "Rarity": 3,
         "Icon": "/IconRogueKnight05.png",
-        "Name": "{RUBY_B#はんきょうこうおん}反響構音{RUBY_E#}：{RUBY_B#ぜんりつこようたい}全率固溶体{RUBY_E#}",
+        "Name": "反響構音：全率固溶体",
         "Desc": [
             "戦闘に入る時、運命の反響のRPを<color style='color:#f29e38;'> 40.0% </color>回復する。味方がバリアを獲得した時、さらにRPを<color style='color:#f29e38;'> 3.0% </color>回復する。"
         ],
@@ -2150,7 +2150,7 @@ var _blessing = [
         "Path": 122,
         "Rarity": 3,
         "Icon": "/BgPathsWarlock.png",
-        "Name": "{RUBY_B#うんめい}運命{RUBY_E#}の{RUBY_B#はんきょう}反響{RUBY_E#}：「{RUBY_B#きょむ}虚無{RUBY_E#}」",
+        "Name": "運命の反響：「虚無」",
         "Desc": [
             "RPを 100 消費してスキルを発動できる。「虚無」の運命と共鳴し、<color style='color:#f29e38;'> 80.0% </color>の基礎確率で敵全体を燃焼、感電、裂創と2層の風化状態にする、<color style='color:#f29e38;'> 2.0 </color>ターン継続。"
         ],
@@ -2164,7 +2164,7 @@ var _blessing = [
         "Path": 122,
         "Rarity": 3,
         "Icon": "/IconRogueWarlock05.png",
-        "Name": "{RUBY_B#はんきょうこうおん}反響構音{RUBY_E#}：{RUBY_B#うたが}疑{RUBY_E#}いの{RUBY_B#よっ}四{RUBY_E#}つの{RUBY_B#ね}根{RUBY_E#}",
+        "Name": "反響構音：疑いの四つの根",
         "Desc": [
             "運命の反響を発動した時、デバフを付与する基礎確率+ 100% 、継続時間+1ターン。累積できるデバフの付与層数+1。"
         ],
@@ -2178,7 +2178,7 @@ var _blessing = [
         "Path": 122,
         "Rarity": 3,
         "Icon": "/IconRogueWarlock04.png",
-        "Name": "{RUBY_B#はんきょうこうおん}反響構音{RUBY_E#}：{RUBY_B#くなん}苦難{RUBY_E#}と{RUBY_B#ようこう}陽光{RUBY_E#}",
+        "Name": "反響構音：苦難と陽光",
         "Desc": [
             "運命の反響「虚無」の攻撃は、 100% の基礎確率で敵全体に2層の「<u class='infou'>戸惑い</u>」効果と2層の「<u class='infou'>空虚</u>」効果を付与する。<color style='color:#f29e38;'> 2.0 </color>ターン継続。"
         ],
@@ -2195,7 +2195,7 @@ var _blessing = [
         "Path": 122,
         "Rarity": 3,
         "Icon": "/IconRogueWarlock05.png",
-        "Name": "{RUBY_B#はんきょうこうおん}反響構音{RUBY_E#}：{RUBY_B#いほうじん}異邦人{RUBY_E#}",
+        "Name": "反響構音：異邦人",
         "Desc": [
             "戦闘に入る時、運命の反響のRPを<color style='color:#f29e38;'> 40.0% </color>回復する。敵が持続ダメージを受けた時、さらにRPを<color style='color:#f29e38;'> 2.0% </color>回復する。"
         ],
@@ -2209,7 +2209,7 @@ var _blessing = [
         "Path": 123,
         "Rarity": 3,
         "Icon": "/BgPathsPirest.png",
-        "Name": "{RUBY_B#うんめい}運命{RUBY_E#}の{RUBY_B#はんきょう}反響{RUBY_E#}：「{RUBY_B#ほうじょう}豊穣{RUBY_E#}」",
+        "Name": "運命の反響：「豊穣」",
         "Desc": [
             "RPを 100 消費してスキルを発動できる。「豊穣」の運命と共鳴し、味方全体のHPをそれぞれの最大HP<color style='color:#f29e38;'> 50.0% </color>分回復し、最大HP+<color style='color:#f29e38;'> 15.0% </color>、<color style='color:#f29e38;'> 2.0 </color>ターン継続。"
         ],
@@ -2223,7 +2223,7 @@ var _blessing = [
         "Path": 123,
         "Rarity": 3,
         "Icon": "/IconRoguePirest02.png",
-        "Name": "{RUBY_B#はんきょうこうおん}反響構音{RUBY_E#}：{RUBY_B#むよねはん}無余涅槃{RUBY_E#}",
+        "Name": "反響構音：無余涅槃",
         "Desc": [
             "味方がHPが0になる攻撃を受けた時、「豊穣」の反響によって戦闘不能状態になるのを防ぎ、すべてのRPを消費して自動的に運命の反響を発動する。この効果は一度の戦闘で<color style='color:#f29e38;'> 1.0 </color>回まで発動できる。"
         ],
@@ -2237,7 +2237,7 @@ var _blessing = [
         "Path": 123,
         "Rarity": 3,
         "Icon": "/IconRoguePirest05.png",
-        "Name": "{RUBY_B#はんきょうこうおん}反響構音{RUBY_E#}：{RUBY_B#しょぎょうむじょう}諸行無常{RUBY_E#}",
+        "Name": "反響構音：諸行無常",
         "Desc": [
             "運命の反響を発動した後、すべてのキャラのデバフを解除し、「<u class='infou'>諸厄調伏</u>」状態を<color style='color:#f29e38;'> 1.0 </color>層付与する、<color style='color:#f29e38;'> 1.0 </color>ターン継続。"
         ],
@@ -2253,7 +2253,7 @@ var _blessing = [
         "Path": 123,
         "Rarity": 3,
         "Icon": "/IconRoguePirest05.png",
-        "Name": "{RUBY_B#はんきょうこうおん}反響構音{RUBY_E#}：{RUBY_B#しょほうむが}諸法無我{RUBY_E#}",
+        "Name": "反響構音：諸法無我",
         "Desc": [
             "戦闘内で初めてRPを消費し、運命の反響を発動した後、アクションバーに「豊穣」の反響が現れる。その反響の治癒量-<color style='color:#f29e38;'> 30.0% </color>、ターンが回ってきた時に自動で運命の反響を1回発動し、味方を治癒する。"
         ],
@@ -2267,7 +2267,7 @@ var _blessing = [
         "Path": 124,
         "Rarity": 3,
         "Icon": "/BgPathsRogue.png",
-        "Name": "{RUBY_B#うんめい}運命{RUBY_E#}の{RUBY_B#はんきょう}反響{RUBY_E#}：「{RUBY_B#じゅんしゅ}巡狩{RUBY_E#}」",
+        "Name": "運命の反響：「巡狩」",
         "Desc": [
             "RPを 100 消費してスキルを発動できる。「巡狩」の運命と共鳴し、現在攻撃力が最も高い味方キャラの現在の攻撃力に応じて、敵全体に風属性ダメージを与える。"
         ],
@@ -2281,7 +2281,7 @@ var _blessing = [
         "Path": 124,
         "Rarity": 3,
         "Icon": "/IconRogueRogue03.png",
-        "Name": "{RUBY_B#はんきょうこうおん}反響構音{RUBY_E#}：{RUBY_B#ほし}星{RUBY_E#}を{RUBY_B#か}狩{RUBY_E#}りて{RUBY_B#ひ}日{RUBY_E#}を{RUBY_B#めぐ}巡{RUBY_E#}る",
+        "Name": "反響構音：星を狩りて日を巡る",
         "Desc": [
             "運命の反響を発動した後、攻撃力が最も高い味方キャラを即座に行動させ、そのキャラに「<u class='infou'>光巡の天矢</u>」状態を付与する、効果は当該キャラが戦闘スキルを発動した後まで継続する。"
         ],
@@ -2297,7 +2297,7 @@ var _blessing = [
         "Path": 124,
         "Rarity": 3,
         "Icon": "/IconRogueRogue01.png",
-        "Name": "{RUBY_B#はんきょうこうおん}反響構音{RUBY_E#}：{RUBY_B#つみゆみ}柘弓{RUBY_E#}に{RUBY_B#しつや}疾矢{RUBY_E#}",
+        "Name": "反響構音：柘弓に疾矢",
         "Desc": [
             "運命の反響「巡狩」が攻撃を行う時、残りHPが<color style='color:#f29e38;'> 50.0% </color>未満の敵に対して必ず会心が発生する、会心ダメージは<color style='color:#f29e38;'> 50.0% </color>。運命の反響「巡狩」で敵を倒した後、RPを<color style='color:#f29e38;'> 50.0% </color>回復する。"
         ],
@@ -2311,7 +2311,7 @@ var _blessing = [
         "Path": 124,
         "Rarity": 3,
         "Icon": "/IconRogueRogue05.png",
-        "Name": "{RUBY_B#はんきょうこうおん}反響構音{RUBY_E#}：{RUBY_B#しゃ}射{RUBY_E#}は{RUBY_B#かわ}皮{RUBY_E#}を{RUBY_B#おも}主{RUBY_E#}とせず",
+        "Name": "反響構音：射は皮を主とせず",
         "Desc": [
             "最大RPが 100 から 200 に増加する。味方キャラのターンが回ってきた時、さらにRPを<color style='color:#f29e38;'> 3.0% </color>回復する。"
         ],
@@ -2325,7 +2325,7 @@ var _blessing = [
         "Path": 125,
         "Rarity": 3,
         "Icon": "/BgPathsWarrior.png",
-        "Name": "{RUBY_B#うんめい}運命{RUBY_E#}の{RUBY_B#はんきょう}反響{RUBY_E#}：「{RUBY_B#かいめつ}壊滅{RUBY_E#}」",
+        "Name": "運命の反響：「壊滅」",
         "Desc": [
             "RPを 100 消費してスキルを発動できる。「壊滅」の運命と共鳴し、味方全体の失ったHPの総量に応じて、敵全体に炎属性ダメージを与える。"
         ],
@@ -2339,7 +2339,7 @@ var _blessing = [
         "Path": 125,
         "Rarity": 3,
         "Icon": "/IconRogueWarrior01.png",
-        "Name": "{RUBY_B#はんきょうこうおん}反響構音{RUBY_E#}：{RUBY_B#げきへんせい}激変星{RUBY_E#}",
+        "Name": "反響構音：激変星",
         "Desc": [
             "運命の反響を発動すると、味方全体のHPをそれぞれの最大HPの<color style='color:#f29e38;'> 40.0% </color>まで消費し、運命の反響「壊滅」の与ダメージ+<color style='color:#f29e38;'> 20.0% </color>。消費したHPは同等の耐久値を持つバリアに転換される、<color style='color:#f29e38;'> 2.0 </color>ターン継続。"
         ],
@@ -2353,7 +2353,7 @@ var _blessing = [
         "Path": 125,
         "Rarity": 3,
         "Icon": "/IconRogueWarrior04.png",
-        "Name": "{RUBY_B#はんきょうこうおん}反響構音{RUBY_E#}：ヘリウムフラッシュ",
+        "Name": "反響構音：ヘリウムフラッシュ",
         "Desc": [
             "運命の反響「壊滅」の攻撃は、 150% の基礎確率で敵を「<u class='infou'>破滅の笞罪</u>」状態にする、<color style='color:#f29e38;'> 2.0 </color>ターン継続。"
         ],
@@ -2369,7 +2369,7 @@ var _blessing = [
         "Path": 125,
         "Rarity": 3,
         "Icon": "/IconRogueWarrior05.png",
-        "Name": "{RUBY_B#はんきょうこうおん}反響構音{RUBY_E#}：{RUBY_B#じしょう}事象{RUBY_E#}の{RUBY_B#ちへいせん}地平線{RUBY_E#}",
+        "Name": "反響構音：事象の地平線",
         "Desc": [
             "味方キャラが攻撃を受けた後、残りHPが<color style='color:#f29e38;'> 35.0% </color>未満の場合、RPを消費せず、自動で運命の反響を1回発動する。この効果は一度の戦闘で<color style='color:#f29e38;'> 2.0 </color>回まで発動できる、そして1回の攻撃では複数回発動できない。"
         ],
@@ -2383,7 +2383,7 @@ var _blessing = [
         "Path": 121,
         "Rarity": 3,
         "Icon": "/BgPathsMemory.png",
-        "Name": "{RUBY_B#うんめい}運命{RUBY_E#}の{RUBY_B#はんきょう}反響{RUBY_E#}：「{RUBY_B#きおく}記憶{RUBY_E#}」",
+        "Name": "運命の反響：「記憶」",
         "Desc": [
             "RPを 100 消費してスキルを発動できる。「記憶」の運命と共鳴し、敵全体に氷属性ダメージを与え、<color style='color:#f29e38;'> 120.0% </color>の基礎確率で敵全体を凍結状態にする、<color style='color:#f29e38;'> 1.0 </color>ターン継続。"
         ],
@@ -2397,7 +2397,7 @@ var _blessing = [
         "Path": 121,
         "Rarity": 3,
         "Icon": "/IconRogueMemory04.png",
-        "Name": "{RUBY_B#はんきょうこうおん}反響構音{RUBY_E#}：{RUBY_B#ぜんめんついおく}全面追憶{RUBY_E#}",
+        "Name": "反響構音：全面追憶",
         "Desc": [
             "運命の反響を発動した時、 150% の基礎確率で敵が凍結状態を抵抗する確率 -100% 、<color style='color:#f29e38;'> 1.0 </color>ターン継続。"
         ],
@@ -2411,7 +2411,7 @@ var _blessing = [
         "Path": 121,
         "Rarity": 3,
         "Icon": "/IconRogueMemory04.png",
-        "Name": "{RUBY_B#はんきょうこうおん}反響構音{RUBY_E#}：{RUBY_B#たいけん}体験{RUBY_E#}の{RUBY_B#ふごう}富豪{RUBY_E#}",
+        "Name": "反響構音：体験の富豪",
         "Desc": [
             "運命の反響を発動した時、 150% の基礎確率で敵全体を「<u class='infou'>永久の河</u>」状態にする、1ターン継続。"
         ],
@@ -2427,7 +2427,7 @@ var _blessing = [
         "Path": 121,
         "Rarity": 3,
         "Icon": "/IconRogueMemory05.png",
-        "Name": "{RUBY_B#はんきょうこうおん}反響構音{RUBY_E#}：{RUBY_B#にどめ}二度目{RUBY_E#}の{RUBY_B#はつこい}初恋{RUBY_E#}",
+        "Name": "反響構音：二度目の初恋",
         "Desc": [
             "戦闘に入る時、運命の反響のRPを<color style='color:#f29e38;'> 40.0% </color>回復する。敵が凍結状態になった時、さらにRPを<color style='color:#f29e38;'> 5.0% </color>回復する。"
         ],
@@ -2441,7 +2441,7 @@ var _blessing = [
         "Path": 126,
         "Rarity": 3,
         "Icon": "/BgPathsJoy.png",
-        "Name": "{RUBY_B#うんめい}運命{RUBY_E#}の{RUBY_B#はんきょう}反響{RUBY_E#}：「{RUBY_B#ゆえつ}愉悦{RUBY_E#}」",
+        "Name": "運命の反響：「愉悦」",
         "Desc": [
             "RPを 100 消費してスキルを発動できる。「愉悦」の運命と共鳴し、敵全体に<color style='color:#f29e38;'> 3.0 </color>～<color style='color:#f29e38;'> 5.0 </color>回、ランダムな属性の追加攻撃ダメージを与える。"
         ],
@@ -2455,7 +2455,7 @@ var _blessing = [
         "Path": 126,
         "Rarity": 3,
         "Icon": "/IconRogueJoy04.png",
-        "Name": "{RUBY_B#はんきょうこうおん}反響構音{RUBY_E#}：{RUBY_B#しゅうまつ}終末{RUBY_E#}の{RUBY_B#きょうえん}狂宴{RUBY_E#}",
+        "Name": "反響構音：終末の狂宴",
         "Desc": [
             "運命の反響「愉悦」がダメージを与えた時、 150% の基礎確率で敵を「<u class='infou'>感覚追猟</u>」状態にする、1ターン継続。"
         ],
@@ -2471,7 +2471,7 @@ var _blessing = [
         "Path": 126,
         "Rarity": 3,
         "Icon": "/IconRogueJoy01.png",
-        "Name": "{RUBY_B#はんきょうこうおん}反響構音{RUBY_E#}：{RUBY_B#なえぎ}苗木{RUBY_E#}が{RUBY_B#そだ}育{RUBY_E#}つ{RUBY_B#おど}踊{RUBY_E#}り",
+        "Name": "反響構音：苗木が育つ踊り",
         "Desc": [
             "最大RPが 100 から 200 に増加する。スキルを発動して運命と共鳴した時、RPを全部消費する。本来の最大RP<color style='color:#f29e38;'> 20.0% </color>分のRPを追加で消費するごとに、攻撃のヒット数+1。"
         ],
@@ -2485,7 +2485,7 @@ var _blessing = [
         "Path": 126,
         "Rarity": 3,
         "Icon": "/IconRogueJoy05.png",
-        "Name": "{RUBY_B#はんきょうこうおん}反響構音{RUBY_E#}：もう{RUBY_B#いっぽん}1本{RUBY_E#}",
+        "Name": "反響構音：もう1本",
         "Desc": [
             "戦闘に入る時、運命の反響のRPを<color style='color:#f29e38;'> 40.0% </color>回復する。キャラが追加攻撃を行った後、さらにRPを<color style='color:#f29e38;'> 5.0% </color>回復する。"
         ],
@@ -2499,7 +2499,7 @@ var _blessing = [
         "Path": 127,
         "Rarity": 3,
         "Icon": "/BgPathsPropagation.png",
-        "Name": "{RUBY_B#うんめい}運命{RUBY_E#}の{RUBY_B#はんきょう}反響{RUBY_E#}：「{RUBY_B#はんしょく}繁殖{RUBY_E#}」",
+        "Name": "運命の反響：「繁殖」",
         "Desc": [
             "RPを 100 消費してスキルを発動できる。「繁殖」の運命と共鳴し、指定した味方単体を即座に行動させ、SPを<color style='color:#f29e38;'> 2.0 </color>回復し、「<u class='infou'>変成</u>」効果を獲得する。「<u class='infou'>変成</u>」効果は1ターン継続し、最後のターゲットにのみ効果を発揮する。"
         ],
@@ -2515,7 +2515,7 @@ var _blessing = [
         "Path": 127,
         "Rarity": 3,
         "Icon": "/IconRoguePropagation05.png",
-        "Name": "{RUBY_B#はんきょうこうおん}反響構音{RUBY_E#}：{RUBY_B#きゅうしゅうこうき}吸収口器{RUBY_E#}",
+        "Name": "反響構音：吸収口器",
         "Desc": [
             "「<u class='infou'>変成</u>」効果の継続時間+1ターン。「<u class='infou'>変成</u>」効果を持つキャラが敵を倒した後、運命の反響のRPを<color style='color:#f29e38;'> 20.0% </color>回復する。"
         ],
@@ -2531,7 +2531,7 @@ var _blessing = [
         "Path": 127,
         "Rarity": 3,
         "Icon": "/IconRoguePropagation05.png",
-        "Name": "{RUBY_B#はんきょうこうおん}反響構音{RUBY_E#}：フェノール{RUBY_B#るい}類{RUBY_E#}",
+        "Name": "反響構音：フェノール類",
         "Desc": [
             "最大RPが 100 から 200 に増加する。キャラがSPを消耗または回復した後、さらに運命の反響のRPを<color style='color:#f29e38;'> 1.0% </color>回復する。"
         ],
@@ -2545,7 +2545,7 @@ var _blessing = [
         "Path": 127,
         "Rarity": 3,
         "Icon": "/IconRoguePropagation01.png",
-        "Name": "{RUBY_B#はんきょうこうおん}反響構音{RUBY_E#}：{RUBY_B#けっしょうどくばり}結晶毒針{RUBY_E#}",
+        "Name": "反響構音：結晶毒針",
         "Desc": [
             "「<u class='infou'>変成</u>」効果はさらにキャラの与ダメージを<color style='color:#f29e38;'> 40.0% </color>アップする。キャラが「<u class='infou'>変成</u>」効果を持つ時のみ、「<u class='infou'>胞子</u>」を破裂させることができる。キャラが「<u class='infou'>胞子</u>」を1つ破裂させるたびに、さらにキャラの攻撃力<color style='color:#f29e38;'> 80.0% </color>分の通常攻撃ダメージを与える。この効果は同じターゲットに最大で<color style='color:#f29e38;'> 3.0 </color>回発動できる。"
         ],
@@ -2562,7 +2562,7 @@ var _blessing = [
         "Path": 127,
         "Rarity": 3,
         "Icon": "/IconRoguePropagation05.png",
-        "Name": "{RUBY_B#しのうほうしゅつ}子嚢放出{RUBY_E#}",
+        "Name": "子嚢放出",
         "Desc": [
             "キャラがSPを1消費するたびに、敵全体が「<u class='infou'>胞子</u>」を<color style='color:#f29e38;'> 1.0 </color>個獲得する。",
             "キャラがSPを1消費するたびに、敵全体が「<u class='infou'>胞子</u>」を<color style='color:#f29e38;'> 1.0 </color>個獲得する。SPを0まで消費した場合、最後にSPを消費したキャラの速度+<color style='color:#f29e38;'> 20.0% </color>、<color style='color:#f29e38;'> 2.0 </color>ターン継続。"
@@ -2580,7 +2580,7 @@ var _blessing = [
         "Path": 127,
         "Rarity": 3,
         "Icon": "/IconRoguePropagation05.png",
-        "Name": "{RUBY_B#のうきん}膿菌{RUBY_E#}",
+        "Name": "膿菌",
         "Desc": [
             "キャラがSPを1回復するたびに、ランダムな敵<color style='color:#f29e38;'> 2.0 </color>体が「<u class='infou'>胞子</u>」を1つ獲得する。",
             "キャラがSPを1回復するたびに、ランダムな敵<color style='color:#f29e38;'> 2.0 </color>体が「<u class='infou'>胞子</u>」を1個獲得する。「<u class='infou'>胞子</u>」の最大所持数が<color style='color:#f29e38;'> 9.0 </color>個になる。"
@@ -2598,7 +2598,7 @@ var _blessing = [
         "Path": 127,
         "Rarity": 3,
         "Icon": "/IconRoguePropagation01.png",
-        "Name": "{RUBY_B#かまじょうふぞくし}鎌状付属肢{RUBY_E#}",
+        "Name": "鎌状付属肢",
         "Desc": [
             "キャラが必殺技を発動した後、次にSPを消費する時に、追加でSPを1消費したと見なされる。SPを1消費するたびに、キャラの会心ダメージ+<color style='color:#f29e38;'> 40.0% </color>、この効果は最大で<color style='color:#f29e38;'> 2.0 </color>層累積でき、そのキャラが攻撃を行った後まで継続する。",
             "キャラが必殺技を発動した後、次にSPを消費または回復する時に、追加でSPを消費または回復したと見なされる。SPを1消費するたびに、キャラの会心ダメージ+<color style='color:#f29e38;'> 45.0% </color>、この効果は最大で<color style='color:#f29e38;'> 2.0 </color>層累積でき、そのキャラが攻撃を行った後まで継続する。"
@@ -2614,7 +2614,7 @@ var _blessing = [
         "Path": 127,
         "Rarity": 2,
         "Icon": "/IconRoguePropagation05.png",
-        "Name": "{RUBY_B#ふしょくしゅ}腐植腫{RUBY_E#}",
+        "Name": "腐植腫",
         "Desc": [
             "「<u class='infou'>胞子</u>」が破裂した後の伝播回数が<color style='color:#f29e38;'> 2.0 </color>回になり、「<u class='infou'>胞子</u>」を持つ敵にも伝播できるようになる。",
             "「<u class='infou'>胞子</u>」が破裂した後の伝播回数が<color style='color:#f29e38;'> 3.0 </color>回になり、「<u class='infou'>胞子</u>」を持つ敵にも伝播できるようになる。"
@@ -2632,7 +2632,7 @@ var _blessing = [
         "Path": 127,
         "Rarity": 2,
         "Icon": "/IconRoguePropagation01.png",
-        "Name": "{RUBY_B#ぶんかいこうそ}分解酵素{RUBY_E#}",
+        "Name": "分解酵素",
         "Desc": [
             "「<u class='infou'>胞子</u>」の破裂による与ダメージが、本来のダメージ<color style='color:#f29e38;'> 35.0% </color>分アップする。敵が倒された後、攻撃を受ける前に持っていた「<u class='infou'>胞子</u>」を隣接する敵に伝播する。",
             "「<u class='infou'>胞子</u>」の破裂による与ダメージが、本来のダメージ<color style='color:#f29e38;'> 50.0% </color>分アップする。敵が倒された後、攻撃を受ける前に持っていた「<u class='infou'>胞子</u>」を他の敵に伝播する。"
@@ -2650,7 +2650,7 @@ var _blessing = [
         "Path": 127,
         "Rarity": 2,
         "Icon": "/IconRoguePropagation05.png",
-        "Name": "{RUBY_B#たいしゃこう}代謝腔{RUBY_E#}",
+        "Name": "代謝腔",
         "Desc": [
             "「<u class='infou'>胞子</u>」が1つ破裂するたびに、残りHP割合が最も低いキャラが自身の最大HP<color style='color:#f29e38;'> 10.0% </color>分のHPを回復する。",
             "敵全体にある「<u class='infou'>胞子</u>」1つにつき、味方キャラの被ダメージ-<color style='color:#f29e38;'> 0.8% </color>。「<u class='infou'>胞子</u>」が破裂した後、残りHP割合が最も低いキャラが自身の最大HP<color style='color:#f29e38;'> 12.0% </color>分のHPを回復する。"
@@ -2668,7 +2668,7 @@ var _blessing = [
         "Path": 127,
         "Rarity": 2,
         "Icon": "/IconRoguePropagation05.png",
-        "Name": "{RUBY_B#こうふんせん}興奮腺{RUBY_E#}",
+        "Name": "興奮腺",
         "Desc": [
             "通常攻撃を行った時、SPが0の場合、追加でSPを1回復する。",
             "通常攻撃を行った時、SPが0の場合、追加でSPを1回復し、<color style='color:#f29e38;'> 50.0% </color>の固定確率でさらに1回復する。"
@@ -2684,7 +2684,7 @@ var _blessing = [
         "Path": 127,
         "Rarity": 2,
         "Icon": "/IconRoguePropagation05.png",
-        "Name": "{RUBY_B#らのうしつ}裸脳質{RUBY_E#}",
+        "Name": "裸脳質",
         "Desc": [
             "通常攻撃のダメージが隣接するランダムな敵単体に、本来のダメージ<color style='color:#f29e38;'> 30.0% </color>分のダメージを与える。",
             "通常攻撃のダメージが隣接する敵に、本来のダメージ<color style='color:#f29e38;'> 35.0% </color>分のダメージを与える。"
@@ -2700,7 +2700,7 @@ var _blessing = [
         "Path": 127,
         "Rarity": 2,
         "Icon": "/IconRoguePropagation02.png",
-        "Name": "{RUBY_B#せつかんまく}節関膜{RUBY_E#}",
+        "Name": "節関膜",
         "Desc": [
             "キャラがSPを1消費するごとに、被ダメージ-<color style='color:#f29e38;'> 8.0% </color>、<color style='color:#f29e38;'> 1.0 </color>ターン持続。この効果は最大で<color style='color:#f29e38;'> 2.0 </color>層累積できる。",
             "キャラがSPを1消費するごとに、被ダメージ-<color style='color:#f29e38;'> 8.0% </color>、<color style='color:#f29e38;'> 1.0 </color>ターン持続。この効果は最大で<color style='color:#f29e38;'> 3.0 </color>層累積できる。"
@@ -2716,7 +2716,7 @@ var _blessing = [
         "Path": 127,
         "Rarity": 2,
         "Icon": "/IconRoguePropagation01.png",
-        "Name": "{RUBY_B#しょくばい}触媒{RUBY_E#}",
+        "Name": "触媒",
         "Desc": [
             "キャラが戦闘スキルを発動した後、その戦闘スキルで攻撃を行わなかった場合、味方全体の与ダメージ+<color style='color:#f29e38;'> 20.0% </color>、<color style='color:#f29e38;'> 1.0 </color>ターン継続。この効果は最大で<color style='color:#f29e38;'> 3.0 </color>回累積できる。",
             "キャラが戦闘スキルを発動した後、その戦闘スキルで攻撃を行わなかった場合、味方全体の与ダメージ+<color style='color:#f29e38;'> 30.0% </color>、<color style='color:#f29e38;'> 1.0 </color>ターン継続。この効果は最大で<color style='color:#f29e38;'> 3.0 </color>回累積できる。"
@@ -2732,7 +2732,7 @@ var _blessing = [
         "Path": 127,
         "Rarity": 1,
         "Icon": "/IconRoguePropagation01.png",
-        "Name": "{RUBY_B#こじん}骨刃{RUBY_E#}",
+        "Name": "骨刃",
         "Desc": [
             "所持する「繁殖」の祝福1個につき、キャラの通常攻撃の与ダメージ+<color style='color:#f29e38;'> 9.0% </color>、この効果は最大で<color style='color:#f29e38;'> 6.0 </color>層累積できる。",
             "所持する「繁殖」の祝福1個につき、キャラの通常攻撃の与ダメージ+<color style='color:#f29e38;'> 12.0% </color>、この効果は最大で<color style='color:#f29e38;'> 9.0 </color>層累積できる。"
@@ -2748,7 +2748,7 @@ var _blessing = [
         "Path": 127,
         "Rarity": 1,
         "Icon": "/IconRoguePropagation01.png",
-        "Name": "{RUBY_B#せきし}脊刺{RUBY_E#}",
+        "Name": "脊刺",
         "Desc": [
             "キャラの通常攻撃の会心率+<color style='color:#f29e38;'> 24.0% </color>。",
             "キャラの通常攻撃の会心率+<color style='color:#f29e38;'> 36.0% </color>。"
@@ -2764,7 +2764,7 @@ var _blessing = [
         "Path": 127,
         "Rarity": 1,
         "Icon": "/IconRoguePropagation01.png",
-        "Name": "{RUBY_B#こうしん}口針{RUBY_E#}",
+        "Name": "口針",
         "Desc": [
             "キャラの通常攻撃の会心ダメージ+<color style='color:#f29e38;'> 40.0% </color>。",
             "キャラの通常攻撃の会心ダメージ+<color style='color:#f29e38;'> 60.0% </color>。"
@@ -2780,7 +2780,7 @@ var _blessing = [
         "Path": 127,
         "Rarity": 1,
         "Icon": "/IconRoguePropagation02.png",
-        "Name": "{RUBY_B#けつまく}結膜{RUBY_E#}",
+        "Name": "結膜",
         "Desc": [
             "キャラが通常攻撃を行った後、防御力+<color style='color:#f29e38;'> 40.0% </color>、<color style='color:#f29e38;'> 1.0 </color>ターン継続。",
             "キャラが通常攻撃を行った後、防御力+<color style='color:#f29e38;'> 40.0% </color>、<color style='color:#f29e38;'> 2.0 </color>ターン継続。"
@@ -2796,7 +2796,7 @@ var _blessing = [
         "Path": 127,
         "Rarity": 1,
         "Icon": "/IconRoguePropagation03.png",
-        "Name": "{RUBY_B#りんし}鱗翅{RUBY_E#}",
+        "Name": "鱗翅",
         "Desc": [
             "キャラが通常攻撃を行った後、速度+<color style='color:#f29e38;'> 16.0% </color>、<color style='color:#f29e38;'> 1.0 </color>ターン継続。",
             "キャラが通常攻撃を行った後、速度+<color style='color:#f29e38;'> 16.0% </color>、<color style='color:#f29e38;'> 2.0 </color>ターン継続。"
@@ -2812,7 +2812,7 @@ var _blessing = [
         "Path": 127,
         "Rarity": 1,
         "Icon": "/IconRoguePropagation05.png",
-        "Name": "{RUBY_B#ふくがん}複眼{RUBY_E#}",
+        "Name": "複眼",
         "Desc": [
             "戦闘に入った後、味方単体が行動した後にSPを1回復する。この効果は味方全体で<color style='color:#f29e38;'> 3.0 </color>回まで発動できる。",
             "戦闘に入った後、味方単体が行動した後にSPを1回復する。この効果は味方全体で<color style='color:#f29e38;'> 5.0 </color>回まで発動できる。"
@@ -2828,7 +2828,7 @@ var _blessing = [
         "Path": 127,
         "Rarity": 1,
         "Icon": "/IconRoguePropagation05.png",
-        "Name": "{RUBY_B#ほうしのう}胞子嚢{RUBY_E#}",
+        "Name": "胞子嚢",
         "Desc": [
             "キャラがSPを1消費するたびに、さらにEPを<color style='color:#f29e38;'> 3.0 </color>回復する。",
             "キャラがSPを1消費するたびに、さらにEPを<color style='color:#f29e38;'> 4.0 </color>回復する。"
@@ -2844,7 +2844,7 @@ var _blessing = [
         "Path": 127,
         "Rarity": 1,
         "Icon": "/IconRoguePropagation05.png",
-        "Name": "{RUBY_B#えきのう}液嚢{RUBY_E#}",
+        "Name": "液嚢",
         "Desc": [
             "キャラがSPを1消費するたびに、最大HP<color style='color:#f29e38;'> 10.0% </color>分のHPを回復する。",
             "キャラがSPを1消費するたびに、最大HP<color style='color:#f29e38;'> 15.0% </color>分のHPを回復する。"
@@ -2860,7 +2860,7 @@ var _blessing = [
         "Path": 120,
         "Rarity": 3,
         "Icon": "/IconRogueKnight06.png",
-        "Name": "{RUBY_B#はんきょうこうさく}反響交錯{RUBY_E#}：トリミング{RUBY_B#かこう}加工{RUBY_E#}",
+        "Name": "反響交錯：トリミング加工",
         "Desc": [
             "運命の反響「存護」は 150% の基礎確率でターゲットを裂創状態にする、<color style='color:#f29e38;'> 2.0 </color>ターン継続。裂創状態の敵はターンが回ってくるたびに、自身の最大HP<color style='color:#f29e38;'> 12.0% </color>分の物理持続ダメージを受ける。この持続ダメージは味方全体の総バリア耐久値の<color style='color:#f29e38;'> 250.0% </color>を超えない。"
         ],
@@ -2874,7 +2874,7 @@ var _blessing = [
         "Path": 120,
         "Rarity": 3,
         "Icon": "/IconRogueKnight07.png",
-        "Name": "{RUBY_B#はんきょうこうさく}反響交錯{RUBY_E#}：{RUBY_B#ていおんぜいせい}低温脆性{RUBY_E#}",
+        "Name": "反響交錯：低温脆性",
         "Desc": [
             "運命の反響「存護」が凍結状態の敵を攻撃した時、与ダメージ+<color style='color:#f29e38;'> 80.0% </color>。さらに敵の凍結状態を解除する。「<u class='infou'>離神</u>」状態は解除されない。"
         ],
@@ -2890,7 +2890,7 @@ var _blessing = [
         "Path": 121,
         "Rarity": 3,
         "Icon": "/IconRogueMemory07.png",
-        "Name": "{RUBY_B#はんきょうこうさく}反響交錯{RUBY_E#}：{RUBY_B#かお}顔{RUBY_E#}、{RUBY_B#むら}村{RUBY_E#}",
+        "Name": "反響交錯：顔、村",
         "Desc": [
             "運命の反響による凍結状態が敵に解除または抵抗された時、 150% の基礎確率でターゲットの全耐性-<color style='color:#f29e38;'> 15.0% </color>、<color style='color:#f29e38;'> 2.0 </color>ターン継続。味方それぞれがHPを1%を失うごとに、さらにターゲットの全耐性-<color style='color:#f29e38;'> 0.0% </color>。"
         ],
@@ -2904,7 +2904,7 @@ var _blessing = [
         "Path": 121,
         "Rarity": 3,
         "Icon": "/IconRogueMemory06.png",
-        "Name": "{RUBY_B#はんきょうこうさく}反響交錯{RUBY_E#}：{RUBY_B#きり}霧{RUBY_E#}の{RUBY_B#なか}中{RUBY_E#}の{RUBY_B#ふうけい}風景{RUBY_E#}",
+        "Name": "反響交錯：霧の中の風景",
         "Desc": [
             "運命の反響による凍結状態が敵に解除または抵抗された時、 150% の基礎確率でターゲットの速度-<color style='color:#f29e38;'> 15.0% </color>、<color style='color:#f29e38;'> 2.0 </color>ターン継続。"
         ],
@@ -2918,7 +2918,7 @@ var _blessing = [
         "Path": 122,
         "Rarity": 3,
         "Icon": "/IconRogueWarlock06.png",
-        "Name": "{RUBY_B#はんきょうこうさく}反響交錯{RUBY_E#}：{RUBY_B#もり}森{RUBY_E#}の{RUBY_B#なか}中{RUBY_E#}の{RUBY_B#みち}道{RUBY_E#}",
+        "Name": "反響交錯：森の中の道",
         "Desc": [
             "運命の反響を発動した後、敵にある燃焼/感電/裂創/風化状態の内1種につき、味方全体の行動順が<color style='color:#f29e38;'> 4.0% </color>早まる。"
         ],
@@ -2932,7 +2932,7 @@ var _blessing = [
         "Path": 122,
         "Rarity": 3,
         "Icon": "/IconRogueWarlock07.png",
-        "Name": "{RUBY_B#はんきょうこうさく}反響交錯{RUBY_E#}：{RUBY_B#びゃくや}白夜{RUBY_E#}",
+        "Name": "反響交錯：白夜",
         "Desc": [
             "キャラが通常攻撃を行った後、攻撃した敵が現在受けている、運命の反響「虚無」が付与したすべての持続ダメージ系デバフが、本来のダメージ<color style='color:#f29e38;'> 40.0% </color>分のダメージを発生する。"
         ],
@@ -2946,7 +2946,7 @@ var _blessing = [
         "Path": 123,
         "Rarity": 3,
         "Icon": "/IconRoguePirest07.png",
-        "Name": "{RUBY_B#はんきょうこうさく}反響交錯{RUBY_E#}：{RUBY_B#さき}先{RUBY_E#}に{RUBY_B#やま}山{RUBY_E#}を{RUBY_B#て}照{RUBY_E#}らす",
+        "Name": "反響交錯：先に山を照らす",
         "Desc": [
             "キャラが運命の反響による治癒を受けた後、治癒量が超過した場合、SPを1回復する。この効果は運命の反響を発動するたびに1回まで発動できる。効果を発動した後、味方全体の与ダメージ+<color style='color:#f29e38;'> 30.0% </color>、<color style='color:#f29e38;'> 2.0 </color>ターン継続。この効果は最大で<color style='color:#f29e38;'> 2.0 </color>回累積できる。"
         ],
@@ -2960,7 +2960,7 @@ var _blessing = [
         "Path": 123,
         "Rarity": 3,
         "Icon": "/IconRoguePirest06.png",
-        "Name": "{RUBY_B#はんきょうこうさく}反響交錯{RUBY_E#}：センダンの{RUBY_B#たきぎつ}薪尽{RUBY_E#}きる",
+        "Name": "反響交錯：センダンの薪尽きる",
         "Desc": [
             "運命の反響を発動した後、味方全体の弱点撃破効率+<color style='color:#f29e38;'> 15.0% </color>、撃破特効+<color style='color:#f29e38;'> 50.0% </color>、<color style='color:#f29e38;'> 2.0 </color>ターン継続。この効果は最大で<color style='color:#f29e38;'> 2.0 </color>回累積できる。"
         ],
@@ -2974,7 +2974,7 @@ var _blessing = [
         "Path": 124,
         "Rarity": 3,
         "Icon": "/IconRogueRogue07.png",
-        "Name": "{RUBY_B#はんきょうこうさく}反響交錯{RUBY_E#}：{RUBY_B#あしもと}足元{RUBY_E#}の{RUBY_B#とっぷう}突風{RUBY_E#}",
+        "Name": "反響交錯：足元の突風",
         "Desc": [
             "運命の反響を発動した後、味方全体の速度+<color style='color:#f29e38;'> 25.0 </color>、この効果はキャラが召喚したターゲットにも有効、<color style='color:#f29e38;'> 2.0 </color>ターン継続。"
         ],
@@ -2988,7 +2988,7 @@ var _blessing = [
         "Path": 124,
         "Rarity": 3,
         "Icon": "/IconRogueRogue06.png",
-        "Name": "{RUBY_B#はんきょうこうさく}反響交錯{RUBY_E#}：{RUBY_B#こうせい}恒星{RUBY_E#}ストリーム",
+        "Name": "反響交錯：恒星ストリーム",
         "Desc": [
             "運命の反響が敵を倒した後、味方全体のHPをそれぞれの最大HP<color style='color:#f29e38;'> 50.0% </color>分回復する。"
         ],
@@ -3002,7 +3002,7 @@ var _blessing = [
         "Path": 125,
         "Rarity": 3,
         "Icon": "/IconRogueWarrior07.png",
-        "Name": "{RUBY_B#はんきょうこうさく}反響交錯{RUBY_E#}：{RUBY_B#じゅんわくせいたい}準惑星帯{RUBY_E#}",
+        "Name": "反響交錯：準惑星帯",
         "Desc": [
             "運命の反響を発動すると、残りHPが<color style='color:#f29e38;'> 50.0% </color>未満のキャラに対して、そのキャラの最大HP<color style='color:#f29e38;'> 40.0% </color>分の耐久値を持つバリアを付与する、<color style='color:#f29e38;'> 2.0 </color>ターン継続。"
         ],
@@ -3016,7 +3016,7 @@ var _blessing = [
         "Path": 125,
         "Rarity": 3,
         "Icon": "/IconRogueWarrior06.png",
-        "Name": "{RUBY_B#はんきょうこうさく}反響交錯{RUBY_E#}：{RUBY_B#れいさいしゅけいれつ}零歳主系列{RUBY_E#}",
+        "Name": "反響交錯：零歳主系列",
         "Desc": [
             "キャラが追加攻撃を行った後、運命の残響のRPを<color style='color:#f29e38;'> 5.0% </color>回復する。キャラの残りHPが<color style='color:#f29e38;'> 50.0% </color>未満の場合、さらに運命の反響のRPを<color style='color:#f29e38;'> 5.0% </color>回復する。"
         ],
@@ -3030,7 +3030,7 @@ var _blessing = [
         "Path": 126,
         "Rarity": 3,
         "Icon": "/IconRogueJoy07.png",
-        "Name": "{RUBY_B#はんきょうこうさく}反響交錯{RUBY_E#}：アンコウの{RUBY_B#あじ}味{RUBY_E#}",
+        "Name": "反響交錯：アンコウの味",
         "Desc": [
             "運命の反響「愉悦」がダメージを与えた時、ランダムな味方1名のデバフを1つ解除する。"
         ],
@@ -3044,7 +3044,7 @@ var _blessing = [
         "Path": 126,
         "Rarity": 3,
         "Icon": "/IconRogueJoy06.png",
-        "Name": "{RUBY_B#はんきょうこうさく}反響交錯{RUBY_E#}：{RUBY_B#こおり}氷{RUBY_E#}の{RUBY_B#ひつぎ}棺{RUBY_E#}とモルモット",
+        "Name": "反響交錯：氷の棺とモルモット",
         "Desc": [
             "運命の反響「愉悦」が氷属性ダメージを与えた時、 150% の基礎確率で敵を凍結状態にする、<color style='color:#f29e38;'> 1.0 </color>ターン継続。"
         ],
@@ -3058,7 +3058,7 @@ var _blessing = [
         "Path": 127,
         "Rarity": 3,
         "Icon": "/IconRoguePropagation07.png",
-        "Name": "{RUBY_B#はんきょうこうさく}反響交錯{RUBY_E#}：{RUBY_B#ちょうふくぞうがん}重複像眼{RUBY_E#}",
+        "Name": "反響交錯：重複像眼",
         "Desc": [
             "運命の反響を発動した後、指定した味方単体は持続ダメージ以外のすべてのダメージを防ぐ。この効果は攻撃を受けた後に解除される。その味方の残りHPが<color style='color:#f29e38;'> 50.0% </color>未満の場合、運命の反響と共鳴した時に追加でSPを<color style='color:#f29e38;'> 1.0 </color>回復する。"
         ],
@@ -3072,7 +3072,7 @@ var _blessing = [
         "Path": 127,
         "Rarity": 3,
         "Icon": "/IconRoguePropagation06.png",
-        "Name": "{RUBY_B#はんきょうこうさく}反響交錯{RUBY_E#}：{RUBY_B#きんまくふちゃく}菌膜付着{RUBY_E#}",
+        "Name": "反響交錯：菌膜付着",
         "Desc": [
             "運命の反響を発動した時、指定した味方単体が自身の最大HP<color style='color:#f29e38;'> 60.0% </color>分の耐久値を持つバリアを獲得する、<color style='color:#f29e38;'> 3.0 </color>ターン継続。"
         ],
@@ -3086,7 +3086,7 @@ var _blessing = [
         "Path": 128,
         "Rarity": 3,
         "Icon": "/BgPathsnMage.png",
-        "Name": "{RUBY_B#うんめい}運命{RUBY_E#}の{RUBY_B#はんきょう}反響{RUBY_E#}：「{RUBY_B#ちえ}知恵{RUBY_E#}」",
+        "Name": "運命の反響：「知恵」",
         "Desc": [
             "RPを 100 消費してスキルを発動できる。「知恵」の運命と共鳴し、最大HPが最も高い敵を他の敵と接続し、敵全体を「<u class='infou'>シナプス共鳴</u>」状態にする。敵全体に虚数属性ダメージを与える。"
         ],
@@ -3102,7 +3102,7 @@ var _blessing = [
         "Path": 128,
         "Rarity": 3,
         "Icon": "/IconRogueMage01.png",
-        "Name": "{RUBY_B#はんきょうこうおん}反響構音{RUBY_E#}：メルトダウン",
+        "Name": "反響構音：メルトダウン",
         "Desc": [
             "「<u class='infou'>シナプス共鳴</u>」状態の敵が必殺技を受けた後、最大HPが最も高い敵に対するダメージ基礎値が、キャラの攻撃力<color style='color:#f29e38;'> 50.0% </color>分アップする。"
         ],
@@ -3118,7 +3118,7 @@ var _blessing = [
         "Path": 128,
         "Rarity": 3,
         "Icon": "/IconRogueMage01.png",
-        "Name": "{RUBY_B#はんきょうこうおん}反響構音{RUBY_E#}：{RUBY_B#れんたいでんせん}連帯伝染{RUBY_E#}",
+        "Name": "反響構音：連帯伝染",
         "Desc": [
             "「<u class='infou'>シナプス共鳴</u>」状態の敵が倒された後、さらに効果を<color style='color:#f29e38;'> 2.0 </color>回発動する。"
         ],
@@ -3134,7 +3134,7 @@ var _blessing = [
         "Path": 128,
         "Rarity": 3,
         "Icon": "/IconRogueMage03.png",
-        "Name": "{RUBY_B#はんきょうこうおん}反響構音{RUBY_E#}：ミーム{RUBY_B#そきゅう}遡及{RUBY_E#}",
+        "Name": "反響構音：ミーム遡及",
         "Desc": [
             "敵が出現した時、運命の反響のRPを、各キャラの最大EPの合計<color style='color:#f29e38;'> 5.0% </color>分回復する。"
         ],
@@ -3148,7 +3148,7 @@ var _blessing = [
         "Path": 128,
         "Rarity": 3,
         "Icon": "/IconRogueMage03.png",
-        "Name": "BCI -34 {RUBY_B#がた}型{RUBY_E#}{RUBY_B#かいはくしつ}灰白質{RUBY_E#}",
+        "Name": "BCI -34 型灰白質",
         "Desc": [
             "戦闘に入る時、「<u class='infou'>缶詰の脳</u>」を<color style='color:#f29e38;'> 65.0% </color>チャージする。キャラが敵を弱点撃破した後、「<u class='infou'>缶詰の脳</u>」を<color style='color:#f29e38;'> 35.0% </color>チャージする。",
             "戦闘に入る時、「<u class='infou'>缶詰の脳</u>」を<color style='color:#f29e38;'> 100.0% </color>チャージする。キャラが敵を弱点撃破した時、「<u class='infou'>缶詰の脳</u>」を<color style='color:#f29e38;'> 40.0% </color>チャージする。キャラが弱点撃破状態の敵に攻撃を行う時、「<u class='infou'>缶詰の脳</u>」を<color style='color:#f29e38;'> 5.0% </color>チャージする。この効果は1回の攻撃で、敵それぞれにつき1回まで発動できる。"
@@ -3166,7 +3166,7 @@ var _blessing = [
         "Path": 128,
         "Rarity": 3,
         "Icon": "/IconRogueMage03.png",
-        "Name": "SMR-2{RUBY_B#がた}型{RUBY_E#}{RUBY_B#へんとうたい}扁桃体{RUBY_E#}",
+        "Name": "SMR-2型扁桃体",
         "Desc": [
             "キャラが敵にHPが0になる攻撃を与えた時、「<u class='infou'>缶詰の脳</u>」を<color style='color:#f29e38;'> 50.0% </color>チャージする。",
             "キャラが敵にHPが0になる攻撃を与えた時、「<u class='infou'>缶詰の脳</u>」を<color style='color:#f29e38;'> 50.0% </color>チャージする。「<u class='infou'>缶詰の脳</u>」のチャージが満タンになるたびに、キャラの速度+<color style='color:#f29e38;'> 20.0% </color>、<color style='color:#f29e38;'> 2.0 </color>ターン継続。"
@@ -3184,7 +3184,7 @@ var _blessing = [
         "Path": 128,
         "Rarity": 3,
         "Icon": "/IconRogueMage01.png",
-        "Name": "VEP -18 {RUBY_B#がた}型{RUBY_E#}{RUBY_B#こうとうよう}後頭葉{RUBY_E#}",
+        "Name": "VEP -18 型後頭葉",
         "Desc": [
             "キャラの必殺技の全耐性貫通+<color style='color:#f29e38;'> 20.0% </color>。必殺技を発動した後、攻撃を受けた敵1体につき、さらに次の必殺技の全耐性貫通+<color style='color:#f29e38;'> 3.0% </color>。",
             "キャラの必殺技の全耐性貫通+<color style='color:#f29e38;'> 25.0% </color>。今回の戦闘で、1回の必殺技で攻撃した敵の数の最大数に応じて、1体につき、さらに必殺技の全耐性貫通+<color style='color:#f29e38;'> 3.0% </color>。"
@@ -3200,7 +3200,7 @@ var _blessing = [
         "Path": 128,
         "Rarity": 2,
         "Icon": "/IconRogueMage01.png",
-        "Name": "{RUBY_B#ふか}付加{RUBY_E#}：{RUBY_B#ぜんていきかん}前庭器官{RUBY_E#}",
+        "Name": "付加：前庭器官",
         "Desc": [
             "キャラが「<u class='infou'>缶詰の脳</u>」を使って必殺技を発動する時、会心ダメージ+<color style='color:#f29e38;'> 80.0% </color>。この効果は今回の攻撃が終わるまで継続。",
             "キャラが「<u class='infou'>缶詰の脳</u>」を使って必殺技を発動する時、会心ダメージ+<color style='color:#f29e38;'> 90.0% </color>。この効果は次の攻撃が終わるまで継続。"
@@ -3218,7 +3218,7 @@ var _blessing = [
         "Path": 128,
         "Rarity": 2,
         "Icon": "/IconRogueMage03.png",
-        "Name": "{RUBY_B#もほう}模倣{RUBY_E#}：{RUBY_B#しんけいでんたつぶっしつごうせい}神経伝達物質合成{RUBY_E#}",
+        "Name": "模倣：神経伝達物質合成",
         "Desc": [
             "キャラのEPが上限を超えた時、1超過するにつき、「<u class='infou'>缶詰の脳</u>」を<color style='color:#f29e38;'> 0.8% </color>チャージする。",
             "キャラのEPが上限を超えた時、1超過するにつき、「<u class='infou'>缶詰の脳</u>」を<color style='color:#f29e38;'> 1.2% </color>チャージする。"
@@ -3236,7 +3236,7 @@ var _blessing = [
         "Path": 128,
         "Rarity": 2,
         "Icon": "/IconRogueMage02.png",
-        "Name": "インプラント：{RUBY_B#けんざいてききおく}顕在的記憶{RUBY_E#}",
+        "Name": "インプラント：顕在的記憶",
         "Desc": [
             "キャラが「<u class='infou'>缶詰の脳</u>」を使って必殺技を発動した後、自身の最大HP<color style='color:#f29e38;'> 36.0% </color>分のバリアを獲得する、<color style='color:#f29e38;'> 2.0 </color>ターン継続。",
             "キャラが「<u class='infou'>缶詰の脳</u>」を使って必殺技を発動した後、自身の最大HP<color style='color:#f29e38;'> 45.0% </color>分のバリアを獲得する、<color style='color:#f29e38;'> 3.0 </color>ターン継続。"
@@ -3254,7 +3254,7 @@ var _blessing = [
         "Path": 128,
         "Rarity": 2,
         "Icon": "/IconRogueMage01.png",
-        "Name": "{RUBY_B#ぎたい}擬態{RUBY_E#}：{RUBY_B#しんけいろ}神経路{RUBY_E#}",
+        "Name": "擬態：神経路",
         "Desc": [
             "キャラが攻撃を行った後、攻撃を受けた敵に付加ダメージを与える。攻撃した敵1体につき、付加ダメージが、キャラの攻撃力<color style='color:#f29e38;'> 15.0% </color>分アップする。",
             "キャラが攻撃を行った後、攻撃を受けた敵に付加ダメージを与える。攻撃した敵1体につき、付加ダメージが、キャラの攻撃力<color style='color:#f29e38;'> 20.0% </color>分アップする。今回の戦闘で倒した敵も攻撃を受けたと見なされる、最大で5体までカウントされる。"
@@ -3270,7 +3270,7 @@ var _blessing = [
         "Path": 128,
         "Rarity": 2,
         "Icon": "/IconRogueMage01.png",
-        "Name": "{RUBY_B#ぶんせき}分析{RUBY_E#}：サブリミナル{RUBY_B#こうか}効果{RUBY_E#}",
+        "Name": "分析：サブリミナル効果",
         "Desc": [
             "キャラの必殺技の与ダメージ+<color style='color:#f29e38;'> 50.0% </color>、初めて必殺技を発動した後まで継続。戦闘に入った後、最大EP<color style='color:#f29e38;'> 60.0% </color>分のEPを回復する。",
             "キャラの必殺技の与ダメージ+<color style='color:#f29e38;'> 50.0% </color>。戦闘に入った後、最大EP<color style='color:#f29e38;'> 100.0% </color>分のEPを回復する。"
@@ -3286,7 +3286,7 @@ var _blessing = [
         "Path": 128,
         "Rarity": 2,
         "Icon": "/IconRogueMage01.png",
-        "Name": "{RUBY_B#せきさい}積載{RUBY_E#}：{RUBY_B#ゆうせんひしつ}有線皮質{RUBY_E#}",
+        "Name": "積載：有線皮質",
         "Desc": [
             "キャラの<u class='infou'>全体攻撃</u>スキルが1体の敵しか攻撃しなかった場合、攻撃を受けた敵に追加で本来のダメージ<color style='color:#f29e38;'> 40.0% </color>分の固定ダメージを与える。",
             "キャラの<u class='infou'>全体攻撃</u>スキルが1体の敵しか攻撃しなかった場合、攻撃を受けた敵に追加で本来のダメージ<color style='color:#f29e38;'> 60.0% </color>分の固定ダメージを与える。"
@@ -3304,7 +3304,7 @@ var _blessing = [
         "Path": 128,
         "Rarity": 2,
         "Icon": "/IconRogueMage04.png",
-        "Name": "{RUBY_B#しげき}刺激{RUBY_E#}：{RUBY_B#ちょうやくでんどう}跳躍伝導{RUBY_E#}",
+        "Name": "刺激：跳躍伝導",
         "Desc": [
             "キャラが必殺技で弱点撃破状態の敵を攻撃した後、その敵の行動順を<color style='color:#f29e38;'> 16.0% </color>遅らせる。この効果は敵が弱点撃破状態に陥るたびに<color style='color:#f29e38;'> 3.0 </color>回まで発動できる。",
             "キャラが必殺技で弱点撃破状態の敵を攻撃した後、その敵の行動順を<color style='color:#f29e38;'> 24.0% </color>遅らせる。この効果は敵が弱点撃破状態に陥るたびに<color style='color:#f29e38;'> 3.0 </color>回まで発動できる。"
@@ -3320,7 +3320,7 @@ var _blessing = [
         "Path": 128,
         "Rarity": 1,
         "Icon": "/IconRogueMage01.png",
-        "Name": "{RUBY_B#はぐるま}歯車{RUBY_E#}が{RUBY_B#くみあ}組合{RUBY_E#}う{RUBY_B#おうざ}王座{RUBY_E#}",
+        "Name": "歯車が組合う王座",
         "Desc": [
             "「知恵」の祝福を1つ所持するごとに、キャラの必殺技の与ダメージ+<color style='color:#f29e38;'> 7.0% </color>、最大で<color style='color:#f29e38;'> 6.0 </color>回累積可能。",
             "「知恵」の祝福を1つ所持するごとに、キャラの必殺技の与ダメージ+<color style='color:#f29e38;'> 10.0% </color>、最大で<color style='color:#f29e38;'> 9.0 </color>回累積可能。"
@@ -3336,7 +3336,7 @@ var _blessing = [
         "Path": 128,
         "Rarity": 1,
         "Icon": "/IconRogueMage01.png",
-        "Name": "{RUBY_B#どうせん}導線{RUBY_E#}が{RUBY_B#と}取{RUBY_E#}り{RUBY_B#ま}巻{RUBY_E#}く{RUBY_B#ゆびわ}指輪{RUBY_E#}",
+        "Name": "導線が取り巻く指輪",
         "Desc": [
             "キャラの必殺技の会心率+<color style='color:#f29e38;'> 18.0% </color>。",
             "キャラの必殺技の会心率+<color style='color:#f29e38;'> 27.0% </color>。"
@@ -3352,7 +3352,7 @@ var _blessing = [
         "Path": 128,
         "Rarity": 1,
         "Icon": "/IconRogueMage01.png",
-        "Name": "エネルギー{RUBY_B#うずま}渦巻{RUBY_E#}く{RUBY_B#おうしゃく}王笏{RUBY_E#}",
+        "Name": "エネルギー渦巻く王笏",
         "Desc": [
             "キャラの必殺技の会心ダメージ+<color style='color:#f29e38;'> 30.0% </color>。",
             "キャラの必殺技の会心ダメージ+<color style='color:#f29e38;'> 45.0% </color>。"
@@ -3368,7 +3368,7 @@ var _blessing = [
         "Path": 128,
         "Rarity": 1,
         "Icon": "/IconRogueMage01.png",
-        "Name": "アンチラグの{RUBY_B#きょか}炬火{RUBY_E#}",
+        "Name": "アンチラグの炬火",
         "Desc": [
             "キャラが必殺技を発動した後、次の攻撃の与ダメージ+<color style='color:#f29e38;'> 50.0% </color>。",
             "キャラが必殺技を発動した後、次の攻撃の与ダメージ+<color style='color:#f29e38;'> 75.0% </color>。"
@@ -3384,7 +3384,7 @@ var _blessing = [
         "Path": 128,
         "Rarity": 1,
         "Icon": "/IconRogueMage01.png",
-        "Name": "{RUBY_B#ちえんかいせつ}遅延回折{RUBY_E#}の{RUBY_B#しょっこう}燭光{RUBY_E#}",
+        "Name": "遅延回折の燭光",
         "Desc": [
             "キャラが<u class='infou'>全体攻撃</u>スキルを発動した後、攻撃力+<color style='color:#f29e38;'> 30.0% </color>、<color style='color:#f29e38;'> 2.0 </color>ターン継続。",
             "キャラが<u class='infou'>全体攻撃</u>スキルを発動した後、攻撃力+<color style='color:#f29e38;'> 40.0% </color>、<color style='color:#f29e38;'> 3.0 </color>ターン継続。"
@@ -3402,7 +3402,7 @@ var _blessing = [
         "Path": 128,
         "Rarity": 1,
         "Icon": "/IconRogueMage02.png",
-        "Name": "{RUBY_B#ふる}古{RUBY_E#}びた{RUBY_B#きんぞく}金属{RUBY_E#}の{RUBY_B#かがい}華蓋{RUBY_E#}",
+        "Name": "古びた金属の華蓋",
         "Desc": [
             "キャラが<u class='infou'>全体攻撃</u>スキルを発動した後、防御力+<color style='color:#f29e38;'> 30.0% </color>、<color style='color:#f29e38;'> 2.0 </color>ターン継続。",
             "キャラが<u class='infou'>全体攻撃</u>スキルを発動した後、防御力+<color style='color:#f29e38;'> 40.0% </color>、<color style='color:#f29e38;'> 3.0 </color>ターン継続。"
@@ -3420,7 +3420,7 @@ var _blessing = [
         "Path": 128,
         "Rarity": 1,
         "Icon": "/IconRogueMage02.png",
-        "Name": "コイルが{RUBY_B#お}織{RUBY_E#}りなす{RUBY_B#しょうぞく}装束{RUBY_E#}",
+        "Name": "コイルが織りなす装束",
         "Desc": [
             "キャラが必殺技を発動した後、自身の最大HP<color style='color:#f29e38;'> 16.0% </color>分のHPを回復する。",
             "キャラが必殺技を発動した後、自身の最大HP<color style='color:#f29e38;'> 24.0% </color>分のHPを回復する。"
@@ -3436,7 +3436,7 @@ var _blessing = [
         "Path": 128,
         "Rarity": 1,
         "Icon": "/IconRogueMage02.png",
-        "Name": "{RUBY_B#こうさく}交錯{RUBY_E#}するパイプの{RUBY_B#かんむり}冠{RUBY_E#}",
+        "Name": "交錯するパイプの冠",
         "Desc": [
             "キャラはHPが0になる攻撃を受けても戦闘不能状態にならず、自身の残りEPをすべて消費して、消費した残りEP割合<color style='color:#f29e38;'> 50.0% </color>分のHPを回復する。この効果は一度の戦闘で1回まで発動できる。",
             "キャラはHPが0になる攻撃を受けても戦闘不能状態にならず、自身の残りEPをすべて消費して、消費した残りEP割合<color style='color:#f29e38;'> 100.0% </color>分のHPを回復する。この効果は一度の戦闘で1回まで発動できる。"
@@ -3452,7 +3452,7 @@ var _blessing = [
         "Path": 120,
         "Rarity": 3,
         "Icon": "/IconRogueKnight08.png",
-        "Name": "{RUBY_B#はんきょうこうさく}反響交錯{RUBY_E#}：{RUBY_B#さい}再{RUBY_E#}{RUBY_B#やきいれ}焼入{RUBY_E#}れ",
+        "Name": "反響交錯：再焼入れ",
         "Desc": [
             "運命の反響を発動する時、残りHPが<color style='color:#f29e38;'> 50.0% </color>未満のキャラのバリアの継続時間+<color style='color:#f29e38;'> 2.0 </color>ターン。キャラ1名に効果を発動するごとに、その回の運命の反響の与ダメージ+<color style='color:#f29e38;'> 20.0% </color>。"
         ],
@@ -3466,7 +3466,7 @@ var _blessing = [
         "Path": 120,
         "Rarity": 3,
         "Icon": "/IconRogueKnight09.png",
-        "Name": "{RUBY_B#はんきょうこうさく}反響交錯{RUBY_E#}：{RUBY_B#てんいじょうしょう}転位上昇{RUBY_E#}",
+        "Name": "反響交錯：転位上昇",
         "Desc": [
             "キャラが必殺技を発動した後、次の運命の反響の攻撃の物理耐性貫通+<color style='color:#f29e38;'> 8.0% </color>、最大で<color style='color:#f29e38;'> 8.0 </color>回累積できる。"
         ],
@@ -3480,7 +3480,7 @@ var _blessing = [
         "Path": 121,
         "Rarity": 3,
         "Icon": "/IconRogueMemory08.png",
-        "Name": "{RUBY_B#はんきょうこうさく}反響交錯{RUBY_E#}：{RUBY_B#さけ}叫{RUBY_E#}びとささやき",
+        "Name": "反響交錯：叫びとささやき",
         "Desc": [
             "運命の反響による凍結状態が解除または抵抗された時、キャラが自身の最大HP<color style='color:#f29e38;'> 40.0% </color>分の耐久値を持つバリアを獲得する、<color style='color:#f29e38;'> 2.0 </color>ターン継続。この効果は運命の反響を発動するたびに、1回まで発動できる。"
         ],
@@ -3494,7 +3494,7 @@ var _blessing = [
         "Path": 121,
         "Rarity": 3,
         "Icon": "/IconRogueMemory09.png",
-        "Name": "{RUBY_B#はんきょうこうさく}反響交錯{RUBY_E#}：{RUBY_B#かがみ}鏡{RUBY_E#}の{RUBY_B#なか}中{RUBY_E#}にある{RUBY_B#ごと}如{RUBY_E#}く",
+        "Name": "反響交錯：鏡の中にある如く",
         "Desc": [
             "キャラが通常攻撃を行った後、ターゲットが運命の反響による凍結状態の場合、<color style='color:#f29e38;'> 100.0% </color>の基礎確率でターゲットに「<u class='infou'>離神</u>」状態を付与する、<color style='color:#f29e38;'> 1.0 </color>ターン継続。"
         ],
@@ -3510,7 +3510,7 @@ var _blessing = [
         "Path": 122,
         "Rarity": 3,
         "Icon": "/IconRogueWarlock08.png",
-        "Name": "{RUBY_B#はんきょうこうさく}反響交錯{RUBY_E#}：カギの{RUBY_B#とうち}統治{RUBY_E#}",
+        "Name": "反響交錯：カギの統治",
         "Desc": [
             "凍結状態の敵に対する運命の反響の与ダメージ+<color style='color:#f29e38;'> 30.0% </color>。敵が凍結状態になった時、運命の反響による持続ダメージ系デバフの継続時間+<color style='color:#f29e38;'> 1.0 </color>ターン。"
         ],
@@ -3524,7 +3524,7 @@ var _blessing = [
         "Path": 122,
         "Rarity": 3,
         "Icon": "/IconRogueWarlock09.png",
-        "Name": "{RUBY_B#はんきょうこうさく}反響交錯{RUBY_E#}：{RUBY_B#きょうふ}恐怖{RUBY_E#}と{RUBY_B#せんりつ}戦慄{RUBY_E#}",
+        "Name": "反響交錯：恐怖と戦慄",
         "Desc": [
             "敵が持続ダメージ以外の属性ダメージを受ける時、属性1つにつき、その敵に対する運命の反響の与ダメージ+<color style='color:#f29e38;'> 6.0% </color>、ターン終了まで継続。"
         ],
@@ -3538,7 +3538,7 @@ var _blessing = [
         "Path": 123,
         "Rarity": 3,
         "Icon": "/IconRoguePirest08.png",
-        "Name": "{RUBY_B#はんきょうこうさく}反響交錯{RUBY_E#}：{RUBY_B#はんじゅざんまい}般舟三昧{RUBY_E#}",
+        "Name": "反響交錯：般舟三昧",
         "Desc": [
             "運命の反響の治癒量がキャラの最大HPを超えた時、1%超過するにつき、キャラの必殺技の与ダメージ+<color style='color:#f29e38;'> 1.0% </color>。この効果は累積でき、最大で必殺技の与ダメージ+<color style='color:#f29e38;'> 100.0% </color>、<color style='color:#f29e38;'> 2.0 </color>ターン継続。"
         ],
@@ -3552,7 +3552,7 @@ var _blessing = [
         "Path": 123,
         "Rarity": 3,
         "Icon": "/IconRoguePirest09.png",
-        "Name": "{RUBY_B#はんきょうこうさく}反響交錯{RUBY_E#}：{RUBY_B#しょうそくむしょう}生即無生{RUBY_E#}",
+        "Name": "反響交錯：生即無生",
         "Desc": [
             "運命の反響の、キャラの最大HPを超えた分の治癒量は蓄えられ、キャラの残りHPが<color style='color:#f29e38;'> 35.0% </color>未満になった時に自動で回復に使われる。最大で、運命の反響を発動した時のキャラの最大HP<color style='color:#f29e38;'> 50.0% </color>分のHPを蓄えられる。"
         ],
@@ -3566,7 +3566,7 @@ var _blessing = [
         "Path": 124,
         "Rarity": 3,
         "Icon": "/IconRogueRogue08.png",
-        "Name": "{RUBY_B#はんきょうこうさく}反響交錯{RUBY_E#}：{RUBY_B#しゅくしゅく}粛々{RUBY_E#}たる{RUBY_B#らもう}羅網{RUBY_E#}",
+        "Name": "反響交錯：粛々たる羅網",
         "Desc": [
             "キャラがSPを1獲得するたびに、次の運命の反響の与ダメージ+<color style='color:#f29e38;'> 20.0% </color>、最大で<color style='color:#f29e38;'> 8.0 </color>層累積できる。"
         ],
@@ -3580,7 +3580,7 @@ var _blessing = [
         "Path": 124,
         "Rarity": 3,
         "Icon": "/IconRogueRogue09.png",
-        "Name": "{RUBY_B#はんきょうこうさく}反響交錯{RUBY_E#}：{RUBY_B#ゆみは}弓張{RUBY_E#}り{RUBY_B#とき}時{RUBY_E#}を{RUBY_B#ま}待{RUBY_E#}つ",
+        "Name": "反響交錯：弓張り時を待つ",
         "Desc": [
             "運命の反響を発動する時、キャラのバリアの継続時間+<color style='color:#f29e38;'> 5.0 </color>ターン。"
         ],
@@ -3594,7 +3594,7 @@ var _blessing = [
         "Path": 125,
         "Rarity": 3,
         "Icon": "/IconRogueWarrior08.png",
-        "Name": "{RUBY_B#はんきょうこうさく}反響交錯{RUBY_E#}：コア{RUBY_B#ほうかい}崩壊{RUBY_E#}",
+        "Name": "反響交錯：コア崩壊",
         "Desc": [
             "運命の反響が攻撃を行う時、残りHPが<color style='color:#f29e38;'> 20.0% </color>未満の敵に、さらにその敵の残りHPが1になる固定ダメージを与える。"
         ],
@@ -3608,7 +3608,7 @@ var _blessing = [
         "Path": 125,
         "Rarity": 3,
         "Icon": "/IconRogueWarrior09.png",
-        "Name": "{RUBY_B#はんきょうこうさく}反響交錯{RUBY_E#}：{RUBY_B#こうせいはいたい}恒星胚胎{RUBY_E#}",
+        "Name": "反響交錯：恒星胚胎",
         "Desc": [
             "キャラが味方または運命の反響によってHPを消費させられた後、継続回復効果を獲得し、ターンが回ってくるたびに、消費したHP<color style='color:#f29e38;'> 30.0% </color>分のHPを回復する、<color style='color:#f29e38;'> 2.0 </color>ターン継続。"
         ],
@@ -3622,7 +3622,7 @@ var _blessing = [
         "Path": 126,
         "Rarity": 3,
         "Icon": "/IconRogueJoy08.png",
-        "Name": "{RUBY_B#はんきょうこうさく}反響交錯{RUBY_E#}：すべて{RUBY_B#まよなか}真夜中{RUBY_E#}",
+        "Name": "反響交錯：すべて真夜中",
         "Desc": [
             "運命の反響が炎/風/物理/雷属性ダメージを与えた時、<color style='color:#f29e38;'> 50.0% </color>の基礎確率で敵に対応する属性の持続ダメージ系デバフを付与する、<color style='color:#f29e38;'> 1.0 </color>ターン継続。"
         ],
@@ -3636,7 +3636,7 @@ var _blessing = [
         "Path": 126,
         "Rarity": 3,
         "Icon": "/IconRogueJoy09.png",
-        "Name": "{RUBY_B#はんきょうこうさく}反響交錯{RUBY_E#}：{RUBY_B#お}落{RUBY_E#}とし{RUBY_B#あな}穴{RUBY_E#}と{RUBY_B#ふ}振{RUBY_E#}り{RUBY_B#こ}子{RUBY_E#}",
+        "Name": "反響交錯：落とし穴と振り子",
         "Desc": [
             "運命の反響を発動する時、消費するRP<color style='color:#f29e38;'> 20.0 </color>につき、現在の攻撃力が最も高いキャラと、すべてのキャラが召喚したユニットの行動順を<color style='color:#f29e38;'> 10.0% </color>早める。"
         ],
@@ -3650,7 +3650,7 @@ var _blessing = [
         "Path": 127,
         "Rarity": 3,
         "Icon": "/IconRoguePropagation08.png",
-        "Name": "{RUBY_B#はんきょうこうさく}反響交錯{RUBY_E#}：{RUBY_B#ぞうだいほうし}増大胞子{RUBY_E#}",
+        "Name": "反響交錯：増大胞子",
         "Desc": [
             "運命の反響を発動する時、指定した味方単体のHPを最大HPの<color style='color:#f29e38;'> 50.0% </color>分回復する。最大HPを超えた治癒量の<color style='color:#f29e38;'> 200.0% </color>分で他のキャラを均等に治癒する。"
         ],
@@ -3664,7 +3664,7 @@ var _blessing = [
         "Path": 127,
         "Rarity": 3,
         "Icon": "/IconRoguePropagation09.png",
-        "Name": "{RUBY_B#はんきょうこうさく}反響交錯{RUBY_E#}：{RUBY_B#ぎょうしゅくこうたい}凝縮腔体{RUBY_E#}",
+        "Name": "反響交錯：凝縮腔体",
         "Desc": [
             "凍結状態の敵に対する、「<u class='infou'>変成</u>」状態のキャラの与ダメージ+<color style='color:#f29e38;'> 20.0% </color>。「<u class='infou'>変成</u>」状態のキャラの攻撃が敵に命中した後、<color style='color:#f29e38;'> 10.0% </color>の基礎確率でその敵を凍結状態にする、<color style='color:#f29e38;'> 1.0 </color>ターン継続。"
         ],
@@ -3680,7 +3680,7 @@ var _blessing = [
         "Path": 128,
         "Rarity": 3,
         "Icon": "/IconRogueMage06.png",
-        "Name": "{RUBY_B#はんきょうこうさく}反響交錯{RUBY_E#}：フルスキャン",
+        "Name": "反響交錯：フルスキャン",
         "Desc": [
             "「<u class='infou'>シナプス共鳴</u>」状態の敵が追加攻撃を受ける時、さらに効果を1回発動する。この効果発動は「<u class='infou'>シナプス共鳴</u>」の回数を消費しない。"
         ],
@@ -3696,7 +3696,7 @@ var _blessing = [
         "Path": 128,
         "Rarity": 3,
         "Icon": "/IconRogueMage07.png",
-        "Name": "{RUBY_B#はんきょうこうさく}反響交錯{RUBY_E#}：セキュリティ{RUBY_B#きょうか}強化{RUBY_E#}",
+        "Name": "反響交錯：セキュリティ強化",
         "Desc": [
             "弱点撃破状態の敵は、攻撃を受けた後に「<u class='infou'>シナプス共鳴</u>」の回数を消費しない。"
         ],

@@ -354,7 +354,7 @@ var _avatar = [
     {
         "_id": 1308,
         "Ver": "2.1",
-        "Name": "よみ黄泉",
+        "Name": "黄泉",
         "Desc": "「巡海レンジャー」を自称する旅人、本名は不明。<br>長い刀を携え、1人で銀河を旅している。",
         "Rarity": 5,
         "Element": "Elec",
@@ -417,7 +417,7 @@ var _avatar = [
     {
         "_id": 1306,
         "Ver": "2.0",
-        "Name": "はなび花火",
+        "Name": "花火",
         "Desc": "「仮面の愚者」の1人。つかみどころがなく、手段を選ばない人物。<br>危険な演劇のマスターで、役作りに夢中になっている。千の仮面を持ち、万の顔を演じることができる。<br>富、地位、権力…これらは花火にとって重要ではない。彼女を動かせるのは「愉しいこと」だけである。",
         "Rarity": 5,
         "Element": "Quantum",
@@ -579,7 +579,7 @@ var _avatar = [
     {
         "_id": 1214,
         "Ver": "1.6",
-        "Name": "セツイ雪衣",
+        "Name": "雪衣",
         "Desc": "仙舟「羅浮」で生死を監察する機構「十王司」の判官。<br>その身が死んでから長い時が経つが、人形の体を借りて「還陽」し、使命を全うする。",
         "Rarity": 4,
         "Element": "Quantum",
@@ -738,7 +738,7 @@ var _avatar = [
     {
         "_id": 1215,
         "Ver": "1.5",
-        "Name": "カンア寒鴉",
+        "Name": "寒鴉",
         "Desc": "仙舟「羅浮」十王司の判官の一人。<br>十王の命を受け、冥兆天筆を使って様々な罪業を読み取り、判決を下す。",
         "Rarity": 4,
         "Element": "Phys",
@@ -951,7 +951,7 @@ var _avatar = [
     {
         "_id": 1210,
         "Ver": "1.4",
-        "Name": "ケイナイフン桂乃芬",
+        "Name": "桂乃芬",
         "Desc": "仙舟「羅浮」に滞在するパフォーマンスアーティスト——あるいは、大道芸人。<br>衣食住を賄うついでに、羅浮での新生活を送っている。",
         "Rarity": 4,
         "Element": "Fire",
@@ -1004,7 +1004,7 @@ var _avatar = [
     {
         "_id": 1212,
         "Ver": "1.4",
-        "Name": "ケイリュウ鏡流",
+        "Name": "鏡流",
         "Desc": "かつての羅浮の剣首、雲騎常勝の伝説を築いた者。<br>しかし今、その名は抹消され、魔陰の境を歩く仙舟の裏切り者となっている。",
         "Rarity": 5,
         "Element": "Ice",
@@ -1111,7 +1111,7 @@ var _avatar = [
     {
         "_id": 1208,
         "Ver": "1.3",
-        "Name": "フゲン符玄",
+        "Name": "符玄",
         "Desc": "仙舟「羅浮」太卜司の長。<br>第三の目と窮観の陣を用いて、仙舟の航路を占い、物事の吉凶を予見する。",
         "Rarity": 5,
         "Element": "Quantum",
@@ -1164,7 +1164,7 @@ var _avatar = [
     {
         "_id": 1213,
         "Ver": "1.3",
-        "Name": "タンコウ丹恒・インゲツ飲月",
+        "Name": "丹恒・飲月",
         "Desc": "持明族としての丹恒の本相、その前世である「飲月君」が残した力。<br>崢嶸たる角冠を受け継いだ以上、咎人の功罪をすべて受け継がなければならない。",
         "Rarity": 5,
         "Element": "Imaginary",
@@ -1328,7 +1328,7 @@ var _avatar = [
     {
         "_id": 1205,
         "Ver": "1.2",
-        "Name": "ジン刃",
+        "Name": "刃",
         "Desc": "「星核ハンター」のメンバー。己が身を顧みず、刃にさらす剣客。<br>「運命の奴隷」に仕え、怖ろしい自己回復力を持つ。",
         "Rarity": 5,
         "Element": "Wind",
@@ -1382,7 +1382,7 @@ var _avatar = [
     {
         "_id": 1006,
         "Ver": "1.1",
-        "Name": "ぎんろう銀狼",
+        "Name": "銀狼",
         "Desc": "「星核ハンター」のメンバーで、凄腕のハッカー。<br>宇宙を大きなシミュレーションゲームと見なして楽しんでいる。<br>リアルデータを修正できる「エーテル編集」を習得している。",
         "Rarity": 5,
         "Element": "Quantum",
@@ -1435,7 +1435,7 @@ var _avatar = [
     {
         "_id": 1203,
         "Ver": "1.1",
-        "Name": "ラセツ羅刹",
+        "Name": "羅刹",
         "Desc": "棺を肌身離さず持ち歩いている、空の彼方からやってきた殊俗の行商人。<br>優れた医療技術を持つ。",
         "Rarity": 5,
         "Element": "Imaginary",
@@ -1488,7 +1488,7 @@ var _avatar = [
     {
         "_id": 1207,
         "Ver": "1.1",
-        "Name": "ギョクウ御空",
+        "Name": "御空",
         "Desc": "仙舟「羅浮」の天舶司のリーダー。百戦錬磨の飛行士で弓の使い手。<br>だが今は膨大な公務に追われ、忙しくしている。",
         "Rarity": 4,
         "Element": "Imaginary",
@@ -1541,7 +1541,7 @@ var _avatar = [
     {
         "_id": 1001,
         "Ver": "1.0",
-        "Name": "みつき三月なのか",
+        "Name": "三月なのか",
         "Desc": "かつて恒氷の中で眠っていた少女。すべての記憶を失っている。<br>本当の自分を見つけるために、列車に乗って旅をすることを決めた。<br>約 67 種の「身の上話」を用意しているらしい。",
         "Rarity": 4,
         "Element": "Ice",
@@ -1594,7 +1594,7 @@ var _avatar = [
     {
         "_id": 1002,
         "Ver": "1.0",
-        "Name": "タンコウ丹恒",
+        "Name": "丹恒",
         "Desc": "自分の過去をひた隠しにしている、凛とした無口な青年。<br>同族を避けるため、星穹列車に同行することを決めた。",
         "Rarity": 4,
         "Element": "Wind",
@@ -1647,7 +1647,7 @@ var _avatar = [
     {
         "_id": 1003,
         "Ver": "1.0",
-        "Name": "ひめこ姫子",
+        "Name": "姫子",
         "Desc": "星穹列車の修復者。<br>広い星空を見るため、星穹列車に乗ることを決めた。<br>趣味は自分で豆を挽いてコーヒーを淹れること。",
         "Rarity": 5,
         "Element": "Fire",
@@ -2390,7 +2390,7 @@ var _avatar = [
     {
         "_id": 1201,
         "Ver": "1.0",
-        "Name": "セイジャク青雀",
+        "Name": "青雀",
         "Desc": "仙舟「羅浮」の太卜司の卜者、兼書庫の管理員。<br>普段から仕事をサボっているため、これ以上降格の余地がなく、じきに「門番」になる予定。",
         "Rarity": 4,
         "Element": "Quantum",
@@ -2444,7 +2444,7 @@ var _avatar = [
     {
         "_id": 1202,
         "Ver": "1.0",
-        "Name": "テイウン停雲",
+        "Name": "停雲",
         "Desc": "仙舟「羅浮」の天舶司の接渡使。<br>商団と共に多くの世界に足を運び、貿易関係や同盟を結んでいる。",
         "Rarity": 4,
         "Element": "Elec",
@@ -2497,7 +2497,7 @@ var _avatar = [
     {
         "_id": 1204,
         "Ver": "1.0",
-        "Name": "ケイゲン景元",
+        "Name": "景元",
         "Desc": "仙舟同盟帝弓七天将の1人。仙舟「羅浮」の雲騎軍を率いる「神策将軍」。<br>先代の「羅浮」剣首に師事していたが、武力で名をはせてはいない。",
         "Rarity": 5,
         "Element": "Elec",
@@ -2550,7 +2550,7 @@ var _avatar = [
     {
         "_id": 1206,
         "Ver": "1.0",
-        "Name": "スショウ素裳",
+        "Name": "素裳",
         "Desc": "仙舟「曜青」で生まれ、「羅浮」の雲騎軍で訓練を受けている新兵。<br>彼女は母から贈られた家伝の剣を手に、これから訪れる未来に期待を膨らませている。",
         "Rarity": 4,
         "Element": "Phys",
@@ -2603,7 +2603,7 @@ var _avatar = [
     {
         "_id": 1209,
         "Ver": "1.0",
-        "Name": "ゲンキョウ彦卿",
+        "Name": "彦卿",
         "Desc": "将軍景元の護衛であり、まだ総角の歳に過ぎない剣の天才。<br>剣を手にすれば無敵である。",
         "Rarity": 5,
         "Element": "Ice",
@@ -2656,7 +2656,7 @@ var _avatar = [
     {
         "_id": 1211,
         "Ver": "1.0",
-        "Name": "ビャクロ白露",
+        "Name": "白露",
         "Desc": "仙舟「羅浮」の持明族の尊長、「啣薬の龍女」と称される医士。<br>彼女は独自の医療知識と、龍脈を持つ者にしか行えない「医療手段」で人々の傷や病を治している。",
         "Rarity": 5,
         "Element": "Elec",
@@ -4286,7 +4286,7 @@ var _weapon = [
     },
     {
         "_id": 23024,
-        "Name": "{RUBY_B#なが}流{RUBY_E#}れ{RUBY_B#ゆ}逝{RUBY_E#}く{RUBY_B#きし}岸{RUBY_E#}を{RUBY_B#ある}歩{RUBY_E#}いて",
+        "Name": "流れ逝く岸を歩いて",
         "Rarity": 5,
         "Path": "Nihility",
         "Skill": 23024,
@@ -4303,7 +4303,7 @@ var _weapon = [
     },
     {
         "_id": 23023,
-        "Name": "{RUBY_B#うんめい}運命{RUBY_E#}は{RUBY_B#つね}常{RUBY_E#}に{RUBY_B#ふこうへい}不公平{RUBY_E#}",
+        "Name": "運命は常に不公平",
         "Rarity": 5,
         "Path": "Preservation",
         "Skill": 23023,
@@ -4320,7 +4320,7 @@ var _weapon = [
     },
     {
         "_id": 23022,
-        "Name": "{RUBY_B#とき}時間{RUBY_E#}の{RUBY_B#きおく}記憶{RUBY_E#}を{RUBY_B#さいこうちく}再構築{RUBY_E#}して",
+        "Name": "時間の記憶を再構築して",
         "Rarity": 5,
         "Path": "Nihility",
         "Skill": 23022,
@@ -4337,7 +4337,7 @@ var _weapon = [
     },
     {
         "_id": 23021,
-        "Name": "{RUBY_B#じんせい}人生{RUBY_E#}は{RUBY_B#あそ}遊{RUBY_E#}び",
+        "Name": "人生は遊び",
         "Rarity": 5,
         "Path": "Harmony",
         "Skill": 23021,
@@ -4354,7 +4354,7 @@ var _weapon = [
     },
     {
         "_id": 23020,
-        "Name": "{RUBY_B#じゅんすい}純粋{RUBY_E#}なる{RUBY_B#しい}思惟{RUBY_E#}の{RUBY_B#せんれい}洗礼{RUBY_E#}",
+        "Name": "純粋なる思惟の洗礼",
         "Rarity": 5,
         "Path": "Hunt",
         "Skill": 23020,
@@ -4371,7 +4371,7 @@ var _weapon = [
     },
     {
         "_id": 23019,
-        "Name": "{RUBY_B#かがみ}鏡{RUBY_E#}の{RUBY_B#なか}中{RUBY_E#}の{RUBY_B#わたし}私{RUBY_E#}",
+        "Name": "鏡の中の私",
         "Rarity": 5,
         "Path": "Harmony",
         "Skill": 23019,
@@ -4388,7 +4388,7 @@ var _weapon = [
     },
     {
         "_id": 23018,
-        "Name": "その{RUBY_B#いっこく}一刻{RUBY_E#}、{RUBY_B#め}目{RUBY_E#}に{RUBY_B#や}焼{RUBY_E#}き{RUBY_B#つ}付{RUBY_E#}けて",
+        "Name": "その一刻、目に焼き付けて",
         "Rarity": 5,
         "Path": "Erudition",
         "Skill": 23018,
@@ -4405,7 +4405,7 @@ var _weapon = [
     },
     {
         "_id": 23017,
-        "Name": "{RUBY_B#きょうこん}驚魂{RUBY_E#}の{RUBY_B#よる}夜{RUBY_E#}",
+        "Name": "驚魂の夜",
         "Rarity": 5,
         "Path": "Abundance",
         "Skill": 23017,
@@ -4422,7 +4422,7 @@ var _weapon = [
     },
     {
         "_id": 23016,
-        "Name": "{RUBY_B#なや}悩{RUBY_E#}んで{RUBY_B#わら}笑{RUBY_E#}って",
+        "Name": "悩んで笑って",
         "Rarity": 5,
         "Path": "Hunt",
         "Skill": 23016,
@@ -4439,7 +4439,7 @@ var _weapon = [
     },
     {
         "_id": 23015,
-        "Name": "{RUBY_B#ようこう}陽光{RUBY_E#}より{RUBY_B#かがや}輝{RUBY_E#}くもの",
+        "Name": "陽光より輝くもの",
         "Rarity": 5,
         "Path": "Destruction",
         "Skill": 23015,
@@ -4456,7 +4456,7 @@ var _weapon = [
     },
     {
         "_id": 23014,
-        "Name": "この{RUBY_B#み}身{RUBY_E#}は{RUBY_B#けん}剣{RUBY_E#}なり",
+        "Name": "この身は剣なり",
         "Rarity": 5,
         "Path": "Destruction",
         "Skill": 23014,
@@ -4473,7 +4473,7 @@ var _weapon = [
     },
     {
         "_id": 23013,
-        "Name": "{RUBY_B#じせつ}時節{RUBY_E#}は{RUBY_B#お}居{RUBY_E#}らず",
+        "Name": "時節は居らず",
         "Rarity": 5,
         "Path": "Abundance",
         "Skill": 23013,
@@ -4490,7 +4490,7 @@ var _weapon = [
     },
     {
         "_id": 23012,
-        "Name": "{RUBY_B#どろ}泥{RUBY_E#}の{RUBY_B#ごと}如{RUBY_E#}き{RUBY_B#ねむ}眠{RUBY_E#}り",
+        "Name": "泥の如き眠り",
         "Rarity": 5,
         "Path": "Hunt",
         "Skill": 23012,
@@ -4507,7 +4507,7 @@ var _weapon = [
     },
     {
         "_id": 23011,
-        "Name": "{RUBY_B#と}閉{RUBY_E#}ざした{RUBY_B#ひとみ}瞳{RUBY_E#}",
+        "Name": "閉ざした瞳",
         "Rarity": 5,
         "Path": "Preservation",
         "Skill": 23011,
@@ -4524,7 +4524,7 @@ var _weapon = [
     },
     {
         "_id": 23010,
-        "Name": "{RUBY_B#よあ}夜明{RUBY_E#}け{RUBY_B#まえ}前{RUBY_E#}",
+        "Name": "夜明け前",
         "Rarity": 5,
         "Path": "Erudition",
         "Skill": 23010,
@@ -4541,7 +4541,7 @@ var _weapon = [
     },
     {
         "_id": 23009,
-        "Name": "{RUBY_B#つ}着{RUBY_E#}かない{RUBY_B#ひがん}彼岸{RUBY_E#}",
+        "Name": "着かない彼岸",
         "Rarity": 5,
         "Path": "Destruction",
         "Skill": 23009,
@@ -4558,7 +4558,7 @@ var _weapon = [
     },
     {
         "_id": 23008,
-        "Name": "{RUBY_B#ひつぎ}棺{RUBY_E#}のこだま",
+        "Name": "棺のこだま",
         "Rarity": 5,
         "Path": "Abundance",
         "Skill": 23008,
@@ -4575,7 +4575,7 @@ var _weapon = [
     },
     {
         "_id": 23007,
-        "Name": "{RUBY_B#ふ}降{RUBY_E#}りやまぬ{RUBY_B#あめ}雨{RUBY_E#}",
+        "Name": "降りやまぬ雨",
         "Rarity": 5,
         "Path": "Nihility",
         "Skill": 23007,
@@ -4592,7 +4592,7 @@ var _weapon = [
     },
     {
         "_id": 23006,
-        "Name": "{RUBY_B#ま}待{RUBY_E#}つのみ",
+        "Name": "待つのみ",
         "Rarity": 5,
         "Path": "Nihility",
         "Skill": 23006,
@@ -4609,7 +4609,7 @@ var _weapon = [
     },
     {
         "_id": 23005,
-        "Name": "{RUBY_B#しょうり}勝利{RUBY_E#}の{RUBY_B#せつな}刹那{RUBY_E#}",
+        "Name": "勝利の刹那",
         "Rarity": 5,
         "Path": "Preservation",
         "Skill": 23005,
@@ -4626,7 +4626,7 @@ var _weapon = [
     },
     {
         "_id": 23004,
-        "Name": "{RUBY_B#せかい}世界{RUBY_E#}の{RUBY_B#な}名{RUBY_E#}を{RUBY_B#もっ}以{RUBY_E#}て",
+        "Name": "世界の名を以て",
         "Rarity": 5,
         "Path": "Nihility",
         "Skill": 23004,
@@ -4643,7 +4643,7 @@ var _weapon = [
     },
     {
         "_id": 23003,
-        "Name": "だが{RUBY_B#せんそう}戦争{RUBY_E#}は{RUBY_B#お}終{RUBY_E#}わらない",
+        "Name": "だが戦争は終わらない",
         "Rarity": 5,
         "Path": "Harmony",
         "Skill": 23003,
@@ -4677,7 +4677,7 @@ var _weapon = [
     },
     {
         "_id": 23001,
-        "Name": "{RUBY_B#よる}夜{RUBY_E#}の{RUBY_B#とばり}帳{RUBY_E#}の{RUBY_B#なか}中{RUBY_E#}で",
+        "Name": "夜の帳の中で",
         "Rarity": 5,
         "Path": "Hunt",
         "Skill": 23001,
@@ -4694,7 +4694,7 @@ var _weapon = [
     },
     {
         "_id": 23000,
-        "Name": "{RUBY_B#ぎんがてつどう}銀河鉄道{RUBY_E#}の{RUBY_B#よる}夜{RUBY_E#}",
+        "Name": "銀河鉄道の夜",
         "Rarity": 5,
         "Path": "Erudition",
         "Skill": 23000,
@@ -4711,7 +4711,7 @@ var _weapon = [
     },
     {
         "_id": 24003,
-        "Name": "{RUBY_B#こどく}孤独{RUBY_E#}の{RUBY_B#いや}癒{RUBY_E#}やし",
+        "Name": "孤独の癒やし",
         "Rarity": 5,
         "Path": "Nihility",
         "Skill": 24003,
@@ -4728,7 +4728,7 @@ var _weapon = [
     },
     {
         "_id": 24002,
-        "Name": "{RUBY_B#きおく}記憶{RUBY_E#}の{RUBY_B#そざい}素材{RUBY_E#}",
+        "Name": "記憶の素材",
         "Rarity": 5,
         "Path": "Preservation",
         "Skill": 24002,
@@ -4745,7 +4745,7 @@ var _weapon = [
     },
     {
         "_id": 24001,
-        "Name": "{RUBY_B#せいかいじゅんこう}星海巡航{RUBY_E#}",
+        "Name": "星海巡航",
         "Rarity": 5,
         "Path": "Hunt",
         "Skill": 24001,
@@ -4762,7 +4762,7 @@ var _weapon = [
     },
     {
         "_id": 24000,
-        "Name": "とある{RUBY_B#アイオーン}星神{RUBY_E#}の{RUBY_B#うんらく}殞落{RUBY_E#}を{RUBY_B#しる}記{RUBY_E#}す",
+        "Name": "とある星神の殞落を記す",
         "Rarity": 5,
         "Path": "Destruction",
         "Skill": 24000,
@@ -4796,7 +4796,7 @@ var _weapon = [
     },
     {
         "_id": 22000,
-        "Name": "{RUBY_B#はじ}初{RUBY_E#}めてのクエストの{RUBY_B#まえ}前{RUBY_E#}に",
+        "Name": "初めてのクエストの前に",
         "Rarity": 4,
         "Path": "Nihility",
         "Skill": 22000,
@@ -4813,7 +4813,7 @@ var _weapon = [
     },
     {
         "_id": 21043,
-        "Name": "{RUBY_B#ふたり}二人{RUBY_E#}だけのコンサート",
+        "Name": "二人だけのコンサート",
         "Rarity": 4,
         "Path": "Preservation",
         "Skill": 21043,
@@ -4830,7 +4830,7 @@ var _weapon = [
     },
     {
         "_id": 21042,
-        "Name": "{RUBY_B#こころ}心{RUBY_E#}に{RUBY_B#きざ}刻{RUBY_E#}まれた{RUBY_B#やくそく}約束{RUBY_E#}",
+        "Name": "心に刻まれた約束",
         "Rarity": 4,
         "Path": "Destruction",
         "Skill": 21042,
@@ -4847,7 +4847,7 @@ var _weapon = [
     },
     {
         "_id": 21041,
-        "Name": "ショーの{RUBY_B#はじ}始{RUBY_E#}まり",
+        "Name": "ショーの始まり",
         "Rarity": 4,
         "Path": "Nihility",
         "Skill": 21041,
@@ -4864,7 +4864,7 @@ var _weapon = [
     },
     {
         "_id": 21040,
-        "Name": "{RUBY_B#ぎんが}銀河{RUBY_E#}が{RUBY_B#かんらく}陥落{RUBY_E#}した{RUBY_B#ひ}日{RUBY_E#}",
+        "Name": "銀河が陥落した日",
         "Rarity": 4,
         "Path": "Erudition",
         "Skill": 21040,
@@ -4881,7 +4881,7 @@ var _weapon = [
     },
     {
         "_id": 21039,
-        "Name": "{RUBY_B#うんめい}運命{RUBY_E#}を{RUBY_B#つむ}紡{RUBY_E#}ぐ{RUBY_B#いと}糸{RUBY_E#}",
+        "Name": "運命を紡ぐ糸",
         "Rarity": 4,
         "Path": "Preservation",
         "Skill": 21039,
@@ -4898,7 +4898,7 @@ var _weapon = [
     },
     {
         "_id": 21038,
-        "Name": "{RUBY_B#れっか}烈火{RUBY_E#}の{RUBY_B#かなた}彼方{RUBY_E#}",
+        "Name": "烈火の彼方",
         "Rarity": 4,
         "Path": "Destruction",
         "Skill": 21038,
@@ -4915,7 +4915,7 @@ var _weapon = [
     },
     {
         "_id": 21037,
-        "Name": "{RUBY_B#さいご}最後{RUBY_E#}の{RUBY_B#しょうしゃ}勝者{RUBY_E#}",
+        "Name": "最後の勝者",
         "Rarity": 4,
         "Path": "Hunt",
         "Skill": 21037,
@@ -4932,7 +4932,7 @@ var _weapon = [
     },
     {
         "_id": 21036,
-        "Name": "ドリームタウンの{RUBY_B#だいぼうけん}大冒険{RUBY_E#}",
+        "Name": "ドリームタウンの大冒険",
         "Rarity": 4,
         "Path": "Harmony",
         "Skill": 21036,
@@ -4949,7 +4949,7 @@ var _weapon = [
     },
     {
         "_id": 21035,
-        "Name": "{RUBY_B#なに}何{RUBY_E#}が{RUBY_B#まこと}真{RUBY_E#}か",
+        "Name": "何が真か",
         "Rarity": 4,
         "Path": "Abundance",
         "Skill": 21035,
@@ -4966,7 +4966,7 @@ var _weapon = [
     },
     {
         "_id": 21034,
-        "Name": "{RUBY_B#きょう}今日{RUBY_E#}も{RUBY_B#へいわ}平和{RUBY_E#}な{RUBY_B#いちにち}一日{RUBY_E#}",
+        "Name": "今日も平和な一日",
         "Rarity": 4,
         "Path": "Erudition",
         "Skill": 21034,
@@ -4983,7 +4983,7 @@ var _weapon = [
     },
     {
         "_id": 21033,
-        "Name": "{RUBY_B#に}逃{RUBY_E#}げ{RUBY_B#ば}場{RUBY_E#}なし",
+        "Name": "逃げ場なし",
         "Rarity": 4,
         "Path": "Destruction",
         "Skill": 21033,
@@ -5000,7 +5000,7 @@ var _weapon = [
     },
     {
         "_id": 21032,
-        "Name": "{RUBY_B#ちょうげつさいうん}彫月裁雲{RUBY_E#}の{RUBY_B#い}意{RUBY_E#}",
+        "Name": "彫月裁雲の意",
         "Rarity": 4,
         "Path": "Harmony",
         "Skill": 21032,
@@ -5017,7 +5017,7 @@ var _weapon = [
     },
     {
         "_id": 21031,
-        "Name": "{RUBY_B#ゆうめい}幽冥{RUBY_E#}に{RUBY_B#き}帰{RUBY_E#}す",
+        "Name": "幽冥に帰す",
         "Rarity": 4,
         "Path": "Hunt",
         "Skill": 21031,
@@ -5051,7 +5051,7 @@ var _weapon = [
     },
     {
         "_id": 21029,
-        "Name": "またお{RUBY_B#あ}会{RUBY_E#}いしましょう",
+        "Name": "またお会いしましょう",
         "Rarity": 4,
         "Path": "Nihility",
         "Skill": 21029,
@@ -5068,7 +5068,7 @@ var _weapon = [
     },
     {
         "_id": 21028,
-        "Name": "{RUBY_B#あたた}暖{RUBY_E#}かい{RUBY_B#よる}夜{RUBY_E#}は{RUBY_B#なが}長{RUBY_E#}くない",
+        "Name": "暖かい夜は長くない",
         "Rarity": 4,
         "Path": "Abundance",
         "Skill": 21028,
@@ -5085,7 +5085,7 @@ var _weapon = [
     },
     {
         "_id": 21027,
-        "Name": "{RUBY_B#ちょうしょく}朝食{RUBY_E#}の{RUBY_B#ぎしきかん}儀式感{RUBY_E#}",
+        "Name": "朝食の儀式感",
         "Rarity": 4,
         "Path": "Erudition",
         "Skill": 21027,
@@ -5102,7 +5102,7 @@ var _weapon = [
     },
     {
         "_id": 21026,
-        "Name": "ワン！{RUBY_B#さんぽ}散歩{RUBY_E#}の{RUBY_B#じかん}時間{RUBY_E#}！",
+        "Name": "ワン！散歩の時間！",
         "Rarity": 4,
         "Path": "Destruction",
         "Skill": 21026,
@@ -5119,7 +5119,7 @@ var _weapon = [
     },
     {
         "_id": 21025,
-        "Name": "{RUBY_B#かこ}過去{RUBY_E#}と{RUBY_B#みらい}未来{RUBY_E#}",
+        "Name": "過去と未来",
         "Rarity": 4,
         "Path": "Harmony",
         "Skill": 21025,
@@ -5136,7 +5136,7 @@ var _weapon = [
     },
     {
         "_id": 21024,
-        "Name": "{RUBY_B#しゅんすい}春水{RUBY_E#}に{RUBY_B#しょせい}初生{RUBY_E#}する",
+        "Name": "春水に初生する",
         "Rarity": 4,
         "Path": "Hunt",
         "Skill": 21024,
@@ -5153,7 +5153,7 @@ var _weapon = [
     },
     {
         "_id": 21023,
-        "Name": "{RUBY_B#われ}我{RUBY_E#}ら{RUBY_B#ちえん}地炎{RUBY_E#}",
+        "Name": "我ら地炎",
         "Rarity": 4,
         "Path": "Preservation",
         "Skill": 21023,
@@ -5187,7 +5187,7 @@ var _weapon = [
     },
     {
         "_id": 21021,
-        "Name": "{RUBY_B#とうかこうかん}等価交換{RUBY_E#}",
+        "Name": "等価交換",
         "Rarity": 4,
         "Path": "Abundance",
         "Skill": 21021,
@@ -5204,7 +5204,7 @@ var _weapon = [
     },
     {
         "_id": 21020,
-        "Name": "{RUBY_B#てんさい}天才{RUBY_E#}たちの{RUBY_B#きゅうそく}休息{RUBY_E#}",
+        "Name": "天才たちの休息",
         "Rarity": 4,
         "Path": "Erudition",
         "Skill": 21020,
@@ -5221,7 +5221,7 @@ var _weapon = [
     },
     {
         "_id": 21019,
-        "Name": "{RUBY_B#あおぞら}青空{RUBY_E#}の{RUBY_B#した}下{RUBY_E#}で",
+        "Name": "青空の下で",
         "Rarity": 4,
         "Path": "Destruction",
         "Skill": 21019,
@@ -5272,7 +5272,7 @@ var _weapon = [
     },
     {
         "_id": 21016,
-        "Name": "{RUBY_B#せいかんいちば}星間市場{RUBY_E#}のトレンド",
+        "Name": "星間市場のトレンド",
         "Rarity": 4,
         "Path": "Preservation",
         "Skill": 21016,
@@ -5289,7 +5289,7 @@ var _weapon = [
     },
     {
         "_id": 21015,
-        "Name": "{RUBY_B#けつい}決意{RUBY_E#}は{RUBY_B#あせ}汗{RUBY_E#}のように{RUBY_B#かがや}輝{RUBY_E#}く",
+        "Name": "決意は汗のように輝く",
         "Rarity": 4,
         "Path": "Nihility",
         "Skill": 21015,
@@ -5306,7 +5306,7 @@ var _weapon = [
     },
     {
         "_id": 21014,
-        "Name": "{RUBY_B#いま}今{RUBY_E#}が{RUBY_B#ちょうど}丁度{RUBY_E#}",
+        "Name": "今が丁度",
         "Rarity": 4,
         "Path": "Abundance",
         "Skill": 21014,
@@ -5323,7 +5323,7 @@ var _weapon = [
     },
     {
         "_id": 21013,
-        "Name": "この{RUBY_B#せかい}世界{RUBY_E#}に{RUBY_B#けんそう}喧噪{RUBY_E#}を",
+        "Name": "この世界に喧噪を",
         "Rarity": 4,
         "Path": "Erudition",
         "Skill": 21013,
@@ -5340,7 +5340,7 @@ var _weapon = [
     },
     {
         "_id": 21012,
-        "Name": "{RUBY_B#ひみつ}秘密{RUBY_E#}の{RUBY_B#ちか}誓{RUBY_E#}い",
+        "Name": "秘密の誓い",
         "Rarity": 4,
         "Path": "Destruction",
         "Skill": 21012,
@@ -5357,7 +5357,7 @@ var _weapon = [
     },
     {
         "_id": 21011,
-        "Name": "{RUBY_B#わくせい}惑星{RUBY_E#}との{RUBY_B#であ}出会{RUBY_E#}い",
+        "Name": "惑星との出会い",
         "Rarity": 4,
         "Path": "Harmony",
         "Skill": 21011,
@@ -5374,7 +5374,7 @@ var _weapon = [
     },
     {
         "_id": 21010,
-        "Name": "{RUBY_B#ろんけん}論剣{RUBY_E#}",
+        "Name": "論剣",
         "Rarity": 4,
         "Path": "Hunt",
         "Skill": 21010,
@@ -5391,7 +5391,7 @@ var _weapon = [
     },
     {
         "_id": 21009,
-        "Name": "ランドゥーの{RUBY_B#せんたく}選択{RUBY_E#}",
+        "Name": "ランドゥーの選択",
         "Rarity": 4,
         "Path": "Preservation",
         "Skill": 21009,
@@ -5408,7 +5408,7 @@ var _weapon = [
     },
     {
         "_id": 21008,
-        "Name": "{RUBY_B#えもの}獲物{RUBY_E#}の{RUBY_B#しせん}視線{RUBY_E#}",
+        "Name": "獲物の視線",
         "Rarity": 4,
         "Path": "Nihility",
         "Skill": 21008,
@@ -5425,7 +5425,7 @@ var _weapon = [
     },
     {
         "_id": 21007,
-        "Name": "{RUBY_B#おな}同{RUBY_E#}じ{RUBY_B#きも}気持{RUBY_E#}ち",
+        "Name": "同じ気持ち",
         "Rarity": 4,
         "Path": "Abundance",
         "Skill": 21007,
@@ -5442,7 +5442,7 @@ var _weapon = [
     },
     {
         "_id": 21006,
-        "Name": "「{RUBY_B#わたし}私{RUBY_E#}」の{RUBY_B#たんじょう}誕生{RUBY_E#}",
+        "Name": "「私」の誕生",
         "Rarity": 4,
         "Path": "Erudition",
         "Skill": 21006,
@@ -5459,7 +5459,7 @@ var _weapon = [
     },
     {
         "_id": 21005,
-        "Name": "モグラ{RUBY_B#とう}党{RUBY_E#}へようこそ",
+        "Name": "モグラ党へようこそ",
         "Rarity": 4,
         "Path": "Destruction",
         "Skill": 21005,
@@ -5476,7 +5476,7 @@ var _weapon = [
     },
     {
         "_id": 21004,
-        "Name": "{RUBY_B#きおく}記憶{RUBY_E#}の{RUBY_B#なか}中{RUBY_E#}の{RUBY_B#すがた}姿{RUBY_E#}",
+        "Name": "記憶の中の姿",
         "Rarity": 4,
         "Path": "Harmony",
         "Skill": 21004,
@@ -5493,7 +5493,7 @@ var _weapon = [
     },
     {
         "_id": 21003,
-        "Name": "{RUBY_B#ちんもく}沈黙{RUBY_E#}のみ",
+        "Name": "沈黙のみ",
         "Rarity": 4,
         "Path": "Hunt",
         "Skill": 21003,
@@ -5510,7 +5510,7 @@ var _weapon = [
     },
     {
         "_id": 21002,
-        "Name": "{RUBY_B#よせい}余生{RUBY_E#}の{RUBY_B#しょにち}初日{RUBY_E#}",
+        "Name": "余生の初日",
         "Rarity": 4,
         "Path": "Preservation",
         "Skill": 21002,
@@ -5527,7 +5527,7 @@ var _weapon = [
     },
     {
         "_id": 21001,
-        "Name": "おやすみなさいと{RUBY_B#ねがお}寝顔{RUBY_E#}",
+        "Name": "おやすみなさいと寝顔",
         "Rarity": 4,
         "Path": "Nihility",
         "Skill": 21001,
@@ -5544,7 +5544,7 @@ var _weapon = [
     },
     {
         "_id": 21000,
-        "Name": "{RUBY_B#しゅじゅつご}手術後{RUBY_E#}の{RUBY_B#かいわ}会話{RUBY_E#}",
+        "Name": "手術後の会話",
         "Rarity": 4,
         "Path": "Abundance",
         "Skill": 21000,
@@ -5561,7 +5561,7 @@ var _weapon = [
     },
     {
         "_id": 20020,
-        "Name": "{RUBY_B#けんしき}見識{RUBY_E#}",
+        "Name": "見識",
         "Rarity": 3,
         "Path": "Erudition",
         "Skill": 20020,
@@ -5578,7 +5578,7 @@ var _weapon = [
     },
     {
         "_id": 20019,
-        "Name": "{RUBY_B#どうちょう}同調{RUBY_E#}",
+        "Name": "同調",
         "Rarity": 3,
         "Path": "Harmony",
         "Skill": 20019,
@@ -5595,7 +5595,7 @@ var _weapon = [
     },
     {
         "_id": 20018,
-        "Name": "{RUBY_B#とくえい}匿影{RUBY_E#}",
+        "Name": "匿影",
         "Rarity": 3,
         "Path": "Nihility",
         "Skill": 20018,
@@ -5612,7 +5612,7 @@ var _weapon = [
     },
     {
         "_id": 20017,
-        "Name": "{RUBY_B#しんてんち}新天地{RUBY_E#}",
+        "Name": "新天地",
         "Rarity": 3,
         "Path": "Preservation",
         "Skill": 20017,
@@ -5629,7 +5629,7 @@ var _weapon = [
     },
     {
         "_id": 20016,
-        "Name": "{RUBY_B#くぼつ}倶歿{RUBY_E#}",
+        "Name": "倶歿",
         "Rarity": 3,
         "Path": "Destruction",
         "Skill": 20016,
@@ -5646,7 +5646,7 @@ var _weapon = [
     },
     {
         "_id": 20015,
-        "Name": "{RUBY_B#はんしょく}蕃殖{RUBY_E#}",
+        "Name": "蕃殖",
         "Rarity": 3,
         "Path": "Abundance",
         "Skill": 20015,
@@ -5663,7 +5663,7 @@ var _weapon = [
     },
     {
         "_id": 20014,
-        "Name": "{RUBY_B#そうこう}相抗{RUBY_E#}",
+        "Name": "相抗",
         "Rarity": 3,
         "Path": "Hunt",
         "Skill": 20014,
@@ -5680,7 +5680,7 @@ var _weapon = [
     },
     {
         "_id": 20013,
-        "Name": "{RUBY_B#れいけん}霊鍵{RUBY_E#}",
+        "Name": "霊鍵",
         "Rarity": 3,
         "Path": "Erudition",
         "Skill": 20013,
@@ -5697,7 +5697,7 @@ var _weapon = [
     },
     {
         "_id": 20012,
-        "Name": "{RUBY_B#りんけい}輪契{RUBY_E#}",
+        "Name": "輪契",
         "Rarity": 3,
         "Path": "Harmony",
         "Skill": 20012,
@@ -5714,7 +5714,7 @@ var _weapon = [
     },
     {
         "_id": 20011,
-        "Name": "{RUBY_B#えんかん}淵環{RUBY_E#}",
+        "Name": "淵環",
         "Rarity": 3,
         "Path": "Nihility",
         "Skill": 20011,
@@ -5731,7 +5731,7 @@ var _weapon = [
     },
     {
         "_id": 20010,
-        "Name": "{RUBY_B#ぼうえい}防衛{RUBY_E#}",
+        "Name": "防衛",
         "Rarity": 3,
         "Path": "Preservation",
         "Skill": 20010,
@@ -5748,7 +5748,7 @@ var _weapon = [
     },
     {
         "_id": 20009,
-        "Name": "{RUBY_B#らくかい}楽壊{RUBY_E#}",
+        "Name": "楽壊",
         "Rarity": 3,
         "Path": "Destruction",
         "Skill": 20009,
@@ -5765,7 +5765,7 @@ var _weapon = [
     },
     {
         "_id": 20008,
-        "Name": "{RUBY_B#かか}嘉果{RUBY_E#}",
+        "Name": "嘉果",
         "Rarity": 3,
         "Path": "Abundance",
         "Skill": 20008,
@@ -5782,7 +5782,7 @@ var _weapon = [
     },
     {
         "_id": 20007,
-        "Name": "{RUBY_B#りげん}離弦{RUBY_E#}",
+        "Name": "離弦",
         "Rarity": 3,
         "Path": "Hunt",
         "Skill": 20007,
@@ -5816,7 +5816,7 @@ var _weapon = [
     },
     {
         "_id": 20005,
-        "Name": "{RUBY_B#せいしょう}斉頌{RUBY_E#}",
+        "Name": "斉頌",
         "Rarity": 3,
         "Path": "Harmony",
         "Skill": 20005,
@@ -5833,7 +5833,7 @@ var _weapon = [
     },
     {
         "_id": 20004,
-        "Name": "{RUBY_B#ゆうすい}幽邃{RUBY_E#}",
+        "Name": "幽邃",
         "Rarity": 3,
         "Path": "Nihility",
         "Skill": 20004,
@@ -5850,7 +5850,7 @@ var _weapon = [
     },
     {
         "_id": 20003,
-        "Name": "{RUBY_B#こはく}琥珀{RUBY_E#}",
+        "Name": "琥珀",
         "Rarity": 3,
         "Path": "Preservation",
         "Skill": 20003,
@@ -5867,7 +5867,7 @@ var _weapon = [
     },
     {
         "_id": 20002,
-        "Name": "{RUBY_B#てんけい}天傾{RUBY_E#}",
+        "Name": "天傾",
         "Rarity": 3,
         "Path": "Destruction",
         "Skill": 20002,
@@ -5884,7 +5884,7 @@ var _weapon = [
     },
     {
         "_id": 20001,
-        "Name": "{RUBY_B#ぶつじょう}物穣{RUBY_E#}",
+        "Name": "物穣",
         "Rarity": 3,
         "Path": "Abundance",
         "Skill": 20001,
@@ -5901,7 +5901,7 @@ var _weapon = [
     },
     {
         "_id": 20000,
-        "Name": "{RUBY_B#や}矢{RUBY_E#}じり",
+        "Name": "矢じり",
         "Rarity": 3,
         "Path": "Hunt",
         "Skill": 20000,
@@ -5921,7 +5921,7 @@ var _weapon = [
 var _relic = [
     {
         "_id": 314,
-        "Name": "{RUBY_B#けんせ}顕世{RUBY_E#}の{RUBY_B#いずも}出雲{RUBY_E#}と{RUBY_B#たかま}高天{RUBY_E#}の{RUBY_B#しんこく}神国{RUBY_E#}",
+        "Name": "顕世の出雲と高天の神国",
         "Icon": "71031.png",
         "Skills": [
             "装備キャラの攻撃力+ <b>12.0%</b> 。戦闘に入る時、装備キャラと同じ運命のキャラが他に存在する場合、装備キャラの会心率+ <b>12.0%</b> 。"
@@ -5929,7 +5929,7 @@ var _relic = [
     },
     {
         "_id": 313,
-        "Name": "{RUBY_B#こうりょう}荒涼{RUBY_E#}の{RUBY_B#わくせい}惑星{RUBY_E#}ツガンニヤ",
+        "Name": "荒涼の惑星ツガンニヤ",
         "Icon": "71030.png",
         "Skills": [
             "装備キャラの会心率+ <b>4.0%</b> 。敵が倒された時、装備キャラの会心ダメージ+ <b>4.0%</b> 、最大で <b>10.0</b> 回累積できる。"

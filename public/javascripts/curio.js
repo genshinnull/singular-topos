@@ -23,7 +23,7 @@ $(function () {
     ]);
 
     $('body').on('click', '._menu_', function () {
-        popLinks(lang3)
+        popLinks(lang)
     })
 
     var ml = 0
