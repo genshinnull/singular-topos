@@ -711,7 +711,7 @@ $(function () {
                                         return pre
                                     } else {
                                         skill.EE.forEach(function (u) {
-                                            pre += '<p style="height:0.7em;width:100%;margin:0;"> </p><br><b><color style="color:#f29e38;">' + _ee[u].N + '</color></b><br>' + _ee[u].D
+                                            pre += '<p style="height:0.7em;width:100%;margin:0;"> </p><b><color style="color:#f29e38;">' + _ee[u].N + '</color></b><br>' + _ee[u].D
                                         })
                                         return pre
                                     }
