@@ -3897,9 +3897,10 @@ var _changelog = [
         "Ver": "2.2v2",
         "Logs": [
             {
-                "Name": "Characters Lightcones",
+                "Name": "Boothill",
+                "Color": "Phys",
                 "Notes": [
-                    "No changes."
+                    "Overworld shoot distance @40m → 15m#<br>Compare: March 7th 14.4m, Bronya 14m, Qingque 12m."
                 ]
             },
             {
