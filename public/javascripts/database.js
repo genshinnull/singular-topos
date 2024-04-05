@@ -67,6 +67,13 @@ $(function () {
                 div: [{
                     p: '+',
                     class: 'showtop',
+                    style: {
+                        color: '#ff0000',
+                        'font-size': '50px',
+                        'font-weight': 'bold',
+                        'margin-top': '-32px',
+                        'margin-bottom': '0px'
+                    }
                 }, {
                     section: function (d) {
                         $(d.container).render({

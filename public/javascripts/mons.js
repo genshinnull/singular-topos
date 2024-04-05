@@ -79,10 +79,11 @@ $(function () {
                         p: '+',
                         style: {
                             'font-weight': 'bold',
-                            'font-size': '28px',
+                            'font-size': '50px',
                             'text-align': 'center',
-                            margin: '10px auto -10px',
-                            cursor: 'pointer'
+                            margin: '-8px auto -20px',
+                            cursor: 'pointer',
+                            color: '#ff0000'
                         },
                         class: 'toggle'
                     },

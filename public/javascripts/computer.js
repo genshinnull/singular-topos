@@ -47,6 +47,13 @@ $(function () {
             template: {
                 p: '+',
                 class: 'showtop',
+                style: {
+                    color: '#ff0000',
+                    'font-size': '45px',
+                    'font-weight': 'bold',
+                    'margin-top': '-26px',
+                    'margin-bottom': '0px'
+                }
             },
         })
         $('.kingdom').render({

@@ -293,8 +293,10 @@ schedule.active{
 }
 
 closeicon {
-    font-size: 20px;
+    font-size: 28px;
+    font-weight: bold;
 }
+
 
 @media screen and (min-width: 600px) and (max-width: 800px) {
     h3 .lang {
