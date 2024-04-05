@@ -9913,7 +9913,10 @@ var _monsterskill = {
         "Key": "Skill02",
         "Name": "All Is Calm",
         "Desc": "높은 확률로 단일 아군을 [이상한 꿈] 상태에 빠트린다",
-        "SP": 10.0
+        "SP": 10.0,
+        "EE": [
+            23025011
+        ]
     },
     "300304003": {
         "Key": "Skill03",
@@ -9933,7 +9936,10 @@ var _monsterskill = {
         "Name": "Sleep In Heavenly Peace",
         "Desc": "높은 확률로 모든 아군을 [이상한 꿈] 상태에 빠트린다",
         "SP": 15.0,
-        "Threat": true
+        "Threat": true,
+        "EE": [
+            23025011
+        ]
     },
     "300304006": {
         "Key": "PassiveSkillInitiate",
@@ -10524,7 +10530,10 @@ var _monsterskill = {
         "Key": "Skill02",
         "Name": "All Is Calm",
         "Desc": "높은 확률로 단일 아군을 [이상한 꿈] 상태에 빠트린다",
-        "SP": 10.0
+        "SP": 10.0,
+        "EE": [
+            23025011
+        ]
     },
     "300304103": {
         "Key": "Skill03",
@@ -10544,7 +10553,10 @@ var _monsterskill = {
         "Name": "Sleep In Heavenly Peace",
         "Desc": "높은 확률로 모든 아군을 [이상한 꿈] 상태에 빠트린다",
         "SP": 15.0,
-        "Threat": true
+        "Threat": true,
+        "EE": [
+            23025011
+        ]
     },
     "300304106": {
         "Key": "PassiveSkillInitiate",

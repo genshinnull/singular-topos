@@ -9913,7 +9913,10 @@ var _monsterskill = {
         "Key": "Skill02",
         "Name": "万暗中",
         "Desc": "大概率使我方单体陷入【异梦】状态。",
-        "SP": 10.0
+        "SP": 10.0,
+        "EE": [
+            23025011
+        ]
     },
     "300304003": {
         "Key": "Skill03",
@@ -9933,7 +9936,10 @@ var _monsterskill = {
         "Name": "静享天赐安眠",
         "Desc": "大概率使我方全体陷入【异梦】状态。",
         "SP": 15.0,
-        "Threat": true
+        "Threat": true,
+        "EE": [
+            23025011
+        ]
     },
     "300304006": {
         "Key": "PassiveSkillInitiate",
@@ -10524,7 +10530,10 @@ var _monsterskill = {
         "Key": "Skill02",
         "Name": "万暗中",
         "Desc": "大概率使我方单体陷入【异梦】状态。",
-        "SP": 10.0
+        "SP": 10.0,
+        "EE": [
+            23025011
+        ]
     },
     "300304103": {
         "Key": "Skill03",
@@ -10544,7 +10553,10 @@ var _monsterskill = {
         "Name": "静享天赐安眠",
         "Desc": "大概率使我方全体陷入【异梦】状态。",
         "SP": 15.0,
-        "Threat": true
+        "Threat": true,
+        "EE": [
+            23025011
+        ]
     },
     "300304106": {
         "Key": "PassiveSkillInitiate",
