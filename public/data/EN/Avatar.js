@@ -3900,7 +3900,7 @@ var _changelog = [
                 "Name": "Boothill",
                 "Color": "Phys",
                 "Notes": [
-                    "Overworld shoot distance @40m → 15m#<br>Compare: March 7th 14.4m, Bronya 14m, Qingque 12m."
+                    "Overworld shoot distance @40m → 15m#<br>Reference: March 7th 14.4m, Bronya 14m, Qingque 12m."
                 ]
             },
             {
