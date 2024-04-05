@@ -240,7 +240,7 @@ var _avatar = [
     },
     {
         "_id": 1301,
-        "Ver": "2.1v4",
+        "Ver": "2.1",
         "Name": "Gallagher",
         "Desc": "A security officer of the Bloodhound Family at Penacony. He is always courteous toward visiting guests but keeps his vigilance about him. He seems to carry a weight of a complicated past, yet he never voluntarily divulges any details.",
         "Rarity": 4,
@@ -297,7 +297,7 @@ var _avatar = [
     },
     {
         "_id": 1304,
-        "Ver": "2.1v4",
+        "Ver": "2.1",
         "Name": "Aventurine",
         "Desc": "A high-ranking executive of the IPC's Strategic Investment Department.<br>A risk-taker, his constant smile makes it difficult for people to discern his true feelings.",
         "Rarity": 5,
@@ -353,7 +353,7 @@ var _avatar = [
     },
     {
         "_id": 1308,
-        "Ver": "2.1v4",
+        "Ver": "2.1",
         "Name": "Acheron",
         "Desc": "A drifter claiming to be a Galaxy Ranger. Her true name is unknown.<br>She walks the cosmos alone, carrying with her a long sword.",
         "Rarity": 5,
