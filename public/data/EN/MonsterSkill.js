@@ -11356,11 +11356,11 @@ var _ee = {
         "D": "Cannot take action. Regenerate a minor amount of HP and Energy every turn. When attacked, greatly increases the amount of DMG received, then dispels the Alien Dream state."
     },
     "23003052": {
-        "N": "",
-        "D": ""
+        "N": "Carousal of Revelry",
+        "D": "Takes Lightning DMG at the start of each turn for a certain number of turns."
     },
     "23003051": {
-        "N": "",
-        "D": ""
+        "N": "Carousal of Wantonness",
+        "D": "Takes Wind DMG at the beginning of each turn for a certain number of turns."
     }
 }

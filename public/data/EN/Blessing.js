@@ -4231,11 +4231,11 @@ var _blessingextra = {
         "Desc": "Freeze, Entanglement, Imprisonment, Dominated, Outrage, Strong Reverberation, and Alien Dream"
     },
     "23003051": {
-        "Name": "",
-        "Desc": ""
+        "Name": "Carousal of Wantonness",
+        "Desc": "Takes Wind DMG at the beginning of each turn for a certain number of turns."
     },
     "23003052": {
-        "Name": "",
-        "Desc": ""
+        "Name": "Carousal of Revelry",
+        "Desc": "Takes Lightning DMG at the start of each turn for a certain number of turns."
     }
 }
