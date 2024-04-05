@@ -451,7 +451,9 @@ var debufflist = [
         "ID": "CTRL",
         "Name": {
             "CH": "控制",
-            "EN": "Control"
+            "EN": "Control",
+            "JP": "行動制限",
+            "KR": "제어"
         },
         "Icon": 'Icon1307Dot_B'
     },
@@ -459,7 +461,9 @@ var debufflist = [
         "ID": "Frozen",
         "Name": {
             "CH": "冻结",
-            "EN": "Frozen"
+            "EN": "Frozen",
+            "JP": "凍結",
+            "KR": "빙결"
         },
         "Icon": 'IconDotFrozen_B'
     },
@@ -467,7 +471,9 @@ var debufflist = [
         "ID": "Entangle",
         "Name": {
             "CH": "纠缠",
-            "EN": "Entanglement"
+            "EN": "Entanglement",
+            "JP": "もつれ",
+            "KR": "얽힘"
         },
         "Icon": 'IconDotTangle_B'
     },
@@ -475,7 +481,9 @@ var debufflist = [
         "ID": "Confine",
         "Name": {
             "CH": "禁锢",
-            "EN": "Imprisonment"
+            "EN": "Imprisonment",
+            "JP": "禁錮",
+            "KR": "속박"
         },
         "Icon": 'IconDotCage_B'
     },
@@ -483,7 +491,9 @@ var debufflist = [
         "ID": "Burn",
         "Name": {
             "CH": "灼烧",
-            "EN": "Burn"
+            "EN": "Burn",
+            "JP": "燃焼",
+            "KR": "연소"
         },
         "Icon": 'IconDotBurn_B'
     },
@@ -491,7 +501,9 @@ var debufflist = [
         "ID": "Shock",
         "Name": {
             "CH": "触电",
-            "EN": "Shock"
+            "EN": "Shock",
+            "JP": "感電",
+            "KR": "감전"
         },
         "Icon": 'IconDotElectric_B'
     },
@@ -499,7 +511,9 @@ var debufflist = [
         "ID": "Wind",
         "Name": {
             "CH": "风化",
-            "EN": "Wind Shear"
+            "EN": "Wind Shear",
+            "JP": "風化",
+            "KR": "풍화"
         },
         "Icon": 'IconDotPoison_B'
     }

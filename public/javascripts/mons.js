@@ -481,7 +481,7 @@ $(function () {
                                                                 class: 'statpageicon'
                                                             },
                                                             {
-                                                                span: e.Name[lang]
+                                                                span: e.Name[lang3]
                                                             },
                                                             {
                                                                 span: res,
