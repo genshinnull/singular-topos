@@ -9495,6 +9495,7 @@ var _monsterskill = {
         "Desc": "Makes a single target have a high chance of entering Alien Dream.",
         "SP": 0,
         "EE": [
+            23025011,
             23025011
         ]
     },
@@ -11116,6 +11117,7 @@ var _monsterskill = {
         "SP": 0,
         "Threat": true,
         "EE": [
+            23025011,
             23003051,
             23003052
         ]
