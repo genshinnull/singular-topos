@@ -26,7 +26,7 @@ var lang = lang2
 if (lang == "RU") lang = "EN"
 
 if (lang2 == "RU") lang2 = "EN"
-if ((lang3 != "CH") || (lang3 != "EN") || (lang3 != "JP") || (lang3 != "KR")) lang3 = "EN"
+if ((lang3 != "CH") && (lang3 != "EN") && (lang3 != "JP") && (lang3 != "KR")) lang3 = "EN"
 
 // lang3 = actual language
 // lang2 = if not CH EN RU then set to EN
