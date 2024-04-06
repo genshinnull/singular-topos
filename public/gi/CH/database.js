@@ -5632,6 +5632,26 @@ var _Monsters = {
         "HPCurve": 2,
         "Name": "深海龙蜥幼体 · 吞雷"
     },
+    "60512": {
+        "Color": "Water",
+        "_id": 60512,
+        "Icon": [
+            "pbv"
+        ],
+        "HP": 27,
+        "HPCurve": 2,
+        "Name": "西尼阿斯"
+    },
+    "60513": {
+        "Color": "Water",
+        "_id": 60513,
+        "Icon": [
+            "pbv"
+        ],
+        "HP": 5.4,
+        "HPCurve": 2,
+        "Name": "西尼阿斯"
+    },
     "60601": {
         "Color": "Elec",
         "_id": 60601,

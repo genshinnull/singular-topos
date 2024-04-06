@@ -5632,6 +5632,26 @@ var _Monsters = {
         "HPCurve": 2,
         "Name": "Bolteater Bathysmal Vishap Hatchling"
     },
+    "60512": {
+        "Color": "Water",
+        "_id": 60512,
+        "Icon": [
+            "pbv"
+        ],
+        "HP": 27,
+        "HPCurve": 2,
+        "Name": "Cinius"
+    },
+    "60513": {
+        "Color": "Water",
+        "_id": 60513,
+        "Icon": [
+            "pbv"
+        ],
+        "HP": 5.4,
+        "HPCurve": 2,
+        "Name": "Cinius"
+    },
     "60601": {
         "Color": "Elec",
         "_id": 60601,

@@ -910,6 +910,13 @@ var _Kingdoms = [
                 ]
             },
             {
+                "ID": 11046,
+                "Name": "4.6",
+                "Monsters": [
+                    60512
+                ]
+            },
+            {
                 "ID": 11006,
                 "Name": "深渊",
                 "Monsters": [
@@ -919,7 +926,8 @@ var _Kingdoms = [
                     30605,
                     30606,
                     60410,
-                    60411
+                    60411,
+                    60513
                 ]
             },
             {
@@ -1399,6 +1407,9 @@ var _RESStateDescTextConfig = {
     },
     "GA": {
         "Text": "岩护甲"
+    },
+    "HA": {
+        "Text": "水护甲"
     }
 }
 
@@ -14428,6 +14439,78 @@ var _Monsters = {
         "Csx": [
             "ECMysticalBeasts/深海龙蜥·吞雷"
         ]
+    },
+    "60512": {
+        "_id": 60512,
+        "KingdomID": 6,
+        "ClassID": 11046,
+        "Name": "西尼阿斯",
+        "Title": [
+            "地方传奇 · 深海龙蜥 · 原种"
+        ],
+        "Desc": "入战 30s 后，会生成<b> 16U 水元素护甲</b>，使全部抗性提升 40% ，并在自身周围召唤大型吸能场。破除护甲后移除抗性提升和吸能场\n场内的角色每 0.5s <color style='color:#cc0000'>流失 10 点元素能量</color>。若元素能量不足，则<color style='color:#cc0000'>扣除等同于 10% 生命值上限 + 100 的生命值</color>。",
+        "Color": "Water",
+        "HP": 27,
+        "HPCurve": 2,
+        "ATK": 9,
+        "ATKCurve": 4,
+        "RESBase": {
+            "Phys": 0.3,
+            "Water": 0.7
+        },
+        "RESState": [
+            {
+                "State": "HA",
+                "All": 0.4
+            }
+        ],
+        "Ball": {
+            "Type": 2,
+            "Point": 2,
+            "Drop": "1114"
+        },
+        "Icon": [
+            "pbv"
+        ],
+        "Grade": 3,
+        "Weight": 150,
+        "EndureTemplateID": 150
+    },
+    "60513": {
+        "_id": 60513,
+        "KingdomID": 6,
+        "ClassID": 11006,
+        "Name": "西尼阿斯",
+        "Title": [
+            "地方传奇 · 深海龙蜥 · 原种"
+        ],
+        "Desc": "入战 30s 后，会生成<b> 16U 水元素护甲</b>，使全部抗性提升 40% ，并在自身周围召唤大型吸能场。破除护甲后移除抗性提升和吸能场\n场内的角色每 0.5s <color style='color:#cc0000'>流失 10 点元素能量</color>。若元素能量不足，则<color style='color:#cc0000'>扣除等同于 10% 生命值上限 + 100 的生命值</color>。",
+        "Color": "Water",
+        "HP": 5.4,
+        "HPCurve": 2,
+        "ATK": 7,
+        "ATKCurve": 4,
+        "RESBase": {
+            "Phys": 0.3,
+            "Water": 0.7
+        },
+        "RESState": [
+            {
+                "State": "HA",
+                "All": 0.4
+            }
+        ],
+        "Ball": {
+            "Type": 2,
+            "Point": 2,
+            "Drop": "1114"
+        },
+        "Icon": [
+            "pbv"
+        ],
+        "Grade": 3,
+        "Weight": 150,
+        "EndureTemplateID": 150
     },
     "60601": {
         "_id": 60601,

@@ -910,6 +910,13 @@ var _Kingdoms = [
                 ]
             },
             {
+                "ID": 11046,
+                "Name": "4.6",
+                "Monsters": [
+                    60512
+                ]
+            },
+            {
                 "ID": 11006,
                 "Name": "Бездна",
                 "Monsters": [
@@ -919,7 +926,8 @@ var _Kingdoms = [
                     30605,
                     30606,
                     60410,
-                    60411
+                    60411,
+                    60513
                 ]
             },
             {
@@ -1399,6 +1407,9 @@ var _RESStateDescTextConfig = {
     },
     "GA": {
         "Text": "Geo Armor"
+    },
+    "HA": {
+        "Text": "Hydro Armor"
     }
 }
 
@@ -14428,6 +14439,78 @@ var _Monsters = {
         "Csx": [
             "ECMysticalBeasts/深海龙蜥·吞雷"
         ]
+    },
+    "60512": {
+        "_id": 60512,
+        "KingdomID": 6,
+        "ClassID": 11046,
+        "Name": "Cinius",
+        "Title": [
+            "Local Legend: Primordial Bathysmal Vishap"
+        ],
+        "Desc": "After 30s, will generate a <b> 16U Hydro Armor</b>, increasing all RES by 40%, and summons a big Aura Field around itself. When armor is destroyed, will remove RES increase and Aura Field.\nCharacters within the Aura Field will <color style='color:#cc0000'>lose 10 Elemental Energy</color> every 0.5s. If energy is insufficient, will instead <color style='color:#cc0000'>lose HP equal to 10% Max HP + 100</color>.",
+        "Color": "Water",
+        "HP": 27,
+        "HPCurve": 2,
+        "ATK": 9,
+        "ATKCurve": 4,
+        "RESBase": {
+            "Phys": 0.3,
+            "Water": 0.7
+        },
+        "RESState": [
+            {
+                "State": "HA",
+                "All": 0.4
+            }
+        ],
+        "Ball": {
+            "Type": 2,
+            "Point": 2,
+            "Drop": "1114"
+        },
+        "Icon": [
+            "pbv"
+        ],
+        "Grade": 3,
+        "Weight": 150,
+        "EndureTemplateID": 150
+    },
+    "60513": {
+        "_id": 60513,
+        "KingdomID": 6,
+        "ClassID": 11006,
+        "Name": "Cinius",
+        "Title": [
+            "Local Legend: Primordial Bathysmal Vishap"
+        ],
+        "Desc": "After 30s, will generate a <b> 16U Hydro Armor</b>, increasing all RES by 40%, and summons a big Aura Field around itself. When armor is destroyed, will remove RES increase and Aura Field.\nCharacters within the Aura Field will <color style='color:#cc0000'>lose 10 Elemental Energy</color> every 0.5s. If energy is insufficient, will instead <color style='color:#cc0000'>lose HP equal to 10% Max HP + 100</color>.",
+        "Color": "Water",
+        "HP": 5.4,
+        "HPCurve": 2,
+        "ATK": 7,
+        "ATKCurve": 4,
+        "RESBase": {
+            "Phys": 0.3,
+            "Water": 0.7
+        },
+        "RESState": [
+            {
+                "State": "HA",
+                "All": 0.4
+            }
+        ],
+        "Ball": {
+            "Type": 2,
+            "Point": 2,
+            "Drop": "1114"
+        },
+        "Icon": [
+            "pbv"
+        ],
+        "Grade": 3,
+        "Weight": 150,
+        "EndureTemplateID": 150
     },
     "60601": {
         "_id": 60601,
