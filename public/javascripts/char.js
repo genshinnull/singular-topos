@@ -2092,7 +2092,8 @@ $(function () {
                                                     },
                                                     {
                                                         p: '',
-                                                        class: 'weapon_story t_desc'
+                                                        class: 'weapon_story t_desc',
+                                                        when: (window.innerWidth >= 800)
                                                     }
                                                 ]
                                             },
@@ -2229,6 +2230,14 @@ $(function () {
                             style: {
                                 'padding-top': '6px'
                             }
+                        },
+                        {
+                            div: {
+                                p: '',
+                                class: 'weapon_story t_desc'
+                            },
+                            class: 'a_section',
+                            when: (window.innerWidth < 800)
                         },
                     ],
                     class: 'mon_body'
