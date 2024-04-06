@@ -1,11 +1,11 @@
 $(function () {
 
-    if (window.location.hash) window.location.hash = ''
-
     var no_skillicon = []
 
     var imgpre = $('#IMGPRE').val()
     var avid = $('#AVID').val()
+    if (!avid && window.location.hash) avid = window.location.hash.replace('#_', '')
+    if (window.location.hash) window.location.hash = ''
 
     document.title = txt.Title[lang]
 
@@ -944,7 +944,7 @@ $(function () {
             ]
         })
         $('.content_2').show()
-        window.location.hash = '_' + this_avatar.Name
+        window.location.hash = '_' + this_avatar._id
         renderAvatar(cur_avatar_page)
         if (!loaded.includes(this_avatar._id)) {
             let script_computer_a = document.createElement('script')
@@ -2249,7 +2249,7 @@ $(function () {
             ]
         })
         $('.content_2').show()
-        window.location.hash = '_' + this_weapon.Name
+        window.location.hash = '_' + this_weapon._id
         if (!loaded.includes(this_weapon._id)) {
             let script_computer_a = document.createElement('script')
             script_computer_a.src = '/data/' + lang3 + '/Weapon/' + this_weapon._id + '.js'
