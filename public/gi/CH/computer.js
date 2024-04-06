@@ -14442,7 +14442,7 @@ var _Monsters = {
     },
     "60512": {
         "_id": 60512,
-        "KingdomID": 6,
+        "KingdomID": 10,
         "ClassID": 11046,
         "Name": "西尼阿斯",
         "Title": [
@@ -14478,7 +14478,7 @@ var _Monsters = {
     },
     "60513": {
         "_id": 60513,
-        "KingdomID": 6,
+        "KingdomID": 10,
         "ClassID": 11006,
         "Name": "西尼阿斯",
         "Title": [
