@@ -5872,6 +5872,26 @@ var _Monsters = {
         "HPCurve": 2,
         "Name": "Setekh Wenut"
     },
+    "61401": {
+        "Color": "Rock",
+        "_id": 61401,
+        "Icon": [
+            "moxiang1"
+        ],
+        "HP": 8.0,
+        "HPCurve": 2,
+        "Name": "Legatus Golem"
+    },
+    "61402": {
+        "Color": "Rock",
+        "_id": 61402,
+        "Icon": [
+            "moxiang2"
+        ],
+        "HP": 2.0,
+        "HPCurve": 2,
+        "Name": "Praetorian Golem"
+    },
     "61510": {
         "Color": "Water",
         "_id": 61510,

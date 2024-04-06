@@ -5872,6 +5872,26 @@ var _Monsters = {
         "HPCurve": 2,
         "Name": "风蚀沙虫"
     },
+    "61401": {
+        "Color": "Rock",
+        "_id": 61401,
+        "Icon": [
+            "moxiang1"
+        ],
+        "HP": 8.0,
+        "HPCurve": 2,
+        "Name": "魔像督军"
+    },
+    "61402": {
+        "Color": "Rock",
+        "_id": 61402,
+        "Icon": [
+            "moxiang2"
+        ],
+        "HP": 2.0,
+        "HPCurve": 2,
+        "Name": "魔像禁卫"
+    },
     "61510": {
         "Color": "Water",
         "_id": 61510,

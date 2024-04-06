@@ -624,6 +624,14 @@ var _Kingdoms = [
                 ]
             },
             {
+                "ID": 10614,
+                "Name": "Голем",
+                "Monsters": [
+                    61401,
+                    61402
+                ]
+            },
+            {
                 "ID": 10616,
                 "Name": "Фонтмеры",
                 "Monsters": [
@@ -670,6 +678,14 @@ var _Kingdoms = [
                 "Monsters": [
                     91001,
                     91002
+                ]
+            },
+            {
+                "ID": 99992,
+                "Name": "Голем",
+                "Monsters": [
+                    61401,
+                    61402
                 ]
             }
         ]
@@ -1374,6 +1390,15 @@ var _RESStateDescTextConfig = {
     },
     "4661101_Weak": {
         "Text": "Paralyzed"
+    },
+    "GA1": {
+        "Text": "Geo Armor (World)"
+    },
+    "GA2": {
+        "Text": "Geo Armor (Abyss)"
+    },
+    "GA3": {
+        "Text": "Geo Armor"
     }
 }
 
@@ -15769,6 +15794,90 @@ var _Monsters = {
         "Csx": [
             "ECMysticalBeasts/风蚀沙虫"
         ]
+    },
+    "61401": {
+        "_id": 61401,
+        "KingdomID": 6,
+        "ClassID": 10614,
+        "Name": "Legatus Golem",
+        "Title": [
+            "\"Statue of Marble and Brass\"",
+            "Legatus of Legion Athanatoi"
+        ],
+        "Desc": "<color style='color:#cc0000'>Has <b>32U Geo Armor</b>, 4 times the strength of Geo Slimes and 1.6 times the strength of the Local Legend Field Generator.\nWill regenerate the armor 10s after it was destroyed. Every 30s, a Musical Note will appear. Hitting the Note 6 times will destroy it and consume 20% of the Geo Armor.</color>\nA centaur-shaped golem forged of marble and brass. Under the hard stone exterior flows Ichor blood. Towering as one who commands a legion, it is ready to trample any foe that might transgress against its honor.\nThe now sunken civilization believed that war was as music, an art of rhythms to be followed. Therefore, one who marshals a legion must be like a conductor, whose shield and sword are like the strings and bow of a violin, performing a blazing melody like the raging flames upon the merciless battlefield.\n\"War is a necessary evil on the path to all-encompassing peace.\" Thus spake a Harmost, one who once led the golem legions to conquest over the entire high sea.",
+        "Color": "Rock",
+        "HP": 8.0,
+        "HPCurve": 2,
+        "ATK": 9.0,
+        "ATKCurve": 4,
+        "RESBase": {
+            "Phys": -0.7,
+            "Fire": -0.7,
+            "Water": -0.7,
+            "Elec": -0.7,
+            "Ice": -0.7,
+            "Grass": -0.7,
+            "Wind": -0.7,
+            "Rock": -0.7
+        },
+        "RESState": [
+            {
+                "State": "GA1",
+                "All": 1.3
+            },
+            {
+                "State": "GA2",
+                "All": 1.6
+            }
+        ],
+        "Ball": {
+            "Type": 0,
+            "Point": 4,
+            "Drop": "3333"
+        },
+        "Icon": [
+            "moxiang1"
+        ],
+        "Grade": 3,
+        "Weight": 500,
+        "EndureTemplateID": 4000
+    },
+    "61402": {
+        "_id": 61402,
+        "KingdomID": 6,
+        "ClassID": 10614,
+        "Name": "Praetorian Golem",
+        "Title": [
+            "Guardian of the Golden Symphony",
+            "Praetorians of Legion Athanatoi"
+        ],
+        "Desc": "<color style='color:#cc0000'>Has <b>12U Geo Armor</b>, 1.5 times the strength of Geo Slimes and 0.6 times the strength of the Local Legend Field Generator. Will regenerate the armor 8s after it was destroyed.</color>\nA moving statue shaped like a warrior who will swing their sword at all who dare trespass upon the area under their guardianship. It is unclear if it is a soul or magic that powers them.\nThey say that legions of golems once conquered the nations that called the high sea home, and this might have been amongst their number. The great towers and palaces that now sleep beneath the waves once bore witness to the fate of those who stand in the path of the wheel of fate.",
+        "Color": "Rock",
+        "HP": 2.0,
+        "HPCurve": 2,
+        "ATK": 5.0,
+        "ATKCurve": 4,
+        "RESState": [
+            {
+                "State": "GA",
+                "All": 0.5
+            },
+            {
+                "State": "Alert",
+                "All": 2.5
+            }
+        ],
+        "Ball": {
+            "Type": 0,
+            "Point": 4,
+            "Drop": "1113"
+        },
+        "Icon": [
+            "moxiang2"
+        ],
+        "Grade": 3,
+        "Weight": 500,
+        "EndureTemplateID": 4000
     },
     "61510": {
         "_id": 61510,
