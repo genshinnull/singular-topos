@@ -652,7 +652,7 @@ var _Kingdoms = [
     },
     {
         "ID": 11,
-        "Name": "<b>4.6 活动</b>",
+        "Name": "<b>4.6</b>",
         "Classes": [
             {
                 "ID": 99990,
@@ -662,6 +662,14 @@ var _Kingdoms = [
                     4660202,
                     4661101,
                     4661801
+                ]
+            },
+            {
+                "ID": 99991,
+                "Name": "仆人",
+                "Monsters": [
+                    91001,
+                    91002
                 ]
             }
         ]
@@ -812,6 +820,14 @@ var _Kingdoms = [
                     90901,
                     90902,
                     90903
+                ]
+            },
+            {
+                "ID": 10910,
+                "Name": "仆人",
+                "Monsters": [
+                    91001,
+                    91002
                 ]
             }
         ]
@@ -17611,6 +17627,56 @@ var _Monsters = {
             "ECEnemiesOfNote/吞星之鲸·幻影"
         ]
     },
+    "91001": {
+        "_id": 91001,
+        "KingdomID": 9,
+        "ClassID": 10910,
+        "Name": "「仆人」一阶段",
+        "Title": [
+            ""
+        ],
+        "Desc": "仆人的攻击会为命中的角色施加「生命之契」：无效化受到的治疗，持续流失生命值，且受到仆人的伤害变为原本的 250% 。",
+        "Color": "Fire",
+        "HP": 24,
+        "HPCurve": 2,
+        "ATK": 10,
+        "ATKCurve": 4,
+        "RESBase": {
+            "Fire": 0.7
+        },
+        "Icon": [
+            "laopu"
+        ],
+        "Grade": 4,
+        "Weight": 500,
+        "EndureTemplateID": 4000,
+        "MultiPlayerID": 103
+    },
+    "91002": {
+        "_id": 91002,
+        "KingdomID": 9,
+        "ClassID": 10910,
+        "Name": "「仆人」二阶段",
+        "Title": [
+            ""
+        ],
+        "Desc": "仆人的攻击会为命中的角色施加「生命之契」：无效化受到的治疗，持续流失生命值，且受到仆人的伤害变为原本的 250% 。",
+        "Color": "Fire",
+        "HP": 13.5,
+        "HPCurve": 2,
+        "ATK": 14,
+        "ATKCurve": 4,
+        "RESBase": {
+            "Fire": 0.7
+        },
+        "Icon": [
+            "laopu"
+        ],
+        "Grade": 4,
+        "Weight": 500,
+        "EndureTemplateID": 4000,
+        "MultiPlayerID": 103
+    },
     "70350450": {
         "_id": 70350450,
         "KingdomID": 8,
@@ -18197,7 +18263,7 @@ var _Monsters = {
         "_id": 4660501,
         "KingdomID": 11,
         "ClassID": 99990,
-        "Name": "古岩龙蜥 · 溟冬",
+        "Name": "古岩龙蜥 · 凕冬",
         "Title": [
             "圆滚滚肚皮"
         ],
@@ -18205,7 +18271,7 @@ var _Monsters = {
         "Color": "Rock",
         "HP": 68.04,
         "HPCurve": 2,
-        "ATK": 14.928,
+        "ATK": 12.938,
         "ATKCurve": 4,
         "RESBase": {
             "Phys": 0.3,

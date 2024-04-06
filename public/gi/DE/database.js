@@ -6452,6 +6452,26 @@ var _Monsters = {
         "HPCurve": 2,
         "Name": "Eye of the Maelstrom"
     },
+    "91001": {
+        "Color": "Fire",
+        "_id": 91001,
+        "Icon": [
+            "laopu"
+        ],
+        "HP": 24,
+        "HPCurve": 2,
+        "Name": "The Knave: Phase 1"
+    },
+    "91002": {
+        "Color": "Fire",
+        "_id": 91002,
+        "Icon": [
+            "laopu"
+        ],
+        "HP": 13.5,
+        "HPCurve": 2,
+        "Name": "The Knave: Phase 2"
+    },
     "70350450": {
         "_id": 70350450,
         "Icon": [

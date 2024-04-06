@@ -6452,6 +6452,26 @@ var _Monsters = {
         "HPCurve": 2,
         "Name": "吞星之鲸 · 涡眼"
     },
+    "91001": {
+        "Color": "Fire",
+        "_id": 91001,
+        "Icon": [
+            "laopu"
+        ],
+        "HP": 24,
+        "HPCurve": 2,
+        "Name": "「仆人」一阶段"
+    },
+    "91002": {
+        "Color": "Fire",
+        "_id": 91002,
+        "Icon": [
+            "laopu"
+        ],
+        "HP": 13.5,
+        "HPCurve": 2,
+        "Name": "「仆人」二阶段"
+    },
     "70350450": {
         "_id": 70350450,
         "Icon": [
@@ -6691,7 +6711,7 @@ var _Monsters = {
         ],
         "HP": 68.04,
         "HPCurve": 2,
-        "Name": "古岩龙蜥 · 溟冬"
+        "Name": "古岩龙蜥 · 凕冬"
     },
     "4660202": {
         "Color": "Fire",
