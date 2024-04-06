@@ -1397,7 +1397,7 @@ var _RESStateDescTextConfig = {
     "GA2": {
         "Text": "岩护甲（深渊）"
     },
-    "GA3": {
+    "GA": {
         "Text": "岩护甲"
     }
 }

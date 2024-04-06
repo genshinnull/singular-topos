@@ -1397,7 +1397,7 @@ var _RESStateDescTextConfig = {
     "GA2": {
         "Text": "Geo Armor (Abyss)"
     },
-    "GA3": {
+    "GA": {
         "Text": "Geo Armor"
     }
 }
