@@ -14448,7 +14448,7 @@ var _Monsters = {
         "Title": [
             "地方传奇 · 深海龙蜥 · 原种"
         ],
-        "Desc": "入战 30s 后，会生成<b> 16U 水元素护甲</b>，使全部抗性提升 40% ，并在自身周围召唤大型吸能场。破除护甲后移除抗性提升和吸能场\n场内的角色每 0.5s <color style='color:#cc0000'>流失 10 点元素能量</color>。若元素能量不足，则<color style='color:#cc0000'>扣除等同于 10% 生命值上限 + 100 的生命值</color>。",
+        "Desc": "入战 30s 后，会生成<b> 16U 水元素护甲</b>，使全部抗性提升 40% ，并在自身周围召唤大型吸能场。破除护甲后移除抗性提升和吸能场。\n场内的角色每 0.5s <color style='color:#cc0000'>流失 10 点元素能量</color>。若元素能量不足，则<color style='color:#cc0000'>扣除等同于 10% 生命值上限 + 100 的生命值</color>。",
         "Color": "Water",
         "HP": 27,
         "HPCurve": 2,
@@ -14466,7 +14466,7 @@ var _Monsters = {
         ],
         "Ball": {
             "Type": 2,
-            "Point": 2,
+            "Point": 4,
             "Drop": "1114"
         },
         "Icon": [
@@ -14484,7 +14484,7 @@ var _Monsters = {
         "Title": [
             "地方传奇 · 深海龙蜥 · 原种"
         ],
-        "Desc": "入战 30s 后，会生成<b> 16U 水元素护甲</b>，使全部抗性提升 40% ，并在自身周围召唤大型吸能场。破除护甲后移除抗性提升和吸能场\n场内的角色每 0.5s <color style='color:#cc0000'>流失 10 点元素能量</color>。若元素能量不足，则<color style='color:#cc0000'>扣除等同于 10% 生命值上限 + 100 的生命值</color>。",
+        "Desc": "入战 30s 后，会生成<b> 16U 水元素护甲</b>，使全部抗性提升 40% ，并在自身周围召唤大型吸能场。破除护甲后移除抗性提升和吸能场。\n场内的角色每 0.5s <color style='color:#cc0000'>流失 10 点元素能量</color>。若元素能量不足，则<color style='color:#cc0000'>扣除等同于 10% 生命值上限 + 100 的生命值</color>。",
         "Color": "Water",
         "HP": 5.4,
         "HPCurve": 2,
@@ -14502,7 +14502,7 @@ var _Monsters = {
         ],
         "Ball": {
             "Type": 2,
-            "Point": 2,
+            "Point": 4,
             "Drop": "1114"
         },
         "Icon": [

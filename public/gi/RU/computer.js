@@ -14466,7 +14466,7 @@ var _Monsters = {
         ],
         "Ball": {
             "Type": 2,
-            "Point": 2,
+            "Point": 4,
             "Drop": "1114"
         },
         "Icon": [
@@ -14502,7 +14502,7 @@ var _Monsters = {
         ],
         "Ball": {
             "Type": 2,
-            "Point": 2,
+            "Point": 4,
             "Drop": "1114"
         },
         "Icon": [
