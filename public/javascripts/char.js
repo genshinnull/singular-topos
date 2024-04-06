@@ -2233,8 +2233,11 @@ $(function () {
                         },
                         {
                             div: {
-                                p: '',
-                                class: 'weapon_story t_desc'
+                                div: {
+                                    p: '',
+                                    class: 'weapon_story t_desc'
+                                },
+                                class: 'a_section_content'
                             },
                             class: 'a_section',
                             when: (window.innerWidth < 800)
