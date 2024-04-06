@@ -2133,7 +2133,8 @@ $(function () {
                                                         class: 'addprop_'
                                                     },
                                                 ],
-                                                class: 'mon_head'
+                                                class: 'mon_head',
+                                                style: (window.innerWidth < 800) ? { 'margin-top': '-30px' } : {}
                                             },
                                         ],
                                         class: 'weapon_right'
