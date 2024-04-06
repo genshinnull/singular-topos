@@ -10007,7 +10007,7 @@ var _monsterskill = {
     "300401005": {
         "Key": "Skill05",
         "Name": "Dance for the Unity",
-        "Desc": "",
+        "Desc": "Has a high chance of inflicting Carousal of Wantonness or Carousal of Revelry to all targets.<br>Has a high chance of inflicting Alien Dream to all targets, and deals massive Physical DMG to all targets.",
         "P": "2",
         "SP": 0,
         "Threat": true,
