@@ -2,6 +2,8 @@ $(function () {
 
     var no_skillicon = []
 
+    $('h3 .lang').html(`<a class='translate_' href='?lang=CH${window.location.hash}'><b>中文</b></a> | <a class='translate_' href='?lang=EN${window.location.hash}'><b>English</b></a> | <a class='translate_' href='?lang=JP${window.location.hash}'><b>日本語</b></a> | <a class='translate_' href='?lang=KR${window.location.hash}'><b>한국인</b></a>`)
+
     var imgpre = $('#IMGPRE').val()
     var avid = $('#AVID').val()
     if (!avid && window.location.hash) avid = window.location.hash.replace('#_', '')
@@ -14,7 +16,6 @@ $(function () {
 
     $('h3 .title').html(txt.Title[lang] + "<color style='font-size: 28px;'><br><b>" + VER_SR + "</b></color>")
     $('h3 .subtitle').html(txt.Subtitle[lang]);
-    $('h3 .lang').html(txt.Home_Lang)
     $('h3 .lang').hide()
     $('h3 .links').render([
         {
@@ -1479,7 +1480,7 @@ $(function () {
                 }
             }, 200)
         }
-        if (i > 2 && i != 9) {
+        if (i > 2) {
             $('.mon_body').render([
                 {
                     div: {
