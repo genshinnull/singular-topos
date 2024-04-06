@@ -15875,7 +15875,7 @@ var _Monsters = {
         "Icon": [
             "moxiang2"
         ],
-        "Grade": 3,
+        "Grade": 2,
         "Weight": 500,
         "EndureTemplateID": 4000
     },
@@ -17744,7 +17744,7 @@ var _Monsters = {
         "Title": [
             ""
         ],
-        "Desc": "The Knave's attacks will inflict Bond of Life upon hitting a character. The Bond of Life will comsume incoming heal and cause the character to lose HP over time, and take 250% of the original DMG when attacked by The Knave.",
+        "Desc": "The Knave's attacks will inflict Bond of Life upon hitting a character. The Bond of Life will comsume incoming heal and cause the character to lose HP over time. When attacking characters with Bond of Life, will deal 250% of the original DMG.",
         "Color": "Fire",
         "HP": 24,
         "HPCurve": 2,
@@ -17769,7 +17769,7 @@ var _Monsters = {
         "Title": [
             ""
         ],
-        "Desc": "The Knave's attacks will inflict Bond of Life upon hitting a character. The Bond of Life will comsume incoming heal and cause the character to lose HP over time, and take 250% of the original DMG when attacked by The Knave.",
+        "Desc": "The Knave's attacks will inflict Bond of Life upon hitting a character. The Bond of Life will comsume incoming heal and cause the character to lose HP over time. When attacking characters with Bond of Life, will deal 250% of the original DMG.",
         "Color": "Fire",
         "HP": 13.5,
         "HPCurve": 2,
