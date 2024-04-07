@@ -557,6 +557,7 @@ schedule {
     padding: 6px 0;
     z-index: 114514;
     display: none;
+    color: red;
 }
 #back_1 {
     margin-top: -6px;
@@ -564,13 +565,14 @@ schedule {
     margin-bottom: 10px;
     cursor: pointer;
     background-color: white;
+    color: red;
 }
 
 #back_2:hover {
-    color: red
+    color: black;
 }
 #back_1:hover {
-    color: red
+    color: black;
 }
 
 @media screen and (min-width: 500px) and (max-width: 800px) {
