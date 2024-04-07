@@ -181,6 +181,51 @@ var _avatarskill_ = {
                 0.0
             ],
             "Icon": "SkillIcon_1308_Normal"
+        },
+        "Live": {
+            "Name": "삼도의 횡목",
+            "MaxLevel": 9,
+            "Type": "일반 공격",
+            "Tag": "단일 공격",
+            "Desc": "지정된 단일 적에게 아케론 공격력의 @<b>#1[p]</b>#만큼 번개 속성 피해를 가한다",
+            "Params": [
+                [
+                    0.5
+                ],
+                [
+                    0.6
+                ],
+                [
+                    0.7
+                ],
+                [
+                    0.8
+                ],
+                [
+                    0.9
+                ],
+                [
+                    1.0
+                ],
+                [
+                    1.1
+                ],
+                [
+                    1.2
+                ],
+                [
+                    1.3
+                ]
+            ],
+            "BP": 1,
+            "SPAdd": 0,
+            "AttackType": "Normal",
+            "Stance": [
+                1.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_1308_Normal"
         }
     },
     "130802": {
@@ -469,6 +514,99 @@ var _avatarskill_ = {
             "Type": "Skill",
             "Tag": "Blast",
             "Desc": "Gains <b>1042.03</b> point(s) of Slashed Dream. Inflicts <b>1042.03</b> stack(s) of Crimson Knot on a single target enemy, dealing Lightning DMG equal to @<b>104201.0%</b># of Acheron's ATK to this target, as well as Lightning DMG equal to @<b>104202.0%</b># of Acheron's ATK to adjacent targets.",
+            "Params": [
+                [
+                    0.8,
+                    0.3,
+                    1.0
+                ],
+                [
+                    0.88,
+                    0.33,
+                    1.0
+                ],
+                [
+                    0.96,
+                    0.36,
+                    1.0
+                ],
+                [
+                    1.04,
+                    0.39,
+                    1.0
+                ],
+                [
+                    1.12,
+                    0.42,
+                    1.0
+                ],
+                [
+                    1.2,
+                    0.45,
+                    1.0
+                ],
+                [
+                    1.3,
+                    0.4875,
+                    1.0
+                ],
+                [
+                    1.4,
+                    0.525,
+                    1.0
+                ],
+                [
+                    1.5,
+                    0.5625,
+                    1.0
+                ],
+                [
+                    1.6,
+                    0.6,
+                    1.0
+                ],
+                [
+                    1.68,
+                    0.63,
+                    1.0
+                ],
+                [
+                    1.76,
+                    0.66,
+                    1.0
+                ],
+                [
+                    1.84,
+                    0.69,
+                    1.0
+                ],
+                [
+                    1.92,
+                    0.72,
+                    1.0
+                ],
+                [
+                    2.0,
+                    0.75,
+                    1.0
+                ]
+            ],
+            "BP": -1,
+            "SPAdd": 0,
+            "AttackType": "BPSkill",
+            "Stance": [
+                2.0,
+                0.0,
+                1.0
+            ],
+            "Icon": "SkillIcon_1308_BP"
+        },
+        "Live": {
+            "Name": "팔뢰비도",
+            "MaxLevel": 15,
+            "Type": "전투 스킬",
+            "Tag": "확산",
+            "Desc": "[꿈 조각]을 <b>#3[f]</b>pt 획득한다. 지정된 단일 적에게 [아즈사카]를 <b>#3[f]</b>스택 부여하고, 아케론 공격력의 @<b>#1[p]</b>#만큼 번개 속성 피해를 가한다. 동시에 인접한 목표에게 아케론 공격력의 @<b>#2[p]</b>#만큼 번개 속성 피해를 가한다",
             "Params": [
                 [
                     0.8,
@@ -1128,6 +1266,160 @@ var _avatarskill_ = {
                 0.0
             ],
             "Icon": "SkillIcon_1308_Ultra"
+        },
+        "Live": {
+            "Name": "단칼에 끊어낸 붉은 꿈 조각",
+            "MaxLevel": 15,
+            "Type": "필살기",
+            "Tag": "범위 공격",
+            "Desc": "차례대로 [눈물 베기] 3회, [황천의 귀환] 1회를 발동하여 지정된 단일 적에게 최대 아케론 공격력의 @<b>#6[p]</b>#만큼 번개 속성 피해를 가하고, 다른 목표에게 최대 아케론 공격력의 @<b>#7[p]</b>#만큼 번개 속성 피해를 가한다.<br>[눈물 베기]: 지정된 단일 적에게 아케론 공격력의 @<b>#1[p]</b>#만큼 번개 속성 피해를 가하고, 목표의 [아즈사카]를 최대 3스택 소거한다. [아즈사카] 소거 시 즉시 모든 적에게 아케론 공격력의 @<b>#2[p]</b>#만큼 번개 속성 피해를 가하고, [아즈사카]를 1스택 소거할 때마다 이번 피해 배율이 추가로 증가하고, 최대 @<b>#5[p]</b>#까지 증가한다.<br>[황천의 귀환]: 모든 적에게 아케론 공격력의 @<b>#3[p]</b>#만큼 번개 속성 피해를 가하고 모든 [아즈사카]를 해제한다.<br>필살기 발동 중에는 적에게 [아즈사카]를 부여할 수 없다",
+            "Params": [
+                [
+                    0.144,
+                    0.09,
+                    0.72,
+                    9.0,
+                    0.36,
+                    2.232,
+                    1.8
+                ],
+                [
+                    0.1536,
+                    0.096,
+                    0.768,
+                    9.0,
+                    0.384,
+                    2.3808,
+                    1.92
+                ],
+                [
+                    0.1632,
+                    0.102,
+                    0.816,
+                    9.0,
+                    0.408,
+                    2.5296,
+                    2.04
+                ],
+                [
+                    0.1728,
+                    0.108,
+                    0.864,
+                    9.0,
+                    0.432,
+                    2.6784,
+                    2.16
+                ],
+                [
+                    0.1824,
+                    0.114,
+                    0.912,
+                    9.0,
+                    0.456,
+                    2.8272,
+                    2.28
+                ],
+                [
+                    0.192,
+                    0.12,
+                    0.96,
+                    9.0,
+                    0.48,
+                    2.976,
+                    2.4
+                ],
+                [
+                    0.204,
+                    0.1275,
+                    1.02,
+                    9.0,
+                    0.51,
+                    3.162,
+                    2.55
+                ],
+                [
+                    0.216,
+                    0.135,
+                    1.08,
+                    9.0,
+                    0.54,
+                    3.348,
+                    2.7
+                ],
+                [
+                    0.228,
+                    0.1425,
+                    1.14,
+                    9.0,
+                    0.57,
+                    3.534,
+                    2.85
+                ],
+                [
+                    0.24,
+                    0.15,
+                    1.2,
+                    9.0,
+                    0.6,
+                    3.72,
+                    3.0
+                ],
+                [
+                    0.2496,
+                    0.156,
+                    1.248,
+                    9.0,
+                    0.624,
+                    3.8688,
+                    3.12
+                ],
+                [
+                    0.2592,
+                    0.162,
+                    1.296,
+                    9.0,
+                    0.648,
+                    4.0176,
+                    3.24
+                ],
+                [
+                    0.2688,
+                    0.168,
+                    1.344,
+                    9.0,
+                    0.672,
+                    4.1664,
+                    3.36
+                ],
+                [
+                    0.2784,
+                    0.174,
+                    1.392,
+                    9.0,
+                    0.696,
+                    4.3152,
+                    3.48
+                ],
+                [
+                    0.288,
+                    0.18,
+                    1.44,
+                    9.0,
+                    0.72,
+                    4.464,
+                    3.6
+                ]
+            ],
+            "BP": 0,
+            "SPAdd": 0,
+            "SPNeed": 9.0,
+            "AttackType": "Ultra",
+            "Stance": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_1308_Ultra"
         }
     },
     "130804": {
@@ -1368,6 +1660,83 @@ var _avatarskill_ = {
             "Type": "Talent",
             "Tag": "Enhance",
             "Desc": "When Slashed Dream reaches <b>1042.01</b> point(s), the Ultimate can be activated. During the Ultimate, reduces enemies' Toughness regardless of Weakness Types and reduces all enemies' All-Type RES by @<b>104202.0%</b>#, lasting until the end of the Ultimate.<br>When any unit inflicts debuffs on an enemy target while using their ability, Acheron gains 1 point of Slashed Dream and inflicts 1 stack of Crimson Knot on the target. If debuffs are inflicted on multiple targets, then the 1 stack of Crimson Knot will be inflicted on the enemy target with the most Crimson Knot stacks. This effect can only trigger once per every ability usage.<br>After an enemy target exits the field or gets defeated by any unit while Acheron is on the field, their Crimson Knot stacks will be transferred to the enemy target with the most Crimson Knot stacks on the whole field.",
+            "Params": [
+                [
+                    9.0,
+                    0.1
+                ],
+                [
+                    9.0,
+                    0.11
+                ],
+                [
+                    9.0,
+                    0.12
+                ],
+                [
+                    9.0,
+                    0.13
+                ],
+                [
+                    9.0,
+                    0.14
+                ],
+                [
+                    9.0,
+                    0.15
+                ],
+                [
+                    9.0,
+                    0.1625
+                ],
+                [
+                    9.0,
+                    0.175
+                ],
+                [
+                    9.0,
+                    0.1875
+                ],
+                [
+                    9.0,
+                    0.2
+                ],
+                [
+                    9.0,
+                    0.21
+                ],
+                [
+                    9.0,
+                    0.22
+                ],
+                [
+                    9.0,
+                    0.23
+                ],
+                [
+                    9.0,
+                    0.24
+                ],
+                [
+                    9.0,
+                    0.25
+                ]
+            ],
+            "BP": 0,
+            "SPAdd": 0,
+            "Stance": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_1308_Passive"
+        },
+        "Live": {
+            "Name": "비에 젖은 단풍, 끝없는 하늘",
+            "MaxLevel": 15,
+            "Type": "특성",
+            "Tag": "강화",
+            "Desc": "[꿈 조각]이 <b>#1[f]</b>pt에 도달하면 필살기를 활성화할 수 있다. 필살기 발동 중에는 약점 속성을 무시하고 적의 강인성을 소모할 수 있으며, 모든 적의 모든 속성 저항을 @<b>#2[p]</b># 감소시킨다. 해당 효과는 필살기가 종료될 때까지 지속된다.<br>임의의 유닛이 스킬을 발동하는 동안 적을 디버프 효과에 빠트리면 아케론은 [꿈 조각]을 1pt 획득하고 목표에게 [아즈사카]를 1스택 부여한다. 만약 여러 목표를 디버프 효과에 빠트리면, 그중 [아즈사카]가 가장 많은 적에게 [아즈사카]를 1스택 부여한다. 해당 효과는 스킬을 발동할 때마다 최대 1회 발동한다.<br>아케론이 필드에 있을 시 적이 퇴장 혹은 임의의 유닛에게 처치되면 보유한 [아즈사카]는 필드 내 [아즈사카]가 가장 많은 적에게 이전된다",
             "Params": [
                 [
                     9.0,
@@ -1725,6 +2094,99 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Ultimate",
             "Tag": "AoE",
+            "Desc": "",
+            "Params": [
+                [
+                    0.144,
+                    0.09,
+                    0.72
+                ],
+                [
+                    0.1536,
+                    0.096,
+                    0.768
+                ],
+                [
+                    0.1632,
+                    0.102,
+                    0.816
+                ],
+                [
+                    0.1728,
+                    0.108,
+                    0.864
+                ],
+                [
+                    0.1824,
+                    0.114,
+                    0.912
+                ],
+                [
+                    0.192,
+                    0.12,
+                    0.96
+                ],
+                [
+                    0.204,
+                    0.1275,
+                    1.02
+                ],
+                [
+                    0.216,
+                    0.135,
+                    1.08
+                ],
+                [
+                    0.228,
+                    0.1425,
+                    1.14
+                ],
+                [
+                    0.24,
+                    0.15,
+                    1.2
+                ],
+                [
+                    0.2496,
+                    0.156,
+                    1.248
+                ],
+                [
+                    0.2592,
+                    0.162,
+                    1.296
+                ],
+                [
+                    0.2688,
+                    0.168,
+                    1.344
+                ],
+                [
+                    0.2784,
+                    0.174,
+                    1.392
+                ],
+                [
+                    0.288,
+                    0.18,
+                    1.44
+                ]
+            ],
+            "BP": 0,
+            "SPAdd": 0,
+            "AttackType": "Ultra",
+            "Stance": [
+                0.5,
+                0.5,
+                0.0
+            ],
+            "Icon": "SkillIcon_1308_Ultra"
+        },
+        "Live": {
+            "Name": "눈물 베기",
+            "MaxLevel": 15,
+            "Type": "필살기",
+            "Tag": "범위 공격",
             "Desc": "",
             "Params": [
                 [
@@ -2186,6 +2648,99 @@ var _avatarskill_ = {
                 0.0
             ],
             "Icon": "SkillIcon_1308_Ultra"
+        },
+        "Live": {
+            "Name": "눈물 베기",
+            "MaxLevel": 15,
+            "Type": "필살기",
+            "Tag": "범위 공격",
+            "Desc": "",
+            "Params": [
+                [
+                    0.144,
+                    0.09,
+                    0.72
+                ],
+                [
+                    0.1536,
+                    0.096,
+                    0.768
+                ],
+                [
+                    0.1632,
+                    0.102,
+                    0.816
+                ],
+                [
+                    0.1728,
+                    0.108,
+                    0.864
+                ],
+                [
+                    0.1824,
+                    0.114,
+                    0.912
+                ],
+                [
+                    0.192,
+                    0.12,
+                    0.96
+                ],
+                [
+                    0.204,
+                    0.1275,
+                    1.02
+                ],
+                [
+                    0.216,
+                    0.135,
+                    1.08
+                ],
+                [
+                    0.228,
+                    0.1425,
+                    1.14
+                ],
+                [
+                    0.24,
+                    0.15,
+                    1.2
+                ],
+                [
+                    0.2496,
+                    0.156,
+                    1.248
+                ],
+                [
+                    0.2592,
+                    0.162,
+                    1.296
+                ],
+                [
+                    0.2688,
+                    0.168,
+                    1.344
+                ],
+                [
+                    0.2784,
+                    0.174,
+                    1.392
+                ],
+                [
+                    0.288,
+                    0.18,
+                    1.44
+                ]
+            ],
+            "BP": 0,
+            "SPAdd": 0,
+            "AttackType": "Ultra",
+            "Stance": [
+                0.5,
+                0.5,
+                0.0
+            ],
+            "Icon": "SkillIcon_1308_Ultra"
         }
     },
     "130816": {
@@ -2560,6 +3115,99 @@ var _avatarskill_ = {
                 0.0
             ],
             "Icon": "SkillIcon_1308_Ultra"
+        },
+        "Live": {
+            "Name": "눈물 베기",
+            "MaxLevel": 15,
+            "Type": "필살기",
+            "Tag": "범위 공격",
+            "Desc": "",
+            "Params": [
+                [
+                    0.144,
+                    0.09,
+                    0.72
+                ],
+                [
+                    0.1536,
+                    0.096,
+                    0.768
+                ],
+                [
+                    0.1632,
+                    0.102,
+                    0.816
+                ],
+                [
+                    0.1728,
+                    0.108,
+                    0.864
+                ],
+                [
+                    0.1824,
+                    0.114,
+                    0.912
+                ],
+                [
+                    0.192,
+                    0.12,
+                    0.96
+                ],
+                [
+                    0.204,
+                    0.1275,
+                    1.02
+                ],
+                [
+                    0.216,
+                    0.135,
+                    1.08
+                ],
+                [
+                    0.228,
+                    0.1425,
+                    1.14
+                ],
+                [
+                    0.24,
+                    0.15,
+                    1.2
+                ],
+                [
+                    0.2496,
+                    0.156,
+                    1.248
+                ],
+                [
+                    0.2592,
+                    0.162,
+                    1.296
+                ],
+                [
+                    0.2688,
+                    0.168,
+                    1.344
+                ],
+                [
+                    0.2784,
+                    0.174,
+                    1.392
+                ],
+                [
+                    0.288,
+                    0.18,
+                    1.44
+                ]
+            ],
+            "BP": 0,
+            "SPAdd": 0,
+            "AttackType": "Ultra",
+            "Stance": [
+                0.5,
+                0.5,
+                0.0
+            ],
+            "Icon": "SkillIcon_1308_Ultra"
         }
     },
     "130817": {
@@ -2814,6 +3462,69 @@ var _avatarskill_ = {
                 0.0
             ],
             "Icon": "SkillIcon_1308_Ultra"
+        },
+        "Live": {
+            "Name": "황천의 귀환",
+            "MaxLevel": 15,
+            "Type": "필살기",
+            "Tag": "범위 공격",
+            "Desc": "",
+            "Params": [
+                [
+                    0.72
+                ],
+                [
+                    0.768
+                ],
+                [
+                    0.816
+                ],
+                [
+                    0.864
+                ],
+                [
+                    0.912
+                ],
+                [
+                    0.96
+                ],
+                [
+                    1.02
+                ],
+                [
+                    1.08
+                ],
+                [
+                    1.14
+                ],
+                [
+                    1.2
+                ],
+                [
+                    1.248
+                ],
+                [
+                    1.296
+                ],
+                [
+                    1.344
+                ],
+                [
+                    1.392
+                ],
+                [
+                    1.44
+                ]
+            ],
+            "BP": 0,
+            "SPAdd": 0,
+            "AttackType": "Ultra",
+            "Stance": [
+                0.0,
+                0.5,
+                0.0
+            ],
+            "Icon": "SkillIcon_1308_Ultra"
         }
     },
     "130806": {
@@ -2880,6 +3591,25 @@ var _avatarskill_ = {
             "Type": "",
             "Tag": "",
             "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Params": [
+                []
+            ],
+            "BP": 0,
+            "SPAdd": 0,
+            "AttackType": "MazeNormal",
+            "Stance": [
+                1.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_1308_Normal"
+        },
+        "Live": {
+            "Name": "공격",
+            "MaxLevel": 1,
+            "Type": "",
+            "Tag": "",
+            "Desc": "적을 공격하며, 전투 진입 후 적에게 대응하는 속성의 강인성을 소모시킨다",
             "Params": [
                 []
             ],
@@ -2967,6 +3697,28 @@ var _avatarskill_ = {
             "Type": "Technique",
             "Tag": "",
             "Desc": "Immediately attacks the enemy. At the start of each wave, gains Quadrivalent Ascendance, dealing Lightning DMG equal to <b>104201.0%</b> of Acheron's ATK to all enemies and reducing Toughness of all enemies irrespective of Weakness Types. When Weakness is broken, triggers the Lightning Weakness Break effect.<br>Quadrivalent Ascendance: After using the Ultimate, Acheron gains <b>1042.02</b> point(s) of Slashed Dream and inflicts <b>1042.02</b> stack(s) of Crimson Knot on a single random enemy.<br>If attacking a normal enemy, immediately defeats them without entering combat. When not hitting any enemies, no Technique Points are consumed.",
+            "Params": [
+                [
+                    2.0,
+                    1.0
+                ]
+            ],
+            "BP": 0,
+            "SPAdd": 0,
+            "AttackType": "Maze",
+            "Stance": [
+                2.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_1308_Maze"
+        },
+        "Live": {
+            "Name": "피상을 절단한 자아",
+            "MaxLevel": 1,
+            "Type": "비술",
+            "Tag": "",
+            "Desc": "즉시 적을 공격한다. 웨이브가 시작될 때마다 [피상을 절단한 자아]를 획득한다. 모든 적에게 아케론 공격력의 <b>#1[p]</b>만큼 번개 속성 피해를 가하며, 약점 속성을 무시하고 모든 적의 강인성을 소모한다. 약점 격파 시 번개 속성 약점 격파 효과를 발동한다.<br>[피상을 절단한 자아]: 필살기 발동 후 아케론은 [꿈 조각]을 <b>#2[f]</b>pt 획득하고, 랜덤 단일 적에게 [아즈사카]를 <b>#2[f]</b>스택 부여한다.<br>일반 적을 공격하면 해당 적을 즉시 처치하고 전투에 진입하지 않는다. 적을 명중하지 못하면 비술 포인트를 소모하지 않는다",
             "Params": [
                 [
                     2.0,

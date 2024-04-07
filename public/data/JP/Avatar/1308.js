@@ -181,6 +181,51 @@ var _avatarskill_ = {
                 0.0
             ],
             "Icon": "SkillIcon_1308_Normal"
+        },
+        "Live": {
+            "Name": "三途の枯木",
+            "MaxLevel": 9,
+            "Type": "通常攻撃",
+            "Tag": "単体攻撃",
+            "Desc": "指定した敵単体に黄泉の攻撃力@ <b>#1[p]</b> #分の雷属性ダメージを与える。",
+            "Params": [
+                [
+                    0.5
+                ],
+                [
+                    0.6
+                ],
+                [
+                    0.7
+                ],
+                [
+                    0.8
+                ],
+                [
+                    0.9
+                ],
+                [
+                    1.0
+                ],
+                [
+                    1.1
+                ],
+                [
+                    1.2
+                ],
+                [
+                    1.3
+                ]
+            ],
+            "BP": 1,
+            "SPAdd": 0,
+            "AttackType": "Normal",
+            "Stance": [
+                1.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_1308_Normal"
         }
     },
     "130802": {
@@ -469,6 +514,99 @@ var _avatarskill_ = {
             "Type": "Skill",
             "Tag": "Blast",
             "Desc": "Gains  <b>1042.03</b>  point(s) of Slashed Dream. Inflicts  <b>1042.03</b>  stack(s) of Crimson Knot on a single target enemy, dealing Lightning DMG equal to @ <b>104201.0%</b> # of Acheron's ATK to this target, as well as Lightning DMG equal to @ <b>104202.0%</b> # of Acheron's ATK to adjacent targets.",
+            "Params": [
+                [
+                    0.8,
+                    0.3,
+                    1.0
+                ],
+                [
+                    0.88,
+                    0.33,
+                    1.0
+                ],
+                [
+                    0.96,
+                    0.36,
+                    1.0
+                ],
+                [
+                    1.04,
+                    0.39,
+                    1.0
+                ],
+                [
+                    1.12,
+                    0.42,
+                    1.0
+                ],
+                [
+                    1.2,
+                    0.45,
+                    1.0
+                ],
+                [
+                    1.3,
+                    0.4875,
+                    1.0
+                ],
+                [
+                    1.4,
+                    0.525,
+                    1.0
+                ],
+                [
+                    1.5,
+                    0.5625,
+                    1.0
+                ],
+                [
+                    1.6,
+                    0.6,
+                    1.0
+                ],
+                [
+                    1.68,
+                    0.63,
+                    1.0
+                ],
+                [
+                    1.76,
+                    0.66,
+                    1.0
+                ],
+                [
+                    1.84,
+                    0.69,
+                    1.0
+                ],
+                [
+                    1.92,
+                    0.72,
+                    1.0
+                ],
+                [
+                    2.0,
+                    0.75,
+                    1.0
+                ]
+            ],
+            "BP": -1,
+            "SPAdd": 0,
+            "AttackType": "BPSkill",
+            "Stance": [
+                2.0,
+                0.0,
+                1.0
+            ],
+            "Icon": "SkillIcon_1308_BP"
+        },
+        "Live": {
+            "Name": "八雷渡り",
+            "MaxLevel": 15,
+            "Type": "戦闘スキル",
+            "Tag": "拡散攻撃",
+            "Desc": "「残夢」を <b>#3[f]</b> 層獲得する。指定した敵単体に「集真赤」を <b>#3[f]</b> 層付与し、黄泉の攻撃力@ <b>#1[p]</b> #分の雷属性ダメージを与え、隣接する敵に黄泉の攻撃力@ <b>#2[p]</b> #分の雷属性ダメージを与える。",
             "Params": [
                 [
                     0.8,
@@ -1128,6 +1266,160 @@ var _avatarskill_ = {
                 0.0
             ],
             "Icon": "SkillIcon_1308_Ultra"
+        },
+        "Live": {
+            "Name": "残夢染める繚乱の一太刀",
+            "MaxLevel": 15,
+            "Type": "必殺技",
+            "Tag": "全体攻撃",
+            "Desc": "「啼沢斬り」を3回、「黄泉返り」を1回の順で発動し、指定した敵単体に最大で黄泉の攻撃力@ <b>#6[p]</b> #分の雷属性ダメージを与え、その他の敵に最大で黄泉の攻撃力@ <b>#7[p]</b> #分の雷属性ダメージを与える。<br>「啼沢斬り」：指定した敵単体に黄泉の攻撃力@ <b>#1[p]</b> #分の雷属性ダメージを与え、その敵にある「集真赤」を最大で3層消去する。「集真赤」が消去された時、敵全体に黄泉の攻撃力@ <b>#2[p]</b> #分の雷属性ダメージを与える。消去した「集真赤」1層につき、ダメージ倍率がさらにアップする、最大で+@ <b>#5[p]</b> #。<br>「黄泉返り」：敵全体に黄泉の攻撃力@ <b>#3[p]</b> #分の雷属性ダメージを与え、すべての「集真赤」をクリアする。<br>必殺技の間、敵に「集真赤」を付与することはできない。",
+            "Params": [
+                [
+                    0.144,
+                    0.09,
+                    0.72,
+                    9.0,
+                    0.36,
+                    2.232,
+                    1.8
+                ],
+                [
+                    0.1536,
+                    0.096,
+                    0.768,
+                    9.0,
+                    0.384,
+                    2.3808,
+                    1.92
+                ],
+                [
+                    0.1632,
+                    0.102,
+                    0.816,
+                    9.0,
+                    0.408,
+                    2.5296,
+                    2.04
+                ],
+                [
+                    0.1728,
+                    0.108,
+                    0.864,
+                    9.0,
+                    0.432,
+                    2.6784,
+                    2.16
+                ],
+                [
+                    0.1824,
+                    0.114,
+                    0.912,
+                    9.0,
+                    0.456,
+                    2.8272,
+                    2.28
+                ],
+                [
+                    0.192,
+                    0.12,
+                    0.96,
+                    9.0,
+                    0.48,
+                    2.976,
+                    2.4
+                ],
+                [
+                    0.204,
+                    0.1275,
+                    1.02,
+                    9.0,
+                    0.51,
+                    3.162,
+                    2.55
+                ],
+                [
+                    0.216,
+                    0.135,
+                    1.08,
+                    9.0,
+                    0.54,
+                    3.348,
+                    2.7
+                ],
+                [
+                    0.228,
+                    0.1425,
+                    1.14,
+                    9.0,
+                    0.57,
+                    3.534,
+                    2.85
+                ],
+                [
+                    0.24,
+                    0.15,
+                    1.2,
+                    9.0,
+                    0.6,
+                    3.72,
+                    3.0
+                ],
+                [
+                    0.2496,
+                    0.156,
+                    1.248,
+                    9.0,
+                    0.624,
+                    3.8688,
+                    3.12
+                ],
+                [
+                    0.2592,
+                    0.162,
+                    1.296,
+                    9.0,
+                    0.648,
+                    4.0176,
+                    3.24
+                ],
+                [
+                    0.2688,
+                    0.168,
+                    1.344,
+                    9.0,
+                    0.672,
+                    4.1664,
+                    3.36
+                ],
+                [
+                    0.2784,
+                    0.174,
+                    1.392,
+                    9.0,
+                    0.696,
+                    4.3152,
+                    3.48
+                ],
+                [
+                    0.288,
+                    0.18,
+                    1.44,
+                    9.0,
+                    0.72,
+                    4.464,
+                    3.6
+                ]
+            ],
+            "BP": 0,
+            "SPAdd": 0,
+            "SPNeed": 9.0,
+            "AttackType": "Ultra",
+            "Stance": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_1308_Ultra"
         }
     },
     "130804": {
@@ -1368,6 +1660,83 @@ var _avatarskill_ = {
             "Type": "Talent",
             "Tag": "Enhance",
             "Desc": "When Slashed Dream reaches  <b>1042.01</b>  point(s), the Ultimate can be activated. During the Ultimate, reduces enemies' Toughness regardless of Weakness Types and reduces all enemies' All-Type RES by @ <b>104202.0%</b> #, lasting until the end of the Ultimate.<br>When any unit inflicts debuffs on an enemy target while using their ability, Acheron gains 1 point of Slashed Dream and inflicts 1 stack of Crimson Knot on the target. If debuffs are inflicted on multiple targets, then the 1 stack of Crimson Knot will be inflicted on the enemy target with the most Crimson Knot stacks. This effect can only trigger once per every ability usage.<br>After an enemy target exits the field or gets defeated by any unit while Acheron is on the field, their Crimson Knot stacks will be transferred to the enemy target with the most Crimson Knot stacks on the whole field.",
+            "Params": [
+                [
+                    9.0,
+                    0.1
+                ],
+                [
+                    9.0,
+                    0.11
+                ],
+                [
+                    9.0,
+                    0.12
+                ],
+                [
+                    9.0,
+                    0.13
+                ],
+                [
+                    9.0,
+                    0.14
+                ],
+                [
+                    9.0,
+                    0.15
+                ],
+                [
+                    9.0,
+                    0.1625
+                ],
+                [
+                    9.0,
+                    0.175
+                ],
+                [
+                    9.0,
+                    0.1875
+                ],
+                [
+                    9.0,
+                    0.2
+                ],
+                [
+                    9.0,
+                    0.21
+                ],
+                [
+                    9.0,
+                    0.22
+                ],
+                [
+                    9.0,
+                    0.23
+                ],
+                [
+                    9.0,
+                    0.24
+                ],
+                [
+                    9.0,
+                    0.25
+                ]
+            ],
+            "BP": 0,
+            "SPAdd": 0,
+            "Stance": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_1308_Passive"
+        },
+        "Live": {
+            "Name": "紅葉に時雨、万里の空",
+            "MaxLevel": 15,
+            "Type": "天賦",
+            "Tag": "強化",
+            "Desc": "「残夢」が <b>#1[f]</b> 層に達すると必殺技を発動できる。必殺技の発動中は弱点属性を無視して敵の靭性を削ることができ、敵全体の全耐性-@ <b>#2[p]</b> #、必殺技が終了するまで継続。<br>任意のユニットがスキルを発動した際に敵にデバフを付与すると、黄泉は「残夢」を1層獲得し、敵に「集真赤」を1層付与する。複数の敵にデバフを与えた場合、そのうちの「集真赤」が最も多い敵に「集真赤」を1層付与する。この効果はスキルを発動するたびに1回まで発動できる。<br>黄泉がフィールド上にいる時、敵が退場するか、または任意のユニットに倒されると、その敵が持つ「集真赤」はフィールド上にいる「集真赤」の最も多い敵に引き継がれる。",
             "Params": [
                 [
                     9.0,
@@ -1725,6 +2094,99 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Ultimate",
             "Tag": "AoE",
+            "Desc": "",
+            "Params": [
+                [
+                    0.144,
+                    0.09,
+                    0.72
+                ],
+                [
+                    0.1536,
+                    0.096,
+                    0.768
+                ],
+                [
+                    0.1632,
+                    0.102,
+                    0.816
+                ],
+                [
+                    0.1728,
+                    0.108,
+                    0.864
+                ],
+                [
+                    0.1824,
+                    0.114,
+                    0.912
+                ],
+                [
+                    0.192,
+                    0.12,
+                    0.96
+                ],
+                [
+                    0.204,
+                    0.1275,
+                    1.02
+                ],
+                [
+                    0.216,
+                    0.135,
+                    1.08
+                ],
+                [
+                    0.228,
+                    0.1425,
+                    1.14
+                ],
+                [
+                    0.24,
+                    0.15,
+                    1.2
+                ],
+                [
+                    0.2496,
+                    0.156,
+                    1.248
+                ],
+                [
+                    0.2592,
+                    0.162,
+                    1.296
+                ],
+                [
+                    0.2688,
+                    0.168,
+                    1.344
+                ],
+                [
+                    0.2784,
+                    0.174,
+                    1.392
+                ],
+                [
+                    0.288,
+                    0.18,
+                    1.44
+                ]
+            ],
+            "BP": 0,
+            "SPAdd": 0,
+            "AttackType": "Ultra",
+            "Stance": [
+                0.5,
+                0.5,
+                0.0
+            ],
+            "Icon": "SkillIcon_1308_Ultra"
+        },
+        "Live": {
+            "Name": "啼沢斬り",
+            "MaxLevel": 15,
+            "Type": "必殺技",
+            "Tag": "全体攻撃",
             "Desc": "",
             "Params": [
                 [
@@ -2186,6 +2648,99 @@ var _avatarskill_ = {
                 0.0
             ],
             "Icon": "SkillIcon_1308_Ultra"
+        },
+        "Live": {
+            "Name": "啼沢斬り",
+            "MaxLevel": 15,
+            "Type": "必殺技",
+            "Tag": "全体攻撃",
+            "Desc": "",
+            "Params": [
+                [
+                    0.144,
+                    0.09,
+                    0.72
+                ],
+                [
+                    0.1536,
+                    0.096,
+                    0.768
+                ],
+                [
+                    0.1632,
+                    0.102,
+                    0.816
+                ],
+                [
+                    0.1728,
+                    0.108,
+                    0.864
+                ],
+                [
+                    0.1824,
+                    0.114,
+                    0.912
+                ],
+                [
+                    0.192,
+                    0.12,
+                    0.96
+                ],
+                [
+                    0.204,
+                    0.1275,
+                    1.02
+                ],
+                [
+                    0.216,
+                    0.135,
+                    1.08
+                ],
+                [
+                    0.228,
+                    0.1425,
+                    1.14
+                ],
+                [
+                    0.24,
+                    0.15,
+                    1.2
+                ],
+                [
+                    0.2496,
+                    0.156,
+                    1.248
+                ],
+                [
+                    0.2592,
+                    0.162,
+                    1.296
+                ],
+                [
+                    0.2688,
+                    0.168,
+                    1.344
+                ],
+                [
+                    0.2784,
+                    0.174,
+                    1.392
+                ],
+                [
+                    0.288,
+                    0.18,
+                    1.44
+                ]
+            ],
+            "BP": 0,
+            "SPAdd": 0,
+            "AttackType": "Ultra",
+            "Stance": [
+                0.5,
+                0.5,
+                0.0
+            ],
+            "Icon": "SkillIcon_1308_Ultra"
         }
     },
     "130816": {
@@ -2560,6 +3115,99 @@ var _avatarskill_ = {
                 0.0
             ],
             "Icon": "SkillIcon_1308_Ultra"
+        },
+        "Live": {
+            "Name": "啼沢斬り",
+            "MaxLevel": 15,
+            "Type": "必殺技",
+            "Tag": "全体攻撃",
+            "Desc": "",
+            "Params": [
+                [
+                    0.144,
+                    0.09,
+                    0.72
+                ],
+                [
+                    0.1536,
+                    0.096,
+                    0.768
+                ],
+                [
+                    0.1632,
+                    0.102,
+                    0.816
+                ],
+                [
+                    0.1728,
+                    0.108,
+                    0.864
+                ],
+                [
+                    0.1824,
+                    0.114,
+                    0.912
+                ],
+                [
+                    0.192,
+                    0.12,
+                    0.96
+                ],
+                [
+                    0.204,
+                    0.1275,
+                    1.02
+                ],
+                [
+                    0.216,
+                    0.135,
+                    1.08
+                ],
+                [
+                    0.228,
+                    0.1425,
+                    1.14
+                ],
+                [
+                    0.24,
+                    0.15,
+                    1.2
+                ],
+                [
+                    0.2496,
+                    0.156,
+                    1.248
+                ],
+                [
+                    0.2592,
+                    0.162,
+                    1.296
+                ],
+                [
+                    0.2688,
+                    0.168,
+                    1.344
+                ],
+                [
+                    0.2784,
+                    0.174,
+                    1.392
+                ],
+                [
+                    0.288,
+                    0.18,
+                    1.44
+                ]
+            ],
+            "BP": 0,
+            "SPAdd": 0,
+            "AttackType": "Ultra",
+            "Stance": [
+                0.5,
+                0.5,
+                0.0
+            ],
+            "Icon": "SkillIcon_1308_Ultra"
         }
     },
     "130817": {
@@ -2814,6 +3462,69 @@ var _avatarskill_ = {
                 0.0
             ],
             "Icon": "SkillIcon_1308_Ultra"
+        },
+        "Live": {
+            "Name": "黄泉返り",
+            "MaxLevel": 15,
+            "Type": "必殺技",
+            "Tag": "全体攻撃",
+            "Desc": "",
+            "Params": [
+                [
+                    0.72
+                ],
+                [
+                    0.768
+                ],
+                [
+                    0.816
+                ],
+                [
+                    0.864
+                ],
+                [
+                    0.912
+                ],
+                [
+                    0.96
+                ],
+                [
+                    1.02
+                ],
+                [
+                    1.08
+                ],
+                [
+                    1.14
+                ],
+                [
+                    1.2
+                ],
+                [
+                    1.248
+                ],
+                [
+                    1.296
+                ],
+                [
+                    1.344
+                ],
+                [
+                    1.392
+                ],
+                [
+                    1.44
+                ]
+            ],
+            "BP": 0,
+            "SPAdd": 0,
+            "AttackType": "Ultra",
+            "Stance": [
+                0.0,
+                0.5,
+                0.0
+            ],
+            "Icon": "SkillIcon_1308_Ultra"
         }
     },
     "130806": {
@@ -2880,6 +3591,25 @@ var _avatarskill_ = {
             "Type": "",
             "Tag": "",
             "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Params": [
+                []
+            ],
+            "BP": 0,
+            "SPAdd": 0,
+            "AttackType": "MazeNormal",
+            "Stance": [
+                1.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_1308_Normal"
+        },
+        "Live": {
+            "Name": "攻撃",
+            "MaxLevel": 1,
+            "Type": "",
+            "Tag": "",
+            "Desc": "敵を攻撃。戦闘に入った後、敵の対応する属性の靭性を削る。",
             "Params": [
                 []
             ],
@@ -2967,6 +3697,28 @@ var _avatarskill_ = {
             "Type": "Technique",
             "Tag": "",
             "Desc": "Immediately attacks the enemy. At the start of each wave, gains Quadrivalent Ascendance, dealing Lightning DMG equal to  <b>104201.0%</b>  of Acheron's ATK to all enemies and reducing Toughness of all enemies irrespective of Weakness Types. When Weakness is broken, triggers the Lightning Weakness Break effect.<br>Quadrivalent Ascendance: After using the Ultimate, Acheron gains  <b>1042.02</b>  point(s) of Slashed Dream and inflicts  <b>1042.02</b>  stack(s) of Crimson Knot on a single random enemy.<br>If attacking a normal enemy, immediately defeats them without entering combat. When not hitting any enemies, no Technique Points are consumed.",
+            "Params": [
+                [
+                    2.0,
+                    1.0
+                ]
+            ],
+            "BP": 0,
+            "SPAdd": 0,
+            "AttackType": "Maze",
+            "Stance": [
+                2.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_1308_Maze"
+        },
+        "Live": {
+            "Name": "四相断我",
+            "MaxLevel": 1,
+            "Type": "秘技",
+            "Tag": "",
+            "Desc": "敵を攻撃。各ウェーブ開始時、「四相断我」を獲得し、敵全体に黄泉の攻撃力 <b>#1[p]</b> 分の雷属性ダメージを与え、弱点属性を無視して靭性を削る。敵を弱点撃破した時、雷属性の弱点撃破効果を触発する。<br>「四相断我」：黄泉が必殺技を発動した後、「残夢」を <b>#2[f]</b> 層獲得し、同時にランダムな敵単体に「集真赤」を <b>#2[f]</b> 層付与する。<br>通常エネミーを攻撃した場合、戦闘には入らず即座にターゲットを撃破する。敵に命中しなかった場合、秘技ポイントは消費されない。",
             "Params": [
                 [
                     2.0,

@@ -181,6 +181,51 @@ var _avatarskill_ = {
                 0.0
             ],
             "Icon": "SkillIcon_1301_Normal"
+        },
+        "Live": {
+            "Name": "콜키지",
+            "MaxLevel": 9,
+            "Type": "일반 공격",
+            "Tag": "단일 공격",
+            "Desc": "지정된 단일 적에게 갤러거 공격력의 @<b>#1[p]</b>#만큼 화염 속성 피해를 가한다",
+            "Params": [
+                [
+                    0.5
+                ],
+                [
+                    0.6
+                ],
+                [
+                    0.7
+                ],
+                [
+                    0.8
+                ],
+                [
+                    0.9
+                ],
+                [
+                    1.0
+                ],
+                [
+                    1.1
+                ],
+                [
+                    1.2
+                ],
+                [
+                    1.3
+                ]
+            ],
+            "BP": 1,
+            "SPAdd": 20.0,
+            "AttackType": "Normal",
+            "Stance": [
+                1.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_1301_Normal"
         }
     },
     "130108": {
@@ -379,6 +424,69 @@ var _avatarskill_ = {
             "Type": "Basic ATK",
             "Tag": "Single Target",
             "Desc": "Deals Fire DMG equal to @<b>104201.0%</b># of Gallagher's ATK to a single target enemy. And reduces the target's ATK by @<b>104202.0%</b>#, lasting for <b>1042.03</b> turn(s).",
+            "Params": [
+                [
+                    1.25,
+                    0.1,
+                    2.0
+                ],
+                [
+                    1.5,
+                    0.11,
+                    2.0
+                ],
+                [
+                    1.75,
+                    0.12,
+                    2.0
+                ],
+                [
+                    2.0,
+                    0.13,
+                    2.0
+                ],
+                [
+                    2.25,
+                    0.14,
+                    2.0
+                ],
+                [
+                    2.5,
+                    0.15,
+                    2.0
+                ],
+                [
+                    2.75,
+                    0.16,
+                    2.0
+                ],
+                [
+                    3.0,
+                    0.17,
+                    2.0
+                ],
+                [
+                    3.25,
+                    0.18,
+                    2.0
+                ]
+            ],
+            "BP": 1,
+            "SPAdd": 20.0,
+            "AttackType": "Normal",
+            "Stance": [
+                3.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_1301_Normal02"
+        },
+        "Live": {
+            "Name": "솟구치는 거품",
+            "MaxLevel": 9,
+            "Type": "일반 공격",
+            "Tag": "단일 공격",
+            "Desc": "지정된 단일 적에게 갤러거 공격력의 @<b>#1[p]</b>#만큼 화염 속성 피해를 가하고, 목표의 공격력을 @<b>#2[p]</b># 감소시킨다. 지속 시간: <b>#3[f]</b>턴",
             "Params": [
                 [
                     1.25,
@@ -689,6 +797,69 @@ var _avatarskill_ = {
                 0.0
             ],
             "Icon": "SkillIcon_1301_BP"
+        },
+        "Live": {
+            "Name": "특제 캔 음료",
+            "MaxLevel": 15,
+            "Type": "전투 스킬",
+            "Tag": "회복",
+            "Desc": "즉시 지정된 단일 아군의 HP를 @<b>#1[f]</b>#pt 회복한다",
+            "Params": [
+                [
+                    200.0
+                ],
+                [
+                    340.0
+                ],
+                [
+                    480.0
+                ],
+                [
+                    676.0
+                ],
+                [
+                    830.0
+                ],
+                [
+                    984.0
+                ],
+                [
+                    1138.0
+                ],
+                [
+                    1292.0
+                ],
+                [
+                    1446.0
+                ],
+                [
+                    1600.0
+                ],
+                [
+                    1684.0
+                ],
+                [
+                    1768.0
+                ],
+                [
+                    1852.0
+                ],
+                [
+                    1936.0
+                ],
+                [
+                    2020.0
+                ]
+            ],
+            "BP": -1,
+            "SPAdd": 30.0,
+            "AttackType": "BPSkill",
+            "Stance": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_1301_BP"
         }
     },
     "130103": {
@@ -935,6 +1106,85 @@ var _avatarskill_ = {
             "Type": "Ultimate",
             "Tag": "AoE",
             "Desc": "Inflicts Besotted on all enemies, lasting for <b>1042.02</b> turn(s). At the same time, deals Fire DMG equal to @<b>104201.0%</b># of Gallagher's ATK to all enemies, and enhances the next Basic ATK to Nectar Blitz.",
+            "Params": [
+                [
+                    0.75,
+                    2.0
+                ],
+                [
+                    0.825,
+                    2.0
+                ],
+                [
+                    0.9,
+                    2.0
+                ],
+                [
+                    0.975,
+                    2.0
+                ],
+                [
+                    1.05,
+                    2.0
+                ],
+                [
+                    1.125,
+                    2.0
+                ],
+                [
+                    1.21875,
+                    2.0
+                ],
+                [
+                    1.3125,
+                    2.0
+                ],
+                [
+                    1.40625,
+                    2.0
+                ],
+                [
+                    1.5,
+                    2.0
+                ],
+                [
+                    1.575,
+                    2.0
+                ],
+                [
+                    1.65,
+                    2.0
+                ],
+                [
+                    1.725,
+                    2.0
+                ],
+                [
+                    1.8,
+                    2.0
+                ],
+                [
+                    1.875,
+                    2.0
+                ]
+            ],
+            "BP": 0,
+            "SPAdd": 5.0,
+            "SPNeed": 110.0,
+            "AttackType": "Ultra",
+            "Stance": [
+                0.0,
+                2.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_1301_Ultra"
+        },
+        "Live": {
+            "Name": "샴페인 에티켓",
+            "MaxLevel": 15,
+            "Type": "필살기",
+            "Tag": "범위 공격",
+            "Desc": "모든 적을 [만취] 상태에 빠트린다. 지속 시간: <b>#2[f]</b>턴. 동시에 모든 적에게 갤러거 공격력의 @<b>#1[p]</b>#만큼 화염 속성 피해를 가하고, 다음번 일반 공격을 [솟구치는 거품]으로 강화한다",
             "Params": [
                 [
                     0.75,
@@ -1317,6 +1567,83 @@ var _avatarskill_ = {
                 0.0
             ],
             "Icon": "SkillIcon_1301_Passive"
+        },
+        "Live": {
+            "Name": "통쾌한 전투",
+            "MaxLevel": 15,
+            "Type": "특성",
+            "Tag": "회복",
+            "Desc": "[만취]는 목표가 받는 <u>격파 피해</u>를 @<b>#1[p]</b># 증가시킨다. [만취] 상태의 목표가 아군 캐릭터의 공격을 받을 때마다 공격자는 HP를 @<b>#2[f]</b>#pt 회복한다<br><br>@<b>격파 피해</b>#<br>격파 특수효과를 제외한 자신의 기타 속성치 버프의 피해 유형을 받지 않는다. 캐릭터 레벨, 적 최대 강인성 수치가 높을수록 가하는 격파 피해도 증가한다",
+            "Params": [
+                [
+                    0.06,
+                    80.0
+                ],
+                [
+                    0.066,
+                    136.0
+                ],
+                [
+                    0.072,
+                    192.0
+                ],
+                [
+                    0.078,
+                    270.4
+                ],
+                [
+                    0.084,
+                    332.0
+                ],
+                [
+                    0.09,
+                    393.6
+                ],
+                [
+                    0.0975,
+                    455.2
+                ],
+                [
+                    0.105,
+                    516.8
+                ],
+                [
+                    0.1125,
+                    578.4
+                ],
+                [
+                    0.12,
+                    640.0
+                ],
+                [
+                    0.126,
+                    673.6
+                ],
+                [
+                    0.132,
+                    707.2
+                ],
+                [
+                    0.138,
+                    740.8
+                ],
+                [
+                    0.144,
+                    774.4
+                ],
+                [
+                    0.15,
+                    808.0
+                ]
+            ],
+            "BP": 0,
+            "SPAdd": 0,
+            "Stance": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_1301_Passive"
         }
     },
     "130106": {
@@ -1383,6 +1710,25 @@ var _avatarskill_ = {
             "Type": "",
             "Tag": "",
             "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Params": [
+                []
+            ],
+            "BP": 0,
+            "SPAdd": 0,
+            "AttackType": "MazeNormal",
+            "Stance": [
+                1.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_1301_Normal"
+        },
+        "Live": {
+            "Name": "공격",
+            "MaxLevel": 1,
+            "Type": "",
+            "Tag": "",
+            "Desc": "적을 공격하며, 전투 진입 후 적에게 대응하는 속성의 강인성을 소모시킨다",
             "Params": [
                 []
             ],
@@ -1470,6 +1816,28 @@ var _avatarskill_ = {
             "Type": "Technique",
             "Tag": "",
             "Desc": "Immediately attacks the enemy. Upon entering battle, inflicts Besotted on all enemies, lasting for <b>1042.01</b> turn(s). And deals Fire DMG equal to <b>104202.0%</b> of Gallagher's ATK to all enemies.",
+            "Params": [
+                [
+                    2.0,
+                    0.5
+                ]
+            ],
+            "BP": 0,
+            "SPAdd": 0,
+            "AttackType": "Maze",
+            "Stance": [
+                2.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_1301_Maze"
+        },
+        "Live": {
+            "Name": "빈티지 개봉",
+            "MaxLevel": 1,
+            "Type": "비술",
+            "Tag": "",
+            "Desc": "적을 바로 공격하며, 전투 진입 후 모든 적을 [만취] 상태에 빠트린다. 지속 시간: <b>#1[f]</b>턴. 또한, 모든 적에게 갤러거 공격력의 <b>#2[p]</b>만큼 화염 속성 피해를 가한다",
             "Params": [
                 [
                     2.0,

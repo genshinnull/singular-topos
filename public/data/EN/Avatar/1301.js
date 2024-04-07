@@ -181,6 +181,51 @@ var _avatarskill_ = {
                 0.0
             ],
             "Icon": "SkillIcon_1301_Normal"
+        },
+        "Live": {
+            "Name": "Corkage Fee",
+            "MaxLevel": 9,
+            "Type": "Basic ATK",
+            "Tag": "Single Target",
+            "Desc": "Deals Fire DMG equal to @<b>#1[p]</b># of Gallagher's ATK to a single target enemy.",
+            "Params": [
+                [
+                    0.5
+                ],
+                [
+                    0.6
+                ],
+                [
+                    0.7
+                ],
+                [
+                    0.8
+                ],
+                [
+                    0.9
+                ],
+                [
+                    1.0
+                ],
+                [
+                    1.1
+                ],
+                [
+                    1.2
+                ],
+                [
+                    1.3
+                ]
+            ],
+            "BP": 1,
+            "SPAdd": 20.0,
+            "AttackType": "Normal",
+            "Stance": [
+                1.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_1301_Normal"
         }
     },
     "130108": {
@@ -379,6 +424,69 @@ var _avatarskill_ = {
             "Type": "Basic ATK",
             "Tag": "Single Target",
             "Desc": "Deals Fire DMG equal to @<b>#1[p]</b># of Gallagher's ATK to a single target enemy. And reduces the target's ATK by @<b>#2[p]</b>#, lasting for <b>#3[f]</b> turn(s).",
+            "Params": [
+                [
+                    1.25,
+                    0.1,
+                    2.0
+                ],
+                [
+                    1.5,
+                    0.11,
+                    2.0
+                ],
+                [
+                    1.75,
+                    0.12,
+                    2.0
+                ],
+                [
+                    2.0,
+                    0.13,
+                    2.0
+                ],
+                [
+                    2.25,
+                    0.14,
+                    2.0
+                ],
+                [
+                    2.5,
+                    0.15,
+                    2.0
+                ],
+                [
+                    2.75,
+                    0.16,
+                    2.0
+                ],
+                [
+                    3.0,
+                    0.17,
+                    2.0
+                ],
+                [
+                    3.25,
+                    0.18,
+                    2.0
+                ]
+            ],
+            "BP": 1,
+            "SPAdd": 20.0,
+            "AttackType": "Normal",
+            "Stance": [
+                3.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_1301_Normal02"
+        },
+        "Live": {
+            "Name": "Nectar Blitz",
+            "MaxLevel": 9,
+            "Type": "Basic ATK",
+            "Tag": "Single Target",
+            "Desc": "Deals Fire DMG equal to @<b>#1[p]</b># of Gallagher's ATK to a single target enemy. Reduces the target's ATK by @<b>#2[p]</b>#, lasting for <b>#3[f]</b> turn(s).",
             "Params": [
                 [
                     1.25,
@@ -689,6 +797,69 @@ var _avatarskill_ = {
                 0.0
             ],
             "Icon": "SkillIcon_1301_BP"
+        },
+        "Live": {
+            "Name": "Special Brew",
+            "MaxLevel": 15,
+            "Type": "Skill",
+            "Tag": "Restore",
+            "Desc": "Immediately heals a target ally for @<b>#1[f]</b># HP.",
+            "Params": [
+                [
+                    200.0
+                ],
+                [
+                    340.0
+                ],
+                [
+                    480.0
+                ],
+                [
+                    676.0
+                ],
+                [
+                    830.0
+                ],
+                [
+                    984.0
+                ],
+                [
+                    1138.0
+                ],
+                [
+                    1292.0
+                ],
+                [
+                    1446.0
+                ],
+                [
+                    1600.0
+                ],
+                [
+                    1684.0
+                ],
+                [
+                    1768.0
+                ],
+                [
+                    1852.0
+                ],
+                [
+                    1936.0
+                ],
+                [
+                    2020.0
+                ]
+            ],
+            "BP": -1,
+            "SPAdd": 30.0,
+            "AttackType": "BPSkill",
+            "Stance": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_1301_BP"
         }
     },
     "130103": {
@@ -935,6 +1106,85 @@ var _avatarskill_ = {
             "Type": "Ultimate",
             "Tag": "AoE",
             "Desc": "Inflicts Besotted on all enemies, lasting for <b>#2[f]</b> turn(s). At the same time, deals Fire DMG equal to @<b>#1[p]</b># of Gallagher's ATK to all enemies, and enhances the next Basic ATK to Nectar Blitz.",
+            "Params": [
+                [
+                    0.75,
+                    2.0
+                ],
+                [
+                    0.825,
+                    2.0
+                ],
+                [
+                    0.9,
+                    2.0
+                ],
+                [
+                    0.975,
+                    2.0
+                ],
+                [
+                    1.05,
+                    2.0
+                ],
+                [
+                    1.125,
+                    2.0
+                ],
+                [
+                    1.21875,
+                    2.0
+                ],
+                [
+                    1.3125,
+                    2.0
+                ],
+                [
+                    1.40625,
+                    2.0
+                ],
+                [
+                    1.5,
+                    2.0
+                ],
+                [
+                    1.575,
+                    2.0
+                ],
+                [
+                    1.65,
+                    2.0
+                ],
+                [
+                    1.725,
+                    2.0
+                ],
+                [
+                    1.8,
+                    2.0
+                ],
+                [
+                    1.875,
+                    2.0
+                ]
+            ],
+            "BP": 0,
+            "SPAdd": 5.0,
+            "SPNeed": 110.0,
+            "AttackType": "Ultra",
+            "Stance": [
+                0.0,
+                2.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_1301_Ultra"
+        },
+        "Live": {
+            "Name": "Champagne Etiquette",
+            "MaxLevel": 15,
+            "Type": "Ultimate",
+            "Tag": "AoE",
+            "Desc": "Inflicts Besotted on all enemies, lasting for <b>#2[f]</b> turn(s). At the same time, deals Fire DMG equal to @<b>#1[p]</b># of Gallagher's ATK to all enemies, and enhances his next Basic ATK to Nectar Blitz.",
             "Params": [
                 [
                     0.75,
@@ -1317,6 +1567,83 @@ var _avatarskill_ = {
                 0.0
             ],
             "Icon": "SkillIcon_1301_Passive"
+        },
+        "Live": {
+            "Name": "Tipsy Tussle",
+            "MaxLevel": 15,
+            "Type": "Talent",
+            "Tag": "Restore",
+            "Desc": "The Besotted state makes targets receive @<b>#1[p]</b># more <u>Break DMG</u>. Every time a Besotted target gets attacked by an ally, the attacking ally's HP is restored by @<b>#2[f]</b>#.<br><br>@<b>Break DMG</b>#<br>Damage type that is not affected by any stat aside from Break Effect. The higher the character level and the target's max Toughness, the higher the Break DMG.",
+            "Params": [
+                [
+                    0.06,
+                    80.0
+                ],
+                [
+                    0.066,
+                    136.0
+                ],
+                [
+                    0.072,
+                    192.0
+                ],
+                [
+                    0.078,
+                    270.4
+                ],
+                [
+                    0.084,
+                    332.0
+                ],
+                [
+                    0.09,
+                    393.6
+                ],
+                [
+                    0.0975,
+                    455.2
+                ],
+                [
+                    0.105,
+                    516.8
+                ],
+                [
+                    0.1125,
+                    578.4
+                ],
+                [
+                    0.12,
+                    640.0
+                ],
+                [
+                    0.126,
+                    673.6
+                ],
+                [
+                    0.132,
+                    707.2
+                ],
+                [
+                    0.138,
+                    740.8
+                ],
+                [
+                    0.144,
+                    774.4
+                ],
+                [
+                    0.15,
+                    808.0
+                ]
+            ],
+            "BP": 0,
+            "SPAdd": 0,
+            "Stance": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_1301_Passive"
         }
     },
     "130106": {
@@ -1378,6 +1705,25 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1301_Normal"
         },
         "v4": {
+            "Name": "Attack",
+            "MaxLevel": 1,
+            "Type": "",
+            "Tag": "",
+            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Params": [
+                []
+            ],
+            "BP": 0,
+            "SPAdd": 0,
+            "AttackType": "MazeNormal",
+            "Stance": [
+                1.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_1301_Normal"
+        },
+        "Live": {
             "Name": "Attack",
             "MaxLevel": 1,
             "Type": "",
@@ -1465,6 +1811,28 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1301_Maze"
         },
         "v4": {
+            "Name": "Artisan Elixir",
+            "MaxLevel": 1,
+            "Type": "Technique",
+            "Tag": "",
+            "Desc": "Immediately attacks the enemy. Upon entering battle, inflicts Besotted on all enemies, lasting for <b>#1[f]</b> turn(s). And deals Fire DMG equal to <b>#2[p]</b> of Gallagher's ATK to all enemies.",
+            "Params": [
+                [
+                    2.0,
+                    0.5
+                ]
+            ],
+            "BP": 0,
+            "SPAdd": 0,
+            "AttackType": "Maze",
+            "Stance": [
+                2.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_1301_Maze"
+        },
+        "Live": {
             "Name": "Artisan Elixir",
             "MaxLevel": 1,
             "Type": "Technique",

@@ -181,6 +181,51 @@ var _avatarskill_ = {
                 0.0
             ],
             "Icon": "SkillIcon_1301_Normal"
+        },
+        "Live": {
+            "Name": "持ち込み料",
+            "MaxLevel": 9,
+            "Type": "通常攻撃",
+            "Tag": "単体攻撃",
+            "Desc": "指定した敵単体にギャラガーの攻撃力@ <b>#1[p]</b> #分の炎属性ダメージを与える。",
+            "Params": [
+                [
+                    0.5
+                ],
+                [
+                    0.6
+                ],
+                [
+                    0.7
+                ],
+                [
+                    0.8
+                ],
+                [
+                    0.9
+                ],
+                [
+                    1.0
+                ],
+                [
+                    1.1
+                ],
+                [
+                    1.2
+                ],
+                [
+                    1.3
+                ]
+            ],
+            "BP": 1,
+            "SPAdd": 20.0,
+            "AttackType": "Normal",
+            "Stance": [
+                1.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_1301_Normal"
         }
     },
     "130108": {
@@ -379,6 +424,69 @@ var _avatarskill_ = {
             "Type": "Basic ATK",
             "Tag": "Single Target",
             "Desc": "Deals Fire DMG equal to @ <b>104201.0%</b> # of Gallagher's ATK to a single target enemy. And reduces the target's ATK by @ <b>104202.0%</b> #, lasting for  <b>1042.03</b>  turn(s).",
+            "Params": [
+                [
+                    1.25,
+                    0.1,
+                    2.0
+                ],
+                [
+                    1.5,
+                    0.11,
+                    2.0
+                ],
+                [
+                    1.75,
+                    0.12,
+                    2.0
+                ],
+                [
+                    2.0,
+                    0.13,
+                    2.0
+                ],
+                [
+                    2.25,
+                    0.14,
+                    2.0
+                ],
+                [
+                    2.5,
+                    0.15,
+                    2.0
+                ],
+                [
+                    2.75,
+                    0.16,
+                    2.0
+                ],
+                [
+                    3.0,
+                    0.17,
+                    2.0
+                ],
+                [
+                    3.25,
+                    0.18,
+                    2.0
+                ]
+            ],
+            "BP": 1,
+            "SPAdd": 20.0,
+            "AttackType": "Normal",
+            "Stance": [
+                3.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_1301_Normal02"
+        },
+        "Live": {
+            "Name": "極上の泡立ち",
+            "MaxLevel": 9,
+            "Type": "通常攻撃",
+            "Tag": "単体攻撃",
+            "Desc": "指定した敵単体にギャラガーの攻撃力@ <b>#1[p]</b> #分の炎属性ダメージを与える。その敵の攻撃力-@ <b>#2[p]</b> #、 <b>#3[f]</b> ターン継続。",
             "Params": [
                 [
                     1.25,
@@ -689,6 +797,69 @@ var _avatarskill_ = {
                 0.0
             ],
             "Icon": "SkillIcon_1301_BP"
+        },
+        "Live": {
+            "Name": "特製ドリンク",
+            "MaxLevel": 15,
+            "Type": "戦闘スキル",
+            "Tag": "回復",
+            "Desc": "指定した味方単体のHPを@ <b>#1[f]</b> #回復する。",
+            "Params": [
+                [
+                    200.0
+                ],
+                [
+                    340.0
+                ],
+                [
+                    480.0
+                ],
+                [
+                    676.0
+                ],
+                [
+                    830.0
+                ],
+                [
+                    984.0
+                ],
+                [
+                    1138.0
+                ],
+                [
+                    1292.0
+                ],
+                [
+                    1446.0
+                ],
+                [
+                    1600.0
+                ],
+                [
+                    1684.0
+                ],
+                [
+                    1768.0
+                ],
+                [
+                    1852.0
+                ],
+                [
+                    1936.0
+                ],
+                [
+                    2020.0
+                ]
+            ],
+            "BP": -1,
+            "SPAdd": 30.0,
+            "AttackType": "BPSkill",
+            "Stance": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_1301_BP"
         }
     },
     "130103": {
@@ -935,6 +1106,85 @@ var _avatarskill_ = {
             "Type": "Ultimate",
             "Tag": "AoE",
             "Desc": "Inflicts Besotted on all enemies, lasting for  <b>1042.02</b>  turn(s). At the same time, deals Fire DMG equal to @ <b>104201.0%</b> # of Gallagher's ATK to all enemies, and enhances the next Basic ATK to Nectar Blitz.",
+            "Params": [
+                [
+                    0.75,
+                    2.0
+                ],
+                [
+                    0.825,
+                    2.0
+                ],
+                [
+                    0.9,
+                    2.0
+                ],
+                [
+                    0.975,
+                    2.0
+                ],
+                [
+                    1.05,
+                    2.0
+                ],
+                [
+                    1.125,
+                    2.0
+                ],
+                [
+                    1.21875,
+                    2.0
+                ],
+                [
+                    1.3125,
+                    2.0
+                ],
+                [
+                    1.40625,
+                    2.0
+                ],
+                [
+                    1.5,
+                    2.0
+                ],
+                [
+                    1.575,
+                    2.0
+                ],
+                [
+                    1.65,
+                    2.0
+                ],
+                [
+                    1.725,
+                    2.0
+                ],
+                [
+                    1.8,
+                    2.0
+                ],
+                [
+                    1.875,
+                    2.0
+                ]
+            ],
+            "BP": 0,
+            "SPAdd": 5.0,
+            "SPNeed": 110.0,
+            "AttackType": "Ultra",
+            "Stance": [
+                0.0,
+                2.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_1301_Ultra"
+        },
+        "Live": {
+            "Name": "シャンパン・マナー",
+            "MaxLevel": 15,
+            "Type": "必殺技",
+            "Tag": "全体攻撃",
+            "Desc": "敵全体を「酩酊」状態にする、 <b>#2[f]</b> ターン継続。敵全体にギャラガーの攻撃力@ <b>#1[p]</b> #分の炎属性ダメージを与え、次の通常攻撃を「極上の泡立ち」に強化する。",
             "Params": [
                 [
                     0.75,
@@ -1317,6 +1567,83 @@ var _avatarskill_ = {
                 0.0
             ],
             "Icon": "SkillIcon_1301_Passive"
+        },
+        "Live": {
+            "Name": "飲み比べ",
+            "MaxLevel": 15,
+            "Type": "天賦",
+            "Tag": "回復",
+            "Desc": "「酩酊」状態の敵が受ける<u>弱点撃破ダメージ</u>+@ <b>#1[p]</b> #。「酩酊」状態の敵が味方の攻撃を受けるたびに、攻撃者のHPを@ <b>#2[f]</b> #回復する。<br><br>@<b>弱点撃破ダメージ</b>#<br>撃破特効以外のステータスに左右されないダメージ。キャラクターレベルと敵の最大靭性が高いほど、与える弱点撃破ダメージはアップする。",
+            "Params": [
+                [
+                    0.06,
+                    80.0
+                ],
+                [
+                    0.066,
+                    136.0
+                ],
+                [
+                    0.072,
+                    192.0
+                ],
+                [
+                    0.078,
+                    270.4
+                ],
+                [
+                    0.084,
+                    332.0
+                ],
+                [
+                    0.09,
+                    393.6
+                ],
+                [
+                    0.0975,
+                    455.2
+                ],
+                [
+                    0.105,
+                    516.8
+                ],
+                [
+                    0.1125,
+                    578.4
+                ],
+                [
+                    0.12,
+                    640.0
+                ],
+                [
+                    0.126,
+                    673.6
+                ],
+                [
+                    0.132,
+                    707.2
+                ],
+                [
+                    0.138,
+                    740.8
+                ],
+                [
+                    0.144,
+                    774.4
+                ],
+                [
+                    0.15,
+                    808.0
+                ]
+            ],
+            "BP": 0,
+            "SPAdd": 0,
+            "Stance": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_1301_Passive"
         }
     },
     "130106": {
@@ -1383,6 +1710,25 @@ var _avatarskill_ = {
             "Type": "",
             "Tag": "",
             "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Params": [
+                []
+            ],
+            "BP": 0,
+            "SPAdd": 0,
+            "AttackType": "MazeNormal",
+            "Stance": [
+                1.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_1301_Normal"
+        },
+        "Live": {
+            "Name": "攻撃",
+            "MaxLevel": 1,
+            "Type": "",
+            "Tag": "",
+            "Desc": "敵を攻撃。戦闘に入った後、敵の対応する属性の靭性を削る。",
             "Params": [
                 []
             ],
@@ -1470,6 +1816,28 @@ var _avatarskill_ = {
             "Type": "Technique",
             "Tag": "",
             "Desc": "Immediately attacks the enemy. Upon entering battle, inflicts Besotted on all enemies, lasting for  <b>1042.01</b>  turn(s). And deals Fire DMG equal to  <b>104202.0%</b>  of Gallagher's ATK to all enemies.",
+            "Params": [
+                [
+                    2.0,
+                    0.5
+                ]
+            ],
+            "BP": 0,
+            "SPAdd": 0,
+            "AttackType": "Maze",
+            "Stance": [
+                2.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_1301_Maze"
+        },
+        "Live": {
+            "Name": "ヴィンテージ開封",
+            "MaxLevel": 1,
+            "Type": "秘技",
+            "Tag": "",
+            "Desc": "敵を攻撃。戦闘に入った後、敵全体を「酩酊」状態にする、 <b>#1[f]</b> ターン継続。敵全体にギャラガーの攻撃力 <b>#2[p]</b> 分の炎属性ダメージを与える。",
             "Params": [
                 [
                     2.0,

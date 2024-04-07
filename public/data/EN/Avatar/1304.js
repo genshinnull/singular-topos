@@ -181,6 +181,51 @@ var _avatarskill_ = {
                 0.0
             ],
             "Icon": "SkillIcon_1304_Normal"
+        },
+        "Live": {
+            "Name": "Straight Bet",
+            "MaxLevel": 9,
+            "Type": "Basic ATK",
+            "Tag": "Single Target",
+            "Desc": "Deals Imaginary DMG equal to @<b>#1[p]</b># of Aventurine's DEF to a single target enemy.",
+            "Params": [
+                [
+                    0.5
+                ],
+                [
+                    0.6
+                ],
+                [
+                    0.7
+                ],
+                [
+                    0.8
+                ],
+                [
+                    0.9
+                ],
+                [
+                    1.0
+                ],
+                [
+                    1.1
+                ],
+                [
+                    1.2
+                ],
+                [
+                    1.3
+                ]
+            ],
+            "BP": 1,
+            "SPAdd": 20.0,
+            "AttackType": "Normal",
+            "Stance": [
+                1.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_1304_Normal"
         }
     },
     "130402": {
@@ -645,6 +690,114 @@ var _avatarskill_ = {
                 0.0
             ],
             "Icon": "SkillIcon_1304_BP"
+        },
+        "Live": {
+            "Name": "Cornerstone Deluxe",
+            "MaxLevel": 15,
+            "Type": "Skill",
+            "Tag": "Defense",
+            "Desc": "Provides all allies with a Fortified Wager shield that can block DMG equal to @<b>#1[p]</b># of Aventurine's DEF plus @<b>#2[f]</b>#, lasting for <b>#3[f]</b> turn(s). When Fortified Wager is gained repeatedly, the Shield effect can stack, up to <b>#4[p]</b> of the current Shield effect provided by the Skill.",
+            "Params": [
+                [
+                    0.16,
+                    80.0,
+                    3.0,
+                    2.0
+                ],
+                [
+                    0.17,
+                    128.0,
+                    3.0,
+                    2.0
+                ],
+                [
+                    0.18,
+                    164.0,
+                    3.0,
+                    2.0
+                ],
+                [
+                    0.19,
+                    200.0,
+                    3.0,
+                    2.0
+                ],
+                [
+                    0.2,
+                    224.0,
+                    3.0,
+                    2.0
+                ],
+                [
+                    0.208,
+                    248.0,
+                    3.0,
+                    2.0
+                ],
+                [
+                    0.216,
+                    266.0,
+                    3.0,
+                    2.0
+                ],
+                [
+                    0.224,
+                    284.0,
+                    3.0,
+                    2.0
+                ],
+                [
+                    0.232,
+                    302.0,
+                    3.0,
+                    2.0
+                ],
+                [
+                    0.24,
+                    320.0,
+                    3.0,
+                    2.0
+                ],
+                [
+                    0.248,
+                    338.0,
+                    3.0,
+                    2.0
+                ],
+                [
+                    0.256,
+                    356.0,
+                    3.0,
+                    2.0
+                ],
+                [
+                    0.264,
+                    374.0,
+                    3.0,
+                    2.0
+                ],
+                [
+                    0.272,
+                    392.0,
+                    3.0,
+                    2.0
+                ],
+                [
+                    0.28,
+                    410.0,
+                    3.0,
+                    2.0
+                ]
+            ],
+            "BP": -1,
+            "SPAdd": 30.0,
+            "AttackType": "BPSkill",
+            "Stance": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_1304_BP"
         }
     },
     "130403": {
@@ -981,6 +1134,115 @@ var _avatarskill_ = {
             "Type": "Ultimate",
             "Tag": "Single Target",
             "Desc": "Randomly gains 1 to <b>#1[f]</b> points of Blind Bet. Then inflicts Unnerved on a single target enemy, lasting for <b>#4[f]</b> turn(s). And deals Imaginary DMG equal to @<b>#2[p]</b># of Aventurine's DEF to the single target enemy. When an ally hits an Unnerved enemy target, the CRIT DMG dealt increases by @<b>#3[p]</b>#.",
+            "Params": [
+                [
+                    7.0,
+                    1.62,
+                    0.09,
+                    3.0
+                ],
+                [
+                    7.0,
+                    1.728,
+                    0.096,
+                    3.0
+                ],
+                [
+                    7.0,
+                    1.836,
+                    0.102,
+                    3.0
+                ],
+                [
+                    7.0,
+                    1.944,
+                    0.108,
+                    3.0
+                ],
+                [
+                    7.0,
+                    2.052,
+                    0.114,
+                    3.0
+                ],
+                [
+                    7.0,
+                    2.16,
+                    0.12,
+                    3.0
+                ],
+                [
+                    7.0,
+                    2.295,
+                    0.1275,
+                    3.0
+                ],
+                [
+                    7.0,
+                    2.43,
+                    0.135,
+                    3.0
+                ],
+                [
+                    7.0,
+                    2.565,
+                    0.1425,
+                    3.0
+                ],
+                [
+                    7.0,
+                    2.7,
+                    0.15,
+                    3.0
+                ],
+                [
+                    7.0,
+                    2.808,
+                    0.156,
+                    3.0
+                ],
+                [
+                    7.0,
+                    2.916,
+                    0.162,
+                    3.0
+                ],
+                [
+                    7.0,
+                    3.024,
+                    0.168,
+                    3.0
+                ],
+                [
+                    7.0,
+                    3.132,
+                    0.174,
+                    3.0
+                ],
+                [
+                    7.0,
+                    3.24,
+                    0.18,
+                    3.0
+                ]
+            ],
+            "BP": 0,
+            "SPAdd": 5.0,
+            "SPNeed": 110.0,
+            "AttackType": "Ultra",
+            "Stance": [
+                3.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_1304_Ultra"
+        },
+        "Live": {
+            "Name": "Roulette Shark",
+            "MaxLevel": 15,
+            "Type": "Ultimate",
+            "Tag": "Single Target",
+            "Desc": "Randomly gains 1 to <b>#1[f]</b> points of Blind Bet. Then, inflicts Unnerved on a single target enemy for <b>#4[f]</b> turn(s) and deals Imaginary DMG equal to @<b>#2[p]</b># of Aventurine's DEF to the single target enemy. When an ally hits an Unnerved enemy target, the CRIT DMG dealt increases by @<b>#3[p]</b>#.",
             "Params": [
                 [
                     7.0,
@@ -1573,6 +1835,128 @@ var _avatarskill_ = {
                 0.0
             ],
             "Icon": "SkillIcon_1304_Passive"
+        },
+        "Live": {
+            "Name": "Shot Loaded Right",
+            "MaxLevel": 15,
+            "Type": "Talent",
+            "Tag": "Bounce",
+            "Desc": "For any single ally with Fortified Wager, their Effect RES increases by @<b>#4[p]</b>#, and when they get attacked, Aventurine gains 1 point of Blind Bet. When Aventurine has Fortified Wager, he can resist <u>Crowd Control debuffs</u>. This effect can trigger again after <b>#5[f]</b> turn(s). Aventurine additionally gains <b>#1[f]</b> point(s) of Blind Bet after getting attacked. Upon reaching 7 points of Blind Bet, Aventurine consumes the 7 points to launch a <b>#2[f]</b>-hit <u>follow-up attack</u>, with each hit dealing Imaginary DMG equal to @<b>#3[p]</b># of Aventurine's DEF to a single random enemy. Blind Bet is capped at <b>10</b> points.<br><br>@<b>Follow-Up Attack</b>#<br>Unleashes an extra attack on the target. This effect is triggered automatically when requirements are met.<br><br>@<b>Crowd Control debuff</b>#<br>Freeze, Entanglement, Imprisonment, Dominated, Outrage, Strong Reverberation, and Alien Dream",
+            "Params": [
+                [
+                    1.0,
+                    7.0,
+                    0.125,
+                    0.25,
+                    2.0
+                ],
+                [
+                    1.0,
+                    7.0,
+                    0.1375,
+                    0.275,
+                    2.0
+                ],
+                [
+                    1.0,
+                    7.0,
+                    0.15,
+                    0.3,
+                    2.0
+                ],
+                [
+                    1.0,
+                    7.0,
+                    0.1625,
+                    0.325,
+                    2.0
+                ],
+                [
+                    1.0,
+                    7.0,
+                    0.175,
+                    0.35,
+                    2.0
+                ],
+                [
+                    1.0,
+                    7.0,
+                    0.1875,
+                    0.375,
+                    2.0
+                ],
+                [
+                    1.0,
+                    7.0,
+                    0.20312,
+                    0.40625,
+                    2.0
+                ],
+                [
+                    1.0,
+                    7.0,
+                    0.21875,
+                    0.4375,
+                    2.0
+                ],
+                [
+                    1.0,
+                    7.0,
+                    0.23438,
+                    0.46875,
+                    2.0
+                ],
+                [
+                    1.0,
+                    7.0,
+                    0.25,
+                    0.5,
+                    2.0
+                ],
+                [
+                    1.0,
+                    7.0,
+                    0.2625,
+                    0.525,
+                    2.0
+                ],
+                [
+                    1.0,
+                    7.0,
+                    0.275,
+                    0.55,
+                    2.0
+                ],
+                [
+                    1.0,
+                    7.0,
+                    0.2875,
+                    0.575,
+                    2.0
+                ],
+                [
+                    1.0,
+                    7.0,
+                    0.3,
+                    0.6,
+                    2.0
+                ],
+                [
+                    1.0,
+                    7.0,
+                    0.3125,
+                    0.625,
+                    2.0
+                ]
+            ],
+            "BP": 0,
+            "SPAdd": 1.0,
+            "Stance": [
+                0.33333,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_1304_Passive"
         }
     },
     "130406": {
@@ -1634,6 +2018,25 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1304_Normal"
         },
         "v4": {
+            "Name": "Attack",
+            "MaxLevel": 1,
+            "Type": "",
+            "Tag": "",
+            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Params": [
+                []
+            ],
+            "BP": 0,
+            "SPAdd": 0,
+            "AttackType": "MazeNormal",
+            "Stance": [
+                1.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_1304_Normal"
+        },
+        "Live": {
             "Name": "Attack",
             "MaxLevel": 1,
             "Type": "",
@@ -1732,6 +2135,30 @@ var _avatarskill_ = {
             "Type": "Technique",
             "Tag": "Defense",
             "Desc": "After using the Technique, 1 of the following effects will be granted:<br>There is a chance for DEF to increase by <b>#1[p]</b>.<br>There is a high chance for DEF to increase by <b>#2[p]</b>.<br>There is a small chance for DEF to increase by <b>#3[p]</b>.<br><br>Note that when this Technique is used repeatedly, the acquired effect with the highest buff value is retained.<br>When the next battle starts, increases all allies' DEF by the corresponding value, lasting for <b>#4[f]</b> turn(s).",
+            "Params": [
+                [
+                    0.24,
+                    0.36,
+                    0.6,
+                    3.0
+                ]
+            ],
+            "BP": 0,
+            "SPAdd": 0,
+            "AttackType": "Maze",
+            "Stance": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_1304_Maze"
+        },
+        "Live": {
+            "Name": "The Red or the Black",
+            "MaxLevel": 1,
+            "Type": "Technique",
+            "Tag": "Defense",
+            "Desc": "After using the Technique, 1 of the following effects will be granted:<br>There is a chance for DEF to increase by <b>#1[p]</b>.<br>There is a high chance for DEF to increase by <b>#2[p]</b>.<br>There is a small chance for DEF to increase by <b>#3[p]</b>.<br><br>When this Technique is used repeatedly, the acquired effect with the highest buff value is retained.<br>When the next battle starts, increases all allies' DEF by the corresponding value, lasting for <b>#4[f]</b> turn(s).",
             "Params": [
                 [
                     0.24,
