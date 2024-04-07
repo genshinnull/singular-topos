@@ -988,8 +988,10 @@ $(function () {
     }
 
     function renderAvatarAfter(i) {
-        this_avatar_vers = getVerAvatar(this_avatar.V)
-        this_avatar_cur_ver = this_avatar_vers[1]
+        if (unchanged) {
+            this_avatar_vers = getVerAvatar(this_avatar.V)
+            this_avatar_cur_ver = this_avatar_vers[1]
+        }
         cur_avatar_page = i
         var mats = this_avatar.Mat
         if (!mats) {
