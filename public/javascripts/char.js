@@ -1517,7 +1517,19 @@ $(function () {
                 if (S.MaxLevel == 15) recommendLV = 10
                 if (S.MaxLevel == 9) recommendLV = 6
                 if (S.Stance) {
-                    var stanceshow = `<img class='elem_' src='${imgpre}images/Element/${this_avatar.Element}.png'>-` + (S.Stance[0] ? ('| ' + txt.Avatar_StanceBreak_Specific[0][lang] + "<color style='color:#" + elemcolor[this_avatar.Element] + "'><b>" + S.Stance[0] + '</b></color> ') : '') + (S.Stance[1] ? ('| ' + txt.Avatar_StanceBreak_Specific[1][lang] + "<color style='color:#" + elemcolor[this_avatar.Element] + "'><b>" + S.Stance[1] + '</b></color> ') : '') + (S.Stance[2] ? ('| ' + txt.Avatar_StanceBreak_Specific[2][lang] + "<color style='color:#" + elemcolor[this_avatar.Element] + "'><b>" + S.Stance[2] + '</b></color> ') : '')
+                    var stance_0 = S.Stance[0]
+                    var stance_1 = S.Stance[1]
+                    var stance_2 = S.Stance[2]
+                    if (!Number.isInteger(stance_0)) {
+                        stance_0 = (stance_0 * 3).toFixed(0) + "/3"
+                    }
+                    if (!Number.isInteger(stance_1)) {
+                        stance_1 = (stance_1 * 3).toFixed(0) + "/3"
+                    }
+                    if (!Number.isInteger(stance_2)) {
+                        stance_2 = (stance_2 * 3).toFixed(0) + "/3"
+                    }
+                    var stanceshow = `<img class='elem_' src='${imgpre}images/Element/${this_avatar.Element}.png'>-` + (stance_0 ? ('| ' + txt.Avatar_StanceBreak_Specific[0][lang] + "<color style='color:#" + elemcolor[this_avatar.Element] + "'><b>" + stance_0 + '</b></color> ') : '') + (stance_1 ? ('| ' + txt.Avatar_StanceBreak_Specific[1][lang] + "<color style='color:#" + elemcolor[this_avatar.Element] + "'><b>" + stance_1 + '</b></color> ') : '') + (stance_2 ? ('| ' + txt.Avatar_StanceBreak_Specific[2][lang] + "<color style='color:#" + elemcolor[this_avatar.Element] + "'><b>" + stance_2 + '</b></color> ') : '')
                 } else {
                     var stanceshow = ''
                 }
