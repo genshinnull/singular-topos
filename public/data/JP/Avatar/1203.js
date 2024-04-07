@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "120301": {
         "Pre": {
-            "Name": "Thorns of the Abyss",
+            "Name": "黒淵の棘",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Imaginary DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Luocha's ATK to a single enemy.",
+            "Type": "通常攻撃",
+            "Tag": "単体攻撃",
+            "Desc": "指定した敵単体に羅刹の攻撃力@ <b>#1[p]</b> #分の虚数属性ダメージを与える。",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "120302": {
         "Pre": {
-            "Name": "Prayer of Abyss Flower",
+            "Name": "白花の祈望",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Restore",
-            "Desc": "After using his Skill, Luocha immediately restores the target ally's HP equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Luocha's ATK plus <color style='color:#f29e38;'><b>#2[f]</b></color>. Meanwhile, Luocha gains 1 stack of Abyss Flower.<br>When any ally's HP percentage drops to <b>#3[p]</b> or lower, an effect equivalent to Luocha's Skill will immediately be triggered and applied to this ally for one time (without consuming Skill Points). This effect can be triggered again after <b>#4[f]</b> turn(s).",
+            "Type": "戦闘スキル",
+            "Tag": "回復",
+            "Desc": "戦闘スキルを発動した後、指定した味方単体のHPを、羅刹の攻撃力@ <b>#1[p]</b> #+@ <b>#2[f]</b> #回復し、羅刹は「白花の刻」を1層獲得する。<br>任意の味方単体の残りHPが <b>#3[p]</b> 以下の時、その味方をターゲットとして、羅刹の戦闘スキルと同等の効果が1回発動される、この行動はSPを消費しない。この効果は <b>#4[f]</b> ターン後に再度発動できる。",
             "Params": [
                 [
                     0.4,
@@ -160,11 +160,11 @@ var _avatarskill_ = {
     },
     "120303": {
         "Pre": {
-            "Name": "Death Wish",
+            "Name": "帰葬の成就",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "AoE",
-            "Desc": "Removes <b>#2[f]</b> <u>buff(s)</u> from all enemies and deals all enemies Imaginary DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Luocha's ATK. At the same time, Luocha gains 1 stack of Abyss Flower.",
+            "Type": "必殺技",
+            "Tag": "全体攻撃",
+            "Desc": "敵全体の<u>バフ</u>を <b>#2[f]</b> つ解除し、敵全体に羅刹の攻撃力@ <b>#1[p]</b> #分の虚数属性ダメージを与える。羅刹は「白花の刻」を1層獲得する。<br><br>@<b>バフ</b>#<br>戦闘に有益な効果をもたらす持続状態。特殊な説明がない限り解除可能。",
             "Params": [
                 [
                     1.2,
@@ -241,11 +241,11 @@ var _avatarskill_ = {
     },
     "120304": {
         "Pre": {
-            "Name": "Cycle of Life",
+            "Name": "生命の輪廻",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "Restore",
-            "Desc": "When Abyss Flower reaches <b>#1[f]</b> stacks, Luocha consumes all stacks of Abyss Flower to deploy a Field against the enemy.<br>When any enemy in the Field is attacked by an ally, the attacking ally's HP is immediately restored by an amount equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of Luocha's ATK plus <color style='color:#f29e38;'><b>#4[f]</b></color>.<br>The Field's effect lasts for <b>#3[f]</b> turns. When Luocha is <u>knocked down</u>, the Field will be dispelled.",
+            "Type": "天賦",
+            "Tag": "回復",
+            "Desc": "「白花の刻」が <b>#1[f]</b> 層に達した時、羅刹が「白花の刻」をすべて消費し、結界を張る。<br>結界内の任意の敵が攻撃を受けた後、攻撃を行った味方は羅刹の攻撃力@ <b>#2[p]</b> #+@ <b>#4[f]</b> #のHPを回復する。<br>結界は <b>#3[f]</b> ターン継続する。羅刹が<u>戦闘不能状態</u>になった時、結界は解除される。<br><br>@<b>戦闘不能状態</b>#<br>味方の残りHPが0になるとこの特殊状態に入る。この状態のキャラは戦闘を続けることができない。",
             "Params": [
                 [
                     2.0,
@@ -350,11 +350,11 @@ var _avatarskill_ = {
     },
     "120306": {
         "Pre": {
-            "Name": "Attack",
+            "Name": "攻撃",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "敵を攻撃。戦闘に入った後、敵の対応する属性の靭性を削る。",
             "Params": [
                 []
             ],
@@ -371,11 +371,11 @@ var _avatarskill_ = {
     },
     "120307": {
         "Pre": {
-            "Name": "Mercy of a Fool",
+            "Name": "愚者の悲哀",
             "MaxLevel": 1,
-            "Type": "Technique",
-            "Tag": "Restore",
-            "Desc": "After the Technique is used, the Talent will be immediately triggered at the start of the next battle.",
+            "Type": "秘技",
+            "Tag": "回復",
+            "Desc": "秘技を使用した後、次の戦闘開始時、天賦を発動する。",
             "Params": [
                 []
             ],

@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "110701": {
         "Pre": {
-            "Name": "I Want to Help",
+            "Name": "나도 도움이 되고 싶어",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Physical DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Clara's ATK to a single enemy.",
+            "Type": "일반 공격",
+            "Tag": "단일 공격",
+            "Desc": "지정된 단일 적에게 클라라 공격력 @<b>#1[p]</b>#만큼의 물리 속성 피해를 준다",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "110702": {
         "Pre": {
-            "Name": "Svarog Watches Over You",
+            "Name": "스바로그 씨가 보고 있어",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "AoE",
-            "Desc": "Deals Physical DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Clara's ATK to all enemies, and additionally deals Physical DMG equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of Clara's ATK to enemies marked by Svarog with a Mark of Counter.<br>All Marks of Counter will be removed after this Skill is used.",
+            "Type": "전투 스킬",
+            "Tag": "범위 공격",
+            "Desc": "모든 적에게 클라라 공격력 @<b>#1[p]</b>#만큼의 물리 속성 피해를 주며 스바로그에게 [반격 표식]이 부여된 모든 적에게 추가로 클라라 공격력 @<b>#2[p]</b>#만큼의 물리 속성 피해를 준다.<br>전투 스킬 발동 후 모든 [반격 표식]이 무효화된다",
             "Params": [
                 [
                     0.6,
@@ -130,11 +130,11 @@ var _avatarskill_ = {
     },
     "110703": {
         "Pre": {
-            "Name": "Promise, Not Command",
+            "Name": "명령 아닌 약속",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "Enhance",
-            "Desc": "After Clara uses Ultimate, DMG dealt to her is reduced by an extra <color style='color:#f29e38;'><b>#4[p]</b></color>, and she has greatly increased chances of being attacked by enemies for <b>#3[f]</b> turn(s).<br>In addition, Svarog's <u>Counter</u> is enhanced. When an ally is attacked, Svarog immediately launches a <u>Counter</u>, and its DMG multiplier against the enemy increases by <color style='color:#f29e38;'><b>#2[p]</b></color>. Enemies adjacent to it take <b>50%</b> of the DMG dealt to the target enemy. Enhanced <u>Counter(s)</u> can take effect <b>#5[f]</b> time(s).<br>Hidden Stat: #1[f]",
+            "Type": "필살기",
+            "Tag": "강화",
+            "Desc": "필살기 발동 후 클라라가 적에게 받는 피해가 추가로 @<b>#4[p]</b># 감소하고, 적에게 피격될 확률이 대폭 증가한다. 지속 시간: <b>#3[f]</b>턴.<br>동시에 스바로그의 <u>반격</u>이 강화되어 임의의 아군이 피격 후 스바로그는 바로 <u>반격</u>하며, 적에게 가하는 피해 배율이 @<b>#2[p]</b># 증가하고 인접한 목표에게 주목표에게 가하는 <b>50%</b>만큼의 피해를 준다. 강화 효과는 <b>#5[f]</b>회 적용된다<br><br>@<b>반격</b>#<br>목표가 공격을 받으면 자동으로 발동되는 효과. 공격자에게 추가로 공격을 1회 발동한다.\\n반격은 추가 공격으로 간주한다",
             "Params": [
                 [
                     5.0,
@@ -256,11 +256,11 @@ var _avatarskill_ = {
     },
     "110704": {
         "Pre": {
-            "Name": "Because We're Family",
+            "Name": "우리는 가족이니까",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "Single Target",
-            "Desc": "Under the protection of Svarog, DMG taken by Clara when hit by enemy attacks is reduced by <b>#3[p]</b>. Svarog will mark enemies who attack Clara with his Mark of Counter and retaliate with a <u>Counter</u>, dealing Physical DMG equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of Clara's ATK.<br>Hidden Stat: #1[f]",
+            "Type": "특성",
+            "Tag": "단일 공격",
+            "Desc": "스바로그의 가호하에 클라라가 적에게 받는 피해가 <b>#3[p]</b> 감소한다. 스바로그는 클라라를 공격한 적에게 [반격 표식]을 남기고 스바로그의 <u>반격</u>을 받아 클라라 공격력 @<b>#2[p]</b>#만큼의 물리 속성 피해를 가한다",
             "Params": [
                 [
                     1.0,
@@ -350,11 +350,11 @@ var _avatarskill_ = {
     },
     "110706": {
         "Pre": {
-            "Name": "Attack",
+            "Name": "공격",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "적을 공격하며, 전투 진입 후 적에게 대응하는 속성의 강인성을 소모시킨다",
             "Params": [
                 []
             ],
@@ -371,11 +371,11 @@ var _avatarskill_ = {
     },
     "110707": {
         "Pre": {
-            "Name": "A Small Price for Victory",
+            "Name": "승리를 위한 작은 대가",
             "MaxLevel": 1,
-            "Type": "Technique",
+            "Type": "비술",
             "Tag": "",
-            "Desc": "Immediately attacks the enemy. Upon entering battle, the chance Clara will be attacked by enemies increases for <b>#1[f]</b> turn(s).<br>Hidden Stat: #2[f]",
+            "Desc": "적을 바로 공격하며, 전투 진입 후 클라라가 적에게 피격될 확률이 증가한다. 지속 시간: <b>#1[f]</b>턴",
             "Params": [
                 [
                     2.0,

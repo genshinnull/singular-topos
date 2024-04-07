@@ -7,7 +7,7 @@ var _avatarskill_ = {
             "MaxLevel": 9,
             "Type": "Basic ATK",
             "Tag": "Single Target",
-            "Desc": "Deals Fire DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Topaz's ATK to a single enemy.",
+            "Desc": "Deals Fire DMG equal to @<b>#1[p]</b># of Topaz's ATK to a single enemy.",
             "Params": [
                 [
                     0.5
@@ -54,7 +54,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Skill",
             "Tag": "Single Target",
-            "Desc": "Inflicts a single target enemy with a Proof of Debt status, increasing the DMG it takes from <u>follow-up attacks</u> by <color style='color:#f29e38;'><b>#2[p]</b></color>. Proof of Debt only takes effect on the most recent target it is applied to. If there are no enemies inflicted with Proof of Debt on the field when an ally's turn starts or when an ally takes action, Topaz will inflict a random enemy with Proof of Debt.<br>Numby deals Fire DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Topaz's ATK to this target. Using this Skill to deal DMG is considered as launching a <u>follow-up attack</u>.",
+            "Desc": "Inflicts a single target enemy with a Proof of Debt status, increasing the DMG it takes from <u>follow-up attacks</u> by @<b>#2[p]</b>#. Proof of Debt only takes effect on the most recent target it is applied to. If there are no enemies inflicted with Proof of Debt on the field when an ally's turn starts or when an ally takes action, Topaz will inflict a random enemy with Proof of Debt.<br>Numby deals Fire DMG equal to @<b>#1[p]</b># of Topaz's ATK to this target. Using this Skill to deal DMG is considered as launching a <u>follow-up attack</u>.<br><br>@<b>Follow-Up Attack</b>#<br>Unleashes an extra attack on the target. This effect is triggered automatically when requirements are met.",
             "Params": [
                 [
                     0.75,
@@ -134,7 +134,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Ultimate",
             "Tag": "Enhance",
-            "Desc": "Numby enters the Windfall Bonanza! state and its DMG multiplier increases by <color style='color:#f29e38;'><b>#1[p]</b></color> and CRIT DMG increases by <color style='color:#f29e38;'><b>#2[p]</b></color>. Also, when enemies with Proof of Debt are hit by an ally's Basic ATK, Skill, or Ultimate, Numby's action is Advanced Forward by <b>#3[p]</b>. Numby exits the Windfall Bonanza! state after using <b>#4[f]</b> attacks.",
+            "Desc": "Numby enters the Windfall Bonanza! state and its DMG multiplier increases by @<b>#1[p]</b># and CRIT DMG increases by @<b>#2[p]</b>#. Also, when enemies with Proof of Debt are hit by an ally's Basic ATK, Skill, or Ultimate, Numby's action is Advanced Forward by <b>#3[p]</b>. Numby exits the Windfall Bonanza! state after using <b>#4[f]</b> attacks.",
             "Params": [
                 [
                     0.75,
@@ -245,7 +245,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Talent",
             "Tag": "Single Target",
-            "Desc": "Summons Numby at the start of battle. Numby has <b>#1[f]</b> SPD by default. When taking action, Numby launches <u>follow-up attacks</u> on a single enemy target afflicted with Proof of Debt, dealing Fire DMG equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of Topaz's ATK.<br>When enemies afflicted with Proof of Debt receive an ally's follow-up attacks, Numby's action is Advanced Forward by <b>#3[p]</b>. The action Advance Forward effect cannot be triggered during Numby's own turn.<br>When Topaz is <u>downed</u>, Numby disappears.",
+            "Desc": "Summons Numby at the start of battle. Numby has <b>#1[f]</b> SPD by default. When taking action, Numby launches <u>follow-up attacks</u> on a single enemy target afflicted with Proof of Debt, dealing Fire DMG equal to @<b>#2[p]</b># of Topaz's ATK.<br>When enemies afflicted with Proof of Debt receive an ally's follow-up attacks, Numby's action is Advanced Forward by <b>#3[p]</b>. The action Advance Forward effect cannot be triggered during Numby's own turn.<br>When Topaz is <u>downed</u>, Numby disappears.<br><br>@<b>Downed State</b>#<br>An ally will be incapacitated once their HP is reduced to 0.",
             "Params": [
                 [
                     80.0,

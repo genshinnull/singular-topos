@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "130301": {
         "Pre": {
-            "Name": "Threading Fragrance",
+            "Name": "幽蘭の調べ",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Ice DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Ruan Mei's ATK to a single target enemy.",
+            "Type": "通常攻撃",
+            "Tag": "単体攻撃",
+            "Desc": "指定した敵単体にルアン・メェイの攻撃力@ <b>#1[p]</b> #分の氷属性ダメージを与える。",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "130302": {
         "Pre": {
-            "Name": "String Sings Slow Swirls",
+            "Name": "緩く捻りて",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Support",
-            "Desc": "After using her Skill, Ruan Mei gains Overtone, lasting for <b>#3[f]</b> turn(s). This duration decreases by 1 at the start of Ruan Mei's turn. When Ruan Mei has Overtone, all allies' DMG increases by <color style='color:#f29e38;'><b>#1[p]</b></color> and Weakness Break Efficiency increases by <b>#2[p]</b>.",
+            "Type": "戦闘スキル",
+            "Tag": "サポート",
+            "Desc": "戦闘スキルを発動した後、ルアン・メェイは <b>#3[f]</b> ターン継続する「弦外の音」を獲得する。ルアン・メェイのターンが回ってくるたびに、「弦外の音」の継続時間-1ターン。ルアン・メェイに「弦外の音」がある時、味方全体の与ダメージ+@ <b>#1[p]</b> #、弱点撃破効率+ <b>#2[p]</b> 。",
             "Params": [
                 [
                     0.16,
@@ -145,11 +145,11 @@ var _avatarskill_ = {
     },
     "130303": {
         "Pre": {
-            "Name": "Petals to Stream, Repose in Dream",
+            "Name": "花に濡れても雫は払わず",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "Support",
-            "Desc": "Ruan Mei deploys a field that lasts for <b>#2[f]</b> turns. The field's duration decreases by 1 at the start of her turn.<br>While inside the field, all allies' All-Type RES PEN increases by <color style='color:#f29e38;'><b>#1[p]</b></color> and their attacks apply Thanatoplum Rebloom to the enemies hit.<br>When these enemies attempt to recover from Weakness Break, Thanatoplum Rebloom is triggered, extending the duration of their Weakness Break, delaying their action by an amount equal to <b>#3[p]</b> of Ruan Mei's Break Effect plus <b>#4[p]</b>, and dealing Break DMG equal to <color style='color:#f29e38;'><b>#5[p]</b></color> of Ruan Mei's Ice Break DMG.<br>Enemy targets cannot have Thanatoplum Rebloom re-applied to them until they recover from Weakness Break.",
+            "Type": "必殺技",
+            "Tag": "サポート",
+            "Desc": "ルアン・メェイが結界を展開する、 <b>#2[f]</b> ターン継続。ルアン・メェイのターンが回ってくるたびに結界の継続時間-1ターン。<br>結界が存在する時、味方全体の全耐性貫通+@ <b>#1[p]</b> #、かつ味方が攻撃を行った後、敵に「残梅」を付与する。<br>敵が<u>弱点撃破状態</u>から回復しようとする時に「残梅」が発動する。敵の<u>弱点撃破状態</u>を<u>延長</u>し、行動順をルアン・メェイの撃破特効 <b>#3[p]</b> + <b>#4[p]</b> 遅延させ、ルアン・メェイの氷属性弱点撃破ダメージ@ <b>#5[p]</b> #分の<u>弱点撃破ダメージ</u>を与える。<br>敵が<u>弱点撃破状態</u>から回復するまで、再度「残梅」を付与することはできない。<br><br>@<b>弱点撃破状態</b>#<br>敵の靭性が0まで削られた時に入る特殊状態。この状態になった敵は行動順が遅延される。<br><br>@<b>行動遅延</b>#<br>対象の次の行動までの間隔が長くなる。<br><br>@<b>弱点撃破ダメージ</b>#<br>撃破特効以外のステータスに左右されないダメージ。キャラクターレベルと敵の最大靭性が高いほど、与える弱点撃破ダメージはアップする。",
             "Params": [
                 [
                     0.15,
@@ -271,11 +271,11 @@ var _avatarskill_ = {
     },
     "130304": {
         "Pre": {
-            "Name": "Somatotypical Helix",
+            "Name": "フラクタルの螺旋",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "Support",
-            "Desc": "Increases SPD by <color style='color:#f29e38;'><b>#1[p]</b></color> for the team (excluding this character). When allies Break an enemy target's Weakness, Ruan Mei deals to this enemy target Break DMG equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of her Ice Break DMG.",
+            "Type": "天賦",
+            "Tag": "サポート",
+            "Desc": "自身を除く味方全体の速度@+ <b>#1[p]</b> #。敵を弱点撃破した後、その敵にルアン・メェイの氷属性弱点撃破ダメージ@ <b>#2[p]</b> #分の<u>弱点撃破ダメージ</u>を与える。",
             "Params": [
                 [
                     0.08,
@@ -350,11 +350,11 @@ var _avatarskill_ = {
     },
     "130306": {
         "Pre": {
-            "Name": "Attack",
+            "Name": "攻撃",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "敵を攻撃。戦闘に入った後、敵の対応する属性の靭性を削る。",
             "Params": [
                 []
             ],
@@ -371,11 +371,11 @@ var _avatarskill_ = {
     },
     "130307": {
         "Pre": {
-            "Name": "Silken Serenade",
+            "Name": "琴拭い、霓裳撫でる",
             "MaxLevel": 1,
-            "Type": "Technique",
-            "Tag": "Enhance",
-            "Desc": "After using the Technique, gains Silken Serenade. At the start of the next battle, automatically triggers the Skill for <b>#1[f]</b> time(s) without consuming Skill Points.<br>In Simulated Universe, when Ruan Mei has Silken Serenade, the team actively attacking enemies will always be regarded as attacking their Weakness to enter battle, and this attack can reduce all enemies' Toughness regardless of Weakness types. When breaking Weakness, triggers Weakness Break Effect corresponding to the attacker's Type. For every Blessing in possession (up to a maximum of <b>#4[f]</b> Blessings), additionally increases the Toughness-Reducing DMG of this attack by <b>#2[p]</b>. After breaking an enemy target's Weakness, additionally deals to the enemy target Break DMG equal to <b>#3[p]</b> of Ruan Mei's Ice Break DMG.",
+            "Type": "秘技",
+            "Tag": "強化",
+            "Desc": "秘技を使用した後、「琴拭い、霓裳撫でる」を獲得する。「琴拭い、霓裳撫でる」がある時、次の戦闘開始時に自動で戦闘スキルを <b>#1[f]</b> 回発動する。この効果発動はSPを消費しない。<br>模擬宇宙の中で、ルアン・メェイに「琴拭い、霓裳撫でる」がある場合、味方が敵を先制攻撃して戦闘に入る時、弱点属性を攻撃して戦闘に入ったと見なされる。また、その回の攻撃は弱点属性を無視して敵全体の靭性を削る。敵を弱点撃破した場合、攻撃者の属性に対応する弱点撃破効果を発動する。所持する祝福1つにつき、さらにその回の攻撃の削靭ダメージ+ <b>#2[p]</b> 、敵を弱点撃破した後、さらにルアン・メェイの氷属性弱点撃破ダメージ <b>#3[p]</b> 分の弱点撃破ダメージを与える。祝福は最大で <b>#4[f]</b> 個までカウントされる。",
             "Params": [
                 [
                     1.0,

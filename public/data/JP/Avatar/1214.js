@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "121401": {
         "Pre": {
-            "Name": "Mara-Sunder Awl",
+            "Name": "破魔錐",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals <color style='color:#f29e38;'><b>#1[p]</b></color> of Xueyi's ATK as Quantum DMG to a single target enemy.",
+            "Type": "通常攻撃",
+            "Tag": "単体攻撃",
+            "Desc": "指定した敵単体に雪衣の攻撃力@ <b>#1[p]</b> #分の量子属性ダメージを与える。",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "121402": {
         "Pre": {
-            "Name": "Iniquity Obliteration",
+            "Name": "諸悪摂伏",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Blast",
-            "Desc": "Deals Quantum DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Xueyi's ATK to a single enemy, and Quantum DMG equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of Xueyi's ATK to any adjacent enemies.",
+            "Type": "戦闘スキル",
+            "Tag": "拡散攻撃",
+            "Desc": "指定した敵単体に雪衣の攻撃力@ <b>#1[p]</b> #分の量子属性ダメージを与え、隣接する敵に雪衣の攻撃力@ <b>#2[p]</b> #分の量子属性ダメージを与える。",
             "Params": [
                 [
                     0.7,
@@ -130,11 +130,11 @@ var _avatarskill_ = {
     },
     "121403": {
         "Pre": {
-            "Name": "Divine Castigation",
+            "Name": "身を貫く天罰",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "Single Target",
-            "Desc": "Deals Quantum DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Xueyi's ATK to a single target enemy. This attack ignores Weakness Types and reduces the enemy's Toughness. When the enemy's Weakness is Broken, the Quantum Weakness Break effect is triggered.<br>In this attack, the more Toughness is reduced, the higher the DMG will be dealt, up to a max of <color style='color:#f29e38;'><b>#3[p]</b></color> increase.<br>Hidden Stat: #2[f]",
+            "Type": "必殺技",
+            "Tag": "単体攻撃",
+            "Desc": "指定した敵単体に雪衣の攻撃力@ <b>#1[p]</b> #分の量子属性ダメージを与え、弱点属性を無視して敵の靭性を削る。敵を弱点撃破した時、量子属性の弱点撃破効果を触発する。<br>削った靭性が多いほど、その回の攻撃の与ダメージがアップする、最大で与ダメージ+@ <b>#3[p]</b> #。",
             "Params": [
                 [
                     1.5,
@@ -226,11 +226,11 @@ var _avatarskill_ = {
     },
     "121404": {
         "Pre": {
-            "Name": "Karmic Perpetuation",
+            "Name": "十王の聖裁、業報は常に在り",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "Bounce",
-            "Desc": "When Xueyi reduces enemy Toughness with attacks, Karma will be stacked. The more Toughness is reduced, the more stacks of Karma are added, up to <b>#1[f]</b> stacks.<br>When Xueyi's allies reduce enemy Toughness with attacks, Xueyi gains <b>#3[f]</b> stack(s) of Karma.<br>When Karma reaches the max number of stacks, consumes all current Karma stacks and immediately launches a <u>follow-up attack</u> against an enemy target, dealing DMG for 3 times, with each time dealing Quantum DMG equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of Xueyi's ATK to a single random enemy. This follow-up attack will not add Karma stacks.",
+            "Type": "天賦",
+            "Tag": "バウンド",
+            "Desc": "雪衣が攻撃を行って敵の靭性を削った時、「悪業」を獲得する。削った靭性が多いほど、獲得する「悪業」層数がアップする、最大で <b>#1[f]</b> 層獲得できる。<br>雪衣以外の味方が攻撃を行って敵の靭性を削った後、雪衣は「悪業」を <b>#3[f]</b> 層獲得する。<br>「悪業」が上限に達した時、すべての「悪業」を消費して敵に<u>追加攻撃</u>を行い、3ヒットする。1ヒットごとにランダムな敵単体に雪衣の攻撃力@ <b>#2[p]</b> #分の量子属性ダメージを与える。この追加攻撃で「悪業」を獲得することはできない。<br><br>@<b>追加攻撃</b>#<br>条件を満たした時に自動で発動し、さらにターゲットに攻撃を1回行う。",
             "Params": [
                 [
                     8.0,
@@ -320,11 +320,11 @@ var _avatarskill_ = {
     },
     "121406": {
         "Pre": {
-            "Name": "Attack",
+            "Name": "攻撃",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "敵を攻撃。戦闘に入った後、敵の対応する属性の靭性を削る。",
             "Params": [
                 []
             ],
@@ -341,11 +341,11 @@ var _avatarskill_ = {
     },
     "121407": {
         "Pre": {
-            "Name": "Summary Execution",
+            "Name": "斬、即決",
             "MaxLevel": 1,
-            "Type": "Technique",
+            "Type": "秘技",
             "Tag": "",
-            "Desc": "Immediately attacks the enemy. After entering combat, deals <b>#1[p]</b> of Xueyi's ATK as Quantum DMG to all enemies.",
+            "Desc": "敵を攻撃。戦闘開始後、敵全体に雪衣の攻撃力 <b>#1[p]</b> 分の量子属性ダメージを与える。",
             "Params": [
                 [
                     0.8

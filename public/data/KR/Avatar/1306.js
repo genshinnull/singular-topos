@@ -48,11 +48,11 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1306_Normal"
         },
         "Live": {
-            "Name": "Monodrama",
+            "Name": "모노드라마",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Quantum DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Sparkle's ATK to a single target enemy.",
+            "Type": "일반 공격",
+            "Tag": "단일 공격",
+            "Desc": "지정된 단일 적에게 스파클 공격력의 @<b>#1[p]</b>#만큼 양자 속성 피해를 가한다",
             "Params": [
                 [
                     0.5
@@ -203,11 +203,11 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1306_BP"
         },
         "Live": {
-            "Name": "Dreamdiver",
+            "Name": "꿈을 헤엄치는 물고기",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Support",
-            "Desc": "Increases the CRIT DMG of a single target ally by <color style='color:#f29e38;'><b>#1[p]</b></color> of Sparkle's CRIT DMG plus <color style='color:#f29e38;'><b>#2[p]</b></color>, lasting for <b>#3[f]</b> turn(s). And at the same time, Advances Forward this ally's action by <b>#4[p]</b>.<br>When Sparkle uses this ability on herself, the Action Advance effect will not trigger.",
+            "Type": "전투 스킬",
+            "Tag": "서포트",
+            "Desc": "지정된 단일 아군의 치명타 피해가 스파클 치명타 피해의 @<b>#1[p]</b>#에 @<b>#2[p]</b>#를 더한 값만큼 증가한다. 지속 시간: <b>#3[f]</b>턴. 또한, 해당 목표의 행동 게이지가 <b>#4[p]</b> 증가한다.<br>스파클이 자신에게 해당 스킬을 발동하면 행동 게이지 증가 효과가 발동하지 않는다",
             "Params": [
                 [
                     0.12,
@@ -422,11 +422,11 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1306_Ultra"
         },
         "Live": {
-            "Name": "The Hero with a Thousand Faces",
+            "Name": "천의 얼굴",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "Support",
-            "Desc": "Recovers <b>#2[f]</b> Skill Points for the team and grants all allies Cipher. For allies with Cipher, each stack of the DMG Boost effect provided by Sparkle's Talent additionally increases by <color style='color:#f29e38;'><b>#3[p]</b></color>, lasting for <b>#4[f]</b> turns.<br>Hidden Stat: #1[f]",
+            "Type": "필살기",
+            "Tag": "서포트",
+            "Desc": "아군의 전투 스킬 포인트를 <b>#2[f]</b>pt 회복하고 모든 아군이 [기이한 수수께끼] 효과를 획득한다. [기이한 수수께끼]를 보유한 아군은 스파클 특성으로 발동되는 피해 증가 효과가 스택당 추가로 @<b>#3[p]</b># 증가한다. 지속 시간: <b>#4[f]</b>턴",
             "Params": [
                 [
                     2.0,
@@ -640,11 +640,11 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1306_Passive"
         },
         "Live": {
-            "Name": "Red Herring",
+            "Name": "서술 트릭",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "Support",
-            "Desc": "While Sparkle is on the battlefield, additionally increases the max number of Skill Points by <b>#3[f]</b>. Whenever an ally consumes 1 Skill Point, all allies' DMG dealt increases by <color style='color:#f29e38;'><b>#2[p]</b></color>. This effect lasts for <b>#1[f]</b> turn(s) and can stack up to <b>#4[f]</b> time(s).",
+            "Type": "특성",
+            "Tag": "서포트",
+            "Desc": "스파클이 필드에 있을 시 전투 스킬 포인트 최대치가 추가로 <b>#3[f]</b>pt 증가한다. 아군이 전투 스킬 포인트를 1pt 소모할 때마다 모든 아군이 가하는 피해가 @<b>#2[p]</b># 증가한다, 해당 효과 지속 시간: <b>#1[f]</b>턴, 최대 중첩수: <b>#4[f]</b>스택",
             "Params": [
                 [
                     2.0,
@@ -768,11 +768,11 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1306_Normal"
         },
         "Live": {
-            "Name": "Attack",
+            "Name": "공격",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "적을 공격하며, 전투 진입 후 적에게 대응하는 속성의 강인성을 소모시킨다",
             "Params": [
                 []
             ],
@@ -811,11 +811,11 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1306_Maze"
         },
         "Live": {
-            "Name": "Unreliable Narrator",
+            "Name": "믿을 수 없는 화자",
             "MaxLevel": 1,
-            "Type": "Technique",
-            "Tag": "Support",
-            "Desc": "Using the Technique grants all allies Misdirect for <b>#2[f]</b> seconds. Characters with Misdirect will not be detected by enemies, and entering battle in the Misdirect state recovers <b>#1[f]</b> Skill Point(s) for the team.",
+            "Type": "비술",
+            "Tag": "서포트",
+            "Desc": "비술 사용 후 모든 아군이 <b>#2[f]</b>초 동안 [미혹] 상태에 진입한다. [미혹] 상태에선 적에게 들키지 않으며, [미혹] 중에 전투 진입 시 아군이 전투 스킬 포인트를 <b>#1[f]</b>pt 회복한다",
             "Params": [
                 [
                     3.0,

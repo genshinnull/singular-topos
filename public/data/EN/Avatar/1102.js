@@ -7,7 +7,7 @@ var _avatarskill_ = {
             "MaxLevel": 9,
             "Type": "Basic ATK",
             "Tag": "Single Target",
-            "Desc": "Deals Quantum DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Seele's ATK to a single enemy.",
+            "Desc": "Deals Quantum DMG equal to @<b>#1[p]</b># of Seele's ATK to a single enemy.",
             "Params": [
                 [
                     0.5
@@ -54,7 +54,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Skill",
             "Tag": "Single Target",
-            "Desc": "Increases Seele's SPD by <b>#2[p]</b> for <b>#3[f]</b> turn(s) and deals Quantum DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Seele's ATK to a single enemy.",
+            "Desc": "Increases Seele's SPD by <b>#2[p]</b> for <b>#3[f]</b> turn(s) and deals Quantum DMG equal to @<b>#1[p]</b># of Seele's ATK to a single enemy.",
             "Params": [
                 [
                     1.1,
@@ -149,7 +149,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Ultimate",
             "Tag": "Single Target",
-            "Desc": "Seele enters the buffed state and deals Quantum DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of her ATK to a single enemy.",
+            "Desc": "Seele enters the buffed state and deals Quantum DMG equal to @<b>#1[p]</b># of her ATK to a single enemy.",
             "Params": [
                 [
                     2.55
@@ -215,7 +215,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Talent",
             "Tag": "Enhance",
-            "Desc": "Enters the buffed state upon defeating an enemy with Basic ATK, Skill, or Ultimate, and receives an <u>extra turn</u>. While in the buffed state, the DMG of Seele's attacks increases by <color style='color:#f29e38;'><b>#1[p]</b></color> for <b>#2[f]</b> turn(s).<br>Enemies defeated in the <u>extra turn</u> provided by \"Resurgence\" will not trigger another \"Resurgence.\"",
+            "Desc": "Enters the buffed state upon defeating an enemy with Basic ATK, Skill, or Ultimate, and receives an <u>extra turn</u>. While in the buffed state, the DMG of Seele's attacks increases by @<b>#1[p]</b># for <b>#2[f]</b> turn(s).<br>Enemies defeated in the <u>extra turn</u> provided by \"Resurgence\" will not trigger another \"Resurgence.\"<br><br>@<b>Extra Turn</b>#<br>Gain 1 extra turn that won't expend your remaining turns when taking action. During this extra turn, no Ultimate can be used.",
             "Params": [
                 [
                     0.4,

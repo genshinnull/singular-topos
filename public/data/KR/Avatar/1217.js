@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "121701": {
         "Pre": {
-            "Name": "Banner: Stormcaller",
+            "Name": "깃발•풍우 소환",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Wind DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Huohuo's Max HP to a target enemy.",
+            "Type": "일반 공격",
+            "Tag": "단일 공격",
+            "Desc": "지정된 단일 적에게 곽향 HP 최대치의 @<b>#1[p]</b>#만큼 바람 속성 피해를 준다",
             "Params": [
                 [
                     0.25
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "121702": {
         "Pre": {
-            "Name": "Talisman: Protection",
+            "Name": "부적•보명호신",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Restore",
-            "Desc": "Dispels <b>#5[f]</b> <u>debuff(s)</u> from a single target ally and immediately restores this ally's HP by an amount equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Huohuo's Max HP plus <color style='color:#f29e38;'><b>#2[f]</b></color>. At the same time, restores HP for allies that are adjacent to this target ally by an amount equal to <color style='color:#f29e38;'><b>#3[p]</b></color> of Huohuo's Max HP plus <color style='color:#f29e38;'><b>#4[f]</b></color>.",
+            "Type": "전투 스킬",
+            "Tag": "회복",
+            "Desc": "지정된 단일 아군의 <u>디버프 효과</u>를 <b>#5[f]</b>개 해제하고, 지정된 단일 아군의 HP를 즉시 곽향 HP 최대치의 @<b>#1[p]</b>#+@<b>#2[f]</b>#만큼 회복시킨다. 동시에 인접한 목표의 HP를 곽향 HP 최대치의 @<b>#3[p]</b>#+@<b>#4[f]</b>#만큼 회복시킨다<br><br>@<b>디버프 효과</b>#<br>전투 중 디버프 효과가 있는 모든 지속 상태는 특별 설명이 없다면 해제할 수 있다",
             "Params": [
                 [
                     0.14,
@@ -175,11 +175,11 @@ var _avatarskill_ = {
     },
     "121703": {
         "Pre": {
-            "Name": "Tail: Spiritual Domination",
+            "Name": "꼬리•신귀 사역",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "Support",
-            "Desc": "Regenerates Energy for all allies (excluding this character) by an amount equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of their respective Max Energy. At the same time, increases their ATK by <color style='color:#f29e38;'><b>#2[p]</b></color> for <b>#3[f]</b> turn(s).",
+            "Type": "필살기",
+            "Tag": "서포트",
+            "Desc": "자신 이외의 동료에게 각자 에너지 최대치의 @<b>#1[p]</b>#만큼 에너지를 회복시키고, 동시에 공격력을 @<b>#2[p]</b># 증가시킨다. 지속 시간: <b>#3[f]</b>턴",
             "Params": [
                 [
                     0.15,
@@ -271,11 +271,11 @@ var _avatarskill_ = {
     },
     "121704": {
         "Pre": {
-            "Name": "Possession: Ethereal Metaflow",
+            "Name": "빙의•천기합일",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "Restore",
-            "Desc": "After using her Skill, Huohuo gains Divine Provision, lasting for <b>#1[f]</b> turn(s). This duration decreases by 1 turn at the start of each Huohuo's turn. If Huohuo has Divine Provision when an ally's turn starts or when an ally uses their Ultimate, restores HP for that ally by an amount equal to <color style='color:#f29e38;'><b>#3[p]</b></color> of Huohuo's Max HP plus <color style='color:#f29e38;'><b>#5[f]</b></color>. At the same time, every ally with <b>#6[p]</b> HP or lower receives healing once.<br>When Divine Provision is triggered to heal an ally, dispel <b>#2[f]</b> <u>debuff(s)</u> from that ally. This effect can be triggered up to <b>#7[f]</b> time(s). Using the skill again resets the effect's trigger count.<br>Hidden Stat: #4[f]",
+            "Type": "특성",
+            "Tag": "회복",
+            "Desc": "전투 스킬 발동 후 곽향은 [양명(禳命)]을 획득한다. 지속 시간: <b>#1[f]</b>턴. 곽향의 턴이 시작될 때마다 지속 시간이 1턴 감소한다. 곽향이 [양명]을 보유하고 있으면 아군은 턴 시작 또는 필살기 발동 시, 자신의 HP를 곽향 HP 최대치의 @<b>#3[p]</b>#+@<b>#5[f]</b>#만큼 회복한다. 동시에 현재 HP 백분율이 <b>#6[p]</b> 이하인 모든 아군에게 회복 효과를 1회 생성한다.<br>[양명]을 발동하여 아군에게 치유 제공 시, 해당 대상의 <u>디버프 효과</u>를 <b>#2[f]</b>개 해제한다. 해당 효과는 <b>#7[f]</b>회 발동 가능하다. 전투 스킬을 다시 발동하면 효과 발동 횟수는 갱신된다",
             "Params": [
                 [
                     2.0,
@@ -425,11 +425,11 @@ var _avatarskill_ = {
     },
     "121706": {
         "Pre": {
-            "Name": "Attack",
+            "Name": "공격",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "적을 공격하며, 전투 진입 후 적에게 대응하는 속성의 강인성을 소모시킨다",
             "Params": [
                 []
             ],
@@ -446,11 +446,11 @@ var _avatarskill_ = {
     },
     "121707": {
         "Pre": {
-            "Name": "Fiend: Impeachment of Evil",
+            "Name": "악귀•귀물 제압",
             "MaxLevel": 1,
-            "Type": "Technique",
-            "Tag": "Impair",
-            "Desc": "Huohuo terrorizes surrounding enemies, afflicting Horror-Struck on them. Enemies in Horror-Struck will flee away from Huohuo for <b>#4[f]</b> second(s). When entering battle with enemies in Horror-Struck, there is a <b>#1[p]</b> <u>base chance</u> of reducing every single enemy's ATK by <b>#2[p]</b> for <b>#3[f]</b> turn(s).",
+            "Type": "비술",
+            "Tag": "방해",
+            "Desc": "곽향이 주위의 적을 위협하여 [백산(魄散)] 상태에 빠트린다. [백산] 상태의 적은 곽향에게서 도망친다. 지속 시간: <b>#4[f]</b>초. [백산] 상태의 적과 전투에 진입하면 <b>#1[p]</b>의 <u>기본 확률</u>로 각 단일 적의 공격력을 <b>#2[p]</b> 감소시킨다. 지속 시간: <b>#3[f]</b>턴",
             "Params": [
                 [
                     1.0,

@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "111001": {
         "Pre": {
-            "Name": "Ice Crampon Technique",
+            "Name": "얼음 등반 갈고리 기술",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Quantum DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of this character's Max HP to a single enemy.",
+            "Type": "일반 공격",
+            "Tag": "단일 공격",
+            "Desc": "지정된 단일 적에게 자신의 HP 최대치의 @<b>#1[p]</b>#만큼 양자 속성 피해를 준다",
             "Params": [
                 [
                     0.25
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "111002": {
         "Pre": {
-            "Name": "Salted Camping Cans",
+            "Name": "캠핑용 절임 통조림",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Restore",
-            "Desc": "Applies \"Survival Response\" to a single target ally and increases their Max HP by <color style='color:#f29e38;'><b>#1[p]</b></color> of Lynx's Max HP plus <color style='color:#f29e38;'><b>#2[f]</b></color>. If the target ally is a character on the Path of Destruction or Preservation, the chance of them being attacked by enemies will greatly increase. \"Survival Response\" lasts for <b>#3[f]</b> turn(s).<br>Restores the target's HP by <color style='color:#f29e38;'><b>#4[p]</b></color> of Lynx's Max HP plus <color style='color:#f29e38;'><b>#5[f]</b></color>.<br>Hidden Stat: #6[f]",
+            "Type": "전투 스킬",
+            "Tag": "회복",
+            "Desc": "지정된 단일 아군에게 [생존 반응]을 부여하며, HP 최대치가 링스 HP 최대치의 @<b>#1[p]</b>#+@<b>#2[f]</b>#만큼 증가하고, 해당 목표가 「파멸」 혹은 「보존」 운명의 길이면 적에게 피격될 확률이 대폭 증가한다. [생존 반응]은 <b>#3[f]</b>턴간 지속된다.<br>해당 목표의 HP를 링스 HP 최대치의 @<b>#4[p]</b>#+@<b>#5[f]</b>#만큼 회복시킨다",
             "Params": [
                 [
                     0.05,
@@ -190,11 +190,11 @@ var _avatarskill_ = {
     },
     "111003": {
         "Pre": {
-            "Name": "Snowfield First Aid",
+            "Name": "설원 구급 방침",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "Restore",
-            "Desc": "Dispels <b>#1[f]</b> <u>debuff(s)</u> from all allies and immediately restores their respective HP by an amount equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of Lynx's Max HP plus <color style='color:#f29e38;'><b>#3[f]</b></color>.",
+            "Type": "필살기",
+            "Tag": "회복",
+            "Desc": "모든 아군의 <u>디버프 효과</u>를 <b>#1[f]</b>개 해제하고, 모든 아군의 HP를 즉시 링스 HP 최대치의 @<b>#2[p]</b>#+@<b>#3[f]</b>#만큼 회복시킨다<br><br>@<b>디버프 효과</b>#<br>전투 중 디버프 효과가 있는 모든 지속 상태는 특별 설명이 없다면 해제할 수 있다",
             "Params": [
                 [
                     1.0,
@@ -286,11 +286,11 @@ var _avatarskill_ = {
     },
     "111004": {
         "Pre": {
-            "Name": "Outdoor Survival Experience",
+            "Name": "야외 생존 경험",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "Restore",
-            "Desc": "When using Lynx's Skill or Ultimate, applies continuous healing to the target ally for <b>#1[f]</b> turn(s), restoring the target ally's HP by an amount equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of Lynx's Max HP plus <color style='color:#f29e38;'><b>#3[f]</b></color> at the start of each turn. If the target has \"Survival Response,\" the continuous healing effect additionally restores HP by an amount equal to <color style='color:#f29e38;'><b>#4[p]</b></color> of Lynx's Max HP plus <color style='color:#f29e38;'><b>#5[f]</b></color>.",
+            "Type": "특성",
+            "Tag": "회복",
+            "Desc": "전투 스킬 혹은 필살기 발동 시 아군은 <b>#1[f]</b>턴의 지속 치유 효과를 획득하고, 해당 목표는 턴이 시작될 때마다 HP를 링스 HP 최대치의 @<b>#2[p]</b>#+@<b>#3[f]</b>#만큼 회복한다. 해당 목표가 [생존 반응]을 보유하고 있으면 지속 치유되는 HP가 추가로 링스 HP 최대치의 @<b>#4[p]</b>#+@<b>#5[f]</b>#만큼 증가한다",
             "Params": [
                 [
                     2.0,
@@ -410,11 +410,11 @@ var _avatarskill_ = {
     },
     "111006": {
         "Pre": {
-            "Name": "Attack",
+            "Name": "공격",
             "MaxLevel": 1,
             "Type": "",
-            "Tag": "Single Target",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Tag": "단일 공격",
+            "Desc": "적을 공격하며, 전투 진입 후 적에게 대응하는 속성의 강인성을 소모시킨다",
             "Params": [
                 []
             ],
@@ -431,11 +431,11 @@ var _avatarskill_ = {
     },
     "111007": {
         "Pre": {
-            "Name": "Chocolate Energy Bar",
+            "Name": "초콜릿 에너지바",
             "MaxLevel": 1,
-            "Type": "Technique",
-            "Tag": "Restore",
-            "Desc": "After Lynx uses her Technique, at the start of the next battle, all allies are granted her Talent's continuous healing effect, lasting for <b>#1[f]</b> turn(s).",
+            "Type": "비술",
+            "Tag": "회복",
+            "Desc": "비술 발동 후 다음 전투 시작 시 모든 아군에게 링스 특성과 동일한 지속 치유 효과를 부여한다. 지속 시간: <b>#1[f]</b>턴",
             "Params": [
                 [
                     2.0

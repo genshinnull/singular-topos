@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "120301": {
         "Pre": {
-            "Name": "Thorns of the Abyss",
+            "Name": "흑연의 가시",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Imaginary DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Luocha's ATK to a single enemy.",
+            "Type": "일반 공격",
+            "Tag": "단일 공격",
+            "Desc": "지정한 단일 적에게 나찰 공격력의 @<b>#1[p]</b>#만큼 허수 속성 피해를 준다",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "120302": {
         "Pre": {
-            "Name": "Prayer of Abyss Flower",
+            "Name": "백화의 기원",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Restore",
-            "Desc": "After using his Skill, Luocha immediately restores the target ally's HP equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Luocha's ATK plus <color style='color:#f29e38;'><b>#2[f]</b></color>. Meanwhile, Luocha gains 1 stack of Abyss Flower.<br>When any ally's HP percentage drops to <b>#3[p]</b> or lower, an effect equivalent to Luocha's Skill will immediately be triggered and applied to this ally for one time (without consuming Skill Points). This effect can be triggered again after <b>#4[f]</b> turn(s).",
+            "Type": "전투 스킬",
+            "Tag": "회복",
+            "Desc": "전투 스킬 발동 후 지정한 단일 아군의 HP를 즉시 나찰 공격력의 @<b>#1[p]</b>#+@<b>#2[f]</b>#만큼 회복시키고, 나찰은 [백화의 순간]을 1스택 획득한다.<br>임의의 단일 아군의 현재 HP 백분율이 <b>#3[p]</b> 이하가 되면, 나찰은 즉시 해당 아군에게 전투 스킬과 동일한 효과를 1회 발동한다. 해당 효과 발동 시 전투 스킬 포인트를 소모하지 않고, <b>#4[f]</b>턴 후 다시 발동할 수 있다",
             "Params": [
                 [
                     0.4,
@@ -160,11 +160,11 @@ var _avatarskill_ = {
     },
     "120303": {
         "Pre": {
-            "Name": "Death Wish",
+            "Name": "망자의 숙원",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "AoE",
-            "Desc": "Removes <b>#2[f]</b> <u>buff(s)</u> from all enemies and deals all enemies Imaginary DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Luocha's ATK. At the same time, Luocha gains 1 stack of Abyss Flower.",
+            "Type": "필살기",
+            "Tag": "범위 공격",
+            "Desc": "모든 적의 <u>버프 효과</u>를 <b>#2[f]</b>개 해제하고, 모든 적에게 나찰 공격력의 @<b>#1[p]</b>#만큼 허수 속성 피해를 준다. 동시에 나찰은 [백화의 순간]을 1스택 획득한다<br><br>@<b>버프 효과</b>#<br>전투에 버프 효과가 있는 모든 지속 상태. 특별 안내가 없다면 해제 가능하다",
             "Params": [
                 [
                     1.2,
@@ -241,11 +241,11 @@ var _avatarskill_ = {
     },
     "120304": {
         "Pre": {
-            "Name": "Cycle of Life",
+            "Name": "생명의 윤회",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "Restore",
-            "Desc": "When Abyss Flower reaches <b>#1[f]</b> stacks, Luocha consumes all stacks of Abyss Flower to deploy a Field against the enemy.<br>When any enemy in the Field is attacked by an ally, the attacking ally's HP is immediately restored by an amount equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of Luocha's ATK plus <color style='color:#f29e38;'><b>#4[f]</b></color>.<br>The Field's effect lasts for <b>#3[f]</b> turns. When Luocha is <u>knocked down</u>, the Field will be dispelled.",
+            "Type": "특성",
+            "Tag": "회복",
+            "Desc": "[백화의 순간]이 <b>#1[f]</b>스택이 되면 나찰은 모든 [백화의 순간]을 소모해 결계를 펼친다.<br>결계에 있는 임의의 적이 피격되면 공격을 발동한 아군은 즉시 나찰 공격력 @<b>#2[p]</b>#+@<b>#4[f]</b>#만큼의 HP를 회복한다.<br>결계 효과 지속 시간: <b>#3[f]</b>턴. 나찰이 <u>전투 불능 상태</u>에 빠지면 결계도 해제된다<br><br>@<b>전투 불능 상태</b>#<br>아군의 현재 HP가 소모되어 0이 됐을 시 진입하는 특수한 상태. 해당 상태에 있으면 목표는 전투를 계속할 수 없다",
             "Params": [
                 [
                     2.0,
@@ -350,11 +350,11 @@ var _avatarskill_ = {
     },
     "120306": {
         "Pre": {
-            "Name": "Attack",
+            "Name": "공격",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "적을 공격하며, 전투 진입 후 적에게 대응하는 속성의 강인성을 소모시킨다",
             "Params": [
                 []
             ],
@@ -371,11 +371,11 @@ var _avatarskill_ = {
     },
     "120307": {
         "Pre": {
-            "Name": "Mercy of a Fool",
+            "Name": "우인의 연민",
             "MaxLevel": 1,
-            "Type": "Technique",
-            "Tag": "Restore",
-            "Desc": "After the Technique is used, the Talent will be immediately triggered at the start of the next battle.",
+            "Type": "비술",
+            "Tag": "회복",
+            "Desc": "비술 발동 후 다음 전투 시작 시 특성을 바로 발동한다",
             "Params": [
                 []
             ],

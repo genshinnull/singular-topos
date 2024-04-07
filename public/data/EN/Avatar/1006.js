@@ -7,7 +7,7 @@ var _avatarskill_ = {
             "MaxLevel": 9,
             "Type": "Basic ATK",
             "Tag": "Single Target",
-            "Desc": "Deals Quantum DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Silver Wolf's ATK to a single enemy.",
+            "Desc": "Deals Quantum DMG equal to @<b>#1[p]</b># of Silver Wolf's ATK to a single enemy.",
             "Params": [
                 [
                     0.5
@@ -54,7 +54,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Skill",
             "Tag": "Single Target",
-            "Desc": "There is a <color style='color:#f29e38;'><b>#2[p]</b></color> <u>base chance</u> to add 1 Weakness of an on-field character's Type to the target enemy. This also reduces the enemy's DMG RES to that Weakness Type by <b>#4[p]</b> for <b>#3[f]</b> turn(s). If the enemy already has that Type Weakness, the effect of DMG RES reduction to that Weakness Type will not be triggered.<br>Each enemy can only have 1 Weakness implanted by Silver Wolf. When Silver Wolf implants another Weakness to the target, only the most recent implanted Weakness will be kept.<br>In addition, there is a <b>#5[p]</b> <u>base chance</u> to further reduce the All-Type RES of the enemy by <color style='color:#f29e38;'><b>#6[p]</b></color> for <b>#7[f]</b> turn(s).<br>Deals Quantum DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Silver Wolf's ATK to this enemy.",
+            "Desc": "There is a @<b>#2[p]</b># <u>base chance</u> to add 1 Weakness of an on-field character's Type to the target enemy. This also reduces the enemy's DMG RES to that Weakness Type by <b>#4[p]</b> for <b>#3[f]</b> turn(s). If the enemy already has that Type Weakness, the effect of DMG RES reduction to that Weakness Type will not be triggered.<br>Each enemy can only have 1 Weakness implanted by Silver Wolf. When Silver Wolf implants another Weakness to the target, only the most recent implanted Weakness will be kept.<br>In addition, there is a <b>#5[p]</b> <u>base chance</u> to further reduce the All-Type RES of the enemy by @<b>#6[p]</b># for <b>#7[f]</b> turn(s).<br>Deals Quantum DMG equal to @<b>#1[p]</b># of Silver Wolf's ATK to this enemy.",
             "Params": [
                 [
                     0.98,
@@ -209,7 +209,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Ultimate",
             "Tag": "Single Target",
-            "Desc": "There's a <color style='color:#f29e38;'><b>#2[p]</b></color> <u>base chance</u> to decrease the target enemy's DEF by <color style='color:#f29e38;'><b>#3[p]</b></color> for <b>#4[f]</b> turn(s). And at the same time, deals Quantum DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Silver Wolf's ATK to the target enemy.",
+            "Desc": "There's a @<b>#2[p]</b># <u>base chance</u> to decrease the target enemy's DEF by @<b>#3[p]</b># for <b>#4[f]</b> turn(s). And at the same time, deals Quantum DMG equal to @<b>#1[p]</b># of Silver Wolf's ATK to the target enemy.",
             "Params": [
                 [
                     2.28,
@@ -320,7 +320,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Talent",
             "Tag": "Impair",
-            "Desc": "Silver Wolf can create three types of Bugs: reduce ATK by <color style='color:#f29e38;'><b>#1[p]</b></color>, reduce DEF by <color style='color:#f29e38;'><b>#2[p]</b></color>, and reduce SPD by <color style='color:#f29e38;'><b>#3[p]</b></color>.<br>Every time Silver Wolf attacks, she has a <color style='color:#f29e38;'><b>#4[p]</b></color> <u>base chance</u> to implant a random Bug that lasts for <b>#5[f]</b> turn(s) in an enemy target.",
+            "Desc": "Silver Wolf can create three types of Bugs: reduce ATK by @<b>#1[p]</b>#, reduce DEF by @<b>#2[p]</b>#, and reduce SPD by @<b>#3[p]</b>#.<br>Every time Silver Wolf attacks, she has a @<b>#4[p]</b># <u>base chance</u> to implant a random Bug that lasts for <b>#5[f]</b> turn(s) in an enemy target.",
             "Params": [
                 [
                     0.05,

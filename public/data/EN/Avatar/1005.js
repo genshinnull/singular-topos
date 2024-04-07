@@ -7,7 +7,7 @@ var _avatarskill_ = {
             "MaxLevel": 9,
             "Type": "Basic ATK",
             "Tag": "Single Target",
-            "Desc": "Deals Lightning DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Kafka's ATK to a single enemy.",
+            "Desc": "Deals Lightning DMG equal to @<b>#1[p]</b># of Kafka's ATK to a single enemy.",
             "Params": [
                 [
                     0.5
@@ -54,7 +54,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Skill",
             "Tag": "Blast",
-            "Desc": "Deals Lightning DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Kafka's ATK to a target enemy and Lightning DMG equal to <color style='color:#f29e38;'><b>#3[p]</b></color> of Kafka's ATK to enemies adjacent to it.<br>If the target enemy is currently receiving DoT, all DoTs currently placed on that enemy immediately produce DMG equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of their original DMG.",
+            "Desc": "Deals Lightning DMG equal to @<b>#1[p]</b># of Kafka's ATK to a target enemy and Lightning DMG equal to @<b>#3[p]</b># of Kafka's ATK to enemies adjacent to it.<br>If the target enemy is currently receiving DoT, all DoTs currently placed on that enemy immediately produce DMG equal to @<b>#2[p]</b># of their original DMG.",
             "Params": [
                 [
                     0.8,
@@ -149,7 +149,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Ultimate",
             "Tag": "AoE",
-            "Desc": "Deals Lightning DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Kafka's ATK to all enemies, with a <b>#2[p]</b> <u>base chance</u> for enemies hit to become Shocked and immediately take DMG from their current Shock state, equal to <color style='color:#f29e38;'><b>#5[p]</b></color> of its original DMG. Shock lasts for <b>#3[f]</b> turn(s).<br>While Shocked, enemies receive Lightning DoT equal to <color style='color:#f29e38;'><b>#4[p]</b></color> of Kafka's ATK at the beginning of each turn.",
+            "Desc": "Deals Lightning DMG equal to @<b>#1[p]</b># of Kafka's ATK to all enemies, with a <b>#2[p]</b> <u>base chance</u> for enemies hit to become Shocked and immediately take DMG from their current Shock state, equal to @<b>#5[p]</b># of its original DMG. Shock lasts for <b>#3[f]</b> turn(s).<br>While Shocked, enemies receive Lightning DoT equal to @<b>#4[p]</b># of Kafka's ATK at the beginning of each turn.",
             "Params": [
                 [
                     0.48,
@@ -275,7 +275,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Talent",
             "Tag": "Single Target",
-            "Desc": "After an ally of Kafka's uses Basic ATK on an enemy target, Kafka immediately launches 1 <u>follow-up attack</u> and deals Lightning DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of her ATK to that target, with a <b>#2[p]</b> <u>base chance</u> to inflict Shock equivalent to that applied by her Ultimate to the attacked enemy target, lasting for <b>#3[f]</b> turns. This effect can only be triggered 1 time per turn.",
+            "Desc": "After an ally of Kafka's uses Basic ATK on an enemy target, Kafka immediately launches 1 <u>follow-up attack</u> and deals Lightning DMG equal to @<b>#1[p]</b># of her ATK to that target, with a <b>#2[p]</b> <u>base chance</u> to inflict Shock equivalent to that applied by her Ultimate to the attacked enemy target, lasting for <b>#3[f]</b> turns. This effect can only be triggered 1 time per turn.<br><br>@<b>Follow-Up Attack</b>#<br>Unleashes an extra attack on the target. This effect is triggered automatically when requirements are met.",
             "Params": [
                 [
                     0.42,

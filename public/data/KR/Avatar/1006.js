@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "100601": {
         "Pre": {
-            "Name": "System Warning",
+            "Name": "|시스템 경고|",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Quantum DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Silver Wolf's ATK to a single enemy.",
+            "Type": "일반 공격",
+            "Tag": "단일 공격",
+            "Desc": "지정된 단일 적에게 은랑 공격력의 @<b>#1[p]</b>#만큼 양자 속성 피해를 가한다",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "100602": {
         "Pre": {
-            "Name": "Allow Changes?",
+            "Name": "수정하시겠습니까?",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Single Target",
-            "Desc": "There is a <color style='color:#f29e38;'><b>#2[p]</b></color> <u>base chance</u> to add 1 Weakness of an on-field character's Type to the target enemy. This also reduces the enemy's DMG RES to that Weakness Type by <b>#4[p]</b> for <b>#3[f]</b> turn(s). If the enemy already has that Type Weakness, the effect of DMG RES reduction to that Weakness Type will not be triggered.<br>Each enemy can only have 1 Weakness implanted by Silver Wolf. When Silver Wolf implants another Weakness to the target, only the most recent implanted Weakness will be kept.<br>In addition, there is a <b>#5[p]</b> <u>base chance</u> to further reduce the All-Type RES of the enemy by <color style='color:#f29e38;'><b>#6[p]</b></color> for <b>#7[f]</b> turn(s).<br>Deals Quantum DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Silver Wolf's ATK to this enemy.",
+            "Type": "전투 스킬",
+            "Tag": "단일 공격",
+            "Desc": "지정된 단일 적에게 필드에 있는 아군이 보유한 속성의 약점을 @<b>#2[p]</b>#의 <u>기본 확률</u>로 1개 부여하고, 해당 약점에 대응하는 속성의 저항이 <b>#4[p]</b> 감소한다. 지속 시간: <b>#3[f]</b>턴. 적이 보유한 속성과 동일한 약점이 부여되면 대응하는 속성 저항 감소 효과가 발동되지 않는다.<br>은랑은 단일 적에게 1개의 약점만 부여할 수 있고, 약점 재부여 시 새로 부여된 약점만 존재한다.<br><b>#5[p]</b>의 <u>기본 확률</u>로 해당 목표의 모든 속성 저항이 추가로 @<b>#6[p]</b># 감소한다. 지속 시간: <b>#7[f]</b>턴.<br>해당 목표에게 은랑 공격력의 @<b>#1[p]</b>#만큼 양자 속성 피해를 준다",
             "Params": [
                 [
                     0.98,
@@ -205,11 +205,11 @@ var _avatarskill_ = {
     },
     "100603": {
         "Pre": {
-            "Name": "User Banned",
+            "Name": "|계정 정지|",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "Single Target",
-            "Desc": "There's a <color style='color:#f29e38;'><b>#2[p]</b></color> <u>base chance</u> to decrease the target enemy's DEF by <color style='color:#f29e38;'><b>#3[p]</b></color> for <b>#4[f]</b> turn(s). And at the same time, deals Quantum DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Silver Wolf's ATK to the target enemy.",
+            "Type": "필살기",
+            "Tag": "단일 공격",
+            "Desc": "지정된 단일 적의 방어력이 @<b>#2[p]</b>#의 <u>기본 확률</u>로 @<b>#3[p]</b># 감소한다. 지속 시간: <b>#4[f]</b>턴. 동시에 해당 목표에게 은랑 공격력의 @<b>#1[p]</b>#만큼 양자 속성 피해를 준다",
             "Params": [
                 [
                     2.28,
@@ -316,11 +316,11 @@ var _avatarskill_ = {
     },
     "100604": {
         "Pre": {
-            "Name": "Awaiting System Response...",
+            "Name": "프로그램 응답 대기 중…",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "Impair",
-            "Desc": "Silver Wolf can create three types of Bugs: reduce ATK by <color style='color:#f29e38;'><b>#1[p]</b></color>, reduce DEF by <color style='color:#f29e38;'><b>#2[p]</b></color>, and reduce SPD by <color style='color:#f29e38;'><b>#3[p]</b></color>.<br>Every time Silver Wolf attacks, she has a <color style='color:#f29e38;'><b>#4[p]</b></color> <u>base chance</u> to implant a random Bug that lasts for <b>#5[f]</b> turn(s) in an enemy target.",
+            "Type": "특성",
+            "Tag": "방해",
+            "Desc": "은랑은 다음 3가지의 결함을 생성할 수 있다: 공격력 @<b>#1[p]</b># 감소, 방어력 @<b>#2[p]</b># 감소, 속도 @<b>#3[p]</b># 감소.<br>은랑은 매번 공격 발동 후 피격된 적에게 @<b>#4[p]</b>#의 <u>기본 확률</u>로 임의의 [결함]을 1개 이식한다. 지속 시간: <b>#5[f]</b>턴",
             "Params": [
                 [
                     0.05,
@@ -440,11 +440,11 @@ var _avatarskill_ = {
     },
     "100606": {
         "Pre": {
-            "Name": "Attack",
+            "Name": "공격",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "적을 공격하며, 전투 진입 후 적에게 대응하는 속성의 강인성을 소모시킨다",
             "Params": [
                 []
             ],
@@ -461,11 +461,11 @@ var _avatarskill_ = {
     },
     "100607": {
         "Pre": {
-            "Name": "Force Quit Program",
+            "Name": "|프로세스 강제 종료|",
             "MaxLevel": 1,
-            "Type": "Technique",
+            "Type": "비술",
             "Tag": "",
-            "Desc": "Immediately attacks the enemy. After entering battle, deals Quantum DMG equal to <b>#1[p]</b> of Silver Wolf's ATK to all enemies, and ignores Weakness Types and reduces Toughness from all enemies. Enemies with their Weakness Broken in this way will trigger the Quantum Weakness Break effect.",
+            "Desc": "적을 바로 공격하며, 전투 진입 후 모든 적에게 은랑 공격력의 <b>#1[p]</b>만큼 양자 속성 피해를 주고, 모든 적의 강인성을 소모하는데 이때 약점 속성을 무시한다. 약점 격파 시 발동되는 약점 격파 효과는 양자 속성이다",
             "Params": [
                 [
                     0.8

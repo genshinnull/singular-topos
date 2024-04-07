@@ -7,7 +7,7 @@ var _avatarskill_ = {
             "MaxLevel": 9,
             "Type": "Basic ATK",
             "Tag": "Single Target",
-            "Desc": "Deals Lightning DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Serval's ATK to a single enemy.",
+            "Desc": "Deals Lightning DMG equal to @<b>#1[p]</b># of Serval's ATK to a single enemy.",
             "Params": [
                 [
                     0.5
@@ -54,7 +54,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Skill",
             "Tag": "Blast",
-            "Desc": "Deals Lightning DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Serval's ATK to a single enemy and Lightning DMG equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of Serval's ATK to enemies adjacent to it, with a <b>#3[p]</b> <u>base chance</u> for enemies hit to become Shocked for <b>#4[f]</b> turn(s).<br>While Shocked, enemies take Lightning DoT equal to <color style='color:#f29e38;'><b>#5[p]</b></color> of Serval's ATK at the beginning of each turn.",
+            "Desc": "Deals Lightning DMG equal to @<b>#1[p]</b># of Serval's ATK to a single enemy and Lightning DMG equal to @<b>#2[p]</b># of Serval's ATK to enemies adjacent to it, with a <b>#3[p]</b> <u>base chance</u> for enemies hit to become Shocked for <b>#4[f]</b> turn(s).<br>While Shocked, enemies take Lightning DoT equal to @<b>#5[p]</b># of Serval's ATK at the beginning of each turn.",
             "Params": [
                 [
                     0.7,
@@ -179,7 +179,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Ultimate",
             "Tag": "AoE",
-            "Desc": "Deals Lightning DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Serval's ATK to all enemies. Enemies already Shocked will extend the duration of their Shock state by <b>#2[f]</b> turn(s).",
+            "Desc": "Deals Lightning DMG equal to @<b>#1[p]</b># of Serval's ATK to all enemies. Enemies already Shocked will extend the duration of their Shock state by <b>#2[f]</b> turn(s).",
             "Params": [
                 [
                     1.08,
@@ -260,7 +260,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Talent",
             "Tag": "Enhance",
-            "Desc": "After Serval attacks, deals <u>Additional</u> Lightning DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Serval's ATK to all Shocked enemies.",
+            "Desc": "After Serval attacks, deals <u>Additional</u> Lightning DMG equal to @<b>#1[p]</b># of Serval's ATK to all Shocked enemies.<br><br>@<b>Additional DMG</b>#<br>Causes the target being hit to take extra DMG, which is not considered an attack.",
             "Params": [
                 [
                     0.36

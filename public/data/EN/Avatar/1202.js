@@ -7,7 +7,7 @@ var _avatarskill_ = {
             "MaxLevel": 9,
             "Type": "Basic ATK",
             "Tag": "Single Target",
-            "Desc": "Tingyun deals Lightning DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of her ATK to a single enemy.",
+            "Desc": "Tingyun deals Lightning DMG equal to @<b>#1[p]</b># of her ATK to a single enemy.",
             "Params": [
                 [
                     0.5
@@ -54,7 +54,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Skill",
             "Tag": "Support",
-            "Desc": "Grants a single ally with Benediction to increase their ATK by <color style='color:#f29e38;'><b>#2[p]</b></color>, up to <color style='color:#f29e38;'><b>#4[p]</b></color> of Tingyun's current ATK.<br>When the ally with Benediction attacks, they will deal <u>Additional</u> Lightning DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of that ally's ATK for 1 time.<br>Benediction lasts for <b>#3[f]</b> turn(s) and is only effective on the most recent receiver of Tingyun's Skill.",
+            "Desc": "Grants a single ally with Benediction to increase their ATK by @<b>#2[p]</b>#, up to @<b>#4[p]</b># of Tingyun's current ATK.<br>When the ally with Benediction attacks, they will deal <u>Additional</u> Lightning DMG equal to @<b>#1[p]</b># of that ally's ATK for 1 time.<br>Benediction lasts for <b>#3[f]</b> turn(s) and is only effective on the most recent receiver of Tingyun's Skill.<br><br>@<b>Additional DMG</b>#<br>Causes the target being hit to take extra DMG, which is not considered an attack.",
             "Params": [
                 [
                     0.2,
@@ -164,7 +164,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Ultimate",
             "Tag": "Support",
-            "Desc": "Regenerates <b>#1[f]</b> Energy for a single ally and increases the target's DMG by <color style='color:#f29e38;'><b>#3[p]</b></color> for <b>#2[f]</b> turn(s).",
+            "Desc": "Regenerates <b>#1[f]</b> Energy for a single ally and increases the target's DMG by @<b>#3[p]</b># for <b>#2[f]</b> turn(s).",
             "Params": [
                 [
                     50.0,
@@ -260,7 +260,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Talent",
             "Tag": "Enhance",
-            "Desc": "When an enemy is attacked by Tingyun, the ally with Benediction immediately deals <u>Additional</u> Lightning DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of that ally's ATK to the same enemy.",
+            "Desc": "When an enemy is attacked by Tingyun, the ally with Benediction immediately deals <u>Additional</u> Lightning DMG equal to @<b>#1[p]</b># of that ally's ATK to the same enemy.<br><br>@<b>Additional DMG</b>#<br>Causes the target being hit to take extra DMG, which is not considered an attack.",
             "Params": [
                 [
                     0.3

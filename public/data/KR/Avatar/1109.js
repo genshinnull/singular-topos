@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "110901": {
         "Pre": {
-            "Name": "Hehe! Don't Get Burned!",
+            "Name": "이봐! 불조심!",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Fire DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Hook's ATK to a single enemy.",
+            "Type": "일반 공격",
+            "Tag": "단일 공격",
+            "Desc": "지정된 단일 적에게 후크 공격력 @<b>#1[p]</b>#만큼의 화염 속성 피해를 준다",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "110902": {
         "Pre": {
-            "Name": "Hey! Remember Hook?",
+            "Name": "헤이! 후크 기억해?",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Single Target",
-            "Desc": "Deals Fire DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Hook's ATK to a single enemy. In addition, there is a <b>#2[p]</b> <u>base chance</u> to inflict Burn for <b>#3[f]</b> turn(s).<br>When afflicted with Burn, enemies will take Fire DoT equal to <color style='color:#f29e38;'><b>#4[p]</b></color> of Hook's ATK at the beginning of each turn.",
+            "Type": "전투 스킬",
+            "Tag": "단일 공격",
+            "Desc": "지정된 단일 적에게 후크 공격력 @<b>#1[p]</b>#만큼의 화염 속성 피해를 주고, 피격된 적은 <b>#2[p]</b>의 <u>기본 확률</u>로 연소 상태에 빠진다. 지속 시간: <b>#3[f]</b>턴.<br>연소 상태의 적은 새로운 턴이 시작될 때마다 후크 공격력 @<b>#4[p]</b>#만큼의 화염 속성 지속 피해를 받는다",
             "Params": [
                 [
                     1.2,
@@ -160,11 +160,11 @@ var _avatarskill_ = {
     },
     "110903": {
         "Pre": {
-            "Name": "Boom! Here Comes the Fire!",
+            "Name": "펑! 날아드는 불꽃",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "Single Target",
-            "Desc": "Deals Fire DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Hook's ATK to a single enemy.<br>After using Ultimate, the next Skill to be used is Enhanced, which deals DMG to a single enemy and enemies adjacent to it.",
+            "Type": "필살기",
+            "Tag": "단일 공격",
+            "Desc": "지정된 단일 적에게 후크 공격력 @<b>#1[p]</b>#만큼의 화염 속성 피해를 준다.<br>필살기 발동 후 다음 발동 전투 스킬이 강화된다. 강화 후의 전투 스킬은 지정된 단일 적과 인접한 목표에게 동시에 피해를 준다",
             "Params": [
                 [
                     2.4
@@ -226,11 +226,11 @@ var _avatarskill_ = {
     },
     "110904": {
         "Pre": {
-            "Name": "Ha! Oil to the Flames!",
+            "Name": "하! 불난 집에 부채질",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "Enhance",
-            "Desc": "When attacking a target afflicted with Burn, deals <u>Additional</u> Fire DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Hook's ATK and regenerates <b>#2[f]</b> extra Energy.",
+            "Type": "특성",
+            "Tag": "강화",
+            "Desc": "연소 상태의 적 공격 시, 추가로 후크 공격력 @<b>#1[p]</b>#만큼의 화염 속성 <u>추가 피해</u>를 주고, 에너지를 추가로 <b>#2[f]</b>pt 회복한다<br><br>@<b>추가 피해</b>#<br>피격자에게 추가로 1회 피해를 가한다. 이번 피해는 1회 공격을 가한 것으로 간주하지 않는다",
             "Params": [
                 [
                     0.5,
@@ -305,11 +305,11 @@ var _avatarskill_ = {
     },
     "110906": {
         "Pre": {
-            "Name": "Attack",
+            "Name": "공격",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "적을 공격하며, 전투 진입 후 적에게 대응하는 속성의 강인성을 소모시킨다",
             "Params": [
                 []
             ],
@@ -326,11 +326,11 @@ var _avatarskill_ = {
     },
     "110907": {
         "Pre": {
-            "Name": "Ack! Look at This Mess!",
+            "Name": "윽! 완전 난장판",
             "MaxLevel": 1,
-            "Type": "Technique",
+            "Type": "비술",
             "Tag": "",
-            "Desc": "Immediately attacks the enemy. Upon entering battle, Hook deals Fire DMG equal to <b>#4[p]</b> of her ATK to a random enemy. In addition, there is a <b>#1[p]</b> <u>base chance</u> to inflict Burn on every enemy for <b>#3[f]</b> turn(s).<br>When afflicted with Burn, enemies will take Fire DoT equal to <b>#2[p]</b> of Hook's ATK at the beginning of each turn.",
+            "Desc": "적을 바로 공격하며, 전투 진입 후 임의의 단일 적에게 후크 공격력 <b>#4[p]</b>만큼의 화염 속성 피해를 주고, 각 단일 적을 <b>#1[p]</b>의 <u>기본 확률</u>로 연소 상태에 빠트린다. 지속 시간: <b>#3[f]</b>턴.<br>연소 상태의 적은 새로운 턴이 시작될 때마다 후크 공격력 <b>#2[p]</b>만큼의 화염 속성 지속 피해를 받는다",
             "Params": [
                 [
                     1.0,
@@ -352,11 +352,11 @@ var _avatarskill_ = {
     },
     "110909": {
         "Pre": {
-            "Name": "Hey! Remember Hook?",
+            "Name": "헤이! 후크 기억해?",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Blast",
-            "Desc": "Deals Fire DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Hook's ATK to a single enemy, with a <b>#2[p]</b> <u>base chance</u> to Burn them for <b>#3[f]</b> turn(s). Additionally, deals Fire DMG equal to <color style='color:#f29e38;'><b>#5[p]</b></color> of Hook's ATK to enemies adjacent to it.<br>When afflicted with Burn, enemies will take Fire DoT equal to <color style='color:#f29e38;'><b>#4[p]</b></color> of Hook's ATK at the beginning of each turn.",
+            "Type": "전투 스킬",
+            "Tag": "확산",
+            "Desc": "지정된 단일 적에게 후크 공격력 @<b>#1[p]</b>#만큼의 화염 속성 피해를 주고, 피격된 적은 <b>#2[p]</b>의 <u>기본 확률</u>로 연소 상태에 빠진다. 지속 시간: <b>#3[f]</b>턴. 또한, 인접한 목표에게 후크 공격력 @<b>#5[p]</b>#만큼의 화염 속성 피해를 준다.<br>연소 상태의 적은 새로운 턴이 시작될 때마다 후크 공격력 @<b>#4[p]</b>#만큼의 화염 속성 지속 피해를 받는다",
             "Params": [
                 [
                     1.4,
@@ -472,7 +472,7 @@ var _avatarskill_ = {
                 0.0,
                 1.0
             ],
-            "Icon": "SkillIcon_1109_BP"
+            "Icon": "SkillIcon_1109_BP02"
         }
     }
 }

@@ -7,7 +7,7 @@ var _avatarskill_ = {
             "MaxLevel": 9,
             "Type": "Basic ATK",
             "Tag": "Single Target",
-            "Desc": "Deals Physical DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Sushang's ATK to a single enemy.",
+            "Desc": "Deals Physical DMG equal to @<b>#1[p]</b># of Sushang's ATK to a single enemy.",
             "Params": [
                 [
                     0.5
@@ -54,7 +54,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Skill",
             "Tag": "Single Target",
-            "Desc": "Deals Physical DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Sushang's ATK to a single enemy. In addition, there is a <b>#3[p]</b> chance to trigger Sword Stance on the final hit, dealing <u>Additional</u> Physical DMG equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of Sushang's ATK to the enemy.<br>If the enemy is inflicted with <u>Weakness Break</u>, Sword Stance is guaranteed to trigger.",
+            "Desc": "Deals Physical DMG equal to @<b>#1[p]</b># of Sushang's ATK to a single enemy. In addition, there is a <b>#3[p]</b> chance to trigger Sword Stance on the final hit, dealing <u>Additional</u> Physical DMG equal to @<b>#2[p]</b># of Sushang's ATK to the enemy.<br>If the enemy is inflicted with <u>Weakness Break</u>, Sword Stance is guaranteed to trigger.<br><br>@<b>Additional DMG</b>#<br>Causes the target being hit to take extra DMG, which is not considered an attack.<br><br>@<b>Weakness Break State</b>#<br>When enemy targets' Toughness is reduced to 0, they will enter the Weakness Break State, which delays their actions.",
             "Params": [
                 [
                     1.05,
@@ -149,7 +149,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Ultimate",
             "Tag": "Single Target",
-            "Desc": "Deals Physical DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Sushang's ATK to a single enemy target, and she immediately takes action again. In addition, Sushang's ATK increases by <color style='color:#f29e38;'><b>#4[p]</b></color> and using her Skill has 2 extra chances to trigger Sword Stance for <b>#2[f]</b> turn(s).<br>Sword Stance triggered from the extra chances deals <b>#3[p]</b> of the original DMG.",
+            "Desc": "Deals Physical DMG equal to @<b>#1[p]</b># of Sushang's ATK to a single enemy target, and she immediately takes action again. In addition, Sushang's ATK increases by @<b>#4[p]</b># and using her Skill has 2 extra chances to trigger Sword Stance for <b>#2[f]</b> turn(s).<br>Sword Stance triggered from the extra chances deals <b>#3[p]</b> of the original DMG.",
             "Params": [
                 [
                     1.92,
@@ -260,7 +260,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Talent",
             "Tag": "Enhance",
-            "Desc": "When an enemy has their Weakness Broken on the field, Sushang's SPD increases by <color style='color:#f29e38;'><b>#1[p]</b></color> for <b>#2[f]</b> turn(s).",
+            "Desc": "When an enemy has their Weakness Broken on the field, Sushang's SPD increases by @<b>#1[p]</b># for <b>#2[f]</b> turn(s).",
             "Params": [
                 [
                     0.15,

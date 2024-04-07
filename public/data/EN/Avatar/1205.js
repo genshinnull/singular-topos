@@ -7,7 +7,7 @@ var _avatarskill_ = {
             "MaxLevel": 9,
             "Type": "Basic ATK",
             "Tag": "Single Target",
-            "Desc": "Deals <color style='color:#f29e38;'><b>#1[p]</b></color> of Blade's ATK as Wind DMG to a target enemy.",
+            "Desc": "Deals @<b>#1[p]</b># of Blade's ATK as Wind DMG to a target enemy.",
             "Params": [
                 [
                     0.5
@@ -54,7 +54,7 @@ var _avatarskill_ = {
             "MaxLevel": 9,
             "Type": "Basic ATK",
             "Tag": "Blast",
-            "Desc": "Consumes HP equal to <b>#1[p]</b> of Blade's Max HP and deals Wind DMG equal to the sum of <color style='color:#f29e38;'><b>#2[p]</b></color> of his ATK and <color style='color:#f29e38;'><b>#4[p]</b></color> of his Max HP to a single enemy. In addition, deals Wind DMG equal to the sum of <color style='color:#f29e38;'><b>#3[p]</b></color> of Blade's ATK and <color style='color:#f29e38;'><b>#5[p]</b></color> of his Max HP to adjacent targets.<br>If Blade's current HP is insufficient, his HP will be reduced to 1 when using Forest of Swords.<br>Forest of Swords cannot regenerate Skill Points.",
+            "Desc": "Consumes HP equal to <b>#1[p]</b> of Blade's Max HP and deals Wind DMG equal to the sum of @<b>#2[p]</b># of his ATK and @<b>#4[p]</b># of his Max HP to a single enemy. In addition, deals Wind DMG equal to the sum of @<b>#3[p]</b># of Blade's ATK and @<b>#5[p]</b># of his Max HP to adjacent targets.<br>If Blade's current HP is insufficient, his HP will be reduced to 1 when using Forest of Swords.<br>Forest of Swords cannot regenerate Skill Points.",
             "Params": [
                 [
                     0.1,
@@ -137,7 +137,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Ultimate",
             "Tag": "Blast",
-            "Desc": "Sets Blade's current HP to <b>50%</b> of his Max HP and deals Wind DMG to a single enemy equal to the sum of <color style='color:#f29e38;'><b>#1[p]</b></color> of his ATK, <color style='color:#f29e38;'><b>#2[p]</b></color> of his Max HP, and <color style='color:#f29e38;'><b>#5[p]</b></color> of the tally of Blade's HP loss in the current battle. At the same time, deals Wind DMG to adjacent targets equal to the sum of <color style='color:#f29e38;'><b>#3[p]</b></color> of his ATK, <color style='color:#f29e38;'><b>#4[p]</b></color> of his Max HP, and <color style='color:#f29e38;'><b>#6[p]</b></color> of the tally of his HP loss in the current battle.<br>The tally of Blade's HP loss in the current battle is capped at <b>#7[p]</b> of his Max HP. This value will be reset and re-accumulated after his Ultimate has been used.",
+            "Desc": "Sets Blade's current HP to <b>50%</b> of his Max HP and deals Wind DMG to a single enemy equal to the sum of @<b>#1[p]</b># of his ATK, @<b>#2[p]</b># of his Max HP, and @<b>#5[p]</b># of the tally of Blade's HP loss in the current battle. At the same time, deals Wind DMG to adjacent targets equal to the sum of @<b>#3[p]</b># of his ATK, @<b>#4[p]</b># of his Max HP, and @<b>#6[p]</b># of the tally of his HP loss in the current battle.<br>The tally of Blade's HP loss in the current battle is capped at <b>#7[p]</b> of his Max HP. This value will be reset and re-accumulated after his Ultimate has been used.",
             "Params": [
                 [
                     0.24,
@@ -338,7 +338,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Skill",
             "Tag": "Enhance",
-            "Desc": "Consumes HP equal to <b>#1[p]</b> of Blade's Max HP to enter the Hellscape state.<br>When Hellscape is active, his Skill cannot be used, his DMG dealt increases by <color style='color:#f29e38;'><b>#4[p]</b></color>, and his Basic ATK Shard Sword is enhanced to Forest of Swords for <b>#2[f]</b> turn(s).<br>If Blade's current HP is insufficient, his HP will be reduced to 1 when he uses his Skill.<br>This Skill does not regenerate Energy. Using this Skill does not end the current turn.<br>Hidden Stat: #3[f]",
+            "Desc": "Consumes HP equal to <b>#1[p]</b> of Blade's Max HP to enter the Hellscape state.<br>When Hellscape is active, his Skill cannot be used, his DMG dealt increases by @<b>#4[p]</b>#, and his Basic ATK Shard Sword is enhanced to Forest of Swords for <b>#2[f]</b> turn(s).<br>If Blade's current HP is insufficient, his HP will be reduced to 1 when he uses his Skill.<br>This Skill does not regenerate Energy. Using this Skill does not end the current turn.<br>Hidden Stat: #3[f]",
             "Params": [
                 [
                     0.3,
@@ -448,7 +448,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Talent",
             "Tag": "AoE",
-            "Desc": "When Blade sustains DMG or consumes his HP, he gains 1 stack of Charge, stacking up to 5 times. A max of 1 Charge stack can be gained every time he is attacked.<br>When Charge stack reaches maximum, immediately launches a <u>follow-up attack</u> on all enemies, dealing Wind DMG equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of Blade's ATK plus <color style='color:#f29e38;'><b>#4[p]</b></color> of his Max HP. At the same time, restores Blade's HP by <b>#3[p]</b> of his Max HP. After the follow-up attack, all Charges are consumed.<br>Hidden Stat: #1[f]",
+            "Desc": "When Blade sustains DMG or consumes his HP, he gains 1 stack of Charge, stacking up to 5 times. A max of 1 Charge stack can be gained every time he is attacked.<br>When Charge stack reaches maximum, immediately launches a <u>follow-up attack</u> on all enemies, dealing Wind DMG equal to @<b>#2[p]</b># of Blade's ATK plus @<b>#4[p]</b># of his Max HP. At the same time, restores Blade's HP by <b>#3[p]</b> of his Max HP. After the follow-up attack, all Charges are consumed.<br>Hidden Stat: #1[f]<br><br>@<b>Follow-Up Attack</b>#<br>Unleashes an extra attack on the target. This effect is triggered automatically when requirements are met.",
             "Params": [
                 [
                     3.0,

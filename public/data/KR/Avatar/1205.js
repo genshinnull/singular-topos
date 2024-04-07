@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "120501": {
         "Pre": {
-            "Name": "Shard Sword",
+            "Name": "지리검(支離劍)",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals <color style='color:#f29e38;'><b>#1[p]</b></color> of Blade's ATK as Wind DMG to a target enemy.",
+            "Type": "일반 공격",
+            "Tag": "단일 공격",
+            "Desc": "지정된 단일 적에게 블레이드 공격력의@<b>#1[p]</b>#만큼 바람 속성 피해를 가한다",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "120508": {
         "Pre": {
-            "Name": "Forest of Swords",
+            "Name": "무간검수(無間劍樹)",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Blast",
-            "Desc": "Consumes HP equal to <b>#1[p]</b> of Blade's Max HP and deals Wind DMG equal to the sum of <color style='color:#f29e38;'><b>#2[p]</b></color> of his ATK and <color style='color:#f29e38;'><b>#4[p]</b></color> of his Max HP to a single enemy. In addition, deals Wind DMG equal to the sum of <color style='color:#f29e38;'><b>#3[p]</b></color> of Blade's ATK and <color style='color:#f29e38;'><b>#5[p]</b></color> of his Max HP to adjacent targets.<br>If Blade's current HP is insufficient, his HP will be reduced to 1 when using Forest of Swords.<br>Forest of Swords cannot regenerate Skill Points.",
+            "Type": "일반 공격",
+            "Tag": "확산",
+            "Desc": "블레이드 HP 최대치의 <b>#1[p]</b>만큼 HP를 소모해 지정된 단일 적에게 블레이드 공격력의 @<b>#2[p]</b>#+HP 최대치의 @<b>#4[p]</b>#만큼 바람 속성 피해를 가한다. 동시에 인접한 목표에 블레이드 공격력의 @<b>#3[p]</b>#+HP 최대치의 @<b>#5[p]</b>#만큼 바람 속성 피해를 가한다.<br>현재 HP가 부족할 때 [무간검수(無間劍樹)]를 발동하면 블레이드의 현재 HP가 1pt까지 감소한다.<br>[무간검수]로 전투 스킬 포인트를 회복할 수 없다",
             "Params": [
                 [
                     0.1,
@@ -133,11 +133,11 @@ var _avatarskill_ = {
     },
     "120503": {
         "Pre": {
-            "Name": "Death Sentence",
+            "Name": "사형선고",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "Blast",
-            "Desc": "Sets Blade's current HP to <b>50%</b> of his Max HP and deals Wind DMG to a single enemy equal to the sum of <color style='color:#f29e38;'><b>#1[p]</b></color> of his ATK, <color style='color:#f29e38;'><b>#2[p]</b></color> of his Max HP, and <color style='color:#f29e38;'><b>#5[p]</b></color> of the tally of Blade's HP loss in the current battle. At the same time, deals Wind DMG to adjacent targets equal to the sum of <color style='color:#f29e38;'><b>#3[p]</b></color> of his ATK, <color style='color:#f29e38;'><b>#4[p]</b></color> of his Max HP, and <color style='color:#f29e38;'><b>#6[p]</b></color> of the tally of his HP loss in the current battle.<br>The tally of Blade's HP loss in the current battle is capped at <b>#7[p]</b> of his Max HP. This value will be reset and re-accumulated after his Ultimate has been used.",
+            "Type": "필살기",
+            "Tag": "확산",
+            "Desc": "블레이드의 현재 HP가 최대치의 <b>50%</b>로 전환되고 단일 적에게 블레이드 공격력의 @<b>#1[p]</b>#+HP 최대치의 @<b>#2[p]</b>#+이번 전투에서 누적 손실한 HP의 @<b>#5[p]</b>#만큼 바람 속성 피해를 가한다. 또한 인접한 목표에 블레이드 공격력의 @<b>#3[p]</b>#+HP 최대치의 @<b>#4[p]</b>#+이번 전투에서 누적 손실한 HP의 @<b>#6[p]</b>#만큼 바람 속성 피해를 가한다.<br>이번 전투에서 누적 손실한 HP는 블레이드 HP 최대치의 <b>#7[p]</b>를 넘을 수 없다. 필살기 발동 후 리셋하고 다시 누적된다",
             "Params": [
                 [
                     0.24,
@@ -289,11 +289,11 @@ var _avatarskill_ = {
     },
     "120506": {
         "Pre": {
-            "Name": "Attack",
+            "Name": "공격",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "적을 공격하며, 전투 진입 후 적에게 대응하는 속성의 강인성을 소모시킨다",
             "Params": [
                 []
             ],
@@ -310,11 +310,11 @@ var _avatarskill_ = {
     },
     "120507": {
         "Pre": {
-            "Name": "Karma Wind",
+            "Name": "업도(業道)의 바람",
             "MaxLevel": 1,
-            "Type": "Technique",
+            "Type": "비술",
             "Tag": "",
-            "Desc": "Immediately attacks the enemy. After entering combat, consumes <b>#2[p]</b> of Blade's Max HP while dealing Wind DMG equal to <b>#1[p]</b> of his Max HP to all enemies.<br>If Blade's current HP is insufficient, his HP will be reduced to 1 when this Technique is used.",
+            "Desc": "적을 바로 공격하며, 전투 진입 후 블레이드 HP 최대치의 <b>#2[p]</b>만큼 HP를 소모하고, 모든 적에게 블레이드 HP 최대치의 <b>#1[p]</b>만큼 바람 속성 피해를 가한다.<br>현재 HP가 부족할 때 비술을 발동하면 블레이드의 현재 HP가 1pt까지 감소한다",
             "Params": [
                 [
                     0.4,
@@ -334,11 +334,11 @@ var _avatarskill_ = {
     },
     "120502": {
         "Pre": {
-            "Name": "Hellscape",
+            "Name": "지옥변",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Enhance",
-            "Desc": "Consumes HP equal to <b>#1[p]</b> of Blade's Max HP to enter the Hellscape state.<br>When Hellscape is active, his Skill cannot be used, his DMG dealt increases by <color style='color:#f29e38;'><b>#4[p]</b></color>, and his Basic ATK Shard Sword is enhanced to Forest of Swords for <b>#2[f]</b> turn(s).<br>If Blade's current HP is insufficient, his HP will be reduced to 1 when he uses his Skill.<br>This Skill does not regenerate Energy. Using this Skill does not end the current turn.<br>Hidden Stat: #3[f]",
+            "Type": "전투 스킬",
+            "Tag": "강화",
+            "Desc": "블레이드가 HP를 자신 HP 최대치의 <b>#1[p]</b>만큼 소모해 [지옥변(地獄變)] 상태에 진입한다.<br>[지옥변] 상태에서는 전투 스킬을 발동할 수 없으며, 자신이 가하는 피해가 @<b>#4[p]</b># 증가하고, 일반 공격 [지리검(支離劍)]이 강화되어 [무간검수(無間劍樹)]로 바뀐다. 지속 시간: <b>#2[f]</b>턴<br>블레이드의 현재 HP가 부족할 때 전투 스킬을 발동하면 HP가 1pt까지 감소한다.<br>해당 전투 스킬로 에너지를 회복할 수 없고, 발동 후 그 턴은 종료되지 않는다",
             "Params": [
                 [
                     0.3,
@@ -444,11 +444,11 @@ var _avatarskill_ = {
     },
     "120504": {
         "Pre": {
-            "Name": "Shuhu's Gift",
+            "Name": "찰나의 선물",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "AoE",
-            "Desc": "When Blade sustains DMG or consumes his HP, he gains 1 stack of Charge, stacking up to 5 times. A max of 1 Charge stack can be gained every time he is attacked.<br>When Charge stack reaches maximum, immediately launches a <u>follow-up attack</u> on all enemies, dealing Wind DMG equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of Blade's ATK plus <color style='color:#f29e38;'><b>#4[p]</b></color> of his Max HP. At the same time, restores Blade's HP by <b>#3[p]</b> of his Max HP. After the follow-up attack, all Charges are consumed.<br>Hidden Stat: #1[f]",
+            "Type": "특성",
+            "Tag": "범위 공격",
+            "Desc": "블레이드가 피해를 받거나 HP를 소모하면 충전을 1스택 획득한다. 최대 중첩수: 5스택. 해당 효과는 피격될 때마다 최대 1스택 중첩된다.<br>최대치까지 중첩되면 즉시 모든 적에게 <u>추가 공격</u>을 1회 발동한다. 블레이드 공격력의 @<b>#2[p]</b>#+HP 최대치의 @<b>#4[p]</b>#만큼 바람 속성 피해를 가하고 블레이드 HP 최대치의 <b>#3[p]</b>만큼 HP를 회복한다. 추가 공격 발동 후 모든 충전을 소모한다<br><br>@<b>추가 공격</b>#<br>조건을 만족하면 자동으로 발동되는 효과. 목표에게 추가로 공격을 1회 발동한다",
             "Params": [
                 [
                     3.0,

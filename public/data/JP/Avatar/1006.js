@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "100601": {
         "Pre": {
-            "Name": "System Warning",
+            "Name": "|システム警告|",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Quantum DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Silver Wolf's ATK to a single enemy.",
+            "Type": "通常攻撃",
+            "Tag": "単体攻撃",
+            "Desc": "指定した敵単体に銀狼の攻撃力@ <b>#1[p]</b> #分の量子属性ダメージを与える。",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "100602": {
         "Pre": {
-            "Name": "Allow Changes?",
+            "Name": "変更を許可しますか？",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Single Target",
-            "Desc": "There is a <color style='color:#f29e38;'><b>#2[p]</b></color> <u>base chance</u> to add 1 Weakness of an on-field character's Type to the target enemy. This also reduces the enemy's DMG RES to that Weakness Type by <b>#4[p]</b> for <b>#3[f]</b> turn(s). If the enemy already has that Type Weakness, the effect of DMG RES reduction to that Weakness Type will not be triggered.<br>Each enemy can only have 1 Weakness implanted by Silver Wolf. When Silver Wolf implants another Weakness to the target, only the most recent implanted Weakness will be kept.<br>In addition, there is a <b>#5[p]</b> <u>base chance</u> to further reduce the All-Type RES of the enemy by <color style='color:#f29e38;'><b>#6[p]</b></color> for <b>#7[f]</b> turn(s).<br>Deals Quantum DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Silver Wolf's ATK to this enemy.",
+            "Type": "戦闘スキル",
+            "Tag": "単体攻撃",
+            "Desc": "@ <b>#2[p]</b> #の<u>基礎確率</u>で指定した敵単体に、フィールド上の味方が有する属性の内1つを弱点として埋め込む、さらにその弱点属性の属性耐性- <b>#4[p]</b> 、 <b>#3[f]</b> ターン継続。元からあった弱点を埋め込んだ場合、対応属性の属性耐性がダウンする効果は発動されない。<br>1体の敵に対し、銀狼が埋め込める弱点は1つまで。銀狼が同じ敵に対して再度弱点を埋め込む時、最後に埋め込んだ弱点のみが残される。<br> <b>#5[p]</b> の<u>基礎確率</u>でさらにその敵の全耐性-@ <b>#6[p]</b> #、 <b>#7[f]</b> ターン継続。<br>その敵に銀狼の攻撃力@ <b>#1[p]</b> #分の量子属性ダメージを与える。",
             "Params": [
                 [
                     0.98,
@@ -205,11 +205,11 @@ var _avatarskill_ = {
     },
     "100603": {
         "Pre": {
-            "Name": "User Banned",
+            "Name": "|アカウントがBANされた|",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "Single Target",
-            "Desc": "There's a <color style='color:#f29e38;'><b>#2[p]</b></color> <u>base chance</u> to decrease the target enemy's DEF by <color style='color:#f29e38;'><b>#3[p]</b></color> for <b>#4[f]</b> turn(s). And at the same time, deals Quantum DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Silver Wolf's ATK to the target enemy.",
+            "Type": "必殺技",
+            "Tag": "単体攻撃",
+            "Desc": "@ <b>#2[p]</b> #の<u>基礎確率</u>で指定した敵単体の防御力-@ <b>#3[p]</b> #、 <b>#4[f]</b> ターン継続。その敵に銀狼の攻撃力@ <b>#1[p]</b> #分の量子属性ダメージを与える。",
             "Params": [
                 [
                     2.28,
@@ -316,11 +316,11 @@ var _avatarskill_ = {
     },
     "100604": {
         "Pre": {
-            "Name": "Awaiting System Response...",
+            "Name": "プログラム応答なし…",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "Impair",
-            "Desc": "Silver Wolf can create three types of Bugs: reduce ATK by <color style='color:#f29e38;'><b>#1[p]</b></color>, reduce DEF by <color style='color:#f29e38;'><b>#2[p]</b></color>, and reduce SPD by <color style='color:#f29e38;'><b>#3[p]</b></color>.<br>Every time Silver Wolf attacks, she has a <color style='color:#f29e38;'><b>#4[p]</b></color> <u>base chance</u> to implant a random Bug that lasts for <b>#5[f]</b> turn(s) in an enemy target.",
+            "Type": "天賦",
+            "Tag": "妨害",
+            "Desc": "銀狼は以下の3つの「欠陥」を作成できる：攻撃力-@ <b>#1[p]</b> #、防御力-@ <b>#2[p]</b> #、速度-@ <b>#3[p]</b> #。<br>銀狼が攻撃を行った後、@ <b>#4[p]</b> #の<u>基礎確率</u>で攻撃を受けた敵にランダムな「欠陥」を1つ埋め込む、 <b>#5[f]</b> ターン継続。",
             "Params": [
                 [
                     0.05,
@@ -440,11 +440,11 @@ var _avatarskill_ = {
     },
     "100606": {
         "Pre": {
-            "Name": "Attack",
+            "Name": "攻撃",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "敵を攻撃。戦闘に入った後、敵の対応する属性の靭性を削る。",
             "Params": [
                 []
             ],
@@ -461,11 +461,11 @@ var _avatarskill_ = {
     },
     "100607": {
         "Pre": {
-            "Name": "Force Quit Program",
+            "Name": "|プロセス強制終了|",
             "MaxLevel": 1,
-            "Type": "Technique",
+            "Type": "秘技",
             "Tag": "",
-            "Desc": "Immediately attacks the enemy. After entering battle, deals Quantum DMG equal to <b>#1[p]</b> of Silver Wolf's ATK to all enemies, and ignores Weakness Types and reduces Toughness from all enemies. Enemies with their Weakness Broken in this way will trigger the Quantum Weakness Break effect.",
+            "Desc": "敵を攻撃。戦闘に入った後、敵全体に銀狼の攻撃力 <b>#1[p]</b> 分の量子属性ダメージを与え、弱点属性を無視して敵全体の靭性を削る。この秘技で敵を弱点撃破した時、量子属性の弱点撃破効果を発動する。",
             "Params": [
                 [
                     0.8

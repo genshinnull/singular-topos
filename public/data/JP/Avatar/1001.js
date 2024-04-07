@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "100101": {
         "Pre": {
-            "Name": "Frigid Cold Arrow",
+            "Name": "極寒の弓矢",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Ice DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of March 7th's ATK to a single enemy.",
+            "Type": "通常攻撃",
+            "Tag": "単体攻撃",
+            "Desc": "指定した敵単体に三月なのかの攻撃力@ <b>#1[p]</b> #分の氷属性ダメージを与える。",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "100102": {
         "Pre": {
-            "Name": "The Power of Cuteness",
+            "Name": "可愛いは正義",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Defense",
-            "Desc": "Provides a single ally with a Shield that can absorb DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of March 7th's DEF plus <color style='color:#f29e38;'><b>#4[f]</b></color> for <b>#2[f]</b> turn(s).<br>If the ally's current HP percentage is <b>#3[p]</b> or higher, greatly increases the chance of enemies attacking that ally.<br>Hidden Stat: #5[f]",
+            "Type": "戦闘スキル",
+            "Tag": "防御",
+            "Desc": "指定した味方単体に三月なのかの防御力@ <b>#1[p]</b> #+@ <b>#4[f]</b> #の耐久値を持つバリアを与える、 <b>#2[f]</b> ターン継続。<br>その味方の残りHPが <b>#3[p]</b> 以上の場合、敵に攻撃される確率が大幅にアップする。",
             "Params": [
                 [
                     0.38,
@@ -175,11 +175,11 @@ var _avatarskill_ = {
     },
     "100103": {
         "Pre": {
-            "Name": "Glacial Cascade",
+            "Name": "氷刻矢雨の時",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "AoE",
-            "Desc": "Deals Ice DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of March 7th's ATK to all enemies. Hit enemies have a <b>#2[p]</b> <u>base chance</u> to be Frozen for <b>#3[f]</b> turn(s).<br>While Frozen, enemies cannot take action and will receive <u>Additional</u> Ice DMG equal to <color style='color:#f29e38;'><b>#4[p]</b></color> of March 7th's ATK at the beginning of each turn.",
+            "Type": "必殺技",
+            "Tag": "全体攻撃",
+            "Desc": "敵全体に三月なのかの攻撃力@ <b>#1[p]</b> #分の氷属性ダメージを与える。攻撃を受けた敵は <b>#2[p]</b> の<u>基礎確率</u>で凍結状態になる、 <b>#3[f]</b> ターン継続。<br>凍結状態の敵は行動できなくなり、ターンが回ってくるたびに三月なのかの攻撃力@ <b>#4[p]</b> #分の氷属性<u>付加ダメージ</u>を受ける。<br><br>@<b>付加ダメージ</b>#<br>攻撃を受けたターゲットがさらにダメージを1回受ける。このダメージは攻撃とは見なされない。",
             "Params": [
                 [
                     0.9,
@@ -286,11 +286,11 @@ var _avatarskill_ = {
     },
     "100104": {
         "Pre": {
-            "Name": "Girl Power",
+            "Name": "少女の特権",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "Single Target",
-            "Desc": "After a Shielded ally is attacked by an enemy, March 7th immediately <u>Counters</u>, dealing Ice DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of her ATK. This effect can be triggered <b>#2[f]</b> time(s) each turn.",
+            "Type": "天賦",
+            "Tag": "単体攻撃",
+            "Desc": "バリアを持つ味方が敵に攻撃された後、三月なのかは攻撃者に<u>カウンター</u>を発動し、三月なのかの攻撃力@ <b>#1[p]</b> #分の氷属性ダメージを与える。この効果はターンが回ってくるたびに <b>#2[f]</b> 回発動できる。<br><br>@<b>カウンター</b>#<br>対象が攻撃を受けた後に自動で効果を発動する。攻撃者に対し、さらに攻撃を1回行う。\\nカウンターも追加攻撃と見なされる。",
             "Params": [
                 [
                     0.5,
@@ -365,11 +365,11 @@ var _avatarskill_ = {
     },
     "100106": {
         "Pre": {
-            "Name": "Attack",
+            "Name": "攻撃",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "敵を攻撃。戦闘に入った後、敵の対応する属性の靭性を削る。",
             "Params": [
                 []
             ],
@@ -386,11 +386,11 @@ var _avatarskill_ = {
     },
     "100107": {
         "Pre": {
-            "Name": "Freezing Beauty",
+            "Name": "凍る瞬間",
             "MaxLevel": 1,
-            "Type": "Technique",
+            "Type": "秘技",
             "Tag": "",
-            "Desc": "Immediately attacks the enemy. After entering battle, there is a <b>#1[p]</b> <u>base chance</u> to Freeze a random enemy for <b>#2[f]</b> turn(s).<br>While Frozen, the enemy cannot take action and will take <u>Additional</u> Ice DMG equal to <b>#3[p]</b> of March 7th's ATK at the beginning of each turn.",
+            "Desc": "敵を攻撃。戦闘に入った後、 <b>#1[p]</b> の<u>基礎確率</u>でランダムな敵単体を凍結状態にする、 <b>#2[f]</b> ターン継続。<br>凍結状態の敵は行動できなくなり、ターンが回ってくるたびに三月なのかの攻撃力 <b>#3[p]</b> 分の氷属性<u>付加ダメージ</u>を受ける。",
             "Params": [
                 [
                     1.0,

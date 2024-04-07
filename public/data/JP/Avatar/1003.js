@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "100301": {
         "Pre": {
-            "Name": "Sawblade Tuning",
+            "Name": "武装調律",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Fire DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Himeko's ATK to a single enemy.",
+            "Type": "通常攻撃",
+            "Tag": "単体攻撃",
+            "Desc": "指定した敵単体に姫子の攻撃力@ <b>#1[p]</b> #分の炎属性ダメージを与える。",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "100302": {
         "Pre": {
-            "Name": "Molten Detonation",
+            "Name": "溶核爆裂",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Blast",
-            "Desc": "Deals Fire DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Himeko's ATK to a single enemy and Fire DMG equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of Himeko's ATK to enemies adjacent to it.",
+            "Type": "戦闘スキル",
+            "Tag": "拡散攻撃",
+            "Desc": "指定した敵単体に姫子の攻撃力@ <b>#1[p]</b> #分の炎属性ダメージを与え、隣接する敵に姫子の攻撃力@ <b>#2[p]</b> #分の炎属性ダメージを与える。",
             "Params": [
                 [
                     1.0,
@@ -130,11 +130,11 @@ var _avatarskill_ = {
     },
     "100303": {
         "Pre": {
-            "Name": "Heavenly Flare",
+            "Name": "天墜の火",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "AoE",
-            "Desc": "Deals Fire DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Himeko's ATK to all enemies. Himeko regenerates <b>#2[f]</b> extra Energy for each enemy defeated.",
+            "Type": "必殺技",
+            "Tag": "全体攻撃",
+            "Desc": "敵全体に姫子の攻撃力@ <b>#1[p]</b> #分の炎属性ダメージを与える。敵を1体倒すごとに、さらに姫子のEPを <b>#2[f]</b> 回復する。",
             "Params": [
                 [
                     1.38,
@@ -211,11 +211,11 @@ var _avatarskill_ = {
     },
     "100304": {
         "Pre": {
-            "Name": "Victory Rush",
+            "Name": "乗勝追撃",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "AoE",
-            "Desc": "When an enemy is inflicted with Weakness Break, Himeko gains 1 point of Charge (max <b>#2[f]</b> points).<br>If Himeko is fully Charged when an ally performs an attack, Himeko immediately performs 1 <u>follow-up attack</u> and deals Fire DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of her ATK to all enemies, consuming all Charge points.<br>At the start of the battle, Himeko gains 1 point of Charge.",
+            "Type": "天賦",
+            "Tag": "全体攻撃",
+            "Desc": "敵が弱点撃破された時、姫子はチャージを獲得する、最大で <b>#2[f]</b> 層まで。<br>味方が攻撃を行った後、姫子のチャージが最大に達した場合、チャージを全部消費して<u>追加攻撃</u>を1回発動し、敵全体に姫子の攻撃力@ <b>#1[p]</b> #分の炎属性ダメージを与える。<br>戦闘開始時にチャージを1層獲得。<br><br>@<b>追加攻撃</b>#<br>条件を満たした時に自動で発動し、さらにターゲットに攻撃を1回行う。",
             "Params": [
                 [
                     0.7,
@@ -290,11 +290,11 @@ var _avatarskill_ = {
     },
     "100306": {
         "Pre": {
-            "Name": "Attack",
+            "Name": "攻撃",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "敵を攻撃。戦闘に入った後、敵の対応する属性の靭性を削る。",
             "Params": [
                 []
             ],
@@ -311,11 +311,11 @@ var _avatarskill_ = {
     },
     "100307": {
         "Pre": {
-            "Name": "Incomplete Combustion",
+            "Name": "不完全燃焼",
             "MaxLevel": 1,
-            "Type": "Technique",
-            "Tag": "Impair",
-            "Desc": "After using Technique, creates a dimension that lasts for <b>#4[f]</b> second(s). After entering battle with enemies in the dimension, there is a <b>#1[p]</b> <u>base chance</u> to increase Fire DMG taken by enemies by <b>#2[p]</b> for <b>#3[f]</b> turn(s). Only 1 dimension created by allies can exist at the same time.",
+            "Type": "秘技",
+            "Tag": "妨害",
+            "Desc": "秘技を使用した後、 <b>#4[f]</b> 秒間持続する特殊領域を作り出す。特殊領域内にいる敵と戦闘に入った後、 <b>#1[p]</b> の<u>基礎確率</u>で敵の炎属性被ダメージ+ <b>#2[p]</b> 、 <b>#3[f]</b> ターン継続。味方が作り出した領域は1つまで存在できる。",
             "Params": [
                 [
                     1.0,

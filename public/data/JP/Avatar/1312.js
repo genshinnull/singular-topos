@@ -48,11 +48,11 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1312_Normal"
         },
         "Live": {
-            "Name": "E—Excuse Me, Please!",
+            "Name": "ど…退いてくださーい！",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Ice DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Misha's ATK to a single target enemy.",
+            "Type": "通常攻撃",
+            "Tag": "単体攻撃",
+            "Desc": "指定した敵単体にミーシャの攻撃力@ <b>#1[p]</b> #分の氷属性ダメージを与える。",
             "Params": [
                 [
                     0.5
@@ -188,11 +188,11 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1312_BP"
         },
         "Live": {
-            "Name": "R—Room Service!",
+            "Name": "ル…ルームサービスです！",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Blast",
-            "Desc": "Increases the Hits Per Action for Misha's next Ultimate by <b>#3[f]</b> hit(s). Deals Ice DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Misha's ATK to a single target enemy, and Ice DMG equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of Misha's ATK to adjacent targets.",
+            "Type": "戦闘スキル",
+            "Tag": "拡散攻撃",
+            "Desc": "ミーシャの次の必殺技の攻撃段数+ <b>#3[f]</b> 。指定した敵単体にミーシャの攻撃力@ <b>#1[p]</b> #分の氷属性ダメージを与え、隣接する敵にミーシャの攻撃力@ <b>#2[p]</b> #分の氷属性ダメージを与える。",
             "Params": [
                 [
                     1.0,
@@ -407,11 +407,11 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1312_Ultra"
         },
         "Live": {
-            "Name": "G—Gonna Be Late!",
+            "Name": "ち…遅刻する！",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "Bounce",
-            "Desc": "Has <b>#1[f]</b> Hits Per Action by default. First, uses 1 hit to deal Ice DMG equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of Misha's ATK to a single target enemy. Then, the rest of the hits each deals Ice DMG equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of Misha's ATK to a single random enemy. Just before each hit lands, there is a <color style='color:#f29e38;'><b>#3[p]</b></color> <u>base chance</u> to Freeze the target, lasting for 1 turn.<br>While Frozen, enemy targets cannot take any actions, and at the start of their turn, they receive <u>Additional Ice DMG</u> equal to <color style='color:#f29e38;'><b>#4[p]</b></color> of Misha's ATK.<br>This Ultimate can possess up to <b>#5[f]</b> Hits Per Action. After the Ultimate is used, its Hits Per Action will be reset to the default level.<br><br><color style='color:#f29e38;'><b>Additional DMG</b></color><br>Causes the target being hit to take extra DMG, which is not considered an attack.",
+            "Type": "必殺技",
+            "Tag": "バウンド",
+            "Desc": "初期状態の攻撃段数は <b>#1[f]</b> 。最初に1段の攻撃を行い、指定した敵単体にミーシャの攻撃力@ <b>#2[p]</b> #分の氷属性ダメージを与え、以降の各段攻撃は、ランダムな敵単体にミーシャの攻撃力@ <b>#2[p]</b> #分の氷属性ダメージを与える。各段攻撃の前に、@ <b>#3[p]</b> #の<u>基礎確率</u>で敵を凍結状態にする、1ターン継続。<br>凍結状態の敵は行動できず、ターンが回ってくるたびにミーシャの攻撃力@ <b>#4[p]</b> #分の氷属性<u>付加ダメージ</u>を受ける。<br>必殺技の最大攻撃段数は <b>#5[f]</b> 。必殺技を発動した後、攻撃段数が初期状態にリセットされる。<br><br>@<b>付加ダメージ</b>#<br>攻撃を受けたターゲットがさらにダメージを1回受ける。このダメージは攻撃とは見なされない。",
             "Params": [
                 [
                     3.0,
@@ -610,11 +610,11 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1312_Passive"
         },
         "Live": {
-            "Name": "Horological Escapement",
+            "Name": "脱進機",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "Enhance",
-            "Desc": "For every 1 Skill Point allies consume, Misha's next Ultimate delivers <b>#2[f]</b> more Hit(s) Per Action and Misha regenerates <color style='color:#f29e38;'><b>#1[f]</b></color> Energy.",
+            "Type": "天賦",
+            "Tag": "強化",
+            "Desc": "味方がSPを1消費するたびに、ミーシャの次の必殺技の攻撃段数+ <b>#2[f]</b> 、ミーシャのEPを@ <b>#1[f]</b> #回復する。",
             "Params": [
                 [
                     1.0,
@@ -708,11 +708,11 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1312_Normal"
         },
         "Live": {
-            "Name": "Attack",
+            "Name": "攻撃",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "敵を攻撃。戦闘に入った後、敵の対応する属性の靭性を削る。",
             "Params": [
                 []
             ],
@@ -751,11 +751,11 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1312_Maze"
         },
         "Live": {
-            "Name": "Wait, You Are So Beautiful!",
+            "Name": "時よ止まれ、アナタは美しい",
             "MaxLevel": 1,
-            "Type": "Technique",
-            "Tag": "Impair",
-            "Desc": "After using the Technique, creates a dimension that lasts for <b>#1[f]</b> seconds. Enemies caught in the dimension are inflicted with Dream Prison and stop all their actions. Upon entering battle against enemies afflicted with Dream Prison, increases the Hits Per Action for Misha's next Ultimate by <b>#2[f]</b> hit(s). Only 1 dimension created by allies can exist at the same time.",
+            "Type": "秘技",
+            "Tag": "妨害",
+            "Desc": "秘技を使用した後、 <b>#1[f]</b> 秒間継続する特殊領域を作り出す。特殊領域内にいる敵は「夢の牢屋」を付与される。「夢の牢屋」状態の敵は行動を停止する。「夢の牢屋」状態の敵と戦闘に入った後、ミーシャの次の必殺技の攻撃段数+ <b>#2[f]</b> 。味方が作り出した領域は1つまで存在できる。",
             "Params": [
                 [
                     15.0,

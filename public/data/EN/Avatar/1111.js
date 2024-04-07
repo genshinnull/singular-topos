@@ -7,7 +7,7 @@ var _avatarskill_ = {
             "MaxLevel": 9,
             "Type": "Basic ATK",
             "Tag": "Single Target",
-            "Desc": "Deals Physical DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Luka's ATK to a single enemy.",
+            "Desc": "Deals Physical DMG equal to @<b>#1[p]</b># of Luka's ATK to a single enemy.",
             "Params": [
                 [
                     0.5
@@ -54,7 +54,7 @@ var _avatarskill_ = {
             "MaxLevel": 9,
             "Type": "Basic ATK",
             "Tag": "Single Target",
-            "Desc": "Consumes 2 stacks of Fighting Will. First, uses Direct Punch to deal 3 hits, with each hit dealing Physical DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Luka's ATK to a single enemy target.<br>Then, uses Rising Uppercut to deal 1 hit, dealing Physical DMG equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of Luka's ATK to the single enemy target.",
+            "Desc": "Consumes 2 stacks of Fighting Will. First, uses Direct Punch to deal 3 hits, with each hit dealing Physical DMG equal to @<b>#1[p]</b># of Luka's ATK to a single enemy target.<br>Then, uses Rising Uppercut to deal 1 hit, dealing Physical DMG equal to @<b>#2[p]</b># of Luka's ATK to the single enemy target.",
             "Params": [
                 [
                     0.1,
@@ -110,7 +110,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Skill",
             "Tag": "Single Target",
-            "Desc": "Deals Physical DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Luka's ATK to a single enemy target. In addition, there is a <b>#2[p]</b> <u>base chance</u> to inflict Bleed on them, lasting for <b>#5[f]</b> turn(s).<br>While Bleeding, the enemy will take <b>#3[p]</b> of their Max HP as Physical DoT at the start of each turn. This DMG will not exceed more than <color style='color:#f29e38;'><b>#4[p]</b></color> of Luka's ATK.",
+            "Desc": "Deals Physical DMG equal to @<b>#1[p]</b># of Luka's ATK to a single enemy target. In addition, there is a <b>#2[p]</b> <u>base chance</u> to inflict Bleed on them, lasting for <b>#5[f]</b> turn(s).<br>While Bleeding, the enemy will take <b>#3[p]</b> of their Max HP as Physical DoT at the start of each turn. This DMG will not exceed more than @<b>#4[p]</b># of Luka's ATK.",
             "Params": [
                 [
                     0.6,
@@ -235,7 +235,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Ultimate",
             "Tag": "Single Target",
-            "Desc": "Receives <b>#5[f]</b> stack(s) of Fighting Will, with a <b>#2[p]</b> <u>base chance</u> to increase a single enemy target's DMG received by <color style='color:#f29e38;'><b>#3[p]</b></color> for <b>#4[f]</b> turn(s). Then, deals Physical DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Luka's ATK to the target.",
+            "Desc": "Receives <b>#5[f]</b> stack(s) of Fighting Will, with a <b>#2[p]</b> <u>base chance</u> to increase a single enemy target's DMG received by @<b>#3[p]</b># for <b>#4[f]</b> turn(s). Then, deals Physical DMG equal to @<b>#1[p]</b># of Luka's ATK to the target.",
             "Params": [
                 [
                     1.98,
@@ -361,7 +361,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Talent",
             "Tag": "Enhance",
-            "Desc": "After Luka uses his Basic ATK \"Direct Punch\" or Skill \"Lacerating Fist,\" he receives <b>#1[f]</b> stack of Fighting Will, up to 4 stacks. When he has 2 or more stacks of Fighting Will, his Basic ATK \"Direct Punch\" is enhanced to \"Sky-Shatter Fist.\" After his Enhanced Basic ATK's \"Rising Uppercut\" hits a Bleeding enemy target, the Bleed status will immediately deal DMG for 1 time equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of the original DMG to the target. At the start of battle, Luka will possess 1 stack of Fighting Will.",
+            "Desc": "After Luka uses his Basic ATK \"Direct Punch\" or Skill \"Lacerating Fist,\" he receives <b>#1[f]</b> stack of Fighting Will, up to 4 stacks. When he has 2 or more stacks of Fighting Will, his Basic ATK \"Direct Punch\" is enhanced to \"Sky-Shatter Fist.\" After his Enhanced Basic ATK's \"Rising Uppercut\" hits a Bleeding enemy target, the Bleed status will immediately deal DMG for 1 time equal to @<b>#2[p]</b># of the original DMG to the target. At the start of battle, Luka will possess 1 stack of Fighting Will.",
             "Params": [
                 [
                     1.0,

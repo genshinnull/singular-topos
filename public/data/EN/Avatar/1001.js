@@ -7,7 +7,7 @@ var _avatarskill_ = {
             "MaxLevel": 9,
             "Type": "Basic ATK",
             "Tag": "Single Target",
-            "Desc": "Deals Ice DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of March 7th's ATK to a single enemy.",
+            "Desc": "Deals Ice DMG equal to @<b>#1[p]</b># of March 7th's ATK to a single enemy.",
             "Params": [
                 [
                     0.5
@@ -54,7 +54,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Skill",
             "Tag": "Defense",
-            "Desc": "Provides a single ally with a Shield that can absorb DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of March 7th's DEF plus <color style='color:#f29e38;'><b>#4[f]</b></color> for <b>#2[f]</b> turn(s).<br>If the ally's current HP percentage is <b>#3[p]</b> or higher, greatly increases the chance of enemies attacking that ally.<br>Hidden Stat: #5[f]",
+            "Desc": "Provides a single ally with a Shield that can absorb DMG equal to @<b>#1[p]</b># of March 7th's DEF plus @<b>#4[f]</b># for <b>#2[f]</b> turn(s).<br>If the ally's current HP percentage is <b>#3[p]</b> or higher, greatly increases the chance of enemies attacking that ally.<br>Hidden Stat: #5[f]",
             "Params": [
                 [
                     0.38,
@@ -179,7 +179,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Ultimate",
             "Tag": "AoE",
-            "Desc": "Deals Ice DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of March 7th's ATK to all enemies. Hit enemies have a <b>#2[p]</b> <u>base chance</u> to be Frozen for <b>#3[f]</b> turn(s).<br>While Frozen, enemies cannot take action and will receive <u>Additional</u> Ice DMG equal to <color style='color:#f29e38;'><b>#4[p]</b></color> of March 7th's ATK at the beginning of each turn.",
+            "Desc": "Deals Ice DMG equal to @<b>#1[p]</b># of March 7th's ATK to all enemies. Hit enemies have a <b>#2[p]</b> <u>base chance</u> to be Frozen for <b>#3[f]</b> turn(s).<br>While Frozen, enemies cannot take action and will receive <u>Additional</u> Ice DMG equal to @<b>#4[p]</b># of March 7th's ATK at the beginning of each turn.<br><br>@<b>Additional DMG</b>#<br>Causes the target being hit to take extra DMG, which is not considered an attack.",
             "Params": [
                 [
                     0.9,
@@ -290,7 +290,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Talent",
             "Tag": "Single Target",
-            "Desc": "After a Shielded ally is attacked by an enemy, March 7th immediately <u>Counters</u>, dealing Ice DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of her ATK. This effect can be triggered <b>#2[f]</b> time(s) each turn.",
+            "Desc": "After a Shielded ally is attacked by an enemy, March 7th immediately <u>Counters</u>, dealing Ice DMG equal to @<b>#1[p]</b># of her ATK. This effect can be triggered <b>#2[f]</b> time(s) each turn.<br><br>@<b>Counter</b>#<br>An effect that automatically triggers when the target is attacked, which unleashes an extra attack on the attacker.<br>Counter is also considered a follow-up attack.",
             "Params": [
                 [
                     0.5,

@@ -66,11 +66,11 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1307_Normal"
         },
         "Live": {
-            "Name": "Percipience, Silent Dawn",
+            "Name": "통찰, 침묵의 새벽",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Wind DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Black Swan's ATK to a single target enemy, with a <color style='color:#f29e38;'><b>#2[p]</b></color> <u>base chance</u> of inflicting 1 stack of <u>Arcana</u> on the target. Additionally, when attacking a target that suffers Wind Shear, Bleed, Burn, or Shock, there is respectively a <color style='color:#f29e38;'><b>#3[p]</b></color> <u>base chance</u> of inflicting 1 extra stack of <u>Arcana</u> on the target.<br><br><color style='color:#f29e38;'><b>Arcana</b></color><br>Arcana is a debuff that deals DMG over time. This debuff cannot be dispelled.<br>While in the Arcana sate, the unit is also considered to be in the Wind Shear state and takes Wind DoT at the start of each turn.<br>The infliction of Arcana ignores the target's Wind Shear RES, Bleed RES, Burn RES, and Shock RES.",
+            "Type": "일반 공격",
+            "Tag": "단일 공격",
+            "Desc": "지정된 단일 적에게 블랙 스완 공격력의 @<b>#1[p]</b>#만큼 바람 속성 피해를 가하고 @<b>#2[p]</b>#의 <u>기본 확률</u>로 목표를 [<u>아르카나</u>] 1스택에 빠뜨린다. 또한 풍화, 열상, 연소, 감전 상태에 빠진 목표를 공격하면 각각 @<b>#3[p]</b>#의 <u>기본 확률</u>로 추가로 목표를 [<u>아르카나</u>] 1스택에 빠뜨린다<br><br>@<b>아르카나</b>#<br>[아르카나]는 지속 피해류 디버프 상태에 속하며, 해당 상태는 해제할 수 없다.\\n[아르카나] 상태일 시 풍화 상태에도 빠진 것으로 간주한다. [아르카나] 상태에서 목표는 턴이 시작될 때마다 바람 속성 지속 피해를 받는다.\\n[아르카나] 상태 부여 시 목표의 풍화 저항, 열상 저항, 연소 저항, 감전 저항을 무시한다",
             "Params": [
                 [
                     0.3,
@@ -254,11 +254,11 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1307_BP"
         },
         "Live": {
-            "Name": "Decadence, False Twilight",
+            "Name": "실추, 거짓된 신의 황혼",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Blast",
-            "Desc": "Deals Wind DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Black Swan's ATK to a single target enemy and any adjacent targets. At the same time, there is a <b>#2[p]</b> <u>base chance</u> of inflicting 1 stack of <u>Arcana</u> on the target enemy and the adjacent targets. Additionally, there is a <b>#3[p]</b> <u>base chance</u> of reducing the DEF of the target enemy and the adjacent targets by <color style='color:#f29e38;'><b>#4[p]</b></color>, lasting for <b>#5[f]</b> turn(s).",
+            "Type": "전투 스킬",
+            "Tag": "확산",
+            "Desc": "지정된 단일 적 및 인접한 목표에게 블랙 스완 공격력의 @<b>#1[p]</b>#만큼 바람 속성 피해를 가하고, 동시에 <b>#2[p]</b>의 <u>기본 확률</u>로 목표 및 인접한 목표를 [<u>아르카나</u>] 1스택에 빠뜨린다. 또한, <b>#3[p]</b>의 <u>기본 확률</u>로 목표 및 인접한 목표의 방어력을 @<b>#4[p]</b># 감소시킨다, 지속 시간: <b>#5[f]</b>턴",
             "Params": [
                 [
                     0.45,
@@ -488,11 +488,11 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1307_Ultra"
         },
         "Live": {
-            "Name": "Bliss of Otherworld's Embrace",
+            "Name": "저편의 품에 취해",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "AoE",
-            "Desc": "Inflicts Epiphany on all enemies for <b>#2[f]</b> turn(s).<br>While afflicted with Epiphany, enemies take <color style='color:#f29e38;'><b>#3[p]</b></color> increased DMG in their turn. Additionally, if enemies are also inflicted with <u>Arcana</u>, they are considered to be simultaneously afflicted with Wind Shear, Bleed, Burn, and Shock. After <u>Arcana</u> causes DMG at the start of each turn, its stacks are not reset. This non-reset effect of <u>Arcana</u> stacks can be triggered up to <b>#4[f]</b> time(s) for the duration of Epiphany. And the trigger count resets when Epiphany is applied again.<br>Deals Wind DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Black Swan's ATK to all enemies.",
+            "Type": "필살기",
+            "Tag": "범위 공격",
+            "Desc": "모든 적을 [발로] 상태에 빠뜨린다. 지속 시간: <b>#2[f]</b>턴<br>[발로] 상태에서 적은 자신의 턴 동안 받는 피해가 @<b>#3[p]</b># 증가하고 적이 [<u>아르카나</u>] 상태일 시 동시에 풍화, 열상, 연소, 감전 상태에 빠진 것으로 간주한다. 또한 [<u>아르카나</u>]가 매턴 시작 시 피해를 가한 후 스택 수가 초기화되지 않는다. [<u>아르카나</u>] 스택 수가 초기화되지 않는 효과는 [발로] 상태 지속 시간 동안 최대 <b>#4[f]</b>회 발동하며, 다시 한번 [발로] 상태에 빠질 시 발동 횟수가 갱신된다.<br>모든 적에게 블랙 스완 공격력의 @<b>#1[p]</b>#만큼 바람 속성 피해를 가한다",
             "Params": [
                 [
                     0.72,
@@ -766,11 +766,11 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1307_Passive"
         },
         "Live": {
-            "Name": "Loom of Fate's Caprice",
+            "Name": "변덕스러운 운명의 베틀",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "Impair",
-            "Desc": "Every time an enemy target receives DoT at the start of each turn, there is a <color style='color:#f29e38;'><b>#2[p]</b></color> <u>base chance</u> for it to be inflicted with 1 stack of <u>Arcana</u>.<br>While afflicted with <u>Arcana</u>, enemy targets receive Wind DoT equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Black Swan's ATK at the start of each turn. Each stack of <u>Arcana</u> increases this DMG multiplier by <color style='color:#f29e38;'><b>#3[p]</b></color>. Then <u>Arcana</u> resets to 1 stack. <u>Arcana</u> can stack up to <b>#8[f]</b> times.<br>Only when <u>Arcana</u> causes DMG at the start of an enemy target's turn, Black Swan triggers additional effects based on the number of <u>Arcana</u> stacks inflicted on the target:<br>When there are <b>#4[f]</b> or more <u>Arcana</u> stacks, deals Wind DoT equal to <color style='color:#f29e38;'><b>#5[p]</b></color> of Black Swan's ATK to adjacent targets, with a <color style='color:#f29e38;'><b>#2[p]</b></color> <u>base chance</u> of inflicting 1 stack of <u>Arcana</u> on adjacent targets.<br>When there are <b>#6[f]</b> or more <u>Arcana</u> stacks, enables the current DoT dealt this time to ignore <b>#7[p]</b> of the target's and adjacent targets' DEF.<br><br><color style='color:#f29e38;'><b>Arcana</b></color><br>Arcana is a debuff that deals DMG over time. This debuff cannot be dispelled.<br>While in the Arcana sate, the unit is also considered to be in the Wind Shear state and takes Wind DoT at the start of each turn.<br>The infliction of Arcana ignores the target's Wind Shear RES, Bleed RES, Burn RES, and Shock RES.",
+            "Type": "특성",
+            "Tag": "방해",
+            "Desc": "적의 턴이 시작될 때마다 적이 받는 지속 피해 1회당 @<b>#2[p]</b>#의 <u>기본 확률</u>로 적을 [<u>아르카나</u>] 1스택에 빠트린다.<br>[<u>아르카나</u>] 상태에서 적의 턴이 시작될 때마다 적은 블랙 스완 공격력의 @<b>#1[p]</b>#만큼 바람 속성 지속 피해를 받는다. [<u>아르카나</u>] 스택당 해당 피해 배율이 @<b>#3[p]</b># 증가하며, 이후 1스택으로 초기화된다. [<u>아르카나</u>] 최대 중첩수: <b>#8[f]</b>스택<br>적의 턴 시작 시, [<u>아르카나</u>]가 피해를 가할 때만 적의 [<u>아르카나</u>] 스택 수에 따라 블랙 스완이 추가 효과를 발동한다.<br><b>#4[f]</b>스택 이상일 경우, 인접한 목표에게 블랙 스완 공격력의 @<b>#5[p]</b>#만큼 바람 속성 지속 피해를 가하고, @<b>#2[p]</b>#의 <u>기본 확률</u>로 인접한 목표를 [<u>아르카나</u>] 1스택에 빠트린다.<br><b>#6[f]</b>스택 이상일 경우, 이번에 가하는 지속 피해는 해당 목표 및 인접한 목표의 방어력을 <b>#7[p]</b> 무시한다",
             "Params": [
                 [
                     0.96,
@@ -954,11 +954,11 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1307_Normal"
         },
         "Live": {
-            "Name": "Attack",
+            "Name": "공격",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "적을 공격하며, 전투 진입 후 적에게 대응하는 속성의 강인성을 소모시킨다",
             "Params": [
                 []
             ],
@@ -997,11 +997,11 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1307_Maze"
         },
         "Live": {
-            "Name": "From Façade to Vérité",
+            "Name": "진상을 파악하고 표징을 버려라",
             "MaxLevel": 1,
-            "Type": "Technique",
-            "Tag": "Enhance",
-            "Desc": "After this Technique is used, there is a <b>#1[p]</b> <u>base chance</u> for each enemy to be inflicted with 1 stack of <u>Arcana</u> at the start of the next battle. For each successful application of <u>Arcana</u> on a target, inflicts another stack of <u>Arcana</u> on the same target. This process repeats until <u>Arcana</u> fails to be inflicted on this target. For each successive application of <u>Arcana</u> on a target, its <u>base chance</u> of success is equal to <b>#2[p]</b> of the <u>base chance</u> of the previous successful infliction of <u>Arcana</u> on that target.",
+            "Type": "비술",
+            "Tag": "강화",
+            "Desc": "비술 사용 후, 다음 전투 시작 시 <b>#1[p]</b>의 <u>기본 확률</u>로 각 단일 적을 [<u>아르카나</u>] 1스택에 빠뜨리고, [<u>아르카나</u>]에 빠진 목표를 다시 한번 [<u>아르카나</u>] 1스택에 빠뜨리며, 해당 목표를 [<u>아르카나</u>] 상태에 빠뜨리지 못할 때까지 효과를 반복한다. 매번 목표를 [<u>아르카나</u>]에 빠뜨릴 <u>기본 확률</u>은 지난번 해당 목표를 [<u>아르카나</u>]에 빠뜨렸을 시의 <u>기본 확률</u>의 <b>#2[p]</b>이다",
             "Params": [
                 [
                     1.5,

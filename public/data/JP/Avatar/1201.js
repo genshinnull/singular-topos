@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "120101": {
         "Pre": {
-            "Name": "Flower Pick",
+            "Name": "門前清",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Tosses 1 jade tile from the suit with the fewest tiles in hand to deal Quantum DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Qingque's ATK to a single enemy.",
+            "Type": "通常攻撃",
+            "Tag": "単体攻撃",
+            "Desc": "数が一番少ない絵柄の美玉牌を1枚使用し、指定した敵単体に青雀の攻撃力@ <b>#1[p]</b> #分の量子属性ダメージを与える。",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "120108": {
         "Pre": {
-            "Name": "Cherry on Top!",
+            "Name": "嶺上開花！",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Blast",
-            "Desc": "Deals Quantum DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Qingque's ATK to a single enemy, and deals Quantum DMG equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of Qingque's ATK to enemies adjacent to it.<br>\"Cherry on Top!\" cannot recover Skill Points.",
+            "Type": "通常攻撃",
+            "Tag": "拡散攻撃",
+            "Desc": "指定した敵単体に青雀の攻撃力@ <b>#1[p]</b> #分の量子属性ダメージを与え、隣接する敵に青雀の攻撃力@ <b>#2[p]</b> #分の量子属性ダメージを与える。<br>「嶺上開花！」はSPを回復できない。",
             "Params": [
                 [
                     1.2,
@@ -106,11 +106,11 @@ var _avatarskill_ = {
     },
     "120102": {
         "Pre": {
-            "Name": "A Scoop of Moon",
+            "Name": "海底撈月",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Enhance",
-            "Desc": "Immediately draws <b>#1[f]</b> jade tile(s) and increases DMG by <color style='color:#f29e38;'><b>#2[p]</b></color> until the end of the current turn. This effect can stack up to <b>#3[f]</b> time(s). The turn will not end after this Skill is used.",
+            "Type": "戦闘スキル",
+            "Tag": "強化",
+            "Desc": "牌を <b>#1[f]</b> 枚取り、自身の与ダメージ+@ <b>#2[p]</b> #、このターンが終了するまで継続。この効果は最大で <b>#3[f]</b> 層累積できる。この戦闘スキルを発動した後、ターンは終了しない。",
             "Params": [
                 [
                     2.0,
@@ -201,11 +201,11 @@ var _avatarskill_ = {
     },
     "120103": {
         "Pre": {
-            "Name": "A Quartet? Woo-hoo!",
+            "Name": "幺魚暗カン？アガリ！",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "AoE",
-            "Desc": "Deals Quantum DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Qingque's ATK to all enemies, and obtains 4 jade tiles of the same suit.",
+            "Type": "必殺技",
+            "Tag": "全体攻撃",
+            "Desc": "敵全体に青雀の攻撃力@ <b>#1[p]</b> #分の量子属性ダメージを与え、同じ絵柄の美玉牌を4枚獲得する。",
             "Params": [
                 [
                     1.2
@@ -267,11 +267,11 @@ var _avatarskill_ = {
     },
     "120104": {
         "Pre": {
-            "Name": "Celestial Jade",
+            "Name": "帝垣美玉",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "Enhance",
-            "Desc": "When an ally's turn starts, Qingque randomly draws 1 tile from 3 different suits and can hold up to 4 tiles at one time.<br>If Qingque starts her turn with 4 tiles of the same suit, she consumes all tiles to enter the \"Hidden Hand\" state.<br>While in this state, Qingque cannot use her Skill again. At the same time, Qingque's ATK increases by <color style='color:#f29e38;'><b>#1[p]</b></color>, and her Basic ATK \"Flower Pick\" is enhanced, becoming \"Cherry on Top!\" The \"Hidden Hand\" state ends after using \"Cherry on Top!\".",
+            "Type": "天賦",
+            "Tag": "強化",
+            "Desc": "味方のターンが回ってきた時、青雀は3つの絵柄の美玉牌の中からランダムに1枚取る、手持ちの美玉牌は最大で4枚まで。<br>青雀のターンが回ってきた時、手持ちに同じ絵柄の美玉牌が4枚ある場合、青雀はすべての美玉牌を消費して「暗カン」状態に入る。<br>「暗カン」状態の時は戦闘スキルを発動できず、自身の攻撃力+@ <b>#1[p]</b> #、通常攻撃「門前清」が「嶺上開花！」に強化される。「暗カン」状態は「嶺上開花！」を発動した後に終了する。",
             "Params": [
                 [
                     0.36
@@ -331,11 +331,11 @@ var _avatarskill_ = {
     },
     "120106": {
         "Pre": {
-            "Name": "Attack",
+            "Name": "攻撃",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "敵を攻撃。戦闘に入った後、敵の対応する属性の靭性を削る。",
             "Params": [
                 []
             ],
@@ -352,11 +352,11 @@ var _avatarskill_ = {
     },
     "120107": {
         "Pre": {
-            "Name": "Game Solitaire",
+            "Name": "独奕の楽しみ",
             "MaxLevel": 1,
-            "Type": "Technique",
-            "Tag": "Enhance",
-            "Desc": "After using Technique, Qingque draws <b>#1[f]</b> jade tile(s) when the battle starts.",
+            "Type": "秘技",
+            "Tag": "強化",
+            "Desc": "秘技を使用した後、戦闘に入る時、青雀は美玉牌を <b>#1[f]</b> 枚取る。",
             "Params": [
                 [
                     2.0

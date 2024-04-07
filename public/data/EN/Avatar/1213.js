@@ -7,7 +7,7 @@ var _avatarskill_ = {
             "MaxLevel": 9,
             "Type": "Basic ATK",
             "Tag": "Single Target",
-            "Desc": "Uses a 2-hit attack and deals Imaginary DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Dan Heng • Imbibitor Lunae's ATK to a single enemy target.",
+            "Desc": "Uses a 2-hit attack and deals Imaginary DMG equal to @<b>#1[p]</b># of Dan Heng • Imbibitor Lunae's ATK to a single enemy target.",
             "Params": [
                 [
                     0.5
@@ -54,7 +54,7 @@ var _avatarskill_ = {
             "MaxLevel": 9,
             "Type": "Basic ATK",
             "Tag": "Single Target",
-            "Desc": "Uses a 3-hit attack and deals Imaginary DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Dan Heng • Imbibitor Lunae's ATK to a single enemy target.",
+            "Desc": "Uses a 3-hit attack and deals Imaginary DMG equal to @<b>#1[p]</b># of Dan Heng • Imbibitor Lunae's ATK to a single enemy target.",
             "Params": [
                 [
                     1.3
@@ -101,7 +101,7 @@ var _avatarskill_ = {
             "MaxLevel": 9,
             "Type": "Basic ATK",
             "Tag": "Blast",
-            "Desc": "Uses a 5-hit attack and deals Imaginary DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Dan Heng • Imbibitor Lunae's ATK to a single enemy target. From the fourth hit onward, simultaneously deals Imaginary DMG equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of Dan Heng • Imbibitor Lunae's ATK to adjacent targets.",
+            "Desc": "Uses a 5-hit attack and deals Imaginary DMG equal to @<b>#1[p]</b># of Dan Heng • Imbibitor Lunae's ATK to a single enemy target. From the fourth hit onward, simultaneously deals Imaginary DMG equal to @<b>#2[p]</b># of Dan Heng • Imbibitor Lunae's ATK to adjacent targets.",
             "Params": [
                 [
                     1.9,
@@ -157,7 +157,7 @@ var _avatarskill_ = {
             "MaxLevel": 9,
             "Type": "Basic ATK",
             "Tag": "Blast",
-            "Desc": "Uses a 7-hit attack and deals Imaginary DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Dan Heng • Imbibitor Lunae's ATK to a single enemy target. From the fourth hit onward, simultaneously deal Imaginary DMG equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of Dan Heng • Imbibitor Lunae's ATK to adjacent targets.",
+            "Desc": "Uses a 7-hit attack and deals Imaginary DMG equal to @<b>#1[p]</b># of Dan Heng • Imbibitor Lunae's ATK to a single enemy target. From the fourth hit onward, simultaneously deal Imaginary DMG equal to @<b>#2[p]</b># of Dan Heng • Imbibitor Lunae's ATK to adjacent targets.",
             "Params": [
                 [
                     2.5,
@@ -213,7 +213,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Skill",
             "Tag": "Enhance",
-            "Desc": "Enhances Basic ATK. Enhancements may be applied up to 3 times consecutively. Using this ability does not consume Skill Points and is not considered as using a Skill.<br>Enhanced once, Beneficent Lotus becomes Transcendence.<br>Enhanced twice, Beneficent Lotus becomes Divine Spear.<br>Enhanced thrice, Beneficent Lotus becomes Fulgurant Leap.<br>When using Divine Spear or Fulgurant Leap, starting from the fourth hit, 1 stack of Outroar is gained before every hit. Each stack of Outroar increases Dan Heng • Imbibitor Lunae's CRIT DMG by <color style='color:#f29e38;'><b>#1[p]</b></color>, for a max of <b>#2[f]</b> stacks. These stacks last until the end of his turn.",
+            "Desc": "Enhances Basic ATK. Enhancements may be applied up to 3 times consecutively. Using this ability does not consume Skill Points and is not considered as using a Skill.<br>Enhanced once, Beneficent Lotus becomes Transcendence.<br>Enhanced twice, Beneficent Lotus becomes Divine Spear.<br>Enhanced thrice, Beneficent Lotus becomes Fulgurant Leap.<br>When using Divine Spear or Fulgurant Leap, starting from the fourth hit, 1 stack of Outroar is gained before every hit. Each stack of Outroar increases Dan Heng • Imbibitor Lunae's CRIT DMG by @<b>#1[p]</b>#, for a max of <b>#2[f]</b> stacks. These stacks last until the end of his turn.",
             "Params": [
                 [
                     0.06,
@@ -293,7 +293,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Ultimate",
             "Tag": "Blast",
-            "Desc": "Uses a 3-hit attack and deals Imaginary DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Dan Heng • Imbibitor Lunae's ATK to a single enemy target. At the same time, deals Imaginary DMG equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of Dan Heng • Imbibitor Lunae's ATK to adjacent targets. Then, obtains <b>#3[f]</b> Squama Sacrosancta.<br>It's possible to hold up to <b>#4[f]</b> Squama Sacrosancta, which can be used to offset Dan Heng • Imbibitor Lunae's consumption of skill points. Consuming Squama Sacrosancta is considered equivalent to consuming skill points.",
+            "Desc": "Uses a 3-hit attack and deals Imaginary DMG equal to @<b>#1[p]</b># of Dan Heng • Imbibitor Lunae's ATK to a single enemy target. At the same time, deals Imaginary DMG equal to @<b>#2[p]</b># of Dan Heng • Imbibitor Lunae's ATK to adjacent targets. Then, obtains <b>#3[f]</b> Squama Sacrosancta.<br>It's possible to hold up to <b>#4[f]</b> Squama Sacrosancta, which can be used to offset Dan Heng • Imbibitor Lunae's consumption of skill points. Consuming Squama Sacrosancta is considered equivalent to consuming skill points.",
             "Params": [
                 [
                     1.8,
@@ -404,7 +404,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Talent",
             "Tag": "Enhance",
-            "Desc": "After each hit dealt during an attack, Dan Heng • Imbibitor Lunae gains 1 stack of Righteous Heart, increasing his DMG by <color style='color:#f29e38;'><b>#1[p]</b></color>. This effect can stack up to <b>#2[f]</b> time(s), lasting until the end of his turn.",
+            "Desc": "After each hit dealt during an attack, Dan Heng • Imbibitor Lunae gains 1 stack of Righteous Heart, increasing his DMG by @<b>#1[p]</b>#. This effect can stack up to <b>#2[f]</b> time(s), lasting until the end of his turn.",
             "Params": [
                 [
                     0.05,

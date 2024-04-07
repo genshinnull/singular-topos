@@ -7,7 +7,7 @@ var _avatarskill_ = {
             "MaxLevel": 9,
             "Type": "Basic ATK",
             "Tag": "Single Target",
-            "Desc": "Tosses 1 jade tile from the suit with the fewest tiles in hand to deal Quantum DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Qingque's ATK to a single enemy.",
+            "Desc": "Tosses 1 jade tile from the suit with the fewest tiles in hand to deal Quantum DMG equal to @<b>#1[p]</b># of Qingque's ATK to a single enemy.",
             "Params": [
                 [
                     0.5
@@ -54,7 +54,7 @@ var _avatarskill_ = {
             "MaxLevel": 9,
             "Type": "Basic ATK",
             "Tag": "Blast",
-            "Desc": "Deals Quantum DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Qingque's ATK to a single enemy, and deals Quantum DMG equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of Qingque's ATK to enemies adjacent to it.<br>\"Cherry on Top!\" cannot recover Skill Points.",
+            "Desc": "Deals Quantum DMG equal to @<b>#1[p]</b># of Qingque's ATK to a single enemy, and deals Quantum DMG equal to @<b>#2[p]</b># of Qingque's ATK to enemies adjacent to it.<br>\"Cherry on Top!\" cannot recover Skill Points.",
             "Params": [
                 [
                     1.2,
@@ -110,7 +110,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Skill",
             "Tag": "Enhance",
-            "Desc": "Immediately draws <b>#1[f]</b> jade tile(s) and increases DMG by <color style='color:#f29e38;'><b>#2[p]</b></color> until the end of the current turn. This effect can stack up to <b>#3[f]</b> time(s). The turn will not end after this Skill is used.",
+            "Desc": "Immediately draws <b>#1[f]</b> jade tile(s) and increases DMG by @<b>#2[p]</b># until the end of the current turn. This effect can stack up to <b>#3[f]</b> time(s). The turn will not end after this Skill is used.",
             "Params": [
                 [
                     2.0,
@@ -205,7 +205,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Ultimate",
             "Tag": "AoE",
-            "Desc": "Deals Quantum DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Qingque's ATK to all enemies, and obtains 4 jade tiles of the same suit.",
+            "Desc": "Deals Quantum DMG equal to @<b>#1[p]</b># of Qingque's ATK to all enemies, and obtains 4 jade tiles of the same suit.",
             "Params": [
                 [
                     1.2
@@ -271,7 +271,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Talent",
             "Tag": "Enhance",
-            "Desc": "When an ally's turn starts, Qingque randomly draws 1 tile from 3 different suits and can hold up to 4 tiles at one time.<br>If Qingque starts her turn with 4 tiles of the same suit, she consumes all tiles to enter the \"Hidden Hand\" state.<br>While in this state, Qingque cannot use her Skill again. At the same time, Qingque's ATK increases by <color style='color:#f29e38;'><b>#1[p]</b></color>, and her Basic ATK \"Flower Pick\" is enhanced, becoming \"Cherry on Top!\" The \"Hidden Hand\" state ends after using \"Cherry on Top!\".",
+            "Desc": "When an ally's turn starts, Qingque randomly draws 1 tile from 3 different suits and can hold up to 4 tiles at one time.<br>If Qingque starts her turn with 4 tiles of the same suit, she consumes all tiles to enter the \"Hidden Hand\" state.<br>While in this state, Qingque cannot use her Skill again. At the same time, Qingque's ATK increases by @<b>#1[p]</b>#, and her Basic ATK \"Flower Pick\" is enhanced, becoming \"Cherry on Top!\" The \"Hidden Hand\" state ends after using \"Cherry on Top!\".",
             "Params": [
                 [
                     0.36

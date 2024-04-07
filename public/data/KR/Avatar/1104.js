@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "110401": {
         "Pre": {
-            "Name": "Fist of Conviction",
+            "Name": "의지의 주먹",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Ice DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Gepard's ATK to a single enemy.",
+            "Type": "일반 공격",
+            "Tag": "단일 공격",
+            "Desc": "지정된 단일 적에게 게파드 공격력 @<b>#1[p]</b>#만큼의 얼음 속성 피해를 가한다",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "110402": {
         "Pre": {
-            "Name": "Daunting Smite",
+            "Name": "위협의 일격",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Single Target",
-            "Desc": "Deals Ice DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Gepard's ATK to a single enemy, with a <b>#2[p]</b> <u>base chance</u> to Freeze the enemy for <b>#3[f]</b> turn(s).<br>While Frozen, the enemy cannot take action and will take <u>Additional</u> Ice DMG equal to <color style='color:#f29e38;'><b>#4[p]</b></color> of Gepard's ATK at the beginning of each turn.",
+            "Type": "전투 스킬",
+            "Tag": "단일 공격",
+            "Desc": "지정된 단일 적에게 게파드 공격력 @<b>#1[p]</b>#만큼의 얼음 속성 피해를 주며 피격된 적은 <b>#2[p]</b>의 <u>기본 확률</u>로 빙결 상태에 빠진다. 지속 시간: <b>#3[f]</b>턴.<br>빙결 상태의 적은 행동할 수 없으며 턴이 시작될 때마다 게파드 공격력 @<b>#4[p]</b>#만큼의 얼음 속성 <u>추가 피해</u>를 받는다<br><br>@<b>추가 피해</b>#<br>피격자에게 추가로 1회 피해를 가한다. 이번 피해는 1회 공격을 가한 것으로 간주하지 않는다",
             "Params": [
                 [
                     1.0,
@@ -160,11 +160,11 @@ var _avatarskill_ = {
     },
     "110403": {
         "Pre": {
-            "Name": "Enduring Bulwark",
+            "Name": "영원의 벽",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "Defense",
-            "Desc": "Applies a Shield to all allies, absorbing DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Gepard's DEF plus <color style='color:#f29e38;'><b>#3[f]</b></color> for <b>#2[f]</b> turn(s).",
+            "Type": "필살기",
+            "Tag": "방어",
+            "Desc": "모든 아군에게 게파드 방어력 @<b>#1[p]</b>#+@<b>#3[f]</b>#만큼의 피해를 상쇄할 수 있는 실드를 제공한다. 지속 시간: <b>#2[f]</b>턴",
             "Params": [
                 [
                     0.3,
@@ -256,11 +256,11 @@ var _avatarskill_ = {
     },
     "110404": {
         "Pre": {
-            "Name": "Unyielding Will",
+            "Name": "불굴의 몸",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "Restore",
-            "Desc": "When struck with a killing blow, instead of becoming <u>knocked down</u>, Gepard's HP immediately restores to <color style='color:#f29e38;'><b>#1[p]</b></color> of his Max HP. This effect can only trigger once per battle.",
+            "Type": "특성",
+            "Tag": "회복",
+            "Desc": "게파드는 치명적인 공격을 받아도 <u>전투 불능 상태</u>에 빠지지 않으며 자신의 HP 최대치 @<b>#1[p]</b>#만큼의 HP를 즉시 회복한다. 해당 효과는 단일 전투에서 1회만 발동한다<br><br>@<b>전투 불능 상태</b>#<br>아군의 현재 HP가 소모되어 0이 됐을 시 진입하는 특수한 상태. 해당 상태에 있으면 목표는 전투를 계속할 수 없다",
             "Params": [
                 [
                     0.25
@@ -320,11 +320,11 @@ var _avatarskill_ = {
     },
     "110406": {
         "Pre": {
-            "Name": "Attack",
+            "Name": "공격",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "적을 공격하며, 전투 진입 후 적에게 대응하는 속성의 강인성을 소모시킨다",
             "Params": [
                 []
             ],
@@ -341,11 +341,11 @@ var _avatarskill_ = {
     },
     "110407": {
         "Pre": {
-            "Name": "Comradery",
+            "Name": "감정의 증표",
             "MaxLevel": 1,
-            "Type": "Technique",
-            "Tag": "Defense",
-            "Desc": "After Gepard uses his Technique, when the next battle begins, a Shield will be applied to all allies, absorbing DMG equal to <b>#1[p]</b> of Gepard's DEF plus <b>#3[f]</b> for <b>#2[f]</b> turn(s).",
+            "Type": "비술",
+            "Tag": "방어",
+            "Desc": "비술 사용 후 다음 전투 시작 시 모든 아군에게 게파드 방어력 <b>#1[p]</b>+<b>#3[f]</b>만큼의 피해를 상쇄할 수 있는 실드를 제공한다. 지속 시간: <b>#2[f]</b>턴",
             "Params": [
                 [
                     0.24,

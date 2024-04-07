@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "110501": {
         "Pre": {
-            "Name": "Behind the Kindness",
+            "Name": "慈心の裏側",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Physical DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Natasha's ATK to a single enemy.",
+            "Type": "通常攻撃",
+            "Tag": "単体攻撃",
+            "Desc": "指定した敵単体にナターシャの攻撃力@ <b>#1[p]</b> #分の物理ダメージを与える。",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "110502": {
         "Pre": {
-            "Name": "Love, Heal, and Choose",
+            "Name": "愛、救済と選択",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Restore",
-            "Desc": "Restores a single ally for <color style='color:#f29e38;'><b>#1[p]</b></color> of Natasha's Max HP plus <color style='color:#f29e38;'><b>#4[f]</b></color>. Restores the ally for another <color style='color:#f29e38;'><b>#2[p]</b></color> of Natasha's Max HP plus <color style='color:#f29e38;'><b>#5[f]</b></color> at the beginning of each turn for <b>#3[f]</b> turn(s).",
+            "Type": "戦闘スキル",
+            "Tag": "回復",
+            "Desc": "指定した味方単体のHPをナターシャの最大HP@ <b>#1[p]</b> #+@ <b>#4[f]</b> #回復し、その味方のターンが回ってくるたびに、ナターシャの最大HP@ <b>#2[p]</b> #+@ <b>#5[f]</b> #のHPを回復させる、 <b>#3[f]</b> ターン継続。",
             "Params": [
                 [
                     0.07,
@@ -175,11 +175,11 @@ var _avatarskill_ = {
     },
     "110503": {
         "Pre": {
-            "Name": "Gift of Rebirth",
+            "Name": "新生の礼",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "Restore",
-            "Desc": "Heals all allies for <color style='color:#f29e38;'><b>#1[p]</b></color> of Natasha's Max HP plus <color style='color:#f29e38;'><b>#2[f]</b></color>.",
+            "Type": "必殺技",
+            "Tag": "回復",
+            "Desc": "味方全体のHPをナターシャの最大HP@ <b>#1[p]</b> #+@ <b>#2[f]</b> #回復する。",
             "Params": [
                 [
                     0.092,
@@ -256,11 +256,11 @@ var _avatarskill_ = {
     },
     "110504": {
         "Pre": {
-            "Name": "Innervation",
+            "Name": "生命の輝き",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "Enhance",
-            "Desc": "When healing allies with HP percentage at <b>#1[p]</b> or lower, increases Natasha's Outgoing Healing by <color style='color:#f29e38;'><b>#2[p]</b></color>. This effect also works on continuous healing.",
+            "Type": "天賦",
+            "Tag": "強化",
+            "Desc": "残りHPが <b>#1[p]</b> 以下の味方に治癒を行う時、ナターシャの治癒量+@ <b>#2[p]</b> #、この効果は持続治癒効果にも有効。",
             "Params": [
                 [
                     0.3,
@@ -335,11 +335,11 @@ var _avatarskill_ = {
     },
     "110506": {
         "Pre": {
-            "Name": "Attack",
+            "Name": "攻撃",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "敵を攻撃。戦闘に入った後、敵の対応する属性の靭性を削る。",
             "Params": [
                 []
             ],
@@ -356,11 +356,11 @@ var _avatarskill_ = {
     },
     "110507": {
         "Pre": {
-            "Name": "Hypnosis Research",
+            "Name": "催眠研究",
             "MaxLevel": 1,
-            "Type": "Technique",
+            "Type": "秘技",
             "Tag": "",
-            "Desc": "Immediately attacks the enemy. After entering battle, deals Physical DMG equal to <b>#4[p]</b> of Natasha's ATK to a random enemy, with a <b>#1[p]</b> <u>base chance</u> to Weaken all enemies.<br>While Weakened, enemies deal <b>#2[p]</b> less DMG to allies for <b>#3[f]</b> turn(s).",
+            "Desc": "敵を攻撃。戦闘に入った後、ランダムな敵単体にナターシャの攻撃力 <b>#4[p]</b> 分の物理ダメージを与え、 <b>#1[p]</b> の<u>基礎確率</u>で敵単体それぞれを虚弱状態にする。<br>虚弱状態の敵の、味方への与ダメージ- <b>#2[p]</b> 、 <b>#3[f]</b> ターン継続。",
             "Params": [
                 [
                     1.0,

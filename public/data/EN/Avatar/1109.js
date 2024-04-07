@@ -7,7 +7,7 @@ var _avatarskill_ = {
             "MaxLevel": 9,
             "Type": "Basic ATK",
             "Tag": "Single Target",
-            "Desc": "Deals Fire DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Hook's ATK to a single enemy.",
+            "Desc": "Deals Fire DMG equal to @<b>#1[p]</b># of Hook's ATK to a single enemy.",
             "Params": [
                 [
                     0.5
@@ -54,7 +54,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Skill",
             "Tag": "Single Target",
-            "Desc": "Deals Fire DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Hook's ATK to a single enemy. In addition, there is a <b>#2[p]</b> <u>base chance</u> to inflict Burn for <b>#3[f]</b> turn(s).<br>When afflicted with Burn, enemies will take Fire DoT equal to <color style='color:#f29e38;'><b>#4[p]</b></color> of Hook's ATK at the beginning of each turn.",
+            "Desc": "Deals Fire DMG equal to @<b>#1[p]</b># of Hook's ATK to a single enemy. In addition, there is a <b>#2[p]</b> <u>base chance</u> to inflict Burn for <b>#3[f]</b> turn(s).<br>When afflicted with Burn, enemies will take Fire DoT equal to @<b>#4[p]</b># of Hook's ATK at the beginning of each turn.",
             "Params": [
                 [
                     1.2,
@@ -164,7 +164,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Ultimate",
             "Tag": "Single Target",
-            "Desc": "Deals Fire DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Hook's ATK to a single enemy.<br>After using Ultimate, the next Skill to be used is Enhanced, which deals DMG to a single enemy and enemies adjacent to it.",
+            "Desc": "Deals Fire DMG equal to @<b>#1[p]</b># of Hook's ATK to a single enemy.<br>After using Ultimate, the next Skill to be used is Enhanced, which deals DMG to a single enemy and enemies adjacent to it.",
             "Params": [
                 [
                     2.4
@@ -230,7 +230,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Talent",
             "Tag": "Enhance",
-            "Desc": "When attacking a target afflicted with Burn, deals <u>Additional</u> Fire DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Hook's ATK and regenerates <b>#2[f]</b> extra Energy.",
+            "Desc": "When attacking a target afflicted with Burn, deals <u>Additional</u> Fire DMG equal to @<b>#1[p]</b># of Hook's ATK and regenerates <b>#2[f]</b> extra Energy.<br><br>@<b>Additional DMG</b>#<br>Causes the target being hit to take extra DMG, which is not considered an attack.",
             "Params": [
                 [
                     0.5,
@@ -356,7 +356,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Skill",
             "Tag": "Blast",
-            "Desc": "Deals Fire DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Hook's ATK to a single enemy, with a <b>#2[p]</b> <u>base chance</u> to Burn them for <b>#3[f]</b> turn(s). Additionally, deals Fire DMG equal to <color style='color:#f29e38;'><b>#5[p]</b></color> of Hook's ATK to enemies adjacent to it.<br>When afflicted with Burn, enemies will take Fire DoT equal to <color style='color:#f29e38;'><b>#4[p]</b></color> of Hook's ATK at the beginning of each turn.",
+            "Desc": "Deals Fire DMG equal to @<b>#1[p]</b># of Hook's ATK to a single enemy, with a <b>#2[p]</b> <u>base chance</u> to Burn them for <b>#3[f]</b> turn(s). Additionally, deals Fire DMG equal to @<b>#5[p]</b># of Hook's ATK to enemies adjacent to it.<br>When afflicted with Burn, enemies will take Fire DoT equal to @<b>#4[p]</b># of Hook's ATK at the beginning of each turn.",
             "Params": [
                 [
                     1.4,
@@ -472,7 +472,7 @@ var _avatarskill_ = {
                 0.0,
                 1.0
             ],
-            "Icon": "SkillIcon_1109_BP"
+            "Icon": "SkillIcon_1109_BP02"
         }
     }
 }

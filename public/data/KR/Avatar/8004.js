@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "800401": {
         "Pre": {
-            "Name": "Ice-Breaking Light",
+            "Name": "얼음을 관통하는 빛",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Fire DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of the Trailblazer's ATK to a single enemy and gains 1 stack of Magma Will.",
+            "Type": "일반 공격",
+            "Tag": "단일 공격",
+            "Desc": "지정된 단일 적에게 개척자 공격력 @<b>#1[p]</b>#만큼의 화염 속성 피해를 주며, [불타는 의지]를 1스택 중첩한다",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "800408": {
         "Pre": {
-            "Name": "Ice-Breaking Light",
+            "Name": "얼음을 관통하는 빛",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Blast",
-            "Desc": "Consumes 4 stacks of Magma Will to enhance Basic ATK, dealing Fire DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of the Trailblazer's ATK to a single enemy and Fire DMG to equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of the Trailblazer's ATK to enemies adjacent to it.",
+            "Type": "일반 공격",
+            "Tag": "확산",
+            "Desc": "[불타는 의지]를 4스택 소모하고 일반 공격을 강화한다. 지정된 단일 적에게 개척자 공격력 @<b>#1[p]</b>#만큼의 화염 속성 피해를 주며, 인접한 목표에게도 개척자 공격력 @<b>#2[p]</b>#만큼의 화염 속성 피해를 준다",
             "Params": [
                 [
                     0.9,
@@ -101,16 +101,16 @@ var _avatarskill_ = {
                 0.0,
                 1.0
             ],
-            "Icon": "SkillIcon_8003_Normal"
+            "Icon": "SkillIcon_8003_Normal02"
         }
     },
     "800402": {
         "Pre": {
-            "Name": "Ever-Burning Amber",
+            "Name": "타오르는 불멸의 앰버",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Defense",
-            "Desc": "Increases the Trailblazer's DMG Reduction by <color style='color:#f29e38;'><b>#1[p]</b></color> and gains 1 stack of Magma Will, with a <b>#2[p]</b> <u>base chance</u> to Taunt all enemies for <b>#3[f]</b> turn(s).",
+            "Type": "전투 스킬",
+            "Tag": "방어",
+            "Desc": "전투 스킬 발동 후 개척자가 받는 피해가 @<b>#1[p]</b># 감소하고 [불타는 의지]를 1스택 중첩한다. <b>#2[p]</b>의 <u>기본 확률</u>로 모든 적이 도발 상태에 빠진다. 지속 시간: <b>#3[f]</b>턴",
             "Params": [
                 [
                     0.4,
@@ -201,11 +201,11 @@ var _avatarskill_ = {
     },
     "800403": {
         "Pre": {
-            "Name": "War-Flaming Lance",
+            "Name": "임전무퇴 화염의 랜스",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "AoE",
-            "Desc": "Deals Fire DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of the Trailblazer's ATK plus <color style='color:#f29e38;'><b>#2[p]</b></color> of the Trailblazer's DEF to all enemies. The next Basic ATK will be automatically enhanced and does not cost Magma Will.",
+            "Type": "필살기",
+            "Tag": "범위 공격",
+            "Desc": "모든 적에게 개척자 공격력 @<b>#1[p]</b>#+방어력 @<b>#2[p]</b>#만큼의 화염 속성 피해를 준다. 다음 일반 공격 발동 시 자동으로 강화를 획득하며 [불타는 의지]를 소모하지 않는다",
             "Params": [
                 [
                     0.5,
@@ -282,11 +282,11 @@ var _avatarskill_ = {
     },
     "800404": {
         "Pre": {
-            "Name": "Treasure of the Architects",
+            "Name": "축성가의 유물",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "Enhance",
-            "Desc": "Each time the Trailblazer is hit, they gain 1 stack of Magma Will for a max of <b>#3[f]</b> stack(s).<br>When Magma Will has no fewer than 4 stacks, the Trailblazer's Basic ATK becomes enhanced, dealing DMG to a single enemy and enemies adjacent to it.<br>When the Trailblazer uses Basic ATK, Skill, or Ultimate, apply a Shield to all allies that absorbs DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of the Trailblazer's DEF plus <color style='color:#f29e38;'><b>#4[f]</b></color>. The Shield lasts for <b>#2[f]</b> turn(s).",
+            "Type": "특성",
+            "Tag": "강화",
+            "Desc": "피격될 때마다 [불타는 의지]를 1스택 중첩한다. 최대 중첩수: <b>#3[f]</b>스택.<br>[불타는 의지]가 4스택 이상일 경우 일반 공격이 강화되며, 지정된 단일 적 및 인접한 목표에게 피해를 준다.<br>개척자가 일반 공격, 전투 스킬, 필살기 발동 후 모든 아군에게 개척자 방어력 @<b>#1[p]</b>#+@<b>#4[f]</b>#만큼의 피해를 상쇄할 수 있는 실드를 제공한다. 지속 시간: <b>#2[f]</b>턴",
             "Params": [
                 [
                     0.04,
@@ -391,11 +391,11 @@ var _avatarskill_ = {
     },
     "800406": {
         "Pre": {
-            "Name": "Attack",
+            "Name": "공격",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "적을 공격하며, 전투 진입 후 적에게 대응하는 속성의 강인성을 소모시킨다",
             "Params": [
                 []
             ],
@@ -412,11 +412,11 @@ var _avatarskill_ = {
     },
     "800407": {
         "Pre": {
-            "Name": "Call of the Guardian",
+            "Name": "수호자의 부름",
             "MaxLevel": 1,
-            "Type": "Technique",
-            "Tag": "Defense",
-            "Desc": "After using Technique, at the start of the next battle, gains a Shield that absorbs DMG equal to <b>#1[p]</b> of the Trailblazer's DEF plus <b>#2[f]</b> for <b>#3[f]</b> turn(s).",
+            "Type": "비술",
+            "Tag": "방어",
+            "Desc": "비술 발동 후 다음 전투 시작 시 자신에게 개척자 방어력 <b>#1[p]</b>+<b>#2[f]</b>만큼의 피해를 상쇄할 수 있는 실드를 제공한다. 지속 시간: <b>#3[f]</b>턴",
             "Params": [
                 [
                     0.3,

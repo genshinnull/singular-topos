@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "120601": {
         "Pre": {
-            "Name": "Cloudfencer Art: Starshine",
+            "Name": "雲騎剣経・月虹",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Physical DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Sushang's ATK to a single enemy.",
+            "Type": "通常攻撃",
+            "Tag": "単体攻撃",
+            "Desc": "指定した敵単体に素裳の攻撃力@ <b>#1[p]</b> #分の物理ダメージを与える。",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "120602": {
         "Pre": {
-            "Name": "Cloudfencer Art: Mountainfall",
+            "Name": "雲騎剣経・山傾",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Single Target",
-            "Desc": "Deals Physical DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Sushang's ATK to a single enemy. In addition, there is a <b>#3[p]</b> chance to trigger Sword Stance on the final hit, dealing <u>Additional</u> Physical DMG equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of Sushang's ATK to the enemy.<br>If the enemy is inflicted with <u>Weakness Break</u>, Sword Stance is guaranteed to trigger.",
+            "Type": "戦闘スキル",
+            "Tag": "単体攻撃",
+            "Desc": "指定した敵単体に素裳の攻撃力@ <b>#1[p]</b> #分の物理ダメージを与える。最後の1ヒットの後に <b>#3[p]</b> の確率で「剣勢」を発動し、敵に素裳の攻撃力@ <b>#2[p]</b> #分の物理<u>付加ダメージ</u>を与える。<br>敵が<u>弱点撃破状態</u>である場合、「剣勢」は必ず発動する。<br><br>@<b>付加ダメージ</b>#<br>攻撃を受けたターゲットがさらにダメージを1回受ける。このダメージは攻撃とは見なされない。<br><br>@<b>弱点撃破状態</b>#<br>敵の靭性が0まで削られた時に入る特殊状態。この状態になった敵は行動順が遅延される。",
             "Params": [
                 [
                     1.05,
@@ -145,11 +145,11 @@ var _avatarskill_ = {
     },
     "120603": {
         "Pre": {
-            "Name": "Shape of Taixu: Dawn Herald",
+            "Name": "太虚形蘊・燭夜",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "Single Target",
-            "Desc": "Deals Physical DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Sushang's ATK to a single enemy target, and she immediately takes action again. In addition, Sushang's ATK increases by <color style='color:#f29e38;'><b>#4[p]</b></color> and using her Skill has 2 extra chances to trigger Sword Stance for <b>#2[f]</b> turn(s).<br>Sword Stance triggered from the extra chances deals <b>#3[p]</b> of the original DMG.",
+            "Type": "必殺技",
+            "Tag": "単体攻撃",
+            "Desc": "指定した敵単体に素裳の攻撃力@ <b>#1[p]</b> #分の物理ダメージを与え、素裳が即座に行動する。素裳の攻撃力+@ <b>#4[p]</b> #、戦闘スキルを発動した時に「剣勢」発動の判定回数+2、 <b>#2[f]</b> ターン継続。<br>追加の判定で発動した「剣勢」のダメージは、本来のダメージの <b>#3[p]</b> 。",
             "Params": [
                 [
                     1.92,
@@ -256,11 +256,11 @@ var _avatarskill_ = {
     },
     "120604": {
         "Pre": {
-            "Name": "Dancing Blade",
+            "Name": "游刃若水",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "Enhance",
-            "Desc": "When an enemy has their Weakness Broken on the field, Sushang's SPD increases by <color style='color:#f29e38;'><b>#1[p]</b></color> for <b>#2[f]</b> turn(s).",
+            "Type": "天賦",
+            "Tag": "強化",
+            "Desc": "フィールド上の敵が弱点撃破された時、素裳の速度+@ <b>#1[p]</b> #、 <b>#2[f]</b> ターン継続。",
             "Params": [
                 [
                     0.15,
@@ -335,11 +335,11 @@ var _avatarskill_ = {
     },
     "120606": {
         "Pre": {
-            "Name": "Attack",
+            "Name": "攻撃",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "敵を攻撃。戦闘に入った後、敵の対応する属性の靭性を削る。",
             "Params": [
                 []
             ],
@@ -356,11 +356,11 @@ var _avatarskill_ = {
     },
     "120607": {
         "Pre": {
-            "Name": "Cloudfencer Art: Warcry",
+            "Name": "雲騎剣経・叩陣",
             "MaxLevel": 1,
-            "Type": "Technique",
+            "Type": "秘技",
             "Tag": "",
-            "Desc": "Immediately attacks the enemy. Upon entering battle, Sushang deals Physical DMG equal to <b>#1[p]</b> of her ATK to all enemies.",
+            "Desc": "敵を攻撃。戦闘に入った後、敵全体に素裳の攻撃力 <b>#1[p]</b> 分の物理ダメージを与える。",
             "Params": [
                 [
                     0.8

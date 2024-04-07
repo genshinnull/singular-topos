@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "120901": {
         "Pre": {
-            "Name": "Frost Thorn",
+            "Name": "서늘한 칼끝",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Ice DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Yanqing's ATK to a single enemy.",
+            "Type": "일반 공격",
+            "Tag": "단일 공격",
+            "Desc": "지정된 단일 적에게 연경 공격력 @<b>#1[p]</b>#만큼의 얼음 속성 피해를 준다",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "120902": {
         "Pre": {
-            "Name": "Darting Ironthorn",
+            "Name": "삼척추수",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Single Target",
-            "Desc": "Deals Ice DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Yanqing's ATK to a single enemy and activates Soulsteel Sync for 1 turn.",
+            "Type": "전투 스킬",
+            "Tag": "단일 공격",
+            "Desc": "지정된 단일 적에게 연경 공격력 @<b>#1[p]</b>#만큼의 얼음 속성 피해를 준다. 이때 연경에게 [신검합일] 효과를 부여한다. 지속 시간: 1턴",
             "Params": [
                 [
                     1.1
@@ -115,11 +115,11 @@ var _avatarskill_ = {
     },
     "120903": {
         "Pre": {
-            "Name": "Amidst the Raining Bliss",
+            "Name": "비바람을 가르는 제비",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "Single Target",
-            "Desc": "Increases Yanqing's CRIT Rate by <b>#1[p]</b>. When Soulsteel Sync is active, increases Yanqing's CRIT DMG by an extra <color style='color:#f29e38;'><b>#2[p]</b></color>. This <u>buff</u> lasts for one turn. Afterwards, deals Ice DMG equal to <color style='color:#f29e38;'><b>#3[p]</b></color> of Yanqing's ATK to a single enemy.",
+            "Type": "필살기",
+            "Tag": "단일 공격",
+            "Desc": "자신의 치명타 확률이 <b>#1[p]</b> 증가하고 만일 연경이 [신검합일] 효과를 가지고 있다면 치명타 피해가 추가로 @<b>#2[p]</b># 증가한다. <u>버프 효과</u>는 1턴 동안 지속된다. 이후 지정된 단일 적에게 연경 공격력 @<b>#3[p]</b>#만큼의 얼음 속성 피해를 준다<br><br>@<b>버프 효과</b>#<br>전투에 버프 효과가 있는 모든 지속 상태. 특별 안내가 없다면 해제 가능하다",
             "Params": [
                 [
                     0.6,
@@ -211,11 +211,11 @@ var _avatarskill_ = {
     },
     "120904": {
         "Pre": {
-            "Name": "One With the Sword",
+            "Name": "호검여영(呼劍如影)",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "Single Target",
-            "Desc": "When Soulsteel Sync is active, Yanqing is less likely to be attacked by enemies. Yanqing's CRIT Rate increases by <color style='color:#f29e38;'><b>#1[p]</b></color> and his CRIT DMG increases by <color style='color:#f29e38;'><b>#2[p]</b></color>. After Yanqing attacks an enemy, there is a <color style='color:#f29e38;'><b>#3[p]</b></color> <u>fixed chance</u> to perform a <u>follow-up attack</u>, dealing Ice DMG equal to <color style='color:#f29e38;'><b>#4[p]</b></color> of Yanqing's ATK to the enemy, which has a <b>#6[p]</b> <u>base chance</u> to Freeze the enemy for 1 turn.<br>The Frozen target cannot take action and receives <u>Additional</u> Ice DMG equal to <color style='color:#f29e38;'><b>#5[p]</b></color> of Yanqing's ATK at the beginning of each turn.<br>When Yanqing receives DMG, the Soulsteel Sync effect will disappear.",
+            "Type": "특성",
+            "Tag": "단일 공격",
+            "Desc": "연경이 [신검합일] 상태일 경우 피격될 확률이 감소하고 자신의 치명타 확률이 @<b>#1[p]</b>#, 치명타 피해가 @<b>#2[p]</b># 증가한다. 적에게 공격을 발동한 후, @<b>#3[p]</b>#의 <u>고정 확률</u>로 <u>추가 공격</u>을 발동해 연경 공격력 @<b>#4[p]</b>#만큼의 얼음 속성 피해를 주고 <b>#6[p]</b>의 <u>기본 확률</u>로 1턴 동안 대상을 빙결 상태에 빠트린다.<br>빙결 상태인 적은 행동할 수 없으며, 턴이 시작될 때마다 연경 공격력 @<b>#5[p]</b>#만큼의 얼음 속성 <u>추가 피해</u>를 받는다.<br>연경이 피해를 받으면 [신검합일] 효과는 소멸된다<br><br>@<b>추가 공격</b>#<br>조건을 만족하면 자동으로 발동되는 효과. 목표에게 추가로 공격을 1회 발동한다<br><br>@<b>추가 피해</b>#<br>피격자에게 추가로 1회 피해를 가한다. 이번 피해는 1회 공격을 가한 것으로 간주하지 않는다",
             "Params": [
                 [
                     0.15,
@@ -350,11 +350,11 @@ var _avatarskill_ = {
     },
     "120906": {
         "Pre": {
-            "Name": "Attack",
+            "Name": "공격",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "적을 공격하며, 전투 진입 후 적에게 대응하는 속성의 강인성을 소모시킨다",
             "Params": [
                 []
             ],
@@ -371,11 +371,11 @@ var _avatarskill_ = {
     },
     "120907": {
         "Pre": {
-            "Name": "The One True Sword",
+            "Name": "어검의 비결",
             "MaxLevel": 1,
-            "Type": "Technique",
-            "Tag": "Enhance",
-            "Desc": "After using his Technique, at the start of the next battle, Yanqing deals <b>#2[p]</b> more DMG for <b>#3[f]</b> turn(s) to enemies whose current HP is <b>#1[p]</b> or higher.",
+            "Type": "비술",
+            "Tag": "강화",
+            "Desc": "비술 발동 후 다음 전투 시작 시 연경은 현재 HP 백분율이 <b>#1[p]</b> 이상인 적에게 가하는 피해가 <b>#2[p]</b> 증가한다. 지속 시간: <b>#3[f]</b>턴",
             "Params": [
                 [
                     0.5,

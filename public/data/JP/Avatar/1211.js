@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "121101": {
         "Pre": {
-            "Name": "Diagnostic Kick",
+            "Name": "望・聞・問…蹴！",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Lightning DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Bailu's ATK to a single enemy.",
+            "Type": "通常攻撃",
+            "Tag": "単体攻撃",
+            "Desc": "指定した敵単体に白露の攻撃力@ <b>#1[p]</b> #分の雷属性ダメージを与える。",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "121102": {
         "Pre": {
-            "Name": "Singing Among Clouds",
+            "Name": "雲吟乍然、零れる珠露",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Restore",
-            "Desc": "Heals a single ally for <color style='color:#f29e38;'><b>#1[p]</b></color> of Bailu's Max HP plus <color style='color:#f29e38;'><b>#2[f]</b></color>. Bailu then heals random allies <b>#4[f]</b> time(s). After each healing, HP restored from the next healing is reduced by <b>#3[p]</b>.",
+            "Type": "戦闘スキル",
+            "Tag": "回復",
+            "Desc": "指定した味方単体のHPを白露の最大HP@ <b>#1[p]</b> #+@ <b>#2[f]</b> #回復し、さらに <b>#4[f]</b> 回、ランダムに味方単体を治癒する。治癒するたびに、次の治癒で回復するHP- <b>#3[p]</b> 。",
             "Params": [
                 [
                     0.078,
@@ -160,11 +160,11 @@ var _avatarskill_ = {
     },
     "121103": {
         "Pre": {
-            "Name": "Felicitous Thunderleap",
+            "Name": "雷鳴率いる躍渊の蛟龍",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "Restore",
-            "Desc": "Heals all allies for <color style='color:#f29e38;'><b>#1[p]</b></color> of Bailu's Max HP plus <color style='color:#f29e38;'><b>#2[f]</b></color>.<br>Bailu applies Invigoration to allies that are not already Invigorated. For those already Invigorated, Bailu extends the duration of their Invigoration by 1 turn.<br>The effect of Invigoration can last for <b>#3[f]</b> turn(s). This effect cannot stack.",
+            "Type": "必殺技",
+            "Tag": "回復",
+            "Desc": "味方全体のHPを白露の最大HP@ <b>#1[p]</b> #+@ <b>#2[f]</b> #回復する。<br>「生生」が付与されていない味方に「生生」を付与する。「生生」が付与されている味方の「生生」の継続時間+1ターン。<br>「生生」は <b>#3[f]</b> ターン継続でき、効果は累積できない。",
             "Params": [
                 [
                     0.09,
@@ -256,11 +256,11 @@ var _avatarskill_ = {
     },
     "121104": {
         "Pre": {
-            "Name": "Gourdful of Elixir",
+            "Name": "懸壺済世",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "Restore",
-            "Desc": "After an ally with Invigoration is hit, restores the ally's HP for <color style='color:#f29e38;'><b>#1[p]</b></color> of Bailu's Max HP plus <color style='color:#f29e38;'><b>#2[f]</b></color>. This effect can trigger <b>#5[f]</b> time(s).<br>When an ally receives a killing blow, they will not be <u>knocked down</u>. Bailu immediately heals the ally for <color style='color:#f29e38;'><b>#3[p]</b></color> of Bailu's Max HP plus <color style='color:#f29e38;'><b>#4[f]</b></color> HP. This effect can be triggered 1 time per battle.",
+            "Type": "天賦",
+            "Tag": "回復",
+            "Desc": "「生生」を持つ味方が攻撃を受けた後、HPを白露の最大HP@ <b>#1[p]</b> #+@ <b>#2[f]</b> #回復する、この効果は <b>#5[f]</b> 回発動できる。<br>白露以外の味方は、HPが0になる攻撃を受けても<u>戦闘不能状態</u>にならず、白露がその味方を治癒し、白露の最大HP@ <b>#3[p]</b> #+@ <b>#4[f]</b> #のHPを回復させる。この効果は一度の戦闘で1回発動できる。<br><br>@<b>戦闘不能状態</b>#<br>味方の残りHPが0になるとこの特殊状態に入る。この状態のキャラは戦闘を続けることができない。",
             "Params": [
                 [
                     0.036,
@@ -380,11 +380,11 @@ var _avatarskill_ = {
     },
     "121106": {
         "Pre": {
-            "Name": "Attack",
+            "Name": "攻撃",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "敵を攻撃。戦闘に入った後、敵の対応する属性の靭性を削る。",
             "Params": [
                 []
             ],
@@ -401,11 +401,11 @@ var _avatarskill_ = {
     },
     "121107": {
         "Pre": {
-            "Name": "Saunter in the Rain",
+            "Name": "恙病を払拭せし、徜徉する霊澤",
             "MaxLevel": 1,
-            "Type": "Technique",
-            "Tag": "Restore",
-            "Desc": "After Technique is used, at the start of the next battle, all allies are granted Invigoration for <b>#1[f]</b> turn(s).",
+            "Type": "秘技",
+            "Tag": "回復",
+            "Desc": "秘技を使用した後、次の戦闘開始時、味方全体に「生生」を付与、 <b>#1[f]</b> ターン継続。",
             "Params": [
                 [
                     2.0

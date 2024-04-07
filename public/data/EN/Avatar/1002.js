@@ -7,7 +7,7 @@ var _avatarskill_ = {
             "MaxLevel": 9,
             "Type": "Basic ATK",
             "Tag": "Single Target",
-            "Desc": "Deals Wind DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Dan Heng's ATK to a single enemy.",
+            "Desc": "Deals Wind DMG equal to @<b>#1[p]</b># of Dan Heng's ATK to a single enemy.",
             "Params": [
                 [
                     0.5
@@ -54,7 +54,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Skill",
             "Tag": "Single Target",
-            "Desc": "Deals Wind DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Dan Heng's ATK to a single enemy.<br>On a CRIT Hit, there is a <b>#4[p]</b> <u>base chance</u> to reduce the target's SPD by <b>#2[p]</b> for <b>#3[f]</b> turn(s).",
+            "Desc": "Deals Wind DMG equal to @<b>#1[p]</b># of Dan Heng's ATK to a single enemy.<br>On a CRIT Hit, there is a <b>#4[p]</b> <u>base chance</u> to reduce the target's SPD by <b>#2[p]</b> for <b>#3[f]</b> turn(s).",
             "Params": [
                 [
                     1.3,
@@ -164,7 +164,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Ultimate",
             "Tag": "Single Target",
-            "Desc": "Deals Wind DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Dan Heng's ATK to a single enemy. If the enemy is Slowed, the Ultimate's DMG multiplier increases by <color style='color:#f29e38;'><b>#2[p]</b></color>.",
+            "Desc": "Deals Wind DMG equal to @<b>#1[p]</b># of Dan Heng's ATK to a single enemy. If the enemy is Slowed, the Ultimate's DMG multiplier increases by @<b>#2[p]</b>#.",
             "Params": [
                 [
                     2.4,
@@ -245,7 +245,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Talent",
             "Tag": "Enhance",
-            "Desc": "When Dan Heng is the target of an ally's ability, his next attack's Wind <u>RES PEN</u> increases by <color style='color:#f29e38;'><b>#1[p]</b></color>. This effect can be triggered again after <b>#2[f]</b> turn(s).",
+            "Desc": "When Dan Heng is the target of an ally's ability, his next attack's Wind <u>RES PEN</u> increases by @<b>#1[p]</b>#. This effect can be triggered again after <b>#2[f]</b> turn(s).",
             "Params": [
                 [
                     0.18,

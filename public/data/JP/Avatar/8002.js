@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "800201": {
         "Pre": {
-            "Name": "Farewell Hit",
+            "Name": "サヨナラ安打",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Physical DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of the Trailblazer's ATK to a single enemy.",
+            "Type": "通常攻撃",
+            "Tag": "単体攻撃",
+            "Desc": "指定した敵単体に開拓者の攻撃力@ <b>#1[p]</b> #分の物理ダメージを与える。",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "800202": {
         "Pre": {
-            "Name": "RIP Home Run",
+            "Name": "安息ホームラン",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Blast",
-            "Desc": "Deals Physical DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of the Trailblazer's ATK to a single enemy and enemies adjacent to it.",
+            "Type": "戦闘スキル",
+            "Tag": "拡散攻撃",
+            "Desc": "指定した敵単体および隣接する敵に開拓者の攻撃力@ <b>#1[p]</b> #分の物理ダメージを与える。",
             "Params": [
                 [
                     0.625
@@ -115,11 +115,11 @@ var _avatarskill_ = {
     },
     "800203": {
         "Pre": {
-            "Name": "Stardust Ace",
+            "Name": "スターダストエース",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "Enhance",
-            "Desc": "Choose between two attack modes to deliver a full strike.<br>Blowout: Farewell Hit deals Physical DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of the Trailblazer's ATK to a single enemy.<br>Blowout: RIP Home Run deals Physical DMG equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of the Trailblazer's ATK to a single enemy, and Physical DMG equal to <color style='color:#f29e38;'><b>#3[p]</b></color> of the Trailblazer's ATK to enemies adjacent to it.",
+            "Type": "必殺技",
+            "Tag": "強化",
+            "Desc": "2つの攻撃モードの内の1つを選択し全力のバッティングをお見舞いする。<br>「全勝・サヨナラ安打」：指定した敵単体に開拓者の攻撃力@ <b>#1[p]</b> #分の物理ダメージを与える。<br>「全勝・安息ホームラン」：指定した敵単体に開拓者の攻撃力@ <b>#2[p]</b> #分の物理ダメージを与え、隣接する敵に開拓者の攻撃力@ <b>#3[p]</b> #分の物理ダメージを与える。",
             "Params": [
                 [
                     3.0,
@@ -211,11 +211,11 @@ var _avatarskill_ = {
     },
     "800204": {
         "Pre": {
-            "Name": "Perfect Pickoff",
+            "Name": "盗塁牽制",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "Enhance",
-            "Desc": "Each time after this character inflicts Weakness Break on an enemy, ATK increases by <color style='color:#f29e38;'><b>#1[p]</b></color>. This effect stacks up to <b>#2[f]</b> time(s).",
+            "Type": "天賦",
+            "Tag": "強化",
+            "Desc": "敵を弱点撃破した後、攻撃力+@ <b>#1[p]</b> #、最大で <b>#2[f]</b> 回累積できる。",
             "Params": [
                 [
                     0.1,
@@ -290,11 +290,11 @@ var _avatarskill_ = {
     },
     "800206": {
         "Pre": {
-            "Name": "Attack",
+            "Name": "攻撃",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "敵を攻撃。戦闘に入った後、敵の対応する属性の靭性を削る。",
             "Params": [
                 []
             ],
@@ -311,11 +311,11 @@ var _avatarskill_ = {
     },
     "800207": {
         "Pre": {
-            "Name": "Immortal Third Strike",
+            "Name": "不滅三振",
             "MaxLevel": 1,
-            "Type": "Technique",
-            "Tag": "Restore",
-            "Desc": "Immediately heals all allies for <b>#1[p]</b> of their respective Max HP after using this Technique.",
+            "Type": "秘技",
+            "Tag": "回復",
+            "Desc": "秘技を使用した後、味方全体のHPをそれぞれの最大HP <b>#1[p]</b> 分回復する。",
             "Params": [
                 [
                     0.15
@@ -334,11 +334,11 @@ var _avatarskill_ = {
     },
     "800208": {
         "Pre": {
-            "Name": "Blowout: Farewell Hit",
+            "Name": "全勝・サヨナラ安打",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "Single Target",
-            "Desc": "Deals Physical DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of the Trailblazer's ATK to a single enemy.",
+            "Type": "必殺技",
+            "Tag": "単体攻撃",
+            "Desc": "指定した敵単体に開拓者の攻撃力@ <b>#1[p]</b> #分の物理ダメージを与える。",
             "Params": [
                 [
                     3.0
@@ -400,11 +400,11 @@ var _avatarskill_ = {
     },
     "800209": {
         "Pre": {
-            "Name": "Blowout: RIP Home Run",
+            "Name": "全勝・安息ホームラン",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "Blast",
-            "Desc": "Deals Physical DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Trailblazer's ATK to a single enemy and Physical DMG equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of Trailblazer's ATK to enemies adjacent to it.",
+            "Type": "必殺技",
+            "Tag": "拡散攻撃",
+            "Desc": "指定した敵単体に開拓者の攻撃力@ <b>#1[p]</b> #分の物理ダメージを与え、隣接する敵に開拓者の攻撃力@ <b>#2[p]</b> #分の物理ダメージを与える。",
             "Params": [
                 [
                     1.8,

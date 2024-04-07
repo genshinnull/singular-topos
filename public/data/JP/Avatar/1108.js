@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "110801": {
         "Pre": {
-            "Name": "Dazzling Blades",
+            "Name": "眩い刃紋",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Wind DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Sampo's ATK to a single enemy.",
+            "Type": "通常攻撃",
+            "Tag": "単体攻撃",
+            "Desc": "指定した敵単体にサンポの攻撃力@ <b>#1[p]</b> #分の風属性ダメージを与える。",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "110802": {
         "Pre": {
-            "Name": "Ricochet Love",
+            "Name": "反復横跳びの愛",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Bounce",
-            "Desc": "Deals Wind DMG equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of Sampo's ATK to a single enemy, and further deals DMG for <b>#1[f]</b> extra time(s), with each time dealing Wind DMG equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of Sampo's ATK to a random enemy.",
+            "Type": "戦闘スキル",
+            "Tag": "バウンド",
+            "Desc": "指定した敵単体にサンポの攻撃力@ <b>#2[p]</b> #分の風属性ダメージを与え、さらに <b>#1[f]</b> ヒットする。1ヒットごとにランダムな敵単体にサンポの攻撃力@ <b>#2[p]</b> #分の風属性ダメージを与える。",
             "Params": [
                 [
                     4.0,
@@ -130,11 +130,11 @@ var _avatarskill_ = {
     },
     "110803": {
         "Pre": {
-            "Name": "Surprise Present",
+            "Name": "サプライズボックス",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "AoE",
-            "Desc": "Deals Wind DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Sampo's ATK to all enemies, with a <b>#4[p]</b> <u>base chance</u> to increase the targets' DoT taken by <color style='color:#f29e38;'><b>#2[p]</b></color> for <b>#3[f]</b> turn(s).",
+            "Type": "必殺技",
+            "Tag": "全体攻撃",
+            "Desc": "敵全体にサンポの攻撃力@ <b>#1[p]</b> #分の風属性ダメージを与え、 <b>#4[p]</b> の<u>基礎確率</u>で攻撃を受けた敵の持続被ダメージ+@ <b>#2[p]</b> #、 <b>#3[f]</b> ターン継続。",
             "Params": [
                 [
                     0.96,
@@ -241,11 +241,11 @@ var _avatarskill_ = {
     },
     "110804": {
         "Pre": {
-            "Name": "Windtorn Dagger",
+            "Name": "風を切り裂く匕首",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "Enhance",
-            "Desc": "Sampo's attacks have a <b>#1[p]</b> <u>base chance</u> to inflict Wind Shear for <b>#3[f]</b> turn(s).<br>Enemies inflicted with Wind Shear will take Wind DoT equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of Sampo's ATK at the beginning of each turn. Wind Shear can stack up to <b>#4[f]</b> time(s).",
+            "Type": "天賦",
+            "Tag": "強化",
+            "Desc": "サンポの攻撃が敵に命中した後、 <b>#1[p]</b> の<u>基礎確率</u>で敵を風化状態にする、 <b>#3[f]</b> ターン継続。<br>風化状態の敵はターンが回ってくるたびに、サンポの攻撃力@ <b>#2[p]</b> #分の風属性持続ダメージを受ける。風化状態は最大で <b>#4[f]</b> 層累積できる。",
             "Params": [
                 [
                     0.65,
@@ -350,11 +350,11 @@ var _avatarskill_ = {
     },
     "110806": {
         "Pre": {
-            "Name": "Attack",
+            "Name": "攻撃",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "敵を攻撃。戦闘に入った後、敵の対応する属性の靭性を削る。",
             "Params": [
                 []
             ],
@@ -371,11 +371,11 @@ var _avatarskill_ = {
     },
     "110807": {
         "Pre": {
-            "Name": "Shining Bright",
+            "Name": "一番の輝きをあなたへ",
             "MaxLevel": 1,
-            "Type": "Technique",
-            "Tag": "Impair",
-            "Desc": "After Sampo uses his Technique, enemies in a set area are inflicted with Blind for <b>#1[f]</b> second(s). Blinded enemies cannot detect your team.<br>When initiating combat against a Blinded enemy, there is a <b>#2[p]</b> <u>fixed chance</u> to delay all enemies' action by <b>#3[p]</b>.",
+            "Type": "秘技",
+            "Tag": "妨害",
+            "Desc": "秘技を使用した後、一定区域内の敵を <b>#1[f]</b> 秒間のブラインド状態にする。ブラインド状態の敵は味方を発見できない。<br>ブラインド状態の敵を先制攻撃して戦闘に入った時、 <b>#2[p]</b> の<u>固定確率</u>で、敵単体それぞれの行動順を <b>#3[p]</b> 遅延させる。",
             "Params": [
                 [
                     10.0,

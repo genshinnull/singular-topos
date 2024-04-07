@@ -7,7 +7,7 @@ var _avatarskill_ = {
             "MaxLevel": 9,
             "Type": "Basic ATK",
             "Tag": "Single Target",
-            "Desc": "Deals <color style='color:#f29e38;'><b>#1[p]</b></color> of Xueyi's ATK as Quantum DMG to a single target enemy.",
+            "Desc": "Deals @<b>#1[p]</b># of Xueyi's ATK as Quantum DMG to a single target enemy.",
             "Params": [
                 [
                     0.5
@@ -54,7 +54,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Skill",
             "Tag": "Blast",
-            "Desc": "Deals Quantum DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Xueyi's ATK to a single enemy, and Quantum DMG equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of Xueyi's ATK to any adjacent enemies.",
+            "Desc": "Deals Quantum DMG equal to @<b>#1[p]</b># of Xueyi's ATK to a single enemy, and Quantum DMG equal to @<b>#2[p]</b># of Xueyi's ATK to any adjacent enemies.",
             "Params": [
                 [
                     0.7,
@@ -134,7 +134,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Ultimate",
             "Tag": "Single Target",
-            "Desc": "Deals Quantum DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Xueyi's ATK to a single target enemy. This attack ignores Weakness Types and reduces the enemy's Toughness. When the enemy's Weakness is Broken, the Quantum Weakness Break effect is triggered.<br>In this attack, the more Toughness is reduced, the higher the DMG will be dealt, up to a max of <color style='color:#f29e38;'><b>#3[p]</b></color> increase.<br>Hidden Stat: #2[f]",
+            "Desc": "Deals Quantum DMG equal to @<b>#1[p]</b># of Xueyi's ATK to a single target enemy. This attack ignores Weakness Types and reduces the enemy's Toughness. When the enemy's Weakness is Broken, the Quantum Weakness Break effect is triggered.<br>In this attack, the more Toughness is reduced, the higher the DMG will be dealt, up to a max of @<b>#3[p]</b># increase.<br>Hidden Stat: #2[f]",
             "Params": [
                 [
                     1.5,
@@ -230,7 +230,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Talent",
             "Tag": "Bounce",
-            "Desc": "When Xueyi reduces enemy Toughness with attacks, Karma will be stacked. The more Toughness is reduced, the more stacks of Karma are added, up to <b>#1[f]</b> stacks.<br>When Xueyi's allies reduce enemy Toughness with attacks, Xueyi gains <b>#3[f]</b> stack(s) of Karma.<br>When Karma reaches the max number of stacks, consumes all current Karma stacks and immediately launches a <u>follow-up attack</u> against an enemy target, dealing DMG for 3 times, with each time dealing Quantum DMG equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of Xueyi's ATK to a single random enemy. This follow-up attack will not add Karma stacks.",
+            "Desc": "When Xueyi reduces enemy Toughness with attacks, Karma will be stacked. The more Toughness is reduced, the more stacks of Karma are added, up to <b>#1[f]</b> stacks.<br>When Xueyi's allies reduce enemy Toughness with attacks, Xueyi gains <b>#3[f]</b> stack(s) of Karma.<br>When Karma reaches the max number of stacks, consumes all current Karma stacks and immediately launches a <u>follow-up attack</u> against an enemy target, dealing DMG for 3 times, with each time dealing Quantum DMG equal to @<b>#2[p]</b># of Xueyi's ATK to a single random enemy. This follow-up attack will not add Karma stacks.<br><br>@<b>Follow-Up Attack</b>#<br>Unleashes an extra attack on the target. This effect is triggered automatically when requirements are met.",
             "Params": [
                 [
                     8.0,

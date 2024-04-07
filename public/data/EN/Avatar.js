@@ -6247,7 +6247,7 @@ var _avatarskill = {
             "MaxLevel": 9,
             "Type": "Basic ATK",
             "Tag": "Single Target",
-            "Desc": "Deals Physical DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Robin's ATK to a single enemy.",
+            "Desc": "Deals Physical DMG equal to @<b>#1[p]</b># of Robin's ATK to a single enemy.",
             "Params": [
                 [
                     0.5
@@ -6372,7 +6372,7 @@ var _avatarskill = {
             "MaxLevel": 15,
             "Type": "Skill",
             "Tag": "Support",
-            "Desc": "Increase DMG dealt by all allies by <color style='color:#f29e38;'><b>#1[p]</b></color>, lasting for <b>#2[f]</b> turn(s). This duration decreases by 1 at the start of Robin's turn.",
+            "Desc": "Increase DMG dealt by all allies by @<b>#1[p]</b>#, lasting for <b>#2[f]</b> turn(s). This duration decreases by 1 at the start of Robin's turn.",
             "Params": [
                 [
                     0.25,
@@ -6591,7 +6591,7 @@ var _avatarskill = {
             "MaxLevel": 15,
             "Type": "Ultimate",
             "Tag": "Support",
-            "Desc": "Robin enters the Concerto state, increasing all allies' ATK by <color style='color:#f29e38;'><b>#1[p]</b></color> plus <color style='color:#f29e38;'><b>#3[f]</b></color> of Robin's ATK causes all allies except Robin to immediately take action. After every attack by allies, Robin deals <u>Additional</u> Physical DMG equal to <color style='color:#f29e38;'><b>#4[p]</b></color> of her ATK 1 time. The CRIT Rate for this damage is set at <b>#5[p]</b> and CRIT DMG is set at <b>#6[p]</b>.<br>When in the Concerto state, Robin is immune to <u>Crowd Control debuffs</u>, and cannot take turn or action before the Concerto state ends.<br>A Concerto countdown appears on the Action Order bar. When the countdown's turn begins, Robin exits the Concerto state and immediately takes action. The countdown has its own fixed SPD of <b>#2[f]</b>.<br><br><color style='color:#f29e38;'><b>Additional DMG</b></color><br>Causes the target being hit to take extra DMG, which is not considered an attack.<br><br><color style='color:#f29e38;'><b>Crowd Control debuff</b></color><br>Freeze, Entanglement, Imprisonment, Dominated, Outrage, Strong Reverberation, and Alien Dream",
+            "Desc": "Robin enters the Concerto state, increasing all allies' ATK by @<b>#1[p]</b># plus @<b>#3[f]</b># of Robin's ATK causes all allies except Robin to immediately take action. After every attack by allies, Robin deals <u>Additional</u> Physical DMG equal to @<b>#4[p]</b># of her ATK 1 time. The CRIT Rate for this damage is set at <b>#5[p]</b> and CRIT DMG is set at <b>#6[p]</b>.<br>When in the Concerto state, Robin is immune to <u>Crowd Control debuffs</u>, and cannot take turn or action before the Concerto state ends.<br>A Concerto countdown appears on the Action Order bar. When the countdown's turn begins, Robin exits the Concerto state and immediately takes action. The countdown has its own fixed SPD of <b>#2[f]</b>.<br><br>@<b>Additional DMG</b>#<br>Causes the target being hit to take extra DMG, which is not considered an attack.<br><br>@<b>Crowd Control debuff</b>#<br>Freeze, Entanglement, Imprisonment, Dominated, Outrage, Strong Reverberation, and Alien Dream",
             "Params": [
                 [
                     0.152,
@@ -6809,7 +6809,7 @@ var _avatarskill = {
             "MaxLevel": 15,
             "Type": "Talent",
             "Tag": "Support",
-            "Desc": "Increase all allies' CRIT DMG by <color style='color:#f29e38;'><b>#1[p]</b></color>. Also, after allies attack enemy targets, Robin additionally regenerates <b>#2[f]</b> Energy for herself.",
+            "Desc": "Increase all allies' CRIT DMG by @<b>#1[p]</b>#. Also, after allies attack enemy targets, Robin additionally regenerates <b>#2[f]</b> Energy for herself.",
             "Params": [
                 [
                     0.05,
@@ -7019,7 +7019,7 @@ var _avatarskill = {
             "MaxLevel": 9,
             "Type": "Basic ATK",
             "Tag": "Single Target",
-            "Desc": "Deals Physical DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Boothill's ATK to a single enemy.",
+            "Desc": "Deals Physical DMG equal to @<b>#1[p]</b># of Boothill's ATK to a single enemy.",
             "Params": [
                 [
                     0.5
@@ -7120,7 +7120,7 @@ var _avatarskill = {
             "MaxLevel": 9,
             "Type": "Basic ATK",
             "Tag": "Single Target",
-            "Desc": "Deals Physical DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Boothill's ATK to a single enemy target. For every stack of Pocket Trickshot, deals an additional hit with Physical DMG equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of Boothill's ATK to the target. This attack cannot regenerate Energy.<br>Fanning the Hammer cannot recover Skill Points, and can only target the enemy currently with Standoff.",
+            "Desc": "Deals Physical DMG equal to @<b>#1[p]</b># of Boothill's ATK to a single enemy target. For every stack of Pocket Trickshot, deals an additional hit with Physical DMG equal to @<b>#2[p]</b># of Boothill's ATK to the target. This attack cannot regenerate Energy.<br>Fanning the Hammer cannot recover Skill Points, and can only target the enemy currently with Standoff.",
             "Params": [
                 [
                     0.9,
@@ -7269,7 +7269,7 @@ var _avatarskill = {
             "MaxLevel": 15,
             "Type": "Skill",
             "Tag": "Impair",
-            "Desc": "Activate Standoff for Boothill and a target enemy, lasting for <b>#3[f]</b> turn(s). When there are no enemy targets on the field that have Standoff and can be attacked, dispel Standoff.<br>When in Standoff, the enemy target is Taunted. Boothill cannot use his Skill and his Basic ATK Skullshatter Horseshoe is enhanced into Fanning the Hammer. When in Standoff, the enemy target / Boothill receives <color style='color:#f29e38;'><b>#1[p]</b></color>/<b>#2[p]</b> more DMG when attacked by the other unit.<br>This Skill cannot regenerate Energy. This turn will not end after using this Skill.",
+            "Desc": "Activate Standoff for Boothill and a target enemy, lasting for <b>#3[f]</b> turn(s). When there are no enemy targets on the field that have Standoff and can be attacked, dispel Standoff.<br>When in Standoff, the enemy target is Taunted. Boothill cannot use his Skill and his Basic ATK Skullshatter Horseshoe is enhanced into Fanning the Hammer. When in Standoff, the enemy target / Boothill receives @<b>#1[p]</b>#/<b>#2[p]</b> more DMG when attacked by the other unit.<br>This Skill cannot regenerate Energy. This turn will not end after using this Skill.",
             "Params": [
                 [
                     0.15,
@@ -7488,7 +7488,7 @@ var _avatarskill = {
             "MaxLevel": 15,
             "Type": "Ultimate",
             "Tag": "Single Target",
-            "Desc": "There is a <b>#5[p]</b> <u>base chance</u> to apply Physical Weakness to a target enemy, lasting for <b>#4[f]</b> turn(s).<br>Deals Physical DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Boothill's ATK and to the target <u>delays their action</u>. The extent of the delay is equal to <b>#2[p]</b> of Boothill's Break Effect plus <b>#3[p]</b>.<br><br><color style='color:#f29e38;'><b>Action delayed</b></color><br>Increases the target's waiting interval before the next action.",
+            "Desc": "There is a <b>#5[p]</b> <u>base chance</u> to apply Physical Weakness to a target enemy, lasting for <b>#4[f]</b> turn(s).<br>Deals Physical DMG equal to @<b>#1[p]</b># of Boothill's ATK and to the target <u>delays their action</u>. The extent of the delay is equal to <b>#2[p]</b> of Boothill's Break Effect plus <b>#3[p]</b>.<br><br>@<b>Action delayed</b>#<br>Increases the target's waiting interval before the next action.",
             "Params": [
                 [
                     2.4,
@@ -7706,7 +7706,7 @@ var _avatarskill = {
             "MaxLevel": 15,
             "Type": "Talent",
             "Tag": "Enhance",
-            "Desc": "When the target with Standoff is defeated or Weakness Broken, dispels Standoff and Boothill receives 1 stack of Pocket Trickshot, up to <b>#2[f]</b> stack(s).<br>While using Fanning the Hammer, if the enemy is <u>Weakness Broken</u>, deals <u>Break DMG</u> equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Boothill's Physical Break DMG to this target for every stack of Pocket Trickshot, on the basis of the target's max Toughness. The maximum amount of Toughness taken into consideration cannot exceed <b>#3[p]</b> of the Toughness reduced by a Basic ATK.<br>After winning the battle, Boothill can retain Pocket Advantage for the next battle.<br><br><color style='color:#f29e38;'><b>Weakness Break State</b></color><br>When enemy targets' Toughness is reduced to 0, they will enter the Weakness Break State, which delays their actions.<br><br><color style='color:#f29e38;'><b>Break DMG</b></color><br>Damage type that is not affected by any stat aside from Break Effect. The higher the character level and the target's max Toughness, the higher the Break DMG.",
+            "Desc": "When the target with Standoff is defeated or Weakness Broken, dispels Standoff and Boothill receives 1 stack of Pocket Trickshot, up to <b>#2[f]</b> stack(s).<br>While using Fanning the Hammer, if the enemy is <u>Weakness Broken</u>, deals <u>Break DMG</u> equal to @<b>#1[p]</b># of Boothill's Physical Break DMG to this target for every stack of Pocket Trickshot, on the basis of the target's max Toughness. The maximum amount of Toughness taken into consideration cannot exceed <b>#3[p]</b> of the Toughness reduced by a Basic ATK.<br>After winning the battle, Boothill can retain Pocket Advantage for the next battle.<br><br>@<b>Weakness Break State</b>#<br>When enemy targets' Toughness is reduced to 0, they will enter the Weakness Break State, which delays their actions.<br><br>@<b>Break DMG</b>#<br>Damage type that is not affected by any stat aside from Break Effect. The higher the character level and the target's max Toughness, the higher the Break DMG.",
             "Params": [
                 [
                     0.28,
@@ -7931,7 +7931,7 @@ var _avatarskill = {
             "MaxLevel": 9,
             "Type": "Basic ATK",
             "Tag": "Single Target",
-            "Desc": "Deals Imaginary DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of the Trailblazer's ATK to a single enemy.",
+            "Desc": "Deals Imaginary DMG equal to @<b>#1[p]</b># of the Trailblazer's ATK to a single enemy.",
             "Params": [
                 [
                     0.5
@@ -8056,7 +8056,7 @@ var _avatarskill = {
             "MaxLevel": 15,
             "Type": "Skill",
             "Tag": "Bounce",
-            "Desc": "Deals Imaginary DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Trailblazer's ATK to a single enemy and deals DMG for 4 extra times, dealing Imaginary DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Trailblazer's ATK to a random enemy each time.<br>Hidden Stat: #2[f]",
+            "Desc": "Deals Imaginary DMG equal to @<b>#1[p]</b># of Trailblazer's ATK to a single enemy and deals DMG for 4 extra times, dealing Imaginary DMG equal to @<b>#1[p]</b># of Trailblazer's ATK to a random enemy each time.<br>Hidden Stat: #2[f]",
             "Params": [
                 [
                     0.25,
@@ -8215,7 +8215,7 @@ var _avatarskill = {
             "MaxLevel": 15,
             "Type": "Ultimate",
             "Tag": "Support",
-            "Desc": "Applies the Backup Dancer effect to all allies, lasting for <b>#1[f]</b> turn(s). Decreases its duration by 1 turn at the start of Trailblazer's every turn. When allied targets with Backup Dancer attack an enemy in the <u>Weakness Broken state</u>, they will deal <u>Break DMG</u> 1 additional time based on <color style='color:#f29e38;'><b>#2[p]</b></color> of the attacker's Break DMG and the current attack's Toughness-Reducing DMG.<br><br><color style='color:#f29e38;'><b>Weakness Break State</b></color><br>When enemy targets' Toughness is reduced to 0, they will enter the Weakness Break State, which delays their actions.<br><br><color style='color:#f29e38;'><b>Break DMG</b></color><br>Damage type that is not affected by any stat aside from Break Effect. The higher the character level and the target's max Toughness, the higher the Break DMG.",
+            "Desc": "Applies the Backup Dancer effect to all allies, lasting for <b>#1[f]</b> turn(s). Decreases its duration by 1 turn at the start of Trailblazer's every turn. When allied targets with Backup Dancer attack an enemy in the <u>Weakness Broken state</u>, they will deal <u>Break DMG</u> 1 additional time based on @<b>#2[p]</b># of the attacker's Break DMG and the current attack's Toughness-Reducing DMG.<br><br>@<b>Weakness Break State</b>#<br>When enemy targets' Toughness is reduced to 0, they will enter the Weakness Break State, which delays their actions.<br><br>@<b>Break DMG</b>#<br>Damage type that is not affected by any stat aside from Break Effect. The higher the character level and the target's max Toughness, the higher the Break DMG.",
             "Params": [
                 [
                     3.0,
@@ -8358,7 +8358,7 @@ var _avatarskill = {
             "MaxLevel": 15,
             "Type": "Talent",
             "Tag": "Impair",
-            "Desc": "The Trailblazer immediately regenerates <color style='color:#f29e38;'><b>#1[f]</b></color> Energy when an enemy target's Weakness is Broken.",
+            "Desc": "The Trailblazer immediately regenerates @<b>#1[f]</b># Energy when an enemy target's Weakness is Broken.",
             "Params": [
                 [
                     5.0
@@ -8553,7 +8553,7 @@ var _avatarskill = {
             "MaxLevel": 9,
             "Type": "Basic ATK",
             "Tag": "Single Target",
-            "Desc": "Deals Imaginary DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of the Trailblazer's ATK to a single enemy.",
+            "Desc": "Deals Imaginary DMG equal to @<b>#1[p]</b># of the Trailblazer's ATK to a single enemy.",
             "Params": [
                 [
                     0.5
@@ -8678,7 +8678,7 @@ var _avatarskill = {
             "MaxLevel": 15,
             "Type": "Skill",
             "Tag": "Bounce",
-            "Desc": "Deals Imaginary DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Trailblazer's ATK to a single enemy and deals DMG for 4 extra times, dealing Imaginary DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Trailblazer's ATK to a random enemy each time.<br>Hidden Stat: #2[f]",
+            "Desc": "Deals Imaginary DMG equal to @<b>#1[p]</b># of Trailblazer's ATK to a single enemy and deals DMG for 4 extra times, dealing Imaginary DMG equal to @<b>#1[p]</b># of Trailblazer's ATK to a random enemy each time.<br>Hidden Stat: #2[f]",
             "Params": [
                 [
                     0.25,
@@ -8837,7 +8837,7 @@ var _avatarskill = {
             "MaxLevel": 15,
             "Type": "Ultimate",
             "Tag": "Support",
-            "Desc": "Applies the Backup Dancer effect to all allies, lasting for <b>#1[f]</b> turn(s). Decreases its duration by 1 turn at the start of Trailblazer's every turn. When allied targets with Backup Dancer attack an enemy in the <u>Weakness Broken state</u>, they will deal <u>Break DMG</u> 1 additional time based on <color style='color:#f29e38;'><b>#2[p]</b></color> of the attacker's Break DMG and the current attack's Toughness-Reducing DMG.<br><br><color style='color:#f29e38;'><b>Weakness Break State</b></color><br>When enemy targets' Toughness is reduced to 0, they will enter the Weakness Break State, which delays their actions.<br><br><color style='color:#f29e38;'><b>Break DMG</b></color><br>Damage type that is not affected by any stat aside from Break Effect. The higher the character level and the target's max Toughness, the higher the Break DMG.",
+            "Desc": "Applies the Backup Dancer effect to all allies, lasting for <b>#1[f]</b> turn(s). Decreases its duration by 1 turn at the start of Trailblazer's every turn. When allied targets with Backup Dancer attack an enemy in the <u>Weakness Broken state</u>, they will deal <u>Break DMG</u> 1 additional time based on @<b>#2[p]</b># of the attacker's Break DMG and the current attack's Toughness-Reducing DMG.<br><br>@<b>Weakness Break State</b>#<br>When enemy targets' Toughness is reduced to 0, they will enter the Weakness Break State, which delays their actions.<br><br>@<b>Break DMG</b>#<br>Damage type that is not affected by any stat aside from Break Effect. The higher the character level and the target's max Toughness, the higher the Break DMG.",
             "Params": [
                 [
                     3.0,
@@ -8980,7 +8980,7 @@ var _avatarskill = {
             "MaxLevel": 15,
             "Type": "Talent",
             "Tag": "Impair",
-            "Desc": "The Trailblazer immediately regenerates <color style='color:#f29e38;'><b>#1[f]</b></color> Energy when an enemy target's Weakness is Broken.",
+            "Desc": "The Trailblazer immediately regenerates @<b>#1[f]</b># Energy when an enemy target's Weakness is Broken.",
             "Params": [
                 [
                     5.0

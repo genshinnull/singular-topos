@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "100401": {
         "Pre": {
-            "Name": "Gravity Suppression",
+            "Name": "중력 압박",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Imaginary DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Welt's ATK to a single enemy.",
+            "Type": "일반 공격",
+            "Tag": "단일 공격",
+            "Desc": "지정된 단일 적에게 웰트 공격력 @<b>#1[p]</b>#만큼의 허수 속성 피해를 가한다",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "100402": {
         "Pre": {
-            "Name": "Edge of the Void",
+            "Name": "허공 단열",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Bounce",
-            "Desc": "Deals Imaginary DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Welt's ATK to a single enemy and further deals DMG 2 extra times, with each time dealing Imaginary DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Welt's ATK to a random enemy. On hit, there is a <color style='color:#f29e38;'><b>#2[p]</b></color> <u>base chance</u> to reduce the enemy's SPD by <b>#3[p]</b> for <b>#4[f]</b> turn(s).",
+            "Type": "전투 스킬",
+            "Tag": "바운스",
+            "Desc": "지정된 단일 적에게 웰트 공격력 @<b>#1[p]</b>#만큼의 허수 속성 피해를 주고, 추가로 피해를 2회 가한다. 피해를 가할 때마다 임의의 단일 적에게 웰트 공격력 @<b>#1[p]</b>#만큼의 허수 속성 피해를 준다. 공격이 명중하면 @<b>#2[p]</b>#의 <u>기본 확률</u>로 피격된 적의 속도를 <b>#3[p]</b> 감소시킨다. 지속 시간: <b>#4[f]</b>턴",
             "Params": [
                 [
                     0.36,
@@ -160,11 +160,11 @@ var _avatarskill_ = {
     },
     "100403": {
         "Pre": {
-            "Name": "Synthetic Black Hole",
+            "Name": "유사 블랙홀",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "AoE",
-            "Desc": "Deals Imaginary DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Welt's ATK to all enemies, with a <b>#3[p]</b> <u>base chance</u> for enemies hit by this ability to be Imprisoned for 1 turn.<br>Imprisoned enemies have their <u>actions delayed</u> by <color style='color:#f29e38;'><b>#2[p]</b></color> and SPD reduced by <b>#4[p]</b>.",
+            "Type": "필살기",
+            "Tag": "범위 공격",
+            "Desc": "모든 적에게 웰트 공격력 @<b>#1[p]</b>#만큼의 허수 속성 피해를 주고 <b>#3[p]</b>의 <u>기본 확률</u>로 피격된 적을 속박 상태에 빠트린다. 지속 시간: 1턴.<br>속박 상태에서 적의 <u>행동 게이지가 @<b>#2[p]</b># 감소</u>하고, 속도가 <b>#4[p]</b> 감소한다<br><br>@<b>행동 게이지 감소</b>#<br>목표의 다음 행동 전 대기 간격을 연장한다",
             "Params": [
                 [
                     0.9,
@@ -271,11 +271,11 @@ var _avatarskill_ = {
     },
     "100404": {
         "Pre": {
-            "Name": "Time Distortion",
+            "Name": "시공 왜곡",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "Enhance",
-            "Desc": "When hitting an enemy that is already Slowed, Welt deals <u>Additional</u> Imaginary DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of his ATK to the enemy.",
+            "Type": "특성",
+            "Tag": "강화",
+            "Desc": "감속 상태의 적을 공격 시 추가로 웰트 공격력 @<b>#1[p]</b>#만큼의 허수 속성 <u>추가 피해</u>를 1회 준다<br><br>@<b>추가 피해</b>#<br>피격자에게 추가로 1회 피해를 가한다. 이번 피해는 1회 공격을 가한 것으로 간주하지 않는다",
             "Params": [
                 [
                     0.3
@@ -335,11 +335,11 @@ var _avatarskill_ = {
     },
     "100406": {
         "Pre": {
-            "Name": "Attack",
+            "Name": "공격",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "적을 공격하며, 전투 진입 후 적에게 대응하는 속성의 강인성을 소모시킨다",
             "Params": [
                 []
             ],
@@ -356,11 +356,11 @@ var _avatarskill_ = {
     },
     "100407": {
         "Pre": {
-            "Name": "Gravitational Imprisonment",
+            "Name": "범위 제한",
             "MaxLevel": 1,
-            "Type": "Technique",
-            "Tag": "Impair",
-            "Desc": "After using Welt's Technique, create a dimension that lasts for <b>#4[f]</b> second(s). Enemies in this dimension have their Movement SPD reduced by <b>#5[p]</b>. After entering battle with enemies in the dimension, there is a <b>#1[p]</b> <u>base chance</u> to Imprison the enemies for 1 turn.<br>Imprisoned enemies have their <u>actions delayed</u> by <b>#2[p]</b> and SPD reduced by <b>#3[p]</b>. Only 1 dimension created by allies can exist at the same time.",
+            "Type": "비술",
+            "Tag": "방해",
+            "Desc": "비술 사용 후 <b>#4[f]</b>초 동안 지속되는 특수 영역을 하나 만든다. 특수 영역 안에 있는 적은 이동 속도가 <b>#5[p]</b> 감소한다. 특수 영역 안에 있는 적은 전투 진입 후 <b>#1[p]</b>의 <u>기본 확률</u>로 속박 상태에 빠진다. 지속 시간: 1턴.<br>속박 상태의 적은 <u>행동 게이지가 <b>#2[p]</b> 감소</u>하고, 속도가 <b>#3[p]</b> 감소한다. 아군이 만든 영역 효과는 최대 1개만 존재할 수 있다<br><br>@<b>행동 게이지 감소</b>#<br>목표의 다음 행동 전 대기 간격을 연장한다",
             "Params": [
                 [
                     1.0,

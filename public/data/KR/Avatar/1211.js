@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "121101": {
         "Pre": {
-            "Name": "Diagnostic Kick",
+            "Name": "보고 듣고 묻고… 아뵤!",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Lightning DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Bailu's ATK to a single enemy.",
+            "Type": "일반 공격",
+            "Tag": "단일 공격",
+            "Desc": "지정된 단일 적에게 백로 공격력 @<b>#1[p]</b>#만큼의 번개 속성 피해를 준다",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "121102": {
         "Pre": {
-            "Name": "Singing Among Clouds",
+            "Name": "구름의 노래 속 떨어지는 이슬",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Restore",
-            "Desc": "Heals a single ally for <color style='color:#f29e38;'><b>#1[p]</b></color> of Bailu's Max HP plus <color style='color:#f29e38;'><b>#2[f]</b></color>. Bailu then heals random allies <b>#4[f]</b> time(s). After each healing, HP restored from the next healing is reduced by <b>#3[p]</b>.",
+            "Type": "전투 스킬",
+            "Tag": "회복",
+            "Desc": "즉시 지정된 단일 아군의 HP를 백로 HP 최대치 @<b>#1[p]</b>#+@<b>#2[f]</b>#만큼 회복한 다음 백로는 랜덤으로 단일 아군을 <b>#4[f]</b>회 치유한다. 1회 치유할 때마다 다음 치유로 회복하는 HP는 <b>#3[p]</b> 감소한다",
             "Params": [
                 [
                     0.078,
@@ -160,11 +160,11 @@ var _avatarskill_ = {
     },
     "121103": {
         "Pre": {
-            "Name": "Felicitous Thunderleap",
+            "Name": "천둥이 알리는 교룡의 도약",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "Restore",
-            "Desc": "Heals all allies for <color style='color:#f29e38;'><b>#1[p]</b></color> of Bailu's Max HP plus <color style='color:#f29e38;'><b>#2[f]</b></color>.<br>Bailu applies Invigoration to allies that are not already Invigorated. For those already Invigorated, Bailu extends the duration of their Invigoration by 1 turn.<br>The effect of Invigoration can last for <b>#3[f]</b> turn(s). This effect cannot stack.",
+            "Type": "필살기",
+            "Tag": "회복",
+            "Desc": "모든 아군이 백로 HP 최대치 @<b>#1[p]</b>#+@<b>#2[f]</b>#만큼의 HP를 회복한다.<br>백로는 [생명] 효과가 없는 아군에게 [생명] 효과를 부여하며, [생명] 효과를 보유한 아군에게는 [생명] 효과 지속 시간을 1턴 늘려준다<br>[생명] 지속 시간: <b>#3[f]</b>턴. 해당 효과는 중첩될 수 없다",
             "Params": [
                 [
                     0.09,
@@ -256,11 +256,11 @@ var _avatarskill_ = {
     },
     "121104": {
         "Pre": {
-            "Name": "Gourdful of Elixir",
+            "Name": "발로 뛰는 구원의 의술",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "Restore",
-            "Desc": "After an ally with Invigoration is hit, restores the ally's HP for <color style='color:#f29e38;'><b>#1[p]</b></color> of Bailu's Max HP plus <color style='color:#f29e38;'><b>#2[f]</b></color>. This effect can trigger <b>#5[f]</b> time(s).<br>When an ally receives a killing blow, they will not be <u>knocked down</u>. Bailu immediately heals the ally for <color style='color:#f29e38;'><b>#3[p]</b></color> of Bailu's Max HP plus <color style='color:#f29e38;'><b>#4[f]</b></color> HP. This effect can be triggered 1 time per battle.",
+            "Type": "특성",
+            "Tag": "회복",
+            "Desc": "[생명] 효과를 보유한 아군은 피격 후 백로 HP 최대치의 @<b>#1[p]</b>#+@<b>#2[f]</b>#만큼 회복한다. 해당 효과는 <b>#5[f]</b>회 발동할 수 있다.<br>백로의 동료는 치명적인 공격을 받아도 <u>전투 불능 상태</u>에 빠지지 않고, 백로가 즉시 대상에게 치유를 제공해 HP를 백로 HP 최대치의 @<b>#3[p]</b>#+@<b>#4[f]</b>#만큼 회복한다. 해당 효과는 단일 전투에서 1회 발동할 수 있다<br><br>@<b>전투 불능 상태</b>#<br>아군의 현재 HP가 소모되어 0이 됐을 시 진입하는 특수한 상태. 해당 상태에 있으면 목표는 전투를 계속할 수 없다",
             "Params": [
                 [
                     0.036,
@@ -380,11 +380,11 @@ var _avatarskill_ = {
     },
     "121106": {
         "Pre": {
-            "Name": "Attack",
+            "Name": "공격",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "적을 공격하며, 전투 진입 후 적에게 대응하는 속성의 강인성을 소모시킨다",
             "Params": [
                 []
             ],
@@ -401,11 +401,11 @@ var _avatarskill_ = {
     },
     "121107": {
         "Pre": {
-            "Name": "Saunter in the Rain",
+            "Name": "은덕을 누려 짧아진 병환",
             "MaxLevel": 1,
-            "Type": "Technique",
-            "Tag": "Restore",
-            "Desc": "After Technique is used, at the start of the next battle, all allies are granted Invigoration for <b>#1[f]</b> turn(s).",
+            "Type": "비술",
+            "Tag": "회복",
+            "Desc": "비술 발동 후 다음 전투 시작 시 모든 아군에게 [생명] 효과를 부여한다. 지속 시간: <b>#1[f]</b>턴",
             "Params": [
                 [
                     2.0

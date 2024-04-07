@@ -7,7 +7,7 @@ var _avatarskill_ = {
             "MaxLevel": 9,
             "Type": "Basic ATK",
             "Tag": "Single Target",
-            "Desc": "Deals Ice DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Pela's ATK to a single target enemy.",
+            "Desc": "Deals Ice DMG equal to @<b>#1[p]</b># of Pela's ATK to a single target enemy.",
             "Params": [
                 [
                     0.5
@@ -54,7 +54,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Skill",
             "Tag": "Single Target",
-            "Desc": "Removes <b>#2[f]</b> <u>buff(s)</u> and deals Ice DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Pela's ATK to a single target enemy.",
+            "Desc": "Removes <b>#2[f]</b> <u>buff(s)</u> and deals Ice DMG equal to @<b>#1[p]</b># of Pela's ATK to a single target enemy.<br><br>@<b>Buff</b>#<br>Can buff combat ability for a period of time, which can be dispelled unless otherwise specified.",
             "Params": [
                 [
                     1.05,
@@ -134,7 +134,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Ultimate",
             "Tag": "AoE",
-            "Desc": "Deals Ice DMG equal to <color style='color:#f29e38;'><b>#4[p]</b></color> of Pela's ATK to all enemies, with a <b>#1[p]</b> <u>base chance</u> to inflict Exposed on all enemies.<br>When Exposed, enemies' DEF is reduced by <color style='color:#f29e38;'><b>#2[p]</b></color> for <b>#3[f]</b> turn(s).",
+            "Desc": "Deals Ice DMG equal to @<b>#4[p]</b># of Pela's ATK to all enemies, with a <b>#1[p]</b> <u>base chance</u> to inflict Exposed on all enemies.<br>When Exposed, enemies' DEF is reduced by @<b>#2[p]</b># for <b>#3[f]</b> turn(s).",
             "Params": [
                 [
                     1.0,
@@ -245,7 +245,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Talent",
             "Tag": "Support",
-            "Desc": "If the enemy is <u>debuffed</u> after Pela's attack, Pela will restore <color style='color:#f29e38;'><b>#1[f]</b></color> additional Energy. This effect can only be triggered 1 time per attack.",
+            "Desc": "If the enemy is <u>debuffed</u> after Pela's attack, Pela will restore @<b>#1[f]</b># additional Energy. This effect can only be triggered 1 time per attack.<br><br>@<b>Debuff</b>#<br>Debuffs are negative status effects that render units weaker. Unless otherwise specified, debuffs can be dispelled.",
             "Params": [
                 [
                     5.0

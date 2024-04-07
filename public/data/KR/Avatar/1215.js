@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "121501": {
         "Pre": {
-            "Name": "Oracle Brush",
+            "Name": "명참천필(冥讖天筆)",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Physical DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Hanya's ATK to a single enemy.",
+            "Type": "일반 공격",
+            "Tag": "단일 공격",
+            "Desc": "지정된 단일 적에게 한아 공격력 @<b>#1[p]</b>#만큼의 물리 속성 피해를 준다",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "121502": {
         "Pre": {
-            "Name": "Samsara, Locked",
+            "Name": "생멸속박",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Single Target",
-            "Desc": "Deals Physical DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Hanya's ATK to a single target enemy, then applies Burden to them.<br>For every 2 Basic ATKs, Skills, or Ultimates allies use on an enemy with Burden, allies will immediately recover 1 Skill Point. Burden is only active on the latest target it is applied to, and will be dispelled automatically after the Skill Point recovery effect has been triggered <b>#2[f]</b> times.",
+            "Type": "전투 스킬",
+            "Tag": "단일 공격",
+            "Desc": "지정된 단일 적에게 한아 공격력의 @<b>#1[p]</b>#만큼 물리 속성 피해를 주고, [부담] 상태에 빠트린다.<br>아군이 [부담] 상태의 적에게 일반 공격, 전투 스킬, 필살기를 2회 발동할 때마다 즉시 아군의 전투 스킬 포인트를 1pt 회복한다. [부담]은 가장 최근에 부여된 목표에게만 적용되고, 전투 스킬 포인트 회복 효과를 <b>#2[f]</b>회 발동하면 자동으로 해제된다",
             "Params": [
                 [
                     1.2,
@@ -130,11 +130,11 @@ var _avatarskill_ = {
     },
     "121503": {
         "Pre": {
-            "Name": "Ten-Lords' Decree, All Shall Obey",
+            "Name": "시왕의 칙령, 모두 복종하라",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "Enhance",
-            "Desc": "Increases the SPD of a target ally by <color style='color:#f29e38;'><b>#3[p]</b></color> of Hanya's SPD and increases the same target ally's ATK by <color style='color:#f29e38;'><b>#1[p]</b></color>, lasting for <b>#2[f]</b> turn(s).",
+            "Type": "필살기",
+            "Tag": "강화",
+            "Desc": "지정된 단일 아군의 속도를 한아 속도의 @<b>#3[p]</b>#만큼 증가시키고, 해당 목표의 공격력을 @<b>#1[p]</b># 증가시킨다. 지속 시간: <b>#2[f]</b>턴",
             "Params": [
                 [
                     0.36,
@@ -226,11 +226,11 @@ var _avatarskill_ = {
     },
     "121504": {
         "Pre": {
-            "Name": "Sanction",
+            "Name": "벌악",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "Support",
-            "Desc": "When an ally uses a Basic ATK, Skill, or Ultimate on an enemy inflicted with Burden, the DMG dealt increases by <color style='color:#f29e38;'><b>#1[p]</b></color>, lasting for <b>#2[f]</b> turn(s).",
+            "Type": "특성",
+            "Tag": "서포트",
+            "Desc": "아군이 [부담] 상태에 빠진 적에게 일반 공격, 전투 스킬, 필살기 발동 시, 가하는 피해가 @<b>#1[p]</b># 증가한다. 지속 시간: <b>#2[f]</b>턴",
             "Params": [
                 [
                     0.15,
@@ -305,11 +305,11 @@ var _avatarskill_ = {
     },
     "121506": {
         "Pre": {
-            "Name": "Attack",
+            "Name": "공격",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "적을 공격하며, 전투 진입 후 적에게 대응하는 속성의 강인성을 소모시킨다",
             "Params": [
                 []
             ],
@@ -326,11 +326,11 @@ var _avatarskill_ = {
     },
     "121507": {
         "Pre": {
-            "Name": "Netherworld Judgment",
+            "Name": "판명(判冥)",
             "MaxLevel": 1,
-            "Type": "Technique",
+            "Type": "비술",
             "Tag": "",
-            "Desc": "Immediately attacks the enemy. After entering battle, applies Burden equivalent to that applied by the Skill to a random enemy.",
+            "Desc": "적을 바로 공격하며, 전투 진입 후 랜덤 단일 적에게 전투 스킬 효과와 동일한 [부담]을 부여한다",
             "Params": [
                 []
             ],

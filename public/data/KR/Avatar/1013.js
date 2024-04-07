@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "101301": {
         "Pre": {
-            "Name": "What Are You Looking At?",
+            "Name": "보긴 뭘 봐",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Ice DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Herta's ATK to a single enemy.",
+            "Type": "일반 공격",
+            "Tag": "단일 공격",
+            "Desc": "지정된 단일 적에게 헤르타 공격력 @<b>#1[p]</b>#만큼의 얼음 속성 피해를 가한다",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "101302": {
         "Pre": {
-            "Name": "One-Time Offer",
+            "Name": "일회성 거래",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "AoE",
-            "Desc": "Deals Ice DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Herta's ATK to all enemies. If the enemy's HP percentage is <b>#2[p]</b> or higher, DMG dealt to this target increases by <b>#3[p]</b>.",
+            "Type": "전투 스킬",
+            "Tag": "범위 공격",
+            "Desc": "모든 적에게 헤르타 공격력 @<b>#1[p]</b>#만큼의 얼음 속성 피해를 준다. 해당 적의 현재 HP 백분율이 <b>#2[p]</b> 이상이면 해당 적에게 가하는 피해가 <b>#3[p]</b> 증가한다",
             "Params": [
                 [
                     0.5,
@@ -145,11 +145,11 @@ var _avatarskill_ = {
     },
     "101303": {
         "Pre": {
-            "Name": "It's Magic, I Added Some Magic",
+            "Name": "마법이야, 내가 마법을 추가했어",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "AoE",
-            "Desc": "Deals Ice DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Herta's ATK to all enemies.",
+            "Type": "필살기",
+            "Tag": "범위 공격",
+            "Desc": "모든 적에게 헤르타 공격력 @<b>#1[p]</b>#만큼의 얼음 속성 피해를 가한다",
             "Params": [
                 [
                     1.2
@@ -211,11 +211,11 @@ var _avatarskill_ = {
     },
     "101304": {
         "Pre": {
-            "Name": "Fine, I'll Do It Myself",
+            "Name": "그냥 내가 할게",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "AoE",
-            "Desc": "When an ally's attack causes an enemy's HP percentage to fall to <b>#1[p]</b> or lower, Herta will launch a <u>follow-up attack</u>, dealing Ice DMG equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of Herta's ATK to all enemies.",
+            "Type": "특성",
+            "Tag": "범위 공격",
+            "Desc": "임의의 아군 공격으로 적의 현재 HP 백분율이 <b>#1[p]</b> 이하일 시, 헤르타는 <u>추가 공격</u>을 발동하여 모든 적에게 헤르타 공격력 @<b>#2[p]</b>#만큼의 얼음 속성 피해를 준다<br><br>@<b>추가 공격</b>#<br>조건을 만족하면 자동으로 발동되는 효과. 목표에게 추가로 공격을 1회 발동한다",
             "Params": [
                 [
                     0.5,
@@ -290,11 +290,11 @@ var _avatarskill_ = {
     },
     "101306": {
         "Pre": {
-            "Name": "Attack",
+            "Name": "공격",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "적을 공격하며, 전투 진입 후 적에게 대응하는 속성의 강인성을 소모시킨다",
             "Params": [
                 []
             ],
@@ -311,11 +311,11 @@ var _avatarskill_ = {
     },
     "101307": {
         "Pre": {
-            "Name": "It Can Still Be Optimized",
+            "Name": "최적화가 필요해",
             "MaxLevel": 1,
-            "Type": "Technique",
-            "Tag": "Enhance",
-            "Desc": "After using her Technique, Herta's ATK increases by <b>#1[p]</b> for <b>#2[f]</b> turn(s) at the beginning of the next battle.",
+            "Type": "비술",
+            "Tag": "강화",
+            "Desc": "비술 발동 후 다음 전투 시작 시 헤르타의 공격력이 <b>#1[p]</b> 증가한다. 지속 시간: <b>#2[f]</b>턴",
             "Params": [
                 [
                     0.4,

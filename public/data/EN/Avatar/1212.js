@@ -7,7 +7,7 @@ var _avatarskill_ = {
             "MaxLevel": 9,
             "Type": "Basic ATK",
             "Tag": "Single Target",
-            "Desc": "Deals Ice DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Jingliu's ATK to a single enemy.",
+            "Desc": "Deals Ice DMG equal to @<b>#1[p]</b># of Jingliu's ATK to a single enemy.",
             "Params": [
                 [
                     0.5
@@ -54,7 +54,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Skill",
             "Tag": "Blast",
-            "Desc": "Deals Ice DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Jingliu's ATK to a single enemy, and deals Ice DMG equal to <color style='color:#f29e38;'><b>#3[p]</b></color> of Jingliu's ATK to adjacent enemies. Consumes <b>#2[f]</b> stack(s) of Syzygy. Using this ability does not consume Skill Points.",
+            "Desc": "Deals Ice DMG equal to @<b>#1[p]</b># of Jingliu's ATK to a single enemy, and deals Ice DMG equal to @<b>#3[p]</b># of Jingliu's ATK to adjacent enemies. Consumes <b>#2[f]</b> stack(s) of Syzygy. Using this ability does not consume Skill Points.",
             "Params": [
                 [
                     1.25,
@@ -149,7 +149,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Skill",
             "Tag": "Single Target",
-            "Desc": "Deals Ice DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Jingliu's ATK to a single enemy and obtains <b>#2[f]</b> stack(s) of Syzygy.",
+            "Desc": "Deals Ice DMG equal to @<b>#1[p]</b># of Jingliu's ATK to a single enemy and obtains <b>#2[f]</b> stack(s) of Syzygy.",
             "Params": [
                 [
                     1.0,
@@ -229,7 +229,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Ultimate",
             "Tag": "Blast",
-            "Desc": "Deals Ice DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Jingliu's ATK to a single enemy, and deals Ice DMG equal to <color style='color:#f29e38;'><b>#3[p]</b></color> of Jingliu's ATK to any adjacent enemies. Gains <b>#2[f]</b> stack(s) of Syzygy after attack ends.<br>Hidden Stat: #4[f]",
+            "Desc": "Deals Ice DMG equal to @<b>#1[p]</b># of Jingliu's ATK to a single enemy, and deals Ice DMG equal to @<b>#3[p]</b># of Jingliu's ATK to any adjacent enemies. Gains <b>#2[f]</b> stack(s) of Syzygy after attack ends.<br>Hidden Stat: #4[f]",
             "Params": [
                 [
                     1.8,
@@ -340,7 +340,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Talent",
             "Tag": "Enhance",
-            "Desc": "When Jingliu has <b>#5[f]</b> stack(s) of Syzygy, she enters the Spectral Transmigration state with her Action Advanced by <b>#6[p]</b> and her CRIT Rate increases by <color style='color:#f29e38;'><b>#7[p]</b></color>. Then, Jingliu's Skill \"Transcendent Flash\" is enhanced to \"Moon On Glacial River,\" and only this enhanced Skill is available for use in battle. When Jingliu uses an attack in the Spectral Transmigration state, she consumes HP from all other allies equal to <b>#2[p]</b> of their respective Max HP (this cannot reduce allies' HP to lower than 1). Jingliu's ATK increases by <b>#3[p]</b> of the total HP consumed from all allies in this attack, capped at <color style='color:#f29e38;'><b>#4[p]</b></color> of her base ATK, lasting until the current attack ends. Jingliu cannot enter the Spectral Transmigration state again until the current Spectral Transmigration state ends. Syzygy can stack up to 3 times. When Syzygy stacks become 0, Jingliu will exit the Spectral Transmigration state.<br>Hidden Stat: #1[f]",
+            "Desc": "When Jingliu has <b>#5[f]</b> stack(s) of Syzygy, she enters the Spectral Transmigration state with her Action Advanced by <b>#6[p]</b> and her CRIT Rate increases by @<b>#7[p]</b>#. Then, Jingliu's Skill \"Transcendent Flash\" is enhanced to \"Moon On Glacial River,\" and only this enhanced Skill is available for use in battle. When Jingliu uses an attack in the Spectral Transmigration state, she consumes HP from all other allies equal to <b>#2[p]</b> of their respective Max HP (this cannot reduce allies' HP to lower than 1). Jingliu's ATK increases by <b>#3[p]</b> of the total HP consumed from all allies in this attack, capped at @<b>#4[p]</b># of her base ATK, lasting until the current attack ends. Jingliu cannot enter the Spectral Transmigration state again until the current Spectral Transmigration state ends. Syzygy can stack up to 3 times. When Syzygy stacks become 0, Jingliu will exit the Spectral Transmigration state.<br>Hidden Stat: #1[f]",
             "Params": [
                 [
                     0.3,
@@ -515,7 +515,7 @@ var _avatarskill_ = {
             "MaxLevel": 1,
             "Type": "Technique",
             "Tag": "Impair",
-            "Desc": "After using this Technique, creates a dimension around Jingliu that lasts for <b>#3[f]</b> seconds, and all enemies in this dimension will become Frozen. After entering combat with enemies in the dimension, Jingliu immediately regenerates <b>#6[f]</b> Energy and obtains <b>#1[f]</b> stack(s) of Syzygy, with a <b>#2[p]</b> <u>base chance</u> of Freezing enemy targets for <b>#4[f]</b> turn(s). While Frozen, enemy targets cannot take action, and receive Ice <u>Additional DMG</u> equal to <b>#5[p]</b> of Jingliu's ATK at the start of every turn. Only 1 dimension created by allies can exist at the same time.",
+            "Desc": "After using this Technique, creates a dimension around Jingliu that lasts for <b>#3[f]</b> seconds, and all enemies in this dimension will become Frozen. After entering combat with enemies in the dimension, Jingliu immediately regenerates <b>#6[f]</b> Energy and obtains <b>#1[f]</b> stack(s) of Syzygy, with a <b>#2[p]</b> <u>base chance</u> of Freezing enemy targets for <b>#4[f]</b> turn(s). While Frozen, enemy targets cannot take action, and receive Ice <u>Additional DMG</u> equal to <b>#5[p]</b> of Jingliu's ATK at the start of every turn. Only 1 dimension created by allies can exist at the same time.<br><br>@<b>Additional DMG</b>#<br>Causes the target being hit to take extra DMG, which is not considered an attack.",
             "Params": [
                 [
                     1.0,

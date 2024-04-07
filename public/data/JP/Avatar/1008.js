@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "100801": {
         "Pre": {
-            "Name": "Lightning Rush",
+            "Name": "疾行する雷の如し",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Lightning DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Arlan's ATK to a single enemy.",
+            "Type": "通常攻撃",
+            "Tag": "単体攻撃",
+            "Desc": "指定した敵単体にアーランの攻撃力@ <b>#1[p]</b> #分の雷属性ダメージを与える。",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "100802": {
         "Pre": {
-            "Name": "Shackle Breaker",
+            "Name": "禁錮解除",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Single Target",
-            "Desc": "Consumes Arlan's HP equal to <b>#1[p]</b> of his Max HP to deal Lightning DMG equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of Arlan's ATK to a single enemy. If Arlan does not have sufficient HP, his HP will be reduced to 1 after using his Skill.",
+            "Type": "戦闘スキル",
+            "Tag": "単体攻撃",
+            "Desc": "アーランのHPを最大HP <b>#1[p]</b> 分消費して、指定した敵単体にアーランの攻撃力@ <b>#2[p]</b> #分の雷属性ダメージを与える。残りHPが足りない場合、戦闘スキルを発動する時、アーランの残りHPが1になる。",
             "Params": [
                 [
                     0.15,
@@ -130,11 +130,11 @@ var _avatarskill_ = {
     },
     "100803": {
         "Pre": {
-            "Name": "Frenzied Punishment",
+            "Name": "狂者の制裁",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "Blast",
-            "Desc": "Deals Lightning DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Arlan's ATK to a single enemy and Lightning DMG equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of Arlan's ATK to enemies adjacent to it.",
+            "Type": "必殺技",
+            "Tag": "拡散攻撃",
+            "Desc": "指定した敵単体にアーランの攻撃力@ <b>#1[p]</b> #分の雷属性ダメージを与え、隣接する敵にアーランの攻撃力@ <b>#2[p]</b> #分の雷属性ダメージを与える。",
             "Params": [
                 [
                     1.92,
@@ -211,11 +211,11 @@ var _avatarskill_ = {
     },
     "100804": {
         "Pre": {
-            "Name": "Pain and Anger",
+            "Name": "痛みと怒りの極み",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "Enhance",
-            "Desc": "Increases Arlan's DMG for every percent of HP below his Max HP, up to a max of <color style='color:#f29e38;'><b>#1[p]</b></color> more DMG.",
+            "Type": "天賦",
+            "Tag": "強化",
+            "Desc": "アーランの失ったHPの割合に応じて与ダメージアップ、最大でアーランの与ダメージ+@ <b>#1[p]</b> #",
             "Params": [
                 [
                     0.36
@@ -275,11 +275,11 @@ var _avatarskill_ = {
     },
     "100806": {
         "Pre": {
-            "Name": "Attack",
+            "Name": "攻撃",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "敵を攻撃。戦闘に入った後、敵の対応する属性の靭性を削る。",
             "Params": [
                 []
             ],
@@ -296,11 +296,11 @@ var _avatarskill_ = {
     },
     "100807": {
         "Pre": {
-            "Name": "Swift Harvest",
+            "Name": "特急ハーベスト",
             "MaxLevel": 1,
-            "Type": "Technique",
+            "Type": "秘技",
             "Tag": "",
-            "Desc": "Immediately attacks the enemy. After entering battle, deals Lightning DMG equal to <b>#1[p]</b> of Arlan's ATK to all enemies.",
+            "Desc": "敵を攻撃。戦闘に入った後、敵全体にアーランの攻撃力 <b>#1[p]</b> 分の雷属性ダメージを与える。",
             "Params": [
                 [
                     0.8

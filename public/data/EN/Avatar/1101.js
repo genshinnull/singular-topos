@@ -7,7 +7,7 @@ var _avatarskill_ = {
             "MaxLevel": 9,
             "Type": "Basic ATK",
             "Tag": "Single Target",
-            "Desc": "Deals Wind DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Bronya's ATK to a single enemy.",
+            "Desc": "Deals Wind DMG equal to @<b>#1[p]</b># of Bronya's ATK to a single enemy.",
             "Params": [
                 [
                     0.5
@@ -54,7 +54,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Skill",
             "Tag": "Support",
-            "Desc": "Dispels a <u>debuff</u> from a single ally, allows them to immediately take action, and increases their DMG by <color style='color:#f29e38;'><b>#1[p]</b></color> for <b>#3[f]</b> turn(s).<br>When this Skill is used on Bronya herself, she cannot immediately take action again.<br>Hidden Stat: #2[f]<br>Hidden Stat: #4[f]",
+            "Desc": "Dispels a <u>debuff</u> from a single ally, allows them to immediately take action, and increases their DMG by @<b>#1[p]</b># for <b>#3[f]</b> turn(s).<br>When this Skill is used on Bronya herself, she cannot immediately take action again.<br>Hidden Stat: #2[f]<br>Hidden Stat: #4[f]<br><br>@<b>Debuff</b>#<br>Debuffs are negative status effects that render units weaker. Unless otherwise specified, debuffs can be dispelled.",
             "Params": [
                 [
                     0.33,
@@ -164,7 +164,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Ultimate",
             "Tag": "Support",
-            "Desc": "Increases the ATK of all allies by <color style='color:#f29e38;'><b>#1[p]</b></color>, and increases their CRIT DMG equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of Bronya's CRIT DMG plus <color style='color:#f29e38;'><b>#3[p]</b></color> for <b>#4[f]</b> turn(s).",
+            "Desc": "Increases the ATK of all allies by @<b>#1[p]</b>#, and increases their CRIT DMG equal to @<b>#2[p]</b># of Bronya's CRIT DMG plus @<b>#3[p]</b># for <b>#4[f]</b> turn(s).",
             "Params": [
                 [
                     0.33,
@@ -275,7 +275,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Talent",
             "Tag": "Enhance",
-            "Desc": "After using her Basic ATK, Bronya's next action will be <u>Advanced Forward</u> by <color style='color:#f29e38;'><b>#1[p]</b></color>.",
+            "Desc": "After using her Basic ATK, Bronya's next action will be <u>Advanced Forward</u> by @<b>#1[p]</b>#.<br><br>@<b>Action advanced</b>#<br>Reduces the target's waiting interval before the next action.",
             "Params": [
                 [
                     0.15

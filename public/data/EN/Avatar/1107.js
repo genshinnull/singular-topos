@@ -7,7 +7,7 @@ var _avatarskill_ = {
             "MaxLevel": 9,
             "Type": "Basic ATK",
             "Tag": "Single Target",
-            "Desc": "Deals Physical DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Clara's ATK to a single enemy.",
+            "Desc": "Deals Physical DMG equal to @<b>#1[p]</b># of Clara's ATK to a single enemy.",
             "Params": [
                 [
                     0.5
@@ -54,7 +54,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Skill",
             "Tag": "AoE",
-            "Desc": "Deals Physical DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Clara's ATK to all enemies, and additionally deals Physical DMG equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of Clara's ATK to enemies marked by Svarog with a Mark of Counter.<br>All Marks of Counter will be removed after this Skill is used.",
+            "Desc": "Deals Physical DMG equal to @<b>#1[p]</b># of Clara's ATK to all enemies, and additionally deals Physical DMG equal to @<b>#2[p]</b># of Clara's ATK to enemies marked by Svarog with a Mark of Counter.<br>All Marks of Counter will be removed after this Skill is used.",
             "Params": [
                 [
                     0.6,
@@ -134,7 +134,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Ultimate",
             "Tag": "Enhance",
-            "Desc": "After Clara uses Ultimate, DMG dealt to her is reduced by an extra <color style='color:#f29e38;'><b>#4[p]</b></color>, and she has greatly increased chances of being attacked by enemies for <b>#3[f]</b> turn(s).<br>In addition, Svarog's <u>Counter</u> is enhanced. When an ally is attacked, Svarog immediately launches a <u>Counter</u>, and its DMG multiplier against the enemy increases by <color style='color:#f29e38;'><b>#2[p]</b></color>. Enemies adjacent to it take <b>50%</b> of the DMG dealt to the target enemy. Enhanced <u>Counter(s)</u> can take effect <b>#5[f]</b> time(s).<br>Hidden Stat: #1[f]",
+            "Desc": "After Clara uses Ultimate, DMG dealt to her is reduced by an extra @<b>#4[p]</b>#, and she has greatly increased chances of being attacked by enemies for <b>#3[f]</b> turn(s).<br>In addition, Svarog's <u>Counter</u> is enhanced. When an ally is attacked, Svarog immediately launches a <u>Counter</u>, and its DMG multiplier against the enemy increases by @<b>#2[p]</b>#. Enemies adjacent to it take <b>50%</b> of the DMG dealt to the target enemy. Enhanced <u>Counter(s)</u> can take effect <b>#5[f]</b> time(s).<br>Hidden Stat: #1[f]<br><br>@<b>Counter</b>#<br>An effect that automatically triggers when the target is attacked, which unleashes an extra attack on the attacker.<br>Counter is also considered a follow-up attack.",
             "Params": [
                 [
                     5.0,
@@ -260,7 +260,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Talent",
             "Tag": "Single Target",
-            "Desc": "Under the protection of Svarog, DMG taken by Clara when hit by enemy attacks is reduced by <b>#3[p]</b>. Svarog will mark enemies who attack Clara with his Mark of Counter and retaliate with a <u>Counter</u>, dealing Physical DMG equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of Clara's ATK.<br>Hidden Stat: #1[f]",
+            "Desc": "Under the protection of Svarog, DMG taken by Clara when hit by enemy attacks is reduced by <b>#3[p]</b>. Svarog will mark enemies who attack Clara with his Mark of Counter and retaliate with a <u>Counter</u>, dealing Physical DMG equal to @<b>#2[p]</b># of Clara's ATK.<br>Hidden Stat: #1[f]",
             "Params": [
                 [
                     1.0,

@@ -2413,7 +2413,7 @@ $(function () {
 
     function param(text, params) {
         var PP = text.replaceAll("#1[f]", params[0]).replaceAll("#2[f]", params[1]).replaceAll("#3[f]", params[2]).replaceAll("#4[f]", params[3]).replaceAll("#5[f]", params[4]).replaceAll("#6[f]", params[5]).replaceAll("#7[f]", params[6]).replaceAll("#8[f]", params[7]).replaceAll("#9[f]", params[8]).replaceAll("#10[f]", params[9]).replaceAll("#11[f]", params[10]).replaceAll("#12[f]", params[11]).replaceAll("#1[p]", rn(params[0] * 100) + "%").replaceAll("#2[p]", rn(params[1] * 100) + "%").replaceAll("#3[p]", rn(params[2] * 100) + "%").replaceAll("#4[p]", rn(params[3] * 100) + "%").replaceAll("#5[p]", rn(params[4] * 100) + "%").replaceAll("#6[p]", rn(params[5] * 100) + "%").replaceAll("#7[p]", rn(params[6] * 100) + "%").replaceAll("#8[p]", rn(params[7] * 100) + "%").replaceAll("#9[p]", rn(params[8] * 100) + "%").replaceAll("#10[p]", rn(params[9] * 100) + "%").replaceAll("#11[p]", rn(params[10] * 100) + "%").replaceAll("#12[p]", rn(params[11] * 100) + "%")
-        return PP
+        return PP.replaceAll("@", "<color style='color:#f29e38;'>").replaceAll("#", "</color>")
     }
 
     function rn(n) {

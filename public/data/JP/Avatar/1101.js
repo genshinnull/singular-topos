@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "110101": {
         "Pre": {
-            "Name": "Windrider Bullet",
+            "Name": "疾風の弾丸",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Wind DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Bronya's ATK to a single enemy.",
+            "Type": "通常攻撃",
+            "Tag": "単体攻撃",
+            "Desc": "指定した敵単体にブローニャの攻撃力@ <b>#1[p]</b> #分の風属性ダメージを与える。",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "110102": {
         "Pre": {
-            "Name": "Combat Redeployment",
+            "Name": "作戦再展開",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Support",
-            "Desc": "Dispels a <u>debuff</u> from a single ally, allows them to immediately take action, and increases their DMG by <color style='color:#f29e38;'><b>#1[p]</b></color> for <b>#3[f]</b> turn(s).<br>When this Skill is used on Bronya herself, she cannot immediately take action again.<br>Hidden Stat: #2[f]<br>Hidden Stat: #4[f]",
+            "Type": "戦闘スキル",
+            "Tag": "サポート",
+            "Desc": "指定した味方単体の<u>デバフ</u>を1つ解除し、その味方を即座に行動させ、与ダメージ+@ <b>#1[p]</b> #、 <b>#3[f]</b> ターン継続。<br>自身に対してこのスキルを発動した時、即時行動の効果は発動しない。<br><br>@<b>デバフ</b>#<br>戦闘に不利な効果をもたらす持続状態。特殊な説明がない限り解除可能。",
             "Params": [
                 [
                     0.33,
@@ -160,11 +160,11 @@ var _avatarskill_ = {
     },
     "110103": {
         "Pre": {
-            "Name": "The Belobog March",
+            "Name": "ベロブルグ行進曲",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "Support",
-            "Desc": "Increases the ATK of all allies by <color style='color:#f29e38;'><b>#1[p]</b></color>, and increases their CRIT DMG equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of Bronya's CRIT DMG plus <color style='color:#f29e38;'><b>#3[p]</b></color> for <b>#4[f]</b> turn(s).",
+            "Type": "必殺技",
+            "Tag": "サポート",
+            "Desc": "味方全体の攻撃力+@ <b>#1[p]</b> #、会心ダメージがブローニャの会心ダメージの@ <b>#2[p]</b> #+@ <b>#3[p]</b> #アップする、 <b>#4[f]</b> ターン継続。",
             "Params": [
                 [
                     0.33,
@@ -271,11 +271,11 @@ var _avatarskill_ = {
     },
     "110104": {
         "Pre": {
-            "Name": "Leading the Way",
+            "Name": "先人一歩",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "Enhance",
-            "Desc": "After using her Basic ATK, Bronya's next action will be <u>Advanced Forward</u> by <color style='color:#f29e38;'><b>#1[p]</b></color>.",
+            "Type": "天賦",
+            "Tag": "強化",
+            "Desc": "通常攻撃を行った後、ブローニャの<u>行動順</u>が@ <b>#1[p]</b> #<u>早まる</u>。<br><br>@<b>行動前倒し</b>#<br>対象の次の行動までの間隔が短くなる。",
             "Params": [
                 [
                     0.15
@@ -335,11 +335,11 @@ var _avatarskill_ = {
     },
     "110106": {
         "Pre": {
-            "Name": "Attack",
+            "Name": "攻撃",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "敵を攻撃。戦闘に入った後、敵の対応する属性の靭性を削る。",
             "Params": [
                 []
             ],
@@ -356,11 +356,11 @@ var _avatarskill_ = {
     },
     "110107": {
         "Pre": {
-            "Name": "Banner of Command",
+            "Name": "旗の下で",
             "MaxLevel": 1,
-            "Type": "Technique",
-            "Tag": "Support",
-            "Desc": "After using Bronya's Technique, at the start of the next battle, all allies' ATK increases by <b>#1[p]</b> for <b>#2[f]</b> turn(s).",
+            "Type": "秘技",
+            "Tag": "サポート",
+            "Desc": "秘技を使用した後、次の戦闘開始時、味方全体の攻撃力+ <b>#1[p]</b> 、 <b>#2[f]</b> ターン継続。",
             "Params": [
                 [
                     0.15,

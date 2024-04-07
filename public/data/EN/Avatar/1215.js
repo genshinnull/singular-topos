@@ -7,7 +7,7 @@ var _avatarskill_ = {
             "MaxLevel": 9,
             "Type": "Basic ATK",
             "Tag": "Single Target",
-            "Desc": "Deals Physical DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Hanya's ATK to a single enemy.",
+            "Desc": "Deals Physical DMG equal to @<b>#1[p]</b># of Hanya's ATK to a single enemy.",
             "Params": [
                 [
                     0.5
@@ -54,7 +54,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Skill",
             "Tag": "Single Target",
-            "Desc": "Deals Physical DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Hanya's ATK to a single target enemy, then applies Burden to them.<br>For every 2 Basic ATKs, Skills, or Ultimates allies use on an enemy with Burden, allies will immediately recover 1 Skill Point. Burden is only active on the latest target it is applied to, and will be dispelled automatically after the Skill Point recovery effect has been triggered <b>#2[f]</b> times.",
+            "Desc": "Deals Physical DMG equal to @<b>#1[p]</b># of Hanya's ATK to a single target enemy, then applies Burden to them.<br>For every 2 Basic ATKs, Skills, or Ultimates allies use on an enemy with Burden, allies will immediately recover 1 Skill Point. Burden is only active on the latest target it is applied to, and will be dispelled automatically after the Skill Point recovery effect has been triggered <b>#2[f]</b> times.",
             "Params": [
                 [
                     1.2,
@@ -134,7 +134,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Ultimate",
             "Tag": "Enhance",
-            "Desc": "Increases the SPD of a target ally by <color style='color:#f29e38;'><b>#3[p]</b></color> of Hanya's SPD and increases the same target ally's ATK by <color style='color:#f29e38;'><b>#1[p]</b></color>, lasting for <b>#2[f]</b> turn(s).",
+            "Desc": "Increases the SPD of a target ally by @<b>#3[p]</b># of Hanya's SPD and increases the same target ally's ATK by @<b>#1[p]</b>#, lasting for <b>#2[f]</b> turn(s).",
             "Params": [
                 [
                     0.36,
@@ -230,7 +230,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Talent",
             "Tag": "Support",
-            "Desc": "When an ally uses a Basic ATK, Skill, or Ultimate on an enemy inflicted with Burden, the DMG dealt increases by <color style='color:#f29e38;'><b>#1[p]</b></color>, lasting for <b>#2[f]</b> turn(s).",
+            "Desc": "When an ally uses a Basic ATK, Skill, or Ultimate on an enemy inflicted with Burden, the DMG dealt increases by @<b>#1[p]</b>#, lasting for <b>#2[f]</b> turn(s).",
             "Params": [
                 [
                     0.15,

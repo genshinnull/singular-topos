@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "110801": {
         "Pre": {
-            "Name": "Dazzling Blades",
+            "Name": "화려한 도흔",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Wind DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Sampo's ATK to a single enemy.",
+            "Type": "일반 공격",
+            "Tag": "단일 공격",
+            "Desc": "지정된 단일 적에게 삼포 공격력 @<b>#1[p]</b>#만큼의 바람 속성 피해를 준다",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "110802": {
         "Pre": {
-            "Name": "Ricochet Love",
+            "Name": "변덕스러운 사랑",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Bounce",
-            "Desc": "Deals Wind DMG equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of Sampo's ATK to a single enemy, and further deals DMG for <b>#1[f]</b> extra time(s), with each time dealing Wind DMG equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of Sampo's ATK to a random enemy.",
+            "Type": "전투 스킬",
+            "Tag": "바운스",
+            "Desc": "지정된 단일 적에게 삼포 공격력 @<b>#2[p]</b>#만큼의 바람 속성 피해를 주고, 추가로 <b>#1[f]</b>회 피해를 가한다. 피해마다 임의의 단일 적에게 삼포 공격력 @<b>#2[p]</b>#만큼의 바람 속성 피해를 가한다",
             "Params": [
                 [
                     4.0,
@@ -130,11 +130,11 @@ var _avatarskill_ = {
     },
     "110803": {
         "Pre": {
-            "Name": "Surprise Present",
+            "Name": "서프라이즈 선물 상자",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "AoE",
-            "Desc": "Deals Wind DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Sampo's ATK to all enemies, with a <b>#4[p]</b> <u>base chance</u> to increase the targets' DoT taken by <color style='color:#f29e38;'><b>#2[p]</b></color> for <b>#3[f]</b> turn(s).",
+            "Type": "필살기",
+            "Tag": "범위 공격",
+            "Desc": "모든 적에게 삼포 공격력 @<b>#1[p]</b>#만큼의 바람 속성 피해를 주고, <b>#4[p]</b>의 <u>기본 확률</u>로 피격된 적이 받는 지속 피해가 @<b>#2[p]</b># 증가한다. 지속 시간: <b>#3[f]</b>턴",
             "Params": [
                 [
                     0.96,
@@ -241,11 +241,11 @@ var _avatarskill_ = {
     },
     "110804": {
         "Pre": {
-            "Name": "Windtorn Dagger",
+            "Name": "바람을 찢는 비수",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "Enhance",
-            "Desc": "Sampo's attacks have a <b>#1[p]</b> <u>base chance</u> to inflict Wind Shear for <b>#3[f]</b> turn(s).<br>Enemies inflicted with Wind Shear will take Wind DoT equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of Sampo's ATK at the beginning of each turn. Wind Shear can stack up to <b>#4[f]</b> time(s).",
+            "Type": "특성",
+            "Tag": "강화",
+            "Desc": "삼포는 적 공격 후 <b>#1[p]</b>의 <u>기본 확률</u>로 적을 풍화 상태에 빠트린다. 지속 시간: <b>#3[f]</b>턴.<br>풍화 상태의 적은 새로운 턴이 시작될 때마다 삼포 공격력 @<b>#2[p]</b>#만큼의 바람 속성 지속 피해를 받는다. 풍화 상태 최대 중첩수: <b>#4[f]</b>스택",
             "Params": [
                 [
                     0.65,
@@ -350,11 +350,11 @@ var _avatarskill_ = {
     },
     "110806": {
         "Pre": {
-            "Name": "Attack",
+            "Name": "공격",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "적을 공격하며, 전투 진입 후 적에게 대응하는 속성의 강인성을 소모시킨다",
             "Params": [
                 []
             ],
@@ -371,11 +371,11 @@ var _avatarskill_ = {
     },
     "110807": {
         "Pre": {
-            "Name": "Shining Bright",
+            "Name": "네가 가장 빛나",
             "MaxLevel": 1,
-            "Type": "Technique",
-            "Tag": "Impair",
-            "Desc": "After Sampo uses his Technique, enemies in a set area are inflicted with Blind for <b>#1[f]</b> second(s). Blinded enemies cannot detect your team.<br>When initiating combat against a Blinded enemy, there is a <b>#2[p]</b> <u>fixed chance</u> to delay all enemies' action by <b>#3[p]</b>.",
+            "Type": "비술",
+            "Tag": "방해",
+            "Desc": "비술 사용 후 일정 영역 내의 적을 <b>#1[f]</b>초 동안 실명 상태에 빠트린다. 실명 상태에 진입한 적은 아군을 발견할 수 없다.<br>실명 상태의 적을 선공하여 전투 진입 시 <b>#2[p]</b>의 <u>고정 확률</u>로 각 단일 적의 행동 게이지가 <b>#3[p]</b> 감소한다",
             "Params": [
                 [
                     10.0,

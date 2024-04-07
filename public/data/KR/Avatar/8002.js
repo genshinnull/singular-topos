@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "800201": {
         "Pre": {
-            "Name": "Farewell Hit",
+            "Name": "끝내기 안타",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Physical DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of the Trailblazer's ATK to a single enemy.",
+            "Type": "일반 공격",
+            "Tag": "단일 공격",
+            "Desc": "지정된 단일 적에게 개척자 공격력 @<b>#1[p]</b>#만큼의 물리 속성 피해를 준다",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "800202": {
         "Pre": {
-            "Name": "RIP Home Run",
+            "Name": "안식 홈런",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Blast",
-            "Desc": "Deals Physical DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of the Trailblazer's ATK to a single enemy and enemies adjacent to it.",
+            "Type": "전투 스킬",
+            "Tag": "확산",
+            "Desc": "지정된 단일 적과 인접한 목표에게 개척자 공격력 @<b>#1[p]</b>#만큼의 물리 속성 피해를 준다",
             "Params": [
                 [
                     0.625
@@ -115,11 +115,11 @@ var _avatarskill_ = {
     },
     "800203": {
         "Pre": {
-            "Name": "Stardust Ace",
+            "Name": "스타더스트의 에이스",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "Enhance",
-            "Desc": "Choose between two attack modes to deliver a full strike.<br>Blowout: Farewell Hit deals Physical DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of the Trailblazer's ATK to a single enemy.<br>Blowout: RIP Home Run deals Physical DMG equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of the Trailblazer's ATK to a single enemy, and Physical DMG equal to <color style='color:#f29e38;'><b>#3[p]</b></color> of the Trailblazer's ATK to enemies adjacent to it.",
+            "Type": "필살기",
+            "Tag": "강화",
+            "Desc": "두 가지 모드 중 하나를 선택해 전력의 일격을 가한다.<br>[압승•끝내기 안타]: 지정된 단일 적에게 개척자 공격력 @<b>#1[p]</b>#만큼의 물리 속성 피해를 준다.<br>[압승•안식 홈런]: 지정된 단일 적에게 개척자 공격력 @<b>#2[p]</b>#만큼의 물리 속성 피해를 주고, 인접한 목표에게도 개척자 공격력 @<b>#3[p]</b>#만큼의 물리 속성 피해를 준다",
             "Params": [
                 [
                     3.0,
@@ -211,11 +211,11 @@ var _avatarskill_ = {
     },
     "800204": {
         "Pre": {
-            "Name": "Perfect Pickoff",
+            "Name": "도루 견제",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "Enhance",
-            "Desc": "Each time after this character inflicts Weakness Break on an enemy, ATK increases by <color style='color:#f29e38;'><b>#1[p]</b></color>. This effect stacks up to <b>#2[f]</b> time(s).",
+            "Type": "특성",
+            "Tag": "강화",
+            "Desc": "적의 약점을 격파할 때마다 개척자의 공격력이 @<b>#1[p]</b># 증가한다. 해당 효과 최대 중첩수: <b>#2[f]</b>스택",
             "Params": [
                 [
                     0.1,
@@ -290,11 +290,11 @@ var _avatarskill_ = {
     },
     "800206": {
         "Pre": {
-            "Name": "Attack",
+            "Name": "공격",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "적을 공격하며, 전투 진입 후 적에게 대응하는 속성의 강인성을 소모시킨다",
             "Params": [
                 []
             ],
@@ -311,11 +311,11 @@ var _avatarskill_ = {
     },
     "800207": {
         "Pre": {
-            "Name": "Immortal Third Strike",
+            "Name": "불멸의 삼진",
             "MaxLevel": 1,
-            "Type": "Technique",
-            "Tag": "Restore",
-            "Desc": "Immediately heals all allies for <b>#1[p]</b> of their respective Max HP after using this Technique.",
+            "Type": "비술",
+            "Tag": "회복",
+            "Desc": "비술 발동 후 즉시 모든 아군은 자신의 HP 최대치 <b>#1[p]</b>만큼의 HP를 회복한다",
             "Params": [
                 [
                     0.15
@@ -334,11 +334,11 @@ var _avatarskill_ = {
     },
     "800208": {
         "Pre": {
-            "Name": "Blowout: Farewell Hit",
+            "Name": "압승•끝내기 안타",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "Single Target",
-            "Desc": "Deals Physical DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of the Trailblazer's ATK to a single enemy.",
+            "Type": "필살기",
+            "Tag": "단일 공격",
+            "Desc": "지정된 단일 적에게 개척자 공격력 @<b>#1[p]</b>#만큼의 물리 속성 피해를 준다",
             "Params": [
                 [
                     3.0
@@ -400,11 +400,11 @@ var _avatarskill_ = {
     },
     "800209": {
         "Pre": {
-            "Name": "Blowout: RIP Home Run",
+            "Name": "압승•안식 홈런",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "Blast",
-            "Desc": "Deals Physical DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Trailblazer's ATK to a single enemy and Physical DMG equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of Trailblazer's ATK to enemies adjacent to it.",
+            "Type": "필살기",
+            "Tag": "확산",
+            "Desc": "지정된 단일 적에게 개척자 공격력 @<b>#1[p]</b>#만큼의 물리 속성 피해를 주며, 인접한 목표에게 개척자 공격력 @<b>#2[p]</b>#만큼의 물리 속성 피해를 준다",
             "Params": [
                 [
                     1.8,

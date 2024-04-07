@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "110601": {
         "Pre": {
-            "Name": "Frost Shot",
+            "Name": "빙점 사격",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Ice DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Pela's ATK to a single target enemy.",
+            "Type": "일반 공격",
+            "Tag": "단일 공격",
+            "Desc": "지정된 단일 적에게 페라 공격력 @<b>#1[p]</b>#만큼의 얼음 속성 피해를 준다",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "110602": {
         "Pre": {
-            "Name": "Frostbite",
+            "Name": "저온 방해",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Single Target",
-            "Desc": "Removes <b>#2[f]</b> <u>buff(s)</u> and deals Ice DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Pela's ATK to a single target enemy.",
+            "Type": "전투 스킬",
+            "Tag": "단일 공격",
+            "Desc": "지정된 단일 적의 <u>버프 효과</u> <b>#2[f]</b>개를 해제하고, 페라 공격력 @<b>#1[p]</b>#만큼의 얼음 속성 피해를 준다<br><br>@<b>버프 효과</b>#<br>전투에 버프 효과가 있는 모든 지속 상태. 특별 안내가 없다면 해제 가능하다",
             "Params": [
                 [
                     1.05,
@@ -130,11 +130,11 @@ var _avatarskill_ = {
     },
     "110603": {
         "Pre": {
-            "Name": "Zone Suppression",
+            "Name": "영역 제압",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "AoE",
-            "Desc": "Deals Ice DMG equal to <color style='color:#f29e38;'><b>#4[p]</b></color> of Pela's ATK to all enemies, with a <b>#1[p]</b> <u>base chance</u> to inflict Exposed on all enemies.<br>When Exposed, enemies' DEF is reduced by <color style='color:#f29e38;'><b>#2[p]</b></color> for <b>#3[f]</b> turn(s).",
+            "Type": "필살기",
+            "Tag": "범위 공격",
+            "Desc": "<b>#1[p]</b>의 <u>기본 확률</u>로 각 단일 적을 [분석] 상태에 빠트리는 동시에 모든 적에게 페라 공격력 @<b>#4[p]</b>#만큼의 얼음 속성 피해를 가한다.<br>[분석] 상태의 적은 방어력이 @<b>#2[p]</b># 감소한다. 지속 시간: <b>#3[f]</b>턴",
             "Params": [
                 [
                     1.0,
@@ -241,11 +241,11 @@ var _avatarskill_ = {
     },
     "110604": {
         "Pre": {
-            "Name": "Data Collecting",
+            "Name": "데이터 수집",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "Support",
-            "Desc": "If the enemy is <u>debuffed</u> after Pela's attack, Pela will restore <color style='color:#f29e38;'><b>#1[f]</b></color> additional Energy. This effect can only be triggered 1 time per attack.",
+            "Type": "특성",
+            "Tag": "서포트",
+            "Desc": "공격 발동 후 적이 <u>디버프 효과</u> 상태를 보유하면, 페라는 에너지 @<b>#1[f]</b>#pt를 추가로 회복한다. 해당 효과는 공격마다 1회만 발동할 수 있다<br><br>@<b>디버프 효과</b>#<br>전투 중 디버프 효과가 있는 모든 지속 상태는 특별 설명이 없다면 해제할 수 있다",
             "Params": [
                 [
                     5.0
@@ -305,11 +305,11 @@ var _avatarskill_ = {
     },
     "110606": {
         "Pre": {
-            "Name": "Attack",
+            "Name": "공격",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "적을 공격하며, 전투 진입 후 적에게 대응하는 속성의 강인성을 소모시킨다",
             "Params": [
                 []
             ],
@@ -326,11 +326,11 @@ var _avatarskill_ = {
     },
     "110607": {
         "Pre": {
-            "Name": "Preemptive Strike",
+            "Name": "기선 제압",
             "MaxLevel": 1,
-            "Type": "Technique",
+            "Type": "비술",
             "Tag": "",
-            "Desc": "Immediately attacks the enemy. Upon entering battle, Pela deals Ice DMG equal to <b>#4[p]</b> of her ATK to a random enemy, with a <b>#1[p]</b> <u>base chance</u> of lowering the DEF of all enemies by <b>#2[p]</b> for <b>#3[f]</b> turn(s).",
+            "Desc": "적을 바로 공격하며, 전투 진입 후 임의의 단일 적에게 페라 공격력 <b>#4[p]</b>만큼의 얼음 속성 피해를 준다. 동시에 <b>#1[p]</b>의 <u>기본 확률</u>로 각 단일 적의 방어력이 <b>#2[p]</b> 감소한다. 지속 시간: <b>#3[f]</b>턴",
             "Params": [
                 [
                     1.0,

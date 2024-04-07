@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "100801": {
         "Pre": {
-            "Name": "Lightning Rush",
+            "Name": "번개 같은 질주",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Lightning DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Arlan's ATK to a single enemy.",
+            "Type": "일반 공격",
+            "Tag": "단일 공격",
+            "Desc": "지정된 단일 적에게 아를란 공격력 @<b>#1[p]</b>#만큼의 번개 속성 피해를 가한다",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "100802": {
         "Pre": {
-            "Name": "Shackle Breaker",
+            "Name": "속박 해제",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Single Target",
-            "Desc": "Consumes Arlan's HP equal to <b>#1[p]</b> of his Max HP to deal Lightning DMG equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of Arlan's ATK to a single enemy. If Arlan does not have sufficient HP, his HP will be reduced to 1 after using his Skill.",
+            "Type": "전투 스킬",
+            "Tag": "단일 공격",
+            "Desc": "아를란 HP 최대치 <b>#1[p]</b>만큼의 HP를 소모해 지정된 단일 적에게 아를란 공격력 @<b>#2[p]</b>#만큼의 번개 속성 피해를 가한다. 현재 HP가 부족할 때 전투 스킬 발동 시 아를란의 HP가 1pt까지 하락한다",
             "Params": [
                 [
                     0.15,
@@ -130,11 +130,11 @@ var _avatarskill_ = {
     },
     "100803": {
         "Pre": {
-            "Name": "Frenzied Punishment",
+            "Name": "광자의 제재",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "Blast",
-            "Desc": "Deals Lightning DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Arlan's ATK to a single enemy and Lightning DMG equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of Arlan's ATK to enemies adjacent to it.",
+            "Type": "필살기",
+            "Tag": "확산",
+            "Desc": "지정된 단일 적에게 아를란 공격력 @<b>#1[p]</b>#만큼의 번개 속성 피해를 가하고, 인접한 목표에게 아를란 공격력 @<b>#2[p]</b>#만큼의 번개 속성 피해를 가한다",
             "Params": [
                 [
                     1.92,
@@ -211,11 +211,11 @@ var _avatarskill_ = {
     },
     "100804": {
         "Pre": {
-            "Name": "Pain and Anger",
+            "Name": "고통과 분노",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "Enhance",
-            "Desc": "Increases Arlan's DMG for every percent of HP below his Max HP, up to a max of <color style='color:#f29e38;'><b>#1[p]</b></color> more DMG.",
+            "Type": "특성",
+            "Tag": "강화",
+            "Desc": "아를란이 현재 잃은 HP 백분율에 따라 피해 보너스를 획득하며, 아를란이 가하는 피해가 최대 @<b>#1[p]</b># 증가한다",
             "Params": [
                 [
                     0.36
@@ -275,11 +275,11 @@ var _avatarskill_ = {
     },
     "100806": {
         "Pre": {
-            "Name": "Attack",
+            "Name": "공격",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "적을 공격하며, 전투 진입 후 적에게 대응하는 속성의 강인성을 소모시킨다",
             "Params": [
                 []
             ],
@@ -296,11 +296,11 @@ var _avatarskill_ = {
     },
     "100807": {
         "Pre": {
-            "Name": "Swift Harvest",
+            "Name": "신속한 수확",
             "MaxLevel": 1,
-            "Type": "Technique",
+            "Type": "비술",
             "Tag": "",
-            "Desc": "Immediately attacks the enemy. After entering battle, deals Lightning DMG equal to <b>#1[p]</b> of Arlan's ATK to all enemies.",
+            "Desc": "적을 바로 공격하며, 전투 진입 후 모든 적에게 아를란 공격력 <b>#1[p]</b>만큼의 번개 속성 피해를 가한다",
             "Params": [
                 [
                     0.8

@@ -7,7 +7,7 @@ var _avatarskill_ = {
             "MaxLevel": 9,
             "Type": "Basic ATK",
             "Tag": "Single Target",
-            "Desc": "Deals Fire DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Guinaifen's ATK to a single enemy.",
+            "Desc": "Deals Fire DMG equal to @<b>#1[p]</b># of Guinaifen's ATK to a single enemy.",
             "Params": [
                 [
                     0.5
@@ -54,7 +54,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Skill",
             "Tag": "Blast",
-            "Desc": "Deals Fire DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Guinaifen's ATK to a single enemy and Fire DMG equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of Guinaifen's ATK to any adjacent enemies, with a <b>#3[p]</b> <u>base chance</u> to Burn the target and adjacent targets. When Burned, enemies will take a Fire DoT equal to <color style='color:#f29e38;'><b>#4[p]</b></color> of Guinaifen's ATK at the beginning of each turn, lasting for <b>#5[f]</b> turn(s).",
+            "Desc": "Deals Fire DMG equal to @<b>#1[p]</b># of Guinaifen's ATK to a single enemy and Fire DMG equal to @<b>#2[p]</b># of Guinaifen's ATK to any adjacent enemies, with a <b>#3[p]</b> <u>base chance</u> to Burn the target and adjacent targets. When Burned, enemies will take a Fire DoT equal to @<b>#4[p]</b># of Guinaifen's ATK at the beginning of each turn, lasting for <b>#5[f]</b> turn(s).",
             "Params": [
                 [
                     0.6,
@@ -179,7 +179,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Ultimate",
             "Tag": "AoE",
-            "Desc": "Deals Fire DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Guinaifen's ATK to all enemies. If the target enemy is currently inflicted with Burn, then their Burn status immediately produces DMG equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of their original DMG.",
+            "Desc": "Deals Fire DMG equal to @<b>#1[p]</b># of Guinaifen's ATK to all enemies. If the target enemy is currently inflicted with Burn, then their Burn status immediately produces DMG equal to @<b>#2[p]</b># of their original DMG.",
             "Params": [
                 [
                     0.72,
@@ -260,7 +260,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Talent",
             "Tag": "Impair",
-            "Desc": "When Guinaifen is on the field, there is a <b>#1[p]</b> <u>base chance</u> to apply Firekiss to an enemy after their Burn status causes DMG. While inflicted with Firekiss, the enemy receives <color style='color:#f29e38;'><b>#4[p]</b></color> increased DMG, which lasts for <b>#5[f]</b> turn(s) and can stack up to <b>#6[f]</b> time(s).<br>Hidden Stat: #2[f]<br>Hidden Stat: #3[f]",
+            "Desc": "When Guinaifen is on the field, there is a <b>#1[p]</b> <u>base chance</u> to apply Firekiss to an enemy after their Burn status causes DMG. While inflicted with Firekiss, the enemy receives @<b>#4[p]</b># increased DMG, which lasts for <b>#5[f]</b> turn(s) and can stack up to <b>#6[f]</b> time(s).<br>Hidden Stat: #2[f]<br>Hidden Stat: #3[f]",
             "Params": [
                 [
                     1.0,

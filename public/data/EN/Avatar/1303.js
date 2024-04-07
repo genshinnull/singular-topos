@@ -7,7 +7,7 @@ var _avatarskill_ = {
             "MaxLevel": 9,
             "Type": "Basic ATK",
             "Tag": "Single Target",
-            "Desc": "Deals Ice DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Ruan Mei's ATK to a single target enemy.",
+            "Desc": "Deals Ice DMG equal to @<b>#1[p]</b># of Ruan Mei's ATK to a single target enemy.",
             "Params": [
                 [
                     0.5
@@ -54,7 +54,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Skill",
             "Tag": "Support",
-            "Desc": "After using her Skill, Ruan Mei gains Overtone, lasting for <b>#3[f]</b> turn(s). This duration decreases by 1 at the start of Ruan Mei's turn. When Ruan Mei has Overtone, all allies' DMG increases by <color style='color:#f29e38;'><b>#1[p]</b></color> and Weakness Break Efficiency increases by <b>#2[p]</b>.",
+            "Desc": "After using her Skill, Ruan Mei gains Overtone, lasting for <b>#3[f]</b> turn(s). This duration decreases by 1 at the start of Ruan Mei's turn. When Ruan Mei has Overtone, all allies' DMG increases by @<b>#1[p]</b># and Weakness Break Efficiency increases by <b>#2[p]</b>.",
             "Params": [
                 [
                     0.16,
@@ -149,7 +149,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Ultimate",
             "Tag": "Support",
-            "Desc": "Ruan Mei deploys a field that lasts for <b>#2[f]</b> turns. The field's duration decreases by 1 at the start of her turn.<br>While inside the field, all allies' All-Type RES PEN increases by <color style='color:#f29e38;'><b>#1[p]</b></color> and their attacks apply Thanatoplum Rebloom to the enemies hit.<br>When these enemies attempt to recover from Weakness Break, Thanatoplum Rebloom is triggered, extending the duration of their Weakness Break, delaying their action by an amount equal to <b>#3[p]</b> of Ruan Mei's Break Effect plus <b>#4[p]</b>, and dealing Break DMG equal to <color style='color:#f29e38;'><b>#5[p]</b></color> of Ruan Mei's Ice Break DMG.<br>Enemy targets cannot have Thanatoplum Rebloom re-applied to them until they recover from Weakness Break.",
+            "Desc": "Ruan Mei deploys a field that lasts for <b>#2[f]</b> turns. The field's duration decreases by 1 at the start of her turn.<br>While inside the field, all allies' All-Type RES PEN increases by @<b>#1[p]</b># and their attacks apply Thanatoplum Rebloom to the enemies hit.<br>When these enemies attempt to recover from <u>Weakness Break</u>, Thanatoplum Rebloom is triggered, extending the duration of their <u>Weakness Break</u>, <u>delaying their action</u> by an amount equal to <b>#3[p]</b> of Ruan Mei's Break Effect plus <b>#4[p]</b>, and dealing Break DMG equal to @<b>#5[p]</b># of Ruan Mei's Ice <u>Break DMG</u>.<br>Enemy targets cannot have Thanatoplum Rebloom re-applied to them until they recover from <u>Weakness Break</u>.<br><br>@<b>Weakness Break State</b>#<br>When enemy targets' Toughness is reduced to 0, they will enter the Weakness Break State, which delays their actions.<br><br>@<b>Action delayed</b>#<br>Increases the target's waiting interval before the next action.<br><br>@<b>Break DMG</b>#<br>Damage type that is not affected by any stat aside from Break Effect. The higher the character level and the target's max Toughness, the higher the Break DMG.",
             "Params": [
                 [
                     0.15,
@@ -275,7 +275,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Talent",
             "Tag": "Support",
-            "Desc": "Increases SPD by <color style='color:#f29e38;'><b>#1[p]</b></color> for the team (excluding this character). When allies Break an enemy target's Weakness, Ruan Mei deals to this enemy target Break DMG equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of her Ice Break DMG.",
+            "Desc": "Increases SPD by @<b>#1[p]</b># for the team (excluding this character). When allies Break an enemy target's Weakness, Ruan Mei deals to this enemy target Break DMG equal to @<b>#2[p]</b># of her Ice <u>Break DMG</u>.",
             "Params": [
                 [
                     0.08,

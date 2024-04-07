@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "121201": {
         "Pre": {
-            "Name": "Lucent Moonglow",
+            "Name": "流影穿",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Ice DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Jingliu's ATK to a single enemy.",
+            "Type": "通常攻撃",
+            "Tag": "単体攻撃",
+            "Desc": "指定した敵単体に鏡流の攻撃力@ <b>#1[p]</b> #分の氷属性ダメージを与える。",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "121209": {
         "Pre": {
-            "Name": "Moon On Glacial River",
+            "Name": "寒川映月",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Blast",
-            "Desc": "Deals Ice DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Jingliu's ATK to a single enemy, and deals Ice DMG equal to <color style='color:#f29e38;'><b>#3[p]</b></color> of Jingliu's ATK to adjacent enemies. Consumes <b>#2[f]</b> stack(s) of Syzygy. Using this ability does not consume Skill Points.",
+            "Type": "戦闘スキル",
+            "Tag": "拡散攻撃",
+            "Desc": "指定した敵単体に鏡流の攻撃力@ <b>#1[p]</b> #分の氷属性ダメージを与え、隣接する敵に鏡流の攻撃力@ <b>#3[p]</b> #分の氷属性ダメージを与える。「朔望」を <b>#2[f]</b> 層消費する。このスキルを使用してもSPは消費されない。",
             "Params": [
                 [
                     1.25,
@@ -145,11 +145,11 @@ var _avatarskill_ = {
     },
     "121202": {
         "Pre": {
-            "Name": "Transcendent Flash",
+            "Name": "無罅の飛光",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Single Target",
-            "Desc": "Deals Ice DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Jingliu's ATK to a single enemy and obtains <b>#2[f]</b> stack(s) of Syzygy.",
+            "Type": "戦闘スキル",
+            "Tag": "単体攻撃",
+            "Desc": "指定した敵単体に鏡流の攻撃力@ <b>#1[p]</b> #分の氷属性ダメージを与え、「朔望」を <b>#2[f]</b> 層獲得する。",
             "Params": [
                 [
                     1.0,
@@ -225,11 +225,11 @@ var _avatarskill_ = {
     },
     "121203": {
         "Pre": {
-            "Name": "Florephemeral Dreamflux",
+            "Name": "曇華生滅、夢瀉す天河",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "Blast",
-            "Desc": "Deals Ice DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Jingliu's ATK to a single enemy, and deals Ice DMG equal to <color style='color:#f29e38;'><b>#3[p]</b></color> of Jingliu's ATK to any adjacent enemies. Gains <b>#2[f]</b> stack(s) of Syzygy after attack ends.<br>Hidden Stat: #4[f]",
+            "Type": "必殺技",
+            "Tag": "拡散攻撃",
+            "Desc": "指定した敵単体に鏡流の攻撃力@ <b>#1[p]</b> #分の氷属性ダメージを与え、隣接する敵に鏡流の攻撃力@ <b>#3[p]</b> #分の氷属性ダメージを与える。攻撃を行った後に「朔望」を <b>#2[f]</b> 層獲得する。",
             "Params": [
                 [
                     1.8,
@@ -336,11 +336,11 @@ var _avatarskill_ = {
     },
     "121204": {
         "Pre": {
-            "Name": "Crescent Transmigration",
+            "Name": "淡月転魄",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "Enhance",
-            "Desc": "When Jingliu has <b>#5[f]</b> stack(s) of Syzygy, she enters the Spectral Transmigration state with her Action Advanced by <b>#6[p]</b> and her CRIT Rate increases by <color style='color:#f29e38;'><b>#7[p]</b></color>. Then, Jingliu's Skill \"Transcendent Flash\" is enhanced to \"Moon On Glacial River,\" and only this enhanced Skill is available for use in battle. When Jingliu uses an attack in the Spectral Transmigration state, she consumes HP from all other allies equal to <b>#2[p]</b> of their respective Max HP (this cannot reduce allies' HP to lower than 1). Jingliu's ATK increases by <b>#3[p]</b> of the total HP consumed from all allies in this attack, capped at <color style='color:#f29e38;'><b>#4[p]</b></color> of her base ATK, lasting until the current attack ends. Jingliu cannot enter the Spectral Transmigration state again until the current Spectral Transmigration state ends. Syzygy can stack up to 3 times. When Syzygy stacks become 0, Jingliu will exit the Spectral Transmigration state.<br>Hidden Stat: #1[f]",
+            "Type": "天賦",
+            "Tag": "強化",
+            "Desc": "「朔望」を <b>#5[f]</b> 層所持する時、鏡流は「転魄」状態に入り、会心率+@ <b>#7[p]</b> #。同時に行動順を <b>#6[p]</b> 早め、戦闘スキル「無罅の飛光」が「寒川映月」に強化される。「転魄」状態の鏡流はこの強化戦闘スキルのみを使用できる。「転魄」状態で攻撃を行った時、自身以外の味方のHPをそれぞれの最大HP <b>#2[p]</b> 分消費し（残りHPが足りない場合、攻撃を行った時、自身以外の味方の残りHPが1になる）、鏡流の攻撃力が、その回に消費したHP <b>#3[p]</b> 分アップする。攻撃力アップ量は鏡流の基礎攻撃力の@ <b>#4[p]</b> #を超えず、その回の攻撃が終了するまで継続。「転魄」状態が終了するまで、再度「転魄」状態に入ることはできない。「朔望」は最大で3層累積できる。「朔望」が0層になると、「転魄」状態が解除される。",
             "Params": [
                 [
                     0.3,
@@ -490,11 +490,11 @@ var _avatarskill_ = {
     },
     "121206": {
         "Pre": {
-            "Name": "Attack",
+            "Name": "攻撃",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "敵を攻撃。戦闘に入った後、敵の対応する属性の靭性を削る。",
             "Params": [
                 []
             ],
@@ -511,11 +511,11 @@ var _avatarskill_ = {
     },
     "121207": {
         "Pre": {
-            "Name": "Shine of Truth",
+            "Name": "神識照らす月影",
             "MaxLevel": 1,
-            "Type": "Technique",
-            "Tag": "Impair",
-            "Desc": "After using this Technique, creates a dimension around Jingliu that lasts for <b>#3[f]</b> seconds, and all enemies in this dimension will become Frozen. After entering combat with enemies in the dimension, Jingliu immediately regenerates <b>#6[f]</b> Energy and obtains <b>#1[f]</b> stack(s) of Syzygy, with a <b>#2[p]</b> <u>base chance</u> of Freezing enemy targets for <b>#4[f]</b> turn(s). While Frozen, enemy targets cannot take action, and receive Ice <u>Additional DMG</u> equal to <b>#5[p]</b> of Jingliu's ATK at the start of every turn. Only 1 dimension created by allies can exist at the same time.",
+            "Type": "秘技",
+            "Tag": "妨害",
+            "Desc": "秘技を使用した後、自身の周囲に <b>#3[f]</b> 秒間継続する特殊領域を作り出す。特殊領域内の敵は凍結状態になる。特殊領域内の敵と戦闘に入った後、自身のEPを <b>#6[f]</b> 回復し、「朔望」を <b>#1[f]</b> 層獲得して <b>#2[p]</b> の<u>基礎確率</u>で敵を凍結状態にする、 <b>#4[f]</b> ターン継続。凍結状態の敵は行動できず、ターンが回ってくるたびに鏡流の攻撃力 <b>#5[p]</b> 分の氷属性<u>付加ダメージ</u>を受ける。味方が作り出した領域は1つまで存在できる。<br><br>@<b>付加ダメージ</b>#<br>攻撃を受けたターゲットがさらにダメージを1回受ける。このダメージは攻撃とは見なされない。",
             "Params": [
                 [
                     1.0,

@@ -7,7 +7,7 @@ var _avatarskill_ = {
             "MaxLevel": 9,
             "Type": "Basic ATK",
             "Tag": "Single Target",
-            "Desc": "Deals Ice DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Gepard's ATK to a single enemy.",
+            "Desc": "Deals Ice DMG equal to @<b>#1[p]</b># of Gepard's ATK to a single enemy.",
             "Params": [
                 [
                     0.5
@@ -54,7 +54,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Skill",
             "Tag": "Single Target",
-            "Desc": "Deals Ice DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Gepard's ATK to a single enemy, with a <b>#2[p]</b> <u>base chance</u> to Freeze the enemy for <b>#3[f]</b> turn(s).<br>While Frozen, the enemy cannot take action and will take <u>Additional</u> Ice DMG equal to <color style='color:#f29e38;'><b>#4[p]</b></color> of Gepard's ATK at the beginning of each turn.",
+            "Desc": "Deals Ice DMG equal to @<b>#1[p]</b># of Gepard's ATK to a single enemy, with a <b>#2[p]</b> <u>base chance</u> to Freeze the enemy for <b>#3[f]</b> turn(s).<br>While Frozen, the enemy cannot take action and will take <u>Additional</u> Ice DMG equal to @<b>#4[p]</b># of Gepard's ATK at the beginning of each turn.<br><br>@<b>Additional DMG</b>#<br>Causes the target being hit to take extra DMG, which is not considered an attack.",
             "Params": [
                 [
                     1.0,
@@ -164,7 +164,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Ultimate",
             "Tag": "Defense",
-            "Desc": "Applies a Shield to all allies, absorbing DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Gepard's DEF plus <color style='color:#f29e38;'><b>#3[f]</b></color> for <b>#2[f]</b> turn(s).",
+            "Desc": "Applies a Shield to all allies, absorbing DMG equal to @<b>#1[p]</b># of Gepard's DEF plus @<b>#3[f]</b># for <b>#2[f]</b> turn(s).",
             "Params": [
                 [
                     0.3,
@@ -260,7 +260,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Talent",
             "Tag": "Restore",
-            "Desc": "When struck with a killing blow, instead of becoming <u>knocked down</u>, Gepard's HP immediately restores to <color style='color:#f29e38;'><b>#1[p]</b></color> of his Max HP. This effect can only trigger once per battle.",
+            "Desc": "When struck with a killing blow, instead of becoming <u>knocked down</u>, Gepard's HP immediately restores to @<b>#1[p]</b># of his Max HP. This effect can only trigger once per battle.<br><br>@<b>Downed State</b>#<br>An ally will be incapacitated once their HP is reduced to 0.",
             "Params": [
                 [
                     0.25

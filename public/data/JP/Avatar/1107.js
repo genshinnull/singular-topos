@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "110701": {
         "Pre": {
-            "Name": "I Want to Help",
+            "Name": "クラーラもお手伝いします",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Physical DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Clara's ATK to a single enemy.",
+            "Type": "通常攻撃",
+            "Tag": "単体攻撃",
+            "Desc": "指定した敵単体にクラーラの攻撃力@ <b>#1[p]</b> #分の物理ダメージを与える。",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "110702": {
         "Pre": {
-            "Name": "Svarog Watches Over You",
+            "Name": "スヴァローグが見てる",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "AoE",
-            "Desc": "Deals Physical DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Clara's ATK to all enemies, and additionally deals Physical DMG equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of Clara's ATK to enemies marked by Svarog with a Mark of Counter.<br>All Marks of Counter will be removed after this Skill is used.",
+            "Type": "戦闘スキル",
+            "Tag": "全体攻撃",
+            "Desc": "敵全体にクラーラの攻撃力@ <b>#1[p]</b> #分の物理ダメージを与える。スヴァローグに「反撃の印」を付与された敵に対し、さらにクラーラの攻撃力@ <b>#2[p]</b> #分の物理ダメージを与える。<br>戦闘スキルを発動した後、すべての「反撃の印」が失効する。",
             "Params": [
                 [
                     0.6,
@@ -130,11 +130,11 @@ var _avatarskill_ = {
     },
     "110703": {
         "Pre": {
-            "Name": "Promise, Not Command",
+            "Name": "命令じゃなくて約束",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "Enhance",
-            "Desc": "After Clara uses Ultimate, DMG dealt to her is reduced by an extra <color style='color:#f29e38;'><b>#4[p]</b></color>, and she has greatly increased chances of being attacked by enemies for <b>#3[f]</b> turn(s).<br>In addition, Svarog's <u>Counter</u> is enhanced. When an ally is attacked, Svarog immediately launches a <u>Counter</u>, and its DMG multiplier against the enemy increases by <color style='color:#f29e38;'><b>#2[p]</b></color>. Enemies adjacent to it take <b>50%</b> of the DMG dealt to the target enemy. Enhanced <u>Counter(s)</u> can take effect <b>#5[f]</b> time(s).<br>Hidden Stat: #1[f]",
+            "Type": "必殺技",
+            "Tag": "強化",
+            "Desc": "必殺技を発動した後、さらにクラーラの被ダメージ-@ <b>#4[p]</b> #、敵に攻撃される確率が大幅アップ、 <b>#3[f]</b> ターン継続。<br>スヴァローグの<u>カウンター</u>を強化。任意の味方が攻撃を受けた後、スヴァローグが攻撃者に<u>カウンター</u>を行い、<u>カウンター</u>のダメージ倍率+@ <b>#2[p]</b> #、隣接する敵にメインターゲットに対する <b>50%</b> 分のダメージを与える。強化効果は <b>#5[f]</b> 回発動できる。<br><br>@<b>カウンター</b>#<br>対象が攻撃を受けた後に自動で効果を発動する。攻撃者に対し、さらに攻撃を1回行う。\\nカウンターも追加攻撃と見なされる。",
             "Params": [
                 [
                     5.0,
@@ -256,11 +256,11 @@ var _avatarskill_ = {
     },
     "110704": {
         "Pre": {
-            "Name": "Because We're Family",
+            "Name": "家族なんだから",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "Single Target",
-            "Desc": "Under the protection of Svarog, DMG taken by Clara when hit by enemy attacks is reduced by <b>#3[p]</b>. Svarog will mark enemies who attack Clara with his Mark of Counter and retaliate with a <u>Counter</u>, dealing Physical DMG equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of Clara's ATK.<br>Hidden Stat: #1[f]",
+            "Type": "天賦",
+            "Tag": "単体攻撃",
+            "Desc": "クラーラはスヴァローグの保護により被ダメージ- <b>#3[p]</b> 。クラーラを攻撃した敵に対し、スヴァローグが「反撃の印」を付与して<u>カウンター</u>し、クラーラの攻撃力@ <b>#2[p]</b> #分の物理ダメージを与える。",
             "Params": [
                 [
                     1.0,
@@ -350,11 +350,11 @@ var _avatarskill_ = {
     },
     "110706": {
         "Pre": {
-            "Name": "Attack",
+            "Name": "攻撃",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "敵を攻撃。戦闘に入った後、敵の対応する属性の靭性を削る。",
             "Params": [
                 []
             ],
@@ -371,11 +371,11 @@ var _avatarskill_ = {
     },
     "110707": {
         "Pre": {
-            "Name": "A Small Price for Victory",
+            "Name": "勝利の小さな対価",
             "MaxLevel": 1,
-            "Type": "Technique",
+            "Type": "秘技",
             "Tag": "",
-            "Desc": "Immediately attacks the enemy. Upon entering battle, the chance Clara will be attacked by enemies increases for <b>#1[f]</b> turn(s).<br>Hidden Stat: #2[f]",
+            "Desc": "敵を攻撃。戦闘に入った後、クラーラが敵に攻撃される確率がアップする、 <b>#1[f]</b> ターン継続。",
             "Params": [
                 [
                     2.0,

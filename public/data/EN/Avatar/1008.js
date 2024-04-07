@@ -7,7 +7,7 @@ var _avatarskill_ = {
             "MaxLevel": 9,
             "Type": "Basic ATK",
             "Tag": "Single Target",
-            "Desc": "Deals Lightning DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Arlan's ATK to a single enemy.",
+            "Desc": "Deals Lightning DMG equal to @<b>#1[p]</b># of Arlan's ATK to a single enemy.",
             "Params": [
                 [
                     0.5
@@ -54,7 +54,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Skill",
             "Tag": "Single Target",
-            "Desc": "Consumes Arlan's HP equal to <b>#1[p]</b> of his Max HP to deal Lightning DMG equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of Arlan's ATK to a single enemy. If Arlan does not have sufficient HP, his HP will be reduced to 1 after using his Skill.",
+            "Desc": "Consumes Arlan's HP equal to <b>#1[p]</b> of his Max HP to deal Lightning DMG equal to @<b>#2[p]</b># of Arlan's ATK to a single enemy. If Arlan does not have sufficient HP, his HP will be reduced to 1 after using his Skill.",
             "Params": [
                 [
                     0.15,
@@ -134,7 +134,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Ultimate",
             "Tag": "Blast",
-            "Desc": "Deals Lightning DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Arlan's ATK to a single enemy and Lightning DMG equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of Arlan's ATK to enemies adjacent to it.",
+            "Desc": "Deals Lightning DMG equal to @<b>#1[p]</b># of Arlan's ATK to a single enemy and Lightning DMG equal to @<b>#2[p]</b># of Arlan's ATK to enemies adjacent to it.",
             "Params": [
                 [
                     1.92,
@@ -215,7 +215,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Talent",
             "Tag": "Enhance",
-            "Desc": "Increases Arlan's DMG for every percent of HP below his Max HP, up to a max of <color style='color:#f29e38;'><b>#1[p]</b></color> more DMG.",
+            "Desc": "Increases Arlan's DMG for every percent of HP below his Max HP, up to a max of @<b>#1[p]</b># more DMG.",
             "Params": [
                 [
                     0.36

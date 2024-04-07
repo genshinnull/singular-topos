@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "121001": {
         "Pre": {
-            "Name": "Standing Ovation",
+            "Name": "喝采満場",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Fire DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Guinaifen's ATK to a single enemy.",
+            "Type": "通常攻撃",
+            "Tag": "単体攻撃",
+            "Desc": "指定した敵単体に桂乃芬の攻撃力@ <b>#1[p]</b> #分の炎属性ダメージを与える。",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "121002": {
         "Pre": {
-            "Name": "Blazing Welcome",
+            "Name": "出だし好調",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Blast",
-            "Desc": "Deals Fire DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Guinaifen's ATK to a single enemy and Fire DMG equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of Guinaifen's ATK to any adjacent enemies, with a <b>#3[p]</b> <u>base chance</u> to Burn the target and adjacent targets. When Burned, enemies will take a Fire DoT equal to <color style='color:#f29e38;'><b>#4[p]</b></color> of Guinaifen's ATK at the beginning of each turn, lasting for <b>#5[f]</b> turn(s).",
+            "Type": "戦闘スキル",
+            "Tag": "拡散攻撃",
+            "Desc": "指定した敵単体に桂乃芬の攻撃力@ <b>#1[p]</b> #分の炎属性ダメージを与え、隣接する敵に桂乃芬の攻撃力@ <b>#2[p]</b> #分の炎属性ダメージを与える。 <b>#3[p]</b> の<u>基礎確率</u>で指定した敵とその隣接する敵に燃焼状態を付与する。燃焼状態の敵は、ターンが回ってくるたびに桂乃芬の攻撃力@ <b>#4[p]</b> #分の炎属性持続ダメージを受ける、 <b>#5[f]</b> ターン継続。",
             "Params": [
                 [
                     0.6,
@@ -175,11 +175,11 @@ var _avatarskill_ = {
     },
     "121003": {
         "Pre": {
-            "Name": "Watch This Showstopper",
+            "Name": "十八番を披露するね",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "AoE",
-            "Desc": "Deals Fire DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Guinaifen's ATK to all enemies. If the target enemy is currently inflicted with Burn, then their Burn status immediately produces DMG equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of their original DMG.",
+            "Type": "必殺技",
+            "Tag": "全体攻撃",
+            "Desc": "敵全体に桂乃芬の攻撃力@ <b>#1[p]</b> #分の炎属性ダメージを与える。敵が燃焼状態の場合、付与された燃焼状態が本来のダメージ@ <b>#2[p]</b> #分のダメージを発生する。",
             "Params": [
                 [
                     0.72,
@@ -256,11 +256,11 @@ var _avatarskill_ = {
     },
     "121004": {
         "Pre": {
-            "Name": "PatrAeon Benefits",
+            "Name": "古来、芸人は君子に頼る",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "Impair",
-            "Desc": "When Guinaifen is on the field, there is a <b>#1[p]</b> <u>base chance</u> to apply Firekiss to an enemy after their Burn status causes DMG. While inflicted with Firekiss, the enemy receives <color style='color:#f29e38;'><b>#4[p]</b></color> increased DMG, which lasts for <b>#5[f]</b> turn(s) and can stack up to <b>#6[f]</b> time(s).<br>Hidden Stat: #2[f]<br>Hidden Stat: #3[f]",
+            "Type": "天賦",
+            "Tag": "妨害",
+            "Desc": "桂乃芬がフィールド上にいる時、敵が燃焼状態によるダメージを受けた後、 <b>#1[p]</b> の<u>基礎確率</u>で「火喰い」状態になる。「火喰い」状態の敵の被ダメージ+@ <b>#4[p]</b> #、 <b>#5[f]</b> ターン継続。最大で <b>#6[f]</b> 層累積できる。",
             "Params": [
                 [
                     1.0,
@@ -395,11 +395,11 @@ var _avatarskill_ = {
     },
     "121006": {
         "Pre": {
-            "Name": "Attack",
+            "Name": "攻撃",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "敵を攻撃。戦闘に入った後、敵の対応する属性の靭性を削る。",
             "Params": [
                 []
             ],
@@ -416,11 +416,11 @@ var _avatarskill_ = {
     },
     "121007": {
         "Pre": {
-            "Name": "Skill Showcase",
+            "Name": "大道芸",
             "MaxLevel": 1,
-            "Type": "Technique",
+            "Type": "秘技",
             "Tag": "",
-            "Desc": "Immediately attacks the enemy. After entering battle, deals DMG for <b>#2[f]</b> time(s), dealing Fire DMG equal to <b>#1[p]</b> of Guinaifen's ATK to a random single enemy target each time, with a <b>#3[p]</b> <u>base chance</u> of inflicting Firekiss on them.",
+            "Desc": "敵を攻撃。戦闘に入った後、敵にダメージを <b>#2[f]</b> 回与える。1ヒットごとにランダムな敵単体に桂乃芬の攻撃力 <b>#1[p]</b> 分の炎属性ダメージを与え、 <b>#3[p]</b> の<u>基礎確率</u>でその敵を「火喰い」状態にする。",
             "Params": [
                 [
                     0.5,

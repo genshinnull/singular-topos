@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "100901": {
         "Pre": {
-            "Name": "Spectrum Beam",
+            "Name": "スペクトル光線",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Fire DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Asta's ATK to a single enemy.",
+            "Type": "通常攻撃",
+            "Tag": "単体攻撃",
+            "Desc": "指定した敵単体にアスターの攻撃力@ <b>#1[p]</b> #分の炎属性ダメージを与える。",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "100902": {
         "Pre": {
-            "Name": "Meteor Storm",
+            "Name": "スターフォール",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Bounce",
-            "Desc": "Deals Fire DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Asta's ATK to a single enemy and further deals DMG for 4 extra times, with each time dealing Fire DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Asta's ATK to a random enemy.",
+            "Type": "戦闘スキル",
+            "Tag": "バウンド",
+            "Desc": "指定した敵単体にアスターの攻撃力@ <b>#1[p]</b> #分の炎属性ダメージを与え、さらに4ヒットする。1ヒットごとに、ランダムな敵単体にアスターの攻撃力@ <b>#1[p]</b> #分の炎属性ダメージを与える。",
             "Params": [
                 [
                     0.25
@@ -115,11 +115,11 @@ var _avatarskill_ = {
     },
     "100903": {
         "Pre": {
-            "Name": "Astral Blessing",
+            "Name": "星空祝言",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "Support",
-            "Desc": "Increases SPD of all allies by <color style='color:#f29e38;'><b>#1[f]</b></color> for <b>#2[f]</b> turn(s).",
+            "Type": "必殺技",
+            "Tag": "サポート",
+            "Desc": "味方全体の速度+@ <b>#1[f]</b> #、 <b>#2[f]</b> ターン継続。",
             "Params": [
                 [
                     36.0,
@@ -196,11 +196,11 @@ var _avatarskill_ = {
     },
     "100904": {
         "Pre": {
-            "Name": "Astrometry",
+            "Name": "天象学",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "Support",
-            "Desc": "Gains 1 stack of Charging for every different enemy hit by Asta plus an extra stack if the enemy hit has Fire Weakness.<br>For every stack of Charging Asta has, all allies' ATK increases by <color style='color:#f29e38;'><b>#1[p]</b></color>, up to <b>#2[f]</b> time(s).<br>Starting from her second turn, Asta's Charging stack count is reduced by <b>#3[f]</b> at the beginning of every turn.",
+            "Type": "天賦",
+            "Tag": "サポート",
+            "Desc": "異なる敵に攻撃が命中するごとに蓄エネを1層獲得する。攻撃を受けた敵の弱点が炎属性の場合、さらに蓄エネを1層獲得する。<br>アスターが持つ蓄エネ1層につき、味方全体の攻撃力+@ <b>#1[p]</b> #、最大で <b>#2[f]</b> 回累積できる。<br>自身の2ターン目から、アスターのターンが回ってくるたびに蓄エネ層数- <b>#3[f]</b> 。",
             "Params": [
                 [
                     0.07,
@@ -290,11 +290,11 @@ var _avatarskill_ = {
     },
     "100906": {
         "Pre": {
-            "Name": "Attack",
+            "Name": "攻撃",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "敵を攻撃。戦闘に入った後、敵の対応する属性の靭性を削る。",
             "Params": [
                 []
             ],
@@ -311,11 +311,11 @@ var _avatarskill_ = {
     },
     "100907": {
         "Pre": {
-            "Name": "Miracle Flash",
+            "Name": "着想の一閃",
             "MaxLevel": 1,
-            "Type": "Technique",
+            "Type": "秘技",
             "Tag": "",
-            "Desc": "Immediately attacks the enemy. After entering battle, deals Fire DMG equal to <b>#1[p]</b> of Asta's ATK to all enemies.",
+            "Desc": "敵を攻撃。戦闘に入った後、敵全体にアスターの攻撃力 <b>#1[p]</b> 分の炎属性ダメージを与える。",
             "Params": [
                 [
                     0.5

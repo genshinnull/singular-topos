@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "110101": {
         "Pre": {
-            "Name": "Windrider Bullet",
+            "Name": "바람의 탄환",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Wind DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Bronya's ATK to a single enemy.",
+            "Type": "일반 공격",
+            "Tag": "단일 공격",
+            "Desc": "지정된 단일 적에게 브로냐 공격력 @<b>#1[p]</b>#만큼의 바람 속성 피해를 가한다",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "110102": {
         "Pre": {
-            "Name": "Combat Redeployment",
+            "Name": "작전 재배치",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Support",
-            "Desc": "Dispels a <u>debuff</u> from a single ally, allows them to immediately take action, and increases their DMG by <color style='color:#f29e38;'><b>#1[p]</b></color> for <b>#3[f]</b> turn(s).<br>When this Skill is used on Bronya herself, she cannot immediately take action again.<br>Hidden Stat: #2[f]<br>Hidden Stat: #4[f]",
+            "Type": "전투 스킬",
+            "Tag": "서포트",
+            "Desc": "지정된 단일 아군의 <u>디버프 효과</u>를 1개 해제하며, 해당 목표는 즉시 행동하고, 가하는 피해가 @<b>#1[p]</b># 증가한다. 지속 시간: <b>#3[f]</b>턴.<br>자신에게 해당 스킬을 발동하면 즉시 행동 효과는 발동되지 않는다<br><br>@<b>디버프 효과</b>#<br>전투 중 디버프 효과가 있는 모든 지속 상태는 특별 설명이 없다면 해제할 수 있다",
             "Params": [
                 [
                     0.33,
@@ -160,11 +160,11 @@ var _avatarskill_ = {
     },
     "110103": {
         "Pre": {
-            "Name": "The Belobog March",
+            "Name": "벨로보그 행진곡",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "Support",
-            "Desc": "Increases the ATK of all allies by <color style='color:#f29e38;'><b>#1[p]</b></color>, and increases their CRIT DMG equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of Bronya's CRIT DMG plus <color style='color:#f29e38;'><b>#3[p]</b></color> for <b>#4[f]</b> turn(s).",
+            "Type": "필살기",
+            "Tag": "서포트",
+            "Desc": "모든 아군의 공격력이 @<b>#1[p]</b># 증가하고, 동시에 브로냐 치명타 피해 @<b>#2[p]</b>#+@<b>#3[p]</b>#만큼의 치명타 피해가 증가한다. 지속 시간: <b>#4[f]</b>턴",
             "Params": [
                 [
                     0.33,
@@ -271,11 +271,11 @@ var _avatarskill_ = {
     },
     "110104": {
         "Pre": {
-            "Name": "Leading the Way",
+            "Name": "앞선 한 발",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "Enhance",
-            "Desc": "After using her Basic ATK, Bronya's next action will be <u>Advanced Forward</u> by <color style='color:#f29e38;'><b>#1[p]</b></color>.",
+            "Type": "특성",
+            "Tag": "강화",
+            "Desc": "일반 공격 발동 후 브로냐의 다음번 <u>행동 게이지</u>가 @<b>#1[p]</b># 증가한다<br><br>@<b>행동 게이지 증가</b>#<br>목표의 다음 행동 전 대기 간격을 줄인다",
             "Params": [
                 [
                     0.15
@@ -335,11 +335,11 @@ var _avatarskill_ = {
     },
     "110106": {
         "Pre": {
-            "Name": "Attack",
+            "Name": "공격",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "적을 공격하며, 전투 진입 후 적에게 대응하는 속성의 강인성을 소모시킨다",
             "Params": [
                 []
             ],
@@ -356,11 +356,11 @@ var _avatarskill_ = {
     },
     "110107": {
         "Pre": {
-            "Name": "Banner of Command",
+            "Name": "깃발 아래",
             "MaxLevel": 1,
-            "Type": "Technique",
-            "Tag": "Support",
-            "Desc": "After using Bronya's Technique, at the start of the next battle, all allies' ATK increases by <b>#1[p]</b> for <b>#2[f]</b> turn(s).",
+            "Type": "비술",
+            "Tag": "서포트",
+            "Desc": "비술 발동 후 다음 전투 시작 시 모든 아군의 공격력이 <b>#1[p]</b> 증가한다. 지속 시간: <b>#2[f]</b>턴",
             "Params": [
                 [
                     0.15,

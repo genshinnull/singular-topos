@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "121501": {
         "Pre": {
-            "Name": "Oracle Brush",
+            "Name": "冥兆天筆",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Physical DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Hanya's ATK to a single enemy.",
+            "Type": "通常攻撃",
+            "Tag": "単体攻撃",
+            "Desc": "指定した敵単体に寒鴉の攻撃力@ <b>#1[p]</b> #分の物理ダメージを与える。",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "121502": {
         "Pre": {
-            "Name": "Samsara, Locked",
+            "Name": "生滅捕縛",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Single Target",
-            "Desc": "Deals Physical DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Hanya's ATK to a single target enemy, then applies Burden to them.<br>For every 2 Basic ATKs, Skills, or Ultimates allies use on an enemy with Burden, allies will immediately recover 1 Skill Point. Burden is only active on the latest target it is applied to, and will be dispelled automatically after the Skill Point recovery effect has been triggered <b>#2[f]</b> times.",
+            "Type": "戦闘スキル",
+            "Tag": "単体攻撃",
+            "Desc": "敵単体に「承負」状態を付与して、寒鴉の攻撃力@ <b>#1[p]</b> #分の物理ダメージを与える。<br>味方が「承負」状態の敵に通常攻撃、戦闘スキル、または必殺技のうち任意のスキルを合わせて2回発動するたびに、SPを1回復する。「承負」は最後に付与されたターゲットにのみ効果を発揮し、SP回復効果が <b>#2[f]</b> 回発動した後に自動で解除される。",
             "Params": [
                 [
                     1.2,
@@ -130,11 +130,11 @@ var _avatarskill_ = {
     },
     "121503": {
         "Pre": {
-            "Name": "Ten-Lords' Decree, All Shall Obey",
+            "Name": "十王の勅令、遍く遵行せよ",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "Enhance",
-            "Desc": "Increases the SPD of a target ally by <color style='color:#f29e38;'><b>#3[p]</b></color> of Hanya's SPD and increases the same target ally's ATK by <color style='color:#f29e38;'><b>#1[p]</b></color>, lasting for <b>#2[f]</b> turn(s).",
+            "Type": "必殺技",
+            "Tag": "強化",
+            "Desc": "指定した味方の速度を、寒鴉の速度の@ <b>#3[p]</b> #分アップし、その味方の攻撃力+@ <b>#1[p]</b> #、 <b>#2[f]</b> ターン継続。",
             "Params": [
                 [
                     0.36,
@@ -226,11 +226,11 @@ var _avatarskill_ = {
     },
     "121504": {
         "Pre": {
-            "Name": "Sanction",
+            "Name": "懲悪",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "Support",
-            "Desc": "When an ally uses a Basic ATK, Skill, or Ultimate on an enemy inflicted with Burden, the DMG dealt increases by <color style='color:#f29e38;'><b>#1[p]</b></color>, lasting for <b>#2[f]</b> turn(s).",
+            "Type": "天賦",
+            "Tag": "サポート",
+            "Desc": "味方が「承負」状態の敵に通常攻撃、戦闘スキル、または必殺技を発動した時、与ダメージ+@ <b>#1[p]</b> #、 <b>#2[f]</b> ターン継続。",
             "Params": [
                 [
                     0.15,
@@ -305,11 +305,11 @@ var _avatarskill_ = {
     },
     "121506": {
         "Pre": {
-            "Name": "Attack",
+            "Name": "攻撃",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "敵を攻撃。戦闘に入った後、敵の対応する属性の靭性を削る。",
             "Params": [
                 []
             ],
@@ -326,11 +326,11 @@ var _avatarskill_ = {
     },
     "121507": {
         "Pre": {
-            "Name": "Netherworld Judgment",
+            "Name": "判冥",
             "MaxLevel": 1,
-            "Type": "Technique",
+            "Type": "秘技",
             "Tag": "",
-            "Desc": "Immediately attacks the enemy. After entering battle, applies Burden equivalent to that applied by the Skill to a random enemy.",
+            "Desc": "敵を攻撃。戦闘に入った後、ランダムな敵単体に戦闘スキルが与えるものと同じ「承負」状態を付与する。",
             "Params": [
                 []
             ],

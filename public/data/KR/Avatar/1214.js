@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "121401": {
         "Pre": {
-            "Name": "Mara-Sunder Awl",
+            "Name": "파마추",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals <color style='color:#f29e38;'><b>#1[p]</b></color> of Xueyi's ATK as Quantum DMG to a single target enemy.",
+            "Type": "일반 공격",
+            "Tag": "단일 공격",
+            "Desc": "지정된 단일 적에게 설의 공격력의 @<b>#1[p]</b>#만큼 양자 속성 피해를 준다",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "121402": {
         "Pre": {
-            "Name": "Iniquity Obliteration",
+            "Name": "죄악 진압",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Blast",
-            "Desc": "Deals Quantum DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Xueyi's ATK to a single enemy, and Quantum DMG equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of Xueyi's ATK to any adjacent enemies.",
+            "Type": "전투 스킬",
+            "Tag": "확산",
+            "Desc": "지정된 단일 적에게 설의 공격력의 @<b>#1[p]</b>#만큼 양자 속성 피해를 주고, 동시에 인접한 목표에게 설의 공격력의 @<b>#2[p]</b>#만큼 양자 속성 피해를 준다",
             "Params": [
                 [
                     0.7,
@@ -130,11 +130,11 @@ var _avatarskill_ = {
     },
     "121403": {
         "Pre": {
-            "Name": "Divine Castigation",
+            "Name": "관통하는 천벌",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "Single Target",
-            "Desc": "Deals Quantum DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Xueyi's ATK to a single target enemy. This attack ignores Weakness Types and reduces the enemy's Toughness. When the enemy's Weakness is Broken, the Quantum Weakness Break effect is triggered.<br>In this attack, the more Toughness is reduced, the higher the DMG will be dealt, up to a max of <color style='color:#f29e38;'><b>#3[p]</b></color> increase.<br>Hidden Stat: #2[f]",
+            "Type": "필살기",
+            "Tag": "단일 공격",
+            "Desc": "지정된 단일 적에게 설의 공격력의 @<b>#1[p]</b>#만큼 양자 속성 피해를 준다. 이번 공격은 약점 속성을 무시하고 단일 적의 강인성을 소모시킨다. 약점 격파 시 양자 속성의 약점 격파 효과가 발동된다.<br>이번 공격에서 소모된 강인성이 많을수록 가하는 피해가 증가하며, 최대 @<b>#3[p]</b># 증가한다",
             "Params": [
                 [
                     1.5,
@@ -226,11 +226,11 @@ var _avatarskill_ = {
     },
     "121404": {
         "Pre": {
-            "Name": "Karmic Perpetuation",
+            "Name": "시왕의 심판, 업보 불변",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "Bounce",
-            "Desc": "When Xueyi reduces enemy Toughness with attacks, Karma will be stacked. The more Toughness is reduced, the more stacks of Karma are added, up to <b>#1[f]</b> stacks.<br>When Xueyi's allies reduce enemy Toughness with attacks, Xueyi gains <b>#3[f]</b> stack(s) of Karma.<br>When Karma reaches the max number of stacks, consumes all current Karma stacks and immediately launches a <u>follow-up attack</u> against an enemy target, dealing DMG for 3 times, with each time dealing Quantum DMG equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of Xueyi's ATK to a single random enemy. This follow-up attack will not add Karma stacks.",
+            "Type": "특성",
+            "Tag": "바운스",
+            "Desc": "설의의 공격으로 적의 강인성을 소모하면, [업보] 스택 수를 중첩한다. 소모된 강인성이 많을수록 중첩되는 [업보] 스택 수가 증가한다. 최대 중첩수: <b>#1[f]</b>스택<br>설의 동료의 공격으로 적의 강인성을 소모하면, 설의는 [업보]를 <b>#3[f]</b>스택 중첩한다.<br>[업보]를 최대치까지 중첩하면 현재 모든 [업보]를 소모하고 즉시 적에게 <u>추가 공격</u>을 발동해 피해를 3회 주고, 피해를 줄 때마다 랜덤 단일 적에게 설의 공격력의 @<b>#2[p]</b>#만큼 양자 속성 피해를 준다. 해당 추가 공격은 [업보]를 중첩할 수 없다<br><br>@<b>추가 공격</b>#<br>조건을 만족하면 자동으로 발동되는 효과. 목표에게 추가로 공격을 1회 발동한다",
             "Params": [
                 [
                     8.0,
@@ -320,11 +320,11 @@ var _avatarskill_ = {
     },
     "121406": {
         "Pre": {
-            "Name": "Attack",
+            "Name": "공격",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "적을 공격하며, 전투 진입 후 적에게 대응하는 속성의 강인성을 소모시킨다",
             "Params": [
                 []
             ],
@@ -341,11 +341,11 @@ var _avatarskill_ = {
     },
     "121407": {
         "Pre": {
-            "Name": "Summary Execution",
+            "Name": "즉참",
             "MaxLevel": 1,
-            "Type": "Technique",
+            "Type": "비술",
             "Tag": "",
-            "Desc": "Immediately attacks the enemy. After entering combat, deals <b>#1[p]</b> of Xueyi's ATK as Quantum DMG to all enemies.",
+            "Desc": "적을 바로 공격하며, 전투 진입 후 모든 적에게 설의 공격력의 <b>#1[p]</b>만큼 양자 속성 피해를 준다",
             "Params": [
                 [
                     0.8

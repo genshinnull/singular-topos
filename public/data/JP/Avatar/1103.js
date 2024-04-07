@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "110301": {
         "Pre": {
-            "Name": "Roaring Thunderclap",
+            "Name": "雷鳴音階",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Lightning DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Serval's ATK to a single enemy.",
+            "Type": "通常攻撃",
+            "Tag": "単体攻撃",
+            "Desc": "指定した敵単体にセーバルの攻撃力@ <b>#1[p]</b> #分の雷属性ダメージを与える。",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "110302": {
         "Pre": {
-            "Name": "Lightning Flash",
+            "Name": "スパーク",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Blast",
-            "Desc": "Deals Lightning DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Serval's ATK to a single enemy and Lightning DMG equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of Serval's ATK to enemies adjacent to it, with a <b>#3[p]</b> <u>base chance</u> for enemies hit to become Shocked for <b>#4[f]</b> turn(s).<br>While Shocked, enemies take Lightning DoT equal to <color style='color:#f29e38;'><b>#5[p]</b></color> of Serval's ATK at the beginning of each turn.",
+            "Type": "戦闘スキル",
+            "Tag": "拡散攻撃",
+            "Desc": "指定した敵単体にセーバルの攻撃力@ <b>#1[p]</b> #分の雷属性ダメージを与え、隣接する敵にセーバルの攻撃力@ <b>#2[p]</b> #分の雷属性ダメージを与える。さらに <b>#3[p]</b> の<u>基礎確率</u>で攻撃を受けた敵を感電状態にする、 <b>#4[f]</b> ターン継続。<br>感電状態の敵はターンが回ってくるたびに、セーバルの攻撃力@ <b>#5[p]</b> #分の雷属性持続ダメージを受ける。",
             "Params": [
                 [
                     0.7,
@@ -175,11 +175,11 @@ var _avatarskill_ = {
     },
     "110303": {
         "Pre": {
-            "Name": "Here Comes the Mechanical Fever",
+            "Name": "機械ブーム登場！",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "AoE",
-            "Desc": "Deals Lightning DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Serval's ATK to all enemies. Enemies already Shocked will extend the duration of their Shock state by <b>#2[f]</b> turn(s).",
+            "Type": "必殺技",
+            "Tag": "全体攻撃",
+            "Desc": "敵全体にセーバルの攻撃力@ <b>#1[p]</b> #分の雷属性ダメージを与え、敵の感電状態+ <b>#2[f]</b> ターン。",
             "Params": [
                 [
                     1.08,
@@ -256,11 +256,11 @@ var _avatarskill_ = {
     },
     "110304": {
         "Pre": {
-            "Name": "Galvanic Chords",
+            "Name": "情熱コード",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "Enhance",
-            "Desc": "After Serval attacks, deals <u>Additional</u> Lightning DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Serval's ATK to all Shocked enemies.",
+            "Type": "天賦",
+            "Tag": "強化",
+            "Desc": "攻撃を行った後、すべての感電状態の敵にセーバルの攻撃力@ <b>#1[p]</b> #分の雷属性<u>付加ダメージ</u>を与える。<br><br>@<b>付加ダメージ</b>#<br>攻撃を受けたターゲットがさらにダメージを1回受ける。このダメージは攻撃とは見なされない。",
             "Params": [
                 [
                     0.36
@@ -320,11 +320,11 @@ var _avatarskill_ = {
     },
     "110306": {
         "Pre": {
-            "Name": "Attack",
+            "Name": "攻撃",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "敵を攻撃。戦闘に入った後、敵の対応する属性の靭性を削る。",
             "Params": [
                 []
             ],
@@ -341,11 +341,11 @@ var _avatarskill_ = {
     },
     "110307": {
         "Pre": {
-            "Name": "Good Night, Belobog",
+            "Name": "おやすみ、ベロブルグ",
             "MaxLevel": 1,
-            "Type": "Technique",
+            "Type": "秘技",
             "Tag": "",
-            "Desc": "Immediately attacks the enemy. After entering battle, deals Lightning DMG equal to <b>#4[p]</b> of Serval's ATK to a random enemy, with a <b>#1[p]</b> <u>base chance</u> for all enemies to become Shocked for <b>#3[f]</b> turn(s).<br>While Shocked, enemies will take Lightning DoT equal to <b>#2[p]</b> of Serval's ATK at the beginning of each turn.",
+            "Desc": "敵を攻撃。戦闘に入った後、ランダムな敵単体にセーバルの攻撃力 <b>#4[p]</b> 分の雷属性ダメージを与え、 <b>#1[p]</b> の<u>基礎確率</u>で敵単体それぞれに感電状態を付与する、 <b>#3[f]</b> ターン継続。<br>感電状態の敵はターンが回ってくるたびに、セーバルの攻撃力 <b>#2[p]</b> 分の雷属性持続ダメージを受ける。",
             "Params": [
                 [
                     1.0,

@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "130301": {
         "Pre": {
-            "Name": "Threading Fragrance",
+            "Name": "그윽한 일침",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Ice DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Ruan Mei's ATK to a single target enemy.",
+            "Type": "일반 공격",
+            "Tag": "단일 공격",
+            "Desc": "지정된 단일 적에게 완•매 공격력의 @<b>#1[p]</b>#만큼 얼음 속성 피해를 가한다",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "130302": {
         "Pre": {
-            "Name": "String Sings Slow Swirls",
+            "Name": "우아한 연주",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Support",
-            "Desc": "After using her Skill, Ruan Mei gains Overtone, lasting for <b>#3[f]</b> turn(s). This duration decreases by 1 at the start of Ruan Mei's turn. When Ruan Mei has Overtone, all allies' DMG increases by <color style='color:#f29e38;'><b>#1[p]</b></color> and Weakness Break Efficiency increases by <b>#2[p]</b>.",
+            "Type": "전투 스킬",
+            "Tag": "서포트",
+            "Desc": "전투 스킬 발동 후 완•매는 [현의 여음]을 획득한다. 지속 시간: <b>#3[f]</b>턴. 완•매의 턴이 시작될 때마다 지속 턴 횟수는 1 감소한다. 완•매가 [현의 여음]을 보유하면 모든 아군의 피해가 @<b>#1[p]</b># 증가하며 약점 격파 효율이 <b>#2[p]</b> 증가한다",
             "Params": [
                 [
                     0.16,
@@ -145,11 +145,11 @@ var _avatarskill_ = {
     },
     "130303": {
         "Pre": {
-            "Name": "Petals to Stream, Repose in Dream",
+            "Name": "꽃잎에 인 물결, 옷을 물들인 꽃",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "Support",
-            "Desc": "Ruan Mei deploys a field that lasts for <b>#2[f]</b> turns. The field's duration decreases by 1 at the start of her turn.<br>While inside the field, all allies' All-Type RES PEN increases by <color style='color:#f29e38;'><b>#1[p]</b></color> and their attacks apply Thanatoplum Rebloom to the enemies hit.<br>When these enemies attempt to recover from Weakness Break, Thanatoplum Rebloom is triggered, extending the duration of their Weakness Break, delaying their action by an amount equal to <b>#3[p]</b> of Ruan Mei's Break Effect plus <b>#4[p]</b>, and dealing Break DMG equal to <color style='color:#f29e38;'><b>#5[p]</b></color> of Ruan Mei's Ice Break DMG.<br>Enemy targets cannot have Thanatoplum Rebloom re-applied to them until they recover from Weakness Break.",
+            "Type": "필살기",
+            "Tag": "서포트",
+            "Desc": "완•매가 <b>#2[f]</b>턴간 결계를 펼치고, 자신의 턴이 시작될 때마다 지속 턴 횟수가 1 감소한다.<br>결계 안에 있는 모든 아군의 모든 속성 저항 관통이 @<b>#1[p]</b># 증가하고, 공격 시 적에게 [다시 핀 매화]를 부여한다.<br>[다시 핀 매화]는 적이 <u>약점 격파 상태</u>에서 회복하려고 할 때 발동하며, 목표의 <u>약점 격파 상태</u>를 연장하고 <u>행동 게이지를 감소</u>시킨다. 감소 수치는 완매 격파 특수효과의 <b>#3[p]</b>에 <b>#4[p]</b>를 더한 값이며, 해당 목표에게 격파 피해를 완•매의 얼음 속성 <u>격파 피해</u>의 @<b>#5[p]</b>#만큼 가한다.<br>적이 <u>약점 격파 상태</u>에서 회복하기 전까지는 [다시 핀 매화]를 추가로 부여할 수 없다<br><br>@<b>약점 격파 상태</b>#<br>적의 강인성이 소모되어 0이 됐을 시 진입하는 특수한 상태. 해당 상태에 진입한 목표는 행동 게이지가 감소한다<br><br>@<b>행동 게이지 감소</b>#<br>목표의 다음 행동 전 대기 간격을 연장한다<br><br>@<b>격파 피해</b>#<br>격파 특수효과를 제외한 자신의 기타 속성치 버프의 피해 유형을 받지 않는다. 캐릭터 레벨, 적 최대 강인성 수치가 높을수록 가하는 격파 피해도 증가한다",
             "Params": [
                 [
                     0.15,
@@ -271,11 +271,11 @@ var _avatarskill_ = {
     },
     "130304": {
         "Pre": {
-            "Name": "Somatotypical Helix",
+            "Name": "프랙탈 나선",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "Support",
-            "Desc": "Increases SPD by <color style='color:#f29e38;'><b>#1[p]</b></color> for the team (excluding this character). When allies Break an enemy target's Weakness, Ruan Mei deals to this enemy target Break DMG equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of her Ice Break DMG.",
+            "Type": "특성",
+            "Tag": "서포트",
+            "Desc": "자신을 제외한 동료의 속도가 @<b>#1[p]</b># 증가한다. 모든 아군이 적의 약점을 격파하면 완•매는 해당 목표에게 자신의 얼음 속성 격파 피해의 @<b>#2[p]</b>#만큼 <u>격파 피해</u>를 가한다",
             "Params": [
                 [
                     0.08,
@@ -350,11 +350,11 @@ var _avatarskill_ = {
     },
     "130306": {
         "Pre": {
-            "Name": "Attack",
+            "Name": "공격",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "적을 공격하며, 전투 진입 후 적에게 대응하는 속성의 강인성을 소모시킨다",
             "Params": [
                 []
             ],
@@ -371,11 +371,11 @@ var _avatarskill_ = {
     },
     "130307": {
         "Pre": {
-            "Name": "Silken Serenade",
+            "Name": "매무새를 가다듬으며",
             "MaxLevel": 1,
-            "Type": "Technique",
-            "Tag": "Enhance",
-            "Desc": "After using the Technique, gains Silken Serenade. At the start of the next battle, automatically triggers the Skill for <b>#1[f]</b> time(s) without consuming Skill Points.<br>In Simulated Universe, when Ruan Mei has Silken Serenade, the team actively attacking enemies will always be regarded as attacking their Weakness to enter battle, and this attack can reduce all enemies' Toughness regardless of Weakness types. When breaking Weakness, triggers Weakness Break Effect corresponding to the attacker's Type. For every Blessing in possession (up to a maximum of <b>#4[f]</b> Blessings), additionally increases the Toughness-Reducing DMG of this attack by <b>#2[p]</b>. After breaking an enemy target's Weakness, additionally deals to the enemy target Break DMG equal to <b>#3[p]</b> of Ruan Mei's Ice Break DMG.",
+            "Type": "비술",
+            "Tag": "강화",
+            "Desc": "비술을 사용하면 [매무새를 가다듬으며]를 획득하고 다음 전투가 시작될 때 자동으로 전투 스킬을 <b>#1[f]</b>회 발동하며, 이번 발동은 전투 스킬 포인트를 소모하지 않는다.<br>시뮬레이션 우주에서 완•매가 [매무새를 가다듬으며]를 보유했을 때 아군이 적을 선공하면 약점을 이용해 전투에 진입한 것으로 간주되며, 이번 공격은 약점 속성을 무시하고 모든 적의 강인성을 소모시킨다. 약점을 격파하면 공격자 속성의 약점 격파 효과를 발동한다. 축복을 1개 보유할 때마다 이번 공격으로 가하는 강인성 피해가 추가로 <b>#2[p]</b> 증가하고, 적의 약점을 격파한 후 해당 적에게 격파 피해를 완•매의 얼음 속성 격파 피해의 <b>#3[p]</b>만큼 가한다. (최대 <b>#4[f]</b>개의 축복까지 계산)",
             "Params": [
                 [
                     1.0,

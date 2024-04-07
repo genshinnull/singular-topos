@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "100901": {
         "Pre": {
-            "Name": "Spectrum Beam",
+            "Name": "스펙트럼 빔",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Fire DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Asta's ATK to a single enemy.",
+            "Type": "일반 공격",
+            "Tag": "단일 공격",
+            "Desc": "지정된 단일 적에게 아스타 공격력 @<b>#1[p]</b>#만큼의 화염 속성 피해를 가한다",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "100902": {
         "Pre": {
-            "Name": "Meteor Storm",
+            "Name": "메테오 스톰",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Bounce",
-            "Desc": "Deals Fire DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Asta's ATK to a single enemy and further deals DMG for 4 extra times, with each time dealing Fire DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Asta's ATK to a random enemy.",
+            "Type": "전투 스킬",
+            "Tag": "바운스",
+            "Desc": "지정된 단일 적에게 아스타 공격력 @<b>#1[p]</b>#만큼의 화염 속성 피해를 주며, 추가로 피해를 4회 가한다. 피해를 가할 때마다 임의의 단일 적에게 아스타 공격력 @<b>#1[p]</b>#만큼의 화염 속성 피해를 준다",
             "Params": [
                 [
                     0.25
@@ -115,11 +115,11 @@ var _avatarskill_ = {
     },
     "100903": {
         "Pre": {
-            "Name": "Astral Blessing",
+            "Name": "별하늘의 축언",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "Support",
-            "Desc": "Increases SPD of all allies by <color style='color:#f29e38;'><b>#1[f]</b></color> for <b>#2[f]</b> turn(s).",
+            "Type": "필살기",
+            "Tag": "서포트",
+            "Desc": "모든 아군의 속도가 @<b>#1[f]</b>#pt 증가한다. 지속 시간: <b>#2[f]</b>턴",
             "Params": [
                 [
                     36.0,
@@ -196,11 +196,11 @@ var _avatarskill_ = {
     },
     "100904": {
         "Pre": {
-            "Name": "Astrometry",
+            "Name": "천체학",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "Support",
-            "Desc": "Gains 1 stack of Charging for every different enemy hit by Asta plus an extra stack if the enemy hit has Fire Weakness.<br>For every stack of Charging Asta has, all allies' ATK increases by <color style='color:#f29e38;'><b>#1[p]</b></color>, up to <b>#2[f]</b> time(s).<br>Starting from her second turn, Asta's Charging stack count is reduced by <b>#3[f]</b> at the beginning of every turn.",
+            "Type": "특성",
+            "Tag": "서포트",
+            "Desc": "다른 적을 명중할 때마다 에너지 충전을 1스택 획득하며 피격된 적의 약점이 화염 속성일 경우 추가로 에너지 충전 1스택을 획득한다.<br>아스타가 에너지 충전을 1스택 보유할 때마다 모든 아군의 공격력이 @<b>#1[p]</b># 증가한다. 해당 효과 최대 중첩수: <b>#2[f]</b>스택.<br>자신의 2번째 턴부터 새로운 턴이 시작될 때마다 충전 스택이 <b>#3[f]</b>스택 감소한다",
             "Params": [
                 [
                     0.07,
@@ -290,11 +290,11 @@ var _avatarskill_ = {
     },
     "100906": {
         "Pre": {
-            "Name": "Attack",
+            "Name": "공격",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "적을 공격하며, 전투 진입 후 적에게 대응하는 속성의 강인성을 소모시킨다",
             "Params": [
                 []
             ],
@@ -311,11 +311,11 @@ var _avatarskill_ = {
     },
     "100907": {
         "Pre": {
-            "Name": "Miracle Flash",
+            "Name": "미라클 플래쉬",
             "MaxLevel": 1,
-            "Type": "Technique",
+            "Type": "비술",
             "Tag": "",
-            "Desc": "Immediately attacks the enemy. After entering battle, deals Fire DMG equal to <b>#1[p]</b> of Asta's ATK to all enemies.",
+            "Desc": "적을 바로 공격하며, 전투 진입 후 모든 적에게 아스타 공격력 <b>#1[p]</b>만큼의 화염 속성 피해를 가한다",
             "Params": [
                 [
                     0.5

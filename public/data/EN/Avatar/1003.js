@@ -7,7 +7,7 @@ var _avatarskill_ = {
             "MaxLevel": 9,
             "Type": "Basic ATK",
             "Tag": "Single Target",
-            "Desc": "Deals Fire DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Himeko's ATK to a single enemy.",
+            "Desc": "Deals Fire DMG equal to @<b>#1[p]</b># of Himeko's ATK to a single enemy.",
             "Params": [
                 [
                     0.5
@@ -54,7 +54,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Skill",
             "Tag": "Blast",
-            "Desc": "Deals Fire DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Himeko's ATK to a single enemy and Fire DMG equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of Himeko's ATK to enemies adjacent to it.",
+            "Desc": "Deals Fire DMG equal to @<b>#1[p]</b># of Himeko's ATK to a single enemy and Fire DMG equal to @<b>#2[p]</b># of Himeko's ATK to enemies adjacent to it.",
             "Params": [
                 [
                     1.0,
@@ -134,7 +134,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Ultimate",
             "Tag": "AoE",
-            "Desc": "Deals Fire DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Himeko's ATK to all enemies. Himeko regenerates <b>#2[f]</b> extra Energy for each enemy defeated.",
+            "Desc": "Deals Fire DMG equal to @<b>#1[p]</b># of Himeko's ATK to all enemies. Himeko regenerates <b>#2[f]</b> extra Energy for each enemy defeated.",
             "Params": [
                 [
                     1.38,
@@ -215,7 +215,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Talent",
             "Tag": "AoE",
-            "Desc": "When an enemy is inflicted with Weakness Break, Himeko gains 1 point of Charge (max <b>#2[f]</b> points).<br>If Himeko is fully Charged when an ally performs an attack, Himeko immediately performs 1 <u>follow-up attack</u> and deals Fire DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of her ATK to all enemies, consuming all Charge points.<br>At the start of the battle, Himeko gains 1 point of Charge.",
+            "Desc": "When an enemy is inflicted with Weakness Break, Himeko gains 1 point of Charge (max <b>#2[f]</b> points).<br>If Himeko is fully Charged when an ally performs an attack, Himeko immediately performs 1 <u>follow-up attack</u> and deals Fire DMG equal to @<b>#1[p]</b># of her ATK to all enemies, consuming all Charge points.<br>At the start of the battle, Himeko gains 1 point of Charge.<br><br>@<b>Follow-Up Attack</b>#<br>Unleashes an extra attack on the target. This effect is triggered automatically when requirements are met.",
             "Params": [
                 [
                     0.7,

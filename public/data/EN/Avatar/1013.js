@@ -7,7 +7,7 @@ var _avatarskill_ = {
             "MaxLevel": 9,
             "Type": "Basic ATK",
             "Tag": "Single Target",
-            "Desc": "Deals Ice DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Herta's ATK to a single enemy.",
+            "Desc": "Deals Ice DMG equal to @<b>#1[p]</b># of Herta's ATK to a single enemy.",
             "Params": [
                 [
                     0.5
@@ -54,7 +54,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Skill",
             "Tag": "AoE",
-            "Desc": "Deals Ice DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Herta's ATK to all enemies. If the enemy's HP percentage is <b>#2[p]</b> or higher, DMG dealt to this target increases by <b>#3[p]</b>.",
+            "Desc": "Deals Ice DMG equal to @<b>#1[p]</b># of Herta's ATK to all enemies. If the enemy's HP percentage is <b>#2[p]</b> or higher, DMG dealt to this target increases by <b>#3[p]</b>.",
             "Params": [
                 [
                     0.5,
@@ -149,7 +149,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Ultimate",
             "Tag": "AoE",
-            "Desc": "Deals Ice DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Herta's ATK to all enemies.",
+            "Desc": "Deals Ice DMG equal to @<b>#1[p]</b># of Herta's ATK to all enemies.",
             "Params": [
                 [
                     1.2
@@ -215,7 +215,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Talent",
             "Tag": "AoE",
-            "Desc": "When an ally's attack causes an enemy's HP percentage to fall to <b>#1[p]</b> or lower, Herta will launch a <u>follow-up attack</u>, dealing Ice DMG equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of Herta's ATK to all enemies.",
+            "Desc": "When an ally's attack causes an enemy's HP percentage to fall to <b>#1[p]</b> or lower, Herta will launch a <u>follow-up attack</u>, dealing Ice DMG equal to @<b>#2[p]</b># of Herta's ATK to all enemies.<br><br>@<b>Follow-Up Attack</b>#<br>Unleashes an extra attack on the target. This effect is triggered automatically when requirements are met.",
             "Params": [
                 [
                     0.5,

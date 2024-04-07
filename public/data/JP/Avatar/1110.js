@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "111001": {
         "Pre": {
-            "Name": "Ice Crampon Technique",
+            "Name": "アイスクライミングテクニック",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Quantum DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of this character's Max HP to a single enemy.",
+            "Type": "通常攻撃",
+            "Tag": "単体攻撃",
+            "Desc": "指定した敵単体に自身の最大HP@ <b>#1[p]</b> #分の量子属性ダメージを与える。",
             "Params": [
                 [
                     0.25
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "111002": {
         "Pre": {
-            "Name": "Salted Camping Cans",
+            "Name": "塩漬け野営缶詰",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Restore",
-            "Desc": "Applies \"Survival Response\" to a single target ally and increases their Max HP by <color style='color:#f29e38;'><b>#1[p]</b></color> of Lynx's Max HP plus <color style='color:#f29e38;'><b>#2[f]</b></color>. If the target ally is a character on the Path of Destruction or Preservation, the chance of them being attacked by enemies will greatly increase. \"Survival Response\" lasts for <b>#3[f]</b> turn(s).<br>Restores the target's HP by <color style='color:#f29e38;'><b>#4[p]</b></color> of Lynx's Max HP plus <color style='color:#f29e38;'><b>#5[f]</b></color>.<br>Hidden Stat: #6[f]",
+            "Type": "戦闘スキル",
+            "Tag": "回復",
+            "Desc": "指定した味方単体に「サバイバル反応」を付与し、最大HPをリンクスの最大HP@ <b>#1[p]</b> #+@ <b>#2[f]</b> #分アップさせる。その味方が「壊滅」または「存護」の運命にある場合、敵に攻撃される確率が大幅アップ。「サバイバル反応」は <b>#3[f]</b> ターン継続。<br>「サバイバル反応」を付与された味方は、HPをリンクスの最大HP@ <b>#4[p]</b> #+@ <b>#5[f]</b> #回復する。",
             "Params": [
                 [
                     0.05,
@@ -190,11 +190,11 @@ var _avatarskill_ = {
     },
     "111003": {
         "Pre": {
-            "Name": "Snowfield First Aid",
+            "Name": "雪原救急処置",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "Restore",
-            "Desc": "Dispels <b>#1[f]</b> <u>debuff(s)</u> from all allies and immediately restores their respective HP by an amount equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of Lynx's Max HP plus <color style='color:#f29e38;'><b>#3[f]</b></color>.",
+            "Type": "必殺技",
+            "Tag": "回復",
+            "Desc": "味方全体の<u>デバフ</u>を <b>#1[f]</b> つ解除し、味方全体のHPをリンクスの最大HP@ <b>#2[p]</b> #+@ <b>#3[f]</b> #回復する。<br><br>@<b>デバフ</b>#<br>戦闘に不利な効果をもたらす持続状態。特殊な説明がない限り解除可能。",
             "Params": [
                 [
                     1.0,
@@ -286,11 +286,11 @@ var _avatarskill_ = {
     },
     "111004": {
         "Pre": {
-            "Name": "Outdoor Survival Experience",
+            "Name": "野外サバイバル経験",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "Restore",
-            "Desc": "When using Lynx's Skill or Ultimate, applies continuous healing to the target ally for <b>#1[f]</b> turn(s), restoring the target ally's HP by an amount equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of Lynx's Max HP plus <color style='color:#f29e38;'><b>#3[f]</b></color> at the start of each turn. If the target has \"Survival Response,\" the continuous healing effect additionally restores HP by an amount equal to <color style='color:#f29e38;'><b>#4[p]</b></color> of Lynx's Max HP plus <color style='color:#f29e38;'><b>#5[f]</b></color>.",
+            "Type": "天賦",
+            "Tag": "回復",
+            "Desc": "戦闘スキルまたは必殺技を発動した時、ターゲットに <b>#1[f]</b> ターン継続する持続治癒効果を付与する。その味方のターンが回ってくるたびに、リンクスの最大HP@ <b>#2[p]</b> #+@ <b>#3[f]</b> #のHPを回復する。味方が「サバイバル反応」を持つ場合、持続治癒効果がさらにリンクスの最大HP@ <b>#4[p]</b> #+@ <b>#5[f]</b> #アップする。",
             "Params": [
                 [
                     2.0,
@@ -410,11 +410,11 @@ var _avatarskill_ = {
     },
     "111006": {
         "Pre": {
-            "Name": "Attack",
+            "Name": "攻撃",
             "MaxLevel": 1,
             "Type": "",
-            "Tag": "Single Target",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Tag": "単体攻撃",
+            "Desc": "敵を攻撃。戦闘に入った後、敵の対応する属性の靭性を削る。",
             "Params": [
                 []
             ],
@@ -431,11 +431,11 @@ var _avatarskill_ = {
     },
     "111007": {
         "Pre": {
-            "Name": "Chocolate Energy Bar",
+            "Name": "チョコエネルギーバー",
             "MaxLevel": 1,
-            "Type": "Technique",
-            "Tag": "Restore",
-            "Desc": "After Lynx uses her Technique, at the start of the next battle, all allies are granted her Talent's continuous healing effect, lasting for <b>#1[f]</b> turn(s).",
+            "Type": "秘技",
+            "Tag": "回復",
+            "Desc": "秘技を使用した後、次の戦闘開始時、味方全体にリンクスの天賦による持続治癒効果を付与する、 <b>#1[f]</b> ターン継続。",
             "Params": [
                 [
                     2.0

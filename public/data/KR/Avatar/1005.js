@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "100501": {
         "Pre": {
-            "Name": "Midnight Tumult",
+            "Name": "소란스러운 밤",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Lightning DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Kafka's ATK to a single enemy.",
+            "Type": "일반 공격",
+            "Tag": "단일 공격",
+            "Desc": "지정된 단일 적에게 카프카 공격력의 @<b>#1[p]</b>#만큼 번개 속성 피해를 가한다",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "100502": {
         "Pre": {
-            "Name": "Caressing Moonlight",
+            "Name": "달빛의 어루만짐",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Blast",
-            "Desc": "Deals Lightning DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Kafka's ATK to a target enemy and Lightning DMG equal to <color style='color:#f29e38;'><b>#3[p]</b></color> of Kafka's ATK to enemies adjacent to it.<br>If the target enemy is currently receiving DoT, all DoTs currently placed on that enemy immediately produce DMG equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of their original DMG.",
+            "Type": "전투 스킬",
+            "Tag": "확산",
+            "Desc": "지정된 단일 적에게 카프카 공격력의 @<b>#1[p]</b>#만큼 번개 속성 피해를 가하고, 인접한 목표에게 카프카 공격력의 @<b>#3[p]</b>#만큼 번개 속성 피해를 가한다.<br>지정된 단일 적이 지속 피해 상태인 경우, 현재 해당 적이 받는 모든 지속 피해는 즉시 기존 피해 @<b>#2[p]</b>#만큼의 피해를 생성한다",
             "Params": [
                 [
                     0.8,
@@ -145,11 +145,11 @@ var _avatarskill_ = {
     },
     "100503": {
         "Pre": {
-            "Name": "Twilight Trill",
+            "Name": "비극 끝의 떨리는 소리",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "AoE",
-            "Desc": "Deals Lightning DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Kafka's ATK to all enemies, with a <b>#2[p]</b> <u>base chance</u> for enemies hit to become Shocked and immediately take DMG from their current Shock state, equal to <color style='color:#f29e38;'><b>#5[p]</b></color> of its original DMG. Shock lasts for <b>#3[f]</b> turn(s).<br>While Shocked, enemies receive Lightning DoT equal to <color style='color:#f29e38;'><b>#4[p]</b></color> of Kafka's ATK at the beginning of each turn.",
+            "Type": "필살기",
+            "Tag": "범위 공격",
+            "Desc": "모든 적에게 카프카 공격력의 @<b>#1[p]</b>#만큼 번개 속성 피해를 가하고, 피격된 적을 <b>#2[p]</b>의 <u>기본 확률</u>로 감전 상태에 빠트리며, 현재 받는 감전 상태는 즉시 기존 피해 @<b>#5[p]</b>#만큼의 피해를 생성한다. 감전 상태 지속 시간: <b>#3[f]</b>턴<br>감전 상태인 적은 턴이 시작될 때마다 카프카 공격력의 @<b>#4[p]</b>#만큼 번개 속성 지속 피해를 받는다",
             "Params": [
                 [
                     0.48,
@@ -271,11 +271,11 @@ var _avatarskill_ = {
     },
     "100504": {
         "Pre": {
-            "Name": "Gentle but Cruel",
+            "Name": "상냥함이 곧 잔혹함",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "Single Target",
-            "Desc": "After an ally of Kafka's uses Basic ATK on an enemy target, Kafka immediately launches 1 <u>follow-up attack</u> and deals Lightning DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of her ATK to that target, with a <b>#2[p]</b> <u>base chance</u> to inflict Shock equivalent to that applied by her Ultimate to the attacked enemy target, lasting for <b>#3[f]</b> turns. This effect can only be triggered 1 time per turn.",
+            "Type": "특성",
+            "Tag": "단일 공격",
+            "Desc": "카프카의 동료가 적에게 일반 공격을 발동하면 카프카는 즉시 <u>추가 공격</u>을 발동하고 해당 목표에게 카프카 공격력의 @<b>#1[p]</b>#만큼 번개 속성 피해를 주며, <b>#2[p]</b>의 <u>기본 확률</u>로 피격된 적을 필살기와 동일한 감전 상태에 빠트린다. 감전 상태 지속 시간: <b>#3[f]</b>턴. 해당 효과는 턴마다 1회만 발동한다<br><br>@<b>추가 공격</b>#<br>조건을 만족하면 자동으로 발동되는 효과. 목표에게 추가로 공격을 1회 발동한다",
             "Params": [
                 [
                     0.42,
@@ -365,11 +365,11 @@ var _avatarskill_ = {
     },
     "100506": {
         "Pre": {
-            "Name": "Attack",
+            "Name": "공격",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "적을 공격하며, 전투 진입 후 적에게 대응하는 속성의 강인성을 소모시킨다",
             "Params": [
                 []
             ],
@@ -386,11 +386,11 @@ var _avatarskill_ = {
     },
     "100507": {
         "Pre": {
-            "Name": "Mercy Is Not Forgiveness",
+            "Name": "자비와 무관한 용서",
             "MaxLevel": 1,
-            "Type": "Technique",
+            "Type": "비술",
             "Tag": "",
-            "Desc": "Immediately attacks all enemies within a set range. After entering battle, deals Lightning DMG equal to <b>#3[p]</b> of Kafka's ATK to all enemies, with a <b>#1[p]</b> <u>base chance</u> to inflict Shock equivalent to that applied by her Ultimate on every enemy target for <b>#2[f]</b> turn(s).",
+            "Desc": "일정 범위 내 모든 적을 바로 공격하며, 전투 진입 후 모든 적에게 카프카 공격력의 <b>#3[p]</b>만큼 번개 속성 피해를 가하고, <b>#1[p]</b>의 <u>기본 확률</u>로 각 단일 적을 필살기와 동일한 감전 상태에 빠트린다. 지속 시간: <b>#2[f]</b>턴",
             "Params": [
                 [
                     1.0,

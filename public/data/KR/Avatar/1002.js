@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "100201": {
         "Pre": {
-            "Name": "Cloudlancer Art: North Wind",
+            "Name": "운기 창술•삭풍",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Wind DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Dan Heng's ATK to a single enemy.",
+            "Type": "일반 공격",
+            "Tag": "단일 공격",
+            "Desc": "지정된 단일 적에게 단항 공격력 @<b>#1[p]</b>#만큼의 바람 속성 피해를 가한다",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "100202": {
         "Pre": {
-            "Name": "Cloudlancer Art: Torrent",
+            "Name": "운기 창술•질우",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Single Target",
-            "Desc": "Deals Wind DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Dan Heng's ATK to a single enemy.<br>On a CRIT Hit, there is a <b>#4[p]</b> <u>base chance</u> to reduce the target's SPD by <b>#2[p]</b> for <b>#3[f]</b> turn(s).",
+            "Type": "전투 스킬",
+            "Tag": "단일 공격",
+            "Desc": "지정된 단일 적에게 단항 공격력 @<b>#1[p]</b>#만큼의 바람 속성 피해를 가한다.<br>전투 스킬 피해로 치명타 발동 시 <b>#4[p]</b>의 <u>기본 확률</u>로 피격된 적의 속도를 <b>#2[p]</b> 감소시킨다. 지속 시간: <b>#3[f]</b>턴",
             "Params": [
                 [
                     1.3,
@@ -160,11 +160,11 @@ var _avatarskill_ = {
     },
     "100203": {
         "Pre": {
-            "Name": "Ethereal Dream",
+            "Name": "동천환화, 기나긴 꿈",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "Single Target",
-            "Desc": "Deals Wind DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Dan Heng's ATK to a single enemy. If the enemy is Slowed, the Ultimate's DMG multiplier increases by <color style='color:#f29e38;'><b>#2[p]</b></color>.",
+            "Type": "필살기",
+            "Tag": "단일 공격",
+            "Desc": "지정된 단일 적에게 단항 공격력 @<b>#1[p]</b>#만큼의 바람 속성 피해를 가한다. 피격된 적이 감속 상태인 경우 필살기로 가하는 피해 배율이 @<b>#2[p]</b># 증가한다",
             "Params": [
                 [
                     2.4,
@@ -241,11 +241,11 @@ var _avatarskill_ = {
     },
     "100204": {
         "Pre": {
-            "Name": "Superiority of Reach",
+            "Name": "각자의 장점",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "Enhance",
-            "Desc": "When Dan Heng is the target of an ally's ability, his next attack's Wind <u>RES PEN</u> increases by <color style='color:#f29e38;'><b>#1[p]</b></color>. This effect can be triggered again after <b>#2[f]</b> turn(s).",
+            "Type": "특성",
+            "Tag": "강화",
+            "Desc": "단항이 아군 스킬의 발동 목표가 되면, 다음 공격의 바람 속성 <u>저항 관통</u>이 @<b>#1[p]</b># 증가한다. 해당 효과는 <b>#2[f]</b>턴 후 다시 발동할 수 있다",
             "Params": [
                 [
                     0.18,
@@ -320,11 +320,11 @@ var _avatarskill_ = {
     },
     "100206": {
         "Pre": {
-            "Name": "Attack",
+            "Name": "공격",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "적을 공격하며, 전투 진입 후 적에게 대응하는 속성의 강인성을 소모시킨다",
             "Params": [
                 []
             ],
@@ -341,11 +341,11 @@ var _avatarskill_ = {
     },
     "100207": {
         "Pre": {
-            "Name": "Splitting Spearhead",
+            "Name": "섬멸의 칼날",
             "MaxLevel": 1,
-            "Type": "Technique",
-            "Tag": "Enhance",
-            "Desc": "After Dan Heng uses his Technique, his ATK increases by <b>#1[p]</b> at the start of the next battle for <b>#2[f]</b> turn(s).",
+            "Type": "비술",
+            "Tag": "강화",
+            "Desc": "비술 발동 후 다음 전투 시작 시 단항의 공격력이 <b>#1[p]</b> 증가한다. 지속 시간: <b>#2[f]</b>턴",
             "Params": [
                 [
                     0.4,

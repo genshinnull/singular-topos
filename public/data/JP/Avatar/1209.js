@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "120901": {
         "Pre": {
-            "Name": "Frost Thorn",
+            "Name": "寒光刺す霜鋒",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Ice DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Yanqing's ATK to a single enemy.",
+            "Type": "通常攻撃",
+            "Tag": "単体攻撃",
+            "Desc": "指定した敵単体に彦卿の攻撃力@ <b>#1[p]</b> #分の氷属性ダメージを与える。",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "120902": {
         "Pre": {
-            "Name": "Darting Ironthorn",
+            "Name": "三尺秋水",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Single Target",
-            "Desc": "Deals Ice DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Yanqing's ATK to a single enemy and activates Soulsteel Sync for 1 turn.",
+            "Type": "戦闘スキル",
+            "Tag": "単体攻撃",
+            "Desc": "指定した敵単体に彦卿の攻撃力@ <b>#1[p]</b> #分の氷属性ダメージを与え、彦卿に「智剣連心」を付与する、1ターン継続。",
             "Params": [
                 [
                     1.1
@@ -115,11 +115,11 @@ var _avatarskill_ = {
     },
     "120903": {
         "Pre": {
-            "Name": "Amidst the Raining Bliss",
+            "Name": "快雨に戯れる燕",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "Single Target",
-            "Desc": "Increases Yanqing's CRIT Rate by <b>#1[p]</b>. When Soulsteel Sync is active, increases Yanqing's CRIT DMG by an extra <color style='color:#f29e38;'><b>#2[p]</b></color>. This <u>buff</u> lasts for one turn. Afterwards, deals Ice DMG equal to <color style='color:#f29e38;'><b>#3[p]</b></color> of Yanqing's ATK to a single enemy.",
+            "Type": "必殺技",
+            "Tag": "単体攻撃",
+            "Desc": "自身の会心率+ <b>#1[p]</b> 、彦卿に「智剣連心」がある場合、さらに会心ダメージ+@ <b>#2[p]</b> #、<u>バフ</u>は1ターン継続。その後、指定した敵単体に彦卿の攻撃力@ <b>#3[p]</b> #分の氷属性ダメージを与える。<br><br>@<b>バフ</b>#<br>戦闘に有益な効果をもたらす持続状態。特殊な説明がない限り解除可能。",
             "Params": [
                 [
                     0.6,
@@ -211,11 +211,11 @@ var _avatarskill_ = {
     },
     "120904": {
         "Pre": {
-            "Name": "One With the Sword",
+            "Name": "呼影剣",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "Single Target",
-            "Desc": "When Soulsteel Sync is active, Yanqing is less likely to be attacked by enemies. Yanqing's CRIT Rate increases by <color style='color:#f29e38;'><b>#1[p]</b></color> and his CRIT DMG increases by <color style='color:#f29e38;'><b>#2[p]</b></color>. After Yanqing attacks an enemy, there is a <color style='color:#f29e38;'><b>#3[p]</b></color> <u>fixed chance</u> to perform a <u>follow-up attack</u>, dealing Ice DMG equal to <color style='color:#f29e38;'><b>#4[p]</b></color> of Yanqing's ATK to the enemy, which has a <b>#6[p]</b> <u>base chance</u> to Freeze the enemy for 1 turn.<br>The Frozen target cannot take action and receives <u>Additional</u> Ice DMG equal to <color style='color:#f29e38;'><b>#5[p]</b></color> of Yanqing's ATK at the beginning of each turn.<br>When Yanqing receives DMG, the Soulsteel Sync effect will disappear.",
+            "Type": "天賦",
+            "Tag": "単体攻撃",
+            "Desc": "彦卿に「智剣連心」がある場合、攻撃を受ける確率ダウン、自身の会心率+@ <b>#1[p]</b> #、会心ダメージ+@ <b>#2[p]</b> #。敵に攻撃を行った後、@ <b>#3[p]</b> #の<u>固定確率</u>で<u>追加攻撃</u>を行い、敵に彦卿の攻撃力@ <b>#4[p]</b> #分の氷属性ダメージを与え、 <b>#6[p]</b> の<u>基礎確率</u>で敵を凍結状態にする、1ターン継続。<br>凍結状態の敵は行動できず、ターンが回ってくるたびに彦卿の攻撃力@ <b>#5[p]</b> #分の氷属性<u>付加ダメージ</u>を受ける。<br>彦卿がダメージを受けると「智剣連心」が解除される。<br><br>@<b>追加攻撃</b>#<br>条件を満たした時に自動で発動し、さらにターゲットに攻撃を1回行う。<br><br>@<b>付加ダメージ</b>#<br>攻撃を受けたターゲットがさらにダメージを1回受ける。このダメージは攻撃とは見なされない。",
             "Params": [
                 [
                     0.15,
@@ -350,11 +350,11 @@ var _avatarskill_ = {
     },
     "120906": {
         "Pre": {
-            "Name": "Attack",
+            "Name": "攻撃",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "敵を攻撃。戦闘に入った後、敵の対応する属性の靭性を削る。",
             "Params": [
                 []
             ],
@@ -371,11 +371,11 @@ var _avatarskill_ = {
     },
     "120907": {
         "Pre": {
-            "Name": "The One True Sword",
+            "Name": "御剣真訣",
             "MaxLevel": 1,
-            "Type": "Technique",
-            "Tag": "Enhance",
-            "Desc": "After using his Technique, at the start of the next battle, Yanqing deals <b>#2[p]</b> more DMG for <b>#3[f]</b> turn(s) to enemies whose current HP is <b>#1[p]</b> or higher.",
+            "Type": "秘技",
+            "Tag": "強化",
+            "Desc": "秘技を使用した後、次の戦闘開始時、残りHPが <b>#1[p]</b> 以上の敵に対して、彦卿の与ダメージ+ <b>#2[p]</b> 、 <b>#3[f]</b> ターン継続。",
             "Params": [
                 [
                     0.5,

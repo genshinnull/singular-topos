@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "120201": {
         "Pre": {
-            "Name": "Dislodged",
+            "Name": "逐客令",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Tingyun deals Lightning DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of her ATK to a single enemy.",
+            "Type": "通常攻撃",
+            "Tag": "単体攻撃",
+            "Desc": "指定した敵単体に停雲の攻撃力@ <b>#1[p]</b> #分の雷属性ダメージを与える。",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "120202": {
         "Pre": {
-            "Name": "Soothing Melody",
+            "Name": "祥音和韻",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Support",
-            "Desc": "Grants a single ally with Benediction to increase their ATK by <color style='color:#f29e38;'><b>#2[p]</b></color>, up to <color style='color:#f29e38;'><b>#4[p]</b></color> of Tingyun's current ATK.<br>When the ally with Benediction attacks, they will deal <u>Additional</u> Lightning DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of that ally's ATK for 1 time.<br>Benediction lasts for <b>#3[f]</b> turn(s) and is only effective on the most recent receiver of Tingyun's Skill.",
+            "Type": "戦闘スキル",
+            "Tag": "サポート",
+            "Desc": "指定した味方単体に「賜福」を付与し、その味方の攻撃力+@ <b>#2[p]</b> #、攻撃力アップ量は停雲の現在の攻撃力の@ <b>#4[p]</b> #を超えない。<br>「賜福」を付与された味方が攻撃を行った後、敵にその味方の攻撃力@ <b>#1[p]</b> #分の雷属性<u>付加ダメージ</u>を1回与える。<br>「賜福」は <b>#3[f]</b> ターン継続し、停雲の戦闘スキルの最後のターゲットにのみ効果を発揮する。<br><br>@<b>付加ダメージ</b>#<br>攻撃を受けたターゲットがさらにダメージを1回受ける。このダメージは攻撃とは見なされない。",
             "Params": [
                 [
                     0.2,
@@ -160,11 +160,11 @@ var _avatarskill_ = {
     },
     "120203": {
         "Pre": {
-            "Name": "Amidst the Rejoicing Clouds",
+            "Name": "慶雲光覆儀祷",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "Support",
-            "Desc": "Regenerates <b>#1[f]</b> Energy for a single ally and increases the target's DMG by <color style='color:#f29e38;'><b>#3[p]</b></color> for <b>#2[f]</b> turn(s).",
+            "Type": "必殺技",
+            "Tag": "サポート",
+            "Desc": "指定した味方単体のEPを <b>#1[f]</b> 回復し、その味方の与ダメージ+@ <b>#3[p]</b> #、 <b>#2[f]</b> ターン継続。",
             "Params": [
                 [
                     50.0,
@@ -256,11 +256,11 @@ var _avatarskill_ = {
     },
     "120204": {
         "Pre": {
-            "Name": "Violet Sparknado",
+            "Name": "揺れる紫電",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "Enhance",
-            "Desc": "When an enemy is attacked by Tingyun, the ally with Benediction immediately deals <u>Additional</u> Lightning DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of that ally's ATK to the same enemy.",
+            "Type": "天賦",
+            "Tag": "強化",
+            "Desc": "敵が停雲の攻撃を受けた後、「賜福」を付与された味方が、その敵に自身の攻撃力@ <b>#1[p]</b> #分の雷属性<u>付加ダメージ</u>を与える。<br><br>@<b>付加ダメージ</b>#<br>攻撃を受けたターゲットがさらにダメージを1回受ける。このダメージは攻撃とは見なされない。",
             "Params": [
                 [
                     0.3
@@ -320,11 +320,11 @@ var _avatarskill_ = {
     },
     "120206": {
         "Pre": {
-            "Name": "Attack",
+            "Name": "攻撃",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "敵を攻撃。戦闘に入った後、敵の対応する属性の靭性を削る。",
             "Params": [
                 []
             ],
@@ -341,11 +341,11 @@ var _avatarskill_ = {
     },
     "120207": {
         "Pre": {
-            "Name": "Gentle Breeze",
+            "Name": "恵風和暢",
             "MaxLevel": 1,
-            "Type": "Technique",
-            "Tag": "Support",
-            "Desc": "Tingyun immediately regenerates <b>#1[f]</b> Energy upon using her Technique.",
+            "Type": "秘技",
+            "Tag": "サポート",
+            "Desc": "秘技を使用した後、自身のEPを <b>#1[f]</b> 回復する。",
             "Params": [
                 [
                     50.0

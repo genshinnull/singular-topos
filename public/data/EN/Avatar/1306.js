@@ -52,7 +52,7 @@ var _avatarskill_ = {
             "MaxLevel": 9,
             "Type": "Basic ATK",
             "Tag": "Single Target",
-            "Desc": "Deals Quantum DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Sparkle's ATK to a single target enemy.",
+            "Desc": "Deals Quantum DMG equal to @<b>#1[p]</b># of Sparkle's ATK to a single target enemy.",
             "Params": [
                 [
                     0.5
@@ -207,7 +207,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Skill",
             "Tag": "Support",
-            "Desc": "Increases the CRIT DMG of a single target ally by <color style='color:#f29e38;'><b>#1[p]</b></color> of Sparkle's CRIT DMG plus <color style='color:#f29e38;'><b>#2[p]</b></color>, lasting for <b>#3[f]</b> turn(s). And at the same time, Advances Forward this ally's action by <b>#4[p]</b>.<br>When Sparkle uses this ability on herself, the Action Advance effect will not trigger.",
+            "Desc": "Increases the CRIT DMG of a single target ally by @<b>#1[p]</b># of Sparkle's CRIT DMG plus @<b>#2[p]</b>#, lasting for <b>#3[f]</b> turn(s). And at the same time, Advances Forward this ally's action by <b>#4[p]</b>.<br>When Sparkle uses this ability on herself, the Action Advance effect will not trigger.",
             "Params": [
                 [
                     0.12,
@@ -426,7 +426,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Ultimate",
             "Tag": "Support",
-            "Desc": "Recovers <b>#2[f]</b> Skill Points for the team and grants all allies Cipher. For allies with Cipher, each stack of the DMG Boost effect provided by Sparkle's Talent additionally increases by <color style='color:#f29e38;'><b>#3[p]</b></color>, lasting for <b>#4[f]</b> turns.<br>Hidden Stat: #1[f]",
+            "Desc": "Recovers <b>#2[f]</b> Skill Points for the team and grants all allies Cipher. For allies with Cipher, each stack of the DMG Boost effect provided by Sparkle's Talent additionally increases by @<b>#3[p]</b>#, lasting for <b>#4[f]</b> turns.<br>Hidden Stat: #1[f]",
             "Params": [
                 [
                     2.0,
@@ -644,7 +644,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Talent",
             "Tag": "Support",
-            "Desc": "While Sparkle is on the battlefield, additionally increases the max number of Skill Points by <b>#3[f]</b>. Whenever an ally consumes 1 Skill Point, all allies' DMG dealt increases by <color style='color:#f29e38;'><b>#2[p]</b></color>. This effect lasts for <b>#1[f]</b> turn(s) and can stack up to <b>#4[f]</b> time(s).",
+            "Desc": "While Sparkle is on the battlefield, additionally increases the max number of Skill Points by <b>#3[f]</b>. Whenever an ally consumes 1 Skill Point, all allies' DMG dealt increases by @<b>#2[p]</b>#. This effect lasts for <b>#1[f]</b> turn(s) and can stack up to <b>#4[f]</b> time(s).",
             "Params": [
                 [
                     2.0,

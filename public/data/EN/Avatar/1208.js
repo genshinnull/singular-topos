@@ -7,7 +7,7 @@ var _avatarskill_ = {
             "MaxLevel": 9,
             "Type": "Basic ATK",
             "Tag": "Single Target",
-            "Desc": "Deals Quantum DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Fu Xuan's Max HP to a single enemy.",
+            "Desc": "Deals Quantum DMG equal to @<b>#1[p]</b># of Fu Xuan's Max HP to a single enemy.",
             "Params": [
                 [
                     0.25
@@ -54,7 +54,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Skill",
             "Tag": "Defense",
-            "Desc": "Activates Matrix of Prescience, via which other team members will <u>Distribute</u> <b>#1[p]</b> of the DMG they receive (before this DMG is mitigated by any Shields) to Fu Xuan for <b>#3[f]</b> turn(s).<br>While affected by Matrix of Prescience, all team members gain the Knowledge effect, which increases their respective Max HP by <color style='color:#f29e38;'><b>#4[p]</b></color> of Fu Xuan's Max HP, and increases CRIT Rate by <color style='color:#f29e38;'><b>#5[p]</b></color>.<br>When Fu Xuan is <u>knocked down</u>, the Matrix of Prescience will be dispelled.<br>Hidden Stat: #2[f]",
+            "Desc": "Activates Matrix of Prescience, via which other team members will <u>Distribute</u> <b>#1[p]</b> of the DMG they receive (before this DMG is mitigated by any Shields) to Fu Xuan for <b>#3[f]</b> turn(s).<br>While affected by Matrix of Prescience, all team members gain the Knowledge effect, which increases their respective Max HP by @<b>#4[p]</b># of Fu Xuan's Max HP, and increases CRIT Rate by @<b>#5[p]</b>#.<br>When Fu Xuan is <u>knocked down</u>, the Matrix of Prescience will be dispelled.<br>Hidden Stat: #2[f]<br><br>@<b>Distribute</b>#<br>Before DMG is calculated, distribute a part of the attacking unit's DMG to another target (or multiple other targets), with the target hit by the attack taking the rest of the DMG. DMG distributed to other targets cannot be distributed again.<br><br>@<b>Downed State</b>#<br>An ally will be incapacitated once their HP is reduced to 0.",
             "Params": [
                 [
                     0.65,
@@ -179,7 +179,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Ultimate",
             "Tag": "AoE",
-            "Desc": "Deals Quantum DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Fu Xuan's Max HP to all enemies and obtains 1 trigger count for the HP Restore effect granted by Fu Xuan's Talent.",
+            "Desc": "Deals Quantum DMG equal to @<b>#1[p]</b># of Fu Xuan's Max HP to all enemies and obtains 1 trigger count for the HP Restore effect granted by Fu Xuan's Talent.",
             "Params": [
                 [
                     0.6
@@ -245,7 +245,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Talent",
             "Tag": "Restore",
-            "Desc": "While Fu Xuan is still active in battle, Misfortune Avoidance is applied to the entire team. With Misfortune Avoidance, allies take <color style='color:#f29e38;'><b>#1[p]</b></color> less DMG.<br>When Fu Xuan's current HP falls to <b>#2[p]</b> of her Max HP or less, HP Restore will be triggered for Fu Xuan, restoring her HP by <color style='color:#f29e38;'><b>#3[p]</b></color> of the amount of HP she is currently missing. This effect cannot be triggered if she receives a killing blow. This effect has 1 trigger count by default and can hold up to a maximum of 2 trigger counts.",
+            "Desc": "While Fu Xuan is still active in battle, Misfortune Avoidance is applied to the entire team. With Misfortune Avoidance, allies take @<b>#1[p]</b># less DMG.<br>When Fu Xuan's current HP falls to <b>#2[p]</b> of her Max HP or less, HP Restore will be triggered for Fu Xuan, restoring her HP by @<b>#3[p]</b># of the amount of HP she is currently missing. This effect cannot be triggered if she receives a killing blow. This effect has 1 trigger count by default and can hold up to a maximum of 2 trigger counts.",
             "Params": [
                 [
                     0.1,

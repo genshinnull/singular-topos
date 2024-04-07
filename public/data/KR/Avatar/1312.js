@@ -48,11 +48,11 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1312_Normal"
         },
         "Live": {
-            "Name": "E—Excuse Me, Please!",
+            "Name": "지… 지나갈게요!",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Ice DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Misha's ATK to a single target enemy.",
+            "Type": "일반 공격",
+            "Tag": "단일 공격",
+            "Desc": "지정된 단일 적에게 미샤 공격력의 @<b>#1[p]</b>#만큼 얼음 속성 피해를 가한다",
             "Params": [
                 [
                     0.5
@@ -188,11 +188,11 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1312_BP"
         },
         "Live": {
-            "Name": "R—Room Service!",
+            "Name": "룸… 룸서비스입니다!",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Blast",
-            "Desc": "Increases the Hits Per Action for Misha's next Ultimate by <b>#3[f]</b> hit(s). Deals Ice DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Misha's ATK to a single target enemy, and Ice DMG equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of Misha's ATK to adjacent targets.",
+            "Type": "전투 스킬",
+            "Tag": "확산",
+            "Desc": "미샤의 다음 필살기 공격 단수가 <b>#3[f]</b>단 증가한다. 지정된 단일 적에게 미샤 공격력의 @<b>#1[p]</b>#만큼 얼음 속성 피해를 가하고 인접한 목표에게 미샤 공격력의 @<b>#2[p]</b>#만큼 얼음 속성 피해를 가한다",
             "Params": [
                 [
                     1.0,
@@ -407,11 +407,11 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1312_Ultra"
         },
         "Live": {
-            "Name": "G—Gonna Be Late!",
+            "Name": "지… 지각하겠어!",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "Bounce",
-            "Desc": "Has <b>#1[f]</b> Hits Per Action by default. First, uses 1 hit to deal Ice DMG equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of Misha's ATK to a single target enemy. Then, the rest of the hits each deals Ice DMG equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of Misha's ATK to a single random enemy. Just before each hit lands, there is a <color style='color:#f29e38;'><b>#3[p]</b></color> <u>base chance</u> to Freeze the target, lasting for 1 turn.<br>While Frozen, enemy targets cannot take any actions, and at the start of their turn, they receive <u>Additional Ice DMG</u> equal to <color style='color:#f29e38;'><b>#4[p]</b></color> of Misha's ATK.<br>This Ultimate can possess up to <b>#5[f]</b> Hits Per Action. After the Ultimate is used, its Hits Per Action will be reset to the default level.<br><br><color style='color:#f29e38;'><b>Additional DMG</b></color><br>Causes the target being hit to take extra DMG, which is not considered an attack.",
+            "Type": "필살기",
+            "Tag": "바운스",
+            "Desc": "기본 상태에서 공격 단수를 <b>#1[f]</b>단 보유한다. 우선 1단 공격을 발동하여 지정된 단일 적에게 미샤 공격력의 @<b>#2[p]</b>#만큼 얼음 속성 피해를 가하고 나머지 단수별 공격은 랜덤 단일 적에게 미샤 공격력의 @<b>#2[p]</b>#만큼 얼음 속성 피해를 가한다. 단수별 공격 전 @<b>#3[p]</b>#의 <u>기본 확률</u>로 목표를 빙결 상태에 빠뜨린다. 지속 시간: 1턴.<br>빙결 상태에서 적은 행동할 수 없으며, 턴이 시작될 때마다 미샤 공격력의 @<b>#4[p]</b>#만큼 얼음 속성 <u>추가 피해</u>를 받는다.<br>필살기 공격 단수는 최대 <b>#5[f]</b>단까지 누적되며, 필살기 발동 후 공격 단수는 기본 상태로 복구된다<br><br>@<b>추가 피해</b>#<br>피격자에게 추가로 1회 피해를 가한다. 이번 피해는 1회 공격을 가한 것으로 간주하지 않는다",
             "Params": [
                 [
                     3.0,
@@ -610,11 +610,11 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1312_Passive"
         },
         "Live": {
-            "Name": "Horological Escapement",
+            "Name": "탈진기",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "Enhance",
-            "Desc": "For every 1 Skill Point allies consume, Misha's next Ultimate delivers <b>#2[f]</b> more Hit(s) Per Action and Misha regenerates <color style='color:#f29e38;'><b>#1[f]</b></color> Energy.",
+            "Type": "특성",
+            "Tag": "강화",
+            "Desc": "모든 아군이 전투 스킬 포인트를 1pt 소모할 때마다 미샤의 다음 필살기 공격 단수가 <b>#2[f]</b>단 증가하고, 미샤의 에너지가 @<b>#1[f]</b>#pt 회복된다",
             "Params": [
                 [
                     1.0,
@@ -708,11 +708,11 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1312_Normal"
         },
         "Live": {
-            "Name": "Attack",
+            "Name": "공격",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "적을 공격하며, 전투 진입 후 적에게 대응하는 속성의 강인성을 소모시킨다",
             "Params": [
                 []
             ],
@@ -751,11 +751,11 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1312_Maze"
         },
         "Live": {
-            "Name": "Wait, You Are So Beautiful!",
+            "Name": "멈추어라, 너 정말 아름답구나!",
             "MaxLevel": 1,
-            "Type": "Technique",
-            "Tag": "Impair",
-            "Desc": "After using the Technique, creates a dimension that lasts for <b>#1[f]</b> seconds. Enemies caught in the dimension are inflicted with Dream Prison and stop all their actions. Upon entering battle against enemies afflicted with Dream Prison, increases the Hits Per Action for Misha's next Ultimate by <b>#2[f]</b> hit(s). Only 1 dimension created by allies can exist at the same time.",
+            "Type": "비술",
+            "Tag": "방해",
+            "Desc": "비술 사용 후 <b>#1[f]</b>초 동안 지속되는 특수 영역을 만든다. 특수 영역 내에 있는 적은 [꿈세계 감옥] 상태에 빠진다. [꿈세계 감옥] 상태에 빠진 적은 모든 행동을 중지한다. [꿈세계 감옥] 상태의 적과 전투 진입 후 미샤의 다음 필살기 공격 단수는 <b>#2[f]</b>단 증가한다. 아군이 만든 영역 효과는 최대 1개만 존재할 수 있다",
             "Params": [
                 [
                     15.0,

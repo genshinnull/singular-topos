@@ -7,7 +7,7 @@ var _avatarskill_ = {
             "MaxLevel": 9,
             "Type": "Basic ATK",
             "Tag": "Single Target",
-            "Desc": "Deals Lightning DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Bailu's ATK to a single enemy.",
+            "Desc": "Deals Lightning DMG equal to @<b>#1[p]</b># of Bailu's ATK to a single enemy.",
             "Params": [
                 [
                     0.5
@@ -54,7 +54,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Skill",
             "Tag": "Restore",
-            "Desc": "Heals a single ally for <color style='color:#f29e38;'><b>#1[p]</b></color> of Bailu's Max HP plus <color style='color:#f29e38;'><b>#2[f]</b></color>. Bailu then heals random allies <b>#4[f]</b> time(s). After each healing, HP restored from the next healing is reduced by <b>#3[p]</b>.",
+            "Desc": "Heals a single ally for @<b>#1[p]</b># of Bailu's Max HP plus @<b>#2[f]</b>#. Bailu then heals random allies <b>#4[f]</b> time(s). After each healing, HP restored from the next healing is reduced by <b>#3[p]</b>.",
             "Params": [
                 [
                     0.078,
@@ -164,7 +164,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Ultimate",
             "Tag": "Restore",
-            "Desc": "Heals all allies for <color style='color:#f29e38;'><b>#1[p]</b></color> of Bailu's Max HP plus <color style='color:#f29e38;'><b>#2[f]</b></color>.<br>Bailu applies Invigoration to allies that are not already Invigorated. For those already Invigorated, Bailu extends the duration of their Invigoration by 1 turn.<br>The effect of Invigoration can last for <b>#3[f]</b> turn(s). This effect cannot stack.",
+            "Desc": "Heals all allies for @<b>#1[p]</b># of Bailu's Max HP plus @<b>#2[f]</b>#.<br>Bailu applies Invigoration to allies that are not already Invigorated. For those already Invigorated, Bailu extends the duration of their Invigoration by 1 turn.<br>The effect of Invigoration can last for <b>#3[f]</b> turn(s). This effect cannot stack.",
             "Params": [
                 [
                     0.09,
@@ -260,7 +260,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Talent",
             "Tag": "Restore",
-            "Desc": "After an ally with Invigoration is hit, restores the ally's HP for <color style='color:#f29e38;'><b>#1[p]</b></color> of Bailu's Max HP plus <color style='color:#f29e38;'><b>#2[f]</b></color>. This effect can trigger <b>#5[f]</b> time(s).<br>When an ally receives a killing blow, they will not be <u>knocked down</u>. Bailu immediately heals the ally for <color style='color:#f29e38;'><b>#3[p]</b></color> of Bailu's Max HP plus <color style='color:#f29e38;'><b>#4[f]</b></color> HP. This effect can be triggered 1 time per battle.",
+            "Desc": "After an ally with Invigoration is hit, restores the ally's HP for @<b>#1[p]</b># of Bailu's Max HP plus @<b>#2[f]</b>#. This effect can trigger <b>#5[f]</b> time(s).<br>When an ally receives a killing blow, they will not be <u>knocked down</u>. Bailu immediately heals the ally for @<b>#3[p]</b># of Bailu's Max HP plus @<b>#4[f]</b># HP. This effect can be triggered 1 time per battle.<br><br>@<b>Downed State</b>#<br>An ally will be incapacitated once their HP is reduced to 0.",
             "Params": [
                 [
                     0.036,

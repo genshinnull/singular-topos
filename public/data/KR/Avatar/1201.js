@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "120101": {
         "Pre": {
-            "Name": "Flower Pick",
+            "Name": "판쓸이",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Tosses 1 jade tile from the suit with the fewest tiles in hand to deal Quantum DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Qingque's ATK to a single enemy.",
+            "Type": "일반 공격",
+            "Tag": "단일 공격",
+            "Desc": "가장 적은 문양의 경옥패 1장을 사용해 지정된 단일 적에게 청작 공격력 @<b>#1[p]</b>#만큼의 양자 속성 피해를 가한다",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "120108": {
         "Pre": {
-            "Name": "Cherry on Top!",
+            "Name": "아싸~ 가오리!",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Blast",
-            "Desc": "Deals Quantum DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Qingque's ATK to a single enemy, and deals Quantum DMG equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of Qingque's ATK to enemies adjacent to it.<br>\"Cherry on Top!\" cannot recover Skill Points.",
+            "Type": "일반 공격",
+            "Tag": "확산",
+            "Desc": "지정된 단일 적에게 청작 공격력 @<b>#1[p]</b>#만큼의 양자 속성 피해를 가하고, 인접한 목표에게 청작 공격력 @<b>#2[p]</b>#만큼의 양자 속성 피해를 준다.<br>[아싸~ 가오리!]는 전투 스킬 포인트를 회복할 수 없다",
             "Params": [
                 [
                     1.2,
@@ -106,11 +106,11 @@ var _avatarskill_ = {
     },
     "120102": {
         "Pre": {
-            "Name": "A Scoop of Moon",
+            "Name": "끝내기 조합",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Enhance",
-            "Desc": "Immediately draws <b>#1[f]</b> jade tile(s) and increases DMG by <color style='color:#f29e38;'><b>#2[p]</b></color> until the end of the current turn. This effect can stack up to <b>#3[f]</b> time(s). The turn will not end after this Skill is used.",
+            "Type": "전투 스킬",
+            "Tag": "강화",
+            "Desc": "즉시 경옥패를 <b>#1[f]</b>장 뽑는다. 자신이 가하는 피해가 @<b>#2[p]</b># 증가하며, 이번 턴이 끝날 때까지 지속된다. 최대 중첩수: <b>#3[f]</b>스택. 해당 전투 스킬 발동 후 그 턴은 종료되지 않는다",
             "Params": [
                 [
                     2.0,
@@ -201,11 +201,11 @@ var _avatarskill_ = {
     },
     "120103": {
         "Pre": {
-            "Name": "A Quartet? Woo-hoo!",
+            "Name": "물고기 4장? 났다!",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "AoE",
-            "Desc": "Deals Quantum DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Qingque's ATK to all enemies, and obtains 4 jade tiles of the same suit.",
+            "Type": "필살기",
+            "Tag": "범위 공격",
+            "Desc": "모든 적에게 청작 공격력 @<b>#1[p]</b>#만큼의 양자 속성 피해를 가하며, 같은 문양의 경옥패를 4장 획득한다",
             "Params": [
                 [
                     1.2
@@ -267,11 +267,11 @@ var _avatarskill_ = {
     },
     "120104": {
         "Pre": {
-            "Name": "Celestial Jade",
+            "Name": "제원 경옥",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "Enhance",
-            "Desc": "When an ally's turn starts, Qingque randomly draws 1 tile from 3 different suits and can hold up to 4 tiles at one time.<br>If Qingque starts her turn with 4 tiles of the same suit, she consumes all tiles to enter the \"Hidden Hand\" state.<br>While in this state, Qingque cannot use her Skill again. At the same time, Qingque's ATK increases by <color style='color:#f29e38;'><b>#1[p]</b></color>, and her Basic ATK \"Flower Pick\" is enhanced, becoming \"Cherry on Top!\" The \"Hidden Hand\" state ends after using \"Cherry on Top!\".",
+            "Type": "특성",
+            "Tag": "강화",
+            "Desc": "아군 턴 시작 시 청작은 3가지 각각 다른 문양의 경옥패에서 랜덤으로 1장을 뽑는다. 경옥패는 최대 4장까지 보유할 수 있다.<br>청작의 턴이 시작될 때 보유 중인 경옥패의 수가 4개고 문양이 모두 동일할 경우 경옥패를 전부 소모해서 [꿀조합]에 진입한다.<br>[꿀조합] 상태일 때는 전투 스킬을 다시 발동할 수 없으며 자신의 공격력이 @<b>#1[p]</b># 증가하고, 일반 공격 [판쓸이]가 [아싸~ 가오리!]로 강화되며 [아싸~ 가오리!] 발동 후 [꿀조합] 상태는 종료된다",
             "Params": [
                 [
                     0.36
@@ -331,11 +331,11 @@ var _avatarskill_ = {
     },
     "120106": {
         "Pre": {
-            "Name": "Attack",
+            "Name": "공격",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "적을 공격하며, 전투 진입 후 적에게 대응하는 속성의 강인성을 소모시킨다",
             "Params": [
                 []
             ],
@@ -352,11 +352,11 @@ var _avatarskill_ = {
     },
     "120107": {
         "Pre": {
-            "Name": "Game Solitaire",
+            "Name": "나 홀로 대결의 즐거움",
             "MaxLevel": 1,
-            "Type": "Technique",
-            "Tag": "Enhance",
-            "Desc": "After using Technique, Qingque draws <b>#1[f]</b> jade tile(s) when the battle starts.",
+            "Type": "비술",
+            "Tag": "강화",
+            "Desc": "비술을 사용한 이후에 전투에 진입할 경우 청작이 경옥패를 <b>#1[f]</b>장 뽑는다",
             "Params": [
                 [
                     2.0

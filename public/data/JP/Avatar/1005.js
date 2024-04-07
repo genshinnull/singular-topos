@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "100501": {
         "Pre": {
-            "Name": "Midnight Tumult",
+            "Name": "止まない夜の喧騒",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Lightning DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Kafka's ATK to a single enemy.",
+            "Type": "通常攻撃",
+            "Tag": "単体攻撃",
+            "Desc": "指定した敵単体にカフカの攻撃力@ <b>#1[p]</b> #分の雷属性ダメージを与える。",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "100502": {
         "Pre": {
-            "Name": "Caressing Moonlight",
+            "Name": "月明かりが撫でる連綿",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Blast",
-            "Desc": "Deals Lightning DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Kafka's ATK to a target enemy and Lightning DMG equal to <color style='color:#f29e38;'><b>#3[p]</b></color> of Kafka's ATK to enemies adjacent to it.<br>If the target enemy is currently receiving DoT, all DoTs currently placed on that enemy immediately produce DMG equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of their original DMG.",
+            "Type": "戦闘スキル",
+            "Tag": "拡散攻撃",
+            "Desc": "指定した敵単体にカフカの攻撃力@ <b>#1[p]</b> #分の雷属性ダメージを与え、隣接する敵にカフカの攻撃力@ <b>#3[p]</b> #分の雷属性ダメージを与える。<br>指定した敵が持続ダメージ系デバフである場合、付与された全持続ダメージ系デバフが、本来のダメージ@ <b>#2[p]</b> #分のダメージを発生する。",
             "Params": [
                 [
                     0.8,
@@ -145,11 +145,11 @@ var _avatarskill_ = {
     },
     "100503": {
         "Pre": {
-            "Name": "Twilight Trill",
+            "Name": "悲劇最果ての顫音",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "AoE",
-            "Desc": "Deals Lightning DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Kafka's ATK to all enemies, with a <b>#2[p]</b> <u>base chance</u> for enemies hit to become Shocked and immediately take DMG from their current Shock state, equal to <color style='color:#f29e38;'><b>#5[p]</b></color> of its original DMG. Shock lasts for <b>#3[f]</b> turn(s).<br>While Shocked, enemies receive Lightning DoT equal to <color style='color:#f29e38;'><b>#4[p]</b></color> of Kafka's ATK at the beginning of each turn.",
+            "Type": "必殺技",
+            "Tag": "全体攻撃",
+            "Desc": "敵全体にカフカの攻撃力@ <b>#1[p]</b> #分の雷属性ダメージを与え、 <b>#2[p]</b> の<u>基礎確率</u>で攻撃を受けた敵を感電状態にし、付与された感電状態が本来のダメージ@ <b>#5[p]</b> #分のダメージを発生する。感電状態は <b>#3[f]</b> ターン継続。<br>感電状態の敵はターンが回ってくるたびに、カフカの攻撃力@ <b>#4[p]</b> #分の雷属性持続ダメージを受ける。",
             "Params": [
                 [
                     0.48,
@@ -271,11 +271,11 @@ var _avatarskill_ = {
     },
     "100504": {
         "Pre": {
-            "Name": "Gentle but Cruel",
+            "Name": "優しさもまた残酷",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "Single Target",
-            "Desc": "After an ally of Kafka's uses Basic ATK on an enemy target, Kafka immediately launches 1 <u>follow-up attack</u> and deals Lightning DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of her ATK to that target, with a <b>#2[p]</b> <u>base chance</u> to inflict Shock equivalent to that applied by her Ultimate to the attacked enemy target, lasting for <b>#3[f]</b> turns. This effect can only be triggered 1 time per turn.",
+            "Type": "天賦",
+            "Tag": "単体攻撃",
+            "Desc": "カフカ以外の味方が敵に通常攻撃を行った後、カフカは<u>追加攻撃</u>を行い、その敵にカフカの攻撃力@ <b>#1[p]</b> #分の雷属性ダメージを与え、 <b>#2[p]</b> の<u>基礎確率</u>で攻撃を受けた敵を必殺技が与えるものと同じ感電状態にする、 <b>#3[f]</b> ターン継続。この効果はターンが回って来るたびに1回まで発動できる。<br><br>@<b>追加攻撃</b>#<br>条件を満たした時に自動で発動し、さらにターゲットに攻撃を1回行う。",
             "Params": [
                 [
                     0.42,
@@ -365,11 +365,11 @@ var _avatarskill_ = {
     },
     "100506": {
         "Pre": {
-            "Name": "Attack",
+            "Name": "攻撃",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "敵を攻撃。戦闘に入った後、敵の対応する属性の靭性を削る。",
             "Params": [
                 []
             ],
@@ -386,11 +386,11 @@ var _avatarskill_ = {
     },
     "100507": {
         "Pre": {
-            "Name": "Mercy Is Not Forgiveness",
+            "Name": "許しは慈悲に非ず",
             "MaxLevel": 1,
-            "Type": "Technique",
+            "Type": "秘技",
             "Tag": "",
-            "Desc": "Immediately attacks all enemies within a set range. After entering battle, deals Lightning DMG equal to <b>#3[p]</b> of Kafka's ATK to all enemies, with a <b>#1[p]</b> <u>base chance</u> to inflict Shock equivalent to that applied by her Ultimate on every enemy target for <b>#2[f]</b> turn(s).",
+            "Desc": "一定範囲内のすべての敵を攻撃。戦闘に入った後、敵全体にカフカの攻撃力 <b>#3[p]</b> 分の雷属性ダメージを与え、 <b>#1[p]</b> の<u>基礎確率</u>で敵単体それぞれを、必殺技が与えるものと同じ感電状態にする、 <b>#2[f]</b> ターン継続。",
             "Params": [
                 [
                     1.0,

@@ -7,7 +7,7 @@ var _avatarskill_ = {
             "MaxLevel": 9,
             "Type": "Basic ATK",
             "Tag": "Single Target",
-            "Desc": "Deals Ice DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Yanqing's ATK to a single enemy.",
+            "Desc": "Deals Ice DMG equal to @<b>#1[p]</b># of Yanqing's ATK to a single enemy.",
             "Params": [
                 [
                     0.5
@@ -54,7 +54,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Skill",
             "Tag": "Single Target",
-            "Desc": "Deals Ice DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Yanqing's ATK to a single enemy and activates Soulsteel Sync for 1 turn.",
+            "Desc": "Deals Ice DMG equal to @<b>#1[p]</b># of Yanqing's ATK to a single enemy and activates Soulsteel Sync for 1 turn.",
             "Params": [
                 [
                     1.1
@@ -119,7 +119,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Ultimate",
             "Tag": "Single Target",
-            "Desc": "Increases Yanqing's CRIT Rate by <b>#1[p]</b>. When Soulsteel Sync is active, increases Yanqing's CRIT DMG by an extra <color style='color:#f29e38;'><b>#2[p]</b></color>. This <u>buff</u> lasts for one turn. Afterwards, deals Ice DMG equal to <color style='color:#f29e38;'><b>#3[p]</b></color> of Yanqing's ATK to a single enemy.",
+            "Desc": "Increases Yanqing's CRIT Rate by <b>#1[p]</b>. When Soulsteel Sync is active, increases Yanqing's CRIT DMG by an extra @<b>#2[p]</b>#. This <u>buff</u> lasts for one turn. Afterwards, deals Ice DMG equal to @<b>#3[p]</b># of Yanqing's ATK to a single enemy.<br><br>@<b>Buff</b>#<br>Can buff combat ability for a period of time, which can be dispelled unless otherwise specified.",
             "Params": [
                 [
                     0.6,
@@ -215,7 +215,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Talent",
             "Tag": "Single Target",
-            "Desc": "When Soulsteel Sync is active, Yanqing is less likely to be attacked by enemies. Yanqing's CRIT Rate increases by <color style='color:#f29e38;'><b>#1[p]</b></color> and his CRIT DMG increases by <color style='color:#f29e38;'><b>#2[p]</b></color>. After Yanqing attacks an enemy, there is a <color style='color:#f29e38;'><b>#3[p]</b></color> <u>fixed chance</u> to perform a <u>follow-up attack</u>, dealing Ice DMG equal to <color style='color:#f29e38;'><b>#4[p]</b></color> of Yanqing's ATK to the enemy, which has a <b>#6[p]</b> <u>base chance</u> to Freeze the enemy for 1 turn.<br>The Frozen target cannot take action and receives <u>Additional</u> Ice DMG equal to <color style='color:#f29e38;'><b>#5[p]</b></color> of Yanqing's ATK at the beginning of each turn.<br>When Yanqing receives DMG, the Soulsteel Sync effect will disappear.",
+            "Desc": "When Soulsteel Sync is active, Yanqing is less likely to be attacked by enemies. Yanqing's CRIT Rate increases by @<b>#1[p]</b># and his CRIT DMG increases by @<b>#2[p]</b>#. After Yanqing attacks an enemy, there is a @<b>#3[p]</b># <u>fixed chance</u> to perform a <u>follow-up attack</u>, dealing Ice DMG equal to @<b>#4[p]</b># of Yanqing's ATK to the enemy, which has a <b>#6[p]</b> <u>base chance</u> to Freeze the enemy for 1 turn.<br>The Frozen target cannot take action and receives <u>Additional</u> Ice DMG equal to @<b>#5[p]</b># of Yanqing's ATK at the beginning of each turn.<br>When Yanqing receives DMG, the Soulsteel Sync effect will disappear.<br><br>@<b>Follow-Up Attack</b>#<br>Unleashes an extra attack on the target. This effect is triggered automatically when requirements are met.<br><br>@<b>Additional DMG</b>#<br>Causes the target being hit to take extra DMG, which is not considered an attack.",
             "Params": [
                 [
                     0.15,

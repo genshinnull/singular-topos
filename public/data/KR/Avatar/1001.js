@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "100101": {
         "Pre": {
-            "Name": "Frigid Cold Arrow",
+            "Name": "극저온의 화살",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Ice DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of March 7th's ATK to a single enemy.",
+            "Type": "일반 공격",
+            "Tag": "단일 공격",
+            "Desc": "지정된 단일 적에게 Mar. 7th 공격력 @<b>#1[p]</b>#만큼의 얼음 속성 피해를 가한다",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "100102": {
         "Pre": {
-            "Name": "The Power of Cuteness",
+            "Name": "귀여움이 곧 정의",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Defense",
-            "Desc": "Provides a single ally with a Shield that can absorb DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of March 7th's DEF plus <color style='color:#f29e38;'><b>#4[f]</b></color> for <b>#2[f]</b> turn(s).<br>If the ally's current HP percentage is <b>#3[p]</b> or higher, greatly increases the chance of enemies attacking that ally.<br>Hidden Stat: #5[f]",
+            "Type": "전투 스킬",
+            "Tag": "방어",
+            "Desc": "지정된 단일 아군에게 Mar. 7th 방어력 @<b>#1[p]</b>#+@<b>#4[f]</b>#만큼의 피해를 상쇄할 수 있는 실드를 제공한다. 지속 시간: <b>#2[f]</b>턴.<br>해당 목표의 현재 HP 백분율이 <b>#3[p]</b> 이상이면, 적에게 피격될 확률이 대폭 증가한다",
             "Params": [
                 [
                     0.38,
@@ -175,11 +175,11 @@ var _avatarskill_ = {
     },
     "100103": {
         "Pre": {
-            "Name": "Glacial Cascade",
+            "Name": "얼음 화살비의 시간",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "AoE",
-            "Desc": "Deals Ice DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of March 7th's ATK to all enemies. Hit enemies have a <b>#2[p]</b> <u>base chance</u> to be Frozen for <b>#3[f]</b> turn(s).<br>While Frozen, enemies cannot take action and will receive <u>Additional</u> Ice DMG equal to <color style='color:#f29e38;'><b>#4[p]</b></color> of March 7th's ATK at the beginning of each turn.",
+            "Type": "필살기",
+            "Tag": "범위 공격",
+            "Desc": "모든 적에게 Mar. 7th 공격력 @<b>#1[p]</b>#만큼의 얼음 속성 피해를 준다. 피격된 적은 <b>#2[p]</b>의 <u>기본 확률</u>로 빙결 상태에 빠진다. 지속 시간: <b>#3[f]</b>턴.<br>빙결 상태의 적은 움직임이 제한될 뿐만 아니라 턴이 시작될 때마다 Mar. 7th 공격력 @<b>#4[p]</b>#만큼의 얼음 속성 <u>추가 피해</u>를 받는다<br><br>@<b>추가 피해</b>#<br>피격자에게 추가로 1회 피해를 가한다. 이번 피해는 1회 공격을 가한 것으로 간주하지 않는다",
             "Params": [
                 [
                     0.9,
@@ -286,11 +286,11 @@ var _avatarskill_ = {
     },
     "100104": {
         "Pre": {
-            "Name": "Girl Power",
+            "Name": "소녀의 특권",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "Single Target",
-            "Desc": "After a Shielded ally is attacked by an enemy, March 7th immediately <u>Counters</u>, dealing Ice DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of her ATK. This effect can be triggered <b>#2[f]</b> time(s) each turn.",
+            "Type": "특성",
+            "Tag": "단일 공격",
+            "Desc": "실드를 지닌 아군이 적에게 피격되면 Mar. 7th는 즉시 공격자에게 <u>반격</u>을 발동하여 Mar. 7th 공격력 @<b>#1[p]</b>#만큼의 얼음 속성 피해를 가한다. 해당 효과는 턴마다 <b>#2[f]</b>회 발동할 수 있다<br><br>@<b>반격</b>#<br>목표가 공격을 받으면 자동으로 발동되는 효과. 공격자에게 추가로 공격을 1회 발동한다.\\n반격은 추가 공격으로 간주한다",
             "Params": [
                 [
                     0.5,
@@ -365,11 +365,11 @@ var _avatarskill_ = {
     },
     "100106": {
         "Pre": {
-            "Name": "Attack",
+            "Name": "공격",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "적을 공격하며, 전투 진입 후 적에게 대응하는 속성의 강인성을 소모시킨다",
             "Params": [
                 []
             ],
@@ -386,11 +386,11 @@ var _avatarskill_ = {
     },
     "100107": {
         "Pre": {
-            "Name": "Freezing Beauty",
+            "Name": "빙결의 순간",
             "MaxLevel": 1,
-            "Type": "Technique",
+            "Type": "비술",
             "Tag": "",
-            "Desc": "Immediately attacks the enemy. After entering battle, there is a <b>#1[p]</b> <u>base chance</u> to Freeze a random enemy for <b>#2[f]</b> turn(s).<br>While Frozen, the enemy cannot take action and will take <u>Additional</u> Ice DMG equal to <b>#3[p]</b> of March 7th's ATK at the beginning of each turn.",
+            "Desc": "적을 바로 공격하며, 전투 진입 후 <b>#1[p]</b>의 <u>기본 확률</u>로 임의의 단일 적을 빙결 상태에 빠트린다. 지속 시간: <b>#2[f]</b>턴.<br>빙결 상태의 적은 움직임이 제한될 뿐만 아니라 새로운 턴이 시작될 때마다 Mar. 7th 공격력 <b>#3[p]</b>만큼의 얼음 속성 <u>추가 피해</u>를 받는다",
             "Params": [
                 [
                     1.0,

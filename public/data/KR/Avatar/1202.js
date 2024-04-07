@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "120201": {
         "Pre": {
-            "Name": "Dislodged",
+            "Name": "축객령",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Tingyun deals Lightning DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of her ATK to a single enemy.",
+            "Type": "일반 공격",
+            "Tag": "단일 공격",
+            "Desc": "지정된 단일 적에게 정운 공격력 @<b>#1[p]</b>#의 번개 속성 피해를 준다",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "120202": {
         "Pre": {
-            "Name": "Soothing Melody",
+            "Name": "정다운 화음",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Support",
-            "Desc": "Grants a single ally with Benediction to increase their ATK by <color style='color:#f29e38;'><b>#2[p]</b></color>, up to <color style='color:#f29e38;'><b>#4[p]</b></color> of Tingyun's current ATK.<br>When the ally with Benediction attacks, they will deal <u>Additional</u> Lightning DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of that ally's ATK for 1 time.<br>Benediction lasts for <b>#3[f]</b> turn(s) and is only effective on the most recent receiver of Tingyun's Skill.",
+            "Type": "전투 스킬",
+            "Tag": "서포트",
+            "Desc": "지정된 단일 아군에게 [축복]을 제공한다. 대상의 공격력을 @<b>#2[p]</b># 증가시키며 현재 정운 공격력의 @<b>#4[p]</b>#을 넘지 않는다.<br>[축복]을 획득한 대상은 공격 발동 후 추가로 자신의 공격력 @<b>#1[p]</b>#만큼의 번개 속성 <u>추가 피해</u>를 1회 가한다.<br>[축복] 지속 시간: <b>#3[f]</b>턴. 최근 정운의 전투 스킬 대상이 된 아군에게만 적용된다<br><br>@<b>추가 피해</b>#<br>피격자에게 추가로 1회 피해를 가한다. 이번 피해는 1회 공격을 가한 것으로 간주하지 않는다",
             "Params": [
                 [
                     0.2,
@@ -160,11 +160,11 @@ var _avatarskill_ = {
     },
     "120203": {
         "Pre": {
-            "Name": "Amidst the Rejoicing Clouds",
+            "Name": "상서로운 구름의 기원",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "Support",
-            "Desc": "Regenerates <b>#1[f]</b> Energy for a single ally and increases the target's DMG by <color style='color:#f29e38;'><b>#3[p]</b></color> for <b>#2[f]</b> turn(s).",
+            "Type": "필살기",
+            "Tag": "서포트",
+            "Desc": "지정된 단일 아군의 에너지를 <b>#1[f]</b>pt 회복하고, 목표가 가하는 피해가 @<b>#3[p]</b># 증가한다. 지속 시간: <b>#2[f]</b>턴",
             "Params": [
                 [
                     50.0,
@@ -256,11 +256,11 @@ var _avatarskill_ = {
     },
     "120204": {
         "Pre": {
-            "Name": "Violet Sparknado",
+            "Name": "자전 폭풍",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "Enhance",
-            "Desc": "When an enemy is attacked by Tingyun, the ally with Benediction immediately deals <u>Additional</u> Lightning DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of that ally's ATK to the same enemy.",
+            "Type": "특성",
+            "Tag": "강화",
+            "Desc": "적이 정운의 공격을 받으면 [축복]을 획득한 목표는 즉시 해당 대상에게 자신 공격력 @<b>#1[p]</b>#만큼의 번개 속성 <u>추가 피해</u>를 가한다<br><br>@<b>추가 피해</b>#<br>피격자에게 추가로 1회 피해를 가한다. 이번 피해는 1회 공격을 가한 것으로 간주하지 않는다",
             "Params": [
                 [
                     0.3
@@ -320,11 +320,11 @@ var _avatarskill_ = {
     },
     "120206": {
         "Pre": {
-            "Name": "Attack",
+            "Name": "공격",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "적을 공격하며, 전투 진입 후 적에게 대응하는 속성의 강인성을 소모시킨다",
             "Params": [
                 []
             ],
@@ -341,11 +341,11 @@ var _avatarskill_ = {
     },
     "120207": {
         "Pre": {
-            "Name": "Gentle Breeze",
+            "Name": "산들바람",
             "MaxLevel": 1,
-            "Type": "Technique",
-            "Tag": "Support",
-            "Desc": "Tingyun immediately regenerates <b>#1[f]</b> Energy upon using her Technique.",
+            "Type": "비술",
+            "Tag": "서포트",
+            "Desc": "비술을 발동하는 즉시 자신의 에너지를 <b>#1[f]</b>pt 회복한다",
             "Params": [
                 [
                     50.0

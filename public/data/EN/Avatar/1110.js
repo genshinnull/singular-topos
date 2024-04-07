@@ -7,7 +7,7 @@ var _avatarskill_ = {
             "MaxLevel": 9,
             "Type": "Basic ATK",
             "Tag": "Single Target",
-            "Desc": "Deals Quantum DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of this character's Max HP to a single enemy.",
+            "Desc": "Deals Quantum DMG equal to @<b>#1[p]</b># of this character's Max HP to a single enemy.",
             "Params": [
                 [
                     0.25
@@ -54,7 +54,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Skill",
             "Tag": "Restore",
-            "Desc": "Applies \"Survival Response\" to a single target ally and increases their Max HP by <color style='color:#f29e38;'><b>#1[p]</b></color> of Lynx's Max HP plus <color style='color:#f29e38;'><b>#2[f]</b></color>. If the target ally is a character on the Path of Destruction or Preservation, the chance of them being attacked by enemies will greatly increase. \"Survival Response\" lasts for <b>#3[f]</b> turn(s).<br>Restores the target's HP by <color style='color:#f29e38;'><b>#4[p]</b></color> of Lynx's Max HP plus <color style='color:#f29e38;'><b>#5[f]</b></color>.<br>Hidden Stat: #6[f]",
+            "Desc": "Applies \"Survival Response\" to a single target ally and increases their Max HP by @<b>#1[p]</b># of Lynx's Max HP plus @<b>#2[f]</b>#. If the target ally is a character on the Path of Destruction or Preservation, the chance of them being attacked by enemies will greatly increase. \"Survival Response\" lasts for <b>#3[f]</b> turn(s).<br>Restores the target's HP by @<b>#4[p]</b># of Lynx's Max HP plus @<b>#5[f]</b>#.<br>Hidden Stat: #6[f]",
             "Params": [
                 [
                     0.05,
@@ -194,7 +194,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Ultimate",
             "Tag": "Restore",
-            "Desc": "Dispels <b>#1[f]</b> <u>debuff(s)</u> from all allies and immediately restores their respective HP by an amount equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of Lynx's Max HP plus <color style='color:#f29e38;'><b>#3[f]</b></color>.",
+            "Desc": "Dispels <b>#1[f]</b> <u>debuff(s)</u> from all allies and immediately restores their respective HP by an amount equal to @<b>#2[p]</b># of Lynx's Max HP plus @<b>#3[f]</b>#.<br><br>@<b>Debuff</b>#<br>Debuffs are negative status effects that render units weaker. Unless otherwise specified, debuffs can be dispelled.",
             "Params": [
                 [
                     1.0,
@@ -290,7 +290,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Talent",
             "Tag": "Restore",
-            "Desc": "When using Lynx's Skill or Ultimate, applies continuous healing to the target ally for <b>#1[f]</b> turn(s), restoring the target ally's HP by an amount equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of Lynx's Max HP plus <color style='color:#f29e38;'><b>#3[f]</b></color> at the start of each turn. If the target has \"Survival Response,\" the continuous healing effect additionally restores HP by an amount equal to <color style='color:#f29e38;'><b>#4[p]</b></color> of Lynx's Max HP plus <color style='color:#f29e38;'><b>#5[f]</b></color>.",
+            "Desc": "When using Lynx's Skill or Ultimate, applies continuous healing to the target ally for <b>#1[f]</b> turn(s), restoring the target ally's HP by an amount equal to @<b>#2[p]</b># of Lynx's Max HP plus @<b>#3[f]</b># at the start of each turn. If the target has \"Survival Response,\" the continuous healing effect additionally restores HP by an amount equal to @<b>#4[p]</b># of Lynx's Max HP plus @<b>#5[f]</b>#.",
             "Params": [
                 [
                     2.0,

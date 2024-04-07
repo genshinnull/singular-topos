@@ -7,7 +7,7 @@ var _avatarskill_ = {
             "MaxLevel": 9,
             "Type": "Basic ATK",
             "Tag": "Single Target",
-            "Desc": "Deals Fire DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Asta's ATK to a single enemy.",
+            "Desc": "Deals Fire DMG equal to @<b>#1[p]</b># of Asta's ATK to a single enemy.",
             "Params": [
                 [
                     0.5
@@ -54,7 +54,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Skill",
             "Tag": "Bounce",
-            "Desc": "Deals Fire DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Asta's ATK to a single enemy and further deals DMG for 4 extra times, with each time dealing Fire DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Asta's ATK to a random enemy.",
+            "Desc": "Deals Fire DMG equal to @<b>#1[p]</b># of Asta's ATK to a single enemy and further deals DMG for 4 extra times, with each time dealing Fire DMG equal to @<b>#1[p]</b># of Asta's ATK to a random enemy.",
             "Params": [
                 [
                     0.25
@@ -119,7 +119,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Ultimate",
             "Tag": "Support",
-            "Desc": "Increases SPD of all allies by <color style='color:#f29e38;'><b>#1[f]</b></color> for <b>#2[f]</b> turn(s).",
+            "Desc": "Increases SPD of all allies by @<b>#1[f]</b># for <b>#2[f]</b> turn(s).",
             "Params": [
                 [
                     36.0,
@@ -200,7 +200,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Talent",
             "Tag": "Support",
-            "Desc": "Gains 1 stack of Charging for every different enemy hit by Asta plus an extra stack if the enemy hit has Fire Weakness.<br>For every stack of Charging Asta has, all allies' ATK increases by <color style='color:#f29e38;'><b>#1[p]</b></color>, up to <b>#2[f]</b> time(s).<br>Starting from her second turn, Asta's Charging stack count is reduced by <b>#3[f]</b> at the beginning of every turn.",
+            "Desc": "Gains 1 stack of Charging for every different enemy hit by Asta plus an extra stack if the enemy hit has Fire Weakness.<br>For every stack of Charging Asta has, all allies' ATK increases by @<b>#1[p]</b>#, up to <b>#2[f]</b> time(s).<br>Starting from her second turn, Asta's Charging stack count is reduced by <b>#3[f]</b> at the beginning of every turn.",
             "Params": [
                 [
                     0.07,

@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "130201": {
         "Pre": {
-            "Name": "Fleeting Fragrance",
+            "Name": "덧없는 향기",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Physical DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Argenti's ATK to a single target enemy.",
+            "Type": "일반 공격",
+            "Tag": "단일 공격",
+            "Desc": "지정된 단일 적에게 아젠티 공격력의 @<b>#1[p]</b>#만큼 물리 속성 피해를 준다",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "130202": {
         "Pre": {
-            "Name": "Justice, Hereby Blooms",
+            "Name": "공정, 이곳에 피어나다",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "AoE",
-            "Desc": "Deals Physical DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Argenti's ATK to all enemies.",
+            "Type": "전투 스킬",
+            "Tag": "범위 공격",
+            "Desc": "모든 적에게 아젠티 공격력의 @<b>#1[p]</b>#만큼 물리 속성 피해를 준다",
             "Params": [
                 [
                     0.6
@@ -115,11 +115,11 @@ var _avatarskill_ = {
     },
     "130203": {
         "Pre": {
-            "Name": "For In This Garden, Supreme Beauty Bestows",
+            "Name": "정원에서 선사하는 극한의 미",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "AoE",
-            "Desc": "Consumes <b>#2[f]</b> Energy and deals Physical DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Argenti's ATK to all enemies.",
+            "Type": "필살기",
+            "Tag": "범위 공격",
+            "Desc": "에너지를 <b>#2[f]</b>pt 소모하고, 모든 적에게 아젠티 공격력의 @<b>#1[p]</b>#만큼 물리 속성 피해를 준다",
             "Params": [
                 [
                     0.96,
@@ -196,11 +196,11 @@ var _avatarskill_ = {
     },
     "130204": {
         "Pre": {
-            "Name": "Sublime Object",
+            "Name": "숭고한 객체",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "Enhance",
-            "Desc": "For every enemy hit when Argenti uses his Basic Attack, Skill, or Ultimate, regenerates Argenti's Energy by <b>#1[f]</b>, and grants him a stack of Apotheosis, increasing his CRIT Rate by <color style='color:#f29e38;'><b>#2[p]</b></color>. This effect can stack up to <b>#3[f]</b> time(s).",
+            "Type": "특성",
+            "Tag": "강화",
+            "Desc": "일반 공격, 전투 스킬, 필살기 발동 시 적을 1기 명중할 때마다 아젠티의 에너지가 <b>#1[f]</b>pt 회복되고, [승격]을 1스택 획득하며, 아젠티의 치명타 확률이 @<b>#2[p]</b># 증가한다. 해당 효과 최대 중첩수: <b>#3[f]</b>스택",
             "Params": [
                 [
                     3.0,
@@ -290,11 +290,11 @@ var _avatarskill_ = {
     },
     "130206": {
         "Pre": {
-            "Name": "Attack",
+            "Name": "공격",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "적을 공격하며, 전투 진입 후 적에게 대응하는 속성의 강인성을 소모시킨다",
             "Params": [
                 []
             ],
@@ -311,11 +311,11 @@ var _avatarskill_ = {
     },
     "130207": {
         "Pre": {
-            "Name": "Manifesto of Purest Virtue",
+            "Name": "순수하고 고결한 선언",
             "MaxLevel": 1,
-            "Type": "Technique",
-            "Tag": "Impair",
-            "Desc": "After using the Technique, enemies in a set area are inflicted with Daze for <b>#1[f]</b> second(s). Dazed enemies will not actively attack the team.<br>When attacking a Dazed enemy to enter combat, deals Physical DMG to all enemies equal to <b>#2[p]</b> of Argenti's ATK and regenerates his Energy by <b>#3[f]</b>.",
+            "Type": "비술",
+            "Tag": "방해",
+            "Desc": "비술 사용 후 일정 구역 내의 적을 <b>#1[f]</b>초 동안 현기증 상태에 빠트린다. 현기증 상태인 적은 아군을 선공할 수 없다.<br>현기증 상태에 빠진 적을 선공해 전투 진입 시, 모든 적에게 아젠티 공격력의 <b>#2[p]</b>만큼 물리 속성 피해를 가하고, 아젠티의 에너지가 <b>#3[f]</b>pt 회복된다",
             "Params": [
                 [
                     10.0,
@@ -336,11 +336,11 @@ var _avatarskill_ = {
     },
     "130214": {
         "Pre": {
-            "Name": "Merit Bestowed in \"My\" Garden",
+            "Name": "정원에서 「내」가 수여한 공훈",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "AoE",
-            "Desc": "Consumes <b>#4[f]</b> Energy and deals Physical DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Argenti's ATK to all enemies. And further deals DMG for <b>#2[f]</b> extra time(s), with each time dealing Physical DMG equal to <color style='color:#f29e38;'><b>#3[p]</b></color> of Argenti's ATK to a random enemy.",
+            "Type": "필살기",
+            "Tag": "범위 공격",
+            "Desc": "에너지를 <b>#4[f]</b>pt 소모하고 모든 적에게 아젠티 공격력의 @<b>#1[p]</b>#만큼 물리 속성 피해를 준다. 추가로 피해를 <b>#2[f]</b>회 주며, 피해를 가할 때마다 랜덤 단일 적에게 아젠티 공격력의 @<b>#3[p]</b>#만큼 물리 속성 피해를 준다",
             "Params": [
                 [
                     1.68,

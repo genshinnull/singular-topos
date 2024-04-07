@@ -7,7 +7,7 @@ var _avatarskill_ = {
             "MaxLevel": 9,
             "Type": "Basic ATK",
             "Tag": "Single Target",
-            "Desc": "Jing Yuan deals Lightning DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of his ATK to a single enemy.",
+            "Desc": "Jing Yuan deals Lightning DMG equal to @<b>#1[p]</b># of his ATK to a single enemy.",
             "Params": [
                 [
                     0.5
@@ -54,7 +54,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Skill",
             "Tag": "AoE",
-            "Desc": "Deals Lightning DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Jing Yuan's ATK to all enemies and increases Lightning-Lord's Hits Per Action by <b>#2[f]</b> for the next turn.",
+            "Desc": "Deals Lightning DMG equal to @<b>#1[p]</b># of Jing Yuan's ATK to all enemies and increases Lightning-Lord's Hits Per Action by <b>#2[f]</b> for the next turn.",
             "Params": [
                 [
                     0.5,
@@ -134,7 +134,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Ultimate",
             "Tag": "AoE",
-            "Desc": "Deals Lightning DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Jing Yuan's ATK to all enemies and increases Lightning-Lord's Hits Per Action by <b>#2[f]</b> for the next turn.",
+            "Desc": "Deals Lightning DMG equal to @<b>#1[p]</b># of Jing Yuan's ATK to all enemies and increases Lightning-Lord's Hits Per Action by <b>#2[f]</b> for the next turn.",
             "Params": [
                 [
                     1.2,
@@ -215,7 +215,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Talent",
             "Tag": "Bounce",
-            "Desc": "Summons Lightning-Lord at the start of the battle. Lightning-Lord has <b>#1[f]</b> base SPD and <b>#4[f]</b> base Hits Per Action. When the Lightning-Lord takes action, its hits are considered as <u>follow-up attacks</u>, with each hit dealing Lightning DMG equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of Jing Yuan's ATK to a random single enemy, and enemies adjacent to it also receive Lightning DMG equal to <b>#5[p]</b> of the DMG dealt to the target enemy.<br>The Lightning-Lord's Hits Per Action can reach a max of <b>#6[f]</b>. Every time Lightning-Lord's Hits Per Action increases by 1, its SPD increases by <b>#3[f]</b>. After the Lightning-Lord's action ends, its SPD and Hits Per Action return to their base values.<br>When Jing Yuan is <u>knocked down</u>, the Lightning-Lord will disappear.<br>When Jing Yuan is affected by <u>Crowd Control debuff</u>, the Lightning-Lord is unable to take action.",
+            "Desc": "Summons Lightning-Lord at the start of the battle. Lightning-Lord has <b>#1[f]</b> base SPD and <b>#4[f]</b> base Hits Per Action. When the Lightning-Lord takes action, its hits are considered as <u>follow-up attacks</u>, with each hit dealing Lightning DMG equal to @<b>#2[p]</b># of Jing Yuan's ATK to a random single enemy, and enemies adjacent to it also receive Lightning DMG equal to <b>#5[p]</b> of the DMG dealt to the target enemy.<br>The Lightning-Lord's Hits Per Action can reach a max of <b>#6[f]</b>. Every time Lightning-Lord's Hits Per Action increases by 1, its SPD increases by <b>#3[f]</b>. After the Lightning-Lord's action ends, its SPD and Hits Per Action return to their base values.<br>When Jing Yuan is <u>knocked down</u>, the Lightning-Lord will disappear.<br>When Jing Yuan is affected by <u>Crowd Control debuff</u>, the Lightning-Lord is unable to take action.<br><br>@<b>Follow-Up Attack</b>#<br>Unleashes an extra attack on the target. This effect is triggered automatically when requirements are met.<br><br>@<b>Downed State</b>#<br>An ally will be incapacitated once their HP is reduced to 0.<br><br>@<b>Crowd Control debuff</b>#<br>Freeze, Entanglement, Imprisonment, Dominated, Outrage, Strong Reverberation, and Alien Dream",
             "Params": [
                 [
                     60.0,

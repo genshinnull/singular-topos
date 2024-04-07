@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "100301": {
         "Pre": {
-            "Name": "Sawblade Tuning",
+            "Name": "무장 조율",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Fire DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Himeko's ATK to a single enemy.",
+            "Type": "일반 공격",
+            "Tag": "단일 공격",
+            "Desc": "지정된 단일 적에게 히메코 공격력 @<b>#1[p]</b>#만큼의 화염 속성 피해를 가한다",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "100302": {
         "Pre": {
-            "Name": "Molten Detonation",
+            "Name": "용핵 폭파",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Blast",
-            "Desc": "Deals Fire DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Himeko's ATK to a single enemy and Fire DMG equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of Himeko's ATK to enemies adjacent to it.",
+            "Type": "전투 스킬",
+            "Tag": "확산",
+            "Desc": "지정된 단일 적에게 히메코 공격력 @<b>#1[p]</b>#만큼의 화염 속성 피해를 주고, 인접한 목표에게 히메코 공격력 @<b>#2[p]</b>#만큼의 화염 속성 피해를 가한다",
             "Params": [
                 [
                     1.0,
@@ -130,11 +130,11 @@ var _avatarskill_ = {
     },
     "100303": {
         "Pre": {
-            "Name": "Heavenly Flare",
+            "Name": "하늘이 내린 불꽃",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "AoE",
-            "Desc": "Deals Fire DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Himeko's ATK to all enemies. Himeko regenerates <b>#2[f]</b> extra Energy for each enemy defeated.",
+            "Type": "필살기",
+            "Tag": "범위 공격",
+            "Desc": "모든 적에게 히메코 공격력 @<b>#1[p]</b>#만큼의 화염 속성 피해를 주고, 적 1기를 처치할 때마다 히메코는 에너지를 추가로 <b>#2[f]</b>pt 회복한다",
             "Params": [
                 [
                     1.38,
@@ -211,11 +211,11 @@ var _avatarskill_ = {
     },
     "100304": {
         "Pre": {
-            "Name": "Victory Rush",
+            "Name": "기세 몰이",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "AoE",
-            "Desc": "When an enemy is inflicted with Weakness Break, Himeko gains 1 point of Charge (max <b>#2[f]</b> points).<br>If Himeko is fully Charged when an ally performs an attack, Himeko immediately performs 1 <u>follow-up attack</u> and deals Fire DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of her ATK to all enemies, consuming all Charge points.<br>At the start of the battle, Himeko gains 1 point of Charge.",
+            "Type": "특성",
+            "Tag": "범위 공격",
+            "Desc": "적의 약점이 격파될 경우 히메코는 충전을 획득한다. 최대 <b>#2[f]</b>pt까지 충전된다.<br>아군이 공격 발동 후 히메코의 충전이 최대치가 될 경우 바로 <u>추가 공격</u>을 1회 발동하고, 모든 적에게 히메코 공격력 @<b>#1[p]</b>#만큼의 화염 속성 피해를 주고 충전을 모두 소모한다.<br>전투 시작 시 충전을 1pt 획득한다<br><br>@<b>추가 공격</b>#<br>조건을 만족하면 자동으로 발동되는 효과. 목표에게 추가로 공격을 1회 발동한다",
             "Params": [
                 [
                     0.7,
@@ -290,11 +290,11 @@ var _avatarskill_ = {
     },
     "100306": {
         "Pre": {
-            "Name": "Attack",
+            "Name": "공격",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "적을 공격하며, 전투 진입 후 적에게 대응하는 속성의 강인성을 소모시킨다",
             "Params": [
                 []
             ],
@@ -311,11 +311,11 @@ var _avatarskill_ = {
     },
     "100307": {
         "Pre": {
-            "Name": "Incomplete Combustion",
+            "Name": "불완전 연소",
             "MaxLevel": 1,
-            "Type": "Technique",
-            "Tag": "Impair",
-            "Desc": "After using Technique, creates a dimension that lasts for <b>#4[f]</b> second(s). After entering battle with enemies in the dimension, there is a <b>#1[p]</b> <u>base chance</u> to increase Fire DMG taken by enemies by <b>#2[p]</b> for <b>#3[f]</b> turn(s). Only 1 dimension created by allies can exist at the same time.",
+            "Type": "비술",
+            "Tag": "방해",
+            "Desc": "비술 사용 후 <b>#4[f]</b>초 동안 지속되는 특수영역을 하나 만든다. 특수 영역 안에 있는 적은 전투 진입 후 <b>#1[p]</b>의 <u>기본 확률</u>로 받는 화염 속성 피해가 <b>#2[p]</b> 증가한다. 지속 시간: <b>#3[f]</b>턴. 아군이 만든 영역 효과는 최대 1개만 존재할 수 있다",
             "Params": [
                 [
                     1.0,

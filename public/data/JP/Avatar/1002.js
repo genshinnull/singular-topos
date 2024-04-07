@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "100201": {
         "Pre": {
-            "Name": "Cloudlancer Art: North Wind",
+            "Name": "雲騎槍術・朔風",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Wind DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Dan Heng's ATK to a single enemy.",
+            "Type": "通常攻撃",
+            "Tag": "単体攻撃",
+            "Desc": "指定した敵単体に丹恒の攻撃力@ <b>#1[p]</b> #分の風属性ダメージを与える。",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "100202": {
         "Pre": {
-            "Name": "Cloudlancer Art: Torrent",
+            "Name": "雲騎槍術・疾雨",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Single Target",
-            "Desc": "Deals Wind DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Dan Heng's ATK to a single enemy.<br>On a CRIT Hit, there is a <b>#4[p]</b> <u>base chance</u> to reduce the target's SPD by <b>#2[p]</b> for <b>#3[f]</b> turn(s).",
+            "Type": "戦闘スキル",
+            "Tag": "単体攻撃",
+            "Desc": "指定した敵単体に丹恒の攻撃力@ <b>#1[p]</b> #分の風属性ダメージを与える。<br>戦闘スキルで会心が発生した時、 <b>#4[p]</b> の<u>基礎確率</u>で攻撃を受けた敵の速度- <b>#2[p]</b> 、 <b>#3[f]</b> ターン継続。",
             "Params": [
                 [
                     1.3,
@@ -160,11 +160,11 @@ var _avatarskill_ = {
     },
     "100203": {
         "Pre": {
-            "Name": "Ethereal Dream",
+            "Name": "洞天幻化、長夢一覚",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "Single Target",
-            "Desc": "Deals Wind DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Dan Heng's ATK to a single enemy. If the enemy is Slowed, the Ultimate's DMG multiplier increases by <color style='color:#f29e38;'><b>#2[p]</b></color>.",
+            "Type": "必殺技",
+            "Tag": "単体攻撃",
+            "Desc": "指定した敵単体に丹恒の攻撃力@ <b>#1[p]</b> #分の風属性ダメージを与える。攻撃を受けた敵が減速状態の場合、必殺技のダメージ倍率+@ <b>#2[p]</b> #。",
             "Params": [
                 [
                     2.4,
@@ -241,11 +241,11 @@ var _avatarskill_ = {
     },
     "100204": {
         "Pre": {
-            "Name": "Superiority of Reach",
+            "Name": "寸長寸強",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "Enhance",
-            "Desc": "When Dan Heng is the target of an ally's ability, his next attack's Wind <u>RES PEN</u> increases by <color style='color:#f29e38;'><b>#1[p]</b></color>. This effect can be triggered again after <b>#2[f]</b> turn(s).",
+            "Type": "天賦",
+            "Tag": "強化",
+            "Desc": "丹恒が味方スキルのターゲットになった時、次の攻撃の風属性<u>耐性貫通</u>+@ <b>#1[p]</b> #。この効果は <b>#2[f]</b> ターン後に再度発動できる。",
             "Params": [
                 [
                     0.18,
@@ -320,11 +320,11 @@ var _avatarskill_ = {
     },
     "100206": {
         "Pre": {
-            "Name": "Attack",
+            "Name": "攻撃",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "敵を攻撃。戦闘に入った後、敵の対応する属性の靭性を削る。",
             "Params": [
                 []
             ],
@@ -341,11 +341,11 @@ var _avatarskill_ = {
     },
     "100207": {
         "Pre": {
-            "Name": "Splitting Spearhead",
+            "Name": "破敵の矛先",
             "MaxLevel": 1,
-            "Type": "Technique",
-            "Tag": "Enhance",
-            "Desc": "After Dan Heng uses his Technique, his ATK increases by <b>#1[p]</b> at the start of the next battle for <b>#2[f]</b> turn(s).",
+            "Type": "秘技",
+            "Tag": "強化",
+            "Desc": "秘技を使用した後、次の戦闘開始時、丹恒の攻撃力+ <b>#1[p]</b> 、 <b>#2[f]</b> ターン継続。",
             "Params": [
                 [
                     0.4,

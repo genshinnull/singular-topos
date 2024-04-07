@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "130501": {
         "Pre": {
-            "Name": "Mind is Might",
+            "Name": "아는 것이 힘",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Imaginary DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Dr. Ratio's ATK to a single target enemy.",
+            "Type": "일반 공격",
+            "Tag": "단일 공격",
+            "Desc": "지정된 단일 적에게 Dr. 레이시오 공격력의 @<b>#1[p]</b>#만큼 허수 속성 피해를 가한다",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "130502": {
         "Pre": {
-            "Name": "Intellectual Midwifery",
+            "Name": "지적 산파술",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Single Target",
-            "Desc": "Deals Imaginary DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Dr. Ratio's ATK to a single target enemy.",
+            "Type": "전투 스킬",
+            "Tag": "단일 공격",
+            "Desc": "지정된 단일 적에게 Dr. 레이시오 공격력의 @<b>#1[p]</b>#만큼 허수 속성 피해를 가한다",
             "Params": [
                 [
                     0.75
@@ -115,11 +115,11 @@ var _avatarskill_ = {
     },
     "130503": {
         "Pre": {
-            "Name": "Syllogistic Paradox",
+            "Name": "삼단논법의 역설",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "Single Target",
-            "Desc": "Deals Imaginary DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Dr. Ratio's ATK to a single target enemy and applies Wiseman's Folly. When Dr. Ratio's allies attack a target afflicted with Wiseman's Folly, Dr. Ratio launches his Talent's <u>follow-up attack</u> for 1 time against this target.<br>Wiseman's Folly can be triggered for up to <b>#2[f]</b> times and only affects the most recent target of Dr. Ratio's Ultimate. This trigger count resets after Dr. Ratio's Ultimate is used.",
+            "Type": "필살기",
+            "Tag": "단일 공격",
+            "Desc": "지정된 단일 적에게 Dr. 레이시오 공격력의 @<b>#1[p]</b>#만큼 허수 속성 피해를 가하고 [현자의 짧은 생각]을 부여한다. Dr. 레이시오의 동료가 [현자의 짧은 생각]을 보유한 목표를 공격하면 Dr. 레이시오는 해당 목표에게 특성 <u>추가 공격</u>을 1회 발동한다.<br>[현자의 짧은 생각] 효과는 최대 <b>#2[f]</b>회 발동되며, 가장 최근 Dr. 레이시오가 필살기를 발동한 목표에게만 적용된다. 필살기 발동 후 해당 효과 발동 횟수는 초기화된다<br><br>@<b>추가 공격</b>#<br>조건을 만족하면 자동으로 발동되는 효과. 목표에게 추가로 공격을 1회 발동한다",
             "Params": [
                 [
                     1.44,
@@ -196,11 +196,11 @@ var _avatarskill_ = {
     },
     "130504": {
         "Pre": {
-            "Name": "Cogito, Ergo Sum",
+            "Name": "나는 생각한다, 고로 존재한다",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "Single Target",
-            "Desc": "When using his Skill, Dr. Ratio has a <b>#2[p]</b> <u>fixed chance</u> of launching a <u>follow-up attack</u> against his target for 1 time, dealing Imaginary DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Dr. Ratio's ATK. For each debuff the target enemy has, the <u>fixed chance</u> of launching <u>follow-up attack</u> increases by <b>#3[p]</b>. If the target enemy is defeated before the <u>follow-up attack</u> triggers, the <u>follow-up attack</u> will be directed at a single random enemy instead.",
+            "Type": "특성",
+            "Tag": "단일 공격",
+            "Desc": "전투 스킬 발동 시 <b>#2[p]</b>의 <u>고정 확률</u>로 해당 목표에게 <u>추가 공격</u>을 1회 발동하며, Dr. 레이시오 공격력의 @<b>#1[p]</b>#만큼 허수 속성 피해를 가한다. 목표가 디버프 효과를 1개 보유할 때마다 <u>추가 공격</u>을 발동할 <u>고정 확률</u>이 <b>#3[p]</b> 증가한다. 만약 <u>추가 공격</u> 발동 전에 목표가 처치되면 랜덤의 단일 적에게 <u>추가 공격</u>을 발동한다",
             "Params": [
                 [
                     1.35,
@@ -290,11 +290,11 @@ var _avatarskill_ = {
     },
     "130506": {
         "Pre": {
-            "Name": "Attack",
+            "Name": "공격",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "적을 공격하며, 전투 진입 후 적에게 대응하는 속성의 강인성을 소모시킨다",
             "Params": [
                 []
             ],
@@ -311,11 +311,11 @@ var _avatarskill_ = {
     },
     "130507": {
         "Pre": {
-            "Name": "Mold of Idolatry",
+            "Name": "우상 형상화",
             "MaxLevel": 1,
-            "Type": "Technique",
-            "Tag": "Impair",
-            "Desc": "After using Technique, creates a dimension that Taunts nearby enemies, lasting for <b>#1[f]</b> second(s). After entering battle with enemies in this dimension, there is a <b>#2[p]</b> <u>base chance</u> to reduce each single enemy target's SPD by <b>#3[p]</b> for <b>#4[f]</b> turn(s). Only 1 dimension created by allies can exist at the same time.",
+            "Type": "비술",
+            "Tag": "방해",
+            "Desc": "비술 사용 후 특수 영역을 만들어 주변의 적을 도발한다. 지속 시간: <b>#1[f]</b>초. 특수 영역 내의 적은 전투 진입 후 <b>#2[p]</b>의 <u>기본 확률</u>로 각 단일 적의 속도가 <b>#3[p]</b> 감소한다. 지속 시간: <b>#4[f]</b>턴. 아군이 생성한 영역 효과는 최대 1개만 존재할 수 있다",
             "Params": [
                 [
                     10.0,

@@ -7,7 +7,7 @@ var _avatarskill_ = {
             "MaxLevel": 9,
             "Type": "Basic ATK",
             "Tag": "Single Target",
-            "Desc": "Deals <color style='color:#f29e38;'><b>#1[p]</b></color> of Yukong's ATK as Imaginary DMG to a target enemy.",
+            "Desc": "Deals @<b>#1[p]</b># of Yukong's ATK as Imaginary DMG to a target enemy.",
             "Params": [
                 [
                     0.5
@@ -54,7 +54,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Skill",
             "Tag": "Support",
-            "Desc": "Obtains <b>#1[f]</b> stack(s) of \"Roaring Bowstrings\" (to a maximum of 2 stacks). When \"Roaring Bowstrings\" is active, the ATK of all allies increases by <color style='color:#f29e38;'><b>#2[p]</b></color>, and every time an ally's turn (including Yukong's) ends, Yukong loses 1 stack of \"Roaring Bowstrings.\"<br>When it's the turn where Yukong gains \"Roaring Bowstrings\" by using Skill, \"Roaring Bowstrings\" will not be removed.",
+            "Desc": "Obtains <b>#1[f]</b> stack(s) of \"Roaring Bowstrings\" (to a maximum of 2 stacks). When \"Roaring Bowstrings\" is active, the ATK of all allies increases by @<b>#2[p]</b>#, and every time an ally's turn (including Yukong's) ends, Yukong loses 1 stack of \"Roaring Bowstrings.\"<br>When it's the turn where Yukong gains \"Roaring Bowstrings\" by using Skill, \"Roaring Bowstrings\" will not be removed.",
             "Params": [
                 [
                     2.0,
@@ -134,7 +134,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Ultimate",
             "Tag": "Single Target",
-            "Desc": "If \"Roaring Bowstrings\" is active on Yukong when her Ultimate is used, additionally increases all allies' CRIT Rate by <color style='color:#f29e38;'><b>#2[p]</b></color> and CRIT DMG by <color style='color:#f29e38;'><b>#3[p]</b></color>. At the same time, deals Imaginary DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Yukong's ATK to a single enemy.",
+            "Desc": "If \"Roaring Bowstrings\" is active on Yukong when her Ultimate is used, additionally increases all allies' CRIT Rate by @<b>#2[p]</b># and CRIT DMG by @<b>#3[p]</b>#. At the same time, deals Imaginary DMG equal to @<b>#1[p]</b># of Yukong's ATK to a single enemy.",
             "Params": [
                 [
                     2.28,
@@ -230,7 +230,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Talent",
             "Tag": "Enhance",
-            "Desc": "Basic ATK additionally deals Imaginary DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Yukong's ATK, and increases the Toughness-Reducing DMG of this attack by <b>#2[p]</b>. This effect can be triggered again after <b>#3[f]</b> turn(s).",
+            "Desc": "Basic ATK additionally deals Imaginary DMG equal to @<b>#1[p]</b># of Yukong's ATK, and increases the Toughness-Reducing DMG of this attack by <b>#2[p]</b>. This effect can be triggered again after <b>#3[f]</b> turn(s).",
             "Params": [
                 [
                     0.4,

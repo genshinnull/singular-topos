@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "110601": {
         "Pre": {
-            "Name": "Frost Shot",
+            "Name": "氷点狙撃",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Ice DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Pela's ATK to a single target enemy.",
+            "Type": "通常攻撃",
+            "Tag": "単体攻撃",
+            "Desc": "指定した敵単体にペラの攻撃力@ <b>#1[p]</b> #分の氷属性ダメージを与える。",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "110602": {
         "Pre": {
-            "Name": "Frostbite",
+            "Name": "低温妨害",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Single Target",
-            "Desc": "Removes <b>#2[f]</b> <u>buff(s)</u> and deals Ice DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Pela's ATK to a single target enemy.",
+            "Type": "戦闘スキル",
+            "Tag": "単体攻撃",
+            "Desc": "指定した敵単体の<u>バフ</u>を <b>#2[f]</b> つ解除し、ペラの攻撃力@ <b>#1[p]</b> #分の氷属性ダメージを与える。<br><br>@<b>バフ</b>#<br>戦闘に有益な効果をもたらす持続状態。特殊な説明がない限り解除可能。",
             "Params": [
                 [
                     1.05,
@@ -130,11 +130,11 @@ var _avatarskill_ = {
     },
     "110603": {
         "Pre": {
-            "Name": "Zone Suppression",
+            "Name": "領域制圧",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "AoE",
-            "Desc": "Deals Ice DMG equal to <color style='color:#f29e38;'><b>#4[p]</b></color> of Pela's ATK to all enemies, with a <b>#1[p]</b> <u>base chance</u> to inflict Exposed on all enemies.<br>When Exposed, enemies' DEF is reduced by <color style='color:#f29e38;'><b>#2[p]</b></color> for <b>#3[f]</b> turn(s).",
+            "Type": "必殺技",
+            "Tag": "全体攻撃",
+            "Desc": " <b>#1[p]</b> の<u>基礎確率</u>で敵単体それぞれを「一般解」状態にし、敵全体にペラの攻撃力@ <b>#4[p]</b> #分の氷属性ダメージを与える。<br>「一般解」状態の敵の防御力-@ <b>#2[p]</b> #、 <b>#3[f]</b> ターン継続。",
             "Params": [
                 [
                     1.0,
@@ -241,11 +241,11 @@ var _avatarskill_ = {
     },
     "110604": {
         "Pre": {
-            "Name": "Data Collecting",
+            "Name": "データ採取",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "Support",
-            "Desc": "If the enemy is <u>debuffed</u> after Pela's attack, Pela will restore <color style='color:#f29e38;'><b>#1[f]</b></color> additional Energy. This effect can only be triggered 1 time per attack.",
+            "Type": "天賦",
+            "Tag": "サポート",
+            "Desc": "攻撃を行った後、敵に<u>デバフ</u>がある場合、ペラはさらにEPを@ <b>#1[f]</b> #回復する。この効果は1回の攻撃で1回まで発動できる。<br><br>@<b>デバフ</b>#<br>戦闘に不利な効果をもたらす持続状態。特殊な説明がない限り解除可能。",
             "Params": [
                 [
                     5.0
@@ -305,11 +305,11 @@ var _avatarskill_ = {
     },
     "110606": {
         "Pre": {
-            "Name": "Attack",
+            "Name": "攻撃",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "敵を攻撃。戦闘に入った後、敵の対応する属性の靭性を削る。",
             "Params": [
                 []
             ],
@@ -326,11 +326,11 @@ var _avatarskill_ = {
     },
     "110607": {
         "Pre": {
-            "Name": "Preemptive Strike",
+            "Name": "先手必勝",
             "MaxLevel": 1,
-            "Type": "Technique",
+            "Type": "秘技",
             "Tag": "",
-            "Desc": "Immediately attacks the enemy. Upon entering battle, Pela deals Ice DMG equal to <b>#4[p]</b> of her ATK to a random enemy, with a <b>#1[p]</b> <u>base chance</u> of lowering the DEF of all enemies by <b>#2[p]</b> for <b>#3[f]</b> turn(s).",
+            "Desc": "敵を攻撃。戦闘に入った後、ランダムな敵単体にペラの攻撃力 <b>#4[p]</b> 分の氷属性ダメージを与え、 <b>#1[p]</b> の<u>基礎確率</u>で敵単体それぞれの防御力- <b>#2[p]</b> 、 <b>#3[f]</b> ターン継続。",
             "Params": [
                 [
                     1.0,

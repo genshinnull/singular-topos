@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "111201": {
         "Pre": {
-            "Name": "Deficit...",
+            "Name": "적자…",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Fire DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Topaz's ATK to a single enemy.",
+            "Type": "일반 공격",
+            "Tag": "단일 공격",
+            "Desc": "지정된 단일 적에게 토파즈 공격력 @<b>#1[p]</b>#만큼의 화염 속성 피해를 준다",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "111202": {
         "Pre": {
-            "Name": "Difficulty Paying?",
+            "Name": "결제 불가?",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Single Target",
-            "Desc": "Inflicts a single target enemy with a Proof of Debt status, increasing the DMG it takes from <u>follow-up attacks</u> by <color style='color:#f29e38;'><b>#2[p]</b></color>. Proof of Debt only takes effect on the most recent target it is applied to. If there are no enemies inflicted with Proof of Debt on the field when an ally's turn starts or when an ally takes action, Topaz will inflict a random enemy with Proof of Debt.<br>Numby deals Fire DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Topaz's ATK to this target. Using this Skill to deal DMG is considered as launching a <u>follow-up attack</u>.",
+            "Type": "전투 스킬",
+            "Tag": "단일 공격",
+            "Desc": "지정된 단일 적을 [부채 증명] 상태에 빠트려 적이 받는 <u>추가 공격</u> 피해를 @<b>#2[p]</b># 증가시킨다. [부채 증명]은 가장 최근에 부여한 목표에게만 적용된다. 아군 턴 시작 또는 행동 시 필드 위에 [부채 증명] 상태에 빠진 적이 없으면 토파즈가 임의의 적을 [부채 증명] 상태에 빠트린다.<br>복순이는 해당 목표에게 토파즈 공격력 @<b>#1[p]</b>#만큼의 화염 속성 피해를 준다. 해당 전투 스킬 발동으로 피해를 가할 시 <u>추가 공격</u>을 발동한 것으로 간주한다<br><br>@<b>추가 공격</b>#<br>조건을 만족하면 자동으로 발동되는 효과. 목표에게 추가로 공격을 1회 발동한다",
             "Params": [
                 [
                     0.75,
@@ -130,11 +130,11 @@ var _avatarskill_ = {
     },
     "111203": {
         "Pre": {
-            "Name": "Turn a Profit!",
+            "Name": "흑자 전환!",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "Enhance",
-            "Desc": "Numby enters the Windfall Bonanza! state and its DMG multiplier increases by <color style='color:#f29e38;'><b>#1[p]</b></color> and CRIT DMG increases by <color style='color:#f29e38;'><b>#2[p]</b></color>. Also, when enemies with Proof of Debt are hit by an ally's Basic ATK, Skill, or Ultimate, Numby's action is Advanced Forward by <b>#3[p]</b>. Numby exits the Windfall Bonanza! state after using <b>#4[f]</b> attacks.",
+            "Type": "필살기",
+            "Tag": "강화",
+            "Desc": "복순이가 [폭증!] 상태에 진입하고 복순이의 피해 배율이 @<b>#1[p]</b>#, 치명타 피해가 @<b>#2[p]</b># 증가한다. [부채 증명] 상태에 빠진 적이 아군의 일반 공격, 전투 스킬 혹은 필살기로 공격을 받을 시 복순이의 행동 게이지가 <b>#3[p]</b> 증가한다. 복순이가 <b>#4[f]</b>회 공격 후 [폭증!] 상태가 해제된다",
             "Params": [
                 [
                     0.75,
@@ -241,11 +241,11 @@ var _avatarskill_ = {
     },
     "111204": {
         "Pre": {
-            "Name": "Trotter Market!?",
+            "Name": "피그 마켓?!",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "Single Target",
-            "Desc": "Summons Numby at the start of battle. Numby has <b>#1[f]</b> SPD by default. When taking action, Numby launches <u>follow-up attacks</u> on a single enemy target afflicted with Proof of Debt, dealing Fire DMG equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of Topaz's ATK.<br>When enemies afflicted with Proof of Debt receive an ally's follow-up attacks, Numby's action is Advanced Forward by <b>#3[p]</b>. The action Advance Forward effect cannot be triggered during Numby's own turn.<br>When Topaz is <u>downed</u>, Numby disappears.",
+            "Type": "특성",
+            "Tag": "단일 공격",
+            "Desc": "전투 시작 시 복순이를 소환한다. 복순이의 기본 속도는 <b>#1[f]</b>pt이며, 행동 시 <u>추가 공격</u>을 발동한다. [부채 증명] 상태에 빠진 단일 적에게 토파즈 공격력 @<b>#2[p]</b>#만큼의 화염 속성 피해를 준다.<br>[부채 증명] 상태에 빠진 적이 아군의 추가 공격을 받으면 복순이의 행동 게이지가 <b>#3[p]</b> 증가한다. 복순이 자신의 턴에는 행동 게이지 증가 효과가 발동하지 않는다.<br>토파즈가 <u>전투 불능 상태</u>에 빠지면 복순이도 사라진다<br><br>@<b>전투 불능 상태</b>#<br>아군의 현재 HP가 소모되어 0이 됐을 시 진입하는 특수한 상태. 해당 상태에 있으면 목표는 전투를 계속할 수 없다",
             "Params": [
                 [
                     80.0,
@@ -335,11 +335,11 @@ var _avatarskill_ = {
     },
     "111206": {
         "Pre": {
-            "Name": "Attack",
+            "Name": "공격",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "적을 공격하며, 전투 진입 후 적에게 대응하는 속성의 강인성을 소모시킨다",
             "Params": [
                 []
             ],
@@ -356,11 +356,11 @@ var _avatarskill_ = {
     },
     "111207": {
         "Pre": {
-            "Name": "Explicit Subsidy",
+            "Name": "공적 지원금",
             "MaxLevel": 1,
-            "Type": "Technique",
-            "Tag": "Enhance",
-            "Desc": "Summons Numby when Topaz enters the overworld. Numby will automatically search for Basic Treasures and Trotters within a set radius.<br>Using her Technique will regenerate <b>#1[f]</b> Energy for Topaz after Numby's first attack in the next battle.<br>If Topaz is still in the team after using her Technique and defeating overworld enemies, a small bonus amount of credits will be added to the earned credits. A maximum of <b>#2[f]</b> bonus credits can be received per calendar day.<br>After using her Technique and defeating enemies in Simulated Universe, additionally receive a small amount of Cosmic Fragments with a small chance to obtain 1 random Curio.",
+            "Type": "비술",
+            "Tag": "강화",
+            "Desc": "토파즈는 필드 입장 시 복순이를 소환하고, 복순이는 일정 범위 내의 일반 전리품과 저금통을 자동으로 탐색한다.<br>비술을 직접 발동하면 다음 전투에서 복순이가 첫 공격 발동 후 토파즈가 에너지를 <b>#1[f]</b>pt 회복한다.<br>비술을 발동하고 맵에서 적과 전투하여 승리한 후, 토파즈가 여전히 파티에 있으면 신용 포인트 획득 단계에서 추가로 소량의 신용 포인트를 획득한다. 신용 포인트는 하루에 최대 추가로 <b>#2[f]</b> 포인트 획득할 수 있다.<br>비술을 발동하고 시뮬레이션 우주에서 적과 전투하여 승리하면 추가로 소량의 우주 조각을 획득하고 낮은 확률로 랜덤 기물을 1개 획득한다",
             "Params": [
                 [
                     60.0,

@@ -7,7 +7,7 @@ var _avatarskill_ = {
             "MaxLevel": 9,
             "Type": "Basic ATK",
             "Tag": "Single Target",
-            "Desc": "Deals Imaginary DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Welt's ATK to a single enemy.",
+            "Desc": "Deals Imaginary DMG equal to @<b>#1[p]</b># of Welt's ATK to a single enemy.",
             "Params": [
                 [
                     0.5
@@ -54,7 +54,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Skill",
             "Tag": "Bounce",
-            "Desc": "Deals Imaginary DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Welt's ATK to a single enemy and further deals DMG 2 extra times, with each time dealing Imaginary DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Welt's ATK to a random enemy. On hit, there is a <color style='color:#f29e38;'><b>#2[p]</b></color> <u>base chance</u> to reduce the enemy's SPD by <b>#3[p]</b> for <b>#4[f]</b> turn(s).",
+            "Desc": "Deals Imaginary DMG equal to @<b>#1[p]</b># of Welt's ATK to a single enemy and further deals DMG 2 extra times, with each time dealing Imaginary DMG equal to @<b>#1[p]</b># of Welt's ATK to a random enemy. On hit, there is a @<b>#2[p]</b># <u>base chance</u> to reduce the enemy's SPD by <b>#3[p]</b> for <b>#4[f]</b> turn(s).",
             "Params": [
                 [
                     0.36,
@@ -164,7 +164,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Ultimate",
             "Tag": "AoE",
-            "Desc": "Deals Imaginary DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Welt's ATK to all enemies, with a <b>#3[p]</b> <u>base chance</u> for enemies hit by this ability to be Imprisoned for 1 turn.<br>Imprisoned enemies have their <u>actions delayed</u> by <color style='color:#f29e38;'><b>#2[p]</b></color> and SPD reduced by <b>#4[p]</b>.",
+            "Desc": "Deals Imaginary DMG equal to @<b>#1[p]</b># of Welt's ATK to all enemies, with a <b>#3[p]</b> <u>base chance</u> for enemies hit by this ability to be Imprisoned for 1 turn.<br>Imprisoned enemies have their <u>actions delayed</u> by @<b>#2[p]</b># and SPD reduced by <b>#4[p]</b>.<br><br>@<b>Action delayed</b>#<br>Increases the target's waiting interval before the next action.",
             "Params": [
                 [
                     0.9,
@@ -275,7 +275,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Talent",
             "Tag": "Enhance",
-            "Desc": "When hitting an enemy that is already Slowed, Welt deals <u>Additional</u> Imaginary DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of his ATK to the enemy.",
+            "Desc": "When hitting an enemy that is already Slowed, Welt deals <u>Additional</u> Imaginary DMG equal to @<b>#1[p]</b># of his ATK to the enemy.<br><br>@<b>Additional DMG</b>#<br>Causes the target being hit to take extra DMG, which is not considered an attack.",
             "Params": [
                 [
                     0.3
@@ -360,7 +360,7 @@ var _avatarskill_ = {
             "MaxLevel": 1,
             "Type": "Technique",
             "Tag": "Impair",
-            "Desc": "After using Welt's Technique, create a dimension that lasts for <b>#4[f]</b> second(s). Enemies in this dimension have their Movement SPD reduced by <b>#5[p]</b>. After entering battle with enemies in the dimension, there is a <b>#1[p]</b> <u>base chance</u> to Imprison the enemies for 1 turn.<br>Imprisoned enemies have their <u>actions delayed</u> by <b>#2[p]</b> and SPD reduced by <b>#3[p]</b>. Only 1 dimension created by allies can exist at the same time.",
+            "Desc": "After using Welt's Technique, create a dimension that lasts for <b>#4[f]</b> second(s). Enemies in this dimension have their Movement SPD reduced by <b>#5[p]</b>. After entering battle with enemies in the dimension, there is a <b>#1[p]</b> <u>base chance</u> to Imprison the enemies for 1 turn.<br>Imprisoned enemies have their <u>actions delayed</u> by <b>#2[p]</b> and SPD reduced by <b>#3[p]</b>. Only 1 dimension created by allies can exist at the same time.<br><br>@<b>Action delayed</b>#<br>Increases the target's waiting interval before the next action.",
             "Params": [
                 [
                     1.0,

@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "120501": {
         "Pre": {
-            "Name": "Shard Sword",
+            "Name": "支離剣",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals <color style='color:#f29e38;'><b>#1[p]</b></color> of Blade's ATK as Wind DMG to a target enemy.",
+            "Type": "通常攻撃",
+            "Tag": "単体攻撃",
+            "Desc": "指定した敵単体に刃の攻撃力@ <b>#1[p]</b> #分の風属性ダメージを与える。",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "120508": {
         "Pre": {
-            "Name": "Forest of Swords",
+            "Name": "無間剣樹",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Blast",
-            "Desc": "Consumes HP equal to <b>#1[p]</b> of Blade's Max HP and deals Wind DMG equal to the sum of <color style='color:#f29e38;'><b>#2[p]</b></color> of his ATK and <color style='color:#f29e38;'><b>#4[p]</b></color> of his Max HP to a single enemy. In addition, deals Wind DMG equal to the sum of <color style='color:#f29e38;'><b>#3[p]</b></color> of Blade's ATK and <color style='color:#f29e38;'><b>#5[p]</b></color> of his Max HP to adjacent targets.<br>If Blade's current HP is insufficient, his HP will be reduced to 1 when using Forest of Swords.<br>Forest of Swords cannot regenerate Skill Points.",
+            "Type": "通常攻撃",
+            "Tag": "拡散攻撃",
+            "Desc": "刃のHPを最大HP <b>#1[p]</b> 分消費し、指定した敵単体に刃の攻撃力@ <b>#2[p]</b> #+最大HP@ <b>#4[p]</b> #分の風属性ダメージを与え、隣接する敵に刃の攻撃力@ <b>#3[p]</b> #+最大HP@ <b>#5[p]</b> #分の風属性ダメージを与える。<br>残りHPが足りない場合、「無間剣樹」を発動した時、刃の残りHPが1になる。<br>「無間剣樹」はSPを回復できない。",
             "Params": [
                 [
                     0.1,
@@ -133,11 +133,11 @@ var _avatarskill_ = {
     },
     "120503": {
         "Pre": {
-            "Name": "Death Sentence",
+            "Name": "大辟万死",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "Blast",
-            "Desc": "Sets Blade's current HP to <b>50%</b> of his Max HP and deals Wind DMG to a single enemy equal to the sum of <color style='color:#f29e38;'><b>#1[p]</b></color> of his ATK, <color style='color:#f29e38;'><b>#2[p]</b></color> of his Max HP, and <color style='color:#f29e38;'><b>#5[p]</b></color> of the tally of Blade's HP loss in the current battle. At the same time, deals Wind DMG to adjacent targets equal to the sum of <color style='color:#f29e38;'><b>#3[p]</b></color> of his ATK, <color style='color:#f29e38;'><b>#4[p]</b></color> of his Max HP, and <color style='color:#f29e38;'><b>#6[p]</b></color> of the tally of his HP loss in the current battle.<br>The tally of Blade's HP loss in the current battle is capped at <b>#7[p]</b> of his Max HP. This value will be reset and re-accumulated after his Ultimate has been used.",
+            "Type": "必殺技",
+            "Tag": "拡散攻撃",
+            "Desc": "刃の残りHPを最大HPの <b>50%</b> にし、敵単体に刃の攻撃力@ <b>#1[p]</b> #+最大HP@ <b>#2[p]</b> #+戦闘中失ったHPの累計@ <b>#5[p]</b> #分の風属性ダメージを与え、隣接する敵に刃の攻撃力@ <b>#3[p]</b> #+最大HP@ <b>#4[p]</b> #+戦闘中失ったHPの累計@ <b>#6[p]</b> #分の風属性ダメージを与える。<br>戦闘中失ったHPの累計のカウントは、刃の最大HPの@ <b>#7[p]</b> #を超えず、必殺技を発動した後にリセットされる。",
             "Params": [
                 [
                     0.24,
@@ -289,11 +289,11 @@ var _avatarskill_ = {
     },
     "120506": {
         "Pre": {
-            "Name": "Attack",
+            "Name": "攻撃",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "敵を攻撃、戦闘突入後、敵の対応する属性の靭性を削る。",
             "Params": [
                 []
             ],
@@ -310,11 +310,11 @@ var _avatarskill_ = {
     },
     "120507": {
         "Pre": {
-            "Name": "Karma Wind",
+            "Name": "業途風",
             "MaxLevel": 1,
-            "Type": "Technique",
+            "Type": "秘技",
             "Tag": "",
-            "Desc": "Immediately attacks the enemy. After entering combat, consumes <b>#2[p]</b> of Blade's Max HP while dealing Wind DMG equal to <b>#1[p]</b> of his Max HP to all enemies.<br>If Blade's current HP is insufficient, his HP will be reduced to 1 when this Technique is used.",
+            "Desc": "敵を攻撃。戦闘に入った後、刃の最大HP <b>#2[p]</b> 分のHPを消費し、敵全体に刃の最大HP <b>#1[p]</b> 分の風属性ダメージを与える。<br>残りHPが足りない場合、秘技を発動した時、刃の残りHPが1になる。",
             "Params": [
                 [
                     0.4,
@@ -334,11 +334,11 @@ var _avatarskill_ = {
     },
     "120502": {
         "Pre": {
-            "Name": "Hellscape",
+            "Name": "地獄変",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Enhance",
-            "Desc": "Consumes HP equal to <b>#1[p]</b> of Blade's Max HP to enter the Hellscape state.<br>When Hellscape is active, his Skill cannot be used, his DMG dealt increases by <color style='color:#f29e38;'><b>#4[p]</b></color>, and his Basic ATK Shard Sword is enhanced to Forest of Swords for <b>#2[f]</b> turn(s).<br>If Blade's current HP is insufficient, his HP will be reduced to 1 when he uses his Skill.<br>This Skill does not regenerate Energy. Using this Skill does not end the current turn.<br>Hidden Stat: #3[f]",
+            "Type": "戦闘スキル",
+            "Tag": "強化",
+            "Desc": "刃のHPを最大HP <b>#1[p]</b> 分消費して「地獄変」状態に入る。<br>「地獄変」状態では戦闘スキルを発動できず、自身の与ダメージ+@ <b>#4[p]</b> #、通常攻撃「支離剣」が「無間剣樹」に強化される、 <b>#2[f]</b> ターン継続。<br>残りHPが足りない場合、戦闘スキルを発動した時、刃の残りHPが1になる。<br>この戦闘スキルはEPを回復できない。この戦闘スキルを発動した後、ターンは終了しない。",
             "Params": [
                 [
                     0.3,
@@ -444,11 +444,11 @@ var _avatarskill_ = {
     },
     "120504": {
         "Pre": {
-            "Name": "Shuhu's Gift",
+            "Name": "倏忽の恩賜",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "AoE",
-            "Desc": "When Blade sustains DMG or consumes his HP, he gains 1 stack of Charge, stacking up to 5 times. A max of 1 Charge stack can be gained every time he is attacked.<br>When Charge stack reaches maximum, immediately launches a <u>follow-up attack</u> on all enemies, dealing Wind DMG equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of Blade's ATK plus <color style='color:#f29e38;'><b>#4[p]</b></color> of his Max HP. At the same time, restores Blade's HP by <b>#3[p]</b> of his Max HP. After the follow-up attack, all Charges are consumed.<br>Hidden Stat: #1[f]",
+            "Type": "天賦",
+            "Tag": "全体攻撃",
+            "Desc": "刃がダメージを受ける、またはHPを消費した時、チャージを1層獲得する。チャージは最大で5層累積できる。この効果は攻撃を1回受けるたびに1層まで累積できる。<br>チャージが上限に達した時、敵全体に<u>追加攻撃</u>を1回行い、刃の攻撃力@ <b>#2[p]</b> #+最大HP@ <b>#4[p]</b> #分の風属性ダメージを与え、刃の最大HP <b>#3[p]</b> 分のHPを回復する。追加攻撃を行った後、すべてのチャージを消費する。<br><br>@<b>追加攻撃</b>#<br>条件を満たした時に自動で発動し、さらにターゲットに攻撃を1回行う。",
             "Params": [
                 [
                     3.0,

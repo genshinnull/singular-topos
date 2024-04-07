@@ -7,7 +7,7 @@ var _avatarskill_ = {
             "MaxLevel": 9,
             "Type": "Basic ATK",
             "Tag": "Single Target",
-            "Desc": "Deals Fire DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of the Trailblazer's ATK to a single enemy and gains 1 stack of Magma Will.",
+            "Desc": "Deals Fire DMG equal to @<b>#1[p]</b># of the Trailblazer's ATK to a single enemy and gains 1 stack of Magma Will.",
             "Params": [
                 [
                     0.5
@@ -54,7 +54,7 @@ var _avatarskill_ = {
             "MaxLevel": 9,
             "Type": "Basic ATK",
             "Tag": "Blast",
-            "Desc": "Consumes 4 stacks of Magma Will to enhance Basic ATK, dealing Fire DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of the Trailblazer's ATK to a single enemy and Fire DMG to equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of the Trailblazer's ATK to enemies adjacent to it.",
+            "Desc": "Consumes 4 stacks of Magma Will to enhance Basic ATK, dealing Fire DMG equal to @<b>#1[p]</b># of the Trailblazer's ATK to a single enemy and Fire DMG to equal to @<b>#2[p]</b># of the Trailblazer's ATK to enemies adjacent to it.",
             "Params": [
                 [
                     0.9,
@@ -101,7 +101,7 @@ var _avatarskill_ = {
                 0.0,
                 1.0
             ],
-            "Icon": "SkillIcon_8003_Normal"
+            "Icon": "SkillIcon_8003_Normal02"
         }
     },
     "800302": {
@@ -110,7 +110,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Skill",
             "Tag": "Defense",
-            "Desc": "Increases the Trailblazer's DMG Reduction by <color style='color:#f29e38;'><b>#1[p]</b></color> and gains 1 stack of Magma Will, with a <b>#2[p]</b> <u>base chance</u> to Taunt all enemies for <b>#3[f]</b> turn(s).",
+            "Desc": "Increases the Trailblazer's DMG Reduction by @<b>#1[p]</b># and gains 1 stack of Magma Will, with a <b>#2[p]</b> <u>base chance</u> to Taunt all enemies for <b>#3[f]</b> turn(s).",
             "Params": [
                 [
                     0.4,
@@ -205,7 +205,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Ultimate",
             "Tag": "AoE",
-            "Desc": "Deals Fire DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of the Trailblazer's ATK plus <color style='color:#f29e38;'><b>#2[p]</b></color> of the Trailblazer's DEF to all enemies. The next Basic ATK will be automatically enhanced and does not cost Magma Will.",
+            "Desc": "Deals Fire DMG equal to @<b>#1[p]</b># of the Trailblazer's ATK plus @<b>#2[p]</b># of the Trailblazer's DEF to all enemies. The next Basic ATK will be automatically enhanced and does not cost Magma Will.",
             "Params": [
                 [
                     0.5,
@@ -286,7 +286,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Talent",
             "Tag": "Enhance",
-            "Desc": "Each time the Trailblazer is hit, they gain 1 stack of Magma Will for a max of <b>#3[f]</b> stack(s).<br>When Magma Will has no fewer than 4 stacks, the Trailblazer's Basic ATK becomes enhanced, dealing DMG to a single enemy and enemies adjacent to it.<br>When the Trailblazer uses Basic ATK, Skill, or Ultimate, apply a Shield to all allies that absorbs DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of the Trailblazer's DEF plus <color style='color:#f29e38;'><b>#4[f]</b></color>. The Shield lasts for <b>#2[f]</b> turn(s).",
+            "Desc": "Each time the Trailblazer is hit, they gain 1 stack of Magma Will for a max of <b>#3[f]</b> stack(s).<br>When Magma Will has no fewer than 4 stacks, the Trailblazer's Basic ATK becomes enhanced, dealing DMG to a single enemy and enemies adjacent to it.<br>When the Trailblazer uses Basic ATK, Skill, or Ultimate, apply a Shield to all allies that absorbs DMG equal to @<b>#1[p]</b># of the Trailblazer's DEF plus @<b>#4[f]</b>#. The Shield lasts for <b>#2[f]</b> turn(s).",
             "Params": [
                 [
                     0.04,

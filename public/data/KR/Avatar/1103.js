@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "110301": {
         "Pre": {
-            "Name": "Roaring Thunderclap",
+            "Name": "뇌명의 음계",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Lightning DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Serval's ATK to a single enemy.",
+            "Type": "일반 공격",
+            "Tag": "단일 공격",
+            "Desc": "지정된 단일 적에게 서벌 공격력 @<b>#1[p]</b>#만큼의 번개 속성 피해를 가한다",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "110302": {
         "Pre": {
-            "Name": "Lightning Flash",
+            "Name": "전광석화의 순간",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Blast",
-            "Desc": "Deals Lightning DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Serval's ATK to a single enemy and Lightning DMG equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of Serval's ATK to enemies adjacent to it, with a <b>#3[p]</b> <u>base chance</u> for enemies hit to become Shocked for <b>#4[f]</b> turn(s).<br>While Shocked, enemies take Lightning DoT equal to <color style='color:#f29e38;'><b>#5[p]</b></color> of Serval's ATK at the beginning of each turn.",
+            "Type": "전투 스킬",
+            "Tag": "확산",
+            "Desc": "지정된 단일 적에게 서벌 공격력 @<b>#1[p]</b>#만큼의 번개 속성 피해를 가하고, 인접한 목표에게 서벌 공격력 @<b>#2[p]</b>#만큼의 번개 속성 피해를 가한다. 또한, 피격된 적은 <b>#3[p]</b>의 <u>기본 확률</u>로 감전 상태에 빠진다. 지속 시간: <b>#4[f]</b>턴.<br>감전 상태의 적은 턴이 시작될 때마다 서벌 공격력 @<b>#5[p]</b>#만큼의 번개 속성 지속 피해를 받는다",
             "Params": [
                 [
                     0.7,
@@ -175,11 +175,11 @@ var _avatarskill_ = {
     },
     "110303": {
         "Pre": {
-            "Name": "Here Comes the Mechanical Fever",
+            "Name": "매커니컬 피버 등장!",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "AoE",
-            "Desc": "Deals Lightning DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Serval's ATK to all enemies. Enemies already Shocked will extend the duration of their Shock state by <b>#2[f]</b> turn(s).",
+            "Type": "필살기",
+            "Tag": "범위 공격",
+            "Desc": "모든 적에게 서벌 공격력 @<b>#1[p]</b>#만큼의 번개 속성 피해를 가하고, 감전 상태의 적은 감전 상태 지속 시간이 <b>#2[f]</b>턴 증가한다",
             "Params": [
                 [
                     1.08,
@@ -256,11 +256,11 @@ var _avatarskill_ = {
     },
     "110304": {
         "Pre": {
-            "Name": "Galvanic Chords",
+            "Name": "타오르는 화음",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "Enhance",
-            "Desc": "After Serval attacks, deals <u>Additional</u> Lightning DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Serval's ATK to all Shocked enemies.",
+            "Type": "특성",
+            "Tag": "강화",
+            "Desc": "공격 발동 후 모든 감전 상태의 적에게 서벌 공격력 @<b>#1[p]</b>#만큼의 번개 속성 <u>추가 피해</u>를 가한다<br><br>@<b>추가 피해</b>#<br>피격자에게 추가로 1회 피해를 가한다. 이번 피해는 1회 공격을 가한 것으로 간주하지 않는다",
             "Params": [
                 [
                     0.36
@@ -320,11 +320,11 @@ var _avatarskill_ = {
     },
     "110306": {
         "Pre": {
-            "Name": "Attack",
+            "Name": "공격",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "적을 공격하며, 전투 진입 후 적에게 대응하는 속성의 강인성을 소모시킨다",
             "Params": [
                 []
             ],
@@ -341,11 +341,11 @@ var _avatarskill_ = {
     },
     "110307": {
         "Pre": {
-            "Name": "Good Night, Belobog",
+            "Name": "굿나잇, 벨로보그",
             "MaxLevel": 1,
-            "Type": "Technique",
+            "Type": "비술",
             "Tag": "",
-            "Desc": "Immediately attacks the enemy. After entering battle, deals Lightning DMG equal to <b>#4[p]</b> of Serval's ATK to a random enemy, with a <b>#1[p]</b> <u>base chance</u> for all enemies to become Shocked for <b>#3[f]</b> turn(s).<br>While Shocked, enemies will take Lightning DoT equal to <b>#2[p]</b> of Serval's ATK at the beginning of each turn.",
+            "Desc": "적을 바로 공격하며, 전투 진입 후 임의의 단일 적에게 서벌 공격력 <b>#4[p]</b>만큼의 번개 속성 피해를 가하고, <b>#1[p]</b>의 <u>기본 확률</u>로 각 단일 적을 감전 상태에 빠트린다. 지속 시간: <b>#3[f]</b>턴.<br>감전 상태의 적은 새로운 턴이 시작될 때마다 서벌 공격력 <b>#2[p]</b>만큼의 번개 속성 지속 피해를 받는다",
             "Params": [
                 [
                     1.0,

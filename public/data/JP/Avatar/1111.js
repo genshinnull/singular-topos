@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "111101": {
         "Pre": {
-            "Name": "Direct Punch",
+            "Name": "裂地拳",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Physical DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Luka's ATK to a single enemy.",
+            "Type": "通常攻撃",
+            "Tag": "単体攻撃",
+            "Desc": "指定した敵単体にルカの攻撃力@ <b>#1[p]</b> #分の物理ダメージを与える。",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "111108": {
         "Pre": {
-            "Name": "Sky-Shatter Fist",
+            "Name": "裂地砕天拳",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Consumes 2 stacks of Fighting Will. First, uses Direct Punch to deal 3 hits, with each hit dealing Physical DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Luka's ATK to a single enemy target.<br>Then, uses Rising Uppercut to deal 1 hit, dealing Physical DMG equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of Luka's ATK to the single enemy target.",
+            "Type": "通常攻撃",
+            "Tag": "単体攻撃",
+            "Desc": "「闘志」を2層消費し、「裂地拳」で3段の攻撃を行う。1段の攻撃で指定した敵単体にルカの攻撃力@ <b>#1[p]</b> #分の物理ダメージを与える。<br>そして「砕天拳」で1段の攻撃を行い、指定した敵単体にルカの攻撃力@ <b>#2[p]</b> #分の物理ダメージを与える。",
             "Params": [
                 [
                     0.1,
@@ -106,11 +106,11 @@ var _avatarskill_ = {
     },
     "111102": {
         "Pre": {
-            "Name": "Lacerating Fist",
+            "Name": "裂創拳",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Single Target",
-            "Desc": "Deals Physical DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Luka's ATK to a single enemy target. In addition, there is a <b>#2[p]</b> <u>base chance</u> to inflict Bleed on them, lasting for <b>#5[f]</b> turn(s).<br>While Bleeding, the enemy will take <b>#3[p]</b> of their Max HP as Physical DoT at the start of each turn. This DMG will not exceed more than <color style='color:#f29e38;'><b>#4[p]</b></color> of Luka's ATK.",
+            "Type": "戦闘スキル",
+            "Tag": "単体攻撃",
+            "Desc": "指定した敵単体にルカの攻撃力@ <b>#1[p]</b> #分の物理ダメージを与え、 <b>#2[p]</b> の<u>基礎確率</u>で敵を裂創状態にする、 <b>#5[f]</b> ターン継続。<br>裂創状態の敵はターンが回ってくるたびに、自身の最大HP <b>#3[p]</b> 分の物理持続ダメージを受ける。このダメージは最大でルカの攻撃力の@ <b>#4[p]</b> #を超えない。",
             "Params": [
                 [
                     0.6,
@@ -231,11 +231,11 @@ var _avatarskill_ = {
     },
     "111103": {
         "Pre": {
-            "Name": "Coup de Grâce",
+            "Name": "勝利の一撃",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "Single Target",
-            "Desc": "Receives <b>#5[f]</b> stack(s) of Fighting Will, with a <b>#2[p]</b> <u>base chance</u> to increase a single enemy target's DMG received by <color style='color:#f29e38;'><b>#3[p]</b></color> for <b>#4[f]</b> turn(s). Then, deals Physical DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Luka's ATK to the target.",
+            "Type": "必殺技",
+            "Tag": "単体攻撃",
+            "Desc": "「闘志」を <b>#5[f]</b> 層獲得し、 <b>#2[p]</b> の<u>基礎確率</u>で指定した敵単体の被ダメージ+@ <b>#3[p]</b> #、 <b>#4[f]</b> ターン継続。その後、指定した敵単体にルカの攻撃力@ <b>#1[p]</b> #分の物理ダメージを与える。",
             "Params": [
                 [
                     1.98,
@@ -357,11 +357,11 @@ var _avatarskill_ = {
     },
     "111104": {
         "Pre": {
-            "Name": "Flying Sparks",
+            "Name": "飛び散る火花",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "Enhance",
-            "Desc": "After Luka uses his Basic ATK \"Direct Punch\" or Skill \"Lacerating Fist,\" he receives <b>#1[f]</b> stack of Fighting Will, up to 4 stacks. When he has 2 or more stacks of Fighting Will, his Basic ATK \"Direct Punch\" is enhanced to \"Sky-Shatter Fist.\" After his Enhanced Basic ATK's \"Rising Uppercut\" hits a Bleeding enemy target, the Bleed status will immediately deal DMG for 1 time equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of the original DMG to the target. At the start of battle, Luka will possess 1 stack of Fighting Will.",
+            "Type": "天賦",
+            "Tag": "強化",
+            "Desc": "ルカが通常攻撃「裂地拳」または戦闘スキル「裂創拳」を発動した後、「闘志」を <b>#1[f]</b> 層獲得する。「闘志」は最大で4層累積できる。「闘志」が2層以上の時、通常攻撃「裂地拳」が「裂地砕天拳」に強化される。強化通常攻撃の「砕天拳」が裂創状態の敵に命中した後、その敵に付与された裂創状態が、本来のダメージ@ <b>#2[p]</b> #分のダメージを発生する。戦闘開始時、ルカは「闘志」を1層獲得する。",
             "Params": [
                 [
                     1.0,
@@ -436,11 +436,11 @@ var _avatarskill_ = {
     },
     "111106": {
         "Pre": {
-            "Name": "Attack",
+            "Name": "攻撃",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "敵を攻撃。戦闘に入った後、敵の対応する属性の靭性を削る。",
             "Params": [
                 []
             ],
@@ -457,11 +457,11 @@ var _avatarskill_ = {
     },
     "111107": {
         "Pre": {
-            "Name": "Anticipator",
+            "Name": "先を行く者",
             "MaxLevel": 1,
-            "Type": "Technique",
+            "Type": "秘技",
             "Tag": "",
-            "Desc": "Immediately attacks the enemy. Upon entering battle, Luka deals Physical DMG equal to <b>#1[p]</b> of his ATK to a random single enemy with a <b>#2[p]</b> <u>base chance</u> to inflict his Skill's Bleed effect on the target. Then, Luka gains 1 additional stack of Fighting Will.",
+            "Desc": "敵を攻撃。戦闘に入った後、ランダムな敵単体にルカの攻撃力 <b>#1[p]</b> 分の物理ダメージを与え、 <b>#2[p]</b> の<u>基礎確率</u>でその敵を、戦闘スキルが与えるものと同じ裂創状態にする。その後、ルカは「闘志」をさらに1層獲得する。",
             "Params": [
                 [
                     0.5,

@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "130501": {
         "Pre": {
-            "Name": "Mind is Might",
+            "Name": "知識は力なり",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Imaginary DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Dr. Ratio's ATK to a single target enemy.",
+            "Type": "通常攻撃",
+            "Tag": "単体攻撃",
+            "Desc": "指定した敵単体にDr.レイシオの攻撃力@ <b>#1[p]</b> #分の虚数属性ダメージを与える。",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "130502": {
         "Pre": {
-            "Name": "Intellectual Midwifery",
+            "Name": "産婆術",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Single Target",
-            "Desc": "Deals Imaginary DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Dr. Ratio's ATK to a single target enemy.",
+            "Type": "戦闘スキル",
+            "Tag": "単体攻撃",
+            "Desc": "指定した敵単体にDr.レイシオの攻撃力@ <b>#1[p]</b> #分の虚数属性ダメージを与える。",
             "Params": [
                 [
                     0.75
@@ -115,11 +115,11 @@ var _avatarskill_ = {
     },
     "130503": {
         "Pre": {
-            "Name": "Syllogistic Paradox",
+            "Name": "三段階のパラドックス",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "Single Target",
-            "Desc": "Deals Imaginary DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Dr. Ratio's ATK to a single target enemy and applies Wiseman's Folly. When Dr. Ratio's allies attack a target afflicted with Wiseman's Folly, Dr. Ratio launches his Talent's <u>follow-up attack</u> for 1 time against this target.<br>Wiseman's Folly can be triggered for up to <b>#2[f]</b> times and only affects the most recent target of Dr. Ratio's Ultimate. This trigger count resets after Dr. Ratio's Ultimate is used.",
+            "Type": "必殺技",
+            "Tag": "単体攻撃",
+            "Desc": "指定した敵単体にDr.レイシオの攻撃力@ <b>#1[p]</b> #分の虚数属性ダメージを与え、「智者の短慮」を付与する。Dr.レイシオ以外の味方が「智者の短慮」を持つ敵に攻撃を行う時、Dr.レイシオはその敵に天賦の<u>追加攻撃</u>を1回行う。<br>「智者の短慮」の効果は <b>#2[f]</b> 回まで発動でき、Dr.レイシオの必殺技の最後のターゲットにのみ効果を発揮する。必殺技を発動した後にこの効果の発動可能回数がリセットされる。<br><br>@<b>追加攻撃</b>#<br>条件を満たした時に自動で発動し、さらにターゲットに攻撃を1回行う。",
             "Params": [
                 [
                     1.44,
@@ -196,11 +196,11 @@ var _avatarskill_ = {
     },
     "130504": {
         "Pre": {
-            "Name": "Cogito, Ergo Sum",
+            "Name": "我思う、故に我あり",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "Single Target",
-            "Desc": "When using his Skill, Dr. Ratio has a <b>#2[p]</b> <u>fixed chance</u> of launching a <u>follow-up attack</u> against his target for 1 time, dealing Imaginary DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Dr. Ratio's ATK. For each debuff the target enemy has, the <u>fixed chance</u> of launching <u>follow-up attack</u> increases by <b>#3[p]</b>. If the target enemy is defeated before the <u>follow-up attack</u> triggers, the <u>follow-up attack</u> will be directed at a single random enemy instead.",
+            "Type": "天賦",
+            "Tag": "単体攻撃",
+            "Desc": "戦闘スキルを発動する時、 <b>#2[p]</b> の<u>固定確率</u>でターゲットに<u>追加攻撃</u>を1回行い、Dr.レイシオの攻撃力@ <b>#1[p]</b> #分の虚数属性ダメージを与える。敵にあるデバフ1つにつき、<u>追加攻撃</u>を行う<u>固定確率</u>+ <b>#3[p]</b> 。<u>追加攻撃</u>を行う前にターゲットが倒された場合、ランダムな敵単体に<u>追加攻撃</u>を行う。",
             "Params": [
                 [
                     1.35,
@@ -290,11 +290,11 @@ var _avatarskill_ = {
     },
     "130506": {
         "Pre": {
-            "Name": "Attack",
+            "Name": "攻撃",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "敵を攻撃。戦闘に入った後、敵の対応する属性の靭性を削る。",
             "Params": [
                 []
             ],
@@ -311,11 +311,11 @@ var _avatarskill_ = {
     },
     "130507": {
         "Pre": {
-            "Name": "Mold of Idolatry",
+            "Name": "偶像の誕生",
             "MaxLevel": 1,
-            "Type": "Technique",
-            "Tag": "Impair",
-            "Desc": "After using Technique, creates a dimension that Taunts nearby enemies, lasting for <b>#1[f]</b> second(s). After entering battle with enemies in this dimension, there is a <b>#2[p]</b> <u>base chance</u> to reduce each single enemy target's SPD by <b>#3[p]</b> for <b>#4[f]</b> turn(s). Only 1 dimension created by allies can exist at the same time.",
+            "Type": "秘技",
+            "Tag": "妨害",
+            "Desc": "秘技を使用した後、 <b>#1[f]</b> 秒間継続する敵を挑発できる特殊領域を作り出す。特殊領域内の敵と戦闘に入った後、 <b>#2[p]</b> の<u>基礎確率</u>で敵それぞれの速度- <b>#3[p]</b> 、 <b>#4[f]</b> ターン継続。味方が作り出した領域は1つまで存在できる。",
             "Params": [
                 [
                     10.0,

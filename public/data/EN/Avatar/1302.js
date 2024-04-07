@@ -7,7 +7,7 @@ var _avatarskill_ = {
             "MaxLevel": 9,
             "Type": "Basic ATK",
             "Tag": "Single Target",
-            "Desc": "Deals Physical DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Argenti's ATK to a single target enemy.",
+            "Desc": "Deals Physical DMG equal to @<b>#1[p]</b># of Argenti's ATK to a single target enemy.",
             "Params": [
                 [
                     0.5
@@ -54,7 +54,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Skill",
             "Tag": "AoE",
-            "Desc": "Deals Physical DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Argenti's ATK to all enemies.",
+            "Desc": "Deals Physical DMG equal to @<b>#1[p]</b># of Argenti's ATK to all enemies.",
             "Params": [
                 [
                     0.6
@@ -119,7 +119,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Ultimate",
             "Tag": "AoE",
-            "Desc": "Consumes <b>#2[f]</b> Energy and deals Physical DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Argenti's ATK to all enemies.",
+            "Desc": "Consumes <b>#2[f]</b> Energy and deals Physical DMG equal to @<b>#1[p]</b># of Argenti's ATK to all enemies.",
             "Params": [
                 [
                     0.96,
@@ -200,7 +200,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Talent",
             "Tag": "Enhance",
-            "Desc": "For every enemy hit when Argenti uses his Basic Attack, Skill, or Ultimate, regenerates Argenti's Energy by <b>#1[f]</b>, and grants him a stack of Apotheosis, increasing his CRIT Rate by <color style='color:#f29e38;'><b>#2[p]</b></color>. This effect can stack up to <b>#3[f]</b> time(s).",
+            "Desc": "For every enemy hit when Argenti uses his Basic Attack, Skill, or Ultimate, regenerates Argenti's Energy by <b>#1[f]</b>, and grants him a stack of Apotheosis, increasing his CRIT Rate by @<b>#2[p]</b>#. This effect can stack up to <b>#3[f]</b> time(s).",
             "Params": [
                 [
                     3.0,
@@ -340,7 +340,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Ultimate",
             "Tag": "AoE",
-            "Desc": "Consumes <b>#4[f]</b> Energy and deals Physical DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Argenti's ATK to all enemies. And further deals DMG for <b>#2[f]</b> extra time(s), with each time dealing Physical DMG equal to <color style='color:#f29e38;'><b>#3[p]</b></color> of Argenti's ATK to a random enemy.",
+            "Desc": "Consumes <b>#4[f]</b> Energy and deals Physical DMG equal to @<b>#1[p]</b># of Argenti's ATK to all enemies. And further deals DMG for <b>#2[f]</b> extra time(s), with each time dealing Physical DMG equal to @<b>#3[p]</b># of Argenti's ATK to a random enemy.",
             "Params": [
                 [
                     1.68,

@@ -7,7 +7,7 @@ var _avatarskill_ = {
             "MaxLevel": 9,
             "Type": "Basic ATK",
             "Tag": "Single Target",
-            "Desc": "Deals Imaginary DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Luocha's ATK to a single enemy.",
+            "Desc": "Deals Imaginary DMG equal to @<b>#1[p]</b># of Luocha's ATK to a single enemy.",
             "Params": [
                 [
                     0.5
@@ -54,7 +54,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Skill",
             "Tag": "Restore",
-            "Desc": "After using his Skill, Luocha immediately restores the target ally's HP equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Luocha's ATK plus <color style='color:#f29e38;'><b>#2[f]</b></color>. Meanwhile, Luocha gains 1 stack of Abyss Flower.<br>When any ally's HP percentage drops to <b>#3[p]</b> or lower, an effect equivalent to Luocha's Skill will immediately be triggered and applied to this ally for one time (without consuming Skill Points). This effect can be triggered again after <b>#4[f]</b> turn(s).",
+            "Desc": "After using his Skill, Luocha immediately restores the target ally's HP equal to @<b>#1[p]</b># of Luocha's ATK plus @<b>#2[f]</b>#. Meanwhile, Luocha gains 1 stack of Abyss Flower.<br>When any ally's HP percentage drops to <b>#3[p]</b> or lower, an effect equivalent to Luocha's Skill will immediately be triggered and applied to this ally for one time (without consuming Skill Points). This effect can be triggered again after <b>#4[f]</b> turn(s).",
             "Params": [
                 [
                     0.4,
@@ -164,7 +164,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Ultimate",
             "Tag": "AoE",
-            "Desc": "Removes <b>#2[f]</b> <u>buff(s)</u> from all enemies and deals all enemies Imaginary DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Luocha's ATK. At the same time, Luocha gains 1 stack of Abyss Flower.",
+            "Desc": "Removes <b>#2[f]</b> <u>buff(s)</u> from all enemies and deals all enemies Imaginary DMG equal to @<b>#1[p]</b># of Luocha's ATK. At the same time, Luocha gains 1 stack of Abyss Flower.<br><br>@<b>Buff</b>#<br>Can buff combat ability for a period of time, which can be dispelled unless otherwise specified.",
             "Params": [
                 [
                     1.2,
@@ -245,7 +245,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Talent",
             "Tag": "Restore",
-            "Desc": "When Abyss Flower reaches <b>#1[f]</b> stacks, Luocha consumes all stacks of Abyss Flower to deploy a Field against the enemy.<br>When any enemy in the Field is attacked by an ally, the attacking ally's HP is immediately restored by an amount equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of Luocha's ATK plus <color style='color:#f29e38;'><b>#4[f]</b></color>.<br>The Field's effect lasts for <b>#3[f]</b> turns. When Luocha is <u>knocked down</u>, the Field will be dispelled.",
+            "Desc": "When Abyss Flower reaches <b>#1[f]</b> stacks, Luocha consumes all stacks of Abyss Flower to deploy a Field against the enemy.<br>When any enemy in the Field is attacked by an ally, the attacking ally's HP is immediately restored by an amount equal to @<b>#2[p]</b># of Luocha's ATK plus @<b>#4[f]</b>#.<br>The Field's effect lasts for <b>#3[f]</b> turns. When Luocha is <u>knocked down</u>, the Field will be dispelled.<br><br>@<b>Downed State</b>#<br>An ally will be incapacitated once their HP is reduced to 0.",
             "Params": [
                 [
                     2.0,

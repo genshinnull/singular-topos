@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "101301": {
         "Pre": {
-            "Name": "What Are You Looking At?",
+            "Name": "何見てるの？",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Ice DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Herta's ATK to a single enemy.",
+            "Type": "通常攻撃",
+            "Tag": "単体攻撃",
+            "Desc": "指定した敵単体にヘルタの攻撃力@ <b>#1[p]</b> #分の氷属性ダメージを与える。",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "101302": {
         "Pre": {
-            "Name": "One-Time Offer",
+            "Name": "一度限りの取引",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "AoE",
-            "Desc": "Deals Ice DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Herta's ATK to all enemies. If the enemy's HP percentage is <b>#2[p]</b> or higher, DMG dealt to this target increases by <b>#3[p]</b>.",
+            "Type": "戦闘スキル",
+            "Tag": "全体攻撃",
+            "Desc": "敵全体にヘルタの攻撃力@ <b>#1[p]</b> #分の氷属性ダメージを与える。敵の残りHPが <b>#2[p]</b> 以上の場合、その敵に対して与ダメージ+ <b>#3[p]</b> 。",
             "Params": [
                 [
                     0.5,
@@ -145,11 +145,11 @@ var _avatarskill_ = {
     },
     "101303": {
         "Pre": {
-            "Name": "It's Magic, I Added Some Magic",
+            "Name": "私がかけた魔法だよ",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "AoE",
-            "Desc": "Deals Ice DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Herta's ATK to all enemies.",
+            "Type": "必殺技",
+            "Tag": "全体攻撃",
+            "Desc": "敵全体にヘルタの攻撃力@ <b>#1[p]</b> #分の氷属性ダメージを与える。",
             "Params": [
                 [
                     1.2
@@ -211,11 +211,11 @@ var _avatarskill_ = {
     },
     "101304": {
         "Pre": {
-            "Name": "Fine, I'll Do It Myself",
+            "Name": "やっぱり私がやる",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "AoE",
-            "Desc": "When an ally's attack causes an enemy's HP percentage to fall to <b>#1[p]</b> or lower, Herta will launch a <u>follow-up attack</u>, dealing Ice DMG equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of Herta's ATK to all enemies.",
+            "Type": "天賦",
+            "Tag": "全体攻撃",
+            "Desc": "味方の攻撃が敵の残りHPを <b>#1[p]</b> 以下にした時、ヘルタは<u>追加攻撃</u>を発動し、敵全体にヘルタの攻撃力@ <b>#2[p]</b> #分の氷属性ダメージを与える。<br><br>@<b>追加攻撃</b>#<br>条件を満たした時に自動で発動し、さらにターゲットに攻撃を1回行う。",
             "Params": [
                 [
                     0.5,
@@ -290,11 +290,11 @@ var _avatarskill_ = {
     },
     "101306": {
         "Pre": {
-            "Name": "Attack",
+            "Name": "攻撃",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "敵を攻撃。戦闘に入った後、敵の対応する属性の靭性を削る。",
             "Params": [
                 []
             ],
@@ -311,11 +311,11 @@ var _avatarskill_ = {
     },
     "101307": {
         "Pre": {
-            "Name": "It Can Still Be Optimized",
+            "Name": "改善すべきだよ",
             "MaxLevel": 1,
-            "Type": "Technique",
-            "Tag": "Enhance",
-            "Desc": "After using her Technique, Herta's ATK increases by <b>#1[p]</b> for <b>#2[f]</b> turn(s) at the beginning of the next battle.",
+            "Type": "秘技",
+            "Tag": "強化",
+            "Desc": "秘技を使用した後、次の戦闘開始時、ヘルタの攻撃力+ <b>#1[p]</b> 、 <b>#2[f]</b> ターン継続。",
             "Params": [
                 [
                     0.4,

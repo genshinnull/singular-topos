@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "120801": {
         "Pre": {
-            "Name": "Novaburst",
+            "Name": "태세(太歲) 진격",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Quantum DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Fu Xuan's Max HP to a single enemy.",
+            "Type": "일반 공격",
+            "Tag": "단일 공격",
+            "Desc": "지정된 단일 적에게 부현 HP 최대치의 @<b>#1[p]</b>#만큼 양자 속성 피해를 준다",
             "Params": [
                 [
                     0.25
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "120802": {
         "Pre": {
-            "Name": "Known by Stars, Shown by Hearts",
+            "Name": "별의 움직임, 미래의 그림자",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Defense",
-            "Desc": "Activates Matrix of Prescience, via which other team members will <u>Distribute</u> <b>#1[p]</b> of the DMG they receive (before this DMG is mitigated by any Shields) to Fu Xuan for <b>#3[f]</b> turn(s).<br>While affected by Matrix of Prescience, all team members gain the Knowledge effect, which increases their respective Max HP by <color style='color:#f29e38;'><b>#4[p]</b></color> of Fu Xuan's Max HP, and increases CRIT Rate by <color style='color:#f29e38;'><b>#5[p]</b></color>.<br>When Fu Xuan is <u>knocked down</u>, the Matrix of Prescience will be dispelled.<br>Hidden Stat: #2[f]",
+            "Type": "전투 스킬",
+            "Tag": "방어",
+            "Desc": "[궁관진]을 활성화하여, 부현의 동료가 실드로 막기 전에 받은 피해의 <b>#1[p]</b>를 부현이 <u>분담</u>한다. 지속 시간: <b>#3[f]</b>턴.<br>[궁관진] 상태의 모든 아군이 [감식] 효과를 획득한다. [감식]: 아군 HP 최대치가 부현 HP 최대치의 @<b>#4[p]</b>#만큼 증가하고, 치명타 확률이 @<b>#5[p]</b># 증가한다.<br>부현이 <u>전투 불능 상태</u>가 되면 [궁관진]도 해제된다<br><br>@<b>분담</b>#<br>피해 결산 전 공격자의 일부 피해를 다른 단일 또는 다중 목표에게 분담하며, 공격 대상은 남은 부분의 피해를 받는다. 다른 목표에게 분담한 피해는 더 이상 분담할 수 없다<br><br>@<b>전투 불능 상태</b>#<br>아군의 현재 HP가 소모되어 0이 됐을 시 진입하는 특수한 상태. 해당 상태에 있으면 목표는 전투를 계속할 수 없다",
             "Params": [
                 [
                     0.65,
@@ -175,11 +175,11 @@ var _avatarskill_ = {
     },
     "120803": {
         "Pre": {
-            "Name": "Woes of Many Morphed to One",
+            "Name": "천률의 규칙, 돌고 도는 역겁",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "AoE",
-            "Desc": "Deals Quantum DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Fu Xuan's Max HP to all enemies and obtains 1 trigger count for the HP Restore effect granted by Fu Xuan's Talent.",
+            "Type": "필살기",
+            "Tag": "범위 공격",
+            "Desc": "모든 적에게 부현 HP 최대치의 @<b>#1[p]</b>#만큼 양자 속성 피해를 주고, 부현 특성의 HP 회복 효과 발동 횟수를 1회 획득한다",
             "Params": [
                 [
                     0.6
@@ -241,11 +241,11 @@ var _avatarskill_ = {
     },
     "120804": {
         "Pre": {
-            "Name": "Bleak Breeds Bliss",
+            "Name": "건청곤이, 불행 끝 행운 시작",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "Restore",
-            "Desc": "While Fu Xuan is still active in battle, Misfortune Avoidance is applied to the entire team. With Misfortune Avoidance, allies take <color style='color:#f29e38;'><b>#1[p]</b></color> less DMG.<br>When Fu Xuan's current HP falls to <b>#2[p]</b> of her Max HP or less, HP Restore will be triggered for Fu Xuan, restoring her HP by <color style='color:#f29e38;'><b>#3[p]</b></color> of the amount of HP she is currently missing. This effect cannot be triggered if she receives a killing blow. This effect has 1 trigger count by default and can hold up to a maximum of 2 trigger counts.",
+            "Type": "특성",
+            "Tag": "회복",
+            "Desc": "부현이 전투 가능 상태일 때 모든 아군에게 [피액(避厄)] 효과를 부여한다. [피액]: 아군이 받는 피해가 @<b>#1[p]</b># 감소한다.<br>부현의 현재 HP 백분율이 <b>#2[p]</b> 이하가 되면 HP를 자신이 손실한 HP의 @<b>#3[p]</b>#만큼 회복한다. 치명적인 공격을 받을 경우 해당 효과는 발동되지 않는다. 해당 효과는 기본 상태에서 1회의 발동 횟수를 보유하며, 최대 2회의 발동 횟수를 보유할 수 있다",
             "Params": [
                 [
                     0.1,
@@ -335,11 +335,11 @@ var _avatarskill_ = {
     },
     "120806": {
         "Pre": {
-            "Name": "Attack",
+            "Name": "공격",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "적을 공격하며, 전투 진입 후 적에게 대응하는 속성의 강인성을 소모시킨다",
             "Params": [
                 []
             ],
@@ -356,11 +356,11 @@ var _avatarskill_ = {
     },
     "120807": {
         "Pre": {
-            "Name": "Of Fortune Comes Fate",
+            "Name": "길흉화복, 성좌의 영역",
             "MaxLevel": 1,
-            "Type": "Technique",
-            "Tag": "Defense",
-            "Desc": "After the Technique is used, all team members receive a Barrier, lasting for <b>#1[f]</b> seconds. This Barrier can block all enemy attacks, and the team will not enter battle when attacked. Entering battle while the Barrier is active will have Fu Xuan automatically activate Matrix of Prescience at the start of the battle, lasting for <b>#2[f]</b> turn(s).",
+            "Type": "비술",
+            "Tag": "방어",
+            "Desc": "비술 사용 후 모든 아군이 <b>#1[f]</b>초간 지속되는 배리어를 획득한다. 해당 배리어는 적의 모든 공격을 막으며, 공격을 받아도 전투에 진입하지 않는다. 배리어가 지속되는 동안 전투에 진입하면 부현은 자동으로 [궁관진]을 활성화한다. 지속 시간: <b>#2[f]</b>턴",
             "Params": [
                 [
                     20.0,

@@ -7,7 +7,7 @@ var _avatarskill_ = {
             "MaxLevel": 9,
             "Type": "普攻",
             "Tag": "单攻",
-            "Desc": "对指定敌方单体造成等同于娜塔莎<color style='color:#f29e38;'> <b>#1[p]</b> </color>攻击力的物理属性伤害。",
+            "Desc": "对指定敌方单体造成等同于娜塔莎@ <b>#1[p]</b> #攻击力的物理属性伤害。",
             "Params": [
                 [
                     0.5
@@ -54,7 +54,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "战技",
             "Tag": "回复",
-            "Desc": "立即为指定我方单体回复等同于娜塔莎<color style='color:#f29e38;'> <b>#1[p]</b> </color>生命上限+<color style='color:#f29e38;'> <b>#4[f]</b> </color>的生命值，同时目标每回合开始时为其回复等同于娜塔莎<color style='color:#f29e38;'> <b>#2[p]</b> </color>生命上限+<color style='color:#f29e38;'> <b>#5[f]</b> </color>的生命值，持续 <b>#3[f]</b> 回合。",
+            "Desc": "立即为指定我方单体回复等同于娜塔莎@ <b>#1[p]</b> #生命上限+@ <b>#4[f]</b> #的生命值，同时目标每回合开始时为其回复等同于娜塔莎@ <b>#2[p]</b> #生命上限+@ <b>#5[f]</b> #的生命值，持续 <b>#3[f]</b> 回合。",
             "Params": [
                 [
                     0.07,
@@ -179,7 +179,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "终结技",
             "Tag": "回复",
-            "Desc": "立即为我方全体回复等同于娜塔莎<color style='color:#f29e38;'> <b>#1[p]</b> </color>生命上限+<color style='color:#f29e38;'> <b>#2[f]</b> </color>的生命值。",
+            "Desc": "立即为我方全体回复等同于娜塔莎@ <b>#1[p]</b> #生命上限+@ <b>#2[f]</b> #的生命值。",
             "Params": [
                 [
                     0.092,
@@ -260,7 +260,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "天赋",
             "Tag": "强化",
-            "Desc": "为当前生命值百分比小于等于 <b>#1[p]</b> 的我方目标提供治疗时，娜塔莎的治疗量提高<color style='color:#f29e38;'> <b>#2[p]</b> </color>，该效果对持续治疗效果也会生效。",
+            "Desc": "为当前生命值百分比小于等于 <b>#1[p]</b> 的我方目标提供治疗时，娜塔莎的治疗量提高@ <b>#2[p]</b> #，该效果对持续治疗效果也会生效。",
             "Params": [
                 [
                     0.3,

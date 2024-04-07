@@ -7,7 +7,7 @@ var _avatarskill_ = {
             "MaxLevel": 9,
             "Type": "Basic ATK",
             "Tag": "Single Target",
-            "Desc": "Deals Physical DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of the Trailblazer's ATK to a single enemy.",
+            "Desc": "Deals Physical DMG equal to @<b>#1[p]</b># of the Trailblazer's ATK to a single enemy.",
             "Params": [
                 [
                     0.5
@@ -54,7 +54,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Skill",
             "Tag": "Blast",
-            "Desc": "Deals Physical DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of the Trailblazer's ATK to a single enemy and enemies adjacent to it.",
+            "Desc": "Deals Physical DMG equal to @<b>#1[p]</b># of the Trailblazer's ATK to a single enemy and enemies adjacent to it.",
             "Params": [
                 [
                     0.625
@@ -119,7 +119,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Ultimate",
             "Tag": "Enhance",
-            "Desc": "Choose between two attack modes to deliver a full strike.<br>Blowout: Farewell Hit deals Physical DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of the Trailblazer's ATK to a single enemy.<br>Blowout: RIP Home Run deals Physical DMG equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of the Trailblazer's ATK to a single enemy, and Physical DMG equal to <color style='color:#f29e38;'><b>#3[p]</b></color> of the Trailblazer's ATK to enemies adjacent to it.",
+            "Desc": "Choose between two attack modes to deliver a full strike.<br>Blowout: Farewell Hit deals Physical DMG equal to @<b>#1[p]</b># of the Trailblazer's ATK to a single enemy.<br>Blowout: RIP Home Run deals Physical DMG equal to @<b>#2[p]</b># of the Trailblazer's ATK to a single enemy, and Physical DMG equal to @<b>#3[p]</b># of the Trailblazer's ATK to enemies adjacent to it.",
             "Params": [
                 [
                     3.0,
@@ -215,7 +215,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Talent",
             "Tag": "Enhance",
-            "Desc": "Each time after this character inflicts Weakness Break on an enemy, ATK increases by <color style='color:#f29e38;'><b>#1[p]</b></color>. This effect stacks up to <b>#2[f]</b> time(s).",
+            "Desc": "Each time after this character inflicts Weakness Break on an enemy, ATK increases by @<b>#1[p]</b>#. This effect stacks up to <b>#2[f]</b> time(s).",
             "Params": [
                 [
                     0.1,
@@ -338,7 +338,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Ultimate",
             "Tag": "Single Target",
-            "Desc": "Deals Physical DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of the Trailblazer's ATK to a single enemy.",
+            "Desc": "Deals Physical DMG equal to @<b>#1[p]</b># of the Trailblazer's ATK to a single enemy.",
             "Params": [
                 [
                     3.0
@@ -404,7 +404,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Ultimate",
             "Tag": "Blast",
-            "Desc": "Deals Physical DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Trailblazer's ATK to a single enemy and Physical DMG equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of Trailblazer's ATK to enemies adjacent to it.",
+            "Desc": "Deals Physical DMG equal to @<b>#1[p]</b># of Trailblazer's ATK to a single enemy and Physical DMG equal to @<b>#2[p]</b># of Trailblazer's ATK to enemies adjacent to it.",
             "Params": [
                 [
                     1.8,

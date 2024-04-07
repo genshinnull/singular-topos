@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "110201": {
         "Pre": {
-            "Name": "Thwack",
+            "Name": "강습",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Quantum DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Seele's ATK to a single enemy.",
+            "Type": "일반 공격",
+            "Tag": "단일 공격",
+            "Desc": "지정된 단일 적에게 제레 공격력 @<b>#1[p]</b>#만큼의 양자 속성 피해를 가한다",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "110202": {
         "Pre": {
-            "Name": "Sheathed Blade",
+            "Name": "귀인(歸刃)",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Single Target",
-            "Desc": "Increases Seele's SPD by <b>#2[p]</b> for <b>#3[f]</b> turn(s) and deals Quantum DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Seele's ATK to a single enemy.",
+            "Type": "전투 스킬",
+            "Tag": "단일 공격",
+            "Desc": "제레의 속도가 <b>#2[p]</b> 증가하고, 지정된 단일 적에게 제레 공격력 @<b>#1[p]</b>#만큼의 양자 속성 피해를 준다. 속도 증가 효과 지속 시간: <b>#3[f]</b>턴",
             "Params": [
                 [
                     1.1,
@@ -145,11 +145,11 @@ var _avatarskill_ = {
     },
     "110203": {
         "Pre": {
-            "Name": "Butterfly Flurry",
+            "Name": "혼란의 나비",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "Single Target",
-            "Desc": "Seele enters the buffed state and deals Quantum DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of her ATK to a single enemy.",
+            "Type": "필살기",
+            "Tag": "단일 공격",
+            "Desc": "즉시 증폭 상태에 진입하여 지정된 단일 적에게 제레 공격력 @<b>#1[p]</b>#만큼의 양자 속성 피해를 가한다",
             "Params": [
                 [
                     2.55
@@ -211,11 +211,11 @@ var _avatarskill_ = {
     },
     "110204": {
         "Pre": {
-            "Name": "Resurgence",
+            "Name": "재현",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "Enhance",
-            "Desc": "Enters the buffed state upon defeating an enemy with Basic ATK, Skill, or Ultimate, and receives an <u>extra turn</u>. While in the buffed state, the DMG of Seele's attacks increases by <color style='color:#f29e38;'><b>#1[p]</b></color> for <b>#2[f]</b> turn(s).<br>Enemies defeated in the <u>extra turn</u> provided by \"Resurgence\" will not trigger another \"Resurgence.\"",
+            "Type": "특성",
+            "Tag": "강화",
+            "Desc": "일반 공격, 전투 스킬, 필살기를 발동해 적을 처치한 후 즉시 <u>보너스 턴</u>을 1턴 획득하고 증폭 상태에 진입한다. 증폭 상태의 제레는 공격 발동으로 가하는 피해가 @<b>#1[p]</b># 증가한다. 지속 시간: <b>#2[f]</b>턴.<br>제레가 특성 [재현]으로 획득한 <u>보너스 턴</u>에서 적 처치 시 해당 특성은 적용되지 않는다<br><br>@<b>보너스 턴</b>#<br>턴 횟수를 소모하지 않는 보너스 턴 1회를 획득한다. 해당 턴에서는 필살기를 발동할 수 없다",
             "Params": [
                 [
                     0.4,
@@ -290,11 +290,11 @@ var _avatarskill_ = {
     },
     "110206": {
         "Pre": {
-            "Name": "Attack",
+            "Name": "공격",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "적을 공격하며, 전투 진입 후 적에게 대응하는 속성의 강인성을 소모시킨다",
             "Params": [
                 []
             ],
@@ -311,11 +311,11 @@ var _avatarskill_ = {
     },
     "110207": {
         "Pre": {
-            "Name": "Phantom Illusion",
+            "Name": "환신(幻身)",
             "MaxLevel": 1,
-            "Type": "Technique",
-            "Tag": "Enhance",
-            "Desc": "After using her Technique, Seele gains Stealth for <b>#1[f]</b> second(s). While Stealth is active, Seele cannot be detected by enemies. And when entering battle by attacking enemies, Seele will immediately enter the buffed state.",
+            "Type": "비술",
+            "Tag": "강화",
+            "Desc": "비술 사용 후 <b>#1[f]</b>초 동안 은신 상태에 진입한다. 은신 상태에선 적에게 들키지 않으며, 선공을 가해 적과의 전투 진입 시 제레는 즉시 증폭 상태에 진입한다",
             "Params": [
                 [
                     20.0

@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "120801": {
         "Pre": {
-            "Name": "Novaburst",
+            "Name": "始撃歳星",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Quantum DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Fu Xuan's Max HP to a single enemy.",
+            "Type": "通常攻撃",
+            "Tag": "単体攻撃",
+            "Desc": "指定した敵単体に符玄の最大HPの@ <b>#1[p]</b> #分の量子属性ダメージを与える。",
             "Params": [
                 [
                     0.25
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "120802": {
         "Pre": {
-            "Name": "Known by Stars, Shown by Hearts",
+            "Name": "太微の行棋、影示す霊台",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Defense",
-            "Desc": "Activates Matrix of Prescience, via which other team members will <u>Distribute</u> <b>#1[p]</b> of the DMG they receive (before this DMG is mitigated by any Shields) to Fu Xuan for <b>#3[f]</b> turn(s).<br>While affected by Matrix of Prescience, all team members gain the Knowledge effect, which increases their respective Max HP by <color style='color:#f29e38;'><b>#4[p]</b></color> of Fu Xuan's Max HP, and increases CRIT Rate by <color style='color:#f29e38;'><b>#5[p]</b></color>.<br>When Fu Xuan is <u>knocked down</u>, the Matrix of Prescience will be dispelled.<br>Hidden Stat: #2[f]",
+            "Type": "戦闘スキル",
+            "Tag": "防御",
+            "Desc": "「窮観の陣」を起動し、符玄以外の味方が受ける、バリアに防がれる前のダメージの <b>#1[p]</b> を符玄が<u>分担</u>する、 <b>#3[f]</b> ターン継続。<br>「窮観の陣」の中にいる味方全体は「鑑知」を得る。「鑑知」状態の味方は、最大HPが符玄の最大HPの@ <b>#4[p]</b> #分アップし、会心率+@ <b>#5[p]</b> #。<br>符玄が<u>戦闘不能状態</u>になった時、「窮観の陣」は解除される。<br><br>@<b>分担</b>#<br>ダメージが発生する前に、一部のダメージを他の1名、または複数名のターゲットに分け与え、攻撃を受けたターゲットが残りの部分を引き受ける。他のターゲットに分担したダメージを再度分担することはできない。<br><br>@<b>戦闘不能状態</b>#<br>味方の残りHPが0になるとこの特殊状態に入る。この状態のキャラは戦闘を続けることができない。",
             "Params": [
                 [
                     0.65,
@@ -175,11 +175,11 @@ var _avatarskill_ = {
     },
     "120803": {
         "Pre": {
-            "Name": "Woes of Many Morphed to One",
+            "Name": "天律大衍、歴劫帰一",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "AoE",
-            "Desc": "Deals Quantum DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Fu Xuan's Max HP to all enemies and obtains 1 trigger count for the HP Restore effect granted by Fu Xuan's Talent.",
+            "Type": "必殺技",
+            "Tag": "全体攻撃",
+            "Desc": "敵全体に符玄の最大HPの@ <b>#1[p]</b> #分の量子属性ダメージを与え、天賦によるHP回復の発動回数+1。",
             "Params": [
                 [
                     0.6
@@ -241,11 +241,11 @@ var _avatarskill_ = {
     },
     "120804": {
         "Pre": {
-            "Name": "Bleak Breeds Bliss",
+            "Name": "乾坤清夷、一陽来復",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "Restore",
-            "Desc": "While Fu Xuan is still active in battle, Misfortune Avoidance is applied to the entire team. With Misfortune Avoidance, allies take <color style='color:#f29e38;'><b>#1[p]</b></color> less DMG.<br>When Fu Xuan's current HP falls to <b>#2[p]</b> of her Max HP or less, HP Restore will be triggered for Fu Xuan, restoring her HP by <color style='color:#f29e38;'><b>#3[p]</b></color> of the amount of HP she is currently missing. This effect cannot be triggered if she receives a killing blow. This effect has 1 trigger count by default and can hold up to a maximum of 2 trigger counts.",
+            "Type": "天賦",
+            "Tag": "回復",
+            "Desc": "符玄が戦闘可能状態の時、味方全体に「避邪」を付与する。「避邪」状態の味方の被ダメージ-@ <b>#1[p]</b> #。<br>符玄の残りHP割合が <b>#2[p]</b> 以下になった時、自身の失ったHP@ <b>#3[p]</b> #分のHPを回復する。HPが0になる攻撃を受けた時、この効果は発動できない。この効果の初期の発動可能回数は1回、最大で2回まで累積できる。",
             "Params": [
                 [
                     0.1,
@@ -335,11 +335,11 @@ var _avatarskill_ = {
     },
     "120806": {
         "Pre": {
-            "Name": "Attack",
+            "Name": "攻撃",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "敵を攻撃。戦闘に入った後、敵の対応する属性の靭性を削る。",
             "Params": [
                 []
             ],
@@ -356,11 +356,11 @@ var _avatarskill_ = {
     },
     "120807": {
         "Pre": {
-            "Name": "Of Fortune Comes Fate",
+            "Name": "否泰記す四郭固",
             "MaxLevel": 1,
-            "Type": "Technique",
-            "Tag": "Defense",
-            "Desc": "After the Technique is used, all team members receive a Barrier, lasting for <b>#1[f]</b> seconds. This Barrier can block all enemy attacks, and the team will not enter battle when attacked. Entering battle while the Barrier is active will have Fu Xuan automatically activate Matrix of Prescience at the start of the battle, lasting for <b>#2[f]</b> turn(s).",
+            "Type": "秘技",
+            "Tag": "防御",
+            "Desc": "秘技を使用した後、味方全体は <b>#1[f]</b> 秒間継続するバリアを獲得する。このバリアは敵のすべての攻撃を防ぎ、敵の攻撃を受けても戦闘に入らない。バリア継続期間中、戦闘に入る時、符玄は自動で「窮観の陣」を起動する、 <b>#2[f]</b> ターン継続。",
             "Params": [
                 [
                     20.0,

@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "110501": {
         "Pre": {
-            "Name": "Behind the Kindness",
+            "Name": "인자함의 이면",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Physical DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Natasha's ATK to a single enemy.",
+            "Type": "일반 공격",
+            "Tag": "단일 공격",
+            "Desc": "지정된 단일 적에게 나타샤 공격력 @<b>#1[p]</b>#만큼의 물리 속성 피해를 준다",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "110502": {
         "Pre": {
-            "Name": "Love, Heal, and Choose",
+            "Name": "사랑, 구조와 선택",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Restore",
-            "Desc": "Restores a single ally for <color style='color:#f29e38;'><b>#1[p]</b></color> of Natasha's Max HP plus <color style='color:#f29e38;'><b>#4[f]</b></color>. Restores the ally for another <color style='color:#f29e38;'><b>#2[p]</b></color> of Natasha's Max HP plus <color style='color:#f29e38;'><b>#5[f]</b></color> at the beginning of each turn for <b>#3[f]</b> turn(s).",
+            "Type": "전투 스킬",
+            "Tag": "회복",
+            "Desc": "지정된 단일 아군의 HP를 즉시 나타샤 HP 최대치의 @<b>#1[p]</b>#+@<b>#4[f]</b>#만큼 회복하고, 턴이 시작될 때마다 대상의 HP를 나타샤 HP 최대치의 @<b>#2[p]</b>#+@<b>#5[f]</b>#만큼 회복한다. 지속 시간: <b>#3[f]</b>턴",
             "Params": [
                 [
                     0.07,
@@ -175,11 +175,11 @@ var _avatarskill_ = {
     },
     "110503": {
         "Pre": {
-            "Name": "Gift of Rebirth",
+            "Name": "신생의 의례",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "Restore",
-            "Desc": "Heals all allies for <color style='color:#f29e38;'><b>#1[p]</b></color> of Natasha's Max HP plus <color style='color:#f29e38;'><b>#2[f]</b></color>.",
+            "Type": "필살기",
+            "Tag": "회복",
+            "Desc": "모든 아군이 즉시 나타샤 HP 최대치 @<b>#1[p]</b>#+@<b>#2[f]</b>#만큼의 HP를 회복한다",
             "Params": [
                 [
                     0.092,
@@ -256,11 +256,11 @@ var _avatarskill_ = {
     },
     "110504": {
         "Pre": {
-            "Name": "Innervation",
+            "Name": "생기발랄",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "Enhance",
-            "Desc": "When healing allies with HP percentage at <b>#1[p]</b> or lower, increases Natasha's Outgoing Healing by <color style='color:#f29e38;'><b>#2[p]</b></color>. This effect also works on continuous healing.",
+            "Type": "특성",
+            "Tag": "강화",
+            "Desc": "현재 HP 백분율이 <b>#1[p]</b> 이하인 아군에게 치유 제공 시 나타샤의 치유량이 @<b>#2[p]</b># 증가한다. 해당 효과는 지속 치유 효과에도 적용된다",
             "Params": [
                 [
                     0.3,
@@ -335,11 +335,11 @@ var _avatarskill_ = {
     },
     "110506": {
         "Pre": {
-            "Name": "Attack",
+            "Name": "공격",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "적을 공격하며, 전투 진입 후 적에게 대응하는 속성의 강인성을 소모시킨다",
             "Params": [
                 []
             ],
@@ -356,11 +356,11 @@ var _avatarskill_ = {
     },
     "110507": {
         "Pre": {
-            "Name": "Hypnosis Research",
+            "Name": "최면 연구",
             "MaxLevel": 1,
-            "Type": "Technique",
+            "Type": "비술",
             "Tag": "",
-            "Desc": "Immediately attacks the enemy. After entering battle, deals Physical DMG equal to <b>#4[p]</b> of Natasha's ATK to a random enemy, with a <b>#1[p]</b> <u>base chance</u> to Weaken all enemies.<br>While Weakened, enemies deal <b>#2[p]</b> less DMG to allies for <b>#3[f]</b> turn(s).",
+            "Desc": "적을 바로 공격하며, 전투 진입 후 임의의 단일 적에게 나타샤 공격력 <b>#4[p]</b>만큼의 물리 속성 피해를 준다. 동시에 <b>#1[p]</b>의 <u>기본 확률</u>로 각 단일 적을 허약 상태에 빠트린다.<br>허약 상태의 적은 아군에게 가하는 피해가 <b>#2[p]</b> 감소한다. 지속 시간: <b>#3[f]</b>턴",
             "Params": [
                 [
                     1.0,

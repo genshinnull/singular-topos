@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "120401": {
         "Pre": {
-            "Name": "Glistening Light",
+            "Name": "전광석화",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Jing Yuan deals Lightning DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of his ATK to a single enemy.",
+            "Type": "일반 공격",
+            "Tag": "단일 공격",
+            "Desc": "지정된 단일 적에게 경원 공격력 @<b>#1[p]</b>#만큼의 번개 속성 피해를 가한다",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "120402": {
         "Pre": {
-            "Name": "Rifting Zenith",
+            "Name": "고공을 가르는 뇌전",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "AoE",
-            "Desc": "Deals Lightning DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Jing Yuan's ATK to all enemies and increases Lightning-Lord's Hits Per Action by <b>#2[f]</b> for the next turn.",
+            "Type": "전투 스킬",
+            "Tag": "범위 공격",
+            "Desc": "모든 적에게 경원 공격력 @<b>#1[p]</b>#만큼의 번개 속성 피해를 가하고, 다음 턴 [신군]의 공격 단수가 <b>#2[f]</b>단 증가한다",
             "Params": [
                 [
                     0.5,
@@ -130,11 +130,11 @@ var _avatarskill_ = {
     },
     "120403": {
         "Pre": {
-            "Name": "Lightbringer",
+            "Name": "내가 곧 빛이니",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "AoE",
-            "Desc": "Deals Lightning DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Jing Yuan's ATK to all enemies and increases Lightning-Lord's Hits Per Action by <b>#2[f]</b> for the next turn.",
+            "Type": "필살기",
+            "Tag": "범위 공격",
+            "Desc": "모든 적에게 경원 공격력 @<b>#1[p]</b>#만큼의 번개 속성 피해를 가하고, 다음 턴 [신군]의 공격 단수가 <b>#2[f]</b>단 증가한다",
             "Params": [
                 [
                     1.2,
@@ -211,11 +211,11 @@ var _avatarskill_ = {
     },
     "120404": {
         "Pre": {
-            "Name": "Prana Extirpated",
+            "Name": "퇴마의 형신",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "Bounce",
-            "Desc": "Summons Lightning-Lord at the start of the battle. Lightning-Lord has <b>#1[f]</b> base SPD and <b>#4[f]</b> base Hits Per Action. When the Lightning-Lord takes action, its hits are considered as <u>follow-up attacks</u>, with each hit dealing Lightning DMG equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of Jing Yuan's ATK to a random single enemy, and enemies adjacent to it also receive Lightning DMG equal to <b>#5[p]</b> of the DMG dealt to the target enemy.<br>The Lightning-Lord's Hits Per Action can reach a max of <b>#6[f]</b>. Every time Lightning-Lord's Hits Per Action increases by 1, its SPD increases by <b>#3[f]</b>. After the Lightning-Lord's action ends, its SPD and Hits Per Action return to their base values.<br>When Jing Yuan is <u>knocked down</u>, the Lightning-Lord will disappear.<br>When Jing Yuan is affected by <u>Crowd Control debuff</u>, the Lightning-Lord is unable to take action.",
+            "Type": "특성",
+            "Tag": "바운스",
+            "Desc": "전투 시작 시 [신군]을 소환한다. [신군]은 기본 상태에서 속도 <b>#1[f]</b>pt 및 공격 단수 <b>#4[f]</b>단을 보유하며, 행동 시 <u>추가 공격</u>을 발동한다. 공격 단수마다 임의의 단일 적에게 경원 공격력 @<b>#2[p]</b>#만큼의 번개 속성 피해를 주고, 인접한 목표에게 주목표 <b>#5[p]</b>만큼의 번개 속성 피해를 가한다.<br>[신군]은 최대 <b>#6[f]</b>단의 공격 단수를 누적할 수 있으며 공격 단수가 1단 증가할 때마다 속도가 <b>#3[f]</b>pt 증가하고, 행동 종료 후 속도와 공격 단수가 기본 상태로 회복된다.<br>경원이 <u>전투 불능 상태</u>에 빠지면 [신군]은 사라진다.<br>경원이 <u>제어류 디버프 상태</u>에 빠지면 [신군]도 행동할 수 없다<br><br>@<b>추가 공격</b>#<br>조건을 만족하면 자동으로 발동되는 효과. 목표에게 추가로 공격을 1회 발동한다<br><br>@<b>전투 불능 상태</b>#<br>아군의 현재 HP가 소모되어 0이 됐을 시 진입하는 특수한 상태. 해당 상태에 있으면 목표는 전투를 계속할 수 없다<br><br>@<b>제어류 디버프 상태</b>#<br>빙결, 얽힘, 속박, 지배, 노발대발, 강렬한 진탕, 이몽",
             "Params": [
                 [
                     60.0,
@@ -350,11 +350,11 @@ var _avatarskill_ = {
     },
     "120406": {
         "Pre": {
-            "Name": "Attack",
+            "Name": "공격",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "적을 공격하며, 전투 진입 후 적에게 대응하는 속성의 강인성을 소모시킨다",
             "Params": [
                 []
             ],
@@ -371,11 +371,11 @@ var _avatarskill_ = {
     },
     "120407": {
         "Pre": {
-            "Name": "Spirit Invocation",
+            "Name": "위령 소환",
             "MaxLevel": 1,
-            "Type": "Technique",
-            "Tag": "Enhance",
-            "Desc": "After the Technique is used, the Lightning-Lord's Hits Per Action in the first turn increases by <b>#1[f]</b> at the start of the next battle.",
+            "Type": "비술",
+            "Tag": "강화",
+            "Desc": "비술을 발동하면 다음 전투 시작 시 [신군]의 첫 번째 턴 공격 단수가 <b>#1[f]</b>단 증가한다",
             "Params": [
                 [
                     3.0

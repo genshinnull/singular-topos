@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "120601": {
         "Pre": {
-            "Name": "Cloudfencer Art: Starshine",
+            "Name": "운기검경 • 소예",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Physical DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Sushang's ATK to a single enemy.",
+            "Type": "일반 공격",
+            "Tag": "단일 공격",
+            "Desc": "지정된 단일 적에게 소상 공격력 @<b>#1[p]</b>#만큼의 물리 속성 피해를 준다",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "120602": {
         "Pre": {
-            "Name": "Cloudfencer Art: Mountainfall",
+            "Name": "운기검경 • 산경",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Single Target",
-            "Desc": "Deals Physical DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Sushang's ATK to a single enemy. In addition, there is a <b>#3[p]</b> chance to trigger Sword Stance on the final hit, dealing <u>Additional</u> Physical DMG equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of Sushang's ATK to the enemy.<br>If the enemy is inflicted with <u>Weakness Break</u>, Sword Stance is guaranteed to trigger.",
+            "Type": "전투 스킬",
+            "Tag": "단일 공격",
+            "Desc": "지정된 단일 적에게 소상 공격력 @<b>#1[p]</b>#만큼의 물리 속성 피해를 준다. 동시에 마지막 일격 후 <b>#3[p]</b> 확률로 [검세]를 발동해 적에게 소상 공격력 @<b>#2[p]</b>#만큼의 물리 속성 <u>추가 피해</u>를 준다.<br>해당 목표가 <u>약점 격파 상태</u>일 경우 [검세]는 반드시 발동한다<br><br>@<b>추가 피해</b>#<br>피격자에게 추가로 1회 피해를 가한다. 이번 피해는 1회 공격을 가한 것으로 간주하지 않는다<br><br>@<b>약점 격파 상태</b>#<br>적의 강인성이 소모되어 0이 됐을 시 진입하는 특수한 상태. 해당 상태에 진입한 목표는 행동 게이지가 감소한다",
             "Params": [
                 [
                     1.05,
@@ -145,11 +145,11 @@ var _avatarskill_ = {
     },
     "120603": {
         "Pre": {
-            "Name": "Shape of Taixu: Dawn Herald",
+            "Name": "태허형온 • 촉야",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "Single Target",
-            "Desc": "Deals Physical DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Sushang's ATK to a single enemy target, and she immediately takes action again. In addition, Sushang's ATK increases by <color style='color:#f29e38;'><b>#4[p]</b></color> and using her Skill has 2 extra chances to trigger Sword Stance for <b>#2[f]</b> turn(s).<br>Sword Stance triggered from the extra chances deals <b>#3[p]</b> of the original DMG.",
+            "Type": "필살기",
+            "Tag": "단일 공격",
+            "Desc": "지정된 단일 적에게 소상 공격력 @<b>#1[p]</b>#만큼의 물리 속성 피해를 주고 소상은 즉시 행동한다. 동시에 소상의 공격력이 @<b>#4[p]</b># 증가하고 전투 스킬 발동 시 [검세]의 발동 판정이 추가로 2회 증가한다. 지속 시간: <b>#2[f]</b>턴.<br>추가 판정으로 발동된 [검세]의 피해는 기존 피해의 <b>#3[p]</b>이다",
             "Params": [
                 [
                     1.92,
@@ -256,11 +256,11 @@ var _avatarskill_ = {
     },
     "120604": {
         "Pre": {
-            "Name": "Dancing Blade",
+            "Name": "자유자재의 칼날",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "Enhance",
-            "Desc": "When an enemy has their Weakness Broken on the field, Sushang's SPD increases by <color style='color:#f29e38;'><b>#1[p]</b></color> for <b>#2[f]</b> turn(s).",
+            "Type": "특성",
+            "Tag": "강화",
+            "Desc": "필드 위 적의 약점이 격파될 시 소상의 속도가 @<b>#1[p]</b># 증가한다. 지속 시간: <b>#2[f]</b>턴",
             "Params": [
                 [
                     0.15,
@@ -335,11 +335,11 @@ var _avatarskill_ = {
     },
     "120606": {
         "Pre": {
-            "Name": "Attack",
+            "Name": "공격",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "적을 공격하며, 전투 진입 후 적에게 대응하는 속성의 강인성을 소모시킨다",
             "Params": [
                 []
             ],
@@ -356,11 +356,11 @@ var _avatarskill_ = {
     },
     "120607": {
         "Pre": {
-            "Name": "Cloudfencer Art: Warcry",
+            "Name": "운기검경 • 함성",
             "MaxLevel": 1,
-            "Type": "Technique",
+            "Type": "비술",
             "Tag": "",
-            "Desc": "Immediately attacks the enemy. Upon entering battle, Sushang deals Physical DMG equal to <b>#1[p]</b> of her ATK to all enemies.",
+            "Desc": "적을 바로 공격하며, 전투 진입 후 모든 적에게 소상 공격력 <b>#1[p]</b>만큼의 물리 속성 피해를 준다",
             "Params": [
                 [
                     0.8

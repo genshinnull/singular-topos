@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "800301": {
         "Pre": {
-            "Name": "Ice-Breaking Light",
+            "Name": "堅氷を貫く烈火",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Fire DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of the Trailblazer's ATK to a single enemy and gains 1 stack of Magma Will.",
+            "Type": "通常攻撃",
+            "Tag": "単体攻撃",
+            "Desc": "指定した敵単体に開拓者の攻撃力@ <b>#1[p]</b> #分の炎属性ダメージを与え、「灼熱意志」を1層獲得する。",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "800308": {
         "Pre": {
-            "Name": "Ice-Breaking Light",
+            "Name": "堅氷を貫く烈火",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Blast",
-            "Desc": "Consumes 4 stacks of Magma Will to enhance Basic ATK, dealing Fire DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of the Trailblazer's ATK to a single enemy and Fire DMG to equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of the Trailblazer's ATK to enemies adjacent to it.",
+            "Type": "通常攻撃",
+            "Tag": "拡散攻撃",
+            "Desc": "「灼熱意志」を4層消費して、通常攻撃を強化。指定した敵単体に開拓者の攻撃力@ <b>#1[p]</b> #分の炎属性ダメージを与え、隣接する敵に開拓者の攻撃力@ <b>#2[p]</b> #分の炎属性ダメージを与える。",
             "Params": [
                 [
                     0.9,
@@ -101,16 +101,16 @@ var _avatarskill_ = {
                 0.0,
                 1.0
             ],
-            "Icon": "SkillIcon_8003_Normal"
+            "Icon": "SkillIcon_8003_Normal02"
         }
     },
     "800302": {
         "Pre": {
-            "Name": "Ever-Burning Amber",
+            "Name": "不滅のアンバー",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Defense",
-            "Desc": "Increases the Trailblazer's DMG Reduction by <color style='color:#f29e38;'><b>#1[p]</b></color> and gains 1 stack of Magma Will, with a <b>#2[p]</b> <u>base chance</u> to Taunt all enemies for <b>#3[f]</b> turn(s).",
+            "Type": "戦闘スキル",
+            "Tag": "防御",
+            "Desc": "戦闘スキルを発動した後、開拓者の被ダメージ-@ <b>#1[p]</b> #、「灼熱意志」を1層獲得、さらに <b>#2[p]</b> の<u>基礎確率</u>で敵全体を挑発状態にする、 <b>#3[f]</b> ターン継続。",
             "Params": [
                 [
                     0.4,
@@ -201,11 +201,11 @@ var _avatarskill_ = {
     },
     "800303": {
         "Pre": {
-            "Name": "War-Flaming Lance",
+            "Name": "陥陣無帰の炎槍",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "AoE",
-            "Desc": "Deals Fire DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of the Trailblazer's ATK plus <color style='color:#f29e38;'><b>#2[p]</b></color> of the Trailblazer's DEF to all enemies. The next Basic ATK will be automatically enhanced and does not cost Magma Will.",
+            "Type": "必殺技",
+            "Tag": "全体攻撃",
+            "Desc": "敵全体に開拓者の攻撃力@ <b>#1[p]</b> #+防御力@ <b>#2[p]</b> #分の炎属性ダメージを与える。次の通常攻撃を強化、その強化通常攻撃は「灼熱意志」を消費しない。",
             "Params": [
                 [
                     0.5,
@@ -282,11 +282,11 @@ var _avatarskill_ = {
     },
     "800304": {
         "Pre": {
-            "Name": "Treasure of the Architects",
+            "Name": "建創者の失われし宝",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "Enhance",
-            "Desc": "Each time the Trailblazer is hit, they gain 1 stack of Magma Will for a max of <b>#3[f]</b> stack(s).<br>When Magma Will has no fewer than 4 stacks, the Trailblazer's Basic ATK becomes enhanced, dealing DMG to a single enemy and enemies adjacent to it.<br>When the Trailblazer uses Basic ATK, Skill, or Ultimate, apply a Shield to all allies that absorbs DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of the Trailblazer's DEF plus <color style='color:#f29e38;'><b>#4[f]</b></color>. The Shield lasts for <b>#2[f]</b> turn(s).",
+            "Type": "天賦",
+            "Tag": "強化",
+            "Desc": "攻撃を1回受けるごとに、「灼熱意志」を1層獲得、最大で <b>#3[f]</b> 層累積できる。<br>「灼熱意志」の層数が4以上である場合は通常攻撃が強化され、指定した敵単体および隣接する敵にダメージを与える。<br>開拓者が通常攻撃、戦闘スキル、必殺技を発動した後、味方全体に開拓者の防御力@ <b>#1[p]</b> #+@ <b>#4[f]</b> #の耐久値を持つバリアを付与する。バリアは <b>#2[f]</b> ターン継続。",
             "Params": [
                 [
                     0.04,
@@ -391,11 +391,11 @@ var _avatarskill_ = {
     },
     "800306": {
         "Pre": {
-            "Name": "Attack",
+            "Name": "攻撃",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "敵を攻撃。戦闘に入った後、敵の対応する属性の靭性を削る。",
             "Params": [
                 []
             ],
@@ -412,11 +412,11 @@ var _avatarskill_ = {
     },
     "800307": {
         "Pre": {
-            "Name": "Call of the Guardian",
+            "Name": "守護者命令",
             "MaxLevel": 1,
-            "Type": "Technique",
-            "Tag": "Defense",
-            "Desc": "After using Technique, at the start of the next battle, gains a Shield that absorbs DMG equal to <b>#1[p]</b> of the Trailblazer's DEF plus <b>#2[f]</b> for <b>#3[f]</b> turn(s).",
+            "Type": "秘技",
+            "Tag": "防御",
+            "Desc": "秘技を使用した後、次の戦闘開始時、自身に開拓者の防御力 <b>#1[p]</b> + <b>#2[f]</b> の耐久値を持つバリアを付与する、 <b>#3[f]</b> ターン継続。",
             "Params": [
                 [
                     0.3,

@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "100401": {
         "Pre": {
-            "Name": "Gravity Suppression",
+            "Name": "重力制圧",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Imaginary DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Welt's ATK to a single enemy.",
+            "Type": "通常攻撃",
+            "Tag": "単体攻撃",
+            "Desc": "指定した敵単体にヴェルトの攻撃力@ <b>#1[p]</b> #分の虚数属性ダメージを与える。",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "100402": {
         "Pre": {
-            "Name": "Edge of the Void",
+            "Name": "虚空断界",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Bounce",
-            "Desc": "Deals Imaginary DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Welt's ATK to a single enemy and further deals DMG 2 extra times, with each time dealing Imaginary DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Welt's ATK to a random enemy. On hit, there is a <color style='color:#f29e38;'><b>#2[p]</b></color> <u>base chance</u> to reduce the enemy's SPD by <b>#3[p]</b> for <b>#4[f]</b> turn(s).",
+            "Type": "戦闘スキル",
+            "Tag": "バウンド",
+            "Desc": "指定した敵単体にヴェルトの攻撃力@ <b>#1[p]</b> #分の虚数属性ダメージを与え、さらに2ヒットする。1ヒットごとに、ランダムな敵単体にヴェルトの攻撃力@ <b>#1[p]</b> #分の虚数属性ダメージを与える。攻撃が命中すると、@ <b>#2[p]</b> #の<u>基礎確率</u>で攻撃を受けた敵の速度- <b>#3[p]</b> 、 <b>#4[f]</b> ターン継続。",
             "Params": [
                 [
                     0.36,
@@ -160,11 +160,11 @@ var _avatarskill_ = {
     },
     "100403": {
         "Pre": {
-            "Name": "Synthetic Black Hole",
+            "Name": "疑似ブラックホール",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "AoE",
-            "Desc": "Deals Imaginary DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Welt's ATK to all enemies, with a <b>#3[p]</b> <u>base chance</u> for enemies hit by this ability to be Imprisoned for 1 turn.<br>Imprisoned enemies have their <u>actions delayed</u> by <color style='color:#f29e38;'><b>#2[p]</b></color> and SPD reduced by <b>#4[p]</b>.",
+            "Type": "必殺技",
+            "Tag": "全体攻撃",
+            "Desc": "敵全体にヴェルトの攻撃力@ <b>#1[p]</b> #分の虚数属性ダメージを与え、 <b>#3[p]</b> の<u>基礎確率</u>で攻撃を受けた敵を禁錮状態にする、1ターン継続。<br>禁錮状態の敵の<u>行動順</u>は@ <b>#2[p]</b> #<u>遅延され</u>、速度- <b>#4[p]</b> 。<br><br>@<b>行動遅延</b>#<br>対象の次の行動までの間隔が長くなる。",
             "Params": [
                 [
                     0.9,
@@ -271,11 +271,11 @@ var _avatarskill_ = {
     },
     "100404": {
         "Pre": {
-            "Name": "Time Distortion",
+            "Name": "時空の歪み",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "Enhance",
-            "Desc": "When hitting an enemy that is already Slowed, Welt deals <u>Additional</u> Imaginary DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of his ATK to the enemy.",
+            "Type": "天賦",
+            "Tag": "強化",
+            "Desc": "攻撃が減速状態の敵に命中した時、さらにヴェルトの攻撃力@ <b>#1[p]</b> #分の虚数属性<u>付加ダメージ</u>を1回与える。<br><br>@<b>付加ダメージ</b>#<br>攻撃を受けたターゲットがさらにダメージを1回受ける。このダメージは攻撃とは見なされない。",
             "Params": [
                 [
                     0.3
@@ -335,11 +335,11 @@ var _avatarskill_ = {
     },
     "100406": {
         "Pre": {
-            "Name": "Attack",
+            "Name": "攻撃",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "敵を攻撃。戦闘に入った後、敵の対応する属性の靭性を削る。",
             "Params": [
                 []
             ],
@@ -356,11 +356,11 @@ var _avatarskill_ = {
     },
     "100407": {
         "Pre": {
-            "Name": "Gravitational Imprisonment",
+            "Name": "画地為牢",
             "MaxLevel": 1,
-            "Type": "Technique",
-            "Tag": "Impair",
-            "Desc": "After using Welt's Technique, create a dimension that lasts for <b>#4[f]</b> second(s). Enemies in this dimension have their Movement SPD reduced by <b>#5[p]</b>. After entering battle with enemies in the dimension, there is a <b>#1[p]</b> <u>base chance</u> to Imprison the enemies for 1 turn.<br>Imprisoned enemies have their <u>actions delayed</u> by <b>#2[p]</b> and SPD reduced by <b>#3[p]</b>. Only 1 dimension created by allies can exist at the same time.",
+            "Type": "秘技",
+            "Tag": "妨害",
+            "Desc": "秘技を使用した後、 <b>#4[f]</b> 秒間継続する特殊領域を作り出す、特殊領域内にいる敵の移動速度- <b>#5[p]</b> 。特殊領域内にいる敵と戦闘に入った後、 <b>#1[p]</b> の<u>基礎確率</u>で敵を禁錮状態にする、1ターン継続。<br>禁錮状態の敵は<u>行動順</u>が <b>#2[p]</b> <u>遅延され</u>、速度- <b>#3[p]</b> 。味方が作り出した領域は1つまで存在できる。<br><br>@<b>行動遅延</b>#<br>対象の次の行動までの間隔が長くなる。",
             "Params": [
                 [
                     1.0,

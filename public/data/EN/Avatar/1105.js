@@ -7,7 +7,7 @@ var _avatarskill_ = {
             "MaxLevel": 9,
             "Type": "Basic ATK",
             "Tag": "Single Target",
-            "Desc": "Deals Physical DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Natasha's ATK to a single enemy.",
+            "Desc": "Deals Physical DMG equal to @<b>#1[p]</b># of Natasha's ATK to a single enemy.",
             "Params": [
                 [
                     0.5
@@ -54,7 +54,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Skill",
             "Tag": "Restore",
-            "Desc": "Restores a single ally for <color style='color:#f29e38;'><b>#1[p]</b></color> of Natasha's Max HP plus <color style='color:#f29e38;'><b>#4[f]</b></color>. Restores the ally for another <color style='color:#f29e38;'><b>#2[p]</b></color> of Natasha's Max HP plus <color style='color:#f29e38;'><b>#5[f]</b></color> at the beginning of each turn for <b>#3[f]</b> turn(s).",
+            "Desc": "Restores a single ally for @<b>#1[p]</b># of Natasha's Max HP plus @<b>#4[f]</b>#. Restores the ally for another @<b>#2[p]</b># of Natasha's Max HP plus @<b>#5[f]</b># at the beginning of each turn for <b>#3[f]</b> turn(s).",
             "Params": [
                 [
                     0.07,
@@ -179,7 +179,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Ultimate",
             "Tag": "Restore",
-            "Desc": "Heals all allies for <color style='color:#f29e38;'><b>#1[p]</b></color> of Natasha's Max HP plus <color style='color:#f29e38;'><b>#2[f]</b></color>.",
+            "Desc": "Heals all allies for @<b>#1[p]</b># of Natasha's Max HP plus @<b>#2[f]</b>#.",
             "Params": [
                 [
                     0.092,
@@ -260,7 +260,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Talent",
             "Tag": "Enhance",
-            "Desc": "When healing allies with HP percentage at <b>#1[p]</b> or lower, increases Natasha's Outgoing Healing by <color style='color:#f29e38;'><b>#2[p]</b></color>. This effect also works on continuous healing.",
+            "Desc": "When healing allies with HP percentage at <b>#1[p]</b> or lower, increases Natasha's Outgoing Healing by @<b>#2[p]</b>#. This effect also works on continuous healing.",
             "Params": [
                 [
                     0.3,
