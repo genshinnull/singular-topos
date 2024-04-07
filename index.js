@@ -6,7 +6,19 @@ var path = require('path');
 app.set('view engine', 'pug');
 app.set('views', path.join(__dirname, 'views'));
 
-app.use(express.static(path.join(__dirname, 'public')));
+app.use(
+    express.static(path.join(__dirname, 'public'), {
+        cacheControl: true,
+        setHeaders: function(res, path) { 
+            res.setHeader("Cache-Control","max-age=604800, no-cache");  
+        }
+    })
+);
+
+app.use((req, res, next) => {
+    res.set('Cache-Control', 'no-cache')
+    next()
+})
 
 app.get('/', (req, res) => {
     let result = {};

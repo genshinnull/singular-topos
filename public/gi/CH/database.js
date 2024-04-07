@@ -3319,16 +3319,6 @@ var _SpiralAbyssGadgetDescConfig = {
 }
 
 var _Monsters = {
-    "101": {
-        "Color": "Grass",
-        "_id": 101,
-        "Icon": [
-            "dslm"
-        ],
-        "HP": 0.8,
-        "HPCurve": 1,
-        "Name": "草史莱姆"
-    },
     "102": {
         "Color": "Grass",
         "_id": 102,
@@ -3338,26 +3328,6 @@ var _Monsters = {
         "HP": 2.0,
         "HPCurve": 1,
         "Name": "大型草史莱姆"
-    },
-    "103": {
-        "Color": "Wind",
-        "_id": 103,
-        "Icon": [
-            "aslm"
-        ],
-        "HP": 0.8,
-        "HPCurve": 1,
-        "Name": "风史莱姆"
-    },
-    "104": {
-        "Color": "Wind",
-        "_id": 104,
-        "Icon": [
-            "laslm"
-        ],
-        "HP": 2.0,
-        "HPCurve": 1,
-        "Name": "大型风史莱姆"
     },
     "105": {
         "Color": "Elec",
@@ -3449,16 +3419,6 @@ var _Monsters = {
         "HPCurve": 1,
         "Name": "大型火史莱姆"
     },
-    "114": {
-        "Color": "Rock",
-        "_id": 114,
-        "Icon": [
-            "gslm"
-        ],
-        "HP": 0.8,
-        "HPCurve": 1,
-        "Name": "岩史莱姆"
-    },
     "115": {
         "Color": "Rock",
         "_id": 115,
@@ -3478,36 +3438,6 @@ var _Monsters = {
         "HP": 5.0,
         "HPCurve": 1,
         "Name": "狂风之核"
-    },
-    "401": {
-        "Color": "Elec",
-        "_id": 401,
-        "Icon": [
-            "eh"
-        ],
-        "HP": 7.0,
-        "HPCurve": 1,
-        "Name": "无相之雷"
-    },
-    "402": {
-        "Color": "Wind",
-        "_id": 402,
-        "Icon": [
-            "ah"
-        ],
-        "HP": 7.0,
-        "HPCurve": 1,
-        "Name": "无相之风"
-    },
-    "403": {
-        "Color": "Rock",
-        "_id": 403,
-        "Icon": [
-            "gh"
-        ],
-        "HP": 7.0,
-        "HPCurve": 1,
-        "Name": "无相之岩"
     },
     "404": {
         "Color": "Water",
@@ -3558,23 +3488,6 @@ var _Monsters = {
         "HP": 9.0,
         "HPCurve": 1,
         "Name": "无相之草"
-    },
-    "4071": {
-        "Color": "Grass",
-        "_id": 4071,
-        "Icon": [
-            "dh"
-        ],
-        "HP": 4.5,
-        "HPCurve": 2,
-        "Name": "至纯的无相之草"
-    },
-    "501": {
-        "_id": 501,
-        "Icon": [
-            "oc"
-        ],
-        "Name": "纯水精灵"
     },
     "5020": {
         "Color": "Water",
@@ -3696,16 +3609,6 @@ var _Monsters = {
         "HPCurve": 2,
         "Name": "浊水粉碎幻灵"
     },
-    "5101": {
-        "Color": "Water",
-        "_id": 5101,
-        "Icon": [
-            "UI_MonsterIcon_Necalevia_Normal"
-        ],
-        "HP": 36.5,
-        "HPCurve": 2,
-        "Name": "「湖畔的尼尼安涅」"
-    },
     "5102": {
         "Color": "Water",
         "_id": 5102,
@@ -3725,16 +3628,6 @@ var _Monsters = {
         "HP": 2,
         "HPCurve": 2,
         "Name": "浊水喷吐幻灵"
-    },
-    "5111": {
-        "Color": "Water",
-        "_id": 5111,
-        "Icon": [
-            "UI_MonsterIcon_Necalevia_Big"
-        ],
-        "HP": 32.6,
-        "HPCurve": 2,
-        "Name": "「湖畔的维维安涅」"
     },
     "5112": {
         "Color": "Water",
@@ -3765,16 +3658,6 @@ var _Monsters = {
         "HP": 1.2,
         "HPCurve": 2,
         "Name": "半幻人"
-    },
-    "516": {
-        "Color": "Water",
-        "_id": 516,
-        "Icon": [
-            "UI_MonsterIcon_Narcissusborn_Normal_01"
-        ],
-        "HP": 10.45,
-        "HPCurve": 2,
-        "Name": "纳齐森科鲁兹"
     },
     "601": {
         "Color": "Water",
@@ -3884,15 +3767,6 @@ var _Monsters = {
         "HPCurve": 1,
         "Name": "木盾丘丘人"
     },
-    "10104": {
-        "_id": 10104,
-        "Icon": [
-            "hil"
-        ],
-        "HP": 0.8,
-        "HPCurve": 1,
-        "Name": "射手丘丘人"
-    },
     "10105": {
         "Color": "Fire",
         "_id": 10105,
@@ -3972,15 +3846,6 @@ var _Monsters = {
         "HP": 1.0,
         "HPCurve": 1,
         "Name": "冰盾丘丘人"
-    },
-    "10115": {
-        "_id": 10115,
-        "Icon": [
-            "uhil"
-        ],
-        "HP": 1.6,
-        "HPCurve": 1,
-        "Name": "奇怪的丘丘人"
     },
     "10116": {
         "Color": "Elec",
@@ -4351,16 +4216,6 @@ var _Monsters = {
         "HPCurve": 2,
         "UseCustomColorName": true,
         "Name": "深罪浸礼者 · 冰水火驱役者"
-    },
-    "21003": {
-        "_id": 21003,
-        "Icon": [
-            "ib"
-        ],
-        "HP": 5.0,
-        "HPCurve": 2,
-        "UseCustomColorName": true,
-        "Name": "深罪浸礼者 · 雷火水驱役者"
     },
     "21004": {
         "_id": 21004,
@@ -4736,16 +4591,6 @@ var _Monsters = {
         "HPCurve": 2,
         "Name": "机关 · 算力增幅器 · 荒"
     },
-    "40622": {
-        "Color": "Rock",
-        "_id": 40622,
-        "Icon": [
-            "UI_MonsterIcon_MachinaIustitia_Pylon"
-        ],
-        "HP": 19,
-        "HPCurve": 2,
-        "Name": "自律超算型场力发生装置"
-    },
     "40632": {
         "Color": "Rock",
         "_id": 40632,
@@ -4756,15 +4601,6 @@ var _Monsters = {
         "HPCurve": 2,
         "Name": "自律超算型场力发生装置"
     },
-    "40603": {
-        "_id": 40603,
-        "Icon": [
-            "UI_MonsterIcon_MachinaIustitia_Recon"
-        ],
-        "HP": 0.6,
-        "HPCurve": 7,
-        "Name": "机关 · 水下勘测型 · 荒"
-    },
     "40604": {
         "Color": "Rock",
         "_id": 40604,
@@ -4774,24 +4610,6 @@ var _Monsters = {
         "HP": 1.0,
         "HPCurve": 2,
         "Name": "机关 · 地质勘探型 · 荒"
-    },
-    "40605": {
-        "_id": 40605,
-        "Icon": [
-            "UI_MonsterIcon_MachinaIustitia_Nautilus"
-        ],
-        "HP": 1,
-        "HPCurve": 7,
-        "Name": "机关 · 水下巡游型 · 荒"
-    },
-    "40606": {
-        "_id": 40606,
-        "Icon": [
-            "UI_MonsterIcon_MachinaIustitia_Frigate"
-        ],
-        "HP": 2,
-        "HPCurve": 7,
-        "Name": "机关 · 深海攻击型 · 荒"
     },
     "40607": {
         "Color": "Rock",
@@ -4872,15 +4690,6 @@ var _Monsters = {
         "HPCurve": 2,
         "Name": "机关 · 算力增幅器 · 芒"
     },
-    "40653": {
-        "_id": 40653,
-        "Icon": [
-            "UI_MonsterIcon_MachinaIustitia_Recon"
-        ],
-        "HP": 0.6,
-        "HPCurve": 7,
-        "Name": "机关 · 水下勘测型 · 芒"
-    },
     "40654": {
         "Color": "Water",
         "_id": 40654,
@@ -4890,24 +4699,6 @@ var _Monsters = {
         "HP": 1.0,
         "HPCurve": 2,
         "Name": "机关 · 地质勘探型 · 芒"
-    },
-    "40655": {
-        "_id": 40655,
-        "Icon": [
-            "UI_MonsterIcon_MachinaIustitia_Nautilus"
-        ],
-        "HP": 1,
-        "HPCurve": 7,
-        "Name": "机关 · 水下巡游型 · 芒"
-    },
-    "40656": {
-        "_id": 40656,
-        "Icon": [
-            "UI_MonsterIcon_MachinaIustitia_Frigate"
-        ],
-        "HP": 2,
-        "HPCurve": 7,
-        "Name": "机关 · 深海攻击型 · 芒"
     },
     "40657": {
         "Color": "Wind",
@@ -4948,16 +4739,6 @@ var _Monsters = {
         "HP": 2.6,
         "HPCurve": 2,
         "Name": "歼灭特化型机关 · 芒"
-    },
-    "40661": {
-        "Color": "Water",
-        "_id": 40661,
-        "Icon": [
-            "UI_MonsterIcon_MachinaIustitia_LengthShifter"
-        ],
-        "HP": 0.7,
-        "HPCurve": 2,
-        "Name": "机关 · 区域警戒型 · 芒"
     },
     "40662": {
         "Color": "Fire",
@@ -5207,66 +4988,6 @@ var _Monsters = {
         "HPCurve": 2,
         "Name": "海乱鬼 · 炎威"
     },
-    "51003": {
-        "Color": "Elec",
-        "_id": 51003,
-        "Icon": [
-            "kdt"
-        ],
-        "HP": 3.0,
-        "HPCurve": 2,
-        "Name": "「公义」"
-    },
-    "51004": {
-        "Color": "Elec",
-        "_id": 51004,
-        "Icon": [
-            "kdt"
-        ],
-        "HP": 5.4,
-        "HPCurve": 2,
-        "Name": "午夜「公义」"
-    },
-    "51101": {
-        "Color": "Rock",
-        "_id": 51101,
-        "Icon": [
-            "keq"
-        ],
-        "HP": 0.75,
-        "HPCurve": 2,
-        "Name": "厄灵 · 岩之魔蜥"
-    },
-    "51102": {
-        "Color": "Wind",
-        "_id": 51102,
-        "Icon": [
-            "keq"
-        ],
-        "HP": 0.66,
-        "HPCurve": 2,
-        "Name": "厄灵 · 风之魔鸢"
-    },
-    "51103": {
-        "Color": "Fire",
-        "_id": 51103,
-        "Icon": [
-            "keq"
-        ],
-        "HP": 0.66,
-        "HPCurve": 2,
-        "Name": "厄灵 · 炎之魔蝎"
-    },
-    "51104": {
-        "Color": "Grass",
-        "_id": 51104,
-        "Icon": [
-            "keq"
-        ],
-        "HP": 0.75,
-        "HPCurve": 2,
-        "Name": "厄灵 · 草之灵蛇"
-    },
     "52101": {
         "_id": 52101,
         "Icon": [
@@ -5412,26 +5133,6 @@ var _Monsters = {
         "HPCurve": 1,
         "Name": "电气骗骗花"
     },
-    "60201": {
-        "Color": "Ice",
-        "_id": 60201,
-        "Icon": [
-            "cr"
-        ],
-        "HP": 7.0,
-        "HPCurve": 1,
-        "Name": "急冻树"
-    },
-    "60202": {
-        "Color": "Fire",
-        "_id": 60202,
-        "Icon": [
-            "pr"
-        ],
-        "HP": 7.0,
-        "HPCurve": 1,
-        "Name": "爆炎树"
-    },
     "60203": {
         "Color": "Elec",
         "_id": 60203,
@@ -5532,16 +5233,6 @@ var _Monsters = {
         "HPCurve": 2,
         "Name": "「赤璋巡岳府君 · 天虞」"
     },
-    "60501": {
-        "_id": 60501,
-        "Icon": [
-            "pg"
-        ],
-        "HP": 30.0,
-        "HPCurve": 1,
-        "UseCustomColorName": true,
-        "Name": "(水)古岩龙蜥"
-    },
     "60502": {
         "_id": 60502,
         "Icon": [
@@ -5561,16 +5252,6 @@ var _Monsters = {
         "HPCurve": 1,
         "UseCustomColorName": true,
         "Name": "(冰)古岩龙蜥"
-    },
-    "60504": {
-        "_id": 60504,
-        "Icon": [
-            "pg"
-        ],
-        "HP": 30.0,
-        "HPCurve": 1,
-        "UseCustomColorName": true,
-        "Name": "(雷)古岩龙蜥"
     },
     "60506": {
         "Color": "Water",
@@ -5631,26 +5312,6 @@ var _Monsters = {
         "HP": 2.0,
         "HPCurve": 2,
         "Name": "深海龙蜥幼体 · 吞雷"
-    },
-    "60512": {
-        "Color": "Water",
-        "_id": 60512,
-        "Icon": [
-            "pbv"
-        ],
-        "HP": 27,
-        "HPCurve": 2,
-        "Name": "西尼阿斯"
-    },
-    "60513": {
-        "Color": "Water",
-        "_id": 60513,
-        "Icon": [
-            "pbv"
-        ],
-        "HP": 5.4,
-        "HPCurve": 2,
-        "Name": "西尼阿斯"
     },
     "60601": {
         "Color": "Elec",
@@ -5892,103 +5553,6 @@ var _Monsters = {
         "HPCurve": 2,
         "Name": "风蚀沙虫"
     },
-    "61401": {
-        "Color": "Rock",
-        "_id": 61401,
-        "Icon": [
-            "moxiang1"
-        ],
-        "HP": 8.0,
-        "HPCurve": 2,
-        "Name": "魔像督军"
-    },
-    "61402": {
-        "Color": "Rock",
-        "_id": 61402,
-        "Icon": [
-            "moxiang2"
-        ],
-        "HP": 2.0,
-        "HPCurve": 2,
-        "Name": "魔像禁卫"
-    },
-    "61510": {
-        "Color": "Water",
-        "_id": 61510,
-        "Icon": [
-            "UI_MonsterIcon_MantaRay_Larva_01",
-            "UI_MonsterIcon_MantaRay_Larva_02"
-        ],
-        "HP": 1.0,
-        "HPCurve": 7,
-        "Name": "猎刀鳐"
-    },
-    "61520": {
-        "Color": "Water",
-        "_id": 61520,
-        "Icon": [
-            "UI_MonsterIcon_HermitCrab_Larva_01",
-            "UI_MonsterIcon_HermitCrab_Larva_02"
-        ],
-        "HP": 0.39,
-        "HPCurve": 2,
-        "Name": "重甲蟹"
-    },
-    "61530": {
-        "Color": "Water",
-        "_id": 61530,
-        "Icon": [
-            "UI_MonsterIcon_Seal_Larva_01"
-        ],
-        "HP": 0.65,
-        "HPCurve": 2,
-        "Name": "膨膨兽"
-    },
-    "61540": {
-        "Color": "Water",
-        "_id": 61540,
-        "Icon": [
-            "UI_MonsterIcon_JellyFish_Larva_01",
-            "UI_MonsterIcon_JellyFish_Larva_02"
-        ],
-        "HP": 1.0,
-        "HPCurve": 7,
-        "Name": "帽子水母"
-    },
-    "61550": {
-        "Color": "Water",
-        "_id": 61550,
-        "Icon": [
-            "UI_MonsterIcon_SeaHorse_Larva_01",
-            "UI_MonsterIcon_SeaHorse_Larva_02",
-            "UI_MonsterIcon_SeaHorse_Larva_03"
-        ],
-        "HP": 0.6,
-        "HPCurve": 7,
-        "Name": "泡泡海马"
-    },
-    "61560": {
-        "Color": "Water",
-        "_id": 61560,
-        "Icon": [
-            "UI_MonsterIcon_Octopus_Larva_01",
-            "UI_MonsterIcon_Octopus_Larva_02"
-        ],
-        "HP": 0.6,
-        "HPCurve": 7,
-        "Name": "球球章鱼"
-    },
-    "61570": {
-        "Color": "Water",
-        "_id": 61570,
-        "Icon": [
-            "UI_MonsterIcon_Aplysia_Larva_01",
-            "UI_MonsterIcon_Aplysia_Larva_02"
-        ],
-        "HP": 0.6,
-        "HPCurve": 7,
-        "Name": "天使海兔"
-    },
     "61601": {
         "Color": "Fire",
         "_id": 61601,
@@ -6018,98 +5582,6 @@ var _Monsters = {
         "HP": 1.3,
         "HPCurve": 2,
         "Name": "泡泡雄海马"
-    },
-    "61611": {
-        "Color": "Water",
-        "_id": 61611,
-        "Icon": [
-            "lgamc"
-        ],
-        "HP": 54,
-        "HPCurve": 7,
-        "Name": "「海原巡回法官」"
-    },
-    "61612": {
-        "Color": "Water",
-        "_id": 61612,
-        "Icon": [
-            "lghtr"
-        ],
-        "HP": 50,
-        "HPCurve": 7,
-        "Name": "「深谷之剑」"
-    },
-    "61613": {
-        "Color": "Water",
-        "_id": 61613,
-        "Icon": [
-            "lgpfb"
-        ],
-        "HP": 12,
-        "HPCurve": 7,
-        "Name": "「隐者王 · 多尔库」"
-    },
-    "61621": {
-        "Color": "Water",
-        "_id": 61621,
-        "Icon": [
-            "lgamc"
-        ],
-        "HP": 54,
-        "HPCurve": 7,
-        "Name": "「铁皮子爵」"
-    },
-    "61622": {
-        "Color": "Water",
-        "_id": 61622,
-        "Icon": [
-            "lghtr"
-        ],
-        "HP": 50,
-        "HPCurve": 7,
-        "Name": "「双生妖精骑士」"
-    },
-    "61623": {
-        "Color": "Water",
-        "_id": 61623,
-        "Icon": [
-            "lgpfb"
-        ],
-        "HP": 12,
-        "HPCurve": 7,
-        "Name": "「渐渐隐去的老兵」"
-    },
-    "61624": {
-        "Color": "Ice",
-        "_id": 61624,
-        "Icon": [
-            "UI_MonsterIcon_Aplysia_Mature"
-        ],
-        "HP": 54,
-        "HPCurve": 7,
-        "Name": "「极彩的露珂菈」"
-    },
-    "61625": {
-        "Color": "Water",
-        "_id": 61625,
-        "Icon": [
-            "UI_MonsterIcon_JellyFish_Larva_01",
-            "UI_MonsterIcon_JellyFish_Larva_02"
-        ],
-        "HP": 54,
-        "HPCurve": 7,
-        "Name": "「夏萨尼翁」"
-    },
-    "61635": {
-        "Color": "Water",
-        "_id": 61635,
-        "Icon": [
-            "UI_MonsterIcon_JellyFish_Larva_01",
-            "UI_MonsterIcon_JellyFish_Larva_02"
-        ],
-        "HP": 54,
-        "HPCurve": 7,
-        "Name": "「魔剑柯鲁日」"
     },
     "61701": {
         "Color": "Fire",
@@ -6158,530 +5630,6 @@ var _Monsters = {
         "HP": 11.0,
         "HPCurve": 1,
         "Name": "大雪猪王"
-    },
-    "80209": {
-        "_id": 80209,
-        "Icon": [
-            "cb"
-        ],
-        "HP": 30.0,
-        "HPCurve": 2,
-        "Name": "帽子刀子狗子"
-    },
-    "80221": {
-        "_id": 80221,
-        "Icon": [
-            "UI_AnimalIcon_Goat_01"
-        ],
-        "HP": 0.8,
-        "HPCurve": 1,
-        "Name": "柔柔羊"
-    },
-    "80601": {
-        "_id": 80601,
-        "Icon": [
-            "anicr"
-        ],
-        "HP": 0.8,
-        "HPCurve": 1,
-        "Name": "棘冠鳄"
-    },
-    "80602": {
-        "_id": 80602,
-        "Icon": [
-            "anirt"
-        ],
-        "HP": 0.8,
-        "HPCurve": 1,
-        "Name": "长鬓虎"
-    },
-    "80603": {
-        "_id": 80603,
-        "Icon": [
-            "anirv"
-        ],
-        "HP": 0.6,
-        "HPCurve": 1,
-        "Name": "赤鹫"
-    },
-    "80604": {
-        "_id": 80604,
-        "Icon": [
-            "anisc"
-        ],
-        "HP": 0.8,
-        "HPCurve": 1,
-        "Name": "毒蝎"
-    },
-    "806051": {
-        "_id": 806051,
-        "Icon": [
-            "anisb"
-        ],
-        "HP": 0.2,
-        "HPCurve": 1,
-        "Name": "驮兽-小"
-    },
-    "806052": {
-        "_id": 806052,
-        "Icon": [
-            "anisb"
-        ],
-        "HP": 0.6,
-        "HPCurve": 1,
-        "Name": "驮兽-中"
-    },
-    "806053": {
-        "_id": 806053,
-        "Icon": [
-            "anisb"
-        ],
-        "HP": 1.0,
-        "HPCurve": 1,
-        "Name": "驮兽-大"
-    },
-    "806061": {
-        "_id": 806061,
-        "Icon": [
-            "anisb"
-        ],
-        "HP": 0.8,
-        "HPCurve": 1,
-        "Name": "背包驮兽-小"
-    },
-    "806062": {
-        "_id": 806062,
-        "Icon": [
-            "anisb"
-        ],
-        "HP": 1.2,
-        "HPCurve": 1,
-        "Name": "背包驮兽-中"
-    },
-    "806063": {
-        "_id": 806063,
-        "Icon": [
-            "anisb"
-        ],
-        "HP": 1.6,
-        "HPCurve": 1,
-        "Name": "背包驮兽-大"
-    },
-    "80615": {
-        "_id": 80615,
-        "Icon": [
-            "anifs"
-        ],
-        "HP": 0.6,
-        "HPCurve": 1,
-        "Name": "飞蛇"
-    },
-    "90101": {
-        "Color": "Wind",
-        "_id": 90101,
-        "Icon": [
-            "dv"
-        ],
-        "HP": 9.0,
-        "HPCurve": 1,
-        "Name": "风魔龙 · 特瓦林"
-    },
-    "90201": {
-        "_id": 90201,
-        "Icon": [
-            "and"
-        ],
-        "HP": 18.0,
-        "HPCurve": 1,
-        "Name": "安德留斯"
-    },
-    "90301": {
-        "Color": "Water",
-        "_id": 90301,
-        "Icon": [
-            "chi1"
-        ],
-        "HP": 6.0,
-        "HPCurve": 1,
-        "Name": "「公子」一阶段"
-    },
-    "90302": {
-        "Color": "Elec",
-        "_id": 90302,
-        "Icon": [
-            "chi2"
-        ],
-        "HP": 6.0,
-        "HPCurve": 1,
-        "Name": "「公子」二阶段"
-    },
-    "90303": {
-        "_id": 90303,
-        "Icon": [
-            "chi3"
-        ],
-        "HP": 10.0,
-        "HPCurve": 1,
-        "Name": "「公子」三阶段"
-    },
-    "90401": {
-        "Color": "Rock",
-        "_id": 90401,
-        "Icon": [
-            "azh"
-        ],
-        "HP": 36.0,
-        "HPCurve": 1,
-        "Name": "若陀龙王"
-    },
-    "90501": {
-        "Color": "Ice",
-        "_id": 90501,
-        "Icon": [
-            "las2"
-        ],
-        "HP": 5.0,
-        "HPCurve": 2,
-        "Name": "「女士」一阶段"
-    },
-    "90502": {
-        "Color": "Fire",
-        "_id": 90502,
-        "Icon": [
-            "las2"
-        ],
-        "HP": 10.0,
-        "HPCurve": 2,
-        "Name": "焚尽的炽炎魔女"
-    },
-    "90602": {
-        "Color": "Elec",
-        "_id": 90602,
-        "Icon": [
-            "mag"
-        ],
-        "HP": 20.0,
-        "HPCurve": 2,
-        "Name": "祸津御建鸣神命"
-    },
-    "90701": {
-        "_id": 90701,
-        "Icon": [
-            "nad"
-        ],
-        "HP": 10.0,
-        "HPCurve": 2,
-        "Name": "「正机之神」一阶段"
-    },
-    "90702": {
-        "_id": 90702,
-        "Icon": [
-            "nad"
-        ],
-        "HP": 9.0,
-        "HPCurve": 2,
-        "Name": "「正机之神」二阶段"
-    },
-    "90800": {
-        "Color": "Grass",
-        "_id": 90800,
-        "Icon": [
-            "ap"
-        ],
-        "HP": 8.0,
-        "HPCurve": 2,
-        "Name": "起源绿洲的守望者"
-    },
-    "90801": {
-        "Color": "Grass",
-        "_id": 90801,
-        "Icon": [
-            "ap"
-        ],
-        "HP": 9.0,
-        "HPCurve": 2,
-        "Name": "终末绿洲的守望者"
-    },
-    "90802": {
-        "Color": "Grass",
-        "_id": 90802,
-        "Icon": [
-            "ap"
-        ],
-        "HP": 0.8,
-        "HPCurve": 2,
-        "Name": "基础增殖生命体"
-    },
-    "90803": {
-        "Color": "Grass",
-        "_id": 90803,
-        "Icon": [
-            "ap"
-        ],
-        "HP": 1.2,
-        "HPCurve": 2,
-        "Name": "掠食性增殖生命体"
-    },
-    "90804": {
-        "Color": "Grass",
-        "_id": 90804,
-        "Icon": [
-            "ap"
-        ],
-        "HP": 1.6,
-        "HPCurve": 2,
-        "Name": "守护的增殖生命体"
-    },
-    "90805": {
-        "Color": "Grass",
-        "_id": 90805,
-        "Icon": [
-            "ap"
-        ],
-        "HP": 1.6,
-        "HPCurve": 2,
-        "Name": "养育的增殖生命体"
-    },
-    "90806": {
-        "Color": "Grass",
-        "_id": 90806,
-        "Icon": [
-            "ap"
-        ],
-        "HP": 1.0,
-        "HPCurve": 2,
-        "Name": "破坏的增殖生命体"
-    },
-    "90807": {
-        "Color": "Grass",
-        "_id": 90807,
-        "Icon": [
-            "ap"
-        ],
-        "HP": 1.2,
-        "HPCurve": 2,
-        "Name": "筑巢的增殖生命体"
-    },
-    "90901": {
-        "Color": "Water",
-        "_id": 90901,
-        "Icon": [
-            "UI_MonsterIcon_Ptahur_Devourer"
-        ],
-        "HP": 20.0,
-        "HPCurve": 2,
-        "Name": "吞星之鲸"
-    },
-    "90902": {
-        "Color": "Elec",
-        "_id": 90902,
-        "Icon": [
-            "UI_MonsterIcon_Ptahur_Devourer"
-        ],
-        "HP": 12.0,
-        "HPCurve": 2,
-        "Name": "吞星之鲸 · 幻影"
-    },
-    "90903": {
-        "Color": "Water",
-        "_id": 90903,
-        "Icon": [
-            "UI_MonsterIcon_Ptahur_Devourer"
-        ],
-        "HP": 10,
-        "HPCurve": 2,
-        "Name": "吞星之鲸 · 涡眼"
-    },
-    "91001": {
-        "Color": "Fire",
-        "_id": 91001,
-        "Icon": [
-            "laopu"
-        ],
-        "HP": 24,
-        "HPCurve": 2,
-        "Name": "「仆人」一阶段"
-    },
-    "91002": {
-        "Color": "Fire",
-        "_id": 91002,
-        "Icon": [
-            "laopu"
-        ],
-        "HP": 13.5,
-        "HPCurve": 2,
-        "Name": "「仆人」二阶段"
-    },
-    "70350450": {
-        "_id": 70350450,
-        "Icon": [
-            "UI_UGCIcon_MonsterTarget_01"
-        ],
-        "HP": 90.0,
-        "HPCurve": 3,
-        "Name": "秘境镇石"
-    },
-    "3700701": {
-        "Color": "Elec",
-        "_id": 3700701,
-        "Icon": [
-            "tm"
-        ],
-        "HP": 9.0,
-        "HPCurve": 2,
-        "Name": "裂鸣的雷音权现"
-    },
-    "3740303": {
-        "_id": 3740303,
-        "Icon": [
-            "abd"
-        ],
-        "HP": 7.5,
-        "HPCurve": 2,
-        "Name": "重武装兆载永劫龙兽"
-    },
-    "3760507": {
-        "Color": "Ice",
-        "_id": 3760507,
-        "Icon": [
-            "cd"
-        ],
-        "HP": 185.185,
-        "HPCurve": 20,
-        "Name": "深海龙蜥 · 唳霜"
-    },
-    "3760508": {
-        "Color": "Elec",
-        "_id": 3760508,
-        "Icon": [
-            "cd"
-        ],
-        "HP": 185.185,
-        "HPCurve": 20,
-        "Name": "深海龙蜥 · 啸霆"
-    },
-    "3700000": {
-        "_id": 3700000,
-        "Icon": [
-            "keq"
-        ],
-        "HP": 0.0,
-        "HPCurve": 2,
-        "Name": "离垢者肃心旅宴"
-    },
-    "30050701": {
-        "Color": "Water",
-        "_id": 30050701,
-        "Icon": [
-            "hm"
-        ],
-        "HP": 180,
-        "HPCurve": 3,
-        "Name": "友善的幻形花鼠"
-    },
-    "35210101": {
-        "_id": 35210101,
-        "Icon": [
-            "hm"
-        ],
-        "HP": 180,
-        "HPCurve": 3,
-        "Name": "拉娜"
-    },
-    "35210201": {
-        "_id": 35210201,
-        "Icon": [
-            "emcr"
-        ],
-        "HP": 1,
-        "HPCurve": 1,
-        "Name": "伊德里西"
-    },
-    "35210402": {
-        "_id": 35210402,
-        "Icon": [
-            "emlb"
-        ],
-        "HP": 1,
-        "HPCurve": 1,
-        "Name": "提克里蒂"
-    },
-    "35210502": {
-        "_id": 35210502,
-        "Icon": [
-            "emsd"
-        ],
-        "HP": 1,
-        "HPCurve": 1,
-        "Name": "巴沙尔"
-    },
-    "35210202": {
-        "_id": 35210202,
-        "Icon": [
-            "emcr"
-        ],
-        "HP": 0.6,
-        "HPCurve": 2,
-        "Name": "巴达维"
-    },
-    "35310101": {
-        "Color": "Water",
-        "_id": 35310101,
-        "Icon": [
-            "emdc"
-        ],
-        "HP": 360,
-        "HPCurve": 3,
-        "Name": "婕德"
-    },
-    "35310301": {
-        "Color": "Elec",
-        "_id": 35310301,
-        "Icon": [
-            "emdt"
-        ],
-        "HP": 360,
-        "HPCurve": 3,
-        "Name": "哲伯莱勒"
-    },
-    "35410101": {
-        "Color": "Rock",
-        "_id": 35410101,
-        "Icon": [
-            "emse"
-        ],
-        "HP": 360,
-        "HPCurve": 3,
-        "Name": "阿萨里格"
-    },
-    "35410201": {
-        "Color": "Wind",
-        "_id": 35410201,
-        "Icon": [
-            "emgh"
-        ],
-        "HP": 360,
-        "HPCurve": 3,
-        "Name": "塔德菈"
-    },
-    "42": {
-        "Color": "Elec",
-        "_id": 42,
-        "Icon": [
-            "keq"
-        ],
-        "HP": 42,
-        "HPCurve": 1,
-        "Name": "刻晴"
-    },
-    "43": {
-        "_id": 43,
-        "Icon": [
-            "keq"
-        ],
-        "HP": 11.7785630153,
-        "HPCurve": 2,
-        "Name": "神秘萨满"
     },
     "4201": {
         "Color": "Fire",
@@ -6742,46 +5690,6 @@ var _Monsters = {
         "HP": 42,
         "HPCurve": 1,
         "Name": "刻晴 · 巍巍巉岩"
-    },
-    "4660501": {
-        "Color": "Rock",
-        "_id": 4660501,
-        "Icon": [
-            "pg"
-        ],
-        "HP": 68.04,
-        "HPCurve": 2,
-        "Name": "古岩龙蜥 · 凕冬"
-    },
-    "4660202": {
-        "Color": "Fire",
-        "_id": 4660202,
-        "Icon": [
-            "pr"
-        ],
-        "HP": 27,
-        "HPCurve": 2,
-        "Name": "焚天爆炎树"
-    },
-    "4661101": {
-        "Color": "Grass",
-        "_id": 4661101,
-        "Icon": [
-            "jpt"
-        ],
-        "HP": 43.2,
-        "HPCurve": 2,
-        "Name": "亚稳态翠翎恐蕈"
-    },
-    "4661801": {
-        "Color": "Elec",
-        "_id": 4661801,
-        "Icon": [
-            "UI_MonsterIcon_SeaHorse_Primo_Electric"
-        ],
-        "HP": 36,
-        "HPCurve": 2,
-        "Name": "千年珍珠骏麟 · 升怒"
     }
 }
 

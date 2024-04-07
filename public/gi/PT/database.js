@@ -3319,16 +3319,6 @@ var _SpiralAbyssGadgetDescConfig = {
 }
 
 var _Monsters = {
-    "101": {
-        "Color": "Grass",
-        "_id": 101,
-        "Icon": [
-            "dslm"
-        ],
-        "HP": 0.8,
-        "HPCurve": 1,
-        "Name": "Dendro Slime"
-    },
     "102": {
         "Color": "Grass",
         "_id": 102,
@@ -3338,26 +3328,6 @@ var _Monsters = {
         "HP": 2.0,
         "HPCurve": 1,
         "Name": "Large Dendro Slime"
-    },
-    "103": {
-        "Color": "Wind",
-        "_id": 103,
-        "Icon": [
-            "aslm"
-        ],
-        "HP": 0.8,
-        "HPCurve": 1,
-        "Name": "Anemo Slime"
-    },
-    "104": {
-        "Color": "Wind",
-        "_id": 104,
-        "Icon": [
-            "laslm"
-        ],
-        "HP": 2.0,
-        "HPCurve": 1,
-        "Name": "Large Anemo Slime"
     },
     "105": {
         "Color": "Elec",
@@ -3449,16 +3419,6 @@ var _Monsters = {
         "HPCurve": 1,
         "Name": "Large Pyro Slime"
     },
-    "114": {
-        "Color": "Rock",
-        "_id": 114,
-        "Icon": [
-            "gslm"
-        ],
-        "HP": 0.8,
-        "HPCurve": 1,
-        "Name": "Geo Slime"
-    },
     "115": {
         "Color": "Rock",
         "_id": 115,
@@ -3478,36 +3438,6 @@ var _Monsters = {
         "HP": 5.0,
         "HPCurve": 1,
         "Name": "Eye of the Storm"
-    },
-    "401": {
-        "Color": "Elec",
-        "_id": 401,
-        "Icon": [
-            "eh"
-        ],
-        "HP": 7.0,
-        "HPCurve": 1,
-        "Name": "Electro Hypostasis"
-    },
-    "402": {
-        "Color": "Wind",
-        "_id": 402,
-        "Icon": [
-            "ah"
-        ],
-        "HP": 7.0,
-        "HPCurve": 1,
-        "Name": "Anemo Hypostasis"
-    },
-    "403": {
-        "Color": "Rock",
-        "_id": 403,
-        "Icon": [
-            "gh"
-        ],
-        "HP": 7.0,
-        "HPCurve": 1,
-        "Name": "Geo Hypostasis"
     },
     "404": {
         "Color": "Water",
@@ -3558,23 +3488,6 @@ var _Monsters = {
         "HP": 9.0,
         "HPCurve": 1,
         "Name": "Dendro Hypostasis"
-    },
-    "4071": {
-        "Color": "Grass",
-        "_id": 4071,
-        "Icon": [
-            "dh"
-        ],
-        "HP": 4.5,
-        "HPCurve": 2,
-        "Name": "Pure Dendro Hypostasis"
-    },
-    "501": {
-        "_id": 501,
-        "Icon": [
-            "oc"
-        ],
-        "Name": "Oceanid"
     },
     "5020": {
         "Color": "Water",
@@ -3696,16 +3609,6 @@ var _Monsters = {
         "HPCurve": 2,
         "Name": "Tainted Water-Splitting Phantasm"
     },
-    "5101": {
-        "Color": "Water",
-        "_id": 5101,
-        "Icon": [
-            "UI_MonsterIcon_Necalevia_Normal"
-        ],
-        "HP": 36.5,
-        "HPCurve": 2,
-        "Name": "Ninianne of the Lake"
-    },
     "5102": {
         "Color": "Water",
         "_id": 5102,
@@ -3725,16 +3628,6 @@ var _Monsters = {
         "HP": 2,
         "HPCurve": 2,
         "Name": "Tainted Water-Spouting Phantasm"
-    },
-    "5111": {
-        "Color": "Water",
-        "_id": 5111,
-        "Icon": [
-            "UI_MonsterIcon_Necalevia_Big"
-        ],
-        "HP": 32.6,
-        "HPCurve": 2,
-        "Name": "Vivianne of the Lake"
     },
     "5112": {
         "Color": "Water",
@@ -3765,16 +3658,6 @@ var _Monsters = {
         "HP": 1.2,
         "HPCurve": 2,
         "Name": "Half-Tulpa"
-    },
-    "516": {
-        "Color": "Water",
-        "_id": 516,
-        "Icon": [
-            "UI_MonsterIcon_Narcissusborn_Normal_01"
-        ],
-        "HP": 10.45,
-        "HPCurve": 2,
-        "Name": "Narzissenkreuz"
     },
     "601": {
         "Color": "Water",
@@ -3884,15 +3767,6 @@ var _Monsters = {
         "HPCurve": 1,
         "Name": "Wooden Shield Hilichurl Guard"
     },
-    "10104": {
-        "_id": 10104,
-        "Icon": [
-            "hil"
-        ],
-        "HP": 0.8,
-        "HPCurve": 1,
-        "Name": "Hilichurl Shooter"
-    },
     "10105": {
         "Color": "Fire",
         "_id": 10105,
@@ -3972,15 +3846,6 @@ var _Monsters = {
         "HP": 1.0,
         "HPCurve": 1,
         "Name": "Ice Shield Hilichurl Guard"
-    },
-    "10115": {
-        "_id": 10115,
-        "Icon": [
-            "uhil"
-        ],
-        "HP": 1.6,
-        "HPCurve": 1,
-        "Name": "Unusual Hilichurl"
     },
     "10116": {
         "Color": "Elec",
@@ -4351,16 +4216,6 @@ var _Monsters = {
         "HPCurve": 2,
         "UseCustomColorName": true,
         "Name": "Iniquitous Baptist - Bringer of Frost, Flood, and Flame"
-    },
-    "21003": {
-        "_id": 21003,
-        "Icon": [
-            "ib"
-        ],
-        "HP": 5.0,
-        "HPCurve": 2,
-        "UseCustomColorName": true,
-        "Name": "Iniquitous Baptist - Caller of Fulmination, Flame, and Flood"
     },
     "21004": {
         "_id": 21004,
@@ -4736,16 +4591,6 @@ var _Monsters = {
         "HPCurve": 2,
         "Name": "Arithmetic Enhancer Mek - Ousia"
     },
-    "40622": {
-        "Color": "Rock",
-        "_id": 40622,
-        "Icon": [
-            "UI_MonsterIcon_MachinaIustitia_Pylon"
-        ],
-        "HP": 19,
-        "HPCurve": 2,
-        "Name": "Automated Supercomputing Field Generator"
-    },
     "40632": {
         "Color": "Rock",
         "_id": 40632,
@@ -4756,15 +4601,6 @@ var _Monsters = {
         "HPCurve": 2,
         "Name": "Automated Supercomputing Field Generator"
     },
-    "40603": {
-        "_id": 40603,
-        "Icon": [
-            "UI_MonsterIcon_MachinaIustitia_Recon"
-        ],
-        "HP": 0.6,
-        "HPCurve": 7,
-        "Name": "Underwater Survey Mek - Ousia"
-    },
     "40604": {
         "Color": "Rock",
         "_id": 40604,
@@ -4774,24 +4610,6 @@ var _Monsters = {
         "HP": 1.0,
         "HPCurve": 2,
         "Name": "Geological Survey Mek - Ousia"
-    },
-    "40605": {
-        "_id": 40605,
-        "Icon": [
-            "UI_MonsterIcon_MachinaIustitia_Nautilus"
-        ],
-        "HP": 1,
-        "HPCurve": 7,
-        "Name": "Underwater Patrol Mek - Ousia"
-    },
-    "40606": {
-        "_id": 40606,
-        "Icon": [
-            "UI_MonsterIcon_MachinaIustitia_Frigate"
-        ],
-        "HP": 2,
-        "HPCurve": 7,
-        "Name": "Deepwater Assault Mek - Ousia"
     },
     "40607": {
         "Color": "Rock",
@@ -4872,15 +4690,6 @@ var _Monsters = {
         "HPCurve": 2,
         "Name": "Arithmetic Enhancer Mek - Pneuma"
     },
-    "40653": {
-        "_id": 40653,
-        "Icon": [
-            "UI_MonsterIcon_MachinaIustitia_Recon"
-        ],
-        "HP": 0.6,
-        "HPCurve": 7,
-        "Name": "Underwater Survey Mek - Pneuma"
-    },
     "40654": {
         "Color": "Water",
         "_id": 40654,
@@ -4890,24 +4699,6 @@ var _Monsters = {
         "HP": 1.0,
         "HPCurve": 2,
         "Name": "Geological Survey Mek - Pneuma"
-    },
-    "40655": {
-        "_id": 40655,
-        "Icon": [
-            "UI_MonsterIcon_MachinaIustitia_Nautilus"
-        ],
-        "HP": 1,
-        "HPCurve": 7,
-        "Name": "Underwater Patrol Mek - Pneuma"
-    },
-    "40656": {
-        "_id": 40656,
-        "Icon": [
-            "UI_MonsterIcon_MachinaIustitia_Frigate"
-        ],
-        "HP": 2,
-        "HPCurve": 7,
-        "Name": "Deepwater Assault Mek - Pneuma"
     },
     "40657": {
         "Color": "Wind",
@@ -4948,16 +4739,6 @@ var _Monsters = {
         "HP": 2.6,
         "HPCurve": 2,
         "Name": "Annihilation Specialist Mek - Pneuma"
-    },
-    "40661": {
-        "Color": "Water",
-        "_id": 40661,
-        "Icon": [
-            "UI_MonsterIcon_MachinaIustitia_LengthShifter"
-        ],
-        "HP": 0.7,
-        "HPCurve": 2,
-        "Name": "Area Alert Mek - Pneuma"
     },
     "40662": {
         "Color": "Fire",
@@ -5207,66 +4988,6 @@ var _Monsters = {
         "HPCurve": 2,
         "Name": "Kairagi: Fiery Might"
     },
-    "51003": {
-        "Color": "Elec",
-        "_id": 51003,
-        "Icon": [
-            "kdt"
-        ],
-        "HP": 3.0,
-        "HPCurve": 2,
-        "Name": "Masanori"
-    },
-    "51004": {
-        "Color": "Elec",
-        "_id": 51004,
-        "Icon": [
-            "kdt"
-        ],
-        "HP": 5.4,
-        "HPCurve": 2,
-        "Name": "Midnight Masanori"
-    },
-    "51101": {
-        "Color": "Rock",
-        "_id": 51101,
-        "Icon": [
-            "keq"
-        ],
-        "HP": 0.75,
-        "HPCurve": 2,
-        "Name": "Spirit of Omen: Stone Drake"
-    },
-    "51102": {
-        "Color": "Wind",
-        "_id": 51102,
-        "Icon": [
-            "keq"
-        ],
-        "HP": 0.66,
-        "HPCurve": 2,
-        "Name": "Spirit of Omen: Wind Glede"
-    },
-    "51103": {
-        "Color": "Fire",
-        "_id": 51103,
-        "Icon": [
-            "keq"
-        ],
-        "HP": 0.66,
-        "HPCurve": 2,
-        "Name": "Spirit of Omen: Pyro Scorpion"
-    },
-    "51104": {
-        "Color": "Grass",
-        "_id": 51104,
-        "Icon": [
-            "keq"
-        ],
-        "HP": 0.75,
-        "HPCurve": 2,
-        "Name": "Spirit of Omen: Dendro Spirit-Serpent"
-    },
     "52101": {
         "_id": 52101,
         "Icon": [
@@ -5412,26 +5133,6 @@ var _Monsters = {
         "HPCurve": 1,
         "Name": "Electro Whopperflower"
     },
-    "60201": {
-        "Color": "Ice",
-        "_id": 60201,
-        "Icon": [
-            "cr"
-        ],
-        "HP": 7.0,
-        "HPCurve": 1,
-        "Name": "Cryo Regisvine"
-    },
-    "60202": {
-        "Color": "Fire",
-        "_id": 60202,
-        "Icon": [
-            "pr"
-        ],
-        "HP": 7.0,
-        "HPCurve": 1,
-        "Name": "Pyro Regisvine"
-    },
     "60203": {
         "Color": "Elec",
         "_id": 60203,
@@ -5532,16 +5233,6 @@ var _Monsters = {
         "HPCurve": 2,
         "Name": "Ruler of the Chizhang Mountains: Tianyu"
     },
-    "60501": {
-        "_id": 60501,
-        "Icon": [
-            "pg"
-        ],
-        "HP": 30.0,
-        "HPCurve": 1,
-        "UseCustomColorName": true,
-        "Name": "Hydro Primo Geovishap"
-    },
     "60502": {
         "_id": 60502,
         "Icon": [
@@ -5561,16 +5252,6 @@ var _Monsters = {
         "HPCurve": 1,
         "UseCustomColorName": true,
         "Name": "Cryo Primo Geovishap"
-    },
-    "60504": {
-        "_id": 60504,
-        "Icon": [
-            "pg"
-        ],
-        "HP": 30.0,
-        "HPCurve": 1,
-        "UseCustomColorName": true,
-        "Name": "Electro Primo Geovishap"
     },
     "60506": {
         "Color": "Water",
@@ -5631,26 +5312,6 @@ var _Monsters = {
         "HP": 2.0,
         "HPCurve": 2,
         "Name": "Bolteater Bathysmal Vishap Hatchling"
-    },
-    "60512": {
-        "Color": "Water",
-        "_id": 60512,
-        "Icon": [
-            "pbv"
-        ],
-        "HP": 27,
-        "HPCurve": 2,
-        "Name": "Cinius"
-    },
-    "60513": {
-        "Color": "Water",
-        "_id": 60513,
-        "Icon": [
-            "pbv"
-        ],
-        "HP": 5.4,
-        "HPCurve": 2,
-        "Name": "Cinius"
     },
     "60601": {
         "Color": "Elec",
@@ -5892,103 +5553,6 @@ var _Monsters = {
         "HPCurve": 2,
         "Name": "Setekh Wenut"
     },
-    "61401": {
-        "Color": "Rock",
-        "_id": 61401,
-        "Icon": [
-            "moxiang1"
-        ],
-        "HP": 8.0,
-        "HPCurve": 2,
-        "Name": "Legatus Golem"
-    },
-    "61402": {
-        "Color": "Rock",
-        "_id": 61402,
-        "Icon": [
-            "moxiang2"
-        ],
-        "HP": 2.0,
-        "HPCurve": 2,
-        "Name": "Praetorian Golem"
-    },
-    "61510": {
-        "Color": "Water",
-        "_id": 61510,
-        "Icon": [
-            "UI_MonsterIcon_MantaRay_Larva_01",
-            "UI_MonsterIcon_MantaRay_Larva_02"
-        ],
-        "HP": 1.0,
-        "HPCurve": 7,
-        "Name": "Hunter's Ray"
-    },
-    "61520": {
-        "Color": "Water",
-        "_id": 61520,
-        "Icon": [
-            "UI_MonsterIcon_HermitCrab_Larva_01",
-            "UI_MonsterIcon_HermitCrab_Larva_02"
-        ],
-        "HP": 0.39,
-        "HPCurve": 2,
-        "Name": "Armored Crab"
-    },
-    "61530": {
-        "Color": "Water",
-        "_id": 61530,
-        "Icon": [
-            "UI_MonsterIcon_Seal_Larva_01"
-        ],
-        "HP": 0.65,
-        "HPCurve": 2,
-        "Name": "Blubberbeast"
-    },
-    "61540": {
-        "Color": "Water",
-        "_id": 61540,
-        "Icon": [
-            "UI_MonsterIcon_JellyFish_Larva_01",
-            "UI_MonsterIcon_JellyFish_Larva_02"
-        ],
-        "HP": 1.0,
-        "HPCurve": 7,
-        "Name": "Hat Jellyfish"
-    },
-    "61550": {
-        "Color": "Water",
-        "_id": 61550,
-        "Icon": [
-            "UI_MonsterIcon_SeaHorse_Larva_01",
-            "UI_MonsterIcon_SeaHorse_Larva_02",
-            "UI_MonsterIcon_SeaHorse_Larva_03"
-        ],
-        "HP": 0.6,
-        "HPCurve": 7,
-        "Name": "Bubbly Seahorse"
-    },
-    "61560": {
-        "Color": "Water",
-        "_id": 61560,
-        "Icon": [
-            "UI_MonsterIcon_Octopus_Larva_01",
-            "UI_MonsterIcon_Octopus_Larva_02"
-        ],
-        "HP": 0.6,
-        "HPCurve": 7,
-        "Name": "Ball Octopus"
-    },
-    "61570": {
-        "Color": "Water",
-        "_id": 61570,
-        "Icon": [
-            "UI_MonsterIcon_Aplysia_Larva_01",
-            "UI_MonsterIcon_Aplysia_Larva_02"
-        ],
-        "HP": 0.6,
-        "HPCurve": 7,
-        "Name": "Angelic Sea Hare"
-    },
     "61601": {
         "Color": "Fire",
         "_id": 61601,
@@ -6018,98 +5582,6 @@ var _Monsters = {
         "HP": 1.3,
         "HPCurve": 2,
         "Name": "Bubbler Seahorse"
-    },
-    "61611": {
-        "Color": "Water",
-        "_id": 61611,
-        "Icon": [
-            "lgamc"
-        ],
-        "HP": 54,
-        "HPCurve": 7,
-        "Name": "Ocean Circuit Judge"
-    },
-    "61612": {
-        "Color": "Water",
-        "_id": 61612,
-        "Icon": [
-            "lghtr"
-        ],
-        "HP": 50,
-        "HPCurve": 7,
-        "Name": "Swords of the Gorge"
-    },
-    "61613": {
-        "Color": "Water",
-        "_id": 61613,
-        "Icon": [
-            "lgpfb"
-        ],
-        "HP": 12,
-        "HPCurve": 7,
-        "Name": "Dobharcu, Lord of the Hidden"
-    },
-    "61621": {
-        "Color": "Water",
-        "_id": 61621,
-        "Icon": [
-            "lgamc"
-        ],
-        "HP": 54,
-        "HPCurve": 7,
-        "Name": "Iron Viscount"
-    },
-    "61622": {
-        "Color": "Water",
-        "_id": 61622,
-        "Icon": [
-            "lghtr"
-        ],
-        "HP": 50,
-        "HPCurve": 7,
-        "Name": "The Fairy Knight Twins"
-    },
-    "61623": {
-        "Color": "Water",
-        "_id": 61623,
-        "Icon": [
-            "lgpfb"
-        ],
-        "HP": 12,
-        "HPCurve": 7,
-        "Name": "Fading Veteran"
-    },
-    "61624": {
-        "Color": "Ice",
-        "_id": 61624,
-        "Icon": [
-            "UI_MonsterIcon_Aplysia_Mature"
-        ],
-        "HP": 54,
-        "HPCurve": 7,
-        "Name": "Luachra the Brilliant"
-    },
-    "61625": {
-        "Color": "Water",
-        "_id": 61625,
-        "Icon": [
-            "UI_MonsterIcon_JellyFish_Larva_01",
-            "UI_MonsterIcon_JellyFish_Larva_02"
-        ],
-        "HP": 54,
-        "HPCurve": 7,
-        "Name": "Chassanion"
-    },
-    "61635": {
-        "Color": "Water",
-        "_id": 61635,
-        "Icon": [
-            "UI_MonsterIcon_JellyFish_Larva_01",
-            "UI_MonsterIcon_JellyFish_Larva_02"
-        ],
-        "HP": 54,
-        "HPCurve": 7,
-        "Name": "Mageblade Corrouge"
     },
     "61701": {
         "Color": "Fire",
@@ -6158,530 +5630,6 @@ var _Monsters = {
         "HP": 11.0,
         "HPCurve": 1,
         "Name": "The Great Snowboar King"
-    },
-    "80209": {
-        "_id": 80209,
-        "Icon": [
-            "cb"
-        ],
-        "HP": 30.0,
-        "HPCurve": 2,
-        "Name": "Hat Blade Pup"
-    },
-    "80221": {
-        "_id": 80221,
-        "Icon": [
-            "UI_AnimalIcon_Goat_01"
-        ],
-        "HP": 0.8,
-        "HPCurve": 1,
-        "Name": "Fluff-Fleece Sheep"
-    },
-    "80601": {
-        "_id": 80601,
-        "Icon": [
-            "anicr"
-        ],
-        "HP": 0.8,
-        "HPCurve": 1,
-        "Name": "Spinocrocodile"
-    },
-    "80602": {
-        "_id": 80602,
-        "Icon": [
-            "anirt"
-        ],
-        "HP": 0.8,
-        "HPCurve": 1,
-        "Name": "Rishboland Tiger"
-    },
-    "80603": {
-        "_id": 80603,
-        "Icon": [
-            "anirv"
-        ],
-        "HP": 0.6,
-        "HPCurve": 1,
-        "Name": "Red Vulture"
-    },
-    "80604": {
-        "_id": 80604,
-        "Icon": [
-            "anisc"
-        ],
-        "HP": 0.8,
-        "HPCurve": 1,
-        "Name": "Scorpion"
-    },
-    "806051": {
-        "_id": 806051,
-        "Icon": [
-            "anisb"
-        ],
-        "HP": 0.2,
-        "HPCurve": 1,
-        "Name": "Small Sumpter Beast"
-    },
-    "806052": {
-        "_id": 806052,
-        "Icon": [
-            "anisb"
-        ],
-        "HP": 0.6,
-        "HPCurve": 1,
-        "Name": "Medium Sumpter Beast"
-    },
-    "806053": {
-        "_id": 806053,
-        "Icon": [
-            "anisb"
-        ],
-        "HP": 1.0,
-        "HPCurve": 1,
-        "Name": "Large Sumpter Beast"
-    },
-    "806061": {
-        "_id": 806061,
-        "Icon": [
-            "anisb"
-        ],
-        "HP": 0.8,
-        "HPCurve": 1,
-        "Name": "Small Sumpter Beast with Package"
-    },
-    "806062": {
-        "_id": 806062,
-        "Icon": [
-            "anisb"
-        ],
-        "HP": 1.2,
-        "HPCurve": 1,
-        "Name": "Medium Sumpter Beast with Package"
-    },
-    "806063": {
-        "_id": 806063,
-        "Icon": [
-            "anisb"
-        ],
-        "HP": 1.6,
-        "HPCurve": 1,
-        "Name": "Large Sumpter Beast with Package"
-    },
-    "80615": {
-        "_id": 80615,
-        "Icon": [
-            "anifs"
-        ],
-        "HP": 0.6,
-        "HPCurve": 1,
-        "Name": "Flying Serpent"
-    },
-    "90101": {
-        "Color": "Wind",
-        "_id": 90101,
-        "Icon": [
-            "dv"
-        ],
-        "HP": 9.0,
-        "HPCurve": 1,
-        "Name": "Stormterror Dvalin"
-    },
-    "90201": {
-        "_id": 90201,
-        "Icon": [
-            "and"
-        ],
-        "HP": 18.0,
-        "HPCurve": 1,
-        "Name": "Andrius"
-    },
-    "90301": {
-        "Color": "Water",
-        "_id": 90301,
-        "Icon": [
-            "chi1"
-        ],
-        "HP": 6.0,
-        "HPCurve": 1,
-        "Name": "Childe P1"
-    },
-    "90302": {
-        "Color": "Elec",
-        "_id": 90302,
-        "Icon": [
-            "chi2"
-        ],
-        "HP": 6.0,
-        "HPCurve": 1,
-        "Name": "Childe P2"
-    },
-    "90303": {
-        "_id": 90303,
-        "Icon": [
-            "chi3"
-        ],
-        "HP": 10.0,
-        "HPCurve": 1,
-        "Name": "Childe P3"
-    },
-    "90401": {
-        "Color": "Rock",
-        "_id": 90401,
-        "Icon": [
-            "azh"
-        ],
-        "HP": 36.0,
-        "HPCurve": 1,
-        "Name": "Azhdaha"
-    },
-    "90501": {
-        "Color": "Ice",
-        "_id": 90501,
-        "Icon": [
-            "las2"
-        ],
-        "HP": 5.0,
-        "HPCurve": 2,
-        "Name": "La Signora P1"
-    },
-    "90502": {
-        "Color": "Fire",
-        "_id": 90502,
-        "Icon": [
-            "las2"
-        ],
-        "HP": 10.0,
-        "HPCurve": 2,
-        "Name": "Crimson Witch of Embers"
-    },
-    "90602": {
-        "Color": "Elec",
-        "_id": 90602,
-        "Icon": [
-            "mag"
-        ],
-        "HP": 20.0,
-        "HPCurve": 2,
-        "Name": "Magatsu Mitake Narukami no Mikoto"
-    },
-    "90701": {
-        "_id": 90701,
-        "Icon": [
-            "nad"
-        ],
-        "HP": 10.0,
-        "HPCurve": 2,
-        "Name": "Shouki no Kami P1"
-    },
-    "90702": {
-        "_id": 90702,
-        "Icon": [
-            "nad"
-        ],
-        "HP": 9.0,
-        "HPCurve": 2,
-        "Name": "Shouki no Kami P2"
-    },
-    "90800": {
-        "Color": "Grass",
-        "_id": 90800,
-        "Icon": [
-            "ap"
-        ],
-        "HP": 8.0,
-        "HPCurve": 2,
-        "Name": "Warden of Oasis Prime"
-    },
-    "90801": {
-        "Color": "Grass",
-        "_id": 90801,
-        "Icon": [
-            "ap"
-        ],
-        "HP": 9.0,
-        "HPCurve": 2,
-        "Name": "Warden of the Last Oasis"
-    },
-    "90802": {
-        "Color": "Grass",
-        "_id": 90802,
-        "Icon": [
-            "ap"
-        ],
-        "HP": 0.8,
-        "HPCurve": 2,
-        "Name": "Preliminary Proliferating Organism"
-    },
-    "90803": {
-        "Color": "Grass",
-        "_id": 90803,
-        "Icon": [
-            "ap"
-        ],
-        "HP": 1.2,
-        "HPCurve": 2,
-        "Name": "Predatory Proliferating Organism"
-    },
-    "90804": {
-        "Color": "Grass",
-        "_id": 90804,
-        "Icon": [
-            "ap"
-        ],
-        "HP": 1.6,
-        "HPCurve": 2,
-        "Name": "Protective Proliferating Organism"
-    },
-    "90805": {
-        "Color": "Grass",
-        "_id": 90805,
-        "Icon": [
-            "ap"
-        ],
-        "HP": 1.6,
-        "HPCurve": 2,
-        "Name": "Provender Proliferating Organism"
-    },
-    "90806": {
-        "Color": "Grass",
-        "_id": 90806,
-        "Icon": [
-            "ap"
-        ],
-        "HP": 1.0,
-        "HPCurve": 2,
-        "Name": "Pernicious Proliferating Organism"
-    },
-    "90807": {
-        "Color": "Grass",
-        "_id": 90807,
-        "Icon": [
-            "ap"
-        ],
-        "HP": 1.2,
-        "HPCurve": 2,
-        "Name": "Perch Proliferating Organism"
-    },
-    "90901": {
-        "Color": "Water",
-        "_id": 90901,
-        "Icon": [
-            "UI_MonsterIcon_Ptahur_Devourer"
-        ],
-        "HP": 20.0,
-        "HPCurve": 2,
-        "Name": "All-Devouring Narwhal"
-    },
-    "90902": {
-        "Color": "Elec",
-        "_id": 90902,
-        "Icon": [
-            "UI_MonsterIcon_Ptahur_Devourer"
-        ],
-        "HP": 12.0,
-        "HPCurve": 2,
-        "Name": "All-Devouring Narwhal - Phantom"
-    },
-    "90903": {
-        "Color": "Water",
-        "_id": 90903,
-        "Icon": [
-            "UI_MonsterIcon_Ptahur_Devourer"
-        ],
-        "HP": 10,
-        "HPCurve": 2,
-        "Name": "Eye of the Maelstrom"
-    },
-    "91001": {
-        "Color": "Fire",
-        "_id": 91001,
-        "Icon": [
-            "laopu"
-        ],
-        "HP": 24,
-        "HPCurve": 2,
-        "Name": "The Knave: Phase 1"
-    },
-    "91002": {
-        "Color": "Fire",
-        "_id": 91002,
-        "Icon": [
-            "laopu"
-        ],
-        "HP": 13.5,
-        "HPCurve": 2,
-        "Name": "The Knave: Phase 2"
-    },
-    "70350450": {
-        "_id": 70350450,
-        "Icon": [
-            "UI_UGCIcon_MonsterTarget_01"
-        ],
-        "HP": 90.0,
-        "HPCurve": 3,
-        "Name": "Domain Monolith"
-    },
-    "3700701": {
-        "Color": "Elec",
-        "_id": 3700701,
-        "Icon": [
-            "tm"
-        ],
-        "HP": 9.0,
-        "HPCurve": 2,
-        "Name": "Crackling Thunder Manifestation"
-    },
-    "3740303": {
-        "_id": 3740303,
-        "Icon": [
-            "abd"
-        ],
-        "HP": 7.5,
-        "HPCurve": 2,
-        "Name": "Aeonblight Drake (Heavy Assault Pack)"
-    },
-    "3760507": {
-        "Color": "Ice",
-        "_id": 3760507,
-        "Icon": [
-            "cd"
-        ],
-        "HP": 185.185,
-        "HPCurve": 20,
-        "Name": "Frostshrieker Bathysmal Vishap"
-    },
-    "3760508": {
-        "Color": "Elec",
-        "_id": 3760508,
-        "Icon": [
-            "cd"
-        ],
-        "HP": 185.185,
-        "HPCurve": 20,
-        "Name": "Blitzroarer Bathysmal Vishap"
-    },
-    "3700000": {
-        "_id": 3700000,
-        "Icon": [
-            "keq"
-        ],
-        "HP": 0.0,
-        "HPCurve": 2,
-        "Name": "Feast of the Solemn Departed"
-    },
-    "30050701": {
-        "Color": "Water",
-        "_id": 30050701,
-        "Icon": [
-            "hm"
-        ],
-        "HP": 180,
-        "HPCurve": 3,
-        "Name": "Friendly Hydro Mimic Squirrel"
-    },
-    "35210101": {
-        "_id": 35210101,
-        "Icon": [
-            "hm"
-        ],
-        "HP": 180,
-        "HPCurve": 3,
-        "Name": "Rana"
-    },
-    "35210201": {
-        "_id": 35210201,
-        "Icon": [
-            "emcr"
-        ],
-        "HP": 1,
-        "HPCurve": 1,
-        "Name": "Idrisi"
-    },
-    "35210402": {
-        "_id": 35210402,
-        "Icon": [
-            "emlb"
-        ],
-        "HP": 1,
-        "HPCurve": 1,
-        "Name": "Tikriti"
-    },
-    "35210502": {
-        "_id": 35210502,
-        "Icon": [
-            "emsd"
-        ],
-        "HP": 1,
-        "HPCurve": 1,
-        "Name": "Bashar"
-    },
-    "35210202": {
-        "_id": 35210202,
-        "Icon": [
-            "emcr"
-        ],
-        "HP": 0.6,
-        "HPCurve": 2,
-        "Name": "Badawi"
-    },
-    "35310101": {
-        "Color": "Water",
-        "_id": 35310101,
-        "Icon": [
-            "emdc"
-        ],
-        "HP": 360,
-        "HPCurve": 3,
-        "Name": "Jeht"
-    },
-    "35310301": {
-        "Color": "Elec",
-        "_id": 35310301,
-        "Icon": [
-            "emdt"
-        ],
-        "HP": 360,
-        "HPCurve": 3,
-        "Name": "Jebrael"
-    },
-    "35410101": {
-        "Color": "Rock",
-        "_id": 35410101,
-        "Icon": [
-            "emse"
-        ],
-        "HP": 360,
-        "HPCurve": 3,
-        "Name": "Azariq"
-    },
-    "35410201": {
-        "Color": "Wind",
-        "_id": 35410201,
-        "Icon": [
-            "emgh"
-        ],
-        "HP": 360,
-        "HPCurve": 3,
-        "Name": "Tadhla"
-    },
-    "42": {
-        "Color": "Elec",
-        "_id": 42,
-        "Icon": [
-            "keq"
-        ],
-        "HP": 42,
-        "HPCurve": 1,
-        "Name": "Keqing"
-    },
-    "43": {
-        "_id": 43,
-        "Icon": [
-            "keq"
-        ],
-        "HP": 11.7785630153,
-        "HPCurve": 2,
-        "Name": "Mysterious Samachurl"
     },
     "4201": {
         "Color": "Fire",
@@ -6742,46 +5690,6 @@ var _Monsters = {
         "HP": 42,
         "HPCurve": 1,
         "Name": "Keqing - Looming Monolith"
-    },
-    "4660501": {
-        "Color": "Rock",
-        "_id": 4660501,
-        "Icon": [
-            "pg"
-        ],
-        "HP": 68.04,
-        "HPCurve": 2,
-        "Name": "Wintry Primo Geovishap"
-    },
-    "4660202": {
-        "Color": "Fire",
-        "_id": 4660202,
-        "Icon": [
-            "pr"
-        ],
-        "HP": 27,
-        "HPCurve": 2,
-        "Name": "Sky-Searing Pyro Regisvine"
-    },
-    "4661101": {
-        "Color": "Grass",
-        "_id": 4661101,
-        "Icon": [
-            "jpt"
-        ],
-        "HP": 43.2,
-        "HPCurve": 2,
-        "Name": "Metastable Jadeplume Terrorshroom"
-    },
-    "4661801": {
-        "Color": "Elec",
-        "_id": 4661801,
-        "Icon": [
-            "UI_MonsterIcon_SeaHorse_Primo_Electric"
-        ],
-        "HP": 36,
-        "HPCurve": 2,
-        "Name": "Enraged Millennial Pearl Seahorse"
     }
 }
 
