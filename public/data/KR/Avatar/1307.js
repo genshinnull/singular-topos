@@ -7,7 +7,7 @@ var _avatarskill_ = {
             "MaxLevel": 9,
             "Type": "Basic ATK",
             "Tag": "Single Target",
-            "Desc": "Deals Wind DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Black Swan's ATK to a single target enemy, with a <color style='color:#f29e38;'><b>#2[p]</b></color> <u>base chance</u> of inflicting 1 stack of <u>Arcana</u> on the attacked enemy target. And if the hit target currently has Wind Shear, Bleed, Burn, or Shock applied to them, each respectively has a <color style='color:#f29e38;'><b>#3[p]</b></color> <u>base chance</u> of inflicting 1 extra stack of <u>Arcana</u> onto the enemy.",
+            "Desc": "Deals Wind DMG equal to @<b>#1[p]</b># of Black Swan's ATK to a single target enemy, with a @<b>#2[p]</b># <u>base chance</u> of inflicting 1 stack of <u>Arcana</u> on the attacked enemy target. And if the hit target currently has Wind Shear, Bleed, Burn, or Shock applied to them, each respectively has a @<b>#3[p]</b># <u>base chance</u> of inflicting 1 extra stack of <u>Arcana</u> onto the enemy.",
             "Params": [
                 [
                     0.3,
@@ -135,7 +135,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Skill",
             "Tag": "Blast",
-            "Desc": "Deals Wind DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Black Swan's ATK to a single target enemy and any adjacent targets. At the same time, there is a <b>#2[p]</b> <u>base chance</u> of inflicting 1 stack of <u>Arcana</u> on the target enemy and the adjacent targets. And there is a <b>#3[p]</b> <u>base chance</u> of reducing the DEF of the target enemy and the adjacent targets by <color style='color:#f29e38;'><b>#4[p]</b></color>, lasting for <b>#5[f]</b> turn(s).",
+            "Desc": "Deals Wind DMG equal to @<b>#1[p]</b># of Black Swan's ATK to a single target enemy and any adjacent targets. At the same time, there is a <b>#2[p]</b> <u>base chance</u> of inflicting 1 stack of <u>Arcana</u> on the target enemy and the adjacent targets. And there is a <b>#3[p]</b> <u>base chance</u> of reducing the DEF of the target enemy and the adjacent targets by @<b>#4[p]</b>#, lasting for <b>#5[f]</b> turn(s).",
             "Params": [
                 [
                     0.45,
@@ -383,7 +383,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Ultimate",
             "Tag": "AoE",
-            "Desc": "Inflicts Epiphany on all enemies for <b>#2[f]</b> turn(s).<br>Enemies affected by Epiphany take <color style='color:#f29e38;'><b>#3[p]</b></color> more DMG in their turn, and their <u>Sacrament</u> effect is regarded as Wind Shear, Bleed, Burn, and Shock effects. In addition, when their <u>Sacrament</u> effect is triggered at the beginning of the next turn, the <u>Sacrament</u> stacks are not reset. The stack non-reset effect can be triggered up to <b>#4[f]</b> time(s) in Epiphany's duration, and its charges are replenished when Epiphany is applied again.<br>Deals Wind DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Black Swan's ATK to all enemies.",
+            "Desc": "Inflicts Epiphany on all enemies for <b>#2[f]</b> turn(s).<br>Enemies affected by Epiphany take @<b>#3[p]</b># more DMG in their turn, and their <u>Sacrament</u> effect is regarded as Wind Shear, Bleed, Burn, and Shock effects. In addition, when their <u>Sacrament</u> effect is triggered at the beginning of the next turn, the <u>Sacrament</u> stacks are not reset. The stack non-reset effect can be triggered up to <b>#4[f]</b> time(s) in Epiphany's duration, and its charges are replenished when Epiphany is applied again.<br>Deals Wind DMG equal to @<b>#1[p]</b># of Black Swan's ATK to all enemies.",
             "Params": [
                 [
                     0.72,
@@ -603,7 +603,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Talent",
             "Tag": "Impair",
-            "Desc": "Every time an enemy target receives DoT at the start of each turn, there is a <color style='color:#f29e38;'><b>#2[p]</b></color> <u>base chance</u> for it to be inflicted with <u>Arcana</u>.<br>While afflicted with <u>Arcana</u>, enemy targets receive Wind DoT equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Black Swan's ATK at the start of each turn. Each stack of <u>Arcana</u> increases this DoT DMG multiplier by <color style='color:#f29e38;'><b>#3[p]</b></color>. Then <u>Arcana</u> resets to 1 stack. <u>Arcana</u> can stack up to <b>#8[f]</b> times.<br>Only when <u>Arcana</u> causes DMG at the start of an enemy target's turn, Black Swan triggers additional effects based on the number of <u>Arcana</u> stacks inflicted on the target:<br>When there are <b>#4[f]</b> or more <u>Arcana</u> stacks, deals Wind DoT equal to <color style='color:#f29e38;'><b>#5[p]</b></color> of Black Swan's ATK to adjacent targets, with a <color style='color:#f29e38;'><b>#2[p]</b></color> <u>base chance</u> of inflicting 1 stack of <u>Arcana</u> on adjacent targets.<br>When there are <b>#6[f]</b> or more <u>Arcana</u> stacks, enables the current DoT dealt this time to ignore <b>#7[p]</b> of the target's and adjacent targets' DEF.",
+            "Desc": "Every time an enemy target receives DoT at the start of each turn, there is a @<b>#2[p]</b># <u>base chance</u> for it to be inflicted with <u>Arcana</u>.<br>While afflicted with <u>Arcana</u>, enemy targets receive Wind DoT equal to @<b>#1[p]</b># of Black Swan's ATK at the start of each turn. Each stack of <u>Arcana</u> increases this DoT DMG multiplier by @<b>#3[p]</b>#. Then <u>Arcana</u> resets to 1 stack. <u>Arcana</u> can stack up to <b>#8[f]</b> times.<br>Only when <u>Arcana</u> causes DMG at the start of an enemy target's turn, Black Swan triggers additional effects based on the number of <u>Arcana</u> stacks inflicted on the target:<br>When there are <b>#4[f]</b> or more <u>Arcana</u> stacks, deals Wind DoT equal to @<b>#5[p]</b># of Black Swan's ATK to adjacent targets, with a @<b>#2[p]</b># <u>base chance</u> of inflicting 1 stack of <u>Arcana</u> on adjacent targets.<br>When there are <b>#6[f]</b> or more <u>Arcana</u> stacks, enables the current DoT dealt this time to ignore <b>#7[p]</b> of the target's and adjacent targets' DEF.",
             "Params": [
                 [
                     0.96,

@@ -7,7 +7,7 @@ var _avatarskill_ = {
             "MaxLevel": 9,
             "Type": "Basic ATK",
             "Tag": "Single Target",
-            "Desc": "Deals Fire DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Gallagher's ATK to a single enemy.",
+            "Desc": "Deals Fire DMG equal to @<b>#1[p]</b># of Gallagher's ATK to a single enemy.",
             "Params": [
                 [
                     0.5
@@ -52,7 +52,7 @@ var _avatarskill_ = {
             "MaxLevel": 9,
             "Type": "Basic ATK",
             "Tag": "Single Target",
-            "Desc": "Deals Fire DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Gallagher's ATK to a single enemy.",
+            "Desc": "Deals Fire DMG equal to @<b>#1[p]</b># of Gallagher's ATK to a single enemy.",
             "Params": [
                 [
                     0.5
@@ -97,7 +97,7 @@ var _avatarskill_ = {
             "MaxLevel": 9,
             "Type": "Basic ATK",
             "Tag": "Single Target",
-            "Desc": "Deals Fire DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Gallagher's ATK to a single enemy.",
+            "Desc": "Deals Fire DMG equal to @<b>#1[p]</b># of Gallagher's ATK to a single enemy.",
             "Params": [
                 [
                     0.5
@@ -142,7 +142,7 @@ var _avatarskill_ = {
             "MaxLevel": 9,
             "Type": "Basic ATK",
             "Tag": "Single Target",
-            "Desc": "Deals Fire DMG equal to <color style='color:#f29e38;'> <b>104201.0%</b> </color> of Gallagher's ATK to a single target enemy.",
+            "Desc": "Deals Fire DMG equal to @ <b>104201.0%</b> # of Gallagher's ATK to a single target enemy.",
             "Params": [
                 [
                     0.5
@@ -189,7 +189,7 @@ var _avatarskill_ = {
             "MaxLevel": 9,
             "Type": "Basic ATK",
             "Tag": "Single Target",
-            "Desc": "Deals Fire DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Gallagher's ATK to a single enemy and reduces the target's ATK by <color style='color:#f29e38;'><b>#2[p]</b></color>, lasting for <b>#3[f]</b> turn(s).",
+            "Desc": "Deals Fire DMG equal to @<b>#1[p]</b># of Gallagher's ATK to a single enemy and reduces the target's ATK by @<b>#2[p]</b>#, lasting for <b>#3[f]</b> turn(s).",
             "Params": [
                 [
                     1.25,
@@ -252,7 +252,7 @@ var _avatarskill_ = {
             "MaxLevel": 9,
             "Type": "Basic ATK",
             "Tag": "Single Target",
-            "Desc": "Deals Fire DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Gallagher's ATK to a single enemy and reduces the target's ATK by <color style='color:#f29e38;'><b>#2[p]</b></color>, lasting for <b>#3[f]</b> turn(s).",
+            "Desc": "Deals Fire DMG equal to @<b>#1[p]</b># of Gallagher's ATK to a single enemy and reduces the target's ATK by @<b>#2[p]</b>#, lasting for <b>#3[f]</b> turn(s).",
             "Params": [
                 [
                     1.25,
@@ -315,7 +315,7 @@ var _avatarskill_ = {
             "MaxLevel": 9,
             "Type": "Basic ATK",
             "Tag": "Single Target",
-            "Desc": "Deals Fire DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Gallagher's ATK to a single enemy and reduces the target's ATK by <color style='color:#f29e38;'><b>#2[p]</b></color>, lasting for <b>#3[f]</b> turn(s).",
+            "Desc": "Deals Fire DMG equal to @<b>#1[p]</b># of Gallagher's ATK to a single enemy and reduces the target's ATK by @<b>#2[p]</b>#, lasting for <b>#3[f]</b> turn(s).",
             "Params": [
                 [
                     1.25,
@@ -378,7 +378,7 @@ var _avatarskill_ = {
             "MaxLevel": 9,
             "Type": "Basic ATK",
             "Tag": "Single Target",
-            "Desc": "Deals Fire DMG equal to <color style='color:#f29e38;'> <b>104201.0%</b> </color> of Gallagher's ATK to a single target enemy. And reduces the target's ATK by <color style='color:#f29e38;'> <b>104202.0%</b> </color>, lasting for  <b>1042.03</b>  turn(s).",
+            "Desc": "Deals Fire DMG equal to @ <b>104201.0%</b> # of Gallagher's ATK to a single target enemy. And reduces the target's ATK by @ <b>104202.0%</b> #, lasting for  <b>1042.03</b>  turn(s).",
             "Params": [
                 [
                     1.25,
@@ -443,7 +443,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Skill",
             "Tag": "Restore",
-            "Desc": "Immediately heals one ally for <color style='color:#f29e38;'><b>#1[f]</b></color> HP.",
+            "Desc": "Immediately heals one ally for @<b>#1[f]</b># HP.",
             "Params": [
                 [
                     200.0
@@ -506,7 +506,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Skill",
             "Tag": "Restore",
-            "Desc": "Immediately heals one ally for <color style='color:#f29e38;'><b>#1[f]</b></color> HP.",
+            "Desc": "Immediately heals one ally for @<b>#1[f]</b># HP.",
             "Params": [
                 [
                     200.0
@@ -569,7 +569,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Skill",
             "Tag": "Restore",
-            "Desc": "Immediately heals one ally for <color style='color:#f29e38;'><b>#1[f]</b></color> HP.",
+            "Desc": "Immediately heals one ally for @<b>#1[f]</b># HP.",
             "Params": [
                 [
                     200.0
@@ -632,7 +632,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Skill",
             "Tag": "Restore",
-            "Desc": "Immediately heals a target ally for <color style='color:#f29e38;'> <b>1042.01</b> </color> HP.",
+            "Desc": "Immediately heals a target ally for @ <b>1042.01</b> # HP.",
             "Params": [
                 [
                     200.0
@@ -697,7 +697,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Ultimate",
             "Tag": "AoE",
-            "Desc": "Inflicts Besotted on all enemies, lasting for <b>#2[f]</b> turn(s). At the same time, deals Fire DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Gallagher's ATK to all enemies, and enhances the next Basic ATK to Nectar Blitz.",
+            "Desc": "Inflicts Besotted on all enemies, lasting for <b>#2[f]</b> turn(s). At the same time, deals Fire DMG equal to @<b>#1[p]</b># of Gallagher's ATK to all enemies, and enhances the next Basic ATK to Nectar Blitz.",
             "Params": [
                 [
                     0.75,
@@ -776,7 +776,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Ultimate",
             "Tag": "AoE",
-            "Desc": "Inflicts Besotted on all enemies, lasting for <b>#2[f]</b> turn(s). At the same time, deals Fire DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Gallagher's ATK to all enemies, and enhances the next Basic ATK to Nectar Blitz.",
+            "Desc": "Inflicts Besotted on all enemies, lasting for <b>#2[f]</b> turn(s). At the same time, deals Fire DMG equal to @<b>#1[p]</b># of Gallagher's ATK to all enemies, and enhances the next Basic ATK to Nectar Blitz.",
             "Params": [
                 [
                     0.75,
@@ -855,7 +855,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Ultimate",
             "Tag": "AoE",
-            "Desc": "Inflicts Besotted on all enemies, lasting for <b>#2[f]</b> turn(s). At the same time, deals Fire DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Gallagher's ATK to all enemies, and enhances the next Basic ATK to Nectar Blitz.",
+            "Desc": "Inflicts Besotted on all enemies, lasting for <b>#2[f]</b> turn(s). At the same time, deals Fire DMG equal to @<b>#1[p]</b># of Gallagher's ATK to all enemies, and enhances the next Basic ATK to Nectar Blitz.",
             "Params": [
                 [
                     0.75,
@@ -934,7 +934,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Ultimate",
             "Tag": "AoE",
-            "Desc": "Inflicts Besotted on all enemies, lasting for  <b>1042.02</b>  turn(s). At the same time, deals Fire DMG equal to <color style='color:#f29e38;'> <b>104201.0%</b> </color> of Gallagher's ATK to all enemies, and enhances the next Basic ATK to Nectar Blitz.",
+            "Desc": "Inflicts Besotted on all enemies, lasting for  <b>1042.02</b>  turn(s). At the same time, deals Fire DMG equal to @ <b>104201.0%</b> # of Gallagher's ATK to all enemies, and enhances the next Basic ATK to Nectar Blitz.",
             "Params": [
                 [
                     0.75,
@@ -1015,7 +1015,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Talent",
             "Tag": "Restore",
-            "Desc": "The Besotted state increases the Break DMG that targets receive by <color style='color:#f29e38;'><b>#1[p]</b></color>. Every time a Besotted target is attacked by an ally, the attacker heals <color style='color:#f29e38;'><b>#2[f]</b></color> HP.",
+            "Desc": "The Besotted state increases the Break DMG that targets receive by @<b>#1[p]</b>#. Every time a Besotted target is attacked by an ally, the attacker heals @<b>#2[f]</b># HP.",
             "Params": [
                 [
                     0.06,
@@ -1092,7 +1092,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Talent",
             "Tag": "Restore",
-            "Desc": "The Besotted state increases the Break DMG that targets receive by <color style='color:#f29e38;'><b>#1[p]</b></color>. Every time a Besotted target is attacked by an ally, the attacker heals <color style='color:#f29e38;'><b>#2[f]</b></color> HP.",
+            "Desc": "The Besotted state increases the Break DMG that targets receive by @<b>#1[p]</b>#. Every time a Besotted target is attacked by an ally, the attacker heals @<b>#2[f]</b># HP.",
             "Params": [
                 [
                     0.06,
@@ -1169,7 +1169,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Talent",
             "Tag": "Restore",
-            "Desc": "The Besotted state increases the Break DMG that targets receive by <color style='color:#f29e38;'><b>#1[p]</b></color>. Every time a Besotted target is attacked by an ally, the attacker heals <color style='color:#f29e38;'><b>#2[f]</b></color> HP.",
+            "Desc": "The Besotted state increases the Break DMG that targets receive by @<b>#1[p]</b>#. Every time a Besotted target is attacked by an ally, the attacker heals @<b>#2[f]</b># HP.",
             "Params": [
                 [
                     0.06,
@@ -1246,7 +1246,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Talent",
             "Tag": "Restore",
-            "Desc": "The Besotted state increases the Break DMG that targets receive by <color style='color:#f29e38;'> <b>104201.0%</b> </color>. Every time a Besotted target is attacked by an ally, the attacker's HP gets restored by <color style='color:#f29e38;'> <b>1042.02</b> </color>.",
+            "Desc": "The Besotted state increases the Break DMG that targets receive by @ <b>104201.0%</b> #. Every time a Besotted target is attacked by an ally, the attacker's HP gets restored by @ <b>1042.02</b> #.",
             "Params": [
                 [
                     0.06,

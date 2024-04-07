@@ -7,7 +7,7 @@ var _avatarskill_ = {
             "MaxLevel": 9,
             "Type": "Basic ATK",
             "Tag": "Single Target",
-            "Desc": "Deals Imaginary DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Aventurine's DEF to a single enemy.",
+            "Desc": "Deals Imaginary DMG equal to @<b>#1[p]</b># of Aventurine's DEF to a single enemy.",
             "Params": [
                 [
                     0.5
@@ -52,7 +52,7 @@ var _avatarskill_ = {
             "MaxLevel": 9,
             "Type": "Basic ATK",
             "Tag": "Single Target",
-            "Desc": "Deals Imaginary DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Aventurine's DEF to a single enemy.",
+            "Desc": "Deals Imaginary DMG equal to @<b>#1[p]</b># of Aventurine's DEF to a single enemy.",
             "Params": [
                 [
                     0.5
@@ -97,7 +97,7 @@ var _avatarskill_ = {
             "MaxLevel": 9,
             "Type": "Basic ATK",
             "Tag": "Single Target",
-            "Desc": "Deals Imaginary DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Aventurine's DEF to a single enemy.",
+            "Desc": "Deals Imaginary DMG equal to @<b>#1[p]</b># of Aventurine's DEF to a single enemy.",
             "Params": [
                 [
                     0.5
@@ -142,7 +142,7 @@ var _avatarskill_ = {
             "MaxLevel": 9,
             "Type": "Basic ATK",
             "Tag": "Single Target",
-            "Desc": "Deals Imaginary DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Aventurine's DEF to a single target enemy.",
+            "Desc": "Deals Imaginary DMG equal to @<b>#1[p]</b># of Aventurine's DEF to a single target enemy.",
             "Params": [
                 [
                     0.5
@@ -189,7 +189,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Skill",
             "Tag": "Defense",
-            "Desc": "Provides a Fortified Wager shield that blocks DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Aventurine's DEF plus <color style='color:#f29e38;'><b>#2[f]</b></color> to all allies for <b>#3[f]</b> turn(s). When gaining Fortified Wager repeatedly, the Shield effect can stack up to <color style='color:#f29e38;'><b>#4[p]</b></color> of Aventurine's current DEF plus <color style='color:#f29e38;'><b>#5[f]</b></color>.",
+            "Desc": "Provides a Fortified Wager shield that blocks DMG equal to @<b>#1[p]</b># of Aventurine's DEF plus @<b>#2[f]</b># to all allies for <b>#3[f]</b> turn(s). When gaining Fortified Wager repeatedly, the Shield effect can stack up to @<b>#4[p]</b># of Aventurine's current DEF plus @<b>#5[f]</b>#.",
             "Params": [
                 [
                     0.18,
@@ -312,7 +312,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Skill",
             "Tag": "Defense",
-            "Desc": "Provides a Fortified Wager shield that blocks DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Aventurine's DEF plus <color style='color:#f29e38;'><b>#2[f]</b></color> to all allies for <b>#3[f]</b> turn(s). When gaining Fortified Wager repeatedly, the Shield effect can stack up to <color style='color:#f29e38;'><b>#4[p]</b></color> of Aventurine's current DEF plus <color style='color:#f29e38;'><b>#5[f]</b></color>.",
+            "Desc": "Provides a Fortified Wager shield that blocks DMG equal to @<b>#1[p]</b># of Aventurine's DEF plus @<b>#2[f]</b># to all allies for <b>#3[f]</b> turn(s). When gaining Fortified Wager repeatedly, the Shield effect can stack up to @<b>#4[p]</b># of Aventurine's current DEF plus @<b>#5[f]</b>#.",
             "Params": [
                 [
                     0.18,
@@ -435,7 +435,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Skill",
             "Tag": "Defense",
-            "Desc": "Provides a Fortified Wager shield that blocks DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Aventurine's DEF plus <color style='color:#f29e38;'><b>#2[f]</b></color> to all allies for <b>#3[f]</b> turn(s). When gaining Fortified Wager repeatedly, the Shield effect can stack up to <color style='color:#f29e38;'><b>#4[p]</b></color> of the Shield provided by the current Skill plus <color style='color:#f29e38;'><b>#5[f]</b></color>.",
+            "Desc": "Provides a Fortified Wager shield that blocks DMG equal to @<b>#1[p]</b># of Aventurine's DEF plus @<b>#2[f]</b># to all allies for <b>#3[f]</b> turn(s). When gaining Fortified Wager repeatedly, the Shield effect can stack up to @<b>#4[p]</b># of the Shield provided by the current Skill plus @<b>#5[f]</b>#.",
             "Params": [
                 [
                     0.18,
@@ -543,7 +543,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Skill",
             "Tag": "Defense",
-            "Desc": "Provides all allies with a Fortified Wager shield that can block DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Aventurine's DEF plus <color style='color:#f29e38;'><b>#2[f]</b></color>, lasting for <b>#3[f]</b> turn(s). When repeatedly gaining Fortified Wager, the Shield effect can stack, up to <b>#4[p]</b> of the Shield provided by the current Skill.",
+            "Desc": "Provides all allies with a Fortified Wager shield that can block DMG equal to @<b>#1[p]</b># of Aventurine's DEF plus @<b>#2[f]</b>#, lasting for <b>#3[f]</b> turn(s). When repeatedly gaining Fortified Wager, the Shield effect can stack, up to <b>#4[p]</b> of the Shield provided by the current Skill.",
             "Params": [
                 [
                     0.16,
@@ -653,7 +653,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Ultimate",
             "Tag": "Single Target",
-            "Desc": "Randomly gains 1 to <b>#1[f]</b> points of Blind Bet and inflicts Unnerved on a single enemy, lasting for <b>#4[f]</b> turn(s). Deals Imaginary DMG equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of Aventurine's DEF to the target enemy. When an ally attacks an Unnerved enemy, the CRIT DMG dealt increases by <color style='color:#f29e38;'><b>#3[p]</b></color>.",
+            "Desc": "Randomly gains 1 to <b>#1[f]</b> points of Blind Bet and inflicts Unnerved on a single enemy, lasting for <b>#4[f]</b> turn(s). Deals Imaginary DMG equal to @<b>#2[p]</b># of Aventurine's DEF to the target enemy. When an ally attacks an Unnerved enemy, the CRIT DMG dealt increases by @<b>#3[p]</b>#.",
             "Params": [
                 [
                     7.0,
@@ -762,7 +762,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Ultimate",
             "Tag": "Single Target",
-            "Desc": "Randomly gains 1 to <b>#1[f]</b> points of Blind Bet and inflicts Unnerved on a single enemy, lasting for <b>#4[f]</b> turn(s). Deals Imaginary DMG equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of Aventurine's DEF to the target enemy. When an ally attacks an Unnerved enemy, the CRIT DMG dealt increases by <color style='color:#f29e38;'><b>#3[p]</b></color>.",
+            "Desc": "Randomly gains 1 to <b>#1[f]</b> points of Blind Bet and inflicts Unnerved on a single enemy, lasting for <b>#4[f]</b> turn(s). Deals Imaginary DMG equal to @<b>#2[p]</b># of Aventurine's DEF to the target enemy. When an ally attacks an Unnerved enemy, the CRIT DMG dealt increases by @<b>#3[p]</b>#.",
             "Params": [
                 [
                     7.0,
@@ -871,7 +871,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Ultimate",
             "Tag": "Single Target",
-            "Desc": "Randomly gains 1 to <b>#1[f]</b> points of Blind Bet and inflicts Unnerved on a single enemy, lasting for <b>#4[f]</b> turn(s). Deals Imaginary DMG equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of Aventurine's DEF to the target enemy. When an ally attacks an Unnerved enemy, the CRIT DMG dealt increases by <color style='color:#f29e38;'><b>#3[p]</b></color>.",
+            "Desc": "Randomly gains 1 to <b>#1[f]</b> points of Blind Bet and inflicts Unnerved on a single enemy, lasting for <b>#4[f]</b> turn(s). Deals Imaginary DMG equal to @<b>#2[p]</b># of Aventurine's DEF to the target enemy. When an ally attacks an Unnerved enemy, the CRIT DMG dealt increases by @<b>#3[p]</b>#.",
             "Params": [
                 [
                     7.0,
@@ -980,7 +980,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Ultimate",
             "Tag": "Single Target",
-            "Desc": "Randomly gains 1 to <b>#1[f]</b> points of Blind Bet. Then inflicts Unnerved on a single target enemy, lasting for <b>#4[f]</b> turn(s). And deals Imaginary DMG equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of Aventurine's DEF to the single target enemy. When an ally hits an Unnerved enemy target, the CRIT DMG dealt increases by <color style='color:#f29e38;'><b>#3[p]</b></color>.",
+            "Desc": "Randomly gains 1 to <b>#1[f]</b> points of Blind Bet. Then inflicts Unnerved on a single target enemy, lasting for <b>#4[f]</b> turn(s). And deals Imaginary DMG equal to @<b>#2[p]</b># of Aventurine's DEF to the single target enemy. When an ally hits an Unnerved enemy target, the CRIT DMG dealt increases by @<b>#3[p]</b>#.",
             "Params": [
                 [
                     7.0,
@@ -1091,7 +1091,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Talent",
             "Tag": "Bounce",
-            "Desc": "Effect RES increases by <color style='color:#f29e38;'><b>#4[p]</b></color> on a single target with Fortified Wager. When a single target with Fortified Wager is attacked, Aventurine gains 1 point of Blind Bet. When Aventurine has Fortified Wager, he can resist <u>Crowd Control debuffs</u> 1 time every <b>#5[f]</b> turn(s) and additionally gains <b>#1[f]</b> point(s) of Blind Bet after being attacked. Upon reaching 7 points of Blind Bet, Aventurine consumes 7 points to launch a <b>#2[f]</b>-hit <u>follow-up attack</u> with each hit dealing Imaginary DMG equal to <color style='color:#f29e38;'><b>#3[p]</b></color> of Aventurine's DEF to a random enemy. Blind Bet is capped at <b>10</b> points.<br><br><color style='color:#f29e38;'><b>Follow-Up Attack</b></color><br>Unleashes an extra attack on the target. This effect is triggered automatically when requirements are met.<br><br><color style='color:#f29e38;'><b>Crowd Control debuff</b></color><br>Frozen, Entanglement, Imprisonment, Dominated, Outrage, and Strong Reverberation",
+            "Desc": "Effect RES increases by @<b>#4[p]</b># on a single target with Fortified Wager. When a single target with Fortified Wager is attacked, Aventurine gains 1 point of Blind Bet. When Aventurine has Fortified Wager, he can resist <u>Crowd Control debuffs</u> 1 time every <b>#5[f]</b> turn(s) and additionally gains <b>#1[f]</b> point(s) of Blind Bet after being attacked. Upon reaching 7 points of Blind Bet, Aventurine consumes 7 points to launch a <b>#2[f]</b>-hit <u>follow-up attack</u> with each hit dealing Imaginary DMG equal to @<b>#3[p]</b># of Aventurine's DEF to a random enemy. Blind Bet is capped at <b>10</b> points.<br><br>@<b>Follow-Up Attack</b>#<br>Unleashes an extra attack on the target. This effect is triggered automatically when requirements are met.<br><br>@<b>Crowd Control debuff</b>#<br>Frozen, Entanglement, Imprisonment, Dominated, Outrage, and Strong Reverberation",
             "Params": [
                 [
                     1.0,
@@ -1213,7 +1213,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Talent",
             "Tag": "Bounce",
-            "Desc": "Effect RES increases by <color style='color:#f29e38;'><b>#4[p]</b></color> on a single target with Fortified Wager. When a single target with Fortified Wager is attacked, Aventurine gains 1 point of Blind Bet. When Aventurine has Fortified Wager, he can resist <u>Crowd Control debuffs</u> 1 time every <b>#5[f]</b> turn(s) and additionally gains <b>#1[f]</b> point(s) of Blind Bet after being attacked. Upon reaching 7 points of Blind Bet, Aventurine consumes 7 points to launch a <b>#2[f]</b>-hit <u>follow-up attack</u> with each hit dealing Imaginary DMG equal to <color style='color:#f29e38;'><b>#3[p]</b></color> of Aventurine's DEF to a random enemy. Blind Bet is capped at <b>10</b> points.<br><br><color style='color:#f29e38;'><b>Follow-Up Attack</b></color><br>Unleashes an extra attack on the target. This effect is triggered automatically when requirements are met.<br><br><color style='color:#f29e38;'><b>Crowd Control debuff</b></color><br>Frozen, Entanglement, Imprisonment, Dominated, Outrage, and Strong Reverberation",
+            "Desc": "Effect RES increases by @<b>#4[p]</b># on a single target with Fortified Wager. When a single target with Fortified Wager is attacked, Aventurine gains 1 point of Blind Bet. When Aventurine has Fortified Wager, he can resist <u>Crowd Control debuffs</u> 1 time every <b>#5[f]</b> turn(s) and additionally gains <b>#1[f]</b> point(s) of Blind Bet after being attacked. Upon reaching 7 points of Blind Bet, Aventurine consumes 7 points to launch a <b>#2[f]</b>-hit <u>follow-up attack</u> with each hit dealing Imaginary DMG equal to @<b>#3[p]</b># of Aventurine's DEF to a random enemy. Blind Bet is capped at <b>10</b> points.<br><br>@<b>Follow-Up Attack</b>#<br>Unleashes an extra attack on the target. This effect is triggered automatically when requirements are met.<br><br>@<b>Crowd Control debuff</b>#<br>Frozen, Entanglement, Imprisonment, Dominated, Outrage, and Strong Reverberation",
             "Params": [
                 [
                     1.0,
@@ -1335,7 +1335,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Talent",
             "Tag": "Bounce",
-            "Desc": "Effect RES increases by <color style='color:#f29e38;'><b>#4[p]</b></color> on a single target with Fortified Wager. When a single target with Fortified Wager is attacked, Aventurine gains 1 point of Blind Bet. When Aventurine has Fortified Wager, he can resist <u>Crowd Control debuffs</u> 1 time every <b>#5[f]</b> turn(s) and additionally gains <b>#1[f]</b> point(s) of Blind Bet after being attacked. Upon reaching 7 points of Blind Bet, Aventurine consumes 7 points to launch a <b>#2[f]</b>-hit <u>follow-up attack</u> with each hit dealing Imaginary DMG equal to <color style='color:#f29e38;'><b>#3[p]</b></color> of Aventurine's DEF to a random enemy. Blind Bet is capped at <b>10</b> points.<br><br><color style='color:#f29e38;'><b>Follow-Up Attack</b></color><br>Unleashes an extra attack on the target. This effect is triggered automatically when requirements are met.<br><br><color style='color:#f29e38;'><b>Crowd Control debuff</b></color><br>Frozen, Entanglement, Imprisonment, Dominated, Outrage, and Strong Reverberation",
+            "Desc": "Effect RES increases by @<b>#4[p]</b># on a single target with Fortified Wager. When a single target with Fortified Wager is attacked, Aventurine gains 1 point of Blind Bet. When Aventurine has Fortified Wager, he can resist <u>Crowd Control debuffs</u> 1 time every <b>#5[f]</b> turn(s) and additionally gains <b>#1[f]</b> point(s) of Blind Bet after being attacked. Upon reaching 7 points of Blind Bet, Aventurine consumes 7 points to launch a <b>#2[f]</b>-hit <u>follow-up attack</u> with each hit dealing Imaginary DMG equal to @<b>#3[p]</b># of Aventurine's DEF to a random enemy. Blind Bet is capped at <b>10</b> points.<br><br>@<b>Follow-Up Attack</b>#<br>Unleashes an extra attack on the target. This effect is triggered automatically when requirements are met.<br><br>@<b>Crowd Control debuff</b>#<br>Frozen, Entanglement, Imprisonment, Dominated, Outrage, and Strong Reverberation",
             "Params": [
                 [
                     1.0,
@@ -1457,7 +1457,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Talent",
             "Tag": "Bounce",
-            "Desc": "The Effect RES increases by <color style='color:#f29e38;'><b>#4[p]</b></color> for a single ally with Fortified Wager. And when this allied character gets attacked, Aventurine gains 1 point of Blind Bet. When Aventurine has Fortified Wager, he can resist <u>Crowd Control debuffs</u>. This effect can trigger again after <b>#5[f]</b> turn(s). Aventurine additionally gains <b>#1[f]</b> point(s) of Blind Bet after getting attacked. Upon reaching 7 points of Blind Bet, Aventurine consumes the 7 points to launch a <b>#2[f]</b>-hit <u>follow-up attack</u>, with each hit dealing Imaginary DMG equal to <color style='color:#f29e38;'><b>#3[p]</b></color> of Aventurine's DEF to a single random enemy. Blind Bet is capped at <b>10</b> points.<br><br><color style='color:#f29e38;'><b>Follow-Up Attack</b></color><br>Unleashes an extra attack on the target. This effect is triggered automatically when requirements are met.<br><br><color style='color:#f29e38;'><b>Crowd Control debuff</b></color><br>Frozen, Entanglement, Imprisonment, Dominated, Outrage, and Strong Reverberation",
+            "Desc": "The Effect RES increases by @<b>#4[p]</b># for a single ally with Fortified Wager. And when this allied character gets attacked, Aventurine gains 1 point of Blind Bet. When Aventurine has Fortified Wager, he can resist <u>Crowd Control debuffs</u>. This effect can trigger again after <b>#5[f]</b> turn(s). Aventurine additionally gains <b>#1[f]</b> point(s) of Blind Bet after getting attacked. Upon reaching 7 points of Blind Bet, Aventurine consumes the 7 points to launch a <b>#2[f]</b>-hit <u>follow-up attack</u>, with each hit dealing Imaginary DMG equal to @<b>#3[p]</b># of Aventurine's DEF to a single random enemy. Blind Bet is capped at <b>10</b> points.<br><br>@<b>Follow-Up Attack</b>#<br>Unleashes an extra attack on the target. This effect is triggered automatically when requirements are met.<br><br>@<b>Crowd Control debuff</b>#<br>Frozen, Entanglement, Imprisonment, Dominated, Outrage, and Strong Reverberation",
             "Params": [
                 [
                     1.0,

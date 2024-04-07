@@ -7,7 +7,7 @@ var _avatarskill_ = {
             "MaxLevel": 9,
             "Type": "Basic ATK",
             "Tag": "Single Target",
-            "Desc": "Deals Physical DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Robin's ATK to a single enemy.",
+            "Desc": "Deals Physical DMG equal to @<b>#1[p]</b># of Robin's ATK to a single enemy.",
             "Params": [
                 [
                     0.5
@@ -99,7 +99,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Skill",
             "Tag": "Support",
-            "Desc": "Increase DMG dealt by all allies by <color style='color:#f29e38;'><b>#1[p]</b></color>, lasting for <b>#2[f]</b> turn(s). This duration decreases by 1 at the start of Robin's turn.",
+            "Desc": "Increase DMG dealt by all allies by @<b>#1[p]</b>#, lasting for <b>#2[f]</b> turn(s). This duration decreases by 1 at the start of Robin's turn.",
             "Params": [
                 [
                     0.25,
@@ -257,7 +257,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Ultimate",
             "Tag": "Support",
-            "Desc": "Robin enters the Concerto state, increasing all allies' ATK by <color style='color:#f29e38;'><b>#1[p]</b></color> plus <color style='color:#f29e38;'><b>#3[f]</b></color> of Robin's ATK causes all allies except Robin to immediately take action. After every attack by allies, Robin deals <u>Additional</u> Physical DMG equal to <color style='color:#f29e38;'><b>#4[p]</b></color> of her ATK 1 time. The CRIT Rate for this damage is set at <b>#5[p]</b> and CRIT DMG is set at <b>#6[p]</b>.<br>When in the Concerto state, Robin is immune to <u>Crowd Control debuffs</u>, and cannot take turn or action before the Concerto state ends.<br>A Concerto countdown appears on the Action Order bar. When the countdown's turn begins, Robin exits the Concerto state and immediately takes action. The countdown has its own fixed SPD of <b>#2[f]</b>.<br><br><color style='color:#f29e38;'><b>Additional DMG</b></color><br>Causes the target being hit to take extra DMG, which is not considered an attack.<br><br><color style='color:#f29e38;'><b>Crowd Control debuff</b></color><br>Freeze, Entanglement, Imprisonment, Dominated, Outrage, Strong Reverberation, and Alien Dream",
+            "Desc": "Robin enters the Concerto state, increasing all allies' ATK by @<b>#1[p]</b># plus @<b>#3[f]</b># of Robin's ATK causes all allies except Robin to immediately take action. After every attack by allies, Robin deals <u>Additional</u> Physical DMG equal to @<b>#4[p]</b># of her ATK 1 time. The CRIT Rate for this damage is set at <b>#5[p]</b> and CRIT DMG is set at <b>#6[p]</b>.<br>When in the Concerto state, Robin is immune to <u>Crowd Control debuffs</u>, and cannot take turn or action before the Concerto state ends.<br>A Concerto countdown appears on the Action Order bar. When the countdown's turn begins, Robin exits the Concerto state and immediately takes action. The countdown has its own fixed SPD of <b>#2[f]</b>.<br><br>@<b>Additional DMG</b>#<br>Causes the target being hit to take extra DMG, which is not considered an attack.<br><br>@<b>Crowd Control debuff</b>#<br>Freeze, Entanglement, Imprisonment, Dominated, Outrage, Strong Reverberation, and Alien Dream",
             "Params": [
                 [
                     0.152,
@@ -537,7 +537,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Talent",
             "Tag": "Support",
-            "Desc": "Increase all allies' CRIT DMG by <color style='color:#f29e38;'><b>#1[p]</b></color>. Also, after allies attack enemy targets, Robin additionally regenerates <b>#2[f]</b> Energy for herself.",
+            "Desc": "Increase all allies' CRIT DMG by @<b>#1[p]</b>#. Also, after allies attack enemy targets, Robin additionally regenerates <b>#2[f]</b> Energy for herself.",
             "Params": [
                 [
                     0.05,

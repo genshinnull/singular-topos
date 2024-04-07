@@ -7,7 +7,7 @@ var _avatarskill_ = {
             "MaxLevel": 9,
             "Type": "Basic ATK",
             "Tag": "Single Target",
-            "Desc": "Deals Physical DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Boothill's ATK to a single enemy.",
+            "Desc": "Deals Physical DMG equal to @<b>#1[p]</b># of Boothill's ATK to a single enemy.",
             "Params": [
                 [
                     0.5
@@ -99,7 +99,7 @@ var _avatarskill_ = {
             "MaxLevel": 9,
             "Type": "Basic ATK",
             "Tag": "Single Target",
-            "Desc": "Deals Physical DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Boothill's ATK to a single enemy target. For every stack of Pocket Trickshot, deals an additional hit with Physical DMG equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of Boothill's ATK to the target. This attack cannot regenerate Energy.<br>Fanning the Hammer cannot recover Skill Points, and can only target the enemy currently with Standoff.",
+            "Desc": "Deals Physical DMG equal to @<b>#1[p]</b># of Boothill's ATK to a single enemy target. For every stack of Pocket Trickshot, deals an additional hit with Physical DMG equal to @<b>#2[p]</b># of Boothill's ATK to the target. This attack cannot regenerate Energy.<br>Fanning the Hammer cannot recover Skill Points, and can only target the enemy currently with Standoff.",
             "Params": [
                 [
                     0.9,
@@ -209,7 +209,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Skill",
             "Tag": "Impair",
-            "Desc": "Activate Standoff for Boothill and a target enemy, lasting for <b>#3[f]</b> turn(s). When there are no enemy targets on the field that have Standoff and can be attacked, dispel Standoff.<br>When in Standoff, the enemy target is Taunted. Boothill cannot use his Skill and his Basic ATK Skullshatter Horseshoe is enhanced into Fanning the Hammer. When in Standoff, the enemy target / Boothill receives <color style='color:#f29e38;'><b>#1[p]</b></color>/<b>#2[p]</b> more DMG when attacked by the other unit.<br>This Skill cannot regenerate Energy. This turn will not end after using this Skill.",
+            "Desc": "Activate Standoff for Boothill and a target enemy, lasting for <b>#3[f]</b> turn(s). When there are no enemy targets on the field that have Standoff and can be attacked, dispel Standoff.<br>When in Standoff, the enemy target is Taunted. Boothill cannot use his Skill and his Basic ATK Skullshatter Horseshoe is enhanced into Fanning the Hammer. When in Standoff, the enemy target / Boothill receives @<b>#1[p]</b>#/<b>#2[p]</b> more DMG when attacked by the other unit.<br>This Skill cannot regenerate Energy. This turn will not end after using this Skill.",
             "Params": [
                 [
                     0.15,
@@ -397,7 +397,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Ultimate",
             "Tag": "Single Target",
-            "Desc": "There is a <b>#5[p]</b> <u>base chance</u> to apply Physical Weakness to a target enemy, lasting for <b>#4[f]</b> turn(s).<br>Deals Physical DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Boothill's ATK and to the target <u>delays their action</u>. The extent of the delay is equal to <b>#2[p]</b> of Boothill's Break Effect plus <b>#3[p]</b>.<br><br><color style='color:#f29e38;'><b>Action delayed</b></color><br>Increases the target's waiting interval before the next action.",
+            "Desc": "There is a <b>#5[p]</b> <u>base chance</u> to apply Physical Weakness to a target enemy, lasting for <b>#4[f]</b> turn(s).<br>Deals Physical DMG equal to @<b>#1[p]</b># of Boothill's ATK and to the target <u>delays their action</u>. The extent of the delay is equal to <b>#2[p]</b> of Boothill's Break Effect plus <b>#3[p]</b>.<br><br>@<b>Action delayed</b>#<br>Increases the target's waiting interval before the next action.",
             "Params": [
                 [
                     2.4,
@@ -647,7 +647,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Talent",
             "Tag": "Enhance",
-            "Desc": "When the target with Standoff is defeated or Weakness Broken, dispels Standoff and Boothill receives 1 stack of Pocket Trickshot, up to <b>#2[f]</b> stack(s).<br>While using Fanning the Hammer, if the enemy is <u>Weakness Broken</u>, deals Break DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Boothill's Physical <u>Break DMG</u> to this target for every stack of Pocket Trickshot on the basis of the target's max Toughness. The max Toughness cannot exceed <b>#3[p]</b> of the Toughness reduced by a Basic ATK.<br>After winning the battle, Boothill can retain Pocket Advantage for the next battle.<br><br><color style='color:#f29e38;'><b>Weakness Break State</b></color><br>When enemy targets' Toughness is reduced to 0, they will enter the Weakness Break State, which delays their actions.<br><br><color style='color:#f29e38;'><b>Break DMG</b></color><br>Damage type that is not affected by any stat aside from Break Effect. The higher the character level and the target's max Toughness, the higher the Break DMG.",
+            "Desc": "When the target with Standoff is defeated or Weakness Broken, dispels Standoff and Boothill receives 1 stack of Pocket Trickshot, up to <b>#2[f]</b> stack(s).<br>While using Fanning the Hammer, if the enemy is <u>Weakness Broken</u>, deals Break DMG equal to @<b>#1[p]</b># of Boothill's Physical <u>Break DMG</u> to this target for every stack of Pocket Trickshot on the basis of the target's max Toughness. The max Toughness cannot exceed <b>#3[p]</b> of the Toughness reduced by a Basic ATK.<br>After winning the battle, Boothill can retain Pocket Advantage for the next battle.<br><br>@<b>Weakness Break State</b>#<br>When enemy targets' Toughness is reduced to 0, they will enter the Weakness Break State, which delays their actions.<br><br>@<b>Break DMG</b>#<br>Damage type that is not affected by any stat aside from Break Effect. The higher the character level and the target's max Toughness, the higher the Break DMG.",
             "Params": [
                 [
                     0.28,

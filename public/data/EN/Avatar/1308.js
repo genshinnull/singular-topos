@@ -7,7 +7,7 @@ var _avatarskill_ = {
             "MaxLevel": 9,
             "Type": "Basic ATK",
             "Tag": "Single Target",
-            "Desc": "Deals Lightning DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Acheron's ATK to a single enemy.",
+            "Desc": "Deals Lightning DMG equal to @<b>#1[p]</b># of Acheron's ATK to a single enemy.",
             "Params": [
                 [
                     0.5
@@ -52,7 +52,7 @@ var _avatarskill_ = {
             "MaxLevel": 9,
             "Type": "Basic ATK",
             "Tag": "Single Target",
-            "Desc": "Deals Lightning DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Acheron's ATK to a single enemy.",
+            "Desc": "Deals Lightning DMG equal to @<b>#1[p]</b># of Acheron's ATK to a single enemy.",
             "Params": [
                 [
                     0.5
@@ -97,7 +97,7 @@ var _avatarskill_ = {
             "MaxLevel": 9,
             "Type": "Basic ATK",
             "Tag": "Single Target",
-            "Desc": "Deals Lightning DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Acheron's ATK to a single enemy.",
+            "Desc": "Deals Lightning DMG equal to @<b>#1[p]</b># of Acheron's ATK to a single enemy.",
             "Params": [
                 [
                     0.5
@@ -142,7 +142,7 @@ var _avatarskill_ = {
             "MaxLevel": 9,
             "Type": "Basic ATK",
             "Tag": "Single Target",
-            "Desc": "Deals Lightning DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Acheron's ATK to a single target enemy.",
+            "Desc": "Deals Lightning DMG equal to @<b>#1[p]</b># of Acheron's ATK to a single target enemy.",
             "Params": [
                 [
                     0.5
@@ -189,7 +189,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Skill",
             "Tag": "Blast",
-            "Desc": "Gains <b>#3[f]</b> points of \"Slashed Dream.\" Inflicts <b>#3[f]</b> stacks of \"Crimson Knot\" on a single target enemy and deals Lightning DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Acheron's ATK to them, as well as Lightning DMG equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of Acheron's ATK to adjacent targets.",
+            "Desc": "Gains <b>#3[f]</b> points of \"Slashed Dream.\" Inflicts <b>#3[f]</b> stacks of \"Crimson Knot\" on a single target enemy and deals Lightning DMG equal to @<b>#1[p]</b># of Acheron's ATK to them, as well as Lightning DMG equal to @<b>#2[p]</b># of Acheron's ATK to adjacent targets.",
             "Params": [
                 [
                     0.8,
@@ -282,7 +282,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Skill",
             "Tag": "Blast",
-            "Desc": "Gains <b>#3[f]</b> points of \"Slashed Dream.\" Inflicts <b>#3[f]</b> stacks of \"Crimson Knot\" on a single target enemy and deals Lightning DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Acheron's ATK to them, as well as Lightning DMG equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of Acheron's ATK to adjacent targets.",
+            "Desc": "Gains <b>#3[f]</b> points of \"Slashed Dream.\" Inflicts <b>#3[f]</b> stacks of \"Crimson Knot\" on a single target enemy and deals Lightning DMG equal to @<b>#1[p]</b># of Acheron's ATK to them, as well as Lightning DMG equal to @<b>#2[p]</b># of Acheron's ATK to adjacent targets.",
             "Params": [
                 [
                     0.8,
@@ -375,7 +375,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Skill",
             "Tag": "Blast",
-            "Desc": "Gains <b>#3[f]</b> points of \"Slashed Dream.\" Inflicts <b>#3[f]</b> stacks of \"Crimson Knot\" on a single target enemy and deals Lightning DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Acheron's ATK to them, as well as Lightning DMG equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of Acheron's ATK to adjacent targets.",
+            "Desc": "Gains <b>#3[f]</b> points of \"Slashed Dream.\" Inflicts <b>#3[f]</b> stacks of \"Crimson Knot\" on a single target enemy and deals Lightning DMG equal to @<b>#1[p]</b># of Acheron's ATK to them, as well as Lightning DMG equal to @<b>#2[p]</b># of Acheron's ATK to adjacent targets.",
             "Params": [
                 [
                     0.8,
@@ -468,7 +468,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Skill",
             "Tag": "Blast",
-            "Desc": "Gains <b>#3[f]</b> point(s) of Slashed Dream. Inflicts <b>#3[f]</b> stack(s) of Crimson Knot on a single target enemy, dealing Lightning DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Acheron's ATK to this target, as well as Lightning DMG equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of Acheron's ATK to adjacent targets.",
+            "Desc": "Gains <b>#3[f]</b> point(s) of Slashed Dream. Inflicts <b>#3[f]</b> stack(s) of Crimson Knot on a single target enemy, dealing Lightning DMG equal to @<b>#1[p]</b># of Acheron's ATK to this target, as well as Lightning DMG equal to @<b>#2[p]</b># of Acheron's ATK to adjacent targets.",
             "Params": [
                 [
                     0.8,
@@ -563,7 +563,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Ultimate",
             "Tag": "AoE",
-            "Desc": "Unleashes Rainblade, deals Lightning DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Acheron's ATK to a single enemy, and removes up to 3 stacks of Crimson Knot from the target.<br>When Crimson Knot is removed, deals Lightning DMG equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of Acheron's ATK to all enemies 1 time, with the DMG multiplier for this attack additionally increased by <color style='color:#f29e38;'><b>#2[p]</b></color> for every stack of Crimson Knot removed.<br>After unleashing Rainblade 3 times, immediately unleashes Stygian Resurge, dealing Lightning DMG equal to <color style='color:#f29e38;'><b>#3[p]</b></color> of Acheron's ATK to all enemies, and removing all Crimson Knot stacks.<br>Crimson Knot is not inflicted upon enemies during the Ultimate.<br>Hidden Stat: #4[f]",
+            "Desc": "Unleashes Rainblade, deals Lightning DMG equal to @<b>#1[p]</b># of Acheron's ATK to a single enemy, and removes up to 3 stacks of Crimson Knot from the target.<br>When Crimson Knot is removed, deals Lightning DMG equal to @<b>#2[p]</b># of Acheron's ATK to all enemies 1 time, with the DMG multiplier for this attack additionally increased by @<b>#2[p]</b># for every stack of Crimson Knot removed.<br>After unleashing Rainblade 3 times, immediately unleashes Stygian Resurge, dealing Lightning DMG equal to @<b>#3[p]</b># of Acheron's ATK to all enemies, and removing all Crimson Knot stacks.<br>Crimson Knot is not inflicted upon enemies during the Ultimate.<br>Hidden Stat: #4[f]",
             "Params": [
                 [
                     0.144,
@@ -672,7 +672,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Ultimate",
             "Tag": "AoE",
-            "Desc": "Consecutively unleashes Rainblade 3 times and then Stygian Resurge 1 time, dealing at most <color style='color:#f29e38;'> <b>#6[p]</b> </color> Thunder DMG to a single target and at most <color style='color:#f29e38;'> <b>#7[p]</b> </color> Thunder DMG to all other targets.<br><br><b>Rainblade</b><br>Deal <color style='color:#f29e38;'> <b>#1[p]</b> </color> Thunder DMG to a single enemy, and removes up to 3 stacks of Crimson Knot from the target. When Crimson Knot is removed, deals <color style='color:#f29e38;'> <b>#2[p]</b> </color> Lightning DMG to all enemies 1 time, with the DMG multiplier for this attack additionally increased by <color style='color:#f29e38;'> <b>#2[p]</b> </color> for every stack of Crimson Knot removed, not exceeding <color style='color:#f29e38;'> <b>#5[p]</b> </color>.<br><br><b>Stygian Resurge</b><br>Deals <color style='color:#f29e38;'> <b>#3[p]</b> </color> Lightning DMG to all enemies, and removes all Crimson Knot stacks.<br><br>Crimson Knot is not inflicted upon enemies during the Ultimate.",
+            "Desc": "Consecutively unleashes Rainblade 3 times and then Stygian Resurge 1 time, dealing at most @ <b>#6[p]</b> # Thunder DMG to a single target and at most @ <b>#7[p]</b> # Thunder DMG to all other targets.<br><br><b>Rainblade</b><br>Deal @ <b>#1[p]</b> # Thunder DMG to a single enemy, and removes up to 3 stacks of Crimson Knot from the target. When Crimson Knot is removed, deals @ <b>#2[p]</b> # Lightning DMG to all enemies 1 time, with the DMG multiplier for this attack additionally increased by @ <b>#2[p]</b> # for every stack of Crimson Knot removed, not exceeding @ <b>#5[p]</b> #.<br><br><b>Stygian Resurge</b><br>Deals @ <b>#3[p]</b> # Lightning DMG to all enemies, and removes all Crimson Knot stacks.<br><br>Crimson Knot is not inflicted upon enemies during the Ultimate.",
             "Params": [
                 [
                     0.144,
@@ -826,7 +826,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Ultimate",
             "Tag": "AoE",
-            "Desc": "Sequentially unleash Rainblade 3 times and Stygian Resurge 1 time, dealing Lightning DMG up to <color style='color:#f29e38;'><b>#6[p]</b></color> of Acheron's ATK to a single target enemy, and deals Lightning DMG up to <color style='color:#f29e38;'><b>#7[p]</b></color> of Acheron's ATK to all other enemies.<br>Rainblade: Deals Lightning DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Acheron's ATK to a single target enemy and removes up to 3 stacks of Crimson Knot on the target. When Crimson Knot is removed, immediately deal Lightning DMG equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of Acheron's ATK to all enemies. For every stack of Crimson Knot removed, the DMG Multiplier for this DMG application is additionally increased, up to an increase of <color style='color:#f29e38;'><b>#5[p]</b></color>.<br>Stygian Resurge: Deals Lightning DMG equal to <color style='color:#f29e38;'><b>#3[p]</b></color> of Acheron's ATK to all enemies and remove all Crimson Knots.<br>Crimson Knots cannot be applied to enemies during the Ultimate.<br>Hidden Stat: #4[f]",
+            "Desc": "Sequentially unleash Rainblade 3 times and Stygian Resurge 1 time, dealing Lightning DMG up to @<b>#6[p]</b># of Acheron's ATK to a single target enemy, and deals Lightning DMG up to @<b>#7[p]</b># of Acheron's ATK to all other enemies.<br>Rainblade: Deals Lightning DMG equal to @<b>#1[p]</b># of Acheron's ATK to a single target enemy and removes up to 3 stacks of Crimson Knot on the target. When Crimson Knot is removed, immediately deal Lightning DMG equal to @<b>#2[p]</b># of Acheron's ATK to all enemies. For every stack of Crimson Knot removed, the DMG Multiplier for this DMG application is additionally increased, up to an increase of @<b>#5[p]</b>#.<br>Stygian Resurge: Deals Lightning DMG equal to @<b>#3[p]</b># of Acheron's ATK to all enemies and remove all Crimson Knots.<br>Crimson Knots cannot be applied to enemies during the Ultimate.<br>Hidden Stat: #4[f]",
             "Params": [
                 [
                     0.144,
@@ -980,7 +980,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Ultimate",
             "Tag": "AoE",
-            "Desc": "Sequentially unleash Rainblade 3 times and Stygian Resurge 1 time, dealing Lightning DMG up to <color style='color:#f29e38;'><b>#6[p]</b></color> of Acheron's ATK to a single target enemy, as well as Lightning DMG up to <color style='color:#f29e38;'><b>#7[p]</b></color> of Acheron's ATK to other targets.<br><br>Rainblade: Deals Lightning DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Acheron's ATK to a single target enemy and removes up to 3 stacks of Crimson Knot from the target. When Crimson Knot is removed, immediately deals Lightning DMG equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of Acheron's ATK to all enemies. For every stack of Crimson Knot removed, the DMG Multiplier for this is additionally increased, up to a maximum of <color style='color:#f29e38;'><b>#5[p]</b></color>.<br><br>Stygian Resurge: Deals Lightning DMG equal to <color style='color:#f29e38;'><b>#3[p]</b></color> of Acheron's ATK to all enemies and remove all Crimson Knots.<br>Crimson Knot cannot be applied to enemies during the Ultimate.<br>Hidden Stat: #4[f]",
+            "Desc": "Sequentially unleash Rainblade 3 times and Stygian Resurge 1 time, dealing Lightning DMG up to @<b>#6[p]</b># of Acheron's ATK to a single target enemy, as well as Lightning DMG up to @<b>#7[p]</b># of Acheron's ATK to other targets.<br><br>Rainblade: Deals Lightning DMG equal to @<b>#1[p]</b># of Acheron's ATK to a single target enemy and removes up to 3 stacks of Crimson Knot from the target. When Crimson Knot is removed, immediately deals Lightning DMG equal to @<b>#2[p]</b># of Acheron's ATK to all enemies. For every stack of Crimson Knot removed, the DMG Multiplier for this is additionally increased, up to a maximum of @<b>#5[p]</b>#.<br><br>Stygian Resurge: Deals Lightning DMG equal to @<b>#3[p]</b># of Acheron's ATK to all enemies and remove all Crimson Knots.<br>Crimson Knot cannot be applied to enemies during the Ultimate.<br>Hidden Stat: #4[f]",
             "Params": [
                 [
                     0.144,
@@ -1136,7 +1136,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Talent",
             "Tag": "Enhance",
-            "Desc": "When Slashed Dream reaches <b>#1[f]</b> point(s), the Ultimate can be unleashed. During the Ultimate, deplete enemies' Toughness regardless of Weakness Types and reduce all enemies' All-Type RES by <color style='color:#f29e38;'><b>#2[p]</b></color> until the end of the Ultimate.<br>When any unit inflicts debuffs on an enemy target while using an ability, Acheron gains 1 point of Slashed Dream and inflicts Crimson Knot on the enemy target. This effect can be triggered up to 1 time per action. If the used ability inflicts debuff on multiple enemies, 1 stack of Crimson Knot will be inflicted on the enemy with the most Crimson Knot stacks.<br>When Acheron is on the battlefield and after an enemy target leaves the battlefield or is defeated, their Crimson Knot stacks will be transferred to the enemy target with the most current Crimson Knot stacks.",
+            "Desc": "When Slashed Dream reaches <b>#1[f]</b> point(s), the Ultimate can be unleashed. During the Ultimate, deplete enemies' Toughness regardless of Weakness Types and reduce all enemies' All-Type RES by @<b>#2[p]</b># until the end of the Ultimate.<br>When any unit inflicts debuffs on an enemy target while using an ability, Acheron gains 1 point of Slashed Dream and inflicts Crimson Knot on the enemy target. This effect can be triggered up to 1 time per action. If the used ability inflicts debuff on multiple enemies, 1 stack of Crimson Knot will be inflicted on the enemy with the most Crimson Knot stacks.<br>When Acheron is on the battlefield and after an enemy target leaves the battlefield or is defeated, their Crimson Knot stacks will be transferred to the enemy target with the most current Crimson Knot stacks.",
             "Params": [
                 [
                     9.0,
@@ -1213,7 +1213,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Talent",
             "Tag": "Enhance",
-            "Desc": "When Slashed Dream reaches <b>#1[f]</b> point(s), the Ultimate can be unleashed. During the Ultimate, deplete enemies' Toughness regardless of Weakness Types and reduce all enemies' All-Type RES by <color style='color:#f29e38;'><b>#2[p]</b></color> until the end of the Ultimate.<br>When any unit inflicts debuffs on an enemy target while using an ability, Acheron gains 1 point of Slashed Dream and inflicts Crimson Knot on the enemy target. This effect can be triggered up to 1 time per action. If the used ability inflicts debuff on multiple enemies, 1 stack of Crimson Knot will be inflicted on the enemy with the most Crimson Knot stacks.<br>When Acheron is on the battlefield and after an enemy target leaves the battlefield or is defeated, their Crimson Knot stacks will be transferred to the enemy target with the most current Crimson Knot stacks.",
+            "Desc": "When Slashed Dream reaches <b>#1[f]</b> point(s), the Ultimate can be unleashed. During the Ultimate, deplete enemies' Toughness regardless of Weakness Types and reduce all enemies' All-Type RES by @<b>#2[p]</b># until the end of the Ultimate.<br>When any unit inflicts debuffs on an enemy target while using an ability, Acheron gains 1 point of Slashed Dream and inflicts Crimson Knot on the enemy target. This effect can be triggered up to 1 time per action. If the used ability inflicts debuff on multiple enemies, 1 stack of Crimson Knot will be inflicted on the enemy with the most Crimson Knot stacks.<br>When Acheron is on the battlefield and after an enemy target leaves the battlefield or is defeated, their Crimson Knot stacks will be transferred to the enemy target with the most current Crimson Knot stacks.",
             "Params": [
                 [
                     9.0,
@@ -1290,7 +1290,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Talent",
             "Tag": "Enhance",
-            "Desc": "When Slashed Dream reaches <b>#1[f]</b> point(s), the Ultimate can be unleashed. During the Ultimate, deplete enemies' Toughness regardless of Weakness Types and reduce all enemies' All-Type RES by <color style='color:#f29e38;'><b>#2[p]</b></color> until the end of the Ultimate.<br>When any unit inflicts debuffs on an enemy target while using an ability, Acheron gains 1 point of Slashed Dream and inflicts Crimson Knot on the enemy target. If it inflicts debuff on multiple enemies, 1 stack of Crimson Knot will be inflicted on the enemy with the most Crimson Knot stacks. This effect can be triggered up to 1 time per action.<br>When Acheron is on the battlefield and after an enemy target leaves the battlefield or is defeated, their Crimson Knot stacks will be transferred to the enemy target with the most current Crimson Knot stacks.",
+            "Desc": "When Slashed Dream reaches <b>#1[f]</b> point(s), the Ultimate can be unleashed. During the Ultimate, deplete enemies' Toughness regardless of Weakness Types and reduce all enemies' All-Type RES by @<b>#2[p]</b># until the end of the Ultimate.<br>When any unit inflicts debuffs on an enemy target while using an ability, Acheron gains 1 point of Slashed Dream and inflicts Crimson Knot on the enemy target. If it inflicts debuff on multiple enemies, 1 stack of Crimson Knot will be inflicted on the enemy with the most Crimson Knot stacks. This effect can be triggered up to 1 time per action.<br>When Acheron is on the battlefield and after an enemy target leaves the battlefield or is defeated, their Crimson Knot stacks will be transferred to the enemy target with the most current Crimson Knot stacks.",
             "Params": [
                 [
                     9.0,
@@ -1367,7 +1367,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Talent",
             "Tag": "Enhance",
-            "Desc": "When Slashed Dream reaches <b>#1[f]</b> point(s), the Ultimate can be activated. During the Ultimate, reduces enemies' Toughness regardless of Weakness Types and reduces all enemies' All-Type RES by <color style='color:#f29e38;'><b>#2[p]</b></color>, lasting until the end of the Ultimate.<br>When any unit inflicts debuffs on an enemy target while using their ability, Acheron gains 1 point of Slashed Dream and inflicts 1 stack of Crimson Knot on the target. If debuffs are inflicted on multiple targets, then the 1 stack of Crimson Knot will be inflicted on the enemy target with the most Crimson Knot stacks. This effect can only trigger once per every ability usage.<br>After an enemy target exits the field or gets defeated by any unit while Acheron is on the field, their Crimson Knot stacks will be transferred to the enemy target with the most Crimson Knot stacks on the whole field.",
+            "Desc": "When Slashed Dream reaches <b>#1[f]</b> point(s), the Ultimate can be activated. During the Ultimate, reduces enemies' Toughness regardless of Weakness Types and reduces all enemies' All-Type RES by @<b>#2[p]</b>#, lasting until the end of the Ultimate.<br>When any unit inflicts debuffs on an enemy target while using their ability, Acheron gains 1 point of Slashed Dream and inflicts 1 stack of Crimson Knot on the target. If debuffs are inflicted on multiple targets, then the 1 stack of Crimson Knot will be inflicted on the enemy target with the most Crimson Knot stacks. This effect can only trigger once per every ability usage.<br>After an enemy target exits the field or gets defeated by any unit while Acheron is on the field, their Crimson Knot stacks will be transferred to the enemy target with the most Crimson Knot stacks on the whole field.",
             "Params": [
                 [
                     9.0,
@@ -2922,7 +2922,7 @@ var _avatarskill_ = {
             "MaxLevel": 1,
             "Type": "Technique",
             "Tag": "",
-            "Desc": "Attacks the enemy. After entering battle, at the start of every wave, deals Lightning DMG equal to <b>#1[p]</b> of Acheron's ATK to all enemies, as well as reduces Toughness of all enemies irrespective of Weakness Types, and grants Acheron <color style='color:#f29e38;'><b>#2[f]</b></color> point of Slashed Dream and inflicts <color style='color:#f29e38;'><b>#2[f]</b></color> stack of Crimson Knot on a single random enemy the next time her Ultimate is cast.<br><br>When triggering Weakness Break this way, triggers the Lightning Weakness Break effect.<br><br>If the enemy has Red Karma, they will be immediately defeated and will not enter combat. The Technique Point is not spent if the attack does not hit an enemy.",
+            "Desc": "Attacks the enemy. After entering battle, at the start of every wave, deals Lightning DMG equal to <b>#1[p]</b> of Acheron's ATK to all enemies, as well as reduces Toughness of all enemies irrespective of Weakness Types, and grants Acheron @<b>#2[f]</b># point of Slashed Dream and inflicts @<b>#2[f]</b># stack of Crimson Knot on a single random enemy the next time her Ultimate is cast.<br><br>When triggering Weakness Break this way, triggers the Lightning Weakness Break effect.<br><br>If the enemy has Red Karma, they will be immediately defeated and will not enter combat. The Technique Point is not spent if the attack does not hit an enemy.",
             "Params": [
                 [
                     2.0,

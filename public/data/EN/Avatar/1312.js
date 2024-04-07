@@ -7,7 +7,7 @@ var _avatarskill_ = {
             "MaxLevel": 9,
             "Type": "Basic ATK",
             "Tag": "Single Target",
-            "Desc": "Deals Ice DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Misha's ATK to a single target enemy.",
+            "Desc": "Deals Ice DMG equal to @<b>#1[p]</b># of Misha's ATK to a single target enemy.",
             "Params": [
                 [
                     0.5
@@ -99,7 +99,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Skill",
             "Tag": "Blast",
-            "Desc": "Increases the Hits Per Action for Misha's next Ultimate by <b>#3[f]</b> hit(s). Deals Ice DMG equal to <color style='color:#f29e38;'><b>#1[p]</b></color> of Misha's ATK to a single target enemy, and Ice DMG equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of Misha's ATK to adjacent targets.",
+            "Desc": "Increases the Hits Per Action for Misha's next Ultimate by <b>#3[f]</b> hit(s). Deals Ice DMG equal to @<b>#1[p]</b># of Misha's ATK to a single target enemy, and Ice DMG equal to @<b>#2[p]</b># of Misha's ATK to adjacent targets.",
             "Params": [
                 [
                     1.0,
@@ -287,7 +287,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Ultimate",
             "Tag": "Bounce",
-            "Desc": "Has <b>#1[f]</b> Hits Per Action by default. First, uses 1 hit to deal Ice DMG equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of Misha's ATK to a single target enemy. Then, the rest of the hits each deals Ice DMG equal to <color style='color:#f29e38;'><b>#2[p]</b></color> of Misha's ATK to a single random enemy. Just before each hit lands, there is a <color style='color:#f29e38;'><b>#3[p]</b></color> <u>base chance</u> to Freeze the target, lasting for 1 turn.<br>While Frozen, enemy targets cannot take any actions, and at the start of their turn, they receive <u>Additional Ice DMG</u> equal to <color style='color:#f29e38;'><b>#4[p]</b></color> of Misha's ATK.<br>This Ultimate can possess up to <b>#5[f]</b> Hits Per Action. After the Ultimate is used, its Hits Per Action will be reset to the default level.",
+            "Desc": "Has <b>#1[f]</b> Hits Per Action by default. First, uses 1 hit to deal Ice DMG equal to @<b>#2[p]</b># of Misha's ATK to a single target enemy. Then, the rest of the hits each deals Ice DMG equal to @<b>#2[p]</b># of Misha's ATK to a single random enemy. Just before each hit lands, there is a @<b>#3[p]</b># <u>base chance</u> to Freeze the target, lasting for 1 turn.<br>While Frozen, enemy targets cannot take any actions, and at the start of their turn, they receive <u>Additional Ice DMG</u> equal to @<b>#4[p]</b># of Misha's ATK.<br>This Ultimate can possess up to <b>#5[f]</b> Hits Per Action. After the Ultimate is used, its Hits Per Action will be reset to the default level.",
             "Params": [
                 [
                     3.0,
@@ -537,7 +537,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Talent",
             "Tag": "Enhance",
-            "Desc": "Whenever any ally consumes 1 Skill Point, Misha's next Ultimate delivers <b>#2[f]</b> more Hits Per Action and Misha regenerates <color style='color:#f29e38;'><b>#1[f]</b></color> Energy.",
+            "Desc": "Whenever any ally consumes 1 Skill Point, Misha's next Ultimate delivers <b>#2[f]</b> more Hits Per Action and Misha regenerates @<b>#1[f]</b># Energy.",
             "Params": [
                 [
                     1.0,
