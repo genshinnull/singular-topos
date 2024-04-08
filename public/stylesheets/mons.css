@@ -124,6 +124,11 @@ popdialog {
     line-height: 1.55;
 }
 
+.a_section {
+    margin-top: 8px;
+    margin-bottom: 8px;
+}
+
 .dmg_show {
     margin: 5px;
     font-size: 15px;
