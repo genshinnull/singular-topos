@@ -150,7 +150,8 @@ var _monsterskill = {
         "SP": 0,
         "Status": [
             210020201
-        ]
+        ],
+        "S": "[ 0.3 , 0 , 2 ]"
     },
     "100203001": {
         "Key": "Skill01",
@@ -270,7 +271,8 @@ var _monsterskill = {
         "Threat": true,
         "Status": [
             210020201
-        ]
+        ],
+        "S": "[ 0.5 , 1 ]"
     },
     "100301201": {
         "Key": "Skill01",
@@ -370,7 +372,8 @@ var _monsterskill = {
         "SP": 0,
         "Status": [
             210030201
-        ]
+        ],
+        "S": "[ 2 ]"
     },
     "100402101": {
         "Key": "Skill01",
@@ -424,7 +427,8 @@ var _monsterskill = {
         "SP": 0,
         "Status": [
             210030201
-        ]
+        ],
+        "S": "[ 2 ]"
     },
     "100402201": {
         "Key": "Skill01",
@@ -457,7 +461,8 @@ var _monsterskill = {
         "Status": [
             210040223,
             210040224
-        ]
+        ],
+        "S": "[ 1 , 1.2 , 0.3 , 0.5 ]"
     },
     "100402204": {
         "Key": "Skill04",
@@ -482,7 +487,8 @@ var _monsterskill = {
         "SP": 0,
         "Status": [
             210030201
-        ]
+        ],
+        "S": "[ 2 , 0.7 ]"
     },
     "100402208": {
         "Key": "Skill08",
@@ -550,7 +556,8 @@ var _monsterskill = {
         "Status": [
             210040223,
             210040224
-        ]
+        ],
+        "S": "[ 1 , 1.33 , 0.3 , 0.5 , 1.1 ]"
     },
     "100402304": {
         "Key": "Skill04",
@@ -575,7 +582,8 @@ var _monsterskill = {
         "SP": 0,
         "Status": [
             210030201
-        ]
+        ],
+        "S": "[ 2 , 0.7 ]"
     },
     "100402308": {
         "Key": "Skill08",
@@ -664,7 +672,8 @@ var _monsterskill = {
         "SP": 0,
         "Status": [
             210040114
-        ]
+        ],
+        "S": "[ 0.25 ]"
     },
     "100401101": {
         "Key": "Skill01",
@@ -719,7 +728,8 @@ var _monsterskill = {
         "SP": 0,
         "Status": [
             210040114
-        ]
+        ],
+        "S": "[ 0.3 ]"
     },
     "100401106": {
         "Key": "Skill07",
@@ -741,7 +751,8 @@ var _monsterskill = {
         "SP": 0,
         "Status": [
             210040111
-        ]
+        ],
+        "S": "[ 1.5 , 10 , 1.125 , 0.1 , 1 , 0 ]"
     },
     "100401201": {
         "Key": "Skill01",
@@ -796,7 +807,8 @@ var _monsterskill = {
         "SP": 0,
         "Status": [
             210040114
-        ]
+        ],
+        "S": "[ 0.3 ]"
     },
     "100401206": {
         "Key": "Skill07",
@@ -818,7 +830,8 @@ var _monsterskill = {
         "SP": 0,
         "Status": [
             210040111
-        ]
+        ],
+        "S": "[ 1.5 , 10 , 1.125 , 0.1 , 1.66 , 0.5 ]"
     },
     "100403001": {
         "Key": "Skill01",
@@ -873,7 +886,8 @@ var _monsterskill = {
         "Name": "Combat Redeployment",
         "Desc": "ブローニャ以外の指定した敵単体のすべてのデバフを解除し、即座に行動させ、その敵の与ダメージを小幅アップさせる。",
         "P": "1",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 0.2 , 1 ]"
     },
     "100403104": {
         "Key": "Skill04",
@@ -915,7 +929,8 @@ var _monsterskill = {
         "Name": "Heartless Annihilator Call",
         "Desc": "「無尽なる冬の槊」を召喚する。",
         "P": "1",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 0 , 0.8 ]"
     },
     "100501005": {
         "Key": "Skill07",
@@ -968,7 +983,8 @@ var _monsterskill = {
         "Name": "Creator's Resolve",
         "Desc": "段階進行後に速度小幅アップ、攻撃が虚数属性に変化。",
         "P": "1",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 0.6 , 0.888 , 20 ]"
     },
     "100501101": {
         "Key": "Skill01",
@@ -998,7 +1014,8 @@ var _monsterskill = {
         "Name": "Heartless Annihilator Call",
         "Desc": "「無尽なる冬の槊」を召喚する。",
         "P": "1",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 0 , 0.8 ]"
     },
     "100501108": {
         "Key": "Skill10",
@@ -1039,7 +1056,8 @@ var _monsterskill = {
         "Name": "Heartless Annihilator Call",
         "Desc": "「無尽なる冬の槊」を召喚する。",
         "P": "1",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 0.3 , 0.8 ]"
     },
     "100501205": {
         "Key": "Skill07",
@@ -1092,7 +1110,8 @@ var _monsterskill = {
         "Name": "Creator's Resolve",
         "Desc": "段階進行後に速度アップ、攻撃が虚数属性に変化。",
         "P": "1",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 0.75 , 0.888 , 40 ]"
     },
     "101201001": {
         "Key": "Skill01",
@@ -1110,14 +1129,16 @@ var _monsterskill = {
         "Name": "Self-Healing Module",
         "Desc": "敵全体のHPを回復。",
         "P": "1",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 0.25 ]"
     },
     "101201102": {
         "Key": "Skill05",
         "Name": "Self-Healing Module",
         "Desc": "敵全体のHPを回復。",
         "P": "1",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 0.25 ]"
     },
     "101202001": {
         "Key": "Skill01",
@@ -1155,7 +1176,8 @@ var _monsterskill = {
         "Desc": "HPが0になる攻撃を受けた後、隣接する敵に炎属性ダメージを与える。",
         "P": "1",
         "SP": 0,
-        "Elem": "Fire"
+        "Elem": "Fire",
+        "S": "[ 1.2 , 60 ]"
     },
     "101202102": {
         "Key": "Skill02",
@@ -1182,7 +1204,8 @@ var _monsterskill = {
         "Desc": "HPが0になる攻撃を受けた後、隣接する敵に炎属性ダメージを与える。",
         "P": "1",
         "SP": 0,
-        "Elem": "Fire"
+        "Elem": "Fire",
+        "S": "[ 1.2 , 60 ]"
     },
     "101203001": {
         "Key": "Skill01",
@@ -1204,7 +1227,8 @@ var _monsterskill = {
         "Elem": "Phys",
         "Status": [
             210040204
-        ]
+        ],
+        "S": "[ 0.5 ]"
     },
     "101204005": {
         "Key": "Skill04",
@@ -1237,7 +1261,8 @@ var _monsterskill = {
         "Status": [
             210120401,
             210120402
-        ]
+        ],
+        "S": "[ 2 ]"
     },
     "101204104": {
         "Key": "Skill03",
@@ -1248,7 +1273,8 @@ var _monsterskill = {
         "Elem": "Phys",
         "Status": [
             210040113
-        ]
+        ],
+        "S": "[ 0.5 , 0.5 ]"
     },
     "101204105": {
         "Key": "Skill04",
@@ -1258,7 +1284,8 @@ var _monsterskill = {
         "SP": 10.0,
         "Status": [
             210040113
-        ]
+        ],
+        "S": "[ 0.5 ]"
     },
     "101204106": {
         "Key": "Skill05",
@@ -1281,7 +1308,8 @@ var _monsterskill = {
         "Status": [
             210120411,
             210120402
-        ]
+        ],
+        "S": "[ 2 , 0 ]"
     },
     "101204204": {
         "Key": "Skill03",
@@ -1292,7 +1320,8 @@ var _monsterskill = {
         "Elem": "Phys",
         "Status": [
             210040113
-        ]
+        ],
+        "S": "[ 0.5 , 0.5 ]"
     },
     "101204205": {
         "Key": "Skill04",
@@ -1302,7 +1331,8 @@ var _monsterskill = {
         "SP": 10.0,
         "Status": [
             210040113
-        ]
+        ],
+        "S": "[ 0.5 ]"
     },
     "101204206": {
         "Key": "Skill05",
@@ -1325,7 +1355,8 @@ var _monsterskill = {
         "Status": [
             210120411,
             210120402
-        ]
+        ],
+        "S": "[ 2 , 0.5 ]"
     },
     "101301001": {
         "Key": "Skill05",
@@ -1342,14 +1373,16 @@ var _monsterskill = {
         "SP": 0,
         "Status": [
             30020010
-        ]
+        ],
+        "S": "[ 0.3 , 2 , 0.5 ]"
     },
     "101301003": {
         "Key": "Skill02",
         "Name": "Overcombust Order",
         "Desc": "チャージ状態に入り、次の行動で味方全体に「殲滅指示」を発動。",
         "P": "1",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 0.5 ]"
     },
     "101301004": {
         "Key": "Skill03",
@@ -1389,7 +1422,8 @@ var _monsterskill = {
         "SP": 0,
         "Status": [
             30020010
-        ]
+        ],
+        "S": "[ 0.3 , 2 , 1 ]"
     },
     "101301103": {
         "Key": "Skill02",
@@ -1399,7 +1433,8 @@ var _monsterskill = {
         "SP": 0,
         "Status": [
             210130101
-        ]
+        ],
+        "S": "[ 0.5 ]"
     },
     "101301104": {
         "Key": "Skill03",
@@ -1439,7 +1474,8 @@ var _monsterskill = {
         "SP": 0,
         "Status": [
             30020010
-        ]
+        ],
+        "S": "[ 0.3 , 2 , 1 ]"
     },
     "101301205": {
         "Key": "Skill02",
@@ -1449,7 +1485,8 @@ var _monsterskill = {
         "SP": 0,
         "Status": [
             210130101
-        ]
+        ],
+        "S": "[ 0.5 ]"
     },
     "101301206": {
         "Key": "Skill03",
@@ -1482,7 +1519,8 @@ var _monsterskill = {
         "SP": 0,
         "Status": [
             210130122
-        ]
+        ],
+        "S": "[ 0.6 , 2 ]"
     },
     "101301303": {
         "Key": "Skill05",
@@ -1499,7 +1537,8 @@ var _monsterskill = {
         "SP": 0,
         "Status": [
             30020010
-        ]
+        ],
+        "S": "[ 0.3 , 2 , 1 ]"
     },
     "101301305": {
         "Key": "Skill02",
@@ -1509,7 +1548,8 @@ var _monsterskill = {
         "SP": 0,
         "Status": [
             210130101
-        ]
+        ],
+        "S": "[ 0.5 ]"
     },
     "101301306": {
         "Key": "Skill03",
@@ -1716,7 +1756,8 @@ var _monsterskill = {
         "Status": [
             210130221,
             210130222
-        ]
+        ],
+        "S": "[ 0.6 , 0.2 , 2 ]"
     },
     "101302301": {
         "Key": "Skill06",
@@ -1888,7 +1929,8 @@ var _monsterskill = {
         "Name": "Power Amplification",
         "Desc": "敵全体の与ダメージを小幅アップする、与ダメージアップ効果は累積できる。",
         "P": "1 2",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 0.15 ]"
     },
     "101401113": {
         "Key": "Skill10",
@@ -1953,7 +1995,8 @@ var _monsterskill = {
         "Name": "Power Amplification",
         "Desc": "敵全体の与ダメージをアップする。",
         "P": "1 2 3",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 0.15 ]"
     },
     "101401213": {
         "Key": "Skill10",
@@ -2030,7 +2073,8 @@ var _monsterskill = {
         "SP": 0,
         "Status": [
             210230101
-        ]
+        ],
+        "S": "[ 06 , 3 ]"
     },
     "102301004": {
         "Key": "Skill01",
@@ -2040,7 +2084,8 @@ var _monsterskill = {
         "SP": 0,
         "Status": [
             210230102
-        ]
+        ],
+        "S": "[ 0.2 , 100 ]"
     },
     "102301005": {
         "Key": "Skill02",
@@ -2090,7 +2135,8 @@ var _monsterskill = {
         "SP": 0,
         "Status": [
             210230101
-        ]
+        ],
+        "S": "[ 06 , 3 ]"
     },
     "102301103": {
         "Key": "Skill01",
@@ -2100,7 +2146,8 @@ var _monsterskill = {
         "SP": 0,
         "Status": [
             210230102
-        ]
+        ],
+        "S": "[ 0.2 , 100 ]"
     },
     "102301104": {
         "Key": "Skill02",
@@ -2176,7 +2223,8 @@ var _monsterskill = {
         "SP": 0,
         "Status": [
             210230208
-        ]
+        ],
+        "S": "[ 0.5 ]"
     },
     "102302009": {
         "Key": "Skill09",
@@ -2234,7 +2282,8 @@ var _monsterskill = {
         "Status": [
             210230207,
             210230203
-        ]
+        ],
+        "S": "[ 0.5 ]"
     },
     "102302111": {
         "Key": "Skill11",
@@ -2334,7 +2383,8 @@ var _monsterskill = {
         "Status": [
             220220101,
             220220102
-        ]
+        ],
+        "S": "[ 0.5 , 0 , 0.5 ]"
     },
     "202202001": {
         "Key": "Skill01",
@@ -2442,7 +2492,8 @@ var _monsterskill = {
         "Name": "Mara-Summon",
         "Desc": "自身のHPを消費し、「魔陰の身・兵卒」を召喚する。",
         "P": "1",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 0.1 ]"
     },
     "202301005": {
         "Key": "SkillP01",
@@ -2453,7 +2504,8 @@ var _monsterskill = {
         "Status": [
             220220101,
             220230101
-        ]
+        ],
+        "S": "[ 025 ]"
     },
     "201101001": {
         "Key": "Skill01",
@@ -2506,7 +2558,8 @@ var _monsterskill = {
         "Elem": "Fire",
         "Status": [
             30010006
-        ]
+        ],
+        "S": "[ 0.4 , 1 , 0.3 , 2 , 30 ]"
     },
     "201301002": {
         "Key": "Skill01",
@@ -2553,7 +2606,8 @@ var _monsterskill = {
         "SP": 0,
         "Status": [
             220130102
-        ]
+        ],
+        "S": "[ 30 ]"
     },
     "201302001": {
         "Key": "Skill01",
@@ -2657,7 +2711,8 @@ var _monsterskill = {
         "Threat": true,
         "Status": [
             30020028
-        ]
+        ],
+        "S": "[ 2 , 2 , 1.5 , 0.5 , 1.2 ]"
     },
     "200401005": {
         "Key": "Skill04",
@@ -2730,7 +2785,8 @@ var _monsterskill = {
         "Threat": true,
         "Status": [
             30020028
-        ]
+        ],
+        "S": "[ 2 , 2.25 , 1.5 , 0.5 , 1.2 ]"
     },
     "200401105": {
         "Key": "Skill04",
@@ -2758,7 +2814,8 @@ var _monsterskill = {
         "Status": [
             220040112,
             30020028
-        ]
+        ],
+        "S": "[ 1 , 2 , 1.2 ]"
     },
     "200401107": {
         "Key": "PassiveSkill01",
@@ -2789,7 +2846,8 @@ var _monsterskill = {
         "SP": 0,
         "Status": [
             220040111
-        ]
+        ],
+        "S": "[ 02 , 0 , 0 , 1 ]"
     },
     "200401201": {
         "Key": "Skill01",
@@ -2841,7 +2899,8 @@ var _monsterskill = {
         "Threat": true,
         "Status": [
             30020028
-        ]
+        ],
+        "S": "[ 2 , 2.75 , 1.5 , 0.5 , 1.2 ]"
     },
     "200401205": {
         "Key": "Skill04",
@@ -2869,7 +2928,8 @@ var _monsterskill = {
         "Status": [
             220040112,
             30020028
-        ]
+        ],
+        "S": "[ 1 , 2 , 1.2 ]"
     },
     "200401207": {
         "Key": "PassiveSkill01",
@@ -2900,7 +2960,8 @@ var _monsterskill = {
         "SP": 0,
         "Status": [
             220040111
-        ]
+        ],
+        "S": "[ 02 , 0.5 , 0.5 , 1.66 ]"
     },
     "200402001": {
         "Key": "Skill01",
@@ -2922,7 +2983,8 @@ var _monsterskill = {
         "Status": [
             220040204,
             220040201
-        ]
+        ],
+        "S": "[ 50 , 0.1 ]"
     },
     "200402003": {
         "Key": "Skill03",
@@ -2994,28 +3056,32 @@ var _monsterskill = {
         "Name": "Pedicel: Wintry Wind",
         "Desc": "建木の枝先「厳風の梢」を召喚する。",
         "P": "1 2",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 0.5 ]"
     },
     "202401002": {
         "Key": "Skill02",
         "Name": "Pedicel: Marple Leaf",
         "Desc": "建木の枝先「黄葉の梢」を召喚する。",
         "P": "1 2",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 0 ]"
     },
     "202401003": {
         "Key": "Skill03",
         "Name": "Pedicel: Glorious Blooms",
         "Desc": "建木の枝先「万花の梢」を召喚する。",
         "P": "2",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 1 ]"
     },
     "202401004": {
         "Key": "Skill04",
         "Name": "Pedicel: Lavish Fruits",
         "Desc": "建木の枝先「嘉実の梢」を召喚する。",
         "P": "2",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 0 ]"
     },
     "202401005": {
         "Key": "Skill05",
@@ -3047,7 +3113,8 @@ var _monsterskill = {
         "SP": 0,
         "Status": [
             220240101
-        ]
+        ],
+        "S": "[ 2 , 1 ]"
     },
     "202401008": {
         "Key": "Skill08",
@@ -3095,7 +3162,8 @@ var _monsterskill = {
         "SP": 0,
         "Status": [
             220240101
-        ]
+        ],
+        "S": "[ 2 , 1 ]"
     },
     "202401108": {
         "Key": "Skill08",
@@ -3121,35 +3189,40 @@ var _monsterskill = {
         "SP": 0,
         "Status": [
             220240111
-        ]
+        ],
+        "S": "[ 0.1 , 04 ]"
     },
     "202401110": {
         "Key": "Skill10",
         "Name": "Pedicel: Ivy Allure",
         "Desc": "建木の枝先「厳風の梢」を2本召喚する。",
         "P": "1",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 0 , 1 ]"
     },
     "202401111": {
         "Key": "Skill11",
         "Name": "Pedicel: Willow Sprig",
         "Desc": "建木の枝先「黄葉の梢」を2本召喚する。",
         "P": "1",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 0 , 0.5 ]"
     },
     "202401112": {
         "Key": "Skill12",
         "Name": "Pedicel: Hazel Lush",
         "Desc": "建木の枝先「黄葉の梢」を2本、「厳風の梢」を1本、「万花の梢」を1本召喚する。",
         "P": "2",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 1 , 0.5 , 0 , 0.5 ]"
     },
     "202401113": {
         "Key": "Skill13",
         "Name": "Pedicel: Entwined Vines",
         "Desc": "建木の枝先「嘉実の梢」を2本、「黄葉の梢」を1本、「厳風の梢」を1本召喚する。",
         "P": "3",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 0.5 , 1 , 0 , 0.5 ]"
     },
     "202401114": {
         "Key": "Skill14",
@@ -3159,7 +3232,8 @@ var _monsterskill = {
         "SP": 0,
         "Status": [
             220240112
-        ]
+        ],
+        "S": "[ 0.15 , 0 , 1 ]"
     },
     "202207001": {
         "Key": "Skill01",
@@ -3183,7 +3257,8 @@ var _monsterskill = {
         "SP": 0,
         "Status": [
             220220802
-        ]
+        ],
+        "S": "[ 0.2 , 2 ]"
     },
     "202208002": {
         "Key": "Skill02",
@@ -3211,7 +3286,8 @@ var _monsterskill = {
         "Name": "Last Spring",
         "Desc": "敵全体のHPを回復。",
         "P": "1",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 0.25 ]"
     },
     "202210001": {
         "Key": "Skill01",
@@ -3257,7 +3333,8 @@ var _monsterskill = {
         "SP": 0,
         "Status": [
             220220802
-        ]
+        ],
+        "S": "[ 0.3 , 2 ]"
     },
     "202208102": {
         "Key": "Skill02",
@@ -3289,7 +3366,8 @@ var _monsterskill = {
         "Name": "Last Spring",
         "Desc": "敵全体のHPを回復。",
         "P": "1",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 0.25 ]"
     },
     "202210101": {
         "Key": "Skill01",
@@ -3352,14 +3430,16 @@ var _monsterskill = {
         "SP": 0,
         "Status": [
             280010301
-        ]
+        ],
+        "S": "[ 0.3 , 2 ]"
     },
     "800103003": {
         "Key": "PassiveSkill01",
         "Name": "Energy Burst",
         "Desc": "HPが0になる攻撃を受けた後、味方全体のEPを回復する。",
         "P": "1",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 15 ]"
     },
     "800201001": {
         "Key": "Skill01",
@@ -3532,7 +3612,8 @@ var _monsterskill = {
         "Elem": "Fire",
         "Status": [
             280020601
-        ]
+        ],
+        "S": "[ 0.55 , 5 ]"
     },
     "800207001": {
         "Key": "Skill01",
@@ -3563,7 +3644,8 @@ var _monsterskill = {
         "SP": 0,
         "Status": [
             280020701
-        ]
+        ],
+        "S": "[ 0.7 , 1 ]"
     },
     "800208001": {
         "Key": "Skill01",
@@ -3594,7 +3676,8 @@ var _monsterskill = {
         "SP": 0,
         "Status": [
             280020801
-        ]
+        ],
+        "S": "[ 30 ]"
     },
     "800208101": {
         "Key": "Skill01",
@@ -3625,7 +3708,8 @@ var _monsterskill = {
         "SP": 0,
         "Status": [
             280020801
-        ]
+        ],
+        "S": "[ 20 ]"
     },
     "800209001": {
         "Key": "Skill01",
@@ -3673,7 +3757,8 @@ var _monsterskill = {
         "Elem": "Ice",
         "Status": [
             280030101
-        ]
+        ],
+        "S": "[ 0 , 0 , 120 ]"
     },
     "800301003": {
         "Key": "Skill03",
@@ -3717,7 +3802,8 @@ var _monsterskill = {
         "Elem": "Ice",
         "Status": [
             280030101
-        ]
+        ],
+        "S": "[ 0 , 0 , 120 ]"
     },
     "800301103": {
         "Key": "Skill03",
@@ -3772,7 +3858,8 @@ var _monsterskill = {
         "SP": 0,
         "Status": [
             280030202
-        ]
+        ],
+        "S": "[ 0 , 0 , 60 , 0 ]"
     },
     "800302003": {
         "Key": "Skill05",
@@ -3795,7 +3882,8 @@ var _monsterskill = {
         "Name": "Molten Fusion",
         "Desc": "攻撃力をアップする、弱点撃破されると効果が解除される。",
         "P": "1",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 0.3 ]"
     },
     "800302101": {
         "Key": "Skill01",
@@ -3820,7 +3908,8 @@ var _monsterskill = {
         "SP": 0,
         "Status": [
             280030202
-        ]
+        ],
+        "S": "[ 0 , 0 , 60 , 0 ]"
     },
     "800302103": {
         "Key": "Skill05",
@@ -3843,7 +3932,8 @@ var _monsterskill = {
         "Name": "Molten Fusion",
         "Desc": "自身の攻撃力をアップ。",
         "P": "1",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 0.3 ]"
     },
     "800302105": {
         "Key": "Skill08",
@@ -4076,7 +4166,8 @@ var _monsterskill = {
         "SP": 0,
         "Status": [
             30020013
-        ]
+        ],
+        "S": "[ 0.1 , 0.2 , 0.5 ]"
     },
     "800304004": {
         "Key": "Skill05",
@@ -4132,7 +4223,8 @@ var _monsterskill = {
         "SP": 0,
         "Status": [
             30020013
-        ]
+        ],
+        "S": "[ 0.1 , 0.4 , 0.5 ]"
     },
     "800304104": {
         "Key": "Skill05",
@@ -4197,7 +4289,8 @@ var _monsterskill = {
         "Elem": "Quantum",
         "Status": [
             280120201
-        ]
+        ],
+        "S": "[ 1 , 0.1 ]"
     },
     "801202002": {
         "Key": "Skill02",
@@ -4219,7 +4312,8 @@ var _monsterskill = {
         "Elem": "Quantum",
         "Status": [
             280120201
-        ]
+        ],
+        "S": "[ 1 , 0.1 ]"
     },
     "801202102": {
         "Key": "Skill02",
@@ -4472,7 +4566,8 @@ var _monsterskill = {
         "Name": "Burgeoning Bloom",
         "Desc": "「豊穣の玄蓮」を召喚する。",
         "P": "1",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 0.5 , 1 ]"
     },
     "801502005": {
         "Key": "Skill05",
@@ -4507,7 +4602,8 @@ var _monsterskill = {
             280150202,
             280150204,
             280150208
-        ]
+        ],
+        "S": "[ 1 ]"
     },
     "801502009": {
         "Key": "Skill09",
@@ -4549,7 +4645,8 @@ var _monsterskill = {
         "Name": "Burgeoning Bloom",
         "Desc": "「豊穣の玄蓮」を召喚する。",
         "P": "3",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 0.5 , 1 ]"
     },
     "801502013": {
         "Key": "Skill13",
@@ -4561,7 +4658,8 @@ var _monsterskill = {
             280150202,
             280150204,
             280150208
-        ]
+        ],
+        "S": "[ 1 ]"
     },
     "801502101": {
         "Key": "Skill01",
@@ -4601,7 +4699,8 @@ var _monsterskill = {
         "Name": "Burgeoning Bloom",
         "Desc": "「豊穣の玄蓮」を召喚する。",
         "P": "1",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 0.5 , 1 ]"
     },
     "801502105": {
         "Key": "Skill05",
@@ -4636,7 +4735,8 @@ var _monsterskill = {
             280150202,
             280150204,
             280150208
-        ]
+        ],
+        "S": "[ 1 ]"
     },
     "801502109": {
         "Key": "Skill09",
@@ -4678,7 +4778,8 @@ var _monsterskill = {
         "Name": "Burgeoning Bloom",
         "Desc": "「豊穣の玄蓮」を召喚する。",
         "P": "3",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 0.5 , 1 ]"
     },
     "801502113": {
         "Key": "Skill13",
@@ -4690,21 +4791,24 @@ var _monsterskill = {
             280150202,
             280150204,
             280150208
-        ]
+        ],
+        "S": "[ 1 ]"
     },
     "801220001": {
         "Key": "Skill01",
         "Name": "Samsara",
         "Desc": "味方のSPを1減らす。",
         "P": "1",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 1 ]"
     },
     "801220003": {
         "Key": "PassiveSkill01",
         "Name": "Moksha",
         "Desc": "HPが0になる攻撃を受けた後、味方のSPを3回復する。",
         "P": "1",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 3 ]"
     },
     "801220002": {
         "Key": "PassiveSkill02",
@@ -4714,21 +4818,24 @@ var _monsterskill = {
         "SP": 0,
         "Status": [
             280150203
-        ]
+        ],
+        "S": "[ 0.5 ]"
     },
     "801220101": {
         "Key": "Skill01",
         "Name": "Samsara",
         "Desc": "味方のSPを1減らす。",
         "P": "1",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 1 ]"
     },
     "801220103": {
         "Key": "PassiveSkill01",
         "Name": "Moksha",
         "Desc": "HPが0になる攻撃を受けた後、味方のSPを3回復する。",
         "P": "1",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 3 ]"
     },
     "801220102": {
         "Key": "PassiveSkill02",
@@ -4738,21 +4845,24 @@ var _monsterskill = {
         "SP": 0,
         "Status": [
             280150203
-        ]
+        ],
+        "S": "[ 0.5 ]"
     },
     "801220201": {
         "Key": "Skill01",
         "Name": "Samsara",
         "Desc": "味方のSPを1減らす。",
         "P": "1",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 1 ]"
     },
     "801220203": {
         "Key": "PassiveSkill01",
         "Name": "Moksha",
         "Desc": "HPが0になる攻撃を受けた後、味方のSPを3回復する。",
         "P": "1",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 3 ]"
     },
     "801220202": {
         "Key": "PassiveSkill02",
@@ -4762,21 +4872,24 @@ var _monsterskill = {
         "SP": 0,
         "Status": [
             280150203
-        ]
+        ],
+        "S": "[ 0.5 ]"
     },
     "801220301": {
         "Key": "Skill01",
         "Name": "Samsara",
         "Desc": "味方のSPを1減らす。",
         "P": "1",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 1 ]"
     },
     "801220303": {
         "Key": "PassiveSkill01",
         "Name": "Moksha",
         "Desc": "HPが0になる攻撃を受けた後、味方のSPを3回復する。",
         "P": "1",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 3 ]"
     },
     "801220302": {
         "Key": "PassiveSkill02",
@@ -4786,7 +4899,8 @@ var _monsterskill = {
         "SP": 0,
         "Status": [
             280150203
-        ]
+        ],
+        "S": "[ 0.5 ]"
     },
     "801221001": {
         "Key": "Skill03",
@@ -4796,7 +4910,8 @@ var _monsterskill = {
         "SP": 10.0,
         "Status": [
             30020030
-        ]
+        ],
+        "S": "[ 0.4 , 2 , 1 ]"
     },
     "801221003": {
         "Key": "Skill04",
@@ -4805,7 +4920,8 @@ var _monsterskill = {
         "P": "1",
         "SP": 20.0,
         "Elem": "Elec",
-        "Threat": true
+        "Threat": true,
+        "S": "[ 0.59 ]"
     },
     "801221005": {
         "Key": "PassiveSkill01",
@@ -4827,7 +4943,8 @@ var _monsterskill = {
             280150204,
             280150208,
             280150205
-        ]
+        ],
+        "S": "[ 0.5 , 0.5 ]"
     },
     "801221101": {
         "Key": "Skill03",
@@ -4837,7 +4954,8 @@ var _monsterskill = {
         "SP": 20.0,
         "Status": [
             30020030
-        ]
+        ],
+        "S": "[ 0.4 , 2 , 1 ]"
     },
     "801221103": {
         "Key": "Skill04",
@@ -4846,7 +4964,8 @@ var _monsterskill = {
         "P": "1",
         "SP": 40.0,
         "Elem": "Imaginary",
-        "Threat": true
+        "Threat": true,
+        "S": "[ 0.59 ]"
     },
     "801221105": {
         "Key": "PassiveSkill01",
@@ -4868,7 +4987,8 @@ var _monsterskill = {
             280150204,
             280150208,
             280150205
-        ]
+        ],
+        "S": "[ 0.5 , 0.5 ]"
     },
     "801221201": {
         "Key": "Skill03",
@@ -4878,7 +4998,8 @@ var _monsterskill = {
         "SP": 10.0,
         "Status": [
             30020030
-        ]
+        ],
+        "S": "[ 0.4 , 2 , 1 ]"
     },
     "801221203": {
         "Key": "Skill04",
@@ -4887,7 +5008,8 @@ var _monsterskill = {
         "P": "1",
         "SP": 20.0,
         "Elem": "Elec",
-        "Threat": true
+        "Threat": true,
+        "S": "[ 0.59 ]"
     },
     "801221205": {
         "Key": "PassiveSkill01",
@@ -4909,7 +5031,8 @@ var _monsterskill = {
             280150204,
             280150208,
             280150205
-        ]
+        ],
+        "S": "[ 0.5 , 0.5 ]"
     },
     "801221301": {
         "Key": "Skill03",
@@ -4919,7 +5042,8 @@ var _monsterskill = {
         "SP": 20.0,
         "Status": [
             30020030
-        ]
+        ],
+        "S": "[ 0.4 , 2 , 1 ]"
     },
     "801221303": {
         "Key": "Skill04",
@@ -4928,7 +5052,8 @@ var _monsterskill = {
         "P": "1",
         "SP": 40.0,
         "Elem": "Imaginary",
-        "Threat": true
+        "Threat": true,
+        "S": "[ 0.59 ]"
     },
     "801221305": {
         "Key": "PassiveSkill01",
@@ -4950,7 +5075,8 @@ var _monsterskill = {
             280150204,
             280150208,
             280150205
-        ]
+        ],
+        "S": "[ 0.5 , 0.5 ]"
     },
     "802201001": {
         "Key": "Skill01",
@@ -4987,7 +5113,8 @@ var _monsterskill = {
         "Elem": "Wind",
         "Status": [
             280240103
-        ]
+        ],
+        "S": "[ 0.5 , 1 , 0.1 , 3 , 10 , 30 ]"
     },
     "802202001": {
         "Key": "Skill01",
@@ -5021,7 +5148,8 @@ var _monsterskill = {
         "Elem": "Wind",
         "Status": [
             280240103
-        ]
+        ],
+        "S": "[ 0.6 , 2 , 0.1 , 3 , 10 , 30 ]"
     },
     "802401001": {
         "Key": "Skill01",
@@ -5102,7 +5230,8 @@ var _monsterskill = {
         "SP": 0,
         "Status": [
             280240102
-        ]
+        ],
+        "S": "[ 08 , 08 ]"
     },
     "802401009": {
         "Key": "PassiveSkill02",
@@ -5113,7 +5242,8 @@ var _monsterskill = {
         "Elem": "Wind",
         "Status": [
             280240103
-        ]
+        ],
+        "S": "[ 0.2 , 2 , 0.1 , 3 , 10 , 30 ]"
     },
     "803201001": {
         "Key": "Skill01",
@@ -5134,7 +5264,8 @@ var _monsterskill = {
         "SP": 0,
         "Status": [
             280330101
-        ]
+        ],
+        "S": "[ 0.5 ]"
     },
     "803202001": {
         "Key": "Skill01",
@@ -5156,7 +5287,8 @@ var _monsterskill = {
         "SP": 0,
         "Status": [
             280330101
-        ]
+        ],
+        "S": "[ 0.5 ]"
     },
     "803301001": {
         "Key": "Skill01",
@@ -5203,7 +5335,8 @@ var _monsterskill = {
         "Name": "Team Building",
         "Desc": "「平社員・外勤」または「平社員・警備」を召喚する。すべての「平社員・外勤」と「平社員・警備」が「KPI」を1獲得する。",
         "P": "1",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 1 , 0.5 ]"
     },
     "803301002": {
         "Key": "Skill06",
@@ -5224,7 +5357,8 @@ var _monsterskill = {
         "SP": 0,
         "Status": [
             280330101
-        ]
+        ],
+        "S": "[ 0.5 ]"
     },
     "800305001": {
         "Key": "Skill01",
@@ -5290,7 +5424,8 @@ var _monsterskill = {
         "SP": 0,
         "Status": [
             280130202
-        ]
+        ],
+        "S": "[ 08 , 2 , 5 , 0.75 , 2 , 5 ]"
     },
     "800305102": {
         "Key": "Skill03",
@@ -5341,7 +5476,8 @@ var _monsterskill = {
         "SP": 0,
         "Status": [
             280130202
-        ]
+        ],
+        "S": "[ 08 , 2 , 10 , 0.75 , 3 , 5 ]"
     },
     "800305109": {
         "Key": "Skill09",
@@ -5349,7 +5485,8 @@ var _monsterskill = {
         "Desc": "「風の造物」を召喚する。",
         "P": "1",
         "SP": 0,
-        "Elem": "Wind"
+        "Elem": "Wind",
+        "S": "[ 0 , 0.5 ]"
     },
     "202303001": {
         "Key": "Skill01",
@@ -5417,7 +5554,8 @@ var _monsterskill = {
         "Threat": true,
         "Status": [
             30020030
-        ]
+        ],
+        "S": "[ 0.3 , 2 , 1 ]"
     },
     "801501001": {
         "Key": "PassiveSkill02",
@@ -5428,7 +5566,8 @@ var _monsterskill = {
         "Elem": "Quantum",
         "Status": [
             280150102
-        ]
+        ],
+        "S": "[ 9 ]"
     },
     "801214001": {
         "Key": "Skill01",
@@ -5477,7 +5616,8 @@ var _monsterskill = {
         "SP": 0,
         "Status": [
             280150103
-        ]
+        ],
+        "S": "[ 0.6 , 2 ]"
     },
     "801314102": {
         "Key": "Skill08",
@@ -5487,7 +5627,8 @@ var _monsterskill = {
         "SP": 0,
         "Status": [
             280150103
-        ]
+        ],
+        "S": "[ 0.6 , 2 ]"
     },
     "801314103": {
         "Key": "Skill09",
@@ -5497,7 +5638,8 @@ var _monsterskill = {
         "SP": 0,
         "Status": [
             280150103
-        ]
+        ],
+        "S": "[ 0.6 , 2 ]"
     },
     "801314104": {
         "Key": "Skill10",
@@ -5516,7 +5658,8 @@ var _monsterskill = {
         "Desc": "チャージ状態に入り、次の行動で味方全体に「終末降臨」を発動。",
         "P": "2",
         "SP": 0,
-        "Elem": "Quantum"
+        "Elem": "Quantum",
+        "S": "[ 0.6 , 1 ]"
     },
     "801314106": {
         "Key": "Skill12",
@@ -5580,7 +5723,8 @@ var _monsterskill = {
         "Elem": "Quantum",
         "Status": [
             280150102
-        ]
+        ],
+        "S": "[ 9 ]"
     },
     "801214301": {
         "Key": "Skill01",
@@ -5623,7 +5767,8 @@ var _monsterskill = {
         "SP": 0,
         "Status": [
             280150103
-        ]
+        ],
+        "S": "[ 0.2 , 2 ]"
     },
     "801314402": {
         "Key": "Skill08",
@@ -5633,7 +5778,8 @@ var _monsterskill = {
         "SP": 0,
         "Status": [
             280150103
-        ]
+        ],
+        "S": "[ 0.2 , 2 ]"
     },
     "801314403": {
         "Key": "Skill09",
@@ -5643,7 +5789,8 @@ var _monsterskill = {
         "SP": 0,
         "Status": [
             280150103
-        ]
+        ],
+        "S": "[ 0.2 , 2 ]"
     },
     "801314404": {
         "Key": "Skill10",
@@ -5662,7 +5809,8 @@ var _monsterskill = {
         "Desc": "チャージ状態に入り、次の行動で味方全体に「終末降臨」を発動。",
         "P": "2",
         "SP": 0,
-        "Elem": "Quantum"
+        "Elem": "Quantum",
+        "S": "[ 0.2 , 1 ]"
     },
     "801314406": {
         "Key": "Skill12",
@@ -5747,7 +5895,8 @@ var _monsterskill = {
         "Name": "Rallying Howl",
         "Desc": "自身の残りHPと同じHPを持つ「狽影」を1体召喚する。",
         "P": "1",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 0.8 ]"
     },
     "202205101": {
         "Key": "Skill01",
@@ -5797,7 +5946,8 @@ var _monsterskill = {
         "SP": 0,
         "Status": [
             220230205
-        ]
+        ],
+        "S": "[ 0.2 , 2 , 3 ]"
     },
     "202302004": {
         "Key": "Skill04",
@@ -5929,7 +6079,8 @@ var _monsterskill = {
         "Name": "",
         "Desc": "",
         "P": "1",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 1 , 0.2 , 2 ]"
     },
     "300101001": {
         "Key": "Skill01",
@@ -5996,7 +6147,8 @@ var _monsterskill = {
         "Status": [
             220130112,
             220130111
-        ]
+        ],
+        "S": "[ 0.75 ]"
     },
     "202301101": {
         "Key": "Skill01",
@@ -6038,7 +6190,8 @@ var _monsterskill = {
         "Desc": "自身のHPを消費し、魔陰の身・兵卒と薬王秘伝・内丹士を召喚する。同時に残りHP割合が最も低い味方をロックオンし、敵全体が集中攻撃するよう命じる。",
         "P": "1",
         "SP": 0,
-        "Threat": true
+        "Threat": true,
+        "S": "[ 0.15 , 0.25 , 0.5 , 0.75 , 1 , 2 ]"
     },
     "202301106": {
         "Key": "SkillP01",
@@ -6049,7 +6202,8 @@ var _monsterskill = {
         "Status": [
             220220101,
             220230101
-        ]
+        ],
+        "S": "[ 03 ]"
     },
     "800206101": {
         "Key": "Skill01",
@@ -6078,7 +6232,8 @@ var _monsterskill = {
         "Desc": "味方が敵を攻撃した後、味方全体に攻撃を行う、攻撃回数は味方の攻撃が命中した敵の数に相当する。",
         "P": "1",
         "SP": 0,
-        "Elem": "Fire"
+        "Elem": "Fire",
+        "S": "[ 0.55 , 5 ]"
     },
     "800207101": {
         "Key": "Skill01",
@@ -6106,7 +6261,8 @@ var _monsterskill = {
         "Name": "C—Cure You",
         "Desc": "豊穣プーマン以外の敵が味方の攻撃を受けると、自身のHPを消費して、攻撃を受けた敵のHPを回復する。",
         "P": "1",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 0.7 , 1 ]"
     },
     "800208201": {
         "Key": "Skill01",
@@ -6134,7 +6290,8 @@ var _monsterskill = {
         "Name": "P—Protect You",
         "Desc": "戦闘に入る時、敵全体に「ま…守ってあげる」を発動する。「ま…守ってあげる」1層につき、持続ダメージ以外のすべてのダメージを1回防げる。「ま…守ってあげる」の層数は敵全体で共有される。",
         "P": "1",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 30 ]"
     },
     "800205401": {
         "Key": "Skill01",
@@ -6226,7 +6383,8 @@ var _monsterskill = {
         "Desc": "",
         "P": "1",
         "SP": 10.0,
-        "Elem": "Phys"
+        "Elem": "Phys",
+        "S": "[ 3 ]"
     },
     "300208902": {
         "Key": "Skill02",
@@ -6234,7 +6392,8 @@ var _monsterskill = {
         "Desc": "",
         "P": "1",
         "SP": 0,
-        "Elem": "Phys"
+        "Elem": "Phys",
+        "S": "[ 2 , 0.3 , 2 , 08 , 100 ]"
     },
     "800209101": {
         "Key": "Skill01",
@@ -6263,7 +6422,8 @@ var _monsterskill = {
         "Desc": "指定した味方単体に風属性ダメージを与え、高確率で風化状態にする。",
         "P": "1",
         "SP": 10.0,
-        "Elem": "Wind"
+        "Elem": "Wind",
+        "S": "[ 0.3 ]"
     },
     "800305202": {
         "Key": "Skill03",
@@ -6271,7 +6431,8 @@ var _monsterskill = {
         "Desc": "指定した味方単体および隣接する味方に少量の風属性ダメージを与え、確率で攻撃を受けた味方を風化状態にする。",
         "P": "1",
         "SP": 10.0,
-        "Elem": "Wind"
+        "Elem": "Wind",
+        "S": "[ 0.2 ]"
     },
     "800305203": {
         "Key": "Skill04",
@@ -6287,14 +6448,16 @@ var _monsterskill = {
         "P": "1",
         "SP": 15.0,
         "Elem": "Wind",
-        "Threat": true
+        "Threat": true,
+        "S": "[ 6 ]"
     },
     "800305205": {
         "Key": "PassiveSkillInitiate",
         "Name": "Storm Cyclone",
         "Desc": "風化状態の味方を攻撃した後、攻撃力が小幅アップする。弱点撃破されると効果が解除される。",
         "P": "1",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 08 , 2 , 5 , 0.75 , 2 , 5 ]"
     },
     "801301301": {
         "Key": "Skill01",
@@ -6302,7 +6465,8 @@ var _monsterskill = {
         "Desc": "指定した味方単体に量子属性ダメージを与える。",
         "P": "1",
         "SP": 10.0,
-        "Elem": "Quantum"
+        "Elem": "Quantum",
+        "S": "[ 0.3 ]"
     },
     "801301302": {
         "Key": "Skill02",
@@ -6310,7 +6474,8 @@ var _monsterskill = {
         "Desc": "指定した味方単体に量子属性ダメージを与える。",
         "P": "1",
         "SP": 15.0,
-        "Elem": "Quantum"
+        "Elem": "Quantum",
+        "S": "[ 0.4 ]"
     },
     "801301303": {
         "Key": "Skill03",
@@ -6318,7 +6483,8 @@ var _monsterskill = {
         "Desc": "指定した味方単体および隣接する味方に少量の量子属性ダメージを与える。",
         "P": "1",
         "SP": 10.0,
-        "Elem": "Quantum"
+        "Elem": "Quantum",
+        "S": "[ 7 ]"
     },
     "801301304": {
         "Key": "Skill04",
@@ -6335,7 +6501,8 @@ var _monsterskill = {
         "P": "1",
         "SP": 25.0,
         "Elem": "Quantum",
-        "Threat": true
+        "Threat": true,
+        "S": "[ 7 , 0.5 , 0.8 ]"
     },
     "300203001": {
         "Key": "Skill01",
@@ -6353,7 +6520,8 @@ var _monsterskill = {
         "Name": "Libation of Sweetness",
         "Desc": "HPが0になる攻撃を受けた後、隣接する敵に物理ダメージを与え、速度をアップさせ、裂創状態にする。",
         "P": "1",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 2 , 0.3 , 2 , 025 , 100 , 01 ]"
     },
     "800205801": {
         "Key": "Skill01",
@@ -6468,7 +6636,8 @@ var _monsterskill = {
         "SP": 0,
         "Status": [
             230020301
-        ]
+        ],
+        "S": "[ 4 ]"
     },
     "302401001": {
         "Key": "Skill01",
@@ -6498,7 +6667,8 @@ var _monsterskill = {
         "Name": "Spear & Shield",
         "Desc": "ランダムで「槍先」、「盾」、「叙勲」の彫刻を召喚する。",
         "P": "1 2",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 1 , 0.5 , 0.5 ]"
     },
     "302401004": {
         "Key": "Skill04",
@@ -6509,7 +6679,8 @@ var _monsterskill = {
         "Threat": true,
         "Status": [
             230240101
-        ]
+        ],
+        "S": "[ 3 ]"
     },
     "302401005": {
         "Key": "Skill05",
@@ -6550,7 +6721,8 @@ var _monsterskill = {
         "Status": [
             220230212,
             220230211
-        ]
+        ],
+        "S": "[ 0.5 ]"
     },
     "202302104": {
         "Key": "Skill05",
@@ -6618,7 +6790,8 @@ var _monsterskill = {
         "Threat": true,
         "Status": [
             30020030
-        ]
+        ],
+        "S": "[ 0.2 , 3 , 1 ]"
     },
     "202303105": {
         "Key": "SkillP01",
@@ -6627,7 +6800,8 @@ var _monsterskill = {
         "P": "1",
         "SP": 0,
         "Elem": "Wind",
-        "Threat": true
+        "Threat": true,
+        "S": "[ 0.5 ]"
     },
     "301402001": {
         "Key": "Skill01",
@@ -6659,7 +6833,8 @@ var _monsterskill = {
         "SP": 0,
         "Status": [
             230140207
-        ]
+        ],
+        "S": "[ 1 , 1 ]"
     },
     "301402004": {
         "Key": "Skill04",
@@ -6681,7 +6856,8 @@ var _monsterskill = {
         "Threat": true,
         "Status": [
             230140201
-        ]
+        ],
+        "S": "[ 0.7 , 200 , 1 , 0 ]"
     },
     "301402006": {
         "Key": "Skill06",
@@ -6707,7 +6883,8 @@ var _monsterskill = {
         "Name": "Sad True Lover Never Find My Grave",
         "Desc": "味方が「夢死」状態になった時、対応する「永眠の墓碑」を1体召喚する。味方全体が「夢死」状態になる、または戦闘不能状態になると、戦闘失敗になる。",
         "P": "1 2",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 3 ]"
     },
     "301402010": {
         "Key": "Skill10",
@@ -6722,7 +6899,8 @@ var _monsterskill = {
         "Name": "",
         "Desc": "",
         "P": "1 2",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 3 ]"
     },
     "800304202": {
         "Key": "Skill02",
@@ -6769,7 +6947,8 @@ var _monsterskill = {
         "SP": 0,
         "Status": [
             30020013
-        ]
+        ],
+        "S": "[ 0.1 , 01 , 0.5 ]"
     },
     "800304204": {
         "Key": "Skill05",
@@ -6883,7 +7062,8 @@ var _monsterskill = {
         "Elem": "Wind",
         "Status": [
             280240103
-        ]
+        ],
+        "S": "[ 0.4 , 2 , 0.1 , 3 , 10 , 30 ]"
     },
     "301203001": {
         "Key": "Skill01",
@@ -6897,7 +7077,8 @@ var _monsterskill = {
         "Name": "Eternal Continuation",
         "Desc": "永眠の墓碑は固定のマス数を持つ「回数HP」を持っている。攻撃を受ける、弱点撃破される、または持続ダメージを受ける時、HPが1マス減る。",
         "P": "1",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 5 ]"
     },
     "302102001": {
         "Key": "Skill01",
@@ -6907,14 +7088,16 @@ var _monsterskill = {
         "SP": 0,
         "Status": [
             230240102
-        ]
+        ],
+        "S": "[ 0.12 , 1 , 2 , 3 ]"
     },
     "302102002": {
         "Key": "SkillP01",
         "Name": "Stone of Plummeting Foundation",
         "Desc": "HPが0になる攻撃を受けた時、攻撃したキャラに累積可能なダメージアップ効果を1層付与する。「魂の解放」状態にある時、付与するダメージアップの層数がアップ。",
         "P": "1",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 0.2 , 1 , 2 , 3 ]"
     },
     "302103001": {
         "Key": "Skill01",
@@ -6934,7 +7117,8 @@ var _monsterskill = {
         "Desc": "HPが0になる攻撃を受けた時、敵全体に物理ダメージを与える。「魂の解放」状態にある時、与ダメージアップ。",
         "P": "1",
         "SP": 0,
-        "Elem": "Phys"
+        "Elem": "Phys",
+        "S": "[ 0.6 , 30 , 0.8 , 60 ]"
     },
     "302104001": {
         "Key": "Skill01",
@@ -6961,7 +7145,8 @@ var _monsterskill = {
         "Name": "Surprise Variety Show",
         "Desc": "指定された味方単体のEPを少量回復する。「どっきりチャンネル」状態のみ使用可能。",
         "P": "1",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 0.5 ]"
     },
     "300201002": {
         "Key": "Skill02",
@@ -6998,7 +7183,8 @@ var _monsterskill = {
         "Desc": "指定した味方単体に量子属性ダメージを与える。もつれ状態にあるターゲットを優先的に攻撃し、追加でもつれを1回累積させる。",
         "P": "1",
         "SP": 10.0,
-        "Elem": "Quantum"
+        "Elem": "Quantum",
+        "S": "[ 3.2 ]"
     },
     "802203002": {
         "Key": "PassiveSkill01",
@@ -7006,7 +7192,8 @@ var _monsterskill = {
         "Desc": "HPが0になる攻撃を受けた時、敵全体に量子属性ダメージを与え、攻撃を受けた敵の被ダメージをアップさせる。",
         "P": "1",
         "SP": 0,
-        "Elem": "Quantum"
+        "Elem": "Quantum",
+        "S": "[ 0.6 , 1 , 0.1 , 3 , 10 , 30 ]"
     },
     "802501001": {
         "Key": "Skill01",
@@ -7014,7 +7201,8 @@ var _monsterskill = {
         "Desc": "指定した味方単体に量子属性ダメージを与える。",
         "P": "1 2",
         "SP": 10.0,
-        "Elem": "Quantum"
+        "Elem": "Quantum",
+        "S": "[ 3.5 ]"
     },
     "802501002": {
         "Key": "Skill02",
@@ -7022,7 +7210,8 @@ var _monsterskill = {
         "Desc": "指定した味方単体に量子ダメージを与え、高確率で攻撃を受けた味方をもつれ状態にする。同時に「蝕蟄虫」を1体召喚する。",
         "P": "1 2",
         "SP": 15.0,
-        "Elem": "Quantum"
+        "Elem": "Quantum",
+        "S": "[ 3 , 0.5 , 1.2 , 1 , 0 ]"
     },
     "802501003": {
         "Key": "Skill03",
@@ -7030,14 +7219,16 @@ var _monsterskill = {
         "Desc": "指定した味方単体および隣接する味方に量子属性ダメージを与える。",
         "P": "1",
         "SP": 10.0,
-        "Elem": "Quantum"
+        "Elem": "Quantum",
+        "S": "[ 4.8 , 4 ]"
     },
     "802501005": {
         "Key": "Skill04",
         "Name": "Carapace of Begotten Spawn",
         "Desc": "「増殖・砕星」状態に入る、次の行動まで継続。「増殖・砕星」状態が持続する間、被ダメージが大幅にダウンし、攻撃を受けるたびに「蝕蟄虫」を召喚する。「増殖・砕星」状態で弱点撃破されると、敵全体に自身の最大靭性と同等の削靭ダメージを与え、自身以外の敵の被ダメージをアップさせる。",
         "P": "1",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 0.3 , 5 , 0.1 , 3 , 10 , 0.5 ]"
     },
     "802501006": {
         "Key": "Skill06",
@@ -7046,14 +7237,16 @@ var _monsterskill = {
         "P": "2",
         "SP": 20.0,
         "Elem": "Quantum",
-        "Threat": true
+        "Threat": true,
+        "S": "[ 6.6 ]"
     },
     "802501007": {
         "Key": "Skill05",
         "Name": "Carapace of Nurtured Disaster",
         "Desc": "チャージして「増殖・砕星」状態に入る、次の行動まで継続。次の行動時、味方全体に「壊星の卵」を発動する。「増殖・砕星」状態が持続する間、被ダメージが大幅にダウンし、攻撃を受けるたびに「蝕蟄虫」または「次蟄虫」を召喚する。「増殖・砕星」状態で弱点撃破されると、敵全体に自身の最大靭性と同等の削靭ダメージを与え、自身以外の敵の被ダメージをアップさせる。",
         "P": "2",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 0 , 07 ]"
     },
     "202401205": {
         "Key": "Skill05",
@@ -7085,7 +7278,8 @@ var _monsterskill = {
         "SP": 0,
         "Status": [
             220240101
-        ]
+        ],
+        "S": "[ 2 , 1 ]"
     },
     "202401208": {
         "Key": "Skill08",
@@ -7111,35 +7305,40 @@ var _monsterskill = {
         "SP": 0,
         "Status": [
             220240111
-        ]
+        ],
+        "S": "[ 0.1 , 04 ]"
     },
     "202401210": {
         "Key": "Skill10",
         "Name": "Pedicel: Ivy Allure",
         "Desc": "建木の枝先「厳風の梢」を2本召喚する。",
         "P": "1",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 0 , 1 ]"
     },
     "202401211": {
         "Key": "Skill11",
         "Name": "Pedicel: Willow Sprig",
         "Desc": "建木の枝先「黄葉の梢」を2本召喚する。",
         "P": "1",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 0 , 0.5 ]"
     },
     "202401212": {
         "Key": "Skill12",
         "Name": "Pedicel: Hazel Lush",
         "Desc": "建木の枝先「黄葉の梢」を2本、「厳風の梢」を1本、「万花の梢」を1本召喚する。",
         "P": "2",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 1 , 0.5 , 0 , 0.5 ]"
     },
     "202401213": {
         "Key": "Skill13",
         "Name": "Pedicel: Entwined Vines",
         "Desc": "建木の枝先「嘉実の梢」を2本、「黄葉の梢」を1本、「厳風の梢」を1本召喚する。",
         "P": "3",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 0.5 , 1 , 0 , 0.5 ]"
     },
     "202401214": {
         "Key": "Skill14",
@@ -7149,7 +7348,8 @@ var _monsterskill = {
         "SP": 0,
         "Status": [
             220240112
-        ]
+        ],
+        "S": "[ 0.15 , 0.5 , 1.66 ]"
     },
     "100202101": {
         "Key": "Skill01",
@@ -7157,14 +7357,16 @@ var _monsterskill = {
         "Desc": "指定した味方単体に少量の物理ダメージを与える。",
         "P": "1",
         "SP": 10.0,
-        "Elem": "Phys"
+        "Elem": "Phys",
+        "S": "[ 2.5 ]"
     },
     "100202102": {
         "Key": "Skill02",
         "Name": "Inspire",
         "Desc": "指定した敵単体の攻撃力をアップし、即座に行動させる。",
         "P": "1",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 100 , 0 , 2 ]"
     },
     "201302101": {
         "Key": "Skill01",
@@ -7271,7 +7473,8 @@ var _monsterskill = {
         "Name": "Worst Performer Is Fired",
         "Desc": "「KPI」を持たない「平社員・外勤」または「平社員・警備」を排除し、「平社員・外勤」または「平社員・警備」を最多で4体召喚する。同時にフィールド上にいる「平社員・外勤」と「平社員・警備」は「KPI」を1獲得する。",
         "P": "1",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 1.1 , 0.65 ]"
     },
     "803301102": {
         "Key": "Skill06",
@@ -7329,21 +7532,24 @@ var _monsterskill = {
         "SP": 0,
         "Status": [
             220130102
-        ]
+        ],
+        "S": "[ 30 ]"
     },
     "202402001": {
         "Key": "SkillP01",
         "Name": "Soulsplit",
         "Desc": "自身はターゲットとして選択されず、攻撃も受けない。フィールド上の敵が倒された時にHPを失う。",
         "P": "1",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 0.1 ]"
     },
     "202402002": {
         "Key": "Skill01",
         "Name": "Rapid Gambit",
         "Desc": "敵全体を即座に行動させる。",
         "P": "1",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 0.15 , 2 , 5 ]"
     },
     "202402003": {
         "Key": "Skill02",
@@ -7357,7 +7563,8 @@ var _monsterskill = {
         "Name": "SoulGlad Party",
         "Desc": "「ソーダドッグ」を2体召喚する。",
         "P": "1",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 0.25 , 0.75 ]"
     },
     "300302004": {
         "Key": "Skill04",
@@ -7371,7 +7578,8 @@ var _monsterskill = {
         "Name": "",
         "Desc": "",
         "P": "1",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 0 ]"
     },
     "803401001": {
         "Key": "Skill01",
@@ -7412,7 +7620,8 @@ var _monsterskill = {
         "Desc": "「オール・オア・ナッシング」を召喚し、味方単体をギャンブルデュエルに引きずり込む。「オール・オア・ナッシング」はギャンブルデュエルに参加している味方の攻撃を受けた後、攻撃者に1～6のポイントをランダムで与える。<br>ギャンブルデュエルに参加している味方単体のターン終了時、ポイントが博戯の砂金石より小さい場合は敗北となり、攻撃を受ける。<br>ポイントが博戯の砂金石より大きい場合は勝利となり、必殺技を発動できるようになる。<br>また、賭けに参加していない味方は「観戦者は語る勿れ」状態になり、賭けが終了した後に解除される。",
         "P": "1",
         "SP": 0,
-        "Threat": true
+        "Threat": true,
+        "S": "[ 1.5 , 0 ]"
     },
     "803401005": {
         "Key": "Skill05",
@@ -7420,7 +7629,8 @@ var _monsterskill = {
         "Desc": "「オール・オア・ナッシング」を召喚し、味方全体をギャンブルデュエルに引きずり込む。「オール・オア・ナッシング」は味方の攻撃を受けた後、攻撃者に1～6のポイントをランダムで与える。<br>博戯の砂金石の次の行動時、ポイントが博戯の砂金石より小さい味方は敗北となり、攻撃を受ける。<br>ポイントが博戯の砂金石より大きい味方は勝利となり、必殺技を発動できるようになる。",
         "P": "2",
         "SP": 0,
-        "Threat": true
+        "Threat": true,
+        "S": "[ 0.5 , 0.2 , 2 , 2 ]"
     },
     "803401006": {
         "Key": "Skill06",
@@ -7481,7 +7691,8 @@ var _monsterskill = {
         "SP": 0,
         "Status": [
             280330101
-        ]
+        ],
+        "S": "[ 0.5 ]"
     },
     "300301001": {
         "Key": "Skill01",
@@ -7512,7 +7723,8 @@ var _monsterskill = {
         "Desc": "チャージ状態に入る。次の行動時に「コンロ加熱」が一定層数に達してない場合、「爆裂炒め」を発動し、「コンロ加熱」の層数を全部リセットする。",
         "P": "1",
         "SP": 0,
-        "Elem": "Fire"
+        "Elem": "Fire",
+        "S": "[ 1 ]"
     },
     "300301004": {
         "Key": "Skill04",
@@ -7532,14 +7744,16 @@ var _monsterskill = {
         "Desc": "チャージ状態に入った後、「コンロ加熱」が一定層数に達した時、敵全体に大量の炎属性ダメージを与え、自身の防御力をダウンさせ、「コンロ加熱」の層数を全部リセットする。",
         "P": "1",
         "SP": 0,
-        "Elem": "Fire"
+        "Elem": "Fire",
+        "S": "[ 6 , 0.3 , 05 , 0.5 ]"
     },
     "300301006": {
         "Key": "Skill03",
         "Name": "Flame-Forged Feast",
         "Desc": "チャージ状態に入ってない場合、「コンロ加熱」が一定層数に達した時、即座に行動し、「コンロ点火」を発動する。",
         "P": "1",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 6 ]"
     },
     "300301007": {
         "Key": "PassiveSkillInitiate",
@@ -7550,7 +7764,8 @@ var _monsterskill = {
         "Status": [
             230030104,
             230030105
-        ]
+        ],
+        "S": "[ 0 , 0.5 , 0.2 , 2 ]"
     },
     "300204001": {
         "Key": "Skill01",
@@ -7596,7 +7811,8 @@ var _monsterskill = {
         "SP": 0,
         "Status": [
             230120201
-        ]
+        ],
+        "S": "[ 0.6 , 0.75 , 0.5 ]"
     },
     "302402001": {
         "Key": "Skill01",
@@ -7638,7 +7854,8 @@ var _monsterskill = {
         "Desc": "自身のHPを消費し、「二次燃焼」に入り「弱点無効」を解除する。「二次燃焼」に入ると自身を大幅に強化するが、攻撃を行うたびに自身のHPを消費する。",
         "P": "1",
         "SP": 0,
-        "Threat": true
+        "Threat": true,
+        "S": "[ 0.5 , 03 , 180 , 0.28 , 0.5 , 5 ]"
     },
     "302402005": {
         "Key": "Skill05",
@@ -7670,7 +7887,8 @@ var _monsterskill = {
         "Desc": "指定した味方単体に物理ダメージを与える。",
         "P": "1 2 3",
         "SP": 15.0,
-        "Elem": "Phys"
+        "Elem": "Phys",
+        "S": "[ 5 ]"
     },
     "302401102": {
         "Key": "Skill02",
@@ -7678,14 +7896,16 @@ var _monsterskill = {
         "Desc": "指定した味方単体および隣接する味方に物理ダメージを与える。",
         "P": "1 2 3",
         "SP": 10.0,
-        "Elem": "Phys"
+        "Elem": "Phys",
+        "S": "[ 4.4 , 2.2 ]"
     },
     "302401103": {
         "Key": "Skill03",
         "Name": "Spear & Shield",
         "Desc": "ランダムで「槍先」、「盾」、「叙勲」の彫刻を召喚する。",
         "P": "1 2",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 1 , 0.5 , 0.5 ]"
     },
     "302401104": {
         "Key": "Skill04",
@@ -7693,7 +7913,8 @@ var _monsterskill = {
         "Desc": "彫刻の中の純美の魂を1つ昇華する。魂を昇華された彫刻のスキル効果が強化され、即座に行動する。",
         "P": "1 2",
         "SP": 0,
-        "Threat": true
+        "Threat": true,
+        "S": "[ 3 ]"
     },
     "302401105": {
         "Key": "Skill05",
@@ -7702,21 +7923,24 @@ var _monsterskill = {
         "P": "2 3",
         "SP": 10.0,
         "Elem": "Phys",
-        "Threat": true
+        "Threat": true,
+        "S": "[ 5.4 ]"
     },
     "302102101": {
         "Key": "Skill01",
         "Name": "Honors of the Red Queen",
         "Desc": "敵アルジェンティに累積可能なダメージアップ効果を1層付与。「魂の解放」状態にある時、付与するダメージアップの層数がアップ。",
         "P": "1",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 06 , 1 , 2 , 3 ]"
     },
     "302102102": {
         "Key": "SkillP01",
         "Name": "Stone of Plummeting Foundation",
         "Desc": "HPが0になる攻撃を受けた時、攻撃したキャラに累積可能なダメージアップ効果を1層付与する。「魂の解放」状態にある時、付与するダメージアップの層数がアップ。",
         "P": "1",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 0.25 , 1 , 2 , 3 ]"
     },
     "302103101": {
         "Key": "Skill01",
@@ -7724,7 +7948,8 @@ var _monsterskill = {
         "Desc": "味方全体に物理ダメージを与える。「魂の解放」状態にある時、与ダメージアップ。",
         "P": "1",
         "SP": 10.0,
-        "Elem": "Phys"
+        "Elem": "Phys",
+        "S": "[ 2.2 , 3.3 ]"
     },
     "302103102": {
         "Key": "SkillP01",
@@ -7732,7 +7957,8 @@ var _monsterskill = {
         "Desc": "HPが0になる攻撃を受けた時、敵全体に物理ダメージを与える。「魂の解放」状態にある時、与ダメージアップ。",
         "P": "1",
         "SP": 0,
-        "Elem": "Phys"
+        "Elem": "Phys",
+        "S": "[ 0.4 , 30 , 0.6 , 60 ]"
     },
     "302104101": {
         "Key": "Skill01",
@@ -7754,14 +7980,16 @@ var _monsterskill = {
         "Desc": "指定した味方単体に氷属性ダメージを与える。彦卿とすべての飛剣が「冷光」を1層獲得し、与ダメージが小幅アップする。",
         "P": "1 2 3",
         "SP": 10.0,
-        "Elem": "Ice"
+        "Elem": "Ice",
+        "S": "[ 2 , 0.1 ]"
     },
     "200402202": {
         "Key": "Skill02",
         "Name": "Swallow Return",
         "Desc": "「飛剣」を4本召喚して、「剣陣」効果を獲得し、自身の速度がアップする。「飛剣」に「陣眼」を付与する。第三段階の時にこのスキルを発動すると、一定数の「飛剣」が追加で「練磨」を獲得する。",
         "P": "2 3",
-        "SP": 10.0
+        "SP": 10.0,
+        "S": "[ 60 , 0.2 ]"
     },
     "200402203": {
         "Key": "Skill03",
@@ -7769,7 +7997,8 @@ var _monsterskill = {
         "Desc": "指定した味方単体に氷属性ダメージを与え、高確率で攻撃された味方を凍結状態にする。",
         "P": "1 2 3",
         "SP": 15.0,
-        "Elem": "Ice"
+        "Elem": "Ice",
+        "S": "[ 3.5 , 1 , 1 , 1.2 ]"
     },
     "200402204": {
         "Key": "Skill04",
@@ -7777,7 +8006,8 @@ var _monsterskill = {
         "Desc": "指定した味方単体及び隣接する味方に氷属性ダメージを与える。",
         "P": "1 2 3",
         "SP": 10.0,
-        "Elem": "Ice"
+        "Elem": "Ice",
+        "S": "[ 3 , 2 ]"
     },
     "200402205": {
         "Key": "Skill05",
@@ -7793,7 +8023,8 @@ var _monsterskill = {
         "P": "1 2 3",
         "SP": 10.0,
         "Elem": "Ice",
-        "Threat": true
+        "Threat": true,
+        "S": "[ 4 ]"
     },
     "200402207": {
         "Key": "Skill07",
@@ -7809,7 +8040,8 @@ var _monsterskill = {
         "P": "3",
         "SP": 15.0,
         "Elem": "Ice",
-        "Threat": true
+        "Threat": true,
+        "S": "[ 3 ]"
     },
     "300205001": {
         "Key": "Skill01",
@@ -7827,7 +8059,8 @@ var _monsterskill = {
         "Name": "The Can's Tribulations",
         "Desc": "自身の攻撃力をアップする。この効果は累積でき、解除されない。",
         "P": "1",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 1 ]"
     },
     "300205003": {
         "Key": "SkillP01",
@@ -7848,14 +8081,16 @@ var _monsterskill = {
         "Name": "Enrage Order",
         "Desc": "確率で味方それぞれを挑発状態にする。",
         "P": "1 2 3",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 0.3 , 2 , 1 ]"
     },
     "101301405": {
         "Key": "Skill02",
         "Name": "Overcombust Order",
         "Desc": "チャージ状態に入り、次の行動で味方全体に「殲滅指示」を発動。",
         "P": "1 2 3",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 0.3 ]"
     },
     "101301406": {
         "Key": "Skill03",
@@ -7864,7 +8099,8 @@ var _monsterskill = {
         "P": "1 2 3",
         "SP": 20.0,
         "Elem": "Phys",
-        "Threat": true
+        "Threat": true,
+        "S": "[ 3.6 ]"
     },
     "101301401": {
         "Key": "Skill01",
@@ -7872,14 +8108,16 @@ var _monsterskill = {
         "Desc": "指定した味方単体に物理ダメージを与える。",
         "P": "1 2 3",
         "SP": 10.0,
-        "Elem": "Phys"
+        "Elem": "Phys",
+        "S": "[ 3 ]"
     },
     "101301408": {
         "Key": "PassiveSkill01",
         "Name": "Obliteration Order",
         "Desc": "自身の与ダメージを大幅にアップ。チャージに入るたびに自身の与ダメージをアップする。与ダメージアップ効果は累積できる。",
         "P": "3",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 0.15 , 2 , 0.3 ]"
     },
     "101302401": {
         "Key": "Skill06",
@@ -7888,7 +8126,8 @@ var _monsterskill = {
         "P": "1 2 3",
         "SP": 20.0,
         "Elem": "Phys",
-        "Threat": true
+        "Threat": true,
+        "S": "[ 1 , 05 , 4 , 10 ]"
     },
     "101302402": {
         "Key": "Skill07",
@@ -7903,7 +8142,8 @@ var _monsterskill = {
         "Desc": "指定した味方単体に物理ダメージを与え、高確率で裂創状態を1層与える。",
         "P": "1 2 3",
         "SP": 10.0,
-        "Elem": "Phys"
+        "Elem": "Phys",
+        "S": "[ 2.5 ]"
     },
     "101302406": {
         "Key": "Skill11",
@@ -7911,7 +8151,8 @@ var _monsterskill = {
         "Desc": "指定した味方単体に物理ダメージを与え、高確率で裂創状態を1層与える。",
         "P": "1",
         "SP": 10.0,
-        "Elem": "Phys"
+        "Elem": "Phys",
+        "S": "[ 2.5 ]"
     },
     "101302404": {
         "Key": "Skill10",
@@ -7925,21 +8166,24 @@ var _monsterskill = {
         "Name": "Combat Speed-Up",
         "Desc": "自身の速度を大幅にアップする。「協力指令」を発動する時、さらに速度を小幅アップする。速度アップ効果は累積できる。",
         "P": "3",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 0.3 , 0.15 , 2 ]"
     },
     "101301409": {
         "Key": "Skill07",
         "Name": "Firepower Refactor",
         "Desc": "倒された後に「火力修復」状態に入り、一定ターン後に復活し、自身の与ダメージをさらにアップする。与ダメージアップ効果は累積できる。",
         "P": "2 3",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 2 , 0.15 , 2 , 0.3 , 0 , 0 ]"
     },
     "101302409": {
         "Key": "Skill13",
         "Name": "Speed Refactor",
         "Desc": "倒された後に「速度率修復」状態に入り、一定ターン後に復活し、自身の速度をさらにわずかにアップする。速度アップ効果は累積できる。",
         "P": "2 3",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 2 , 0.25 , 2 , 0.5 , 0 , 0 ]"
     },
     "802401201": {
         "Key": "Skill01",
@@ -7947,7 +8191,8 @@ var _monsterskill = {
         "Desc": "指定した味方単体に少量の風属性ダメージを与え、高確率で攻撃を受けた味方を2層の風化状態にする。",
         "P": "1 2 3",
         "SP": 10.0,
-        "Elem": "Wind"
+        "Elem": "Wind",
+        "S": "[ 2.5 , 2 , 0.5 , 3 , 5 ]"
     },
     "802401202": {
         "Key": "Skill02",
@@ -7955,7 +8200,8 @@ var _monsterskill = {
         "Desc": "指定した味方単体に少量の風属性ダメージを与える。攻撃を受けたターゲットが風化状態であった場合、風化ダメージを1回与える。",
         "P": "1 2 3",
         "SP": 20.0,
-        "Elem": "Wind"
+        "Elem": "Wind",
+        "S": "[ 2.5 ]"
     },
     "802401203": {
         "Key": "Skill03",
@@ -7963,7 +8209,8 @@ var _monsterskill = {
         "Desc": "味方全体に風属性ダメージを与え、高確率で攻撃を受けた味方を風化状態にする。",
         "P": "1 2 3",
         "SP": 10.0,
-        "Elem": "Wind"
+        "Elem": "Wind",
+        "S": "[ 1.5 , 1 ]"
     },
     "802401204": {
         "Key": "Skill04",
@@ -7986,14 +8233,16 @@ var _monsterskill = {
         "P": "2 3",
         "SP": 10.0,
         "Elem": "Wind",
-        "Threat": true
+        "Threat": true,
+        "S": "[ 1 , 1 , 2 , 1 , 5 ]"
     },
     "802401208": {
         "Key": "PassiveSkill01",
         "Name": "Transmission Pheromone",
         "Desc": "フィールド上に真蟄虫の群れが1つ増えるごとに、すべての真蟄虫の群れがダメージアップを1層獲得する。フィールド上では1つの「継承フェロモン」のみが効果を発揮する。",
         "P": "1 2 3",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 08 , 08 ]"
     },
     "802401209": {
         "Key": "PassiveSkill02",
@@ -8001,7 +8250,8 @@ var _monsterskill = {
         "Desc": "HPが0になる攻撃を受けた時、敵全体に風属性ダメージを与え、高い確率で攻撃を受けた敵の被ダメージを少しアップさせる。",
         "P": "3",
         "SP": 0,
-        "Elem": "Wind"
+        "Elem": "Wind",
+        "S": "[ 0.2 , 2 , 0.1 , 3 , 10 , 30 ]"
     },
     "302401106": {
         "Key": "Skill06",
@@ -8009,14 +8259,16 @@ var _monsterskill = {
         "Desc": "すべての彫刻の中の純美の魂を昇華する。魂を昇華された彫刻のスキル効果が強化される。",
         "P": "3",
         "SP": 0,
-        "Threat": true
+        "Threat": true,
+        "S": "[ 3 ]"
     },
     "302401108": {
         "Key": "Skill08",
         "Name": "Knights",
         "Desc": "「槍先」を4体召喚する。フィールド上にすでに彫刻がある場合、そのHPを全回復する。",
         "P": "3",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 1.5 ]"
     },
     "100401301": {
         "Key": "Skill01",
@@ -8024,7 +8276,8 @@ var _monsterskill = {
         "Desc": "指定した味方単体に氷属性ダメージを与える。",
         "P": "1 2",
         "SP": 10.0,
-        "Elem": "Ice"
+        "Elem": "Ice",
+        "S": "[ 2 ]"
     },
     "100401302": {
         "Key": "Skill02",
@@ -8040,7 +8293,8 @@ var _monsterskill = {
         "P": "1 2",
         "SP": 20.0,
         "Elem": "Ice",
-        "Threat": true
+        "Threat": true,
+        "S": "[ 2.5 ]"
     },
     "100401304": {
         "Key": "Skill04",
@@ -8049,14 +8303,16 @@ var _monsterskill = {
         "P": "1 2",
         "SP": 10.0,
         "Elem": "Ice",
-        "Threat": true
+        "Threat": true,
+        "S": "[ 1 , 1 , 1 , 3.75 ]"
     },
     "100401305": {
         "Key": "Skill05",
         "Name": "Wrath of Winterland Saints",
         "Desc": "チャージ状態に入り、次の行動の時に味方全体に「無尽なる冬の絶罰」を発動。",
         "P": "1 2",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 0.3 ]"
     },
     "100401306": {
         "Key": "Skill07",
@@ -8064,14 +8320,16 @@ var _monsterskill = {
         "Desc": "凍結状態の味方および隣接するターゲットに氷属性ダメージを与え、メインターゲットの凍結状態を解除する。隣接する味方が凍結状態の場合、メインターゲットにこのスキルをもう一度発動する。",
         "P": "1 2",
         "SP": 10.0,
-        "Elem": "Ice"
+        "Elem": "Ice",
+        "S": "[ 2 , 1 ]"
     },
     "100401307": {
         "Key": "PassiveSkill01",
         "Name": "Intensifying Cold",
         "Desc": "凍結状態の味方単体1人につき、自身及び召喚物の与ダメージがアップする。",
         "P": "1 2",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 1.5 , 10 , 1.125 , 0.15 , 1.66 , 0.5 ]"
     },
     "100402401": {
         "Key": "Skill01",
@@ -8079,7 +8337,8 @@ var _monsterskill = {
         "Desc": "指定した味方単体に少量の氷属性ダメージを与える。",
         "P": "1",
         "SP": 10.0,
-        "Elem": "Ice"
+        "Elem": "Ice",
+        "S": "[ 3 ]"
     },
     "100402402": {
         "Key": "Skill02",
@@ -8087,14 +8346,16 @@ var _monsterskill = {
         "Desc": "指定した味方単体に氷属性ダメージを与える。",
         "P": "1",
         "SP": 15.0,
-        "Elem": "Ice"
+        "Elem": "Ice",
+        "S": "[ 3.5 ]"
     },
     "100402403": {
         "Key": "Skill03",
         "Name": "Garrison Aura Field",
         "Desc": "「全体バリア」を発動し、敵全体のダメージを防ぐ、さらに敵全体の靭性がダメージを受けなくなる。",
         "P": "1",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 1 , 0.3 , 0.3 , 0.5 , 1.1 ]"
     },
     "100402408": {
         "Key": "Skill08",
@@ -8117,14 +8378,16 @@ var _monsterskill = {
         "P": "1",
         "SP": 15.0,
         "Elem": "Ice",
-        "Threat": true
+        "Threat": true,
+        "S": "[ 3.5 ]"
     },
     "100501305": {
         "Key": "Skill02",
         "Name": "Heartless Annihilator Call",
         "Desc": "「無尽なる冬の槊（幻像）」を召喚する。",
         "P": "1",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 0.3 , 0.8 ]"
     },
     "100501306": {
         "Key": "Skill11",
@@ -8132,7 +8395,8 @@ var _monsterskill = {
         "Desc": "虚数属性に変わり、速度がアップ。更に攻撃の与ダメージをアップさせ、靭性保護状態を解除する。",
         "P": "1",
         "SP": 0,
-        "Elem": "Imaginary"
+        "Elem": "Imaginary",
+        "S": "[ 0.5 , 0.3 , 0.2 ]"
     },
     "100501307": {
         "Key": "Skill07",
@@ -8141,7 +8405,8 @@ var _monsterskill = {
         "P": "1",
         "SP": 10.0,
         "Elem": "Imaginary",
-        "Threat": true
+        "Threat": true,
+        "S": "[ 1 , 1 , 0.3 ]"
     },
     "100501308": {
         "Key": "Skill08",
@@ -8157,14 +8422,16 @@ var _monsterskill = {
         "P": "1",
         "SP": 20.0,
         "Elem": "Imaginary",
-        "Threat": true
+        "Threat": true,
+        "S": "[ 5 ]"
     },
     "100501311": {
         "Key": "SkillP01",
         "Name": "Blizzardous Crisis",
         "Desc": "凍結または禁錮状態の味方1人につき、自身及び召喚物の与ダメージがアップする。",
         "P": "1",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 0.15 , 0.888 , 40 ]"
     },
     "200401301": {
         "Key": "Skill01",
@@ -8172,7 +8439,8 @@ var _monsterskill = {
         "Desc": "指定した味方単体に雷属性ダメージを与え、確率で攻撃を受けた味方を感電状態にする。",
         "P": "1 2",
         "SP": 10.0,
-        "Elem": "Elec"
+        "Elem": "Elec",
+        "S": "[ 3 , 1 , 3 , 0.75 ]"
     },
     "200401302": {
         "Key": "Skill02",
@@ -8180,7 +8448,8 @@ var _monsterskill = {
         "Desc": "指定した味方単体および隣接する味方に雷属性ダメージを与える、メインターゲットが感電状態の場合、サブターゲットを感電状態にする。",
         "P": "1 2",
         "SP": 10.0,
-        "Elem": "Elec"
+        "Elem": "Elec",
+        "S": "[ 3 , 2 ]"
     },
     "200401303": {
         "Key": "Skill03",
@@ -8188,7 +8457,8 @@ var _monsterskill = {
         "Desc": "味方全体に雷属性ダメージを与える。",
         "P": "1 2",
         "SP": 15.0,
-        "Elem": "Elec"
+        "Elem": "Elec",
+        "S": "[ 3.5 ]"
     },
     "200401304": {
         "Key": "Skill05",
@@ -8196,14 +8466,16 @@ var _monsterskill = {
         "Desc": "高確率で指定した味方単体を「支配」状態にし、行動順を早め、他の味方1名をランダムに攻撃させる。",
         "P": "1",
         "SP": 15.0,
-        "Threat": true
+        "Threat": true,
+        "S": "[ 2 , 2.75 , 1.5 , 0.5 , 1.2 ]"
     },
     "200401306": {
         "Key": "PassiveSkill01",
         "Name": "Oppression",
         "Desc": "アクションバーに「派遣」を追加する。「派遣」が行動する時、スターピースカンパニー社員を 2.0 名召喚する。フィールド上に同時存在できる社員は最大 2.0 名まで。",
         "P": "1",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 2 , 2 ]"
     },
     "200401307": {
         "Key": "Skill07",
@@ -8211,7 +8483,8 @@ var _monsterskill = {
         "Desc": "複数の味方を「心理暗示」状態にし、アクションバーに「公開」を追加する。次に「公開」が行動する時、「心理暗示」にかかった味方は「支配」状態になる。",
         "P": "2",
         "SP": 0,
-        "Threat": true
+        "Threat": true,
+        "S": "[ 1 , 2 , 1.2 ]"
     },
     "200401308": {
         "Key": "PassiveSkill03",
@@ -8226,21 +8499,24 @@ var _monsterskill = {
         "Desc": "カフカ以外の敵、または「支配」状態の味方が感電状態の味方をメインターゲットとして攻撃した時、さらに雷属性攻撃を1回行う。",
         "P": "1 2",
         "SP": 10.0,
-        "Elem": "Elec"
+        "Elem": "Elec",
+        "S": "[ 1 ]"
     },
     "200401310": {
         "Key": "PassiveSkill02",
         "Name": "Griever",
         "Desc": "味方が感電状態を触発した時、カフカ自身の与ダメージがアップする。",
         "P": "1 2",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 02 , 0.4 , 0.75 , 1.66 ]"
     },
     "200401311": {
         "Key": "PassiveSkill04",
         "Name": "Oppression",
         "Desc": "アクションバーに「派遣」を追加する。「派遣」が行動する時、スターピースカンパニー社員を 4.0 名召喚する。フィールド上に同時存在できる社員は最大 4.0 名まで。",
         "P": "2",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 4 , 4 ]"
     },
     "200401312": {
         "Key": "Skill08",
@@ -8248,7 +8524,8 @@ var _monsterskill = {
         "Desc": "カフカが行動する時、フィールド上のスターピースカンパニー社員にKPIがある場合、すべてのKPIを奪い、即座に「月明かりが撫でる連綿」を発動する。KPIはカフカのその回の攻撃ダメージを大幅にアップする。",
         "P": "1 2",
         "SP": 0,
-        "Threat": true
+        "Threat": true,
+        "S": "[ 0.6 ]"
     },
     "200402301": {
         "Key": "Skill01",
@@ -8256,7 +8533,8 @@ var _monsterskill = {
         "Desc": "指定した味方単体に氷属性ダメージを与える。同時にすべての「飛剣（幻像）」に攻撃するよう命令し、追加ダメージを与える。",
         "P": "1 2",
         "SP": 10.0,
-        "Elem": "Ice"
+        "Elem": "Ice",
+        "S": "[ 3 , 0.5 ]"
     },
     "200402302": {
         "Key": "Skill02",
@@ -8264,7 +8542,8 @@ var _monsterskill = {
         "Desc": "「飛剣（幻像）」を4本召喚して、「剣陣」効果を獲得し、自身の速度をアップさせる。「飛剣（幻像）」は弱点撃破されなければ倒すことはできず、弱点撃破された時は弱点をランダムな残っている飛剣に移す。すべての「飛剣（幻像）」が弱点撃破された時に「剣陣」が解除される。",
         "P": "1",
         "SP": 10.0,
-        "Threat": true
+        "Threat": true,
+        "S": "[ 35 , 60 , 1.5 ]"
     },
     "200402303": {
         "Key": "Skill03",
@@ -8272,7 +8551,8 @@ var _monsterskill = {
         "Desc": "指定した味方単体に氷属性ダメージを与え、高確率で攻撃された味方を凍結状態にする。",
         "P": "1 2",
         "SP": 15.0,
-        "Elem": "Ice"
+        "Elem": "Ice",
+        "S": "[ 3 , 1 , 1 , 1.2 ]"
     },
     "200402304": {
         "Key": "Skill04",
@@ -8280,7 +8560,8 @@ var _monsterskill = {
         "Desc": "指定した味方単体及び隣接する味方に氷属性ダメージを与える。",
         "P": "1 2",
         "SP": 10.0,
-        "Elem": "Ice"
+        "Elem": "Ice",
+        "S": "[ 3 , 1.5 ]"
     },
     "200402305": {
         "Key": "Skill05",
@@ -8296,7 +8577,8 @@ var _monsterskill = {
         "P": "1 2",
         "SP": 10.0,
         "Elem": "Ice",
-        "Threat": true
+        "Threat": true,
+        "S": "[ 4.5 ]"
     },
     "200402307": {
         "Key": "Skill07",
@@ -8312,14 +8594,16 @@ var _monsterskill = {
         "P": "2",
         "SP": 15.0,
         "Elem": "Ice",
-        "Threat": true
+        "Threat": true,
+        "S": "[ 2.5 ]"
     },
     "200402309": {
         "Key": "SkillP03",
         "Name": "Shadowless Sword Swirl",
         "Desc": "彦卿と「飛剣（幻像）」のすべての攻撃は、攻撃を受けた味方を「霜刺」状態にし、氷属性の被ダメージをアップさせる。",
         "P": "2",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 2 , 200 , 5 , 1 , 02 ]"
     },
     "202401305": {
         "Key": "Skill05",
@@ -8327,7 +8611,8 @@ var _monsterskill = {
         "Desc": "指定した味方単体に雷属性ダメージを与える。",
         "P": "1 2",
         "SP": 20.0,
-        "Elem": "Elec"
+        "Elem": "Elec",
+        "S": "[ 3.5 ]"
     },
     "202401306": {
         "Key": "Skill06",
@@ -8335,7 +8620,8 @@ var _monsterskill = {
         "Desc": "味方全体に風属性ダメージを与える。",
         "P": "1 2",
         "SP": 15.0,
-        "Elem": "Wind"
+        "Elem": "Wind",
+        "S": "[ 2.8 ]"
     },
     "202401308": {
         "Key": "Skill08",
@@ -8344,28 +8630,32 @@ var _monsterskill = {
         "P": "2",
         "SP": 20.0,
         "Elem": "Elec",
-        "Threat": true
+        "Threat": true,
+        "S": "[ 2.7 , 0.5 ]"
     },
     "202401310": {
         "Key": "Skill10",
         "Name": "Pedicel: Fragrant Verdure",
         "Desc": "建木の枝先「黄葉の梢（幻像）」2体、「万花の梢（幻像）」1体、「厳風の梢（幻像）」1体を召喚する。豊穣の玄鹿が弱点撃破された時、フィールド上のすべての「建木の枝先」を消す。",
         "P": "1",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 0 , 1 ]"
     },
     "202401311": {
         "Key": "Skill11",
         "Name": "Pedicel: Exuberant Shade",
         "Desc": "建木の枝先「黄葉の梢（幻像）」2体、「嘉実の梢（幻像）」1体、「厳風の梢（幻像）」1体を召喚する。豊穣の玄鹿が弱点撃破された時、フィールド上のすべての「建木の枝先」を消す。",
         "P": "2",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 0 , 1 ]"
     },
     "202401314": {
         "Key": "Skill14",
         "Name": "Vigor Overflow",
         "Desc": "豊穣の玄鹿がバフを獲得した時、豊穣の玄鹿とすべての建木の枝先のダメージが小幅アップする。",
         "P": "1 2",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 08 , 0.5 , 1.66 ]"
     },
     "302501001": {
         "Key": "Skill01",
@@ -8401,7 +8691,8 @@ var _monsterskill = {
         "NEE": true,
         "EE": [
             23025011
-        ]
+        ],
+        "S": "[ 2 , 2 ]"
     },
     "302501004": {
         "Key": "Skill04",
@@ -8446,7 +8737,8 @@ var _monsterskill = {
         "Name": "Ability 7",
         "Desc": "「強化状態」に入り、バリアを獲得する。与ダメージがアップし、被ダメージがダウン、さらに靭性はダメージを受けなくなる。",
         "P": "2",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 0.125 , 0.3 , 0.75 ]"
     },
     "302501011": {
         "Key": "Skill09",
@@ -8485,7 +8777,8 @@ var _monsterskill = {
         "Desc": "Deals minor Imaginary DMG to a single target.",
         "P": "1",
         "SP": 10.0,
-        "Elem": "Imaginary"
+        "Elem": "Imaginary",
+        "S": "[ 3 ]"
     },
     "302501102": {
         "Key": "Skill02",
@@ -8493,7 +8786,8 @@ var _monsterskill = {
         "Desc": "Deals Imaginary DMG to all targets.",
         "P": "1",
         "SP": 10.0,
-        "Elem": "Imaginary"
+        "Elem": "Imaginary",
+        "S": "[ 4 ]"
     },
     "302501103": {
         "Key": "Skill03",
@@ -8504,14 +8798,16 @@ var _monsterskill = {
         "EE": [
             23025011,
             23025011
-        ]
+        ],
+        "S": "[ 2 , 2 ]"
     },
     "202401315": {
         "Key": "Skill15",
         "Name": "Seeking Immortality",
         "Desc": "建木の枝先「黄葉の梢（幻像）」を召喚する時、「培植」状態を獲得し、「復元」によるダメージがアップする。",
         "P": "1 2",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 1.5 ]"
     },
     "302201001": {
         "Key": "Skill01",
@@ -8519,7 +8815,8 @@ var _monsterskill = {
         "Desc": "味方単体に少量の虚数属性ダメージを与え、行動を少し遅延させる。",
         "P": "1",
         "SP": 10.0,
-        "Elem": "Imaginary"
+        "Elem": "Imaginary",
+        "S": "[ 3 , 0.3 ]"
     },
     "302201002": {
         "Key": "SkillP01",
@@ -8534,7 +8831,8 @@ var _monsterskill = {
         "Desc": "指定した味方単体に少量の氷属性ダメージを与える。",
         "P": "1 2",
         "SP": 10.0,
-        "Elem": "Ice"
+        "Elem": "Ice",
+        "S": "[ 2 ]"
     },
     "100402502": {
         "Key": "Skill02",
@@ -8542,7 +8840,8 @@ var _monsterskill = {
         "Desc": "指定した味方単体に氷属性ダメージを与える。",
         "P": "1 2",
         "SP": 15.0,
-        "Elem": "Ice"
+        "Elem": "Ice",
+        "S": "[ 3 ]"
     },
     "100402503": {
         "Key": "Skill03",
@@ -8558,14 +8857,16 @@ var _monsterskill = {
         "P": "1 2",
         "SP": 15.0,
         "Elem": "Ice",
-        "Threat": true
+        "Threat": true,
+        "S": "[ 2.5 ]"
     },
     "100402508": {
         "Key": "Skill12",
         "Name": "Siege Support",
         "Desc": "「シルバーメイン・砲兵」を召喚し、味方単体をロックオンして敵全体が集中攻撃するよう命じる。",
         "P": "1 2",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 2 ]"
     },
     "100402509": {
         "Key": "SkillP04",
@@ -8573,7 +8874,8 @@ var _monsterskill = {
         "Desc": "ジェパードのターンが回ってきた時、自身の速度と攻撃力をわずかにアップする。この効果は累積できる。この効果はジェパードが弱点撃破された時に解除される。",
         "P": "1 2",
         "SP": 15.0,
-        "Elem": "Wind"
+        "Elem": "Wind",
+        "S": "[ 03 , 03 , 05 , 05 ]"
     },
     "100402510": {
         "Key": "SkillP01",
@@ -8582,7 +8884,8 @@ var _monsterskill = {
         "P": "1 2",
         "SP": 15.0,
         "Elem": "Wind",
-        "Threat": true
+        "Threat": true,
+        "S": "[ 0.3 , 0.3 , 1 , 1 ]"
     },
     "100402511": {
         "Key": "SkillP02",
@@ -8590,14 +8893,16 @@ var _monsterskill = {
         "Desc": "ブローニャとジェパードは交互にメインアタック状態とサポート状態に入る。メインアタック状態の時は、自身の靭性保護を解除し通常通りに攻撃する。サポート状態に入ると、自身の速度をダウンさせ、靭性保護を獲得し「包囲攻撃」を発動する。",
         "P": "1",
         "SP": 15.0,
-        "Elem": "Wind"
+        "Elem": "Wind",
+        "S": "[ 0.3 ]"
     },
     "100402512": {
         "Key": "SkillP03",
         "Name": "Balanced Warfare",
         "Desc": "ブローニャとジェパードは交互にメインアタック状態とサポート状態に入る。メインアタック状態の時は、自身の靭性保護を解除し通常通りに攻撃する。サポート状態に入ると、自身の速度をダウンさせ、靭性保護を獲得し「戍衛のオーラ」と「包囲攻撃」を発動する。",
         "P": "2",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 2 , 50 , 2 , 1 , 0.5 ]"
     },
     "100403201": {
         "Key": "Skill01",
@@ -8605,7 +8910,8 @@ var _monsterskill = {
         "Desc": "指定した味方単体に風属性ダメージを与える。",
         "P": "1 2",
         "SP": 10.0,
-        "Elem": "Wind"
+        "Elem": "Wind",
+        "S": "[ 3 ]"
     },
     "100403202": {
         "Key": "Skill02",
@@ -8628,14 +8934,16 @@ var _monsterskill = {
         "P": "1 2",
         "SP": 15.0,
         "Elem": "Wind",
-        "Threat": true
+        "Threat": true,
+        "S": "[ 3 , 0.3 ]"
     },
     "100403205": {
         "Key": "Skill05",
         "Name": "Marching Orders",
         "Desc": "敵全体の速度をアップ。",
         "P": "2",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 50 , 2 ]"
     },
     "100403206": {
         "Key": "SkillP04",
@@ -8643,7 +8951,8 @@ var _monsterskill = {
         "Desc": "ブローニャのターンが回ってきた時、自身の速度と攻撃力をわずかにアップする。この効果は累積できる。この効果はブローニャが撃破された時に解除される。",
         "P": "1 2",
         "SP": 15.0,
-        "Elem": "Wind"
+        "Elem": "Wind",
+        "S": "[ 03 , 03 , 05 , 05 ]"
     },
     "100403207": {
         "Key": "SkillP01",
@@ -8652,7 +8961,8 @@ var _monsterskill = {
         "P": "1 2",
         "SP": 15.0,
         "Elem": "Wind",
-        "Threat": true
+        "Threat": true,
+        "S": "[ 0.3 ]"
     },
     "100403208": {
         "Key": "SkillP02",
@@ -8660,21 +8970,24 @@ var _monsterskill = {
         "Desc": "ブローニャとジェパードは交互にメインアタック状態とサポート状態に入る。メインアタック状態の時は、自身の靭性保護を解除し通常通りに攻撃する。サポート状態に入ると、自身の速度をダウンさせ、靭性保護を獲得し「増援協力」または「作戦再展開」を発動する。",
         "P": "1 2",
         "SP": 15.0,
-        "Elem": "Wind"
+        "Elem": "Wind",
+        "S": "[ 0.3 ]"
     },
     "301201001": {
         "Key": "Skill01",
         "Name": "Mirror Cognition",
         "Desc": "他の敵に変身し、変身対象のスキルをコピーする。変身後、自身の基礎ステータスを継承する。",
         "P": "1",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 0.1 ]"
     },
     "302401110": {
         "Key": "SkillP01",
         "Name": "Martyrdom of Grandiosity",
         "Desc": "「純美の勇気賛歌」を発動するたびに、自身の与ダメージがアップする。与ダメージアップ効果は累積できる。",
         "P": "2 3",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 0.12 ]"
     },
     "302401201": {
         "Key": "Skill01",
@@ -8682,7 +8995,8 @@ var _monsterskill = {
         "Desc": "指定した味方単体に物理ダメージを与える。",
         "P": "1",
         "SP": 15.0,
-        "Elem": "Phys"
+        "Elem": "Phys",
+        "S": "[ 4 ]"
     },
     "302401202": {
         "Key": "Skill02",
@@ -8690,14 +9004,16 @@ var _monsterskill = {
         "Desc": "指定した味方単体および隣接する味方に物理ダメージを与える。",
         "P": "1",
         "SP": 10.0,
-        "Elem": "Phys"
+        "Elem": "Phys",
+        "S": "[ 3.6 , 1.8 ]"
     },
     "302401203": {
         "Key": "Skill03",
         "Name": "Spear & Shield",
         "Desc": "ランダムで「槍先」、「盾」、「叙勲」の彫刻を召喚する。",
         "P": "1",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 1 , 0.5 , 0.5 ]"
     },
     "302401204": {
         "Key": "Skill04",
@@ -8705,7 +9021,8 @@ var _monsterskill = {
         "Desc": "彫刻の中の純美の魂を1つ解放する。魂を解放された彫刻のスキル効果が強化される。",
         "P": "1",
         "SP": 0,
-        "Threat": true
+        "Threat": true,
+        "S": "[ 3 ]"
     },
     "302401205": {
         "Key": "Skill05",
@@ -8714,7 +9031,8 @@ var _monsterskill = {
         "P": "1",
         "SP": 10.0,
         "Elem": "Phys",
-        "Threat": true
+        "Threat": true,
+        "S": "[ 3.6 ]"
     },
     "301101001": {
         "Key": "Skill01",
@@ -8765,7 +9083,8 @@ var _monsterskill = {
         "Desc": "指定した味方単体に少量の物理ダメージを与える。",
         "P": "1",
         "SP": 10.0,
-        "Elem": "Phys"
+        "Elem": "Phys",
+        "S": "[ 3.2 ]"
     },
     "803301203": {
         "Key": "Skill02",
@@ -8781,7 +9100,8 @@ var _monsterskill = {
         "P": "1",
         "SP": 20.0,
         "Elem": "Phys",
-        "Threat": true
+        "Threat": true,
+        "S": "[ 3.6 ]"
     },
     "803301202": {
         "Key": "Skill06",
@@ -8789,14 +9109,16 @@ var _monsterskill = {
         "Desc": "指定した味方単体に物理ダメージを与える。",
         "P": "1",
         "SP": 15.0,
-        "Elem": "Phys"
+        "Elem": "Phys",
+        "S": "[ 3.8 ]"
     },
     "803301207": {
         "Key": "PassiveSkillInitiate",
         "Name": "Performance Boost",
         "Desc": "攻撃を行うたびに「KPI」を1獲得する。自身が弱点撃破された時、またはHPが0になる攻撃を受けた時、攻撃者が「KPI」を奪う。",
         "P": "1",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 0.5 ]"
     },
     "202401316": {
         "Key": "Skill16",
@@ -8811,7 +9133,8 @@ var _monsterskill = {
         "Desc": "指定する味方1体に物理ダメージを与え、攻撃された味方の行動がわずかに遅くなる。",
         "P": "1",
         "SP": 10.0,
-        "Elem": "Phys"
+        "Elem": "Phys",
+        "S": "[ 3.6 , 0.3 ]"
     },
     "300303002": {
         "Key": "Skill03",
@@ -8819,7 +9142,8 @@ var _monsterskill = {
         "Desc": "指定する味方1体および隣り合うキャラに少量の物理ダメージを与え、攻撃された味方の行動がわずかに遅くなる。",
         "P": "1",
         "SP": 10.0,
-        "Elem": "Phys"
+        "Elem": "Phys",
+        "S": "[ 3 , 0.3 ]"
     },
     "300303003": {
         "Key": "Skill04",
@@ -8836,7 +9160,8 @@ var _monsterskill = {
         "P": "1",
         "SP": 15.0,
         "Elem": "Phys",
-        "Threat": true
+        "Threat": true,
+        "S": "[ 15 ]"
     },
     "300304001": {
         "Key": "Skill01",
@@ -8844,7 +9169,8 @@ var _monsterskill = {
         "Desc": "指定する味方1人に虚数属性のダメージを与える。",
         "P": "1",
         "SP": 5.0,
-        "Elem": "Imaginary"
+        "Elem": "Imaginary",
+        "S": "[ 3 ]"
     },
     "300304002": {
         "Key": "Skill02",
@@ -8854,7 +9180,8 @@ var _monsterskill = {
         "SP": 10.0,
         "EE": [
             23025011
-        ]
+        ],
+        "S": "[ 1.2 , 2 , 0.5 , 0.25 ]"
     },
     "300304003": {
         "Key": "Skill03",
@@ -8862,7 +9189,8 @@ var _monsterskill = {
         "Desc": "指定する味方1人に虚数属性のダメージを与える。",
         "P": "1",
         "SP": 15.0,
-        "Elem": "Imaginary"
+        "Elem": "Imaginary",
+        "S": "[ 4.2 ]"
     },
     "300304004": {
         "Key": "Skill04",
@@ -8880,7 +9208,8 @@ var _monsterskill = {
         "Threat": true,
         "EE": [
             23025011
-        ]
+        ],
+        "S": "[ 0.5 , 0.6 , 2 ]"
     },
     "300305001": {
         "Key": "Skill01",
@@ -8892,7 +9221,8 @@ var _monsterskill = {
         "EE": [
             23003051,
             23003052
-        ]
+        ],
+        "S": "[ 1 , 2 , 1.35 , 3 , 3 ]"
     },
     "300305002": {
         "Key": "Skill02",
@@ -8904,7 +9234,8 @@ var _monsterskill = {
         "EE": [
             23003051,
             23003052
-        ]
+        ],
+        "S": "[ 1 , 2 , 1.35 ]"
     },
     "300305004": {
         "Key": "Skill04",
@@ -8916,7 +9247,8 @@ var _monsterskill = {
         "EE": [
             23003051,
             23003052
-        ]
+        ],
+        "S": "[ 1 , 2 , 1.35 ]"
     },
     "300305005": {
         "Key": "Skill05",
@@ -8925,7 +9257,8 @@ var _monsterskill = {
         "P": "1",
         "SP": 15.0,
         "Elem": "Wind",
-        "Threat": true
+        "Threat": true,
+        "S": "[ 1.25 ]"
     },
     "200402310": {
         "Key": "Skill02_Extra",
@@ -8933,7 +9266,8 @@ var _monsterskill = {
         "Desc": "「飛剣（幻像）」を4本召喚して、「剣陣」効果を獲得し、自身の速度をアップさせる。最初「飛剣（幻像）」の弱点属性は隠されているが、弱点属性に合致する攻撃を受けた後に、この効果は解除される。「飛剣（幻像）」は弱点撃破されなければ倒すことはできず、弱点撃破された時は弱点をランダムな残っている飛剣に移す。すべての「飛剣（幻像）」が弱点撃破された時に「剣陣」が解除される。",
         "P": "2",
         "SP": 10.0,
-        "Threat": true
+        "Threat": true,
+        "S": "[ 35 , 60 , 1.5 ]"
     },
     "300202001": {
         "Key": "Skill04",
@@ -8941,7 +9275,8 @@ var _monsterskill = {
         "Desc": "味方単体に物理ダメージを与える。",
         "P": "1",
         "SP": 15.0,
-        "Elem": "Phys"
+        "Elem": "Phys",
+        "S": "[ 3 ]"
     },
     "300202002": {
         "Key": "PassiveSkill02",
@@ -8955,21 +9290,24 @@ var _monsterskill = {
         "Name": "Lost the 50/50!",
         "Desc": "通常攻撃で致命攻撃を受けた時、味方のSPを回復する。",
         "P": "1",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 2 ]"
     },
     "300202004": {
         "Key": "Skill02",
         "Name": "Hit the Guarantee!",
         "Desc": "戦闘スキルまたは追加攻撃で致命攻撃を受けた時、味方全体のEPを回復する。",
         "P": "1",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 20 ]"
     },
     "300202005": {
         "Key": "Skill03",
         "Name": "Here Come the Goods!",
         "Desc": "必殺技で致命攻撃を受けた時、味方全体のEPを回復する。",
         "P": "1",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 2 , 20 ]"
     },
     "301203101": {
         "Key": "Skill01",
@@ -8983,7 +9321,8 @@ var _monsterskill = {
         "Name": "Eternal Continuation",
         "Desc": "永眠の墓碑は固定のマス数を持つ「回数HP」を持っている。攻撃を受ける、弱点撃破される、または持続ダメージを受ける時、HPが1マス減る。",
         "P": "1",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 5 ]"
     },
     "301204001": {
         "Key": "Skill01",
@@ -8997,7 +9336,8 @@ var _monsterskill = {
         "Name": "The Authentic Plunges",
         "Desc": "Enemies in the Deception's Crown state restore HP after being attacked but additionally gain Physical and Fire-Type Weaknesses, and take increased Break DMG. When this target is defeated or Weakness Broken, dispels the Deception's Crown state and defeats Insatiable Vanity.",
         "P": "1",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 0.35 , 1 ]"
     },
     "300301101": {
         "Key": "Skill01",
@@ -9028,7 +9368,8 @@ var _monsterskill = {
         "Desc": "チャージ状態に入り、次の行動で「爆裂炒め」を発動。",
         "P": "1",
         "SP": 0,
-        "Elem": "Fire"
+        "Elem": "Fire",
+        "S": "[ 1.2 ]"
     },
     "300301104": {
         "Key": "Skill04",
@@ -9048,14 +9389,16 @@ var _monsterskill = {
         "Desc": "チャージ状態に入った後、「コンロ加熱」が一定層数に達した時、敵全体に大量の炎属性ダメージを与え、自身の防御力をダウンさせ、味方全体のEPを回復する。",
         "P": "1",
         "SP": 0,
-        "Elem": "Fire"
+        "Elem": "Fire",
+        "S": "[ 9 , 0.3 , 0025 , 0.1 , 0.5 ]"
     },
     "300301106": {
         "Key": "Skill03",
         "Name": "Flame-Forged Feast",
         "Desc": "チャージ状態に入ってない場合、「コンロ加熱」が一定層数に達した時、即座に行動し、「コンロ点火」を発動する。",
         "P": "1",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 3 ]"
     },
     "300301107": {
         "Key": "PassiveSkillInitiate",
@@ -9066,14 +9409,16 @@ var _monsterskill = {
         "Status": [
             230030104,
             230030105
-        ]
+        ],
+        "S": "[ 0 , 0.5 , 0.2 , 2 , 0.2 ]"
     },
     "300302104": {
         "Key": "Skill04",
         "Name": "Celebration Fountain",
         "Desc": "チャージ状態に入り、靭性保護を獲得する。次の行動で「フリードリンク（飲み放題）」を発動する。同時にランダムな味方単体を警戒ターゲットとしてマークする。味方が戦闘スキルを発動した時、マークする対象が最後に戦闘スキルを発動した味方に変わる。この状態では、攻撃を受けるたびに自身の行動順が早まる。",
         "P": "1",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 0.1 , 0.5 ]"
     },
     "302402101": {
         "Key": "Skill01",
@@ -9115,7 +9460,8 @@ var _monsterskill = {
         "Desc": "自身のHPを消費し、「二次燃焼」に入り「弱点無効」を解除する。「二次燃焼」に入ると自身を大幅に強化するが、攻撃を行うたびに自身のHPを消費する。",
         "P": "1",
         "SP": 0,
-        "Threat": true
+        "Threat": true,
+        "S": "[ 0.5 , 03 , 180 , 0.28 , 0.5 , 5 ]"
     },
     "302402105": {
         "Key": "Skill05",
@@ -9145,28 +9491,32 @@ var _monsterskill = {
         "Name": "Pedicel: Wintry Wind",
         "Desc": "建木の枝先「厳風の梢」を召喚する。",
         "P": "1",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 0.5 ]"
     },
     "202401402": {
         "Key": "Skill02",
         "Name": "Pedicel: Marple Leaf",
         "Desc": "建木の枝先「黄葉の梢」を召喚する。",
         "P": "1",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 0 ]"
     },
     "202401403": {
         "Key": "Skill03",
         "Name": "Pedicel: Glorious Blooms",
         "Desc": "建木の枝先「万花の梢」を召喚する。",
         "P": "1",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 1 ]"
     },
     "202401404": {
         "Key": "Skill04",
         "Name": "Pedicel: Lavish Fruits",
         "Desc": "建木の枝先「嘉実の梢」を召喚する。",
         "P": "1",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 0 ]"
     },
     "202401405": {
         "Key": "Skill05",
@@ -9174,7 +9524,8 @@ var _monsterskill = {
         "Desc": "指定した味方単体に雷属性ダメージを与える。",
         "P": "1",
         "SP": 20.0,
-        "Elem": "Elec"
+        "Elem": "Elec",
+        "S": "[ 3.5 ]"
     },
     "202401406": {
         "Key": "Skill06",
@@ -9182,14 +9533,16 @@ var _monsterskill = {
         "Desc": "味方全体に少量の風属性ダメージを与える。",
         "P": "1",
         "SP": 15.0,
-        "Elem": "Wind"
+        "Elem": "Wind",
+        "S": "[ 2.8 ]"
     },
     "202401407": {
         "Key": "Skill07",
         "Name": "Hardy Leaf Sheath",
         "Desc": "防御力をアップし、靭性がダメージを受けなくなる。",
         "P": "1",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 2 , 1 ]"
     },
     "202401408": {
         "Key": "Skill08",
@@ -9198,7 +9551,8 @@ var _monsterskill = {
         "P": "1",
         "SP": 20.0,
         "Elem": "Elec",
-        "Threat": true
+        "Threat": true,
+        "S": "[ 3.5 , 0.25 ]"
     },
     "300205101": {
         "Key": "Skill01",
@@ -9216,7 +9570,8 @@ var _monsterskill = {
         "Name": "The Can's Tribulations",
         "Desc": "自身の攻撃力をアップする。この効果は累積でき、解除されない。",
         "P": "1",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 0.3 ]"
     },
     "300205103": {
         "Key": "SkillP01",
@@ -9255,7 +9610,8 @@ var _monsterskill = {
         "SP": 0,
         "Status": [
             230140207
-        ]
+        ],
+        "S": "[ 1 , 1 ]"
     },
     "301402104": {
         "Key": "Skill04",
@@ -9277,7 +9633,8 @@ var _monsterskill = {
         "Threat": true,
         "Status": [
             230140201
-        ]
+        ],
+        "S": "[ 0.7 , 200 , 1 , 0 ]"
     },
     "301402106": {
         "Key": "Skill06",
@@ -9303,7 +9660,8 @@ var _monsterskill = {
         "Name": "Sad True Lover Never Find My Grave",
         "Desc": "味方が「夢死」状態になった時、対応する「永眠の墓碑」を1体召喚する。味方全体が「夢死」状態になる、または戦闘不能状態になると、戦闘失敗になる。",
         "P": "1 2",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 3 ]"
     },
     "301301001": {
         "Key": "Skill01",
@@ -9363,7 +9721,8 @@ var _monsterskill = {
         "Name": "Disembodied Shell",
         "Desc": "「守備」状態に入る。弱点撃破状態でない時の被ダメージがダウンする。弱点撃破された時の行動順遅延量がアップし、弱点撃破状態の時の被ダメージがアップする。",
         "P": "1",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 0.6 , 0.75 , 0.5 ]"
     },
     "302402007": {
         "Key": "Skill06",
@@ -9397,7 +9756,8 @@ var _monsterskill = {
         "Desc": "指定する味方1体に物理ダメージを与え、攻撃された味方の行動がわずかに遅くなる。",
         "P": "1",
         "SP": 10.0,
-        "Elem": "Phys"
+        "Elem": "Phys",
+        "S": "[ 3.6 , 0.3 ]"
     },
     "300303102": {
         "Key": "Skill03",
@@ -9405,7 +9765,8 @@ var _monsterskill = {
         "Desc": "指定する味方1体および隣り合うキャラに少量の物理ダメージを与え、攻撃された味方の行動がわずかに遅くなる。",
         "P": "1",
         "SP": 10.0,
-        "Elem": "Phys"
+        "Elem": "Phys",
+        "S": "[ 3 , 0.3 ]"
     },
     "300303103": {
         "Key": "Skill04",
@@ -9422,7 +9783,8 @@ var _monsterskill = {
         "P": "1",
         "SP": 15.0,
         "Elem": "Phys",
-        "Threat": true
+        "Threat": true,
+        "S": "[ 12 ]"
     },
     "300304101": {
         "Key": "Skill01",
@@ -9430,7 +9792,8 @@ var _monsterskill = {
         "Desc": "指定する味方1人に虚数属性のダメージを与える。",
         "P": "1",
         "SP": 5.0,
-        "Elem": "Imaginary"
+        "Elem": "Imaginary",
+        "S": "[ 3 ]"
     },
     "300304102": {
         "Key": "Skill02",
@@ -9440,7 +9803,8 @@ var _monsterskill = {
         "SP": 10.0,
         "EE": [
             23025011
-        ]
+        ],
+        "S": "[ 1.2 , 2 , 0.5 , 0.25 ]"
     },
     "300304103": {
         "Key": "Skill03",
@@ -9448,7 +9812,8 @@ var _monsterskill = {
         "Desc": "指定する味方1人に虚数属性のダメージを与える。",
         "P": "1",
         "SP": 15.0,
-        "Elem": "Imaginary"
+        "Elem": "Imaginary",
+        "S": "[ 4 ]"
     },
     "300304104": {
         "Key": "Skill04",
@@ -9466,7 +9831,8 @@ var _monsterskill = {
         "Threat": true,
         "EE": [
             23025011
-        ]
+        ],
+        "S": "[ 0.5 , 0.6 , 2 ]"
     },
     "300305101": {
         "Key": "Skill01",
@@ -9478,7 +9844,8 @@ var _monsterskill = {
         "EE": [
             23003051,
             23003052
-        ]
+        ],
+        "S": "[ 1 , 2 , 1.1 , 3 , 3 ]"
     },
     "300305102": {
         "Key": "Skill02",
@@ -9490,7 +9857,8 @@ var _monsterskill = {
         "EE": [
             23003051,
             23003052
-        ]
+        ],
+        "S": "[ 1 , 2 , 1.1 ]"
     },
     "300305104": {
         "Key": "Skill04",
@@ -9502,7 +9870,8 @@ var _monsterskill = {
         "EE": [
             23003051,
             23003052
-        ]
+        ],
+        "S": "[ 1 , 2 , 1.1 ]"
     },
     "300305105": {
         "Key": "Skill05",
@@ -9511,7 +9880,8 @@ var _monsterskill = {
         "P": "1",
         "SP": 15.0,
         "Elem": "Wind",
-        "Threat": true
+        "Threat": true,
+        "S": "[ 1 ]"
     },
     "302501104": {
         "Key": "Skill04",
@@ -9526,14 +9896,16 @@ var _monsterskill = {
         "Desc": "Makes all Echoes of Faded Dreams that can take action deal Imaginary DMG to a single target. After using an ability, restores Toughness for Echoes of Faded Dreams.",
         "P": "1",
         "SP": 0,
-        "Threat": true
+        "Threat": true,
+        "S": "[ 2.4 ]"
     },
     "302501107": {
         "Key": "SkillP02",
         "Name": "Talent 1",
         "Desc": "The DMG dealt to the Echoes of Faded Dreams is taken by the Harmonious Choirinstead. When this unit and Echoes of Faded Dreams get Weakness Broken, additionally delays action. For every stack of this unit's Toughness that is broken, applies the Walk in Light state to friendly units.",
         "P": "1",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 0.75 , 0.5 , 1 , 4 , 2 ]"
     },
     "300302001": {
         "Key": "Skill01",
@@ -9608,7 +9980,8 @@ var _monsterskill = {
         "Name": "Harrowing Obituary",
         "Desc": "自身の与ダメージをアップする、1ターン継続。この効果は弱点撃破された後に解除される。毎回本スキル発動後に1層の与ダメージアップを獲得し、その後に召喚される「永眠の墓碑」のHPを1マス増やす。",
         "P": "1 2 3",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 0.5 , 1 , 0.12 , 4 , 1 ]"
     },
     "301402204": {
         "Key": "Skill04",
@@ -9624,7 +9997,8 @@ var _monsterskill = {
         "Desc": "最後に通常攻撃、戦闘スキル、または必殺技を発動した味方に致命攻撃を行い、その味方を「夢死」状態にする。",
         "P": "1 3",
         "SP": 0,
-        "Threat": true
+        "Threat": true,
+        "S": "[ 0.7 , 200 , 1 , 0 ]"
     },
     "301402206": {
         "Key": "Skill06",
@@ -9647,7 +10021,8 @@ var _monsterskill = {
         "Name": "Sad True Lover Never Find My Grave",
         "Desc": "味方が「夢死」状態になった時、対応する「永眠の墓碑」を1体召喚する。味方全体が「夢死」状態になる、または戦闘不能状態になると、戦闘失敗になる。",
         "P": "1 2 3",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 3 , 1.3 ]"
     },
     "300301201": {
         "Key": "Skill01",
@@ -9655,7 +10030,8 @@ var _monsterskill = {
         "Desc": "味方単体に炎属性ダメージを与える。",
         "P": "1",
         "SP": 10.0,
-        "Elem": "Fire"
+        "Elem": "Fire",
+        "S": "[ 3.8 ]"
     },
     "300301202": {
         "Key": "Skill02",
@@ -9663,7 +10039,8 @@ var _monsterskill = {
         "Desc": "味方単体および隣接する味方に少量の炎属性ダメージを与える。",
         "P": "1",
         "SP": 10.0,
-        "Elem": "Fire"
+        "Elem": "Fire",
+        "S": "[ 3 , 2.5 ]"
     },
     "300301203": {
         "Key": "Skill06",
@@ -9671,7 +10048,8 @@ var _monsterskill = {
         "Desc": "チャージ状態に入り、速度が上昇する。「かまど加温」を一定数累積するまで、行動するごとに「強炎炒め」を発動する。",
         "P": "1",
         "SP": 0,
-        "Elem": "Fire"
+        "Elem": "Fire",
+        "S": "[ 1.4 , 0.5 ]"
     },
     "300301204": {
         "Key": "Skill04",
@@ -9680,7 +10058,8 @@ var _monsterskill = {
         "P": "1",
         "SP": 20.0,
         "Elem": "Fire",
-        "Threat": true
+        "Threat": true,
+        "S": "[ 5.8 ]"
     },
     "300301205": {
         "Key": "Skill05",
@@ -9688,21 +10067,24 @@ var _monsterskill = {
         "Desc": "チャージ状態に入った後、「コンロ加熱」が一定層数に達した時、敵全体に大量の炎属性ダメージを与え、自身の防御力をダウンさせ、「コンロ加熱」の層数を全部リセットする。",
         "P": "1",
         "SP": 0,
-        "Elem": "Fire"
+        "Elem": "Fire",
+        "S": "[ 12 , 0.2 , 05 , 0.5 ]"
     },
     "300301206": {
         "Key": "Skill03",
         "Name": "Flame-Forged Feast",
         "Desc": "チャージ状態でないとき、「かまど加温」を一定数まで累積するとただちに行動し、「かまど爆発」を発動する。",
         "P": "1",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 4 ]"
     },
     "300301207": {
         "Key": "PassiveSkillInitiate",
         "Name": "Inferno Stove",
         "Desc": "自身が攻撃を行う時、高確率で味方に減速状態を付与する。自身が攻撃を受ける、または持続ダメージを受ける時、「コンロ加熱」を1層獲得する。",
         "P": "1",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 0 , 1 , 0.2 , 2 ]"
     },
     "300302201": {
         "Key": "Skill01",
@@ -9732,14 +10114,16 @@ var _monsterskill = {
         "Name": "SoulGlad Party",
         "Desc": "「ソーダドッグ」を2体召喚する。",
         "P": "1",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 0.25 , 0.75 ]"
     },
     "300302204": {
         "Key": "Skill04",
         "Name": "Celebration Fountain",
         "Desc": "チャージ状態になり、靭性保護を獲得し、次の行動時に「狂気の飲み放題」を発動する。",
         "P": "1",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 1.2 , 1 , 1 , 0.5 , 1 , 1 ]"
     },
     "301301101": {
         "Key": "Skill01",
@@ -9799,7 +10183,8 @@ var _monsterskill = {
         "Name": "Disembodied Shell",
         "Desc": "「守備」状態に入る。弱点撃破状態でない時の被ダメージがダウンする。弱点撃破された時の行動順遅延量がアップし、弱点撃破状態の時の被ダメージがアップする。",
         "P": "1",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 0.3 , 0.75 , 0.5 ]"
     },
     "302501201": {
         "Key": "Skill01",
@@ -9835,7 +10220,8 @@ var _monsterskill = {
         "NEE": true,
         "EE": [
             23025011
-        ]
+        ],
+        "S": "[ 2 , 2 ]"
     },
     "302501204": {
         "Key": "Skill04",
@@ -9880,7 +10266,8 @@ var _monsterskill = {
         "Name": "Ability 7",
         "Desc": "Enters the Thus Does Radiance Bask State, gains a Shield, increases the DMG dealt, decreases the DMG taken, and makes Toughness immune to reduction.",
         "P": "2",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 0.125 , 0.3 , 0.75 ]"
     },
     "302501211": {
         "Key": "Skill09",
@@ -9918,14 +10305,16 @@ var _monsterskill = {
         "Name": "Appeal, Singular Grace",
         "Desc": "戦闘に入る時、味方を1体選んで「司律」にする。「司律」はターンごとに再行動でき、速度が小幅アップする。「司律」が弱点撃破された時、そのターゲットの行動順を遅らせ、再度「秩序の傀儡」を選んで「司律」にする。すべての「秩序の傀儡」が弱点撃破状態になった時、自身にダメージを与え、すべての「秩序の傀儡」の行動順をさらに遅らせ、被ダメージをアップさせる。任意の「秩序の傀儡」が弱点撃破状態から回復した時、再び「司律」に選ばれる。",
         "P": "1",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 1.75 , 0.15 , 0.15 , 1 , 0.6 ]"
     },
     "300401004": {
         "Key": "Skill02",
         "Name": "Enact, Heed Thy Command",
         "Desc": "アクションバーに「戒め」を追加する。「戒め」が行動するたび、フィールド上のすべての「秩序の傀儡」の行動制限系デバフと弱点撃破状態を解除し、「宴に酔いしれる現在」を即座に行動させ、「旋律に捧ぐ舞」を発動する。「秩序の傀儡」が1体弱点撃破されるたび、「戒め」の行動が小幅遅延される。",
         "P": "2",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 70 , 0.25 ]"
     },
     "300401003": {
         "Key": "Skill03",
@@ -9947,7 +10336,8 @@ var _monsterskill = {
         "Desc": "",
         "P": "1",
         "SP": 10.0,
-        "Elem": "Ice"
+        "Elem": "Ice",
+        "S": "[ 0.5 ]"
     },
     "302402201": {
         "Key": "Skill01",
@@ -9955,7 +10345,8 @@ var _monsterskill = {
         "Desc": "指定した味方単体に少量の炎属性ダメージを与える。",
         "P": "1 2",
         "SP": 10.0,
-        "Elem": "Fire"
+        "Elem": "Fire",
+        "S": "[ 2 ]"
     },
     "302402202": {
         "Key": "Skill02",
@@ -9963,7 +10354,8 @@ var _monsterskill = {
         "Desc": "指定した味方単体および隣接する味方に少量の炎属性ダメージを与える。",
         "P": "1 2",
         "SP": 10.0,
-        "Elem": "Fire"
+        "Elem": "Fire",
+        "S": "[ 2.2 , 1.6 , 2.4 , 1.6 ]"
     },
     "302402203": {
         "Key": "Skill03",
@@ -9971,7 +10363,8 @@ var _monsterskill = {
         "Desc": "味方全体に少量の炎属性ダメージを与える。",
         "P": "1 2",
         "SP": 15.0,
-        "Elem": "Fire"
+        "Elem": "Fire",
+        "S": "[ 2 ]"
     },
     "302402204": {
         "Key": "Skill04",
@@ -9979,7 +10372,8 @@ var _monsterskill = {
         "Desc": "自身のHPを消費し、「二次燃焼」に入り「弱点無効」を解除する。「二次燃焼」に入ると自身を大幅に強化するが、攻撃を行うたびに自身のHPを消費する。",
         "P": "1 2",
         "SP": 0,
-        "Threat": true
+        "Threat": true,
+        "S": "[ 0.5 , 03 , 180 , 0.28 , 0.5 , 5 ]"
     },
     "302402205": {
         "Key": "Skill05",
@@ -9988,14 +10382,16 @@ var _monsterskill = {
         "P": "1 2",
         "SP": 20.0,
         "Elem": "Fire",
-        "Threat": true
+        "Threat": true,
+        "S": "[ 5 , 1.2 , 3 , 0.8 ]"
     },
     "302402206": {
         "Key": "PassiveSkill01",
         "Name": "SGE: Molten Core",
         "Desc": "「二次燃焼」状態に入った後、フィールドと味方のSPを燃やす。味方が燃えるSPを消費するとHPを消費し、さらに敵に本来のダメージ一定割合分の炎属性固定ダメージを与える。他の味方に治癒される時の回復量が大幅にダウンする。",
         "P": "1 2",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 01 , 1.5 , 0.3 , 2.4 , 0.7 ]"
     },
     "302402207": {
         "Key": "Skill06",
@@ -10023,14 +10419,16 @@ var _monsterskill = {
         "Desc": "指定した味方単体に氷属性ダメージを与える。彦卿とすべての飛剣が「冷光」を1層獲得し、与ダメージが小幅アップする。",
         "P": "1 2",
         "SP": 10.0,
-        "Elem": "Ice"
+        "Elem": "Ice",
+        "S": "[ 2 , 0.1 ]"
     },
     "200402402": {
         "Key": "Skill02",
         "Name": "Swallow Return",
         "Desc": "「飛剣」を4本召喚して、「剣陣」効果を獲得し、自身の速度がアップする。「飛剣」に「陣眼」を付与する。第三段階の時にこのスキルを発動すると、一定数の「飛剣」が追加で「練磨」を獲得する。",
         "P": "2",
-        "SP": 10.0
+        "SP": 10.0,
+        "S": "[ 60 , 0.2 ]"
     },
     "200402403": {
         "Key": "Skill03",
@@ -10038,7 +10436,8 @@ var _monsterskill = {
         "Desc": "指定した味方単体に氷属性ダメージを与え、高確率で攻撃された味方を凍結状態にする。",
         "P": "1 2",
         "SP": 15.0,
-        "Elem": "Ice"
+        "Elem": "Ice",
+        "S": "[ 3.5 , 1 , 1 , 1.2 ]"
     },
     "200402404": {
         "Key": "Skill04",
@@ -10046,7 +10445,8 @@ var _monsterskill = {
         "Desc": "指定した味方単体及び隣接する味方に氷属性ダメージを与える。",
         "P": "1 2",
         "SP": 10.0,
-        "Elem": "Ice"
+        "Elem": "Ice",
+        "S": "[ 3 , 2 ]"
     },
     "200402405": {
         "Key": "Skill05",
@@ -10062,7 +10462,8 @@ var _monsterskill = {
         "P": "1 2",
         "SP": 10.0,
         "Elem": "Ice",
-        "Threat": true
+        "Threat": true,
+        "S": "[ 4 ]"
     },
     "100402701": {
         "Key": "Skill01",
@@ -10070,7 +10471,8 @@ var _monsterskill = {
         "Desc": "指定した味方単体に少量の氷属性ダメージを与える。",
         "P": "1 2",
         "SP": 10.0,
-        "Elem": "Ice"
+        "Elem": "Ice",
+        "S": "[ 3 ]"
     },
     "100402702": {
         "Key": "Skill02",
@@ -10078,14 +10480,16 @@ var _monsterskill = {
         "Desc": "指定した味方単体に氷属性ダメージを与える。",
         "P": "1 2",
         "SP": 15.0,
-        "Elem": "Ice"
+        "Elem": "Ice",
+        "S": "[ 3.5 ]"
     },
     "100402703": {
         "Key": "Skill03",
         "Name": "",
         "Desc": "「全体バリア」を発動し、敵全体のダメージを防ぐ、さらに敵全体の靭性がダメージを受けなくなる。",
         "P": "2",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 1 , 1.2 , 0.3 , 0.5 ]"
     },
     "100402704": {
         "Key": "Skill04",
@@ -10094,14 +10498,16 @@ var _monsterskill = {
         "P": "1 2",
         "SP": 15.0,
         "Elem": "Ice",
-        "Threat": true
+        "Threat": true,
+        "S": "[ 3.8 , 0.12 , 1 ]"
     },
     "100402705": {
         "Key": "Skill05",
         "Name": "",
         "Desc": "ジェパードが指定した味方単体をロックオンし、敵全体に集中攻撃するよう命じる。",
         "P": "1 2",
-        "SP": 0
+        "SP": 0,
+        "S": "[ 2 , 0.7 ]"
     },
     "100402708": {
         "Key": "Skill08",

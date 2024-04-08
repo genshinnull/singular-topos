@@ -577,6 +577,7 @@ $(function () {
     }
 
     function renderSkill(cur_mon) {
+        var already_ee = []
         $('.mon_body').render({
             template: {
                 div: '',
@@ -682,6 +683,8 @@ $(function () {
                                                 return pre
                                             } else {
                                                 skill.EE.forEach(function (u) {
+                                                    if (already_ee.includes(u)) return
+                                                    already_ee.push(u)
                                                     pre += '<p style="height:0.7em;width:100%;margin:0;"> </p><b><color style="color:#f29e38;">' + _ee[u].N + '</color></b><br>' + _ee[u].D
                                                 })
                                                 return pre
@@ -693,7 +696,16 @@ $(function () {
                                     style: {
                                         'margin': '0'
                                     }
-                                }
+                                },
+                                {
+                                    p: skill.S,
+                                    class: 'phase',
+                                    when: (skill.S != undefined),
+                                    style: {
+                                        'margin-top': '5px',
+                                        'margin-bottom': '0px'
+                                    }
+                                },
                             ],
                             class: 'a_section_content'
                         }
