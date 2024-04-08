@@ -3,7 +3,7 @@
 var _avatarskill_ = {
     "100101": {
         "Pre": {
-            "Name": "极寒的弓矢",
+            "Name": "极寒的弓矢喵",
             "MaxLevel": 9,
             "Type": "普攻",
             "Tag": "单攻",
