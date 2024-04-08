@@ -700,7 +700,7 @@ $(function () {
                                 {
                                     p: skill.S,
                                     class: 'phase',
-                                    when: (skill.S != undefined) && !skill.Desc.includes("<1>"),
+                                    when: (skill.S != undefined) && !skill.Desc.includes("<1>") && !skill.Desc.includes("@") && !skill.Desc.includes("`"),
                                     style: {
                                         'margin-top': '5px',
                                         'margin-bottom': '0px'
