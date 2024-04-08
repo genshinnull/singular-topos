@@ -13,7 +13,8 @@ var _monsterskill = {
         ],
         "DMG": [
             3.0
-        ]
+        ],
+        "S": "[ 3 , 0.5 , 2 ]"
     },
     "100204101": {
         "Key": "Skill01",
@@ -27,7 +28,8 @@ var _monsterskill = {
         ],
         "DMG": [
             3.0
-        ]
+        ],
+        "S": "[ 3 , 0.5 , 2 ]"
     },
     "100205001": {
         "Key": "Skill02",
@@ -41,7 +43,8 @@ var _monsterskill = {
         ],
         "DMG": [
             3.0
-        ]
+        ],
+        "S": "[ 3 , 1 , 0.15 , 2 ]"
     },
     "100201101": {
         "Key": "Skill04",
@@ -52,7 +55,8 @@ var _monsterskill = {
         "Elem": "Ice",
         "DMG": [
             2.0
-        ]
+        ],
+        "S": "[ 2 ]"
     },
     "100201201": {
         "Key": "Skill04",
@@ -63,7 +67,8 @@ var _monsterskill = {
         "Elem": "Ice",
         "DMG": [
             2.0
-        ]
+        ],
+        "S": "[ 2 ]"
     },
     "100201301": {
         "Key": "Skill01",
@@ -74,7 +79,8 @@ var _monsterskill = {
         "Elem": "Ice",
         "DMG": [
             2.5
-        ]
+        ],
+        "S": "[ 2.4 ]"
     },
     "100201401": {
         "Key": "Skill01",
@@ -85,7 +91,8 @@ var _monsterskill = {
         "Elem": "Ice",
         "DMG": [
             2.5
-        ]
+        ],
+        "S": "[ 2.4 ]"
     },
     "100201501": {
         "Key": "Skill04",
@@ -96,7 +103,8 @@ var _monsterskill = {
         "Elem": "Ice",
         "DMG": [
             1.5
-        ]
+        ],
+        "S": "[ 1.5 , 0.1 ]"
     },
     "100201601": {
         "Key": "Skill04",
@@ -107,7 +115,8 @@ var _monsterskill = {
         "Elem": "Ice",
         "DMG": [
             1.5
-        ]
+        ],
+        "S": "[ 1.5 , 0.1 ]"
     },
     "100201701": {
         "Key": "Skill01",
@@ -118,7 +127,8 @@ var _monsterskill = {
         "Elem": "Ice",
         "DMG": [
             2.5
-        ]
+        ],
+        "S": "[ 2.5 ]"
     },
     "100201801": {
         "Key": "Skill01",
@@ -129,7 +139,8 @@ var _monsterskill = {
         "Elem": "Ice",
         "DMG": [
             2.5
-        ]
+        ],
+        "S": "[ 2.5 ]"
     },
     "100202001": {
         "Key": "Skill01",
@@ -140,7 +151,8 @@ var _monsterskill = {
         "Elem": "Phys",
         "DMG": [
             2.5
-        ]
+        ],
+        "S": "[ 2.5 ]"
     },
     "100202002": {
         "Key": "Skill02",
@@ -163,7 +175,8 @@ var _monsterskill = {
         "DMG": [
             1.3,
             1.0
-        ]
+        ],
+        "S": "[ 1.3 , 1 ]"
     },
     "100203002": {
         "Key": "Skill02",
@@ -189,7 +202,8 @@ var _monsterskill = {
         "Elem": "Phys",
         "DMG": [
             3.0
-        ]
+        ],
+        "S": "[ 3 ]"
     },
     "100301002": {
         "Key": "Skill06",
@@ -201,7 +215,8 @@ var _monsterskill = {
         "Threat": true,
         "DMG": [
             6.5
-        ]
+        ],
+        "S": "[ 6.5 ]"
     },
     "100301003": {
         "Key": "Skill07",
@@ -229,7 +244,8 @@ var _monsterskill = {
         "Elem": "Phys",
         "DMG": [
             3.0
-        ]
+        ],
+        "S": "[ 3 ]"
     },
     "100301102": {
         "Key": "Skill06",
@@ -240,7 +256,8 @@ var _monsterskill = {
         "Elem": "Phys",
         "DMG": [
             6.0
-        ]
+        ],
+        "S": "[ 6 ]"
     },
     "100301103": {
         "Key": "Skill07",
@@ -283,7 +300,8 @@ var _monsterskill = {
         "Elem": "Phys",
         "DMG": [
             3.0
-        ]
+        ],
+        "S": "[ 3 ]"
     },
     "100301202": {
         "Key": "Skill06",
@@ -295,7 +313,8 @@ var _monsterskill = {
         "Threat": true,
         "DMG": [
             4.2
-        ]
+        ],
+        "S": "[ 4.2 ]"
     },
     "100301301": {
         "Key": "Skill01",
@@ -306,7 +325,8 @@ var _monsterskill = {
         "Elem": "Phys",
         "DMG": [
             3.0
-        ]
+        ],
+        "S": "[ 3 ]"
     },
     "100301302": {
         "Key": "Skill06",
@@ -318,7 +338,8 @@ var _monsterskill = {
         "Threat": true,
         "DMG": [
             4.2
-        ]
+        ],
+        "S": "[ 4.2 ]"
     },
     "100402001": {
         "Key": "Skill01",
@@ -329,7 +350,8 @@ var _monsterskill = {
         "Elem": "Ice",
         "DMG": [
             3.0
-        ]
+        ],
+        "S": "[ 3 ]"
     },
     "100402002": {
         "Key": "Skill02",
@@ -340,7 +362,8 @@ var _monsterskill = {
         "Elem": "Ice",
         "DMG": [
             4.5
-        ]
+        ],
+        "S": "[ 4.5 ]"
     },
     "100402003": {
         "Key": "Skill03",
@@ -362,7 +385,8 @@ var _monsterskill = {
         "Threat": true,
         "DMG": [
             3.5
-        ]
+        ],
+        "S": "[ 3.5 ]"
     },
     "100402005": {
         "Key": "Skill12",
@@ -384,7 +408,8 @@ var _monsterskill = {
         "Elem": "Ice",
         "DMG": [
             3.0
-        ]
+        ],
+        "S": "[ 3 ]"
     },
     "100402102": {
         "Key": "Skill02",
@@ -395,7 +420,8 @@ var _monsterskill = {
         "Elem": "Ice",
         "DMG": [
             4.5
-        ]
+        ],
+        "S": "[ 4 ]"
     },
     "100402103": {
         "Key": "Skill03",
@@ -417,7 +443,8 @@ var _monsterskill = {
         "Threat": true,
         "DMG": [
             3.5
-        ]
+        ],
+        "S": "[ 3 ]"
     },
     "100402105": {
         "Key": "Skill12",
@@ -439,7 +466,8 @@ var _monsterskill = {
         "Elem": "Ice",
         "DMG": [
             3.0
-        ]
+        ],
+        "S": "[ 3 ]"
     },
     "100402202": {
         "Key": "Skill02",
@@ -450,7 +478,8 @@ var _monsterskill = {
         "Elem": "Ice",
         "DMG": [
             3.5
-        ]
+        ],
+        "S": "[ 3.5 ]"
     },
     "100402203": {
         "Key": "Skill03",
@@ -477,7 +506,8 @@ var _monsterskill = {
         ],
         "DMG": [
             3.8
-        ]
+        ],
+        "S": "[ 3.8 , 0.12 , 1 ]"
     },
     "100402205": {
         "Key": "Skill05",
@@ -534,7 +564,8 @@ var _monsterskill = {
         "Elem": "Ice",
         "DMG": [
             3.0
-        ]
+        ],
+        "S": "[ 3 ]"
     },
     "100402302": {
         "Key": "Skill02",
@@ -545,7 +576,8 @@ var _monsterskill = {
         "Elem": "Ice",
         "DMG": [
             3.5
-        ]
+        ],
+        "S": "[ 3.5 ]"
     },
     "100402303": {
         "Key": "Skill03",
@@ -572,7 +604,8 @@ var _monsterskill = {
         ],
         "DMG": [
             3.8
-        ]
+        ],
+        "S": "[ 3.8 , 0.12 , 1.5 ]"
     },
     "100402305": {
         "Key": "Skill05",
@@ -628,7 +661,8 @@ var _monsterskill = {
         "Elem": "Ice",
         "DMG": [
             3.0
-        ]
+        ],
+        "S": "[ 3 ]"
     },
     "100401002": {
         "Key": "Skill02",
@@ -647,7 +681,8 @@ var _monsterskill = {
         "Threat": true,
         "DMG": [
             5.0
-        ]
+        ],
+        "S": "[ 5 , 0 ]"
     },
     "100401004": {
         "Key": "Skill04",
@@ -662,7 +697,8 @@ var _monsterskill = {
         "DMG": [
             1.5,
             1.5
-        ]
+        ],
+        "S": "[ 1.5 , 2 , 1.5 ]"
     },
     "100401005": {
         "Key": "Skill05",
@@ -684,7 +720,8 @@ var _monsterskill = {
         "Elem": "Ice",
         "DMG": [
             2.25
-        ]
+        ],
+        "S": "[ 2.25 ]"
     },
     "100401102": {
         "Key": "Skill02",
@@ -703,7 +740,8 @@ var _monsterskill = {
         "Threat": true,
         "DMG": [
             3.75
-        ]
+        ],
+        "S": "[ 3.75 ]"
     },
     "100401104": {
         "Key": "Skill04",
@@ -718,7 +756,8 @@ var _monsterskill = {
         "DMG": [
             1.5,
             1.125
-        ]
+        ],
+        "S": "[ 1.5 , 1 , 1 , 1.125 ]"
     },
     "100401105": {
         "Key": "Skill05",
@@ -741,7 +780,8 @@ var _monsterskill = {
         "DMG": [
             3.75,
             1.5
-        ]
+        ],
+        "S": "[ 3.75 , 1.5 ]"
     },
     "100401107": {
         "Key": "PassiveSkill01",
@@ -763,7 +803,8 @@ var _monsterskill = {
         "Elem": "Ice",
         "DMG": [
             2.25
-        ]
+        ],
+        "S": "[ 2.25 ]"
     },
     "100401202": {
         "Key": "Skill02",
@@ -782,7 +823,8 @@ var _monsterskill = {
         "Threat": true,
         "DMG": [
             3.75
-        ]
+        ],
+        "S": "[ 3.75 ]"
     },
     "100401204": {
         "Key": "Skill04",
@@ -797,7 +839,8 @@ var _monsterskill = {
         "DMG": [
             1.5,
             1.125
-        ]
+        ],
+        "S": "[ 1.5 , 1 , 1 , 1.125 ]"
     },
     "100401205": {
         "Key": "Skill05",
@@ -820,7 +863,8 @@ var _monsterskill = {
         "DMG": [
             3.75,
             1.5
-        ]
+        ],
+        "S": "[ 3.75 , 1.5 ]"
     },
     "100401207": {
         "Key": "PassiveSkill01",
@@ -842,7 +886,8 @@ var _monsterskill = {
         "Elem": "Wind",
         "DMG": [
             3.0
-        ]
+        ],
+        "S": "[ 3 ]"
     },
     "100403002": {
         "Key": "Skill02",
@@ -868,7 +913,8 @@ var _monsterskill = {
         "Threat": true,
         "DMG": [
             5.0
-        ]
+        ],
+        "S": "[ 5 , 0.5 ]"
     },
     "100403101": {
         "Key": "Skill01",
@@ -879,7 +925,8 @@ var _monsterskill = {
         "Elem": "Wind",
         "DMG": [
             2.25
-        ]
+        ],
+        "S": "[ 2.25 ]"
     },
     "100403102": {
         "Key": "Skill02",
@@ -899,7 +946,8 @@ var _monsterskill = {
         "Threat": true,
         "DMG": [
             3.75
-        ]
+        ],
+        "S": "[ 3.75 , 0.5 ]"
     },
     "100501001": {
         "Key": "Skill01",
@@ -910,7 +958,8 @@ var _monsterskill = {
         "Elem": "Ice",
         "DMG": [
             3.5
-        ]
+        ],
+        "S": "[ 3.5 ]"
     },
     "100501002": {
         "Key": "Skill06",
@@ -922,7 +971,8 @@ var _monsterskill = {
         "Threat": true,
         "DMG": [
             9.5
-        ]
+        ],
+        "S": "[ 9.5 ]"
     },
     "100501004": {
         "Key": "Skill02",
@@ -944,7 +994,8 @@ var _monsterskill = {
         ],
         "DMG": [
             3.0
-        ]
+        ],
+        "S": "[ 3 , 1 , 0.5 ]"
     },
     "100501006": {
         "Key": "Skill08",
@@ -966,7 +1017,8 @@ var _monsterskill = {
         "Threat": true,
         "DMG": [
             6.5
-        ]
+        ],
+        "S": "[ 6.5 ]"
     },
     "100501008": {
         "Key": "Skill10",
@@ -995,7 +1047,8 @@ var _monsterskill = {
         "Elem": "Ice",
         "DMG": [
             2.0
-        ]
+        ],
+        "S": "[ 2 ]"
     },
     "100501102": {
         "Key": "Skill06",
@@ -1007,7 +1060,8 @@ var _monsterskill = {
         "Threat": true,
         "DMG": [
             9.5
-        ]
+        ],
+        "S": "[ 9.5 ]"
     },
     "100501104": {
         "Key": "Skill02",
@@ -1036,7 +1090,8 @@ var _monsterskill = {
         "Elem": "Ice",
         "DMG": [
             3.5
-        ]
+        ],
+        "S": "[ 3.5 ]"
     },
     "100501202": {
         "Key": "Skill06",
@@ -1049,7 +1104,8 @@ var _monsterskill = {
         "DMG": [
             6.5,
             1.0
-        ]
+        ],
+        "S": "[ 6.5 ]"
     },
     "100501204": {
         "Key": "Skill02",
@@ -1071,7 +1127,8 @@ var _monsterskill = {
         ],
         "DMG": [
             3.0
-        ]
+        ],
+        "S": "[ 3 , 1 , 0.5 ]"
     },
     "100501206": {
         "Key": "Skill08",
@@ -1093,7 +1150,8 @@ var _monsterskill = {
         "Threat": true,
         "DMG": [
             6.5
-        ]
+        ],
+        "S": "[ 6.5 ]"
     },
     "100501208": {
         "Key": "Skill10",
@@ -1122,7 +1180,8 @@ var _monsterskill = {
         "Elem": "Phys",
         "DMG": [
             2.5
-        ]
+        ],
+        "S": "[ 2.5 ]"
     },
     "101201002": {
         "Key": "Skill05",
@@ -1149,7 +1208,8 @@ var _monsterskill = {
         "Elem": "Phys",
         "DMG": [
             2.0
-        ]
+        ],
+        "S": "[ 2 ]"
     },
     "101202002": {
         "Key": "Skill02",
@@ -1168,7 +1228,8 @@ var _monsterskill = {
         "Threat": true,
         "DMG": [
             5.0
-        ]
+        ],
+        "S": "[ 5 ]"
     },
     "101202004": {
         "Key": "PassiveSkillInitiate",
@@ -1196,7 +1257,8 @@ var _monsterskill = {
         "Threat": true,
         "DMG": [
             5.0
-        ]
+        ],
+        "S": "[ 5 ]"
     },
     "101202104": {
         "Key": "PassiveSkillInitiate",
@@ -1216,7 +1278,8 @@ var _monsterskill = {
         "Elem": "Phys",
         "DMG": [
             3.0
-        ]
+        ],
+        "S": "[ 3 ]"
     },
     "101204004": {
         "Key": "Skill03",
@@ -1250,7 +1313,8 @@ var _monsterskill = {
         "Threat": true,
         "DMG": [
             15.0
-        ]
+        ],
+        "S": "[ 15 ]"
     },
     "101204007": {
         "Key": "Skill06",
@@ -1297,7 +1361,8 @@ var _monsterskill = {
         "Threat": true,
         "DMG": [
             15.0
-        ]
+        ],
+        "S": "[ 15 ]"
     },
     "101204107": {
         "Key": "Skill06",
@@ -1344,7 +1409,8 @@ var _monsterskill = {
         "Threat": true,
         "DMG": [
             25.0
-        ]
+        ],
+        "S": "[ 25 ]"
     },
     "101204207": {
         "Key": "Skill06",
@@ -1394,7 +1460,8 @@ var _monsterskill = {
         "Threat": true,
         "DMG": [
             4.0
-        ]
+        ],
+        "S": "[ 4 ]"
     },
     "101301009": {
         "Key": "Skill01",
@@ -1405,7 +1472,8 @@ var _monsterskill = {
         "Elem": "Phys",
         "DMG": [
             3.0
-        ]
+        ],
+        "S": "[ 3 ]"
     },
     "101301101": {
         "Key": "Skill05",
@@ -1446,7 +1514,8 @@ var _monsterskill = {
         "Threat": true,
         "DMG": [
             4.0
-        ]
+        ],
+        "S": "[ 4 ]"
     },
     "101301109": {
         "Key": "Skill01",
@@ -1457,7 +1526,8 @@ var _monsterskill = {
         "Elem": "Phys",
         "DMG": [
             3.0
-        ]
+        ],
+        "S": "[ 3 ]"
     },
     "101301203": {
         "Key": "Skill05",
@@ -1498,7 +1568,8 @@ var _monsterskill = {
         "Threat": true,
         "DMG": [
             4.0
-        ]
+        ],
+        "S": "[ 4 ]"
     },
     "101301201": {
         "Key": "Skill01",
@@ -1509,7 +1580,8 @@ var _monsterskill = {
         "Elem": "Phys",
         "DMG": [
             3.0
-        ]
+        ],
+        "S": "[ 3 ]"
     },
     "101301208": {
         "Key": "PassiveSkill01",
@@ -1561,7 +1633,8 @@ var _monsterskill = {
         "Threat": true,
         "DMG": [
             4.0
-        ]
+        ],
+        "S": "[ 4 ]"
     },
     "101301301": {
         "Key": "Skill01",
@@ -1572,7 +1645,8 @@ var _monsterskill = {
         "Elem": "Phys",
         "DMG": [
             3.0
-        ]
+        ],
+        "S": "[ 3 ]"
     },
     "101302001": {
         "Key": "Skill06",
@@ -1588,7 +1662,8 @@ var _monsterskill = {
         "DMG": [
             4.0,
             0.05
-        ]
+        ],
+        "S": "[ 0.5 , 05 , 4 , 10 ]"
     },
     "101302002": {
         "Key": "Skill07",
@@ -1613,7 +1688,8 @@ var _monsterskill = {
         "DMG": [
             2.5,
             0.05
-        ]
+        ],
+        "S": "[ 2.5 ]"
     },
     "101302004": {
         "Key": "Skill11",
@@ -1628,7 +1704,8 @@ var _monsterskill = {
         "DMG": [
             2.5,
             0.05
-        ]
+        ],
+        "S": "[ 2.5 ]"
     },
     "101302101": {
         "Key": "Skill06",
@@ -1644,7 +1721,8 @@ var _monsterskill = {
         "DMG": [
             6.0,
             0.05
-        ]
+        ],
+        "S": "[ 0.8 , 05 , 6 , 10 ]"
     },
     "101302103": {
         "Key": "Skill09",
@@ -1659,7 +1737,8 @@ var _monsterskill = {
         "DMG": [
             2.5,
             0.05
-        ]
+        ],
+        "S": "[ 2.5 ]"
     },
     "101302105": {
         "Key": "Skill12",
@@ -1685,7 +1764,8 @@ var _monsterskill = {
         "DMG": [
             6.0,
             0.05
-        ]
+        ],
+        "S": "[ 0.8 , 05 , 6 , 10 ]"
     },
     "101302202": {
         "Key": "Skill07",
@@ -1710,7 +1790,8 @@ var _monsterskill = {
         "DMG": [
             2.5,
             0.05
-        ]
+        ],
+        "S": "[ 2.5 ]"
     },
     "101302206": {
         "Key": "Skill11",
@@ -1725,7 +1806,8 @@ var _monsterskill = {
         "DMG": [
             2.5,
             0.05
-        ]
+        ],
+        "S": "[ 2.5 ]"
     },
     "101302203": {
         "Key": "Skill12",
@@ -1773,7 +1855,8 @@ var _monsterskill = {
         "DMG": [
             4.0,
             0.05
-        ]
+        ],
+        "S": "[ 0.5 , 05 , 4 , 10 ]"
     },
     "101302302": {
         "Key": "Skill07",
@@ -1798,7 +1881,8 @@ var _monsterskill = {
         "DMG": [
             2.5,
             0.05
-        ]
+        ],
+        "S": "[ 2.5 ]"
     },
     "101302306": {
         "Key": "Skill11",
@@ -1813,7 +1897,8 @@ var _monsterskill = {
         "DMG": [
             2.5,
             0.05
-        ]
+        ],
+        "S": "[ 2.5 ]"
     },
     "101302303": {
         "Key": "Skill12",
@@ -1844,7 +1929,8 @@ var _monsterskill = {
         "Elem": "Phys",
         "DMG": [
             3.0
-        ]
+        ],
+        "S": "[ 3 ]"
     },
     "101401002": {
         "Key": "Skill02",
@@ -1855,7 +1941,8 @@ var _monsterskill = {
         "Elem": "Phys",
         "DMG": [
             3.0
-        ]
+        ],
+        "S": "[ 3 , 0.3 ]"
     },
     "101401004": {
         "Key": "Skill04",
@@ -1870,7 +1957,8 @@ var _monsterskill = {
         ],
         "DMG": [
             2.4
-        ]
+        ],
+        "S": "[ 0.2 , 0.3 , 2 ]"
     },
     "101401007": {
         "Key": "Skill07",
@@ -1889,7 +1977,8 @@ var _monsterskill = {
         "Elem": "Phys",
         "DMG": [
             3.0
-        ]
+        ],
+        "S": "[ 3 ]"
     },
     "101401102": {
         "Key": "Skill02",
@@ -1900,7 +1989,8 @@ var _monsterskill = {
         "Elem": "Phys",
         "DMG": [
             3.0
-        ]
+        ],
+        "S": "[ 3 , 0.5 ]"
     },
     "101401104": {
         "Key": "Skill04",
@@ -1915,7 +2005,8 @@ var _monsterskill = {
         ],
         "DMG": [
             1.8
-        ]
+        ],
+        "S": "[ 0.15 , 0.2 , 3 ]"
     },
     "101401107": {
         "Key": "Skill07",
@@ -1955,7 +2046,8 @@ var _monsterskill = {
         "Elem": "Phys",
         "DMG": [
             3.0
-        ]
+        ],
+        "S": "[ 3 ]"
     },
     "101401202": {
         "Key": "Skill02",
@@ -1966,7 +2058,8 @@ var _monsterskill = {
         "Elem": "Phys",
         "DMG": [
             3.0
-        ]
+        ],
+        "S": "[ 3 , 0.5 ]"
     },
     "101401204": {
         "Key": "Skill04",
@@ -1981,7 +2074,8 @@ var _monsterskill = {
         ],
         "DMG": [
             1.8
-        ]
+        ],
+        "S": "[ 0.15 , 0.2 , 3 ]"
     },
     "101401207": {
         "Key": "Skill07",
@@ -2021,7 +2115,8 @@ var _monsterskill = {
         "Elem": "Ice",
         "DMG": [
             3.0
-        ]
+        ],
+        "S": "[ 3 , 0.5 ]"
     },
     "102202001": {
         "Key": "Skill01",
@@ -2036,7 +2131,8 @@ var _monsterskill = {
         "DMG": [
             3.0,
             0.5
-        ]
+        ],
+        "S": "[ 3 , 1 , 3 , 0.5 ]"
     },
     "102301001": {
         "Key": "Skill06",
@@ -2051,7 +2147,8 @@ var _monsterskill = {
         "DMG": [
             3.0,
             0.5
-        ]
+        ],
+        "S": "[ 3 , 0.5 , 3 ]"
     },
     "102301002": {
         "Key": "Skill07",
@@ -2063,7 +2160,8 @@ var _monsterskill = {
         "DMG": [
             4.0,
             2.5
-        ]
+        ],
+        "S": "[ 4 , 2.5 ]"
     },
     "102301003": {
         "Key": "PassiveSkillInitiate",
@@ -2098,7 +2196,8 @@ var _monsterskill = {
         "DMG": [
             3.0,
             2.0
-        ]
+        ],
+        "S": "[ 3 , 2 ]"
     },
     "102301101": {
         "Key": "Skill06",
@@ -2113,7 +2212,8 @@ var _monsterskill = {
         "DMG": [
             3.0,
             0.5
-        ]
+        ],
+        "S": "[ 3 , 0.5 , 3 ]"
     },
     "102301102": {
         "Key": "Skill07",
@@ -2125,7 +2225,8 @@ var _monsterskill = {
         "DMG": [
             4.0,
             2.5
-        ]
+        ],
+        "S": "[ 4 , 2.5 ]"
     },
     "102301107": {
         "Key": "PassiveSkillInitiate",
@@ -2160,7 +2261,8 @@ var _monsterskill = {
         "DMG": [
             3.0,
             2.0
-        ]
+        ],
+        "S": "[ 3 , 2 ]"
     },
     "102301106": {
         "Key": "Skill08",
@@ -2174,7 +2276,8 @@ var _monsterskill = {
             1.0,
             2.0,
             1.0
-        ]
+        ],
+        "S": "[ 2 , 1 , 1 ]"
     },
     "102301105": {
         "Key": "Skill09",
@@ -2192,7 +2295,8 @@ var _monsterskill = {
         "Elem": "Ice",
         "DMG": [
             3.0
-        ]
+        ],
+        "S": "[ 3 ]"
     },
     "102302005": {
         "Key": "Skill05",
@@ -2213,7 +2317,8 @@ var _monsterskill = {
         ],
         "DMG": [
             1.0
-        ]
+        ],
+        "S": "[ 0.12 , 0.2 , 1 , 3 ]"
     },
     "102302007": {
         "Key": "Skill07",
@@ -2239,7 +2344,8 @@ var _monsterskill = {
         ],
         "DMG": [
             5.0
-        ]
+        ],
+        "S": "[ 5 ]"
     },
     "102302101": {
         "Key": "Skill01",
@@ -2250,7 +2356,8 @@ var _monsterskill = {
         "Elem": "Ice",
         "DMG": [
             3.0
-        ]
+        ],
+        "S": "[ 3 ]"
     },
     "102302105": {
         "Key": "Skill05",
@@ -2271,7 +2378,8 @@ var _monsterskill = {
         ],
         "DMG": [
             1.0
-        ]
+        ],
+        "S": "[ 0.12 , 0.2 , 1 , 3 ]"
     },
     "102302110": {
         "Key": "Skill10",
@@ -2298,7 +2406,8 @@ var _monsterskill = {
         ],
         "DMG": [
             5.0
-        ]
+        ],
+        "S": "[ 1 , 1 , 1 , 2 ]"
     },
     "200201001": {
         "Key": "Skill01",
@@ -2312,7 +2421,8 @@ var _monsterskill = {
         ],
         "DMG": [
             2.5
-        ]
+        ],
+        "S": "[ 2.5 , 1 , 2 , 0.25 ]"
     },
     "200203001": {
         "Key": "Skill01",
@@ -2327,7 +2437,8 @@ var _monsterskill = {
         ],
         "DMG": [
             2.5
-        ]
+        ],
+        "S": "[ 2.5 , 0.35 , 2 ]"
     },
     "800104001": {
         "Key": "Skill01",
@@ -2342,7 +2453,8 @@ var _monsterskill = {
         "DMG": [
             2.5,
             0.8
-        ]
+        ],
+        "S": "[ 2.5 , 1 , 2 , 0.8 ]"
     },
     "800105001": {
         "Key": "Skill01",
@@ -2357,7 +2469,8 @@ var _monsterskill = {
         "DMG": [
             2.5,
             0.8
-        ]
+        ],
+        "S": "[ 2.5 , 1 , 2 , 0.8 ]"
     },
     "202201001": {
         "Key": "Skill01",
@@ -2372,7 +2485,8 @@ var _monsterskill = {
         "DMG": [
             2.0,
             0.5
-        ]
+        ],
+        "S": "[ 2 , 2 , 3 , 0.5 , 1 ]"
     },
     "202201002": {
         "Key": "PassiveSkill01",
@@ -2405,7 +2519,8 @@ var _monsterskill = {
         "Elem": "Elec",
         "DMG": [
             2.5
-        ]
+        ],
+        "S": "[ 2.5 ]"
     },
     "202202003": {
         "Key": "PassiveSkill01",
@@ -2419,7 +2534,8 @@ var _monsterskill = {
         ],
         "DMG": [
             4.5
-        ]
+        ],
+        "S": "[ 4.5 ]"
     },
     "202211001": {
         "Key": "Skill01",
@@ -2430,7 +2546,8 @@ var _monsterskill = {
         "Elem": "Wind",
         "DMG": [
             2.0
-        ]
+        ],
+        "S": "[ 2 ]"
     },
     "202211002": {
         "Key": "Skill02",
@@ -2441,7 +2558,8 @@ var _monsterskill = {
         "Elem": "Wind",
         "DMG": [
             4.4
-        ]
+        ],
+        "S": "[ 2 , 2.4 ]"
     },
     "202211003": {
         "Key": "SkillP01",
@@ -2462,7 +2580,8 @@ var _monsterskill = {
         "Elem": "Elec",
         "DMG": [
             3.5
-        ]
+        ],
+        "S": "[ 3.5 ]"
     },
     "202301002": {
         "Key": "Skill02",
@@ -2473,7 +2592,8 @@ var _monsterskill = {
         "Elem": "Elec",
         "DMG": [
             3.0
-        ]
+        ],
+        "S": "[ 3 ]"
     },
     "202301003": {
         "Key": "Skill03",
@@ -2485,7 +2605,8 @@ var _monsterskill = {
         "Threat": true,
         "DMG": [
             5.0
-        ]
+        ],
+        "S": "[ 5 ]"
     },
     "202301004": {
         "Key": "Skill04",
@@ -2519,7 +2640,8 @@ var _monsterskill = {
         ],
         "DMG": [
             2.0
-        ]
+        ],
+        "S": "[ 2 , 1 , 0.3 , 2 ]"
     },
     "201102001": {
         "Key": "Skill01",
@@ -2533,7 +2655,8 @@ var _monsterskill = {
         ],
         "DMG": [
             2.0
-        ]
+        ],
+        "S": "[ 2 , 1 , 0.25 , 2 ]"
     },
     "201201001": {
         "Key": "Skill01",
@@ -2547,7 +2670,8 @@ var _monsterskill = {
         ],
         "DMG": [
             1.5
-        ]
+        ],
+        "S": "[ 1.5 , 0.8 , 0.3 , 2 ]"
     },
     "201201002": {
         "Key": "SkillP01",
@@ -2573,7 +2697,8 @@ var _monsterskill = {
         ],
         "DMG": [
             1.5
-        ]
+        ],
+        "S": "[ 1.5 , 0.6 , 0.2 , 2 ]"
     },
     "201301003": {
         "Key": "Skill02",
@@ -2584,7 +2709,8 @@ var _monsterskill = {
         "Elem": "Imaginary",
         "DMG": [
             3.0
-        ]
+        ],
+        "S": "[ 3 ]"
     },
     "201301004": {
         "Key": "Skill03",
@@ -2596,7 +2722,8 @@ var _monsterskill = {
         "Threat": true,
         "DMG": [
             5.0
-        ]
+        ],
+        "S": "[ 5 , 1 , 1 , 0.5 ]"
     },
     "201301001": {
         "Key": "SkillP01",
@@ -2618,7 +2745,8 @@ var _monsterskill = {
         "Elem": "Phys",
         "DMG": [
             3.0
-        ]
+        ],
+        "S": "[ 3 ]"
     },
     "201302002": {
         "Key": "Skill02",
@@ -2633,7 +2761,8 @@ var _monsterskill = {
         ],
         "DMG": [
             3.6
-        ]
+        ],
+        "S": "[ 3.6 , 0.7 , 2 ]"
     },
     "201302003": {
         "Key": "Skill03",
@@ -2648,7 +2777,8 @@ var _monsterskill = {
         ],
         "DMG": [
             3.0
-        ]
+        ],
+        "S": "[ 3 , 0.35 , 2 ]"
     },
     "201302005": {
         "Key": "SkillP01",
@@ -2674,7 +2804,8 @@ var _monsterskill = {
         "DMG": [
             2.5,
             0.75
-        ]
+        ],
+        "S": "[ 2.5 , 1 , 3 , 0.75 ]"
     },
     "200401002": {
         "Key": "Skill02",
@@ -2689,7 +2820,8 @@ var _monsterskill = {
         "DMG": [
             3.0,
             2.0
-        ]
+        ],
+        "S": "[ 3 , 2 ]"
     },
     "200401003": {
         "Key": "Skill03",
@@ -2700,7 +2832,8 @@ var _monsterskill = {
         "Elem": "Elec",
         "DMG": [
             2.5
-        ]
+        ],
+        "S": "[ 2.5 ]"
     },
     "200401004": {
         "Key": "Skill05",
@@ -2733,7 +2866,8 @@ var _monsterskill = {
         "Elem": "Elec",
         "DMG": [
             1.0
-        ]
+        ],
+        "S": "[ 1 , 1 ]"
     },
     "200401101": {
         "Key": "Skill01",
@@ -2748,7 +2882,8 @@ var _monsterskill = {
         "DMG": [
             2.5,
             0.75
-        ]
+        ],
+        "S": "[ 2.5 , 1 , 3 , 0.75 ]"
     },
     "200401102": {
         "Key": "Skill02",
@@ -2763,7 +2898,8 @@ var _monsterskill = {
         "DMG": [
             3.0,
             2.0
-        ]
+        ],
+        "S": "[ 3 , 2 ]"
     },
     "200401103": {
         "Key": "Skill03",
@@ -2774,7 +2910,8 @@ var _monsterskill = {
         "Elem": "Elec",
         "DMG": [
             2.5
-        ]
+        ],
+        "S": "[ 2.5 ]"
     },
     "200401104": {
         "Key": "Skill05",
@@ -2802,7 +2939,8 @@ var _monsterskill = {
             3.0,
             2.5,
             0.75
-        ]
+        ],
+        "S": "[ 3 , 2.5 ]"
     },
     "200401106": {
         "Key": "Skill07",
@@ -2836,7 +2974,8 @@ var _monsterskill = {
         "Elem": "Elec",
         "DMG": [
             1.0
-        ]
+        ],
+        "S": "[ 1 ]"
     },
     "200401109": {
         "Key": "PassiveSkill02",
@@ -2862,7 +3001,8 @@ var _monsterskill = {
         "DMG": [
             2.5,
             0.75
-        ]
+        ],
+        "S": "[ 2.5 , 1 , 3 , 0.75 ]"
     },
     "200401202": {
         "Key": "Skill02",
@@ -2877,7 +3017,8 @@ var _monsterskill = {
         "DMG": [
             3.0,
             2.0
-        ]
+        ],
+        "S": "[ 3 , 2 ]"
     },
     "200401203": {
         "Key": "Skill03",
@@ -2888,7 +3029,8 @@ var _monsterskill = {
         "Elem": "Elec",
         "DMG": [
             2.5
-        ]
+        ],
+        "S": "[ 2.5 ]"
     },
     "200401204": {
         "Key": "Skill05",
@@ -2916,7 +3058,8 @@ var _monsterskill = {
             3.0,
             2.5,
             0.75
-        ]
+        ],
+        "S": "[ 3 , 2.5 ]"
     },
     "200401206": {
         "Key": "Skill07",
@@ -2950,7 +3093,8 @@ var _monsterskill = {
         "Elem": "Elec",
         "DMG": [
             1.0
-        ]
+        ],
+        "S": "[ 1 ]"
     },
     "200401209": {
         "Key": "PassiveSkill02",
@@ -2972,7 +3116,8 @@ var _monsterskill = {
         "Elem": "Ice",
         "DMG": [
             3.5
-        ]
+        ],
+        "S": "[ 3.5 ]"
     },
     "200402002": {
         "Key": "Skill02",
@@ -2996,7 +3141,8 @@ var _monsterskill = {
         "DMG": [
             4.0,
             1.2
-        ]
+        ],
+        "S": "[ 4 , 1 , 1 , 1.2 ]"
     },
     "200402004": {
         "Key": "Skill04",
@@ -3008,7 +3154,8 @@ var _monsterskill = {
         "DMG": [
             4.0,
             2.5
-        ]
+        ],
+        "S": "[ 4 , 2.5 ]"
     },
     "200402005": {
         "Key": "Skill05",
@@ -3027,7 +3174,8 @@ var _monsterskill = {
         "Threat": true,
         "DMG": [
             6.25
-        ]
+        ],
+        "S": "[ 6.25 ]"
     },
     "200202001": {
         "Key": "Skill01",
@@ -3038,7 +3186,8 @@ var _monsterskill = {
         "Elem": "Ice",
         "DMG": [
             2.4
-        ]
+        ],
+        "S": "[ 2.4 , 1 , 1 , 1.2 ]"
     },
     "200202101": {
         "Key": "Skill01",
@@ -3049,7 +3198,8 @@ var _monsterskill = {
         "Elem": "Ice",
         "DMG": [
             2.4
-        ]
+        ],
+        "S": "[ 2.4 , 1 , 1 , 1.2 ]"
     },
     "202401001": {
         "Key": "Skill01",
@@ -3092,7 +3242,8 @@ var _monsterskill = {
         "Elem": "Elec",
         "DMG": [
             3.5
-        ]
+        ],
+        "S": "[ 3.5 ]"
     },
     "202401006": {
         "Key": "Skill06",
@@ -3103,7 +3254,8 @@ var _monsterskill = {
         "Elem": "Wind",
         "DMG": [
             2.8
-        ]
+        ],
+        "S": "[ 2.8 ]"
     },
     "202401007": {
         "Key": "Skill07",
@@ -3130,7 +3282,8 @@ var _monsterskill = {
         "DMG": [
             3.5,
             0.25
-        ]
+        ],
+        "S": "[ 3.5 , 0.25 ]"
     },
     "202401105": {
         "Key": "Skill05",
@@ -3141,7 +3294,8 @@ var _monsterskill = {
         "Elem": "Elec",
         "DMG": [
             3.5
-        ]
+        ],
+        "S": "[ 3.5 ]"
     },
     "202401106": {
         "Key": "Skill06",
@@ -3152,7 +3306,8 @@ var _monsterskill = {
         "Elem": "Wind",
         "DMG": [
             2.8
-        ]
+        ],
+        "S": "[ 2.8 ]"
     },
     "202401107": {
         "Key": "Skill07",
@@ -3179,7 +3334,8 @@ var _monsterskill = {
         "DMG": [
             2.7,
             0.5
-        ]
+        ],
+        "S": "[ 2.7 , 0.5 ]"
     },
     "202401109": {
         "Key": "Skill09",
@@ -3247,7 +3403,8 @@ var _monsterskill = {
         ],
         "DMG": [
             2.0
-        ]
+        ],
+        "S": "[ 2 , 2 ]"
     },
     "202208001": {
         "Key": "Skill01",
@@ -3279,7 +3436,8 @@ var _monsterskill = {
         "Elem": "Elec",
         "DMG": [
             2.5
-        ]
+        ],
+        "S": "[ 2.5 ]"
     },
     "202209001": {
         "Key": "Skill01",
@@ -3323,7 +3481,8 @@ var _monsterskill = {
         "DMG": [
             1.2,
             0.5
-        ]
+        ],
+        "S": "[ 1.2 , 2 , 1 , 2 , 0.5 ]"
     },
     "202208101": {
         "Key": "Skill01",
@@ -3359,7 +3518,8 @@ var _monsterskill = {
         "DMG": [
             1.5,
             0.5
-        ]
+        ],
+        "S": "[ 1.5 , 1 , 2 , 0.5 ]"
     },
     "202209101": {
         "Key": "Skill01",
@@ -3398,7 +3558,8 @@ var _monsterskill = {
         "Elem": "Fire",
         "DMG": [
             2.5
-        ]
+        ],
+        "S": "[ 2.5 ]"
     },
     "800102001": {
         "Key": "Skill01",
@@ -3409,7 +3570,8 @@ var _monsterskill = {
         "Elem": "Ice",
         "DMG": [
             2.5
-        ]
+        ],
+        "S": "[ 2.5 ]"
     },
     "800103001": {
         "Key": "Skill01",
@@ -3420,7 +3582,8 @@ var _monsterskill = {
         "Elem": "Imaginary",
         "DMG": [
             2.5
-        ]
+        ],
+        "S": "[ 2.5 ]"
     },
     "800103002": {
         "Key": "Skill02",
@@ -3450,7 +3613,8 @@ var _monsterskill = {
         "Elem": "Imaginary",
         "DMG": [
             2.5
-        ]
+        ],
+        "S": "[ 2.5 ]"
     },
     "800201002": {
         "Key": "Skill02",
@@ -3461,7 +3625,8 @@ var _monsterskill = {
         "Elem": "Imaginary",
         "DMG": [
             2.5
-        ]
+        ],
+        "S": "[ 2.5 ]"
     },
     "800201003": {
         "Key": "Skill03",
@@ -3475,7 +3640,8 @@ var _monsterskill = {
         ],
         "DMG": [
             2.5
-        ]
+        ],
+        "S": "[ 2.5 , 1 ]"
     },
     "800204001": {
         "Key": "Skill01",
@@ -3746,7 +3912,8 @@ var _monsterskill = {
         "DMG": [
             2.5,
             1.0
-        ]
+        ],
+        "S": "[ 2.5 , 2.5 , 1 , 0 , 1 ]"
     },
     "800301002": {
         "Key": "Skill02",
@@ -3775,7 +3942,8 @@ var _monsterskill = {
         "DMG": [
             2.0,
             1.0
-        ]
+        ],
+        "S": "[ 2 , 2 , 0.6 , 1 , 1 , 120 ]"
     },
     "800301101": {
         "Key": "Skill01",
@@ -3791,7 +3959,8 @@ var _monsterskill = {
         "DMG": [
             2.5,
             1.0
-        ]
+        ],
+        "S": "[ 2.5 , 2.5 , 1 , 0 , 1 ]"
     },
     "800301102": {
         "Key": "Skill02",
@@ -3820,7 +3989,8 @@ var _monsterskill = {
         "DMG": [
             2.5,
             1.0
-        ]
+        ],
+        "S": "[ 2.5 , 2.5 , 0.8 , 1 , 1 , 1 ]"
     },
     "800301106": {
         "Key": "Skill06",
@@ -3833,7 +4003,8 @@ var _monsterskill = {
         "DMG": [
             4.0,
             2.0
-        ]
+        ],
+        "S": "[ 4 , 2 ]"
     },
     "800302001": {
         "Key": "Skill01",
@@ -3848,7 +4019,8 @@ var _monsterskill = {
         "DMG": [
             2.5,
             0.5
-        ]
+        ],
+        "S": "[ 2.5 , 1 , 2 , 0.5 ]"
     },
     "800302002": {
         "Key": "Skill03",
@@ -3875,7 +4047,8 @@ var _monsterskill = {
         "DMG": [
             1.0,
             0.5
-        ]
+        ],
+        "S": "[ 1 , 1 , 2 , 0.5 , 5 , 60 ]"
     },
     "800302004": {
         "Key": "Skill07",
@@ -3898,7 +4071,8 @@ var _monsterskill = {
         "DMG": [
             2.5,
             0.5
-        ]
+        ],
+        "S": "[ 2.5 , 1 , 2 , 0.5 ]"
     },
     "800302102": {
         "Key": "Skill03",
@@ -3925,7 +4099,8 @@ var _monsterskill = {
         "DMG": [
             1.0,
             0.5
-        ]
+        ],
+        "S": "[ 1 , 1 , 2 , 0.5 , 5 , 60 ]"
     },
     "800302104": {
         "Key": "Skill07",
@@ -3958,7 +4133,8 @@ var _monsterskill = {
         ],
         "DMG": [
             3.5
-        ]
+        ],
+        "S": "[ 3.5 , 0.75 ]"
     },
     "800303001": {
         "Key": "Skill01",
@@ -3969,7 +4145,8 @@ var _monsterskill = {
         "Elem": "Elec",
         "DMG": [
             3.0
-        ]
+        ],
+        "S": "[ 3 ]"
     },
     "800303002": {
         "Key": "Skill02",
@@ -3981,7 +4158,8 @@ var _monsterskill = {
         "DMG": [
             2.0,
             1.5
-        ]
+        ],
+        "S": "[ 2 , 1.5 ]"
     },
     "800303003": {
         "Key": "Skill03",
@@ -4027,7 +4205,8 @@ var _monsterskill = {
         "DMG": [
             1.0,
             0.5
-        ]
+        ],
+        "S": "[ 1 , 8 , 0.5 , 0.5 , 2 ]"
     },
     "800303007": {
         "Key": "Skill07",
@@ -4038,7 +4217,8 @@ var _monsterskill = {
         "Elem": "Elec",
         "DMG": [
             3.5
-        ]
+        ],
+        "S": "[ 3.5 ]"
     },
     "800303101": {
         "Key": "Skill01",
@@ -4049,7 +4229,8 @@ var _monsterskill = {
         "Elem": "Elec",
         "DMG": [
             3.0
-        ]
+        ],
+        "S": "[ 3 ]"
     },
     "800303102": {
         "Key": "Skill02",
@@ -4061,7 +4242,8 @@ var _monsterskill = {
         "DMG": [
             2.0,
             1.5
-        ]
+        ],
+        "S": "[ 2 , 1.5 ]"
     },
     "800303103": {
         "Key": "Skill03",
@@ -4107,7 +4289,8 @@ var _monsterskill = {
         "DMG": [
             1.2,
             0.5
-        ]
+        ],
+        "S": "[ 1.2 , 8 , 0.5 , 0.5 , 2 ]"
     },
     "800303107": {
         "Key": "Skill07",
@@ -4119,7 +4302,8 @@ var _monsterskill = {
         "Threat": true,
         "DMG": [
             4.0
-        ]
+        ],
+        "S": "[ 4 ]"
     },
     "800304002": {
         "Key": "Skill02",
@@ -4130,7 +4314,8 @@ var _monsterskill = {
         "Elem": "Imaginary",
         "DMG": [
             3.0
-        ]
+        ],
+        "S": "[ 3 ]"
     },
     "800304003": {
         "Key": "Skill03",
@@ -4141,7 +4326,8 @@ var _monsterskill = {
         "Elem": "Imaginary",
         "DMG": [
             5.0
-        ]
+        ],
+        "S": "[ 5 ]"
     },
     "800304005": {
         "Key": "Skill04",
@@ -4156,7 +4342,8 @@ var _monsterskill = {
         ],
         "DMG": [
             2.25
-        ]
+        ],
+        "S": "[ 2.25 ]"
     },
     "800304006": {
         "Key": "PassiveSkill01",
@@ -4188,7 +4375,8 @@ var _monsterskill = {
         "Elem": "Imaginary",
         "DMG": [
             3.0
-        ]
+        ],
+        "S": "[ 3 ]"
     },
     "800304103": {
         "Key": "Skill03",
@@ -4199,7 +4387,8 @@ var _monsterskill = {
         "Elem": "Imaginary",
         "DMG": [
             5.0
-        ]
+        ],
+        "S": "[ 5 ]"
     },
     "800304108": {
         "Key": "Skill04",
@@ -4213,7 +4402,8 @@ var _monsterskill = {
         ],
         "DMG": [
             3.0
-        ]
+        ],
+        "S": "[ 3 ]"
     },
     "800304106": {
         "Key": "PassiveSkill01",
@@ -4245,7 +4435,8 @@ var _monsterskill = {
         "Elem": "Quantum",
         "DMG": [
             2.5
-        ]
+        ],
+        "S": "[ 2.5 ]"
     },
     "801102001": {
         "Key": "Skill01",
@@ -4256,7 +4447,8 @@ var _monsterskill = {
         "Elem": "Imaginary",
         "DMG": [
             2.5
-        ]
+        ],
+        "S": "[ 2.5 ]"
     },
     "801201001": {
         "Key": "Skill01",
@@ -4267,7 +4459,8 @@ var _monsterskill = {
         "Elem": "Imaginary",
         "DMG": [
             2.5
-        ]
+        ],
+        "S": "[ 2.5 ]"
     },
     "801201002": {
         "Key": "Skill02",
@@ -4278,7 +4471,8 @@ var _monsterskill = {
         "Elem": "Imaginary",
         "DMG": [
             1.5
-        ]
+        ],
+        "S": "[ 1.5 ]"
     },
     "801202001": {
         "Key": "Skill01",
@@ -4301,7 +4495,8 @@ var _monsterskill = {
         "Elem": "Quantum",
         "DMG": [
             5.0
-        ]
+        ],
+        "S": "[ 5 ]"
     },
     "801202101": {
         "Key": "Skill01",
@@ -4324,7 +4519,8 @@ var _monsterskill = {
         "Elem": "Quantum",
         "DMG": [
             5.0
-        ]
+        ],
+        "S": "[ 5 ]"
     },
     "801203001": {
         "Key": "Skill01",
@@ -4340,7 +4536,8 @@ var _monsterskill = {
         "DMG": [
             4.0,
             0.75
-        ]
+        ],
+        "S": "[ 4 , 0.75 , 0.4 ]"
     },
     "801203002": {
         "Key": "Skill02",
@@ -4361,7 +4558,8 @@ var _monsterskill = {
         "Elem": "Quantum",
         "DMG": [
             3.0
-        ]
+        ],
+        "S": "[ 3 ]"
     },
     "801301002": {
         "Key": "Skill02",
@@ -4372,7 +4570,8 @@ var _monsterskill = {
         "Elem": "Quantum",
         "DMG": [
             4.0
-        ]
+        ],
+        "S": "[ 4 ]"
     },
     "801301003": {
         "Key": "Skill03",
@@ -4383,7 +4582,8 @@ var _monsterskill = {
         "Elem": "Quantum",
         "DMG": [
             2.5
-        ]
+        ],
+        "S": "[ 2.5 ]"
     },
     "801301004": {
         "Key": "Skill04",
@@ -4410,7 +4610,8 @@ var _monsterskill = {
         "DMG": [
             6.0,
             0.8
-        ]
+        ],
+        "S": "[ 6 , 0.5 , 0.8 ]"
     },
     "801301101": {
         "Key": "Skill01",
@@ -4421,7 +4622,8 @@ var _monsterskill = {
         "Elem": "Quantum",
         "DMG": [
             3.0
-        ]
+        ],
+        "S": "[ 3 ]"
     },
     "801301102": {
         "Key": "Skill02",
@@ -4432,7 +4634,8 @@ var _monsterskill = {
         "Elem": "Quantum",
         "DMG": [
             4.0
-        ]
+        ],
+        "S": "[ 4 ]"
     },
     "801301103": {
         "Key": "Skill03",
@@ -4443,7 +4646,8 @@ var _monsterskill = {
         "Elem": "Quantum",
         "DMG": [
             3.0
-        ]
+        ],
+        "S": "[ 3 ]"
     },
     "801301104": {
         "Key": "Skill04",
@@ -4470,7 +4674,8 @@ var _monsterskill = {
         "DMG": [
             8.0,
             0.8
-        ]
+        ],
+        "S": "[ 8 , 1 , 0.8 ]"
     },
     "801301201": {
         "Key": "Skill01",
@@ -4481,7 +4686,8 @@ var _monsterskill = {
         "Elem": "Quantum",
         "DMG": [
             3.0
-        ]
+        ],
+        "S": "[ 3 ]"
     },
     "801301202": {
         "Key": "Skill02",
@@ -4492,7 +4698,8 @@ var _monsterskill = {
         "Elem": "Quantum",
         "DMG": [
             4.0
-        ]
+        ],
+        "S": "[ 4 ]"
     },
     "801301203": {
         "Key": "Skill03",
@@ -4503,7 +4710,8 @@ var _monsterskill = {
         "Elem": "Quantum",
         "DMG": [
             2.5
-        ]
+        ],
+        "S": "[ 2.5 ]"
     },
     "801301204": {
         "Key": "Skill04",
@@ -4526,7 +4734,8 @@ var _monsterskill = {
         "Threat": true,
         "DMG": [
             9.0
-        ]
+        ],
+        "S": "[ 9 , 0 , 0 ]"
     },
     "801502001": {
         "Key": "Skill01",
@@ -4537,7 +4746,8 @@ var _monsterskill = {
         "Elem": "Wind",
         "DMG": [
             3.0
-        ]
+        ],
+        "S": "[ 3 ]"
     },
     "801502002": {
         "Key": "Skill02",
@@ -4548,7 +4758,8 @@ var _monsterskill = {
         "Elem": "Wind",
         "DMG": [
             2.8
-        ]
+        ],
+        "S": "[ 2.8 ]"
     },
     "801502003": {
         "Key": "Skill03",
@@ -4559,7 +4770,8 @@ var _monsterskill = {
         "Elem": "Wind",
         "DMG": [
             3.0
-        ]
+        ],
+        "S": "[ 3 , 0.3 ]"
     },
     "801502004": {
         "Key": "Skill04",
@@ -4578,7 +4790,8 @@ var _monsterskill = {
         "Elem": "Elec",
         "DMG": [
             3.8
-        ]
+        ],
+        "S": "[ 3.8 ]"
     },
     "801502006": {
         "Key": "Skill06",
@@ -4590,7 +4803,8 @@ var _monsterskill = {
         "Threat": true,
         "DMG": [
             4.5
-        ]
+        ],
+        "S": "[ 4.5 ]"
     },
     "801502007": {
         "Key": "Skill07",
@@ -4615,7 +4829,8 @@ var _monsterskill = {
         "DMG": [
             3.0,
             2.0
-        ]
+        ],
+        "S": "[ 3 , 2 ]"
     },
     "801502010": {
         "Key": "Skill10",
@@ -4627,7 +4842,8 @@ var _monsterskill = {
         "Threat": true,
         "DMG": [
             3.6
-        ]
+        ],
+        "S": "[ 3.6 ]"
     },
     "801502011": {
         "Key": "Skill11",
@@ -4638,7 +4854,8 @@ var _monsterskill = {
         "Elem": "Imaginary",
         "DMG": [
             3.0
-        ]
+        ],
+        "S": "[ 3 , 0.3 ]"
     },
     "801502012": {
         "Key": "Skill12",
@@ -4670,7 +4887,8 @@ var _monsterskill = {
         "Elem": "Wind",
         "DMG": [
             3.0
-        ]
+        ],
+        "S": "[ 3 ]"
     },
     "801502102": {
         "Key": "Skill02",
@@ -4681,7 +4899,8 @@ var _monsterskill = {
         "Elem": "Wind",
         "DMG": [
             2.8
-        ]
+        ],
+        "S": "[ 2.8 ]"
     },
     "801502103": {
         "Key": "Skill03",
@@ -4692,7 +4911,8 @@ var _monsterskill = {
         "Elem": "Wind",
         "DMG": [
             3.0
-        ]
+        ],
+        "S": "[ 3 , 0.3 ]"
     },
     "801502104": {
         "Key": "Skill04",
@@ -4711,7 +4931,8 @@ var _monsterskill = {
         "Elem": "Elec",
         "DMG": [
             3.8
-        ]
+        ],
+        "S": "[ 3.8 ]"
     },
     "801502106": {
         "Key": "Skill06",
@@ -4723,7 +4944,8 @@ var _monsterskill = {
         "Threat": true,
         "DMG": [
             4.5
-        ]
+        ],
+        "S": "[ 4.5 ]"
     },
     "801502107": {
         "Key": "Skill07",
@@ -4748,7 +4970,8 @@ var _monsterskill = {
         "DMG": [
             3.0,
             2.0
-        ]
+        ],
+        "S": "[ 3 , 2 ]"
     },
     "801502110": {
         "Key": "Skill10",
@@ -4760,7 +4983,8 @@ var _monsterskill = {
         "Threat": true,
         "DMG": [
             3.6
-        ]
+        ],
+        "S": "[ 3.6 ]"
     },
     "801502111": {
         "Key": "Skill11",
@@ -4771,7 +4995,8 @@ var _monsterskill = {
         "Elem": "Imaginary",
         "DMG": [
             3.0
-        ]
+        ],
+        "S": "[ 3 , 0.3 ]"
     },
     "801502112": {
         "Key": "Skill12",
@@ -5091,7 +5316,8 @@ var _monsterskill = {
         "DMG": [
             2.0,
             0.5
-        ]
+        ],
+        "S": "[ 2 , 1 , 0.5 , 3 , 5 ]"
     },
     "802201002": {
         "Key": "Skill02",
@@ -5137,7 +5363,8 @@ var _monsterskill = {
         ],
         "DMG": [
             3.0
-        ]
+        ],
+        "S": "[ 3 , 3 , 2 ]"
     },
     "802202004": {
         "Key": "PassiveSkill01",
@@ -5164,7 +5391,8 @@ var _monsterskill = {
         "DMG": [
             2.5,
             0.5
-        ]
+        ],
+        "S": "[ 2.5 , 2 , 0.5 , 3 , 5 ]"
     },
     "802401002": {
         "Key": "Skill02",
@@ -5178,7 +5406,8 @@ var _monsterskill = {
         ],
         "DMG": [
             2.5
-        ]
+        ],
+        "S": "[ 2.5 ]"
     },
     "802401003": {
         "Key": "Skill03",
@@ -5193,7 +5422,8 @@ var _monsterskill = {
         "DMG": [
             1.5,
             0.5
-        ]
+        ],
+        "S": "[ 1.5 , 1 ]"
     },
     "802401004": {
         "Key": "Skill04",
@@ -5220,7 +5450,8 @@ var _monsterskill = {
         "DMG": [
             2.0,
             1.0
-        ]
+        ],
+        "S": "[ 1 , 1 , 2 , 1 , 5 ]"
     },
     "802401008": {
         "Key": "PassiveSkill01",
@@ -5254,7 +5485,8 @@ var _monsterskill = {
         "Elem": "Phys",
         "DMG": [
             2.8
-        ]
+        ],
+        "S": "[ 2.8 ]"
     },
     "803201002": {
         "Key": "PassiveSkill01",
@@ -5277,7 +5509,8 @@ var _monsterskill = {
         "DMG": [
             2.0,
             1.6
-        ]
+        ],
+        "S": "[ 2 , 1.6 ]"
     },
     "803202002": {
         "Key": "PassiveSkill01",
@@ -5299,7 +5532,8 @@ var _monsterskill = {
         "Elem": "Phys",
         "DMG": [
             3.2
-        ]
+        ],
+        "S": "[ 3.2 ]"
     },
     "803301003": {
         "Key": "Skill02",
@@ -5318,7 +5552,8 @@ var _monsterskill = {
         "Threat": true,
         "DMG": [
             3.6
-        ]
+        ],
+        "S": "[ 3.6 ]"
     },
     "803301005": {
         "Key": "Skill04",
@@ -5347,7 +5582,8 @@ var _monsterskill = {
         "Elem": "Phys",
         "DMG": [
             3.8
-        ]
+        ],
+        "S": "[ 3.8 ]"
     },
     "803301007": {
         "Key": "PassiveSkillInitiate",
@@ -5373,7 +5609,8 @@ var _monsterskill = {
         "DMG": [
             3.0,
             0.75
-        ]
+        ],
+        "S": "[ 3 ]"
     },
     "800305002": {
         "Key": "Skill03",
@@ -5388,7 +5625,8 @@ var _monsterskill = {
         "DMG": [
             2.2,
             0.75
-        ]
+        ],
+        "S": "[ 2.2 ]"
     },
     "800305003": {
         "Key": "Skill04",
@@ -5414,7 +5652,8 @@ var _monsterskill = {
         ],
         "DMG": [
             4.5
-        ]
+        ],
+        "S": "[ 4.5 ]"
     },
     "800305005": {
         "Key": "PassiveSkillInitiate",
@@ -5440,7 +5679,8 @@ var _monsterskill = {
         "DMG": [
             2.2,
             0.75
-        ]
+        ],
+        "S": "[ 2.2 ]"
     },
     "800305103": {
         "Key": "Skill04",
@@ -5466,7 +5706,8 @@ var _monsterskill = {
         ],
         "DMG": [
             4.5
-        ]
+        ],
+        "S": "[ 4.5 ]"
     },
     "800305105": {
         "Key": "PassiveSkillInitiate",
@@ -5501,7 +5742,8 @@ var _monsterskill = {
         "DMG": [
             1.0,
             0.7
-        ]
+        ],
+        "S": "[ 1 , 1 , 3 , 0.7 ]"
     },
     "202303002": {
         "Key": "Skill02",
@@ -5516,7 +5758,8 @@ var _monsterskill = {
         "DMG": [
             2.0,
             0.7
-        ]
+        ],
+        "S": "[ 2 , 1 , 3 , 0.7 ]"
     },
     "202303003": {
         "Key": "Skill03",
@@ -5531,7 +5774,8 @@ var _monsterskill = {
         "DMG": [
             3.0,
             0.7
-        ]
+        ],
+        "S": "[ 3 , 1 , 3 , 0.7 ]"
     },
     "202303004": {
         "Key": "Skill04",
@@ -5578,7 +5822,8 @@ var _monsterskill = {
         "Elem": "Imaginary",
         "DMG": [
             1.35
-        ]
+        ],
+        "S": "[ 1.35 ]"
     },
     "801214002": {
         "Key": "Skill02",
@@ -5592,7 +5837,8 @@ var _monsterskill = {
         ],
         "DMG": [
             1.5
-        ]
+        ],
+        "S": "[ 1.5 , 0.2 , 1 , 0.3 , 0.2 ]"
     },
     "801214003": {
         "Key": "Skill03",
@@ -5606,7 +5852,8 @@ var _monsterskill = {
         ],
         "DMG": [
             2.0
-        ]
+        ],
+        "S": "[ 2 , 0.25 , 1 , 0.3 , 0.2 ]"
     },
     "801314101": {
         "Key": "Skill07",
@@ -5650,7 +5897,8 @@ var _monsterskill = {
         "Elem": "Imaginary",
         "DMG": [
             4.8
-        ]
+        ],
+        "S": "[ 4.8 ]"
     },
     "801314105": {
         "Key": "Skill11",
@@ -5671,7 +5919,8 @@ var _monsterskill = {
         "Threat": true,
         "DMG": [
             3.6
-        ]
+        ],
+        "S": "[ 3.6 ]"
     },
     "801214201": {
         "Key": "Skill04",
@@ -5682,7 +5931,8 @@ var _monsterskill = {
         "Elem": "Quantum",
         "DMG": [
             3.0
-        ]
+        ],
+        "S": "[ 3 ]"
     },
     "801214202": {
         "Key": "Skill05",
@@ -5697,7 +5947,8 @@ var _monsterskill = {
         "DMG": [
             3.15,
             0.5
-        ]
+        ],
+        "S": "[ 3.15 , 0.3 , 1 , 0.3 , 0.5 ]"
     },
     "801214203": {
         "Key": "Skill06",
@@ -5712,7 +5963,8 @@ var _monsterskill = {
         "DMG": [
             3.2,
             0.5
-        ]
+        ],
+        "S": "[ 3.2 , 0.5 , 1 , 0.3 , 0.5 ]"
     },
     "801501101": {
         "Key": "PassiveSkill02",
@@ -5735,7 +5987,8 @@ var _monsterskill = {
         "Elem": "Imaginary",
         "DMG": [
             1.4
-        ]
+        ],
+        "S": "[ 1.4 ]"
     },
     "801214302": {
         "Key": "Skill02",
@@ -5746,7 +5999,8 @@ var _monsterskill = {
         "Elem": "Imaginary",
         "DMG": [
             1.4
-        ]
+        ],
+        "S": "[ 1.4 , 0 , 1 , 0.3 , 0.3 ]"
     },
     "801214303": {
         "Key": "Skill03",
@@ -5757,7 +6011,8 @@ var _monsterskill = {
         "Elem": "Imaginary",
         "DMG": [
             1.4
-        ]
+        ],
+        "S": "[ 1.4 , 0 , 1 , 0.3 , 0.3 ]"
     },
     "801314401": {
         "Key": "Skill07",
@@ -5801,7 +6056,8 @@ var _monsterskill = {
         "Elem": "Imaginary",
         "DMG": [
             2.8
-        ]
+        ],
+        "S": "[ 2.8 ]"
     },
     "801314405": {
         "Key": "Skill11",
@@ -5822,7 +6078,8 @@ var _monsterskill = {
         "Threat": true,
         "DMG": [
             3.4
-        ]
+        ],
+        "S": "[ 3.4 ]"
     },
     "801214501": {
         "Key": "Skill04",
@@ -5833,7 +6090,8 @@ var _monsterskill = {
         "Elem": "Quantum",
         "DMG": [
             2.8
-        ]
+        ],
+        "S": "[ 2.8 ]"
     },
     "801214502": {
         "Key": "Skill05",
@@ -5844,7 +6102,8 @@ var _monsterskill = {
         "Elem": "Quantum",
         "DMG": [
             2.8
-        ]
+        ],
+        "S": "[ 2.8 , 0 , 1 , 0.3 , 0.3 ]"
     },
     "801214503": {
         "Key": "Skill06",
@@ -5855,7 +6114,8 @@ var _monsterskill = {
         "Elem": "Quantum",
         "DMG": [
             2.8
-        ]
+        ],
+        "S": "[ 2.8 , 0 , 1 , 0.3 , 0.6 ]"
     },
     "202204001": {
         "Key": "Skill01",
@@ -5866,7 +6126,8 @@ var _monsterskill = {
         "Elem": "Wind",
         "DMG": [
             2.5
-        ]
+        ],
+        "S": "[ 2.5 ]"
     },
     "202204002": {
         "Key": "SkillP01",
@@ -5888,7 +6149,8 @@ var _monsterskill = {
         "DMG": [
             2.0,
             1.5
-        ]
+        ],
+        "S": "[ 2 , 1.5 , 3 ]"
     },
     "202205002": {
         "Key": "Skill02",
@@ -5911,7 +6173,8 @@ var _monsterskill = {
         "DMG": [
             2.0,
             1.5
-        ]
+        ],
+        "S": "[ 2 , 1.5 , 3 ]"
     },
     "202206001": {
         "Key": "Skill01",
@@ -5922,7 +6185,8 @@ var _monsterskill = {
         "Elem": "Elec",
         "DMG": [
             1.0
-        ]
+        ],
+        "S": "[ 1 , 6 ]"
     },
     "202302001": {
         "Key": "Skill01",
@@ -5936,7 +6200,8 @@ var _monsterskill = {
         ],
         "DMG": [
             4.75
-        ]
+        ],
+        "S": "[ 4.75 ]"
     },
     "202302003": {
         "Key": "Skill03",
@@ -5973,7 +6238,8 @@ var _monsterskill = {
         ],
         "DMG": [
             2.0
-        ]
+        ],
+        "S": "[ 2 , 0.1 ]"
     },
     "200402102": {
         "Key": "Skill02",
@@ -5988,7 +6254,8 @@ var _monsterskill = {
         ],
         "DMG": [
             1.2
-        ]
+        ],
+        "S": "[ 60 , 0.2 ]"
     },
     "200402103": {
         "Key": "Skill03",
@@ -6000,7 +6267,8 @@ var _monsterskill = {
         "DMG": [
             3.5,
             1.2
-        ]
+        ],
+        "S": "[ 3.5 , 1 , 1 , 1.2 ]"
     },
     "200402104": {
         "Key": "Skill04",
@@ -6012,7 +6280,8 @@ var _monsterskill = {
         "DMG": [
             3.0,
             2.0
-        ]
+        ],
+        "S": "[ 3 , 2 ]"
     },
     "200402105": {
         "Key": "Skill05",
@@ -6031,7 +6300,8 @@ var _monsterskill = {
         "Threat": true,
         "DMG": [
             4.0
-        ]
+        ],
+        "S": "[ 4 ]"
     },
     "200402107": {
         "Key": "Skill07",
@@ -6051,7 +6321,8 @@ var _monsterskill = {
         "DMG": [
             3.0,
             3.0
-        ]
+        ],
+        "S": "[ 3 ]"
     },
     "800204101": {
         "Key": "Skill01",
@@ -6094,7 +6365,8 @@ var _monsterskill = {
         ],
         "Status": [
             230010101
-        ]
+        ],
+        "S": "[ 2.5 , 0.2 , 1 ]"
     },
     "300102001": {
         "Key": "Skill01",
@@ -6106,7 +6378,8 @@ var _monsterskill = {
         "DMG": [
             2.5,
             0.2
-        ]
+        ],
+        "S": "[ 2.5 , 0.5 , 0.2 , 2 ]"
     },
     "201301102": {
         "Key": "Skill01",
@@ -6120,7 +6393,8 @@ var _monsterskill = {
         ],
         "DMG": [
             3.0
-        ]
+        ],
+        "S": "[ 3 , 1 , 0.3 , 2 ]"
     },
     "201301104": {
         "Key": "Skill03",
@@ -6136,7 +6410,8 @@ var _monsterskill = {
         ],
         "DMG": [
             6.0
-        ]
+        ],
+        "S": "[ 6 , 1 , 1 , 0.6 ]"
     },
     "201301101": {
         "Key": "SkillP01",
@@ -6159,7 +6434,8 @@ var _monsterskill = {
         "Elem": "Elec",
         "DMG": [
             3.5
-        ]
+        ],
+        "S": "[ 3.5 ]"
     },
     "202301102": {
         "Key": "Skill02",
@@ -6170,7 +6446,8 @@ var _monsterskill = {
         "Elem": "Elec",
         "DMG": [
             3.0
-        ]
+        ],
+        "S": "[ 3 ]"
     },
     "202301103": {
         "Key": "Skill03",
@@ -6182,7 +6459,8 @@ var _monsterskill = {
         "Threat": true,
         "DMG": [
             4.5
-        ]
+        ],
+        "S": "[ 4.5 ]"
     },
     "202301105": {
         "Key": "Skill05",
@@ -6513,7 +6791,8 @@ var _monsterskill = {
         "Elem": "Phys",
         "DMG": [
             2.5
-        ]
+        ],
+        "S": "[ 2.5 , 0.3 ]"
     },
     "300203002": {
         "Key": "Skill02",
@@ -6648,7 +6927,8 @@ var _monsterskill = {
         "Elem": "Phys",
         "DMG": [
             4.0
-        ]
+        ],
+        "S": "[ 4 ]"
     },
     "302401002": {
         "Key": "Skill02",
@@ -6660,7 +6940,8 @@ var _monsterskill = {
         "DMG": [
             3.6,
             1.8
-        ]
+        ],
+        "S": "[ 3.6 , 1.8 ]"
     },
     "302401003": {
         "Key": "Skill03",
@@ -6692,7 +6973,8 @@ var _monsterskill = {
         "Threat": true,
         "DMG": [
             3.6
-        ]
+        ],
+        "S": "[ 3.6 ]"
     },
     "202302101": {
         "Key": "Skill01",
@@ -6709,7 +6991,8 @@ var _monsterskill = {
         "DMG": [
             3.0,
             2.0
-        ]
+        ],
+        "S": "[ 3 , 2 ]"
     },
     "202302102": {
         "Key": "Skill02",
@@ -6733,7 +7016,8 @@ var _monsterskill = {
         "Elem": "Quantum",
         "DMG": [
             2.5
-        ]
+        ],
+        "S": "[ 2.5 ]"
     },
     "202303101": {
         "Key": "Skill01",
@@ -6748,7 +7032,8 @@ var _monsterskill = {
         "DMG": [
             1.0,
             1.0
-        ]
+        ],
+        "S": "[ 1 , 1 , 3 , 1 ]"
     },
     "202303102": {
         "Key": "Skill02",
@@ -6763,7 +7048,8 @@ var _monsterskill = {
         "DMG": [
             1.5,
             1.0
-        ]
+        ],
+        "S": "[ 1.5 , 1 , 3 , 1 ]"
     },
     "202303103": {
         "Key": "Skill03",
@@ -6778,7 +7064,8 @@ var _monsterskill = {
         "DMG": [
             3.0,
             1.0
-        ]
+        ],
+        "S": "[ 3 , 1 , 3 , 1 ]"
     },
     "202303104": {
         "Key": "Skill05",
@@ -6812,7 +7099,8 @@ var _monsterskill = {
         "Elem": "Phys",
         "DMG": [
             4
-        ]
+        ],
+        "S": "[ 4 ]"
     },
     "301402002": {
         "Key": "Skill02",
@@ -6823,7 +7111,8 @@ var _monsterskill = {
         "Elem": "Phys",
         "DMG": [
             2.5
-        ]
+        ],
+        "S": "[ 2.5 ]"
     },
     "301402003": {
         "Key": "Skill03",
@@ -6911,7 +7200,8 @@ var _monsterskill = {
         "Elem": "Imaginary",
         "DMG": [
             3.0
-        ]
+        ],
+        "S": "[ 3 ]"
     },
     "800304203": {
         "Key": "Skill03",
@@ -6922,7 +7212,8 @@ var _monsterskill = {
         "Elem": "Imaginary",
         "DMG": [
             5.0
-        ]
+        ],
+        "S": "[ 5 ]"
     },
     "800304205": {
         "Key": "Skill04",
@@ -6937,7 +7228,8 @@ var _monsterskill = {
         ],
         "DMG": [
             2.25
-        ]
+        ],
+        "S": "[ 2.25 ]"
     },
     "800304206": {
         "Key": "PassiveSkill01",
@@ -6969,7 +7261,8 @@ var _monsterskill = {
         "Elem": "Phys",
         "DMG": [
             2.5
-        ]
+        ],
+        "S": "[ 2.5 , 0 , 2 ]"
     },
     "200203101": {
         "Key": "Skill01",
@@ -6980,7 +7273,8 @@ var _monsterskill = {
         "Elem": "Phys",
         "DMG": [
             2.5
-        ]
+        ],
+        "S": "[ 2.5 , 0 , 2 ]"
     },
     "802401101": {
         "Key": "Skill01",
@@ -6995,7 +7289,8 @@ var _monsterskill = {
         "DMG": [
             2.5,
             0.5
-        ]
+        ],
+        "S": "[ 2.5 , 2 , 0.5 , 3 , 5 ]"
     },
     "802401102": {
         "Key": "Skill02",
@@ -7009,7 +7304,8 @@ var _monsterskill = {
         ],
         "DMG": [
             3.0
-        ]
+        ],
+        "S": "[ 3 ]"
     },
     "802401103": {
         "Key": "Skill03",
@@ -7024,7 +7320,8 @@ var _monsterskill = {
         "DMG": [
             2.0,
             0.5
-        ]
+        ],
+        "S": "[ 2 , 1 ]"
     },
     "802401104": {
         "Key": "Skill04",
@@ -7051,7 +7348,8 @@ var _monsterskill = {
         "DMG": [
             2.0,
             1.8
-        ]
+        ],
+        "S": "[ 1.8 , 1 , 2 , 1 , 5 ]"
     },
     "802401109": {
         "Key": "PassiveSkill02",
@@ -7109,7 +7407,8 @@ var _monsterskill = {
         "DMG": [
             2.4,
             4.0
-        ]
+        ],
+        "S": "[ 2.4 , 4 ]"
     },
     "302103002": {
         "Key": "SkillP01",
@@ -7157,7 +7456,8 @@ var _monsterskill = {
         "Elem": "Quantum",
         "DMG": [
             1.6
-        ]
+        ],
+        "S": "[ 1.6 , 0.2 ]"
     },
     "300201003": {
         "Key": "Skill03",
@@ -7257,7 +7557,8 @@ var _monsterskill = {
         "Elem": "Elec",
         "DMG": [
             3.5
-        ]
+        ],
+        "S": "[ 3.5 ]"
     },
     "202401206": {
         "Key": "Skill06",
@@ -7268,7 +7569,8 @@ var _monsterskill = {
         "Elem": "Wind",
         "DMG": [
             2.8
-        ]
+        ],
+        "S": "[ 2.8 ]"
     },
     "202401207": {
         "Key": "Skill07",
@@ -7295,7 +7597,8 @@ var _monsterskill = {
         "DMG": [
             2.7,
             0.5
-        ]
+        ],
+        "S": "[ 2.7 , 0.5 ]"
     },
     "202401209": {
         "Key": "Skill09",
@@ -7377,7 +7680,8 @@ var _monsterskill = {
         "Elem": "Phys",
         "DMG": [
             3.0
-        ]
+        ],
+        "S": "[ 3 ]"
     },
     "201302102": {
         "Key": "Skill02",
@@ -7392,7 +7696,8 @@ var _monsterskill = {
         ],
         "DMG": [
             3.6
-        ]
+        ],
+        "S": "[ 3.6 , 0.7 , 2 ]"
     },
     "201302103": {
         "Key": "Skill03",
@@ -7407,7 +7712,8 @@ var _monsterskill = {
         ],
         "DMG": [
             2.4
-        ]
+        ],
+        "S": "[ 2.4 , 0.35 , 2 ]"
     },
     "201302105": {
         "Key": "SkillP01",
@@ -7437,7 +7743,8 @@ var _monsterskill = {
         "Elem": "Phys",
         "DMG": [
             3.2
-        ]
+        ],
+        "S": "[ 3.2 ]"
     },
     "803301103": {
         "Key": "Skill02",
@@ -7456,7 +7763,8 @@ var _monsterskill = {
         "Threat": true,
         "DMG": [
             4.2
-        ]
+        ],
+        "S": "[ 4.2 ]"
     },
     "803301105": {
         "Key": "Skill04",
@@ -7485,7 +7793,8 @@ var _monsterskill = {
         "Elem": "Phys",
         "DMG": [
             3.8
-        ]
+        ],
+        "S": "[ 3.8 ]"
     },
     "201301202": {
         "Key": "Skill01",
@@ -7499,7 +7808,8 @@ var _monsterskill = {
         ],
         "DMG": [
             1.5
-        ]
+        ],
+        "S": "[ 1.5 , 0.6 , 0.2 , 2 ]"
     },
     "201301203": {
         "Key": "Skill02",
@@ -7510,7 +7820,8 @@ var _monsterskill = {
         "Elem": "Imaginary",
         "DMG": [
             3.0
-        ]
+        ],
+        "S": "[ 3 ]"
     },
     "201301204": {
         "Key": "Skill03",
@@ -7522,7 +7833,8 @@ var _monsterskill = {
         "Threat": true,
         "DMG": [
             5.0
-        ]
+        ],
+        "S": "[ 5 , 0.1 , 1 , 0.5 ]"
     },
     "201301201": {
         "Key": "SkillP01",
@@ -7590,7 +7902,8 @@ var _monsterskill = {
         "Elem": "Imaginary",
         "DMG": [
             3.5
-        ]
+        ],
+        "S": "[ 3.5 ]"
     },
     "803401002": {
         "Key": "Skill02",
@@ -7601,7 +7914,8 @@ var _monsterskill = {
         "Elem": "Imaginary",
         "DMG": [
             1.1
-        ]
+        ],
+        "S": "[ 1.1 , 5 , 8 ]"
     },
     "803401003": {
         "Key": "Skill03",
@@ -7612,7 +7926,8 @@ var _monsterskill = {
         "Elem": "Imaginary",
         "DMG": [
             2.5
-        ]
+        ],
+        "S": "[ 2.5 , 10 ]"
     },
     "803401004": {
         "Key": "Skill04",
@@ -7641,7 +7956,8 @@ var _monsterskill = {
         "Elem": "Imaginary",
         "DMG": [
             5.7
-        ]
+        ],
+        "S": "[ 5.7 , 1 , 0.3 ]"
     },
     "803401007": {
         "Key": "Skill07",
@@ -7652,7 +7968,8 @@ var _monsterskill = {
         "Elem": "Imaginary",
         "DMG": [
             5.7
-        ]
+        ],
+        "S": "[ 5.7 , 1 , 0.3 ]"
     },
     "803401008": {
         "Key": "Skill08",
@@ -7681,7 +7998,8 @@ var _monsterskill = {
         ],
         "DMG": [
             2.5
-        ]
+        ],
+        "S": "[ 2.5 , 1 , 2 ]"
     },
     "803301108": {
         "Key": "PassiveSkillInitiate",
@@ -7703,7 +8021,8 @@ var _monsterskill = {
         "Elem": "Fire",
         "DMG": [
             3.2
-        ]
+        ],
+        "S": "[ 3.2 ]"
     },
     "300301002": {
         "Key": "Skill02",
@@ -7715,7 +8034,8 @@ var _monsterskill = {
         "DMG": [
             2.8,
             2.2
-        ]
+        ],
+        "S": "[ 2.8 , 2.2 ]"
     },
     "300301003": {
         "Key": "Skill06",
@@ -7736,7 +8056,8 @@ var _monsterskill = {
         "Threat": true,
         "DMG": [
             6.2
-        ]
+        ],
+        "S": "[ 6.2 ]"
     },
     "300301005": {
         "Key": "Skill05",
@@ -7790,7 +8111,8 @@ var _monsterskill = {
         "Elem": "Phys",
         "DMG": [
             2.5
-        ]
+        ],
+        "S": "[ 2.5 ]"
     },
     "301202001": {
         "Key": "Skill03",
@@ -7801,7 +8123,8 @@ var _monsterskill = {
         "Elem": "Phys",
         "DMG": [
             3
-        ]
+        ],
+        "S": "[ 3 ]"
     },
     "301202002": {
         "Key": "SkillP01",
@@ -7823,7 +8146,8 @@ var _monsterskill = {
         "Elem": "Fire",
         "DMG": [
             2
-        ]
+        ],
+        "S": "[ 2 ]"
     },
     "302402002": {
         "Key": "Skill02",
@@ -7835,7 +8159,8 @@ var _monsterskill = {
         "DMG": [
             2.4,
             1.6
-        ]
+        ],
+        "S": "[ 2.2 , 1.6 , 2.4 , 1.6 ]"
     },
     "302402003": {
         "Key": "Skill03",
@@ -7846,7 +8171,8 @@ var _monsterskill = {
         "Elem": "Fire",
         "DMG": [
             1.8
-        ]
+        ],
+        "S": "[ 1.8 ]"
     },
     "302402004": {
         "Key": "Skill04",
@@ -7868,7 +8194,8 @@ var _monsterskill = {
         "DMG": [
             2.7,
             1.2
-        ]
+        ],
+        "S": "[ 2.7 , 1.2 , 3 , 0.8 ]"
     },
     "302402006": {
         "Key": "PassiveSkill01",
@@ -7879,7 +8206,8 @@ var _monsterskill = {
         "Elem": "Fire",
         "DMG": [
             1.6
-        ]
+        ],
+        "S": "[ 01 , 1.5 , 0.3 , 1.6 , 0.9 ]"
     },
     "302401101": {
         "Key": "Skill01",
@@ -8052,7 +8380,8 @@ var _monsterskill = {
         "Elem": "Phys",
         "DMG": [
             4
-        ]
+        ],
+        "S": "[ 4 ]"
     },
     "300205002": {
         "Key": "Skill02",
@@ -8666,7 +8995,8 @@ var _monsterskill = {
         "Elem": "Imaginary",
         "DMG": [
             3
-        ]
+        ],
+        "S": "[ 3 ]"
     },
     "302501002": {
         "Key": "Skill02",
@@ -8677,7 +9007,8 @@ var _monsterskill = {
         "Elem": "Imaginary",
         "DMG": [
             4
-        ]
+        ],
+        "S": "[ 4 ]"
     },
     "302501003": {
         "Key": "Skill03",
@@ -8717,7 +9048,8 @@ var _monsterskill = {
         "Threat": true,
         "DMG": [
             2.4
-        ]
+        ],
+        "S": "[ 2.4 ]"
     },
     "302501008": {
         "Key": "Skill06",
@@ -8730,7 +9062,8 @@ var _monsterskill = {
         "DMG": [
             5,
             0.75
-        ]
+        ],
+        "S": "[ 5 , 3 , 0.75 ]"
     },
     "302501009": {
         "Key": "Skill07",
@@ -8758,7 +9091,8 @@ var _monsterskill = {
         "DEFIgnore": 1,
         "DMG": [
             9.75
-        ]
+        ],
+        "S": "[ 7.5 ]"
     },
     "302501014": {
         "Key": "SkillP02",
@@ -8769,7 +9103,8 @@ var _monsterskill = {
         "DMG": [
             4
         ],
-        "DEFIgnore": 1
+        "DEFIgnore": 1,
+        "S": "[ 0.75 , 0.5 , 1 , 4 , 2 ]"
     },
     "302501101": {
         "Key": "Skill01",
@@ -9043,7 +9378,8 @@ var _monsterskill = {
         "Elem": "Quantum",
         "DMG": [
             2.5
-        ]
+        ],
+        "S": "[ 2.5 , 0.2 , 1 ]"
     },
     "201302004": {
         "Key": "Skill04",
@@ -9059,7 +9395,8 @@ var _monsterskill = {
         "DMG": [
             3.0,
             3.0
-        ]
+        ],
+        "S": "[ 4 , 2 ]"
     },
     "201302104": {
         "Key": "Skill04",
@@ -9075,7 +9412,8 @@ var _monsterskill = {
         "DMG": [
             2.8,
             2.8
-        ]
+        ],
+        "S": "[ 2.8 , 2.8 ]"
     },
     "803301201": {
         "Key": "Skill01",
@@ -9348,7 +9686,8 @@ var _monsterskill = {
         "Elem": "Fire",
         "DMG": [
             3.0
-        ]
+        ],
+        "S": "[ 3 ]"
     },
     "300301102": {
         "Key": "Skill02",
@@ -9360,7 +9699,8 @@ var _monsterskill = {
         "DMG": [
             2.5,
             2
-        ]
+        ],
+        "S": "[ 2.5 , 2 ]"
     },
     "300301103": {
         "Key": "Skill06",
@@ -9381,7 +9721,8 @@ var _monsterskill = {
         "Threat": true,
         "DMG": [
             5
-        ]
+        ],
+        "S": "[ 5 ]"
     },
     "300301105": {
         "Key": "Skill05",
@@ -9429,7 +9770,8 @@ var _monsterskill = {
         "Elem": "Fire",
         "DMG": [
             2
-        ]
+        ],
+        "S": "[ 2 ]"
     },
     "302402102": {
         "Key": "Skill02",
@@ -9441,7 +9783,8 @@ var _monsterskill = {
         "DMG": [
             2.4,
             1.2
-        ]
+        ],
+        "S": "[ 2.2 , 1.6 , 2.4 , 1.6 ]"
     },
     "302402103": {
         "Key": "Skill03",
@@ -9452,7 +9795,8 @@ var _monsterskill = {
         "Elem": "Fire",
         "DMG": [
             1.8
-        ]
+        ],
+        "S": "[ 2 ]"
     },
     "302402104": {
         "Key": "Skill04",
@@ -9474,7 +9818,8 @@ var _monsterskill = {
         "DMG": [
             3,
             1.2
-        ]
+        ],
+        "S": "[ 5 , 1.2 , 3 , 0.8 ]"
     },
     "302402106": {
         "Key": "PassiveSkill01",
@@ -9484,7 +9829,8 @@ var _monsterskill = {
         "SP": 0,
         "DMG": [
             2.4
-        ]
+        ],
+        "S": "[ 01 , 1.5 , 0.3 , 2.4 , 0.7 ]"
     },
     "202401401": {
         "Key": "Skill01",
@@ -9563,7 +9909,8 @@ var _monsterskill = {
         "Elem": "Phys",
         "DMG": [
             3
-        ]
+        ],
+        "S": "[ 3 ]"
     },
     "300205102": {
         "Key": "Skill02",
@@ -9589,7 +9936,8 @@ var _monsterskill = {
         "Elem": "Phys",
         "DMG": [
             4
-        ]
+        ],
+        "S": "[ 4 ]"
     },
     "301402102": {
         "Key": "Skill02",
@@ -9600,7 +9948,8 @@ var _monsterskill = {
         "Elem": "Phys",
         "DMG": [
             2.5
-        ]
+        ],
+        "S": "[ 2.5 ]"
     },
     "301402103": {
         "Key": "Skill03",
@@ -9675,7 +10024,8 @@ var _monsterskill = {
         ],
         "Status": [
             230130101
-        ]
+        ],
+        "S": "[ 3 ]"
     },
     "301301002": {
         "Key": "Skill04",
@@ -9699,7 +10049,8 @@ var _monsterskill = {
         ],
         "Status": [
             230130101
-        ]
+        ],
+        "S": "[ 1.8 ]"
     },
     "301301004": {
         "Key": "Skill07",
@@ -9714,7 +10065,8 @@ var _monsterskill = {
         ],
         "Status": [
             230130101
-        ]
+        ],
+        "S": "[ 2 , 3 ]"
     },
     "301301005": {
         "Key": "SkillP01",
@@ -9916,7 +10268,8 @@ var _monsterskill = {
         "Elem": "Ice",
         "DMG": [
             3.8
-        ]
+        ],
+        "S": "[ 3.8 , 08 , 1.5 , 0.2 , 2 ]"
     },
     "300302002": {
         "Key": "Skill02",
@@ -9928,7 +10281,8 @@ var _monsterskill = {
         "Threat": true,
         "DMG": [
             3.8
-        ]
+        ],
+        "S": "[ 3.6 , 08 , 1.5 , 0.2 , 2 ]"
     },
     "300302101": {
         "Key": "Skill01",
@@ -9939,7 +10293,8 @@ var _monsterskill = {
         "Elem": "Ice",
         "DMG": [
             2
-        ]
+        ],
+        "S": "[ 2 , 0.2 , 1.5 , 0.1 , 2 ]"
     },
     "300302102": {
         "Key": "Skill02",
@@ -9951,7 +10306,8 @@ var _monsterskill = {
         "Threat": true,
         "DMG": [
             8
-        ]
+        ],
+        "S": "[ 2 , 0.2 , 1.5 , 0.1 , 2 , 0095 ]"
     },
     "301402201": {
         "Key": "Skill01",
@@ -9962,7 +10318,8 @@ var _monsterskill = {
         "Elem": "Phys",
         "DMG": [
             4
-        ]
+        ],
+        "S": "[ 4 ]"
     },
     "301402202": {
         "Key": "Skill02",
@@ -9973,7 +10330,8 @@ var _monsterskill = {
         "Elem": "Phys",
         "DMG": [
             2.5
-        ]
+        ],
+        "S": "[ 2.5 ]"
     },
     "301402203": {
         "Key": "Skill03",
@@ -10095,7 +10453,8 @@ var _monsterskill = {
         "Elem": "Ice",
         "DMG": [
             3.8
-        ]
+        ],
+        "S": "[ 3.8 , 08 , 1.5 , 0.2 , 2 ]"
     },
     "300302202": {
         "Key": "Skill02",
@@ -10107,7 +10466,8 @@ var _monsterskill = {
         "Threat": true,
         "DMG": [
             3
-        ]
+        ],
+        "S": "[ 3 , 08 , 1.5 , 0.2 , 2 ]"
     },
     "300302203": {
         "Key": "Skill03",
@@ -10137,7 +10497,8 @@ var _monsterskill = {
         ],
         "Status": [
             230130101
-        ]
+        ],
+        "S": "[ 3 ]"
     },
     "301301102": {
         "Key": "Skill04",
@@ -10161,7 +10522,8 @@ var _monsterskill = {
         ],
         "Status": [
             230130101
-        ]
+        ],
+        "S": "[ 1.8 ]"
     },
     "301301104": {
         "Key": "Skill07",
@@ -10176,7 +10538,8 @@ var _monsterskill = {
         ],
         "Status": [
             230130101
-        ]
+        ],
+        "S": "[ 2 , 3 ]"
     },
     "301301105": {
         "Key": "SkillP01",
@@ -10195,7 +10558,8 @@ var _monsterskill = {
         "Elem": "Imaginary",
         "DMG": [
             3
-        ]
+        ],
+        "S": "[ 3 ]"
     },
     "302501202": {
         "Key": "Skill02",
@@ -10206,7 +10570,8 @@ var _monsterskill = {
         "Elem": "Imaginary",
         "DMG": [
             4
-        ]
+        ],
+        "S": "[ 4 ]"
     },
     "302501203": {
         "Key": "Skill03",
@@ -10246,7 +10611,8 @@ var _monsterskill = {
         "Threat": true,
         "DMG": [
             2.4
-        ]
+        ],
+        "S": "[ 2.4 ]"
     },
     "302501208": {
         "Key": "Skill06",
@@ -10259,7 +10625,8 @@ var _monsterskill = {
         "DMG": [
             5,
             0.75
-        ]
+        ],
+        "S": "[ 5 , 3 , 0.75 ]"
     },
     "302501209": {
         "Key": "Skill07",
@@ -10287,7 +10654,8 @@ var _monsterskill = {
         "DEFIgnore": 1,
         "DMG": [
             10.4
-        ]
+        ],
+        "S": "[ 8 ]"
     },
     "302501214": {
         "Key": "SkillP02",
@@ -10298,7 +10666,8 @@ var _monsterskill = {
         "DMG": [
             4
         ],
-        "DEFIgnore": 1
+        "DEFIgnore": 1,
+        "S": "[ 0.75 , 0.5 , 1 , 4 , 2 ]"
     },
     "300401002": {
         "Key": "Skill01",

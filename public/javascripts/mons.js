@@ -700,7 +700,7 @@ $(function () {
                                 {
                                     p: skill.S,
                                     class: 'phase',
-                                    when: (skill.S != undefined),
+                                    when: (skill.S != undefined) && !skill.Desc.includes("<1>"),
                                     style: {
                                         'margin-top': '5px',
                                         'margin-bottom': '0px'
