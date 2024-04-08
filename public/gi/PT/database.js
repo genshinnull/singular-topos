@@ -8055,12 +8055,12 @@ var _SpiralAbyssFloorConfig = {
                             {
                                 "ID": 30605,
                                 "Num": 1,
-                                "Name": "Rimesword Servant: Anna"
+                                "Name": "Local Legend: Rimesword"
                             },
                             {
                                 "ID": 30606,
                                 "Num": 1,
-                                "Name": "Gale-Lily Servant: Zivanka"
+                                "Name": "Local Legend: Gale-Lily"
                             }
                         ]
                     }
@@ -11354,7 +11354,7 @@ var _SpiralAbyssFloorConfig = {
                             {
                                 "ID": 30605,
                                 "Num": 1,
-                                "Name": "Rimesword Servant: Anna",
+                                "Name": "Local Legend: Rimesword",
                                 "Note": {
                                     "Text": "Local Legend"
                                 },
@@ -11368,7 +11368,7 @@ var _SpiralAbyssFloorConfig = {
                             {
                                 "ID": 30606,
                                 "Num": 1,
-                                "Name": "Gale-Lily Servant: Zivanka",
+                                "Name": "Local Legend: Gale-Lily",
                                 "Note": {
                                     "Text": "Local Legend"
                                 },
@@ -12317,7 +12317,7 @@ var _SpiralAbyssFloorConfig = {
                             {
                                 "ID": 30605,
                                 "Num": 1,
-                                "Name": "Rimesword Servant: Anna",
+                                "Name": "Local Legend: Rimesword",
                                 "Note": {
                                     "Text": "Local Legend"
                                 },
@@ -12331,7 +12331,7 @@ var _SpiralAbyssFloorConfig = {
                             {
                                 "ID": 30606,
                                 "Num": 1,
-                                "Name": "Gale-Lily Servant: Zivanka",
+                                "Name": "Local Legend: Gale-Lily",
                                 "Note": {
                                     "Text": "Local Legend"
                                 },

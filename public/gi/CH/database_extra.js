@@ -21006,12 +21006,12 @@ var _SpiralAbyssFloorConfig_2 = {
                             {
                                 "ID": 30605,
                                 "Num": 1,
-                                "Name": "霜剑律从 · 安娜"
+                                "Name": "地方传奇 · 霜剑律从"
                             },
                             {
                                 "ID": 30606,
                                 "Num": 1,
-                                "Name": "幽风铃兰 · 齐万卡"
+                                "Name": "地方传奇 · 幽风铃兰"
                             }
                         ]
                     }
@@ -25857,7 +25857,7 @@ var _SpiralAbyssFloorConfig_2 = {
                             {
                                 "ID": 30605,
                                 "Num": 1,
-                                "Name": "霜剑律从 · 安娜",
+                                "Name": "地方传奇 · 霜剑律从",
                                 "HPOverride": 9.9,
                                 "Affix": [
                                     43002,
@@ -25870,7 +25870,7 @@ var _SpiralAbyssFloorConfig_2 = {
                             {
                                 "ID": 30606,
                                 "Num": 1,
-                                "Name": "幽风铃兰 · 齐万卡",
+                                "Name": "地方传奇 · 幽风铃兰",
                                 "HPOverride": 9.39,
                                 "Affix": [
                                     43002,

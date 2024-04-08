@@ -21006,12 +21006,12 @@ var _SpiralAbyssFloorConfig_2 = {
                             {
                                 "ID": 30605,
                                 "Num": 1,
-                                "Name": "Rimesword Servant: Anna"
+                                "Name": "Local Legend: Rimesword"
                             },
                             {
                                 "ID": 30606,
                                 "Num": 1,
-                                "Name": "Gale-Lily Servant: Zivanka"
+                                "Name": "Local Legend: Gale-Lily"
                             }
                         ]
                     }
@@ -25857,7 +25857,7 @@ var _SpiralAbyssFloorConfig_2 = {
                             {
                                 "ID": 30605,
                                 "Num": 1,
-                                "Name": "Rimesword Servant: Anna",
+                                "Name": "Local Legend: Rimesword",
                                 "HPOverride": 9.9,
                                 "Affix": [
                                     43002,
@@ -25870,7 +25870,7 @@ var _SpiralAbyssFloorConfig_2 = {
                             {
                                 "ID": 30606,
                                 "Num": 1,
-                                "Name": "Gale-Lily Servant: Zivanka",
+                                "Name": "Local Legend: Gale-Lily",
                                 "HPOverride": 9.39,
                                 "Affix": [
                                     43002,
