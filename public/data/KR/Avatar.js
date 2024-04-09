@@ -3964,8 +3964,8 @@ var _changelog2 = [
         "Name": "Boothill",
         "Color": "Phys",
         "Notes": [
-            "Pocket Trickshot's Toughness DMG boost <b>is an independent multiplier</b>.<br>It is not additive with Weakness Break Efficiency, but multiplicative.",
-            "Enhanced Basic ATK with 3 stacks Pocket Trickshot will deal ``5` Toughness DMG, the highest in the game.",
+            "Pocket Trickshot's Toughness Reduction boost <b>is an independent multiplier</b>.<br>It is not additive with Weakness Break Efficiency, but multiplicative.",
+            "Enhanced Basic ATK with 3 stacks Pocket Trickshot will deal ``5` Toughness Reduction, the highest in the game.",
             "After breaking Weakness, Standoff will only be dispelled after all DMG is dealt. Therefore the ATK that triggered Weakness Break, and the Break DMG that was triggered, will both be boosted by the DMG increase provided by Standoff."
         ]
     },
@@ -3974,7 +3974,7 @@ var _changelog2 = [
         "Color": "Imaginary",
         "Notes": [
             "Trace #1 Dance With the One's DMG increase is an <b>independent multiplier</b>.",
-            "How is Super Break DMG calculated?<br>This DMG is <b>very different</b> from the ordinary Break DMG triggered when breaking an enemy's Weakness. This DMG is:<br><b>``(Break Base DMG) * (Attack's Toughness DMG) * (1 + Break Effect) * (Trace #1 Boost)`</b><br>Ordinary Break DMG is<br><b>``(Break Base DMG) * (1 + Enemy Toughness / 2) * (1 + Break Effect)`</b><br>In the above formula, Toughness DMG's unit is 1, not 30. Break Base DMG is only related to character level."
+            "How is Super Break DMG calculated? It is:<br><b>``(Break Base DMG) * (Attack's Toughness Reduction) * (1 + Break Effect) * (Trace #1 Boost)`</b><br>Ordinary Break DMG is<br><b>``(Break Base DMG) * (1 + Enemy Toughness / 2) * (1 + Break Effect)`</b><br>In the above formula, Toughness DMG's unit is 1, not 30. Break Base DMG is only related to character level."
         ]
     },
     {
