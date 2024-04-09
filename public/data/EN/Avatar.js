@@ -10895,7 +10895,7 @@ var _avatarrank = {
         "v3": {
             "Rank": 1,
             "Name": "Land of Smiles",
-            "Desc": "While Robin is in the Concerto state, all allies' All-Type RES PEN increases by <b><color style='color:#f29e38'>12.0%</color></b>, max <b><color style='color:#f29e38'>2.0</color></b> stacks.",
+            "Desc": "<b><color style='color:#f29e38'>Translated by HomDGCat</color></b><br>While Robin is in the Concerto state, all allies' All-Type RES PEN increases by <b><color style='color:#f29e38'>12.0%</color></b>, max <b><color style='color:#f29e38'>2.0</color></b> stacks.",
             "Icon": "SkillIcon_1309_Rank1"
         }
     },
@@ -10995,7 +10995,7 @@ var _avatarrank = {
         "v3": {
             "Rank": 6,
             "Name": "Moonless Midnight",
-            "Desc": "While Robin is in the Concerto state, the CRIT DMG of Robin's Additional DMG increases by <b><color style='color:#f29e38'>450.0%</color></b>. This can be triggered at most <b><color style='color:#f29e38'>8.0</color></b> times. The trigger count resets after the Ultimate is used.",
+            "Desc": "<b><color style='color:#f29e38'>Translated by HomDGCat</color></b>While Robin is in the Concerto state, the CRIT DMG of Robin's Additional DMG increases by <b><color style='color:#f29e38'>450.0%</color></b>. This can be triggered at most <b><color style='color:#f29e38'>8.0</color></b> times. The trigger count resets after the Ultimate is used.",
             "Icon": "SkillIcon_1309_Rank6"
         }
     },
