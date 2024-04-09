@@ -20,8 +20,92 @@ var _rec = [
         "Group": 4
     },
     {
-        "Name": "",
-        "Desc": "",
+        "Name": "영혼에게 영원한 안식을",
+        "Desc": "O Ena, forgive the sins of the past, let life find peace and tranquility!",
+        "Unlock": "",
+        "Group": 4
+    },
+    {
+        "Name": "의인은 길 잃은 양과 같고",
+        "Desc": "The righteous are unsteady, misled and lost. May you can guide us back to the right path, lead us back to the herd!",
+        "Unlock": "",
+        "Group": 4
+    },
+    {
+        "Name": "악한 자들은 심판을 받으리",
+        "Desc": "The demons are subdued, forever into the fierce flames. Bowing in supplication, awaiting your merciful gaze!",
+        "Unlock": "",
+        "Group": 4
+    },
+    {
+        "Name": "하늘에 울려 퍼지는 찬송",
+        "Desc": "세상 만물 모두 뿌리가 같고, 세차게 흐르는 물처럼 거룩한 이름을 칭송하라!",
+        "Unlock": "개척 임무 「오르다 보면 모든 것은 한 곳에 모이게 마련이다」 완료 시 획득",
+        "Group": 4
+    },
+    {
+        "Name": "영원히 빛나는 천광",
+        "Desc": "화합의 세상에서 뭇별이 반짝이니. 위대한 이가 내리신 축복의 빛, 비할 바 없도다!",
+        "Unlock": "개척 임무 「오르다 보면 모든 것은 한 곳에 모이게 마련이다」 완료 시 획득",
+        "Group": 4
+    },
+    {
+        "Name": "명예의 거리",
+        "Desc": "위대한 영혼은 결국 하늘 위의 별이 되어 지상의 사람들을 인도할 것이다",
+        "Unlock": "개척 임무 「아름답고 저주받은 사람들」 완료 시 획득",
+        "Group": 4
+    },
+    {
+        "Name": "시간의 귀족",
+        "Desc": "시계는 반드시 유연하거나 아예 존재조차 하지 않아야 한다!",
+        "Unlock": "",
+        "Group": 4
+    },
+    {
+        "Name": "리틀 시저",
+        "Desc": "그들은 그를 위해 특별한 밧줄을 만들 수밖에 없었다. 그 거만한 녀석을 하늘로 보내버리기 위해 말이다",
+        "Unlock": "",
+        "Group": 4
+    },
+    {
+        "Name": "배우 수업",
+        "Desc": "주어진 상황 안에서 감정의 진전성과 기분의 진실성을 규정하는 것——이것이 바로 극작가가 되기 위한 조건이다",
+        "Unlock": "개척 임무 「씨비스킷」 완료 시 획득",
+        "Group": 4
+    },
+    {
+        "Name": "스타 탄생",
+        "Desc": "유명한 사람이 반드시 최고인 것은 아니다——수많은 재능 넘치는 사람들이 평생 무명의 삶을 산다",
+        "Unlock": "개척 임무 「씨비스킷」 완료 시 획득",
+        "Group": 4
+    },
+    {
+        "Name": "바닷속의 도시",
+        "Desc": "그 성은 가라앉고 또 가라앉아, 다시는 세상의 울부짖음을 들지 못할 것이다",
+        "Unlock": "개척 임무 「우인은 벨을 두 번 울린다」 완료 시 획득",
+        "Group": 4
+    },
+    {
+        "Name": "사망이 쏘는 것은 죄요",
+        "Desc": "괴롭도다. 이 사망의 몸에서 누가 나를 건져내랴",
+        "Unlock": "",
+        "Group": 4
+    },
+    {
+        "Name": "죄의 권능은 율법이라",
+        "Desc": "율법이 탐욕을 금하지 않으면, 인간은 탐욕이 무엇인지 알 수 없다",
+        "Unlock": "",
+        "Group": 4
+    },
+    {
+        "Name": "쇼처럼 즐거운 인생은 없다",
+        "Desc": "원하는 것을 모두 이루고 나면, 당신이 가진 모든 것을 더 이상 원하지 않게 될 것이다",
+        "Unlock": "",
+        "Group": 4
+    },
+    {
+        "Name": "뜨거운 것이 좋아",
+        "Desc": "완벽한 사람은 없어, 달링",
         "Unlock": "",
         "Group": 4
     },
@@ -32,147 +116,63 @@ var _rec = [
         "Group": 4
     },
     {
-        "Name": "",
-        "Desc": "",
+        "Name": "교향곡 제8번 「천 개의 태양이 떠올라」",
+        "Desc": "자아 속에서 모든 중생을 보고, 중생 가운데서 모든 자아를 본다. 모든 것 가운데 있으며, 또 모든 것 밖에 있도다",
         "Unlock": "",
         "Group": 4
     },
     {
-        "Name": "",
-        "Desc": "",
+        "Name": "연약한 나의 육신 강하게 하소서",
+        "Desc": "선한 자들의 강력한 영체가 도와주지 않았다면, 속세는 거짓으로 가득 찼을 것이다",
         "Unlock": "",
         "Group": 4
     },
     {
-        "Name": "",
-        "Desc": "",
-        "Unlock": "",
+        "Name": "늑대의 길",
+        "Desc": "「쳇!」",
+        "Unlock": "페나코니 자동 악기점에서 구매하여 획득",
         "Group": 4
     },
     {
-        "Name": "",
-        "Desc": "",
-        "Unlock": "",
+        "Name": "견과의 질주",
+        "Desc": "「사사사사삭!」",
+        "Unlock": "페나코니 자동 악기점에서 구매하여 획득",
         "Group": 4
     },
     {
-        "Name": "",
-        "Desc": "",
-        "Unlock": "",
+        "Name": "황량하고 텅 빈 그 바다",
+        "Desc": "빛의 중심을 보니, 그곳엔 고요함 뿐이다",
+        "Unlock": "개척 임무 「내일로 향하는 유일한 길」 완료 시 획득",
         "Group": 4
     },
     {
-        "Name": "",
-        "Desc": "",
-        "Unlock": "",
+        "Name": "북극성",
+        "Desc": "위로와 축복의 별이 하늘로 떠올라 달콤한 망각을 일으킨다",
+        "Unlock": "페나코니 자동 악기점에서 구매하여 획득",
         "Group": 4
     },
     {
-        "Name": "",
-        "Desc": "",
-        "Unlock": "",
+        "Name": "싸이렌스",
+        "Desc": "「쳇」",
+        "Unlock": "개척 임무 「공공의 적」 완료 시 획득",
         "Group": 4
     },
     {
-        "Name": "",
-        "Desc": "",
-        "Unlock": "",
+        "Name": "달려라, 햄즈!",
+        "Desc": "「나랑 스페로이드 시합 한 판 하자!」",
+        "Unlock": "개척 임무 「와인즈버그 오하이오」 완료 시 획득",
         "Group": 4
     },
     {
-        "Name": "",
-        "Desc": "",
-        "Unlock": "",
+        "Name": "가장 중요한 건 좋은꿈!",
+        "Desc": "「시계탑에서 떨어지면 안 돼, 째깍!」",
+        "Unlock": "페나코니 자동 악기점에서 구매하여 획득",
         "Group": 4
     },
     {
-        "Name": "",
-        "Desc": "",
-        "Unlock": "",
-        "Group": 4
-    },
-    {
-        "Name": "",
-        "Desc": "",
-        "Unlock": "",
-        "Group": 4
-    },
-    {
-        "Name": "",
-        "Desc": "",
-        "Unlock": "",
-        "Group": 4
-    },
-    {
-        "Name": "",
-        "Desc": "",
-        "Unlock": "",
-        "Group": 4
-    },
-    {
-        "Name": "",
-        "Desc": "",
-        "Unlock": "",
-        "Group": 4
-    },
-    {
-        "Name": "",
-        "Desc": "",
-        "Unlock": "",
-        "Group": 4
-    },
-    {
-        "Name": "",
-        "Desc": "",
-        "Unlock": "",
-        "Group": 4
-    },
-    {
-        "Name": "",
-        "Desc": "",
-        "Unlock": "",
-        "Group": 4
-    },
-    {
-        "Name": "",
-        "Desc": "",
-        "Unlock": "",
-        "Group": 4
-    },
-    {
-        "Name": "",
-        "Desc": "",
-        "Unlock": "",
-        "Group": 4
-    },
-    {
-        "Name": "",
-        "Desc": "",
-        "Unlock": "",
-        "Group": 4
-    },
-    {
-        "Name": "",
-        "Desc": "",
-        "Unlock": "",
-        "Group": 4
-    },
-    {
-        "Name": "",
-        "Desc": "",
-        "Unlock": "",
-        "Group": 4
-    },
-    {
-        "Name": "",
-        "Desc": "",
-        "Unlock": "",
-        "Group": 4
-    },
-    {
-        "Name": "",
-        "Desc": "",
-        "Unlock": "",
+        "Name": "심연을 향한 광란의 질주",
+        "Desc": "...",
+        "Unlock": "개척 임무 「신창수여지다성」 완료 시 획득",
         "Group": 4
     },
     {

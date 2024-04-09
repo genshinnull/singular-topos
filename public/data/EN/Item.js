@@ -1148,7 +1148,7 @@ var _item = {
             "Rarity": 2,
             "Name": "Borisin Teeth",
             "Desc": "Broken teeth fragments left behind during the borisins' conquests. Used to level up Traces slightly for <color=#f29e38ff>Destruction</color> characters.",
-            "Story": "Borisins consider their teeth as a warrior's blade and weapon.<br>The Borisin worship warriors possessing supreme power. In their tribes, where the strong rule the weak, those with dental caries will only be discarded by the group.<br><br><i>\"O, Brood Lord, grant us sharp teeth and claws.\"</i>",
+            "Story": "borisins consider their teeth as a warrior's blade and weapon.<br>The borisin worship warriors possessing supreme power. In their tribes, where the strong rule the weak, those with dental caries will only be discarded by the group.<br><br><i>\"O, Brood Lord, grant us sharp teeth and claws.\"</i>",
             "Icon": "110181.png",
             "Pic": "110181.png",
             "Src": [
@@ -2226,7 +2226,7 @@ var _item = {
             "Rarity": 3,
             "Name": "Fragments of Impression",
             "Desc": "A memoria fragment of profound impression. Normal material used for enhancement.",
-            "Story": "Within the Memory Zone, the form memories float as fleeting glimmers of light, and only profound and memorable fragments can condense it crystals.<br><br><i>\"Memory is not a mere replication of past sensations, but a reconstruction of past impressions.\"</i>",
+            "Story": "Within the Memory Zone, the form of memories float as fleeting glimmers of light, and only profound and memorable fragments can condense it crystals.<br><br><i>\"Memory is not a mere replication of past sensations, but a reconstruction of past impressions.\"</i>",
             "Icon": "114012.png",
             "Pic": "114012.png",
             "Src": [
@@ -2243,7 +2243,7 @@ var _item = {
             "Rarity": 4,
             "Name": "Shards of Desires",
             "Desc": "A memoria fragment of obsessive desires. Advanced material used for enhancement.",
-            "Story": "Within the Memory Zone, memoria of desires develops ceaselessly. It absorbs thoughts and impressions, nurtures magic mirrors of desires, and reflects the eerie shadows of memetic entities.<br><br><i>\"Memory points to the past, while desire points to the future. Seeking desires from memory will cause dreams to become inverted, and inner demons will naturally be born.\"</i>",
+            "Story": "Within the Memory Zone, memoria of desires develops ceaselessly. It absorbs thoughts and impressions, nurtures magic mirrors of desires, and reflects the eerie shadows of memetic entities.<br><br><i>\"Memory points to the past, while desire points to the future. To seek desires from memory will cause dreams to become inverted, and inner demons will naturally be born.\"</i>",
             "Icon": "114013.png",
             "Pic": "114013.png",
             "Src": [
@@ -2344,13 +2344,13 @@ var _item = {
             "_id": 121002,
             "Type": 3,
             "Rarity": 4,
-            "Name": "",
-            "Desc": "",
-            "Story": "",
+            "Name": "Clockwork Inspiration Notebook",
+            "Desc": "A handbook that contains the Watchmaker's inspiration for his works. Can be used for the Superimposition of the Light Cone \"For Tomorrow's Journey.\"",
+            "Story": "The initial director of <i>Dreamjoy Memoir</i> left this on the desk. It's filled with messy drafts, cryptic wording, indecipherable handwriting, and a Clockie's smile... The contents within this handbook bear the past of an entire world.",
             "Icon": "121002.png",
             "Pic": "121002.png",
             "Src": [
-                ""
+                "Obtained by increasing the Film Editing progress for <i>Dreamjoy Memoir</i>"
             ],
             "Ver": "2.2"
         },
@@ -5377,7 +5377,7 @@ var _item = {
             "Rarity": 3,
             "Name": "Yukong's Exchange Diary",
             "Desc": "",
-            "Story": "Yukong hopes to still be that carefree Foxian girl, flying through the skies. But time will always pass by turbulently.",
+            "Story": "Yukong hopes to still be that carefree foxian girl, flying through the skies. But time will always pass by turbulently.",
             "Icon": "140225.png",
             "Pic": "140225.png",
             "Ver": "1.x"
@@ -6983,7 +6983,7 @@ var _item = {
             "Rarity": 3,
             "Name": "Longevity Pill of Cruelty",
             "Desc": "",
-            "Story": "A medicine exclusive to the Xianzhou Yaoqing, said to have the effect of improving overall fitness and rendering those who take it immune to all diseases for a short period of time.<br>On the Yaoqing, legend holds that a healer who went by the surname of Yu fell in love with a Foxian trader girl. But the Vidyadhara could live for a thousand years, much longer than the Foxians. Yu searched for ways to release his lover from the grip of death. He fell for the trickery of the Disciples of Sanctus Medicus and asked his lover to take the longevity medicine of Abundance without telling her what it was. The Foxian girl turned into an abomination that no longer loved him before being slain by the Cloud Knights. To prevent Yu, who was overwhelmed by grief, from becoming mara-struck, the Alchemy Commission ordered him to take the Longevity Pill of Cruelty that deprived him of love and desire until his demise.<br>The legend has another version, in which Yu was not of the Vidyadhara but a mere mortal, and the Foxian girl was a spy planted by the Disciples to infiltrate the Alchemy Commission. This version is not as popular, for it turns a romance story into a political power struggle.<br><br><i>\"Those who love and live deeply fall into mara, while those who sever desire and passions can live for a millennium. Ask yourself, then, why fear mara, and why take joy in a long life?\"</i>",
+            "Story": "A medicine exclusive to the Xianzhou Yaoqing, said to have the effect of improving overall fitness and rendering those who take it immune to all diseases for a short period of time.<br>On the Yaoqing, legend holds that a healer who went by the surname of Yu fell in love with a foxian trader girl. But the Vidyadhara could live for a thousand years, much longer than the foxians. Yu searched for ways to release his lover from the grip of death. He fell for the trickery of the Disciples of Sanctus Medicus and asked his lover to take the longevity medicine of Abundance without telling her what it was. The foxian girl turned into an abomination that no longer loved him before being slain by the Cloud Knights. To prevent Yu, who was overwhelmed by grief, from becoming mara-struck, the Alchemy Commission ordered him to take the Longevity Pill of Cruelty that deprived him of love and desire until his demise.<br>The legend has another version, in which Yu was not of the Vidyadhara but a mere mortal, and the foxian girl was a spy planted by the Disciples to infiltrate the Alchemy Commission. This version is not as popular, for it turns a romance story into a political power struggle.<br><br><i>\"Those who love and live deeply fall into mara, while those who sever desire and passions can live for a millennium. Ask yourself, then, why fear mara, and why take joy in a long life?\"</i>",
             "Icon": "403006.png",
             "Pic": "403006.png",
             "Ver": "1.x"
@@ -8105,7 +8105,7 @@ var _item = {
             "Rarity": 3,
             "Name": "<i>Origami Bird's Extras</i> Film Reel",
             "Desc": "",
-            "Story": "Contains the extra content of the animated film series <i>Clockie: Dreamjoy Memoir</i>, telling the story of Dreamville's builder, Origami Bird.<br><br><i>Chirp, make this small down bigger and more beautiful, tweet!</i>",
+            "Story": "Contains the extra content of the animated film series <i>Clockie: Dreamjoy Memoir</i>, telling the story of Dreamville's builder, Origami Bird.<br><br><i>Chirp, make this small down bigger and more beautiful, chirp!</i>",
             "Icon": "140486.png",
             "Pic": "140486.png",
             "Ver": "2.2"
@@ -8961,9 +8961,9 @@ var _item = {
             "_id": 150045,
             "Type": 4,
             "Rarity": 3,
-            "Name": "",
+            "Name": "Pika White Grape Soda",
             "Desc": "",
-            "Story": "",
+            "Story": "This soda made of fermented white grapes tastes both sour and bitter. It serves as an exceptionally revitalizing remedy for summer heat, and consuming it often results in sneezing and a runny nose. According to those who have tasted it, it feels like a cold hand pressed against your neck.<br><br><i>\"Pika... Ah-choo...!\"</i>",
             "Icon": "408613.png",
             "Pic": "408613.png",
             "Ver": "2.2"
@@ -8972,9 +8972,9 @@ var _item = {
             "_id": 150046,
             "Type": 4,
             "Rarity": 2,
-            "Name": "",
+            "Name": "Classic SoulGlad",
             "Desc": "",
-            "Story": "",
+            "Story": "When it comes to SoulGlad, classic means the best. Despite three attempts to modify the formula, the SoulGlad company was compelled to return to the original recipe due to complaints from dissatisfied customers each time.<br><br><i>\"Our double-blind tests show that over 70% of customers failed to discern the difference between the new formula and the original one.\"</i>",
             "Icon": "401025.png",
             "Pic": "SpriteOutput/ItemIcon/401025.png",
             "Ver": "2.2"
@@ -9961,7 +9961,7 @@ var _item = {
             "Rarity": 4,
             "Name": "Longevity Pill of Cruelty",
             "Desc": "Upon use, increases Max HP of all allies by 20% and Effect RES by 6% in the next 3 battles.",
-            "Story": "A medicine exclusive to the Xianzhou Yaoqing, said to have the effect of improving overall fitness and rendering those who take it immune to all diseases for a short period of time.<br>On the Yaoqing, legend holds that a healer who went by the name of Yu fell in love with a Foxian trader girl. But the Vidyadhara race could live for a thousand years, much longer than the Foxians. Yu searched for ways to release his lover from the grip of death. He fell for the trickery of the Disciples of Sanctus Medicus and asked his lover to take the longevity medicine of Abundance without telling her what it was. The Foxian girl turned into an abomination that no longer loved him before being slain by the Cloud Knights. To prevent Yu, who was overwhelmed by grief, from becoming mara-struck, the Alchemy Commission ordered him to take the Longevity Pill of Cruelty that deprived him of love and desire until his demise.<br>The legend has another version, in which Yu was not of the Vidyadhara race but a mere mortal, and the Foxian girl was a spy planted by the Disciples to infiltrate the Alchemy Commission. This version is not as popular, for it turns a romance story into a power struggle.<br><br><i>\"Longevity is a curse when life is deprived of passion and desire.\"</i>",
+            "Story": "A medicine exclusive to the Xianzhou Yaoqing, said to have the effect of improving overall fitness and rendering those who take it immune to all diseases for a short period of time.<br>On the Yaoqing, legend holds that a healer who went by the surname of Yu fell in love with a foxian trader girl. But the Vidyadhara could live for a thousand years, much longer than the foxians. Yu searched for ways to release his lover from the grip of death. He fell for the trickery of the Disciples of Sanctus Medicus and asked his lover to take the longevity medicine of Abundance without telling her what it was. The foxian girl turned into an abomination that no longer loved him before being slain by the Cloud Knights. To prevent Yu, who was overwhelmed by grief, from becoming mara-struck, the Alchemy Commission ordered him to take the Longevity Pill of Cruelty that deprived him of love and desire until his demise.<br>The legend has another version, in which Yu was not of the Vidyadhara but a mere mortal, and the foxian girl was a spy planted by the Disciples to infiltrate the Alchemy Commission. This version is not as popular, for it turns a romance story into a political power struggle.<br><br><i>\"Those who love and live deeply fall into mara, while those who sever desire and passions can live for a millennium. Ask yourself, then, why fear mara, and why take joy in a long life?\"</i>",
             "Icon": "403006.png",
             "Pic": "403006.png",
             "Src": [

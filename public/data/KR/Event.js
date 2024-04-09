@@ -186,7 +186,7 @@ var _event = [
         "Icon": "SpriteOutput/UI/Quest/ExpeditionAboutBoothill/ImgExpeditionAboutBoothillBanner.png",
         "Name": "부트힐에 관한 모든 것…",
         "Desc": "관리과 연구원 지드가 우주정거장을 돌아다니며 당신을 찾고 있다. 그녀는 기밀 사항을 알려주며 이 모든 이야기는 어느 소란스러운 「우주 카우보이」부터 시작된다고 하는데……",
-        "Story": "◆ Introduction ◆<br>◆ The researchers at the space station have brought in several assignments from the IPC and handed them over to you. It seems that all of this is related to a certain rambunctious \"interstellar cowboy\"...<br><br>◆ Event Rules ◆<br>◆ When the event begins, 24 assignments will be released. Up to 4 assignments can be accepted at a time.<br>◆ Each assignment requires at least two characters to complete. Assignments will be given ratings in the following descending order: S, A, or B, based on the assignment's rating. Using recommended Paths or higher-level characters can increase the assignment's rating and earn additional bonus rewards.<br>◆ Event assignments do not count toward the regular assignment limit or use up characters from regular assignments. Trailblazers can assign 1 Friend's Support Character to each event assignment.<br><br>◆ Event Rewards ◆<br>◆ During the event, Trailblazers can obtain rewards by assigning characters to complete the event assignments.",
+        "Story": "◆ Introduction ◆<br>● The researchers at the space station have brought in several assignments from the IPC and handed them over to you. It seems that all of this is related to a certain rambunctious \"interstellar cowboy\"...<br><br>◆ Event Rules ◆<br>● When the event begins, 24 assignments will be released. Up to 4 assignments can be accepted at a time.<br>● Each assignment requires at least two characters to complete. Assignments will be given ratings in the following descending order: S, A, or B. Using recommended Paths or higher-level characters can increase the assignment's rating and earn bonus rewards.<br>● Event Assignments do not count toward the limit for the Regular Assignments, nor do they occupy characters from Regular Assignments. You can assign 1 Support Character provided by your friends to each Event Assignment.<br><br>◆ Event Rewards ◆<br>● During the event, Trailblazers can obtain rewards by assigning characters to complete the Event Assignments.",
         "Reward": [
             1,
             213,
@@ -205,7 +205,7 @@ var _event = [
         "_id": 50012,
         "Icon": "BtnClockPark.png",
         "Name": "≪시계 소년: 좋은꿈의 과거≫",
-        "Desc": "Clock Studios, the production company behind the \"Clockie\" animation series, is facing a crisis. The theme park has been damaged, Clockie's copyright has expired, and The Family is stirring up trouble... Under immense pressure, they are preparing to step up the production of a series of films titled \"Dreamjoy Memoir.\" However, the director of the film is currently missing...",
+        "Desc": "≪시계 소년≫ 애니메이션을 제작한 클락 스튜디오가 위기에 빠졌다. 한편 영화감독은 코빼기도 보이지 않는데……",
         "Story": "◆ 소개 ◆<br>「시계공」의 실종으로 클락 스튜디오는 운영 중단의 위기에 빠졌습니다. 어서 그들을 도와 시계 소년 영화 ≪좋은꿈의 과거≫의 편집 작업을 마치세요!<br><br>◆ 영화 편집 ◆<br>● 모험 임무 「아주 먼 옛날, 좋은꿈 마을에…」를 완료하면 ≪좋은꿈의 과거≫를 편집할 수 있습니다.<br>● 영화 편집 과정 중, ≪좋은꿈의 과거≫의 편집 진도는 스튜디오 테마파크가 자원을 지원받을 수 있도록 해주며, 100%에 도달하면 스튜디오 테마파크를 부흥시킬 개봉 이벤트를 개최할 수 있습니다. 시사회 완료 후 획득하는 자금 지원은 스튜디오 테마파크의 파괴된 스크린을 수리하는 데 사용됩니다.<br>● 편집 진도가 상승함에 따라, 제작팀은 「광고 영상」을 촬영할 기회를 얻게 됩니다. 광고 영상 임무를 완료하면 보상을 획득할 수 있습니다.<br>● ≪좋은꿈의 과거≫의 편집 진도에 따라 더 많은 「광고 영상」이 개방됩니다.<br><br>◆ 영화 편집 ◆<br> 영화 편집의 핵심은 시간 주사위를 적절히 사용하는 것입니다. 시간 주사위를 여러 플롯 장치에 분배하면, 해당하는 플롯 장치의 샷 수량이 증가합니다. 동시에 여러 관객의 피드백을 받을 수 있으며, 영화의 스릴, 즐거움, 감동 감정에 변화가 생깁니다. 이 세 가지 관객 감정은 영화 흥패의 관건입니다.<br>● 영화가 완료되기 전, 내부 시사회가 먼저 진행됩니다. 영화마다 각기 다른 시사 기준이 있으며, 특정 조건을 달성해야만 내부 심사회를 통과할 수 있습니다.<br>● 시사회 단계를 통과하지 못한 영화는 편집 실패로 간주합니다. 이와 동시에, 만약 영화의 세 가지 관객 감정 중 0이 된 감정이 있으면 내용에 문제가 있음을 나타내며, 편집 실패로 판정됩니다.<br><br>◆ 외전 스토리 ◆<br>● 영화 편집 과정 중, 영화 편집을 성공적으로 마치면 조연들의 외전 필름을 얻을 수 있고, 외전 예고편이 포함된 장면을 성공적으로 촬영하면 해당하는 외전 영화를 개방할 수 있습니다. 테마파크 스튜디오 곳곳에 있는 애니메이터들을 도와 조연들의 스토리를 완료하세요!<br><br>◆ 상시 보상 ◆<br>● 편집 과정 중, 다른 장면을 시도하여 기존과 완전히 다른 엔딩에 다다를 수 있습니다. 편집을 통해 각각의 엔딩을 달성할 때마다 시계 영화 보수에서 해당하는 보상을 획득할 수 있습니다.",
         "Reward": [
             236,
@@ -249,8 +249,8 @@ var _event = [
         "_id": 50011,
         "Icon": "BtnEvolveBuild.png",
         "Name": "은하 방망이 협객 전설",
-        "Desc": "",
-        "Story": "",
+        "Desc": "지오반니가 당신을 모델로 한 게임을 테스트 해달라고 당신을 초대했다. 우주 곳곳의 적을 쓰러트리고 최강의 무기를 합성해 「은하 방망이 협객」의 정상에 오르자!",
+        "Story": "◆ Introduction ◆<br>Giovanni has invited you to test a game based on you. Defeat enemies from across the universe, synthesize the most powerful weapons in the cosmos, and ascend to the pinnacle of being the \"Galactic Baseballer\"!<br><br>◆ Event Rules ◆<br>● This event is made up of six stages in total with three difficulties. Each stage is made up of three combat phases.<br>● Trailblazers need to defeat a specified number of enemies during the three combat phases within a limited number of cycles to complete the challenge.<br>● Once the event starts, a specific score must be achieved in the prerequisite stage to unlock subsequent stages.<br>● When Trailblazers increase their Equilibrium Level, the enemies will increase in power accordingly.<br>● Trailblazers can select trial characters to participate in the challenge.<br>When defeating enemies in \"The Legend of Galactic Baseballer\", the amount of Energy characters regenerate is only 50% of what they normally would in regular battles.<br><br>◆ Gameplay Overview ◆<br>● Defeat enemies in the stage to gain experience and increase your Team Level.<br>● Each stage has a different Team Bonus effect. When the Team Level increases, allies will obtain level-based Stage Buff according to the current stage's Team Bonus effect.<br>● When your Team Level increases, you can choose a random \"Weapon\" or \"Accessory.\" When you get a Weapon or Accessory that you already possess, you can increase their level to obtain stronger effects.<br>● Weapons can autonomously take action or be triggered by allies to deal DMG to enemies. Meanwhile, Accessories can provide various buffs for Weapons and allies.<br>● Every Weapon has a specific resonant Accessory. When you have a max level Weapon and its resonant Accessory, you can upgrade them to a powerful Legendary Weapon in subsequent leveling.<br>● Enemies in the stages will grow stronger with each cycle and phase. Trailblazers can defeat these increasingly powerful enemies by strategically combining Weapons and Accessories and increasing weapon levels to obtain Legendary weapons.<br><br>◆ Stage Gameplay ◆<br>● In each stage, there are several waves of enemies spanning three phases. Each phase concludes with either an elite or boss enemy challenge.<br>● Each wave features a specific number of enemies, which will continuously respawn until all enemies in that wave are defeated.<br>● In each wave of battle, there is a countdown of finite cycles. When the countdown reaches zero, any remaining enemies will disappear, and you won't be able to earn points or experience from them anymore.<br>● In the elite wave of each phase, there are specific clearance objectives that require defeating a designated number of elite enemies before you can progress to the next phase of combat.<br>● Defeat more enemies and deal higher damage to the final boss to earn a higher score. If there are any cycles remaining when you clear the stage, you can earn extra points.<br>● After the completion of each phase of battle, your current Team Level, acquired Weapons, Accessories, and other data will be automatically saved. You can use the saved data to resume your challenge at the current stage after exiting for a break.<br><br>◆ Cosmic Voyage ◆<br>● From the first stage (Volcanic Planet) to the fifth stage (Blissdream Planet), each has a designated starting weapon. In the final stage (Eternal Black Hole), you can choose your own starting weapon.<br>● Starting from the fourth stage (Miniature Planet), Trailblazers can choose different Adventure Strategies at the beginning of each phase within the stage, bringing you more Stage Buffs.<br>● In the final stage (Eternal Black Hole), after the completion of three regular phases, there is an additional challenge phase where Trailblazers can challenge a formidable foe to earn higher points.<br><br>◆ Raccoon Tokens ◆<br>● Defeat enemies within stages to earn Raccoon Tokens.<br>● Cosmic Treasures will be dropped by the stages' elite waves and provide random amounts of Weapons/Accessories and Raccoon Tokens.<br>● After completing each level's challenges, you can spend Raccoon Tokens at the Cosmic Store to enhance your stats, strengthen your weapons, and purchase various gameplay features.<br><br>◆ Event Rewards ◆<br>● During the event, you can receive designated points within the stages and redeem stage rewards in the Progress Rewards section.<br>● Complete stage challenges to earn Cosmic Reputation, which increases your Reputation Rank and allows you to claim corresponding rewards.",
         "Reward": [
             236,
             241,
@@ -1607,7 +1607,7 @@ var _item = {
         "Icon": "221003.png",
         "Pic": "221003.png",
         "Src": [
-            "Obtained from the \"A Foxian Tale of the Haunted\" Event"
+            "Obtained from the A Foxian Tale of the Haunted Event"
         ]
     },
     "221005": {
@@ -1902,9 +1902,9 @@ var _item = {
     "22002": {
         "_id": 22002,
         "Rarity": 4,
-        "Name": "내일의 여정을 위해",
+        "Name": "내일을 위한 여정",
         "Desc": "<color=#f29e38ff>화합</color> 운명의 길 전용 광추. 광추 스킬은 해당 운명의 길에만 적용된다",
-        "Story": "나침반의 바늘이 끊임없이 회전하며 결국 꿈의 순간을 가리킨다.<br>차창밖, 기억 물질이 넘쳐나는 아스다나 은하계는 몽롱한 빛을 뿜고 있으며, 그곳에 위치한 변방 감옥은 전쟁의 불길이 끊이지 않는다.<br><br><i>「있잖아, 꿈속 세계는 어떤 모습일까? 완전한 지도를 꼼꼼하게 그려야겠어!」</i><br>소녀는 측정기를 거두고, 손에 닿을 수 있는 새로운 세계를 동경하며 바라봤다.<br><i>「그곳은 엉망이야. 너희 둘, 도착하면 함부로 돌아다니지 마. 또 저번처럼 납치당하면 난……」 </i><br>카우보이 차림의 남자는 무기를 닦고는 음료 한 잔을 들고 소파로 걸어갔고, 어쩔 수 없다는 듯 고개를 저었다.<br><i>「꿈의 땅에는 무한한 가능성이 존재해. 우린 반드시 일을 해낼 거야…. 차장, 우리가 이곳에 반해버려서 돌아오지 않으면 우리를 보고 싶어 할 거야?」 </i><br>신사적인 차림의 무명객이 폼폼을 향해 눈을 깜빡이며 미소 짓는다.<br><i>「차장을 함부로 놀리면 안 돼! 차장, 네가 하고 싶은 말이 이거지?」</i>소녀가 교활한 미소를 지었다.<br><i>「젠장! 너희들!」</i><br>탄산 기포가 음료 속에서 떠오르고, 열차 안은 웃음소리로 가득하다.<br>……<br><br>젊은 무명객의 뒷모습이 점차 기억 물질에 삼켜진다.<br><i>「조심히 가……」</i><br>뒤를 돌아봤을 때 열차 칸은 텅 비어 있었다.<br>그는 멍하니 있었다…. 그는 이런 광경을 이미 무수히 겪은 듯 했다",
+        "Story": "나침반의 바늘이 끊임없이 회전하며 결국 꿈의 순간을 가리켰다.<br>차창밖, 기억 물질이 넘쳐나는 아스다나 은하계는 몽롱한 빛을 뿜고 있으며, 그곳에 위치한 변방 감옥은 전쟁의 불길이 끊이지 않는다.<br><br><i>「있잖아, 꿈속 세계는 어떤 모습일까? 완전한 지도를 꼼꼼하게 그려야겠어!」</i><br>소녀는 측정기를 거두고, 동경에 가득 찬 눈빛으로 손에 닿을 수 있는 새로운 세계를 바라봤다.<br><i>「그곳은 엉망진창이야. 너희 둘, 도착하면 함부로 돌아다니지 마. 또 저번처럼 납치당하면, 난……」 </i><br>카우보이 차림의 남자는 무기를 닦고는 음료 한 잔을 들고 소파로 걸어갔다. 그는 어쩔 수 없다는 듯 고개를 저었다.<br><i>「꿈의 땅에는 무한한 가능성이 존재해. 우린 반드시 엄청난 일을 해낼 거야…. 차장, 우리가 이곳에 반해버려서 돌아오지 않으면 우리를 그리워할 거야?」</i><br>신사적인 차림의 무명객이 폼폼을 향해 눈을 깜빡이며 미소 짓는다.<br><i>「차장을 함부로 놀리면 안 돼! 차장, 하고 싶은 말이 이거지?」</i>소녀가 교활한 미소를 지었다.<br><i>「젠장! 너희들!」</i><br>기포가 음료 속에서 떠오르고, 열차 안은 웃음소리로 가득했다.<br>……<br><br>젊은 무명객의 뒷모습이 점차 기억 물질에 삼켜졌다.<br><i>「조심히… 가……」</i><br>뒤를 돌아봤을 때, 열차 칸은 텅 비어 있었다.<br>그는 멍하니 있었다…. 그는 이런 광경을 이미 무수히 겪은 듯했다",
         "Icon": "lightconeicons/22002.png",
         "Pic": "LightCone/22002.png"
     },
@@ -2178,7 +2178,7 @@ var _tut = {
         "Img": "TutorialPage_814602.png"
     },
     "812001": {
-        "Desc": "≪좋은꿈의 과거≫ 이벤트에서 시계 소년 시리즈 영화 촬영에 참여할 기회가 주어집니다",
+        "Desc": "≪좋은꿈의 과거≫ 이벤트에서는 시계 소년 시리즈 영화 촬영에 참여할 기회가 주어집니다",
         "Img": "TutorialPage_210202.png"
     },
     "812002": {
@@ -2186,27 +2186,27 @@ var _tut = {
         "Img": "TutorialPage_210202.png"
     },
     "812101": {
-        "Desc": "각 막마다 <color=#f29e38ff>제작비 주사위</color>를 획득하게 됩니다. 이 주사위는 감독으로서의 촬영 예산이며 제작비 주사위를 각각 다른 스토리에 투입해야 합니다. 투입한 제작비에 따라 촬영한 스토리가 가져오는 <color=#f29e38ff>관객 감정</color>이 달라집니다",
+        "Desc": "각 막마다 <color=#f29e38ff>제작비 주사위</color>를 획득하게 됩니다. 이 주사위들은 감독으로서의 촬영 예산이며, 각각 다른 플롯에 투입해야 합니다. 투입한 제작비에 따라 촬영한 구간이 불러일으키는 <color=#f29e38ff>관객 감정</color>이 달라집니다",
         "Img": "TutorialPage_210202.png"
     },
     "812102": {
-        "Desc": "클라크 스튜디오의 투자자는 특정 단계에서 <color=#f29e38ff>영화를 심사</color>하며, 심사 시 영화가 관객의 <color=#f29e38ff>감정 성향</color>을 만족시켜야 합니다",
+        "Desc": "클락 스튜디오의 투자자는 특정 단계에서 <color=#f29e38ff>영화를 심사</color>하며, 심사 시 영화가 관객에게 가져다 주는 <color=#f29e38ff>감정 성향</color>이 요구를 만족해야 합니다",
         "Img": "TutorialPage_210202.png"
     },
     "812103": {
-        "Desc": "스토리 상단에는 반드시 영향을 주는 감정 경향에 불이 들어옵니다. 금색 스토리는 관객들의 감정을 반드시 높이며, 파란색 스토리는 관객들의 감정을 높일 수도, 줄일 수도 있고, 회색 스토리는 관객들의 감정을 반드시 낮춥니다",
+        "Desc": "플롯 상단에는 반드시 영향을 주는 감정 성향에 불이 들어옵니다. 금색 플롯은 관객 감정을 반드시 높이며, 파란색 플롯은 관객 감정을 높이거나 줄일 수도 있고, 회색 플롯은 관객 감정을 반드시 낮춥니다",
         "Img": "TutorialPage_812103.png"
     },
     "812104": {
-        "Desc": "감정 경향에 대한 영향은 다양한 정도가 있고, 그 정도는 화살표의 형태로 표현됩니다. 총 예상 변동은 상단의 감정 성향 바에 직관적으로 표시됩니다",
+        "Desc": "감정 성향에 대한 영향은 다양한 정도가 있고, 그 정도는 화살표의 형태로 표현됩니다. 총 예상 변동은 상단의 감정 성향 바에 직관적으로 표시됩니다",
         "Img": "TutorialPage_210202.png"
     },
     "812105": {
-        "Desc": "이 대본에는 「스릴 스토리」가 등장하는데, 「스릴 스토리」는 관중의 감정을 계속해서 낮추므로 지정된 수량의 제작비 주사위를 투입해야 해당 유형의 스토리를 끝낼 수 있습니다",
+        "Desc": "이 각본에는 「위기 플롯」이 등장하는데, 「위기 플롯」은 관객 감정을 계속해서 낮추므로 지정된 수량의 제작비 주사위를 투입해야 해당 유형의 플롯을 끝낼 수 있습니다",
         "Img": "TutorialPage_210202.png"
     },
     "812106": {
-        "Desc": "각본에서는 각 막마다 스토리를 선택해야 하며, 감독은 두 가지 촬영 방향 중 하나를 선택해 스토리를 진행합니다. 해당 대본에는 투자자의 심사 조건이 없습니다",
+        "Desc": "이 각본에서는 각 막마다 플롯을 선택해야 하며, 감독은 두 가지 촬영 방향 중 하나를 선택해 스토리를 진행합니다. 해당 각본에는 투자자의 심사 조건이 없습니다",
         "Img": "TutorialPage_210202.png"
     },
     "812201": {

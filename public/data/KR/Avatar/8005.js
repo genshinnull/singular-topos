@@ -91,6 +91,51 @@ var _avatarskill_ = {
                 0.0
             ],
             "Icon": "SkillIcon_8005_Normal"
+        },
+        "v3": {
+            "Name": "흔들리는 예의",
+            "MaxLevel": 9,
+            "Type": "일반 공격",
+            "Tag": "단일 공격",
+            "Desc": "지정된 단일 적에게 개척자 공격력의 @<b>#1[p]</b>#만큼 허수 속성 피해를 가한다",
+            "Params": [
+                [
+                    0.5
+                ],
+                [
+                    0.6
+                ],
+                [
+                    0.7
+                ],
+                [
+                    0.8
+                ],
+                [
+                    0.9
+                ],
+                [
+                    1.0
+                ],
+                [
+                    1.1
+                ],
+                [
+                    1.2
+                ],
+                [
+                    1.3
+                ]
+            ],
+            "BP": 1,
+            "SPAdd": 20.0,
+            "AttackType": "Normal",
+            "Stance": [
+                1.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_8005_Normal"
         }
     },
     "800502": {
@@ -174,6 +219,84 @@ var _avatarskill_ = {
         },
         "v2": {
             "Name": "인터미션이 선물한 비",
+            "MaxLevel": 15,
+            "Type": "전투 스킬",
+            "Tag": "바운스",
+            "Desc": "지정된 단일 적에게 개척자 공격력 @<b>#1[p]</b>#만큼의 허수 속성 피해를 가하며, 추가로 피해를 4회 가한다. 피해를 가할 때마다 임의의 단일 적에게 개척자 공격력 @<b>#1[p]</b>#만큼의 허수 속성 피해를 가한다",
+            "Params": [
+                [
+                    0.25,
+                    2.0
+                ],
+                [
+                    0.275,
+                    2.0
+                ],
+                [
+                    0.3,
+                    2.0
+                ],
+                [
+                    0.325,
+                    2.0
+                ],
+                [
+                    0.35,
+                    2.0
+                ],
+                [
+                    0.375,
+                    2.0
+                ],
+                [
+                    0.40625,
+                    2.0
+                ],
+                [
+                    0.4375,
+                    2.0
+                ],
+                [
+                    0.46875,
+                    2.0
+                ],
+                [
+                    0.5,
+                    2.0
+                ],
+                [
+                    0.525,
+                    2.0
+                ],
+                [
+                    0.55,
+                    2.0
+                ],
+                [
+                    0.575,
+                    2.0
+                ],
+                [
+                    0.6,
+                    2.0
+                ],
+                [
+                    0.625,
+                    2.0
+                ]
+            ],
+            "BP": -1,
+            "SPAdd": 6.0,
+            "AttackType": "BPSkill",
+            "Stance": [
+                1.0,
+                0.0,
+                1.0
+            ],
+            "Icon": "SkillIcon_8005_BP"
+        },
+        "v3": {
+            "Name": "인터미션에 내리는 비",
             "MaxLevel": 15,
             "Type": "전투 스킬",
             "Tag": "바운스",
@@ -409,6 +532,100 @@ var _avatarskill_ = {
                 0.0
             ],
             "Icon": "SkillIcon_8005_Ultra"
+        },
+        "v3": {
+            "Name": "떠들썩한 풋라이트 퍼레이드",
+            "MaxLevel": 15,
+            "Type": "필살기",
+            "Tag": "서포트",
+            "Desc": "모든 아군에게 [춤 파트너] 효과를 부여한다. 지속 시간: <b>#1[f]</b>턴. 개척자의 턴이 시작될 때마다 지속 턴 횟수가 1회 감소한다. [춤 파트너]를 보유한 아군이 <u>약점 격파 상태</u>의 적을 공격하면 공격자의 격파 특수효과 @<b>#2[p]</b>#와 이번 공격의 강인성 감소 피해에 따라 추가 <u>격파 피해</u>를 1회 가한다<br><br>@<b>약점 격파 상태</b>#<br>적의 강인성이 소모되어 0이 됐을 시 진입하는 특수한 상태. 해당 상태에 진입한 목표는 행동 게이지가 감소한다<br><br>@<b>Super Break DMG</b>#<br>Super Break DMG increases with higher Break Effect, higher Toughness-Reducing DMG from this attack, and higher character levels.<br>Super Break DMG cannot CRIT Hit and is not affected by DMG Boost effects.",
+            "Params": [
+                [
+                    3.0,
+                    1.0,
+                    0.15
+                ],
+                [
+                    3.0,
+                    1.0,
+                    0.165
+                ],
+                [
+                    3.0,
+                    1.0,
+                    0.18
+                ],
+                [
+                    3.0,
+                    1.0,
+                    0.195
+                ],
+                [
+                    3.0,
+                    1.0,
+                    0.21
+                ],
+                [
+                    3.0,
+                    1.0,
+                    0.225
+                ],
+                [
+                    3.0,
+                    1.0,
+                    0.24375
+                ],
+                [
+                    3.0,
+                    1.0,
+                    0.2625
+                ],
+                [
+                    3.0,
+                    1.0,
+                    0.28125
+                ],
+                [
+                    3.0,
+                    1.0,
+                    0.3
+                ],
+                [
+                    3.0,
+                    1.0,
+                    0.315
+                ],
+                [
+                    3.0,
+                    1.0,
+                    0.33
+                ],
+                [
+                    3.0,
+                    1.0,
+                    0.345
+                ],
+                [
+                    3.0,
+                    1.0,
+                    0.36
+                ],
+                [
+                    3.0,
+                    1.0,
+                    0.375
+                ]
+            ],
+            "BP": 0,
+            "SPAdd": 5.0,
+            "SPNeed": 140.0,
+            "AttackType": "Ultra",
+            "Stance": [
+                0.0,
+                1.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_8005_Ultra"
         }
     },
     "800504": {
@@ -535,6 +752,68 @@ var _avatarskill_ = {
                 0.0
             ],
             "Icon": "SkillIcon_8005_Passive"
+        },
+        "v3": {
+            "Name": "올 채널 에어리얼 댄스",
+            "MaxLevel": 15,
+            "Type": "특성",
+            "Tag": "방해",
+            "Desc": "적의 약점이 격파되면 개척자는 즉시 에너지를 @<b>#1[f]</b>#pt 회복한다",
+            "Params": [
+                [
+                    5.0
+                ],
+                [
+                    5.5
+                ],
+                [
+                    6.0
+                ],
+                [
+                    6.5
+                ],
+                [
+                    7.0
+                ],
+                [
+                    7.5
+                ],
+                [
+                    8.125
+                ],
+                [
+                    8.75
+                ],
+                [
+                    9.375
+                ],
+                [
+                    10.0
+                ],
+                [
+                    10.5
+                ],
+                [
+                    11.0
+                ],
+                [
+                    11.5
+                ],
+                [
+                    12.0
+                ],
+                [
+                    12.5
+                ]
+            ],
+            "BP": 0,
+            "SPAdd": 0,
+            "Stance": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_8005_Passive"
         }
     },
     "800506": {
@@ -558,6 +837,25 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_8005_Normal"
         },
         "v2": {
+            "Name": "공격",
+            "MaxLevel": 1,
+            "Type": "",
+            "Tag": "",
+            "Desc": "적을 공격하며, 전투 진입 후 적에게 대응하는 속성의 강인성을 소모시킨다",
+            "Params": [
+                []
+            ],
+            "BP": 0,
+            "SPAdd": 0,
+            "AttackType": "MazeNormal",
+            "Stance": [
+                1.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_8005_Normal"
+        },
+        "v3": {
             "Name": "공격",
             "MaxLevel": 1,
             "Type": "",
@@ -602,6 +900,28 @@ var _avatarskill_ = {
         },
         "v2": {
             "Name": "원맨 밴드 출격!",
+            "MaxLevel": 1,
+            "Type": "비술",
+            "Tag": "서포트",
+            "Desc": "비술 발동 후 다음 전투 시작 시 모든 아군의 격파 특수효과가 <b>#1[p]</b> 증가한다. 지속 시간: <b>#2[f]</b>턴",
+            "Params": [
+                [
+                    0.3,
+                    2.0
+                ]
+            ],
+            "BP": 0,
+            "SPAdd": 0,
+            "AttackType": "Maze",
+            "Stance": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_8005_Maze"
+        },
+        "v3": {
+            "Name": "원맨 밴드, 출격!",
             "MaxLevel": 1,
             "Type": "비술",
             "Tag": "서포트",
@@ -670,6 +990,28 @@ var _avatarskilltree_ = {
                 "Desc": "아군은 약점 격파를 가한 후 추가로 적의 행동 게이지를<b><color style='color:#f29e38'>30.0%</color></b> 감소시킨다",
                 "Icon": "SkillIcon_8005_SkillTree3"
             }
+        },
+        "v3": {
+            "Add": {
+                "BreakDamageAddedRatioBase": 0.373,
+                "ImaginaryAddedRatio": 0.144,
+                "StatusResistanceBase": 0.1
+            },
+            "Tree1": {
+                "Name": "나와 함께 춤을",
+                "Desc": "적이 5기 이상일 경우, [춤 파트너] 효과로 발동되는 격파 피해가 <b><color style='color:#f29e38'>20.0%</color></b> 증가한다. 적이 1기 감소할 때마다 [춤 파트너] 효과로 발동되는 격파 피해가 추가로 <b><color style='color:#f29e38'>30.0%</color></b> 증가한다",
+                "Icon": "SkillIcon_8005_SkillTree1"
+            },
+            "Tree2": {
+                "Name": "흐름에 몸을 맡기고",
+                "Desc": "전투 스킬로 가하는 첫 번째 강인성 감소 피해가 추가로 <b><color style='color:#f29e38'>100.0%</color></b> 증가한다",
+                "Icon": "SkillIcon_8005_SkillTree2"
+            },
+            "Tree3": {
+                "Name": "극장의 모자",
+                "Desc": "아군은 약점 격파를 가한 후 추가로 적의 행동 게이지를<b><color style='color:#f29e38'>30.0%</color></b> 감소시킨다",
+                "Icon": "SkillIcon_8005_SkillTree3"
+            }
         }
     }
 }
@@ -687,6 +1029,12 @@ var _avatarrank_ = {
             "Name": "최고의 관객석",
             "Desc": "처음으로 전투 스킬을 발동한 후 즉시 전투 스킬 포인트를 <b><color style='color:#f29e38'>1.0</color></b>pt 회복한다",
             "Icon": "SkillIcon_8005_Rank1"
+        },
+        "v3": {
+            "Rank": 1,
+            "Name": "최고의 관중석",
+            "Desc": "처음으로 전투 스킬을 발동한 후 즉시 전투 스킬 포인트를 <b><color style='color:#f29e38'>1.0</color></b>pt 회복한다",
+            "Icon": "SkillIcon_8005_Rank1"
         }
     },
     "800502": {
@@ -699,6 +1047,12 @@ var _avatarrank_ = {
         "v2": {
             "Rank": 2,
             "Name": "탈옥의 무지개 스텝",
+            "Desc": "전투 시작 시 개척자의 에너지 회복효율이 <b><color style='color:#f29e38'>25.0%</color></b> 증가한다. 지속 시간: <b><color style='color:#f29e38'>3.0</color></b>턴",
+            "Icon": "SkillIcon_8005_Rank2"
+        },
+        "v3": {
+            "Rank": 2,
+            "Name": "탈옥의 레인보우 스텝",
             "Desc": "전투 시작 시 개척자의 에너지 회복효율이 <b><color style='color:#f29e38'>25.0%</color></b> 증가한다. 지속 시간: <b><color style='color:#f29e38'>3.0</color></b>턴",
             "Icon": "SkillIcon_8005_Rank2"
         }
@@ -715,6 +1069,12 @@ var _avatarrank_ = {
             "Name": "쉼표 요양원",
             "Desc": "전투 스킬 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 특성 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>",
             "Icon": "SkillIcon_8005_BP"
+        },
+        "v3": {
+            "Rank": 3,
+            "Name": "쉼표의 요양원",
+            "Desc": "전투 스킬 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 특성 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>",
+            "Icon": "SkillIcon_8005_BP"
         }
     },
     "800504": {
@@ -728,6 +1088,12 @@ var _avatarrank_ = {
             "Rank": 4,
             "Name": "비둘기를 감춘 모자",
             "Desc": "자신 이외의 동료의 격파 특수효과가 증가시킨다. 증가 수치는 개척자 격파 특수효과 <b><color style='color:#f29e38'>15.0%</color></b>+<b><color style='color:#f29e38'>30.0%</color></b>만큼이다",
+            "Icon": "SkillIcon_8005_Rank4"
+        },
+        "v3": {
+            "Rank": 4,
+            "Name": "비둘기를 감춘 모자",
+            "Desc": "자신 이외의 동료의 격파 특수효과가 증가시킨다. 증가 수치는 개척자 격파 특수효과 <b><color style='color:#f29e38'>15.0%</color></b>+<b><color style='color:#f29e38'>[]</color></b>만큼이다",
             "Icon": "SkillIcon_8005_Rank4"
         }
     },
@@ -743,6 +1109,12 @@ var _avatarrank_ = {
             "Name": "오래된 리듬을 간직한 시",
             "Desc": "필살기 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 일반 공격 레벨+1, 최대 Lv.<b><color style='color:#f29e38'>10</color></b>",
             "Icon": "SkillIcon_8005_Ultra"
+        },
+        "v3": {
+            "Rank": 5,
+            "Name": "오래된 리듬을 간직한 시",
+            "Desc": "필살기 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 일반 공격 레벨+1, 최대 Lv.<b><color style='color:#f29e38'>10</color></b>",
+            "Icon": "SkillIcon_8005_Ultra"
         }
     },
     "800506": {
@@ -753,6 +1125,12 @@ var _avatarrank_ = {
             "Icon": "SkillIcon_8005_Rank6"
         },
         "v2": {
+            "Rank": 6,
+            "Name": "내일은 스포트라이트 속에서 휴식을",
+            "Desc": "전투 스킬의 추가 피해 횟수가 <b><color style='color:#f29e38'>2.0</color></b>회 증가한다",
+            "Icon": "SkillIcon_8005_Rank6"
+        },
+        "v3": {
             "Rank": 6,
             "Name": "내일은 스포트라이트 속에서 휴식을",
             "Desc": "전투 스킬의 추가 피해 횟수가 <b><color style='color:#f29e38'>2.0</color></b>회 증가한다",

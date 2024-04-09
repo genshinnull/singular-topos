@@ -1,7 +1,7 @@
 // Auto Generated
 
 var _weapondesc_ = {
-    "21021": "After enjoying an intense massage from the dragon girl,<br>the Foxian girl held out her hand and playfully pinched the dragon girl's little chubby cheeks.<br>The little girl then pouted her lips, clearly offended, only to elicit a gleeful giggle from the Foxian girl.<br><br><i>\"Now that's what I call a proper quid pro quo.\"</i>"
+    "21021": "After enjoying an intense massage from the dragon girl,<br>the foxian girl held out her hand and playfully pinched the dragon girl's little chubby cheeks.<br>The little girl then pouted her lips, clearly offended, only to elicit a gleeful giggle from the foxian girl.<br><br><i>\"Now that's what I call a proper quid pro quo.\"</i>"
 }
 
 var _weaponskill_ = {

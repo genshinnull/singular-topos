@@ -186,7 +186,7 @@ var _event = [
         "Icon": "SpriteOutput/UI/Quest/ExpeditionAboutBoothill/ImgExpeditionAboutBoothillBanner.png",
         "Name": "All About Boothill...",
         "Desc": "Geed, a Department of Implement Arts researcher, was looking everywhere for you in the space station and had something to ask. She revealed confidential information having to do with a certain rowdy \"Space Cowboy\"...",
-        "Story": "◆ Introduction ◆<br>◆ The researchers at the space station have brought in several assignments from the IPC and handed them over to you. It seems that all of this is related to a certain rambunctious \"interstellar cowboy\"...<br><br>◆ Event Rules ◆<br>◆ When the event begins, 24 assignments will be released. Up to 4 assignments can be accepted at a time.<br>◆ Each assignment requires at least two characters to complete. Assignments will be given ratings in the following descending order: S, A, or B, based on the assignment's rating. Using recommended Paths or higher-level characters can increase the assignment's rating and earn additional bonus rewards.<br>◆ Event assignments do not count toward the regular assignment limit or use up characters from regular assignments. Trailblazers can assign 1 Friend's Support Character to each event assignment.<br><br>◆ Event Rewards ◆<br>◆ During the event, Trailblazers can obtain rewards by assigning characters to complete the event assignments.",
+        "Story": "◆ Introduction ◆<br>● The researchers at the space station have brought in several assignments from the IPC and handed them over to you. It seems that all of this is related to a certain rambunctious \"interstellar cowboy\"...<br><br>◆ Event Rules ◆<br>● When the event begins, 24 assignments will be released. Up to 4 assignments can be accepted at a time.<br>● Each assignment requires at least two characters to complete. Assignments will be given ratings in the following descending order: S, A, or B. Using recommended Paths or higher-level characters can increase the assignment's rating and earn bonus rewards.<br>● Event Assignments do not count toward the limit for the Regular Assignments, nor do they occupy characters from Regular Assignments. You can assign 1 Support Character provided by your friends to each Event Assignment.<br><br>◆ Event Rewards ◆<br>● During the event, Trailblazers can obtain rewards by assigning characters to complete the Event Assignments.",
         "Reward": [
             1,
             213,
@@ -205,7 +205,7 @@ var _event = [
         "_id": 50012,
         "Icon": "BtnClockPark.png",
         "Name": "<i>Clockie: Dreamjoy Memoir</i>",
-        "Desc": "Clock Studios, the production company behind the \"Clockie\" animation series, is facing a crisis. The theme park has been damaged, Clockie's copyright has expired, and The Family is stirring up trouble... Under immense pressure, they are preparing to step up the production of a series of films titled \"Dreamjoy Memoir.\" However, the director of the film is currently missing...",
+        "Desc": "Clock Studios, the production company behind the \"Clockie\" animation series, is facing a crisis. At this time, the director is nowhere to be found...",
         "Story": "◆ Introduction ◆<br>Due to the disappearance of the Watchmaker, Clock Studios is facing a production crisis. Quickly help them complete the editing work of the Clockie blockbuster <i>Dreamjoy Memoir</i>!<br><br>◆ Film Editing ◆<br>● Complete the Adventure Mission \"Once Upon a Time in Dreamville...\" to start editing the film <i>Dreamjoy Memoir</i>.<br>● Pushing the editing progress will help earn sponsorship. Upon reaching 100%, you can hold a premiere event to revive the theme park. The sponsorship obtained after a successful screening will be used to repair the damaged screens in the theme park.<br>● As the film editing progresses, the crew will also get opportunities to shoot \"Commercials.\" Complete Commercial Missions to earn rewards.<br>● Push the editing progress of <i>Dreamjoy Memoir</i> to unlock more Commercials.<br><br>◆ Film Editing ◆<br>● The crux of film editing lies in the ability to use Time Dice wisely. Allocating Time Dice to different tropes will result in more shots in the corresponding tropes and different audience reactions, thus bringing changes to the thrilling, comedic, and dramatic emotions of the film. These three Audience Emotions are crucial to the success of the film.<br>● Before completion, the film will undergo an internal screening, and different films have varying screening criteria. Only when specific requirements are met can the film be deemed passable during the internal screening.<br>● Any film that fails to meet the criteria during the internal screening stage will be deemed an editing failure. Additionally, if any of the three Audience Emotions for the film reaches 0, the film's content will be deemed problematic, which also counts as an editing failure.<br><br>◆ Extra Story ◆<br>● During the film's editing process, successful completion of the film editing will earn you the film reel of supporting characters' extra stories. Successfully shooting story snippets that contain previews for extra stories will unlock the corresponding extra stories' film and help animators throughout the cinema complete the stories of the supporting characters!<br><br>◆ Regular Rewards ◆<br>● During editing, there are also opportunities to try different plot developments, which may result in completely different endings from the original storyline. Complete different endings to earn corresponding rewards in Clockie Paycheck.",
         "Reward": [
             236,
@@ -249,8 +249,8 @@ var _event = [
         "_id": 50011,
         "Icon": "BtnEvolveBuild.png",
         "Name": "The Legend of the Galactic Baseballer",
-        "Desc": "",
-        "Story": "",
+        "Desc": "Giovanni has invited you to test a game based on you. Defeat enemies from across the universe, synthesize the most powerful weapons in the cosmos, and ascend to the pinnacle of being the \"Galactic Baseballer\"!",
+        "Story": "◆ Introduction ◆<br>Giovanni has invited you to test a game based on you. Defeat enemies from across the universe, synthesize the most powerful weapons in the cosmos, and ascend to the pinnacle of being the \"Galactic Baseballer\"!<br><br>◆ Event Rules ◆<br>● This event is made up of six stages in total with three difficulties. Each stage is made up of three combat phases.<br>● Trailblazers need to defeat a specified number of enemies during the three combat phases within a limited number of cycles to complete the challenge.<br>● Once the event starts, a specific score must be achieved in the prerequisite stage to unlock subsequent stages.<br>● When Trailblazers increase their Equilibrium Level, the enemies will increase in power accordingly.<br>● Trailblazers can select trial characters to participate in the challenge.<br>When defeating enemies in \"The Legend of Galactic Baseballer\", the amount of Energy characters regenerate is only 50% of what they normally would in regular battles.<br><br>◆ Gameplay Overview ◆<br>● Defeat enemies in the stage to gain experience and increase your Team Level.<br>● Each stage has a different Team Bonus effect. When the Team Level increases, allies will obtain level-based Stage Buff according to the current stage's Team Bonus effect.<br>● When your Team Level increases, you can choose a random \"Weapon\" or \"Accessory.\" When you get a Weapon or Accessory that you already possess, you can increase their level to obtain stronger effects.<br>● Weapons can autonomously take action or be triggered by allies to deal DMG to enemies. Meanwhile, Accessories can provide various buffs for Weapons and allies.<br>● Every Weapon has a specific resonant Accessory. When you have a max level Weapon and its resonant Accessory, you can upgrade them to a powerful Legendary Weapon in subsequent leveling.<br>● Enemies in the stages will grow stronger with each cycle and phase. Trailblazers can defeat these increasingly powerful enemies by strategically combining Weapons and Accessories and increasing weapon levels to obtain Legendary weapons.<br><br>◆ Stage Gameplay ◆<br>● In each stage, there are several waves of enemies spanning three phases. Each phase concludes with either an elite or boss enemy challenge.<br>● Each wave features a specific number of enemies, which will continuously respawn until all enemies in that wave are defeated.<br>● In each wave of battle, there is a countdown of finite cycles. When the countdown reaches zero, any remaining enemies will disappear, and you won't be able to earn points or experience from them anymore.<br>● In the elite wave of each phase, there are specific clearance objectives that require defeating a designated number of elite enemies before you can progress to the next phase of combat.<br>● Defeat more enemies and deal higher damage to the final boss to earn a higher score. If there are any cycles remaining when you clear the stage, you can earn extra points.<br>● After the completion of each phase of battle, your current Team Level, acquired Weapons, Accessories, and other data will be automatically saved. You can use the saved data to resume your challenge at the current stage after exiting for a break.<br><br>◆ Cosmic Voyage ◆<br>● From the first stage (Volcanic Planet) to the fifth stage (Blissdream Planet), each has a designated starting weapon. In the final stage (Eternal Black Hole), you can choose your own starting weapon.<br>● Starting from the fourth stage (Miniature Planet), Trailblazers can choose different Adventure Strategies at the beginning of each phase within the stage, bringing you more Stage Buffs.<br>● In the final stage (Eternal Black Hole), after the completion of three regular phases, there is an additional challenge phase where Trailblazers can challenge a formidable foe to earn higher points.<br><br>◆ Raccoon Tokens ◆<br>● Defeat enemies within stages to earn Raccoon Tokens.<br>● Cosmic Treasures will be dropped by the stages' elite waves and provide random amounts of Weapons/Accessories and Raccoon Tokens.<br>● After completing each level's challenges, you can spend Raccoon Tokens at the Cosmic Store to enhance your stats, strengthen your weapons, and purchase various gameplay features.<br><br>◆ Event Rewards ◆<br>● During the event, you can receive designated points within the stages and redeem stage rewards in the Progress Rewards section.<br>● Complete stage challenges to earn Cosmic Reputation, which increases your Reputation Rank and allows you to claim corresponding rewards.",
         "Reward": [
             236,
             241,
@@ -1607,7 +1607,7 @@ var _item = {
         "Icon": "221003.png",
         "Pic": "221003.png",
         "Src": [
-            "Obtained from the \"A Foxian Tale of the Haunted\" Event"
+            "Obtained from the A Foxian Tale of the Haunted Event"
         ]
     },
     "221005": {
@@ -1791,7 +1791,7 @@ var _item = {
         "Rarity": 4,
         "Name": "Cinematic Dreamchase",
         "Desc": "Chat Box for Message and Chat. Once obtained, they can be used in the Message or Chat functions",
-        "Story": "\"Your portrayal of Hamster Ball Knight's animation character is absolutely delightful!\"<br>\"Welcome to join the Dreamjoy Memoir animation crew!\"",
+        "Story": "\"Your portrayal of Hamster Ball Knight's animation character is absolutely delightful!\"<br>\"Welcome to the Dreamjoy Memoir animation crew!\"",
         "Icon": "chatbubble/220005.png",
         "Pic": "chatbubble/220005.png",
         "Src": [
@@ -2110,11 +2110,11 @@ var _tut = {
         "Img": "TutorialPage_811202.png"
     },
     "814001": {
-        "Desc": "Defeat as many enemies as possible to raise your team's level within the allotted Cycles.<br>After your Team Level goes up, you be able to choose one of the randomly drawn weapons or Accessories.",
+        "Desc": "Defeat as many enemies as possible to raise your team's level within the allotted Cycles.<br>After your Team Level goes up, you'll be able to choose one of the randomly drawn weapons or Accessories.",
         "Img": "TutorialPage_814001.png"
     },
     "814002": {
-        "Desc": "Remember to prioritize weapon upgrades and find the corresponding Resonance Accessories.<br>After obtaining a Lv. 8 weapon and its corresponding Resonance Accessory, you can then select to ascend it to an impressive Legendary Weapon.",
+        "Desc": "Remember to prioritize weapon upgrades and find the corresponding resonant accessories.<br>After obtaining a Lv. 8 weapon and its corresponding resonant accessory, you can then select to ascend it to an impressive Legendary Weapon.",
         "Img": "TutorialPage_814002.png"
     },
     "814003": {
@@ -2130,23 +2130,23 @@ var _tut = {
         "Img": "TutorialPage_814005.png"
     },
     "814101": {
-        "Desc": "This Stage's Starting Weapon: <color=#f29e38ff>Everyone For Me</color><br>Everyone For Me attacks based on a fixed SPD, launching Flame Rounds at random enemies.<br>Prioritize the upgrade of starting <color=#f29e38ff>weapon levels</color> and obtain <color=#f29e38ff>Resonance Accessories</color> to ascend your weapon to a <color=#f29e38ff>legendary weapon</color>!",
+        "Desc": "This Stage's Starting Weapon: <color=#f29e38ff>Everyone For Me</color><br>Everyone For Me attacks based on a fixed SPD, launching Flame Rounds at random enemies.<br>Prioritize the upgrade of starting <color=#f29e38ff>weapon levels</color> and obtain <color=#f29e38ff>resonant accessories</color> to ascend your weapon to a <color=#f29e38ff>legendary weapon</color>!",
         "Img": "TutorialPage_814101.png"
     },
     "814102": {
-        "Desc": "Recommended Weapon Combo:<br>Summon-Type: Everyone For Me, The Despicable's Kindness, Icy Fire Extinguisher, and Storm Gale Hammer<br>Related Accessory: Me For Everyone (Increases SPD of Summon Weapon) and Icefire Talisman (Increases Fire and Ice DMG)",
+        "Desc": "Recommended Weapon Combo:<br>Summon-Type: Everyone For Me, The Despicable's Kindness, Icy Fire Extinguisher, and Storm Gale Hammer<br>Related Accessory: Me For Everyone (Increases SPD of Summon Weapons) and Icefire Talisman (Increases Fire and Ice DMG)",
         "Img": "TutorialPage_814102.png"
     },
     "814201": {
-        "Desc": "This Stage's Starting Weapon: <color=#f29e38ff>Thunderbolt Thorns</color><br>Applies Thunderbolt Thorns to an enemy target and when the target's turn starts, unleashes Thundershock that deals <color=#f29e38ff>DoT</color>. When the target gets defeated, transfers it to another enemy target.<br>Prioritize the upgrade of starting <color=#f29e38ff>weapon levels</color> and obtain <color=#f29e38ff>Resonance Accessories</color> to ascend your weapon to a <color=#f29e38ff>legendary weapon</color>!",
+        "Desc": "This Stage's Starting Weapon: <color=#f29e38ff>Thunderbolt Thorns</color><br>Applies Thunderbolt Thorns to an enemy target and when the target's turn starts, unleashes Thundershock that deals <color=#f29e38ff>DoT</color>. When the target gets defeated, transfers it to another enemy target.<br>Prioritize the upgrade of starting <color=#f29e38ff>weapon levels</color> and obtain <color=#f29e38ff>resonant accessories</color> to ascend your weapon to a <color=#f29e38ff>legendary weapon</color>!",
         "Img": "TutorialPage_814201.png"
     },
     "814202": {
-        "Desc": "Recommended Weapon Combo:<br>Wind and Lightning-Type: Thunderbolt Thorns, Storm Gale Hammer, Ranger's Longbow<br>Triggered by Defeating Enemy Targets: Storm Gale Hammer and Sweet Slumber<br>Related Accessory: Lightning Storm Shackles (Increases Wind and Lightning DMG)",
+        "Desc": "Recommended Weapon Combo:<br>Wind and Lightning-Type: Thunderbolt Thorns, Storm Gale Hammer, and Ranger's Longbow<br>Triggered by Defeating Enemy Targets: Storm Gale Hammer and Sweet Slumber<br>Related Accessory: Lightning Storm Shackles (Increases Wind and Lightning DMG)",
         "Img": "TutorialPage_814202.png"
     },
     "814301": {
-        "Desc": "This Stage's Starting Weapon: <color=#f29e38ff>Sweet Slumber</color><br>When an ally or weapon defeats an enemy target, Sweet Slumber triggers ranged detonation, dealing Quantum DMG to adjacent enemy targets.<br>Prioritize the upgrade of starting <color=#f29e38ff>weapon levels</color> and obtain <color=#f29e38ff>Resonance Accessories</color> to ascend your weapon to a <color=#f29e38ff>legendary weapon</color>!",
+        "Desc": "This Stage's Starting Weapon: <color=#f29e38ff>Sweet Slumber</color><br>When an ally or weapon defeats an enemy target, Sweet Slumber triggers ranged detonation, dealing Quantum DMG to adjacent enemy targets.<br>Prioritize the upgrade of starting <color=#f29e38ff>weapon levels</color> and obtain <color=#f29e38ff>resonant accessories</color> to ascend your weapon to a <color=#f29e38ff>legendary weapon</color>!",
         "Img": "TutorialPage_814301.png"
     },
     "814302": {
@@ -2154,23 +2154,23 @@ var _tut = {
         "Img": "TutorialPage_814302.png"
     },
     "814401": {
-        "Desc": "This Stage's Starting Weapon: <color=#f29e38ff>Prayers of Beauty</color><br>Prayers of Beauty grants buffs at a fixed SPD, increasing the DMG dealt by all allies, Advancing actions, regenerating Energy, and restoring Skill Points.<br>Prioritize upgrading the starting <color=#f29e38ff>weapon levels</color> and obtain <color=#f29e38ff>Resonance Accessories</color> to ascend your weapon to a <color=#f29e38ff>legendary weapon</color>!",
+        "Desc": "This Stage's Starting Weapon: <color=#f29e38ff>Prayers of Beauty</color><br>Prayers of Beauty grants buffs at a fixed SPD, increasing the DMG dealt by all allies, Advancing actions, regenerating Energy, and restoring Skill Points.<br>Prioritize upgrading the starting <color=#f29e38ff>weapon levels</color> and obtain <color=#f29e38ff>resonant accessories</color> to ascend your weapon to a <color=#f29e38ff>legendary weapon</color>!",
         "Img": "TutorialPage_814401.png"
     },
     "814402": {
-        "Desc": "Recommended Weapon Combo:<br>Action-Triggered: Prayers of Beauty, Ranger's Longbow, Rainbow Bat, and Will of Architects",
+        "Desc": "Recommended Weapon Combo:<br>Action Triggered Weapon: Prayers of Beauty, Ranger's Longbow, Rainbow Bat, and Will of Architects",
         "Img": "TutorialPage_814402.png"
     },
     "814501": {
-        "Desc": "This Stage's Starting Weapon: <color=#f29e38ff>Frosty Flying Sword</color><br>When allies act over 3 times continuously, the Frosty Flying Sword will launch multiple flying swords at a random enemy target. The number of swords increases with more consecutive actions taken.<br>Prioritize the upgrade of starting <color=#f29e38ff>weapon levels</color> and obtain <color=#f29e38ff>Resonance Accessories</color> to ascend your weapon to a <color=#f29e38ff>legendary weapon</color>!",
+        "Desc": "This Stage's Starting Weapon: <color=#f29e38ff>Frosty Flying Sword</color><br>When allies act over 3 times continuously, the Frosty Flying Sword will launch multiple flying swords at a random enemy target. The number of swords increases with more consecutive actions taken.<br>Prioritize the upgrade of starting <color=#f29e38ff>weapon levels</color> and obtain <color=#f29e38ff>resonant accessories</color> to ascend your weapon to a <color=#f29e38ff>legendary weapon</color>!",
         "Img": "TutorialPage_814501.png"
     },
     "814502": {
-        "Desc": "Recommended Weapon Combo:<br>Action-Triggered Weapon: Prayers of Beauty, Ranger's Longbow, Rainbow Bat, and Will of Architects<br>Frost-Fire-Type: Everyone For Me, The Despicable's Kindness, and Icy Fire Extinguisher",
+        "Desc": "Recommended Weapon Combo:<br>Action Triggered Weapon: Prayers of Beauty, Ranger's Longbow, Rainbow Bat, and Will of Architects<br>Frost and Fire-Type: Everyone For Me, The Despicable's Kindness, and Icy Fire Extinguisher",
         "Img": "TutorialPage_814502.png"
     },
     "814601": {
-        "Desc": "This Stage's Starting Weapon: <color=#f29e38ff>Nihility's Warning</color><br>There is a chance of inflicting Chagrined when an ally hits an enemy. Enemy will also succumb to Chagrined when they become afflicted by other debuffs. When Chagrined reaches a certain number of stacks, Nihility's Warning will unleash Quantum Dagger at the target and clear the Chagrined stacks.<br>Prioritize upgrading the starting <color=#f29e38ff>weapon levels</color> and obtain <color=#f29e38ff>Resonance Accessories</color> to ascend your weapon to a <color=#f29e38ff>legendary weapon</color>!",
+        "Desc": "This Stage's Starting Weapon: <color=#f29e38ff>Nihility's Warning</color><br>There is a chance of inflicting Chagrined when an ally hits an enemy. Enemy will also succumb to Chagrined when they become afflicted by other debuffs. When Chagrined reaches a certain number of stacks, Nihility's Warning will unleash Quantum Dagger at the target and clear the Chagrined stacks.<br>Prioritize upgrading the starting <color=#f29e38ff>weapon levels</color> and obtain <color=#f29e38ff>resonant accessories</color> to ascend your weapon to a <color=#f29e38ff>legendary weapon</color>!",
         "Img": "TutorialPage_814601.png"
     },
     "814602": {
@@ -2210,19 +2210,19 @@ var _tut = {
         "Img": "TutorialPage_210202.png"
     },
     "812201": {
-        "Desc": "Every act needs to pass Internal Screening, and different films have different <color=#f29e38ff>Emotion Targets</color>",
+        "Desc": "Every act needs to pass Internal Screening before they are released, and different films have different <color=#f29e38ff>Emotion Targets</color>",
         "Img": "TutorialPage_812201.png"
     },
     "812202": {
-        "Desc": "Place <color=#f29e38ff>Time Dice</color> in the Story Snippets to <color=#f29e38ff>affect the film's emotionality</color>",
+        "Desc": "Place <color=#f29e38ff>Time Dice</color> in the Story Snippets to <color=#f29e38ff>affect the film's emotion</color>",
         "Img": "TutorialPage_812202.png"
     },
     "812203": {
-        "Desc": "Different colored Story Snippets will cause different Audience Emotion changes, resulting in varied effects",
+        "Desc": "Different colored Story Snippets will cause different Audience Emotions to change, resulting in varied effects",
         "Img": "TutorialPage_812203.png"
     },
     "812204": {
-        "Desc": "Betting Scene allows you to draw different results in Dreamy Slots, potentially granting a large amount of Audience Emotion",
+        "Desc": "Betting Scenes allow you to draw different results in Dreamy Slots, potentially granting a large amount of Audience Emotions",
         "Img": "TutorialPage_812204.png"
     },
     "709001": {

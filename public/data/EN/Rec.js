@@ -20,8 +20,92 @@ var _rec = [
         "Group": 4
     },
     {
-        "Name": "",
-        "Desc": "",
+        "Name": "Requiem Aeternam",
+        "Desc": "O Ena, forgive the sins of the past, let life find peace and tranquility!",
+        "Unlock": "",
+        "Group": 4
+    },
+    {
+        "Name": "Agnus Aeon",
+        "Desc": "The righteous are unsteady, misled and lost. May you can guide us back to the right path, lead us back to the herd!",
+        "Unlock": "",
+        "Group": 4
+    },
+    {
+        "Name": "Confutatis",
+        "Desc": "The demons are subdued, forever into the fierce flames. Bowing in supplication, awaiting your merciful gaze!",
+        "Unlock": "",
+        "Group": 4
+    },
+    {
+        "Name": "Hosanna in Excelsis",
+        "Desc": "All are companions, all share the same roots. Vast and surging, rejoicing in the sacred name!",
+        "Unlock": "Obtained from completing Trailblaze Mission \"Everything that Rises Must Converge\"",
+        "Group": 4
+    },
+    {
+        "Name": "Lux Aeterna",
+        "Desc": "The world is in harmony and the stars shine bright. Majestic and illustrious, with unparalleled blessings!",
+        "Unlock": "Obtained from completing Trailblaze Mission \"Everything that Rises Must Converge\"",
+        "Group": 4
+    },
+    {
+        "Name": "Walk of Fame",
+        "Desc": "The great souls will eventually become stars in the sky, guiding the way those below.",
+        "Unlock": "Obtained from completing the Trailblaze Mission \"Beauty and Destruction\"",
+        "Group": 4
+    },
+    {
+        "Name": "Nobility of Time",
+        "Desc": "As for clocks, they must be flexible or simply not exist!",
+        "Unlock": "",
+        "Group": 4
+    },
+    {
+        "Name": "Little Little Caesar",
+        "Desc": "They had to craft a special noose for him, sending this arrogant fellow on his way to his final destination.",
+        "Unlock": "",
+        "Group": 4
+    },
+    {
+        "Name": "An Actor Prepares",
+        "Desc": "Stipulating the sincerity of emotions and the authenticity of feelings within a given context — this is precisely what is demanded of a dramatist.",
+        "Unlock": "Obtained from completing Trailblaze Mission \"Seabiscuit\"",
+        "Group": 4
+    },
+    {
+        "Name": "A Star Is Born",
+        "Desc": "Famous people are not necessarily the best. Many talented people live their lives in obscurity.",
+        "Unlock": "Obtained from completing Trailblaze Mission \"Seabiscuit\"",
+        "Group": 4
+    },
+    {
+        "Name": "The City in the Sea",
+        "Desc": "That city will sink, and sink again, never again to hear the moans of the world.",
+        "Unlock": "Obtained from completing Trailblaze Mission \"The Fool Always Rings Twice\"",
+        "Group": 4
+    },
+    {
+        "Name": "The Sting of Death Is Sin",
+        "Desc": "Alas, who can save people from this mortal body bound for death?",
+        "Unlock": "",
+        "Group": 4
+    },
+    {
+        "Name": "The Strength of Sin Is the Law",
+        "Desc": "Without the law saying not to be greedy, people would not know what greed is.",
+        "Unlock": "",
+        "Group": 4
+    },
+    {
+        "Name": "No Business Like Show Business",
+        "Desc": "When you get what you wish for, you no longer desire everything you have.",
+        "Unlock": "",
+        "Group": 4
+    },
+    {
+        "Name": "Some Like It Hot",
+        "Desc": "No one is perfect, my dear.",
         "Unlock": "",
         "Group": 4
     },
@@ -32,147 +116,63 @@ var _rec = [
         "Group": 4
     },
     {
-        "Name": "",
-        "Desc": "",
+        "Name": "Symphony No. 8 'A Thousand Suns'",
+        "Desc": "Seeing all beings within yourself, and seeing yourself within all beings. Being within all, yet beyond all.",
         "Unlock": "",
         "Group": 4
     },
     {
-        "Name": "",
-        "Desc": "",
+        "Name": "Infirma Nostri Corporis",
+        "Desc": "Without the aid of the mighty souls of the righteous, the world would become a realm of lies.",
         "Unlock": "",
         "Group": 4
     },
     {
-        "Name": "",
-        "Desc": "",
-        "Unlock": "",
+        "Name": "Way of the Wolf",
+        "Desc": "\"Hmph!\"",
+        "Unlock": "Purchasable from Penacony Auto Band",
         "Group": 4
     },
     {
-        "Name": "",
-        "Desc": "",
-        "Unlock": "",
+        "Name": "Fast & Furynuts",
+        "Desc": "\"Go, go, go, go!\"",
+        "Unlock": "Purchasable from Penacony Auto Band",
         "Group": 4
     },
     {
-        "Name": "",
-        "Desc": "",
-        "Unlock": "",
+        "Name": "Od' und leer das Meer",
+        "Desc": "Look into the center of light, into that deep silence.",
+        "Unlock": "Obtained from completing Trailblaze Mission \"The Only Path to Tomorrow\"",
         "Group": 4
     },
     {
-        "Name": "",
-        "Desc": "",
-        "Unlock": "",
+        "Name": "Polaris",
+        "Desc": "The consoling and blessing stars rise into the sky, bringing sweet forgetting.",
+        "Unlock": "Purchasable from Penacony Auto Band",
         "Group": 4
     },
     {
-        "Name": "",
-        "Desc": "",
-        "Unlock": "",
+        "Name": "Omertà",
+        "Desc": "\"Hmph.\"",
+        "Unlock": "Obtained from completing Trailblaze Mission \"The Public Enemy\"",
         "Group": 4
     },
     {
-        "Name": "",
-        "Desc": "",
-        "Unlock": "",
+        "Name": "Speedy Hamz",
+        "Desc": "\"Hehehe — Have a Spheroid match!\"",
+        "Unlock": "Obtained from completing Trailblaze Mission \"Small Town Grotesque\"",
         "Group": 4
     },
     {
-        "Name": "",
-        "Desc": "",
-        "Unlock": "",
+        "Name": "Dream First!",
+        "Desc": "\"Don't fall off the clock tower, tick-tock!\"",
+        "Unlock": "Purchasable from Penacony Auto Band",
         "Group": 4
     },
     {
-        "Name": "",
-        "Desc": "",
-        "Unlock": "",
-        "Group": 4
-    },
-    {
-        "Name": "",
-        "Desc": "",
-        "Unlock": "",
-        "Group": 4
-    },
-    {
-        "Name": "",
-        "Desc": "",
-        "Unlock": "",
-        "Group": 4
-    },
-    {
-        "Name": "",
-        "Desc": "",
-        "Unlock": "",
-        "Group": 4
-    },
-    {
-        "Name": "",
-        "Desc": "",
-        "Unlock": "",
-        "Group": 4
-    },
-    {
-        "Name": "",
-        "Desc": "",
-        "Unlock": "",
-        "Group": 4
-    },
-    {
-        "Name": "",
-        "Desc": "",
-        "Unlock": "",
-        "Group": 4
-    },
-    {
-        "Name": "",
-        "Desc": "",
-        "Unlock": "",
-        "Group": 4
-    },
-    {
-        "Name": "",
-        "Desc": "",
-        "Unlock": "",
-        "Group": 4
-    },
-    {
-        "Name": "",
-        "Desc": "",
-        "Unlock": "",
-        "Group": 4
-    },
-    {
-        "Name": "",
-        "Desc": "",
-        "Unlock": "",
-        "Group": 4
-    },
-    {
-        "Name": "",
-        "Desc": "",
-        "Unlock": "",
-        "Group": 4
-    },
-    {
-        "Name": "",
-        "Desc": "",
-        "Unlock": "",
-        "Group": 4
-    },
-    {
-        "Name": "",
-        "Desc": "",
-        "Unlock": "",
-        "Group": 4
-    },
-    {
-        "Name": "",
-        "Desc": "",
-        "Unlock": "",
+        "Name": "Into the Yawning Chasm",
+        "Desc": "...",
+        "Unlock": "Obtained from completing the Trailblaze Mission \"Bullet & Brain\"",
         "Group": 4
     },
     {
