@@ -9013,7 +9013,7 @@ var _monsterskill = {
     "302501003": {
         "Key": "Skill03",
         "Name": "Ability 3",
-        "Desc": "Applies @Alien Dream# to a single target with @200%# Base Chance, lasting @2# turns.<br><br>``@Alien Dream#`<br>Cannot take action. Heal @5%# HP at the start of every turn. When attacked, increase DMG taken by @100%# and dispels this effect.",
+        "Desc": "Applies @Alien Dream# to a single target with @200%# Base Chance, lasting @2# turns.<br><br>``@Alien Dream#`<br>Cannot take action. Heal @5%# HP at the start of every turn. When attacked, increase DMG taken by @50%# and dispels this effect.",
         "P": "1 2",
         "SP": 0,
         "Status": [
@@ -10597,7 +10597,7 @@ var _monsterskill = {
     "302501203": {
         "Key": "Skill03",
         "Name": "Ability 3",
-        "Desc": "Applies @Alien Dream# to a single target with @200%# Base Chance, lasting @2# turns.<br><br>``@Alien Dream#`<br>Cannot take action. Heal @5%# HP at the start of every turn. When attacked, increase DMG taken by @100%# and dispels this effect.",
+        "Desc": "Applies @Alien Dream# to a single target with @200%# Base Chance, lasting @2# turns.<br><br>``@Alien Dream#`<br>Cannot take action. Heal @5%# HP at the start of every turn. When attacked, increase DMG taken by @50%# and dispels this effect.",
         "P": "1 2",
         "SP": 0,
         "Status": [
@@ -10674,7 +10674,7 @@ var _monsterskill = {
         "Threat": true,
         "DEFIgnore": 1,
         "DMG": [
-            10.4
+            9.1
         ],
         "S": "[ 7 ]"
     },

@@ -10674,7 +10674,7 @@ var _monsterskill = {
         "Threat": true,
         "DEFIgnore": 1,
         "DMG": [
-            10.4
+            9.1
         ],
         "S": "[ 7 ]"
     },
