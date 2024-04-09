@@ -3981,6 +3981,7 @@ var _changelog2 = [
         "Name": "Robin",
         "Color": "Phys",
         "Notes": [
+            "Eidolon #1's RES PEN effect: An ally gains 1 stack for themselves before performing an attack, lasting until the end of Concerto. Each ally's effects are independent.",
             "When a new enemy wave spawns, Concerto countdown's Action Value will be reset.",
             "During Concerto, Robin is not immune to Force Controls. (Svarog \"Restrain\", Something Unto Death \"Morbid Dream\", etc.)<br>If Robin is Force Controlled, Concerto will end immediately.",
             "When casting her Ultimate, she will not cause allies' summons to take action immediately.",
