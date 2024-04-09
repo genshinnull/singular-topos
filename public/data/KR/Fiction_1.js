@@ -19,7 +19,7 @@ var _fiction = [
             },
             {
                 "Name": "판별",
-                "Desc": "아군 파티 내 [공허] 운명의 길 캐릭터가 3명 이상 존재 시 모든 아군이 가하는 피해가 <color style='color:#f29e38;'>60.0%</color> 증가하고, 속도가 <color style='color:#f29e38;'>30.0%</color> 증가한다"
+                "Desc": "아군 파티 내 [공허] 운명의 길 캐릭터가 3명 이상 존재 시, 모든 아군이 가하는 피해가 <color style='color:#f29e38;'>60.0%</color> 증가하고, 속도가 <color style='color:#f29e38;'>30.0%</color> 증가한다"
             }
         ],
         "Floors": [
@@ -876,7 +876,7 @@ var _fiction = [
                                         "ID": 3002030,
                                         "Num": 7,
                                         "Score": 500,
-                                        "HP": 86667,
+                                        "HP": 102425,
                                         "SPD": 120,
                                         "Stance": 3
                                     },
@@ -884,7 +884,7 @@ var _fiction = [
                                         "ID": 3002040,
                                         "Num": 3,
                                         "Score": 500,
-                                        "HP": 67408,
+                                        "HP": 79664,
                                         "SPD": 96,
                                         "Stance": 3
                                     },
@@ -892,7 +892,7 @@ var _fiction = [
                                         "ID": 800205063,
                                         "Num": 2,
                                         "Score": 2500,
-                                        "HP": 107852,
+                                        "HP": 127462,
                                         "SPD": 137,
                                         "Stance": 3
                                     }
@@ -909,7 +909,7 @@ var _fiction = [
                                         "ID": 3001010,
                                         "Num": 12,
                                         "Score": 500,
-                                        "HP": 59529,
+                                        "HP": 66532,
                                         "SPD": 100,
                                         "Stance": 1
                                     },
@@ -917,7 +917,7 @@ var _fiction = [
                                         "ID": 300301004,
                                         "Num": 3,
                                         "Score": 3000,
-                                        "HP": 357174,
+                                        "HP": 399194,
                                         "SPD": 120,
                                         "Stance": 8
                                     },
@@ -925,7 +925,7 @@ var _fiction = [
                                         "ID": 101401011,
                                         "Num": 1,
                                         "Score": 5000,
-                                        "HP": 1011992,
+                                        "HP": 1131050,
                                         "SPD": 144,
                                         "Stance": 12
                                     }
@@ -3994,7 +3994,7 @@ var _fictionhp = {
             6639229,
             7675032,
             7964623,
-            8610687
+            9126138
         ],
         "Index": {
             "2001": 0,

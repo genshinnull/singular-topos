@@ -221,32 +221,32 @@ var _loadingdesc = [
     {
         "_id": 10175,
         "Ver": 2.2,
-        "Name": "Robin",
-        "Desc": "A singer renowned across the cosmos, regarded as the superstar of the starry stage.<br>Her captivating voice serenades the name of Harmony to audiences across the universe."
+        "Name": "ロビン",
+        "Desc": "銀河で知らない人はいない有名歌手。天賦の才能を持つ星空ステージの主役。<br>自身の歌声をもって、「調和」の美名を全宇宙に向けて歌う。"
     },
     {
         "_id": 10182,
         "Ver": 2.2,
-        "Name": "Dreamflux Reef",
-        "Desc": "The reflection of Penacony cast upon the deep. The \"Nightmare\" professed by The Family.<br>In reality, this primordial Memory Zone is the true form of the Dreamscape."
+        "Name": "ドリームリーフ",
+        "Desc": "深海に映るピノコニーの倒影、ファミリーの吹き込む「悪夢」。<br>しかし、この原初の記憶域の片隅こそが夢境の本来の姿である。"
     },
     {
         "_id": 10183,
         "Ver": 2.2,
-        "Name": "SoulGlad™ Festivity Auditions",
-        "Desc": "The qualifier event leading up to the Charmony Festival.<br>People who dream of overnight fame engage in fierce competition here, aiming for the title of \"Festive Superstar\" and the VIP seats at the Charmony Festival."
+        "Name": "スラーダ™盛会オーディション",
+        "Desc": "調和セレモニーの予選オーディション。<br>一夜で名声を勝ち取ろうとする人々がここで激しい勝負を繰り広げる。目標は当然、「スター・オブ・ザ・フェスティバル」の称号と調和セレモニーの特等席だ。"
     },
     {
         "_id": 10184,
         "Ver": 2.2,
-        "Name": "Moment of Scorchsand",
-        "Desc": "The moment when the wild wind brushes by. One of the twelve Dreamscapes of Penacony.<br>Railways, pastures, steeds, and vast plains were once destroyed by disasters.<br>After reconstruction, a branch venue of the \"Festivity Auditions\" was sponsored and established by SoulGlad Enterprise."
+        "Name": "熱砂の刻",
+        "Desc": "野風が大地を撫でる刻、ピノコニーの 12 の夢境の1つ。<br>かつてあった鉄道、牧場、馬、そして果てしない野原は災害に破壊され、<br>再建後、スラーダ社の協賛により「宴オーディション」のサブ会場が建設された。"
     },
     {
         "_id": 10185,
         "Ver": 2.2,
-        "Name": "Penacony Grand Theater",
-        "Desc": "The magnificent and opulent Grand Theater.<br>Built by The Family, it is a colossal structure designed after the ancient prisons, serving as the stage for the present-day Charmony Festival."
+        "Name": "ピノコニー大劇場",
+        "Desc": "荘厳華麗で、贅沢の限りを尽くした大劇場。<br>「調和セレモニー」の舞台とするため、ファミリーがかつての監獄を原型として設計した大型建築である。"
     },
     {
         "_id": 20014,

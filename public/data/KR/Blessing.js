@@ -4204,7 +4204,7 @@ var _blessingextra = {
     },
     "70000210": {
         "Name": "소환",
-        "Desc": "해당 유형의 무기는 행동 게이지에 추가되어 행동시 대응하는 효과를 발동합니다"
+        "Desc": "해당 유형의 무기는 행동 게이지에 추가되며, 행동 시 대응하는 효과를 발동합니다"
     },
     "70000211": {
         "Name": "범위",
@@ -4223,19 +4223,27 @@ var _blessingextra = {
         "Desc": "격파 특수효과를 제외한 자신의 기타 속성치 버프의 피해 유형을 받지 않는다. 캐릭터 레벨, 적 최대 강인성 수치가 높을수록 가하는 격파 피해도 증가한다"
     },
     "23025011": {
-        "Name": "이상한 꿈",
-        "Desc": "행동할 수 없다. 턴마다 소량의 HP와 에너지를 회복한다. 피격 시 받는 피해가 대폭 증가하고 [이상한 꿈] 상태가 해제된다"
+        "Name": "이몽",
+        "Desc": "행동할 수 없다. 턴마다 소량의 HP와 에너지를 회복한다. 피격 시 받는 피해가 대폭 증가하고 [이몽] 상태가 해제된다"
     },
     "10000011": {
         "Name": "제어류 디버프 상태",
         "Desc": "빙결, 얽힘, 속박, 지배, 노발대발, 강렬한 진탕, 이몽"
     },
     "23003051": {
-        "Name": "황폐한 연회에 취해",
-        "Desc": "일정 턴 동안 턴이 시작될 때마다 바람 속성 피해를 받는다"
+        "Name": "Carousal of Wantonness",
+        "Desc": "Takes Wind DMG at the start of each turn for a certain number of turns."
     },
     "23003052": {
-        "Name": "연회의 죄",
-        "Desc": "일정 턴 동안 턴이 시작될 때마다 번개 속성 피해를 받는다"
+        "Name": "Carousal of Revelry",
+        "Desc": "Takes Lightning DMG at the beginning of each turn for a certain number of turns."
+    },
+    "23025014": {
+        "Name": "",
+        "Desc": ""
+    },
+    "10000015": {
+        "Name": "Super Break DMG",
+        "Desc": "Super Break DMG increases with higher Break Effect, higher Toughness-Reducing DMG from this attack, and higher character levels.<br>Super Break DMG cannot CRIT Hit and is not affected by DMG Boost effects."
     }
 }

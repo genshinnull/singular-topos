@@ -1602,6 +1602,43 @@ var _monster_2 = {
         ],
         "Csxylic": "SCJarilo-VI/1002030"
     },
+    "100203020": {
+        "_id": 100203020,
+        "Key": "Monster_W1_Soldier04_00_Config",
+        "Name": "실버메인 포격병",
+        "Desc": "실버메인 철위대의 포격병. 휴대용 핸드 캐넌으로 전투를 진행한다.<br>전투 중 실버메인 포격병은 다른 목표와 함께 맹렬한 연속 공격을 가한다",
+        "Stats": {
+            "HP": 4.0,
+            "ATK": 12.00006,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 3.0
+        },
+        "Weak": [
+            "Phys",
+            "Fire",
+            "Ice"
+        ],
+        "RESBase": {
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.1,
+        "Skills": [
+            100203001,
+            100203002
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 1,
+        "Icon": "mostericon/Monster_1002030.png",
+        "Figure": "monsterfigure/Monster_1002030.png",
+        "Status": [
+            210020301,
+            210020302
+        ],
+        "Csxylic": "SCJarilo-VI/1002030"
+    },
     "100204001": {
         "_id": 100204001,
         "Key": "Monster_W1_Soldier01_00_Config",
@@ -2456,13 +2493,49 @@ var _monster_2 = {
         },
         "Weak": [
             "Phys",
-            "Quantum"
+            "Fire"
         ],
         "RESBase": {
-            "Fire": 0.2,
             "Ice": 0.2,
             "Elec": 0.2,
             "Wind": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.1,
+        "Skills": [
+            100204001
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 1,
+        "Icon": "mostericon/Monster_1001010.png",
+        "Figure": "monsterfigure/Monster_1002040.png",
+        "Status": [
+            210010101
+        ],
+        "Csxylic": "SCJarilo-VI/1002040"
+    },
+    "100204027": {
+        "_id": 100204027,
+        "Key": "Monster_W1_Soldier01_00_Config",
+        "Name": "실버메인 근위병",
+        "Desc": "벨로보그 방위부대 「실버메인 철위대」의 근위 전사로 돌격 담당이다.<br>전투 중 실버메인 근위병의 공격은 아군의 방어력을 감소시킨다",
+        "Stats": {
+            "HP": 2.0,
+            "ATK": 12.00006,
+            "DEF": 1.0,
+            "SPD": 83.0,
+            "Stance": 2.0
+        },
+        "Weak": [
+            "Phys",
+            "Fire"
+        ],
+        "RESBase": {
+            "Ice": 0.2,
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2,
             "Imaginary": 0.2
         },
         "StatusRESBase": 0.1,
@@ -3257,6 +3330,78 @@ var _monster_2 = {
         ],
         "RESBase": {
             "Fire": 0.2,
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.1,
+        "Skills": [
+            100205001
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 1,
+        "Icon": "mostericon/Monster_1001020.png",
+        "Figure": "monsterfigure/Monster_1002050.png",
+        "Status": [
+            30020005
+        ],
+        "Csxylic": "SCJarilo-VI/1002050"
+    },
+    "100205023": {
+        "_id": 100205023,
+        "Key": "Monster_W1_Soldier02_00_Config",
+        "Name": "실버메인 사격병",
+        "Desc": "벨로보그 방위부대 「실버메인 철위대」의 사격병으로 저격 담당이다.<br>전투 중 실버메인 사격병의 사격은 아군에게 열상을 입힌다",
+        "Stats": {
+            "HP": 1.1,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 2.0
+        },
+        "Weak": [
+            "Phys",
+            "Fire",
+            "Ice"
+        ],
+        "RESBase": {
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.1,
+        "Skills": [
+            100205001
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 1,
+        "Icon": "mostericon/Monster_1001020.png",
+        "Figure": "monsterfigure/Monster_1002050.png",
+        "Status": [
+            30020005
+        ],
+        "Csxylic": "SCJarilo-VI/1002050"
+    },
+    "100205024": {
+        "_id": 100205024,
+        "Key": "Monster_W1_Soldier02_00_Config",
+        "Name": "실버메인 사격병",
+        "Desc": "벨로보그 방위부대 「실버메인 철위대」의 사격병으로 저격 담당이다.<br>전투 중 실버메인 사격병의 사격은 아군에게 열상을 입힌다",
+        "Stats": {
+            "HP": 1.0,
+            "ATK": 12.00006,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 2.0
+        },
+        "Weak": [
+            "Phys",
+            "Fire",
+            "Ice"
+        ],
+        "RESBase": {
             "Elec": 0.2,
             "Wind": 0.2,
             "Quantum": 0.2,
@@ -4218,6 +4363,48 @@ var _monster_2 = {
         ],
         "Csxylic": "SCJarilo-VI/1003010"
     },
+    "100301024": {
+        "_id": 100301024,
+        "Key": "Monster_W1_Soldier03_00_Config",
+        "Name": "실버메인 사관",
+        "Desc": "벨로보그 방위부대 「실버메인 철위대」 분대의 리더<br>전투에서 실버메인 사관은 거대한 방패를 사용하며 자신을 강화한다. 가드 상태의 실버메인 사관을 공격하면 즉시 강력한 반격을 받는다",
+        "Stats": {
+            "HP": 10.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 120.0,
+            "Stance": 8.0
+        },
+        "StatsExtra": {
+            "Stance": -1.0
+        },
+        "Weak": [
+            "Phys",
+            "Fire",
+            "Ice"
+        ],
+        "RESBase": {
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "Skills": [
+            100301001,
+            100301002,
+            100301003,
+            100301004
+        ],
+        "Rank": "Elite",
+        "Camp": 1,
+        "Icon": "mostericon/Monster_1003010.png",
+        "Figure": "monsterfigure/Monster_1003010.png",
+        "Status": [
+            210030102
+        ],
+        "Csxylic": "SCJarilo-VI/1003010"
+    },
     "100301101": {
         "_id": 100301101,
         "Key": "Monster_W1_Soldier03_00_Config_A",
@@ -5079,8 +5266,8 @@ var _monster_2 = {
     "100402701": {
         "_id": 100402701,
         "Key": "Monster_W1_Gepard_01_Config",
-        "Name": "",
-        "Desc": "",
+        "Name": "Gepard",
+        "Desc": "Captain of the Silvermane Guards.<br>Gepard can command his soldiers to focus their attacks, and provide each of them with a barrier that blocks one attack.",
         "Stats": {
             "HP": 11.0,
             "ATK": 18.0,
@@ -5090,7 +5277,7 @@ var _monster_2 = {
         },
         "StatsExtra": {
             "SPD": 120.0,
-            "Stance": 40.0
+            "Stance": 14.0
         },
         "Weak": [
             "Phys",
@@ -5126,8 +5313,8 @@ var _monster_2 = {
     "100402702": {
         "_id": 100402702,
         "Key": "Monster_W1_Gepard_01_Config",
-        "Name": "",
-        "Desc": "",
+        "Name": "Gepard",
+        "Desc": "Captain of the Silvermane Guards.<br>Gepard can command his soldiers to focus their attacks, and provide each of them with a barrier that blocks one attack.",
         "Stats": {
             "HP": 75.0,
             "ATK": 18.0,
@@ -5137,7 +5324,7 @@ var _monster_2 = {
         },
         "StatsExtra": {
             "SPD": 120.0,
-            "Stance": 40.0
+            "Stance": 14.0
         },
         "Weak": [
             "Phys",
@@ -5393,6 +5580,44 @@ var _monster_2 = {
         },
         "StatsExtra": {
             "Stance": 3.0
+        },
+        "Weak": [
+            "Phys",
+            "Fire",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Ice": 0.2,
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "DebuffRES": {
+            "CTRL": 1.0
+        },
+        "Skills": [
+            100403101,
+            100403102,
+            100403104
+        ],
+        "Rank": "LittleBoss",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_1004030.png",
+        "Figure": "monsterfigure/Monster_1004030.png",
+        "IsComplete": 1
+    },
+    "100403102": {
+        "_id": 100403102,
+        "Key": "Monster_W1_Bronya_00_Config_RL",
+        "Name": "브로냐(완벽)",
+        "Desc": "코드가 영향을 받은 완벽한 홀로그램. 원본 레퍼런스는 벨로보그 수호자의 계승자. 실버메인 철위대의 통솔자.<br>브로냐(완벽)는 다양한 전술로 적을 공격하며, 아군의 작전 능력을 대폭 증가시킨다",
+        "Stats": {
+            "HP": 12.0,
+            "ATK": 12.00006,
+            "DEF": 1.0,
+            "SPD": 143.0,
+            "Stance": 7.0
         },
         "Weak": [
             "Phys",
@@ -5997,6 +6222,74 @@ var _monster_2 = {
             "Fire": 0.2,
             "Ice": 0.2,
             "Wind": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.1,
+        "Skills": [
+            101201001,
+            101201002
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 1,
+        "Icon": "mostericon/Monster_1012010.png",
+        "Figure": "monsterfigure/Monster_1012010.png",
+        "Csxylic": "SCJarilo-VI/1012010"
+    },
+    "101201018": {
+        "_id": 101201018,
+        "Key": "Monster_W1_Mecha02_00_Config",
+        "Name": "자동 기갑병•워하운드",
+        "Desc": "구세계가 남긴 과학 기술을 조각조각 이어 붙여 만든 자동 로봇 유닛. 운송수단처럼 보이지만 사람들은 이 용도를 잊어버린 듯하다.<br>전투 시 자동 기갑병 「워하운드」는 지원을 제공하고 전우의 HP를 회복한다",
+        "Stats": {
+            "HP": 1.0,
+            "ATK": 12.00006,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 2.0
+        },
+        "Weak": [
+            "Phys",
+            "Elec"
+        ],
+        "RESBase": {
+            "Fire": 0.2,
+            "Ice": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.1,
+        "Skills": [
+            101201001,
+            101201002
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 1,
+        "Icon": "mostericon/Monster_1012010.png",
+        "Figure": "monsterfigure/Monster_1012010.png",
+        "Csxylic": "SCJarilo-VI/1012010"
+    },
+    "101201019": {
+        "_id": 101201019,
+        "Key": "Monster_W1_Mecha02_00_Config",
+        "Name": "자동 기갑병•워하운드",
+        "Desc": "구세계가 남긴 과학 기술을 조각조각 이어 붙여 만든 자동 로봇 유닛. 운송수단처럼 보이지만 사람들은 이 용도를 잊어버린 듯하다.<br>전투 시 자동 기갑병 「워하운드」는 지원을 제공하고 전우의 HP를 회복한다",
+        "Stats": {
+            "HP": 4.0,
+            "ATK": 12.00006,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 2.0
+        },
+        "Weak": [
+            "Phys",
+            "Elec"
+        ],
+        "RESBase": {
+            "Fire": 0.2,
+            "Ice": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2,
             "Imaginary": 0.2
         },
         "StatusRESBase": 0.1,
@@ -7051,6 +7344,42 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_1012030.png",
         "Csxylic": "SCJarilo-VI/1012030"
     },
+    "101203017": {
+        "_id": 101203017,
+        "Key": "Monster_W1_Mecha01_01_Config",
+        "Name": "자동 기갑병•비틀",
+        "Desc": "구세계가 남긴 과학 기술을 조각조각 이어 붙여 만든 자동 로봇 유닛. 이동을 담당하는 부품에 신호등이 설치돼 있으며 채집이나 건축 작업에 사용되는 것 같다.<br>전투 시 자동 기갑병 「비틀」은 역장 실드를 생성해 자신을 보호한다",
+        "Stats": {
+            "HP": 2.0,
+            "ATK": 12.00006,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 2.0
+        },
+        "StatsExtra": {
+            "SPD": -25.0
+        },
+        "Weak": [
+            "Elec",
+            "Wind",
+            "Phys"
+        ],
+        "RESBase": {
+            "Fire": 0.2,
+            "Ice": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.1,
+        "Skills": [
+            101203001
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 1,
+        "Icon": "mostericon/Monster_1012030.png",
+        "Figure": "monsterfigure/Monster_1012030.png",
+        "Csxylic": "SCJarilo-VI/1012030"
+    },
     "101301001": {
         "_id": 101301001,
         "Key": "Monster_W1_Mecha03_00_Config",
@@ -8031,6 +8360,46 @@ var _monster_2 = {
         "Desc": "구세계가 남긴 과학 기술을 조각조각 이어 붙여 만든 자동 로봇 유닛. 두꺼운 갑옷을 장착하고 돌격하며 실버메인 철위대를 보호한다.<br>전투 시 자동 기갑병 「그리즐리」는 「스파이더」에게 신호를 보내 함께 싸우며 동력 에너지를 모아 강력한 일격을 발동한다",
         "Stats": {
             "HP": 12.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 120.0,
+            "Stance": 14.0
+        },
+        "Weak": [
+            "Fire",
+            "Wind",
+            "Elec"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "Skills": [
+            101301001,
+            101301002,
+            101301003,
+            101301004,
+            101301009
+        ],
+        "Rank": "Elite",
+        "Camp": 1,
+        "Icon": "mostericon/Monster_1013010.png",
+        "Figure": "monsterfigure/Monster_1013010.png",
+        "Status": [
+            30020010
+        ],
+        "Csxylic": "SCJarilo-VI/1013010"
+    },
+    "101301025": {
+        "_id": 101301025,
+        "Key": "Monster_W1_Mecha03_00_Config",
+        "Name": "자동 기갑병•그리즐리",
+        "Desc": "구세계가 남긴 과학 기술을 조각조각 이어 붙여 만든 자동 로봇 유닛. 두꺼운 갑옷을 장착하고 돌격하며 실버메인 철위대를 보호한다.<br>전투 시 자동 기갑병 「그리즐리」는 「스파이더」에게 신호를 보내 함께 싸우며 동력 에너지를 모아 강력한 일격을 발동한다",
+        "Stats": {
+            "HP": 6.5,
             "ATK": 18.0,
             "DEF": 1.0,
             "SPD": 120.0,
@@ -12053,6 +12422,51 @@ var _monster_2 = {
         ],
         "Csxylic": "SCFragmentumMonsters/1023010"
     },
+    "102301018": {
+        "_id": 102301018,
+        "Key": "Monster_W1_Mecha04_01_Config",
+        "Name": "화염의 부랑자",
+        "Desc": "열계를 배회하는 기계 유닛. 하지만 인간 기술의 산물이 아니며 열계의 뒤틀린 힘이 모방한 괴물이 분명하다.<br>화염의 부랑자의 공격은 연소 상태의 적에게 추가 효과를 준다",
+        "Stats": {
+            "HP": 5.5,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 10.0
+        },
+        "Weak": [
+            "Ice",
+            "Elec",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Fire": 0.4,
+            "Wind": 0.2,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "DebuffRES": {
+            "Burn": 1.0
+        },
+        "Skills": [
+            102301001,
+            102301002,
+            102301003,
+            102301004,
+            102301005
+        ],
+        "Rank": "Elite",
+        "Camp": 3,
+        "Icon": "mostericon/Monster_1023010.png",
+        "Figure": "monsterfigure/Monster_1023010.png",
+        "Status": [
+            30020002,
+            210230101,
+            210230102
+        ],
+        "Csxylic": "SCFragmentumMonsters/1023010"
+    },
     "102302001": {
         "_id": 102302001,
         "Key": "Monster_W1_Mecha03_01_Config",
@@ -12554,6 +12968,78 @@ var _monster_2 = {
         ],
         "Csxylic": "SCTheXianzhouLuofu/2002010"
     },
+    "200201007": {
+        "_id": 200201007,
+        "Key": "Monster_W2_Knight01_00_Config",
+        "Name": "운기군 순찰병",
+        "Desc": "선주 나부의 운기군 소속 순찰대원이다. 진도와 은 경갑으로 무장하고 있다. 동천의 질서를 유지하는 임무를 맡고 있다",
+        "Stats": {
+            "HP": 1.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 120.0,
+            "Stance": 2.0
+        },
+        "Weak": [
+            "Fire",
+            "Wind",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Elec": 0.2,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.1,
+        "Skills": [
+            200201001
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 2,
+        "Icon": "mostericon/Monster_2002010.png",
+        "Figure": "monsterfigure/Monster_2002010.png",
+        "Status": [
+            30010041
+        ],
+        "Csxylic": "SCTheXianzhouLuofu/2002010"
+    },
+    "200201008": {
+        "_id": 200201008,
+        "Key": "Monster_W2_Knight01_00_Config",
+        "Name": "운기군 순찰병",
+        "Desc": "선주 나부의 운기군 소속 순찰대원이다. 진도와 은 경갑으로 무장하고 있다. 동천의 질서를 유지하는 임무를 맡고 있다",
+        "Stats": {
+            "HP": 4.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 120.0,
+            "Stance": 2.0
+        },
+        "Weak": [
+            "Fire",
+            "Wind",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Elec": 0.2,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.1,
+        "Skills": [
+            200201001
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 2,
+        "Icon": "mostericon/Monster_2002010.png",
+        "Figure": "monsterfigure/Monster_2002010.png",
+        "Status": [
+            30010041
+        ],
+        "Csxylic": "SCTheXianzhouLuofu/2002010"
+    },
     "200202001": {
         "_id": 200202001,
         "Key": "Monster_W2_Yanqing_01_Config",
@@ -12922,6 +13408,38 @@ var _monster_2 = {
             220020302
         ],
         "Csxylic": "SCTheXianzhouLuofu/2002030"
+    },
+    "200203103": {
+        "_id": 200203103,
+        "Key": "Monster_W2_Valkyrie01_00_Config",
+        "Name": "명부 무관",
+        "Desc": "시왕사 판관의 뜻대로 임무를 수행하는 무위(武衛).<br>명계에서 온 사자를 상징하는 검은색과 흰색의 가면을 쓰고 있으며, 작두를 들고 있다. 그 공격은 시왕사의 사명이 지닌 무게만큼 무거워 절대 거스를 수 없다",
+        "Stats": {
+            "HP": 2.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 120.0,
+            "Stance": 2.0
+        },
+        "Weak": [
+            "Phys",
+            "Ice",
+            "Wind"
+        ],
+        "RESBase": {
+            "Fire": 0.2,
+            "Elec": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.1,
+        "Skills": [
+            200203101
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_2002030.png",
+        "Figure": "monsterfigure/Monster_2002030.png"
     },
     "200203201": {
         "_id": 200203201,
@@ -13707,8 +14225,8 @@ var _monster_2 = {
     "200402401": {
         "_id": 200402401,
         "Key": "Monster_W2_Yanqing_03_Config",
-        "Name": "",
-        "Desc": "",
+        "Name": "Cloud Knight Lieutenant: Yanqing",
+        "Desc": "어린 나이임에도 검술의 천재라 불리는 경원 장군의 호위무사",
         "Stats": {
             "HP": 75.0,
             "ATK": 18.0,
@@ -14535,8 +15053,8 @@ var _monster_2 = {
         "Name": "문지기 금 조각상",
         "Desc": "고대의 기교술로 주조된 금 조각상.<br>오래 전 금 조각상은 신비의 영약을 구하기 위해 선주를 따라 출항했다. 당시 금 조각상은 전쟁에서 인류를 감독하고 도왔지만, 반란을 겪으며 결국 선주 사람에게 항복하고 만다.<br>오늘날 모든 금 조각상은 부적으로 엄격하게 통제되며, 요충지를 지키는 데 쓰인다",
         "Stats": {
-            "HP": 10.0,
-            "ATK": 13.84614,
+            "HP": 5.0,
+            "ATK": 18.0,
             "DEF": 1.0,
             "SPD": 100.0,
             "Stance": 10.0
@@ -14568,6 +15086,47 @@ var _monster_2 = {
             220130102
         ],
         "Csxylic": "SCTheXianzhouLuofu/2013010"
+    },
+    "201301101": {
+        "_id": 201301101,
+        "Key": "Monster_W2_Mecha03_00_Config_RLElite",
+        "Name": "문지기 금 조각상(오류)",
+        "Desc": "코드가 영향을 받아 오류가 난 홀로그램. 원본 레퍼런스는 고대의 기교술로 주조된 금 조각상.<br>오래 전 금 조각상은 신비의 영약을 구하기 위해 선주를 따라 출항했다. 당시 금 조각상은 전쟁에서 인류를 감독하고 도왔지만, 반란을 겪으며 결국 선주 사람에게 항복하고 만다.<br>오늘날 모든 금 조각상은 부적으로 엄격하게 통제되며, 요충지를 지키는 데 쓰인다",
+        "Stats": {
+            "HP": 7.5,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 120.0,
+            "Stance": 10.0
+        },
+        "Weak": [
+            "Elec",
+            "Wind",
+            "Quantum"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Fire": 0.2,
+            "Ice": 0.2,
+            "Imaginary": 0.4
+        },
+        "StatusRESBase": 0.2,
+        "Skills": [
+            201301101,
+            201301102,
+            201301104
+        ],
+        "Rank": "Elite",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_2013010.png",
+        "Figure": "monsterfigure/Monster_2013010.png",
+        "Status": [
+            30010017,
+            30020013,
+            220130111,
+            220130112
+        ],
+        "IsBug": 1
     },
     "201302001": {
         "_id": 201302001,
@@ -14791,6 +15350,47 @@ var _monster_2 = {
         },
         "StatsExtra": {
             "Stance": 4.0
+        },
+        "Weak": [
+            "Phys",
+            "Elec",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Fire": 0.2,
+            "Ice": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "Skills": [
+            201302001,
+            201302002,
+            201302003,
+            201302004,
+            201302005
+        ],
+        "Rank": "Elite",
+        "Camp": 2,
+        "Icon": "mostericon/Monster_2013020.png",
+        "Figure": "monsterfigure/Monster_2013020.png",
+        "Status": [
+            220020301,
+            220020302
+        ],
+        "Csxylic": "SCTheXianzhouLuofu/2013020"
+    },
+    "201302009": {
+        "_id": 201302009,
+        "Key": "Monster_W2_Valkyrie02_00_Config",
+        "Name": "금 조각상•저승사자",
+        "Desc": "≪시왕무경≫을 기록하고 시왕사의 명령을 따르는 집법 금 조각상.<br>피와 살은 오음의 고통에 사로잡혀 있으며, 강철 같은 마음은 흔들리지 않고 시왕의 칙령을 시행한다.<br>이러한 금 조각상 집법관은 생명 질서에 벗어난 사악한 것들을 힘으로 굴복시키고 이를 명부로 데려가 심판을 받게 하는데, 때로는 그 권한이 판관을 능가한다",
+        "Stats": {
+            "HP": 6.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 120.0,
+            "Stance": 10.0
         },
         "Weak": [
             "Phys",
@@ -15608,6 +16208,45 @@ var _monster_2 = {
         ],
         "Csxylic": "SCTheXianzhouLuofu/2022020"
     },
+    "202202010": {
+        "_id": 202202010,
+        "Key": "Monster_W2_Abomi02_00_Config",
+        "Name": "「약왕의 비전」 내단사",
+        "Desc": "선주 나부에 잠복한 비밀 세력 「약왕의 비전」의 구성원.<br>약으로 깨달음을 구한다. 그들은 선주 사람들이 다음 단계의 진화를 밟게끔 옛날 풍요의 비밀을 다시 부흥시키고자 한다",
+        "Stats": {
+            "HP": 1.0,
+            "ATK": 12.00006,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 2.0
+        },
+        "Weak": [
+            "Phys",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Fire": 0.2,
+            "Ice": 0.2,
+            "Elec": 0.4,
+            "Wind": 0.2,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.1,
+        "Skills": [
+            202202001,
+            202202002,
+            202202003
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 2,
+        "Icon": "mostericon/Monster_2022020.png",
+        "Figure": "monsterfigure/Monster_2022020.png",
+        "Status": [
+            220220203,
+            220220204
+        ],
+        "Csxylic": "SCTheXianzhouLuofu/2022020"
+    },
     "202204001": {
         "_id": 202204001,
         "Key": "Monster_W2_Beast01_00_Config",
@@ -15892,6 +16531,43 @@ var _monster_2 = {
         ],
         "Csxylic": "SCTheXianzhouLuofu/2022050"
     },
+    "202205005": {
+        "_id": 202205005,
+        "Key": "Monster_W2_Beast01_01_Config",
+        "Name": "풍요의 요수•규목",
+        "Desc": "안개에 싸인 늑대. 행동을 종잡을 수 없다.<br>지난번 「불멸의 거목」이 서 있었을 때 선주 사람이 기괴한 기술로 여러 진귀한 요수들을 번식시켰다. 규목은 군대를 따라 행진하는 전투 요수 중 하나이다",
+        "Stats": {
+            "HP": 2.0,
+            "ATK": 12.00006,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 3.0
+        },
+        "Weak": [
+            "Fire",
+            "Wind",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Elec": 0.2,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.1,
+        "Skills": [
+            202205001,
+            202205002
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 2,
+        "Icon": "mostericon/Monster_2022050.png",
+        "Figure": "monsterfigure/Monster_2022050.png",
+        "Status": [
+            30020004
+        ],
+        "Csxylic": "SCTheXianzhouLuofu/2022050"
+    },
     "202206001": {
         "_id": 202206001,
         "Key": "Monster_W2_Abomi03_00_Config",
@@ -16078,6 +16754,39 @@ var _monster_2 = {
             "Ice": 0.2,
             "Elec": 0.2,
             "Wind": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.1,
+        "Skills": [
+            202206001
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 2,
+        "Icon": "mostericon/Monster_2022060.png",
+        "Figure": "monsterfigure/Monster_2022060.png",
+        "Csxylic": "SCTheXianzhouLuofu/2022060"
+    },
+    "202206008": {
+        "_id": 202206008,
+        "Key": "Monster_W2_Abomi03_00_Config",
+        "Name": "「약왕의 비전」 기원사",
+        "Desc": "선주 나부에 잠복한 비밀 세력 「약왕의 비전」의 구성원.<br>도구를 빌어 도를 닦고 이와 한 몸이 된다. 그들은 선주 사람들이 다음 단계의 진화를 밟게끔 옛날 풍요의 비밀을 다시 부흥시키고자 한다",
+        "Stats": {
+            "HP": 4.0,
+            "ATK": 12.00006,
+            "DEF": 1.0,
+            "SPD": 83.0,
+            "Stance": 3.0
+        },
+        "Weak": [
+            "Phys",
+            "Ice",
+            "Wind"
+        ],
+        "RESBase": {
+            "Fire": 0.2,
+            "Elec": 0.2,
+            "Quantum": 0.2,
             "Imaginary": 0.2
         },
         "StatusRESBase": 0.1,
@@ -16939,7 +17648,7 @@ var _monster_2 = {
         "Name": "「약왕의 비전」 조형자",
         "Desc": "고대 풍요의 비밀을 부활시켜 선주 사람들을 등선의 길로 이끌길 갈망하는 수련자.<br>이제 그들의 소원은 이루어졌다. 그들은 고대의 영험한 힘을 얻어 갑옷과 무기로 삼았고 장생불사의 비밀도 접하게 됐다",
         "Stats": {
-            "HP": 11.5,
+            "HP": 6.0,
             "ATK": 18.0,
             "DEF": 1.0,
             "SPD": 120.0,
@@ -18850,6 +19559,46 @@ var _monster_2 = {
         ],
         "Csxylic": "SCDreamjoltTroupe/3002010"
     },
+    "300201005": {
+        "_id": 300201005,
+        "Key": "Monster_W3_TV_00_Config",
+        "Name": "나쁜꿈 극단의 Mr. 라운드 스크린",
+        "Desc": "페나코니의 서비스 기계. 꿈세계의 감정 교란으로 인해 통제 불능에 빠졌다.<br>원래는 TV 프로그램에 나오는 엔터테이너였다. 통제 불능에 빠진 후에도 여전히 자신의 변화무쌍한 신분을 연기하고 있으며 관객들에게 놀라움과 경악을 선사한다",
+        "Stats": {
+            "HP": 1.0,
+            "ATK": 12.00006,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 3.0
+        },
+        "Weak": [
+            "Ice",
+            "Elec",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Fire": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.1,
+        "Skills": [
+            300201001,
+            300201002,
+            300201003,
+            300201004
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 10,
+        "Icon": "mostericon/Monster_3002010.png",
+        "Figure": "monsterfigure/Monster_3002010.png",
+        "Status": [
+            230020101,
+            230020102
+        ],
+        "Csxylic": "SCDreamjoltTroupe/3002010"
+    },
     "300203001": {
         "_id": 300203001,
         "Key": "Monster_W2_Beast01_03_Config",
@@ -19081,6 +19830,44 @@ var _monster_2 = {
         ],
         "Csxylic": "SCDreamjoltTroupe/3002030"
     },
+    "300203009": {
+        "_id": 300203009,
+        "Key": "Monster_W2_Beast01_03_Config",
+        "Name": "나쁜꿈 극단의 버블 도그",
+        "Desc": "페나코니의 서비스 기계. 꿈세계의 감정 교란으로 인해 통제 불능에 빠졌다.<br>원래는 「솔글래드」 소다수 배달원이었다. 통제 불능에 빠진 후에도 여전히 곳곳에 달콤함을 뿌리면서 모두가 맛있는 음료를 맛볼 수 있게 하고 있다",
+        "Stats": {
+            "HP": 2.0,
+            "ATK": 12.00006,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 3.0
+        },
+        "Weak": [
+            "Phys",
+            "Elec",
+            "Wind"
+        ],
+        "RESBase": {
+            "Fire": 0.2,
+            "Ice": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.1,
+        "Skills": [
+            300203001,
+            300203002,
+            300203003
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 10,
+        "Icon": "mostericon/Monster_3002030.png",
+        "Figure": "monsterfigure/Monster_3002030.png",
+        "Status": [
+            230020301
+        ],
+        "Csxylic": "SCDreamjoltTroupe/3002030"
+    },
     "300204001": {
         "_id": 300204001,
         "Key": "Monster_W3_Clock_00_Config",
@@ -19089,6 +19876,40 @@ var _monster_2 = {
         "Stats": {
             "HP": 3.5,
             "ATK": 14.99994,
+            "DEF": 1.0,
+            "SPD": 80.0,
+            "Stance": 3.0
+        },
+        "Weak": [
+            "Elec",
+            "Quantum"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Fire": 0.2,
+            "Ice": 0.2,
+            "Wind": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.1,
+        "Skills": [
+            300204001,
+            300204002,
+            300204003
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 10,
+        "Icon": "mostericon/Monster_3002040.png",
+        "Figure": "monsterfigure/Monster_3002040.png"
+    },
+    "300204002": {
+        "_id": 300204002,
+        "Key": "Monster_W3_Clock_00_Config",
+        "Name": "나쁜꿈 극단의 태엽 폭도",
+        "Desc": "페나코니의 서비스 기계. 꿈세계의 감정 교란으로 인해 통제 불능에 빠졌다.<br>원래는 「레버리」 호텔의 직원이었다. 통제 불능에 빠진 후에도 여전히 시간을 알리는 직책을 이행하며 가장 직접적인 방식으로 꿈을 깨운다",
+        "Stats": {
+            "HP": 4.0,
+            "ATK": 12.00006,
             "DEF": 1.0,
             "SPD": 80.0,
             "Stance": 3.0
@@ -19512,6 +20333,77 @@ var _monster_2 = {
         "Icon": "mostericon/Monster_3003030.png",
         "Figure": "monsterfigure/Monster_3003030.png"
     },
+    "300303101": {
+        "_id": 300303101,
+        "Key": "Monster_W3_Figure_02_Config",
+        "Name": "「새장에 갇힌 과거」",
+        "Desc": "좋은꿈 극단에서 죄수로 분장한 엔터테이너. 원래 「조화의 축제」에서 공연해야 하지만 「질서」에 속박되어 「과거」에 관한 연극을 하고 있다. 과거는 불멸의 쇠사슬이다. 평온한 불씨를 켜고 촛불로 감옥의 권신을 부른다",
+        "Stats": {
+            "HP": 55.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 90.0,
+            "Stance": 6.0
+        },
+        "Weak": [
+            "Fire",
+            "Elec",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "Skills": [
+            300303101,
+            300303102,
+            300303103,
+            300303104
+        ],
+        "Rank": "Elite",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_3003030.png",
+        "Figure": "monsterfigure/Monster_3003030.png"
+    },
+    "300304101": {
+        "_id": 300304101,
+        "Key": "Monster_W3_Figure_00_Config",
+        "Name": "「같은 음률의 미래」",
+        "Desc": "좋은꿈 극단에서 조화로운 노래를 연주하는 반주자. 원래 「조화의 축제」에서 연주해야 하지만 「질서」에 속박되어 「미래」에 관한 연극을 하고 있다. 미래는 영원의 긴 노래다. 행복한 염원은 현으로 모이고 연주 소리로 작곡의 군왕을 부른다",
+        "Stats": {
+            "HP": 55.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 90.0,
+            "Stance": 8.0
+        },
+        "Weak": [
+            "Phys",
+            "Fire",
+            "Elec"
+        ],
+        "RESBase": {
+            "Ice": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "Skills": [
+            300304101,
+            300304102,
+            300304103,
+            300304104,
+            300304105
+        ],
+        "Rank": "Elite",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_3003040.png",
+        "Figure": "monsterfigure/Monster_3003040.png"
+    },
     "300305001": {
         "_id": 300305001,
         "Key": "Monster_W3_Figure_01_Config",
@@ -19547,6 +20439,41 @@ var _monster_2 = {
         ],
         "Rank": "Elite",
         "Camp": 10,
+        "Icon": "mostericon/Monster_3003050.png",
+        "Figure": "monsterfigure/Monster_3003050.png"
+    },
+    "300305101": {
+        "_id": 300305101,
+        "Key": "Monster_W3_Figure_01_Config",
+        "Name": "「축제에 취한 현재」",
+        "Desc": "좋은꿈 극단에서 손님의 환심을 사는 바텐더. 원래 「조화의 축제」에서 잔을 올려야 하지만 「질서」에 속박되어 「지금」에 관한 연극을 하고 있다. 지금은 새벽의 연회다. 환락의 갈망은 잔 속에서 흔들리고 좋은 술을 연회의 주인에게 바친다",
+        "Stats": {
+            "HP": 55.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 110.0,
+            "Stance": 6.0
+        },
+        "Weak": [
+            "Phys",
+            "Fire",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Ice": 0.2,
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "Skills": [
+            300305101,
+            300305102,
+            300305104,
+            300305105
+        ],
+        "Rank": "Elite",
+        "Camp": 0,
         "Icon": "mostericon/Monster_3003050.png",
         "Figure": "monsterfigure/Monster_3003050.png"
     },
@@ -20563,6 +21490,54 @@ var _monster_2 = {
         "Stats": {
             "HP": 73.0,
             "ATK": 14.99994,
+            "DEF": 1.0,
+            "SPD": 120.0,
+            "Stance": 20.0
+        },
+        "Weak": [
+            "Elec",
+            "Quantum",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Fire": 0.2,
+            "Ice": 0.2,
+            "Wind": 0.2
+        },
+        "StatusRESBase": 0.3,
+        "DebuffRES": {
+            "CTRL": 0.5
+        },
+        "Skills": [
+            302402001,
+            302402002,
+            302402003,
+            302402004,
+            302402005,
+            302402006,
+            302402007
+        ],
+        "Rank": "LittleBoss",
+        "Camp": 5,
+        "Icon": "mostericon/Monster_3024020.png",
+        "Figure": "monsterfigure/Monster_3024020.png",
+        "Status": [
+            230240201,
+            230240202,
+            230240203,
+            230240204
+        ],
+        "Csxylic": "SCStellaronHunters/3024020"
+    },
+    "302402004": {
+        "_id": 302402004,
+        "Key": "Monster_W3_Sam_00_Config",
+        "Name": "「스텔라론 헌터」 샘",
+        "Desc": "스텔라론 헌터 멤버로, 무거운 장갑을 장착한 신비한 전사다. 그의 철갑은 화염을 내뿜어 전장을 불태우고 열화와 같은 공격을 퍼부을 수 있다",
+        "Stats": {
+            "HP": 25.0,
+            "ATK": 18.0,
             "DEF": 1.0,
             "SPD": 120.0,
             "Stance": 20.0
@@ -27097,6 +28072,52 @@ var _monster_2 = {
         ],
         "Csxylic": "SCFragmentumMonsters/8003020"
     },
+    "800302020": {
+        "_id": 800302020,
+        "Key": "Monster_XP_Elite01_00_Config",
+        "Name": "외우주의 화염",
+        "Desc": "이 세계에 속하지 않는 괴이한 생명. 스텔라론이 가져온 열계에서 성장해 세계의 기반으로부터 에너지를 흡수했다. 갑옷 겉면에는 별 내핵의 화염이 타오른다.<br>전투에서 외우주의 화염은 적을 쉽게 소각시킨다",
+        "Stats": {
+            "HP": 10.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 120.0,
+            "Stance": 10.0
+        },
+        "StatsExtra": {
+            "Stance": -3.0
+        },
+        "Weak": [
+            "Phys",
+            "Ice",
+            "Quantum"
+        ],
+        "RESBase": {
+            "Fire": 0.4,
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "DebuffRES": {
+            "Burn": 1.0
+        },
+        "Skills": [
+            800302001,
+            800302002,
+            800302003,
+            800302004
+        ],
+        "Rank": "Elite",
+        "Camp": 3,
+        "Icon": "mostericon/Monster_8003020.png",
+        "Figure": "monsterfigure/Monster_8003020.png",
+        "Status": [
+            280030202,
+            280030203
+        ],
+        "Csxylic": "SCFragmentumMonsters/8003020"
+    },
     "800303001": {
         "_id": 800303001,
         "Key": "Monster_XP_Elite02_00_Config",
@@ -27854,7 +28875,7 @@ var _monster_2 = {
         "Name": "수호자의 그림자(오류)",
         "Desc": "코드가 영향을 받아 오류가 난 홀로그램. 원본 레퍼런스는 스텔라론의 힘으로 만들어진, 열계를 끊임없이 확장하려는 의지를 행하는 허영.<br>지적 생명의 욕구가 열계에 투영되어 만들어진 생체 에너지는 모래 알갱이가 조개껍데기에 맺혀 형성된 진주와도 같다. 그 힘은 목적 없이 사방을 헤매다가 주인의 의지가 느껴지면 명령에 따라 움직인다",
         "Stats": {
-            "HP": 13.0,
+            "HP": 6.5,
             "ATK": 18.0,
             "DEF": 1.0,
             "SPD": 144.0,
@@ -28382,7 +29403,7 @@ var _monster_2 = {
         "Name": "잠식자의 그림자",
         "Desc": "스텔라론의 힘으로 만들어진 허영은 열계를 끊임없이 확장하려는 의지를 행하고 있다.<br>지적 생명의 욕구가 열계에 투영되어 만들어진 생체 에너지는 모래 알갱이가 조개껍데기에 맺혀 형성된 진주와도 같다. 하지만 그것을 이끄는 욕망은 오래전에 뒤틀리고 희미해졌다",
         "Stats": {
-            "HP": 20.0,
+            "HP": 6.0,
             "ATK": 18.0,
             "DEF": 1.0,
             "SPD": 172.0,
@@ -30590,6 +31611,40 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_8012010.png",
         "Csxylic": "SCAntimatterRegion/8012010"
     },
+    "801201030": {
+        "_id": 801201030,
+        "Key": "Monster_AML_Minion02_00_Config",
+        "Name": "허졸•약탈자",
+        "Desc": "아직 죽지 않은 전사는 「전쟁 용광로」의 재주조를 통해 「파멸」의 힘을 얻으며 반물질이 그들의 잔해를 보충하고 음의 입자가 몸에서 진동한다.<br>「반물질 군단」의 기본 작전 유닛은 「파멸」 의지의 실현이다. 군단은 파괴 본능에 따라 행동하며 강한 공격성을 가지고 있다",
+        "Stats": {
+            "HP": 1.0,
+            "ATK": 12.00006,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 2.0
+        },
+        "Weak": [
+            "Fire",
+            "Elec"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.1,
+        "Skills": [
+            801201001,
+            801201002
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 6,
+        "Icon": "mostericon/Monster_8012010.png",
+        "Figure": "monsterfigure/Monster_8012010.png",
+        "Csxylic": "SCAntimatterRegion/8012010"
+    },
     "801202001": {
         "_id": 801202001,
         "Key": "Monster_AML_Minion03_00_Config",
@@ -31194,6 +32249,42 @@ var _monster_2 = {
             280120201
         ]
     },
+    "801202104": {
+        "_id": 801202104,
+        "Key": "Monster_AML_Minion03_00_Config",
+        "Name": "허졸•변조자",
+        "Desc": "인멸 효과를 성공적으로 이겨낸 「허졸」의 정반입자는 괴이한 형태로 단기 균형에 도달했으며 「약탈자」보다 더 특별한 힘을 가졌다.<br>「반물질 군단」의 기본 작전 유닛은 지능을 가지고 있으며 작은 범위 내에서 「약탈자」의 행동을 제어할 수 있다",
+        "Stats": {
+            "HP": 4.0,
+            "ATK": 9.0,
+            "DEF": 1.0,
+            "SPD": 120.0,
+            "Stance": 2.0
+        },
+        "Weak": [
+            "Fire",
+            "Ice"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.1,
+        "Skills": [
+            801202101,
+            801202102
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_8012020.png",
+        "Figure": "monsterfigure/Monster_8012020.png",
+        "Status": [
+            280120201
+        ]
+    },
     "801203001": {
         "_id": 801203001,
         "Key": "Monster_AML_Minion04_00_Config",
@@ -31480,6 +32571,44 @@ var _monster_2 = {
         },
         "StatsExtra": {
             "SPD": 10.0
+        },
+        "Weak": [
+            "Fire",
+            "Ice",
+            "Quantum"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.1,
+        "Skills": [
+            801203001,
+            801203002
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 6,
+        "Icon": "mostericon/Monster_8012030.png",
+        "Figure": "monsterfigure/Monster_8012030.png",
+        "Status": [
+            280120301,
+            280120302
+        ],
+        "Csxylic": "SCAntimatterRegion/8012030"
+    },
+    "801203009": {
+        "_id": 801203009,
+        "Key": "Monster_AML_Minion04_00_Config",
+        "Name": "허졸•말살자",
+        "Desc": "사후에 열계에 침식된 몸통의 잔해. 그 생명의 징후는 바뀌었지만, 여전히 말소 지령을 수행하고 있다.<br>허졸•말살자는 공격 중에 추가적인 피해를 입힐 수 있도록 명중한 적에게 표식을 붙인다",
+        "Stats": {
+            "HP": 2.0,
+            "ATK": 12.00006,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 3.0
         },
         "Weak": [
             "Fire",
@@ -32294,6 +33423,47 @@ var _monster_2 = {
             "Ice": 0.2,
             "Wind": 0.2,
             "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "Skills": [
+            801301001,
+            801301002,
+            801301003,
+            801301004,
+            801301005
+        ],
+        "Rank": "Elite",
+        "Camp": 6,
+        "Icon": "mostericon/Monster_8013010.png",
+        "Figure": "monsterfigure/Monster_8013010.png",
+        "Status": [
+            30020027,
+            280130101
+        ],
+        "Csxylic": "SCAntimatterRegion/8013010"
+    },
+    "801301022": {
+        "_id": 801301022,
+        "Key": "Monster_AML_Elite01_00_Config",
+        "Name": "허졸•유린자",
+        "Desc": "「반물질 군단」은 「전쟁 용광로」를 사용해 전사와 고대 괴수의 파편을 융합하여 재주조한 산물이다.<br>상대적으로 수는 적지만 전사의 지능과 고대 괴수의 힘과 기동성을 겸비하였으며 울부짖음으로 대량의 허졸을 소환할 수 있다",
+        "Stats": {
+            "HP": 5.5,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 10.0
+        },
+        "Weak": [
+            "Phys",
+            "Wind",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Fire": 0.2,
+            "Ice": 0.2,
+            "Elec": 0.2,
+            "Quantum": 0.2
         },
         "StatusRESBase": 0.2,
         "Skills": [
@@ -33208,7 +34378,7 @@ var _monster_2 = {
         "Name": "베테랑 직원•팀장",
         "Desc": "「스타피스 컴퍼니」의 베테랑 직원. 직급은 최소 프로젝트 팀의 팀장이다. 탑승하고 있는 기갑은 공공 재산이므로 망가지면 자비로 배상해야 한다. 월급은 그럭저럭 괜찮아서 컴퍼니 산하 기업 함선에서 1.5룸 정도의 방을 임차할 수 있다",
         "Stats": {
-            "HP": 16.0,
+            "HP": 8.0,
             "ATK": 18.0,
             "DEF": 1.0,
             "SPD": 120.0,

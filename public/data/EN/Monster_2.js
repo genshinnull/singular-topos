@@ -1602,6 +1602,43 @@ var _monster_2 = {
         ],
         "Csxylic": "SCJarilo-VI/1002030"
     },
+    "100203020": {
+        "_id": 100203020,
+        "Key": "Monster_W1_Soldier04_00_Config",
+        "Name": "Silvermane Cannoneer",
+        "Desc": "A cannoneer of the Silvermane Guards who wields a portable hand cannon into battle.<br>During combat, Silvermane Cannoneers will launch brutal chain attacks with their allies.",
+        "Stats": {
+            "HP": 4.0,
+            "ATK": 12.00006,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 3.0
+        },
+        "Weak": [
+            "Phys",
+            "Fire",
+            "Ice"
+        ],
+        "RESBase": {
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.1,
+        "Skills": [
+            100203001,
+            100203002
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 1,
+        "Icon": "mostericon/Monster_1002030.png",
+        "Figure": "monsterfigure/Monster_1002030.png",
+        "Status": [
+            210020301,
+            210020302
+        ],
+        "Csxylic": "SCJarilo-VI/1002030"
+    },
     "100204001": {
         "_id": 100204001,
         "Key": "Monster_W1_Soldier01_00_Config",
@@ -2456,13 +2493,49 @@ var _monster_2 = {
         },
         "Weak": [
             "Phys",
-            "Quantum"
+            "Fire"
         ],
         "RESBase": {
-            "Fire": 0.2,
             "Ice": 0.2,
             "Elec": 0.2,
             "Wind": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.1,
+        "Skills": [
+            100204001
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 1,
+        "Icon": "mostericon/Monster_1001010.png",
+        "Figure": "monsterfigure/Monster_1002040.png",
+        "Status": [
+            210010101
+        ],
+        "Csxylic": "SCJarilo-VI/1002040"
+    },
+    "100204027": {
+        "_id": 100204027,
+        "Key": "Monster_W1_Soldier01_00_Config",
+        "Name": "Silvermane Soldier",
+        "Desc": "A member of Belobog's Silvermane Guards, tasked with leading the charge into enemy lines.<br>Silvermane Soldiers' attacks will reduce their enemies' defense during combat.",
+        "Stats": {
+            "HP": 2.0,
+            "ATK": 12.00006,
+            "DEF": 1.0,
+            "SPD": 83.0,
+            "Stance": 2.0
+        },
+        "Weak": [
+            "Phys",
+            "Fire"
+        ],
+        "RESBase": {
+            "Ice": 0.2,
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2,
             "Imaginary": 0.2
         },
         "StatusRESBase": 0.1,
@@ -3257,6 +3330,78 @@ var _monster_2 = {
         ],
         "RESBase": {
             "Fire": 0.2,
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.1,
+        "Skills": [
+            100205001
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 1,
+        "Icon": "mostericon/Monster_1001020.png",
+        "Figure": "monsterfigure/Monster_1002050.png",
+        "Status": [
+            30020005
+        ],
+        "Csxylic": "SCJarilo-VI/1002050"
+    },
+    "100205023": {
+        "_id": 100205023,
+        "Key": "Monster_W1_Soldier02_00_Config",
+        "Name": "Silvermane Gunner",
+        "Desc": "A gunner of Belobog's Silvermane Guards, tasked with sniping at enemies.<br>Silvermane Gunners' shots will inflict Bleed on their enemies during combat.",
+        "Stats": {
+            "HP": 1.1,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 2.0
+        },
+        "Weak": [
+            "Phys",
+            "Fire",
+            "Ice"
+        ],
+        "RESBase": {
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.1,
+        "Skills": [
+            100205001
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 1,
+        "Icon": "mostericon/Monster_1001020.png",
+        "Figure": "monsterfigure/Monster_1002050.png",
+        "Status": [
+            30020005
+        ],
+        "Csxylic": "SCJarilo-VI/1002050"
+    },
+    "100205024": {
+        "_id": 100205024,
+        "Key": "Monster_W1_Soldier02_00_Config",
+        "Name": "Silvermane Gunner",
+        "Desc": "A gunner of Belobog's Silvermane Guards, tasked with sniping at enemies.<br>Silvermane Gunners' shots will inflict Bleed on their enemies during combat.",
+        "Stats": {
+            "HP": 1.0,
+            "ATK": 12.00006,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 2.0
+        },
+        "Weak": [
+            "Phys",
+            "Fire",
+            "Ice"
+        ],
+        "RESBase": {
             "Elec": 0.2,
             "Wind": 0.2,
             "Quantum": 0.2,
@@ -4218,6 +4363,48 @@ var _monster_2 = {
         ],
         "Csxylic": "SCJarilo-VI/1003010"
     },
+    "100301024": {
+        "_id": 100301024,
+        "Key": "Monster_W1_Soldier03_00_Config",
+        "Name": "Silvermane Lieutenant",
+        "Desc": "The leader of a squad of Belobog's Silvermane Guards.<br>Silvermane Lieutenants can raise a giant shield during combat and Enhance themselves. Attacking a Silvermane Lieutenant with their shield raised will immediately result in a fierce Counter.",
+        "Stats": {
+            "HP": 10.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 120.0,
+            "Stance": 8.0
+        },
+        "StatsExtra": {
+            "Stance": -1.0
+        },
+        "Weak": [
+            "Phys",
+            "Fire",
+            "Ice"
+        ],
+        "RESBase": {
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "Skills": [
+            100301001,
+            100301002,
+            100301003,
+            100301004
+        ],
+        "Rank": "Elite",
+        "Camp": 1,
+        "Icon": "mostericon/Monster_1003010.png",
+        "Figure": "monsterfigure/Monster_1003010.png",
+        "Status": [
+            210030102
+        ],
+        "Csxylic": "SCJarilo-VI/1003010"
+    },
     "100301101": {
         "_id": 100301101,
         "Key": "Monster_W1_Soldier03_00_Config_A",
@@ -5079,8 +5266,8 @@ var _monster_2 = {
     "100402701": {
         "_id": 100402701,
         "Key": "Monster_W1_Gepard_01_Config",
-        "Name": "",
-        "Desc": "",
+        "Name": "Gepard",
+        "Desc": "Captain of the Silvermane Guards.<br>Gepard can command his soldiers to focus their attacks, and provide each of them with a barrier that blocks one attack.",
         "Stats": {
             "HP": 11.0,
             "ATK": 18.0,
@@ -5090,7 +5277,7 @@ var _monster_2 = {
         },
         "StatsExtra": {
             "SPD": 120.0,
-            "Stance": 40.0
+            "Stance": 14.0
         },
         "Weak": [
             "Phys",
@@ -5126,8 +5313,8 @@ var _monster_2 = {
     "100402702": {
         "_id": 100402702,
         "Key": "Monster_W1_Gepard_01_Config",
-        "Name": "",
-        "Desc": "",
+        "Name": "Gepard",
+        "Desc": "Captain of the Silvermane Guards.<br>Gepard can command his soldiers to focus their attacks, and provide each of them with a barrier that blocks one attack.",
         "Stats": {
             "HP": 75.0,
             "ATK": 18.0,
@@ -5137,7 +5324,7 @@ var _monster_2 = {
         },
         "StatsExtra": {
             "SPD": 120.0,
-            "Stance": 40.0
+            "Stance": 14.0
         },
         "Weak": [
             "Phys",
@@ -5393,6 +5580,44 @@ var _monster_2 = {
         },
         "StatsExtra": {
             "Stance": 3.0
+        },
+        "Weak": [
+            "Phys",
+            "Fire",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Ice": 0.2,
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "DebuffRES": {
+            "CTRL": 1.0
+        },
+        "Skills": [
+            100403101,
+            100403102,
+            100403104
+        ],
+        "Rank": "LittleBoss",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_1004030.png",
+        "Figure": "monsterfigure/Monster_1004030.png",
+        "IsComplete": 1
+    },
+    "100403102": {
+        "_id": 100403102,
+        "Key": "Monster_W1_Bronya_00_Config_RL",
+        "Name": "Bronya (Complete)",
+        "Desc": "A complete projection produced by compromised codes. The original reference entity is Belobog's Guardian successor and commander of the Silvermane Guards.<br>Bronya (complete) can use various tactics to attack her enemies, and greatly enhance the battle prowess of all allies.",
+        "Stats": {
+            "HP": 12.0,
+            "ATK": 12.00006,
+            "DEF": 1.0,
+            "SPD": 143.0,
+            "Stance": 7.0
         },
         "Weak": [
             "Phys",
@@ -5997,6 +6222,74 @@ var _monster_2 = {
             "Fire": 0.2,
             "Ice": 0.2,
             "Wind": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.1,
+        "Skills": [
+            101201001,
+            101201002
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 1,
+        "Icon": "mostericon/Monster_1012010.png",
+        "Figure": "monsterfigure/Monster_1012010.png",
+        "Csxylic": "SCJarilo-VI/1012010"
+    },
+    "101201018": {
+        "_id": 101201018,
+        "Key": "Monster_W1_Mecha02_00_Config",
+        "Name": "Automaton Hound",
+        "Desc": "An automaton pieced together with Old World technology. It looks like a transportation vehicle whose purpose has long been forgotten.<br>In combat, Automaton Hounds can provide support and restore HP to its allies.",
+        "Stats": {
+            "HP": 1.0,
+            "ATK": 12.00006,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 2.0
+        },
+        "Weak": [
+            "Phys",
+            "Elec"
+        ],
+        "RESBase": {
+            "Fire": 0.2,
+            "Ice": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.1,
+        "Skills": [
+            101201001,
+            101201002
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 1,
+        "Icon": "mostericon/Monster_1012010.png",
+        "Figure": "monsterfigure/Monster_1012010.png",
+        "Csxylic": "SCJarilo-VI/1012010"
+    },
+    "101201019": {
+        "_id": 101201019,
+        "Key": "Monster_W1_Mecha02_00_Config",
+        "Name": "Automaton Hound",
+        "Desc": "An automaton pieced together with Old World technology. It looks like a transportation vehicle whose purpose has long been forgotten.<br>In combat, Automaton Hounds can provide support and restore HP to its allies.",
+        "Stats": {
+            "HP": 4.0,
+            "ATK": 12.00006,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 2.0
+        },
+        "Weak": [
+            "Phys",
+            "Elec"
+        ],
+        "RESBase": {
+            "Fire": 0.2,
+            "Ice": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2,
             "Imaginary": 0.2
         },
         "StatusRESBase": 0.1,
@@ -7051,6 +7344,42 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_1012030.png",
         "Csxylic": "SCJarilo-VI/1012030"
     },
+    "101203017": {
+        "_id": 101203017,
+        "Key": "Monster_W1_Mecha01_01_Config",
+        "Name": "Automaton Beetle",
+        "Desc": "An automaton pieced together with Old World technology. A signal light is placed on its legs, and the unit may have been used for mining or construction operations.<br>In combat, Automaton Beetles can create forcefields to shield themselves.",
+        "Stats": {
+            "HP": 2.0,
+            "ATK": 12.00006,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 2.0
+        },
+        "StatsExtra": {
+            "SPD": -25.0
+        },
+        "Weak": [
+            "Elec",
+            "Wind",
+            "Phys"
+        ],
+        "RESBase": {
+            "Fire": 0.2,
+            "Ice": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.1,
+        "Skills": [
+            101203001
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 1,
+        "Icon": "mostericon/Monster_1012030.png",
+        "Figure": "monsterfigure/Monster_1012030.png",
+        "Csxylic": "SCJarilo-VI/1012030"
+    },
     "101301001": {
         "_id": 101301001,
         "Key": "Monster_W1_Mecha03_00_Config",
@@ -8031,6 +8360,46 @@ var _monster_2 = {
         "Desc": "An automaton pieced together with Old World technology. It has been reinforced with durable armor, so it can charge forward and protect the Silvermane Guards.<br>In combat, Automaton Grizzlys will summon Automaton Spiders and unleash a powerful charged attack.",
         "Stats": {
             "HP": 12.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 120.0,
+            "Stance": 14.0
+        },
+        "Weak": [
+            "Fire",
+            "Wind",
+            "Elec"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "Skills": [
+            101301001,
+            101301002,
+            101301003,
+            101301004,
+            101301009
+        ],
+        "Rank": "Elite",
+        "Camp": 1,
+        "Icon": "mostericon/Monster_1013010.png",
+        "Figure": "monsterfigure/Monster_1013010.png",
+        "Status": [
+            30020010
+        ],
+        "Csxylic": "SCJarilo-VI/1013010"
+    },
+    "101301025": {
+        "_id": 101301025,
+        "Key": "Monster_W1_Mecha03_00_Config",
+        "Name": "Automaton Grizzly",
+        "Desc": "An automaton pieced together with Old World technology. It has been reinforced with durable armor, so it can charge forward and protect the Silvermane Guards.<br>In combat, Automaton Grizzlys will summon Automaton Spiders and unleash a powerful charged attack.",
+        "Stats": {
+            "HP": 6.5,
             "ATK": 18.0,
             "DEF": 1.0,
             "SPD": 120.0,
@@ -12053,6 +12422,51 @@ var _monster_2 = {
         ],
         "Csxylic": "SCFragmentumMonsters/1023010"
     },
+    "102301018": {
+        "_id": 102301018,
+        "Key": "Monster_W1_Mecha04_01_Config",
+        "Name": "Searing Prowler",
+        "Desc": "A machine unit prowling in the Fragmentum. Undoubtedly, this monstrosity is not a human creation, but one that was born out of the perversion of the Fragmentum.<br>Searing Prowler's attacks will deal extra damage against enemies afflicted with Burn.",
+        "Stats": {
+            "HP": 5.5,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 10.0
+        },
+        "Weak": [
+            "Ice",
+            "Elec",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Fire": 0.4,
+            "Wind": 0.2,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "DebuffRES": {
+            "Burn": 1.0
+        },
+        "Skills": [
+            102301001,
+            102301002,
+            102301003,
+            102301004,
+            102301005
+        ],
+        "Rank": "Elite",
+        "Camp": 3,
+        "Icon": "mostericon/Monster_1023010.png",
+        "Figure": "monsterfigure/Monster_1023010.png",
+        "Status": [
+            30020002,
+            210230101,
+            210230102
+        ],
+        "Csxylic": "SCFragmentumMonsters/1023010"
+    },
     "102302001": {
         "_id": 102302001,
         "Key": "Monster_W1_Mecha03_01_Config",
@@ -12554,6 +12968,78 @@ var _monster_2 = {
         ],
         "Csxylic": "SCTheXianzhouLuofu/2002010"
     },
+    "200201007": {
+        "_id": 200201007,
+        "Key": "Monster_W2_Knight01_00_Config",
+        "Name": "Cloud Knights Patroller",
+        "Desc": "Member of the ground patrol division of the Xianzhou Luofu Cloud Knights. Wearing a light set of silver armor and with a Devastator Glaive in hand, they are in charge of maintaining order in every delve.",
+        "Stats": {
+            "HP": 1.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 120.0,
+            "Stance": 2.0
+        },
+        "Weak": [
+            "Fire",
+            "Wind",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Elec": 0.2,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.1,
+        "Skills": [
+            200201001
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 2,
+        "Icon": "mostericon/Monster_2002010.png",
+        "Figure": "monsterfigure/Monster_2002010.png",
+        "Status": [
+            30010041
+        ],
+        "Csxylic": "SCTheXianzhouLuofu/2002010"
+    },
+    "200201008": {
+        "_id": 200201008,
+        "Key": "Monster_W2_Knight01_00_Config",
+        "Name": "Cloud Knights Patroller",
+        "Desc": "Member of the ground patrol division of the Xianzhou Luofu Cloud Knights. Wearing a light set of silver armor and with a Devastator Glaive in hand, they are in charge of maintaining order in every delve.",
+        "Stats": {
+            "HP": 4.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 120.0,
+            "Stance": 2.0
+        },
+        "Weak": [
+            "Fire",
+            "Wind",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Elec": 0.2,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.1,
+        "Skills": [
+            200201001
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 2,
+        "Icon": "mostericon/Monster_2002010.png",
+        "Figure": "monsterfigure/Monster_2002010.png",
+        "Status": [
+            30010041
+        ],
+        "Csxylic": "SCTheXianzhouLuofu/2002010"
+    },
     "200202001": {
         "_id": 200202001,
         "Key": "Monster_W2_Yanqing_01_Config",
@@ -12922,6 +13408,38 @@ var _monster_2 = {
             220020302
         ],
         "Csxylic": "SCTheXianzhouLuofu/2002030"
+    },
+    "200203103": {
+        "_id": 200203103,
+        "Key": "Monster_W2_Valkyrie01_00_Config",
+        "Name": "Wraith Warden",
+        "Desc": "A somber warrior that accompanies the Judges of the Ten-Lords Commission to execute missions.<br>Adorned with the black and white mask that symbolizes the netherworld envoy, they wield a guillotine blade, their strikes echoing the weighty and unyielding duty of the Ten-Lords Commission.",
+        "Stats": {
+            "HP": 2.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 120.0,
+            "Stance": 2.0
+        },
+        "Weak": [
+            "Phys",
+            "Ice",
+            "Wind"
+        ],
+        "RESBase": {
+            "Fire": 0.2,
+            "Elec": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.1,
+        "Skills": [
+            200203101
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_2002030.png",
+        "Figure": "monsterfigure/Monster_2002030.png"
     },
     "200203201": {
         "_id": 200203201,
@@ -13707,8 +14225,8 @@ var _monster_2 = {
     "200402401": {
         "_id": 200402401,
         "Key": "Monster_W2_Yanqing_03_Config",
-        "Name": "",
-        "Desc": "",
+        "Name": "Cloud Knight Lieutenant: Yanqing",
+        "Desc": "General Jing Yuan's retainer. A gifted swordsman who hasn't even come of age.",
         "Stats": {
             "HP": 75.0,
             "ATK": 18.0,
@@ -14535,8 +15053,8 @@ var _monster_2 = {
         "Name": "Aurumaton Gatekeeper",
         "Desc": "Garrison aurumaton created with ancient ingenium technology.<br>Countless years ago, the aurumatons set sail with the Xianzhou to seek divine recipes of immortality, and were tasked to oversee humanity and to aid humankind during warfare. However, after countless rebellions, they were finally overpowered by the Xianzhou natives.<br>Now, all aurumatons are strictly controlled with talismans, and are employed to guard important places.",
         "Stats": {
-            "HP": 10.0,
-            "ATK": 13.84614,
+            "HP": 5.0,
+            "ATK": 18.0,
             "DEF": 1.0,
             "SPD": 100.0,
             "Stance": 10.0
@@ -14568,6 +15086,47 @@ var _monster_2 = {
             220130102
         ],
         "Csxylic": "SCTheXianzhouLuofu/2013010"
+    },
+    "201301101": {
+        "_id": 201301101,
+        "Key": "Monster_W2_Mecha03_00_Config_RLElite",
+        "Name": "Aurumaton Gatekeeper (Bug)",
+        "Desc": "A false projection produced by compromised codes. The original referent entity is the garrison aurumatons created with ancient ingenium technology.<br>Countless years ago, the aurumatons set sail with the Xianzhou to seek divine recipes of immortality, and were tasked to oversee humanity and to aid humankind during warfare. However, after countless rebellions, they were finally overpowered by the Xianzhou natives.<br>Now, all aurumatons are strictly controlled with talismans, and are employed to guard important places.",
+        "Stats": {
+            "HP": 7.5,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 120.0,
+            "Stance": 10.0
+        },
+        "Weak": [
+            "Elec",
+            "Wind",
+            "Quantum"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Fire": 0.2,
+            "Ice": 0.2,
+            "Imaginary": 0.4
+        },
+        "StatusRESBase": 0.2,
+        "Skills": [
+            201301101,
+            201301102,
+            201301104
+        ],
+        "Rank": "Elite",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_2013010.png",
+        "Figure": "monsterfigure/Monster_2013010.png",
+        "Status": [
+            30010017,
+            30020013,
+            220130111,
+            220130112
+        ],
+        "IsBug": 1
     },
     "201302001": {
         "_id": 201302001,
@@ -14791,6 +15350,47 @@ var _monster_2 = {
         },
         "StatsExtra": {
             "Stance": 4.0
+        },
+        "Weak": [
+            "Phys",
+            "Elec",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Fire": 0.2,
+            "Ice": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "Skills": [
+            201302001,
+            201302002,
+            201302003,
+            201302004,
+            201302005
+        ],
+        "Rank": "Elite",
+        "Camp": 2,
+        "Icon": "mostericon/Monster_2013020.png",
+        "Figure": "monsterfigure/Monster_2013020.png",
+        "Status": [
+            220020301,
+            220020302
+        ],
+        "Csxylic": "SCTheXianzhouLuofu/2013020"
+    },
+    "201302009": {
+        "_id": 201302009,
+        "Key": "Monster_W2_Valkyrie02_00_Config",
+        "Name": "Aurumaton Spectral Envoy",
+        "Desc": "A law-enforcing aurumaton engraved with the Ten-Lords Martial Scriptures and taking orders from the Ten-Lords Commission.<br>Living beings are susceptible to the corporeal and mental existence of the self, but gold and metal will never be swayed and will unwaveringly follow the Ten-Lords' edicts.<br>These aurumaton law enforcers use their strength to subdue evils that have strayed from the natural order of life, and bring them to the Netherworld to meet their sentence. Its authority is sometimes even greater than that of a judge.",
+        "Stats": {
+            "HP": 6.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 120.0,
+            "Stance": 10.0
         },
         "Weak": [
             "Phys",
@@ -15608,6 +16208,45 @@ var _monster_2 = {
         ],
         "Csxylic": "SCTheXianzhouLuofu/2022020"
     },
+    "202202010": {
+        "_id": 202202010,
+        "Key": "Monster_W2_Abomi02_00_Config",
+        "Name": "Disciples of Sanctus Medicus: Internal Alchemist",
+        "Desc": "A member of the Disciples of Sanctus Medicus, the secret sect that hid within the Xianzhou Luofu. <br>With medicine, purify the heart. With elixir, transform one's body. They long to revive the ancient mysteries of Abundance, hoping to spur Xianzhou natives towards their next stage of evolution.",
+        "Stats": {
+            "HP": 1.0,
+            "ATK": 12.00006,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 2.0
+        },
+        "Weak": [
+            "Phys",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Fire": 0.2,
+            "Ice": 0.2,
+            "Elec": 0.4,
+            "Wind": 0.2,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.1,
+        "Skills": [
+            202202001,
+            202202002,
+            202202003
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 2,
+        "Icon": "mostericon/Monster_2022020.png",
+        "Figure": "monsterfigure/Monster_2022020.png",
+        "Status": [
+            220220203,
+            220220204
+        ],
+        "Csxylic": "SCTheXianzhouLuofu/2022020"
+    },
     "202204001": {
         "_id": 202204001,
         "Key": "Monster_W2_Beast01_00_Config",
@@ -15892,6 +16531,43 @@ var _monster_2 = {
         ],
         "Csxylic": "SCTheXianzhouLuofu/2022050"
     },
+    "202205005": {
+        "_id": 202205005,
+        "Key": "Monster_W2_Beast01_01_Config",
+        "Name": "Abundance Sprite: Wooden Lupus",
+        "Desc": "A wolf surrounded with haze, its movement is elusive and unexpected.<br>When the Ambrosial Arbor still stood, the Xianzhou people bred many fantastic creatures with esoteric techniques. Wooden Lupuses were one of the war beasts that walked alongside the army.",
+        "Stats": {
+            "HP": 2.0,
+            "ATK": 12.00006,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 3.0
+        },
+        "Weak": [
+            "Fire",
+            "Wind",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Elec": 0.2,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.1,
+        "Skills": [
+            202205001,
+            202205002
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 2,
+        "Icon": "mostericon/Monster_2022050.png",
+        "Figure": "monsterfigure/Monster_2022050.png",
+        "Status": [
+            30020004
+        ],
+        "Csxylic": "SCTheXianzhouLuofu/2022050"
+    },
     "202206001": {
         "_id": 202206001,
         "Key": "Monster_W2_Abomi03_00_Config",
@@ -16078,6 +16754,39 @@ var _monster_2 = {
             "Ice": 0.2,
             "Elec": 0.2,
             "Wind": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.1,
+        "Skills": [
+            202206001
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 2,
+        "Icon": "mostericon/Monster_2022060.png",
+        "Figure": "monsterfigure/Monster_2022060.png",
+        "Csxylic": "SCTheXianzhouLuofu/2022060"
+    },
+    "202206008": {
+        "_id": 202206008,
+        "Key": "Monster_W2_Abomi03_00_Config",
+        "Name": "Disciples of Sanctus Medicus: Ballistarius",
+        "Desc": "A member of the Disciples of Sanctus Medicus, the secret organization that had lain hidden in the Xianzhou Luofu.<br>They pursue cultivation using tools and merge with them. They long to revive the lost secrets of Abundance, hoping to spur Xianzhou natives toward their next stage of evolution.",
+        "Stats": {
+            "HP": 4.0,
+            "ATK": 12.00006,
+            "DEF": 1.0,
+            "SPD": 83.0,
+            "Stance": 3.0
+        },
+        "Weak": [
+            "Phys",
+            "Ice",
+            "Wind"
+        ],
+        "RESBase": {
+            "Fire": 0.2,
+            "Elec": 0.2,
+            "Quantum": 0.2,
             "Imaginary": 0.2
         },
         "StatusRESBase": 0.1,
@@ -16939,7 +17648,7 @@ var _monster_2 = {
         "Name": "Disciples of Sanctus Medicus: Shape Shifter",
         "Desc": "A cultivator who longs to revive the ancient mysteries of Abundance, and to guide the Xianzhou natives back on the liberating path of immortality.<br>Now, their wish has been fulfilled. Gifted by the power of the ancient miracle and using it as both weapon and armor, they managed to touch on the secret of immortality.",
         "Stats": {
-            "HP": 11.5,
+            "HP": 6.0,
             "ATK": 18.0,
             "DEF": 1.0,
             "SPD": 120.0,
@@ -18850,6 +19559,46 @@ var _monster_2 = {
         ],
         "Csxylic": "SCDreamjoltTroupe/3002010"
     },
+    "300201005": {
+        "_id": 300201005,
+        "Key": "Monster_W3_TV_00_Config",
+        "Name": "Dreamjolt Troupe's Mr. Domescreen",
+        "Desc": "Penacony's service machinery that got out of control due to the emotional interference in the Dreamscape.<br>Originally an entertainer in TV shows, it is still portraying its ever-changing roles after losing control and continues to bring surprises or scares to the audience.",
+        "Stats": {
+            "HP": 1.0,
+            "ATK": 12.00006,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 3.0
+        },
+        "Weak": [
+            "Ice",
+            "Elec",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Fire": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.1,
+        "Skills": [
+            300201001,
+            300201002,
+            300201003,
+            300201004
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 10,
+        "Icon": "mostericon/Monster_3002010.png",
+        "Figure": "monsterfigure/Monster_3002010.png",
+        "Status": [
+            230020101,
+            230020102
+        ],
+        "Csxylic": "SCDreamjoltTroupe/3002010"
+    },
     "300203001": {
         "_id": 300203001,
         "Key": "Monster_W2_Beast01_03_Config",
@@ -19081,6 +19830,44 @@ var _monster_2 = {
         ],
         "Csxylic": "SCDreamjoltTroupe/3002030"
     },
+    "300203009": {
+        "_id": 300203009,
+        "Key": "Monster_W2_Beast01_03_Config",
+        "Name": "Dreamjolt Troupe's Bubble Hound",
+        "Desc": "Penacony's service machinery that got out of control due to the emotional interference in the Dreamscape.<br>Originally a delivery robot of SoulGlad, it is still dispensing sweetness after losing control, inviting everyone to taste this delicacy.",
+        "Stats": {
+            "HP": 2.0,
+            "ATK": 12.00006,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 3.0
+        },
+        "Weak": [
+            "Phys",
+            "Elec",
+            "Wind"
+        ],
+        "RESBase": {
+            "Fire": 0.2,
+            "Ice": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.1,
+        "Skills": [
+            300203001,
+            300203002,
+            300203003
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 10,
+        "Icon": "mostericon/Monster_3002030.png",
+        "Figure": "monsterfigure/Monster_3002030.png",
+        "Status": [
+            230020301
+        ],
+        "Csxylic": "SCDreamjoltTroupe/3002030"
+    },
     "300204001": {
         "_id": 300204001,
         "Key": "Monster_W3_Clock_00_Config",
@@ -19089,6 +19876,40 @@ var _monster_2 = {
         "Stats": {
             "HP": 3.5,
             "ATK": 14.99994,
+            "DEF": 1.0,
+            "SPD": 80.0,
+            "Stance": 3.0
+        },
+        "Weak": [
+            "Elec",
+            "Quantum"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Fire": 0.2,
+            "Ice": 0.2,
+            "Wind": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.1,
+        "Skills": [
+            300204001,
+            300204002,
+            300204003
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 10,
+        "Icon": "mostericon/Monster_3002040.png",
+        "Figure": "monsterfigure/Monster_3002040.png"
+    },
+    "300204002": {
+        "_id": 300204002,
+        "Key": "Monster_W3_Clock_00_Config",
+        "Name": "Dreamjolt Troupe's Winder Goon",
+        "Desc": "Penacony's service machinery that got out of control due to the emotional interference in the Dreamscape.<br>Originally a waiter in The Reverie, it is still performing its duty of announcing the time after losing control, jolting dreamers awake in the most crude manner.",
+        "Stats": {
+            "HP": 4.0,
+            "ATK": 12.00006,
             "DEF": 1.0,
             "SPD": 80.0,
             "Stance": 3.0
@@ -19512,6 +20333,77 @@ var _monster_2 = {
         "Icon": "mostericon/Monster_3003030.png",
         "Figure": "monsterfigure/Monster_3003030.png"
     },
+    "300303101": {
+        "_id": 300303101,
+        "Key": "Monster_W3_Figure_02_Config",
+        "Name": "\"Past Confined and Caged\"",
+        "Desc": "An artist playing the role of the prisoner in the Sweet Dreams Troupe. It should be performing in the Charmony Festival, but it is now bound by Order and keeps performing scenes of the \"Past.\" The bygone days form endless chains that light calm flames within the cage, using the candlelight to attract the powerful ones who control the prison.",
+        "Stats": {
+            "HP": 55.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 90.0,
+            "Stance": 6.0
+        },
+        "Weak": [
+            "Fire",
+            "Elec",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "Skills": [
+            300303101,
+            300303102,
+            300303103,
+            300303104
+        ],
+        "Rank": "Elite",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_3003030.png",
+        "Figure": "monsterfigure/Monster_3003030.png"
+    },
+    "300304101": {
+        "_id": 300304101,
+        "Key": "Monster_W3_Figure_00_Config",
+        "Name": "\"Tomorrow in Harmonious Chords\"",
+        "Desc": "A musician responsible for playing the harmonious tune in the Sweet Dreams Troupe. It should be playing in the Charmony Festival, but it is now bound by Order and keeps performing scenes of the \"Future.\" Posterity is an eternal song where hope for happiness forms on the string and uses the instrument's music to call for the sovereign who composed the song.",
+        "Stats": {
+            "HP": 55.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 90.0,
+            "Stance": 8.0
+        },
+        "Weak": [
+            "Phys",
+            "Fire",
+            "Elec"
+        ],
+        "RESBase": {
+            "Ice": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "Skills": [
+            300304101,
+            300304102,
+            300304103,
+            300304104,
+            300304105
+        ],
+        "Rank": "Elite",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_3003040.png",
+        "Figure": "monsterfigure/Monster_3003040.png"
+    },
     "300305001": {
         "_id": 300305001,
         "Key": "Monster_W3_Figure_01_Config",
@@ -19547,6 +20439,41 @@ var _monster_2 = {
         ],
         "Rank": "Elite",
         "Camp": 10,
+        "Icon": "mostericon/Monster_3003050.png",
+        "Figure": "monsterfigure/Monster_3003050.png"
+    },
+    "300305101": {
+        "_id": 300305101,
+        "Key": "Monster_W3_Figure_01_Config",
+        "Name": "\"Present Inebriated in Revelry\"",
+        "Desc": "A waiter responsible for entertaining the guests in the Sweet Dreams Troupe. It should be serving in the Charmony Festival, but it is now bound by Order and keeps performing scenes of the \"Present.\" The contemporaneous is an all-night revelry where longing for joy swirls in goblets and the finest wine is offered to the master who set up the feast.",
+        "Stats": {
+            "HP": 55.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 110.0,
+            "Stance": 6.0
+        },
+        "Weak": [
+            "Phys",
+            "Fire",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Ice": 0.2,
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "Skills": [
+            300305101,
+            300305102,
+            300305104,
+            300305105
+        ],
+        "Rank": "Elite",
+        "Camp": 0,
         "Icon": "mostericon/Monster_3003050.png",
         "Figure": "monsterfigure/Monster_3003050.png"
     },
@@ -20563,6 +21490,54 @@ var _monster_2 = {
         "Stats": {
             "HP": 73.0,
             "ATK": 14.99994,
+            "DEF": 1.0,
+            "SPD": 120.0,
+            "Stance": 20.0
+        },
+        "Weak": [
+            "Elec",
+            "Quantum",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Fire": 0.2,
+            "Ice": 0.2,
+            "Wind": 0.2
+        },
+        "StatusRESBase": 0.3,
+        "DebuffRES": {
+            "CTRL": 0.5
+        },
+        "Skills": [
+            302402001,
+            302402002,
+            302402003,
+            302402004,
+            302402005,
+            302402006,
+            302402007
+        ],
+        "Rank": "LittleBoss",
+        "Camp": 5,
+        "Icon": "mostericon/Monster_3024020.png",
+        "Figure": "monsterfigure/Monster_3024020.png",
+        "Status": [
+            230240201,
+            230240202,
+            230240203,
+            230240204
+        ],
+        "Csxylic": "SCStellaronHunters/3024020"
+    },
+    "302402004": {
+        "_id": 302402004,
+        "Key": "Monster_W3_Sam_00_Config",
+        "Name": "Stellaron Hunter: Sam",
+        "Desc": "One of the Stellaron Hunters, a mysterious warrior donning formidable armor.<br>The mecha suit possesses the power to unleash fiery attacks, engulfing the battlefield in flames.",
+        "Stats": {
+            "HP": 25.0,
+            "ATK": 18.0,
             "DEF": 1.0,
             "SPD": 120.0,
             "Stance": 20.0
@@ -27097,6 +28072,52 @@ var _monster_2 = {
         ],
         "Csxylic": "SCFragmentumMonsters/8003020"
     },
+    "800302020": {
+        "_id": 800302020,
+        "Key": "Monster_XP_Elite01_00_Config",
+        "Name": "Blaze Out of Space",
+        "Desc": "A strange being that does not belong to this world. Nurtured in the Fragmentum created by the Stellaron, it parasitize upon this world's root structures to obtain energy. Its armor burns with the blazing flames in the core of stars.<br>In combat, the Blaze Out of Space will incinerate anything it touches.",
+        "Stats": {
+            "HP": 10.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 120.0,
+            "Stance": 10.0
+        },
+        "StatsExtra": {
+            "Stance": -3.0
+        },
+        "Weak": [
+            "Phys",
+            "Ice",
+            "Quantum"
+        ],
+        "RESBase": {
+            "Fire": 0.4,
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "DebuffRES": {
+            "Burn": 1.0
+        },
+        "Skills": [
+            800302001,
+            800302002,
+            800302003,
+            800302004
+        ],
+        "Rank": "Elite",
+        "Camp": 3,
+        "Icon": "mostericon/Monster_8003020.png",
+        "Figure": "monsterfigure/Monster_8003020.png",
+        "Status": [
+            280030202,
+            280030203
+        ],
+        "Csxylic": "SCFragmentumMonsters/8003020"
+    },
     "800303001": {
         "_id": 800303001,
         "Key": "Monster_XP_Elite02_00_Config",
@@ -27854,7 +28875,7 @@ var _monster_2 = {
         "Name": "Guardian Shadow (Bug)",
         "Desc": "A false projection produced by compromised codes. The original referent entity is a shadow manifested by the power of Stellaron, carrying out the Fragmentum's unceasing will to expand.<br>A physical manifestation of the desires of intelligent life in the Fragmentum, like a pearl created from a single grain of sand. This force wanders around aimlessly, acting only when executing the will of its master.",
         "Stats": {
-            "HP": 13.0,
+            "HP": 6.5,
             "ATK": 18.0,
             "DEF": 1.0,
             "SPD": 144.0,
@@ -28382,7 +29403,7 @@ var _monster_2 = {
         "Name": "Decaying Shadow",
         "Desc": "A shadow manifested by the power of a Stellaron, carrying out the Fragmentum's unceasing will to expand.<br>A living being of energy born from the projection of the desires of sentient lifeforms into the Fragmentum, akin to a pearl created from a single grain of sand. However, the desire that drove it has long since been twisted and distorted.",
         "Stats": {
-            "HP": 20.0,
+            "HP": 6.0,
             "ATK": 18.0,
             "DEF": 1.0,
             "SPD": 172.0,
@@ -30590,6 +31611,40 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_8012010.png",
         "Csxylic": "SCAntimatterRegion/8012010"
     },
+    "801201030": {
+        "_id": 801201030,
+        "Key": "Monster_AML_Minion02_00_Config",
+        "Name": "Voidranger: Reaver",
+        "Desc": "Warriors yet to perish were recast in the Warforge and gained Destruction's power. Antimatter completes their bodies and negative particles reverberate throughout their forms.<br>Violently aggressive, they embody the will of Destruction and are basic combat units of the Antimatter Legion, acting only according to their destructive instincts.",
+        "Stats": {
+            "HP": 1.0,
+            "ATK": 12.00006,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 2.0
+        },
+        "Weak": [
+            "Fire",
+            "Elec"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.1,
+        "Skills": [
+            801201001,
+            801201002
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 6,
+        "Icon": "mostericon/Monster_8012010.png",
+        "Figure": "monsterfigure/Monster_8012010.png",
+        "Csxylic": "SCAntimatterRegion/8012010"
+    },
     "801202001": {
         "_id": 801202001,
         "Key": "Monster_AML_Minion03_00_Config",
@@ -31194,6 +32249,42 @@ var _monster_2 = {
             280120201
         ]
     },
+    "801202104": {
+        "_id": 801202104,
+        "Key": "Monster_AML_Minion03_00_Config",
+        "Name": "Voidranger: Distorter",
+        "Desc": "A Voidranger that has successfully survived particle annihilation, the positive and negative particles in its body have temporarily achieved a strange balance, granting them more power than ordinary reavers.<br>Basic combat units of the Antimatter Legion. They possess some intelligence and are able to control reavers within a small surrounding area.",
+        "Stats": {
+            "HP": 4.0,
+            "ATK": 9.0,
+            "DEF": 1.0,
+            "SPD": 120.0,
+            "Stance": 2.0
+        },
+        "Weak": [
+            "Fire",
+            "Ice"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.1,
+        "Skills": [
+            801202101,
+            801202102
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_8012020.png",
+        "Figure": "monsterfigure/Monster_8012020.png",
+        "Status": [
+            280120201
+        ]
+    },
     "801203001": {
         "_id": 801203001,
         "Key": "Monster_AML_Minion04_00_Config",
@@ -31480,6 +32571,44 @@ var _monster_2 = {
         },
         "StatsExtra": {
             "SPD": 10.0
+        },
+        "Weak": [
+            "Fire",
+            "Ice",
+            "Quantum"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.1,
+        "Skills": [
+            801203001,
+            801203002
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 6,
+        "Icon": "mostericon/Monster_8012030.png",
+        "Figure": "monsterfigure/Monster_8012030.png",
+        "Status": [
+            280120301,
+            280120302
+        ],
+        "Csxylic": "SCAntimatterRegion/8012030"
+    },
+    "801203009": {
+        "_id": 801203009,
+        "Key": "Monster_AML_Minion04_00_Config",
+        "Name": "Voidranger: Eliminator",
+        "Desc": "Bodies that continued to be corroded by the Fragmentum after death. While their vital signs have changed, they continue to carry out their orders to eliminate.<br>Voidranger: Eliminators will mark enemies they hit, causing them to take extra damage when attacked.",
+        "Stats": {
+            "HP": 2.0,
+            "ATK": 12.00006,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 3.0
         },
         "Weak": [
             "Fire",
@@ -32294,6 +33423,47 @@ var _monster_2 = {
             "Ice": 0.2,
             "Wind": 0.2,
             "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "Skills": [
+            801301001,
+            801301002,
+            801301003,
+            801301004,
+            801301005
+        ],
+        "Rank": "Elite",
+        "Camp": 6,
+        "Icon": "mostericon/Monster_8013010.png",
+        "Figure": "monsterfigure/Monster_8013010.png",
+        "Status": [
+            30020027,
+            280130101
+        ],
+        "Csxylic": "SCAntimatterRegion/8013010"
+    },
+    "801301022": {
+        "_id": 801301022,
+        "Key": "Monster_AML_Elite01_00_Config",
+        "Name": "Voidranger: Trampler",
+        "Desc": "A product of the Antimatter Legion utilizing the Warforge to recast and fuse remnants of fallen warriors and Leviathans.<br>Though relatively rare, they possess both the intelligence of a warrior and the power and mobility of a Leviathan. Its screech can summon a large number of Voidrangers.",
+        "Stats": {
+            "HP": 5.5,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 10.0
+        },
+        "Weak": [
+            "Phys",
+            "Wind",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Fire": 0.2,
+            "Ice": 0.2,
+            "Elec": 0.2,
+            "Quantum": 0.2
         },
         "StatusRESBase": 0.2,
         "Skills": [
@@ -33208,7 +34378,7 @@ var _monster_2 = {
         "Name": "Senior Staff: Team Leader",
         "Desc": "An Interastral Peace Corporation senior staff member with a minimal rank of project team leader. The mech they drive belongs to the IPC. If damaged, its repair fees have to be paid out-of-pocket. With a half-decent salary, they can at least afford to rent a one-bedroom apartment on one of the IPC's enterprise ships.",
         "Stats": {
-            "HP": 16.0,
+            "HP": 8.0,
             "ATK": 18.0,
             "DEF": 1.0,
             "SPD": 120.0,

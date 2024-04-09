@@ -9094,22 +9094,36 @@ var _monsterskill = {
         ],
         "S": "[ 7.5 ]"
     },
+    "302501013": {
+        "Key": "SkillP01",
+        "Name": "",
+        "Desc": "",
+        "P": "3",
+        "SP": 0,
+        "EE": [
+            23025014
+        ],
+        "S": "[ 0.3 , 0.6 , 9 , 0.5 ]"
+    },
     "302501014": {
         "Key": "SkillP02",
         "Name": "Talent 1",
         "Desc": "소환물이 받는 피해를 전부 페나코니 Boss가 받게 된다. 자신과 소환물의 약점이 격파되면 행동 게이지가 감소한다. 또한, 자신의 강인성이 1스택 소모될 때마다 아군에게 [실드 상태]를 부여한다",
-        "P": "1 2 3",
+        "P": "1 2",
         "SP": 0,
         "DMG": [
             4
         ],
         "DEFIgnore": 1,
+        "EE": [
+            23025014
+        ],
         "S": "[ 0.75 , 0.5 , 1 , 4 , 2 ]"
     },
     "302501101": {
         "Key": "Skill01",
         "Name": "Ability 1",
-        "Desc": "Deals minor Imaginary DMG to a single target.",
+        "Desc": "지정된 단일 아군에게 소량의 허수 속성 피해를 가한다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Imaginary",
@@ -9118,7 +9132,7 @@ var _monsterskill = {
     "302501102": {
         "Key": "Skill02",
         "Name": "Ability 2",
-        "Desc": "Deals Imaginary DMG to all targets.",
+        "Desc": "모든 아군에게 허수 속성 피해를 가한다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Imaginary",
@@ -9517,9 +9531,10 @@ var _monsterskill = {
         "P": "1",
         "SP": 10.0,
         "EE": [
+            23025011,
             23025011
         ],
-        "S": "[ 1.2 , 2 , 0.5 , 0.25 ]"
+        "S": "[ 1.2 , 2 , 0.5 , 0.35 ]"
     },
     "300304003": {
         "Key": "Skill03",
@@ -9545,9 +9560,10 @@ var _monsterskill = {
         "SP": 15.0,
         "Threat": true,
         "EE": [
+            23025011,
             23025011
         ],
-        "S": "[ 0.5 , 0.6 , 2 ]"
+        "S": "[ 0.5 , 0.5 , 2 ]"
     },
     "300305001": {
         "Key": "Skill01",
@@ -9560,7 +9576,7 @@ var _monsterskill = {
             23003051,
             23003052
         ],
-        "S": "[ 1 , 2 , 1.35 , 3 , 3 ]"
+        "S": "[ 1 , 2 , 1.2 , 3 , 3 ]"
     },
     "300305002": {
         "Key": "Skill02",
@@ -9573,7 +9589,7 @@ var _monsterskill = {
             23003051,
             23003052
         ],
-        "S": "[ 1 , 2 , 1.35 ]"
+        "S": "[ 1 , 2 , 1.2 ]"
     },
     "300305004": {
         "Key": "Skill04",
@@ -9586,7 +9602,7 @@ var _monsterskill = {
             23003051,
             23003052
         ],
-        "S": "[ 1 , 2 , 1.35 ]"
+        "S": "[ 1 , 2 , 1.2 ]"
     },
     "300305005": {
         "Key": "Skill05",
@@ -9619,14 +9635,14 @@ var _monsterskill = {
     "300202002": {
         "Key": "PassiveSkill02",
         "Name": "Dreamjolt Prizepool",
-        "Desc": "지정된 공격 유형의 치명적인 공격을 받을 시, 공격 유형에 따라 다른 효과가 발동된다",
+        "Desc": "",
         "P": "1",
         "SP": 0
     },
     "300202003": {
         "Key": "Skill01",
         "Name": "Lost the 50/50!",
-        "Desc": "일반 공격으로 인한 치명적인 공격을 받을 시, 아군의 전투 스킬 포인트을 회복시킨다",
+        "Desc": "일반 공격 또는 지속 피해로 인한 치명적인 공격을 받을 시, 아군의 전투 스킬 포인트를 회복시킨다",
         "P": "1",
         "SP": 0,
         "S": "[ 2 ]"
@@ -9641,8 +9657,8 @@ var _monsterskill = {
     },
     "300202005": {
         "Key": "Skill03",
-        "Name": "Here Come the Goods!",
-        "Desc": "필살기로 인한 치명적인 공격을 받을 시, 모든 아군의 에너지를 회복시킨다",
+        "Name": "Here's the Gold!",
+        "Desc": "필살기로 인한 치명적인 공격을 받을 시, 모든 아군의 에너지와 전투 스킬 포인트를 회복시킨다",
         "P": "1",
         "SP": 0,
         "S": "[ 2 , 20 ]"
@@ -9665,14 +9681,14 @@ var _monsterskill = {
     "301204001": {
         "Key": "Skill01",
         "Name": "Crowned in Mortal Name",
-        "Desc": "Possesses a single enemy target and applies the Deception's Crown state, dispels the target's control effect and restoring their Toughness.",
+        "Desc": "지정된 단일 적에게 빙의하고 [교만의 면류관] 상태를 부여한다. 제어 상태를 해제하고 해당 목표의 강인성을 회복한다",
         "P": "1",
         "SP": 0
     },
     "301204003": {
         "Key": "SkillP01",
         "Name": "The Authentic Plunges",
-        "Desc": "Enemies in the Deception's Crown state restore HP after being attacked but additionally gain Physical and Fire-Type Weaknesses, and take increased Break DMG. When this target is defeated or Weakness Broken, dispels the Deception's Crown state and defeats Insatiable Vanity.",
+        "Desc": "[교만의 면류관] 상태의 적은 피격되면 HP를 회복하지만 추가로 물리 속성과 화염 속성 약점을 획득하고, 받는 격파 피해가 증가한다. 해당 목표가 처치 또는 약점 격파될 시 [교만한 면류관] 상태를 해제하고 「영원히 채워지지 않는 허영」도 처치된다",
         "P": "1",
         "SP": 0,
         "S": "[ 0.35 , 1 ]"
@@ -10109,7 +10125,7 @@ var _monsterskill = {
         "P": "1",
         "SP": 10.0,
         "Elem": "Phys",
-        "S": "[ 3.6 , 0.3 ]"
+        "S": "[ 3.2 , 0 ]"
     },
     "300303102": {
         "Key": "Skill03",
@@ -10118,7 +10134,7 @@ var _monsterskill = {
         "P": "1",
         "SP": 10.0,
         "Elem": "Phys",
-        "S": "[ 3 , 0.3 ]"
+        "S": "[ 2.8 , 0 ]"
     },
     "300303103": {
         "Key": "Skill04",
@@ -10145,7 +10161,7 @@ var _monsterskill = {
         "P": "1",
         "SP": 5.0,
         "Elem": "Imaginary",
-        "S": "[ 3 ]"
+        "S": "[ 2.8 ]"
     },
     "300304102": {
         "Key": "Skill02",
@@ -10154,9 +10170,10 @@ var _monsterskill = {
         "P": "1",
         "SP": 10.0,
         "EE": [
+            23025011,
             23025011
         ],
-        "S": "[ 1.2 , 2 , 0.5 , 0.25 ]"
+        "S": "[ 1.2 , 2 , 0.5 , 0.35 ]"
     },
     "300304103": {
         "Key": "Skill03",
@@ -10165,7 +10182,7 @@ var _monsterskill = {
         "P": "1",
         "SP": 15.0,
         "Elem": "Imaginary",
-        "S": "[ 4 ]"
+        "S": "[ 3.6 ]"
     },
     "300304104": {
         "Key": "Skill04",
@@ -10182,9 +10199,10 @@ var _monsterskill = {
         "SP": 15.0,
         "Threat": true,
         "EE": [
+            23025011,
             23025011
         ],
-        "S": "[ 0.5 , 0.6 , 2 ]"
+        "S": "[ 0.5 , 0.5 , 2 ]"
     },
     "300305101": {
         "Key": "Skill01",
@@ -10197,7 +10215,7 @@ var _monsterskill = {
             23003051,
             23003052
         ],
-        "S": "[ 1 , 2 , 1.1 , 3 , 3 ]"
+        "S": "[ 1 , 2 , 0.9 , 3 , 3 ]"
     },
     "300305102": {
         "Key": "Skill02",
@@ -10210,7 +10228,7 @@ var _monsterskill = {
             23003051,
             23003052
         ],
-        "S": "[ 1 , 2 , 1.1 ]"
+        "S": "[ 1 , 2 , 0.9 ]"
     },
     "300305104": {
         "Key": "Skill04",
@@ -10223,7 +10241,7 @@ var _monsterskill = {
             23003051,
             23003052
         ],
-        "S": "[ 1 , 2 , 1.1 ]"
+        "S": "[ 1 , 2 , 0.9 ]"
     },
     "300305105": {
         "Key": "Skill05",
@@ -10238,7 +10256,7 @@ var _monsterskill = {
     "302501104": {
         "Key": "Skill04",
         "Name": "Ability 4",
-        "Desc": "Enters the Charge state. Uses \"Footloose\" in the next turn.",
+        "Desc": "차지 상태에 진입한다. 다음 턴에 [볼테지안도]를 발동한다",
         "P": "1",
         "SP": 0
     },
@@ -10257,6 +10275,9 @@ var _monsterskill = {
         "Desc": "The DMG dealt to the Echoes of Faded Dreams is taken by the Harmonious Choirinstead. When this unit and Echoes of Faded Dreams get Weakness Broken, additionally delays action. For every stack of this unit's Toughness that is broken, applies the Walk in Light state to friendly units.",
         "P": "1",
         "SP": 0,
+        "EE": [
+            23025014
+        ],
         "S": "[ 0.75 , 0.5 , 1 , 4 , 2 ]"
     },
     "300302001": {
@@ -10552,7 +10573,7 @@ var _monsterskill = {
     "302501201": {
         "Key": "Skill01",
         "Name": "Ability 1",
-        "Desc": "Deals minor Imaginary DMG to a single target.",
+        "Desc": "지정된 단일 아군에게 소량의 허수 속성 피해를 가한다",
         "P": "1 2",
         "SP": 10.0,
         "Elem": "Imaginary",
@@ -10564,7 +10585,7 @@ var _monsterskill = {
     "302501202": {
         "Key": "Skill02",
         "Name": "Ability 2",
-        "Desc": "Deals Imaginary DMG to all targets.",
+        "Desc": "모든 아군에게 허수 속성 피해를 가한다",
         "P": "1 2",
         "SP": 10.0,
         "Elem": "Imaginary",
@@ -10591,21 +10612,21 @@ var _monsterskill = {
     "302501204": {
         "Key": "Skill04",
         "Name": "Ability 4",
-        "Desc": "Enters the Charge state. Uses \"Footloose\" in the next turn.",
+        "Desc": "차지 상태에 진입한다. 다음 턴에 [볼테지안도]를 발동한다",
         "P": "1",
         "SP": 0
     },
     "302501205": {
         "Key": "Skill042",
         "Name": "Ability 8",
-        "Desc": "Enters the Charge state. Uses \"Stormfall\" in the next turn.",
+        "Desc": "차지 상태에 진입한다. 다음 턴에 [템페스토소]를 발동한다",
         "P": "2",
         "SP": 0
     },
     "302501206": {
         "Key": "Skill05",
         "Name": "Ability 5",
-        "Desc": "Makes all Echoes of Faded Dreams that can take action deal Imaginary DMG to a single target. After using an ability, restores Toughness for Echoes of Faded Dreams.",
+        "Desc": "Makes all summons that can take action deal Imaginary DMG to a single target. If there are no summons that can take action, then this ability would fail to launch. After using an ability, restores Toughness for summons.",
         "P": "1",
         "SP": 0,
         "Threat": true,
@@ -10617,7 +10638,7 @@ var _monsterskill = {
     "302501208": {
         "Key": "Skill06",
         "Name": "Ability 6",
-        "Desc": "Deals Imaginary DMG to all targets, and makes all Echoes of Faded Dreams that can take action deal Imaginary DMG to all targets. After using an ability, restores Toughness for Echoes of Faded Dreams.",
+        "Desc": "Deals Imaginary DMG to all targets, and makes all summons that can take action deal Imaginary DMG to all targets. After using an ability, restores Toughness for summons.",
         "P": "2",
         "SP": 15.0,
         "Elem": "Imaginary",
@@ -10631,7 +10652,7 @@ var _monsterskill = {
     "302501209": {
         "Key": "Skill07",
         "Name": "Ability 7",
-        "Desc": "Enters the Thus Does Radiance Bask State, gains a Shield, increases the DMG dealt, decreases the DMG taken, and makes Toughness immune to reduction.",
+        "Desc": "Enters the Buff State, gains a Shield, increases the DMG dealt, decreases the DMG taken, and makes Toughness immune to reduction.",
         "P": "2",
         "SP": 0,
         "S": "[ 0.125 , 0.3 , 0.75 ]"
@@ -10639,7 +10660,7 @@ var _monsterskill = {
     "302501211": {
         "Key": "Skill09",
         "Name": "Ability 9",
-        "Desc": "Enters the Charge state. After 7 turns, uses \"Primordial Promise.\"",
+        "Desc": "Enters the Charge state. After 7 turns, uses \"Ability 10\".",
         "P": "3",
         "SP": 0
     },
@@ -10655,18 +10676,32 @@ var _monsterskill = {
         "DMG": [
             10.4
         ],
-        "S": "[ 8 ]"
+        "S": "[ 7 ]"
+    },
+    "302501213": {
+        "Key": "SkillP01",
+        "Name": "Talent 2",
+        "Desc": "While the Penacony Boss is in the Charged state, it will immediately take action after every action taken by targets and becomes immune to action delay effects caused by targets. When it becomes Weakness Broken, its action is additionally delayed. Moreover, after one stack of its Toughness is Broken, it applies the Shield state to targets.",
+        "P": "3",
+        "SP": 0,
+        "EE": [
+            23025014
+        ],
+        "S": "[ 0.3 , 0.6 , 9 , 0.9 ]"
     },
     "302501214": {
         "Key": "SkillP02",
         "Name": "Talent 1",
-        "Desc": "The DMG dealt to the Echoes of Faded Dreams is taken by the Harmonious Choirinstead. When this unit and Echoes of Faded Dreams get Weakness Broken, additionally delays action. For every stack of this unit's Toughness that is broken, applies the Walk in Light state to friendly units.",
-        "P": "1 2 3",
+        "Desc": "The DMG dealt to the summons is taken by Penacony Boss instead. When this unit and the summons get Weakness Broken, additionally delays action. For every stack of this unit's Toughness that is broken, apply Shield state to friendly units.",
+        "P": "1 2",
         "SP": 0,
         "DMG": [
             4
         ],
         "DEFIgnore": 1,
+        "EE": [
+            23025014
+        ],
         "S": "[ 0.75 , 0.5 , 1 , 4 , 2 ]"
     },
     "300401002": {
@@ -10675,12 +10710,12 @@ var _monsterskill = {
         "Desc": "전투 진입 시, 아군 1명을 선택하여 [악장]으로 만든다. 매턴마다 재행동할 수 있으며, [악장]의 속도를 소폭 증가시킨다. 목표의 약점이 격파되면 행동 게이지가 감소하며, 「질서의 꼭두각시」 1기를 다시 선택하여 [악장]으로 만든다. 만약 이때 모든 「질서의 꼭두각시」가 약점 격파 상태일 시, 자신에게 피해를 가하고 추가로 모든 「질서의 꼭두각시」의 행동 게이지가 감소하며, 해당 목표가 받는 피해가 증가한다. 임의의 「질서의 꼭두각시」가 약점 격파 상태에서 회복될 시, [악장]으로 다시 선택된다",
         "P": "1",
         "SP": 0,
-        "S": "[ 1.75 , 0.15 , 0.15 , 1 , 0.6 ]"
+        "S": "[ 1.75 , 0.1 , 0.15 , 1 , 0.5 ]"
     },
     "300401004": {
         "Key": "Skill02",
         "Name": "Enact, Heed Thy Command",
-        "Desc": "행동 게이지에 [선계]가 추가된다. [선계]가 행동할 때마다 필드 위 모든 「질서의 꼭두각시」의 제어류 디버프 상태와 약점 격파 상태가 해제되고, 「축제에 취한 현재」가 즉시 행동하며, [오직 음률을 위해 춤을 바치리]를 발동한다. 약점이 격파된 「질서의 꼭두각시」가 1기 있을 때마다 [선계]의 행동 게이지가 소폭 감소한다",
+        "Desc": "행동 게이지에 [선계]가 추가된다. [선계]가 행동할 때마다 필드 위 모든 「질서의 꼭두각시」의 제어류 디버프 상태와 약점 격파 상태가 해제되고, [오직 음률을 위해 바치는 춤]을 발동한다. 약점이 격파된 「질서의 꼭두각시」가 1기 있을 때마다 [선계]의 행동 게이지가 소폭 감소한다",
         "P": "2",
         "SP": 0,
         "S": "[ 70 , 0.25 ]"
@@ -10698,15 +10733,6 @@ var _monsterskill = {
         "Desc": "이번 전투에서 「과거, 현재, 영원히 존재하는 연극」과 모든 「질서의 꼭두각시」는 HP가 공유된다",
         "P": "1 2",
         "SP": 0
-    },
-    "102302201": {
-        "Key": "Skill01",
-        "Name": "",
-        "Desc": "",
-        "P": "1",
-        "SP": 10.0,
-        "Elem": "Ice",
-        "S": "[ 0.5 ]"
     },
     "302402201": {
         "Key": "Skill01",
@@ -10771,7 +10797,7 @@ var _monsterskill = {
     },
     "300401005": {
         "Key": "Skill05",
-        "Name": "Dance for the Unity",
+        "Name": "Dance for Sole Codex",
         "Desc": "High chance of inflicting <u>Carousal of Wantonness</u> or <u>Carousal of Revelry</u> to all targets with a high chance of inflicting the Alien Dream state on all targets, dealing massive Physical DMG.",
         "P": "2",
         "SP": 0,
@@ -10779,13 +10805,14 @@ var _monsterskill = {
         "EE": [
             23025011,
             23003051,
-            23003052
+            23003052,
+            23025011
         ]
     },
     "200402401": {
         "Key": "Skill01",
-        "Name": "",
-        "Desc": "",
+        "Name": "Rapturous Wind",
+        "Desc": "Deals Ice DMG to a single target. Yanqing and all Flying Swords gain 1 stack of Chilling Light and slightly increase DMG dealt.",
         "P": "1 2",
         "SP": 10.0,
         "Elem": "Ice",
@@ -10794,7 +10821,7 @@ var _monsterskill = {
     "200402402": {
         "Key": "Skill02",
         "Name": "Swallow Return",
-        "Desc": "",
+        "Desc": "Summons 4 Flying Swords and gains the Sword Formation effect to increase this unit's SPD, and applies Formation Core to the Flying Swords. During this unit's third phase, additionally grant Ordeal to a certain number of Flying Swords.",
         "P": "2",
         "SP": 10.0,
         "S": "[ 60 , 0.2 ]"
@@ -10836,8 +10863,8 @@ var _monsterskill = {
     },
     "100402701": {
         "Key": "Skill01",
-        "Name": "",
-        "Desc": "",
+        "Name": "Fist of Conviction",
+        "Desc": "Deals minor Ice DMG to a single target.",
         "P": "1 2",
         "SP": 10.0,
         "Elem": "Ice",
@@ -10845,8 +10872,8 @@ var _monsterskill = {
     },
     "100402702": {
         "Key": "Skill02",
-        "Name": "",
-        "Desc": "",
+        "Name": "Smite of Frost",
+        "Desc": "Deals Ice DMG to a single target.",
         "P": "1 2",
         "SP": 15.0,
         "Elem": "Ice",
@@ -10854,16 +10881,16 @@ var _monsterskill = {
     },
     "100402703": {
         "Key": "Skill03",
-        "Name": "",
-        "Desc": "",
+        "Name": "Garrison Aura Field",
+        "Desc": "Unleashes Shield for All and absorbs DMG taken by all friendly units, as well as preventing all friendly units from receiving damage to their Toughness.",
         "P": "2",
         "SP": 0,
-        "S": "[ 1 , 1.2 , 0.3 , 0.5 ]"
+        "S": "[ 1 , 0.5 , 0.2 , 0.5 ]"
     },
     "100402704": {
         "Key": "Skill04",
-        "Name": "",
-        "Desc": "",
+        "Name": "Frigid Waterfall",
+        "Desc": "Deals Ice DMG to all targets and slightly increases the DMG dealt. This DMG boosting effect is stackable.",
         "P": "1 2",
         "SP": 15.0,
         "Elem": "Ice",
@@ -10872,31 +10899,31 @@ var _monsterskill = {
     },
     "100402705": {
         "Key": "Skill05",
-        "Name": "",
-        "Desc": "",
+        "Name": "Besiege",
+        "Desc": "Gepard Locks On a single target, causing all friendly units to immediately launch attacks on the target.",
         "P": "1 2",
         "SP": 0,
         "S": "[ 2 , 0.7 ]"
     },
     "100402708": {
         "Key": "Skill08",
-        "Name": "",
-        "Desc": "",
+        "Name": "Tit for Tat",
+        "Desc": "Goes into the Counter state for 1 turn. If attacked by a target while in this state, immediately use \"Smite of Frost\" on the attacker. This effect can only be triggered 1 time.",
         "P": "1 2",
         "SP": 0,
         "Elem": "Ice"
     },
     "100402709": {
         "Key": "SkillP01",
-        "Name": "",
-        "Desc": "",
+        "Name": "Support",
+        "Desc": "When the phase starts, immediately summon Silvermane Soldiers or Silvermane Cannoneers.",
         "P": "1",
         "SP": 0
     },
     "100402710": {
         "Key": "SkillP01",
-        "Name": "",
-        "Desc": "",
+        "Name": "Support",
+        "Desc": "When the phase starts, immediately summons Silvermane Cannoneers.",
         "P": "2",
         "SP": 0
     },
@@ -11005,15 +11032,19 @@ var _monsterskill = {
 
 var _ee = {
     "23025011": {
-        "N": "이상한 꿈",
-        "D": "행동할 수 없다. 턴마다 소량의 HP와 에너지를 회복한다. 피격 시 받는 피해가 대폭 증가하고 [이상한 꿈] 상태가 해제된다"
+        "N": "이몽",
+        "D": "행동할 수 없다. 턴마다 소량의 HP와 에너지를 회복한다. 피격 시 받는 피해가 대폭 증가하고 [이몽] 상태가 해제된다"
     },
     "23003052": {
-        "N": "연회의 죄",
-        "D": "일정 턴 동안 턴이 시작될 때마다 번개 속성 피해를 받는다"
+        "N": "Carousal of Revelry",
+        "D": "Takes Lightning DMG at the beginning of each turn for a certain number of turns."
     },
     "23003051": {
-        "N": "황폐한 연회에 취해",
-        "D": "일정 턴 동안 턴이 시작될 때마다 바람 속성 피해를 받는다"
+        "N": "Carousal of Wantonness",
+        "D": "Takes Wind DMG at the start of each turn for a certain number of turns."
+    },
+    "23025014": {
+        "N": "",
+        "D": ""
     }
 }

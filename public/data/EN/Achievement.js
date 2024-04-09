@@ -6177,7 +6177,7 @@ var _achievement = [
         "_id": 4043202,
         "Ver": 2.2,
         "Series": 4,
-        "Name": "Second Balloon War",
+        "Name": "Second Balloon Eruption",
         "Desc": "Break the special Boss Stone balloon at Scorchsand Audition Venue",
         "Reward": 5
     },
@@ -6193,48 +6193,48 @@ var _achievement = [
         "_id": 4043205,
         "Ver": 2.2,
         "Series": 4,
-        "Name": "",
-        "Desc": "",
+        "Name": "New Penacony Dreams",
+        "Desc": "Open Treasures 300.0 times in Penacony",
         "Reward": 10
     },
     {
         "_id": 4043206,
         "Ver": 2.2,
         "Series": 4,
-        "Name": "",
-        "Desc": "",
+        "Name": "Higher Speed, Higher Blood Sugar",
+        "Desc": "Eat all the SoulGlad items in the <i>Fast & Furynuts</i> challenge located at the Scorchsand Audition Venue",
         "Reward": 5
     },
     {
         "_id": 4043207,
         "Ver": 2.2,
         "Series": 4,
-        "Name": "",
-        "Desc": "",
+        "Name": "Chirp... I Can't Move Anymore",
+        "Desc": "Help 100.0 Origami Bird(s) return to the Great Tree.",
         "Reward": 5
     },
     {
         "_id": 4043208,
         "Ver": 2.2,
         "Series": 4,
-        "Name": "",
-        "Desc": "",
+        "Name": "Audition Wonderhouse",
+        "Desc": "Discover any hidden challenge on the Audition Special interface",
         "Reward": 5
     },
     {
         "_id": 4043209,
         "Ver": 2.2,
         "Series": 4,
-        "Name": "",
-        "Desc": "",
+        "Name": "Legendary King of Audition",
+        "Desc": "Successfully triggered a total of 6.0 Audition Special hidden challenges",
         "Reward": 5
     },
     {
         "_id": 4043210,
         "Ver": 2.2,
         "Series": 4,
-        "Name": "",
-        "Desc": "",
+        "Name": "Disqualified!",
+        "Desc": "Break all Boss Stone balloons in the Audition Plaza",
         "Reward": 5
     },
     {
@@ -6273,104 +6273,104 @@ var _achievement = [
         "_id": 4043211,
         "Ver": 2.2,
         "Series": 4,
-        "Name": "",
-        "Desc": "",
+        "Name": "First Blood",
+        "Desc": "Complete the Hanu Wars challenge for the first time",
         "Reward": 5
     },
     {
         "_id": 4083202,
         "Ver": 2.2,
         "Series": 8,
-        "Name": "",
-        "Desc": "",
+        "Name": "Think Twice Before Doing",
+        "Desc": "After placing Bubble Bridge on the Dream Module, move the Dream Module away without passing through the Bubble Bridge",
         "Reward": 5
     },
     {
         "_id": 4043212,
         "Ver": 2.2,
         "Series": 4,
-        "Name": "",
-        "Desc": "",
+        "Name": "Wolflike",
+        "Desc": "Rebound every piece of Boss Stone's coins in any \"Way of the Wolf (End)\" stages",
         "Reward": 5
     },
     {
         "_id": 4043213,
         "Ver": 2.2,
         "Series": 4,
-        "Name": "",
-        "Desc": "",
+        "Name": "Old Wolf Homecoming",
+        "Desc": "Complete all \"Way of the Wolf (End)\" stages",
         "Reward": 5
     },
     {
         "_id": 4043214,
         "Ver": 2.2,
         "Series": 4,
-        "Name": "",
-        "Desc": "",
+        "Name": "Like a Wolf Arrives!",
+        "Desc": "Defeat Boss Stone in any \"Way of the Wolf (End)\" stages without rebounding any coin attacks",
         "Reward": 5
     },
     {
         "_id": 4043215,
         "Ver": 2.2,
         "Series": 4,
-        "Name": "",
-        "Desc": "",
+        "Name": "Twentieth Blood",
+        "Desc": "Complete all Hanu Wars challenges",
         "Reward": 5
     },
     {
         "_id": 4043216,
         "Ver": 2.2,
         "Series": 4,
-        "Name": "",
-        "Desc": "",
+        "Name": "How Many Drops Are We At Now?",
+        "Desc": "Complete all Hanu Wars challenges flawlessly",
         "Reward": 5
     },
     {
         "_id": 4043217,
         "Ver": 2.2,
         "Series": 4,
-        "Name": "",
-        "Desc": "",
+        "Name": "Armor-Piercing Bullet",
+        "Desc": "Hit 8.0 targets with a single shot in Hanu Wars",
         "Reward": 5
     },
     {
         "_id": 4043218,
         "Ver": 2.2,
         "Series": 4,
-        "Name": "",
-        "Desc": "",
+        "Name": "The Crocodile Enemy",
+        "Desc": "Defeat Steely Gator in the final stage of <i>Hanu's Adventure</i>",
         "Reward": 5
     },
     {
         "_id": 4043219,
         "Ver": 2.2,
         "Series": 4,
-        "Name": "",
-        "Desc": "",
+        "Name": "Goodbye, Hanunue",
+        "Desc": "Collect all <i>Hanu's Adventure</i> story book",
         "Reward": 5
     },
     {
         "_id": 4043220,
         "Ver": 2.2,
         "Series": 4,
-        "Name": "",
-        "Desc": "",
+        "Name": "Final Blood",
+        "Desc": "Defeat all enemies for the first time in Hanu Wars",
         "Reward": 5
     },
     {
         "_id": 4043221,
         "Ver": 2.2,
         "Series": 4,
-        "Name": "",
-        "Desc": "",
+        "Name": "Hanu's Legacy",
+        "Desc": "Find the hidden treasure in the Festivity Auditions' Gunfire Trial",
         "Reward": 5
     },
     {
         "_id": 4043222,
         "Ver": 2.2,
         "Series": 4,
-        "Name": "",
-        "Desc": "",
+        "Name": "Za Warudo!",
+        "Desc": "Defeat 20.0 enemies using Clock Time in Hanu Wars",
         "Reward": 5
     },
     {
@@ -6393,24 +6393,24 @@ var _achievement = [
         "_id": 4053208,
         "Ver": 2.2,
         "Series": 5,
-        "Name": "",
-        "Desc": "",
+        "Name": "The Birth of Hanu Union",
+        "Desc": "Film the commercial for <i>Dreamjoy Memoir</i>, <i>Brother Hanu's Great Heist</i> flawlessly",
         "Reward": 5
     },
     {
         "_id": 4053209,
         "Ver": 2.2,
         "Series": 5,
-        "Name": "",
-        "Desc": "",
+        "Name": "SoulGlad Ambassador",
+        "Desc": "Film the commercial for <i>Dreamjoy Memoir</i>, <i>Bubbly Clockie</i> flawlessly",
         "Reward": 5
     },
     {
         "_id": 4053210,
         "Ver": 2.2,
         "Series": 5,
-        "Name": "",
-        "Desc": "",
+        "Name": "The Wonderful Wizard of Dreamville",
+        "Desc": "Film the commercial for <i>Dreamjoy Memoir</i>, <i>Dreamjoy Ascension</i> flawlessly",
         "Reward": 5
     },
     {
@@ -6553,104 +6553,104 @@ var _achievement = [
         "_id": 4043224,
         "Ver": 2.2,
         "Series": 4,
-        "Name": "",
-        "Desc": "",
+        "Name": "Saturation Bombing",
+        "Desc": "Defeat 5.0 of Boss Stone's minions at once in a <i>Hanu's Adventure</i> stage",
         "Reward": 5
     },
     {
         "_id": 4043226,
         "Ver": 2.2,
         "Series": 4,
-        "Name": "",
-        "Desc": "",
+        "Name": "In the Name of The Family",
+        "Desc": "Help Family members retrieve all the stolen goods",
         "Reward": 5
     },
     {
         "_id": 4083203,
         "Ver": 2.2,
         "Series": 8,
-        "Name": "",
-        "Desc": "",
+        "Name": "Going Dutch",
+        "Desc": "Let Boothill and Aventurine fight over taking the bill<br><color style='color:#8790ab;'>※ In the same battle, trigger Aventurine's Skill 1 voice line and Boothill's Battle Begins: Weakness Break voice line</color>",
         "Reward": 5
     },
     {
         "_id": 4073201,
         "Ver": 2.2,
         "Series": 7,
-        "Name": "",
-        "Desc": "",
+        "Name": "JACKPOT!",
+        "Desc": "Make Dreamjolt Troupe's Fortune Seller produce \"Here's the Gold!\" once",
         "Reward": 5
     },
     {
         "_id": 4073202,
         "Ver": 2.2,
         "Series": 7,
-        "Name": "",
-        "Desc": "",
+        "Name": "Soap Opera",
+        "Desc": "Have 4.0 characters in a sleeping state after an action from \"Tomorrow in Harmonious Chords\"",
         "Reward": 5
     },
     {
         "_id": 4073203,
         "Ver": 2.2,
         "Series": 7,
-        "Name": "",
-        "Desc": "",
+        "Name": "Passion Play",
+        "Desc": "Use one character to take all DMG from \"Past Confined and Caged\"'s ability, \"Desmios Evangelion\" without being knocked down",
         "Reward": 5
     },
     {
         "_id": 4073204,
         "Ver": 2.2,
         "Series": 7,
-        "Name": "",
-        "Desc": "",
+        "Name": "Ensemble Piece",
+        "Desc": "In the first phase of \"The Past, Present, and Eternal Show,\" cause 3.0 enemies to take turns and become Impresario",
         "Reward": 5
     },
     {
         "_id": 4073205,
         "Ver": 2.2,
         "Series": 7,
-        "Name": "",
-        "Desc": "",
+        "Name": "One-Act Play",
+        "Desc": "In the second phase of \"The Past, Present, and Eternal Show,\" the enemy team uses \"Dance for Sole Codex\" at most once",
         "Reward": 5
     },
     {
         "_id": 4073206,
         "Ver": 2.2,
         "Series": 7,
-        "Name": "",
-        "Desc": "",
+        "Name": "Literary Fragment",
+        "Desc": "After \"Present Inebriated in Revelry\" enters the Charge state, interrupt its Charging",
         "Reward": 5
     },
     {
         "_id": 4073207,
         "Ver": 2.2,
         "Series": 7,
-        "Name": "",
-        "Desc": "",
+        "Name": "Duration of a Song",
+        "Desc": "Listen to Robin's singing<br><color style='color:#8790ab;'>※ In combat, view Robin for more than 10.0 seconds in Checking Mode after using Robin's Ultimate \"Vox Harmonique, Opus Cosmique\"</color>",
         "Reward": 5
     },
     {
         "_id": 4073208,
         "Ver": 2.2,
         "Series": 7,
-        "Name": "",
-        "Desc": "",
+        "Name": "Pied Piper of Hamelin",
+        "Desc": "After using Robin's Technique \"Overture of Inebriation\" in exploration, attract 6.0 or more enemies to follow",
         "Reward": 5
     },
     {
         "_id": 4073209,
         "Ver": 2.2,
         "Series": 7,
-        "Name": "",
-        "Desc": "",
+        "Name": "Ultimate Dance Move!",
+        "Desc": "In combat, use the Backup Dancer effect of Trailblazer: Harmony's Ultimate \"All-Out Footlight Parade\" to defeat an Elite Enemy",
         "Reward": 5
     },
     {
         "_id": 4073210,
         "Ver": 2.2,
         "Series": 7,
-        "Name": "",
-        "Desc": "",
+        "Name": "Russian Roulette",
+        "Desc": "In combat, ally Boothill accumulates a total of 3.0 stacks of Pocket Trickshot within 1 turn",
         "Reward": 5
     },
     {

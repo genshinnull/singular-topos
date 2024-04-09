@@ -9094,16 +9094,30 @@ var _monsterskill = {
         ],
         "S": "[ 7.5 ]"
     },
+    "302501013": {
+        "Key": "SkillP01",
+        "Name": "",
+        "Desc": "",
+        "P": "3",
+        "SP": 0,
+        "EE": [
+            23025014
+        ],
+        "S": "[ 0.3 , 0.6 , 9 , 0.5 ]"
+    },
     "302501014": {
         "Key": "SkillP02",
         "Name": "Talent 1",
         "Desc": "The DMG dealt to all summons is taken by Penacony Boss instead.<br>In Phases 1 and 2, has 4 summons and has @3# layers of @6# Toughness.<br>In Phase 3, has no summons and has @9# layers of @3.6# Toughness.<br>When each layer of Toughness is broken, triggers Break DMG and stacks <1> Shield to all characters ``(shared by all)`.<br>When all layers of Toughness is broken, enters the Broken state, and action is delayed by @75%#. (@200%# in Phase 3)<br>When summons are Weakness Broken, action is delayed by @100%#.",
-        "P": "1 2 3",
+        "P": "1 2",
         "SP": 0,
         "DMG": [
             4
         ],
         "DEFIgnore": 1,
+        "EE": [
+            23025014
+        ],
         "S": "[ 0.75 , 0.5 , 1 , 4 , 2 ]"
     },
     "302501101": {
@@ -9156,7 +9170,7 @@ var _monsterskill = {
     "302201002": {
         "Key": "SkillP01",
         "Name": "Talent 1",
-        "Desc": "The DMG dealt onto this unit is taken by the Penacony Boss instead.",
+        "Desc": "All DMG dealt to this unit is taken by the Penacony Boss instead.",
         "P": "1",
         "SP": 0
     },
@@ -9517,9 +9531,10 @@ var _monsterskill = {
         "P": "1",
         "SP": 10.0,
         "EE": [
+            23025011,
             23025011
         ],
-        "S": "[ 1.2 , 2 , 0.5 , 0.25 ]"
+        "S": "[ 1.2 , 2 , 0.5 , 0.35 ]"
     },
     "300304003": {
         "Key": "Skill03",
@@ -9545,9 +9560,10 @@ var _monsterskill = {
         "SP": 15.0,
         "Threat": true,
         "EE": [
+            23025011,
             23025011
         ],
-        "S": "[ 0.5 , 0.6 , 2 ]"
+        "S": "[ 0.5 , 0.5 , 2 ]"
     },
     "300305001": {
         "Key": "Skill01",
@@ -9560,12 +9576,12 @@ var _monsterskill = {
             23003051,
             23003052
         ],
-        "S": "[ 1 , 2 , 1.35 , 3 , 3 ]"
+        "S": "[ 1 , 2 , 1.2 , 3 , 3 ]"
     },
     "300305002": {
         "Key": "Skill02",
         "Name": "Feast That Is Set For You",
-        "Desc": "High chance of inflicting <u>Carousal of Wantonness</u> or <u>Carousal of Revelry</u> to all enemies.",
+        "Desc": "High chance of inflicting <u>Carousal of Wantonness</u> or <u>Carousal of Revelry</u> to all targets.",
         "P": "1",
         "SP": 10.0,
         "Elem": "Wind",
@@ -9573,7 +9589,7 @@ var _monsterskill = {
             23003051,
             23003052
         ],
-        "S": "[ 1 , 2 , 1.35 ]"
+        "S": "[ 1 , 2 , 1.2 ]"
     },
     "300305004": {
         "Key": "Skill04",
@@ -9586,7 +9602,7 @@ var _monsterskill = {
             23003051,
             23003052
         ],
-        "S": "[ 1 , 2 , 1.35 ]"
+        "S": "[ 1 , 2 , 1.2 ]"
     },
     "300305005": {
         "Key": "Skill05",
@@ -9619,14 +9635,14 @@ var _monsterskill = {
     "300202002": {
         "Key": "PassiveSkill02",
         "Name": "Dreamjolt Prizepool",
-        "Desc": "When receiving a killing blow from the designated attack type, triggers different effects based on the attack type.",
+        "Desc": "",
         "P": "1",
         "SP": 0
     },
     "300202003": {
         "Key": "Skill01",
         "Name": "Lost the 50/50!",
-        "Desc": "After suffering a killing blow from a Basic ATK, recovers Skill Points.",
+        "Desc": "After suffering a killing blow from a Basic ATK or DoT, recovers Skill Points for targets.",
         "P": "1",
         "SP": 0,
         "S": "[ 2 ]"
@@ -9634,15 +9650,15 @@ var _monsterskill = {
     "300202004": {
         "Key": "Skill02",
         "Name": "Hit the Guarantee!",
-        "Desc": "After suffering a killing blow from a Skill or follow-up attack, regenerate Energy for all characters.",
+        "Desc": "After suffering a killing blow from a Skill or follow-up attack, regenerate Energy for all targets.",
         "P": "1",
         "SP": 0,
         "S": "[ 20 ]"
     },
     "300202005": {
         "Key": "Skill03",
-        "Name": "Here Come the Goods!",
-        "Desc": "After suffering a killing blow from an Ultimate, regenerate Energy.",
+        "Name": "Here's the Gold!",
+        "Desc": "After suffering a killing blow from an Ultimate, regains Energy and Skill Points for all characters.",
         "P": "1",
         "SP": 0,
         "S": "[ 2 , 20 ]"
@@ -10109,7 +10125,7 @@ var _monsterskill = {
         "P": "1",
         "SP": 10.0,
         "Elem": "Phys",
-        "S": "[ 3.6 , 0.3 ]"
+        "S": "[ 3.2 , 0 ]"
     },
     "300303102": {
         "Key": "Skill03",
@@ -10118,7 +10134,7 @@ var _monsterskill = {
         "P": "1",
         "SP": 10.0,
         "Elem": "Phys",
-        "S": "[ 3 , 0.3 ]"
+        "S": "[ 2.8 , 0 ]"
     },
     "300303103": {
         "Key": "Skill04",
@@ -10145,7 +10161,7 @@ var _monsterskill = {
         "P": "1",
         "SP": 5.0,
         "Elem": "Imaginary",
-        "S": "[ 3 ]"
+        "S": "[ 2.8 ]"
     },
     "300304102": {
         "Key": "Skill02",
@@ -10154,9 +10170,10 @@ var _monsterskill = {
         "P": "1",
         "SP": 10.0,
         "EE": [
+            23025011,
             23025011
         ],
-        "S": "[ 1.2 , 2 , 0.5 , 0.25 ]"
+        "S": "[ 1.2 , 2 , 0.5 , 0.35 ]"
     },
     "300304103": {
         "Key": "Skill03",
@@ -10165,7 +10182,7 @@ var _monsterskill = {
         "P": "1",
         "SP": 15.0,
         "Elem": "Imaginary",
-        "S": "[ 4 ]"
+        "S": "[ 3.6 ]"
     },
     "300304104": {
         "Key": "Skill04",
@@ -10182,9 +10199,10 @@ var _monsterskill = {
         "SP": 15.0,
         "Threat": true,
         "EE": [
+            23025011,
             23025011
         ],
-        "S": "[ 0.5 , 0.6 , 2 ]"
+        "S": "[ 0.5 , 0.5 , 2 ]"
     },
     "300305101": {
         "Key": "Skill01",
@@ -10197,12 +10215,12 @@ var _monsterskill = {
             23003051,
             23003052
         ],
-        "S": "[ 1 , 2 , 1.1 , 3 , 3 ]"
+        "S": "[ 1 , 2 , 0.9 , 3 , 3 ]"
     },
     "300305102": {
         "Key": "Skill02",
         "Name": "Feast That Is Set For You",
-        "Desc": "High chance of inflicting <u>Carousal of Wantonness</u> or <u>Carousal of Revelry</u> to all enemies.",
+        "Desc": "High chance of inflicting <u>Carousal of Wantonness</u> or <u>Carousal of Revelry</u> to all targets.",
         "P": "1",
         "SP": 10.0,
         "Elem": "Wind",
@@ -10210,7 +10228,7 @@ var _monsterskill = {
             23003051,
             23003052
         ],
-        "S": "[ 1 , 2 , 1.1 ]"
+        "S": "[ 1 , 2 , 0.9 ]"
     },
     "300305104": {
         "Key": "Skill04",
@@ -10223,7 +10241,7 @@ var _monsterskill = {
             23003051,
             23003052
         ],
-        "S": "[ 1 , 2 , 1.1 ]"
+        "S": "[ 1 , 2 , 0.9 ]"
     },
     "300305105": {
         "Key": "Skill05",
@@ -10238,7 +10256,7 @@ var _monsterskill = {
     "302501104": {
         "Key": "Skill04",
         "Name": "Ability 4",
-        "Desc": "Enters the Charge state. Uses \"Footloose\" in the next turn.",
+        "Desc": "Enters the Charge state. Uses \"Volteggiando\" in the next turn.",
         "P": "1",
         "SP": 0
     },
@@ -10257,6 +10275,9 @@ var _monsterskill = {
         "Desc": "The DMG dealt to the Echoes of Faded Dreams is taken by the Harmonious Choirinstead. When this unit and Echoes of Faded Dreams get Weakness Broken, additionally delays action. For every stack of this unit's Toughness that is broken, applies the Walk in Light state to friendly units.",
         "P": "1",
         "SP": 0,
+        "EE": [
+            23025014
+        ],
         "S": "[ 0.75 , 0.5 , 1 , 4 , 2 ]"
     },
     "300302001": {
@@ -10591,14 +10612,14 @@ var _monsterskill = {
     "302501204": {
         "Key": "Skill04",
         "Name": "Ability 4",
-        "Desc": "Enters the Charge state. Uses \"Footloose\" in the next turn.",
+        "Desc": "Enters the Charge state. Uses \"Ability 5\" in the next turn.",
         "P": "1",
         "SP": 0
     },
     "302501205": {
         "Key": "Skill042",
         "Name": "Ability 8",
-        "Desc": "Enters the Charge state. Uses \"Stormfall\" in the next turn.",
+        "Desc": "Enters the Charge state. Uses \"Ability 6\" in the next turn.",
         "P": "2",
         "SP": 0
     },
@@ -10655,32 +10676,46 @@ var _monsterskill = {
         "DMG": [
             10.4
         ],
-        "S": "[ 8 ]"
+        "S": "[ 7 ]"
+    },
+    "302501213": {
+        "Key": "SkillP01",
+        "Name": "Talent 2",
+        "Desc": "While the Penacony Boss is in the Charged state, it will immediately take action after every action taken by targets and becomes immune to action delay effects caused by targets. When it becomes Weakness Broken, its action is additionally delayed. Moreover, after one stack of its Toughness is Broken, it applies the Shield state to targets.",
+        "P": "3",
+        "SP": 0,
+        "EE": [
+            23025014
+        ],
+        "S": "[ 0.3 , 0.6 , 9 , 0.9 ]"
     },
     "302501214": {
         "Key": "SkillP02",
         "Name": "Talent 1",
         "Desc": "The DMG dealt to all summons is taken by Penacony Boss instead.<br>In Phases 1 and 2, has 4 summons and has @3# layers of @8# Toughness.<br>In Phase 3, has no summons and has @9# layers of @4.8# Toughness.<br>When each layer of Toughness is broken, triggers Break DMG and stacks <1> Shield to all characters ``(shared by all)`.<br>When all layers of Toughness is broken, enters the Broken state, and action is delayed by @75%#. (@200%# in Phase 3)<br>When summons are Weakness Broken, action is delayed by @100%#.",
-        "P": "1 2 3",
+        "P": "1 2",
         "SP": 0,
         "DMG": [
             4
         ],
         "DEFIgnore": 1,
+        "EE": [
+            23025014
+        ],
         "S": "[ 0.75 , 0.5 , 1 , 4 , 2 ]"
     },
     "300401002": {
         "Key": "Skill01",
         "Name": "Appeal, Singular Grace",
-        "Desc": "When entering battle, choose a friendly unit to become Consecrated, granting them an extra action each turn and a small increase to their SPD. When that friendly unit's Weakness is Broken, causes their action to be delayed and reselects another Puppet of the Order to be Consecrated. If all Puppets of the Order are Weakness Broken at this time, this unit will receive DMG and delay all Puppets of the Order's actions while also increasing the DMG they receive. When any Puppet of the Order recovers from being Weakness Broken, they will be designated as the new Consecrated.",
+        "Desc": "When entering battle, choose a friendly unit to become Impresario, granting them an extra action each turn and a small increase to their SPD. When that friendly unit's Weakness is Broken, causes their action to be delayed and re-selects another Puppet of the Order to become Impresario. If all Puppets of the Order are Weakness Broken at this time, this unit will receive DMG and delay all Puppets of the Order's actions while also increasing the DMG they receive. When any Puppet of the Order recovers from being Weakness Broken, they will be designated as the new Impresario.",
         "P": "1",
         "SP": 0,
-        "S": "[ 1.75 , 0.15 , 0.15 , 1 , 0.6 ]"
+        "S": "[ 1.75 , 0.1 , 0.15 , 1 , 0.5 ]"
     },
     "300401004": {
         "Key": "Skill02",
         "Name": "Enact, Heed Thy Command",
-        "Desc": "Adds Commandment to the action bar. Every time Commandment acts, dispels all Crowd Control debuffs and Weakness Broken states afflicting the Puppets of the Order on the field and causes \"Present Inebriated in Revelry\" to immediately take action, unleashing Dance for Sole Codex. Whenever a Puppet of the Order is Weakness Broken, the Commandment will suffer a slight action delay.",
+        "Desc": "Adds Commandment to the action bar. Every time Commandment acts, dispels all Crowd Control debuffs and Weakness Broken states afflicting the Puppets of the Order on the field and unleashes Dance for Sole Codex. Whenever a Puppet of the Order is Weakness Broken, the Commandment will suffer a slight action delay.",
         "P": "2",
         "SP": 0,
         "S": "[ 70 , 0.25 ]"
@@ -10688,7 +10723,7 @@ var _monsterskill = {
     "300401003": {
         "Key": "Skill03",
         "Name": "Decree, Unified with Divine",
-        "Desc": "Causes all Puppets of the Order to become Consecrated, granting them an extra action each turn and a small increase to their SPD. When the target's Weakness is Broken, causes their action to be delayed. If all Puppets of the Order are Weakness Broken at this time, this unit will receive DMG and delay all Puppets of the Order's actions while also increasing the DMG they receive. When a Puppets of the Order recovers from being Weakness Broken, they will be designated as the new Consecrated.",
+        "Desc": "Causes all Puppets of the Order to become Impresario, granting them an extra action each turn and a small increase to their SPD. When the target's Weakness is Broken, causes their action to be delayed. If all Puppets of the Order are Weakness Broken at this time, this unit will receive DMG and delay all Puppets of the Order's actions while also increasing the DMG they receive. When a Puppets of the Order recovers from being Weakness Broken, they will be designated as the new Impresario.",
         "P": "2",
         "SP": 0
     },
@@ -10698,15 +10733,6 @@ var _monsterskill = {
         "Desc": "In this battle, The Past, Present, and Eternal Show shares HP with all Puppets of the Order",
         "P": "1 2",
         "SP": 0
-    },
-    "102302201": {
-        "Key": "Skill01",
-        "Name": "",
-        "Desc": "",
-        "P": "1",
-        "SP": 10.0,
-        "Elem": "Ice",
-        "S": "[ 0.5 ]"
     },
     "302402201": {
         "Key": "Skill01",
@@ -10765,13 +10791,13 @@ var _monsterskill = {
     "302402207": {
         "Key": "Skill06",
         "Name": "SGE: Molten Engine",
-        "Desc": "While in Secondary Combustion, Sam possesses Molten Energy. When Sam is attacked and the attack consumes Skill Points, a corresponding amount of Molten Energy is reduced. When Molten Energy is depleted or when the Weakness is Broken, dispels Secondary Combustion. When Secondary Combustion is dispelled, Sam receives increased DMG, and recovers all Skill Points for the targets.",
+        "Desc": "While in Secondary Combustion, Sam possesses Molten Energy. When Sam is attacked and the attack consumed Skill Points, a corresponding amount of Molten Energy is reduced. When Molten Energy is depleted or when the Weakness is Broken, dispels Secondary Combustion. When Secondary Combustion is dispelled, Sam receives increased DMG, and recovers all Skill Points for targets.",
         "P": "1 2",
         "SP": 0
     },
     "300401005": {
         "Key": "Skill05",
-        "Name": "Dance for the Unity",
+        "Name": "Dance for Sole Codex",
         "Desc": "Has a high chance of inflicting Carousal of Wantonness or Carousal of Revelry to all targets.<br>Has a high chance of inflicting Alien Dream to all targets, and deals massive Physical DMG to all targets.",
         "P": "2",
         "SP": 0,
@@ -10779,13 +10805,14 @@ var _monsterskill = {
         "EE": [
             23025011,
             23003051,
-            23003052
+            23003052,
+            23025011
         ]
     },
     "200402401": {
         "Key": "Skill01",
-        "Name": "",
-        "Desc": "",
+        "Name": "Rapturous Wind",
+        "Desc": "Deals Ice DMG to a single target. Yanqing and all Flying Swords gain 1 stack of Chilling Light and slightly increase DMG dealt.",
         "P": "1 2",
         "SP": 10.0,
         "Elem": "Ice",
@@ -10794,7 +10821,7 @@ var _monsterskill = {
     "200402402": {
         "Key": "Skill02",
         "Name": "Swallow Return",
-        "Desc": "",
+        "Desc": "Summons 4 Flying Swords and gains the Sword Formation effect to increase this unit's SPD, and applies Formation Core to the Flying Swords. During this unit's third phase, additionally grant Ordeal to a certain number of Flying Swords.",
         "P": "2",
         "SP": 10.0,
         "S": "[ 60 , 0.2 ]"
@@ -10836,8 +10863,8 @@ var _monsterskill = {
     },
     "100402701": {
         "Key": "Skill01",
-        "Name": "",
-        "Desc": "",
+        "Name": "Fist of Conviction",
+        "Desc": "Deals minor Ice DMG to a single target.",
         "P": "1 2",
         "SP": 10.0,
         "Elem": "Ice",
@@ -10845,8 +10872,8 @@ var _monsterskill = {
     },
     "100402702": {
         "Key": "Skill02",
-        "Name": "",
-        "Desc": "",
+        "Name": "Smite of Frost",
+        "Desc": "Deals Ice DMG to a single target.",
         "P": "1 2",
         "SP": 15.0,
         "Elem": "Ice",
@@ -10854,16 +10881,16 @@ var _monsterskill = {
     },
     "100402703": {
         "Key": "Skill03",
-        "Name": "",
-        "Desc": "",
+        "Name": "Garrison Aura Field",
+        "Desc": "Unleashes Shield for All and absorbs DMG taken by all friendly units, as well as preventing all friendly units from receiving damage to their Toughness.",
         "P": "2",
         "SP": 0,
-        "S": "[ 1 , 1.2 , 0.3 , 0.5 ]"
+        "S": "[ 1 , 0.5 , 0.2 , 0.5 ]"
     },
     "100402704": {
         "Key": "Skill04",
-        "Name": "",
-        "Desc": "",
+        "Name": "Frigid Waterfall",
+        "Desc": "Deals Ice DMG to all targets and slightly increases the DMG dealt. This DMG boosting effect is stackable.",
         "P": "1 2",
         "SP": 15.0,
         "Elem": "Ice",
@@ -10872,31 +10899,31 @@ var _monsterskill = {
     },
     "100402705": {
         "Key": "Skill05",
-        "Name": "",
-        "Desc": "",
+        "Name": "Besiege",
+        "Desc": "Gepard Locks On a single target, causing all friendly units to immediately launch attacks on the target.",
         "P": "1 2",
         "SP": 0,
         "S": "[ 2 , 0.7 ]"
     },
     "100402708": {
         "Key": "Skill08",
-        "Name": "",
-        "Desc": "",
+        "Name": "Tit for Tat",
+        "Desc": "Goes into the Counter state for 1 turn. If attacked by a target while in this state, immediately use \"Smite of Frost\" on the attacker. This effect can only be triggered 1 time.",
         "P": "1 2",
         "SP": 0,
         "Elem": "Ice"
     },
     "100402709": {
         "Key": "SkillP01",
-        "Name": "",
-        "Desc": "",
+        "Name": "Support",
+        "Desc": "When the phase starts, immediately summon Silvermane Soldiers or Silvermane Cannoneers.",
         "P": "1",
         "SP": 0
     },
     "100402710": {
         "Key": "SkillP01",
-        "Name": "",
-        "Desc": "",
+        "Name": "Support",
+        "Desc": "When the phase starts, immediately summons Silvermane Cannoneers.",
         "P": "2",
         "SP": 0
     },
@@ -11010,10 +11037,14 @@ var _ee = {
     },
     "23003052": {
         "N": "Carousal of Revelry",
-        "D": "Takes Lightning DMG at the start of each turn for a certain number of turns."
+        "D": "Takes Lightning DMG at the beginning of each turn for a certain number of turns."
     },
     "23003051": {
         "N": "Carousal of Wantonness",
-        "D": "Takes Wind DMG at the beginning of each turn for a certain number of turns."
+        "D": "Takes Wind DMG at the start of each turn for a certain number of turns."
+    },
+    "23025014": {
+        "N": "",
+        "D": ""
     }
 }

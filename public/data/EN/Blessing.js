@@ -2601,11 +2601,11 @@ var _blessing = [
         "Name": "Scythe Limbs",
         "Desc": [
             "After a character uses their Ultimate, the next time they consume Skill Points, it will be considered as 1 additional Skill Point being consumed. For each Skill Point consumed, the character's CRIT DMG increases by <color style='color:#f29e38;'>40.0%</color>. This effect can stack up to <color style='color:#f29e38;'>2.0</color> time(s), lasting until the character uses an attack.",
-            "After a character uses their Ultimate, the next time they consume or recover Skill Points, it will be considered as 1 additional Skill Point being consumed or recovered. For each Skill Point consumed, the character's CRIT DMG increases by <color style='color:#f29e38;'>45.0%</color>. This effect can stack up to <color style='color:#f29e38;'>2.0</color> time(s), lasting until the character uses an attack."
+            "After a character uses their Ultimate, the next time they consume or recover Skill Points, it will be considered as 1 additional Skill Point being consumed or recovered. For each Skill Point consumed or recovered, the character's CRIT DMG increases by <color style='color:#f29e38;'>45.0%</color>. This effect can stack up to <color style='color:#f29e38;'>2.0</color> time(s), lasting until after the character uses an attack."
         ],
         "SimpleDesc": [
             "After a character uses an Ultimate, when a Skill Point is consumed, it is considered as additionally consuming 1 Skill Point. The more Skill Points a character consumes, the higher their CRIT DMG.",
-            "After a character uses an Ultimate, when a Skill Point is consumed or recovered, it is considered as additionally consuming or recovering 1 Skill Point. The more Skill Points a character consumes or recovers, the higher their CRIT DMG."
+            "After a character uses the Ultimate, consuming or recovering Skill Points will be considered as additionally consuming or recovering 1 Skill Point. The more Skill Points a character consumes or recovers, the higher their CRIT DMG."
         ],
         "Effects": []
     },
@@ -4028,7 +4028,7 @@ var _blessingextra = {
     },
     "61000013": {
         "Name": "Elite",
-        "Desc": "Elite Domain. Defeat Elite Enemies in this domain for a chance to receive a 1-3 star Blessing."
+        "Desc": "Elite Domain. Defeat Elite Enemies in this domain for a chance to receive a 1–3 star Blessing."
     },
     "61000014": {
         "Name": "Adventure",
@@ -4207,7 +4207,7 @@ var _blessingextra = {
         "Desc": "Weapons of this type will be added to the action bar, and the corresponding effects will be triggered when they take action."
     },
     "70000211": {
-        "Name": "Area of Effect",
+        "Name": "AoE",
         "Desc": "Weapons of this type will conduct AoE DMG to multiple adjacent targets."
     },
     "70000212": {
@@ -4220,7 +4220,7 @@ var _blessingextra = {
     },
     "10000014": {
         "Name": "Break DMG",
-        "Desc": "Damage type that is not affected by any stat aside from Break Effect. The higher the character level and the target's max Toughness, the higher the Break DMG."
+        "Desc": "Break DMG increases with higher Break Effect, higher target max Toughness, and higher character levels.<br>Break DMG cannot CRIT Hit and is not affected by DMG Boost effects."
     },
     "23025011": {
         "Name": "Alien Dream",
@@ -4228,14 +4228,22 @@ var _blessingextra = {
     },
     "10000011": {
         "Name": "Crowd Control debuff",
-        "Desc": "Freeze, Entanglement, Imprisonment, Dominated, Outrage, Strong Reverberation, and Alien Dream"
+        "Desc": "Freeze, Entanglement, Imprisonment, Dominated, Outrage, Strong Reverberation, and Alien Dream."
     },
     "23003051": {
         "Name": "Carousal of Wantonness",
-        "Desc": "Takes Wind DMG at the beginning of each turn for a certain number of turns."
+        "Desc": "Takes Wind DMG at the start of each turn for a certain number of turns."
     },
     "23003052": {
         "Name": "Carousal of Revelry",
-        "Desc": "Takes Lightning DMG at the start of each turn for a certain number of turns."
+        "Desc": "Takes Lightning DMG at the beginning of each turn for a certain number of turns."
+    },
+    "23025014": {
+        "Name": "",
+        "Desc": ""
+    },
+    "10000015": {
+        "Name": "Super Break DMG",
+        "Desc": "Super Break DMG increases with higher Break Effect, higher Toughness-Reducing DMG from this attack, and higher character levels.<br>Super Break DMG cannot CRIT Hit and is not affected by DMG Boost effects."
     }
 }

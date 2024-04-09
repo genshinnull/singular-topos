@@ -1602,6 +1602,43 @@ var _monster_2 = {
         ],
         "Csxylic": "SCJarilo-VI/1002030"
     },
+    "100203020": {
+        "_id": 100203020,
+        "Key": "Monster_W1_Soldier04_00_Config",
+        "Name": "银鬃炮手",
+        "Desc": "银鬃铁卫中的炮手，使用便携的手炮进行战斗。<br> 在战斗中，银鬃炮手会和其它目标发动猛烈的连携攻击。",
+        "Stats": {
+            "HP": 4.0,
+            "ATK": 12.00006,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 3.0
+        },
+        "Weak": [
+            "Phys",
+            "Fire",
+            "Ice"
+        ],
+        "RESBase": {
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.1,
+        "Skills": [
+            100203001,
+            100203002
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 1,
+        "Icon": "mostericon/Monster_1002030.png",
+        "Figure": "monsterfigure/Monster_1002030.png",
+        "Status": [
+            210020301,
+            210020302
+        ],
+        "Csxylic": "SCJarilo-VI/1002030"
+    },
     "100204001": {
         "_id": 100204001,
         "Key": "Monster_W1_Soldier01_00_Config",
@@ -2456,13 +2493,49 @@ var _monster_2 = {
         },
         "Weak": [
             "Phys",
-            "Quantum"
+            "Fire"
         ],
         "RESBase": {
-            "Fire": 0.2,
             "Ice": 0.2,
             "Elec": 0.2,
             "Wind": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.1,
+        "Skills": [
+            100204001
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 1,
+        "Icon": "mostericon/Monster_1001010.png",
+        "Figure": "monsterfigure/Monster_1002040.png",
+        "Status": [
+            210010101
+        ],
+        "Csxylic": "SCJarilo-VI/1002040"
+    },
+    "100204027": {
+        "_id": 100204027,
+        "Key": "Monster_W1_Soldier01_00_Config",
+        "Name": "银鬃近卫",
+        "Desc": "贝洛伯格的戍卫部队「银鬃铁卫」中的近卫战士，负责冲锋陷阵。<br>战斗中，银鬃近卫的攻击会降低我方的防御力。",
+        "Stats": {
+            "HP": 2.0,
+            "ATK": 12.00006,
+            "DEF": 1.0,
+            "SPD": 83.0,
+            "Stance": 2.0
+        },
+        "Weak": [
+            "Phys",
+            "Fire"
+        ],
+        "RESBase": {
+            "Ice": 0.2,
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2,
             "Imaginary": 0.2
         },
         "StatusRESBase": 0.1,
@@ -3257,6 +3330,78 @@ var _monster_2 = {
         ],
         "RESBase": {
             "Fire": 0.2,
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.1,
+        "Skills": [
+            100205001
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 1,
+        "Icon": "mostericon/Monster_1001020.png",
+        "Figure": "monsterfigure/Monster_1002050.png",
+        "Status": [
+            30020005
+        ],
+        "Csxylic": "SCJarilo-VI/1002050"
+    },
+    "100205023": {
+        "_id": 100205023,
+        "Key": "Monster_W1_Soldier02_00_Config",
+        "Name": "银鬃射手",
+        "Desc": "贝洛伯格的戍卫部队「银鬃铁卫」中的射手，负责狙击敌人。<br>战斗中，银鬃射手的射击会对我方造成裂伤。",
+        "Stats": {
+            "HP": 1.1,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 2.0
+        },
+        "Weak": [
+            "Phys",
+            "Fire",
+            "Ice"
+        ],
+        "RESBase": {
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.1,
+        "Skills": [
+            100205001
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 1,
+        "Icon": "mostericon/Monster_1001020.png",
+        "Figure": "monsterfigure/Monster_1002050.png",
+        "Status": [
+            30020005
+        ],
+        "Csxylic": "SCJarilo-VI/1002050"
+    },
+    "100205024": {
+        "_id": 100205024,
+        "Key": "Monster_W1_Soldier02_00_Config",
+        "Name": "银鬃射手",
+        "Desc": "贝洛伯格的戍卫部队「银鬃铁卫」中的射手，负责狙击敌人。<br>战斗中，银鬃射手的射击会对我方造成裂伤。",
+        "Stats": {
+            "HP": 1.0,
+            "ATK": 12.00006,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 2.0
+        },
+        "Weak": [
+            "Phys",
+            "Fire",
+            "Ice"
+        ],
+        "RESBase": {
             "Elec": 0.2,
             "Wind": 0.2,
             "Quantum": 0.2,
@@ -4218,6 +4363,48 @@ var _monster_2 = {
         ],
         "Csxylic": "SCJarilo-VI/1003010"
     },
+    "100301024": {
+        "_id": 100301024,
+        "Key": "Monster_W1_Soldier03_00_Config",
+        "Name": "银鬃尉官",
+        "Desc": "贝洛伯格的戍卫部队「银鬃铁卫」分队的领导者。<br>战斗中，银鬃尉官会架起巨盾并强化自身。攻击架盾状态下的银鬃尉官，会立即遭到强力的反击。",
+        "Stats": {
+            "HP": 10.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 120.0,
+            "Stance": 8.0
+        },
+        "StatsExtra": {
+            "Stance": -1.0
+        },
+        "Weak": [
+            "Phys",
+            "Fire",
+            "Ice"
+        ],
+        "RESBase": {
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "Skills": [
+            100301001,
+            100301002,
+            100301003,
+            100301004
+        ],
+        "Rank": "Elite",
+        "Camp": 1,
+        "Icon": "mostericon/Monster_1003010.png",
+        "Figure": "monsterfigure/Monster_1003010.png",
+        "Status": [
+            210030102
+        ],
+        "Csxylic": "SCJarilo-VI/1003010"
+    },
     "100301101": {
         "_id": 100301101,
         "Key": "Monster_W1_Soldier03_00_Config_A",
@@ -5090,7 +5277,7 @@ var _monster_2 = {
         },
         "StatsExtra": {
             "SPD": 120.0,
-            "Stance": 40.0
+            "Stance": 14.0
         },
         "Weak": [
             "Phys",
@@ -5137,7 +5324,7 @@ var _monster_2 = {
         },
         "StatsExtra": {
             "SPD": 120.0,
-            "Stance": 40.0
+            "Stance": 14.0
         },
         "Weak": [
             "Phys",
@@ -5393,6 +5580,44 @@ var _monster_2 = {
         },
         "StatsExtra": {
             "Stance": 3.0
+        },
+        "Weak": [
+            "Phys",
+            "Fire",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Ice": 0.2,
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "DebuffRES": {
+            "CTRL": 1.0
+        },
+        "Skills": [
+            100403101,
+            100403102,
+            100403104
+        ],
+        "Rank": "LittleBoss",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_1004030.png",
+        "Figure": "monsterfigure/Monster_1004030.png",
+        "IsComplete": 1
+    },
+    "100403102": {
+        "_id": 100403102,
+        "Key": "Monster_W1_Bronya_00_Config_RL",
+        "Name": "布洛妮娅（完整）",
+        "Desc": "代码受到影响后的完整投影。参照本体为贝洛伯格守护者的继任者，银鬃铁卫的统帅。<br>布洛妮娅（完整）会使用多种战术攻击敌人，并大幅提升友军的作战能力。",
+        "Stats": {
+            "HP": 12.0,
+            "ATK": 12.00006,
+            "DEF": 1.0,
+            "SPD": 143.0,
+            "Stance": 7.0
         },
         "Weak": [
             "Phys",
@@ -5997,6 +6222,74 @@ var _monster_2 = {
             "Fire": 0.2,
             "Ice": 0.2,
             "Wind": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.1,
+        "Skills": [
+            101201001,
+            101201002
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 1,
+        "Icon": "mostericon/Monster_1012010.png",
+        "Figure": "monsterfigure/Monster_1012010.png",
+        "Csxylic": "SCJarilo-VI/1012010"
+    },
+    "101201018": {
+        "_id": 101201018,
+        "Key": "Monster_W1_Mecha02_00_Config",
+        "Name": "自动机兵 · 战犬",
+        "Desc": "以旧世界遗留的科技拼凑制造的自动机器单元，形如某种载具，然而人们似乎早就忘却了它载具的用途。<br>战斗中自动机兵「战犬」能提供支援，回复战友的生命。",
+        "Stats": {
+            "HP": 1.0,
+            "ATK": 12.00006,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 2.0
+        },
+        "Weak": [
+            "Phys",
+            "Elec"
+        ],
+        "RESBase": {
+            "Fire": 0.2,
+            "Ice": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.1,
+        "Skills": [
+            101201001,
+            101201002
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 1,
+        "Icon": "mostericon/Monster_1012010.png",
+        "Figure": "monsterfigure/Monster_1012010.png",
+        "Csxylic": "SCJarilo-VI/1012010"
+    },
+    "101201019": {
+        "_id": 101201019,
+        "Key": "Monster_W1_Mecha02_00_Config",
+        "Name": "自动机兵 · 战犬",
+        "Desc": "以旧世界遗留的科技拼凑制造的自动机器单元，形如某种载具，然而人们似乎早就忘却了它载具的用途。<br>战斗中自动机兵「战犬」能提供支援，回复战友的生命。",
+        "Stats": {
+            "HP": 4.0,
+            "ATK": 12.00006,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 2.0
+        },
+        "Weak": [
+            "Phys",
+            "Elec"
+        ],
+        "RESBase": {
+            "Fire": 0.2,
+            "Ice": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2,
             "Imaginary": 0.2
         },
         "StatusRESBase": 0.1,
@@ -7051,6 +7344,42 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_1012030.png",
         "Csxylic": "SCJarilo-VI/1012030"
     },
+    "101203017": {
+        "_id": 101203017,
+        "Key": "Monster_W1_Mecha01_01_Config",
+        "Name": "自动机兵 · 甲虫",
+        "Desc": "以旧世界遗留的科技拼凑制造的自动机器单元，负责移动的附肢上装置着信号灯，似乎曾用于采集或建造作业。<br>战斗中，自动机兵「甲虫」会创造力场护盾保护自己。",
+        "Stats": {
+            "HP": 2.0,
+            "ATK": 12.00006,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 2.0
+        },
+        "StatsExtra": {
+            "SPD": -25.0
+        },
+        "Weak": [
+            "Elec",
+            "Wind",
+            "Phys"
+        ],
+        "RESBase": {
+            "Fire": 0.2,
+            "Ice": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.1,
+        "Skills": [
+            101203001
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 1,
+        "Icon": "mostericon/Monster_1012030.png",
+        "Figure": "monsterfigure/Monster_1012030.png",
+        "Csxylic": "SCJarilo-VI/1012030"
+    },
     "101301001": {
         "_id": 101301001,
         "Key": "Monster_W1_Mecha03_00_Config",
@@ -8031,6 +8360,46 @@ var _monster_2 = {
         "Desc": "以旧世界遗留的科技拼凑制造的自动机器单元，加装了厚重的铠甲，用于冲锋陷阵保护银鬃铁卫。<br>战斗中，自动机兵「灰熊」会发出信号召来「蜘蛛」合作战斗，同时会积蓄动能发出强力一击。",
         "Stats": {
             "HP": 12.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 120.0,
+            "Stance": 14.0
+        },
+        "Weak": [
+            "Fire",
+            "Wind",
+            "Elec"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "Skills": [
+            101301001,
+            101301002,
+            101301003,
+            101301004,
+            101301009
+        ],
+        "Rank": "Elite",
+        "Camp": 1,
+        "Icon": "mostericon/Monster_1013010.png",
+        "Figure": "monsterfigure/Monster_1013010.png",
+        "Status": [
+            30020010
+        ],
+        "Csxylic": "SCJarilo-VI/1013010"
+    },
+    "101301025": {
+        "_id": 101301025,
+        "Key": "Monster_W1_Mecha03_00_Config",
+        "Name": "自动机兵 · 灰熊",
+        "Desc": "以旧世界遗留的科技拼凑制造的自动机器单元，加装了厚重的铠甲，用于冲锋陷阵保护银鬃铁卫。<br>战斗中，自动机兵「灰熊」会发出信号召来「蜘蛛」合作战斗，同时会积蓄动能发出强力一击。",
+        "Stats": {
+            "HP": 6.5,
             "ATK": 18.0,
             "DEF": 1.0,
             "SPD": 120.0,
@@ -9696,7 +10065,7 @@ var _monster_2 = {
         "_id": 101401301,
         "Key": "Monster_W1_Svarog_00_Config_Fever",
         "Name": "史瓦罗",
-        "Desc": "代码受到影响后的完整投影。参照本体为旧世界的古老遗物，地髓开拓团的时代遗留下的自动控制单元。与大部分无智、只接受指令的机器不同，史瓦罗具有复杂的思考能力。<br>在战斗中，史瓦罗（完整）能召唤各种类型的机械并操控机械臂抓取和控制敌人，对目标进行沉重的打击。",
+        "Desc": "旧世界的古老遗物，地髓开拓团的时代遗留下的自动控制单元。与大部分无智、只接受指令的机器不同，史瓦罗具有复杂的思考能力。<br>在战斗中，史瓦罗会召来机械臂抓取和控制敌人，对目标进行沉重的打击。",
         "Stats": {
             "HP": 25.0,
             "ATK": 18.0,
@@ -9747,7 +10116,7 @@ var _monster_2 = {
         "_id": 101401302,
         "Key": "Monster_W1_Svarog_00_Config_Fever",
         "Name": "史瓦罗",
-        "Desc": "代码受到影响后的完整投影。参照本体为旧世界的古老遗物，地髓开拓团的时代遗留下的自动控制单元。与大部分无智、只接受指令的机器不同，史瓦罗具有复杂的思考能力。<br>在战斗中，史瓦罗（完整）能召唤各种类型的机械并操控机械臂抓取和控制敌人，对目标进行沉重的打击。",
+        "Desc": "旧世界的古老遗物，地髓开拓团的时代遗留下的自动控制单元。与大部分无智、只接受指令的机器不同，史瓦罗具有复杂的思考能力。<br>在战斗中，史瓦罗会召来机械臂抓取和控制敌人，对目标进行沉重的打击。",
         "Stats": {
             "HP": 75.0,
             "ATK": 18.0,
@@ -12053,6 +12422,51 @@ var _monster_2 = {
         ],
         "Csxylic": "SCFragmentumMonsters/1023010"
     },
+    "102301018": {
+        "_id": 102301018,
+        "Key": "Monster_W1_Mecha04_01_Config",
+        "Name": "炽燃徘徊者",
+        "Desc": "徘徊在裂界中的机械单元，但毫无疑问这并非人类技术造就的产物，而是裂界扭曲的力量模仿而成的怪物。<br>炽燃徘徊者的攻击会对处于灼烧状态的敌人造成额外效果。",
+        "Stats": {
+            "HP": 5.5,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 10.0
+        },
+        "Weak": [
+            "Ice",
+            "Elec",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Fire": 0.4,
+            "Wind": 0.2,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "DebuffRES": {
+            "Burn": 1.0
+        },
+        "Skills": [
+            102301001,
+            102301002,
+            102301003,
+            102301004,
+            102301005
+        ],
+        "Rank": "Elite",
+        "Camp": 3,
+        "Icon": "mostericon/Monster_1023010.png",
+        "Figure": "monsterfigure/Monster_1023010.png",
+        "Status": [
+            30020002,
+            210230101,
+            210230102
+        ],
+        "Csxylic": "SCFragmentumMonsters/1023010"
+    },
     "102302001": {
         "_id": 102302001,
         "Key": "Monster_W1_Mecha03_01_Config",
@@ -12554,6 +12968,78 @@ var _monster_2 = {
         ],
         "Csxylic": "SCTheXianzhouLuofu/2002010"
     },
+    "200201007": {
+        "_id": 200201007,
+        "Key": "Monster_W2_Knight01_00_Config",
+        "Name": "云骑巡防士卒",
+        "Desc": "罗浮仙舟云骑军地面巡防部队的成员，手持阵刀，身着轻银打造的铠甲，维护各个洞天的日常秩序。",
+        "Stats": {
+            "HP": 1.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 120.0,
+            "Stance": 2.0
+        },
+        "Weak": [
+            "Fire",
+            "Wind",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Elec": 0.2,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.1,
+        "Skills": [
+            200201001
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 2,
+        "Icon": "mostericon/Monster_2002010.png",
+        "Figure": "monsterfigure/Monster_2002010.png",
+        "Status": [
+            30010041
+        ],
+        "Csxylic": "SCTheXianzhouLuofu/2002010"
+    },
+    "200201008": {
+        "_id": 200201008,
+        "Key": "Monster_W2_Knight01_00_Config",
+        "Name": "云骑巡防士卒",
+        "Desc": "罗浮仙舟云骑军地面巡防部队的成员，手持阵刀，身着轻银打造的铠甲，维护各个洞天的日常秩序。",
+        "Stats": {
+            "HP": 4.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 120.0,
+            "Stance": 2.0
+        },
+        "Weak": [
+            "Fire",
+            "Wind",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Elec": 0.2,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.1,
+        "Skills": [
+            200201001
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 2,
+        "Icon": "mostericon/Monster_2002010.png",
+        "Figure": "monsterfigure/Monster_2002010.png",
+        "Status": [
+            30010041
+        ],
+        "Csxylic": "SCTheXianzhouLuofu/2002010"
+    },
     "200202001": {
         "_id": 200202001,
         "Key": "Monster_W2_Yanqing_01_Config",
@@ -12922,6 +13408,38 @@ var _monster_2 = {
             220020302
         ],
         "Csxylic": "SCTheXianzhouLuofu/2002030"
+    },
+    "200203103": {
+        "_id": 200203103,
+        "Key": "Monster_W2_Valkyrie01_00_Config",
+        "Name": "幽府武弁",
+        "Desc": "追随十王司判官执行任务的武卫。<br>面戴象征冥世来使的黑白绘面，手持铡刀，其攻击一如十王司的使命沉重而不可违逆。",
+        "Stats": {
+            "HP": 2.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 120.0,
+            "Stance": 2.0
+        },
+        "Weak": [
+            "Phys",
+            "Ice",
+            "Wind"
+        ],
+        "RESBase": {
+            "Fire": 0.2,
+            "Elec": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.1,
+        "Skills": [
+            200203101
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_2002030.png",
+        "Figure": "monsterfigure/Monster_2002030.png"
     },
     "200203201": {
         "_id": 200203201,
@@ -13708,7 +14226,7 @@ var _monster_2 = {
         "_id": 200402401,
         "Key": "Monster_W2_Yanqing_03_Config",
         "Name": "云骑骁卫 · 彦卿",
-        "Desc": "代码受到影响后的完整投影。参照本体为将军景元的侍卫，不过总角之年的御剑天才。",
+        "Desc": "将军景元的侍卫，不过总角之年的御剑天才。",
         "Stats": {
             "HP": 75.0,
             "ATK": 18.0,
@@ -14535,8 +15053,8 @@ var _monster_2 = {
         "Name": "金人司阍",
         "Desc": "以古老机巧术铸造的镇守金人。<br>无数岁月前，金人随着仙舟出航求取仙方，监管和辅助人类进行战争——但历尽叛乱后，金人最终为仙舟人所降服。<br>而今所有的金人都被符箓严格宰制，用以把守机要重地。",
         "Stats": {
-            "HP": 10.0,
-            "ATK": 13.84614,
+            "HP": 5.0,
+            "ATK": 18.0,
             "DEF": 1.0,
             "SPD": 100.0,
             "Stance": 10.0
@@ -14568,6 +15086,47 @@ var _monster_2 = {
             220130102
         ],
         "Csxylic": "SCTheXianzhouLuofu/2013010"
+    },
+    "201301101": {
+        "_id": 201301101,
+        "Key": "Monster_W2_Mecha03_00_Config_RLElite",
+        "Name": "金人司阍（错误）",
+        "Desc": "代码受到影响后的错误投影。参照本体为以古老机巧术铸造的镇守金人。<br>无数岁月前，金人随着仙舟出航求取仙方，监管和辅助人类进行战争——但历尽叛乱后，金人最终为仙舟人所降服。<br>而今所有的金人都被符箓严格宰制，用以把守机要重地。",
+        "Stats": {
+            "HP": 7.5,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 120.0,
+            "Stance": 10.0
+        },
+        "Weak": [
+            "Elec",
+            "Wind",
+            "Quantum"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Fire": 0.2,
+            "Ice": 0.2,
+            "Imaginary": 0.4
+        },
+        "StatusRESBase": 0.2,
+        "Skills": [
+            201301101,
+            201301102,
+            201301104
+        ],
+        "Rank": "Elite",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_2013010.png",
+        "Figure": "monsterfigure/Monster_2013010.png",
+        "Status": [
+            30010017,
+            30020013,
+            220130111,
+            220130112
+        ],
+        "IsBug": 1
     },
     "201302001": {
         "_id": 201302001,
@@ -14791,6 +15350,47 @@ var _monster_2 = {
         },
         "StatsExtra": {
             "Stance": 4.0
+        },
+        "Weak": [
+            "Phys",
+            "Elec",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Fire": 0.2,
+            "Ice": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "Skills": [
+            201302001,
+            201302002,
+            201302003,
+            201302004,
+            201302005
+        ],
+        "Rank": "Elite",
+        "Camp": 2,
+        "Icon": "mostericon/Monster_2013020.png",
+        "Figure": "monsterfigure/Monster_2013020.png",
+        "Status": [
+            220020301,
+            220020302
+        ],
+        "Csxylic": "SCTheXianzhouLuofu/2013020"
+    },
+    "201302009": {
+        "_id": 201302009,
+        "Key": "Monster_W2_Valkyrie02_00_Config",
+        "Name": "金人勾魂使",
+        "Desc": "刻录着《十王武经》，听命于十王司的执法金人。<br>血肉易受五阴之苦所执，唯有金铁不动其心，奉行十王敕令不渝。<br>这些金人执法者以力降伏脱离生命秩序的邪物，将之带入幽府，接受判罚，其权限有时甚于判官。",
+        "Stats": {
+            "HP": 6.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 120.0,
+            "Stance": 10.0
         },
         "Weak": [
             "Phys",
@@ -15608,6 +16208,45 @@ var _monster_2 = {
         ],
         "Csxylic": "SCTheXianzhouLuofu/2022020"
     },
+    "202202010": {
+        "_id": 202202010,
+        "Key": "Monster_W2_Abomi02_00_Config",
+        "Name": "「药王秘传」内丹士",
+        "Desc": "潜伏于罗浮仙舟中的秘密传承「药王秘传」的成员。<br>得药炼心，结丹炼己。他们渴求复兴古老的丰饶之秘，令仙舟人跨入下一阶段的进化。",
+        "Stats": {
+            "HP": 1.0,
+            "ATK": 12.00006,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 2.0
+        },
+        "Weak": [
+            "Phys",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Fire": 0.2,
+            "Ice": 0.2,
+            "Elec": 0.4,
+            "Wind": 0.2,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.1,
+        "Skills": [
+            202202001,
+            202202002,
+            202202003
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 2,
+        "Icon": "mostericon/Monster_2022020.png",
+        "Figure": "monsterfigure/Monster_2022020.png",
+        "Status": [
+            220220203,
+            220220204
+        ],
+        "Csxylic": "SCTheXianzhouLuofu/2022020"
+    },
     "202204001": {
         "_id": 202204001,
         "Key": "Monster_W2_Beast01_00_Config",
@@ -15892,6 +16531,43 @@ var _monster_2 = {
         ],
         "Csxylic": "SCTheXianzhouLuofu/2022050"
     },
+    "202205005": {
+        "_id": 202205005,
+        "Key": "Monster_W2_Beast01_01_Config",
+        "Name": "丰饶灵兽 · 奎木",
+        "Desc": "身披烟雾的奔狼，行动飘忽不定。<br>在「建木」上一次伫立时，仙舟人曾以奇术繁育众多异兽珍禽。奎木即为伴随军阵行进的战兽之一。",
+        "Stats": {
+            "HP": 2.0,
+            "ATK": 12.00006,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 3.0
+        },
+        "Weak": [
+            "Fire",
+            "Wind",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Elec": 0.2,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.1,
+        "Skills": [
+            202205001,
+            202205002
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 2,
+        "Icon": "mostericon/Monster_2022050.png",
+        "Figure": "monsterfigure/Monster_2022050.png",
+        "Status": [
+            30020004
+        ],
+        "Csxylic": "SCTheXianzhouLuofu/2022050"
+    },
     "202206001": {
         "_id": 202206001,
         "Key": "Monster_W2_Abomi03_00_Config",
@@ -16078,6 +16754,39 @@ var _monster_2 = {
             "Ice": 0.2,
             "Elec": 0.2,
             "Wind": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.1,
+        "Skills": [
+            202206001
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 2,
+        "Icon": "mostericon/Monster_2022060.png",
+        "Figure": "monsterfigure/Monster_2022060.png",
+        "Csxylic": "SCTheXianzhouLuofu/2022060"
+    },
+    "202206008": {
+        "_id": 202206008,
+        "Key": "Monster_W2_Abomi03_00_Config",
+        "Name": "「药王秘传」器元士",
+        "Desc": "潜伏于罗浮仙舟中的秘密传承「药王秘传」的成员。<br>借器修道，与之连同一体。他们渴求复兴古老的丰饶之秘，令仙舟人跨入下一阶段的进化。",
+        "Stats": {
+            "HP": 4.0,
+            "ATK": 12.00006,
+            "DEF": 1.0,
+            "SPD": 83.0,
+            "Stance": 3.0
+        },
+        "Weak": [
+            "Phys",
+            "Ice",
+            "Wind"
+        ],
+        "RESBase": {
+            "Fire": 0.2,
+            "Elec": 0.2,
+            "Quantum": 0.2,
             "Imaginary": 0.2
         },
         "StatusRESBase": 0.1,
@@ -16939,7 +17648,7 @@ var _monster_2 = {
         "Name": "「药王秘传」炼形者",
         "Desc": "渴求复兴古老的丰饶之秘，并引领仙舟人再度踏上解脱登仙大道的修炼者。<br>如今，他们的愿望得遂。受赐于古老神迹的力量，以其为甲胄、为武器，并触及了长生不死的秘密。",
         "Stats": {
-            "HP": 11.5,
+            "HP": 6.0,
             "ATK": 18.0,
             "DEF": 1.0,
             "SPD": 120.0,
@@ -18850,6 +19559,46 @@ var _monster_2 = {
         ],
         "Csxylic": "SCDreamjoltTroupe/3002010"
     },
+    "300201005": {
+        "_id": 300201005,
+        "Key": "Monster_W3_TV_00_Config",
+        "Name": "惊梦剧团的圆幕先生",
+        "Desc": "匹诺康尼的服务器械，因梦境中的情绪干扰而陷入失控。<br>原本是电视节目中的娱乐演员，失控后仍在演绎自己多变的身份，为观众带来惊喜或是惊吓。",
+        "Stats": {
+            "HP": 1.0,
+            "ATK": 12.00006,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 3.0
+        },
+        "Weak": [
+            "Ice",
+            "Elec",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Fire": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.1,
+        "Skills": [
+            300201001,
+            300201002,
+            300201003,
+            300201004
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 10,
+        "Icon": "mostericon/Monster_3002010.png",
+        "Figure": "monsterfigure/Monster_3002010.png",
+        "Status": [
+            230020101,
+            230020102
+        ],
+        "Csxylic": "SCDreamjoltTroupe/3002010"
+    },
     "300203001": {
         "_id": 300203001,
         "Key": "Monster_W2_Beast01_03_Config",
@@ -19081,6 +19830,44 @@ var _monster_2 = {
         ],
         "Csxylic": "SCDreamjoltTroupe/3002030"
     },
+    "300203009": {
+        "_id": 300203009,
+        "Key": "Monster_W2_Beast01_03_Config",
+        "Name": "惊梦剧团的气泡锂犬",
+        "Desc": "匹诺康尼的服务器械，因梦境中的情绪干扰而陷入失控。<br>原本是「苏乐达」汽水的派送员，失控后仍在挥洒甜蜜，让所有人都来品尝美味的饮品。",
+        "Stats": {
+            "HP": 2.0,
+            "ATK": 12.00006,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 3.0
+        },
+        "Weak": [
+            "Phys",
+            "Elec",
+            "Wind"
+        ],
+        "RESBase": {
+            "Fire": 0.2,
+            "Ice": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.1,
+        "Skills": [
+            300203001,
+            300203002,
+            300203003
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 10,
+        "Icon": "mostericon/Monster_3002030.png",
+        "Figure": "monsterfigure/Monster_3002030.png",
+        "Status": [
+            230020301
+        ],
+        "Csxylic": "SCDreamjoltTroupe/3002030"
+    },
     "300204001": {
         "_id": 300204001,
         "Key": "Monster_W3_Clock_00_Config",
@@ -19089,6 +19876,40 @@ var _monster_2 = {
         "Stats": {
             "HP": 3.5,
             "ATK": 14.99994,
+            "DEF": 1.0,
+            "SPD": 80.0,
+            "Stance": 3.0
+        },
+        "Weak": [
+            "Elec",
+            "Quantum"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Fire": 0.2,
+            "Ice": 0.2,
+            "Wind": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.1,
+        "Skills": [
+            300204001,
+            300204002,
+            300204003
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 10,
+        "Icon": "mostericon/Monster_3002040.png",
+        "Figure": "monsterfigure/Monster_3002040.png"
+    },
+    "300204002": {
+        "_id": 300204002,
+        "Key": "Monster_W3_Clock_00_Config",
+        "Name": "惊梦剧团的发条暴徒",
+        "Desc": "匹诺康尼的服务器械，因梦境中的情绪干扰而陷入失控。<br>原本是「白日梦」酒店的服务生，失控后仍在履行报时的职责，用最直接的方式将睡梦惊醒。",
+        "Stats": {
+            "HP": 4.0,
+            "ATK": 12.00006,
             "DEF": 1.0,
             "SPD": 80.0,
             "Stance": 3.0
@@ -19512,6 +20333,77 @@ var _monster_2 = {
         "Icon": "mostericon/Monster_3003030.png",
         "Figure": "monsterfigure/Monster_3003030.png"
     },
+    "300303101": {
+        "_id": 300303101,
+        "Key": "Monster_W3_Figure_02_Config",
+        "Name": "「身陷樊笼的往昔」",
+        "Desc": "美梦剧团中扮饰囚徒的艺者。本应于「谐乐大典」之中献演，如今却被「秩序」所缚，上演着关于「过去」的剧目。往昔是不朽的锁链，安宁的火苗在笼中点亮，以烛光招引司狱的权臣。",
+        "Stats": {
+            "HP": 55.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 90.0,
+            "Stance": 6.0
+        },
+        "Weak": [
+            "Fire",
+            "Elec",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "Skills": [
+            300303101,
+            300303102,
+            300303103,
+            300303104
+        ],
+        "Rank": "Elite",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_3003030.png",
+        "Figure": "monsterfigure/Monster_3003030.png"
+    },
+    "300304101": {
+        "_id": 300304101,
+        "Key": "Monster_W3_Figure_00_Config",
+        "Name": "「同音共律的来日」",
+        "Desc": "美梦剧团中演奏谐乐的琴师。本应于「谐乐大典」之中献奏，如今却被「秩序」所缚，上演着关于「未来」的剧目。来日是永恒的长歌，幸福的愿景汇于弦上，以琴声呼唤谱曲的君王。",
+        "Stats": {
+            "HP": 55.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 90.0,
+            "Stance": 8.0
+        },
+        "Weak": [
+            "Phys",
+            "Fire",
+            "Elec"
+        ],
+        "RESBase": {
+            "Ice": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "Skills": [
+            300304101,
+            300304102,
+            300304103,
+            300304104,
+            300304105
+        ],
+        "Rank": "Elite",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_3003040.png",
+        "Figure": "monsterfigure/Monster_3003040.png"
+    },
     "300305001": {
         "_id": 300305001,
         "Key": "Monster_W3_Figure_01_Config",
@@ -19547,6 +20439,41 @@ var _monster_2 = {
         ],
         "Rank": "Elite",
         "Camp": 10,
+        "Icon": "mostericon/Monster_3003050.png",
+        "Figure": "monsterfigure/Monster_3003050.png"
+    },
+    "300305101": {
+        "_id": 300305101,
+        "Key": "Monster_W3_Figure_01_Config",
+        "Name": "「醉于盛会的此刻」",
+        "Desc": "美梦剧团中取悦宾客的酒侍。本应于「谐乐大典」之中献杯，如今却被「秩序」所缚，上演着关于「当下」的剧目。此刻是彻夜的欢宴，喜乐的渴望在杯中荡漾，以佳酿进献设宴的主人。",
+        "Stats": {
+            "HP": 55.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 110.0,
+            "Stance": 6.0
+        },
+        "Weak": [
+            "Phys",
+            "Fire",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Ice": 0.2,
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "Skills": [
+            300305101,
+            300305102,
+            300305104,
+            300305105
+        ],
+        "Rank": "Elite",
+        "Camp": 0,
         "Icon": "mostericon/Monster_3003050.png",
         "Figure": "monsterfigure/Monster_3003050.png"
     },
@@ -20563,6 +21490,54 @@ var _monster_2 = {
         "Stats": {
             "HP": 73.0,
             "ATK": 14.99994,
+            "DEF": 1.0,
+            "SPD": 120.0,
+            "Stance": 20.0
+        },
+        "Weak": [
+            "Elec",
+            "Quantum",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Fire": 0.2,
+            "Ice": 0.2,
+            "Wind": 0.2
+        },
+        "StatusRESBase": 0.3,
+        "DebuffRES": {
+            "CTRL": 0.5
+        },
+        "Skills": [
+            302402001,
+            302402002,
+            302402003,
+            302402004,
+            302402005,
+            302402006,
+            302402007
+        ],
+        "Rank": "LittleBoss",
+        "Camp": 5,
+        "Icon": "mostericon/Monster_3024020.png",
+        "Figure": "monsterfigure/Monster_3024020.png",
+        "Status": [
+            230240201,
+            230240202,
+            230240203,
+            230240204
+        ],
+        "Csxylic": "SCStellaronHunters/3024020"
+    },
+    "302402004": {
+        "_id": 302402004,
+        "Key": "Monster_W3_Sam_00_Config",
+        "Name": "「星核猎手」萨姆",
+        "Desc": "「星核猎手」的一员，身着沉重装甲的神秘战士。他的铁甲能够释放炽焰，点燃战场，发动烈火般的攻势。",
+        "Stats": {
+            "HP": 25.0,
+            "ATK": 18.0,
             "DEF": 1.0,
             "SPD": 120.0,
             "Stance": 20.0
@@ -27097,6 +28072,52 @@ var _monster_2 = {
         ],
         "Csxylic": "SCFragmentumMonsters/8003020"
     },
+    "800302020": {
+        "_id": 800302020,
+        "Key": "Monster_XP_Elite01_00_Config",
+        "Name": "外宇宙之炎",
+        "Desc": "不属此世的怪异生命，自星核带来的裂界中成长，寄生在世界的根基结构中汲取能量，其甲胄外壳上燃烧着星辰内核的烈焰。<br>在战斗中，外宇宙之炎能轻易将敌人焚作灰烬。",
+        "Stats": {
+            "HP": 10.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 120.0,
+            "Stance": 10.0
+        },
+        "StatsExtra": {
+            "Stance": -3.0
+        },
+        "Weak": [
+            "Phys",
+            "Ice",
+            "Quantum"
+        ],
+        "RESBase": {
+            "Fire": 0.4,
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "DebuffRES": {
+            "Burn": 1.0
+        },
+        "Skills": [
+            800302001,
+            800302002,
+            800302003,
+            800302004
+        ],
+        "Rank": "Elite",
+        "Camp": 3,
+        "Icon": "mostericon/Monster_8003020.png",
+        "Figure": "monsterfigure/Monster_8003020.png",
+        "Status": [
+            280030202,
+            280030203
+        ],
+        "Csxylic": "SCFragmentumMonsters/8003020"
+    },
     "800303001": {
         "_id": 800303001,
         "Key": "Monster_XP_Elite02_00_Config",
@@ -27854,7 +28875,7 @@ var _monster_2 = {
         "Name": "守护者之影（错误）",
         "Desc": "代码受到影响后的错误投影。参照本体为由星核力量幻造而成的虚影，执行着令裂界不断扩张的意志。<br>智慧生命的欲求在裂界中投影形成的活体能量，犹如一颗沙砾在蚌壳中凝成了珠贝。这股力量四处徘徊，漫无目的，直到感受到其主的意志才会听令行事。",
         "Stats": {
-            "HP": 13.0,
+            "HP": 6.5,
             "ATK": 18.0,
             "DEF": 1.0,
             "SPD": 144.0,
@@ -28382,7 +29403,7 @@ var _monster_2 = {
         "Name": "蚕食者之影",
         "Desc": "由星核力量幻造而成的虚影，执行着令裂界不断扩张的意志。<br>智慧生命的欲求在裂界中投影形成的活体能量，犹如一颗沙砾在蚌壳中凝成了珠贝。然而驱动它的这股欲望早已扭曲，模糊不清。",
         "Stats": {
-            "HP": 20.0,
+            "HP": 6.0,
             "ATK": 18.0,
             "DEF": 1.0,
             "SPD": 172.0,
@@ -30590,6 +31611,40 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_8012010.png",
         "Csxylic": "SCAntimatterRegion/8012010"
     },
+    "801201030": {
+        "_id": 801201030,
+        "Key": "Monster_AML_Minion02_00_Config",
+        "Name": "虚卒 · 掠夺者",
+        "Desc": "尚未死灭的战士经「战争熔炉」的重铸获得了名为「毁灭」的力量，反物质补足了他们的残躯，负粒子在其躯体中震荡。<br>「反物质军团」的基本作战单元，「毁灭」意志的具现化，遵从破坏本能行事，具有强烈的攻击性。",
+        "Stats": {
+            "HP": 1.0,
+            "ATK": 12.00006,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 2.0
+        },
+        "Weak": [
+            "Fire",
+            "Elec"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.1,
+        "Skills": [
+            801201001,
+            801201002
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 6,
+        "Icon": "mostericon/Monster_8012010.png",
+        "Figure": "monsterfigure/Monster_8012010.png",
+        "Csxylic": "SCAntimatterRegion/8012010"
+    },
     "801202001": {
         "_id": 801202001,
         "Key": "Monster_AML_Minion03_00_Config",
@@ -31194,6 +32249,42 @@ var _monster_2 = {
             280120201
         ]
     },
+    "801202104": {
+        "_id": 801202104,
+        "Key": "Monster_AML_Minion03_00_Config",
+        "Name": "虚卒 · 篡改者",
+        "Desc": "成功挺受住湮灭效应的 「虚卒」，正反粒子以诡异的形态在其身上达成了短暂的平衡，比「掠夺者」拥有更加特殊的力量。<br>「反物质军团」的基本作战单元，拥有智能，能够在小范围内控制「掠夺者」的行动。",
+        "Stats": {
+            "HP": 4.0,
+            "ATK": 9.0,
+            "DEF": 1.0,
+            "SPD": 120.0,
+            "Stance": 2.0
+        },
+        "Weak": [
+            "Fire",
+            "Ice"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.1,
+        "Skills": [
+            801202101,
+            801202102
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_8012020.png",
+        "Figure": "monsterfigure/Monster_8012020.png",
+        "Status": [
+            280120201
+        ]
+    },
     "801203001": {
         "_id": 801203001,
         "Key": "Monster_AML_Minion04_00_Config",
@@ -31480,6 +32571,44 @@ var _monster_2 = {
         },
         "StatsExtra": {
             "SPD": 10.0
+        },
+        "Weak": [
+            "Fire",
+            "Ice",
+            "Quantum"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.1,
+        "Skills": [
+            801203001,
+            801203002
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 6,
+        "Icon": "mostericon/Monster_8012030.png",
+        "Figure": "monsterfigure/Monster_8012030.png",
+        "Status": [
+            280120301,
+            280120302
+        ],
+        "Csxylic": "SCAntimatterRegion/8012030"
+    },
+    "801203009": {
+        "_id": 801203009,
+        "Key": "Monster_AML_Minion04_00_Config",
+        "Name": "虚卒 · 抹消者",
+        "Desc": "死亡之后遭遇裂界侵蚀的躯壳残骸，其生命体征虽发生改变，但依然在执行抹消的指令。<br>虚卒 · 抹消者会对命中的敌人添加标记，使其在攻击中受到额外的伤害。",
+        "Stats": {
+            "HP": 2.0,
+            "ATK": 12.00006,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 3.0
         },
         "Weak": [
             "Fire",
@@ -32294,6 +33423,47 @@ var _monster_2 = {
             "Ice": 0.2,
             "Wind": 0.2,
             "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "Skills": [
+            801301001,
+            801301002,
+            801301003,
+            801301004,
+            801301005
+        ],
+        "Rank": "Elite",
+        "Camp": 6,
+        "Icon": "mostericon/Monster_8013010.png",
+        "Figure": "monsterfigure/Monster_8013010.png",
+        "Status": [
+            30020027,
+            280130101
+        ],
+        "Csxylic": "SCAntimatterRegion/8013010"
+    },
+    "801301022": {
+        "_id": 801301022,
+        "Key": "Monster_AML_Elite01_00_Config",
+        "Name": "虚卒 · 践踏者",
+        "Desc": "「反物质军团」利用「战争熔炉」将战士与古兽的残片融合重铸后的产物。<br> 虽数量相对稀少，但兼具战士的智能与古兽的力量与机动性，其嘶鸣能够将大量虚卒召唤而来。",
+        "Stats": {
+            "HP": 5.5,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 10.0
+        },
+        "Weak": [
+            "Phys",
+            "Wind",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Fire": 0.2,
+            "Ice": 0.2,
+            "Elec": 0.2,
+            "Quantum": 0.2
         },
         "StatusRESBase": 0.2,
         "Skills": [
@@ -33208,7 +34378,7 @@ var _monster_2 = {
         "Name": "资深员工 · 组长",
         "Desc": "「星际和平公司」的资深员工，级别至少是项目组的小组长。驾驶的机甲属于公有资产，一旦损坏需要自费赔偿。工资尚可，足够在公司旗下的企业舰上租下一室一厅的单间。",
         "Stats": {
-            "HP": 16.0,
+            "HP": 8.0,
             "ATK": 18.0,
             "DEF": 1.0,
             "SPD": 120.0,

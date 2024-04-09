@@ -9094,22 +9094,36 @@ var _monsterskill = {
         ],
         "S": "[ 7.5 ]"
     },
+    "302501013": {
+        "Key": "SkillP01",
+        "Name": "",
+        "Desc": "",
+        "P": "3",
+        "SP": 0,
+        "EE": [
+            23025014
+        ],
+        "S": "[ 0.3 , 0.6 , 9 , 0.5 ]"
+    },
     "302501014": {
         "Key": "SkillP02",
         "Name": "Talent 1",
         "Desc": "召喚物が受けるダメージはすべてピノコニーボスが負担する。自身と召喚物が弱点撃破された時、行動がさらに遅延する。さらに自身の靭性が1層撃破されるごとに、味方に「バリア状態」を付与する。",
-        "P": "1 2 3",
+        "P": "1 2",
         "SP": 0,
         "DMG": [
             4
         ],
         "DEFIgnore": 1,
+        "EE": [
+            23025014
+        ],
         "S": "[ 0.75 , 0.5 , 1 , 4 , 2 ]"
     },
     "302501101": {
         "Key": "Skill01",
         "Name": "Ability 1",
-        "Desc": "Deals minor Imaginary DMG to a single target.",
+        "Desc": "指定した味方単体に少量の虚数属性ダメージを与える。",
         "P": "1",
         "SP": 10.0,
         "Elem": "Imaginary",
@@ -9118,7 +9132,7 @@ var _monsterskill = {
     "302501102": {
         "Key": "Skill02",
         "Name": "Ability 2",
-        "Desc": "Deals Imaginary DMG to all targets.",
+        "Desc": "味方全体に虚数属性ダメージを与える。",
         "P": "1",
         "SP": 10.0,
         "Elem": "Imaginary",
@@ -9517,9 +9531,10 @@ var _monsterskill = {
         "P": "1",
         "SP": 10.0,
         "EE": [
+            23025011,
             23025011
         ],
-        "S": "[ 1.2 , 2 , 0.5 , 0.25 ]"
+        "S": "[ 1.2 , 2 , 0.5 , 0.35 ]"
     },
     "300304003": {
         "Key": "Skill03",
@@ -9545,9 +9560,10 @@ var _monsterskill = {
         "SP": 15.0,
         "Threat": true,
         "EE": [
+            23025011,
             23025011
         ],
-        "S": "[ 0.5 , 0.6 , 2 ]"
+        "S": "[ 0.5 , 0.5 , 2 ]"
     },
     "300305001": {
         "Key": "Skill01",
@@ -9560,7 +9576,7 @@ var _monsterskill = {
             23003051,
             23003052
         ],
-        "S": "[ 1 , 2 , 1.35 , 3 , 3 ]"
+        "S": "[ 1 , 2 , 1.2 , 3 , 3 ]"
     },
     "300305002": {
         "Key": "Skill02",
@@ -9573,7 +9589,7 @@ var _monsterskill = {
             23003051,
             23003052
         ],
-        "S": "[ 1 , 2 , 1.35 ]"
+        "S": "[ 1 , 2 , 1.2 ]"
     },
     "300305004": {
         "Key": "Skill04",
@@ -9586,7 +9602,7 @@ var _monsterskill = {
             23003051,
             23003052
         ],
-        "S": "[ 1 , 2 , 1.35 ]"
+        "S": "[ 1 , 2 , 1.2 ]"
     },
     "300305005": {
         "Key": "Skill05",
@@ -9619,14 +9635,14 @@ var _monsterskill = {
     "300202002": {
         "Key": "PassiveSkill02",
         "Name": "Dreamjolt Prizepool",
-        "Desc": "指定されたタイプの攻撃で致命攻撃を受けると、攻撃タイプに応じて異なる効果が発動する。",
+        "Desc": "",
         "P": "1",
         "SP": 0
     },
     "300202003": {
         "Key": "Skill01",
         "Name": "Lost the 50/50!",
-        "Desc": "通常攻撃で致命攻撃を受けた時、味方のSPを回復する。",
+        "Desc": "通常攻撃、または持続ダメージで致命攻撃を受けた時、味方のSPを回復する。",
         "P": "1",
         "SP": 0,
         "S": "[ 2 ]"
@@ -9641,8 +9657,8 @@ var _monsterskill = {
     },
     "300202005": {
         "Key": "Skill03",
-        "Name": "Here Come the Goods!",
-        "Desc": "必殺技で致命攻撃を受けた時、味方全体のEPを回復する。",
+        "Name": "Here's the Gold!",
+        "Desc": "必殺技で致命攻撃を受けた時、味方全体のEPとSPを回復する。",
         "P": "1",
         "SP": 0,
         "S": "[ 2 , 20 ]"
@@ -9665,14 +9681,14 @@ var _monsterskill = {
     "301204001": {
         "Key": "Skill01",
         "Name": "Crowned in Mortal Name",
-        "Desc": "Possesses a single enemy target and applies the Deception's Crown state, dispels the target's control effect and restoring their Toughness.",
+        "Desc": "指定した敵単体に憑依し、「虚飾の冠」を付与する。その敵にある行動制限系デバフを解除し、靭性を回復させる。",
         "P": "1",
         "SP": 0
     },
     "301204003": {
         "Key": "SkillP01",
         "Name": "The Authentic Plunges",
-        "Desc": "Enemies in the Deception's Crown state restore HP after being attacked but additionally gain Physical and Fire-Type Weaknesses, and take increased Break DMG. When this target is defeated or Weakness Broken, dispels the Deception's Crown state and defeats Insatiable Vanity.",
+        "Desc": "「虚飾の冠」状態の敵は攻撃を受けた後にHPを回復するが、物理と炎属性を弱点として付与され、受ける弱点撃破ダメージがアップする。その敵が倒される、または弱点撃破される時、「虚飾の冠」を解除し、同時に「満足なき虚栄心」も倒される。",
         "P": "1",
         "SP": 0,
         "S": "[ 0.35 , 1 ]"
@@ -10109,7 +10125,7 @@ var _monsterskill = {
         "P": "1",
         "SP": 10.0,
         "Elem": "Phys",
-        "S": "[ 3.6 , 0.3 ]"
+        "S": "[ 3.2 , 0 ]"
     },
     "300303102": {
         "Key": "Skill03",
@@ -10118,7 +10134,7 @@ var _monsterskill = {
         "P": "1",
         "SP": 10.0,
         "Elem": "Phys",
-        "S": "[ 3 , 0.3 ]"
+        "S": "[ 2.8 , 0 ]"
     },
     "300303103": {
         "Key": "Skill04",
@@ -10145,7 +10161,7 @@ var _monsterskill = {
         "P": "1",
         "SP": 5.0,
         "Elem": "Imaginary",
-        "S": "[ 3 ]"
+        "S": "[ 2.8 ]"
     },
     "300304102": {
         "Key": "Skill02",
@@ -10154,9 +10170,10 @@ var _monsterskill = {
         "P": "1",
         "SP": 10.0,
         "EE": [
+            23025011,
             23025011
         ],
-        "S": "[ 1.2 , 2 , 0.5 , 0.25 ]"
+        "S": "[ 1.2 , 2 , 0.5 , 0.35 ]"
     },
     "300304103": {
         "Key": "Skill03",
@@ -10165,7 +10182,7 @@ var _monsterskill = {
         "P": "1",
         "SP": 15.0,
         "Elem": "Imaginary",
-        "S": "[ 4 ]"
+        "S": "[ 3.6 ]"
     },
     "300304104": {
         "Key": "Skill04",
@@ -10182,9 +10199,10 @@ var _monsterskill = {
         "SP": 15.0,
         "Threat": true,
         "EE": [
+            23025011,
             23025011
         ],
-        "S": "[ 0.5 , 0.6 , 2 ]"
+        "S": "[ 0.5 , 0.5 , 2 ]"
     },
     "300305101": {
         "Key": "Skill01",
@@ -10197,7 +10215,7 @@ var _monsterskill = {
             23003051,
             23003052
         ],
-        "S": "[ 1 , 2 , 1.1 , 3 , 3 ]"
+        "S": "[ 1 , 2 , 0.9 , 3 , 3 ]"
     },
     "300305102": {
         "Key": "Skill02",
@@ -10210,7 +10228,7 @@ var _monsterskill = {
             23003051,
             23003052
         ],
-        "S": "[ 1 , 2 , 1.1 ]"
+        "S": "[ 1 , 2 , 0.9 ]"
     },
     "300305104": {
         "Key": "Skill04",
@@ -10223,7 +10241,7 @@ var _monsterskill = {
             23003051,
             23003052
         ],
-        "S": "[ 1 , 2 , 1.1 ]"
+        "S": "[ 1 , 2 , 0.9 ]"
     },
     "300305105": {
         "Key": "Skill05",
@@ -10238,7 +10256,7 @@ var _monsterskill = {
     "302501104": {
         "Key": "Skill04",
         "Name": "Ability 4",
-        "Desc": "Enters the Charge state. Uses \"Footloose\" in the next turn.",
+        "Desc": "チャージ状態に入り、次のターンで「軽やかに舞うような」を発動する。",
         "P": "1",
         "SP": 0
     },
@@ -10257,6 +10275,9 @@ var _monsterskill = {
         "Desc": "The DMG dealt to the Echoes of Faded Dreams is taken by the Harmonious Choirinstead. When this unit and Echoes of Faded Dreams get Weakness Broken, additionally delays action. For every stack of this unit's Toughness that is broken, applies the Walk in Light state to friendly units.",
         "P": "1",
         "SP": 0,
+        "EE": [
+            23025014
+        ],
         "S": "[ 0.75 , 0.5 , 1 , 4 , 2 ]"
     },
     "300302001": {
@@ -10552,7 +10573,7 @@ var _monsterskill = {
     "302501201": {
         "Key": "Skill01",
         "Name": "Ability 1",
-        "Desc": "Deals minor Imaginary DMG to a single target.",
+        "Desc": "指定した味方単体に少量の虚数属性ダメージを与える。",
         "P": "1 2",
         "SP": 10.0,
         "Elem": "Imaginary",
@@ -10564,7 +10585,7 @@ var _monsterskill = {
     "302501202": {
         "Key": "Skill02",
         "Name": "Ability 2",
-        "Desc": "Deals Imaginary DMG to all targets.",
+        "Desc": "味方全体に虚数属性ダメージを与える。",
         "P": "1 2",
         "SP": 10.0,
         "Elem": "Imaginary",
@@ -10591,21 +10612,21 @@ var _monsterskill = {
     "302501204": {
         "Key": "Skill04",
         "Name": "Ability 4",
-        "Desc": "Enters the Charge state. Uses \"Footloose\" in the next turn.",
+        "Desc": "チャージ状態に入り、次のターンで「軽やかに舞うような」を発動する。",
         "P": "1",
         "SP": 0
     },
     "302501205": {
         "Key": "Skill042",
         "Name": "Ability 8",
-        "Desc": "Enters the Charge state. Uses \"Stormfall\" in the next turn.",
+        "Desc": "チャージ状態に入り、次のターンで「嵐のような」を発動する。",
         "P": "2",
         "SP": 0
     },
     "302501206": {
         "Key": "Skill05",
         "Name": "Ability 5",
-        "Desc": "Makes all Echoes of Faded Dreams that can take action deal Imaginary DMG to a single target. After using an ability, restores Toughness for Echoes of Faded Dreams.",
+        "Desc": "Makes all summons that can take action deal Imaginary DMG to a single target. If there are no summons that can take action, then this ability would fail to launch. After using an ability, restores Toughness for summons.",
         "P": "1",
         "SP": 0,
         "Threat": true,
@@ -10617,7 +10638,7 @@ var _monsterskill = {
     "302501208": {
         "Key": "Skill06",
         "Name": "Ability 6",
-        "Desc": "Deals Imaginary DMG to all targets, and makes all Echoes of Faded Dreams that can take action deal Imaginary DMG to all targets. After using an ability, restores Toughness for Echoes of Faded Dreams.",
+        "Desc": "味方全体に虚数属性ダメージを与え、さらに行動可能なすべての「往日の夢のこだま」が味方全体に虚数属性ダメージを与える。スキルを発動した後、「往日の夢のこだま」の靭性が回復する。",
         "P": "2",
         "SP": 15.0,
         "Elem": "Imaginary",
@@ -10631,7 +10652,7 @@ var _monsterskill = {
     "302501209": {
         "Key": "Skill07",
         "Name": "Ability 7",
-        "Desc": "Enters the Thus Does Radiance Bask State, gains a Shield, increases the DMG dealt, decreases the DMG taken, and makes Toughness immune to reduction.",
+        "Desc": "Enters the Buff State, gains a Shield, increases the DMG dealt, decreases the DMG taken, and makes Toughness immune to reduction.",
         "P": "2",
         "SP": 0,
         "S": "[ 0.125 , 0.3 , 0.75 ]"
@@ -10639,7 +10660,7 @@ var _monsterskill = {
     "302501211": {
         "Key": "Skill09",
         "Name": "Ability 9",
-        "Desc": "Enters the Charge state. After 7 turns, uses \"Primordial Promise.\"",
+        "Desc": "チャージ状態に入り、7ターン後に「初めに行為ありき」を発動する。",
         "P": "3",
         "SP": 0
     },
@@ -10655,18 +10676,32 @@ var _monsterskill = {
         "DMG": [
             10.4
         ],
-        "S": "[ 8 ]"
+        "S": "[ 7 ]"
+    },
+    "302501213": {
+        "Key": "SkillP01",
+        "Name": "Talent 2",
+        "Desc": "While the Penacony Boss is in the Charged state, it will immediately take action after every action taken by targets and becomes immune to action delay effects caused by targets. When it becomes Weakness Broken, its action is additionally delayed. Moreover, after one stack of its Toughness is Broken, it applies the Shield state to targets.",
+        "P": "3",
+        "SP": 0,
+        "EE": [
+            23025014
+        ],
+        "S": "[ 0.3 , 0.6 , 9 , 0.9 ]"
     },
     "302501214": {
         "Key": "SkillP02",
         "Name": "Talent 1",
-        "Desc": "The DMG dealt to the Echoes of Faded Dreams is taken by the Harmonious Choirinstead. When this unit and Echoes of Faded Dreams get Weakness Broken, additionally delays action. For every stack of this unit's Toughness that is broken, applies the Walk in Light state to friendly units.",
-        "P": "1 2 3",
+        "Desc": "The DMG dealt to the summons is taken by Penacony Boss instead. When this unit and the summons get Weakness Broken, additionally delays action. For every stack of this unit's Toughness that is broken, apply Shield state to friendly units.",
+        "P": "1 2",
         "SP": 0,
         "DMG": [
             4
         ],
         "DEFIgnore": 1,
+        "EE": [
+            23025014
+        ],
         "S": "[ 0.75 , 0.5 , 1 , 4 , 2 ]"
     },
     "300401002": {
@@ -10675,12 +10710,12 @@ var _monsterskill = {
         "Desc": "戦闘に入る時、味方を1体選んで「司律」にする。「司律」はターンごとに再行動でき、速度が小幅アップする。「司律」が弱点撃破された時、そのターゲットの行動順を遅らせ、再度「秩序の傀儡」を選んで「司律」にする。すべての「秩序の傀儡」が弱点撃破状態になった時、自身にダメージを与え、すべての「秩序の傀儡」の行動順をさらに遅らせ、被ダメージをアップさせる。任意の「秩序の傀儡」が弱点撃破状態から回復した時、再び「司律」に選ばれる。",
         "P": "1",
         "SP": 0,
-        "S": "[ 1.75 , 0.15 , 0.15 , 1 , 0.6 ]"
+        "S": "[ 1.75 , 0.1 , 0.15 , 1 , 0.5 ]"
     },
     "300401004": {
         "Key": "Skill02",
         "Name": "Enact, Heed Thy Command",
-        "Desc": "アクションバーに「戒め」を追加する。「戒め」が行動するたび、フィールド上のすべての「秩序の傀儡」の行動制限系デバフと弱点撃破状態を解除し、「宴に酔いしれる現在」を即座に行動させ、「旋律に捧ぐ舞」を発動する。「秩序の傀儡」が1体弱点撃破されるたび、「戒め」の行動が小幅遅延される。",
+        "Desc": "アクションバーに「戒め」を追加する。「戒め」が行動するたび、フィールド上のすべての「秩序の傀儡」の行動制限系デバフと弱点撃破状態を解除し、「旋律に捧ぐ舞」を発動する。「秩序の傀儡」が1体弱点撃破されるたび、「戒め」の行動が小幅遅延される。",
         "P": "2",
         "SP": 0,
         "S": "[ 70 , 0.25 ]"
@@ -10698,15 +10733,6 @@ var _monsterskill = {
         "Desc": "今回の戦闘において、「過去、今、そして永遠に在る演目」は全ての「秩序の傀儡」とHPを共有する。",
         "P": "1 2",
         "SP": 0
-    },
-    "102302201": {
-        "Key": "Skill01",
-        "Name": "",
-        "Desc": "",
-        "P": "1",
-        "SP": 10.0,
-        "Elem": "Ice",
-        "S": "[ 0.5 ]"
     },
     "302402201": {
         "Key": "Skill01",
@@ -10771,7 +10797,7 @@ var _monsterskill = {
     },
     "300401005": {
         "Key": "Skill05",
-        "Name": "Dance for the Unity",
+        "Name": "Dance for Sole Codex",
         "Desc": "指定する味方全体を高確率で【<u>盲目の宴</u>】または【<u>宴の罪</u>】状態にする。味方全体を高確率で【異夢】状態にし、味方全体に大量の物理ダメージを与える。",
         "P": "2",
         "SP": 0,
@@ -10779,12 +10805,13 @@ var _monsterskill = {
         "EE": [
             23025011,
             23003051,
-            23003052
+            23003052,
+            23025011
         ]
     },
     "200402401": {
         "Key": "Skill01",
-        "Name": "",
+        "Name": "Rapturous Wind",
         "Desc": "指定した味方単体に氷属性ダメージを与える。彦卿とすべての飛剣が「冷光」を1層獲得し、与ダメージが小幅アップする。",
         "P": "1 2",
         "SP": 10.0,
@@ -10836,7 +10863,7 @@ var _monsterskill = {
     },
     "100402701": {
         "Key": "Skill01",
-        "Name": "",
+        "Name": "Fist of Conviction",
         "Desc": "指定した味方単体に少量の氷属性ダメージを与える。",
         "P": "1 2",
         "SP": 10.0,
@@ -10845,7 +10872,7 @@ var _monsterskill = {
     },
     "100402702": {
         "Key": "Skill02",
-        "Name": "",
+        "Name": "Smite of Frost",
         "Desc": "指定した味方単体に氷属性ダメージを与える。",
         "P": "1 2",
         "SP": 15.0,
@@ -10854,15 +10881,15 @@ var _monsterskill = {
     },
     "100402703": {
         "Key": "Skill03",
-        "Name": "",
+        "Name": "Garrison Aura Field",
         "Desc": "「全体バリア」を発動し、敵全体のダメージを防ぐ、さらに敵全体の靭性がダメージを受けなくなる。",
         "P": "2",
         "SP": 0,
-        "S": "[ 1 , 1.2 , 0.3 , 0.5 ]"
+        "S": "[ 1 , 0.5 , 0.2 , 0.5 ]"
     },
     "100402704": {
         "Key": "Skill04",
-        "Name": "",
+        "Name": "Frigid Waterfall",
         "Desc": "味方全体に氷属性ダメージを与え、自身の与ダメージを小幅アップさせる。ダメージアップ効果は累積できる。",
         "P": "1 2",
         "SP": 15.0,
@@ -10872,7 +10899,7 @@ var _monsterskill = {
     },
     "100402705": {
         "Key": "Skill05",
-        "Name": "",
+        "Name": "Besiege",
         "Desc": "ジェパードが指定した味方単体をロックオンし、敵全体に集中攻撃するよう命じる。",
         "P": "1 2",
         "SP": 0,
@@ -10880,7 +10907,7 @@ var _monsterskill = {
     },
     "100402708": {
         "Key": "Skill08",
-        "Name": "",
+        "Name": "Tit for Tat",
         "Desc": "カウンター状態に入り、1ターン継続。この状態の時に攻撃を受けると、即座に攻撃者に「霜の処罰」を発動。この効果は最大で1回発動する。",
         "P": "1 2",
         "SP": 0,
@@ -10888,14 +10915,14 @@ var _monsterskill = {
     },
     "100402709": {
         "Key": "SkillP01",
-        "Name": "",
+        "Name": "Support",
         "Desc": "段階開始時、「シルバーメイン・近衛」と「シルバーメイン・砲兵」を召喚する。",
         "P": "1",
         "SP": 0
     },
     "100402710": {
         "Key": "SkillP01",
-        "Name": "",
+        "Name": "Support",
         "Desc": "段階開始時、「シルバーメイン・砲兵」を召喚する。",
         "P": "2",
         "SP": 0
@@ -11015,5 +11042,9 @@ var _ee = {
     "23003051": {
         "N": "宴荒らしの罪",
         "D": "数ターンの間、ターンが回ってくるたびに風属性ダメージを受ける。"
+    },
+    "23025014": {
+        "N": "",
+        "D": ""
     }
 }

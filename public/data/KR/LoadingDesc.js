@@ -228,25 +228,25 @@ var _loadingdesc = [
         "_id": 10182,
         "Ver": 2.2,
         "Name": "꿈이 흐르는 암초",
-        "Desc": "The reflection of Penacony cast upon the deep. The \"Nightmare\" professed by The Family.<br>In reality, this primordial Memory Zone is the true form of the Dreamscape."
+        "Desc": "심해에 비친 페나코니, 가족이 퍼뜨린 「악몽」.<br>그러나 이 원초의 기억의 영역 구석이야말로 꿈세계의 본래 모습이라는 걸 모른다"
     },
     {
         "_id": 10183,
         "Ver": 2.2,
-        "Name": "SoulGlad™ Festivity Auditions",
-        "Desc": "The qualifier event leading up to the Charmony Festival.<br>People who dream of overnight fame engage in fierce competition here, aiming for the title of \"Festive Superstar\" and the VIP seats at the Charmony Festival."
+        "Name": "솔글래드™ 축제 오디션",
+        "Desc": "조화의 축제 예선 이벤트.<br>하룻밤 만에 유명해지길 바라는 사람들이 이곳에서 치열한 경쟁을 펼친다. 그들의 목표는 바로 「축제의 슈퍼스타」라는 타이틀과 조화의 축제 특등석이다"
     },
     {
         "_id": 10184,
         "Ver": 2.2,
-        "Name": "Moment of Scorchsand",
-        "Desc": "The moment when the wild wind brushes by. One of the twelve Dreamscapes of Penacony.<br>Railways, pastures, steeds, and vast plains were once destroyed by disasters.<br>After reconstruction, a branch venue of the \"Festivity Auditions\" was sponsored and established by SoulGlad Enterprise."
+        "Name": "뜨거운 모래의 순간",
+        "Desc": "들바람이 스치는 순간, 페나코니의 열두 꿈세계 중 하나다.<br>철로, 목장, 말과 끝없이 펼쳐진 들판은 재난 속에서 멸망했다.<br>재건 후 솔글래드 기업의 협찬으로 「축제 오디션」의 연회장이 만들어졌다"
     },
     {
         "_id": 10185,
         "Ver": 2.2,
         "Name": "페나코니 극장",
-        "Desc": "The magnificent and opulent Grand Theater.<br>Built by The Family, it is a colossal structure designed after the ancient prisons, serving as the stage for the present-day Charmony Festival."
+        "Desc": "화려하고 아름다운 극장.<br>옛날 감옥을 모티브로 가족이 설계한 거대한 구조물이다. 오늘날 「조화의 축제」 무대로 제공되고 있다"
     },
     {
         "_id": 20014,

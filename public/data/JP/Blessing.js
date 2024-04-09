@@ -2601,7 +2601,7 @@ var _blessing = [
         "Name": "鎌状付属肢",
         "Desc": [
             "キャラが必殺技を発動した後、次にSPを消費する時に、追加でSPを1消費したと見なされる。SPを1消費するたびに、キャラの会心ダメージ+<color style='color:#f29e38;'> 40.0% </color>、この効果は最大で<color style='color:#f29e38;'> 2.0 </color>層累積でき、そのキャラが攻撃を行った後まで継続する。",
-            "キャラが必殺技を発動した後、次にSPを消費または回復する時に、追加でSPを消費または回復したと見なされる。SPを1消費するたびに、キャラの会心ダメージ+<color style='color:#f29e38;'> 45.0% </color>、この効果は最大で<color style='color:#f29e38;'> 2.0 </color>層累積でき、そのキャラが攻撃を行った後まで継続する。"
+            "キャラが必殺技を発動した後、次にSPを消費または回復する時に、追加でSPを消費または回復したと見なされる。SPを1消費または回復するたびに、キャラの会心ダメージ+<color style='color:#f29e38;'> 45.0% </color>、この効果は最大で<color style='color:#f29e38;'> 2.0 </color>層累積でき、そのキャラが攻撃を行った後まで継続する。"
         ],
         "SimpleDesc": [
             "キャラが必殺技を発動した後、SPを消費する時に追加でSPを1消費したと見なされる。キャラが消費したSPが多いほど、会心ダメージがアップする。",
@@ -4237,5 +4237,13 @@ var _blessingextra = {
     "23003052": {
         "Name": "宴の罪",
         "Desc": "数ターンの間、ターンが回ってくるたびに雷属性ダメージを受ける。"
+    },
+    "23025014": {
+        "Name": "",
+        "Desc": ""
+    },
+    "10000015": {
+        "Name": "Super Break DMG",
+        "Desc": "Super Break DMG increases with higher Break Effect, higher Toughness-Reducing DMG from this attack, and higher character levels.<br>Super Break DMG cannot CRIT Hit and is not affected by DMG Boost effects."
     }
 }

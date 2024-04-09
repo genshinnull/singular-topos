@@ -1602,6 +1602,43 @@ var _monster_2 = {
         ],
         "Csxylic": "SCJarilo-VI/1002030"
     },
+    "100203020": {
+        "_id": 100203020,
+        "Key": "Monster_W1_Soldier04_00_Config",
+        "Name": "シルバーメイン・砲兵",
+        "Desc": "シルバーメインの砲兵、持っているハンドキャノンで戦闘を行う。<br> 戦闘中、シルバーメイン砲兵は他の目標と猛烈な連携攻撃を発動する。",
+        "Stats": {
+            "HP": 4.0,
+            "ATK": 12.00006,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 3.0
+        },
+        "Weak": [
+            "Phys",
+            "Fire",
+            "Ice"
+        ],
+        "RESBase": {
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.1,
+        "Skills": [
+            100203001,
+            100203002
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 1,
+        "Icon": "mostericon/Monster_1002030.png",
+        "Figure": "monsterfigure/Monster_1002030.png",
+        "Status": [
+            210020301,
+            210020302
+        ],
+        "Csxylic": "SCJarilo-VI/1002030"
+    },
     "100204001": {
         "_id": 100204001,
         "Key": "Monster_W1_Soldier01_00_Config",
@@ -2456,13 +2493,49 @@ var _monster_2 = {
         },
         "Weak": [
             "Phys",
-            "Quantum"
+            "Fire"
         ],
         "RESBase": {
-            "Fire": 0.2,
             "Ice": 0.2,
             "Elec": 0.2,
             "Wind": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.1,
+        "Skills": [
+            100204001
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 1,
+        "Icon": "mostericon/Monster_1001010.png",
+        "Figure": "monsterfigure/Monster_1002040.png",
+        "Status": [
+            210010101
+        ],
+        "Csxylic": "SCJarilo-VI/1002040"
+    },
+    "100204027": {
+        "_id": 100204027,
+        "Key": "Monster_W1_Soldier01_00_Config",
+        "Name": "シルバーメイン・近衛",
+        "Desc": "ベロブルグの戍衛部隊である「シルバーメイン」の近衛戦士、敵の陣地に突入する役割を果たしている。<br>戦闘中、シルバーメイン・近衛の攻撃は味方の防御力をダウンさせる。",
+        "Stats": {
+            "HP": 2.0,
+            "ATK": 12.00006,
+            "DEF": 1.0,
+            "SPD": 83.0,
+            "Stance": 2.0
+        },
+        "Weak": [
+            "Phys",
+            "Fire"
+        ],
+        "RESBase": {
+            "Ice": 0.2,
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2,
             "Imaginary": 0.2
         },
         "StatusRESBase": 0.1,
@@ -3257,6 +3330,78 @@ var _monster_2 = {
         ],
         "RESBase": {
             "Fire": 0.2,
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.1,
+        "Skills": [
+            100205001
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 1,
+        "Icon": "mostericon/Monster_1001020.png",
+        "Figure": "monsterfigure/Monster_1002050.png",
+        "Status": [
+            30020005
+        ],
+        "Csxylic": "SCJarilo-VI/1002050"
+    },
+    "100205023": {
+        "_id": 100205023,
+        "Key": "Monster_W1_Soldier02_00_Config",
+        "Name": "シルバーメイン・狙撃手",
+        "Desc": "ベロブルグの戍衛部隊である「シルバーメイン」の狙撃手、狙撃の役割を果たしている。<br>戦闘中、シルバーメイン・狙撃手の射撃は味方に裂創を与える。",
+        "Stats": {
+            "HP": 1.1,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 2.0
+        },
+        "Weak": [
+            "Phys",
+            "Fire",
+            "Ice"
+        ],
+        "RESBase": {
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.1,
+        "Skills": [
+            100205001
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 1,
+        "Icon": "mostericon/Monster_1001020.png",
+        "Figure": "monsterfigure/Monster_1002050.png",
+        "Status": [
+            30020005
+        ],
+        "Csxylic": "SCJarilo-VI/1002050"
+    },
+    "100205024": {
+        "_id": 100205024,
+        "Key": "Monster_W1_Soldier02_00_Config",
+        "Name": "シルバーメイン・狙撃手",
+        "Desc": "ベロブルグの戍衛部隊である「シルバーメイン」の狙撃手、狙撃の役割を果たしている。<br>戦闘中、シルバーメイン・狙撃手の射撃は味方に裂創を与える。",
+        "Stats": {
+            "HP": 1.0,
+            "ATK": 12.00006,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 2.0
+        },
+        "Weak": [
+            "Phys",
+            "Fire",
+            "Ice"
+        ],
+        "RESBase": {
             "Elec": 0.2,
             "Wind": 0.2,
             "Quantum": 0.2,
@@ -4218,6 +4363,48 @@ var _monster_2 = {
         ],
         "Csxylic": "SCJarilo-VI/1003010"
     },
+    "100301024": {
+        "_id": 100301024,
+        "Key": "Monster_W1_Soldier03_00_Config",
+        "Name": "シルバーメイン・尉官",
+        "Desc": "ベロブルグの戍衛部隊である「シルバーメイン」の分隊指揮官。<br>戦闘中、シルバーメイン・尉官は巨大なシールドを立て自分を強化する。シールド状態のシルバーメイン・尉官を攻撃すると、強力なカウンターを受ける。",
+        "Stats": {
+            "HP": 10.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 120.0,
+            "Stance": 8.0
+        },
+        "StatsExtra": {
+            "Stance": -1.0
+        },
+        "Weak": [
+            "Phys",
+            "Fire",
+            "Ice"
+        ],
+        "RESBase": {
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "Skills": [
+            100301001,
+            100301002,
+            100301003,
+            100301004
+        ],
+        "Rank": "Elite",
+        "Camp": 1,
+        "Icon": "mostericon/Monster_1003010.png",
+        "Figure": "monsterfigure/Monster_1003010.png",
+        "Status": [
+            210030102
+        ],
+        "Csxylic": "SCJarilo-VI/1003010"
+    },
     "100301101": {
         "_id": 100301101,
         "Key": "Monster_W1_Soldier03_00_Config_A",
@@ -5090,7 +5277,7 @@ var _monster_2 = {
         },
         "StatsExtra": {
             "SPD": 120.0,
-            "Stance": 40.0
+            "Stance": 14.0
         },
         "Weak": [
             "Phys",
@@ -5137,7 +5324,7 @@ var _monster_2 = {
         },
         "StatsExtra": {
             "SPD": 120.0,
-            "Stance": 40.0
+            "Stance": 14.0
         },
         "Weak": [
             "Phys",
@@ -5393,6 +5580,44 @@ var _monster_2 = {
         },
         "StatsExtra": {
             "Stance": 3.0
+        },
+        "Weak": [
+            "Phys",
+            "Fire",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Ice": 0.2,
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "DebuffRES": {
+            "CTRL": 1.0
+        },
+        "Skills": [
+            100403101,
+            100403102,
+            100403104
+        ],
+        "Rank": "LittleBoss",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_1004030.png",
+        "Figure": "monsterfigure/Monster_1004030.png",
+        "IsComplete": 1
+    },
+    "100403102": {
+        "_id": 100403102,
+        "Key": "Monster_W1_Bronya_00_Config_RL",
+        "Name": "ブローニャ（スペック）",
+        "Desc": "コードが影響を受けた後の正常な投影。ベロブルグ守護者の後継者、シルバーメイン（スペック）の最高司令官を参考にしている。<br>ブローニャは多様な戦略で敵を攻撃し、味方の作戦能力を大幅にアップする。",
+        "Stats": {
+            "HP": 12.0,
+            "ATK": 12.00006,
+            "DEF": 1.0,
+            "SPD": 143.0,
+            "Stance": 7.0
         },
         "Weak": [
             "Phys",
@@ -5997,6 +6222,74 @@ var _monster_2 = {
             "Fire": 0.2,
             "Ice": 0.2,
             "Wind": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.1,
+        "Skills": [
+            101201001,
+            101201002
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 1,
+        "Icon": "mostericon/Monster_1012010.png",
+        "Figure": "monsterfigure/Monster_1012010.png",
+        "Csxylic": "SCJarilo-VI/1012010"
+    },
+    "101201018": {
+        "_id": 101201018,
+        "Key": "Monster_W1_Mecha02_00_Config",
+        "Name": "自動機兵・サバーカ",
+        "Desc": "旧世界が残した技術で作られた機械ユニット、乗り物の形をしているが、人たちはとっくにこの用途を忘れているだろう。<br>戦闘中、自動機兵「サバーカ」は味方のHPを回復できる。",
+        "Stats": {
+            "HP": 1.0,
+            "ATK": 12.00006,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 2.0
+        },
+        "Weak": [
+            "Phys",
+            "Elec"
+        ],
+        "RESBase": {
+            "Fire": 0.2,
+            "Ice": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.1,
+        "Skills": [
+            101201001,
+            101201002
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 1,
+        "Icon": "mostericon/Monster_1012010.png",
+        "Figure": "monsterfigure/Monster_1012010.png",
+        "Csxylic": "SCJarilo-VI/1012010"
+    },
+    "101201019": {
+        "_id": 101201019,
+        "Key": "Monster_W1_Mecha02_00_Config",
+        "Name": "自動機兵・サバーカ",
+        "Desc": "旧世界が残した技術で作られた機械ユニット、乗り物の形をしているが、人たちはとっくにこの用途を忘れているだろう。<br>戦闘中、自動機兵「サバーカ」は味方のHPを回復できる。",
+        "Stats": {
+            "HP": 4.0,
+            "ATK": 12.00006,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 2.0
+        },
+        "Weak": [
+            "Phys",
+            "Elec"
+        ],
+        "RESBase": {
+            "Fire": 0.2,
+            "Ice": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2,
             "Imaginary": 0.2
         },
         "StatusRESBase": 0.1,
@@ -7051,6 +7344,42 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_1012030.png",
         "Csxylic": "SCJarilo-VI/1012030"
     },
+    "101203017": {
+        "_id": 101203017,
+        "Key": "Monster_W1_Mecha01_01_Config",
+        "Name": "自動機兵・ジューク",
+        "Desc": "旧世界が残した技術で作られた機械ユニット、移動用の手足に何かしらの信号灯が付いている、採集や建造の作業を担っていたらしい。<br>戦闘中、自動機兵「ジューク」は力場バリアを創り自身を保護する。",
+        "Stats": {
+            "HP": 2.0,
+            "ATK": 12.00006,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 2.0
+        },
+        "StatsExtra": {
+            "SPD": -25.0
+        },
+        "Weak": [
+            "Elec",
+            "Wind",
+            "Phys"
+        ],
+        "RESBase": {
+            "Fire": 0.2,
+            "Ice": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.1,
+        "Skills": [
+            101203001
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 1,
+        "Icon": "mostericon/Monster_1012030.png",
+        "Figure": "monsterfigure/Monster_1012030.png",
+        "Csxylic": "SCJarilo-VI/1012030"
+    },
     "101301001": {
         "_id": 101301001,
         "Key": "Monster_W1_Mecha03_00_Config",
@@ -8031,6 +8360,46 @@ var _monster_2 = {
         "Desc": "旧世界が残した技術で作られた機械ユニット、分厚い鎧を着せられ、敵陣を陥れシルバーメインを保護する役割を果たす。<br>戦闘中、自動機兵「グリズリー」は「パウーク」を召喚し共同作戦を行う、同時に、エネルギーをチャージし強力な一撃を繰り出す。",
         "Stats": {
             "HP": 12.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 120.0,
+            "Stance": 14.0
+        },
+        "Weak": [
+            "Fire",
+            "Wind",
+            "Elec"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "Skills": [
+            101301001,
+            101301002,
+            101301003,
+            101301004,
+            101301009
+        ],
+        "Rank": "Elite",
+        "Camp": 1,
+        "Icon": "mostericon/Monster_1013010.png",
+        "Figure": "monsterfigure/Monster_1013010.png",
+        "Status": [
+            30020010
+        ],
+        "Csxylic": "SCJarilo-VI/1013010"
+    },
+    "101301025": {
+        "_id": 101301025,
+        "Key": "Monster_W1_Mecha03_00_Config",
+        "Name": "自動機兵・グリズリー",
+        "Desc": "旧世界が残した技術で作られた機械ユニット、分厚い鎧を着せられ、敵陣を陥れシルバーメインを保護する役割を果たす。<br>戦闘中、自動機兵「グリズリー」は「パウーク」を召喚し共同作戦を行う、同時に、エネルギーをチャージし強力な一撃を繰り出す。",
+        "Stats": {
+            "HP": 6.5,
             "ATK": 18.0,
             "DEF": 1.0,
             "SPD": 120.0,
@@ -12053,6 +12422,51 @@ var _monster_2 = {
         ],
         "Csxylic": "SCFragmentumMonsters/1023010"
     },
+    "102301018": {
+        "_id": 102301018,
+        "Key": "Monster_W1_Mecha04_01_Config",
+        "Name": "灼焔徘徊者",
+        "Desc": "裂界を彷徨う機械ユニット、だが紛れもなくこれは人間の造物ではない、裂界の歪んだ力が模倣して作った化け物だ。<br>灼焔徘徊者の攻撃は燃焼状態の敵に対して追加ダメージを与える。",
+        "Stats": {
+            "HP": 5.5,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 10.0
+        },
+        "Weak": [
+            "Ice",
+            "Elec",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Fire": 0.4,
+            "Wind": 0.2,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "DebuffRES": {
+            "Burn": 1.0
+        },
+        "Skills": [
+            102301001,
+            102301002,
+            102301003,
+            102301004,
+            102301005
+        ],
+        "Rank": "Elite",
+        "Camp": 3,
+        "Icon": "mostericon/Monster_1023010.png",
+        "Figure": "monsterfigure/Monster_1023010.png",
+        "Status": [
+            30020002,
+            210230101,
+            210230102
+        ],
+        "Csxylic": "SCFragmentumMonsters/1023010"
+    },
     "102302001": {
         "_id": 102302001,
         "Key": "Monster_W1_Mecha03_01_Config",
@@ -12554,6 +12968,78 @@ var _monster_2 = {
         ],
         "Csxylic": "SCTheXianzhouLuofu/2002010"
     },
+    "200201007": {
+        "_id": 200201007,
+        "Key": "Monster_W2_Knight01_00_Config",
+        "Name": "雲騎軍・見廻兵士",
+        "Desc": "羅浮仙舟、雲騎軍の地上見廻部隊の兵士、陣刀を持ち、軽銀でできた甲冑を身にまとい、各洞天の秩序を維持する。",
+        "Stats": {
+            "HP": 1.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 120.0,
+            "Stance": 2.0
+        },
+        "Weak": [
+            "Fire",
+            "Wind",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Elec": 0.2,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.1,
+        "Skills": [
+            200201001
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 2,
+        "Icon": "mostericon/Monster_2002010.png",
+        "Figure": "monsterfigure/Monster_2002010.png",
+        "Status": [
+            30010041
+        ],
+        "Csxylic": "SCTheXianzhouLuofu/2002010"
+    },
+    "200201008": {
+        "_id": 200201008,
+        "Key": "Monster_W2_Knight01_00_Config",
+        "Name": "雲騎軍・見廻兵士",
+        "Desc": "羅浮仙舟、雲騎軍の地上見廻部隊の兵士、陣刀を持ち、軽銀でできた甲冑を身にまとい、各洞天の秩序を維持する。",
+        "Stats": {
+            "HP": 4.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 120.0,
+            "Stance": 2.0
+        },
+        "Weak": [
+            "Fire",
+            "Wind",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Elec": 0.2,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.1,
+        "Skills": [
+            200201001
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 2,
+        "Icon": "mostericon/Monster_2002010.png",
+        "Figure": "monsterfigure/Monster_2002010.png",
+        "Status": [
+            30010041
+        ],
+        "Csxylic": "SCTheXianzhouLuofu/2002010"
+    },
     "200202001": {
         "_id": 200202001,
         "Key": "Monster_W2_Yanqing_01_Config",
@@ -12922,6 +13408,38 @@ var _monster_2 = {
             220020302
         ],
         "Csxylic": "SCTheXianzhouLuofu/2002030"
+    },
+    "200203103": {
+        "_id": 200203103,
+        "Key": "Monster_W2_Valkyrie01_00_Config",
+        "Name": "幽府武弁",
+        "Desc": "十王司判官に追従して任務を執行する武衛。<br>冥界の使者を象徴する白黒仮面をつけ、鍘刀を持つ。その攻撃は十王司の使命のように重く、逆らうことを許さない。",
+        "Stats": {
+            "HP": 2.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 120.0,
+            "Stance": 2.0
+        },
+        "Weak": [
+            "Phys",
+            "Ice",
+            "Wind"
+        ],
+        "RESBase": {
+            "Fire": 0.2,
+            "Elec": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.1,
+        "Skills": [
+            200203101
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_2002030.png",
+        "Figure": "monsterfigure/Monster_2002030.png"
     },
     "200203201": {
         "_id": 200203201,
@@ -13708,7 +14226,7 @@ var _monster_2 = {
         "_id": 200402401,
         "Key": "Monster_W2_Yanqing_03_Config",
         "Name": "雲騎驍衛・彦卿",
-        "Desc": "コードが影響を受けた後の正常な投影。将軍景元の護衛であり、まだ総角の歳に過ぎない剣の天才。",
+        "Desc": "景元将軍の護衛であり、まだ総角の歳に過ぎない剣の天才。",
         "Stats": {
             "HP": 75.0,
             "ATK": 18.0,
@@ -14535,8 +15053,8 @@ var _monster_2 = {
         "Name": "金人・門番",
         "Desc": "古い機巧術で鋳造された金人。<br>太古の昔、金人は仙舟と共に仙方を求める旅に出た。当時の金人は人間を監視し、戦いを補助する立場であったが、反乱を経て最終的に仙舟人に降伏した。<br>今日に至っては、すべての金人は呪符によって厳重に牽制されており、要地を守るために使われている。",
         "Stats": {
-            "HP": 10.0,
-            "ATK": 13.84614,
+            "HP": 5.0,
+            "ATK": 18.0,
             "DEF": 1.0,
             "SPD": 100.0,
             "Stance": 10.0
@@ -14568,6 +15086,47 @@ var _monster_2 = {
             220130102
         ],
         "Csxylic": "SCTheXianzhouLuofu/2013010"
+    },
+    "201301101": {
+        "_id": 201301101,
+        "Key": "Monster_W2_Mecha03_00_Config_RLElite",
+        "Name": "金人・門番（バグ）",
+        "Desc": "コードが影響を受けた後、バグってしまった投影。古い機巧術で鋳造された金人を参照している。<br>太古の昔、金人は仙舟と共に仙方を求める旅に出た。当時の金人は人間を監視し、戦いを補助する立場であったが、反乱を経て最終的に仙舟人に降伏した。<br>今日に至っては、すべての金人は呪符によって厳重に牽制されており、要地を守るために使われている。",
+        "Stats": {
+            "HP": 7.5,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 120.0,
+            "Stance": 10.0
+        },
+        "Weak": [
+            "Elec",
+            "Wind",
+            "Quantum"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Fire": 0.2,
+            "Ice": 0.2,
+            "Imaginary": 0.4
+        },
+        "StatusRESBase": 0.2,
+        "Skills": [
+            201301101,
+            201301102,
+            201301104
+        ],
+        "Rank": "Elite",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_2013010.png",
+        "Figure": "monsterfigure/Monster_2013010.png",
+        "Status": [
+            30010017,
+            30020013,
+            220130111,
+            220130112
+        ],
+        "IsBug": 1
     },
     "201302001": {
         "_id": 201302001,
@@ -14791,6 +15350,47 @@ var _monster_2 = {
         },
         "StatsExtra": {
             "Stance": 4.0
+        },
+        "Weak": [
+            "Phys",
+            "Elec",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Fire": 0.2,
+            "Ice": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "Skills": [
+            201302001,
+            201302002,
+            201302003,
+            201302004,
+            201302005
+        ],
+        "Rank": "Elite",
+        "Camp": 2,
+        "Icon": "mostericon/Monster_2013020.png",
+        "Figure": "monsterfigure/Monster_2013020.png",
+        "Status": [
+            220020301,
+            220020302
+        ],
+        "Csxylic": "SCTheXianzhouLuofu/2013020"
+    },
+    "201302009": {
+        "_id": 201302009,
+        "Key": "Monster_W2_Valkyrie02_00_Config",
+        "Name": "金人・勾魂",
+        "Desc": "『十王武経』を記録しており、十王司の命に従い、法を執行する金人。<br>血肉は五陰の苦に囚われやすいが、金鉄の心は揺るがずに十王の勅令を執行できる。<br>この金人執行者は生命の秩序から逸脱した邪悪を力でねじ伏せ、幽府に連行して判決を下す。その権限は時に判官すらを凌駕する。",
+        "Stats": {
+            "HP": 6.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 120.0,
+            "Stance": 10.0
         },
         "Weak": [
             "Phys",
@@ -15608,6 +16208,45 @@ var _monster_2 = {
         ],
         "Csxylic": "SCTheXianzhouLuofu/2022020"
     },
+    "202202010": {
+        "_id": 202202010,
+        "Key": "Monster_W2_Abomi02_00_Config",
+        "Name": "薬王秘伝・内丹士",
+        "Desc": "仙舟羅浮に潜む「薬王秘伝」のメンバー。<br>薬を得て心を鍛え、丹を結し己を鍛える。彼らは古い豊穣の秘密を復興し、仙舟人を次の進化に導くことを渇望している。",
+        "Stats": {
+            "HP": 1.0,
+            "ATK": 12.00006,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 2.0
+        },
+        "Weak": [
+            "Phys",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Fire": 0.2,
+            "Ice": 0.2,
+            "Elec": 0.4,
+            "Wind": 0.2,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.1,
+        "Skills": [
+            202202001,
+            202202002,
+            202202003
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 2,
+        "Icon": "mostericon/Monster_2022020.png",
+        "Figure": "monsterfigure/Monster_2022020.png",
+        "Status": [
+            220220203,
+            220220204
+        ],
+        "Csxylic": "SCTheXianzhouLuofu/2022020"
+    },
     "202204001": {
         "_id": 202204001,
         "Key": "Monster_W2_Beast01_00_Config",
@@ -15892,6 +16531,43 @@ var _monster_2 = {
         ],
         "Csxylic": "SCTheXianzhouLuofu/2022050"
     },
+    "202205005": {
+        "_id": 202205005,
+        "Key": "Monster_W2_Beast01_01_Config",
+        "Name": "豊穣の霊獣・奎木",
+        "Desc": "煙霧を纏う奔狼、ふらふらと動き見通しがつかない。<br>前回「建木」が佇立した時、仙舟人は奇術で数多の珍獣を育種した。その中で、奎木は従軍する戦獣の1つである。",
+        "Stats": {
+            "HP": 2.0,
+            "ATK": 12.00006,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 3.0
+        },
+        "Weak": [
+            "Fire",
+            "Wind",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Elec": 0.2,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.1,
+        "Skills": [
+            202205001,
+            202205002
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 2,
+        "Icon": "mostericon/Monster_2022050.png",
+        "Figure": "monsterfigure/Monster_2022050.png",
+        "Status": [
+            30020004
+        ],
+        "Csxylic": "SCTheXianzhouLuofu/2022050"
+    },
     "202206001": {
         "_id": 202206001,
         "Key": "Monster_W2_Abomi03_00_Config",
@@ -16078,6 +16754,39 @@ var _monster_2 = {
             "Ice": 0.2,
             "Elec": 0.2,
             "Wind": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.1,
+        "Skills": [
+            202206001
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 2,
+        "Icon": "mostericon/Monster_2022060.png",
+        "Figure": "monsterfigure/Monster_2022060.png",
+        "Csxylic": "SCTheXianzhouLuofu/2022060"
+    },
+    "202206008": {
+        "_id": 202206008,
+        "Key": "Monster_W2_Abomi03_00_Config",
+        "Name": "薬王秘伝・器元士",
+        "Desc": "仙舟羅浮に潜む「薬王秘伝」のメンバー。<br>器を借りて修道し、それと一体になる。彼らは古い豊穣の秘密を復興し、仙舟人を次の進化に導くことを渇望している。",
+        "Stats": {
+            "HP": 4.0,
+            "ATK": 12.00006,
+            "DEF": 1.0,
+            "SPD": 83.0,
+            "Stance": 3.0
+        },
+        "Weak": [
+            "Phys",
+            "Ice",
+            "Wind"
+        ],
+        "RESBase": {
+            "Fire": 0.2,
+            "Elec": 0.2,
+            "Quantum": 0.2,
             "Imaginary": 0.2
         },
         "StatusRESBase": 0.1,
@@ -16939,7 +17648,7 @@ var _monster_2 = {
         "Name": "薬王秘伝・鍛錬者",
         "Desc": "古の豊穣の秘儀を復活させ、仙舟人が再び解脱登仙の道へと入るのを渇望する鍛錬者。<br>そして今、彼らの願いは成就した。古の神跡の力を授かり、それを甲冑や武具とし、彼らは長生不死の秘密に触れた。",
         "Stats": {
-            "HP": 11.5,
+            "HP": 6.0,
             "ATK": 18.0,
             "DEF": 1.0,
             "SPD": 120.0,
@@ -18850,6 +19559,46 @@ var _monster_2 = {
         ],
         "Csxylic": "SCDreamjoltTroupe/3002010"
     },
+    "300201005": {
+        "_id": 300201005,
+        "Key": "Monster_W3_TV_00_Config",
+        "Name": "ナイトメア劇団・Mr.円幕",
+        "Desc": "ピノコニーのサービスロボット。夢境での感情の干渉により、暴走してしまった。<br>本来はテレビ番組の中のエンターテイナーだった。暴走した後も千変万化な役を演じ、観客に思わぬ喜びまたは恐怖をもたらしている。",
+        "Stats": {
+            "HP": 1.0,
+            "ATK": 12.00006,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 3.0
+        },
+        "Weak": [
+            "Ice",
+            "Elec",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Fire": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.1,
+        "Skills": [
+            300201001,
+            300201002,
+            300201003,
+            300201004
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 10,
+        "Icon": "mostericon/Monster_3002010.png",
+        "Figure": "monsterfigure/Monster_3002010.png",
+        "Status": [
+            230020101,
+            230020102
+        ],
+        "Csxylic": "SCDreamjoltTroupe/3002010"
+    },
     "300203001": {
         "_id": 300203001,
         "Key": "Monster_W2_Beast01_03_Config",
@@ -19081,6 +19830,44 @@ var _monster_2 = {
         ],
         "Csxylic": "SCDreamjoltTroupe/3002030"
     },
+    "300203009": {
+        "_id": 300203009,
+        "Key": "Monster_W2_Beast01_03_Config",
+        "Name": "ナイトメア劇団・ソーダドッグ",
+        "Desc": "ピノコニーのサービスロボット。夢境での感情の干渉により、暴走してしまった。<br>本来は「スラーダ」の配達員だった。暴走した後も甘い幸せを撒き散らし、人々にこの芳しいドリンクを味わってもらおうとしている。",
+        "Stats": {
+            "HP": 2.0,
+            "ATK": 12.00006,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 3.0
+        },
+        "Weak": [
+            "Phys",
+            "Elec",
+            "Wind"
+        ],
+        "RESBase": {
+            "Fire": 0.2,
+            "Ice": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.1,
+        "Skills": [
+            300203001,
+            300203002,
+            300203003
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 10,
+        "Icon": "mostericon/Monster_3002030.png",
+        "Figure": "monsterfigure/Monster_3002030.png",
+        "Status": [
+            230020301
+        ],
+        "Csxylic": "SCDreamjoltTroupe/3002030"
+    },
     "300204001": {
         "_id": 300204001,
         "Key": "Monster_W3_Clock_00_Config",
@@ -19089,6 +19876,40 @@ var _monster_2 = {
         "Stats": {
             "HP": 3.5,
             "ATK": 14.99994,
+            "DEF": 1.0,
+            "SPD": 80.0,
+            "Stance": 3.0
+        },
+        "Weak": [
+            "Elec",
+            "Quantum"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Fire": 0.2,
+            "Ice": 0.2,
+            "Wind": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.1,
+        "Skills": [
+            300204001,
+            300204002,
+            300204003
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 10,
+        "Icon": "mostericon/Monster_3002040.png",
+        "Figure": "monsterfigure/Monster_3002040.png"
+    },
+    "300204002": {
+        "_id": 300204002,
+        "Key": "Monster_W3_Clock_00_Config",
+        "Name": "ナイトメア劇団・ゼンマイ暴徒",
+        "Desc": "ピノコニーのサービスロボット。夢境での感情の干渉により、暴走してしまった。<br>本来はホテル・レバリーの従業員だった。暴走した後も時間知らせの職務を全うしており、一番ストレートな方法で人々を夢から覚ます。",
+        "Stats": {
+            "HP": 4.0,
+            "ATK": 12.00006,
             "DEF": 1.0,
             "SPD": 80.0,
             "Stance": 3.0
@@ -19512,6 +20333,77 @@ var _monster_2 = {
         "Icon": "mostericon/Monster_3003030.png",
         "Figure": "monsterfigure/Monster_3003030.png"
     },
+    "300303101": {
+        "_id": 300303101,
+        "Key": "Monster_W3_Figure_02_Config",
+        "Name": "「囚われの身の過去」",
+        "Desc": "スウィート・ドリーム劇団で囚人を演じる役者。本来は「調和セレモニー」で上演されるはずだったが、今では「秩序」に縛られ「過去」に関する演目が上演されている。在りし日々とは朽ちることなき鎖であり、安寧の火種は籠の中に灯され、ロウソクの光が司獄の権力者を引き寄せる。",
+        "Stats": {
+            "HP": 55.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 90.0,
+            "Stance": 6.0
+        },
+        "Weak": [
+            "Fire",
+            "Elec",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "Skills": [
+            300303101,
+            300303102,
+            300303103,
+            300303104
+        ],
+        "Rank": "Elite",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_3003030.png",
+        "Figure": "monsterfigure/Monster_3003030.png"
+    },
+    "300304101": {
+        "_id": 300304101,
+        "Key": "Monster_W3_Figure_00_Config",
+        "Name": "「調律された未来」",
+        "Desc": "スウィート・ドリーム劇団で調和を演奏する琴師。本来は「調和セレモニー」で演奏されるはずだったが、今では「秩序」に縛られ「未来」に関する演目が上演されている。来る日とは永遠の歌声であり、幸福な風景は弦に集まり、弦の響きで作曲の王を召喚する。",
+        "Stats": {
+            "HP": 55.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 90.0,
+            "Stance": 8.0
+        },
+        "Weak": [
+            "Phys",
+            "Fire",
+            "Elec"
+        ],
+        "RESBase": {
+            "Ice": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "Skills": [
+            300304101,
+            300304102,
+            300304103,
+            300304104,
+            300304105
+        ],
+        "Rank": "Elite",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_3003040.png",
+        "Figure": "monsterfigure/Monster_3003040.png"
+    },
     "300305001": {
         "_id": 300305001,
         "Key": "Monster_W3_Figure_01_Config",
@@ -19547,6 +20439,41 @@ var _monster_2 = {
         ],
         "Rank": "Elite",
         "Camp": 10,
+        "Icon": "mostericon/Monster_3003050.png",
+        "Figure": "monsterfigure/Monster_3003050.png"
+    },
+    "300305101": {
+        "_id": 300305101,
+        "Key": "Monster_W3_Figure_01_Config",
+        "Name": "「宴に酔いしれる現在」",
+        "Desc": "スウィート・ドリーム劇団でゲストの歓心を買うソムリエ。本来は「調和セレモニー」でお酒を奉げるはずだったが、今では「秩序」に縛られ「現在」に関する演目が上演されている。今この時とは夜通しの宴であり、愉悦への渇望がグラスの中でゆらりと揺れ、祝宴の主には美酒が奉げられる。",
+        "Stats": {
+            "HP": 55.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 110.0,
+            "Stance": 6.0
+        },
+        "Weak": [
+            "Phys",
+            "Fire",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Ice": 0.2,
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "Skills": [
+            300305101,
+            300305102,
+            300305104,
+            300305105
+        ],
+        "Rank": "Elite",
+        "Camp": 0,
         "Icon": "mostericon/Monster_3003050.png",
         "Figure": "monsterfigure/Monster_3003050.png"
     },
@@ -20563,6 +21490,54 @@ var _monster_2 = {
         "Stats": {
             "HP": 73.0,
             "ATK": 14.99994,
+            "DEF": 1.0,
+            "SPD": 120.0,
+            "Stance": 20.0
+        },
+        "Weak": [
+            "Elec",
+            "Quantum",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Fire": 0.2,
+            "Ice": 0.2,
+            "Wind": 0.2
+        },
+        "StatusRESBase": 0.3,
+        "DebuffRES": {
+            "CTRL": 0.5
+        },
+        "Skills": [
+            302402001,
+            302402002,
+            302402003,
+            302402004,
+            302402005,
+            302402006,
+            302402007
+        ],
+        "Rank": "LittleBoss",
+        "Camp": 5,
+        "Icon": "mostericon/Monster_3024020.png",
+        "Figure": "monsterfigure/Monster_3024020.png",
+        "Status": [
+            230240201,
+            230240202,
+            230240203,
+            230240204
+        ],
+        "Csxylic": "SCStellaronHunters/3024020"
+    },
+    "302402004": {
+        "_id": 302402004,
+        "Key": "Monster_W3_Sam_00_Config",
+        "Name": "「星核ハンター」サム",
+        "Desc": "星核ハンターのメンバー、重装甲をまとった謎の戦士。彼の鉄甲は灼熱の炎を放って戦場を火の海にし、烈火の如く攻撃をしかける。",
+        "Stats": {
+            "HP": 25.0,
+            "ATK": 18.0,
             "DEF": 1.0,
             "SPD": 120.0,
             "Stance": 20.0
@@ -27097,6 +28072,52 @@ var _monster_2 = {
         ],
         "Csxylic": "SCFragmentumMonsters/8003020"
     },
+    "800302020": {
+        "_id": 800302020,
+        "Key": "Monster_XP_Elite01_00_Config",
+        "Name": "宇宙からの炎",
+        "Desc": "この世界に属さない怪異なる生命体、星核がもたらした裂界より生まれ、世界の根に寄生しエネルギーを吸収する。その甲冑には星のコアが燃える様が映っている。<br>戦闘中、宇宙からの炎は容易に敵を灰に燃やせる。",
+        "Stats": {
+            "HP": 10.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 120.0,
+            "Stance": 10.0
+        },
+        "StatsExtra": {
+            "Stance": -3.0
+        },
+        "Weak": [
+            "Phys",
+            "Ice",
+            "Quantum"
+        ],
+        "RESBase": {
+            "Fire": 0.4,
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "DebuffRES": {
+            "Burn": 1.0
+        },
+        "Skills": [
+            800302001,
+            800302002,
+            800302003,
+            800302004
+        ],
+        "Rank": "Elite",
+        "Camp": 3,
+        "Icon": "mostericon/Monster_8003020.png",
+        "Figure": "monsterfigure/Monster_8003020.png",
+        "Status": [
+            280030202,
+            280030203
+        ],
+        "Csxylic": "SCFragmentumMonsters/8003020"
+    },
     "800303001": {
         "_id": 800303001,
         "Key": "Monster_XP_Elite02_00_Config",
@@ -27854,7 +28875,7 @@ var _monster_2 = {
         "Name": "守護者の影（バグ）",
         "Desc": "コードが影響を受けた後、バグってしまった投影。星核の力によって生み出された虚影を参考にしている。裂界の絶えず拡張する意思を執行している。<br>知的生命の欲求が裂界の中に投影され形成された生命エネルギー。まるで1粒の沙が貝の中で真珠となったようである。この力は、当てもなく辺りを彷徨い、主の意志を感じた時にやっとそれに従い行動する。",
         "Stats": {
-            "HP": 13.0,
+            "HP": 6.5,
             "ATK": 18.0,
             "DEF": 1.0,
             "SPD": 144.0,
@@ -28382,7 +29403,7 @@ var _monster_2 = {
         "Name": "蚕食者の影",
         "Desc": "星核の力によって生み出された虚影、裂界の絶えず拡張する意思を執行している。<br>知的生命の欲求が裂界の中に投影され形成された生命エネルギー。まるで1粒の沙が貝の中で真珠となったようである。それの原動力となる欲望はとっくに、歪み、ぼやけている。",
         "Stats": {
-            "HP": 20.0,
+            "HP": 6.0,
             "ATK": 18.0,
             "DEF": 1.0,
             "SPD": 172.0,
@@ -30590,6 +31611,40 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_8012010.png",
         "Csxylic": "SCAntimatterRegion/8012010"
     },
+    "801201030": {
+        "_id": 801201030,
+        "Key": "Monster_AML_Minion02_00_Config",
+        "Name": "ヴォイドレンジャー・略奪",
+        "Desc": "未だ死に絶えていない戦士が「戦争洪炉」の再鋳造によって「壊滅」という名の力を獲得した姿。反物質は彼らの残躯を満たし、負粒子がその体内で震えている。<br>「反物質レギオン」の基本作戦ユニット、「壊滅」の意志の具現化。破壊的な本能のままに行動し、強烈な攻撃性を持つ。",
+        "Stats": {
+            "HP": 1.0,
+            "ATK": 12.00006,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 2.0
+        },
+        "Weak": [
+            "Fire",
+            "Elec"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.1,
+        "Skills": [
+            801201001,
+            801201002
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 6,
+        "Icon": "mostericon/Monster_8012010.png",
+        "Figure": "monsterfigure/Monster_8012010.png",
+        "Csxylic": "SCAntimatterRegion/8012010"
+    },
     "801202001": {
         "_id": 801202001,
         "Key": "Monster_AML_Minion03_00_Config",
@@ -31194,6 +32249,42 @@ var _monster_2 = {
             280120201
         ]
     },
+    "801202104": {
+        "_id": 801202104,
+        "Key": "Monster_AML_Minion03_00_Config",
+        "Name": "ヴォイドレンジャー・改ざん",
+        "Desc": "対消滅の反応を耐え抜いた「ヴォイドレンジャー」、プラスとマイナスの粒子が奇妙な形態で体内にて短時間の均衡を保ち、「略奪者」以上の特殊な力を持つ。<br>「反物質レギオン」の基本作戦ユニット、知性を有し、狭い範囲で「略奪者」の行動を制御できる。",
+        "Stats": {
+            "HP": 4.0,
+            "ATK": 9.0,
+            "DEF": 1.0,
+            "SPD": 120.0,
+            "Stance": 2.0
+        },
+        "Weak": [
+            "Fire",
+            "Ice"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.1,
+        "Skills": [
+            801202101,
+            801202102
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_8012020.png",
+        "Figure": "monsterfigure/Monster_8012020.png",
+        "Status": [
+            280120201
+        ]
+    },
     "801203001": {
         "_id": 801203001,
         "Key": "Monster_AML_Minion04_00_Config",
@@ -31480,6 +32571,44 @@ var _monster_2 = {
         },
         "StatsExtra": {
             "SPD": 10.0
+        },
+        "Weak": [
+            "Fire",
+            "Ice",
+            "Quantum"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.1,
+        "Skills": [
+            801203001,
+            801203002
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 6,
+        "Icon": "mostericon/Monster_8012030.png",
+        "Figure": "monsterfigure/Monster_8012030.png",
+        "Status": [
+            280120301,
+            280120302
+        ],
+        "Csxylic": "SCAntimatterRegion/8012030"
+    },
+    "801203009": {
+        "_id": 801203009,
+        "Key": "Monster_AML_Minion04_00_Config",
+        "Name": "ヴォイドレンジャー・抹消",
+        "Desc": "死亡後、裂界に侵蝕された亡骸、異質なバイタルサインを発しているが、生前と変わらず抹消命令を執行している。<br>ヴォイドレンジャー・抹消は攻撃が命中した味方をマークする、マークされたターゲットは攻撃されるとさらにダメージを受ける。",
+        "Stats": {
+            "HP": 2.0,
+            "ATK": 12.00006,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 3.0
         },
         "Weak": [
             "Fire",
@@ -32294,6 +33423,47 @@ var _monster_2 = {
             "Ice": 0.2,
             "Wind": 0.2,
             "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "Skills": [
+            801301001,
+            801301002,
+            801301003,
+            801301004,
+            801301005
+        ],
+        "Rank": "Elite",
+        "Camp": 6,
+        "Icon": "mostericon/Monster_8013010.png",
+        "Figure": "monsterfigure/Monster_8013010.png",
+        "Status": [
+            30020027,
+            280130101
+        ],
+        "Csxylic": "SCAntimatterRegion/8013010"
+    },
+    "801301022": {
+        "_id": 801301022,
+        "Key": "Monster_AML_Elite01_00_Config",
+        "Name": "ヴォイドレンジャー・蹂躙",
+        "Desc": "「反物質レギオン」が「戦争洪炉」で戦士と古獣の残片を鋳造して融合させた産物。<br> 数は比較的少ないが、戦士の知性と古獣の強さと機動力を併せ持ち、そのいななきは大量のヴォイドレンジャーを呼び寄せることができる。",
+        "Stats": {
+            "HP": 5.5,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 10.0
+        },
+        "Weak": [
+            "Phys",
+            "Wind",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Fire": 0.2,
+            "Ice": 0.2,
+            "Elec": 0.2,
+            "Quantum": 0.2
         },
         "StatusRESBase": 0.2,
         "Skills": [
@@ -33208,7 +34378,7 @@ var _monster_2 = {
         "Name": "ベテラン社員・チームリーダー",
         "Desc": "「スターピースカンパニー」のベテラン社員。階級は少なくともプロジェクトチームのリーダー程度はある。操縦しているメカは公有財産で、壊したら自費で弁償しなければならない。給料はまあまあで、カンパニー傘下の企業艦に1LDKの物件を借りられる。",
         "Stats": {
-            "HP": 16.0,
+            "HP": 8.0,
             "ATK": 18.0,
             "DEF": 1.0,
             "SPD": 120.0,

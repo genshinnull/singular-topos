@@ -6,7 +6,7 @@ var _chaos = [
         "Name": "현 외의 소리",
         "Buff": {
             "Name": "기억의 와류",
-            "Desc": "웨이브 혹은 라운드가 시작될 때마다 저금통 1기를 필드 위에 소환하고, 저금통의 약점이 격파되면 즉시 처치된다.<br>저금통 처치 후 공격자의 행동 게이지가 <color style='color:#f29e38;'>100.0%</color> 증가하며, 그 후 [기억의 표식]을 모든 아군에게 부여한다. [기억의 표식] 스택마다 목표의 공격력이 <color style='color:#f29e38;'>20.0%</color> 증가하고, 격파 특수효과가 <color style='color:#f29e38;'>30.0%</color> 증가한다. 최대 중첩수: <color style='color:#f29e38;'>5.0</color>스택",
+            "Desc": "웨이브 혹은 라운드가 시작될 때마다 저금통 1기를 필드 위에 소환하고, 저금통의 약점이 격파되면 즉시 처치된다.<br>저금통 처치 후 공격자의 행동 게이지가 <color style='color:#f29e38;'>100.0%</color> 증가하며, 그 후 모든 아군에게 [기억의 표식]을 부여한다. [기억의 표식] 스택마다 목표의 공격력이 <color style='color:#f29e38;'>15.0%</color> 증가하고, 격파 특수효과가 <color style='color:#f29e38;'>30.0%</color> 증가한다. 최대 중첩수: <color style='color:#f29e38;'>5.0</color>스택",
             "Extra": [
                 {
                     "Name": "This Trotter only has 2 weakness elements: the <b>recommended elements</b> of each chamber."
@@ -1135,8 +1135,8 @@ var _chaos = [
                     "승리 시 남은 라운드 20 이상",
                     "전투 불능 캐릭터 0명 이하"
                 ],
-                "HPSingle": 596641,
-                "HPMulti": 314242,
+                "HPSingle": 860604,
+                "HPMulti": 360331,
                 "Upper": [
                     {
                         "Level": 95,
@@ -1211,21 +1211,21 @@ var _chaos = [
                                 },
                                 {
                                     "ID": 3003051,
-                                    "HP": 502787,
+                                    "HP": 1382665,
                                     "SPD": 145,
-                                    "Stance": 7
+                                    "Stance": 6
                                 },
                                 {
                                     "ID": 3003041,
-                                    "HP": 502787,
+                                    "HP": 1382665,
                                     "SPD": 119,
                                     "Stance": 8
                                 },
                                 {
                                     "ID": 3003031,
-                                    "HP": 502787,
+                                    "HP": 1382665,
                                     "SPD": 119,
-                                    "Stance": 7
+                                    "Stance": 6
                                 }
                             ]
                         ]
@@ -1239,7 +1239,7 @@ var _chaos = [
         "Name": "꿈속의 꿈",
         "Buff": {
             "Name": "기억의 와류",
-            "Desc": "아군이 공격할 때마다 모든 아군에게 [기억의 표식] 1스택을 부여하고, [기억의 표식] 상태의 아군이 가하는 피해가 <color style='color:#f29e38;'>10.0%</color> 증가한다. 최대 중첩수: <color style='color:#f29e38;'>6.0</color>스택. [기억의 표식]이 최대치까지 중첩되면, 즉시 모든 아군의 에너지를 <color style='color:#f29e38;'>35.0%</color> 회복한다. 해당 효과로 회복하는 에너지를 에너지 최대치를 초과할 수 있다.<br>웨이브 혹은 라운드가 시작될 때마다 모든 아군의 [기억의 표식]을 해제한다"
+            "Desc": "아군이 공격할 때마다 모든 아군에게 [기억의 표식]을 1스택 부여하고, [기억의 표식] 상태의 아군이 가하는 피해가 <color style='color:#f29e38;'>5.0%</color> 증가한다, 해당 효과 최대 중첩수: <color style='color:#f29e38;'>6.0</color>스택. [기억의 표식]이 최대치까지 중첩되면, 즉시 모든 아군의 에너지를 <color style='color:#f29e38;'>25.0%</color> 회복하고, 해당 효과로 회복하는 에너지는 목표의 에너지 최대치를 초과할 수 있다.<br>웨이브 혹은 라운드가 시작될 때마다 모든 아군의 [기억의 표식]이 해제된다"
         },
         "Floors": [
             {
@@ -6169,7 +6169,7 @@ var _chaoshp = {
             433842,
             565636,
             477648,
-            596641
+            860604
         ],
         "Multi": [
             256250,
@@ -6178,7 +6178,7 @@ var _chaoshp = {
             317880,
             410610,
             255584,
-            314242
+            360331
         ],
         "Index": {
             "1009": 0,
@@ -7186,7 +7186,7 @@ var _monster = {
             "Fire"
         ],
         "3": 1,
-        "4": "Memory Zone Meme \"Insatiable Vanity\""
+        "4": "기억의 영역 밈 「영원히 채워지지 않는 허영」"
     },
     "3012020": {
         "1": "monsterfigure/Monster_3012020.png",
