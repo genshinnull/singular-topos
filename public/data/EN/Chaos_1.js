@@ -1135,8 +1135,8 @@ var _chaos = [
                     "Win with at least 20 Cycle(s) left",
                     "No more than 0 downed character(s)"
                 ],
-                "HPSingle": 860604,
-                "HPMulti": 360331,
+                "HPSingle": 596641,
+                "HPMulti": 314242,
                 "Upper": [
                     {
                         "Level": 95,
@@ -6169,7 +6169,7 @@ var _chaoshp = {
             433842,
             565636,
             477648,
-            860604
+            596641
         ],
         "Multi": [
             256250,
@@ -6178,7 +6178,7 @@ var _chaoshp = {
             317880,
             410610,
             255584,
-            360331
+            314242
         ],
         "Index": {
             "1009": 0,

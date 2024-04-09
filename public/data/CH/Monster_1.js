@@ -5356,7 +5356,11 @@ var _monster = {
         "Rank": "Elite",
         "Camp": 0,
         "Icon": "mostericon/Monster_3003030.png",
-        "Figure": "monsterfigure/Monster_3003030.png"
+        "Figure": "monsterfigure/Monster_3003030.png",
+        "HPForTrend": [
+            0,
+            0
+        ]
     },
     "3003040": {
         "_id": 3003040,
@@ -5429,7 +5433,11 @@ var _monster = {
         "Rank": "Elite",
         "Camp": 0,
         "Icon": "mostericon/Monster_3003040.png",
-        "Figure": "monsterfigure/Monster_3003040.png"
+        "Figure": "monsterfigure/Monster_3003040.png",
+        "HPForTrend": [
+            0,
+            0
+        ]
     },
     "3003050": {
         "_id": 3003050,
@@ -5500,7 +5508,11 @@ var _monster = {
         "Rank": "Elite",
         "Camp": 0,
         "Icon": "mostericon/Monster_3003050.png",
-        "Figure": "monsterfigure/Monster_3003050.png"
+        "Figure": "monsterfigure/Monster_3003050.png",
+        "HPForTrend": [
+            0,
+            0
+        ]
     },
     "3004010": {
         "_id": 3004010,
@@ -5530,7 +5542,7 @@ var _monster = {
         "Icon": "mostericon/BattleEvent_Marionette.png",
         "Figure": "monsterfigure/Monster_Marionette.png",
         "HPForTrend": [
-            15,
+            33,
             11
         ],
         "New": true
