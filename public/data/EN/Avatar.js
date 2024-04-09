@@ -10896,7 +10896,7 @@ var _avatarrank = {
         "v3": {
             "Rank": 1,
             "Name": "Land of Smiles",
-            "Desc": "<b><color style='color:#f29e38'>Translated by HomDGCat</color></b><br>While Robin is in the Concerto state, all allies' All-Type RES PEN increases by <b><color style='color:#f29e38'>12.0%</color></b>, max <b><color style='color:#f29e38'>2.0</color></b> stacks.",
+            "Desc": "<b><color style='color:#f29e38'>Translated by HomDGCat</color></b><br>While Robin is in the Concerto state, when an ally performs an attack, their All-Type RES PEN increases by <b><color style='color:#f29e38'>12.0%</color></b>, max <b><color style='color:#f29e38'>2.0</color></b> stacks.",
             "Icon": "SkillIcon_1309_Rank1"
         }
     },
