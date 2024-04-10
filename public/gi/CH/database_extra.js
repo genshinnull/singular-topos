@@ -26591,7 +26591,7 @@ var _SpiralAbyssFloorConfig_2 = {
                 },
                 "Center": 0,
                 "DPS": {
-                    "7": 6682932
+                    "7": 9039983
                 },
                 "Upper": [
                     {
