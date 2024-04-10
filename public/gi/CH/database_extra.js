@@ -26489,7 +26489,6 @@ var _SpiralAbyssFloorConfig_2 = {
                                 "ID": 20201,
                                 "Num": 1,
                                 "Affix": [
-                                    43003,
                                     6106
                                 ],
                                 "Pos": [
@@ -26503,7 +26502,6 @@ var _SpiralAbyssFloorConfig_2 = {
                                 "ID": 20202,
                                 "Num": 1,
                                 "Affix": [
-                                    43003,
                                     6101
                                 ],
                                 "Pos": [
@@ -26516,9 +26514,6 @@ var _SpiralAbyssFloorConfig_2 = {
                             {
                                 "ID": 20202,
                                 "Num": 1,
-                                "Affix": [
-                                    43003
-                                ],
                                 "Pos": [
                                     [
                                         0,

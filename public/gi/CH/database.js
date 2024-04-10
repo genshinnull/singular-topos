@@ -3254,7 +3254,7 @@ var _SpiralAbyssAffixDescConfig = {
     },
     "43003": {
         "Show": {
-            "Color": "Pink",
+            "Color": "Grey",
             "Text": "【死域护盾】"
         },
         "Hover": "- 挑战特殊效果：全部抗性提升 15% ，攻击命中角色时施加 2 层【凋零】。"

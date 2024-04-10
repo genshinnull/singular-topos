@@ -3254,7 +3254,7 @@ var _SpiralAbyssAffixDescConfig = {
     },
     "43003": {
         "Show": {
-            "Color": "Pink",
+            "Color": "Grey",
             "Text": ""
         },
         "Hover": ""
