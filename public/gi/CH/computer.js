@@ -15906,7 +15906,7 @@ var _Monsters = {
         "RESState": [
             {
                 "State": "GA1",
-                "All": 1.3
+                "All": 1.4
             },
             {
                 "State": "GA2",

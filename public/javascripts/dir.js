@@ -123,15 +123,15 @@ var GI = [
     },
     {
         "Title": {
-            "CH": "地理志",
-            "EN": "Geography Codex",
-            "RU": "География"
+            "CH": "",
+            "EN": "",
+            "RU": ""
         },
         "Features": [],
         "Href": {
-            "CH": "/gi/geo",
-            "EN": "/gi/geo",
-            "RU": "/gi/geo"
+            "CH": "/gi/maze",
+            "EN": "/gi/maze",
+            "RU": "/gi/maze"
         }
     },
     {
@@ -223,6 +223,19 @@ var GI = [
             "CH": "/gi/load",
             "EN": "/gi/load",
             "RU": "/gi/load"
+        }
+    },
+    {
+        "Title": {
+            "CH": "地理志",
+            "EN": "Geography Codex",
+            "RU": "География"
+        },
+        "Features": [],
+        "Href": {
+            "CH": "/gi/geo",
+            "EN": "/gi/geo",
+            "RU": "/gi/geo"
         }
     },
     {

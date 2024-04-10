@@ -637,289 +637,79 @@ var _SpiralAbyssSchedule = [
         ]
     },
     {
-        "Name": "1",
-        "Show": "Surprise 1",
+        "Name": "19",
+        "Show": "Surprise 19",
         "Generation": 99,
-        "OpenTime": "By HomDGCat 妮可少女<br>2023/10/05",
+        "OpenTime": "By __Ikobe<br>2024/04/10",
         "Phases": [
-            81,
-            82
+            92,
+            93
         ],
         "Blessings": [
-            1001,
-            1002
-        ],
-        "Floors": [
-            57,
-            58,
-            1001,
-            1002
-        ]
-    },
-    {
-        "Name": "2",
-        "Show": "Surprise 2",
-        "Generation": 99,
-        "OpenTime": "By __Ikobe<br>2023/09/24",
-        "Phases": [
-            81,
-            82
-        ],
-        "Blessings": [
-            1003,
-            1004
-        ],
-        "Floors": [
-            57,
-            58,
-            1003,
-            1004
-        ]
-    },
-    {
-        "Name": "3",
-        "Show": "Surprise 3",
-        "Generation": 99,
-        "OpenTime": "By HomDGCat 妮可少女<br>2023/10/06",
-        "Phases": [
-            81,
-            82
-        ],
-        "Blessings": [
-            1001,
-            1002
-        ],
-        "Floors": [
-            57,
-            58,
-            1005,
-            1006
-        ]
-    },
-    {
-        "Name": "4",
-        "Show": "Surprise 4",
-        "Generation": 99,
-        "OpenTime": "By __Ikobe<br>2023/10/08",
-        "Phases": [
-            81,
-            82
-        ],
-        "Blessings": [
-            1005,
-            1006
-        ],
-        "Floors": [
-            57,
-            58,
-            1003,
-            1008
-        ]
-    },
-    {
-        "Name": "5",
-        "Show": "Surprise 5",
-        "Generation": 99,
-        "OpenTime": "By HomDGCat 妮可少女<br>2023/10/21",
-        "Phases": [
-            81,
-            82
-        ],
-        "Blessings": [
-            1007,
-            1008
-        ],
-        "Floors": [
-            57,
-            58,
-            1009,
-            1010
-        ]
-    },
-    {
-        "Name": "6",
-        "Show": "Surprise 6",
-        "Generation": 99,
-        "OpenTime": "By HomDGCat 妮可少女<br>2023/10/31",
-        "Phases": [
-            81,
-            82
-        ],
-        "Blessings": [
-            1007,
-            1008
-        ],
-        "Floors": [
-            57,
-            58,
-            1009,
-            1012
-        ]
-    },
-    {
-        "Name": "7",
-        "Show": "Surprise 7",
-        "Generation": 99,
-        "OpenTime": "By __Ikobe<br>2023/11/01",
-        "Phases": [
-            81,
-            82
-        ],
-        "Blessings": [
-            1009,
-            1010
-        ],
-        "Floors": [
-            57,
-            58,
-            1003,
-            1014
-        ]
-    },
-    {
-        "Name": "8",
-        "Show": "Surprise 8",
-        "Generation": 99,
-        "OpenTime": "By HomDGCat 妮可少女<br>2023/11/17",
-        "Phases": [
-            83,
-            84,
-            85
-        ],
-        "Blessings": [
-            1011,
-            1012,
-            1013
-        ],
-        "Floors": [
-            57,
-            58,
-            1015,
-            1016
-        ]
-    },
-    {
-        "Name": "9",
-        "Show": "Surprise 9",
-        "Generation": 99,
-        "OpenTime": "By __Ikobe<br>2023/12/21",
-        "Phases": [
-            86,
-            87
-        ],
-        "Blessings": [
-            1014,
-            1015
-        ],
-        "Floors": [
-            57,
-            58,
-            1015,
-            1018
-        ]
-    },
-    {
-        "Name": "10",
-        "Show": "Surprise 10",
-        "Generation": 99,
-        "OpenTime": "By HomDGCat 妮可少女<br>2023/12/31",
-        "Phases": [
-            86,
-            87
-        ],
-        "Blessings": [
-            1012,
-            1013
-        ],
-        "Floors": [
-            57,
-            58,
-            1015,
-            1020
-        ]
-    },
-    {
-        "Name": "11",
-        "Show": "Surprise 11",
-        "Generation": 99,
-        "OpenTime": "By __Ikobe<br>2024/01/12",
-        "Phases": [
-            86,
-            87
-        ],
-        "Blessings": [
-            1016,
-            1017
-        ],
-        "Floors": [
-            57,
-            58,
-            1021,
-            1022
-        ]
-    },
-    {
-        "Name": "虚构叙事",
-        "Show": "Pure Fiction",
-        "Generation": 99,
-        "OpenTime": "By 析茉Csxylic<br>2024/01/18",
-        "Phases": [
-            86,
-            87
-        ],
-        "Blessings": [
-            1018,
-            1019
-        ],
-        "Floors": [
-            57,
-            58,
-            67,
+            1023,
             1024
-        ]
-    },
-    {
-        "Name": "12",
-        "Show": "Surprise 12",
-        "Generation": 99,
-        "OpenTime": "By 群友和妮可少女<br>2024/01/20",
-        "Phases": [
-            86,
-            87,
-            88
-        ],
-        "Blessings": [
-            1020,
-            1021,
-            1022
         ],
         "Floors": [
             57,
             58,
-            1015,
-            1026
+            1039,
+            1040
         ]
     },
     {
-        "Name": "13",
-        "Show": "Surprise 13",
+        "Name": "18",
+        "Show": "Surprise 18",
         "Generation": 99,
-        "OpenTime": "By 无相之冰<br>2024/01/22",
-        "Phases": [
-            86,
-            87,
-            88
-        ],
-        "Blessings": [
-            1020,
-            1021,
-            1022
-        ],
+        "OpenTime": "By 白鹭の宠儿<br>2024/03/09",
+        "Phases": [],
+        "Blessings": [],
         "Floors": [
             57,
             58,
-            67,
-            1028
+            69,
+            1038
+        ]
+    },
+    {
+        "Name": "17",
+        "Show": "Surprise 17",
+        "Generation": 99,
+        "OpenTime": "By 白鹭の宠儿<br>2024/03/09",
+        "Phases": [],
+        "Blessings": [],
+        "Floors": [
+            57,
+            58,
+            69,
+            1036
+        ]
+    },
+    {
+        "Name": "16",
+        "Show": "Surprise 16",
+        "Generation": 99,
+        "OpenTime": "By 秋诺<br>2024/03/08",
+        "Phases": [],
+        "Blessings": [],
+        "Floors": [
+            57,
+            58,
+            69,
+            1034
+        ]
+    },
+    {
+        "Name": "15",
+        "Show": "Surprise 15",
+        "Generation": 99,
+        "OpenTime": "By K423YSX<br>2024/02/19",
+        "Phases": [],
+        "Blessings": [],
+        "Floors": [
+            57,
+            58,
+            1031,
+            1032
         ]
     },
     {
@@ -945,59 +735,289 @@ var _SpiralAbyssSchedule = [
         ]
     },
     {
-        "Name": "15",
-        "Show": "Surprise 15",
+        "Name": "13",
+        "Show": "Surprise 13",
         "Generation": 99,
-        "OpenTime": "By K423YSX<br>2024/02/19",
-        "Phases": [],
-        "Blessings": [],
+        "OpenTime": "By 无相之冰<br>2024/01/22",
+        "Phases": [
+            86,
+            87,
+            88
+        ],
+        "Blessings": [
+            1020,
+            1021,
+            1022
+        ],
         "Floors": [
             57,
             58,
-            1031,
-            1032
+            67,
+            1028
         ]
     },
     {
-        "Name": "16",
-        "Show": "Surprise 16",
+        "Name": "12",
+        "Show": "Surprise 12",
         "Generation": 99,
-        "OpenTime": "By 秋诺<br>2024/03/08",
-        "Phases": [],
-        "Blessings": [],
+        "OpenTime": "By 群友和妮可少女<br>2024/01/20",
+        "Phases": [
+            86,
+            87,
+            88
+        ],
+        "Blessings": [
+            1020,
+            1021,
+            1022
+        ],
         "Floors": [
             57,
             58,
-            69,
-            1034
+            1015,
+            1026
         ]
     },
     {
-        "Name": "17",
-        "Show": "Surprise 17",
+        "Name": "虚构叙事",
+        "Show": "Pure Fiction",
         "Generation": 99,
-        "OpenTime": "By 白鹭の宠儿<br>2024/03/09",
-        "Phases": [],
-        "Blessings": [],
+        "OpenTime": "By 析茉Csxylic<br>2024/01/18",
+        "Phases": [
+            86,
+            87
+        ],
+        "Blessings": [
+            1018,
+            1019
+        ],
         "Floors": [
             57,
             58,
-            69,
-            1036
+            67,
+            1024
         ]
     },
     {
-        "Name": "18",
-        "Show": "Surprise 18",
+        "Name": "11",
+        "Show": "Surprise 11",
         "Generation": 99,
-        "OpenTime": "By 白鹭の宠儿<br>2024/03/09",
-        "Phases": [],
-        "Blessings": [],
+        "OpenTime": "By __Ikobe<br>2024/01/12",
+        "Phases": [
+            86,
+            87
+        ],
+        "Blessings": [
+            1016,
+            1017
+        ],
         "Floors": [
             57,
             58,
-            69,
-            1038
+            1021,
+            1022
+        ]
+    },
+    {
+        "Name": "10",
+        "Show": "Surprise 10",
+        "Generation": 99,
+        "OpenTime": "By HomDGCat 妮可少女<br>2023/12/31",
+        "Phases": [
+            86,
+            87
+        ],
+        "Blessings": [
+            1012,
+            1013
+        ],
+        "Floors": [
+            57,
+            58,
+            1015,
+            1020
+        ]
+    },
+    {
+        "Name": "9",
+        "Show": "Surprise 9",
+        "Generation": 99,
+        "OpenTime": "By __Ikobe<br>2023/12/21",
+        "Phases": [
+            86,
+            87
+        ],
+        "Blessings": [
+            1014,
+            1015
+        ],
+        "Floors": [
+            57,
+            58,
+            1015,
+            1018
+        ]
+    },
+    {
+        "Name": "8",
+        "Show": "Surprise 8",
+        "Generation": 99,
+        "OpenTime": "By HomDGCat 妮可少女<br>2023/11/17",
+        "Phases": [
+            83,
+            84,
+            85
+        ],
+        "Blessings": [
+            1011,
+            1012,
+            1013
+        ],
+        "Floors": [
+            57,
+            58,
+            1015,
+            1016
+        ]
+    },
+    {
+        "Name": "7",
+        "Show": "Surprise 7",
+        "Generation": 99,
+        "OpenTime": "By __Ikobe<br>2023/11/01",
+        "Phases": [
+            81,
+            82
+        ],
+        "Blessings": [
+            1009,
+            1010
+        ],
+        "Floors": [
+            57,
+            58,
+            1003,
+            1014
+        ]
+    },
+    {
+        "Name": "6",
+        "Show": "Surprise 6",
+        "Generation": 99,
+        "OpenTime": "By HomDGCat 妮可少女<br>2023/10/31",
+        "Phases": [
+            81,
+            82
+        ],
+        "Blessings": [
+            1007,
+            1008
+        ],
+        "Floors": [
+            57,
+            58,
+            1009,
+            1012
+        ]
+    },
+    {
+        "Name": "5",
+        "Show": "Surprise 5",
+        "Generation": 99,
+        "OpenTime": "By HomDGCat 妮可少女<br>2023/10/21",
+        "Phases": [
+            81,
+            82
+        ],
+        "Blessings": [
+            1007,
+            1008
+        ],
+        "Floors": [
+            57,
+            58,
+            1009,
+            1010
+        ]
+    },
+    {
+        "Name": "4",
+        "Show": "Surprise 4",
+        "Generation": 99,
+        "OpenTime": "By __Ikobe<br>2023/10/08",
+        "Phases": [
+            81,
+            82
+        ],
+        "Blessings": [
+            1005,
+            1006
+        ],
+        "Floors": [
+            57,
+            58,
+            1003,
+            1008
+        ]
+    },
+    {
+        "Name": "3",
+        "Show": "Surprise 3",
+        "Generation": 99,
+        "OpenTime": "By HomDGCat 妮可少女<br>2023/10/06",
+        "Phases": [
+            81,
+            82
+        ],
+        "Blessings": [
+            1001,
+            1002
+        ],
+        "Floors": [
+            57,
+            58,
+            1005,
+            1006
+        ]
+    },
+    {
+        "Name": "2",
+        "Show": "Surprise 2",
+        "Generation": 99,
+        "OpenTime": "By __Ikobe<br>2023/09/24",
+        "Phases": [
+            81,
+            82
+        ],
+        "Blessings": [
+            1003,
+            1004
+        ],
+        "Floors": [
+            57,
+            58,
+            1003,
+            1004
+        ]
+    },
+    {
+        "Name": "1",
+        "Show": "Surprise 1",
+        "Generation": 99,
+        "OpenTime": "By HomDGCat 妮可少女<br>2023/10/05",
+        "Phases": [
+            81,
+            82
+        ],
+        "Blessings": [
+            1001,
+            1002
+        ],
+        "Floors": [
+            57,
+            58,
+            1001,
+            1002
         ]
     }
 ]
@@ -2363,6 +2383,22 @@ var _SpiralAbyssBlessingConfig = {
     "1022": {
         "Name": "Robust Moon",
         "Desc": "After obtaining a shard generated by the Crystallize reaction, all party memebrs recieve a stack of Robustness: <color style='color:#0000FF;'>Charged Attack DMG is increased</color> based on 40% of the character's own DEF. Robustness lasts for 6s, max 3 stacks."
+    },
+    "1023": {
+        "Name": "",
+        "Desc": ""
+    },
+    "1024": {
+        "Name": "",
+        "Desc": ""
+    },
+    "1025": {
+        "Name": "",
+        "Desc": ""
+    },
+    "1026": {
+        "Name": "",
+        "Desc": ""
     }
 }
 
@@ -3181,6 +3217,13 @@ var _SpiralAbyssAffixDescConfig = {
         },
         "Hover": "This grand performance reaches its climax immediately after it begins..."
     },
+    "61401": {
+        "Show": {
+            "Color": "Grey",
+            "Text": " (Abyss Version)"
+        },
+        "Hover": "- The RES boost effect of Geo Armor is enhanced."
+    },
     "61701": {
         "Show": {
             "Color": "Grey",
@@ -3208,6 +3251,13 @@ var _SpiralAbyssAffixDescConfig = {
             "Text": " (Entwined)"
         },
         "Hover": "- Special effect: when one vishap is defeated, the other will automatically be defeated."
+    },
+    "43003": {
+        "Show": {
+            "Color": "Pink",
+            "Text": ""
+        },
+        "Hover": ""
     }
 }
 
@@ -4217,6 +4267,16 @@ var _Monsters = {
         "UseCustomColorName": true,
         "Name": "Iniquitous Baptist - Bringer of Frost, Flood, and Flame"
     },
+    "21003": {
+        "_id": 21003,
+        "Icon": [
+            "ib"
+        ],
+        "HP": 5.0,
+        "HPCurve": 2,
+        "UseCustomColorName": true,
+        "Name": "Iniquitous Baptist - Caller of Fulmination, Flame, and Flood"
+    },
     "21004": {
         "_id": 21004,
         "Icon": [
@@ -4988,6 +5048,16 @@ var _Monsters = {
         "HPCurve": 2,
         "Name": "Kairagi: Fiery Might"
     },
+    "51004": {
+        "Color": "Elec",
+        "_id": 51004,
+        "Icon": [
+            "kdt"
+        ],
+        "HP": 5.4,
+        "HPCurve": 2,
+        "Name": "Midnight Masanori"
+    },
     "52101": {
         "_id": 52101,
         "Icon": [
@@ -5313,6 +5383,16 @@ var _Monsters = {
         "HPCurve": 2,
         "Name": "Bolteater Bathysmal Vishap Hatchling"
     },
+    "60513": {
+        "Color": "Water",
+        "_id": 60513,
+        "Icon": [
+            "pbv"
+        ],
+        "HP": 5.4,
+        "HPCurve": 2,
+        "Name": "Cinius"
+    },
     "60601": {
         "Color": "Elec",
         "_id": 60601,
@@ -5552,6 +5632,26 @@ var _Monsters = {
         "HP": 7.0,
         "HPCurve": 2,
         "Name": "Setekh Wenut"
+    },
+    "61401": {
+        "Color": "Rock",
+        "_id": 61401,
+        "Icon": [
+            "moxiang1"
+        ],
+        "HP": 8.0,
+        "HPCurve": 2,
+        "Name": "Legatus Golem"
+    },
+    "61402": {
+        "Color": "Rock",
+        "_id": 61402,
+        "Icon": [
+            "moxiang2"
+        ],
+        "HP": 2.0,
+        "HPCurve": 2,
+        "Name": "Praetorian Golem"
     },
     "61601": {
         "Color": "Fire",

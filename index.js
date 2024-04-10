@@ -1097,6 +1097,38 @@ app.get('/gi/tutorial', async (req, res) => {
     res.render('tut_gi', result);
 });
 
+app.get('/gi/maze/', async (req, res) => {
+    let result = {};
+    let { lang = '' } = req.query;
+    result.lang = lang;
+    result.imgpre = '../../';
+    res.render('maze', result);
+});
+
+app.get('/gi/maze', async (req, res) => {
+    let result = {};
+    let { lang = '' } = req.query;
+    result.lang = lang;
+    result.imgpre = '../';
+    res.render('maze', result);
+});
+
+app.get('/gi/rogue/', async (req, res) => {
+    let result = {};
+    let { lang = '' } = req.query;
+    result.lang = lang;
+    result.imgpre = '../../';
+    res.render('maze', result);
+});
+
+app.get('/gi/rogue', async (req, res) => {
+    let result = {};
+    let { lang = '' } = req.query;
+    result.lang = lang;
+    result.imgpre = '../';
+    res.render('maze', result);
+});
+
 const PORT = process.env.PORT | 8080
 app.listen(PORT);
 

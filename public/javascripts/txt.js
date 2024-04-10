@@ -608,11 +608,11 @@ var links = {
         },
         {
             "Name": {
-                "CH": "地理志",
-                "EN": "Geography Codex",
-                "RU": "География"
+                "CH": "",
+                "EN": "",
+                "RU": ""
             },
-            "Link": "/gi/geo"
+            "Link": "/gi/maze"
         },
         {
             "Name": {
@@ -670,6 +670,14 @@ var links = {
                 "RU": "Подсказки на экране загрузки"
             },
             "Link": "/gi/load",
+        },
+        {
+            "Name": {
+                "CH": "地理志",
+                "EN": "Geography Codex",
+                "RU": "География"
+            },
+            "Link": "/gi/geo"
         },
         {
             "Name": {

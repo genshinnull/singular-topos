@@ -24,6 +24,7 @@ $(function () {
     var cur_schedule_id = ""
     var cur_select_floororchart = 5
     var UI = 0
+    if (lang == 'CH' && window.innerWidth > 960) UI = 1
     var cur_floor_index = 0
     var showtop = 1
     var show_arena = 0
@@ -649,6 +650,10 @@ $(function () {
                                                                 this_class += (' sw-' + ver_list[j].toString())
                                                             }
                                                         }
+                                                        var has_arena = false
+                                                        if ((ddd.Center != undefined) && !p.data.NoArena) {
+                                                            has_arena = true
+                                                        }
                                                         $(p.container).render({
                                                             data: { monsters: monsters },
                                                             template: [{
@@ -788,7 +793,7 @@ $(function () {
                                                                     datapath: 'monsters'
                                                                 },
                                                                 class: this_class
-                                                            }]
+                                                            }, Arena(this_class, ddd.Center, p.data.Center, has_arena, monsters)]
                                                         })
                                                     },
                                                     datapath: 'Upper'
@@ -868,6 +873,10 @@ $(function () {
                                                             for (var j = 0; j < ver_list.length; j++) {
                                                                 this_class += (' sw-' + ver_list[j].toString())
                                                             }
+                                                        }
+                                                        var has_arena = false
+                                                        if ((ddd.Center != undefined) && !p.data.NoArena) {
+                                                            has_arena = true
                                                         }
                                                         $(p.container).render({
                                                             data: { monsters: monsters },
@@ -1013,7 +1022,7 @@ $(function () {
                                                                     datapath: 'monsters'
                                                                 },
                                                                 class: this_class
-                                                            }]
+                                                            }, Arena(this_class, ddd.Center, p.data.Center, has_arena, monsters)]
                                                         })
                                                     },
                                                     datapath: 'Lower'
@@ -1811,6 +1820,14 @@ $(function () {
             class: this_class
         }
         if (!h) return [mos]
+        return [
+            mos,
+            Arena(this_class, c, cv, h, ms)
+        ]
+    }
+
+    function Arena(this_class, c, cv, h, ms) {
+        if (!h) return {}
         var cen = 50 - c * 2 + '%'
         if (cv) cen = 50 - cv * 2 + '%'
         var arena = [
@@ -1852,16 +1869,13 @@ $(function () {
                 })
             })
         })
-        return [
-            mos,
-            {
-                div: arena,
-                class: this_class ? this_class.replaceAll('sw', 'arena') : 'arena-n',
-                style: {
-                    display: show_arena ? '' : 'none'
-                }
+        return {
+            div: arena,
+            class: this_class ? this_class.replaceAll('sw', 'arena') : 'arena-n',
+            style: {
+                display: show_arena ? '' : 'none'
             }
-        ]
+        }
     }
 
     function w(s) {

@@ -473,12 +473,12 @@ var computer_ = {
         ],
         "Abyss_UI": [
             {
-                "CH": "更多信息",
+                "CH": "排版 1",
                 "EN": "More Info",
                 "RU": "Больше информации"
             },
             {
-                "CH": "更少信息",
+                "CH": "排版 2",
                 "EN": "Less Info",
                 "RU": "Меньше информации"
             }
@@ -6414,11 +6414,11 @@ var links = {
         },
         {
             "Name": {
-                "CH": "地理志",
-                "EN": "Geography Codex",
-                "RU": "География"
+                "CH": "",
+                "EN": "",
+                "RU": ""
             },
-            "Link": "/gi/geo"
+            "Link": "/gi/maze"
         },
         {
             "Name": {
@@ -6476,6 +6476,14 @@ var links = {
                 "RU": "Подсказки на экране загрузки"
             },
             "Link": "/gi/load",
+        },
+        {
+            "Name": {
+                "CH": "地理志",
+                "EN": "Geography Codex",
+                "RU": "География"
+            },
+            "Link": "/gi/geo"
         },
         {
             "Name": {

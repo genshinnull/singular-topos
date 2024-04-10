@@ -25913,5 +25913,1023 @@ var _SpiralAbyssFloorConfig_2 = {
                 ]
             }
         ]
+    },
+    "1039": {
+        "Disorder": "",
+        "ShowVers": [
+            7
+        ],
+        "Chambers": [
+            {
+                "Name": "11-1",
+                "Level": 88,
+                "GoalType": 0,
+                "GoalParam": 1,
+                "Buff": {
+                    "Buff1": [
+                        1,
+                        2,
+                        4,
+                        5,
+                        20,
+                        21,
+                        23,
+                        24
+                    ],
+                    "Buff2": [
+                        15,
+                        25,
+                        26,
+                        28,
+                        29,
+                        30,
+                        35
+                    ],
+                    "Buff3": [
+                        7,
+                        22,
+                        31
+                    ]
+                },
+                "Upper": [
+                    {
+                        "WaveDesc": 1,
+                        "ExtraDesc": "<b>Initially one of each, spawn one of the same type after each kill</b>",
+                        "Monsters": [
+                            {
+                                "ID": 60509,
+                                "Num": 3
+                            },
+                            {
+                                "ID": 60510,
+                                "Num": 3
+                            },
+                            {
+                                "ID": 60511,
+                                "Num": 3
+                            }
+                        ]
+                    },
+                    {
+                        "WaveDesc": 2,
+                        "Monsters": [
+                            {
+                                "ID": 60506,
+                                "Num": 3
+                            }
+                        ]
+                    }
+                ],
+                "Lower": [
+                    {
+                        "WaveDesc": 1,
+                        "ExtraDesc": "<b>Keep 2 on field, spawn one after each kill</b>",
+                        "Monsters": [
+                            {
+                                "ID": 60301,
+                                "Num": 6
+                            }
+                        ]
+                    },
+                    {
+                        "WaveDesc": 2,
+                        "Monsters": [
+                            {
+                                "ID": 60503,
+                                "Num": 1,
+                                "Affix": [
+                                    43003
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "Name": "11-2",
+                "Level": 90,
+                "GoalType": 0,
+                "GoalParam": 1,
+                "Buff": {
+                    "Buff1": [
+                        1,
+                        2,
+                        4,
+                        5,
+                        20,
+                        21,
+                        23,
+                        24
+                    ],
+                    "Buff2": [
+                        15,
+                        25,
+                        26,
+                        28,
+                        29,
+                        30,
+                        35
+                    ],
+                    "Buff3": [
+                        7,
+                        22,
+                        34
+                    ]
+                },
+                "Upper": [
+                    {
+                        "WaveDesc": 50905,
+                        "Monsters": [
+                            {
+                                "ID": 50902,
+                                "Num": 1,
+                                "Affix": [
+                                    43003
+                                ]
+                            },
+                            {
+                                "ID": 50903,
+                                "Num": 1,
+                                "Affix": [
+                                    43003
+                                ]
+                            },
+                            {
+                                "ID": 50904,
+                                "Num": 1,
+                                "Affix": [
+                                    43003
+                                ]
+                            }
+                        ]
+                    }
+                ],
+                "Lower": [
+                    {
+                        "WaveDesc": 1,
+                        "Monsters": [
+                            {
+                                "ID": 61002,
+                                "Num": 1
+                            }
+                        ]
+                    },
+                    {
+                        "WaveDesc": 2,
+                        "Monsters": [
+                            {
+                                "ID": 61001,
+                                "Num": 1
+                            }
+                        ]
+                    },
+                    {
+                        "WaveDesc": 3,
+                        "Monsters": [
+                            {
+                                "ID": 61005,
+                                "Num": 1
+                            }
+                        ]
+                    },
+                    {
+                        "WaveDesc": 4,
+                        "Monsters": [
+                            {
+                                "ID": 61004,
+                                "Num": 1,
+                                "Affix": [
+                                    1027
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "Name": "11-3",
+                "Level": 92,
+                "GoalType": 0,
+                "GoalParam": 3,
+                "Buff": {
+                    "Buff1": [
+                        1,
+                        2,
+                        4,
+                        5,
+                        20,
+                        21,
+                        23,
+                        24
+                    ],
+                    "Buff2": [
+                        15,
+                        25,
+                        26,
+                        28,
+                        29,
+                        30,
+                        35
+                    ],
+                    "Buff3": [
+                        19
+                    ]
+                },
+                "Upper": [
+                    {
+                        "WaveDesc": 1,
+                        "Monsters": [
+                            {
+                                "ID": 20501,
+                                "Num": 2
+                            },
+                            {
+                                "ID": 20201,
+                                "Num": 2
+                            }
+                        ]
+                    },
+                    {
+                        "WaveDesc": 2,
+                        "Monsters": [
+                            {
+                                "ID": 20502,
+                                "Num": 2
+                            },
+                            {
+                                "ID": 20202,
+                                "Num": 2
+                            }
+                        ]
+                    }
+                ],
+                "Lower": [
+                    {
+                        "WaveDesc": 61301,
+                        "Monsters": [
+                            {
+                                "ID": 61301,
+                                "Num": 1,
+                                "Affix": [
+                                    43003,
+                                    4185
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "1040": {
+        "Disorder": "",
+        "ShowVers": [
+            7
+        ],
+        "Chambers": [
+            {
+                "Name": "12-1",
+                "Level": 95,
+                "GoalType": 0,
+                "GoalParam": 3,
+                "Buff": {
+                    "Buff1": [
+                        1,
+                        2,
+                        4,
+                        5,
+                        20,
+                        21,
+                        23,
+                        24
+                    ],
+                    "Buff2": [
+                        15,
+                        25,
+                        26,
+                        28,
+                        29,
+                        30,
+                        35
+                    ],
+                    "Buff3": [
+                        7,
+                        22,
+                        34
+                    ]
+                },
+                "Center": 0,
+                "Upper": [
+                    {
+                        "WaveDesc": 1,
+                        "Monsters": [
+                            {
+                                "ID": 40662,
+                                "Note": {
+                                    "Text": "Pneuma"
+                                },
+                                "Num": 1,
+                                "Affix": [
+                                    1028
+                                ],
+                                "Pos": [
+                                    [
+                                        8,
+                                        0
+                                    ]
+                                ]
+                            },
+                            {
+                                "ID": 40612,
+                                "Note": {
+                                    "Text": "Ousia"
+                                },
+                                "Num": 2,
+                                "Pos": [
+                                    [
+                                        0,
+                                        8
+                                    ],
+                                    [
+                                        0,
+                                        -8
+                                    ]
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "WaveDesc": 2,
+                        "Monsters": [
+                            {
+                                "ID": 40632,
+                                "Num": 1,
+                                "Note": {
+                                    "Text": "Local Legend"
+                                },
+                                "Name": "Verified Type Aur001",
+                                "Affix": [
+                                    43003
+                                ],
+                                "Pos": [
+                                    [
+                                        0,
+                                        0
+                                    ]
+                                ]
+                            }
+                        ]
+                    }
+                ],
+                "Lower": [
+                    {
+                        "WaveDesc": 1,
+                        "Monsters": [
+                            {
+                                "ID": 60510,
+                                "Num": 2,
+                                "Pos": [
+                                    [
+                                        -9,
+                                        6
+                                    ],
+                                    [
+                                        -9,
+                                        -6
+                                    ]
+                                ]
+                            },
+                            {
+                                "ID": 60511,
+                                "Num": 2,
+                                "Pos": [
+                                    [
+                                        9,
+                                        6
+                                    ],
+                                    [
+                                        9,
+                                        -6
+                                    ]
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "WaveDesc": 2,
+                        "Monsters": [
+                            {
+                                "ID": 60513,
+                                "Num": 1,
+                                "Note": {
+                                    "Text": "Local Legend"
+                                },
+                                "Name": "Local Legend: Cinius",
+                                "Pos": [
+                                    [
+                                        12,
+                                        0
+                                    ]
+                                ]
+                            },
+                            {
+                                "ID": 60506,
+                                "Num": 2,
+                                "Pos": [
+                                    [
+                                        -9,
+                                        6
+                                    ],
+                                    [
+                                        -9,
+                                        -6
+                                    ]
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "WaveDesc": 3,
+                        "Monsters": [
+                            {
+                                "ID": 60507,
+                                "Num": 1,
+                                "Affix": [
+                                    43003,
+                                    5147
+                                ],
+                                "Note": {
+                                    "Text": "Reviving"
+                                },
+                                "Pos": [
+                                    [
+                                        -9,
+                                        -7
+                                    ]
+                                ]
+                            },
+                            {
+                                "ID": 60508,
+                                "Num": 1,
+                                "Affix": [
+                                    43003,
+                                    5147
+                                ],
+                                "Note": {
+                                    "Text": "Reviving"
+                                },
+                                "Pos": [
+                                    [
+                                        -9,
+                                        7
+                                    ]
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "Name": "12-2",
+                "Level": 98,
+                "GoalType": 0,
+                "GoalParam": 3,
+                "Buff": {
+                    "Buff1": [
+                        1,
+                        2,
+                        4,
+                        5,
+                        20,
+                        21,
+                        23,
+                        24
+                    ],
+                    "Buff2": [
+                        15,
+                        25,
+                        26,
+                        28,
+                        29,
+                        30,
+                        35
+                    ],
+                    "Buff3": [
+                        7,
+                        22,
+                        34
+                    ]
+                },
+                "Center": 0,
+                "Upper": [
+                    {
+                        "WaveDesc": 1,
+                        "ExtraDesc": "<b>Initially one of each, spawn one of the same type after each kill</b>",
+                        "Monsters": [
+                            {
+                                "ID": 51001,
+                                "Num": 3,
+                                "Pos": [
+                                    [
+                                        9,
+                                        6
+                                    ],
+                                    [
+                                        -9,
+                                        6
+                                    ]
+                                ]
+                            },
+                            {
+                                "ID": 51002,
+                                "Num": 3,
+                                "Pos": [
+                                    [
+                                        9,
+                                        -6
+                                    ],
+                                    [
+                                        -9,
+                                        -6
+                                    ]
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "WaveDesc": 2,
+                        "Monsters": [
+                            {
+                                "ID": 51004,
+                                "Num": 1,
+                                "Affix": [
+                                    43003
+                                ],
+                                "Pos": [
+                                    [
+                                        -9,
+                                        0
+                                    ]
+                                ]
+                            }
+                        ]
+                    }
+                ],
+                "Lower": [
+                    {
+                        "WaveDesc": 1,
+                        "Monsters": [
+                            {
+                                "ID": 20201,
+                                "Num": 1,
+                                "Affix": [
+                                    43003,
+                                    6106
+                                ],
+                                "Pos": [
+                                    [
+                                        9,
+                                        0
+                                    ]
+                                ]
+                            },
+                            {
+                                "ID": 20202,
+                                "Num": 1,
+                                "Affix": [
+                                    43003,
+                                    6101
+                                ],
+                                "Pos": [
+                                    [
+                                        0,
+                                        9
+                                    ]
+                                ]
+                            },
+                            {
+                                "ID": 20202,
+                                "Num": 1,
+                                "Affix": [
+                                    43003
+                                ],
+                                "Pos": [
+                                    [
+                                        0,
+                                        -9
+                                    ]
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "WaveDesc": 2,
+                        "Monsters": [
+                            {
+                                "ID": 21003,
+                                "Note": {
+                                    "Text": "Abyss Version"
+                                },
+                                "Num": 1,
+                                "Affix": [
+                                    43003,
+                                    5282
+                                ],
+                                "Pos": [
+                                    [
+                                        -9,
+                                        0
+                                    ]
+                                ]
+                            },
+                            {
+                                "ID": 20202,
+                                "Num": 1,
+                                "Affix": [
+                                    43003
+                                ],
+                                "Pos": [
+                                    [
+                                        9,
+                                        0
+                                    ]
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "Name": "12-3",
+                "Level": 100,
+                "GoalType": 0,
+                "GoalParam": 3,
+                "Buff": {
+                    "Buff1": [
+                        1,
+                        2,
+                        4,
+                        5,
+                        20,
+                        21,
+                        23,
+                        24
+                    ],
+                    "Buff2": [
+                        15,
+                        25,
+                        26,
+                        28,
+                        29,
+                        30,
+                        35
+                    ],
+                    "Buff3": [
+                        19
+                    ]
+                },
+                "Center": 0,
+                "Upper": [
+                    {
+                        "WaveDesc": 1,
+                        "ExtraDesc": "<b>Keep 2 on field, spawn one after each kill</b>",
+                        "Monsters": [
+                            {
+                                "ID": 61402,
+                                "Num": 6,
+                                "Pos": [
+                                    [
+                                        9,
+                                        6
+                                    ],
+                                    [
+                                        -9,
+                                        6
+                                    ],
+                                    [
+                                        9,
+                                        -6
+                                    ],
+                                    [
+                                        -9,
+                                        -6
+                                    ]
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "WaveDesc": 2,
+                        "Monsters": [
+                            {
+                                "ID": 61401,
+                                "Num": 1,
+                                "Affix": [
+                                    43003,
+                                    61401
+                                ],
+                                "Pos": [
+                                    [
+                                        -9,
+                                        0
+                                    ]
+                                ]
+                            }
+                        ]
+                    }
+                ],
+                "Lower": [
+                    {
+                        "WaveDesc": 1,
+                        "ExtraDesc": "<b>Initially one of each, spawn one of the same type after each kill</b>",
+                        "Monsters": [
+                            {
+                                "ID": 30501,
+                                "Num": 3,
+                                "Pos": [
+                                    [
+                                        9,
+                                        6
+                                    ],
+                                    [
+                                        -9,
+                                        6
+                                    ]
+                                ]
+                            },
+                            {
+                                "ID": 30602,
+                                "Num": 3,
+                                "Pos": [
+                                    [
+                                        9,
+                                        -6
+                                    ],
+                                    [
+                                        -9,
+                                        -6
+                                    ]
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "WaveDesc": 2,
+                        "Monsters": [
+                            {
+                                "ID": 30605,
+                                "Num": 1,
+                                "Name": "Local Legend: Rimesword",
+                                "Affix": [
+                                    43003
+                                ],
+                                "Note": {
+                                    "Text": "Local Legend"
+                                },
+                                "Pos": [
+                                    [
+                                        6,
+                                        5
+                                    ]
+                                ]
+                            },
+                            {
+                                "ID": 30606,
+                                "Num": 1,
+                                "Name": "Local Legend: Gale-Lily",
+                                "Affix": [
+                                    43003
+                                ],
+                                "Note": {
+                                    "Text": "Local Legend"
+                                },
+                                "Pos": [
+                                    [
+                                        6,
+                                        -5
+                                    ]
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "1041": {
+        "Disorder": "",
+        "ShowVers": [
+            7
+        ],
+        "Chambers": [
+            {
+                "Name": "11-1",
+                "Level": 88,
+                "GoalType": 0,
+                "GoalParam": 1,
+                "Buff": {
+                    "Buff1": [
+                        1,
+                        2,
+                        4,
+                        5,
+                        20,
+                        21,
+                        23,
+                        24
+                    ],
+                    "Buff2": [
+                        15,
+                        25,
+                        26,
+                        28,
+                        29,
+                        30,
+                        35
+                    ],
+                    "Buff3": [
+                        7,
+                        22,
+                        31
+                    ]
+                },
+                "Upper": [],
+                "Lower": []
+            },
+            {
+                "Name": "11-2",
+                "Level": 90,
+                "GoalType": 0,
+                "GoalParam": 1,
+                "Buff": {
+                    "Buff1": [
+                        1,
+                        2,
+                        4,
+                        5,
+                        20,
+                        21,
+                        23,
+                        24
+                    ],
+                    "Buff2": [
+                        15,
+                        25,
+                        26,
+                        28,
+                        29,
+                        30,
+                        35
+                    ],
+                    "Buff3": [
+                        7,
+                        22,
+                        34
+                    ]
+                },
+                "Upper": [],
+                "Lower": []
+            },
+            {
+                "Name": "11-3",
+                "Level": 92,
+                "GoalType": 0,
+                "GoalParam": 3,
+                "Buff": {
+                    "Buff1": [
+                        1,
+                        2,
+                        4,
+                        5,
+                        20,
+                        21,
+                        23,
+                        24
+                    ],
+                    "Buff2": [
+                        15,
+                        25,
+                        26,
+                        28,
+                        29,
+                        30,
+                        35
+                    ],
+                    "Buff3": [
+                        19
+                    ]
+                },
+                "Upper": [],
+                "Lower": []
+            }
+        ]
+    },
+    "1042": {
+        "Disorder": "",
+        "ShowVers": [
+            7
+        ],
+        "Chambers": [
+            {
+                "Name": "12-1",
+                "Level": 95,
+                "GoalType": 0,
+                "GoalParam": 3,
+                "Buff": {
+                    "Buff1": [
+                        1,
+                        2,
+                        4,
+                        5,
+                        20,
+                        21,
+                        23,
+                        24
+                    ],
+                    "Buff2": [
+                        15,
+                        25,
+                        26,
+                        28,
+                        29,
+                        30,
+                        35
+                    ],
+                    "Buff3": [
+                        7,
+                        22,
+                        34
+                    ]
+                },
+                "Upper": [],
+                "Lower": []
+            },
+            {
+                "Name": "12-2",
+                "Level": 98,
+                "GoalType": 0,
+                "GoalParam": 3,
+                "Buff": {
+                    "Buff1": [
+                        1,
+                        2,
+                        4,
+                        5,
+                        20,
+                        21,
+                        23,
+                        24
+                    ],
+                    "Buff2": [
+                        15,
+                        25,
+                        26,
+                        28,
+                        29,
+                        30,
+                        35
+                    ],
+                    "Buff3": [
+                        7,
+                        22,
+                        34
+                    ]
+                },
+                "Upper": [],
+                "Lower": []
+            },
+            {
+                "Name": "12-3",
+                "Level": 100,
+                "GoalType": 0,
+                "GoalParam": 3,
+                "Buff": {
+                    "Buff1": [
+                        1,
+                        2,
+                        4,
+                        5,
+                        20,
+                        21,
+                        23,
+                        24
+                    ],
+                    "Buff2": [
+                        15,
+                        25,
+                        26,
+                        28,
+                        29,
+                        30,
+                        35
+                    ],
+                    "Buff3": [
+                        19
+                    ]
+                },
+                "Upper": [],
+                "Lower": []
+            }
+        ]
     }
 }
