@@ -6803,27 +6803,6 @@ $('body').on('click', '.lt', function () {
 
 var IS_TWT = 0
 
-$('body').on('click', '._subtitle', function () {
-    IS_TWT += 1
-    if (IS_TWT % 6 == 1) {
-        $('body').css('font-family', "'TWT', sans-serif")
-        $('body').css('text-transform', 'lowercase')
-    } else if (IS_TWT % 6 == 2) {
-        $('body').css('font-family', "'TWT2', sans-serif")
-        $('body').css('text-transform', 'lowercase')
-    } else if (IS_TWT % 6 == 3) {
-        $('body').css('font-family', "'DQ', sans-serif")
-    } else if (IS_TWT % 6 == 4) {
-        $('body').css('font-family', "'XM', sans-serif")
-    } else if (IS_TWT % 6 == 5) {
-        $('body').css('font-family', "'CW', sans-serif")
-    } else {
-        if (lang == 'EN') { $('body').css('font-family', "'Segoe UI', sans-serif") }
-        else { $('body').css('font-family', "'Microsoft YaHei', sans-serif") }
-        $('body').css('text-transform', 'none')
-    }
-})
-
 var SHOW_LANG = 0
 $('body').on('click', '._translate_', function () {
     SHOW_LANG = 1 - SHOW_LANG
