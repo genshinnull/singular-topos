@@ -26219,6 +26219,9 @@ var _SpiralAbyssFloorConfig_2 = {
                     ]
                 },
                 "Center": 0,
+                "DPS": {
+                    "7": 5565011
+                },
                 "Upper": [
                     {
                         "WaveDesc": 1,
@@ -26421,6 +26424,9 @@ var _SpiralAbyssFloorConfig_2 = {
                     ]
                 },
                 "Center": 0,
+                "DPS": {
+                    "7": 6413100
+                },
                 "Upper": [
                     {
                         "WaveDesc": 1,
@@ -26589,6 +26595,9 @@ var _SpiralAbyssFloorConfig_2 = {
                     ]
                 },
                 "Center": 0,
+                "DPS": {
+                    "7": 6682932
+                },
                 "Upper": [
                     {
                         "WaveDesc": 1,
