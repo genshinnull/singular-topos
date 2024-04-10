@@ -26653,11 +26653,7 @@ var _SpiralAbyssFloorConfig_2 = {
                                 "Pos": [
                                     [
                                         9,
-                                        6
-                                    ],
-                                    [
-                                        -9,
-                                        6
+                                        0
                                     ]
                                 ]
                             },
@@ -26666,12 +26662,18 @@ var _SpiralAbyssFloorConfig_2 = {
                                 "Num": 3,
                                 "Pos": [
                                     [
-                                        9,
-                                        -6
-                                    ],
+                                        0,
+                                        -9
+                                    ]
+                                ]
+                            },
+                            {
+                                "ID": 30601,
+                                "Num": 3,
+                                "Pos": [
                                     [
-                                        -9,
-                                        -6
+                                        0,
+                                        9
                                     ]
                                 ]
                             }
