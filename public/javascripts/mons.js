@@ -432,12 +432,6 @@ $(function () {
                                     }
                                 },
                                 {
-                                    hr: '',
-                                    style: {
-                                        margin: '15px 0px 8px'
-                                    }
-                                },
-                                {
                                     div: function (k) {
                                         elemlist.forEach(function (e) {
                                             if (!cur_mon.RESBase[e]) return
@@ -455,14 +449,14 @@ $(function () {
                                             })
                                         })
                                     },
-                                    class: 'weakness'
-                                },
-                                {
-                                    hr: '',
+                                    class: 'weakness',
                                     style: {
-                                        margin: '15px 0px 8px'
-                                    },
-                                    when: cur_mon.DebuffRES
+                                        'margin-top': '18px',
+                                        'border-top': '1px solid #DDDDDD',
+                                        'padding-top': '8px',
+                                        'padding-bottom': '2px',
+                                        'margin-bottom': '0',
+                                    }
                                 },
                                 {
                                     div: function (k) {
@@ -499,7 +493,10 @@ $(function () {
                                     when: cur_mon.DebuffRES,
                                     class: 'weakness',
                                     style: {
-                                        'margin-bottom': '0'
+                                        'margin-bottom': '0',
+                                        'border-top': '1px solid #DDDDDD',
+                                        'padding-top': '8px',
+                                        'padding-bottom': ''
                                     }
                                 }
                             ],
