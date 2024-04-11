@@ -10695,7 +10695,7 @@ var _monsterskill = {
     "200401306": {
         "Key": "PassiveSkill01",
         "Name": "Oppression",
-        "Desc": "Attaches Outsourcing to the action bar. Every time Outsourcing takes action, summons 2.0 IPC Workers. Up to 2.0 IPC Workers can exist on the battlefield at one time.",
+        "Desc": "Attaches Outsourcing to the action bar. Every time Outsourcing takes action, summons #1[i] IPC Workers. Up to #2[i] IPC Workers can exist on the battlefield at one time.",
         "P": "1",
         "SP": 0,
         "S": [
@@ -10750,7 +10750,7 @@ var _monsterskill = {
     "200401311": {
         "Key": "PassiveSkill04",
         "Name": "Oppression",
-        "Desc": "Attaches Outsourcing to the action bar. Every time Outsourcing takes action, summons 4.0 IPC Workers. Up to 4.0 IPC Workers can exist on the battlefield at one time.",
+        "Desc": "Attaches Outsourcing to the action bar. Every time Outsourcing takes action, summons #1[i] IPC Workers. Up to #2[i] IPC Workers can exist on the battlefield at one time.",
         "P": "2",
         "SP": 0,
         "S": [
@@ -11739,7 +11739,7 @@ var _monsterskill = {
     "300202001": {
         "Key": "Skill04",
         "Name": "Lottery Warmup",
-        "Desc": "Deals Physical DMG to a single target.",
+        "Desc": "Deals <1> Physical DMG to a single target.",
         "P": "1",
         "SP": 15.0,
         "Elem": "Phys",
@@ -11757,7 +11757,7 @@ var _monsterskill = {
     "300202003": {
         "Key": "Skill01",
         "Name": "Lost the 50/50!",
-        "Desc": "After suffering a killing blow from a Basic ATK or DoT, recovers Skill Points for targets.",
+        "Desc": "After suffering a killing blow from a Basic ATK or DoT, recovers <1> Skill Points for targets.",
         "P": "1",
         "SP": 0,
         "S": [
@@ -11767,7 +11767,7 @@ var _monsterskill = {
     "300202004": {
         "Key": "Skill02",
         "Name": "Hit the Guarantee!",
-        "Desc": "After suffering a killing blow from a Skill or follow-up attack, regenerate Energy for all targets.",
+        "Desc": "After suffering a killing blow from a Skill or follow-up attack, regenerate <1> Energy for all targets.",
         "P": "1",
         "SP": 0,
         "S": [
@@ -11777,7 +11777,7 @@ var _monsterskill = {
     "300202005": {
         "Key": "Skill03",
         "Name": "Here's the Gold!",
-        "Desc": "After suffering a killing blow from an Ultimate, regains Energy and Skill Points for all characters.",
+        "Desc": "After suffering a killing blow from an Ultimate, regains <2> Energy and <1> Skill Points for all characters.",
         "P": "1",
         "SP": 0,
         "S": [
