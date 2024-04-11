@@ -648,18 +648,32 @@ $(function () {
                                 {
                                     div: function () {
                                         var COL = elemcolor[skill.Elem]
-                                        if (!skill.DMG) {
-                                            var v1 = 0
-                                            var v2 = 0
-                                            var v3 = 0
-                                            var v4 = 0
-                                            var v5 = 0
+                                        var dmg = skill.DMG ? skill.DMG : []
+                                        var sss = skill.S ? skill.S : []
+                                        if (dmg[0] != null) {
+                                            var v1 = dmg[0]
                                         } else {
-                                            var v1 = skill.DMG[0] ? skill.DMG[0]: 0
-                                            var v2 = skill.DMG[1] ? skill.DMG[1]: 0
-                                            var v3 = skill.DMG[2] ? skill.DMG[2]: 0
-                                            var v4 = skill.DMG[3] ? skill.DMG[3]: 0
-                                            var v5 = skill.DMG[4] ? skill.DMG[4]: 0
+                                            var v1 = sss[0] ? sss[0] : 0
+                                        }
+                                        if (dmg[1] != null) {
+                                            var v2 = dmg[1]
+                                        } else {
+                                            var v2 = sss[1] ? sss[1] : 0
+                                        }
+                                        if (dmg[2] != null) {
+                                            var v3 = dmg[2]
+                                        } else {
+                                            var v3 = sss[2] ? sss[2] : 0
+                                        }
+                                        if (dmg[3] != null) {
+                                            var v4 = dmg[3]
+                                        } else {
+                                            var v4 = sss[3] ? sss[3] : 0
+                                        }
+                                        if (dmg[4] != null) {
+                                            var v5 = dmg[4]
+                                        } else {
+                                            var v5 = sss[4] ? sss[4] : 0
                                         }
                                         if (IS_DMG) {
                                             var ignoredef = skill.DEFIgnore ? skill.DEFIgnore : 0
@@ -698,9 +712,9 @@ $(function () {
                                     }
                                 },
                                 {
-                                    p: skill.S,
+                                    p:  skill.S ? ((skill.S.toString() + ' ').replaceAll(",", " , ").replaceAll(".0 ", " ")) : "",
                                     class: 'phase',
-                                    when: (skill.S != undefined) && !skill.Desc.includes("<1>") && !skill.Desc.includes("@") && !skill.Desc.includes("`"),
+                                    when: (skill.S != undefined) && skill.S.length && !skill.Desc.includes("<1>") && !skill.Desc.includes("@") && !skill.Desc.includes("`"),
                                     style: {
                                         'margin-top': '5px',
                                         'margin-bottom': '0px'
