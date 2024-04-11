@@ -220,7 +220,18 @@ $(function () {
             width: '90%',
             template: [
                 {
-                    img: this_item.Pic.includes('LightConeMaxFigures') ? (imgpre + 'images/lightconemaxfigures/' + this_item.Pic.replace('SpriteOutput/LightConeMaxFigures', '')) : (this_item.Pic.includes('AvatarIcon') ? (imgpre + 'images/avataricon/' + this_item.Pic.replace('SpriteOutput/AvatarIcon/', '')) : (imgpre + 'images/itemfigures/' + this_item.Pic)),
+                    img: function (u) {
+                        if (this_item.Pic.includes('LightConeMaxFigures')) {
+                            return imgpre + 'images/lightconemaxfigures/' + this_item.Pic.replace('SpriteOutput/LightConeMaxFigures', '')
+                        }
+                        if (this_item.Pic.includes('AvatarIcon')) {
+                            return imgpre + 'images/avataricon/' + this_item.Pic.replace('SpriteOutput/AvatarIcon/', '')
+                        }
+                        if (this_item.Pic.includes('LightCone')) {
+                            return imgpre + 'images/lightconemaxfigures/' + this_item.Pic.replace('LightCone/', '')
+                        }
+                        return imgpre + 'images/itemfigures/' + this_item.Pic
+                    },
                     class: 'icon',
                     when: (this_item.Pic != undefined) && (this_item.Pic != "") && !(this_item.Pic.includes('SpriteOutput') && !this_item.Pic.includes('LightConeMaxFigures') && !this_item.Pic.includes('AvatarIcon'))
                 },
