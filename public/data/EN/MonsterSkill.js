@@ -11757,7 +11757,7 @@ var _monsterskill = {
     "300202003": {
         "Key": "Skill01",
         "Name": "Lost the 50/50!",
-        "Desc": "After suffering a killing blow from a Basic ATK or DoT, recovers <1> Skill Points for targets.",
+        "Desc": "After suffering a killing blow from a Basic ATK or DoT, recovers $1$ Skill Points for targets.",
         "P": "1",
         "SP": 0,
         "S": [
@@ -11767,7 +11767,7 @@ var _monsterskill = {
     "300202004": {
         "Key": "Skill02",
         "Name": "Hit the Guarantee!",
-        "Desc": "After suffering a killing blow from a Skill or follow-up attack, regenerate <1> Energy for all targets.",
+        "Desc": "After suffering a killing blow from a Skill or follow-up attack, regenerate $1$ Energy for all targets.",
         "P": "1",
         "SP": 0,
         "S": [
@@ -11777,7 +11777,7 @@ var _monsterskill = {
     "300202005": {
         "Key": "Skill03",
         "Name": "Here's the Gold!",
-        "Desc": "After suffering a killing blow from an Ultimate, regains <2> Energy and <1> Skill Points for all characters.",
+        "Desc": "After suffering a killing blow from an Ultimate, regains $2$ Energy and $1$ Skill Points for all characters.",
         "P": "1",
         "SP": 0,
         "S": [

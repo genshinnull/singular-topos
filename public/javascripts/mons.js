@@ -691,7 +691,10 @@ $(function () {
                                             var s4 = '<color style="color:#' + COL +  ';"><b>' + (v4 * 100).toFixed(1).replace('.0', '') + '%</b></color>'
                                             var s5 = '<color style="color:#' + COL +  ';"><b>' + (v5 * 100).toFixed(1).replace('.0', '') + '%</b></color>'
                                         }
-                                        var pre = skill.Desc.replaceAll("#", "</color>").replaceAll("@", "<color style='color:#f29e38;'>").replaceAll("``", "<b>").replaceAll("`", "</b>").replaceAll("\n", "<br>").replaceAll("<br><br>", '<p style="height:0.7em;width:100%;margin:0;"> </p>').replaceAll('<1>', s1).replaceAll('<2>', s2).replaceAll('<3>', s3).replaceAll('<4>', s4).replaceAll('<5>', s5)
+                                        var pre = skill.Desc.replaceAll("#", "</color>").replaceAll("@", "<color style='color:#f29e38;'>").replaceAll("``", "<b>").replaceAll("`", "</b>").replaceAll("\n", "<br>").replaceAll("<br><br>", '<p style="height:0.7em;width:100%;margin:0;"> </p>')
+                                        pre = pre.replaceAll('<1>', s1).replaceAll('<2>', s2).replaceAll('<3>', s3).replaceAll('<4>', s4).replaceAll('<5>', s5)
+                                        pre = pre.replaceAll('$1$', irnd(v1)).replaceAll('$2$', irnd(v2)).replaceAll('$3$', irnd(v3)).replaceAll('$4$', irnd(v4)).replaceAll('$5$', irnd(v5))
+                                        pre = pre.replaceAll('$1p$', prnd(v1)).replaceAll('$2p$', prnd(v2)).replaceAll('$3p$', prnd(v3)).replaceAll('$4p$', prnd(v4)).replaceAll('$5p$', prnd(v5))
                                         if (skill.EE && skill.EE.length) {
                                             if (skill.NEE && (lang3 == 'CH' || lang3 == 'EN')) {
                                                 return pre
@@ -1144,5 +1147,23 @@ $(function () {
         }
     }
 
+    function rnd(x) {
+        var y = x.toFixed(5)
+        while (y.slice(-1) == "0") {
+            y = y.slice(0, -1)
+        }
+        if (y.slice(-1) == ".") {
+            y = y.slice(0, -1)
+        }
+        return y
+    }
+
+    function irnd(x) {
+        return "<color style='color:#f29e38;'>" + rnd(x) + "</color>"
+    }
+
+    function prnd(x) {
+        return "<color style='color:#f29e38;'>" + rnd(x) + "%</color>"
+    }
 
 })
