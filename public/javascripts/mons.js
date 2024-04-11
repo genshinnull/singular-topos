@@ -717,7 +717,7 @@ $(function () {
                                 {
                                     p: '[ ' + (skill.S ? ((skill.S.toString() + ' ').replaceAll(",", " , ").replaceAll(".0 ", " ")) : "") + ' ]',
                                     class: 'phase',
-                                    when: (skill.S != undefined) && skill.S.length && !skill.Desc.includes("<1>") && !skill.Desc.includes("@") && !skill.Desc.includes("`"),
+                                    when: (skill.S != undefined) && skill.S.length && !skill.Desc.includes("<1>") && !skill.Desc.includes("@") && !skill.Desc.includes("`") && !skill.Desc.includes("$"),
                                     style: {
                                         'margin-top': '5px',
                                         'margin-bottom': '0px'
