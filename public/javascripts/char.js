@@ -2002,7 +2002,7 @@ $(function () {
                                     },
                                     {
                                         span: function (k) {
-                                            if (k.data == 'SpeedDelta') return ' +<b>' + ST.Add[k.data].toFixed + '</b> ' + _propname[k.data]
+                                            if (k.data == 'SpeedDelta') return ' +<b>' + ST.Add[k.data].toFixed(1) + '</b> ' + _propname[k.data]
                                             return ' +<b>' + (ST.Add[k.data] * 100).toFixed(1) + '%</b> ' + _propname[k.data]
                                         },
                                     }
