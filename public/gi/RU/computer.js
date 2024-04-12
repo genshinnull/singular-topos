@@ -17823,9 +17823,9 @@ var _Monsters = {
         "_id": 91001,
         "KingdomID": 9,
         "ClassID": 10910,
-        "Name": "The Knave: Phase 1",
+        "Name": "The Knave",
         "Title": [
-            ""
+            "Fourth of the Fatui Harbingers"
         ],
         "Desc": "The Knave's attacks will inflict Bond of Life upon hitting a character. The Bond of Life will comsume incoming heal and cause the character to lose HP over time. When attacking characters with Bond of Life, will deal 250% of the original DMG.",
         "Color": "Fire",
@@ -17848,7 +17848,7 @@ var _Monsters = {
         "_id": 91002,
         "KingdomID": 9,
         "ClassID": 10910,
-        "Name": "The Knave: Phase 2",
+        "Name": "Cinder of Two Worlds' Flames",
         "Title": [
             ""
         ],
