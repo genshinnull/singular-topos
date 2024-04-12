@@ -7,9 +7,9 @@ var _weapondesc_ = {
 var _weaponskill_ = {
     "21034": {
         "Live": {
-            "Name": "A Storm Is Coming",
+            "Name": "폭풍전야",
             "Desc": [
-                "After entering battle, increases the wearer's DMG based on their Max Energy. DMG increases by <color style='color:#f29e38;'>0.2%</color> / <color style='color:#f29e38;'>0.25%</color> / <color style='color:#f29e38;'>0.3%</color> / <color style='color:#f29e38;'>0.35%</color> / <color style='color:#f29e38;'>0.4%</color>  per point of Energy, up to <b>160.0</b> Energy."
+                "전투 진입 후 장착한 캐릭터의 에너지 최대치에 따라 장착한 캐릭터가 가하는 피해가 증가한다: 에너지 1pt당  <color style='color:#f29e38;'>0.2%</color> / <color style='color:#f29e38;'>0.25%</color> / <color style='color:#f29e38;'>0.3%</color> / <color style='color:#f29e38;'>0.35%</color> / <color style='color:#f29e38;'>0.4%</color>  증가. 최대 <b>160.0</b>pt까지 계산한다"
             ]
         }
     }

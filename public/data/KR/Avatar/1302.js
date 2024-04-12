@@ -456,18 +456,18 @@ var _avatarskilltree_ = {
                 "HPAddedRatio": 0.1
             },
             "Tree1": {
-                "Name": "Piety",
-                "Desc": "At the start of a turn, immediately gains <b><color style='color:#f29e38'>1.0</color></b> stack(s) of Apotheosis.",
+                "Name": "경건",
+                "Desc": "턴 시작 시 즉시 [승격]을 <b><color style='color:#f29e38'>1.0</color></b>스택 획득한다",
                 "Icon": "SkillIcon_1302_SkillTree1"
             },
             "Tree2": {
-                "Name": "Generosity",
-                "Desc": "When enemy targets enter battle, immediately regenerates <b><color style='color:#f29e38'>2.0</color></b> Energy for self.",
+                "Name": "너그러움",
+                "Desc": "적이 전투 진입 시 자신의 에너지를 즉시 <b><color style='color:#f29e38'>2.0</color></b>pt 회복한다",
                 "Icon": "SkillIcon_1302_SkillTree2"
             },
             "Tree3": {
-                "Name": "Courage",
-                "Desc": "Deals <b><color style='color:#f29e38'>15.0%</color></b> more DMG to enemies whose HP percentage is <b><color style='color:#f29e38'>50.0%</color></b> or less.",
+                "Name": "용기",
+                "Desc": "현재 HP 백분율이 <b><color style='color:#f29e38'>50.0%</color></b> 이하인 적에게 주는 피해가 <b><color style='color:#f29e38'>15.0%</color></b> 증가한다",
                 "Icon": "SkillIcon_1302_SkillTree3"
             }
         }
@@ -478,48 +478,48 @@ var _avatarrank_ = {
     "130201": {
         "Pre": {
             "Rank": 1,
-            "Name": "A Lacuna in Kingdom of Aesthetics",
-            "Desc": "Each stack of Apotheosis additionally increases CRIT DMG by <b><color style='color:#f29e38'>4.0%</color></b>.",
+            "Name": "심미왕국의 결함",
+            "Desc": "[승격] 스택마다 추가로 치명타 피해가 <b><color style='color:#f29e38'>4.0%</color></b> 증가한다",
             "Icon": "SkillIcon_1302_Rank1"
         }
     },
     "130202": {
         "Pre": {
             "Rank": 2,
-            "Name": "Agate's Humility",
-            "Desc": "If the number of enemies on the field equals to <b><color style='color:#f29e38'>3.0</color></b> or more when the Ultimate is used, ATK increases by <b><color style='color:#f29e38'>40.0%</color></b> for <b><color style='color:#f29e38'>1.0</color></b> turn(s).",
+            "Name": "아게이트의 겸손",
+            "Desc": "필살기 발동 시 적이 <b><color style='color:#f29e38'>3.0</color></b>기 이상일 경우 공격력이 <b><color style='color:#f29e38'>40.0%</color></b> 증가한다. 지속 시간: <b><color style='color:#f29e38'>1.0</color></b>턴",
             "Icon": "SkillIcon_1302_Rank2"
         }
     },
     "130203": {
         "Pre": {
             "Rank": 3,
-            "Name": "Thorny Road's Glory",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Name": "가시밭길의 영광",
+            "Desc": "전투 스킬 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 특성 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>",
             "Icon": "SkillIcon_1302_BP"
         }
     },
     "130204": {
         "Pre": {
             "Rank": 4,
-            "Name": "Trumpet's Dedication",
-            "Desc": "At the start of battle, gains <b><color style='color:#f29e38'>2.0</color></b> stack(s) of Apotheosis and increases the maximum stack limit of the Talent's effect by <b><color style='color:#f29e38'>2.0</color></b>.",
+            "Name": "나팔의 헌신",
+            "Desc": "전투 시작 시 [승격]을 <b><color style='color:#f29e38'>2.0</color></b>스택 획득하고, 특성의 효과 최대 중첩수가 <b><color style='color:#f29e38'>2.0</color></b>스택 증가한다",
             "Icon": "SkillIcon_1302_Rank4"
         }
     },
     "130205": {
         "Pre": {
             "Rank": 5,
-            "Name": "Snow, From Somewhere in Cosmos",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Name": "우주 어딘가의 눈",
+            "Desc": "필살기 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 일반 공격 레벨+1, 최대 Lv.<b><color style='color:#f29e38'>10</color></b>",
             "Icon": "SkillIcon_1302_Ultra"
         }
     },
     "130206": {
         "Pre": {
             "Rank": 6,
-            "Name": "\"Your\" Resplendence",
-            "Desc": "When using Ultimate, ignores <b><color style='color:#f29e38'>30.0%</color></b> of enemy targets' DEF.",
+            "Name": "「그분」의 빛",
+            "Desc": "필살기 발동 시 적의 방어력을 <b><color style='color:#f29e38'>30.0%</color></b> 무시한다",
             "Icon": "SkillIcon_1302_Rank6"
         }
     }
@@ -753,4 +753,12 @@ var _voice_ = {
             "Voice": "익숙한 바람은… 그리움을 부르죠"
         }
     ]
+}
+
+var _notes_ = {
+    "1302": []
+}
+
+var _adiff_ = {
+    "1302": {}
 }

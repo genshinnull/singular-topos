@@ -7,9 +7,9 @@ var _weapondesc_ = {
 var _weaponskill_ = {
     "21031": {
         "Live": {
-            "Name": "Raging Waves",
+            "Name": "용솟음",
             "Desc": [
-                "Increases the wearer's CRIT Rate by <color style='color:#f29e38;'>12.0%</color> / <color style='color:#f29e38;'>15.0%</color> / <color style='color:#f29e38;'>18.0%</color> / <color style='color:#f29e38;'>21.0%</color> / <color style='color:#f29e38;'>24.0%</color> . After a CRIT Hit, there is a <color style='color:#f29e38;'>16.0%</color> / <color style='color:#f29e38;'>20.0%</color> / <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>28.0%</color> / <color style='color:#f29e38;'>32.0%</color>  fixed chance to dispel 1 buff on the target enemy. This effect can only trigger 1 time per attack."
+                "장착한 캐릭터의 치명타 확률이  <color style='color:#f29e38;'>12.0%</color> / <color style='color:#f29e38;'>15.0%</color> / <color style='color:#f29e38;'>18.0%</color> / <color style='color:#f29e38;'>21.0%</color> / <color style='color:#f29e38;'>24.0%</color>  증가한다. 치명타 발동 후  <color style='color:#f29e38;'>16.0%</color> / <color style='color:#f29e38;'>20.0%</color> / <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>28.0%</color> / <color style='color:#f29e38;'>32.0%</color> 의 고정 확률로 피격된 적이 보유한 버프 효과를 1개 해제한다. 해당 효과는 턴마다 1회만 발동할 수 있다"
             ]
         }
     }

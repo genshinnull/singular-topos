@@ -7,9 +7,9 @@ var _weapondesc_ = {
 var _weaponskill_ = {
     "23016": {
         "Live": {
-            "Name": "One At A Time",
+            "Name": "한 번에 하나씩",
             "Desc": [
-                "Increase the wearer's CRIT Rate by <color style='color:#f29e38;'>18.0%</color> / <color style='color:#f29e38;'>21.0%</color> / <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>27.0%</color> / <color style='color:#f29e38;'>30.0%</color>  and their follow-up attacks' DMG by <color style='color:#f29e38;'>30.0%</color> / <color style='color:#f29e38;'>35.0%</color> / <color style='color:#f29e38;'>40.0%</color> / <color style='color:#f29e38;'>45.0%</color> / <color style='color:#f29e38;'>50.0%</color> . After the wearer uses a follow-up attack, apply the Tame state to the target, stacking up to <b>2.0</b> stacks. When allies hit enemy targets under the Tame state, every Tame stack increases the CRIT DMG dealt by <color style='color:#f29e38;'>12.0%</color> / <color style='color:#f29e38;'>14.0%</color> / <color style='color:#f29e38;'>16.0%</color> / <color style='color:#f29e38;'>18.0%</color> / <color style='color:#f29e38;'>20.0%</color> ."
+                "장착한 캐릭터의 치명타 확률이  <color style='color:#f29e38;'>18.0%</color> / <color style='color:#f29e38;'>21.0%</color> / <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>27.0%</color> / <color style='color:#f29e38;'>30.0%</color>  증가하고, 추가 공격으로 가하는 피해가  <color style='color:#f29e38;'>30.0%</color> / <color style='color:#f29e38;'>35.0%</color> / <color style='color:#f29e38;'>40.0%</color> / <color style='color:#f29e38;'>45.0%</color> / <color style='color:#f29e38;'>50.0%</color>  증가한다. 장착한 캐릭터가 추가 공격을 발동하면 목표가 [온순] 상태에 빠진다. 해당 효과 최대 중첩수: <b>2.0</b>스택. 아군이 [온순] 상태의 적을 명중하면 [온순] 스택마다 가하는 치명타 피해가  <color style='color:#f29e38;'>12.0%</color> / <color style='color:#f29e38;'>14.0%</color> / <color style='color:#f29e38;'>16.0%</color> / <color style='color:#f29e38;'>18.0%</color> / <color style='color:#f29e38;'>20.0%</color>  증가한다"
             ]
         }
     }

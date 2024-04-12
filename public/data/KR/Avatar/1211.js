@@ -433,18 +433,18 @@ var _avatarskilltree_ = {
                 "StatusResistanceBase": 0.1
             },
             "Tree1": {
-                "Name": "Qihuang Analects",
-                "Desc": "When Bailu heals a target ally above their normal Max HP, the target's Max HP increases by <b><color style='color:#f29e38'>10.0%</color></b> for <b><color style='color:#f29e38'>2.0</color></b> turns.",
+                "Name": "의술의 이치",
+                "Desc": "백로가 아군에게 초과 치유할 시 대상 HP 최대치가 <b><color style='color:#f29e38'>10.0%</color></b> 증가한다. 지속 시간: <b><color style='color:#f29e38'>2.0</color></b>턴",
                 "Icon": "SkillIcon_1211_SkillTree1"
             },
             "Tree2": {
-                "Name": "Vidyadhara Ichor Lines",
-                "Desc": "Invigoration can trigger <b><color style='color:#f29e38'>1.0</color></b> more time(s).",
+                "Name": "비디아다라 용맥",
+                "Desc": "[생명] 효과 발동 횟수가 <b><color style='color:#f29e38'>1.0</color></b>회 증가한다",
                 "Icon": "SkillIcon_1211_SkillTree2"
             },
             "Tree3": {
-                "Name": "Aquatic Benediction",
-                "Desc": "Characters with Invigoration receive <b><color style='color:#f29e38'>10.0%</color></b> less DMG.",
+                "Name": "인연못 은혜",
+                "Desc": "[생명]을 보유한 캐릭터가 받는 피해가 <b><color style='color:#f29e38'>10.0%</color></b> 감소한다",
                 "Icon": "SkillIcon_1211_SkillTree3"
             }
         }
@@ -455,48 +455,48 @@ var _avatarrank_ = {
     "121101": {
         "Pre": {
             "Rank": 1,
-            "Name": "Ambrosial Aqua",
-            "Desc": "If the target ally's current HP is equal to their Max HP when Invigoration ends, regenerates <b><color style='color:#f29e38'>8.0</color></b> extra Energy for this target.",
+            "Name": "맥을 가라앉히는 감로",
+            "Desc": "[생명] 효과 종료 시 아군의 현재 HP가 HP 최대치면, 추가로 해당 아군의 에너지를 <b><color style='color:#f29e38'>8.0</color></b>pt 회복한다",
             "Icon": "SkillIcon_1211_Rank1"
         }
     },
     "121102": {
         "Pre": {
             "Rank": 2,
-            "Name": "Sylphic Slumber",
-            "Desc": "After using her Ultimate, Bailu's Outgoing Healing increases by an additional <b><color style='color:#f29e38'>15.0%</color></b> for <b><color style='color:#f29e38'>2.0</color></b> turn(s).",
+            "Name": "항아리 속 동천에는 운룡이 잠든다",
+            "Desc": "필살기 발동 후 백로의 치유량이 <b><color style='color:#f29e38'>15.0%</color></b> 증가한다. 지속 시간: <b><color style='color:#f29e38'>2.0</color></b>턴",
             "Icon": "SkillIcon_1211_Rank2"
         }
     },
     "121103": {
         "Pre": {
             "Rank": 3,
-            "Name": "Omniscient Opulence",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Name": "건곤을 깨우치고 통현하다",
+            "Desc": "전투 스킬 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 특성 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>",
             "Icon": "SkillIcon_1211_BP"
         }
     },
     "121104": {
         "Pre": {
             "Rank": 4,
-            "Name": "Evil Excision",
-            "Desc": "Every healing provided by the Skill makes the recipient deal <b><color style='color:#f29e38'>10.0%</color></b> more DMG for <b><color style='color:#f29e38'>2.0</color></b> turn(s). This effect can stack up to <b><color style='color:#f29e38'>3.0</color></b> time(s).",
+            "Name": "눈이 맑아지는 비급",
+            "Desc": "전투 스킬이 제공하는 치유를 받을 때마다 치유를 받는 아군은 가하는 피해가 추가로 <b><color style='color:#f29e38'>10.0%</color></b> 증가한다. 최대 중첩수: <b><color style='color:#f29e38'>3.0</color></b>스택. 지속 시간: <b><color style='color:#f29e38'>2.0</color></b>턴",
             "Icon": "SkillIcon_1211_Rank4"
         }
     },
     "121105": {
         "Pre": {
             "Rank": 5,
-            "Name": "Waning Worries",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Name": "속세의 먼지를 씻는 단비",
+            "Desc": "필살기 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 일반 공격 레벨+1, 최대 Lv.<b><color style='color:#f29e38'>10</color></b>",
             "Icon": "SkillIcon_1211_Ultra"
         }
     },
     "121106": {
         "Pre": {
             "Rank": 6,
-            "Name": "Drooling Drop of Draconic Divinity",
-            "Desc": "Bailu can heal allies who received a killing blow <b><color style='color:#f29e38'>1.0</color></b> more time(s) in a single battle.",
+            "Name": "영험한 용의 침방울",
+            "Desc": "백로가 단일 전투에서 치명적인 공격을 받은 아군에게 제공하는 치료 효과 발동 횟수가 <b><color style='color:#f29e38'>1.0</color></b>회 증가한다",
             "Icon": "SkillIcon_1211_Rank6"
         }
     }
@@ -738,4 +738,12 @@ var _voice_ = {
             "Voice": "좀만 더 밖에 있으면 안 될까?"
         }
     ]
+}
+
+var _notes_ = {
+    "1211": []
+}
+
+var _adiff_ = {
+    "1211": {}
 }

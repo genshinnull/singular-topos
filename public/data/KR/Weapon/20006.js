@@ -7,9 +7,9 @@ var _weapondesc_ = {
 var _weaponskill_ = {
     "20006": {
         "Live": {
-            "Name": "Learned",
+            "Name": "박식",
             "Desc": [
-                "Increases the wearer's Ultimate DMG by <color style='color:#f29e38;'>28.0%</color> / <color style='color:#f29e38;'>35.0%</color> / <color style='color:#f29e38;'>42.0%</color> / <color style='color:#f29e38;'>49.0%</color> / <color style='color:#f29e38;'>56.0%</color> ."
+                "장착한 캐릭터가 필살기로 가하는 피해가  <color style='color:#f29e38;'>28.0%</color> / <color style='color:#f29e38;'>35.0%</color> / <color style='color:#f29e38;'>42.0%</color> / <color style='color:#f29e38;'>49.0%</color> / <color style='color:#f29e38;'>56.0%</color>  증가한다"
             ]
         }
     }

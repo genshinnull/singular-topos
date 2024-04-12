@@ -343,18 +343,18 @@ var _avatarskilltree_ = {
                 "DefenceAddedRatio": 0.125
             },
             "Tree1": {
-                "Name": "Nightshade",
-                "Desc": "When current HP percentage is <b><color style='color:#f29e38'>50.0%</color></b> or lower, reduces the chance of being attacked by enemies.<br><br>Hidden Stat: 0.5",
+                "Name": "야행",
+                "Desc": "현재 HP 백분율이 <b><color style='color:#f29e38'>50.0%</color></b> 이하인 경우, 적에게 피격될 확률이 감소한다",
                 "Icon": "SkillIcon_1102_SkillTree1"
             },
             "Tree2": {
-                "Name": "Lacerate",
-                "Desc": "While Seele is in the buffed state, her Quantum RES PEN increases by <b><color style='color:#f29e38'>20.0%</color></b>.",
+                "Name": "절단",
+                "Desc": "증폭 상태일 때 제레의 양자 속성 저항 관통이 <b><color style='color:#f29e38'>20.0%</color></b> 증가한다",
                 "Icon": "SkillIcon_1102_SkillTree2"
             },
             "Tree3": {
-                "Name": "Rippling Waves",
-                "Desc": "After using a Basic ATK, Seele's next action will be Advanced Forward by <b><color style='color:#f29e38'>20.0%</color></b>.",
+                "Name": "파문",
+                "Desc": "일반 공격 발동 후 제레의 다음 행동 게이지가 <b><color style='color:#f29e38'>20.0%</color></b> 증가한다",
                 "Icon": "SkillIcon_1102_SkillTree3"
             }
         }
@@ -365,48 +365,48 @@ var _avatarrank_ = {
     "110201": {
         "Pre": {
             "Rank": 1,
-            "Name": "Extirpating Slash",
-            "Desc": "When dealing DMG to an enemy whose HP percentage is <b><color style='color:#f29e38'>80.0%</color></b> or lower, CRIT Rate increases by <b><color style='color:#f29e38'>15.0%</color></b>.",
+            "Name": "몰살",
+            "Desc": "현재 HP 백분율이 <b><color style='color:#f29e38'>80.0%</color></b> 이하인 적에게 피해를 가할 시 치명타 확률이 <b><color style='color:#f29e38'>15.0%</color></b> 증가한다",
             "Icon": "SkillIcon_1102_Rank1"
         }
     },
     "110202": {
         "Pre": {
             "Rank": 2,
-            "Name": "Dancing Butterfly",
-            "Desc": "The SPD Boost effect of Seele's Skill can stack up to <b><color style='color:#f29e38'>2.0</color></b> time(s).",
+            "Name": "나비춤",
+            "Desc": "전투 스킬의 가속 효과가 최대 <b><color style='color:#f29e38'>2.0</color></b>스택 중첩된다",
             "Icon": "SkillIcon_1102_Rank2"
         }
     },
     "110203": {
         "Pre": {
             "Rank": 3,
-            "Name": "Dazzling Tumult",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Name": "요란",
+            "Desc": "전투 스킬 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 특성 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>",
             "Icon": "SkillIcon_1102_BP"
         }
     },
     "110204": {
         "Pre": {
             "Rank": 4,
-            "Name": "Flitting Phantasm",
-            "Desc": "Seele regenerates <b><color style='color:#f29e38'>15.0</color></b> Energy when she defeats an enemy.",
+            "Name": "스쳐가는 그림자",
+            "Desc": "제레가 적을 처치할 경우 자신의 에너지를 <b><color style='color:#f29e38'>15.0</color></b>pt 회복한다",
             "Icon": "SkillIcon_1102_Rank4"
         }
     },
     "110205": {
         "Pre": {
             "Rank": 5,
-            "Name": "Piercing Shards",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Name": "예리",
+            "Desc": "필살기 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 일반 공격 레벨+1, 최대 Lv.<b><color style='color:#f29e38'>10</color></b>",
             "Icon": "SkillIcon_1102_Ultra"
         }
     },
     "110206": {
         "Pre": {
             "Rank": 6,
-            "Name": "Shattering Shambles",
-            "Desc": "After Seele uses her Ultimate, inflict the target enemy with Butterfly Flurry for <b><color style='color:#f29e38'>1.0</color></b> turn(s). Enemies suffering from Butterfly Flurry will take Additional Quantum DMG equal to <b><color style='color:#f29e38'>15.0%</color></b> of Seele's Ultimate DMG every time they are attacked. If the target enemy is defeated by the Butterfly Flurry DMG triggered by other allies' attacks, Seele's Talent will not be triggered.<br>When Seele is knocked down, the Butterfly Flurry inflicted on the enemies will be removed.",
+            "Name": "분열",
+            "Desc": "필살기 발동 후 피격된 단일 적은 [혼란의 나비] 상태에 빠진다. 지속 시간: <b><color style='color:#f29e38'>1.0</color></b>턴. [혼란의 나비] 상태의 적은 피격 후 추가로 제레 필살기 피해의 <b><color style='color:#f29e38'>15.0%</color></b>만큼 양자 속성 추가 피해를 1회 받는다. 다른 아군의 공격으로 [혼란의 나비] 상태의 추가 피해가 발동되어 해당 적이 처치되면 제레의 특성이 발동하지 않는다.<br>제레가 전투 불능 상태에 빠지면 적의 [혼란의 나비] 상태는 해제된다",
             "Icon": "SkillIcon_1102_Rank6"
         }
     }
@@ -628,4 +628,12 @@ var _voice_ = {
             "Voice": "넌 쉬어, 내가 먼저 보초를 설 테니 번갈아 서자"
         }
     ]
+}
+
+var _notes_ = {
+    "1102": []
+}
+
+var _adiff_ = {
+    "1102": {}
 }

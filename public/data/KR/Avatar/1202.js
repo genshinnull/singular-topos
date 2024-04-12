@@ -373,18 +373,18 @@ var _avatarskilltree_ = {
                 "ThunderAddedRatio": 0.08
             },
             "Tree1": {
-                "Name": "Nourished Joviality",
-                "Desc": "Tingyun's SPD increases by <b><color style='color:#f29e38'>20.0%</color></b> for 1 turn after using Skill.",
+                "Name": "청명",
+                "Desc": "전투 스킬 발동 시 정운의 속도가 <b><color style='color:#f29e38'>20.0%</color></b> 증가한다. 지속 시간: 1턴",
                 "Icon": "SkillIcon_1202_SkillTree1"
             },
             "Tree3": {
-                "Name": "Jubilant Passage",
-                "Desc": "Tingyun immediately regenerates <b><color style='color:#f29e38'>5.0</color></b> Energy at the start of her turn.",
+                "Name": "형통",
+                "Desc": "정운의 턴 시작 시 즉시 자신의 에너지를 <b><color style='color:#f29e38'>5.0</color></b>pt 회복한다",
                 "Icon": "SkillIcon_1202_SkillTree3"
             },
             "Tree2": {
-                "Name": "Knell Subdual",
-                "Desc": "Increases Basic ATK DMG by <b><color style='color:#f29e38'>40.0%</color></b>.",
+                "Name": "재액 방지",
+                "Desc": "일반 공격이 가하는 피해가 <b><color style='color:#f29e38'>40.0%</color></b> 증가한다",
                 "Icon": "SkillIcon_1202_SkillTree2"
             }
         }
@@ -395,48 +395,48 @@ var _avatarrank_ = {
     "120201": {
         "Pre": {
             "Rank": 1,
-            "Name": "Windfall of Lucky Springs",
-            "Desc": "After using their Ultimate, the ally with Benediction gains a <b><color style='color:#f29e38'>20.0%</color></b> increase in SPD for 1 turn.",
+            "Name": "봄바람과 함께 불어오는 행운",
+            "Desc": "[축복] 효과를 획득한 단일 아군은 필살기 발동 후 속도가 <b><color style='color:#f29e38'>20.0%</color></b> 증가한다. 지속 시간:1턴",
             "Icon": "SkillIcon_1202_Rank1"
         }
     },
     "120202": {
         "Pre": {
             "Rank": 2,
-            "Name": "Gainfully Gives, Givingly Gains",
-            "Desc": "The ally with Benediction regenerates <b><color style='color:#f29e38'>5.0</color></b> Energy after defeating an enemy. This effect can only be triggered once per turn.",
+            "Name": "군자의 은혜에는 미소로 화답을",
+            "Desc": "[축복] 효과를 보유 중인 단일 아군이 적을 처치할 경우 에너지를 <b><color style='color:#f29e38'>5.0</color></b>pt 회복한다. 해당 효과는 턴당 1회만 발동한다",
             "Icon": "SkillIcon_1202_Rank2"
         }
     },
     "120203": {
         "Pre": {
             "Rank": 3,
-            "Name": "Halcyon Bequest",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Name": "푸른 언덕의 유산",
+            "Desc": "필살기 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 일반 공격 레벨+1, 최대 Lv.<b><color style='color:#f29e38'>10</color></b>",
             "Icon": "SkillIcon_1202_Ultra"
         }
     },
     "120204": {
         "Pre": {
             "Rank": 4,
-            "Name": "Jovial Versatility",
-            "Desc": "The DMG multiplier provided by Benediction increases by <b><color style='color:#f29e38'>20.0%</color></b>.",
+            "Name": "명화는 변화하며 형세를 읽나니",
+            "Desc": "[축복] 효과로 인한 피해 배율이 <b><color style='color:#f29e38'>20.0%</color></b> 증가한다",
             "Icon": "SkillIcon_1202_Rank4"
         }
     },
     "120205": {
         "Pre": {
             "Rank": 5,
-            "Name": "Sauntering Coquette",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Name": "여우의 태연함",
+            "Desc": "전투 스킬 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 특성 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>",
             "Icon": "SkillIcon_1202_BP"
         }
     },
     "120206": {
         "Pre": {
             "Rank": 6,
-            "Name": "Peace Brings Wealth to All",
-            "Desc": "Ultimate regenerates <b><color style='color:#f29e38'>10.0</color></b> more Energy for the target ally.",
+            "Name": "평화는 모두를 부유하게 할지니",
+            "Desc": "필살기로 회복하는 아군 대상의 에너지가 <b><color style='color:#f29e38'>10.0</color></b>pt 증가한다",
             "Icon": "SkillIcon_1202_Rank6"
         }
     }
@@ -674,4 +674,12 @@ var _voice_ = {
             "Voice": "가보고 싶은 곳이 있으면 말씀만 하세요~"
         }
     ]
+}
+
+var _notes_ = {
+    "1202": []
+}
+
+var _adiff_ = {
+    "1202": {}
 }

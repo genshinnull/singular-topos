@@ -7,9 +7,9 @@ var _weapondesc_ = {
 var _weaponskill_ = {
     "21006": {
         "Live": {
-            "Name": "The Maiden in the Painting",
+            "Name": "그림 속 소녀",
             "Desc": [
-                "Increases DMG dealt by the wearer's follow-up attacks by <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>30.0%</color> / <color style='color:#f29e38;'>36.0%</color> / <color style='color:#f29e38;'>42.0%</color> / <color style='color:#f29e38;'>48.0%</color> . If the current HP of the target enemy is below or equal to <b>50.0%</b>, increases DMG dealt by follow-up attacks by an extra <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>30.0%</color> / <color style='color:#f29e38;'>36.0%</color> / <color style='color:#f29e38;'>42.0%</color> / <color style='color:#f29e38;'>48.0%</color> ."
+                "장착한 캐릭터의 추가 공격으로 가하는 피해가  <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>30.0%</color> / <color style='color:#f29e38;'>36.0%</color> / <color style='color:#f29e38;'>42.0%</color> / <color style='color:#f29e38;'>48.0%</color>  증가한다. 해당 적의 현재 HP 백분율이 <b>50.0%</b> 이하일 경우, 추가 공격으로 가하는 피해가 추가로  <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>30.0%</color> / <color style='color:#f29e38;'>36.0%</color> / <color style='color:#f29e38;'>42.0%</color> / <color style='color:#f29e38;'>48.0%</color>  증가한다"
             ]
         }
     }

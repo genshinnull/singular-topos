@@ -346,18 +346,18 @@ var _avatarskilltree_ = {
                 "StatusResistanceBase": 0.1
             },
             "Tree1": {
-                "Name": "Starfire",
-                "Desc": "After using an attack, there is a <b><color style='color:#f29e38'>50.0%</color></b> base chance to inflict Burn on enemies for <b><color style='color:#f29e38'>2.0</color></b> turn(s).<br>When afflicted with Burn, enemies take Fire DoT equal to <b><color style='color:#f29e38'>30.0%</color></b> of Himeko's ATK at the start of each turn.",
+                "Name": "불티",
+                "Desc": "공격 발동 후 <b><color style='color:#f29e38'>50.0%</color></b>의 기본 확률로 적을 연소 상태에 빠트린다. 지속 시간: <b><color style='color:#f29e38'>2.0</color></b>턴.<br>연소 상태의 적은 새로운 턴이 시작될 때마다 히메코의 <b><color style='color:#f29e38'>30.0%</color></b> 공격력 만큼의 화염 속성 지속 피해를 받는다",
                 "Icon": "SkillIcon_1003_SkillTree1"
             },
             "Tree2": {
-                "Name": "Magma",
-                "Desc": "Skill deals <b><color style='color:#f29e38'>20.0%</color></b> more DMG to enemies currently afflicted with Burn.",
+                "Name": "작열",
+                "Desc": "전투 스킬이 연소 상태의 적에게 가하는 피해가 <b><color style='color:#f29e38'>20.0%</color></b> 증가한다",
                 "Icon": "SkillIcon_1003_SkillTree2"
             },
             "Tree3": {
-                "Name": "Benchmark",
-                "Desc": "When current HP percentage is <b><color style='color:#f29e38'>80.0%</color></b> or higher, CRIT Rate increases by <b><color style='color:#f29e38'>15.0%</color></b>.",
+                "Name": "도표",
+                "Desc": "현재 HP 백분율이 <b><color style='color:#f29e38'>80.0%</color></b> 이상이면, 치명타 확률이 <b><color style='color:#f29e38'>15.0%</color></b> 증가한다",
                 "Icon": "SkillIcon_1003_SkillTree3"
             }
         }
@@ -368,48 +368,48 @@ var _avatarrank_ = {
     "100301": {
         "Pre": {
             "Rank": 1,
-            "Name": "Childhood",
-            "Desc": "After \"Victory Rush\" is triggered, Himeko's SPD increases by <b><color style='color:#f29e38'>20.0%</color></b> for <b><color style='color:#f29e38'>2.0</color></b> turn(s).",
+            "Name": "어린 시절",
+            "Desc": "[기세 몰이] 발동 후 히메코의 속도가 <b><color style='color:#f29e38'>20.0%</color></b> 증가한다. 지속 시간: <b><color style='color:#f29e38'>2.0</color></b>턴",
             "Icon": "SkillIcon_1003_Rank1"
         }
     },
     "100302": {
         "Pre": {
             "Rank": 2,
-            "Name": "Convergence",
-            "Desc": "Deals <b><color style='color:#f29e38'>15.0%</color></b> more DMG to enemies whose HP percentage is <b><color style='color:#f29e38'>50.0%</color></b> or less.",
+            "Name": "우연한 만남",
+            "Desc": "현재 HP 백분율이 <b><color style='color:#f29e38'>50.0%</color></b> 이하인 적에게 가하는 피해가 <b><color style='color:#f29e38'>15.0%</color></b> 증가한다",
             "Icon": "SkillIcon_1003_Rank2"
         }
     },
     "100303": {
         "Pre": {
             "Rank": 3,
-            "Name": "Poised",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Name": "자아",
+            "Desc": "전투 스킬 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 일반 공격 레벨+1, 최대 Lv.<b><color style='color:#f29e38'>10</color></b>",
             "Icon": "SkillIcon_1003_BP"
         }
     },
     "100304": {
         "Pre": {
             "Rank": 4,
-            "Name": "Dedication",
-            "Desc": "When Himeko's Skill inflicts Weakness Break on an enemy, she gains <b><color style='color:#f29e38'>1.0</color></b> extra point(s) of Charge.",
+            "Name": "몰입",
+            "Desc": "전투 스킬을 발동하여 적의 약점을 격파할 시 히메코는 추가로 <b><color style='color:#f29e38'>1.0</color></b>pt의 충전을 획득한다",
             "Icon": "SkillIcon_1003_Rank4"
         }
     },
     "100305": {
         "Pre": {
             "Rank": 5,
-            "Name": "Aspiration",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Name": "몽상",
+            "Desc": "필살기 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 특성 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>",
             "Icon": "SkillIcon_1003_Ultra"
         }
     },
     "100306": {
         "Pre": {
             "Rank": 6,
-            "Name": "Trailblaze!",
-            "Desc": "Ultimate deals DMG 2 extra times, each of which deals Fire DMG equal to <b><color style='color:#f29e38'>40.0%</color></b> of the original DMG to a random enemy.",
+            "Name": "개척!",
+            "Desc": "필살기는 추가로 2회 피해를 주고, 임의의 적에게 각각 기존 피해 <b><color style='color:#f29e38'>40.0%</color></b>만큼의 화염 속성 피해를 준다",
             "Icon": "SkillIcon_1003_Rank6"
         }
     }
@@ -635,4 +635,12 @@ var _voice_ = {
             "Voice": "커피 한 잔 할래?"
         }
     ]
+}
+
+var _notes_ = {
+    "1003": []
+}
+
+var _adiff_ = {
+    "1003": {}
 }

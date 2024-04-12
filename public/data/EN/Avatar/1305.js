@@ -377,7 +377,7 @@ var _avatarrank_ = {
         "Pre": {
             "Rank": 2,
             "Name": "The Divine Is in the Details",
-            "Desc": "When his Talent's follow-up attack hits a target, for every debuff the target has, additionally deals Imaginary Additional DMG equal to <b><color style='color:#f29e38'>20.0%</color></b> of Dr. Ratio's ATK. This effect can be triggered for a maximum of <b><color style='color:#f29e38'>4.0</color></b> time(s) during each follow-up attack.",
+            "Desc": "When his Talent's follow-up attack hits a target, for every debuff the target has, deals Imaginary Additional DMG equal to <b><color style='color:#f29e38'>20.0%</color></b> of Dr. Ratio's ATK. This effect can be triggered for a maximum of <b><color style='color:#f29e38'>4.0</color></b> time(s) during each follow-up attack.",
             "Icon": "SkillIcon_1305_Rank2"
         }
     },
@@ -635,4 +635,12 @@ var _voice_ = {
             "Voice": "Ready to squander the remainder of your days?"
         }
     ]
+}
+
+var _notes_ = {
+    "1305": []
+}
+
+var _adiff_ = {
+    "1305": {}
 }

@@ -7,9 +7,9 @@ var _weapondesc_ = {
 var _weaponskill_ = {
     "20020": {
         "Live": {
-            "Name": "Genius",
+            "Name": "天才",
             "Desc": [
-                "When the wearer uses their Ultimate, increases ATK by <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>30.0%</color> / <color style='color:#f29e38;'>36.0%</color> / <color style='color:#f29e38;'>42.0%</color> / <color style='color:#f29e38;'>48.0%</color>  for <b>2.0</b> turn(s)."
+                "装備キャラが必殺技を発動した時、攻撃力+ <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>30.0%</color> / <color style='color:#f29e38;'>36.0%</color> / <color style='color:#f29e38;'>42.0%</color> / <color style='color:#f29e38;'>48.0%</color> 、 <b>2.0</b> ターン継続。"
             ]
         }
     }

@@ -373,18 +373,18 @@ var _avatarskilltree_ = {
                 "QuantumAddedRatio": 0.08
             },
             "Tree1": {
-                "Name": "Clairvoyant Loom",
-                "Desc": "Increases DMG dealt by this unit by an amount equal to <b><color style='color:#f29e38'>100.0%</color></b> of Break Effect, up to a maximum DMG increase of <b><color style='color:#f29e38'>240.0%</color></b>.",
+                "Name": "예지 장치",
+                "Desc": "자신이 가하는 피해를 격파 특수효과의 <b><color style='color:#f29e38'>100.0%</color></b>만큼 증가시킨다. 최대 <b><color style='color:#f29e38'>240.0%</color></b> 증가한다",
                 "Icon": "SkillIcon_1214_SkillTree1"
             },
             "Tree2": {
-                "Name": "Intrepid Rollerbearings",
-                "Desc": "If the enemy target's Toughness is equal to or higher than <b><color style='color:#f29e38'>50.0%</color></b> of their Max Toughness, deals <b><color style='color:#f29e38'>10.0%</color></b> more DMG when using Ultimate.",
+                "Name": "서슬 축수",
+                "Desc": "적의 현재 강인성이 본인 강인성 최대치의 <b><color style='color:#f29e38'>50.0%</color></b> 이상일 경우, 필살기로 가하는 피해가 <b><color style='color:#f29e38'>10.0%</color></b> 증가한다",
                 "Icon": "SkillIcon_1214_SkillTree2"
             },
             "Tree3": {
-                "Name": "Perspicacious Mainframe",
-                "Desc": "Xueyi will keep a tally of the number of Karma stacks that exceed the max stack limit, up to <b><color style='color:#f29e38'>6.0</color></b> stacks in the tally. After Xueyi's Talent is triggered, she will gain a corresponding number of tallied Karma stacks.",
+                "Name": "분석 중추",
+                "Desc": "설의는 초과한 [업보] 스택을 누적한다. 최대 누적수: <b><color style='color:#f29e38'>6.0</color></b>스택. 설의는 특성 발동 후 초과한 스택의 [업보]를 획득한다",
                 "Icon": "SkillIcon_1214_SkillTree3"
             }
         }
@@ -395,48 +395,48 @@ var _avatarrank_ = {
     "121401": {
         "Pre": {
             "Rank": 1,
-            "Name": "Dvesha, Inhibited",
-            "Desc": "Increases the DMG dealt by the Talent's follow-up attack by <b><color style='color:#f29e38'>40.0%</color></b>.",
+            "Name": "심마 속박",
+            "Desc": "특성의 추가 공격으로 가하는 피해가 <b><color style='color:#f29e38'>40.0%</color></b> 증가한다",
             "Icon": "SkillIcon_1214_Rank1"
         }
     },
     "121402": {
         "Pre": {
             "Rank": 2,
-            "Name": "Klesha, Breached",
-            "Desc": "Talent's follow-up attack reduces enemy Toughness regardless of Weakness types. At the same time, restores Xueyi's HP by an amount equal to <b><color style='color:#f29e38'>5.0%</color></b> of her Max HP. When breaking Weakness, triggers the Quantum Break Effect.",
+            "Name": "오진(五塵) 극복",
+            "Desc": "특성의 추가 공격이 약점 속성을 무시하고 적의 강인성을 소모시키며, 동시에 설의 HP 최대치의 <b><color style='color:#f29e38'>5.0%</color></b>만큼 HP를 회복한다. 약점 격파 시 양자 속성의 약점 격파 효과가 발동된다",
             "Icon": "SkillIcon_1214_Rank2"
         }
     },
     "121403": {
         "Pre": {
             "Rank": 3,
-            "Name": "Duḥkha, Ceased",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Name": "고제(苦諦) 알절",
+            "Desc": "전투 스킬 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 일반 공격 레벨+1, 최대 Lv.<b><color style='color:#f29e38'>10</color></b>",
             "Icon": "SkillIcon_1214_BP"
         }
     },
     "121404": {
         "Pre": {
             "Rank": 4,
-            "Name": "Karma, Severed",
-            "Desc": "When using Ultimate, increases Break Effect by <b><color style='color:#f29e38'>40.0%</color></b> for <b><color style='color:#f29e38'>2.0</color></b> turn(s).",
+            "Name": "악업 단절",
+            "Desc": "필살기 발동 시 격파 특수효과가 <b><color style='color:#f29e38'>40.0%</color></b> 증가한다. 지속 시간: <b><color style='color:#f29e38'>2.0</color></b>턴",
             "Icon": "SkillIcon_1214_Rank4"
         }
     },
     "121405": {
         "Pre": {
             "Rank": 5,
-            "Name": "Deva, Enthralled",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Name": "영신(靈神) 인도",
+            "Desc": "필살기 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 특성 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>",
             "Icon": "SkillIcon_1214_Ultra"
         }
     },
     "121406": {
         "Pre": {
             "Rank": 6,
-            "Name": "Saṃsāra, Mastered",
-            "Desc": "The max stack limit for Karma decreases to <b><color style='color:#f29e38'>6.0</color></b>.",
+            "Name": "생사 주관",
+            "Desc": "[업보]의 최대 스택 수가 <b><color style='color:#f29e38'>6.0</color></b>스택으로 감소한다",
             "Icon": "SkillIcon_1214_Rank6"
         }
     }
@@ -678,4 +678,12 @@ var _voice_ = {
             "Voice": "관으로 돌아가기 전에 새로운 것들 좀 보고 싶어"
         }
     ]
+}
+
+var _notes_ = {
+    "1214": []
+}
+
+var _adiff_ = {
+    "1214": {}
 }

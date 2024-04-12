@@ -7,9 +7,9 @@ var _weapondesc_ = {
 var _weaponskill_ = {
     "21004": {
         "Live": {
-            "Name": "Old Photo",
+            "Name": "오래된 사진",
             "Desc": [
-                "Increases the wearer's Break Effect by <color style='color:#f29e38;'>28.0%</color> / <color style='color:#f29e38;'>35.0%</color> / <color style='color:#f29e38;'>42.0%</color> / <color style='color:#f29e38;'>49.0%</color> / <color style='color:#f29e38;'>56.0%</color> . When the wearer attacks, additionally regenerates <color style='color:#f29e38;'>4.0</color> / <color style='color:#f29e38;'>5.0</color> / <color style='color:#f29e38;'>6.0</color> / <color style='color:#f29e38;'>7.0</color> / <color style='color:#f29e38;'>8.0</color>  Energy. This effect cannot be repeatedly triggered in a single turn."
+                "장착한 캐릭터의 격파 특수효과가  <color style='color:#f29e38;'>28.0%</color> / <color style='color:#f29e38;'>35.0%</color> / <color style='color:#f29e38;'>42.0%</color> / <color style='color:#f29e38;'>49.0%</color> / <color style='color:#f29e38;'>56.0%</color>  증가한다. 장착한 캐릭터가 공격 발동 후 추가로 에너지가  <color style='color:#f29e38;'>4.0</color> / <color style='color:#f29e38;'>5.0</color> / <color style='color:#f29e38;'>6.0</color> / <color style='color:#f29e38;'>7.0</color> / <color style='color:#f29e38;'>8.0</color> pt 증가한다. 해당 효과는 단일 턴 내 중복 발동되지 않는다"
             ]
         }
     }

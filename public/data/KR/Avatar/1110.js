@@ -463,18 +463,18 @@ var _avatarskilltree_ = {
                 "StatusResistanceBase": 0.1
             },
             "Tree1": {
-                "Name": "Advance Surveying",
-                "Desc": "After a target with \"Survival Response\" is hit, Lynx regenerates <b><color style='color:#f29e38'>2.0</color></b> Energy immediately.",
+                "Name": "사전 탐측",
+                "Desc": "[생존 반응]을 보유한 목표가 피격되면 링스는 즉시 에너지를 <b><color style='color:#f29e38'>2.0</color></b>pt 회복한다",
                 "Icon": "SkillIcon_1110_SkillTree1"
             },
             "Tree2": {
-                "Name": "Exploration Techniques",
-                "Desc": "Increases the chance to resist Crowd Control debuffs by <b><color style='color:#f29e38'>35.0%</color></b>.",
+                "Name": "탐험 스킬",
+                "Desc": "제어류 디버프 상태 저항 확률이 <b><color style='color:#f29e38'>35.0%</color></b> 증가한다",
                 "Icon": "SkillIcon_1110_SkillTree2"
             },
             "Tree3": {
-                "Name": "Survival in the Extreme",
-                "Desc": "Extends the duration of the continuous healing effect granted by Talent for <b><color style='color:#f29e38'>1.0</color></b> turn(s).",
+                "Name": "극지 생존",
+                "Desc": "특성으로 발동한 지속 회복 효과를 <b><color style='color:#f29e38'>1.0</color></b>턴 연장한다",
                 "Icon": "SkillIcon_1110_SkillTree3"
             }
         }
@@ -485,48 +485,48 @@ var _avatarrank_ = {
     "111001": {
         "Pre": {
             "Rank": 1,
-            "Name": "Morning of Snow Hike",
-            "Desc": "When healing allies with HP equal to or lower than <b><color style='color:#f29e38'>50.0%</color></b>, Lynx's Outgoing Healing increases by <b><color style='color:#f29e38'>20.0%</color></b>. This effect also works on continuous healing.",
+            "Name": "스키 스틱의 아침",
+            "Desc": "현재 HP 백분율이 <b><color style='color:#f29e38'>50.0%</color></b> 이하인 아군에게 치유 제공 시 링스의 치유량이 <b><color style='color:#f29e38'>20.0%</color></b> 증가한다. 해당 효과는 지속 치유 효과에도 적용된다",
             "Icon": "SkillIcon_1110_Rank1"
         }
     },
     "111002": {
         "Pre": {
             "Rank": 2,
-            "Name": "Noon of Portable Furnace",
-            "Desc": "A target with \"Survival Response\" can resist debuff application for <b><color style='color:#f29e38'>1.0</color></b> time(s).",
+            "Name": "휴대용 버너의 정오",
+            "Desc": "[생존 반응]을 보유한 목표에게 디버프 효과가 부여될 때 디버프 효과를 <b><color style='color:#f29e38'>1.0</color></b>회 저항할 수 있다",
             "Icon": "SkillIcon_1110_Rank2"
         }
     },
     "111003": {
         "Pre": {
             "Rank": 3,
-            "Name": "Afternoon of Avalanche Beacon",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Name": "눈사태 비콘의 오후",
+            "Desc": "전투 스킬 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 일반 공격 레벨+1, 최대 Lv.<b><color style='color:#f29e38'>10</color></b>",
             "Icon": "SkillIcon_1110_BP"
         }
     },
     "111004": {
         "Pre": {
             "Rank": 4,
-            "Name": "Dusk of Warm Campfire",
-            "Desc": "When \"Survival Response\" is gained, increases the target's ATK by an amount equal to <b><color style='color:#f29e38'>3.0%</color></b> of Lynx's Max HP for <b><color style='color:#f29e38'>1.0</color></b> turn(s).",
+            "Name": "캠핑 모닥불의 저녁",
+            "Desc": "[생존 반응] 획득 시 해당 목표의 공격력이 링스 HP 최대치의 <b><color style='color:#f29e38'>3.0%</color></b>만큼 증가한다. 지속 시간: <b><color style='color:#f29e38'>1.0</color></b>턴",
             "Icon": "SkillIcon_1110_Rank4"
         }
     },
     "111005": {
         "Pre": {
             "Rank": 5,
-            "Name": "Night of Aurora Tea",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Name": "오로라 홍차의 밤",
+            "Desc": "필살기 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 특성 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>",
             "Icon": "SkillIcon_1110_Ultra"
         }
     },
     "111006": {
         "Pre": {
             "Rank": 6,
-            "Name": "Dawn of Explorers' Chart",
-            "Desc": "Additionally boosts the Max HP increasing effect of \"Survival Response\" by an amount equal to <b><color style='color:#f29e38'>6.0%</color></b> of Lynx's Max HP and increases Effect RES by <b><color style='color:#f29e38'>30.0%</color></b>.",
+            "Name": "설계도의 새벽",
+            "Desc": "[생존 반응]의 HP 최대치 증가 효과가 링스 HP 최대치의 <b><color style='color:#f29e38'>6.0%</color></b>만큼 증가하고, 효과 저항이 <b><color style='color:#f29e38'>30.0%</color></b> 증가한다",
             "Icon": "SkillIcon_1110_Rank6"
         }
     }
@@ -736,4 +736,12 @@ var _voice_ = {
             "Voice": "얼른 쉬고 체력을 보충하세요"
         }
     ]
+}
+
+var _notes_ = {
+    "1110": []
+}
+
+var _adiff_ = {
+    "1110": {}
 }

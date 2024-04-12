@@ -7,9 +7,9 @@ var _weapondesc_ = {
 var _weaponskill_ = {
     "20001": {
         "Live": {
-            "Name": "Prosperity",
+            "Name": "繁盛",
             "Desc": [
-                "When the wearer uses their Skill or Ultimate, their Outgoing Healing increases by <color style='color:#f29e38;'>12.0%</color> / <color style='color:#f29e38;'>15.0%</color> / <color style='color:#f29e38;'>18.0%</color> / <color style='color:#f29e38;'>21.0%</color> / <color style='color:#f29e38;'>24.0%</color> ."
+                "装備キャラが戦闘スキル、または必殺技を発動した時、治癒量+ <color style='color:#f29e38;'>12.0%</color> / <color style='color:#f29e38;'>15.0%</color> / <color style='color:#f29e38;'>18.0%</color> / <color style='color:#f29e38;'>21.0%</color> / <color style='color:#f29e38;'>24.0%</color> 。"
             ]
         }
     }

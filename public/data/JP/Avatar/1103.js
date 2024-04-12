@@ -376,18 +376,18 @@ var _avatarskilltree_ = {
                 "StatusResistanceBase": 0.1
             },
             "Tree1": {
-                "Name": "Rock 'n' Roll",
-                "Desc": "Skill has a <b><color style='color:#f29e38'>20.0%</color></b> increased base chance to Shock enemies.",
+                "Name": "ロック",
+                "Desc": "戦闘スキルを発動した時、攻撃を受けた敵が感電状態になる基礎確率+ <b><color style='color:#f29e38'>20.0%</color></b> 。",
                 "Icon": "SkillIcon_1103_SkillTree1"
             },
             "Tree2": {
-                "Name": "String Vibration",
-                "Desc": "At the start of the battle, immediately regenerates <b><color style='color:#f29e38'>15.0</color></b> Energy.",
+                "Name": "電子音",
+                "Desc": "戦闘開始時、EPを <b><color style='color:#f29e38'>15.0</color></b> 回復する。",
                 "Icon": "SkillIcon_1103_SkillTree2"
             },
             "Tree3": {
-                "Name": "Mania",
-                "Desc": "Upon defeating an enemy, ATK is increased by <b><color style='color:#f29e38'>20.0%</color></b> for <b><color style='color:#f29e38'>2.0</color></b> turn(s).",
+                "Name": "狂熱",
+                "Desc": "敵を倒した後、攻撃力+ <b><color style='color:#f29e38'>20.0%</color></b> 、 <b><color style='color:#f29e38'>2.0</color></b> ターン継続。",
                 "Icon": "SkillIcon_1103_SkillTree3"
             }
         }
@@ -398,48 +398,48 @@ var _avatarrank_ = {
     "110301": {
         "Pre": {
             "Rank": 1,
-            "Name": "Echo Chamber",
-            "Desc": "Basic ATK deals Lightning DMG equal to <b><color style='color:#f29e38'>60.0%</color></b> of the Basic ATK's DMG to a random enemy adjacent to the target of the Basic ATK.",
+            "Name": "いつまでも鳴り響け",
+            "Desc": "通常攻撃は指定した敵に隣接するランダムな敵に、通常攻撃のダメージ <b><color style='color:#f29e38'>60.0%</color></b> 分の雷属性ダメージを与える。",
             "Icon": "SkillIcon_1103_Rank1"
         }
     },
     "110302": {
         "Pre": {
             "Rank": 2,
-            "Name": "Encore!",
-            "Desc": "Every time Serval's Talent is triggered to deal Additional DMG, she regenerates <b><color style='color:#f29e38'>4.0</color></b> Energy.",
+            "Name": "アンコール！",
+            "Desc": "天賦の付加ダメージを1回発動するたびに、セーバルはEPを <b><color style='color:#f29e38'>4.0</color></b> 回復する。",
             "Icon": "SkillIcon_1103_Rank2"
         }
     },
     "110303": {
         "Pre": {
             "Rank": 3,
-            "Name": "Listen, the Heartbeat of the Gears",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Name": "聞け、歯車の鼓動を",
+            "Desc": "戦闘スキルのLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。通常攻撃のLv.+1、最大Lv. <b><color style='color:#f29e38'>10</color></b> まで。",
             "Icon": "SkillIcon_1103_BP"
         }
     },
     "110304": {
         "Pre": {
             "Rank": 4,
-            "Name": "Make Some Noise!",
-            "Desc": "Ultimate has a <b><color style='color:#f29e38'>100.0%</color></b> base chance to apply Shock to any enemies not currently Shocked. This Shock has the same effects as the one applied by Skill.",
+            "Name": "噪音を鳴らせ！",
+            "Desc": "必殺技を発動した時、 <b><color style='color:#f29e38'>100.0%</color></b> の基礎確率で感電状態でない敵を、戦闘スキルが与えるものと同じ感電状態にする。",
             "Icon": "SkillIcon_1103_Rank4"
         }
     },
     "110305": {
         "Pre": {
             "Rank": 5,
-            "Name": "Belobog's Loudest Roar!",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Name": "ベロブルグ最強音！",
+            "Desc": "必殺技のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。天賦のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。",
             "Icon": "SkillIcon_1103_Ultra"
         }
     },
     "110306": {
         "Pre": {
             "Rank": 6,
-            "Name": "This Song Rocks to Heaven!",
-            "Desc": "Serval deals <b><color style='color:#f29e38'>30.0%</color></b> more DMG to Shocked enemies.",
+            "Name": "この一曲、<br>天穹を貫く！",
+            "Desc": "感電状態の敵に対するセーバルの与ダメージ+ <b><color style='color:#f29e38'>30.0%</color></b> 。",
             "Icon": "SkillIcon_1103_Rank6"
         }
     }
@@ -665,4 +665,12 @@ var _voice_ = {
             "Voice": "眼差し、風、すべてが閃きになるんだ。"
         }
     ]
+}
+
+var _notes_ = {
+    "1103": []
+}
+
+var _adiff_ = {
+    "1103": {}
 }

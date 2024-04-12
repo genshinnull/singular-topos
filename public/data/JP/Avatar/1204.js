@@ -403,18 +403,18 @@ var _avatarskilltree_ = {
                 "DefenceAddedRatio": 0.125
             },
             "Tree1": {
-                "Name": "Battalia Crush",
-                "Desc": "If the Lightning-Lord's Hits Per Action is greater or equal to <b><color style='color:#f29e38'>6.0</color></b> in the next turn, its CRIT DMG increases by <b><color style='color:#f29e38'>25.0%</color></b> for the next turn.",
+                "Name": "破陣",
+                "Desc": "「神君」の次のターンの攻撃段数が <b><color style='color:#f29e38'>6.0</color></b> 以上の場合、神君の次のターンの会心ダメージ+ <b><color style='color:#f29e38'>25.0%</color></b> 。",
                 "Icon": "SkillIcon_1204_SkillTree1"
             },
             "Tree2": {
-                "Name": "Savant Providence",
-                "Desc": "At the start of the battle, immediately regenerates <b><color style='color:#f29e38'>15.0</color></b> Energy.",
+                "Name": "先見",
+                "Desc": "戦闘開始時、EPを <b><color style='color:#f29e38'>15.0</color></b> 回復する。",
                 "Icon": "SkillIcon_1204_SkillTree2"
             },
             "Tree3": {
-                "Name": "War Marshal",
-                "Desc": "After the Skill is used, the CRIT Rate increases by <b><color style='color:#f29e38'>10.0%</color></b> for <b><color style='color:#f29e38'>2.0</color></b> turn(s).",
+                "Name": "遣将",
+                "Desc": "戦闘スキルを発動した後、会心率+ <b><color style='color:#f29e38'>10.0%</color></b> 、 <b><color style='color:#f29e38'>2.0</color></b> ターン継続。",
                 "Icon": "SkillIcon_1204_SkillTree3"
             }
         }
@@ -425,48 +425,48 @@ var _avatarrank_ = {
     "120401": {
         "Pre": {
             "Rank": 1,
-            "Name": "Slash, Seas Split",
-            "Desc": "When Lightning-Lord attacks, the DMG multiplier on enemies adjacent to the target enemy increases by an extra amount equal to <b><color style='color:#f29e38'>25.0%</color></b> of the DMG multiplier against the target enemy.",
+            "Name": "流星雷霆<br>山をも砕く",
+            "Desc": "「神君」が攻撃を行う時、指定した敵単体に隣接する敵に対するダメージ倍率が、メインターゲットに対するダメージ倍率 <b><color style='color:#f29e38'>25.0%</color></b> 分アップする。",
             "Icon": "SkillIcon_1204_Rank1"
         }
     },
     "120402": {
         "Pre": {
             "Rank": 2,
-            "Name": "Swing, Skies Squashed",
-            "Desc": "After Lightning-Lord takes action, DMG caused by Jing Yuan's Basic ATK, Skill, and Ultimate increases by <b><color style='color:#f29e38'>20.0%</color></b> for <b><color style='color:#f29e38'>2.0</color></b> turn(s).",
+            "Name": "振るいし矛<br>地動かし天開く",
+            "Desc": "「神君」が行動した後、景元の通常攻撃、戦闘スキル、必殺技の与ダメージ+ <b><color style='color:#f29e38'>20.0%</color></b> 、 <b><color style='color:#f29e38'>2.0</color></b> ターン継続。",
             "Icon": "SkillIcon_1204_Rank2"
         }
     },
     "120403": {
         "Pre": {
             "Rank": 3,
-            "Name": "Strike, Suns Subdued",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Name": "峰を移りし激雷<br>天穿つ",
+            "Desc": "必殺技のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。通常攻撃のLv.+1、最大Lv. <b><color style='color:#f29e38'>10</color></b> まで。",
             "Icon": "SkillIcon_1204_Ultra"
         }
     },
     "120404": {
         "Pre": {
             "Rank": 4,
-            "Name": "Spin, Stars Sieged",
-            "Desc": "For each hit performed by the Lightning-Lord when it takes action, Jing Yuan regenerates <b><color style='color:#f29e38'>2.0</color></b> Energy.",
+            "Name": "刃、雲を巻き<br>玉沙に落ちる",
+            "Desc": "「神君」が1段の攻撃を行うたび、景元はEPを <b><color style='color:#f29e38'>2.0</color></b> 回復する。",
             "Icon": "SkillIcon_1204_Rank4"
         }
     },
     "120405": {
         "Pre": {
             "Rank": 5,
-            "Name": "Stride, Spoils Seized",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Name": "百戦経て捨てし躯<br>生死軽んず",
+            "Desc": "戦闘スキルのLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。天賦のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。",
             "Icon": "SkillIcon_1204_BP"
         }
     },
     "120406": {
         "Pre": {
             "Rank": 6,
-            "Name": "Sweep, Souls Slain",
-            "Desc": "Each hit performed by the Lightning-Lord when it takes action will make the target enemy Vulnerable.<br>While Vulnerable, enemies receive <b><color style='color:#f29e38'>12.0%</color></b> more DMG until the end of the Lightning-Lord's current turn, stacking up to <b><color style='color:#f29e38'>3.0</color></b> time(s).",
+            "Name": "威光纏う神霊<br>敵屠る",
+            "Desc": "「神君」が1段の攻撃を行うたび、メインターゲットを被ダメージアップ状態にする。<br>被ダメージアップ状態の敵の被ダメージ+ <b><color style='color:#f29e38'>12.0%</color></b> 、「神君」のその回の攻撃が終了するまで継続、最大で <b><color style='color:#f29e38'>3.0</color></b> 回累積できる。",
             "Icon": "SkillIcon_1204_Rank6"
         }
     }
@@ -716,4 +716,12 @@ var _voice_ = {
             "Voice": "暇があるなら、一局どうだ。"
         }
     ]
+}
+
+var _notes_ = {
+    "1204": []
+}
+
+var _adiff_ = {
+    "1204": {}
 }

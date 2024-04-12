@@ -7,9 +7,9 @@ var _weapondesc_ = {
 var _weaponskill_ = {
     "21013": {
         "Live": {
-            "Name": "The Power of Sound",
+            "Name": "声の力",
             "Desc": [
-                "The wearer regenerates <color style='color:#f29e38;'>20.0</color> / <color style='color:#f29e38;'>23.0</color> / <color style='color:#f29e38;'>26.0</color> / <color style='color:#f29e38;'>29.0</color> / <color style='color:#f29e38;'>32.0</color>  Energy immediately upon entering battle, and increases Ultimate DMG by <color style='color:#f29e38;'>32.0%</color> / <color style='color:#f29e38;'>40.0%</color> / <color style='color:#f29e38;'>48.0%</color> / <color style='color:#f29e38;'>56.0%</color> / <color style='color:#f29e38;'>64.0%</color> ."
+                "戦闘に入る時、装備キャラはEPを <color style='color:#f29e38;'>20.0</color> / <color style='color:#f29e38;'>23.0</color> / <color style='color:#f29e38;'>26.0</color> / <color style='color:#f29e38;'>29.0</color> / <color style='color:#f29e38;'>32.0</color> 回復する。装備キャラの必殺技の与ダメージ+ <color style='color:#f29e38;'>32.0%</color> / <color style='color:#f29e38;'>40.0%</color> / <color style='color:#f29e38;'>48.0%</color> / <color style='color:#f29e38;'>56.0%</color> / <color style='color:#f29e38;'>64.0%</color> 。"
             ]
         }
     }

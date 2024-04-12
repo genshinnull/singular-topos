@@ -7,9 +7,9 @@ var _weapondesc_ = {
 var _weaponskill_ = {
     "21012": {
         "Live": {
-            "Name": "Spare No Effort",
+            "Name": "全身全霊",
             "Desc": [
-                "Increases DMG dealt by the wearer by <color style='color:#f29e38;'>20.0%</color> / <color style='color:#f29e38;'>25.0%</color> / <color style='color:#f29e38;'>30.0%</color> / <color style='color:#f29e38;'>35.0%</color> / <color style='color:#f29e38;'>40.0%</color> . The wearer also deals an extra <color style='color:#f29e38;'>20.0%</color> / <color style='color:#f29e38;'>25.0%</color> / <color style='color:#f29e38;'>30.0%</color> / <color style='color:#f29e38;'>35.0%</color> / <color style='color:#f29e38;'>40.0%</color>  of DMG to enemies whose current HP percentage is equal to or higher than the wearer's current HP percentage."
+                "装備キャラの与ダメージ+ <color style='color:#f29e38;'>20.0%</color> / <color style='color:#f29e38;'>25.0%</color> / <color style='color:#f29e38;'>30.0%</color> / <color style='color:#f29e38;'>35.0%</color> / <color style='color:#f29e38;'>40.0%</color> 、残りHP割合が装備キャラ以上の敵に対して、さらに与ダメージ+ <color style='color:#f29e38;'>20.0%</color> / <color style='color:#f29e38;'>25.0%</color> / <color style='color:#f29e38;'>30.0%</color> / <color style='color:#f29e38;'>35.0%</color> / <color style='color:#f29e38;'>40.0%</color> 。"
             ]
         }
     }

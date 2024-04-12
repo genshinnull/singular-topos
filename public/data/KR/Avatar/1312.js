@@ -806,18 +806,18 @@ var _avatarskilltree_ = {
                 "CriticalChanceBase": 0.067
             },
             "Tree1": {
-                "Name": "Release",
-                "Desc": "Before the Ultimate's first hit lands, increases the base chance of Freezing the target by <b><color style='color:#f29e38'>80.0%</color></b>.",
+                "Name": "릴리즈",
+                "Desc": "필살기의 첫 1단 공격 전 목표가 빙결 상태에 빠질 기본 확률이 <b><color style='color:#f29e38'>80.0%</color></b> 증가한다",
                 "Icon": "SkillIcon_1312_SkillTree1"
             },
             "Tree2": {
-                "Name": "Interlock",
-                "Desc": "When using the Ultimate, increases the Effect Hit Rate by <b><color style='color:#f29e38'>60.0%</color></b>, lasting until the end of the current Ultimate's action.",
+                "Name": "인터로크",
+                "Desc": "필살기 발동 시 해당 필살기 행동이 종료될 때까지 효과 명중이 <b><color style='color:#f29e38'>60.0%</color></b> 증가한다",
                 "Icon": "SkillIcon_1312_SkillTree2"
             },
             "Tree3": {
-                "Name": "Transmission",
-                "Desc": "When dealing DMG to Frozen enemies, increases CRIT DMG by <b><color style='color:#f29e38'>30.0%</color></b>.",
+                "Name": "트랜스미션",
+                "Desc": "빙결 상태에 빠진 적에게 피해를 가할 시 치명타 피해가 <b><color style='color:#f29e38'>30.0%</color></b> 증가한다",
                 "Icon": "SkillIcon_1312_SkillTree3"
             }
         }
@@ -834,8 +834,8 @@ var _avatarrank_ = {
         },
         "Live": {
             "Rank": 1,
-            "Name": "Whimsicality of Fancy",
-            "Desc": "When using the Ultimate, for every enemy on the field, additionally increases the Hits Per Action for the current Ultimate by <b><color style='color:#f29e38'>1.0</color></b> hit(s), up to a maximum increase of <b><color style='color:#f29e38'>5.0</color></b> hit(s).",
+            "Name": "흔들리는 환영",
+            "Desc": "필살기 발동 시 필드 위 적 1명당 해당 필살기 공격 단수가 추가로 <b><color style='color:#f29e38'>1.0</color></b>단 증가하며, 최대 추가로 <b><color style='color:#f29e38'>5.0</color></b>단까지 증가한다",
             "Icon": "SkillIcon_1312_Rank1"
         }
     },
@@ -848,8 +848,8 @@ var _avatarrank_ = {
         },
         "Live": {
             "Rank": 2,
-            "Name": "Yearning of Youth",
-            "Desc": "Before each hit of the Ultimate lands, there is a <b><color style='color:#f29e38'>24.0%</color></b> base chance of reducing the target's DEF by <b><color style='color:#f29e38'>16.0%</color></b> for <b><color style='color:#f29e38'>3.0</color></b> turn(s).",
+            "Name": "청춘의 창연한 눈빛",
+            "Desc": "필살기의 단수별 공격 전 <b><color style='color:#f29e38'>24.0%</color></b>의 기본 확률로 목표의 방어력을 <b><color style='color:#f29e38'>16.0%</color></b> 감소시킨다. 지속 시간: <b><color style='color:#f29e38'>3.0</color></b>턴",
             "Icon": "SkillIcon_1312_Rank2"
         }
     },
@@ -862,8 +862,8 @@ var _avatarrank_ = {
         },
         "Live": {
             "Rank": 3,
-            "Name": "Vestige of Happiness",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Name": "행복한 세월의 그림자",
+            "Desc": "필살기 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 일반 공격 레벨+1, 최대 Lv.<b><color style='color:#f29e38'>10</color></b>",
             "Icon": "SkillIcon_1312_Ultra"
         }
     },
@@ -876,8 +876,8 @@ var _avatarrank_ = {
         },
         "Live": {
             "Rank": 4,
-            "Name": "Visage of Kinship",
-            "Desc": "Increases the DMG multiplier for each hit of the Ultimate by <b><color style='color:#f29e38'>6.0%</color></b>.",
+            "Name": "다정한 모습",
+            "Desc": "필살기의 단수별 공격 피해 배율이 <b><color style='color:#f29e38'>6.0%</color></b> 증가한다",
             "Icon": "SkillIcon_1312_Rank4"
         }
     },
@@ -890,8 +890,8 @@ var _avatarrank_ = {
         },
         "Live": {
             "Rank": 5,
-            "Name": "Genesis of First Love",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Name": "최초의 사랑과 우정",
+            "Desc": "전투 스킬 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 특성 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>",
             "Icon": "SkillIcon_1312_BP"
         }
     },
@@ -904,8 +904,8 @@ var _avatarrank_ = {
         },
         "Live": {
             "Rank": 6,
-            "Name": "Estrangement of Dream",
-            "Desc": "When using the Ultimate, increases own DMG by <b><color style='color:#f29e38'>30.0%</color></b>, lasting until the end of the turn. In addition, the next time the Skill is used, recovers <b><color style='color:#f29e38'>1.0</color></b> Skill Point(s) for the team.",
+            "Name": "오랫동안 잊고 있던 동경",
+            "Desc": "필살기 발동 시, 자신이 가하는 피해가 자신의 턴이 종료될 때까지 <b><color style='color:#f29e38'>30.0%</color></b> 증가하며, 다음 전투 스킬 발동 후 아군이 전투 스킬 포인트를 <b><color style='color:#f29e38'>1.0</color></b>pt 회복한다",
             "Icon": "SkillIcon_1312_Rank6"
         }
     }
@@ -1123,4 +1123,12 @@ var _voice_ = {
             "Voice": "일도 다 끝났으니 이제 푹 쉬세요"
         }
     ]
+}
+
+var _notes_ = {
+    "1312": []
+}
+
+var _adiff_ = {
+    "1312": {}
 }

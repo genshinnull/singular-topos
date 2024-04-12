@@ -7,9 +7,9 @@ var _weapondesc_ = {
 var _weaponskill_ = {
     "21011": {
         "Live": {
-            "Name": "Departure",
+            "Name": "출발",
             "Desc": [
-                "After entering battle, if an ally deals the same DMG Type as the wearer, DMG dealt increases by <color style='color:#f29e38;'>12.0%</color> / <color style='color:#f29e38;'>15.0%</color> / <color style='color:#f29e38;'>18.0%</color> / <color style='color:#f29e38;'>21.0%</color> / <color style='color:#f29e38;'>24.0%</color> ."
+                "전투 진입 후 아군이 장착한 캐릭터와 동일한 속성의 피해를 가할 시 가하는 피해가  <color style='color:#f29e38;'>12.0%</color> / <color style='color:#f29e38;'>15.0%</color> / <color style='color:#f29e38;'>18.0%</color> / <color style='color:#f29e38;'>21.0%</color> / <color style='color:#f29e38;'>24.0%</color>  증가한다"
             ]
         }
     }

@@ -1052,18 +1052,18 @@ var _avatarskilltree_ = {
                 "StatusProbabilityBase": 0.1
             },
             "Tree1": {
-                "Name": "Viscera's Disquiet",
-                "Desc": "After using the Skill to attack a single target enemy that has Wind Shear, Bleed, Burn, or Shock, each of these debuffs respectively has a <b><color style='color:#f29e38'>65.0%</color></b> base chance of inflicting 1 extra stack of Arcana.",
+                "Name": "요동치는 내장",
+                "Desc": "전투 스킬을 발동하여 풍화, 열상, 연소, 감전 상태의 지정된 단일 적을 공격하면 각각 <b><color style='color:#f29e38'>65.0%</color></b>의 기본 확률로 추가로 적을 [아르카나] 1스택에 빠뜨린다",
                 "Icon": "SkillIcon_1307_SkillTree1"
             },
             "Tree2": {
-                "Name": "Goblet's Dredges",
-                "Desc": "When an enemy target enters battle, there is a <b><color style='color:#f29e38'>65.0%</color></b> base chance for it to be inflicted with 1 stack of Arcana. Every time an enemy target receives DoT during a single attack by an ally, there is a <b><color style='color:#f29e38'>65.0%</color></b> base chance for the target to be inflicted with 1 stack of Arcana. The maximum number of stacks that can be inflicted during 1 single attack is <b><color style='color:#f29e38'>3.0</color></b>.",
+                "Name": "컵 바닥의 흔적",
+                "Desc": "적이 전투 진입 시 <b><color style='color:#f29e38'>65.0%</color></b>의 기본 확률로 [아르카나] 1스택에 빠진다.<br>아군의 단일 공격 중 지속 피해를 1회 받을 때마다 <b><color style='color:#f29e38'>65.0%</color></b>의 기본 확률로 [아르카나] 1스택에 빠지며, 단일 공격 내 최대 <b><color style='color:#f29e38'>3.0</color></b>스택까지 빠질 수 있다",
                 "Icon": "SkillIcon_1307_SkillTree2"
             },
             "Tree3": {
-                "Name": "Candleflame's Portent",
-                "Desc": "Increases this unit's DMG by an amount equal to <b><color style='color:#f29e38'>60.0%</color></b> of Effect Hit Rate, up to a maximum DMG increase of <b><color style='color:#f29e38'>72.0%</color></b>.",
+                "Name": "촛불 그림자의 징조",
+                "Desc": "자신이 가하는 피해를 효과 명중의 <b><color style='color:#f29e38'>60.0%</color></b>만큼 증가시킨다. 최대 <b><color style='color:#f29e38'>72.0%</color></b> 증가한다",
                 "Icon": "SkillIcon_1307_SkillTree3"
             }
         }
@@ -1080,8 +1080,8 @@ var _avatarrank_ = {
         },
         "Live": {
             "Rank": 1,
-            "Name": "Seven Pillars of Wisdom",
-            "Desc": "While Black Swan is active in battle, enemies afflicted with Wind Shear, Bleed, Burn, or Shock will have their corresponding Wind, Physical, Fire, or Lightning RES respectively reduced by <b><color style='color:#f29e38'>25.0%</color></b>.",
+            "Name": "지혜의 일곱 기둥",
+            "Desc": "블랙 스완이 전투 가능 상태일 시 풍화, 열상, 연소, 감전 상태인 적의 상응하는 바람, 물리, 화염, 번개 속성 저항이 각각 <b><color style='color:#f29e38'>25.0%</color></b> 감소한다",
             "Icon": "SkillIcon_1307_Rank1"
         }
     },
@@ -1094,8 +1094,8 @@ var _avatarrank_ = {
         },
         "Live": {
             "Rank": 2,
-            "Name": "Weep Not For Me, My Lamb",
-            "Desc": "When an enemy target afflicted with Arcana is defeated, there is a <b><color style='color:#f29e38'>100.0%</color></b> base chance of inflicting <b><color style='color:#f29e38'>6.0</color></b> stack(s) of Arcana on adjacent targets.",
+            "Name": "어린양이여, 날 위해 울지 말아다오",
+            "Desc": "[아르카나] 상태의 적이 처치될 시 <b><color style='color:#f29e38'>100.0%</color></b>의 기본 확률로 인접한 목표를 [아르카나] <b><color style='color:#f29e38'>6.0</color></b>스택에 빠뜨린다",
             "Icon": "SkillIcon_1307_Rank2"
         }
     },
@@ -1108,8 +1108,8 @@ var _avatarrank_ = {
         },
         "Live": {
             "Rank": 3,
-            "Name": "As Above, So Below",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Name": "위에서도 그러하듯 아래서도 그러하다",
+            "Desc": "전투 스킬 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 특성 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>",
             "Icon": "SkillIcon_1307_BP"
         }
     },
@@ -1122,8 +1122,8 @@ var _avatarrank_ = {
         },
         "Live": {
             "Rank": 4,
-            "Name": "In Tears We Gift",
-            "Desc": "While in the Epiphany state, enemy targets have their Effect RES reduced by <b><color style='color:#f29e38'>10.0%</color></b>. And at the start of their turn or when they get defeated, Black Swan regenerates <b><color style='color:#f29e38'>8.0</color></b> Energy. This Energy Regeneration effect can only trigger up to 1 time while Epiphany lasts. And the trigger count resets when Epiphany is applied again.",
+            "Name": "눈물은 선물이기도 하다",
+            "Desc": "[발로] 상태에서 적의 효과 저항이 <b><color style='color:#f29e38'>10.0%</color></b> 감소하고, 턴이 시작되거나 처치될 시 블랙 스완의 에너지가 <b><color style='color:#f29e38'>8.0</color></b>pt 회복된다. 에너지 회복 효과는 [발로] 상태 지속 시간 동안 최대 1회 발동한다. 다시 한번 [발로] 상태에 빠뜨리면 발동 횟수가 갱신된다",
             "Icon": "SkillIcon_1307_Rank4"
         }
     },
@@ -1136,8 +1136,8 @@ var _avatarrank_ = {
         },
         "Live": {
             "Rank": 5,
-            "Name": "Linnutee Flyway",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Name": "움직이는 별",
+            "Desc": "필살기 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 일반 공격 레벨+1, 최대 Lv.<b><color style='color:#f29e38'>10</color></b>",
             "Icon": "SkillIcon_1307_Ultra"
         }
     },
@@ -1150,8 +1150,8 @@ var _avatarrank_ = {
         },
         "Live": {
             "Rank": 6,
-            "Name": "Pantheon Merciful, Masses Pitiful",
-            "Desc": "When an enemy target gets attacked by Black Swan's allies, Black Swan has a <b><color style='color:#f29e38'>65.0%</color></b> base chance of inflicting 1 stack of Arcana on the target.<br>Every time Black Swan inflicts Arcana on an enemy target, there is a <b><color style='color:#f29e38'>50.0%</color></b> fixed chance to additionally increase the number of Arcana stacked this time by <b><color style='color:#f29e38'>1.0</color></b>.",
+            "Name": "신은 선하나, 고난 당하는 자는 알지 못한다",
+            "Desc": "적이 블랙 스완의 동료의 공격을 받으면, 블랙 스완은 <b><color style='color:#f29e38'>65.0%</color></b>의 기본 확률로 목표를 [아르카나] 1스택에 빠뜨린다.<br>블랙 스완이 적을 [아르카나]에 빠뜨릴 때마다 <b><color style='color:#f29e38'>50.0%</color></b>의 고정 확률로 이번에 중첩되는 [아르카나] 스택 수가 추가로 <b><color style='color:#f29e38'>1.0</color></b>스택 증가한다",
             "Icon": "SkillIcon_1307_Rank6"
         }
     }
@@ -1385,4 +1385,12 @@ var _voice_ = {
             "Voice": "이곳의 과거는 재미나…. 어디 가서 얘기해 볼까?"
         }
     ]
+}
+
+var _notes_ = {
+    "1307": []
+}
+
+var _adiff_ = {
+    "1307": {}
 }

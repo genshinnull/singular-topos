@@ -7,9 +7,9 @@ var _weapondesc_ = {
 var _weaponskill_ = {
     "23015": {
         "Live": {
-            "Name": "Defiant Till Death",
+            "Name": "결사 저항",
             "Desc": [
-                "Increases the wearer's CRIT Rate by <color style='color:#f29e38;'>18.0%</color> / <color style='color:#f29e38;'>21.0%</color> / <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>27.0%</color> / <color style='color:#f29e38;'>30.0%</color> . When the wearer uses their Basic ATK, they will gain 1 stack of Dragon's Call, lasting for <b>2.0</b> turns. Each stack of Dragon's Call increases the wearer's ATK by <color style='color:#f29e38;'>18.0%</color> / <color style='color:#f29e38;'>21.0%</color> / <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>27.0%</color> / <color style='color:#f29e38;'>30.0%</color>  and Energy Regeneration Rate by <color style='color:#f29e38;'>6.0%</color> / <color style='color:#f29e38;'>7.0%</color> / <color style='color:#f29e38;'>8.0%</color> / <color style='color:#f29e38;'>9.0%</color> / <color style='color:#f29e38;'>10.0%</color> . Dragon's Call can be stacked up to <b>2.0</b> times."
+                "장착한 캐릭터의 치명타 확률이  <color style='color:#f29e38;'>18.0%</color> / <color style='color:#f29e38;'>21.0%</color> / <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>27.0%</color> / <color style='color:#f29e38;'>30.0%</color>  증가한다. 장착한 캐릭터가 일반 공격을 발동하면 [용의 포효]를 1스택 획득한다. 지속 시간: <b>2.0</b>턴. [용의 포효] 스택마다 장착한 캐릭터의 공격력이  <color style='color:#f29e38;'>18.0%</color> / <color style='color:#f29e38;'>21.0%</color> / <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>27.0%</color> / <color style='color:#f29e38;'>30.0%</color>  증가하고, 에너지 회복효율이  <color style='color:#f29e38;'>6.0%</color> / <color style='color:#f29e38;'>7.0%</color> / <color style='color:#f29e38;'>8.0%</color> / <color style='color:#f29e38;'>9.0%</color> / <color style='color:#f29e38;'>10.0%</color>  증가한다. [용의 포효] 최대 중첩수: <b>2.0</b>스택"
             ]
         }
     }

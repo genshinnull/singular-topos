@@ -7,9 +7,9 @@ var _weapondesc_ = {
 var _weaponskill_ = {
     "20008": {
         "Live": {
-            "Name": "Savor",
+            "Name": "甘美",
             "Desc": [
-                "At the start of the battle, immediately regenerates <color style='color:#f29e38;'>6.0</color> / <color style='color:#f29e38;'>7.5</color> / <color style='color:#f29e38;'>9.0</color> / <color style='color:#f29e38;'>10.5</color> / <color style='color:#f29e38;'>12.0</color>  Energy for all allies."
+                "戦闘開始時、味方全体のEPを <color style='color:#f29e38;'>6.0</color> / <color style='color:#f29e38;'>7.5</color> / <color style='color:#f29e38;'>9.0</color> / <color style='color:#f29e38;'>10.5</color> / <color style='color:#f29e38;'>12.0</color> 回復する。"
             ]
         }
     }

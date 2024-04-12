@@ -7,9 +7,9 @@ var _weapondesc_ = {
 var _weaponskill_ = {
     "21017": {
         "Live": {
-            "Name": "Like Before You Leave!",
+            "Name": "좋아요도 안 하고 가려고?",
             "Desc": [
-                "Increases the DMG of the wearer's Basic ATK and Skill by <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>30.0%</color> / <color style='color:#f29e38;'>36.0%</color> / <color style='color:#f29e38;'>42.0%</color> / <color style='color:#f29e38;'>48.0%</color> . This effect increases by an extra <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>30.0%</color> / <color style='color:#f29e38;'>36.0%</color> / <color style='color:#f29e38;'>42.0%</color> / <color style='color:#f29e38;'>48.0%</color>  when the wearer's current Energy reaches its max level."
+                "장착한 캐릭터의 일반 공격 혹은 전투 스킬이 가하는 피해가  <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>30.0%</color> / <color style='color:#f29e38;'>36.0%</color> / <color style='color:#f29e38;'>42.0%</color> / <color style='color:#f29e38;'>48.0%</color>  증가하며, 장착한 캐릭터의 현재 에너지가 에너지 최대치일 시, 해당 효과는 추가로  <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>30.0%</color> / <color style='color:#f29e38;'>36.0%</color> / <color style='color:#f29e38;'>42.0%</color> / <color style='color:#f29e38;'>48.0%</color>  증가한다"
             ]
         }
     }

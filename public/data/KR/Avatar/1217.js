@@ -481,18 +481,18 @@ var _avatarskilltree_ = {
                 "SpeedDelta": 5.0
             },
             "Tree1": {
-                "Name": "Fearful to Act",
-                "Desc": "When battle starts, Huohuo gains Divine Provision, lasting for <b><color style='color:#f29e38'>1.0</color></b> turn(s).",
+                "Name": "나서지 못하는 마음",
+                "Desc": "전투 시작 시, 곽향이 [양명]을 획득한다. 지속 시간: <b><color style='color:#f29e38'>1.0</color></b>턴",
                 "Icon": "SkillIcon_1217_SkillTree1"
             },
             "Tree2": {
-                "Name": "The Cursed One",
-                "Desc": "The chance to resist Crowd Control Debuffs increases by <b><color style='color:#f29e38'>35.0%</color></b>.",
+                "Name": "불운의 명",
+                "Desc": "제어류 디버프 상태 저항 확률이 <b><color style='color:#f29e38'>35.0%</color></b> 증가한다",
                 "Icon": "SkillIcon_1217_SkillTree2"
             },
             "Tree3": {
-                "Name": "Stress Reaction to Horror",
-                "Desc": "When her Talent is triggered to heal allies, Huohuo regenerates <b><color style='color:#f29e38'>1.0</color></b> Energy.",
+                "Name": "두려움의 압박",
+                "Desc": "특성을 발동해 아군에게 치유 제공 시 곽향이 에너지를 <b><color style='color:#f29e38'>1.0</color></b>pt 회복한다",
                 "Icon": "SkillIcon_1217_SkillTree3"
             }
         }
@@ -503,48 +503,48 @@ var _avatarrank_ = {
     "121701": {
         "Pre": {
             "Rank": 1,
-            "Name": "Anchored to Vessel, Specters Nestled",
-            "Desc": "The duration of Divine Provision produced by the Talent is extended by <b><color style='color:#f29e38'>1.0</color></b> turn(s). When Huohuo possesses Divine Provision, all allies' SPD increases by <b><color style='color:#f29e38'>12.0%</color></b>.",
+            "Name": "세양의 기생, 요괴의 숙주",
+            "Desc": "특성으로 발동한 [양명]의 지속 시간이 <b><color style='color:#f29e38'>1.0</color></b>턴 연장되고, 곽향이 [양명]을 보유할 시 모든 아군의 속도가 <b><color style='color:#f29e38'>12.0%</color></b> 증가한다",
             "Icon": "SkillIcon_1217_Rank1"
         }
     },
     "121702": {
         "Pre": {
             "Rank": 2,
-            "Name": "Sealed in Tail, Wraith Subdued",
-            "Desc": "If Huohuo possesses Divine Provision when an ally is struck by a killing blow, the ally will not be knocked down, and their HP will immediately be restored by an amount equal to <b><color style='color:#f29e38'>50.0%</color></b> of their Max HP. This reduces the duration of Divine Provision by 1 turn. This effect can only be triggered <b><color style='color:#f29e38'>2.0</color></b> time(s) per battle.",
+            "Name": "판관의 부적, 영혼의 속박",
+            "Desc": "곽향이 [양명]을 보유할 시, 아군은 치명적인 공격을 받아도 전투 불능 상태에 빠지지 않으며, 즉시 자신의 HP 최대치 <b><color style='color:#f29e38'>50.0%</color></b>만큼의 HP를 회복하고 [양명]이 지속되는 턴 횟수를 1회 감소시킨다. 해당 효과는 단일 전투에서 <b><color style='color:#f29e38'>2.0</color></b>회 발동할 수 있다",
             "Icon": "SkillIcon_1217_Rank2"
         }
     },
     "121703": {
         "Pre": {
             "Rank": 3,
-            "Name": "Cursed by Fate, Moths to Flame",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Name": "불운의 체질, 반딧불이를 부르는 촛불",
+            "Desc": "필살기 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 특성 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>",
             "Icon": "SkillIcon_1217_Ultra"
         }
     },
     "121704": {
         "Pre": {
             "Rank": 4,
-            "Name": "Tied in Life, Bound to Strife",
-            "Desc": "When healing a target ally via Skill or Talent, the less HP the target ally currently has, the higher the amount of healing they will receive. The maximum increase in healing provided by Huohuo is <b><color style='color:#f29e38'>80.0%</color></b>.",
+            "Name": "떠나지 않는 악귀, 불안정한 갈등",
+            "Desc": "전투 스킬 또는 특성을 발동해 아군에게 치유 제공 시, 목표의 현재 HP가 낮을수록 치유량이 증가하며, 곽향이 제공하는 치유량이 최대 <b><color style='color:#f29e38'>80.0%</color></b> 증가한다",
             "Icon": "SkillIcon_1217_Rank4"
         }
     },
     "121705": {
         "Pre": {
             "Rank": 5,
-            "Name": "Mandated by Edict, Evils Evicted",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Name": "요괴 사냥, 시왕의 칙령",
+            "Desc": "전투 스킬 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 일반 공격 레벨+1, 최대 Lv.<b><color style='color:#f29e38'>10</color></b>",
             "Icon": "SkillIcon_1217_BP"
         }
     },
     "121706": {
         "Pre": {
             "Rank": 6,
-            "Name": "Woven Together, Cohere Forever",
-            "Desc": "When healing a target ally, increases the target ally's DMG dealt by <b><color style='color:#f29e38'>50.0%</color></b> for <b><color style='color:#f29e38'>2.0</color></b> turn(s).",
+            "Name": "동고동락, 언제나 함께",
+            "Desc": "아군에게 치유 제공 시, 목표가 가하는 피해가 <b><color style='color:#f29e38'>50.0%</color></b> 증가한다. 지속 시간: <b><color style='color:#f29e38'>2.0</color></b>턴",
             "Icon": "SkillIcon_1217_Rank6"
         }
     }
@@ -794,4 +794,12 @@ var _voice_ = {
             "Voice": "곽향: 이제 마음이 놓이네요<br>꼬리: 크앙!<br>"
         }
     ]
+}
+
+var _notes_ = {
+    "1217": []
+}
+
+var _adiff_ = {
+    "1217": {}
 }

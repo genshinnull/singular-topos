@@ -7,9 +7,9 @@ var _weapondesc_ = {
 var _weaponskill_ = {
     "21039": {
         "Live": {
-            "Name": "Insight",
+            "Name": "洞察",
             "Desc": [
-                "Increases the wearer's Effect RES by <color style='color:#f29e38;'>12.0%</color> / <color style='color:#f29e38;'>14.0%</color> / <color style='color:#f29e38;'>16.0%</color> / <color style='color:#f29e38;'>18.0%</color> / <color style='color:#f29e38;'>20.0%</color> . For every <b>100.0</b> of DEF the wearer has, increases the wearer's DMG dealt by <color style='color:#f29e38;'>0.8%</color> / <color style='color:#f29e38;'>0.9%</color> / <color style='color:#f29e38;'>1.0%</color> / <color style='color:#f29e38;'>1.1%</color> / <color style='color:#f29e38;'>1.2%</color> , up to a maximum DMG increase of <color style='color:#f29e38;'>32.0%</color> / <color style='color:#f29e38;'>36.0%</color> / <color style='color:#f29e38;'>40.0%</color> / <color style='color:#f29e38;'>44.0%</color> / <color style='color:#f29e38;'>48.0%</color> ."
+                "装備キャラの効果抵抗+ <color style='color:#f29e38;'>12.0%</color> / <color style='color:#f29e38;'>14.0%</color> / <color style='color:#f29e38;'>16.0%</color> / <color style='color:#f29e38;'>18.0%</color> / <color style='color:#f29e38;'>20.0%</color> 。装備キャラの防御力 <b>100.0</b> につき、与ダメージ+ <color style='color:#f29e38;'>0.8%</color> / <color style='color:#f29e38;'>0.9%</color> / <color style='color:#f29e38;'>1.0%</color> / <color style='color:#f29e38;'>1.1%</color> / <color style='color:#f29e38;'>1.2%</color> 、最大で与ダメージ+ <color style='color:#f29e38;'>32.0%</color> / <color style='color:#f29e38;'>36.0%</color> / <color style='color:#f29e38;'>40.0%</color> / <color style='color:#f29e38;'>44.0%</color> / <color style='color:#f29e38;'>48.0%</color> 。"
             ]
         }
     }

@@ -7,9 +7,9 @@ var _weapondesc_ = {
 var _weaponskill_ = {
     "24000": {
         "Live": {
-            "Name": "Moth to Flames",
+            "Name": "자충수",
             "Desc": [
-                "Whenever the wearer attacks, their ATK is increased by <color style='color:#f29e38;'>8.0%</color> / <color style='color:#f29e38;'>10.0%</color> / <color style='color:#f29e38;'>12.0%</color> / <color style='color:#f29e38;'>14.0%</color> / <color style='color:#f29e38;'>16.0%</color>  in this battle. This effect can stack up to <b>4.0</b> time(s). After a character inflicts Weakness Break on an enemy, the wearer's DMG increases by <color style='color:#f29e38;'>12.0%</color> / <color style='color:#f29e38;'>15.0%</color> / <color style='color:#f29e38;'>18.0%</color> / <color style='color:#f29e38;'>21.0%</color> / <color style='color:#f29e38;'>24.0%</color>  for <b>2.0</b> turn(s)."
+                "장착한 캐릭터가 공격 발동 시 장착한 캐릭터의 이번 전투에서 공격력이  <color style='color:#f29e38;'>8.0%</color> / <color style='color:#f29e38;'>10.0%</color> / <color style='color:#f29e38;'>12.0%</color> / <color style='color:#f29e38;'>14.0%</color> / <color style='color:#f29e38;'>16.0%</color>  증가한다. 해당 효과 최대 중첩수: <b>4.0</b>스택. 장착한 캐릭터는 적의 약점을 격파한 후 가하는 피해가  <color style='color:#f29e38;'>12.0%</color> / <color style='color:#f29e38;'>15.0%</color> / <color style='color:#f29e38;'>18.0%</color> / <color style='color:#f29e38;'>21.0%</color> / <color style='color:#f29e38;'>24.0%</color>  증가한다. 지속 시간: <b>2.0</b>턴"
             ]
         }
     }

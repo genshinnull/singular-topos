@@ -555,18 +555,18 @@ var _avatarskilltree_ = {
                 "HPAddedRatio": 0.1
             },
             "Tree1": {
-                "Name": "Star Veil",
-                "Desc": "At the start of the battle, immediately regenerates <b><color style='color:#f29e38'>15.0</color></b> Energy.",
+                "Name": "자취를 감춘 성신",
+                "Desc": "전투 시작 시 즉시 에너지를 <b><color style='color:#f29e38'>15.0</color></b>pt 회복한다",
                 "Icon": "SkillIcon_1213_SkillTree1"
             },
             "Tree2": {
-                "Name": "Aqua Reign",
-                "Desc": "Increases the chance to resist Crowd Control debuffs by <b><color style='color:#f29e38'>35.0%</color></b>.",
+                "Name": "치수",
+                "Desc": "제어류 디버프 상태 저항 확률이 <b><color style='color:#f29e38'>35.0%</color></b> 증가한다",
                 "Icon": "SkillIcon_1213_SkillTree2"
             },
             "Tree3": {
-                "Name": "Jolt Anew",
-                "Desc": "When dealing DMG to enemy targets with Imaginary Weakness, CRIT DMG increases by <b><color style='color:#f29e38'>24.0%</color></b>.",
+                "Name": "계칩(啓蟄)",
+                "Desc": "허수 속성 약점을 보유한 적에게 피해를 가할 시 치명타 피해가 <b><color style='color:#f29e38'>24.0%</color></b> 증가한다",
                 "Icon": "SkillIcon_1213_SkillTree3"
             }
         }
@@ -577,48 +577,48 @@ var _avatarrank_ = {
     "121301": {
         "Pre": {
             "Rank": 1,
-            "Name": "Tethered to Sky",
-            "Desc": "Increases the stackable Righteous Heart count by <b><color style='color:#f29e38'>4.0</color></b>, and gains 1 extra stack of Righteous Heart for each hit during an attack.",
+            "Name": "휘감긴 하늘",
+            "Desc": "[긍지]의 중첩 가능 스택 수가 <b><color style='color:#f29e38'>4.0</color></b>스택 증가하며, 공격 단수마다 [긍지]를 1스택 추가로 획득한다",
             "Icon": "SkillIcon_1213_Rank1"
         }
     },
     "121302": {
         "Pre": {
             "Rank": 2,
-            "Name": "Imperium On Cloud Nine",
-            "Desc": "After using his Ultimate, Dan Heng • Imbibitor Lunae's action is Advanced Forward by <b><color style='color:#f29e38'>100%</color></b> and gains 1 extra Squama Sacrosancta.",
+            "Name": "구유(九斿)",
+            "Desc": "필살기 발동 후 단항•음월의 행동 게이지가 <b><color style='color:#f29e38'>100%</color></b> 증가하고 [역린]을 1개 추가로 획득한다",
             "Icon": "SkillIcon_1213_Rank2"
         }
     },
     "121303": {
         "Pre": {
             "Rank": 3,
-            "Name": "Clothed in Clouds",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Name": "구름 깃발",
+            "Desc": "전투 스킬 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 일반 공격 레벨+1, 최대 Lv.<b><color style='color:#f29e38'>10</color></b>",
             "Icon": "SkillIcon_1213_BP"
         }
     },
     "121304": {
         "Pre": {
             "Rank": 4,
-            "Name": "Zephyr's Bliss",
-            "Desc": "The buff effect granted by Outroar lasts until the end of this character's next turn.",
+            "Name": "조풍(嘲風)",
+            "Desc": "[노호]의 버프 효과가 자신의 다음 턴이 종료되기 전까지 지속된다",
             "Icon": "SkillIcon_1213_Rank4"
         }
     },
     "121305": {
         "Pre": {
             "Rank": 5,
-            "Name": "Fall is the Pride",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Name": "오만한 기세",
+            "Desc": "필살기 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 특성 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>",
             "Icon": "SkillIcon_1213_Ultra"
         }
     },
     "121306": {
         "Pre": {
             "Rank": 6,
-            "Name": "Reign, Returned",
-            "Desc": "After any other ally uses their Ultimate, the Imaginary RES PEN of Dan Heng • Imbibitor Lunae's next Fulgurant Leap attack increases by <b><color style='color:#f29e38'>20.0%</color></b>. This effect can stack up to <b><color style='color:#f29e38'>3.0</color></b> time(s).",
+            "Name": "용의 강림",
+            "Desc": "다른 아군 캐릭터가 필살기를 발동하면 단항•음월이 다음 번에 [빛나는 도약] 발동 시 허수 속성 저항 관통이 <b><color style='color:#f29e38'>20.0%</color></b> 증가한다. 해당 효과 최대 중첩수: <b><color style='color:#f29e38'>3.0</color></b>스택",
             "Icon": "SkillIcon_1213_Rank6"
         }
     }
@@ -848,4 +848,12 @@ var _voice_ = {
             "Voice": "모든 게 어제 본 것 같군……"
         }
     ]
+}
+
+var _notes_ = {
+    "1213": []
+}
+
+var _adiff_ = {
+    "1213": {}
 }

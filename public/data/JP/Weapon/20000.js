@@ -7,9 +7,9 @@ var _weapondesc_ = {
 var _weaponskill_ = {
     "20000": {
         "Live": {
-            "Name": "Crisis",
+            "Name": "危機",
             "Desc": [
-                "At the start of the battle, the wearer's CRIT Rate increases by <color style='color:#f29e38;'>12.0%</color> / <color style='color:#f29e38;'>15.0%</color> / <color style='color:#f29e38;'>18.0%</color> / <color style='color:#f29e38;'>21.0%</color> / <color style='color:#f29e38;'>24.0%</color>  for <b>3.0</b> turn(s)."
+                "戦闘開始時、装備キャラの会心率+ <color style='color:#f29e38;'>12.0%</color> / <color style='color:#f29e38;'>15.0%</color> / <color style='color:#f29e38;'>18.0%</color> / <color style='color:#f29e38;'>21.0%</color> / <color style='color:#f29e38;'>24.0%</color> 、 <b>3.0</b> ターン継続。"
             ]
         }
     }

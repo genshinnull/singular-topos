@@ -7,9 +7,9 @@ var _weapondesc_ = {
 var _weaponskill_ = {
     "20002": {
         "Live": {
-            "Name": "Havoc",
+            "Name": "파멸",
             "Desc": [
-                "Increases the wearer's Basic ATK and Skill DMG by <color style='color:#f29e38;'>20.0%</color> / <color style='color:#f29e38;'>25.0%</color> / <color style='color:#f29e38;'>30.0%</color> / <color style='color:#f29e38;'>35.0%</color> / <color style='color:#f29e38;'>40.0%</color> ."
+                "장착한 캐릭터가 일반 공격과 전투 스킬로 가하는 피해가  <color style='color:#f29e38;'>20.0%</color> / <color style='color:#f29e38;'>25.0%</color> / <color style='color:#f29e38;'>30.0%</color> / <color style='color:#f29e38;'>35.0%</color> / <color style='color:#f29e38;'>40.0%</color>  증가한다"
             ]
         }
     }

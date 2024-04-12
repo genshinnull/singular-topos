@@ -517,3 +517,11 @@ var _story_ = {
 var _voice_ = {
     "1005": []
 }
+
+var _notes_ = {
+    "1005": []
+}
+
+var _adiff_ = {
+    "1005": {}
+}

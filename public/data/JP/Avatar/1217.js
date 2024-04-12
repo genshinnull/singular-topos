@@ -481,18 +481,18 @@ var _avatarskilltree_ = {
                 "SpeedDelta": 5.0
             },
             "Tree1": {
-                "Name": "Fearful to Act",
-                "Desc": "When battle starts, Huohuo gains Divine Provision, lasting for <b><color style='color:#f29e38'>1.0</color></b> turn(s).",
+                "Name": "一存では動けない",
+                "Desc": "戦闘開始時、フォフォは「厄払い」を獲得する、 <b><color style='color:#f29e38'>1.0</color></b> ターン継続。",
                 "Icon": "SkillIcon_1217_SkillTree1"
             },
             "Tree2": {
-                "Name": "The Cursed One",
-                "Desc": "The chance to resist Crowd Control Debuffs increases by <b><color style='color:#f29e38'>35.0%</color></b>.",
+                "Name": "貞凶の命",
+                "Desc": "行動制限系デバフを抵抗する確率+ <b><color style='color:#f29e38'>35.0%</color></b> 。",
                 "Icon": "SkillIcon_1217_SkillTree2"
             },
             "Tree3": {
-                "Name": "Stress Reaction to Horror",
-                "Desc": "When her Talent is triggered to heal allies, Huohuo regenerates <b><color style='color:#f29e38'>1.0</color></b> Energy.",
+                "Name": "臆病者のストレス反応",
+                "Desc": "天賦を発動して味方に治癒を行った時、フォフォのEPを <b><color style='color:#f29e38'>1.0</color></b> 回復する。",
                 "Icon": "SkillIcon_1217_SkillTree3"
             }
         }
@@ -503,48 +503,48 @@ var _avatarrank_ = {
     "121701": {
         "Pre": {
             "Rank": 1,
-            "Name": "Anchored to Vessel, Specters Nestled",
-            "Desc": "The duration of Divine Provision produced by the Talent is extended by <b><color style='color:#f29e38'>1.0</color></b> turn(s). When Huohuo possesses Divine Provision, all allies' SPD increases by <b><color style='color:#f29e38'>12.0%</color></b>.",
+            "Name": "歳陽の拠り所",
+            "Desc": "天賦による「厄払い」の継続時間+ <b><color style='color:#f29e38'>1.0</color></b> ターン。フォフォに「厄払い」がある時、味方全体の速度+ <b><color style='color:#f29e38'>12.0%</color></b> 。",
             "Icon": "SkillIcon_1217_Rank1"
         }
     },
     "121702": {
         "Pre": {
             "Rank": 2,
-            "Name": "Sealed in Tail, Wraith Subdued",
-            "Desc": "If Huohuo possesses Divine Provision when an ally is struck by a killing blow, the ally will not be knocked down, and their HP will immediately be restored by an amount equal to <b><color style='color:#f29e38'>50.0%</color></b> of their Max HP. This reduces the duration of Divine Provision by 1 turn. This effect can only be triggered <b><color style='color:#f29e38'>2.0</color></b> time(s) per battle.",
+            "Name": "邪霊を宿した尻尾",
+            "Desc": "フォフォに「厄払い」がある時、味方はHPが0になるダメージを受けても戦闘不能状態にならず、自身の最大HP <b><color style='color:#f29e38'>50.0%</color></b> 分のHPを回復する。この効果を発動した後、「厄払い」の継続時間-1ターン。この効果は一度の戦闘で <b><color style='color:#f29e38'>2.0</color></b> 回まで発動できる。",
             "Icon": "SkillIcon_1217_Rank2"
         }
     },
     "121703": {
         "Pre": {
             "Rank": 3,
-            "Name": "Cursed by Fate, Moths to Flame",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Name": "貞凶の燭火",
+            "Desc": "必殺技のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。天賦のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。",
             "Icon": "SkillIcon_1217_Ultra"
         }
     },
     "121704": {
         "Pre": {
             "Rank": 4,
-            "Name": "Tied in Life, Bound to Strife",
-            "Desc": "When healing a target ally via Skill or Talent, the less HP the target ally currently has, the higher the amount of healing they will receive. The maximum increase in healing provided by Huohuo is <b><color style='color:#f29e38'>80.0%</color></b>.",
+            "Name": "離れぬ悪鬼<br>絶えぬ揉め事",
+            "Desc": "戦闘スキルまたは天賦を発動し、味方に治癒を行った時、その味方の残りHPが少ないほど治癒量がアップする、最大でフォフォの治癒量+ <b><color style='color:#f29e38'>80.0%</color></b> 。",
             "Icon": "SkillIcon_1217_Rank4"
         }
     },
     "121705": {
         "Pre": {
             "Rank": 5,
-            "Name": "Mandated by Edict, Evils Evicted",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Name": "勅令のままに妖魔退治",
+            "Desc": "戦闘スキルのLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。通常攻撃のLv.+1、最大Lv. <b><color style='color:#f29e38'>10</color></b> まで。",
             "Icon": "SkillIcon_1217_BP"
         }
     },
     "121706": {
         "Pre": {
             "Rank": 6,
-            "Name": "Woven Together, Cohere Forever",
-            "Desc": "When healing a target ally, increases the target ally's DMG dealt by <b><color style='color:#f29e38'>50.0%</color></b> for <b><color style='color:#f29e38'>2.0</color></b> turn(s).",
+            "Name": "苦楽を共にする仲間",
+            "Desc": "味方に治癒を行った時、その味方の与ダメージ+ <b><color style='color:#f29e38'>50.0%</color></b> 、 <b><color style='color:#f29e38'>2.0</color></b> ターン継続。",
             "Icon": "SkillIcon_1217_Rank6"
         }
     }
@@ -794,4 +794,12 @@ var _voice_ = {
             "Voice": "フォフォ：…ここならずっと安心できる。<br>シッポ：グォオオッ！"
         }
     ]
+}
+
+var _notes_ = {
+    "1217": []
+}
+
+var _adiff_ = {
+    "1217": {}
 }

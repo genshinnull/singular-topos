@@ -389,18 +389,18 @@ var _avatarskilltree_ = {
                 "StatusResistanceBase": 0.1
             },
             "Tree1": {
-                "Name": "Taiyi, the Macrocosmic",
-                "Desc": "When Matrix of Prescience is active, Fu Xuan will regenerate <b><color style='color:#f29e38'>20.0</color></b> extra Energy when she uses her Skill.",
+                "Name": "태을(太乙) 점술판",
+                "Desc": "[궁관진] 활성화 시 부현이 전투 스킬을 발동하면 에너지를 추가로 <b><color style='color:#f29e38'>20.0</color></b>pt 회복한다",
                 "Icon": "SkillIcon_1208_SkillTree1"
             },
             "Tree2": {
-                "Name": "Dunjia, the Metamystic",
-                "Desc": "When Fu Xuan's Ultimate is used, heals all other allies by an amount equal to <b><color style='color:#f29e38'>5.0%</color></b> of Fu Xuan's Max HP plus <b><color style='color:#f29e38'>133.0</color></b>.",
+                "Name": "성반(星盤) 둔갑",
+                "Desc": "필살기 발동 시 다른 아군의 HP를 부현 HP 최대치의 <b><color style='color:#f29e38'>5.0%</color></b>+<b><color style='color:#f29e38'>133.0</color></b>만큼 회복한다",
                 "Icon": "SkillIcon_1208_SkillTree2"
             },
             "Tree3": {
-                "Name": "Liuren, the Sexagenary",
-                "Desc": "If a target enemy applies Crowd Control debuffs to allies while the Matrix of Prescience is active, all allies will resist all Crowd Control debuffs applied by the enemy target during the current action. This effect can only be triggered once. When Matrix of Prescience is activated again, the number of times this effect can be triggered will reset.",
+                "Name": "육임(六壬) 점괘",
+                "Desc": "[궁관진] 활성화 시 적이 아군에게 제어류 디버프 상태를 부여하면, 모든 아군이 이번 행동에서 적이 부여한 모든 제어류 디버프 상태에 저항한다. 해당 효과 발동 횟수: 1회. [궁관진]을 다시 활성화하면 효과 발동 횟수가 갱신된다",
                 "Icon": "SkillIcon_1208_SkillTree3"
             }
         }
@@ -411,48 +411,48 @@ var _avatarrank_ = {
     "120801": {
         "Pre": {
             "Rank": 1,
-            "Name": "Dominus Pacis",
-            "Desc": "The Knowledge effect increases CRIT DMG by <b><color style='color:#f29e38'>30.0%</color></b>.",
+            "Name": "사위(司危)",
+            "Desc": "[감식]은 치명타 피해를 <b><color style='color:#f29e38'>30.0%</color></b> 증가시킨다",
             "Icon": "SkillIcon_1208_Rank1"
         }
     },
     "120802": {
         "Pre": {
             "Rank": 2,
-            "Name": "Optimus Felix",
-            "Desc": "If any team member is struck by a killing blow while Matrix of Prescience is active, then all allies who were struck by a killing blow during this action will not be knocked down, and <b><color style='color:#f29e38'>70.0%</color></b> of their Max HP is immediately restored. This effect can trigger 1 time per battle.",
+            "Name": "유조(柔兆)",
+            "Desc": "[궁관진] 활성화 시 아군이 치명적인 피해를 받을 경우, 모든 아군이 이번 행동에서 전투 불능 상태에 빠지지 않으며, 즉시 HP를 자신 HP 최대치의 <b><color style='color:#f29e38'>70.0%</color></b>만큼 회복한다. 해당 효과는 단일 전투에서 1회만 발동한다",
             "Icon": "SkillIcon_1208_Rank2"
         }
     },
     "120803": {
         "Pre": {
             "Rank": 3,
-            "Name": "Apex Nexus",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Name": "직부(直符)",
+            "Desc": "전투 스킬 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 특성 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>",
             "Icon": "SkillIcon_1208_BP"
         }
     },
     "120804": {
         "Pre": {
             "Rank": 4,
-            "Name": "Fortuna Stellaris",
-            "Desc": "When other allies under Matrix of Prescience are attacked, Fu Xuan regenerates <b><color style='color:#f29e38'>5.0</color></b> Energy.",
+            "Name": "격택(格澤)",
+            "Desc": "[궁관진] 활성화 시 다른 아군이 피격되면 부현의 에너지를 <b><color style='color:#f29e38'>5.0</color></b>pt 회복한다",
             "Icon": "SkillIcon_1208_Rank4"
         }
     },
     "120805": {
         "Pre": {
             "Rank": 5,
-            "Name": "Arbiter Primus",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Name": "계신(計神)",
+            "Desc": "필살기 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 일반 공격 레벨+1, 최대 Lv.<b><color style='color:#f29e38'>10</color></b>",
             "Icon": "SkillIcon_1208_Ultra"
         }
     },
     "120806": {
         "Pre": {
             "Rank": 6,
-            "Name": "Omnia Vita",
-            "Desc": "Once Matrix of Prescience is activated, it will keep a tally of the total HP lost by all team members in the current battle. Fu Xuan's Ultimate DMG will increase by <b><color style='color:#f29e38'>200.0%</color></b> of this tally of HP loss.<br>This tally is also capped at <b><color style='color:#f29e38'>120.0%</color></b> of Fu Xuan's Max HP and the tally value will reset and re-accumulate after Fu Xuan's Ultimate is used.",
+            "Name": "종릉(種陵)",
+            "Desc": "[궁관진] 활성화 시 모든 아군의 이번 전투에서 누적 손실한 HP를 기록한다. 부현이 필살기로 가하는 피해가 이번 전투에서 누적 손실한 HP의 <b><color style='color:#f29e38'>200.0%</color></b>만큼 증가한다.<br>이번 전투에서 기록되는 누적 손실 HP는 부현 HP 최대치의 <b><color style='color:#f29e38'>120.0%</color></b>를 넘지 않으며, 필살기를 발동하면 리셋하고 다시 누적된다",
             "Icon": "SkillIcon_1208_Rank6"
         }
     }
@@ -710,4 +710,12 @@ var _voice_ = {
             "Voice": "괘상이 오르내리니 계획을 잘 세워야겠군"
         }
     ]
+}
+
+var _notes_ = {
+    "1208": []
+}
+
+var _adiff_ = {
+    "1208": {}
 }

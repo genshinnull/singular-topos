@@ -7,9 +7,9 @@ var _weapondesc_ = {
 var _weaponskill_ = {
     "21030": {
         "Live": {
-            "Name": "New Chapter",
+            "Name": "지평",
             "Desc": [
-                "Increases the wearer's DEF by <color style='color:#f29e38;'>16.0%</color> / <color style='color:#f29e38;'>20.0%</color> / <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>28.0%</color> / <color style='color:#f29e38;'>32.0%</color> . Increases the DMG of the wearer when they use their Ultimate by <color style='color:#f29e38;'>60.0%</color> / <color style='color:#f29e38;'>75.0%</color> / <color style='color:#f29e38;'>90.0%</color> / <color style='color:#f29e38;'>105.0%</color> / <color style='color:#f29e38;'>120.0%</color>  of the wearer's DEF. This effect only applies 1 time per enemy target during each use of the wearer's Ultimate."
+                "장착한 캐릭터의 방어력이  <color style='color:#f29e38;'>16.0%</color> / <color style='color:#f29e38;'>20.0%</color> / <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>28.0%</color> / <color style='color:#f29e38;'>32.0%</color>  증가한다. 장착한 캐릭터는 필살기 발동 시 가하는 피해량이 증가하고, 증가 수치는 자신 방어력의  <color style='color:#f29e38;'>60.0%</color> / <color style='color:#f29e38;'>75.0%</color> / <color style='color:#f29e38;'>90.0%</color> / <color style='color:#f29e38;'>105.0%</color> / <color style='color:#f29e38;'>120.0%</color> 만큼이다. 해당 효과는 필살기를 발동할 때마다 적 1기당 1회만 적용된다"
             ]
         }
     }

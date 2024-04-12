@@ -388,18 +388,18 @@ var _avatarskilltree_ = {
                 "DefenceAddedRatio": 0.125
             },
             "Tree1": {
-                "Name": "Guileless",
-                "Desc": "When current HP percentage is <b><color style='color:#f29e38'>50.0%</color></b> or lower, reduces the chance of being attacked by enemies.<br><br>Hidden Stat: 0.5",
+                "Name": "순수",
+                "Desc": "현재 HP 백분율이 <b><color style='color:#f29e38'>50.0%</color></b> 이하인 경우, 적에게 피격될 확률이 감소한다",
                 "Icon": "SkillIcon_1206_SkillTree1"
             },
             "Tree2": {
-                "Name": "Riposte",
-                "Desc": "For every Sword Stance triggered, the DMG dealt by Sword Stance increases by <b><color style='color:#f29e38'>2.5%</color></b>. Stacks up to <b><color style='color:#f29e38'>10.0</color></b> time(s).",
+                "Name": "응수",
+                "Desc": "[검세]를 1회 발동할 때마다 [검세]가 가하는 피해가 <b><color style='color:#f29e38'>2.5%</color></b> 증가한다. 해당 효과 최대 중첩수: <b><color style='color:#f29e38'>10.0</color></b>스택",
                 "Icon": "SkillIcon_1206_SkillTree2"
             },
             "Tree3": {
-                "Name": "Vanquisher",
-                "Desc": "After using Basic ATK or Skill, if there are enemies on the field with Weakness Break, Sushang's action is Advanced Forward by <b><color style='color:#f29e38'>15.0%</color></b>.",
+                "Name": "섬멸",
+                "Desc": "일반 공격 혹은 전투 스킬 발동 후 필드 위의 적이 약점 격파 상태일 경우 소상의 행동 게이지가 <b><color style='color:#f29e38'>15.0%</color></b> 증가한다",
                 "Icon": "SkillIcon_1206_SkillTree3"
             }
         }
@@ -410,48 +410,48 @@ var _avatarrank_ = {
     "120601": {
         "Pre": {
             "Rank": 1,
-            "Name": "Cut With Ease",
-            "Desc": "After using Skill against a Weakness Broken enemy, regenerates 1 Skill Point.",
+            "Name": "여유만만",
+            "Desc": "약점 격파 상태의 적에게 전투 스킬 발동 후 전투 스킬 포인트를 1pt 회복한다",
             "Icon": "SkillIcon_1206_Rank1"
         }
     },
     "120602": {
         "Pre": {
             "Rank": 2,
-            "Name": "Refine in Toil",
-            "Desc": "After Sword Stance is triggered, the DMG taken by Sushang is reduced by <b><color style='color:#f29e38'>20.0%</color></b> for 1 turn.",
+            "Name": "단련된 신체",
+            "Desc": "[검세] 발동 후 소상이 받는 피해가 <b><color style='color:#f29e38'>20.0%</color></b> 감소한다. 지속 시간: 1턴",
             "Icon": "SkillIcon_1206_Rank2"
         }
     },
     "120603": {
         "Pre": {
             "Rank": 3,
-            "Name": "Rise From Fame",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Name": "전설의 검류",
+            "Desc": "필살기 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 특성 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>",
             "Icon": "SkillIcon_1206_Ultra"
         }
     },
     "120604": {
         "Pre": {
             "Rank": 4,
-            "Name": "Cleave With Heart",
-            "Desc": "Sushang's Break Effect increases by <b><color style='color:#f29e38'>40.0%</color></b>.",
+            "Name": "넓은 아량",
+            "Desc": "소상의 격파 특수효과가 <b><color style='color:#f29e38'>40.0%</color></b> 증가한다",
             "Icon": "SkillIcon_1206_Rank4"
         }
     },
     "120605": {
         "Pre": {
             "Rank": 5,
-            "Name": "Prevail via Taixu",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Name": "태공의 신의",
+            "Desc": "전투 스킬 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 일반 공격 레벨+1, 최대 Lv.<b><color style='color:#f29e38'>10</color></b>",
             "Icon": "SkillIcon_1206_BP"
         }
     },
     "120606": {
         "Pre": {
             "Rank": 6,
-            "Name": "Dwell Like Water",
-            "Desc": "Talent's SPD Boost is stackable and can stack up to 2 times. Additionally, after entering battle, Sushang immediately gains 1 stack of her Talent's SPD Boost.",
+            "Name": "상선약수",
+            "Desc": "특성의 가속 효과는 최대 2스택 중첩 가능하고 전투 진입 후 소상은 즉시 특성의 가속 효과를 1스택 획득한다",
             "Icon": "SkillIcon_1206_Rank6"
         }
     }
@@ -701,4 +701,12 @@ var _voice_ = {
             "Voice": "아직 이른데 좀 더 놀다 가자!"
         }
     ]
+}
+
+var _notes_ = {
+    "1206": []
+}
+
+var _adiff_ = {
+    "1206": {}
 }

@@ -384,18 +384,18 @@ var _avatarskilltree_ = {
                 "DefenceAddedRatio": 0.125
             },
             "Tree1": {
-                "Name": "Tile Battle",
-                "Desc": "Restores 1 Skill Point when using the Skill. This effect can only be triggered 1 time per battle.",
+                "Name": "순위 경쟁",
+                "Desc": "전투 스킬 발동 시 전투 스킬 포인트를 1pt 회복한다. 해당 효과는 단일 전투에서 1회만 발동한다",
                 "Icon": "SkillIcon_1201_SkillTree1"
             },
             "Tree2": {
-                "Name": "Bide Time",
-                "Desc": "Using the Skill increases DMG Boost effect of attacks by an extra <b><color style='color:#f29e38'>10.0%</color></b>.",
+                "Name": "한 끗 차",
+                "Desc": "전투 스킬로 자신이 가하는 피해 증가 효과가 추가로 <b><color style='color:#f29e38'>10.0%</color></b> 증가한다",
                 "Icon": "SkillIcon_1201_SkillTree2"
             },
             "Tree3": {
-                "Name": "Winning Hand",
-                "Desc": "Qingque's SPD increases by <b><color style='color:#f29e38'>10.0%</color></b> for 1 turn after using the Enhanced Basic ATK.",
+                "Name": "맞불",
+                "Desc": "일반 공격 강화 발동 후 청작의 속도가 <b><color style='color:#f29e38'>10.0%</color></b> 증가한다. 지속 시간: 1턴",
                 "Icon": "SkillIcon_1201_SkillTree3"
             }
         }
@@ -406,48 +406,48 @@ var _avatarrank_ = {
     "120101": {
         "Pre": {
             "Rank": 1,
-            "Name": "Rise Through the Tiles",
-            "Desc": "Ultimate deals <b><color style='color:#f29e38'>10.0%</color></b> more DMG.",
+            "Name": "용감무쌍 물고기",
+            "Desc": "필살기가 가하는 피해가 <b><color style='color:#f29e38'>10.0%</color></b> 증가한다",
             "Icon": "SkillIcon_1201_Rank1"
         }
     },
     "120102": {
         "Pre": {
             "Rank": 2,
-            "Name": "Sleep on the Tiles",
-            "Desc": "Every time Draw Tile is triggered, Qingque immediately regenerates <b><color style='color:#f29e38'>1.0</color></b> Energy.",
+            "Name": "놀이판은 숙면 도우미",
+            "Desc": "청작이 패 뽑기를 발동할 때마다 즉각 에너지를 <b><color style='color:#f29e38'>1.0</color></b>pt 회복한다",
             "Icon": "SkillIcon_1201_Rank2"
         }
     },
     "120103": {
         "Pre": {
             "Rank": 3,
-            "Name": "Read Between the Tiles",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Name": "무아지경 판쓸이",
+            "Desc": "필살기 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 특성 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>",
             "Icon": "SkillIcon_1201_Ultra"
         }
     },
     "120104": {
         "Pre": {
             "Rank": 4,
-            "Name": "Right on the Tiles",
-            "Desc": "After this character's Skill is used, there is a <b><color style='color:#f29e38'>24.0%</color></b> fixed chance to gain Autarky, which lasts until the end of the current turn. <br>With Autarky, using Basic ATK or Enhanced Basic ATK immediately launches 1 follow-up attack on the same target, dealing Quantum DMG equal to <b><color style='color:#f29e38'>100%</color></b> of the previous Basic ATK (or Enhanced Basic ATK)'s DMG.",
+            "Name": "운명을 건 마지막 패",
+            "Desc": "전투 스킬 발동 후 <b><color style='color:#f29e38'>24.0%</color></b>의 고정 확률로 [불구인] 상태를 획득하며, 이번 턴이 끝날 때까지 지속된다.<br>[불구인] 상태에서 일반 공격이나 일반 공격 강화 발동 후 즉시 1회 추가 공격을 진행하고, 해당 목표에게 일반 공격이나 일반 공격 강화 피해 <b><color style='color:#f29e38'>100%</color></b>만큼의 양자 속성 피해를 가한다",
             "Icon": "SkillIcon_1201_Rank4"
         }
     },
     "120105": {
         "Pre": {
             "Rank": 5,
-            "Name": "Gambit for the Tiles",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Name": "운발에 맡긴 승부",
+            "Desc": "전투 스킬 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 일반 공격 레벨+1, 최대 Lv.<b><color style='color:#f29e38'>10</color></b>",
             "Icon": "SkillIcon_1201_BP"
         }
     },
     "120106": {
         "Pre": {
             "Rank": 6,
-            "Name": "Prevail Beyond the Tiles",
-            "Desc": "Recovers 1 Skill Point after using Enhanced Basic ATK.",
+            "Name": "승리를 위한 기다림",
+            "Desc": "일반 공격 강화 발동 후 전투 스킬 포인트를 1pt 회복한다",
             "Icon": "SkillIcon_1201_Rank6"
         }
     }
@@ -721,4 +721,12 @@ var _voice_ = {
             "Voice": "일 생각만 하면, 온몸이 쑤셔요……"
         }
     ]
+}
+
+var _notes_ = {
+    "1201": []
+}
+
+var _adiff_ = {
+    "1201": {}
 }

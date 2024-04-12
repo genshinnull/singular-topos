@@ -450,18 +450,18 @@ var _avatarskilltree_ = {
                 "StatusProbabilityBase": 0.1
             },
             "Tree1": {
-                "Name": "High Poles",
-                "Desc": "Basic ATK has a <b><color style='color:#f29e38'>80.0%</color></b> base chance of inflicting an enemy with a Burn, equivalent to that of Skill.",
+                "Name": "縁竿",
+                "Desc": "通常攻撃は <b><color style='color:#f29e38'>80.0%</color></b> の基礎確率で敵を戦闘スキルが与えるものと同じ燃焼状態にする。",
                 "Icon": "SkillIcon_1210_SkillTree1"
             },
             "Tree2": {
-                "Name": "Bladed Hoop",
-                "Desc": "When the battle begins, Guinaifen's action is advanced forward by <b><color style='color:#f29e38'>25.0%</color></b>.",
+                "Name": "刃の輪くぐり",
+                "Desc": "戦闘開始時、桂乃芬の行動順が <b><color style='color:#f29e38'>25.0%</color></b> 早まる。",
                 "Icon": "SkillIcon_1210_SkillTree2"
             },
             "Tree3": {
-                "Name": "Walking on Knives",
-                "Desc": "Deals <b><color style='color:#f29e38'>20.0%</color></b> more DMG to Burned enemies.",
+                "Name": "裸足踏刀",
+                "Desc": "燃焼状態の敵に対する与ダメージ+ <b><color style='color:#f29e38'>20.0%</color></b> 。",
                 "Icon": "SkillIcon_1210_SkillTree3"
             }
         }
@@ -472,48 +472,48 @@ var _avatarrank_ = {
     "121001": {
         "Pre": {
             "Rank": 1,
-            "Name": "Slurping Noodles During Handstand",
-            "Desc": "When Skill is used, there is a <b><color style='color:#f29e38'>100.0%</color></b> base chance to reduce the attacked target enemy's Effect RES by <b><color style='color:#f29e38'>10.0%</color></b> for <b><color style='color:#f29e38'>2.0</color></b> turn(s).",
+            "Name": "逆立ち麺食い",
+            "Desc": "戦闘スキルを発動した時、 <b><color style='color:#f29e38'>100.0%</color></b> の基礎確率で攻撃を受けた敵の効果抵抗- <b><color style='color:#f29e38'>10.0%</color></b> 、 <b><color style='color:#f29e38'>2.0</color></b> ターン継続。",
             "Icon": "SkillIcon_1210_Rank1"
         }
     },
     "121002": {
         "Pre": {
             "Rank": 2,
-            "Name": "Brushing Teeth While Whistling",
-            "Desc": "When an enemy target is being Burned, the DMG multiplier of the Burn status applied by her Basic ATK or Skill increases by <b><color style='color:#f29e38'>40.0%</color></b>.",
+            "Name": "歯を磨きながら口笛を吹く",
+            "Desc": "敵が燃焼状態の時、桂乃芬の通常攻撃と戦闘スキルがその敵に付与する燃焼状態のダメージ倍率+ <b><color style='color:#f29e38'>40.0%</color></b> 。",
             "Icon": "SkillIcon_1210_Rank2"
         }
     },
     "121003": {
         "Pre": {
             "Rank": 3,
-            "Name": "Smashing Boulder on Chest",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Name": "胸元で岩砕き",
+            "Desc": "戦闘スキルのLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。通常攻撃のLv.+1、最大Lv. <b><color style='color:#f29e38'>10</color></b> まで。",
             "Icon": "SkillIcon_1210_BP"
         }
     },
     "121004": {
         "Pre": {
             "Rank": 4,
-            "Name": "Blocking Pike with Neck",
-            "Desc": "Every time the Burn status inflicted by Guinaifen causes DMG, Guinaifen regenerates <b><color style='color:#f29e38'>2.0</color></b> Energy.",
+            "Name": "喉元で槍先受け止め",
+            "Desc": "桂乃芬が付与した燃焼状態がダメージを与えるたびに、桂乃芬のEPを <b><color style='color:#f29e38'>2.0</color></b> 回復する。",
             "Icon": "SkillIcon_1210_Rank4"
         }
     },
     "121005": {
         "Pre": {
             "Rank": 5,
-            "Name": "Swallowing Sword to Stomach",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Name": "剣呑み",
+            "Desc": "必殺技のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。天賦のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。",
             "Icon": "SkillIcon_1210_Ultra"
         }
     },
     "121006": {
         "Pre": {
             "Rank": 6,
-            "Name": "Catching Bullet with Hands",
-            "Desc": "Increases the stackable Firekiss count by <b><color style='color:#f29e38'>1.0</color></b>.",
+            "Name": "素手で銃弾つかみ",
+            "Desc": "「火喰い」の累積可能層数+ <b><color style='color:#f29e38'>1.0</color></b> 。",
             "Icon": "SkillIcon_1210_Rank6"
         }
     }
@@ -743,4 +743,12 @@ var _voice_ = {
             "Voice": "賑やかな所に観客ありってね！"
         }
     ]
+}
+
+var _notes_ = {
+    "1210": []
+}
+
+var _adiff_ = {
+    "1210": {}
 }

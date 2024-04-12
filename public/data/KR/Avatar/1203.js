@@ -401,18 +401,18 @@ var _avatarskilltree_ = {
                 "DefenceAddedRatio": 0.125
             },
             "Tree1": {
-                "Name": "Cleansing Revival",
-                "Desc": "When the Skill's effect is triggered, removes <b><color style='color:#f29e38'>1.0</color></b> debuff(s) from a target ally.",
+                "Name": "침지 소생",
+                "Desc": "전투 스킬 효과 발동 시 지정한 단일 아군의 디버프 효과를 <b><color style='color:#f29e38'>1.0</color></b>개 해제한다",
                 "Icon": "SkillIcon_1203_SkillTree1"
             },
             "Tree2": {
-                "Name": "Sanctified",
-                "Desc": "When any enemy in the Field is attacked by an ally, all allies (except the attacker) restore HP equal to <b><color style='color:#f29e38'>7.0%</color></b> of Luocha's ATK plus <b><color style='color:#f29e38'>93.0</color></b>.",
+                "Name": "쇄신의 몸",
+                "Desc": "결계 안에 있는 임의의 적이 아군에게 피격되면 공격자가 아닌 아군도 나찰 공격력의 <b><color style='color:#f29e38'>7.0%</color></b>+<b><color style='color:#f29e38'>93.0</color></b>만큼 HP를 회복한다",
                 "Icon": "SkillIcon_1203_SkillTree2"
             },
             "Tree3": {
-                "Name": "Through the Valley",
-                "Desc": "The chance to resist Crowd Control debuffs increases by <b><color style='color:#f29e38'>70.0%</color></b>.",
+                "Name": "유곡을 걷다",
+                "Desc": "제어류 디버프 상태 저항 확률이 <b><color style='color:#f29e38'>70.0%</color></b> 증가한다",
                 "Icon": "SkillIcon_1203_SkillTree3"
             }
         }
@@ -423,48 +423,48 @@ var _avatarrank_ = {
     "120301": {
         "Pre": {
             "Rank": 1,
-            "Name": "Ablution of the Quick",
-            "Desc": "While the Field is active, ATK of all allies increases by <b><color style='color:#f29e38'>20.0%</color></b>.",
+            "Name": "생자 정화",
+            "Desc": "결계 효과 발동 시 모든 아군의 공격력이 <b><color style='color:#f29e38'>20.0%</color></b> 증가한다",
             "Icon": "SkillIcon_1203_Rank1"
         }
     },
     "120302": {
         "Pre": {
             "Rank": 2,
-            "Name": "Bestowal From the Pure",
-            "Desc": "When his Skill is triggered, if the target ally's HP is lower than <b><color style='color:#f29e38'>50%</color></b>, Luocha's Outgoing Healing increases by <b><color style='color:#f29e38'>30.0%</color></b>. If the target ally's HP is at <b><color style='color:#f29e38'>50%</color></b> or higher, the ally receives a Shield that can absorb DMG equal to <b><color style='color:#f29e38'>18.0%</color></b> of Luocha's ATK plus <b><color style='color:#f29e38'>240.0</color></b>, lasting for <b><color style='color:#f29e38'>2.0</color></b> turns.",
+            "Name": "정토의 선물",
+            "Desc": "전투 스킬 효과 발동 시 지정한 아군의 현재 HP 백분율이 <b><color style='color:#f29e38'>50%</color></b> 미만일 경우 나찰이 제공하는 치유량이 <b><color style='color:#f29e38'>30.0%</color></b> 증가하고, 현재 HP 백분율이 <b><color style='color:#f29e38'>50%</color></b> 이상일 경우, 나찰 공격력의 <b><color style='color:#f29e38'>18.0%</color></b>+<b><color style='color:#f29e38'>240.0</color></b>만큼 피해를 막아낼 수 있는 실드를 제공한다. 실드 지속 시간: <b><color style='color:#f29e38'>2.0</color></b>턴",
             "Icon": "SkillIcon_1203_Rank2"
         }
     },
     "120303": {
         "Pre": {
             "Rank": 3,
-            "Name": "Surveyal by the Fool",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Name": "우인의 모색",
+            "Desc": "전투 스킬 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 일반 공격 레벨+1, 최대 Lv.<b><color style='color:#f29e38'>10</color></b>",
             "Icon": "SkillIcon_1203_BP"
         }
     },
     "120304": {
         "Pre": {
             "Rank": 4,
-            "Name": "Heavy Lies the Crown",
-            "Desc": "When Luocha's Field is active, enemies become Weakened and deal <b><color style='color:#f29e38'>12.0%</color></b> less DMG.",
+            "Name": "가시관의 심판",
+            "Desc": "결계 효과 발동 시 적은 허약 상태에 빠지고, 가하는 피해가 <b><color style='color:#f29e38'>12.0%</color></b> 감소한다",
             "Icon": "SkillIcon_1203_Rank4"
         }
     },
     "120305": {
         "Pre": {
             "Rank": 5,
-            "Name": "Cicatrix 'Neath the Pain",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Name": "수난의 흔적",
+            "Desc": "필살기 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 특성 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>",
             "Icon": "SkillIcon_1203_Ultra"
         }
     },
     "120306": {
         "Pre": {
             "Rank": 6,
-            "Name": "Reunion With the Dust",
-            "Desc": "When Ultimate is used, there is a <b><color style='color:#f29e38'>100.0%</color></b> fixed chance to reduce all enemies' All-Type RES by <b><color style='color:#f29e38'>20.0%</color></b> for <b><color style='color:#f29e38'>2.0</color></b> turn(s).",
+            "Name": "모두가 먼지로 돌아가리",
+            "Desc": "필살기 발동 시 <b><color style='color:#f29e38'>100.0%</color></b>의 고정 확률로 모든 적의 모든 속성 저항이 <b><color style='color:#f29e38'>20.0%</color></b> 감소한다. 지속 시간: <b><color style='color:#f29e38'>2.0</color></b>턴",
             "Icon": "SkillIcon_1203_Rank6"
         }
     }
@@ -698,4 +698,12 @@ var _voice_ = {
             "Voice": "세간을 떠도는 삶, 발붙일 곳이 어디 있겠어요?"
         }
     ]
+}
+
+var _notes_ = {
+    "1203": []
+}
+
+var _adiff_ = {
+    "1203": {}
 }

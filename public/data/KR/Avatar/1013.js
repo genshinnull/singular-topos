@@ -344,18 +344,18 @@ var _avatarskilltree_ = {
                 "CriticalChanceBase": 0.067
             },
             "Tree1": {
-                "Name": "Efficiency",
-                "Desc": "When Skill is used, the DMG Boost effect on target enemies increases by an extra <b><color style='color:#f29e38'>25.0%</color></b>.",
+                "Name": "효율",
+                "Desc": "전투 스킬 발동 시 적에게 가하는 피해 증가 효과가 추가로 <b><color style='color:#f29e38'>25.0%</color></b> 증가한다",
                 "Icon": "SkillIcon_1013_SkillTree1"
             },
             "Tree2": {
-                "Name": "Puppet",
-                "Desc": "The chance to resist Crowd Control Debuffs increases by <b><color style='color:#f29e38'>35.0%</color></b>.",
+                "Name": "인형",
+                "Desc": "제어류 디버프 상태 저항 확률이 <b><color style='color:#f29e38'>35.0%</color></b> 증가한다",
                 "Icon": "SkillIcon_1013_SkillTree2"
             },
             "Tree3": {
-                "Name": "Icing",
-                "Desc": "When Ultimate is used, deals <b><color style='color:#f29e38'>20.0%</color></b> more DMG to Frozen enemies.",
+                "Name": "빙결",
+                "Desc": "필살기 발동 시 빙결 상태의 적에게 가하는 피해가 <b><color style='color:#f29e38'>20.0%</color></b> 증가한다",
                 "Icon": "SkillIcon_1013_SkillTree3"
             }
         }
@@ -366,48 +366,48 @@ var _avatarrank_ = {
     "101301": {
         "Pre": {
             "Rank": 1,
-            "Name": "Kick You When You're Down",
-            "Desc": "If the enemy's HP percentage is at <b><color style='color:#f29e38'>50.0%</color></b> or less, Herta's Basic ATK deals Additional Ice DMG equal to <b><color style='color:#f29e38'>40.0%</color></b> of Herta's ATK.",
+            "Name": "엎친 데 덮친 격",
+            "Desc": "일반 공격 발동 시 지정된 단일 적의 HP 백분율이 <b><color style='color:#f29e38'>50.0%</color></b> 이하일 경우 추가로 헤르타 공격력 <b><color style='color:#f29e38'>40.0%</color></b>만큼의 얼음 속성 추가 피해를 가한다",
             "Icon": "SkillIcon_1013_Rank1"
         }
     },
     "101302": {
         "Pre": {
             "Rank": 2,
-            "Name": "Keep the Ball Rolling",
-            "Desc": "Every time Talent is triggered, this character's CRIT Rate increases by <b><color style='color:#f29e38'>3.0%</color></b>. This effect can stack up to <b><color style='color:#f29e38'>5.0</color></b> time(s).",
+            "Name": "승리를 위한 추격",
+            "Desc": "특성을 1회 발동할 때마다 자신의 치명타 확률이 <b><color style='color:#f29e38'>3.0%</color></b> 증가한다. 해당 효과 최대 중첩수: <b><color style='color:#f29e38'>5.0</color></b>스택",
             "Icon": "SkillIcon_1013_Rank2"
         }
     },
     "101303": {
         "Pre": {
             "Rank": 3,
-            "Name": "That's the Kind of Girl I Am",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Name": "나 이런 여자야",
+            "Desc": "전투 스킬 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 일반 공격 레벨+1, 최대 Lv.<b><color style='color:#f29e38'>10</color></b>",
             "Icon": "SkillIcon_1013_BP"
         }
     },
     "101304": {
         "Pre": {
             "Rank": 4,
-            "Name": "Hit Where It Hurts",
-            "Desc": "When Talent is triggered, DMG increases by <b><color style='color:#f29e38'>10.0%</color></b>.",
+            "Name": "때리려면 뺨을",
+            "Desc": "특성이 발동될 시 가하는 피해가 <b><color style='color:#f29e38'>10.0%</color></b> 증가한다",
             "Icon": "SkillIcon_1013_Rank4"
         }
     },
     "101305": {
         "Pre": {
             "Rank": 5,
-            "Name": "Cuss Big or Cuss Nothing",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Name": "폭언멸구",
+            "Desc": "필살기 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 특성 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>",
             "Icon": "SkillIcon_1013_Ultra"
         }
     },
     "101306": {
         "Pre": {
             "Rank": 6,
-            "Name": "No One Can Betray Me",
-            "Desc": "After using Ultimate, this character's ATK increases by <b><color style='color:#f29e38'>25.0%</color></b> for <b><color style='color:#f29e38'>1.0</color></b> turn(s).",
+            "Name": "누구도 날 저버리지 못해",
+            "Desc": "필살기 발동 후 공격력이 <b><color style='color:#f29e38'>25.0%</color></b> 증가한다. 지속 시간: <b><color style='color:#f29e38'>1.0</color></b>턴",
             "Icon": "SkillIcon_1013_Rank6"
         }
     }
@@ -637,4 +637,12 @@ var _voice_ = {
             "Voice": "이곳에 내가 흥미를 느낄 수 있는 게 있다고? 그럴 리가"
         }
     ]
+}
+
+var _notes_ = {
+    "1013": []
+}
+
+var _adiff_ = {
+    "1013": {}
 }

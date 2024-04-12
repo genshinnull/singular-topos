@@ -420,18 +420,18 @@ var _avatarskilltree_ = {
                 "HPAddedRatio": 0.1
             },
             "Tree1": {
-                "Name": "Torture",
-                "Desc": "When the Ultimate is used, enemy targets will now receive DMG immediately from all currently applied DoT sources instead of just receiving DMG immediately from the currently applied Shock state.",
+                "Name": "고통",
+                "Desc": "필살기 발동 시 적은 「현재 받는 감전 상태가 즉시 피해를 생성」에서 「현재 받는 모든 지속 피해류 디버프 상태가 즉시 피해를 생성」으로 변경된다",
                 "Icon": "SkillIcon_1005_SkillTree1"
             },
             "Tree2": {
-                "Name": "Plunder",
-                "Desc": "If an enemy is defeated while Shocked, Kafka additionally regenerates <b><color style='color:#f29e38'>5.0</color></b> Energy.",
+                "Name": "약탈",
+                "Desc": "감전 상태인 적이 처치될 시 카프카는 추가로 에너지를 <b><color style='color:#f29e38'>5.0</color></b>pt 회복한다",
                 "Icon": "SkillIcon_1005_SkillTree2"
             },
             "Tree3": {
-                "Name": "Thorns",
-                "Desc": "The base chance for target enemies to get Shocked by the Ultimate, the Technique, or the Talent-triggered follow-up attack increases by <b><color style='color:#f29e38'>30.0%</color></b>.",
+                "Name": "가시",
+                "Desc": "필살기, 비술, 특성으로 발동한 추가 공격이 적을 감전 상태에 빠트릴 기본 확률이 <b><color style='color:#f29e38'>30.0%</color></b> 증가한다",
                 "Icon": "SkillIcon_1005_SkillTree3"
             }
         }
@@ -442,48 +442,48 @@ var _avatarrank_ = {
     "100501": {
         "Pre": {
             "Rank": 1,
-            "Name": "Da Capo",
-            "Desc": "When the Talent triggers a follow-up attack, there is a <b><color style='color:#f29e38'>100.0%</color></b> base chance to increase the DoT received by the target by <b><color style='color:#f29e38'>30.0%</color></b> for <b><color style='color:#f29e38'>2.0</color></b> turn(s).",
+            "Name": "다카포",
+            "Desc": "특성으로 추가 공격을 발동하면 <b><color style='color:#f29e38'>100.0%</color></b>의 기본 확률로 적이 받는 지속 피해가 <b><color style='color:#f29e38'>30.0%</color></b> 증가한다. 지속 시간: <b><color style='color:#f29e38'>2.0</color></b>턴",
             "Icon": "SkillIcon_1005_Rank1"
         }
     },
     "100502": {
         "Pre": {
             "Rank": 2,
-            "Name": "Fortississimo",
-            "Desc": "While Kafka is on the field, DoT dealt by all allies increases by <b><color style='color:#f29e38'>25.0%</color></b>.",
+            "Name": "포르티시시모",
+            "Desc": "카프카가 필드에 있으면 모든 아군이 가하는 지속 피해가 <b><color style='color:#f29e38'>25.0%</color></b> 증가한다",
             "Icon": "SkillIcon_1005_Rank2"
         }
     },
     "100503": {
         "Pre": {
             "Rank": 3,
-            "Name": "Capriccio",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Name": "카프리치오",
+            "Desc": "전투 스킬 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 일반 공격 레벨+1, 최대 Lv.<b><color style='color:#f29e38'>10</color></b>",
             "Icon": "SkillIcon_1005_BP"
         }
     },
     "100504": {
         "Pre": {
             "Rank": 4,
-            "Name": "Recitativo",
-            "Desc": "When an enemy target takes DMG from the Shock status inflicted by Kafka, Kafka additionally regenerates <b><color style='color:#f29e38'>2.0</color></b> Energy.",
+            "Name": "레치타티보",
+            "Desc": "적이 카프카가 부여한 감전 상태로 인해 피해를 받으면 카프카는 에너지 <b><color style='color:#f29e38'>2.0</color></b>pt를 추가로 회복한다",
             "Icon": "SkillIcon_1005_Rank4"
         }
     },
     "100505": {
         "Pre": {
             "Rank": 5,
-            "Name": "Doloroso",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Name": "돌로로소",
+            "Desc": "필살기 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 특성 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>",
             "Icon": "SkillIcon_1005_Ultra"
         }
     },
     "100506": {
         "Pre": {
             "Rank": 6,
-            "Name": "Leggiero",
-            "Desc": "The Shock inflicted on the enemy target by the Ultimate, the Technique, or the Talent-triggered follow-up attack has a DMG multiplier increase of <b><color style='color:#f29e38'>156.0%</color></b> and lasts <b><color style='color:#f29e38'>1.0</color></b> turn(s) longer.",
+            "Name": "레지에로",
+            "Desc": "필살기, 비술, 특성으로 발동한 추가 공격은 적이 받는 감전 상태의 피해 배율을 <b><color style='color:#f29e38'>156.0%</color></b> 증가시키고, 감전 상태 지속 시간이 <b><color style='color:#f29e38'>1.0</color></b>턴 연장된다",
             "Icon": "SkillIcon_1005_Rank6"
         }
     }
@@ -516,4 +516,12 @@ var _story_ = {
 
 var _voice_ = {
     "1005": []
+}
+
+var _notes_ = {
+    "1005": []
+}
+
+var _adiff_ = {
+    "1005": {}
 }

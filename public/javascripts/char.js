@@ -93,6 +93,7 @@ $(function () {
                                 {
                                     schedule: txt.Changelog[lang],
                                     click: function (p) {
+                                        renderCL($('.changelog select').val() || 0)
                                         cl_show = 1 - cl_show
                                         up_show = 0
                                         hn_show = 0
@@ -117,6 +118,7 @@ $(function () {
                                 {
                                     schedule: txt.Upcoming[lang],
                                     click: function (p) {
+                                        renderUp()
                                         up_show = 1 - up_show
                                         cl_show = 0
                                         hn_show = 0
@@ -141,6 +143,7 @@ $(function () {
                                 {
                                     schedule: txt.HNotes[lang],
                                     click: function (p) {
+                                        renderHN()
                                         hn_show = 1 - hn_show
                                         cl_show = 0
                                         up_show = 0
@@ -302,10 +305,12 @@ $(function () {
         if (avid) {
             avid = avid.replaceAll("_", "").replaceAll("-", "").replaceAll(" ", "").replaceAll("'", "").replaceAll("·", "").toUpperCase()
             if (avid == "CHANGE" || avid == "UPDATE") {
+                renderCL($('.changelog select').val() || 0)
                 cl_show = 1
                 show_cl()
             }
             if (avid == "HIDDEN" || avid == "UPCOMING" || avid == "TEST") {
+                renderUp()
                 up_show = 1
                 show_up()
             }
@@ -320,49 +325,149 @@ $(function () {
     
         listAvatar()
 
-        renderCL($('.changelog select').val() || 0)
-        renderUp()
-        renderHN()
+        if (cl_show) {
+            renderCL($('.changelog select').val() || 0)
+        }
+        if (up_show) {
+            renderUp()
+        }
 
         $('body').addClass('bg')
     }
 
     function renderCL(v) {
         $('.cl_data').empty()
-        if (!_changelog[v]) return
-        _changelog[v].Logs.forEach(function (t) {
+        var vn = cl_vers[v]
+        var vo = cl_vers[v - 1]
+        _diff_avatar.forEach(function (i) {
+            var tname = _avatar[_search_avatar[i]].Name
+            var tcolor = _avatar[_search_avatar[i]].Element
+            var ticon = _avatar[_search_avatar[i]].Path
+            var shows_1 = _changelog_avatar[i] ? _changelog_avatar[i][vn] : []
+            if (!shows_1) shows_1 = []
+            var shows = shows_1.concat(d_avatar(_avatar[_search_avatar[i]], vo, vn))
+            if (!shows.length) return
             $('.cl_data').render({
                 div: [
                     {
                         div: [
                             {
-                                img: imgpre + 'images/GCG_UI/Monster.png',
-                                class: 'head_left',
-                                when: t.Mon
+                                img: imgpre + `images/Paths/${ticon}.png`,
+                                class: 'head_left_',
                             },
                             {
-                                p: t.Name,
+                                p: tname + '<span>＋</span>',
                                 style: {
-                                    color: t.Color ? ('#' + elemcolor[t.Color]) : ''
+                                    color: tcolor ? ('#' + elemcolor[tcolor]) : '',
+                                    'margin-left': '10px'
                                 },
-                                class: t.Mon ? 'head_right hr_1' : ''
+                                class: 'head_right hr_0',
                             }
                         ],
-                        class: 'a_section_head head_withimg'
+                        class: 'a_section_head head_withimg zhankai'
                     },
                     {
                         div: {
-                            ul: {
-                                li: function (k) {
-                                    return k.data.replaceAll("#", "</color> ").replaceAll("@", "<color style='color:#f29d38'>").replaceAll("``", "<color style='color:#f29d38'><b>").replaceAll("`", "</b></color><br>")
-                                },
-                                data: t.Notes,
-                                style: {
-                                    'margin-top': '10px'
-                                }
+                            p: function (k) {
+                                return k.data.replaceAll("#", "</color> ").replaceAll("@", "<color style='color:#f29d38'>").replaceAll("``", "<color style='color:#f29d38'><b>").replaceAll("`", "</b></color><br>").replaceAll("$", "#")
                             },
+                            data: shows,
+                            style: {
+                                'margin-top': '20px'
+                            }
                         },
-                        class: 'a_section_content'
+                        class: 'a_section_content',
+                        style: {
+                            display: 'none'
+                        }
+                    },
+                ],
+                class: 'a_section'
+            })
+        })
+        _diff_weapon.forEach(function (i) {
+            var tname = _weapon[_search_weapon[i]].Name
+            var ticon = _weapon[_search_weapon[i]].Path
+            var shows_1 = _changelog_avatar[i] ? _changelog_avatar[i][vn] : []
+            if (!shows_1) shows_1 = []
+            var shows = shows_1.concat(d_weapon(_weapon[_search_weapon[i]], vo, vn))
+            if (!shows.length) return
+            $('.cl_data').render({
+                div: [
+                    {
+                        div: [
+                            {
+                                img: imgpre + `images/Paths/${ticon}.png`,
+                                class: 'head_left_',
+                            },
+                            {
+                                p: tname + '<span>＋</span>',
+                                style: {
+                                    'margin-left': '10px'
+                                },
+                                class: 'head_right hr_0',
+                            }
+                        ],
+                        class: 'a_section_head head_withimg zhankai'
+                    },
+                    {
+                        div: {
+                            p: function (k) {
+                                return k.data.replaceAll("#", "</color> ").replaceAll("@", "<color style='color:#f29d38'>").replaceAll("``", "<color style='color:#f29d38'><b>").replaceAll("`", "</b></color><br>").replaceAll("$", "#")
+                            },
+                            data: shows,
+                            style: {
+                                'margin-top': '20px'
+                            }
+                        },
+                        class: 'a_section_content',
+                        style: {
+                            display: 'none'
+                        }
+                    },
+                ],
+                class: 'a_section'
+            })
+        })
+        var imgpath = [
+            imgpre + 'images/GCG_UI/Monster.png',
+            imgpre + 'images/Misc/IconRelicFoot.png',
+            imgpre + 'images/Misc/IconAvatarRelic.png'
+        ]
+        var added = _changelog_veradd[vn] ? _changelog_veradd[vn] : []
+        added.forEach(function (t) {
+            $('.cl_data').render({
+                div: [
+                    {
+                        div: [
+                            {
+                                img: imgpath[t.Icon ? t.Icon : 0],
+                                class: 'head_left_',
+                            },
+                            {
+                                p: t.Name + '<span>＋</span>',
+                                style: {
+                                    'margin-left': '10px'
+                                },
+                                class: 'head_right hr_0',
+                            }
+                        ],
+                        class: 'a_section_head head_withimg zhankai'
+                    },
+                    {
+                        div: {
+                            p: function (k) {
+                                return k.data.replaceAll("#", "</color> ").replaceAll("@", "<color style='color:#f29d38'>").replaceAll("``", "<color style='color:#f29d38'><b>").replaceAll("`", "</b></color><br>").replaceAll("$", "#")
+                            },
+                            data: t.Notes,
+                            style: {
+                                'margin-top': '20px'
+                            }
+                        },
+                        class: 'a_section_content',
+                        style: {
+                            display: 'none'
+                        }
                     },
                 ],
                 class: 'a_section'
@@ -370,8 +475,152 @@ $(function () {
         })
     }
 
+    function d_avatar(av_data, vo, vn) {
+        var oo = {}
+        var nn = {}
+        var out = []
+        for (it in av_data.Skills) {
+            id = av_data.Skills[it]
+            oo = _avatarskill[id][vo]
+            nn = _avatarskill[id][vn]
+            var this_contents = ""
+
+            var obp = oo.BP ? oo.BP : 0
+            var nbp = nn.BP ? nn.BP : 0
+            if (obp != nbp) {
+                this_contents += `<br><img src="${imgpre + 'images/Misc/PointBPFull.png'}" class="climg">` + ((obp >= 0) ? ('+' + obp) : obp) + ` @<color style="margin-left:5px;margin-right:5px">→</color># <img src="${imgpre + 'images/Misc/PointBPFull.png'}" class="climg">` + ((nbp >= 0) ? ('+' + nbp) : nbp)
+            }
+
+            var ospa = oo.SPAdd ? oo.SPAdd : 0
+            var nspa = nn.SPAdd ? nn.SPAdd : 0
+            if (ospa != nspa) {
+                this_contents += `<br><img src="${imgpre + 'images/AddProp/IconEnergyRecovery.png'}" class="climg">` + ((ospa >= 0) ? ('+' + ospa) : ospa) + ` @<color style="margin-left:5px;margin-right:5px">→</color># <img src="${imgpre + 'images/AddProp/IconEnergyRecovery.png'}" class="climg">` + ((nspa >= 0) ? ('+' + nspa) : nspa)
+            }
+
+            var ospn = oo.SPNeed ? oo.SPNeed : 0
+            var nspn = nn.SPNeed ? nn.SPNeed : 0
+            if (ospn != nspn) {
+                this_contents += `<br><img src="${imgpre + 'images/AddProp/IconEnergyLimit.png'}" class="climg">` + ospn + ` @<color style="margin-left:5px;margin-right:5px">→</color># <img src="${imgpre + 'images/AddProp/IconEnergyLimit.png'}" class="climg">` + nspn
+            }
+
+            var ost = av_skill_stance(av_data, oo)
+            var nst = av_skill_stance(av_data, nn)
+            if (ost != nst) {
+                this_contents += `<br><img src="${imgpre}images/Element/${av_data.Element}.png" class="climg_">` + ost + ` @<color style="margin-left:5px;margin-right:5px">→</color># <img src="${imgpre}images/Element/${av_data.Element}.png" class="climg_">` + nst
+            }
+
+            var odesc = av_skill_desc(oo)
+            var ndesc = av_skill_desc(nn)
+            if (odesc != ndesc) {
+                this_contents += '<br>' + odesc + '<br>@↓↓#<br>' + ndesc
+            }
+
+            if (this_contents.length) {
+                out.push('<b>@' + nn.Name + '# ' + nn.Type + '</b>' + this_contents)
+            }
+        }
+        var o_t = _avatarskilltree[av_data._id][vo]
+        var n_t = _avatarskilltree[av_data._id][vn]
+        var o_add = av_skilltree_addprop(o_t.Add)
+        var n_add = av_skilltree_addprop(n_t.Add)
+        if (o_add != n_add) {
+            out.push(o_add + ' <color style="color:red">✘</color><br>' + n_add + ' <color style="color:lightgreen">✔</color><br>')
+        }
+        oo = o_t.Tree1.Desc.replace("<color style='color:#f29e38'>", "").replace("<color style='color:#f29e38;'>", "").replace("</color>", "")
+        nn = n_t.Tree1.Desc.replace("<color style='color:#f29e38'>", "").replace("<color style='color:#f29e38;'>", "").replace("</color>", "")
+        if (oo != nn) {
+            out.push('<b>@' + n_t.Tree1.Name + '# T1' + '</b><br>' + oo + '<br>@↓↓#<br>' + nn)
+        }
+        oo = o_t.Tree2.Desc.replace("<color style='color:#f29e38'>", "").replace("<color style='color:#f29e38;'>", "").replace("</color>", "")
+        nn = n_t.Tree2.Desc.replace("<color style='color:#f29e38'>", "").replace("<color style='color:#f29e38;'>", "").replace("</color>", "")
+        if (oo != nn) {
+            out.push('<b>@' + n_t.Tree2.Name + '# T2' + '</b><br>' + oo + '<br>@↓↓#<br>' + nn)
+        }
+        oo = o_t.Tree3.Desc.replace("<color style='color:#f29e38'>", "").replace("<color style='color:#f29e38;'>", "").replace("</color>", "")
+        nn = n_t.Tree3.Desc.replace("<color style='color:#f29e38'>", "").replace("<color style='color:#f29e38;'>", "").replace("</color>", "")
+        if (oo != nn) {
+            out.push('<b>@' + n_t.Tree3.Name + '# T3' + '</b><br>' + oo + '<br>@↓↓#<br>' + nn)
+        }
+        for (it in av_data.Ranks) {
+            id = av_data.Ranks[it]
+            oo = _avatarrank[id][vo].Desc.replace("<color style='color:#f29e38'>", "").replace("<color style='color:#f29e38;'>", "").replace("</color>", "")
+            nn = _avatarrank[id][vn].Desc.replace("<color style='color:#f29e38'>", "").replace("<color style='color:#f29e38;'>", "").replace("</color>", "")
+            if (oo != nn) {
+                out.push('<b>@' + _avatarrank[id][vn].Name + '# E' + (parseInt(it) + 1) + '</b><br>' + oo + '<br>@↓↓#<br>' + nn)
+            }
+        }
+        return out
+    }
+
+    function av_skill_desc(S) {
+        var recommendLV = 1
+        if (S.MaxLevel == 15) recommendLV = 10
+        if (S.MaxLevel == 9) recommendLV = 6
+        var out = param(S.Desc, S.Params ? S.Params[recommendLV - 1] : [])
+        var ind = out.indexOf("<br><br><color style='color:#f29e38;'><b>")
+        if (ind == -1) ind = out.length - 1
+        return out.substring(0, ind).replace("@", "").replace("#", "").replace("<color style='color:#f29e38;'>", "").replace("</color>", "")
+    }
+
+    function av_skill_stance(avd, S) {
+        if (S.Stance) {
+            var stance_0 = S.Stance[0]
+            var stance_1 = S.Stance[1]
+            var stance_2 = S.Stance[2]
+            if (!Number.isInteger(stance_0)) {
+                stance_0 = (stance_0 * 3).toFixed(0) + "/3"
+            }
+            if (!Number.isInteger(stance_1)) {
+                stance_1 = (stance_1 * 3).toFixed(0) + "/3"
+            }
+            if (!Number.isInteger(stance_2)) {
+                stance_2 = (stance_2 * 3).toFixed(0) + "/3"
+            }
+            var stanceshow = '-' + (stance_0 ? ('| ' + txt.Avatar_StanceBreak_Specific[0][lang3] + "<color style='color:#" + elemcolor[avd.Element] + "'><b>" + stance_0 + '</b></color> ') : '') + (stance_1 ? ('| ' + txt.Avatar_StanceBreak_Specific[1][lang3] + "<color style='color:#" + elemcolor[avd.Element] + "'><b>" + stance_1 + '</b></color> ') : '') + (stance_2 ? ('| ' + txt.Avatar_StanceBreak_Specific[2][lang3] + "<color style='color:#" + elemcolor[avd.Element] + "'><b>" + stance_2 + '</b></color> ') : '')
+        } else {
+            var stanceshow = ''
+        }
+        return stanceshow.replace("-| ", "")
+    }
+
+    function av_skilltree_addprop(addprops) {
+        var out = ""
+        for (const [p, x] of Object.entries(addprops)) {
+            if (p == 'SpeedDelta') {
+                var xshow = '+' + x.toFixed(1) + '<color style="margin-right:5px;"></color>'
+            } else {
+                var xshow = '+' + (x * 100).toFixed(1) + '%' + '<color style="margin-right:5px;"></color>'
+            }
+            out += `<img src='${imgpre}images/AddProp/${_propiconname[p]}' class='climg' style='margin-left:0;margin-right:-5px'> ${xshow}`
+        }
+        return out
+    }
+
+    function d_weapon(wpn_data, vo, vn) {
+        var o_s = _weaponskill[wpn_data._id][vo]
+        var n_s = _weaponskill[wpn_data._id][vn]
+        var o_d = "-"
+        var n_d = "-"
+        for (i in o_s.Desc) {
+            o_d += '<br>' + o_s.Desc[i]
+        }
+        for (i in n_s.Desc) {
+            n_d += '<br>' + n_s.Desc[i]
+        }
+        o_d = o_d.replace("-<br>", "")
+        n_d = n_d.replace("-<br>", "")
+        if (o_d != n_d) {
+            return ['@<b>' + n_s.Name + '</b>#<br>' + o_d + '<br>@↓↓#<br>' + n_d]
+        }
+        return []
+    }
+
     $('body').on('change', '.changelog select', function () {
         renderCL($('.changelog select').val())
+    })
+
+    $('body').on('click', '.zhankai', function () {
+        $(this).siblings('.a_section_content').toggle()
     })
 
     function renderUp() {
@@ -474,25 +723,40 @@ $(function () {
     }
 
     function renderHN() {
-        _changelog2.forEach(function (t) {
+        for (const [i, t] of Object.entries(_changelog2)) {
+            if (_search_avatar[i] != undefined) {
+                var tname = _avatar[_search_avatar[i]].Name
+                var tcolor = _avatar[_search_avatar[i]].Element
+                var ticon = _avatar[_search_avatar[i]].Path
+            } else if (_search_weapon[i] != undefined) {
+                var tname = _weapon[_search_weapon[i]].Name
+                var tcolor = ''
+                var ticon = _weapon[_search_weapon[i]].Path
+            } else if (_search_relic[i] != undefined) {
+                var tname = _relic[_search_relic[i]].Name
+                var tcolor = ''
+                var ticon = (parseInt(i) > 200) ? 'IconAvatarRelic' : 'IconRelicFoot'
+            } else {
+                continue
+            }
             $('.hn_data').render({
                 div: [
                     {
                         div: [
                             {
-                                img: imgpre + 'images/GCG_UI/Monster.png',
-                                class: 'head_left',
-                                when: t.Mon
+                                img: imgpre + `images/Paths/${ticon}.png`,
+                                class: 'head_left_',
                             },
                             {
-                                p: t.Name,
+                                p: tname + '<span>＋</span>',
                                 style: {
-                                    color: t.Color ? ('#' + elemcolor[t.Color]) : ''
+                                    color: tcolor ? ('#' + elemcolor[tcolor]) : '',
+                                    'margin-left': '10px'
                                 },
-                                class: t.Mon ? 'head_right hr_1' : ''
+                                class: 'head_right hr_0',
                             }
                         ],
-                        class: 'a_section_head head_withimg'
+                        class: 'a_section_head head_withimg zhankai'
                     },
                     {
                         div: {
@@ -500,18 +764,21 @@ $(function () {
                                 li: function (k) {
                                     return k.data.replaceAll("``", "<color style='color:#f29d38'>").replaceAll("`", "</color> ")
                                 },
-                                data: t.Notes,
+                                data: t,
                                 style: {
                                     'margin-top': '10px'
                                 }
                             },
                         },
-                        class: 'a_section_content'
+                        class: 'a_section_content',
+                        style: {
+                            display: 'none'
+                        }
                     },
                 ],
                 class: 'a_section'
             })
-        })
+        }
     }
 
     $('body').on('click', '.show_up', function () {
@@ -914,7 +1181,7 @@ $(function () {
                         txt.Avatar_Head.forEach(function (t, i) {
                             if (!i) return
                             $(k.container).render({
-                                schedule: t[lang],
+                                schedule: t[lang3],
                                 class: 'mon_head_option' + ((i != 1) ? '' : ' active'),
                                 a: {
                                     'data-id': i + 1,
@@ -958,6 +1225,8 @@ $(function () {
                 _avatarrank = {..._avatarrank, ..._avatarrank_}
                 _story = {..._story, ..._story_}
                 _voice = {..._voice, ..._voice_}
+                _notes = {..._notes, ..._notes_}
+                _adiff = {..._adiff, ..._adiff_}
             }
         }
     }
@@ -965,7 +1234,7 @@ $(function () {
     function renderAvatar(i) {
         clearInterval(check_interval)
         $('.lt').hide()
-        if ((i > 2 && i < 8) || (i == 9)) {
+        if (i > 2) {
             if (loaded.includes(this_avatar._id)) {
                 renderAvatarAfter(i)
             } else {
@@ -1012,7 +1281,7 @@ $(function () {
             cv = [{}, {}, {}, {}]
         }
         $('.mon_body').empty()
-        if (i == 2 || i == 9) {
+        if (i == 2 || i == 10) {
             $('.mon_body').render([
                 {
                     div: [
@@ -1185,7 +1454,7 @@ $(function () {
                         }
                     ],
                     class: 'a_section after_4',
-                    when: (i != 9)
+                    when: (i != 10)
                 },
             ])
             var fu = setInterval(function () {
@@ -1511,7 +1780,7 @@ $(function () {
                 },
             ])
         }
-        if (i == 3 || i == 9) {
+        if (i == 3 || i == 10) {
             var skill_id = (this_avatar._id > 8000) ? ((this_avatar._id % 2 == 1) ? this_avatar._id : this_avatar._id - 1) : this_avatar._id
             this_avatar.Skills.forEach(function (s, i) {
                 var S = _avatarskill[s][this_avatar_cur_ver]
@@ -1531,7 +1800,7 @@ $(function () {
                     if (!Number.isInteger(stance_2)) {
                         stance_2 = (stance_2 * 3).toFixed(0) + "/3"
                     }
-                    var stanceshow = `<img class='elem_' src='${imgpre}images/Element/${this_avatar.Element}.png'>-` + (stance_0 ? ('| ' + txt.Avatar_StanceBreak_Specific[0][lang] + "<color style='color:#" + elemcolor[this_avatar.Element] + "'><b>" + stance_0 + '</b></color> ') : '') + (stance_1 ? ('| ' + txt.Avatar_StanceBreak_Specific[1][lang] + "<color style='color:#" + elemcolor[this_avatar.Element] + "'><b>" + stance_1 + '</b></color> ') : '') + (stance_2 ? ('| ' + txt.Avatar_StanceBreak_Specific[2][lang] + "<color style='color:#" + elemcolor[this_avatar.Element] + "'><b>" + stance_2 + '</b></color> ') : '')
+                    var stanceshow = `<img class='elem_' src='${imgpre}images/Element/${this_avatar.Element}.png'>-` + (stance_0 ? ('| ' + txt.Avatar_StanceBreak_Specific[0][lang3] + "<color style='color:#" + elemcolor[this_avatar.Element] + "'><b>" + stance_0 + '</b></color> ') : '') + (stance_1 ? ('| ' + txt.Avatar_StanceBreak_Specific[1][lang3] + "<color style='color:#" + elemcolor[this_avatar.Element] + "'><b>" + stance_1 + '</b></color> ') : '') + (stance_2 ? ('| ' + txt.Avatar_StanceBreak_Specific[2][lang3] + "<color style='color:#" + elemcolor[this_avatar.Element] + "'><b>" + stance_2 + '</b></color> ') : '')
                 } else {
                     var stanceshow = ''
                 }
@@ -1701,7 +1970,7 @@ $(function () {
                 })
             })
         }
-        if (i == 4 || i == 3 || i == 9) {
+        if (i == 4 || i == 3 || i == 10) {
             var skill_id = (this_avatar._id > 8000) ? ((this_avatar._id % 2 == 1) ? this_avatar._id : this_avatar._id - 1) : this_avatar._id
             ST = _avatarskilltree[this_avatar._id][this_avatar_cur_ver]
             $('.mon_body').render([
@@ -1733,7 +2002,7 @@ $(function () {
                                     },
                                     {
                                         span: function (k) {
-                                            if (k.data == 'SpeedDelta') return ' +<b>' + ST.Add[k.data] + '</b> ' + _propname[k.data]
+                                            if (k.data == 'SpeedDelta') return ' +<b>' + ST.Add[k.data].toFixed + '</b> ' + _propname[k.data]
                                             return ' +<b>' + (ST.Add[k.data] * 100).toFixed(1) + '%</b> ' + _propname[k.data]
                                         },
                                     }
@@ -1855,7 +2124,7 @@ $(function () {
                 }
             ])
         }
-        if (i == 5 || i == 3 || i == 9) {
+        if (i == 5 || i == 3 || i == 10) {
             this_avatar.Ranks.forEach(function (s, i) {
                 var S = _avatarrank[s]
                 var skill_id = (this_avatar._id > 8000) ? ((this_avatar._id % 2 == 1) ? this_avatar._id : this_avatar._id - 1) : this_avatar._id
@@ -1923,7 +2192,7 @@ $(function () {
                 })
             })
         }
-        if (i == 6) {
+        if (i == 7) {
             $('.mon_body').render({
                 div: [
                     {
@@ -1946,7 +2215,7 @@ $(function () {
                 data: _story[this_avatar._id]
             })
         }
-        if (i == 7) {
+        if (i == 8) {
             $('.mon_body').render({
                 div: [
                     {
@@ -1969,12 +2238,73 @@ $(function () {
                 data: _voice[this_avatar._id]
             })
         }
-        if (i == 8) {
+        if (i == 6) {
+            var vn = this_avatar_cur_ver
+            var vo = ''
+            var vo_index = this_avatar.V.indexOf(vn) - 1
+            if (vo_index < 0) {
+                $('.mon_body').render({
+                    div: [
+                        {
+                            div: {
+                                p: txt.Avatar_Head[5][lang3]
+                            },
+                            class: 'a_section_head',
+                            style: {
+                                color: "#" + elemcolor[this_avatar.Element]
+                            }
+                        },
+                        {
+                            div: {
+                                p: ' ',
+                                style: {
+                                    'margin-top': '20px'
+                                }
+                            },
+                            class: 'a_section_content'
+                        }
+                    ],
+                    class: 'a_section',
+                })
+            } else {
+                vo = this_avatar.V[vo_index]
+                var shows_1 = _adiff[this_avatar._id] ? _adiff[this_avatar._id][vn] : []
+                if (!shows_1) shows_1 = []
+                $('.mon_body').render({
+                    div: [
+                        {
+                            div: {
+                                p: txt.Avatar_Head[5][lang3]
+                            },
+                            class: 'a_section_head',
+                            style: {
+                                color: "#" + elemcolor[this_avatar.Element]
+                            }
+                        },
+                        {
+                            div: {
+                                p: function (k) {
+                                    return k.data.replaceAll("#", "</color> ").replaceAll("@", "<color style='color:#f29d38'>").replaceAll("``", "<color style='color:#f29d38'><b>").replaceAll("`", "</b></color><br>").replaceAll("$", "#")
+                                },
+                                data: [`<b>${vo} @→# ${vn}<b>`].concat(shows_1, d_avatar(this_avatar, vo, vn)),
+                                style: {
+                                    'margin-top': '20px'
+                                }
+                            },
+                            class: 'a_section_content'
+                        }
+                    ],
+                    class: 'a_section',
+                })
+            }
+            
+        }
+        if (i == 9) {
             $('.mon_body').render({
                 div: [
                     {
                         div: {
-                            p: txt.Avatar_Head[7][lang]
+                            p: txt.Avatar_Head[8][lang3]
                         },
                         class: 'a_section_head',
                         style: {
@@ -1986,7 +2316,7 @@ $(function () {
                             p: function (u) {
                                 return u.data.replaceAll("``", "<color style='color:#f29d38'>").replaceAll("`", "</color> ")
                             },
-                            data: this_avatar.Data
+                            data: _notes[this_avatar._id] ? _notes[this_avatar._id] : _changelog2[this_avatar._id]
                         },
                         class: 'a_section_content'
                     }
@@ -1998,9 +2328,9 @@ $(function () {
     }
 
     $('body').on('dblclick', ".special", function () {
-        renderAvatar(9)
+        renderAvatar(10)
         $('.delll').hide()
-        $('container').scrollTop($('h3').height())
+        $('container').scrollTop(0)
     })
     $('body').on('dblclick', ".special_2", returnMain)
 
@@ -2405,7 +2735,7 @@ $(function () {
         var out = {}
         di.forEach(function (k) {
             if (k == "Pre" || k == "Live") {
-                out[(lang == "CH") ? '正式' : 'Live'] = k
+                out[txt.Live_Name[lang3]] = k
             } else {
                 out[k] = k
             }
@@ -2444,10 +2774,14 @@ $(function () {
 
     $('body').on('dblclick', '.title', function () {
         $('.area').hide()
+        $('.a_w_r').hide()
+        $('.rar').hide()
     })
 
     $('body').on('click', '.title', function () {
         $('.area').show()
+        $('.a_w_r').show()
+        $('.rar').show()
     })
 
     function show_cl() {

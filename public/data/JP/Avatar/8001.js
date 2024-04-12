@@ -490,18 +490,18 @@ var _avatarskilltree_ = {
                 "DefenceAddedRatio": 0.125
             },
             "Tree1": {
-                "Name": "Ready for Battle",
-                "Desc": "At the start of the battle, immediately regenerates <b><color style='color:#f29e38'>15.0</color></b> Energy.",
+                "Name": "力溜め",
+                "Desc": "戦闘開始時、EPを <b><color style='color:#f29e38'>15.0</color></b> 回復する。",
                 "Icon": "SkillIcon_8001_SkillTree1"
             },
             "Tree2": {
-                "Name": "Perseverance",
-                "Desc": "Each Talent stack increases the Trailblazer's DEF by <b><color style='color:#f29e38'>10.0%</color></b>.",
+                "Name": "堅靭",
+                "Desc": "天賦効果1層につき、開拓者の防御力+ <b><color style='color:#f29e38'>10.0%</color></b> 。",
                 "Icon": "SkillIcon_8001_SkillTree2"
             },
             "Tree3": {
-                "Name": "Fighting Will",
-                "Desc": "When using Skill or Ultimate \"Blowout: RIP Home Run,\" DMG dealt to the target enemy is increased by <b><color style='color:#f29e38'>25.0%</color></b>.",
+                "Name": "闘志",
+                "Desc": "戦闘スキルまたは必殺技「全勝・安息ホームラン」を発動した時、指定した敵に対して与ダメージ+ <b><color style='color:#f29e38'>25.0%</color></b> 。",
                 "Icon": "SkillIcon_8001_SkillTree3"
             }
         }
@@ -512,48 +512,48 @@ var _avatarrank_ = {
     "800101": {
         "Pre": {
             "Rank": 1,
-            "Name": "A Falling Star",
-            "Desc": "When enemies are defeated due to the Trailblazer's Ultimate, the Trailblazer regenerates <b><color style='color:#f29e38'>10.0</color></b> extra Energy. This effect can only be triggered once per attack.",
+            "Name": "万界に墜臨した星芒",
+            "Desc": "必殺技で敵を倒した時、さらに開拓者のEPを <b><color style='color:#f29e38'>10.0</color></b> 回復する。この効果は1回の攻撃で1回まで発動できる。",
             "Icon": "SkillIcon_8001_Rank1"
         }
     },
     "800102": {
         "Pre": {
             "Rank": 2,
-            "Name": "An Unwilling Host",
-            "Desc": "Attacking enemies with Physical Weakness restores the Trailblazer's HP equal to <b><color style='color:#f29e38'>5.0%</color></b> of the Trailblazer's ATK.",
+            "Name": "縁の下假合した人身",
+            "Desc": "攻撃を行った後、攻撃が命中した敵の弱点が物理の場合、開拓者の攻撃力 <b><color style='color:#f29e38'>5.0%</color></b> 分のHPを回復する。",
             "Icon": "SkillIcon_8001_Rank2"
         }
     },
     "800103": {
         "Pre": {
             "Rank": 3,
-            "Name": "A Leading Whisper",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Name": "前路を示す言霊",
+            "Desc": "戦闘スキルのLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。天賦のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。",
             "Icon": "SkillIcon_8001_BP"
         }
     },
     "800104": {
         "Pre": {
             "Rank": 4,
-            "Name": "A Destructing Glance",
-            "Desc": "When attacking an enemy with Weakness Break, CRIT Rate is increased by <b><color style='color:#f29e38'>25.0%</color></b>.",
+            "Name": "毀滅の瞬間を凝視する瞳",
+            "Desc": "弱点撃破状態の敵に攻撃が命中した時、会心率+ <b><color style='color:#f29e38'>25.0%</color></b> 。",
             "Icon": "SkillIcon_8001_Rank4"
         }
     },
     "800105": {
         "Pre": {
             "Rank": 5,
-            "Name": "A Surviving Hope",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Name": "災劫に燃える再生の希望",
+            "Desc": "必殺技のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。通常攻撃のLv.+1、最大Lv. <b><color style='color:#f29e38'>10</color></b> まで。",
             "Icon": "SkillIcon_8001_Ultra"
         }
     },
     "800106": {
         "Pre": {
             "Rank": 6,
-            "Name": "A Trailblazing Will",
-            "Desc": "The Trailblazer's Talent is also triggered when they defeat an enemy.<br><br>Hidden Stat: 1.0",
+            "Name": "拓宇行天の意志",
+            "Desc": "開拓者が敵を倒した時も、天賦が発動する。",
             "Icon": "SkillIcon_8001_Rank6"
         }
     }
@@ -819,4 +819,12 @@ var _voice_ = {
             "Voice": "まだ早いし、どこかへ行こうか？"
         }
     ]
+}
+
+var _notes_ = {
+    "8001": []
+}
+
+var _adiff_ = {
+    "8001": {}
 }

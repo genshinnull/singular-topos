@@ -7,9 +7,9 @@ var _weapondesc_ = {
 var _weaponskill_ = {
     "21042": {
         "Live": {
-            "Name": "Inheritance",
+            "Name": "伝承",
             "Desc": [
-                "Increases the wearer's Break Effect by <color style='color:#f29e38;'>28.0%</color> / <color style='color:#f29e38;'>35.0%</color> / <color style='color:#f29e38;'>42.0%</color> / <color style='color:#f29e38;'>49.0%</color> / <color style='color:#f29e38;'>56.0%</color> . When the wearer uses their Ultimate, increases CRIT Rate by <color style='color:#f29e38;'>15.0%</color> / <color style='color:#f29e38;'>18.75%</color> / <color style='color:#f29e38;'>22.5%</color> / <color style='color:#f29e38;'>26.25%</color> / <color style='color:#f29e38;'>30.0%</color> , lasting for <b>2.0</b> turn(s)."
+                "装備キャラの撃破特効+ <color style='color:#f29e38;'>28.0%</color> / <color style='color:#f29e38;'>35.0%</color> / <color style='color:#f29e38;'>42.0%</color> / <color style='color:#f29e38;'>49.0%</color> / <color style='color:#f29e38;'>56.0%</color> 。装備キャラが必殺技を発動する時、会心率+ <color style='color:#f29e38;'>15.0%</color> / <color style='color:#f29e38;'>18.75%</color> / <color style='color:#f29e38;'>22.5%</color> / <color style='color:#f29e38;'>26.25%</color> / <color style='color:#f29e38;'>30.0%</color> 、 <b>2.0</b> ターン継続。"
             ]
         }
     }

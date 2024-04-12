@@ -7,9 +7,9 @@ var _weapondesc_ = {
 var _weaponskill_ = {
     "21021": {
         "Live": {
-            "Name": "Enjoy With Rapture",
+            "Name": "편안함",
             "Desc": [
-                "At the start of the wearer's turn, regenerates <color style='color:#f29e38;'>8.0</color> / <color style='color:#f29e38;'>10.0</color> / <color style='color:#f29e38;'>12.0</color> / <color style='color:#f29e38;'>14.0</color> / <color style='color:#f29e38;'>16.0</color>  Energy for a randomly chosen ally (excluding the wearer) whose current Energy is lower than <b>50.0%</b>."
+                "장착한 캐릭터의 턴 시작 시 랜덤으로 현재 에너지 백분율이 <b>50.0%</b> 미만인 다른 아군의 에너지를  <color style='color:#f29e38;'>8.0</color> / <color style='color:#f29e38;'>10.0</color> / <color style='color:#f29e38;'>12.0</color> / <color style='color:#f29e38;'>14.0</color> / <color style='color:#f29e38;'>16.0</color> pt 회복한다"
             ]
         }
     }

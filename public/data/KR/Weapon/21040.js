@@ -7,9 +7,9 @@ var _weapondesc_ = {
 var _weaponskill_ = {
     "21040": {
         "Live": {
-            "Name": "Stratagem",
+            "Name": "공략",
             "Desc": [
-                "Increases the wearer's ATK by <color style='color:#f29e38;'>16.0%</color> / <color style='color:#f29e38;'>18.0%</color> / <color style='color:#f29e38;'>20.0%</color> / <color style='color:#f29e38;'>22.0%</color> / <color style='color:#f29e38;'>24.0%</color> . When the wearer uses an attack and at least 2 attacked enemies have the corresponding Weakness, the wearer's CRIT DMG increases by <color style='color:#f29e38;'>20.0%</color> / <color style='color:#f29e38;'>25.0%</color> / <color style='color:#f29e38;'>30.0%</color> / <color style='color:#f29e38;'>35.0%</color> / <color style='color:#f29e38;'>40.0%</color> , lasting for <b>2.0</b> turn(s)."
+                "장착한 캐릭터의 공격력이  <color style='color:#f29e38;'>16.0%</color> / <color style='color:#f29e38;'>18.0%</color> / <color style='color:#f29e38;'>20.0%</color> / <color style='color:#f29e38;'>22.0%</color> / <color style='color:#f29e38;'>24.0%</color>  증가한다. 장착한 캐릭터가 공격 발동 후 피격된 적 2기 이상이 대응하는 약점 속성을 보유하고 있으면 장착한 캐릭터의 치명타 피해가  <color style='color:#f29e38;'>20.0%</color> / <color style='color:#f29e38;'>25.0%</color> / <color style='color:#f29e38;'>30.0%</color> / <color style='color:#f29e38;'>35.0%</color> / <color style='color:#f29e38;'>40.0%</color>  증가한다, 지속 시간: <b>2.0</b>턴"
             ]
         }
     }

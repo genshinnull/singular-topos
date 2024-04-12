@@ -1058,7 +1058,7 @@ var _avatarskilltree_ = {
             },
             "Tree2": {
                 "Name": "Goblet's Dredges",
-                "Desc": "When an enemy target enters battle, there is a <b><color style='color:#f29e38'>65.0%</color></b> base chance for it to be inflicted with 1 stack of Arcana. Every time an enemy target receives DoT during a single attack by an ally, there is a <b><color style='color:#f29e38'>65.0%</color></b> base chance for the target to be inflicted with 1 stack of Arcana. The maximum number of stacks that can be inflicted during 1 single attack is <b><color style='color:#f29e38'>3.0</color></b>.",
+                "Desc": "When an enemy target enters battle, there is a <b><color style='color:#f29e38'>65.0%</color></b> base chance for it to be inflicted with 1 stack of Arcana.<br>Every time an enemy target receives DoT during a single attack by an ally, there is a <b><color style='color:#f29e38'>65.0%</color></b> base chance for the target to be inflicted with 1 stack of Arcana. The maximum number of stacks that can be inflicted during 1 single attack is <b><color style='color:#f29e38'>3.0</color></b>.",
                 "Icon": "SkillIcon_1307_SkillTree2"
             },
             "Tree3": {
@@ -1123,7 +1123,7 @@ var _avatarrank_ = {
         "Live": {
             "Rank": 4,
             "Name": "In Tears We Gift",
-            "Desc": "While in the Epiphany state, enemy targets have their Effect RES reduced by <b><color style='color:#f29e38'>10.0%</color></b>. And at the start of their turn or when they get defeated, Black Swan regenerates <b><color style='color:#f29e38'>8.0</color></b> Energy. This Energy Regeneration effect can only trigger up to 1 time while Epiphany lasts. And the trigger count resets when Epiphany is applied again.",
+            "Desc": "While in the Epiphany state, enemy targets have their Effect RES reduced by <b><color style='color:#f29e38'>10.0%</color></b> and Black Swan regenerates <b><color style='color:#f29e38'>8.0</color></b> Energy at the start of these targets' turns or when they are defeated. This Energy Regeneration effect can only trigger up to 1 time while Epiphany lasts. The trigger count is reset when Epiphany is applied again.",
             "Icon": "SkillIcon_1307_Rank4"
         }
     },
@@ -1385,4 +1385,12 @@ var _voice_ = {
             "Voice": "This place holds such fond memories... Care to reminisce?"
         }
     ]
+}
+
+var _notes_ = {
+    "1307": []
+}
+
+var _adiff_ = {
+    "1307": {}
 }

@@ -7,9 +7,9 @@ var _weapondesc_ = {
 var _weaponskill_ = {
     "23012": {
         "Live": {
-            "Name": "Sweet Dreams",
+            "Name": "좋은 꿈",
             "Desc": [
-                "Increases the wearer's CRIT DMG by <color style='color:#f29e38;'>30.0%</color> / <color style='color:#f29e38;'>35.0%</color> / <color style='color:#f29e38;'>40.0%</color> / <color style='color:#f29e38;'>45.0%</color> / <color style='color:#f29e38;'>50.0%</color> . When the wearer's Basic ATK or Skill does not result in a CRIT Hit, increases their CRIT Rate by <color style='color:#f29e38;'>36.0%</color> / <color style='color:#f29e38;'>42.0%</color> / <color style='color:#f29e38;'>48.0%</color> / <color style='color:#f29e38;'>54.0%</color> / <color style='color:#f29e38;'>60.0%</color>  for <b>1.0</b> turn(s). This effect can only trigger once every <b>3.0</b> turn(s)."
+                "장착한 캐릭터의 치명타 피해가  <color style='color:#f29e38;'>30.0%</color> / <color style='color:#f29e38;'>35.0%</color> / <color style='color:#f29e38;'>40.0%</color> / <color style='color:#f29e38;'>45.0%</color> / <color style='color:#f29e38;'>50.0%</color>  증가한다. 장착한 캐릭터의 일반 공격 혹은 전투 스킬 피해가 치명타를 발동하지 않으면 자신의 치명타 확률이  <color style='color:#f29e38;'>36.0%</color> / <color style='color:#f29e38;'>42.0%</color> / <color style='color:#f29e38;'>48.0%</color> / <color style='color:#f29e38;'>54.0%</color> / <color style='color:#f29e38;'>60.0%</color>  증가한다. 지속 시간: <b>1.0</b>턴. 해당 효과는 <b>3.0</b>턴마다 1회만 발동할 수 있다"
             ]
         }
     }

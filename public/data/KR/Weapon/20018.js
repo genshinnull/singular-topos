@@ -7,9 +7,9 @@ var _weapondesc_ = {
 var _weaponskill_ = {
     "20018": {
         "Live": {
-            "Name": "Mechanism",
+            "Name": "장치",
             "Desc": [
-                "After using Skill, the wearer's next Basic ATK deals Additional DMG equal to <color style='color:#f29e38;'>60.0%</color> / <color style='color:#f29e38;'>75.0%</color> / <color style='color:#f29e38;'>90.0%</color> / <color style='color:#f29e38;'>105.0%</color> / <color style='color:#f29e38;'>120.0%</color>  of ATK to the target enemy."
+                "전투 스킬 발동 후, 장착한 캐릭터의 다음 일반 공격 1회는 적에게 자신 공격력  <color style='color:#f29e38;'>60.0%</color> / <color style='color:#f29e38;'>75.0%</color> / <color style='color:#f29e38;'>90.0%</color> / <color style='color:#f29e38;'>105.0%</color> / <color style='color:#f29e38;'>120.0%</color> 만큼의 추가 피해를 가한다"
             ]
         }
     }

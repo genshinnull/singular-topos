@@ -7,9 +7,9 @@ var _weapondesc_ = {
 var _weaponskill_ = {
     "20018": {
         "Live": {
-            "Name": "Mechanism",
+            "Name": "機関",
             "Desc": [
-                "After using Skill, the wearer's next Basic ATK deals Additional DMG equal to <color style='color:#f29e38;'>60.0%</color> / <color style='color:#f29e38;'>75.0%</color> / <color style='color:#f29e38;'>90.0%</color> / <color style='color:#f29e38;'>105.0%</color> / <color style='color:#f29e38;'>120.0%</color>  of ATK to the target enemy."
+                "戦闘スキルを発動した後、装備キャラの次の通常攻撃が、敵に自身の攻撃力 <color style='color:#f29e38;'>60.0%</color> / <color style='color:#f29e38;'>75.0%</color> / <color style='color:#f29e38;'>90.0%</color> / <color style='color:#f29e38;'>105.0%</color> / <color style='color:#f29e38;'>120.0%</color> 分の付加ダメージを与える。"
             ]
         }
     }

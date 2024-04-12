@@ -420,18 +420,18 @@ var _avatarskilltree_ = {
                 "StatusResistanceBase": 0.1
             },
             "Tree1": {
-                "Name": "Purify",
-                "Desc": "Skill removes 1 debuff from an ally.",
+                "Name": "순결",
+                "Desc": "전투 스킬 발동 시 지정된 단일 아군의 디버프 효과를 1개 해제한다",
                 "Icon": "SkillIcon_1001_SkillTree1"
             },
             "Tree2": {
-                "Name": "Reinforce",
-                "Desc": "The duration of the Shield generated from Skill is extended for <b><color style='color:#f29e38'>1.0</color></b> turn(s).",
+                "Name": "가호",
+                "Desc": "전투 스킬이 제공하는 실드의 지속 시간이 <b><color style='color:#f29e38'>1.0</color></b>턴 증가한다",
                 "Icon": "SkillIcon_1001_SkillTree2"
             },
             "Tree3": {
-                "Name": "Ice Spell",
-                "Desc": "Increases Ultimate's base chance to Freeze enemies by <b><color style='color:#f29e38'>15.0%</color></b>.",
+                "Name": "얼음 저주",
+                "Desc": "필살기 발동 시 적을 빙결하는 기본 확률이 <b><color style='color:#f29e38'>15.0%</color></b> 증가한다",
                 "Icon": "SkillIcon_1001_SkillTree3"
             }
         }
@@ -442,48 +442,48 @@ var _avatarrank_ = {
     "100101": {
         "Pre": {
             "Rank": 1,
-            "Name": "Memory of You",
-            "Desc": "Every time March 7th's Ultimate Freezes a target, she regenerates <b><color style='color:#f29e38'>6.0</color></b> Energy.",
+            "Name": "기억 속 그대",
+            "Desc": "필살기로 목표를 1기 빙결할 때마다 Mar. 7th가 에너지를 <b><color style='color:#f29e38'>6.0</color></b>pt 회복한다",
             "Icon": "SkillIcon_1001_Rank1"
         }
     },
     "100102": {
         "Pre": {
             "Rank": 2,
-            "Name": "Memory of It",
-            "Desc": "Upon entering battle, grants a Shield equal to <b><color style='color:#f29e38'>24.0%</color></b> of March 7th's DEF plus <b><color style='color:#f29e38'>320.0</color></b> to the ally with the lowest HP percentage, lasting for <b><color style='color:#f29e38'>3.0</color></b> turn(s).",
+            "Name": "기억 속 그것",
+            "Desc": "전투 진입 시 현재 HP 백분율이 가장 낮은 아군에게 Mar. 7th 방어력 <b><color style='color:#f29e38'>24.0%</color></b>+<b><color style='color:#f29e38'>320.0</color></b>만큼의 실드를 제공한다. 지속 시간: <b><color style='color:#f29e38'>3.0</color></b>턴",
             "Icon": "SkillIcon_1001_Rank2"
         }
     },
     "100103": {
         "Pre": {
             "Rank": 3,
-            "Name": "Memory of Everything",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Name": "기억 속 모든 것",
+            "Desc": "필살기 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 일반 공격 레벨+1, 최대 Lv.<b><color style='color:#f29e38'>10</color></b>",
             "Icon": "SkillIcon_1001_Ultra"
         }
     },
     "100104": {
         "Pre": {
             "Rank": 4,
-            "Name": "Never Forfeit Again",
-            "Desc": "The Talent's Counter effect can be triggered 1 more time in each turn. The DMG dealt by Counter increases by an amount that is equal to <b><color style='color:#f29e38'>30.0%</color></b> of March 7th's DEF.",
+            "Name": "더 이상 잃기 싫어",
+            "Desc": "턴마다 발동할 수 있는 특성의 반격 효과 횟수가 1회 증가한다. 반격으로 가하는 피해량이 증가하고, 증가 수치는 Mar. 7th 방어력의 <b><color style='color:#f29e38'>30.0%</color></b>이다",
             "Icon": "SkillIcon_1001_Rank4"
         }
     },
     "100105": {
         "Pre": {
             "Rank": 5,
-            "Name": "Never Forget Again",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Name": "더 이상 잊기 싫어",
+            "Desc": "전투 스킬 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 특성 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>",
             "Icon": "SkillIcon_1001_BP"
         }
     },
     "100106": {
         "Pre": {
             "Rank": 6,
-            "Name": "Just Like This, Always...",
-            "Desc": "Allies under the protection of the Shield granted by the Skill restore HP equal to <b><color style='color:#f29e38'>4.0%</color></b> of their Max HP plus <b><color style='color:#f29e38'>106.0</color></b> at the beginning of each turn.",
+            "Name": "그냥 이대로 계속…",
+            "Desc": "전투 스킬이 제공하는 실드의 가호 아래 아군은 턴이 시작될 때마다 각자의 HP 최대치 <b><color style='color:#f29e38'>4.0%</color></b>+<b><color style='color:#f29e38'>106.0</color></b>만큼의 HP를 회복한다",
             "Icon": "SkillIcon_1001_Rank6"
         }
     }
@@ -721,4 +721,12 @@ var _voice_ = {
             "Voice": "같이 사진 찍으러 갈래?"
         }
     ]
+}
+
+var _notes_ = {
+    "1001": []
+}
+
+var _adiff_ = {
+    "1001": {}
 }

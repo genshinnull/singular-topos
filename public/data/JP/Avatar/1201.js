@@ -384,18 +384,18 @@ var _avatarskilltree_ = {
                 "DefenceAddedRatio": 0.125
             },
             "Tree1": {
-                "Name": "Tile Battle",
-                "Desc": "Restores 1 Skill Point when using the Skill. This effect can only be triggered 1 time per battle.",
+                "Name": "争番",
+                "Desc": "戦闘スキルを発動した時、SPを1回復する。この効果は一度の戦闘で1回まで発動できる。",
                 "Icon": "SkillIcon_1201_SkillTree1"
             },
             "Tree2": {
-                "Name": "Bide Time",
-                "Desc": "Using the Skill increases DMG Boost effect of attacks by an extra <b><color style='color:#f29e38'>10.0%</color></b>.",
+                "Name": "聴牌",
+                "Desc": "戦闘スキルによる、自身の与ダメージアップ効果がさらに <b><color style='color:#f29e38'>10.0%</color></b> アップする。",
                 "Icon": "SkillIcon_1201_SkillTree2"
             },
             "Tree3": {
-                "Name": "Winning Hand",
-                "Desc": "Qingque's SPD increases by <b><color style='color:#f29e38'>10.0%</color></b> for 1 turn after using the Enhanced Basic ATK.",
+                "Name": "チャンカン",
+                "Desc": "強化通常攻撃を行った後、青雀の速度+ <b><color style='color:#f29e38'>10.0%</color></b> 、1ターン継続。",
                 "Icon": "SkillIcon_1201_SkillTree3"
             }
         }
@@ -406,48 +406,48 @@ var _avatarrank_ = {
     "120101": {
         "Pre": {
             "Rank": 1,
-            "Name": "Rise Through the Tiles",
-            "Desc": "Ultimate deals <b><color style='color:#f29e38'>10.0%</color></b> more DMG.",
+            "Name": "幺魚と戯れる孤兵",
+            "Desc": "必殺技の与ダメージ+ <b><color style='color:#f29e38'>10.0%</color></b> 。",
             "Icon": "SkillIcon_1201_Rank1"
         }
     },
     "120102": {
         "Pre": {
             "Rank": 2,
-            "Name": "Sleep on the Tiles",
-            "Desc": "Every time Draw Tile is triggered, Qingque immediately regenerates <b><color style='color:#f29e38'>1.0</color></b> Energy.",
+            "Name": "碁盤は枕、快眠の助け",
+            "Desc": "青雀は牌を取るたびにEPを <b><color style='color:#f29e38'>1.0</color></b> 回復する。",
             "Icon": "SkillIcon_1201_Rank2"
         }
     },
     "120103": {
         "Pre": {
             "Rank": 3,
-            "Name": "Read Between the Tiles",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Name": "無我夢中に門前清",
+            "Desc": "必殺技のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。天賦のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。",
             "Icon": "SkillIcon_1201_Ultra"
         }
     },
     "120104": {
         "Pre": {
             "Rank": 4,
-            "Name": "Right on the Tiles",
-            "Desc": "After this character's Skill is used, there is a <b><color style='color:#f29e38'>24.0%</color></b> fixed chance to gain Autarky, which lasts until the end of the current turn. <br>With Autarky, using Basic ATK or Enhanced Basic ATK immediately launches 1 follow-up attack on the same target, dealing Quantum DMG equal to <b><color style='color:#f29e38'>100%</color></b> of the previous Basic ATK (or Enhanced Basic ATK)'s DMG.",
+            "Name": "地獄待ちも穏やかに",
+            "Desc": "戦闘スキルを発動した後、 <b><color style='color:#f29e38'>24.0%</color></b> の固定確率で「門前ツモ」状態に入る、このターンが終了するまで継続。<br>「門前ツモ」状態では、通常攻撃または強化通常攻撃を行った後に追加攻撃を1回行い、敵にその通常攻撃または強化通常攻撃のダメージ <b><color style='color:#f29e38'>100%</color></b> 分の量子属性ダメージを与える。",
             "Icon": "SkillIcon_1201_Rank4"
         }
     },
     "120105": {
         "Pre": {
             "Rank": 5,
-            "Name": "Gambit for the Tiles",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Name": "世渡りは豪運任せ",
+            "Desc": "戦闘スキルのLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。通常攻撃のLv.+1、最大Lv. <b><color style='color:#f29e38'>10</color></b> まで。",
             "Icon": "SkillIcon_1201_BP"
         }
     },
     "120106": {
         "Pre": {
             "Rank": 6,
-            "Name": "Prevail Beyond the Tiles",
-            "Desc": "Recovers 1 Skill Point after using Enhanced Basic ATK.",
+            "Name": "悠長に構えて流れを待つ",
+            "Desc": "強化通常攻撃を行った後、SPを1回復する。",
             "Icon": "SkillIcon_1201_Rank6"
         }
     }
@@ -721,4 +721,12 @@ var _voice_ = {
             "Voice": "仕事のことを考えると、うっ、頭が……"
         }
     ]
+}
+
+var _notes_ = {
+    "1201": []
+}
+
+var _adiff_ = {
+    "1201": {}
 }

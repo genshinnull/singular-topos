@@ -7,9 +7,9 @@ var _weapondesc_ = {
 var _weaponskill_ = {
     "23021": {
         "Live": {
-            "Name": "Capriciousness",
+            "Name": "気まぐれ",
             "Desc": [
-                "Increases the wearer's CRIT DMG by <color style='color:#f29e38;'>32.0%</color> / <color style='color:#f29e38;'>39.0%</color> / <color style='color:#f29e38;'>46.0%</color> / <color style='color:#f29e38;'>53.0%</color> / <color style='color:#f29e38;'>60.0%</color> . At the start of the battle, the wearer gains Mask, lasting for <b>3.0</b> turn(s). While the wearer has Mask, the wearer's allies have their CRIT Rate increased by <color style='color:#f29e38;'>10.0%</color> / <color style='color:#f29e38;'>11.0%</color> / <color style='color:#f29e38;'>12.0%</color> / <color style='color:#f29e38;'>13.0%</color> / <color style='color:#f29e38;'>14.0%</color>  and their CRIT DMG increased by <color style='color:#f29e38;'>28.0%</color> / <color style='color:#f29e38;'>35.0%</color> / <color style='color:#f29e38;'>42.0%</color> / <color style='color:#f29e38;'>49.0%</color> / <color style='color:#f29e38;'>56.0%</color> . For every 1 Skill Point the wearer recovers (including Skill Points that exceed the limit), they gain 1 stack of Radiant Flame. And when the wearer has <b>4.0</b> stacks of Radiant Flame, all the stacks are removed, and they gain Mask, lasting for <b>4.0</b> turn(s)."
+                "装備キャラの会心ダメージ+ <color style='color:#f29e38;'>32.0%</color> / <color style='color:#f29e38;'>39.0%</color> / <color style='color:#f29e38;'>46.0%</color> / <color style='color:#f29e38;'>53.0%</color> / <color style='color:#f29e38;'>60.0%</color> 。戦闘開始時、装備キャラは「仮面」を獲得する、 <b>3.0</b> ターン継続。装備キャラに「仮面」がある時、装備キャラ以外の味方の会心率+ <color style='color:#f29e38;'>10.0%</color> / <color style='color:#f29e38;'>11.0%</color> / <color style='color:#f29e38;'>12.0%</color> / <color style='color:#f29e38;'>13.0%</color> / <color style='color:#f29e38;'>14.0%</color> 、会心ダメージ+ <color style='color:#f29e38;'>28.0%</color> / <color style='color:#f29e38;'>35.0%</color> / <color style='color:#f29e38;'>42.0%</color> / <color style='color:#f29e38;'>49.0%</color> / <color style='color:#f29e38;'>56.0%</color> 。装備キャラがSPを1回復するたびに、「虹色の炎」を1層獲得する（SPを回復する際、上限を超えた分もカウントされる）。「虹色の炎」が <b>4.0</b> 層に達した後、すべての「虹色の炎」を解除し、「仮面」を獲得する、 <b>4.0</b> ターン継続。"
             ]
         }
     }

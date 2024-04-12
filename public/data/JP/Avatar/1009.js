@@ -343,18 +343,18 @@ var _avatarskilltree_ = {
                 "CriticalChanceBase": 0.067
             },
             "Tree1": {
-                "Name": "Sparks",
-                "Desc": "Asta's Basic ATK has a <b><color style='color:#f29e38'>80.0%</color></b> base chance to Burn an enemy target for <b><color style='color:#f29e38'>3.0</color></b> turn(s).<br>Burned enemies take Fire DoT equal to <b><color style='color:#f29e38'>50.0%</color></b> of DMG dealt by Asta's Basic ATK at the start of each turn.",
+                "Name": "火花",
+                "Desc": "通常攻撃を行った時、 <b><color style='color:#f29e38'>80.0%</color></b> の基礎確率で敵を燃焼状態にする、 <b><color style='color:#f29e38'>3.0</color></b> ターン継続。<br>燃焼状態の敵はターンが回ってくるたびに、アスターの通常攻撃ダメージ <b><color style='color:#f29e38'>50.0%</color></b> 分の炎属性持続ダメージを受ける。",
                 "Icon": "SkillIcon_1009_SkillTree1"
             },
             "Tree2": {
-                "Name": "Ignite",
-                "Desc": "When Asta is on the field, all allies' Fire DMG increases by <b><color style='color:#f29e38'>18.0%</color></b>.",
+                "Name": "点火",
+                "Desc": "アスターがフィールド上にいる時、味方全体の炎属性ダメージ+ <b><color style='color:#f29e38'>18.0%</color></b> 。",
                 "Icon": "SkillIcon_1009_SkillTree2"
             },
             "Tree3": {
-                "Name": "Constellation",
-                "Desc": "Asta's DEF increases by <b><color style='color:#f29e38'>6.0%</color></b> for every current Charging stack she possesses.",
+                "Name": "星座",
+                "Desc": "アスターが持つ蓄エネ1層につき、自身の防御力+ <b><color style='color:#f29e38'>6.0%</color></b> 。",
                 "Icon": "SkillIcon_1009_SkillTree3"
             }
         }
@@ -365,48 +365,48 @@ var _avatarrank_ = {
     "100901": {
         "Pre": {
             "Rank": 1,
-            "Name": "Star Sings Sans Verses or Vocals",
-            "Desc": "When using Skill, deals DMG for 1 extra time to a random enemy.",
+            "Name": "星に無言の歌あり",
+            "Desc": "戦闘スキルを発動した時、さらにランダムな敵単体にダメージを1回与える。",
             "Icon": "SkillIcon_1009_Rank1"
         }
     },
     "100902": {
         "Pre": {
             "Rank": 2,
-            "Name": "Moon Speaks in Wax and Wane",
-            "Desc": "After using her Ultimate, Asta's Charging stacks will not be reduced in the next turn.<br><br>Hidden Stat: 1.0",
+            "Name": "月は盈虚の意を現す",
+            "Desc": "必殺技を発動した時、アスターの次のターンの蓄エネ層数が減少しなくなる。",
             "Icon": "SkillIcon_1009_Rank2"
         }
     },
     "100903": {
         "Pre": {
             "Rank": 3,
-            "Name": "Meteor Showers for Wish and Want",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Name": "黄道隕石の変",
+            "Desc": "戦闘スキルのLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。天賦のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。",
             "Icon": "SkillIcon_1009_BP"
         }
     },
     "100904": {
         "Pre": {
             "Rank": 4,
-            "Name": "Aurora Basks in Beauty and Bliss",
-            "Desc": "Asta's Energy Regeneration Rate increases by <b><color style='color:#f29e38'>15.0%</color></b> when she has <b><color style='color:#f29e38'>2.0</color></b> or more Charging stacks.",
+            "Name": "極光が顕現する時",
+            "Desc": "天賦の蓄エネが <b><color style='color:#f29e38'>2.0</color></b> 層以上の時、アスターのEP回復効率+ <b><color style='color:#f29e38'>15.0%</color></b> 。",
             "Icon": "SkillIcon_1009_Rank4"
         }
     },
     "100905": {
         "Pre": {
             "Rank": 5,
-            "Name": "Nebula Secludes in Runes and Riddles",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Name": "深空座す天体の謎",
+            "Desc": "必殺技のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。通常攻撃のLv.+1、最大Lv. <b><color style='color:#f29e38'>10</color></b> まで。",
             "Icon": "SkillIcon_1009_Ultra"
         }
     },
     "100906": {
         "Pre": {
             "Rank": 6,
-            "Name": "Cosmos Dreams in Calm and Comfort",
-            "Desc": "Charging stack(s) lost in each turn is reduced by <b><color style='color:#f29e38'>1.0</color></b>.",
+            "Name": "銀河の下に眠る",
+            "Desc": "ターンが回ってくるたびに天賦の蓄エネ層数減少値- <b><color style='color:#f29e38'>1.0</color></b> 。",
             "Icon": "SkillIcon_1009_Rank6"
         }
     }
@@ -632,4 +632,12 @@ var _voice_ = {
             "Voice": "ここでも星が見えるのかな？"
         }
     ]
+}
+
+var _notes_ = {
+    "1009": []
+}
+
+var _adiff_ = {
+    "1009": {}
 }

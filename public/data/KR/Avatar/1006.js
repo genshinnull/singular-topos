@@ -493,18 +493,18 @@ var _avatarskilltree_ = {
                 "QuantumAddedRatio": 0.08
             },
             "Tree1": {
-                "Name": "Generate",
-                "Desc": "Bug's duration is extended for <b><color style='color:#f29e38'>1.0</color></b> turn(s). Every time an enemy is inflicted with Weakness Break, Silver Wolf has a <b><color style='color:#f29e38'>65.0%</color></b> base chance of implanting a random Bug in the enemy.",
+                "Name": "생성",
+                "Desc": "[결함]의 지속 시간이 <b><color style='color:#f29e38'>1.0</color></b>턴 증가하며 적의 약점이 격파될 때마다 은랑은 <b><color style='color:#f29e38'>65.0%</color></b>의 기본 확률로 임의의 [결함]을 1개 이식한다",
                 "Icon": "SkillIcon_1006_SkillTree1"
             },
             "Tree2": {
-                "Name": "Inject",
-                "Desc": "The duration of the Weakness implanted by Silver Wolf's Skill increases by <b><color style='color:#f29e38'>1.0</color></b> turn(s).",
+                "Name": "주입",
+                "Desc": "전투 스킬 발동 시 적에게 부여하는 약점의 지속 시간이 <b><color style='color:#f29e38'>1.0</color></b>턴 증가한다",
                 "Icon": "SkillIcon_1006_SkillTree2"
             },
             "Tree3": {
-                "Name": "Side Note",
-                "Desc": "If there are <b><color style='color:#f29e38'>3.0</color></b> or more debuff(s) affecting the enemy when the Skill is used, then the Skill decreases the enemy's All-Type RES by an additional <b><color style='color:#f29e38'>3.0%</color></b>.",
+                "Name": "주석",
+                "Desc": "전투 스킬 발동 시 적의 디버프 효과 수량이 <b><color style='color:#f29e38'>3.0</color></b>개 이상일 경우, 전투 스킬로 인한 목표의 모든 속성 저항 감소 효과가 추가로 <b><color style='color:#f29e38'>3.0%</color></b> 감소한다",
                 "Icon": "SkillIcon_1006_SkillTree3"
             }
         }
@@ -515,48 +515,48 @@ var _avatarrank_ = {
     "100601": {
         "Pre": {
             "Rank": 1,
-            "Name": "Social Engineering",
-            "Desc": "After using her Ultimate to attack enemies, Silver Wolf regenerates <b><color style='color:#f29e38'>7.0</color></b> Energy for every debuff that the target enemy currently has. This effect can be triggered up to <b><color style='color:#f29e38'>5.0</color></b> time(s) in each use of her Ultimate.",
+            "Name": "소셜 엔지니어링",
+            "Desc": "필살기를 발동해 적을 공격 시 목표가 보유한 디버프 1개당 은랑 자신의 에너지를 <b><color style='color:#f29e38'>7.0</color></b>pt 회복한다. 해당 효과는 필살기 공격마다 최대 <b><color style='color:#f29e38'>5.0</color></b>회 적용된다",
             "Icon": "SkillIcon_1006_Rank1"
         }
     },
     "100602": {
         "Pre": {
             "Rank": 2,
-            "Name": "Zombie Network",
-            "Desc": "When an enemy enters battle, reduces their Effect RES by <b><color style='color:#f29e38'>20.0%</color></b>.",
+            "Name": "좀비 네트워크",
+            "Desc": "적이 전투 진입 시 효과 저항이 <b><color style='color:#f29e38'>20.0%</color></b> 감소한다",
             "Icon": "SkillIcon_1006_Rank2"
         }
     },
     "100603": {
         "Pre": {
             "Rank": 3,
-            "Name": "Payload",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Name": "페이로드",
+            "Desc": "전투 스킬 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 특성 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>",
             "Icon": "SkillIcon_1006_BP"
         }
     },
     "100604": {
         "Pre": {
             "Rank": 4,
-            "Name": "Bounce Attack",
-            "Desc": "After using her Ultimate to attack enemies, deals Additional Quantum DMG equal to <b><color style='color:#f29e38'>20.0%</color></b> of Silver Wolf's ATK for every debuff currently on the enemy target. This effect can be triggered for a maximum of <b><color style='color:#f29e38'>5.0</color></b> time(s) during each use of her Ultimate.",
+            "Name": "바운스 공격",
+            "Desc": "필살기를 발동해 적을 공격 시 목표가 보유한 디버프 1개당 은랑 공격력의 <b><color style='color:#f29e38'>20.0%</color></b>만큼 양자 속성 추가 피해를 준다. 해당 효과는 필살기 공격마다 최대 <b><color style='color:#f29e38'>5.0</color></b>회 발동된다",
             "Icon": "SkillIcon_1006_Rank4"
         }
     },
     "100605": {
         "Pre": {
             "Rank": 5,
-            "Name": "Brute Force Attack",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Name": "무차별 대입 공격",
+            "Desc": "필살기 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 일반 공격 레벨+1, 최대 Lv.<b><color style='color:#f29e38'>10</color></b>",
             "Icon": "SkillIcon_1006_Ultra"
         }
     },
     "100606": {
         "Pre": {
             "Rank": 6,
-            "Name": "Overlay Network",
-            "Desc": "For every debuff the target enemy has, the DMG dealt by Silver Wolf increases by <b><color style='color:#f29e38'>20.0%</color></b>, up to a limit of <b><color style='color:#f29e38'>100.0%</color></b>.",
+            "Name": "오버레이 네트워크",
+            "Desc": "적이 보유한 디버프 1개당 은랑이 해당 목표에 가하는 피해가 <b><color style='color:#f29e38'>20.0%</color></b> 증가하며, 최대 <b><color style='color:#f29e38'>100.0%</color></b> 증가한다",
             "Icon": "SkillIcon_1006_Rank6"
         }
     }
@@ -758,4 +758,12 @@ var _voice_ = {
             "Voice": "이제 꺼야 해…. 어! 아냐, 착각했어"
         }
     ]
+}
+
+var _notes_ = {
+    "1006": []
+}
+
+var _adiff_ = {
+    "1006": {}
 }

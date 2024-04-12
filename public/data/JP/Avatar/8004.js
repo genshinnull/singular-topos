@@ -446,18 +446,18 @@ var _avatarskilltree_ = {
                 "HPAddedRatio": 0.1
             },
             "Tree1": {
-                "Name": "The Strong Defend the Weak",
-                "Desc": "After using the Skill, the DMG taken by all allies reduces by <b><color style='color:#f29e38'>15.0%</color></b> for <b><color style='color:#f29e38'>1.0</color></b> turn(s).<br><br>Hidden Stat: 10.0",
+                "Name": "弱きを助け",
+                "Desc": "戦闘スキルを発動した後、味方全体の被ダメージ- <b><color style='color:#f29e38'>15.0%</color></b> 、 <b><color style='color:#f29e38'>1.0</color></b> ターン継続。",
                 "Icon": "SkillIcon_8003_SkillTree1"
             },
             "Tree2": {
-                "Name": "Unwavering Gallantry",
-                "Desc": "Using Enhanced Basic ATK restores the Trailblazer's HP by <b><color style='color:#f29e38'>5.0%</color></b> of their Max HP.",
+                "Name": "死の前に生を",
+                "Desc": "開拓者が強化通常攻撃を行った後、HPを最大HP <b><color style='color:#f29e38'>5.0%</color></b> 分回復する。",
                 "Icon": "SkillIcon_8003_SkillTree2"
             },
             "Tree3": {
-                "Name": "Action Beats Overthinking",
-                "Desc": "When the Trailblazer is protected by a Shield at the beginning of the turn, increases their ATK by <b><color style='color:#f29e38'>15.0%</color></b> and regenerates <b><color style='color:#f29e38'>5.0</color></b> Energy until the action is over.",
+                "Name": "考えるより行動",
+                "Desc": "ターンが回ってきた時、開拓者がバリアを持つ場合、攻撃力+ <b><color style='color:#f29e38'>15.0%</color></b> 、EPを <b><color style='color:#f29e38'>5.0</color></b> 回復する、効果は行動終了まで継続。",
                 "Icon": "SkillIcon_8003_SkillTree3"
             }
         }
@@ -468,48 +468,48 @@ var _avatarrank_ = {
     "800401": {
         "Pre": {
             "Rank": 1,
-            "Name": "Earth-Shaking Resonance",
-            "Desc": "When the Trailblazer uses their Basic ATK, additionally deals Fire DMG equal to <b><color style='color:#f29e38'>25.0%</color></b> of the Trailblazer's DEF. When the Trailblazer uses their enhanced Basic ATK, additionally deals Fire DMG equal to <b><color style='color:#f29e38'>50.0%</color></b> of the Trailblazer's DEF.",
+            "Name": "大地芯髄の鳴動",
+            "Desc": "通常攻撃を行った時、さらに開拓者の防御力 <b><color style='color:#f29e38'>25.0%</color></b> 分の炎属性ダメージを与える。強化通常攻撃を行った時、さらに開拓者の防御力 <b><color style='color:#f29e38'>50.0%</color></b> 分の炎属性ダメージを与える。",
             "Icon": "SkillIcon_8003_Rank1"
         }
     },
     "800402": {
         "Pre": {
             "Rank": 2,
-            "Name": "Time-Defying Tenacity",
-            "Desc": "The Shield applied to all allies from the Trailblazer's Talent will block extra DMG equal to <b><color style='color:#f29e38'>2.0%</color></b> of the Trailblazer's DEF plus <b><color style='color:#f29e38'>27.0</color></b>.",
+            "Name": "古き寒鉄の堅守",
+            "Desc": "天賦発動時、味方全体に付与するバリアの耐久値が、開拓者の防御力 <b><color style='color:#f29e38'>2.0%</color></b> + <b><color style='color:#f29e38'>27.0</color></b> アップする。",
             "Icon": "SkillIcon_8003_Rank2"
         }
     },
     "800403": {
         "Pre": {
             "Rank": 3,
-            "Name": "Trail-Blazing Blueprint",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Name": "未来を築く青図",
+            "Desc": "戦闘スキルのLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。天賦のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。",
             "Icon": "SkillIcon_8003_BP"
         }
     },
     "800404": {
         "Pre": {
             "Rank": 4,
-            "Name": "Nation-Building Oath",
-            "Desc": "At the start of the battle, immediately gains <b><color style='color:#f29e38'>4.0</color></b> stack(s) of Magma Will.",
+            "Name": "文明に留まる誓い",
+            "Desc": "戦闘開始時、「灼熱意志」を <b><color style='color:#f29e38'>4.0</color></b> 層獲得する。",
             "Icon": "SkillIcon_8003_Rank4"
         }
     },
     "800405": {
         "Pre": {
             "Rank": 5,
-            "Name": "Spirit-Warming Flame",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Name": "光焔を燃やす勇気",
+            "Desc": "必殺技のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。通常攻撃のLv.+1、最大Lv. <b><color style='color:#f29e38'>10</color></b> まで。",
             "Icon": "SkillIcon_8003_Ultra"
         }
     },
     "800406": {
         "Pre": {
             "Rank": 6,
-            "Name": "City-Forging Bulwarks",
-            "Desc": "After the Trailblazer uses enhanced Basic ATK or Ultimate, their DEF increases by <b><color style='color:#f29e38'>10.0%</color></b>. Stacks up to <b><color style='color:#f29e38'>3.0</color></b> time(s).",
+            "Name": "永世に聳える壁塁",
+            "Desc": "強化通常攻撃または必殺技を発動した後、開拓者の防御力+ <b><color style='color:#f29e38'>10.0%</color></b> 、最大で <b><color style='color:#f29e38'>3.0</color></b> 層累積できる。",
             "Icon": "SkillIcon_8003_Rank6"
         }
     }
@@ -775,4 +775,12 @@ var _voice_ = {
             "Voice": "まだ早いし、どこかへ行く？"
         }
     ]
+}
+
+var _notes_ = {
+    "8004": []
+}
+
+var _adiff_ = {
+    "8004": {}
 }

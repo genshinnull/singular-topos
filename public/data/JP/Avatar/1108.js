@@ -405,18 +405,18 @@ var _avatarskilltree_ = {
                 "StatusResistanceBase": 0.1
             },
             "Tree2": {
-                "Name": "Defensive Position",
-                "Desc": "Using Ultimate additionally regenerates <b><color style='color:#f29e38'>10.0</color></b> Energy.",
+                "Name": "予備プラン",
+                "Desc": "必殺技を発動した時、さらにEPを <b><color style='color:#f29e38'>10.0</color></b> 回復する。",
                 "Icon": "SkillIcon_1108_SkillTree2"
             },
             "Tree3": {
-                "Name": "Spice Up",
-                "Desc": "Enemies with Wind Shear effect deal <b><color style='color:#f29e38'>15.0%</color></b> less DMG to Sampo.",
+                "Name": "火に油",
+                "Desc": "風化状態の敵に対する、サンポの被ダメージ- <b><color style='color:#f29e38'>15.0%</color></b> 。",
                 "Icon": "SkillIcon_1108_SkillTree3"
             },
             "Tree1": {
-                "Name": "Trap",
-                "Desc": "Extends the duration of Wind Shear caused by Talent by <b><color style='color:#f29e38'>1.0</color></b> turn(s).",
+                "Name": "ワナ",
+                "Desc": "天賦による敵の風化状態の継続時間+ <b><color style='color:#f29e38'>1.0</color></b> ターン。",
                 "Icon": "SkillIcon_1108_SkillTree1"
             }
         }
@@ -427,48 +427,48 @@ var _avatarrank_ = {
     "110801": {
         "Pre": {
             "Rank": 1,
-            "Name": "Rising Love",
-            "Desc": "When using Skill, deals DMG for <b><color style='color:#f29e38'>1.0</color></b> extra time(s) to a random enemy.",
+            "Name": "値上げする愛",
+            "Desc": "戦闘スキルを発動した時、さらにランダムな敵単体にダメージを <b><color style='color:#f29e38'>1.0</color></b> 回与える。",
             "Icon": "SkillIcon_1108_Rank1"
         }
     },
     "110802": {
         "Pre": {
             "Rank": 2,
-            "Name": "Infectious Enthusiasm",
-            "Desc": "Defeating an enemy with Wind Shear has a <b><color style='color:#f29e38'>100.0%</color></b> base chance to inflict all enemies with <b><color style='color:#f29e38'>1.0</color></b> stack(s) of Wind Shear, equivalent to the Talent's Wind Shear.",
+            "Name": "熱情はうつる",
+            "Desc": "風化状態の敵が倒された時、 <b><color style='color:#f29e38'>100.0%</color></b> の基礎確率で敵全体に、天賦と同じ風化状態を <b><color style='color:#f29e38'>1.0</color></b> 層付与する。",
             "Icon": "SkillIcon_1108_Rank2"
         }
     },
     "110803": {
         "Pre": {
             "Rank": 3,
-            "Name": "Big Money!",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Name": "大儲け！",
+            "Desc": "戦闘スキルのLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。通常攻撃のLv.+1、最大Lv. <b><color style='color:#f29e38'>10</color></b> まで。",
             "Icon": "SkillIcon_1108_BP"
         }
     },
     "110804": {
         "Pre": {
             "Rank": 4,
-            "Name": "The Deeper the Love, the Stronger the Hate",
-            "Desc": "When Skill hits an enemy with <b><color style='color:#f29e38'>5.0</color></b> or more stack(s) of Wind Shear, the enemy immediately takes <b><color style='color:#f29e38'>8.0%</color></b> of current Wind Shear DMG.",
+            "Name": "愛する程恨む",
+            "Desc": "戦闘スキルが風化状態 <b><color style='color:#f29e38'>5.0</color></b> 層以上の敵に命中した時、その敵が受けている風化状態が本来のダメージ <b><color style='color:#f29e38'>8.0%</color></b> 分のダメージを発生する。",
             "Icon": "SkillIcon_1108_Rank4"
         }
     },
     "110805": {
         "Pre": {
             "Rank": 5,
-            "Name": "Huuuuge Money!",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Name": "超大儲け！",
+            "Desc": "必殺技のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。天賦のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。",
             "Icon": "SkillIcon_1108_Ultra"
         }
     },
     "110806": {
         "Pre": {
             "Rank": 6,
-            "Name": "Increased Spending",
-            "Desc": "Talent's Wind Shear DMG multiplier increases by <b><color style='color:#f29e38'>15.0%</color></b>.",
+            "Name": "消費のアップグレード",
+            "Desc": "天賦が付与した風化状態のダメージ倍率+ <b><color style='color:#f29e38'>15.0%</color></b> 。",
             "Icon": "SkillIcon_1108_Rank6"
         }
     }
@@ -698,4 +698,12 @@ var _voice_ = {
             "Voice": "この僕がいる場所に商売あり、ですよ。"
         }
     ]
+}
+
+var _notes_ = {
+    "1108": []
+}
+
+var _adiff_ = {
+    "1108": {}
 }

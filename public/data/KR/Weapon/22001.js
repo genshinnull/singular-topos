@@ -7,9 +7,9 @@ var _weapondesc_ = {
 var _weaponskill_ = {
     "22001": {
         "Live": {
-            "Name": "I'm Not Afraid!",
+            "Name": "무섭지 않아…!",
             "Desc": [
-                "Increases the wearer's Max HP by <color style='color:#f29e38;'>8.0%</color> / <color style='color:#f29e38;'>9.0%</color> / <color style='color:#f29e38;'>10.0%</color> / <color style='color:#f29e38;'>11.0%</color> / <color style='color:#f29e38;'>12.0%</color> . When the wearer uses their Skill, increases Outgoing Healing by <color style='color:#f29e38;'>16.0%</color> / <color style='color:#f29e38;'>19.0%</color> / <color style='color:#f29e38;'>22.0%</color> / <color style='color:#f29e38;'>25.0%</color> / <color style='color:#f29e38;'>28.0%</color> , lasting for <b>2.0</b> turn(s)."
+                "장착한 캐릭터의 HP 최대치가  <color style='color:#f29e38;'>8.0%</color> / <color style='color:#f29e38;'>9.0%</color> / <color style='color:#f29e38;'>10.0%</color> / <color style='color:#f29e38;'>11.0%</color> / <color style='color:#f29e38;'>12.0%</color>  증가한다. 장착한 캐릭터가 전투 스킬 발동 시 치유량이  <color style='color:#f29e38;'>16.0%</color> / <color style='color:#f29e38;'>19.0%</color> / <color style='color:#f29e38;'>22.0%</color> / <color style='color:#f29e38;'>25.0%</color> / <color style='color:#f29e38;'>28.0%</color>  증가한다. 지속 시간: <b>2.0</b>턴"
             ]
         }
     }

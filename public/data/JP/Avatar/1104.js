@@ -375,18 +375,18 @@ var _avatarskilltree_ = {
                 "DefenceAddedRatio": 0.125
             },
             "Tree1": {
-                "Name": "Integrity",
-                "Desc": "Gepard has a higher chance to be attacked by enemies.<br><br>Hidden Stat: 3.0",
+                "Name": "剛直",
+                "Desc": "ジェパードが敵に攻撃される確率がアップする。",
                 "Icon": "SkillIcon_1104_SkillTree1"
             },
             "Tree2": {
-                "Name": "Commander",
-                "Desc": "When \"Unyielding Will\" is triggered, Gepard's Energy will be restored to <b><color style='color:#f29e38'>100%</color></b>.",
+                "Name": "統率",
+                "Desc": "「不屈の体躯」を発動した後、ジェパードのEPを <b><color style='color:#f29e38'>100%</color></b> まで回復する。",
                 "Icon": "SkillIcon_1104_SkillTree2"
             },
             "Tree3": {
-                "Name": "Fighting Spirit",
-                "Desc": "Gepard's ATK increases by <b><color style='color:#f29e38'>35.0%</color></b> of his current DEF. This effect will refresh at the start of each turn.",
+                "Name": "戦意",
+                "Desc": "ジェパードの攻撃力が自身の防御力 <b><color style='color:#f29e38'>35.0%</color></b> 分アップ、ターンが回ってくるたびに更新される。",
                 "Icon": "SkillIcon_1104_SkillTree3"
             }
         }
@@ -397,48 +397,48 @@ var _avatarrank_ = {
     "110401": {
         "Pre": {
             "Rank": 1,
-            "Name": "Due Diligence",
-            "Desc": "When using Skill, increases the base chance to Freeze target enemy by <b><color style='color:#f29e38'>35.0%</color></b>.",
+            "Name": "忠実篤厚",
+            "Desc": "戦闘スキルを発動した時、攻撃を受けた敵が凍結状態になる基礎確率+ <b><color style='color:#f29e38'>35.0%</color></b> 。",
             "Icon": "SkillIcon_1104_Rank1"
         }
     },
     "110402": {
         "Pre": {
             "Rank": 2,
-            "Name": "Lingering Cold",
-            "Desc": "After an enemy Frozen by Skill is unfrozen, their SPD is reduced by <b><color style='color:#f29e38'>20.0%</color></b> for <b><color style='color:#f29e38'>1.0</color></b> turn(s).",
+            "Name": "余寒",
+            "Desc": "戦闘スキルで敵に与えた凍結状態が解除された後、敵の速度- <b><color style='color:#f29e38'>20.0%</color></b> 、 <b><color style='color:#f29e38'>1.0</color></b> ターン継続。",
             "Icon": "SkillIcon_1104_Rank2"
         }
     },
     "110403": {
         "Pre": {
             "Rank": 3,
-            "Name": "Never Surrender",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Name": "永劫不落",
+            "Desc": "必殺技のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。天賦のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。",
             "Icon": "SkillIcon_1104_Ultra"
         }
     },
     "110404": {
         "Pre": {
             "Rank": 4,
-            "Name": "Faith Moves Mountains",
-            "Desc": "When Gepard is in battle, all allies' Effect RES increases by <b><color style='color:#f29e38'>20.0%</color></b>.",
+            "Name": "確固たる意志",
+            "Desc": "ジェパードがフィールド上にいる時、味方全体の効果抵抗+ <b><color style='color:#f29e38'>20.0%</color></b> 。",
             "Icon": "SkillIcon_1104_Rank4"
         }
     },
     "110405": {
         "Pre": {
             "Rank": 5,
-            "Name": "Cold Iron Fist",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Name": "寒鉄の如く拳",
+            "Desc": "戦闘スキルのLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。通常攻撃のLv.+1、最大Lv. <b><color style='color:#f29e38'>10</color></b> まで。",
             "Icon": "SkillIcon_1104_BP"
         }
     },
     "110406": {
         "Pre": {
             "Rank": 6,
-            "Name": "Unyielding Resolve",
-            "Desc": "When his Talent is triggered, Gepard immediately takes action again and restores extra HP equal to <b><color style='color:#f29e38'>50.0%</color></b> of his Max HP.",
+            "Name": "不屈の決意",
+            "Desc": "天賦発動時、ジェパードが即座に行動し、HPの回復量がさらに自身の最大HP <b><color style='color:#f29e38'>50.0%</color></b> 分アップする。",
             "Icon": "SkillIcon_1104_Rank6"
         }
     }
@@ -656,4 +656,12 @@ var _voice_ = {
             "Voice": "見回りの合間に少し休んだらどうだ？"
         }
     ]
+}
+
+var _notes_ = {
+    "1104": []
+}
+
+var _adiff_ = {
+    "1104": {}
 }

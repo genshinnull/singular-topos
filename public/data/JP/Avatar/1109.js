@@ -486,18 +486,18 @@ var _avatarskilltree_ = {
                 "CriticalDamageBase": 0.133
             },
             "Tree1": {
-                "Name": "Innocence",
-                "Desc": "Hook restores HP equal to <b><color style='color:#f29e38'>5.0%</color></b> of her Max HP whenever her Talent is triggered.",
+                "Name": "子供心",
+                "Desc": "天賦発動時、フックの最大HP <b><color style='color:#f29e38'>5.0%</color></b> 分のHPを回復する。",
                 "Icon": "SkillIcon_1109_SkillTree1"
             },
             "Tree2": {
-                "Name": "Naivete",
-                "Desc": "The chance to resist Crowd Control Debuffs increases by <b><color style='color:#f29e38'>35.0%</color></b>.",
+                "Name": "無邪気",
+                "Desc": "行動制限系デバフを抵抗する確率+ <b><color style='color:#f29e38'>35.0%</color></b> 。",
                 "Icon": "SkillIcon_1109_SkillTree2"
             },
             "Tree3": {
-                "Name": "Playing With Fire",
-                "Desc": "When using her Ultimate, Hook has her action Advanced Forward by <b><color style='color:#f29e38'>20.0%</color></b> and Hook additionally regenerates <b><color style='color:#f29e38'>5.0</color></b> Energy.",
+                "Name": "火遊び",
+                "Desc": "必殺技を発動した後、フックの行動順が <b><color style='color:#f29e38'>20.0%</color></b> 早まり、さらにEPを <b><color style='color:#f29e38'>5.0</color></b> 回復する。",
                 "Icon": "SkillIcon_1109_SkillTree3"
             }
         }
@@ -508,48 +508,48 @@ var _avatarrank_ = {
     "110901": {
         "Pre": {
             "Rank": 1,
-            "Name": "Early to Bed, Early to Rise",
-            "Desc": "Enhanced Skill deals <b><color style='color:#f29e38'>20.0%</color></b> increased DMG.",
+            "Name": "早寝早起きは健康的",
+            "Desc": "強化後の戦闘スキルの与ダメージ+ <b><color style='color:#f29e38'>20.0%</color></b> 。",
             "Icon": "SkillIcon_1109_Rank1"
         }
     },
     "110902": {
         "Pre": {
             "Rank": 2,
-            "Name": "Happy Tummy, Happy Body",
-            "Desc": "Extends the duration of Burn caused by Skill by <b><color style='color:#f29e38'>1.0</color></b> turn(s).",
+            "Name": "よく食べて成長する",
+            "Desc": "戦闘スキルが付与する燃焼状態の継続時間+ <b><color style='color:#f29e38'>1.0</color></b> ターン。",
             "Icon": "SkillIcon_1109_Rank2"
         }
     },
     "110903": {
         "Pre": {
             "Rank": 3,
-            "Name": "Don't Be Picky, Nothing's Icky",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Name": "好き嫌いはしない",
+            "Desc": "戦闘スキルのLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。通常攻撃のLv.+1、最大Lv. <b><color style='color:#f29e38'>10</color></b> まで。",
             "Icon": "SkillIcon_1109_BP"
         }
     },
     "110904": {
         "Pre": {
             "Rank": 4,
-            "Name": "It's Okay to Not Know",
-            "Desc": "When Talent is triggered, there is a <b><color style='color:#f29e38'>100.0%</color></b> base chance to Burn enemies adjacent to the target enemy, equivalent to that of Skill.",
+            "Name": "うっかりしても大丈夫",
+            "Desc": "天賦発動時、 <b><color style='color:#f29e38'>100.0%</color></b> の基礎確率で指定した敵に隣接する敵を、戦闘スキルが与えるものと同じ燃焼状態にする。",
             "Icon": "SkillIcon_1109_Rank4"
         }
     },
     "110905": {
         "Pre": {
             "Rank": 5,
-            "Name": "Let the Moles' Deeds Be Known",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Name": "モグラ党は名を遺す",
+            "Desc": "必殺技のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。天賦のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。",
             "Icon": "SkillIcon_1109_Ultra"
         }
     },
     "110906": {
         "Pre": {
             "Rank": 6,
-            "Name": "Always Ready to Punch and Kick",
-            "Desc": "Hook deals <b><color style='color:#f29e38'>20.0%</color></b> more DMG to enemies afflicted with Burn.",
+            "Name": "悪い奴らはお仕置きだ",
+            "Desc": "燃焼状態の敵に対するフックの与ダメージ+ <b><color style='color:#f29e38'>20.0%</color></b> 。",
             "Icon": "SkillIcon_1109_Rank6"
         }
     }
@@ -779,4 +779,12 @@ var _voice_ = {
             "Voice": "みつけーて、はーしって、あーそーんーで♪"
         }
     ]
+}
+
+var _notes_ = {
+    "1109": []
+}
+
+var _adiff_ = {
+    "1109": {}
 }

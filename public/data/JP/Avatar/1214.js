@@ -373,18 +373,18 @@ var _avatarskilltree_ = {
                 "QuantumAddedRatio": 0.08
             },
             "Tree1": {
-                "Name": "Clairvoyant Loom",
-                "Desc": "Increases DMG dealt by this unit by an amount equal to <b><color style='color:#f29e38'>100.0%</color></b> of Break Effect, up to a maximum DMG increase of <b><color style='color:#f29e38'>240.0%</color></b>.",
+                "Name": "予兆の絡繰り",
+                "Desc": "自身の与ダメージを、撃破特効の <b><color style='color:#f29e38'>100.0%</color></b> 分アップする、最大で与ダメージ+ <b><color style='color:#f29e38'>240.0%</color></b> 。",
                 "Icon": "SkillIcon_1214_SkillTree1"
             },
             "Tree2": {
-                "Name": "Intrepid Rollerbearings",
-                "Desc": "If the enemy target's Toughness is equal to or higher than <b><color style='color:#f29e38'>50.0%</color></b> of their Max Toughness, deals <b><color style='color:#f29e38'>10.0%</color></b> more DMG when using Ultimate.",
+                "Name": "砕鋒の軸受",
+                "Desc": "必殺技を発動した時、残り靭性が最大靭性 <b><color style='color:#f29e38'>50.0%</color></b> 以上の敵への与ダメージ+ <b><color style='color:#f29e38'>10.0%</color></b> 。",
                 "Icon": "SkillIcon_1214_SkillTree2"
             },
             "Tree3": {
-                "Name": "Perspicacious Mainframe",
-                "Desc": "Xueyi will keep a tally of the number of Karma stacks that exceed the max stack limit, up to <b><color style='color:#f29e38'>6.0</color></b> stacks in the tally. After Xueyi's Talent is triggered, she will gain a corresponding number of tallied Karma stacks.",
+                "Name": "機会を伺う中枢",
+                "Desc": "雪衣は累積上限を超えた「悪業」層数をカウントする、最大で <b><color style='color:#f29e38'>6.0</color></b> 層カウントできる。雪衣が天賦を発動した後、超過分の「悪業」層数を獲得する。",
                 "Icon": "SkillIcon_1214_SkillTree3"
             }
         }
@@ -395,48 +395,48 @@ var _avatarrank_ = {
     "121401": {
         "Pre": {
             "Rank": 1,
-            "Name": "Dvesha, Inhibited",
-            "Desc": "Increases the DMG dealt by the Talent's follow-up attack by <b><color style='color:#f29e38'>40.0%</color></b>.",
+            "Name": "心魔縛り",
+            "Desc": "天賦の追加攻撃の与ダメージ+ <b><color style='color:#f29e38'>40.0%</color></b> 。",
             "Icon": "SkillIcon_1214_Rank1"
         }
     },
     "121402": {
         "Pre": {
             "Rank": 2,
-            "Name": "Klesha, Breached",
-            "Desc": "Talent's follow-up attack reduces enemy Toughness regardless of Weakness types. At the same time, restores Xueyi's HP by an amount equal to <b><color style='color:#f29e38'>5.0%</color></b> of her Max HP. When breaking Weakness, triggers the Quantum Break Effect.",
+            "Name": "五塵破り",
+            "Desc": "天賦の追加攻撃は敵の弱点属性を無視して靭性を削り、自身の最大HP <b><color style='color:#f29e38'>5.0%</color></b> 分のHPを回復する。敵を弱点撃破した時、量子属性の弱点撃破効果を発動する。",
             "Icon": "SkillIcon_1214_Rank2"
         }
     },
     "121403": {
         "Pre": {
             "Rank": 3,
-            "Name": "Duḥkha, Ceased",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Name": "苦諦止め",
+            "Desc": "戦闘スキルのLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。通常攻撃のLv.+1、最大Lv. <b><color style='color:#f29e38'>10</color></b> まで。",
             "Icon": "SkillIcon_1214_BP"
         }
     },
     "121404": {
         "Pre": {
             "Rank": 4,
-            "Name": "Karma, Severed",
-            "Desc": "When using Ultimate, increases Break Effect by <b><color style='color:#f29e38'>40.0%</color></b> for <b><color style='color:#f29e38'>2.0</color></b> turn(s).",
+            "Name": "業根断ち",
+            "Desc": "必殺技を発動した時、撃破特効+ <b><color style='color:#f29e38'>40.0%</color></b> 、 <b><color style='color:#f29e38'>2.0</color></b> ターン継続。",
             "Icon": "SkillIcon_1214_Rank4"
         }
     },
     "121405": {
         "Pre": {
             "Rank": 5,
-            "Name": "Deva, Enthralled",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Name": "霊神囚え",
+            "Desc": "必殺技のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。天賦のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。",
             "Icon": "SkillIcon_1214_Ultra"
         }
     },
     "121406": {
         "Pre": {
             "Rank": 6,
-            "Name": "Saṃsāra, Mastered",
-            "Desc": "The max stack limit for Karma decreases to <b><color style='color:#f29e38'>6.0</color></b>.",
+            "Name": "生死司る",
+            "Desc": "「悪業」の累積上限が <b><color style='color:#f29e38'>6.0</color></b> 層になる。",
             "Icon": "SkillIcon_1214_Rank6"
         }
     }
@@ -678,4 +678,12 @@ var _voice_ = {
             "Voice": "棺に戻る前に、何か新しいものがないか見てみたいです。"
         }
     ]
+}
+
+var _notes_ = {
+    "1214": []
+}
+
+var _adiff_ = {
+    "1214": {}
 }

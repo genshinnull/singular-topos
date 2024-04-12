@@ -7,9 +7,9 @@ var _weapondesc_ = {
 var _weaponskill_ = {
     "21026": {
         "Live": {
-            "Name": "Run!",
+            "Name": "튀어!",
             "Desc": [
-                "Increases the wearer's ATK by <color style='color:#f29e38;'>10.0%</color> / <color style='color:#f29e38;'>12.5%</color> / <color style='color:#f29e38;'>15.0%</color> / <color style='color:#f29e38;'>17.5%</color> / <color style='color:#f29e38;'>20.0%</color> , and increases their DMG to enemies afflicted with Burn or Bleed by <color style='color:#f29e38;'>16.0%</color> / <color style='color:#f29e38;'>20.0%</color> / <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>28.0%</color> / <color style='color:#f29e38;'>32.0%</color> . This also applies to DoT."
+                "장착한 캐릭터의 공격력이  <color style='color:#f29e38;'>10.0%</color> / <color style='color:#f29e38;'>12.5%</color> / <color style='color:#f29e38;'>15.0%</color> / <color style='color:#f29e38;'>17.5%</color> / <color style='color:#f29e38;'>20.0%</color>  증가하고, 연소나 열상 상태의 적에게 가하는 피해가  <color style='color:#f29e38;'>16.0%</color> / <color style='color:#f29e38;'>20.0%</color> / <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>28.0%</color> / <color style='color:#f29e38;'>32.0%</color>  증가한다. 해당 효과는 지속 피해에도 적용된다"
             ]
         }
     }

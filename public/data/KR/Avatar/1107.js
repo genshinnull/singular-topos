@@ -404,18 +404,18 @@ var _avatarskilltree_ = {
                 "HPAddedRatio": 0.1
             },
             "Tree1": {
-                "Name": "Kinship",
-                "Desc": "When attacked, this character has a <b><color style='color:#f29e38'>35.0%</color></b> fixed chance to remove a debuff placed on them.",
+                "Name": "가족",
+                "Desc": "피격 시 <b><color style='color:#f29e38'>35.0%</color></b>의 고정 확률로 자신의 디버프 효과 1개가 해제된다",
                 "Icon": "SkillIcon_1107_SkillTree1"
             },
             "Tree2": {
-                "Name": "Under Protection",
-                "Desc": "The chance to resist Crowd Control Debuffs increases by <b><color style='color:#f29e38'>35.0%</color></b>.",
+                "Name": "수호",
+                "Desc": "제어류 디버프 상태 저항 확률이 <b><color style='color:#f29e38'>35.0%</color></b> 증가한다",
                 "Icon": "SkillIcon_1107_SkillTree2"
             },
             "Tree3": {
-                "Name": "Revenge",
-                "Desc": "Increases Svarog's Counter DMG by <b><color style='color:#f29e38'>30.0%</color></b>.",
+                "Name": "복수",
+                "Desc": "스바로그의 반격이 가하는 피해가 <b><color style='color:#f29e38'>30.0%</color></b> 증가한다",
                 "Icon": "SkillIcon_1107_SkillTree3"
             }
         }
@@ -426,48 +426,48 @@ var _avatarrank_ = {
     "110701": {
         "Pre": {
             "Rank": 1,
-            "Name": "A Tall Figure",
-            "Desc": "Using Skill will not remove Marks of Counter on the enemy.",
+            "Name": "거대한 뒷모습",
+            "Desc": "전투 스킬 발동 후 적의 [반격 표식]을 해제하지 않는다",
             "Icon": "SkillIcon_1107_Rank1"
         }
     },
     "110702": {
         "Pre": {
             "Rank": 2,
-            "Name": "A Tight Embrace",
-            "Desc": "After using the Ultimate, ATK increases by <b><color style='color:#f29e38'>30.0%</color></b> for <b><color style='color:#f29e38'>2.0</color></b> turn(s).",
+            "Name": "꼭 껴안아주기",
+            "Desc": "필살기 발동 후 공격력이 <b><color style='color:#f29e38'>30.0%</color></b> 증가한다. 지속 시간: <b><color style='color:#f29e38'>2.0</color></b>턴",
             "Icon": "SkillIcon_1107_Rank2"
         }
     },
     "110703": {
         "Pre": {
             "Rank": 3,
-            "Name": "Cold Steel Armor",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Name": "차가운 강철 갑옷",
+            "Desc": "전투 스킬 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 일반 공격 레벨+1, 최대 Lv.<b><color style='color:#f29e38'>10</color></b>",
             "Icon": "SkillIcon_1107_BP"
         }
     },
     "110704": {
         "Pre": {
             "Rank": 4,
-            "Name": "Family's Warmth",
-            "Desc": "After Clara is hit, the DMG taken by Clara is reduced by <b><color style='color:#f29e38'>30.0%</color></b>. This effect lasts until the start of her next turn.",
+            "Name": "가족의 따스함",
+            "Desc": "피격 후 클라라가 받는 피해가 <b><color style='color:#f29e38'>30.0%</color></b> 감소하며, 해당 효과는 자신의 다음번 턴까지 지속된다",
             "Icon": "SkillIcon_1107_Rank4"
         }
     },
     "110705": {
         "Pre": {
             "Rank": 5,
-            "Name": "A Small Promise",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Name": "아주 작은 약속",
+            "Desc": "필살기 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 특성 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>",
             "Icon": "SkillIcon_1107_Ultra"
         }
     },
     "110706": {
         "Pre": {
             "Rank": 6,
-            "Name": "Long Company",
-            "Desc": "After other allies are hit, Svarog also has a <b><color style='color:#f29e38'>50.0%</color></b> fixed chance to trigger a Counter on the attacker and mark them with a Mark of Counter. When using Ultimate, the number of Enhanced Counters increases by <b><color style='color:#f29e38'>1.0</color></b>.",
+            "Name": "오랜 단짝",
+            "Desc": "다른 아군이 피격 후 스바로그는 <b><color style='color:#f29e38'>50.0%</color></b>의 고정 확률로 공격자에게 반격하며 공격 목표에게 [반격 표식]을 부여한다. 필살기 발동 시 반격 강화 횟수가 추가로 <b><color style='color:#f29e38'>1.0</color></b>회 증가한다",
             "Icon": "SkillIcon_1107_Rank6"
         }
     }
@@ -693,4 +693,12 @@ var _voice_ = {
             "Voice": "클라라: 스바로그 씨, 이곳은 안전하니 괜찮아요"
         }
     ]
+}
+
+var _notes_ = {
+    "1107": []
+}
+
+var _adiff_ = {
+    "1107": {}
 }

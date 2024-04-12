@@ -2269,6 +2269,28 @@ var _avatarskilltree_ = {
                 "Desc": "持有【坚垣筹码】的队友发动追加攻击后，为砂金积攒1点【盲注】，该效果最多触发 <b><color style='color:#f29e38'>3.0</color></b> 次，当砂金回合开始时，重置该效果触发次数。砂金在发动天赋的追加攻击后，为我方全体提供能够抵消等同于砂金 <b><color style='color:#f29e38'>7.2%</color></b> 防御力+ <b><color style='color:#f29e38'>96.0</color></b> 伤害的【坚垣筹码】，并为护盾值最低的我方目标额外提供能够抵消等同于砂金 <b><color style='color:#f29e38'>7.2%</color></b> 防御力+ <b><color style='color:#f29e38'>96.0</color></b> 伤害的【坚垣筹码】，持续3回合。",
                 "Icon": "SkillIcon_1304_SkillTree3"
             }
+        },
+        "Live": {
+            "Add": {
+                "DefenceAddedRatio": 0.35,
+                "ImaginaryAddedRatio": 0.144,
+                "StatusResistanceBase": 0.1
+            },
+            "Tree1": {
+                "Name": "杠杆",
+                "Desc": "若砂金的防御力高于 <b><color style='color:#f29e38'>1600.0</color></b> 点，每超过 <b><color style='color:#f29e38'>100</color></b> 点防御力可使自身暴击率提高 <b><color style='color:#f29e38'>2.0%</color></b> ，最多提高 <b><color style='color:#f29e38'>48.0%</color></b> 。",
+                "Icon": "SkillIcon_1304_SkillTree1"
+            },
+            "Tree2": {
+                "Name": "热手",
+                "Desc": "战斗开始时，为我方全体提供护盾【坚垣筹码】，护盾量等同于战技提供的护盾量的 <b><color style='color:#f29e38'>100.0%</color></b> ，持续 <b><color style='color:#f29e38'>3.0</color></b> 回合。",
+                "Icon": "SkillIcon_1304_SkillTree2"
+            },
+            "Tree3": {
+                "Name": "宾果！",
+                "Desc": "持有【坚垣筹码】的队友发动追加攻击后，为砂金积攒1点【盲注】，该效果最多触发 <b><color style='color:#f29e38'>3.0</color></b> 次，当砂金回合开始时，重置该效果触发次数。砂金在发动天赋的追加攻击后，为我方全体提供能够抵消等同于砂金 <b><color style='color:#f29e38'>7.2%</color></b> 防御力+ <b><color style='color:#f29e38'>96.0</color></b> 伤害的【坚垣筹码】，并为护盾值最低的我方目标额外提供能够抵消等同于砂金 <b><color style='color:#f29e38'>7.2%</color></b> 防御力+ <b><color style='color:#f29e38'>96.0</color></b> 伤害的【坚垣筹码】，持续3回合。",
+                "Icon": "SkillIcon_1304_SkillTree3"
+            }
         }
     }
 }
@@ -2294,6 +2316,12 @@ var _avatarrank_ = {
             "Icon": "SkillIcon_1304_Rank1"
         },
         "v4": {
+            "Rank": 1,
+            "Name": "囚徒博弈",
+            "Desc": "持有【坚垣筹码】的我方目标暴击伤害提高 <b><color style='color:#f29e38'>20.0%</color></b> 。施放终结技后，为我方全体提供护盾【坚垣筹码】，护盾量等同于战技提供的护盾量的 <b><color style='color:#f29e38'>100.0%</color></b> ，持续 <b><color style='color:#f29e38'>3.0</color></b> 回合。",
+            "Icon": "SkillIcon_1304_Rank1"
+        },
+        "Live": {
             "Rank": 1,
             "Name": "囚徒博弈",
             "Desc": "持有【坚垣筹码】的我方目标暴击伤害提高 <b><color style='color:#f29e38'>20.0%</color></b> 。施放终结技后，为我方全体提供护盾【坚垣筹码】，护盾量等同于战技提供的护盾量的 <b><color style='color:#f29e38'>100.0%</color></b> ，持续 <b><color style='color:#f29e38'>3.0</color></b> 回合。",
@@ -2324,6 +2352,12 @@ var _avatarrank_ = {
             "Name": "有限理性",
             "Desc": "施放普攻时使目标的全属性抗性降低 <b><color style='color:#f29e38'>12.0%</color></b> ，持续 <b><color style='color:#f29e38'>3.0</color></b> 回合。<br><br>隐藏数值：1.2",
             "Icon": "SkillIcon_1304_Rank2"
+        },
+        "Live": {
+            "Rank": 2,
+            "Name": "有限理性",
+            "Desc": "施放普攻时使目标的全属性抗性降低 <b><color style='color:#f29e38'>12.0%</color></b> ，持续 <b><color style='color:#f29e38'>3.0</color></b> 回合。<br><br>隐藏数值：1.2",
+            "Icon": "SkillIcon_1304_Rank2"
         }
     },
     "130403": {
@@ -2346,6 +2380,12 @@ var _avatarrank_ = {
             "Icon": "SkillIcon_1304_Ultra"
         },
         "v4": {
+            "Rank": 3,
+            "Name": "最高倍率",
+            "Desc": "终结技等级+2，最多不超过 <b><color style='color:#f29e38'>15</color></b> 级；普攻等级+1，最多不超过 <b><color style='color:#f29e38'>10</color></b> 级。",
+            "Icon": "SkillIcon_1304_Ultra"
+        },
+        "Live": {
             "Rank": 3,
             "Name": "最高倍率",
             "Desc": "终结技等级+2，最多不超过 <b><color style='color:#f29e38'>15</color></b> 级；普攻等级+1，最多不超过 <b><color style='color:#f29e38'>10</color></b> 级。",
@@ -2376,6 +2416,12 @@ var _avatarrank_ = {
             "Name": "意外绞刑",
             "Desc": "触发天赋的追加攻击时，会先使砂金防御力提高 <b><color style='color:#f29e38'>40.0%</color></b> ，持续 <b><color style='color:#f29e38'>2.0</color></b> 回合，并使天赋的追加攻击额外增加 <b><color style='color:#f29e38'>3.0</color></b> 段攻击段数。",
             "Icon": "SkillIcon_1304_Rank4"
+        },
+        "Live": {
+            "Rank": 4,
+            "Name": "意外绞刑",
+            "Desc": "触发天赋的追加攻击时，会先使砂金防御力提高 <b><color style='color:#f29e38'>40.0%</color></b> ，持续 <b><color style='color:#f29e38'>2.0</color></b> 回合，并使天赋的追加攻击额外增加 <b><color style='color:#f29e38'>3.0</color></b> 段攻击段数。",
+            "Icon": "SkillIcon_1304_Rank4"
         }
     },
     "130405": {
@@ -2402,6 +2448,12 @@ var _avatarrank_ = {
             "Name": "模糊厌恶",
             "Desc": "战技等级+2，最多不超过 <b><color style='color:#f29e38'>15</color></b> 级；天赋等级+2，最多不超过 <b><color style='color:#f29e38'>15</color></b> 级。",
             "Icon": "SkillIcon_1304_BP"
+        },
+        "Live": {
+            "Rank": 5,
+            "Name": "模糊厌恶",
+            "Desc": "战技等级+2，最多不超过 <b><color style='color:#f29e38'>15</color></b> 级；天赋等级+2，最多不超过 <b><color style='color:#f29e38'>15</color></b> 级。",
+            "Icon": "SkillIcon_1304_BP"
         }
     },
     "130406": {
@@ -2424,6 +2476,12 @@ var _avatarrank_ = {
             "Icon": "SkillIcon_1304_Rank6"
         },
         "v4": {
+            "Rank": 6,
+            "Name": "猎鹿游戏",
+            "Desc": "每有1个队友持有护盾，砂金造成的伤害提高 <b><color style='color:#f29e38'>50.0%</color></b> ，最高不超过 <b><color style='color:#f29e38'>150.0%</color></b> 。",
+            "Icon": "SkillIcon_1304_Rank6"
+        },
+        "Live": {
             "Rank": 6,
             "Name": "猎鹿游戏",
             "Desc": "每有1个队友持有护盾，砂金造成的伤害提高 <b><color style='color:#f29e38'>50.0%</color></b> ，最高不超过 <b><color style='color:#f29e38'>150.0%</color></b> 。",
@@ -2672,4 +2730,30 @@ var _voice_ = {
             "Voice": "呼——闲着也是闲着，不如跟我玩点什么吧？"
         }
     ]
+}
+
+var _notes_ = {
+    "1304": []
+}
+
+var _adiff_ = {
+    "1304": {
+        "v4": [
+            "``战技`Lv10 护盾量：27%防御力 + 360 → 24%防御力 + 320",
+            "``天赋`砂金抵挡负面状态：每 2 回合可触发一次 → 在 2 回合后可再次触发"
+        ],
+        "v3": [
+            "``战技`战技提供的护盾量上限改为单次提供的 2 倍：10级以下为加强，10级以上为削弱",
+            "``秘技`持续回合：2 → 3，重复使用时，保留 (最新 → 最高) 的效果",
+            "``行迹 $1`防御力转暴击率上限：40% → 48%",
+            "``行迹 $3`可触发次数：1 → 3",
+            "``星魂 $1持有【坚垣筹码】的我方目标暴击伤害提高 <b>@20.0%#</b> 。行迹【宾果！】的获得【盲注】效果不再有触发次数的限制，需要先解锁行迹【宾果！】。<br>↓<br>持有【坚垣筹码】的我方目标暴击伤害提高 <b>@20.0%#</b> 。施放终结技后，为我方全体提供护盾【坚垣筹码】，护盾量等同于战技提供的护盾量的 <b>@100.0%#</b> ，持续 <b>@3.0#</b> 回合。",
+            "``星魂 $4`天赋的追加攻击额外增加 1 → 3 段"
+        ],
+        "v2": [
+            "``星魂 $6`新增加伤上限，最多计入 3 名带护盾的角色。",
+            "``秘技`进入战斗后，砂金的防御力提高 → 我方全体防御力提高。对换了普通概率和高概率的防御力提升数值。",
+            "``天赋`英文名字更改。"
+        ]
+    }
 }

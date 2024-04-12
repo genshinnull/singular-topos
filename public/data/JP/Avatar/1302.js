@@ -456,18 +456,18 @@ var _avatarskilltree_ = {
                 "HPAddedRatio": 0.1
             },
             "Tree1": {
-                "Name": "Piety",
-                "Desc": "At the start of a turn, immediately gains <b><color style='color:#f29e38'>1.0</color></b> stack(s) of Apotheosis.",
+                "Name": "敬虔",
+                "Desc": "ターンが回ってきた時、「栄達」を <b><color style='color:#f29e38'>1.0</color></b> 層獲得する。",
                 "Icon": "SkillIcon_1302_SkillTree1"
             },
             "Tree2": {
-                "Name": "Generosity",
-                "Desc": "When enemy targets enter battle, immediately regenerates <b><color style='color:#f29e38'>2.0</color></b> Energy for self.",
+                "Name": "慷慨",
+                "Desc": "敵が戦闘に入った時、自身のEPを <b><color style='color:#f29e38'>2.0</color></b> 回復する。",
                 "Icon": "SkillIcon_1302_SkillTree2"
             },
             "Tree3": {
-                "Name": "Courage",
-                "Desc": "Deals <b><color style='color:#f29e38'>15.0%</color></b> more DMG to enemies whose HP percentage is <b><color style='color:#f29e38'>50.0%</color></b> or less.",
+                "Name": "勇気",
+                "Desc": "残りHPが <b><color style='color:#f29e38'>50.0%</color></b> 以下の敵に対して与ダメージ+ <b><color style='color:#f29e38'>15.0%</color></b> 。",
                 "Icon": "SkillIcon_1302_SkillTree3"
             }
         }
@@ -478,48 +478,48 @@ var _avatarrank_ = {
     "130201": {
         "Pre": {
             "Rank": 1,
-            "Name": "A Lacuna in Kingdom of Aesthetics",
-            "Desc": "Each stack of Apotheosis additionally increases CRIT DMG by <b><color style='color:#f29e38'>4.0%</color></b>.",
+            "Name": "審美王国の欠陥",
+            "Desc": "「栄達」1層につき、さらに会心ダメージ+ <b><color style='color:#f29e38'>4.0%</color></b> 。",
             "Icon": "SkillIcon_1302_Rank1"
         }
     },
     "130202": {
         "Pre": {
             "Rank": 2,
-            "Name": "Agate's Humility",
-            "Desc": "If the number of enemies on the field equals to <b><color style='color:#f29e38'>3.0</color></b> or more when the Ultimate is used, ATK increases by <b><color style='color:#f29e38'>40.0%</color></b> for <b><color style='color:#f29e38'>1.0</color></b> turn(s).",
+            "Name": "メノウの謙遜",
+            "Desc": "必殺技を発動した時、フィールド上の敵が <b><color style='color:#f29e38'>3.0</color></b> 体以上の場合、攻撃力+ <b><color style='color:#f29e38'>40.0%</color></b> 、 <b><color style='color:#f29e38'>1.0</color></b> ターン継続。",
             "Icon": "SkillIcon_1302_Rank2"
         }
     },
     "130203": {
         "Pre": {
             "Rank": 3,
-            "Name": "Thorny Road's Glory",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Name": "荊棘の道の栄光",
+            "Desc": "戦闘スキルのLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。天賦のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。",
             "Icon": "SkillIcon_1302_BP"
         }
     },
     "130204": {
         "Pre": {
             "Rank": 4,
-            "Name": "Trumpet's Dedication",
-            "Desc": "At the start of battle, gains <b><color style='color:#f29e38'>2.0</color></b> stack(s) of Apotheosis and increases the maximum stack limit of the Talent's effect by <b><color style='color:#f29e38'>2.0</color></b>.",
+            "Name": "トランペットの奉献",
+            "Desc": "戦闘開始時、「栄達」を <b><color style='color:#f29e38'>2.0</color></b> 層獲得し、天賦の累積可能層数+ <b><color style='color:#f29e38'>2.0</color></b> 。",
             "Icon": "SkillIcon_1302_Rank4"
         }
     },
     "130205": {
         "Pre": {
             "Rank": 5,
-            "Name": "Snow, From Somewhere in Cosmos",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Name": "宇宙のどこかで降る雪",
+            "Desc": "必殺技のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。通常攻撃のLv.+1、最大Lv. <b><color style='color:#f29e38'>10</color></b> まで。",
             "Icon": "SkillIcon_1302_Ultra"
         }
     },
     "130206": {
         "Pre": {
             "Rank": 6,
-            "Name": "\"Your\" Resplendence",
-            "Desc": "When using Ultimate, ignores <b><color style='color:#f29e38'>30.0%</color></b> of enemy targets' DEF.",
+            "Name": "「貴女」の輝き",
+            "Desc": "必殺技を発動した時、敵の防御力を <b><color style='color:#f29e38'>30.0%</color></b> 無視する。",
             "Icon": "SkillIcon_1302_Rank6"
         }
     }
@@ -753,4 +753,12 @@ var _voice_ = {
             "Voice": "この風…懐かしいですね。"
         }
     ]
+}
+
+var _notes_ = {
+    "1302": []
+}
+
+var _adiff_ = {
+    "1302": {}
 }

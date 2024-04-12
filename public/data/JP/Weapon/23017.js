@@ -7,9 +7,9 @@ var _weapondesc_ = {
 var _weaponskill_ = {
     "23017": {
         "Live": {
-            "Name": "Deep, Deep Breaths",
+            "Name": "全力深呼吸",
             "Desc": [
-                "Increases the wearer's Energy Regeneration Rate by <color style='color:#f29e38;'>12.0%</color> / <color style='color:#f29e38;'>14.0%</color> / <color style='color:#f29e38;'>16.0%</color> / <color style='color:#f29e38;'>18.0%</color> / <color style='color:#f29e38;'>20.0%</color> . When any ally uses their Ultimate, the wearer restores HP for the ally currently with the lowest HP percentage by an amount equal to <color style='color:#f29e38;'>10.0%</color> / <color style='color:#f29e38;'>11.0%</color> / <color style='color:#f29e38;'>12.0%</color> / <color style='color:#f29e38;'>13.0%</color> / <color style='color:#f29e38;'>14.0%</color>  of the healed ally's Max HP. When the wearer provides healing for an ally, increases the healed ally's ATK by <color style='color:#f29e38;'>2.4%</color> / <color style='color:#f29e38;'>2.8%</color> / <color style='color:#f29e38;'>3.2%</color> / <color style='color:#f29e38;'>3.6%</color> / <color style='color:#f29e38;'>4.0%</color> . This effect can stack up to <b>5.0</b> times and lasts for <b>2.0</b> turn(s)."
+                "装備キャラのEP回復効率+ <color style='color:#f29e38;'>12.0%</color> / <color style='color:#f29e38;'>14.0%</color> / <color style='color:#f29e38;'>16.0%</color> / <color style='color:#f29e38;'>18.0%</color> / <color style='color:#f29e38;'>20.0%</color> 。味方が必殺技を発動した時、装備キャラは残りHP割合が最も低い味方のHPを、その味方の最大HP <color style='color:#f29e38;'>10.0%</color> / <color style='color:#f29e38;'>11.0%</color> / <color style='color:#f29e38;'>12.0%</color> / <color style='color:#f29e38;'>13.0%</color> / <color style='color:#f29e38;'>14.0%</color> 分回復する。装備キャラが味方に治癒を行った時、その味方の攻撃力+ <color style='color:#f29e38;'>2.4%</color> / <color style='color:#f29e38;'>2.8%</color> / <color style='color:#f29e38;'>3.2%</color> / <color style='color:#f29e38;'>3.6%</color> / <color style='color:#f29e38;'>4.0%</color> 、この効果は最大で <b>5.0</b> 層累積できる、 <b>2.0</b> ターン継続。"
             ]
         }
     }

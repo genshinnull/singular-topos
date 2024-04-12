@@ -7,9 +7,9 @@ var _weapondesc_ = {
 var _weaponskill_ = {
     "23014": {
         "Live": {
-            "Name": "With This Evening Jade",
+            "Name": "옥을 쥐고",
             "Desc": [
-                "Increases the wearer's CRIT DMG by <color style='color:#f29e38;'>20.0%</color> / <color style='color:#f29e38;'>23.0%</color> / <color style='color:#f29e38;'>26.0%</color> / <color style='color:#f29e38;'>29.0%</color> / <color style='color:#f29e38;'>32.0%</color> . When an ally (excluding the wearer) gets attacked or loses HP, the wearer gains 1 stack of Eclipse, up to a max of <b>3.0</b> stack(s). Each stack of Eclipse increases the DMG of the wearer's next attack by <color style='color:#f29e38;'>14.0%</color> / <color style='color:#f29e38;'>16.5%</color> / <color style='color:#f29e38;'>19.0%</color> / <color style='color:#f29e38;'>21.5%</color> / <color style='color:#f29e38;'>24.0%</color> . When <b>3.0</b> stack(s) are reached, additionally enables that attack to ignore <color style='color:#f29e38;'>12.0%</color> / <color style='color:#f29e38;'>14.0%</color> / <color style='color:#f29e38;'>16.0%</color> / <color style='color:#f29e38;'>18.0%</color> / <color style='color:#f29e38;'>20.0%</color>  of the enemy's DEF. This effect will be removed after the wearer uses an attack."
+                "장착한 캐릭터의 치명타 피해가  <color style='color:#f29e38;'>20.0%</color> / <color style='color:#f29e38;'>23.0%</color> / <color style='color:#f29e38;'>26.0%</color> / <color style='color:#f29e38;'>29.0%</color> / <color style='color:#f29e38;'>32.0%</color>  증가한다. 동료가 공격을 받거나 HP를 소모하면 장착한 캐릭터는 [월식]을 1스택 획득한다. 최대 중첩수: <b>3.0</b>스택. [월식] 스택당 장착한 캐릭터의 다음번 공격이 가하는 피해가  <color style='color:#f29e38;'>14.0%</color> / <color style='color:#f29e38;'>16.5%</color> / <color style='color:#f29e38;'>19.0%</color> / <color style='color:#f29e38;'>21.5%</color> / <color style='color:#f29e38;'>24.0%</color>  증가한다. <b>3.0</b>스택까지 중첩 시, 이번 공격은 추가로 목표의 방어력을  <color style='color:#f29e38;'>12.0%</color> / <color style='color:#f29e38;'>14.0%</color> / <color style='color:#f29e38;'>16.0%</color> / <color style='color:#f29e38;'>18.0%</color> / <color style='color:#f29e38;'>20.0%</color>  무시한다. 해당 효과는 장착한 캐릭터가 공격을 발동하면 해제된다"
             ]
         }
     }

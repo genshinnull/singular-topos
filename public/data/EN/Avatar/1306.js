@@ -877,7 +877,7 @@ var _avatarskilltree_ = {
             },
             "Tree3": {
                 "Name": "Nocturne",
-                "Desc": "Increases all allies' ATK by <b><color style='color:#f29e38'>15.0%</color></b>. When there are 1/2/3 Quantum-Type allies in the team, increases Quantum-Type allies' ATK by <b><color style='color:#f29e38'>5.0%</color></b>/<b><color style='color:#f29e38'>15.0%</color></b>/<b><color style='color:#f29e38'>30.0%</color></b>.",
+                "Desc": "Increases all allies' ATK by <b><color style='color:#f29e38'>15.0%</color></b>. When there are 1/2/3 Quantum-Type allies in the team, additionally increases Quantum-Type allies' ATK by <b><color style='color:#f29e38'>5.0%</color></b>/<b><color style='color:#f29e38'>15.0%</color></b>/<b><color style='color:#f29e38'>30.0%</color></b>.",
                 "Icon": "SkillIcon_1306_SkillTree3"
             }
         }
@@ -1183,4 +1183,12 @@ var _voice_ = {
             "Voice": "Wonder where I'm needed this time?"
         }
     ]
+}
+
+var _notes_ = {
+    "1306": []
+}
+
+var _adiff_ = {
+    "1306": {}
 }

@@ -1570,3 +1570,19 @@ var _story_ = {
 var _voice_ = {
     "1315": []
 }
+
+var _notes_ = {
+    "1315": [
+        "Pocket Trickshot's Toughness Reduction boost <b>is an independent multiplier</b>.<br>It is not additive with Weakness Break Efficiency, but multiplicative.",
+        "Enhanced Basic ATK with 3 stacks Pocket Trickshot will deal ``5` Toughness Reduction, the highest in the game.",
+        "After breaking Weakness, Standoff will only be dispelled after all DMG is dealt. Therefore the ATK that triggered Weakness Break, and the Break DMG that was triggered, will both be boosted by the DMG increase provided by Standoff."
+    ]
+}
+
+var _adiff_ = {
+    "1315": {
+        "v2": [
+            "Overworld shoot distance @40m → 15m#<br>Reference: March 7th 14.4m, Bronya 14m, Qingque 12m."
+        ]
+    }
+}

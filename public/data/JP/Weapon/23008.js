@@ -7,9 +7,9 @@ var _weapondesc_ = {
 var _weaponskill_ = {
     "23008": {
         "Live": {
-            "Name": "Thorns",
+            "Name": "いばら",
             "Desc": [
-                "Increases the wearer's ATK by <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>28.0%</color> / <color style='color:#f29e38;'>32.0%</color> / <color style='color:#f29e38;'>36.0%</color> / <color style='color:#f29e38;'>40.0%</color> . After the wearer uses an attack, for each different enemy target the wearer hits, regenerates <color style='color:#f29e38;'>3.0</color> / <color style='color:#f29e38;'>3.5</color> / <color style='color:#f29e38;'>4.0</color> / <color style='color:#f29e38;'>4.5</color> / <color style='color:#f29e38;'>5.0</color>  Energy. Each attack can regenerate Energy up to <b>3.0</b> time(s) this way. After the wearer uses their Ultimate, all allies gain <color style='color:#f29e38;'>12.0</color> / <color style='color:#f29e38;'>14.0</color> / <color style='color:#f29e38;'>16.0</color> / <color style='color:#f29e38;'>18.0</color> / <color style='color:#f29e38;'>20.0</color>  SPD for 1 turn."
+                "装備キャラの攻撃力+ <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>28.0%</color> / <color style='color:#f29e38;'>32.0%</color> / <color style='color:#f29e38;'>36.0%</color> / <color style='color:#f29e38;'>40.0%</color> 。装備キャラが攻撃を行った後、異なる敵に攻撃が命中するごとにEPを <color style='color:#f29e38;'>3.0</color> / <color style='color:#f29e38;'>3.5</color> / <color style='color:#f29e38;'>4.0</color> / <color style='color:#f29e38;'>4.5</color> / <color style='color:#f29e38;'>5.0</color> 回復する。1回の攻撃で、この効果を通して最大で <b>3.0</b> 回EPを回復できる。装備キャラが必殺技を発動した後、味方全体の速度+ <color style='color:#f29e38;'>12.0</color> / <color style='color:#f29e38;'>14.0</color> / <color style='color:#f29e38;'>16.0</color> / <color style='color:#f29e38;'>18.0</color> / <color style='color:#f29e38;'>20.0</color> 、1ターン継続。"
             ]
         }
     }

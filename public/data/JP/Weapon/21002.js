@@ -7,9 +7,9 @@ var _weapondesc_ = {
 var _weaponskill_ = {
     "21002": {
         "Live": {
-            "Name": "At This Very Moment",
+            "Name": "この一時を永遠に",
             "Desc": [
-                "Increases the wearer's DEF by <color style='color:#f29e38;'>16.0%</color> / <color style='color:#f29e38;'>18.0%</color> / <color style='color:#f29e38;'>20.0%</color> / <color style='color:#f29e38;'>22.0%</color> / <color style='color:#f29e38;'>24.0%</color> . After entering battle, increases All-Type RES of all allies by <color style='color:#f29e38;'>8.0%</color> / <color style='color:#f29e38;'>9.0%</color> / <color style='color:#f29e38;'>10.0%</color> / <color style='color:#f29e38;'>11.0%</color> / <color style='color:#f29e38;'>12.0%</color> . Effects of the same type cannot stack."
+                "装備キャラの防御力+ <color style='color:#f29e38;'>16.0%</color> / <color style='color:#f29e38;'>18.0%</color> / <color style='color:#f29e38;'>20.0%</color> / <color style='color:#f29e38;'>22.0%</color> / <color style='color:#f29e38;'>24.0%</color> 。戦闘に入った後、味方全体の全耐性+ <color style='color:#f29e38;'>8.0%</color> / <color style='color:#f29e38;'>9.0%</color> / <color style='color:#f29e38;'>10.0%</color> / <color style='color:#f29e38;'>11.0%</color> / <color style='color:#f29e38;'>12.0%</color> 。同系統のスキルは重ね掛け不可。"
             ]
         }
     }

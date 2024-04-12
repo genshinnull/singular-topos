@@ -7,9 +7,9 @@ var _weapondesc_ = {
 var _weaponskill_ = {
     "21032": {
         "Live": {
-            "Name": "Secret",
+            "Name": "秘密",
             "Desc": [
-                "At the start of the battle and whenever the wearer's turn begins, one of the following effects is applied randomly: All allies' ATK increases by <color style='color:#f29e38;'>10.0%</color> / <color style='color:#f29e38;'>12.5%</color> / <color style='color:#f29e38;'>15.0%</color> / <color style='color:#f29e38;'>17.5%</color> / <color style='color:#f29e38;'>20.0%</color> , all allies' CRIT DMG increases by <color style='color:#f29e38;'>12.0%</color> / <color style='color:#f29e38;'>15.0%</color> / <color style='color:#f29e38;'>18.0%</color> / <color style='color:#f29e38;'>21.0%</color> / <color style='color:#f29e38;'>24.0%</color> , or all allies' Energy Regeneration Rate increases by <color style='color:#f29e38;'>6.0%</color> / <color style='color:#f29e38;'>7.5%</color> / <color style='color:#f29e38;'>9.0%</color> / <color style='color:#f29e38;'>10.5%</color> / <color style='color:#f29e38;'>12.0%</color> . The applied effect cannot be identical to the last effect applied, and will replace the previous effect. The applied effect will be removed when the wearer has been knocked down. Effects of the similar type cannot be stacked."
+                "戦闘開始時、および装備キャラのターンが回ってきた時、ランダムで効果を1つ発動する。この効果が発動されるたび、前回の効果を上書きする。同じ効果は連続で発動されない。効果は以下を含む：味方全体の攻撃力+ <color style='color:#f29e38;'>10.0%</color> / <color style='color:#f29e38;'>12.5%</color> / <color style='color:#f29e38;'>15.0%</color> / <color style='color:#f29e38;'>17.5%</color> / <color style='color:#f29e38;'>20.0%</color> 、味方全体の会心ダメージ+ <color style='color:#f29e38;'>12.0%</color> / <color style='color:#f29e38;'>15.0%</color> / <color style='color:#f29e38;'>18.0%</color> / <color style='color:#f29e38;'>21.0%</color> / <color style='color:#f29e38;'>24.0%</color> 、味方全体のEP回復効率+ <color style='color:#f29e38;'>6.0%</color> / <color style='color:#f29e38;'>7.5%</color> / <color style='color:#f29e38;'>9.0%</color> / <color style='color:#f29e38;'>10.5%</color> / <color style='color:#f29e38;'>12.0%</color> 。同系統のスキルは累積できず、装備キャラが戦闘不能状態になると効果は解除される。"
             ]
         }
     }

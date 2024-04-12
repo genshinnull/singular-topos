@@ -7,9 +7,9 @@ var _weapondesc_ = {
 var _weaponskill_ = {
     "20017": {
         "Live": {
-            "Name": "IPC",
+            "Name": "컴퍼니",
             "Desc": [
-                "When the wearer Breaks an enemy's Weakness, the wearer restores HP by <color style='color:#f29e38;'>12.0%</color> / <color style='color:#f29e38;'>14.0%</color> / <color style='color:#f29e38;'>16.0%</color> / <color style='color:#f29e38;'>18.0%</color> / <color style='color:#f29e38;'>20.0%</color>  of their Max HP."
+                "장착한 캐릭터는 적의 약점을 격파할 시 자신 HP 최대치  <color style='color:#f29e38;'>12.0%</color> / <color style='color:#f29e38;'>14.0%</color> / <color style='color:#f29e38;'>16.0%</color> / <color style='color:#f29e38;'>18.0%</color> / <color style='color:#f29e38;'>20.0%</color> 만큼의 HP를 회복한다"
             ]
         }
     }

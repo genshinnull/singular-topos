@@ -403,18 +403,18 @@ var _avatarskilltree_ = {
                 "DefenceAddedRatio": 0.125
             },
             "Tree1": {
-                "Name": "Battalia Crush",
-                "Desc": "If the Lightning-Lord's Hits Per Action is greater or equal to <b><color style='color:#f29e38'>6.0</color></b> in the next turn, its CRIT DMG increases by <b><color style='color:#f29e38'>25.0%</color></b> for the next turn.",
+                "Name": "적진 격파",
+                "Desc": "다음 턴에서 [신군]의 공격 단수가 <b><color style='color:#f29e38'>6.0</color></b>단 이상일 경우, 신군의 치명타 피해가 <b><color style='color:#f29e38'>25.0%</color></b> 증가한다",
                 "Icon": "SkillIcon_1204_SkillTree1"
             },
             "Tree2": {
-                "Name": "Savant Providence",
-                "Desc": "At the start of the battle, immediately regenerates <b><color style='color:#f29e38'>15.0</color></b> Energy.",
+                "Name": "사전 대비",
+                "Desc": "전투 시작 시 즉시 에너지를 <b><color style='color:#f29e38'>15.0</color></b>pt 회복한다",
                 "Icon": "SkillIcon_1204_SkillTree2"
             },
             "Tree3": {
-                "Name": "War Marshal",
-                "Desc": "After the Skill is used, the CRIT Rate increases by <b><color style='color:#f29e38'>10.0%</color></b> for <b><color style='color:#f29e38'>2.0</color></b> turn(s).",
+                "Name": "장수 파견",
+                "Desc": "전투 스킬 발동 후 치명타 확률이 <b><color style='color:#f29e38'>10.0%</color></b> 증가한다. 지속 시간: <b><color style='color:#f29e38'>2.0</color></b>턴",
                 "Icon": "SkillIcon_1204_SkillTree3"
             }
         }
@@ -425,48 +425,48 @@ var _avatarrank_ = {
     "120401": {
         "Pre": {
             "Rank": 1,
-            "Name": "Slash, Seas Split",
-            "Desc": "When Lightning-Lord attacks, the DMG multiplier on enemies adjacent to the target enemy increases by an extra amount equal to <b><color style='color:#f29e38'>25.0%</color></b> of the DMG multiplier against the target enemy.",
+            "Name": "곤륜을 파괴하는 성류 뇌격",
+            "Desc": "[신군]이 공격 발동 시 지정된 단일 적에 인접한 목표에게 가하는 피해 배율이 추가로 증가한다. 증가 수치는 주목표에게 가한 피해 배율의 <b><color style='color:#f29e38'>25.0%</color></b>이다",
             "Icon": "SkillIcon_1204_Rank1"
         }
     },
     "120402": {
         "Pre": {
             "Rank": 2,
-            "Name": "Swing, Skies Squashed",
-            "Desc": "After Lightning-Lord takes action, DMG caused by Jing Yuan's Basic ATK, Skill, and Ultimate increases by <b><color style='color:#f29e38'>20.0%</color></b> for <b><color style='color:#f29e38'>2.0</color></b> turn(s).",
+            "Name": "천지를 뒤흔드는 하늘의 창",
+            "Desc": "[신군]이 행동한 후 경원은 일반 공격, 전투 스킬, 필살기로 가하는 피해가 <b><color style='color:#f29e38'>20.0%</color></b> 증가한다. 지속 시간: <b><color style='color:#f29e38'>2.0</color></b>턴",
             "Icon": "SkillIcon_1204_Rank2"
         }
     },
     "120403": {
         "Pre": {
             "Rank": 3,
-            "Name": "Strike, Suns Subdued",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Name": "하늘을 꿰뚫는 번개",
+            "Desc": "필살기 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 일반 공격 레벨+1, 최대 Lv.<b><color style='color:#f29e38'>10</color></b>",
             "Icon": "SkillIcon_1204_Ultra"
         }
     },
     "120404": {
         "Pre": {
             "Rank": 4,
-            "Name": "Spin, Stars Sieged",
-            "Desc": "For each hit performed by the Lightning-Lord when it takes action, Jing Yuan regenerates <b><color style='color:#f29e38'>2.0</color></b> Energy.",
+            "Name": "백사에 떨어진 칼날에 감긴 구름",
+            "Desc": "[신군]의 공격은 단마다 경원의 에너지를 <b><color style='color:#f29e38'>2.0</color></b>pt 회복한다",
             "Icon": "SkillIcon_1204_Rank4"
         }
     },
     "120405": {
         "Pre": {
             "Rank": 5,
-            "Name": "Stride, Spoils Seized",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Name": "목숨을 아끼지 않는 백전 장군",
+            "Desc": "전투 스킬 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 특성 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>",
             "Icon": "SkillIcon_1204_BP"
         }
     },
     "120406": {
         "Pre": {
             "Rank": 6,
-            "Name": "Sweep, Souls Slain",
-            "Desc": "Each hit performed by the Lightning-Lord when it takes action will make the target enemy Vulnerable.<br>While Vulnerable, enemies receive <b><color style='color:#f29e38'>12.0%</color></b> more DMG until the end of the Lightning-Lord's current turn, stacking up to <b><color style='color:#f29e38'>3.0</color></b> time(s).",
+            "Name": "적을 격멸하는 위령(威霊)",
+            "Desc": "[신군]의 공격은 단마다 지정된 적을 추가로 취약 상태에 빠트린다.<br>취약 상태의 적은 받는 피해가 <b><color style='color:#f29e38'>12.0%</color></b> 증가하며, 이번 [신군] 공격 종료까지 지속된다. 해당 효과 최대 중첩수: <b><color style='color:#f29e38'>3.0</color></b>스택",
             "Icon": "SkillIcon_1204_Rank6"
         }
     }
@@ -716,4 +716,12 @@ var _voice_ = {
             "Voice": "심심하면 대국을 이어가 줄 수 있어"
         }
     ]
+}
+
+var _notes_ = {
+    "1204": []
+}
+
+var _adiff_ = {
+    "1204": {}
 }

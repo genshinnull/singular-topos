@@ -373,18 +373,18 @@ var _avatarskilltree_ = {
                 "ThunderAddedRatio": 0.08
             },
             "Tree1": {
-                "Name": "Nourished Joviality",
-                "Desc": "Tingyun's SPD increases by <b><color style='color:#f29e38'>20.0%</color></b> for 1 turn after using Skill.",
+                "Name": "留晴",
+                "Desc": "戦闘スキルを発動した時、停雲の速度+ <b><color style='color:#f29e38'>20.0%</color></b> 、1ターン継続。",
                 "Icon": "SkillIcon_1202_SkillTree1"
             },
             "Tree3": {
-                "Name": "Jubilant Passage",
-                "Desc": "Tingyun immediately regenerates <b><color style='color:#f29e38'>5.0</color></b> Energy at the start of her turn.",
+                "Name": "亨通",
+                "Desc": "停雲は自身のターンが回ってきた時、EPを <b><color style='color:#f29e38'>5.0</color></b> 回復する。",
                 "Icon": "SkillIcon_1202_SkillTree3"
             },
             "Tree2": {
-                "Name": "Knell Subdual",
-                "Desc": "Increases Basic ATK DMG by <b><color style='color:#f29e38'>40.0%</color></b>.",
+                "Name": "除災",
+                "Desc": "通常攻撃の与ダメージ+ <b><color style='color:#f29e38'>40.0%</color></b> 。",
                 "Icon": "SkillIcon_1202_SkillTree2"
             }
         }
@@ -395,48 +395,48 @@ var _avatarrank_ = {
     "120201": {
         "Pre": {
             "Rank": 1,
-            "Name": "Windfall of Lucky Springs",
-            "Desc": "After using their Ultimate, the ally with Benediction gains a <b><color style='color:#f29e38'>20.0%</color></b> increase in SPD for 1 turn.",
+            "Name": "春風吹きて時運巡る",
+            "Desc": "「賜福」を与えられた味方単体は、必殺技を発動した後に速度+ <b><color style='color:#f29e38'>20.0%</color></b> 、1ターン継続。",
             "Icon": "SkillIcon_1202_Rank1"
         }
     },
     "120202": {
         "Pre": {
             "Rank": 2,
-            "Name": "Gainfully Gives, Givingly Gains",
-            "Desc": "The ally with Benediction regenerates <b><color style='color:#f29e38'>5.0</color></b> Energy after defeating an enemy. This effect can only be triggered once per turn.",
+            "Name": "君子の恩恵<br>微笑みを以て承るべき",
+            "Desc": "「賜福」を与えられた味方単体は、敵を倒した時にEPを <b><color style='color:#f29e38'>5.0</color></b> 回復する、この効果はターンが回ってくるたびに1回まで発動できる。",
             "Icon": "SkillIcon_1202_Rank2"
         }
     },
     "120203": {
         "Pre": {
             "Rank": 3,
-            "Name": "Halcyon Bequest",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Name": "青丘の遺恩",
+            "Desc": "必殺技のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。通常攻撃のLv.+1、最大Lv. <b><color style='color:#f29e38'>10</color></b> まで。",
             "Icon": "SkillIcon_1202_Ultra"
         }
     },
     "120204": {
         "Pre": {
             "Rank": 4,
-            "Name": "Jovial Versatility",
-            "Desc": "The DMG multiplier provided by Benediction increases by <b><color style='color:#f29e38'>20.0%</color></b>.",
+            "Name": "情勢を読み<br>変化せし鳴火",
+            "Desc": "「賜福」の付加ダメージ倍率+ <b><color style='color:#f29e38'>20.0%</color></b> 。",
             "Icon": "SkillIcon_1202_Rank4"
         }
     },
     "120205": {
         "Pre": {
             "Rank": 5,
-            "Name": "Sauntering Coquette",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Name": "綏んずる狐魅",
+            "Desc": "戦闘スキルのLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。天賦のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。",
             "Icon": "SkillIcon_1202_BP"
         }
     },
     "120206": {
         "Pre": {
             "Rank": 6,
-            "Name": "Peace Brings Wealth to All",
-            "Desc": "Ultimate regenerates <b><color style='color:#f29e38'>10.0</color></b> more Energy for the target ally.",
+            "Name": "和気生財",
+            "Desc": "必殺技で味方のEPをさらに <b><color style='color:#f29e38'>10.0</color></b> 回復する。",
             "Icon": "SkillIcon_1202_Rank6"
         }
     }
@@ -674,4 +674,12 @@ var _voice_ = {
             "Voice": "どちらへ行かれます？ご案内しましょうか。"
         }
     ]
+}
+
+var _notes_ = {
+    "1202": []
+}
+
+var _adiff_ = {
+    "1202": {}
 }

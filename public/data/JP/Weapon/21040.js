@@ -7,9 +7,9 @@ var _weapondesc_ = {
 var _weaponskill_ = {
     "21040": {
         "Live": {
-            "Name": "Stratagem",
+            "Name": "征服",
             "Desc": [
-                "Increases the wearer's ATK by <color style='color:#f29e38;'>16.0%</color> / <color style='color:#f29e38;'>18.0%</color> / <color style='color:#f29e38;'>20.0%</color> / <color style='color:#f29e38;'>22.0%</color> / <color style='color:#f29e38;'>24.0%</color> . When the wearer uses an attack and at least 2 attacked enemies have the corresponding Weakness, the wearer's CRIT DMG increases by <color style='color:#f29e38;'>20.0%</color> / <color style='color:#f29e38;'>25.0%</color> / <color style='color:#f29e38;'>30.0%</color> / <color style='color:#f29e38;'>35.0%</color> / <color style='color:#f29e38;'>40.0%</color> , lasting for <b>2.0</b> turn(s)."
+                "装備キャラの攻撃力+ <color style='color:#f29e38;'>16.0%</color> / <color style='color:#f29e38;'>18.0%</color> / <color style='color:#f29e38;'>20.0%</color> / <color style='color:#f29e38;'>22.0%</color> / <color style='color:#f29e38;'>24.0%</color> 。装備キャラが攻撃を行った後、攻撃を受けた敵のうち、装備キャラの属性に対応する弱点属性を持つ敵が2体以上の場合、装備キャラの会心ダメージ+ <color style='color:#f29e38;'>20.0%</color> / <color style='color:#f29e38;'>25.0%</color> / <color style='color:#f29e38;'>30.0%</color> / <color style='color:#f29e38;'>35.0%</color> / <color style='color:#f29e38;'>40.0%</color> 、 <b>2.0</b> ターン継続。"
             ]
         }
     }

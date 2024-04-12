@@ -7,9 +7,9 @@ var _weapondesc_ = {
 var _weaponskill_ = {
     "20010": {
         "Live": {
-            "Name": "Revitalization",
+            "Name": "부흥",
             "Desc": [
-                "When the wearer unleashes their Ultimate, they restore HP by <color style='color:#f29e38;'>18.0%</color> / <color style='color:#f29e38;'>21.0%</color> / <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>27.0%</color> / <color style='color:#f29e38;'>30.0%</color>  of their Max HP."
+                "장착한 캐릭터가 필살기 발동 시 HP 최대치  <color style='color:#f29e38;'>18.0%</color> / <color style='color:#f29e38;'>21.0%</color> / <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>27.0%</color> / <color style='color:#f29e38;'>30.0%</color> 만큼의 HP를 회복한다"
             ]
         }
     }

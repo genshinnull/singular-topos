@@ -7,9 +7,9 @@ var _weapondesc_ = {
 var _weaponskill_ = {
     "21035": {
         "Live": {
-            "Name": "Hypothesis",
+            "Name": "가설",
             "Desc": [
-                "Increases the wearer's Break Effect by <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>30.0%</color> / <color style='color:#f29e38;'>36.0%</color> / <color style='color:#f29e38;'>42.0%</color> / <color style='color:#f29e38;'>48.0%</color> . After using Basic ATK, restores HP for the wearer by an amount equal to <color style='color:#f29e38;'>2.0%</color> / <color style='color:#f29e38;'>2.5%</color> / <color style='color:#f29e38;'>3.0%</color> / <color style='color:#f29e38;'>3.5%</color> / <color style='color:#f29e38;'>4.0%</color>  of Max HP plus <b>800.0</b>."
+                "장착한 캐릭터의 격파 특수효과가  <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>30.0%</color> / <color style='color:#f29e38;'>36.0%</color> / <color style='color:#f29e38;'>42.0%</color> / <color style='color:#f29e38;'>48.0%</color>  증가한다. 일반 공격 발동 후, 장착한 캐릭터는 HP 최대치의  <color style='color:#f29e38;'>2.0%</color> / <color style='color:#f29e38;'>2.5%</color> / <color style='color:#f29e38;'>3.0%</color> / <color style='color:#f29e38;'>3.5%</color> / <color style='color:#f29e38;'>4.0%</color> +<b>800.0</b>pt만큼 HP를 회복한다"
             ]
         }
     }

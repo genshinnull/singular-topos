@@ -7,9 +7,9 @@ var _weapondesc_ = {
 var _weaponskill_ = {
     "20012": {
         "Live": {
-            "Name": "Fleet Triumph",
+            "Name": "속결",
             "Desc": [
-                "After the wearer uses attacks or gets hit, additionally regenerates <color style='color:#f29e38;'>4.0</color> / <color style='color:#f29e38;'>5.0</color> / <color style='color:#f29e38;'>6.0</color> / <color style='color:#f29e38;'>7.0</color> / <color style='color:#f29e38;'>8.0</color>  Energy. This effect cannot be repeatedly triggered in a single turn."
+                "장착한 캐릭터가 공격 발동 혹은 피격 후 추가로 에너지를  <color style='color:#f29e38;'>4.0</color> / <color style='color:#f29e38;'>5.0</color> / <color style='color:#f29e38;'>6.0</color> / <color style='color:#f29e38;'>7.0</color> / <color style='color:#f29e38;'>8.0</color> pt 회복한다. 해당 효과는 단일 턴 내 중복 발동되지 않는다"
             ]
         }
     }

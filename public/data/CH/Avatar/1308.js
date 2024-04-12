@@ -3841,6 +3841,28 @@ var _avatarskilltree_ = {
                 "Desc": "终结技的【啼泽雨斩】击中持有【集真赤】的敌方目标时，使黄泉造成的伤害提高 <b><color style='color:#f29e38'>30.0%</color></b> ，该效果最多叠加 <b><color style='color:#f29e38'>3.0</color></b> 层，持续 <b><color style='color:#f29e38'>3.0</color></b> 回合，并在发动【黄泉返渡】时额外造成 <b><color style='color:#f29e38'>6.0</color></b> 次伤害，每次伤害对敌方随机单体造成等同于黄泉 <b><color style='color:#f29e38'>25.0%</color></b> 攻击力的雷属性伤害，该伤害视为终结技伤害。",
                 "Icon": "SkillIcon_1308_SkillTree3"
             }
+        },
+        "Live": {
+            "Add": {
+                "AttackAddedRatio": 0.28,
+                "CriticalDamageBase": 0.24,
+                "ThunderAddedRatio": 0.08
+            },
+            "Tree1": {
+                "Name": "赤鬼",
+                "Desc": "战斗开始时，立即获得 <b><color style='color:#f29e38'>5.0</color></b> 点【残梦】，并为随机1名敌方附上 <b><color style='color:#f29e38'>5.0</color></b> 层【集真赤】。当【残梦】达到上限时，每溢出1点【残梦】获得1层【四相断我】，使【四相断我】最多可以叠加至 <b><color style='color:#f29e38'>3.0</color></b> 层。",
+                "Icon": "SkillIcon_1308_SkillTree1"
+            },
+            "Tree2": {
+                "Name": "奈落",
+                "Desc": "我方队伍中存在1名/2名除黄泉之外的「虚无」命途角色时，使黄泉普攻、战技、终结技造成的伤害为原伤害的 <b><color style='color:#f29e38'>115.0%</color></b> / <b><color style='color:#f29e38'>160.0%</color></b> 。",
+                "Icon": "SkillIcon_1308_SkillTree2"
+            },
+            "Tree3": {
+                "Name": "雷心",
+                "Desc": "终结技的【啼泽雨斩】击中持有【集真赤】的敌方目标时，使黄泉造成的伤害提高 <b><color style='color:#f29e38'>30.0%</color></b> ，该效果最多叠加 <b><color style='color:#f29e38'>3.0</color></b> 层，持续 <b><color style='color:#f29e38'>3.0</color></b> 回合，并在发动【黄泉返渡】时额外造成 <b><color style='color:#f29e38'>6.0</color></b> 次伤害，每次伤害对敌方随机单体造成等同于黄泉 <b><color style='color:#f29e38'>25.0%</color></b> 攻击力的雷属性伤害，该伤害视为终结技伤害。",
+                "Icon": "SkillIcon_1308_SkillTree3"
+            }
         }
     }
 }
@@ -3866,6 +3888,12 @@ var _avatarrank_ = {
             "Icon": "SkillIcon_1308_Rank1"
         },
         "v4": {
+            "Rank": 1,
+            "Name": "高天寥落真言始",
+            "Desc": "对处于负面效果的敌方目标造成伤害时暴击率提高 <b><color style='color:#f29e38'>18.0%</color></b> 。",
+            "Icon": "SkillIcon_1308_Rank1"
+        },
+        "Live": {
             "Rank": 1,
             "Name": "高天寥落真言始",
             "Desc": "对处于负面效果的敌方目标造成伤害时暴击率提高 <b><color style='color:#f29e38'>18.0%</color></b> 。",
@@ -3896,6 +3924,12 @@ var _avatarrank_ = {
             "Name": "霆鼓俱寂，瑟风亦止",
             "Desc": "行迹【奈落】最高数值所需求「虚无」命途角色的数量减少1名，自身回合开始时获得1点【残梦】，同时为【集真赤】最多的敌方附上1层【集真赤】。",
             "Icon": "SkillIcon_1308_Rank2"
+        },
+        "Live": {
+            "Rank": 2,
+            "Name": "霆鼓俱寂，瑟风亦止",
+            "Desc": "行迹【奈落】最高数值所需求「虚无」命途角色的数量减少1名，自身回合开始时获得1点【残梦】，同时为【集真赤】最多的敌方附上1层【集真赤】。",
+            "Icon": "SkillIcon_1308_Rank2"
         }
     },
     "130803": {
@@ -3918,6 +3952,12 @@ var _avatarrank_ = {
             "Icon": "SkillIcon_1308_Ultra"
         },
         "v4": {
+            "Rank": 3,
+            "Name": "寒肃惊永蛰",
+            "Desc": "终结技等级+2，最多不超过 <b><color style='color:#f29e38'>15</color></b> 级，普攻等级+1，最多不超过 <b><color style='color:#f29e38'>10</color></b> 级。",
+            "Icon": "SkillIcon_1308_Ultra"
+        },
+        "Live": {
             "Rank": 3,
             "Name": "寒肃惊永蛰",
             "Desc": "终结技等级+2，最多不超过 <b><color style='color:#f29e38'>15</color></b> 级，普攻等级+1，最多不超过 <b><color style='color:#f29e38'>10</color></b> 级。",
@@ -3948,6 +3988,12 @@ var _avatarrank_ = {
             "Name": "亘焰燎照镜中人",
             "Desc": "在敌方目标进入战斗时，使其陷入终结技伤害易伤状态，受到的终结技伤害提高 <b><color style='color:#f29e38'>8.0%</color></b> 。",
             "Icon": "SkillIcon_1308_Rank4"
+        },
+        "Live": {
+            "Rank": 4,
+            "Name": "亘焰燎照镜中人",
+            "Desc": "在敌方目标进入战斗时，使其陷入终结技伤害易伤状态，受到的终结技伤害提高 <b><color style='color:#f29e38'>8.0%</color></b> 。",
+            "Icon": "SkillIcon_1308_Rank4"
         }
     },
     "130805": {
@@ -3974,6 +4020,12 @@ var _avatarrank_ = {
             "Name": "崇岩支离，千身飘零",
             "Desc": "战技等级+2，最多不超过 <b><color style='color:#f29e38'>15</color></b> 级，天赋等级+2，最多不超过 <b><color style='color:#f29e38'>15</color></b> 级。",
             "Icon": "SkillIcon_1308_BP"
+        },
+        "Live": {
+            "Rank": 5,
+            "Name": "崇岩支离，千身飘零",
+            "Desc": "战技等级+2，最多不超过 <b><color style='color:#f29e38'>15</color></b> 级，天赋等级+2，最多不超过 <b><color style='color:#f29e38'>15</color></b> 级。",
+            "Icon": "SkillIcon_1308_BP"
         }
     },
     "130806": {
@@ -3996,6 +4048,12 @@ var _avatarrank_ = {
             "Icon": "SkillIcon_1308_Rank6"
         },
         "v4": {
+            "Rank": 6,
+            "Name": "灾咎解桎梏",
+            "Desc": "黄泉造成的终结技伤害全属性抗性穿透提高 <b><color style='color:#f29e38'>20.0%</color></b> ，施放普攻、战技造成的伤害同时视为终结技伤害，并无视弱点属性削减敌方韧性。击破弱点时，触发雷属性的弱点击破效果。",
+            "Icon": "SkillIcon_1308_Rank6"
+        },
+        "Live": {
             "Rank": 6,
             "Name": "灾咎解桎梏",
             "Desc": "黄泉造成的终结技伤害全属性抗性穿透提高 <b><color style='color:#f29e38'>20.0%</color></b> ，施放普攻、战技造成的伤害同时视为终结技伤害，并无视弱点属性削减敌方韧性。击破弱点时，触发雷属性的弱点击破效果。",
@@ -4260,4 +4318,31 @@ var _voice_ = {
             "Voice": "留下回忆之处，触着碰着，都是带刺的花……"
         }
     ]
+}
+
+var _notes_ = {
+    "1308": [
+        "行迹 #3【雷心】的额外伤害没有削韧。"
+    ]
+}
+
+var _adiff_ = {
+    "1308": {
+        "v4": [
+            "``星魂 $1`【四相断我】叠加 3 层的效果改为行迹的一部分，此星魂删除该效果",
+            "``星魂 $4`终结技易伤 12% → 8%",
+            "``星魂 $6`终结技暴击伤害提高 60% → 终结技全属性抗性穿透提高 20%，且普攻、战技造成的伤害也会无视敌方的弱点属性进行削韧"
+        ],
+        "v3": [
+            "``星魂 $1`增加效果：当【残梦】达到上限时，每溢出1点【残梦】获得1层【四相断我】，使【四相断我】最多可以叠加至 <b>@3.0#</b> 层。",
+            "``星魂 $4`终结技易伤状态：黄泉施放终结技时触发，持续 3 回合 → 敌方出现时就施加，永久持续"
+        ],
+        "v2": [
+            "``行迹 $1`战斗开始时，立即获得 4 → 5 点【残梦】，并为随机1名敌方附上 4 → 5 层【集真赤】。",
+            "``星魂 $4`施放终结技时，敌方全体陷入的终结技伤害易伤，持续时间 2 → 3 回合。",
+            "``终结技`消去【集真赤】时的伤害倍率提高效果，最多计入 4 层。",
+            "``秘技进入战斗后，对敌方全体造成 80% 攻击力的伤害，和 2 点雷属性削韧 <br>   ↓<br> 每个波次开始时，对敌方全体造成 200% 攻击力的伤害，和 2 点全属性削韧。",
+            "``秘技进入战斗后获得 2 点【残梦】，对敌方随机单体施加 2 层【集真赤】 <br>   ↓<br> 每个波次开始时，下次施放终结技后获得 1 点【残梦】，对敌方随机单体施加 1 层【集真赤】。"
+        ]
+    }
 }

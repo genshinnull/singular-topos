@@ -7,9 +7,9 @@ var _weapondesc_ = {
 var _weaponskill_ = {
     "20016": {
         "Live": {
-            "Name": "Legion",
+            "Name": "レギオン",
             "Desc": [
-                "If the wearer's current HP is lower than <b>80.0%</b>, CRIT Rate increases by <color style='color:#f29e38;'>12.0%</color> / <color style='color:#f29e38;'>15.0%</color> / <color style='color:#f29e38;'>18.0%</color> / <color style='color:#f29e38;'>21.0%</color> / <color style='color:#f29e38;'>24.0%</color> ."
+                "装備キャラの残りHPが <b>80.0%</b> 未満の場合、会心率+ <color style='color:#f29e38;'>12.0%</color> / <color style='color:#f29e38;'>15.0%</color> / <color style='color:#f29e38;'>18.0%</color> / <color style='color:#f29e38;'>21.0%</color> / <color style='color:#f29e38;'>24.0%</color> 。"
             ]
         }
     }

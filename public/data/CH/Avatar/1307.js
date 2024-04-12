@@ -1058,7 +1058,7 @@ var _avatarskilltree_ = {
             },
             "Tree2": {
                 "Name": "杯底端倪",
-                "Desc": "在敌方目标进入战斗时，有 <b><color style='color:#f29e38'>65.0%</color></b> 的基础概率陷入1层【奥迹】。敌方目标在我方单次攻击内每受到1次持续伤害，有 <b><color style='color:#f29e38'>65.0%</color></b> 的基础概率陷入1层【奥迹】，单次攻击内最多陷入 <b><color style='color:#f29e38'>3.0</color></b> 层。",
+                "Desc": "在敌方目标进入战斗时，有 <b><color style='color:#f29e38'>65.0%</color></b> 的基础概率陷入1层【奥迹】。<br>敌方目标在我方单次攻击内每受到1次持续伤害，有 <b><color style='color:#f29e38'>65.0%</color></b> 的基础概率陷入1层【奥迹】，单次攻击内最多陷入 <b><color style='color:#f29e38'>3.0</color></b> 层。",
                 "Icon": "SkillIcon_1307_SkillTree2"
             },
             "Tree3": {
@@ -1385,4 +1385,12 @@ var _voice_ = {
             "Voice": "这里的过去很有趣…要找个地方聊聊吗？"
         }
     ]
+}
+
+var _notes_ = {
+    "1307": []
+}
+
+var _adiff_ = {
+    "1307": {}
 }

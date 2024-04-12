@@ -405,18 +405,18 @@ var _avatarskilltree_ = {
                 "StatusResistanceBase": 0.1
             },
             "Tree2": {
-                "Name": "Defensive Position",
-                "Desc": "Using Ultimate additionally regenerates <b><color style='color:#f29e38'>10.0</color></b> Energy.",
+                "Name": "후공",
+                "Desc": "필살기 발동 시 추가로 에너지를 <b><color style='color:#f29e38'>10.0</color></b>pt 회복한다",
                 "Icon": "SkillIcon_1108_SkillTree2"
             },
             "Tree3": {
-                "Name": "Spice Up",
-                "Desc": "Enemies with Wind Shear effect deal <b><color style='color:#f29e38'>15.0%</color></b> less DMG to Sampo.",
+                "Name": "첨가",
+                "Desc": "풍화 상태의 적이 삼포에게 가하는 피해가 <b><color style='color:#f29e38'>15.0%</color></b> 감소한다",
                 "Icon": "SkillIcon_1108_SkillTree3"
             },
             "Tree1": {
-                "Name": "Trap",
-                "Desc": "Extends the duration of Wind Shear caused by Talent by <b><color style='color:#f29e38'>1.0</color></b> turn(s).",
+                "Name": "올가미",
+                "Desc": "특성으로 적이 풍화 상태에 빠지는 지속 시간이 <b><color style='color:#f29e38'>1.0</color></b>턴 증가한다",
                 "Icon": "SkillIcon_1108_SkillTree1"
             }
         }
@@ -427,48 +427,48 @@ var _avatarrank_ = {
     "110801": {
         "Pre": {
             "Rank": 1,
-            "Name": "Rising Love",
-            "Desc": "When using Skill, deals DMG for <b><color style='color:#f29e38'>1.0</color></b> extra time(s) to a random enemy.",
+            "Name": "곱절의 사랑",
+            "Desc": "전투 스킬 발동 시 임의의 단일 적에게 추가로 <b><color style='color:#f29e38'>1.0</color></b>회 피해를 가한다",
             "Icon": "SkillIcon_1108_Rank1"
         }
     },
     "110802": {
         "Pre": {
             "Rank": 2,
-            "Name": "Infectious Enthusiasm",
-            "Desc": "Defeating an enemy with Wind Shear has a <b><color style='color:#f29e38'>100.0%</color></b> base chance to inflict all enemies with <b><color style='color:#f29e38'>1.0</color></b> stack(s) of Wind Shear, equivalent to the Talent's Wind Shear.",
+            "Name": "전염되는 열정",
+            "Desc": "풍화 상태의 적 처치 시 모든 적은 <b><color style='color:#f29e38'>100.0%</color></b>의 기본 확률로 특성만큼의 풍화 상태를 <b><color style='color:#f29e38'>1.0</color></b>스택 중첩한다",
             "Icon": "SkillIcon_1108_Rank2"
         }
     },
     "110803": {
         "Pre": {
             "Rank": 3,
-            "Name": "Big Money!",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Name": "큰 돈!",
+            "Desc": "전투 스킬 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 일반 공격 레벨+1, 최대 Lv.<b><color style='color:#f29e38'>10</color></b>",
             "Icon": "SkillIcon_1108_BP"
         }
     },
     "110804": {
         "Pre": {
             "Rank": 4,
-            "Name": "The Deeper the Love, the Stronger the Hate",
-            "Desc": "When Skill hits an enemy with <b><color style='color:#f29e38'>5.0</color></b> or more stack(s) of Wind Shear, the enemy immediately takes <b><color style='color:#f29e38'>8.0%</color></b> of current Wind Shear DMG.",
+            "Name": "사랑할수록 커지는 증오",
+            "Desc": "전투 스킬이 풍화 상태를 <b><color style='color:#f29e38'>5.0</color></b>스택 이상 보유한 적을 명중할 시 보유한 풍화 상태는 즉시 기존 피해 <b><color style='color:#f29e38'>8.0%</color></b>만큼의 피해를 준다",
             "Icon": "SkillIcon_1108_Rank4"
         }
     },
     "110805": {
         "Pre": {
             "Rank": 5,
-            "Name": "Huuuuge Money!",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Name": "엄청난 돈!",
+            "Desc": "필살기 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 특성 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>",
             "Icon": "SkillIcon_1108_Ultra"
         }
     },
     "110806": {
         "Pre": {
             "Rank": 6,
-            "Name": "Increased Spending",
-            "Desc": "Talent's Wind Shear DMG multiplier increases by <b><color style='color:#f29e38'>15.0%</color></b>.",
+            "Name": "커진 씀씀이",
+            "Desc": "특성이 부여한 풍화 상태의 피해 배율이 <b><color style='color:#f29e38'>15.0%</color></b> 증가한다",
             "Icon": "SkillIcon_1108_Rank6"
         }
     }
@@ -698,4 +698,12 @@ var _voice_ = {
             "Voice": "삼포가 있는 곳엔 비즈니스가 있지"
         }
     ]
+}
+
+var _notes_ = {
+    "1108": []
+}
+
+var _adiff_ = {
+    "1108": {}
 }

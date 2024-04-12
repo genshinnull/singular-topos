@@ -7,9 +7,9 @@ var _weapondesc_ = {
 var _weaponskill_ = {
     "21029": {
         "Live": {
-            "Name": "A Discourse in Arms",
+            "Name": "交わす拳、言葉の如く",
             "Desc": [
-                "After the wearer uses Basic ATK or Skill, deals Additional DMG equal to <color style='color:#f29e38;'>48.0%</color> / <color style='color:#f29e38;'>60.0%</color> / <color style='color:#f29e38;'>72.0%</color> / <color style='color:#f29e38;'>84.0%</color> / <color style='color:#f29e38;'>96.0%</color>  of the wearer's ATK to a random enemy that has been attacked."
+                "装備キャラが通常攻撃または戦闘スキルを発動した後、攻撃を受けた敵からランダムに1体選択し、装備キャラの攻撃力 <color style='color:#f29e38;'>48.0%</color> / <color style='color:#f29e38;'>60.0%</color> / <color style='color:#f29e38;'>72.0%</color> / <color style='color:#f29e38;'>84.0%</color> / <color style='color:#f29e38;'>96.0%</color> 分の付加ダメージを与える。"
             ]
         }
     }

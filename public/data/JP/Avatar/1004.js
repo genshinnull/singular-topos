@@ -392,18 +392,18 @@ var _avatarskilltree_ = {
                 "StatusResistanceBase": 0.1
             },
             "Tree1": {
-                "Name": "Retribution",
-                "Desc": "When using Ultimate, there is a <b><color style='color:#f29e38'>100.0%</color></b> base chance to increase the DMG received by the targets by <b><color style='color:#f29e38'>12.0%</color></b> for <b><color style='color:#f29e38'>2.0</color></b> turn(s).",
+                "Name": "懲戒",
+                "Desc": "必殺技を発動した時、 <b><color style='color:#f29e38'>100.0%</color></b> の基礎確率で敵の被ダメージ+ <b><color style='color:#f29e38'>12.0%</color></b> 、 <b><color style='color:#f29e38'>2.0</color></b> ターン継続。",
                 "Icon": "SkillIcon_1004_SkillTree1"
             },
             "Tree2": {
-                "Name": "Judgment",
-                "Desc": "Using Ultimate additionally regenerates <b><color style='color:#f29e38'>10.0</color></b> Energy.",
+                "Name": "審判",
+                "Desc": "必殺技を発動した時、さらにEPを <b><color style='color:#f29e38'>10.0</color></b> 回復する。",
                 "Icon": "SkillIcon_1004_SkillTree2"
             },
             "Tree3": {
-                "Name": "Punishment",
-                "Desc": "Deals <b><color style='color:#f29e38'>20.0%</color></b> more DMG to enemies inflicted with Weakness Break.",
+                "Name": "裁決",
+                "Desc": "弱点撃破された敵に対して与ダメージ+ <b><color style='color:#f29e38'>20.0%</color></b> 。",
                 "Icon": "SkillIcon_1004_SkillTree3"
             }
         }
@@ -414,48 +414,48 @@ var _avatarrank_ = {
     "100401": {
         "Pre": {
             "Rank": 1,
-            "Name": "Legacy of Honor",
-            "Desc": "After Welt uses his Ultimate, his abilities are enhanced. The next <b><color style='color:#f29e38'>2.0</color></b> time(s) he uses his Basic ATK or Skill, deals Additional DMG to the target equal to <b><color style='color:#f29e38'>50.0%</color></b> of his Basic ATK's DMG multiplier or <b><color style='color:#f29e38'>80.0%</color></b> of his Skill's DMG multiplier respectively.",
+            "Name": "名の継承",
+            "Desc": "必殺技を発動した後、ヴェルトは強化を獲得、以後 <b><color style='color:#f29e38'>2.0</color></b> 回の通常攻撃/戦闘スキルはさらに敵に付加ダメージを1回与える。通常攻撃の付加ダメージは通常攻撃のダメージ倍率の <b><color style='color:#f29e38'>50.0%</color></b> 、戦闘スキルの付加ダメージは戦闘スキルのダメージ倍率の <b><color style='color:#f29e38'>80.0%</color></b> となる。",
             "Icon": "SkillIcon_1004_Rank1"
         }
     },
     "100402": {
         "Pre": {
             "Rank": 2,
-            "Name": "Conflux of Stars",
-            "Desc": "When his Talent is triggered, Welt regenerates <b><color style='color:#f29e38'>3.0</color></b> Energy.",
+            "Name": "星の凝集",
+            "Desc": "天賦発動時、ヴェルトはEPを <b><color style='color:#f29e38'>3.0</color></b> 回復する。",
             "Icon": "SkillIcon_1004_Rank2"
         }
     },
     "100403": {
         "Pre": {
             "Rank": 3,
-            "Name": "Prayer of Peace",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Name": "平和の願い",
+            "Desc": "戦闘スキルのLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。通常攻撃のLv.+1、最大Lv. <b><color style='color:#f29e38'>10</color></b> まで。",
             "Icon": "SkillIcon_1004_BP"
         }
     },
     "100404": {
         "Pre": {
             "Rank": 4,
-            "Name": "Appellation of Justice",
-            "Desc": "Base chance for Skill to inflict SPD Reduction increases by <b><color style='color:#f29e38'>35.0%</color></b>.",
+            "Name": "義の旗標",
+            "Desc": "戦闘スキルを発動した時、攻撃を受けた敵の速度をダウンさせる基礎確率+ <b><color style='color:#f29e38'>35.0%</color></b> 。",
             "Icon": "SkillIcon_1004_Rank4"
         }
     },
     "100405": {
         "Pre": {
             "Rank": 5,
-            "Name": "Power of Kindness",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Name": "善の力",
+            "Desc": "必殺技のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。天賦のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。",
             "Icon": "SkillIcon_1004_Ultra"
         }
     },
     "100406": {
         "Pre": {
             "Rank": 6,
-            "Name": "Prospect of Glory",
-            "Desc": "When using Skill, deals DMG for 1 extra time to a random enemy.",
+            "Name": "光ある未来",
+            "Desc": "戦闘スキルを発動した時、さらにランダムな敵単体にダメージを1回与える。",
             "Icon": "SkillIcon_1004_Rank6"
         }
     }
@@ -681,4 +681,12 @@ var _voice_ = {
             "Voice": "目的地は…君たちが決めればいい。"
         }
     ]
+}
+
+var _notes_ = {
+    "1004": []
+}
+
+var _adiff_ = {
+    "1004": {}
 }

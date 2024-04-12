@@ -375,18 +375,18 @@ var _avatarskilltree_ = {
                 "DefenceAddedRatio": 0.125
             },
             "Tree1": {
-                "Name": "Integrity",
-                "Desc": "Gepard has a higher chance to be attacked by enemies.<br><br>Hidden Stat: 3.0",
+                "Name": "강직",
+                "Desc": "게파드가 적에게 피격될 확률이 증가한다",
                 "Icon": "SkillIcon_1104_SkillTree1"
             },
             "Tree2": {
-                "Name": "Commander",
-                "Desc": "When \"Unyielding Will\" is triggered, Gepard's Energy will be restored to <b><color style='color:#f29e38'>100%</color></b>.",
+                "Name": "지휘관",
+                "Desc": "[불굴의 몸] 발동 후 게파드의 에너지가 즉시 <b><color style='color:#f29e38'>100%</color></b>까지 회복된다",
                 "Icon": "SkillIcon_1104_SkillTree2"
             },
             "Tree3": {
-                "Name": "Fighting Spirit",
-                "Desc": "Gepard's ATK increases by <b><color style='color:#f29e38'>35.0%</color></b> of his current DEF. This effect will refresh at the start of each turn.",
+                "Name": "전의",
+                "Desc": "게파드의 공격력이 현재 방어력의 <b><color style='color:#f29e38'>35.0%</color></b>만큼 증가하며, 턴이 시작될 때마다 갱신된다",
                 "Icon": "SkillIcon_1104_SkillTree3"
             }
         }
@@ -397,48 +397,48 @@ var _avatarrank_ = {
     "110401": {
         "Pre": {
             "Rank": 1,
-            "Name": "Due Diligence",
-            "Desc": "When using Skill, increases the base chance to Freeze target enemy by <b><color style='color:#f29e38'>35.0%</color></b>.",
+            "Name": "근면 성실",
+            "Desc": "전투 스킬 발동 시 피격된 적이 빙결 상태에 빠질 기본 확률이 <b><color style='color:#f29e38'>35.0%</color></b> 증가한다",
             "Icon": "SkillIcon_1104_Rank1"
         }
     },
     "110402": {
         "Pre": {
             "Rank": 2,
-            "Name": "Lingering Cold",
-            "Desc": "After an enemy Frozen by Skill is unfrozen, their SPD is reduced by <b><color style='color:#f29e38'>20.0%</color></b> for <b><color style='color:#f29e38'>1.0</color></b> turn(s).",
+            "Name": "남은 추위",
+            "Desc": "전투 스킬로 적에게 부여한 빙결 상태가 해제된 후 목표의 속도가 <b><color style='color:#f29e38'>20.0%</color></b> 감소한다. 지속 시간: <b><color style='color:#f29e38'>1.0</color></b>턴",
             "Icon": "SkillIcon_1104_Rank2"
         }
     },
     "110403": {
         "Pre": {
             "Rank": 3,
-            "Name": "Never Surrender",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Name": "난공불락",
+            "Desc": "필살기 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 특성 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>",
             "Icon": "SkillIcon_1104_Ultra"
         }
     },
     "110404": {
         "Pre": {
             "Rank": 4,
-            "Name": "Faith Moves Mountains",
-            "Desc": "When Gepard is in battle, all allies' Effect RES increases by <b><color style='color:#f29e38'>20.0%</color></b>.",
+            "Name": "지성이면 감천",
+            "Desc": "게파드가 필드에 있으면 모든 아군의 효과 저항이 <b><color style='color:#f29e38'>20.0%</color></b> 증가한다",
             "Icon": "SkillIcon_1104_Rank4"
         }
     },
     "110405": {
         "Pre": {
             "Rank": 5,
-            "Name": "Cold Iron Fist",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Name": "강철 같은 주먹",
+            "Desc": "전투 스킬 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 일반 공격 레벨+1, 최대 Lv.<b><color style='color:#f29e38'>10</color></b>",
             "Icon": "SkillIcon_1104_BP"
         }
     },
     "110406": {
         "Pre": {
             "Rank": 6,
-            "Name": "Unyielding Resolve",
-            "Desc": "When his Talent is triggered, Gepard immediately takes action again and restores extra HP equal to <b><color style='color:#f29e38'>50.0%</color></b> of his Max HP.",
+            "Name": "불굴의 결의",
+            "Desc": "특성 발동 시 게파드가 즉시 행동하고, 현재 HP의 회복량이 자신 HP 최대치의 <b><color style='color:#f29e38'>50.0%</color></b>만큼 추가로 증가한다",
             "Icon": "SkillIcon_1104_Rank6"
         }
     }
@@ -656,4 +656,12 @@ var _voice_ = {
             "Voice": "순찰하는 동안 휴식 좀 취해"
         }
     ]
+}
+
+var _notes_ = {
+    "1104": []
+}
+
+var _adiff_ = {
+    "1104": {}
 }

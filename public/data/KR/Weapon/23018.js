@@ -7,9 +7,9 @@ var _weapondesc_ = {
 var _weaponskill_ = {
     "23018": {
         "Live": {
-            "Name": "A Knight's Pilgrimage",
+            "Name": "기사의 순례",
             "Desc": [
-                "Increases the wearer's CRIT DMG by <color style='color:#f29e38;'>36.0%</color> / <color style='color:#f29e38;'>42.0%</color> / <color style='color:#f29e38;'>48.0%</color> / <color style='color:#f29e38;'>54.0%</color> / <color style='color:#f29e38;'>60.0%</color> . When the wearer uses Ultimate, increases the wearer's Ultimate DMG based on their Max Energy. Each point of Energy increases the Ultimate DMG by <color style='color:#f29e38;'>0.36%</color> / <color style='color:#f29e38;'>0.42%</color> / <color style='color:#f29e38;'>0.48%</color> / <color style='color:#f29e38;'>0.54%</color> / <color style='color:#f29e38;'>0.6%</color> , up to <b>180.0</b> points of Energy."
+                "장착한 캐릭터의 치명타 피해가  <color style='color:#f29e38;'>36.0%</color> / <color style='color:#f29e38;'>42.0%</color> / <color style='color:#f29e38;'>48.0%</color> / <color style='color:#f29e38;'>54.0%</color> / <color style='color:#f29e38;'>60.0%</color>  증가한다. 장착한 캐릭터가 필살기 발동 시 자신의 에너지 최대치에 따라 자신이 필살기로 가하는 피해가 증가한다. (에너지 1pt당  <color style='color:#f29e38;'>0.36%</color> / <color style='color:#f29e38;'>0.42%</color> / <color style='color:#f29e38;'>0.48%</color> / <color style='color:#f29e38;'>0.54%</color> / <color style='color:#f29e38;'>0.6%</color>  증가, 최대 <b>180.0</b>pt까지 계산)"
             ]
         }
     }

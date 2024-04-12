@@ -404,18 +404,18 @@ var _avatarskilltree_ = {
                 "HPAddedRatio": 0.1
             },
             "Tree1": {
-                "Name": "Kinship",
-                "Desc": "When attacked, this character has a <b><color style='color:#f29e38'>35.0%</color></b> fixed chance to remove a debuff placed on them.",
+                "Name": "家族",
+                "Desc": "攻撃を受けた時、 <b><color style='color:#f29e38'>35.0%</color></b> の固定確率で自身のデバフを1つ解除する。",
                 "Icon": "SkillIcon_1107_SkillTree1"
             },
             "Tree2": {
-                "Name": "Under Protection",
-                "Desc": "The chance to resist Crowd Control Debuffs increases by <b><color style='color:#f29e38'>35.0%</color></b>.",
+                "Name": "守護",
+                "Desc": "行動制限系デバフを抵抗する確率+ <b><color style='color:#f29e38'>35.0%</color></b> 。",
                 "Icon": "SkillIcon_1107_SkillTree2"
             },
             "Tree3": {
-                "Name": "Revenge",
-                "Desc": "Increases Svarog's Counter DMG by <b><color style='color:#f29e38'>30.0%</color></b>.",
+                "Name": "復讐",
+                "Desc": "スヴァローグのカウンターの与ダメージ+ <b><color style='color:#f29e38'>30.0%</color></b> 。",
                 "Icon": "SkillIcon_1107_SkillTree3"
             }
         }
@@ -426,48 +426,48 @@ var _avatarrank_ = {
     "110701": {
         "Pre": {
             "Rank": 1,
-            "Name": "A Tall Figure",
-            "Desc": "Using Skill will not remove Marks of Counter on the enemy.",
+            "Name": "大きな後ろ姿",
+            "Desc": "戦闘スキルを発動した後、敵に付与した「反撃の印」が失効しなくなる。",
             "Icon": "SkillIcon_1107_Rank1"
         }
     },
     "110702": {
         "Pre": {
             "Rank": 2,
-            "Name": "A Tight Embrace",
-            "Desc": "After using the Ultimate, ATK increases by <b><color style='color:#f29e38'>30.0%</color></b> for <b><color style='color:#f29e38'>2.0</color></b> turn(s).",
+            "Name": "ぎゅっとした抱擁",
+            "Desc": "必殺技を発動した後、攻撃力+ <b><color style='color:#f29e38'>30.0%</color></b> 、 <b><color style='color:#f29e38'>2.0</color></b> ターン継続。",
             "Icon": "SkillIcon_1107_Rank2"
         }
     },
     "110703": {
         "Pre": {
             "Rank": 3,
-            "Name": "Cold Steel Armor",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Name": "冷徹な鉄甲",
+            "Desc": "戦闘スキルのLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。通常攻撃のLv.+1、最大Lv. <b><color style='color:#f29e38'>10</color></b> まで。",
             "Icon": "SkillIcon_1107_BP"
         }
     },
     "110704": {
         "Pre": {
             "Rank": 4,
-            "Name": "Family's Warmth",
-            "Desc": "After Clara is hit, the DMG taken by Clara is reduced by <b><color style='color:#f29e38'>30.0%</color></b>. This effect lasts until the start of her next turn.",
+            "Name": "家族の温かさ",
+            "Desc": "攻撃を受けた後、クラーラの被ダメージ- <b><color style='color:#f29e38'>30.0%</color></b> 、次のターンが回ってくるまで継続。",
             "Icon": "SkillIcon_1107_Rank4"
         }
     },
     "110705": {
         "Pre": {
             "Rank": 5,
-            "Name": "A Small Promise",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Name": "小さな約束",
+            "Desc": "必殺技のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。天賦のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。",
             "Icon": "SkillIcon_1107_Ultra"
         }
     },
     "110706": {
         "Pre": {
             "Rank": 6,
-            "Name": "Long Company",
-            "Desc": "After other allies are hit, Svarog also has a <b><color style='color:#f29e38'>50.0%</color></b> fixed chance to trigger a Counter on the attacker and mark them with a Mark of Counter. When using Ultimate, the number of Enhanced Counters increases by <b><color style='color:#f29e38'>1.0</color></b>.",
+            "Name": "長い間の付き添い",
+            "Desc": "他の味方が攻撃された後も、スヴァローグは <b><color style='color:#f29e38'>50.0%</color></b> の固定確率で攻撃者にカウンターを行い、その敵に「反撃の印」を付与する。必殺技を発動した時、さらに強化反撃の回数+ <b><color style='color:#f29e38'>1.0</color></b> 。",
             "Icon": "SkillIcon_1107_Rank6"
         }
     }
@@ -693,4 +693,12 @@ var _voice_ = {
             "Voice": "クラーラ：大丈夫。ここは安全だよ、スヴァローグ。"
         }
     ]
+}
+
+var _notes_ = {
+    "1107": []
+}
+
+var _adiff_ = {
+    "1107": {}
 }

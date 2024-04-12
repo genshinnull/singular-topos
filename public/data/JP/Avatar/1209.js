@@ -405,18 +405,18 @@ var _avatarskilltree_ = {
                 "HPAddedRatio": 0.1
             },
             "Tree1": {
-                "Name": "Icing on the Kick",
-                "Desc": "When Yanqing attacks, deals Additional Ice DMG equal to <b><color style='color:#f29e38'>30.0%</color></b> of Yanqing's ATK to enemies with Ice Weakness.",
+                "Name": "頒氷",
+                "Desc": "攻撃を行った後、氷属性の弱点がある敵に、彦卿の攻撃力 <b><color style='color:#f29e38'>30.0%</color></b> 分の氷属性付加ダメージを与える。",
                 "Icon": "SkillIcon_1209_SkillTree1"
             },
             "Tree2": {
-                "Name": "Frost Favors the Brave",
-                "Desc": "When Soulsteel Sync is active, Effect RES increases by <b><color style='color:#f29e38'>20.0%</color></b>.",
+                "Name": "凌霜",
+                "Desc": "「智剣連心」がある場合、効果抵抗+ <b><color style='color:#f29e38'>20.0%</color></b> 。",
                 "Icon": "SkillIcon_1209_SkillTree2"
             },
             "Tree3": {
-                "Name": "Gentle Blade",
-                "Desc": "When a CRIT Hit is triggered, increases SPD by <b><color style='color:#f29e38'>10.0%</color></b> for <b><color style='color:#f29e38'>2.0</color></b> turn(s).",
+                "Name": "軽呂",
+                "Desc": "会心が発生した時、速度+ <b><color style='color:#f29e38'>10.0%</color></b> 、 <b><color style='color:#f29e38'>2.0</color></b> ターン継続。",
                 "Icon": "SkillIcon_1209_SkillTree3"
             }
         }
@@ -427,48 +427,48 @@ var _avatarrank_ = {
     "120901": {
         "Pre": {
             "Rank": 1,
-            "Name": "Svelte Saber",
-            "Desc": "When Yanqing attacks a Frozen enemy, he deals Additional Ice DMG equal to <b><color style='color:#f29e38'>60.0%</color></b> of his ATK.",
+            "Name": "素刃",
+            "Desc": "彦卿が敵に攻撃を行う時、その敵が凍結状態の場合、敵に彦卿の攻撃力 <b><color style='color:#f29e38'>60.0%</color></b> 分の氷属性付加ダメージを与える。",
             "Icon": "SkillIcon_1209_Rank1"
         }
     },
     "120902": {
         "Pre": {
             "Rank": 2,
-            "Name": "Supine Serenade",
-            "Desc": "When Soulsteel Sync is active, Energy Regeneration Rate increases by an extra <b><color style='color:#f29e38'>10.0%</color></b>.",
+            "Name": "空明",
+            "Desc": "彦卿に「智剣連心」がある場合、さらにEP回復効率+ <b><color style='color:#f29e38'>10.0%</color></b> 。",
             "Icon": "SkillIcon_1209_Rank2"
         }
     },
     "120903": {
         "Pre": {
             "Rank": 3,
-            "Name": "Sword Savant",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Name": "剣胎",
+            "Desc": "戦闘スキルのLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。通常攻撃のLv.+1、最大Lv. <b><color style='color:#f29e38'>10</color></b> まで。",
             "Icon": "SkillIcon_1209_BP"
         }
     },
     "120904": {
         "Pre": {
             "Rank": 4,
-            "Name": "Searing Sting",
-            "Desc": "When the current HP percentage is <b><color style='color:#f29e38'>80.0%</color></b> or higher, Ice RES PEN increases by <b><color style='color:#f29e38'>12.0%</color></b>.",
+            "Name": "霜厲",
+            "Desc": "残りHPが <b><color style='color:#f29e38'>80.0%</color></b> 以上の時、自身の氷属性耐性貫通+ <b><color style='color:#f29e38'>12.0%</color></b> 。",
             "Icon": "SkillIcon_1209_Rank4"
         }
     },
     "120905": {
         "Pre": {
             "Rank": 5,
-            "Name": "Surging Strife",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Name": "武骨",
+            "Desc": "必殺技のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。天賦のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。",
             "Icon": "SkillIcon_1209_Ultra"
         }
     },
     "120906": {
         "Pre": {
             "Rank": 6,
-            "Name": "Swift Swoop",
-            "Desc": "If the buffs from Soulsteel Sync or the Ultimate are in effect when an enemy is defeated, the duration of these buffs is extended by 1 turn.",
+            "Name": "自在",
+            "Desc": "敵を倒した時、「智剣連心」または必殺技のバフがある場合、それらの継続時間+1ターン。",
             "Icon": "SkillIcon_1209_Rank6"
         }
     }
@@ -714,4 +714,12 @@ var _voice_ = {
             "Voice": "もっと珍しい剣は見つかるかな……？"
         }
     ]
+}
+
+var _notes_ = {
+    "1209": []
+}
+
+var _adiff_ = {
+    "1209": {}
 }

@@ -7,9 +7,9 @@ var _weapondesc_ = {
 var _weaponskill_ = {
     "21007": {
         "Live": {
-            "Name": "Cure and Repair",
+            "Name": "ケアとメンテ",
             "Desc": [
-                "Increases the wearer's Outgoing Healing by <color style='color:#f29e38;'>10.0%</color> / <color style='color:#f29e38;'>12.5%</color> / <color style='color:#f29e38;'>15.0%</color> / <color style='color:#f29e38;'>17.5%</color> / <color style='color:#f29e38;'>20.0%</color> . When using Skill, regenerates <color style='color:#f29e38;'>2.0</color> / <color style='color:#f29e38;'>2.5</color> / <color style='color:#f29e38;'>3.0</color> / <color style='color:#f29e38;'>3.5</color> / <color style='color:#f29e38;'>4.0</color>  Energy for all allies."
+                "装備キャラの治癒量+ <color style='color:#f29e38;'>10.0%</color> / <color style='color:#f29e38;'>12.5%</color> / <color style='color:#f29e38;'>15.0%</color> / <color style='color:#f29e38;'>17.5%</color> / <color style='color:#f29e38;'>20.0%</color> 。装備キャラが戦闘スキルを発動した時、味方全体のEPを <color style='color:#f29e38;'>2.0</color> / <color style='color:#f29e38;'>2.5</color> / <color style='color:#f29e38;'>3.0</color> / <color style='color:#f29e38;'>3.5</color> / <color style='color:#f29e38;'>4.0</color> 回復する。"
             ]
         }
     }

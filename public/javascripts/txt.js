@@ -317,35 +317,57 @@ var txt = {
     "Avatar_Head": [
         {
             "CH": "",
-            "EN": ""
+            "EN": "",
+            "JP": "",
+            "KR": "",
         },
         {
             "CH": "基本信息",
-            "EN": "Basic Info"
+            "EN": "Basic Info",
+            "JP": "基本データ",
+            "KR": "기초적인",
         },
         {
             "CH": "技能",
-            "EN": "Skills"
+            "EN": "Skills",
+            "JP": "スキル",
+            "KR": "스킬",
         },
         {
             "CH": "行迹",
-            "EN": "Traces"
+            "EN": "Traces",
+            "JP": "軌跡",
+            "KR": "행적",
         },
         {
             "CH": "星魂",
-            "EN": "Eidolons"
+            "EN": "Eidolons",
+            "JP": "星魂",
+            "KR": "성혼",
+        },
+        {
+            "CH": "聚焦更新",
+            "EN": "Track Updates",
+            "JP": "更新",
+            "KR": "업데이트",
         },
         {
             "CH": "故事",
-            "EN": "Stories"
+            "EN": "Stories",
+            "JP": "ストーリー",
+            "KR": "이야기",
         },
         {
             "CH": "语音",
-            "EN": "Voicelines"
+            "EN": "Voicelines",
+            "JP": "ボイス",
+            "KR": "음성",
         },
         {
             "CH": "妮可少女的研究",
-            "EN": "HomDGCat's Notes"
+            "EN": "HomDGCat's Notes",
+            "JP": "HomDGCatの研究",
+            "KR": "HomDGCat 의 연구",
         },
     ],
     "Avatar_Mats": {
@@ -375,17 +397,29 @@ var txt = {
     "Avatar_StanceBreak_Specific": [
         {
             "CH": "单体 ",
-            "EN": "Single "
+            "EN": "Single ",
+            "JP": "単一 ",
+            "KR": "미혼 ",
         },
         {
             "CH": "所有 ",
-            "EN": "All "
+            "EN": "All ",
+            "JP": "全て ",
+            "KR": "모든 ",
         },
         {
-            "CH": "相邻 ",
-            "EN": "Adjacent "
+            "CH": "其他 ",
+            "EN": "Other ",
+            "JP": "他の ",
+            "KR": "다른 ",
         }
     ],
+    "Live_Name": {
+        "CH": "正式",
+        "EN": "Live",
+        "JP": "公式版",
+        "KR": "공식 버전",
+    },
     "Avatar_Aggro": {
         "CH": "嘲讽值",
         "EN": "Taunt Value"

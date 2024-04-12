@@ -2269,6 +2269,28 @@ var _avatarskilltree_ = {
                 "Desc": "After an ally with Fortified Wager launches a follow-up attack, Aventurine accumulates 1 Blind Bet point. This effect can trigger up to <b><color style='color:#f29e38'>3.0</color></b> time(s). And its trigger count resets at the start of Aventurine's turn. After Aventurine launches his Talent's follow-up attack, provides all allies with a Fortified Wager that can block DMG equal to <b><color style='color:#f29e38'>7.2%</color></b> of Aventurine's DEF plus <b><color style='color:#f29e38'>96.0</color></b>, and additionally grants a Fortified Wager that can block DMG equal to <b><color style='color:#f29e38'>7.2%</color></b> of Aventurine's DEF plus <b><color style='color:#f29e38'>96.0</color></b> to the ally with the lowest Shield effect, lasting for 3 turns.",
                 "Icon": "SkillIcon_1304_SkillTree3"
             }
+        },
+        "Live": {
+            "Add": {
+                "DefenceAddedRatio": 0.35,
+                "ImaginaryAddedRatio": 0.144,
+                "StatusResistanceBase": 0.1
+            },
+            "Tree1": {
+                "Name": "Leverage",
+                "Desc": "For every <b><color style='color:#f29e38'>100</color></b> of Aventurine's DEF that exceeds <b><color style='color:#f29e38'>1600.0</color></b>, increases his own CRIT Rate by <b><color style='color:#f29e38'>2.0%</color></b>, up to a maximum increase of <b><color style='color:#f29e38'>48.0%</color></b>.",
+                "Icon": "SkillIcon_1304_SkillTree1"
+            },
+            "Tree2": {
+                "Name": "Hot Hand",
+                "Desc": "When battle starts, grants all allies a Fortified Wager shield, whose Shield effect is equal to <b><color style='color:#f29e38'>100.0%</color></b> of the one provided by the Skill, lasting for <b><color style='color:#f29e38'>3.0</color></b> turn(s).",
+                "Icon": "SkillIcon_1304_SkillTree2"
+            },
+            "Tree3": {
+                "Name": "Bingo!",
+                "Desc": "After an ally with Fortified Wager launches a follow-up attack, Aventurine accumulates 1 Blind Bet point. This effect can trigger up to <b><color style='color:#f29e38'>3.0</color></b> time(s). And its trigger count resets at the start of Aventurine's turn. After Aventurine launches his Talent's follow-up attack, provides all allies with a Fortified Wager that can block DMG equal to <b><color style='color:#f29e38'>7.2%</color></b> of Aventurine's DEF plus <b><color style='color:#f29e38'>96.0</color></b>, and additionally grants a Fortified Wager that can block DMG equal to <b><color style='color:#f29e38'>7.2%</color></b> of Aventurine's DEF plus <b><color style='color:#f29e38'>96.0</color></b> to the ally with the lowest Shield effect, lasting for 3 turns.",
+                "Icon": "SkillIcon_1304_SkillTree3"
+            }
         }
     }
 }
@@ -2294,6 +2316,12 @@ var _avatarrank_ = {
             "Icon": "SkillIcon_1304_Rank1"
         },
         "v4": {
+            "Rank": 1,
+            "Name": "Prisoner's Dilemma",
+            "Desc": "Increases CRIT DMG by <b><color style='color:#f29e38'>20.0%</color></b> for allies with Fortified Wager. After using the Ultimate, provides all allies with a Fortified Wager shield, whose Shield effect is equal to <b><color style='color:#f29e38'>100.0%</color></b> of the one provided by the Skill, lasting for <b><color style='color:#f29e38'>3.0</color></b> turn(s).",
+            "Icon": "SkillIcon_1304_Rank1"
+        },
+        "Live": {
             "Rank": 1,
             "Name": "Prisoner's Dilemma",
             "Desc": "Increases CRIT DMG by <b><color style='color:#f29e38'>20.0%</color></b> for allies with Fortified Wager. After using the Ultimate, provides all allies with a Fortified Wager shield, whose Shield effect is equal to <b><color style='color:#f29e38'>100.0%</color></b> of the one provided by the Skill, lasting for <b><color style='color:#f29e38'>3.0</color></b> turn(s).",
@@ -2324,6 +2352,12 @@ var _avatarrank_ = {
             "Name": "Bounded Rationality",
             "Desc": "When using Basic ATK, reduces the target's All-Type RES by <b><color style='color:#f29e38'>12.0%</color></b> for <b><color style='color:#f29e38'>3.0</color></b> turn(s).<br><br>Hidden Stat: 1.2",
             "Icon": "SkillIcon_1304_Rank2"
+        },
+        "Live": {
+            "Rank": 2,
+            "Name": "Bounded Rationality",
+            "Desc": "When using the Basic ATK, reduces the target's All-Type RES by <b><color style='color:#f29e38'>12.0%</color></b> for <b><color style='color:#f29e38'>3.0</color></b> turn(s).<br><br>Hidden Stat: 1.2",
+            "Icon": "SkillIcon_1304_Rank2"
         }
     },
     "130403": {
@@ -2346,6 +2380,12 @@ var _avatarrank_ = {
             "Icon": "SkillIcon_1304_Ultra"
         },
         "v4": {
+            "Rank": 3,
+            "Name": "Droprate Maxing",
+            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Icon": "SkillIcon_1304_Ultra"
+        },
+        "Live": {
             "Rank": 3,
             "Name": "Droprate Maxing",
             "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
@@ -2376,6 +2416,12 @@ var _avatarrank_ = {
             "Name": "Unexpected Hanging Paradox",
             "Desc": "When triggering his Talent's follow-up attack, first increases Aventurine's DEF by <b><color style='color:#f29e38'>40.0%</color></b> for <b><color style='color:#f29e38'>2.0</color></b> turn(s), and additionally increases the Hits Per Action for his talent's follow-up attack by <b><color style='color:#f29e38'>3.0</color></b>.",
             "Icon": "SkillIcon_1304_Rank4"
+        },
+        "Live": {
+            "Rank": 4,
+            "Name": "Unexpected Hanging Paradox",
+            "Desc": "When triggering his Talent's follow-up attack, first increases Aventurine's DEF by <b><color style='color:#f29e38'>40.0%</color></b> for <b><color style='color:#f29e38'>2.0</color></b> turn(s), and additionally increases the Hits Per Action for his talent's follow-up attack by <b><color style='color:#f29e38'>3.0</color></b>.",
+            "Icon": "SkillIcon_1304_Rank4"
         }
     },
     "130405": {
@@ -2398,6 +2444,12 @@ var _avatarrank_ = {
             "Icon": "SkillIcon_1304_BP"
         },
         "v4": {
+            "Rank": 5,
+            "Name": "Ambiguity Aversion",
+            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Icon": "SkillIcon_1304_BP"
+        },
+        "Live": {
             "Rank": 5,
             "Name": "Ambiguity Aversion",
             "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
@@ -2427,6 +2479,12 @@ var _avatarrank_ = {
             "Rank": 6,
             "Name": "Stag Hunt Game",
             "Desc": "For every ally with a Shield, the DMG dealt by Aventurine increases by <b><color style='color:#f29e38'>50.0%</color></b>, up to a maximum of <b><color style='color:#f29e38'>150.0%</color></b>.",
+            "Icon": "SkillIcon_1304_Rank6"
+        },
+        "Live": {
+            "Rank": 6,
+            "Name": "Stag Hunt Game",
+            "Desc": "For every ally that holds a Shield, the DMG dealt by Aventurine increases by <b><color style='color:#f29e38'>50.0%</color></b>, up to a maximum of <b><color style='color:#f29e38'>150.0%</color></b>.",
             "Icon": "SkillIcon_1304_Rank6"
         }
     }
@@ -2672,4 +2730,30 @@ var _voice_ = {
             "Voice": "All this free time, why not make the most of it with a game?"
         }
     ]
+}
+
+var _notes_ = {
+    "1304": []
+}
+
+var _adiff_ = {
+    "1304": {
+        "v4": [
+            "``Skill`Lv10 Shield: 27% DEF + 360 → 24% DEF + 320",
+            "``Talent`Aventurine resist control: Can be triggered once every 2 turns → Can be triggered again after 2 turns"
+        ],
+        "v3": [
+            "``Skill`Changed the Max Shield provided by Skill to 200% of the Shield provided by Skill. Below Lv10 this is a buff. Above Lv10 this is a nerf.",
+            "``Technique`Duration: 2 turns → 3 turns. When used again, keeps the (newest → best) effect.",
+            "``Trace $1`DEF convert to Crit Rate upper limit: 40% → 48%",
+            "``Trace $3`Max trigger times: 1 → 3",
+            "``Eidolon $1Increases CRIT DMG for allies with Fortified Wager by <b>@20.0%#</b>. The Blind Bet effect obtained from the Trace \"Bingo!\" no longer has a trigger limit. Requires the Trace \"Bingo!\" to be unlocked first.<br>↓<br>Increases the CRIT DMG of allies with Fortified Wager by <b>@20.0%#</b>. Provide a Fortified Wager Shield to the entire team. The Shield effect equals to <b>@100.0%#</b> as that provided by the Skill, lasting for <b>@3.0#</b> turn(s).",
+            "``Eidolon $4`Talent's follow-up attack additionally increases by (1 → 3) hits"
+        ],
+        "v2": [
+            "``Eidolon $6:` Added an upper limit - counts at most 6 shielded allies.",
+            "``Technique:` After entering battle, Aventurine's DEF increases → All allies' DEF increases. Swapped the DEF increase of normal chance and high chance.",
+            "``Talent:` Skill Name changed - Sights Aimed Right → Shot Loaded Right."
+        ]
+    }
 }

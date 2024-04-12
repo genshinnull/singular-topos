@@ -356,18 +356,18 @@ var _avatarskilltree_ = {
                 "HPAddedRatio": 0.1
             },
             "Tree1": {
-                "Name": "Scrivener",
-                "Desc": "Allies triggering Burden's Skill Point recovery effect have their ATK increased by <b><color style='color:#f29e38'>10.0%</color></b> for <b><color style='color:#f29e38'>1.0</color></b> turn(s).",
+                "Name": "録事録事",
+                "Desc": "「承負」によるSP回復効果を発動させた味方の攻撃力+ <b><color style='color:#f29e38'>10.0%</color></b> 、 <b><color style='color:#f29e38'>1.0</color></b> ターン継続。",
                 "Icon": "SkillIcon_1215_SkillTree1"
             },
             "Tree2": {
-                "Name": "Netherworld",
-                "Desc": "If the trigger count for the Burden's Skill Point recovery effect is <b><color style='color:#f29e38'>1.0</color></b> or lower when an enemy with Burden is defeated, then additionally recovers <b><color style='color:#f29e38'>1.0</color></b> Skill Point(s).",
+                "Name": "幽府",
+                "Desc": "「承負」を持つ敵が倒された時、その敵が持つ「承負」によるSP回復効果の発動回数が <b><color style='color:#f29e38'>1.0</color></b> 回以下の場合、さらにSPを <b><color style='color:#f29e38'>1.0</color></b> 回復する。",
                 "Icon": "SkillIcon_1215_SkillTree2"
             },
             "Tree3": {
-                "Name": "Reanimated",
-                "Desc": "When Burden's Skill Point recovery effect is triggered, this character regenerates <b><color style='color:#f29e38'>2.0</color></b> Energy.",
+                "Name": "還陽",
+                "Desc": "「承負」によるSP回復効果が発動された時、自身のEPを <b><color style='color:#f29e38'>2.0</color></b> 回復する。",
                 "Icon": "SkillIcon_1215_SkillTree3"
             }
         }
@@ -378,48 +378,48 @@ var _avatarrank_ = {
     "121501": {
         "Pre": {
             "Rank": 1,
-            "Name": "One Heart",
-            "Desc": "When an ally with Hanya's Ultimate's effect defeats an enemy, Hanya's action is Advanced Forward by <b><color style='color:#f29e38'>15.0%</color></b>. This effect can only be triggered <b><color style='color:#f29e38'>1.0</color></b> time(s) per turn.",
+            "Name": "一心",
+            "Desc": "寒鴉の必殺技のバフを持つ味方が敵を倒した時、寒鴉の行動順が <b><color style='color:#f29e38'>15.0%</color></b> 早まる。この効果はターンが回ってくるたびに <b><color style='color:#f29e38'>1.0</color></b> 回まで発動できる。",
             "Icon": "SkillIcon_1215_Rank1"
         }
     },
     "121502": {
         "Pre": {
             "Rank": 2,
-            "Name": "Two Views",
-            "Desc": "After using the Skill, this character's SPD increases by <b><color style='color:#f29e38'>20.0%</color></b> for <b><color style='color:#f29e38'>1.0</color></b> turn(s).",
+            "Name": "二観",
+            "Desc": "戦闘スキルを発動した後、速度+ <b><color style='color:#f29e38'>20.0%</color></b> 、 <b><color style='color:#f29e38'>1.0</color></b> ターン継続。",
             "Icon": "SkillIcon_1215_Rank2"
         }
     },
     "121503": {
         "Pre": {
             "Rank": 3,
-            "Name": "Three Temptations",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Name": "三塵",
+            "Desc": "戦闘スキルのLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。通常攻撃のLv.+1、最大Lv. <b><color style='color:#f29e38'>10</color></b> まで。",
             "Icon": "SkillIcon_1215_BP"
         }
     },
     "121504": {
         "Pre": {
             "Rank": 4,
-            "Name": "Four Truths",
-            "Desc": "The Ultimate's duration is additionally extended for <b><color style='color:#f29e38'>1.0</color></b> turn(s).",
+            "Name": "四諦",
+            "Desc": "必殺技の継続時間+ <b><color style='color:#f29e38'>1.0</color></b> ターン。",
             "Icon": "SkillIcon_1215_Rank4"
         }
     },
     "121505": {
         "Pre": {
             "Rank": 5,
-            "Name": "Five Skandhas",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Name": "五陰",
+            "Desc": "必殺技のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。天賦のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。",
             "Icon": "SkillIcon_1215_Ultra"
         }
     },
     "121506": {
         "Pre": {
             "Rank": 6,
-            "Name": "Six Reverences",
-            "Desc": "Increase the DMG Boost effect of the Talent by an additional <b><color style='color:#f29e38'>10.0%</color></b>.",
+            "Name": "六正",
+            "Desc": "天賦のダメージアップ効果がさらに <b><color style='color:#f29e38'>10.0%</color></b> アップ。",
             "Icon": "SkillIcon_1215_Rank6"
         }
     }
@@ -645,4 +645,12 @@ var _voice_ = {
             "Voice": "もう因果殿に戻らないといけないの…お姉ちゃんがいないなら戻りたくない。"
         }
     ]
+}
+
+var _notes_ = {
+    "1215": []
+}
+
+var _adiff_ = {
+    "1215": {}
 }

@@ -7,9 +7,9 @@ var _weapondesc_ = {
 var _weaponskill_ = {
     "21029": {
         "Live": {
-            "Name": "A Discourse in Arms",
+            "Name": "교섭 같은 교전",
             "Desc": [
-                "After the wearer uses Basic ATK or Skill, deals Additional DMG equal to <color style='color:#f29e38;'>48.0%</color> / <color style='color:#f29e38;'>60.0%</color> / <color style='color:#f29e38;'>72.0%</color> / <color style='color:#f29e38;'>84.0%</color> / <color style='color:#f29e38;'>96.0%</color>  of the wearer's ATK to a random enemy that has been attacked."
+                "장착한 캐릭터가 일반 공격 혹은 전투 스킬 발동 후 임의의 피격된 적 1기에게 자신의 공격력  <color style='color:#f29e38;'>48.0%</color> / <color style='color:#f29e38;'>60.0%</color> / <color style='color:#f29e38;'>72.0%</color> / <color style='color:#f29e38;'>84.0%</color> / <color style='color:#f29e38;'>96.0%</color>  만큼의 추가 피해를 준다"
             ]
         }
     }

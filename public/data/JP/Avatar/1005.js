@@ -420,18 +420,18 @@ var _avatarskilltree_ = {
                 "HPAddedRatio": 0.1
             },
             "Tree1": {
-                "Name": "Torture",
-                "Desc": "When the Ultimate is used, enemy targets will now receive DMG immediately from all currently applied DoT sources instead of just receiving DMG immediately from the currently applied Shock state.",
+                "Name": "苛み",
+                "Desc": "必殺技を発動した時、敵は「付与された感電状態がダメージを発生する」から「付与されたすべての持続ダメージ系デバフがダメージを発生する」に変更される。",
                 "Icon": "SkillIcon_1005_SkillTree1"
             },
             "Tree2": {
-                "Name": "Plunder",
-                "Desc": "If an enemy is defeated while Shocked, Kafka additionally regenerates <b><color style='color:#f29e38'>5.0</color></b> Energy.",
+                "Name": "略奪",
+                "Desc": "感電状態の敵が倒された時、カフカはさらにEPを <b><color style='color:#f29e38'>5.0</color></b> 回復する。",
                 "Icon": "SkillIcon_1005_SkillTree2"
             },
             "Tree3": {
-                "Name": "Thorns",
-                "Desc": "The base chance for target enemies to get Shocked by the Ultimate, the Technique, or the Talent-triggered follow-up attack increases by <b><color style='color:#f29e38'>30.0%</color></b>.",
+                "Name": "いばら",
+                "Desc": "必殺技、秘技、天賦による追加攻撃が敵に感電状態を付与する基礎確率+ <b><color style='color:#f29e38'>30.0%</color></b> 。",
                 "Icon": "SkillIcon_1005_SkillTree3"
             }
         }
@@ -442,48 +442,48 @@ var _avatarrank_ = {
     "100501": {
         "Pre": {
             "Rank": 1,
-            "Name": "Da Capo",
-            "Desc": "When the Talent triggers a follow-up attack, there is a <b><color style='color:#f29e38'>100.0%</color></b> base chance to increase the DoT received by the target by <b><color style='color:#f29e38'>30.0%</color></b> for <b><color style='color:#f29e38'>2.0</color></b> turn(s).",
+            "Name": "無窮に動く！無窮に",
+            "Desc": "天賦効果により追加攻撃を行った時、 <b><color style='color:#f29e38'>100.0%</color></b> の基礎確率でターゲットの持続被ダメージ+ <b><color style='color:#f29e38'>30.0%</color></b> 、 <b><color style='color:#f29e38'>2.0</color></b> ターン継続。",
             "Icon": "SkillIcon_1005_Rank1"
         }
     },
     "100502": {
         "Pre": {
             "Rank": 2,
-            "Name": "Fortississimo",
-            "Desc": "While Kafka is on the field, DoT dealt by all allies increases by <b><color style='color:#f29e38'>25.0%</color></b>.",
+            "Name": "狂想者の嗚咽",
+            "Desc": "カフカがフィールド上にいる時、味方全体の持続与ダメージ+ <b><color style='color:#f29e38'>25.0%</color></b> 。",
             "Icon": "SkillIcon_1005_Rank2"
         }
     },
     "100503": {
         "Pre": {
             "Rank": 3,
-            "Name": "Capriccio",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Name": "即興の賛美",
+            "Desc": "戦闘スキルのLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。通常攻撃のLv.+1、最大Lv. <b><color style='color:#f29e38'>10</color></b> まで。",
             "Icon": "SkillIcon_1005_BP"
         }
     },
     "100504": {
         "Pre": {
             "Rank": 4,
-            "Name": "Recitativo",
-            "Desc": "When an enemy target takes DMG from the Shock status inflicted by Kafka, Kafka additionally regenerates <b><color style='color:#f29e38'>2.0</color></b> Energy.",
+            "Name": "この叙唱を",
+            "Desc": "カフカが敵に付与した感電状態がダメージを発生する時、カフカのEPをさらに <b><color style='color:#f29e38'>2.0</color></b> 回復する。",
             "Icon": "SkillIcon_1005_Rank4"
         }
     },
     "100505": {
         "Pre": {
             "Rank": 5,
-            "Name": "Doloroso",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Name": "今晩だけの奏鳴",
+            "Desc": "必殺技のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。天賦のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。",
             "Icon": "SkillIcon_1005_Ultra"
         }
     },
     "100506": {
         "Pre": {
             "Rank": 6,
-            "Name": "Leggiero",
-            "Desc": "The Shock inflicted on the enemy target by the Ultimate, the Technique, or the Talent-triggered follow-up attack has a DMG multiplier increase of <b><color style='color:#f29e38'>156.0%</color></b> and lasts <b><color style='color:#f29e38'>1.0</color></b> turn(s) longer.",
+            "Name": "回る、静かに",
+            "Desc": "必殺技、秘技、天賦による追加攻撃が敵に付与する感電状態のダメージ倍率+ <b><color style='color:#f29e38'>156.0%</color></b> 、感電状態の継続時間+ <b><color style='color:#f29e38'>1.0</color></b> ターン。",
             "Icon": "SkillIcon_1005_Rank6"
         }
     }
@@ -516,4 +516,12 @@ var _story_ = {
 
 var _voice_ = {
     "1005": []
+}
+
+var _notes_ = {
+    "1005": []
+}
+
+var _adiff_ = {
+    "1005": {}
 }

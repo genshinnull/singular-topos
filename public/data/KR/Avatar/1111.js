@@ -490,18 +490,18 @@ var _avatarskilltree_ = {
                 "DefenceAddedRatio": 0.125
             },
             "Tree1": {
-                "Name": "Kinetic Overload",
-                "Desc": "When the Skill is used, immediately dispels <b><color style='color:#f29e38'>1.0</color></b> buff from the enemy target.",
+                "Name": "동력 에너지 과부하",
+                "Desc": "전투 스킬 발동 시 바로 적의 버프 효과를 <b><color style='color:#f29e38'>1.0</color></b>개 해제한다",
                 "Icon": "SkillIcon_1111_SkillTree1"
             },
             "Tree2": {
-                "Name": "Cycle Braking",
-                "Desc": "For every stack of Fighting Will obtained, additionally regenerates <b><color style='color:#f29e38'>3.0</color></b> Energy.",
+                "Name": "순환 제동",
+                "Desc": "[투지]를 1스택 획득할 때마다 추가로 에너지를 <b><color style='color:#f29e38'>3.0</color></b>pt 회복한다",
                 "Icon": "SkillIcon_1111_SkillTree2"
             },
             "Tree3": {
-                "Name": "Crush Fighting Will",
-                "Desc": "When using Enhanced Basic ATK, every hit Direct Punch deals has a <b><color style='color:#f29e38'>50.0%</color></b> fixed chance for Luka to use 1 additional hit. This effect does not apply to additional hits generated in this way.",
+                "Name": "투지 분쇄",
+                "Desc": "일반 공격 강화 발동 시, [돌격 펀치]의 공격 단수마다 <b><color style='color:#f29e38'>50.0%</color></b>의 고정 확률로 루카가 1단 공격을 추가로 발동한다. 해당 효과는 추가 발동된 공격에는 적용되지 않는다",
                 "Icon": "SkillIcon_1111_SkillTree3"
             }
         }
@@ -512,48 +512,48 @@ var _avatarrank_ = {
     "111101": {
         "Pre": {
             "Rank": 1,
-            "Name": "Fighting Endlessly",
-            "Desc": "When Luka takes action, if the target enemy is Bleeding, increases DMG dealt by Luka by <b><color style='color:#f29e38'>15.0%</color></b> for <b><color style='color:#f29e38'>2.0</color></b> turn(s).",
+            "Name": "끊임없는 싸움",
+            "Desc": "루카 행동 시 지정된 적이 열상 상태이면 루카가 가하는 피해는 <b><color style='color:#f29e38'>15.0%</color></b> 증가한다. 지속 시간: <b><color style='color:#f29e38'>2.0</color></b>턴",
             "Icon": "SkillIcon_1111_Rank1"
         }
     },
     "111102": {
         "Pre": {
             "Rank": 2,
-            "Name": "The Enemy is Weak, I am Strong",
-            "Desc": "If the Skill hits an enemy target with Physical Weakness, gain <b><color style='color:#f29e38'>1.0</color></b> stack(s) of Fighting Will.",
+            "Name": "약한 적, 강한 나",
+            "Desc": "전투 스킬을 명중한 적의 약점이 물리 속성이면 [투지]를 <b><color style='color:#f29e38'>1.0</color></b>스택 획득한다",
             "Icon": "SkillIcon_1111_Rank2"
         }
     },
     "111103": {
         "Pre": {
             "Rank": 3,
-            "Name": "Born for the Ring",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Name": "링을 위해 태어난 자",
+            "Desc": "전투 스킬 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 특성 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>",
             "Icon": "SkillIcon_1111_BP"
         }
     },
     "111104": {
         "Pre": {
             "Rank": 4,
-            "Name": "Never Turning Back",
-            "Desc": "For every stack of Fighting Will obtained, increases ATK by <b><color style='color:#f29e38'>5.0%</color></b>, stacking up to <b><color style='color:#f29e38'>4.0</color></b> time(s).",
+            "Name": "칠전팔기",
+            "Desc": "[투지]를 1스택 획득할 때마다 공격력이 <b><color style='color:#f29e38'>5.0%</color></b> 증가한다. 해당 효과 최대 중첩수: <b><color style='color:#f29e38'>4.0</color></b>스택",
             "Icon": "SkillIcon_1111_Rank4"
         }
     },
     "111105": {
         "Pre": {
             "Rank": 5,
-            "Name": "The Spirit of Wildfire",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Name": "와일드 파이어 스피릿",
+            "Desc": "필살기 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 일반 공격 레벨+1, 최대 Lv.<b><color style='color:#f29e38'>10</color></b>",
             "Icon": "SkillIcon_1111_Ultra"
         }
     },
     "111106": {
         "Pre": {
             "Rank": 6,
-            "Name": "A Champion's Applause",
-            "Desc": "After the Enhanced Basic ATK's \"Rising Uppercut\" hits a Bleeding enemy target, the Bleed status will immediately deal DMG 1 time equal to <b><color style='color:#f29e38'>8.0%</color></b> of the original DMG for every hit of Direct Punch already unleashed during the current Enhanced Basic ATK.",
+            "Name": "챔피언의 영광",
+            "Desc": "강화된 일반 공격의 [어퍼컷]을 발동해 열상 상태에 빠진 적을 명중하면 이번 강화된 일반 공격에 사용한 [돌격 펀치] 공격 단수마다 적이 현재 받는 열상 상태가 기존 피해 <b><color style='color:#f29e38'>8.0%</color></b>의 피해를 추가로 즉시 1회 생성한다",
             "Icon": "SkillIcon_1111_Rank6"
         }
     }
@@ -779,4 +779,12 @@ var _voice_ = {
             "Voice": "좀 누워서 쉬고 싶어"
         }
     ]
+}
+
+var _notes_ = {
+    "1111": []
+}
+
+var _adiff_ = {
+    "1111": {}
 }

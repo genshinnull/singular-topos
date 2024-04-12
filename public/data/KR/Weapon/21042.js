@@ -7,9 +7,9 @@ var _weapondesc_ = {
 var _weaponskill_ = {
     "21042": {
         "Live": {
-            "Name": "Inheritance",
+            "Name": "전승",
             "Desc": [
-                "Increases the wearer's Break Effect by <color style='color:#f29e38;'>28.0%</color> / <color style='color:#f29e38;'>35.0%</color> / <color style='color:#f29e38;'>42.0%</color> / <color style='color:#f29e38;'>49.0%</color> / <color style='color:#f29e38;'>56.0%</color> . When the wearer uses their Ultimate, increases CRIT Rate by <color style='color:#f29e38;'>15.0%</color> / <color style='color:#f29e38;'>18.75%</color> / <color style='color:#f29e38;'>22.5%</color> / <color style='color:#f29e38;'>26.25%</color> / <color style='color:#f29e38;'>30.0%</color> , lasting for <b>2.0</b> turn(s)."
+                "장착한 캐릭터의 격파 특수효과가  <color style='color:#f29e38;'>28.0%</color> / <color style='color:#f29e38;'>35.0%</color> / <color style='color:#f29e38;'>42.0%</color> / <color style='color:#f29e38;'>49.0%</color> / <color style='color:#f29e38;'>56.0%</color>  증가한다. 장착한 캐릭터가 필살기 발동 시 치명타 확률이  <color style='color:#f29e38;'>15.0%</color> / <color style='color:#f29e38;'>18.75%</color> / <color style='color:#f29e38;'>22.5%</color> / <color style='color:#f29e38;'>26.25%</color> / <color style='color:#f29e38;'>30.0%</color>  증가한다, 지속 시간: <b>2.0</b>턴"
             ]
         }
     }

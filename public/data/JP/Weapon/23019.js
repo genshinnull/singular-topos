@@ -7,9 +7,9 @@ var _weapondesc_ = {
 var _weaponskill_ = {
     "23019": {
         "Live": {
-            "Name": "The Plum Fragrance In My Bones",
+            "Name": "徹骨梅香",
             "Desc": [
-                "Increases the wearer's Break Effect by <color style='color:#f29e38;'>60.0%</color> / <color style='color:#f29e38;'>70.0%</color> / <color style='color:#f29e38;'>80.0%</color> / <color style='color:#f29e38;'>90.0%</color> / <color style='color:#f29e38;'>100.0%</color> . When the wearer uses their Ultimate, increases all allies' DMG by <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>28.0%</color> / <color style='color:#f29e38;'>32.0%</color> / <color style='color:#f29e38;'>36.0%</color> / <color style='color:#f29e38;'>40.0%</color> , lasting for <b>3.0</b> turn(s). Should the wearer's Break Effect exceed or equal <b>150.0%</b>, 1 Skill Point will be recovered.<br>At the start of each wave, all allies regenerate <color style='color:#f29e38;'>10.0</color> / <color style='color:#f29e38;'>12.5</color> / <color style='color:#f29e38;'>15.0</color> / <color style='color:#f29e38;'>17.5</color> / <color style='color:#f29e38;'>20.0</color>  Energy immediately. Effects of the same type cannot stack."
+                "装備キャラの撃破特効+ <color style='color:#f29e38;'>60.0%</color> / <color style='color:#f29e38;'>70.0%</color> / <color style='color:#f29e38;'>80.0%</color> / <color style='color:#f29e38;'>90.0%</color> / <color style='color:#f29e38;'>100.0%</color> 。装備キャラが必殺技を発動した後、味方全体の与ダメージ+ <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>28.0%</color> / <color style='color:#f29e38;'>32.0%</color> / <color style='color:#f29e38;'>36.0%</color> / <color style='color:#f29e38;'>40.0%</color> 、 <b>3.0</b> ターン継続。また、装備キャラの撃破特効が <b>150.0%</b> 以上の場合、SPを1回復。<br>各ウェーブ開始時、味方全体のEPを <color style='color:#f29e38;'>10.0</color> / <color style='color:#f29e38;'>12.5</color> / <color style='color:#f29e38;'>15.0</color> / <color style='color:#f29e38;'>17.5</color> / <color style='color:#f29e38;'>20.0</color> 回復する。同系統のスキルは重ね掛け不可。"
             ]
         }
     }

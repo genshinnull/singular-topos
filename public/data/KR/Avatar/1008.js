@@ -328,18 +328,18 @@ var _avatarskilltree_ = {
                 "HPAddedRatio": 0.1
             },
             "Tree1": {
-                "Name": "Revival",
-                "Desc": "If the current HP percentage is <b><color style='color:#f29e38'>30.0%</color></b> or lower when defeating an enemy, immediately restores HP equal to <b><color style='color:#f29e38'>20.0%</color></b> of Max HP.",
+                "Name": "소생",
+                "Desc": "적 처치 시 현재 HP 백분율이 <b><color style='color:#f29e38'>30.0%</color></b> 이하일 경우, 자신 HP 최대치 <b><color style='color:#f29e38'>20.0%</color></b>만큼의 HP를 즉시 회복한다",
                 "Icon": "SkillIcon_1008_SkillTree1"
             },
             "Tree2": {
-                "Name": "Endurance",
-                "Desc": "The chance to resist DoT Debuffs increases by <b><color style='color:#f29e38'>50.0%</color></b>.",
+                "Name": "인내",
+                "Desc": "지속 피해류 디버프 상태 저항 확률이 <b><color style='color:#f29e38'>50.0%</color></b> 증가한다",
                 "Icon": "SkillIcon_1008_SkillTree2"
             },
             "Tree3": {
-                "Name": "Repel",
-                "Desc": "Upon entering battle, if Arlan's HP is less than or equal to <b><color style='color:#f29e38'>50.0%</color></b>, he can nullify all DMG received except for DoTs until he is attacked.",
+                "Name": "방어 저항",
+                "Desc": "전투 진입 시 현재 HP 백분율이 <b><color style='color:#f29e38'>50.0%</color></b> 이하일 경우, 아를란은 지속 피해를 제외한 모든 피해에 저항한다. 해당 효과는 아를란이 피격된 후 해제된다",
                 "Icon": "SkillIcon_1008_SkillTree3"
             }
         }
@@ -350,48 +350,48 @@ var _avatarrank_ = {
     "100801": {
         "Pre": {
             "Rank": 1,
-            "Name": "To the Bitter End",
-            "Desc": "When HP is lower than or equal to <b><color style='color:#f29e38'>50%</color></b> of Max HP, increases Skill's DMG by <b><color style='color:#f29e38'>10.0%</color></b>.",
+            "Name": "필사즉생",
+            "Desc": "현재 HP 백분율이 <b><color style='color:#f29e38'>50%</color></b> 이하일 경우 전투 스킬이 가하는 피해가 <b><color style='color:#f29e38'>10.0%</color></b> 증가한다",
             "Icon": "SkillIcon_1008_Rank1"
         }
     },
     "100802": {
         "Pre": {
             "Rank": 2,
-            "Name": "Breaking Free",
-            "Desc": "Using Skill or Ultimate removes 1 debuff from oneself.",
+            "Name": "구속 해제",
+            "Desc": "전투 스킬, 필살기 발동 시 자신의 디버프 효과를 1개 해제한다",
             "Icon": "SkillIcon_1008_Rank2"
         }
     },
     "100803": {
         "Pre": {
             "Rank": 3,
-            "Name": "Power Through",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Name": "강검 공격",
+            "Desc": "전투 스킬 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 일반 공격 레벨+1, 최대 Lv.<b><color style='color:#f29e38'>10</color></b>",
             "Icon": "SkillIcon_1008_BP"
         }
     },
     "100804": {
         "Pre": {
             "Rank": 4,
-            "Name": "Turn the Tables",
-            "Desc": "When struck by a killing blow after entering battle, instead of becoming knocked down, Arlan immediately restores his HP to <b><color style='color:#f29e38'>25.0%</color></b> of his Max HP. This effect is automatically removed after it is triggered once or after <b><color style='color:#f29e38'>2.0</color></b> turn(s) have elapsed.",
+            "Name": "절체절명의 반격",
+            "Desc": "전투 진입 후 치명적인 공격을 받아도 아를란은 전투 불능 상태에 빠지지 않으며, 즉시 자신 HP 최대치의 <b><color style='color:#f29e38'>25.0%</color></b>까지 회복한다. 해당 효과는 1회 발동 후 또는 <b><color style='color:#f29e38'>2.0</color></b>턴 지속 후 자동으로 해제된다",
             "Icon": "SkillIcon_1008_Rank4"
         }
     },
     "100805": {
         "Pre": {
             "Rank": 5,
-            "Name": "Hammer and Tongs",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Name": "전력투구",
+            "Desc": "필살기 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 특성 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>",
             "Icon": "SkillIcon_1008_Ultra"
         }
     },
     "100806": {
         "Pre": {
             "Rank": 6,
-            "Name": "Self-Sacrifice",
-            "Desc": "When HP drops to <b><color style='color:#f29e38'>50%</color></b> or below, Ultimate deals <b><color style='color:#f29e38'>20.0%</color></b> more DMG. The DMG multiplier of DMG taken by the target enemy now applies to adjacent enemies as well.",
+            "Name": "솔선수범",
+            "Desc": "현재 HP 백분율이 <b><color style='color:#f29e38'>50%</color></b> 이하일 경우 필살기가 가하는 피해가 <b><color style='color:#f29e38'>20.0%</color></b> 증가하며, 인접한 목표에 대한 피해 배율이 주목표와 같은 피해 배율로 증가한다",
             "Icon": "SkillIcon_1008_Rank6"
         }
     }
@@ -589,4 +589,12 @@ var _voice_ = {
             "Voice": "싸우지 않으면 뭘 할 수 있는데?"
         }
     ]
+}
+
+var _notes_ = {
+    "1008": []
+}
+
+var _adiff_ = {
+    "1008": {}
 }

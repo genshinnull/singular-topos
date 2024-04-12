@@ -7,9 +7,9 @@ var _weapondesc_ = {
 var _weaponskill_ = {
     "20014": {
         "Live": {
-            "Name": "Alliance",
+            "Name": "同盟",
             "Desc": [
-                "When the wearer defeats an enemy, increases SPD by <color style='color:#f29e38;'>10.0%</color> / <color style='color:#f29e38;'>12.0%</color> / <color style='color:#f29e38;'>14.0%</color> / <color style='color:#f29e38;'>16.0%</color> / <color style='color:#f29e38;'>18.0%</color>  for <b>2.0</b> turn(s)."
+                "装備キャラが敵を倒した後、速度+ <color style='color:#f29e38;'>10.0%</color> / <color style='color:#f29e38;'>12.0%</color> / <color style='color:#f29e38;'>14.0%</color> / <color style='color:#f29e38;'>16.0%</color> / <color style='color:#f29e38;'>18.0%</color> 、 <b>2.0</b> ターン持続。"
             ]
         }
     }

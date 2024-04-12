@@ -1946,6 +1946,28 @@ var _avatarskilltree_ = {
                 "Desc": "When Gallagher uses Nectar Blitz to attack Besotted enemies, the HP Restore effect of his Talent will also apply to other allies for this time.",
                 "Icon": "SkillIcon_1301_SkillTree3"
             }
+        },
+        "Live": {
+            "Add": {
+                "StatusResistanceBase": 0.28,
+                "BreakDamageAddedRatioBase": 0.133,
+                "HPAddedRatio": 0.18
+            },
+            "Tree1": {
+                "Name": "Novel Concoction",
+                "Desc": "Increases this unit's Outgoing Healing by an amount equal to <b><color style='color:#f29e38'>50.0%</color></b> of Break Effect, up to a maximum Outgoing Healing increase of <b><color style='color:#f29e38'>75.0%</color></b>.",
+                "Icon": "SkillIcon_1301_SkillTree1"
+            },
+            "Tree2": {
+                "Name": "Organic Yeast",
+                "Desc": "After using the Ultimate, immediately Advances Forward this unit's Action by <b><color style='color:#f29e38'>100%</color></b>.",
+                "Icon": "SkillIcon_1301_SkillTree2"
+            },
+            "Tree3": {
+                "Name": "Bottoms Up",
+                "Desc": "When Gallagher uses Nectar Blitz to attack Besotted enemies, the HP Restore effect of his Talent will also apply to other allies for this time.",
+                "Icon": "SkillIcon_1301_SkillTree3"
+            }
         }
     }
 }
@@ -1975,6 +1997,12 @@ var _avatarrank_ = {
             "Name": "Salty Dog",
             "Desc": "When Gallagher enters the battle, regenerates <b><color style='color:#f29e38'>20.0</color></b> Energy and increases Effect RES by <b><color style='color:#f29e38'>50.0%</color></b>.",
             "Icon": "SkillIcon_1301_Rank1"
+        },
+        "Live": {
+            "Rank": 1,
+            "Name": "Salty Dog",
+            "Desc": "When entering the battle, Gallagher regenerates <b><color style='color:#f29e38'>20.0</color></b> Energy and increases Effect RES by <b><color style='color:#f29e38'>50.0%</color></b>.",
+            "Icon": "SkillIcon_1301_Rank1"
         }
     },
     "130102": {
@@ -2001,6 +2029,12 @@ var _avatarrank_ = {
             "Name": "Lion's Tail",
             "Desc": "When using the Skill, removes <b><color style='color:#f29e38'>1.0</color></b> debuff(s) from a target ally. At the same time, increases their Effect RES by <b><color style='color:#f29e38'>30.0%</color></b>, lasting for <b><color style='color:#f29e38'>2.0</color></b> turn(s).",
             "Icon": "SkillIcon_1301_Rank2"
+        },
+        "Live": {
+            "Rank": 2,
+            "Name": "Lion's Tail",
+            "Desc": "When using the Skill, removes <b><color style='color:#f29e38'>1.0</color></b> debuff(s) from the target ally. At the same time, increases their Effect RES by <b><color style='color:#f29e38'>30.0%</color></b>, lasting for <b><color style='color:#f29e38'>2.0</color></b> turn(s).",
+            "Icon": "SkillIcon_1301_Rank2"
         }
     },
     "130103": {
@@ -2023,6 +2057,12 @@ var _avatarrank_ = {
             "Icon": "SkillIcon_1301_BP"
         },
         "v4": {
+            "Rank": 3,
+            "Name": "Corpse Reviver",
+            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Icon": "SkillIcon_1301_BP"
+        },
+        "Live": {
             "Rank": 3,
             "Name": "Corpse Reviver",
             "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
@@ -2053,6 +2093,12 @@ var _avatarrank_ = {
             "Name": "Last Word",
             "Desc": "Extends the duration of the Besotted state inflicted by Gallagher's Ultimate by <b><color style='color:#f29e38'>1.0</color></b> turn(s).",
             "Icon": "SkillIcon_1301_Rank4"
+        },
+        "Live": {
+            "Rank": 4,
+            "Name": "Last Word",
+            "Desc": "Extends the duration of the Besotted state inflicted by Gallagher's Ultimate by <b><color style='color:#f29e38'>1.0</color></b> turn(s).",
+            "Icon": "SkillIcon_1301_Rank4"
         }
     },
     "130105": {
@@ -2079,6 +2125,12 @@ var _avatarrank_ = {
             "Name": "Death in the Afternoon",
             "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
             "Icon": "SkillIcon_1301_Ultra"
+        },
+        "Live": {
+            "Rank": 5,
+            "Name": "Death in the Afternoon",
+            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Icon": "SkillIcon_1301_Ultra"
         }
     },
     "130106": {
@@ -2101,6 +2153,12 @@ var _avatarrank_ = {
             "Icon": "SkillIcon_1301_Rank6"
         },
         "v4": {
+            "Rank": 6,
+            "Name": "Blood and Sand",
+            "Desc": "Increases Gallagher's Break Effect by <b><color style='color:#f29e38'>20.0%</color></b> and Weakness Break Efficiency by <b><color style='color:#f29e38'>20.0%</color></b>.",
+            "Icon": "SkillIcon_1301_Rank6"
+        },
+        "Live": {
             "Rank": 6,
             "Name": "Blood and Sand",
             "Desc": "Increases Gallagher's Break Effect by <b><color style='color:#f29e38'>20.0%</color></b> and Weakness Break Efficiency by <b><color style='color:#f29e38'>20.0%</color></b>.",
@@ -2321,4 +2379,23 @@ var _voice_ = {
             "Voice": "If you're tired, just find a place to sit down for a while."
         }
     ]
+}
+
+var _notes_ = {
+    "1301": []
+}
+
+var _adiff_ = {
+    "1301": {
+        "v4": [
+            "``Character Introduction` The current head of the Bloodhound Family at Penacony → The Security Officer of the Bloodhound Family at Penacony (Only CN version changed as of v4)"
+        ],
+        "v3": [
+            "Base HP 1058 → 1305 ; Base ATK 653 → 529",
+            "``Talent`Every time a Besotted target is attacked by an ally, the attacker heals (520 → 640) HP.",
+            "``Trace $1`Healing Bonus is increased by (30% → 50%) of Break Effect. Upper limit 75% unchanged.",
+            "``Trace Stat BoostHP 10% → 18%<br>Effect RES 18% → 28%<br>Break Effect 37.3% → 13.3%",
+            "``Eidolon $2Increases Break DMG dealt to targets in the Besotted state by <b>@8.0%#</b>.<br>↓<br>The Skill removes <b>@1.0#</b> debuff(s) from a target ally. At the same time, it increases Effect RES by <b>@30.0%#</b> for <b>@2.0#</b> turn(s)."
+        ]
+    }
 }

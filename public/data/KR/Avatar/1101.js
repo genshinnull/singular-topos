@@ -389,18 +389,18 @@ var _avatarskilltree_ = {
                 "StatusResistanceBase": 0.1
             },
             "Tree1": {
-                "Name": "Command",
-                "Desc": "The CRIT Rate for Basic ATK increases to <b><color style='color:#f29e38'>100%</color></b>.",
+                "Name": "호령",
+                "Desc": "일반 공격의 치명타 확률이 <b><color style='color:#f29e38'>100%</color></b>까지 증가한다",
                 "Icon": "SkillIcon_1101_SkillTree1"
             },
             "Tree2": {
-                "Name": "Battlefield",
-                "Desc": "At the start of the battle, all allies' DEF increases by <b><color style='color:#f29e38'>20.0%</color></b> for <b><color style='color:#f29e38'>2.0</color></b> turn(s).",
+                "Name": "진영",
+                "Desc": "전투 시작 시 모든 아군의 방어력이 <b><color style='color:#f29e38'>20.0%</color></b> 증가한다. 지속 시간: <b><color style='color:#f29e38'>2.0</color></b>턴",
                 "Icon": "SkillIcon_1101_SkillTree2"
             },
             "Tree3": {
-                "Name": "Military Might",
-                "Desc": "When Bronya is on the field, all allies deal <b><color style='color:#f29e38'>10.0%</color></b> more DMG.",
+                "Name": "군세",
+                "Desc": "브로냐가 필드에 있으면 모든 아군이 가하는 피해가 <b><color style='color:#f29e38'>10.0%</color></b> 증가한다",
                 "Icon": "SkillIcon_1101_SkillTree3"
             }
         }
@@ -411,48 +411,48 @@ var _avatarrank_ = {
     "110101": {
         "Pre": {
             "Rank": 1,
-            "Name": "Hone Your Strength",
-            "Desc": "When using Skill, there is a <b><color style='color:#f29e38'>50.0%</color></b> fixed chance of recovering 1 Skill Point. This effect has a 1-turn cooldown.",
+            "Name": "정신 무장, 전투력 비축",
+            "Desc": "전투 스킬 발동 시 <b><color style='color:#f29e38'>50.0%</color></b> 고정 확률로 전투 스킬 포인트를 1pt 회복하며, 해당 효과의 재발동 대기시간은 1턴이다",
             "Icon": "SkillIcon_1101_Rank1"
         }
     },
     "110102": {
         "Pre": {
             "Rank": 2,
-            "Name": "Quick March",
-            "Desc": "When using Skill, the target ally's SPD increases by <b><color style='color:#f29e38'>30.0%</color></b> after taking action, lasting for 1 turn.",
+            "Name": "빠른 행군",
+            "Desc": "전투 스킬 발동 시 지정된 아군은 행동 후 속도가 <b><color style='color:#f29e38'>30.0%</color></b> 증가한다. 지속 시간: 1턴",
             "Icon": "SkillIcon_1101_Rank2"
         }
     },
     "110103": {
         "Pre": {
             "Rank": 3,
-            "Name": "Bombardment",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Name": "포격 개시",
+            "Desc": "필살기 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 특성 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>",
             "Icon": "SkillIcon_1101_Ultra"
         }
     },
     "110104": {
         "Pre": {
             "Rank": 4,
-            "Name": "Take by Surprise",
-            "Desc": "After an ally other than Bronya uses Basic ATK on an enemy with Wind Weakness, Bronya immediately launches a follow-up attack on the target, dealing Wind DMG equal to <b><color style='color:#f29e38'>80.0%</color></b> of Bronya's Basic ATK DMG. This effect can only be triggered 1 time per turn.",
+            "Name": "허점 공격",
+            "Desc": "다른 아군 캐릭터가 바람 속성 약점을 보유한 적에게 일반 공격을 발동하면, 브로냐는 즉시 추가 공격을 1회 발동하여 해당 목표에게 일반 공격 피해 <b><color style='color:#f29e38'>80.0%</color></b>만큼의 바람 속성 피해를 가한다. 해당 효과는 턴마다 1회 발동할 수 있다",
             "Icon": "SkillIcon_1101_Rank4"
         }
     },
     "110105": {
         "Pre": {
             "Rank": 5,
-            "Name": "Unstoppable",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Name": "승승장구",
+            "Desc": "전투 스킬 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 일반 공격 레벨+1, 최대 Lv.<b><color style='color:#f29e38'>10</color></b>",
             "Icon": "SkillIcon_1101_BP"
         }
     },
     "110106": {
         "Pre": {
             "Rank": 6,
-            "Name": "Piercing Rainbow",
-            "Desc": "The duration of the DMG Boost effect placed by the Skill on the target ally increases by <b><color style='color:#f29e38'>1.0</color></b> turn(s).",
+            "Name": "드높은 기세",
+            "Desc": "전투 스킬이 지정한 아군이 가하는 피해 증가 효과 지속 시간이 <b><color style='color:#f29e38'>1.0</color></b>턴 증가한다",
             "Icon": "SkillIcon_1101_Rank6"
         }
     }
@@ -678,4 +678,12 @@ var _voice_ = {
             "Voice": "흔치 않은 여유니, 가서 산책 좀 해"
         }
     ]
+}
+
+var _notes_ = {
+    "1101": []
+}
+
+var _adiff_ = {
+    "1101": {}
 }

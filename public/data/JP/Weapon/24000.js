@@ -7,9 +7,9 @@ var _weapondesc_ = {
 var _weaponskill_ = {
     "24000": {
         "Live": {
-            "Name": "Moth to Flames",
+            "Name": "火に飛び込む",
             "Desc": [
-                "Whenever the wearer attacks, their ATK is increased by <color style='color:#f29e38;'>8.0%</color> / <color style='color:#f29e38;'>10.0%</color> / <color style='color:#f29e38;'>12.0%</color> / <color style='color:#f29e38;'>14.0%</color> / <color style='color:#f29e38;'>16.0%</color>  in this battle. This effect can stack up to <b>4.0</b> time(s). After a character inflicts Weakness Break on an enemy, the wearer's DMG increases by <color style='color:#f29e38;'>12.0%</color> / <color style='color:#f29e38;'>15.0%</color> / <color style='color:#f29e38;'>18.0%</color> / <color style='color:#f29e38;'>21.0%</color> / <color style='color:#f29e38;'>24.0%</color>  for <b>2.0</b> turn(s)."
+                "装備キャラが攻撃した時、今回の戦闘中、装備キャラの攻撃力+ <color style='color:#f29e38;'>8.0%</color> / <color style='color:#f29e38;'>10.0%</color> / <color style='color:#f29e38;'>12.0%</color> / <color style='color:#f29e38;'>14.0%</color> / <color style='color:#f29e38;'>16.0%</color> 、最大で <b>4.0</b> 回累積できる。装備キャラが敵を弱点撃破した後、与ダメージ+ <color style='color:#f29e38;'>12.0%</color> / <color style='color:#f29e38;'>15.0%</color> / <color style='color:#f29e38;'>18.0%</color> / <color style='color:#f29e38;'>21.0%</color> / <color style='color:#f29e38;'>24.0%</color> 、 <b>2.0</b> ターン継続。"
             ]
         }
     }

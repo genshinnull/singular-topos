@@ -7,9 +7,9 @@ var _weapondesc_ = {
 var _weaponskill_ = {
     "20007": {
         "Live": {
-            "Name": "War Cry",
+            "Name": "鳴角",
             "Desc": [
-                "When the wearer defeats an enemy, increases ATK by <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>30.0%</color> / <color style='color:#f29e38;'>36.0%</color> / <color style='color:#f29e38;'>42.0%</color> / <color style='color:#f29e38;'>48.0%</color>  for <b>3.0</b> turn(s)."
+                "装備キャラが敵を倒した後、攻撃力+ <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>30.0%</color> / <color style='color:#f29e38;'>36.0%</color> / <color style='color:#f29e38;'>42.0%</color> / <color style='color:#f29e38;'>48.0%</color> 、 <b>3.0</b> ターン持続。"
             ]
         }
     }

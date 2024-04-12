@@ -7,9 +7,9 @@ var _weapondesc_ = {
 var _weaponskill_ = {
     "21018": {
         "Live": {
-            "Name": "Cannot Stop It!",
+            "Name": "止まらないよぉ！",
             "Desc": [
-                "When the wearer uses their Ultimate, all allies' actions are Advanced Forward by <color style='color:#f29e38;'>16.0%</color> / <color style='color:#f29e38;'>18.0%</color> / <color style='color:#f29e38;'>20.0%</color> / <color style='color:#f29e38;'>22.0%</color> / <color style='color:#f29e38;'>24.0%</color> ."
+                "装備キャラが必殺技を発動した後、味方全体の行動順が <color style='color:#f29e38;'>16.0%</color> / <color style='color:#f29e38;'>18.0%</color> / <color style='color:#f29e38;'>20.0%</color> / <color style='color:#f29e38;'>22.0%</color> / <color style='color:#f29e38;'>24.0%</color> 早まる。"
             ]
         }
     }

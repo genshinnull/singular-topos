@@ -7,9 +7,9 @@ var _weapondesc_ = {
 var _weaponskill_ = {
     "23015": {
         "Live": {
-            "Name": "Defiant Till Death",
+            "Name": "この命に替えても",
             "Desc": [
-                "Increases the wearer's CRIT Rate by <color style='color:#f29e38;'>18.0%</color> / <color style='color:#f29e38;'>21.0%</color> / <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>27.0%</color> / <color style='color:#f29e38;'>30.0%</color> . When the wearer uses their Basic ATK, they will gain 1 stack of Dragon's Call, lasting for <b>2.0</b> turns. Each stack of Dragon's Call increases the wearer's ATK by <color style='color:#f29e38;'>18.0%</color> / <color style='color:#f29e38;'>21.0%</color> / <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>27.0%</color> / <color style='color:#f29e38;'>30.0%</color>  and Energy Regeneration Rate by <color style='color:#f29e38;'>6.0%</color> / <color style='color:#f29e38;'>7.0%</color> / <color style='color:#f29e38;'>8.0%</color> / <color style='color:#f29e38;'>9.0%</color> / <color style='color:#f29e38;'>10.0%</color> . Dragon's Call can be stacked up to <b>2.0</b> times."
+                "装備キャラの会心率+ <color style='color:#f29e38;'>18.0%</color> / <color style='color:#f29e38;'>21.0%</color> / <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>27.0%</color> / <color style='color:#f29e38;'>30.0%</color> 。装備キャラが通常攻撃を行った時、「龍吟」を1層獲得する、 <b>2.0</b> ターン継続。「龍吟」1層につき、装備キャラの攻撃力+ <color style='color:#f29e38;'>18.0%</color> / <color style='color:#f29e38;'>21.0%</color> / <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>27.0%</color> / <color style='color:#f29e38;'>30.0%</color> 、EP回復効率+ <color style='color:#f29e38;'>6.0%</color> / <color style='color:#f29e38;'>7.0%</color> / <color style='color:#f29e38;'>8.0%</color> / <color style='color:#f29e38;'>9.0%</color> / <color style='color:#f29e38;'>10.0%</color> 。「龍吟」は最大で <b>2.0</b> 層累積できる。"
             ]
         }
     }

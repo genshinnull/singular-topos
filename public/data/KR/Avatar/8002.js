@@ -490,18 +490,18 @@ var _avatarskilltree_ = {
                 "DefenceAddedRatio": 0.125
             },
             "Tree1": {
-                "Name": "Ready for Battle",
-                "Desc": "At the start of the battle, immediately regenerates <b><color style='color:#f29e38'>15.0</color></b> Energy.",
+                "Name": "전투 준비",
+                "Desc": "전투 시작 시 즉시 에너지를 <b><color style='color:#f29e38'>15.0</color></b>pt 회복한다",
                 "Icon": "SkillIcon_8001_SkillTree1"
             },
             "Tree2": {
-                "Name": "Perseverance",
-                "Desc": "Each Talent stack increases the Trailblazer's DEF by <b><color style='color:#f29e38'>10.0%</color></b>.",
+                "Name": "강인",
+                "Desc": "특성의 효과는 스택마다 동시에 개척자의 방어력을 <b><color style='color:#f29e38'>10.0%</color></b> 증가시킨다",
                 "Icon": "SkillIcon_8001_SkillTree2"
             },
             "Tree3": {
-                "Name": "Fighting Will",
-                "Desc": "When using Skill or Ultimate \"Blowout: RIP Home Run,\" DMG dealt to the target enemy is increased by <b><color style='color:#f29e38'>25.0%</color></b>.",
+                "Name": "투지",
+                "Desc": "전투 스킬 또는 필살기 [압승•안식 홈런] 발동 시 지정된 적에게 가하는 피해가 <b><color style='color:#f29e38'>25.0%</color></b> 증가한다",
                 "Icon": "SkillIcon_8001_SkillTree3"
             }
         }
@@ -512,48 +512,48 @@ var _avatarrank_ = {
     "800201": {
         "Pre": {
             "Rank": 1,
-            "Name": "A Falling Star",
-            "Desc": "When enemies are defeated due to the Trailblazer's Ultimate, the Trailblazer regenerates <b><color style='color:#f29e38'>10.0</color></b> extra Energy. This effect can only be triggered once per attack.",
+            "Name": "만계에 떨어진 별빛",
+            "Desc": "필살기를 발동하여 적 처치 시 개척자는 에너지를 추가로 <b><color style='color:#f29e38'>10.0</color></b>pt 회복한다. 해당 효과는 공격할 때마다 1회만 발동할 수 있다",
             "Icon": "SkillIcon_8001_Rank1"
         }
     },
     "800202": {
         "Pre": {
             "Rank": 2,
-            "Name": "An Unwilling Host",
-            "Desc": "Attacking enemies with Physical Weakness restores the Trailblazer's HP equal to <b><color style='color:#f29e38'>5.0%</color></b> of the Trailblazer's ATK.",
+            "Name": "가합의 인연",
+            "Desc": "공격 발동 후 명중한 적의 약점이 물리 속성이면 개척자 공격력 <b><color style='color:#f29e38'>5.0%</color></b>만큼의 HP를 회복한다",
             "Icon": "SkillIcon_8001_Rank2"
         }
     },
     "800203": {
         "Pre": {
             "Rank": 3,
-            "Name": "A Leading Whisper",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Name": "앞길을 제시하는 언령",
+            "Desc": "전투 스킬 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 특성 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>",
             "Icon": "SkillIcon_8001_BP"
         }
     },
     "800204": {
         "Pre": {
             "Rank": 4,
-            "Name": "A Destructing Glance",
-            "Desc": "When attacking an enemy with Weakness Break, CRIT Rate is increased by <b><color style='color:#f29e38'>25.0%</color></b>.",
+            "Name": "파멸의 순간을 응시하는 눈",
+            "Desc": "약점 격파 상태의 적을 공격 시 치명타 확률이 <b><color style='color:#f29e38'>25.0%</color></b> 증가한다",
             "Icon": "SkillIcon_8001_Rank4"
         }
     },
     "800205": {
         "Pre": {
             "Rank": 5,
-            "Name": "A Surviving Hope",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Name": "남겨진 부활의 희망",
+            "Desc": "필살기 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 일반 공격 레벨+1, 최대 Lv.<b><color style='color:#f29e38'>10</color></b>",
             "Icon": "SkillIcon_8001_Ultra"
         }
     },
     "800206": {
         "Pre": {
             "Rank": 6,
-            "Name": "A Trailblazing Will",
-            "Desc": "The Trailblazer's Talent is also triggered when they defeat an enemy.<br><br>Hidden Stat: 1.0",
+            "Name": "우주 개척의 의지",
+            "Desc": "개척자가 적 처치 시에도 특성을 발동한다",
             "Icon": "SkillIcon_8001_Rank6"
         }
     }
@@ -819,4 +819,12 @@ var _voice_ = {
             "Voice": "아직 이른데 이제 어디 가지?"
         }
     ]
+}
+
+var _notes_ = {
+    "8002": []
+}
+
+var _adiff_ = {
+    "8002": {}
 }

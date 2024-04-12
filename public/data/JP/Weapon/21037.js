@@ -7,9 +7,9 @@ var _weapondesc_ = {
 var _weaponskill_ = {
     "21037": {
         "Live": {
-            "Name": "Wager",
+            "Name": "ベット",
             "Desc": [
-                "Increases the wearer's ATK by <color style='color:#f29e38;'>12.0%</color> / <color style='color:#f29e38;'>14.0%</color> / <color style='color:#f29e38;'>16.0%</color> / <color style='color:#f29e38;'>18.0%</color> / <color style='color:#f29e38;'>20.0%</color> . When the wearer lands a CRIT hit on enemies, gains 1 stack of Good Fortune. This can stack up to <b>4.0</b> time(s). Every stack of Good Fortune increases the wearer's CRIT DMG by <color style='color:#f29e38;'>8.0%</color> / <color style='color:#f29e38;'>9.0%</color> / <color style='color:#f29e38;'>10.0%</color> / <color style='color:#f29e38;'>11.0%</color> / <color style='color:#f29e38;'>12.0%</color> . Good Fortune will be removed at the end of the wearer's turn."
+                "装備キャラの攻撃力+ <color style='color:#f29e38;'>12.0%</color> / <color style='color:#f29e38;'>14.0%</color> / <color style='color:#f29e38;'>16.0%</color> / <color style='color:#f29e38;'>18.0%</color> / <color style='color:#f29e38;'>20.0%</color> 。装備キャラが敵に攻撃を行い、会心が発生した後、「好運」を1層獲得する、最大で <b>4.0</b> 層累積できる。「好運」1層につき、装備キャラの会心ダメージ+ <color style='color:#f29e38;'>8.0%</color> / <color style='color:#f29e38;'>9.0%</color> / <color style='color:#f29e38;'>10.0%</color> / <color style='color:#f29e38;'>11.0%</color> / <color style='color:#f29e38;'>12.0%</color> 。「好運」は装備キャラのターン終了時に解除される。"
             ]
         }
     }

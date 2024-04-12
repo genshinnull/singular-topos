@@ -7,9 +7,9 @@ var _weapondesc_ = {
 var _weaponskill_ = {
     "21025": {
         "Live": {
-            "Name": "Kites From the Past",
+            "Name": "昔日の紙鳶",
             "Desc": [
-                "When the wearer uses their Skill, the next ally taking action (except the wearer) deals <color style='color:#f29e38;'>16.0%</color> / <color style='color:#f29e38;'>20.0%</color> / <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>28.0%</color> / <color style='color:#f29e38;'>32.0%</color>  increased DMG for <b>1.0</b> turn(s)."
+                "装備キャラが戦闘スキルを発動した後、次に行動する他の味方の与ダメージ+ <color style='color:#f29e38;'>16.0%</color> / <color style='color:#f29e38;'>20.0%</color> / <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>28.0%</color> / <color style='color:#f29e38;'>32.0%</color> 、 <b>1.0</b> ターン継続。"
             ]
         }
     }

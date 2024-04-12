@@ -7,9 +7,9 @@ var _weapondesc_ = {
 var _weaponskill_ = {
     "21009": {
         "Live": {
-            "Name": "Time Fleets Away",
+            "Name": "光陰矢の如し",
             "Desc": [
-                "The wearer is more likely to be attacked, and DMG taken is reduced by <color style='color:#f29e38;'>16.0%</color> / <color style='color:#f29e38;'>18.0%</color> / <color style='color:#f29e38;'>20.0%</color> / <color style='color:#f29e38;'>22.0%</color> / <color style='color:#f29e38;'>24.0%</color> .<br>Hidden Stat: 2.0"
+                "装備キャラが敵の攻撃を受ける確率がアップする、被ダメージ- <color style='color:#f29e38;'>16.0%</color> / <color style='color:#f29e38;'>18.0%</color> / <color style='color:#f29e38;'>20.0%</color> / <color style='color:#f29e38;'>22.0%</color> / <color style='color:#f29e38;'>24.0%</color> 。"
             ]
         }
     }

@@ -7,9 +7,9 @@ var _weapondesc_ = {
 var _weaponskill_ = {
     "23014": {
         "Live": {
-            "Name": "With This Evening Jade",
+            "Name": "この宵玉を執り",
             "Desc": [
-                "Increases the wearer's CRIT DMG by <color style='color:#f29e38;'>20.0%</color> / <color style='color:#f29e38;'>23.0%</color> / <color style='color:#f29e38;'>26.0%</color> / <color style='color:#f29e38;'>29.0%</color> / <color style='color:#f29e38;'>32.0%</color> . When an ally (excluding the wearer) gets attacked or loses HP, the wearer gains 1 stack of Eclipse, up to a max of <b>3.0</b> stack(s). Each stack of Eclipse increases the DMG of the wearer's next attack by <color style='color:#f29e38;'>14.0%</color> / <color style='color:#f29e38;'>16.5%</color> / <color style='color:#f29e38;'>19.0%</color> / <color style='color:#f29e38;'>21.5%</color> / <color style='color:#f29e38;'>24.0%</color> . When <b>3.0</b> stack(s) are reached, additionally enables that attack to ignore <color style='color:#f29e38;'>12.0%</color> / <color style='color:#f29e38;'>14.0%</color> / <color style='color:#f29e38;'>16.0%</color> / <color style='color:#f29e38;'>18.0%</color> / <color style='color:#f29e38;'>20.0%</color>  of the enemy's DEF. This effect will be removed after the wearer uses an attack."
+                "装備キャラの会心ダメージ+ <color style='color:#f29e38;'>20.0%</color> / <color style='color:#f29e38;'>23.0%</color> / <color style='color:#f29e38;'>26.0%</color> / <color style='color:#f29e38;'>29.0%</color> / <color style='color:#f29e38;'>32.0%</color> 。自身以外の味方が攻撃を受ける、またはHPを消費した後、装備キャラは「月蝕」を1層獲得する。この効果は最大で <b>3.0</b> 層累積できる。「月蝕」1層につき、装備キャラの次の攻撃の与ダメージ+ <color style='color:#f29e38;'>14.0%</color> / <color style='color:#f29e38;'>16.5%</color> / <color style='color:#f29e38;'>19.0%</color> / <color style='color:#f29e38;'>21.5%</color> / <color style='color:#f29e38;'>24.0%</color> 。「月蝕」が上限の <b>3.0</b> 層に累積した時、その回の攻撃は敵の防御力を <color style='color:#f29e38;'>12.0%</color> / <color style='color:#f29e38;'>14.0%</color> / <color style='color:#f29e38;'>16.0%</color> / <color style='color:#f29e38;'>18.0%</color> / <color style='color:#f29e38;'>20.0%</color> 無視する。この効果は装備キャラが攻撃を行った後に解除される。"
             ]
         }
     }

@@ -388,18 +388,18 @@ var _avatarskilltree_ = {
                 "DefenceAddedRatio": 0.125
             },
             "Tree1": {
-                "Name": "Guileless",
-                "Desc": "When current HP percentage is <b><color style='color:#f29e38'>50.0%</color></b> or lower, reduces the chance of being attacked by enemies.<br><br>Hidden Stat: 0.5",
+                "Name": "純真",
+                "Desc": "残りHPが <b><color style='color:#f29e38'>50.0%</color></b> 以下の場合、敵に攻撃される確率がダウンする。",
                 "Icon": "SkillIcon_1206_SkillTree1"
             },
             "Tree2": {
-                "Name": "Riposte",
-                "Desc": "For every Sword Stance triggered, the DMG dealt by Sword Stance increases by <b><color style='color:#f29e38'>2.5%</color></b>. Stacks up to <b><color style='color:#f29e38'>10.0</color></b> time(s).",
+                "Name": "逐寇",
+                "Desc": "「剣勢」を発動するたび、「剣勢」の与ダメージ+ <b><color style='color:#f29e38'>2.5%</color></b> 、最大で <b><color style='color:#f29e38'>10.0</color></b> 回累積できる。",
                 "Icon": "SkillIcon_1206_SkillTree2"
             },
             "Tree3": {
-                "Name": "Vanquisher",
-                "Desc": "After using Basic ATK or Skill, if there are enemies on the field with Weakness Break, Sushang's action is Advanced Forward by <b><color style='color:#f29e38'>15.0%</color></b>.",
+                "Name": "破敵",
+                "Desc": "通常攻撃または戦闘スキルを発動した後、フィールド上に弱点撃破状態の敵が存在する場合、素裳の行動順が <b><color style='color:#f29e38'>15.0%</color></b> 早まる。",
                 "Icon": "SkillIcon_1206_SkillTree3"
             }
         }
@@ -410,48 +410,48 @@ var _avatarrank_ = {
     "120601": {
         "Pre": {
             "Rank": 1,
-            "Name": "Cut With Ease",
-            "Desc": "After using Skill against a Weakness Broken enemy, regenerates 1 Skill Point.",
+            "Name": "游刃有余",
+            "Desc": "弱点撃破状態の敵に対して戦闘スキルを発動した後、SPを1回復する。",
             "Icon": "SkillIcon_1206_Rank1"
         }
     },
     "120602": {
         "Pre": {
             "Rank": 2,
-            "Name": "Refine in Toil",
-            "Desc": "After Sword Stance is triggered, the DMG taken by Sushang is reduced by <b><color style='color:#f29e38'>20.0%</color></b> for 1 turn.",
+            "Name": "其の身、百煉",
+            "Desc": "「剣勢」発動後、素裳の被ダメージ- <b><color style='color:#f29e38'>20.0%</color></b> 、1ターン継続。",
             "Icon": "SkillIcon_1206_Rank2"
         }
     },
     "120603": {
         "Pre": {
             "Rank": 3,
-            "Name": "Rise From Fame",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Name": "伝古剣流",
+            "Desc": "必殺技のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。天賦のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。",
             "Icon": "SkillIcon_1206_Ultra"
         }
     },
     "120604": {
         "Pre": {
             "Rank": 4,
-            "Name": "Cleave With Heart",
-            "Desc": "Sushang's Break Effect increases by <b><color style='color:#f29e38'>40.0%</color></b>.",
+            "Name": "其の心、百闢",
+            "Desc": "素裳の撃破特効+ <b><color style='color:#f29e38'>40.0%</color></b> 。",
             "Icon": "SkillIcon_1206_Rank4"
         }
     },
     "120605": {
         "Pre": {
             "Rank": 5,
-            "Name": "Prevail via Taixu",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Name": "太虚神意",
+            "Desc": "戦闘スキルのLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。通常攻撃のLv.+1、最大Lv. <b><color style='color:#f29e38'>10</color></b> まで。",
             "Icon": "SkillIcon_1206_BP"
         }
     },
     "120606": {
         "Pre": {
             "Rank": 6,
-            "Name": "Dwell Like Water",
-            "Desc": "Talent's SPD Boost is stackable and can stack up to 2 times. Additionally, after entering battle, Sushang immediately gains 1 stack of her Talent's SPD Boost.",
+            "Name": "上善若水",
+            "Desc": "天賦の加速効果が累積できるようになる、最大で2層累積できる。戦闘に入った後、素裳は天賦の加速効果を1層獲得する。",
             "Icon": "SkillIcon_1206_Rank6"
         }
     }
@@ -701,4 +701,12 @@ var _voice_ = {
             "Voice": "まだ早いし、どっか行こうよ！"
         }
     ]
+}
+
+var _notes_ = {
+    "1206": []
+}
+
+var _adiff_ = {
+    "1206": {}
 }

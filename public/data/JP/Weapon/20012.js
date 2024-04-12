@@ -7,9 +7,9 @@ var _weapondesc_ = {
 var _weaponskill_ = {
     "20012": {
         "Live": {
-            "Name": "Fleet Triumph",
+            "Name": "速決",
             "Desc": [
-                "After the wearer uses attacks or gets hit, additionally regenerates <color style='color:#f29e38;'>4.0</color> / <color style='color:#f29e38;'>5.0</color> / <color style='color:#f29e38;'>6.0</color> / <color style='color:#f29e38;'>7.0</color> / <color style='color:#f29e38;'>8.0</color>  Energy. This effect cannot be repeatedly triggered in a single turn."
+                "装備キャラが攻撃を行った後、または攻撃を受けた後、さらにEPを <color style='color:#f29e38;'>4.0</color> / <color style='color:#f29e38;'>5.0</color> / <color style='color:#f29e38;'>6.0</color> / <color style='color:#f29e38;'>7.0</color> / <color style='color:#f29e38;'>8.0</color> 回復する、この効果は1ターンに1回まで発動できる。"
             ]
         }
     }

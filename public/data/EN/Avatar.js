@@ -50,13 +50,6 @@ var _avatar = [
         "Camp": 0,
         "ISN": "",
         "ISD": "",
-        "Data": [
-            "When a new enemy wave spawns, Concerto countdown's Action Value will be reset.",
-            "During Concerto, Robin is not immune to Force Controls. (Svarog \"Restrain\", Something Unto Death \"Morbid Dream\", etc.)<br>If Robin is Force Controlled, Concerto will end immediately.",
-            "When casting her Ultimate, she will not cause allies' summons to take action immediately.",
-            "During Concerto, when Robin deals Additional DMG, she is not considered to have performed an attack.",
-            "Concerto does not account for secondary conversion: If Robin received an ATK boost from anyone based on a percentage of some stat, this ATK boost will be ignored by Concerto."
-        ],
         "V": [
             "v1",
             "v2",
@@ -113,11 +106,6 @@ var _avatar = [
         "Camp": 0,
         "ISN": "",
         "ISD": "",
-        "Data": [
-            "The extra DMG dealt by Pocket Trickshot deals ``1` Toughness DMG. With max stacks, Enhanced Basic ATK will deal ``5` Toughness DMG, the highest among all characters.",
-            "After breaking Weakness, Standoff will only be dispelled after all DMG is dealt. Therefore the ATK that triggered Weakness Break, and the Break DMG that was triggered, will both be boosted by the DMG increase provided by Standoff.",
-            "How is Talent's extra Break DMG calculated?<br>Physical Break DMG is:<br><b>``(Break Base DMG) * (1 + Enemy Toughness / 2) * (1 + Break Effect)`</b><br>Boothill's Physical Break DMG is based on this value. The Talent's extra Break DMG is usually (at Lv10) 56% of this Break DMG, except that the Enemy Toughness in the above formula cannot exceed 16 times the Toughness DMG of Basic ATK. So for enemies with very high Toughness, Talent's Break DMG can be lower than 56% of Boothill's Physical Break DMG."
-        ],
         "V": [
             "v1",
             "v2",
@@ -173,10 +161,6 @@ var _avatar = [
         "Camp": 0,
         "ISN": "",
         "ISD": "",
-        "Data": [
-            "Trace #1 Dance With the One's DMG increase is an <b>independent multiplier</b>.",
-            "How is Ultimate's Break DMG calculated?<br>This DMG is <b>very different</b> from the ordinary Break DMG triggered when breaking an enemy's Weakness. This DMG is:<br><b>``(Break Base DMG) * (Attack's Toughness DMG) * (1 + Break Effect) * (Trace #1 Boost)`</b><br>Ordinary Break DMG does not concern the attack's Toughness DMG, but concerns the enemy's Max Toughness. This DMG does not concern the enemy's Max Toughness, but is in proportion with the attack's Toughness DMG.<br>In the formula, Toughness DMG's unit is 1, not 30. Break Base DMG is only related to character level."
-        ],
         "V": [
             "v1",
             "v2",
@@ -232,10 +216,6 @@ var _avatar = [
         "Camp": 0,
         "ISN": "",
         "ISD": "",
-        "Data": [
-            "Trace #1 Dance With the One's DMG increase is an <b>independent multiplier</b>.",
-            "How is Ultimate's Break DMG calculated?<br>This DMG is <b>very different</b> from the ordinary Break DMG triggered when breaking an enemy's Weakness. This DMG is:<br><b>``(Break Base DMG) * (Attack's Toughness DMG) * (1 + Break Effect) * (Trace #1 Boost)`</b><br>Ordinary Break DMG does not concern the attack's Toughness DMG, but concerns the enemy's Max Toughness. This DMG does not concern the enemy's Max Toughness, but is in proportion with the attack's Toughness DMG.<br>In the formula, Toughness DMG's unit is 1, not 30. Break Base DMG is only related to character level."
-        ],
         "V": [
             "v1",
             "v2",
@@ -410,9 +390,6 @@ var _avatar = [
         "Camp": 111,
         "ISN": "",
         "ISD": "",
-        "Data": [
-            "Trace #3 [Thunder Core]'s additional DMG does not damage Toughness."
-        ],
         "V": [
             "v1",
             "v2",
@@ -3895,101 +3872,64 @@ var _search_relic = {
     "PASSERBYOFWANDERINGCLOUD": 31
 }
 
-var _changelog = [
-    {
-        "Ver": "2.2v2",
-        "Logs": [
-            {
-                "Name": "Boothill",
-                "Color": "Phys",
-                "Notes": [
-                    "Overworld shoot distance @40m → 15m#<br>Reference: March 7th 14.4m, Bronya 14m, Qingque 12m."
-                ]
-            },
-            {
-                "Name": "MoC Turbulence",
-                "Notes": [
-                    "``Phase 2`Max Stacks 4 → 5"
-                ]
-            },
-            {
-                "Name": "Weekly Boss",
-                "Mon": true,
-                "Notes": [
-                    "``Phase 1 & 2`DMG decreased.",
-                    "``Phase 3`Toughness increased. Shield strength increased. (The Shield given to all characters after breaking Weakness)"
-                ]
-            },
-            {
-                "Name": "The Past, Present, and Eternal Show",
-                "Mon": true,
-                "Notes": [
-                    "HP: 36 → 33<br>(Unit: Mask of No Thought, a Fragmentum enemy)"
-                ]
-            },
-            {
-                "Name": "\"Past Confined and Caged\"",
-                "Mon": true,
-                "Notes": [
-                    "SPD: 132 → 119"
-                ]
-            },
-            {
-                "Name": "\"Tomorrow in Harmonious Chords\"",
-                "Mon": true,
-                "Notes": [
-                    "SPD: 132 → 119"
-                ]
-            },
-            {
-                "Name": "\"Present Inebriated in Revelry\"",
-                "Mon": true,
-                "Notes": [
-                    "SPD: 158 → 145"
-                ]
-            },
-            {
-                "Name": "Memory Zone Meme \"Insatiable Vanity\"",
-                "Mon": true,
-                "Notes": [
-                    "Toughness: 1 → 3"
-                ]
-            }
+var _changelog_avatar = {
+    "1309": {},
+    "1315": {
+        "v2": [
+            "Overworld shoot distance @40m → 15m#<br>Reference: March 7th 14.4m, Bronya 14m, Qingque 12m."
         ]
-    }
-]
+    },
+    "8005": {},
+    "8006": {}
+}
 
-var _changelog2 = [
-    {
-        "Name": "Boothill",
-        "Color": "Phys",
-        "Notes": [
-            "Pocket Trickshot's Toughness Reduction boost <b>is an independent multiplier</b>.<br>It is not additive with Weakness Break Efficiency, but multiplicative.",
-            "Enhanced Basic ATK with 3 stacks Pocket Trickshot will deal ``5` Toughness Reduction, the highest in the game.",
-            "After breaking Weakness, Standoff will only be dispelled after all DMG is dealt. Therefore the ATK that triggered Weakness Break, and the Break DMG that was triggered, will both be boosted by the DMG increase provided by Standoff."
-        ]
-    },
-    {
-        "Name": "Trailblazer",
-        "Color": "Imaginary",
-        "Notes": [
-            "Trace #1 Dance With the One's DMG increase is an <b>independent multiplier</b>.",
-            "How is Super Break DMG calculated? It is:<br><b>``(Break Base DMG) * (Attack's Toughness Reduction) * (1 + Break Effect) * (Trace #1 Boost)`</b><br>Ordinary Break DMG is<br><b>``(Break Base DMG) * (Type Multiplier) * (2 + Enemy Toughness)/4 * (1 + Break Effect)`</b><br>In the above formula, Toughness DMG's unit is 1, not 30. Break Base DMG is only related to character level."
-        ]
-    },
-    {
-        "Name": "Robin",
-        "Color": "Phys",
-        "Notes": [
-            "Eidolon #1's RES PEN effect: An ally gains 1 stack for themselves before performing an attack, lasting until the end of Concerto. Each ally's effects are independent.",
-            "When a new enemy wave spawns, Concerto countdown's Action Value will be reset.",
-            "During Concerto, Robin is not immune to Force Controls. (Svarog \"Restrain\", Something Unto Death \"Morbid Dream\", etc.)<br>If Robin is Force Controlled, Concerto will end immediately.",
-            "When casting her Ultimate, she will not cause allies' summons to take action immediately.",
-            "During Concerto, when Robin deals Additional DMG, she is not considered to have performed an attack.",
-            "Concerto does not account for secondary conversion: If Robin received an ATK boost from anyone based on a percentage of some stat, this ATK boost will be ignored by Concerto."
-        ]
-    }
-]
+var _changelog_veradd = {
+    "v2": [
+        {
+            "Name": "MoC Turbulence",
+            "Notes": [
+                "``Phase 2`Max Stacks 4 → 5"
+            ]
+        },
+        {
+            "Name": "Weekly Boss",
+            "Notes": [
+                "``Phase 1 & 2`DMG decreased.",
+                "``Phase 3`Toughness increased. Shield strength increased. (The Shield given to all characters after breaking Weakness)"
+            ]
+        },
+        {
+            "Name": "The Past, Present, and Eternal Show",
+            "Notes": [
+                "HP: 36 → 33<br>(Unit: Mask of No Thought, a Fragmentum enemy)"
+            ]
+        },
+        {
+            "Name": "\"Past Confined and Caged\"",
+            "Notes": [
+                "SPD: 132 → 119"
+            ]
+        },
+        {
+            "Name": "\"Tomorrow in Harmonious Chords\"",
+            "Notes": [
+                "SPD: 132 → 119"
+            ]
+        },
+        {
+            "Name": "\"Present Inebriated in Revelry\"",
+            "Notes": [
+                "SPD: 158 → 145"
+            ]
+        },
+        {
+            "Name": "Memory Zone Meme \"Insatiable Vanity\"",
+            "Notes": [
+                "Toughness: 1 → 3"
+            ]
+        }
+    ]
+}
 
 var _hidden = [
     {
@@ -4216,8 +4156,29 @@ var _hidden = [
 ]
 
 var cl_select = {
-    "2.2v2": 0
+    "v2 - v3": 2,
+    "v1 - v2": 1
 }
+
+var cl_vers = [
+    "v1",
+    "v2",
+    "v3"
+]
+
+var _diff_avatar = [
+    1309,
+    1315,
+    8005,
+    8006
+]
+
+var _diff_weapon = [
+    23027,
+    21044,
+    22002,
+    23026
+]
 
 var _weapon = [
     {
@@ -11883,6 +11844,34 @@ var _voice = {
         }
     ]
 }
+
+var _changelog2 = {
+    "1309": [
+        "Eidolon #1's RES PEN effect: An ally gains 1 stack for themselves before performing an attack, lasting until the end of Concerto. Each ally's effects are independent.",
+        "When a new enemy wave spawns, Concerto countdown's Action Value will be reset.",
+        "During Concerto, Robin is not immune to Force Controls. (Svarog \"Restrain\", Something Unto Death \"Morbid Dream\", etc.)<br>If Robin is Force Controlled, Concerto will end immediately.",
+        "When casting her Ultimate, she will not cause allies' summons to take action immediately.",
+        "During Concerto, when Robin deals Additional DMG, she is not considered to have performed an attack.",
+        "Concerto does not account for secondary conversion: If Robin received an ATK boost from anyone based on a percentage of some stat, this ATK boost will be ignored by Concerto."
+    ],
+    "1315": [
+        "Pocket Trickshot's Toughness Reduction boost <b>is an independent multiplier</b>.<br>It is not additive with Weakness Break Efficiency, but multiplicative.",
+        "Enhanced Basic ATK with 3 stacks Pocket Trickshot will deal ``5` Toughness Reduction, the highest in the game.",
+        "After breaking Weakness, Standoff will only be dispelled after all DMG is dealt. Therefore the ATK that triggered Weakness Break, and the Break DMG that was triggered, will both be boosted by the DMG increase provided by Standoff."
+    ],
+    "8005": [
+        "Trace #1 Dance With the One's DMG increase is an <b>independent multiplier</b>.",
+        "How is Super Break DMG calculated? It is:<br><b>``(Break Base DMG) * (Attack's Toughness Reduction) * (1 + Break Effect) * (Trace #1 Boost)`</b><br>Ordinary Break DMG is<br><b>``(Break Base DMG) * (Type Multiplier) * (2 + Enemy Toughness)/4 * (1 + Break Effect)`</b><br>In the above formula, Toughness DMG's unit is 1, not 30. Break Base DMG is only related to character level."
+    ],
+    "8006": [
+        "Trace #1 Dance With the One's DMG increase is an <b>independent multiplier</b>.",
+        "How is Super Break DMG calculated? It is:<br><b>``(Break Base DMG) * (Attack's Toughness Reduction) * (1 + Break Effect) * (Trace #1 Boost)`</b><br>Ordinary Break DMG is<br><b>``(Break Base DMG) * (Type Multiplier) * (2 + Enemy Toughness)/4 * (1 + Break Effect)`</b><br>In the above formula, Toughness DMG's unit is 1, not 30. Break Base DMG is only related to character level."
+    ]
+}
+
+var _notes = {}
+
+var _adiff = {}
 
 var _weapondesc = {
     "23027": "He felt as if he had fallen into a deep sea. Everything was departing from him, leaving only his hollow thoughts writhing and struggling all alone.<br><br>Terror, anxiety, loneliness, darkness, rage — these feelings didn't dissipate with his physical body, but remained within the mechanical shell in a different manner — and they were even heavier than before.<br><br>He heard the call of the dead, smelled the scent of something being charred, the whirl of machinery buzzed around his ears, and the new blue blood flew towards his thirsty heart... Some cruel memories resurfaced as the unforgettable hatred turned into a weak light in the darkness. He followed the light to walk toward the end of it all, exerting every ounce of his strength to rise once again to the surface.<br><br>He opened his eyes and a flash of fireworks darted past before hearing the doctor's congratulations — <br><i>\"Welcome to this world, once again.\"</i><br>He balled his hands into fists — hands that were now made of cold iron...<br>He would no longer live for himself.",

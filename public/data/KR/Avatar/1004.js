@@ -392,18 +392,18 @@ var _avatarskilltree_ = {
                 "StatusResistanceBase": 0.1
             },
             "Tree1": {
-                "Name": "Retribution",
-                "Desc": "When using Ultimate, there is a <b><color style='color:#f29e38'>100.0%</color></b> base chance to increase the DMG received by the targets by <b><color style='color:#f29e38'>12.0%</color></b> for <b><color style='color:#f29e38'>2.0</color></b> turn(s).",
+                "Name": "징벌",
+                "Desc": "필살기 발동 시 <b><color style='color:#f29e38'>100.0%</color></b>의 기본 확률로 적이 받는 피해가 <b><color style='color:#f29e38'>12.0%</color></b> 증가한다. 지속 시간: <b><color style='color:#f29e38'>2.0</color></b>턴",
                 "Icon": "SkillIcon_1004_SkillTree1"
             },
             "Tree2": {
-                "Name": "Judgment",
-                "Desc": "Using Ultimate additionally regenerates <b><color style='color:#f29e38'>10.0</color></b> Energy.",
+                "Name": "심판",
+                "Desc": "필살기 발동 시 추가로 에너지를 <b><color style='color:#f29e38'>10.0</color></b>pt 회복한다",
                 "Icon": "SkillIcon_1004_SkillTree2"
             },
             "Tree3": {
-                "Name": "Punishment",
-                "Desc": "Deals <b><color style='color:#f29e38'>20.0%</color></b> more DMG to enemies inflicted with Weakness Break.",
+                "Name": "판결",
+                "Desc": "약점이 격파된 적에게 가하는 피해가 <b><color style='color:#f29e38'>20.0%</color></b> 증가한다",
                 "Icon": "SkillIcon_1004_SkillTree3"
             }
         }
@@ -414,48 +414,48 @@ var _avatarrank_ = {
     "100401": {
         "Pre": {
             "Rank": 1,
-            "Name": "Legacy of Honor",
-            "Desc": "After Welt uses his Ultimate, his abilities are enhanced. The next <b><color style='color:#f29e38'>2.0</color></b> time(s) he uses his Basic ATK or Skill, deals Additional DMG to the target equal to <b><color style='color:#f29e38'>50.0%</color></b> of his Basic ATK's DMG multiplier or <b><color style='color:#f29e38'>80.0%</color></b> of his Skill's DMG multiplier respectively.",
+            "Name": "명성의 계승",
+            "Desc": "필살기 발동 후 웰트는 강화를 획득하며 다음 <b><color style='color:#f29e38'>2.0</color></b>번의 일반 공격 혹은 전투 스킬 발동 시 적 목표에게 1회 추가 피해를 준다. 추가 피해는 일반 공격 피해 배율의 <b><color style='color:#f29e38'>50.0%</color></b>, 전투 스킬 발동 시의 추가 피해는 전투 스킬 피해 배율의 <b><color style='color:#f29e38'>80.0%</color></b>를 준다",
             "Icon": "SkillIcon_1004_Rank1"
         }
     },
     "100402": {
         "Pre": {
             "Rank": 2,
-            "Name": "Conflux of Stars",
-            "Desc": "When his Talent is triggered, Welt regenerates <b><color style='color:#f29e38'>3.0</color></b> Energy.",
+            "Name": "별의 응집",
+            "Desc": "특성 발동 시 웰트가 에너지를 <b><color style='color:#f29e38'>3.0</color></b>pt 회복한다",
             "Icon": "SkillIcon_1004_Rank2"
         }
     },
     "100403": {
         "Pre": {
             "Rank": 3,
-            "Name": "Prayer of Peace",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Name": "평화의 기도",
+            "Desc": "전투 스킬 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 일반 공격 레벨+1, 최대 Lv.<b><color style='color:#f29e38'>10</color></b>",
             "Icon": "SkillIcon_1004_BP"
         }
     },
     "100404": {
         "Pre": {
             "Rank": 4,
-            "Name": "Appellation of Justice",
-            "Desc": "Base chance for Skill to inflict SPD Reduction increases by <b><color style='color:#f29e38'>35.0%</color></b>.",
+            "Name": "정의의 이름으로",
+            "Desc": "전투 스킬 발동 시 피격된 적의 속도가 감소하는 기본 확률이 <b><color style='color:#f29e38'>35.0%</color></b> 증가한다",
             "Icon": "SkillIcon_1004_Rank4"
         }
     },
     "100405": {
         "Pre": {
             "Rank": 5,
-            "Name": "Power of Kindness",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Name": "선의 힘",
+            "Desc": "필살기 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 특성 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>",
             "Icon": "SkillIcon_1004_Ultra"
         }
     },
     "100406": {
         "Pre": {
             "Rank": 6,
-            "Name": "Prospect of Glory",
-            "Desc": "When using Skill, deals DMG for 1 extra time to a random enemy.",
+            "Name": "찬란한 미래",
+            "Desc": "전투 스킬 발동 시 임의의 단일 적에게 추가로 1회 피해를 가한다",
             "Icon": "SkillIcon_1004_Rank6"
         }
     }
@@ -681,4 +681,12 @@ var _voice_ = {
             "Voice": "목적지는… 알아서 결정해"
         }
     ]
+}
+
+var _notes_ = {
+    "1004": []
+}
+
+var _adiff_ = {
+    "1004": {}
 }

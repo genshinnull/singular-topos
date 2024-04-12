@@ -7,9 +7,9 @@ var _weapondesc_ = {
 var _weaponskill_ = {
     "21001": {
         "Live": {
-            "Name": "Toiler",
+            "Name": "奔走者",
             "Desc": [
-                "For every debuff the target enemy has, the DMG dealt by the wearer increases by <color style='color:#f29e38;'>12.0%</color> / <color style='color:#f29e38;'>15.0%</color> / <color style='color:#f29e38;'>18.0%</color> / <color style='color:#f29e38;'>21.0%</color> / <color style='color:#f29e38;'>24.0%</color> , stacking up to <b>3.0</b> time(s). This effect also applies to DoT."
+                "敵に付与されたデバフが1つにつき、その敵に対する装備キャラの与ダメージ+ <color style='color:#f29e38;'>12.0%</color> / <color style='color:#f29e38;'>15.0%</color> / <color style='color:#f29e38;'>18.0%</color> / <color style='color:#f29e38;'>21.0%</color> / <color style='color:#f29e38;'>24.0%</color> 、最大で <b>3.0</b> 層累積できる。この効果は持続ダメージにも有効。"
             ]
         }
     }

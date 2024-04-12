@@ -142,7 +142,7 @@ var _avatarskill_ = {
             "MaxLevel": 9,
             "Type": "Basic ATK",
             "Tag": "Single Target",
-            "Desc": "Deals Lightning DMG equal to @<b>104201.0%</b># of Acheron's ATK to a single target enemy.",
+            "Desc": "Deals Lightning DMG equal to @<b>#1[p]</b># of Acheron's ATK to a single target enemy.",
             "Params": [
                 [
                     0.5
@@ -513,7 +513,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Skill",
             "Tag": "Blast",
-            "Desc": "Gains <b>1042.03</b> point(s) of Slashed Dream. Inflicts <b>1042.03</b> stack(s) of Crimson Knot on a single target enemy, dealing Lightning DMG equal to @<b>104201.0%</b># of Acheron's ATK to this target, as well as Lightning DMG equal to @<b>104202.0%</b># of Acheron's ATK to adjacent targets.",
+            "Desc": "Gains <b>#3[f]</b> point(s) of Slashed Dream. Inflicts <b>#3[f]</b> stack(s) of Crimson Knot on a single target enemy, dealing Lightning DMG equal to @<b>#1[p]</b># of Acheron's ATK to this target, as well as Lightning DMG equal to @<b>#2[p]</b># of Acheron's ATK to adjacent targets.",
             "Params": [
                 [
                     0.8,
@@ -1118,7 +1118,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Ultimate",
             "Tag": "AoE",
-            "Desc": "Sequentially unleash Rainblade 3 times and Stygian Resurge 1 time, dealing Lightning DMG up to @<b>104206.0%</b># of Acheron's ATK to a single target enemy, as well as Lightning DMG up to @<b>104207.0%</b># of Acheron's ATK to other targets.<br><br>Rainblade: Deals Lightning DMG equal to @<b>104201.0%</b># of Acheron's ATK to a single target enemy and removes up to 3 stacks of Crimson Knot from the target. When Crimson Knot is removed, immediately deals Lightning DMG equal to @<b>104202.0%</b># of Acheron's ATK to all enemies. For every stack of Crimson Knot removed, the DMG Multiplier for this is additionally increased, up to a maximum of @<b>104205.0%</b>#.<br><br>Stygian Resurge: Deals Lightning DMG equal to @<b>104203.0%</b># of Acheron's ATK to all enemies and remove all Crimson Knots.<br>Crimson Knot cannot be applied to enemies during the Ultimate.",
+            "Desc": "Sequentially unleash Rainblade 3 times and Stygian Resurge 1 time, dealing Lightning DMG up to @<b>#6[p]</b># of Acheron's ATK to a single target enemy, as well as Lightning DMG up to @<b>#7[p]</b># of Acheron's ATK to other targets.<br><br>Rainblade: Deals Lightning DMG equal to @<b>#1[p]</b># of Acheron's ATK to a single target enemy and removes up to 3 stacks of Crimson Knot from the target. When Crimson Knot is removed, immediately deals Lightning DMG equal to @<b>#2[p]</b># of Acheron's ATK to all enemies. For every stack of Crimson Knot removed, the DMG Multiplier for this is additionally increased, up to a maximum of @<b>#5[p]</b>#.<br><br>Stygian Resurge: Deals Lightning DMG equal to @<b>#3[p]</b># of Acheron's ATK to all enemies and remove all Crimson Knots.<br>Crimson Knot cannot be applied to enemies during the Ultimate.",
             "Params": [
                 [
                     0.144,
@@ -1659,7 +1659,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Talent",
             "Tag": "Enhance",
-            "Desc": "When Slashed Dream reaches <b>1042.01</b> point(s), the Ultimate can be activated. During the Ultimate, reduces enemies' Toughness regardless of Weakness Types and reduces all enemies' All-Type RES by @<b>104202.0%</b>#, lasting until the end of the Ultimate.<br>When any unit inflicts debuffs on an enemy target while using their ability, Acheron gains 1 point of Slashed Dream and inflicts 1 stack of Crimson Knot on the target. If debuffs are inflicted on multiple targets, then the 1 stack of Crimson Knot will be inflicted on the enemy target with the most Crimson Knot stacks. This effect can only trigger once per every ability usage.<br>After an enemy target exits the field or gets defeated by any unit while Acheron is on the field, their Crimson Knot stacks will be transferred to the enemy target with the most Crimson Knot stacks on the whole field.",
+            "Desc": "When Slashed Dream reaches <b>#1[f]</b> point(s), the Ultimate can be activated. During the Ultimate, reduces enemies' Toughness regardless of Weakness Types and reduces all enemies' All-Type RES by @<b>#2[p]</b>#, lasting until the end of the Ultimate.<br>When any unit inflicts debuffs on an enemy target while using their ability, Acheron gains 1 point of Slashed Dream and inflicts 1 stack of Crimson Knot on the target. If debuffs are inflicted on multiple targets, then the 1 stack of Crimson Knot will be inflicted on the enemy target with the most Crimson Knot stacks. This effect can only trigger once per every ability usage.<br>After an enemy target exits the field or gets defeated by any unit while Acheron is on the field, their Crimson Knot stacks will be transferred to the enemy target with the most Crimson Knot stacks on the whole field.",
             "Params": [
                 [
                     9.0,
@@ -3696,7 +3696,7 @@ var _avatarskill_ = {
             "MaxLevel": 1,
             "Type": "Technique",
             "Tag": "",
-            "Desc": "Immediately attacks the enemy. At the start of each wave, gains Quadrivalent Ascendance, dealing Lightning DMG equal to <b>104201.0%</b> of Acheron's ATK to all enemies and reducing Toughness of all enemies irrespective of Weakness Types. When Weakness is broken, triggers the Lightning Weakness Break effect.<br>Quadrivalent Ascendance: After using the Ultimate, Acheron gains <b>1042.02</b> point(s) of Slashed Dream and inflicts <b>1042.02</b> stack(s) of Crimson Knot on a single random enemy.<br>If attacking a normal enemy, immediately defeats them without entering combat. When not hitting any enemies, no Technique Points are consumed.",
+            "Desc": "Immediately attacks the enemy. At the start of each wave, gains Quadrivalent Ascendance, dealing Lightning DMG equal to <b>#1[p]</b> of Acheron's ATK to all enemies and reducing Toughness of all enemies irrespective of Weakness Types. When Weakness is broken, triggers the Lightning Weakness Break effect.<br>Quadrivalent Ascendance: After using the Ultimate, Acheron gains <b>#2[f]</b> point(s) of Slashed Dream and inflicts <b>#2[f]</b> stack(s) of Crimson Knot on a single random enemy.<br>If attacking a normal enemy, immediately defeats them without entering combat. When not hitting any enemies, no Technique Points are consumed.",
             "Params": [
                 [
                     2.0,
@@ -3841,6 +3841,28 @@ var _avatarskilltree_ = {
                 "Desc": "When the Rainblade from Acheron's Ultimate hits enemy targets with Crimson Knot, her DMG increases by <b><color style='color:#f29e38'>30.0%</color></b>, stacking up to <b><color style='color:#f29e38'>3.0</color></b> time(s) and lasting for <b><color style='color:#f29e38'>3.0</color></b> turn(s). And when Stygian Resurge triggers, additionally deals DMG for <b><color style='color:#f29e38'>6.0</color></b> times. Each time deals Lightning DMG equal to <b><color style='color:#f29e38'>25.0%</color></b> of Acheron's ATK to a single random enemy and is viewed as part of the Ultimate DMG.",
                 "Icon": "SkillIcon_1308_SkillTree3"
             }
+        },
+        "Live": {
+            "Add": {
+                "AttackAddedRatio": 0.28,
+                "CriticalDamageBase": 0.24,
+                "ThunderAddedRatio": 0.08
+            },
+            "Tree1": {
+                "Name": "적귀",
+                "Desc": "전투 시작 시, 즉시 [꿈 조각]을 <b><color style='color:#f29e38'>5.0</color></b>pt 획득하고 임의의 적 1기에게 [아즈사카]를 <b><color style='color:#f29e38'>5.0</color></b>스택 부여한다. [꿈 조각]이 최대치에 도달하면 [꿈 조각]이 1pt 초과될 때마다 [피상을 절단한 자아]를 1스택 획득하고, [피상을 절단한 자아]는 최대 <b><color style='color:#f29e38'>3.0</color></b>스택까지 중첩된다",
+                "Icon": "SkillIcon_1308_SkillTree1"
+            },
+            "Tree2": {
+                "Name": "나락",
+                "Desc": "아군 파티에 아케론을 제외한 「공허」 운명의 길 캐릭터가 1명/2명 존재 시, 아케론의 일반 공격, 전투 스킬, 필살기로 가하는 피해가 기존 피해의 <b><color style='color:#f29e38'>115.0%</color></b>/<b><color style='color:#f29e38'>160.0%</color></b>가 된다",
+                "Icon": "SkillIcon_1308_SkillTree2"
+            },
+            "Tree3": {
+                "Name": "뇌심",
+                "Desc": "필살기의 [눈물 베기]로 [아즈사카]를 보유한 적 명중 시 아케론이 가하는 피해가 <b><color style='color:#f29e38'>30.0%</color></b> 증가한다. 해당 효과 최대 중첩수: <b><color style='color:#f29e38'>3.0</color></b>스택, 지속 시간: <b><color style='color:#f29e38'>3.0</color></b>턴. 또한, [황천의 귀환] 발동 시 추가로 피해를 <b><color style='color:#f29e38'>6.0</color></b>회 가하고, 피해를 가할 때마다 랜덤 단일 적에게 아케론 공격력의 <b><color style='color:#f29e38'>25.0%</color></b>만큼 번개 속성 피해를 가하며, 해당 피해는 필살기 피해로 간주한다",
+                "Icon": "SkillIcon_1308_SkillTree3"
+            }
         }
     }
 }
@@ -3870,6 +3892,12 @@ var _avatarrank_ = {
             "Name": "Silenced Sky Spake Sooth",
             "Desc": "CRIT Rate increases by <b><color style='color:#f29e38'>18.0%</color></b> when dealing DMG to debuffed enemies.",
             "Icon": "SkillIcon_1308_Rank1"
+        },
+        "Live": {
+            "Rank": 1,
+            "Name": "적막의 하늘, 진언의 시작",
+            "Desc": "디버프 효과를 보유한 적에게 피해를 가할 시 치명타 확률이 <b><color style='color:#f29e38'>18.0%</color></b> 증가한다",
+            "Icon": "SkillIcon_1308_Rank1"
         }
     },
     "130802": {
@@ -3895,6 +3923,12 @@ var _avatarrank_ = {
             "Rank": 2,
             "Name": "Mute Thunder in Still Tempest",
             "Desc": "The number of Nihility characters required for the Trace \"The Abyss\" to achieve its highest possible effect is reduced by 1. When this unit's turn starts, gains 1 point of Slashed Dream and inflicts 1 stack of Crimson Knot on the enemy with the most Crimson Knot stacks.",
+            "Icon": "SkillIcon_1308_Rank2"
+        },
+        "Live": {
+            "Rank": 2,
+            "Name": "고요한 뇌명, 잠잠해진 폭풍",
+            "Desc": "행적 [나락] 최대치 도달에 필요한 「공허」 운명의 길 캐릭터의 수가 1명 감소한다. 자신의 턴이 시작되면 [꿈 조각]을 1pt 획득하고, 동시에 [아즈사카]가 가장 많은 적에게 [아즈사카]를 1스택 부여한다",
             "Icon": "SkillIcon_1308_Rank2"
         }
     },
@@ -3922,6 +3956,12 @@ var _avatarrank_ = {
             "Name": "Frost Bites in Death",
             "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
             "Icon": "SkillIcon_1308_Ultra"
+        },
+        "Live": {
+            "Rank": 3,
+            "Name": "영면을 깨운 추위",
+            "Desc": "필살기 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 일반 공격 레벨+1, 최대 Lv.<b><color style='color:#f29e38'>10</color></b>",
+            "Icon": "SkillIcon_1308_Ultra"
         }
     },
     "130804": {
@@ -3947,6 +3987,12 @@ var _avatarrank_ = {
             "Rank": 4,
             "Name": "Shrined Fire for Mirrored Soul",
             "Desc": "When enemy targets enter combat, makes them Vulnerable to the Ultimate DMG, increasing the amount of DMG they take from the Ultimate by <b><color style='color:#f29e38'>8.0%</color></b>.",
+            "Icon": "SkillIcon_1308_Rank4"
+        },
+        "Live": {
+            "Rank": 4,
+            "Name": "거울 속 존재를 비추는 불길",
+            "Desc": "적이 전투 진입 시 해당 적을 필살기 피해 취약 상태에 빠트려 받는 필살기 피해를 <b><color style='color:#f29e38'>8.0%</color></b> 증가시킨다",
             "Icon": "SkillIcon_1308_Rank4"
         }
     },
@@ -3974,6 +4020,12 @@ var _avatarrank_ = {
             "Name": "Strewn Souls on Erased Earths",
             "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
             "Icon": "SkillIcon_1308_BP"
+        },
+        "Live": {
+            "Rank": 5,
+            "Name": "부서진 땅, 떠도는 영혼",
+            "Desc": "전투 스킬 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 특성 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>",
+            "Icon": "SkillIcon_1308_BP"
         }
     },
     "130806": {
@@ -3999,6 +4051,12 @@ var _avatarrank_ = {
             "Rank": 6,
             "Name": "Apocalypse, the Emancipator",
             "Desc": "Increases the All-Type RES PEN for the Ultimate DMG dealt by Acheron by <b><color style='color:#f29e38'>20.0%</color></b>. The DMG dealt by Basic ATK and Skill will also be considered as Ultimate DMG and can reduce enemy toughness regardless of Weakness Types. When Weakness is broken, triggers the Lightning Weakness Break effect.",
+            "Icon": "SkillIcon_1308_Rank6"
+        },
+        "Live": {
+            "Rank": 6,
+            "Name": "속박을 푼 재앙",
+            "Desc": "아케론이 가하는 필살기 피해의 모든 속성 저항 관통이 <b><color style='color:#f29e38'>20.0%</color></b> 증가한다. 일반 공격과 전투 스킬을 발동하여 가하는 피해는 동시에 필살기 피해로 간주되며, 약점 속성을 무시하고 적의 강인성을 소모한다. 약점 격파 시 번개 속성의 약점 격파 효과를 발동한다",
             "Icon": "SkillIcon_1308_Rank6"
         }
     }
@@ -4260,4 +4318,31 @@ var _voice_ = {
             "Voice": "추억이 남은 곳을 만져보니 전부 가시 달린 꽃뿐이네……"
         }
     ]
+}
+
+var _notes_ = {
+    "1308": [
+        "Trace #3 [Thunder Core]'s additional DMG does not damage Toughness."
+    ]
+}
+
+var _adiff_ = {
+    "1308": {
+        "v4": [
+            "``Eidolon $1`The stacking of Quadrivalent Ascendance changed to part of Acheron's Trace, this Eidolon does not have this effect any more",
+            "``Eidolon $4`Ult Vulnerability 12% → 8%",
+            "``Eidolon $6`Ult's CRIT DMG +60% → Ult's All-Type RES Penetration +20%, and Basic ATK and Skill's DMG will also deal Toughness DMG regardless of the enemy's Weakness Type."
+        ],
+        "v3": [
+            "``Eidolon $1`Added this effect: When Slashed Dream is at max, every stack of Slashed Dream that goes over grants a stack of Quadrivalent Ascendance, which can stack up to @3.0#</b> times.",
+            "``Eidolon $4`Ult Vulnerability Effect: Triggered when Acheron casts her Ult, lasting 3 turns → Triggers when the enemy appears, lasts permanently"
+        ],
+        "v2": [
+            "``Trace $1:` At the start of battle, immediately gain 4 → 5 points of Slashed Dream and apply 4 → 5 stacks of Crimson Knot to a random enemy.",
+            "``Eidolon $4:` When casting Ult, all enemies' Ult DMG Vulnerability duration 2 → 3 turns.",
+            "``Ultimate:` When Crimson Knot is removed, the DMG multiplier increase effect counts at most 4 stacks.",
+            "``Technique:` <br>After entering battle, deal 80% ATK DMG to all enemies and 2 Thunder Toughness Break <br>   ↓<br> At the start of every wave, deal 200% ATK DMG to all enemies and 2 All-Type Toughness Break.",
+            "``Technique:` <br>After entering battle, gain 2 points of Slashed Dream and inflict 2 stacks of Crimson Knot on a random target <br>   ↓<br> At the start of every wave, after Acheron casts her next Ult, gain 1 point of Slashed Dream and inflict 1 stack of Crimson Knot on a random target."
+        ]
+    }
 }

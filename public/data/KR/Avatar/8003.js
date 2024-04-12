@@ -446,18 +446,18 @@ var _avatarskilltree_ = {
                 "HPAddedRatio": 0.1
             },
             "Tree1": {
-                "Name": "The Strong Defend the Weak",
-                "Desc": "After using the Skill, the DMG taken by all allies reduces by <b><color style='color:#f29e38'>15.0%</color></b> for <b><color style='color:#f29e38'>1.0</color></b> turn(s).<br><br>Hidden Stat: 10.0",
+                "Name": "약자를 돕는 강자",
+                "Desc": "전투 스킬 발동 후 모든 아군이 받는 피해가 <b><color style='color:#f29e38'>15.0%</color></b> 감소한다. 지속 시간: <b><color style='color:#f29e38'>1.0</color></b>턴",
                 "Icon": "SkillIcon_8003_SkillTree1"
             },
             "Tree2": {
-                "Name": "Unwavering Gallantry",
-                "Desc": "Using Enhanced Basic ATK restores the Trailblazer's HP by <b><color style='color:#f29e38'>5.0%</color></b> of their Max HP.",
+                "Name": "죽음 앞의 생",
+                "Desc": "개척자가 일반 공격 강화를 발동하면 자신 HP 최대치의 <b><color style='color:#f29e38'>5.0%</color></b>만큼의 HP를 회복한다",
                 "Icon": "SkillIcon_8003_SkillTree2"
             },
             "Tree3": {
-                "Name": "Action Beats Overthinking",
-                "Desc": "When the Trailblazer is protected by a Shield at the beginning of the turn, increases their ATK by <b><color style='color:#f29e38'>15.0%</color></b> and regenerates <b><color style='color:#f29e38'>5.0</color></b> Energy until the action is over.",
+                "Name": "생각보다 행동",
+                "Desc": "턴 시작 시 개척자가 실드의 가호를 지닌 경우, 행동이 끝날 때까지 공격력이 <b><color style='color:#f29e38'>15.0%</color></b> 증가하고 에너지를 <b><color style='color:#f29e38'>5.0</color></b>pt 회복한다. 행동 종료까지 지속된다",
                 "Icon": "SkillIcon_8003_SkillTree3"
             }
         }
@@ -468,48 +468,48 @@ var _avatarrank_ = {
     "800301": {
         "Pre": {
             "Rank": 1,
-            "Name": "Earth-Shaking Resonance",
-            "Desc": "When the Trailblazer uses their Basic ATK, additionally deals Fire DMG equal to <b><color style='color:#f29e38'>25.0%</color></b> of the Trailblazer's DEF. When the Trailblazer uses their enhanced Basic ATK, additionally deals Fire DMG equal to <b><color style='color:#f29e38'>50.0%</color></b> of the Trailblazer's DEF.",
+            "Name": "대지의 울부짖음",
+            "Desc": "일반 공격 발동 시 추가로 개척자 방어력 <b><color style='color:#f29e38'>25.0%</color></b>만큼의 화염 속성 피해를 가한다. 일반 공격 강화 발동 시 추가로 개척자 방어력 <b><color style='color:#f29e38'>50.0%</color></b>만큼의 화염 속성 피해를 가한다",
             "Icon": "SkillIcon_8003_Rank1"
         }
     },
     "800302": {
         "Pre": {
             "Rank": 2,
-            "Name": "Time-Defying Tenacity",
-            "Desc": "The Shield applied to all allies from the Trailblazer's Talent will block extra DMG equal to <b><color style='color:#f29e38'>2.0%</color></b> of the Trailblazer's DEF plus <b><color style='color:#f29e38'>27.0</color></b>.",
+            "Name": "옛 한철의 굳건함",
+            "Desc": "특성 발동 시 모든 아군에게 제공한 실드가 개척자 방어력 <b><color style='color:#f29e38'>2.0%</color></b>+<b><color style='color:#f29e38'>27.0</color></b>만큼의 피해를 추가로 상쇄할 수 있다",
             "Icon": "SkillIcon_8003_Rank2"
         }
     },
     "800303": {
         "Pre": {
             "Rank": 3,
-            "Name": "Trail-Blazing Blueprint",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Name": "미래를 축조하는 청사진",
+            "Desc": "전투 스킬 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 특성 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>",
             "Icon": "SkillIcon_8003_BP"
         }
     },
     "800304": {
         "Pre": {
             "Rank": 4,
-            "Name": "Nation-Building Oath",
-            "Desc": "At the start of the battle, immediately gains <b><color style='color:#f29e38'>4.0</color></b> stack(s) of Magma Will.",
+            "Name": "문명에 머무는 맹세",
+            "Desc": "전투 시작 시 [불타는 의지]를 즉시 <b><color style='color:#f29e38'>4.0</color></b>스택 획득한다",
             "Icon": "SkillIcon_8003_Rank4"
         }
     },
     "800305": {
         "Pre": {
             "Rank": 5,
-            "Name": "Spirit-Warming Flame",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Name": "불을 지필 용기",
+            "Desc": "필살기 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 일반 공격 레벨+1, 최대 Lv.<b><color style='color:#f29e38'>10</color></b>",
             "Icon": "SkillIcon_8003_Ultra"
         }
     },
     "800306": {
         "Pre": {
             "Rank": 6,
-            "Name": "City-Forging Bulwarks",
-            "Desc": "After the Trailblazer uses enhanced Basic ATK or Ultimate, their DEF increases by <b><color style='color:#f29e38'>10.0%</color></b>. Stacks up to <b><color style='color:#f29e38'>3.0</color></b> time(s).",
+            "Name": "영원토록 굳건한 성벽",
+            "Desc": "일반 공격 강화 혹은 필살기 발동 후 개척자의 방어력이 <b><color style='color:#f29e38'>10.0%</color></b> 증가한다. 최대 중첩수: <b><color style='color:#f29e38'>3.0</color></b>스택",
             "Icon": "SkillIcon_8003_Rank6"
         }
     }
@@ -775,4 +775,12 @@ var _voice_ = {
             "Voice": "아직 이른데 이제 어디 가지?"
         }
     ]
+}
+
+var _notes_ = {
+    "8003": []
+}
+
+var _adiff_ = {
+    "8003": {}
 }

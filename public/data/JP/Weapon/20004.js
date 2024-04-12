@@ -7,9 +7,9 @@ var _weapondesc_ = {
 var _weaponskill_ = {
     "20004": {
         "Live": {
-            "Name": "Fallen",
+            "Name": "沈淪",
             "Desc": [
-                "At the start of the battle, the wearer's Effect Hit Rate increases by <color style='color:#f29e38;'>20.0%</color> / <color style='color:#f29e38;'>25.0%</color> / <color style='color:#f29e38;'>30.0%</color> / <color style='color:#f29e38;'>35.0%</color> / <color style='color:#f29e38;'>40.0%</color>  for <b>3.0</b> turn(s)."
+                "戦闘開始時、装備キャラの効果命中+ <color style='color:#f29e38;'>20.0%</color> / <color style='color:#f29e38;'>25.0%</color> / <color style='color:#f29e38;'>30.0%</color> / <color style='color:#f29e38;'>35.0%</color> / <color style='color:#f29e38;'>40.0%</color> 、 <b>3.0</b> ターン継続。"
             ]
         }
     }

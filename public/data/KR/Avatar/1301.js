@@ -142,7 +142,7 @@ var _avatarskill_ = {
             "MaxLevel": 9,
             "Type": "Basic ATK",
             "Tag": "Single Target",
-            "Desc": "Deals Fire DMG equal to @<b>104201.0%</b># of Gallagher's ATK to a single target enemy.",
+            "Desc": "Deals Fire DMG equal to @<b>#1[p]</b># of Gallagher's ATK to a single target enemy.",
             "Params": [
                 [
                     0.5
@@ -423,7 +423,7 @@ var _avatarskill_ = {
             "MaxLevel": 9,
             "Type": "Basic ATK",
             "Tag": "Single Target",
-            "Desc": "Deals Fire DMG equal to @<b>104201.0%</b># of Gallagher's ATK to a single target enemy. And reduces the target's ATK by @<b>104202.0%</b>#, lasting for <b>1042.03</b> turn(s).",
+            "Desc": "Deals Fire DMG equal to @<b>#1[p]</b># of Gallagher's ATK to a single target enemy. And reduces the target's ATK by @<b>#2[p]</b>#, lasting for <b>#3[f]</b> turn(s).",
             "Params": [
                 [
                     1.25,
@@ -740,7 +740,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Skill",
             "Tag": "Restore",
-            "Desc": "Immediately heals a target ally for @<b>1042.01</b># HP.",
+            "Desc": "Immediately heals a target ally for @<b>#1[f]</b># HP.",
             "Params": [
                 [
                     200.0
@@ -1105,7 +1105,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Ultimate",
             "Tag": "AoE",
-            "Desc": "Inflicts Besotted on all enemies, lasting for <b>1042.02</b> turn(s). At the same time, deals Fire DMG equal to @<b>104201.0%</b># of Gallagher's ATK to all enemies, and enhances the next Basic ATK to Nectar Blitz.",
+            "Desc": "Inflicts Besotted on all enemies, lasting for <b>#2[f]</b> turn(s). At the same time, deals Fire DMG equal to @<b>#1[p]</b># of Gallagher's ATK to all enemies, and enhances the next Basic ATK to Nectar Blitz.",
             "Params": [
                 [
                     0.75,
@@ -1496,7 +1496,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Talent",
             "Tag": "Restore",
-            "Desc": "The Besotted state increases the Break DMG that targets receive by @<b>104201.0%</b>#. Every time a Besotted target is attacked by an ally, the attacker's HP gets restored by @<b>1042.02</b>#.",
+            "Desc": "The Besotted state increases the Break DMG that targets receive by @<b>#1[p]</b>#. Every time a Besotted target is attacked by an ally, the attacker's HP gets restored by @<b>#2[f]</b>#.",
             "Params": [
                 [
                     0.06,
@@ -1815,7 +1815,7 @@ var _avatarskill_ = {
             "MaxLevel": 1,
             "Type": "Technique",
             "Tag": "",
-            "Desc": "Immediately attacks the enemy. Upon entering battle, inflicts Besotted on all enemies, lasting for <b>1042.01</b> turn(s). And deals Fire DMG equal to <b>104202.0%</b> of Gallagher's ATK to all enemies.",
+            "Desc": "Immediately attacks the enemy. Upon entering battle, inflicts Besotted on all enemies, lasting for <b>#1[f]</b> turn(s). And deals Fire DMG equal to <b>#2[p]</b> of Gallagher's ATK to all enemies.",
             "Params": [
                 [
                     2.0,
@@ -1946,6 +1946,28 @@ var _avatarskilltree_ = {
                 "Desc": "When Gallagher uses Nectar Blitz to attack Besotted enemies, the HP Restore effect of his Talent will also apply to other allies for this time.",
                 "Icon": "SkillIcon_1301_SkillTree3"
             }
+        },
+        "Live": {
+            "Add": {
+                "StatusResistanceBase": 0.28,
+                "BreakDamageAddedRatioBase": 0.133,
+                "HPAddedRatio": 0.18
+            },
+            "Tree1": {
+                "Name": "새로운 레시피",
+                "Desc": "자신이 제공하는 치유량이 격파 특수효과의 <b><color style='color:#f29e38'>50.0%</color></b>만큼 증가한다. 제공하는 치유량은 최대 <b><color style='color:#f29e38'>75.0%</color></b> 증가한다",
+                "Icon": "SkillIcon_1301_SkillTree1"
+            },
+            "Tree2": {
+                "Name": "천연 효모",
+                "Desc": "필살기 발동 후 즉시 자신의 행동 게이지가 <b><color style='color:#f29e38'>100%</color></b> 증가한다",
+                "Icon": "SkillIcon_1301_SkillTree2"
+            },
+            "Tree3": {
+                "Name": "위하여!",
+                "Desc": "갤러거가 [솟구치는 거품]을 발동하여 [만취] 상태에 빠진 목표를 공격하면 이번에 특성이 제공하는 HP 회복 효과가 아군 동료에게도 적용된다",
+                "Icon": "SkillIcon_1301_SkillTree3"
+            }
         }
     }
 }
@@ -1975,6 +1997,12 @@ var _avatarrank_ = {
             "Name": "Salty Dog",
             "Desc": "When Gallagher enters the battle, regenerates <b><color style='color:#f29e38'>20.0</color></b> Energy and increases Effect RES by <b><color style='color:#f29e38'>50.0%</color></b>.",
             "Icon": "SkillIcon_1301_Rank1"
+        },
+        "Live": {
+            "Rank": 1,
+            "Name": "솔티 도그",
+            "Desc": "갤러거가 전투 진입 후 에너지를 <b><color style='color:#f29e38'>20.0</color></b>pt 회복하고, 효과 저항이 <b><color style='color:#f29e38'>50.0%</color></b> 증가한다",
+            "Icon": "SkillIcon_1301_Rank1"
         }
     },
     "130102": {
@@ -2000,6 +2028,12 @@ var _avatarrank_ = {
             "Rank": 2,
             "Name": "Lion's Tail",
             "Desc": "When using the Skill, removes <b><color style='color:#f29e38'>1.0</color></b> debuff(s) from a target ally. At the same time, increases their Effect RES by <b><color style='color:#f29e38'>30.0%</color></b>, lasting for <b><color style='color:#f29e38'>2.0</color></b> turn(s).",
+            "Icon": "SkillIcon_1301_Rank2"
+        },
+        "Live": {
+            "Rank": 2,
+            "Name": "라이온스 테일",
+            "Desc": "전투 스킬 발동 시 지정된 단일 아군의 디버프 효과를 <b><color style='color:#f29e38'>1.0</color></b>개 해제하고, 해당 아군의 효과 저항을 <b><color style='color:#f29e38'>30.0%</color></b> 증가시킨다. 지속 시간: <b><color style='color:#f29e38'>2.0</color></b>턴",
             "Icon": "SkillIcon_1301_Rank2"
         }
     },
@@ -2027,6 +2061,12 @@ var _avatarrank_ = {
             "Name": "Corpse Reviver",
             "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
             "Icon": "SkillIcon_1301_BP"
+        },
+        "Live": {
+            "Rank": 3,
+            "Name": "코프스 리바이버",
+            "Desc": "전투 스킬 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 일반 공격 레벨+1, 최대 Lv.<b><color style='color:#f29e38'>10</color></b>",
+            "Icon": "SkillIcon_1301_BP"
         }
     },
     "130104": {
@@ -2052,6 +2092,12 @@ var _avatarrank_ = {
             "Rank": 4,
             "Name": "Last Word",
             "Desc": "Extends the duration of the Besotted state inflicted by Gallagher's Ultimate by <b><color style='color:#f29e38'>1.0</color></b> turn(s).",
+            "Icon": "SkillIcon_1301_Rank4"
+        },
+        "Live": {
+            "Rank": 4,
+            "Name": "라스트 워드",
+            "Desc": "갤러거가 필살기로 가하는 [만취] 상태의 지속 시간이 <b><color style='color:#f29e38'>1.0</color></b>턴 증가한다",
             "Icon": "SkillIcon_1301_Rank4"
         }
     },
@@ -2079,6 +2125,12 @@ var _avatarrank_ = {
             "Name": "Death in the Afternoon",
             "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
             "Icon": "SkillIcon_1301_Ultra"
+        },
+        "Live": {
+            "Rank": 5,
+            "Name": "데스 인 디 애프터눈",
+            "Desc": "필살기 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 특성 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>",
+            "Icon": "SkillIcon_1301_Ultra"
         }
     },
     "130106": {
@@ -2104,6 +2156,12 @@ var _avatarrank_ = {
             "Rank": 6,
             "Name": "Blood and Sand",
             "Desc": "Increases Gallagher's Break Effect by <b><color style='color:#f29e38'>20.0%</color></b> and Weakness Break Efficiency by <b><color style='color:#f29e38'>20.0%</color></b>.",
+            "Icon": "SkillIcon_1301_Rank6"
+        },
+        "Live": {
+            "Rank": 6,
+            "Name": "블러드 앤 샌드",
+            "Desc": "갤러거의 격파 특수효과가 <b><color style='color:#f29e38'>20.0%</color></b> 증가하고, 약점 격파 효율이 <b><color style='color:#f29e38'>20.0%</color></b> 증가한다",
             "Icon": "SkillIcon_1301_Rank6"
         }
     }
@@ -2321,4 +2379,23 @@ var _voice_ = {
             "Voice": "힘들면 어디 가서 앉아있어"
         }
     ]
+}
+
+var _notes_ = {
+    "1301": []
+}
+
+var _adiff_ = {
+    "1301": {
+        "v4": [
+            "``Character Introduction` The current head of the Bloodhound Family at Penacony → The Security Officer of the Bloodhound Family at Penacony (Only CN version changed as of v4)"
+        ],
+        "v3": [
+            "Base HP 1058 → 1305 ; Base ATK 653 → 529",
+            "``Talent`Every time a Besotted target is attacked by an ally, the attacker heals (520 → 640) HP.",
+            "``Trace $1`Healing Bonus is increased by (30% → 50%) of Break Effect. Upper limit 75% unchanged.",
+            "``Trace Stat BoostHP 10% → 18%<br>Effect RES 18% → 28%<br>Break Effect 37.3% → 13.3%",
+            "``Eidolon $2Increases Break DMG dealt to targets in the Besotted state by <b>@8.0%#</b>.<br>↓<br>The Skill removes <b>@1.0#</b> debuff(s) from a target ally. At the same time, it increases Effect RES by <b>@30.0%#</b> for <b>@2.0#</b> turn(s)."
+        ]
+    }
 }

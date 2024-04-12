@@ -555,18 +555,18 @@ var _avatarskilltree_ = {
                 "HPAddedRatio": 0.1
             },
             "Tree1": {
-                "Name": "Star Veil",
-                "Desc": "At the start of the battle, immediately regenerates <b><color style='color:#f29e38'>15.0</color></b> Energy.",
+                "Name": "伏辰",
+                "Desc": "戦闘開始時、EPを <b><color style='color:#f29e38'>15.0</color></b> 回復する。",
                 "Icon": "SkillIcon_1213_SkillTree1"
             },
             "Tree2": {
-                "Name": "Aqua Reign",
-                "Desc": "Increases the chance to resist Crowd Control debuffs by <b><color style='color:#f29e38'>35.0%</color></b>.",
+                "Name": "修禹",
+                "Desc": "行動制限系デバフを抵抗する確率+ <b><color style='color:#f29e38'>35.0%</color></b> 。",
                 "Icon": "SkillIcon_1213_SkillTree2"
             },
             "Tree3": {
-                "Name": "Jolt Anew",
-                "Desc": "When dealing DMG to enemy targets with Imaginary Weakness, CRIT DMG increases by <b><color style='color:#f29e38'>24.0%</color></b>.",
+                "Name": "啓蟄",
+                "Desc": "虚数属性が弱点の敵にダメージを与える時、会心ダメージ+ <b><color style='color:#f29e38'>24.0%</color></b> 。",
                 "Icon": "SkillIcon_1213_SkillTree3"
             }
         }
@@ -577,48 +577,48 @@ var _avatarrank_ = {
     "121301": {
         "Pre": {
             "Rank": 1,
-            "Name": "Tethered to Sky",
-            "Desc": "Increases the stackable Righteous Heart count by <b><color style='color:#f29e38'>4.0</color></b>, and gains 1 extra stack of Righteous Heart for each hit during an attack.",
+            "Name": "九天",
+            "Desc": "「亢心」の累積可能層数+ <b><color style='color:#f29e38'>4.0</color></b> 。1段の攻撃を行うたび、さらに「亢心」を1層獲得する。",
             "Icon": "SkillIcon_1213_Rank1"
         }
     },
     "121302": {
         "Pre": {
             "Rank": 2,
-            "Name": "Imperium On Cloud Nine",
-            "Desc": "After using his Ultimate, Dan Heng • Imbibitor Lunae's action is Advanced Forward by <b><color style='color:#f29e38'>100%</color></b> and gains 1 extra Squama Sacrosancta.",
+            "Name": "九旒",
+            "Desc": "必殺技を発動した後、丹恒・飲月の行動順が <b><color style='color:#f29e38'>100%</color></b> 早まり、さらに「逆鱗」を1獲得する。",
             "Icon": "SkillIcon_1213_Rank2"
         }
     },
     "121303": {
         "Pre": {
             "Rank": 3,
-            "Name": "Clothed in Clouds",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Name": "雲旗",
+            "Desc": "戦闘スキルのLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。通常攻撃のLv.+1、最大Lv. <b><color style='color:#f29e38'>10</color></b> まで。",
             "Icon": "SkillIcon_1213_BP"
         }
     },
     "121304": {
         "Pre": {
             "Rank": 4,
-            "Name": "Zephyr's Bliss",
-            "Desc": "The buff effect granted by Outroar lasts until the end of this character's next turn.",
+            "Name": "嘲風",
+            "Desc": "「叱咤」のバフ効果が、自身の次のターンが終了するまで継続するようになる。",
             "Icon": "SkillIcon_1213_Rank4"
         }
     },
     "121305": {
         "Pre": {
             "Rank": 5,
-            "Name": "Fall is the Pride",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Name": "凌雲",
+            "Desc": "必殺技のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。天賦のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。",
             "Icon": "SkillIcon_1213_Ultra"
         }
     },
     "121306": {
         "Pre": {
             "Rank": 6,
-            "Name": "Reign, Returned",
-            "Desc": "After any other ally uses their Ultimate, the Imaginary RES PEN of Dan Heng • Imbibitor Lunae's next Fulgurant Leap attack increases by <b><color style='color:#f29e38'>20.0%</color></b>. This effect can stack up to <b><color style='color:#f29e38'>3.0</color></b> time(s).",
+            "Name": "黄龍",
+            "Desc": "丹恒・飲月以外の味方が必殺技を発動した後、丹恒・飲月が発動する次の「躍動せし耀鱗」の虚数属性耐性貫通+ <b><color style='color:#f29e38'>20.0%</color></b> 。この効果は最大で <b><color style='color:#f29e38'>3.0</color></b> 層累積できる。",
             "Icon": "SkillIcon_1213_Rank6"
         }
     }
@@ -848,4 +848,12 @@ var _voice_ = {
             "Voice": "すべてが昨日のことのように映る…"
         }
     ]
+}
+
+var _notes_ = {
+    "1213": []
+}
+
+var _adiff_ = {
+    "1213": {}
 }

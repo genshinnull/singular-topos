@@ -7,9 +7,9 @@ var _weapondesc_ = {
 var _weaponskill_ = {
     "23019": {
         "Live": {
-            "Name": "The Plum Fragrance In My Bones",
+            "Name": "뼈에 사무치는 매화향",
             "Desc": [
-                "Increases the wearer's Break Effect by <color style='color:#f29e38;'>60.0%</color> / <color style='color:#f29e38;'>70.0%</color> / <color style='color:#f29e38;'>80.0%</color> / <color style='color:#f29e38;'>90.0%</color> / <color style='color:#f29e38;'>100.0%</color> . When the wearer uses their Ultimate, increases all allies' DMG by <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>28.0%</color> / <color style='color:#f29e38;'>32.0%</color> / <color style='color:#f29e38;'>36.0%</color> / <color style='color:#f29e38;'>40.0%</color> , lasting for <b>3.0</b> turn(s). Should the wearer's Break Effect exceed or equal <b>150.0%</b>, 1 Skill Point will be recovered.<br>At the start of each wave, all allies regenerate <color style='color:#f29e38;'>10.0</color> / <color style='color:#f29e38;'>12.5</color> / <color style='color:#f29e38;'>15.0</color> / <color style='color:#f29e38;'>17.5</color> / <color style='color:#f29e38;'>20.0</color>  Energy immediately. Effects of the same type cannot stack."
+                "장착한 캐릭터의 격파 특수효과가  <color style='color:#f29e38;'>60.0%</color> / <color style='color:#f29e38;'>70.0%</color> / <color style='color:#f29e38;'>80.0%</color> / <color style='color:#f29e38;'>90.0%</color> / <color style='color:#f29e38;'>100.0%</color>  증가한다. 장착한 캐릭터는 필살기 발동 후 모든 아군이 가하는 피해를 <b>3.0</b>턴 동안  <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>28.0%</color> / <color style='color:#f29e38;'>32.0%</color> / <color style='color:#f29e38;'>36.0%</color> / <color style='color:#f29e38;'>40.0%</color>  증가시키며, 장착한 캐릭터의 격파 특수효과가 <b>150.0%</b> 이상일 경우 전투 스킬 포인트를 1pt 회복한다.<br>웨이브가 시작될 때마다 모든 아군은 즉시 에너지를  <color style='color:#f29e38;'>10.0</color> / <color style='color:#f29e38;'>12.5</color> / <color style='color:#f29e38;'>15.0</color> / <color style='color:#f29e38;'>17.5</color> / <color style='color:#f29e38;'>20.0</color> pt 회복한다. 같은 유형의 스킬 효과는 중복 적용되지 않는다"
             ]
         }
     }

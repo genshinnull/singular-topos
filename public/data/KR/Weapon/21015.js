@@ -7,9 +7,9 @@ var _weapondesc_ = {
 var _weaponskill_ = {
     "21015": {
         "Live": {
-            "Name": "Glance Back",
+            "Name": "뒤돌아봄",
             "Desc": [
-                "When the wearer hits an enemy and if the hit enemy is not already Ensnared, then there is a <color style='color:#f29e38;'>60.0%</color> / <color style='color:#f29e38;'>70.0%</color> / <color style='color:#f29e38;'>80.0%</color> / <color style='color:#f29e38;'>90.0%</color> / <color style='color:#f29e38;'>100.0%</color>  base chance to Ensnare the hit enemy. Ensnared enemies' DEF decreases by <color style='color:#f29e38;'>12.0%</color> / <color style='color:#f29e38;'>13.0%</color> / <color style='color:#f29e38;'>14.0%</color> / <color style='color:#f29e38;'>15.0%</color> / <color style='color:#f29e38;'>16.0%</color>  for <b>1.0</b> turn(s)."
+                "장착한 캐릭터는 적 명중 시 만일 해당 목표가 [함락] 상태가 아닐 경우  <color style='color:#f29e38;'>60.0%</color> / <color style='color:#f29e38;'>70.0%</color> / <color style='color:#f29e38;'>80.0%</color> / <color style='color:#f29e38;'>90.0%</color> / <color style='color:#f29e38;'>100.0%</color> 의 기본 확률로 대상을 [함락] 상태에 빠트린다. [함락] 상태의 적은 방어력이  <color style='color:#f29e38;'>12.0%</color> / <color style='color:#f29e38;'>13.0%</color> / <color style='color:#f29e38;'>14.0%</color> / <color style='color:#f29e38;'>15.0%</color> / <color style='color:#f29e38;'>16.0%</color>  감소한다. 지속 시간: <b>1.0</b>턴"
             ]
         }
     }

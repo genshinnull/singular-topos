@@ -463,18 +463,18 @@ var _avatarskilltree_ = {
                 "StatusResistanceBase": 0.1
             },
             "Tree1": {
-                "Name": "Advance Surveying",
-                "Desc": "After a target with \"Survival Response\" is hit, Lynx regenerates <b><color style='color:#f29e38'>2.0</color></b> Energy immediately.",
+                "Name": "事前調査",
+                "Desc": "「サバイバル反応」を持つターゲットが攻撃を受けた後、リンクスはEPを <b><color style='color:#f29e38'>2.0</color></b> 回復する。",
                 "Icon": "SkillIcon_1110_SkillTree1"
             },
             "Tree2": {
-                "Name": "Exploration Techniques",
-                "Desc": "Increases the chance to resist Crowd Control debuffs by <b><color style='color:#f29e38'>35.0%</color></b>.",
+                "Name": "探検テクニック",
+                "Desc": "行動制限系デバフを抵抗する確率+ <b><color style='color:#f29e38'>35.0%</color></b> 。",
                 "Icon": "SkillIcon_1110_SkillTree2"
             },
             "Tree3": {
-                "Name": "Survival in the Extreme",
-                "Desc": "Extends the duration of the continuous healing effect granted by Talent for <b><color style='color:#f29e38'>1.0</color></b> turn(s).",
+                "Name": "エクストリームサバイバル",
+                "Desc": "天賦による持続治癒効果の継続時間+ <b><color style='color:#f29e38'>1.0</color></b> ターン。",
                 "Icon": "SkillIcon_1110_SkillTree3"
             }
         }
@@ -485,48 +485,48 @@ var _avatarrank_ = {
     "111001": {
         "Pre": {
             "Rank": 1,
-            "Name": "Morning of Snow Hike",
-            "Desc": "When healing allies with HP equal to or lower than <b><color style='color:#f29e38'>50.0%</color></b>, Lynx's Outgoing Healing increases by <b><color style='color:#f29e38'>20.0%</color></b>. This effect also works on continuous healing.",
+            "Name": "杖を手に雪道を行く早朝",
+            "Desc": "残りHPが <b><color style='color:#f29e38'>50.0%</color></b> 以下の味方に治癒を行う時、リンクスの治癒量+ <b><color style='color:#f29e38'>20.0%</color></b> 。この効果は持続治癒効果にも有効。",
             "Icon": "SkillIcon_1110_Rank1"
         }
     },
     "111002": {
         "Pre": {
             "Rank": 2,
-            "Name": "Noon of Portable Furnace",
-            "Desc": "A target with \"Survival Response\" can resist debuff application for <b><color style='color:#f29e38'>1.0</color></b> time(s).",
+            "Name": "ストーブの傍で過ごす正午",
+            "Desc": "「サバイバル反応」を持つターゲットはデバフを付与された時、それを <b><color style='color:#f29e38'>1.0</color></b> 回抵抗できる。",
             "Icon": "SkillIcon_1110_Rank2"
         }
     },
     "111003": {
         "Pre": {
             "Rank": 3,
-            "Name": "Afternoon of Avalanche Beacon",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Name": "雪崩ビーコンの鳴る午後",
+            "Desc": "戦闘スキルのLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。通常攻撃のLv.+1、最大Lv. <b><color style='color:#f29e38'>10</color></b> まで。",
             "Icon": "SkillIcon_1110_BP"
         }
     },
     "111004": {
         "Pre": {
             "Rank": 4,
-            "Name": "Dusk of Warm Campfire",
-            "Desc": "When \"Survival Response\" is gained, increases the target's ATK by an amount equal to <b><color style='color:#f29e38'>3.0%</color></b> of Lynx's Max HP for <b><color style='color:#f29e38'>1.0</color></b> turn(s).",
+            "Name": "野外で篝火を焚く夕暮れ",
+            "Desc": "「サバイバル反応」を獲得した時、ターゲットの攻撃力がリンクスの最大HPの <b><color style='color:#f29e38'>3.0%</color></b> 分アップする。 <b><color style='color:#f29e38'>1.0</color></b> ターン継続。",
             "Icon": "SkillIcon_1110_Rank4"
         }
     },
     "111005": {
         "Pre": {
             "Rank": 5,
-            "Name": "Night of Aurora Tea",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Name": "紅茶とオーロラを楽しむ夜",
+            "Desc": "必殺技のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。天賦のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。",
             "Icon": "SkillIcon_1110_Ultra"
         }
     },
     "111006": {
         "Pre": {
             "Rank": 6,
-            "Name": "Dawn of Explorers' Chart",
-            "Desc": "Additionally boosts the Max HP increasing effect of \"Survival Response\" by an amount equal to <b><color style='color:#f29e38'>6.0%</color></b> of Lynx's Max HP and increases Effect RES by <b><color style='color:#f29e38'>30.0%</color></b>.",
+            "Name": "製図中に迎える夜明け",
+            "Desc": "「サバイバル反応」の最大HPアップ効果が、さらにリンクスの最大HPの <b><color style='color:#f29e38'>6.0%</color></b> 分アップする。「サバイバル反応」を持つ味方の効果抵抗+ <b><color style='color:#f29e38'>30.0%</color></b> 。",
             "Icon": "SkillIcon_1110_Rank6"
         }
     }
@@ -736,4 +736,12 @@ var _voice_ = {
             "Voice": "休もう、体力を回復させて。"
         }
     ]
+}
+
+var _notes_ = {
+    "1110": []
+}
+
+var _adiff_ = {
+    "1110": {}
 }

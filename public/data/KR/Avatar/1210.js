@@ -450,18 +450,18 @@ var _avatarskilltree_ = {
                 "StatusProbabilityBase": 0.1
             },
             "Tree1": {
-                "Name": "High Poles",
-                "Desc": "Basic ATK has a <b><color style='color:#f29e38'>80.0%</color></b> base chance of inflicting an enemy with a Burn, equivalent to that of Skill.",
+                "Name": "장대 타기",
+                "Desc": "일반 공격이 <b><color style='color:#f29e38'>80.0%</color></b>의 기본 확률로 적을 전투 스킬과 동일한 연소 상태에 빠트린다",
                 "Icon": "SkillIcon_1210_SkillTree1"
             },
             "Tree2": {
-                "Name": "Bladed Hoop",
-                "Desc": "When the battle begins, Guinaifen's action is advanced forward by <b><color style='color:#f29e38'>25.0%</color></b>.",
+                "Name": "장애물 통과",
+                "Desc": "전투 시작 시 계네빈의 행동 게이지가 <b><color style='color:#f29e38'>25.0%</color></b> 증가한다",
                 "Icon": "SkillIcon_1210_SkillTree2"
             },
             "Tree3": {
-                "Name": "Walking on Knives",
-                "Desc": "Deals <b><color style='color:#f29e38'>20.0%</color></b> more DMG to Burned enemies.",
+                "Name": "칼날 위 걷기",
+                "Desc": "연소 상태에 빠진 적에게 가하는 피해가 <b><color style='color:#f29e38'>20.0%</color></b> 증가한다",
                 "Icon": "SkillIcon_1210_SkillTree3"
             }
         }
@@ -472,48 +472,48 @@ var _avatarrank_ = {
     "121001": {
         "Pre": {
             "Rank": 1,
-            "Name": "Slurping Noodles During Handstand",
-            "Desc": "When Skill is used, there is a <b><color style='color:#f29e38'>100.0%</color></b> base chance to reduce the attacked target enemy's Effect RES by <b><color style='color:#f29e38'>10.0%</color></b> for <b><color style='color:#f29e38'>2.0</color></b> turn(s).",
+            "Name": "거꾸로 서서 국수 먹기",
+            "Desc": "전투 스킬 발동 시 <b><color style='color:#f29e38'>100.0%</color></b>의 기본 확률로 피격된 적의 효과 저항이 <b><color style='color:#f29e38'>10.0%</color></b> 감소한다. 지속 시간: <b><color style='color:#f29e38'>2.0</color></b>턴",
             "Icon": "SkillIcon_1210_Rank1"
         }
     },
     "121002": {
         "Pre": {
             "Rank": 2,
-            "Name": "Brushing Teeth While Whistling",
-            "Desc": "When an enemy target is being Burned, the DMG multiplier of the Burn status applied by her Basic ATK or Skill increases by <b><color style='color:#f29e38'>40.0%</color></b>.",
+            "Name": "양치질하면서 휘파람 불기",
+            "Desc": "적이 연소 상태면 계네빈의 일반 공격과 전투 스킬이 해당 적에게 부여하는 연소 상태의 피해 배율이 <b><color style='color:#f29e38'>40.0%</color></b> 증가한다",
             "Icon": "SkillIcon_1210_Rank2"
         }
     },
     "121003": {
         "Pre": {
             "Rank": 3,
-            "Name": "Smashing Boulder on Chest",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Name": "가슴에 얹은 바위 깨기",
+            "Desc": "전투 스킬 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 일반 공격 레벨+1, 최대 Lv.<b><color style='color:#f29e38'>10</color></b>",
             "Icon": "SkillIcon_1210_BP"
         }
     },
     "121004": {
         "Pre": {
             "Rank": 4,
-            "Name": "Blocking Pike with Neck",
-            "Desc": "Every time the Burn status inflicted by Guinaifen causes DMG, Guinaifen regenerates <b><color style='color:#f29e38'>2.0</color></b> Energy.",
+            "Name": "창으로 목 찌르기",
+            "Desc": "계네빈이 부여한 연소 상태 피해가 발동할 때마다 자신의 에너지를 <b><color style='color:#f29e38'>2.0</color></b>pt 회복한다",
             "Icon": "SkillIcon_1210_Rank4"
         }
     },
     "121005": {
         "Pre": {
             "Rank": 5,
-            "Name": "Swallowing Sword to Stomach",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Name": "허리까지 검 삼키기",
+            "Desc": "필살기 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 특성 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>",
             "Icon": "SkillIcon_1210_Ultra"
         }
     },
     "121006": {
         "Pre": {
             "Rank": 6,
-            "Name": "Catching Bullet with Hands",
-            "Desc": "Increases the stackable Firekiss count by <b><color style='color:#f29e38'>1.0</color></b>.",
+            "Name": "맨손으로 총알 받기",
+            "Desc": "[불쇼]의 중첩 가능 스택 수가 <b><color style='color:#f29e38'>1.0</color></b>스택 증가한다",
             "Icon": "SkillIcon_1210_Rank6"
         }
     }
@@ -743,4 +743,12 @@ var _voice_ = {
             "Voice": "번화한 곳이라 손님이 많네요"
         }
     ]
+}
+
+var _notes_ = {
+    "1210": []
+}
+
+var _adiff_ = {
+    "1210": {}
 }

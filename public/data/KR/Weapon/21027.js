@@ -7,9 +7,9 @@ var _weapondesc_ = {
 var _weaponskill_ = {
     "21027": {
         "Live": {
-            "Name": "Get Ready",
+            "Name": "각자 위치로",
             "Desc": [
-                "Increases the wearer's DMG by <color style='color:#f29e38;'>12.0%</color> / <color style='color:#f29e38;'>15.0%</color> / <color style='color:#f29e38;'>18.0%</color> / <color style='color:#f29e38;'>21.0%</color> / <color style='color:#f29e38;'>24.0%</color> . For every enemy defeated by the wearer, the wearer's ATK increases by <color style='color:#f29e38;'>4.0%</color> / <color style='color:#f29e38;'>5.0%</color> / <color style='color:#f29e38;'>6.0%</color> / <color style='color:#f29e38;'>7.0%</color> / <color style='color:#f29e38;'>8.0%</color> , stacking up to <b>3.0</b> time(s)."
+                "장착한 캐릭터가 가하는 피해가  <color style='color:#f29e38;'>12.0%</color> / <color style='color:#f29e38;'>15.0%</color> / <color style='color:#f29e38;'>18.0%</color> / <color style='color:#f29e38;'>21.0%</color> / <color style='color:#f29e38;'>24.0%</color>  증가한다. 적 1기를 처치할 때마다, 장착한 캐릭터의 공격력이  <color style='color:#f29e38;'>4.0%</color> / <color style='color:#f29e38;'>5.0%</color> / <color style='color:#f29e38;'>6.0%</color> / <color style='color:#f29e38;'>7.0%</color> / <color style='color:#f29e38;'>8.0%</color>  증가한다. 해당 효과 최대 중첩수: <b>3.0</b>스택"
             ]
         }
     }

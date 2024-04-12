@@ -7,9 +7,9 @@ var _weapondesc_ = {
 var _weaponskill_ = {
     "21009": {
         "Live": {
-            "Name": "Time Fleets Away",
+            "Name": "빠른 세월",
             "Desc": [
-                "The wearer is more likely to be attacked, and DMG taken is reduced by <color style='color:#f29e38;'>16.0%</color> / <color style='color:#f29e38;'>18.0%</color> / <color style='color:#f29e38;'>20.0%</color> / <color style='color:#f29e38;'>22.0%</color> / <color style='color:#f29e38;'>24.0%</color> .<br>Hidden Stat: 2.0"
+                "장착한 캐릭터가 피격될 확률이 증가하고 받는 피해가  <color style='color:#f29e38;'>16.0%</color> / <color style='color:#f29e38;'>18.0%</color> / <color style='color:#f29e38;'>20.0%</color> / <color style='color:#f29e38;'>22.0%</color> / <color style='color:#f29e38;'>24.0%</color>  감소한다"
             ]
         }
     }

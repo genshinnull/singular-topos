@@ -7,9 +7,9 @@ var _weapondesc_ = {
 var _weaponskill_ = {
     "21032": {
         "Live": {
-            "Name": "Secret",
+            "Name": "비밀",
             "Desc": [
-                "At the start of the battle and whenever the wearer's turn begins, one of the following effects is applied randomly: All allies' ATK increases by <color style='color:#f29e38;'>10.0%</color> / <color style='color:#f29e38;'>12.5%</color> / <color style='color:#f29e38;'>15.0%</color> / <color style='color:#f29e38;'>17.5%</color> / <color style='color:#f29e38;'>20.0%</color> , all allies' CRIT DMG increases by <color style='color:#f29e38;'>12.0%</color> / <color style='color:#f29e38;'>15.0%</color> / <color style='color:#f29e38;'>18.0%</color> / <color style='color:#f29e38;'>21.0%</color> / <color style='color:#f29e38;'>24.0%</color> , or all allies' Energy Regeneration Rate increases by <color style='color:#f29e38;'>6.0%</color> / <color style='color:#f29e38;'>7.5%</color> / <color style='color:#f29e38;'>9.0%</color> / <color style='color:#f29e38;'>10.5%</color> / <color style='color:#f29e38;'>12.0%</color> . The applied effect cannot be identical to the last effect applied, and will replace the previous effect. The applied effect will be removed when the wearer has been knocked down. Effects of the similar type cannot be stacked."
+                "전투 시작 시 및 장착한 캐릭터 턴 시작 시 랜덤으로 1개의 효과가 적용된다. 해당 효과 적용 시 이전 효과를 대체하며 이전과 중복되지 않는다. 효과 종류: 모든 아군의 공격력  <color style='color:#f29e38;'>10.0%</color> / <color style='color:#f29e38;'>12.5%</color> / <color style='color:#f29e38;'>15.0%</color> / <color style='color:#f29e38;'>17.5%</color> / <color style='color:#f29e38;'>20.0%</color>  증가/모든 아군의 치명타 피해  <color style='color:#f29e38;'>12.0%</color> / <color style='color:#f29e38;'>15.0%</color> / <color style='color:#f29e38;'>18.0%</color> / <color style='color:#f29e38;'>21.0%</color> / <color style='color:#f29e38;'>24.0%</color>  증가/모든 아군의 에너지 회복효율  <color style='color:#f29e38;'>6.0%</color> / <color style='color:#f29e38;'>7.5%</color> / <color style='color:#f29e38;'>9.0%</color> / <color style='color:#f29e38;'>10.5%</color> / <color style='color:#f29e38;'>12.0%</color>  증가. 같은 유형의 효과는 중첩되지 않으며 장착한 캐릭터가 전투 불능 상태에 빠지면 해제된다"
             ]
         }
     }

@@ -7,9 +7,9 @@ var _weapondesc_ = {
 var _weaponskill_ = {
     "20002": {
         "Live": {
-            "Name": "Havoc",
+            "Name": "破滅",
             "Desc": [
-                "Increases the wearer's Basic ATK and Skill DMG by <color style='color:#f29e38;'>20.0%</color> / <color style='color:#f29e38;'>25.0%</color> / <color style='color:#f29e38;'>30.0%</color> / <color style='color:#f29e38;'>35.0%</color> / <color style='color:#f29e38;'>40.0%</color> ."
+                "装備キャラの通常攻撃と戦闘スキルの与ダメージ+ <color style='color:#f29e38;'>20.0%</color> / <color style='color:#f29e38;'>25.0%</color> / <color style='color:#f29e38;'>30.0%</color> / <color style='color:#f29e38;'>35.0%</color> / <color style='color:#f29e38;'>40.0%</color> 。"
             ]
         }
     }

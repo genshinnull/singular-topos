@@ -7,9 +7,9 @@ var _weapondesc_ = {
 var _weaponskill_ = {
     "20007": {
         "Live": {
-            "Name": "War Cry",
+            "Name": "호각",
             "Desc": [
-                "When the wearer defeats an enemy, increases ATK by <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>30.0%</color> / <color style='color:#f29e38;'>36.0%</color> / <color style='color:#f29e38;'>42.0%</color> / <color style='color:#f29e38;'>48.0%</color>  for <b>3.0</b> turn(s)."
+                "장착한 캐릭터는 적을 처치한 후 공격력이  <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>30.0%</color> / <color style='color:#f29e38;'>36.0%</color> / <color style='color:#f29e38;'>42.0%</color> / <color style='color:#f29e38;'>48.0%</color>  증가한다. 지속 시간: <b>3.0</b>턴"
             ]
         }
     }

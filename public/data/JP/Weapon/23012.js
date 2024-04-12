@@ -7,9 +7,9 @@ var _weapondesc_ = {
 var _weaponskill_ = {
     "23012": {
         "Live": {
-            "Name": "Sweet Dreams",
+            "Name": "美しき夢",
             "Desc": [
-                "Increases the wearer's CRIT DMG by <color style='color:#f29e38;'>30.0%</color> / <color style='color:#f29e38;'>35.0%</color> / <color style='color:#f29e38;'>40.0%</color> / <color style='color:#f29e38;'>45.0%</color> / <color style='color:#f29e38;'>50.0%</color> . When the wearer's Basic ATK or Skill does not result in a CRIT Hit, increases their CRIT Rate by <color style='color:#f29e38;'>36.0%</color> / <color style='color:#f29e38;'>42.0%</color> / <color style='color:#f29e38;'>48.0%</color> / <color style='color:#f29e38;'>54.0%</color> / <color style='color:#f29e38;'>60.0%</color>  for <b>1.0</b> turn(s). This effect can only trigger once every <b>3.0</b> turn(s)."
+                "装備キャラの会心ダメージ+ <color style='color:#f29e38;'>30.0%</color> / <color style='color:#f29e38;'>35.0%</color> / <color style='color:#f29e38;'>40.0%</color> / <color style='color:#f29e38;'>45.0%</color> / <color style='color:#f29e38;'>50.0%</color> 。装備キャラの通常攻撃または戦闘スキルで、会心が発生しなかった時、自身の会心率+ <color style='color:#f29e38;'>36.0%</color> / <color style='color:#f29e38;'>42.0%</color> / <color style='color:#f29e38;'>48.0%</color> / <color style='color:#f29e38;'>54.0%</color> / <color style='color:#f29e38;'>60.0%</color> 、 <b>1.0</b> ターン継続。この効果は <b>3.0</b> ターンごとに1回発動できる。"
             ]
         }
     }

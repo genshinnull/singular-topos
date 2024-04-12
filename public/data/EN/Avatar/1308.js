@@ -3841,6 +3841,28 @@ var _avatarskilltree_ = {
                 "Desc": "When the Rainblade from Acheron's Ultimate hits enemy targets with Crimson Knot, her DMG increases by <b><color style='color:#f29e38'>30.0%</color></b>, stacking up to <b><color style='color:#f29e38'>3.0</color></b> time(s) and lasting for <b><color style='color:#f29e38'>3.0</color></b> turn(s). And when Stygian Resurge triggers, additionally deals DMG for <b><color style='color:#f29e38'>6.0</color></b> times. Each time deals Lightning DMG equal to <b><color style='color:#f29e38'>25.0%</color></b> of Acheron's ATK to a single random enemy and is viewed as part of the Ultimate DMG.",
                 "Icon": "SkillIcon_1308_SkillTree3"
             }
+        },
+        "Live": {
+            "Add": {
+                "AttackAddedRatio": 0.28,
+                "CriticalDamageBase": 0.24,
+                "ThunderAddedRatio": 0.08
+            },
+            "Tree1": {
+                "Name": "Red Oni",
+                "Desc": "When battle starts, immediately gains <b><color style='color:#f29e38'>5.0</color></b> point(s) of Slashed Dream and applies <b><color style='color:#f29e38'>5.0</color></b> stack(s) of Crimson Knot to a random enemy. When Slashed Dream reaches its upper limit, for every point of Slashed Dream that exceeds the limit, gains 1 stack of Quadrivalent Ascendance. Enables Quadrivalent Ascendance to stack up to <b><color style='color:#f29e38'>3.0</color></b> time(s).",
+                "Icon": "SkillIcon_1308_SkillTree1"
+            },
+            "Tree2": {
+                "Name": "The Abyss",
+                "Desc": "When there are 1 or 2 Nihility characters other than Acheron in the team, the DMG dealt by Acheron's Basic ATK, Skill, and Ultimate increases to <b><color style='color:#f29e38'>115.0%</color></b> or <b><color style='color:#f29e38'>160.0%</color></b> of the original DMG respectively.",
+                "Icon": "SkillIcon_1308_SkillTree2"
+            },
+            "Tree3": {
+                "Name": "Thunder Core",
+                "Desc": "When the Rainblade from Acheron's Ultimate hits enemy targets with Crimson Knot, her DMG increases by <b><color style='color:#f29e38'>30.0%</color></b>, stacking up to <b><color style='color:#f29e38'>3.0</color></b> time(s) and lasting for <b><color style='color:#f29e38'>3.0</color></b> turn(s). And when Stygian Resurge triggers, additionally deals DMG for <b><color style='color:#f29e38'>6.0</color></b> times. Each time deals Lightning DMG equal to <b><color style='color:#f29e38'>25.0%</color></b> of Acheron's ATK to a single random enemy and is viewed as part of the Ultimate DMG.",
+                "Icon": "SkillIcon_1308_SkillTree3"
+            }
         }
     }
 }
@@ -3870,6 +3892,12 @@ var _avatarrank_ = {
             "Name": "Silenced Sky Spake Sooth",
             "Desc": "CRIT Rate increases by <b><color style='color:#f29e38'>18.0%</color></b> when dealing DMG to debuffed enemies.",
             "Icon": "SkillIcon_1308_Rank1"
+        },
+        "Live": {
+            "Rank": 1,
+            "Name": "Silenced Sky Spake Sooth",
+            "Desc": "When dealing DMG to debuffed enemies, increases the CRIT Rate by <b><color style='color:#f29e38'>18.0%</color></b>.",
+            "Icon": "SkillIcon_1308_Rank1"
         }
     },
     "130802": {
@@ -3892,6 +3920,12 @@ var _avatarrank_ = {
             "Icon": "SkillIcon_1308_Rank2"
         },
         "v4": {
+            "Rank": 2,
+            "Name": "Mute Thunder in Still Tempest",
+            "Desc": "The number of Nihility characters required for the Trace \"The Abyss\" to achieve its highest possible effect is reduced by 1. When this unit's turn starts, gains 1 point of Slashed Dream and inflicts 1 stack of Crimson Knot on the enemy with the most Crimson Knot stacks.",
+            "Icon": "SkillIcon_1308_Rank2"
+        },
+        "Live": {
             "Rank": 2,
             "Name": "Mute Thunder in Still Tempest",
             "Desc": "The number of Nihility characters required for the Trace \"The Abyss\" to achieve its highest possible effect is reduced by 1. When this unit's turn starts, gains 1 point of Slashed Dream and inflicts 1 stack of Crimson Knot on the enemy with the most Crimson Knot stacks.",
@@ -3922,6 +3956,12 @@ var _avatarrank_ = {
             "Name": "Frost Bites in Death",
             "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
             "Icon": "SkillIcon_1308_Ultra"
+        },
+        "Live": {
+            "Rank": 3,
+            "Name": "Frost Bites in Death",
+            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Icon": "SkillIcon_1308_Ultra"
         }
     },
     "130804": {
@@ -3948,6 +3988,12 @@ var _avatarrank_ = {
             "Name": "Shrined Fire for Mirrored Soul",
             "Desc": "When enemy targets enter combat, makes them Vulnerable to the Ultimate DMG, increasing the amount of DMG they take from the Ultimate by <b><color style='color:#f29e38'>8.0%</color></b>.",
             "Icon": "SkillIcon_1308_Rank4"
+        },
+        "Live": {
+            "Rank": 4,
+            "Name": "Shrined Fire for Mirrored Soul",
+            "Desc": "When enemy targets enter combat, inflicts them with the Ultimate DMG Vulnerability, increasing the amount of Ultimate DMG they take by <b><color style='color:#f29e38'>8.0%</color></b>.",
+            "Icon": "SkillIcon_1308_Rank4"
         }
     },
     "130805": {
@@ -3970,6 +4016,12 @@ var _avatarrank_ = {
             "Icon": "SkillIcon_1308_BP"
         },
         "v4": {
+            "Rank": 5,
+            "Name": "Strewn Souls on Erased Earths",
+            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Icon": "SkillIcon_1308_BP"
+        },
+        "Live": {
             "Rank": 5,
             "Name": "Strewn Souls on Erased Earths",
             "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
@@ -3999,6 +4051,12 @@ var _avatarrank_ = {
             "Rank": 6,
             "Name": "Apocalypse, the Emancipator",
             "Desc": "Increases the All-Type RES PEN for the Ultimate DMG dealt by Acheron by <b><color style='color:#f29e38'>20.0%</color></b>. The DMG dealt by Basic ATK and Skill will also be considered as Ultimate DMG and can reduce enemy toughness regardless of Weakness Types. When Weakness is broken, triggers the Lightning Weakness Break effect.",
+            "Icon": "SkillIcon_1308_Rank6"
+        },
+        "Live": {
+            "Rank": 6,
+            "Name": "Apocalypse, the Emancipator",
+            "Desc": "Increases the All-Type RES PEN for the Ultimate DMG dealt by Acheron by <b><color style='color:#f29e38'>20.0%</color></b>. The DMG dealt by Basic ATK and Skill will also be considered as Ultimate DMG and can reduce enemy toughness regardless of Weakness Types. When breaking Weaknesses, triggers the Lightning Weakness Break effect.",
             "Icon": "SkillIcon_1308_Rank6"
         }
     }
@@ -4260,4 +4318,31 @@ var _voice_ = {
             "Voice": "This haven of memories, every touch, every moment is like a thorned rose..."
         }
     ]
+}
+
+var _notes_ = {
+    "1308": [
+        "Trace #3 [Thunder Core]'s additional DMG does not damage Toughness."
+    ]
+}
+
+var _adiff_ = {
+    "1308": {
+        "v4": [
+            "``Eidolon $1`The stacking of Quadrivalent Ascendance changed to part of Acheron's Trace, this Eidolon does not have this effect any more",
+            "``Eidolon $4`Ult Vulnerability 12% → 8%",
+            "``Eidolon $6`Ult's CRIT DMG +60% → Ult's All-Type RES Penetration +20%, and Basic ATK and Skill's DMG will also deal Toughness DMG regardless of the enemy's Weakness Type."
+        ],
+        "v3": [
+            "``Eidolon $1`Added this effect: When Slashed Dream is at max, every stack of Slashed Dream that goes over grants a stack of Quadrivalent Ascendance, which can stack up to @3.0#</b> times.",
+            "``Eidolon $4`Ult Vulnerability Effect: Triggered when Acheron casts her Ult, lasting 3 turns → Triggers when the enemy appears, lasts permanently"
+        ],
+        "v2": [
+            "``Trace $1:` At the start of battle, immediately gain 4 → 5 points of Slashed Dream and apply 4 → 5 stacks of Crimson Knot to a random enemy.",
+            "``Eidolon $4:` When casting Ult, all enemies' Ult DMG Vulnerability duration 2 → 3 turns.",
+            "``Ultimate:` When Crimson Knot is removed, the DMG multiplier increase effect counts at most 4 stacks.",
+            "``Technique:` <br>After entering battle, deal 80% ATK DMG to all enemies and 2 Thunder Toughness Break <br>   ↓<br> At the start of every wave, deal 200% ATK DMG to all enemies and 2 All-Type Toughness Break.",
+            "``Technique:` <br>After entering battle, gain 2 points of Slashed Dream and inflict 2 stacks of Crimson Knot on a random target <br>   ↓<br> At the start of every wave, after Acheron casts her next Ult, gain 1 point of Slashed Dream and inflict 1 stack of Crimson Knot on a random target."
+        ]
+    }
 }

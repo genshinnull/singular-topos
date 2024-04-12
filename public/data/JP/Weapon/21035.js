@@ -7,9 +7,9 @@ var _weapondesc_ = {
 var _weaponskill_ = {
     "21035": {
         "Live": {
-            "Name": "Hypothesis",
+            "Name": "仮説",
             "Desc": [
-                "Increases the wearer's Break Effect by <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>30.0%</color> / <color style='color:#f29e38;'>36.0%</color> / <color style='color:#f29e38;'>42.0%</color> / <color style='color:#f29e38;'>48.0%</color> . After using Basic ATK, restores HP for the wearer by an amount equal to <color style='color:#f29e38;'>2.0%</color> / <color style='color:#f29e38;'>2.5%</color> / <color style='color:#f29e38;'>3.0%</color> / <color style='color:#f29e38;'>3.5%</color> / <color style='color:#f29e38;'>4.0%</color>  of Max HP plus <b>800.0</b>."
+                "装備キャラの撃破特効+ <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>30.0%</color> / <color style='color:#f29e38;'>36.0%</color> / <color style='color:#f29e38;'>42.0%</color> / <color style='color:#f29e38;'>48.0%</color> 。通常攻撃を行った後、装備キャラのHPを最大HP <color style='color:#f29e38;'>2.0%</color> / <color style='color:#f29e38;'>2.5%</color> / <color style='color:#f29e38;'>3.0%</color> / <color style='color:#f29e38;'>3.5%</color> / <color style='color:#f29e38;'>4.0%</color> + <b>800.0</b> 回復する。"
             ]
         }
     }

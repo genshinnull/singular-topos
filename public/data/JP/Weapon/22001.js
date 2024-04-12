@@ -7,9 +7,9 @@ var _weapondesc_ = {
 var _weaponskill_ = {
     "22001": {
         "Live": {
-            "Name": "I'm Not Afraid!",
+            "Name": "怖くない…怖くない！",
             "Desc": [
-                "Increases the wearer's Max HP by <color style='color:#f29e38;'>8.0%</color> / <color style='color:#f29e38;'>9.0%</color> / <color style='color:#f29e38;'>10.0%</color> / <color style='color:#f29e38;'>11.0%</color> / <color style='color:#f29e38;'>12.0%</color> . When the wearer uses their Skill, increases Outgoing Healing by <color style='color:#f29e38;'>16.0%</color> / <color style='color:#f29e38;'>19.0%</color> / <color style='color:#f29e38;'>22.0%</color> / <color style='color:#f29e38;'>25.0%</color> / <color style='color:#f29e38;'>28.0%</color> , lasting for <b>2.0</b> turn(s)."
+                "装備キャラの最大HP+ <color style='color:#f29e38;'>8.0%</color> / <color style='color:#f29e38;'>9.0%</color> / <color style='color:#f29e38;'>10.0%</color> / <color style='color:#f29e38;'>11.0%</color> / <color style='color:#f29e38;'>12.0%</color> 。装備キャラが戦闘スキルを発動した時、治癒量+ <color style='color:#f29e38;'>16.0%</color> / <color style='color:#f29e38;'>19.0%</color> / <color style='color:#f29e38;'>22.0%</color> / <color style='color:#f29e38;'>25.0%</color> / <color style='color:#f29e38;'>28.0%</color> 、 <b>2.0</b> ターン継続。"
             ]
         }
     }

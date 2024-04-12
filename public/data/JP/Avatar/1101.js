@@ -389,18 +389,18 @@ var _avatarskilltree_ = {
                 "StatusResistanceBase": 0.1
             },
             "Tree1": {
-                "Name": "Command",
-                "Desc": "The CRIT Rate for Basic ATK increases to <b><color style='color:#f29e38'>100%</color></b>.",
+                "Name": "号令",
+                "Desc": "通常攻撃の会心率が <b><color style='color:#f29e38'>100%</color></b> まで上がる。",
                 "Icon": "SkillIcon_1101_SkillTree1"
             },
             "Tree2": {
-                "Name": "Battlefield",
-                "Desc": "At the start of the battle, all allies' DEF increases by <b><color style='color:#f29e38'>20.0%</color></b> for <b><color style='color:#f29e38'>2.0</color></b> turn(s).",
+                "Name": "陣地",
+                "Desc": "戦闘開始時、味方全体の防御力+ <b><color style='color:#f29e38'>20.0%</color></b> 、 <b><color style='color:#f29e38'>2.0</color></b> ターン継続。",
                 "Icon": "SkillIcon_1101_SkillTree2"
             },
             "Tree3": {
-                "Name": "Military Might",
-                "Desc": "When Bronya is on the field, all allies deal <b><color style='color:#f29e38'>10.0%</color></b> more DMG.",
+                "Name": "軍勢",
+                "Desc": "ブローニャがフィールド上にいる時、味方全体の与ダメージ+ <b><color style='color:#f29e38'>10.0%</color></b> 。",
                 "Icon": "SkillIcon_1101_SkillTree3"
             }
         }
@@ -411,48 +411,48 @@ var _avatarrank_ = {
     "110101": {
         "Pre": {
             "Rank": 1,
-            "Name": "Hone Your Strength",
-            "Desc": "When using Skill, there is a <b><color style='color:#f29e38'>50.0%</color></b> fixed chance of recovering 1 Skill Point. This effect has a 1-turn cooldown.",
+            "Name": "英気を養う",
+            "Desc": "戦闘スキルを発動した時、 <b><color style='color:#f29e38'>50.0%</color></b> の固定確率でSPを1回復する、クールタイムは1ターン。",
             "Icon": "SkillIcon_1101_Rank1"
         }
     },
     "110102": {
         "Pre": {
             "Rank": 2,
-            "Name": "Quick March",
-            "Desc": "When using Skill, the target ally's SPD increases by <b><color style='color:#f29e38'>30.0%</color></b> after taking action, lasting for 1 turn.",
+            "Name": "急行軍",
+            "Desc": "戦闘スキルを発動した時、指定された味方は行動した後に速度+ <b><color style='color:#f29e38'>30.0%</color></b> 、1ターン継続。",
             "Icon": "SkillIcon_1101_Rank2"
         }
     },
     "110103": {
         "Pre": {
             "Rank": 3,
-            "Name": "Bombardment",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Name": "一斉射撃",
+            "Desc": "必殺技のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。天賦のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。",
             "Icon": "SkillIcon_1101_Ultra"
         }
     },
     "110104": {
         "Pre": {
             "Rank": 4,
-            "Name": "Take by Surprise",
-            "Desc": "After an ally other than Bronya uses Basic ATK on an enemy with Wind Weakness, Bronya immediately launches a follow-up attack on the target, dealing Wind DMG equal to <b><color style='color:#f29e38'>80.0%</color></b> of Bronya's Basic ATK DMG. This effect can only be triggered 1 time per turn.",
+            "Name": "不意打ち",
+            "Desc": "他の味方が、弱点が風属性の敵に通常攻撃を行った後、ブローニャは追加攻撃を行い、その敵に通常攻撃のダメージ <b><color style='color:#f29e38'>80.0%</color></b> 分の風属性ダメージを与える、この効果はターンが回ってくるたびに1回発動できる。",
             "Icon": "SkillIcon_1101_Rank4"
         }
     },
     "110105": {
         "Pre": {
             "Rank": 5,
-            "Name": "Unstoppable",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Name": "向かう所敵なし",
+            "Desc": "戦闘スキルのLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。通常攻撃のLv.+1、最大Lv. <b><color style='color:#f29e38'>10</color></b> まで。",
             "Icon": "SkillIcon_1101_BP"
         }
     },
     "110106": {
         "Pre": {
             "Rank": 6,
-            "Name": "Piercing Rainbow",
-            "Desc": "The duration of the DMG Boost effect placed by the Skill on the target ally increases by <b><color style='color:#f29e38'>1.0</color></b> turn(s).",
+            "Name": "気勢貫天",
+            "Desc": "戦闘スキルが付与する、指定した味方の与ダメージアップ効果の継続時間+ <b><color style='color:#f29e38'>1.0</color></b> ターン。",
             "Icon": "SkillIcon_1101_Rank6"
         }
     }
@@ -678,4 +678,12 @@ var _voice_ = {
             "Voice": "久々の余暇だし、散策しましょう。"
         }
     ]
+}
+
+var _notes_ = {
+    "1101": []
+}
+
+var _adiff_ = {
+    "1101": {}
 }

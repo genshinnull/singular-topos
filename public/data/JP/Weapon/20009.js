@@ -7,9 +7,9 @@ var _weapondesc_ = {
 var _weaponskill_ = {
     "20009": {
         "Live": {
-            "Name": "Eradication",
+            "Name": "誅討",
             "Desc": [
-                "The wearer deals <color style='color:#f29e38;'>20.0%</color> / <color style='color:#f29e38;'>25.0%</color> / <color style='color:#f29e38;'>30.0%</color> / <color style='color:#f29e38;'>35.0%</color> / <color style='color:#f29e38;'>40.0%</color>  more DMG to enemy targets whose HP percentage is greater than <b>50.0%</b>."
+                "残りHPが <b>50.0%</b> を超える敵に対する、装備キャラの与ダメージ+ <color style='color:#f29e38;'>20.0%</color> / <color style='color:#f29e38;'>25.0%</color> / <color style='color:#f29e38;'>30.0%</color> / <color style='color:#f29e38;'>35.0%</color> / <color style='color:#f29e38;'>40.0%</color> 。"
             ]
         }
     }

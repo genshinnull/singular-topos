@@ -389,18 +389,18 @@ var _avatarskilltree_ = {
                 "HPAddedRatio": 0.1
             },
             "Tree1": {
-                "Name": "Overdraft",
-                "Desc": "When Topaz uses Basic ATK to deal DMG, it will be considered as a follow-up attack.",
+                "Name": "貸越",
+                "Desc": "トパーズが通常攻撃でダメージを与えた時、追加攻撃を行ったと見なされる。",
                 "Icon": "SkillIcon_1112_SkillTree1"
             },
             "Tree2": {
-                "Name": "Financial Turmoil",
-                "Desc": "Increases Topaz & Numby's DMG dealt to enemy targets with Fire Weakness by <b><color style='color:#f29e38'>15.0%</color></b>.",
+                "Name": "金融不安",
+                "Desc": "トパーズとカブの、炎属性が弱点の敵に対する与ダメージ+ <b><color style='color:#f29e38'>15.0%</color></b> 。",
                 "Icon": "SkillIcon_1112_SkillTree2"
             },
             "Tree3": {
-                "Name": "Stonks Market",
-                "Desc": "After Numby uses an attack while in the Windfall Bonanza! state, Topaz additionally regenerates <b><color style='color:#f29e38'>10.0</color></b> Energy.",
+                "Name": "技術的調整",
+                "Desc": "「心躍る上昇幅！」状態のカブが攻撃を行った後、さらにトパーズのEPを <b><color style='color:#f29e38'>10.0</color></b> 回復する。",
                 "Icon": "SkillIcon_1112_SkillTree3"
             }
         }
@@ -411,48 +411,48 @@ var _avatarrank_ = {
     "111201": {
         "Pre": {
             "Rank": 1,
-            "Name": "Future Market",
-            "Desc": "When enemies afflicted with Proof of Debt receive follow-up attacks, they will enter the Debtor state. This can take effect only once within a single attack.<br>The Debtor state increases the CRIT DMG of follow-up attacks inflicted on the target enemies by <b><color style='color:#f29e38'>25.0%</color></b>, stacking up to <b><color style='color:#f29e38'>2.0</color></b> time(s). When Proof of Debt is removed, the Debtor state is also removed.",
+            "Name": "フューチャーズ<br>マーケット",
+            "Desc": "「負債証明」状態の敵が追加攻撃を受けた時、「強制執行」状態を付与される。この効果は1回の攻撃で1回まで付与できる。<br>「強制執行」状態の敵が受ける追加攻撃の会心ダメージ+ <b><color style='color:#f29e38'>25.0%</color></b> 、最大で <b><color style='color:#f29e38'>2.0</color></b> 層累積できる。「負債証明」が解除された時、「強制執行」も解除される。",
             "Icon": "SkillIcon_1112_Rank1"
         }
     },
     "111202": {
         "Pre": {
             "Rank": 2,
-            "Name": "Bona Fide Acquisition",
-            "Desc": "After Numby takes action and launches an attack, Topaz regenerates <b><color style='color:#f29e38'>5.0</color></b> Energy.",
+            "Name": "友好的買収",
+            "Desc": "カブ自身が行動し、攻撃を行った後、トパーズのEPを <b><color style='color:#f29e38'>5.0</color></b> 回復する。",
             "Icon": "SkillIcon_1112_Rank2"
         }
     },
     "111203": {
         "Pre": {
             "Rank": 3,
-            "Name": "Seize the Big and Free the Small",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Name": "大を掴み小を放つ",
+            "Desc": "戦闘スキルのLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。通常攻撃のLv.+1、最大Lv. <b><color style='color:#f29e38'>10</color></b> まで。",
             "Icon": "SkillIcon_1112_BP"
         }
     },
     "111204": {
         "Pre": {
             "Rank": 4,
-            "Name": "Agile Operation",
-            "Desc": "After Numby's turn begins, Topaz's action is Advanced Forward by <b><color style='color:#f29e38'>20.0%</color></b>.",
+            "Name": "迅速処理",
+            "Desc": "カブ自身のターンが回ってきた時、トパーズの行動順が <b><color style='color:#f29e38'>20.0%</color></b> 早まる。",
             "Icon": "SkillIcon_1112_Rank4"
         }
     },
     "111205": {
         "Pre": {
             "Rank": 5,
-            "Name": "Inflationary Demand",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Name": "需要インフレ",
+            "Desc": "必殺技のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。天賦のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。",
             "Icon": "SkillIcon_1112_Ultra"
         }
     },
     "111206": {
         "Pre": {
             "Rank": 6,
-            "Name": "Incentive Mechanism",
-            "Desc": "Numby's attack count during the Windfall Bonanza! state increases by <b><color style='color:#f29e38'>1.0</color></b>, and its Fire RES PEN increases by <b><color style='color:#f29e38'>10.0%</color></b> when it attacks.",
+            "Name": "インセンティブ",
+            "Desc": "「心躍る上昇幅！」状態のカブの攻撃回数+ <b><color style='color:#f29e38'>1.0</color></b> 、攻撃時の炎属性耐性貫通+ <b><color style='color:#f29e38'>10.0%</color></b> 。",
             "Icon": "SkillIcon_1112_Rank6"
         }
     }
@@ -690,4 +690,12 @@ var _voice_ = {
             "Voice": "一休みしよっか…スマホのバイブもオフにしよ！"
         }
     ]
+}
+
+var _notes_ = {
+    "1112": []
+}
+
+var _adiff_ = {
+    "1112": {}
 }

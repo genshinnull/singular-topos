@@ -7,9 +7,9 @@ var _weapondesc_ = {
 var _weaponskill_ = {
     "23022": {
         "Live": {
-            "Name": "Crystallize",
+            "Name": "결정",
             "Desc": [
-                "Increases the wearer's Effect Hit Rate by <color style='color:#f29e38;'>40.0%</color> / <color style='color:#f29e38;'>45.0%</color> / <color style='color:#f29e38;'>50.0%</color> / <color style='color:#f29e38;'>55.0%</color> / <color style='color:#f29e38;'>60.0%</color> . When the wearer deals DMG to an enemy inflicted with Wind Shear, Burn, Shock, or Bleed, each respectively grants 1 stack of Prophet, stacking up to <b>4.0</b> time(s). In a single battle, only 1 stack of Prophet can be granted for each type of DoT. Every stack of Prophet increases wearer's ATK by <color style='color:#f29e38;'>5.0%</color> / <color style='color:#f29e38;'>6.0%</color> / <color style='color:#f29e38;'>7.0%</color> / <color style='color:#f29e38;'>8.0%</color> / <color style='color:#f29e38;'>9.0%</color>  and enables the DoT dealt to ignore <color style='color:#f29e38;'>7.2%</color> / <color style='color:#f29e38;'>7.9%</color> / <color style='color:#f29e38;'>8.6%</color> / <color style='color:#f29e38;'>9.3%</color> / <color style='color:#f29e38;'>10.0%</color>  of the target's DEF."
+                "장착한 캐릭터의 효과 명중이  <color style='color:#f29e38;'>40.0%</color> / <color style='color:#f29e38;'>45.0%</color> / <color style='color:#f29e38;'>50.0%</color> / <color style='color:#f29e38;'>55.0%</color> / <color style='color:#f29e38;'>60.0%</color>  증가한다. 장착한 캐릭터가 풍화, 연소, 감전, 열상 상태에 빠진 적에게 피해를 가하면 각각 [예지]를 1스택 획득한다. 최대 중첩수: <b>4.0</b>스택. 단일 전투에서 지속 피해 상태 유형마다 [예지] 효과를 1회 중첩할 수 있다. [예지] 1스택당 장착한 캐릭터의 공격력이  <color style='color:#f29e38;'>5.0%</color> / <color style='color:#f29e38;'>6.0%</color> / <color style='color:#f29e38;'>7.0%</color> / <color style='color:#f29e38;'>8.0%</color> / <color style='color:#f29e38;'>9.0%</color>  증가하고, 가하는 지속 피해가 목표의 방어력을  <color style='color:#f29e38;'>7.2%</color> / <color style='color:#f29e38;'>7.9%</color> / <color style='color:#f29e38;'>8.6%</color> / <color style='color:#f29e38;'>9.3%</color> / <color style='color:#f29e38;'>10.0%</color>  무시한다"
             ]
         }
     }

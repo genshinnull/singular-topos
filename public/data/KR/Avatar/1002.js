@@ -374,18 +374,18 @@ var _avatarskilltree_ = {
                 "DefenceAddedRatio": 0.125
             },
             "Tree1": {
-                "Name": "Hidden Dragon",
-                "Desc": "When current HP percentage is <b><color style='color:#f29e38'>50.0%</color></b> or lower, reduces the chance of being attacked by enemies.<br><br>Hidden Stat: 0.5",
+                "Name": "잠룡",
+                "Desc": "현재 HP 백분율이 <b><color style='color:#f29e38'>50.0%</color></b> 이하인 경우, 적에게 피격될 확률이 감소한다",
                 "Icon": "SkillIcon_1002_SkillTree1"
             },
             "Tree2": {
-                "Name": "Faster Than Light",
-                "Desc": "After launching an attack, there is a <b><color style='color:#f29e38'>50.0%</color></b> fixed chance to increase own SPD by <b><color style='color:#f29e38'>20.0%</color></b> for <b><color style='color:#f29e38'>2.0</color></b> turn(s).",
+                "Name": "절영",
+                "Desc": "공격 발동 후 <b><color style='color:#f29e38'>50.0%</color></b>의 고정 확률로 자신의 속도가 <b><color style='color:#f29e38'>20.0%</color></b> 증가한다. 지속 시간: <b><color style='color:#f29e38'>2.0</color></b>턴",
                 "Icon": "SkillIcon_1002_SkillTree2"
             },
             "Tree3": {
-                "Name": "High Gale",
-                "Desc": "Basic ATK deals <b><color style='color:#f29e38'>40.0%</color></b> more DMG to Slowed enemies.",
+                "Name": "세찬 바람",
+                "Desc": "일반 공격이 감속 상태의 적에게 가하는 피해가 <b><color style='color:#f29e38'>40.0%</color></b> 증가한다",
                 "Icon": "SkillIcon_1002_SkillTree3"
             }
         }
@@ -396,48 +396,48 @@ var _avatarrank_ = {
     "100201": {
         "Pre": {
             "Rank": 1,
-            "Name": "The Higher You Fly, the Harder You Fall",
-            "Desc": "When the target enemy's current HP percentage is greater than or equal to <b><color style='color:#f29e38'>50.0%</color></b>, CRIT Rate increases by <b><color style='color:#f29e38'>12.0%</color></b>.",
+            "Name": "높이 오르면 추락하기 마련",
+            "Desc": "피격된 적의 현재 HP 백분율이 <b><color style='color:#f29e38'>50.0%</color></b> 이상이면, 치명타 확률이 <b><color style='color:#f29e38'>12.0%</color></b> 증가한다",
             "Icon": "SkillIcon_1002_Rank1"
         }
     },
     "100202": {
         "Pre": {
             "Rank": 2,
-            "Name": "Quell the Venom Octet, Quench the Vice O'Flame",
-            "Desc": "Reduces Talent cooldown by 1 turn.",
+            "Name": "악을 제압하고 화염을 멸하라",
+            "Desc": "특성의 재사용 대기시간이 1턴 감소한다",
             "Icon": "SkillIcon_1002_Rank2"
         }
     },
     "100203": {
         "Pre": {
             "Rank": 3,
-            "Name": "Seen and Unseen",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Name": "자유자재로 변하는 낮과 밤",
+            "Desc": "전투 스킬 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 일반 공격 레벨+1, 최대 Lv.<b><color style='color:#f29e38'>10</color></b>",
             "Icon": "SkillIcon_1002_BP"
         }
     },
     "100204": {
         "Pre": {
             "Rank": 4,
-            "Name": "Roaring Dragon and Soaring Sun",
-            "Desc": "When Dan Heng uses his Ultimate to defeat an enemy, he will immediately take action again.",
+            "Name": "공거천 같이 분주한 오의",
+            "Desc": "필살기를 발동하여 적을 처치할 시 단항은 즉시 행동한다",
             "Icon": "SkillIcon_1002_Rank4"
         }
     },
     "100205": {
         "Pre": {
             "Rank": 5,
-            "Name": "A Drop of Rain Feeds a Torrent",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Name": "사방으로 흐르는 한 방울의 빗물",
+            "Desc": "필살기 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 특성 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>",
             "Icon": "SkillIcon_1002_Ultra"
         }
     },
     "100206": {
         "Pre": {
             "Rank": 6,
-            "Name": "The Troubled Soul Lies in Wait",
-            "Desc": "The Slow state triggered by Skill reduces the enemy's SPD by an extra <b><color style='color:#f29e38'>8.0%</color></b>.",
+            "Name": "때를 기다리는 준비된 자",
+            "Desc": "전투 스킬로 발동한 감속 상태는 목표의 속도를 추가로 <b><color style='color:#f29e38'>8.0%</color></b> 감소시킨다",
             "Icon": "SkillIcon_1002_Rank6"
         }
     }
@@ -651,4 +651,12 @@ var _voice_ = {
             "Voice": "오늘 본 모든 것은 아카이브에도 기록될 거야"
         }
     ]
+}
+
+var _notes_ = {
+    "1002": []
+}
+
+var _adiff_ = {
+    "1002": {}
 }

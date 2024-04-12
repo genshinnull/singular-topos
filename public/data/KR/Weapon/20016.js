@@ -7,9 +7,9 @@ var _weapondesc_ = {
 var _weaponskill_ = {
     "20016": {
         "Live": {
-            "Name": "Legion",
+            "Name": "군단",
             "Desc": [
-                "If the wearer's current HP is lower than <b>80.0%</b>, CRIT Rate increases by <color style='color:#f29e38;'>12.0%</color> / <color style='color:#f29e38;'>15.0%</color> / <color style='color:#f29e38;'>18.0%</color> / <color style='color:#f29e38;'>21.0%</color> / <color style='color:#f29e38;'>24.0%</color> ."
+                "장착한 캐릭터의 현재 HP 백분율이 <b>80.0%</b> 미만일 경우 캐릭터의 치명타 확률이  <color style='color:#f29e38;'>12.0%</color> / <color style='color:#f29e38;'>15.0%</color> / <color style='color:#f29e38;'>18.0%</color> / <color style='color:#f29e38;'>21.0%</color> / <color style='color:#f29e38;'>24.0%</color>  증가한다"
             ]
         }
     }

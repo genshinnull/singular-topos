@@ -361,18 +361,18 @@ var _avatarskilltree_ = {
                 "StatusProbabilityBase": 0.1
             },
             "Tree1": {
-                "Name": "Bash",
-                "Desc": "Deals <b><color style='color:#f29e38'>20.0%</color></b> more DMG to debuffed enemies.",
+                "Name": "통격",
+                "Desc": "디버프 효과를 보유한 적에게 가하는 피해가 <b><color style='color:#f29e38'>20.0%</color></b> 증가한다",
                 "Icon": "SkillIcon_1106_SkillTree1"
             },
             "Tree2": {
-                "Name": "The Secret Strategy",
-                "Desc": "When Pela is on the battlefield, all allies' Effect Hit Rate increases by <b><color style='color:#f29e38'>10.0%</color></b>.",
+                "Name": "비책",
+                "Desc": "페라가 필드에 있으면 모든 아군의 효과 명중이 <b><color style='color:#f29e38'>10.0%</color></b> 증가한다",
                 "Icon": "SkillIcon_1106_SkillTree2"
             },
             "Tree3": {
-                "Name": "Wipe Out",
-                "Desc": "Using Skill to remove buff(s) increases the DMG of the next attack by <b><color style='color:#f29e38'>20.0%</color></b>.",
+                "Name": "추격 토벌",
+                "Desc": "전투 스킬 발동으로 버프 효과를 해제할 시 다음 공격으로 가하는 피해가 <b><color style='color:#f29e38'>20.0%</color></b> 증가한다",
                 "Icon": "SkillIcon_1106_SkillTree3"
             }
         }
@@ -383,48 +383,48 @@ var _avatarrank_ = {
     "110601": {
         "Pre": {
             "Rank": 1,
-            "Name": "Victory Report",
-            "Desc": "When an enemy is defeated, Pela regenerates <b><color style='color:#f29e38'>5.0</color></b> Energy.",
+            "Name": "승리의 피드백",
+            "Desc": "적이 처치될 경우 페라는 에너지를 <b><color style='color:#f29e38'>5.0</color></b>pt 회복한다",
             "Icon": "SkillIcon_1106_Rank1"
         }
     },
     "110602": {
         "Pre": {
             "Rank": 2,
-            "Name": "Adamant Charge",
-            "Desc": "Using Skill to remove buff(s) increases SPD by <b><color style='color:#f29e38'>10.0%</color></b> for <b><color style='color:#f29e38'>2.0</color></b> turn(s).<br><br>Hidden Stat: 1.0",
+            "Name": "무한 질주",
+            "Desc": "전투 스킬을 발동해 버프 효과를 해제하면 속도가 <b><color style='color:#f29e38'>10.0%</color></b> 증가한다. 지속 시간: <b><color style='color:#f29e38'>2.0</color></b>턴",
             "Icon": "SkillIcon_1106_Rank2"
         }
     },
     "110603": {
         "Pre": {
             "Rank": 3,
-            "Name": "Suppressive Force",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Name": "성장 억제",
+            "Desc": "전투 스킬 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 일반 공격 레벨+1, 최대 Lv.<b><color style='color:#f29e38'>10</color></b>",
             "Icon": "SkillIcon_1106_BP"
         }
     },
     "110604": {
         "Pre": {
             "Rank": 4,
-            "Name": "Full Analysis",
-            "Desc": "When Skill is used, there is a <b><color style='color:#f29e38'>100.0%</color></b> base chance to reduce the target enemy's Ice RES by <b><color style='color:#f29e38'>12.0%</color></b> for <b><color style='color:#f29e38'>2.0</color></b> turn(s).",
+            "Name": "완벽 해부",
+            "Desc": "전투 스킬 발동 시 <b><color style='color:#f29e38'>100.0%</color></b>의 기본 확률로 적의 얼음 속성 저항이 <b><color style='color:#f29e38'>12.0%</color></b> 감소한다. 지속 시간: <b><color style='color:#f29e38'>2.0</color></b>턴",
             "Icon": "SkillIcon_1106_Rank4"
         }
     },
     "110605": {
         "Pre": {
             "Rank": 5,
-            "Name": "Absolute Jeopardy",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Name": "빙점 방해",
+            "Desc": "필살기 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 특성 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>",
             "Icon": "SkillIcon_1106_Ultra"
         }
     },
     "110606": {
         "Pre": {
             "Rank": 6,
-            "Name": "Feeble Pursuit",
-            "Desc": "When Pela attacks a debuffed enemy, she deals Additional Ice DMG equal to <b><color style='color:#f29e38'>40.0%</color></b> of Pela's ATK to the enemy.",
+            "Name": "힘 없는 추격",
+            "Desc": "공격 발동 후 적이 디버프 효과를 보유한 경우, 페라 공격력 <b><color style='color:#f29e38'>40.0%</color></b>만큼의 얼음 속성 추가 피해를 준다",
             "Icon": "SkillIcon_1106_Rank6"
         }
     }
@@ -646,4 +646,12 @@ var _voice_ = {
             "Voice": "앞으로의 계획을 세워야 하는 건가요?"
         }
     ]
+}
+
+var _notes_ = {
+    "1106": []
+}
+
+var _adiff_ = {
+    "1106": {}
 }

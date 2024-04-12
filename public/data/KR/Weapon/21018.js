@@ -7,9 +7,9 @@ var _weapondesc_ = {
 var _weaponskill_ = {
     "21018": {
         "Live": {
-            "Name": "Cannot Stop It!",
+            "Name": "멈출 수 없어!",
             "Desc": [
-                "When the wearer uses their Ultimate, all allies' actions are Advanced Forward by <color style='color:#f29e38;'>16.0%</color> / <color style='color:#f29e38;'>18.0%</color> / <color style='color:#f29e38;'>20.0%</color> / <color style='color:#f29e38;'>22.0%</color> / <color style='color:#f29e38;'>24.0%</color> ."
+                "장착한 캐릭터가 필살기 발동 후 모든 아군의 행동 게이지가  <color style='color:#f29e38;'>16.0%</color> / <color style='color:#f29e38;'>18.0%</color> / <color style='color:#f29e38;'>20.0%</color> / <color style='color:#f29e38;'>22.0%</color> / <color style='color:#f29e38;'>24.0%</color>  증가한다"
             ]
         }
     }

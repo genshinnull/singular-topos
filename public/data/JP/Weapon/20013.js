@@ -7,9 +7,9 @@ var _weapondesc_ = {
 var _weaponskill_ = {
     "20013": {
         "Live": {
-            "Name": "Epiphany",
+            "Name": "悟道",
             "Desc": [
-                "After the wearer uses their Skill, additionally regenerates <color style='color:#f29e38;'>8.0</color> / <color style='color:#f29e38;'>9.0</color> / <color style='color:#f29e38;'>10.0</color> / <color style='color:#f29e38;'>11.0</color> / <color style='color:#f29e38;'>12.0</color>  Energy. This effect cannot be repeatedly triggered in a single turn."
+                "装備キャラが戦闘スキルを発動した後、さらにEPを <color style='color:#f29e38;'>8.0</color> / <color style='color:#f29e38;'>9.0</color> / <color style='color:#f29e38;'>10.0</color> / <color style='color:#f29e38;'>11.0</color> / <color style='color:#f29e38;'>12.0</color> 回復する、この効果は1ターンに1回まで発動できる。"
             ]
         }
     }

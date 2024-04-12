@@ -389,18 +389,18 @@ var _avatarskilltree_ = {
                 "HPAddedRatio": 0.1
             },
             "Tree1": {
-                "Name": "Overdraft",
-                "Desc": "When Topaz uses Basic ATK to deal DMG, it will be considered as a follow-up attack.",
+                "Name": "당좌 대월",
+                "Desc": "토파즈가 일반 공격으로 피해를 가할 시 추가 공격을 발동한 것으로 간주한다",
                 "Icon": "SkillIcon_1112_SkillTree1"
             },
             "Tree2": {
-                "Name": "Financial Turmoil",
-                "Desc": "Increases Topaz & Numby's DMG dealt to enemy targets with Fire Weakness by <b><color style='color:#f29e38'>15.0%</color></b>.",
+                "Name": "금융 불안",
+                "Desc": "토파즈와 복순이가 화염 속성 약점을 보유한 적에게 가하는 피해가 <b><color style='color:#f29e38'>15.0%</color></b> 증가한다",
                 "Icon": "SkillIcon_1112_SkillTree2"
             },
             "Tree3": {
-                "Name": "Stonks Market",
-                "Desc": "After Numby uses an attack while in the Windfall Bonanza! state, Topaz additionally regenerates <b><color style='color:#f29e38'>10.0</color></b> Energy.",
+                "Name": "기술적 조정",
+                "Desc": "복순이가 [폭증!] 상태일 때 적에게 공격을 발동하면 토파즈는 에너지를 추가로 <b><color style='color:#f29e38'>10.0</color></b>pt 회복한다",
                 "Icon": "SkillIcon_1112_SkillTree3"
             }
         }
@@ -411,48 +411,48 @@ var _avatarrank_ = {
     "111201": {
         "Pre": {
             "Rank": 1,
-            "Name": "Future Market",
-            "Desc": "When enemies afflicted with Proof of Debt receive follow-up attacks, they will enter the Debtor state. This can take effect only once within a single attack.<br>The Debtor state increases the CRIT DMG of follow-up attacks inflicted on the target enemies by <b><color style='color:#f29e38'>25.0%</color></b>, stacking up to <b><color style='color:#f29e38'>2.0</color></b> time(s). When Proof of Debt is removed, the Debtor state is also removed.",
+            "Name": "미래 시장",
+            "Desc": "[부채 증명] 상태에 빠진 적이 추가 공격을 받을 시 [강제 집행] 상태에 빠진다. 해당 상태는 단일 공격 내에 최대 1회 적용된다.<br>[강제 집행]은 적이 받는 추가 공격의 치명타 피해를 <b><color style='color:#f29e38'>25.0%</color></b> 증가시킨다. 최대 중첩수: <b><color style='color:#f29e38'>2.0</color></b>스택. [부채 증명]이 해제되면 [강제 집행]도 해제된다",
             "Icon": "SkillIcon_1112_Rank1"
         }
     },
     "111202": {
         "Pre": {
             "Rank": 2,
-            "Name": "Bona Fide Acquisition",
-            "Desc": "After Numby takes action and launches an attack, Topaz regenerates <b><color style='color:#f29e38'>5.0</color></b> Energy.",
+            "Name": "우호적 인수",
+            "Desc": "복순이 자신이 행동하고 공격 발동 후 토파즈는 <b><color style='color:#f29e38'>5.0</color></b>pt의 에너지를 회복한다",
             "Icon": "SkillIcon_1112_Rank2"
         }
     },
     "111203": {
         "Pre": {
             "Rank": 3,
-            "Name": "Seize the Big and Free the Small",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Name": "큰 것 잡고 작은 것 놓기",
+            "Desc": "전투 스킬 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 일반 공격 레벨+1, 최대 Lv.<b><color style='color:#f29e38'>10</color></b>",
             "Icon": "SkillIcon_1112_BP"
         }
     },
     "111204": {
         "Pre": {
             "Rank": 4,
-            "Name": "Agile Operation",
-            "Desc": "After Numby's turn begins, Topaz's action is Advanced Forward by <b><color style='color:#f29e38'>20.0%</color></b>.",
+            "Name": "신속 처리",
+            "Desc": "복순이 자신의 턴이 시작될 때마다 토파즈의 행동 게이지가 <b><color style='color:#f29e38'>20.0%</color></b> 증가한다",
             "Icon": "SkillIcon_1112_Rank4"
         }
     },
     "111205": {
         "Pre": {
             "Rank": 5,
-            "Name": "Inflationary Demand",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Name": "수요 인플레이션",
+            "Desc": "필살기 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 특성 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>",
             "Icon": "SkillIcon_1112_Ultra"
         }
     },
     "111206": {
         "Pre": {
             "Rank": 6,
-            "Name": "Incentive Mechanism",
-            "Desc": "Numby's attack count during the Windfall Bonanza! state increases by <b><color style='color:#f29e38'>1.0</color></b>, and its Fire RES PEN increases by <b><color style='color:#f29e38'>10.0%</color></b> when it attacks.",
+            "Name": "인센티브 제도",
+            "Desc": "복순이가 [폭증!] 상태일 때의 공격 횟수가 <b><color style='color:#f29e38'>1.0</color></b>회 증가한다. 공격 시 화염 속성 저항 관통이 <b><color style='color:#f29e38'>10.0%</color></b> 증가한다",
             "Icon": "SkillIcon_1112_Rank6"
         }
     }
@@ -690,4 +690,12 @@ var _voice_ = {
             "Voice": "휴대폰 알림 좀 꺼놓고… 잠깐 쉬자!"
         }
     ]
+}
+
+var _notes_ = {
+    "1112": []
+}
+
+var _adiff_ = {
+    "1112": {}
 }

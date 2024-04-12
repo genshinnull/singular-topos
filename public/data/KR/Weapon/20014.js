@@ -7,9 +7,9 @@ var _weapondesc_ = {
 var _weaponskill_ = {
     "20014": {
         "Live": {
-            "Name": "Alliance",
+            "Name": "연맹",
             "Desc": [
-                "When the wearer defeats an enemy, increases SPD by <color style='color:#f29e38;'>10.0%</color> / <color style='color:#f29e38;'>12.0%</color> / <color style='color:#f29e38;'>14.0%</color> / <color style='color:#f29e38;'>16.0%</color> / <color style='color:#f29e38;'>18.0%</color>  for <b>2.0</b> turn(s)."
+                "장착한 캐릭터는 적을 처치한 후 속도가  <color style='color:#f29e38;'>10.0%</color> / <color style='color:#f29e38;'>12.0%</color> / <color style='color:#f29e38;'>14.0%</color> / <color style='color:#f29e38;'>16.0%</color> / <color style='color:#f29e38;'>18.0%</color>  증가한다. 지속 시간: <b>2.0</b>턴"
             ]
         }
     }

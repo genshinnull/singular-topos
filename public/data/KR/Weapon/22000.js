@@ -7,9 +7,9 @@ var _weapondesc_ = {
 var _weaponskill_ = {
     "22000": {
         "Live": {
-            "Name": "Quick on the Draw",
+            "Name": "빠른 눈썰미",
             "Desc": [
-                "Increases the wearer's Effect Hit Rate by <color style='color:#f29e38;'>20.0%</color> / <color style='color:#f29e38;'>25.0%</color> / <color style='color:#f29e38;'>30.0%</color> / <color style='color:#f29e38;'>35.0%</color> / <color style='color:#f29e38;'>40.0%</color> . When the wearer attacks DEF-reduced enemies, regenerates <color style='color:#f29e38;'>4.0</color> / <color style='color:#f29e38;'>5.0</color> / <color style='color:#f29e38;'>6.0</color> / <color style='color:#f29e38;'>7.0</color> / <color style='color:#f29e38;'>8.0</color>  Energy."
+                "장착한 캐릭터의 효과 명중이  <color style='color:#f29e38;'>20.0%</color> / <color style='color:#f29e38;'>25.0%</color> / <color style='color:#f29e38;'>30.0%</color> / <color style='color:#f29e38;'>35.0%</color> / <color style='color:#f29e38;'>40.0%</color>  증가한다. 장착한 캐릭터가 방어력이 감소된 적을 공격하면 에너지를  <color style='color:#f29e38;'>4.0</color> / <color style='color:#f29e38;'>5.0</color> / <color style='color:#f29e38;'>6.0</color> / <color style='color:#f29e38;'>7.0</color> / <color style='color:#f29e38;'>8.0</color> pt 회복한다"
             ]
         }
     }

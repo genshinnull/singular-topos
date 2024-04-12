@@ -548,18 +548,18 @@ var _avatarskilltree_ = {
                 "HPAddedRatio": 0.1
             },
             "Tree1": {
-                "Name": "Deathrealm",
-                "Desc": "While in the Spectral Transmigration state, increases Effect RES by <b><color style='color:#f29e38'>35.0%</color></b>.",
+                "Name": "사경",
+                "Desc": "[전백(轉魄)] 상태일 때 효과 저항이 <b><color style='color:#f29e38'>35.0%</color></b> 증가한다",
                 "Icon": "SkillIcon_1212_SkillTree1"
             },
             "Tree2": {
-                "Name": "Sword Champion",
-                "Desc": "After using Transcendent Flash, the next action will be Advanced Forward by <b><color style='color:#f29e38'>10.0%</color></b>.",
+                "Name": "검술의 일인자",
+                "Desc": "[무결의 섬광] 발동 후 다음 행동 게이지가 <b><color style='color:#f29e38'>10.0%</color></b> 증가한다",
                 "Icon": "SkillIcon_1212_SkillTree2"
             },
             "Tree3": {
-                "Name": "Frost Wraith",
-                "Desc": "While in the Spectral Transmigration state, increases Ultimate DMG by <b><color style='color:#f29e38'>20.0%</color></b>.",
+                "Name": "서리 혼",
+                "Desc": "[전백(轉魄)] 상태일 때 필살기가 가하는 피해가 <b><color style='color:#f29e38'>20.0%</color></b> 증가한다",
                 "Icon": "SkillIcon_1212_SkillTree3"
             }
         }
@@ -570,48 +570,48 @@ var _avatarrank_ = {
     "121201": {
         "Pre": {
             "Rank": 1,
-            "Name": "Moon Crashes Tianguan Gate",
-            "Desc": "When using her Ultimate or Enhanced Skill, Jingliu's CRIT DMG increases by <b><color style='color:#f29e38'>24.0%</color></b> for <b><color style='color:#f29e38'>1.0</color></b> turn(s). If only one enemy target is attacked, the target will additionally be dealt Ice DMG equal to <b><color style='color:#f29e38'>100.0%</color></b> of Jingliu's ATK.",
+            "Name": "천관을 범한 달",
+            "Desc": "필살기를 발동하거나 전투 스킬 강화 시 경류의 치명타 피해가 <b><color style='color:#f29e38'>24.0%</color></b> 증가한다. 지속 시간: <b><color style='color:#f29e38'>1.0</color></b>턴. 적을 1기만 공격하면 해당 목표에게 추가로 경류 공격력의 <b><color style='color:#f29e38'>100.0%</color></b>만큼 얼음 속성 피해를 가한다",
             "Icon": "SkillIcon_1212_Rank1"
         }
     },
     "121202": {
         "Pre": {
             "Rank": 2,
-            "Name": "Crescent Shadows Qixing Dipper",
-            "Desc": "After using Ultimate, increases the DMG of the next Enhanced Skill by <b><color style='color:#f29e38'>80.0%</color></b>.",
+            "Name": "칠성을 덮은 삭월의 밤",
+            "Desc": "필살기 발동 후 다음 강화 전투 스킬의 피해가 <b><color style='color:#f29e38'>80.0%</color></b> 증가한다",
             "Icon": "SkillIcon_1212_Rank2"
         }
     },
     "121203": {
         "Pre": {
             "Rank": 3,
-            "Name": "Halfmoon Gapes Mercurial Haze",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Name": "차오르는 달",
+            "Desc": "필살기 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 특성 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>",
             "Icon": "SkillIcon_1212_Ultra"
         }
     },
     "121204": {
         "Pre": {
             "Rank": 4,
-            "Name": "Lunarlance Shines Skyward Dome",
-            "Desc": "During the Spectral Transmigration state, the ATK gained from consuming allies' HP is additionally increased by <b><color style='color:#f29e38'>90.0%</color></b> of the total HP consumed from the entire team. The cap for ATK gained this way also increases by <b><color style='color:#f29e38'>30.0%</color></b>.",
+            "Name": "달의 검을 쥐고",
+            "Desc": "[전백(轉魄)] 상태일 때 동료의 HP를 소모해 획득하는 공격력이 추가로 모든 아군의 HP 소모 총량의 <b><color style='color:#f29e38'>90.0%</color></b>만큼 증가한다. 획득하는 공격력의 최대치가 <b><color style='color:#f29e38'>30.0%</color></b> 증가한다",
             "Icon": "SkillIcon_1212_Rank4"
         }
     },
     "121205": {
         "Pre": {
             "Rank": 5,
-            "Name": "Night Shades Astral Radiance",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Name": "어둠에 잠긴 삼태성",
+            "Desc": "전투 스킬 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 일반 공격 레벨+1, 최대 Lv.<b><color style='color:#f29e38'>10</color></b>",
             "Icon": "SkillIcon_1212_BP"
         }
     },
     "121206": {
         "Pre": {
             "Rank": 6,
-            "Name": "Eclipse Hollows Corporeal Husk",
-            "Desc": "When Jingliu enters the Spectral Transmigration state, the Syzygy stack limit increases by 1, and Jingliu obtains <b><color style='color:#f29e38'>1.0</color></b> stack(s) of Syzygy. While she is in the Spectral Transmigration state, her CRIT DMG increases by <b><color style='color:#f29e38'>50.0%</color></b>.",
+            "Name": "텅 빈 검은 달",
+            "Desc": "경류가 [전백(轉魄)] 상태에 진입 시 [삭망]의 최대 스택이 1스택 증가하고 [삭망]을 <b><color style='color:#f29e38'>1.0</color></b>스택 추가로 획득한다. [전백] 상태일 때 치명타 피해가 <b><color style='color:#f29e38'>50.0%</color></b> 증가한다",
             "Icon": "SkillIcon_1212_Rank6"
         }
     }
@@ -857,4 +857,12 @@ var _voice_ = {
             "Voice": "사람이 있는 곳은 번잡하군"
         }
     ]
+}
+
+var _notes_ = {
+    "1212": []
+}
+
+var _adiff_ = {
+    "1212": {}
 }

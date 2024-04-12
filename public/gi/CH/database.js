@@ -637,6 +637,26 @@ var _SpiralAbyssSchedule = [
         ]
     },
     {
+        "Name": "20",
+        "Show": "惊喜 20",
+        "Generation": 99,
+        "OpenTime": "By 妮可少女 HomDGCat<br>2024/04/10",
+        "Phases": [
+            92,
+            93
+        ],
+        "Blessings": [
+            1025,
+            1026
+        ],
+        "Floors": [
+            57,
+            58,
+            1041,
+            1042
+        ]
+    },
+    {
         "Name": "19",
         "Show": "惊喜 19",
         "Generation": 99,

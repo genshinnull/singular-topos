@@ -7,9 +7,9 @@ var _weapondesc_ = {
 var _weaponskill_ = {
     "21037": {
         "Live": {
-            "Name": "Wager",
+            "Name": "베팅",
             "Desc": [
-                "Increases the wearer's ATK by <color style='color:#f29e38;'>12.0%</color> / <color style='color:#f29e38;'>14.0%</color> / <color style='color:#f29e38;'>16.0%</color> / <color style='color:#f29e38;'>18.0%</color> / <color style='color:#f29e38;'>20.0%</color> . When the wearer lands a CRIT hit on enemies, gains 1 stack of Good Fortune. This can stack up to <b>4.0</b> time(s). Every stack of Good Fortune increases the wearer's CRIT DMG by <color style='color:#f29e38;'>8.0%</color> / <color style='color:#f29e38;'>9.0%</color> / <color style='color:#f29e38;'>10.0%</color> / <color style='color:#f29e38;'>11.0%</color> / <color style='color:#f29e38;'>12.0%</color> . Good Fortune will be removed at the end of the wearer's turn."
+                "장착한 캐릭터의 공격력이  <color style='color:#f29e38;'>12.0%</color> / <color style='color:#f29e38;'>14.0%</color> / <color style='color:#f29e38;'>16.0%</color> / <color style='color:#f29e38;'>18.0%</color> / <color style='color:#f29e38;'>20.0%</color>  증가한다. 장착한 캐릭터가 적에게 치명타를 가하면 [행운]을 1스택 획득한다. 최대 중첩수: <b>4.0</b>스택. [행운] 스택당 장착한 캐릭터의 치명타 피해가  <color style='color:#f29e38;'>8.0%</color> / <color style='color:#f29e38;'>9.0%</color> / <color style='color:#f29e38;'>10.0%</color> / <color style='color:#f29e38;'>11.0%</color> / <color style='color:#f29e38;'>12.0%</color>  증가한다. [행운]은 장착한 캐릭터의 턴 종료 시 해제된다"
             ]
         }
     }

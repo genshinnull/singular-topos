@@ -7,9 +7,9 @@ var _weapondesc_ = {
 var _weaponskill_ = {
     "20004": {
         "Live": {
-            "Name": "Fallen",
+            "Name": "타락",
             "Desc": [
-                "At the start of the battle, the wearer's Effect Hit Rate increases by <color style='color:#f29e38;'>20.0%</color> / <color style='color:#f29e38;'>25.0%</color> / <color style='color:#f29e38;'>30.0%</color> / <color style='color:#f29e38;'>35.0%</color> / <color style='color:#f29e38;'>40.0%</color>  for <b>3.0</b> turn(s)."
+                "전투 시작 시 장착한 캐릭터의 효과 명중이  <color style='color:#f29e38;'>20.0%</color> / <color style='color:#f29e38;'>25.0%</color> / <color style='color:#f29e38;'>30.0%</color> / <color style='color:#f29e38;'>35.0%</color> / <color style='color:#f29e38;'>40.0%</color>  증가한다. 지속 시간: <b>3.0</b>턴"
             ]
         }
     }

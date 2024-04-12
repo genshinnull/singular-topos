@@ -420,18 +420,18 @@ var _avatarskilltree_ = {
                 "StatusResistanceBase": 0.1
             },
             "Tree1": {
-                "Name": "Purify",
-                "Desc": "Skill removes 1 debuff from an ally.",
+                "Name": "純潔",
+                "Desc": "戦闘スキルを発動した時、指定した味方単体のデバフを1つ解除する。",
                 "Icon": "SkillIcon_1001_SkillTree1"
             },
             "Tree2": {
-                "Name": "Reinforce",
-                "Desc": "The duration of the Shield generated from Skill is extended for <b><color style='color:#f29e38'>1.0</color></b> turn(s).",
+                "Name": "加護",
+                "Desc": "戦闘スキルで付与したバリアの継続時間+ <b><color style='color:#f29e38'>1.0</color></b> ターン。",
                 "Icon": "SkillIcon_1001_SkillTree2"
             },
             "Tree3": {
-                "Name": "Ice Spell",
-                "Desc": "Increases Ultimate's base chance to Freeze enemies by <b><color style='color:#f29e38'>15.0%</color></b>.",
+                "Name": "氷呪",
+                "Desc": "必殺技を発動した時、敵を凍結状態にする基礎確率+ <b><color style='color:#f29e38'>15.0%</color></b> 。",
                 "Icon": "SkillIcon_1001_SkillTree3"
             }
         }
@@ -442,48 +442,48 @@ var _avatarrank_ = {
     "100101": {
         "Pre": {
             "Rank": 1,
-            "Name": "Memory of You",
-            "Desc": "Every time March 7th's Ultimate Freezes a target, she regenerates <b><color style='color:#f29e38'>6.0</color></b> Energy.",
+            "Name": "記憶の中の君",
+            "Desc": "必殺技が敵1体を凍結状態にするたび、三月なのかはEPを <b><color style='color:#f29e38'>6.0</color></b> 回復する。",
             "Icon": "SkillIcon_1001_Rank1"
         }
     },
     "100102": {
         "Pre": {
             "Rank": 2,
-            "Name": "Memory of It",
-            "Desc": "Upon entering battle, grants a Shield equal to <b><color style='color:#f29e38'>24.0%</color></b> of March 7th's DEF plus <b><color style='color:#f29e38'>320.0</color></b> to the ally with the lowest HP percentage, lasting for <b><color style='color:#f29e38'>3.0</color></b> turn(s).",
+            "Name": "記憶の中のあの子",
+            "Desc": "戦闘に入る時、残りHP割合が最も低い味方に、三月なのかの防御力 <b><color style='color:#f29e38'>24.0%</color></b> + <b><color style='color:#f29e38'>320.0</color></b> の耐久値を持つバリアを付与する、 <b><color style='color:#f29e38'>3.0</color></b> ターン継続。",
             "Icon": "SkillIcon_1001_Rank2"
         }
     },
     "100103": {
         "Pre": {
             "Rank": 3,
-            "Name": "Memory of Everything",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Name": "記憶の中の全て",
+            "Desc": "必殺技のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。通常攻撃のLv.+1、最大Lv. <b><color style='color:#f29e38'>10</color></b> まで。",
             "Icon": "SkillIcon_1001_Ultra"
         }
     },
     "100104": {
         "Pre": {
             "Rank": 4,
-            "Name": "Never Forfeit Again",
-            "Desc": "The Talent's Counter effect can be triggered 1 more time in each turn. The DMG dealt by Counter increases by an amount that is equal to <b><color style='color:#f29e38'>30.0%</color></b> of March 7th's DEF.",
+            "Name": "もう失いたくない",
+            "Desc": "ターンが回ってくるたび、天賦のカウンター効果を発動できる回数+1。カウンターのダメージ基礎値が、三月なのかの防御力 <b><color style='color:#f29e38'>30.0%</color></b> 分アップする。",
             "Icon": "SkillIcon_1001_Rank4"
         }
     },
     "100105": {
         "Pre": {
             "Rank": 5,
-            "Name": "Never Forget Again",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Name": "もう忘れたくない",
+            "Desc": "戦闘スキルのLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。天賦のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。",
             "Icon": "SkillIcon_1001_BP"
         }
     },
     "100106": {
         "Pre": {
             "Rank": 6,
-            "Name": "Just Like This, Always...",
-            "Desc": "Allies under the protection of the Shield granted by the Skill restore HP equal to <b><color style='color:#f29e38'>4.0%</color></b> of their Max HP plus <b><color style='color:#f29e38'>106.0</color></b> at the beginning of each turn.",
+            "Name": "このまま、ずっと…",
+            "Desc": "戦闘スキルによるバリアで守られている味方は、ターンが回ってくるたびにHPをそれぞれの最大HP <b><color style='color:#f29e38'>4.0%</color></b> + <b><color style='color:#f29e38'>106.0</color></b> 回復する。",
             "Icon": "SkillIcon_1001_Rank6"
         }
     }
@@ -721,4 +721,12 @@ var _voice_ = {
             "Voice": "一緒に写真を撮りに行く？"
         }
     ]
+}
+
+var _notes_ = {
+    "1001": []
+}
+
+var _adiff_ = {
+    "1001": {}
 }

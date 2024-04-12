@@ -486,18 +486,18 @@ var _avatarskilltree_ = {
                 "CriticalDamageBase": 0.133
             },
             "Tree1": {
-                "Name": "Innocence",
-                "Desc": "Hook restores HP equal to <b><color style='color:#f29e38'>5.0%</color></b> of her Max HP whenever her Talent is triggered.",
+                "Name": "천진",
+                "Desc": "특성 발동 시 후크 HP 최대치 <b><color style='color:#f29e38'>5.0%</color></b>만큼의 HP를 회복한다",
                 "Icon": "SkillIcon_1109_SkillTree1"
             },
             "Tree2": {
-                "Name": "Naivete",
-                "Desc": "The chance to resist Crowd Control Debuffs increases by <b><color style='color:#f29e38'>35.0%</color></b>.",
+                "Name": "난만",
+                "Desc": "제어류 디버프 상태 저항 확률이 <b><color style='color:#f29e38'>35.0%</color></b> 증가한다",
                 "Icon": "SkillIcon_1109_SkillTree2"
             },
             "Tree3": {
-                "Name": "Playing With Fire",
-                "Desc": "When using her Ultimate, Hook has her action Advanced Forward by <b><color style='color:#f29e38'>20.0%</color></b> and Hook additionally regenerates <b><color style='color:#f29e38'>5.0</color></b> Energy.",
+                "Name": "불장난",
+                "Desc": "필살기 발동 후 후크의 행동 게이지가 <b><color style='color:#f29e38'>20.0%</color></b> 증가하고, 추가로 에너지를 <b><color style='color:#f29e38'>5.0</color></b>pt 회복한다",
                 "Icon": "SkillIcon_1109_SkillTree3"
             }
         }
@@ -508,48 +508,48 @@ var _avatarrank_ = {
     "110901": {
         "Pre": {
             "Rank": 1,
-            "Name": "Early to Bed, Early to Rise",
-            "Desc": "Enhanced Skill deals <b><color style='color:#f29e38'>20.0%</color></b> increased DMG.",
+            "Name": "건강한 수면 사이클",
+            "Desc": "전투 스킬 강화 후 가하는 피해가 <b><color style='color:#f29e38'>20.0%</color></b> 증가한다",
             "Icon": "SkillIcon_1109_Rank1"
         }
     },
     "110902": {
         "Pre": {
             "Rank": 2,
-            "Name": "Happy Tummy, Happy Body",
-            "Desc": "Extends the duration of Burn caused by Skill by <b><color style='color:#f29e38'>1.0</color></b> turn(s).",
+            "Name": "건강한 식습관",
+            "Desc": "전투 스킬은 적의 연소 상태 지속 시간을 <b><color style='color:#f29e38'>1.0</color></b>턴 증가시킨다",
             "Icon": "SkillIcon_1109_Rank2"
         }
     },
     "110903": {
         "Pre": {
             "Rank": 3,
-            "Name": "Don't Be Picky, Nothing's Icky",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Name": "가리지 않고 전부",
+            "Desc": "전투 스킬 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 일반 공격 레벨+1, 최대 Lv.<b><color style='color:#f29e38'>10</color></b>",
             "Icon": "SkillIcon_1109_BP"
         }
     },
     "110904": {
         "Pre": {
             "Rank": 4,
-            "Name": "It's Okay to Not Know",
-            "Desc": "When Talent is triggered, there is a <b><color style='color:#f29e38'>100.0%</color></b> base chance to Burn enemies adjacent to the target enemy, equivalent to that of Skill.",
+            "Name": "얼렁뚱땅해도 이상 무",
+            "Desc": "특성 발동 시 <b><color style='color:#f29e38'>100.0%</color></b>의 기본 확률로 지정된 적에 인접한 목표를 전투 스킬만큼의 연소 상태에 빠트린다",
             "Icon": "SkillIcon_1109_Rank4"
         }
     },
     "110905": {
         "Pre": {
             "Rank": 5,
-            "Name": "Let the Moles' Deeds Be Known",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Name": "이름 날린 두더지파",
+            "Desc": "필살기 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 특성 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>",
             "Icon": "SkillIcon_1109_Ultra"
         }
     },
     "110906": {
         "Pre": {
             "Rank": 6,
-            "Name": "Always Ready to Punch and Kick",
-            "Desc": "Hook deals <b><color style='color:#f29e38'>20.0%</color></b> more DMG to enemies afflicted with Burn.",
+            "Name": "항시 악에 맞설 준비",
+            "Desc": "후크가 연소 상태를 보유한 적에게 가하는 피해가 <b><color style='color:#f29e38'>20.0%</color></b> 증가한다",
             "Icon": "SkillIcon_1109_Rank6"
         }
     }
@@ -779,4 +779,12 @@ var _voice_ = {
             "Voice": "찾아보고 뛰어가서 총총총~"
         }
     ]
+}
+
+var _notes_ = {
+    "1109": []
+}
+
+var _adiff_ = {
+    "1109": {}
 }

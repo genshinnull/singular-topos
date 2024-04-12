@@ -7,9 +7,9 @@ var _weapondesc_ = {
 var _weaponskill_ = {
     "23006": {
         "Live": {
-            "Name": "Spider Web",
+            "Name": "거미줄",
             "Desc": [
-                "Increases DMG dealt by the wearer by <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>28.0%</color> / <color style='color:#f29e38;'>32.0%</color> / <color style='color:#f29e38;'>36.0%</color> / <color style='color:#f29e38;'>40.0%</color> . After every attack launched by wearer, their SPD increases by <color style='color:#f29e38;'>4.8%</color> / <color style='color:#f29e38;'>5.6%</color> / <color style='color:#f29e38;'>6.4%</color> / <color style='color:#f29e38;'>7.2%</color> / <color style='color:#f29e38;'>8.0%</color> , stacking up to <b>3.0</b> times.<br>If the wearer hits an enemy target that is not afflicted by Erode, there is a <b>100%</b> base chance to inflict Erode to the target. Enemies afflicted with Erode are also considered to be Shocked and will receive Lightning DoT at the start of each turn equal to <color style='color:#f29e38;'>60.0%</color> / <color style='color:#f29e38;'>70.0%</color> / <color style='color:#f29e38;'>80.0%</color> / <color style='color:#f29e38;'>90.0%</color> / <color style='color:#f29e38;'>100.0%</color>  of the wearer's ATK, lasting for <b>1.0</b> turn(s)."
+                "장착한 캐릭터가 가하는 피해가  <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>28.0%</color> / <color style='color:#f29e38;'>32.0%</color> / <color style='color:#f29e38;'>36.0%</color> / <color style='color:#f29e38;'>40.0%</color>  증가한다. 장착한 캐릭터가 공격을 발동할 때마다 속도가  <color style='color:#f29e38;'>4.8%</color> / <color style='color:#f29e38;'>5.6%</color> / <color style='color:#f29e38;'>6.4%</color> / <color style='color:#f29e38;'>7.2%</color> / <color style='color:#f29e38;'>8.0%</color>  증가한다. 최대 중첩수: <b>3.0</b>스택<br>장착한 캐릭터가 적 명중 시, 해당 목표가 [흐름] 상태가 아니면 해당 목표는 <b>100%</b>의 기본 확률로 [흐름] 상태에 빠진다. [흐름] 상태는 감전과 동일한 상태로 간주한다. [흐름] 상태에서 적은 턴이 시작될 때마다 장착한 캐릭터 공격력의  <color style='color:#f29e38;'>60.0%</color> / <color style='color:#f29e38;'>70.0%</color> / <color style='color:#f29e38;'>80.0%</color> / <color style='color:#f29e38;'>90.0%</color> / <color style='color:#f29e38;'>100.0%</color> 만큼 번개 속성 지속 피해를 받는다. 지속 시간: <b>1.0</b>턴"
             ]
         }
     }

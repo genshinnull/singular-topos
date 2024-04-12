@@ -1946,6 +1946,28 @@ var _avatarskilltree_ = {
                 "Desc": "加拉赫施放【酒花奔涌】攻击陷入【酩酊】状态的目标时，使此次天赋提供的生命回复效果对我方队友也会生效。",
                 "Icon": "SkillIcon_1301_SkillTree3"
             }
+        },
+        "Live": {
+            "Add": {
+                "StatusResistanceBase": 0.28,
+                "BreakDamageAddedRatioBase": 0.133,
+                "HPAddedRatio": 0.18
+            },
+            "Tree1": {
+                "Name": "崭新配方",
+                "Desc": "使自身提供的治疗量提高，提高数值等同于击破特攻的 <b><color style='color:#f29e38'>50.0%</color></b> ，最多使提供的治疗量提高 <b><color style='color:#f29e38'>75.0%</color></b> 。",
+                "Icon": "SkillIcon_1301_SkillTree1"
+            },
+            "Tree2": {
+                "Name": "天然酵母",
+                "Desc": "施放终结技后，立刻使自己行动提前 <b><color style='color:#f29e38'>100%</color></b> 。",
+                "Icon": "SkillIcon_1301_SkillTree2"
+            },
+            "Tree3": {
+                "Name": "敬请干杯",
+                "Desc": "加拉赫施放【酒花奔涌】攻击陷入【酩酊】状态的目标时，使此次天赋提供的生命回复效果对我方队友也会生效。",
+                "Icon": "SkillIcon_1301_SkillTree3"
+            }
         }
     }
 }
@@ -1971,6 +1993,12 @@ var _avatarrank_ = {
             "Icon": "SkillIcon_1301_Rank1"
         },
         "v4": {
+            "Rank": 1,
+            "Name": "盐与犬",
+            "Desc": "加拉赫进入战斗后会恢复 <b><color style='color:#f29e38'>20.0</color></b> 点能量，效果抵抗提高 <b><color style='color:#f29e38'>50.0%</color></b> 。",
+            "Icon": "SkillIcon_1301_Rank1"
+        },
+        "Live": {
             "Rank": 1,
             "Name": "盐与犬",
             "Desc": "加拉赫进入战斗后会恢复 <b><color style='color:#f29e38'>20.0</color></b> 点能量，效果抵抗提高 <b><color style='color:#f29e38'>50.0%</color></b> 。",
@@ -2001,6 +2029,12 @@ var _avatarrank_ = {
             "Name": "狮子之尾",
             "Desc": "施放战技时，解除指定我方单体的 <b><color style='color:#f29e38'>1.0</color></b> 个负面效果，同时使其效果抵抗提高 <b><color style='color:#f29e38'>30.0%</color></b> ，持续 <b><color style='color:#f29e38'>2.0</color></b> 回合。",
             "Icon": "SkillIcon_1301_Rank2"
+        },
+        "Live": {
+            "Rank": 2,
+            "Name": "狮子之尾",
+            "Desc": "施放战技时，解除指定我方单体的 <b><color style='color:#f29e38'>1.0</color></b> 个负面效果，同时使其效果抵抗提高 <b><color style='color:#f29e38'>30.0%</color></b> ，持续 <b><color style='color:#f29e38'>2.0</color></b> 回合。",
+            "Icon": "SkillIcon_1301_Rank2"
         }
     },
     "130103": {
@@ -2023,6 +2057,12 @@ var _avatarrank_ = {
             "Icon": "SkillIcon_1301_BP"
         },
         "v4": {
+            "Rank": 3,
+            "Name": "逝者的新生",
+            "Desc": "战技等级+2，最多不超过 <b><color style='color:#f29e38'>15</color></b> 级，普攻等级+1，最多不超过 <b><color style='color:#f29e38'>10</color></b> 级。",
+            "Icon": "SkillIcon_1301_BP"
+        },
+        "Live": {
             "Rank": 3,
             "Name": "逝者的新生",
             "Desc": "战技等级+2，最多不超过 <b><color style='color:#f29e38'>15</color></b> 级，普攻等级+1，最多不超过 <b><color style='color:#f29e38'>10</color></b> 级。",
@@ -2053,6 +2093,12 @@ var _avatarrank_ = {
             "Name": "临终的轻语",
             "Desc": "加拉赫终结技造成的【酩酊】状态持续时间延长 <b><color style='color:#f29e38'>1.0</color></b> 回合。",
             "Icon": "SkillIcon_1301_Rank4"
+        },
+        "Live": {
+            "Rank": 4,
+            "Name": "临终的轻语",
+            "Desc": "加拉赫终结技造成的【酩酊】状态持续时间延长 <b><color style='color:#f29e38'>1.0</color></b> 回合。",
+            "Icon": "SkillIcon_1301_Rank4"
         }
     },
     "130105": {
@@ -2079,6 +2125,12 @@ var _avatarrank_ = {
             "Name": "午后之死",
             "Desc": "终结技等级+2，最多不超过 <b><color style='color:#f29e38'>15</color></b> 级，天赋等级+2，最多不超过 <b><color style='color:#f29e38'>15</color></b> 级。",
             "Icon": "SkillIcon_1301_Ultra"
+        },
+        "Live": {
+            "Rank": 5,
+            "Name": "午后之死",
+            "Desc": "终结技等级+2，最多不超过 <b><color style='color:#f29e38'>15</color></b> 级，天赋等级+2，最多不超过 <b><color style='color:#f29e38'>15</color></b> 级。",
+            "Icon": "SkillIcon_1301_Ultra"
         }
     },
     "130106": {
@@ -2101,6 +2153,12 @@ var _avatarrank_ = {
             "Icon": "SkillIcon_1301_Rank6"
         },
         "v4": {
+            "Rank": 6,
+            "Name": "血与沙",
+            "Desc": "加拉赫的击破特攻提高 <b><color style='color:#f29e38'>20.0%</color></b> ，弱点击破效率提高 <b><color style='color:#f29e38'>20.0%</color></b> 。",
+            "Icon": "SkillIcon_1301_Rank6"
+        },
+        "Live": {
             "Rank": 6,
             "Name": "血与沙",
             "Desc": "加拉赫的击破特攻提高 <b><color style='color:#f29e38'>20.0%</color></b> ，弱点击破效率提高 <b><color style='color:#f29e38'>20.0%</color></b> 。",
@@ -2321,4 +2379,23 @@ var _voice_ = {
             "Voice": "累了就上哪坐坐吧。"
         }
     ]
+}
+
+var _notes_ = {
+    "1301": []
+}
+
+var _adiff_ = {
+    "1301": {
+        "v4": [
+            "``角色介绍`匹诺康尼猎犬家系的家主 → 匹诺康尼猎犬家系的治安官"
+        ],
+        "v3": [
+            "基础生命值 1058 → 1305；基础攻击力 653 → 529",
+            "``天赋`陷入【酩酊】状态的目标每次受到我方角色攻击后，会回复攻击者 (520 → 640) 生命值",
+            "``行迹 $1`治疗加成提高量：击破特攻的 30% → 50%，上限 75% 未变",
+            "``行迹属性加成生命值 10% → 18%<br>效果抵抗 18% → 28%<br>击破特攻 37.3% → 13.3%",
+            "``星魂 $2处于【酩酊】状态的目标受到的击破伤害额外提高 <b>@8.0%#</b> 。<br>↓<br>施放战技时，解除指定我方单体的 <b>@1.0#</b> 个负面效果，同时使其效果抵抗提高 <b>@30.0%#</b> ，持续 <b>@2.0#</b> 回合。"
+        ]
+    }
 }

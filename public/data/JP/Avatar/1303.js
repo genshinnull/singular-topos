@@ -406,18 +406,18 @@ var _avatarskilltree_ = {
                 "SpeedDelta": 5.0
             },
             "Tree1": {
-                "Name": "Inert Respiration",
-                "Desc": "Increases Break Effect by <b><color style='color:#f29e38'>20.0%</color></b> for all allies.",
+                "Name": "呼吸の中",
+                "Desc": "味方全体の撃破特効+ <b><color style='color:#f29e38'>20.0%</color></b> 。",
                 "Icon": "SkillIcon_1303_SkillTree1"
             },
             "Tree2": {
-                "Name": "Days Wane, Thoughts Wax",
-                "Desc": "Ruan Mei regenerates <b><color style='color:#f29e38'>5.0</color></b> Energy at the start of her turn.",
+                "Name": "広がる想像",
+                "Desc": "ルアン・メェイのターンが回ってきた時、自身のEPを <b><color style='color:#f29e38'>5.0</color></b> 回復する。",
                 "Icon": "SkillIcon_1303_SkillTree2"
             },
             "Tree3": {
-                "Name": "Candle Lights on Still Waters",
-                "Desc": "In battle, for every <b><color style='color:#f29e38'>10.0%</color></b> of Ruan Mei's Break Effect that exceeds <b><color style='color:#f29e38'>120.0%</color></b>, her Skill additionally increases allies' DMG by <b><color style='color:#f29e38'>6.0%</color></b>, up to a maximum of <b><color style='color:#f29e38'>36.0%</color></b>.",
+                "Name": "水面を照らす燭火",
+                "Desc": "戦闘中、ルアン・メェイの撃破特効が <b><color style='color:#f29e38'>120.0%</color></b> を超えた時、 <b><color style='color:#f29e38'>10.0%</color></b> 超過するにつき、戦闘スキルによる味方全体の与ダメージアップ効果+ <b><color style='color:#f29e38'>6.0%</color></b> 、最大で+ <b><color style='color:#f29e38'>36.0%</color></b> 。",
                 "Icon": "SkillIcon_1303_SkillTree3"
             }
         }
@@ -428,48 +428,48 @@ var _avatarrank_ = {
     "130301": {
         "Pre": {
             "Rank": 1,
-            "Name": "Neuronic Embroidery",
-            "Desc": "While the Ultimate's field is deployed, the DMG dealt by all allies ignores <b><color style='color:#f29e38'>20.0%</color></b> of the target's DEF.",
+            "Name": "神経刺繍図",
+            "Desc": "必殺技の結界が発動している間、味方全体がダメージを与える時、敵の防御力を <b><color style='color:#f29e38'>20.0%</color></b> 無視する。",
             "Icon": "SkillIcon_1303_Rank1"
         }
     },
     "130302": {
         "Pre": {
             "Rank": 2,
-            "Name": "Reedside Promenade",
-            "Desc": "With Ruan Mei on the field, all allies increase their ATK by <b><color style='color:#f29e38'>40.0%</color></b> when dealing DMG to enemies with Weakness Break.",
+            "Name": "通りし芒の道",
+            "Desc": "ルアン・メェイがフィールド上にいる場合、弱点撃破状態の敵に対する味方全体の攻撃力+ <b><color style='color:#f29e38'>40.0%</color></b> 。",
             "Icon": "SkillIcon_1303_Rank2"
         }
     },
     "130303": {
         "Pre": {
             "Rank": 3,
-            "Name": "Viridescent Pirouette",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Name": "煙衫を綾取る緑意",
+            "Desc": "必殺技のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。天賦のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。",
             "Icon": "SkillIcon_1303_Ultra"
         }
     },
     "130304": {
         "Pre": {
             "Rank": 4,
-            "Name": "Chatoyant Éclat",
-            "Desc": "When an enemy target's Weakness is Broken, Ruan Mei's Break Effect increases by <b><color style='color:#f29e38'>100.0%</color></b> for <b><color style='color:#f29e38'>3.0</color></b> turn(s).",
+            "Name": "銅鏡前にて神を探す",
+            "Desc": "敵が弱点撃破された時、ルアン・メェイの撃破特効+ <b><color style='color:#f29e38'>100.0%</color></b> 、 <b><color style='color:#f29e38'>3.0</color></b> ターン継続。",
             "Icon": "SkillIcon_1303_Rank4"
         }
     },
     "130305": {
         "Pre": {
             "Rank": 5,
-            "Name": "Languid Barrette",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Name": "気怠く弄る玲瓏釵",
+            "Desc": "戦闘スキルのLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。通常攻撃のLv.+1、最大Lv. <b><color style='color:#f29e38'>10</color></b> まで。",
             "Icon": "SkillIcon_1303_BP"
         }
     },
     "130306": {
         "Pre": {
             "Rank": 6,
-            "Name": "Sash Cascade",
-            "Desc": "Extends the duration of the Ultimate's field by <b><color style='color:#f29e38'>1.0</color></b> turn(s). The Talent's Break DMG multiplier additionally increases by <b><color style='color:#f29e38'>200.0%</color></b>.",
+            "Name": "紗巾脱ぎかけ団扇に落ちる",
+            "Desc": "必殺技を発動して展開する結界の継続時間+ <b><color style='color:#f29e38'>1.0</color></b> ターン。天賦による弱点撃破ダメージ倍率+ <b><color style='color:#f29e38'>200.0%</color></b> 。",
             "Icon": "SkillIcon_1303_Rank6"
         }
     }
@@ -687,4 +687,12 @@ var _voice_ = {
             "Voice": "休憩にしましょう、お茶の時間です。"
         }
     ]
+}
+
+var _notes_ = {
+    "1303": []
+}
+
+var _adiff_ = {
+    "1303": {}
 }

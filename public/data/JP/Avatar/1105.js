@@ -391,18 +391,18 @@ var _avatarskilltree_ = {
                 "DefenceAddedRatio": 0.125
             },
             "Tree1": {
-                "Name": "Soothe",
-                "Desc": "The Skill removes <b><color style='color:#f29e38'>1.0</color></b> debuff(s) from a target ally.",
+                "Name": "舒緩",
+                "Desc": "戦闘スキルを発動した時、指定した味方単体のデバフを <b><color style='color:#f29e38'>1.0</color></b> つ解除する。",
                 "Icon": "SkillIcon_1105_SkillTree1"
             },
             "Tree2": {
-                "Name": "Healer",
-                "Desc": "Natasha's Outgoing Healing increases by <b><color style='color:#f29e38'>10.0%</color></b>.",
+                "Name": "医者",
+                "Desc": "ナターシャの治癒量+ <b><color style='color:#f29e38'>10.0%</color></b> 。",
                 "Icon": "SkillIcon_1105_SkillTree2"
             },
             "Tree3": {
-                "Name": "Recuperation",
-                "Desc": "Increases the duration of Skill's continuous healing effect for <b><color style='color:#f29e38'>1.0</color></b> turn(s).",
+                "Name": "摂生",
+                "Desc": "戦闘スキルの持続回復効果の継続時間+ <b><color style='color:#f29e38'>1.0</color></b> ターン。",
                 "Icon": "SkillIcon_1105_SkillTree3"
             }
         }
@@ -413,48 +413,48 @@ var _avatarrank_ = {
     "110501": {
         "Pre": {
             "Rank": 1,
-            "Name": "Pharmacology Expertise",
-            "Desc": "After being attacked, if the current HP percentage is <b><color style='color:#f29e38'>30.0%</color></b> or lower, heals self for 1 time to restore HP by an amount equal to <b><color style='color:#f29e38'>15.0%</color></b> of Max HP plus <b><color style='color:#f29e38'>400.0</color></b>. This effect can only be triggered 1 time per battle.",
+            "Name": "薬理遍識",
+            "Desc": "攻撃を受けた後、残りHPが <b><color style='color:#f29e38'>30.0%</color></b> 以下の場合、自身に治癒を1回行い、自身の最大HP <b><color style='color:#f29e38'>15.0%</color></b> + <b><color style='color:#f29e38'>400.0</color></b> のHPを回復する。この効果は一度の戦闘で1回まで発動できる。",
             "Icon": "SkillIcon_1105_Rank1"
         }
     },
     "110502": {
         "Pre": {
             "Rank": 2,
-            "Name": "Clinical Research",
-            "Desc": "When Natasha uses her Ultimate, grant continuous healing for <b><color style='color:#f29e38'>1.0</color></b> turn(s) to allies whose HP is at <b><color style='color:#f29e38'>30.0%</color></b> or lower. And at the beginning of their turn, their HP is restored by an amount equal to <b><color style='color:#f29e38'>6.0%</color></b> of Natasha's Max HP plus <b><color style='color:#f29e38'>160.0</color></b>.",
+            "Name": "臨床研学",
+            "Desc": "必殺技を発動した時、残りHPが <b><color style='color:#f29e38'>30.0%</color></b> 以下の味方に <b><color style='color:#f29e38'>1.0</color></b> ターン継続する持続治癒効果を付与する。その味方のターンが回ってきた時、ナターシャの最大HP <b><color style='color:#f29e38'>6.0%</color></b> + <b><color style='color:#f29e38'>160.0</color></b> のHPを回復する。",
             "Icon": "SkillIcon_1105_Rank2"
         }
     },
     "110503": {
         "Pre": {
             "Rank": 3,
-            "Name": "The Right Cure",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Name": "因病投薬",
+            "Desc": "戦闘スキルのLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。通常攻撃のLv.+1、最大Lv. <b><color style='color:#f29e38'>10</color></b> まで。",
             "Icon": "SkillIcon_1105_BP"
         }
     },
     "110504": {
         "Pre": {
             "Rank": 4,
-            "Name": "Miracle Cure",
-            "Desc": "After being attacked, regenerates <b><color style='color:#f29e38'>5.0</color></b> extra Energy.",
+            "Name": "妙手回春",
+            "Desc": "攻撃を受けた後、さらにEPを <b><color style='color:#f29e38'>5.0</color></b> 回復する。",
             "Icon": "SkillIcon_1105_Rank4"
         }
     },
     "110505": {
         "Pre": {
             "Rank": 5,
-            "Name": "Preventive Treatment",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Name": "未病療治",
+            "Desc": "必殺技のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。天賦のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。",
             "Icon": "SkillIcon_1105_Ultra"
         }
     },
     "110506": {
         "Pre": {
             "Rank": 6,
-            "Name": "Doctor's Grace",
-            "Desc": "Natasha's Basic ATK additionally deals Physical DMG equal to <b><color style='color:#f29e38'>40.0%</color></b> of her Max HP.",
+            "Name": "医者仁心",
+            "Desc": "通常攻撃を行った時、さらにナターシャの最大HP <b><color style='color:#f29e38'>40.0%</color></b> 分の物理ダメージを与える。",
             "Icon": "SkillIcon_1105_Rank6"
         }
     }
@@ -692,4 +692,12 @@ var _voice_ = {
             "Voice": "時間がある時はちゃんと休むのよ。"
         }
     ]
+}
+
+var _notes_ = {
+    "1105": []
+}
+
+var _adiff_ = {
+    "1105": {}
 }

@@ -7,9 +7,9 @@ var _weapondesc_ = {
 var _weaponskill_ = {
     "23022": {
         "Live": {
-            "Name": "Crystallize",
+            "Name": "結晶",
             "Desc": [
-                "Increases the wearer's Effect Hit Rate by <color style='color:#f29e38;'>40.0%</color> / <color style='color:#f29e38;'>45.0%</color> / <color style='color:#f29e38;'>50.0%</color> / <color style='color:#f29e38;'>55.0%</color> / <color style='color:#f29e38;'>60.0%</color> . When the wearer deals DMG to an enemy inflicted with Wind Shear, Burn, Shock, or Bleed, each respectively grants 1 stack of Prophet, stacking up to <b>4.0</b> time(s). In a single battle, only 1 stack of Prophet can be granted for each type of DoT. Every stack of Prophet increases wearer's ATK by <color style='color:#f29e38;'>5.0%</color> / <color style='color:#f29e38;'>6.0%</color> / <color style='color:#f29e38;'>7.0%</color> / <color style='color:#f29e38;'>8.0%</color> / <color style='color:#f29e38;'>9.0%</color>  and enables the DoT dealt to ignore <color style='color:#f29e38;'>7.2%</color> / <color style='color:#f29e38;'>7.9%</color> / <color style='color:#f29e38;'>8.6%</color> / <color style='color:#f29e38;'>9.3%</color> / <color style='color:#f29e38;'>10.0%</color>  of the target's DEF."
+                "装備キャラの効果命中+ <color style='color:#f29e38;'>40.0%</color> / <color style='color:#f29e38;'>45.0%</color> / <color style='color:#f29e38;'>50.0%</color> / <color style='color:#f29e38;'>55.0%</color> / <color style='color:#f29e38;'>60.0%</color> 。装備キャラが風化、燃焼、感電、または裂創状態の敵にダメージを与える時、それぞれ「予見」を1層獲得する、最大で <b>4.0</b> 層累積できる。一度の戦闘において、各種類の持続ダメージ系デバフがそれぞれ累積できる「予見」は1層のみ。「予見」1層につき、装備キャラの攻撃力+ <color style='color:#f29e38;'>5.0%</color> / <color style='color:#f29e38;'>6.0%</color> / <color style='color:#f29e38;'>7.0%</color> / <color style='color:#f29e38;'>8.0%</color> / <color style='color:#f29e38;'>9.0%</color> 、与える持続ダメージが敵の防御力を <color style='color:#f29e38;'>7.2%</color> / <color style='color:#f29e38;'>7.9%</color> / <color style='color:#f29e38;'>8.6%</color> / <color style='color:#f29e38;'>9.3%</color> / <color style='color:#f29e38;'>10.0%</color> 無視する。"
             ]
         }
     }

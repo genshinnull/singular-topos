@@ -344,18 +344,18 @@ var _avatarskilltree_ = {
                 "CriticalChanceBase": 0.067
             },
             "Tree1": {
-                "Name": "Efficiency",
-                "Desc": "When Skill is used, the DMG Boost effect on target enemies increases by an extra <b><color style='color:#f29e38'>25.0%</color></b>.",
+                "Name": "効率",
+                "Desc": "戦闘スキルを発動した時、さらに与ダメージ+ <b><color style='color:#f29e38'>25.0%</color></b> 。",
                 "Icon": "SkillIcon_1013_SkillTree1"
             },
             "Tree2": {
-                "Name": "Puppet",
-                "Desc": "The chance to resist Crowd Control Debuffs increases by <b><color style='color:#f29e38'>35.0%</color></b>.",
+                "Name": "人形",
+                "Desc": "行動制限系デバフを抵抗する確率+ <b><color style='color:#f29e38'>35.0%</color></b> 。",
                 "Icon": "SkillIcon_1013_SkillTree2"
             },
             "Tree3": {
-                "Name": "Icing",
-                "Desc": "When Ultimate is used, deals <b><color style='color:#f29e38'>20.0%</color></b> more DMG to Frozen enemies.",
+                "Name": "氷結",
+                "Desc": "必殺技を発動した時、凍結状態の敵に対する与ダメージ+ <b><color style='color:#f29e38'>20.0%</color></b> 。",
                 "Icon": "SkillIcon_1013_SkillTree3"
             }
         }
@@ -366,48 +366,48 @@ var _avatarrank_ = {
     "101301": {
         "Pre": {
             "Rank": 1,
-            "Name": "Kick You When You're Down",
-            "Desc": "If the enemy's HP percentage is at <b><color style='color:#f29e38'>50.0%</color></b> or less, Herta's Basic ATK deals Additional Ice DMG equal to <b><color style='color:#f29e38'>40.0%</color></b> of Herta's ATK.",
+            "Name": "弱みは付け込み",
+            "Desc": "通常攻撃を行った時、指定した敵単体の残りHPが <b><color style='color:#f29e38'>50.0%</color></b> 以下の場合、さらにヘルタの攻撃力 <b><color style='color:#f29e38'>40.0%</color></b> 分の氷属性付加ダメージを与える。",
             "Icon": "SkillIcon_1013_Rank1"
         }
     },
     "101302": {
         "Pre": {
             "Rank": 2,
-            "Name": "Keep the Ball Rolling",
-            "Desc": "Every time Talent is triggered, this character's CRIT Rate increases by <b><color style='color:#f29e38'>3.0%</color></b>. This effect can stack up to <b><color style='color:#f29e38'>5.0</color></b> time(s).",
+            "Name": "勝てば追い打ち",
+            "Desc": "天賦が1回発動するごとに、自身の会心率+ <b><color style='color:#f29e38'>3.0%</color></b> 、この効果は最大で <b><color style='color:#f29e38'>5.0</color></b> 回累積できる。",
             "Icon": "SkillIcon_1013_Rank2"
         }
     },
     "101303": {
         "Pre": {
             "Rank": 3,
-            "Name": "That's the Kind of Girl I Am",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Name": "私はこういう女なの",
+            "Desc": "戦闘スキルのLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。通常攻撃のLv.+1、最大Lv. <b><color style='color:#f29e38'>10</color></b> まで。",
             "Icon": "SkillIcon_1013_BP"
         }
     },
     "101304": {
         "Pre": {
             "Rank": 4,
-            "Name": "Hit Where It Hurts",
-            "Desc": "When Talent is triggered, DMG increases by <b><color style='color:#f29e38'>10.0%</color></b>.",
+            "Name": "面子は徹底的に潰す",
+            "Desc": "天賦発動時の与ダメージ+ <b><color style='color:#f29e38'>10.0%</color></b> 。",
             "Icon": "SkillIcon_1013_Rank4"
         }
     },
     "101305": {
         "Pre": {
             "Rank": 5,
-            "Name": "Cuss Big or Cuss Nothing",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Name": "欠点掴んで罵り倒す",
+            "Desc": "必殺技のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。天賦のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。",
             "Icon": "SkillIcon_1013_Ultra"
         }
     },
     "101306": {
         "Pre": {
             "Rank": 6,
-            "Name": "No One Can Betray Me",
-            "Desc": "After using Ultimate, this character's ATK increases by <b><color style='color:#f29e38'>25.0%</color></b> for <b><color style='color:#f29e38'>1.0</color></b> turn(s).",
+            "Name": "誰も私を裏切れない",
+            "Desc": "必殺技を発動した後、攻撃力+ <b><color style='color:#f29e38'>25.0%</color></b> 、 <b><color style='color:#f29e38'>1.0</color></b> ターン継続。",
             "Icon": "SkillIcon_1013_Rank6"
         }
     }
@@ -637,4 +637,12 @@ var _voice_ = {
             "Voice": "どう？私が興味を持てそうなものはある？"
         }
     ]
+}
+
+var _notes_ = {
+    "1013": []
+}
+
+var _adiff_ = {
+    "1013": {}
 }

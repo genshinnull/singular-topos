@@ -406,18 +406,18 @@ var _avatarskilltree_ = {
                 "SpeedDelta": 5.0
             },
             "Tree1": {
-                "Name": "Inert Respiration",
-                "Desc": "Increases Break Effect by <b><color style='color:#f29e38'>20.0%</color></b> for all allies.",
+                "Name": "물체 호흡 중",
+                "Desc": "모든 아군의 격파 특수효과가 <b><color style='color:#f29e38'>20.0%</color></b> 증가한다",
                 "Icon": "SkillIcon_1303_SkillTree1"
             },
             "Tree2": {
-                "Name": "Days Wane, Thoughts Wax",
-                "Desc": "Ruan Mei regenerates <b><color style='color:#f29e38'>5.0</color></b> Energy at the start of her turn.",
+                "Name": "해가 질수록 늘어나는 생각",
+                "Desc": "완•매의 턴 시작 시 자신의 에너지를 <b><color style='color:#f29e38'>5.0</color></b>pt 회복한다",
                 "Icon": "SkillIcon_1303_SkillTree2"
             },
             "Tree3": {
-                "Name": "Candle Lights on Still Waters",
-                "Desc": "In battle, for every <b><color style='color:#f29e38'>10.0%</color></b> of Ruan Mei's Break Effect that exceeds <b><color style='color:#f29e38'>120.0%</color></b>, her Skill additionally increases allies' DMG by <b><color style='color:#f29e38'>6.0%</color></b>, up to a maximum of <b><color style='color:#f29e38'>36.0%</color></b>.",
+                "Name": "수면에 일렁이는 촛불",
+                "Desc": "전투 중 완•매의 격파 특수효과가 <b><color style='color:#f29e38'>120.0%</color></b>를 초과할 시 <b><color style='color:#f29e38'>10.0%</color></b> 초과할 때마다 전투 스킬로 인한 모든 아군의 피해 증가 효과가 추가로 <b><color style='color:#f29e38'>6.0%</color></b> 증가한다. (최대 <b><color style='color:#f29e38'>36.0%</color></b>까지 증가)",
                 "Icon": "SkillIcon_1303_SkillTree3"
             }
         }
@@ -428,48 +428,48 @@ var _avatarrank_ = {
     "130301": {
         "Pre": {
             "Rank": 1,
-            "Name": "Neuronic Embroidery",
-            "Desc": "While the Ultimate's field is deployed, the DMG dealt by all allies ignores <b><color style='color:#f29e38'>20.0%</color></b> of the target's DEF.",
+            "Name": "신경망 자수",
+            "Desc": "필살기로 펼친 결계가 활성화되는 동안 모든 아군이 가하는 피해는 목표의 방어력을 <b><color style='color:#f29e38'>20.0%</color></b> 무시한다",
             "Icon": "SkillIcon_1303_Rank1"
         }
     },
     "130302": {
         "Pre": {
             "Rank": 2,
-            "Name": "Reedside Promenade",
-            "Desc": "With Ruan Mei on the field, all allies increase their ATK by <b><color style='color:#f29e38'>40.0%</color></b> when dealing DMG to enemies with Weakness Break.",
+            "Name": "갈대밭을 거닐며",
+            "Desc": "완•매가 필드에 있으면 모든 아군이 약점 격파 상태의 적에게 피해를 가할 때 공격력이 <b><color style='color:#f29e38'>40.0%</color></b> 증가한다",
             "Icon": "SkillIcon_1303_Rank2"
         }
     },
     "130303": {
         "Pre": {
             "Rank": 3,
-            "Name": "Viridescent Pirouette",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Name": "아른대는 담록빛",
+            "Desc": "필살기 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 특성 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>",
             "Icon": "SkillIcon_1303_Ultra"
         }
     },
     "130304": {
         "Pre": {
             "Rank": 4,
-            "Name": "Chatoyant Éclat",
-            "Desc": "When an enemy target's Weakness is Broken, Ruan Mei's Break Effect increases by <b><color style='color:#f29e38'>100.0%</color></b> for <b><color style='color:#f29e38'>3.0</color></b> turn(s).",
+            "Name": "청동거울 앞에서 신을 찾네",
+            "Desc": "적의 약점이 격파될 시 완•매의 격파 특수효과가 <b><color style='color:#f29e38'>100.0%</color></b> 증가한다. 지속 시간: <b><color style='color:#f29e38'>3.0</color></b>턴",
             "Icon": "SkillIcon_1303_Rank4"
         }
     },
     "130305": {
         "Pre": {
             "Rank": 5,
-            "Name": "Languid Barrette",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Name": "비녀로 단정히 다듬은 머리",
+            "Desc": "전투 스킬 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 일반 공격 레벨+1, 최대 Lv.<b><color style='color:#f29e38'>10</color></b>",
             "Icon": "SkillIcon_1303_BP"
         }
     },
     "130306": {
         "Pre": {
             "Rank": 6,
-            "Name": "Sash Cascade",
-            "Desc": "Extends the duration of the Ultimate's field by <b><color style='color:#f29e38'>1.0</color></b> turn(s). The Talent's Break DMG multiplier additionally increases by <b><color style='color:#f29e38'>200.0%</color></b>.",
+            "Name": "반쯤 내린 면사, 땅에 떨군 부채",
+            "Desc": "필살기로 펼친 결계의 지속 시간이 <b><color style='color:#f29e38'>1.0</color></b>턴 연장된다. 특성이 가하는 격파 피해 배율이 추가로 <b><color style='color:#f29e38'>200.0%</color></b> 증가한다",
             "Icon": "SkillIcon_1303_Rank6"
         }
     }
@@ -687,4 +687,12 @@ var _voice_ = {
             "Voice": "잠깐 쉬자, 차 마실 시간이야"
         }
     ]
+}
+
+var _notes_ = {
+    "1303": []
+}
+
+var _adiff_ = {
+    "1303": {}
 }

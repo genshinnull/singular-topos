@@ -7,9 +7,9 @@ var _weapondesc_ = {
 var _weaponskill_ = {
     "21016": {
         "Live": {
-            "Name": "A New Round of Shuffling",
+            "Name": "새로운 개편",
             "Desc": [
-                "Increases the wearer's DEF by <color style='color:#f29e38;'>16.0%</color> / <color style='color:#f29e38;'>20.0%</color> / <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>28.0%</color> / <color style='color:#f29e38;'>32.0%</color> . When the wearer is attacked, there is a <color style='color:#f29e38;'>100.0%</color> / <color style='color:#f29e38;'>105.0%</color> / <color style='color:#f29e38;'>110.0%</color> / <color style='color:#f29e38;'>115.0%</color> / <color style='color:#f29e38;'>120.0%</color>  base chance to Burn the enemy. For each turn, the wearer deals DoT that is equal to <color style='color:#f29e38;'>40.0%</color> / <color style='color:#f29e38;'>50.0%</color> / <color style='color:#f29e38;'>60.0%</color> / <color style='color:#f29e38;'>70.0%</color> / <color style='color:#f29e38;'>80.0%</color>  of the wearer's DEF for <b>2.0</b> turn(s)."
+                "장착한 캐릭터의 방어력이  <color style='color:#f29e38;'>16.0%</color> / <color style='color:#f29e38;'>20.0%</color> / <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>28.0%</color> / <color style='color:#f29e38;'>32.0%</color>  증가한다. 장착한 캐릭터가 피격된 후  <color style='color:#f29e38;'>100.0%</color> / <color style='color:#f29e38;'>105.0%</color> / <color style='color:#f29e38;'>110.0%</color> / <color style='color:#f29e38;'>115.0%</color> / <color style='color:#f29e38;'>120.0%</color> 의 기본 확률로 적이 연소 상태에 빠진다. 턴마다 장착한 캐릭터 방어력  <color style='color:#f29e38;'>40.0%</color> / <color style='color:#f29e38;'>50.0%</color> / <color style='color:#f29e38;'>60.0%</color> / <color style='color:#f29e38;'>70.0%</color> / <color style='color:#f29e38;'>80.0%</color> 만큼의 지속 피해를 준다. 지속 시간: <b>2.0</b>턴"
             ]
         }
     }

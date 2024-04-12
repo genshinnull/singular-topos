@@ -562,18 +562,18 @@ var _avatarskilltree_ = {
                 "StatusResistanceBase": 0.1
             },
             "Tree1": {
-                "Name": "Vita Infinita",
-                "Desc": "When Blade's current HP is at <b><color style='color:#f29e38'>50%</color></b> of Max HP or lower, Incoming Healing increases by <b><color style='color:#f29e38'>20.0%</color></b>.",
+                "Name": "무한한 수명",
+                "Desc": "블레이드의 현재 HP 백분율이 HP 최대치의 <b><color style='color:#f29e38'>50%</color></b> 이하인 경우, 치유 받을 때의 회복량이 <b><color style='color:#f29e38'>20.0%</color></b> 증가한다",
                 "Icon": "SkillIcon_1205_SkillTree1"
             },
             "Tree2": {
-                "Name": "Neverending Deaths",
-                "Desc": "If Blade hits a Weakness Broken enemy after using Forest of Swords, he will restore HP equal to <b><color style='color:#f29e38'>5.0%</color></b> of his Max HP plus <b><color style='color:#f29e38'>100.0</color></b>.",
+                "Name": "견디고 견딘 죽음",
+                "Desc": "[무간검수] 발동 후 약점 격파 상태인 적을 명중하면, 블레이드는 자신의 HP를 HP 최대치의 <b><color style='color:#f29e38'>5.0%</color></b>+<b><color style='color:#f29e38'>100.0</color></b>만큼 회복한다",
                 "Icon": "SkillIcon_1205_SkillTree2"
             },
             "Tree3": {
-                "Name": "Cyclone of Destruction",
-                "Desc": "DMG dealt by Talent's follow-up attack increases by <b><color style='color:#f29e38'>20.0%</color></b>.",
+                "Name": "괴겁의 폐망",
+                "Desc": "특성으로 발동된 추가 공격의 피해가 <b><color style='color:#f29e38'>20.0%</color></b> 증가한다",
                 "Icon": "SkillIcon_1205_SkillTree3"
             }
         }
@@ -584,48 +584,48 @@ var _avatarrank_ = {
     "120501": {
         "Pre": {
             "Rank": 1,
-            "Name": "Blade Cuts the Deepest in Hell",
-            "Desc": "Blade's Ultimate deals additionally increased DMG to a single enemy target, with the increased amount equal to <b><color style='color:#f29e38'>150.0%</color></b> of the tally of Blade's HP loss in the current battle.<br>The tally of Blade's HP loss in the current battle is capped at <b><color style='color:#f29e38'>90.0%</color></b> of his Max HP. The tally value will be reset and re-accumulated after his Ultimate has been used.",
+            "Name": "검록의 끝, 지옥변상",
+            "Desc": "필살기로 지정된 단일 적에게 가하는 피해가 이번 전투에서 누적 손실한 블레이드 HP의 <b><color style='color:#f29e38'>150.0%</color></b>만큼 추가로 증가한다.<br>이번 전투에서 누적 손실한 HP는 블레이드 HP 최대치의 <b><color style='color:#f29e38'>90.0%</color></b>를 넘지 않는다. 필살기 발동 후 리셋하고 다시 누적된다",
             "Icon": "SkillIcon_1205_Rank1"
         }
     },
     "120502": {
         "Pre": {
             "Rank": 2,
-            "Name": "Ten Thousand Sorrows From One Broken Dream",
-            "Desc": "When Blade is in the Hellscape state, his CRIT Rate increases by <b><color style='color:#f29e38'>15.0%</color></b>.",
+            "Name": "흩어진 옛 꿈, 갖가지 여한",
+            "Desc": "블레이드가 [지옥변] 상태일 때 치명타 확률이 <b><color style='color:#f29e38'>15.0%</color></b> 증가한다",
             "Icon": "SkillIcon_1205_Rank2"
         }
     },
     "120503": {
         "Pre": {
             "Rank": 3,
-            "Name": "Hardened Blade Bleeds Coldest Shade",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Name": "제련한 현철, 서늘한 빛",
+            "Desc": "필살기 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 특성 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>",
             "Icon": "SkillIcon_1205_Ultra"
         }
     },
     "120504": {
         "Pre": {
             "Rank": 4,
-            "Name": "Rejected by Death, Infected With Life",
-            "Desc": "When Blade's current HP drops to <b><color style='color:#f29e38'>50%</color></b> or lower of his Max HP, increases his Max HP by <b><color style='color:#f29e38'>20.0%</color></b>. Stacks up to <b><color style='color:#f29e38'>2.0</color></b> time(s).",
+            "Name": "황천의 기로, 육신의 회생",
+            "Desc": "현재 HP 백분율이 <b><color style='color:#f29e38'>50%</color></b>를 초과한 상태에서 <b><color style='color:#f29e38'>50%</color></b> 이하로 떨어지면 HP 최대치가 <b><color style='color:#f29e38'>20.0%</color></b> 증가한다. 해당 효과 최대 중첩수: <b><color style='color:#f29e38'>2.0</color></b>스택",
             "Icon": "SkillIcon_1205_Rank4"
         }
     },
     "120505": {
         "Pre": {
             "Rank": 5,
-            "Name": "Death By Ten Lords' Gaze",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Name": "시왕의 사형 선고, 마주한 업경",
+            "Desc": "전투 스킬 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 일반 공격 레벨+1, 최대 Lv.<b><color style='color:#f29e38'>10</color></b>",
             "Icon": "SkillIcon_1205_BP"
         }
     },
     "120506": {
         "Pre": {
             "Rank": 6,
-            "Name": "Reborn Into an Empty Husk",
-            "Desc": "The maximum number of Charge stacks is reduced to 4. The DMG of the follow-up attack triggered by Blade's Talent additionally increases by <b><color style='color:#f29e38'>50.0%</color></b> of his Max HP.",
+            "Name": "죽음의 끝, 돌아온 영혼",
+            "Desc": "충전 스택의 최대치가 4스택으로 감소한다. 특성으로 발동된 추가 공격으로 가하는 피해가 블레이드 HP 최대치의 <b><color style='color:#f29e38'>50.0%</color></b>만큼 추가로 증가한다",
             "Icon": "SkillIcon_1205_Rank6"
         }
     }
@@ -871,4 +871,12 @@ var _voice_ = {
             "Voice": "볼일 남았어?"
         }
     ]
+}
+
+var _notes_ = {
+    "1205": []
+}
+
+var _adiff_ = {
+    "1205": {}
 }

@@ -7,9 +7,9 @@ var _weapondesc_ = {
 var _weaponskill_ = {
     "20019": {
         "Live": {
-            "Name": "Family",
+            "Name": "가족",
             "Desc": [
-                "Upon entering battle, increases SPD of all allies by <color style='color:#f29e38;'>12.0</color> / <color style='color:#f29e38;'>14.0</color> / <color style='color:#f29e38;'>16.0</color> / <color style='color:#f29e38;'>18.0</color> / <color style='color:#f29e38;'>20.0</color>  points for <b>1.0</b> turn(s)."
+                "전투 진입 시, 모든 아군의 속도가  <color style='color:#f29e38;'>12.0</color> / <color style='color:#f29e38;'>14.0</color> / <color style='color:#f29e38;'>16.0</color> / <color style='color:#f29e38;'>18.0</color> / <color style='color:#f29e38;'>20.0</color> pt 증가한다. 지속 시간: <b>1.0</b>턴"
             ]
         }
     }

@@ -7,9 +7,9 @@ var _weapondesc_ = {
 var _weaponskill_ = {
     "20005": {
         "Live": {
-            "Name": "Concerted",
+            "Name": "협력",
             "Desc": [
-                "After entering battle, increases the ATK of all allies by <color style='color:#f29e38;'>8.0%</color> / <color style='color:#f29e38;'>9.0%</color> / <color style='color:#f29e38;'>10.0%</color> / <color style='color:#f29e38;'>11.0%</color> / <color style='color:#f29e38;'>12.0%</color> . Effects of the same type cannot stack."
+                "전투 진입 후 모든 아군의 공격력이  <color style='color:#f29e38;'>8.0%</color> / <color style='color:#f29e38;'>9.0%</color> / <color style='color:#f29e38;'>10.0%</color> / <color style='color:#f29e38;'>11.0%</color> / <color style='color:#f29e38;'>12.0%</color>  증가한다. 같은 유형의 스킬 효과는 중복 적용되지 않는다"
             ]
         }
     }

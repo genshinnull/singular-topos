@@ -7,9 +7,9 @@ var _weapondesc_ = {
 var _weaponskill_ = {
     "21007": {
         "Live": {
-            "Name": "Cure and Repair",
+            "Name": "치료와 수리",
             "Desc": [
-                "Increases the wearer's Outgoing Healing by <color style='color:#f29e38;'>10.0%</color> / <color style='color:#f29e38;'>12.5%</color> / <color style='color:#f29e38;'>15.0%</color> / <color style='color:#f29e38;'>17.5%</color> / <color style='color:#f29e38;'>20.0%</color> . When using Skill, regenerates <color style='color:#f29e38;'>2.0</color> / <color style='color:#f29e38;'>2.5</color> / <color style='color:#f29e38;'>3.0</color> / <color style='color:#f29e38;'>3.5</color> / <color style='color:#f29e38;'>4.0</color>  Energy for all allies."
+                "장착한 캐릭터의 치유량이  <color style='color:#f29e38;'>10.0%</color> / <color style='color:#f29e38;'>12.5%</color> / <color style='color:#f29e38;'>15.0%</color> / <color style='color:#f29e38;'>17.5%</color> / <color style='color:#f29e38;'>20.0%</color>  증가하고, 전투 스킬 발동 시 모든 아군의 에너지가  <color style='color:#f29e38;'>2.0</color> / <color style='color:#f29e38;'>2.5</color> / <color style='color:#f29e38;'>3.0</color> / <color style='color:#f29e38;'>3.5</color> / <color style='color:#f29e38;'>4.0</color> pt 회복된다"
             ]
         }
     }

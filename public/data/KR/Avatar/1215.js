@@ -356,18 +356,18 @@ var _avatarskilltree_ = {
                 "HPAddedRatio": 0.1
             },
             "Tree1": {
-                "Name": "Scrivener",
-                "Desc": "Allies triggering Burden's Skill Point recovery effect have their ATK increased by <b><color style='color:#f29e38'>10.0%</color></b> for <b><color style='color:#f29e38'>1.0</color></b> turn(s).",
+                "Name": "서기",
+                "Desc": "[부담]의 전투 스킬 포인트 회복 효과를 발동하는 단일 아군의 공격력이 <b><color style='color:#f29e38'>10.0%</color></b> 증가한다. 지속 시간: <b><color style='color:#f29e38'>1.0</color></b>턴",
                 "Icon": "SkillIcon_1215_SkillTree1"
             },
             "Tree2": {
-                "Name": "Netherworld",
-                "Desc": "If the trigger count for the Burden's Skill Point recovery effect is <b><color style='color:#f29e38'>1.0</color></b> or lower when an enemy with Burden is defeated, then additionally recovers <b><color style='color:#f29e38'>1.0</color></b> Skill Point(s).",
+                "Name": "명부",
+                "Desc": "[부담]을 보유한 적이 처치될 때, [부담] 효과로 모든 파티원의 전투 스킬 포인트 회복을 발동한 횟수가 <b><color style='color:#f29e38'>1.0</color></b>회 이하이면, 추가로 전투 스킬 포인트를 <b><color style='color:#f29e38'>1.0</color></b>pt 회복한다",
                 "Icon": "SkillIcon_1215_SkillTree2"
             },
             "Tree3": {
-                "Name": "Reanimated",
-                "Desc": "When Burden's Skill Point recovery effect is triggered, this character regenerates <b><color style='color:#f29e38'>2.0</color></b> Energy.",
+                "Name": "환생",
+                "Desc": "[부담]의 전투 스킬 포인트 회복 효과가 발동되면 자신의 에너지가 <b><color style='color:#f29e38'>2.0</color></b>pt 회복된다",
                 "Icon": "SkillIcon_1215_SkillTree3"
             }
         }
@@ -378,48 +378,48 @@ var _avatarrank_ = {
     "121501": {
         "Pre": {
             "Rank": 1,
-            "Name": "One Heart",
-            "Desc": "When an ally with Hanya's Ultimate's effect defeats an enemy, Hanya's action is Advanced Forward by <b><color style='color:#f29e38'>15.0%</color></b>. This effect can only be triggered <b><color style='color:#f29e38'>1.0</color></b> time(s) per turn.",
+            "Name": "일심(一心)",
+            "Desc": "필살기 효과를 보유한 아군이 적 처치 시, 한아의 행동 게이지가 <b><color style='color:#f29e38'>15.0%</color></b> 증가한다. 해당 효과는 턴마다 <b><color style='color:#f29e38'>1.0</color></b>회만 발동한다",
             "Icon": "SkillIcon_1215_Rank1"
         }
     },
     "121502": {
         "Pre": {
             "Rank": 2,
-            "Name": "Two Views",
-            "Desc": "After using the Skill, this character's SPD increases by <b><color style='color:#f29e38'>20.0%</color></b> for <b><color style='color:#f29e38'>1.0</color></b> turn(s).",
+            "Name": "이관(二觀)",
+            "Desc": "전투 스킬 발동 후 속도가 <b><color style='color:#f29e38'>20.0%</color></b> 증가한다. 지속 시간: <b><color style='color:#f29e38'>1.0</color></b>턴",
             "Icon": "SkillIcon_1215_Rank2"
         }
     },
     "121503": {
         "Pre": {
             "Rank": 3,
-            "Name": "Three Temptations",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Name": "삼진(三塵)",
+            "Desc": "전투 스킬 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 일반 공격 레벨+1, 최대 Lv.<b><color style='color:#f29e38'>10</color></b>",
             "Icon": "SkillIcon_1215_BP"
         }
     },
     "121504": {
         "Pre": {
             "Rank": 4,
-            "Name": "Four Truths",
-            "Desc": "The Ultimate's duration is additionally extended for <b><color style='color:#f29e38'>1.0</color></b> turn(s).",
+            "Name": "사제(四諦)",
+            "Desc": "필살기 지속 시간이 추가로 <b><color style='color:#f29e38'>1.0</color></b>턴 증가한다",
             "Icon": "SkillIcon_1215_Rank4"
         }
     },
     "121505": {
         "Pre": {
             "Rank": 5,
-            "Name": "Five Skandhas",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Name": "오음(五陰)",
+            "Desc": "필살기 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 특성 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>",
             "Icon": "SkillIcon_1215_Ultra"
         }
     },
     "121506": {
         "Pre": {
             "Rank": 6,
-            "Name": "Six Reverences",
-            "Desc": "Increase the DMG Boost effect of the Talent by an additional <b><color style='color:#f29e38'>10.0%</color></b>.",
+            "Name": "육정(六正)",
+            "Desc": "특성의 피해 증가 효과가 추가로 <b><color style='color:#f29e38'>10.0%</color></b> 증가한다",
             "Icon": "SkillIcon_1215_Rank6"
         }
     }
@@ -645,4 +645,12 @@ var _voice_ = {
             "Voice": "설마 인과의 전당으로 돌아가야 하는 건 아니겠지? 안돼! 난 언니 없이는… 안돼"
         }
     ]
+}
+
+var _notes_ = {
+    "1215": []
+}
+
+var _adiff_ = {
+    "1215": {}
 }

@@ -7,9 +7,9 @@ var _weapondesc_ = {
 var _weaponskill_ = {
     "21015": {
         "Live": {
-            "Name": "Glance Back",
+            "Name": "振り返って",
             "Desc": [
-                "When the wearer hits an enemy and if the hit enemy is not already Ensnared, then there is a <color style='color:#f29e38;'>60.0%</color> / <color style='color:#f29e38;'>70.0%</color> / <color style='color:#f29e38;'>80.0%</color> / <color style='color:#f29e38;'>90.0%</color> / <color style='color:#f29e38;'>100.0%</color>  base chance to Ensnare the hit enemy. Ensnared enemies' DEF decreases by <color style='color:#f29e38;'>12.0%</color> / <color style='color:#f29e38;'>13.0%</color> / <color style='color:#f29e38;'>14.0%</color> / <color style='color:#f29e38;'>15.0%</color> / <color style='color:#f29e38;'>16.0%</color>  for <b>1.0</b> turn(s)."
+                "装備キャラの攻撃が敵に命中する時、その敵が「陥落」状態でない場合、 <color style='color:#f29e38;'>60.0%</color> / <color style='color:#f29e38;'>70.0%</color> / <color style='color:#f29e38;'>80.0%</color> / <color style='color:#f29e38;'>90.0%</color> / <color style='color:#f29e38;'>100.0%</color> の基礎確率で敵を「陥落」状態にする。「陥落」状態の敵は防御力- <color style='color:#f29e38;'>12.0%</color> / <color style='color:#f29e38;'>13.0%</color> / <color style='color:#f29e38;'>14.0%</color> / <color style='color:#f29e38;'>15.0%</color> / <color style='color:#f29e38;'>16.0%</color> 、 <b>1.0</b> ターン継続。"
             ]
         }
     }

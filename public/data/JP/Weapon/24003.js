@@ -7,9 +7,9 @@ var _weapondesc_ = {
 var _weaponskill_ = {
     "24003": {
         "Live": {
-            "Name": "Chaos Elixir",
+            "Name": "混沌の霊薬",
             "Desc": [
-                "Increases the wearer's Break Effect by <color style='color:#f29e38;'>20.0%</color> / <color style='color:#f29e38;'>25.0%</color> / <color style='color:#f29e38;'>30.0%</color> / <color style='color:#f29e38;'>35.0%</color> / <color style='color:#f29e38;'>40.0%</color> . When the wearer uses their Ultimate, increases DoT dealt by the wearer by <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>30.0%</color> / <color style='color:#f29e38;'>36.0%</color> / <color style='color:#f29e38;'>42.0%</color> / <color style='color:#f29e38;'>48.0%</color> , lasting for <b>2.0</b> turn(s). When a target enemy suffering from DoT imposed by the wearer is defeated, regenerates <color style='color:#f29e38;'>4.0</color> / <color style='color:#f29e38;'>4.5</color> / <color style='color:#f29e38;'>5.0</color> / <color style='color:#f29e38;'>5.5</color> / <color style='color:#f29e38;'>6.0</color>  Energy for the wearer."
+                "装備キャラの撃破特効+ <color style='color:#f29e38;'>20.0%</color> / <color style='color:#f29e38;'>25.0%</color> / <color style='color:#f29e38;'>30.0%</color> / <color style='color:#f29e38;'>35.0%</color> / <color style='color:#f29e38;'>40.0%</color> 。装備キャラが必殺技を発動した時、装備キャラの持続与ダメージ+ <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>30.0%</color> / <color style='color:#f29e38;'>36.0%</color> / <color style='color:#f29e38;'>42.0%</color> / <color style='color:#f29e38;'>48.0%</color> 、 <b>2.0</b> ターン継続。装備キャラに持続ダメージ系デバフを付与された敵が倒された時、装備キャラのEPを <color style='color:#f29e38;'>4.0</color> / <color style='color:#f29e38;'>4.5</color> / <color style='color:#f29e38;'>5.0</color> / <color style='color:#f29e38;'>5.5</color> / <color style='color:#f29e38;'>6.0</color> 回復する。"
             ]
         }
     }

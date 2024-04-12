@@ -374,18 +374,18 @@ var _avatarskilltree_ = {
                 "DefenceAddedRatio": 0.125
             },
             "Tree1": {
-                "Name": "Hidden Dragon",
-                "Desc": "When current HP percentage is <b><color style='color:#f29e38'>50.0%</color></b> or lower, reduces the chance of being attacked by enemies.<br><br>Hidden Stat: 0.5",
+                "Name": "潜龍",
+                "Desc": "残りHPが <b><color style='color:#f29e38'>50.0%</color></b> 以下の場合、敵に攻撃される確率ダウン。",
                 "Icon": "SkillIcon_1002_SkillTree1"
             },
             "Tree2": {
-                "Name": "Faster Than Light",
-                "Desc": "After launching an attack, there is a <b><color style='color:#f29e38'>50.0%</color></b> fixed chance to increase own SPD by <b><color style='color:#f29e38'>20.0%</color></b> for <b><color style='color:#f29e38'>2.0</color></b> turn(s).",
+                "Name": "絶影",
+                "Desc": "攻撃を行った後、 <b><color style='color:#f29e38'>50.0%</color></b> の固定確率で自身の速度+ <b><color style='color:#f29e38'>20.0%</color></b> 、 <b><color style='color:#f29e38'>2.0</color></b> ターン継続。",
                 "Icon": "SkillIcon_1002_SkillTree2"
             },
             "Tree3": {
-                "Name": "High Gale",
-                "Desc": "Basic ATK deals <b><color style='color:#f29e38'>40.0%</color></b> more DMG to Slowed enemies.",
+                "Name": "剛風",
+                "Desc": "減速状態の敵に対する通常攻撃の与ダメージ+ <b><color style='color:#f29e38'>40.0%</color></b> 。",
                 "Icon": "SkillIcon_1002_SkillTree3"
             }
         }
@@ -396,48 +396,48 @@ var _avatarrank_ = {
     "100201": {
         "Pre": {
             "Rank": 1,
-            "Name": "The Higher You Fly, the Harder You Fall",
-            "Desc": "When the target enemy's current HP percentage is greater than or equal to <b><color style='color:#f29e38'>50.0%</color></b>, CRIT Rate increases by <b><color style='color:#f29e38'>12.0%</color></b>.",
+            "Name": "極天窮尽するも<br>昂り保てず",
+            "Desc": "攻撃が命中した敵の残りHPが <b><color style='color:#f29e38'>50.0%</color></b> 以上の場合、会心率+ <b><color style='color:#f29e38'>12.0%</color></b> 。",
             "Icon": "SkillIcon_1002_Rank1"
         }
     },
     "100202": {
         "Pre": {
             "Rank": 2,
-            "Name": "Quell the Venom Octet, Quench the Vice O'Flame",
-            "Desc": "Reduces Talent cooldown by 1 turn.",
+            "Name": "八毒圧倒<br>炎煙滅却",
+            "Desc": "天賦のクールタイム-1ターン。",
             "Icon": "SkillIcon_1002_Rank2"
         }
     },
     "100203": {
         "Pre": {
             "Rank": 3,
-            "Name": "Seen and Unseen",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Name": "幽明の変化<br>遊龍の如く自在にあり",
+            "Desc": "戦闘スキルのLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。通常攻撃のLv.+1、最大Lv. <b><color style='color:#f29e38'>10</color></b> まで。",
             "Icon": "SkillIcon_1002_BP"
         }
     },
     "100204": {
         "Pre": {
             "Rank": 4,
-            "Name": "Roaring Dragon and Soaring Sun",
-            "Desc": "When Dan Heng uses his Ultimate to defeat an enemy, he will immediately take action again.",
+            "Name": "奮迅三昧<br>日輪が如く",
+            "Desc": "必殺技で敵を倒した時、丹恒が即座に行動する。",
             "Icon": "SkillIcon_1002_Rank4"
         }
     },
     "100205": {
         "Pre": {
             "Rank": 5,
-            "Name": "A Drop of Rain Feeds a Torrent",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Name": "天水分かつ一槍<br>六虚の洪流振り起こす",
+            "Desc": "必殺技のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。天賦のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。",
             "Icon": "SkillIcon_1002_Ultra"
         }
     },
     "100206": {
         "Pre": {
             "Rank": 6,
-            "Name": "The Troubled Soul Lies in Wait",
-            "Desc": "The Slow state triggered by Skill reduces the enemy's SPD by an extra <b><color style='color:#f29e38'>8.0%</color></b>.",
+            "Name": "今生縄縛<br>解く時急く勿れ",
+            "Desc": "戦闘スキルによって減速状態を付与された敵は、さらに速度- <b><color style='color:#f29e38'>8.0%</color></b> 。",
             "Icon": "SkillIcon_1002_Rank6"
         }
     }
@@ -651,4 +651,12 @@ var _voice_ = {
             "Voice": "今日の諸事も、アーカイブに記録する予定だ。"
         }
     ]
+}
+
+var _notes_ = {
+    "1002": []
+}
+
+var _adiff_ = {
+    "1002": {}
 }

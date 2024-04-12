@@ -7,9 +7,9 @@ var _weapondesc_ = {
 var _weaponskill_ = {
     "21034": {
         "Live": {
-            "Name": "A Storm Is Coming",
+            "Name": "風雨、間もなく至る",
             "Desc": [
-                "After entering battle, increases the wearer's DMG based on their Max Energy. DMG increases by <color style='color:#f29e38;'>0.2%</color> / <color style='color:#f29e38;'>0.25%</color> / <color style='color:#f29e38;'>0.3%</color> / <color style='color:#f29e38;'>0.35%</color> / <color style='color:#f29e38;'>0.4%</color>  per point of Energy, up to <b>160.0</b> Energy."
+                "戦闘に入った後、装備キャラの最大EPに応じて、装備キャラの与ダメージをアップする。1EPにつき+ <color style='color:#f29e38;'>0.2%</color> / <color style='color:#f29e38;'>0.25%</color> / <color style='color:#f29e38;'>0.3%</color> / <color style='color:#f29e38;'>0.35%</color> / <color style='color:#f29e38;'>0.4%</color> 、最大で <b>160.0</b> までカウントされる。"
             ]
         }
     }

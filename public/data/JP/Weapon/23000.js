@@ -7,9 +7,9 @@ var _weapondesc_ = {
 var _weaponskill_ = {
     "23000": {
         "Live": {
-            "Name": "Meteor Swarm",
+            "Name": "流星群",
             "Desc": [
-                "For every enemy on the field, increases the wearer's ATK by <color style='color:#f29e38;'>9.0%</color> / <color style='color:#f29e38;'>10.5%</color> / <color style='color:#f29e38;'>12.0%</color> / <color style='color:#f29e38;'>13.5%</color> / <color style='color:#f29e38;'>15.0%</color> , up to 5 stacks. When an enemy is inflicted with Weakness Break, the DMG dealt by the wearer increases by <color style='color:#f29e38;'>30.0%</color> / <color style='color:#f29e38;'>35.0%</color> / <color style='color:#f29e38;'>40.0%</color> / <color style='color:#f29e38;'>45.0%</color> / <color style='color:#f29e38;'>50.0%</color>  for 1 turn."
+                "フィールド上にいる敵1体につき、装備キャラの攻撃力+ <color style='color:#f29e38;'>9.0%</color> / <color style='color:#f29e38;'>10.5%</color> / <color style='color:#f29e38;'>12.0%</color> / <color style='color:#f29e38;'>13.5%</color> / <color style='color:#f29e38;'>15.0%</color> 、この効果は最大で5層累積できる。敵が弱点撃破された時、装備キャラの与ダメージ+ <color style='color:#f29e38;'>30.0%</color> / <color style='color:#f29e38;'>35.0%</color> / <color style='color:#f29e38;'>40.0%</color> / <color style='color:#f29e38;'>45.0%</color> / <color style='color:#f29e38;'>50.0%</color> 、1ターン継続。"
             ]
         }
     }

@@ -7,9 +7,9 @@ var _weapondesc_ = {
 var _weaponskill_ = {
     "20010": {
         "Live": {
-            "Name": "Revitalization",
+            "Name": "復興",
             "Desc": [
-                "When the wearer unleashes their Ultimate, they restore HP by <color style='color:#f29e38;'>18.0%</color> / <color style='color:#f29e38;'>21.0%</color> / <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>27.0%</color> / <color style='color:#f29e38;'>30.0%</color>  of their Max HP."
+                "装備キャラが必殺技を発動した時、HPを最大HP <color style='color:#f29e38;'>18.0%</color> / <color style='color:#f29e38;'>21.0%</color> / <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>27.0%</color> / <color style='color:#f29e38;'>30.0%</color> 分回復する。"
             ]
         }
     }

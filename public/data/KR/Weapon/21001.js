@@ -7,9 +7,9 @@ var _weapondesc_ = {
 var _weaponskill_ = {
     "21001": {
         "Live": {
-            "Name": "Toiler",
+            "Name": "고된 자",
             "Desc": [
-                "For every debuff the target enemy has, the DMG dealt by the wearer increases by <color style='color:#f29e38;'>12.0%</color> / <color style='color:#f29e38;'>15.0%</color> / <color style='color:#f29e38;'>18.0%</color> / <color style='color:#f29e38;'>21.0%</color> / <color style='color:#f29e38;'>24.0%</color> , stacking up to <b>3.0</b> time(s). This effect also applies to DoT."
+                "적이 디버프 효과 1개를 보유할 때마다 장착한 캐릭터가 대상에게 가하는 피해가  <color style='color:#f29e38;'>12.0%</color> / <color style='color:#f29e38;'>15.0%</color> / <color style='color:#f29e38;'>18.0%</color> / <color style='color:#f29e38;'>21.0%</color> / <color style='color:#f29e38;'>24.0%</color>  증가한다. 최대 중첩수: <b>3.0</b>스택. 해당 효과는 지속 피해에도 적용된다"
             ]
         }
     }

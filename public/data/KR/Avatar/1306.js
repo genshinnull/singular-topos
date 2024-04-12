@@ -866,18 +866,18 @@ var _avatarskilltree_ = {
                 "StatusResistanceBase": 0.1
             },
             "Tree1": {
-                "Name": "Almanac",
-                "Desc": "When using Basic ATK, additionally regenerates <b><color style='color:#f29e38'>10.0</color></b> Energy.",
+                "Name": "세시기",
+                "Desc": "일반 공격 발동 시 추가로 에너지를 <b><color style='color:#f29e38'>10.0</color></b>pt 회복한다",
                 "Icon": "SkillIcon_1306_SkillTree1"
             },
             "Tree2": {
-                "Name": "Artificial Flower",
-                "Desc": "The CRIT DMG Boost effect provided by the Skill will be extended until the start of the target's next turn.",
+                "Name": "인조화",
+                "Desc": "전투 스킬이 제공하는 치명타 피해 증가 효과가 목표의 다음 턴 시작까지 연장된다",
                 "Icon": "SkillIcon_1306_SkillTree2"
             },
             "Tree3": {
-                "Name": "Nocturne",
-                "Desc": "Increases all allies' ATK by <b><color style='color:#f29e38'>15.0%</color></b>. When there are 1/2/3 Quantum-Type allies in the team, increases Quantum-Type allies' ATK by <b><color style='color:#f29e38'>5.0%</color></b>/<b><color style='color:#f29e38'>15.0%</color></b>/<b><color style='color:#f29e38'>30.0%</color></b>.",
+                "Name": "야상곡",
+                "Desc": "모든 아군의 공격력이 <b><color style='color:#f29e38'>15.0%</color></b> 증가한다. 아군 파티 중 양자 속성 캐릭터가 1명/2명/3명 존재 시 아군 양자 속성 캐릭터의 공격력이 추가로 <b><color style='color:#f29e38'>5.0%</color></b>/<b><color style='color:#f29e38'>15.0%</color></b>/<b><color style='color:#f29e38'>30.0%</color></b> 증가한다",
                 "Icon": "SkillIcon_1306_SkillTree3"
             }
         }
@@ -894,8 +894,8 @@ var _avatarrank_ = {
         },
         "Live": {
             "Rank": 1,
-            "Name": "Suspension of Disbelief",
-            "Desc": "The Cipher effect granted by the Ultimate lasts for 1 extra turn. All allies with Cipher have their ATK increased by <b><color style='color:#f29e38'>40.0%</color></b>.",
+            "Name": "불신의 정지",
+            "Desc": "필살기가 부여하는 [기이한 수수께끼]의 지속 시간이 추가로 1턴 증가하며, [기이한 수수께끼]를 보유한 아군의 공격력이 <b><color style='color:#f29e38'>40.0%</color></b> 증가한다",
             "Icon": "SkillIcon_1306_Rank1"
         }
     },
@@ -908,8 +908,8 @@ var _avatarrank_ = {
         },
         "Live": {
             "Rank": 2,
-            "Name": "Purely Fictitious",
-            "Desc": "Every stack of the Talent's effect allows allies to additionally ignore <b><color style='color:#f29e38'>8.0%</color></b> of the target's DEF when dealing DMG.",
+            "Name": "실없는 허구",
+            "Desc": "특성의 각 스택 효과는 추가로 아군이 피해를 가할 시 목표의 방어력을 <b><color style='color:#f29e38'>8.0%</color></b> 무시하게 한다",
             "Icon": "SkillIcon_1306_Rank2"
         }
     },
@@ -922,8 +922,8 @@ var _avatarrank_ = {
         },
         "Live": {
             "Rank": 3,
-            "Name": "Pipedream",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Name": "몽환의 포영",
+            "Desc": "전투 스킬 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 일반 공격 레벨+1, 최대 Lv.<b><color style='color:#f29e38'>10</color></b>",
             "Icon": "SkillIcon_1306_BP"
         }
     },
@@ -936,8 +936,8 @@ var _avatarrank_ = {
         },
         "Live": {
             "Rank": 4,
-            "Name": "Life Is a Gamble",
-            "Desc": "The Ultimate recovers 1 more Skill Point. The Talent additionally increases the Max Skill Points by 1.",
+            "Name": "유희적 인간",
+            "Desc": "필살기가 전투 스킬 포인트를 추가로 1pt 회복시키고, 특성의 전투 스킬 포인트 최대치 증가 효과가 추가로 1pt 증가한다",
             "Icon": "SkillIcon_1306_Rank4"
         }
     },
@@ -950,8 +950,8 @@ var _avatarrank_ = {
         },
         "Live": {
             "Rank": 5,
-            "Name": "Parallax Truth",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Name": "양면의 진실",
+            "Desc": "필살기 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 특성 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>",
             "Icon": "SkillIcon_1306_Ultra"
         }
     },
@@ -964,8 +964,8 @@ var _avatarrank_ = {
         },
         "Live": {
             "Rank": 6,
-            "Name": "Narrative Polysemy",
-            "Desc": "The CRIT DMG Boost effect provided by the Skill additionally increases by an amount equal to <b><color style='color:#f29e38'>30.0%</color></b> of Sparkle's CRIT DMG. When Sparkle uses Skill, her Skill's CRIT DMG Boost effect will apply to all allies with Cipher. When Sparkle uses her Ultimate, any single ally who benefits from her Skill's CRIT DMG Boost will spread that effect to allies with Cipher.",
+            "Name": "다중 해답",
+            "Desc": "전투 스킬의 치명타 피해 증가 효과가 스파클 치명타 피해의 <b><color style='color:#f29e38'>30.0%</color></b>만큼 추가로 증가한다. 스파클이 전투 스킬을 발동하면, 전투 스킬의 치명타 피해 증가 효과는 [기이한 수수께끼]를 보유한 모든 동료에게 적용된다. 스파클이 필살기 발동 시 단일 아군 중 전투 스킬의 치명타 피해 증가 효과를 보유한 목표가 있으면, 해당 효과는 [기이한 수수께끼]를 보유한 동료에게까지 확산된다",
             "Icon": "SkillIcon_1306_Rank6"
         }
     }
@@ -1183,4 +1183,12 @@ var _voice_ = {
             "Voice": "내가 필요한 곳이 있나?"
         }
     ]
+}
+
+var _notes_ = {
+    "1306": []
+}
+
+var _adiff_ = {
+    "1306": {}
 }

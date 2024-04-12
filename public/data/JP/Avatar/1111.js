@@ -490,18 +490,18 @@ var _avatarskilltree_ = {
                 "DefenceAddedRatio": 0.125
             },
             "Tree1": {
-                "Name": "Kinetic Overload",
-                "Desc": "When the Skill is used, immediately dispels <b><color style='color:#f29e38'>1.0</color></b> buff from the enemy target.",
+                "Name": "オーバーロード",
+                "Desc": "戦闘スキルを発動した時、敵のバフを <b><color style='color:#f29e38'>1.0</color></b> つ解除する。",
                 "Icon": "SkillIcon_1111_SkillTree1"
             },
             "Tree2": {
-                "Name": "Cycle Braking",
-                "Desc": "For every stack of Fighting Will obtained, additionally regenerates <b><color style='color:#f29e38'>3.0</color></b> Energy.",
+                "Name": "循環制動",
+                "Desc": "「闘志」を1層獲得するたび、さらにEPを <b><color style='color:#f29e38'>3.0</color></b> 回復する。",
                 "Icon": "SkillIcon_1111_SkillTree2"
             },
             "Tree3": {
-                "Name": "Crush Fighting Will",
-                "Desc": "When using Enhanced Basic ATK, every hit Direct Punch deals has a <b><color style='color:#f29e38'>50.0%</color></b> fixed chance for Luka to use 1 additional hit. This effect does not apply to additional hits generated in this way.",
+                "Name": "闘志粉砕",
+                "Desc": "強化通常攻撃を行った時、1段の「裂地拳」ごとに、 <b><color style='color:#f29e38'>50.0%</color></b> の固定確率でルカが「裂地拳」をさらに1段行う。追加能力「闘志粉砕」によって行われた「裂地拳」では、この効果は発動しない。",
                 "Icon": "SkillIcon_1111_SkillTree3"
             }
         }
@@ -512,48 +512,48 @@ var _avatarrank_ = {
     "111101": {
         "Pre": {
             "Rank": 1,
-            "Name": "Fighting Endlessly",
-            "Desc": "When Luka takes action, if the target enemy is Bleeding, increases DMG dealt by Luka by <b><color style='color:#f29e38'>15.0%</color></b> for <b><color style='color:#f29e38'>2.0</color></b> turn(s).",
+            "Name": "止まぬ争い",
+            "Desc": "ルカが行動する時、指定した敵が裂創状態の場合、ルカの与ダメージ+ <b><color style='color:#f29e38'>15.0%</color></b> 、 <b><color style='color:#f29e38'>2.0</color></b> ターン継続。",
             "Icon": "SkillIcon_1111_Rank1"
         }
     },
     "111102": {
         "Pre": {
             "Rank": 2,
-            "Name": "The Enemy is Weak, I am Strong",
-            "Desc": "If the Skill hits an enemy target with Physical Weakness, gain <b><color style='color:#f29e38'>1.0</color></b> stack(s) of Fighting Will.",
+            "Name": "オレが強い",
+            "Desc": "物理の弱点がある敵に戦闘スキルが命中した場合、「闘志」を <b><color style='color:#f29e38'>1.0</color></b> 層獲得する。",
             "Icon": "SkillIcon_1111_Rank2"
         }
     },
     "111103": {
         "Pre": {
             "Rank": 3,
-            "Name": "Born for the Ring",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Name": "リングに立つため生まれた男",
+            "Desc": "戦闘スキルのLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。天賦のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。",
             "Icon": "SkillIcon_1111_BP"
         }
     },
     "111104": {
         "Pre": {
             "Rank": 4,
-            "Name": "Never Turning Back",
-            "Desc": "For every stack of Fighting Will obtained, increases ATK by <b><color style='color:#f29e38'>5.0%</color></b>, stacking up to <b><color style='color:#f29e38'>4.0</color></b> time(s).",
+            "Name": "不撓不屈",
+            "Desc": "「闘志」を1層獲得するごとに、攻撃力+ <b><color style='color:#f29e38'>5.0%</color></b> 。この効果は最大で <b><color style='color:#f29e38'>4.0</color></b> 層累積できる。",
             "Icon": "SkillIcon_1111_Rank4"
         }
     },
     "111105": {
         "Pre": {
             "Rank": 5,
-            "Name": "The Spirit of Wildfire",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Name": "地炎魂",
+            "Desc": "必殺技のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。通常攻撃のLv.+1、最大Lv. <b><color style='color:#f29e38'>10</color></b> まで。",
             "Icon": "SkillIcon_1111_Ultra"
         }
     },
     "111106": {
         "Pre": {
             "Rank": 6,
-            "Name": "A Champion's Applause",
-            "Desc": "After the Enhanced Basic ATK's \"Rising Uppercut\" hits a Bleeding enemy target, the Bleed status will immediately deal DMG 1 time equal to <b><color style='color:#f29e38'>8.0%</color></b> of the original DMG for every hit of Direct Punch already unleashed during the current Enhanced Basic ATK.",
+            "Name": "チャンピオンに相応しい喝采",
+            "Desc": "強化通常攻撃の「砕天拳」が裂創状態の敵に命中した後、その回の攻撃で「裂地拳」を1段行ったごとに、敵に付与された裂創状態が、さらに本来のダメージ <b><color style='color:#f29e38'>8.0%</color></b> 分のダメージを1回発生する。",
             "Icon": "SkillIcon_1111_Rank6"
         }
     }
@@ -779,4 +779,12 @@ var _voice_ = {
             "Voice": "どっかで寝転んで、リラックスしてぇなー。"
         }
     ]
+}
+
+var _notes_ = {
+    "1111": []
+}
+
+var _adiff_ = {
+    "1111": {}
 }
