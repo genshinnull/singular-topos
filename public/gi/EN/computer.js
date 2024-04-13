@@ -17827,7 +17827,7 @@ var _Monsters = {
         "Title": [
             "Fourth of the Fatui Harbingers"
         ],
-        "Desc": "The Knave's attacks will inflict Bond of Life upon hitting a character. The Bond of Life will comsume incoming heal and cause the character to lose HP over time. When attacking characters with Bond of Life, will deal 250% of the original DMG.",
+        "Desc": "<color style='color:#cc0000'>The Knave's attacks will inflict Bond of Life upon hitting a character. The Bond of Life will comsume incoming heal and cause the character to lose HP over time. When attacking characters with Bond of Life, will deal 250% of the original DMG.</color>\n",
         "Color": "Fire",
         "HP": 24,
         "HPCurve": 2,
@@ -17852,7 +17852,7 @@ var _Monsters = {
         "Title": [
             ""
         ],
-        "Desc": "The Knave's attacks will inflict Bond of Life upon hitting a character. The Bond of Life will comsume incoming heal and cause the character to lose HP over time. When attacking characters with Bond of Life, will deal 250% of the original DMG.",
+        "Desc": "<color style='color:#cc0000'>The Knave's attacks will inflict Bond of Life upon hitting a character. The Bond of Life will comsume incoming heal and cause the character to lose HP over time. When attacking characters with Bond of Life, will deal 250% of the original DMG.</color>\n",
         "Color": "Fire",
         "HP": 13.5,
         "HPCurve": 2,

@@ -580,6 +580,11 @@ schedule {
     display: none;
     color: red;
 }
+#back_2 closeicon {
+    position: absolute;
+    right: 10px;
+    font-size: 24px;
+}
 #back_1 {
     margin-top: -6px;
     padding-top: 6px;

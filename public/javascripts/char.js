@@ -1165,9 +1165,14 @@ $(function () {
                     },
                 },
                 {
-                    section: {
-                        p: txt.Back[lang]
-                    },
+                    section: [
+                        {
+                            p: txt.Back[lang]
+                        },
+                        {
+                            closeicon: '✕'
+                        }
+                    ],
                     event: {
                         click: returnMain
                     },
@@ -2389,9 +2394,14 @@ $(function () {
                     },
                 },
                 {
-                    section: {
-                        p: txt.Back[lang]
-                    },
+                    section: [
+                        {
+                            p: txt.Back[lang]
+                        },
+                        {
+                            closeicon: '✕'
+                        }
+                    ],
                     event: {
                         click: returnMain
                     },

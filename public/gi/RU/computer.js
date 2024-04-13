@@ -1520,11 +1520,11 @@ var _Monsters = {
         "_id": 101,
         "KingdomID": 0,
         "ClassID": 100010,
-        "Name": "Dendro Slime",
+        "Name": "Дендро слайм",
         "Title": [
-            "Rolling Elemental"
+            "Круглый элементаль"
         ],
-        "Desc": "A slime that has undergone ecological changes due to abundant Dendro in its environment.\nIt has also taken on the weaknesses of the Dendro element, and will burn intensely the moment it meets a bright flame.",
+        "Desc": "Из-за избытка Дендро элемента в окружающей среде в этом слайме произошли непоправимые изменения.\\nЕму также свойственны недостатки Дендро элемента, и при встрече с Пиро элементом он загорается ярким пламенем.",
         "Color": "Grass",
         "HP": 0.8,
         "HPCurve": 1,
@@ -1568,11 +1568,11 @@ var _Monsters = {
         "_id": 102,
         "KingdomID": 0,
         "ClassID": 100011,
-        "Name": "Large Dendro Slime",
+        "Name": "Большой Дендро слайм",
         "Title": [
-            "Rolling Elemental"
+            "Круглый элементаль"
         ],
-        "Desc": "A slime that has undergone ecological changes due to abundant Dendro in its environment.\nThere are some who see it as something similar to the Whopperflowers, hiding its true form to trick and hunt its prey, and some regard it as a slime that has been parasitized by some special plant. From this point of view, might some cultures also see these slimes as having some special medicinal value?",
+        "Desc": "Из-за избытка Дендро элемента в окружающей среде в этом слайме произошли непоправимые изменения.\\nНекоторые сравнивают данный вид слаймов с попрыгуньями из-за схожего поведения. Они скрывают настоящую сущность и обманывают своих жертв. Есть мнение, что этот вид слаймов паразитирует на определённых растениях. Вероятно, что с этой точки зрения в слаймах возможно обнаружить некую медицинскую ценность...",
         "Color": "Grass",
         "HP": 2.0,
         "HPCurve": 1,
@@ -1616,11 +1616,11 @@ var _Monsters = {
         "_id": 103,
         "KingdomID": 0,
         "ClassID": 100010,
-        "Name": "Anemo Slime",
+        "Name": "Анемо слайм",
         "Title": [
-            "Rolling Elemental"
+            "Круглый элементаль"
         ],
-        "Desc": "A small monster created by the coalescing of Anemo dispersed throughout nature.\nIt is able to float in the air to a certain degree due to the power of Anemo.",
+        "Desc": "Небольшой монстр, созданный из скопления Анемо элемента, который рассеян по всему миру.\\nАнемо силы позволяют ему недолго парить в воздухе.",
         "Color": "Wind",
         "HP": 0.8,
         "HPCurve": 1,
@@ -1659,11 +1659,11 @@ var _Monsters = {
         "_id": 104,
         "KingdomID": 0,
         "ClassID": 100011,
-        "Name": "Large Anemo Slime",
+        "Name": "Большой Анемо слайм",
         "Title": [
-            "Rolling Elemental"
+            "Круглый элементаль"
         ],
-        "Desc": "A monster created by the coalescing of Anemo dispersed throughout nature.\nOwing to being comprised of a greater concentration of Anemo, their flotation abilities are stronger than that of Anemo Slimes. The hilichurls living out in the wilds have made use of this special characteristic, creating special vehicles that use Large Anemo Slimes as a form of locomotion to transport goods from unknown sources.",
+        "Desc": "Монстр, созданный из скопления Анемо элемента, который рассеян по всему миру.\\nКонцентрация Анемо элемента в таких особях гораздо выше, чем в малых слаймах, что позволяет им летать выше и дольше. Хиличурлы, обитающие в дикой природе, используют летательные свойства этих созданий для сооружения специальных транспортных средств. С помощью подобных дирижаблей хиличурлы перевозят грузы неизвестного происхождения.",
         "Color": "Wind",
         "HP": 2.0,
         "HPCurve": 1,
@@ -1702,11 +1702,11 @@ var _Monsters = {
         "_id": 105,
         "KingdomID": 0,
         "ClassID": 100010,
-        "Name": "Electro Slime",
+        "Name": "Электро слайм",
         "Title": [
-            "Rolling Elemental"
+            "Круглый элементаль"
         ],
-        "Desc": "A small monster created by the coalescing of Electro dispersed throughout nature.\nAccording to analyses, the jumping of Electro Slimes reflects the electric potential difference in the ground. In areas brimming over with Electro, their unusual movements can be observed and used to avoid danger.",
+        "Desc": "Монстр, созданный из скопления Электро элемента, который рассеян по всему миру.\\nАналитики сходятся во мнении, что эти существа реагируют на электрическое напряжение, присутствующее в земле. Если напряжение слишком высокое, слаймы взлетают в воздух. Осторожный искатель приключений сможет избежать опасных мест с высокой концентрацией Электро элемента, если будет внимательно наблюдать за поведением Электро слаймов.",
         "Color": "Elec",
         "HP": 0.8,
         "HPCurve": 1,
@@ -1750,11 +1750,11 @@ var _Monsters = {
         "_id": 106,
         "KingdomID": 0,
         "ClassID": 100011,
-        "Name": "Large Electro Slime",
+        "Name": "Большой Электро слайм",
         "Title": [
-            "Rolling Elemental"
+            "Круглый элементаль"
         ],
-        "Desc": "A monster created by the coalescing of Electro dispersed throughout nature.\nDue to the abundant Electro within its form, it will deliver an electric shock to its surroundings from time to time. At present, some have attempted to harness this energy to aid in production activities. Perhaps some new science will be born from this...?",
+        "Desc": "Монстр, созданный из скопления Электро элемента, который рассеян по всему миру.\\nТела этих существ наполнены элементом Электро. Слаймы периодически выпускают его в форме электрических разрядов. Многие пытаются направить уникальные свойства этих созданий в продуктивное русло. Может быть, нас скоро ждёт новый научный прорыв...",
         "Color": "Elec",
         "HP": 2.0,
         "HPCurve": 1,
@@ -1798,11 +1798,11 @@ var _Monsters = {
         "_id": 107,
         "KingdomID": 0,
         "ClassID": 100011,
-        "Name": "Mutated Electro Slime",
+        "Name": "Электро слайм-мутант",
         "Title": [
-            "Rolling Elemental"
+            "Круглый элементаль"
         ],
-        "Desc": "A monster created by the coalescing of Electro dispersed throughout nature.\nElectro Slimes can undergo mutations to become bright yellow. Due to the abundant Electro within its form, it will deliver an electric shock to its surroundings from time to time, and it can even cause nearby Electro Slimes to release electric arcs. This arc lightning will not bounce between purple Electro Slimes, which shows that Electro Slimes have two different polarities.\nOne wonders if some great new science could emerge from the study of such phenomena...",
+        "Desc": "Монстр, созданный из скопления Электро элемента, который рассеян по всему миру.\\nПодверженные мутации Электро слаймы становятся ярко-жёлтыми. Из-за избытка Электро элемента, слайм время от времени запускает электрический заряд и даже может создавать электрические дуги с ближайшими слаймами. Данная дуга на фиолетовых слаймов не перебрасывается, из чего следует, что у Электро слаймов есть две различные полярности.\\nИнтересно, к каким научным открытиям может привести дальнейшее изучение данного феномена?",
         "Color": "Elec",
         "HP": 2.0,
         "HPCurve": 1,
@@ -1846,11 +1846,11 @@ var _Monsters = {
         "_id": 108,
         "KingdomID": 0,
         "ClassID": 100010,
-        "Name": "Cryo Slime",
+        "Name": "Крио слайм",
         "Title": [
-            "Rolling Elemental"
+            "Круглый элементаль"
         ],
-        "Desc": "A small monster created through the coagulation of Cryo in the natural environment.\nCompetitors once spread malicious rumors that the Dawn Winery used Cryo Slimes to control the temperature of their wine cellar and preserve the quality of their alcohol.",
+        "Desc": "Небольшой монстр, созданный из скопления Крио элемента, который рассеян по всему миру.\\nЗлые языки поговаривали, что на винокурне «Рассвет» используют Крио слаймов, чтобы поддерживать нужную температуру в погребах и сохранять качество своей продукции.",
         "Color": "Ice",
         "HP": 0.8,
         "HPCurve": 1,
@@ -1894,11 +1894,11 @@ var _Monsters = {
         "_id": 109,
         "KingdomID": 0,
         "ClassID": 100011,
-        "Name": "Large Cryo Slime",
+        "Name": "Большой Крио слайм",
         "Title": [
-            "Rolling Elemental"
+            "Круглый элементаль"
         ],
-        "Desc": "A monster created through the coagulation of Cryo in the natural environment.\nThese slimes can use the abundant Cryo energies within themselves to freeze the moisture in the atmosphere and form a protective shell around themselves. They can also utilize a similar principle to freeze the water around them. On some level, this can be considered to be the freest species of slime, as it can cross oceans and seas with ease.",
+        "Desc": "Небольшой монстр, созданный из скопления Крио элемента, который рассеян по всему миру.\\nЭти слаймы используют энергию Крио элемента, чтобы заморозить влагу в атмосфере и создать защитную оболочку. Подобным образом они замораживают воду в водоёмах. В некотором смысле, это самый свободный вид слаймов, так как они способны пересекать моря и океаны.",
         "Color": "Ice",
         "HP": 2.0,
         "HPCurve": 1,
@@ -1942,11 +1942,11 @@ var _Monsters = {
         "_id": 110,
         "KingdomID": 0,
         "ClassID": 100010,
-        "Name": "Hydro Slime",
+        "Name": "Гидро слайм",
         "Title": [
-            "Rolling Elemental"
+            "Круглый элементаль"
         ],
-        "Desc": "A small monster created by the sedimentation of Hydro dispersed throughout nature.\nLegend has it that some people would use Hydro Slimes as an emergency water source, packing them in preparation for travels through dry regions or deep domains. But due to the high concentration of Hydro within these slimes, direct ingestion is, in fact, harmful to the human body.",
+        "Desc": "Небольшой монстр, созданный из скопления Гидро элемента, который рассеян по всему миру.\\nЕсли верить легендам, раньше Гидро слаймов использовали в качестве экстренного источника воды при долгих путешествиях по засушливым местам или глубоким подземельям. Однако из-за высокого содержания Гидро элемента в этих слаймах, прямое применение этих созданий в пищу приведёт к плачевным последствиям.",
         "Color": "Water",
         "HP": 0.8,
         "HPCurve": 1,
@@ -1990,11 +1990,11 @@ var _Monsters = {
         "_id": 111,
         "KingdomID": 0,
         "ClassID": 100011,
-        "Name": "Large Hydro Slime",
+        "Name": "Большой Гидро слайм",
         "Title": [
-            "Rolling Elemental"
+            "Круглый элементаль"
         ],
-        "Desc": "A monster created by the sedimentation of Hydro dispersed throughout nature.\nA larger and more powerful Hydro Slime that can create bubbles to entrap its enemies. It is said that they can grow to truly staggering sizes if given an energy-rich environment. Eyewitnesses have supposedly seen Hydro Slimes as large as a small mound in Wolvendom.",
+        "Desc": "Монстр, созданный из скопления Гидро элемента, который рассеян по всему миру.\\nБолее крупный и сильный Гидро слайм. Умеет захватывать своих врагов в гигантские пузыри. Считается, что они могут достичь чудовищных размеров, если их среда обитания обеспечит их достаточным количеством энергии. Очевидцы утверждают, что в районе Вольфендома обитают слаймы размером с небольшую гору.",
         "Color": "Water",
         "HP": 2.0,
         "HPCurve": 1,
@@ -2038,11 +2038,11 @@ var _Monsters = {
         "_id": 112,
         "KingdomID": 0,
         "ClassID": 100010,
-        "Name": "Pyro Slime",
+        "Name": "Пиро слайм",
         "Title": [
-            "Rolling Elemental"
+            "Круглый элементаль"
         ],
-        "Desc": "A small monster created by the sedimentation of Pyro dispersed throughout nature.\nIts intelligence is very basic, but its uses are just as broad — well, for hilichurls, that is.",
+        "Desc": "Небольшой монстр, созданный из скопления Пиро элемента, который рассеян по всему миру.\\nИнтеллект у этого создания явно ниже среднего, но сфера применения у него весьма обширная... с точки зрения хиличурлов.",
         "Color": "Fire",
         "HP": 0.8,
         "HPCurve": 1,
@@ -2086,11 +2086,11 @@ var _Monsters = {
         "_id": 113,
         "KingdomID": 0,
         "ClassID": 100011,
-        "Name": "Large Pyro Slime",
+        "Name": "Большой Пиро слайм",
         "Title": [
-            "Rolling Elemental"
+            "Круглый элементаль"
         ],
-        "Desc": "A monster created by the sedimentation of Pyro dispersed throughout nature.\nThough its intelligence has not increased with its size, it is very hot. During dry seasons, it can cause wildfires. It will spit forth blazing fireballs when angered, and will turn dark when it is feeling down. A most expressive slime, indeed.",
+        "Desc": "Небольшой монстр, созданный из скопления Пиро элемента, который рассеян по всему миру.\\nНесмотря на внушительный размер, это существо обладает скудными интеллектуальными способностями. В сухую погоду это существо особенно пожароопасно. Если его разозлить, то он начнёт плеваться огненными шарами, а если слайму станет грустно, то он потемнеет. Действительно, выдающийся слайм.",
         "Color": "Fire",
         "HP": 2.0,
         "HPCurve": 1,
@@ -2134,11 +2134,11 @@ var _Monsters = {
         "_id": 114,
         "KingdomID": 0,
         "ClassID": 100010,
-        "Name": "Geo Slime",
+        "Name": "Гео слайм",
         "Title": [
-            "Rolling Elemental"
+            "Круглый элементаль"
         ],
-        "Desc": "Small monsters created through the buildup of Geo within the earth.\nGenerally speaking, the crust of the earth is filled with Geo energy. Geo Slimes that are formed this way have a similarly \"down-to-earth\" sort of feeling.",
+        "Desc": "Небольшой монстр, созданный из скопления Гео элемента.\\nВ широком смысле, земная кора наполнена Гео энергией. Созданные этой энергией слаймы обладают весьма приземлёнными свойствами.",
         "Color": "Rock",
         "HP": 0.8,
         "HPCurve": 1,
@@ -2177,11 +2177,11 @@ var _Monsters = {
         "_id": 115,
         "KingdomID": 0,
         "ClassID": 100011,
-        "Name": "Large Geo Slime",
+        "Name": "Большой Гео слайм",
         "Title": [
-            "Rolling Elemental"
+            "Круглый элементаль"
         ],
-        "Desc": "Monsters created through the buildup of Geo within the earth.\nThey can harden the energy within their bodies into a carapace of stone that protects them and prevents damage. The legend of a \"Golden Geo Slime King\" once circulated among the Treasure Hoarders. They believed that since gemstones and ores have Geo energy in them, Geo Slimes, which also contain Geo energy, may also be a type of gemstone or ore.",
+        "Desc": "Монстры, созданные из скоплений Гео элемента в земле.\\nОни способны покрыть своё тело каменным панцирем, который будет защищать их от атак. Среди Похитителей сокровищ была популярна легенда о «Золотом Гео слайме Короле». Они считают, что если руда и самоцветы содержат в себе Гео энергию, то Гео слаймы тоже могут считаться своего рода драгоценными камнями.",
         "Color": "Rock",
         "HP": 2.0,
         "HPCurve": 1,
@@ -2220,11 +2220,11 @@ var _Monsters = {
         "_id": 201,
         "KingdomID": 0,
         "ClassID": 10002,
-        "Name": "Eye of the Storm",
+        "Name": "Глаз бури",
         "Title": [
-            "Restless Pure Elemental"
+            "Беспокойный элементаль"
         ],
-        "Desc": "The corporeal form of extremely high-quality Anemo energies.\nThe formation of an Eye of the Storm indicates that the elemental ley lines of a region are blocked, which has led to siltation. Its reckless, heedless wielding of storms that all but sweeps people off their feet may be due to its nature as a symbol of the world stricken by malaise.",
+        "Desc": "Воплощение высококонцентрированной Анемо энергии.\\nПоявление Глаза бури свидетельствует о блокировке артерий земли. Он создаёт вихри, способные сбить с ног взрослого человека. Вероятно, Глаз бури указывает на недуги этого мира.",
         "Color": "Wind",
         "HP": 5.0,
         "HPCurve": 1,
@@ -2252,11 +2252,11 @@ var _Monsters = {
         "_id": 401,
         "KingdomID": 0,
         "ClassID": 10004,
-        "Name": "Electro Hypostasis",
+        "Name": "Электро гипостазис",
         "Title": [
-            "Aleph"
+            "Алеф"
         ],
-        "Desc": "Code name: Aleph. A high-purity Electro entity.\nElemental hypostases are the highest forms of elemental structures, usually formed either at a location bursting with elemental energy or at a clogged ley line.\nElemental hypostases have developed various attacks based on their elemental attributes.",
+        "Desc": "Кодовое название: Алеф. Высококонцентрированный Электро элемент.\\nЭлементальный гипостазис - это высшая форма элементальной структуры, которая формируется в местах с зашкаливающей элементальной энергией или с тяжёлой проходимостью элементов.\\nЭлементальный гипостазис разработал защитные механизмы, основанные на его элементе.",
         "Color": "Elec",
         "HP": 7.0,
         "HPCurve": 1,
@@ -2289,11 +2289,11 @@ var _Monsters = {
         "_id": 402,
         "KingdomID": 0,
         "ClassID": 10004,
-        "Name": "Anemo Hypostasis",
+        "Name": "Анемо гипостазис",
         "Title": [
-            "Beth"
+            "Бет"
         ],
-        "Desc": "Code name: Beth. A high-purity Anemo entity.\nElemental hypostases are life forms which have completely abandoned their former appearance and biological structure, making them able to reach the highest level of elemental purity.\nResearch into hypostases is mainly led by scholars of Sumeru Akademiya, but due to the level of danger that they pose, little of substance is known about hypostases beyond their scientific name and code name.",
+        "Desc": "Кодовое название: Бет. Высококонцентрированный Анемо элемент.\\nЭлементальный гипостазис - это существо, лишившееся своей первоначальной формы для того, чтобы добиться высших форм концентрации элемента.\\nОсновное изучение гипостазиса ведётся в Академии Сумеру, но, в связи с высоким уровнем угрозы, о нём ничего, кроме научного и кодового названия, неизвестно.",
         "Color": "Wind",
         "HP": 7.0,
         "HPCurve": 1,
@@ -2326,11 +2326,11 @@ var _Monsters = {
         "_id": 403,
         "KingdomID": 0,
         "ClassID": 10004,
-        "Name": "Geo Hypostasis",
+        "Name": "Гео гипостазис",
         "Title": [
-            "Gimel"
+            "Гимель"
         ],
-        "Desc": "Code name: Gimel. A high-purity Geo entity.\nElemental hypostases are ultra-compact structures with a high mass.\nConcentrated elemental energy forms a solid shell around the core of the hypostasis, leaving only the core reactive to elemental stimuli.",
+        "Desc": "Кодовое название: Гимель. Высококонцентрированный Гео элемент.\\nЭлементальный гипостазис - это сверхкомпактная структура с высокой массой.\\nВысокая концентрация элементальной энергии образует твёрдую оболочку вокруг ядра, активно реагирующего на элементальные стимулы.",
         "Color": "Rock",
         "HP": 7.0,
         "HPCurve": 1,
@@ -2363,11 +2363,11 @@ var _Monsters = {
         "_id": 404,
         "KingdomID": 0,
         "ClassID": 10004,
-        "Name": "Hydro Hypostasis",
+        "Name": "Гидро гипостазис",
         "Title": [
-            "He"
+            "Хе"
         ],
-        "Desc": "Code Name: He. A high-purity Hydro entity.\nHypostases have strong rejection properties, and will mercilessly expel any that test them.\nIts rejection behavior even extends to natural elements.",
+        "Desc": "Высокоуровневая форма жизни Гидро элемента под кодовым названием «Хе».\\nГипостазисы обладают сильным инстинктом отторжения и безжалостно изгонят любого, кто осмелится его проверить.\\nОтторжение распространяется даже на природные элементы.",
         "Color": "Water",
         "HP": 9.0,
         "HPCurve": 1,
@@ -2458,11 +2458,11 @@ var _Monsters = {
         "_id": 405,
         "KingdomID": 0,
         "ClassID": 10004,
-        "Name": "Cryo Hypostasis",
+        "Name": "Крио гипостазис",
         "Title": [
-            "Daleth"
+            "Далет"
         ],
-        "Desc": "Code name: Daleth. A high-purity Cryo entity.\nResearch suggests that there are subtle differences between elemental hypostases and other elemental life forms in terms of their physical composition. Perhaps these differences can account for their high level of homeostasis and their almost mechanical movements.",
+        "Desc": "Кодовое название: Далет. Высококонцентрированный Крио элемент.\\nИсследования показали, что между Элементальными гипостазисами и обычными созданиями элементов есть небольшое отличие. Именно оно может быть причиной высокой стабильности их форм и механичности выполняемых действий.",
         "Color": "Ice",
         "HP": 7.0,
         "HPCurve": 1,
@@ -2554,11 +2554,11 @@ var _Monsters = {
         "_id": 4051,
         "KingdomID": 0,
         "ClassID": 10004,
-        "Name": "Sonata of the Snowy Path",
+        "Name": "Соната снежной тропы",
         "Title": [
-            "Daleth"
+            "Далет"
         ],
-        "Desc": "Code name: Daleth. A high-purity Cryo entity.\nResearch suggests that there are subtle differences between elemental hypostases and other elemental life forms in terms of their physical composition. Perhaps these differences can account for their high level of homeostasis and their almost mechanical movements.",
+        "Desc": "Кодовое название: Далет. Высококонцентрированный Крио элемент.\\nИсследования показали, что между Элементальными гипостазисами и обычными созданиями элементов есть небольшое отличие. Именно оно может быть причиной высокой стабильности их форм и механичности выполняемых действий.",
         "Color": "Ice",
         "HP": 4.5,
         "HPCurve": 2,
@@ -2588,11 +2588,11 @@ var _Monsters = {
         "_id": 406,
         "KingdomID": 0,
         "ClassID": 10004,
-        "Name": "Pyro Hypostasis",
+        "Name": "Пиро гипостазис",
         "Title": [
-            "Ayin"
+            "Аин"
         ],
-        "Desc": "Code Name: Ayin. A high-purity Pyro entity.\nAccording to researchers, Elemental Hypostases are related to anomalies in local Elemental veins. But whether it is the existence of Elemental Hypostases that have affected Elemental veins or the mutated Elemental Energy that created Elemental Hypostases remains to be confirmed.",
+        "Desc": "Кодовое название: Аин. Высококонцентрированный Пиро элемент.\\nПо мнению исследователей, Элементальные гипостазисы связаны с аномалиями местных артерий. Однако неизвестно, влияет ли наличие этого Элементального гипостазиса на аномальную элементарную энергию или аномальная элементальная энергия породила этот Элементальный гипостазис.",
         "Color": "Fire",
         "HP": 7.0,
         "HPCurve": 1,
@@ -2686,11 +2686,11 @@ var _Monsters = {
         "_id": 407,
         "KingdomID": 0,
         "ClassID": 10004,
-        "Name": "Dendro Hypostasis",
+        "Name": "Дендро гипостазис",
         "Title": [
-            "Zayin"
+            "Заин"
         ],
-        "Desc": "Code Name: Zayin. A high-purity Dendro entity.\nAccording to the deductions of some researchers, Elemental Hypostases have the knowledge required to \"learn,\" which is how they use \"mimesis\" to initiate attacks. However, the ability to incorporate information to create change also opens one to the risk of information contamination. As this creature learns and changes, the purpose of its birth — no matter how academically unquantifiable it may still be — may yet become so distorted as to be rendered irrelevant.",
+        "Desc": "Кодовое название: Заин. Высококонцентрированный Дендро элемент.\\nУчёные предполагают, что гипостазисы способны обучаться. Это позволило созданиям использовать мимикрию для нападения. Но, если они действительно способны усваивать информацию и изменяться соответствующим образом, то они также могут быть подвержены информационному заражению. В процессе обучения и адаптации первоначальная цель их рождения может исказиться до неузнаваемости. Однако истинная причина существования гипостазисов до сих пор остаётся загадкой для учёных.",
         "Color": "Grass",
         "HP": 9.0,
         "HPCurve": 1,
@@ -2810,7 +2810,7 @@ var _Monsters = {
     },
     "501": {
         "_id": 501,
-        "Name": "Oceanid",
+        "Name": "Океанид",
         "Icon": [
             "oc"
         ],
@@ -2822,9 +2822,9 @@ var _Monsters = {
         "_id": 5020,
         "KingdomID": 0,
         "ClassID": 10005,
-        "Name": "Hydro Mimic Boar",
+        "Name": "Гидро мимик: Кабан",
         "Title": [
-            "Hydro Mimic"
+            "Гидро мимик"
         ],
         "Color": "Water",
         "HP": 1.6,
@@ -2882,9 +2882,9 @@ var _Monsters = {
         "_id": 5021,
         "KingdomID": 0,
         "ClassID": 10005,
-        "Name": "Hydro Mimic Boar (Enhanced)",
+        "Name": "Гидро мимик: Кабан",
         "Title": [
-            "Hydro Mimic"
+            "Гидро мимик"
         ],
         "Color": "Water",
         "HP": 3.4,
@@ -2938,9 +2938,9 @@ var _Monsters = {
         "_id": 503,
         "KingdomID": 0,
         "ClassID": 10005,
-        "Name": "Hydro Mimic Crane",
+        "Name": "Гидро мимик: Журавль",
         "Title": [
-            "Hydro Mimic"
+            "Гидро мимик"
         ],
         "Color": "Water",
         "HP": 0.8,
@@ -2992,9 +2992,9 @@ var _Monsters = {
         "_id": 5040,
         "KingdomID": 0,
         "ClassID": 10005,
-        "Name": "Hydro Mimic Crab",
+        "Name": "Гидро мимик: Краб",
         "Title": [
-            "Hydro Mimic"
+            "Гидро мимик"
         ],
         "Color": "Water",
         "HP": 1.6,
@@ -3046,9 +3046,9 @@ var _Monsters = {
         "_id": 5041,
         "KingdomID": 0,
         "ClassID": 10005,
-        "Name": "Hydro Mimic Crab (Enhanced)",
+        "Name": "Гидро мимик: Краб",
         "Title": [
-            "Hydro Mimic"
+            "Гидро мимик"
         ],
         "Color": "Water",
         "HP": 0.6,
@@ -3090,9 +3090,9 @@ var _Monsters = {
         "_id": 505,
         "KingdomID": 0,
         "ClassID": 10005,
-        "Name": "Hydro Mimic Finch",
+        "Name": "Гидро мимик: Воробей",
         "Title": [
-            "Hydro Mimic"
+            "Гидро мимик"
         ],
         "Color": "Water",
         "HP": 3.0,
@@ -3156,9 +3156,9 @@ var _Monsters = {
         "_id": 506,
         "KingdomID": 0,
         "ClassID": 10005,
-        "Name": "Hydro Mimic Mallard",
+        "Name": "Гидро мимик: Утка",
         "Title": [
-            "Hydro Mimic"
+            "Гидро мимик"
         ],
         "Color": "Water",
         "HP": 1.6,
@@ -3216,9 +3216,9 @@ var _Monsters = {
         "_id": 5070,
         "KingdomID": 0,
         "ClassID": 10005,
-        "Name": "Hydro Mimic Squirrel",
+        "Name": "Гидро мимик: Белка",
         "Title": [
-            "Hydro Mimic"
+            "Гидро мимик"
         ],
         "Color": "Water",
         "HP": 1.4,
@@ -3276,9 +3276,9 @@ var _Monsters = {
         "_id": 5071,
         "KingdomID": 0,
         "ClassID": 10005,
-        "Name": "Hydro Mimic Squirrel (Enhanced)",
+        "Name": "Гидро мимик: Белка",
         "Title": [
-            "Hydro Mimic"
+            "Гидро мимик"
         ],
         "Color": "Water",
         "HP": 3.4,
@@ -3328,9 +3328,9 @@ var _Monsters = {
         "_id": 508,
         "KingdomID": 0,
         "ClassID": 10005,
-        "Name": "Hydro Mimic Frog",
+        "Name": "Гидро мимик: Лягушка",
         "Title": [
-            "Hydro Mimic"
+            "Гидро мимик"
         ],
         "Color": "Water",
         "HP": 3.0,
@@ -3394,9 +3394,9 @@ var _Monsters = {
         "_id": 509,
         "KingdomID": 0,
         "ClassID": 10005,
-        "Name": "Hydro Mimic Raptor",
+        "Name": "Гидро мимик: Коршун",
         "Title": [
-            "Hydro Mimic"
+            "Гидро мимик"
         ],
         "Color": "Water",
         "HP": 0.8,
@@ -3448,11 +3448,11 @@ var _Monsters = {
         "_id": 510,
         "KingdomID": 0,
         "ClassID": 10008,
-        "Name": "Tainted Water-Splitting Phantasm",
+        "Name": "Дробящий воду фантазм",
         "Title": [
-            "Water Without Source"
+            "Вода без источника"
         ],
-        "Desc": "Today, with the Oceanids extirpated from Fontaine, strange elemental life forms have appeared in the waters.\nThe elemental spirits that appeared after the calamity lack the elegance and beauty of the Oceanids, and thus have been called \"tainted.\" Though the toxins dissolved in the water have long since been diluted and cleansed, unless there are still containers of pure water somewhere, Fontaine's waters will never again naturally birth Oceanids.",
+        "Desc": "Необычные элементальные существа, появившиеся в водах Фонтейна, когда океаниды уже давно вымерли.\\nЭти элементальные существа, возникшие после катастрофы, не так красивы, как древние океаниды, поэтому их называют «призраками мутных вод». Хотя растворённый в воде яд был разбавлен и очищен, в воде Фонтейна больше никогда естественным путём не родятся океаниды, если только где-нибудь не найдётся сосуд с чистой водой.",
         "Color": "Water",
         "HP": 2.5,
         "HPCurve": 2,
@@ -3498,7 +3498,7 @@ var _Monsters = {
         "_id": 5101,
         "KingdomID": 10,
         "ClassID": 11040,
-        "Name": "Ninianne of the Lake",
+        "Name": "Дева озера Нинианна",
         "Title": [
             "Local Legend: Tainted Water-Splitting Phantasm"
         ],
@@ -3537,7 +3537,7 @@ var _Monsters = {
         "_id": 5102,
         "KingdomID": 10,
         "ClassID": 11006,
-        "Name": "Veteran Tainted Water-Splitting Phantasm",
+        "Name": "Бывалый дробящий воду фантазм",
         "Title": [
             "Local Legend: Tainted Water-Splitting Phantasm"
         ],
@@ -3576,11 +3576,11 @@ var _Monsters = {
         "_id": 511,
         "KingdomID": 0,
         "ClassID": 10008,
-        "Name": "Tainted Water-Spouting Phantasm",
+        "Name": "Извергающий воду фантазм",
         "Title": [
-            "Water Without Source"
+            "Вода без источника"
         ],
-        "Desc": "Today, with the Oceanids extirpated from Fontaine, strange elemental life forms have appeared in the waters.\nIt is said that in Egeria's era, the Oceanids often lived alongside humans, and lived in the springs of clear waters dotted across the lands, and through this, they connected the waters of the world. But most died with their god, and for the survivors, the world no longer has any god they recognize.",
+        "Desc": "Необычные элементальные существа, появившиеся в водах Фонтейна, когда океаниды уже давно вымерли.\\nЛегенды гласят, что во времена Эгерии океаниды часто следовали за людьми и распространялись по чистым источникам по всему миру, объединяя его водные артерии. Но большинство из океанидов умерли вместе со своим божеством, а у оставшихся в живых больше не было признанных божеств.",
         "Color": "Water",
         "HP": 2,
         "HPCurve": 2,
@@ -3626,7 +3626,7 @@ var _Monsters = {
         "_id": 5111,
         "KingdomID": 10,
         "ClassID": 11040,
-        "Name": "Vivianne of the Lake",
+        "Name": "Дева озера Вивианна",
         "Title": [
             "Local Legend: Tainted Water-Spouting Phantasm"
         ],
@@ -3665,7 +3665,7 @@ var _Monsters = {
         "_id": 5112,
         "KingdomID": 10,
         "ClassID": 11006,
-        "Name": "Veteran Tainted Water-Spouting Phantasm",
+        "Name": "Бывалый извергающий воду фантазм",
         "Title": [
             "Local Legend: Tainted Water-Spouting Phantasm"
         ],
@@ -3704,11 +3704,11 @@ var _Monsters = {
         "_id": 512,
         "KingdomID": 0,
         "ClassID": 10008,
-        "Name": "Hydro Tulpa",
+        "Name": "Гидротульпа",
         "Title": [
-            "Awakened Egregore"
+            "Пробуждённый эгрегор"
         ],
-        "Desc": "A humanoid monster formed from the agglomeration of water.\nCountless wills dissolved in the water, which, like the universe, was full of souls that wished to be born. Are the newborn Hydro Tulpas from the former or the latter? They're not as different as we'd like to think, anyway. The sun can't distinguish them, and neither can time, the surging tides, or even the darkness that permeates everything.",
+        "Desc": "Человекоподобный монстр, состоящий из воды.\\nВоля многих существ растворялась в воде, где, как и во всей Вселенной, уже было немало душ, ожидавших рождения. К кому относятся новорождённые гидротульпы? Между волей и душой не так уж много отличий. Солнце не может их различить, как не могут различить их ни время, ни приливы и отливы, ни даже тьма, пронизывающая все вокруг.",
         "Color": "Water",
         "HP": 11,
         "HPCurve": 2,
@@ -3798,11 +3798,11 @@ var _Monsters = {
         "_id": 513,
         "KingdomID": 0,
         "ClassID": 10008,
-        "Name": "Half-Tulpa",
+        "Name": "Полутульпа",
         "Title": [
-            "Awakened Egregore"
+            "Пробуждённый эгрегор"
         ],
-        "Desc": "A humanoid monster formed from the agglomeration of water.\nCountless wills dissolved in the water, which, like the universe, was full of souls that wished to be born. Are the newborn Hydro Tulpas from the former or the latter? They're not as different as we'd like to think, anyway. The sun can't distinguish them, and neither can time, the surging tides, or even the darkness that permeates everything.",
+        "Desc": "Человекоподобный монстр, состоящий из воды.\\nВоля многих существ растворялась в воде, где, как и во всей Вселенной, уже было немало душ, ожидавших рождения. К кому относятся новорождённые гидротульпы? Между волей и душой не так уж много отличий. Солнце не может их различить, как не могут различить их ни время, ни приливы и отливы, ни даже тьма, пронизывающая все вокруг.",
         "Color": "Water",
         "HP": 1.2,
         "HPCurve": 2,
@@ -3830,11 +3830,11 @@ var _Monsters = {
         "_id": 516,
         "KingdomID": 0,
         "ClassID": 10008,
-        "Name": "Narzissenkreuz",
+        "Name": "Нарциссенкрейц",
         "Title": [
-            "Awakened Egregore"
+            "Пробуждённый эгрегор"
         ],
-        "Desc": "A humanoid monster formed from the agglomeration of water.\nCountless wills dissolved in the water, which, like the universe, was full of souls that wished to be born. Are the newborn Hydro Tulpas from the former or the latter? They're not as different as we'd like to think, anyway. The sun can't distinguish them, and neither can time, the surging tides, or even the darkness that permeates everything.",
+        "Desc": "Человекоподобный монстр, состоящий из воды.\\nВоля многих существ растворялась в воде, где, как и во всей Вселенной, уже было немало душ, ожидавших рождения. К кому относятся новорождённые гидротульпы? Между волей и душой не так уж много отличий. Солнце не может их различить, как не могут различить их ни время, ни приливы и отливы, ни даже тьма, пронизывающая все вокруг.",
         "Color": "Water",
         "HP": 10.45,
         "HPCurve": 2,
@@ -3867,11 +3867,11 @@ var _Monsters = {
         "_id": 601,
         "KingdomID": 0,
         "ClassID": 10006,
-        "Name": "Hydro Specter",
+        "Name": "Гидро призрак",
         "Title": [
-            "Wandering Elemental Spirit"
+            "Блуждающий дух стихии"
         ],
-        "Desc": "A monster birthed from a high concentration of Hydro that can float in the air.\nOn moonlit nights, Hydro Specters will give off a ghostly glow as they float by the riverbank. Their furtive forms are often mistaken by passers-by for wandering spirits, which has made them mainstays in quite a few folktales.",
+        "Desc": "Монстр, рожденный из высокой концентрации Гидро, который может парить в воздухе.\\nЛунными ночами Гидро призраки испускают призрачное сияние, паря у берегов рек. Прохожие принимают их за блуждающих духов, поэтому они часто встречаются во многих народных сказках.",
         "Color": "Water",
         "HP": 0.8,
         "HPCurve": 2,
@@ -3943,11 +3943,11 @@ var _Monsters = {
         "_id": 602,
         "KingdomID": 0,
         "ClassID": 10006,
-        "Name": "Geo Specter",
+        "Name": "Гео призрак",
         "Title": [
-            "Wandering Elemental Spirit"
+            "Блуждающий дух стихии"
         ],
-        "Desc": "A monster birthed from a high concentration of Geo that can float in the air.\nGeo Specters mimic the fruit of certain plants when their wings are closed together. As such, they are held by some ancient tales to be the fruit of a giant tree in the sky, and are regarded as having mysterious medical value.",
+        "Desc": "Монстр, рожденный из высокой концентрации Гео, который может парить в воздухе.\\nГео призраки имитируют плоды растений, когда их крылья сомкнуты вместе. В некоторых древних легендах они считаются плодом гигантского небесного древа и обладают магической лечебной ценностью.",
         "Color": "Rock",
         "HP": 0.8,
         "HPCurve": 2,
@@ -4021,11 +4021,11 @@ var _Monsters = {
         "_id": 603,
         "KingdomID": 0,
         "ClassID": 10006,
-        "Name": "Anemo Specter",
+        "Name": "Анемо призрак",
         "Title": [
-            "Wandering Elemental Spirit"
+            "Блуждающий дух стихии"
         ],
-        "Desc": "A monster birthed from a high concentration of Anemo that can float in the air.\nAs reason might dictate, monsters made from coalesced Anemo already come equipped with the ability to float. As such, their petal-like wings are most likely to be a mimetic organ first and foremost.",
+        "Desc": "Монстр, рожденный из высокой концентрации Анемо, который может парить в воздухе.\\nОчевидно, монстры, созданные из Анемо, уже обладают способностью парить, поэтому их лепестковидные крылья, скорее всего, в первую очередь служат для маскировки.",
         "Color": "Wind",
         "HP": 0.8,
         "HPCurve": 2,
@@ -4106,11 +4106,11 @@ var _Monsters = {
         "_id": 604,
         "KingdomID": 0,
         "ClassID": 10006,
-        "Name": "Cryo Specter",
+        "Name": "Крио призрак",
         "Title": [
-            "Wandering Elemental Spirit"
+            "Блуждающий дух стихии"
         ],
-        "Desc": "A monster born from highly-concentrated Cryo elements that can float in the air.\nA certain alchemist once studied these beings, speculating that they might be a kind of Slime or the Traveler, as none of the above needed a Vision to use the elements. He was reprimanded by his teacher.",
+        "Desc": "#Монстр, порождённый высокой концентрацией элемента Крио, способный парить в воздухе.\\nАлхимик, который изучал призраков, заметил, что слаймы и путешественни{F#ца}{M#к} управляют стихиями без Глаза Бога, поэтому призраки - это подвид слаймов или путешественни{F#цы}{M#ка}. За это его отругал наставник.",
         "Color": "Ice",
         "HP": 0.8,
         "HPCurve": 2,
@@ -4188,11 +4188,11 @@ var _Monsters = {
         "_id": 605,
         "KingdomID": 0,
         "ClassID": 10006,
-        "Name": "Electro Specter",
+        "Name": "Электро призрак",
         "Title": [
-            "Wandering Elemental Spirit"
+            "Блуждающий дух стихии"
         ],
-        "Desc": "A monster born from highly-concentrated Electro elements that can float in the air.\nA certain researcher once studied these creatures. He believed that they must be Hypostases of some kind. After all, they both had elemental peculiarities and were birthed from areas saturated with elemental energy, right? By the way, he was later investigated for academic corruption.",
+        "Desc": "Монстр, порождённый высокой концентрацией элемента Электро, способный парить в воздухе.\\nОдин исследовавший их учёный пришёл к выводу, что призраки, как и гипостазисы, обладают характеристиками элементов и рождаются в среде высокой концентрации элементов. Посему призраки - подвид гипостазисов. Позже его расследовали на предмет нанесения вреда науке.",
         "Color": "Elec",
         "HP": 0.8,
         "HPCurve": 2,
@@ -4266,11 +4266,11 @@ var _Monsters = {
         "_id": 606,
         "KingdomID": 0,
         "ClassID": 10006,
-        "Name": "Pyro Specter",
+        "Name": "Пиро призрак",
         "Title": [
-            "Wandering Elemental Spirit"
+            "Блуждающий дух стихии"
         ],
-        "Desc": "A monster born from highly-concentrated Pyro elements that can float in the air.\nThere was once an Akademiya student who conducted research into their behavior. He believed that Specters were a form of Crystalfly; since they both had powers of flight and both were birthed in areas saturated with elemental energy. He has not graduated yet.",
+        "Desc": "Монстр, порождённый высокой концентрацией элемента Пиро, способный парить в воздухе.\\nНекогда один ученик Академии проводил исследования среды их обитания. По его мнению, кристальные бабочки, как и призраки, рождаются и обитают в среде высокой концентрации элементов, поэтому призраки - подвид кристальных бабочек. Он не выпустился и по сей день.",
         "Color": "Fire",
         "HP": 0.8,
         "HPCurve": 2,
@@ -4348,11 +4348,11 @@ var _Monsters = {
         "_id": 607,
         "KingdomID": 0,
         "ClassID": 10006,
-        "Name": "Dendro Specter",
+        "Name": "Дендро призрак",
         "Title": [
-            "Wandering Elemental Spirit"
+            "Блуждающий дух стихии"
         ],
-        "Desc": "A monster born from high-density Dendro energy that can float in the air.\nA researcher from Vahumana once did research into the ecological peculiarities of Dendro Specters, finding them to be quite similar to the legendary \"Aranara.\" His conclusion was that the Aranara were actually Dendro Specters. This researcher would become a little-known writer of fairy tales.",
+        "Desc": "Монстр, рождённый из высоко сконцентрированной энергии Дендро, который может парить в воздухе.\\nИсследователь из Вахуманы провёл глубокое изучение экологических особенностей Дендро призраков, обнаружив, что они очень похожи на легендарных аранар. После тщательного анализа результатов он пришёл к выводу, что аранары на самом деле являются Дендро призраками. Позже этот исследователь стал малоизвестным писателем сказок.",
         "Color": "Grass",
         "HP": 0.8,
         "HPCurve": 2,
@@ -4426,12 +4426,12 @@ var _Monsters = {
         "_id": 701,
         "KingdomID": 0,
         "ClassID": 10007,
-        "Name": "Thunder Manifestation",
+        "Name": "Манифестация грома",
         "Title": [
-            "Stormy Resentment",
-            "Raging Thunder of Amakumo Peak"
+            "Штормовое негодование",
+            "Бушующий гром на пике Амакумо"
         ],
-        "Desc": "An abnormal Electro elemental life form. Although it might appear similar to an Oceanid, it does not possess her intelligence or memories.\nThat which drives the Thunder Manifestation is a much more primal fury.\nIt is said that these life forms will only descend like lightning upon places that play host to great lingering resentment, such as the fragmented Amakumo Peak, where the storm clouds ever roil. As long as the grudges of the land do not fade, so will the roaring thunder persist.",
+        "Desc": "Аномальная форма жизни Электро элемента. Хотя манифестация грома может показаться похожей на океанидов, она не обладает их интеллектом или памятью.\\nЕй движет гораздо более древняя ярость.\\nГоворят, что эта форма жизни обрушивается, как молния, только на места, где царит сильная злоба, например, пик Амакумо, небо над которым всегда затянуто грозовыми тучами. Пока злоба не исчезнет, грохот грома не утихнет.",
         "Color": "Elec",
         "HP": 7.0,
         "HPCurve": 2,
@@ -4536,11 +4536,11 @@ var _Monsters = {
         "_id": 10101,
         "KingdomID": 1,
         "ClassID": 101010,
-        "Name": "Hilichurl",
+        "Name": "Хиличурл",
         "Title": [
-            "A Simple Creature"
+            "Простой монстр"
         ],
-        "Desc": "The primitive wandering inhabitants of Teyvat's wildernesses.\nThey look very similar to humanity but seem to have lost both their intellect and spirituality. Their presence on the continent has been recorded for over a thousand years, and yet they have neither history nor civilization.\nSince the pitch-black calamity from five hundred years ago, they have begun to spread in large numbers across the land. They are not very strong, and they lack organization, but they nonetheless bring sizable trouble to humans every once in a while.",
+        "Desc": "Примитивные кочевые представители тейватской фауны.\\nОни весьма похожи на людей, но не обладают таким же уровнем интеллекта и духовного развития. Существуют свидетельства, что хиличурлы обитают на этом континенте уже несколько тысяч лет, однако за это время они не создали цивилизации и не оставили после себя истории.\\nПосле ужасной катастрофы, случавшейся пятьсот лет назад, хиличурлы начали распространяться по всему Тейвату. И хотя они не обладают огромной силой или способностью к организации, хиличурлы всё же способны доставить людям немало хлопот.",
         "HP": 1.0,
         "HPCurve": 1,
         "ATK": 1.8,
@@ -4575,11 +4575,11 @@ var _Monsters = {
         "_id": 10102,
         "KingdomID": 1,
         "ClassID": 101010,
-        "Name": "Hilichurl Fighter",
+        "Name": "Хиличурл-боец",
         "Title": [
-            "A Simple Creature"
+            "Простой монстр"
         ],
-        "Desc": "The primitive wandering inhabitants of Teyvat's wildernesses.\nIll-tempered warriors for their tribes, they are simple-minded believers in the power of brute force. If their muscles grow strong enough and their strength great enough, then one day they too shall raise up a great shield and become a mitachurl... Or will they?",
+        "Desc": "Примитивные кочевые представители Тейватской фауны.\\nНедружелюбные воины, сражающиеся за своё племя. Они слепо верят в правоту грубой силы. Если их мышцы достаточно окрепнут, то однажды эти слабаки смогут поднять щиты и стать митачурлами... Смогут ли?",
         "HP": 1.0,
         "HPCurve": 1,
         "ATK": 1.8,
@@ -4614,11 +4614,11 @@ var _Monsters = {
         "_id": 10103,
         "KingdomID": 1,
         "ClassID": 101010,
-        "Name": "Wooden Shield Hilichurl Guard",
+        "Name": "Хиличурл с деревянным щитом",
         "Title": [
-            "A Simple Creature"
+            "Простой монстр"
         ],
-        "Desc": "The primitive wandering inhabitants of Teyvat's wildernesses.\nHilichurl warriors who have wooden shields. These shields are not only sturdy defensive tools but also treasured items within the tribe. According to many reports, hilichurls will often charge at travelers making camp to cook and will snatch their pot lids after chasing them away.",
+        "Desc": "Примитивные кочевые представители Тейватской фауны.\\nХиличурлы-воины с деревянными щитами. Эти щиты - не только крепкие защитные инструменты, но ещё и большая ценность для членов племени. Согласно многим отчётам, хиличурлы часто нападают на лагеря путешественников, чтобы похитить крышки от походных котлов.",
         "Color": "Wood",
         "HP": 1.0,
         "HPCurve": 1,
@@ -4654,11 +4654,11 @@ var _Monsters = {
         "_id": 10104,
         "KingdomID": 1,
         "ClassID": 101011,
-        "Name": "Hilichurl Shooter",
+        "Name": "Хиличурл-стрелок",
         "Title": [
-            "A Simple Creature"
+            "Простой монстр"
         ],
-        "Desc": "The primitive wandering inhabitants of Teyvat's wildernesses.\nHilichurl Shooters who wield simple crossbows. Hilichurls do not, in truth, possess the craftsmanship needed to build crossbows. As such, it is commonly believed that there is an organization that controls the hilichurls from behind the scenes and furnishes them with equipment and material supplies. The Abyss Mages that often accompany these hilichurls are especially suspicious.",
+        "Desc": "Примитивные кочевые представители Тейватской фауны.\\nХиличурлы-стрелки, вооруженные простыми арбалетами. Откровенно говоря, хиличурлы не владеют искусством создания арбалетов. Из этого следует вывод, что их контролирует другая организация, которая поставляет им оружие и материалы. Подозрение падает на Магов Бездны, часто сопровождающих хиличурлов.",
         "HP": 0.8,
         "HPCurve": 1,
         "ATK": 0.9,
@@ -4702,11 +4702,11 @@ var _Monsters = {
         "_id": 10105,
         "KingdomID": 1,
         "ClassID": 101011,
-        "Name": "Pyro Hilichurl Shooter",
+        "Name": "Пиро хиличурл-стрелок",
         "Title": [
-            "A Simple Creature"
+            "Простой монстр"
         ],
-        "Desc": "The primitive wandering inhabitants of Teyvat's wildernesses.\nThese archers wield simple crossbows, and their arrowheads are coated with a thin layer of flammable material that can set their targets on fire. El Musk of the previous generation believed that this is an innovation by brighter hilichurls who wished to cook their game after hunting it.",
+        "Desc": "Примитивные кочевые представители Тейватской фауны.\\nЭти стрелки вооружены простыми арбалетами, а наконечники их болтов покрыты тонким слоем воспламеняющегося материала, который позволяет им поджигать цели. Эл Маск считает, что это изобретение одного сообразительного хиличурла, который хотел приготовить на огне подстреленную дичь.",
         "Color": "Fire",
         "HP": 0.8,
         "HPCurve": 1,
@@ -4751,11 +4751,11 @@ var _Monsters = {
         "_id": 10106,
         "KingdomID": 1,
         "ClassID": 101011,
-        "Name": "Hilichurl Grenadier",
+        "Name": "Хиличурл-гренадёр",
         "Title": [
-            "A Simple Creature"
+            "Простой монстр"
         ],
-        "Desc": "The primitive wandering inhabitants of Teyvat's wildernesses.\nThese sneaky fellows are skilled in the use of Pyro Slimes, using them as weapons to attack intruders. Skilled grenadiers may be able to destroy four wooden dummies in a single throw.",
+        "Desc": "Примитивные кочевые представители Тейватской фауны.\\nЭти хитрые ребятки научились использовать Пиро слаймов в качестве метательного оружия. Умелые бомбометатели способны уничтожить четыре деревянных чучела за один бросок.",
         "Color": "Fire",
         "HP": 1.0,
         "HPCurve": 1,
@@ -4791,11 +4791,11 @@ var _Monsters = {
         "_id": 10107,
         "KingdomID": 1,
         "ClassID": 101010,
-        "Name": "Hilichurl Berserker",
+        "Name": "Хиличурл-берсерк",
         "Title": [
-            "A Simple Creature"
+            "Простой монстр"
         ],
-        "Desc": "The primitive wandering inhabitants of Teyvat's wildernesses.\nThese hilichurls wield flaming clubs and charge with reckless abandon to chase intruding adventurers off. Most wildfires in the grasslands or forests are not actually caused by a certain special Knight, but due to the actions of these hilichurls.",
+        "Desc": "Примитивные кочевые представители Тейватской фауны.\\nЭти хиличурлы вооружены пылающими дубинами и готовы броситься в отчаянную атаку на проходящего мимо путешественника. На самом деле, причиной большинства лесных пожаров в Мондштадте являются именно эти хиличурлы, а не кое-какой рыцарь из Ордо Фавониус.",
         "Color": "Fire",
         "HP": 1.0,
         "HPCurve": 1,
@@ -4831,11 +4831,11 @@ var _Monsters = {
         "_id": 10109,
         "KingdomID": 1,
         "ClassID": 101011,
-        "Name": "Cryo Hilichurl Shooter",
+        "Name": "Крио хиличурл-стрелок",
         "Title": [
-            "A Simple Creature"
+            "Простой монстр"
         ],
-        "Desc": "The primitive wandering inhabitants of Teyvat's wildernesses.\nThese archers wield simple crossbows, and unmelting ice shrouds their arrowheads. It is said that wounds caused by these arrowheads heal very slowly, as the cold will slow the circulation of blood.",
+        "Desc": "Примитивные кочевые представители Тейватской фауны.\\nЭти стрелки вооружены простыми арбалетами, а наконечники болтов покрыты нетающим льдом. Рассказывают, что раны от подобных болтов заживают очень медленно, потому что холод замедляет циркуляцию крови.",
         "Color": "Ice",
         "HP": 0.8,
         "HPCurve": 1,
@@ -4880,11 +4880,11 @@ var _Monsters = {
         "_id": 10110,
         "KingdomID": 1,
         "ClassID": 101011,
-        "Name": "Electro Hilichurl Shooter",
+        "Name": "Электро хиличурл-стрелок",
         "Title": [
-            "A Simple Creature"
+            "Простой монстр"
         ],
-        "Desc": "The primitive wandering inhabitants of Teyvat's wildernesses.\nThese archers wield simple crossbows, and their arrowheads are crafted from carved Electro Crystals that will deliver an electric shock upon impact. They say that Hilichurl Shooters of exceptional skill can fire five crossbow bolts at once — a most impressive feat indeed.",
+        "Desc": "Примитивные кочевые представители Тейватской фауны.\\nЭти стрелки вооружены простыми арбалетами, а наконечники их болтов изготовлены из Электро кристаллов и при попадании наносят электрический урон. Говорят, что самые искусные стрелки могут выпустить за один раз до пяти болтов. Впечатляющий результат!",
         "Color": "Elec",
         "HP": 0.8,
         "HPCurve": 1,
@@ -4929,11 +4929,11 @@ var _Monsters = {
         "_id": 10112,
         "KingdomID": 1,
         "ClassID": 101010,
-        "Name": "Rock Shield Hilichurl Guard",
+        "Name": "Хиличурл с каменным щитом",
         "Title": [
-            "A Simple Creature"
+            "Простой монстр"
         ],
-        "Desc": "The primitive wandering inhabitants of Teyvat's wildernesses.\nHardy hilichurls who have congregated in a region where Geo energies are abundant. Their impregnable shields have layers of rocky growths on them.",
+        "Desc": "Примитивные кочевые представители Тейватской фауны.\\nКрепкие хиличурлы, обитающие в регионе с повышенной концентрацией Гео энергии. Их непробиваемые щиты состоят из нескольких слоев каменных отложений.",
         "Color": "Rock",
         "HP": 1.0,
         "HPCurve": 1,
@@ -4969,11 +4969,11 @@ var _Monsters = {
         "_id": 10113,
         "KingdomID": 1,
         "ClassID": 101011,
-        "Name": "Cryo Hilichurl Grenadier",
+        "Name": "Крио хиличурл-гренадёр",
         "Title": [
-            "A Simple Creature"
+            "Простой монстр"
         ],
-        "Desc": "The primitive wandering inhabitants of Teyvat's wildernesses.\nHilichurls have discovered the use of Cryo Slimes in effectively keeping food fresh. Hilichurls have surprising amounts of wisdom in the practical use of Slimes, whether it be the use of Pyro and Cryo Slimes to make Exploding Barrels, or the use of Anemo Slimes in vehicles... Perhaps this is their way of adapting to their hard lot in life.",
+        "Desc": "Примитивные кочевые представители Тейватской фауны.\\nХиличурлы научились использовать Крио слаймов, чтобы дольше сохранять еду свежей. Эти дикари с завидной изобретательностью находят слаймам неожиданное практическое применение. Взрывающиеся бочки из Крио и Пиро, аэростаты из Анемо слаймов... С помощью этих изобретений они делают свою тяжёлую жизнь немного проще.",
         "Color": "Ice",
         "HP": 0.8,
         "HPCurve": 1,
@@ -5009,11 +5009,11 @@ var _Monsters = {
         "_id": 10114,
         "KingdomID": 1,
         "ClassID": 101010,
-        "Name": "Ice Shield Hilichurl Guard",
+        "Name": "Хиличурл с ледяным щитом",
         "Title": [
-            "A Simple Creature"
+            "Простой монстр"
         ],
-        "Desc": "The primitive wandering inhabitants of Teyvat's wildernesses.\nHilichurls display a strong sense of adaptability to their surroundings. In icy environments, they come up with ways and means to fashion this hard ice into shields to protect themselves.",
+        "Desc": "Примитивные кочевые представители Тейватской фауны.\\nХиличурлы отлично могут приспосабливаться к окружающей среде. В ледяном окружении они находят способ создавать себе крепкие ледяные щиты.",
         "Color": "Ice",
         "HP": 1.0,
         "HPCurve": 1,
@@ -5049,11 +5049,11 @@ var _Monsters = {
         "_id": 10115,
         "KingdomID": 1,
         "ClassID": 101012,
-        "Name": "Unusual Hilichurl",
+        "Name": "Странный хиличурл",
         "Title": [
-            "Menace of the Mansion"
+            "Гроза усадьбы"
         ],
-        "Desc": "\"Homu, homu, mimi domu!\"",
+        "Desc": "«Homu, Homu, mimi domu!»",
         "HP": 1.6,
         "HPCurve": 1,
         "ATK": 3.6,
@@ -5077,11 +5077,11 @@ var _Monsters = {
         "_id": 10116,
         "KingdomID": 1,
         "ClassID": 101011,
-        "Name": "Electro Hilichurl Grenadier",
+        "Name": "Электро хиличурл-гренадёр",
         "Title": [
-            "A Simple Creature"
+            "Простой монстр"
         ],
-        "Desc": "The primitive wandering inhabitants of Teyvat's wildernesses.\nElectro Slimes don't seem to have as many applications as Pyro Slimes or Anemo Slimes in the benighted lives of the Hilichurls. Perhaps one day they may discover the flow of Elements between Electro Slime and Mutant Electro Slime and make some great progress... ?",
+        "Desc": "Примитивные кочевые жители пустынь Тейвата.\\nЭлектро слайм не имеет такого широкого применения, как Пиро слайм или Анемо слайм в покрытой тайнами жизни хиличурлов. Возможно, однажды они обнаружат поток элементов между Электро слаймом и Электро слаймом-мутантом и совершат внезапный скачок в эволюции...",
         "Color": "Elec",
         "HP": 1.0,
         "HPCurve": 1,
@@ -5117,11 +5117,11 @@ var _Monsters = {
         "_id": 10201,
         "KingdomID": 1,
         "ClassID": 101020,
-        "Name": "Wooden Shieldwall Mitachurl",
+        "Name": "Митачурл с деревянным щитом",
         "Title": [
-            "Mitachurl: Wooden Shieldwall"
+            "Митачурл: Деревянный щит"
         ],
-        "Desc": "A muscular hilichurl who has been forged in countless fights.\nThey know how to use Dendro Slimes to create tough shields which they wield in combat.\nWith their powerful muscles, glossy fur, and sturdy, reliable silhouettes, they help the hilichurls withstand the pitiless assaults of adventurers, and they hold a rather exalted rank amongst the tribes.",
+        "Desc": "Мускулистый хиличурл, закалённый в бесчисленных боях.\\nОни научились создавать крепкие щиты из Дендро слаймов.\\nКрепкие, мохнатые, рельефные силуэты этих созданий обеспечивают им достаточно высокое положение в племенной иерархии. Они способны отражать нападения путешественников на лагеря хиличурлов.",
         "Color": "Wood",
         "HP": 3.0,
         "HPCurve": 1,
@@ -5169,11 +5169,11 @@ var _Monsters = {
         "_id": 10202,
         "KingdomID": 1,
         "ClassID": 101020,
-        "Name": "Blazing Axe Mitachurl",
+        "Name": "Митачурл с огненным топором",
         "Title": [
-            "Mitachurl: Blazing Axe"
+            "Митачурл: Огненный топор"
         ],
-        "Desc": "Muscular hilichurls who wield large two-handed axes.\nAttacks with large strikes, and will use Pyro Slimes to infuse their axes with Pyro. They are very lethal.\nUsually, repeatedly quenching a weapon the way a Blazing Axe Mitachurl does will decrease the hardness of the metal and cause the axe-head's edge to chip more easily. But such is the strength of the mitachurls that even should the edge disappear altogether, they can still use their axes as hammers.",
+        "Desc": "Мускулистый хиличурл с огромным топором.\\nОни используют Пиро слаймов, чтобы пропитать лезвие Пиро элементом и сделать свои удары ещё более смертоносными.\\nОбычно частая закалка оружия приводит к быстрому износу металла, однако сила хиличурлов настолько велика, что они способны нанести чудовищный урон даже затупленным оружием.",
         "Color": "Fire",
         "HP": 3.0,
         "HPCurve": 1,
@@ -5221,11 +5221,11 @@ var _Monsters = {
         "_id": 10203,
         "KingdomID": 1,
         "ClassID": 101020,
-        "Name": "Rock Shieldwall Mitachurl",
+        "Name": "Митачурл с каменным щитом",
         "Title": [
-            "Mitachurl: Rock Shieldwall"
+            "Митачурл: Каменный щит"
         ],
-        "Desc": "A muscular hilichurl that uses a rock as a shield.\nFighting and eating meat are the two most important things to hilichurls, because those are what make them grow stronger.\nAll young hilichurls dream of growing up to become a big and strong mitachurl, because that way they can eat more meat, fight more battles, and wield those (almost) impregnable giant rock shields.",
+        "Desc": "Мускулистый хиличурл с огромным каменным щитом.\\nБорьба и поедание мяса - два главных занятия для хиличурлов, потому что именно они делают их сильнее.\\nВсе юные хиличурлы мечтают вырасти и стать большими и сильными митачурлами, потому что так они смогут побеждать в большем количестве сражений, есть больше мяса и носить (почти) непробиваемые щиты.",
         "Color": "Rock",
         "HP": 3.0,
         "HPCurve": 1,
@@ -5273,11 +5273,11 @@ var _Monsters = {
         "_id": 10204,
         "KingdomID": 1,
         "ClassID": 101021,
-        "Name": "Frostarm Lawachurl",
+        "Name": "Лавачурл с инеевым панцирем",
         "Title": [
-            "Ice Sealed Lawachurl"
+            "Заключённый во льдах"
         ],
-        "Desc": "A mysterious \"lord\" of hilichurls that stalks the snow and fog.\nThis huge hilichurl is referred to as a \"lawa\" by its brethren. Its body, honed to the very limit, almost seems to blend into its Cryo-filled environment, and its stoic nobility is like that of the frozen northland rivers.",
+        "Desc": "Загадочный «вождь» хиличурлов притаился в тумане и в снегах.\\nЭтого огромного хиличурла собратья называют «лава». Его натренированное до предела тело практически сливается с наполненной Крио элементом окружающей средой. Благородство его неуклонности подобно замёрзшим северным рекам.",
         "Color": "Ice",
         "HP": 9.0,
         "HPCurve": 1,
@@ -5368,11 +5368,11 @@ var _Monsters = {
         "_id": 10205,
         "KingdomID": 1,
         "ClassID": 101021,
-        "Name": "Stonehide Lawachurl",
+        "Name": "Лавачурл с каменным панцирем",
         "Title": [
-            "Stone Sealed Lawachurl"
+            "Заключённый в камне"
         ],
-        "Desc": "A mysterious \"lord\" of hilichurls that walks between a thousand peaks.\nThis huge hilichurl is referred to as a \"lawa\" by its brethren. The abundant Geo energies in the environment have become part of their flesh, blood, and skin, which look as if they were chiseled out of mountain rock.",
+        "Desc": "Загадочный «вождь», обитающий среди тысячи скал.\\nЭтого огромного хиличурла собратья называют «лава». Избыточная Гео энергия стала частью их плоти, поэтому они словно высечены из камня.",
         "Color": "Rock",
         "HP": 9.0,
         "HPCurve": 1,
@@ -5462,11 +5462,11 @@ var _Monsters = {
         "_id": 10206,
         "KingdomID": 1,
         "ClassID": 101020,
-        "Name": "Ice Shieldwall Mitachurl",
+        "Name": "Митачурл с ледяным щитом",
         "Title": [
-            "Mitachurl: Ice Shieldwall"
+            "Митачурл: Ледяной щит"
         ],
-        "Desc": "A muscular hilichurl that uses solid ice as a shield, wielding it in battle.\nReason normally dictates that large creatures that see a lot of action should burn through a great number of calories to sustain themselves. As such, the present-day El Musk has proposed the \"Mitachurl Index.\" This index correlates the percentage of mitachurls within the hilichurl population to the stability and success of hilichurl foraging activity.",
+        "Desc": "Мускулистый хиличурл с огромным ледяным щитом.\\nМожно предположить, что такие крупные создания должны сжигать огромное количество калорий, чтобы поддерживать свой организм. Эл Маск предложил концепцию «индекса Митачурла». Данный индекс указывает процентное содержание митачурлов в популяции хиличурлов, при котором данной популяции будет хватать ресурсов для пропитания.",
         "Color": "Ice",
         "HP": 3.0,
         "HPCurve": 1,
@@ -5514,11 +5514,11 @@ var _Monsters = {
         "_id": 10207,
         "KingdomID": 1,
         "ClassID": 101020,
-        "Name": "Crackling Axe Mitachurl",
+        "Name": "Митачурл с электрическим топором",
         "Title": [
-            "Mitachurl: Crackling Axe"
+            "Митачурл: Электрический топор"
         ],
-        "Desc": "Muscular hilichurls who wield large, two-handed axes.\nAttacks with large strikes and uses Electro Slimes to infuse their axes with Electro. Their blows are very lethal.\nAxes forged from steel are highly conductive material. The image of those tall and strong Crackling Axe Mitachurls holding their axes up to summon lightning is quite majestic to the hilichurls.",
+        "Desc": "Мускулистый хиличурл с огромным топором.\\nОни используют Электро слаймов, чтобы пропитать лезвие Электро элементом и сделать свои удары ещё более смертоносными.\\nВыкованный из стали топор отлично накапливает энергию Электро. Огромный митачурл с Электро топором, вызывающий молнии, - очень величественное зрелище для хиличурлов.",
         "Color": "Elec",
         "HP": 3.0,
         "HPCurve": 1,
@@ -5566,11 +5566,11 @@ var _Monsters = {
         "_id": 10208,
         "KingdomID": 1,
         "ClassID": 101021,
-        "Name": "Thunderhelm Lawachurl",
+        "Name": "Лавачурл с громовым шлемом",
         "Title": [
-            "Storm Sealed Lawachurl"
+            "Заключённый в шторме"
         ],
-        "Desc": "A mysterious \"lord\" of hilichurls that strides through the thunderstorm.\nThis huge hilichurl is referred to as \"Lawa\" by its brethren. Its giant body is so saturated with Electro energy that Elemental Energy seeps through the cracks in its body in the form of Electro Crystal growths.",
+        "Desc": "Загадочный «вождь» хиличурлов притаился в сердце грозы.\\nЭтого огромного хиличурла собратья называют «лава». Его натренированное до предела тело пропитано энергией Электро, а элементальная энергия прорастает сквозь трещины на его теле в виде Электро кристаллов.",
         "Color": "Elec",
         "HP": 9.0,
         "HPCurve": 1,
@@ -5667,11 +5667,11 @@ var _Monsters = {
         "_id": 10301,
         "KingdomID": 1,
         "ClassID": 10103,
-        "Name": "Hydro Samachurl",
+        "Name": "Гидро шамачурл",
         "Title": [
-            "Hydro Samachurl"
+            "Гидро шамачурл"
         ],
-        "Desc": "A wizened, mumbling hilichurl, one that chants of the power of Hydro.\nHilichurls especially gifted in commanding the elements who often reach the zenith of their skill in their twilight years. What sort of life would lead to such simple creatures being able to summon water and rains?",
+        "Desc": "Умудрённый опытом бормочущий хиличурл, который воспевает силы Гидро элемента.\\nХиличурлы, способные контролировать элементы, наиболее сильны на закате своих лет. Какую жизнь должны были прожить эти примитивные существа, чтобы научиться призывать дожди?",
         "Color": "Water",
         "HP": 1.0,
         "HPCurve": 1,
@@ -5719,11 +5719,11 @@ var _Monsters = {
         "_id": 10302,
         "KingdomID": 1,
         "ClassID": 10103,
-        "Name": "Dendro Samachurl",
+        "Name": "Дендро шамачурл",
         "Title": [
-            "Dendro Samachurl"
+            "Дендро шамачурл"
         ],
-        "Desc": "A wizened, mumbling hilichurl, one that awakens the might of Dendro.\nHilichurls especially gifted in commanding the elements who often reach the zenith of their skill in their twilight years. A grudge stirs beneath that mask, and poison ivy sprouts as hateful whispers issue forth from it.",
+        "Desc": "Умудрённый опытом бормочущий хиличурл, пробуждающий могущество Дендро.\\nХиличурлы, способные контролировать элементы, наиболее сильны на закате своих лет. Под маской скрывается злая гримаса, а злобный шёпот плетётся словно отравленный плющ.",
         "Color": "Grass",
         "HP": 1.0,
         "HPCurve": 1,
@@ -5771,11 +5771,11 @@ var _Monsters = {
         "_id": 10303,
         "KingdomID": 1,
         "ClassID": 10103,
-        "Name": "Anemo Samachurl",
+        "Name": "Анемо шамачурл",
         "Title": [
-            "Anemo Samachurl"
+            "Анемо шамачурл"
         ],
-        "Desc": "A wizened, mumbling hilichurl, one that spreads the message of Anemo.\nHilichurls especially gifted in commanding the elements who often reach the zenith of their skill in their twilight years. Their ability to command the flowing winds stems from dark, forgotten memories.",
+        "Desc": "Умудрённый опытом бормочущий хиличурл, восхваляющий мощь Анемо.\\nХиличурлы, способные контролировать элементы, наиболее сильны на закате своих лет. Их умение управлять потоками ветра проистекает из тёмных забытых воспоминаний.",
         "Color": "Wind",
         "HP": 1.0,
         "HPCurve": 1,
@@ -5823,11 +5823,11 @@ var _Monsters = {
         "_id": 10304,
         "KingdomID": 1,
         "ClassID": 10103,
-        "Name": "Geo Samachurl",
+        "Name": "Гео шамачурл",
         "Title": [
-            "Geo Samachurl"
+            "Гео шамачурл"
         ],
-        "Desc": "A wizened, mumbling hilichurl, one that listens to the strength of Geo.\nHilichurls especially gifted in commanding the elements who often reach the zenith of their skill in their twilight years. To the persevering mountains, these old hilichurls are but children, but their memories and experiences have guided them towards gaining power over rock and stone.",
+        "Desc": "Умудрённый опытом бормочущий хиличурл, познавший тайны Гео элемента.\\nХиличурлы, способные контролировать элементы, наиболее сильны на закате своих лет. В сравнении с тысячелетними горами эти старые хиличурлы всего лишь дети, но их опыт и воспоминания позволили им обуздать силу скал и камней.",
         "Color": "Rock",
         "HP": 1.0,
         "HPCurve": 1,
@@ -5875,11 +5875,11 @@ var _Monsters = {
         "_id": 10305,
         "KingdomID": 1,
         "ClassID": 10103,
-        "Name": "Cryo Samachurl",
+        "Name": "Крио шамачурл",
         "Title": [
-            "Cryo Samachurl"
+            "Крио шамачурл"
         ],
-        "Desc": "A wizened, mumbling hilichurl, one that calls upon the bite of Cryo.\nHilichurls especially gifted in commanding the elements who often reach the zenith of their skill in their twilight years. These shamans remember the frosty chants and are even more skilled in the art of using them to entrap their foes.",
+        "Desc": "Умудрённый опытом бормочущий хиличурл, взывающий к силе Крио.\\nХиличурлы, способные контролировать элементы, наиболее сильны на закате своих лет. Эти шаманы помнят древние морозные заклинания и используют их, чтобы сковывать своих врагов во льду.",
         "Color": "Ice",
         "HP": 1.0,
         "HPCurve": 1,
@@ -5927,11 +5927,11 @@ var _Monsters = {
         "_id": 10306,
         "KingdomID": 1,
         "ClassID": 10103,
-        "Name": "Electro Samachurl",
+        "Name": "Электро шамачурл",
         "Title": [
-            "Electro Samachurl"
+            "Электро шамачурл"
         ],
-        "Desc": "A wizened, mumbling Hilichurl, one that prays to Electro.\nHilichurls especially gifted in commanding elements who often reach the zenith of their skill in their twilight years. Since they possess such advanced skill in creating electricity and summoning thunder, you may as well use the crackling sound to compose an elegy.",
+        "Desc": "Умудрённый опытом бормочущий хиличурл, взывающий к силе Электро.\\nХиличурлы, способные контролировать элементы, наиболее сильны на закате своих лет. Поскольку они обладают высоким мастерством и могут служить проводниками молнии, они могут написать песню из раскатов грома.",
         "Color": "Elec",
         "HP": 1.0,
         "HPCurve": 1,
@@ -5979,11 +5979,11 @@ var _Monsters = {
         "_id": 10401,
         "KingdomID": 1,
         "ClassID": 10104,
-        "Name": "Anemo Hilichurl Rogue",
+        "Name": "Анемо хиличурл-изгой",
         "Title": [
-            "The Eternal Outsider"
+            "Вечный чужак"
         ],
-        "Desc": "Hilichurl wanderers who do not belong to any hilichurl tribe. It almost seems as if they are searching for the fated genesis of their kind, seeking to uncover some bygone splendor that once belonged to their people.\nIf these monsters capable of only crude language and bereft of missing history could record their own epics and legends, the hilichurl wanderers would be the heroes in said tales.",
+        "Desc": "Хиличурлы-изгои не привязаны ни к какому конкретному племени. Кажется, будто они пытаются отыскать истоки судьбы и найти потерянную славу.\\nЕсли бы у этих монстров, которые общаются на простом языке и не имеют письменного наследия, были баллады и легенды, то они сами были бы в них главными героями.",
         "Color": "Wind",
         "HP": 2.5,
         "HPCurve": 2,
@@ -6063,11 +6063,11 @@ var _Monsters = {
         "_id": 10402,
         "KingdomID": 1,
         "ClassID": 10104,
-        "Name": "Hydro Hilichurl Rogue",
+        "Name": "Гидро хиличурл-изгой",
         "Title": [
-            "The Eternal Outsider"
+            "Вечный чужак"
         ],
-        "Desc": "Hilichurl wanderers unaffiliated with any specific tribe. They can often be found roving the wilds as if in voluntary exile.\nThey may also lend their aid to other hilichurls or hilichurl tribes for various reasons and go their separate ways afterward. They seem to possess a higher level of intelligence than commonplace hilichurls.",
+        "Desc": "Хиличурлы-изгои не привязаны ни к какому конкретному племени. Они бродят по дикой местности, словно отправившись в самовольную ссылку.\\nИногда они по разным причинам помогают нуждающимся в помощи отдельным хиличурлам или племенам, а затем уходят, выполнив свою миссию. По сравнению с обычными хиличурлами хиличурлы-изгои, кажется, обладают более развитым интеллектом.",
         "Color": "Water",
         "HP": 2.5,
         "HPCurve": 2,
@@ -6149,11 +6149,11 @@ var _Monsters = {
         "_id": 20101,
         "KingdomID": 2,
         "ClassID": 10201,
-        "Name": "Pyro Abyss Mage",
+        "Name": "Пиро маг Бездны",
         "Title": [
-            "Pyrochanter"
+            "Пиро певец"
         ],
-        "Desc": "Abyss creatures who command the power of Pyro in battle.\nFor unknown reasons, Abyss Mages are able to communicate with the hilichurls, thus enabling them to manipulate their minds easily. They say that Abyss Mages utter a long-forgotten language from which they draw magical power.",
+        "Desc": "Маги Бездны, которые сражаются с помощью Пиро магии.\\nПо неизвестным причинам маги Бездны могут общаться с хиличурлами, что позволяет им легко манипулировать их разумом. Они говорят на давно забытом языке, из которого черпают свои волшебные силы.",
         "Color": "Fire",
         "HP": 2.0,
         "HPCurve": 1,
@@ -6221,11 +6221,11 @@ var _Monsters = {
         "_id": 20102,
         "KingdomID": 2,
         "ClassID": 10201,
-        "Name": "Cryo Abyss Mage",
+        "Name": "Крио маг Бездны",
         "Title": [
-            "Cryochanter"
+            "Крио певец"
         ],
-        "Desc": "Abyss creatures that call upon Cryo in battle.\nThough they dabble with great power and can even create icicles by condensing and freezing water vapor in the atmosphere, their bodies are very vulnerable in and of themselves. Once their protective barrier has been broken, they are at your mercy.",
+        "Desc": "Создание Бездны, способное использовать в бою Крио силы.\\nОни наделены огромной мощью и даже могут создавать сосульки из рассеянной в атмосфере воды, однако их хрупкие тела весьма уязвимы. Как только падёт их защитный барьер, они начнут молить вас о пощаде.",
         "Color": "Ice",
         "HP": 2.0,
         "HPCurve": 1,
@@ -6299,11 +6299,11 @@ var _Monsters = {
         "_id": 20103,
         "KingdomID": 2,
         "ClassID": 10201,
-        "Name": "Hydro Abyss Mage",
+        "Name": "Гидро маг Бездны",
         "Title": [
-            "Hydrochanter"
+            "Гидро певец"
         ],
-        "Desc": "Abyss creatures that utilize Hydro energy in battle.\nStories circulate among adventurers that Abyss Mages are at the lowest rung of the Abyss Order's hierarchy and that they roam the various lands to scheme fell deeds of destruction. Though they also often make fun of these Abyss Mages, saying that the most harm they can do is to cause rheumatism or a common cold, their power is not to be underestimated.",
+        "Desc": "Порождение Бездны, использующее Гидро энергию в сражениях.\\nСреди искателей приключений бытует мнение, что маги Бездны находятся на дне иерархии Ордена Бездны. Они скитаются по разным уголкам континента и стремятся уничтожить всё. Приключенцы часто шутят про этих магов и говорят, что они способны вызвать лишь простуду или ревматизм. Но не стоит недооценивать опасность этих созданий.",
         "Color": "Water",
         "HP": 2.0,
         "HPCurve": 1,
@@ -6371,11 +6371,11 @@ var _Monsters = {
         "_id": 20104,
         "KingdomID": 2,
         "ClassID": 10201,
-        "Name": "Electro Abyss Mage",
+        "Name": "Электро маг Бездны",
         "Title": [
-            "Electrochanter"
+            "Электро певец"
         ],
-        "Desc": "Abyss creatures that utilize Electro in battles.\nWhile studying at the Akademiya, researcher Alva Nikola once conducted a systematic study of the methods by which Electro Abyss Mages manipulate Electro and came up with a theoretical weapon known as the Nikola Coil. However, it has yet to be put into practice. Some say that his research materials were eaten during a fungal infestation.",
+        "Desc": "Чудовища из Бездны, использующие энергию Электро в бою.\\nВо время обучения в Академии, исследователь Никола Альва однажды провёл систематическое исследование модели энергии Электро, используемой магами Бездны, и придумал теоретическое оружие, под названием «Катушка Николы». Но оно так и не было реализовано на практике. По одной из версий, материалы его исследований были съедены грибковыми монстрами во время потопа.",
         "Color": "Elec",
         "HP": 2.0,
         "HPCurve": 1,
@@ -6455,11 +6455,11 @@ var _Monsters = {
         "_id": 20201,
         "KingdomID": 2,
         "ClassID": 10202,
-        "Name": "Abyss Herald: Wicked Torrents",
+        "Name": "Вестник Бездны: Злые течения",
         "Title": [
-            "Dark Usher of Wicked Torrents"
+            "Тёмная аура Воронки"
         ],
-        "Desc": "Servants of the Abyss Order that use Hydro in combat.\nThese silent figures are the vanguard of the Abyss, brandishing Tidal Blades that can engulf everything in an instant, crumpling armor and obliterating heretics. They shall bring preordained damnation upon the foolish masses.",
+        "Desc": "Чудовище Ордена Бездны, способное использовать в бою силы Гидро.\\nЭти молчаливые создания - авангард Бездны. Их Клинки прибоя сметают всё на своём пути, сокрушая доспехи и истребляя еретиков. Беспечным глупцам не уйти от предначертанного судьбой наказания.",
         "Color": "Water",
         "HP": 8.0,
         "HPCurve": 1,
@@ -6555,11 +6555,11 @@ var _Monsters = {
         "_id": 20202,
         "KingdomID": 2,
         "ClassID": 10202,
-        "Name": "Abyss Herald: Frost Fall",
+        "Name": "Вестник Бездны: Наступление хлада",
         "Title": [
-            "Emissary of Frigid Blades"
+            "Посланник ледяных клинков"
         ],
-        "Desc": "A monster from the Abyss Order that wields frigid, icy blades in battle.\nJust as there are saints who will spread and glorify the profound gospel, there are envoys who must correct any twisted strains and remove any dissonance.\nPeople often say that steel feels like ice as it pierces the body, but this dark frost is said to freeze even the soul.",
+        "Desc": "Чудовище ордена Бездны, которое бьётся ледяными клинками.\\nКак есть святые, которые распространяют и прославляют истинные проповеди, так есть и посланники, которые исправляют искажения и устраняют диссонансы.\\nГоворят, что сталь ощущается как воплощение стужи, когда пронзает тело, но этот тёмный лёд, по слухам, замораживает даже душу.",
         "Color": "Ice",
         "HP": 8.0,
         "HPCurve": 1,
@@ -6661,11 +6661,11 @@ var _Monsters = {
         "_id": 20301,
         "KingdomID": 2,
         "ClassID": 10202,
-        "Name": "Abyss Lector: Violet Lightning",
+        "Name": "Чтец Бездны: Пурпурная молния",
         "Title": [
-            "Evangelist of Striking Thunder"
+            "Гонец Молнии"
         ],
-        "Desc": "A monster who serves the Abyss Order and commands lightning while singing the praises of the darkness.\nThese are the evangelists and the scholars of the Abyss. Their violent lightning strikes the hearts of unbelievers with dark wisdom, warped by the shadowy depths of an eternal night, its violet glow proclaiming the existence of a great power that corrodes human intellect.",
+        "Desc": "Чудовище Ордена Бездны, возносящее хвалу тьме и обуздавшее силы Электро.\\nОни - учёные и проповедники Бездны. Заставляя от раскатов грома дрожать бездонные ночи, они чёрной слизью мудрости наполняют сердца неверующих, а бесчисленными вспышками молний возвещают, что великие силы, разъедающие человеческий разум, совсем рядом.",
         "Color": "Elec",
         "HP": 8.0,
         "HPCurve": 1,
@@ -6752,11 +6752,11 @@ var _Monsters = {
         "_id": 20302,
         "KingdomID": 2,
         "ClassID": 10202,
-        "Name": "Abyss Lector: Fathomless Flames",
+        "Name": "Чтец Бездны: Пламя бездны",
         "Title": [
-            "The Devouring Benthic Flame"
+            "Пожирающее пламя тьмы"
         ],
-        "Desc": "Wielders of abyssal fire who pursue the meaning behind texts and scriptures. Is a member of the Abyss Order.\nThe surface people have a slightly distorted understanding of what their name means, calling them \"Lectors,\" when their name can also mean \"exegete.\" Reading the word of grace grants them great power.",
+        "Desc": "Управляющий огнём Бездны монстр, который стремится постигнуть смысл магических писаний. Принадлежит ордену Бездны.\\nОбычные люди называют этих существ «Чтецами», но истинное значение их прозвища несколько иное. «Чтец» также означает «учёный». Они считают, что чтение магических писаний делает их сильнее.",
         "Color": "Fire",
         "HP": 8.0,
         "HPCurve": 1,
@@ -6843,11 +6843,11 @@ var _Monsters = {
         "_id": 20401,
         "KingdomID": 2,
         "ClassID": 10204,
-        "Name": "Rockfond Rifthound Whelp",
+        "Name": "Щенок Разрыва: Камнегрыз",
         "Title": [
-            "Gap-Infiltrating Aliens"
+            "Зверь, проникающий в щели"
         ],
-        "Desc": "A beast with monstrous blood that is capable of eroding the boundaries of the world. \"Gold\" classified them as \"Alfisol.\"\nThey follow the encroaching abyss to devour the elements. Fortunately, there are few of them left now in this world.",
+        "Desc": "Звери с демонической кровью, способные стирать границы между мирами. «Золото» классифицирует их как «Элювий».\\nОни следуют за надвигающейся бездной, чтобы пожирать стихии. К счастью, в этом мире их осталось немного.",
         "Color": "Rock",
         "HP": 1.2,
         "HPCurve": 2,
@@ -6923,11 +6923,11 @@ var _Monsters = {
         "_id": 20402,
         "KingdomID": 2,
         "ClassID": 10204,
-        "Name": "Thundercraven Rifthound Whelp",
+        "Name": "Щенок Разрыва: Громоед",
         "Title": [
-            "Gap-Infiltrating Aliens"
+            "Зверь, проникающий в щели"
         ],
-        "Desc": "A beast with monstrous blood that is capable of eroding the boundaries of the world. \"Gold\" classified them as \"Alfisol.\"\nIn times long gone, when giant monstrous beasts descended, large swarms of these hounds would go before them to deliquesce the borders of the world and open the way.",
+        "Desc": "Звери с демонической кровью, способные стирать границы между мирами. «Золото» классифицирует их как «Альфисол».\\nВ ушедшую эпоху, когда на землю спускались гигантские чудовища, множество гончих шли перед ними, чтобы разорвать границы между мирами и открыть путь.",
         "Color": "Elec",
         "HP": 1.2,
         "HPCurve": 2,
@@ -7003,11 +7003,11 @@ var _Monsters = {
         "_id": 20501,
         "KingdomID": 2,
         "ClassID": 10204,
-        "Name": "Rockfond Rifthound",
+        "Name": "Гончая Разрыва: Камнегрыз",
         "Title": [
-            "Gap-Infiltrating Aliens"
+            "Зверь, проникающий в щели"
         ],
-        "Desc": "A beast with monstrous blood that is capable of eroding the boundaries of the world. They were created by \"Gold.\"\nThey do display certain biological behaviors similar to those of real wolves. Perhaps they feel jealousy towards these their \"next of kin,\" and dream of replacing them someday.",
+        "Desc": "Звери с демонической кровью, способные стереть границы между мирами. Создания «Золота».\\nОни демонстрируют повадки, похожие на повадки настоящих волков. Возможно, они испытывают ревность к своим «ближайшим родственникам» и мечтают когда-нибудь заменить их.",
         "Color": "Rock",
         "HP": 3.5,
         "HPCurve": 2,
@@ -7097,11 +7097,11 @@ var _Monsters = {
         "_id": 20502,
         "KingdomID": 2,
         "ClassID": 10204,
-        "Name": "Thundercraven Rifthound",
+        "Name": "Гончая Разрыва: Громоед",
         "Title": [
-            "Gap-Infiltrating Aliens"
+            "Зверь, проникающий в щели"
         ],
-        "Desc": "A beast with monstrous blood that is capable of eroding the boundaries of the world. They were created by \"Gold.\"\nOnce upon a time, they ran riot across the continent, but they went extinct for a time due to resistance and mass hunts. Recently, however, they have re-emerged. The pack of black wolves that now threaten Springvale and Wolvendom are such creatures.",
+        "Desc": "Звери с демонической кровью, способные стереть границы между мирами. Создания «Золота».\\nВ прошлом они сеяли хаос по всему континенту, пока на них не началась массовая охота. Но недавно они снова появились. Стая чёрных волков, угрожавшая Спрингвейлу и Вольфендому - это они!",
         "Color": "Elec",
         "HP": 3.5,
         "HPCurve": 2,
@@ -7191,11 +7191,11 @@ var _Monsters = {
         "_id": 20601,
         "KingdomID": 2,
         "ClassID": 10204,
-        "Name": "Golden Wolflord",
+        "Name": "Золотой волчий вожак",
         "Title": [
-            "Nameless King of the Rift"
+            "Безымянный король Разрыва"
         ],
-        "Desc": "Hailing from a dark world, this ruler of the black wolves has the power to call upon its followers, its hidden claws, to dissolve space itself and forge a rift through which it may enter.\nThe Wolflord has no name, for it was but one of \"Gold\"'s unintentional creations, and that is precisely why it is obsessed with invading worlds that do not belong to it and making a name for itself.\nThat said, the wolf pack is far from unintelligent. After suffering a defeat in its previous invasion, a deserted island where no humans or protectors dwell has been selected for them to prepare for their lord's descent.",
+        "Desc": "Прибывший из наполненного мраком мира вожак чёрных волков, способный призывать странных тварей со скрытыми когтями. Они разрывают пространство и создают брешь для прохода вожака.\\nВолчьему вожаку не было дано имя, поскольку он случайное творение «Золота». Именно поэтому он одержим захватом миров, которые ему не принадлежат. Он намерен завоевать себе имя.\\nНо волки отнюдь не глупы. Потерпев при последней попытке захвата поражение, для сошествия своего повелителя они выбрали отдалённый остров, необитаемый и незащищённый.",
         "Color": "Rock",
         "HP": 6.0,
         "HPCurve": 2,
@@ -7243,11 +7243,11 @@ var _Monsters = {
         "_id": 20701,
         "KingdomID": 2,
         "ClassID": 10207,
-        "Name": "Shadowy Husk: Standard Bearer",
+        "Name": "Чёрный доспех: Знаменосец",
         "Title": [
-            "The Black Serpent Knights' End"
+            "Кончина Рыцарей Чёрного Змея"
         ],
-        "Desc": "A pitch-dark soldier. Once a proud warrior of an ancient underground nation, it has now lost any awareness of memory.\nBut even so, it holds the banner of the royal house aloft into battle. Though it has forgotten its comrades or any royal blessing they might have been given, it will never lay this banner down.",
+        "Desc": "Потемневший солдат. Когда-то он был гордым воином древнего подземного царства, но теперь утратил разум и память.\\nНесмотря на это, он сражается с высоко поднятым знаменем королевского дома. Пусть уже забыт облик соратников и благословение королевской семьи, но никогда не спустится его флаг.",
         "Color": "Fire",
         "HP": 2.5,
         "HPCurve": 2,
@@ -7305,11 +7305,11 @@ var _Monsters = {
         "_id": 20702,
         "KingdomID": 2,
         "ClassID": 10207,
-        "Name": "Shadowy Husk: Line Breaker",
+        "Name": "Чёрный доспех: Штурмовик",
         "Title": [
-            "The Black Serpent Knights' End"
+            "Кончина Рыцарей Чёрного Змея"
         ],
-        "Desc": "A pitch-dark soldier. Once a proud warrior of an ancient underground nation, it no longer has any \"intelligence\" that it may still be called \"human.\"\nYet the desire to destroy the foe and plunge into battle to defend others is etched into this empty suit of armor, even if no one remains to tell it where the enemy is or who or what exactly must be defended.",
+        "Desc": "Потемневший солдат. Некогда гордый воин древних подземелий, утративший человеческий разум.\\nЖелание уничтожить врага и защищаться, казалось бы, высечено в этой пустой оболочке, даже если не осталось никого, кто мог бы сказать, где враг и что защищать.",
         "Color": "Water",
         "HP": 3.0,
         "HPCurve": 2,
@@ -7379,11 +7379,11 @@ var _Monsters = {
         "_id": 20703,
         "KingdomID": 2,
         "ClassID": 10207,
-        "Name": "Shadowy Husk: Defender",
+        "Name": "Чёрный доспех: Гвардеец",
         "Title": [
-            "The Black Serpent Knights' End"
+            "Кончина Рыцарей Чёрного Змея"
         ],
-        "Desc": "A pitch-dark soldier. Once a proud warrior of an ancient underground nation, it is now nothing but a husk that only bears memories of battle.\nAll shall decay in the end, and this is all that is left of the Black Serpent Knights amidst the merciless march of their sins, curses, and time itself.",
+        "Desc": "Потемневший солдат. Некогда гордый воин древних подземелий, но теперь это лишь пустая оболочка с воспоминаниями о битве.\\nВ конце всё сущее придёт в упадок. Эта пустая оболочка - то, во что превратился Рыцарь Чёрного Змея под гнётом греха, проклятия и времени.",
         "Color": "Ice",
         "HP": 2.0,
         "HPCurve": 2,
@@ -7441,11 +7441,11 @@ var _Monsters = {
         "_id": 20801,
         "KingdomID": 2,
         "ClassID": 10207,
-        "Name": "Black Serpent Knight: Windcutter",
+        "Name": "Рыцарь Чёрного Змея: Разрезающий ветер",
         "Title": [
-            "\"Once Upon a Gentle Wind...\""
+            "«Некогда ступавший по бризу...»"
         ],
-        "Desc": "A guard of some standing in the court, sundering the foes of the nation's rulers using a sword art known as \"Truthseeker.\"\nThe Twilight Sword was once one of their number. That realm's glory has been extinguished, never again to be reclaimed.",
+        "Desc": "Высокопоставленные императорские гвардейцы расправлялись с врагами правителей с помощью фехтовального искусства, известного под названием «Искатель истины».\\nСумеречный Меч некогда был из их числа. Но слава этих земель угасла, и прошлого уже не вернуть.",
         "Color": "Wind",
         "HP": 3.5,
         "HPCurve": 2,
@@ -7523,11 +7523,11 @@ var _Monsters = {
         "_id": 20802,
         "KingdomID": 2,
         "ClassID": 10207,
-        "Name": "Black Serpent Knight: Rockbreaker Ax",
+        "Name": "Рыцарь Чёрного Змея: Крушащая камни секира",
         "Title": [
-            "\"Once Stood Against the Tide of Dark Waters Like Bedrock...\""
+            "«Когда-то сдерживал потоки чёрных вод, как скала...»"
         ],
-        "Desc": "A guard of some standing in the court, sundering the foes of the nation's rulers using a sword art known as \"Truthseeker.\"\nThough Truthseeker is, strictly speaking, a sword art, its teachings can also be used with various other weapons — and in the realm's darkest hour, those who had to protect their homeland had little room to be fussy anyway.",
+        "Desc": "Важный придворный гвардеец, уничтожающий врагов королевского дома с помощью искусства боя на мечах, известного как «Искатель истины».\\nХотя Искатель истины - это, строго говоря, искусство боя на мечах, но оно применимо и к другим видам оружия. В самый тёмный для королевства час у защитников родины выбор не слишком велик.",
         "Color": "Rock",
         "HP": 4.0,
         "HPCurve": 2,
@@ -7617,11 +7617,11 @@ var _Monsters = {
         "_id": 21001,
         "KingdomID": 2,
         "ClassID": 10210,
-        "Name": "Iniquitous Baptist - Invoker of Flame, Frost, and Fulmination",
+        "Name": "Чудовищный креститель: Призывающий пламя, льды и молнии",
         "Title": [
-            "The Guide to the Dark Paradise"
+            "Проводник тёмного рая"
         ],
-        "Desc": "A monster from the Abyss that wields multiple types of Elemental Power and has gained extra limbs from its \"evolution.\"\n\n<i>\"The nature of the 'Abyss' is essentially irreconcilable with the elements. However, even the elements of gods can be entrapped and distorted before they are subsumed to become tools of the abyssal will. Just judging from outcomes and practical use, \"Abyssal powers\" seem little different from elemental items, from ones as paltry as the Treasure Hoarders' elemental containers to those as powerful as Visions...\"</i>\n—Notes left behind in Hangeh Afrasiyab by someone.",
+        "Desc": "Монстры Бездны, которые управляют силой нескольких элементов и в процессе эволюции приобрели дополнительные конечности.\\n\\n<i>По своей сути Бездна несовместима с элементами. Даже элемент, обладающий чудесной силой, она затянет и видоизменит, превратив в орудие воли глубин. По своему влиянию так называемая Бездна, возможно, мало отличается от сосуда в руках Похитителей сокровищ или даже Глаза Бога...</i>\\n—— Записки, оставленные кем-то в Ханг-е Афрасиаб",
         "UseCustomColorName": true,
         "HP": 5.0,
         "HPCurve": 2,
@@ -7723,11 +7723,11 @@ var _Monsters = {
         "_id": 21002,
         "KingdomID": 2,
         "ClassID": 10210,
-        "Name": "Iniquitous Baptist - Bringer of Frost, Flood, and Flame",
+        "Name": "Чудовищный креститель: Несущий потоп, пламя и льды",
         "Title": [
-            "The Guide to the Dark Paradise"
+            "Проводник тёмного рая"
         ],
-        "Desc": "A monster from the Abyss that wields multiple types of Elemental Power and has gained extra limbs from its \"evolution.\"\n\n<i>\"The nature of the 'Abyss' is essentially irreconcilable with the elements. However, even the elements of gods can be entrapped and distorted before they are subsumed to become tools of the abyssal will. Just judging from outcomes and practical use, \"Abyssal powers\" seem little different from elemental items, from ones as paltry as the Treasure Hoarders' elemental containers to those as powerful as Visions...\"</i>\n—Notes left behind in Hangeh Afrasiyab by someone.",
+        "Desc": "Монстры Бездны, которые управляют силой нескольких элементов и в процессе эволюции приобрели дополнительные конечности.\\n\\n<i>По своей сути Бездна несовместима с элементами. Даже элемент, обладающий чудесной силой, она затянет и видоизменит, превратив в орудие воли глубин. По своему влиянию так называемая Бездна, возможно, мало отличается от сосуда в руках Похитителей сокровищ или даже Глаза Бога...</i>\\n—— Записки, оставленные кем-то в Ханг-е Афрасиаб",
         "UseCustomColorName": true,
         "HP": 5.0,
         "HPCurve": 2,
@@ -7823,11 +7823,11 @@ var _Monsters = {
         "_id": 21003,
         "KingdomID": 2,
         "ClassID": 10210,
-        "Name": "Iniquitous Baptist - Caller of Fulmination, Flame, and Flood",
+        "Name": "Чудовищный креститель: Заклинатель потопа, пламени и молний",
         "Title": [
-            "The Guide to the Dark Paradise"
+            "Проводник тёмного рая"
         ],
-        "Desc": "A monster from the Abyss that wields multiple types of Elemental Power and has gained extra limbs from its \"evolution.\"\n\n<i>\"The nature of the 'Abyss' is essentially irreconcilable with the elements. However, even the elements of gods can be entrapped and distorted before they are subsumed to become tools of the abyssal will. Just judging from outcomes and practical use, \"Abyssal powers\" seem little different from elemental items, from ones as paltry as the Treasure Hoarders' elemental containers to those as powerful as Visions...\"</i>\n—Notes left behind in Hangeh Afrasiyab by someone.",
+        "Desc": "Монстры Бездны, которые управляют силой нескольких элементов и в процессе эволюции приобрели дополнительные конечности.\\n\\n<i>По своей сути Бездна несовместима с элементами. Даже элемент, обладающий чудесной силой, она затянет и видоизменит, превратив в орудие воли глубин. По своему влиянию так называемая Бездна, возможно, мало отличается от сосуда в руках Похитителей сокровищ или даже Глаза Бога...</i>\\n—— Записки, оставленные кем-то в Ханг-е Афрасиаб",
         "UseCustomColorName": true,
         "HP": 5.0,
         "HPCurve": 2,
@@ -7923,11 +7923,11 @@ var _Monsters = {
         "_id": 21004,
         "KingdomID": 2,
         "ClassID": 10210,
-        "Name": "Iniquitous Baptist - Summoner of Flood, Frost, and Fulmination",
+        "Name": "Чудовищный креститель: Зовущий потоп, льды и молнии",
         "Title": [
-            "The Guide to the Dark Paradise"
+            "Проводник тёмного рая"
         ],
-        "Desc": "A monster from the Abyss that wields multiple types of Elemental Power and has gained extra limbs from its \"evolution.\"\n\n<i>\"The nature of the 'Abyss' is essentially irreconcilable with the elements. However, even the elements of gods can be entrapped and distorted before they are subsumed to become tools of the abyssal will. Just judging from outcomes and practical use, \"Abyssal powers\" seem little different from elemental items, from ones as paltry as the Treasure Hoarders' elemental containers to those as powerful as Visions...\"</i>\n—Notes left behind in Hangeh Afrasiyab by someone.",
+        "Desc": "Монстры Бездны, которые управляют силой нескольких элементов и в процессе эволюции приобрели дополнительные конечности.\\n\\n<i>По своей сути Бездна несовместима с элементами. Даже элемент, обладающий чудесной силой, она затянет и видоизменит, превратив в орудие воли глубин. По своему влиянию так называемая Бездна, возможно, мало отличается от сосуда в руках Похитителей сокровищ или даже Глаза Бога...</i>\\n—— Записки, оставленные кем-то в Ханг-е Афрасиаб",
         "UseCustomColorName": true,
         "HP": 5.0,
         "HPCurve": 2,
@@ -8030,11 +8030,11 @@ var _Monsters = {
         "_id": 21101,
         "KingdomID": 2,
         "ClassID": 10211,
-        "Name": "Large Shatterstone Breacher Primus",
+        "Name": "Большой камнедробящий протоген расщелин",
         "Title": [
-            "Otherworldly Agglomerated Organism"
+            "Суперорганизм из иного мира"
         ],
-        "Desc": "A strange life form that mostly appears in Elynas.\nMelusines perceive Breacher Primuses as harmless creatures, and many even find them completely adorable.\nThe visual perception of Melusines is very different from humans.",
+        "Desc": "Необычные живые существа, в основном появляющиеся рядом с Элинасом.\\nПо мнению мелюзин, протогены расщелин - безобидные существа, а кто-то даже считает их милыми.\\nВизуальное восприятие мелюзин сильно отличается от человеческого.",
         "Color": "Rock",
         "HP": 3.6,
         "HPCurve": 2,
@@ -8074,11 +8074,11 @@ var _Monsters = {
         "_id": 21102,
         "KingdomID": 2,
         "ClassID": 10211,
-        "Name": "Shatterstone Breacher Primus",
+        "Name": "Камнедробящий протоген расщелин",
         "Title": [
-            "Otherworldly Agglomerated Organism"
+            "Суперорганизм из иного мира"
         ],
-        "Desc": "A strange life form that mostly appears in Elynas.\nReceives a powerful shock from encountering ousia or pneuma energy, and thus Breacher Primuses can be driven away using this relatively nonaggressive and noninvasive means.",
+        "Desc": "Необычные живые существа, в основном появляющиеся рядом с Элинасом.\\nПолучают чувствительный удар при столкновении с энергией усии или пневмы. С помощью такого относительно неагрессивного и безвредного способа можно отгонять протогенов расщелин.",
         "Color": "Rock",
         "HP": 1.2,
         "HPCurve": 2,
@@ -8118,11 +8118,11 @@ var _Monsters = {
         "_id": 21103,
         "KingdomID": 2,
         "ClassID": 10211,
-        "Name": "Large Overgrown Breacher Primus",
+        "Name": "Большой прорастающий протоген расщелин",
         "Title": [
-            "Otherworldly Agglomerated Organism"
+            "Суперорганизм из иного мира"
         ],
-        "Desc": "A strange life form that mostly appears in Elynas.\nThe nature of a Breacher Primus defies known categories: Not animals, plants, Shroom-Kin, nor Elementals. The debate among scholars of Sumeru never formally reached a consensus on just what it is, until it was finally banned as a research topic. The reason is that based on the current system of knowledge, this problem is like \"the definitions presribed by language and the true nature of things,\" and it is impossible to have a meaningful, final answer.",
+        "Desc": "Необычные живые существа, в основном появляющиеся рядом с Элинасом.\\nПротогены расщелин выходят за рамки известных биологических видов: это не животные, не растения, не грибы и даже не элементальные создания. Споры между учёными Сумеру об их принадлежности к одному из видов так официально и не завершились, а затем и вовсе были запрещены как предмет научных исследований. Причина в том, что в рамках известного сейчас объёма человеческих знаний, этот вопрос, точно как «определение и сущность языка», невозможно трактовать однозначно.",
         "Color": "Grass",
         "HP": 4.2,
         "HPCurve": 2,
@@ -8162,11 +8162,11 @@ var _Monsters = {
         "_id": 21104,
         "KingdomID": 2,
         "ClassID": 10211,
-        "Name": "Overgrown Breacher Primus",
+        "Name": "Прорастающий протоген расщелин",
         "Title": [
-            "Otherworldly Agglomerated Organism"
+            "Суперорганизм из иного мира"
         ],
-        "Desc": "A strange life form that mostly appears in Elynas.\nIn Fontaine, the earliest recorded observations of a Breacher Primus appear shortly after the cataclysm. Records from the time show instances of Breacher Primuses both attacking and protecting humans.",
+        "Desc": "Необычные живые существа, в основном появляющиеся рядом с Элинасом.\\nСамые ранние зафиксированные наблюдения за протогенами расщелин появились вскоре после катастрофы. В записях того времени говорится как о случаях, когда протогены расщелин нападали на людей, так и о случаях, когда протогены расщелин становились на защиту людей.",
         "Color": "Grass",
         "HP": 1.5,
         "HPCurve": 2,
@@ -8206,11 +8206,11 @@ var _Monsters = {
         "_id": 30101,
         "KingdomID": 3,
         "ClassID": 10301,
-        "Name": "Fatui Skirmisher - Cryogunner Legionnaire",
+        "Name": "Застрельщик Фатуи: Крио бомбардир",
         "Title": [
-            "Fatui Skirmisher - Cryogunner Legionnaire"
+            "Застрельщик Фатуи: Крио бомбардир"
         ],
-        "Desc": "A soldier encased within a Fatui war machine.\nArmed with equipment that can control the elements to a certain extent, their guns are capable of firing jets of frost.\nThough this may confer elemental power beyond the ken of ordinary humans, that power may yet come at a price...",
+        "Desc": "Солдат, заключённый в боевой механизм Фатуи. Этот механизм способен до определённой степени контролировать стихийные элементы и позволяет пилоту стрелять струёй холода. Технический прогресс может наделить элементальной силой, недоступной обычным смертным, но он обязательно потребует свою цену...",
         "Color": "Ice",
         "HP": 4.0,
         "HPCurve": 1,
@@ -8255,11 +8255,11 @@ var _Monsters = {
         "_id": 30102,
         "KingdomID": 3,
         "ClassID": 10301,
-        "Name": "Fatui Skirmisher - Hydrogunner Legionnaire",
+        "Name": "Застрельщик Фатуи: Гидро бомбардир",
         "Title": [
-            "Fatui Skirmisher - Hydrogunner Legionnaire"
+            "Застрельщик Фатуи: Гидро бомбардир"
         ],
-        "Desc": "A soldier encased within a Fatui war machine.\nArmed with equipment that can control the elements to a certain extent, their guns are capable of firing jets of water.\nThese skirmishers do not question if they shall live or die as they advance into nations far from home to complete reconaissance missions and lay the groundwork for operations to come.",
+        "Desc": "Солдат, заключённый в боевой механизм Фатуи. Этот механизм способен до определённой степени контролировать стихийные элементы и позволяет пилоту стрелять струёй воды. Застрельщики Фатуи выполняют свои миссии глубоко в тылу врага, прокладывая путь для вторжения основных войск. Их не волнует, удастся ли вернуться на родину живыми или нет.",
         "Color": "Water",
         "HP": 3.0,
         "HPCurve": 1,
@@ -8304,11 +8304,11 @@ var _Monsters = {
         "_id": 30103,
         "KingdomID": 3,
         "ClassID": 10301,
-        "Name": "Fatui Skirmisher - Electrohammer Vanguard",
+        "Name": "Застрельщик Фатуи: Электро молотобоец",
         "Title": [
-            "Fatui Skirmisher - Electrohammer Vanguard"
+            "Застрельщик Фатуи: Электро молотобоец"
         ],
-        "Desc": "A sturdily-built skirmisher armed with an Electro-powered war-hammer.\nAs a Fatui soldier, one has access to munificent resources: salaries, armaments, and supplies.\nBut at the same time, it also means much time away from home and family and putting one's life in the hands of comrades one has never met.",
+        "Desc": "Крепкий застрельщик Фатуи, вооружённый молотом, который питается элементом Электро. Быть солдатом Фатуи имеет свои плюсы: высокое жалованье, широкий выбор вооружения, вкусный паёк. Но вдали от дома и близких им остаётся только доверить свою жизнь товарищам, которых они видят впервые.",
         "Color": "Elec",
         "HP": 4.0,
         "HPCurve": 1,
@@ -8353,11 +8353,11 @@ var _Monsters = {
         "_id": 30104,
         "KingdomID": 3,
         "ClassID": 10301,
-        "Name": "Fatui Skirmisher - Geochanter Bracer",
+        "Name": "Застрельщик Фатуи: Гео заклинатель",
         "Title": [
-            "Fatui Skirmisher - Geochanter Bracer"
+            "Застрельщик Фатуи: Гео заклинатель"
         ],
-        "Desc": "A skirmisher with the ability to generate a Geo Shield and defend their allies.\nUnlike the elite Mages and Agents, Fatui Skirmishers are soldiers of lesser individual might.\nTo complete their tasks and reduce losses in men and materiel, their tactics are thus more reliant on teamwork.",
+        "Desc": "Застрельщик Фатуи, способный генерировать щит Гео для защиты своих товарищей. Застрельщики Фатуи, в отличие от элитных агентов и магов, обладают гораздо меньшей боевой силой. Для выполнения поставленных задач им приходится чаще полагаться на командную работу.",
         "Color": "Rock",
         "HP": 3.0,
         "HPCurve": 1,
@@ -8402,11 +8402,11 @@ var _Monsters = {
         "_id": 30105,
         "KingdomID": 3,
         "ClassID": 10301,
-        "Name": "Fatui Skirmisher - Anemoboxer Vanguard",
+        "Name": "Застрельщик Фатуи: Анемо борец",
         "Title": [
-            "Fatui Skirmisher - Anemoboxer Vanguard"
+            "Застрельщик Фатуи: Анемо борец"
         ],
-        "Desc": "A skirmisher armed with the ability to manipulate Anemo and heal their comrades.\nThey departed from their motherland and did so for its sake. They left their family, yet gained allies to stick through thick and thin with.\n—Perhaps such thoughts are what get them through the unscrupulous work that their missions entail.",
+        "Desc": "Застрельщик Фатуи, способный управлять Анемо и поднимать павших товарищей. Они покинули дом во славу своей родины. Они оставили свои семьи позади, но взамен получили надёжных товарищей, с которыми им предстоит пройти сквозь огонь и воду. Возможно, именно эти мысли помогают им справляться с грязной работой, из которой состоят почти все их миссии.",
         "Color": "Wind",
         "HP": 3.0,
         "HPCurve": 1,
@@ -8445,11 +8445,11 @@ var _Monsters = {
         "_id": 30106,
         "KingdomID": 3,
         "ClassID": 10301,
-        "Name": "Fatui Skirmisher - Pyroslinger Bracer",
+        "Name": "Застрельщик Фатуи: Пиро мушкетёр",
         "Title": [
-            "Fatui Skirmisher - Pyroslinger Bracer"
+            "Застрельщик Фатуи: Пиро мушкетёр"
         ],
-        "Desc": "A Fatui soldier who wields a flaming gun.\nSkirmisher weapons can control the elements to a certain extent, and their combat tactics utilize elemental reactions.\nTheir ordnance and knowledge of squad-based combat thus constitute no small threat in battle.",
+        "Desc": "Застрельщик Фатуи, вооружённый огненным мушкетом. Оружие застрельщиков способно до определённой степени контролировать стихийные элементы, что позволяет им прибегнуть к помощи элементальных реакций. В бою застрельщики полагаются на своё передовое вооружение и тактические навыки, что делает их серьёзной угрозой для врага.",
         "Color": "Fire",
         "HP": 3.0,
         "HPCurve": 1,
@@ -8494,11 +8494,11 @@ var _Monsters = {
         "_id": 30201,
         "KingdomID": 3,
         "ClassID": 10302,
-        "Name": "Fatui Pyro Agent",
+        "Name": "Фатуи: Пиро агент",
         "Title": [
-            "Agent - Incinerating Blades"
+            "Агент: Сжигающие клинки"
         ],
-        "Desc": "A Fatui secret agent.\nThe duty of a Fatui agent is to settle debts — but not only those of a monetary or goods-in-kind nature.\nThey also ensure dues are paid when it comes to the principle of \"an eye for an eye.\" If there is one thing the Fatui are not known for, it is leniency, and whoever dares to oppose them will invoke the full force of their wrath.",
+        "Desc": "Тайный агент Фатуи.\\nОбязанность агента Фатуи заключается в погашении долгов, но не только денежных.\\nОн также следит, чтобы око было отдано за око вовремя. Фатуи известны не за свою снисходительность, поэтому тот, кто осмелится противиться им, накликает на себя весь их гнев.",
         "Color": "Fire",
         "HP": 5.0,
         "HPCurve": 1,
@@ -8547,11 +8547,11 @@ var _Monsters = {
         "_id": 30301,
         "KingdomID": 3,
         "ClassID": 10303,
-        "Name": "Fatui Electro Cicin Mage",
+        "Name": "Фатуи: Маг Электро цицинов",
         "Title": [
-            "Cicin Mage - Thunder Embracer"
+            "Маг цицинов: Объятья молнии"
         ],
-        "Desc": "A Fatui mage who can command Electro Cicins in battle. Their origins and what they look like under that mask are both mysteries.\nSimilarly to the way that Electro Cicins go crazy for Mist Grass, Cicin Mages take great pleasure in toying with their prey.",
+        "Desc": "Маг Фатуи, управляющий в бою Электро цицинами. Их происхождение так же загадочно, как и их скрывающиеся под маской лица.\\nЭлектро цицины сходят с ума от туманной травы, а сами призыватели цицинов теряют рассудок от игр со своей жертвой.",
         "Color": "Elec",
         "HP": 5.0,
         "HPCurve": 1,
@@ -8600,11 +8600,11 @@ var _Monsters = {
         "_id": 30401,
         "KingdomID": 3,
         "ClassID": 10303,
-        "Name": "Fatui Cryo Cicin Mage",
+        "Name": "Фатуи: Маг Крио цицинов",
         "Title": [
-            "Cicin Mage - Hoarfrost Wielder"
+            "Маг цицинов: Мастер изморози"
         ],
-        "Desc": "A Fatui mage who can command Cryo Cicins in battle. Their origins and what they look like under that mask are both mysteries.\nReason dictates that those who lack Visions should not be able to control the elements as these mages do. However, in addition to using Mist Grass to control the Cryo Cicins, they also boldly wield the might of frost. Seeing them as they wander the land in their seemingly aimless way, one can't help but wonder about the duty that must compel them...",
+        "Desc": "Маг Фатуи, управляющий в бою Крио цицинами. Их происхождение так же загадочно, как и их скрывающиеся под маской лица.\\nРазум подсказывает, что лишь носители Глаза Бога способны контролировать силу элементов так, как делают эти маги. Однако кроме использования туманной травы для контроля Крио цицинов, они умело управляются с мощью мороза. Кажется, они бесцельно скитаются по землям Тейвата, будто обременены каким-то долгом, который не могут вернуть...",
         "Color": "Ice",
         "HP": 5.0,
         "HPCurve": 1,
@@ -8653,11 +8653,11 @@ var _Monsters = {
         "_id": 30501,
         "KingdomID": 3,
         "ClassID": 10305,
-        "Name": "Mirror Maiden",
+        "Name": "Зеркальная дева Фатуи",
         "Title": [
-            "Snezhnayan Maiden - Mirror Envoy"
+            "Зеркальная дева Фатуи: Посланница водной глади"
         ],
-        "Desc": "A Fatui mage who can command a Hydro Mirror in battle. Her posture is highly dignified, as if she is one who worships a god.\nThe Hydro Mirror she manipulates lures those enchanted by her to willingly fall for her illusion. Nothing seems to escape her ears. No one knows what those covered eyes have seen, nor what kind of obsession might be reflected in them...",
+        "Desc": "Дева Фатуи, которая может управлять Гидро зеркалом. Она держится в высшей степени величественно, будто она поклоняется богам.\\nИзящно манипулирует Гидро зеркалом, заманивая тех, кто поддаётся её чарам. Ничто не может ускользнуть от её слуха. Неизвестно, что видели эти прикрытые глаза, и что за наваждение отразится в них...",
         "Color": "Water",
         "HP": 3.0,
         "HPCurve": 2,
@@ -8697,11 +8697,11 @@ var _Monsters = {
         "_id": 30601,
         "KingdomID": 3,
         "ClassID": 10306,
-        "Name": "Frost Operative",
+        "Name": "Оперативник мороза",
         "Title": [
-            "Rimesword Servant"
+            "Слуга: Меч инея"
         ],
-        "Desc": "An elite agent among the Fatui.\nSelected while still children, they can only become an \"Operative\" after many long years of training and teaching, after countless rounds have winnowed the field. They are the most outstanding soldiers among the Fatui, with extraordinary skill and unswerving loyalty.",
+        "Desc": "Элита среди Фатуи.\\nИх вербуют ещё в детстве, но настоящими «оперативниками» они становятся лишь после долгих лет тренировок и обучения, после бесчисленных этапов отбора. Это самые выдающиеся воины среди Фатуи, обладающие необыкновенным мастерством и абсолютной преданностью.",
         "Color": "Ice",
         "HP": 4,
         "HPCurve": 2,
@@ -8770,11 +8770,11 @@ var _Monsters = {
         "_id": 30602,
         "KingdomID": 3,
         "ClassID": 10306,
-        "Name": "Wind Operative",
+        "Name": "Оперативник ветра",
         "Title": [
-            "Gale-Lily Servant"
+            "Слуга: Ландыш бури"
         ],
-        "Desc": "An elite agent among the Fatui.\n\"Operatives\" have no ordinary military rank among the Fatui. Based on their orders and the content of their missions, they can work in concert with other soldiers, work alone, or in tandem with the \"tacks\" hidden and scattered across the world. They spy, conduct counter-espionage, protect, assassinate, and conduct other tasks. In order to effectively carry out missions of a more special nature, \"Operatives\" also need to master all kinds of other skills and even various arts and talents.",
+        "Desc": "Элита среди Фатуи.\\n«Оперативники» не имеют привычных для Фатуи воинских званий. В зависимости от приказа и задания они могут работать в связке с другими солдатами, в одиночку или в тандеме со спрятавшимися и разбросанными по всему континенту сообщниками. Они шпионят и сами борются с другими шпионами, защищают, устраняют цели и решают иные задачи. Для эффективного выполнения особенных миссий им необходимо владеть самыми различными навыками и талантами.",
         "Color": "Wind",
         "HP": 3.5,
         "HPCurve": 2,
@@ -8841,7 +8841,7 @@ var _Monsters = {
         "_id": 30603,
         "KingdomID": 10,
         "ClassID": 11041,
-        "Name": "Yseut",
+        "Name": "«Изольт»",
         "Title": [
             "Local Legend: Frost Operative"
         ],
@@ -8902,7 +8902,7 @@ var _Monsters = {
         "_id": 30604,
         "KingdomID": 10,
         "ClassID": 11042,
-        "Name": "Deianeira of Snezhevna",
+        "Name": "Деянейра Снежневна",
         "Title": [
             "Local Legend: Wind Operative"
         ],
@@ -8961,7 +8961,7 @@ var _Monsters = {
         "_id": 30605,
         "KingdomID": 10,
         "ClassID": 11006,
-        "Name": "Veteran Frost Operative",
+        "Name": "Бывалый оперативник мороза",
         "Title": [
             "Local Legend: Frost Operative"
         ],
@@ -9022,7 +9022,7 @@ var _Monsters = {
         "_id": 30606,
         "KingdomID": 10,
         "ClassID": 11006,
-        "Name": "Veteran Wind Operative",
+        "Name": "Бывалый оперативник ветра",
         "Title": [
             "Local Legend: Wind Operative"
         ],
@@ -9081,11 +9081,11 @@ var _Monsters = {
         "_id": 40101,
         "KingdomID": 4,
         "ClassID": 104010,
-        "Name": "Ruin Guard",
+        "Name": "Страж руин",
         "Title": [
-            "Ruin Guard"
+            "Страж руин"
         ],
-        "Desc": "An ancient humanoid war machine.\nLegend has it that these machines were combat automatons created by a long-destroyed nation. They now wander ruins and ancient detritus, attacking offending travelers. Research indicates that the Ruin Guards and the ruins they operate in do not originate from the same source, suggesting that there may be a difference of as much as several thousand years between them on the timeline. So why then do the Ruin Guards continue staying among these ruins, using their \"explosive firepower\" to protect the crumbling walls and broken tiles?",
+        "Desc": "Древняя человекоподобная боевая машина.\\nЛегенды рассказывают о погибшей цивилизации, которая создала эти машины. Теперь они скитаются по руинам и нападают на неосторожных путешественников. Исследователям удалось выяснить, что стражи руин и руины, которые они охраняют, относятся к разным эпохам и их отделяют по меньшей мере несколько тысяч лет. Так почему же стражи руин остаются в этих руинах и используют свою огневую мощь для защиты груды камней и осыпающихся стен?",
         "HP": 7.0,
         "HPCurve": 1,
         "ATK": 4.8,
@@ -9155,11 +9155,11 @@ var _Monsters = {
         "_id": 40102,
         "KingdomID": 4,
         "ClassID": 104010,
-        "Name": "Ruin Hunter",
+        "Name": "Руинный охотник",
         "Title": [
-            "Ruin Hunter"
+            "Руинный охотник"
         ],
-        "Desc": "A giant alien-looking war machine.\nThey are said to be remnants from a lost ancient nation. It seems that the creators opted to forgo the low-performing humanoid-design in pursuit of improved combat effectiveness. They are extremely dangerous both in melee and ranged combat.\nConsidering these mere relics possess such extraordinary power, one cannot help but wonder what the civilization that produced them must have looked like at its height.",
+        "Desc": "Гигантский чужеродный боевой механизм.\\nГоворят, что они являлись частью давно забытого древнего королевства. По-видимому, их создатели решили отказаться от человекоподобного дизайна в угоду повышения боевой эффективности механизма. Эти машины чрезвычайно опасны как в ближнем, так и в дальнем бою.\\nГлядя на эти обладающие необычайной силой отголоски древности, невольно задаёшься вопросом - как же должна была выглядеть цивилизация, породившая их?",
         "HP": 6.0,
         "HPCurve": 1,
         "ATK": 14.0,
@@ -9242,11 +9242,11 @@ var _Monsters = {
         "_id": 40103,
         "KingdomID": 4,
         "ClassID": 104010,
-        "Name": "Ruin Grader",
+        "Name": "Руинный молотильщик",
         "Title": [
-            "Ruin Grader"
+            "Руинный молотильщик"
         ],
-        "Desc": "An ancient humanoid war machine.\nTheir form is similar to that of Ruin Guards, but is more distorted and more powerful. Energy cores have been installed in both its legs, as though to power its overly heavy form.",
+        "Desc": "Древняя человекоподобная боевая машина.\\nВыглядит как более мощная версия стража руин. У этого создания в каждой ноге установлено силовое ядро, вероятно для того, чтобы выдерживать огромный вес.",
         "HP": 9.0,
         "HPCurve": 1,
         "ATK": 7.0,
@@ -9330,11 +9330,11 @@ var _Monsters = {
         "_id": 40104,
         "KingdomID": 4,
         "ClassID": 104011,
-        "Name": "Ruin Serpent",
+        "Name": "Змей руин",
         "Title": [
-            "Excavator: SI/Glp"
+            "Экскаватор SI/Glp"
         ],
-        "Desc": "An ancient, bizarrely-shaped autonomous machine.\nIt is said that this was heavy-duty engineering equipment left behind by a nation that has been destroyed. The gear system on its \"head\" can grind its way through even the hardest bedrock. If this was the case, then carving out tunnels with which the forces of this nation might access the whole continent would have been a thing of great ease.",
+        "Desc": "Древний причудливый автоматон.\\nЛегенды гласят, что эта громоздкая инженерная машина осталась от павшего королевства, а её головная часть со своей зубчатой структурой может легко продолбить твёрдые скальные породы. Если это так, машина способна проложить дорогу, по которой целая армия пройдёт через континент.",
         "HP": 8.0,
         "HPCurve": 2,
         "ATK": 6.0,
@@ -9409,11 +9409,11 @@ var _Monsters = {
         "_id": 40201,
         "KingdomID": 4,
         "ClassID": 10402,
-        "Name": "Ruin Cruiser",
+        "Name": "Руинный патрульный",
         "Title": [
-            "Ruin Cruiser"
+            "Руинный патрульный"
         ],
-        "Desc": "Various bizarrely-shaped machines that have taken different forms and functions to adapt to different goals.\nLegend has it that they are war machines left behind by a nation that has already been destroyed. Compared to the more common Ruin Guards, their forms have greater value in the study of biomimesis. The inspiration for its decentralized design and combat modes seem to have come from honeybee colonies, rendering it able to change forms and to attack from different directions.",
+        "Desc": "Всевозможные механизмы, форма и функциональность которых зависит от целей их использования.\\nПо легенде, это военные машины, оставшиеся от уничтоженной нации. По сравнению со стражами руин, которые встречаются гораздо чаще, их прочная броня и механические приспособления гораздо более совершенны на бионическом уровне. Децентрализованная конструкция и их боевая модель имитируют рой, который может трансформироваться в различные формы для атаки в разных направлениях.",
         "HP": 1.5,
         "HPCurve": 2,
         "ATK": 4.2,
@@ -9481,11 +9481,11 @@ var _Monsters = {
         "_id": 40202,
         "KingdomID": 4,
         "ClassID": 10402,
-        "Name": "Ruin Destroyer",
+        "Name": "Руинный крушитель",
         "Title": [
-            "Ruin Destroyer"
+            "Руинный крушитель"
         ],
-        "Desc": "Various bizarrely-shaped machines that have taken different forms and functions to adapt to different goals.\nLegend has it that they are war machines left behind by a nation that has already been destroyed. Compared to the more common Ruin Guards, their design has greater value in the study of biomimesis. The giant crown, composed of several parts, looks like some sort of frightening plant. One wonders what one has to go through in order to design such scary machine.",
+        "Desc": "Всевозможные механизмы, форма и функциональность которых зависит от целей их использования.\\nПо легенде, это военные машины, оставшиеся от уничтоженной нации. По сравнению со стражами руин, которые встречаются гораздо чаще, их прочная броня и механические приспособления гораздо более совершенны на бионическом уровне. Огромный венчик, состоящий из нескольких частей, похож на какое-то ужасающее растение, и неизвестно, через что пришлось пройти человеку, чтобы создать такую страшную машину.",
         "HP": 1.5,
         "HPCurve": 2,
         "ATK": 4.2,
@@ -9553,11 +9553,11 @@ var _Monsters = {
         "_id": 40203,
         "KingdomID": 4,
         "ClassID": 10402,
-        "Name": "Ruin Defender",
+        "Name": "Руинный защитник",
         "Title": [
-            "Ruin Defender"
+            "Руинный защитник"
         ],
-        "Desc": "Various bizarrely-shaped machines that have taken different forms and functions to adapt to different goals.\nLegend has it that they are war machines left behind by a nation that has already been destroyed. Compared to the more common Ruin Guards, their design has greater value in the study of biomimesis. The insect-like limbs are more agile than those of humanoid machines. The shield formed by its various components can resist any frontal attack.",
+        "Desc": "Всевозможные механизмы, форма и функциональность которых зависит от целей их использования.\\nПо легенде, это военные машины, оставшиеся от уничтоженной нации. По сравнению со стражами руин, которые встречаются гораздо чаще, их прочная броня и механические приспособления гораздо более совершенны на бионическом уровне. Насекомоподобные конечности более подвижны, чем гуманоидные машины. Щит, образованный отдельными частями, может противостоять любой лобовой атаке.",
         "HP": 2.1,
         "HPCurve": 2,
         "ATK": 4.5,
@@ -9624,11 +9624,11 @@ var _Monsters = {
         "_id": 40204,
         "KingdomID": 4,
         "ClassID": 10402,
-        "Name": "Ruin Scout",
+        "Name": "Руинный шпион",
         "Title": [
-            "Ruin Scout"
+            "Руинный шпион"
         ],
-        "Desc": "Various bizarrely-shaped machines that have taken different forms and functions to adapt to different goals.\nLegend has it that they are war machines left behind by a nation that has already been destroyed. Compared to the more common Ruin Guards, their design has greater value in the study of biomimesis. Exactly why the form and movements of certain deep-sea lifeforms are being imitated is not known. But either way, tangling with them is hardly the best idea.",
+        "Desc": "Всевозможные механизмы, форма и функциональность которых зависит от целей их использования.\\nПо легенде, это военные машины, оставшиеся от уничтоженной нации. По сравнению со стражами руин, которые встречаются гораздо чаще, их прочная броня и механические приспособления гораздо более совершенны на бионическом уровне. Точно неизвестно, почему механизм имитирует форму и движения некоторых глубоководных форм жизни. Не стоит с ним связываться.",
         "HP": 2.1,
         "HPCurve": 2,
         "ATK": 3.9,
@@ -9695,11 +9695,11 @@ var _Monsters = {
         "_id": 40211,
         "KingdomID": 4,
         "ClassID": 10402,
-        "Name": "Perpetual Mechanical Array",
+        "Name": "Бесконечный механический массив",
         "Title": [
-            "Perpetual Resonance SI/Ald"
+            "Вечный резонанс SI/Ald"
         ],
-        "Desc": "A strange, alien machine.\nThey say that it is a war machine left behind by a nation that has already been destroyed. Composed of several different parts, it can adapt to its combat environment and employ a variety of attacks.\nThis machine, comprised of cubic shapes, is on some level very much like the elemental hypostases.",
+        "Desc": "Странный чуждый этому миру механизм.\\nГоворят, что это военная машина, оставшаяся после некой уничтоженной нации. Состоящая из нескольких различных частей, она может адаптироваться к боевой обстановке и использовать различные атаки.\\nСостоит из кубических форм и чем-то очень похож на элементальные гипостазисы.",
         "HP": 8.0,
         "HPCurve": 2,
         "ATK": 7.2,
@@ -9773,11 +9773,11 @@ var _Monsters = {
         "_id": 40301,
         "KingdomID": 4,
         "ClassID": 10403,
-        "Name": "Ruin Drake: Skywatch",
+        "Name": "Дракон руин: Страж небес",
         "Title": [
-            "Ruin Drake: Skywatch"
+            "Дракон руин: Страж небес"
         ],
-        "Desc": "A horrifying dragon-shaped machine.\nIt is said to be a war machine left behind by a now-destroyed nation. It mimics the appearance of the beings known as Vishaps, with some functional enhancements. Such machines have an even greater ability to \"absorb\" — or perhaps the right word is \"counteract\" — elemental powers than the vishaps.\nHow, you wonder, did a civilization that could make such frightening machines of war collapse?",
+        "Desc": "Ужасающий боевой механизм в форме дракона.\\nЛегенда гласит, что это оружие войны - остатки исчезнувшей цивилизации. Механизм сохранил внешний вид вишапа, но был модифицирован для улучшения его характеристик. По сравнению с настоящим вишапом, такие механизмы обладают ещё большей способностью «поглощать» или, правильнее сказать, «противодействовать» силе стихий, чем вишапы.\\nКак, спрашивается, могла погибнуть цивилизация, которая создавала такие устрашающие боевые механизмы?",
         "HP": 2.5,
         "HPCurve": 2,
         "ATK": 5.0,
@@ -9850,11 +9850,11 @@ var _Monsters = {
         "_id": 40302,
         "KingdomID": 4,
         "ClassID": 10403,
-        "Name": "Ruin Drake: Earthguard",
+        "Name": "Дракон руин: Страж земли",
         "Title": [
-            "Ruin Drake: Earthguard"
+            "Дракон руин: Страж земли"
         ],
-        "Desc": "A horrifying dragon-shaped machine.\nIt is said to be a war machine left behind by a now-destroyed nation. It mimics the appearance of the beings known as Vishaps, with some functional enhancements. Such machines have an even greater ability to \"absorb\" — or perhaps the right word is \"counteract\" — elemental powers than the vishaps.\nFrom this ability, one can glimpse the scale of the ambition that the civilization that made these machines must have once held...",
+        "Desc": "Ужасающий боевой механизм в форме дракона.\\nЛегенда гласит, что это оружие войны - остатки исчезнувшей цивилизации. Механизм сохранил внешний вид вишапа, но был модифицирован для улучшения его характеристик. По сравнению с настоящим вишапом, такие механизмы обладают ещё большей способностью «поглощать» или, правильнее сказать, «противодействовать» силе стихий, чем вишапы.\\nСудя по его способностям, цивилизация, создавшая такое страшное оружие войны, должна была быть чрезвычайно амбициозной...",
         "HP": 3.5,
         "HPCurve": 2,
         "ATK": 4.0,
@@ -9929,11 +9929,11 @@ var _Monsters = {
         "_id": 40303,
         "KingdomID": 4,
         "ClassID": 10403,
-        "Name": "Aeonblight Drake",
+        "Name": "Дракон вечных бедствий",
         "Title": [
-            "Perpetual Motion GL-Faf"
+            "Вечное движение GL-Faf"
         ],
-        "Desc": "This dragon-shaped combat machine is a being that inspires fear, much like the lord who once ruled these vast lands.\nIt is said that the now-destroyed realm once sought forbidden knowledge and attempted to create perpetual-motion machines that could match or even surpass primordial lifeforms. This mysterious, tireless mechanical monstrosity seems to be proof that they did indeed reach heights that mortals should never have attained.",
+        "Desc": "Подобно правителю, некогда повелевавшему всем миром, эта боевая машина повергает в трепет одним своим видом.\\nЛегенда гласит, что исчезнувшее ныне царство когда-то стремилось овладеть запретными знаниями и создать вечный механизм, который мог бы сравниться с древней жизнью и даже превзойти её. Неутомимое механическое чудовище словно подтверждает, что подданные сгинувшего царства шагнули за пределы, куда не стоит заходить простым смертным.",
         "HP": 8.5,
         "HPCurve": 2,
         "ATK": 6.0,
@@ -10041,11 +10041,11 @@ var _Monsters = {
         "_id": 40401,
         "KingdomID": 4,
         "ClassID": 10404,
-        "Name": "Primal Construct: Repulsor",
+        "Name": "Первозданная конструкция: Репульсор",
         "Title": [
-            "Architect of the Desert Palace"
+            "Архитектор пустынного дворца"
         ],
-        "Desc": "The guardians of the lost ancient desert ruins have power enough to punish any who would presume to disturb the pure dreams of their lord.\nThese machines were not first built to be temple guards or palace defenders, but instead to rebirth the paradise that the foolish desert ruler dreamed of.\nToday, that utopia is long gone, and the dreams and oaths, forgotten by the world, are now only found in the mantras inscribed upon these machines.",
+        "Desc": "Хранители затерянных в пустыне древних руин обладают достаточной силой, чтобы наказать любого, кто посмеет нарушить спокойный сон их повелителя.\\nЭти механизмы создавались не для охраны дворцов и храмов, а как декорации пустынного рая - безумной фантазии хозяина песков.\\n«Рай» исчез в веках, и лишь письмена, которыми испещрены эти механизмы, хранят забытые миром мечты и клятвы.",
         "HP": 1.7,
         "HPCurve": 2,
         "ATK": 3.6,
@@ -10100,11 +10100,11 @@ var _Monsters = {
         "_id": 40402,
         "KingdomID": 4,
         "ClassID": 10404,
-        "Name": "Primal Construct: Reshaper",
+        "Name": "Первозданная конструкция: Формирователь",
         "Title": [
-            "Architect of the Desert Palace"
+            "Архитектор пустынного дворца"
         ],
-        "Desc": "The guardians of the lost ancient desert ruins have power enough to punish any who would presume to disturb the pure dreams of their lord.\nThe lord of the blazing sun who once ruled this desert once promised his people a utopia on the other side of existence, though it ultimately turned out to be a mirage made of folly.\nToday, that utopia is long gone, and the dreams and oaths, forgotten by the world, are now only found in the mantras inscribed upon these machines.",
+        "Desc": "Хранители затерянных в пустыне древних руин обладают достаточной силой, чтобы наказать любого, кто посмеет нарушить спокойный сон их повелителя.\\nХозяин песков, властелин знойного солнца, когда-то пообещал переселить свой народ на райскую землю. Но история показала, что это обещание было всего лишь фантазией безумца.\\n«Рай» исчез в веках, и лишь письмена, которыми испещрены эти механизмы, хранят забытые миром мечты и клятвы.",
         "HP": 1.7,
         "HPCurve": 2,
         "ATK": 3.6,
@@ -10166,11 +10166,11 @@ var _Monsters = {
         "_id": 40403,
         "KingdomID": 4,
         "ClassID": 10404,
-        "Name": "Primal Construct: Prospector",
+        "Name": "Первозданная конструкция: Разведчик",
         "Title": [
-            "Architect of the Desert Palace"
+            "Архитектор пустынного дворца"
         ],
-        "Desc": "The guardians of the lost ancient desert ruins have power enough to punish any who would presume to disturb the pure dreams of their lord.\nThe master of the sands once took to studying taboo knowledge in an effort to create a dream paradise, and these machines may or may not have been the fruits of that research.\nToday, that utopia is long gone, and the dreams and oaths, forgotten by the world, are now only found in the mantras inscribed upon these machines.",
+        "Desc": "Хранители затерянных в пустыне древних руин обладают достаточной силой, чтобы наказать любого, кто посмеет нарушить спокойный сон их повелителя.\\nМечтая построить рай на земле, хозяин песков углубился в запретные знания, и результатом его экспериментов стали эти загадочные механизмы.\\n«Рай» исчез в веках, и лишь письмена, которыми испещрены механизмы, хранят забытые миром мечты и клятвы.",
         "HP": 1.7,
         "HPCurve": 2,
         "ATK": 3.6,
@@ -10225,11 +10225,11 @@ var _Monsters = {
         "_id": 40501,
         "KingdomID": 4,
         "ClassID": 10404,
-        "Name": "Algorithm of Semi-Intransient Matrix of Overseer Network",
+        "Name": "Алгоритм полуизвечной матрицы оператора наблюдения",
         "Title": [
-            "Tomb Guard of the Desert King"
+            "Страж гробницы пустынного короля"
         ],
-        "Desc": "A perpetual motion machine that rules over the many constructs scattered throughout the desert. It seems that the lonely ruler's will still indwells this device.\nPerhaps due to a friend's teachings in a dream or perhaps because he coveted the power of the holy ones in the skies, the king created mysterious devices that should not exist in this world before founding his realm in these lands.\nAmidst the ruins of the City of the Pillars, the ancient crystals still reflect the glory of the golden paradise, though none now live who remember the king's dreams.",
+        "Desc": "Вечный механизм, управляющий разбросанными по пустыне руинами. Вероятно, некоторые из них до сих пор подчиняются упрямой воле своего одинокого создателя.\\nСледуя поучениям явившегося во сне друга или желая завладеть властью небожителей, хозяин песков создал таинственный механизм, чуждый земному миру, и с его помощью построил целый город среди песков.\\nВ древних кристаллах на руинах Города тысячи колонн до сих пор отражается сияние золотого рая, хотя мечты правителя давно рассеяны по ветру.",
         "UseCustomColorName": true,
         "RevertName": true,
         "HP": 8.0,
@@ -10337,11 +10337,11 @@ var _Monsters = {
         "_id": 40601,
         "KingdomID": 4,
         "ClassID": 104060,
-        "Name": "Recon Log Mek - Ousia",
+        "Name": "Мек: Протокол разведки (усия)",
         "Title": [
-            "Recon Log Mek"
+            "Мек: Протокол разведки"
         ],
-        "Desc": "One of the earliest new-type clockwork meka to be made.\nIt is said that during his time at the Institute of Natural Philosophy, the Lord-Artificer Guillotin created machines that could simulate genuine intelligence.\nThough he never openly admitted it, this rumor nonetheless spurred on subsequent generations of ambitious engineers. Decades ago, one of them announced that they had created a machine that not only possessed basic thinking abilities but could also read human emotions, but in the end the results went unacknowledged.",
+        "Desc": "Один из первых сконструированных и изготовленных меков нового типа.\\nЛегенды гласят, что во время работы в Институте натурфилософии «отец механизмов» Гильотен однажды создал механизм, который мог по-настоящему имитировать разумное мышление.\\nХотя он так и не признал этого официально, но эта история стала источником вдохновения для многих инженеров. Несколько десятилетий назад некий человек заявил, что создал заводной механизм, обладающий способностью к базовому мышлению и считыванию человеческих эмоций. Но результат так и не был признан.",
         "Color": "Elec",
         "HP": 0.8,
         "HPCurve": 2,
@@ -10378,11 +10378,11 @@ var _Monsters = {
         "_id": 40602,
         "KingdomID": 4,
         "ClassID": 104060,
-        "Name": "Arithmetic Enhancer Mek - Ousia",
+        "Name": "Мек: Улучшение вычислений (усия)",
         "Title": [
-            "Arithmetic Enhancer Mek"
+            "Мек: Улучшение вычислений"
         ],
-        "Desc": "A clockwork meka designed to transmit and enhance signals.\nThe power that drives this clockwork meka is generated from a controlled annihilation reaction between ousia and pneuma in the kinetic core. As a result, overloading it with excessive energy will cause its original equilibrium to be disrupted.",
+        "Desc": "Мек, спроектированный и изготовленный для ретрансляции и усиления сигнала.\\nЭнергия, приводящая в движение мека, вырабатывается в результате контролируемой реакции аннигиляции усии и пневмы внутри кинетического ядра. Выделение слишком большого количества энергии может привести к нарушению изначального баланса.",
         "HP": 0.9,
         "HPCurve": 2,
         "ATK": 1.6,
@@ -10418,7 +10418,7 @@ var _Monsters = {
         "_id": 40622,
         "KingdomID": 10,
         "ClassID": 11041,
-        "Name": "Automated Supercomputing Field Generator",
+        "Name": "Автоматический генератор полей сверхвычислений",
         "Title": [
             "Local Legend: Arithmetic Enhancer Mek"
         ],
@@ -10469,7 +10469,7 @@ var _Monsters = {
         "_id": 40632,
         "KingdomID": 10,
         "ClassID": 11006,
-        "Name": "Automated Supercomputing Field Generator",
+        "Name": "Автоматический генератор полей сверхвычислений",
         "Title": [
             "Local Legend: Arithmetic Enhancer Mek"
         ],
@@ -10520,11 +10520,11 @@ var _Monsters = {
         "_id": 40603,
         "KingdomID": 4,
         "ClassID": 104060,
-        "Name": "Underwater Survey Mek - Ousia",
+        "Name": "Мек: Подводное исследование (усия)",
         "Title": [
-            "Underwater Survey Mek"
+            "Мек: Подводное исследование"
         ],
-        "Desc": "A clockwork meka designed for underwater surveying.\nIn the absence of significant breakthroughs in dynamics research, kinematics research has had the most significant impact on clockwork meka design. For machines designed to perform specific tasks, biomimesis has sometimes provided the most convenient solutions.",
+        "Desc": "Мек, спроектированный и изготовленный для подводного зондирования.\\nПри разработке основной упор был сделан на кинематику, когда в динамике не было прорыва. При разработке механизмов для конкретных целей бионика порой даёт наиболее эффективные решения.",
         "HP": 0.6,
         "HPCurve": 7,
         "ATK": 45,
@@ -10555,11 +10555,11 @@ var _Monsters = {
         "_id": 40604,
         "KingdomID": 4,
         "ClassID": 104060,
-        "Name": "Geological Survey Mek - Ousia",
+        "Name": "Мек: Геологоразведка (усия)",
         "Title": [
-            "Geological Survey Mek"
+            "Мек: Геологоразведка"
         ],
-        "Desc": "A clockwork meka designed for surveying underground resources and certain minerals.\nDue to the fact that the desired metal type can be set, this device has proven very popular among Treasure Hoarders and Adventurers alike.",
+        "Desc": "Мек, спроектированный и изготовленный для поиска под землёй ресурсов и особых минералов.\\nОчень популярен среди похитителей сокровищ и искателей приключений благодаря выбору типа металла для поиска.",
         "Color": "Rock",
         "HP": 1.0,
         "HPCurve": 2,
@@ -10596,11 +10596,11 @@ var _Monsters = {
         "_id": 40605,
         "KingdomID": 4,
         "ClassID": 104060,
-        "Name": "Underwater Patrol Mek - Ousia",
+        "Name": "Мек: Подводное патрулирование (усия)",
         "Title": [
-            "Underwater Patrol Mek"
+            "Мек: Подводное патрулирование"
         ],
-        "Desc": "This type of clockwork meka was designed to search out, repel, and if need be exterminate aquatic life forms that posed a threat to underwater equipment.\nEver since the first flood period, the Fontaine Research Institute has been preoccupied with the thought that there might be a second one. Some had the idea of taking back the ruins lost to the waves and building an underwater city, whereas others looked up to the untouchable sky islands overhead with the intention of building a metropolis in the clouds.\nUnderwater Patrol Meks were conceived by the former, but judging from the results, it is the latter that have gained the upper hand in recent years.",
+        "Desc": "Мек, спроектированный для поиска и, если требуется, уничтожения подводных животных, которые негативно влияют на сооружения под водой.\\nПосле первого наводнения в Исследовательском институте Фонтейна постоянно беспокоились, что однажды произойдёт второе наводнение. Некоторые стали задумываться о том, чтобы восстановить утраченные подводные руины и построить города под водой, а другие восхищались воздушными островами, которые парили на недосягаемой высоте, и мечтали построить небесный город.\\nПатрульные меки произошли от первого плана, но если оценивать результат, сегодня последний, кажется, взял верх.",
         "HP": 1,
         "HPCurve": 7,
         "ATK": 50,
@@ -10631,11 +10631,11 @@ var _Monsters = {
         "_id": 40606,
         "KingdomID": 4,
         "ClassID": 104060,
-        "Name": "Deepwater Assault Mek - Ousia",
+        "Name": "Глубоководный штурмовой мек: Усия",
         "Title": [
-            "Deepwater Assault Mek"
+            "Глубоководный штурмовой мек"
         ],
-        "Desc": "A clockwork meka designed to conducting underwater attacks. Unlike \"Underwater Patrol Mek\" models, it is expected to take on much larger and fiercer opponents. Of course, the price it pays for such capabilities and its cost of manufacture is that is unable to fully unleash its capabilities against smaller opponents.\nLong ago, Fontaine was once scarred by the tragic invasion of a massive monster. The revered White Armada that sailed upon the great terrestrial lake was completely destroyed in defense of the nation. The designer hoped that were such a thing to happen again, the clockwork meka would possess enough naval firepower to be the first line of defense, going before the soldiers and generals.",
+        "Desc": "Мек, предназначенный для подводных атак. В отличие от моделей «подводного патруля», этот механизм способен бороться с более крупными и сильными противниками. Разумеется, при таких размерах, мощи и стоимости он не в состоянии раскрыть свой потенциал в бою со слабыми противниками.\\nКогда-то Фонтейн пострадал от нашествия огромного монстра. Флотилия белоснежных броненосцев, ходившая по великому земному озеру, была полностью уничтожена при обороне. Конструктор надеялся, что если подобная трагедия повторится, то меки будут обладать достаточной огневой мощью, чтобы стать первой линией обороны, за которой будут идти солдаты и генералы.",
         "HP": 2,
         "HPCurve": 7,
         "ATK": 60,
@@ -10666,11 +10666,11 @@ var _Monsters = {
         "_id": 40607,
         "KingdomID": 4,
         "ClassID": 104060,
-        "Name": "Nimble Harvester Mek - Ousia",
+        "Name": "Мек: Быстрый сбор (усия)",
         "Title": [
-            "Nimble Harvester Mek"
+            "Мек: Быстрый сбор"
         ],
-        "Desc": "A clockwork meka designed to dig up and transport soil.\nDue to the inherent ability of the local water and soil to store and transmit ousia and pneuma, clockwork meka powered by the annihilation of these energies are highly favored in Fontaine. This also explains why adventurers may come across Ousia and Pneuma Blocks from time to time.",
+        "Desc": "Мек, спроектированный и изготовленный для выемки и транспортировки песка и грунта.\\nВырабатывает энергию за счёт аннигиляции усии и пневмы. Имеет уникальное преимущество в Фонтейне, поскольку местная почва и водные артерии накапливают и проводят усию и пневму. Именно поэтому в своих приключениях вы иногда будете встречать энергетические блоки усия и пневма.",
         "Color": "Rock",
         "HP": 1.2,
         "HPCurve": 2,
@@ -10707,11 +10707,11 @@ var _Monsters = {
         "_id": 40608,
         "KingdomID": 4,
         "ClassID": 104061,
-        "Name": "Assault Specialist Mek - Ousia",
+        "Name": "Спецмек: Штурм (усия)",
         "Title": [
-            "Meka, Cal. Scherbius"
+            "Мек, модель «Шербиус»"
         ],
-        "Desc": "Alongside the Recon Log Mek, this was one of the first new-type clockwork meka to be made (though of course, after hundreds of years, no one refers to them as \"new-type\" anymore – this was simply to differentiate them from traditional clockwork mechanisms that were powered by potential energy.)\nIt was named to commemorate a friend of its inventor, and was originally designed to help people. However, its ability to attack people – thereby avoiding the need to put friendly personnel at risk – subsequently came to be seen as its real strength.",
+        "Desc": "Один из первых сконструированных и изготовленных меков нового типа вместе с «Протоколом разведки». Сегодня, спустя сотни лет, никто больше не называет его «новым». В то время это определение использовалось для того, чтобы отличить его от традиционных устройств с заводным механизмом на потенциальной энергии.\\nЭтот механизм был назван в честь друга изобретателя и первоначально предназначался для помощи людям. Однако позднее пользователи решили, что с его помощью нападать на людей гораздо эффективнее, чем когда люди нападают на людей сами.",
         "Color": "Elec",
         "HP": 2.4,
         "HPCurve": 2,
@@ -10748,11 +10748,11 @@ var _Monsters = {
         "_id": 40609,
         "KingdomID": 4,
         "ClassID": 104061,
-        "Name": "Suppression Specialist Mek - Ousia",
+        "Name": "Спецмек: Подавление (усия)",
         "Title": [
-            "Meka, Cal. Bletchley"
+            "Мек, модель «Блетчли»"
         ],
-        "Desc": "A clockwork meka adapted from the Cal. Scherbius type. Unfortunately, aside from its ability to attack, it has no other capabilities.\nClockwork meka based on annihilation energy normally produce their energy by utilizing Repeaters composed of special crystals to refine ousia and pneuma from Fontaine's environment. But outside of Fontaine, they can use pre-prepared Energy Blocks to move over short distances for short periods of time. The difference can be observed from the shape of the crystal components on the meka.",
+        "Desc": "Отрегулированный заводной механизм на основе модели «Шербиус». К сожалению, он способен только атаковать.\\nЗаводные механизмы на энергии аннигиляции часто используют ретрансляторы из специальных кристаллов, чтобы извлекать из окружающей среды Фонтейна усию и пневму. За пределами Фонтейна могут использоваться заранее подготовленные энергетические блоки для перемещения на близкие расстояния в течение коротких промежутков времени. Разницу можно заметить по форме кристаллического элемента механизма.",
         "Color": "Fire",
         "HP": 2.0,
         "HPCurve": 2,
@@ -10789,11 +10789,11 @@ var _Monsters = {
         "_id": 40610,
         "KingdomID": 4,
         "ClassID": 104061,
-        "Name": "Annihilation Specialist Mek - Ousia",
+        "Name": "Спецмек: Ликвидация (усия)",
         "Title": [
-            "Meka, Cal. Countess Byron"
+            "Мек, модель «Графиня Байрон»"
         ],
-        "Desc": "Although the Fontaine Research Institute of Kinetic Energy Engineering is the main organization involved in clockwork meka research and design, there are also many independent engineers and workshops that are not affiliated with the Research Institute.\nThe first ever machine of this type was designed by an independent engineer to commemorate their lover and sponsor. In the end, it was acquired by the Maison Gardiennage as a tool to uphold municipal security – or, in the eyes of some, as a weapon to administer public violence.",
+        "Desc": "Научно-исследовательский институт кинетической энергии Фонтейна - главный исследовательский и конструкторский институт в области заводных механизмов, но существует также множество независимых инженеров и мастерских, которые не связаны с институтом.\\nИзначально этот мек был спроектирован и изготовлен одним независимым инженером в память о любимом человеке и меценате. В конце концов, мек был приобретён Палатой Жардинаж для поддержания безопасности в городе или, по мнению некоторых, как инструмент подавления.",
         "Color": "Water",
         "HP": 2.6,
         "HPCurve": 2,
@@ -10830,11 +10830,11 @@ var _Monsters = {
         "_id": 40611,
         "KingdomID": 4,
         "ClassID": 104060,
-        "Name": "Area Alert Mek - Ousia",
+        "Name": "Мек: Сигнализация области (усия)",
         "Title": [
-            "Area Alert Mek"
+            "Мек: Сигнализация области"
         ],
-        "Desc": "A mechanism that is able to fire out the energy produced by an annihilation reaction. Strictly speaking, it was originally a test device that emerged from research undertaken by the School of Natural Philosophy before the Fontaine Research Institute had been established.\nAs such, despite its considerable commercial success as a sentinel and defensive device, most engineers do not consider it to be a true clockwork meka.",
+        "Desc": "Механизм, способный выстреливать энергию, выделенную в результате реакции аннигиляции. Строго говоря, эта экспериментальная установка появилась во время исследований, связанных с Институтом натурфилософии, ещё до создания Исследовательского института Фонтейна.\\nПо этой причине, несмотря на значительный коммерческий успех этого мека в качестве охранного и защитного устройства, большинство инженеров не рассматривают этот механизм как заводной в строгом смысле этого слова.",
         "Color": "Ice",
         "HP": 0.7,
         "HPCurve": 2,
@@ -10871,11 +10871,11 @@ var _Monsters = {
         "_id": 40612,
         "KingdomID": 4,
         "ClassID": 104061,
-        "Name": "Construction Specialist Mek - Ousia",
+        "Name": "Спецмек: Строительство (усия)",
         "Title": [
-            "Meka, Cal. Etienne-Louis"
+            "Мек, модель «Этьенн Луи»"
         ],
-        "Desc": "A type of large clockwork meka which also has immeasurable value when utilized in building construction and archeological excavation. Its name comes from an engineer employed by Callas during the construction of the Clementine Line.\nWith Callas' financial backing, this engineer built the legendary \"Golden Note\" – a gigantic piece of construction machinery which was used to dig the Poisson Tunnel. Once the job was complete, this type of clockwork meka was designed with a similar structure but reduced to a smaller scale.",
+        "Desc": "Крупный мек, имеющий неоценимое значение при строительстве зданий и археологических раскопках. Был назван в честь инженера, нанятого Калласом для строительства линии Клементина.\\nПри финансовой поддержке Калласа этот инженер создал легендарного мека гигантских размеров под названием «Золотой корабль», чтобы проложить тоннель Пуассон, а после завершения строительства сконструировал мека аналогичной конструкции, но уменьшенного размера.",
         "Color": "Ice",
         "HP": 3.5,
         "HPCurve": 2,
@@ -10912,11 +10912,11 @@ var _Monsters = {
         "_id": 40651,
         "KingdomID": 4,
         "ClassID": 104065,
-        "Name": "Recon Log Mek - Pneuma",
+        "Name": "Мек: Протокол разведки (пневма)",
         "Title": [
-            "Recon Log Mek"
+            "Мек: Протокол разведки"
         ],
-        "Desc": "One of the earliest new-type clockwork meka to be made.\nIt is said that during his time at the Institute of Natural Philosophy, the Lord-Artificer Guillotin created machines that could simulate genuine intelligence.\nThough he never openly admitted it, this rumor nonetheless spurred on subsequent generations of ambitious engineers. Decades ago, one of them announced that they had created a machine that not only possessed basic thinking abilities but could also read human emotions, but in the end the results went unacknowledged.",
+        "Desc": "Один из первых сконструированных и изготовленных меков нового типа.\\nЛегенды гласят, что во время работы в Институте натурфилософии «отец механизмов» Гильотен однажды создал механизм, который мог по-настоящему имитировать разумное мышление.\\nХотя он так и не признал этого официально, но эта история стала источником вдохновения для многих инженеров. Несколько десятилетий назад некий человек заявил, что создал заводной механизм, обладающий способностью к базовому мышлению и считыванию человеческих эмоций. Но результат так и не был признан.",
         "Color": "Elec",
         "HP": 0.8,
         "HPCurve": 2,
@@ -10953,11 +10953,11 @@ var _Monsters = {
         "_id": 40652,
         "KingdomID": 4,
         "ClassID": 104065,
-        "Name": "Arithmetic Enhancer Mek - Pneuma",
+        "Name": "Мек: Улучшение вычислений (пневма)",
         "Title": [
-            "Arithmetic Enhancer Mek"
+            "Мек: Улучшение вычислений"
         ],
-        "Desc": "A clockwork meka designed to transmit and enhance signals.\nThe power that drives this clockwork meka is generated from a controlled annihilation reaction between ousia and pneuma in the kinetic core. As a result, overloading it with excessive energy will cause its original equilibrium to be disrupted.",
+        "Desc": "Мек, спроектированный и изготовленный для ретрансляции и усиления сигнала.\\nЭнергия, приводящая в движение мека, вырабатывается в результате контролируемой реакции аннигиляции усии и пневмы внутри кинетического ядра. Выделение слишком большого количества энергии может привести к нарушению изначального баланса.",
         "HP": 0.9,
         "HPCurve": 2,
         "ATK": 1.6,
@@ -10993,11 +10993,11 @@ var _Monsters = {
         "_id": 40653,
         "KingdomID": 4,
         "ClassID": 104065,
-        "Name": "Underwater Survey Mek - Pneuma",
+        "Name": "Мек: Подводное исследование (пневма)",
         "Title": [
-            "Underwater Survey Mek"
+            "Мек: Подводное исследование"
         ],
-        "Desc": "A clockwork meka designed for underwater surveying.\nIn the absence of significant breakthroughs in dynamics research, kinematics research has had the most significant impact on clockwork meka design. For machines designed to perform specific tasks, biomimesis has sometimes provided the most convenient solutions.",
+        "Desc": "Мек, спроектированный и изготовленный для подводного зондирования.\\nПри разработке основной упор был сделан на кинематику, когда в динамике не было прорыва. При разработке механизмов для конкретных целей бионика порой даёт наиболее эффективные решения.",
         "HP": 0.6,
         "HPCurve": 7,
         "ATK": 45,
@@ -11028,11 +11028,11 @@ var _Monsters = {
         "_id": 40654,
         "KingdomID": 4,
         "ClassID": 104065,
-        "Name": "Geological Survey Mek - Pneuma",
+        "Name": "Мек: Геологоразведка (пневма)",
         "Title": [
-            "Geological Survey Mek"
+            "Мек: Геологоразведка"
         ],
-        "Desc": "A clockwork meka designed for surveying underground resources and certain minerals.\nDue to the fact that the desired metal type can be set, this device has proven very popular among Treasure Hoarders and Adventurers alike.",
+        "Desc": "Мек, спроектированный и изготовленный для поиска под землёй ресурсов и особых минералов.\\nОчень популярен среди похитителей сокровищ и искателей приключений благодаря выбору типа металла для поиска.",
         "Color": "Water",
         "HP": 1.0,
         "HPCurve": 2,
@@ -11069,11 +11069,11 @@ var _Monsters = {
         "_id": 40655,
         "KingdomID": 4,
         "ClassID": 104065,
-        "Name": "Underwater Patrol Mek - Pneuma",
+        "Name": "Мек: Подводное патрулирование (пневма)",
         "Title": [
-            "Underwater Patrol Mek"
+            "Мек: Подводное патрулирование"
         ],
-        "Desc": "This type of clockwork meka was designed to search out, repel, and if need be exterminate aquatic life forms that posed a threat to underwater equipment.\nEver since the first flood period, the Fontaine Research Institute has been preoccupied with the thought that there might be a second one. Some had the idea of taking back the ruins lost to the waves and building an underwater city, whereas others looked up to the untouchable sky islands overhead with the intention of building a metropolis in the clouds.\nUnderwater Patrol Meks were conceived by the former, but judging from the results, it is the latter that have gained the upper hand in recent years.",
+        "Desc": "Мек, спроектированный для поиска и, если требуется, уничтожения подводных животных, которые негативно влияют на сооружения под водой.\\nПосле первого наводнения в Исследовательском институте Фонтейна постоянно беспокоились, что однажды произойдёт второе наводнение. Некоторые стали задумываться о том, чтобы восстановить утраченные подводные руины и построить города под водой, а другие восхищались воздушными островами, которые парили на недосягаемой высоте, и мечтали построить небесный город.\\nПатрульные меки произошли от первого плана, но если оценивать результат, сегодня последний, кажется, взял верх.",
         "HP": 1,
         "HPCurve": 7,
         "ATK": 50,
@@ -11104,11 +11104,11 @@ var _Monsters = {
         "_id": 40656,
         "KingdomID": 4,
         "ClassID": 104060,
-        "Name": "Deepwater Assault Mek - Pneuma",
+        "Name": "Глубоководный штурмовой мек: Пневма",
         "Title": [
-            "Deepwater Assault Mek"
+            "Глубоководный штурмовой мек"
         ],
-        "Desc": "A clockwork meka designed to conducting underwater attacks. Unlike \"Underwater Patrol Mek\" models, it is expected to take on much larger and fiercer opponents. Of course, the price it pays for such capabilities and its cost of manufacture is that is unable to fully unleash its capabilities against smaller opponents.\nLong ago, Fontaine was once scarred by the tragic invasion of a massive monster. The revered White Armada that sailed upon the great terrestrial lake was completely destroyed in defense of the nation. The designer hoped that were such a thing to happen again, the clockwork meka would possess enough naval firepower to be the first line of defense, going before the soldiers and generals.",
+        "Desc": "Мек, предназначенный для подводных атак. В отличие от моделей «подводного патруля», этот механизм способен бороться с более крупными и сильными противниками. Разумеется, при таких размерах, мощи и стоимости он не в состоянии раскрыть свой потенциал в бою со слабыми противниками.\\nКогда-то Фонтейн пострадал от нашествия огромного монстра. Флотилия белоснежных броненосцев, ходившая по великому земному озеру, была полностью уничтожена при обороне. Конструктор надеялся, что если подобная трагедия повторится, то меки будут обладать достаточной огневой мощью, чтобы стать первой линией обороны, за которой будут идти солдаты и генералы.",
         "HP": 2,
         "HPCurve": 7,
         "ATK": 60,
@@ -11139,11 +11139,11 @@ var _Monsters = {
         "_id": 40657,
         "KingdomID": 4,
         "ClassID": 104065,
-        "Name": "Nimble Harvester Mek - Pneuma",
+        "Name": "Мек: Быстрый сбор (пневма)",
         "Title": [
-            "Nimble Harvester Mek"
+            "Мек: Быстрый сбор"
         ],
-        "Desc": "A clockwork meka designed to dig up and transport soil.\nDue to the inherent ability of the local water and soil to store and transmit ousia and pneuma, clockwork meka powered by the annihilation of these energies are highly favored in Fontaine. This also explains why adventurers may come across Ousia and Pneuma Blocks from time to time.",
+        "Desc": "Мек, спроектированный и изготовленный для выемки и транспортировки песка и грунта.\\nВырабатывает энергию за счёт аннигиляции усии и пневмы. Имеет уникальное преимущество в Фонтейне, поскольку местная почва и водные артерии накапливают и проводят усию и пневму. Именно поэтому в своих приключениях вы иногда будете встречать энергетические блоки усия и пневма.",
         "Color": "Wind",
         "HP": 1.2,
         "HPCurve": 2,
@@ -11180,11 +11180,11 @@ var _Monsters = {
         "_id": 40658,
         "KingdomID": 4,
         "ClassID": 104066,
-        "Name": "Assault Specialist Mek - Pneuma",
+        "Name": "Спецмек: Штурм (пневма)",
         "Title": [
-            "Meka, Cal. Scherbius"
+            "Мек, модель «Шербиус»"
         ],
-        "Desc": "Alongside the Recon Log Mek, this was one of the first new-type clockwork meka to be made (though of course, after hundreds of years, no one refers to them as \"new-type\" anymore – this was simply to differentiate them from traditional clockwork mechanisms that were powered by potential energy.)\nIt was named to commemorate a friend of its inventor, and was originally designed to help people. However, its ability to attack people – thereby avoiding the need to put friendly personnel at risk – subsequently came to be seen as its real strength.",
+        "Desc": "Один из первых сконструированных и изготовленных меков нового типа вместе с «Протоколом разведки». Сегодня, спустя сотни лет, никто больше не называет его «новым». В то время это определение использовалось для того, чтобы отличить его от традиционных устройств с заводным механизмом на потенциальной энергии.\\nЭтот механизм был назван в честь друга изобретателя и первоначально предназначался для помощи людям. Однако позднее пользователи решили, что с его помощью нападать на людей гораздо эффективнее, чем когда люди нападают на людей сами.",
         "Color": "Fire",
         "HP": 2.4,
         "HPCurve": 2,
@@ -11221,11 +11221,11 @@ var _Monsters = {
         "_id": 40659,
         "KingdomID": 4,
         "ClassID": 104066,
-        "Name": "Suppression Specialist Mek - Pneuma",
+        "Name": "Спецмек: Подавление (пневма)",
         "Title": [
-            "Meka, Cal. Bletchley"
+            "Мек, модель «Блетчли»"
         ],
-        "Desc": "A clockwork meka adapted from the Cal. Scherbius type. Unfortunately, aside from its ability to attack, it has no other capabilities.\nClockwork meka based on annihilation energy normally produce their energy by utilizing Repeaters composed of special crystals to refine ousia and pneuma from Fontaine's environment. But outside of Fontaine, they can use pre-prepared Energy Blocks to move over short distances for short periods of time. The difference can be observed from the shape of the crystal components on the meka.",
+        "Desc": "Отрегулированный заводной механизм на основе модели «Шербиус». К сожалению, он способен только атаковать.\\nЗаводные механизмы на энергии аннигиляции часто используют ретрансляторы из специальных кристаллов, чтобы извлекать из окружающей среды Фонтейна усию и пневму. За пределами Фонтейна могут использоваться заранее подготовленные энергетические блоки для перемещения на близкие расстояния в течение коротких промежутков времени. Разницу можно заметить по форме кристаллического элемента механизма.",
         "Color": "Grass",
         "HP": 2.0,
         "HPCurve": 2,
@@ -11262,11 +11262,11 @@ var _Monsters = {
         "_id": 40660,
         "KingdomID": 4,
         "ClassID": 104066,
-        "Name": "Annihilation Specialist Mek - Pneuma",
+        "Name": "Спецмек: Ликвидация (пневма)",
         "Title": [
-            "Meka, Cal. Countess Byron"
+            "Мек, модель «Графиня Байрон»"
         ],
-        "Desc": "Although the Fontaine Research Institute of Kinetic Energy Engineering is the main organization involved in clockwork meka research and design, there are also many independent engineers and workshops that are not affiliated with the Research Institute.\nThe first ever machine of this type was designed by an independent engineer to commemorate their lover and sponsor. In the end, it was acquired by the Maison Gardiennage as a tool to uphold municipal security – or, in the eyes of some, as a weapon to administer public violence.",
+        "Desc": "Научно-исследовательский институт кинетической энергии Фонтейна - главный исследовательский и конструкторский институт в области заводных механизмов, но существует также множество независимых инженеров и мастерских, которые не связаны с институтом.\\nИзначально этот мек был спроектирован и изготовлен одним независимым инженером в память о любимом человеке и меценате. В конце концов, мек был приобретён Палатой Жардинаж для поддержания безопасности в городе или, по мнению некоторых, как инструмент подавления.",
         "Color": "Elec",
         "HP": 2.6,
         "HPCurve": 2,
@@ -11303,11 +11303,11 @@ var _Monsters = {
         "_id": 40661,
         "KingdomID": 4,
         "ClassID": 104065,
-        "Name": "Area Alert Mek - Pneuma",
+        "Name": "Мек: Сигнализация области (пневма)",
         "Title": [
-            "Area Alert Mek"
+            "Мек: Сигнализация области"
         ],
-        "Desc": "A mechanism that is able to fire out the energy produced by an annihilation reaction. Strictly speaking, it was originally a test device that emerged from research undertaken by the School of Natural Philosophy before the Fontaine Research Institute had been established.\nAs such, despite its considerable commercial success as a sentinel and defensive device, most engineers do not consider it to be a true clockwork meka.",
+        "Desc": "Механизм, способный выстреливать энергию, выделенную в результате реакции аннигиляции. Строго говоря, эта экспериментальная установка появилась во время исследований, связанных с Институтом натурфилософии, ещё до создания Исследовательского института Фонтейна.\\nПо этой причине, несмотря на значительный коммерческий успех этого мека в качестве охранного и защитного устройства, большинство инженеров не рассматривают этот механизм как заводной в строгом смысле этого слова.",
         "Color": "Water",
         "HP": 0.7,
         "HPCurve": 2,
@@ -11344,11 +11344,11 @@ var _Monsters = {
         "_id": 40662,
         "KingdomID": 4,
         "ClassID": 104066,
-        "Name": "Construction Specialist Mek - Pneuma",
+        "Name": "Спецмек: Строительство (пневма)",
         "Title": [
-            "Meka, Cal. Etienne-Louis"
+            "Мек, модель «Этьенн Луи»"
         ],
-        "Desc": "A type of large clockwork meka which also has immeasurable value when utilized in building construction and archeological excavation. Its name comes from an engineer employed by Callas during the construction of the Clementine Line.\nWith Callas' financial backing, this engineer built the legendary \"Golden Note\" – a gigantic piece of construction machinery which was used to dig the Poisson Tunnel. Once the job was complete, this type of clockwork meka was designed with a similar structure but reduced to a smaller scale.",
+        "Desc": "Крупный мек, имеющий неоценимое значение при строительстве зданий и археологических раскопках. Был назван в честь инженера, нанятого Калласом для строительства линии Клементина.\\nПри финансовой поддержке Калласа этот инженер создал легендарного мека гигантских размеров под названием «Золотой корабль», чтобы проложить тоннель Пуассон, а после завершения строительства сконструировал мека аналогичной конструкции, но уменьшенного размера.",
         "Color": "Fire",
         "HP": 3.5,
         "HPCurve": 2,
@@ -11385,11 +11385,11 @@ var _Monsters = {
         "_id": 40701,
         "KingdomID": 4,
         "ClassID": 10407,
-        "Name": "Icewind Suite: Nemesis of Coppelius",
+        "Name": "Сюита ледяного ветра: Воздаяние Коппелиуса",
         "Title": [
-            "Icewind Suite: Duality, Side B"
+            "Сюита ледяного ветра: Свет"
         ],
-        "Desc": "Artificed Dancers developed by the Fontaine Research Institute.\nBossuet originally intended for Artificed Dancers to be works of art that transcended the era of mechanical reproduction. But after Bossuet was forced to resign, the project was taken over by Maillardet, who had his own unique understanding of what he wanted to achieve. As a result, while their features were perfected during the course of its development, the Artificed Dancers gradually strayed from Bossuet's original vision.\n\nNext up is a fantastical performance to be delivered by the clockwork meka Coppelius. \nAt the climax of the performance, Coppelius will halt at the center of the dance floor and expose his spare clockwork component charged with Pneuma, thereby drastically increasing the efficiency of his exertions, granting him a shield, and generating three retributive Frosthearts. \nDuring this phase, using Ousia-imbued attacks will effectively break his shield, thus progressing the performance.",
+        "Desc": "Механический танцор, разработанный Исследовательским институтом Фонтейна.\\nПо первоначальному замыслу Боссюэ, необычный механический танцор должен был стать произведением искусства, выходящим за рамки простых механических реплик. Но после вынужденного ухода Боссюэ проектом занялся Майарде. Он по-своему понимал понятия «механика» и «танец», поэтому в процессе смены поколений функции «механического танцора» были усовершенствованы, но постепенно отошли от первоначального дизайна Боссюэ.",
         "Color": "Ice",
         "HP": 7.5,
         "HPCurve": 2,
@@ -11425,11 +11425,11 @@ var _Monsters = {
         "_id": 40702,
         "KingdomID": 4,
         "ClassID": 10407,
-        "Name": "Icewind Suite: Dirge of Coppelia",
+        "Name": "Сюита ледяного ветра: Погребение Коппелии",
         "Title": [
-            "Icewind Suite: Duality, Side A"
+            "Сюита ледяного ветра: Тень"
         ],
-        "Desc": "Artificed Dancers developed by the Fontaine Research Institute.\nBossuet originally intended for Artificed Dancers to be works of art that transcended the era of mechanical reproduction. But after Bossuet was forced to resign, the project was taken over by Maillardet, who had his own unique understanding of what he wanted to achieve. As a result, while their features were perfected during the course of its development, the Artificed Dancers gradually strayed from Bossuet's original vision.\n\nNext up is a fantastical performance to be delivered by the clockwork meka Geppelia. \nAt the climax of the performance, Geppelia will halt at the center of the dance floor and expose her spare clockwork component charged with Ousia, thereby drastically increasing the efficiency of her exertions and summoning countless whirlwinds of dirge. \nDuring this phase, using Pneuma-imbued attacks will reduce her offensive capabilities and overload her, thus progressing the performance.",
+        "Desc": "Механический танцор, разработанный Исследовательским институтом Фонтейна.\\nПо первоначальному замыслу Боссюэ, необычный механический танцор должен был стать произведением искусства, выходящим за рамки простых механических реплик. Но после вынужденного ухода Боссюэ проектом занялся Майарде. Он по-своему понимал понятия «механика» и «танец», поэтому в процессе смены поколений функции «механического танцора» были усовершенствованы, но постепенно отошли от первоначального дизайна Боссюэ.",
         "Color": "Wind",
         "HP": 7.5,
         "HPCurve": 2,
@@ -11469,11 +11469,11 @@ var _Monsters = {
         "_id": 40801,
         "KingdomID": 4,
         "ClassID": 10408,
-        "Name": "Experimental Field Generator",
+        "Name": "Экспериментальный генератор поля",
         "Title": [
-            "Prototype Cal. Breguet"
+            "Прототип, модель «Брегет»"
         ],
-        "Desc": "A large device designed by the late Edwin Eastinghouse. It has the ability to \"counteract\" the effects of gravity. According to the original design intentions, this was the first step in a plan to turn Fontaine into a city in the sky, so never again would the people have to worry about the waves that once swept over the land. Even if all seven nations were to be swallowed by the deeps, the elegant Court of Fontaine would float above it all, just like Celestia. Even the secrets of the universe would no longer seem so distant.\nThe Arkhium in the device's core has the characteristics of \"splitting\" or \"precipitation,\" and can take matter, or certain things outside of matter, and separate them. It is said that this process can be reversed, but the Fontaine Research Institute is infatuated only with the physical effects it can produce.",
+        "Desc": "Крупногабаритное устройство, разработанное покойным Эдвином Истингхаусом. Способно «противодействовать гравитации». Согласно первоначальному замыслу, это был первый шаг в реализации плана по превращению Фонтейна в летающий город, чтобы жителей больше никогда не беспокоили волны, некогда захлёстывавшие землю. Даже если все семь стран поглотит бездна, Кур-де-Фонтейн будет парить в вышине, подобно Селестии. Даже тайны Вселенной перестанут казаться такими далёкими.\\nАрхиум в ядре прибора обладает свойствами «расщепления» или «осаждения», он может разделять материю и некоторые нематериальные сущности. Утверждается, что этот процесс можно обратить вспять, но в исследовательском институте думают только о физических явлениях, которые могут создавать.",
         "Color": "Rock",
         "HP": 7.85,
         "HPCurve": 2,
@@ -11524,11 +11524,11 @@ var _Monsters = {
         "_id": 50102,
         "KingdomID": 5,
         "ClassID": 105010,
-        "Name": "Treasure Hoarders: Scout",
+        "Name": "Похитители сокровищ: Разведчик",
         "Title": [
-            "Treasure Hoarders: Scout"
+            "Похитители сокровищ: Разведчик"
         ],
-        "Desc": "A member of the decentralized criminal organization that has footprints all over the continent and even deep within unknown domains.\nTheirs is the legwork and the tailing of targets. They usually wind up in criminal circles due to poverty or lack of education, but they don't seem to have gotten any richer after choosing a life of crime...",
+        "Desc": "Члены децентрализованной организации разбойников, чьи следы можно встретить в любой части континента и даже в глубоких неизведанных подземельях.\\nВ команде их обязанности - это осмотр предполагаемого места преступления и слежка за объектом. Обычно разбойниками становятся из-за бедности или необразованности, но, судя по их экипировке, они, встав на путь разбоя, богаче не стали...",
         "HP": 1.2,
         "HPCurve": 1,
         "ATK": 1.2,
@@ -11566,11 +11566,11 @@ var _Monsters = {
         "_id": 50103,
         "KingdomID": 5,
         "ClassID": 105011,
-        "Name": "Treasure Hoarders: Pyro Potioneer",
+        "Name": "Похитители сокровищ: Пиро химик",
         "Title": [
-            "Treasure Hoarders: Pyro Potioneer"
+            "Похитители сокровищ: Пиро химик"
         ],
-        "Desc": "A member of the decentralized criminal organization that has footprints all over the continent and even deep within unknown domains.\nRisk-takers who utilize their knowledge of chemistry to mix volatile and flammable brews that aid in their comrades' dastardly deeds.",
+        "Desc": "Члены децентрализованной организации разбойников, чьи следы можно встретить в любой части континента и даже в глубоких неизведанных подземельях.\\nРисковые люди, пользующиеся познаниями в химии. Они могут готовить взрывоопасные смеси, чтобы помогать коллегам разбойничать.",
         "Color": "Fire",
         "HP": 1.6,
         "HPCurve": 1,
@@ -11609,11 +11609,11 @@ var _Monsters = {
         "_id": 50104,
         "KingdomID": 5,
         "ClassID": 105011,
-        "Name": "Treasure Hoarders: Hydro Potioneer",
+        "Name": "Похититель сокровищ: Гидро химик",
         "Title": [
-            "Treasure Hoarders: Hydro Potioneer"
+            "Похититель сокровищ: Гидро химик"
         ],
-        "Desc": "A member of the decentralized criminal organization that has footprints all over the continent and even deep within unknown domains.\nThey say that some Treasure Hoarder Potioneers used to be charlatans who would wander villages, towns, and cities, hawking their special blends of elixirs, holy waters, and the like. These cure-alls certainly seem to serve better in combat than they ever did in chicanery.",
+        "Desc": "Члены децентрализованной организации разбойников, чьи следы можно встретить в любой части континента и даже в глубоких неизведанных подземельях.\\nГоворят, прежде, чем вступить в ряды Похитителей сокровищ, они были бродячими шарлатанами, скитавшимися по деревням и посёлкам и продававшими из-под полы «чудодейственные лекарства» и «святую воду» собственного производства. Но все эти «чудодейственные лекарства» гораздо лучше показывают себя в бою.",
         "Color": "Water",
         "HP": 1.6,
         "HPCurve": 1,
@@ -11652,11 +11652,11 @@ var _Monsters = {
         "_id": 50105,
         "KingdomID": 5,
         "ClassID": 105011,
-        "Name": "Treasure Hoarders: Electro Potioneer",
+        "Name": "Похитители сокровищ: Электро химик",
         "Title": [
-            "Treasure Hoarders: Electro Potioneer"
+            "Похитители сокровищ: Электро химик"
         ],
-        "Desc": "A member of the decentralized criminal organization that has footprints all over the continent and even deep within unknown domains.\n\"Potioneer\" is the nickname given to members of the Treasure Hoarder organization who know how to brew up dangerous chemicals.\n<i>\"What? Did you think this treasure has 'Adventurers' Guild' written all over it or something?\"</i>\n—A certain Treasure Hoarder Potioneer during a confrontation with adventurers",
+        "Desc": "Члены децентрализованной организации разбойников, чьи следы можно встретить в любой части континента и даже в глубоких неизведанных подземельях.\\nХимиками называют тех членов Похитителей сокровищ, которые знают, как готовить опасные химические препараты.\\n<i>«А? Где написано, что это сокровище принадлежит Гильдии искателей приключений?»</i>\\n - так сказал один химик из Похитителей сокровищ искателю приключений.",
         "Color": "Elec",
         "HP": 1.6,
         "HPCurve": 1,
@@ -11695,11 +11695,11 @@ var _Monsters = {
         "_id": 50106,
         "KingdomID": 5,
         "ClassID": 105011,
-        "Name": "Treasure Hoarders: Cryo Potioneer",
+        "Name": "Похититель сокровищ: Крио химик",
         "Title": [
-            "Treasure Hoarders: Cryo Potioneer"
+            "Похититель сокровищ: Крио химик"
         ],
-        "Desc": "A member of the decentralized criminal organization that has footprints all over the continent and even deep within unknown domains.\nCryo Potioneers are quite the welcome sight amongst the Treasure Hoarders due to their elixirs having the ability to rapidly cool things down. Even out in the wild where there are no Mist Flowers to be found, they can have some cold liquor to make merry with.",
+        "Desc": "Члены децентрализованной организации разбойников, чьи следы можно встретить в любой части континента и даже в глубоких неизведанных подземельях.\\nКрио химики у Похитителей сокровищ в почёте, так как их «чудодейственные эликсиры» могут быстро заморозить что угодно. Даже если рядом нет туманных цветов, они всё равно могут легко охладить вино.",
         "Color": "Ice",
         "HP": 1.6,
         "HPCurve": 1,
@@ -11738,11 +11738,11 @@ var _Monsters = {
         "_id": 50107,
         "KingdomID": 5,
         "ClassID": 105012,
-        "Name": "Treasure Hoarders: Handyman",
+        "Name": "Похитители сокровищ: Разнорабочий",
         "Title": [
-            "Treasure Hoarders: Handyman"
+            "Похитители сокровищ: Разнорабочий"
         ],
-        "Desc": "A member of the decentralized criminal organization that has footprints all over the continent and even deep within unknown domains.\nThese members do physical work and are lower on the pecking order. They are often laughed at for their physique — but when the gang comes under attack, they get a chance to show their unexpectedly high strength and agility.",
+        "Desc": "Члены децентрализованной организации разбойников, чьи следы можно встретить в любой части континента и даже в глубоких неизведанных подземельях.\\nЭти члены Похитителей сокровищ находятся на дне иерархической цепочки и обычно выполняют физическую работу. Коллеги часто насмехаются над их комплекцией, но, когда банду атакуют, у этих ребят появляется шанс показать свою силу и ловкость.",
         "HP": 2.0,
         "HPCurve": 1,
         "ATK": 1.6,
@@ -11780,7 +11780,7 @@ var _Monsters = {
         "_id": 50108,
         "KingdomID": 10,
         "ClassID": 11042,
-        "Name": "Liam",
+        "Name": "Лиям",
         "Title": [
             "Local Legend: Potioneer"
         ],
@@ -11811,11 +11811,11 @@ var _Monsters = {
         "_id": 50202,
         "KingdomID": 5,
         "ClassID": 105010,
-        "Name": "Treasure Hoarders: Marksman",
+        "Name": "Похититель сокровищ: Первоклассный стрелок",
         "Title": [
-            "Treasure Hoarders: Marksman"
+            "Похититель сокровищ: Первоклассный стрелок"
         ],
-        "Desc": "A member of the decentralized criminal organization that has footprints all over the continent and even deep within unknown domains.\nThough they are called \"marksmen,\" this name has an undercurrent of mockery to it, as they use crossbows instead of bows, which require a long period of training to use. It must be said that even hilichurls know how to operate a crossbow. Just point the wider end at the enemy, pull the trigger, and bam — that's all there is to it.",
+        "Desc": "Члены децентрализованной организации разбойников, чьи следы можно встретить в любой части континента и даже в глубоких неизведанных подземельях.\\nХотя обычно их называют «Первоклассными стрелками», прозвище это насмешливое. Так как они пользуются арбалетами, а не луками, им требуется больше времени на обучение. Стоит отметить, что даже хиличурлы могут использовать арбалеты. Нужно лишь направить широкий конец на противника, нажать на спусковой крючок и пиу! Что может быть проще?",
         "HP": 1.2,
         "HPCurve": 1,
         "ATK": 1.2,
@@ -11853,11 +11853,11 @@ var _Monsters = {
         "_id": 50302,
         "KingdomID": 5,
         "ClassID": 105012,
-        "Name": "Treasure Hoarders: Gravedigger",
+        "Name": "Похитители сокровищ: Могильщик",
         "Title": [
-            "Treasure Hoarders: Gravedigger"
+            "Похитители сокровищ: Могильщик"
         ],
-        "Desc": "A member of the decentralized criminal organization that has footprints all over the continent and even deep within unknown domains.\n<i>\"They say that we stand on the shoulders of giants. That means digging up the accumulated wealth of our forebears, taking them with us, and... uh, returning them to the economic cycle! What a noble endeavor, am I right?\"</i>\n—A certain Treasure Hoarder Gravedigger, while delving deep into a ruin.",
+        "Desc": "Члены децентрализованной организации разбойников, чьи следы можно встретить в любой части континента и даже в глубоких неизведанных подземельях.\\n<i>«\"Стоять на плечах гигантов\" - значит выкопать богатства, накопленные предыдущими поколениями и забрать их, чтобы... Эм... Вернуть их в экономический цикл! Вообще-то, это очень благородно, не так ли?»</i>\\n - слова могильщика из Похитителей сокровищ, выкапывавшего сокровища в руинах.",
         "HP": 2.0,
         "HPCurve": 1,
         "ATK": 1.6,
@@ -11895,11 +11895,11 @@ var _Monsters = {
         "_id": 50303,
         "KingdomID": 5,
         "ClassID": 105012,
-        "Name": "Treasure Hoarders: Seaman",
+        "Name": "Похитители сокровищ: Морячок",
         "Title": [
-            "Treasure Hoarders: Seaman"
+            "Похитители сокровищ: Морячок"
         ],
-        "Desc": "A member of the decentralized criminal organization that has footprints all over the continent and even deep within unknown domains.\n<i>\"Stealing? What do you mean, stealing? It's re-discovery, I tell you — the return of treasure to those who appreciate it! Makes everyone happy, to boot! How great is that, eh?\"</i>\n—A certain Treasure Hoarder Seaman, in response to a question posed by a doubtful recruit",
+        "Desc": "Члены децентрализованной организации разбойников, чьи следы можно встретить в любой части континента и даже в глубоких неизведанных подземельях.\\n<i> «Грабим? Как это, грабим? Мы «заново обнаруживаем», а потом возвращаем сокровища тем, кто может оценить их по достоинству! Мы делаем людей счастливыми! Разве это плохо?»</i>\\n - ответ морячка из Похитителей сокровищ на вопрос сомневающегося новичка.",
         "HP": 2.0,
         "HPCurve": 1,
         "ATK": 1.6,
@@ -11937,11 +11937,11 @@ var _Monsters = {
         "_id": 50601,
         "KingdomID": 5,
         "ClassID": 105012,
-        "Name": "Treasure Hoarders: Pugilist",
+        "Name": "Похититель сокровищ: Боксёр",
         "Title": [
-            "Treasure Hoarders: Pugilist"
+            "Похититель сокровищ: Боксёр"
         ],
-        "Desc": "A member of the decentralized criminal organization that has footprints all over the continent and even deep within unknown domains.\nPassionate about battle and muscles, they are quite picky about food and will often boast of the benefits of having a fine musculature, leading to some dissatisfaction from their fellow Treasure Hoarders.",
+        "Desc": "Члены децентрализованной организации разбойников, чьи следы можно встретить в любой части континента и даже в глубоких неизведанных подземельях.\\nЭти ребята любят мускулы и битвы, очень привередливы в еде и часто хвастаются преимуществами развитой мускулатуры, поэтому остальные Похитители сокровищ не особо их жалуют.",
         "HP": 2.0,
         "HPCurve": 1,
         "ATK": 1.6,
@@ -11979,7 +11979,7 @@ var _Monsters = {
         "_id": 50602,
         "KingdomID": 10,
         "ClassID": 11042,
-        "Name": "Rocky Avildsen",
+        "Name": "Роки Авилдсен",
         "Title": [
             "Local Legend: Pugilist"
         ],
@@ -12010,11 +12010,11 @@ var _Monsters = {
         "_id": 50701,
         "KingdomID": 5,
         "ClassID": 105012,
-        "Name": "Treasure Hoarders: Crusher",
+        "Name": "Похитители сокровищ: Сокрушитель",
         "Title": [
-            "Treasure Hoarders: Crusher"
+            "Похитители сокровищ: Сокрушитель"
         ],
-        "Desc": "A member of the decentralized criminal organization that has footprints all over the continent and even deep within unknown domains.\nThis person was originally a miner — one who, even with the allowance they were provided with after the closure of the Chasm, ended up with the Treasure Hoarders for various reasons.",
+        "Desc": "Члены децентрализованной организации разбойников, чьи следы можно встретить в любой части континента и даже в глубоких неизведанных подземельях.\\nРаньше они работали в шахтах, а после закрытия Разлома, хотя и получали пособие, по различным причинам решили присоединиться к Похитителям сокровищ.",
         "HP": 2.0,
         "HPCurve": 1,
         "ATK": 1.6,
@@ -12052,11 +12052,11 @@ var _Monsters = {
         "_id": 50801,
         "KingdomID": 5,
         "ClassID": 10508,
-        "Name": "Nobushi: Jintouban",
+        "Name": "Нобуси: Дзинтобан",
         "Title": [
-            "Nobushi: Jintouban"
+            "Нобуси: Дзинтобан"
         ],
-        "Desc": "Samurai who have fallen into banditry. Though they are called the Nobushi, they do not have a centralized organization.\nHaving pursued the path of a martial artist for a long time, they possess highly advanced sword skills but no longer use them for good.\nSometimes, they even collude with the Treasure Hoarders or Fatui out of a greed for wealth — or simply to survive.",
+        "Desc": "Самураи, вступившие на путь бандитизма. Хотя они называются Нобуси, у них нет централизованной организации. \\nПоскольку они уже много лет находятся на тропе войны и отлично владеют мечом, они не часто используют его во благо.\\nИногда они даже вступают в сговор с Похитителями сокровищ или Фатуи, для получения прибыли или просто в целях выживания.",
         "HP": 1.0,
         "HPCurve": 2,
         "ATK": 1.6,
@@ -12094,11 +12094,11 @@ var _Monsters = {
         "_id": 50802,
         "KingdomID": 5,
         "ClassID": 10508,
-        "Name": "Nobushi: Hitsukeban",
+        "Name": "Нобуси: Хицукэбан",
         "Title": [
-            "Nobushi: Hitsukeban"
+            "Нобуси: Хицукэбан"
         ],
-        "Desc": "Samurai who have fallen into banditry. Though they are called the Nobushi, they do not have a centralized organization.\nThey not only possess highly advanced sword skills, but can also carry out flame powder attacks using the elements. Objectively speaking, perhaps this method of winning goes against the path of a martial artist.\nSometimes they even collude with the Treasure Hoarders or Fatui out of a greed for wealth — or simply to survive.",
+        "Desc": "Самураи, вступившие на путь бандитизма. Хотя они называются Нобуси, у них нет централизованной организации.\\nОни не только мастерски владеют мечом, но и применяют специальный элементальный порошок в бою. Объективно говоря, такой метод победы противоречит пути мастера боевых искусств.\\nИногда они даже вступают в сговор с Похитителями сокровищ или Фатуи, для получения прибыли или просто в целях выживания.",
         "Color": "Fire",
         "HP": 1.0,
         "HPCurve": 2,
@@ -12137,11 +12137,11 @@ var _Monsters = {
         "_id": 50803,
         "KingdomID": 5,
         "ClassID": 10508,
-        "Name": "Nobushi: Kikouban",
+        "Name": "Нобуси: Кикобан",
         "Title": [
-            "Nobushi: Kikouban"
+            "Нобуси: Кикобан"
         ],
-        "Desc": "Samurai who have fallen into banditry. Though they are called the Nobushi, they do not have a centralized organization.\nThey possess highly-advanced sword skills and also use crossbows to ambush opponents, using any means to win. Those who have abandoned the title of a martial artist often abandon their dignity as well.\nSometimes they even collude with the Treasure Hoarders or Fatui out of a greed for wealth — or simply to survive.",
+        "Desc": "Самураи, вступившие на путь бандитизма. Хотя они называются Нобуси, у них нет централизованной организации.\\nОни не только мастерски владеют мечом, но и используют арбалет, устраивая подлые засады. Те, кто отказался от звания мастера боевых искусств, часто отказываются и от своего достоинства.\\nИногда они даже вступают в сговор с Похитителями сокровищ или Фатуи, для получения прибыли или просто в целях выживания.",
         "Color": "Elec",
         "HP": 1.0,
         "HPCurve": 2,
@@ -12180,11 +12180,11 @@ var _Monsters = {
         "_id": 50901,
         "KingdomID": 4,
         "ClassID": 10509,
-        "Name": "Maguu Kenki",
+        "Name": "Магу кэнки",
         "Title": [
-            "Ingenious Machine: Marionette Swordmaster"
+            "Искусная машина: Кукла-мечник"
         ],
-        "Desc": "A disciplined mechanical swordsman.\nDoesn't seem to have the ability nor will to speak, but instead only seeks to communicate with crossed swords.\nIt is said that this machine was made using the memories of the first-generation master of a certain sword school. However, it malfunctioned, lost control, and was ultimately discarded.\nSome sing that the machine's spirit still lingers in the place where its fate was ended. They also say that the vicious mask that serves as its guard was inspired by a famous oni from that era.",
+        "Desc": "Автономный гуманоид-мечник.\\nПохоже, не имеет ни способности, ни желания говорить, а хочет общаться только с помощью мечей. \\nПо одной из версий эта машина была создана на основе совокупной памяти мастера первого поколения школы меча, известной своей секретной техникой. Однако машина вышла из строя, потеряла управление и была выброшена.\\nНекоторые утверждают, что дух меча остался там, где завершилась его судьба, а злобное лицо, охраняющее меч, принадлежит известному свирепому óни той эпохи.",
         "HP": 20.0,
         "HPCurve": 1,
         "ATK": 8.0,
@@ -12266,9 +12266,9 @@ var _Monsters = {
         "_id": 50902,
         "KingdomID": 4,
         "ClassID": 10509,
-        "Name": "Maguu Kenki: Lone Gale",
+        "Name": "Магу кэнки: Одинокий ветер",
         "Title": [
-            "Like the Rushing Wind"
+            "Как стремительный ветер"
         ],
         "Color": "Wind",
         "HP": 16.0,
@@ -12315,9 +12315,9 @@ var _Monsters = {
         "_id": 50903,
         "KingdomID": 4,
         "ClassID": 10509,
-        "Name": "Maguu Kenki: Galloping Frost",
+        "Name": "Магу кэнки: Бегущий иней",
         "Title": [
-            "Like the Biting Frost"
+            "Как пронзающий холод"
         ],
         "Color": "Ice",
         "HP": 16.0,
@@ -12383,9 +12383,9 @@ var _Monsters = {
         "_id": 50904,
         "KingdomID": 4,
         "ClassID": 10509,
-        "Name": "Maguu Kenki: Mask of Terror",
+        "Name": "Магу кэнки: Маска ужаса",
         "Title": [
-            "Like a Karmic Terror"
+            "Как кармический ужас"
         ],
         "HP": 16.0,
         "HPCurve": 1,
@@ -12427,11 +12427,11 @@ var _Monsters = {
         "_id": 51001,
         "KingdomID": 5,
         "ClassID": 10510,
-        "Name": "Kairagi: Dancing Thunder",
+        "Name": "Кайраги: Громовое вознесение",
         "Title": [
-            "Kairagi: Dancing Thunder"
+            "Кайраги: Громовое вознесение"
         ],
-        "Desc": "Samurai who have fallen into banditry.\nThey possess highly advanced martial art skills but found no use for them for various reasons. Out of desperation, they have fallen onto the path of evil. They use paper seals, created from a Kamuna art that has been lost for centuries, to infuse their blades with the power of lightning.",
+        "Desc": "Самураи, вступившие на путь бандитизма.\\nОни мастерски владеют боевыми искусствами, но не находят им применения. От отчаяния они встали на путь зла. Чтобы наделить свои клинки силой молнии, они используют особые талисманы, изготовленные по якобы утраченной технике Камуны.",
         "Color": "Elec",
         "HP": 2.4,
         "HPCurve": 2,
@@ -12470,11 +12470,11 @@ var _Monsters = {
         "_id": 51002,
         "KingdomID": 5,
         "ClassID": 10510,
-        "Name": "Kairagi: Fiery Might",
+        "Name": "Кайраги: Огненная мощь",
         "Title": [
-            "Kairagi: Fiery Might"
+            "Кайраги: Огненная мощь"
         ],
-        "Desc": "Samurai who have fallen into banditry.\nThey practiced martial arts since they were young, but lost the opportunity to serve the people due to certain reasons and turned from the righteous path. Their blade's edges are not cold like ordinary steel, but instead burn with a bitter flame. They seem to have used paper seals, created from a lost Kamuna art, to set their blades afire.",
+        "Desc": "Самураи, вступившие на путь бандитизма.\\nОни с малых лет занимались боевыми искусствами, но потеряли возможность служить обществу и встали на путь зла. Лезвия их клинков не холодные, как у обычной стали, а горят огнём гнева. Похоже, что для их накаливания они используют особые талисманы, изготовленные по якобы утраченной технике Камуны.",
         "Color": "Fire",
         "HP": 2.4,
         "HPCurve": 2,
@@ -12513,9 +12513,9 @@ var _Monsters = {
         "_id": 51003,
         "KingdomID": 8,
         "ClassID": 11001,
-        "Name": "Masanori",
+        "Name": "Масанори",
         "Title": [
-            "Kairagi: Dancing Thunder"
+            "Кайраги: Громовое вознесение"
         ],
         "Color": "Elec",
         "HP": 3.0,
@@ -12545,9 +12545,9 @@ var _Monsters = {
         "_id": 51004,
         "KingdomID": 8,
         "ClassID": 11001,
-        "Name": "Midnight Masanori",
+        "Name": "Масанори",
         "Title": [
-            "Kairagi: Dancing Thunder"
+            "Кайраги: Громовое вознесение"
         ],
         "Color": "Elec",
         "HP": 5.4,
@@ -12577,9 +12577,9 @@ var _Monsters = {
         "_id": 51101,
         "KingdomID": 5,
         "ClassID": 10511,
-        "Name": "Spirit of Omen: Stone Drake",
+        "Name": "Дух предзнаменования: Каменный дракон",
         "Title": [
-            "Spirit of Omen: Stone Drake"
+            "Дух предзнаменования: Каменный дракон"
         ],
         "Color": "Rock",
         "HP": 0.75,
@@ -12611,9 +12611,9 @@ var _Monsters = {
         "_id": 51102,
         "KingdomID": 5,
         "ClassID": 10511,
-        "Name": "Spirit of Omen: Wind Glede",
+        "Name": "Дух предзнаменования: Коршун ветров",
         "Title": [
-            "Spirit of Omen: Wind Glede"
+            "Дух предзнаменования: Коршун ветров"
         ],
         "Color": "Wind",
         "HP": 0.66,
@@ -12645,9 +12645,9 @@ var _Monsters = {
         "_id": 51103,
         "KingdomID": 5,
         "ClassID": 10511,
-        "Name": "Spirit of Omen: Pyro Scorpion",
+        "Name": "Дух предзнаменования: Пиро скорпион",
         "Title": [
-            "Spirit of Omen: Pyro Scorpion"
+            "Дух предзнаменования: Пиро скорпион"
         ],
         "Color": "Fire",
         "HP": 0.66,
@@ -12679,9 +12679,9 @@ var _Monsters = {
         "_id": 51104,
         "KingdomID": 5,
         "ClassID": 10511,
-        "Name": "Spirit of Omen: Dendro Spirit-Serpent",
+        "Name": "Дух предзнаменования: Дендро дух змеи",
         "Title": [
-            "Spirit of Omen: Dendro Spirit-Serpent"
+            "Дух предзнаменования: Дендро дух змеи"
         ],
         "Color": "Grass",
         "HP": 0.75,
@@ -12713,11 +12713,11 @@ var _Monsters = {
         "_id": 52101,
         "KingdomID": 5,
         "ClassID": 10521,
-        "Name": "Eremite Axe Vanguard",
+        "Name": "Топорник Пустынников",
         "Title": [
-            "Martial Desert Descendant"
+            "Наёмник из народа пустыни"
         ],
-        "Desc": "A member of a loosely-organized mercenary corps from the golden desert sands. Will work for anyone as long as the pay is good.\nThese ax-wielding ladies often wade into the slaughter without fear, creating openings for their comrades to capitalize on.\nThey will sometimes sit by the fireside in their sand-swept homeland and play songs that were lost in that golden sea.",
+        "Desc": "Член неорганизованной группы наёмников из золотых песков. Работает на кого угодно, лишь бы платили хорошо.\\nЭти женщины с топорами без страха вступают в бой, создавая проходы для товарищей.\\nВ родном краю они порой сидят у костра и поют баллады о заблудших в пустыне душах.",
         "HP": 0.8,
         "HPCurve": 2,
         "ATK": 1.6,
@@ -12755,11 +12755,11 @@ var _Monsters = {
         "_id": 52102,
         "KingdomID": 5,
         "ClassID": 10521,
-        "Name": "Eremite Crossbow",
+        "Name": "Арбалетчик Пустынников",
         "Title": [
-            "Martial Desert Descendant"
+            "Наёмник из народа пустыни"
         ],
-        "Desc": "A member of a loosely-organized mercenary corps hailing from a place where the sands shine like gold. Will work for anyone as long as the pay is good.\nThe Eremite tradition is to use bows to engage their foes, but ever since the Akademiya permitted them to buy crossbows at the bazaars, only the proudest shooters would still use bows, which take many years of practice to master.",
+        "Desc": "Член вольной группы наёмников из золотых песков. Работает на кого угодно, лишь бы платили хорошо.\\nТрадиционно Пустынники используют лук для поражения врагов. Однако с тех пор, как Академия разрешила им покупать арбалеты на базарах, только самые гордые члены этой организации продолжают использовать лук, для мастерского владения которым требуются долгие годы практики.",
         "HP": 0.6,
         "HPCurve": 2,
         "ATK": 2.0,
@@ -12797,11 +12797,11 @@ var _Monsters = {
         "_id": 52103,
         "KingdomID": 5,
         "ClassID": 10521,
-        "Name": "Eremite Revenbeak Halberdier",
+        "Name": "Алебардщик Пустынников",
         "Title": [
-            "Martial Desert Descendant"
+            "Наёмник из народа пустыни"
         ],
-        "Desc": "A member of a loosely-organized mercenary corps from the golden desert sands. Will work for anyone as long as the pay is good.\nThese warriors use Ravenbeak Halberds in battle. It is said that ascetics who served the deity of the desert would carry these halberds as symbols of their office. These weapons once had a true name, but it has long been lost to the desert sands.",
+        "Desc": "Член неорганизованной группы наёмников из золотых песков. Работает на кого угодно, лишь бы платили хорошо.\\nВ бою эти воины используют алебарды. Говорят, что аскеты, служившие божеству пустыни, носили их как символ своего служения. Когда-то у этого оружия было истинное имя, но оно давным-давно затерялось в песках.",
         "HP": 0.6,
         "HPCurve": 2,
         "ATK": 2.0,
@@ -12839,11 +12839,11 @@ var _Monsters = {
         "_id": 52104,
         "KingdomID": 5,
         "ClassID": 10521,
-        "Name": "Eremite Linebreaker",
+        "Name": "Штурмовик Пустынников",
         "Title": [
-            "Martial Desert Descendant"
+            "Наёмник из народа пустыни"
         ],
-        "Desc": "A member of a loosely-organized mercenary corps from the golden desert sands. Will work for anyone as long as the pay is good.\nThis warrior wields a unique fist blade and joined the Eremites to seek out stronger foes. Rather than the pay, these warriors fight more to attain greater martial might.",
+        "Desc": "Член неорганизованной группы наёмников из золотых песков. Работает на кого угодно, лишь бы платили хорошо.\\nМастер боевых искусств, сражающийся с помощью уникального кинжала. Он присоединился к Пустынникам в поисках более сильных врагов. В отличие от других наёмников, сражается не ради награды, а чтобы совершенствовать технику боя.",
         "HP": 0.8,
         "HPCurve": 2,
         "ATK": 1.6,
@@ -12881,11 +12881,11 @@ var _Monsters = {
         "_id": 52105,
         "KingdomID": 5,
         "ClassID": 10521,
-        "Name": "Eremite Sword-Dancer",
+        "Name": "Мечник Пустынников",
         "Title": [
-            "Martial Desert Descendant"
+            "Наёмник из народа пустыни"
         ],
-        "Desc": "A member of a loosely-organized mercenary corps from the golden desert sands. Will work for anyone as long as the pay is good.\nThis desert warrior wields a large curved blade in battle. The skills such fighters boast of have been passed down since the days when their now-lost civilization was still extant, and are not only techniques to be used in battle, but also serve well as a performing art popular in various lands.\nIt is said that this sword art was once practiced from horseback.",
+        "Desc": "Член неорганизованной группы наёмников из золотых песков. Работает на кого угодно, лишь бы платили хорошо.\\nЭтот воин пустыни известен своим умением сражаться большим изогнутым клинком. Его боевая техника - это не только пережиток исчезнувшей цивилизации, но и вдохновение для акробатических выступлений, которые так популярны сегодня во многих странах.\\nТакое оружие было очень распространено в древние времена среди воинов, сражавшихся верхом на лошади.",
         "HP": 0.8,
         "HPCurve": 2,
         "ATK": 1.6,
@@ -12923,11 +12923,11 @@ var _Monsters = {
         "_id": 53101,
         "KingdomID": 5,
         "ClassID": 10531,
-        "Name": "Eremite Desert Clearwater",
+        "Name": "Пустынник: Родник в песках",
         "Title": [
-            "Fluid Sword-Dancer"
+            "Подобный текущему роднику мечник"
         ],
-        "Desc": "A member of a loosely-organized mercenary corps from the golden desert sands. Will work for anyone as long as the pay is good.\nA young lady lost in the ancient dream of the desert songs. To her, the thrill of bloody battle is her true reward. Legend has it that the women of this tribe are often afflicted by the wandering spirits of the desert, a condition that leads many of them to an early end. Perhaps this one can only be free of these apparitions when her blood is up in combat.\nAn ominous, fragmented spirit is sealed within the weapon she uses, awakening in moments of peril. Once it does, it can only be silenced by the cries of the vanquished — whether that be its wielder, or its wielder's foe.",
+        "Desc": "Член неорганизованной группы наёмников из золотых песков. Работает на кого угодно, лишь бы платили хорошо.\\nДевушка, заблудившаяся в древних грёзах мелодий пустыни. Легенда гласит, что женщины её народа привлекают духов пустыни, из-за чего многие из них умирают в молодом возрасте. Возможно, только когда в её жилах зазвучит мелодия битвы, она сможет избавиться от шёпота духов.\\nЗловещий дух разрушения запечатан в её оружии, он пробуждается в минуты опасности. Когда он пробуждается, его могут утихомирить только крики побеждённого - будь то владелец оружия или его враг.",
         "Color": "Water",
         "HP": 1.8,
         "HPCurve": 2,
@@ -12975,11 +12975,11 @@ var _Monsters = {
         "_id": 53102,
         "KingdomID": 5,
         "ClassID": 10531,
-        "Name": "Eremite Sunfrost",
+        "Name": "Пустынник: Пылающий лёд",
         "Title": [
-            "Frosty Mercenary"
+            "Наёмник сумеречного инея"
         ],
-        "Desc": "A member of a loosely-organized mercenary corps from the golden desert sands. Will work for anyone as long as the pay is good.\nA professional mercenary who cares about nothing outside of work and the mission at hand. To such people, their only game plan is to complete the mission, and their high asking prices on the market match that committment.\nAn ominous, fragmented spirit is sealed within the weapon they use, awakening in moments of peril. Once it does, it can only be silenced by the cries of the vanquished — whether that be its wielder, or its wielder's foe.",
+        "Desc": "Член неорганизованной группы наёмников из золотых песков. Работает на кого угодно, лишь бы платили хорошо.\\nПрофессиональный наёмник, которого не волнует ничего, кроме работы и поставленной задачи. Для таких людей единственной программой действий является выполнение задания, и их высокие расценки соответствуют этому обязательству.\\nЗловещий дух разрушения запечатан в оружии. Этот дух пробуждается в минуты опасности. А когда он пробуждается, то утихомирить его могут только крики побеждённого - будь то владелец оружия или его враг.",
         "Color": "Ice",
         "HP": 1.8,
         "HPCurve": 2,
@@ -13027,11 +13027,11 @@ var _Monsters = {
         "_id": 53103,
         "KingdomID": 5,
         "ClassID": 10531,
-        "Name": "Eremite Daythunder",
+        "Name": "Пустынник: Полуденный гром",
         "Title": [
-            "Thunderclap Warrior"
+            "Воин стремительной молнии"
         ],
-        "Desc": "A member of a loosely-organized mercenary corps from the golden desert sands. Will work for anyone as long as the pay is good.\nA true scion of a warrior tribe, such warriors see battle as their ordained purpose, and unlike some barbarian who wields a large ax with ease, these tribespeople are also quite well-versed in the lore and songs of the desert ruins.\nAn ominous, fragmented spirit is sealed within the weapon they use, awakening in moments of peril. Once it does, it can only be silenced by the cries of the vanquished — whether that be its wielder, or its wielder's foe.",
+        "Desc": "Член неорганизованной группы наёмников из золотых песков. Работает на кого угодно, лишь бы платили хорошо.\\nПотомок истинного племени воинов, чьё призвание - сражаться. Вопреки образу варвара, с лёгкостью орудующего огромным топором, воины этого племени на самом деле весьма сведущи в древних текстах и поэзии пустынных руин.\\nЗловещий дух разрушения запечатан в его оружии. Этот дух пробуждается в минуты опасности. А когда он пробуждается, то утихомирить его могут только крики побеждённого - будь то владелец оружия или его враг.",
         "Color": "Elec",
         "HP": 2.0,
         "HPCurve": 2,
@@ -13079,11 +13079,11 @@ var _Monsters = {
         "_id": 54101,
         "KingdomID": 5,
         "ClassID": 10541,
-        "Name": "Eremite Stone Enchanter",
+        "Name": "Пустынник: Зачарователь камней",
         "Title": [
-            "Servant of the Stone Drake"
+            "Слуга каменного дракона"
         ],
-        "Desc": "A person hailing from the loosely-organized mercenary bands of the desert. Will work for anyone as long as the pay is good.\nIn ancient days, these heavily-equipped warriors were the domain of the personal, trusted guards of the Lord of the Blazing Sun. It is perhaps on this account that they gleam like the golden sun itself to this day.\nOminous, fragmented spirits are sealed within the weapons they use, awakening in moments of peril. Once these weapons awaken, they can only be silenced by the cries of the vanquished — whether that be their wielders or their wielders' foes.",
+        "Desc": "Член вольной группы наёмников из золотых песков. Ради вознаграждения будет работать на кого угодно.\\nВ древности эти тяжеловооружённые воины были ближайшей охраной властелина знойного солнца. Возможно, именно поэтому от них до сих пор исходит золотое свечение.\\nВ их оружии запечатан зловещий дух разрушения, что пробуждается в минуты опасности, и только крик побеждённого способен утолить его гнев. И неважно, кто окажется побеждённым, - владелец оружия или его враг.",
         "Color": "Rock",
         "HP": 2.5,
         "HPCurve": 2,
@@ -13135,11 +13135,11 @@ var _Monsters = {
         "_id": 54102,
         "KingdomID": 5,
         "ClassID": 10541,
-        "Name": "Eremite Galehunter",
+        "Name": "Пустынник: Охотница ветров",
         "Title": [
-            "Retainer of the Wind Glede"
+            "Охотница с коршуном"
         ],
-        "Desc": "A person hailing from the loosely-organized mercenary bands of the desert. Will work for anyone as long as the pay is good.\nIn this age where crossbows are in widespread use, only the most experienced of Eremite warriors know how to use a longbow in battle. They do not even need their eyes — merely their ears with which they sense the flow of wind and sand alike — to judge the location of their foes.\nOminous, fragmented spirits are sealed within the weapons they use, awakening in moments of peril. Once these weapons awaken, they can only be silenced by the cries of the vanquished — whether that be their wielders or their wielders' foes.",
+        "Desc": "Член вольной группы наёмников из золотых песков. Ради вознаграждения будет работать на кого угодно.\\nИз-за широкого распространения арбалетов только самые опытные бойцы из племени Пустынников умеют обращаться с луком. Им не нужны глаза - шорох песка подскажет, где находится враг.\\nВ их оружии запечатан зловещий дух разрушения, что пробуждается в минуты опасности, и только крик побеждённого способен утолить его гнев. И неважно, кто окажется побеждённым, - владелец оружия или его враг.",
         "Color": "Wind",
         "HP": 2.2,
         "HPCurve": 2,
@@ -13191,11 +13191,11 @@ var _Monsters = {
         "_id": 54103,
         "KingdomID": 5,
         "ClassID": 10541,
-        "Name": "Eremite Scorching Loremaster",
+        "Name": "Пустынник: Пылающий повествователь",
         "Title": [
-            "Augury of the Foretold Flame"
+            "Оракул предречённого пламени"
         ],
-        "Desc": "A person hailing from the loosely-organized mercenary bands of the desert. Even though they will work for anyone as long as the pay is good, they will never forget their roots in the Great Red Sand.\nAfter the collapse of its civilizations, the stories of the desert were passed down generation after generation in oral tradition just like the sparks in the wind and the rain in the clouds. As time passed, some stories were lost while others survived, albeit with significant changes.\n\"The Eremites\" is the umbrella term given to the tribes of the desert by those too ignorant or disdainful to learn the tribes' myriad differences. Within those referred to as the Eremites, many have also indeed already forgotten the tales of the desert. Fear not, however, for those who still remember will never betray the spirit of the sands yet flowing through their veins.",
+        "Desc": "Представительница вольной группы наёмников пустыни. Они легко меняют нанимателей, лишь бы те хорошо платили, но своим корням исключительно преданны.\\nПосле крушения цивилизации истории в пустыне передавались меж поколениями из уст в уста, подобно искрам на ветру или дождю среди облаков. Со временем какие-то истории сильно изменились, а другие были утрачены.\\nНевежественные или не желающие разбираться в тонкостях чужаки называют Пустынниками всех без разбора, порой и тех, кто уже забыл предания пустыни. Но не беспокойтесь, хранящие память никогда не предадут кровь песков, что всё ещё течёт в их жилах.",
         "Color": "Fire",
         "HP": 2.2,
         "HPCurve": 2,
@@ -13247,11 +13247,11 @@ var _Monsters = {
         "_id": 54104,
         "KingdomID": 5,
         "ClassID": 10541,
-        "Name": "Eremite Floral Ring-Dancer",
+        "Name": "Пустынник: Танцовщица лиственного круга",
         "Title": [
-            "Ring-Bladed Snake-Dancer"
+            "Танцор змей с чакрамами"
         ],
-        "Desc": "A person hailing from the loosely-organized mercenary bands of the desert. They will work for anyone as long as the pay is good.\nThe children of the desert have a rich tradition of song and dance. Originally used to praise and serve the gods, the crafts were later adapted for battle and the seduction of kings. Many tales of the sands feature dancers who murdered kings relaxed in their beds or standing atop high towers. Even though all such gods and kings have now faded into the flowing sands, the memory of dance yet persists in the desert-dwellers' veins.\nOminous, fragmented spirits are sealed within the weapons they use, awakening in moments of peril. Once these weapons awaken, they can only be silenced by the cries of the vanquished — whether that be their wielders or their wielders' foes.",
+        "Desc": "Представительница вольной группы наёмников из золотых песков. Ради вознаграждения будет работать на кого угодно.\\nПесни и танцы народов пустыни имеют долгую историю. Когда-то с их помощью отдавали хвалу богам, а затем эти искусства нашли применение в битвах и соблазнении правителей. Во многих сказаниях пустыни рассказывается о королях, убитых в постели или на вершине башни, куда завлекли их прекрасные танцовщицы. Пусть былые боги и правители уже растворились среди песков, память о танце все ещё живёт в крови жителей пустыни.\\nВ их оружии запечатан зловещий дух разрушения, что пробуждается в минуты опасности, и только крик побеждённого способен утолить его гнев. И неважно, кто окажется побеждённым, - владелец оружия или его враг.",
         "Color": "Grass",
         "HP": 2.5,
         "HPCurve": 2,
@@ -13303,11 +13303,11 @@ var _Monsters = {
         "_id": 60101,
         "KingdomID": 6,
         "ClassID": 10601,
-        "Name": "Cryo Whopperflower",
+        "Name": "Крио попрыгунья",
         "Title": [
-            "Opportunistic Mimetic Plant"
+            "Растение, ждущее своего шанса"
         ],
-        "Desc": "A mimetic plant monster that appears out of nowhere and uses Cryo in combat.\nThese plants lurk under the surface and ambush unsuspecting prey. With the passage of years, sufficient nutrition, and the right environment, it could even take root somewhere and grow into a giant Cryo Regisvine...",
+        "Desc": "Миметическое растение-монстр, которое появляется из ниоткуда и использует элемент Крио в бою.\\nЭти растения прячутся под поверхностью земли и устраивают засаду на ничего не подозревающую добычу. По прошествии лет, при достаточном питании и благоприятной окружающей среде, они могут пустить корни и превратиться в гигантский Крио папоротник...",
         "Color": "Ice",
         "HP": 3.0,
         "HPCurve": 1,
@@ -13359,11 +13359,11 @@ var _Monsters = {
         "_id": 60102,
         "KingdomID": 6,
         "ClassID": 10601,
-        "Name": "Pyro Whopperflower",
+        "Name": "Пиро попрыгунья",
         "Title": [
-            "Opportunistic Mimetic Plant"
+            "Растение, ждущее своего шанса"
         ],
-        "Desc": "A mimetic plant monster that attacks without warning and uses Pyro to hunt its prey.\nThe world of Teyvat plays host to plants infused with the elements. Having gained a measure of intellect, their \"nutritional needs\" have also greatly increased...",
+        "Desc": "Миметическое растение-монстр, которое атакует без предупреждения и использует элемент Пиро для охоты на свою добычу.\\nТейват стал домом для растений, питающихся стихийными элементами. Со временем их интеллект возрос, а вместе с ним значительно выросла и потребность в питании...",
         "Color": "Fire",
         "HP": 3.0,
         "HPCurve": 1,
@@ -13415,11 +13415,11 @@ var _Monsters = {
         "_id": 60103,
         "KingdomID": 6,
         "ClassID": 10601,
-        "Name": "Electro Whopperflower",
+        "Name": "Электро попрыгунья",
         "Title": [
-            "Opportunistic Mimetic Plant"
+            "Растение, ждущее своего шанса"
         ],
-        "Desc": "Energetic mimetic Plant monsters that use Electro to attack their prey.\nWhen fully-charged with Electro energy, they can unleash a strong electric current from their crowns. As such, some researchers have tried to apply them in other areas...",
+        "Desc": "Миметический растительный монстр, наполненный элементарной энергией, который атакует свою жертву с помощью энергии Электро.\\nКогда он полон элементарной энергии, то может выпускать её из своего венчика. По этой причине некоторые учёные также пытались использовать его для других целей...",
         "Color": "Elec",
         "HP": 3.0,
         "HPCurve": 1,
@@ -13471,13 +13471,13 @@ var _Monsters = {
         "_id": 60201,
         "KingdomID": 6,
         "ClassID": 10602,
-        "Name": "Cryo Regisvine",
+        "Name": "Крио папоротник",
         "Title": [
-            "Evercold Iceflower",
-            "Giant Frostbreath Calamus",
-            "Silent Frost Bloom"
+            "Вечнохолодный ледяной цветок",
+            "Гигантский ледяной каламус",
+            "Тихий холодный цветок"
         ],
-        "Desc": "A monster formed from a vine that was imbued with the essence of biting frost within the ley lines.\nSome studies suggest that plants are like the organs of the world, harmonizing the turbulent elemental energies of the ley lines. Concrete examples of this phenomena are Mist Flowers, Whopperflowers, and the like, which brim over with elemental energy.\nIn certain circumstances, certain plants will turn into creatures of monstrous size and intent — such as the Cryo Regisvines — in the course of many years.",
+        "Desc": "Это чудовище появилось из отростка артерий земли, который впитал эссенцию пронизывающего холода.\\nНекоторые исследователи утверждают, что растения подобны организму этого мира: они нормализуют турбулентные элементальные потоки артерий земли. Примерами такого явления стали туманный цветок, попрыгунья и другие наполненные элементальной энергией растения.\\nВ определённых обстоятельствах на протяжении многих лет некоторые растения могут превратиться в существ огромного размера и чудовищных намерений.",
         "Color": "Ice",
         "HP": 7.0,
         "HPCurve": 1,
@@ -13518,13 +13518,13 @@ var _Monsters = {
         "_id": 60202,
         "KingdomID": 6,
         "ClassID": 10602,
-        "Name": "Pyro Regisvine",
+        "Name": "Пиро орхидея",
         "Title": [
-            "Raging Fireflower",
-            "Giant Everblaze Calamus",
-            "Flickering Blaze Bloom"
+            "Буйный огненный цветок",
+            "Гигантский пылающий каламус",
+            "Полыхающий пламенный цветок"
         ],
-        "Desc": "A giant vine that has absorbed the ancient flame that rages within the ley lines.\nIt is restless as if filled with endless fury.\nPoets, bards, and even some academics believe that elements also contain emotions and hopes. If this is true, then one can only wonder what emotions cause the Pyro Regisvine to burn eternally, writhing like one longing to be free of the confines of the earth...",
+        "Desc": "Гигантская лоза, которая впитала древнее пламя, бушующее в артериях земли.\\nОна будто наполнена бесконечной яростью.\\nПоэты, барды и даже некоторые учёные считают, что стихийные элементы могут нести в себе эмоции и надежду. Если это правда, то можно только гадать, какие эмоции заставляют Пиро орхидею вечно гореть, словно корчась от жажды быть свободной от заточения земли...",
         "Color": "Fire",
         "HP": 7.0,
         "HPCurve": 1,
@@ -13565,13 +13565,13 @@ var _Monsters = {
         "_id": 60203,
         "KingdomID": 6,
         "ClassID": 10602,
-        "Name": "Electro Regisvine",
+        "Name": "Электро папоротник",
         "Title": [
-            "Mournful Rumbleflower",
-            "Giant Sparksurge Calamus",
-            "Thunderous Blast Bloom"
+            "Цветок раската грома",
+            "Пальма электрических разрядов",
+            "Цветок убийственной молнии"
         ],
-        "Desc": "A huge vine that has morphed into a monster through the conduction of high-voltage currents through the Ley Lines.\nElectricity surges constantly from its canopy like the unending rage of the earth itself.\nKshahrewar researchers once submitted that a complex circuit matrix might be set up around this creature to carry electrical energy to the city for use there. This plan was stridently opposed by scholars from Spantamad, who sacrificed 10 Shroomboars to drive home the point about the dangers of utilizing electricity.",
+        "Desc": "Огромная лиана, превратившаяся в монстра под воздействием тока высокого напряжения, проходящего по артериям земли.\\nЕё крона постоянно высвобождает электрическую энергию, как будто пытается выпустить гнев самой земли.\\nКшахреварские исследователи в своё время предложили создать сложную матрицу цепей, чтобы направить энергию, выделяемую этим монстром, в город и использовать её для всевозможных целей. Это предложение было решительно отвергнуто учёными из Спантамада, которые принесли в жертву десять грибосвинов, чтобы доказать опасность использования электричества.",
         "Color": "Elec",
         "HP": 7.0,
         "HPCurve": 1,
@@ -13612,11 +13612,11 @@ var _Monsters = {
         "_id": 60301,
         "KingdomID": 6,
         "ClassID": 10603,
-        "Name": "Geovishap Hatchling",
+        "Name": "Детёныш геовишапа",
         "Title": [
-            "A Hatchling Dreaming of Dragonhood"
+            "Драконыш, мечтающий стать драконом"
         ],
-        "Desc": "A young vishap with a hard Geo exoskeleton.\nVishaps are exceptionally agile creatures that one would be wise not to underestimate in battle. Experts from Sumeru Akademiya believe that they become dragons when fully grown. By avoiding predators and natural disasters, perhaps they can even live long enough to become formidable beasts that reign over entire mountains.",
+        "Desc": "Молодой вишап с твёрдым Гео панцирем.\\nВишапы - исключительно проворные существа, которых не стоит недооценивать в бою. Эксперты из Академии Сумеру считают, что, достигнув зрелости, они становятся драконами. Избегая хищников и других опасностей, они, возможно, могут прожить достаточно долго, чтобы стать грозными властелинами гор.",
         "Color": "Rock",
         "HP": 3.0,
         "HPCurve": 1,
@@ -13656,11 +13656,11 @@ var _Monsters = {
         "_id": 60401,
         "KingdomID": 6,
         "ClassID": 10603,
-        "Name": "Hydro Geovishap",
+        "Name": "Геовишап",
         "Title": [
-            "Rock-Hard Geo Beast"
+            "Гео зверь, крепкий как скала"
         ],
-        "Desc": "A mature Geovishap.\nIt is said that after many years have passed, Geovishap Hatchlings will shed the armor that originally protected them and become Geovishaps. However, these two and the older, greater Primo Geovishaps have spent many years hibernating under the mountains, and have only emerged and become active in recent times. As such, none can personally attest to having witnessed or recorded such a thing in person.",
+        "Desc": "Зрелый геовишап.\\nСчитается, что детёныши геовишапов взрослеют по прошествии многих лет, причём непременно сбрасывают панцирь. Но молодняк, взрослые особи и величественные древние геовишапы лишь недавно начали выходить из-под скал, где долгое время оставались в спячке. Поэтому свидетелей, которые могли бы высказаться в пользу этой теории, нет.",
         "UseCustomColorName": true,
         "HP": 8.0,
         "HPCurve": 1,
@@ -13709,11 +13709,11 @@ var _Monsters = {
         "_id": 60402,
         "KingdomID": 6,
         "ClassID": 10603,
-        "Name": "Pyro Geovishap",
+        "Name": "Геовишап",
         "Title": [
-            "Rock-Hard Geo Beast"
+            "Гео зверь, крепкий как скала"
         ],
-        "Desc": "A mature Geovishap.\nIt is said that after many years have passed, Geovishap Hatchlings will shed the armor that originally protected them and become Geovishaps. However, these two and the older, greater Primo Geovishaps have spent many years hibernating under the mountains, and have only emerged and become active in recent times. As such, none can personally attest to having witnessed or recorded such a thing in person.",
+        "Desc": "Зрелый геовишап.\\nСчитается, что детёныши геовишапов взрослеют по прошествии многих лет, причём непременно сбрасывают панцирь. Но молодняк, взрослые особи и величественные древние геовишапы лишь недавно начали выходить из-под скал, где долгое время оставались в спячке. Поэтому свидетелей, которые могли бы высказаться в пользу этой теории, нет.",
         "UseCustomColorName": true,
         "HP": 8.0,
         "HPCurve": 1,
@@ -13762,11 +13762,11 @@ var _Monsters = {
         "_id": 60403,
         "KingdomID": 6,
         "ClassID": 10603,
-        "Name": "Cryo Geovishap",
+        "Name": "Геовишап",
         "Title": [
-            "Rock-Hard Geo Beast"
+            "Гео зверь, крепкий как скала"
         ],
-        "Desc": "A mature Geovishap.\nIt is said that after many years have passed, Geovishap Hatchlings will shed the armor that originally protected them and become Geovishaps. However, these two and the older, greater Primo Geovishaps have spent many years hibernating under the mountains, and have only emerged and become active in recent times. As such, none can personally attest to having witnessed or recorded such a thing in person.",
+        "Desc": "Зрелый геовишап.\\nСчитается, что детёныши геовишапов взрослеют по прошествии многих лет, причём непременно сбрасывают панцирь. Но молодняк, взрослые особи и величественные древние геовишапы лишь недавно начали выходить из-под скал, где долгое время оставались в спячке. Поэтому свидетелей, которые могли бы высказаться в пользу этой теории, нет.",
         "UseCustomColorName": true,
         "HP": 8.0,
         "HPCurve": 1,
@@ -13815,11 +13815,11 @@ var _Monsters = {
         "_id": 60404,
         "KingdomID": 6,
         "ClassID": 10603,
-        "Name": "Electro Geovishap",
+        "Name": "Геовишап",
         "Title": [
-            "Rock-Hard Geo Beast"
+            "Гео зверь, крепкий как скала"
         ],
-        "Desc": "A mature Geovishap.\nIt is said that after many years have passed, Geovishap Hatchlings will shed the armor that originally protected them and become Geovishaps. However, these two and the older, greater Primo Geovishaps have spent many years hibernating under the mountains, and have only emerged and become active in recent times. As such, none can personally attest to having witnessed or recorded such a thing in person.",
+        "Desc": "Зрелый геовишап.\\nСчитается, что детёныши геовишапов взрослеют по прошествии многих лет, причём непременно сбрасывают панцирь. Но молодняк, взрослые особи и величественные древние геовишапы лишь недавно начали выходить из-под скал, где долгое время оставались в спячке. Поэтому свидетелей, которые могли бы высказаться в пользу этой теории, нет.",
         "UseCustomColorName": true,
         "HP": 8.0,
         "HPCurve": 1,
@@ -13868,7 +13868,7 @@ var _Monsters = {
         "_id": 60406,
         "KingdomID": 10,
         "ClassID": 11044,
-        "Name": "Ruler of the Chizhang Mountains: Yiji",
+        "Name": "Владыка гор Чичжан: Ицзи",
         "Title": [
             "Local Legend: Pyro Geovishap"
         ],
@@ -13903,7 +13903,7 @@ var _Monsters = {
         "_id": 60407,
         "KingdomID": 10,
         "ClassID": 11044,
-        "Name": "Ruler of the Chizhang Mountains: Tianyu",
+        "Name": "Владыка гор Чичжан: Тяньюй",
         "Title": [
             "Local Legend: Cryo Geovishap"
         ],
@@ -13938,7 +13938,7 @@ var _Monsters = {
         "_id": 60410,
         "KingdomID": 10,
         "ClassID": 11006,
-        "Name": "Ruler of the Chizhang Mountains: Yiji",
+        "Name": "Владыка гор Чичжан: Ицзи",
         "Title": [
             "Local Legend: Pyro Geovishap"
         ],
@@ -13973,7 +13973,7 @@ var _Monsters = {
         "_id": 60411,
         "KingdomID": 10,
         "ClassID": 11006,
-        "Name": "Ruler of the Chizhang Mountains: Tianyu",
+        "Name": "Владыка гор Чичжан: Тяньюй",
         "Title": [
             "Local Legend: Cryo Geovishap"
         ],
@@ -14008,12 +14008,12 @@ var _Monsters = {
         "_id": 60501,
         "KingdomID": 6,
         "ClassID": 10603,
-        "Name": "Hydro Primo Geovishap",
+        "Name": "Древний геовишап",
         "Title": [
-            "Geo Dragon Who Once Raged With the King",
-            "Long-Slumbering Earthshaker Dragon"
+            "Гео дракон, что вместе с владыкой сотряс горы",
+            "Сотрясающий землю дракон, что пробудился от долгого сна"
         ],
-        "Desc": "After many years, the awesomely powerful Primo Geovishaps grow accustomed to changes in their elemental environment.\nFolktales hold that after the great \"draconic calamity\" that led to the ruination of Tianqiu Valley, the overlord of the Geovishaps and Primo Geovishaps was imprisoned deep beneath the earth, and so too did they burrow into deep and unseen places, awaiting their chance to rise once more...",
+        "Desc": "Геовишап - могучее древнее создание, которое легко приспосабливается к элементам.\\nВ народе ходит слух, что когда Ужас Бури разрушил долину Тяньцю, геовишапы и вождь древних геовишапов затаились под землёй, и там они впали в спячку, ожидая подходящего момента, чтобы явить себя свету вновь...",
         "UseCustomColorName": true,
         "HP": 30.0,
         "HPCurve": 1,
@@ -14056,12 +14056,12 @@ var _Monsters = {
         "_id": 60502,
         "KingdomID": 6,
         "ClassID": 10603,
-        "Name": "Pyro Primo Geovishap",
+        "Name": "Древний геовишап",
         "Title": [
-            "Geo Dragon Who Once Raged With the King",
-            "Long-Slumbering Earthshaker Dragon"
+            "Гео дракон, что вместе с владыкой сотряс горы",
+            "Сотрясающий землю дракон, что пробудился от долгого сна"
         ],
-        "Desc": "After many years, the awesomely powerful Primo Geovishaps grow accustomed to changes in their elemental environment.\nFolktales hold that after the great \"draconic calamity\" that led to the ruination of Tianqiu Valley, the overlord of the Geovishaps and Primo Geovishaps was imprisoned deep beneath the earth, and so too did they burrow into deep and unseen places, awaiting their chance to rise once more...",
+        "Desc": "Геовишап - могучее древнее создание, которое легко приспосабливается к элементам.\\nВ народе ходит слух, что когда Ужас Бури разрушил долину Тяньцю, геовишапы и вождь древних геовишапов затаились под землёй, и там они впали в спячку, ожидая подходящего момента, чтобы явить себя свету вновь...",
         "UseCustomColorName": true,
         "HP": 30.0,
         "HPCurve": 1,
@@ -14104,12 +14104,12 @@ var _Monsters = {
         "_id": 60503,
         "KingdomID": 6,
         "ClassID": 10603,
-        "Name": "Cryo Primo Geovishap",
+        "Name": "Древний геовишап",
         "Title": [
-            "Geo Dragon Who Once Raged With the King",
-            "Long-Slumbering Earthshaker Dragon"
+            "Гео дракон, что вместе с владыкой сотряс горы",
+            "Сотрясающий землю дракон, что пробудился от долгого сна"
         ],
-        "Desc": "After many years, the awesomely powerful Primo Geovishaps grow accustomed to changes in their elemental environment.\nFolktales hold that after the great \"draconic calamity\" that led to the ruination of Tianqiu Valley, the overlord of the Geovishaps and Primo Geovishaps was imprisoned deep beneath the earth, and so too did they burrow into deep and unseen places, awaiting their chance to rise once more...",
+        "Desc": "Геовишап - могучее древнее создание, которое легко приспосабливается к элементам.\\nВ народе ходит слух, что когда Ужас Бури разрушил долину Тяньцю, геовишапы и вождь древних геовишапов затаились под землёй, и там они впали в спячку, ожидая подходящего момента, чтобы явить себя свету вновь...",
         "UseCustomColorName": true,
         "HP": 30.0,
         "HPCurve": 1,
@@ -14152,12 +14152,12 @@ var _Monsters = {
         "_id": 60504,
         "KingdomID": 6,
         "ClassID": 10603,
-        "Name": "Electro Primo Geovishap",
+        "Name": "Древний геовишап",
         "Title": [
-            "Geo Dragon Who Once Raged With the King",
-            "Long-Slumbering Earthshaker Dragon"
+            "Гео дракон, что вместе с владыкой сотряс горы",
+            "Сотрясающий землю дракон, что пробудился от долгого сна"
         ],
-        "Desc": "After many years, the awesomely powerful Primo Geovishaps grow accustomed to changes in their elemental environment.\nFolktales hold that after the great \"draconic calamity\" that led to the ruination of Tianqiu Valley, the overlord of the Geovishaps and Primo Geovishaps was imprisoned deep beneath the earth, and so too did they burrow into deep and unseen places, awaiting their chance to rise once more...",
+        "Desc": "Геовишап - могучее древнее создание, которое легко приспосабливается к элементам.\\nВ народе ходит слух, что когда Ужас Бури разрушил долину Тяньцю, геовишапы и вождь древних геовишапов затаились под землёй, и там они впали в спячку, ожидая подходящего момента, чтобы явить себя свету вновь...",
         "UseCustomColorName": true,
         "HP": 30.0,
         "HPCurve": 1,
@@ -14200,11 +14200,11 @@ var _Monsters = {
         "_id": 60506,
         "KingdomID": 6,
         "ClassID": 10605,
-        "Name": "Primordial Bathysmal Vishap",
+        "Name": "Вишап глубин: Исток",
         "Title": [
-            "Deep Sea-Dwelling Beast"
+            "Зверь, что дремлет в морских глубинах"
         ],
-        "Desc": "A vishap that dwells deep beneath the abyssal depths.\nThey were once the dominant race in the depths — and indeed, dragons were the overlords of the whole world in an even more ancient age. But their former Seven Sovereigns were defeated by a power from the heavens, withering one by one.\nRecently, vishaps have appeared away from the depths. While they may have trouble assimilating in a world ruled by humans, this is still their world.",
+        "Desc": "Обитающий в морских глубинах вишап.\\nКогда-то они господствовали в морских глубинах, а в ещё более древние времена драконы повелевали всем миром. Но их семеро властителей были повержены небесными силами и один за другим пришли в упадок.\\nВ последнее время вишапы стали появляться вдали от глубин. Хотя им, возможно, и трудно стать частью действительности под властью людей, но это и их мир тоже.",
         "Color": "Water",
         "HP": 4.0,
         "HPCurve": 2,
@@ -14244,11 +14244,11 @@ var _Monsters = {
         "_id": 60507,
         "KingdomID": 6,
         "ClassID": 10605,
-        "Name": "Rimebiter Bathysmal Vishap",
+        "Name": "Вишап глубин: Ледогрыз",
         "Title": [
-            "Coral Defenders"
+            "Коралловые защитники"
         ],
-        "Desc": "A vishap that dwells deep beneath the oceans. Due to certain social adaptations, it has manifested a form aligned with the Cryo element.\nThe coming of humans sparked a conflict and a resultant evolution within the Bathysmal Vishaps, just as ants might divide up labor and biological characteristics, thus appearing in different forms. These vishaps are stronger than their ordinary kin.",
+        "Desc": "Обитающий в морских глубинах вишап. Благодаря социальной адаптации, он приобрел форму, соответствующую элементу Крио.\\nС приходом людей и столкновением с ними вишапы глубин начали развиваться. Развивались они подобно муравьям, среди которых разделение труда и разные гендерные роли привели к появлению разных форм. Эти вишапы значительно сильнее обычных вишапов глубин.",
         "Color": "Ice",
         "HP": 6.0,
         "HPCurve": 2,
@@ -14278,11 +14278,11 @@ var _Monsters = {
         "_id": 60508,
         "KingdomID": 6,
         "ClassID": 10605,
-        "Name": "Bolteater Bathysmal Vishap",
+        "Name": "Вишап глубин: Громоглот",
         "Title": [
-            "Coral Defenders"
+            "Коралловые защитники"
         ],
-        "Desc": "A vishap that dwells deep beneath the abyssal depths. Due to the social division of labor, it has manifested a form aligned with the Electro element.\nFollowing the demise of the Ancient Seven Sovereigns, a new generation of Sovereigns is presently being born. But now that the Bathysmal Vishaps have evolved in this manner, they have lost their purity. As such, the Dragon of Water will no longer be born from among their ranks. Prophecy holds that the new Dragon of Water will descend in the form of a human...\nThough the Dragons of Water that have returned to their complete form still see them as one of their own, they are closer to another race. Perhaps they figured that it is better to be closer to humans, since they chose to work with them, or perhaps they see their potential...",
+        "Desc": "Обитающий в морских глубинах вишап. Благодаря социальной адаптации, он приобрел форму, соответствующую элементу Электро.\\nПавшим семи властителям на смену приходят новые поколения. Но начав эволюцию, вишапы глубин потеряли свою чистоту. И теперь среди них уже не может родиться новый Дракон воды. Пророчество гласит, что новый Дракон воды сойдёт на землю в облике человека.\\nХотя Дракон Воды, что обрёл совершенную форму, по-прежнему воспринимает их как сородичей, он куда больше напоминает представителей другой расы. Возможно, они решили, что лучше быть ближе к людям, раз уж решили работать с ними, а может быть, видят их потенциал...",
         "Color": "Elec",
         "HP": 6.0,
         "HPCurve": 2,
@@ -14312,11 +14312,11 @@ var _Monsters = {
         "_id": 60509,
         "KingdomID": 6,
         "ClassID": 10605,
-        "Name": "Primordial Bathysmal Vishap Hatchling",
+        "Name": "Молодой вишап глубин: Исток",
         "Title": [
-            "Deep Sea-Dwelling Beast"
+            "Зверь, что дремлет в морских глубинах"
         ],
-        "Desc": "A vishap that dwells deep beneath the abyssal depths.\nThey were once the dominant race in the depths — and indeed, dragons were the overlords of the whole world in an even more ancient age. But their former Seven Sovereigns were defeated by a power from the heavens, withering one by one.\nRecently, vishaps have appeared away from the depths. While they may have trouble assimilating in a world ruled by humans, this is still their world.",
+        "Desc": "Обитающий в морских глубинах вишап.\\nКогда-то они господствовали в морских глубинах, а в ещё более древние времена драконы повелевали всем миром. Но их семеро властителей были повержены небесными силами и один за другим пришли в упадок.\\nВ последнее время вишапы стали появляться вдали от глубин. Хотя им, возможно, и трудно стать частью действительности под властью людей, но это и их мир тоже.",
         "Color": "Water",
         "HP": 2.0,
         "HPCurve": 2,
@@ -14356,11 +14356,11 @@ var _Monsters = {
         "_id": 60510,
         "KingdomID": 6,
         "ClassID": 10605,
-        "Name": "Rimebiter Bathysmal Vishap Hatchling",
+        "Name": "Молодой вишап глубин: Ледогрыз",
         "Title": [
-            "Deep Sea-Dwelling Beast"
+            "Зверь, что дремлет в морских глубинах"
         ],
-        "Desc": "A vishap that dwells deep beneath the oceans. Due to certain social adaptations, it has manifested a form aligned with the Cryo element.\nThe coming of humans sparked a conflict and a resultant evolution within the Bathysmal Vishaps, just as ants might divide up labor and biological characteristics, thus appearing in different forms. These vishaps are stronger than their ordinary kin.",
+        "Desc": "Обитающий в морских глубинах вишап. Благодаря социальной адаптации, он приобрел форму, соответствующую элементу Крио.\\nС приходом людей и столкновением с ними вишапы глубин начали развиваться. Развивались они подобно муравьям, среди которых разделение труда и разные гендерные роли привели к появлению разных форм. Эти вишапы значительно сильнее обычных вишапов глубин.",
         "Color": "Ice",
         "HP": 2.0,
         "HPCurve": 2,
@@ -14400,11 +14400,11 @@ var _Monsters = {
         "_id": 60511,
         "KingdomID": 6,
         "ClassID": 10605,
-        "Name": "Bolteater Bathysmal Vishap Hatchling",
+        "Name": "Молодой вишап глубин: Громоглот",
         "Title": [
-            "Deep Sea-Dwelling Beast"
+            "Зверь, что дремлет в морских глубинах"
         ],
-        "Desc": "A vishap that dwells deep beneath the abyssal depths. Due to the social division of labor, it has manifested a form aligned with the Electro element.\nFollowing the demise of the Ancient Seven Sovereigns, a new generation of Sovereigns is presently being born. But now that the Bathysmal Vishaps have evolved in this manner, they have lost their purity. As such, the Dragon of Water will no longer be born from among their ranks. Prophecy holds that the new Dragon of Water will descend in the form of a human...\nThough the Dragons of Water that have returned to their complete form still see them as one of their own, they are closer to another race. Perhaps they figured that it is better to be closer to humans, since they chose to work with them, or perhaps they see their potential...",
+        "Desc": "Обитающий в морских глубинах вишап. Благодаря социальной адаптации, он приобрел форму, соответствующую элементу Электро.\\nПавшим семи властителям на смену приходят новые поколения. Но начав эволюцию, вишапы глубин потеряли свою чистоту. И теперь среди них уже не может родиться новый Дракон воды. Пророчество гласит, что новый Дракон воды сойдёт на землю в облике человека.\\nХотя Дракон Воды, что обрёл совершенную форму, по-прежнему воспринимает их как сородичей, он куда больше напоминает представителей другой расы. Возможно, они решили, что лучше быть ближе к людям, раз уж решили работать с ними, а может быть, видят их потенциал...",
         "Color": "Elec",
         "HP": 2.0,
         "HPCurve": 2,
@@ -14516,11 +14516,11 @@ var _Monsters = {
         "_id": 60601,
         "KingdomID": 6,
         "ClassID": 10606,
-        "Name": "Electro Cicin",
+        "Name": "Электро цицин",
         "Title": [
-            "Zap-and-Tingle"
+            "Бзыньк"
         ],
-        "Desc": "Little creatures that can ever so slightly manipulate Electro.\nThey and other such creatures are known collectively as Cicins, and though they are individually weak, they can cause significant damage under the right circumstances.",
+        "Desc": "Маленькое существо, способное слегка направлять элемент Электро.\\nПодобные существа имеют общее название «цицины». По отдельности они весьма слабы, но при определённых обстоятельствах способны наносить значительный урон.",
         "Color": "Elec",
         "HP": 0.5,
         "HPCurve": 1,
@@ -14549,11 +14549,11 @@ var _Monsters = {
         "_id": 60602,
         "KingdomID": 6,
         "ClassID": 10606,
-        "Name": "Hydro Cicin",
+        "Name": "Гидро цицин",
         "Title": [
-            "Slip-and-Slide"
+            "Бульк"
         ],
-        "Desc": "Little creatures that can ever so slightly manipulate Hydro.\nThey and other such creatures are known collectively as Cicins, and they truly adore the rare and wonderful Mist Grass plant. It is by exploiting this relationship that the Fatui Mages have sought to commandeer Cicins in battle.",
+        "Desc": "Маленькое существо, способное немного управлять Гидро элементом. \\nТакие существа зовутся цицинами. Они обожают редкое растение под названием туманная трава. Маги Фатуи пользуются этим, чтобы использовать цицинов в бою.",
         "Color": "Water",
         "HP": 0.5,
         "HPCurve": 1,
@@ -14582,11 +14582,11 @@ var _Monsters = {
         "_id": 60603,
         "KingdomID": 6,
         "ClassID": 10606,
-        "Name": "Cryo Cicin",
+        "Name": "Крио цицин",
         "Title": [
-            "Chilly-and-Cold"
+            "Хрусть"
         ],
-        "Desc": "Little creatures that can ever so slightly manipulate Cryo.\nThey and other such creatures are known collectively as Cicins. They are individually very weak, but it is precisely because they are weak that they have evolved unique methods of movement that allow them to avoid predators.",
+        "Desc": "Маленькое существо, способное слегка направлять элемент Крио.\\nПодобные существа имеют общее название «цицины». По отдельности они весьма слабы, но именно из-за своей слабости им удалось развить особый способ передвижения, позволяющий избегать хищников.",
         "Color": "Ice",
         "HP": 0.5,
         "HPCurve": 1,
@@ -14615,11 +14615,11 @@ var _Monsters = {
         "_id": 60901,
         "KingdomID": 6,
         "ClassID": 10609,
-        "Name": "Floating Hydro Fungus",
+        "Name": "Парящий Гидро плесенник",
         "Title": [
-            "Spores Float, So Do Fungi Float Too?"
+            "Если споры летают, то могут и плесенники?"
         ],
-        "Desc": "A spore organism of some intelligence. It possesses extreme adaptability.\nIt is said that it tastes awful. However, such fungi have lots of moisture within them, and so can be used as an emergency water source...",
+        "Desc": "Споры с зачатками интеллекта. Прекрасно умеют приспосабливаться к окружающей среде.\\nУжасные на вкус, но могут послужить аварийным источником воды...",
         "Color": "Water",
         "HP": 0.5,
         "HPCurve": 2,
@@ -14677,11 +14677,11 @@ var _Monsters = {
         "_id": 60902,
         "KingdomID": 6,
         "ClassID": 10609,
-        "Name": "Floating Dendro Fungus",
+        "Name": "Парящий Дендро плесенник",
         "Title": [
-            "Spores Float, So Do Fungi Float Too?"
+            "Если споры летают, то могут и плесенники?"
         ],
-        "Desc": "A spore organism of some intelligence. It possesses extreme adaptability.\nA researcher once said that these are some species of Dendro Specter. After this view was criticized, he changed his tack, claiming that this was just a literary turn of phrase.",
+        "Desc": "Споры с зачатками интеллекта. Прекрасно умеют приспосабливаться к окружающей среде.\\nОдин учёный высказал предположение, что это какой-то вид Дендро призрака. Получив резкую критику своей позиции, он отступил, заявив, что это просто «образное выражение».",
         "Color": "Grass",
         "HP": 0.5,
         "HPCurve": 2,
@@ -14738,11 +14738,11 @@ var _Monsters = {
         "_id": 60903,
         "KingdomID": 6,
         "ClassID": 10609,
-        "Name": "Floating Anemo Fungus",
+        "Name": "Парящий Анемо плесенник",
         "Title": [
-            "Spores Float, So Do Fungi Float Too?"
+            "Если споры летают, то могут и плесенники?"
         ],
-        "Desc": "A spore organism of some intelligence. It possesses extreme adaptability.\nThis mushroom may have a sizable cap, but the umbrella-shaped structure is in fact hollow, and thus does not make for a particularly good meal.",
+        "Desc": "Споровые образования, способные к мимикрии. Прекрасно умеют приспосабливаться к окружающей среде.\\nЭтот вид плесенников отличается крупной зонтикообразной шляпкой, абсолютно полой внутри, из-за чего в пищу их употреблять проблематично.",
         "Color": "Wind",
         "HP": 0.5,
         "HPCurve": 2,
@@ -14800,11 +14800,11 @@ var _Monsters = {
         "_id": 60904,
         "KingdomID": 6,
         "ClassID": 10609,
-        "Name": "Whirling Electro Fungus",
+        "Name": "Кружащий Электро плесенник",
         "Title": [
-            "Spin to Win"
+            "Хочешь победить - умей вертеться"
         ],
-        "Desc": "A spore organism of some intelligence. It possesses extreme adaptability.\nResearch has shown that this sort of fungal beast's internal electric current will change periodically. If further developed, perhaps this study may give rise to a wide range of uses...",
+        "Desc": "Споры с зачатками интеллекта. Прекрасно умеют приспосабливаться к окружающей среде.\\nИсследования показали, что токи электроэнергии, протекающие внутри этого плесенника, периодически меняются. Не исключено, что при дальнейшем развитии это открытие может иметь широкий спектр применения...",
         "Color": "Elec",
         "HP": 0.5,
         "HPCurve": 2,
@@ -14862,11 +14862,11 @@ var _Monsters = {
         "_id": 60905,
         "KingdomID": 6,
         "ClassID": 10609,
-        "Name": "Whirling Cryo Fungus",
+        "Name": "Кружащий Крио плесенник",
         "Title": [
-            "Spin to Win"
+            "Хочешь победить - умей вертеться"
         ],
-        "Desc": "A spore organism of some intelligence. It possesses extreme adaptability.\nPutting Fungi on ice does not make them taste any better, but it does at least help with relieving the heat.",
+        "Desc": "Споры с зачатками интеллекта. Прекрасно умеют приспосабливаться к окружающей среде.\\nЕсли положить плесенника на лёд, он не станет вкуснее, но, по крайней мере, будет обладать охлаждающим эффектом.",
         "Color": "Ice",
         "HP": 0.5,
         "HPCurve": 2,
@@ -14924,11 +14924,11 @@ var _Monsters = {
         "_id": 60906,
         "KingdomID": 6,
         "ClassID": 10609,
-        "Name": "Whirling Pyro Fungus",
+        "Name": "Кружащий Пиро плесенник",
         "Title": [
-            "Spin to Win"
+            "Хочешь победить - умей вертеться"
         ],
-        "Desc": "A spore organism of some intelligence. It possesses extreme adaptability.\nDue to the abundant amount of Pyro these creatures contain, they have a tendency to cause forest fires during dry seasons, and thus are considered a dangerous invasive species to the forest.",
+        "Desc": "Споровые образования, способные к мимикрии. Прекрасно умеют приспосабливаться к окружающей среде.\\nИнвазивный вид, представляющий большую опасность для лесной среды: из-за насыщенности Пиро элементом в засушливый сезон эти плесенники часто становятся причиной лесных пожаров.",
         "Color": "Fire",
         "HP": 0.5,
         "HPCurve": 2,
@@ -14986,11 +14986,11 @@ var _Monsters = {
         "_id": 60907,
         "KingdomID": 6,
         "ClassID": 10609,
-        "Name": "Stretchy Pyro Fungus",
+        "Name": "Растягивающийся Пиро плесенник",
         "Title": [
-            "Super Elastic"
+            "Поразительная пружинистость"
         ],
-        "Desc": "A spore organism of some intelligence. It possesses extreme adaptability.\nThis creature only looks explosive — it is, in fact, a most gentle soul, so long as you don't get too close...",
+        "Desc": "Споры с зачатками интеллекта. Прекрасно умеют приспосабливаться к окружающей среде.\\nЭто существо только выглядит взрывоопасным, на самом деле оно чрезвычайно нежное, если не подходить слишком близко...",
         "Color": "Fire",
         "HP": 0.5,
         "HPCurve": 2,
@@ -15048,11 +15048,11 @@ var _Monsters = {
         "_id": 60908,
         "KingdomID": 6,
         "ClassID": 10609,
-        "Name": "Stretchy Anemo Fungus",
+        "Name": "Растягивающийся Анемо плесенник",
         "Title": [
-            "Super Elastic"
+            "Поразительная пружинистость"
         ],
-        "Desc": "A spore organism of some intelligence. It possesses extreme adaptability.\nThis mushroom quickly absorbs nutrients through its extended column, and its umbrella-shaped cap turns where the wind's flow carries it.",
+        "Desc": "Споры с зачатками интеллекта. Прекрасно умеют приспосабливаться к окружающей среде.\\nЭтот плесенник быстро впитывает питательные вещества через вытянутый ствол, а его зонтикообразная шляпка поворачивается в направлении ветра.",
         "Color": "Wind",
         "HP": 0.5,
         "HPCurve": 2,
@@ -15110,11 +15110,11 @@ var _Monsters = {
         "_id": 60909,
         "KingdomID": 6,
         "ClassID": 10609,
-        "Name": "Stretchy Geo Fungus",
+        "Name": "Растягивающийся Гео плесенник",
         "Title": [
-            "Super Elastic"
+            "Поразительная пружинистость"
         ],
-        "Desc": "A spore organism of some intelligence. It possesses extreme adaptability.\nThese shrooms' caps have hard outer layers derived from concretions of Geo energy. Its bodily structure is also quite likely to be denser than others of its kind so as to withstand the heavy weight of its cap.",
+        "Desc": "Споры с зачатками интеллекта. Прекрасно умеют приспосабливаться к окружающей среде.\\nЭлемент Гео, который они накапливают в шляпах, создаёт своего рода твёрдую защитную оболочку. Кроме того, эти существа развили более плотную, чему у других представителей этого вида, внутреннюю структуру, чтобы выдерживать дополнительный вес шляпок.",
         "Color": "Rock",
         "HP": 0.5,
         "HPCurve": 2,
@@ -15172,11 +15172,11 @@ var _Monsters = {
         "_id": 60910,
         "KingdomID": 6,
         "ClassID": 10609,
-        "Name": "Stretchy Electro Fungus",
+        "Name": "Растягивающийся Электро плесенник",
         "Title": [
-            "Super Elastic"
+            "Поразительная пружинистость"
         ],
-        "Desc": "A spore organism of some intelligence. It possesses extreme adaptability.\nUnlike other Fungi, this creature possesses a cap with a luminous tendril sticking out of it. When in danger, it will release small electric orbs as a form of self-defense.",
+        "Desc": "Споровые образования, способные к мимикрии. Прекрасно умеют приспосабливаться к окружающей среде.\\nЭтот вид плесенников отличается наличием светящегося щупальца на шляпке. В случае опасности отпугивает врагов небольшими Электро шарами.",
         "Color": "Elec",
         "HP": 0.5,
         "HPCurve": 2,
@@ -15234,11 +15234,11 @@ var _Monsters = {
         "_id": 61001,
         "KingdomID": 6,
         "ClassID": 10610,
-        "Name": "Consecrated Horned Crocodile",
+        "Name": "Широкий поток: Священный рогатый крокодил",
         "Title": [
-            "The Surging One, Devourer of the Mighty"
+            "Приливающий пожиратель"
         ],
-        "Desc": "A reptile that has mutated after feeding from greater lifeforms.\nMajestic beasts are sometimes revered by human beings as the embodiment of a greater power, their visages turned to analogy to feed in reference to a person, feeding their ego. However, the majority of beasts that have absorbed the \"greater power\" were slain by the overwhelming nature of the power itself. Only a few among their number evolved new forms.",
+        "Desc": "Рептилия, мутировавшая после поедания развитых форм жизни.\\nИногда люди благоговеют перед грозными хищниками, считая их воплощением великой силы и тем самым питая своё эго. Но большинство диких зверей, которые действительно поглотили «великую силу», из-за неё погибают, и лишь малая их часть эволюционирует в новые формы.",
         "Color": "Water",
         "HP": 3.5,
         "HPCurve": 2,
@@ -15284,11 +15284,11 @@ var _Monsters = {
         "_id": 61002,
         "KingdomID": 6,
         "ClassID": 10610,
-        "Name": "Consecrated Fanged Beast",
+        "Name": "Буйная поросль: Священный клыкастый зверь",
         "Title": [
-            "The Lush One, Devourer of the Mighty"
+            "Разрастающийся пожиратель"
         ],
-        "Desc": "A predator that has mutated after feeding from greater lifeforms.\nSurvival of the fittest is written in the law of nature. But pets and Consecrated Beasts are exceptions. Human beings' baits and the remains of immortal beings are essentially deliberate or unintentional traps. The price of coveting the gift of the strongest is much more painful than being locked in a cage.",
+        "Desc": "Хищник, мутировавший после поедания развитых форм жизни.\\nВ природе побеждает тот, кто сильнее, но домашние животные и священные хищники - исключение. Случайно или нет, но людская прикормка и бессмертные останки являются ловушкой. За дары сильных приходится платить намного более мучительную цену, чем жизнь в клетке.",
         "Color": "Grass",
         "HP": 3.5,
         "HPCurve": 2,
@@ -15334,11 +15334,11 @@ var _Monsters = {
         "_id": 61003,
         "KingdomID": 6,
         "ClassID": 10610,
-        "Name": "Consecrated Red Vulture",
+        "Name": "Пожарище: Священный красный стервятник",
         "Title": [
-            "The Burning One, Devourer of the Mighty"
+            "Горящий пожиратель"
         ],
-        "Desc": "A scavenging bird of prey that has mutated after feeding from greater lifeforms.\nThe greater lifeforms devoured by Consecrated Beasts often have nigh-immortal consciousness that can never be fully silenced or eradicated. The very power and consciousness gained by Consecrated Beasts devouring these lifeforms will, in turn, drive them to seek more violence and carrion.",
+        "Desc": "Хищная птица-падальщик, изменившаяся после поглощения останков могущественных существ.\\nМогущественные создания часто обладают бессмертным сознанием, которое невозможно заглушить или уничтожить. Когда священные хищники пожирают такие тела, то сознание и сила переходят от жертвы к хищнику и пробуждают в том неутолимую жажду насилия и поиска новых останков.",
         "Color": "Fire",
         "HP": 3.5,
         "HPCurve": 2,
@@ -15426,11 +15426,11 @@ var _Monsters = {
         "_id": 61004,
         "KingdomID": 6,
         "ClassID": 10610,
-        "Name": "Consecrated Scorpion",
+        "Name": "Буря: Священный скорпион",
         "Title": [
-            "The Fulgurous One, Devourer of the Mighty"
+            "Молниеподобный пожиратель"
         ],
-        "Desc": "An arthropod that has mutated after feeding from greater lifeforms.\nLifeforms are governed by the laws of evolution, Consecrated Beasts exploited these rules by being fortunate enough to discover a long-dead carcass of a greater being before any of their competition ever did. Animals and humans often have far more in common than the latter is willing to acknowledge.",
+        "Desc": "Членистоногое, изменившееся после поглощения останков могущественных существ.\\nРазвитие жизненных форм подчиняется законам эволюции, и эти законы милостивы к тем священным хищникам, кому повезло обнаружить останки могущественных существ раньше конкурентов. Животные куда больше похожи на людей, чем последние готовы признать.",
         "Color": "Elec",
         "HP": 3.5,
         "HPCurve": 2,
@@ -15476,11 +15476,11 @@ var _Monsters = {
         "_id": 61005,
         "KingdomID": 6,
         "ClassID": 10610,
-        "Name": "Consecrated Flying Serpent",
+        "Name": "Вихрь: Священный летучий змей",
         "Title": [
-            "The Whirling One, Devourer of the Mighty"
+            "Вихревой пожиратель"
         ],
-        "Desc": "A reptile that has mutated after feeding from greater lifeforms.\nThough now imbued with the power of elemental manipulation, the Consecrated Beasts themselves still cannot fully digest the pieces of flesh they devoured from the immortal carcasses that they ate. Instead, the pieces slowly fused with the beasts themselves, weaving a bony shell over their body, one that shares a similar composition to a certain type of smelting material from Inazuma.",
+        "Desc": "Рептилия, изменившаяся после поглощения останков могущественных существ.\\nХотя священные хищники и получили способность управлять элементами, но они неспособны до конца переварить поглощённую плоть бессмертных. Сила этих останков срастается с хищниками, образуя на их теле своего рода панцирь из вещества, похожего на плавкий материал Инадзумы.",
         "Color": "Wind",
         "HP": 3.5,
         "HPCurve": 2,
@@ -15526,12 +15526,12 @@ var _Monsters = {
         "_id": 61101,
         "KingdomID": 6,
         "ClassID": 10611,
-        "Name": "Jadeplume Terrorshroom",
+        "Name": "Пернатый плесенник",
         "Title": [
-            "The Beloved King of Fungi",
-            "Deepwood Shroomlord"
+            "Любимый король грибов",
+            "Владыка грибов тёмной чащи"
         ],
-        "Desc": "Over many long years, this large fungal beast has morphed into a unique form.\nIts intelligence has already reached and perhaps has even surpassed real animals, and it will actively hunt prey to obtain sustenance. Its tail has a lovely jade plumage that seems very similar to that of the ancient sacred beast that the Spantamad school reveres. As far as the logic of mimesis is concerned, it seems quite likely that the two beings once walked the earth together.",
+        "Desc": "За долгие годы эти большие плесенники обрели уникальную форму.\\nИх интеллект достиг, а возможно, даже превзошёл интеллект настоящих животных. Они активно охотятся, чтобы добыть себе пропитание. Хвост плесенника имеет прекрасное нефритовое оперение, похожее на оперение древнего священного зверя, которого почитает Спантамад. По логике антропоморфной эволюции, следует думать, что когда-то они ходили по земле вместе.",
         "Color": "Grass",
         "HP": 7.0,
         "HPCurve": 2,
@@ -15572,13 +15572,13 @@ var _Monsters = {
         "_id": 61201,
         "KingdomID": 6,
         "ClassID": 10612,
-        "Name": "Winged Dendroshroom",
+        "Name": "Крылатый Дендро моровик",
         "Title": [
-            "Shroom Sentinel",
-            "Spore Shepherd",
-            "The Shroom Surpassing"
+            "Защитник грибов",
+            "Пастух спор",
+            "Превосходящий гриб"
         ],
-        "Desc": "A mimetic life form made out of spores that has extreme adaptability.\nGoing well past mere appearances, this being even imitates the habits of birds. It can use its spore-built wings to fly in the sky, spreading yet more spores to yet more distant places.\nThis creature has a position of command amongst colonies of Fungi and exhibits heightened intelligence to match.",
+        "Desc": "Споровые образования, способные к мимикрии. Прекрасно умеют приспосабливаться к окружающей среде.\\nОни не только копируют внешний вид птиц, но и их повадки. Они используют крылья, созданные из спор, чтобы летать и разносить многочисленные споры в ещё более отдалённые места.\\nЗанимают главенствующее положение среди плесенников и демонстрируют повышенные интеллектуальные способности.",
         "Color": "Grass",
         "HP": 1.0,
         "HPCurve": 2,
@@ -15635,13 +15635,13 @@ var _Monsters = {
         "_id": 61202,
         "KingdomID": 6,
         "ClassID": 10612,
-        "Name": "Winged Cryoshroom",
+        "Name": "Крылатый Крио моровик",
         "Title": [
-            "Shroom Sentinel",
-            "Spore Shepherd",
-            "The Shroom Surpassing"
+            "Защитник грибов",
+            "Пастух спор",
+            "Превосходящий гриб"
         ],
-        "Desc": "A mimetic life form made out of spores that has extreme adaptability.\nGoing well past mere appearances, this being even imitates the habits of birds. When it flies about, it will scatter icy flowers in its wake. These crystal cores, too, are spores.\nThis creature has a position of command amongst colonies of fungal beasts and exhibits heightened intelligence to match.",
+        "Desc": "Споровые образования, способные к мимикрии. Прекрасно умеют приспосабливаться к окружающей среде.\\nОни не только копируют внешний вид птиц, но и их повадки. В полёте они разбрасывают ледяные цветки, чьи кристаллические сердцевины также являются спорами.\\nЗанимают главенствующее положение среди плесенников и демонстрируют повышенные интеллектуальные способности.",
         "Color": "Ice",
         "HP": 1.4,
         "HPCurve": 2,
@@ -15699,13 +15699,13 @@ var _Monsters = {
         "_id": 61203,
         "KingdomID": 6,
         "ClassID": 10612,
-        "Name": "Grounded Hydroshroom",
+        "Name": "Земляной Гидро моровик",
         "Title": [
-            "Shroom Sentinel",
-            "Spore Shepherd",
-            "The Shroom Surpassing"
+            "Защитник грибов",
+            "Пастух спор",
+            "Превосходящий гриб"
         ],
-        "Desc": "A mimetic life form made out of spores that has extreme adaptability.\nThis creature may look like a bird, but it cannot fly. Due to the influence of Hydro energies, it is astoundingly agile compared to others of its kind. Some research has inferred that this creature is in fact an aggregation of countless tiny spores rather than a single entity.\nThis creature has a position of command amongst colonies of Fungi and exhibits heightened intelligence to match.",
+        "Desc": "Споровые образования, способные к мимикрии. Прекрасно умеют приспосабливаться к окружающей среде.\\nХоть эти создания и выглядят, как птицы, но они не умеют летать. Благодаря воздействию элемента Гидро, эти существа поразительно проворны по сравнению с другими себе подобными. Некоторые исследования показывают, что они на самом деле являются скоплением бесчисленных крошечных спор, а не единым организмом.\\nЗанимают главенствующее положение среди плесенников и демонстрируют повышенные интеллектуальные способности.",
         "Color": "Water",
         "HP": 1.0,
         "HPCurve": 2,
@@ -15763,13 +15763,13 @@ var _Monsters = {
         "_id": 61204,
         "KingdomID": 6,
         "ClassID": 10612,
-        "Name": "Grounded Geoshroom",
+        "Name": "Земляной Гео моровик",
         "Title": [
-            "Shroom Sentinel",
-            "Spore Shepherd",
-            "The Shroom Surpassing"
+            "Защитник грибов",
+            "Пастух спор",
+            "Превосходящий гриб"
         ],
-        "Desc": "A mimetic life form made out of spores that has extreme adaptability.\nThis being has undergone almost complete keratinization due to the influence of Geo. When one considers that Fungi evolved from spores, perhaps this one might even be the foundation for a further evolution into some new life form altogether — if given time, that is.\nThis creature has a position of command amongst colonies of fungal beasts and exhibits heightened intelligence to match.",
+        "Desc": "Споровые образования, способные к мимикрии. Прекрасно умеют приспосабливаться к окружающей среде.\\nПод воздействием Гео часть организма моровика полностью ороговела. Если учесть, что грибы - продукт эволюции спор, возможно, когда-нибудь эти организмы дадут начало совершенно новой форме жизни.\\nЗанимают главенствующее положение среди плесенников и демонстрируют повышенные интеллектуальные способности.",
         "Color": "Rock",
         "HP": 1.4,
         "HPCurve": 2,
@@ -15827,11 +15827,11 @@ var _Monsters = {
         "_id": 61301,
         "KingdomID": 6,
         "ClassID": 10613,
-        "Name": "Setekh Wenut",
+        "Name": "Унут Сетеха",
         "Title": [
-            "The Last Prince of the Sands"
+            "Последний принц песков"
         ],
-        "Desc": "An eyeless predator that dwells within the depths of the desert and uses sound and vibrations to seek out its prey.\nLegend has it that in the ancient past before even the concept of time was created, these creatures thrived with their progenitors and offspring in a land of verdant grass and colossal trees, traversing through slick soil like fishes diving through the wet.\nWith the passage of eons, the gifts of heaven have long reduced the soils to sand, rendering a great many creatures extinct. This branch of their genus was able to survive by adapting more toward earth-based living, and became known as the \"Wenut.\"\nSome desert folk still mistakenly believe that Wenut is the final point of a quicksand eel's life cycle, likely due to superficial similarities between the species' behaviors.",
+        "Desc": "Обитающий в глубинах пустыни хищник. У него нет глаз, поэтому на след добычи его приводят звуки и колебания земли.\\nПо легенде, давным-давно, до начала времён во владеньях этих существ росли пышные травы и огромные деревья. И вместе со своими предками и потомками они вольготно скользили сквозь влажную почву, подобно рыбам в толще вод.\\nПо прошествии веков дары небес обратили землю в песок, отчего многие существа вымерли. Этот вид смог выжить и приспособиться к жизни в новой земле и получил название «унуты».\\nНекоторые обитатели пустыни ошибочно полагают, что унут - это конечная форма жизненного цикла угря зыбучих песков, по-видимому, из-за внешнего сходства в поведении этих видов.",
         "Color": "Wind",
         "HP": 7.0,
         "HPCurve": 2,
@@ -15966,11 +15966,11 @@ var _Monsters = {
         "_id": 61510,
         "KingdomID": 8,
         "ClassID": 10805,
-        "Name": "Hunter's Ray",
+        "Name": "Остроскат",
         "Title": [
-            "Life Evolved by the Fontemer"
+            "Жизнь, эволюционировавшая из Фонтмера"
         ],
-        "Desc": "A stingray that can release blades of water.\nAmong the Fontemer Aberrants, there are certain strange \"Xenochromatic\" lifeforms. It is said that these are not actually living creatures, but rather spirits from the ocean that have neither taken physical form nor swallowed bait. They are said to bestow blessings upon those accepted by the Fontemer as well as those that are able to control it. Of course, those that have a deeper understanding of natural philosophy would discount such groundless speculation.",
+        "Desc": "Скат, выпускающий водяные клинки.\\nСреди инородов Фонтмера встречаются причудливые ксенохромные существа. Как гласят легенды, это не живые существа, а духи океана, которые не родились во плоти и не глотали наживки. Они даруют своё благословение тем, кого приняло первородное море или тем, кто способен его контролировать. Конечно, те, кто имеет глубокие познания в натурфилософии, не согласятся с подобными необоснованными утверждениями.",
         "Color": "Water",
         "HP": 1.0,
         "HPCurve": 7,
@@ -16002,11 +16002,11 @@ var _Monsters = {
         "_id": 61520,
         "KingdomID": 8,
         "ClassID": 10805,
-        "Name": "Armored Crab",
+        "Name": "Бронекраб",
         "Title": [
-            "Life Evolved by the Fontemer"
+            "Жизнь, эволюционировавшая из Фонтмера"
         ],
-        "Desc": "A crab that makes its home in borrowed shells.\nIt seems not to have any of the aggressiveness possessed by many wild animals. Perhaps it is because animals who attack for purposes other than obtaining food possess some degree of territoriality, yet the territory of the Armored Crab is naught but the small home upon its back.",
+        "Desc": "Краб, поселяющийся в раковинах моллюсков и улиток.\\nПо-видимому, ему не свойственна агрессивность, присущая многим диким животным. Возможно, это связано с тем, что животные, нападающие не только с целью добыть пищу, обладают чувством собственной территории, однако территория бронекраба - это всего лишь маленький дом на его спине.",
         "Color": "Water",
         "HP": 0.39,
         "HPCurve": 2,
@@ -16043,11 +16043,11 @@ var _Monsters = {
         "_id": 61530,
         "KingdomID": 8,
         "ClassID": 10805,
-        "Name": "Blubberbeast",
+        "Name": "Пухлень",
         "Title": [
-            "Life Evolved by the Fontemer"
+            "Жизнь, эволюционировавшая из Фонтмера"
         ],
-        "Desc": "A type of mammal that resides in the watery regions of Fontaine. It communicates with its companions through melodious sounds.\nDue to its density, water is a much more efficient medium of sound than air. Drawing inspiration from the Blubberbeast, someone from the Research Institute invented a type of technology that converted images into data to facilitate instant transmission. But due to the technical limitations of the experiment, it never became widely adopted outside the Institute.\nIn reality, however, data transmission technology based on fluid and sound has existed since ancient times. As the saying goes, there's nothing new under the sun.",
+        "Desc": "Млекопитающее, обитающие в водах Фонтейна, издаёт мелодичные звуки для общения с товарищами.\\nИз-за более высокой плотности вода гораздо лучше передаёт звук, чем воздух. Вдохновившись пухленем, некто в Исследовательском институте изобрёл технологию для преобразования изображения в данные и их мгновенной передачи, но она не получила широкого распространения за пределами института из-за различных технических ограничений.\\nНо на самом деле, технология передачи данных на основе жидкостей и звука существовала и в более отдалённые времена. Всё повторяется.",
         "Color": "Water",
         "HP": 0.65,
         "HPCurve": 2,
@@ -16083,11 +16083,11 @@ var _Monsters = {
         "_id": 61540,
         "KingdomID": 8,
         "ClassID": 10805,
-        "Name": "Hat Jellyfish",
+        "Name": "Шляповидная медуза",
         "Title": [
-            "Life Evolved by the Fontemer"
+            "Жизнь, эволюционировавшая из Фонтмера"
         ],
-        "Desc": "An aquatic creature that hunts by firing watery projectiles.\nAlthough it looks like a hat, it actually eats from its underside, so attempting to wear it is strongly disadvised. In the words of someone who once did this: \"That wasn't very clever, was it?\"",
+        "Desc": "Подводное животное, стреляющее водными снарядами во время охоты.\\nНесмотря на внешнюю схожесть со шляпой, оно использует нижнюю часть «шляпы», чтобы питаться, поэтому надевать её на голову настойчиво не рекомендуется. Однажды кто-то проверил это на себе: «Оглядываясь назад, могу сказать, что это было крайне неразумно».",
         "Color": "Water",
         "HP": 1.0,
         "HPCurve": 7,
@@ -16119,11 +16119,11 @@ var _Monsters = {
         "_id": 61550,
         "KingdomID": 8,
         "ClassID": 10805,
-        "Name": "Bubbly Seahorse",
+        "Name": "Конёк-пузырёк",
         "Title": [
-            "Life Evolved by the Fontemer"
+            "Жизнь, эволюционировавшая из Фонтмера"
         ],
-        "Desc": "An aquatic creature that hunts by firing watery projectiles.\nAmong the (admittedly somewhat sparse) ranks of Fontemer Aberrant enthusiasts, Bubbly Seahorses have many fans. As with clockwork meka enthusiasts, a small minority of Fontemer Aberrant enthusiasts can be very standoffish when it comes to people whose opinions differ from their own.",
+        "Desc": "Подводное животное, стреляющее водными снарядами во время охоты.\\nСреди немногочисленных любителей инородов Фонтмера у конька-пузырька большое количество поклонников. Конечно, как и у любителей меков, у любителей морских инородов тоже есть разделение на группы, и они очень агрессивны по отношению к другим группам.",
         "Color": "Water",
         "HP": 0.6,
         "HPCurve": 7,
@@ -16156,11 +16156,11 @@ var _Monsters = {
         "_id": 61560,
         "KingdomID": 8,
         "ClassID": 10805,
-        "Name": "Ball Octopus",
+        "Name": "Шаровидный осьминог",
         "Title": [
-            "Life Evolved by the Fontemer"
+            "Жизнь, эволюционировавшая из Фонтмера"
         ],
-        "Desc": "An aquatic creature that hunts by firing watery projectiles.\nThe ability to fire water bombs is of course not uncommon among Fontemer Aberrants. But for your average careless diver, most of whom are tourists, a high-pressure water current of this kind can pose a significant threat. The thickness of diving equipment is therefore necessary for two reasons – firstly, to resist the pressure of the water itself, but secondly, to protect against the attacks of Fontemer Aberrants.",
+        "Desc": "Подводное животное, стреляющее водными снарядами во время охоты.\\nЕстественно, стрельба водными снарядами - нередкий навык среди инородов Фонтмера, но эти потоки под высоким давлением могут причинить значительный ущерб невнимательным ныряльщикам, большинство которых туристы. Подводная экипировка такая тяжёлая и толстая по двум причинам: чтобы выдерживать подводное давление и защищать от атак инородов.",
         "Color": "Water",
         "HP": 0.6,
         "HPCurve": 7,
@@ -16192,11 +16192,11 @@ var _Monsters = {
         "_id": 61570,
         "KingdomID": 8,
         "ClassID": 10805,
-        "Name": "Angelic Sea Hare",
+        "Name": "Милый морской заяц",
         "Title": [
-            "Life Evolved by the Fontemer"
+            "Жизнь, эволюционировавшая из Фонтмера"
         ],
-        "Desc": "An aquatic creature that hunts by firing watery projectiles.\nFrom an evolutionary perspective, it is assumed that Fontemer Aberrants have developed from aquatic creatures due to environmental factors specific to Fontaine. As such, it can be inferred that at some point in the past, Fontaine's original aquatic lifeforms differed little from those native to the other regions of Teyvat.",
+        "Desc": "Подводное животное, стреляющее водными снарядами во время охоты.\\nС эволюционной точки зрения инород Фонтмера - это подводное животное, которое видоизменилось из-за особенностей среды Фонтейна. Поэтому можно также утверждать, что до определённого момента в прошлом первобытные подводные существа Фонтейна и других регионов Тейвата отличались не так уж сильно.",
         "Color": "Water",
         "HP": 0.6,
         "HPCurve": 7,
@@ -16228,11 +16228,11 @@ var _Monsters = {
         "_id": 61601,
         "KingdomID": 6,
         "ClassID": 10616,
-        "Name": "Sternshield Crab",
+        "Name": "Бронекраб-щитовик",
         "Title": [
-            "Life Evolved by the Fontemer"
+            "Жизнь, эволюционировавшая из Фонтмера"
         ],
-        "Desc": "A crab that makes its home in borrowed shells.\nArmored Crabs are constantly searching for shells that fit their bodies as they grow. A storybook that told the tale of the trials of an Armored Crab searching for a suitable shell was extremely popular in Fontaine for a time. Though the story is filled with childlike wonder, the reaction after proved that, like many fairytales, it touched adults even more deeply.",
+        "Desc": "Краб, поселяющийся в раковинах моллюсков и улиток.\\nНа этапе развития бронекраб постоянно ищет подходящий ему по размеру панцирь. В одной популярной детской книжке описывалось, что приходится пережить бронекрабу, чтобы найти себе дом. История вызывала у детей восторг, но оказалось, что, как и многие другие сказки, эта история произвела гораздо более глубокое впечатление на взрослых.",
         "Color": "Fire",
         "HP": 1.3,
         "HPCurve": 2,
@@ -16275,11 +16275,11 @@ var _Monsters = {
         "_id": 61602,
         "KingdomID": 6,
         "ClassID": 10616,
-        "Name": "Cherubic Sea Hare",
+        "Name": "Премилый морской заяц",
         "Title": [
-            "Life Evolved by the Fontemer"
+            "Жизнь, эволюционировавшая из Фонтмера"
         ],
-        "Desc": "The adult form of an Angelic Sea Hare. The \"wings\" on its back are actually fat used for storing elemental energy.\nThis type of sea creature spends its whole life eating and conserving energy far beyond its actual requirements. Perhaps if the oceans dry out some day, they will be able to continue to survive – or simply become an important source of nutrition for other creatures...",
+        "Desc": "Взрослый милый морской заяц с жировыми складочками на спине в виде «двух крыльев», в которых накапливается элементальная энергия.\\nЭто подводное животное проводит свою жизнь, питаясь и накапливая большое количество энергии, которая на самом деле ему не нужна. Возможно, благодаря этому оно сможет выжить, даже когда море пересохнет. Или попросту станет источником пропитания для других организмов.",
         "Color": "Ice",
         "HP": 1.3,
         "HPCurve": 2,
@@ -16322,11 +16322,11 @@ var _Monsters = {
         "_id": 61603,
         "KingdomID": 6,
         "ClassID": 10616,
-        "Name": "Bubbler Seahorse",
+        "Name": "Сильный конёк-пузырёк",
         "Title": [
-            "Life Evolved by the Fontemer"
+            "Жизнь, эволюционировавшая из Фонтмера"
         ],
-        "Desc": "The adult form of a male Bubbly Seahorse. It is extremely aggressive.\nSome people even claim to have encountered champions among the seahorses. It is said that they are proud beings with four long limbs.",
+        "Desc": "Взрослый самец конька-пузырька. Очень агрессивен.\\nНекоторые видели вождя коньков-пузырьков. Говорят, это гордое существо с длинными конечностями.",
         "Color": "Elec",
         "HP": 1.3,
         "HPCurve": 2,
@@ -16369,9 +16369,9 @@ var _Monsters = {
         "_id": 61611,
         "KingdomID": 10,
         "ClassID": 11040,
-        "Name": "Ocean Circuit Judge",
+        "Name": "Окружной судья океана",
         "Title": [
-            "Local Legend: Armored Crab"
+            "Местная легенда: Бронекраб"
         ],
         "Desc": "",
         "Color": "Water",
@@ -16394,9 +16394,9 @@ var _Monsters = {
         "_id": 61612,
         "KingdomID": 10,
         "ClassID": 11040,
-        "Name": "Swords of the Gorge",
+        "Name": "Меч ущелья",
         "Title": [
-            "Local Legend: Hunter's Ray"
+            "Местная легенда: Остроскат"
         ],
         "Desc": "",
         "Color": "Water",
@@ -16419,9 +16419,9 @@ var _Monsters = {
         "_id": 61613,
         "KingdomID": 10,
         "ClassID": 11040,
-        "Name": "Dobharcu, Lord of the Hidden",
+        "Name": "Владыка отшельников: Доварху",
         "Title": [
-            "Local Legend: Blubberbeast"
+            "Местная легенда: Пухлень"
         ],
         "Desc": "",
         "Color": "Water",
@@ -16444,9 +16444,9 @@ var _Monsters = {
         "_id": 61621,
         "KingdomID": 10,
         "ClassID": 11040,
-        "Name": "Iron Viscount",
+        "Name": "Железный виконт",
         "Title": [
-            "Local Legend: Armored Crab"
+            "Местная легенда: Бронекраб"
         ],
         "Desc": "",
         "Color": "Water",
@@ -16469,9 +16469,9 @@ var _Monsters = {
         "_id": 61622,
         "KingdomID": 10,
         "ClassID": 11040,
-        "Name": "The Fairy Knight Twins",
+        "Name": "Волшебные рыцари-близнецы",
         "Title": [
-            "Local Legend: Hunter's Ray"
+            "Местная легенда: Остроскат"
         ],
         "Desc": "",
         "Color": "Water",
@@ -16494,9 +16494,9 @@ var _Monsters = {
         "_id": 61623,
         "KingdomID": 10,
         "ClassID": 11040,
-        "Name": "Fading Veteran",
+        "Name": "Угасающий старый солдат",
         "Title": [
-            "Local Legend: Blubberbeast"
+            "Местная легенда: Пухлень"
         ],
         "Desc": "",
         "Color": "Water",
@@ -16519,9 +16519,9 @@ var _Monsters = {
         "_id": 61624,
         "KingdomID": 10,
         "ClassID": 11041,
-        "Name": "Luachra the Brilliant",
+        "Name": "Лиахра Блистательная",
         "Title": [
-            "Local Legend: Cherubic Sea Hare"
+            "Местная легенда: Премилый морской заяц"
         ],
         "Desc": "",
         "Color": "Ice",
@@ -16544,9 +16544,9 @@ var _Monsters = {
         "_id": 61625,
         "KingdomID": 10,
         "ClassID": 11042,
-        "Name": "Chassanion",
+        "Name": "Шассанион",
         "Title": [
-            "Local Legend: Hat Jellyfish"
+            "Местная легенда: Шляповидная медуза"
         ],
         "Desc": "",
         "Color": "Water",
@@ -16570,9 +16570,9 @@ var _Monsters = {
         "_id": 61635,
         "KingdomID": 10,
         "ClassID": 11042,
-        "Name": "Mageblade Corrouge",
+        "Name": "Магический меч Круж",
         "Title": [
-            "Local Legend: Hat Jellyfish"
+            "Местная легенда: Шляповидная медуза"
         ],
         "Desc": "",
         "Color": "Water",
@@ -16596,11 +16596,11 @@ var _Monsters = {
         "_id": 61701,
         "KingdomID": 6,
         "ClassID": 10617,
-        "Name": "Emperor of Fire and Iron",
+        "Name": "Император огня и железа",
         "Title": [
-            "Searing Tide Pulsing Beneath the Mountains"
+            "Бурные волны под вершиной горы"
         ],
-        "Desc": "One of the two sovereigns who once stood at the apex of the aberrant species of the Fontemer, and the subject of many a tale among sailors.\nAn Armored Crab that avoids predation, and can keep hunting and eating, will continue to grow, continually seeking out suitable shells to become its new armor. But eventually, it became simply too gargantuan. Before the first flood period, a massive Armored Crab once attacked a ship, and was finally forced back into the depths by Basil Elton, who had not yet been reinstated as a naval commander.\nImagine this world: All of humanity has been purged from Teyvat, and the ever-growing Emperor of Fire and Iron eventually wears the Palais Mermonia upon its body like a luxurious coat of white stone. Of course, in such a world, there naturally would be no one to call it, half-jokingly and half in awe, the \"Emperor of Fire and Iron.\"",
+        "Desc": "Один из двух владык, некогда возвышавшихся над инородами Фонтмера, и герой легенд среди моряков.\\nНе встречая природных врагов, бронекраб постоянно охотился, питался и искал подходящих моллюсков и улиток для нового панциря. От этого он вырос слишком большим. Сохранились записи о том, как до первого наводнения исполинский бронекраб нападал на корабли и был повержен ещё не восстановившейся в должности начальницей флота Бэзил Элтон.\\nПредставьте себе такой мир: Император огня и железа уничтожает всех жителей Тейвата и вырастает до таких размеров, что надевает на себя Дворец Мермония, как самые ослепительные белоснежные доспехи. Конечно, в таком мире никто не будет то ли трепетно, то ли шутливо называть его «Императором огня и железа».",
         "Color": "Fire",
         "HP": 6.0,
         "HPCurve": 2,
@@ -16642,11 +16642,11 @@ var _Monsters = {
         "_id": 61801,
         "KingdomID": 6,
         "ClassID": 10617,
-        "Name": "Millennial Pearl Seahorse",
+        "Name": "Морской конёк тысячелетней жемчужины",
         "Title": [
-            "Nameless Lord of the Great Lake"
+            "Безымянный владыка Великого земного озера"
         ],
-        "Desc": "One of the two sovereigns standing at the apex of the Fontemer Aberrants.\nPoets and authors often proclaim it to be proud and noble due to its solitary tendencies, but the true reason behind such adulatory descriptions is its elegant and slender body. As such, it is a \"Pearl Seahorse,\" while the suzerain of the Armored Crabs is an \"Emperor.\"\nIn the legends and rumors of Fontaine, a brutal war was once waged among the Aberrants of the Fontemer, leaving only the \"Millennial Pearl Seahorse\" and \"Emperor of Fire and Iron\" splitting the great lake into two courts, one ruling over the north, the other the south. In the \"Song of Dobharcu,\" the writer describes the outcome of the war: the great Hunter's Ray known as the Stormlord stirred huge waves in its death throes, causing what is now known by the people as the \"first diluvian period\"...\nOf course, all of this is nothing more than the romantic imaginations of people who are unwilling to accept the bland realities of the world. For the Fontemer Aberrants are in fact just simple aquatic animals, and they have no grand courts nor fallen kingdoms, nor do they possess words meant to exalt or curse.",
+        "Desc": "Один из двух владык, возвышающихся над другими инородами Фонтмера.\\nПоэты и писатели провозглашают его гордым и благородным из-за его склонности к одиночеству, но истинной причиной таких хвалебных описаний является его изящное и стройное тело. Согласно фонтейнским легендам, когда-то между инородами Фонтмера шла жестокая война, в результате которой остались только Морской конёк тысячелетней жемчужины и Император огня и железа, разделившие великое озеро на два двора - северный и южный. В «Песне Доварху» автор так описывает итоги войны: великий остроскат, известный как Повелитель бурь, в предсмертных муках вздыбил огромные волны, вызвав то, что люди теперь называют «первым наводнением»...\\n Конечно, всё это не более чем фантазии не желающих мириться с примитивными реалиями мира. Ведь на самом деле инороды Фонтмера всего лишь водные создания, у них нет ни великих дворов, ни падших королевств, они не возносят хвалу и не испускают проклятия.",
         "Color": "Elec",
         "HP": 5.5,
         "HPCurve": 2,
@@ -16701,11 +16701,11 @@ var _Monsters = {
         "_id": 61901,
         "KingdomID": 6,
         "ClassID": 10619,
-        "Name": "Solitary Suanni",
+        "Name": "Суаньни-отшельник",
         "Title": [
-            "Ancient Lord of the Mountains"
+            "Древний владыка гор"
         ],
-        "Desc": "These elegant and proud mystical beasts only live in mountains shrouded in adeptal energy.\nSince ancient times, they have been considered a symbol of good fortune, and their preference for living aloof from the material world has been admired by intellectuals for generations. In ancient legends from Chenyu Vale, the leader of the suanni was called the Mountain Lord and was considered to be of the same standing as the adepti.\nAnother theory claims that the Xuanwen Beasts that roam the mountains these days are the descendants of the suanni, but that the thinning of their blood over the years has caused them to devolve into violent creatures. Although this contradicts another theory regarding the origin of Xuanwen Beasts, the few records of the suanni often show them attended by a large number of Xuanwen Beasts.\nThese days, the well-known Wushou Dance in Chenyu Vale came from the movements of the suanni. But since only a handful of people have actually seen such creatures, most can only imagine what they look like. After thousands of years of changes and different artistic interpretations, the Wushou Dance costume head has developed into its current style.",
+        "Desc": "Эти элегантные и таинственные звери обитают лишь в горах, окутанных силой Адептов.\\nС древних времён Божественные звери считались символом удачи, а их стремление жить вдали от материального мира вызывало почтение многих поколений интеллектуалов. В древних легендах долины Чэньюй главного суаньни называли «хозяином горы» и считали равным Адептам.\\nДругая теория гласит, что звери Сюаньвэнь, что живут ныне в горах, потомки древних суаньни, но за прошедшие века их связь с Адептами истончилась, и они стали злобными чудовищами. Хоть это и противоречит другой теории, в немногочисленных записях о суаньни часто можно увидеть, как они сопровождаются большим количеством зверей Сюаньвэнь.\\nИзвестный в долине танец Ушоу происходит от движений животных суаньни. Но своими глазами суаньни видели немногие, поэтому остальным приходилось довольствоваться своим воображением. Спустя тысячи лет и многие художественные интерпретации, танец Ушоу приобрёл свой нынешний вид.",
         "HP": 8.3,
         "HPCurve": 2,
         "ATK": 8.0,
@@ -16770,11 +16770,11 @@ var _Monsters = {
         "_id": 61902,
         "KingdomID": 6,
         "ClassID": 10619,
-        "Name": "Xuanwen Beast",
+        "Name": "Зверь Сюаньвэнь",
         "Title": [
-            "Assailing Shadow"
+            "Затаившаяся тень"
         ],
-        "Desc": "Xuanwen Beasts, named for the dark patterns on their bodies, are fierce creatures that inhabit the mountains of Chenyu Vale.\nIn the region's folklore, these beasts were the servants of an adeptus in ancient times, tasked with vanquishing evil and protecting the region. However, they devolved into brutal creatures after said adeptus passed away. These legends cannot be verified, and no one knows the true identity of this adeptus. This much is for sure, however — one should stay away from these aggressive creatures for one's safety.\nFor over a thousand years, these beasts have lost a tremendous amount of territory that once belonged to them to relentless human encroachment. These days, they can only occasionally be spotted in the remote mountains of Chenyu Vale...",
+        "Desc": "Звери Сюаньвэнь, живущие в долине Чэньюй, обладают тёмным окрасом и жестоким нравом.\\nВ местных легендах их считают древними слугами Адепта, которым поручено защищать земли от зла. Но после гибели Адепта они стали беспощадными монстрами. Сложно подтвердить или опровергнуть эти рассказы, и личность Адепта установить не удалось. Ясно только, что лучше держаться от этих зверей подальше.\\nЗа более чем тысячу лет они потеряли огромную территорию, которая когда-то принадлежала им безраздельно, из-за неустанного вторжения людей. В наши дни их можно лишь изредка встретить в отдалённых горах долины Чэньюй...",
         "HP": 2.1,
         "HPCurve": 2,
         "ATK": 4.4,
@@ -16814,11 +16814,11 @@ var _Monsters = {
         "_id": 80203,
         "KingdomID": 8,
         "ClassID": 10801,
-        "Name": "The Great Snowboar King",
+        "Name": "Король снежных кабанов",
         "Title": [
-            "The true ruler of Dragonspine?"
+            "Истинный царь Драконьего хребта?"
         ],
-        "Desc": "Amidst the snow and ice dwells an ancient king waiting to be awakened by its ice-entombed brethren.\nIn the distant past beyond memory, a certain legend circulated among hunters out in the wild: when the land sealed by ice returns to life and when an uninvited guest disturbs the deep, frozen silence, the lord and leader of the snowboars unto greatness will awaken from slumber, shake off the ice that shackles it, and bring judgment upon those disrespectful interlopers.",
+        "Desc": "Древний вождь, ждущий среди снегов и льдов, когда его пробудят скованные льдом верные сородичи. \\nВ далёком прошлом у охотников была такая легенда: когда вернутся к жизни ледяные земли, на которые ещё не ступала нога человека, когда незваный путник нарушит покой ледяных пещер, легендарный государь снежных кабанов воспрянет ото сна, стряхнёт с себя осколки льда и преподаст урок невежливому гостю.",
         "Color": "Ice",
         "HP": 11.0,
         "HPCurve": 1,
@@ -16869,11 +16869,11 @@ var _Monsters = {
         "_id": 80221,
         "KingdomID": 8,
         "ClassID": 10806,
-        "Name": "Fluff-Fleece Sheep",
+        "Name": "Мягкошёрстная коза",
         "Title": [
-            "Fluff-Fleece Sheep"
+            "Мягкошёрстная коза"
         ],
-        "Desc": "These gentle beasts can be found all over Teyvat and were among the earliest livestock tamed by humans.\nFluff-Fleece Goat, as their name indicates, have soft and warm fur that is used to weave clothing. Humans also love them for their delicious milk. In the distant past, these beasts, often called \"Soft-Furs,\" played an important role in the ceremonial affairs of the region's ancestral people, but that's a story for another time.",
+        "Desc": "Этих нежных зверей можно встретить по всему Тейвату. Они были одними из первых животных, приручённых людьми.\\nМягкошёрстные козы, как видно из названия, обладают мягким и тёплым мехом, из которого изготавливают одежду. Люди также любят их за вкусное молоко. В далёком прошлом эти звери, которых часто называют «мягкими комочками меха», играли важную роль в церемониях жителей этого региона, но это уже совсем другая история.",
         "HP": 0.8,
         "HPCurve": 1,
         "ATK": 1.2,
@@ -16892,11 +16892,11 @@ var _Monsters = {
         "_id": 80601,
         "KingdomID": 8,
         "ClassID": 10803,
-        "Name": "Spinocrocodile",
+        "Name": "Спинокрок",
         "Title": [
-            "Spinocrocodile"
+            "Спинокрок"
         ],
-        "Desc": "An ancient life form that dwells in the lake swamp. Ferocious by nature, it will attack from underwater.\nIts evolutionary history in this land precedes even the advent of Sumeru's forest. In the age when gods with beast's faces still had dominion over the world, these creatures were worshiped as gods by humans. Even today, the desert dwellers see their spiny red crowns as relics of ancient deities.",
+        "Desc": "Древняя форма жизни, обитающая в озёрах и болотах. Свирепые по своей природе, они нападают из-под воды.\\nМногие истории Сумеру старше леса. В эпоху, когда божества со звериными мордами властвовали над миром, люди поклонялись этим существам как посланникам божеств. И по сей день жители пустыни считают красные терновые венки на их головах реликвиями древних божеств.",
         "HP": 0.8,
         "HPCurve": 1,
         "ATK": 0.8,
@@ -16915,11 +16915,11 @@ var _Monsters = {
         "_id": 80602,
         "KingdomID": 8,
         "ClassID": 10803,
-        "Name": "Rishboland Tiger",
+        "Name": "Тигр ришболанд",
         "Title": [
-            "Rishboland Tiger"
+            "Тигр ришболанд"
         ],
-        "Desc": "A beast that resides in the woods. The king of the jungle.\nIt regards the entire woodland realm as its territory, and will often survey its domain even as a true king might. Any intruder shall be set upon with extreme prejudice.\nIt has almost exaggerated amount of fluff on its temple, and research indicates that this allows it to measure distances.\nIt is said that the forests once played host to a true \"tiger,\" a divine beast that defended the woods. Upon its death, these creatures that resemble cats far more became the successors to its mighty name.",
+        "Desc": "Свирепый зверь, обитающий в горах и лесах. Царь леса.\\nОн считает всё лесное царство своей территорией, и часто обходит владения, как настоящий король. Любой нарушитель будет наказан с особой жестокостью.\\nПреувеличенно пушистая шерсть на висках, по мнению учёных, служит для измерения расстояния.\\nГоворят, что в лесах когда-то жил настоящий «тигр», божественный зверь, который защищал леса. После его смерти, эти существа, больше похожие на кошек, стали преемниками его могучего имени.",
         "HP": 0.8,
         "HPCurve": 1,
         "ATK": 1.2,
@@ -16938,11 +16938,11 @@ var _Monsters = {
         "_id": 80603,
         "KingdomID": 8,
         "ClassID": 10804,
-        "Name": "Red Vulture",
+        "Name": "Красный стервятник",
         "Title": [
-            "Red Vulture"
+            "Красный стервятник"
         ],
-        "Desc": "This large bird consumes remains, and its red feathers often seem a little sparse under the sunlight.\nThese members of the eagle family are not actually native to the desert, instead appearing in the desert after the disappearance of the ancient civilization ruled by King Deshret. They have also come to be seen as harbingers of death or disaster by some migrants from the desert due to their unique living habits.",
+        "Desc": "Крупная птица, питающаяся падалью. Сквозь красное оперение тут и там просвечивает кожа, особенно это заметно на ярком солнце.\\nКрасные стервятники появились в пустыне после исчезновения древней цивилизации царя Дешрета. А из-за особенностей образа жизни этих птиц некоторые пустынные жители считают их предвестниками бед и несчастий.",
         "HP": 0.6,
         "HPCurve": 1,
         "ATK": 1.0,
@@ -16961,11 +16961,11 @@ var _Monsters = {
         "_id": 80604,
         "KingdomID": 8,
         "ClassID": 10804,
-        "Name": "Scorpion",
+        "Name": "Скорпион",
         "Title": [
-            "Scorpion"
+            "Скорпион"
         ],
-        "Desc": "Large arthropods that live beneath the sandstone that specialize in using their venom to hunt.\nDue to their ability to secrete highly toxic fluids when under attack, they have long been much sought-after by plotters and alchemists alike, with these fluids becoming common ingredients in poison-making. Indeed, human hearts are yet more dangerous than venomous scorpions.",
+        "Desc": "Крупное членистоногое, живущее в песчаниках. Хищник, убивающий добычу ядом.\\nСтолкнувшись с опасностью, скорпионы выделяют ядовитый секрет, чем с давних пор привлекают алхимиков и заговорщиков. Служат сырьём для изготовления множества разных ядов. Правду говорят: человеческое сердце страшнее скорпиона.",
         "HP": 0.8,
         "HPCurve": 1,
         "ATK": 1.2,
@@ -16988,7 +16988,7 @@ var _Monsters = {
         "Title": [
             "Small Sumpter Beast"
         ],
-        "Desc": "Sumpter Beasts are friends of humanity. These gentle-hearted creatures are indispensable elements of production and transportation.\nIn Sumeru, your wealth is symbolized by the number of Sumpter Beasts you own. Large merchant caravans and Eremites usually come with very sizable trains of Sumpter Beasts indeed, and this allows them to carry ample supplies and goods across both desert and forest alike.\nSumpter Beasts can adapt to various different natural environments. Long before the forest merchants ever noticed them, these hardworking animals were already the much-relied-upon domesticated beasts of the desert peoples.",
+        "Desc": "Вьючный як - друг человека. Они обладают мягким характером и являются незаменимыми элементами производства и транспортировки.\\nВ Сумеру ваше богатство измеряется количеством вьючных яков, которыми вы владеете. Крупные торговые караваны и Пустынники обычно образуют большие караваны вьючных яков, что позволяет им перевозить большое количество припасов и товаров как через пустыню, так и через лес.",
         "HP": 0.2,
         "HPCurve": 1,
         "ATK": 1.0,
@@ -17011,7 +17011,7 @@ var _Monsters = {
         "Title": [
             "Medium Sumpter Beast"
         ],
-        "Desc": "Sumpter Beasts are friends of humanity. These gentle-hearted creatures are indispensable elements of production and transportation.\nIn Sumeru, your wealth is symbolized by the number of Sumpter Beasts you own. Large merchant caravans and Eremites usually come with very sizable trains of Sumpter Beasts indeed, and this allows them to carry ample supplies and goods across both desert and forest alike.\nSumpter Beasts can adapt to various different natural environments. Long before the forest merchants ever noticed them, these hardworking animals were already the much-relied-upon domesticated beasts of the desert peoples.",
+        "Desc": "Вьючный як - друг человека. Они обладают мягким характером и являются незаменимыми элементами производства и транспортировки.\\nВ Сумеру ваше богатство измеряется количеством вьючных яков, которыми вы владеете. Крупные торговые караваны и Пустынники обычно образуют большие караваны вьючных яков, что позволяет им перевозить большое количество припасов и товаров как через пустыню, так и через лес.",
         "HP": 0.6,
         "HPCurve": 1,
         "ATK": 1.4,
@@ -17034,7 +17034,7 @@ var _Monsters = {
         "Title": [
             "Large Sumpter Beast"
         ],
-        "Desc": "Sumpter Beasts are friends of humanity. These gentle-hearted creatures are indispensable elements of production and transportation.\nIn Sumeru, your wealth is symbolized by the number of Sumpter Beasts you own. Large merchant caravans and Eremites usually come with very sizable trains of Sumpter Beasts indeed, and this allows them to carry ample supplies and goods across both desert and forest alike.\nSumpter Beasts can adapt to various different natural environments. Long before the forest merchants ever noticed them, these hardworking animals were already the much-relied-upon domesticated beasts of the desert peoples.",
+        "Desc": "Вьючный як - друг человека. Они обладают мягким характером и являются незаменимыми элементами производства и транспортировки.\\nВ Сумеру ваше богатство измеряется количеством вьючных яков, которыми вы владеете. Крупные торговые караваны и Пустынники обычно образуют большие караваны вьючных яков, что позволяет им перевозить большое количество припасов и товаров как через пустыню, так и через лес.",
         "HP": 1.0,
         "HPCurve": 1,
         "ATK": 1.8,
@@ -17057,7 +17057,7 @@ var _Monsters = {
         "Title": [
             "Small Sumpter Beast with Package"
         ],
-        "Desc": "Sumpter Beasts are friends of humanity. These gentle-hearted creatures are indispensable elements of production and transportation.\nIn Sumeru, your wealth is symbolized by the number of Sumpter Beasts you own. Large merchant caravans and Eremites usually come with very sizable trains of Sumpter Beasts indeed, and this allows them to carry ample supplies and goods across both desert and forest alike.\nSumpter Beasts can adapt to various different natural environments. Long before the forest merchants ever noticed them, these hardworking animals were already the much-relied-upon domesticated beasts of the desert peoples.",
+        "Desc": "Вьючный як - друг человека. Они обладают мягким характером и являются незаменимыми элементами производства и транспортировки.\\nВ Сумеру ваше богатство измеряется количеством вьючных яков, которыми вы владеете. Крупные торговые караваны и Пустынники обычно образуют большие караваны вьючных яков, что позволяет им перевозить большое количество припасов и товаров как через пустыню, так и через лес.",
         "HP": 0.8,
         "HPCurve": 1,
         "ATK": 1.0,
@@ -17080,7 +17080,7 @@ var _Monsters = {
         "Title": [
             "Medium Sumpter Beast with Package"
         ],
-        "Desc": "Sumpter Beasts are friends of humanity. These gentle-hearted creatures are indispensable elements of production and transportation.\nIn Sumeru, your wealth is symbolized by the number of Sumpter Beasts you own. Large merchant caravans and Eremites usually come with very sizable trains of Sumpter Beasts indeed, and this allows them to carry ample supplies and goods across both desert and forest alike.\nSumpter Beasts can adapt to various different natural environments. Long before the forest merchants ever noticed them, these hardworking animals were already the much-relied-upon domesticated beasts of the desert peoples.",
+        "Desc": "Вьючный як - друг человека. Они обладают мягким характером и являются незаменимыми элементами производства и транспортировки.\\nВ Сумеру ваше богатство измеряется количеством вьючных яков, которыми вы владеете. Крупные торговые караваны и Пустынники обычно образуют большие караваны вьючных яков, что позволяет им перевозить большое количество припасов и товаров как через пустыню, так и через лес.",
         "HP": 1.2,
         "HPCurve": 1,
         "ATK": 1.4,
@@ -17103,7 +17103,7 @@ var _Monsters = {
         "Title": [
             "Large Sumpter Beast with Package"
         ],
-        "Desc": "Sumpter Beasts are friends of humanity. These gentle-hearted creatures are indispensable elements of production and transportation.\nIn Sumeru, your wealth is symbolized by the number of Sumpter Beasts you own. Large merchant caravans and Eremites usually come with very sizable trains of Sumpter Beasts indeed, and this allows them to carry ample supplies and goods across both desert and forest alike.\nSumpter Beasts can adapt to various different natural environments. Long before the forest merchants ever noticed them, these hardworking animals were already the much-relied-upon domesticated beasts of the desert peoples.",
+        "Desc": "Вьючный як - друг человека. Они обладают мягким характером и являются незаменимыми элементами производства и транспортировки.\\nВ Сумеру ваше богатство измеряется количеством вьючных яков, которыми вы владеете. Крупные торговые караваны и Пустынники обычно образуют большие караваны вьючных яков, что позволяет им перевозить большое количество припасов и товаров как через пустыню, так и через лес.",
         "HP": 1.6,
         "HPCurve": 1,
         "ATK": 1.8,
@@ -17122,11 +17122,11 @@ var _Monsters = {
         "_id": 80615,
         "KingdomID": 8,
         "ClassID": 10804,
-        "Name": "Flying Serpent",
+        "Name": "Летучий змей",
         "Title": [
-            "Flying Serpent"
+            "Летучий змей"
         ],
-        "Desc": "A reptile with a limited ability to hover.\nFlying serpents do not truly possess the ability to fly; their ability to hover seems to derive from their bird-like hollow bones and the sparkle of Anemo that imbues them with a subtle influence over the wind. The desert is a far way from the nation of Anemo, but its lands are still ever-graced by gales intent on eroding everything. Everything, from cities to history, will eventually be razed to sand grains by the winnowing currents that drift over the Great Red Sand. Only creatures such as the flying serpents, which have learned to live with the wind, can continue to survive in the desert long after all has been reduced to dust.",
+        "Desc": "Способная парить рептилия.\\nТехнически летучие змеи не летают, но они могут парить. По-видимому, это происходит за счёт полых, как у птиц, костей, в которых накапливается Анемо. Пустыню не назовёшь царством Анемо, и всё же там неумолчно воют разрушительные ветра. Под их дыханием всё, даже города и история, обращается в песок. И лишь способные ужиться с ветрами существа, такие как летучие змеи, могут выжить в пустыне после того, как всё вокруг станет пылью и прахом.",
         "HP": 0.6,
         "HPCurve": 1,
         "ATK": 0.8,
@@ -17145,11 +17145,11 @@ var _Monsters = {
         "_id": 90101,
         "KingdomID": 9,
         "ClassID": 10901,
-        "Name": "Stormterror Dvalin",
+        "Name": "Ужас Бури Двалин",
         "Title": [
-            "Erstwhile King of the Skies"
+            "Царь небес древности"
         ],
-        "Desc": "One of The Four Winds of Mondstadt: Dvalin, the Dragon of the East.\nWith the passage of long years and amid boundless darkness, even the purest gem will become dulled by dust, and even the noble dragon might be corrupted and cankered by hatred.\nBut never forget that dust can be wiped away, and the power of doubt and poison can be shattered.\n\n<i>\"Fly freely in the sky.</i>\n<i>\"Just like you did in those days when we met, when I walked upon this land and sang the songs of the wind,</i>\n<i>\"And you soared on high, looking down on the world from above.</i>\n<i>\"Today, the sky is no longer swept by wind and snow. The green grass grows all over the earth, and it is beautiful.</i>\n<i>\"If you too could walk the earth and listen to the songs of shepherds and the scattered sound of wind chimes in the distance, if you could have tasted wine as sweet as honey, you would understand.</i>\n<i>\"How wonderful it would have been if you were as I, witnessing your noble, beautiful form as you soared through the blue sky.</i>\n<i>\"Then you would know that this sky and this earth are both things worth fighting for.\"</i>",
+        "Desc": "Дракон Востока Двалин, один из мондштадтских Хранителей четырёх ветров.\\nЗа долгие годы существования во мраке даже самый чистый драгоценный камень покроется пылью и потемнеет, и даже гордый дракон может преисполниться ненавистью, а злоба осквернит его душу.\\nНо нужно помнить, что пыль легко стереть, а сомнения и яд можно уничтожить.\\n\\n<i>«Пари свободно в небесах.</i>\\n<i>Пари, как тогда, когда мы с тобой встретились, и я шёл по земле, распевая песни ветра,</i>\\n<i>А ты летел в вышине, взирая оттуда на мир.</i>\\n<i>Сейчас нет больше в небе снежных бурь. На земле зеленеет трава... Так красиво.</i>\\n<i>Если бы ты тоже мог ходить по земле, слушать, как разносятся в воздухе песни пастушков и перезвон ветра, попробовать вино, сладкое как мёд, ты бы понял.</i>\\n<i>Как было бы здорово, если бы ты моими глазами видел себя, прекрасного и гордого, парящего в голубой вышине.</i>\\n<i>Тогда бы ты понял, что за это небо и эту землю стоит сражаться».</i>",
         "Color": "Wind",
         "HP": 9.0,
         "HPCurve": 1,
@@ -17169,11 +17169,11 @@ var _Monsters = {
         "_id": 90201,
         "KingdomID": 9,
         "ClassID": 10902,
-        "Name": "Andrius",
+        "Name": "Андриус",
         "Title": [
-            "Dominator of Wolves"
+            "Андриус, Волчий лорд"
         ],
-        "Desc": "The noblest and greatest of souls, who watches over the lupical of Wolvendom.\nWhen the wolfpack is imperiled, it will emerge in the form of a wolf and show forth its fangs and claws.\n\nThe wolves of Wolvendom are frightening phantoms to the people of Mondstadt:\nA blurred shape flashing through the forest, a chilling howl in the indeterminate distance, the creeping sense of eyes constantly nailed to their backs...\nHumans rarely have the opportunity to lock their eyes with a wolf, for this is the law Lupus Boreas laid down for its race.",
+        "Desc": "Лупикал, благородная и великая душа, охраняющая Вольфендом. \\nКогда волкам угрожает опасность, он принимает облик волка и обнажает острые клыки и заточенные когти. \\n\\nДля людей Мондштадта волки Вольфендома - это коварные призраки: то промелькнёт неясное пятно среди деревьев, то жуткий вой послышится со всех сторон, а путники в лесу всё время ощущают на себе чей-то взгляд.\\nЛюди редко видят холодные глаза волков, потому что у Волка Севера с сородичами особый договор.",
         "HP": 18.0,
         "HPCurve": 1,
         "ATK": 7.2,
@@ -17200,11 +17200,11 @@ var _Monsters = {
         "_id": 90301,
         "KingdomID": 9,
         "ClassID": 10903,
-        "Name": "Childe P1",
+        "Name": "Чайльд",
         "Title": [
-            "Eleventh of the Fatui Harbingers"
+            "Номер одиннадцать из Предвестников Фатуи"
         ],
-        "Desc": "\"Childe\" Tartaglia, Eleventh of the Fatui Harbingers.\nHe draws power from the ominous Delusion he possesses and fights using martial arts that he learned in a land of darkness.\n\nHe is a pure warrior with an insatiable lust for battle.\nEach bloody conflict, each life-and-death struggle is a delightful trial to him.\nPeople say that the young Childe is famed throughout the land for his battle prowess.\nBut he has never taken big talk of this kind to heart.\n\nAfter all...\n<i>\"You shall ever be the eye of the storm,</i>\n<i>\"And the clashing of steel shall ever accompany you.</i>\n<i>\"The pitch-black memory of stepping into uttermost darkness,</i>\n<i>\"Shall, at last, become the strength by which you will overturn this world.\"</i>",
+        "Desc": "Одиннадцатый Предвестник Фатуи, Чайльд Тарталья.\\nОн черпает силу из зловещего Глаза Порчи и сражается в стиле, которому обучился в землях тьмы.\\n\\nОн воин и только воин, обладающий нескончаемой жаждой битв.\\nКаждый кровавый конфликт, всякий смертельный бой вызывает в нём радость.\\nГоворят, юный Чайльд был известен всюду за свои боевые заслуги.\\nНо он никогда не воспринимал это всерьёз.\\n\\nВ конце концов...\\n<i>«Твоя судьба - всегда быть в центре конфликтов,</i>\\n<i>А звон клинков всю жизнь будет для тебя музыкой.</i>\\n<i>Тёмные воспоминания о том, как вступил в царство мрака,</i>\\n<i>Станут в конце концов той силой, с которой ты перевернёшь мир».</i>",
         "Color": "Water",
         "HP": 6.0,
         "HPCurve": 1,
@@ -17240,11 +17240,11 @@ var _Monsters = {
         "_id": 90302,
         "KingdomID": 9,
         "ClassID": 10903,
-        "Name": "Childe P2",
+        "Name": "Чайльд",
         "Title": [
-            "Delusion Unleashed"
+            "Глаз Порчи"
         ],
-        "Desc": "\"Childe\" Tartaglia, Eleventh of the Fatui Harbingers.\nHe draws power from the ominous Delusion he possesses and fights using martial arts that he learned in a land of darkness.\n\nHe is a pure warrior with an insatiable lust for battle.\nEach bloody conflict, each life-and-death struggle is a delightful trial to him.\nPeople say that the young Childe is famed throughout the land for his battle prowess.\nBut he has never taken big talk of this kind to heart.\n\nAfter all...\n<i>\"You shall ever be the eye of the storm,</i>\n<i>\"And the clashing of steel shall ever accompany you.</i>\n<i>\"The pitch-black memory of stepping into uttermost darkness,</i>\n<i>\"Shall, at last, become the strength by which you will overturn this world.\"</i>",
+        "Desc": "Одиннадцатый Предвестник Фатуи, Чайльд Тарталья.\\nОн черпает силу из зловещего Глаза Порчи и сражается в стиле, которому обучился в землях тьмы.\\n\\nОн воин и только воин, обладающий нескончаемой жаждой битв.\\nКаждый кровавый конфликт, всякий смертельный бой вызывает в нём радость.\\nГоворят, юный Чайльд был известен всюду за свои боевые заслуги.\\nНо он никогда не воспринимал это всерьёз.\\n\\nВ конце концов...\\n<i>«Твоя судьба - всегда быть в центре конфликтов,</i>\\n<i>А звон клинков всю жизнь будет для тебя музыкой.</i>\\n<i>Тёмные воспоминания о том, как вступил в царство мрака,</i>\\n<i>Станут в конце концов той силой, с которой ты перевернёшь мир».</i>",
         "Color": "Elec",
         "HP": 6.0,
         "HPCurve": 1,
@@ -17280,11 +17280,11 @@ var _Monsters = {
         "_id": 90303,
         "KingdomID": 9,
         "ClassID": 10903,
-        "Name": "Childe P3",
+        "Name": "Чайльд",
         "Title": [
             "Foul Legacy Transformation"
         ],
-        "Desc": "\"Childe\" Tartaglia, Eleventh of the Fatui Harbingers.\nHe draws power from the ominous Delusion he possesses and fights using martial arts that he learned in a land of darkness.\n\nHe is a pure warrior with an insatiable lust for battle.\nEach bloody conflict, each life-and-death struggle is a delightful trial to him.\nPeople say that the young Childe is famed throughout the land for his battle prowess.\nBut he has never taken big talk of this kind to heart.\n\nAfter all...\n<i>\"You shall ever be the eye of the storm,</i>\n<i>\"And the clashing of steel shall ever accompany you.</i>\n<i>\"The pitch-black memory of stepping into uttermost darkness,</i>\n<i>\"Shall, at last, become the strength by which you will overturn this world.\"</i>",
+        "Desc": "Одиннадцатый Предвестник Фатуи, Чайльд Тарталья.\\nОн черпает силу из зловещего Глаза Порчи и сражается в стиле, которому обучился в землях тьмы.\\n\\nОн воин и только воин, обладающий нескончаемой жаждой битв.\\nКаждый кровавый конфликт, всякий смертельный бой вызывает в нём радость.\\nГоворят, юный Чайльд был известен всюду за свои боевые заслуги.\\nНо он никогда не воспринимал это всерьёз.\\n\\nВ конце концов...\\n<i>«Твоя судьба - всегда быть в центре конфликтов,</i>\\n<i>А звон клинков всю жизнь будет для тебя музыкой.</i>\\n<i>Тёмные воспоминания о том, как вступил в царство мрака,</i>\\n<i>Станут в конце концов той силой, с которой ты перевернёшь мир».</i>",
         "HP": 10.0,
         "HPCurve": 1,
         "ATK": 14.0,
@@ -17313,11 +17313,11 @@ var _Monsters = {
         "_id": 90401,
         "KingdomID": 9,
         "ClassID": 10904,
-        "Name": "Azhdaha",
+        "Name": "Аждаха",
         "Title": [
-            "Sealed Lord of Vishaps"
+            "Запечатанный Лорд вишапов"
         ],
-        "Desc": "An enormous dragon as ancient as the mountains themselves.\nIn an age that has all but faded from memory, he stood shoulder to shoulder with one who ruled over a harbor of stone. But in the end, the two came into conflict, and the dragon was banished to a dark place deep underground. Over the long years of his imprisonment, his power has slowly dissipated. He has also become disfigured from the various kinds of erosion he has been subjected to.\nThe faint rattling of this dragon lord's shackles and his deep, angry growl echo through the bowels of the mountains like memories of a bygone era.",
+        "Desc": "Древний дракон, существовавший ещё задолго до Заоблачного предела.\\nВ давно забытые времена он был преданным соратником Властелина камня, но в конечном счёте отвернулся от него и был заточён глубоко под землёй. За долгие тысячелетия его силы иссякли, а бесконечные муки исказили его облик.\\nГлухой лязг оков и утробный драконий рык воспоминаниями разносятся по горным вершинам.",
         "Color": "Rock",
         "HP": 36.0,
         "HPCurve": 1,
@@ -17356,11 +17356,11 @@ var _Monsters = {
         "_id": 90501,
         "KingdomID": 9,
         "ClassID": 10905,
-        "Name": "La Signora P1",
+        "Name": "Синьора",
         "Title": [
-            "Eighth of the Fatui Harbingers"
+            "Номер восемь из Предвестников Фатуи"
         ],
-        "Desc": "Signora, the Eighth of the Fatui Harbingers.\nUnlike other Fatui who use the authority granted by Delusions, her Delusion is meant to shackle a flame that will devour everything. As opposed to a weapon used to kill, it might be more fitting to consider this a tool of imprisonment.\nAnd it was the embers of that flame, which had accumulated over many long years, that would break through the frosty seal of the Delusion and apply a warped rouge upon her.\n\nThe crimson dawn was reflected in her pupils, and at last, she unfolded her flaming wings and flew towards the light.\n<i>\"But that light is not the dawn, dear Rosalyne. That is a sea of flame that will consume everything.\"</i>\nA voice spoke to her amidst the light.\n\nYet it mattered not, for she knew in her heart that the flames had devoured her long ago.",
+        "Desc": "Синьора, восьмая из Предвестников Фатуи.\\nВ отличие от Глаз Порчи других Фатуи, дарующих власть, её Глаз Порчи скрывает бушующее пламя, пожирающее всё на своём пути. Правильнее было бы сказать, что это орудие служит не для убийства, а скорее для пленения.\\nУгольки этого пламени, копившиеся в течение многих лет, наконец пробьются через морозную печать Глаза Порчи и исказят её облик.\\n\\nБагровый рассвет отразился в её зрачках, наконец, она развернула свои пылающие крылья и полетела навстречу свету.\\n<i>«Но это не рассвет, дорогая Розалина. Это море пламени, которое поглотит всё».</i>\\nКакой-то голос звучал посреди света.\\n\\nНо это не имело значения, потому что в глубине души она знала, что пламя поглотило её давным-давно.",
         "Color": "Ice",
         "HP": 5.0,
         "HPCurve": 2,
@@ -17384,11 +17384,11 @@ var _Monsters = {
         "_id": 90502,
         "KingdomID": 9,
         "ClassID": 10905,
-        "Name": "Crimson Witch of Embers",
+        "Name": "Тлеющая алая ведьма",
         "Title": [
-            "Rosalyne-Kruzchka Lohefalter"
+            "Розалина-Кручка Лоефальтер"
         ],
-        "Desc": "Signora, the Eighth of the Fatui Harbingers.\nUnlike other Fatui who use the authority granted by Delusions, her Delusion is meant to shackle a flame that will devour everything. As opposed to a weapon used to kill, it might be more fitting to consider this a tool of imprisonment.\nAnd it was the embers of that flame, which had accumulated over many long years, that would break through the frosty seal of the Delusion and apply a warped rouge upon her.\n\nThe crimson dawn was reflected in her pupils, and at last, she unfolded her flaming wings and flew towards the light.\n<i>\"But that light is not the dawn, dear Rosalyne. That is a sea of flame that will consume everything.\"</i>\nA voice spoke to her amidst the light.\n\nYet it mattered not, for she knew in her heart that the flames had devoured her long ago.",
+        "Desc": "Синьора, восьмая из Предвестников Фатуи.\\nВ отличие от Глаз Порчи других Фатуи, дарующих власть, её Глаз Порчи скрывает бушующее пламя, пожирающее всё на своём пути. Правильнее было бы сказать, что это орудие служит не для убийства, а скорее для пленения.\\nУгольки этого пламени, копившиеся в течение многих лет, наконец пробьются через морозную печать Глаза Порчи и исказят её облик.\\n\\nБагровый рассвет отразился в её зрачках, наконец, она развернула свои пылающие крылья и полетела навстречу свету.\\n<i>«Но это не рассвет, дорогая Розалина. Это море пламени, которое поглотит всё».</i>\\nКакой-то голос звучал посреди света.\\n\\nНо это не имело значения, потому что в глубине души она знала, что пламя поглотило её давным-давно.",
         "Color": "Fire",
         "HP": 10.0,
         "HPCurve": 2,
@@ -17412,11 +17412,11 @@ var _Monsters = {
         "_id": 90602,
         "KingdomID": 9,
         "ClassID": 10906,
-        "Name": "Magatsu Mitake Narukami no Mikoto",
+        "Name": "Магацу митакэ Наруками но микото",
         "Title": [
-            "Raiden no Inazuma Tono"
+            "Райдэн но Инадзума тоно"
         ],
-        "Desc": "This is the form that the puppet that inherited the Raiden Shogun's authority takes when she is opposing those who threaten Eternity.\nAs the Raiden Shogun's assistant in pursuing eternity, she has never doubted, never felt fear, never given anything less than her best, never been disturbed by idle thoughts.\nShe once heard about how Ei had shouldered a similar duty when Makoto was also present, suffering much agonizing loss in the process.\nWhen the two shadows overlapped once more, however, she could only see the countless fine fractures in what should have been \"her\" eternal will. Since fate is destined for cyclicality, she must fulfill her promise and declare war on \"her.\"\n\n<i>Mine is the most supreme and noble form. Power over the realm has been vested within me, and I am the essence of all that is the \"Raiden Shogun.\"</i>\n<i>\"Naturally, I have also inherited the pain of Ei's countless losses and her will to attain Eternity.</i>\n<i>\"Resolve, valor, love, hate... They will all twist in the river of time.</i>\n<i>\"But the 'rules' will never change.\"</i>",
+        "Desc": "Эту форму принимает марионетка, унаследовавшая власть сёгуна Райдэн, когда противостоит врагам вечности.\\nБудучи помощницей сёгуна Райдэн в стремлении к Вечности, она никогда не сомневается, не испытывает страха, не отвлекается на праздные мысли и всегда делает всё возможное.\\nОна слышала, что во времена Макото Эи выполняла схожие обязанности, и на её долю выпало немало утрат.\\nОднако, когда две тени снова наложились друг на друга, она смогла увидеть только бесчисленные мелкие трещины в том, что должно было быть «её» вечной волей. Поскольку судьба циклична, она должна выполнить своё обещание и объявить войну «ей».\\n\\n<i>«Это моя высшая и самая благородная форма. Власть была передана мне, и я сущность всего, что является сёгуном Райдэн. Естественно, я также унаследовала боль бесчисленных потерь Эи и её волю к достижению вечности. Решимость, доблесть, любовь, ненависть... В реке времени всё это меняется и искажается. Неизменны лишь \"правила\"».</i>",
         "Color": "Elec",
         "HP": 20.0,
         "HPCurve": 2,
@@ -17447,11 +17447,11 @@ var _Monsters = {
         "_id": 90701,
         "KingdomID": 9,
         "ClassID": 10907,
-        "Name": "Shouki no Kami P1",
+        "Name": "Сёки но Ками",
         "Title": [
-            "Everlasting Lord of Arcane Wisdom"
+            "Вечный владыка сокровенной мудрости"
         ],
-        "Desc": "Shouki no Kami, as an artificial divinity created using all the might of Sumeru's Six Darshans, has power that rivals that of true gods.\nBut those of this world who call such a being a \"false deity\" misunderstand the true meaning of the word.\nShouki no Kami now understands countless things and shoulders unassailable might, and may be said to surpass mortals.\nIf gods must love mortals,\nthen Shouki no Kami, who grants failure in equal measure to humanity, loves them also.\nIf gods must watch over humanity,\n...\n...\nthen Shouki no Kami, who has borne witness to infinite love, hatred, partings, grudges, and maddening anger — thus does he watch over mortals.\n\n<i>\"Too much happiness you have had!\"</i>\n<i>\"It has made you foolish. Arrogant. Horrifying in your greed.\"</i>\n<i>\"Let this era end!\"</i>\n<i>\"Let the new god announce the defeat of the old.\"</i>\n<i>\"Foolish mortal... There is yet time for you to kneel.\"</i>",
+        "Desc": "Механическое божество, которое было создано благодаря объединению сил шести великих даршанов Академии Сумеру. Оно обладает поистине божественной силой.\\nТе, кто называют его «ложным божеством», делают это по невежеству, не понимая истинного значения слова «божество».\\nМеханическое божество, которое постигло множество вещей и обладает несравненной силой, возможно, превзошло смертных.\\nЕсли божества должны любить людей, то механическое божество, которое знает о неравенстве смертных, будет любить их.\\nЕсли божества наблюдают за смертными...\\n...\\n...\\nТаким образом механическое божество, которое было свидетелем бесконечной любви, ненависти, расставаний, обид и безумного гнева наблюдает за смертными.\\n\\n<i>«Слишком много счастья вам выпало!»</i>\\n<i>«Это сделало вас глупыми. Высокомерными. Ужасающими в своей жадности...»</i>\\n<i>«Да закончится эта эпоха!»</i>\\n<i>«Да объявит новое божество о падении старого!»</i>\\n<i>«Глупые смертные... У вас есть время преклонить колени».</i>",
         "HP": 10.0,
         "HPCurve": 2,
         "ATK": 5.0,
@@ -17474,11 +17474,11 @@ var _Monsters = {
         "_id": 90702,
         "KingdomID": 9,
         "ClassID": 10907,
-        "Name": "Shouki no Kami P2",
+        "Name": "Сёки но Ками",
         "Title": [
-            "Everlasting Lord of Arcane Wisdom"
+            "Вечный владыка сокровенной мудрости"
         ],
-        "Desc": "Shouki no Kami, as an artificial divinity created using all the might of Sumeru's Six Darshans, has power that rivals that of true gods.\nBut those of this world who call such a being a \"false deity\" misunderstand the true meaning of the word.\nShouki no Kami now understands countless things and shoulders unassailable might, and may be said to surpass mortals.\nIf gods must love mortals,\nthen Shouki no Kami, who grants failure in equal measure to humanity, loves them also.\nIf gods must watch over humanity,\n...\n...\nthen Shouki no Kami, who has borne witness to infinite love, hatred, partings, grudges, and maddening anger — thus does he watch over mortals.\n\n<i>\"Too much happiness you have had!\"</i>\n<i>\"It has made you foolish. Arrogant. Horrifying in your greed.\"</i>\n<i>\"Let this era end!\"</i>\n<i>\"Let the new god announce the defeat of the old.\"</i>\n<i>\"Foolish mortal... There is yet time for you to kneel.\"</i>",
+        "Desc": "Механическое божество, которое было создано благодаря объединению сил шести великих даршанов Академии Сумеру. Оно обладает поистине божественной силой.\\nТе, кто называют его «ложным божеством», делают это по невежеству, не понимая истинного значения слова «божество».\\nМеханическое божество, которое постигло множество вещей и обладает несравненной силой, возможно, превзошло смертных.\\nЕсли божества должны любить людей, то механическое божество, которое знает о неравенстве смертных, будет любить их.\\nЕсли божества наблюдают за смертными...\\n...\\n...\\nТаким образом механическое божество, которое было свидетелем бесконечной любви, ненависти, расставаний, обид и безумного гнева наблюдает за смертными.\\n\\n<i>«Слишком много счастья вам выпало!»</i>\\n<i>«Это сделало вас глупыми. Высокомерными. Ужасающими в своей жадности...»</i>\\n<i>«Да закончится эта эпоха!»</i>\\n<i>«Да объявит новое божество о падении старого!»</i>\\n<i>«Глупые смертные... У вас есть время преклонить колени».</i>",
         "HP": 9.0,
         "HPCurve": 2,
         "ATK": 6.0,
@@ -17518,11 +17518,11 @@ var _Monsters = {
         "_id": 90800,
         "KingdomID": 9,
         "ClassID": 109080,
-        "Name": "Warden of Oasis Prime",
+        "Name": "Защитник первого оазиса",
         "Title": [
-            "Revived By the Fire Seed"
+            "Оживлённый Семенем огня"
         ],
-        "Desc": "Apep walked through the water like a fish with its many offspring in a sea of fragrant grass, gigantic trees, and unimaginably long vines. Finally, the grass, trees, and vines withered and turned into dust, while countless beings as minute as grains of gravel built a fragile kingdom upon Apep's land.\nApep and its offspring let the sea of sand rage like boiling water and swept houses down as if they were falling leaves. Until the day when the new Lord of Sand reconciled with the king who lost their homeland, the dunes under the sun belonged to humanity, while the dragon's oasis remained in the hearts of the dragons.\nApep shared the knowledge of evolution with its many offspring, because spreading knowledge ensures dissemination while the stagnation of hoarded wisdom courted only decay. Till the day the promise between it and the Lord of Sand was finally attained, with ultimate wisdom claimed. Henceforth, it reaped only sights of oblivion, of an endless calamity.\nApep found itself swallowed alone amidst the scenery of the catastrophe. All the people, gods, dragons, beasts, birds, and fish. All memories, wisdom, words, and hatred were ground into colorless dust, and the last of the moonlight burned away into a rain of pale fire, falling on the barren land.\n...\nApep once deemed the bottom of the sea of sand to be its grave, not the palace of a dispossessed king. The poison of \"wisdom\" would soon free Apep from the hatred and anger festering within it over countless moons. Apep had grown weary of the colorless apocalypse. Then, finally, the young god and the golden Traveler let it recall once again, even though the verdant land it once ruled had been reduced to this gilded wasteland, even though Apep and its many offspring had grown twisted and wretched to secure their continued survival therein, Apep still treasured the sight and scenes of the oasis, sparkling in its heart.",
+        "Desc": "#Когда-то Апеп со своими многочисленными отпрысками, словно рыба в море, наслаждался жизнью среди безбрежных трав, высоких деревьев и бесконечных зарослей. Но когда травы высохли и превратились в пыль, подобные песчинкам крохотные живые существа построили на их месте хрупкое царство.\\nКогда-то Апеп со своими многочисленными отпрысками бороздил пустыни, превращая их в бурлящую воду, и сокрушал башни городских стен, которые падали, словно листва с деревьев. Но затем повелитель песков и владыка, утративший свои земли, примирились. И с тех пор озарённые солнцем дюны стали принадлежать людям и божествам, а оазис драконов остался только в сердце самих драконов.\\nКогда-то Апеп со своими многочисленными отпрысками делился знаниями об эволюции, о том, что вода камень точит, а гнилое дерево обязательно упадёт. Но затем он исполнил уговор с Владыкой песков и обрёл высшую мудрость, и с тех пор он видел только сцены конца и бесконечную череду апокалипсисов.\\nКогда-то Апеп был погружён в атмосферу апокалипсиса совсем один. Все люди, божества, драконы, звери, птицы и рыбы, все воспоминания, слова, мудрость и ненависть превратились в бесцветную пыль, а лучи последней луны белыми языками дождя опустились на выжженную землю.\\n...\\nКогда-то Апеп считал пустыню своей могилой, а не походной резиденцией бездомного правителя. Яд мудрости очень скоро избавил его от ненависти и ярости, одолевавших его не одну луну, а бесцветные очертания конца порядком ему надоели. И в конце концов молодое божество и {F#золотая путешественница}{M#золотой путешественник} вернули Апепу воспоминания об оазисе, которые всегда хранились в его сердце, пусть даже его некогда зелёные владения давно превратились в золотистый пустырь, а сам он со своими отпрысками мутировал в уродливое создание.",
         "Color": "Grass",
         "HP": 8.0,
         "HPCurve": 2,
@@ -17546,11 +17546,11 @@ var _Monsters = {
         "_id": 90801,
         "KingdomID": 9,
         "ClassID": 109080,
-        "Name": "Warden of the Last Oasis",
+        "Name": "Защитник последнего оазиса",
         "Title": [
-            "Evolved From an Apocalyptic Millennium"
+            "Отпрыск апокалиптического тысячелетия"
         ],
-        "Desc": "Apep walked through the water like a fish with its many offspring in a sea of fragrant grass, gigantic trees, and unimaginably long vines. Finally, the grass, trees, and vines withered and turned into dust, while countless beings as minute as grains of gravel built a fragile kingdom upon Apep's land.\nApep and its offspring let the sea of sand rage like boiling water and swept houses down as if they were falling leaves. Until the day when the new Lord of Sand reconciled with the king who lost their homeland, the dunes under the sun belonged to humanity, while the dragon's oasis remained in the hearts of the dragons.\nApep shared the knowledge of evolution with its many offspring, because spreading knowledge ensures dissemination while the stagnation of hoarded wisdom courted only decay. Till the day the promise between it and the Lord of Sand was finally attained, with ultimate wisdom claimed. Henceforth, it reaped only sights of oblivion, of an endless calamity.\nApep found itself swallowed alone amidst the scenery of the catastrophe. All the people, gods, dragons, beasts, birds, and fish. All memories, wisdom, words, and hatred were ground into colorless dust, and the last of the moonlight burned away into a rain of pale fire, falling on the barren land.\n...\nApep once deemed the bottom of the sea of sand to be its grave, not the palace of a dispossessed king. The poison of \"wisdom\" would soon free Apep from the hatred and anger festering within it over countless moons. Apep had grown weary of the colorless apocalypse. Then, finally, the young god and the golden Traveler let it recall once again, even though the verdant land it once ruled had been reduced to this gilded wasteland, even though Apep and its many offspring had grown twisted and wretched to secure their continued survival therein, Apep still treasured the sight and scenes of the oasis, sparkling in its heart.",
+        "Desc": "#Когда-то Апеп со своими многочисленными отпрысками, словно рыба в море, наслаждался жизнью среди безбрежных трав, высоких деревьев и бесконечных зарослей. Но когда травы высохли и превратились в пыль, подобные песчинкам крохотные живые существа построили на их месте хрупкое царство.\\nКогда-то Апеп со своими многочисленными отпрысками бороздил пустыни, превращая их в бурлящую воду, и сокрушал башни городских стен, которые падали, словно листва с деревьев. Но затем повелитель песков и владыка, утративший свои земли, примирились. И с тех пор озарённые солнцем дюны стали принадлежать людям и божествам, а оазис драконов остался только в сердце самих драконов.\\nКогда-то Апеп со своими многочисленными отпрысками делился знаниями об эволюции, о том, что вода камень точит, а гнилое дерево обязательно упадёт. Но затем он исполнил уговор с Владыкой песков и обрёл высшую мудрость, и с тех пор он видел только сцены конца и бесконечную череду апокалипсисов.\\nКогда-то Апеп был погружён в атмосферу апокалипсиса совсем один. Все люди, божества, драконы, звери, птицы и рыбы, все воспоминания, слова, мудрость и ненависть превратились в бесцветную пыль, а лучи последней луны белыми языками дождя опустились на выжженную землю.\\n...\\nКогда-то Апеп считал пустыню своей могилой, а не походной резиденцией бездомного правителя. Яд мудрости очень скоро избавил его от ненависти и ярости, одолевавших его не одну луну, а бесцветные очертания конца порядком ему надоели. И в конце концов молодое божество и {F#золотая путешественница}{M#золотой путешественник} вернули Апепу воспоминания об оазисе, которые всегда хранились в его сердце, пусть даже его некогда зелёные владения давно превратились в золотистый пустырь, а сам он со своими отпрысками мутировал в уродливое создание.",
         "Color": "Grass",
         "HP": 9.0,
         "HPCurve": 2,
@@ -17574,9 +17574,9 @@ var _Monsters = {
         "_id": 90802,
         "KingdomID": 9,
         "ClassID": 109081,
-        "Name": "Preliminary Proliferating Organism",
+        "Name": "Базовый размножающийся организм",
         "Title": [
-            "Evolved From an Apocalyptic Millennium"
+            "Отпрыск апокалиптического тысячелетия"
         ],
         "Color": "Grass",
         "HP": 0.8,
@@ -17600,9 +17600,9 @@ var _Monsters = {
         "_id": 90803,
         "KingdomID": 9,
         "ClassID": 109081,
-        "Name": "Predatory Proliferating Organism",
+        "Name": "Хищный размножающийся организм",
         "Title": [
-            "Evolved From an Apocalyptic Millennium"
+            "Отпрыск апокалиптического тысячелетия"
         ],
         "Color": "Grass",
         "HP": 1.2,
@@ -17626,9 +17626,9 @@ var _Monsters = {
         "_id": 90804,
         "KingdomID": 9,
         "ClassID": 109081,
-        "Name": "Protective Proliferating Organism",
+        "Name": "Защитный размножающийся организм",
         "Title": [
-            "Evolved From an Apocalyptic Millennium"
+            "Отпрыск апокалиптического тысячелетия"
         ],
         "Color": "Grass",
         "HP": 1.6,
@@ -17652,9 +17652,9 @@ var _Monsters = {
         "_id": 90805,
         "KingdomID": 9,
         "ClassID": 109081,
-        "Name": "Provender Proliferating Organism",
+        "Name": "Питающий размножающийся организм",
         "Title": [
-            "Evolved From an Apocalyptic Millennium"
+            "Отпрыск апокалиптического тысячелетия"
         ],
         "Color": "Grass",
         "HP": 1.6,
@@ -17684,9 +17684,9 @@ var _Monsters = {
         "_id": 90806,
         "KingdomID": 9,
         "ClassID": 109081,
-        "Name": "Pernicious Proliferating Organism",
+        "Name": "Разрушительный размножающийся организм",
         "Title": [
-            "Evolved From an Apocalyptic Millennium"
+            "Отпрыск апокалиптического тысячелетия"
         ],
         "Color": "Grass",
         "HP": 1.0,
@@ -17710,9 +17710,9 @@ var _Monsters = {
         "_id": 90807,
         "KingdomID": 9,
         "ClassID": 109081,
-        "Name": "Perch Proliferating Organism",
+        "Name": "Гнездящийся размножающийся организм",
         "Title": [
-            "Evolved From an Apocalyptic Millennium"
+            "Отпрыск апокалиптического тысячелетия"
         ],
         "Color": "Grass",
         "HP": 1.2,
@@ -17736,11 +17736,11 @@ var _Monsters = {
         "_id": 90901,
         "KingdomID": 9,
         "ClassID": 10909,
-        "Name": "All-Devouring Narwhal",
+        "Name": "Всепожирающий нарвал",
         "Title": [
-            "Visitor From the Far Side of the Sea of Stars"
+            "Гость с дальнего берега Звёздного моря"
         ],
-        "Desc": "A mysterious and gargantuan creature from another world.\nPoets often liken the starry sky to the ocean. They've seen or dreamt of countless bioluminescent plankton floating on a moonless sea, resembling a galaxy, or the moonlight ripped apart by waves on the sea's surface, like shimmering stars. In the most fantastical stories or outrageous lies, the stars found in the depths of the cosmos might be teeming with life, much like Teyvat, and the universe itself is akin to an ocean. Realistically speaking, however, if a profound universe full of life exists, why hasn't any of that life made contact with Teyvat?\nMaybe the universe has been constantly trying to infiltrate Teyvat, or maybe a higher power created borders to protect this world.",
+        "Desc": "Таинственное исполинское чудище из другого мира.\\nПоэты часто сравнивают звёздное небо с океаном. Во сне или наяву они видят мириады светящегося планктона, плывущего в безлунном море словно серебряная небесная река, или лунный свет, разрываемый волнами на поверхности воды, похожий на мерцающие звезды. Самые фантастические истории и безумные выдумки гласят, что звёзды в глубинах космоса могут, подобно Тейвату, содержать в себе жизнь, а сама Вселенная действительно устроена как океан. Но взглянем на вещи здраво: если космос и правда столь огромен и полон жизни, то почему же эта жизнь до сих пор не установила контакт с Тейватом?\\nМожет быть, вселенная на самом деле постоянно предпринимает попытки проникнуть в Тейват, а может быть, высшие силы создали границы, чтобы защитить этот мир.",
         "Color": "Water",
         "HP": 20.0,
         "HPCurve": 2,
@@ -17766,11 +17766,11 @@ var _Monsters = {
         "_id": 90902,
         "KingdomID": 9,
         "ClassID": 10909,
-        "Name": "All-Devouring Narwhal - Phantom",
+        "Name": "Всепожирающий нарвал",
         "Title": [
-            "Visitor from the Far Side of the Sea of Stars"
+            "Гость с дальнего берега Звёздного моря"
         ],
-        "Desc": "A mysterious and gargantuan creature from another world.\nPoets often liken the starry sky to the ocean. They've seen or dreamt of countless bioluminescent plankton floating on a moonless sea, resembling a galaxy, or the moonlight ripped apart by waves on the sea's surface, like shimmering stars. In the most fantastical stories or outrageous lies, the stars found in the depths of the cosmos might be teeming with life, much like Teyvat, and the universe itself is akin to an ocean. Realistically speaking, however, if a profound universe full of life exists, why hasn't any of that life made contact with Teyvat?\nMaybe the universe has been constantly trying to infiltrate Teyvat, or maybe a higher power created borders to protect this world.",
+        "Desc": "Таинственное исполинское чудище из другого мира.\\nПоэты часто сравнивают звёздное небо с океаном. Во сне или наяву они видят мириады светящегося планктона, плывущего в безлунном море словно серебряная небесная река, или лунный свет, разрываемый волнами на поверхности воды, похожий на мерцающие звезды. Самые фантастические истории и безумные выдумки гласят, что звёзды в глубинах космоса могут, подобно Тейвату, содержать в себе жизнь, а сама Вселенная действительно устроена как океан. Но взглянем на вещи здраво: если космос и правда столь огромен и полон жизни, то почему же эта жизнь до сих пор не установила контакт с Тейватом?\\nМожет быть, вселенная на самом деле постоянно предпринимает попытки проникнуть в Тейват, а может быть, высшие силы создали границы, чтобы защитить этот мир.",
         "Color": "Elec",
         "HP": 12.0,
         "HPCurve": 2,
@@ -17796,11 +17796,11 @@ var _Monsters = {
         "_id": 90903,
         "KingdomID": 9,
         "ClassID": 10909,
-        "Name": "Eye of the Maelstrom",
+        "Name": "Всепожирающий нарвал",
         "Title": [
-            "Visitor from the Far Side of the Sea of Stars"
+            "Гость с дальнего берега Звёздного моря"
         ],
-        "Desc": "A mysterious and gargantuan creature from another world.\nPoets often liken the starry sky to the ocean. They've seen or dreamt of countless bioluminescent plankton floating on a moonless sea, resembling a galaxy, or the moonlight ripped apart by waves on the sea's surface, like shimmering stars. In the most fantastical stories or outrageous lies, the stars found in the depths of the cosmos might be teeming with life, much like Teyvat, and the universe itself is akin to an ocean. Realistically speaking, however, if a profound universe full of life exists, why hasn't any of that life made contact with Teyvat?\nMaybe the universe has been constantly trying to infiltrate Teyvat, or maybe a higher power created borders to protect this world.",
+        "Desc": "Таинственное исполинское чудище из другого мира.\\nПоэты часто сравнивают звёздное небо с океаном. Во сне или наяву они видят мириады светящегося планктона, плывущего в безлунном море словно серебряная небесная река, или лунный свет, разрываемый волнами на поверхности воды, похожий на мерцающие звезды. Самые фантастические истории и безумные выдумки гласят, что звёзды в глубинах космоса могут, подобно Тейвату, содержать в себе жизнь, а сама Вселенная действительно устроена как океан. Но взглянем на вещи здраво: если космос и правда столь огромен и полон жизни, то почему же эта жизнь до сих пор не установила контакт с Тейватом?\\nМожет быть, вселенная на самом деле постоянно предпринимает попытки проникнуть в Тейват, а может быть, высшие силы создали границы, чтобы защитить этот мир.",
         "Color": "Water",
         "HP": 10,
         "HPCurve": 2,
@@ -17823,11 +17823,11 @@ var _Monsters = {
         "_id": 91001,
         "KingdomID": 9,
         "ClassID": 10910,
-        "Name": "The Knave",
+        "Name": "Арлекино",
         "Title": [
             "Fourth of the Fatui Harbingers"
         ],
-        "Desc": "The Knave's attacks will inflict Bond of Life upon hitting a character. The Bond of Life will comsume incoming heal and cause the character to lose HP over time. When attacking characters with Bond of Life, will deal 250% of the original DMG.",
+        "Desc": "<color style='color:#cc0000'>The Knave's attacks will inflict Bond of Life upon hitting a character. The Bond of Life will comsume incoming heal and cause the character to lose HP over time. When attacking characters with Bond of Life, will deal 250% of the original DMG.</color>\n",
         "Color": "Fire",
         "HP": 24,
         "HPCurve": 2,
@@ -17852,7 +17852,7 @@ var _Monsters = {
         "Title": [
             ""
         ],
-        "Desc": "The Knave's attacks will inflict Bond of Life upon hitting a character. The Bond of Life will comsume incoming heal and cause the character to lose HP over time. When attacking characters with Bond of Life, will deal 250% of the original DMG.",
+        "Desc": "<color style='color:#cc0000'>The Knave's attacks will inflict Bond of Life upon hitting a character. The Bond of Life will comsume incoming heal and cause the character to lose HP over time. When attacking characters with Bond of Life, will deal 250% of the original DMG.</color>\n",
         "Color": "Fire",
         "HP": 13.5,
         "HPCurve": 2,
@@ -17903,9 +17903,9 @@ var _Monsters = {
         "_id": 3700701,
         "KingdomID": 10,
         "ClassID": 11004,
-        "Name": "Crackling Thunder Manifestation",
+        "Name": "Рокочущая манифестация грома",
         "Title": [
-            "Descaling: Thundering Grief"
+            "Очищение: Громовая скорбь"
         ],
         "Desc": "Challenge the Crackling Thunder Manifestation.\nWho knows what miseries the grieving, confused Thunder Manifestation that wanders here has witnessed. It transforms its hatred into fierce lightning regardless of what living thing it detects, and it will try to completely destroy everything, until it is left alone amidst deafening silence...",
         "Color": "Elec",
@@ -17932,9 +17932,9 @@ var _Monsters = {
         "_id": 3740303,
         "KingdomID": 10,
         "ClassID": 11004,
-        "Name": "Aeonblight Drake (Heavy Assault Pack)",
+        "Name": "Тяжёлый дракон вечных бедствий",
         "Title": [
-            "Piety: Calamity of Blazing Steel"
+            "Благочестие: Бедствие пылающей стали"
         ],
         "Desc": "Challenge the Aeonblight Drake (Heavy Assault Pack).\nIt appears no different from an Aeonblight Drake, but comes with even more dangerous weaponry that heretofore has only appeared in legends and a small number of reports. Now, it roams this mysterious Domain, directing its fearsome firepower against all it detects...",
         "HP": 7.5,
@@ -17979,9 +17979,9 @@ var _Monsters = {
         "_id": 3760507,
         "KingdomID": 10,
         "ClassID": 11004,
-        "Name": "Frostshrieker Bathysmal Vishap",
+        "Name": "Вишап глубин: Крик инея",
         "Title": [
-            "Shadow: Twined Dragonheirs"
+            "Тень: Кружащие Драконы глубин"
         ],
         "Desc": "Challenge the Booming Bathysmal Vishap Herd: the Frostshrieker and the Blitzroarer.\nHaving barged into this area, the Bathysmal Vishaps will struggle to return whence they came. Having sensed danger nearby, they will now attack any who would pose a threat to them with great might and savagery...",
         "Color": "Ice",
@@ -18012,9 +18012,9 @@ var _Monsters = {
         "_id": 3760508,
         "KingdomID": 10,
         "ClassID": 11004,
-        "Name": "Blitzroarer Bathysmal Vishap",
+        "Name": "Вишап глубин: Рёв грома",
         "Title": [
-            "Shadow: Twined Dragonheirs"
+            "Тень: Кружащие Драконы глубин"
         ],
         "Desc": "Challenge the Booming Bathysmal Vishap Herd: the Frostshrieker and the Blitzroarer.\nHaving barged into this area, the Bathysmal Vishaps will struggle to return whence they came. Having sensed danger nearby, they will now attack any who would pose a threat to them with great might and savagery...",
         "Color": "Elec",
@@ -18045,9 +18045,9 @@ var _Monsters = {
         "_id": 3700000,
         "KingdomID": 10,
         "ClassID": 11004,
-        "Name": "Feast of the Solemn Departed",
+        "Name": "Торжество просветлённых",
         "Title": [
-            "Three-Realm Banquet of Stillness"
+            "Банкет безмолвия"
         ],
         "Desc": "Challenge the Crackling Thunder Manifestation, Aeonblight Drake (Heavy Assault Pack), and the Booming Bathysmal Vishap Herd in succession.\nApproach this battle against your deadly foes with absolute calm, and should you overcome, you will be well on your way toward the apex of martial prowess...",
         "HP": 0.0,
@@ -18067,7 +18067,7 @@ var _Monsters = {
         "ClassID": 12138,
         "Name": "Friendly Hydro Mimic Squirrel",
         "Title": [
-            "Water Without Source"
+            "Вода без источника"
         ],
         "Desc": "3.8 new map new friend",
         "Color": "Water",
@@ -18096,7 +18096,7 @@ var _Monsters = {
         "_id": 35210101,
         "KingdomID": 12,
         "ClassID": 12130,
-        "Name": "Rana",
+        "Name": "Рана",
         "Title": [
             "Aranyaka's Beginning and End"
         ],
@@ -18116,9 +18116,9 @@ var _Monsters = {
         "_id": 35210201,
         "KingdomID": 12,
         "ClassID": 12135,
-        "Name": "Idrisi",
+        "Name": "Идриси",
         "Title": [
-            "Member of Dakan Al-Ahmar"
+            "Член «Дакан аль-Ахмара»"
         ],
         "Desc": "A character from Dehya's Story Quest. A member of Dakan Al-Ahmar, the group of Eremites formerly lead by Dehya's father.",
         "HP": 1,
@@ -18136,9 +18136,9 @@ var _Monsters = {
         "_id": 35210402,
         "KingdomID": 12,
         "ClassID": 12135,
-        "Name": "Tikriti",
+        "Name": "Тикрити",
         "Title": [
-            "Member of Dakan Al-Ahmar"
+            "Член «Дакан аль-Ахмара»"
         ],
         "Desc": "A character from Dehya's Story Quest. A member of Dakan Al-Ahmar, the group of Eremites formerly lead by Dehya's father.",
         "HP": 1,
@@ -18156,9 +18156,9 @@ var _Monsters = {
         "_id": 35210502,
         "KingdomID": 12,
         "ClassID": 12135,
-        "Name": "Bashar",
+        "Name": "Башар",
         "Title": [
-            "Member of Dakan Al-Ahmar"
+            "Член «Дакан аль-Ахмара»"
         ],
         "Desc": "A character from Dehya's Story Quest. A member of Dakan Al-Ahmar, the group of Eremites formerly lead by Dehya's father.",
         "HP": 1,
@@ -18176,7 +18176,7 @@ var _Monsters = {
         "_id": 35210202,
         "KingdomID": 12,
         "ClassID": 12136,
-        "Name": "Badawi",
+        "Name": "Бадави",
         "Title": [
             "Kaveh's Client"
         ],
@@ -18196,7 +18196,7 @@ var _Monsters = {
         "_id": 35310101,
         "KingdomID": 12,
         "ClassID": 12131,
-        "Name": "Jeht",
+        "Name": "Джехт",
         "Title": [
             "Pearl of the Desert"
         ],
@@ -18217,9 +18217,9 @@ var _Monsters = {
         "_id": 35310301,
         "KingdomID": 12,
         "ClassID": 12131,
-        "Name": "Jebrael",
+        "Name": "Джебраил",
         "Title": [
-            "\"The Twin Blades of Thutmose\""
+            "Парные клинки Тутмоса"
         ],
         "Desc": "One of the Twin Blades of Thutmose. Jeht's father. Left Thutmose long ago and is hunted by Samail, the other Twin Blade of Thutmose.",
         "Color": "Elec",
@@ -18238,7 +18238,7 @@ var _Monsters = {
         "_id": 35410101,
         "KingdomID": 12,
         "ClassID": 12134,
-        "Name": "Azariq",
+        "Name": "Азарик",
         "Title": [
             "\"The Traitor\""
         ],
@@ -18262,9 +18262,9 @@ var _Monsters = {
         "_id": 35410201,
         "KingdomID": 12,
         "ClassID": 12134,
-        "Name": "Tadhla",
+        "Name": "Тадлэ",
         "Title": [
-            "Tanit's \"Falcon\""
+            "Сокол Танит"
         ],
         "Desc": "A member of the Tanit Tribe.",
         "Color": "Wind",
@@ -18286,9 +18286,9 @@ var _Monsters = {
         "_id": 42,
         "KingdomID": 1,
         "ClassID": 101012,
-        "Name": "Keqing",
+        "Name": "Кэ Цин",
         "Title": [
-            "Driving Thunder"
+            "Раскаты грома"
         ],
         "Color": "Elec",
         "HP": 42,
@@ -18337,7 +18337,7 @@ var _Monsters = {
         "ClassID": 101012,
         "Name": "Keqing - Blooming Flicker",
         "Title": [
-            "Driving Thunder"
+            "Раскаты грома"
         ],
         "Color": "Fire",
         "HP": 42,
@@ -18357,7 +18357,7 @@ var _Monsters = {
         "ClassID": 101012,
         "Name": "Keqing - Mountain Stream",
         "Title": [
-            "Driving Thunder"
+            "Раскаты грома"
         ],
         "Color": "Water",
         "HP": 42,
@@ -18377,7 +18377,7 @@ var _Monsters = {
         "ClassID": 101012,
         "Name": "Keqing - Descending Frost",
         "Title": [
-            "Driving Thunder"
+            "Раскаты грома"
         ],
         "Color": "Ice",
         "HP": 42,
@@ -18397,7 +18397,7 @@ var _Monsters = {
         "ClassID": 101012,
         "Name": "Keqing - Archean Flora",
         "Title": [
-            "Driving Thunder"
+            "Раскаты грома"
         ],
         "Color": "Grass",
         "HP": 42,
@@ -18417,7 +18417,7 @@ var _Monsters = {
         "ClassID": 101012,
         "Name": "Keqing - Sepulchral Wind",
         "Title": [
-            "Driving Thunder"
+            "Раскаты грома"
         ],
         "Color": "Wind",
         "HP": 42,
@@ -18437,7 +18437,7 @@ var _Monsters = {
         "ClassID": 101012,
         "Name": "Keqing - Looming Monolith",
         "Title": [
-            "Driving Thunder"
+            "Раскаты грома"
         ],
         "Color": "Rock",
         "HP": 42,
