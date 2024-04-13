@@ -15929,9 +15929,9 @@ var _Monsters = {
         "_id": 61402,
         "KingdomID": 6,
         "ClassID": 10614,
-        "Name": "Guardian of the Golden Symphony",
+        "Name": "Praetorian Golem",
         "Title": [
-            "Praetorian Golem",
+            "Guardian of the Golden Symphony",
             "Praetorians of Legion Athanatoi"
         ],
         "Desc": "<color style='color:#cc0000'>Has <b>12U Geo Armor</b>, 1.5 times the strength of Geo Slimes and 0.6 times the strength of the Local Legend Field Generator. Will regenerate the armor 8s after it was destroyed.</color>\nA moving statue shaped like a warrior who will swing their sword at all who dare trespass upon the area under their guardianship. It is unclear if it is a soul or magic that powers them.\nThey say that legions of golems once conquered the nations that called the high sea home, and this might have been amongst their number. The great towers and palaces that now sleep beneath the waves once bore witness to the fate of those who stand in the path of the wheel of fate.",

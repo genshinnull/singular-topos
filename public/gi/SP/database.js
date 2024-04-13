@@ -5681,7 +5681,7 @@ var _Monsters = {
         ],
         "HP": 2.0,
         "HPCurve": 2,
-        "Name": "Guardian of the Golden Symphony"
+        "Name": "Praetorian Golem"
     },
     "61601": {
         "Color": "Fire",

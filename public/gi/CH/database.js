@@ -5681,7 +5681,7 @@ var _Monsters = {
         ],
         "HP": 2.0,
         "HPCurve": 2,
-        "Name": "黄金乐章的守卫者"
+        "Name": "魔像禁卫"
     },
     "61601": {
         "Color": "Fire",
