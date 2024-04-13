@@ -26968,32 +26968,11 @@ var _SpiralAbyssFloorConfig_2 = {
                     ]
                 },
                 "DPS": {
-                    "7": 4941945
+                    "7": 4206642
                 },
                 "Upper": [
                     {
-                        "WaveDesc": 1,
-                        "Monsters": [
-                            {
-                                "ID": 60402,
-                                "Num": 1,
-                                "Note": {
-                                    "Text": "Pyro",
-                                    "Color": "Fire"
-                                }
-                            },
-                            {
-                                "ID": 60403,
-                                "Num": 1,
-                                "Note": {
-                                    "Text": "Cryo",
-                                    "Color": "Ice"
-                                }
-                            }
-                        ]
-                    },
-                    {
-                        "WaveDesc": 2,
+                        "WaveDesc": 9999,
                         "Monsters": [
                             {
                                 "ID": 60410,
