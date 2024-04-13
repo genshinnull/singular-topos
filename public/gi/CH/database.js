@@ -2749,7 +2749,7 @@ var _SpiralAbyssWaveDescConfig = {
     },
     "61401": {
         "Show": {
-            "Text": "<color style='color:#808080;'><b>>「白石与黄铜的造像」</b></color>"
+            "Text": "<color style='color:#808080;'><b>> 不朽军团督军</b></color>"
         }
     },
     "61701": {
@@ -5671,7 +5671,7 @@ var _Monsters = {
         ],
         "HP": 8.0,
         "HPCurve": 2,
-        "Name": "魔像督军"
+        "Name": "「白石与黄铜的造像」"
     },
     "61402": {
         "Color": "Rock",
@@ -5681,7 +5681,7 @@ var _Monsters = {
         ],
         "HP": 2.0,
         "HPCurve": 2,
-        "Name": "魔像禁卫"
+        "Name": "黄金乐章的守卫者"
     },
     "61601": {
         "Color": "Fire",

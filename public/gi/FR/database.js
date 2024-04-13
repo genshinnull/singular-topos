@@ -2749,7 +2749,7 @@ var _SpiralAbyssWaveDescConfig = {
     },
     "61401": {
         "Show": {
-            "Text": "<color style='color:#808080;'><b>> \"Statue of Marble and Brass\"</b></color>"
+            "Text": "<color style='color:#808080;'><b>> Legatus of Legion Athanatoi</b></color>"
         }
     },
     "61701": {
@@ -5671,7 +5671,7 @@ var _Monsters = {
         ],
         "HP": 8.0,
         "HPCurve": 2,
-        "Name": "Legatus Golem"
+        "Name": "\"Statue of Marble and Brass\""
     },
     "61402": {
         "Color": "Rock",
@@ -5681,7 +5681,7 @@ var _Monsters = {
         ],
         "HP": 2.0,
         "HPCurve": 2,
-        "Name": "Praetorian Golem"
+        "Name": "Guardian of the Golden Symphony"
     },
     "61601": {
         "Color": "Fire",
