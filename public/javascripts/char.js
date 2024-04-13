@@ -2861,6 +2861,7 @@ $(function () {
         $('.content').show()
         $('container').scrollTop($('h3').height())
         window.location.hash = ''
+        $('h3 .lang').html(`<a class='translate_' href='?lang=CH${window.location.hash}'><b>中文</b></a> | <a class='translate_' href='?lang=EN${window.location.hash}'><b>English</b></a> | <a class='translate_' href='?lang=JP${window.location.hash}'><b>日本語</b></a> | <a class='translate_' href='?lang=KR${window.location.hash}'><b>한국인</b></a>`)
     }
 
     window.onhashchange = function() {
