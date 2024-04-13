@@ -1218,6 +1218,7 @@ $(function () {
         })
         $('.content_2').show()
         window.location.hash = '_' + this_avatar._id
+        $('h3 .lang').html(`<a class='translate_' href='?lang=CH${window.location.hash}'><b>中文</b></a> | <a class='translate_' href='?lang=EN${window.location.hash}'><b>English</b></a> | <a class='translate_' href='?lang=JP${window.location.hash}'><b>日本語</b></a> | <a class='translate_' href='?lang=KR${window.location.hash}'><b>한국인</b></a>`)
         renderAvatar(cur_avatar_page)
         if (!loaded.includes(this_avatar._id)) {
             let script_computer_a = document.createElement('script')
@@ -2605,6 +2606,7 @@ $(function () {
         })
         $('.content_2').show()
         window.location.hash = '_' + this_weapon._id
+        $('h3 .lang').html(`<a class='translate_' href='?lang=CH${window.location.hash}'><b>中文</b></a> | <a class='translate_' href='?lang=EN${window.location.hash}'><b>English</b></a> | <a class='translate_' href='?lang=JP${window.location.hash}'><b>日本語</b></a> | <a class='translate_' href='?lang=KR${window.location.hash}'><b>한국인</b></a>`)
         if (!loaded.includes(this_weapon._id)) {
             let script_computer_a = document.createElement('script')
             script_computer_a.src = '/data/' + lang3 + '/Weapon/' + this_weapon._id + '.js'

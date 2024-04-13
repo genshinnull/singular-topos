@@ -5,6 +5,10 @@ var computer_ = {
             "EN": "homdgcat.wiki | t.me/homdgcat",
             "RU": "homdgcat.wiki | t.me/homdgcat"
         },
+        "Back": {
+            "CH": "⇐ <b>返回</b>",
+            "EN": "⇐ <b>Back</b>"
+        },
         "TITLE": {
             "CH": "玉衡杯数据库",
             "EN": "HomDGCat Wiki",

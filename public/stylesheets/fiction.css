@@ -13,7 +13,7 @@
 }
 
 popdialog {
-    height: 100%;
+    height: 95%;
 }
 
 .ver, .floor, .floor_select {
@@ -27,9 +27,14 @@ popdialog {
 }
 
 .ver_text {
-    margin-left: 5px;
-    margin-right: 5px;
+    margin-left: 15px;
+    margin-right: 15px;
     width: 220px;
+    border: 1.5px solid black;
+    border-radius: 4px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    cursor: pointer;
 }
 
 .ver_text p {
@@ -49,10 +54,6 @@ popdialog {
 .title {
     color: #fff;
     cursor: pointer;
-}
-
-popdialog {
-    height: 100%;
 }
 
 .mon_head schedule {
@@ -346,6 +347,13 @@ input[type=number] {
     font-weight: bold;
     font-size: 37px;
     cursor: pointer;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.v_r p, .v_l p {
+    margin: 0;
 }
 
 .ver_text_name, .ver_text_time {

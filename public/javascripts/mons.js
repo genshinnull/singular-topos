@@ -4,13 +4,16 @@ $(function () {
 
     document.title = txt.Title[lang]
 
+    var avid = $('#MONSTERID').val()
+    if (!avid) avid = $('#MONSTER').val()
+
     if (lang == 'EN') {$('body').css('font-family', "'Segoe UI', sans-serif")}
     else {$('body').css('font-family', "'Microsoft YaHei', sans-serif")}
 
     $('h3 .title').html(txt.Title[lang] + "<color style='font-size: 28px;'><br><b>" + VER_SR + "</b></color>")
     $('h3 .title').attr('href', (lang == 'CH') ? '/?game=SR' : '/en?game=SR')
     $('h3 .subtitle').html(txt.Subtitle[lang]);
-    $('h3 .lang').html(txt.Home_Lang)
+    $('h3 .lang').html(txt.Home_Lang.replaceAll("'>", `${window.location.hash}'>`))
     $('h3 .lang').hide()
     $('h3 .links').render([
         {
@@ -22,6 +25,8 @@ $(function () {
             class: '_translate_'
         }
     ]);
+    if (!avid && window.location.hash) avid = window.location.hash.replace('#_', '')
+    if (window.location.hash) window.location.hash = ''
 
     $('body').on('click', '._menu_', function () {
         popLinks(lang)
@@ -48,6 +53,9 @@ $(function () {
     document.head.append(script_computer)
     script_computer.onload = begin
 
+    var ojb = document.getElementsByTagName("container")
+    ojb[0].addEventListener("scroll", update)
+
     function begin() {
 
         let script_2 = document.createElement('script')
@@ -65,62 +73,61 @@ $(function () {
             }
         }
 
-        if ($('#MONSTER').val()) {
-            tryPop($('#MONSTER').val())
-        }
-        if ($('#MONSTERID').val()) {
-            tryPop($('#MONSTERID').val())
-        }
-
         $('container').render({
-            template: {
-                div: [
-                    {
-                        p: '+',
-                        style: {
-                            color: '#ff0000',
-                            'font-size': '40px',
-                            'margin-top': '10px',
-                            'margin-bottom': '-10px',
-                            'line-height': '38px',
-                            'text-align': 'center',
-                            'cursor': 'pointer'
-                        },
-                        class: 'toggle'
-                    },
-                    {
-                        section: {
-                            schedule: `[[Name]]`,
-                            data: _kingdoms,
-                            a: {
-                                class: function (d) {
-                                    return ((d.data._id == 9999) ? 'active' : '') + ((d.data._id == 9999 || _focus.includes(d.data._id)) ? '' : ' shh')
-                                }
+            template: [
+                {
+                    div: [
+                        {
+                            p: '+',
+                            style: {
+                                color: '#ff0000',
+                                'font-size': '40px',
+                                'margin-top': '10px',
+                                'margin-bottom': '-10px',
+                                'line-height': '38px',
+                                'text-align': 'center',
+                                'cursor': 'pointer'
                             },
-                            event: {
-                                click: function (d) {
-                                    if ($(d.sender).hasClass('active')) {
-                                        return;
+                            class: 'toggle'
+                        },
+                        {
+                            section: {
+                                schedule: `[[Name]]`,
+                                data: _kingdoms,
+                                a: {
+                                    class: function (d) {
+                                        return ((d.data._id == 9999) ? 'active' : '') + ((d.data._id == 9999 || _focus.includes(d.data._id)) ? '' : ' shh')
                                     }
-                                    $(d.sender).addClass('active').siblings('schedule').removeClass('active');
-                                    monsterRender(d.org_data._id);
+                                },
+                                event: {
+                                    click: function (d) {
+                                        if ($(d.sender).hasClass('active')) {
+                                            return;
+                                        }
+                                        $(d.sender).addClass('active').siblings('schedule').removeClass('active');
+                                        monsterRender(d.org_data._id);
+                                    }
                                 }
                             }
+                        },
+                        {
+                            hr: '',
+                            style: {
+                                'margin-bottom': '0px'
+                            }
+                        },
+                        {
+                            div: [],
+                            class: 'monster_card_area'
                         }
-                    },
-                    {
-                        hr: '',
-                        style: {
-                            'margin-bottom': '0px'
-                        }
-                    },
-                    {
-                        div: [],
-                        class: 'monster_card_area'
-                    }
-                ],
-                class: 'content'
-            }
+                    ],
+                    class: 'content'
+                },
+                {
+                    divv: '',
+                    class: 'area_2'
+                }
+            ]
         })
 
         if (!show_sch) {
@@ -128,6 +135,8 @@ $(function () {
         }
 
         monsterRender(9999)
+
+        if (avid) tryPop(avid)
 
         $('body').addClass('bg')
     }
@@ -256,94 +265,90 @@ $(function () {
     function popMons(ind) {
         var me = _monster[ind]
         if (!me) me = _monster_2[ind]
-        poplayer({
-            header: me.Name + txt.Affix[lang],
-            width: '100%',
-            template: [
-                {
-                    div: {
-                        section: function (k) {
-                            var shown = 0
-                            txt.Mon_Head.forEach(function (t, i) {
-                                if (i == 1) {
-                                    if (me.Csxylic && lang == "CH") shown += 1
-                                } else if (i == 3) {
-                                    if (me.Status && me.Status.length) shown += 1
-                                } else {
-                                    shown += 1
+        poplayer_([
+            {
+                div: {
+                    section: function (k) {
+                        var shown = 0
+                        txt.Mon_Head.forEach(function (t, i) {
+                            if (i == 1) {
+                                if (me.Csxylic && lang == "CH") shown += 1
+                            } else if (i == 3) {
+                                if (me.Status && me.Status.length) shown += 1
+                            } else {
+                                shown += 1
+                            }
+                        })
+                        if (shown < 3 && window.innerWidth > 500) shown = 3
+                        txt.Mon_Head.forEach(function (t, i) {
+                            $(k.container).render({
+                                schedule: t[lang],
+                                class: 'mon_head_option' + (i ? '' : ' active'),
+                                a: {
+                                    'data-id': i + 1,
+                                    'data-tu': t.EN
+                                },
+                                event: {
+                                    click: function (d) {
+                                        if ($(d.sender).hasClass('active')) {
+                                            return;
+                                        }
+                                        $(d.sender).addClass('active').siblings('schedule').removeClass('active');
+                                        poptyp = parseInt($(d.sender).attr('data-id'))
+                                        if (poptyp != 2) {
+                                            $('.mon_csx').hide()
+                                        }
+                                        if (poptyp == 1) {
+                                            renderBasic(me)
+                                        } else if (poptyp == 2) {
+                                            $('.mon_body').empty()
+                                            $('.mon_csx').show()
+                                        } else if (poptyp == 3) {
+                                            renderDMG()
+                                        } else {
+                                            renderStatus(me.Status)
+                                        }
+                                    }
+                                },
+                                when: function () {
+                                    if (i == 1) {
+                                        if (me.Csxylic && lang == "CH") return true
+                                        return false
+                                    }
+                                    if (i == 3) {
+                                        if (me.Status && me.Status.length) return true
+                                        return false
+                                    }
+                                    return true
+                                },
+                                style: {
+                                    width: 'calc((100% - ' + (shown * 40) + 'px) / ' + shown + ')'
                                 }
                             })
-                            if (shown < 3 && window.innerWidth > 500) shown = 3
-                            txt.Mon_Head.forEach(function (t, i) {
-                                $(k.container).render({
-                                    schedule: t[lang],
-                                    class: 'mon_head_option' + (i ? '' : ' active'),
-                                    a: {
-                                        'data-id': i + 1,
-                                        'data-tu': t.EN
-                                    },
-                                    event: {
-                                        click: function (d) {
-                                            if ($(d.sender).hasClass('active')) {
-                                                return;
-                                            }
-                                            $(d.sender).addClass('active').siblings('schedule').removeClass('active');
-                                            poptyp = parseInt($(d.sender).attr('data-id'))
-                                            if (poptyp != 2) {
-                                                $('.mon_csx').hide()
-                                            }
-                                            if (poptyp == 1) {
-                                                renderBasic(me)
-                                            } else if (poptyp == 2) {
-                                                $('.mon_body').empty()
-                                                $('.mon_csx').show()
-                                            } else if (poptyp == 3) {
-                                                renderDMG()
-                                            } else {
-                                                renderStatus(me.Status)
-                                            }
-                                        }
-                                    },
-                                    when: function () {
-                                        if (i == 1) {
-                                            if (me.Csxylic && lang == "CH") return true
-                                            return false
-                                        }
-                                        if (i == 3) {
-                                            if (me.Status && me.Status.length) return true
-                                            return false
-                                        }
-                                        return true
-                                    },
-                                    style: {
-                                        width: 'calc((100% - ' + (shown * 40) + 'px) / ' + shown + ')'
-                                    }
-                                })
-                            })
-                        }
-                    },
-                    class: 'mon_head'
-                },
-                {
-                    div: '',
-                    class: 'mon_body'
-                },
-                {
-                    div: {
-                        img: imgpre + (me.Csxylic ? ('SREnemyChart/' + me.Csxylic + '.png') : ('images/Misc/a.png')),
-                        style: {
-                            'max-width': '100%',
-                            'max-height': '600px',
-                        }
-                    },
-                    class: 'mon_csx',
-                    style: {
-                        display: 'none',
-                        'margin-top': '-20px'
+                        })
                     }
+                },
+                class: 'mon_head'
+            },
+            {
+                div: '',
+                class: 'mon_body'
+            },
+            {
+                div: {
+                    img: imgpre + (me.Csxylic ? ('SREnemyChart/' + me.Csxylic + '.png') : ('images/Misc/a.png')),
+                    style: {
+                        'max-width': '100%',
+                        'max-height': '600px',
+                    }
+                },
+                class: 'mon_csx',
+                style: {
+                    display: 'none',
+                    'margin-top': '-20px'
                 }
-            ]
-        })
+            }
+        ], me._id)
         renderBasic(me)
     }
 
@@ -1161,6 +1166,77 @@ $(function () {
 
     function prnd(x) {
         return "<color style='color:#f29e38;'>" + rnd(x) + "%</color>"
+    }
+
+    function poplayer_(T, h) {
+        $('.area_2').empty().render([
+            {
+                section: {
+                    p: txt.Back[lang],
+                    style: {
+                        margin: '0'
+                    }
+                },
+                event: {
+                    click: returnMain
+                },
+                class: 'mon_head',
+                a: {
+                    id: 'back_1',
+                },
+            },
+            {
+                section: [
+                    {
+                        p: txt.Back[lang],
+                        style: {
+                            margin: '0'
+                        }
+                    },
+                    {
+                        closeicon: '✕'
+                    }
+                ],
+                event: {
+                    click: returnMain
+                },
+                class: 'mon_head',
+                a: {
+                    id: 'back_2',
+                },
+            },
+        ])
+        $('.area_2').render(T)
+        $('.area_2').show()
+        $('.content').hide()
+        $('.scroller').scrollTop($('h3').height())
+        window.location.hash = '_' + h
+        $('h3 .lang').html(txt.Home_Lang.replaceAll("'>", `${window.location.hash}'>`))
+    }
+
+    function update() {
+        var ele = document.getElementById('back_1')
+        if (!ele) return
+        var vo = ele.getBoundingClientRect()
+        var top = vo.top
+        if (top < 0) {
+            $('#back_2').show()
+        } else {
+            $('#back_2').hide()
+        }
+    }
+
+    function returnMain() {
+        $('.area_2').empty().hide()
+        $('.content').show()
+        $('container').scrollTop($('h3').height())
+        window.location.hash = ''
+    }
+
+    window.onhashchange = function() {
+        if (!window.location.hash.includes("_")) {
+            returnMain()
+        }
     }
 
 })

@@ -16,6 +16,55 @@ popdialog {
     height: 100%;
 }
 
+.area_2 {
+    padding: 15px 0px;
+    width: 100%;
+    background-color: rgba(255, 255, 255, 1);
+    min-height: 600px;
+    display: block;
+}
+divv div {
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+.a_section {
+    margin-top: 8px !important;
+    margin-bottom: 8px !important;
+}
+#back_2 {
+    margin: 0;
+    cursor: pointer;
+    background-color: white;
+    position: absolute;
+    width: calc(100%);
+    top: 0;
+    left: 0;
+    padding: 6px 0;
+    z-index: 114514;
+    display: none;
+    color: red;
+}
+#back_2 closeicon {
+    position: absolute;
+    right: 10px;
+    font-size: 24px;
+}
+#back_1 {
+    margin-top: -6px;
+    padding-top: 6px;
+    margin-bottom: 10px;
+    cursor: pointer;
+    background-color: white;
+    color: red;
+}
+
+#back_2:hover {
+    color: black;
+}
+#back_1:hover {
+    color: black;
+}
+
 .content schedule {
     width: calc((100% - 80px) / 2);
     font-size: 14px;
@@ -384,6 +433,9 @@ input[type=number] {
 }
 
 @media screen and (min-width: 500px) and (max-width: 800px) {
+    #back_2 {
+        width: calc(100% - 10px);
+    }
     .phase {
         font-size: 13px;
     }
@@ -440,6 +492,9 @@ input[type=number] {
 }
 
 @media screen and (min-width: 800px) {
+    #back_2 {
+        width: calc(100% - 10px);
+    }
     .phase {
         font-size: 14px;
     }

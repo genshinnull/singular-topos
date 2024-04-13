@@ -79,10 +79,12 @@ $(function () {
                                         class: 'ver_text_time'
                                     }
                                 ],
-                                class: 'ver_text'
+                                class: 'ver_text hover-shadow'
                             },
                             {
-                                div: '▷',
+                                div: {
+                                    p: '▷'
+                                },
                                 class: 'v_r'
                             }
                         ],
@@ -215,7 +217,7 @@ $(function () {
                                         class: 'ver_text_time'
                                     }
                                 ],
-                                class: 'ver_text'
+                                class: 'ver_text hover-shadow'
                             },
                             {
                                 div: '▷',
@@ -238,6 +240,75 @@ $(function () {
         $('body').addClass('bg')
 
     }
+
+    $('body').on('click', '.ver_text', function () {
+        var pop = poplayer({
+            header: '',
+            width: '95%',
+            template: [
+                {
+                    div: function (k) {
+                        _chaosschedule.forEach(function (t, i) {
+                            if (t.Time != ' - ') return
+                            $(k.container).render({
+                                p: '<b>' + t.Name + '</b><br>' + t.Time,
+                                class: 'ver_text hover-shadow',
+                                style: {
+                                    width: '250px',
+                                    'padding-left': '10px',
+                                    'padding-right': '10px',
+                                    'text-align': 'center',
+                                    'line-height': '1.7'
+                                },
+                                event: {
+                                    click: function () {
+                                        pop.close()
+                                        cur_index = i
+                                        writeVer()
+                                    }
+                                }
+                            })
+                        })
+                    },
+                    style: {
+                        display: 'flex',
+                        'flex-wrap': 'wrap',
+                        'justify-content': 'space-evenly'
+                    }
+                },
+                {
+                    div: function (k) {
+                        _chaosschedule.forEach(function (t, i) {
+                            if (t.Time == ' - ') return
+                            $(k.container).render({
+                                p: '<b>' + t.Name + '</b><br>' + t.Time,
+                                class: 'ver_text hover-shadow',
+                                style: {
+                                    width: '250px',
+                                    'padding-left': '10px',
+                                    'padding-right': '10px',
+                                    'text-align': 'center',
+                                    'line-height': '1.7'
+                                },
+                                event: {
+                                    click: function () {
+                                        pop.close()
+                                        cur_index = i
+                                        writeVer()
+                                    }
+                                }
+                            })
+                        })
+                    },
+                    style: {
+                        display: 'flex',
+                        'flex-wrap': 'wrap',
+                        'justify-content': 'space-evenly'
+                    }
+                }
+            ]
+        })
+    })
 
     function writeVer() {
         if (mod(cur_index, max_index) < 4) {
