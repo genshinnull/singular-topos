@@ -14480,7 +14480,7 @@ var _Monsters = {
         "_id": 60513,
         "KingdomID": 10,
         "ClassID": 11006,
-        "Name": "Cinius",
+        "Name": "Local Legend: Cinius",
         "Title": [
             "Local Legend: Primordial Bathysmal Vishap"
         ],

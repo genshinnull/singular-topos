@@ -26722,116 +26722,8 @@ var _SpiralAbyssFloorConfig_2 = {
             }
         ]
     },
-    "1041": {
-        "Disorder": "",
-        "ShowVers": [
-            7
-        ],
-        "Chambers": [
-            {
-                "Name": "11-1",
-                "Level": 88,
-                "GoalType": 0,
-                "GoalParam": 1,
-                "Buff": {
-                    "Buff1": [
-                        1,
-                        2,
-                        4,
-                        5,
-                        20,
-                        21,
-                        23,
-                        24
-                    ],
-                    "Buff2": [
-                        15,
-                        25,
-                        26,
-                        28,
-                        29,
-                        30,
-                        35
-                    ],
-                    "Buff3": [
-                        7,
-                        22,
-                        31
-                    ]
-                },
-                "Upper": [],
-                "Lower": []
-            },
-            {
-                "Name": "11-2",
-                "Level": 90,
-                "GoalType": 0,
-                "GoalParam": 1,
-                "Buff": {
-                    "Buff1": [
-                        1,
-                        2,
-                        4,
-                        5,
-                        20,
-                        21,
-                        23,
-                        24
-                    ],
-                    "Buff2": [
-                        15,
-                        25,
-                        26,
-                        28,
-                        29,
-                        30,
-                        35
-                    ],
-                    "Buff3": [
-                        7,
-                        22,
-                        34
-                    ]
-                },
-                "Upper": [],
-                "Lower": []
-            },
-            {
-                "Name": "11-3",
-                "Level": 92,
-                "GoalType": 0,
-                "GoalParam": 3,
-                "Buff": {
-                    "Buff1": [
-                        1,
-                        2,
-                        4,
-                        5,
-                        20,
-                        21,
-                        23,
-                        24
-                    ],
-                    "Buff2": [
-                        15,
-                        25,
-                        26,
-                        28,
-                        29,
-                        30,
-                        35
-                    ],
-                    "Buff3": [
-                        19
-                    ]
-                },
-                "Upper": [],
-                "Lower": []
-            }
-        ]
-    },
     "1042": {
-        "Disorder": "",
+        "Disorder": "仅在此层，地脉的涌流平缓通顺。",
         "ShowVers": [
             7
         ],
@@ -26867,8 +26759,70 @@ var _SpiralAbyssFloorConfig_2 = {
                         34
                     ]
                 },
-                "Upper": [],
-                "Lower": []
+                "DPS": {
+                    "7": 4065865
+                },
+                "Upper": [
+                    {
+                        "WaveDesc": 1,
+                        "Monsters": [
+                            {
+                                "ID": 54104,
+                                "Num": 1
+                            },
+                            {
+                                "ID": 54103,
+                                "Num": 1
+                            },
+                            {
+                                "ID": 54102,
+                                "Num": 1
+                            }
+                        ]
+                    },
+                    {
+                        "WaveDesc": 2,
+                        "Monsters": [
+                            {
+                                "ID": 40301,
+                                "Num": 4
+                            }
+                        ]
+                    },
+                    {
+                        "WaveDesc": 3,
+                        "Monsters": [
+                            {
+                                "ID": 60513,
+                                "Num": 1,
+                                "Note": {
+                                    "Text": "地方传奇"
+                                }
+                            },
+                            {
+                                "ID": 20202,
+                                "Num": 1
+                            }
+                        ]
+                    }
+                ],
+                "Lower": [
+                    {
+                        "WaveDesc": 40701,
+                        "Monsters": [
+                            {
+                                "ID": 40701,
+                                "Note": {
+                                    "Text": "芒<br>深渊特化"
+                                },
+                                "Num": 1,
+                                "Affix": [
+                                    40701
+                                ]
+                            }
+                        ]
+                    }
+                ]
             },
             {
                 "Name": "12-2",
@@ -26901,8 +26855,88 @@ var _SpiralAbyssFloorConfig_2 = {
                         34
                     ]
                 },
-                "Upper": [],
-                "Lower": []
+                "DPS": {
+                    "7": 3985848
+                },
+                "Upper": [
+                    {
+                        "WaveDesc": 61102,
+                        "Monsters": [
+                            {
+                                "ID": 4661101,
+                                "Note": {
+                                    "Text": "亚稳态"
+                                },
+                                "Num": 1,
+                                "HPOverride": 7.2
+                            }
+                        ]
+                    }
+                ],
+                "Lower": [
+                    {
+                        "WaveDesc": 1,
+                        "Monsters": [
+                            {
+                                "ID": 61402,
+                                "Num": 4
+                            }
+                        ]
+                    },
+                    {
+                        "WaveDesc": 2,
+                        "Monsters": [
+                            {
+                                "ID": 10204,
+                                "Num": 1,
+                                "Affix": [
+                                    6101
+                                ],
+                                "Note": {
+                                    "Text": "冰牢",
+                                    "Color": "Ice"
+                                }
+                            },
+                            {
+                                "ID": 10204,
+                                "Num": 1,
+                                "Affix": [
+                                    1029
+                                ],
+                                "Note": {
+                                    "Text": "凝结之冰",
+                                    "Color": "Ice"
+                                }
+                            }
+                        ]
+                    },
+                    {
+                        "WaveDesc": 3,
+                        "Monsters": [
+                            {
+                                "ID": 54101,
+                                "Num": 1,
+                                "Affix": [
+                                    6103
+                                ],
+                                "Note": {
+                                    "Text": "翻涌岩潮",
+                                    "Color": "Rock"
+                                }
+                            },
+                            {
+                                "ID": 21101,
+                                "Num": 2,
+                                "Affix": [
+                                    4190
+                                ],
+                                "Note": {
+                                    "Text": "深渊特化"
+                                }
+                            }
+                        ]
+                    }
+                ]
             },
             {
                 "Name": "12-3",
@@ -26933,8 +26967,70 @@ var _SpiralAbyssFloorConfig_2 = {
                         19
                     ]
                 },
-                "Upper": [],
-                "Lower": []
+                "DPS": {
+                    "7": 4941945
+                },
+                "Upper": [
+                    {
+                        "WaveDesc": 1,
+                        "Monsters": [
+                            {
+                                "ID": 60402,
+                                "Num": 1,
+                                "Note": {
+                                    "Text": "火",
+                                    "Color": "Fire"
+                                }
+                            },
+                            {
+                                "ID": 60403,
+                                "Num": 1,
+                                "Note": {
+                                    "Text": "冰",
+                                    "Color": "Ice"
+                                }
+                            }
+                        ]
+                    },
+                    {
+                        "WaveDesc": 2,
+                        "Monsters": [
+                            {
+                                "ID": 60410,
+                                "Num": 1,
+                                "Note": {
+                                    "Text": "地方传奇",
+                                    "Color": "Fire"
+                                }
+                            },
+                            {
+                                "ID": 60411,
+                                "Num": 1,
+                                "Note": {
+                                    "Text": "地方传奇",
+                                    "Color": "Ice"
+                                }
+                            }
+                        ]
+                    }
+                ],
+                "Lower": [
+                    {
+                        "WaveDesc": 61401,
+                        "Monsters": [
+                            {
+                                "ID": 61401,
+                                "Num": 1,
+                                "Affix": [
+                                    61401
+                                ],
+                                "Note": {
+                                    "Text": "深渊特化"
+                                }
+                            }
+                        ]
+                    }
+                ]
             }
         ]
     }

@@ -14480,7 +14480,7 @@ var _Monsters = {
         "_id": 60513,
         "KingdomID": 10,
         "ClassID": 11006,
-        "Name": "西尼阿斯",
+        "Name": "地方传奇 · 西尼阿斯",
         "Title": [
             "地方传奇 · 深海龙蜥 · 原种"
         ],

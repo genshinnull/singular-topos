@@ -652,7 +652,7 @@ var _SpiralAbyssSchedule = [
         "Floors": [
             57,
             58,
-            1041,
+            1015,
             1042
         ]
     },
@@ -2413,12 +2413,12 @@ var _SpiralAbyssBlessingConfig = {
         "Desc": ""
     },
     "1025": {
-        "Name": "",
-        "Desc": ""
+        "Name": "Cinder Moon",
+        "Desc": "When the active character deals Pyro DMG, a Cinder Aura will be created around the character, lasting for 15s. Enemies within the Cinder Aura will have 35% decreased Pyro RES, and will be inflicted with Burning status, continuously taking Pyro DMG. One Cinder Aura can be created every 15s."
     },
     "1026": {
-        "Name": "",
-        "Desc": ""
+        "Name": "Hoarthunder Moon",
+        "Desc": "When any team member triggers an Elemental Reaction, Abyssal Hoarthunder will be triggered at the target's position, dealing Electro DMG to nearby enemies and applying an Electro status that increases DMG taken by 30%. This can be triggered every 5s. When the Electro from Abyssal Hoarthunder is depleted by Elemental Reactions, an instance of Abyssal Hoarthunder will be triggered automatically."
     }
 }
 
@@ -2737,9 +2737,19 @@ var _SpiralAbyssWaveDescConfig = {
             "Text": "<color style='color:#808080;'><b>> The Beloved King of Fungi</b></color>"
         }
     },
+    "61102": {
+        "Show": {
+            "Text": "<color style='color:#808080;'><b>> Hates Pyro Regisvine Fruits</b></color>"
+        }
+    },
     "61301": {
         "Show": {
             "Text": "<color style='color:#808080;'><b>> The Last Prince of the Sands</b></color>"
+        }
+    },
+    "61401": {
+        "Show": {
+            "Text": "<color style='color:#808080;'><b>> \"Statue of Marble and Brass\"</b></color>"
         }
     },
     "61701": {
@@ -5411,7 +5421,7 @@ var _Monsters = {
         ],
         "HP": 5.4,
         "HPCurve": 2,
-        "Name": "Cinius"
+        "Name": "Local Legend: Cinius"
     },
     "60601": {
         "Color": "Elec",
@@ -5810,6 +5820,16 @@ var _Monsters = {
         "HP": 42,
         "HPCurve": 1,
         "Name": "Keqing - Looming Monolith"
+    },
+    "4661101": {
+        "Color": "Grass",
+        "_id": 4661101,
+        "Icon": [
+            "jpt"
+        ],
+        "HP": 43.2,
+        "HPCurve": 2,
+        "Name": "Metastable Jadeplume Terrorshroom"
     }
 }
 
