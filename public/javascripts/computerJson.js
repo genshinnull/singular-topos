@@ -25,7 +25,7 @@ var computer_ = {
             "RU": " | <color style='color:#0066FF;'>homdgcat.wiki</color> | <color style='color:#0066FF;'>t.me/homdgcat</color>"
         },
         "Subtitle": {
-            "CH": "<p><b>homdgcat.wiki | <span style='white-space:pre;'><a href='http://t.me/homdgcat' target='_blank'>t.me/homdgcat</a></span></b></p>",
+            "CH": "<p><b>homdgcat.wiki | <span style='white-space:pre;'><a href='http://t.me/homdgcat' target='_blank'>妮可少女 HomDGCat</a></span></b></p>",
             "EN": "<p><b>homdgcat.wiki | <span style='white-space:pre;'><a href='http://t.me/homdgcat' target='_blank'>t.me/homdgcat</a></span></b></p>",
             "RU": "<p><b>homdgcat.wiki | <span style='white-space:pre;'><a href='http://t.me/homdgcat' target='_blank'>t.me/homdgcat</a></span></b></p>"
         },
@@ -39,7 +39,7 @@ var computer_ = {
             "EN": "<p style='margin-top:13px;color:#df903b;cursor:pointer;'><b>[ Pages ]</b></p>",
             "RU": "<p style='margin-top:13px;color:#df903b;cursor:pointer;'><b>[ На главную ]</b></p>"
         },
-        "Translate_": "<a class='translate_' href='?lang=CH'><b>中文</b></a> | <a class='translate_' href='?lang=EN'><b>English</b></a> | <a class='translate_' href='?lang=JP'><b>日本語</b></a> | <a class='translate_' href='?lang=KR'><b>한국인</b></a> | <a class='translate_' href='?lang=RU'><b>Русский</b></a> | <a class='translate_' href='?lang=FR'><b>Français</b></a> | <a class='translate_' href='?lang=DE'><b>Deutsch</b></a> | <a class='translate_' href='?lang=ES'><b>Español</b></a> | <a class='translate_' href='?lang=PT'><b>Português</b></a>",
+        "Translate_": "<a class='translate_' href='?lang=CH'><b>中文</b></a> | <a class='translate_' href='?lang=EN'><b>English</b></a> | <a class='translate_' href='?lang=JP'><b>日本語</b></a> | <a class='translate_' href='?lang=KR'><b>한국인</b></a> | <a class='translate_' href='?lang=RU'><b>Русский</b></a>",
         "Abyss_Reminder": {
             "CH": "<color style='color:#0066FF;'>玉衡杯数据库 abyss.wiki</color>",
             "EN": "<color style='color:#0066FF;'>homdgcat.wiki | t.me/homdgcat</color>",
@@ -6635,10 +6635,9 @@ document.cookie.split(";").forEach(function (c) {
         cookie_lang = c.substring(c.indexOf('lang=') + 5, c.indexOf('lang=') + 7)
     }
 });
-var AVAILABLE_LANG = ["CH", "EN", "RU", "JP", "KR", "DE", "FR", "SP", "PT"]
+var AVAILABLE_LANG = ["CH", "EN", "RU", "JP", "KR"]
 var is_ru = 0
 var param_lang = $('#LANG').val().toUpperCase()
-if (param_lang == "ES") param_lang = "SP"
 var store_lang = param_lang
 if (!AVAILABLE_LANG.includes(store_lang)) {
     store_lang = "EN"
