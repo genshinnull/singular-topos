@@ -2649,7 +2649,9 @@ $(function () {
             },
             {
                 div: {
-                    p: `[[.]]`.replaceAll("<color style='color:#f29e38;'>", "<color style='color:#f29e38;'><b>").replaceAll("</color>", "</b></color>"),
+                    p: function (j) {
+                        return j.data.replaceAll("<color style='color:#f29e38;'>", "<color style='color:#f29e38;'><b>").replaceAll("</color>", "</b></color>")
+                    },
                     data: _weaponskill[this_weapon.Skill][this_weapon_cur_ver].Desc
                 },
                 class: 'a_section_content weapon_skill'
