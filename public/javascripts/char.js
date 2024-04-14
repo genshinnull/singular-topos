@@ -602,10 +602,10 @@ $(function () {
         var o_d = "-"
         var n_d = "-"
         for (i in o_s.Desc) {
-            o_d += '<br>' + o_s.Desc[i]
+            o_d += '<br>' + o_s.Desc[i].replaceAll("<color style='color:#f29e38;'>", "<b>").replaceAll("</color>", "</b>")
         }
         for (i in n_s.Desc) {
-            n_d += '<br>' + n_s.Desc[i]
+            n_d += '<br>' + n_s.Desc[i].replaceAll("<color style='color:#f29e38;'>", "<b>").replaceAll("</color>", "</b>")
         }
         o_d = o_d.replace("-<br>", "")
         n_d = n_d.replace("-<br>", "")
@@ -2649,7 +2649,7 @@ $(function () {
             },
             {
                 div: {
-                    p: `[[.]]`.replaceAll("<color style='color:#f29e38;'> <b>", "<color style='color:#f29e38;'>").replaceAll("<color style='color:#f29e38;'><b>", "<color style='color:#f29e38;'>").replaceAll("</b> </color>", "</color>").replaceAll("</b></color>", "</color>"),
+                    p: `[[.]]`.replaceAll("<color style='color:#f29e38;'>", "<color style='color:#f29e38;'><b>").replaceAll("</color>", "</b></color>"),
                     data: _weaponskill[this_weapon.Skill][this_weapon_cur_ver].Desc
                 },
                 class: 'a_section_content weapon_skill'
