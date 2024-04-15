@@ -1923,19 +1923,19 @@ var _sq = {
         ]
     },
     "7110343": {
-        "Desc": "Talk to Little Mao",
+        "Desc": "",
         "Talk": []
     },
     "7110312": {
-        "Desc": "Investigate the stone shrine",
+        "Desc": "",
         "Talk": []
     },
     "7110314": {
-        "Desc": "Investigate the stone shrine",
+        "Desc": "",
         "Talk": []
     },
     "7110316": {
-        "Desc": "Investigate the stone shrine",
+        "Desc": "",
         "Talk": []
     },
     "7110324": {
@@ -1943,27 +1943,27 @@ var _sq = {
         "Talk": []
     },
     "7110327": {
-        "Desc": "Collect the scattered adeptal energy",
+        "Desc": "",
         "Talk": []
     },
     "7110329": {
-        "Desc": "Collect the scattered adeptal energy",
+        "Desc": "",
         "Talk": []
     },
     "7110331": {
-        "Desc": "Collect the scattered adeptal energy",
+        "Desc": "",
         "Talk": []
     },
     "7110333": {
-        "Desc": "Collect the scattered adeptal energy",
+        "Desc": "",
         "Talk": []
     },
     "7110346": {
-        "Desc": "Board the bamboo raft and go to the Jademouth",
+        "Desc": "",
         "Talk": []
     },
     "7110317": {
-        "Desc": "Investigate the stone shrine",
+        "Desc": "",
         "Talk": []
     },
     "7110001": {
@@ -3266,7 +3266,7 @@ var _sq = {
         ]
     },
     "7110082": {
-        "Desc": "Performance section",
+        "Desc": "",
         "Talk": [
             []
         ]

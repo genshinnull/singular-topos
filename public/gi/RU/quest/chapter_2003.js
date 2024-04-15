@@ -308,12 +308,12 @@ var _sq = {
         ]
     },
     "48102": {
-        "Desc": "Read Amber's Gliding Guide (Hidden)",
+        "Desc": "",
         "Step": "",
         "Talk": []
     },
     "48103": {
-        "Desc": "Leave Area (Hidden)",
+        "Desc": "",
         "Talk": []
     },
     "48104": {
@@ -657,7 +657,7 @@ var _sq = {
         "Talk": []
     },
     "48412": {
-        "Desc": "The correct dialogue choice after completing the first analysis (Visible)",
+        "Desc": "",
         "Talk": []
     },
     "48413": {
@@ -669,27 +669,27 @@ var _sq = {
         "Talk": []
     },
     "48424": {
-        "Desc": "The wrong dialogue choice after completing the first analysis (Hidden)",
+        "Desc": "",
         "Talk": []
     },
     "48425": {
-        "Desc": "Rollback savepoint",
+        "Desc": "",
         "Talk": []
     },
     "48426": {
-        "Desc": "Talk to Villager A",
+        "Desc": "",
         "Talk": []
     },
     "48427": {
-        "Desc": "Talk to Villager B",
+        "Desc": "",
         "Talk": []
     },
     "48428": {
-        "Desc": "Talk to Villager C",
+        "Desc": "",
         "Talk": []
     },
     "48429": {
-        "Desc": "Completed talking to NPCs in Springvale (Hidden)",
+        "Desc": "",
         "Talk": []
     },
     "48430": {

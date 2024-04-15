@@ -21648,838 +21648,6 @@ var _chaos_2 = [
         ]
     },
     {
-        "_id": 900,
-        "Name": "天艟求仙放浪記",
-        "Floors": [
-            {
-                "Floor": 21,
-                "ElemUpper": [
-                    "Phys",
-                    "Elec"
-                ],
-                "ElemLower": [
-                    "Fire",
-                    "Wind",
-                    "Imaginary"
-                ],
-                "TurnNum": 20,
-                "PerfectTurnNum": 8,
-                "Targets": [
-                    "勝利時、残りラウンドが 6 以上",
-                    "勝利時、残りラウンドが 12 以上",
-                    "戦闘不能になったキャラが 0 人を超えない"
-                ],
-                "HPSingle": 16634,
-                "HPMulti": 4854,
-                "Upper": [
-                    {
-                        "Level": 50,
-                        "EliteGroup": {
-                            "ID": 93,
-                            "HP": 2.3
-                        },
-                        "Monsters": [
-                            [
-                                {
-                                    "ID": 8001010,
-                                    "HP": 2841,
-                                    "SPD": 83,
-                                    "Stance": 1
-                                },
-                                {
-                                    "ID": 8001050,
-                                    "HP": 2841,
-                                    "SPD": 83,
-                                    "Stance": 1
-                                },
-                                {
-                                    "ID": 8001010,
-                                    "HP": 2841,
-                                    "SPD": 83,
-                                    "Stance": 1
-                                },
-                                {
-                                    "ID": 8001050,
-                                    "HP": 2841,
-                                    "SPD": 83,
-                                    "Stance": 1
-                                },
-                                {
-                                    "ID": 8001050,
-                                    "HP": 2841,
-                                    "SPD": 83,
-                                    "Stance": 1
-                                }
-                            ],
-                            [
-                                {
-                                    "ID": 2012010,
-                                    "HP": 7104,
-                                    "SPD": 100,
-                                    "Stance": 2
-                                },
-                                {
-                                    "ID": 2012010,
-                                    "HP": 7104,
-                                    "SPD": 100,
-                                    "Stance": 2
-                                },
-                                {
-                                    "ID": 2012010,
-                                    "HP": 7104,
-                                    "SPD": 100,
-                                    "Stance": 2
-                                },
-                                {
-                                    "ID": 2012010,
-                                    "HP": 7104,
-                                    "SPD": 100,
-                                    "Stance": 2
-                                }
-                            ],
-                            [
-                                {
-                                    "ID": 8002010,
-                                    "HP": 8998,
-                                    "SPD": 120,
-                                    "Stance": 2
-                                },
-                                {
-                                    "ID": 8002010,
-                                    "HP": 8998,
-                                    "SPD": 120,
-                                    "Stance": 2
-                                },
-                                {
-                                    "ID": 8002010,
-                                    "HP": 8998,
-                                    "SPD": 120,
-                                    "Stance": 2
-                                }
-                            ]
-                        ]
-                    }
-                ],
-                "Lower": [
-                    {
-                        "Level": 50,
-                        "EliteGroup": {
-                            "ID": 93,
-                            "HP": 2.3
-                        },
-                        "Monsters": [
-                            [
-                                {
-                                    "ID": 8001020,
-                                    "HP": 2841,
-                                    "SPD": 83,
-                                    "Stance": 1
-                                },
-                                {
-                                    "ID": 8001020,
-                                    "HP": 2841,
-                                    "SPD": 83,
-                                    "Stance": 1
-                                },
-                                {
-                                    "ID": 8001040,
-                                    "HP": 2841,
-                                    "SPD": 83,
-                                    "Stance": 1
-                                },
-                                {
-                                    "ID": 8001020,
-                                    "HP": 2841,
-                                    "SPD": 83,
-                                    "Stance": 1
-                                },
-                                {
-                                    "ID": 8001040,
-                                    "HP": 2841,
-                                    "SPD": 83,
-                                    "Stance": 1
-                                }
-                            ],
-                            [
-                                {
-                                    "ID": 2022050,
-                                    "HP": 9472,
-                                    "SPD": 100,
-                                    "Stance": 3
-                                },
-                                {
-                                    "ID": 2022050,
-                                    "HP": 9472,
-                                    "SPD": 100,
-                                    "Stance": 3
-                                }
-                            ],
-                            [
-                                {
-                                    "ID": 2002010,
-                                    "HP": 7577,
-                                    "SPD": 120,
-                                    "Stance": 2
-                                },
-                                {
-                                    "ID": 2002010,
-                                    "HP": 7577,
-                                    "SPD": 120,
-                                    "Stance": 2
-                                },
-                                {
-                                    "ID": 2002010,
-                                    "HP": 7577,
-                                    "SPD": 120,
-                                    "Stance": 2
-                                },
-                                {
-                                    "ID": 2002010,
-                                    "HP": 7577,
-                                    "SPD": 120,
-                                    "Stance": 2
-                                }
-                            ]
-                        ]
-                    }
-                ],
-                "Buff": {
-                    "Name": "記憶の乱流",
-                    "Desc": "敵が受けるダメージは、<color style='color:#f29e38;'>敵全体で分担する</color>。味方が<color style='color:#f29e38;'>全体攻撃または拡散攻撃</color>を行った時、与ダメージ+<color style='color:#f29e38;'> 50.0% </color>。"
-                }
-            },
-            {
-                "Floor": 22,
-                "ElemUpper": [
-                    "Elec",
-                    "Wind",
-                    "Quantum"
-                ],
-                "ElemLower": [
-                    "Elec",
-                    "Wind",
-                    "Imaginary"
-                ],
-                "TurnNum": 20,
-                "PerfectTurnNum": 8,
-                "Targets": [
-                    "勝利時、残りラウンドが 6 以上",
-                    "勝利時、残りラウンドが 12 以上",
-                    "戦闘不能になったキャラが 0 人を超えない"
-                ],
-                "HPSingle": 43395,
-                "HPMulti": 26478,
-                "Upper": [
-                    {
-                        "Level": 60,
-                        "EliteGroup": {
-                            "ID": 85,
-                            "HP": 1.5
-                        },
-                        "Monsters": [
-                            [
-                                {
-                                    "ID": 2012010,
-                                    "HP": 11033,
-                                    "SPD": 100,
-                                    "Stance": 2
-                                },
-                                {
-                                    "ID": 2022060,
-                                    "HP": 16181,
-                                    "SPD": 83,
-                                    "Stance": 3
-                                },
-                                {
-                                    "ID": 2012010,
-                                    "HP": 11033,
-                                    "SPD": 100,
-                                    "Stance": 2
-                                },
-                                {
-                                    "ID": 2022060,
-                                    "HP": 16181,
-                                    "SPD": 83,
-                                    "Stance": 3
-                                }
-                            ],
-                            [
-                                {
-                                    "ID": 2013010,
-                                    "HP": 73550,
-                                    "SPD": 100,
-                                    "Stance": 10
-                                },
-                                {
-                                    "ID": 2013010,
-                                    "HP": 73550,
-                                    "SPD": 100,
-                                    "Stance": 10
-                                }
-                            ]
-                        ]
-                    }
-                ],
-                "Lower": [
-                    {
-                        "Level": 60,
-                        "EliteGroup": {
-                            "ID": 85,
-                            "HP": 1.5
-                        },
-                        "Monsters": [
-                            [
-                                {
-                                    "ID": 2002010,
-                                    "HP": 11768,
-                                    "SPD": 120,
-                                    "Stance": 2
-                                },
-                                {
-                                    "ID": 2002010,
-                                    "HP": 11768,
-                                    "SPD": 120,
-                                    "Stance": 2
-                                },
-                                {
-                                    "ID": 2002010,
-                                    "HP": 11768,
-                                    "SPD": 120,
-                                    "Stance": 2
-                                }
-                            ],
-                            [
-                                {
-                                    "ID": 2004020,
-                                    "HP": 110325,
-                                    "SPD": 120,
-                                    "Stance": 16
-                                }
-                            ]
-                        ]
-                    }
-                ],
-                "Buff": {
-                    "Name": "記憶の乱流",
-                    "Desc": "敵全体の<color style='color:#f29e38;'>持続被ダメージ</color>+<color style='color:#f29e38;'> 50.0% </color>。<br>各ラウンド開始時、高確率で敵全体に<color style='color:#f29e38;'>裂創</color>、<color style='color:#f29e38;'>感電</color>、<color style='color:#f29e38;'>燃焼</color>、<color style='color:#f29e38;'>風化</color>状態を付与する、<color style='color:#f29e38;'> 2.0 </color>ターン継続。"
-                }
-            },
-            {
-                "Floor": 23,
-                "ElemUpper": [
-                    "Phys",
-                    "Elec",
-                    "Quantum"
-                ],
-                "ElemLower": [
-                    "Wind"
-                ],
-                "TurnNum": 20,
-                "PerfectTurnNum": 8,
-                "Targets": [
-                    "勝利時、残りラウンドが 6 以上",
-                    "勝利時、残りラウンドが 12 以上",
-                    "戦闘不能になったキャラが 0 人を超えない"
-                ],
-                "HPSingle": 53776,
-                "HPMulti": 34783,
-                "Upper": [
-                    {
-                        "Level": 70,
-                        "Monsters": [
-                            [
-                                {
-                                    "ID": 202202003,
-                                    "HP": 12367,
-                                    "SPD": 130,
-                                    "Stance": 3
-                                },
-                                {
-                                    "ID": 202202003,
-                                    "HP": 12367,
-                                    "SPD": 130,
-                                    "Stance": 3
-                                },
-                                {
-                                    "ID": 202202003,
-                                    "HP": 12367,
-                                    "SPD": 130,
-                                    "Stance": 3
-                                }
-                            ],
-                            [
-                                {
-                                    "ID": 201301002,
-                                    "HP": 150175,
-                                    "SPD": 110,
-                                    "Stance": 10
-                                }
-                            ]
-                        ]
-                    }
-                ],
-                "Lower": [
-                    {
-                        "Level": 70,
-                        "Monsters": [
-                            [
-                                {
-                                    "ID": 8012030,
-                                    "HP": 18551,
-                                    "SPD": 110,
-                                    "Stance": 3
-                                },
-                                {
-                                    "ID": 8012020,
-                                    "HP": 15901,
-                                    "SPD": 132,
-                                    "Stance": 2
-                                },
-                                {
-                                    "ID": 8012030,
-                                    "HP": 18551,
-                                    "SPD": 110,
-                                    "Stance": 3
-                                },
-                                {
-                                    "ID": 8012010,
-                                    "HP": 13251,
-                                    "SPD": 110,
-                                    "Stance": 2
-                                }
-                            ],
-                            [
-                                {
-                                    "ID": 8013010,
-                                    "HP": 97172,
-                                    "SPD": 110,
-                                    "Stance": 10
-                                },
-                                {
-                                    "ID": 202302001,
-                                    "HP": 79504,
-                                    "SPD": 158,
-                                    "Stance": 8
-                                }
-                            ]
-                        ]
-                    }
-                ],
-                "Buff": {
-                    "Name": "記憶の乱流",
-                    "Desc": "味方が<color style='color:#f29e38;'>通常攻撃</color>を行った後、自身及び隣接する味方の与ダメージ+<color style='color:#f29e38;'> 50.0% </color>、被ダメージ-<color style='color:#f29e38;'> 50.0% </color>、<color style='color:#f29e38;'> 1.0 </color>ターン継続。"
-                }
-            },
-            {
-                "Floor": 24,
-                "ElemUpper": [
-                    "Quantum"
-                ],
-                "ElemLower": [
-                    "Fire",
-                    "Ice",
-                    "Quantum"
-                ],
-                "TurnNum": 20,
-                "PerfectTurnNum": 8,
-                "Targets": [
-                    "勝利時、残りラウンドが 6 以上",
-                    "勝利時、残りラウンドが 12 以上",
-                    "戦闘不能になったキャラが 0 人を超えない"
-                ],
-                "HPSingle": 136910,
-                "HPMulti": 75174,
-                "Upper": [
-                    {
-                        "Level": 80,
-                        "EliteGroup": {
-                            "ID": 83,
-                            "HP": 1.3
-                        },
-                        "Monsters": [
-                            [
-                                {
-                                    "ID": 800101006,
-                                    "HP": 29526,
-                                    "SPD": 137,
-                                    "Stance": 1
-                                },
-                                {
-                                    "ID": 800105001,
-                                    "HP": 29526,
-                                    "SPD": 137,
-                                    "Stance": 1
-                                },
-                                {
-                                    "ID": 800105001,
-                                    "HP": 29526,
-                                    "SPD": 137,
-                                    "Stance": 1
-                                },
-                                {
-                                    "ID": 800101006,
-                                    "HP": 29526,
-                                    "SPD": 137,
-                                    "Stance": 1
-                                },
-                                {
-                                    "ID": 800105001,
-                                    "HP": 29526,
-                                    "SPD": 137,
-                                    "Stance": 1
-                                }
-                            ],
-                            [
-                                {
-                                    "ID": 800104001,
-                                    "HP": 29526,
-                                    "SPD": 137,
-                                    "Stance": 1
-                                },
-                                {
-                                    "ID": 800102008,
-                                    "HP": 29526,
-                                    "SPD": 137,
-                                    "Stance": 1
-                                },
-                                {
-                                    "ID": 800102008,
-                                    "HP": 29526,
-                                    "SPD": 137,
-                                    "Stance": 1
-                                },
-                                {
-                                    "ID": 800104001,
-                                    "HP": 29526,
-                                    "SPD": 137,
-                                    "Stance": 1
-                                },
-                                {
-                                    "ID": 800104001,
-                                    "HP": 29526,
-                                    "SPD": 137,
-                                    "Stance": 1
-                                }
-                            ],
-                            [
-                                {
-                                    "ID": 8003010,
-                                    "HP": 178945,
-                                    "SPD": 120,
-                                    "Stance": 10
-                                },
-                                {
-                                    "ID": 8003020,
-                                    "HP": 178945,
-                                    "SPD": 144,
-                                    "Stance": 10
-                                }
-                            ]
-                        ]
-                    }
-                ],
-                "Lower": [
-                    {
-                        "Level": 80,
-                        "EliteGroup": {
-                            "ID": 81,
-                            "HP": 1.1
-                        },
-                        "Monsters": [
-                            [
-                                {
-                                    "ID": 2022070,
-                                    "HP": 24226,
-                                    "SPD": 120,
-                                    "Stance": 3
-                                },
-                                {
-                                    "ID": 2022090,
-                                    "HP": 30283,
-                                    "SPD": 120,
-                                    "Stance": 3
-                                },
-                                {
-                                    "ID": 2022090,
-                                    "HP": 30283,
-                                    "SPD": 120,
-                                    "Stance": 3
-                                },
-                                {
-                                    "ID": 2022070,
-                                    "HP": 24226,
-                                    "SPD": 120,
-                                    "Stance": 3
-                                }
-                            ],
-                            [
-                                {
-                                    "ID": 2024010,
-                                    "HP": 166557,
-                                    "HPCount": 2,
-                                    "SPD": 138,
-                                    "Stance": 14
-                                }
-                            ]
-                        ]
-                    }
-                ],
-                "Buff": {
-                    "Name": "記憶の乱流",
-                    "Desc": "味方が<color style='color:#f29e38;'>必殺技</color>または<color style='color:#f29e38;'>追加攻撃</color>を行った後、攻撃を受けた敵に<color style='color:#f29e38;'>固定ダメージ</color>を与える。"
-                }
-            },
-            {
-                "Floor": 25,
-                "ElemUpper": [
-                    "Ice",
-                    "Wind",
-                    "Imaginary"
-                ],
-                "ElemLower": [
-                    "Fire",
-                    "Ice",
-                    "Wind"
-                ],
-                "TurnNum": 20,
-                "PerfectTurnNum": 8,
-                "Targets": [
-                    "勝利時、残りラウンドが 6 以上",
-                    "勝利時、残りラウンドが 12 以上",
-                    "戦闘不能になったキャラが 0 人を超えない"
-                ],
-                "HPSingle": 79664,
-                "HPMulti": 59529,
-                "Upper": [
-                    {
-                        "Level": 85,
-                        "Monsters": [
-                            [
-                                {
-                                    "ID": 2022010,
-                                    "HP": 21010,
-                                    "SPD": 100,
-                                    "Stance": 2
-                                },
-                                {
-                                    "ID": 2022010,
-                                    "HP": 21010,
-                                    "SPD": 100,
-                                    "Stance": 2
-                                },
-                                {
-                                    "ID": 2022010,
-                                    "HP": 21010,
-                                    "SPD": 100,
-                                    "Stance": 2
-                                }
-                            ],
-                            [
-                                {
-                                    "ID": 202301008,
-                                    "HP": 210102,
-                                    "SPD": 144,
-                                    "Stance": 12
-                                }
-                            ]
-                        ]
-                    }
-                ],
-                "Lower": [
-                    {
-                        "Level": 85,
-                        "Monsters": [
-                            [
-                                {
-                                    "ID": 2022050,
-                                    "HP": 35017,
-                                    "SPD": 120,
-                                    "Stance": 3
-                                },
-                                {
-                                    "ID": 2022040,
-                                    "HP": 28014,
-                                    "SPD": 142,
-                                    "Stance": 3
-                                },
-                                {
-                                    "ID": 2022050,
-                                    "HP": 35017,
-                                    "SPD": 120,
-                                    "Stance": 3
-                                }
-                            ],
-                            [
-                                {
-                                    "ID": 2022040,
-                                    "HP": 28014,
-                                    "SPD": 142,
-                                    "Stance": 3
-                                },
-                                {
-                                    "ID": 2023020,
-                                    "HP": 210102,
-                                    "SPD": 173,
-                                    "Stance": 12
-                                },
-                                {
-                                    "ID": 2022040,
-                                    "HP": 28014,
-                                    "SPD": 142,
-                                    "Stance": 3
-                                }
-                            ]
-                        ]
-                    }
-                ],
-                "Buff": {
-                    "Name": "記憶の乱流",
-                    "Desc": "各ラウンド開始時、<color style='color:#f29e38;'>魔陰の身・兵卒</color>または<color style='color:#f29e38;'>豊穣の霊獣・婁金</color>を2体召喚する。<br>敵が倒された後、敵全体に<color style='color:#f29e38;'>固定ダメージ</color>を与える。"
-                }
-            },
-            {
-                "Floor": 26,
-                "ElemUpper": [
-                    "Phys",
-                    "Ice",
-                    "Elec"
-                ],
-                "ElemLower": [
-                    "Phys",
-                    "Wind",
-                    "Imaginary"
-                ],
-                "TurnNum": 20,
-                "PerfectTurnNum": 8,
-                "Targets": [
-                    "勝利時、残りラウンドが 6 以上",
-                    "勝利時、残りラウンドが 12 以上",
-                    "戦闘不能になったキャラが 0 人を超えない"
-                ],
-                "HPSingle": 388370,
-                "HPMulti": 191710,
-                "Upper": [
-                    {
-                        "Level": 90,
-                        "EliteGroup": {
-                            "ID": 82,
-                            "HP": 1.2
-                        },
-                        "Monsters": [
-                            [
-                                {
-                                    "ID": 2012010,
-                                    "HP": 39596,
-                                    "SPD": 132,
-                                    "Stance": 2
-                                },
-                                {
-                                    "ID": 2022010,
-                                    "HP": 31677,
-                                    "SPD": 110,
-                                    "Stance": 2
-                                },
-                                {
-                                    "ID": 2012010,
-                                    "HP": 39596,
-                                    "SPD": 132,
-                                    "Stance": 2
-                                },
-                                {
-                                    "ID": 2022010,
-                                    "HP": 31677,
-                                    "SPD": 110,
-                                    "Stance": 2
-                                }
-                            ],
-                            [
-                                {
-                                    "ID": 201201003,
-                                    "HP": 47515,
-                                    "SPD": 132,
-                                    "Stance": 2
-                                },
-                                {
-                                    "ID": 202303001,
-                                    "HP": 791918,
-                                    "SPD": 158,
-                                    "Stance": 14
-                                },
-                                {
-                                    "ID": 201201003,
-                                    "HP": 47515,
-                                    "SPD": 132,
-                                    "Stance": 2
-                                }
-                            ]
-                        ]
-                    }
-                ],
-                "Lower": [
-                    {
-                        "Level": 90,
-                        "EliteGroup": {
-                            "ID": 82,
-                            "HP": 1.2
-                        },
-                        "Monsters": [
-                            [
-                                {
-                                    "ID": 2002010,
-                                    "HP": 42236,
-                                    "SPD": 158,
-                                    "Stance": 2
-                                },
-                                {
-                                    "ID": 2012010,
-                                    "HP": 39596,
-                                    "SPD": 132,
-                                    "Stance": 2
-                                },
-                                {
-                                    "ID": 2002010,
-                                    "HP": 42236,
-                                    "SPD": 158,
-                                    "Stance": 2
-                                },
-                                {
-                                    "ID": 2012010,
-                                    "HP": 39596,
-                                    "SPD": 132,
-                                    "Stance": 2
-                                }
-                            ],
-                            [
-                                {
-                                    "ID": 201102001,
-                                    "HP": 659932,
-                                    "SPD": 147,
-                                    "Stance": 2
-                                },
-                                {
-                                    "ID": 200401003,
-                                    "HP": 593939,
-                                    "SPD": 157,
-                                    "Stance": 15
-                                },
-                                {
-                                    "ID": 201101001,
-                                    "HP": 659932,
-                                    "SPD": 147,
-                                    "Stance": 2
-                                }
-                            ]
-                        ]
-                    }
-                ],
-                "Buff": {
-                    "Name": "記憶の乱流",
-                    "Desc": "味方が、任意の味方に対して<color style='color:#f29e38;'>戦闘スキル</color>を発動した後、戦闘スキルのターゲットとなった味方の<color style='color:#f29e38;'>デバフ</color>を1つ解除する。味方の<color style='color:#f29e38;'>デバフ</color>を1つ解除するたびに、味方全体の与ダメージ+<color style='color:#f29e38;'> 20.0% </color>、この効果は最大で<color style='color:#f29e38;'> 10.0 </color>層累積できる。<br>最終ウエーブで<color style='color:#f29e38;'>精鋭およびそれ以上の敵</color>を倒すことで直接勝利できる。"
-                }
-            }
-        ]
-    },
-    {
         "_id": 100,
         "Name": "永屹の城の秘密",
         "Floors": [
@@ -23883,6 +23051,838 @@ var _chaos_2 = [
                 "Buff": {
                     "Name": "記憶の乱流",
                     "Desc": "各ラウンド開始時、敵全体の被ダメージ+<color style='color:#f29e38;'> 35.0% </color>、各敵の次の行動開始まで継続。"
+                }
+            }
+        ]
+    },
+    {
+        "_id": 900,
+        "Name": "天艟求仙放浪記",
+        "Floors": [
+            {
+                "Floor": 21,
+                "ElemUpper": [
+                    "Phys",
+                    "Elec"
+                ],
+                "ElemLower": [
+                    "Fire",
+                    "Wind",
+                    "Imaginary"
+                ],
+                "TurnNum": 20,
+                "PerfectTurnNum": 8,
+                "Targets": [
+                    "勝利時、残りラウンドが 6 以上",
+                    "勝利時、残りラウンドが 12 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
+                ],
+                "HPSingle": 16634,
+                "HPMulti": 4854,
+                "Upper": [
+                    {
+                        "Level": 50,
+                        "EliteGroup": {
+                            "ID": 93,
+                            "HP": 2.3
+                        },
+                        "Monsters": [
+                            [
+                                {
+                                    "ID": 8001010,
+                                    "HP": 2841,
+                                    "SPD": 83,
+                                    "Stance": 1
+                                },
+                                {
+                                    "ID": 8001050,
+                                    "HP": 2841,
+                                    "SPD": 83,
+                                    "Stance": 1
+                                },
+                                {
+                                    "ID": 8001010,
+                                    "HP": 2841,
+                                    "SPD": 83,
+                                    "Stance": 1
+                                },
+                                {
+                                    "ID": 8001050,
+                                    "HP": 2841,
+                                    "SPD": 83,
+                                    "Stance": 1
+                                },
+                                {
+                                    "ID": 8001050,
+                                    "HP": 2841,
+                                    "SPD": 83,
+                                    "Stance": 1
+                                }
+                            ],
+                            [
+                                {
+                                    "ID": 2012010,
+                                    "HP": 7104,
+                                    "SPD": 100,
+                                    "Stance": 2
+                                },
+                                {
+                                    "ID": 2012010,
+                                    "HP": 7104,
+                                    "SPD": 100,
+                                    "Stance": 2
+                                },
+                                {
+                                    "ID": 2012010,
+                                    "HP": 7104,
+                                    "SPD": 100,
+                                    "Stance": 2
+                                },
+                                {
+                                    "ID": 2012010,
+                                    "HP": 7104,
+                                    "SPD": 100,
+                                    "Stance": 2
+                                }
+                            ],
+                            [
+                                {
+                                    "ID": 8002010,
+                                    "HP": 8998,
+                                    "SPD": 120,
+                                    "Stance": 2
+                                },
+                                {
+                                    "ID": 8002010,
+                                    "HP": 8998,
+                                    "SPD": 120,
+                                    "Stance": 2
+                                },
+                                {
+                                    "ID": 8002010,
+                                    "HP": 8998,
+                                    "SPD": 120,
+                                    "Stance": 2
+                                }
+                            ]
+                        ]
+                    }
+                ],
+                "Lower": [
+                    {
+                        "Level": 50,
+                        "EliteGroup": {
+                            "ID": 93,
+                            "HP": 2.3
+                        },
+                        "Monsters": [
+                            [
+                                {
+                                    "ID": 8001020,
+                                    "HP": 2841,
+                                    "SPD": 83,
+                                    "Stance": 1
+                                },
+                                {
+                                    "ID": 8001020,
+                                    "HP": 2841,
+                                    "SPD": 83,
+                                    "Stance": 1
+                                },
+                                {
+                                    "ID": 8001040,
+                                    "HP": 2841,
+                                    "SPD": 83,
+                                    "Stance": 1
+                                },
+                                {
+                                    "ID": 8001020,
+                                    "HP": 2841,
+                                    "SPD": 83,
+                                    "Stance": 1
+                                },
+                                {
+                                    "ID": 8001040,
+                                    "HP": 2841,
+                                    "SPD": 83,
+                                    "Stance": 1
+                                }
+                            ],
+                            [
+                                {
+                                    "ID": 2022050,
+                                    "HP": 9472,
+                                    "SPD": 100,
+                                    "Stance": 3
+                                },
+                                {
+                                    "ID": 2022050,
+                                    "HP": 9472,
+                                    "SPD": 100,
+                                    "Stance": 3
+                                }
+                            ],
+                            [
+                                {
+                                    "ID": 2002010,
+                                    "HP": 7577,
+                                    "SPD": 120,
+                                    "Stance": 2
+                                },
+                                {
+                                    "ID": 2002010,
+                                    "HP": 7577,
+                                    "SPD": 120,
+                                    "Stance": 2
+                                },
+                                {
+                                    "ID": 2002010,
+                                    "HP": 7577,
+                                    "SPD": 120,
+                                    "Stance": 2
+                                },
+                                {
+                                    "ID": 2002010,
+                                    "HP": 7577,
+                                    "SPD": 120,
+                                    "Stance": 2
+                                }
+                            ]
+                        ]
+                    }
+                ],
+                "Buff": {
+                    "Name": "記憶の乱流",
+                    "Desc": "敵が受けるダメージは、<color style='color:#f29e38;'>敵全体で分担する</color>。味方が<color style='color:#f29e38;'>全体攻撃または拡散攻撃</color>を行った時、与ダメージ+<color style='color:#f29e38;'> 50.0% </color>。"
+                }
+            },
+            {
+                "Floor": 22,
+                "ElemUpper": [
+                    "Elec",
+                    "Wind",
+                    "Quantum"
+                ],
+                "ElemLower": [
+                    "Elec",
+                    "Wind",
+                    "Imaginary"
+                ],
+                "TurnNum": 20,
+                "PerfectTurnNum": 8,
+                "Targets": [
+                    "勝利時、残りラウンドが 6 以上",
+                    "勝利時、残りラウンドが 12 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
+                ],
+                "HPSingle": 43395,
+                "HPMulti": 26478,
+                "Upper": [
+                    {
+                        "Level": 60,
+                        "EliteGroup": {
+                            "ID": 85,
+                            "HP": 1.5
+                        },
+                        "Monsters": [
+                            [
+                                {
+                                    "ID": 2012010,
+                                    "HP": 11033,
+                                    "SPD": 100,
+                                    "Stance": 2
+                                },
+                                {
+                                    "ID": 2022060,
+                                    "HP": 16181,
+                                    "SPD": 83,
+                                    "Stance": 3
+                                },
+                                {
+                                    "ID": 2012010,
+                                    "HP": 11033,
+                                    "SPD": 100,
+                                    "Stance": 2
+                                },
+                                {
+                                    "ID": 2022060,
+                                    "HP": 16181,
+                                    "SPD": 83,
+                                    "Stance": 3
+                                }
+                            ],
+                            [
+                                {
+                                    "ID": 2013010,
+                                    "HP": 73550,
+                                    "SPD": 100,
+                                    "Stance": 10
+                                },
+                                {
+                                    "ID": 2013010,
+                                    "HP": 73550,
+                                    "SPD": 100,
+                                    "Stance": 10
+                                }
+                            ]
+                        ]
+                    }
+                ],
+                "Lower": [
+                    {
+                        "Level": 60,
+                        "EliteGroup": {
+                            "ID": 85,
+                            "HP": 1.5
+                        },
+                        "Monsters": [
+                            [
+                                {
+                                    "ID": 2002010,
+                                    "HP": 11768,
+                                    "SPD": 120,
+                                    "Stance": 2
+                                },
+                                {
+                                    "ID": 2002010,
+                                    "HP": 11768,
+                                    "SPD": 120,
+                                    "Stance": 2
+                                },
+                                {
+                                    "ID": 2002010,
+                                    "HP": 11768,
+                                    "SPD": 120,
+                                    "Stance": 2
+                                }
+                            ],
+                            [
+                                {
+                                    "ID": 2004020,
+                                    "HP": 110325,
+                                    "SPD": 120,
+                                    "Stance": 16
+                                }
+                            ]
+                        ]
+                    }
+                ],
+                "Buff": {
+                    "Name": "記憶の乱流",
+                    "Desc": "敵全体の<color style='color:#f29e38;'>持続被ダメージ</color>+<color style='color:#f29e38;'> 50.0% </color>。<br>各ラウンド開始時、高確率で敵全体に<color style='color:#f29e38;'>裂創</color>、<color style='color:#f29e38;'>感電</color>、<color style='color:#f29e38;'>燃焼</color>、<color style='color:#f29e38;'>風化</color>状態を付与する、<color style='color:#f29e38;'> 2.0 </color>ターン継続。"
+                }
+            },
+            {
+                "Floor": 23,
+                "ElemUpper": [
+                    "Phys",
+                    "Elec",
+                    "Quantum"
+                ],
+                "ElemLower": [
+                    "Wind"
+                ],
+                "TurnNum": 20,
+                "PerfectTurnNum": 8,
+                "Targets": [
+                    "勝利時、残りラウンドが 6 以上",
+                    "勝利時、残りラウンドが 12 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
+                ],
+                "HPSingle": 53776,
+                "HPMulti": 34783,
+                "Upper": [
+                    {
+                        "Level": 70,
+                        "Monsters": [
+                            [
+                                {
+                                    "ID": 202202003,
+                                    "HP": 12367,
+                                    "SPD": 130,
+                                    "Stance": 3
+                                },
+                                {
+                                    "ID": 202202003,
+                                    "HP": 12367,
+                                    "SPD": 130,
+                                    "Stance": 3
+                                },
+                                {
+                                    "ID": 202202003,
+                                    "HP": 12367,
+                                    "SPD": 130,
+                                    "Stance": 3
+                                }
+                            ],
+                            [
+                                {
+                                    "ID": 201301002,
+                                    "HP": 150175,
+                                    "SPD": 110,
+                                    "Stance": 10
+                                }
+                            ]
+                        ]
+                    }
+                ],
+                "Lower": [
+                    {
+                        "Level": 70,
+                        "Monsters": [
+                            [
+                                {
+                                    "ID": 8012030,
+                                    "HP": 18551,
+                                    "SPD": 110,
+                                    "Stance": 3
+                                },
+                                {
+                                    "ID": 8012020,
+                                    "HP": 15901,
+                                    "SPD": 132,
+                                    "Stance": 2
+                                },
+                                {
+                                    "ID": 8012030,
+                                    "HP": 18551,
+                                    "SPD": 110,
+                                    "Stance": 3
+                                },
+                                {
+                                    "ID": 8012010,
+                                    "HP": 13251,
+                                    "SPD": 110,
+                                    "Stance": 2
+                                }
+                            ],
+                            [
+                                {
+                                    "ID": 8013010,
+                                    "HP": 97172,
+                                    "SPD": 110,
+                                    "Stance": 10
+                                },
+                                {
+                                    "ID": 202302001,
+                                    "HP": 79504,
+                                    "SPD": 158,
+                                    "Stance": 8
+                                }
+                            ]
+                        ]
+                    }
+                ],
+                "Buff": {
+                    "Name": "記憶の乱流",
+                    "Desc": "味方が<color style='color:#f29e38;'>通常攻撃</color>を行った後、自身及び隣接する味方の与ダメージ+<color style='color:#f29e38;'> 50.0% </color>、被ダメージ-<color style='color:#f29e38;'> 50.0% </color>、<color style='color:#f29e38;'> 1.0 </color>ターン継続。"
+                }
+            },
+            {
+                "Floor": 24,
+                "ElemUpper": [
+                    "Quantum"
+                ],
+                "ElemLower": [
+                    "Fire",
+                    "Ice",
+                    "Quantum"
+                ],
+                "TurnNum": 20,
+                "PerfectTurnNum": 8,
+                "Targets": [
+                    "勝利時、残りラウンドが 6 以上",
+                    "勝利時、残りラウンドが 12 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
+                ],
+                "HPSingle": 136910,
+                "HPMulti": 75174,
+                "Upper": [
+                    {
+                        "Level": 80,
+                        "EliteGroup": {
+                            "ID": 83,
+                            "HP": 1.3
+                        },
+                        "Monsters": [
+                            [
+                                {
+                                    "ID": 800101006,
+                                    "HP": 29526,
+                                    "SPD": 137,
+                                    "Stance": 1
+                                },
+                                {
+                                    "ID": 800105001,
+                                    "HP": 29526,
+                                    "SPD": 137,
+                                    "Stance": 1
+                                },
+                                {
+                                    "ID": 800105001,
+                                    "HP": 29526,
+                                    "SPD": 137,
+                                    "Stance": 1
+                                },
+                                {
+                                    "ID": 800101006,
+                                    "HP": 29526,
+                                    "SPD": 137,
+                                    "Stance": 1
+                                },
+                                {
+                                    "ID": 800105001,
+                                    "HP": 29526,
+                                    "SPD": 137,
+                                    "Stance": 1
+                                }
+                            ],
+                            [
+                                {
+                                    "ID": 800104001,
+                                    "HP": 29526,
+                                    "SPD": 137,
+                                    "Stance": 1
+                                },
+                                {
+                                    "ID": 800102008,
+                                    "HP": 29526,
+                                    "SPD": 137,
+                                    "Stance": 1
+                                },
+                                {
+                                    "ID": 800102008,
+                                    "HP": 29526,
+                                    "SPD": 137,
+                                    "Stance": 1
+                                },
+                                {
+                                    "ID": 800104001,
+                                    "HP": 29526,
+                                    "SPD": 137,
+                                    "Stance": 1
+                                },
+                                {
+                                    "ID": 800104001,
+                                    "HP": 29526,
+                                    "SPD": 137,
+                                    "Stance": 1
+                                }
+                            ],
+                            [
+                                {
+                                    "ID": 8003010,
+                                    "HP": 178945,
+                                    "SPD": 120,
+                                    "Stance": 10
+                                },
+                                {
+                                    "ID": 8003020,
+                                    "HP": 178945,
+                                    "SPD": 144,
+                                    "Stance": 10
+                                }
+                            ]
+                        ]
+                    }
+                ],
+                "Lower": [
+                    {
+                        "Level": 80,
+                        "EliteGroup": {
+                            "ID": 81,
+                            "HP": 1.1
+                        },
+                        "Monsters": [
+                            [
+                                {
+                                    "ID": 2022070,
+                                    "HP": 24226,
+                                    "SPD": 120,
+                                    "Stance": 3
+                                },
+                                {
+                                    "ID": 2022090,
+                                    "HP": 30283,
+                                    "SPD": 120,
+                                    "Stance": 3
+                                },
+                                {
+                                    "ID": 2022090,
+                                    "HP": 30283,
+                                    "SPD": 120,
+                                    "Stance": 3
+                                },
+                                {
+                                    "ID": 2022070,
+                                    "HP": 24226,
+                                    "SPD": 120,
+                                    "Stance": 3
+                                }
+                            ],
+                            [
+                                {
+                                    "ID": 2024010,
+                                    "HP": 166557,
+                                    "HPCount": 2,
+                                    "SPD": 138,
+                                    "Stance": 14
+                                }
+                            ]
+                        ]
+                    }
+                ],
+                "Buff": {
+                    "Name": "記憶の乱流",
+                    "Desc": "味方が<color style='color:#f29e38;'>必殺技</color>または<color style='color:#f29e38;'>追加攻撃</color>を行った後、攻撃を受けた敵に<color style='color:#f29e38;'>固定ダメージ</color>を与える。"
+                }
+            },
+            {
+                "Floor": 25,
+                "ElemUpper": [
+                    "Ice",
+                    "Wind",
+                    "Imaginary"
+                ],
+                "ElemLower": [
+                    "Fire",
+                    "Ice",
+                    "Wind"
+                ],
+                "TurnNum": 20,
+                "PerfectTurnNum": 8,
+                "Targets": [
+                    "勝利時、残りラウンドが 6 以上",
+                    "勝利時、残りラウンドが 12 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
+                ],
+                "HPSingle": 79664,
+                "HPMulti": 59529,
+                "Upper": [
+                    {
+                        "Level": 85,
+                        "Monsters": [
+                            [
+                                {
+                                    "ID": 2022010,
+                                    "HP": 21010,
+                                    "SPD": 100,
+                                    "Stance": 2
+                                },
+                                {
+                                    "ID": 2022010,
+                                    "HP": 21010,
+                                    "SPD": 100,
+                                    "Stance": 2
+                                },
+                                {
+                                    "ID": 2022010,
+                                    "HP": 21010,
+                                    "SPD": 100,
+                                    "Stance": 2
+                                }
+                            ],
+                            [
+                                {
+                                    "ID": 202301008,
+                                    "HP": 210102,
+                                    "SPD": 144,
+                                    "Stance": 12
+                                }
+                            ]
+                        ]
+                    }
+                ],
+                "Lower": [
+                    {
+                        "Level": 85,
+                        "Monsters": [
+                            [
+                                {
+                                    "ID": 2022050,
+                                    "HP": 35017,
+                                    "SPD": 120,
+                                    "Stance": 3
+                                },
+                                {
+                                    "ID": 2022040,
+                                    "HP": 28014,
+                                    "SPD": 142,
+                                    "Stance": 3
+                                },
+                                {
+                                    "ID": 2022050,
+                                    "HP": 35017,
+                                    "SPD": 120,
+                                    "Stance": 3
+                                }
+                            ],
+                            [
+                                {
+                                    "ID": 2022040,
+                                    "HP": 28014,
+                                    "SPD": 142,
+                                    "Stance": 3
+                                },
+                                {
+                                    "ID": 2023020,
+                                    "HP": 210102,
+                                    "SPD": 173,
+                                    "Stance": 12
+                                },
+                                {
+                                    "ID": 2022040,
+                                    "HP": 28014,
+                                    "SPD": 142,
+                                    "Stance": 3
+                                }
+                            ]
+                        ]
+                    }
+                ],
+                "Buff": {
+                    "Name": "記憶の乱流",
+                    "Desc": "各ラウンド開始時、<color style='color:#f29e38;'>魔陰の身・兵卒</color>または<color style='color:#f29e38;'>豊穣の霊獣・婁金</color>を2体召喚する。<br>敵が倒された後、敵全体に<color style='color:#f29e38;'>固定ダメージ</color>を与える。"
+                }
+            },
+            {
+                "Floor": 26,
+                "ElemUpper": [
+                    "Phys",
+                    "Ice",
+                    "Elec"
+                ],
+                "ElemLower": [
+                    "Phys",
+                    "Wind",
+                    "Imaginary"
+                ],
+                "TurnNum": 20,
+                "PerfectTurnNum": 8,
+                "Targets": [
+                    "勝利時、残りラウンドが 6 以上",
+                    "勝利時、残りラウンドが 12 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
+                ],
+                "HPSingle": 388370,
+                "HPMulti": 191710,
+                "Upper": [
+                    {
+                        "Level": 90,
+                        "EliteGroup": {
+                            "ID": 82,
+                            "HP": 1.2
+                        },
+                        "Monsters": [
+                            [
+                                {
+                                    "ID": 2012010,
+                                    "HP": 39596,
+                                    "SPD": 132,
+                                    "Stance": 2
+                                },
+                                {
+                                    "ID": 2022010,
+                                    "HP": 31677,
+                                    "SPD": 110,
+                                    "Stance": 2
+                                },
+                                {
+                                    "ID": 2012010,
+                                    "HP": 39596,
+                                    "SPD": 132,
+                                    "Stance": 2
+                                },
+                                {
+                                    "ID": 2022010,
+                                    "HP": 31677,
+                                    "SPD": 110,
+                                    "Stance": 2
+                                }
+                            ],
+                            [
+                                {
+                                    "ID": 201201003,
+                                    "HP": 47515,
+                                    "SPD": 132,
+                                    "Stance": 2
+                                },
+                                {
+                                    "ID": 202303001,
+                                    "HP": 791918,
+                                    "SPD": 158,
+                                    "Stance": 14
+                                },
+                                {
+                                    "ID": 201201003,
+                                    "HP": 47515,
+                                    "SPD": 132,
+                                    "Stance": 2
+                                }
+                            ]
+                        ]
+                    }
+                ],
+                "Lower": [
+                    {
+                        "Level": 90,
+                        "EliteGroup": {
+                            "ID": 82,
+                            "HP": 1.2
+                        },
+                        "Monsters": [
+                            [
+                                {
+                                    "ID": 2002010,
+                                    "HP": 42236,
+                                    "SPD": 158,
+                                    "Stance": 2
+                                },
+                                {
+                                    "ID": 2012010,
+                                    "HP": 39596,
+                                    "SPD": 132,
+                                    "Stance": 2
+                                },
+                                {
+                                    "ID": 2002010,
+                                    "HP": 42236,
+                                    "SPD": 158,
+                                    "Stance": 2
+                                },
+                                {
+                                    "ID": 2012010,
+                                    "HP": 39596,
+                                    "SPD": 132,
+                                    "Stance": 2
+                                }
+                            ],
+                            [
+                                {
+                                    "ID": 201102001,
+                                    "HP": 659932,
+                                    "SPD": 147,
+                                    "Stance": 2
+                                },
+                                {
+                                    "ID": 200401003,
+                                    "HP": 593939,
+                                    "SPD": 157,
+                                    "Stance": 15
+                                },
+                                {
+                                    "ID": 201101001,
+                                    "HP": 659932,
+                                    "SPD": 147,
+                                    "Stance": 2
+                                }
+                            ]
+                        ]
+                    }
+                ],
+                "Buff": {
+                    "Name": "記憶の乱流",
+                    "Desc": "味方が、任意の味方に対して<color style='color:#f29e38;'>戦闘スキル</color>を発動した後、戦闘スキルのターゲットとなった味方の<color style='color:#f29e38;'>デバフ</color>を1つ解除する。味方の<color style='color:#f29e38;'>デバフ</color>を1つ解除するたびに、味方全体の与ダメージ+<color style='color:#f29e38;'> 20.0% </color>、この効果は最大で<color style='color:#f29e38;'> 10.0 </color>層累積できる。<br>最終ウエーブで<color style='color:#f29e38;'>精鋭およびそれ以上の敵</color>を倒すことで直接勝利できる。"
                 }
             }
         ]

@@ -3013,7 +3013,7 @@ var _sq = {
         ]
     },
     "7300209": {
-        "Desc": "Collect firewood",
+        "Desc": "",
         "Talk": [
             [
                 {
@@ -3028,7 +3028,7 @@ var _sq = {
         ]
     },
     "7300210": {
-        "Desc": "Collect firewood",
+        "Desc": "",
         "Talk": [
             [
                 {
@@ -3051,7 +3051,7 @@ var _sq = {
         ]
     },
     "7300208": {
-        "Desc": "Collect firewood",
+        "Desc": "",
         "Talk": [
             [
                 {

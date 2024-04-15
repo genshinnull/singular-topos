@@ -945,11 +945,11 @@ var _sq = {
         ]
     },
     "4008923": {
-        "Desc": "Complete the first Test of Courage",
+        "Desc": "",
         "Talk": []
     },
     "4008928": {
-        "Desc": "Complete the first Test of Courage",
+        "Desc": "",
         "Talk": []
     },
     "4008914": {

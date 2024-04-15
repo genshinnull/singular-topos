@@ -3911,13 +3911,13 @@ var _sq = {
         ]
     },
     "7104510": {
-        "Desc": "Purify the large crystal",
-        "Step": "A giant crystal, tainted by some dark substance, lies behind the gate leading deeper into The Chasm's ruins. Use the instructions on the stone table to attempt to purify it...",
+        "Desc": "",
+        "Step": "",
         "Talk": []
     },
     "7104511": {
-        "Desc": "Purify the large crystal",
-        "Step": "A giant crystal, tainted by some dark substance, lies behind the gate leading deeper into The Chasm's ruins. Use the instructions on the stone table to attempt to purify it...",
+        "Desc": "",
+        "Step": "",
         "Talk": [
             [
                 {
@@ -3952,18 +3952,18 @@ var _sq = {
         ]
     },
     "7104512": {
-        "Desc": "Purify the large crystal",
-        "Step": "A giant crystal, tainted by some dark substance, lies behind the gate leading deeper into The Chasm's ruins. Use the instructions on the stone table to attempt to purify it...",
+        "Desc": "",
+        "Step": "",
         "Talk": []
     },
     "7104513": {
-        "Desc": "Purify the large crystal",
-        "Step": "A giant crystal, tainted by some dark substance, lies behind the gate leading deeper into The Chasm's ruins. Use the instructions on the stone table to attempt to purify it...",
+        "Desc": "",
+        "Step": "",
         "Talk": []
     },
     "7104514": {
-        "Desc": "Purify the large crystal",
-        "Step": "A giant crystal, tainted by some dark substance, lies behind the gate leading deeper into The Chasm's ruins. Use the instructions on the stone table to attempt to purify it...",
+        "Desc": "",
+        "Step": "",
         "Talk": [
             [
                 {

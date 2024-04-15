@@ -57,8 +57,8 @@ var _mq = {
         },
         {
             "_id": 311,
-            "Name": "First Stage Ended",
-            "Desc": "After completing the first stage, talk to Paimon for a hidden quest",
+            "Name": "",
+            "Desc": "",
             "Track": [],
             "R": [],
             "RP": [],
@@ -435,7 +435,7 @@ var _sq = {
         "Talk": []
     },
     "35205": {
-        "Desc": "Statue of The Seven (I) unlocked",
+        "Desc": "",
         "Talk": []
     },
     "35301": {
@@ -443,7 +443,7 @@ var _sq = {
         "Talk": []
     },
     "35312": {
-        "Desc": "Exit area rollback failed",
+        "Desc": "",
         "Talk": []
     },
     "35302": {
@@ -606,7 +606,7 @@ var _sq = {
         ]
     },
     "35405": {
-        "Desc": "Expose hidden trigger to start driving",
+        "Desc": "",
         "Talk": []
     },
     "35403": {
@@ -819,7 +819,7 @@ var _sq = {
         "Talk": []
     },
     "35721": {
-        "Desc": "Dvalin's Assault",
+        "Desc": "",
         "Talk": []
     },
     "35722": {
@@ -831,7 +831,7 @@ var _sq = {
         "Talk": []
     },
     "35723": {
-        "Desc": "Talk to Amber",
+        "Desc": "",
         "Talk": [
             [
                 {
@@ -1206,7 +1206,7 @@ var _sq = {
         ]
     },
     "30814": {
-        "Desc": "Talk to Lisa",
+        "Desc": "",
         "Talk": [
             [
                 {
@@ -1454,7 +1454,7 @@ var _sq = {
         ]
     },
     "30715": {
-        "Desc": "Talk to Kaeya",
+        "Desc": "",
         "Talk": [
             [
                 {
@@ -1497,7 +1497,7 @@ var _sq = {
         ]
     },
     "30713": {
-        "Desc": "Kaeya cutscene",
+        "Desc": "",
         "Talk": []
     },
     "30704": {

@@ -1073,7 +1073,7 @@ var _sq = {
         ]
     },
     "4011510": {
-        "Desc": "Unlock and raise the Crystal Light",
+        "Desc": "",
         "Talk": [
             [
                 {

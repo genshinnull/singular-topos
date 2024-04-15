@@ -5162,13 +5162,13 @@ var _chaosschedule = [
         "Time": "2023/06/12 - 2023/06/26"
     },
     {
-        "_id": 900,
-        "Name": "The Voyage of Navis Astriger",
+        "_id": 100,
+        "Name": "The Last Vestiges of Towering Citadel",
         "Time": " - "
     },
     {
-        "_id": 100,
-        "Name": "The Last Vestiges of Towering Citadel",
+        "_id": 900,
+        "Name": "The Voyage of Navis Astriger",
         "Time": " - "
     }
 ]
@@ -6214,8 +6214,8 @@ var _chaosdict = {
     "112": 18,
     "111": 19,
     "110": 20,
-    "900": 21,
-    "100": 22
+    "100": 21,
+    "900": 22
 }
 
 var _monster = {

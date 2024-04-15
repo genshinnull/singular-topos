@@ -1882,31 +1882,31 @@ var _sq = {
         ]
     },
     "7303640": {
-        "Desc": "Try to lift the seal",
+        "Desc": "",
         "Talk": []
     },
     "7303641": {
-        "Desc": "Try to lift the seal",
+        "Desc": "",
         "Talk": []
     },
     "7303642": {
-        "Desc": "Try to lift the seal",
+        "Desc": "",
         "Talk": []
     },
     "7303643": {
-        "Desc": "Try to lift the seal",
+        "Desc": "",
         "Talk": []
     },
     "7303644": {
-        "Desc": "Try to lift the seal",
+        "Desc": "",
         "Talk": []
     },
     "7303645": {
-        "Desc": "Try to lift the seal",
+        "Desc": "",
         "Talk": []
     },
     "7303647": {
-        "Desc": "Try to lift the seal",
+        "Desc": "",
         "Talk": []
     },
     "7303648": {

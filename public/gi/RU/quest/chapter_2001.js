@@ -391,7 +391,7 @@ var _sq = {
         ]
     },
     "46109": {
-        "Desc": "Get to the destination",
+        "Desc": "",
         "Talk": [
             [
                 {
@@ -406,7 +406,7 @@ var _sq = {
         "Talk": []
     },
     "46104": {
-        "Desc": "Talk",
+        "Desc": "",
         "Talk": [
             [
                 {
@@ -465,7 +465,7 @@ var _sq = {
         ]
     },
     "46105": {
-        "Desc": "Talk",
+        "Desc": "",
         "Talk": [
             [
                 {
@@ -520,7 +520,7 @@ var _sq = {
         ]
     },
     "46106": {
-        "Desc": "Talk",
+        "Desc": "",
         "Talk": [
             [
                 {
@@ -705,7 +705,7 @@ var _sq = {
         ]
     },
     "46204": {
-        "Desc": "Find the location of the buried treasure",
+        "Desc": "",
         "Talk": [
             [
                 {
@@ -740,7 +740,7 @@ var _sq = {
         ]
     },
     "46210": {
-        "Desc": "Disappears after controlling Paimon to talk",
+        "Desc": "",
         "Talk": [
             [
                 {
@@ -845,7 +845,7 @@ var _sq = {
         ]
     },
     "46206": {
-        "Desc": "Find the location of the buried treasure",
+        "Desc": "",
         "Talk": []
     },
     "46207": {
@@ -1041,7 +1041,7 @@ var _sq = {
         ]
     },
     "46307": {
-        "Desc": "None",
+        "Desc": "",
         "Talk": []
     },
     "46302": {
@@ -1049,7 +1049,7 @@ var _sq = {
         "Talk": []
     },
     "46303": {
-        "Desc": "Finish conversation",
+        "Desc": "",
         "Talk": [
             [
                 {
@@ -1212,7 +1212,7 @@ var _sq = {
         "Talk": []
     },
     "46305": {
-        "Desc": "Talk to Kaeya",
+        "Desc": "",
         "Talk": [
             [
                 {
@@ -1347,7 +1347,7 @@ var _sq = {
         ]
     },
     "46306": {
-        "Desc": "None",
+        "Desc": "",
         "Talk": [
             [
                 {
@@ -1358,7 +1358,7 @@ var _sq = {
         ]
     },
     "46308": {
-        "Desc": "None",
+        "Desc": "",
         "Talk": []
     }
 }

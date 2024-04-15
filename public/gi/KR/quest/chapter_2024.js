@@ -1311,7 +1311,7 @@ var _sq = {
         "Talk": []
     },
     "1202110": {
-        "Desc": "Talk to Paimon (Discarded)",
+        "Desc": "",
         "Talk": [
             [
                 {
@@ -1366,7 +1366,7 @@ var _sq = {
         "Talk": []
     },
     "1202111": {
-        "Desc": "Talk to Paimon (Discarded)",
+        "Desc": "",
         "Talk": [
             [
                 {
@@ -1409,7 +1409,7 @@ var _sq = {
         "Talk": []
     },
     "1202112": {
-        "Desc": "Talk to Paimon (Discarded)",
+        "Desc": "",
         "Talk": []
     },
     "1202108": {

@@ -1477,7 +1477,7 @@ var _sq = {
         ]
     },
     "400105": {
-        "Desc": "Go over the clues with Navia",
+        "Desc": "",
         "Talk": [
             [
                 {
@@ -4678,7 +4678,7 @@ var _sq = {
         ]
     },
     "400222": {
-        "Desc": "Face off against Marcel",
+        "Desc": "",
         "Talk": [
             [
                 {

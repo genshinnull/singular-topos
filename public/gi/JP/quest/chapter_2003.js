@@ -308,12 +308,12 @@ var _sq = {
         ]
     },
     "48102": {
-        "Desc": "Read Amber's Gliding Guide (Hidden)",
+        "Desc": "",
         "Step": "",
         "Talk": []
     },
     "48103": {
-        "Desc": "Leave Area (Hidden)",
+        "Desc": "",
         "Talk": []
     },
     "48104": {

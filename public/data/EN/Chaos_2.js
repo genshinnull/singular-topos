@@ -21648,838 +21648,6 @@ var _chaos_2 = [
         ]
     },
     {
-        "_id": 900,
-        "Name": "The Voyage of Navis Astriger",
-        "Floors": [
-            {
-                "Floor": 21,
-                "ElemUpper": [
-                    "Phys",
-                    "Elec"
-                ],
-                "ElemLower": [
-                    "Fire",
-                    "Wind",
-                    "Imaginary"
-                ],
-                "TurnNum": 20,
-                "PerfectTurnNum": 8,
-                "Targets": [
-                    "Win with at least 6 Cycle(s) left",
-                    "Win with at least 12 Cycle(s) left",
-                    "No more than 0 downed character(s)"
-                ],
-                "HPSingle": 16634,
-                "HPMulti": 4854,
-                "Upper": [
-                    {
-                        "Level": 50,
-                        "EliteGroup": {
-                            "ID": 93,
-                            "HP": 2.3
-                        },
-                        "Monsters": [
-                            [
-                                {
-                                    "ID": 8001010,
-                                    "HP": 2841,
-                                    "SPD": 83,
-                                    "Stance": 1
-                                },
-                                {
-                                    "ID": 8001050,
-                                    "HP": 2841,
-                                    "SPD": 83,
-                                    "Stance": 1
-                                },
-                                {
-                                    "ID": 8001010,
-                                    "HP": 2841,
-                                    "SPD": 83,
-                                    "Stance": 1
-                                },
-                                {
-                                    "ID": 8001050,
-                                    "HP": 2841,
-                                    "SPD": 83,
-                                    "Stance": 1
-                                },
-                                {
-                                    "ID": 8001050,
-                                    "HP": 2841,
-                                    "SPD": 83,
-                                    "Stance": 1
-                                }
-                            ],
-                            [
-                                {
-                                    "ID": 2012010,
-                                    "HP": 7104,
-                                    "SPD": 100,
-                                    "Stance": 2
-                                },
-                                {
-                                    "ID": 2012010,
-                                    "HP": 7104,
-                                    "SPD": 100,
-                                    "Stance": 2
-                                },
-                                {
-                                    "ID": 2012010,
-                                    "HP": 7104,
-                                    "SPD": 100,
-                                    "Stance": 2
-                                },
-                                {
-                                    "ID": 2012010,
-                                    "HP": 7104,
-                                    "SPD": 100,
-                                    "Stance": 2
-                                }
-                            ],
-                            [
-                                {
-                                    "ID": 8002010,
-                                    "HP": 8998,
-                                    "SPD": 120,
-                                    "Stance": 2
-                                },
-                                {
-                                    "ID": 8002010,
-                                    "HP": 8998,
-                                    "SPD": 120,
-                                    "Stance": 2
-                                },
-                                {
-                                    "ID": 8002010,
-                                    "HP": 8998,
-                                    "SPD": 120,
-                                    "Stance": 2
-                                }
-                            ]
-                        ]
-                    }
-                ],
-                "Lower": [
-                    {
-                        "Level": 50,
-                        "EliteGroup": {
-                            "ID": 93,
-                            "HP": 2.3
-                        },
-                        "Monsters": [
-                            [
-                                {
-                                    "ID": 8001020,
-                                    "HP": 2841,
-                                    "SPD": 83,
-                                    "Stance": 1
-                                },
-                                {
-                                    "ID": 8001020,
-                                    "HP": 2841,
-                                    "SPD": 83,
-                                    "Stance": 1
-                                },
-                                {
-                                    "ID": 8001040,
-                                    "HP": 2841,
-                                    "SPD": 83,
-                                    "Stance": 1
-                                },
-                                {
-                                    "ID": 8001020,
-                                    "HP": 2841,
-                                    "SPD": 83,
-                                    "Stance": 1
-                                },
-                                {
-                                    "ID": 8001040,
-                                    "HP": 2841,
-                                    "SPD": 83,
-                                    "Stance": 1
-                                }
-                            ],
-                            [
-                                {
-                                    "ID": 2022050,
-                                    "HP": 9472,
-                                    "SPD": 100,
-                                    "Stance": 3
-                                },
-                                {
-                                    "ID": 2022050,
-                                    "HP": 9472,
-                                    "SPD": 100,
-                                    "Stance": 3
-                                }
-                            ],
-                            [
-                                {
-                                    "ID": 2002010,
-                                    "HP": 7577,
-                                    "SPD": 120,
-                                    "Stance": 2
-                                },
-                                {
-                                    "ID": 2002010,
-                                    "HP": 7577,
-                                    "SPD": 120,
-                                    "Stance": 2
-                                },
-                                {
-                                    "ID": 2002010,
-                                    "HP": 7577,
-                                    "SPD": 120,
-                                    "Stance": 2
-                                },
-                                {
-                                    "ID": 2002010,
-                                    "HP": 7577,
-                                    "SPD": 120,
-                                    "Stance": 2
-                                }
-                            ]
-                        ]
-                    }
-                ],
-                "Buff": {
-                    "Name": "Memory Turbulence",
-                    "Desc": "DMG dealt to enemy targets are <color style='color:#f29e38;'>shared between all enemies</color>. When allies use <color style='color:#f29e38;'>AoE or Blast ATK abilities</color>, increases DMG dealt by <color style='color:#f29e38;'>50.0%</color>."
-                }
-            },
-            {
-                "Floor": 22,
-                "ElemUpper": [
-                    "Elec",
-                    "Wind",
-                    "Quantum"
-                ],
-                "ElemLower": [
-                    "Elec",
-                    "Wind",
-                    "Imaginary"
-                ],
-                "TurnNum": 20,
-                "PerfectTurnNum": 8,
-                "Targets": [
-                    "Win with at least 6 Cycle(s) left",
-                    "Win with at least 12 Cycle(s) left",
-                    "No more than 0 downed character(s)"
-                ],
-                "HPSingle": 43395,
-                "HPMulti": 26478,
-                "Upper": [
-                    {
-                        "Level": 60,
-                        "EliteGroup": {
-                            "ID": 85,
-                            "HP": 1.5
-                        },
-                        "Monsters": [
-                            [
-                                {
-                                    "ID": 2012010,
-                                    "HP": 11033,
-                                    "SPD": 100,
-                                    "Stance": 2
-                                },
-                                {
-                                    "ID": 2022060,
-                                    "HP": 16181,
-                                    "SPD": 83,
-                                    "Stance": 3
-                                },
-                                {
-                                    "ID": 2012010,
-                                    "HP": 11033,
-                                    "SPD": 100,
-                                    "Stance": 2
-                                },
-                                {
-                                    "ID": 2022060,
-                                    "HP": 16181,
-                                    "SPD": 83,
-                                    "Stance": 3
-                                }
-                            ],
-                            [
-                                {
-                                    "ID": 2013010,
-                                    "HP": 73550,
-                                    "SPD": 100,
-                                    "Stance": 10
-                                },
-                                {
-                                    "ID": 2013010,
-                                    "HP": 73550,
-                                    "SPD": 100,
-                                    "Stance": 10
-                                }
-                            ]
-                        ]
-                    }
-                ],
-                "Lower": [
-                    {
-                        "Level": 60,
-                        "EliteGroup": {
-                            "ID": 85,
-                            "HP": 1.5
-                        },
-                        "Monsters": [
-                            [
-                                {
-                                    "ID": 2002010,
-                                    "HP": 11768,
-                                    "SPD": 120,
-                                    "Stance": 2
-                                },
-                                {
-                                    "ID": 2002010,
-                                    "HP": 11768,
-                                    "SPD": 120,
-                                    "Stance": 2
-                                },
-                                {
-                                    "ID": 2002010,
-                                    "HP": 11768,
-                                    "SPD": 120,
-                                    "Stance": 2
-                                }
-                            ],
-                            [
-                                {
-                                    "ID": 2004020,
-                                    "HP": 110325,
-                                    "SPD": 120,
-                                    "Stance": 16
-                                }
-                            ]
-                        ]
-                    }
-                ],
-                "Buff": {
-                    "Name": "Memory Turbulence",
-                    "Desc": "All enemies receive increased <color style='color:#f29e38;'>DoT</color> by <color style='color:#f29e38;'>50.0%</color>.<br>At the start of every Cycle, there is a high chance of inflicting <color style='color:#f29e38;'>Bleed</color>, <color style='color:#f29e38;'>Shock</color>, <color style='color:#f29e38;'>Burn</color>, and <color style='color:#f29e38;'>Wind Shear</color> on all enemies. Status inflicted in this way will last for <color style='color:#f29e38;'>2.0</color> turn(s)."
-                }
-            },
-            {
-                "Floor": 23,
-                "ElemUpper": [
-                    "Phys",
-                    "Elec",
-                    "Quantum"
-                ],
-                "ElemLower": [
-                    "Wind"
-                ],
-                "TurnNum": 20,
-                "PerfectTurnNum": 8,
-                "Targets": [
-                    "Win with at least 6 Cycle(s) left",
-                    "Win with at least 12 Cycle(s) left",
-                    "No more than 0 downed character(s)"
-                ],
-                "HPSingle": 53776,
-                "HPMulti": 34783,
-                "Upper": [
-                    {
-                        "Level": 70,
-                        "Monsters": [
-                            [
-                                {
-                                    "ID": 202202003,
-                                    "HP": 12367,
-                                    "SPD": 130,
-                                    "Stance": 3
-                                },
-                                {
-                                    "ID": 202202003,
-                                    "HP": 12367,
-                                    "SPD": 130,
-                                    "Stance": 3
-                                },
-                                {
-                                    "ID": 202202003,
-                                    "HP": 12367,
-                                    "SPD": 130,
-                                    "Stance": 3
-                                }
-                            ],
-                            [
-                                {
-                                    "ID": 201301002,
-                                    "HP": 150175,
-                                    "SPD": 110,
-                                    "Stance": 10
-                                }
-                            ]
-                        ]
-                    }
-                ],
-                "Lower": [
-                    {
-                        "Level": 70,
-                        "Monsters": [
-                            [
-                                {
-                                    "ID": 8012030,
-                                    "HP": 18551,
-                                    "SPD": 110,
-                                    "Stance": 3
-                                },
-                                {
-                                    "ID": 8012020,
-                                    "HP": 15901,
-                                    "SPD": 132,
-                                    "Stance": 2
-                                },
-                                {
-                                    "ID": 8012030,
-                                    "HP": 18551,
-                                    "SPD": 110,
-                                    "Stance": 3
-                                },
-                                {
-                                    "ID": 8012010,
-                                    "HP": 13251,
-                                    "SPD": 110,
-                                    "Stance": 2
-                                }
-                            ],
-                            [
-                                {
-                                    "ID": 8013010,
-                                    "HP": 97172,
-                                    "SPD": 110,
-                                    "Stance": 10
-                                },
-                                {
-                                    "ID": 202302001,
-                                    "HP": 79504,
-                                    "SPD": 158,
-                                    "Stance": 8
-                                }
-                            ]
-                        ]
-                    }
-                ],
-                "Buff": {
-                    "Name": "Memory Turbulence",
-                    "Desc": "After an ally uses <color style='color:#f29e38;'>Basic ATK</color>, increases DMG dealt by them and adjacent allies by <color style='color:#f29e38;'>50.0%</color> and reduces their DMG received by <color style='color:#f29e38;'>50.0%</color> for <color style='color:#f29e38;'>1.0</color> turn(s)."
-                }
-            },
-            {
-                "Floor": 24,
-                "ElemUpper": [
-                    "Quantum"
-                ],
-                "ElemLower": [
-                    "Fire",
-                    "Ice",
-                    "Quantum"
-                ],
-                "TurnNum": 20,
-                "PerfectTurnNum": 8,
-                "Targets": [
-                    "Win with at least 6 Cycle(s) left",
-                    "Win with at least 12 Cycle(s) left",
-                    "No more than 0 downed character(s)"
-                ],
-                "HPSingle": 136910,
-                "HPMulti": 75174,
-                "Upper": [
-                    {
-                        "Level": 80,
-                        "EliteGroup": {
-                            "ID": 83,
-                            "HP": 1.3
-                        },
-                        "Monsters": [
-                            [
-                                {
-                                    "ID": 800101006,
-                                    "HP": 29526,
-                                    "SPD": 137,
-                                    "Stance": 1
-                                },
-                                {
-                                    "ID": 800105001,
-                                    "HP": 29526,
-                                    "SPD": 137,
-                                    "Stance": 1
-                                },
-                                {
-                                    "ID": 800105001,
-                                    "HP": 29526,
-                                    "SPD": 137,
-                                    "Stance": 1
-                                },
-                                {
-                                    "ID": 800101006,
-                                    "HP": 29526,
-                                    "SPD": 137,
-                                    "Stance": 1
-                                },
-                                {
-                                    "ID": 800105001,
-                                    "HP": 29526,
-                                    "SPD": 137,
-                                    "Stance": 1
-                                }
-                            ],
-                            [
-                                {
-                                    "ID": 800104001,
-                                    "HP": 29526,
-                                    "SPD": 137,
-                                    "Stance": 1
-                                },
-                                {
-                                    "ID": 800102008,
-                                    "HP": 29526,
-                                    "SPD": 137,
-                                    "Stance": 1
-                                },
-                                {
-                                    "ID": 800102008,
-                                    "HP": 29526,
-                                    "SPD": 137,
-                                    "Stance": 1
-                                },
-                                {
-                                    "ID": 800104001,
-                                    "HP": 29526,
-                                    "SPD": 137,
-                                    "Stance": 1
-                                },
-                                {
-                                    "ID": 800104001,
-                                    "HP": 29526,
-                                    "SPD": 137,
-                                    "Stance": 1
-                                }
-                            ],
-                            [
-                                {
-                                    "ID": 8003010,
-                                    "HP": 178945,
-                                    "SPD": 120,
-                                    "Stance": 10
-                                },
-                                {
-                                    "ID": 8003020,
-                                    "HP": 178945,
-                                    "SPD": 144,
-                                    "Stance": 10
-                                }
-                            ]
-                        ]
-                    }
-                ],
-                "Lower": [
-                    {
-                        "Level": 80,
-                        "EliteGroup": {
-                            "ID": 81,
-                            "HP": 1.1
-                        },
-                        "Monsters": [
-                            [
-                                {
-                                    "ID": 2022070,
-                                    "HP": 24226,
-                                    "SPD": 120,
-                                    "Stance": 3
-                                },
-                                {
-                                    "ID": 2022090,
-                                    "HP": 30283,
-                                    "SPD": 120,
-                                    "Stance": 3
-                                },
-                                {
-                                    "ID": 2022090,
-                                    "HP": 30283,
-                                    "SPD": 120,
-                                    "Stance": 3
-                                },
-                                {
-                                    "ID": 2022070,
-                                    "HP": 24226,
-                                    "SPD": 120,
-                                    "Stance": 3
-                                }
-                            ],
-                            [
-                                {
-                                    "ID": 2024010,
-                                    "HP": 166557,
-                                    "HPCount": 2,
-                                    "SPD": 138,
-                                    "Stance": 14
-                                }
-                            ]
-                        ]
-                    }
-                ],
-                "Buff": {
-                    "Name": "Memory Turbulence",
-                    "Desc": "After an ally uses their <color style='color:#f29e38;'>Ultimate</color> or launches a <color style='color:#f29e38;'>follow-up attack</color>, additionally deals a <color style='color:#f29e38;'>set amount of DMG</color> to the attacked enemy target."
-                }
-            },
-            {
-                "Floor": 25,
-                "ElemUpper": [
-                    "Ice",
-                    "Wind",
-                    "Imaginary"
-                ],
-                "ElemLower": [
-                    "Fire",
-                    "Ice",
-                    "Wind"
-                ],
-                "TurnNum": 20,
-                "PerfectTurnNum": 8,
-                "Targets": [
-                    "Win with at least 6 Cycle(s) left",
-                    "Win with at least 12 Cycle(s) left",
-                    "No more than 0 downed character(s)"
-                ],
-                "HPSingle": 79664,
-                "HPMulti": 59529,
-                "Upper": [
-                    {
-                        "Level": 85,
-                        "Monsters": [
-                            [
-                                {
-                                    "ID": 2022010,
-                                    "HP": 21010,
-                                    "SPD": 100,
-                                    "Stance": 2
-                                },
-                                {
-                                    "ID": 2022010,
-                                    "HP": 21010,
-                                    "SPD": 100,
-                                    "Stance": 2
-                                },
-                                {
-                                    "ID": 2022010,
-                                    "HP": 21010,
-                                    "SPD": 100,
-                                    "Stance": 2
-                                }
-                            ],
-                            [
-                                {
-                                    "ID": 202301008,
-                                    "HP": 210102,
-                                    "SPD": 144,
-                                    "Stance": 12
-                                }
-                            ]
-                        ]
-                    }
-                ],
-                "Lower": [
-                    {
-                        "Level": 85,
-                        "Monsters": [
-                            [
-                                {
-                                    "ID": 2022050,
-                                    "HP": 35017,
-                                    "SPD": 120,
-                                    "Stance": 3
-                                },
-                                {
-                                    "ID": 2022040,
-                                    "HP": 28014,
-                                    "SPD": 142,
-                                    "Stance": 3
-                                },
-                                {
-                                    "ID": 2022050,
-                                    "HP": 35017,
-                                    "SPD": 120,
-                                    "Stance": 3
-                                }
-                            ],
-                            [
-                                {
-                                    "ID": 2022040,
-                                    "HP": 28014,
-                                    "SPD": 142,
-                                    "Stance": 3
-                                },
-                                {
-                                    "ID": 2023020,
-                                    "HP": 210102,
-                                    "SPD": 173,
-                                    "Stance": 12
-                                },
-                                {
-                                    "ID": 2022040,
-                                    "HP": 28014,
-                                    "SPD": 142,
-                                    "Stance": 3
-                                }
-                            ]
-                        ]
-                    }
-                ],
-                "Buff": {
-                    "Name": "Memory Turbulence",
-                    "Desc": "At the start of every Cycle, summon 2 <color style='color:#f29e38;'>Mara-Struck Soldiers</color> or <color style='color:#f29e38;'>Abundance Sprite: Golden Hounds</color>.<br>After an enemy target is defeated, deals a <color style='color:#f29e38;'>set amount of DMG</color> to all enemies."
-                }
-            },
-            {
-                "Floor": 26,
-                "ElemUpper": [
-                    "Phys",
-                    "Ice",
-                    "Elec"
-                ],
-                "ElemLower": [
-                    "Phys",
-                    "Wind",
-                    "Imaginary"
-                ],
-                "TurnNum": 20,
-                "PerfectTurnNum": 8,
-                "Targets": [
-                    "Win with at least 6 Cycle(s) left",
-                    "Win with at least 12 Cycle(s) left",
-                    "No more than 0 downed character(s)"
-                ],
-                "HPSingle": 388370,
-                "HPMulti": 191710,
-                "Upper": [
-                    {
-                        "Level": 90,
-                        "EliteGroup": {
-                            "ID": 82,
-                            "HP": 1.2
-                        },
-                        "Monsters": [
-                            [
-                                {
-                                    "ID": 2012010,
-                                    "HP": 39596,
-                                    "SPD": 132,
-                                    "Stance": 2
-                                },
-                                {
-                                    "ID": 2022010,
-                                    "HP": 31677,
-                                    "SPD": 110,
-                                    "Stance": 2
-                                },
-                                {
-                                    "ID": 2012010,
-                                    "HP": 39596,
-                                    "SPD": 132,
-                                    "Stance": 2
-                                },
-                                {
-                                    "ID": 2022010,
-                                    "HP": 31677,
-                                    "SPD": 110,
-                                    "Stance": 2
-                                }
-                            ],
-                            [
-                                {
-                                    "ID": 201201003,
-                                    "HP": 47515,
-                                    "SPD": 132,
-                                    "Stance": 2
-                                },
-                                {
-                                    "ID": 202303001,
-                                    "HP": 791918,
-                                    "SPD": 158,
-                                    "Stance": 14
-                                },
-                                {
-                                    "ID": 201201003,
-                                    "HP": 47515,
-                                    "SPD": 132,
-                                    "Stance": 2
-                                }
-                            ]
-                        ]
-                    }
-                ],
-                "Lower": [
-                    {
-                        "Level": 90,
-                        "EliteGroup": {
-                            "ID": 82,
-                            "HP": 1.2
-                        },
-                        "Monsters": [
-                            [
-                                {
-                                    "ID": 2002010,
-                                    "HP": 42236,
-                                    "SPD": 158,
-                                    "Stance": 2
-                                },
-                                {
-                                    "ID": 2012010,
-                                    "HP": 39596,
-                                    "SPD": 132,
-                                    "Stance": 2
-                                },
-                                {
-                                    "ID": 2002010,
-                                    "HP": 42236,
-                                    "SPD": 158,
-                                    "Stance": 2
-                                },
-                                {
-                                    "ID": 2012010,
-                                    "HP": 39596,
-                                    "SPD": 132,
-                                    "Stance": 2
-                                }
-                            ],
-                            [
-                                {
-                                    "ID": 201102001,
-                                    "HP": 659932,
-                                    "SPD": 147,
-                                    "Stance": 2
-                                },
-                                {
-                                    "ID": 200401003,
-                                    "HP": 593939,
-                                    "SPD": 157,
-                                    "Stance": 15
-                                },
-                                {
-                                    "ID": 201101001,
-                                    "HP": 659932,
-                                    "SPD": 147,
-                                    "Stance": 2
-                                }
-                            ]
-                        ]
-                    }
-                ],
-                "Buff": {
-                    "Name": "Memory Turbulence",
-                    "Desc": "After an ally <color style='color:#f29e38;'>uses their Skill</color> on any ally (including on themselves), dispels 1 <color style='color:#f29e38;'>debuff</color> on the ally which the Skill was used on. For each <color style='color:#f29e38;'>debuff</color> dispelled, increases the DMG dealt by all allies by <color style='color:#f29e38;'>20.0%</color>. This effect can stack up to <color style='color:#f29e38;'>10.0</color> stacks.<br>Defeating the <color style='color:#f29e38;'>Elite or stronger enemy</color> in the final wave will immediately result in victory."
-                }
-            }
-        ]
-    },
-    {
         "_id": 100,
         "Name": "The Last Vestiges of Towering Citadel",
         "Floors": [
@@ -23883,6 +23051,838 @@ var _chaos_2 = [
                 "Buff": {
                     "Name": "Memory Turbulence",
                     "Desc": "At the beginning of each Cycle, increases the DMG taken by all enemies by <color style='color:#f29e38;'>35.0%</color>, lasting until the enemies' next action begins."
+                }
+            }
+        ]
+    },
+    {
+        "_id": 900,
+        "Name": "The Voyage of Navis Astriger",
+        "Floors": [
+            {
+                "Floor": 21,
+                "ElemUpper": [
+                    "Phys",
+                    "Elec"
+                ],
+                "ElemLower": [
+                    "Fire",
+                    "Wind",
+                    "Imaginary"
+                ],
+                "TurnNum": 20,
+                "PerfectTurnNum": 8,
+                "Targets": [
+                    "Win with at least 6 Cycle(s) left",
+                    "Win with at least 12 Cycle(s) left",
+                    "No more than 0 downed character(s)"
+                ],
+                "HPSingle": 16634,
+                "HPMulti": 4854,
+                "Upper": [
+                    {
+                        "Level": 50,
+                        "EliteGroup": {
+                            "ID": 93,
+                            "HP": 2.3
+                        },
+                        "Monsters": [
+                            [
+                                {
+                                    "ID": 8001010,
+                                    "HP": 2841,
+                                    "SPD": 83,
+                                    "Stance": 1
+                                },
+                                {
+                                    "ID": 8001050,
+                                    "HP": 2841,
+                                    "SPD": 83,
+                                    "Stance": 1
+                                },
+                                {
+                                    "ID": 8001010,
+                                    "HP": 2841,
+                                    "SPD": 83,
+                                    "Stance": 1
+                                },
+                                {
+                                    "ID": 8001050,
+                                    "HP": 2841,
+                                    "SPD": 83,
+                                    "Stance": 1
+                                },
+                                {
+                                    "ID": 8001050,
+                                    "HP": 2841,
+                                    "SPD": 83,
+                                    "Stance": 1
+                                }
+                            ],
+                            [
+                                {
+                                    "ID": 2012010,
+                                    "HP": 7104,
+                                    "SPD": 100,
+                                    "Stance": 2
+                                },
+                                {
+                                    "ID": 2012010,
+                                    "HP": 7104,
+                                    "SPD": 100,
+                                    "Stance": 2
+                                },
+                                {
+                                    "ID": 2012010,
+                                    "HP": 7104,
+                                    "SPD": 100,
+                                    "Stance": 2
+                                },
+                                {
+                                    "ID": 2012010,
+                                    "HP": 7104,
+                                    "SPD": 100,
+                                    "Stance": 2
+                                }
+                            ],
+                            [
+                                {
+                                    "ID": 8002010,
+                                    "HP": 8998,
+                                    "SPD": 120,
+                                    "Stance": 2
+                                },
+                                {
+                                    "ID": 8002010,
+                                    "HP": 8998,
+                                    "SPD": 120,
+                                    "Stance": 2
+                                },
+                                {
+                                    "ID": 8002010,
+                                    "HP": 8998,
+                                    "SPD": 120,
+                                    "Stance": 2
+                                }
+                            ]
+                        ]
+                    }
+                ],
+                "Lower": [
+                    {
+                        "Level": 50,
+                        "EliteGroup": {
+                            "ID": 93,
+                            "HP": 2.3
+                        },
+                        "Monsters": [
+                            [
+                                {
+                                    "ID": 8001020,
+                                    "HP": 2841,
+                                    "SPD": 83,
+                                    "Stance": 1
+                                },
+                                {
+                                    "ID": 8001020,
+                                    "HP": 2841,
+                                    "SPD": 83,
+                                    "Stance": 1
+                                },
+                                {
+                                    "ID": 8001040,
+                                    "HP": 2841,
+                                    "SPD": 83,
+                                    "Stance": 1
+                                },
+                                {
+                                    "ID": 8001020,
+                                    "HP": 2841,
+                                    "SPD": 83,
+                                    "Stance": 1
+                                },
+                                {
+                                    "ID": 8001040,
+                                    "HP": 2841,
+                                    "SPD": 83,
+                                    "Stance": 1
+                                }
+                            ],
+                            [
+                                {
+                                    "ID": 2022050,
+                                    "HP": 9472,
+                                    "SPD": 100,
+                                    "Stance": 3
+                                },
+                                {
+                                    "ID": 2022050,
+                                    "HP": 9472,
+                                    "SPD": 100,
+                                    "Stance": 3
+                                }
+                            ],
+                            [
+                                {
+                                    "ID": 2002010,
+                                    "HP": 7577,
+                                    "SPD": 120,
+                                    "Stance": 2
+                                },
+                                {
+                                    "ID": 2002010,
+                                    "HP": 7577,
+                                    "SPD": 120,
+                                    "Stance": 2
+                                },
+                                {
+                                    "ID": 2002010,
+                                    "HP": 7577,
+                                    "SPD": 120,
+                                    "Stance": 2
+                                },
+                                {
+                                    "ID": 2002010,
+                                    "HP": 7577,
+                                    "SPD": 120,
+                                    "Stance": 2
+                                }
+                            ]
+                        ]
+                    }
+                ],
+                "Buff": {
+                    "Name": "Memory Turbulence",
+                    "Desc": "DMG dealt to enemy targets are <color style='color:#f29e38;'>shared between all enemies</color>. When allies use <color style='color:#f29e38;'>AoE or Blast ATK abilities</color>, increases DMG dealt by <color style='color:#f29e38;'>50.0%</color>."
+                }
+            },
+            {
+                "Floor": 22,
+                "ElemUpper": [
+                    "Elec",
+                    "Wind",
+                    "Quantum"
+                ],
+                "ElemLower": [
+                    "Elec",
+                    "Wind",
+                    "Imaginary"
+                ],
+                "TurnNum": 20,
+                "PerfectTurnNum": 8,
+                "Targets": [
+                    "Win with at least 6 Cycle(s) left",
+                    "Win with at least 12 Cycle(s) left",
+                    "No more than 0 downed character(s)"
+                ],
+                "HPSingle": 43395,
+                "HPMulti": 26478,
+                "Upper": [
+                    {
+                        "Level": 60,
+                        "EliteGroup": {
+                            "ID": 85,
+                            "HP": 1.5
+                        },
+                        "Monsters": [
+                            [
+                                {
+                                    "ID": 2012010,
+                                    "HP": 11033,
+                                    "SPD": 100,
+                                    "Stance": 2
+                                },
+                                {
+                                    "ID": 2022060,
+                                    "HP": 16181,
+                                    "SPD": 83,
+                                    "Stance": 3
+                                },
+                                {
+                                    "ID": 2012010,
+                                    "HP": 11033,
+                                    "SPD": 100,
+                                    "Stance": 2
+                                },
+                                {
+                                    "ID": 2022060,
+                                    "HP": 16181,
+                                    "SPD": 83,
+                                    "Stance": 3
+                                }
+                            ],
+                            [
+                                {
+                                    "ID": 2013010,
+                                    "HP": 73550,
+                                    "SPD": 100,
+                                    "Stance": 10
+                                },
+                                {
+                                    "ID": 2013010,
+                                    "HP": 73550,
+                                    "SPD": 100,
+                                    "Stance": 10
+                                }
+                            ]
+                        ]
+                    }
+                ],
+                "Lower": [
+                    {
+                        "Level": 60,
+                        "EliteGroup": {
+                            "ID": 85,
+                            "HP": 1.5
+                        },
+                        "Monsters": [
+                            [
+                                {
+                                    "ID": 2002010,
+                                    "HP": 11768,
+                                    "SPD": 120,
+                                    "Stance": 2
+                                },
+                                {
+                                    "ID": 2002010,
+                                    "HP": 11768,
+                                    "SPD": 120,
+                                    "Stance": 2
+                                },
+                                {
+                                    "ID": 2002010,
+                                    "HP": 11768,
+                                    "SPD": 120,
+                                    "Stance": 2
+                                }
+                            ],
+                            [
+                                {
+                                    "ID": 2004020,
+                                    "HP": 110325,
+                                    "SPD": 120,
+                                    "Stance": 16
+                                }
+                            ]
+                        ]
+                    }
+                ],
+                "Buff": {
+                    "Name": "Memory Turbulence",
+                    "Desc": "All enemies receive increased <color style='color:#f29e38;'>DoT</color> by <color style='color:#f29e38;'>50.0%</color>.<br>At the start of every Cycle, there is a high chance of inflicting <color style='color:#f29e38;'>Bleed</color>, <color style='color:#f29e38;'>Shock</color>, <color style='color:#f29e38;'>Burn</color>, and <color style='color:#f29e38;'>Wind Shear</color> on all enemies. Status inflicted in this way will last for <color style='color:#f29e38;'>2.0</color> turn(s)."
+                }
+            },
+            {
+                "Floor": 23,
+                "ElemUpper": [
+                    "Phys",
+                    "Elec",
+                    "Quantum"
+                ],
+                "ElemLower": [
+                    "Wind"
+                ],
+                "TurnNum": 20,
+                "PerfectTurnNum": 8,
+                "Targets": [
+                    "Win with at least 6 Cycle(s) left",
+                    "Win with at least 12 Cycle(s) left",
+                    "No more than 0 downed character(s)"
+                ],
+                "HPSingle": 53776,
+                "HPMulti": 34783,
+                "Upper": [
+                    {
+                        "Level": 70,
+                        "Monsters": [
+                            [
+                                {
+                                    "ID": 202202003,
+                                    "HP": 12367,
+                                    "SPD": 130,
+                                    "Stance": 3
+                                },
+                                {
+                                    "ID": 202202003,
+                                    "HP": 12367,
+                                    "SPD": 130,
+                                    "Stance": 3
+                                },
+                                {
+                                    "ID": 202202003,
+                                    "HP": 12367,
+                                    "SPD": 130,
+                                    "Stance": 3
+                                }
+                            ],
+                            [
+                                {
+                                    "ID": 201301002,
+                                    "HP": 150175,
+                                    "SPD": 110,
+                                    "Stance": 10
+                                }
+                            ]
+                        ]
+                    }
+                ],
+                "Lower": [
+                    {
+                        "Level": 70,
+                        "Monsters": [
+                            [
+                                {
+                                    "ID": 8012030,
+                                    "HP": 18551,
+                                    "SPD": 110,
+                                    "Stance": 3
+                                },
+                                {
+                                    "ID": 8012020,
+                                    "HP": 15901,
+                                    "SPD": 132,
+                                    "Stance": 2
+                                },
+                                {
+                                    "ID": 8012030,
+                                    "HP": 18551,
+                                    "SPD": 110,
+                                    "Stance": 3
+                                },
+                                {
+                                    "ID": 8012010,
+                                    "HP": 13251,
+                                    "SPD": 110,
+                                    "Stance": 2
+                                }
+                            ],
+                            [
+                                {
+                                    "ID": 8013010,
+                                    "HP": 97172,
+                                    "SPD": 110,
+                                    "Stance": 10
+                                },
+                                {
+                                    "ID": 202302001,
+                                    "HP": 79504,
+                                    "SPD": 158,
+                                    "Stance": 8
+                                }
+                            ]
+                        ]
+                    }
+                ],
+                "Buff": {
+                    "Name": "Memory Turbulence",
+                    "Desc": "After an ally uses <color style='color:#f29e38;'>Basic ATK</color>, increases DMG dealt by them and adjacent allies by <color style='color:#f29e38;'>50.0%</color> and reduces their DMG received by <color style='color:#f29e38;'>50.0%</color> for <color style='color:#f29e38;'>1.0</color> turn(s)."
+                }
+            },
+            {
+                "Floor": 24,
+                "ElemUpper": [
+                    "Quantum"
+                ],
+                "ElemLower": [
+                    "Fire",
+                    "Ice",
+                    "Quantum"
+                ],
+                "TurnNum": 20,
+                "PerfectTurnNum": 8,
+                "Targets": [
+                    "Win with at least 6 Cycle(s) left",
+                    "Win with at least 12 Cycle(s) left",
+                    "No more than 0 downed character(s)"
+                ],
+                "HPSingle": 136910,
+                "HPMulti": 75174,
+                "Upper": [
+                    {
+                        "Level": 80,
+                        "EliteGroup": {
+                            "ID": 83,
+                            "HP": 1.3
+                        },
+                        "Monsters": [
+                            [
+                                {
+                                    "ID": 800101006,
+                                    "HP": 29526,
+                                    "SPD": 137,
+                                    "Stance": 1
+                                },
+                                {
+                                    "ID": 800105001,
+                                    "HP": 29526,
+                                    "SPD": 137,
+                                    "Stance": 1
+                                },
+                                {
+                                    "ID": 800105001,
+                                    "HP": 29526,
+                                    "SPD": 137,
+                                    "Stance": 1
+                                },
+                                {
+                                    "ID": 800101006,
+                                    "HP": 29526,
+                                    "SPD": 137,
+                                    "Stance": 1
+                                },
+                                {
+                                    "ID": 800105001,
+                                    "HP": 29526,
+                                    "SPD": 137,
+                                    "Stance": 1
+                                }
+                            ],
+                            [
+                                {
+                                    "ID": 800104001,
+                                    "HP": 29526,
+                                    "SPD": 137,
+                                    "Stance": 1
+                                },
+                                {
+                                    "ID": 800102008,
+                                    "HP": 29526,
+                                    "SPD": 137,
+                                    "Stance": 1
+                                },
+                                {
+                                    "ID": 800102008,
+                                    "HP": 29526,
+                                    "SPD": 137,
+                                    "Stance": 1
+                                },
+                                {
+                                    "ID": 800104001,
+                                    "HP": 29526,
+                                    "SPD": 137,
+                                    "Stance": 1
+                                },
+                                {
+                                    "ID": 800104001,
+                                    "HP": 29526,
+                                    "SPD": 137,
+                                    "Stance": 1
+                                }
+                            ],
+                            [
+                                {
+                                    "ID": 8003010,
+                                    "HP": 178945,
+                                    "SPD": 120,
+                                    "Stance": 10
+                                },
+                                {
+                                    "ID": 8003020,
+                                    "HP": 178945,
+                                    "SPD": 144,
+                                    "Stance": 10
+                                }
+                            ]
+                        ]
+                    }
+                ],
+                "Lower": [
+                    {
+                        "Level": 80,
+                        "EliteGroup": {
+                            "ID": 81,
+                            "HP": 1.1
+                        },
+                        "Monsters": [
+                            [
+                                {
+                                    "ID": 2022070,
+                                    "HP": 24226,
+                                    "SPD": 120,
+                                    "Stance": 3
+                                },
+                                {
+                                    "ID": 2022090,
+                                    "HP": 30283,
+                                    "SPD": 120,
+                                    "Stance": 3
+                                },
+                                {
+                                    "ID": 2022090,
+                                    "HP": 30283,
+                                    "SPD": 120,
+                                    "Stance": 3
+                                },
+                                {
+                                    "ID": 2022070,
+                                    "HP": 24226,
+                                    "SPD": 120,
+                                    "Stance": 3
+                                }
+                            ],
+                            [
+                                {
+                                    "ID": 2024010,
+                                    "HP": 166557,
+                                    "HPCount": 2,
+                                    "SPD": 138,
+                                    "Stance": 14
+                                }
+                            ]
+                        ]
+                    }
+                ],
+                "Buff": {
+                    "Name": "Memory Turbulence",
+                    "Desc": "After an ally uses their <color style='color:#f29e38;'>Ultimate</color> or launches a <color style='color:#f29e38;'>follow-up attack</color>, additionally deals a <color style='color:#f29e38;'>set amount of DMG</color> to the attacked enemy target."
+                }
+            },
+            {
+                "Floor": 25,
+                "ElemUpper": [
+                    "Ice",
+                    "Wind",
+                    "Imaginary"
+                ],
+                "ElemLower": [
+                    "Fire",
+                    "Ice",
+                    "Wind"
+                ],
+                "TurnNum": 20,
+                "PerfectTurnNum": 8,
+                "Targets": [
+                    "Win with at least 6 Cycle(s) left",
+                    "Win with at least 12 Cycle(s) left",
+                    "No more than 0 downed character(s)"
+                ],
+                "HPSingle": 79664,
+                "HPMulti": 59529,
+                "Upper": [
+                    {
+                        "Level": 85,
+                        "Monsters": [
+                            [
+                                {
+                                    "ID": 2022010,
+                                    "HP": 21010,
+                                    "SPD": 100,
+                                    "Stance": 2
+                                },
+                                {
+                                    "ID": 2022010,
+                                    "HP": 21010,
+                                    "SPD": 100,
+                                    "Stance": 2
+                                },
+                                {
+                                    "ID": 2022010,
+                                    "HP": 21010,
+                                    "SPD": 100,
+                                    "Stance": 2
+                                }
+                            ],
+                            [
+                                {
+                                    "ID": 202301008,
+                                    "HP": 210102,
+                                    "SPD": 144,
+                                    "Stance": 12
+                                }
+                            ]
+                        ]
+                    }
+                ],
+                "Lower": [
+                    {
+                        "Level": 85,
+                        "Monsters": [
+                            [
+                                {
+                                    "ID": 2022050,
+                                    "HP": 35017,
+                                    "SPD": 120,
+                                    "Stance": 3
+                                },
+                                {
+                                    "ID": 2022040,
+                                    "HP": 28014,
+                                    "SPD": 142,
+                                    "Stance": 3
+                                },
+                                {
+                                    "ID": 2022050,
+                                    "HP": 35017,
+                                    "SPD": 120,
+                                    "Stance": 3
+                                }
+                            ],
+                            [
+                                {
+                                    "ID": 2022040,
+                                    "HP": 28014,
+                                    "SPD": 142,
+                                    "Stance": 3
+                                },
+                                {
+                                    "ID": 2023020,
+                                    "HP": 210102,
+                                    "SPD": 173,
+                                    "Stance": 12
+                                },
+                                {
+                                    "ID": 2022040,
+                                    "HP": 28014,
+                                    "SPD": 142,
+                                    "Stance": 3
+                                }
+                            ]
+                        ]
+                    }
+                ],
+                "Buff": {
+                    "Name": "Memory Turbulence",
+                    "Desc": "At the start of every Cycle, summon 2 <color style='color:#f29e38;'>Mara-Struck Soldiers</color> or <color style='color:#f29e38;'>Abundance Sprite: Golden Hounds</color>.<br>After an enemy target is defeated, deals a <color style='color:#f29e38;'>set amount of DMG</color> to all enemies."
+                }
+            },
+            {
+                "Floor": 26,
+                "ElemUpper": [
+                    "Phys",
+                    "Ice",
+                    "Elec"
+                ],
+                "ElemLower": [
+                    "Phys",
+                    "Wind",
+                    "Imaginary"
+                ],
+                "TurnNum": 20,
+                "PerfectTurnNum": 8,
+                "Targets": [
+                    "Win with at least 6 Cycle(s) left",
+                    "Win with at least 12 Cycle(s) left",
+                    "No more than 0 downed character(s)"
+                ],
+                "HPSingle": 388370,
+                "HPMulti": 191710,
+                "Upper": [
+                    {
+                        "Level": 90,
+                        "EliteGroup": {
+                            "ID": 82,
+                            "HP": 1.2
+                        },
+                        "Monsters": [
+                            [
+                                {
+                                    "ID": 2012010,
+                                    "HP": 39596,
+                                    "SPD": 132,
+                                    "Stance": 2
+                                },
+                                {
+                                    "ID": 2022010,
+                                    "HP": 31677,
+                                    "SPD": 110,
+                                    "Stance": 2
+                                },
+                                {
+                                    "ID": 2012010,
+                                    "HP": 39596,
+                                    "SPD": 132,
+                                    "Stance": 2
+                                },
+                                {
+                                    "ID": 2022010,
+                                    "HP": 31677,
+                                    "SPD": 110,
+                                    "Stance": 2
+                                }
+                            ],
+                            [
+                                {
+                                    "ID": 201201003,
+                                    "HP": 47515,
+                                    "SPD": 132,
+                                    "Stance": 2
+                                },
+                                {
+                                    "ID": 202303001,
+                                    "HP": 791918,
+                                    "SPD": 158,
+                                    "Stance": 14
+                                },
+                                {
+                                    "ID": 201201003,
+                                    "HP": 47515,
+                                    "SPD": 132,
+                                    "Stance": 2
+                                }
+                            ]
+                        ]
+                    }
+                ],
+                "Lower": [
+                    {
+                        "Level": 90,
+                        "EliteGroup": {
+                            "ID": 82,
+                            "HP": 1.2
+                        },
+                        "Monsters": [
+                            [
+                                {
+                                    "ID": 2002010,
+                                    "HP": 42236,
+                                    "SPD": 158,
+                                    "Stance": 2
+                                },
+                                {
+                                    "ID": 2012010,
+                                    "HP": 39596,
+                                    "SPD": 132,
+                                    "Stance": 2
+                                },
+                                {
+                                    "ID": 2002010,
+                                    "HP": 42236,
+                                    "SPD": 158,
+                                    "Stance": 2
+                                },
+                                {
+                                    "ID": 2012010,
+                                    "HP": 39596,
+                                    "SPD": 132,
+                                    "Stance": 2
+                                }
+                            ],
+                            [
+                                {
+                                    "ID": 201102001,
+                                    "HP": 659932,
+                                    "SPD": 147,
+                                    "Stance": 2
+                                },
+                                {
+                                    "ID": 200401003,
+                                    "HP": 593939,
+                                    "SPD": 157,
+                                    "Stance": 15
+                                },
+                                {
+                                    "ID": 201101001,
+                                    "HP": 659932,
+                                    "SPD": 147,
+                                    "Stance": 2
+                                }
+                            ]
+                        ]
+                    }
+                ],
+                "Buff": {
+                    "Name": "Memory Turbulence",
+                    "Desc": "After an ally <color style='color:#f29e38;'>uses their Skill</color> on any ally (including on themselves), dispels 1 <color style='color:#f29e38;'>debuff</color> on the ally which the Skill was used on. For each <color style='color:#f29e38;'>debuff</color> dispelled, increases the DMG dealt by all allies by <color style='color:#f29e38;'>20.0%</color>. This effect can stack up to <color style='color:#f29e38;'>10.0</color> stacks.<br>Defeating the <color style='color:#f29e38;'>Elite or stronger enemy</color> in the final wave will immediately result in victory."
                 }
             }
         ]

@@ -5865,7 +5865,7 @@ var _sq = {
         ]
     },
     "200707": {
-        "Desc": "Return to Komore Teahouse",
+        "Desc": "",
         "Talk": [
             [
                 {

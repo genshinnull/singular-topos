@@ -1569,15 +1569,15 @@ var _sq = {
         "Talk": []
     },
     "7306313": {
-        "Desc": "Continue looking for runes",
+        "Desc": "",
         "Talk": []
     },
     "7306314": {
-        "Desc": "Continue looking for runes",
+        "Desc": "",
         "Talk": []
     },
     "7306315": {
-        "Desc": "Continue looking for runes",
+        "Desc": "",
         "Talk": []
     },
     "7306337": {
@@ -1770,17 +1770,17 @@ var _sq = {
         "Talk": []
     },
     "7306325": {
-        "Desc": "Use the Kusava to break the seal on the Barsam Flower",
+        "Desc": "",
         "Step": "",
         "Talk": []
     },
     "7306326": {
-        "Desc": "Use the Kusava to break the seal on the Barsam Flower",
+        "Desc": "",
         "Step": "",
         "Talk": []
     },
     "7306327": {
-        "Desc": "Use the Kusava to break the seal on the Barsam Flower",
+        "Desc": "",
         "Step": "",
         "Talk": []
     },
@@ -2576,8 +2576,8 @@ var _sq = {
         ]
     },
     "7306136": {
-        "Desc": "Talk to Aranakin",
-        "Step": "Aranakin seems to have something to say to you...",
+        "Desc": "",
+        "Step": "",
         "Talk": [
             [
                 {
@@ -2598,7 +2598,7 @@ var _sq = {
         "Talk": []
     },
     "7306141": {
-        "Desc": "Use Kusava to break the seal on the Zohrah Mushroom",
+        "Desc": "",
         "Step": "",
         "Talk": [
             [
@@ -2614,7 +2614,7 @@ var _sq = {
         ]
     },
     "7306140": {
-        "Desc": "Use Kusava to break the seal on the Zohrah Mushroom",
+        "Desc": "",
         "Step": "",
         "Talk": [
             [
@@ -2710,7 +2710,7 @@ var _sq = {
         ]
     },
     "7306139": {
-        "Desc": "Use Kusava to break the seal on the Zohrah Mushroom",
+        "Desc": "",
         "Step": "",
         "Talk": []
     },
@@ -3201,8 +3201,8 @@ var _sq = {
         ]
     },
     "7306606": {
-        "Desc": "Use Kusava to break the seal on the Yajna Grass",
-        "Step": "Break the Jaran Grass seal together with Aranaga.",
+        "Desc": "",
+        "Step": "",
         "Talk": []
     },
     "7306608": {

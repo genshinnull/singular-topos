@@ -391,7 +391,7 @@ var _sq = {
         ]
     },
     "1010011": {
-        "Desc": "Find a gift for Lisa (Hidden)",
+        "Desc": "",
         "Talk": [
             [
                 {
@@ -418,7 +418,7 @@ var _sq = {
         ]
     },
     "1010012": {
-        "Desc": "Find a gift for Lisa (Hidden)",
+        "Desc": "",
         "Talk": [
             [
                 {
@@ -445,7 +445,7 @@ var _sq = {
         ]
     },
     "1010013": {
-        "Desc": "Find a gift for Lisa (Hidden)",
+        "Desc": "",
         "Talk": [
             [
                 {
@@ -472,7 +472,7 @@ var _sq = {
         ]
     },
     "1010014": {
-        "Desc": "Find a gift for Lisa (Hidden)",
+        "Desc": "",
         "Talk": [
             [
                 {
@@ -499,7 +499,7 @@ var _sq = {
         ]
     },
     "1010015": {
-        "Desc": "Hidden Option 1 unlocked (Hidden)",
+        "Desc": "",
         "Talk": [
             [
                 {
@@ -510,7 +510,7 @@ var _sq = {
         ]
     },
     "1010016": {
-        "Desc": "Hidden Option 2 unlocked",
+        "Desc": "",
         "Talk": [
             [
                 {
@@ -521,7 +521,7 @@ var _sq = {
         ]
     },
     "1010017": {
-        "Desc": "Hidden clues unlocked (Hidden)",
+        "Desc": "",
         "Talk": [
             [
                 {
@@ -536,7 +536,7 @@ var _sq = {
         ]
     },
     "1010018": {
-        "Desc": "Hidden clues completed (Hidden)",
+        "Desc": "",
         "Talk": [
             [
                 {
@@ -605,7 +605,7 @@ var _sq = {
         ]
     },
     "1010021": {
-        "Desc": "Have tea with Lisa (Hidden)",
+        "Desc": "",
         "Talk": [
             [
                 {
@@ -624,7 +624,7 @@ var _sq = {
         ]
     },
     "1010022": {
-        "Desc": "Have tea with Lisa (Hidden)",
+        "Desc": "",
         "Talk": [
             [
                 {
@@ -643,7 +643,7 @@ var _sq = {
         ]
     },
     "1010023": {
-        "Desc": "Have tea with Lisa (Hidden)",
+        "Desc": "",
         "Talk": [
             [
                 {
@@ -666,7 +666,7 @@ var _sq = {
         ]
     },
     "1010024": {
-        "Desc": "Have tea with Lisa (Hidden)",
+        "Desc": "",
         "Talk": [
             [
                 {
@@ -689,7 +689,7 @@ var _sq = {
         ]
     },
     "1010025": {
-        "Desc": "Have tea with Lisa (Hidden)",
+        "Desc": "",
         "Talk": [
             [
                 {
@@ -700,7 +700,7 @@ var _sq = {
         ]
     },
     "1010026": {
-        "Desc": "Hidden Option 1 unlocked (Hidden)",
+        "Desc": "",
         "Talk": [
             [
                 {
@@ -711,7 +711,7 @@ var _sq = {
         ]
     },
     "1010027": {
-        "Desc": "Hidden Option 2 unlocked",
+        "Desc": "",
         "Talk": [
             [
                 {
@@ -857,15 +857,15 @@ var _sq = {
         "Talk": []
     },
     "1010031": {
-        "Desc": "Result: Lisa in a good mood (Hidden)",
+        "Desc": "",
         "Talk": []
     },
     "1010032": {
-        "Desc": "Result: Lisa in an average mood (Hidden)",
+        "Desc": "",
         "Talk": []
     },
     "1010033": {
-        "Desc": "Result: Lisa in a bad mood (Hidden)",
+        "Desc": "",
         "Talk": []
     },
     "1010034": {
@@ -985,23 +985,23 @@ var _sq = {
         "Talk": []
     },
     "1010102": {
-        "Desc": "Reach Target Point 1 (Hidden)",
+        "Desc": "",
         "Talk": []
     },
     "1010103": {
-        "Desc": "Reach Target Point 2 (Hidden)",
+        "Desc": "",
         "Talk": []
     },
     "1010104": {
-        "Desc": "Reach Target Point 3 (Hidden)",
+        "Desc": "",
         "Talk": []
     },
     "1010105": {
-        "Desc": "Reach Target Point 4 (Hidden)",
+        "Desc": "",
         "Talk": []
     },
     "1010106": {
-        "Desc": "Reach Target Point 5 (Hidden)",
+        "Desc": "",
         "Talk": []
     },
     "1010114": {
@@ -1199,7 +1199,7 @@ var _sq = {
         "Talk": []
     },
     "1010108": {
-        "Desc": "Defeat the Order Commander",
+        "Desc": "",
         "Talk": [
             [
                 {
@@ -1306,7 +1306,7 @@ var _sq = {
         "Talk": []
     },
     "1010110": {
-        "Desc": "Talk to Lisa (Hidden)",
+        "Desc": "",
         "Talk": [
             [
                 {

@@ -3659,7 +3659,7 @@ var _sq = {
         ]
     },
     "7303202": {
-        "Desc": "Talk to Araja",
+        "Desc": "",
         "Talk": [
             [
                 {
@@ -6662,7 +6662,7 @@ var _sq = {
         ]
     },
     "7308102": {
-        "Desc": "Talk to Arakavi",
+        "Desc": "",
         "Step": "",
         "Talk": []
     },

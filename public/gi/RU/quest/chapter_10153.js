@@ -259,7 +259,7 @@ var _sq = {
         "Talk": []
     },
     "7407708": {
-        "Desc": "Go to the lower level",
+        "Desc": "",
         "Talk": [
             [
                 {

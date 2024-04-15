@@ -21648,838 +21648,6 @@ var _chaos_2 = [
         ]
     },
     {
-        "_id": 900,
-        "Name": "불사의 약 원정기",
-        "Floors": [
-            {
-                "Floor": 21,
-                "ElemUpper": [
-                    "Phys",
-                    "Elec"
-                ],
-                "ElemLower": [
-                    "Fire",
-                    "Wind",
-                    "Imaginary"
-                ],
-                "TurnNum": 20,
-                "PerfectTurnNum": 8,
-                "Targets": [
-                    "승리 시 남은 라운드 6 이상",
-                    "승리 시 남은 라운드 12 이상",
-                    "전투 불능 캐릭터 0명 이하"
-                ],
-                "HPSingle": 16634,
-                "HPMulti": 4854,
-                "Upper": [
-                    {
-                        "Level": 50,
-                        "EliteGroup": {
-                            "ID": 93,
-                            "HP": 2.3
-                        },
-                        "Monsters": [
-                            [
-                                {
-                                    "ID": 8001010,
-                                    "HP": 2841,
-                                    "SPD": 83,
-                                    "Stance": 1
-                                },
-                                {
-                                    "ID": 8001050,
-                                    "HP": 2841,
-                                    "SPD": 83,
-                                    "Stance": 1
-                                },
-                                {
-                                    "ID": 8001010,
-                                    "HP": 2841,
-                                    "SPD": 83,
-                                    "Stance": 1
-                                },
-                                {
-                                    "ID": 8001050,
-                                    "HP": 2841,
-                                    "SPD": 83,
-                                    "Stance": 1
-                                },
-                                {
-                                    "ID": 8001050,
-                                    "HP": 2841,
-                                    "SPD": 83,
-                                    "Stance": 1
-                                }
-                            ],
-                            [
-                                {
-                                    "ID": 2012010,
-                                    "HP": 7104,
-                                    "SPD": 100,
-                                    "Stance": 2
-                                },
-                                {
-                                    "ID": 2012010,
-                                    "HP": 7104,
-                                    "SPD": 100,
-                                    "Stance": 2
-                                },
-                                {
-                                    "ID": 2012010,
-                                    "HP": 7104,
-                                    "SPD": 100,
-                                    "Stance": 2
-                                },
-                                {
-                                    "ID": 2012010,
-                                    "HP": 7104,
-                                    "SPD": 100,
-                                    "Stance": 2
-                                }
-                            ],
-                            [
-                                {
-                                    "ID": 8002010,
-                                    "HP": 8998,
-                                    "SPD": 120,
-                                    "Stance": 2
-                                },
-                                {
-                                    "ID": 8002010,
-                                    "HP": 8998,
-                                    "SPD": 120,
-                                    "Stance": 2
-                                },
-                                {
-                                    "ID": 8002010,
-                                    "HP": 8998,
-                                    "SPD": 120,
-                                    "Stance": 2
-                                }
-                            ]
-                        ]
-                    }
-                ],
-                "Lower": [
-                    {
-                        "Level": 50,
-                        "EliteGroup": {
-                            "ID": 93,
-                            "HP": 2.3
-                        },
-                        "Monsters": [
-                            [
-                                {
-                                    "ID": 8001020,
-                                    "HP": 2841,
-                                    "SPD": 83,
-                                    "Stance": 1
-                                },
-                                {
-                                    "ID": 8001020,
-                                    "HP": 2841,
-                                    "SPD": 83,
-                                    "Stance": 1
-                                },
-                                {
-                                    "ID": 8001040,
-                                    "HP": 2841,
-                                    "SPD": 83,
-                                    "Stance": 1
-                                },
-                                {
-                                    "ID": 8001020,
-                                    "HP": 2841,
-                                    "SPD": 83,
-                                    "Stance": 1
-                                },
-                                {
-                                    "ID": 8001040,
-                                    "HP": 2841,
-                                    "SPD": 83,
-                                    "Stance": 1
-                                }
-                            ],
-                            [
-                                {
-                                    "ID": 2022050,
-                                    "HP": 9472,
-                                    "SPD": 100,
-                                    "Stance": 3
-                                },
-                                {
-                                    "ID": 2022050,
-                                    "HP": 9472,
-                                    "SPD": 100,
-                                    "Stance": 3
-                                }
-                            ],
-                            [
-                                {
-                                    "ID": 2002010,
-                                    "HP": 7577,
-                                    "SPD": 120,
-                                    "Stance": 2
-                                },
-                                {
-                                    "ID": 2002010,
-                                    "HP": 7577,
-                                    "SPD": 120,
-                                    "Stance": 2
-                                },
-                                {
-                                    "ID": 2002010,
-                                    "HP": 7577,
-                                    "SPD": 120,
-                                    "Stance": 2
-                                },
-                                {
-                                    "ID": 2002010,
-                                    "HP": 7577,
-                                    "SPD": 120,
-                                    "Stance": 2
-                                }
-                            ]
-                        ]
-                    }
-                ],
-                "Buff": {
-                    "Name": "기억의 와류",
-                    "Desc": "적이 받는 피해를 <color style='color:#f29e38;'>모든 적이 분담</color>한다. 아군이 <color style='color:#f29e38;'>범위 공격 혹은 확산 스킬</color> 발동 시 가하는 피해가 <color style='color:#f29e38;'>50.0%</color> 증가한다"
-                }
-            },
-            {
-                "Floor": 22,
-                "ElemUpper": [
-                    "Elec",
-                    "Wind",
-                    "Quantum"
-                ],
-                "ElemLower": [
-                    "Elec",
-                    "Wind",
-                    "Imaginary"
-                ],
-                "TurnNum": 20,
-                "PerfectTurnNum": 8,
-                "Targets": [
-                    "승리 시 남은 라운드 6 이상",
-                    "승리 시 남은 라운드 12 이상",
-                    "전투 불능 캐릭터 0명 이하"
-                ],
-                "HPSingle": 43395,
-                "HPMulti": 26478,
-                "Upper": [
-                    {
-                        "Level": 60,
-                        "EliteGroup": {
-                            "ID": 85,
-                            "HP": 1.5
-                        },
-                        "Monsters": [
-                            [
-                                {
-                                    "ID": 2012010,
-                                    "HP": 11033,
-                                    "SPD": 100,
-                                    "Stance": 2
-                                },
-                                {
-                                    "ID": 2022060,
-                                    "HP": 16181,
-                                    "SPD": 83,
-                                    "Stance": 3
-                                },
-                                {
-                                    "ID": 2012010,
-                                    "HP": 11033,
-                                    "SPD": 100,
-                                    "Stance": 2
-                                },
-                                {
-                                    "ID": 2022060,
-                                    "HP": 16181,
-                                    "SPD": 83,
-                                    "Stance": 3
-                                }
-                            ],
-                            [
-                                {
-                                    "ID": 2013010,
-                                    "HP": 73550,
-                                    "SPD": 100,
-                                    "Stance": 10
-                                },
-                                {
-                                    "ID": 2013010,
-                                    "HP": 73550,
-                                    "SPD": 100,
-                                    "Stance": 10
-                                }
-                            ]
-                        ]
-                    }
-                ],
-                "Lower": [
-                    {
-                        "Level": 60,
-                        "EliteGroup": {
-                            "ID": 85,
-                            "HP": 1.5
-                        },
-                        "Monsters": [
-                            [
-                                {
-                                    "ID": 2002010,
-                                    "HP": 11768,
-                                    "SPD": 120,
-                                    "Stance": 2
-                                },
-                                {
-                                    "ID": 2002010,
-                                    "HP": 11768,
-                                    "SPD": 120,
-                                    "Stance": 2
-                                },
-                                {
-                                    "ID": 2002010,
-                                    "HP": 11768,
-                                    "SPD": 120,
-                                    "Stance": 2
-                                }
-                            ],
-                            [
-                                {
-                                    "ID": 2004020,
-                                    "HP": 110325,
-                                    "SPD": 120,
-                                    "Stance": 16
-                                }
-                            ]
-                        ]
-                    }
-                ],
-                "Buff": {
-                    "Name": "기억의 와류",
-                    "Desc": "모든 적이 받는 <color style='color:#f29e38;'>지속 피해</color>가 <color style='color:#f29e38;'>50.0%</color> 증가한다.<br>라운드가 시작될 때마다 높은 확률로 적에게 <color style='color:#f29e38;'>열상</color>, <color style='color:#f29e38;'>감전</color>, <color style='color:#f29e38;'>연소</color>, <color style='color:#f29e38;'>풍화</color> 상태를 부여한다. 지속 시간: <color style='color:#f29e38;'>2.0</color>턴"
-                }
-            },
-            {
-                "Floor": 23,
-                "ElemUpper": [
-                    "Phys",
-                    "Elec",
-                    "Quantum"
-                ],
-                "ElemLower": [
-                    "Wind"
-                ],
-                "TurnNum": 20,
-                "PerfectTurnNum": 8,
-                "Targets": [
-                    "승리 시 남은 라운드 6 이상",
-                    "승리 시 남은 라운드 12 이상",
-                    "전투 불능 캐릭터 0명 이하"
-                ],
-                "HPSingle": 53776,
-                "HPMulti": 34783,
-                "Upper": [
-                    {
-                        "Level": 70,
-                        "Monsters": [
-                            [
-                                {
-                                    "ID": 202202003,
-                                    "HP": 12367,
-                                    "SPD": 130,
-                                    "Stance": 3
-                                },
-                                {
-                                    "ID": 202202003,
-                                    "HP": 12367,
-                                    "SPD": 130,
-                                    "Stance": 3
-                                },
-                                {
-                                    "ID": 202202003,
-                                    "HP": 12367,
-                                    "SPD": 130,
-                                    "Stance": 3
-                                }
-                            ],
-                            [
-                                {
-                                    "ID": 201301002,
-                                    "HP": 150175,
-                                    "SPD": 110,
-                                    "Stance": 10
-                                }
-                            ]
-                        ]
-                    }
-                ],
-                "Lower": [
-                    {
-                        "Level": 70,
-                        "Monsters": [
-                            [
-                                {
-                                    "ID": 8012030,
-                                    "HP": 18551,
-                                    "SPD": 110,
-                                    "Stance": 3
-                                },
-                                {
-                                    "ID": 8012020,
-                                    "HP": 15901,
-                                    "SPD": 132,
-                                    "Stance": 2
-                                },
-                                {
-                                    "ID": 8012030,
-                                    "HP": 18551,
-                                    "SPD": 110,
-                                    "Stance": 3
-                                },
-                                {
-                                    "ID": 8012010,
-                                    "HP": 13251,
-                                    "SPD": 110,
-                                    "Stance": 2
-                                }
-                            ],
-                            [
-                                {
-                                    "ID": 8013010,
-                                    "HP": 97172,
-                                    "SPD": 110,
-                                    "Stance": 10
-                                },
-                                {
-                                    "ID": 202302001,
-                                    "HP": 79504,
-                                    "SPD": 158,
-                                    "Stance": 8
-                                }
-                            ]
-                        ]
-                    }
-                ],
-                "Buff": {
-                    "Name": "기억의 와류",
-                    "Desc": "아군이 <color style='color:#f29e38;'>일반 공격</color> 발동 후 자신 및 인접한 아군이 가하는 피해가 <color style='color:#f29e38;'>50.0%</color> 증가하고, 받는 피해가 <color style='color:#f29e38;'>50.0%</color> 감소한다. 지속 시간: <color style='color:#f29e38;'>1.0</color>턴"
-                }
-            },
-            {
-                "Floor": 24,
-                "ElemUpper": [
-                    "Quantum"
-                ],
-                "ElemLower": [
-                    "Fire",
-                    "Ice",
-                    "Quantum"
-                ],
-                "TurnNum": 20,
-                "PerfectTurnNum": 8,
-                "Targets": [
-                    "승리 시 남은 라운드 6 이상",
-                    "승리 시 남은 라운드 12 이상",
-                    "전투 불능 캐릭터 0명 이하"
-                ],
-                "HPSingle": 136910,
-                "HPMulti": 75174,
-                "Upper": [
-                    {
-                        "Level": 80,
-                        "EliteGroup": {
-                            "ID": 83,
-                            "HP": 1.3
-                        },
-                        "Monsters": [
-                            [
-                                {
-                                    "ID": 800101006,
-                                    "HP": 29526,
-                                    "SPD": 137,
-                                    "Stance": 1
-                                },
-                                {
-                                    "ID": 800105001,
-                                    "HP": 29526,
-                                    "SPD": 137,
-                                    "Stance": 1
-                                },
-                                {
-                                    "ID": 800105001,
-                                    "HP": 29526,
-                                    "SPD": 137,
-                                    "Stance": 1
-                                },
-                                {
-                                    "ID": 800101006,
-                                    "HP": 29526,
-                                    "SPD": 137,
-                                    "Stance": 1
-                                },
-                                {
-                                    "ID": 800105001,
-                                    "HP": 29526,
-                                    "SPD": 137,
-                                    "Stance": 1
-                                }
-                            ],
-                            [
-                                {
-                                    "ID": 800104001,
-                                    "HP": 29526,
-                                    "SPD": 137,
-                                    "Stance": 1
-                                },
-                                {
-                                    "ID": 800102008,
-                                    "HP": 29526,
-                                    "SPD": 137,
-                                    "Stance": 1
-                                },
-                                {
-                                    "ID": 800102008,
-                                    "HP": 29526,
-                                    "SPD": 137,
-                                    "Stance": 1
-                                },
-                                {
-                                    "ID": 800104001,
-                                    "HP": 29526,
-                                    "SPD": 137,
-                                    "Stance": 1
-                                },
-                                {
-                                    "ID": 800104001,
-                                    "HP": 29526,
-                                    "SPD": 137,
-                                    "Stance": 1
-                                }
-                            ],
-                            [
-                                {
-                                    "ID": 8003010,
-                                    "HP": 178945,
-                                    "SPD": 120,
-                                    "Stance": 10
-                                },
-                                {
-                                    "ID": 8003020,
-                                    "HP": 178945,
-                                    "SPD": 144,
-                                    "Stance": 10
-                                }
-                            ]
-                        ]
-                    }
-                ],
-                "Lower": [
-                    {
-                        "Level": 80,
-                        "EliteGroup": {
-                            "ID": 81,
-                            "HP": 1.1
-                        },
-                        "Monsters": [
-                            [
-                                {
-                                    "ID": 2022070,
-                                    "HP": 24226,
-                                    "SPD": 120,
-                                    "Stance": 3
-                                },
-                                {
-                                    "ID": 2022090,
-                                    "HP": 30283,
-                                    "SPD": 120,
-                                    "Stance": 3
-                                },
-                                {
-                                    "ID": 2022090,
-                                    "HP": 30283,
-                                    "SPD": 120,
-                                    "Stance": 3
-                                },
-                                {
-                                    "ID": 2022070,
-                                    "HP": 24226,
-                                    "SPD": 120,
-                                    "Stance": 3
-                                }
-                            ],
-                            [
-                                {
-                                    "ID": 2024010,
-                                    "HP": 166557,
-                                    "HPCount": 2,
-                                    "SPD": 138,
-                                    "Stance": 14
-                                }
-                            ]
-                        ]
-                    }
-                ],
-                "Buff": {
-                    "Name": "기억의 와류",
-                    "Desc": "아군이 <color style='color:#f29e38;'>필살기</color>나 <color style='color:#f29e38;'>추가 공격</color> 발동 후, 피격된 적에게 <color style='color:#f29e38;'>고정 수치의 피해</color>를 추가로 가한다"
-                }
-            },
-            {
-                "Floor": 25,
-                "ElemUpper": [
-                    "Ice",
-                    "Wind",
-                    "Imaginary"
-                ],
-                "ElemLower": [
-                    "Fire",
-                    "Ice",
-                    "Wind"
-                ],
-                "TurnNum": 20,
-                "PerfectTurnNum": 8,
-                "Targets": [
-                    "승리 시 남은 라운드 6 이상",
-                    "승리 시 남은 라운드 12 이상",
-                    "전투 불능 캐릭터 0명 이하"
-                ],
-                "HPSingle": 79664,
-                "HPMulti": 59529,
-                "Upper": [
-                    {
-                        "Level": 85,
-                        "Monsters": [
-                            [
-                                {
-                                    "ID": 2022010,
-                                    "HP": 21010,
-                                    "SPD": 100,
-                                    "Stance": 2
-                                },
-                                {
-                                    "ID": 2022010,
-                                    "HP": 21010,
-                                    "SPD": 100,
-                                    "Stance": 2
-                                },
-                                {
-                                    "ID": 2022010,
-                                    "HP": 21010,
-                                    "SPD": 100,
-                                    "Stance": 2
-                                }
-                            ],
-                            [
-                                {
-                                    "ID": 202301008,
-                                    "HP": 210102,
-                                    "SPD": 144,
-                                    "Stance": 12
-                                }
-                            ]
-                        ]
-                    }
-                ],
-                "Lower": [
-                    {
-                        "Level": 85,
-                        "Monsters": [
-                            [
-                                {
-                                    "ID": 2022050,
-                                    "HP": 35017,
-                                    "SPD": 120,
-                                    "Stance": 3
-                                },
-                                {
-                                    "ID": 2022040,
-                                    "HP": 28014,
-                                    "SPD": 142,
-                                    "Stance": 3
-                                },
-                                {
-                                    "ID": 2022050,
-                                    "HP": 35017,
-                                    "SPD": 120,
-                                    "Stance": 3
-                                }
-                            ],
-                            [
-                                {
-                                    "ID": 2022040,
-                                    "HP": 28014,
-                                    "SPD": 142,
-                                    "Stance": 3
-                                },
-                                {
-                                    "ID": 2023020,
-                                    "HP": 210102,
-                                    "SPD": 173,
-                                    "Stance": 12
-                                },
-                                {
-                                    "ID": 2022040,
-                                    "HP": 28014,
-                                    "SPD": 142,
-                                    "Stance": 3
-                                }
-                            ]
-                        ]
-                    }
-                ],
-                "Buff": {
-                    "Name": "기억의 와류",
-                    "Desc": "라운드가 시작될 때마다 <color style='color:#f29e38;'>마각의 몸 병사</color> 또는 <color style='color:#f29e38;'>풍요의 요수•누금</color> 2명을 소환한다.<br>적이 처치된 후 모든 적에게 <color style='color:#f29e38;'>고정 수치의 피해</color>를 가한다"
-                }
-            },
-            {
-                "Floor": 26,
-                "ElemUpper": [
-                    "Phys",
-                    "Ice",
-                    "Elec"
-                ],
-                "ElemLower": [
-                    "Phys",
-                    "Wind",
-                    "Imaginary"
-                ],
-                "TurnNum": 20,
-                "PerfectTurnNum": 8,
-                "Targets": [
-                    "승리 시 남은 라운드 6 이상",
-                    "승리 시 남은 라운드 12 이상",
-                    "전투 불능 캐릭터 0명 이하"
-                ],
-                "HPSingle": 388370,
-                "HPMulti": 191710,
-                "Upper": [
-                    {
-                        "Level": 90,
-                        "EliteGroup": {
-                            "ID": 82,
-                            "HP": 1.2
-                        },
-                        "Monsters": [
-                            [
-                                {
-                                    "ID": 2012010,
-                                    "HP": 39596,
-                                    "SPD": 132,
-                                    "Stance": 2
-                                },
-                                {
-                                    "ID": 2022010,
-                                    "HP": 31677,
-                                    "SPD": 110,
-                                    "Stance": 2
-                                },
-                                {
-                                    "ID": 2012010,
-                                    "HP": 39596,
-                                    "SPD": 132,
-                                    "Stance": 2
-                                },
-                                {
-                                    "ID": 2022010,
-                                    "HP": 31677,
-                                    "SPD": 110,
-                                    "Stance": 2
-                                }
-                            ],
-                            [
-                                {
-                                    "ID": 201201003,
-                                    "HP": 47515,
-                                    "SPD": 132,
-                                    "Stance": 2
-                                },
-                                {
-                                    "ID": 202303001,
-                                    "HP": 791918,
-                                    "SPD": 158,
-                                    "Stance": 14
-                                },
-                                {
-                                    "ID": 201201003,
-                                    "HP": 47515,
-                                    "SPD": 132,
-                                    "Stance": 2
-                                }
-                            ]
-                        ]
-                    }
-                ],
-                "Lower": [
-                    {
-                        "Level": 90,
-                        "EliteGroup": {
-                            "ID": 82,
-                            "HP": 1.2
-                        },
-                        "Monsters": [
-                            [
-                                {
-                                    "ID": 2002010,
-                                    "HP": 42236,
-                                    "SPD": 158,
-                                    "Stance": 2
-                                },
-                                {
-                                    "ID": 2012010,
-                                    "HP": 39596,
-                                    "SPD": 132,
-                                    "Stance": 2
-                                },
-                                {
-                                    "ID": 2002010,
-                                    "HP": 42236,
-                                    "SPD": 158,
-                                    "Stance": 2
-                                },
-                                {
-                                    "ID": 2012010,
-                                    "HP": 39596,
-                                    "SPD": 132,
-                                    "Stance": 2
-                                }
-                            ],
-                            [
-                                {
-                                    "ID": 201102001,
-                                    "HP": 659932,
-                                    "SPD": 147,
-                                    "Stance": 2
-                                },
-                                {
-                                    "ID": 200401003,
-                                    "HP": 593939,
-                                    "SPD": 157,
-                                    "Stance": 15
-                                },
-                                {
-                                    "ID": 201101001,
-                                    "HP": 659932,
-                                    "SPD": 147,
-                                    "Stance": 2
-                                }
-                            ]
-                        ]
-                    }
-                ],
-                "Buff": {
-                    "Name": "기억의 와류",
-                    "Desc": "아군이 아군 임의의 목표에게 <color style='color:#f29e38;'>전투 스킬 발동</color> 후 해당 목표의 <color style='color:#f29e38;'>디버프 효과</color> 1개가 해제된다. 아군의 <color style='color:#f29e38;'>디버프 효과</color>가 1개 해제될 때마다 모든 아군이 가하는 피해가 <color style='color:#f29e38;'>20.0%</color> 증가한다. 해당 효과 최대 중첩수: <color style='color:#f29e38;'>10.0</color>스택<br>최종 웨이브에서 <color style='color:#f29e38;'>정예 수준 이상의 적</color>을 처치하면 바로 승리한다"
-                }
-            }
-        ]
-    },
-    {
         "_id": 100,
         "Name": "영원의 도시에 남겨진 비밀",
         "Floors": [
@@ -23883,6 +23051,838 @@ var _chaos_2 = [
                 "Buff": {
                     "Name": "기억의 와류",
                     "Desc": "라운드가 시작될 때마다 모든 적이 받는 피해가 <color style='color:#f29e38;'>35.0%</color> 증가한다. 해당 효과는 적이 다음 행동을 할 때까지 지속된다"
+                }
+            }
+        ]
+    },
+    {
+        "_id": 900,
+        "Name": "불사의 약 원정기",
+        "Floors": [
+            {
+                "Floor": 21,
+                "ElemUpper": [
+                    "Phys",
+                    "Elec"
+                ],
+                "ElemLower": [
+                    "Fire",
+                    "Wind",
+                    "Imaginary"
+                ],
+                "TurnNum": 20,
+                "PerfectTurnNum": 8,
+                "Targets": [
+                    "승리 시 남은 라운드 6 이상",
+                    "승리 시 남은 라운드 12 이상",
+                    "전투 불능 캐릭터 0명 이하"
+                ],
+                "HPSingle": 16634,
+                "HPMulti": 4854,
+                "Upper": [
+                    {
+                        "Level": 50,
+                        "EliteGroup": {
+                            "ID": 93,
+                            "HP": 2.3
+                        },
+                        "Monsters": [
+                            [
+                                {
+                                    "ID": 8001010,
+                                    "HP": 2841,
+                                    "SPD": 83,
+                                    "Stance": 1
+                                },
+                                {
+                                    "ID": 8001050,
+                                    "HP": 2841,
+                                    "SPD": 83,
+                                    "Stance": 1
+                                },
+                                {
+                                    "ID": 8001010,
+                                    "HP": 2841,
+                                    "SPD": 83,
+                                    "Stance": 1
+                                },
+                                {
+                                    "ID": 8001050,
+                                    "HP": 2841,
+                                    "SPD": 83,
+                                    "Stance": 1
+                                },
+                                {
+                                    "ID": 8001050,
+                                    "HP": 2841,
+                                    "SPD": 83,
+                                    "Stance": 1
+                                }
+                            ],
+                            [
+                                {
+                                    "ID": 2012010,
+                                    "HP": 7104,
+                                    "SPD": 100,
+                                    "Stance": 2
+                                },
+                                {
+                                    "ID": 2012010,
+                                    "HP": 7104,
+                                    "SPD": 100,
+                                    "Stance": 2
+                                },
+                                {
+                                    "ID": 2012010,
+                                    "HP": 7104,
+                                    "SPD": 100,
+                                    "Stance": 2
+                                },
+                                {
+                                    "ID": 2012010,
+                                    "HP": 7104,
+                                    "SPD": 100,
+                                    "Stance": 2
+                                }
+                            ],
+                            [
+                                {
+                                    "ID": 8002010,
+                                    "HP": 8998,
+                                    "SPD": 120,
+                                    "Stance": 2
+                                },
+                                {
+                                    "ID": 8002010,
+                                    "HP": 8998,
+                                    "SPD": 120,
+                                    "Stance": 2
+                                },
+                                {
+                                    "ID": 8002010,
+                                    "HP": 8998,
+                                    "SPD": 120,
+                                    "Stance": 2
+                                }
+                            ]
+                        ]
+                    }
+                ],
+                "Lower": [
+                    {
+                        "Level": 50,
+                        "EliteGroup": {
+                            "ID": 93,
+                            "HP": 2.3
+                        },
+                        "Monsters": [
+                            [
+                                {
+                                    "ID": 8001020,
+                                    "HP": 2841,
+                                    "SPD": 83,
+                                    "Stance": 1
+                                },
+                                {
+                                    "ID": 8001020,
+                                    "HP": 2841,
+                                    "SPD": 83,
+                                    "Stance": 1
+                                },
+                                {
+                                    "ID": 8001040,
+                                    "HP": 2841,
+                                    "SPD": 83,
+                                    "Stance": 1
+                                },
+                                {
+                                    "ID": 8001020,
+                                    "HP": 2841,
+                                    "SPD": 83,
+                                    "Stance": 1
+                                },
+                                {
+                                    "ID": 8001040,
+                                    "HP": 2841,
+                                    "SPD": 83,
+                                    "Stance": 1
+                                }
+                            ],
+                            [
+                                {
+                                    "ID": 2022050,
+                                    "HP": 9472,
+                                    "SPD": 100,
+                                    "Stance": 3
+                                },
+                                {
+                                    "ID": 2022050,
+                                    "HP": 9472,
+                                    "SPD": 100,
+                                    "Stance": 3
+                                }
+                            ],
+                            [
+                                {
+                                    "ID": 2002010,
+                                    "HP": 7577,
+                                    "SPD": 120,
+                                    "Stance": 2
+                                },
+                                {
+                                    "ID": 2002010,
+                                    "HP": 7577,
+                                    "SPD": 120,
+                                    "Stance": 2
+                                },
+                                {
+                                    "ID": 2002010,
+                                    "HP": 7577,
+                                    "SPD": 120,
+                                    "Stance": 2
+                                },
+                                {
+                                    "ID": 2002010,
+                                    "HP": 7577,
+                                    "SPD": 120,
+                                    "Stance": 2
+                                }
+                            ]
+                        ]
+                    }
+                ],
+                "Buff": {
+                    "Name": "기억의 와류",
+                    "Desc": "적이 받는 피해를 <color style='color:#f29e38;'>모든 적이 분담</color>한다. 아군이 <color style='color:#f29e38;'>범위 공격 혹은 확산 스킬</color> 발동 시 가하는 피해가 <color style='color:#f29e38;'>50.0%</color> 증가한다"
+                }
+            },
+            {
+                "Floor": 22,
+                "ElemUpper": [
+                    "Elec",
+                    "Wind",
+                    "Quantum"
+                ],
+                "ElemLower": [
+                    "Elec",
+                    "Wind",
+                    "Imaginary"
+                ],
+                "TurnNum": 20,
+                "PerfectTurnNum": 8,
+                "Targets": [
+                    "승리 시 남은 라운드 6 이상",
+                    "승리 시 남은 라운드 12 이상",
+                    "전투 불능 캐릭터 0명 이하"
+                ],
+                "HPSingle": 43395,
+                "HPMulti": 26478,
+                "Upper": [
+                    {
+                        "Level": 60,
+                        "EliteGroup": {
+                            "ID": 85,
+                            "HP": 1.5
+                        },
+                        "Monsters": [
+                            [
+                                {
+                                    "ID": 2012010,
+                                    "HP": 11033,
+                                    "SPD": 100,
+                                    "Stance": 2
+                                },
+                                {
+                                    "ID": 2022060,
+                                    "HP": 16181,
+                                    "SPD": 83,
+                                    "Stance": 3
+                                },
+                                {
+                                    "ID": 2012010,
+                                    "HP": 11033,
+                                    "SPD": 100,
+                                    "Stance": 2
+                                },
+                                {
+                                    "ID": 2022060,
+                                    "HP": 16181,
+                                    "SPD": 83,
+                                    "Stance": 3
+                                }
+                            ],
+                            [
+                                {
+                                    "ID": 2013010,
+                                    "HP": 73550,
+                                    "SPD": 100,
+                                    "Stance": 10
+                                },
+                                {
+                                    "ID": 2013010,
+                                    "HP": 73550,
+                                    "SPD": 100,
+                                    "Stance": 10
+                                }
+                            ]
+                        ]
+                    }
+                ],
+                "Lower": [
+                    {
+                        "Level": 60,
+                        "EliteGroup": {
+                            "ID": 85,
+                            "HP": 1.5
+                        },
+                        "Monsters": [
+                            [
+                                {
+                                    "ID": 2002010,
+                                    "HP": 11768,
+                                    "SPD": 120,
+                                    "Stance": 2
+                                },
+                                {
+                                    "ID": 2002010,
+                                    "HP": 11768,
+                                    "SPD": 120,
+                                    "Stance": 2
+                                },
+                                {
+                                    "ID": 2002010,
+                                    "HP": 11768,
+                                    "SPD": 120,
+                                    "Stance": 2
+                                }
+                            ],
+                            [
+                                {
+                                    "ID": 2004020,
+                                    "HP": 110325,
+                                    "SPD": 120,
+                                    "Stance": 16
+                                }
+                            ]
+                        ]
+                    }
+                ],
+                "Buff": {
+                    "Name": "기억의 와류",
+                    "Desc": "모든 적이 받는 <color style='color:#f29e38;'>지속 피해</color>가 <color style='color:#f29e38;'>50.0%</color> 증가한다.<br>라운드가 시작될 때마다 높은 확률로 적에게 <color style='color:#f29e38;'>열상</color>, <color style='color:#f29e38;'>감전</color>, <color style='color:#f29e38;'>연소</color>, <color style='color:#f29e38;'>풍화</color> 상태를 부여한다. 지속 시간: <color style='color:#f29e38;'>2.0</color>턴"
+                }
+            },
+            {
+                "Floor": 23,
+                "ElemUpper": [
+                    "Phys",
+                    "Elec",
+                    "Quantum"
+                ],
+                "ElemLower": [
+                    "Wind"
+                ],
+                "TurnNum": 20,
+                "PerfectTurnNum": 8,
+                "Targets": [
+                    "승리 시 남은 라운드 6 이상",
+                    "승리 시 남은 라운드 12 이상",
+                    "전투 불능 캐릭터 0명 이하"
+                ],
+                "HPSingle": 53776,
+                "HPMulti": 34783,
+                "Upper": [
+                    {
+                        "Level": 70,
+                        "Monsters": [
+                            [
+                                {
+                                    "ID": 202202003,
+                                    "HP": 12367,
+                                    "SPD": 130,
+                                    "Stance": 3
+                                },
+                                {
+                                    "ID": 202202003,
+                                    "HP": 12367,
+                                    "SPD": 130,
+                                    "Stance": 3
+                                },
+                                {
+                                    "ID": 202202003,
+                                    "HP": 12367,
+                                    "SPD": 130,
+                                    "Stance": 3
+                                }
+                            ],
+                            [
+                                {
+                                    "ID": 201301002,
+                                    "HP": 150175,
+                                    "SPD": 110,
+                                    "Stance": 10
+                                }
+                            ]
+                        ]
+                    }
+                ],
+                "Lower": [
+                    {
+                        "Level": 70,
+                        "Monsters": [
+                            [
+                                {
+                                    "ID": 8012030,
+                                    "HP": 18551,
+                                    "SPD": 110,
+                                    "Stance": 3
+                                },
+                                {
+                                    "ID": 8012020,
+                                    "HP": 15901,
+                                    "SPD": 132,
+                                    "Stance": 2
+                                },
+                                {
+                                    "ID": 8012030,
+                                    "HP": 18551,
+                                    "SPD": 110,
+                                    "Stance": 3
+                                },
+                                {
+                                    "ID": 8012010,
+                                    "HP": 13251,
+                                    "SPD": 110,
+                                    "Stance": 2
+                                }
+                            ],
+                            [
+                                {
+                                    "ID": 8013010,
+                                    "HP": 97172,
+                                    "SPD": 110,
+                                    "Stance": 10
+                                },
+                                {
+                                    "ID": 202302001,
+                                    "HP": 79504,
+                                    "SPD": 158,
+                                    "Stance": 8
+                                }
+                            ]
+                        ]
+                    }
+                ],
+                "Buff": {
+                    "Name": "기억의 와류",
+                    "Desc": "아군이 <color style='color:#f29e38;'>일반 공격</color> 발동 후 자신 및 인접한 아군이 가하는 피해가 <color style='color:#f29e38;'>50.0%</color> 증가하고, 받는 피해가 <color style='color:#f29e38;'>50.0%</color> 감소한다. 지속 시간: <color style='color:#f29e38;'>1.0</color>턴"
+                }
+            },
+            {
+                "Floor": 24,
+                "ElemUpper": [
+                    "Quantum"
+                ],
+                "ElemLower": [
+                    "Fire",
+                    "Ice",
+                    "Quantum"
+                ],
+                "TurnNum": 20,
+                "PerfectTurnNum": 8,
+                "Targets": [
+                    "승리 시 남은 라운드 6 이상",
+                    "승리 시 남은 라운드 12 이상",
+                    "전투 불능 캐릭터 0명 이하"
+                ],
+                "HPSingle": 136910,
+                "HPMulti": 75174,
+                "Upper": [
+                    {
+                        "Level": 80,
+                        "EliteGroup": {
+                            "ID": 83,
+                            "HP": 1.3
+                        },
+                        "Monsters": [
+                            [
+                                {
+                                    "ID": 800101006,
+                                    "HP": 29526,
+                                    "SPD": 137,
+                                    "Stance": 1
+                                },
+                                {
+                                    "ID": 800105001,
+                                    "HP": 29526,
+                                    "SPD": 137,
+                                    "Stance": 1
+                                },
+                                {
+                                    "ID": 800105001,
+                                    "HP": 29526,
+                                    "SPD": 137,
+                                    "Stance": 1
+                                },
+                                {
+                                    "ID": 800101006,
+                                    "HP": 29526,
+                                    "SPD": 137,
+                                    "Stance": 1
+                                },
+                                {
+                                    "ID": 800105001,
+                                    "HP": 29526,
+                                    "SPD": 137,
+                                    "Stance": 1
+                                }
+                            ],
+                            [
+                                {
+                                    "ID": 800104001,
+                                    "HP": 29526,
+                                    "SPD": 137,
+                                    "Stance": 1
+                                },
+                                {
+                                    "ID": 800102008,
+                                    "HP": 29526,
+                                    "SPD": 137,
+                                    "Stance": 1
+                                },
+                                {
+                                    "ID": 800102008,
+                                    "HP": 29526,
+                                    "SPD": 137,
+                                    "Stance": 1
+                                },
+                                {
+                                    "ID": 800104001,
+                                    "HP": 29526,
+                                    "SPD": 137,
+                                    "Stance": 1
+                                },
+                                {
+                                    "ID": 800104001,
+                                    "HP": 29526,
+                                    "SPD": 137,
+                                    "Stance": 1
+                                }
+                            ],
+                            [
+                                {
+                                    "ID": 8003010,
+                                    "HP": 178945,
+                                    "SPD": 120,
+                                    "Stance": 10
+                                },
+                                {
+                                    "ID": 8003020,
+                                    "HP": 178945,
+                                    "SPD": 144,
+                                    "Stance": 10
+                                }
+                            ]
+                        ]
+                    }
+                ],
+                "Lower": [
+                    {
+                        "Level": 80,
+                        "EliteGroup": {
+                            "ID": 81,
+                            "HP": 1.1
+                        },
+                        "Monsters": [
+                            [
+                                {
+                                    "ID": 2022070,
+                                    "HP": 24226,
+                                    "SPD": 120,
+                                    "Stance": 3
+                                },
+                                {
+                                    "ID": 2022090,
+                                    "HP": 30283,
+                                    "SPD": 120,
+                                    "Stance": 3
+                                },
+                                {
+                                    "ID": 2022090,
+                                    "HP": 30283,
+                                    "SPD": 120,
+                                    "Stance": 3
+                                },
+                                {
+                                    "ID": 2022070,
+                                    "HP": 24226,
+                                    "SPD": 120,
+                                    "Stance": 3
+                                }
+                            ],
+                            [
+                                {
+                                    "ID": 2024010,
+                                    "HP": 166557,
+                                    "HPCount": 2,
+                                    "SPD": 138,
+                                    "Stance": 14
+                                }
+                            ]
+                        ]
+                    }
+                ],
+                "Buff": {
+                    "Name": "기억의 와류",
+                    "Desc": "아군이 <color style='color:#f29e38;'>필살기</color>나 <color style='color:#f29e38;'>추가 공격</color> 발동 후, 피격된 적에게 <color style='color:#f29e38;'>고정 수치의 피해</color>를 추가로 가한다"
+                }
+            },
+            {
+                "Floor": 25,
+                "ElemUpper": [
+                    "Ice",
+                    "Wind",
+                    "Imaginary"
+                ],
+                "ElemLower": [
+                    "Fire",
+                    "Ice",
+                    "Wind"
+                ],
+                "TurnNum": 20,
+                "PerfectTurnNum": 8,
+                "Targets": [
+                    "승리 시 남은 라운드 6 이상",
+                    "승리 시 남은 라운드 12 이상",
+                    "전투 불능 캐릭터 0명 이하"
+                ],
+                "HPSingle": 79664,
+                "HPMulti": 59529,
+                "Upper": [
+                    {
+                        "Level": 85,
+                        "Monsters": [
+                            [
+                                {
+                                    "ID": 2022010,
+                                    "HP": 21010,
+                                    "SPD": 100,
+                                    "Stance": 2
+                                },
+                                {
+                                    "ID": 2022010,
+                                    "HP": 21010,
+                                    "SPD": 100,
+                                    "Stance": 2
+                                },
+                                {
+                                    "ID": 2022010,
+                                    "HP": 21010,
+                                    "SPD": 100,
+                                    "Stance": 2
+                                }
+                            ],
+                            [
+                                {
+                                    "ID": 202301008,
+                                    "HP": 210102,
+                                    "SPD": 144,
+                                    "Stance": 12
+                                }
+                            ]
+                        ]
+                    }
+                ],
+                "Lower": [
+                    {
+                        "Level": 85,
+                        "Monsters": [
+                            [
+                                {
+                                    "ID": 2022050,
+                                    "HP": 35017,
+                                    "SPD": 120,
+                                    "Stance": 3
+                                },
+                                {
+                                    "ID": 2022040,
+                                    "HP": 28014,
+                                    "SPD": 142,
+                                    "Stance": 3
+                                },
+                                {
+                                    "ID": 2022050,
+                                    "HP": 35017,
+                                    "SPD": 120,
+                                    "Stance": 3
+                                }
+                            ],
+                            [
+                                {
+                                    "ID": 2022040,
+                                    "HP": 28014,
+                                    "SPD": 142,
+                                    "Stance": 3
+                                },
+                                {
+                                    "ID": 2023020,
+                                    "HP": 210102,
+                                    "SPD": 173,
+                                    "Stance": 12
+                                },
+                                {
+                                    "ID": 2022040,
+                                    "HP": 28014,
+                                    "SPD": 142,
+                                    "Stance": 3
+                                }
+                            ]
+                        ]
+                    }
+                ],
+                "Buff": {
+                    "Name": "기억의 와류",
+                    "Desc": "라운드가 시작될 때마다 <color style='color:#f29e38;'>마각의 몸 병사</color> 또는 <color style='color:#f29e38;'>풍요의 요수•누금</color> 2명을 소환한다.<br>적이 처치된 후 모든 적에게 <color style='color:#f29e38;'>고정 수치의 피해</color>를 가한다"
+                }
+            },
+            {
+                "Floor": 26,
+                "ElemUpper": [
+                    "Phys",
+                    "Ice",
+                    "Elec"
+                ],
+                "ElemLower": [
+                    "Phys",
+                    "Wind",
+                    "Imaginary"
+                ],
+                "TurnNum": 20,
+                "PerfectTurnNum": 8,
+                "Targets": [
+                    "승리 시 남은 라운드 6 이상",
+                    "승리 시 남은 라운드 12 이상",
+                    "전투 불능 캐릭터 0명 이하"
+                ],
+                "HPSingle": 388370,
+                "HPMulti": 191710,
+                "Upper": [
+                    {
+                        "Level": 90,
+                        "EliteGroup": {
+                            "ID": 82,
+                            "HP": 1.2
+                        },
+                        "Monsters": [
+                            [
+                                {
+                                    "ID": 2012010,
+                                    "HP": 39596,
+                                    "SPD": 132,
+                                    "Stance": 2
+                                },
+                                {
+                                    "ID": 2022010,
+                                    "HP": 31677,
+                                    "SPD": 110,
+                                    "Stance": 2
+                                },
+                                {
+                                    "ID": 2012010,
+                                    "HP": 39596,
+                                    "SPD": 132,
+                                    "Stance": 2
+                                },
+                                {
+                                    "ID": 2022010,
+                                    "HP": 31677,
+                                    "SPD": 110,
+                                    "Stance": 2
+                                }
+                            ],
+                            [
+                                {
+                                    "ID": 201201003,
+                                    "HP": 47515,
+                                    "SPD": 132,
+                                    "Stance": 2
+                                },
+                                {
+                                    "ID": 202303001,
+                                    "HP": 791918,
+                                    "SPD": 158,
+                                    "Stance": 14
+                                },
+                                {
+                                    "ID": 201201003,
+                                    "HP": 47515,
+                                    "SPD": 132,
+                                    "Stance": 2
+                                }
+                            ]
+                        ]
+                    }
+                ],
+                "Lower": [
+                    {
+                        "Level": 90,
+                        "EliteGroup": {
+                            "ID": 82,
+                            "HP": 1.2
+                        },
+                        "Monsters": [
+                            [
+                                {
+                                    "ID": 2002010,
+                                    "HP": 42236,
+                                    "SPD": 158,
+                                    "Stance": 2
+                                },
+                                {
+                                    "ID": 2012010,
+                                    "HP": 39596,
+                                    "SPD": 132,
+                                    "Stance": 2
+                                },
+                                {
+                                    "ID": 2002010,
+                                    "HP": 42236,
+                                    "SPD": 158,
+                                    "Stance": 2
+                                },
+                                {
+                                    "ID": 2012010,
+                                    "HP": 39596,
+                                    "SPD": 132,
+                                    "Stance": 2
+                                }
+                            ],
+                            [
+                                {
+                                    "ID": 201102001,
+                                    "HP": 659932,
+                                    "SPD": 147,
+                                    "Stance": 2
+                                },
+                                {
+                                    "ID": 200401003,
+                                    "HP": 593939,
+                                    "SPD": 157,
+                                    "Stance": 15
+                                },
+                                {
+                                    "ID": 201101001,
+                                    "HP": 659932,
+                                    "SPD": 147,
+                                    "Stance": 2
+                                }
+                            ]
+                        ]
+                    }
+                ],
+                "Buff": {
+                    "Name": "기억의 와류",
+                    "Desc": "아군이 아군 임의의 목표에게 <color style='color:#f29e38;'>전투 스킬 발동</color> 후 해당 목표의 <color style='color:#f29e38;'>디버프 효과</color> 1개가 해제된다. 아군의 <color style='color:#f29e38;'>디버프 효과</color>가 1개 해제될 때마다 모든 아군이 가하는 피해가 <color style='color:#f29e38;'>20.0%</color> 증가한다. 해당 효과 최대 중첩수: <color style='color:#f29e38;'>10.0</color>스택<br>최종 웨이브에서 <color style='color:#f29e38;'>정예 수준 이상의 적</color>을 처치하면 바로 승리한다"
                 }
             }
         ]

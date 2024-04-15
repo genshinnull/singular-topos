@@ -350,11 +350,11 @@ var _sq = {
         "Talk": []
     },
     "4007413": {
-        "Desc": "Enter the pool",
+        "Desc": "",
         "Talk": []
     },
     "4007415": {
-        "Desc": "Follow the star to the destination",
+        "Desc": "",
         "Talk": []
     },
     "4007408": {
