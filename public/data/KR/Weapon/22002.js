@@ -23,6 +23,12 @@ var _weaponskill_ = {
             "Desc": [
                 "장착한 캐릭터의 공격력이  <color style='color:#f29e38;'>16.0%</color> / <color style='color:#f29e38;'>20.0%</color> / <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>28.0%</color> / <color style='color:#f29e38;'>32.0%</color>  증가한다. 장착한 캐릭터가 필살기를 발동한 후 가하는 피해가  <color style='color:#f29e38;'>18.0%</color> / <color style='color:#f29e38;'>21.0%</color> / <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>27.0%</color> / <color style='color:#f29e38;'>30.0%</color>  증가한다, 지속 시간: <b>1.0</b>턴"
             ]
+        },
+        "v4": {
+            "Name": "연결",
+            "Desc": [
+                "장착한 캐릭터의 공격력이  <color style='color:#f29e38;'>16.0%</color> / <color style='color:#f29e38;'>20.0%</color> / <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>28.0%</color> / <color style='color:#f29e38;'>32.0%</color>  증가한다. 장착한 캐릭터가 필살기를 발동한 후 가하는 피해가  <color style='color:#f29e38;'>18.0%</color> / <color style='color:#f29e38;'>21.0%</color> / <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>27.0%</color> / <color style='color:#f29e38;'>30.0%</color>  증가한다, 지속 시간: <b>1.0</b>턴"
+            ]
         }
     }
 }

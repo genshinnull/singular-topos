@@ -436,42 +436,120 @@ $(function () {
         ]
         var added = _changelog_veradd[vn] ? _changelog_veradd[vn] : []
         added.forEach(function (t) {
-            $('.cl_data').render({
-                div: [
-                    {
-                        div: [
-                            {
-                                img: imgpath[t.Icon ? t.Icon : 0],
-                                class: 'head_left_',
-                            },
-                            {
-                                p: t.Name + '<span>＋</span>',
-                                style: {
-                                    'margin-left': '10px'
+            if (!t._id) {
+                $('.cl_data').render({
+                    div: [
+                        {
+                            div: [
+                                {
+                                    img: imgpath[t.Icon ? t.Icon : 0],
+                                    class: 'head_left_',
                                 },
-                                class: 'head_right hr_0',
-                            }
-                        ],
-                        class: 'a_section_head head_withimg zhankai'
-                    },
-                    {
-                        div: {
-                            p: function (k) {
-                                return k.data.replaceAll("#", "</color> ").replaceAll("@", "<color style='color:#f29d38'>").replaceAll("``", "<color style='color:#f29d38'><b>").replaceAll("`", "</b></color><br>").replaceAll("$", "#")
+                                {
+                                    p: t.Name + '<span>＋</span>',
+                                    style: {
+                                        'margin-left': '10px'
+                                    },
+                                    class: 'head_right hr_0',
+                                }
+                            ],
+                            class: 'a_section_head head_withimg zhankai'
+                        },
+                        {
+                            div: {
+                                p: function (k) {
+                                    return k.data.replaceAll("#", "</color> ").replaceAll("@", "<color style='color:#f29d38'>").replaceAll("``", "<color style='color:#f29d38'><b>").replaceAll("`", "</b></color><br>").replaceAll("$", "#")
+                                },
+                                data: t.Notes,
+                                style: {
+                                    'margin-top': '20px'
+                                }
                             },
-                            data: t.Notes,
+                            class: 'a_section_content',
                             style: {
-                                'margin-top': '20px'
+                                display: 'none'
                             }
                         },
-                        class: 'a_section_content',
-                        style: {
-                            display: 'none'
-                        }
-                    },
-                ],
-                class: 'a_section'
-            })
+                    ],
+                    class: 'a_section'
+                })
+            } else {
+                $('.cl_data').render({
+                    div: [
+                        {
+                            div: [
+                                {
+                                    img: imgpath[0],
+                                    class: 'head_left_',
+                                },
+                                {
+                                    p: t.Name + '<span>＋</span>',
+                                    style: {
+                                        'margin-left': '10px'
+                                    },
+                                    class: 'head_right hr_0',
+                                }
+                            ],
+                            class: 'a_section_head head_withimg zhankai'
+                        },
+                        {
+                            div: [
+                                {
+                                    p: '<b>ID ' + t._id + '</b>',
+                                    style: {
+                                        'margin-top': '20px'
+                                    },
+                                },
+                                {
+                                    p: `<img src="${imgpre + 'images/Misc/_HP.png'}" class="climg"> ` + t.HP[0] + ` <color style='color:#f29e38'><color style="margin-left:5px;margin-right:5px">→</color></color> ` + t.HP[1],
+                                    style: {
+                                        'margin-top': '20px'
+                                    },
+                                    when: t.HP
+                                },
+                                {
+                                    p: `<img src="${imgpre + 'images/Misc/_SPD.png'}" class="climg"> Lv95 ` + (t.SPD[0] * 1.2).toFixed(0) + ` <color style='color:#f29e38'><color style="margin-left:5px;margin-right:5px">→</color></color> ` + (t.SPD[1] * 1.2).toFixed(0),
+                                    style: {
+                                        'margin-top': '20px'
+                                    },
+                                    when: t.SPD && (t.Rank == 0)
+                                },
+                                {
+                                    p: `<img src="${imgpre + 'images/Misc/_SPD.png'}" class="climg"> Lv82 ` + (t.SPD[0] * 1.32).toFixed(0) + ` <color style='color:#f29e38'><color style="margin-left:5px;margin-right:5px">→</color></color> ` + (t.SPD[1] * 1.32).toFixed(0),
+                                    style: {
+                                        'margin-top': '20px'
+                                    },
+                                    when: t.SPD && (t.Rank == 1)
+                                },
+                                {
+                                    p: function (o) {
+                                        var out_o = ""
+                                        t.Stance[0][1].forEach(function (s) {
+                                            out_o += `<img src="${imgpre}images/Element/${av_data.s}.png" class="climg_">`
+                                        })
+                                        out_o += ' <b>' + t.Stance[0][0].toFixed(0) + '</b> '
+                                        var out_n = ""
+                                        t.Stance[1][1].forEach(function (s) {
+                                            out_n += `<img src="${imgpre}images/Element/${av_data.s}.png" class="climg_">`
+                                        })
+                                        out_n += ' <b>' + t.Stance[1][0].toFixed(0) + '</b> '
+                                        return out_o + ` <color style='color:#f29e38'><color style="margin-left:5px;margin-right:5px">→</color></color> ` + out_n
+                                    },
+                                    style: {
+                                        'margin-top': '20px'
+                                    },
+                                    when: t.Stance
+                                }
+                            ],
+                            class: 'a_section_content',
+                            style: {
+                                display: 'none'
+                            }
+                        },
+                    ],
+                    class: 'a_section'
+                })
+            }
         })
     }
 
