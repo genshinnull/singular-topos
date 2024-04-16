@@ -1651,7 +1651,7 @@ var _avatarrank_ = {
         "v4": {
             "Rank": 1,
             "Name": "Land of Smiles",
-            "Desc": "While in the Concerto state, increases all allies' All-Type RES PEN by <b><color style='color:#f29e38'>24.0%</color></b> when they attack. This effect can stack up to <b><color style='color:#f29e38'>[]</color></b> stacks.",
+            "Desc": "<b><color style='color:#f29e38'>Translated by HomDGCat</color></b><br>While in the Concerto state, all allies' All-Type RES PEN is increased by <b><color style='color:#f29e38'>24.0%</color></b>.",
             "Icon": "SkillIcon_1309_Rank1"
         }
     },
@@ -1677,7 +1677,7 @@ var _avatarrank_ = {
         "v4": {
             "Rank": 2,
             "Name": "Afternoon Tea For Two",
-            "Desc": "Additionally increase the Talent's CRIT DMG Boost effect by <b><color style='color:#f29e38'>16.0%</color></b> and Energy Regeneration effect by <b><color style='color:#f29e38'>1.0</color></b> Energy.",
+            "Desc": "<b><color style='color:#f29e38'>Translated by HomDGCat</color></b><br>Under the Concerto state, all allies' SPD increases by <b><color style='color:#f29e38'>16%</color></b>. Additionally increase the Talent's Energy Regeneration effect by <b><color style='color:#f29e38'>1.0</color></b> Energy.",
             "Icon": "SkillIcon_1309_Rank2"
         }
     },

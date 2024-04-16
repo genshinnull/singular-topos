@@ -12431,7 +12431,7 @@ var _avatarrank = {
         "v4": {
             "Rank": 1,
             "Name": "Land of Smiles",
-            "Desc": "While in the Concerto state, increases all allies' All-Type RES PEN by <b><color style='color:#f29e38'>24.0%</color></b> when they attack. This effect can stack up to <b><color style='color:#f29e38'>[]</color></b> stacks.",
+            "Desc": "<b><color style='color:#f29e38'>Translated by HomDGCat</color></b><br>While in the Concerto state, all allies' All-Type RES PEN is increased by <b><color style='color:#f29e38'>24.0%</color></b>.",
             "Icon": "SkillIcon_1309_Rank1"
         }
     },
@@ -12457,7 +12457,7 @@ var _avatarrank = {
         "v4": {
             "Rank": 2,
             "Name": "Afternoon Tea For Two",
-            "Desc": "Additionally increase the Talent's CRIT DMG Boost effect by <b><color style='color:#f29e38'>16.0%</color></b> and Energy Regeneration effect by <b><color style='color:#f29e38'>1.0</color></b> Energy.",
+            "Desc": "<b><color style='color:#f29e38'>Translated by HomDGCat</color></b><br>Under the Concerto state, all allies' SPD increases by <b><color style='color:#f29e38'>16%</color></b>. Additionally increase the Talent's Energy Regeneration effect by <b><color style='color:#f29e38'>1.0</color></b> Energy.",
             "Icon": "SkillIcon_1309_Rank2"
         }
     },
@@ -12613,7 +12613,7 @@ var _avatarrank = {
         "v4": {
             "Rank": 2,
             "Name": "Milestonemonger",
-            "Desc": "",
+            "Desc": "<b><color style='color:#f29e38'>Translated by HomDGCat</color></b><br>When Pocket Trickshot is obtained via the Talent during Standoff, regenerates <b><color style='color:#f29e38'>1.0</color></b> Skill Point(s) and increases Break Effect by <b><color style='color:#f29e38'>30.0%</color></b>, lasting for <b><color style='color:#f29e38'>2.0</color></b> turn(s). This effect will be triggered up to <b><color style='color:#f29e38'>1.0</color></b> time(s), and will also be triggered when obtaining Pocket Trickshot stacks that exceed the max.",
             "Icon": "SkillIcon_1315_Rank2"
         }
     },
