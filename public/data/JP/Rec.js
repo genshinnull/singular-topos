@@ -2,657 +2,657 @@
 
 var _rec = [
     {
-        "Name": "",
-        "Desc": "",
-        "Unlock": "",
-        "Group": 4
-    },
-    {
-        "Name": "",
-        "Desc": "",
-        "Unlock": "",
-        "Group": 4
-    },
-    {
-        "Name": "",
-        "Desc": "",
-        "Unlock": "",
-        "Group": 4
-    },
-    {
-        "Name": "Requiem Aeternam",
-        "Desc": "O Ena, forgive the sins of the past, let life find peace and tranquility!",
-        "Unlock": "",
-        "Group": 4
-    },
-    {
-        "Name": "Agnus Aeon",
-        "Desc": "The righteous are unsteady, misled and lost. May you can guide us back to the right path, lead us back to the herd!",
-        "Unlock": "",
-        "Group": 4
-    },
-    {
-        "Name": "Confutatis",
-        "Desc": "The demons are subdued, forever into the fierce flames. Bowing in supplication, awaiting your merciful gaze!",
-        "Unlock": "",
-        "Group": 4
-    },
-    {
-        "Name": "Hosanna in Excelsis",
-        "Desc": "All are companions, all share the same roots. Vast and surging, rejoicing in the sacred name!",
-        "Unlock": "開拓クエスト「上昇するすべては一点に集まる」をクリア後に獲得",
-        "Group": 4
-    },
-    {
-        "Name": "Lux Aeterna",
-        "Desc": "The world is in harmony and the stars shine bright. Majestic and illustrious, with unparalleled blessings!",
-        "Unlock": "開拓クエスト「上昇するすべては一点に集まる」をクリア後に獲得",
-        "Group": 4
-    },
-    {
-        "Name": "Walk of Fame",
-        "Desc": "The great souls will eventually become stars in the sky, guiding the way those below.",
-        "Unlock": "Obtained from completing the Trailblaze Mission \"Beauty and Destruction\"",
-        "Group": 4
-    },
-    {
-        "Name": "Nobility of Time",
-        "Desc": "As for clocks, they must be flexible or simply not exist!",
-        "Unlock": "",
-        "Group": 4
-    },
-    {
-        "Name": "Little Little Caesar",
-        "Desc": "They had to craft a special noose for him, sending this arrogant fellow on his way to his final destination.",
-        "Unlock": "",
-        "Group": 4
-    },
-    {
-        "Name": "An Actor Prepares",
-        "Desc": "Stipulating the sincerity of emotions and the authenticity of feelings within a given context — this is precisely what is demanded of a dramatist.",
-        "Unlock": "開拓クエスト「奔走する時代」をクリア後に獲得",
-        "Group": 4
-    },
-    {
-        "Name": "A Star Is Born",
-        "Desc": "Famous people are not necessarily the best. Many talented people live their lives in obscurity.",
-        "Unlock": "開拓クエスト「奔走する時代」をクリア後に獲得",
-        "Group": 4
-    },
-    {
-        "Name": "The City in the Sea",
-        "Desc": "That city will sink, and sink again, never again to hear the moans of the world.",
-        "Unlock": "開拓クエスト「愚者は二度ベルを鳴らす」をクリア後に獲得",
-        "Group": 4
-    },
-    {
-        "Name": "The Sting of Death Is Sin",
-        "Desc": "Alas, who can save people from this mortal body bound for death?",
-        "Unlock": "",
-        "Group": 4
-    },
-    {
-        "Name": "The Strength of Sin Is the Law",
-        "Desc": "Without the law saying not to be greedy, people would not know what greed is.",
-        "Unlock": "",
-        "Group": 4
-    },
-    {
-        "Name": "No Business Like Show Business",
-        "Desc": "When you get what you wish for, you no longer desire everything you have.",
-        "Unlock": "",
-        "Group": 4
-    },
-    {
-        "Name": "Some Like It Hot",
-        "Desc": "No one is perfect, my dear.",
-        "Unlock": "",
-        "Group": 4
-    },
-    {
-        "Name": "",
-        "Desc": "",
-        "Unlock": "",
-        "Group": 4
-    },
-    {
-        "Name": "Symphony No. 8 'A Thousand Suns'",
-        "Desc": "Seeing all beings within yourself, and seeing yourself within all beings. Being within all, yet beyond all.",
-        "Unlock": "",
-        "Group": 4
-    },
-    {
-        "Name": "Infirma Nostri Corporis",
-        "Desc": "Without the aid of the mighty souls of the righteous, the world would become a realm of lies.",
-        "Unlock": "",
-        "Group": 4
-    },
-    {
-        "Name": "Way of the Wolf",
-        "Desc": "\"Hmph!\"",
-        "Unlock": "ピノコニーのオート音楽館から購入",
-        "Group": 4
-    },
-    {
-        "Name": "Fast & Furynuts",
-        "Desc": "\"Go, go, go, go!\"",
-        "Unlock": "ピノコニーのオート音楽館から購入",
-        "Group": 4
-    },
-    {
-        "Name": "Od' und leer das Meer",
-        "Desc": "Look into the center of light, into that deep silence.",
-        "Unlock": "開拓クエスト「明日への唯一の道」をクリア後に獲得",
-        "Group": 4
-    },
-    {
-        "Name": "Polaris",
-        "Desc": "The consoling and blessing stars rise into the sky, bringing sweet forgetting.",
-        "Unlock": "ピノコニーのオート音楽館から購入",
-        "Group": 4
-    },
-    {
-        "Name": "Omertà",
-        "Desc": "「ふん」",
-        "Unlock": "開拓クエスト「大衆の敵」をクリア後に獲得",
-        "Group": 4
-    },
-    {
-        "Name": "Speedy Hamz",
-        "Desc": "「さあ、僕とボールで遊ぼう！」",
-        "Unlock": "開拓クエスト「小さな町の奇人」をクリア後に獲得",
-        "Group": 4
-    },
-    {
-        "Name": "Dream First!",
-        "Desc": "「時計塔から落っこちないよう気をつけてね！チクタク！」",
-        "Unlock": "ピノコニーのオート音楽館から購入",
-        "Group": 4
-    },
-    {
-        "Name": "深淵への狂走",
+        "Name": "...",
         "Desc": "...",
-        "Unlock": "開拓クエスト「弾丸と知性」をクリア後に獲得",
+        "Unlock": "...",
         "Group": 4
     },
     {
-        "Name": "公民ハヌヌ",
-        "Desc": "親愛なるミハイルへ——君は散文詩を、私は戦争をもたらそう。",
-        "Unlock": "開拓クエスト「墓場を往く死の影」をクリア後に獲得",
+        "Name": "...",
+        "Desc": "...",
+        "Unlock": "...",
         "Group": 4
     },
     {
-        "Name": "記憶の固執の脱構築",
-        "Desc": "地獄は快楽が永遠に続く場所であり、そこに道徳は存在しない。",
-        "Unlock": "開拓クエスト「すべての悲しい物語」をクリア後に獲得",
+        "Name": "...",
+        "Desc": "...",
+        "Unlock": "...",
         "Group": 4
     },
     {
-        "Name": "ストレンジャー・ザン・パラダイス",
-        "Desc": "全てが新しい世界、何も変わらない世界。",
-        "Unlock": "開拓クエスト「告げ口心臓」をクリア後に獲得",
+        "Name": "...",
+        "Desc": "...",
+        "Unlock": "...",
         "Group": 4
     },
     {
-        "Name": "もし真夜中に目覚めるのなら",
-        "Desc": "疑惑を抱くロビン、鬱々とした木々——これらは凝り固まった黎明より遥かに良い。",
-        "Unlock": "開拓クエスト「愚かな国々」をクリア後に獲得",
+        "Name": "...",
+        "Desc": "...",
+        "Unlock": "...",
         "Group": 4
     },
     {
-        "Name": "ミッドナイト・エクスプレス",
-        "Desc": "真夜中の列車に、甘美な場所へと連れて行ってもらおう。",
-        "Unlock": "開拓クエスト「この世の楽園」をクリア後に獲得",
+        "Name": "...",
+        "Desc": "...",
+        "Unlock": "...",
         "Group": 4
     },
     {
-        "Name": "やあ、ドリー！",
-        "Desc": "ドリー、もう二度と傍を離れないで！",
-        "Unlock": "開拓クエスト「聖なる酒場の哀歌」をクリア後に獲得",
+        "Name": "...",
+        "Desc": "...",
+        "Unlock": "...",
         "Group": 4
     },
     {
-        "Name": "乱された意思と感情",
-        "Desc": "どの精神科医もまず誰かに診てもらう必要がある。",
-        "Unlock": "開拓クエスト「倍額保険」をクリア後に獲得",
+        "Name": "...",
+        "Desc": "...",
+        "Unlock": "...",
         "Group": 4
     },
     {
-        "Name": "頂にある町",
-        "Desc": "山の上に築かれた町、それを遮る影はない。",
-        "Unlock": "開拓クエスト「ロストジェネレーション」をクリア後に獲得",
+        "Name": "...",
+        "Desc": "...",
+        "Unlock": "...",
         "Group": 4
     },
     {
-        "Name": "ミラーステージ",
-        "Desc": "「私」という名の存在は、いったいいつどこで誕生したのだろうか？",
-        "Unlock": "ピノコニーの「稚児の夢」を探索して獲得",
+        "Name": "...",
+        "Desc": "...",
+        "Unlock": "...",
         "Group": 4
     },
     {
-        "Name": "シニフィアン連鎖",
-        "Desc": "支離滅裂な存在をつなぎ合わせて、世界の景観を作り上げてください。",
-        "Unlock": "開拓クエスト「鏡の中にある如く」をクリア後に獲得",
+        "Name": "...",
+        "Desc": "...",
+        "Unlock": "...",
         "Group": 4
     },
     {
-        "Name": "傷つく誰かの心を守ることができたなら",
-        "Desc": "生命の苦痛を1つ取り除き、苦労を一つ鎮め、気絶した小鳥を巣に帰そう。",
-        "Unlock": "開拓クエスト「優しさという名の夜」をクリア後に獲得",
+        "Name": "...",
+        "Desc": "...",
+        "Unlock": "...",
         "Group": 4
     },
     {
-        "Name": "中途の家",
-        "Desc": "無意識へと続く長い旅。",
-        "Unlock": "ドリームボーダーを探索して獲得",
+        "Name": "...",
+        "Desc": "...",
+        "Unlock": "...",
         "Group": 4
     },
     {
-        "Name": "快楽原則",
-        "Desc": "すべての痛みを捨てよう。眠りにつけば、無限なる狂喜に加わるのだから。",
-        "Unlock": "ピノコニーの「ホテル・レバリー（現実）」を探索して獲得",
+        "Name": "...",
+        "Desc": "...",
+        "Unlock": "...",
         "Group": 4
     },
     {
-        "Name": "現実原則",
-        "Desc": "すべてのルールと別れを告げよう。眠りにつけば、それらを必要としなくなるのだから。",
-        "Unlock": "開拓クエスト「夢を追う若人たちよ」をクリア後に獲得",
+        "Name": "...",
+        "Desc": "...",
+        "Unlock": "...",
         "Group": 4
     },
     {
-        "Name": "大いなる眠り",
-        "Desc": "もし夢境が美しいのなら、誰が目覚めようと思うのだろう？",
-        "Unlock": "開拓クエスト「真夜中に目が覚めたら」をクリア後に獲得",
+        "Name": "...",
+        "Desc": "...",
+        "Unlock": "...",
         "Group": 4
     },
     {
-        "Name": "伏せられたエース",
-        "Desc": "最高の娯楽には常に最大のリスクが伴う。",
-        "Unlock": "ピノコニーの「黄金の刻」を探索して獲得",
+        "Name": "...",
+        "Desc": "...",
+        "Unlock": "...",
         "Group": 4
     },
     {
-        "Name": "黄金の地",
-        "Desc": "銀河最大の金の浪費場所。「消費主義」がそこで一番大きな宗教である。",
-        "Unlock": "ピノコニーの「パリピ」ダンシーから購入",
+        "Name": "...",
+        "Desc": "...",
+        "Unlock": "...",
         "Group": 4
     },
     {
-        "Name": "俗世の楽園",
-        "Desc": "このような夢を想像してみよう。あなたは夢の中で完全に自分をコントロールでき、自分が想像した素晴らしいものを手にすることができる。",
-        "Unlock": "開拓クエスト「眠りなき夜」をクリア後に獲得",
+        "Name": "...",
+        "Desc": "...",
+        "Unlock": "...",
         "Group": 4
     },
     {
-        "Name": "もう二度とない",
-        "Desc": "烏は答える「もう二度とない」！",
-        "Unlock": "開拓クエスト「誰が殺した…」をクリア後に獲得",
+        "Name": "...",
+        "Desc": "...",
+        "Unlock": "...",
         "Group": 4
     },
     {
-        "Name": "そして誰も残らない",
-        "Desc": "ようこそ悪夢の世界へ。",
-        "Unlock": "開拓クエスト「鏡の中にある如く」をクリア後に獲得",
+        "Name": "...",
+        "Desc": "...",
+        "Unlock": "...",
         "Group": 4
     },
     {
-        "Name": "フェア・ゲーム",
-        "Desc": "…一つ、明確かつ公正に主人公に提示しなければならない……",
-        "Unlock": "ピノコニーの「ホテル・レバリー（夢境）」を探索して獲得",
+        "Name": "...",
+        "Desc": "...",
+        "Unlock": "...",
         "Group": 4
     },
     {
-        "Name": "盤面の敵",
-        "Desc": "この盛大な宴に参加しているプレイヤーは、あなただけではない。",
-        "Unlock": "ピノコニーの「パリピ」ダンシーから購入",
+        "Name": "...",
+        "Desc": "...",
+        "Unlock": "...",
         "Group": 4
     },
     {
-        "Name": "読者への挑戦",
-        "Desc": "すべてのピースは揃った。諸君、良い狩りを。",
-        "Unlock": "同行クエスト「仮面幻想曲」をクリア後に獲得",
+        "Name": "...",
+        "Desc": "...",
+        "Unlock": "...",
         "Group": 4
     },
     {
-        "Name": "白昼への抵抗",
-        "Desc": "鼓動はまるで影のように付きまとい、常に金石がぶつかる音が鳴り響く。",
-        "Unlock": "ピノコニーの「パリピ」ダンシーから購入",
+        "Name": "...",
+        "Desc": "...",
+        "Unlock": "...",
         "Group": 4
     },
     {
-        "Name": "眠りにつく鳥たち",
-        "Desc": "鳥たちは眠り、一面は静寂に包まれる。",
-        "Unlock": "冒険クエスト「怪異退治隊・金メダル」をクリア後に獲得",
+        "Name": "...",
+        "Desc": "...",
+        "Unlock": "...",
+        "Group": 4
+    },
+    {
+        "Name": "...",
+        "Desc": "...",
+        "Unlock": "...",
+        "Group": 4
+    },
+    {
+        "Name": "...",
+        "Desc": "...",
+        "Unlock": "...",
+        "Group": 4
+    },
+    {
+        "Name": "...",
+        "Desc": "...",
+        "Unlock": "...",
+        "Group": 4
+    },
+    {
+        "Name": "...",
+        "Desc": "...",
+        "Unlock": "...",
+        "Group": 4
+    },
+    {
+        "Name": "...",
+        "Desc": "...",
+        "Unlock": "...",
+        "Group": 4
+    },
+    {
+        "Name": "...",
+        "Desc": "...",
+        "Unlock": "...",
+        "Group": 4
+    },
+    {
+        "Name": "...",
+        "Desc": "...",
+        "Unlock": "...",
+        "Group": 4
+    },
+    {
+        "Name": "...",
+        "Desc": "...",
+        "Unlock": "...",
+        "Group": 4
+    },
+    {
+        "Name": "...",
+        "Desc": "...",
+        "Unlock": "...",
+        "Group": 4
+    },
+    {
+        "Name": "...",
+        "Desc": "...",
+        "Unlock": "...",
+        "Group": 4
+    },
+    {
+        "Name": "...",
+        "Desc": "...",
+        "Unlock": "...",
+        "Group": 4
+    },
+    {
+        "Name": "...",
+        "Desc": "...",
+        "Unlock": "...",
+        "Group": 4
+    },
+    {
+        "Name": "...",
+        "Desc": "...",
+        "Unlock": "...",
+        "Group": 4
+    },
+    {
+        "Name": "...",
+        "Desc": "...",
+        "Unlock": "...",
+        "Group": 4
+    },
+    {
+        "Name": "...",
+        "Desc": "...",
+        "Unlock": "...",
+        "Group": 4
+    },
+    {
+        "Name": "...",
+        "Desc": "...",
+        "Unlock": "...",
+        "Group": 4
+    },
+    {
+        "Name": "...",
+        "Desc": "...",
+        "Unlock": "...",
+        "Group": 4
+    },
+    {
+        "Name": "...",
+        "Desc": "...",
+        "Unlock": "...",
+        "Group": 4
+    },
+    {
+        "Name": "...",
+        "Desc": "...",
+        "Unlock": "...",
+        "Group": 4
+    },
+    {
+        "Name": "...",
+        "Desc": "...",
+        "Unlock": "...",
+        "Group": 4
+    },
+    {
+        "Name": "...",
+        "Desc": "...",
+        "Unlock": "...",
+        "Group": 4
+    },
+    {
+        "Name": "...",
+        "Desc": "...",
+        "Unlock": "...",
+        "Group": 4
+    },
+    {
+        "Name": "...",
+        "Desc": "...",
+        "Unlock": "...",
+        "Group": 4
+    },
+    {
+        "Name": "...",
+        "Desc": "...",
+        "Unlock": "...",
+        "Group": 4
+    },
+    {
+        "Name": "...",
+        "Desc": "...",
+        "Unlock": "...",
+        "Group": 4
+    },
+    {
+        "Name": "...",
+        "Desc": "...",
+        "Unlock": "...",
+        "Group": 4
+    },
+    {
+        "Name": "...",
+        "Desc": "...",
+        "Unlock": "...",
+        "Group": 4
+    },
+    {
+        "Name": "...",
+        "Desc": "...",
+        "Unlock": "...",
         "Group": 3
     },
     {
-        "Name": "百鬼乱舞",
-        "Desc": "我ら石を叩き、百鬼を乱舞せしめん。",
-        "Unlock": "開拓クエスト・幕間「游園驚夢」をクリア後に獲得",
+        "Name": "...",
+        "Desc": "...",
+        "Unlock": "...",
         "Group": 3
     },
     {
-        "Name": "歌には酒を",
-        "Desc": "雲動きて 笙歌起きる、詩成りて 酔筆揺れる。",
-        "Unlock": "冒険クエスト「金庭、喧騒を重ねて・その4」をクリア後に獲得",
+        "Name": "...",
+        "Desc": "...",
+        "Unlock": "...",
         "Group": 3
     },
     {
-        "Name": "蝉鳴歌・長命に絶え無し",
-        "Desc": "大劫渡厄、天に曇り無し、四気 清む。",
-        "Unlock": "開拓クエスト「矯矯と龍有り、その淵、渺渺と悠く」をクリア後に獲得",
+        "Name": "...",
+        "Desc": "...",
+        "Unlock": "...",
         "Group": 3
     },
     {
-        "Name": "蝉鳴歌・仙骸に果て有り",
-        "Desc": "晦明は苦だ短く、魂魄は糜散す。日月は昏乱し、燭明 還た復た燃ゆ。",
-        "Unlock": "開拓クエスト「矯矯と龍有り、その淵、渺渺と悠く」をクリア後に獲得",
+        "Name": "...",
+        "Desc": "...",
+        "Unlock": "...",
         "Group": 3
     },
     {
-        "Name": "蝉鳴歌・晦冥苦短",
-        "Desc": "朝は幪幪とし、暮に枯瘁す。蜉蝣朝露、来日は苦だ短く。",
-        "Unlock": "開拓クエスト「矯矯と龍有り、その淵、渺渺と悠く」をクリアした後、仙舟「羅浮」の「三余書肆」で購入できる",
+        "Name": "...",
+        "Desc": "...",
+        "Unlock": "...",
         "Group": 3
     },
     {
-        "Name": "玄牝の門、万類の根",
-        "Desc": "煙蘿玉樹 朽ちて再び生き、長生の旧夢 醒めて復び眠る。",
-        "Unlock": "開拓クエスト「矯矯と龍有り、その淵、渺渺と悠く」をクリアした後、仙舟「羅浮」の「三余書肆」で購入できる",
+        "Name": "...",
+        "Desc": "...",
+        "Unlock": "...",
         "Group": 3
     },
     {
-        "Name": "海若、珠を隠す",
-        "Desc": "煙波 謎の如く、千代 復た還らず。淵珠 涙と成り、万霊 此に哀を同にする。",
-        "Unlock": "冒険クエスト「動物は獰猛・幕切れ」をクリア後に獲得",
+        "Name": "...",
+        "Desc": "...",
+        "Unlock": "...",
         "Group": 3
     },
     {
-        "Name": "水龍吟",
-        "Desc": "天淵が轟き、万古が逆巻く。",
-        "Unlock": "同行クエスト「龍、其の郷に帰りて」をクリア後に獲得",
+        "Name": "...",
+        "Desc": "...",
+        "Unlock": "...",
         "Group": 3
     },
     {
-        "Name": "古海宮殿跡",
-        "Desc": "龍 其の郷に帰り、終に処所見えず。",
-        "Unlock": "冒険クエスト「トッド・ライオットの学術研究：龍図三変」をクリア後に獲得",
+        "Name": "...",
+        "Desc": "...",
+        "Unlock": "...",
         "Group": 3
     },
     {
-        "Name": "煙霞に消え逝く夢",
-        "Desc": "人生 幻化に似て、終に空無に帰すべし。",
-        "Unlock": "開拓クエスト「矯矯と龍有り、その淵、渺渺と悠く」をクリアした後、仙舟「羅浮」の「三余書肆」で購入できる",
+        "Name": "...",
+        "Desc": "...",
+        "Unlock": "...",
         "Group": 3
     },
     {
-        "Name": "弾剣、飛光、龍影",
-        "Desc": "由来万夫の勇、少年 気を侠に任す。",
-        "Unlock": "開拓クエスト「矯矯と龍有り、その淵、渺渺と悠く」をクリアした後、仙舟「羅浮」の「三余書肆」で購入できる",
+        "Name": "...",
+        "Desc": "...",
+        "Unlock": "...",
         "Group": 3
     },
     {
-        "Name": "解脱こそ真諦",
-        "Desc": "猶 幻形に滞り、人間 従来より夢一つ。妄りを破りて真を顕し、薬王大道に帰して覚る。",
-        "Unlock": "開拓クエスト「矯矯と龍有り、その淵、渺渺と悠く」をクリアした後、仙舟「羅浮」の「三余書肆」で購入できる",
+        "Name": "...",
+        "Desc": "...",
+        "Unlock": "...",
         "Group": 3
     },
     {
-        "Name": "薬王救世陀羅尼",
-        "Desc": "薬王の慈悲、建木よ健やかに。蒔者は一心なり、共に仙道を登らん。",
-        "Unlock": "開拓クエスト「金鼎に霊樹、窮地に梼杌」をクリア後に獲得",
+        "Name": "...",
+        "Desc": "...",
+        "Unlock": "...",
         "Group": 3
     },
     {
-        "Name": "陣中遊",
-        "Desc": "心暢ると百戈銷け、境閑えば砂場静まる。",
-        "Unlock": "同行クエスト「譬えば朝露の如く」をクリア後に獲得",
+        "Name": "...",
+        "Desc": "...",
+        "Unlock": "...",
         "Group": 3
     },
     {
-        "Name": "ハンターの予見",
-        "Desc": "正眼は従来より狩人に付える。",
-        "Unlock": "同行クエスト「見知らぬ女性からの手紙」をクリア後に獲得",
+        "Name": "...",
+        "Desc": "...",
+        "Unlock": "...",
         "Group": 3
     },
     {
-        "Name": "雷車動地",
-        "Desc": "滞りし頻雷出で、曜電が奔涌す。",
-        "Unlock": "仙舟「羅浮」・星槎海中枢を探索して獲得",
+        "Name": "...",
+        "Desc": "...",
+        "Unlock": "...",
         "Group": 3
     },
     {
-        "Name": "折衝妙算",
-        "Desc": "便ち縦え、須臾に万変が有ろうと、ただ神謀のみに凭る。",
-        "Unlock": "仙舟「羅浮」・神策府を探索して獲得",
+        "Name": "...",
+        "Desc": "...",
+        "Unlock": "...",
         "Group": 3
     },
     {
-        "Name": "明月邀えて宵宴成す",
-        "Desc": "清夜に塵なし。月色は銀の如し。酒を斟む時、十分に満ずるべき。",
-        "Unlock": "開拓クエスト「数を極め、玄を問い、歴事を窮観す」をクリア後に獲得",
+        "Name": "...",
+        "Desc": "...",
+        "Unlock": "...",
         "Group": 3
     },
     {
-        "Name": "逐鹿",
-        "Desc": "鹿死せる時、蔭を択ばず。",
-        "Unlock": "開拓クエスト「茸客の呦鳴、蟠る玉角の蛟」をクリア後に獲得",
+        "Name": "...",
+        "Desc": "...",
+        "Unlock": "...",
         "Group": 3
     },
     {
-        "Name": "青鋒急急、律令の如く",
-        "Desc": "尺水に煙柳駐まり、宝匣より流光出でる。",
-        "Unlock": "同行クエスト「霜刃一試し」をクリア後に獲得",
+        "Name": "...",
+        "Desc": "...",
+        "Unlock": "...",
         "Group": 3
     },
     {
-        "Name": "鶴唳",
-        "Desc": "長風至りて波起こる、草木震動し、山鳴り谷応える。",
-        "Unlock": "同行クエスト「異邦の騎士」をクリア後に獲得",
+        "Name": "...",
+        "Desc": "...",
+        "Unlock": "...",
         "Group": 3
     },
     {
-        "Name": "胸に玉界を",
-        "Desc": "天上の星河転じ、人間に簾幕垂れる。",
-        "Unlock": "同行クエスト「私はもう空に触れてしまった」をクリア後に獲得",
+        "Name": "...",
+        "Desc": "...",
+        "Unlock": "...",
         "Group": 3
     },
     {
-        "Name": "天下熙熙",
-        "Desc": "日月の盈昃、昭昭たる銀漢。寒来暑往、天下は熙熙とす。",
-        "Unlock": "仙舟「羅浮」の「雑貨店」で購入",
+        "Name": "...",
+        "Desc": "...",
+        "Unlock": "...",
         "Group": 3
     },
     {
-        "Name": "玲瓏精巧",
-        "Desc": "浮き槎の任を量り、木挙の能を視て、盈尺にして其の制を曲尽し、其の毫厘を計り洞天を筑す。",
-        "Unlock": "開拓クエスト「数を極め、玄を問い、歴事を窮観す」をクリア後に獲得",
+        "Name": "...",
+        "Desc": "...",
+        "Unlock": "...",
         "Group": 3
     },
     {
-        "Name": "俯仰に観窮む",
-        "Desc": "天文を仰ぎ観、地理を俯き察す、幽明の故、応心に自ずと在り。",
-        "Unlock": "開拓クエスト「神木再萌、掣肘されし天衡」をクリア後に獲得",
+        "Name": "...",
+        "Desc": "...",
+        "Unlock": "...",
         "Group": 3
     },
     {
-        "Name": "星が照らす旅魂",
-        "Desc": "道を辿れば、星が旅魂を照らす。",
-        "Unlock": "開拓クエスト「星は周り、未来を予知す」をクリア後に獲得",
+        "Name": "...",
+        "Desc": "...",
+        "Unlock": "...",
         "Group": 3
     },
     {
-        "Name": "雲陣四合",
-        "Desc": "天高く煙収まり、思いがけず快雨は上がり晴れが還る。雲は生まれては消え、また謎の如く世事に逢う。",
-        "Unlock": "開拓クエスト「紫府へ謁見、将軍の策定」をクリア後に獲得",
+        "Name": "...",
+        "Desc": "...",
+        "Unlock": "...",
         "Group": 3
     },
     {
-        "Name": "熟睡",
-        "Desc": "夢は吹雪の奥へと伸び、死者はここにて囁く。",
-        "Unlock": "ベロブルグ・歴史文化博物館区域を探索して獲得",
+        "Name": "...",
+        "Desc": "...",
+        "Unlock": "...",
         "Group": 2
     },
     {
-        "Name": "喧噪",
-        "Desc": "踊りの焚き火を起こそう——こうすることでのみ、人はこの冷たい惑星に忘れられない。",
-        "Unlock": "開拓クエスト「危機と泥濘の沼の中で」をクリア後に獲得",
+        "Name": "...",
+        "Desc": "...",
+        "Unlock": "...",
         "Group": 2
     },
     {
-        "Name": "暖陽",
-        "Desc": "美しき日々は冬の暖陽のように儚くても、刹那の温かさで耐えがたい長き歳月を癒す。",
-        "Unlock": "ベロブルグ・花屋「ソルスティシャル」区域を探索して獲得",
+        "Name": "...",
+        "Desc": "...",
+        "Unlock": "...",
         "Group": 2
     },
     {
-        "Name": "炉火",
-        "Desc": "幸せは簡単、傍に炉火のパチパチと燃える声と友達の付き添いがあれば十分。",
-        "Unlock": "ベロブルグの「屋台」で購入",
+        "Name": "...",
+        "Desc": "...",
+        "Unlock": "...",
         "Group": 2
     },
     {
-        "Name": "余燼",
-        "Desc": "暖かい余燼の前で平凡な一日を過ごす、こんな生活すら彼らにとっては届かない望み。",
-        "Unlock": "ベロブルグ・黄金シアター区域を探索して獲得",
+        "Name": "...",
+        "Desc": "...",
+        "Unlock": "...",
         "Group": 2
     },
     {
-        "Name": "運命",
-        "Desc": "選択の時が来た、未来への道はこんなにも近いのに、これほどに遠い。",
-        "Unlock": "開拓クエスト「リターンズ」をクリア後に獲得",
+        "Name": "...",
+        "Desc": "...",
+        "Unlock": "...",
         "Group": 2
     },
     {
-        "Name": "常冬",
-        "Desc": "止まぬ寒波の下、人類の生存空間は狭まる一向。",
-        "Unlock": "開拓クエスト「リターンズ」をクリア後に獲得",
+        "Name": "...",
+        "Desc": "...",
+        "Unlock": "...",
         "Group": 2
     },
     {
-        "Name": "在りし日の影",
-        "Desc": "覆滅の暗影は常にベロブルグ城外を彷徨う。",
-        "Unlock": "開拓クエスト「過ぎ去ったことは雪崩のように再来する」をクリア後に獲得",
+        "Name": "...",
+        "Desc": "...",
+        "Unlock": "...",
         "Group": 2
     },
     {
-        "Name": "消え逝く太陽",
-        "Desc": "ベロブルグの今日と過去はそう変わらない、ただ、夜が寒くなっただけ。",
-        "Unlock": "開拓クエスト「深淵に落ちた人数」をクリア後に獲得",
+        "Name": "...",
+        "Desc": "...",
+        "Unlock": "...",
         "Group": 2
     },
     {
-        "Name": "野火",
-        "Desc": "「古いものを壊さずして、新たなものは創れない」",
-        "Unlock": "開拓クエスト「静かな星河」をクリア後に獲得",
+        "Name": "...",
+        "Desc": "...",
+        "Unlock": "...",
         "Group": 2
     },
     {
-        "Name": "陥陣無帰",
-        "Desc": "「かの存在の力は私と共にある…貴様らは旧世界の崩壊を前に死闘しているだけに過ぎない！」",
-        "Unlock": "開拓クエスト「静かな星河」をクリア後に獲得",
+        "Name": "...",
+        "Desc": "...",
+        "Unlock": "...",
         "Group": 2
     },
     {
-        "Name": "極寒の行軍",
-        "Desc": "「なぜ私たちは圧倒的な力を前にした時、その言葉に耳を傾けるよりも先に、抵抗し、耳を塞ぐことを選ぶのか？」",
-        "Unlock": "同行クエスト「まだ子供」をクリア後に獲得",
+        "Name": "...",
+        "Desc": "...",
+        "Unlock": "...",
         "Group": 2
     },
     {
-        "Name": "教父",
-        "Desc": "彼の行いは全て、彼の家族を守るためだけ。",
-        "Unlock": "同行クエスト「情、得難し・その1」をクリア後に獲得",
+        "Name": "...",
+        "Desc": "...",
+        "Unlock": "...",
         "Group": 2
     },
     {
-        "Name": "地下",
-        "Desc": "地表の下にある世界に、故郷を守る人たちがいる。",
-        "Unlock": "同行クエスト「フックの贈り物」をクリア後に獲得",
+        "Name": "...",
+        "Desc": "...",
+        "Unlock": "...",
         "Group": 2
     },
     {
-        "Name": "火種",
-        "Desc": "寒風でも、吹雪でも、全ての温もりを打ち消すことはできない、最後の火種は地下から立ち昇る。",
-        "Unlock": "同行クエスト「吹雪免疫」をクリア後に獲得",
+        "Name": "...",
+        "Desc": "...",
+        "Unlock": "...",
         "Group": 2
     },
     {
-        "Name": "秩序",
-        "Desc": "吹雪を遮る城壁と同じく、秩序も建創者たちによって造られた。",
-        "Unlock": "ベロブルグの「行政区ショップ」で購入",
+        "Name": "...",
+        "Desc": "...",
+        "Unlock": "...",
         "Group": 2
     },
     {
-        "Name": "風変わりな紳士",
-        "Desc": "信仰と痛覚が交錯する銀河の黄金時代、彼は狂気に満ちた純真だけを残した。",
-        "Unlock": "同行クエスト「宇宙幻覚の夜」をクリア後に獲得",
+        "Name": "...",
+        "Desc": "...",
+        "Unlock": "...",
         "Group": 1
     },
     {
-        "Name": "宇宙が愛に殉ずる時",
-        "Desc": "天が突如に砕け散り、愛と死が咲き乱れる。",
-        "Unlock": "同行クエスト「宇宙幻覚の夜」をクリア後に獲得",
+        "Name": "...",
+        "Desc": "...",
+        "Unlock": "...",
         "Group": 1
     },
     {
-        "Name": "一触即発",
-        "Desc": "圧力が爆発する瞬間、呼吸すらも忘れてしまう。",
-        "Unlock": "同行クエスト「名乗るほどの者ではない」をクリア後に獲得",
+        "Name": "...",
+        "Desc": "...",
+        "Unlock": "...",
         "Group": 1
     },
     {
-        "Name": "クライシス",
-        "Desc": "もし危機とリスクを予知できたら…残念ながら、「もし」など存在しない。",
-        "Unlock": "宇宙ステーション「ヘルタ」・主制御部分を探索して獲得",
+        "Name": "...",
+        "Desc": "...",
+        "Unlock": "...",
         "Group": 1
     },
     {
-        "Name": "旅に出よう",
-        "Desc": "旅路の先で何が待っているのかは誰も知らない。故にこの一歩を踏み出しただけで、恐怖が湧く。",
-        "Unlock": "デフォルト",
+        "Name": "...",
+        "Desc": "...",
+        "Unlock": "...",
         "Group": 1
     },
     {
-        "Name": "ソルティ・ムーン",
-        "Desc": "レシピは：野火に浸したリュウゼツランに、殺人を犯したレモン、そして星の涙で醸造した塩を一つまみ。",
-        "Unlock": "デフォルト",
+        "Name": "...",
+        "Desc": "...",
+        "Unlock": "...",
         "Group": 1
     },
     {
-        "Name": "星海漫遊",
-        "Desc": "一歩踏み出すとそこは天の境、光年を超えて星間を漂う。",
-        "Unlock": "デフォルト",
+        "Name": "...",
+        "Desc": "...",
+        "Unlock": "...",
         "Group": 1
     },
     {
-        "Name": "SF小説",
-        "Desc": "空想は世界を迷路に引き入れようとするが、科学は緩やかだが冷静に己の道を選んだ。",
-        "Unlock": "デフォルト",
+        "Name": "...",
+        "Desc": "...",
+        "Unlock": "...",
         "Group": 1
     },
     {
-        "Name": "フリースタイル",
-        "Desc": "人生は演劇のように、全ては演技次第。どんなに誠実な人でも、即席のパフォーマンスが必要な時はある。",
-        "Unlock": "同行クエスト「偶然の重なり」をクリア後に獲得",
+        "Name": "...",
+        "Desc": "...",
+        "Unlock": "...",
         "Group": 1
     },
     {
-        "Name": "ゲームスタート",
-        "Desc": "ガム、ポテトチップス、そして氷を入れたソーダ、準備万端、まもなく銀狼が大好きな画面が再生される。",
-        "Unlock": "デフォルト",
+        "Name": "...",
+        "Desc": "...",
+        "Unlock": "...",
         "Group": 1
     },
     {
-        "Name": "禍災の黎明",
-        "Desc": "災いが過ぎた後、それが降りかかった災害か、他人の陰謀か、探求しようとする人は非常に少ない。",
-        "Unlock": "宇宙ステーション「ヘルタ」・ベース部分を探索して獲得",
+        "Name": "...",
+        "Desc": "...",
+        "Unlock": "...",
         "Group": 1
     },
     {
-        "Name": "タイムライン",
-        "Desc": "全ての始まり、旅の始発。",
-        "Unlock": "デフォルト",
+        "Name": "...",
+        "Desc": "...",
+        "Unlock": "...",
         "Group": 1
     }
 ]
@@ -660,19 +660,19 @@ var _rec = [
 var _recgroup = [
     {
         "_id": 1,
-        "Name": "制御不能"
+        "Name": "..."
     },
     {
         "_id": 2,
-        "Name": "雪は灰燼に融ける"
+        "Name": "..."
     },
     {
         "_id": 3,
-        "Name": "長き生の短き夢"
+        "Name": "..."
     },
     {
         "_id": 4,
-        "Name": "ヴィマナのサントーム"
+        "Name": "..."
     }
 ]
 

@@ -6394,7 +6394,7 @@ var _achievement = [
         "Ver": 2.2,
         "Series": 5,
         "Name": "The Birth of Hanu Union",
-        "Desc": "Film the commercial for <i>Dreamjoy Memoir</i>, <i>Brother Hanu's Great Heist</i> flawlessly",
+        "Desc": "Help all the billboard staff escape in the <i>Brother Hanu's Great Heist</i> Commercial for <i>Dreamjoy Memoir</i>",
         "Reward": 5
     },
     {
@@ -6402,7 +6402,7 @@ var _achievement = [
         "Ver": 2.2,
         "Series": 5,
         "Name": "SoulGlad Ambassador",
-        "Desc": "Film the commercial for <i>Dreamjoy Memoir</i>, <i>Bubbly Clockie</i> flawlessly",
+        "Desc": "Step across all SoulGlad Floor Tiles in all maps in the <i>Bubbly Clockie</i> Commercial for <i>Dreamjoy Memoir</i>",
         "Reward": 5
     },
     {
@@ -6410,7 +6410,7 @@ var _achievement = [
         "Ver": 2.2,
         "Series": 5,
         "Name": "The Wonderful Wizard of Dreamville",
-        "Desc": "Film the commercial for <i>Dreamjoy Memoir</i>, <i>Dreamjoy Ascension</i> flawlessly",
+        "Desc": "Ensure that all shots perfectly meet the director's requirements in the <i>Dreamjoy Ascension</i> Commercial for <i>Dreamjoy Memoir</i>",
         "Reward": 5
     },
     {

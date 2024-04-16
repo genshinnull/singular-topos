@@ -11070,8 +11070,8 @@ var _monsterskill = {
     },
     "302501013": {
         "Key": "SkillP01",
-        "Name": "",
-        "Desc": "",
+        "Name": "Work of Creation",
+        "Desc": "While \"Embryo of Philosophy\" Sunday is in the Im Anfang war die Kraft state, it will immediately take action after every action taken by targets and becomes immune to action delay effects caused by targets. When it becomes Weakness Broken, its action is additionally delayed. Moreover, after one stack of its Toughness is Broken, it applies <u>If We Walk in the Light</u> to targets.",
         "P": "3",
         "SP": 0,
         "EE": [
@@ -11130,7 +11130,7 @@ var _monsterskill = {
     "302501103": {
         "Key": "Skill03",
         "Name": "スキル3",
-        "Desc": "Makes a single target have a high chance of entering Alien Dream.",
+        "Desc": "高確率で指定した味方単体を「<u>異夢</u>」状態にする。",
         "P": "1",
         "SP": 0,
         "EE": [
@@ -11556,7 +11556,7 @@ var _monsterskill = {
     "300303001": {
         "Key": "Skill01",
         "Name": "悪を鞭打ち",
-        "Desc": "指定する味方1体に物理ダメージを与え、攻撃された味方の行動がわずかに遅くなる。",
+        "Desc": "指定した味方単体に物理ダメージを与える。",
         "P": "1",
         "SP": 10.0,
         "Elem": "Phys",
@@ -11568,7 +11568,7 @@ var _monsterskill = {
     "300303002": {
         "Key": "Skill03",
         "Name": "心に刻む責任",
-        "Desc": "指定する味方1体および隣り合うキャラに少量の物理ダメージを与え、攻撃された味方の行動がわずかに遅くなる。",
+        "Desc": "指定した味方単体および隣接する味方に少量の物理ダメージを与える。",
         "P": "1",
         "SP": 10.0,
         "Elem": "Phys",
@@ -11611,7 +11611,7 @@ var _monsterskill = {
     "300304002": {
         "Key": "Skill02",
         "Name": "静まる夜",
-        "Desc": "高確率で味方1人を【異夢】状態にする。",
+        "Desc": "高確率で味方単体を「<u>異夢</u>」状態にする。",
         "P": "1",
         "SP": 10.0,
         "EE": [
@@ -11645,7 +11645,7 @@ var _monsterskill = {
     "300304005": {
         "Key": "Skill05",
         "Name": "安らかな眠りの享受",
-        "Desc": "高確率で味方全員を【異夢】状態にする。",
+        "Desc": "高確率で味方全体を「<u>異夢</u>」状態にする。",
         "P": "1",
         "SP": 15.0,
         "Threat": true,
@@ -11746,13 +11746,6 @@ var _monsterskill = {
         "S": [
             3.0
         ]
-    },
-    "300202002": {
-        "Key": "PassiveSkill02",
-        "Name": "ナイトメアガチャ",
-        "Desc": "",
-        "P": "1",
-        "SP": 0
     },
     "300202003": {
         "Key": "Skill01",
@@ -12348,7 +12341,7 @@ var _monsterskill = {
     "300303101": {
         "Key": "Skill01",
         "Name": "悪を鞭打ち",
-        "Desc": "指定する味方1体に物理ダメージを与え、攻撃された味方の行動がわずかに遅くなる。",
+        "Desc": "指定した味方単体に物理ダメージを与える。",
         "P": "1",
         "SP": 10.0,
         "Elem": "Phys",
@@ -12360,7 +12353,7 @@ var _monsterskill = {
     "300303102": {
         "Key": "Skill03",
         "Name": "心に刻む責任",
-        "Desc": "指定する味方1体および隣り合うキャラに少量の物理ダメージを与え、攻撃された味方の行動がわずかに遅くなる。",
+        "Desc": "指定した味方単体および隣接する味方に少量の物理ダメージを与える。",
         "P": "1",
         "SP": 10.0,
         "Elem": "Phys",
@@ -12403,7 +12396,7 @@ var _monsterskill = {
     "300304102": {
         "Key": "Skill02",
         "Name": "静まる夜",
-        "Desc": "高確率で味方1人を【異夢】状態にする。",
+        "Desc": "高確率で味方単体を「<u>異夢</u>」状態にする。",
         "P": "1",
         "SP": 10.0,
         "EE": [
@@ -12437,7 +12430,7 @@ var _monsterskill = {
     "300304105": {
         "Key": "Skill05",
         "Name": "安らかな眠りの享受",
-        "Desc": "高確率で味方全員を【異夢】状態にする。",
+        "Desc": "高確率で味方全体を「<u>異夢</u>」状態にする。",
         "P": "1",
         "SP": 15.0,
         "Threat": true,
@@ -12525,7 +12518,7 @@ var _monsterskill = {
     "302501105": {
         "Key": "Skill05",
         "Name": "スキル5",
-        "Desc": "Makes all Echoes of Faded Dreams that can take action deal Imaginary DMG to a single target. After using an ability, restores Toughness for Echoes of Faded Dreams.",
+        "Desc": "行動可能なすべての「往日の夢のこだま」が指定した味方単体に虚数属性ダメージを与える。行動可能な「往日の夢のこだま」がない場合は発動に失敗する。スキルを発動した後、「往日の夢のこだま」の靭性が回復する。",
         "P": "1",
         "SP": 0,
         "Threat": true,
@@ -12536,7 +12529,7 @@ var _monsterskill = {
     "302501107": {
         "Key": "SkillP02",
         "Name": "天賦1",
-        "Desc": "The DMG dealt to the Echoes of Faded Dreams is taken by the Harmonious Choirinstead. When this unit and Echoes of Faded Dreams get Weakness Broken, additionally delays action. For every stack of this unit's Toughness that is broken, applies the Walk in Light state to friendly units.",
+        "Desc": "「往日の夢のこだま」が受けるすべてのダメージを「『ハルモニア聖歌隊』ディエス・ドミニ」が負担する。自身と「往日の夢のこだま」が弱点撃破される時の行動順遅延量がアップする。さらに自身の靭性が1層撃破されるごとに、味方に「<u>光の中を歩んで</u>」を付与する。",
         "P": "1",
         "SP": 0,
         "EE": [
@@ -12969,7 +12962,7 @@ var _monsterskill = {
     "302501203": {
         "Key": "Skill03",
         "Name": "スキル3",
-        "Desc": "Makes a single target have a high chance of entering Alien Dream.",
+        "Desc": "高確率で指定した味方単体を「<u>異夢</u>」状態にする。",
         "P": "1 2",
         "SP": 0,
         "Status": [
@@ -13001,7 +12994,7 @@ var _monsterskill = {
     "302501206": {
         "Key": "Skill05",
         "Name": "スキル5",
-        "Desc": "Makes all summons that can take action deal Imaginary DMG to a single target. If there are no summons that can take action, then this ability would fail to launch. After using an ability, restores Toughness for summons.",
+        "Desc": "行動可能なすべての「往日の夢のこだま」が指定した味方単体に虚数属性ダメージを与える。行動可能な「往日の夢のこだま」がない場合は発動に失敗する。スキルを発動した後、「往日の夢のこだま」の靭性が回復する。",
         "P": "1",
         "SP": 0,
         "Threat": true,
@@ -13033,7 +13026,7 @@ var _monsterskill = {
     "302501209": {
         "Key": "Skill07",
         "Name": "スキル7",
-        "Desc": "Enters the Buff State, gains a Shield, increases the DMG dealt, decreases the DMG taken, and makes Toughness immune to reduction.",
+        "Desc": "「汝、光の中にあらん」状態に入り、バリアを獲得する。与ダメージがアップし、被ダメージがダウン、さらに靭性はダメージを受けなくなる。",
         "P": "2",
         "SP": 0,
         "S": [
@@ -13052,7 +13045,7 @@ var _monsterskill = {
     "302501212": {
         "Key": "Skill10",
         "Name": "スキル 10 ",
-        "Desc": "Deals massive Imaginary DMG to all targets. This DMG application ignores  100%  of the targets' DEF.",
+        "Desc": "味方全体に大量の虚数属性ダメージを与える。このダメージはターゲットの防御力を無視する。",
         "P": "3",
         "SP": 15.0,
         "Elem": "Imaginary",
@@ -13084,7 +13077,7 @@ var _monsterskill = {
     "302501214": {
         "Key": "SkillP02",
         "Name": "天賦1",
-        "Desc": "The DMG dealt to the summons is taken by Penacony Boss instead. When this unit and the summons get Weakness Broken, additionally delays action. For every stack of this unit's Toughness that is broken, apply Shield state to friendly units.",
+        "Desc": "「往日の夢のこだま」が受けるすべてのダメージを「『ハルモニア聖歌隊』ディエス・ドミニ」が負担する。自身と「往日の夢のこだま」が弱点撃破される時の行動順遅延量がアップする。さらに自身の靭性が1層撃破されるごとに、味方に「<u>光の中を歩んで</u>」を付与する。",
         "P": "1 2",
         "SP": 0,
         "DMG": [
@@ -13232,7 +13225,7 @@ var _monsterskill = {
     "300401005": {
         "Key": "Skill05",
         "Name": "旋律に捧ぐ舞",
-        "Desc": "指定する味方全体を高確率で【<u>盲目の宴</u>】または【<u>宴の罪</u>】状態にする。味方全体を高確率で【異夢】状態にし、味方全体に大量の物理ダメージを与える。",
+        "Desc": "指定する味方全体を高確率で「<u>盲目の宴</u>」または「<u>宴の罪</u>」状態にする。味方全体を高確率で「<u>異夢</u>」状態にし、味方全体に大量の物理ダメージを与える。",
         "P": "2",
         "SP": 0,
         "Threat": true,
@@ -13392,6 +13385,74 @@ var _monsterskill = {
         "P": "2",
         "SP": 0
     },
+    "300202002": {
+        "Key": "PassiveSkill02",
+        "Name": "ナイトメアガチャ",
+        "Desc": "When receiving a killing blow from the designated attack type, triggers different effects based on the attack type. When simultaneously receiving attacks of multiple types, the effects will be triggered in the following order of priority: Lost the  50 / 50 !, Hit the Guarantee!, and Here's the Gold!",
+        "P": "1",
+        "SP": 0
+    },
+    "101401301": {
+        "Key": "Skill01",
+        "Name": "",
+        "Desc": "",
+        "P": "1 2",
+        "SP": 15.0,
+        "Elem": "Phys",
+        "S": [
+            3.0
+        ]
+    },
+    "101401302": {
+        "Key": "Skill02",
+        "Name": "",
+        "Desc": "",
+        "P": "1 2",
+        "SP": 15.0,
+        "Elem": "Phys",
+        "S": [
+            3.0,
+            0.5
+        ]
+    },
+    "101401304": {
+        "Key": "Skill04",
+        "Name": "",
+        "Desc": "",
+        "P": "2",
+        "SP": 2.0,
+        "Elem": "Phys",
+        "Threat": true,
+        "S": [
+            0.15,
+            0.2,
+            3.0
+        ]
+    },
+    "101401312": {
+        "Key": "Skill09",
+        "Name": "",
+        "Desc": "",
+        "P": "1 2",
+        "SP": 0,
+        "S": [
+            0.15
+        ]
+    },
+    "101401313": {
+        "Key": "Skill10",
+        "Name": "",
+        "Desc": "",
+        "P": "1",
+        "SP": 0
+    },
+    "101401314": {
+        "Key": "Skill11",
+        "Name": "",
+        "Desc": "",
+        "P": "2",
+        "SP": 0
+    },
     "104201": {
         "Name": "Yunlai Swordsmanship",
         "Desc": "Deals <1> Thunder DMG to a single target.",
@@ -13498,7 +13559,7 @@ var _monsterskill = {
 var _ee = {
     "23025011": {
         "N": "異夢",
-        "D": "行動不能。ターンが回って来るたび少量のHPとEPを回復する。攻撃を受けると被ダメージが大幅にアップし、その後【異夢】状態が解除される。"
+        "D": "一定ターン行動不能になる。また、ターンが回って来るたび少量のHPを回復する。攻撃を受けると被ダメージが大幅にアップし、その後「異夢」状態が解除される。"
     },
     "23003052": {
         "N": "宴の罪",
@@ -13509,7 +13570,7 @@ var _ee = {
         "D": "数ターンの間、ターンが回ってくるたびに風属性ダメージを受ける。"
     },
     "23025014": {
-        "N": "",
-        "D": ""
+        "N": "光の中を歩んで",
+        "D": "味方全体の受けたダメージを防ぐバリア。バリアの耐久値が0になるまたは消える前に敵の攻撃は味方のHPを削ることはできない。"
     }
 }

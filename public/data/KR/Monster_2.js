@@ -5266,8 +5266,8 @@ var _monster_2 = {
     "100402701": {
         "_id": 100402701,
         "Key": "Monster_W1_Gepard_01_Config",
-        "Name": "Gepard",
-        "Desc": "Captain of the Silvermane Guards.<br>Gepard can command his soldiers to focus their attacks, and provide each of them with a barrier that blocks one attack.",
+        "Name": "게파드",
+        "Desc": "실버메인 철위대의 방위관.<br>게파드는 휘하의 병사들을 지휘해 집중 공격을 가하고, 병사에게 공격을 면역할 수 있는 배리어를 1회 제공한다",
         "Stats": {
             "HP": 11.0,
             "ATK": 18.0,
@@ -5313,8 +5313,8 @@ var _monster_2 = {
     "100402702": {
         "_id": 100402702,
         "Key": "Monster_W1_Gepard_01_Config",
-        "Name": "Gepard",
-        "Desc": "Captain of the Silvermane Guards.<br>Gepard can command his soldiers to focus their attacks, and provide each of them with a barrier that blocks one attack.",
+        "Name": "게파드",
+        "Desc": "실버메인 철위대의 방위관.<br>게파드는 휘하의 병사들을 지휘해 집중 공격을 가하고, 병사에게 공격을 면역할 수 있는 배리어를 1회 제공한다",
         "Stats": {
             "HP": 75.0,
             "ATK": 18.0,
@@ -10094,23 +10094,19 @@ var _monster_2 = {
             "Confine": 0.75,
             "Entangle": 0.75
         },
-        "HPCount": 3,
+        "HPCount": 2,
         "Skills": [
-            101401101,
-            101401102,
-            101401104,
-            101401107,
-            101401112,
-            101401113,
-            101401114
+            101401301,
+            101401302,
+            101401304,
+            101401312,
+            101401313,
+            101401314
         ],
         "Rank": "LittleBoss",
         "Camp": 0,
         "Icon": "mostericon/Monster_1004020.png",
-        "Figure": "monsterfigure/Monster_1014010.png",
-        "Status": [
-            30010006
-        ]
+        "Figure": "monsterfigure/Monster_1014010.png"
     },
     "101401302": {
         "_id": 101401302,
@@ -10145,23 +10141,19 @@ var _monster_2 = {
             "Confine": 0.75,
             "Entangle": 0.75
         },
-        "HPCount": 3,
+        "HPCount": 2,
         "Skills": [
-            101401101,
-            101401102,
-            101401104,
-            101401107,
-            101401112,
-            101401113,
-            101401114
+            101401301,
+            101401302,
+            101401304,
+            101401312,
+            101401313,
+            101401314
         ],
         "Rank": "LittleBoss",
         "Camp": 0,
         "Icon": "mostericon/Monster_1004020.png",
-        "Figure": "monsterfigure/Monster_1014010.png",
-        "Status": [
-            30010006
-        ]
+        "Figure": "monsterfigure/Monster_1014010.png"
     },
     "102201001": {
         "_id": 102201001,
@@ -10621,6 +10613,46 @@ var _monster_2 = {
         "RESBase": {
             "Phys": 0.2,
             "Ice": 0.4,
+            "Wind": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.1,
+        "DebuffRES": {
+            "Frozen": 1.0
+        },
+        "Skills": [
+            102201001
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 3,
+        "Icon": "mostericon/Monster_9002400.png",
+        "Figure": "monsterfigure/Monster_1022010.png",
+        "Csxylic": "SCFragmentumMonsters/1022010"
+    },
+    "102201014": {
+        "_id": 102201014,
+        "Key": "Monster_W1_Soldier01_02_Config",
+        "Name": "영원한 겨울의 재난",
+        "Desc": "한파 강림 후 열계를 떠도는 허영. 실버메인 철위대의 모습을 뒤틀리게 모방했다. 장착한 갑옷은 벨로보그의 전사와 똑같이 단정하지만, 머리는 이목구비가 없는 고드름으로 바뀌었다.<br>전투에서 영원한 겨울의 재난은 얼음 도끼를 휘두르며 적의 행동을 늦춘다",
+        "Stats": {
+            "HP": 0.95,
+            "ATK": 7.2,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 2.0
+        },
+        "StatsExtra": {
+            "SPD": -50.0,
+            "Stance": 1.0
+        },
+        "Weak": [
+            "Phys",
+            "Fire",
+            "Quantum"
+        ],
+        "RESBase": {
+            "Ice": 0.4,
+            "Elec": 0.2,
             "Wind": 0.2,
             "Imaginary": 0.2
         },
@@ -11601,6 +11633,47 @@ var _monster_2 = {
             "Elec": 0.2,
             "Wind": 0.2,
             "Quantum": 0.2
+        },
+        "StatusRESBase": 0.1,
+        "DebuffRES": {
+            "Burn": 1.0
+        },
+        "Skills": [
+            102202001
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 3,
+        "Icon": "mostericon/Monster_9002410.png",
+        "Figure": "monsterfigure/Monster_1022020.png",
+        "Status": [
+            30020002
+        ],
+        "Csxylic": "SCFragmentumMonsters/1022020"
+    },
+    "102202026": {
+        "_id": 102202026,
+        "Key": "Monster_W1_Soldier01_01_Config",
+        "Name": "불의 재난",
+        "Desc": "한파 강림 후, 열계를 떠도는 허영. 실버메인 철위대의 모습을 왜곡되게 모방했다. 장착한 갑옷은 벨로보그의 전사와 똑같이 정연하지만, 머리는 이목구비가 없는 재로 대신했다.<br>전투에서 불의 재난은 타오르는 도끼를 휘두르며 적을 연소시킨다",
+        "Stats": {
+            "HP": 0.95,
+            "ATK": 7.2,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 2.0
+        },
+        "StatsExtra": {
+            "Stance": 1.0
+        },
+        "Weak": [
+            "Elec",
+            "Ice",
+            "Wind"
+        ],
+        "RESBase": {
+            "Fire": 0.4,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
         },
         "StatusRESBase": 0.1,
         "DebuffRES": {
@@ -13793,7 +13866,7 @@ var _monster_2 = {
         "_id": 200402001,
         "Key": "Monster_W2_Yanqing_00_Config",
         "Name": "운기 효위(驍衛)•연경",
-        "Desc": "…",
+        "Desc": "...",
         "Stats": {
             "HP": 6.5,
             "ATK": 18.0,
@@ -13844,7 +13917,7 @@ var _monster_2 = {
         "_id": 200402002,
         "Key": "Monster_W2_Yanqing_00_Config",
         "Name": "운기 효위(驍衛)•연경",
-        "Desc": "…",
+        "Desc": "...",
         "Stats": {
             "HP": 22.5,
             "ATK": 18.94734,
@@ -13985,7 +14058,7 @@ var _monster_2 = {
         "_id": 200402005,
         "Key": "Monster_W2_Yanqing_00_Config",
         "Name": "운기 효위(驍衛)•연경",
-        "Desc": "…",
+        "Desc": "...",
         "Stats": {
             "HP": 35.0,
             "ATK": 18.0,
@@ -14032,7 +14105,7 @@ var _monster_2 = {
         "_id": 200402006,
         "Key": "Monster_W2_Yanqing_00_Config",
         "Name": "운기 효위(驍衛)•연경",
-        "Desc": "…",
+        "Desc": "...",
         "Stats": {
             "HP": 25.0,
             "ATK": 18.94734,
@@ -14079,7 +14152,7 @@ var _monster_2 = {
         "_id": 200402007,
         "Key": "Monster_W2_Yanqing_00_Config",
         "Name": "운기 효위(驍衛)•연경",
-        "Desc": "…",
+        "Desc": "...",
         "Stats": {
             "HP": 75.0,
             "ATK": 18.0,
@@ -14225,7 +14298,7 @@ var _monster_2 = {
     "200402401": {
         "_id": 200402401,
         "Key": "Monster_W2_Yanqing_03_Config",
-        "Name": "Cloud Knight Lieutenant: Yanqing",
+        "Name": "운기 효위(驍衛)•연경",
         "Desc": "어린 나이임에도 검술의 천재라 불리는 경원 장군의 호위무사",
         "Stats": {
             "HP": 75.0,
@@ -20339,7 +20412,7 @@ var _monster_2 = {
         "Name": "「새장에 갇힌 과거」",
         "Desc": "좋은꿈 극단에서 죄수로 분장한 엔터테이너. 원래 「조화의 축제」에서 공연해야 하지만 「질서」에 속박되어 「과거」에 관한 연극을 하고 있다. 과거는 불멸의 쇠사슬이다. 평온한 불씨를 켜고 촛불로 감옥의 권신을 부른다",
         "Stats": {
-            "HP": 55.0,
+            "HP": 17.5,
             "ATK": 18.0,
             "DEF": 1.0,
             "SPD": 90.0,
@@ -20374,7 +20447,7 @@ var _monster_2 = {
         "Name": "「같은 음률의 미래」",
         "Desc": "좋은꿈 극단에서 조화로운 노래를 연주하는 반주자. 원래 「조화의 축제」에서 연주해야 하지만 「질서」에 속박되어 「미래」에 관한 연극을 하고 있다. 미래는 영원의 긴 노래다. 행복한 염원은 현으로 모이고 연주 소리로 작곡의 군왕을 부른다",
         "Stats": {
-            "HP": 55.0,
+            "HP": 17.5,
             "ATK": 18.0,
             "DEF": 1.0,
             "SPD": 90.0,
@@ -20448,7 +20521,7 @@ var _monster_2 = {
         "Name": "「축제에 취한 현재」",
         "Desc": "좋은꿈 극단에서 손님의 환심을 사는 바텐더. 원래 「조화의 축제」에서 잔을 올려야 하지만 「질서」에 속박되어 「지금」에 관한 연극을 하고 있다. 지금은 새벽의 연회다. 환락의 갈망은 잔 속에서 흔들리고 좋은 술을 연회의 주인에게 바친다",
         "Stats": {
-            "HP": 55.0,
+            "HP": 17.5,
             "ATK": 18.0,
             "DEF": 1.0,
             "SPD": 110.0,
@@ -20483,7 +20556,7 @@ var _monster_2 = {
         "Name": "과거, 현재, 영원히 존재하는 연극",
         "Desc": "좋은꿈 극단의 배우들은 「질서」의 은혜를 받아 법도를 널리 알리는 꼭두각시가 되었다. 그들은 지고의 명령 아래 춤을 추며 낙원을 맞이하는 연극을 펼쳤다",
         "Stats": {
-            "HP": 55.0,
+            "HP": 52.5,
             "ATK": 18.0,
             "DEF": 1.0,
             "SPD": 0.0,
@@ -28869,6 +28942,55 @@ var _monster_2 = {
         ],
         "Csxylic": "SCFragmentumMonsters/8003030"
     },
+    "800303018": {
+        "_id": 800303018,
+        "Key": "Monster_XP_Elite02_00_Config",
+        "Name": "수호자의 그림자",
+        "Desc": "스텔라론의 힘으로 만들어진 허영은 열계를 끊임없이 확장하려는 의지를 행하고 있다.<br>지적 생명의 욕구가 열계에 투영되어 만들어진 생체 에너지는 모래 알갱이가 조개껍데기에 맺혀 형성된 진주와도 같다. 그 힘은 목적 없이 사방을 헤매다가 주인의 의지가 느껴지면 명령에 따라 움직인다",
+        "Stats": {
+            "HP": 4.0,
+            "ATK": 7.2,
+            "DEF": 1.0,
+            "SPD": 120.0,
+            "Stance": 10.0
+        },
+        "StatsExtra": {
+            "Stance": -3.0
+        },
+        "Weak": [
+            "Phys",
+            "Wind",
+            "Elec"
+        ],
+        "RESBase": {
+            "Phys": -0.2,
+            "Fire": 0.2,
+            "Ice": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "Skills": [
+            800303001,
+            800303002,
+            800303003,
+            800303004,
+            800303005,
+            800303006,
+            800303007
+        ],
+        "Rank": "Elite",
+        "Camp": 3,
+        "Icon": "mostericon/Monster_8003030.png",
+        "Figure": "monsterfigure/Monster_8003030.png",
+        "Status": [
+            30020004,
+            280030301,
+            280030302,
+            280030303
+        ],
+        "Csxylic": "SCFragmentumMonsters/8003030"
+    },
     "800303101": {
         "_id": 800303101,
         "Key": "Monster_XP_Elite02_00_Config",
@@ -30064,6 +30186,52 @@ var _monster_2 = {
         ],
         "Csxylic": "SCFragmentumMonsters/8003050"
     },
+    "800305018": {
+        "_id": 800305018,
+        "Key": "Monster_AML_Elite01_01_Config",
+        "Name": "바람 소환사",
+        "Desc": "열계가 펼쳐지는 중 침식된 괴물. 힘의 근원이 일그러진 후 더욱 유연한 전투 방식을 갖게 되었다.<br>바람 소환사는 풍향을 이용하여 더 사나운 화살을 발사한다",
+        "Stats": {
+            "HP": 15.0,
+            "ATK": 22.5,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 10.0
+        },
+        "StatsExtra": {
+            "SPD": 20.0,
+            "Stance": -5.0
+        },
+        "Weak": [
+            "Phys",
+            "Fire",
+            "Ice"
+        ],
+        "RESBase": {
+            "Elec": 0.2,
+            "Wind": 0.4,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "Skills": [
+            800305001,
+            800305002,
+            800305003,
+            800305004,
+            800305005
+        ],
+        "Rank": "Elite",
+        "Camp": 3,
+        "Icon": "mostericon/Monster_8003050.png",
+        "Figure": "monsterfigure/Monster_8003050.png",
+        "Status": [
+            30020003,
+            280130201,
+            280130202
+        ],
+        "Csxylic": "SCFragmentumMonsters/8003050"
+    },
     "801101001": {
         "_id": 801101001,
         "Key": "Monster_AML_Minion01_00_Config",
@@ -30618,6 +30786,78 @@ var _monster_2 = {
             "Phys"
         ],
         "RESBase": {
+            "Ice": 0.2,
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.0,
+        "Skills": [
+            801102001
+        ],
+        "Rank": "Minion",
+        "Camp": 6,
+        "Icon": "mostericon/Monster_8011020.png",
+        "Figure": "monsterfigure/Monster_8011020.png",
+        "Csxylic": "SCAntimatterRegion/8011020"
+    },
+    "801102011": {
+        "_id": 801102011,
+        "Key": "Monster_AML_Minion01_01_Config",
+        "Name": "반중입자",
+        "Desc": "「반물질 군단」은 반입자가 새어나와 소멸을 초래하는 걸 방지하기 위해 2가지 유형의 수송용 소형 이온 트랩을 만들었고 「중입자」 와 「반중입자」로 통칭한다.<br>「반중입자」는 기본적인 지능을 갖고 있으며 전장에서 「허졸」의 의지와 부름에 응답하고 길을 열어준다",
+        "Stats": {
+            "HP": 0.9,
+            "ATK": 7.2,
+            "DEF": 1.0,
+            "SPD": 83.0,
+            "Stance": 1.0
+        },
+        "StatsExtra": {
+            "SPD": 17.0
+        },
+        "Weak": [
+            "Phys",
+            "Elec"
+        ],
+        "RESBase": {
+            "Fire": 0.2,
+            "Ice": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.0,
+        "Skills": [
+            801102001
+        ],
+        "Rank": "Minion",
+        "Camp": 6,
+        "Icon": "mostericon/Monster_8011020.png",
+        "Figure": "monsterfigure/Monster_8011020.png",
+        "Csxylic": "SCAntimatterRegion/8011020"
+    },
+    "801102012": {
+        "_id": 801102012,
+        "Key": "Monster_AML_Minion01_01_Config",
+        "Name": "반중입자",
+        "Desc": "「반물질 군단」은 반입자가 새어나와 소멸을 초래하는 걸 방지하기 위해 2가지 유형의 수송용 소형 이온 트랩을 만들었고 「중입자」 와 「반중입자」로 통칭한다.<br>「반중입자」는 기본적인 지능을 갖고 있으며 전장에서 「허졸」의 의지와 부름에 응답하고 길을 열어준다",
+        "Stats": {
+            "HP": 1.1,
+            "ATK": 4.5,
+            "DEF": 1.0,
+            "SPD": 83.0,
+            "Stance": 1.0
+        },
+        "StatsExtra": {
+            "SPD": -8.0
+        },
+        "Weak": [
+            "Phys",
+            "Quantum"
+        ],
+        "RESBase": {
+            "Fire": 0.2,
             "Ice": 0.2,
             "Elec": 0.2,
             "Wind": 0.2,

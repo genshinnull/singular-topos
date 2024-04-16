@@ -228,7 +228,7 @@ var _loadingdesc = [
         "_id": 10182,
         "Ver": 2.2,
         "Name": "Dreamflux Reef",
-        "Desc": "The reflection of Penacony cast upon the deep. The \"Nightmare\" professed by The Family.<br>In reality, this primordial Memory Zone is the true form of the Dreamscape."
+        "Desc": "The reflection of Penacony cast upon the deep. The \"Nightmare\" professed by The Family.<br>In reality, this corner of the primordial Memory Zone is the true form of the Dreamscape."
     },
     {
         "_id": 10183,

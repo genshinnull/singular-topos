@@ -334,7 +334,7 @@ var _avatarskilltree_ = {
             },
             "Tree2": {
                 "Name": "堅忍",
-                "Desc": "持続ダメージ系デバフを抵抗する確率+ <b><color style='color:#f29e38'>50.0%</color></b> 。",
+                "Desc": "持続ダメージ系デバフに抵抗する確率+ <b><color style='color:#f29e38'>50.0%</color></b> 。",
                 "Icon": "SkillIcon_1008_SkillTree2"
             },
             "Tree3": {

@@ -6121,48 +6121,48 @@ var _achievement = [
         "_id": 4033201,
         "Ver": 2.2,
         "Series": 3,
-        "Name": "…",
-        "Desc": "…",
+        "Name": "...",
+        "Desc": "...",
         "Reward": 10
     },
     {
         "_id": 4033202,
         "Ver": 2.2,
         "Series": 3,
-        "Name": "…",
-        "Desc": "…",
+        "Name": "...",
+        "Desc": "...",
         "Reward": 10
     },
     {
         "_id": 4033203,
         "Ver": 2.2,
         "Series": 3,
-        "Name": "…",
-        "Desc": "…",
+        "Name": "...",
+        "Desc": "...",
         "Reward": 10
     },
     {
         "_id": 4033204,
         "Ver": 2.2,
         "Series": 3,
-        "Name": "…",
-        "Desc": "…",
+        "Name": "...",
+        "Desc": "...",
         "Reward": 20
     },
     {
         "_id": 4033205,
         "Ver": 2.2,
         "Series": 3,
-        "Name": "…",
-        "Desc": "…",
+        "Name": "...",
+        "Desc": "...",
         "Reward": 10
     },
     {
         "_id": 4033206,
         "Ver": 2.2,
         "Series": 3,
-        "Name": "…",
-        "Desc": "…",
+        "Name": "...",
+        "Desc": "...",
         "Reward": 10
     },
     {
@@ -6177,7 +6177,7 @@ var _achievement = [
         "_id": 4043202,
         "Ver": 2.2,
         "Series": 4,
-        "Name": "두 번째 풍선",
+        "Name": "제2차 풍선",
         "Desc": "뜨거운 모래 오디션장에 있는 특수한 스톤 보스 풍선 터뜨리기",
         "Reward": 5
     },
@@ -6186,7 +6186,7 @@ var _achievement = [
         "Ver": 2.2,
         "Series": 4,
         "Name": "풍선후서",
-        "Desc": "페나코니에 있는 특수한 스톤 보스 풍선 터뜨리기",
+        "Desc": "페나코니 극장에 있는 특수한 스톤 보스 풍선 터뜨리기",
         "Reward": 5
     },
     {
@@ -6241,32 +6241,32 @@ var _achievement = [
         "_id": 4053201,
         "Ver": 2.2,
         "Series": 5,
-        "Name": "…",
-        "Desc": "…",
+        "Name": "...",
+        "Desc": "...",
         "Reward": 5
     },
     {
         "_id": 4053202,
         "Ver": 2.2,
         "Series": 5,
-        "Name": "…",
-        "Desc": "…",
+        "Name": "...",
+        "Desc": "...",
         "Reward": 5
     },
     {
         "_id": 4053203,
         "Ver": 2.2,
         "Series": 5,
-        "Name": "…",
-        "Desc": "…",
+        "Name": "...",
+        "Desc": "...",
         "Reward": 5
     },
     {
         "_id": 4053204,
         "Ver": 2.2,
         "Series": 5,
-        "Name": "…",
-        "Desc": "…",
+        "Name": "...",
+        "Desc": "...",
         "Reward": 5
     },
     {
@@ -6305,7 +6305,7 @@ var _achievement = [
         "_id": 4043214,
         "Ver": 2.2,
         "Series": 4,
-        "Name": "늑대와 같이 대면",
+        "Name": "늑대와 같이 등장!",
         "Desc": "임의의 ≪늑대의 길•파이널≫ 스테이지에서 코인을 한 번도 튕겨내지 않고 스톤 보스 처치하기",
         "Reward": 5
     },
@@ -6338,7 +6338,7 @@ var _achievement = [
         "Ver": 2.2,
         "Series": 4,
         "Name": "공공의 적 악어",
-        "Desc": "≪꼬마 하누의 작전≫의 결말 스테이지에서 「강철 악어」 처치하기",
+        "Desc": "≪꼬마 하누의 작전≫의 엔딩 스테이지에서 「강철 악어」 처치하기",
         "Reward": 5
     },
     {
@@ -6377,16 +6377,16 @@ var _achievement = [
         "_id": 4053206,
         "Ver": 2.2,
         "Series": 5,
-        "Name": "…",
-        "Desc": "…",
+        "Name": "...",
+        "Desc": "...",
         "Reward": 5
     },
     {
         "_id": 4053207,
         "Ver": 2.2,
         "Series": 5,
-        "Name": "…",
-        "Desc": "…",
+        "Name": "...",
+        "Desc": "...",
         "Reward": 5
     },
     {
@@ -6394,15 +6394,15 @@ var _achievement = [
         "Ver": 2.2,
         "Series": 5,
         "Name": "하누 노조의 탄생",
-        "Desc": "≪좋은꿈의 과거≫의 광고 영상 ≪하누 형제 강도 사건≫을 완벽하게 촬영하기",
+        "Desc": "≪좋은꿈의 과거≫의 광고 영상 ≪하누 형제 강도 사건≫에서 모든 광고판 직원을 데리고 탈출하기",
         "Reward": 5
     },
     {
         "_id": 4053209,
         "Ver": 2.2,
         "Series": 5,
-        "Name": "솔글래드 대변인",
-        "Desc": "≪좋은꿈의 과거≫의 광고 영상 ≪소다수를 좋아하는 시계 소년≫을 완벽하게 촬영하기",
+        "Name": "솔글래드 엠버서더",
+        "Desc": "≪좋은꿈의 과거≫의 광고 영상 ≪소다수를 좋아하는 시계 소년≫에서 모든 장면의 「솔글래드 바닥」 밟기",
         "Reward": 5
     },
     {
@@ -6410,143 +6410,143 @@ var _achievement = [
         "Ver": 2.2,
         "Series": 5,
         "Name": "좋은꿈 마을의 마법사",
-        "Desc": "≪좋은꿈의 과거≫의 광고 영상의 ≪좋은꿈의 흔적≫을 완벽하게 촬영하기",
+        "Desc": "≪좋은꿈의 과거≫의 광고 영상 ≪좋은꿈의 흔적≫에서 모든 장면이 감독의 요구사항을 완벽하게 충족하기",
         "Reward": 5
     },
     {
         "_id": 4053211,
         "Ver": 2.2,
         "Series": 5,
-        "Name": "…",
-        "Desc": "…",
+        "Name": "...",
+        "Desc": "...",
         "Reward": 5
     },
     {
         "_id": 4053212,
         "Ver": 2.2,
         "Series": 5,
-        "Name": "…",
-        "Desc": "…",
+        "Name": "...",
+        "Desc": "...",
         "Reward": 5
     },
     {
         "_id": 4053213,
         "Ver": 2.2,
         "Series": 5,
-        "Name": "…",
-        "Desc": "…",
+        "Name": "...",
+        "Desc": "...",
         "Reward": 5
     },
     {
         "_id": 4053214,
         "Ver": 2.2,
         "Series": 5,
-        "Name": "…",
-        "Desc": "…",
+        "Name": "...",
+        "Desc": "...",
         "Reward": 5
     },
     {
         "_id": 4053215,
         "Ver": 2.2,
         "Series": 5,
-        "Name": "…",
-        "Desc": "…",
+        "Name": "...",
+        "Desc": "...",
         "Reward": 5
     },
     {
         "_id": 4053216,
         "Ver": 2.2,
         "Series": 5,
-        "Name": "…",
-        "Desc": "…",
+        "Name": "...",
+        "Desc": "...",
         "Reward": 5
     },
     {
         "_id": 4053217,
         "Ver": 2.2,
         "Series": 5,
-        "Name": "…",
-        "Desc": "…",
+        "Name": "...",
+        "Desc": "...",
         "Reward": 5
     },
     {
         "_id": 4053218,
         "Ver": 2.2,
         "Series": 5,
-        "Name": "…",
-        "Desc": "…",
+        "Name": "...",
+        "Desc": "...",
         "Reward": 5
     },
     {
         "_id": 4053219,
         "Ver": 2.2,
         "Series": 5,
-        "Name": "…",
-        "Desc": "…",
+        "Name": "...",
+        "Desc": "...",
         "Reward": 5
     },
     {
         "_id": 4053220,
         "Ver": 2.2,
         "Series": 5,
-        "Name": "…",
-        "Desc": "…",
+        "Name": "...",
+        "Desc": "...",
         "Reward": 10
     },
     {
         "_id": 4053221,
         "Ver": 2.2,
         "Series": 5,
-        "Name": "…",
-        "Desc": "…",
+        "Name": "...",
+        "Desc": "...",
         "Reward": 5
     },
     {
         "_id": 4053222,
         "Ver": 2.2,
         "Series": 5,
-        "Name": "…",
-        "Desc": "…",
+        "Name": "...",
+        "Desc": "...",
         "Reward": 5
     },
     {
         "_id": 4053223,
         "Ver": 2.2,
         "Series": 5,
-        "Name": "…",
-        "Desc": "…",
+        "Name": "...",
+        "Desc": "...",
         "Reward": 5
     },
     {
         "_id": 4053224,
         "Ver": 2.2,
         "Series": 5,
-        "Name": "…",
-        "Desc": "…",
+        "Name": "...",
+        "Desc": "...",
         "Reward": 5
     },
     {
         "_id": 4053225,
         "Ver": 2.2,
         "Series": 5,
-        "Name": "…",
-        "Desc": "…",
+        "Name": "...",
+        "Desc": "...",
         "Reward": 5
     },
     {
         "_id": 4053226,
         "Ver": 2.2,
         "Series": 5,
-        "Name": "…",
-        "Desc": "…",
+        "Name": "...",
+        "Desc": "...",
         "Reward": 5
     },
     {
         "_id": 4053227,
         "Ver": 2.2,
         "Series": 5,
-        "Name": "…",
-        "Desc": "…",
+        "Name": "...",
+        "Desc": "...",
         "Reward": 5
     },
     {
@@ -6561,7 +6561,7 @@ var _achievement = [
         "_id": 4043226,
         "Ver": 2.2,
         "Series": 4,
-        "Name": "가족의 명의",
+        "Name": "가족의 이름으로",
         "Desc": "가족 구성원을 도와 모든 장물 회수하기",
         "Reward": 5
     },
@@ -6657,64 +6657,64 @@ var _achievement = [
         "_id": 4073211,
         "Ver": 2.2,
         "Series": 7,
-        "Name": "…",
-        "Desc": "…",
+        "Name": "...",
+        "Desc": "...",
         "Reward": 5
     },
     {
         "_id": 4073212,
         "Ver": 2.2,
         "Series": 7,
-        "Name": "…",
-        "Desc": "…",
+        "Name": "...",
+        "Desc": "...",
         "Reward": 5
     },
     {
         "_id": 4053228,
         "Ver": 2.2,
         "Series": 5,
-        "Name": "…",
-        "Desc": "…",
+        "Name": "...",
+        "Desc": "...",
         "Reward": 5
     },
     {
         "_id": 4053229,
         "Ver": 2.2,
         "Series": 5,
-        "Name": "…",
-        "Desc": "…",
+        "Name": "...",
+        "Desc": "...",
         "Reward": 5
     },
     {
         "_id": 4053230,
         "Ver": 2.2,
         "Series": 5,
-        "Name": "…",
-        "Desc": "…",
+        "Name": "...",
+        "Desc": "...",
         "Reward": 5
     },
     {
         "_id": 4053231,
         "Ver": 2.2,
         "Series": 5,
-        "Name": "…",
-        "Desc": "…",
+        "Name": "...",
+        "Desc": "...",
         "Reward": 5
     },
     {
         "_id": 4053232,
         "Ver": 2.2,
         "Series": 5,
-        "Name": "…",
-        "Desc": "…",
+        "Name": "...",
+        "Desc": "...",
         "Reward": 5
     },
     {
         "_id": 4013201,
         "Ver": 2.2,
         "Series": 1,
-        "Name": "…",
-        "Desc": "…",
+        "Name": "...",
+        "Desc": "...",
         "Reward": 20
     }
 ]

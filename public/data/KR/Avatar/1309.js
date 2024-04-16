@@ -1610,18 +1610,18 @@ var _avatarskilltree_ = {
                 "SpeedDelta": 5.0
             },
             "Tree1": {
-                "Name": "화려한 가락",
+                "Name": "콜로라투라 카덴차",
                 "Desc": "전투 시작 시 자신의 행동 게이지가 <b><color style='color:#f29e38'>25.0%</color></b> 증가한다",
                 "Icon": "SkillIcon_1309_SkillTree1"
             },
             "Tree2": {
                 "Name": "즉흥 꾸밈음",
-                "Desc": "[협주] 상태일 때, 모든 아군이 추가 공격을 발동하여 가하는 치명타 피해가 <b><color style='color:#f29e38'>10.0%</color></b> 증가한다",
+                "Desc": "[협주] 상태일 때, 모든 아군이 추가 공격을 발동하여 가하는 치명타 피해가 <b><color style='color:#f29e38'>25.0%</color></b> 증가한다",
                 "Icon": "SkillIcon_1309_SkillTree2"
             },
             "Tree3": {
-                "Name": "시퀀스 악구",
-                "Desc": "자신의 현재 HP 백분율이 <b><color style='color:#f29e38'>500.0%</color></b> 이하일 경우, 특성 발동 시 자신의 HP 최대치 <b><color style='color:#f29e38'>[]</color></b>만큼 HP를 추가로 회복한다",
+                "Name": "시퀀스 악절",
+                "Desc": "전투 스킬 발동 시 추가로 에너지를 <b><color style='color:#f29e38'>5.0</color></b>pt 회복한다",
                 "Icon": "SkillIcon_1309_SkillTree3"
             }
         }
@@ -1651,7 +1651,7 @@ var _avatarrank_ = {
         "v4": {
             "Rank": 1,
             "Name": "미소의 국가",
-            "Desc": "로빈이 [협주] 상태일 시 아군 목표는 일반 공격, 전투 스킬, 필살기를 발동할 때마다 [꾸밈음] 1스택을 획득한다. [꾸밈음]을 보유한 목표는 속도가 <b><color style='color:#f29e38'>12.0%</color></b> 증가한다, 최대 중첩수: <b><color style='color:#f29e38'>2.0</color></b>스택. 동시에 공격 후 로빈이 추가로 가하는 물리 속성 추가 피해 배율이 <b><color style='color:#f29e38'>[]</color></b> 증가한다",
+            "Desc": "로빈이 [협주] 상태일 시 아군 목표는 일반 공격, 전투 스킬, 필살기를 발동할 때마다 [꾸밈음] 1스택을 획득한다. [꾸밈음]을 보유한 목표는 속도가 <b><color style='color:#f29e38'>24.0%</color></b> 증가한다, 최대 중첩수: <b><color style='color:#f29e38'>[]</color></b>스택. 동시에 공격 후 로빈이 추가로 가하는 물리 속성 추가 피해 배율이 <b><color style='color:#f29e38'>[]</color></b> 증가한다",
             "Icon": "SkillIcon_1309_Rank1"
         }
     },
@@ -1677,7 +1677,7 @@ var _avatarrank_ = {
         "v4": {
             "Rank": 2,
             "Name": "두 사람의 애프터눈 티",
-            "Desc": "특성의 치명타 피해 증가 효과가 추가로 <b><color style='color:#f29e38'>20.0%</color></b> 증가하고, 에너지 회복 효과가 추가로 <b><color style='color:#f29e38'>1.0</color></b>pt 증가한다",
+            "Desc": "특성의 치명타 피해 증가 효과가 추가로 <b><color style='color:#f29e38'>16.0%</color></b> 증가하고, 에너지 회복 효과가 추가로 <b><color style='color:#f29e38'>1.0</color></b>pt 증가한다",
             "Icon": "SkillIcon_1309_Rank2"
         }
     },
@@ -1702,7 +1702,7 @@ var _avatarrank_ = {
         },
         "v4": {
             "Rank": 3,
-            "Name": "거꾸로 걸린 현",
+            "Name": "뒤집힌 현의 궁전",
             "Desc": "전투 스킬 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 필살기 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>",
             "Icon": "SkillIcon_1309_BP"
         }

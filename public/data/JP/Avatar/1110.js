@@ -469,7 +469,7 @@ var _avatarskilltree_ = {
             },
             "Tree2": {
                 "Name": "探検テクニック",
-                "Desc": "行動制限系デバフを抵抗する確率+ <b><color style='color:#f29e38'>35.0%</color></b> 。",
+                "Desc": "行動制限系デバフに抵抗する確率+ <b><color style='color:#f29e38'>35.0%</color></b> 。",
                 "Icon": "SkillIcon_1110_SkillTree2"
             },
             "Tree3": {

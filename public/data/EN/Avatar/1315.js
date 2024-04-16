@@ -1909,7 +1909,7 @@ var _avatarskilltree_ = {
             },
             "Tree3": {
                 "Name": "Point Blank",
-                "Desc": "When Pocket Trickshot is obtained via the Talent, regenerates <b><color style='color:#f29e38'>10.0</color></b> Energy. This effect will also be triggered when obtaining Pocket Trickshot stacks that exceed the max.",
+                "Desc": "",
                 "Icon": "SkillIcon_1315_SkillTree3"
             }
         }
@@ -1965,7 +1965,7 @@ var _avatarrank_ = {
         "v4": {
             "Rank": 2,
             "Name": "Milestonemonger",
-            "Desc": "When Pocket Trickshot is obtained via the Talent, regenerates <b><color style='color:#f29e38'>1.0</color></b> Skill Point(s) and increases Break Effect by <b><color style='color:#f29e38'>30.0%</color></b>, lasting for <b><color style='color:#f29e38'>2.0</color></b> turn(s). This effect will be triggered up to <b><color style='color:#f29e38'>1.0</color></b> time(s), and will also be triggered when obtaining Pocket Trickshot stacks that exceed the max.",
+            "Desc": "",
             "Icon": "SkillIcon_1315_Rank2"
         }
     },

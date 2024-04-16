@@ -2601,11 +2601,11 @@ var _blessing = [
         "Name": "낫과 사지",
         "Desc": [
             "캐릭터가 필살기를 발동하면 다음번 전투 스킬 포인트 소모 시 1pt를 추가 소모한 것으로 간주한다. 전투 스킬 포인트를 1pt 소모할 때마다 캐릭터의 치명타 피해가 <color style='color:#f29e38;'>40.0%</color> 증가한다. 해당 효과 최대 중첩수: <color style='color:#f29e38;'>2.0</color>스택. 해당 캐릭터가 공격을 발동할 때까지 지속된다",
-            "캐릭터가 필살기를 발동하면 다음번 전투 스킬 포인트 소모 혹은 회복 시 1pt를 추가 소모 혹은 회복한 것으로 간주한다. 전투 스킬 포인트를 1pt 소모할 때마다 캐릭터의 치명타 피해가 <color style='color:#f29e38;'>45.0%</color> 증가한다. 해당 효과 최대 중첩수: <color style='color:#f29e38;'>2.0</color>스택. 해당 캐릭터가 공격을 발동할 때까지 지속된다"
+            "캐릭터가 필살기를 발동하면 다음번 전투 스킬 포인트 소모 혹은 회복 시 1pt를 추가 소모 혹은 회복한 것으로 간주한다. 전투 스킬 포인트를 1pt 소모 혹은 회복할 때마다 캐릭터의 치명타 피해가 <color style='color:#f29e38;'>45.0%</color> 증가한다. 해당 효과 최대 중첩수: <color style='color:#f29e38;'>2.0</color>스택. 해당 캐릭터가 공격을 발동할 때까지 지속된다"
         ],
         "SimpleDesc": [
             "캐릭터가 필살기를 발동하면 전투 스킬 포인트 소모 시 1pt를 추가 소모한 것으로 간주한다. 캐릭터가 전투 스킬 포인트 많이 소모할수록 치명타 피해가 증가한다",
-            "캐릭터가 필살기를 발동하면 전투 스킬 포인트 소모 혹은 회복 시 1pt를 추가로 소모 혹은 회복한 것으로 간주한다. 캐릭터가 전투 스킬 포인트를 많이 소모할수록 치명타 피해가 증가한다"
+            "캐릭터가 필살기를 발동하면, 전투 스킬 포인트 소모 혹은 회복 시 1pt를 추가로 소모 혹은 회복한 것으로 간주한다. 캐릭터가 전투 스킬 포인트를 많이 소모하거나 회복할수록 치명타 피해가 증가한다"
         ],
         "Effects": []
     },
@@ -4204,15 +4204,15 @@ var _blessingextra = {
     },
     "70000210": {
         "Name": "소환",
-        "Desc": "해당 유형의 무기는 행동 게이지에 추가되며, 행동 시 대응하는 효과를 발동합니다"
+        "Desc": "해당 유형의 무기는 행동 게이지에 추가되며, 행동 시 대응하는 효과를 발동한다"
     },
     "70000211": {
         "Name": "범위",
-        "Desc": "해당 유형의 무기는 다수의 인접한 목표에게 범위 공격을 가합니다"
+        "Desc": "해당 유형의 무기는 다수의 인접한 목표에게 범위 공격을 가한다"
     },
     "70000212": {
         "Name": "집중",
-        "Desc": "해당 유형의 무기는 정예 및 보스 목표에게 추가 피해를 가합니다"
+        "Desc": "해당 유형의 무기는 정예 및 보스 목표에게 추가 피해를 가한다"
     },
     "70000213": {
         "Name": "발사",
@@ -4231,16 +4231,16 @@ var _blessingextra = {
         "Desc": "빙결, 얽힘, 속박, 지배, 노발대발, 강렬한 진탕, 이몽"
     },
     "23003051": {
-        "Name": "Carousal of Wantonness",
-        "Desc": "Takes Wind DMG at the start of each turn for a certain number of turns."
+        "Name": "만취한 연회",
+        "Desc": "일정 턴 동안 턴이 시작될 때마다 바람 속성 피해를 받는다"
     },
     "23003052": {
-        "Name": "Carousal of Revelry",
-        "Desc": "Takes Lightning DMG at the beginning of each turn for a certain number of turns."
+        "Name": "연회의 죄",
+        "Desc": "일정 턴 동안 턴이 시작될 때마다 번개 속성 피해를 받는다"
     },
     "23025014": {
-        "Name": "",
-        "Desc": ""
+        "Name": "If We Walk in the Light",
+        "Desc": "A Shield that absorbs DMG taken by all allies. Before the Shield is depleted or its effect expires, enemy targets' attacks won't reduce the Shielded allies' HP."
     },
     "10000015": {
         "Name": "Super Break DMG",

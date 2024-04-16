@@ -206,7 +206,7 @@ var _event = [
         "Icon": "BtnClockPark.png",
         "Name": "<i>Clockie: Dreamjoy Memoir</i>",
         "Desc": "Clock Studios, the production company behind the \"Clockie\" animation series, is facing a crisis. At this time, the director is nowhere to be found...",
-        "Story": "◆ Introduction ◆<br>Due to the disappearance of the Watchmaker, Clock Studios is facing a production crisis. Quickly help them complete the editing work of the Clockie blockbuster <i>Dreamjoy Memoir</i>!<br><br>◆ Film Editing ◆<br>● Complete the Adventure Mission \"Once Upon a Time in Dreamville...\" to start editing the film <i>Dreamjoy Memoir</i>.<br>● Pushing the editing progress will help earn sponsorship. Upon reaching 100%, you can hold a premiere event to revive the theme park. The sponsorship obtained after a successful screening will be used to repair the damaged screens in the theme park.<br>● As the film editing progresses, the crew will also get opportunities to shoot \"Commercials.\" Complete Commercial Missions to earn rewards.<br>● Push the editing progress of <i>Dreamjoy Memoir</i> to unlock more Commercials.<br><br>◆ Film Editing ◆<br>● The crux of film editing lies in the ability to use Time Dice wisely. Allocating Time Dice to different tropes will result in more shots in the corresponding tropes and different audience reactions, thus bringing changes to the thrilling, comedic, and dramatic emotions of the film. These three Audience Emotions are crucial to the success of the film.<br>● Before completion, the film will undergo an internal screening, and different films have varying screening criteria. Only when specific requirements are met can the film be deemed passable during the internal screening.<br>● Any film that fails to meet the criteria during the internal screening stage will be deemed an editing failure. Additionally, if any of the three Audience Emotions for the film reaches 0, the film's content will be deemed problematic, which also counts as an editing failure.<br><br>◆ Extra Story ◆<br>● During the film's editing process, successful completion of the film editing will earn you the film reel of supporting characters' extra stories. Successfully shooting story snippets that contain previews for extra stories will unlock the corresponding extra stories' film and help animators throughout the cinema complete the stories of the supporting characters!<br><br>◆ Regular Rewards ◆<br>● During editing, there are also opportunities to try different plot developments, which may result in completely different endings from the original storyline. Complete different endings to earn corresponding rewards in Clockie Paycheck.",
+        "Story": "◆ Introduction ◆<br>Due to the disappearance of the Watchmaker, Clock Studios is facing a production crisis. Quickly help them complete the editing work of the Clockie blockbuster <i>Dreamjoy Memoir</i>!<br><br>◆ Event Rules ◆<br>● Complete the Adventure Mission \"Stopped Clock\" to start editing the film <i>Dreamjoy Memoir</i>.<br>● Pushing the editing progress will help earn sponsorship. Upon reaching 100%, you can hold a premiere event to revive the theme park. The sponsorship obtained after a successful screening will be used to repair the damaged screens in the theme park.<br>● As the film editing progresses, the crew will also get opportunities to shoot \"Commercials.\" Complete Commercial Missions to earn rewards.<br>● Push the editing progress of <i>Dreamjoy Memoir</i> to unlock more Commercials.<br><br>◆ Film Editing ◆<br>● The crux of film editing lies in the ability to use Time Dice wisely. Allocating Time Dice to different tropes will result in more shots in the corresponding tropes and different audience reactions, thus bringing changes to the thrilling, comedic, and dramatic emotions of the film. These three Audience Emotions are crucial to the success of the film.<br>● Before completion, the film will undergo an internal screening, and different films have varying screening criteria. Only when specific requirements are met can the film be deemed passable during the internal screening.<br>● Any film that fails to meet the criteria during the internal screening stage will be deemed an editing failure. Additionally, if any of the three Audience Emotions for the film reaches 0, the film's content will be deemed problematic, which also counts as an editing failure.<br><br>◆ Extra Story ◆<br>● During the film's editing process, successful completion of the film editing will earn you the film reel of supporting characters' extra stories. Successfully shooting story snippets that contain previews for extra stories will unlock the corresponding extra stories' film and help animators throughout the cinema complete the stories of the supporting characters!<br><br>◆ Regular Rewards ◆<br>● During editing, there are also opportunities to try different plot developments, which may result in completely different endings from the original storyline. Complete different endings to earn corresponding rewards in Clockie Paycheck.",
         "Reward": [
             236,
             241,
@@ -1869,8 +1869,8 @@ var _item = {
         "_id": 110192,
         "Rarity": 3,
         "Name": "Destined Expiration",
-        "Desc": "Embedded in the deceased's brow, piercing through the crevice of matter, this bullet forever resides where its bullet hole should be. Used to moderately level up Traces for <color=#f29e38ff>Hunt</color> characters.",
-        "Story": "It traversed the winding paths amidst legions of soldiers, pierced through the weakest point of the stoutest helmets, and finally came to rest at the center of the skull of the invincible tyrant, emitting a whisper-like sigh. Its arrival came like a fatal coincidence. Its arrival was an endpoint that all were fated to meet.<br><br><i>\"Sometimes, the bullet hole precedes the trajectory.\"</i>",
+        "Desc": "Embedded in the deceased's brow, piercing through the crevice of matter, this bullet forever resides where its bullet hole should be. Used to level up Traces moderately for <color=#f29e38ff>The Hunt</color> characters.",
+        "Story": "It traversed the winding paths amidst legions of soldiers, pierced through the weakest point of the stoutest helmets, and finally came to rest at the center of the skull of the invincible tyrant, emitting a whisper-like sigh. Its arrival came like a fatal coincidence. Its arrival was akin to an endpoint that all were fated to meet.<br><br><i>\"Sometimes, the bullet hole precedes the trajectory.\"</i>",
         "Icon": "110192.png",
         "Pic": "110192.png",
         "Src": [
@@ -2118,7 +2118,7 @@ var _tut = {
         "Img": "TutorialPage_814002.png"
     },
     "814003": {
-        "Desc": "Having Accessories with the corresponding stats or traits will enhance a weapon's effectiveness.",
+        "Desc": "Having accessories with the corresponding stats or trait boosts will enhance a weapon's effectiveness.",
         "Img": "TutorialPage_814003.png"
     },
     "814004": {
@@ -2138,7 +2138,7 @@ var _tut = {
         "Img": "TutorialPage_814102.png"
     },
     "814201": {
-        "Desc": "This Stage's Starting Weapon: <color=#f29e38ff>Thunderbolt Thorns</color><br>Applies Thunderbolt Thorns to an enemy target and when the target's turn starts, unleashes Thundershock that deals <color=#f29e38ff>DoT</color>. When the target gets defeated, transfers it to another enemy target.<br>Prioritize the upgrade of starting <color=#f29e38ff>weapon levels</color> and obtain <color=#f29e38ff>resonant accessories</color> to ascend your weapon to a <color=#f29e38ff>legendary weapon</color>!",
+        "Desc": "This Stage's Starting Weapon: <color=#f29e38ff>Thunderbolt Thorns</color><br>Applies Thunderbolt Thorns to an enemy target and when the target's turn starts, unleashes Thundershock that deals <color=#f29e38ff>DoT</color>. When the target gets defeated, transfer it to another enemy target.<br>Prioritize the upgrade of starting <color=#f29e38ff>weapon levels</color> and obtain <color=#f29e38ff>resonant accessories</color> to ascend your weapon to a <color=#f29e38ff>legendary weapon</color>!",
         "Img": "TutorialPage_814201.png"
     },
     "814202": {
@@ -2154,7 +2154,7 @@ var _tut = {
         "Img": "TutorialPage_814302.png"
     },
     "814401": {
-        "Desc": "This Stage's Starting Weapon: <color=#f29e38ff>Prayers of Beauty</color><br>Prayers of Beauty grants buffs at a fixed SPD, increasing the DMG dealt by all allies, Advancing actions, regenerating Energy, and restoring Skill Points.<br>Prioritize upgrading the starting <color=#f29e38ff>weapon levels</color> and obtain <color=#f29e38ff>resonant accessories</color> to ascend your weapon to a <color=#f29e38ff>legendary weapon</color>!",
+        "Desc": "This Stage's Starting Weapon: <color=#f29e38ff>Prayers of Beauty</color><br>Prayers of Beauty grants buffs at a fixed SPD, increasing the DMG dealt by all allies, Advancing their actions, regenerating their Energy, and restoring Skill Points.<br>Prioritize upgrading the starting <color=#f29e38ff>weapon levels</color> and obtain <color=#f29e38ff>resonant accessories</color> to ascend your weapon to a <color=#f29e38ff>legendary weapon</color>!",
         "Img": "TutorialPage_814401.png"
     },
     "814402": {
@@ -2162,7 +2162,7 @@ var _tut = {
         "Img": "TutorialPage_814402.png"
     },
     "814501": {
-        "Desc": "This Stage's Starting Weapon: <color=#f29e38ff>Frosty Flying Sword</color><br>When allies act over 3 times continuously, the Frosty Flying Sword will launch multiple flying swords at a random enemy target. The number of swords increases with more consecutive actions taken.<br>Prioritize the upgrade of starting <color=#f29e38ff>weapon levels</color> and obtain <color=#f29e38ff>resonant accessories</color> to ascend your weapon to a <color=#f29e38ff>legendary weapon</color>!",
+        "Desc": "This Stage's Starting Weapon: <color=#f29e38ff>Frosty Flying Sword</color><br>When allies act over 3 times consecutively, Frosty Flying Sword will launch multiple flying swords at random enemy targets. The number of swords increases with more consecutive actions taken.<br>Prioritize the upgrade of starting <color=#f29e38ff>weapon levels</color> and obtain <color=#f29e38ff>resonant accessories</color> to ascend your weapon to a <color=#f29e38ff>legendary weapon</color>!",
         "Img": "TutorialPage_814501.png"
     },
     "814502": {
@@ -2170,7 +2170,7 @@ var _tut = {
         "Img": "TutorialPage_814502.png"
     },
     "814601": {
-        "Desc": "This Stage's Starting Weapon: <color=#f29e38ff>Nihility's Warning</color><br>There is a chance of inflicting Chagrined when an ally hits an enemy. Enemy will also succumb to Chagrined when they become afflicted by other debuffs. When Chagrined reaches a certain number of stacks, Nihility's Warning will unleash Quantum Dagger at the target and clear the Chagrined stacks.<br>Prioritize upgrading the starting <color=#f29e38ff>weapon levels</color> and obtain <color=#f29e38ff>resonant accessories</color> to ascend your weapon to a <color=#f29e38ff>legendary weapon</color>!",
+        "Desc": "This Stage's Starting Weapon: <color=#f29e38ff>Nihility's Warning</color><br>There is a chance of inflicting Chagrined when an ally hits an enemy. Enemies will also succumb to Chagrined when they become afflicted by other debuffs. When Chagrined reaches a certain number of stacks, Nihility's Warning will unleash Quantum Dagger at the target and clear the Chagrined stacks.<br>Prioritize upgrading the starting <color=#f29e38ff>weapon levels</color> and obtain <color=#f29e38ff>resonant accessories</color> to ascend your weapon to a <color=#f29e38ff>legendary weapon</color>!",
         "Img": "TutorialPage_814601.png"
     },
     "814602": {
@@ -2270,7 +2270,7 @@ var _tut = {
         "Img": "TutorialPage_605203.png"
     },
     "605204": {
-        "Desc": "<color=#f29e38ff>Audience Score</color> will be accumulated by conducting Last-Minute Overtake and picking up supplies. Trigger Nut Dash as many times as you can to achieve the <color=#f29e38ff>target Audience Score</color>!",
+        "Desc": "<color=#f29e38ff>Audience Score</color> will be accumulated by conducting Turbo Dash, picking up supplies, or slamming into opponents or obstacles while invulnerable. Trigger the events above as many times as you can to achieve the <color=#f29e38ff>target Audience Score</color>!",
         "Img": "TutorialPage_605204.png"
     },
     "605301": {
@@ -2334,11 +2334,11 @@ var _tut = {
         "Img": "TutorialPage_321309.png"
     },
     "321501": {
-        "Desc": "View the clearance lineups used by your friends for Treasures Lightward",
+        "Desc": "You can view your friends' clearance lineups in Treasures Lightward",
         "Img": "TutorialPage_321501.png"
     },
     "321502": {
-        "Desc": "If you don't want your clearance data to be viewed by your friends, you can select not to display your lineups for Treasures Lightward",
+        "Desc": "If you do not wish for your clearance data to be viewed by your friends, you can select not to display your Treasures Lightward lineups in the Settings page",
         "Img": "TutorialPage_321502.png"
     }
 }

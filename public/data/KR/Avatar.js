@@ -8366,7 +8366,7 @@ var _avatarskill = {
             "MaxLevel": 15,
             "Type": "전투 스킬",
             "Tag": "방해",
-            "Desc": "자신 및 지정된 단일 적에게 [절명의 대치]를 활성화한다. 지속 시간: <b>#3[f]</b>턴. 필드 위에 [절명의 대치]가 공격할 수 있는 적이 존재하지 않을 경우 [절명의 대치]가 해제된다.<br>[절명의 대치] 상태에서 적은 도발 상태에 빠지고, 부트힐은 전투 스킬을 발동할 수 없으며, 일반 공격 [두개골을 부수는 발굽]이 [망치 연타]로 강화된다. [절명의 대치] 상태인 적/부트힐이 상대방에게 피격 시 받는 피해가 @<b>#1[p]</b>#/<b>#2[p]</b> 증가한다.<br>해당 전투 스킬은 에너지를 회복할 수 없다. 해당 전투 스킬 발동 후, 이번 턴이 종료되지 않는다",
+            "Desc": "지정된 단일 적과 자신이 [목숨 건 대치] 상태에 진입한다. 부트힐의 일반 공격이 강화되고 전투 스킬을 발동할 수 없다, 지속 시간: <b>#3[f]</b>턴, 부트힐의 턴이 시작될 때마다 지속 턴 수가 1 감소한다.<br>[목숨 건 대치] 상태의 적은 도발 상태에 진입한다. 해당 목표/부트힐이 상대의 공격을 받을 시 받는 피해가 @<b>#1[p]</b>#/<b>#2[p]</b> 증가한다.<br>해당 목표가 처치되거나 약점이 격파된 후, 부트힐은 [포켓 어드벤티지]를 1스택 획득하고, [목숨 건 대치]가 해제된다.<br>해당 전투 스킬은 에너지를 회복할 수 없다. 해당 전투 스킬 발동 후, 이번 턴은 종료되지 않는다",
             "Params": [
                 [
                     0.15,
@@ -8803,7 +8803,7 @@ var _avatarskill = {
             "MaxLevel": 15,
             "Type": "필살기",
             "Tag": "단일 공격",
-            "Desc": "<b>#5[p]</b>의 <u>기본 확률</u>로 지정된 단일 적에게 물리 약점을 부여한다. 지속 시간: <b>#4[f]</b>턴.<br>해당 목표에게 부트힐 공격력의 @<b>#1[p]</b>#만큼 물리 속성 피해를 가하고, 해당 목표의 <u>행동 게이지를 감소</u>시킨다. 행동 게이지 감소 수치는 부트힐 격파 특수효과의 <b>#2[p]</b>에 <b>#3[p]</b>를 더한 값이다<br><br>@<b>행동 게이지 감소</b>#<br>목표의 다음 행동 전 대기 간격을 연장한다",
+            "Desc": "지정된 단일 적에게 물리 약점을 부여한다, 지속 시간: <b>#3[f]</b>턴<br>해당 목표에게 부트힐 공격력의 @<b>#1[p]</b>#만큼 물리 속성 피해를 가하고, 행동 게이지를 @<b>#2[p]</b># <u>감소</u>시킨다<br><br>@<b>행동 게이지 감소</b>#<br>목표의 다음 행동 전 대기 간격을 연장한다",
             "Params": [
                 [
                     2.4,
@@ -9656,7 +9656,7 @@ var _avatarskill = {
             "Icon": "SkillIcon_8005_Normal"
         },
         "v4": {
-            "Name": "흔들리는 예의",
+            "Name": "스윙 댄스 에티켓",
             "MaxLevel": 9,
             "Type": "일반 공격",
             "Tag": "단일 공격",
@@ -10918,7 +10918,7 @@ var _avatarskill = {
             "Icon": "SkillIcon_8005_Normal"
         },
         "v4": {
-            "Name": "흔들리는 예의",
+            "Name": "스윙 댄스 에티켓",
             "MaxLevel": 9,
             "Type": "일반 공격",
             "Tag": "단일 공격",
@@ -12120,18 +12120,18 @@ var _avatarskilltree = {
                 "SpeedDelta": 5.0
             },
             "Tree1": {
-                "Name": "화려한 가락",
+                "Name": "콜로라투라 카덴차",
                 "Desc": "전투 시작 시 자신의 행동 게이지가 <b><color style='color:#f29e38'>25.0%</color></b> 증가한다",
                 "Icon": "SkillIcon_1309_SkillTree1"
             },
             "Tree2": {
                 "Name": "즉흥 꾸밈음",
-                "Desc": "[협주] 상태일 때, 모든 아군이 추가 공격을 발동하여 가하는 치명타 피해가 <b><color style='color:#f29e38'>10.0%</color></b> 증가한다",
+                "Desc": "[협주] 상태일 때, 모든 아군이 추가 공격을 발동하여 가하는 치명타 피해가 <b><color style='color:#f29e38'>25.0%</color></b> 증가한다",
                 "Icon": "SkillIcon_1309_SkillTree2"
             },
             "Tree3": {
-                "Name": "시퀀스 악구",
-                "Desc": "자신의 현재 HP 백분율이 <b><color style='color:#f29e38'>500.0%</color></b> 이하일 경우, 특성 발동 시 자신의 HP 최대치 <b><color style='color:#f29e38'>[]</color></b>만큼 HP를 추가로 회복한다",
+                "Name": "시퀀스 악절",
+                "Desc": "전투 스킬 발동 시 추가로 에너지를 <b><color style='color:#f29e38'>5.0</color></b>pt 회복한다",
                 "Icon": "SkillIcon_1309_SkillTree3"
             }
         }
@@ -12221,7 +12221,7 @@ var _avatarskilltree = {
             },
             "Tree3": {
                 "Name": "포인트 블랭크",
-                "Desc": "특성을 발동하여 [포켓 어드벤티지] 획득 시, 에너지를 <b><color style='color:#f29e38'>10.0</color></b>pt 회복한다. 해당 효과는 초과한 [포켓 어드벤티지]를 획득할 때도 발동된다",
+                "Desc": "",
                 "Icon": "SkillIcon_1315_SkillTree3"
             }
         }
@@ -12306,7 +12306,7 @@ var _avatarskilltree = {
             },
             "Tree2": {
                 "Name": "흐름에 몸을 맡기고",
-                "Desc": "전투 스킬로 가하는 첫 번째 강인성 감소 피해가 추가로 <b><color style='color:#f29e38'>100.0%</color></b> 증가한다",
+                "Desc": "전투 스킬 발동 시, 가하는 첫 번째 강인성 감소 피해가 추가로 <b><color style='color:#f29e38'>100.0%</color></b> 증가한다",
                 "Icon": "SkillIcon_8005_SkillTree2"
             },
             "Tree3": {
@@ -12396,7 +12396,7 @@ var _avatarskilltree = {
             },
             "Tree2": {
                 "Name": "흐름에 몸을 맡기고",
-                "Desc": "전투 스킬로 가하는 첫 번째 강인성 감소 피해가 추가로 <b><color style='color:#f29e38'>100.0%</color></b> 증가한다",
+                "Desc": "전투 스킬 발동 시, 가하는 첫 번째 강인성 감소 피해가 추가로 <b><color style='color:#f29e38'>100.0%</color></b> 증가한다",
                 "Icon": "SkillIcon_8005_SkillTree2"
             },
             "Tree3": {
@@ -12431,7 +12431,7 @@ var _avatarrank = {
         "v4": {
             "Rank": 1,
             "Name": "미소의 국가",
-            "Desc": "로빈이 [협주] 상태일 시 아군 목표는 일반 공격, 전투 스킬, 필살기를 발동할 때마다 [꾸밈음] 1스택을 획득한다. [꾸밈음]을 보유한 목표는 속도가 <b><color style='color:#f29e38'>12.0%</color></b> 증가한다, 최대 중첩수: <b><color style='color:#f29e38'>2.0</color></b>스택. 동시에 공격 후 로빈이 추가로 가하는 물리 속성 추가 피해 배율이 <b><color style='color:#f29e38'>[]</color></b> 증가한다",
+            "Desc": "로빈이 [협주] 상태일 시 아군 목표는 일반 공격, 전투 스킬, 필살기를 발동할 때마다 [꾸밈음] 1스택을 획득한다. [꾸밈음]을 보유한 목표는 속도가 <b><color style='color:#f29e38'>24.0%</color></b> 증가한다, 최대 중첩수: <b><color style='color:#f29e38'>[]</color></b>스택. 동시에 공격 후 로빈이 추가로 가하는 물리 속성 추가 피해 배율이 <b><color style='color:#f29e38'>[]</color></b> 증가한다",
             "Icon": "SkillIcon_1309_Rank1"
         }
     },
@@ -12457,7 +12457,7 @@ var _avatarrank = {
         "v4": {
             "Rank": 2,
             "Name": "두 사람의 애프터눈 티",
-            "Desc": "특성의 치명타 피해 증가 효과가 추가로 <b><color style='color:#f29e38'>20.0%</color></b> 증가하고, 에너지 회복 효과가 추가로 <b><color style='color:#f29e38'>1.0</color></b>pt 증가한다",
+            "Desc": "특성의 치명타 피해 증가 효과가 추가로 <b><color style='color:#f29e38'>16.0%</color></b> 증가하고, 에너지 회복 효과가 추가로 <b><color style='color:#f29e38'>1.0</color></b>pt 증가한다",
             "Icon": "SkillIcon_1309_Rank2"
         }
     },
@@ -12482,7 +12482,7 @@ var _avatarrank = {
         },
         "v4": {
             "Rank": 3,
-            "Name": "거꾸로 걸린 현",
+            "Name": "뒤집힌 현의 궁전",
             "Desc": "전투 스킬 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 필살기 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>",
             "Icon": "SkillIcon_1309_BP"
         }
@@ -12613,7 +12613,7 @@ var _avatarrank = {
         "v4": {
             "Rank": 2,
             "Name": "마일스톤 딜러",
-            "Desc": "특성을 발동하여 [포켓 어드벤티지] 획득 시, 전투 스킬 포인트를 <b><color style='color:#f29e38'>1.0</color></b>개 회복하고 격파 특수효과가 <b><color style='color:#f29e38'>30.0%</color></b> 증가한다, 지속 시간: <b><color style='color:#f29e38'>2.0</color></b>턴. 해당 효과는 초과한 [포켓 어드벤티지]를 획득할 때도 발동된다",
+            "Desc": "",
             "Icon": "SkillIcon_1315_Rank2"
         }
     },
@@ -12872,7 +12872,7 @@ var _avatarrank = {
         },
         "v4": {
             "Rank": 6,
-            "Name": "내일은 스포트라이트 속에서 휴식을",
+            "Name": "내일은 스포트라이트 아래서 휴식을",
             "Desc": "전투 스킬의 추가 피해 횟수가 <b><color style='color:#f29e38'>2.0</color></b>회 증가한다",
             "Icon": "SkillIcon_8005_Rank6"
         }
@@ -13028,7 +13028,7 @@ var _avatarrank = {
         },
         "v4": {
             "Rank": 6,
-            "Name": "내일은 스포트라이트 속에서 휴식을",
+            "Name": "내일은 스포트라이트 아래서 휴식을",
             "Desc": "전투 스킬의 추가 피해 횟수가 <b><color style='color:#f29e38'>2.0</color></b>회 증가한다",
             "Icon": "SkillIcon_8005_Rank6"
         }
@@ -13641,7 +13641,7 @@ var _weaponskill = {
         "v4": {
             "Name": "위로",
             "Desc": [
-                "아군 캐릭터가 공격할 때마다 장착한 캐릭터가 [노래]를 1스택 획득한다. [노래] 스택마다 장착한 캐릭터의 에너지 회복효율이  <color style='color:#f29e38;'>3.0%</color> / <color style='color:#f29e38;'>3.5%</color> / <color style='color:#f29e38;'>4.0%</color> / <color style='color:#f29e38;'>4.5%</color> / <color style='color:#f29e38;'>5.0%</color>  증가한다, 최대 중첩수: <b>5.0</b>스택. 장착한 캐릭터가 필살기를 발동하면 [노래]가 해제되고 [화려한 색채]를 획득한다. [화려한 색채]는 장착한 캐릭터의 공격력을  <color style='color:#f29e38;'>48.0%</color> / <color style='color:#f29e38;'>60.0%</color> / <color style='color:#f29e38;'>72.0%</color> / <color style='color:#f29e38;'>84.0%</color> / <color style='color:#f29e38;'>96.0%</color>  증가시키고, 모든 아군이 가하는 피해를  <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>28.0%</color> / <color style='color:#f29e38;'>32.0%</color> / <color style='color:#f29e38;'>36.0%</color> / <color style='color:#f29e38;'>40.0%</color>  증가시킨다, 지속 시간: <b>1.0</b>턴"
+                "아군 캐릭터가 공격할 때마다 장착한 캐릭터가 [합창]을 1스택 획득한다. [합창] 스택마다 장착한 캐릭터의 에너지 회복효율이  <color style='color:#f29e38;'>3.0%</color> / <color style='color:#f29e38;'>3.5%</color> / <color style='color:#f29e38;'>4.0%</color> / <color style='color:#f29e38;'>4.5%</color> / <color style='color:#f29e38;'>5.0%</color>  증가한다, 최대 중첩수: <b>5.0</b>스택. 장착한 캐릭터가 필살기를 발동하면 [합창]이 해제되고 [카덴차]를 획득한다. [카덴차]는 장착한 캐릭터의 공격력을  <color style='color:#f29e38;'>48.0%</color> / <color style='color:#f29e38;'>60.0%</color> / <color style='color:#f29e38;'>72.0%</color> / <color style='color:#f29e38;'>84.0%</color> / <color style='color:#f29e38;'>96.0%</color>  증가시키고, 모든 아군이 가하는 피해를  <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>28.0%</color> / <color style='color:#f29e38;'>32.0%</color> / <color style='color:#f29e38;'>36.0%</color> / <color style='color:#f29e38;'>40.0%</color>  증가시킨다, 지속 시간: <b>1.0</b>턴"
             ]
         }
     },

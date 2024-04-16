@@ -11070,8 +11070,8 @@ var _monsterskill = {
     },
     "302501013": {
         "Key": "SkillP01",
-        "Name": "",
-        "Desc": "",
+        "Name": "Work of Creation",
+        "Desc": "While \"Embryo of Philosophy\" Sunday is in the Im Anfang war die Kraft state, it will immediately take action after every action taken by targets and becomes immune to action delay effects caused by targets. When it becomes Weakness Broken, its action is additionally delayed. Moreover, after one stack of its Toughness is Broken, it applies <u>If We Walk in the Light</u> to targets.",
         "P": "3",
         "SP": 0,
         "EE": [
@@ -11637,7 +11637,7 @@ var _monsterskill = {
     },
     "300304004": {
         "Key": "Skill04",
-        "Name": "성스러운 밤",
+        "Name": "거룩한 밤",
         "Desc": "차지 상태에 진입한다. 다음번 행동에 [안면의 은총]을 발동한다",
         "P": "1",
         "SP": 10.0
@@ -11660,8 +11660,8 @@ var _monsterskill = {
     },
     "300305001": {
         "Key": "Skill01",
-        "Name": "당신을 위해 흘리는 보배로운 피",
-        "Desc": "높은 확률로 지정된 단일 아군을 [황폐한 연회에 취해] 또는 [연회의 죄] 상태에 빠트린다",
+        "Name": "그대를 위해 보혈을 흘리리",
+        "Desc": "높은 확률로 지정된 단일 아군을 [<u>만취한 연회</u>] 또는 [<u>연회의 죄</u>] 상태에 빠트린다",
         "P": "1",
         "SP": 5.0,
         "Elem": "Wind",
@@ -11679,8 +11679,8 @@ var _monsterskill = {
     },
     "300305002": {
         "Key": "Skill02",
-        "Name": "당신을 위한 자리",
-        "Desc": "높은 확률로 모든 아군을 [황폐한 연회에 취해] 또는 [연회의 죄] 상태에 빠트린다",
+        "Name": "그대를 위해 상을 차리니",
+        "Desc": "높은 확률로 모든 아군을 [<u>만취한 연회</u>] 또는 [<u>연회의 죄</u>] 상태에 빠트린다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Wind",
@@ -11696,8 +11696,8 @@ var _monsterskill = {
     },
     "300305004": {
         "Key": "Skill04",
-        "Name": "당신의 잔에 넘치는 축복을",
-        "Desc": "차지 상태에 진입하고 높은 확률로 모든 아군을 [황폐한 연회에 취해]와 [연회의 죄] 상태에 빠트린다. 다음번 행동에 [당신을 위해 씻어내는 죄]를 발동한다",
+        "Name": "그대의 잔을 넘치게 하니",
+        "Desc": "차지 상태에 진입하고 높은 확률로 모든 아군을 [<u>만취한 연회</u>]와 [<u>연회의 죄</u>] 상태에 빠트린다. 다음번 행동에 [그대의 모든 죄를 씻으리]를 발동한다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Wind",
@@ -11713,7 +11713,7 @@ var _monsterskill = {
     },
     "300305005": {
         "Key": "Skill05",
-        "Name": "당신을 위해 씻어내는 죄",
+        "Name": "그대의 모든 죄를 씻으리",
         "Desc": "모든 아군이 현재 받는 모든 지속 피해를 즉시 기폭시키고, 모든 아군의 지속 피해 효과를 해제한다",
         "P": "1",
         "SP": 15.0,
@@ -11746,13 +11746,6 @@ var _monsterskill = {
         "S": [
             3.0
         ]
-    },
-    "300202002": {
-        "Key": "PassiveSkill02",
-        "Name": "나쁜꿈 추첨풀",
-        "Desc": "",
-        "P": "1",
-        "SP": 0
     },
     "300202003": {
         "Key": "Skill01",
@@ -12429,7 +12422,7 @@ var _monsterskill = {
     },
     "300304104": {
         "Key": "Skill04",
-        "Name": "성스러운 밤",
+        "Name": "거룩한 밤",
         "Desc": "차지 상태에 진입한다. 다음번 행동에 [안면의 은총]을 발동한다",
         "P": "1",
         "SP": 10.0
@@ -12452,8 +12445,8 @@ var _monsterskill = {
     },
     "300305101": {
         "Key": "Skill01",
-        "Name": "당신을 위해 흘리는 보배로운 피",
-        "Desc": "높은 확률로 지정된 단일 아군을 [황폐한 연회에 취해] 또는 [연회의 죄] 상태에 빠트린다",
+        "Name": "그대를 위해 보혈을 흘리리",
+        "Desc": "높은 확률로 지정된 단일 아군을 [<u>만취한 연회</u>] 또는 [<u>연회의 죄</u>] 상태에 빠트린다",
         "P": "1",
         "SP": 5.0,
         "Elem": "Wind",
@@ -12471,8 +12464,8 @@ var _monsterskill = {
     },
     "300305102": {
         "Key": "Skill02",
-        "Name": "당신을 위한 자리",
-        "Desc": "높은 확률로 모든 아군을 [황폐한 연회에 취해] 또는 [연회의 죄] 상태에 빠트린다",
+        "Name": "그대를 위해 상을 차리니",
+        "Desc": "높은 확률로 모든 아군을 [<u>만취한 연회</u>] 또는 [<u>연회의 죄</u>] 상태에 빠트린다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Wind",
@@ -12488,8 +12481,8 @@ var _monsterskill = {
     },
     "300305104": {
         "Key": "Skill04",
-        "Name": "당신의 잔에 넘치는 축복을",
-        "Desc": "차지 상태에 진입하고 높은 확률로 모든 아군을 [황폐한 연회에 취해]와 [연회의 죄] 상태에 빠트린다. 다음번 행동에 [당신을 위해 씻어내는 죄]를 발동한다",
+        "Name": "그대의 잔을 넘치게 하니",
+        "Desc": "차지 상태에 진입하고 높은 확률로 모든 아군을 [<u>만취한 연회</u>]와 [<u>연회의 죄</u>] 상태에 빠트린다. 다음번 행동에 [그대의 모든 죄를 씻으리]를 발동한다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Wind",
@@ -12505,7 +12498,7 @@ var _monsterskill = {
     },
     "300305105": {
         "Key": "Skill05",
-        "Name": "당신을 위해 씻어내는 죄",
+        "Name": "그대의 모든 죄를 씻으리",
         "Desc": "모든 아군이 현재 받는 모든 지속 피해를 즉시 기폭시키고, 모든 아군의 지속 피해 효과를 해제한다",
         "P": "1",
         "SP": 15.0,
@@ -12525,7 +12518,7 @@ var _monsterskill = {
     "302501105": {
         "Key": "Skill05",
         "Name": "스킬5",
-        "Desc": "Makes all Echoes of Faded Dreams that can take action deal Imaginary DMG to a single target. After using an ability, restores Toughness for Echoes of Faded Dreams.",
+        "Desc": "Makes all Echoes of Faded Dreams that can take action deal Imaginary DMG to a single target. If there are no Echoes of Faded Dreams that can take action, then this ability would fail to launch. After using this ability, restores Toughness for Echoes of Faded Dreams.",
         "P": "1",
         "SP": 0,
         "Threat": true,
@@ -12536,7 +12529,7 @@ var _monsterskill = {
     "302501107": {
         "Key": "SkillP02",
         "Name": "특성1",
-        "Desc": "The DMG dealt to the Echoes of Faded Dreams is taken by the Harmonious Choirinstead. When this unit and Echoes of Faded Dreams get Weakness Broken, additionally delays action. For every stack of this unit's Toughness that is broken, applies the Walk in Light state to friendly units.",
+        "Desc": "The DMG dealt to the Echoes of Faded Dreams is completely redistributed to \"Harmonious Choir\" The Great Sunday instead. When this unit and Echoes of Faded Dreams become Weakness Broken, additionally delays action. For every stack of this unit's Toughness that is broken, apply the <u>If We Walk in the Light</u> state to targets.",
         "P": "1",
         "SP": 0,
         "EE": [
@@ -13015,7 +13008,7 @@ var _monsterskill = {
     "302501208": {
         "Key": "Skill06",
         "Name": "스킬6",
-        "Desc": "Deals Imaginary DMG to all targets, and makes all summons that can take action deal Imaginary DMG to all targets. After using an ability, restores Toughness for summons.",
+        "Desc": "모든 아군에게 허수 속성 피해를 가하고, 행동 가능한 모든 「옛 꿈의 메아리」가 모든 아군에게 허수 속성 피해를 가하도록 한다. 스킬 발동 후, 「옛 꿈의 메아리」의 강인성을 회복한다",
         "P": "2",
         "SP": 15.0,
         "Elem": "Imaginary",
@@ -13045,7 +13038,7 @@ var _monsterskill = {
     "302501211": {
         "Key": "Skill09",
         "Name": "스킬9",
-        "Desc": "Enters the Charge state. After 7 turns, uses \"Ability 10\".",
+        "Desc": "차지 상태에 진입한다. 7턴 후에 [태초에 행동이 있었노라]를 발동한다",
         "P": "3",
         "SP": 0
     },
@@ -13232,7 +13225,7 @@ var _monsterskill = {
     "300401005": {
         "Key": "Skill05",
         "Name": "오직 음률을 위해 바치는 춤",
-        "Desc": "High chance of inflicting <u>Carousal of Wantonness</u> or <u>Carousal of Revelry</u> to all targets with a high chance of inflicting the Alien Dream state on all targets, dealing massive Physical DMG.",
+        "Desc": "High chance of inflicting <u>Carousal of Wantonness</u> or <u>Carousal of Revelry</u> to all targets with a high chance of inflicting the <u>Alien Dream</u> state on all targets, dealing massive Physical DMG.",
         "P": "2",
         "SP": 0,
         "Threat": true,
@@ -13244,8 +13237,8 @@ var _monsterskill = {
     },
     "200402401": {
         "Key": "Skill01",
-        "Name": "Rapturous Wind",
-        "Desc": "Deals Ice DMG to a single target. Yanqing and all Flying Swords gain 1 stack of Chilling Light and slightly increase DMG dealt.",
+        "Name": "쾌재풍",
+        "Desc": "지정된 단일 아군에게 얼음 속성 피해를 주고 연경과 모든 비검이 [서늘한 빛]을 1스택 획득하며, 가하는 피해가 소폭 증가한다",
         "P": "1 2",
         "SP": 10.0,
         "Elem": "Ice",
@@ -13256,8 +13249,8 @@ var _monsterskill = {
     },
     "200402402": {
         "Key": "Skill02",
-        "Name": "Swallow Return",
-        "Desc": "Summons 4 Flying Swords and gains the Sword Formation effect to increase this unit's SPD, and applies Formation Core to the Flying Swords. During this unit's third phase, additionally grant Ordeal to a certain number of Flying Swords.",
+        "Name": "돌아온 제비",
+        "Desc": "[비검]을 4개 소환한다. [검진] 효과를 획득해 자신의 속도를 올리고, [비검]으로 [진안]을 획득한다. 3단계 시 일정 수량의 [비검]이 추가로 [연마]를 획득한다",
         "P": "2",
         "SP": 10.0,
         "S": [
@@ -13267,8 +13260,8 @@ var _monsterskill = {
     },
     "200402403": {
         "Key": "Skill03",
-        "Name": "Ironthorn",
-        "Desc": "Deals Ice DMG to a single target, with a high chance to Freeze the target.",
+        "Name": "삼척수",
+        "Desc": "지정된 단일 아군에게 얼음 속성 피해를 주며 피격된 목표는 높은 확률로 빙결 상태에 빠진다",
         "P": "1 2",
         "SP": 15.0,
         "Elem": "Ice",
@@ -13281,8 +13274,8 @@ var _monsterskill = {
     },
     "200402404": {
         "Key": "Skill04",
-        "Name": "Ballad of Formation Breaker",
-        "Desc": "Deals Ice DMG to a single target and units adjacent to the target.",
+        "Name": "파진가(破陣歌)",
+        "Desc": "지정된 단일 아군 및 인접한 목표에게 얼음 속성 피해를 가한다",
         "P": "1 2",
         "SP": 10.0,
         "Elem": "Ice",
@@ -13293,15 +13286,15 @@ var _monsterskill = {
     },
     "200402405": {
         "Key": "Skill05",
-        "Name": "Qi Advance",
-        "Desc": "Enters the Charge state. Cast Cascading Laceration on all targets in the next action.",
+        "Name": "검기 임박",
+        "Desc": "차지 상태에 진입한다. 다음번 행동은 모든 아군에게 [은하 폭포]를 발동한다",
         "P": "1 2",
         "SP": 10.0
     },
     "200402406": {
         "Key": "Skill06",
-        "Name": "Cascading Laceration",
-        "Desc": "Deals massive Ice DMG to all targets.",
+        "Name": "은하 폭포",
+        "Desc": "모든 아군에게 대량의 얼음 속성 피해를 가한다",
         "P": "1 2",
         "SP": 10.0,
         "Elem": "Ice",
@@ -13312,8 +13305,8 @@ var _monsterskill = {
     },
     "100402701": {
         "Key": "Skill01",
-        "Name": "Fist of Conviction",
-        "Desc": "Deals minor Ice DMG to a single target.",
+        "Name": "의지의 주먹",
+        "Desc": "지정된 단일 아군에게 소량의 얼음 속성 피해를 준다",
         "P": "1 2",
         "SP": 10.0,
         "Elem": "Ice",
@@ -13323,8 +13316,8 @@ var _monsterskill = {
     },
     "100402702": {
         "Key": "Skill02",
-        "Name": "Smite of Frost",
-        "Desc": "Deals Ice DMG to a single target.",
+        "Name": "서리 징벌",
+        "Desc": "지정된 단일 아군에게 얼음 속성 피해를 가한다",
         "P": "1 2",
         "SP": 15.0,
         "Elem": "Ice",
@@ -13334,8 +13327,8 @@ var _monsterskill = {
     },
     "100402703": {
         "Key": "Skill03",
-        "Name": "Garrison Aura Field",
-        "Desc": "Unleashes Shield for All and absorbs DMG taken by all friendly units, as well as preventing all friendly units from receiving damage to their Toughness.",
+        "Name": "방위 기세",
+        "Desc": "[전체 실드]를 발동해 모든 적이 받는 피해를 흡수하고, 모든 적의 강인성은 피해를 받지 않는다",
         "P": "2",
         "SP": 0,
         "S": [
@@ -13347,8 +13340,8 @@ var _monsterskill = {
     },
     "100402704": {
         "Key": "Skill04",
-        "Name": "Frigid Waterfall",
-        "Desc": "Deals Ice DMG to all targets and slightly increases the DMG dealt. This DMG boosting effect is stackable.",
+        "Name": "극한 폭류",
+        "Desc": "모든 아군에게 얼음 속성 피해를 주고 자신이 가하는 피해가 소폭 증가한다. 피해 증가 효과는 중첩이 가능하다",
         "P": "1 2",
         "SP": 15.0,
         "Elem": "Ice",
@@ -13361,8 +13354,8 @@ var _monsterskill = {
     },
     "100402705": {
         "Key": "Skill05",
-        "Name": "Besiege",
-        "Desc": "Gepard Locks On a single target, causing all friendly units to immediately launch attacks on the target.",
+        "Name": "포위",
+        "Desc": "게파드는 지정된 단일 아군을 고정해 모든 적이 해당 목표를 집중 공격하게 한다",
         "P": "1 2",
         "SP": 0,
         "S": [
@@ -13372,23 +13365,91 @@ var _monsterskill = {
     },
     "100402708": {
         "Key": "Skill08",
-        "Name": "Tit for Tat",
-        "Desc": "Goes into the Counter state for 1 turn. If attacked by a target while in this state, immediately use \"Smite of Frost\" on the attacker. This effect can only be triggered 1 time.",
+        "Name": "이에는 이",
+        "Desc": "반격 상태에 진입한다. 지속 시간: 1턴. 해당 상태에서는 아군에게 공격을 받은 후, 즉시 해당 목표에게 [서리 징벌]을 발동한다. 해당 효과는 최대 1회 발동한다",
         "P": "1 2",
         "SP": 0,
         "Elem": "Ice"
     },
     "100402709": {
         "Key": "SkillP01",
-        "Name": "Support",
-        "Desc": "When the phase starts, immediately summon Silvermane Soldiers or Silvermane Cannoneers.",
+        "Name": "지원",
+        "Desc": "단계 시작 시 즉시 [실버메인 근위병]과 [실버메인 포격병]을 소환한다",
         "P": "1",
         "SP": 0
     },
     "100402710": {
         "Key": "SkillP01",
-        "Name": "Support",
-        "Desc": "When the phase starts, immediately summons Silvermane Cannoneers.",
+        "Name": "지원",
+        "Desc": "단계 시작 시 즉시 [실버메인 포격병]을 소환한다",
+        "P": "2",
+        "SP": 0
+    },
+    "300202002": {
+        "Key": "PassiveSkill02",
+        "Name": "나쁜꿈 추첨풀",
+        "Desc": "When receiving a killing blow from the designated attack type, triggers different effects based on the attack type. When simultaneously receiving attacks of multiple types, the effects will be triggered in the following order of priority: Lost the 50/50!, Hit the Guarantee!, and Here's the Gold!",
+        "P": "1",
+        "SP": 0
+    },
+    "101401301": {
+        "Key": "Skill01",
+        "Name": "",
+        "Desc": "",
+        "P": "1 2",
+        "SP": 15.0,
+        "Elem": "Phys",
+        "S": [
+            3.0
+        ]
+    },
+    "101401302": {
+        "Key": "Skill02",
+        "Name": "",
+        "Desc": "",
+        "P": "1 2",
+        "SP": 15.0,
+        "Elem": "Phys",
+        "S": [
+            3.0,
+            0.5
+        ]
+    },
+    "101401304": {
+        "Key": "Skill04",
+        "Name": "",
+        "Desc": "",
+        "P": "2",
+        "SP": 2.0,
+        "Elem": "Phys",
+        "Threat": true,
+        "S": [
+            0.15,
+            0.2,
+            3.0
+        ]
+    },
+    "101401312": {
+        "Key": "Skill09",
+        "Name": "",
+        "Desc": "",
+        "P": "1 2",
+        "SP": 0,
+        "S": [
+            0.15
+        ]
+    },
+    "101401313": {
+        "Key": "Skill10",
+        "Name": "",
+        "Desc": "",
+        "P": "1",
+        "SP": 0
+    },
+    "101401314": {
+        "Key": "Skill11",
+        "Name": "",
+        "Desc": "",
         "P": "2",
         "SP": 0
     },
@@ -13501,15 +13562,15 @@ var _ee = {
         "D": "행동할 수 없다. 턴마다 소량의 HP와 에너지를 회복한다. 피격 시 받는 피해가 대폭 증가하고 [이몽] 상태가 해제된다"
     },
     "23003052": {
-        "N": "Carousal of Revelry",
-        "D": "Takes Lightning DMG at the beginning of each turn for a certain number of turns."
+        "N": "연회의 죄",
+        "D": "일정 턴 동안 턴이 시작될 때마다 번개 속성 피해를 받는다"
     },
     "23003051": {
-        "N": "Carousal of Wantonness",
-        "D": "Takes Wind DMG at the start of each turn for a certain number of turns."
+        "N": "만취한 연회",
+        "D": "일정 턴 동안 턴이 시작될 때마다 바람 속성 피해를 받는다"
     },
     "23025014": {
-        "N": "",
-        "D": ""
+        "N": "If We Walk in the Light",
+        "D": "A Shield that absorbs DMG taken by all allies. Before the Shield is depleted or its effect expires, enemy targets' attacks won't reduce the Shielded allies' HP."
     }
 }

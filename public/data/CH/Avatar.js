@@ -12126,7 +12126,7 @@ var _avatarskilltree = {
             },
             "Tree2": {
                 "Name": "即兴装饰",
-                "Desc": "处于【协奏】状态时，我方全体发动追加攻击造成的暴击伤害提高 <b><color style='color:#f29e38'>10.0%</color></b> 。",
+                "Desc": "处于【协奏】状态时，我方全体发动追加攻击造成的暴击伤害提高 <b><color style='color:#f29e38'>25.0%</color></b> 。",
                 "Icon": "SkillIcon_1309_SkillTree2"
             },
             "Tree3": {
@@ -12221,7 +12221,7 @@ var _avatarskilltree = {
             },
             "Tree3": {
                 "Name": "抵近射击",
-                "Desc": "触发天赋获得【优势口袋】时，恢复 <b><color style='color:#f29e38'>10.0</color></b> 点能量。该效果在获得溢出的【优势口袋】时也会触发。",
+                "Desc": "处于【绝命对峙】并获得【优势口袋】时，恢复 <b><color style='color:#f29e38'>10.0</color></b> 点能量。该效果在获得溢出的【优势口袋】时也会触发。",
                 "Icon": "SkillIcon_1315_SkillTree3"
             }
         }
@@ -12431,7 +12431,7 @@ var _avatarrank = {
         "v4": {
             "Rank": 1,
             "Name": "微笑的国度",
-            "Desc": "处于【协奏】状态时，我方目标施放攻击时全属性抗性穿透提高 <b><color style='color:#f29e38'>12.0%</color></b> ，该效果最多叠加 <b><color style='color:#f29e38'>2.0</color></b> 层。",
+            "Desc": "处于【协奏】状态时，我方全体全属性抗性穿透提高 <b><color style='color:#f29e38'>24.0%</color></b> 。",
             "Icon": "SkillIcon_1309_Rank1"
         }
     },
@@ -12457,7 +12457,7 @@ var _avatarrank = {
         "v4": {
             "Rank": 2,
             "Name": "两者的午茶",
-            "Desc": "天赋的暴击伤害提高效果额外提高 <b><color style='color:#f29e38'>20.0%</color></b> ，能量恢复效果额外提高 <b><color style='color:#f29e38'>1.0</color></b> 点。",
+            "Desc": "处于【协奏】状态时，我方全体速度提高 <b><color style='color:#f29e38'>16.0%</color></b> 。天赋的能量恢复效果额外提高 <b><color style='color:#f29e38'>1.0</color></b> 点。",
             "Icon": "SkillIcon_1309_Rank2"
         }
     },
@@ -12613,7 +12613,7 @@ var _avatarrank = {
         "v4": {
             "Rank": 2,
             "Name": "里程碑贩子",
-            "Desc": "触发天赋获得【优势口袋】时，恢复 <b><color style='color:#f29e38'>1.0</color></b> 个战技点，并且击破特攻提高 <b><color style='color:#f29e38'>30.0%</color></b> ，持续 <b><color style='color:#f29e38'>2.0</color></b> 回合。该效果每回合最多触发 <b><color style='color:#f29e38'>1.0</color></b> 次，在获得溢出的【优势口袋】时也会触发。",
+            "Desc": "处于【绝命对峙】并获得【优势口袋】时，恢复 <b><color style='color:#f29e38'>1.0</color></b> 个战技点，并且击破特攻提高 <b><color style='color:#f29e38'>30.0%</color></b> ，持续 <b><color style='color:#f29e38'>2.0</color></b> 回合。该效果单个回合内不可重复触发，在获得溢出的【优势口袋】时也会触发。",
             "Icon": "SkillIcon_1315_Rank2"
         }
     },
@@ -12821,7 +12821,7 @@ var _avatarrank = {
         "v4": {
             "Rank": 4,
             "Name": "袒护白鸽的冠冕",
-            "Desc": "使除自身以外的队友击破特攻提高，提高数值等同于开拓者 <b><color style='color:#f29e38'>15.0%</color></b> 的击破特攻。",
+            "Desc": "开拓者在场时，使除自身以外的队友击破特攻提高，提高数值等同于开拓者 <b><color style='color:#f29e38'>15.0%</color></b> 的击破特攻。",
             "Icon": "SkillIcon_8005_Rank4"
         }
     },
@@ -12977,7 +12977,7 @@ var _avatarrank = {
         "v4": {
             "Rank": 4,
             "Name": "袒护白鸽的冠冕",
-            "Desc": "使除自身以外的队友击破特攻提高，提高数值等同于开拓者 <b><color style='color:#f29e38'>15.0%</color></b> 的击破特攻。",
+            "Desc": "开拓者在场时，使除自身以外的队友击破特攻提高，提高数值等同于开拓者 <b><color style='color:#f29e38'>15.0%</color></b> 的击破特攻。",
             "Icon": "SkillIcon_8005_Rank4"
         }
     },

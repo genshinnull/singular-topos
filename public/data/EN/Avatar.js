@@ -7681,7 +7681,7 @@ var _avatarskill = {
             "MaxLevel": 1,
             "Type": "Technique",
             "Tag": "Support",
-            "Desc": "After using Technique, create a dimension around Robin that lasts for <b>#1[f]</b> seconds. Enemies within this dimension will not attack Robin and will follow Robin while the dimension is active. After entering battle while the dimension is active, Robin regenerates <b>#2[f]</b> Energy at the start of each wave. Only 1 dimension created by allies can exist at the same time.",
+            "Desc": "After using Technique, creates a dimension around the character that lasts for <b>#1[f]</b> seconds. Enemies within this dimension will not attack Robin and will follow Robin while the dimension is active. After entering battle while the dimension is active, Robin regenerates <b>#2[f]</b> Energy at the start of each wave. Only 1 dimension created by allies can exist at the same time.",
             "Params": [
                 [
                     15.0,
@@ -12126,7 +12126,7 @@ var _avatarskilltree = {
             },
             "Tree2": {
                 "Name": "Impromptu Flourish",
-                "Desc": "While in the Concerto state, all allies' CRIT DMG dealt when launching follow-up attacks increases by <b><color style='color:#f29e38'>10.0%</color></b>.",
+                "Desc": "While in the Concerto state, all allies' CRIT DMG dealt when launching follow-up attacks increases by <b><color style='color:#f29e38'>25.0%</color></b>.",
                 "Icon": "SkillIcon_1309_SkillTree2"
             },
             "Tree3": {
@@ -12221,7 +12221,7 @@ var _avatarskilltree = {
             },
             "Tree3": {
                 "Name": "Point Blank",
-                "Desc": "When Pocket Trickshot is obtained via the Talent, regenerates <b><color style='color:#f29e38'>10.0</color></b> Energy. This effect will also be triggered when obtaining Pocket Trickshot stacks that exceed the max.",
+                "Desc": "",
                 "Icon": "SkillIcon_1315_SkillTree3"
             }
         }
@@ -12431,7 +12431,7 @@ var _avatarrank = {
         "v4": {
             "Rank": 1,
             "Name": "Land of Smiles",
-            "Desc": "<b><color style='color:#f29e38'>Translated by HomDGCat</color></b><br>While Robin is in the Concerto state, when an ally performs an attack, their All-Type RES PEN increases by <b><color style='color:#f29e38'>12.0%</color></b>, max <b><color style='color:#f29e38'>2.0</color></b> stacks.",
+            "Desc": "While in the Concerto state, increases all allies' All-Type RES PEN by <b><color style='color:#f29e38'>24.0%</color></b> when they attack. This effect can stack up to <b><color style='color:#f29e38'>[]</color></b> stacks.",
             "Icon": "SkillIcon_1309_Rank1"
         }
     },
@@ -12457,7 +12457,7 @@ var _avatarrank = {
         "v4": {
             "Rank": 2,
             "Name": "Afternoon Tea For Two",
-            "Desc": "Additionally increase the Talent's CRIT DMG Boost effect by <b><color style='color:#f29e38'>20.0%</color></b> and Energy Regeneration effect by <b><color style='color:#f29e38'>1.0</color></b> Energy.",
+            "Desc": "Additionally increase the Talent's CRIT DMG Boost effect by <b><color style='color:#f29e38'>16.0%</color></b> and Energy Regeneration effect by <b><color style='color:#f29e38'>1.0</color></b> Energy.",
             "Icon": "SkillIcon_1309_Rank2"
         }
     },
@@ -12561,7 +12561,7 @@ var _avatarrank = {
         "v4": {
             "Rank": 6,
             "Name": "Moonless Midnight",
-            "Desc": "<b><color style='color:#f29e38'>Translated by HomDGCat</color></b><br>While Robin is in the Concerto state, the CRIT DMG of Robin's Additional DMG increases by <b><color style='color:#f29e38'>450.0%</color></b>. This can be triggered at most <b><color style='color:#f29e38'>8.0</color></b> times. The trigger count resets after the Ultimate is used.",
+            "Desc": "While in the Concerto state, the CRIT DMG of the Additional Physical DMG caused by the Ultimate increases by <b><color style='color:#f29e38'>450.0%</color></b>. The Moonless Midnight effect can be triggered up to <b><color style='color:#f29e38'>8.0</color></b> time(s). The trigger count is reset when this unit uses their Ultimate.",
             "Icon": "SkillIcon_1309_Rank6"
         }
     },
@@ -12613,7 +12613,7 @@ var _avatarrank = {
         "v4": {
             "Rank": 2,
             "Name": "Milestonemonger",
-            "Desc": "When Pocket Trickshot is obtained via the Talent, regenerates <b><color style='color:#f29e38'>1.0</color></b> Skill Point(s) and increases Break Effect by <b><color style='color:#f29e38'>30.0%</color></b>, lasting for <b><color style='color:#f29e38'>2.0</color></b> turn(s). This effect will be triggered up to <b><color style='color:#f29e38'>1.0</color></b> time(s), and will also be triggered when obtaining Pocket Trickshot stacks that exceed the max.",
+            "Desc": "",
             "Icon": "SkillIcon_1315_Rank2"
         }
     },

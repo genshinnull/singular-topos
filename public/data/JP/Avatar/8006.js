@@ -755,7 +755,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "必殺技",
             "Tag": "サポート",
-            "Desc": "味方全体に「フォロー」を付与する、 <b>#1[f]</b> ターン継続。開拓者のターンが回ってくるたびに「フォロー」の継続時間-1ターン。「フォロー」を持つ味方が<u>弱点撃破状態</u>の敵に攻撃を行った後、攻撃者の撃破特効@ <b>#2[p]</b> #とその回の攻撃の削靭ダメージに応じて、さらに<u>弱点撃破ダメージ</u>を1回与える。<br><br>@<b>弱点撃破状態</b>#<br>敵の靭性が0まで削られた時に入る特殊状態。この状態になった敵は行動順が遅延される。<br><br>@<b>Super Break DMG</b>#<br>Super Break DMG increases with higher Break Effect, higher Toughness-Reducing DMG from this attack, and higher character levels.<br>Super Break DMG cannot CRIT Hit and is not affected by DMG Boost effects.",
+            "Desc": "味方全体に「バックダンス」を付与する、 <b>#1[f]</b> ターン継続。開拓者のターンが回ってくるたびに「バックダンス」の継続時間-1ターン。「バックダンス」を持つ味方の撃破特効+@ <b>#3[p]</b> #。また、<u>弱点撃破状態</u>の敵に攻撃を行った後、その回の攻撃の削靭ダメージを1回の<u>超撃破ダメージ</u>に転換する。<br><br>@<b>弱点撃破状態</b>#<br>敵の靭性が0まで削られた時に入る特殊状態。この状態になった敵は行動順が遅延される。<br><br>@<b>超撃破ダメージ</b>#<br>撃破特効、その回の攻撃の削靭ダメージ、キャラクターレベルが高いほど、与える超撃破ダメージがアップする。\\n超撃破ダメージは会心が発生せず、ダメージアップ系効果の影響を受けない。",
             "Params": [
                 [
                     3.0,
@@ -1037,7 +1037,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "天賦",
             "Tag": "妨害",
-            "Desc": "敵が弱点撃破されるたびに、開拓者はEPを@ <b>#1[f]</b> #回復する。",
+            "Desc": "敵が弱点撃破された時、開拓者はEPを@ <b>#1[f]</b> #回復する。",
             "Params": [
                 [
                     5.0
@@ -1340,13 +1340,13 @@ var _avatarskilltree_ = {
                 "StatusResistanceBase": 0.1
             },
             "Tree1": {
-                "Name": "ダンス フォー ミー",
-                "Desc": "フィールド上の敵が5体以上の時、「フォロー」効果が触発する弱点撃破ダメージ+ <b><color style='color:#f29e38'>20.0%</color></b> 。敵の数が1減るごとに、「フォロー」効果が触発する弱点撃破ダメージがさらに+ <b><color style='color:#f29e38'>30.0%</color></b> 。",
+                "Name": "ダンス・フォー・ミー",
+                "Desc": "フィールド上の敵の数が5以上/4/3/2/1の場合、「バックダンス」が触発する超撃破ダメージ+ <b><color style='color:#f29e38'>20.0%</color></b> / <b><color style='color:#f29e38'>30.0%</color></b> / <b><color style='color:#f29e38'>40.0%</color></b> / <b><color style='color:#f29e38'>50.0%</color></b> / <b><color style='color:#f29e38'>60.0%</color></b> 。",
                 "Icon": "SkillIcon_8005_SkillTree1"
             },
             "Tree2": {
                 "Name": "流れに身を任せて",
-                "Desc": "戦闘スキルの1回目の削靭ダメージ+ <b><color style='color:#f29e38'>100.0%</color></b> 。",
+                "Desc": "戦闘スキルを発動した時、その回の1回目の削靭ダメージ+ <b><color style='color:#f29e38'>100.0%</color></b> 。",
                 "Icon": "SkillIcon_8005_SkillTree2"
             },
             "Tree3": {

@@ -1,7 +1,7 @@
 // Auto Generated
 
 var _weapondesc_ = {
-    "23027": "深い海に落ちたように、すべてが彼から遠ざかっていき、空洞な思考だけが跳ね回り、抗う。<br><br>恐怖、不安、孤独、暗闇、怒り…これらの感情は肉体と共に消えず、別の形で機械の身体に収められ、だんだんと重くなった。<br><br>亡者の叫びが聞こえた。モーターの震動が聞こえた。青い血が飢えた心臓に流れていき…残忍な記憶が再び浮かび上がった。深く刻まれた憎しみは暗闇の中の微かな光となり、彼はそれに向かって歩き、ようやく水面に浮かび上がった。<br><br>彼が目を開けると、火花が目の前で光った。そして医者が彼を祝った——<br><i>「再びこの世界へようこそ」</i><br>彼は両手を握りしめた。それはもう鉄の塊となり、冷たくなった……<br>彼はもう、自分のためだけに生きているのではない。"
+    "23027": "彼は深海に落ちたような感覚に陥った。何もかもが自分から離れていく中、空虚な思考だけが藻掻き、苦しんでいる。<br><br>恐怖、不安、孤独、暗闇、怒り…それらの感情は肉体と共に消え去るのではなく、別の形で機械の体に収められ、ますます重くなっていった。<br><br>亡者の叫びが聞こえた。モーターが唸る音が聞こえた。そして青い血が飢えた心臓に流れていき…いくつかの残酷な記憶が蘇る。深く刻み込まれた憎しみは、暗闇の中で朧げな光となり、その光に導かれ、彼はようやく水面に浮かび上がった。<br><br>重い瞼を開けると、目の前で火花が散った。次いで聞こえてきたのは、医者からの祝福の言葉だ——<br><i>「改めて、この世界へようこそ」</i><br>彼は両手を握り締めた——その手は今、冷たい鉄でできている……<br>彼はもう、自分のためには生きられないだろう。"
 }
 
 var _weaponskill_ = {
@@ -27,7 +27,7 @@ var _weaponskill_ = {
         "v4": {
             "Name": "苦難の航行",
             "Desc": [
-                "装備キャラの撃破特効+ <color style='color:#f29e38;'>60.0%</color> / <color style='color:#f29e38;'>70.0%</color> / <color style='color:#f29e38;'>80.0%</color> / <color style='color:#f29e38;'>90.0%</color> / <color style='color:#f29e38;'>100.0%</color> 、与える弱点撃破ダメージが敵の防御力を <color style='color:#f29e38;'>20.0%</color> / <color style='color:#f29e38;'>23.0%</color> / <color style='color:#f29e38;'>26.0%</color> / <color style='color:#f29e38;'>29.0%</color> / <color style='color:#f29e38;'>32.0%</color> 無視する。装備キャラの攻撃が敵に命中する時、その敵の被ダメージ+ <color style='color:#f29e38;'>150.0%</color> / <color style='color:#f29e38;'>150.0%</color> / <color style='color:#f29e38;'>150.0%</color> / <color style='color:#f29e38;'>150.0%</color> / <color style='color:#f29e38;'>150.0%</color> 、最大で <b>0.2</b> 層累積できる。この効果は装備キャラの攻撃が最後に命中した敵に対してのみ発揮する。"
+                "装備キャラの撃破特効+ <color style='color:#f29e38;'>60.0%</color> / <color style='color:#f29e38;'>70.0%</color> / <color style='color:#f29e38;'>80.0%</color> / <color style='color:#f29e38;'>90.0%</color> / <color style='color:#f29e38;'>100.0%</color> 、与える弱点撃破ダメージが敵の防御力を <color style='color:#f29e38;'>20.0%</color> / <color style='color:#f29e38;'>23.0%</color> / <color style='color:#f29e38;'>26.0%</color> / <color style='color:#f29e38;'>29.0%</color> / <color style='color:#f29e38;'>32.0%</color> 無視する。戦闘中、装備キャラの撃破特効が <b>150.0%</b> 以上の場合、速度 <color style='color:#f29e38;'>+ <b>12.0%</color> / <color style='color:#f29e38;'>+ <b>14.0%</color> / <color style='color:#f29e38;'>+ <b>16.0%</color> / <color style='color:#f29e38;'>+ <b>18.0%</color> / <color style='color:#f29e38;'>+ <b>20.0%</color> 。"
             ]
         }
     }

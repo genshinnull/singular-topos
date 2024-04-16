@@ -1459,7 +1459,7 @@ var _avatarrank_ = {
         "v4": {
             "Rank": 4,
             "Name": "袒护白鸽的冠冕",
-            "Desc": "使除自身以外的队友击破特攻提高，提高数值等同于开拓者 <b><color style='color:#f29e38'>15.0%</color></b> 的击破特攻。",
+            "Desc": "开拓者在场时，使除自身以外的队友击破特攻提高，提高数值等同于开拓者 <b><color style='color:#f29e38'>15.0%</color></b> 的击破特攻。",
             "Icon": "SkillIcon_8005_Rank4"
         }
     },

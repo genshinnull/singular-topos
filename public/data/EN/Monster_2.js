@@ -10065,7 +10065,7 @@ var _monster_2 = {
         "_id": 101401301,
         "Key": "Monster_W1_Svarog_00_Config_Fever",
         "Name": "Svarog",
-        "Desc": "A complete projection produced by compromised codes. The referenced entity is an ancient relic from the Old World, that was originally used as an automated control unit by the Geomarrow Development Group. Unlike the vast majority of machines that lack intellect and can only act on command, Svarog is capable of much more complex thinking.<br>In battle, Svarog (Complete) can summon various machines as well as a robot arm unit to grab and control enemies while unleashing devastating strikes.",
+        "Desc": "This ancient relic from the Old World was an automated control unit left behind during the times of the Geomarrow Development Group. Unlike other mindless machines that could only receive instructions, Svarog is capable of complex thoughts.<br>In battle, Svarog summons mechanical arms to grab and control his enemies, delivering devastating attacks.",
         "Stats": {
             "HP": 25.0,
             "ATK": 18.0,
@@ -10094,29 +10094,25 @@ var _monster_2 = {
             "Confine": 0.75,
             "Entangle": 0.75
         },
-        "HPCount": 3,
+        "HPCount": 2,
         "Skills": [
-            101401101,
-            101401102,
-            101401104,
-            101401107,
-            101401112,
-            101401113,
-            101401114
+            101401301,
+            101401302,
+            101401304,
+            101401312,
+            101401313,
+            101401314
         ],
         "Rank": "LittleBoss",
         "Camp": 0,
         "Icon": "mostericon/Monster_1004020.png",
-        "Figure": "monsterfigure/Monster_1014010.png",
-        "Status": [
-            30010006
-        ]
+        "Figure": "monsterfigure/Monster_1014010.png"
     },
     "101401302": {
         "_id": 101401302,
         "Key": "Monster_W1_Svarog_00_Config_Fever",
         "Name": "Svarog",
-        "Desc": "A complete projection produced by compromised codes. The referenced entity is an ancient relic from the Old World, that was originally used as an automated control unit by the Geomarrow Development Group. Unlike the vast majority of machines that lack intellect and can only act on command, Svarog is capable of much more complex thinking.<br>In battle, Svarog (Complete) can summon various machines as well as a robot arm unit to grab and control enemies while unleashing devastating strikes.",
+        "Desc": "This ancient relic from the Old World was an automated control unit left behind during the times of the Geomarrow Development Group. Unlike other mindless machines that could only receive instructions, Svarog is capable of complex thoughts.<br>In battle, Svarog summons mechanical arms to grab and control his enemies, delivering devastating attacks.",
         "Stats": {
             "HP": 75.0,
             "ATK": 18.0,
@@ -10145,23 +10141,19 @@ var _monster_2 = {
             "Confine": 0.75,
             "Entangle": 0.75
         },
-        "HPCount": 3,
+        "HPCount": 2,
         "Skills": [
-            101401101,
-            101401102,
-            101401104,
-            101401107,
-            101401112,
-            101401113,
-            101401114
+            101401301,
+            101401302,
+            101401304,
+            101401312,
+            101401313,
+            101401314
         ],
         "Rank": "LittleBoss",
         "Camp": 0,
         "Icon": "mostericon/Monster_1004020.png",
-        "Figure": "monsterfigure/Monster_1014010.png",
-        "Status": [
-            30010006
-        ]
+        "Figure": "monsterfigure/Monster_1014010.png"
     },
     "102201001": {
         "_id": 102201001,
@@ -10621,6 +10613,46 @@ var _monster_2 = {
         "RESBase": {
             "Phys": 0.2,
             "Ice": 0.4,
+            "Wind": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.1,
+        "DebuffRES": {
+            "Frozen": 1.0
+        },
+        "Skills": [
+            102201001
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 3,
+        "Icon": "mostericon/Monster_9002400.png",
+        "Figure": "monsterfigure/Monster_1022010.png",
+        "Csxylic": "SCFragmentumMonsters/1022010"
+    },
+    "102201014": {
+        "_id": 102201014,
+        "Key": "Monster_W1_Soldier01_02_Config",
+        "Name": "Everwinter Shadewalker",
+        "Desc": "Shades that wander in the Fragmentum after the arrival of the Eternal Freeze. It mimics the form of the Silvermane Guards in a twisted manner. Fitted with the same uniformed armors as the Belobog warriors, its skull is however replaced by an icicle of faceless ice.<br>Everwinter Shadewalkers will swing their ice ax and slow their enemies in battle.",
+        "Stats": {
+            "HP": 0.95,
+            "ATK": 7.2,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 2.0
+        },
+        "StatsExtra": {
+            "SPD": -50.0,
+            "Stance": 1.0
+        },
+        "Weak": [
+            "Phys",
+            "Fire",
+            "Quantum"
+        ],
+        "RESBase": {
+            "Ice": 0.4,
+            "Elec": 0.2,
             "Wind": 0.2,
             "Imaginary": 0.2
         },
@@ -11601,6 +11633,47 @@ var _monster_2 = {
             "Elec": 0.2,
             "Wind": 0.2,
             "Quantum": 0.2
+        },
+        "StatusRESBase": 0.1,
+        "DebuffRES": {
+            "Burn": 1.0
+        },
+        "Skills": [
+            102202001
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 3,
+        "Icon": "mostericon/Monster_9002410.png",
+        "Figure": "monsterfigure/Monster_1022020.png",
+        "Status": [
+            30020002
+        ],
+        "Csxylic": "SCFragmentumMonsters/1022020"
+    },
+    "102202026": {
+        "_id": 102202026,
+        "Key": "Monster_W1_Soldier01_01_Config",
+        "Name": "Incineration Shadewalker",
+        "Desc": "Shades that wander in the Fragmentum after the arrival of the Eternal Freeze. It mimics the form of the Silvermane Guards in a twisted manner. Fitted with the same uniformed armors as the Belobog warriors, its skull is however replaced by faceless embers.<br>Incineration Shadewalkers will swing their fiery ax and burn their enemies in battle.",
+        "Stats": {
+            "HP": 0.95,
+            "ATK": 7.2,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 2.0
+        },
+        "StatsExtra": {
+            "Stance": 1.0
+        },
+        "Weak": [
+            "Elec",
+            "Ice",
+            "Wind"
+        ],
+        "RESBase": {
+            "Fire": 0.4,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
         },
         "StatusRESBase": 0.1,
         "DebuffRES": {
@@ -20339,7 +20412,7 @@ var _monster_2 = {
         "Name": "\"Past Confined and Caged\"",
         "Desc": "An artist playing the role of the prisoner in the Sweet Dreams Troupe. It should be performing in the Charmony Festival, but it is now bound by Order and keeps performing scenes of the \"Past.\" The bygone days form endless chains that light calm flames within the cage, using the candlelight to attract the powerful ones who control the prison.",
         "Stats": {
-            "HP": 55.0,
+            "HP": 17.5,
             "ATK": 18.0,
             "DEF": 1.0,
             "SPD": 90.0,
@@ -20374,7 +20447,7 @@ var _monster_2 = {
         "Name": "\"Tomorrow in Harmonious Chords\"",
         "Desc": "A musician responsible for playing the harmonious tune in the Sweet Dreams Troupe. It should be playing in the Charmony Festival, but it is now bound by Order and keeps performing scenes of the \"Future.\" Posterity is an eternal song where hope for happiness forms on the string and uses the instrument's music to call for the sovereign who composed the song.",
         "Stats": {
-            "HP": 55.0,
+            "HP": 17.5,
             "ATK": 18.0,
             "DEF": 1.0,
             "SPD": 90.0,
@@ -20448,7 +20521,7 @@ var _monster_2 = {
         "Name": "\"Present Inebriated in Revelry\"",
         "Desc": "A waiter responsible for entertaining the guests in the Sweet Dreams Troupe. It should be serving in the Charmony Festival, but it is now bound by Order and keeps performing scenes of the \"Present.\" The contemporaneous is an all-night revelry where longing for joy swirls in goblets and the finest wine is offered to the master who set up the feast.",
         "Stats": {
-            "HP": 55.0,
+            "HP": 17.5,
             "ATK": 18.0,
             "DEF": 1.0,
             "SPD": 110.0,
@@ -20483,7 +20556,7 @@ var _monster_2 = {
         "Name": "The Past, Present, and Eternal Show",
         "Desc": "The actors of the Sweet Dreams Troupe have accepted the grace of the Order and become puppets that declare the law. They dance under the supreme commandments, beginning a show that will welcome the coming of paradise.",
         "Stats": {
-            "HP": 55.0,
+            "HP": 52.5,
             "ATK": 18.0,
             "DEF": 1.0,
             "SPD": 0.0,
@@ -20509,7 +20582,7 @@ var _monster_2 = {
         "_id": 301201001,
         "Key": "Monster_W3_TV_01_Config",
         "Name": "Memory Zone Meme \"Something In The Mirror\"",
-        "Desc": "A manifestation containing specific cognitions, accumulated from the subconscious fragments in the Memory Zone.<br>Life forms use mirrors to understand the world and build their self-cognition. The shapeless memetic entity reflects in the mirror, leaving behind ever-shifting mirages.",
+        "Desc": "An entity imbued with specific cognition, formed by the accumulation of subconscious fragments in the Memory Zone.<br>Life forms use mirrors to understand the world and build their self-cognition. The shapeless memetic entity reflects in the mirror, leaving behind ever-shifting mirages.",
         "Stats": {
             "HP": 1.6,
             "ATK": 18.0,
@@ -20541,7 +20614,7 @@ var _monster_2 = {
         "_id": 301202001,
         "Key": "Monster_W3_Clock_01_Config",
         "Name": "Memory Zone Meme \"Heartbreaker\"",
-        "Desc": "An entity that bears certain cognitions formed from an accruement of subconscious fragments in the Memory Zone.<br>Life is parceled in impenetrable barriers, obstructing the intrusion of the alien. But beneath that ironclad shell, there is a region both nameless and fragile.",
+        "Desc": "An entity imbued with specific cognition, formed by the accumulation of subconscious fragments in the Memory Zone.<br>Life is parceled in impenetrable barriers, obstructing the intrusion of the alien. But beneath that ironclad shell, there is a region both nameless and fragile.",
         "Stats": {
             "HP": 1.1,
             "ATK": 18.0,
@@ -20578,7 +20651,7 @@ var _monster_2 = {
         "_id": 301301001,
         "Key": "Monster_W3_Dinosaur_01_Config",
         "Name": "Memory Zone Meme \"Shell of Faded Rage\"",
-        "Desc": "Entities imbued with specific cognition, accumulated from fragments of the subconscious in the Memory Zone.<br>Memories of anguish burn like flames, scorching the heart. When the suffering fades away, the life born from resentment will rise from the ashes, accumulating boundless fury.",
+        "Desc": "An entity imbued with specific cognition, formed by the accumulation of subconscious fragments in the Memory Zone.<br>Memories of anguish burn like flames, scorching the heart. When the suffering fades away, the life born from resentment will rise from the ashes, accumulating boundless fury.",
         "Stats": {
             "HP": 4.0,
             "ATK": 18.0,
@@ -20620,7 +20693,7 @@ var _monster_2 = {
         "_id": 301402001,
         "Key": "Monster_W3_Death_00_Config",
         "Name": "Memory Zone Meme \"Something Unto Death\"",
-        "Desc": "Entity imbued with specific cognition, accumulated from fragments of the subconscious in the Memory Zone.<br>A mysterious and dangerous Memory Zone Meme, seen as the \"death\" that shouldn't exist in dreams. Its sinister shadow wanders within the Twelve Hours, bringing unforeseen calamity wherever it goes. It spreads misfortune like a sharp blade, casting a shadow of death over beautiful dreams.",
+        "Desc": "An entity imbued with specific cognition, formed by the accumulation of subconscious fragments in the Memory Zone.<br>A mysterious and dangerous Memory Zone Meme, seen as the \"death\" that shouldn't exist in dreams. Its sinister shadow wanders within the Twelve Hours, bringing unforeseen calamity wherever it goes. It spreads misfortune like a sharp blade, casting a shadow of death over beautiful dreams.",
         "Stats": {
             "HP": 20.0,
             "ATK": 18.0,
@@ -20671,7 +20744,7 @@ var _monster_2 = {
         "_id": 301402002,
         "Key": "Monster_W3_Death_00_Config",
         "Name": "Memory Zone Meme \"Something Unto Death\"",
-        "Desc": "Entity imbued with specific cognition, accumulated from fragments of the subconscious in the Memory Zone.<br>A mysterious and dangerous Memory Zone Meme, seen as the \"death\" that shouldn't exist in dreams. Its sinister shadow wanders within the Twelve Hours, bringing unforeseen calamity wherever it goes. It spreads misfortune like a sharp blade, casting a shadow of death over beautiful dreams.",
+        "Desc": "An entity imbued with specific cognition, formed by the accumulation of subconscious fragments in the Memory Zone.<br>A mysterious and dangerous Memory Zone Meme, seen as the \"death\" that shouldn't exist in dreams. Its sinister shadow wanders within the Twelve Hours, bringing unforeseen calamity wherever it goes. It spreads misfortune like a sharp blade, casting a shadow of death over beautiful dreams.",
         "Stats": {
             "HP": 25.0,
             "ATK": 18.0,
@@ -20722,7 +20795,7 @@ var _monster_2 = {
         "_id": 301402003,
         "Key": "Monster_W3_Death_00_Config",
         "Name": "Memory Zone Meme \"Something Unto Death\"",
-        "Desc": "Entity imbued with specific cognition, accumulated from fragments of the subconscious in the Memory Zone.<br>A mysterious and dangerous Memory Zone Meme, seen as the \"death\" that shouldn't exist in dreams. Its sinister shadow wanders within the Twelve Hours, bringing unforeseen calamity wherever it goes. It spreads misfortune like a sharp blade, casting a shadow of death over beautiful dreams.",
+        "Desc": "An entity imbued with specific cognition, formed by the accumulation of subconscious fragments in the Memory Zone.<br>A mysterious and dangerous Memory Zone Meme, seen as the \"death\" that shouldn't exist in dreams. Its sinister shadow wanders within the Twelve Hours, bringing unforeseen calamity wherever it goes. It spreads misfortune like a sharp blade, casting a shadow of death over beautiful dreams.",
         "Stats": {
             "HP": 22.0,
             "ATK": 18.0,
@@ -20773,7 +20846,7 @@ var _monster_2 = {
         "_id": 301402004,
         "Key": "Monster_W3_Death_00_Config",
         "Name": "Memory Zone Meme \"Something Unto Death\"",
-        "Desc": "Entity imbued with specific cognition, accumulated from fragments of the subconscious in the Memory Zone.<br>A mysterious and dangerous Memory Zone Meme, seen as the \"death\" that shouldn't exist in dreams. Its sinister shadow wanders within the Twelve Hours, bringing unforeseen calamity wherever it goes. It spreads misfortune like a sharp blade, casting a shadow of death over beautiful dreams.",
+        "Desc": "An entity imbued with specific cognition, formed by the accumulation of subconscious fragments in the Memory Zone.<br>A mysterious and dangerous Memory Zone Meme, seen as the \"death\" that shouldn't exist in dreams. Its sinister shadow wanders within the Twelve Hours, bringing unforeseen calamity wherever it goes. It spreads misfortune like a sharp blade, casting a shadow of death over beautiful dreams.",
         "Stats": {
             "HP": 30.0,
             "ATK": 18.0,
@@ -20828,7 +20901,7 @@ var _monster_2 = {
         "_id": 301402005,
         "Key": "Monster_W3_Death_00_Config",
         "Name": "Memory Zone Meme \"Something Unto Death\"",
-        "Desc": "Entity imbued with specific cognition, accumulated from fragments of the subconscious in the Memory Zone.<br>A mysterious and dangerous Memory Zone Meme, seen as the \"death\" that shouldn't exist in dreams. Its sinister shadow wanders within the Twelve Hours, bringing unforeseen calamity wherever it goes. It spreads misfortune like a sharp blade, casting a shadow of death over beautiful dreams.",
+        "Desc": "An entity imbued with specific cognition, formed by the accumulation of subconscious fragments in the Memory Zone.<br>A mysterious and dangerous Memory Zone Meme, seen as the \"death\" that shouldn't exist in dreams. Its sinister shadow wanders within the Twelve Hours, bringing unforeseen calamity wherever it goes. It spreads misfortune like a sharp blade, casting a shadow of death over beautiful dreams.",
         "Stats": {
             "HP": 28.0,
             "ATK": 18.0,
@@ -20879,7 +20952,7 @@ var _monster_2 = {
         "_id": 301402201,
         "Key": "Monster_W3_Death_00_Config_RLBoss",
         "Name": "Memory Zone Meme \"Something Unto Death\" (Complete)",
-        "Desc": "A complete projection produced by compromised codes. The referenced entity is an entity imbued with specific cognition, accumulated from fragments of the subconscious in the Memory Zone.<br>A mysterious and dangerous Memory Zone Meme, seen as the \"Death\" that shouldn't exist in dreams. Its sinister shadow wanders within the Twelve Hours, bringing unforeseen calamity wherever it goes. It spreads misfortune like a sharp blade, casting a shadow of death over beautiful dreams.",
+        "Desc": "A complete projection produced by compromised codes. The referenced entity is one that is imbued with specific cognition, formed by the accumulation of subconscious fragments in the Memory Zone.<br>A mysterious and dangerous Memory Zone Meme, seen as the \"Death\" that shouldn't exist in dreams. Its sinister shadow wanders within the Twelve Hours, bringing unforeseen calamity wherever it goes. It spreads misfortune like a sharp blade, casting a shadow of death over beautiful dreams.",
         "Stats": {
             "HP": 30.0,
             "ATK": 18.0,
@@ -28869,6 +28942,55 @@ var _monster_2 = {
         ],
         "Csxylic": "SCFragmentumMonsters/8003030"
     },
+    "800303018": {
+        "_id": 800303018,
+        "Key": "Monster_XP_Elite02_00_Config",
+        "Name": "Guardian Shadow",
+        "Desc": "A shadow manifested by the power of a Stellaron, carrying out the Fragmentum's unceasing will to expand.<br>A living being of energy born from the projection of the desires of sentient lifeforms into the Fragmentum, akin to a pearl created from a single grain of sand. This energy wanders around aimlessly, acting only when executing the will of its master.",
+        "Stats": {
+            "HP": 4.0,
+            "ATK": 7.2,
+            "DEF": 1.0,
+            "SPD": 120.0,
+            "Stance": 10.0
+        },
+        "StatsExtra": {
+            "Stance": -3.0
+        },
+        "Weak": [
+            "Phys",
+            "Wind",
+            "Elec"
+        ],
+        "RESBase": {
+            "Phys": -0.2,
+            "Fire": 0.2,
+            "Ice": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "Skills": [
+            800303001,
+            800303002,
+            800303003,
+            800303004,
+            800303005,
+            800303006,
+            800303007
+        ],
+        "Rank": "Elite",
+        "Camp": 3,
+        "Icon": "mostericon/Monster_8003030.png",
+        "Figure": "monsterfigure/Monster_8003030.png",
+        "Status": [
+            30020004,
+            280030301,
+            280030302,
+            280030303
+        ],
+        "Csxylic": "SCFragmentumMonsters/8003030"
+    },
     "800303101": {
         "_id": 800303101,
         "Key": "Monster_XP_Elite02_00_Config",
@@ -30064,6 +30186,52 @@ var _monster_2 = {
         ],
         "Csxylic": "SCFragmentumMonsters/8003050"
     },
+    "800305018": {
+        "_id": 800305018,
+        "Key": "Monster_AML_Elite01_01_Config",
+        "Name": "Stormbringer",
+        "Desc": "Monsters that have experienced corrosion as the Fragmentum expanded. They now have a more nimble way of fighting after the source of their power mutated.<br>Stormbringers utilize the power of the wind to aid them in battle, enabling them to fire arrows more rapidly.",
+        "Stats": {
+            "HP": 15.0,
+            "ATK": 22.5,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 10.0
+        },
+        "StatsExtra": {
+            "SPD": 20.0,
+            "Stance": -5.0
+        },
+        "Weak": [
+            "Phys",
+            "Fire",
+            "Ice"
+        ],
+        "RESBase": {
+            "Elec": 0.2,
+            "Wind": 0.4,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "Skills": [
+            800305001,
+            800305002,
+            800305003,
+            800305004,
+            800305005
+        ],
+        "Rank": "Elite",
+        "Camp": 3,
+        "Icon": "mostericon/Monster_8003050.png",
+        "Figure": "monsterfigure/Monster_8003050.png",
+        "Status": [
+            30020003,
+            280130201,
+            280130202
+        ],
+        "Csxylic": "SCFragmentumMonsters/8003050"
+    },
     "801101001": {
         "_id": 801101001,
         "Key": "Monster_AML_Minion01_00_Config",
@@ -30618,6 +30786,78 @@ var _monster_2 = {
             "Phys"
         ],
         "RESBase": {
+            "Ice": 0.2,
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.0,
+        "Skills": [
+            801102001
+        ],
+        "Rank": "Minion",
+        "Camp": 6,
+        "Icon": "mostericon/Monster_8011020.png",
+        "Figure": "monsterfigure/Monster_8011020.png",
+        "Csxylic": "SCAntimatterRegion/8011020"
+    },
+    "801102011": {
+        "_id": 801102011,
+        "Key": "Monster_AML_Minion01_01_Config",
+        "Name": "Antibaryon",
+        "Desc": "In order to prevent antiparticles from dissipating and annihilating normal matter, the Antimatter Legion created two types of miniature ion traps for transportation, collectively referred to as Baryons and Antibaryons.<br>Antibaryons have basic intelligence, and can clear the path according to the commands and summons of Voidrangers on the battlefield.",
+        "Stats": {
+            "HP": 0.9,
+            "ATK": 7.2,
+            "DEF": 1.0,
+            "SPD": 83.0,
+            "Stance": 1.0
+        },
+        "StatsExtra": {
+            "SPD": 17.0
+        },
+        "Weak": [
+            "Phys",
+            "Elec"
+        ],
+        "RESBase": {
+            "Fire": 0.2,
+            "Ice": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.0,
+        "Skills": [
+            801102001
+        ],
+        "Rank": "Minion",
+        "Camp": 6,
+        "Icon": "mostericon/Monster_8011020.png",
+        "Figure": "monsterfigure/Monster_8011020.png",
+        "Csxylic": "SCAntimatterRegion/8011020"
+    },
+    "801102012": {
+        "_id": 801102012,
+        "Key": "Monster_AML_Minion01_01_Config",
+        "Name": "Antibaryon",
+        "Desc": "In order to prevent antiparticles from dissipating and annihilating normal matter, the Antimatter Legion created two types of miniature ion traps for transportation, collectively referred to as Baryons and Antibaryons.<br>Antibaryons have basic intelligence, and can clear the path according to the commands and summons of Voidrangers on the battlefield.",
+        "Stats": {
+            "HP": 1.1,
+            "ATK": 4.5,
+            "DEF": 1.0,
+            "SPD": 83.0,
+            "Stance": 1.0
+        },
+        "StatsExtra": {
+            "SPD": -8.0
+        },
+        "Weak": [
+            "Phys",
+            "Quantum"
+        ],
+        "RESBase": {
+            "Fire": 0.2,
             "Ice": 0.2,
             "Elec": 0.2,
             "Wind": 0.2,

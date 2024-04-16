@@ -1517,7 +1517,7 @@ var _blessing = [
         "Name": "完璧体験：純真",
         "Desc": [
             "キャラが敵を弱点撃破した後、<color style='color:#f29e38;'> 100.0% </color>の基礎確率で敵を「<u class='infou'>離神</u>」状態にする、<color style='color:#f29e38;'> 1.0 </color>ターン継続。",
-            "キャラが敵を弱点撃破した後、<color style='color:#f29e38;'> 100.0% </color>の基礎確率で敵を「<u class='infou'>離神</u>」状態にする、<color style='color:#f29e38;'> 1.0 </color>ターン継続。この効果は敵が凍結状態を抵抗する確率を無視する。"
+            "キャラが敵を弱点撃破した後、<color style='color:#f29e38;'> 100.0% </color>の基礎確率で敵を「<u class='infou'>離神</u>」状態にする、<color style='color:#f29e38;'> 1.0 </color>ターン継続。この効果は敵が凍結状態に抵抗する確率を無視する。"
         ],
         "SimpleDesc": [
             "キャラが敵を弱点撃破した後、敵に「<u class='infou'>離神</u>」状態を付与する。",
@@ -1621,7 +1621,7 @@ var _blessing = [
         "Name": "極端体験：感銘",
         "Desc": [
             "キャラが敵にダメージを与えた時、<color style='color:#f29e38;'> 2.0% </color>の基礎確率で敵を凍結状態にする、<color style='color:#f29e38;'> 1.0 </color>ターン継続。",
-            "敵が凍結状態を抵抗する確率-<color style='color:#f29e38;'> 20.0% </color>。キャラが敵にダメージを与えた時、<color style='color:#f29e38;'> 2.5% </color>の基礎確率で敵を凍結状態にする、<color style='color:#f29e38;'> 1.0 </color>ターン継続。"
+            "敵が凍結状態に抵抗する確率-<color style='color:#f29e38;'> 20.0% </color>。キャラが敵にダメージを与えた時、<color style='color:#f29e38;'> 2.5% </color>の基礎確率で敵を凍結状態にする、<color style='color:#f29e38;'> 1.0 </color>ターン継続。"
         ],
         "SimpleDesc": [
             "キャラがダメージを与えた時、低確率で敵を凍結状態にする。",
@@ -1668,8 +1668,8 @@ var _blessing = [
         "Icon": "/IconRogueMemory04.png",
         "Name": "体験：言えない恥",
         "Desc": [
-            "所持する「記憶」の祝福1個につき、敵が凍結状態を抵抗する確率-<color style='color:#f29e38;'> 6.0% </color>、最大で<color style='color:#f29e38;'> 6.0 </color>層累積できる。",
-            "所持する「記憶」の祝福1個につき、敵が凍結状態を抵抗する確率-<color style='color:#f29e38;'> 8.0% </color>、最大で<color style='color:#f29e38;'> 9.0 </color>層累積できる。"
+            "所持する「記憶」の祝福1個につき、敵が凍結状態に抵抗する確率-<color style='color:#f29e38;'> 6.0% </color>、最大で<color style='color:#f29e38;'> 6.0 </color>層累積できる。",
+            "所持する「記憶」の祝福1個につき、敵が凍結状態に抵抗する確率-<color style='color:#f29e38;'> 8.0% </color>、最大で<color style='color:#f29e38;'> 9.0 </color>層累積できる。"
         ],
         "SimpleDesc": [
             "「記憶」の祝福の数が多いほど、敵の凍結状態耐性がダウンする。",
@@ -2399,7 +2399,7 @@ var _blessing = [
         "Icon": "/IconRogueMemory04.png",
         "Name": "反響構音：全面追憶",
         "Desc": [
-            "運命の反響を発動した時、 150% の基礎確率で敵が凍結状態を抵抗する確率 -100% 、<color style='color:#f29e38;'> 1.0 </color>ターン継続。"
+            "運命の反響を発動した時、 150% の基礎確率で敵が凍結状態に抵抗する確率 -100% 、<color style='color:#f29e38;'> 1.0 </color>ターン継続。"
         ],
         "SimpleDesc": [
             "運命の反響を発動すると、高確率で敵全体の凍結状態耐性ダウン。"
@@ -2605,7 +2605,7 @@ var _blessing = [
         ],
         "SimpleDesc": [
             "キャラが必殺技を発動した後、SPを消費する時に追加でSPを1消費したと見なされる。キャラが消費したSPが多いほど、会心ダメージがアップする。",
-            "キャラが必殺技を発動した後、SPを消費/回復する時に追加でSPを1消費/回復したと見なされる。キャラが消費したSPが多いほど、会心ダメージがアップする。"
+            "キャラが必殺技を発動した後、SPを消費/回復する時に追加でSPを1消費/回復したと見なされる。キャラが消費/回復したSPが多いほど、会心ダメージがアップする。"
         ],
         "Effects": []
     },
@@ -3824,7 +3824,7 @@ var _blessingextra = {
     },
     "30000003": {
         "Name": "効果抵抗",
-        "Desc": "効果抵抗は、攻撃者が付与するデバフを抵抗できる。<br>この数値が高いほど、デバフを抵抗する確率が高くなる。"
+        "Desc": "効果抵抗は、攻撃者が付与するデバフに抵抗できる。<br>この数値が高いほど、デバフに抵抗する確率が高くなる。"
     },
     "30000004": {
         "Name": "効果命中",
@@ -4220,11 +4220,11 @@ var _blessingextra = {
     },
     "10000014": {
         "Name": "弱点撃破ダメージ",
-        "Desc": "撃破特効以外のステータスに左右されないダメージ。キャラクターレベルと敵の最大靭性が高いほど、与える弱点撃破ダメージはアップする。"
+        "Desc": "撃破特効、ターゲットの最大靭性、キャラクターレベルが高いほど、与える弱点撃破ダメージがアップする。<br>弱点撃破ダメージは会心が発生せず、ダメージアップ系効果の影響を受けない。"
     },
     "23025011": {
         "Name": "異夢",
-        "Desc": "行動不能。ターンが回って来るたび少量のHPとEPを回復する。攻撃を受けると被ダメージが大幅にアップし、その後【異夢】状態が解除される。"
+        "Desc": "一定ターン行動不能になる。また、ターンが回って来るたび少量のHPを回復する。攻撃を受けると被ダメージが大幅にアップし、その後「異夢」状態が解除される。"
     },
     "10000011": {
         "Name": "行動制限系デバフ",
@@ -4239,11 +4239,11 @@ var _blessingextra = {
         "Desc": "数ターンの間、ターンが回ってくるたびに雷属性ダメージを受ける。"
     },
     "23025014": {
-        "Name": "",
-        "Desc": ""
+        "Name": "光の中を歩んで",
+        "Desc": "味方全体の受けたダメージを防ぐバリア。バリアの耐久値が0になるまたは消える前に敵の攻撃は味方のHPを削ることはできない。"
     },
     "10000015": {
-        "Name": "Super Break DMG",
-        "Desc": "Super Break DMG increases with higher Break Effect, higher Toughness-Reducing DMG from this attack, and higher character levels.<br>Super Break DMG cannot CRIT Hit and is not affected by DMG Boost effects."
+        "Name": "超撃破ダメージ",
+        "Desc": "撃破特効、その回の攻撃の削靭ダメージ、キャラクターレベルが高いほど、与える超撃破ダメージがアップする。<br>超撃破ダメージは会心が発生せず、ダメージアップ系効果の影響を受けない。"
     }
 }

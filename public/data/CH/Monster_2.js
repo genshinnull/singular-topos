@@ -10094,23 +10094,19 @@ var _monster_2 = {
             "Confine": 0.75,
             "Entangle": 0.75
         },
-        "HPCount": 3,
+        "HPCount": 2,
         "Skills": [
-            101401101,
-            101401102,
-            101401104,
-            101401107,
-            101401112,
-            101401113,
-            101401114
+            101401301,
+            101401302,
+            101401304,
+            101401312,
+            101401313,
+            101401314
         ],
         "Rank": "LittleBoss",
         "Camp": 0,
         "Icon": "mostericon/Monster_1004020.png",
-        "Figure": "monsterfigure/Monster_1014010.png",
-        "Status": [
-            30010006
-        ]
+        "Figure": "monsterfigure/Monster_1014010.png"
     },
     "101401302": {
         "_id": 101401302,
@@ -10145,23 +10141,19 @@ var _monster_2 = {
             "Confine": 0.75,
             "Entangle": 0.75
         },
-        "HPCount": 3,
+        "HPCount": 2,
         "Skills": [
-            101401101,
-            101401102,
-            101401104,
-            101401107,
-            101401112,
-            101401113,
-            101401114
+            101401301,
+            101401302,
+            101401304,
+            101401312,
+            101401313,
+            101401314
         ],
         "Rank": "LittleBoss",
         "Camp": 0,
         "Icon": "mostericon/Monster_1004020.png",
-        "Figure": "monsterfigure/Monster_1014010.png",
-        "Status": [
-            30010006
-        ]
+        "Figure": "monsterfigure/Monster_1014010.png"
     },
     "102201001": {
         "_id": 102201001,
@@ -10621,6 +10613,46 @@ var _monster_2 = {
         "RESBase": {
             "Phys": 0.2,
             "Ice": 0.4,
+            "Wind": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.1,
+        "DebuffRES": {
+            "Frozen": 1.0
+        },
+        "Skills": [
+            102201001
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 3,
+        "Icon": "mostericon/Monster_9002400.png",
+        "Figure": "monsterfigure/Monster_1022010.png",
+        "Csxylic": "SCFragmentumMonsters/1022010"
+    },
+    "102201014": {
+        "_id": 102201014,
+        "Key": "Monster_W1_Soldier01_02_Config",
+        "Name": "永冬灾影",
+        "Desc": "寒潮降临后逡巡在裂界中的虚影。它扭曲地模仿着银鬃铁卫的身形，其甲胄着装与贝洛伯格的战士们同样严整，头颅却被没有五官的冰棱所取代。<br>战斗中永冬灾影会挥舞冰造的斧刃，延缓敌人的行动。",
+        "Stats": {
+            "HP": 0.95,
+            "ATK": 7.2,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 2.0
+        },
+        "StatsExtra": {
+            "SPD": -50.0,
+            "Stance": 1.0
+        },
+        "Weak": [
+            "Phys",
+            "Fire",
+            "Quantum"
+        ],
+        "RESBase": {
+            "Ice": 0.4,
+            "Elec": 0.2,
             "Wind": 0.2,
             "Imaginary": 0.2
         },
@@ -11601,6 +11633,47 @@ var _monster_2 = {
             "Elec": 0.2,
             "Wind": 0.2,
             "Quantum": 0.2
+        },
+        "StatusRESBase": 0.1,
+        "DebuffRES": {
+            "Burn": 1.0
+        },
+        "Skills": [
+            102202001
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 3,
+        "Icon": "mostericon/Monster_9002410.png",
+        "Figure": "monsterfigure/Monster_1022020.png",
+        "Status": [
+            30020002
+        ],
+        "Csxylic": "SCFragmentumMonsters/1022020"
+    },
+    "102202026": {
+        "_id": 102202026,
+        "Key": "Monster_W1_Soldier01_01_Config",
+        "Name": "火焚灾影",
+        "Desc": "寒潮降临后逡巡在裂界中的虚影。它扭曲地模仿着银鬃铁卫的身形。其甲胄着装与贝洛伯格的战士们同样严整，头颅却被没有五官的燃烬所取代。<br>战斗中火焚灾影会挥舞燃烧的斧刃，灼烧敌人。",
+        "Stats": {
+            "HP": 0.95,
+            "ATK": 7.2,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 2.0
+        },
+        "StatsExtra": {
+            "Stance": 1.0
+        },
+        "Weak": [
+            "Elec",
+            "Ice",
+            "Wind"
+        ],
+        "RESBase": {
+            "Fire": 0.4,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
         },
         "StatusRESBase": 0.1,
         "DebuffRES": {
@@ -20339,7 +20412,7 @@ var _monster_2 = {
         "Name": "「身陷樊笼的往昔」",
         "Desc": "美梦剧团中扮饰囚徒的艺者。本应于「谐乐大典」之中献演，如今却被「秩序」所缚，上演着关于「过去」的剧目。往昔是不朽的锁链，安宁的火苗在笼中点亮，以烛光招引司狱的权臣。",
         "Stats": {
-            "HP": 55.0,
+            "HP": 17.5,
             "ATK": 18.0,
             "DEF": 1.0,
             "SPD": 90.0,
@@ -20374,7 +20447,7 @@ var _monster_2 = {
         "Name": "「同音共律的来日」",
         "Desc": "美梦剧团中演奏谐乐的琴师。本应于「谐乐大典」之中献奏，如今却被「秩序」所缚，上演着关于「未来」的剧目。来日是永恒的长歌，幸福的愿景汇于弦上，以琴声呼唤谱曲的君王。",
         "Stats": {
-            "HP": 55.0,
+            "HP": 17.5,
             "ATK": 18.0,
             "DEF": 1.0,
             "SPD": 90.0,
@@ -20448,7 +20521,7 @@ var _monster_2 = {
         "Name": "「醉于盛会的此刻」",
         "Desc": "美梦剧团中取悦宾客的酒侍。本应于「谐乐大典」之中献杯，如今却被「秩序」所缚，上演着关于「当下」的剧目。此刻是彻夜的欢宴，喜乐的渴望在杯中荡漾，以佳酿进献设宴的主人。",
         "Stats": {
-            "HP": 55.0,
+            "HP": 17.5,
             "ATK": 18.0,
             "DEF": 1.0,
             "SPD": 110.0,
@@ -20483,7 +20556,7 @@ var _monster_2 = {
         "Name": "昔在、今在、永在的剧目",
         "Desc": "美梦剧团的演员们蒙受了「秩序」的恩典，化作宣明法度的傀儡。它们在至高的诫命下起舞，献演迎接乐园的剧目。",
         "Stats": {
-            "HP": 55.0,
+            "HP": 52.5,
             "ATK": 18.0,
             "DEF": 1.0,
             "SPD": 0.0,
@@ -28869,6 +28942,55 @@ var _monster_2 = {
         ],
         "Csxylic": "SCFragmentumMonsters/8003030"
     },
+    "800303018": {
+        "_id": 800303018,
+        "Key": "Monster_XP_Elite02_00_Config",
+        "Name": "守护者之影",
+        "Desc": "由星核力量幻造而成的虚影，执行着令裂界不断扩张的意志。<br>智慧生命的欲求在裂界中投影形成的活体能量，犹如一颗沙砾在蚌壳中凝成了珠贝。这股力量四处徘徊，漫无目的，直到感受到其主的意志才会听令行事。",
+        "Stats": {
+            "HP": 4.0,
+            "ATK": 7.2,
+            "DEF": 1.0,
+            "SPD": 120.0,
+            "Stance": 10.0
+        },
+        "StatsExtra": {
+            "Stance": -3.0
+        },
+        "Weak": [
+            "Phys",
+            "Wind",
+            "Elec"
+        ],
+        "RESBase": {
+            "Phys": -0.2,
+            "Fire": 0.2,
+            "Ice": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "Skills": [
+            800303001,
+            800303002,
+            800303003,
+            800303004,
+            800303005,
+            800303006,
+            800303007
+        ],
+        "Rank": "Elite",
+        "Camp": 3,
+        "Icon": "mostericon/Monster_8003030.png",
+        "Figure": "monsterfigure/Monster_8003030.png",
+        "Status": [
+            30020004,
+            280030301,
+            280030302,
+            280030303
+        ],
+        "Csxylic": "SCFragmentumMonsters/8003030"
+    },
     "800303101": {
         "_id": 800303101,
         "Key": "Monster_XP_Elite02_00_Config",
@@ -30064,6 +30186,52 @@ var _monster_2 = {
         ],
         "Csxylic": "SCFragmentumMonsters/8003050"
     },
+    "800305018": {
+        "_id": 800305018,
+        "Key": "Monster_AML_Elite01_01_Config",
+        "Name": "兴风者",
+        "Desc": "在裂界延展中遭遇侵蚀的怪物，在力量的本源发生畸变后拥有了更为灵活的战斗方式。<br>兴风者会利用风的力量协助自己战斗，借助风向射出更为迅猛的箭矢。",
+        "Stats": {
+            "HP": 15.0,
+            "ATK": 22.5,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 10.0
+        },
+        "StatsExtra": {
+            "SPD": 20.0,
+            "Stance": -5.0
+        },
+        "Weak": [
+            "Phys",
+            "Fire",
+            "Ice"
+        ],
+        "RESBase": {
+            "Elec": 0.2,
+            "Wind": 0.4,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "Skills": [
+            800305001,
+            800305002,
+            800305003,
+            800305004,
+            800305005
+        ],
+        "Rank": "Elite",
+        "Camp": 3,
+        "Icon": "mostericon/Monster_8003050.png",
+        "Figure": "monsterfigure/Monster_8003050.png",
+        "Status": [
+            30020003,
+            280130201,
+            280130202
+        ],
+        "Csxylic": "SCFragmentumMonsters/8003050"
+    },
     "801101001": {
         "_id": 801101001,
         "Key": "Monster_AML_Minion01_00_Config",
@@ -30618,6 +30786,78 @@ var _monster_2 = {
             "Phys"
         ],
         "RESBase": {
+            "Ice": 0.2,
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.0,
+        "Skills": [
+            801102001
+        ],
+        "Rank": "Minion",
+        "Camp": 6,
+        "Icon": "mostericon/Monster_8011020.png",
+        "Figure": "monsterfigure/Monster_8011020.png",
+        "Csxylic": "SCAntimatterRegion/8011020"
+    },
+    "801102011": {
+        "_id": 801102011,
+        "Key": "Monster_AML_Minion01_01_Config",
+        "Name": "反重子",
+        "Desc": "「反物质军团」为防止反粒子逸散发生湮灭，制造了两种用于运输的小型离子阱，统称「重子」与「反重子」。<br>「反重子」具备基本的智能，能在战场上回应「虚卒」的意志与召唤，为其开辟道路。",
+        "Stats": {
+            "HP": 0.9,
+            "ATK": 7.2,
+            "DEF": 1.0,
+            "SPD": 83.0,
+            "Stance": 1.0
+        },
+        "StatsExtra": {
+            "SPD": 17.0
+        },
+        "Weak": [
+            "Phys",
+            "Elec"
+        ],
+        "RESBase": {
+            "Fire": 0.2,
+            "Ice": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.0,
+        "Skills": [
+            801102001
+        ],
+        "Rank": "Minion",
+        "Camp": 6,
+        "Icon": "mostericon/Monster_8011020.png",
+        "Figure": "monsterfigure/Monster_8011020.png",
+        "Csxylic": "SCAntimatterRegion/8011020"
+    },
+    "801102012": {
+        "_id": 801102012,
+        "Key": "Monster_AML_Minion01_01_Config",
+        "Name": "反重子",
+        "Desc": "「反物质军团」为防止反粒子逸散发生湮灭，制造了两种用于运输的小型离子阱，统称「重子」与「反重子」。<br>「反重子」具备基本的智能，能在战场上回应「虚卒」的意志与召唤，为其开辟道路。",
+        "Stats": {
+            "HP": 1.1,
+            "ATK": 4.5,
+            "DEF": 1.0,
+            "SPD": 83.0,
+            "Stance": 1.0
+        },
+        "StatsExtra": {
+            "SPD": -8.0
+        },
+        "Weak": [
+            "Phys",
+            "Quantum"
+        ],
+        "RESBase": {
+            "Fire": 0.2,
             "Ice": 0.2,
             "Elec": 0.2,
             "Wind": 0.2,

@@ -1909,7 +1909,7 @@ var _avatarskilltree_ = {
             },
             "Tree3": {
                 "Name": "抵近射击",
-                "Desc": "触发天赋获得【优势口袋】时，恢复 <b><color style='color:#f29e38'>10.0</color></b> 点能量。该效果在获得溢出的【优势口袋】时也会触发。",
+                "Desc": "处于【绝命对峙】并获得【优势口袋】时，恢复 <b><color style='color:#f29e38'>10.0</color></b> 点能量。该效果在获得溢出的【优势口袋】时也会触发。",
                 "Icon": "SkillIcon_1315_SkillTree3"
             }
         }
@@ -1965,7 +1965,7 @@ var _avatarrank_ = {
         "v4": {
             "Rank": 2,
             "Name": "里程碑贩子",
-            "Desc": "触发天赋获得【优势口袋】时，恢复 <b><color style='color:#f29e38'>1.0</color></b> 个战技点，并且击破特攻提高 <b><color style='color:#f29e38'>30.0%</color></b> ，持续 <b><color style='color:#f29e38'>2.0</color></b> 回合。该效果每回合最多触发 <b><color style='color:#f29e38'>1.0</color></b> 次，在获得溢出的【优势口袋】时也会触发。",
+            "Desc": "处于【绝命对峙】并获得【优势口袋】时，恢复 <b><color style='color:#f29e38'>1.0</color></b> 个战技点，并且击破特攻提高 <b><color style='color:#f29e38'>30.0%</color></b> ，持续 <b><color style='color:#f29e38'>2.0</color></b> 回合。该效果单个回合内不可重复触发，在获得溢出的【优势口袋】时也会触发。",
             "Icon": "SkillIcon_1315_Rank2"
         }
     },

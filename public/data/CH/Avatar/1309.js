@@ -1616,7 +1616,7 @@ var _avatarskilltree_ = {
             },
             "Tree2": {
                 "Name": "即兴装饰",
-                "Desc": "处于【协奏】状态时，我方全体发动追加攻击造成的暴击伤害提高 <b><color style='color:#f29e38'>10.0%</color></b> 。",
+                "Desc": "处于【协奏】状态时，我方全体发动追加攻击造成的暴击伤害提高 <b><color style='color:#f29e38'>25.0%</color></b> 。",
                 "Icon": "SkillIcon_1309_SkillTree2"
             },
             "Tree3": {
@@ -1651,7 +1651,7 @@ var _avatarrank_ = {
         "v4": {
             "Rank": 1,
             "Name": "微笑的国度",
-            "Desc": "处于【协奏】状态时，我方目标施放攻击时全属性抗性穿透提高 <b><color style='color:#f29e38'>12.0%</color></b> ，该效果最多叠加 <b><color style='color:#f29e38'>2.0</color></b> 层。",
+            "Desc": "处于【协奏】状态时，我方全体全属性抗性穿透提高 <b><color style='color:#f29e38'>24.0%</color></b> 。",
             "Icon": "SkillIcon_1309_Rank1"
         }
     },
@@ -1677,7 +1677,7 @@ var _avatarrank_ = {
         "v4": {
             "Rank": 2,
             "Name": "两者的午茶",
-            "Desc": "天赋的暴击伤害提高效果额外提高 <b><color style='color:#f29e38'>20.0%</color></b> ，能量恢复效果额外提高 <b><color style='color:#f29e38'>1.0</color></b> 点。",
+            "Desc": "处于【协奏】状态时，我方全体速度提高 <b><color style='color:#f29e38'>16.0%</color></b> 。天赋的能量恢复效果额外提高 <b><color style='color:#f29e38'>1.0</color></b> 点。",
             "Icon": "SkillIcon_1309_Rank2"
         }
     },

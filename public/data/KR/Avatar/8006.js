@@ -138,7 +138,7 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_8005_Normal"
         },
         "v4": {
-            "Name": "흔들리는 예의",
+            "Name": "스윙 댄스 에티켓",
             "MaxLevel": 9,
             "Type": "일반 공격",
             "Tag": "단일 공격",
@@ -1346,7 +1346,7 @@ var _avatarskilltree_ = {
             },
             "Tree2": {
                 "Name": "흐름에 몸을 맡기고",
-                "Desc": "전투 스킬로 가하는 첫 번째 강인성 감소 피해가 추가로 <b><color style='color:#f29e38'>100.0%</color></b> 증가한다",
+                "Desc": "전투 스킬 발동 시, 가하는 첫 번째 강인성 감소 피해가 추가로 <b><color style='color:#f29e38'>100.0%</color></b> 증가한다",
                 "Icon": "SkillIcon_8005_SkillTree2"
             },
             "Tree3": {
@@ -1510,7 +1510,7 @@ var _avatarrank_ = {
         },
         "v4": {
             "Rank": 6,
-            "Name": "내일은 스포트라이트 속에서 휴식을",
+            "Name": "내일은 스포트라이트 아래서 휴식을",
             "Desc": "전투 스킬의 추가 피해 횟수가 <b><color style='color:#f29e38'>2.0</color></b>회 증가한다",
             "Icon": "SkillIcon_8005_Rank6"
         }

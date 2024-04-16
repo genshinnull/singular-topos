@@ -11070,8 +11070,8 @@ var _monsterskill = {
     },
     "302501013": {
         "Key": "SkillP01",
-        "Name": "",
-        "Desc": "",
+        "Name": "Work of Creation",
+        "Desc": "While \"Embryo of Philosophy\" Sunday is in the Im Anfang war die Kraft state, it will immediately take action after every action taken by targets and becomes immune to action delay effects caused by targets. When it becomes Weakness Broken, its action is additionally delayed. Moreover, after one stack of its Toughness is Broken, it applies <u>If We Walk in the Light</u> to targets.",
         "P": "3",
         "SP": 0,
         "EE": [
@@ -11556,7 +11556,7 @@ var _monsterskill = {
     "300303001": {
         "Key": "Skill01",
         "Name": "Cleansing Flagellation",
-        "Desc": "Deals Physical DMG to a single target and slightly delays their action.",
+        "Desc": "Deals Physical DMG to a single target.",
         "P": "1",
         "SP": 10.0,
         "Elem": "Phys",
@@ -11568,7 +11568,7 @@ var _monsterskill = {
     "300303002": {
         "Key": "Skill03",
         "Name": "Admonishment of the Masses",
-        "Desc": "Deals minor Physical DMG to a single target and adjacent targets and slightly delays their action.",
+        "Desc": "Deals minor Physical DMG to a single target and units adjacent to the target.",
         "P": "1",
         "SP": 10.0,
         "Elem": "Phys",
@@ -11611,7 +11611,7 @@ var _monsterskill = {
     "300304002": {
         "Key": "Skill02",
         "Name": "All Is Calm",
-        "Desc": "High chance of inflicting Alien Dream to a single target.",
+        "Desc": "High chance of inflicting <u>Alien Dream</u> to a single target.",
         "P": "1",
         "SP": 10.0,
         "EE": [
@@ -11645,7 +11645,7 @@ var _monsterskill = {
     "300304005": {
         "Key": "Skill05",
         "Name": "Sleep In Heavenly Peace",
-        "Desc": "High chance of inflicting Alien Dream to all targets.",
+        "Desc": "High chance of inflicting <u>Alien Dream</u> to all targets.",
         "P": "1",
         "SP": 15.0,
         "Threat": true,
@@ -11746,13 +11746,6 @@ var _monsterskill = {
         "S": [
             3.0
         ]
-    },
-    "300202002": {
-        "Key": "PassiveSkill02",
-        "Name": "Dreamjolt Prizepool",
-        "Desc": "",
-        "P": "1",
-        "SP": 0
     },
     "300202003": {
         "Key": "Skill01",
@@ -12348,7 +12341,7 @@ var _monsterskill = {
     "300303101": {
         "Key": "Skill01",
         "Name": "Cleansing Flagellation",
-        "Desc": "Deals Physical DMG to a single target and slightly delays their action.",
+        "Desc": "Deals Physical DMG to a single target.",
         "P": "1",
         "SP": 10.0,
         "Elem": "Phys",
@@ -12360,7 +12353,7 @@ var _monsterskill = {
     "300303102": {
         "Key": "Skill03",
         "Name": "Admonishment of the Masses",
-        "Desc": "Deals minor Physical DMG to a single target and adjacent targets and slightly delays their action.",
+        "Desc": "Deals minor Physical DMG to a single target and units adjacent to the target.",
         "P": "1",
         "SP": 10.0,
         "Elem": "Phys",
@@ -12403,7 +12396,7 @@ var _monsterskill = {
     "300304102": {
         "Key": "Skill02",
         "Name": "All Is Calm",
-        "Desc": "High chance of inflicting Alien Dream to a single target.",
+        "Desc": "High chance of inflicting <u>Alien Dream</u> to a single target.",
         "P": "1",
         "SP": 10.0,
         "EE": [
@@ -12437,7 +12430,7 @@ var _monsterskill = {
     "300304105": {
         "Key": "Skill05",
         "Name": "Sleep In Heavenly Peace",
-        "Desc": "High chance of inflicting Alien Dream to all targets.",
+        "Desc": "High chance of inflicting <u>Alien Dream</u> to all targets.",
         "P": "1",
         "SP": 15.0,
         "Threat": true,
@@ -12525,7 +12518,7 @@ var _monsterskill = {
     "302501105": {
         "Key": "Skill05",
         "Name": "Ability 5",
-        "Desc": "Makes all Echoes of Faded Dreams that can take action deal Imaginary DMG to a single target. After using an ability, restores Toughness for Echoes of Faded Dreams.",
+        "Desc": "Makes all Echoes of Faded Dreams that can take action deal Imaginary DMG to a single target. If there are no Echoes of Faded Dreams that can take action, then this ability would fail to launch. After using this ability, restores Toughness for Echoes of Faded Dreams.",
         "P": "1",
         "SP": 0,
         "Threat": true,
@@ -12536,7 +12529,7 @@ var _monsterskill = {
     "302501107": {
         "Key": "SkillP02",
         "Name": "Talent 1",
-        "Desc": "The DMG dealt to the Echoes of Faded Dreams is taken by the Harmonious Choirinstead. When this unit and Echoes of Faded Dreams get Weakness Broken, additionally delays action. For every stack of this unit's Toughness that is broken, applies the Walk in Light state to friendly units.",
+        "Desc": "The DMG dealt to the Echoes of Faded Dreams is completely redistributed to \"Harmonious Choir\" The Great Sunday instead. When this unit and Echoes of Faded Dreams become Weakness Broken, additionally delays action. For every stack of this unit's Toughness that is broken, apply the <u>If We Walk in the Light</u> state to targets.",
         "P": "1",
         "SP": 0,
         "EE": [
@@ -13119,7 +13112,7 @@ var _monsterskill = {
     "300401004": {
         "Key": "Skill02",
         "Name": "Enact, Heed Thy Command",
-        "Desc": "Adds Commandment to the action bar. Every time Commandment acts, dispels all Crowd Control debuffs and Weakness Broken states afflicting the Puppets of the Order on the field and unleashes Dance for Sole Codex. Whenever a Puppet of the Order is Weakness Broken, the Commandment will suffer a slight action delay.",
+        "Desc": "Adds Commandment to the action bar. Every time Commandment acts, dispels all Crowd Control debuffs and Weakness Broken states afflicting the Puppets of the Order on the field and unleashes Dance for Sole Codex. Whenever a Puppet of the Order is Weakness Broken, Commandment will suffer a slight action delay.",
         "P": "2",
         "SP": 0,
         "S": [
@@ -13232,7 +13225,7 @@ var _monsterskill = {
     "300401005": {
         "Key": "Skill05",
         "Name": "Dance for Sole Codex",
-        "Desc": "High chance of inflicting <u>Carousal of Wantonness</u> or <u>Carousal of Revelry</u> to all targets with a high chance of inflicting the Alien Dream state on all targets, dealing massive Physical DMG.",
+        "Desc": "High chance of inflicting <u>Carousal of Wantonness</u> or <u>Carousal of Revelry</u> to all targets with a high chance of inflicting the <u>Alien Dream</u> state on all targets, dealing massive Physical DMG.",
         "P": "2",
         "SP": 0,
         "Threat": true,
@@ -13392,6 +13385,74 @@ var _monsterskill = {
         "P": "2",
         "SP": 0
     },
+    "300202002": {
+        "Key": "PassiveSkill02",
+        "Name": "Dreamjolt Prizepool",
+        "Desc": "When receiving a killing blow from the designated attack type, triggers different effects based on the attack type. When simultaneously receiving attacks of multiple types, the effects will be triggered in the following order of priority: Lost the 50/50!, Hit the Guarantee!, and Here's the Gold!",
+        "P": "1",
+        "SP": 0
+    },
+    "101401301": {
+        "Key": "Skill01",
+        "Name": "",
+        "Desc": "",
+        "P": "1 2",
+        "SP": 15.0,
+        "Elem": "Phys",
+        "S": [
+            3.0
+        ]
+    },
+    "101401302": {
+        "Key": "Skill02",
+        "Name": "",
+        "Desc": "",
+        "P": "1 2",
+        "SP": 15.0,
+        "Elem": "Phys",
+        "S": [
+            3.0,
+            0.5
+        ]
+    },
+    "101401304": {
+        "Key": "Skill04",
+        "Name": "",
+        "Desc": "",
+        "P": "2",
+        "SP": 2.0,
+        "Elem": "Phys",
+        "Threat": true,
+        "S": [
+            0.15,
+            0.2,
+            3.0
+        ]
+    },
+    "101401312": {
+        "Key": "Skill09",
+        "Name": "",
+        "Desc": "",
+        "P": "1 2",
+        "SP": 0,
+        "S": [
+            0.15
+        ]
+    },
+    "101401313": {
+        "Key": "Skill10",
+        "Name": "",
+        "Desc": "",
+        "P": "1",
+        "SP": 0
+    },
+    "101401314": {
+        "Key": "Skill11",
+        "Name": "",
+        "Desc": "",
+        "P": "2",
+        "SP": 0
+    },
     "104201": {
         "Name": "Yunlai Swordsmanship",
         "Desc": "Deals <1> Thunder DMG to a single target.",
@@ -13498,7 +13559,7 @@ var _monsterskill = {
 var _ee = {
     "23025011": {
         "N": "Alien Dream",
-        "D": "Cannot take action. Regenerate a minor amount of HP and Energy every turn. When attacked, greatly increases the amount of DMG received, then dispels the Alien Dream state."
+        "D": "Cannot take action within a certain number of turns and regenerates minor amounts of HP at the start of every turn. When this unit is attacked, greatly increase the DMG it takes. Getting attacked dispels the Alien Dream state."
     },
     "23003052": {
         "N": "Carousal of Revelry",
@@ -13509,7 +13570,7 @@ var _ee = {
         "D": "Takes Wind DMG at the start of each turn for a certain number of turns."
     },
     "23025014": {
-        "N": "",
-        "D": ""
+        "N": "If We Walk in the Light",
+        "D": "A Shield that absorbs DMG taken by all allies. Before the Shield is depleted or its effect expires, enemy targets' attacks won't reduce the Shielded allies' HP."
     }
 }

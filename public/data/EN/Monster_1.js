@@ -2470,7 +2470,7 @@ var _monster = {
         "_id": 1014013,
         "Key": "Monster_W1_Svarog_00_Config_Fever",
         "Name": "Svarog",
-        "Desc": "A complete projection produced by compromised codes. The referenced entity is an ancient relic from the Old World, that was originally used as an automated control unit by the Geomarrow Development Group. Unlike the vast majority of machines that lack intellect and can only act on command, Svarog is capable of much more complex thinking.<br>In battle, Svarog (Complete) can summon various machines as well as a robot arm unit to grab and control enemies while unleashing devastating strikes.",
+        "Desc": "This ancient relic from the Old World was an automated control unit left behind during the times of the Geomarrow Development Group. Unlike other mindless machines that could only receive instructions, Svarog is capable of complex thoughts.<br>In battle, Svarog summons mechanical arms to grab and control his enemies, delivering devastating attacks.",
         "Stats": {
             "HP": 7.5,
             "ATK": 18.0,
@@ -2495,23 +2495,19 @@ var _monster = {
             "Confine": 0.75,
             "Entangle": 0.75
         },
-        "HPCount": 3,
+        "HPCount": 2,
         "Skills": [
-            101401101,
-            101401102,
-            101401104,
-            101401107,
-            101401112,
-            101401113,
-            101401114
+            101401301,
+            101401302,
+            101401304,
+            101401312,
+            101401313,
+            101401314
         ],
         "Rank": "LittleBoss",
         "Camp": 0,
         "Icon": "mostericon/Monster_1004020.png",
-        "Figure": "monsterfigure/Monster_1014010.png",
-        "Status": [
-            30010006
-        ]
+        "Figure": "monsterfigure/Monster_1014010.png"
     },
     "1022010": {
         "_id": 1022010,
@@ -5255,7 +5251,7 @@ var _monster = {
         "_id": 3003022,
         "Key": "Monster_W2_Beast02_01_Config_RLElite",
         "Name": "Dreamjolt Troupe's Sweet Gorilla (Bug)",
-        "Desc": "A false projection produced by compromised codes. The referenced entity is Penacony's service machinery that got out of control due to the emotional interference in the Dreamscape.<br>Originally a transport robot of SoulGlad, it is still carrying the burden of the delicacy after losing control while launching its gift to guests passing by.",
+        "Desc": "A false projection produced by compromised codes. The referenced entity is one Penacony's service machinery that got out of control due to the emotional interference in the Dreamscape.<br>Originally a transport robot of SoulGlad, it is still carrying the burden of the delicacy after losing control while launching its gift to guests passing by.",
         "Stats": {
             "HP": 21.0,
             "ATK": 18.0,
@@ -5329,7 +5325,7 @@ var _monster = {
         "Name": "\"Past Confined and Caged\"",
         "Desc": "An artist playing the role of the prisoner in the Sweet Dreams Troupe. It should be performing in the Charmony Festival, but it is now bound by Order and keeps performing scenes of the \"Past.\" The bygone days form endless chains that light calm flames within the cage, using the candlelight to attract the powerful ones who control the prison.",
         "Stats": {
-            "HP": 33.0,
+            "HP": 11.0,
             "ATK": 18.0,
             "DEF": 1.0,
             "SPD": 90.0,
@@ -5405,7 +5401,7 @@ var _monster = {
         "Name": "\"Tomorrow in Harmonious Chords\"",
         "Desc": "A musician responsible for playing the harmonious tune in the Sweet Dreams Troupe. It should be playing in the Charmony Festival, but it is now bound by Order and keeps performing scenes of the \"Future.\" Posterity is an eternal song where hope for happiness forms on the string and uses the instrument's music to call for the sovereign who composed the song.",
         "Stats": {
-            "HP": 33.0,
+            "HP": 11.0,
             "ATK": 18.0,
             "DEF": 1.0,
             "SPD": 90.0,
@@ -5481,7 +5477,7 @@ var _monster = {
         "Name": "\"Present Inebriated in Revelry\"",
         "Desc": "A waiter responsible for entertaining the guests in the Sweet Dreams Troupe. It should be serving in the Charmony Festival, but it is now bound by Order and keeps performing scenes of the \"Present.\" The contemporaneous is an all-night revelry where longing for joy swirls in goblets and the finest wine is offered to the master who set up the feast.",
         "Stats": {
-            "HP": 33.0,
+            "HP": 11.0,
             "ATK": 18.0,
             "DEF": 1.0,
             "SPD": 110.0,
@@ -5584,7 +5580,7 @@ var _monster = {
         "_id": 3012010,
         "Key": "Monster_W3_TV_01_Config",
         "Name": "Memory Zone Meme \"Something In The Mirror\"",
-        "Desc": "A manifestation containing specific cognitions, accumulated from the subconscious fragments in the Memory Zone.<br>Life forms use mirrors to understand the world and build their self-cognition. The shapeless memetic entity reflects in the mirror, leaving behind ever-shifting mirages.",
+        "Desc": "An entity imbued with specific cognition, formed by the accumulation of subconscious fragments in the Memory Zone.<br>Life forms use mirrors to understand the world and build their self-cognition. The shapeless memetic entity reflects in the mirror, leaving behind ever-shifting mirages.",
         "Stats": {
             "HP": 1.6,
             "ATK": 18.0,
@@ -5616,7 +5612,7 @@ var _monster = {
         "_id": 3012020,
         "Key": "Monster_W3_Clock_01_Config",
         "Name": "Memory Zone Meme \"Heartbreaker\"",
-        "Desc": "An entity that bears certain cognitions formed from an accruement of subconscious fragments in the Memory Zone.<br>Life is parceled in impenetrable barriers, obstructing the intrusion of the alien. But beneath that ironclad shell, there is a region both nameless and fragile.",
+        "Desc": "An entity imbued with specific cognition, formed by the accumulation of subconscious fragments in the Memory Zone.<br>Life is parceled in impenetrable barriers, obstructing the intrusion of the alien. But beneath that ironclad shell, there is a region both nameless and fragile.",
         "Stats": {
             "HP": 1.4,
             "ATK": 18.0,
@@ -5762,7 +5758,7 @@ var _monster = {
         "_id": 3013010,
         "Key": "Monster_W3_Dinosaur_01_Config",
         "Name": "Memory Zone Meme \"Shell of Faded Rage\"",
-        "Desc": "Entities imbued with specific cognition, accumulated from fragments of the subconscious in the Memory Zone.<br>Memories of anguish burn like flames, scorching the heart. When the suffering fades away, the life born from resentment will rise from the ashes, accumulating boundless fury.",
+        "Desc": "An entity imbued with specific cognition, formed by the accumulation of subconscious fragments in the Memory Zone.<br>Memories of anguish burn like flames, scorching the heart. When the suffering fades away, the life born from resentment will rise from the ashes, accumulating boundless fury.",
         "Stats": {
             "HP": 14.0,
             "ATK": 18.0,
@@ -5801,7 +5797,7 @@ var _monster = {
         "_id": 3013011,
         "Key": "Monster_W3_Dinosaur_01_Config",
         "Name": "Memory Zone Meme \"Shell of Faded Rage\"",
-        "Desc": "Entities imbued with specific cognition, accumulated from fragments of the subconscious in the Memory Zone.<br>Memories of anguish burn like flames, scorching the heart. When the suffering fades away, the life born from resentment will rise from the ashes, accumulating boundless fury.",
+        "Desc": "An entity imbued with specific cognition, formed by the accumulation of subconscious fragments in the Memory Zone.<br>Memories of anguish burn like flames, scorching the heart. When the suffering fades away, the life born from resentment will rise from the ashes, accumulating boundless fury.",
         "Stats": {
             "HP": 18.0,
             "ATK": 18.0,
@@ -5843,7 +5839,7 @@ var _monster = {
         "_id": 3014020,
         "Key": "Monster_W3_Death_00_Config",
         "Name": "Memory Zone Meme \"Something Unto Death\"",
-        "Desc": "Entity imbued with specific cognition, accumulated from fragments of the subconscious in the Memory Zone.<br>A mysterious and dangerous Memory Zone Meme, seen as the \"death\" that shouldn't exist in dreams. Its sinister shadow wanders within the Twelve Hours, bringing unforeseen calamity wherever it goes. It spreads misfortune like a sharp blade, casting a shadow of death over beautiful dreams.",
+        "Desc": "An entity imbued with specific cognition, formed by the accumulation of subconscious fragments in the Memory Zone.<br>A mysterious and dangerous Memory Zone Meme, seen as the \"death\" that shouldn't exist in dreams. Its sinister shadow wanders within the Twelve Hours, bringing unforeseen calamity wherever it goes. It spreads misfortune like a sharp blade, casting a shadow of death over beautiful dreams.",
         "Stats": {
             "HP": 22.0,
             "ATK": 18.0,
@@ -5894,7 +5890,7 @@ var _monster = {
         "_id": 3014021,
         "Key": "Monster_W3_Death_00_Config",
         "Name": "Memory Zone Meme \"Something Unto Death\" (Projection)",
-        "Desc": "Entity imbued with specific cognition, accumulated from fragments of the subconscious in the Memory Zone.<br>A mysterious and dangerous Memory Zone Meme, seen as the \"death\" that shouldn't exist in dreams. Its sinister shadow wanders within the Twelve Hours, bringing unforeseen calamity wherever it goes. It spreads misfortune like a sharp blade, casting a shadow of death over beautiful dreams.",
+        "Desc": "An entity imbued with specific cognition, formed by the accumulation of subconscious fragments in the Memory Zone.<br>A mysterious and dangerous Memory Zone Meme, seen as the \"death\" that shouldn't exist in dreams. Its sinister shadow wanders within the Twelve Hours, bringing unforeseen calamity wherever it goes. It spreads misfortune like a sharp blade, casting a shadow of death over beautiful dreams.",
         "Stats": {
             "HP": 22.0,
             "ATK": 18.0,
@@ -5944,7 +5940,7 @@ var _monster = {
         "_id": 3014022,
         "Key": "Monster_W3_Death_00_Config_RLBoss",
         "Name": "Memory Zone Meme \"Something Unto Death\" (Complete)",
-        "Desc": "A complete projection produced by compromised codes. The referenced entity is an entity imbued with specific cognition, accumulated from fragments of the subconscious in the Memory Zone.<br>A mysterious and dangerous Memory Zone Meme, seen as the \"Death\" that shouldn't exist in dreams. Its sinister shadow wanders within the Twelve Hours, bringing unforeseen calamity wherever it goes. It spreads misfortune like a sharp blade, casting a shadow of death over beautiful dreams.",
+        "Desc": "A complete projection produced by compromised codes. The referenced entity is one that is imbued with specific cognition, formed by the accumulation of subconscious fragments in the Memory Zone.<br>A mysterious and dangerous Memory Zone Meme, seen as the \"Death\" that shouldn't exist in dreams. Its sinister shadow wanders within the Twelve Hours, bringing unforeseen calamity wherever it goes. It spreads misfortune like a sharp blade, casting a shadow of death over beautiful dreams.",
         "Stats": {
             "HP": 11.0,
             "ATK": 18.0,
@@ -10243,6 +10239,7 @@ var _monsterlist = [
     102201011,
     102201012,
     102201013,
+    102201014,
     1022020,
     102202001,
     102202002,
@@ -10269,6 +10266,7 @@ var _monsterlist = [
     102202023,
     102202024,
     102202025,
+    102202026,
     1023010,
     102301001,
     102301002,
@@ -10824,6 +10822,7 @@ var _monsterlist = [
     800303015,
     800303016,
     800303017,
+    800303018,
     8003031,
     800303101,
     8003040,
@@ -10856,6 +10855,7 @@ var _monsterlist = [
     800305012,
     800305015,
     800305017,
+    800305018,
     8003051,
     8003052,
     8011010,
@@ -10877,6 +10877,8 @@ var _monsterlist = [
     801102007,
     801102008,
     801102009,
+    801102011,
+    801102012,
     8012010,
     801201001,
     801201002,
@@ -11845,7 +11847,7 @@ var _status = {
     "230250105": {
         "Name": "Alien Dream",
         "Modifier": "MCommon_CTRL_Sleep",
-        "Desc": "Cannot take action. Regenerate minor amounts of HP and Energy every turn. When this unit is attacked, greatly increase the DMG it takes, then dispel the Alien Dream state.",
+        "Desc": "Cannot take action within a certain number of turns and regenerates minor amounts of HP at the start of every turn. When this unit is attacked, greatly increase the DMG it takes. Getting attacked dispels the Alien Dream state.",
         "Type": "Debuff"
     }
 }

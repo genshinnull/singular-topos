@@ -4224,7 +4224,7 @@ var _blessingextra = {
     },
     "23025011": {
         "Name": "Alien Dream",
-        "Desc": "Cannot take action. Regenerate a minor amount of HP and Energy every turn. When attacked, greatly increases the amount of DMG received, then dispels the Alien Dream state."
+        "Desc": "Cannot take action within a certain number of turns and regenerates minor amounts of HP at the start of every turn. When this unit is attacked, greatly increase the DMG it takes. Getting attacked dispels the Alien Dream state."
     },
     "10000011": {
         "Name": "Crowd Control debuff",
@@ -4239,8 +4239,8 @@ var _blessingextra = {
         "Desc": "Takes Lightning DMG at the beginning of each turn for a certain number of turns."
     },
     "23025014": {
-        "Name": "",
-        "Desc": ""
+        "Name": "If We Walk in the Light",
+        "Desc": "A Shield that absorbs DMG taken by all allies. Before the Shield is depleted or its effect expires, enemy targets' attacks won't reduce the Shielded allies' HP."
     },
     "10000015": {
         "Name": "Super Break DMG",
