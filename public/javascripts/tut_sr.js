@@ -27,26 +27,94 @@ $(function () {
         popLinks(lang)
     })
 
-    begin()
+    let script_computer = document.createElement('script')
+    script_computer.src = '/data/' + lang3 + '/Tutorial.js'
+    document.head.append(script_computer)
+    script_computer.onload = begin
 
     function begin() {
+        
+        isNew = _ver[0].Type
 
         $('container').render({
-            div: [
-                {
-                    h4: {'CH': '敬请期待', 'EN': 'Coming Soon'}[lang],
-                    style: {
-                        'font-weight': 'bold',
-                        'text-align': 'center',
-                        'font-size': '23px'
+            template: {
+                div: [
+                    {
+                        section: '',
+                        class: 'rar'
+                    },
+                    {
+                        hr: ''
+                    },
+                    {
+                        div: [],
+                        class: 'area'
                     }
-                }
-            ],
-            class: 'content'
+                ],
+                class: 'content'
+            }
         })
+
+        _ver.forEach(function (o, j) {
+            $('.rar').render({
+                schedule: o.Name,
+                class: (o.Type == isNew) ? 'active' : '',
+                a: {
+                    'data-id': o.Type
+                }
+            },)
+        })
+
+        renderTut()
 
         $('body').addClass('bg')
 
+    }
+
+    $('body').on('click', '.rar schedule', function () {
+        if ($(this).hasClass('active')) {
+            return;
+        }
+        isNew = $(this).attr('data-id')
+        $(this).addClass('active').siblings('schedule').removeClass('active');
+        renderTut()
+    })
+
+    function renderTut() {
+        $('.area').empty()
+        _tut.forEach(function (t, i) {
+            if (t.Type.toString() != isNew) return
+            $('.area').render({
+                div: [
+                    {
+                        p: t.Name,
+                        class: 'event-name'
+                    },
+                    {
+                        div: {
+                            div: [
+                                {
+                                    img: function (k) {
+                                        return imgpre + 'images/tutorialpic/' + k.data.Image
+                                    },
+                                    class: 'tut_img'
+                                },
+                                {
+                                    p: function (k) {
+                                        return k.data.Desc.replaceAll("#", "</color>").replaceAll("@", "<color style='color:#f29e38;'>")
+                                    },
+                                    class: 'tut_p'
+                                }
+                            ],
+                            class: 'tut',
+                            data: t.Tuts
+                        },
+                        class: 'event-tut'
+                    },
+                ],
+                class: 'a_section'
+            })
+        })
     }
 
 })
