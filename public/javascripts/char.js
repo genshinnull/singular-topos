@@ -712,7 +712,7 @@ $(function () {
     })
 
     function renderUp() {
-        $('.up_data').render({
+        $('.up_data').empty().render({
             div: [
                 {
                     div: [
@@ -811,6 +811,7 @@ $(function () {
     }
 
     function renderHN() {
+        $('.hn_data').empty()
         for (const [i, t] of Object.entries(_changelog2)) {
             if (_search_avatar[i] != undefined) {
                 var tname = _avatar[_search_avatar[i]].Name
