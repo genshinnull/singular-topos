@@ -2961,7 +2961,7 @@ $(function () {
     }
 
     function plus(n) {
-        return '＋<color style="font-size:0.86em;position:relative;top:-0.6px">' + n + '</color>'
+        return '<color style="font-size:0.86em;position:relative">＋' + n + '</color>'
     }
 
 })
