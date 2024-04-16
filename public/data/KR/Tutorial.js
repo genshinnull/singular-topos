@@ -8,7 +8,7 @@ var _tut = [
         "Tuts": [
             {
                 "Image": "TutorialPage_605401.png",
-                "Desc": "발사 키를 {LAYOUT_MOBILE#터치하면}{LAYOUT_CONTROLLER#누르면}{LAYOUT_KEYBOARD#클릭하면} 하누 형제가 궤도 반대편을 향해 공격합니다. 적 또는 장애물을 명중하면 @「액션신」#을 발동하고, 잠시 무적 상태에 진입합니다"
+                "Desc": "발사 키를 클릭하면 하누 형제가 궤도 반대편을 향해 공격합니다. 적 또는 장애물을 명중하면 @「액션신」#을 발동하고, 잠시 무적 상태에 진입합니다"
             },
             {
                 "Image": "TutorialPage_605402.png",

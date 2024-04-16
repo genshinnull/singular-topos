@@ -300,7 +300,7 @@ var _tut = [
         "Tuts": [
             {
                 "Image": "TutorialPage_ReshaGuide01.png",
-                "Desc": "{LAYOUT_MOBILE#Tap}{LAYOUT_CONTROLLER#Press}{LAYOUT_KEYBOARD#Click} the button on the tracks and select the challenge arena to go to."
+                "Desc": "Click the button on the tracks and select the challenge arena to go to."
             }
         ],
         "Type": 2,
@@ -313,7 +313,7 @@ var _tut = [
         "Tuts": [
             {
                 "Image": "TutorialPage_ReshaGuide01.png",
-                "Desc": "{LAYOUT_MOBILE#Tap}{LAYOUT_CONTROLLER#Press}{LAYOUT_KEYBOARD#Click} the button on the tracks and select the challenge arena to go to."
+                "Desc": "Click the button on the tracks and select the challenge arena to go to."
             },
             {
                 "Image": "TutorialPage_ReshaGuide02.png",
@@ -526,7 +526,7 @@ var _tut = [
             },
             {
                 "Image": "TutorialPage_930502.png",
-                "Desc": "Secrets are divided into @Trailblaze Secrets# and @Aeon Secrets#.<br>{LAYOUT_MOBILE#Tap}{LAYOUT_CONTROLLER#Press}{LAYOUT_KEYBOARD#Click} Trailblaze Secrets to view their trigger criteria.<br>Aeon Secrets can only be unlocked after collecting all Trailblaze Secrets on the same Plane."
+                "Desc": "Secrets are divided into @Trailblaze Secrets# and @Aeon Secrets#.<br>Click Trailblaze Secrets to view their trigger criteria.<br>Aeon Secrets can only be unlocked after collecting all Trailblaze Secrets on the same Plane."
             }
         ],
         "Type": 4,
