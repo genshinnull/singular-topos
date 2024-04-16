@@ -339,7 +339,7 @@ $(function () {
         $('.cl_data').empty()
         var vn = cl_vers[v]
         var vo = cl_vers[v - 1]
-        _diff_avatar.forEach(function (i) {
+        _diff_avatar.forEach(function (i, j) {
             var tname = _avatar[_search_avatar[i]].Name
             var tcolor = _avatar[_search_avatar[i]].Element
             var ticon = _avatar[_search_avatar[i]].Path
@@ -356,7 +356,7 @@ $(function () {
                                 class: 'head_left_',
                             },
                             {
-                                p: tname + '<span>＋</span>',
+                                p: tname + `<span id='1_${j}' style='white-space:pre;'></span>`,
                                 style: {
                                     color: tcolor ? ('#' + elemcolor[tcolor]) : '',
                                     'margin-left': '10px'
@@ -384,8 +384,9 @@ $(function () {
                 ],
                 class: 'a_section'
             })
+            $(`#1_${j}`).html(plus(shows.length))
         })
-        _diff_weapon.forEach(function (i) {
+        _diff_weapon.forEach(function (i, j) {
             var tname = _weapon[_search_weapon[i]].Name
             var ticon = _weapon[_search_weapon[i]].Path
             var shows_1 = _changelog_avatar[i] ? _changelog_avatar[i][vn] : []
@@ -401,7 +402,7 @@ $(function () {
                                 class: 'head_left_',
                             },
                             {
-                                p: tname + '<span>＋</span>',
+                                p: tname + `<span id='2_${j}' style='white-space:pre;'></span>`,
                                 style: {
                                     'margin-left': '10px'
                                 },
@@ -428,6 +429,7 @@ $(function () {
                 ],
                 class: 'a_section'
             })
+            $(`#2_${j}`).html(plus(shows.length))
         })
         var imgpath = [
             imgpre + 'images/GCG_UI/Monster.png',
@@ -435,7 +437,7 @@ $(function () {
             imgpre + 'images/Misc/IconAvatarRelic.png'
         ]
         var added = _changelog_veradd[vn] ? _changelog_veradd[vn] : []
-        added.forEach(function (t) {
+        added.forEach(function (t, j) {
             if (!t._id) {
                 $('.cl_data').render({
                     div: [
@@ -446,7 +448,7 @@ $(function () {
                                     class: 'head_left_',
                                 },
                                 {
-                                    p: t.Name + '<span>＋</span>',
+                                    p: t.Name + `<span id='3_${j}' style='white-space:pre;'></span>`,
                                     style: {
                                         'margin-left': '10px'
                                     },
@@ -473,6 +475,7 @@ $(function () {
                     ],
                     class: 'a_section'
                 })
+                $(`#3_${j}`).html(plus(t.Notes.length))
             } else {
                 $('.cl_data').render({
                     div: [
@@ -483,7 +486,7 @@ $(function () {
                                     class: 'head_left_',
                                 },
                                 {
-                                    p: t.Name + '<span>＋</span>',
+                                    p: t.Name + `<span id='4_${j}' style='white-space:pre;'></span>`,
                                     style: {
                                         'margin-left': '10px'
                                     },
@@ -497,46 +500,48 @@ $(function () {
                                 {
                                     p: '<b>ID ' + t._id + '</b>',
                                     style: {
-                                        'margin-top': '20px'
+                                        'margin-top': '5px'
                                     },
                                 },
                                 {
-                                    p: `<img src="${imgpre + 'images/Misc/_HP.png'}" class="climg"> ` + t.HP[0] + ` <color style='color:#f29e38'><color style="margin-left:5px;margin-right:5px">→</color></color> ` + t.HP[1],
+                                    p: t.HP ? (`<img src="${imgpre + 'images/Misc/_HPBIG.png'}" class="climg_"> <b>` + t.HP[0] + `</b> <color style='color:#f29e38'><color style="margin-left:5px;margin-right:5px">→</color></color> <b>` + t.HP[1] + '</b>') : '',
                                     style: {
-                                        'margin-top': '20px'
+                                        'margin-top': '5px'
                                     },
                                     when: t.HP
                                 },
                                 {
-                                    p: `<img src="${imgpre + 'images/Misc/_SPD.png'}" class="climg"> Lv95 ` + (t.SPD[0] * 1.2).toFixed(0) + ` <color style='color:#f29e38'><color style="margin-left:5px;margin-right:5px">→</color></color> ` + (t.SPD[1] * 1.2).toFixed(0),
+                                    p: t.SPD ? (`<img src="${imgpre + 'images/Misc/_SPDBIG.png'}" class="climg_"> <b>` + (t.SPD[0] * 1.2).toFixed(0) + `</b> <color style='color:#f29e38'><color style="margin-left:5px;margin-right:5px">→</color></color> <b>` + (t.SPD[1] * 1.2).toFixed(0) + '</b><color style="margin-left:8px">(Lv82)</color>') : '',
                                     style: {
-                                        'margin-top': '20px'
-                                    },
-                                    when: t.SPD && (t.Rank == 0)
-                                },
-                                {
-                                    p: `<img src="${imgpre + 'images/Misc/_SPD.png'}" class="climg"> Lv82 ` + (t.SPD[0] * 1.32).toFixed(0) + ` <color style='color:#f29e38'><color style="margin-left:5px;margin-right:5px">→</color></color> ` + (t.SPD[1] * 1.32).toFixed(0),
-                                    style: {
-                                        'margin-top': '20px'
+                                        'margin-top': '5px'
                                     },
                                     when: t.SPD && (t.Rank == 1)
                                 },
                                 {
+                                    p: t.SPD ? (`<img src="${imgpre + 'images/Misc/_SPDBIG.png'}" class="climg_"> <b>` + (t.SPD[0] * 1.32).toFixed(0) + `</b> <color style='color:#f29e38'><color style="margin-left:5px;margin-right:5px">→</color></color> <b>` + (t.SPD[1] * 1.32).toFixed(0) + '</b><color style="margin-left:8px">(Lv95)</color>') : '',
+                                    style: {
+                                        'margin-top': '5px'
+                                    },
+                                    when: t.SPD && (t.Rank == 0)
+                                },
+                                {
                                     p: function (o) {
+                                        if (!t.Stance) return
+                                        if (!t.Stance.length) return
                                         var out_o = ""
                                         t.Stance[0][1].forEach(function (s) {
-                                            out_o += `<img src="${imgpre}images/Element/${av_data.s}.png" class="climg_">`
+                                            out_o += `<img src="${imgpre}images/Element/${s}.png" class="climg_">`
                                         })
                                         out_o += ' <b>' + t.Stance[0][0].toFixed(0) + '</b> '
                                         var out_n = ""
                                         t.Stance[1][1].forEach(function (s) {
-                                            out_n += `<img src="${imgpre}images/Element/${av_data.s}.png" class="climg_">`
+                                            out_n += `<img src="${imgpre}images/Element/${s}.png" class="climg_">`
                                         })
                                         out_n += ' <b>' + t.Stance[1][0].toFixed(0) + '</b> '
                                         return out_o + ` <color style='color:#f29e38'><color style="margin-left:5px;margin-right:5px">→</color></color> ` + out_n
                                     },
                                     style: {
-                                        'margin-top': '20px'
+                                        'margin-top': '5px'
                                     },
                                     when: t.Stance
                                 }
@@ -549,6 +554,11 @@ $(function () {
                     ],
                     class: 'a_section'
                 })
+                var cnt_ = 0
+                if (t.HP) cnt_ += 1
+                if (t.SPD) cnt_ += 1
+                if (t.Stance) cnt_ += 1
+                $(`#4_${j}`).html(plus(cnt_))
             }
         })
     }
@@ -2948,6 +2958,10 @@ $(function () {
         if (!window.location.hash.includes("_")) {
             returnMain()
         }
+    }
+
+    function plus(n) {
+        return '＋<color style="font-size:0.86em;position:relative;top:-0.6px">' + n + '</color>'
     }
 
 })
