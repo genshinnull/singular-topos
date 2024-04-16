@@ -4744,11 +4744,7 @@ var _AvatarPromoteConfig = {
             "EN": "Brittany Lauda",
             "RU": "Brittany Lauda",
             "JP": "Brittany Lauda",
-            "KR": "Brittany Lauda",
-            "DE": "Brittany Lauda",
-            "FR": "Brittany Lauda",
-            "SP": "Brittany Lauda",
-            "PT": "Brittany Lauda"
+            "KR": "Brittany Lauda"
         }
     },
     "Liuyun": {
@@ -4801,11 +4797,7 @@ var _AvatarPromoteConfig = {
             "EN": "Stephanie Panisello",
             "RU": "Stephanie Panisello",
             "JP": "Stephanie Panisello",
-            "KR": "Stephanie Panisello",
-            "DE": "Stephanie Panisello",
-            "FR": "Stephanie Panisello",
-            "SP": "Stephanie Panisello",
-            "PT": "Stephanie Panisello"
+            "KR": "Stephanie Panisello"
         }
     },
     "Gaming": {
@@ -4858,11 +4850,7 @@ var _AvatarPromoteConfig = {
             "EN": "Caleb Yen",
             "RU": "Caleb Yen",
             "JP": "Caleb Yen",
-            "KR": "Caleb Yen",
-            "DE": "Caleb Yen",
-            "FR": "Caleb Yen",
-            "SP": "Caleb Yen",
-            "PT": "Caleb Yen"
+            "KR": "Caleb Yen"
         }
     },
     "Navia": {
@@ -4915,11 +4903,7 @@ var _AvatarPromoteConfig = {
             "EN": "Brenna Larsen",
             "RU": "Brenna Larsen",
             "JP": "Brenna Larsen",
-            "KR": "Brenna Larsen",
-            "DE": "Brenna Larsen",
-            "FR": "Brenna Larsen",
-            "SP": "Brenna Larsen",
-            "PT": "Brenna Larsen"
+            "KR": "Brenna Larsen"
         }
     },
     "Chevreuse": {
@@ -4972,11 +4956,7 @@ var _AvatarPromoteConfig = {
             "EN": "Erica Lindbeck",
             "RU": "Erica Lindbeck",
             "JP": "Erica Lindbeck",
-            "KR": "Erica Lindbeck",
-            "DE": "Erica Lindbeck",
-            "FR": "Erica Lindbeck",
-            "SP": "Erica Lindbeck",
-            "PT": "Erica Lindbeck"
+            "KR": "Erica Lindbeck"
         }
     },
     "Furina": {
@@ -5029,11 +5009,7 @@ var _AvatarPromoteConfig = {
             "EN": "Amber Lee Connors",
             "RU": "Amber Lee Connors",
             "JP": "Amber Lee Connors",
-            "KR": "Amber Lee Connors",
-            "DE": "Amber Lee Connors",
-            "FR": "Amber Lee Connors",
-            "SP": "Amber Lee Connors",
-            "PT": "Amber Lee Connors"
+            "KR": "Amber Lee Connors"
         }
     },
     "Charlotte": {
@@ -5086,11 +5062,7 @@ var _AvatarPromoteConfig = {
             "EN": "Maya Aoki Tuttle",
             "RU": "Maya Aoki Tuttle",
             "JP": "Maya Aoki Tuttle",
-            "KR": "Maya Aoki Tuttle",
-            "DE": "Maya Aoki Tuttle",
-            "FR": "Maya Aoki Tuttle",
-            "SP": "Maya Aoki Tuttle",
-            "PT": "Maya Aoki Tuttle"
+            "KR": "Maya Aoki Tuttle"
         }
     },
     "Neuvillette": {
@@ -5143,11 +5115,7 @@ var _AvatarPromoteConfig = {
             "EN": "Ray Chase",
             "RU": "Ray Chase",
             "JP": "Ray Chase",
-            "KR": "Ray Chase",
-            "DE": "Ray Chase",
-            "FR": "Ray Chase",
-            "SP": "Ray Chase",
-            "PT": "Ray Chase"
+            "KR": "Ray Chase"
         }
     },
     "Wriothesley": {
@@ -5200,11 +5168,7 @@ var _AvatarPromoteConfig = {
             "EN": "Joe Zieja",
             "RU": "Joe Zieja",
             "JP": "Joe Zieja",
-            "KR": "Joe Zieja",
-            "DE": "Joe Zieja",
-            "FR": "Joe Zieja",
-            "SP": "Joe Zieja",
-            "PT": "Joe Zieja"
+            "KR": "Joe Zieja"
         }
     },
     "Freminet": {
@@ -5257,11 +5221,7 @@ var _AvatarPromoteConfig = {
             "EN": "Paul Castro Jr.",
             "RU": "Paul Castro Jr.",
             "JP": "Paul Castro Jr.",
-            "KR": "Paul Castro Jr.",
-            "DE": "Paul Castro Jr.",
-            "FR": "Paul Castro Jr.",
-            "SP": "Paul Castro Jr.",
-            "PT": "Paul Castro Jr."
+            "KR": "Paul Castro Jr."
         }
     },
     "Liney": {
@@ -5314,11 +5274,7 @@ var _AvatarPromoteConfig = {
             "EN": "Daman Mills",
             "RU": "Daman Mills",
             "JP": "Daman Mills",
-            "KR": "Daman Mills",
-            "DE": "Daman Mills",
-            "FR": "Daman Mills",
-            "SP": "Daman Mills",
-            "PT": "Daman Mills"
+            "KR": "Daman Mills"
         }
     },
     "Linette": {
@@ -5371,11 +5327,7 @@ var _AvatarPromoteConfig = {
             "EN": "Anairis Quiñones",
             "RU": "Anairis Quiñones",
             "JP": "Anairis Quiñones",
-            "KR": "Anairis Quiñones",
-            "DE": "Anairis Quiñones",
-            "FR": "Anairis Quiñones",
-            "SP": "Anairis Quiñones",
-            "PT": "Anairis Quiñones"
+            "KR": "Anairis Quiñones"
         }
     },
     "Baizhuer": {
@@ -5428,11 +5380,7 @@ var _AvatarPromoteConfig = {
             "EN": "Sean Durrie & Xanthe Huynh",
             "RU": "Sean Durrie & Xanthe Huynh",
             "JP": "Sean Durrie&Xanthe Huynh",
-            "KR": "Sean Durrie & Xanthe Huynh",
-            "DE": "Sean Durrie & Xanthe Huynh",
-            "FR": "Sean Durrie & Xanthe Huynh",
-            "SP": "Sean Durrie & Xanthe Huynh",
-            "PT": "Sean Durrie & Xanthe Huynh"
+            "KR": "Sean Durrie & Xanthe Huynh"
         }
     },
     "Kaveh": {
@@ -5485,11 +5433,7 @@ var _AvatarPromoteConfig = {
             "EN": "Ben Balmaceda",
             "RU": "Ben Balmaceda",
             "JP": "Ben Balmaceda",
-            "KR": "Ben Balmaceda",
-            "DE": "Ben Balmaceda",
-            "FR": "Ben Balmaceda",
-            "SP": "Ben Balmaceda",
-            "PT": "Ben Balmaceda"
+            "KR": "Ben Balmaceda"
         }
     },
     "Mika": {
@@ -5542,11 +5486,7 @@ var _AvatarPromoteConfig = {
             "EN": "Robb Moreira",
             "RU": "Robb Moreira",
             "JP": "Robb Moreira",
-            "KR": "Robb Moreira",
-            "DE": "Robb Moreira",
-            "FR": "Robb Moreira",
-            "SP": "Robb Moreira",
-            "PT": "Robb Moreira"
+            "KR": "Robb Moreira"
         }
     },
     "Dehya": {
@@ -5599,11 +5539,7 @@ var _AvatarPromoteConfig = {
             "EN": "Amber May",
             "RU": "Amber May",
             "JP": "Amber May",
-            "KR": "Amber May",
-            "DE": "Amber May",
-            "FR": "Amber May",
-            "SP": "Amber May",
-            "PT": "Amber May"
+            "KR": "Amber May"
         }
     },
     "Alhatham": {
@@ -5656,11 +5592,7 @@ var _AvatarPromoteConfig = {
             "EN": "Nazeeh Tarsha",
             "RU": "Nazeeh Tarsha",
             "JP": "Nazeeh Tarsha",
-            "KR": "Nazeeh Tarsha",
-            "DE": "Nazeeh Tarsha",
-            "FR": "Nazeeh Tarsha",
-            "SP": "Nazeeh Tarsha",
-            "PT": "Nazeeh Tarsha"
+            "KR": "Nazeeh Tarsha"
         }
     },
     "Yaoyao": {
@@ -5713,11 +5645,7 @@ var _AvatarPromoteConfig = {
             "EN": "Kelsey Jaffer",
             "RU": "Kelsey Jaffer",
             "JP": "Kelsey Jaffer",
-            "KR": "Kelsey Jaffer",
-            "DE": "Kelsey Jaffer",
-            "FR": "Kelsey Jaffer",
-            "SP": "Kelsey Jaffer",
-            "PT": "Kelsey Jaffer"
+            "KR": "Kelsey Jaffer"
         }
     },
     "Faruzan": {
@@ -5770,11 +5698,7 @@ var _AvatarPromoteConfig = {
             "EN": "Chandni Parekh",
             "RU": "Chandni Parekh",
             "JP": "Chandni Parekh",
-            "KR": "Chandni Parekh",
-            "DE": "Chandni Parekh",
-            "FR": "Chandni Parekh",
-            "SP": "Chandni Parekh",
-            "PT": "Chandni Parekh"
+            "KR": "Chandni Parekh"
         }
     },
     "Wanderer": {
@@ -5827,11 +5751,7 @@ var _AvatarPromoteConfig = {
             "EN": "Patrick Pedraza",
             "RU": "Patrick Pedraza",
             "JP": "Patrick Pedraza",
-            "KR": "Patrick Pedraza",
-            "DE": "Patrick Pedraza",
-            "FR": "Patrick Pedraza",
-            "SP": "Patrick Pedraza",
-            "PT": "Patrick Pedraza"
+            "KR": "Patrick Pedraza"
         }
     },
     "Layla": {
@@ -5884,11 +5804,7 @@ var _AvatarPromoteConfig = {
             "EN": "Ashely Biski",
             "RU": "Ashely Biski",
             "JP": "Ashely Biski",
-            "KR": "Ashely Biski",
-            "DE": "Ashely Biski",
-            "FR": "Ashely Biski",
-            "SP": "Ashely Biski",
-            "PT": "Ashely Biski"
+            "KR": "Ashely Biski"
         }
     },
     "Nahida": {
@@ -5941,11 +5857,7 @@ var _AvatarPromoteConfig = {
             "EN": "Kimberley Anne Campbell",
             "RU": "Kimberley Anne Campbell",
             "JP": "Kimberley Anne Campbell",
-            "KR": "Kimberley Anne Campbell",
-            "DE": "Kimberley Anne Campbell",
-            "FR": "Kimberley Anne Campbell",
-            "SP": "Kimberley Anne Campbell",
-            "PT": "Kimberley Anne Campbell"
+            "KR": "Kimberley Anne Campbell"
         }
     },
     "Candace": {
@@ -5998,11 +5910,7 @@ var _AvatarPromoteConfig = {
             "EN": "Shara Kirby",
             "RU": "Shara Kirby",
             "JP": "Shara Kirby",
-            "KR": "Shara Kirby",
-            "DE": "Shara Kirby",
-            "FR": "Shara Kirby",
-            "SP": "Shara Kirby",
-            "PT": "Shara Kirby"
+            "KR": "Shara Kirby"
         }
     },
     "Cyno": {
@@ -6055,11 +5963,7 @@ var _AvatarPromoteConfig = {
             "EN": "Alejandro Saab",
             "RU": "Alejandro Saab",
             "JP": "Alejandro Saab",
-            "KR": "Alejandro Saab",
-            "DE": "Alejandro Saab",
-            "FR": "Alejandro Saab",
-            "SP": "Alejandro Saab",
-            "PT": "Alejandro Saab"
+            "KR": "Alejandro Saab"
         }
     },
     "Nilou": {
@@ -6112,11 +6016,7 @@ var _AvatarPromoteConfig = {
             "EN": "Dani Chambers",
             "RU": "Dani Chambers",
             "JP": "Dani Chambers",
-            "KR": "Dani Chambers",
-            "DE": "Dani Chambers",
-            "FR": "Dani Chambers",
-            "SP": "Dani Chambers",
-            "PT": "Dani Chambers"
+            "KR": "Dani Chambers"
         }
     },
     "Tighnari": {
@@ -6169,11 +6069,7 @@ var _AvatarPromoteConfig = {
             "EN": "Zachary Gordon",
             "RU": "Zachary Gordon",
             "JP": "Zachary Gordon",
-            "KR": "Zachary Gordon",
-            "DE": "Zachary Gordon",
-            "FR": "Zachary Gordon",
-            "SP": "Zachary Gordon",
-            "PT": "Zachary Gordon"
+            "KR": "Zachary Gordon"
         }
     },
     "Dori": {
@@ -6226,11 +6122,7 @@ var _AvatarPromoteConfig = {
             "EN": "Anjali Kunapaneni",
             "RU": "Anjali Kunapaneni",
             "JP": "Anjali Kunapaneni",
-            "KR": "Anjali Kunapaneni",
-            "DE": "Anjali Kunapaneni",
-            "FR": "Anjali Kunapaneni",
-            "SP": "Anjali Kunapaneni",
-            "PT": "Anjali Kunapaneni"
+            "KR": "Anjali Kunapaneni"
         }
     },
     "Collei": {
@@ -6283,11 +6175,7 @@ var _AvatarPromoteConfig = {
             "EN": "Christina Costello",
             "RU": "Christina Costello",
             "JP": "Christina Costello",
-            "KR": "Christina Costello",
-            "DE": "Christina Costello",
-            "FR": "Christina Costello",
-            "SP": "Christina Costello",
-            "PT": "Christina Costello"
+            "KR": "Christina Costello"
         }
     },
     "Ayato": {
@@ -6340,11 +6228,7 @@ var _AvatarPromoteConfig = {
             "EN": "Chris Hackney",
             "RU": "Chris Hackney",
             "JP": "Chris Hackney",
-            "KR": "Chris Hackney",
-            "DE": "Chris Hackney",
-            "FR": "Chris Hackney",
-            "SP": "Chris Hackney",
-            "PT": "Chris Hackney"
+            "KR": "Chris Hackney"
         }
     },
     "Shinobu": {
@@ -6397,11 +6281,7 @@ var _AvatarPromoteConfig = {
             "EN": "Kira Buckland",
             "RU": "Kira Buckland",
             "JP": "Kira Buckland",
-            "KR": "Kira Buckland",
-            "DE": "Kira Buckland",
-            "FR": "Kira Buckland",
-            "SP": "Kira Buckland",
-            "PT": "Kira Buckland"
+            "KR": "Kira Buckland"
         }
     },
     "Yunjin": {
@@ -6454,11 +6334,7 @@ var _AvatarPromoteConfig = {
             "EN": "Judy Alice Lee & Yang Yang",
             "RU": "Judy Alice Lee & Yang Yang",
             "JP": "Judy Alice Lee&杨扬",
-            "KR": "Judy Alice Lee & Yang Yang",
-            "DE": "Judy Alice Lee & Yang Yang",
-            "FR": "Judy Alice Lee & Yang Yang",
-            "SP": "Judy Alice Lee & Yang Yang",
-            "PT": "Judy Alice Lee & Yang Yang"
+            "KR": "Judy Alice Lee & Yang Yang"
         }
     },
     "Shenhe": {
@@ -6511,11 +6387,7 @@ var _AvatarPromoteConfig = {
             "EN": "Chelsea Kwoka",
             "RU": "Chelsea Kwoka",
             "JP": "Chelsea Kwoka",
-            "KR": "Chelsea Kwoka",
-            "DE": "Chelsea Kwoka",
-            "FR": "Chelsea Kwoka",
-            "SP": "Chelsea Kwoka",
-            "PT": "Chelsea Kwoka"
+            "KR": "Chelsea Kwoka"
         }
     },
     "Aloy": {
@@ -6568,11 +6440,7 @@ var _AvatarPromoteConfig = {
             "EN": "—",
             "RU": "——",
             "JP": "——",
-            "KR": "——",
-            "DE": "——",
-            "FR": "——",
-            "SP": "——",
-            "PT": "——"
+            "KR": "——"
         }
     },
     "Momoka": {
@@ -6625,11 +6493,7 @@ var _AvatarPromoteConfig = {
             "EN": "Julia Gu",
             "RU": "Julia Gu",
             "JP": "Julia Gu",
-            "KR": "Julia Gu",
-            "DE": "Julia Gu",
-            "FR": "Julia Gu",
-            "SP": "Julia Gu",
-            "PT": "Julia Gu"
+            "KR": "Julia Gu"
         }
     },
     "Yelan": {
@@ -6682,11 +6546,7 @@ var _AvatarPromoteConfig = {
             "EN": "Laura Post",
             "RU": "Laura Post",
             "JP": "Laura Post",
-            "KR": "Laura Post",
-            "DE": "Laura Post",
-            "FR": "Laura Post",
-            "SP": "Laura Post",
-            "PT": "Laura Post"
+            "KR": "Laura Post"
         }
     },
     "Heizo": {
@@ -6739,11 +6599,7 @@ var _AvatarPromoteConfig = {
             "EN": "Kieran Regan",
             "RU": "Kieran Regan",
             "JP": "Kieran Regan",
-            "KR": "Kieran Regan",
-            "DE": "Kieran Regan",
-            "FR": "Kieran Regan",
-            "SP": "Kieran Regan",
-            "PT": "Kieran Regan"
+            "KR": "Kieran Regan"
         }
     },
     "Yae": {
@@ -6796,11 +6652,7 @@ var _AvatarPromoteConfig = {
             "EN": "Ratana",
             "RU": "Ratana",
             "JP": "Ratana",
-            "KR": "Ratana",
-            "DE": "Ratana",
-            "FR": "Ratana",
-            "SP": "Ratana",
-            "PT": "Ratana"
+            "KR": "Ratana"
         }
     },
     "Itto": {
@@ -6853,11 +6705,7 @@ var _AvatarPromoteConfig = {
             "EN": "Max Mittelman",
             "RU": "Max Mittelman",
             "JP": "Max Mittelman",
-            "KR": "Max Mittelman",
-            "DE": "Max Mittelman",
-            "FR": "Max Mittelman",
-            "SP": "Max Mittelman",
-            "PT": "Max Mittelman"
+            "KR": "Max Mittelman"
         }
     },
     "Sara": {
@@ -6910,11 +6758,7 @@ var _AvatarPromoteConfig = {
             "EN": "Jeannie Tirado",
             "RU": "Jeannie Tirado",
             "JP": "Jeannie Tirado",
-            "KR": "Jeannie Tirado",
-            "DE": "Jeannie Tirado",
-            "FR": "Jeannie Tirado",
-            "SP": "Jeannie Tirado",
-            "PT": "Jeannie Tirado"
+            "KR": "Jeannie Tirado"
         }
     },
     "Gorou": {
@@ -6967,11 +6811,7 @@ var _AvatarPromoteConfig = {
             "EN": "Cory Yee",
             "RU": "Cory Yee",
             "JP": "Cory Yee",
-            "KR": "Cory Yee",
-            "DE": "Cory Yee",
-            "FR": "Cory Yee",
-            "SP": "Cory Yee",
-            "PT": "Cory Yee"
+            "KR": "Cory Yee"
         }
     },
     "Kokomi": {
@@ -7024,11 +6864,7 @@ var _AvatarPromoteConfig = {
             "EN": "Risa Mei",
             "RU": "Risa Mei",
             "JP": "Risa Mei",
-            "KR": "Risa Mei",
-            "DE": "Risa Mei",
-            "FR": "Risa Mei",
-            "SP": "Risa Mei",
-            "PT": "Risa Mei"
+            "KR": "Risa Mei"
         }
     },
     "Sayu": {
@@ -7081,11 +6917,7 @@ var _AvatarPromoteConfig = {
             "EN": "Lilypichu (Lily Ki)",
             "RU": "Lilypichu (Lily Ki)",
             "JP": "Lilypichu (Lily Ki)",
-            "KR": "Lilypichu (Lily Ki)",
-            "DE": "Lilypichu (Lily Ki)",
-            "FR": "Lilypichu (Lily Ki)",
-            "SP": "Lilypichu (Lily Ki)",
-            "PT": "Lilypichu (Lily Ki)"
+            "KR": "Lilypichu (Lily Ki)"
         }
     },
     "Shougun": {
@@ -7138,11 +6970,7 @@ var _AvatarPromoteConfig = {
             "EN": "Anne Yatco",
             "RU": "Anne Yatco",
             "JP": "Anne Yatco",
-            "KR": "Anne Yatco",
-            "DE": "Anne Yatco",
-            "FR": "Anne Yatco",
-            "SP": "Anne Yatco",
-            "PT": "Anne Yatco"
+            "KR": "Anne Yatco"
         }
     },
     "Eula": {
@@ -7195,11 +7023,7 @@ var _AvatarPromoteConfig = {
             "EN": "Suzie Yeung",
             "RU": "Suzie Yeung",
             "JP": "Susie Yang",
-            "KR": "Suzie Yeung",
-            "DE": "Suzie Yeung",
-            "FR": "Suzie Yeung",
-            "SP": "Suzie Yeung",
-            "PT": "Susie Yang"
+            "KR": "Suzie Yeung"
         }
     },
     "Tohma": {
@@ -7252,11 +7076,7 @@ var _AvatarPromoteConfig = {
             "EN": "Christian Banas",
             "RU": "Christian Banas",
             "JP": "Christian Banas",
-            "KR": "Christian Banas",
-            "DE": "Christian Banas",
-            "FR": "Christian Banas",
-            "SP": "Christian Banas",
-            "PT": "Christian Banas"
+            "KR": "Christian Banas"
         }
     },
     "Yoimiya": {
@@ -7309,11 +7129,7 @@ var _AvatarPromoteConfig = {
             "EN": "Jenny Yokobori",
             "RU": "Jenny Yokobori",
             "JP": "Jenny Yokobori",
-            "KR": "Jenny Yokobori",
-            "DE": "Jenny Yokobori",
-            "FR": "Jenny Yokobori",
-            "SP": "Jenny Yokobori",
-            "PT": "Jenny Yokobori"
+            "KR": "Jenny Yokobori"
         }
     },
     "Feiyan": {
@@ -7366,11 +7182,7 @@ var _AvatarPromoteConfig = {
             "EN": "Lizzie Freeman",
             "RU": "Lizzie Freeman",
             "JP": "Lizzie Freeman",
-            "KR": "Lizzie Freeman",
-            "DE": "Lizzie Freeman",
-            "FR": "Lizzie Freeman",
-            "SP": "Lizzie Freeman",
-            "PT": "Lizzie Freeman"
+            "KR": "Lizzie Freeman"
         }
     },
     "Kazuha": {
@@ -7423,11 +7235,7 @@ var _AvatarPromoteConfig = {
             "EN": "Mark Whitten",
             "RU": "Mark Whitten",
             "JP": "Mark Whitten",
-            "KR": "Mark Whitten",
-            "DE": "Mark Whitten",
-            "FR": "Mark Whitten",
-            "SP": "Mark Whitten",
-            "PT": "Mark Whitten"
+            "KR": "Mark Whitten"
         }
     },
     "Hutao": {
@@ -7480,11 +7288,7 @@ var _AvatarPromoteConfig = {
             "EN": "Brianna Knickerbocker",
             "RU": "Brianna Knickerbocker",
             "JP": "Brianna Knickerbocker",
-            "KR": "Brianna Knickerbocker",
-            "DE": "Brianna Knickerbocker",
-            "FR": "Brianna Knickerbocker",
-            "SP": "Brianna Knickerbocker",
-            "PT": "Brianna Knickerbocker"
+            "KR": "Brianna Knickerbocker"
         }
     },
     "Rosaria": {
@@ -7537,11 +7341,7 @@ var _AvatarPromoteConfig = {
             "EN": "Elizabeth Maxwell",
             "RU": "Elizabeth Maxwell",
             "JP": "Elizabeth Maxwell",
-            "KR": "Elizabeth Maxwell",
-            "DE": "Elizabeth Maxwell",
-            "FR": "Elizabeth Maxwell",
-            "SP": "Elizabeth Maxwell",
-            "PT": "Elizabeth Maxwell"
+            "KR": "Elizabeth Maxwell"
         }
     },
     "Xinyan": {
@@ -7594,11 +7394,7 @@ var _AvatarPromoteConfig = {
             "EN": "Laura Stahl",
             "RU": "Laura Stahl",
             "JP": "Laura Stahl",
-            "KR": "Laura Stahl",
-            "DE": "Laura Stahl",
-            "FR": "Laura Stahl",
-            "SP": "Laura Stahl",
-            "PT": "Laura Stahl"
+            "KR": "Laura Stahl"
         }
     },
     "Sucrose": {
@@ -7651,11 +7447,7 @@ var _AvatarPromoteConfig = {
             "EN": "Valeria Rodriguez",
             "RU": "Valeria Rodriguez",
             "JP": "Valeria Rodriguez",
-            "KR": "Valeria Rodriguez",
-            "DE": "Valeria Rodriguez",
-            "FR": "Valeria Rodriguez",
-            "SP": "Valeria Rodriguez",
-            "PT": "Valeria Rodriguez"
+            "KR": "Valeria Rodriguez"
         }
     },
     "Keqing": {
@@ -7708,11 +7500,7 @@ var _AvatarPromoteConfig = {
             "EN": "Kayli Mills",
             "RU": "Kayli Mills",
             "JP": "Kayli Mills",
-            "KR": "Kayli Mills",
-            "DE": "Kayli Mills",
-            "FR": "Kayli Mills",
-            "SP": "Kayli Mills",
-            "PT": "Kayli Mills"
+            "KR": "Kayli Mills"
         }
     },
     "Mona": {
@@ -7765,11 +7553,7 @@ var _AvatarPromoteConfig = {
             "EN": "Felecia Angelle",
             "RU": "Felecia Angelle",
             "JP": "Felecia Angelle",
-            "KR": "Felecia Angelle",
-            "DE": "Felecia Angelle",
-            "FR": "Felecia Angelle",
-            "SP": "Felecia Angelle",
-            "PT": "Felecia Angelle"
+            "KR": "Felecia Angelle"
         }
     },
     "Diona": {
@@ -7822,11 +7606,7 @@ var _AvatarPromoteConfig = {
             "EN": "Dina Sherman",
             "RU": "Dina Sherman",
             "JP": "Dina Sherman",
-            "KR": "Dina Sherman",
-            "DE": "Dina Sherman",
-            "FR": "Dina Sherman",
-            "SP": "Dina Sherman",
-            "PT": "Dina Sherman"
+            "KR": "Dina Sherman"
         }
     },
     "Albedo": {
@@ -7879,11 +7659,7 @@ var _AvatarPromoteConfig = {
             "EN": "Khoi Dao",
             "RU": "Khoi Dao",
             "JP": "Khoi Dao",
-            "KR": "Khoi Dao",
-            "DE": "Khoi Dao",
-            "FR": "Khoi Dao",
-            "SP": "Khoi Dao",
-            "PT": "Khoi Dao"
+            "KR": "Khoi Dao"
         }
     },
     "Ganyu": {
@@ -7936,11 +7712,7 @@ var _AvatarPromoteConfig = {
             "EN": "Jennifer Losi",
             "RU": "Jennifer Losi",
             "JP": "Jennifer Losi",
-            "KR": "Jennifer Losi",
-            "DE": "Jennifer Losi",
-            "FR": "Jennifer Losi",
-            "SP": "Jennifer Losi",
-            "PT": "Jennifer Losi"
+            "KR": "Jennifer Losi"
         }
     },
     "Chongyun": {
@@ -7993,11 +7765,7 @@ var _AvatarPromoteConfig = {
             "EN": "Beau Bridgland",
             "RU": "Beau Bridgland",
             "JP": "Beau Bridgland",
-            "KR": "Beau Bridgland",
-            "DE": "Beau Bridgland",
-            "FR": "Beau Bridgland",
-            "SP": "Beau Bridgland",
-            "PT": "Beau Bridgland"
+            "KR": "Beau Bridgland"
         }
     },
     "Qiqi": {
@@ -8050,11 +7818,7 @@ var _AvatarPromoteConfig = {
             "EN": "Christie Cate",
             "RU": "Christie Cate",
             "JP": "Christie Cate",
-            "KR": "Christie Cate",
-            "DE": "Christie Cate",
-            "FR": "Christie Cate",
-            "SP": "Christie Cate",
-            "PT": "Christie Cate"
+            "KR": "Christie Cate"
         }
     },
     "Noel": {
@@ -8107,11 +7871,7 @@ var _AvatarPromoteConfig = {
             "EN": "Laura Faye Smith",
             "RU": "Laura Faye Smith",
             "JP": "Laura Faye Smith",
-            "KR": "Laura Faye Smith",
-            "DE": "Laura Faye Smith",
-            "FR": "Laura Faye Smith",
-            "SP": "Laura Faye Smith",
-            "PT": "Laura Faye Smith"
+            "KR": "Laura Faye Smith"
         }
     },
     "Tartaglia": {
@@ -8164,11 +7924,7 @@ var _AvatarPromoteConfig = {
             "EN": "Griffin Burns",
             "RU": "Griffin Burns",
             "JP": "Griffin Burns",
-            "KR": "Griffin Burns",
-            "DE": "Griffin Burns",
-            "FR": "Griffin Burns",
-            "SP": "Griffin Burns",
-            "PT": "Griffin Burns"
+            "KR": "Griffin Burns"
         }
     },
     "Bennett": {
@@ -8221,11 +7977,7 @@ var _AvatarPromoteConfig = {
             "EN": "Cristina Vee Valenzuela",
             "RU": "Cristina Vee Valenzuela",
             "JP": "Cristina Vee Valenzuela",
-            "KR": "Cristina Vee Valenzuela",
-            "DE": "Cristina Vee Valenzuela",
-            "FR": "Cristina Vee Valenzuela",
-            "SP": "Cristina Vee Valenzuela",
-            "PT": "Cristina Vee Valenzuela"
+            "KR": "Cristina Vee Valenzuela"
         }
     },
     "Fischl": {
@@ -8278,11 +8030,7 @@ var _AvatarPromoteConfig = {
             "EN": "Brittany Cox & Ben Pronsky",
             "RU": "Brittany Cox & Ben Pronsky",
             "JP": "Brittany Cox & Ben Pronsky",
-            "KR": "Brittany Cox & Ben Pronsky",
-            "DE": "Brittany Cox & Ben Pronsky",
-            "FR": "Brittany Cox & Ben Pronsky",
-            "SP": "Brittany Cox & Ben Pronsky",
-            "PT": "Brittany Cox & Ben Pronsky"
+            "KR": "Brittany Cox & Ben Pronsky"
         }
     },
     "Zhongli": {
@@ -8335,11 +8083,7 @@ var _AvatarPromoteConfig = {
             "EN": "Keith Silverstein",
             "RU": "Keith Silverstein",
             "JP": "Keith Silverstein",
-            "KR": "Keith Silverstein",
-            "DE": "Keith Silverstein",
-            "FR": "Keith Silverstein",
-            "SP": "Keith Silverstein",
-            "PT": "Keith Silverstein"
+            "KR": "Keith Silverstein"
         }
     },
     "Klee": {
@@ -8392,11 +8136,7 @@ var _AvatarPromoteConfig = {
             "EN": "Poonam Basu",
             "RU": "Poonam Basu",
             "JP": "Poonam Basu",
-            "KR": "Poonam Basu",
-            "DE": "Poonam Basu",
-            "FR": "Poonam Basu",
-            "SP": "Poonam Basu",
-            "PT": "Poonam Basu"
+            "KR": "Poonam Basu"
         }
     },
     "Ningguang": {
@@ -8449,11 +8189,7 @@ var _AvatarPromoteConfig = {
             "EN": "Erin Ebers",
             "RU": "Erin Ebers",
             "JP": "Erin Ebers",
-            "KR": "Erin Ebers",
-            "DE": "Erin Ebers",
-            "FR": "Erin Ebers",
-            "SP": "Erin Ebers",
-            "PT": "Erin Ebers"
+            "KR": "Erin Ebers"
         }
     },
     "Xiao": {
@@ -8506,11 +8242,7 @@ var _AvatarPromoteConfig = {
             "EN": "Laila Berzins",
             "RU": "Laila Berzins",
             "JP": "Laila Berzins",
-            "KR": "Laila Berzins",
-            "DE": "Laila Berzins",
-            "FR": "Laila Berzins",
-            "SP": "Laila Berzins",
-            "PT": "Laila Berzins"
+            "KR": "Laila Berzins"
         }
     },
     "Xingqiu": {
@@ -8563,11 +8295,7 @@ var _AvatarPromoteConfig = {
             "EN": "Cristina Vee Valenzuela",
             "RU": "Cristina Vee Valenzuela",
             "JP": "Cristina Vee Valenzuela",
-            "KR": "Cristina Vee Valenzuela",
-            "DE": "Cristina Vee Valenzuela",
-            "FR": "Cristina Vee Valenzuela",
-            "SP": "Cristina Vee Valenzuela",
-            "PT": "Cristina Vee Valenzuela"
+            "KR": "Cristina Vee Valenzuela"
         }
     },
     "Beidou": {
@@ -8620,11 +8348,7 @@ var _AvatarPromoteConfig = {
             "EN": "Allegra Clark",
             "RU": "Allegra Clark",
             "JP": "Allegra Clark",
-            "KR": "Allegra Clark",
-            "DE": "Allegra Clark",
-            "FR": "Allegra Clark",
-            "SP": "Allegra Clark",
-            "PT": "Allegra Clark"
+            "KR": "Allegra Clark"
         }
     },
     "Xiangling": {
@@ -8677,11 +8401,7 @@ var _AvatarPromoteConfig = {
             "EN": "Jackie Lastra",
             "RU": "Jackie Lastra",
             "JP": "Jackie Lastra",
-            "KR": "Jackie Lastra",
-            "DE": "Jackie Lastra",
-            "FR": "Jackie Lastra",
-            "SP": "Jackie Lastra",
-            "PT": "Jackie Lastra"
+            "KR": "Jackie Lastra"
         }
     },
     "Venti": {
@@ -8734,11 +8454,7 @@ var _AvatarPromoteConfig = {
             "EN": "Erika Harlacher",
             "RU": "Erika Harlacher",
             "JP": "Erika Harlacher",
-            "KR": "Erika Harlacher",
-            "DE": "Erika Harlacher",
-            "FR": "Erika Harlacher",
-            "SP": "Erika Harlacher",
-            "PT": "Erika Harlacher"
+            "KR": "Erika Harlacher"
         }
     },
     "Ambor": {
@@ -8791,11 +8507,7 @@ var _AvatarPromoteConfig = {
             "EN": "Kelly Baskin",
             "RU": "Kelly Baskin",
             "JP": "Kelly Baskin",
-            "KR": "Kelly Baskin",
-            "DE": "Kelly Baskin",
-            "FR": "Kelly Baskin",
-            "SP": "Kelly Baskin",
-            "PT": "Kelly Baskin"
+            "KR": "Kelly Baskin"
         }
     },
     "Razor": {
@@ -8848,11 +8560,7 @@ var _AvatarPromoteConfig = {
             "EN": "Todd Haberkorn",
             "RU": "Todd Haberkorn",
             "JP": "Todd Haberkorn",
-            "KR": "Todd Haberkorn",
-            "DE": "Todd Haberkorn",
-            "FR": "Todd Haberkorn",
-            "SP": "Todd Haberkorn",
-            "PT": "Todd Haberkorn"
+            "KR": "Todd Haberkorn"
         }
     },
     "Diluc": {
@@ -8905,11 +8613,7 @@ var _AvatarPromoteConfig = {
             "EN": "Sean Chiplock",
             "RU": "Sean Chiplock",
             "JP": "Sean Chiplock",
-            "KR": "Sean Chiplock",
-            "DE": "Sean Chiplock",
-            "FR": "Sean Chiplock",
-            "SP": "Sean Chiplock",
-            "PT": "Sean Chiplock"
+            "KR": "Sean Chiplock"
         }
     },
     "Kaeya": {
@@ -8962,11 +8666,7 @@ var _AvatarPromoteConfig = {
             "EN": "Josey Montana McCoy",
             "RU": "Josey Montana McCoy",
             "JP": "Josey Montana McCoy",
-            "KR": "Josey Montana McCoy",
-            "DE": "Josey Montana McCoy",
-            "FR": "Josey Montana McCoy",
-            "SP": "Josey Montana McCoy",
-            "PT": "Josey Montana McCoy"
+            "KR": "Josey Montana McCoy"
         }
     },
     "Barbara": {
@@ -9019,11 +8719,7 @@ var _AvatarPromoteConfig = {
             "EN": "Laura Stahl",
             "RU": "Laura Stahl",
             "JP": "Laura Stahl",
-            "KR": "Laura Stahl",
-            "DE": "Laura Stahl",
-            "FR": "Laura Stahl",
-            "SP": "Laura Stahl",
-            "PT": "Laura Stahl"
+            "KR": "Laura Stahl"
         }
     },
     "Lisa": {
@@ -9076,11 +8772,7 @@ var _AvatarPromoteConfig = {
             "EN": "Mara Junot",
             "RU": "Mara Junot",
             "JP": "Mara Junot",
-            "KR": "Mara Junot",
-            "DE": "Mara Junot",
-            "FR": "Mara Junot",
-            "SP": "Mara Junot",
-            "PT": "Mara Junot"
+            "KR": "Mara Junot"
         }
     },
     "Qin": {
@@ -9133,11 +8825,7 @@ var _AvatarPromoteConfig = {
             "EN": "Stephanie Southerland",
             "RU": "Stephanie Southerland",
             "JP": "Stephanie Southerland",
-            "KR": "Stephanie Southerland",
-            "DE": "Stephanie Southerland",
-            "FR": "Stephanie Southerland",
-            "SP": "Stephanie Southerland",
-            "PT": "Stephanie Southerland"
+            "KR": "Stephanie Southerland"
         }
     },
     "Ayaka": {
@@ -9190,11 +8878,7 @@ var _AvatarPromoteConfig = {
             "EN": "Erica Mendez",
             "RU": "Erica Mendez",
             "JP": "Erica Mendez",
-            "KR": "Erica Mendez",
-            "DE": "Erica Mendez",
-            "FR": "Erica Mendez",
-            "SP": "Erica Mendez",
-            "PT": "Erica Mendez"
+            "KR": "Erica Mendez"
         }
     },
     "PlayerGirl_Wind": {
@@ -19522,130 +19206,382 @@ var _WeaponAffixConfig = {
 
 var _WeaponAffixPConfig = {
     "111301": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "Increases DMG against opponents affected by Hydro or Cryo by <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>15%</color> / <color style='color:#99FFFF;'>18%</color> / <color style='color:#99FFFF;'>21%</color> / <color style='color:#99FFFF;'>24%</color> ."
+                ]
+            }
+        }
     },
     "111302": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "When HP is above 90%, increases CRIT Rate by <color style='color:#99FFFF;'>14%</color> / <color style='color:#99FFFF;'>17.5%</color> / <color style='color:#99FFFF;'>21%</color> / <color style='color:#99FFFF;'>24.5%</color> / <color style='color:#99FFFF;'>28%</color> ."
+                ]
+            }
+        }
     },
     "111303": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "Each Elemental Orb or Particle collected restores <color style='color:#99FFFF;'>1%</color> / <color style='color:#99FFFF;'>1.25%</color> / <color style='color:#99FFFF;'>1.5%</color> / <color style='color:#99FFFF;'>1.75%</color> / <color style='color:#99FFFF;'>2%</color>  HP."
+                ]
+            }
+        }
     },
     "111304": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "Upon causing an Overloaded, Superconduct, Electro-Charged, Quicken, Aggravate, Hyperbloom, or Electro-infused Swirl reaction, ATK is increased by <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>25%</color> / <color style='color:#99FFFF;'>30%</color> / <color style='color:#99FFFF;'>35%</color> / <color style='color:#99FFFF;'>40%</color>  for 12s."
+                ]
+            }
+        }
     },
     "111305": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "On hit, has a 50% chance to deal <color style='color:#99FFFF;'>240%</color> / <color style='color:#99FFFF;'>280%</color> / <color style='color:#99FFFF;'>320%</color> / <color style='color:#99FFFF;'>360%</color> / <color style='color:#99FFFF;'>400%</color>  ATK DMG to a single target. Can only occur once every <color style='color:#99FFFF;'>15</color> / <color style='color:#99FFFF;'>14</color> / <color style='color:#99FFFF;'>13</color> / <color style='color:#99FFFF;'>12</color> / <color style='color:#99FFFF;'>11</color> s."
+                ]
+            }
+        }
     },
     "111306": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "Using an Elemental Burst grants a <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>15%</color> / <color style='color:#99FFFF;'>18%</color> / <color style='color:#99FFFF;'>21%</color> / <color style='color:#99FFFF;'>24%</color>  increase in ATK and Movement SPD for 15s."
+                ]
+            }
+        }
     },
     "111401": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "CRIT Hits have a <color style='color:#99FFFF;'>60%</color> / <color style='color:#99FFFF;'>70%</color> / <color style='color:#99FFFF;'>80%</color> / <color style='color:#99FFFF;'>90%</color> / <color style='color:#99FFFF;'>100%</color>  chance to generate a small amount of Elemental Particles, which will regenerate 6 Energy for the character. Can only occur once every <color style='color:#99FFFF;'>12</color> / <color style='color:#99FFFF;'>10.5</color> / <color style='color:#99FFFF;'>9</color> / <color style='color:#99FFFF;'>7.5</color> / <color style='color:#99FFFF;'>6</color> s."
+                ]
+            }
+        }
     },
     "111402": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "Normal or Charged Attacks grant a Harmonic on hits. Gaining 5 Harmonics triggers the power of music and deals <color style='color:#99FFFF;'>100%</color> / <color style='color:#99FFFF;'>125%</color> / <color style='color:#99FFFF;'>150%</color> / <color style='color:#99FFFF;'>175%</color> / <color style='color:#99FFFF;'>200%</color>  ATK DMG to surrounding opponents. Harmonics last up to 30s, and a maximum of 1 can be gained every 0.5s."
+                ]
+            }
+        }
     },
     "111403": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "After damaging an opponent with an Elemental Skill, the skill has a <color style='color:#99FFFF;'>40%</color> / <color style='color:#99FFFF;'>50%</color> / <color style='color:#99FFFF;'>60%</color> / <color style='color:#99FFFF;'>70%</color> / <color style='color:#99FFFF;'>80%</color>  chance to end its own CD. Can only occur once every <color style='color:#99FFFF;'>30</color> / <color style='color:#99FFFF;'>26</color> / <color style='color:#99FFFF;'>22s</color> / <color style='color:#99FFFF;'>19</color> / <color style='color:#99FFFF;'>16s</color> ."
+                ]
+            }
+        }
     },
     "111404": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "Upon damaging an opponent, increases CRIT Rate by <color style='color:#99FFFF;'>8%</color> / <color style='color:#99FFFF;'>10%</color> / <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>14%</color> / <color style='color:#99FFFF;'>16%</color> . Max 5 stacks. A CRIT Hit removes all stacks."
+                ]
+            }
+        }
     },
     "111405": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "Increases DMG against opponents affected by Pyro or Electro by <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>24%</color> / <color style='color:#99FFFF;'>28%</color> / <color style='color:#99FFFF;'>32%</color> / <color style='color:#99FFFF;'>36%</color> ."
+                ]
+            }
+        }
     },
     "111406": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "On hit, Normal or Charged Attacks increase ATK and DEF by <color style='color:#99FFFF;'>4%</color> / <color style='color:#99FFFF;'>5%</color> / <color style='color:#99FFFF;'>6%</color> / <color style='color:#99FFFF;'>7%</color> / <color style='color:#99FFFF;'>8%</color>  for 6s. Max 4 stacks. This effect can only occur once every 0.3s."
+                ]
+            }
+        }
     },
     "111407": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "Dealing Elemental DMG increases all DMG by <color style='color:#99FFFF;'>6%</color> / <color style='color:#99FFFF;'>7.5%</color> / <color style='color:#99FFFF;'>9%</color> / <color style='color:#99FFFF;'>10.5%</color> / <color style='color:#99FFFF;'>12%</color>  for 6s. Max 2 stacks. Can occur once every 1s."
+                ]
+            }
+        }
     },
     "111408": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "After defeating an opponent, ATK is increased by <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>15%</color> / <color style='color:#99FFFF;'>18%</color> / <color style='color:#99FFFF;'>21%</color> / <color style='color:#99FFFF;'>24%</color>  for 30s. This effect has a maximum of 3 stacks, and the duration of each stack is independent of the others."
+                ]
+            }
+        }
     },
     "111409": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "Increases DMG dealt by Normal and Charged Attacks by <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>25%</color> / <color style='color:#99FFFF;'>30%</color> / <color style='color:#99FFFF;'>35%</color> / <color style='color:#99FFFF;'>40%</color> . Additionally, regenerates <color style='color:#99FFFF;'>60%</color> / <color style='color:#99FFFF;'>70%</color> / <color style='color:#99FFFF;'>80%</color> / <color style='color:#99FFFF;'>90%</color> / <color style='color:#99FFFF;'>100%</color>  of ATK as HP when Normal and Charged Attacks score a CRIT Hit. This effect can occur once every 5s."
+                ]
+            }
+        }
     },
     "111410": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "Increases DMG dealt by the character equipping this weapon by <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>15%</color> / <color style='color:#99FFFF;'>18%</color> / <color style='color:#99FFFF;'>21%</color> / <color style='color:#99FFFF;'>24%</color> . Taking DMG disables this effect for 5s."
+                ]
+            }
+        }
     },
     "111412": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    " <color style='color:#99FFFF;'>Effective only on the following platform: </color> <br> <color style='color:#99FFFF;'>\"PlayStation Network\"</color> <br>Hitting opponents with Normal and Charged Attacks grants a <color style='color:#99FFFF;'>50%</color>  chance to deal <color style='color:#99FFFF;'>200%</color>  ATK as DMG in a small AoE. This effect can only occur once every 10s. Additionally, if the Traveler equips the Sword of Descension, their ATK is increased by <color style='color:#99FFFF;'>66</color> ."
+                ]
+            }
+        }
     },
     "111413": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "Increases Elemental Skill DMG by <color style='color:#99FFFF;'>16%</color> / <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>24%</color> / <color style='color:#99FFFF;'>28%</color> / <color style='color:#99FFFF;'>32%</color>  and Elemental Skill CRIT Rate by <color style='color:#99FFFF;'>6%</color> / <color style='color:#99FFFF;'>7.5%</color> / <color style='color:#99FFFF;'>9%</color> / <color style='color:#99FFFF;'>10.5%</color> / <color style='color:#99FFFF;'>12%</color> ."
+                ]
+            }
+        }
     },
     "111414": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "After casting an Elemental Skill, gain 1 Succession Seed. This effect can be triggered once every 5s. The Succession Seed lasts for 30s. Up to 3 Succession Seeds may exist simultaneously. After using an Elemental Burst, all Succession Seeds are consumed and after 2s, the character regenerates <color style='color:#99FFFF;'>6</color> / <color style='color:#99FFFF;'>7.5</color> / <color style='color:#99FFFF;'>9</color> / <color style='color:#99FFFF;'>10.5</color> / <color style='color:#99FFFF;'>12</color>  Energy for each seed consumed."
+                ]
+            }
+        }
     },
     "111415": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "Elemental Skill DMG is increased by <color style='color:#99FFFF;'>40%</color> / <color style='color:#99FFFF;'>50%</color> / <color style='color:#99FFFF;'>60%</color> / <color style='color:#99FFFF;'>70%</color> / <color style='color:#99FFFF;'>80%</color>  of DEF. The effect will be triggered no more than once every 1.5s and will be cleared 0.1s after the Elemental Skill deals DMG."
+                ]
+            }
+        }
     },
     "111416": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "When a Normal, Charged, or Plunging Attack hits an opponent, it will whip up a Hewing Gale, dealing AoE DMG equal to 180% of ATK and increasing ATK by 15% for 8s. This effect can be triggered once every 8s."
+                ]
+            }
+        }
     },
     "111417": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "After triggering Burning, Quicken, Aggravate, Spread, Bloom, Hyperbloom, or Burgeon, a Leaf of Consciousness will be created around the character for a maximum of 10s. When picked up, the Leaf will grant the character <color style='color:#99FFFF;'>60</color> / <color style='color:#99FFFF;'>75</color> / <color style='color:#99FFFF;'>90</color> / <color style='color:#99FFFF;'>105</color> / <color style='color:#99FFFF;'>120</color>  Elemental Mastery for 12s. Only 1 Leaf can be generated this way every 20s. This effect can still be triggered if the character is not on the field. The Leaf of Consciousness' effect cannot stack."
+                ]
+            }
+        }
     },
     "111418": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "The following effect will trigger every 10s: The equipping character will gain <color style='color:#99FFFF;'>0.036%</color> / <color style='color:#99FFFF;'>0.045%</color> / <color style='color:#99FFFF;'>0.054%</color> / <color style='color:#99FFFF;'>0.063%</color> / <color style='color:#99FFFF;'>0.072%</color>  Energy Recharge for each point of Elemental Mastery they possess for 12s, with nearby party members gaining 30% of this buff for the same duration. Multiple instances of this weapon can allow this buff to stack. This effect will still trigger even if the character is not on the field."
+                ]
+            }
+        }
     },
     "111419": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "When a Normal, Charged, or Plunging Attack hits an opponent, it will release an Accursed Spirit, dealing AoE DMG equal to 180% of ATK and restoring 100% of ATK as HP. This effect can be triggered once every 8s. The DMG done by this weapon's wielder is decreased by 50%."
+                ]
+            }
+        }
     },
     "111420": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "When a Normal, Charged, or Plunging Attack hits an opponent, it will release an Accursed Spirit, dealing AoE DMG equal to 180% of ATK. This effect can be triggered once every 8s. The DMG done by this weapon's wielder is decreased by 50%."
+                ]
+            }
+        }
     },
     "111421": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "When a Normal, Charged, or Plunging Attack hits an opponent, it will release an Accursed Spirit, dealing AoE DMG equal to 180% of ATK and restoring 100% of ATK as HP. This effect can be triggered once every 8s. The DMG done by this weapon's wielder is decreased by 50%."
+                ]
+            }
+        }
     },
     "111422": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "After an attack hits opponents, it will inflict an instance of Cursed Parasol upon one of them for 10s. This effect can be triggered once every 15s. If this opponent is defeated during Cursed Parasol's duration, Cursed Parasol's CD will be refreshed immediately. The character wielding this weapon will deal <color style='color:#99FFFF;'>16%</color> / <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>24%</color> / <color style='color:#99FFFF;'>28%</color> / <color style='color:#99FFFF;'>32%</color>  more DMG to the opponent affected by Cursed Parasol."
+                ]
+            }
+        }
     },
     "111424": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "DMG dealt by Elemental Skill and Elemental Burst is increased by <color style='color:#99FFFF;'>16%</color> / <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>24%</color> / <color style='color:#99FFFF;'>28%</color> / <color style='color:#99FFFF;'>32%</color> . When an Elemental Skill hits an opponent, its CRIT Rate will be increased by <color style='color:#99FFFF;'>2%</color> / <color style='color:#99FFFF;'>2.5%</color> / <color style='color:#99FFFF;'>3%</color> / <color style='color:#99FFFF;'>3.5%</color> / <color style='color:#99FFFF;'>4%</color> . When an Elemental Burst hits an opponent, its CRIT Rate will be increased by <color style='color:#99FFFF;'>2%</color> / <color style='color:#99FFFF;'>2.5%</color> / <color style='color:#99FFFF;'>3%</color> / <color style='color:#99FFFF;'>3.5%</color> / <color style='color:#99FFFF;'>4%</color> . Both of these effects last 10s separately, have 4 max stacks, and can be triggered once every 0.1s."
+                ]
+            }
+        }
     },
     "111425": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "When using an Elemental Skill, ATK will be increased by <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>15%</color> / <color style='color:#99FFFF;'>18%</color> / <color style='color:#99FFFF;'>21%</color> / <color style='color:#99FFFF;'>24%</color>  for 15s, and a Bond of Life worth 25% of Max HP will be granted. This effect can be triggered once every 10s. When the Bond of Life is cleared, a maximum of <color style='color:#99FFFF;'>150</color> / <color style='color:#99FFFF;'>187.5</color> / <color style='color:#99FFFF;'>225</color> / <color style='color:#99FFFF;'>262.5</color> / <color style='color:#99FFFF;'>300</color>  ATK will be gained based on <color style='color:#99FFFF;'>2.4%</color> / <color style='color:#99FFFF;'>3%</color> / <color style='color:#99FFFF;'>3.6%</color> / <color style='color:#99FFFF;'>4.2%</color> / <color style='color:#99FFFF;'>4.8%</color>  of the total amount of the Life Bond cleared, lasting for 15s."
+                ]
+            }
+        }
     },
     "111426": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "Increases Elemental Skill CRIT Rate by <color style='color:#99FFFF;'>8%</color> / <color style='color:#99FFFF;'>10%</color> / <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>14%</color> / <color style='color:#99FFFF;'>16%</color> . Additionally, increases Energy Recharge by <color style='color:#99FFFF;'>16%</color> / <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>24%</color> / <color style='color:#99FFFF;'>28%</color> / <color style='color:#99FFFF;'>32%</color>  for 5s after using an Elemental Skill."
+                ]
+            }
+        }
     },
     "111427": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "When the wielder is healed or heals others, they will gain a Stoic's Symbol that lasts 30s, up to a maximum of 3 Symbols. When using their Elemental Skill or Burst, all Symbols will be consumed and the Roused effect will be granted for 10s. For each Symbol consumed, gain <color style='color:#99FFFF;'>40</color> / <color style='color:#99FFFF;'>50</color> / <color style='color:#99FFFF;'>60</color> / <color style='color:#99FFFF;'>70</color> / <color style='color:#99FFFF;'>80</color>  Elemental Mastery, and 2s after the effect occurs, <color style='color:#99FFFF;'>2</color> / <color style='color:#99FFFF;'>2.5</color> / <color style='color:#99FFFF;'>3</color> / <color style='color:#99FFFF;'>3.5</color> / <color style='color:#99FFFF;'>4</color>  Energy per Symbol consumed will be restored for said character. The Roused effect can be triggered once every 15s, and Symbols can be gained even when the character is not on the field."
+                ]
+            }
+        }
     },
     "111428": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "When the equipping character does not have an Arkhe: When Normal Attacks, Charged Attacks, or Plunging Attacks strike, a Pneuma or Ousia energy blast will be unleashed, dealing <color style='color:#99FFFF;'>160%</color> / <color style='color:#99FFFF;'>200%</color> / <color style='color:#99FFFF;'>240%</color> / <color style='color:#99FFFF;'>280%</color> / <color style='color:#99FFFF;'>320%</color>  of ATK as DMG. This effect can be triggered once every 12s. The energy blast type is determined by the current type of the Sword of Narzissenkreuz."
+                ]
+            }
+        }
     },
     "111429": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "In countless stories, the weapon that befits the legendary hero is also the key to opening all gates, required to surpass the climax and reach destiny's denouement."
+                ]
+            }
+        }
     },
     "111501": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "ATK is increased by <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>25%</color> / <color style='color:#99FFFF;'>30%</color> / <color style='color:#99FFFF;'>35%</color> / <color style='color:#99FFFF;'>40%</color> . Triggers on taking DMG: the soul of the Falcon of the West awakens, holding the banner of resistance aloft, regenerating HP equal to <color style='color:#99FFFF;'>100%</color> / <color style='color:#99FFFF;'>115%</color> / <color style='color:#99FFFF;'>130%</color> / <color style='color:#99FFFF;'>145%</color> / <color style='color:#99FFFF;'>160%</color>  of ATK and dealing <color style='color:#99FFFF;'>200%</color> / <color style='color:#99FFFF;'>230%</color> / <color style='color:#99FFFF;'>260%</color> / <color style='color:#99FFFF;'>290%</color> / <color style='color:#99FFFF;'>320%</color>  of ATK as DMG to surrounding opponents. This effect can only occur once every 15s."
+                ]
+            }
+        }
     },
     "111502": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "CRIT Rate increased by <color style='color:#99FFFF;'>4%</color> / <color style='color:#99FFFF;'>5%</color> / <color style='color:#99FFFF;'>6%</color> / <color style='color:#99FFFF;'>7%</color> / <color style='color:#99FFFF;'>8%</color> . Gains Skypiercing Might upon using an Elemental Burst: Increases Movement SPD by <color style='color:#99FFFF;'>10%</color> / <color style='color:#99FFFF;'>10%</color> / <color style='color:#99FFFF;'>10%</color> / <color style='color:#99FFFF;'>10%</color> / <color style='color:#99FFFF;'>10%</color> , increases ATK SPD by <color style='color:#99FFFF;'>10%</color> / <color style='color:#99FFFF;'>10%</color> / <color style='color:#99FFFF;'>10%</color> / <color style='color:#99FFFF;'>10%</color> / <color style='color:#99FFFF;'>10%</color> , and Normal and Charged hits deal additional DMG equal to <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>25%</color> / <color style='color:#99FFFF;'>30%</color> / <color style='color:#99FFFF;'>35%</color> / <color style='color:#99FFFF;'>40%</color>  of ATK. Skypiercing Might lasts for 12s."
+                ]
+            }
+        }
     },
     "111503": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "A part of the \"Millennial Movement\" that wanders amidst the winds. Increases DMG by <color style='color:#99FFFF;'>10%</color> / <color style='color:#99FFFF;'>12.5%</color> / <color style='color:#99FFFF;'>15%</color> / <color style='color:#99FFFF;'>17.5%</color> / <color style='color:#99FFFF;'>20%</color> . When the character wielding this weapon triggers Elemental Reactions, they gain a Sigil of Rebellion. This effect can be triggered once every 0.5s and can be triggered even if said character is not on the field. When you possess 2 Sigils of Rebellion, all of them will be consumed and all nearby party members will obtain \"Millennial Movement: Song of Resistance\" for 12s. \"Millennial Movement: Song of Resistance\" increases Normal, Charged and Plunging Attack DMG by <color style='color:#99FFFF;'>16%</color> / <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>24%</color> / <color style='color:#99FFFF;'>28%</color> / <color style='color:#99FFFF;'>32%</color>  and increases ATK by <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>25%</color> / <color style='color:#99FFFF;'>30%</color> / <color style='color:#99FFFF;'>35%</color> / <color style='color:#99FFFF;'>40%</color> . Once this effect is triggered, you will not gain Sigils of Rebellion for 20s. Of the many effects of the \"Millennial Movement,\" buffs of the same type will not stack."
+                ]
+            }
+        }
     },
     "111504": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "Increases Shield Strength by <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>25%</color> / <color style='color:#99FFFF;'>30%</color> / <color style='color:#99FFFF;'>35%</color> / <color style='color:#99FFFF;'>40%</color> . Scoring hits on opponents increases ATK by <color style='color:#99FFFF;'>4%</color> / <color style='color:#99FFFF;'>5%</color> / <color style='color:#99FFFF;'>6%</color> / <color style='color:#99FFFF;'>7%</color> / <color style='color:#99FFFF;'>8%</color>  for 8s. Max 5 stacks. Can only occur once every 0.3s. While protected by a shield, this ATK increase effect is increased by 100%."
+                ]
+            }
+        }
     },
     "111505": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "HP increased by <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>25%</color> / <color style='color:#99FFFF;'>30%</color> / <color style='color:#99FFFF;'>35%</color> / <color style='color:#99FFFF;'>40%</color> . Additionally, provides an ATK Bonus based on <color style='color:#99FFFF;'>1.2%</color> / <color style='color:#99FFFF;'>1.5%</color> / <color style='color:#99FFFF;'>1.8%</color> / <color style='color:#99FFFF;'>2.1%</color> / <color style='color:#99FFFF;'>2.4%</color>  of the wielder's Max HP."
+                ]
+            }
+        }
     },
     "111509": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "Gain a <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>15%</color> / <color style='color:#99FFFF;'>18%</color> / <color style='color:#99FFFF;'>21%</color> / <color style='color:#99FFFF;'>24%</color>  Elemental DMG Bonus for all elements and receive the might of the Mistsplitter's Emblem. At stack levels 1/2/3, the Mistsplitter's Emblem provides a <color style='color:#99FFFF;'>8/16/28%</color> / <color style='color:#99FFFF;'>10/20/35%</color> / <color style='color:#99FFFF;'>12/24/42%</color> / <color style='color:#99FFFF;'>14/28/49%</color> / <color style='color:#99FFFF;'>16/32/56%</color>  Elemental DMG Bonus for the character's Elemental Type. The character will obtain 1 stack of the Mistsplitter's Emblem in each of the following scenarios: Normal Attack deals Elemental DMG (stack lasts 5s), casting Elemental Burst (stack lasts 10s); Energy is less than 100% (stack disappears when Energy is full). Each stack's duration is calculated independently."
+                ]
+            }
+        }
     },
     "111510": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "Obtain <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>15%</color> / <color style='color:#99FFFF;'>18%</color> / <color style='color:#99FFFF;'>21%</color> / <color style='color:#99FFFF;'>24%</color>  All Elemental DMG Bonus. When other nearby party members use Elemental Skills, the character equipping this weapon will gain 1 Wavespike stack. Max 2 stacks. This effect can be triggered once every 0.3s. When the character equipping this weapon uses an Elemental Skill, all stacks of Wavespike will be consumed to gain Rippling Upheaval: each stack of Wavespike consumed will increase Normal Attack DMG by <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>25%</color> / <color style='color:#99FFFF;'>30%</color> / <color style='color:#99FFFF;'>35%</color> / <color style='color:#99FFFF;'>40%</color>  for 8s."
+                ]
+            }
+        }
     },
     "111511": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "HP increased by <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>25%</color> / <color style='color:#99FFFF;'>30%</color> / <color style='color:#99FFFF;'>35%</color> / <color style='color:#99FFFF;'>40%</color> . When an Elemental Skill hits opponents, you gain the Grand Hymn effect for 20s. This effect increases the equipping character's Elemental Mastery by <color style='color:#99FFFF;'>0.12%</color> / <color style='color:#99FFFF;'>0.15%</color> / <color style='color:#99FFFF;'>0.18%</color> / <color style='color:#99FFFF;'>0.21%</color> / <color style='color:#99FFFF;'>0.24%</color>  of their Max HP. This effect can trigger once every 0.3s. Max 3 stacks. When this effect gains 3 stacks, or when the third stack's duration is refreshed, the Elemental Mastery of all nearby party members will be increased by <color style='color:#99FFFF;'>0.2%</color> / <color style='color:#99FFFF;'>0.25%</color> / <color style='color:#99FFFF;'>0.3%</color> / <color style='color:#99FFFF;'>0.35%</color> / <color style='color:#99FFFF;'>0.4%</color>  of the equipping character's max HP for 20s."
+                ]
+            }
+        }
     },
     "111512": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "CRIT Rate is increased by <color style='color:#99FFFF;'>4%</color> / <color style='color:#99FFFF;'>5%</color> / <color style='color:#99FFFF;'>6%</color> / <color style='color:#99FFFF;'>7%</color> / <color style='color:#99FFFF;'>8%</color> . After Normal Attacks deal Elemental DMG, the Foliar Incision effect will be obtained, increasing DMG dealt by Normal Attacks and Elemental Skills by <color style='color:#99FFFF;'>120%</color> / <color style='color:#99FFFF;'>150%</color> / <color style='color:#99FFFF;'>180%</color> / <color style='color:#99FFFF;'>210%</color> / <color style='color:#99FFFF;'>240%</color>  of Elemental Mastery. This effect will disappear after 28 DMG instances or 12s. You can obtain Foliar Incision once every 12s."
+                ]
+            }
+        }
     },
     "111513": {
         "Ver": {
@@ -19667,6 +19603,11 @@ var _WeaponAffixPConfig = {
             "4": {
                 "Affix": [
                     "When the equipping character's current HP increases or decreases, Elemental Skill DMG dealt will be increased by <color style='color:#99FFFF;'>8%</color> / <color style='color:#99FFFF;'>10%</color> / <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>14%</color> / <color style='color:#99FFFF;'>16%</color>  for 6s. Max 3 stacks. This effect can be triggered once every 0.2s. When other party members' current HP increases or decreases, the equipping character's Max HP will be increased by <color style='color:#99FFFF;'>14%</color> / <color style='color:#99FFFF;'>17.5%</color> / <color style='color:#99FFFF;'>21%</color> / <color style='color:#99FFFF;'>24.5%</color> / <color style='color:#99FFFF;'>28%</color>  for 6s. Max 2 stacks. This effect can be triggered once every 0.2s, and can be triggered even if the wielder is off-field."
+                ]
+            },
+            "L": {
+                "Affix": [
+                    "When the equipping character's current HP increases or decreases, Elemental Skill DMG dealt will be increased by <color style='color:#99FFFF;'>8%</color> / <color style='color:#99FFFF;'>10%</color> / <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>14%</color> / <color style='color:#99FFFF;'>16%</color>  for 6s. Max 3 stacks. This effect can be triggered once every 0.2s. When other party members' current HP increases or decreases, the equipping character's Max HP will be increased by <color style='color:#99FFFF;'>14%</color> / <color style='color:#99FFFF;'>17.5%</color> / <color style='color:#99FFFF;'>21%</color> / <color style='color:#99FFFF;'>24.5%</color> / <color style='color:#99FFFF;'>28%</color>  for 6s. Max 2 stacks. This effect can be triggered once every 0.2s. The aforementioned effects can be triggered even if the wielder is off-field."
                 ]
             }
         }
@@ -19692,164 +19633,481 @@ var _WeaponAffixPConfig = {
                 "Affix": [
                     "Normal Attack DMG is increased by <color style='color:#99FFFF;'>16%</color> / <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>24%</color> / <color style='color:#99FFFF;'>28%</color> / <color style='color:#99FFFF;'>32%</color>  and Elemental Skill DMG is increased by <color style='color:#99FFFF;'>24%</color> / <color style='color:#99FFFF;'>30%</color> / <color style='color:#99FFFF;'>36%</color> / <color style='color:#99FFFF;'>42%</color> / <color style='color:#99FFFF;'>48%</color> . After a nearby active character deals Geo DMG, the aforementioned effects increase by 100% for 15s. Additionally, the wielder's DEF is increased by <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>25%</color> / <color style='color:#99FFFF;'>30%</color> / <color style='color:#99FFFF;'>35%</color> / <color style='color:#99FFFF;'>40%</color> ."
                 ]
+            },
+            "L": {
+                "Affix": [
+                    "Normal Attack DMG is increased by <color style='color:#99FFFF;'>16%</color> / <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>24%</color> / <color style='color:#99FFFF;'>28%</color> / <color style='color:#99FFFF;'>32%</color>  and Elemental Skill DMG is increased by <color style='color:#99FFFF;'>24%</color> / <color style='color:#99FFFF;'>30%</color> / <color style='color:#99FFFF;'>36%</color> / <color style='color:#99FFFF;'>42%</color> / <color style='color:#99FFFF;'>48%</color> . After a nearby active character deals Geo DMG, the aforementioned effects increase by 100% for 15s. Additionally, the wielder's DEF is increased by <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>25%</color> / <color style='color:#99FFFF;'>30%</color> / <color style='color:#99FFFF;'>35%</color> / <color style='color:#99FFFF;'>40%</color> ."
+                ]
             }
         }
     },
     "112301": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "When HP falls below <color style='color:#99FFFF;'>70%</color> / <color style='color:#99FFFF;'>75%</color> / <color style='color:#99FFFF;'>80%</color> / <color style='color:#99FFFF;'>85%</color> / <color style='color:#99FFFF;'>90%</color> , increases Charged Attack DMG by <color style='color:#99FFFF;'>30%</color> / <color style='color:#99FFFF;'>35%</color> / <color style='color:#99FFFF;'>40%</color> / <color style='color:#99FFFF;'>45%</color> / <color style='color:#99FFFF;'>50%</color>  and Charged Attacks become harder to interrupt."
+                ]
+            }
+        }
     },
     "112302": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "Increases DMG dealt against opponents affected by Pyro or Electro by <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>15%</color> / <color style='color:#99FFFF;'>18%</color> / <color style='color:#99FFFF;'>21%</color> / <color style='color:#99FFFF;'>24%</color> ."
+                ]
+            }
+        }
     },
     "112303": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "Defeating an opponent restores <color style='color:#99FFFF;'>8%</color> / <color style='color:#99FFFF;'>10%</color> / <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>14%</color> / <color style='color:#99FFFF;'>16%</color>  HP."
+                ]
+            }
+        }
     },
     "112304": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "Upon causing an Overloaded, Melt, Burning, Vaporize, Burgeon, or a Pyro-infused Swirl reaction, ATK is increased by <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>25%</color> / <color style='color:#99FFFF;'>30%</color> / <color style='color:#99FFFF;'>35%</color> / <color style='color:#99FFFF;'>40%</color>  for 12s."
+                ]
+            }
+        }
     },
     "112305": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "After using an Elemental Skill, on hit, Normal and Charged Attacks deal additional DMG equal to <color style='color:#99FFFF;'>60%</color> / <color style='color:#99FFFF;'>75%</color> / <color style='color:#99FFFF;'>90%</color> / <color style='color:#99FFFF;'>105%</color> / <color style='color:#99FFFF;'>120%</color>  of ATK in a small AoE. Effect lasts 15s. DMG can only occur once every 3s."
+                ]
+            }
+        }
     },
     "112306": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "On hit, Normal or Charged Attacks increase ATK by <color style='color:#99FFFF;'>6%</color> / <color style='color:#99FFFF;'>7%</color> / <color style='color:#99FFFF;'>8%</color> / <color style='color:#99FFFF;'>9%</color> / <color style='color:#99FFFF;'>10%</color>  for 6s. Max 4 stacks. Can occur once every 0.5s."
+                ]
+            }
+        }
     },
     "112401": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "CRIT Hits have a <color style='color:#99FFFF;'>60%</color> / <color style='color:#99FFFF;'>70%</color> / <color style='color:#99FFFF;'>80%</color> / <color style='color:#99FFFF;'>90%</color> / <color style='color:#99FFFF;'>100%</color>  chance to generate a small amount of Elemental Particles, which will regenerate 6 Energy for the character. Can only occur once every <color style='color:#99FFFF;'>12</color> / <color style='color:#99FFFF;'>10.5</color> / <color style='color:#99FFFF;'>9</color> / <color style='color:#99FFFF;'>7.5</color> / <color style='color:#99FFFF;'>6</color> s."
+                ]
+            }
+        }
     },
     "112402": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "Taking DMG generates a shield which absorbs DMG up to <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>23%</color> / <color style='color:#99FFFF;'>26%</color> / <color style='color:#99FFFF;'>29%</color> / <color style='color:#99FFFF;'>32%</color>  of Max HP. This shield lasts for 10s or until broken, and can only be triggered once every <color style='color:#99FFFF;'>45</color> / <color style='color:#99FFFF;'>45</color> / <color style='color:#99FFFF;'>45</color> / <color style='color:#99FFFF;'>45</color> / <color style='color:#99FFFF;'>45</color> s. While protected by a shield, the character gains <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>15%</color> / <color style='color:#99FFFF;'>18%</color> / <color style='color:#99FFFF;'>21%</color> / <color style='color:#99FFFF;'>24%</color>  increased DMG."
+                ]
+            }
+        }
     },
     "112403": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "After damaging an opponent with an Elemental Skill, the skill has a <color style='color:#99FFFF;'>40%</color> / <color style='color:#99FFFF;'>50%</color> / <color style='color:#99FFFF;'>60%</color> / <color style='color:#99FFFF;'>70%</color> / <color style='color:#99FFFF;'>80%</color>  chance to end its own CD. Can only occur once every <color style='color:#99FFFF;'>30</color> / <color style='color:#99FFFF;'>26</color> / <color style='color:#99FFFF;'>22s</color> / <color style='color:#99FFFF;'>19</color> / <color style='color:#99FFFF;'>16s</color> ."
+                ]
+            }
+        }
     },
     "112404": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "Upon damaging an opponent, increases CRIT Rate by <color style='color:#99FFFF;'>8%</color> / <color style='color:#99FFFF;'>10%</color> / <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>14%</color> / <color style='color:#99FFFF;'>16%</color> . Max 5 stacks. A CRIT Hit removes all stacks."
+                ]
+            }
+        }
     },
     "112405": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "Increases DMG against opponents affected by Hydro or Electro by <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>24%</color> / <color style='color:#99FFFF;'>28%</color> / <color style='color:#99FFFF;'>32%</color> / <color style='color:#99FFFF;'>36%</color> ."
+                ]
+            }
+        }
     },
     "112406": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "On hit, Normal or Charged Attacks have a 50% chance to deal an additional <color style='color:#99FFFF;'>240%</color> / <color style='color:#99FFFF;'>300%</color> / <color style='color:#99FFFF;'>360%</color> / <color style='color:#99FFFF;'>420%</color> / <color style='color:#99FFFF;'>480%</color>  ATK DMG to opponents within a small AoE. Can only occur once every 15s."
+                ]
+            }
+        }
     },
     "112407": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "On hit, Normal or Charged Attacks increase ATK and DEF by <color style='color:#99FFFF;'>6%</color> / <color style='color:#99FFFF;'>7.5%</color> / <color style='color:#99FFFF;'>9%</color> / <color style='color:#99FFFF;'>10.5%</color> / <color style='color:#99FFFF;'>12%</color>  for 6s. Max 4 stacks. This effect can only occur once every 0.5s."
+                ]
+            }
+        }
     },
     "112408": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "After defeating an opponent, ATK is increased by <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>15%</color> / <color style='color:#99FFFF;'>18%</color> / <color style='color:#99FFFF;'>21%</color> / <color style='color:#99FFFF;'>24%</color>  for 30s. This effect has a maximum of 3 stacks, and the duration of each stack is independent of the others."
+                ]
+            }
+        }
     },
     "112409": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "Every 4s a character is on the field, they will deal <color style='color:#99FFFF;'>6%</color> / <color style='color:#99FFFF;'>7%</color> / <color style='color:#99FFFF;'>8%</color> / <color style='color:#99FFFF;'>9%</color> / <color style='color:#99FFFF;'>10%</color>  more DMG and take <color style='color:#99FFFF;'>3%</color> / <color style='color:#99FFFF;'>2.7%</color> / <color style='color:#99FFFF;'>2.4%</color> / <color style='color:#99FFFF;'>2.2%</color> / <color style='color:#99FFFF;'>2%</color>  more DMG. This effect has a maximum of 5 stacks and will not be reset if the character leaves the field, but will be reduced by 1 stack when the character takes DMG."
+                ]
+            }
+        }
     },
     "112410": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "For every character in the party who hails from Liyue, the character who equips this weapon gains a <color style='color:#99FFFF;'>7%</color> / <color style='color:#99FFFF;'>8%</color> / <color style='color:#99FFFF;'>9%</color> / <color style='color:#99FFFF;'>10%</color> / <color style='color:#99FFFF;'>11%</color>  ATK increase and a <color style='color:#99FFFF;'>3%</color> / <color style='color:#99FFFF;'>4%</color> / <color style='color:#99FFFF;'>5%</color> / <color style='color:#99FFFF;'>6%</color> / <color style='color:#99FFFF;'>7%</color>  CRIT Rate increase. This effect stacks up to 4 times."
+                ]
+            }
+        }
     },
     "112411": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "Hitting an opponent with Normal and Charged Attacks has a <color style='color:#99FFFF;'>60%</color> / <color style='color:#99FFFF;'>70%</color> / <color style='color:#99FFFF;'>80%</color> / <color style='color:#99FFFF;'>90%</color> / <color style='color:#99FFFF;'>100%</color>  chance of forming and dropping an Everfrost Icicle above them, dealing AoE DMG equal to <color style='color:#99FFFF;'>80%</color> / <color style='color:#99FFFF;'>95%</color> / <color style='color:#99FFFF;'>110%</color> / <color style='color:#99FFFF;'>125%</color> / <color style='color:#99FFFF;'>140%</color>  of ATK. Opponents affected by Cryo are instead dealt DMG equal to <color style='color:#99FFFF;'>200%</color> / <color style='color:#99FFFF;'>240%</color> / <color style='color:#99FFFF;'>280%</color> / <color style='color:#99FFFF;'>320%</color> / <color style='color:#99FFFF;'>360%</color>  of ATK. Can only occur once every 10s."
+                ]
+            }
+        }
     },
     "112412": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "Increases Elemental Burst DMG by <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>15%</color> / <color style='color:#99FFFF;'>18%</color> / <color style='color:#99FFFF;'>21%</color> / <color style='color:#99FFFF;'>24%</color> . When Elemental Burst hits opponents, there is a 100% chance of summoning a huge onrush of tuna that deals <color style='color:#99FFFF;'>100%</color> / <color style='color:#99FFFF;'>125%</color> / <color style='color:#99FFFF;'>150%</color> / <color style='color:#99FFFF;'>175%</color> / <color style='color:#99FFFF;'>200%</color>  ATK as AoE DMG. This effect can occur once every 15s."
+                ]
+            }
+        }
     },
     "112414": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "Increases Elemental Skill DMG by <color style='color:#99FFFF;'>6%</color> / <color style='color:#99FFFF;'>7.5%</color> / <color style='color:#99FFFF;'>9%</color> / <color style='color:#99FFFF;'>10.5%</color> / <color style='color:#99FFFF;'>12%</color> . After Elemental Skill hits an opponent, the character loses 3 Energy but regenerates <color style='color:#99FFFF;'>3</color> / <color style='color:#99FFFF;'>3.5</color> / <color style='color:#99FFFF;'>4</color> / <color style='color:#99FFFF;'>4.5</color> / <color style='color:#99FFFF;'>5</color>  Energy every 2s for the next 6s. This effect can occur once every 10s. Can be triggered even when the character is not on the field."
+                ]
+            }
+        }
     },
     "112415": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "The following effect will trigger every 10s: The equipping character will gain <color style='color:#99FFFF;'>24%</color> / <color style='color:#99FFFF;'>30%</color> / <color style='color:#99FFFF;'>36%</color> / <color style='color:#99FFFF;'>42%</color> / <color style='color:#99FFFF;'>48%</color>  of their Elemental Mastery as bonus ATK for 12s, with nearby party members gaining 30% of this buff for the same duration. Multiple instances of this weapon can allow this buff to stack. This effect will still trigger even if the character is not on the field."
+                ]
+            }
+        }
     },
     "112416": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "For every point of the entire party's combined maximum Energy capacity, the Elemental Burst DMG of the character equipping this weapon is increased by <color style='color:#99FFFF;'>0.12%</color> / <color style='color:#99FFFF;'>0.15%</color> / <color style='color:#99FFFF;'>0.18%</color> / <color style='color:#99FFFF;'>0.21%</color> / <color style='color:#99FFFF;'>0.24%</color> . A maximum of <color style='color:#99FFFF;'>40%</color> / <color style='color:#99FFFF;'>50%</color> / <color style='color:#99FFFF;'>60%</color> / <color style='color:#99FFFF;'>70%</color> / <color style='color:#99FFFF;'>80%</color>  increased Elemental Burst DMG can be achieved this way."
+                ]
+            }
+        }
     },
     "112417": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "After triggering Burning, Quicken, Aggravate, Spread, Bloom, Hyperbloom, or Burgeon, a Leaf of Consciousness will be created around the character for a maximum of 10s. When picked up, the Leaf will grant the character <color style='color:#99FFFF;'>60</color> / <color style='color:#99FFFF;'>75</color> / <color style='color:#99FFFF;'>90</color> / <color style='color:#99FFFF;'>105</color> / <color style='color:#99FFFF;'>120</color>  Elemental Mastery for 12s. Only 1 Leaf can be generated this way every 20s. This effect can still be triggered if the character is not on the field. The Leaf of Consciousness' effect cannot stack."
+                ]
+            }
+        }
     },
     "112418": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "Within 8s after the character's Elemental Skill hits an opponent or the character triggers an Elemental Reaction, their ATK and Elemental Mastery will be increased by <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>15%</color> / <color style='color:#99FFFF;'>18%</color> / <color style='color:#99FFFF;'>21%</color> / <color style='color:#99FFFF;'>24%</color>  and <color style='color:#99FFFF;'>48</color> / <color style='color:#99FFFF;'>60</color> / <color style='color:#99FFFF;'>72</color> / <color style='color:#99FFFF;'>84</color> / <color style='color:#99FFFF;'>96</color>  respectively."
+                ]
+            }
+        }
     },
     "112424": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "ATK will be increased by <color style='color:#99FFFF;'>16%</color> / <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>24%</color> / <color style='color:#99FFFF;'>28%</color> / <color style='color:#99FFFF;'>32%</color>  for 15s after being affected by Pyro. This effect can be triggered once every 12s. All Elemental DMG Bonus will be increased by <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>15%</color> / <color style='color:#99FFFF;'>18%</color> / <color style='color:#99FFFF;'>21%</color> / <color style='color:#99FFFF;'>24%</color>  for 15s after being affected by Hydro, Cryo, Electro, or Dendro. This effect can be triggered once every 12s."
+                ]
+            }
+        }
     },
     "112425": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "After the wielder is healed, ATK will be increased by <color style='color:#99FFFF;'>24%</color> / <color style='color:#99FFFF;'>30%</color> / <color style='color:#99FFFF;'>36%</color> / <color style='color:#99FFFF;'>42%</color> / <color style='color:#99FFFF;'>48%</color>  for 8s. This can be triggered even when the character is not on the field."
+                ]
+            }
+        }
     },
     "112427": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "When the wielder is healed or heals others, they will gain a Stoic's Symbol that lasts 30s, up to a maximum of 3 Symbols. When using their Elemental Skill or Burst, all Symbols will be consumed and the Roused effect will be granted for 10s. For each Symbol consumed, gain <color style='color:#99FFFF;'>40</color> / <color style='color:#99FFFF;'>50</color> / <color style='color:#99FFFF;'>60</color> / <color style='color:#99FFFF;'>70</color> / <color style='color:#99FFFF;'>80</color>  Elemental Mastery, and 2s after the effect occurs, <color style='color:#99FFFF;'>2</color> / <color style='color:#99FFFF;'>2.5</color> / <color style='color:#99FFFF;'>3</color> / <color style='color:#99FFFF;'>3.5</color> / <color style='color:#99FFFF;'>4</color>  Energy per Symbol consumed will be restored for said character. The Roused effect can be triggered once every 15s, and Symbols can be gained even when the character is not on the field."
+                ]
+            }
+        }
     },
     "112501": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "Increases all DMG by <color style='color:#99FFFF;'>8%</color> / <color style='color:#99FFFF;'>10%</color> / <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>14%</color> / <color style='color:#99FFFF;'>16%</color> . After using an Elemental Burst, a vacuum blade that does <color style='color:#99FFFF;'>80%</color> / <color style='color:#99FFFF;'>100%</color> / <color style='color:#99FFFF;'>120%</color> / <color style='color:#99FFFF;'>140%</color> / <color style='color:#99FFFF;'>160%</color>  of ATK as DMG to opponents along its path will be created when Normal or Charged Attacks hit. Lasts for 20s or 8 vacuum blades."
+                ]
+            }
+        }
     },
     "112502": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "Increases ATK by <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>25%</color> / <color style='color:#99FFFF;'>30%</color> / <color style='color:#99FFFF;'>35%</color> / <color style='color:#99FFFF;'>40%</color> . On hit, attacks against opponents with less than 30% HP increase all party members' ATK by <color style='color:#99FFFF;'>40%</color> / <color style='color:#99FFFF;'>50%</color> / <color style='color:#99FFFF;'>60%</color> / <color style='color:#99FFFF;'>70%</color> / <color style='color:#99FFFF;'>80%</color>  for 12s. Can only occur once every 30s."
+                ]
+            }
+        }
     },
     "112503": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "A part of the \"Millennial Movement\" that wanders amidst the winds. Increases ATK by <color style='color:#99FFFF;'>16%</color> / <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>24%</color> / <color style='color:#99FFFF;'>28%</color> / <color style='color:#99FFFF;'>32%</color> , and when Normal or Charged Attacks hit opponents, the character gains a Sigil of Whispers. This effect can be triggered once every 0.3s. When you possess 4 Sigils of Whispers, all of them will be consumed and all nearby party members will obtain the \"Millennial Movement: Banner-Hymn\" effect for 12s. \"Millennial Movement: Banner-Hymn\" increases Normal ATK SPD by <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>15%</color> / <color style='color:#99FFFF;'>18%</color> / <color style='color:#99FFFF;'>21%</color> / <color style='color:#99FFFF;'>24%</color>  and increases ATK by <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>25%</color> / <color style='color:#99FFFF;'>30%</color> / <color style='color:#99FFFF;'>35%</color> / <color style='color:#99FFFF;'>40%</color> . Once this effect is triggered, you will not gain Sigils of Whispers for 20s. Of the many effects of the \"Millennial Movement,\" buffs of the same type will not stack."
+                ]
+            }
+        }
     },
     "112504": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "Increases Shield Strength by <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>25%</color> / <color style='color:#99FFFF;'>30%</color> / <color style='color:#99FFFF;'>35%</color> / <color style='color:#99FFFF;'>40%</color> . Scoring hits on opponents increases ATK by <color style='color:#99FFFF;'>4%</color> / <color style='color:#99FFFF;'>5%</color> / <color style='color:#99FFFF;'>6%</color> / <color style='color:#99FFFF;'>7%</color> / <color style='color:#99FFFF;'>8%</color>  for 8s. Max 5 stacks. Can only occur once every 0.3s. While protected by a shield, this ATK increase effect is increased by 100%."
+                ]
+            }
+        }
     },
     "112510": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "DEF is increased by <color style='color:#99FFFF;'>28%</color> / <color style='color:#99FFFF;'>35%</color> / <color style='color:#99FFFF;'>42%</color> / <color style='color:#99FFFF;'>49%</color> / <color style='color:#99FFFF;'>56%</color> . Normal and Charged Attack DMG is increased by <color style='color:#99FFFF;'>40%</color> / <color style='color:#99FFFF;'>50%</color> / <color style='color:#99FFFF;'>60%</color> / <color style='color:#99FFFF;'>70%</color> / <color style='color:#99FFFF;'>80%</color>  of DEF."
+                ]
+            }
+        }
     },
     "112511": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "After the character's Elemental Skill hits an opponent, their ATK will be increased by <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>25%</color> / <color style='color:#99FFFF;'>30%</color> / <color style='color:#99FFFF;'>35%</color> / <color style='color:#99FFFF;'>40%</color>  for 8s. After the character takes DMG, their ATK will be increased by <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>25%</color> / <color style='color:#99FFFF;'>30%</color> / <color style='color:#99FFFF;'>35%</color> / <color style='color:#99FFFF;'>40%</color>  for 8s. The 2 aforementioned effects can be triggered even when the character is not on the field. Additionally, when not protected by a shield, the character's Max HP will be increased by <color style='color:#99FFFF;'>32%</color> / <color style='color:#99FFFF;'>40%</color> / <color style='color:#99FFFF;'>48%</color> / <color style='color:#99FFFF;'>56%</color> / <color style='color:#99FFFF;'>64%</color> ."
+                ]
+            }
+        }
     },
     "113301": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "Increases Normal Attack DMG by <color style='color:#99FFFF;'>24%</color> / <color style='color:#99FFFF;'>30%</color> / <color style='color:#99FFFF;'>36%</color> / <color style='color:#99FFFF;'>42%</color> / <color style='color:#99FFFF;'>48%</color> ."
+                ]
+            }
+        }
     },
     "113302": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "Normal Attacks deal an additional <color style='color:#99FFFF;'>160%</color> / <color style='color:#99FFFF;'>200%</color> / <color style='color:#99FFFF;'>240%</color> / <color style='color:#99FFFF;'>280%</color> / <color style='color:#99FFFF;'>320%</color>  ATK as DMG. This effect can only occur once every 10s."
+                ]
+            }
+        }
     },
     "113303": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "Increases DMG against slimes by <color style='color:#99FFFF;'>40%</color> / <color style='color:#99FFFF;'>50%</color> / <color style='color:#99FFFF;'>60%</color> / <color style='color:#99FFFF;'>70%</color> / <color style='color:#99FFFF;'>80%</color> ."
+                ]
+            }
+        }
     },
     "113304": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "Defeating an opponent restores <color style='color:#99FFFF;'>8%</color> / <color style='color:#99FFFF;'>10%</color> / <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>14%</color> / <color style='color:#99FFFF;'>16%</color>  HP."
+                ]
+            }
+        }
     },
     "113401": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "Increases DMG against opponents affected by Hydro or Pyro by <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>24%</color> / <color style='color:#99FFFF;'>28%</color> / <color style='color:#99FFFF;'>32%</color> / <color style='color:#99FFFF;'>36%</color> ."
+                ]
+            }
+        }
     },
     "113402": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "After using an Elemental Skill, increases Normal and Charged Attack DMG by <color style='color:#99FFFF;'>8%</color> / <color style='color:#99FFFF;'>10%</color> / <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>14%</color> / <color style='color:#99FFFF;'>16%</color>  for 12s. Max 2 stacks."
+                ]
+            }
+        }
     },
     "113403": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "After picking up an Elemental Orb/Particle, Normal and Charged Attacks deal additional DMG equal to <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>25%</color> / <color style='color:#99FFFF;'>30%</color> / <color style='color:#99FFFF;'>35%</color> / <color style='color:#99FFFF;'>40%</color>  of ATK for 5s."
+                ]
+            }
+        }
     },
     "113404": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "After defeating an enemy, ATK is increased by <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>15%</color> / <color style='color:#99FFFF;'>18%</color> / <color style='color:#99FFFF;'>21%</color> / <color style='color:#99FFFF;'>24%</color>  for 30s. This effect has a maximum of 3 stacks, and the duration of each stack is independent of the others."
+                ]
+            }
+        }
     },
     "113405": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "If there are at least 2 opponents nearby, ATK is increased by <color style='color:#99FFFF;'>16%</color> / <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>24%</color> / <color style='color:#99FFFF;'>28%</color> / <color style='color:#99FFFF;'>32%</color>  and DEF is increased by <color style='color:#99FFFF;'>16%</color> / <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>24%</color> / <color style='color:#99FFFF;'>28%</color> / <color style='color:#99FFFF;'>32%</color> . If there are fewer than 2 opponents nearby, ATK is increased by <color style='color:#99FFFF;'>24%</color> / <color style='color:#99FFFF;'>30%</color> / <color style='color:#99FFFF;'>36%</color> / <color style='color:#99FFFF;'>42%</color> / <color style='color:#99FFFF;'>48%</color> ."
+                ]
+            }
+        }
     },
     "113406": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "For every character in the party who hails from Liyue, the character who equips this weapon gains a <color style='color:#99FFFF;'>7%</color> / <color style='color:#99FFFF;'>8%</color> / <color style='color:#99FFFF;'>9%</color> / <color style='color:#99FFFF;'>10%</color> / <color style='color:#99FFFF;'>11%</color>  ATK increase and a <color style='color:#99FFFF;'>3%</color> / <color style='color:#99FFFF;'>4%</color> / <color style='color:#99FFFF;'>5%</color> / <color style='color:#99FFFF;'>6%</color> / <color style='color:#99FFFF;'>7%</color>  CRIT Rate increase. This effect stacks up to 4 times."
+                ]
+            }
+        }
     },
     "113407": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "CRIT Hits have a <color style='color:#99FFFF;'>60%</color> / <color style='color:#99FFFF;'>70%</color> / <color style='color:#99FFFF;'>80%</color> / <color style='color:#99FFFF;'>90%</color> / <color style='color:#99FFFF;'>100%</color>  chance to generate a small amount of Elemental Particles, which will regenerate 6 Energy for the character. Can only occur once every <color style='color:#99FFFF;'>12</color> / <color style='color:#99FFFF;'>10.5</color> / <color style='color:#99FFFF;'>9</color> / <color style='color:#99FFFF;'>7.5</color> / <color style='color:#99FFFF;'>6</color> s."
+                ]
+            }
+        }
     },
     "113408": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "Upon damaging an opponent, increases CRIT Rate by <color style='color:#99FFFF;'>8%</color> / <color style='color:#99FFFF;'>10%</color> / <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>14%</color> / <color style='color:#99FFFF;'>16%</color> . Max 5 stacks. A CRIT Hit removes all stacks."
+                ]
+            }
+        }
     },
     "113409": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "Hitting an opponent with Normal and Charged Attacks has a <color style='color:#99FFFF;'>60%</color> / <color style='color:#99FFFF;'>70%</color> / <color style='color:#99FFFF;'>80%</color> / <color style='color:#99FFFF;'>90%</color> / <color style='color:#99FFFF;'>100%</color>  chance of forming and dropping an Everfrost Icicle above them, dealing AoE DMG equal to <color style='color:#99FFFF;'>80%</color> / <color style='color:#99FFFF;'>95%</color> / <color style='color:#99FFFF;'>110%</color> / <color style='color:#99FFFF;'>125%</color> / <color style='color:#99FFFF;'>140%</color>  of ATK. Opponents affected by Cryo are instead dealt DMG equal to <color style='color:#99FFFF;'>200%</color> / <color style='color:#99FFFF;'>240%</color> / <color style='color:#99FFFF;'>280%</color> / <color style='color:#99FFFF;'>320%</color> / <color style='color:#99FFFF;'>360%</color>  of ATK. Can only occur once every 10s."
+                ]
+            }
+        }
     },
     "113414": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "Increases Elemental Skill DMG by <color style='color:#99FFFF;'>6%</color> / <color style='color:#99FFFF;'>7.5%</color> / <color style='color:#99FFFF;'>9%</color> / <color style='color:#99FFFF;'>10.5%</color> / <color style='color:#99FFFF;'>12%</color> . After Elemental Skill hits an opponent, the character loses 3 Energy but regenerates <color style='color:#99FFFF;'>3</color> / <color style='color:#99FFFF;'>3.5</color> / <color style='color:#99FFFF;'>4</color> / <color style='color:#99FFFF;'>4.5</color> / <color style='color:#99FFFF;'>5</color>  Energy every 2s for the next 6s. This effect can occur once every 10s. Can be triggered even when the character is not on the field."
+                ]
+            }
+        }
     },
     "113415": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "Increases Elemental Burst DMG by <color style='color:#99FFFF;'>16%</color> / <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>24%</color> / <color style='color:#99FFFF;'>28%</color> / <color style='color:#99FFFF;'>32%</color>  and Elemental Burst CRIT Rate by <color style='color:#99FFFF;'>6%</color> / <color style='color:#99FFFF;'>7.5%</color> / <color style='color:#99FFFF;'>9%</color> / <color style='color:#99FFFF;'>10.5%</color> / <color style='color:#99FFFF;'>12%</color> ."
+                ]
+            }
+        }
     },
     "113416": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "For every point of the entire party's combined maximum Energy capacity, the Elemental Burst DMG of the character equipping this weapon is increased by <color style='color:#99FFFF;'>0.12%</color> / <color style='color:#99FFFF;'>0.15%</color> / <color style='color:#99FFFF;'>0.18%</color> / <color style='color:#99FFFF;'>0.21%</color> / <color style='color:#99FFFF;'>0.24%</color> . A maximum of <color style='color:#99FFFF;'>40%</color> / <color style='color:#99FFFF;'>50%</color> / <color style='color:#99FFFF;'>60%</color> / <color style='color:#99FFFF;'>70%</color> / <color style='color:#99FFFF;'>80%</color>  increased Elemental Burst DMG can be achieved this way."
+                ]
+            }
+        }
     },
     "113417": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "After triggering Burning, Quicken, Aggravate, Spread, Bloom, Hyperbloom, or Burgeon, a Leaf of Revival will be created around the character for a maximum of 10s. When picked up, the Leaf will grant the character <color style='color:#99FFFF;'>16%</color> / <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>24%</color> / <color style='color:#99FFFF;'>28%</color> / <color style='color:#99FFFF;'>32%</color>  ATK for 12s. Only 1 Leaf can be generated this way every 20s. This effect can still be triggered if the character is not on the field."
+                ]
+            }
+        }
     },
     "113419": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "Within 10s after an Elemental Reaction is triggered, ATK is increased by <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>15%</color> / <color style='color:#99FFFF;'>18%</color> / <color style='color:#99FFFF;'>21%</color> / <color style='color:#99FFFF;'>24%</color>  and Elemental Mastery is increased by <color style='color:#99FFFF;'>48</color> / <color style='color:#99FFFF;'>60</color> / <color style='color:#99FFFF;'>72</color> / <color style='color:#99FFFF;'>84</color> / <color style='color:#99FFFF;'>96</color> ."
+                ]
+            }
+        }
     },
     "113424": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "When there are at least 3 different Elemental Types in your party, Elemental Mastery will be increased by <color style='color:#99FFFF;'>120.</color> / <color style='color:#99FFFF;'>150.</color> / <color style='color:#99FFFF;'>180.</color> / <color style='color:#99FFFF;'>210.</color> / <color style='color:#99FFFF;'>240.</color> "
+                ]
+            }
+        }
     },
     "113425": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "When the wielder is healed, restore <color style='color:#99FFFF;'>8</color> / <color style='color:#99FFFF;'>10</color> / <color style='color:#99FFFF;'>12</color> / <color style='color:#99FFFF;'>14</color> / <color style='color:#99FFFF;'>16</color>  Energy. This effect can be triggered once every 10s, and can occur even when the character is not on the field."
+                ]
+            }
+        }
     },
     "113426": {
         "Ver": {
@@ -19872,254 +20130,739 @@ var _WeaponAffixPConfig = {
                 "Affix": [
                     "When the wielder performs healing, restore <color style='color:#99FFFF;'>8</color> / <color style='color:#99FFFF;'>10</color> / <color style='color:#99FFFF;'>12</color> / <color style='color:#99FFFF;'>14</color> / <color style='color:#99FFFF;'>16</color>  Energy. This effect can be triggered once every 10s and can occur even when the character is not on the field."
                 ]
+            },
+            "L": {
+                "Affix": [
+                    "When the wielder performs healing, restore <color style='color:#99FFFF;'>8</color> / <color style='color:#99FFFF;'>10</color> / <color style='color:#99FFFF;'>12</color> / <color style='color:#99FFFF;'>14</color> / <color style='color:#99FFFF;'>16</color>  Energy. This effect can be triggered once every 10s and can occur even when the character is not on the field."
+                ]
             }
         }
     },
     "113427": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "When the wielder is healed or heals others, they will gain a Unity's Symbol that lasts 30s, up to a maximum of 3 Symbols. When using their Elemental Skill or Burst, all Symbols will be consumed and the Struggle effect will be granted for 10s. For each Symbol consumed, gain <color style='color:#99FFFF;'>3%</color> / <color style='color:#99FFFF;'>4%</color> / <color style='color:#99FFFF;'>5%</color> / <color style='color:#99FFFF;'>6%</color> / <color style='color:#99FFFF;'>7%</color>  ATK and <color style='color:#99FFFF;'>7%</color> / <color style='color:#99FFFF;'>8.5%</color> / <color style='color:#99FFFF;'>10%</color> / <color style='color:#99FFFF;'>11.5%</color> / <color style='color:#99FFFF;'>13%</color>  All Elemental DMG Bonus. The Struggle effect can be triggered once every 15s, and Symbols can be gained even when the character is not on the field."
+                ]
+            }
+        }
     },
     "113501": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "HP increased by <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>25%</color> / <color style='color:#99FFFF;'>30%</color> / <color style='color:#99FFFF;'>35%</color> / <color style='color:#99FFFF;'>40%</color> . Additionally, provides an ATK Bonus based on <color style='color:#99FFFF;'>0.8%</color> / <color style='color:#99FFFF;'>1%</color> / <color style='color:#99FFFF;'>1.2%</color> / <color style='color:#99FFFF;'>1.4%</color> / <color style='color:#99FFFF;'>1.6%</color>  of the wielder's Max HP. When the wielder's HP is less than 50%, this ATK Bonus is increased by an additional <color style='color:#99FFFF;'>1%</color> / <color style='color:#99FFFF;'>1.2%</color> / <color style='color:#99FFFF;'>1.4%</color> / <color style='color:#99FFFF;'>1.6%</color> / <color style='color:#99FFFF;'>1.8%</color>  of Max HP."
+                ]
+            }
+        }
     },
     "113502": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "Increases CRIT Rate by <color style='color:#99FFFF;'>8%</color> / <color style='color:#99FFFF;'>10%</color> / <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>14%</color> / <color style='color:#99FFFF;'>16%</color>  and increases Normal ATK SPD by <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>12%</color> . Additionally, Normal and Charged Attacks hits on opponents have a <color style='color:#99FFFF;'>50%</color> / <color style='color:#99FFFF;'>50%</color> / <color style='color:#99FFFF;'>50%</color> / <color style='color:#99FFFF;'>50%</color> / <color style='color:#99FFFF;'>50%</color>  chance to trigger a vacuum blade that deals <color style='color:#99FFFF;'>40%</color> / <color style='color:#99FFFF;'>55%</color> / <color style='color:#99FFFF;'>70%</color> / <color style='color:#99FFFF;'>85%</color> / <color style='color:#99FFFF;'>100%</color>  of ATK as DMG in a small AoE. This effect can occur no more than once every 2s."
+                ]
+            }
+        }
     },
     "113504": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "Increases Shield Strength by <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>25%</color> / <color style='color:#99FFFF;'>30%</color> / <color style='color:#99FFFF;'>35%</color> / <color style='color:#99FFFF;'>40%</color> . Scoring hits on opponents increases ATK by <color style='color:#99FFFF;'>4%</color> / <color style='color:#99FFFF;'>5%</color> / <color style='color:#99FFFF;'>6%</color> / <color style='color:#99FFFF;'>7%</color> / <color style='color:#99FFFF;'>8%</color>  for 8s. Max 5 stacks. Can only occur once every 0.3s. While protected by a shield, this ATK increase effect is increased by 100%."
+                ]
+            }
+        }
     },
     "113505": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "On hit, increases ATK by <color style='color:#99FFFF;'>3.2%</color> / <color style='color:#99FFFF;'>3.9%</color> / <color style='color:#99FFFF;'>4.6%</color> / <color style='color:#99FFFF;'>5.3%</color> / <color style='color:#99FFFF;'>6%</color>  for 6s. Max 7 stacks. This effect can only occur once every 0.3s. While in possession of the maximum possible stacks, DMG dealt is increased by <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>15%</color> / <color style='color:#99FFFF;'>18%</color> / <color style='color:#99FFFF;'>21%</color> / <color style='color:#99FFFF;'>24%</color> ."
+                ]
+            }
+        }
     },
     "113507": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "Gain <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>15%</color> / <color style='color:#99FFFF;'>18%</color> / <color style='color:#99FFFF;'>21%</color> / <color style='color:#99FFFF;'>24%</color>  All Elemental DMG Bonus. Obtain Consummation for 20s after using an Elemental Skill, causing ATK to increase by <color style='color:#99FFFF;'>3.2%</color> / <color style='color:#99FFFF;'>4%</color> / <color style='color:#99FFFF;'>4.8%</color> / <color style='color:#99FFFF;'>5.6%</color> / <color style='color:#99FFFF;'>6.4%</color>  per second. This ATK increase has a maximum of 6 stacks. When the character equipped with this weapon is not on the field, Consummation's ATK increase is doubled."
+                ]
+            }
+        }
     },
     "113509": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "ATK increased by <color style='color:#99FFFF;'>28%</color> / <color style='color:#99FFFF;'>35%</color> / <color style='color:#99FFFF;'>42%</color> / <color style='color:#99FFFF;'>49%</color> / <color style='color:#99FFFF;'>56%</color>  of Energy Recharge over the base 100%. You can gain a maximum bonus of <color style='color:#99FFFF;'>80%</color> / <color style='color:#99FFFF;'>90%</color> / <color style='color:#99FFFF;'>100%</color> / <color style='color:#99FFFF;'>110%</color> / <color style='color:#99FFFF;'>120%</color>  ATK. Gain <color style='color:#99FFFF;'>30%</color> / <color style='color:#99FFFF;'>35%</color> / <color style='color:#99FFFF;'>40%</color> / <color style='color:#99FFFF;'>45%</color> / <color style='color:#99FFFF;'>50%</color>  Energy Recharge for 12s after using an Elemental Burst."
+                ]
+            }
+        }
     },
     "113511": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "The equipping character gains <color style='color:#99FFFF;'>52%</color> / <color style='color:#99FFFF;'>65%</color> / <color style='color:#99FFFF;'>78%</color> / <color style='color:#99FFFF;'>91%</color> / <color style='color:#99FFFF;'>104%</color>  of their Elemental Mastery as bonus ATK. When an Elemental Skill hits opponents, the Dream of the Scarlet Sands effect will be gained for 10s: The equipping character will gain <color style='color:#99FFFF;'>28%</color> / <color style='color:#99FFFF;'>35%</color> / <color style='color:#99FFFF;'>42%</color> / <color style='color:#99FFFF;'>49%</color> / <color style='color:#99FFFF;'>56%</color>  of their Elemental Mastery as bonus ATK. Max 3 stacks."
+                ]
+            }
+        }
     },
     "114301": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "Increases DMG against opponents affected by Hydro or Electro by <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>15%</color> / <color style='color:#99FFFF;'>18%</color> / <color style='color:#99FFFF;'>21%</color> / <color style='color:#99FFFF;'>24%</color> ."
+                ]
+            }
+        }
     },
     "114302": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "When switching characters, the new character taking the field has their ATK increased by <color style='color:#99FFFF;'>24%</color> / <color style='color:#99FFFF;'>30%</color> / <color style='color:#99FFFF;'>36%</color> / <color style='color:#99FFFF;'>42%</color> / <color style='color:#99FFFF;'>48%</color>  for 10s. This effect can only occur once every 20s."
+                ]
+            }
+        }
     },
     "114303": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "Picking up an Elemental Energy Orb/Particle recovers <color style='color:#99FFFF;'>1%</color> / <color style='color:#99FFFF;'>1.25%</color> / <color style='color:#99FFFF;'>1.5%</color> / <color style='color:#99FFFF;'>1.75%</color> / <color style='color:#99FFFF;'>2%</color>  HP."
+                ]
+            }
+        }
     },
     "114304": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "Upon causing a Vaporize, Electro-Charged, Frozen, Bloom, or a Hydro-infused Swirl reaction, increases ATK by <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>25%</color> / <color style='color:#99FFFF;'>30%</color> / <color style='color:#99FFFF;'>35%</color> / <color style='color:#99FFFF;'>40%</color>  for 12s."
+                ]
+            }
+        }
     },
     "114305": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "Defeating an opponent increases Movement SPD and ATK by <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>14%</color> / <color style='color:#99FFFF;'>16%</color> / <color style='color:#99FFFF;'>18%</color> / <color style='color:#99FFFF;'>20%</color>  for 15s."
+                ]
+            }
+        }
     },
     "114306": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "Normal Attack hits increase all Elemental DMG by <color style='color:#99FFFF;'>6%</color> / <color style='color:#99FFFF;'>7.5%</color> / <color style='color:#99FFFF;'>9%</color> / <color style='color:#99FFFF;'>10.5%</color> / <color style='color:#99FFFF;'>12%</color>  for 6s. Max 2 stacks."
+                ]
+            }
+        }
     },
     "114401": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "CRIT Hits have a <color style='color:#99FFFF;'>60%</color> / <color style='color:#99FFFF;'>70%</color> / <color style='color:#99FFFF;'>80%</color> / <color style='color:#99FFFF;'>90%</color> / <color style='color:#99FFFF;'>100%</color>  chance to generate a small amount of Elemental Particles, which will regenerate 6 Energy for the character. Can only occur once every <color style='color:#99FFFF;'>12</color> / <color style='color:#99FFFF;'>10.5</color> / <color style='color:#99FFFF;'>9</color> / <color style='color:#99FFFF;'>7.5</color> / <color style='color:#99FFFF;'>6</color> s."
+                ]
+            }
+        }
     },
     "114402": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "When the character takes the field, they will gain a random theme song for 10s. This can only occur once every 30s. Recitative: ATK is increased by <color style='color:#99FFFF;'>60%</color> / <color style='color:#99FFFF;'>75%</color> / <color style='color:#99FFFF;'>90%</color> / <color style='color:#99FFFF;'>105%</color> / <color style='color:#99FFFF;'>120%</color> . Aria: Increases all Elemental DMG by <color style='color:#99FFFF;'>48%</color> / <color style='color:#99FFFF;'>60%</color> / <color style='color:#99FFFF;'>72%</color> / <color style='color:#99FFFF;'>84%</color> / <color style='color:#99FFFF;'>96%</color> . Interlude: Elemental Mastery is increased by <color style='color:#99FFFF;'>240</color> / <color style='color:#99FFFF;'>300</color> / <color style='color:#99FFFF;'>360</color> / <color style='color:#99FFFF;'>420</color> / <color style='color:#99FFFF;'>480</color> ."
+                ]
+            }
+        }
     },
     "114403": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "After damaging an opponent with an Elemental Skill, the skill has a <color style='color:#99FFFF;'>40%</color> / <color style='color:#99FFFF;'>50%</color> / <color style='color:#99FFFF;'>60%</color> / <color style='color:#99FFFF;'>70%</color> / <color style='color:#99FFFF;'>80%</color>  chance to end its own CD. Can only occur once every <color style='color:#99FFFF;'>30</color> / <color style='color:#99FFFF;'>26</color> / <color style='color:#99FFFF;'>22s</color> / <color style='color:#99FFFF;'>19</color> / <color style='color:#99FFFF;'>16s</color> ."
+                ]
+            }
+        }
     },
     "114404": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "Upon damaging an opponent, increases CRIT Rate by <color style='color:#99FFFF;'>8%</color> / <color style='color:#99FFFF;'>10%</color> / <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>14%</color> / <color style='color:#99FFFF;'>16%</color> . Max 5 stacks. A CRIT Hit removes all stacks."
+                ]
+            }
+        }
     },
     "114405": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "Normal Attack hits increase Elemental Skill and Elemental Burst DMG by <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>25%</color> / <color style='color:#99FFFF;'>30%</color> / <color style='color:#99FFFF;'>35%</color> / <color style='color:#99FFFF;'>40%</color>  for 6s. Likewise, Elemental Skill or Elemental Burst hits increase Normal Attack DMG by <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>25%</color> / <color style='color:#99FFFF;'>30%</color> / <color style='color:#99FFFF;'>35%</color> / <color style='color:#99FFFF;'>40%</color>  for 6s."
+                ]
+            }
+        }
     },
     "114406": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "Using an Elemental Burst regenerates <color style='color:#99FFFF;'>4</color> / <color style='color:#99FFFF;'>4.5</color> / <color style='color:#99FFFF;'>5</color> / <color style='color:#99FFFF;'>5.5</color> / <color style='color:#99FFFF;'>6</color>  Energy every 2s for 6s. All party members will regenerate <color style='color:#99FFFF;'>4%</color> / <color style='color:#99FFFF;'>4.5%</color> / <color style='color:#99FFFF;'>5%</color> / <color style='color:#99FFFF;'>5.5%</color> / <color style='color:#99FFFF;'>6%</color>  HP every 2s for this duration."
+                ]
+            }
+        }
     },
     "114407": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "Triggering an Elemental reaction grants a <color style='color:#99FFFF;'>8%</color> / <color style='color:#99FFFF;'>10%</color> / <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>14%</color> / <color style='color:#99FFFF;'>16%</color>  Elemental DMG Bonus for 10s. Max 2 stacks."
+                ]
+            }
+        }
     },
     "114408": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "After defeating an enemy, ATK is increased by <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>15%</color> / <color style='color:#99FFFF;'>18%</color> / <color style='color:#99FFFF;'>21%</color> / <color style='color:#99FFFF;'>24%</color>  for 30s. This effect has a maximum of 3 stacks, and the duration of each stack is independent of the others."
+                ]
+            }
+        }
     },
     "114409": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "Normal and Charged Attacks have a 50% chance to fire a Bolt of Perception, dealing <color style='color:#99FFFF;'>240%</color> / <color style='color:#99FFFF;'>270%</color> / <color style='color:#99FFFF;'>300%</color> / <color style='color:#99FFFF;'>330%</color> / <color style='color:#99FFFF;'>360%</color>  ATK as DMG. This bolt can bounce between opponents a maximum of 4 times. This effect can occur once every <color style='color:#99FFFF;'>12</color> / <color style='color:#99FFFF;'>11</color> / <color style='color:#99FFFF;'>10</color> / <color style='color:#99FFFF;'>9</color> / <color style='color:#99FFFF;'>8</color> s."
+                ]
+            }
+        }
     },
     "114410": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "Hitting an opponent with a Normal Attack decreases the Stamina consumption of Sprint or Alternate Sprint by <color style='color:#99FFFF;'>14%</color> / <color style='color:#99FFFF;'>16%</color> / <color style='color:#99FFFF;'>18%</color> / <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>22%</color>  for 5s. Additionally, using a Sprint or Alternate Sprint ability increases ATK by <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>25%</color> / <color style='color:#99FFFF;'>30%</color> / <color style='color:#99FFFF;'>35%</color> / <color style='color:#99FFFF;'>40%</color>  for 5s."
+                ]
+            }
+        }
     },
     "114412": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "Hitting an opponent with Normal and Charged Attacks has a <color style='color:#99FFFF;'>60%</color> / <color style='color:#99FFFF;'>70%</color> / <color style='color:#99FFFF;'>80%</color> / <color style='color:#99FFFF;'>90%</color> / <color style='color:#99FFFF;'>100%</color>  chance of forming and dropping an Everfrost Icicle above them, dealing AoE DMG equal to <color style='color:#99FFFF;'>80%</color> / <color style='color:#99FFFF;'>95%</color> / <color style='color:#99FFFF;'>110%</color> / <color style='color:#99FFFF;'>125%</color> / <color style='color:#99FFFF;'>140%</color>  of ATK. Opponents affected by Cryo are instead dealt DMG equal to <color style='color:#99FFFF;'>200%</color> / <color style='color:#99FFFF;'>240%</color> / <color style='color:#99FFFF;'>280%</color> / <color style='color:#99FFFF;'>320%</color> / <color style='color:#99FFFF;'>360%</color>  of ATK. Can only occur once every 10s."
+                ]
+            }
+        }
     },
     "114413": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "Normal Attack hits on opponents increase Charged Attack DMG by <color style='color:#99FFFF;'>16%</color> / <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>24%</color> / <color style='color:#99FFFF;'>28%</color> / <color style='color:#99FFFF;'>32%</color>  for 6s. Charged Attack hits on opponents increase ATK by <color style='color:#99FFFF;'>8%</color> / <color style='color:#99FFFF;'>10%</color> / <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>14%</color> / <color style='color:#99FFFF;'>16%</color>  for 6s."
+                ]
+            }
+        }
     },
     "114414": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "After the character equipped with this weapon triggers an Electro elemental reaction, nearby party members of an Elemental Type involved in the elemental reaction receive a <color style='color:#99FFFF;'>10%</color> / <color style='color:#99FFFF;'>12.5%</color> / <color style='color:#99FFFF;'>15%</color> / <color style='color:#99FFFF;'>17.5%</color> / <color style='color:#99FFFF;'>20%</color>  Elemental DMG Bonus for their element, lasting 6s. Elemental Bonuses gained in this way cannot be stacked."
+                ]
+            }
+        }
     },
     "114415": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "Increases Energy Recharge by <color style='color:#99FFFF;'>24%</color> / <color style='color:#99FFFF;'>30%</color> / <color style='color:#99FFFF;'>36%</color> / <color style='color:#99FFFF;'>42%</color> / <color style='color:#99FFFF;'>48%</color>  for 10s after using an Elemental Skill."
+                ]
+            }
+        }
     },
     "114416": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "The following effect will trigger every 10s: The equipping character will gain <color style='color:#99FFFF;'>24%</color> / <color style='color:#99FFFF;'>30%</color> / <color style='color:#99FFFF;'>36%</color> / <color style='color:#99FFFF;'>42%</color> / <color style='color:#99FFFF;'>48%</color>  of their Elemental Mastery as bonus ATK for 12s, with nearby party members gaining 30% of this buff for the same duration. Multiple instances of this weapon can allow this buff to stack. This effect will still trigger even if the character is not on the field."
+                ]
+            }
+        }
     },
     "114417": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "Obtain the \"Wax and Wane\" effect after an Elemental Reaction is triggered, gaining <color style='color:#99FFFF;'>24</color> / <color style='color:#99FFFF;'>27</color> / <color style='color:#99FFFF;'>30</color> / <color style='color:#99FFFF;'>33</color> / <color style='color:#99FFFF;'>36</color>  Elemental Mastery while losing 5% ATK. For every 0.3s, 1 stack of Wax and Wane can be gained. Max 5 stacks. For every 6s that go by without an Elemental Reaction being triggered, 1 stack will be lost. This effect can be triggered even when the character is off-field."
+                ]
+            }
+        }
     },
     "114424": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "When not on the field for more than 5s, Max HP will be increased by <color style='color:#99FFFF;'>32%</color> / <color style='color:#99FFFF;'>40%</color> / <color style='color:#99FFFF;'>48%</color> / <color style='color:#99FFFF;'>56%</color> / <color style='color:#99FFFF;'>64%</color>  and Elemental Mastery will be increased by <color style='color:#99FFFF;'>40</color> / <color style='color:#99FFFF;'>50</color> / <color style='color:#99FFFF;'>60</color> / <color style='color:#99FFFF;'>70</color> / <color style='color:#99FFFF;'>80</color> . These effects will be canceled after the wielder has been on the field for 10s."
+                ]
+            }
+        }
     },
     "114425": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "When using an Elemental Skill, All Elemental DMG Bonus will be increased by <color style='color:#99FFFF;'>8%</color> / <color style='color:#99FFFF;'>10%</color> / <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>14%</color> / <color style='color:#99FFFF;'>16%</color>  for 15s, and a Bond of Life worth 24% of Max HP will be granted. This effect can be triggered once every 10s. When the Bond of Life is cleared, every 1,000 HP cleared in the process will provide <color style='color:#99FFFF;'>2%</color> / <color style='color:#99FFFF;'>2.5%</color> / <color style='color:#99FFFF;'>3%</color> / <color style='color:#99FFFF;'>3.5%</color> / <color style='color:#99FFFF;'>4%</color>  All Elemental DMG Bonus, up to a maximum of <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>15%</color> / <color style='color:#99FFFF;'>18%</color> / <color style='color:#99FFFF;'>21%</color> / <color style='color:#99FFFF;'>24%</color> . This effect lasts 15s."
+                ]
+            }
+        }
     },
     "114426": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "Within 6s after Normal or Charged Attacks hit an opponent, Normal Attack DMG will be increased by <color style='color:#99FFFF;'>8%</color> / <color style='color:#99FFFF;'>10%</color> / <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>14%</color> / <color style='color:#99FFFF;'>16%</color>  and Charged Attack DMG will be increased by <color style='color:#99FFFF;'>6%</color> / <color style='color:#99FFFF;'>7.5%</color> / <color style='color:#99FFFF;'>9%</color> / <color style='color:#99FFFF;'>10.5%</color> / <color style='color:#99FFFF;'>12%</color> . Max 3 stacks. This effect can be triggered once every 0.3s."
+                ]
+            }
+        }
     },
     "114501": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "Increases Elemental DMG Bonus by <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>15%</color> / <color style='color:#99FFFF;'>18%</color> / <color style='color:#99FFFF;'>21%</color> / <color style='color:#99FFFF;'>24%</color> . Normal Attack hits have a 50% chance to earn the favor of the clouds, which actively seek out nearby opponents to attack for 15s, dealing <color style='color:#99FFFF;'>160%</color> / <color style='color:#99FFFF;'>200%</color> / <color style='color:#99FFFF;'>240%</color> / <color style='color:#99FFFF;'>280%</color> / <color style='color:#99FFFF;'>320%</color>  ATK DMG. Can only occur once every 30s."
+                ]
+            }
+        }
     },
     "114502": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "Increases Movement SPD by 10%. When in battle, gain an <color style='color:#99FFFF;'>8%</color> / <color style='color:#99FFFF;'>10%</color> / <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>14%</color> / <color style='color:#99FFFF;'>16%</color>  Elemental DMG Bonus every 4s. Max 4 stacks. Lasts until the character falls or leaves combat."
+                ]
+            }
+        }
     },
     "114504": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "Increases Shield Strength by <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>25%</color> / <color style='color:#99FFFF;'>30%</color> / <color style='color:#99FFFF;'>35%</color> / <color style='color:#99FFFF;'>40%</color> . Scoring hits on opponents increases ATK by <color style='color:#99FFFF;'>4%</color> / <color style='color:#99FFFF;'>5%</color> / <color style='color:#99FFFF;'>6%</color> / <color style='color:#99FFFF;'>7%</color> / <color style='color:#99FFFF;'>8%</color>  for 8s. Max 5 stacks. Can only occur once every 0.3s. While protected by a shield, this ATK increase effect is increased by 100%."
+                ]
+            }
+        }
     },
     "114505": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "For 3s after using an Elemental Burst or creating a shield, the equipping character can gain the Primordial Jade Regalia effect: Restore <color style='color:#99FFFF;'>4.5</color> / <color style='color:#99FFFF;'>5</color> / <color style='color:#99FFFF;'>5.5</color> / <color style='color:#99FFFF;'>6</color> / <color style='color:#99FFFF;'>6.5</color>  Energy every 2.5s, and gain <color style='color:#99FFFF;'>0.3%</color> / <color style='color:#99FFFF;'>0.5%</color> / <color style='color:#99FFFF;'>0.7%</color> / <color style='color:#99FFFF;'>0.9%</color> / <color style='color:#99FFFF;'>1.1%</color>  Elemental DMG Bonus for their corresponding Elemental Type for every 1,000 Max HP they possess, up to <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>28%</color> / <color style='color:#99FFFF;'>36%</color> / <color style='color:#99FFFF;'>44%</color> . Primordial Jade Regalia will still take effect even if the equipping character is not on the field."
+                ]
+            }
+        }
     },
     "114506": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "Healing Bonus increased by <color style='color:#99FFFF;'>10%</color> / <color style='color:#99FFFF;'>12.5%</color> / <color style='color:#99FFFF;'>15%</color> / <color style='color:#99FFFF;'>17.5%</color> / <color style='color:#99FFFF;'>20%</color> , Normal Attack DMG is increased by <color style='color:#99FFFF;'>1%</color> / <color style='color:#99FFFF;'>1.5%</color> / <color style='color:#99FFFF;'>2%</color> / <color style='color:#99FFFF;'>2.5%</color> / <color style='color:#99FFFF;'>3%</color>  of the Max HP of the character equipping this weapon. For 12s after using an Elemental Burst, Normal Attacks that hit opponents will restore 0.6 Energy. Energy can be restored this way once every 0.1s."
+                ]
+            }
+        }
     },
     "114509": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "Gains the Kagura Dance effect when using an Elemental Skill, causing the Elemental Skill DMG of the character wielding this weapon to increase by <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>15%</color> / <color style='color:#99FFFF;'>18%</color> / <color style='color:#99FFFF;'>21%</color> / <color style='color:#99FFFF;'>24%</color>  for 16s. Max 3 stacks. This character will gain <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>15%</color> / <color style='color:#99FFFF;'>18%</color> / <color style='color:#99FFFF;'>21%</color> / <color style='color:#99FFFF;'>24%</color>  All Elemental DMG Bonus when they possess 3 stacks."
+                ]
+            }
+        }
     },
     "114511": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "Party members other than the equipping character will provide the equipping character with buffs based on whether their Elemental Type is the same as the latter or not. If their Elemental Types are the same, increase Elemental Mastery by <color style='color:#99FFFF;'>32</color> / <color style='color:#99FFFF;'>40</color> / <color style='color:#99FFFF;'>48</color> / <color style='color:#99FFFF;'>56</color> / <color style='color:#99FFFF;'>64</color> . If not, increase the equipping character's DMG Bonus from their Elemental Type by <color style='color:#99FFFF;'>10%</color> / <color style='color:#99FFFF;'>14%</color> / <color style='color:#99FFFF;'>18%</color> / <color style='color:#99FFFF;'>22%</color> / <color style='color:#99FFFF;'>26%</color> . The aforementioned effects can have 3 stacks. Additionally, all nearby party members other than the equipping character will have their Elemental Mastery increased by <color style='color:#99FFFF;'>40</color> / <color style='color:#99FFFF;'>42</color> / <color style='color:#99FFFF;'>44</color> / <color style='color:#99FFFF;'>46</color> / <color style='color:#99FFFF;'>48</color> . Multiple such effects from multiple such weapons can stack."
+                ]
+            }
+        }
     },
     "114512": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "Normal Attack SPD is increased by <color style='color:#99FFFF;'>10%</color> / <color style='color:#99FFFF;'>12.5%</color> / <color style='color:#99FFFF;'>15%</color> / <color style='color:#99FFFF;'>17.5%</color> / <color style='color:#99FFFF;'>20%</color> . After the wielder unleashes an Elemental Skill, Normal Attack DMG will increase by <color style='color:#99FFFF;'>4.8%</color> / <color style='color:#99FFFF;'>6%</color> / <color style='color:#99FFFF;'>7.2%</color> / <color style='color:#99FFFF;'>8.4%</color> / <color style='color:#99FFFF;'>9.6%</color>  every second for 14s. After hitting an opponent with a Normal Attack during this duration, Normal Attack DMG will be increased by <color style='color:#99FFFF;'>9.6%</color> / <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>14.4%</color> / <color style='color:#99FFFF;'>16.8%</color> / <color style='color:#99FFFF;'>19.2%</color> . This increase can be triggered once every 0.3s. The maximum Normal Attack DMG increase per single duration of the overall effect is <color style='color:#99FFFF;'>48%</color> / <color style='color:#99FFFF;'>60%</color> / <color style='color:#99FFFF;'>72%</color> / <color style='color:#99FFFF;'>84%</color> / <color style='color:#99FFFF;'>96%</color> . The effect will be removed when the wielder leaves the field, and using the Elemental Skill again will reset all DMG buffs."
+                ]
+            }
+        }
     },
     "114513": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "ATK is increased by <color style='color:#99FFFF;'>16%</color> / <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>24%</color> / <color style='color:#99FFFF;'>28%</color> / <color style='color:#99FFFF;'>32%</color> . When current HP increases or decreases, Normal Attack DMG will be increased by <color style='color:#99FFFF;'>16%</color> / <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>24%</color> / <color style='color:#99FFFF;'>28%</color> / <color style='color:#99FFFF;'>32%</color>  and Charged Attack DMG will be increased by <color style='color:#99FFFF;'>14%</color> / <color style='color:#99FFFF;'>17.5%</color> / <color style='color:#99FFFF;'>21%</color> / <color style='color:#99FFFF;'>24.5%</color> / <color style='color:#99FFFF;'>28%</color>  for 4s. Max 3 stacks. This effect can be triggered once every 0.3s. When the wielder has 3 stacks, ATK SPD will be increased by <color style='color:#99FFFF;'>8%</color> / <color style='color:#99FFFF;'>10%</color> / <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>14%</color> / <color style='color:#99FFFF;'>16%</color> ."
+                ]
+            }
+        }
     },
     "114514": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "HP is increased by <color style='color:#99FFFF;'>16%</color> / <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>24%</color> / <color style='color:#99FFFF;'>28%</color> / <color style='color:#99FFFF;'>32%</color> . When current HP increases or decreases, Charged Attack DMG will be increased by <color style='color:#99FFFF;'>14%</color> / <color style='color:#99FFFF;'>18%</color> / <color style='color:#99FFFF;'>22%</color> / <color style='color:#99FFFF;'>26%</color> / <color style='color:#99FFFF;'>30%</color>  for 4s. Max 3 stacks. This effect can be triggered once every 0.3s. When the character has 3 stacks or a third stack's duration refreshes, <color style='color:#99FFFF;'>8</color> / <color style='color:#99FFFF;'>9</color> / <color style='color:#99FFFF;'>10</color> / <color style='color:#99FFFF;'>11</color> / <color style='color:#99FFFF;'>12</color>  Energy will be restored. This Energy restoration effect can be triggered once every 12s."
+                ]
+            }
+        }
     },
     "115301": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "Increases DMG against opponents affected by Hydro or Pyro by <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>15%</color> / <color style='color:#99FFFF;'>18%</color> / <color style='color:#99FFFF;'>21%</color> / <color style='color:#99FFFF;'>24%</color> ."
+                ]
+            }
+        }
     },
     "115302": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "Increases DMG against weak spots by <color style='color:#99FFFF;'>24%</color> / <color style='color:#99FFFF;'>30%</color> / <color style='color:#99FFFF;'>36%</color> / <color style='color:#99FFFF;'>42%</color> / <color style='color:#99FFFF;'>48%</color> ."
+                ]
+            }
+        }
     },
     "115303": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "Defeating an opponent restores <color style='color:#99FFFF;'>8%</color> / <color style='color:#99FFFF;'>10%</color> / <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>14%</color> / <color style='color:#99FFFF;'>16%</color>  HP."
+                ]
+            }
+        }
     },
     "115304": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "If a Normal or Charged Attack hits a target within 0.3s of being fired, increases DMG by <color style='color:#99FFFF;'>36%</color> / <color style='color:#99FFFF;'>42%</color> / <color style='color:#99FFFF;'>48%</color> / <color style='color:#99FFFF;'>54%</color> / <color style='color:#99FFFF;'>60%</color> . Otherwise, decreases DMG by 10%."
+                ]
+            }
+        }
     },
     "115305": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "Charged Attack hits on weak points deal an additional <color style='color:#99FFFF;'>100%</color> / <color style='color:#99FFFF;'>125%</color> / <color style='color:#99FFFF;'>150%</color> / <color style='color:#99FFFF;'>175%</color> / <color style='color:#99FFFF;'>200%</color>  ATK DMG as CRIT DMG. Can only occur once every 10s."
+                ]
+            }
+        }
     },
     "115306": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "Increases DMG against mechanoid Ruin opponents by <color style='color:#99FFFF;'>40%</color> / <color style='color:#99FFFF;'>50%</color> / <color style='color:#99FFFF;'>60%</color> / <color style='color:#99FFFF;'>70%</color> / <color style='color:#99FFFF;'>80%</color> ."
+                ]
+            }
+        }
     },
     "115401": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "CRIT Hits have a <color style='color:#99FFFF;'>60%</color> / <color style='color:#99FFFF;'>70%</color> / <color style='color:#99FFFF;'>80%</color> / <color style='color:#99FFFF;'>90%</color> / <color style='color:#99FFFF;'>100%</color>  chance to generate a small amount of Elemental Particles, which will regenerate 6 Energy for the character. Can only occur once every <color style='color:#99FFFF;'>12</color> / <color style='color:#99FFFF;'>10.5</color> / <color style='color:#99FFFF;'>9</color> / <color style='color:#99FFFF;'>7.5</color> / <color style='color:#99FFFF;'>6</color> s."
+                ]
+            }
+        }
     },
     "115402": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "Increases Elemental Skill and Elemental Burst DMG by <color style='color:#99FFFF;'>24%</color> / <color style='color:#99FFFF;'>30%</color> / <color style='color:#99FFFF;'>36%</color> / <color style='color:#99FFFF;'>42%</color> / <color style='color:#99FFFF;'>48%</color> ."
+                ]
+            }
+        }
     },
     "115403": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "After damaging an opponent with an Elemental Skill, the skill has a <color style='color:#99FFFF;'>40%</color> / <color style='color:#99FFFF;'>50%</color> / <color style='color:#99FFFF;'>60%</color> / <color style='color:#99FFFF;'>70%</color> / <color style='color:#99FFFF;'>80%</color>  chance to end its own CD. Can only occur once every <color style='color:#99FFFF;'>30</color> / <color style='color:#99FFFF;'>26</color> / <color style='color:#99FFFF;'>22s</color> / <color style='color:#99FFFF;'>19</color> / <color style='color:#99FFFF;'>16s</color> ."
+                ]
+            }
+        }
     },
     "115404": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "Upon damaging an opponent, increases CRIT Rate by <color style='color:#99FFFF;'>8%</color> / <color style='color:#99FFFF;'>10%</color> / <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>14%</color> / <color style='color:#99FFFF;'>16%</color> . Max 5 stacks. A CRIT Hit removes all stacks."
+                ]
+            }
+        }
     },
     "115405": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "Increases Normal Attack DMG by <color style='color:#99FFFF;'>40%</color> / <color style='color:#99FFFF;'>50%</color> / <color style='color:#99FFFF;'>60%</color> / <color style='color:#99FFFF;'>70%</color> / <color style='color:#99FFFF;'>80%</color>  but decreases Charged Attack DMG by 10%."
+                ]
+            }
+        }
     },
     "115406": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "Charged Attack hits on weak points increase Movement SPD by 10% and ATK by <color style='color:#99FFFF;'>36%</color> / <color style='color:#99FFFF;'>45%</color> / <color style='color:#99FFFF;'>54%</color> / <color style='color:#99FFFF;'>63%</color> / <color style='color:#99FFFF;'>72%</color>  for 10s."
+                ]
+            }
+        }
     },
     "115407": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "Normal Attack and Charged Attack hits increase ATK by <color style='color:#99FFFF;'>4%</color> / <color style='color:#99FFFF;'>5%</color> / <color style='color:#99FFFF;'>6%</color> / <color style='color:#99FFFF;'>7%</color> / <color style='color:#99FFFF;'>8%</color>  and Normal ATK SPD by <color style='color:#99FFFF;'>1.2%</color> / <color style='color:#99FFFF;'>1.5%</color> / <color style='color:#99FFFF;'>1.8%</color> / <color style='color:#99FFFF;'>2.1%</color> / <color style='color:#99FFFF;'>2.4%</color>  for 6s. Max 4 stacks. Can only occur once every 0.3s."
+                ]
+            }
+        }
     },
     "115408": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "After defeating an enemy, ATK is increased by <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>15%</color> / <color style='color:#99FFFF;'>18%</color> / <color style='color:#99FFFF;'>21%</color> / <color style='color:#99FFFF;'>24%</color>  for 30s. This effect has a maximum of 3 stacks, and the duration of each stack is independent of the others."
+                ]
+            }
+        }
     },
     "115409": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "Upon hit, Normal and Charged Attacks have a 50% chance to generate a Cyclone, which will continuously attract surrounding opponents, dealing <color style='color:#99FFFF;'>40%</color> / <color style='color:#99FFFF;'>50%</color> / <color style='color:#99FFFF;'>60%</color> / <color style='color:#99FFFF;'>70%</color> / <color style='color:#99FFFF;'>80%</color>  of ATK as DMG to these opponents every 0.5s for 4s. This effect can only occur once every <color style='color:#99FFFF;'>14</color> / <color style='color:#99FFFF;'>13</color> / <color style='color:#99FFFF;'>12</color> / <color style='color:#99FFFF;'>11</color> / <color style='color:#99FFFF;'>10</color> s."
+                ]
+            }
+        }
     },
     "115410": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "While the character equipped with this weapon is in the party but not on the field, their DMG increases by <color style='color:#99FFFF;'>2%</color> / <color style='color:#99FFFF;'>2.5%</color> / <color style='color:#99FFFF;'>3%</color> / <color style='color:#99FFFF;'>3.5%</color> / <color style='color:#99FFFF;'>4%</color>  every second up to a max of <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>25%</color> / <color style='color:#99FFFF;'>30%</color> / <color style='color:#99FFFF;'>35%</color> / <color style='color:#99FFFF;'>40%</color> . When the character is on the field for more than 4s, the aforementioned DMG buff decreases by <color style='color:#99FFFF;'>4%</color> / <color style='color:#99FFFF;'>5%</color> / <color style='color:#99FFFF;'>6%</color> / <color style='color:#99FFFF;'>7%</color> / <color style='color:#99FFFF;'>8%</color>  per second until it reaches 0%."
+                ]
+            }
+        }
     },
     "115411": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "Has three states, Evengleam, Afterglow, and Dawnblaze, which increase DMG dealt by <color style='color:#99FFFF;'>6%/10%/14%</color> / <color style='color:#99FFFF;'>7.5%/12.5%/17.5%</color> / <color style='color:#99FFFF;'>9%/15%/21%</color> / <color style='color:#99FFFF;'>10.5%/17.5%/24.5%</color> / <color style='color:#99FFFF;'>12%/20%/28%</color>  respectively. When attacks hit opponents, this weapon will switch to the next state. This weapon can change states once every 7s. The character equipping this weapon can still trigger the state switch while not on the field."
+                ]
+            }
+        }
     },
     "115412": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "Normal Attack hits on opponents increase Elemental Skill DMG by <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>25%</color> / <color style='color:#99FFFF;'>30%</color> / <color style='color:#99FFFF;'>35%</color> / <color style='color:#99FFFF;'>40%</color>  for 5s. Elemental Skill hits on opponents increase Normal Attack DMG by <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>25%</color> / <color style='color:#99FFFF;'>30%</color> / <color style='color:#99FFFF;'>35%</color> / <color style='color:#99FFFF;'>40%</color>  for 5s."
+                ]
+            }
+        }
     },
     "115413": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "After using an Elemental Skill, receive a boon from the ancient wish of the Windblume, increasing ATK by <color style='color:#99FFFF;'>16%</color> / <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>24%</color> / <color style='color:#99FFFF;'>28%</color> / <color style='color:#99FFFF;'>32%</color>  for 6s."
+                ]
+            }
+        }
     },
     "115414": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "Increases Normal Attack DMG by <color style='color:#99FFFF;'>16%</color> / <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>24%</color> / <color style='color:#99FFFF;'>28%</color> / <color style='color:#99FFFF;'>32%</color>  and Charged Attack DMG by <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>15%</color> / <color style='color:#99FFFF;'>18%</color> / <color style='color:#99FFFF;'>21%</color> / <color style='color:#99FFFF;'>24%</color> . When the equipping character's Energy reaches 100%, this effect is increased by 100%."
+                ]
+            }
+        }
     },
     "115415": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    " <color style='color:#99FFFF;'>Effective only on the following platform: </color> <br> <color style='color:#99FFFF;'>\"PlayStation Network\"</color> <br>Dealing Cryo DMG to opponents increases this character's Normal and Charged Attack DMG by 10% for 6s. This effect can have a maximum of 2 stacks. Additionally, when Aloy equips Predator, ATK is increased by 66."
+                ]
+            }
+        }
     },
     "115416": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "For every point of the entire party's combined maximum Energy capacity, the Elemental Burst DMG of the character equipping this weapon is increased by <color style='color:#99FFFF;'>0.12%</color> / <color style='color:#99FFFF;'>0.15%</color> / <color style='color:#99FFFF;'>0.18%</color> / <color style='color:#99FFFF;'>0.21%</color> / <color style='color:#99FFFF;'>0.24%</color> . A maximum of <color style='color:#99FFFF;'>40%</color> / <color style='color:#99FFFF;'>50%</color> / <color style='color:#99FFFF;'>60%</color> / <color style='color:#99FFFF;'>70%</color> / <color style='color:#99FFFF;'>80%</color>  increased Elemental Burst DMG can be achieved this way."
+                ]
+            }
+        }
     },
     "115417": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "Obtain the Teachings of the Forest effect when unleashing Elemental Skills and Bursts, increasing Elemental Mastery by <color style='color:#99FFFF;'>60</color> / <color style='color:#99FFFF;'>80</color> / <color style='color:#99FFFF;'>100</color> / <color style='color:#99FFFF;'>120</color> / <color style='color:#99FFFF;'>140</color>  for 12s. This effect will be removed when switching characters. When the Teachings of the Forest effect ends or is removed, it will deal <color style='color:#99FFFF;'>100%</color> / <color style='color:#99FFFF;'>120%</color> / <color style='color:#99FFFF;'>140%</color> / <color style='color:#99FFFF;'>160%</color> / <color style='color:#99FFFF;'>180%</color>  of ATK as DMG to 1 nearby opponent. The Teachings of the Forest effect can be triggered once every 20s."
+                ]
+            }
+        }
     },
     "115418": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "Triggers the Flowrider effect after using an Elemental Skill, dealing <color style='color:#99FFFF;'>80%</color> / <color style='color:#99FFFF;'>100%</color> / <color style='color:#99FFFF;'>120%</color> / <color style='color:#99FFFF;'>140%</color> / <color style='color:#99FFFF;'>160%</color>  ATK as AoE DMG upon hitting an opponent with an attack. Flowrider will be removed after 15s or after causing 3 instances of AoE DMG. Only 1 instance of AoE DMG can be caused every 2s in this way. Flowrider can be triggered once every 12s."
+                ]
+            }
+        }
     },
     "115419": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "The character's Elemental Mastery will increase by <color style='color:#99FFFF;'>40</color> / <color style='color:#99FFFF;'>50</color> / <color style='color:#99FFFF;'>60</color> / <color style='color:#99FFFF;'>70</color> / <color style='color:#99FFFF;'>80</color>  within 6s after Charged Attacks hit opponents. Max 2 stacks. This effect can be triggered once every 0.5s."
+                ]
+            }
+        }
     },
     "115424": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "After a Charged Attack hits an opponent, a Sunfire Arrow will descend upon the opponent hit, dealing <color style='color:#99FFFF;'>60%</color> / <color style='color:#99FFFF;'>75%</color> / <color style='color:#99FFFF;'>90%</color> / <color style='color:#99FFFF;'>105%</color> / <color style='color:#99FFFF;'>120%</color>  ATK as DMG, and applying the Heartsearer effect to the opponent damaged by said Arrow for 10s. Opponents affected by Heartsearer take <color style='color:#99FFFF;'>28%</color> / <color style='color:#99FFFF;'>35%</color> / <color style='color:#99FFFF;'>42%</color> / <color style='color:#99FFFF;'>49%</color> / <color style='color:#99FFFF;'>56%</color>  more Charged Attack DMG from the wielder. A Sunfire Arrow can be triggered once every 10s."
+                ]
+            }
+        }
     },
     "115425": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "After the wielder is healed, they will deal <color style='color:#99FFFF;'>16%</color> / <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>24%</color> / <color style='color:#99FFFF;'>28%</color> / <color style='color:#99FFFF;'>32%</color>  more DMG for 8s. This can be triggered even when the character is not on the field."
+                ]
+            }
+        }
     },
     "115427": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "When the wielder is healed or heals others, they will gain a Unity's Symbol that lasts 30s, up to a maximum of 3 Symbols. When using their Elemental Skill or Burst, all Symbols will be consumed and the Struggle effect will be granted for 10s. For each Symbol consumed, gain <color style='color:#99FFFF;'>3%</color> / <color style='color:#99FFFF;'>4%</color> / <color style='color:#99FFFF;'>5%</color> / <color style='color:#99FFFF;'>6%</color> / <color style='color:#99FFFF;'>7%</color>  ATK and <color style='color:#99FFFF;'>7%</color> / <color style='color:#99FFFF;'>8.5%</color> / <color style='color:#99FFFF;'>10%</color> / <color style='color:#99FFFF;'>11.5%</color> / <color style='color:#99FFFF;'>13%</color>  All Elemental DMG Bonus. The Struggle effect can be triggered once every 15s, and Symbols can be gained even when the character is not on the field."
+                ]
+            }
+        }
     },
     "115501": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "Increases CRIT DMG by <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>25%</color> / <color style='color:#99FFFF;'>30%</color> / <color style='color:#99FFFF;'>35%</color> / <color style='color:#99FFFF;'>40%</color> . Hits have a <color style='color:#99FFFF;'>60%</color> / <color style='color:#99FFFF;'>70%</color> / <color style='color:#99FFFF;'>80%</color> / <color style='color:#99FFFF;'>90%</color> / <color style='color:#99FFFF;'>100%</color>  chance to inflict a small AoE attack, dealing 125% Physical ATK DMG. Can only occur once every <color style='color:#99FFFF;'>4</color> / <color style='color:#99FFFF;'>3.5</color> / <color style='color:#99FFFF;'>3</color> / <color style='color:#99FFFF;'>2.5</color> / <color style='color:#99FFFF;'>2</color> s."
+                ]
+            }
+        }
     },
     "115502": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "Increases Normal and Charged Attack DMG by <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>15%</color> / <color style='color:#99FFFF;'>18%</color> / <color style='color:#99FFFF;'>21%</color> / <color style='color:#99FFFF;'>24%</color> . After a Normal or Charged Attack is fired, DMG dealt increases by a further <color style='color:#99FFFF;'>8%</color> / <color style='color:#99FFFF;'>10%</color> / <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>14%</color> / <color style='color:#99FFFF;'>16%</color>  every 0.1s the arrow is in the air for up to 5 times."
+                ]
+            }
+        }
     },
     "115503": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "A part of the \"Millennial Movement\" that wanders amidst the winds. Increases Elemental Mastery by <color style='color:#99FFFF;'>60</color> / <color style='color:#99FFFF;'>75</color> / <color style='color:#99FFFF;'>90</color> / <color style='color:#99FFFF;'>105</color> / <color style='color:#99FFFF;'>120</color> . When the Elemental Skills or Elemental Bursts of the character wielding this weapon hit opponents, that character gains a Sigil of Remembrance. This effect can be triggered once every 0.2s and can be triggered even if said character is not on the field. When you possess 4 Sigils of Remembrance, all of them will be consumed and all nearby party members will obtain the \"Millennial Movement: Farewell Song\" effect for 12s. \"Millennial Movement: Farewell Song\" increases Elemental Mastery by <color style='color:#99FFFF;'>100</color> / <color style='color:#99FFFF;'>125</color> / <color style='color:#99FFFF;'>150</color> / <color style='color:#99FFFF;'>175</color> / <color style='color:#99FFFF;'>200</color>  and increases ATK by <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>25%</color> / <color style='color:#99FFFF;'>30%</color> / <color style='color:#99FFFF;'>35%</color> / <color style='color:#99FFFF;'>40%</color> . Once this effect is triggered, you will not gain Sigils of Remembrance for 20s. Of the many effects of the \"Millennial Movement,\" buffs of the same type will not stack."
+                ]
+            }
+        }
     },
     "115507": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "Elemental Skill and Elemental Burst DMG increased by <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>15%</color> / <color style='color:#99FFFF;'>18%</color> / <color style='color:#99FFFF;'>21%</color> / <color style='color:#99FFFF;'>24%</color> . After a Normal Attack, Charged Attack, Elemental Skill or Elemental Burst hits an opponent, 1 stack of Ashen Nightstar will be gained for 12s. When 1/2/3/4 stacks of Ashen Nightstar are present, ATK is increased by <color style='color:#99FFFF;'>10/20/30/48%</color> / <color style='color:#99FFFF;'>12.5/25/37.5/60%</color> / <color style='color:#99FFFF;'>15/30/45/72%</color> / <color style='color:#99FFFF;'>17.5/35/52.5/84%</color> / <color style='color:#99FFFF;'>20/40/60/96%</color> . The stack of Ashen Nightstar created by the Normal Attack, Charged Attack, Elemental Skill or Elemental Burst will be counted independently of the others."
+                ]
+            }
+        }
     },
     "115508": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "HP is increased by <color style='color:#99FFFF;'>16%</color> / <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>24%</color> / <color style='color:#99FFFF;'>28%</color> / <color style='color:#99FFFF;'>32%</color> . When there are opponents nearby, the DMG dealt by the wielder of this weapon is increased by <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>25%</color> / <color style='color:#99FFFF;'>30%</color> / <color style='color:#99FFFF;'>35%</color> / <color style='color:#99FFFF;'>40%</color> . This will take effect whether the character is on-field or not."
+                ]
+            }
+        }
     },
     "115509": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "Increases ATK by <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>25%</color> / <color style='color:#99FFFF;'>30%</color> / <color style='color:#99FFFF;'>35%</color> / <color style='color:#99FFFF;'>40%</color>  and grants the might of the Thunder Emblem. At stack levels 1/2/3, the Thunder Emblem increases Normal Attack DMG by <color style='color:#99FFFF;'>12/24/40%</color> / <color style='color:#99FFFF;'>15/30/50%</color> / <color style='color:#99FFFF;'>18/36/60%</color> / <color style='color:#99FFFF;'>21/42/70%</color> / <color style='color:#99FFFF;'>24/48/80%</color> . The character will obtain 1 stack of Thunder Emblem in each of the following scenarios: Normal Attack deals DMG (stack lasts 5s), casting Elemental Skill (stack lasts 10s); Energy is less than 100% (stack disappears when Energy is full). Each stack's duration is calculated independently."
+                ]
+            }
+        }
     },
     "115511": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "Gain <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>15%</color> / <color style='color:#99FFFF;'>18%</color> / <color style='color:#99FFFF;'>21%</color> / <color style='color:#99FFFF;'>24%</color>  All Elemental DMG Bonus. Obtain the Tireless Hunt effect after hitting an opponent with a Charged Attack. This effect increases Charged Attack DMG by <color style='color:#99FFFF;'>160%</color> / <color style='color:#99FFFF;'>200%</color> / <color style='color:#99FFFF;'>240%</color> / <color style='color:#99FFFF;'>280%</color> / <color style='color:#99FFFF;'>320%</color>  of Elemental Mastery. This effect will be removed after 12 Charged Attacks or 10s. Only 1 instance of Tireless Hunt can be gained every 12s."
+                ]
+            }
+        }
     },
     "115512": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "DMG dealt by Charged Attacks increased by <color style='color:#99FFFF;'>16%</color> / <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>24%</color> / <color style='color:#99FFFF;'>28%</color> / <color style='color:#99FFFF;'>32%</color> . For every party member with the same Elemental Type as the wielder (including the wielder themselves), gain 1 Gimmick stack. For every party member with a different Elemental Type from the wielder, gain 1 Theatrics stack. When the wielder has 1/2/3 or more Gimmick stacks, ATK will be increased by <color style='color:#99FFFF;'>16%/32%/48%</color> / <color style='color:#99FFFF;'>20%/40%/60%</color> / <color style='color:#99FFFF;'>24%/48%/72%</color> / <color style='color:#99FFFF;'>28%/56%/84%</color> / <color style='color:#99FFFF;'>32%/64%/96%</color> . When the wielder has 1/2/3 or more Theatrics stacks, Movement SPD will be increased by <color style='color:#99FFFF;'>4%/7%/10%</color> / <color style='color:#99FFFF;'>6%/9%/12%</color> / <color style='color:#99FFFF;'>8%/11%/14%</color> / <color style='color:#99FFFF;'>10%/13%/16%</color> / <color style='color:#99FFFF;'>12%/15%/18%</color> ."
+                ]
+            }
+        }
     },
     "112426": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "ATK increased by <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>15%</color> / <color style='color:#99FFFF;'>18%</color> / <color style='color:#99FFFF;'>21%</color> / <color style='color:#99FFFF;'>24%</color> . That's not all! The support from all Melusines you've helped in Merusea Village fills you with strength! Based on the number of them you've helped, your ATK is increased by up to an additional <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>15%</color> / <color style='color:#99FFFF;'>18%</color> / <color style='color:#99FFFF;'>21%</color> / <color style='color:#99FFFF;'>24%</color> ."
+                ]
+            }
+        }
     },
     "112512": {
         "Ver": {
-            "6": {
+            "L": {
                 "Affix": [
-                    "Increases ATK by <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>25%</color> / <color style='color:#99FFFF;'>30%</color> / <color style='color:#99FFFF;'>35%</color> / <color style='color:#99FFFF;'>40%</color> . When characters in your party obtain Elemental Shards from Crystallize reactions, the equipping character will gain 1 Seal, increasing Elemental Skill DMG by <color style='color:#99FFFF;'>18%</color> / <color style='color:#99FFFF;'>22.5%</color> / <color style='color:#99FFFF;'>27%</color> / <color style='color:#99FFFF;'>31.5%</color> / <color style='color:#99FFFF;'>36%</color> . The Seal lasts for 15s, and the equipper may have up to 2 Seals at once. All of the equipper's Seals will disappear 0.2s after their Elemental Skill deals DMG."
+                    "Increases ATK by <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>25%</color> / <color style='color:#99FFFF;'>30%</color> / <color style='color:#99FFFF;'>35%</color> / <color style='color:#99FFFF;'>40%</color> . When party members obtain Elemental Shards from Crystallize reactions, the equipping character will gain 1 Seal, increasing Elemental Skill DMG by <color style='color:#99FFFF;'>18%</color> / <color style='color:#99FFFF;'>22.5%</color> / <color style='color:#99FFFF;'>27%</color> / <color style='color:#99FFFF;'>31.5%</color> / <color style='color:#99FFFF;'>36%</color> . The Seal lasts for 15s, and the equipper may have up to 2 Seals at once. All of the equipper's Seals will disappear 0.2s after their Elemental Skill deals DMG."
                 ]
             }
         }
@@ -20157,6 +20900,11 @@ var _WeaponAffixPConfig = {
             "5": {
                 "Affix": [
                     "After the equipping character hits an opponent with a Plunging Attack, all nearby party members' Plunging Attacks deal <color style='color:#99FFFF;'>28%</color> / <color style='color:#99FFFF;'>41%</color> / <color style='color:#99FFFF;'>54%</color> / <color style='color:#99FFFF;'>67%</color> / <color style='color:#99FFFF;'>80%</color>  increased DMG for 20s. When nearby party members hit opponents with Plunging Attacks, they will restore <color style='color:#99FFFF;'>2.5</color> / <color style='color:#99FFFF;'>2.75</color> / <color style='color:#99FFFF;'>3</color> / <color style='color:#99FFFF;'>3.25</color> / <color style='color:#99FFFF;'>3.5</color>  Energy to the equipping character. Energy can be restored this way every 0.7s. This energy regain effect can be triggered even if the equipping character is not on the field."
+                ]
+            },
+            "L": {
+                "Affix": [
+                    "After the equipping character hits an opponent with a Plunging Attack, all nearby party members' Plunging Attacks will deal <color style='color:#99FFFF;'>28%</color> / <color style='color:#99FFFF;'>41%</color> / <color style='color:#99FFFF;'>54%</color> / <color style='color:#99FFFF;'>67%</color> / <color style='color:#99FFFF;'>80%</color>  increased DMG for 20s. When nearby party members hit opponents with Plunging Attacks, they will restore <color style='color:#99FFFF;'>2.5</color> / <color style='color:#99FFFF;'>2.75</color> / <color style='color:#99FFFF;'>3</color> / <color style='color:#99FFFF;'>3.25</color> / <color style='color:#99FFFF;'>3.5</color>  Energy to the equipping character. Energy can be restored this way every 0.7s. This energy regain effect can be triggered even if the equipping character is not on the field."
                 ]
             }
         }

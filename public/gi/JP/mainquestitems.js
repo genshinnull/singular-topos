@@ -4794,106 +4794,106 @@ var _material = {
     },
     "410011": {
         "R": 3,
-        "Name": "Windblume Gift",
-        "Desc": "A gift box that you can obtain during the Windblume Festival. Before you open it, you cannot know what's inside, but it shouldn't be anything particularly heavy...",
+        "Name": "風花の贈り物",
+        "Desc": "風花祭で獲得できるギフトボックス。開けるまで、その中身を知ることはできない。ただ、手にとった限りでは、さほど重い物ではないらしい…",
         "Icon": "UI_DisplayItemIcon_410011",
         "Type": 2
     },
     "410014": {
         "R": 3,
-        "Name": "???",
-        "Desc": "A mysterious book...",
+        "Name": "？？？",
+        "Desc": "謎の書籍は…",
         "Icon": "UI_ItemIcon_120701",
         "Type": 2
     },
     "410018": {
         "R": 4,
-        "Name": "Special Furnishing Gift (I)",
-        "Desc": "A special gift you obtained during Lantern Rite, containing a most excellent furnishing for the Realm Within...",
+        "Name": "特別な調度品の贈り物 · 1",
+        "Desc": "海灯祭期間中に獲得した独特な贈り物。洞天に置くのに持ってこい…",
         "Icon": "UI_ItemIcon_118101",
         "Type": 2
     },
     "363311": {
-        "Name": "White Heron Hairpin",
-        "Desc": "A gift from Kamisato Ayaka.<br>A very high-class hairpin. The hairpin has a white heron raising its wings painted upon it. The painting is delicate and exquisite. It excellently depicts the snow-like elegance of a white heron departing the water's surface.",
+        "Name": "白鷺流光かんざし",
+        "Desc": "神里綾華からの贈り物。<br>とても高級なかんざし。白鷺の羽ばたく絵が繊細に描かれている。白鷺の水面から舞い上がる清雅な姿は、氷霜のように透き通っている。",
         "Icon": "UI_Homeworld_Interior_Common_Thing_Hairaccessories_01_Vo",
         "Type": 3
     },
     "373335": {
-        "Name": "\"A Portrait of Paimon, the Greatest Companion\"",
-        "Desc": "The likeness of Paimon, as drawn by Albedo. Strikingly lifelike and featuring exquisite brushwork, the overall look of this image is brilliant indeed. Albedo sought Paimon's opinion in coming up with the full, proper name for this work: \"A Portrait of the Traveler's Dear and Paramount Companion, Top Gourmet, and Teyvat's Number One Guide, Paimon.\" Unfortunately, Paimon herself cannot remember this name, and so it has been truncated to \"A Portrait of Paimon, the Greatest Companion.\"",
+        "Name": "「親愛なる友パイモンの肖像」",
+        "Desc": "アルベドがパイモンのために描いた肖像。絵の筆致は素晴らしく、全体的に優れている。この絵の名前を付ける時、アルベドはパイモンの意見を加味し、相当フォーマルな名前にした。「旅人の親愛なる友かつ首席助手かつ最高の美食家かつテイワット随一のガイドパイモンの肖像」。しかし、この名前はパイモン自身も覚えられないため、略して「親愛なる友パイモンの肖像」にした。",
         "Icon": "UI_Homeworld_Exterior_Md_Decoration_Prop_PaintingAlbedo_01_Vo",
         "Type": 3
     },
     "374001": {
-        "Name": "Snowman Torso: Sitting Pretty",
-        "Desc": "A snowman torso with standard proportions that can be used to build a Puffy Snowman.<br>This sort of snowman mimics a sitting position. Though its legs are quite long, it looks quite cute indeed, and reminds people not at all of the terrifying snow monsters of legend.",
+        "Name": "雪だるまの体-「おとなしく座る」",
+        "Desc": "標準なスケールを持つ雪だるまの体。「ププ雪だるま」の組み立てに使える。<br>この雪だるまは地面に座っているように見える。両足は長いが、雪の怪物まで連想させるほど怖くない、おとなしい感じがする。",
         "Icon": "UI_Homeworld_Exterior_Common_Prop_Thing_SnowmanBody_01_Vo",
         "Type": 3
     },
     "363328": {
-        "Name": "Miniature Zubayr Theater",
-        "Desc": "This handmade item was created by the members of the Zubayr Theater, and is as true to life as possible.<br>The original plan was also to include the fountain under the stage, the surrounding grandstands, and the shops of the Grand Bazaar, but there were many difficulties in the production process, such as water storage and circulation, the moisture resistance of wooden materials, overall weight control, and so on. After careful consideration, the makers decided to abandon the redundant design and focus all their energy on reproducing the stage.<br>She once said that when there is joy or something to celebrate, people dance, and that is why the stage is a blessing — may you put it to good use.",
+        "Name": "ミニ「ズバイルシアター」",
+        "Desc": "「ズバイルシアター」メンバーが全員で作成した工芸品。最大限にシアターの形を再現した。<br>元の計画では、舞台下の噴水や周りの観客席、さらにグランドバザールの店を全部含めるつもりであったが、製作過程で色んな困難…例えば、水の保存および循環、木質材料の湿気対策、全体重さのコントロールなどに遭遇した。熟考の末、製作者たちは余分な設計を諦め、すべての力を舞台に注ごうと決めたのである。<br>彼女はこう言った。喜ぶべきことや祝うべきことがある度に、人々は踊り始める。だから、舞台は一種の祝福を象徴している——あなたの役に立てますように、と。",
         "Icon": "UI_Homeworld_Interior_Xm_Decoration_Prop_TableModel_01_Lod0",
         "Type": 3
     },
     "363329": {
-        "Name": "The General Mahamatra on Duty",
-        "Desc": "The briefcase used by the General Mahamatra Cyno has an approximately cylindrical cross section and has ornaments that signify its status. This briefcase can hold more documents and implements than the standard style that the Akademiya uses. Of course, the need to use so many objects in a single investigation indicates that the task is of such extreme complexity that only a few people in the Akademiya can accomplish it — chief among them, of course, being General Mahamatra Cyno.<br>The briefcase's large size has also been an encumbrance: Every time Cyno leaves the house with this briefcase, he will invariably be spotted by various people, and word will quickly spread that \"the General Mahamatra is off on official duty,\" which can get in the way of his investigations. As such, Cyno often takes advantage of this notion by going out empty-handed and acting like he's not working, which can catch his targets off guard, or by taking the briefcase to the tavern to sit at a table for a long game of Genius Invokation TCG until any onlookers tire of watching him. With time, the briefcase has thus come to symbolize the \"unpredictable work hours of the General Mahamatra.\"",
+        "Name": "「大マハマトラの公務時間」",
+        "Desc": "大マハマトラ · セノ専用のカバン。断面は円筒状になっており、身分を表す飾り物が付けられている。教令院のデフォルト様式に比べて、このカバンはより多くのファイルや道具を収納できる。無論、一回の捜査行動でこれほどの道具を必要とするということから考えても、彼の任務の複雑さがうかがえる。教令院全体から見ても、この任務をこなせるのはたったの数人。そのトップにいるのは、無論大マハマトラのセノである。<br>カバンのサイズが大きすぎることにもデメリットがある：セノがこのカバンを持って出かける度、必ず多くの人の目を引いてしまい、「大マハマトラが公務に出る」という情報がすぐに広がってしまうために、調査に支障が出るのだ。そのため、セノはよくこの認識を利用して手ぶらで出かけ、休憩中のふりをして相手に奇襲をかける。また、カバンを持って酒場で休憩し、半日間ずっと「七聖召喚」をやり続け、相手の見張りを疲弊させることもある。時間が経つにつれ、このカバンは一種の象徴となりつつある——「大マハマトラの不測の公務時間」。",
         "Icon": "UI_Homeworld_Interior_Xm_Thing_Prop_Briefcase_01_Lod0",
         "Type": 3
     },
     "370519": {
-        "Name": "Kimodameshi Vivaciousness",
-        "Desc": "This exquisite and unique stall is positioned near the Test of Courage run by the Yashiro Commission. It is said that under the management of an experienced shopkeeper, one can partake in an improved version of a traditional game. A variety of colorful balloons will be left to float across shallow waters, each containing a small reward within. Whoever can use the thin paper nets in the water to collect the balloon can claim the prizes they bear.<br>It takes a special kind of skill to draw in heavier objects without causing the paper netting to tear, so while those possessing the needed dexterous mastery might get rewards, newcomers will often find themselves empty-handed. Of course, no one should be overly disappointed about this, for this is just a small leisurely game before the grandness of the festival. Should you fail this time, you can always come again. Besides, not a single game amongst the roaring festivities is one to be missed!",
+        "Name": "「肝試し大会のハイライト」",
+        "Desc": "美しい見た目の、面白い屋台。精巧に作られており、社奉行が主催する「肝試し大会」の会場近くに置かれていた。なんでも、経験豊富な店主が経営するこの店は、改良された伝統的な遊びができるとか。それは——浅い池に色とりどりの風船が浮かべてあり、繊細な紙製のポイで風船をすくい上げることができれば、風船の中に入った様々な小さい賞品をゲットできるという遊びだ。<br>水に浸かった紙のすくい網に重いものを載せるには、結構技がいる。熟練者や、才能に恵まれたお客さんは欲しい賞品を手にできるが、収穫がないお客さんもいる。だが、それで落ち込む人は勿論いない。だって、これはただの祭りの楽しい遊びだから。今回は賞品を手に入れられなくても、また今度、次もその次も来よう！楽しくて賑やかなお祭りは、一度だって見逃すわけにはいかない！",
         "Icon": "UI_Homeworld_Exterior_Dq_Thing_Prop_Blueball_01_Lod0",
         "Type": 3
     },
     "363349": {
-        "Name": "Friendly Aranara Carving",
-        "Desc": "A carving purchased from Acara Crafts that happens to look like someone you know quite well. Her friendliness and kindliness really fit well on an Aranara's form, lifting the spirits of those who look upon the figure with an inner warmth.<br>After their initial success, Acara Crafts has been making constant improvements to their art of creating Aranara Carvings, experimenting with various colors and design combinations — all part of some happy coincidence, perhaps.<br>To that friend of yours who came to Port Ormos on her trip, this carving encapsulates the precious memory of your journey together, and the fun you had while traveling across Sumeru. Paimon has thought this aloud at least once after you obtained this unique carving: \"Maybe we'll really see this Aranara in our dreams if we place this carving by the bedside!\"",
+        "Name": "親切なアランナラ木彫り",
+        "Desc": "「アジャンタ彫刻店」で購入した木彫り。その見た目はある友人に似ており、彼女の優しさと親切さは、このアランナラのイメージともぴったりだ。見る人を朗らかで温かな気持ちにしてくれる。<br>「アジャンタ彫刻店」は最初の成功を収めた後も「アランナラ木彫り」の製造工程を改善し続け、より多様な色彩とデザインの組み合わせを試している。もしかすると、このことは微笑ましい偶然に繋がっているかもしれない。<br>オルモス港に遊びに来た例の友人にとって、この木彫りにはあなたたちと共にスメールの旅を心ゆくまで楽しんだ時の大切な思い出が込められている。この独特な木彫りをもらったパイモンも、うきうきしているようだ。「このアランナラ木彫りを枕元に置いて寝たら、夢の中で同じアランナラに会えるかな！」",
         "Icon": "UI_Homeworld_Interior_Xm_Decoration_Prop_SmLnlBaijian_01_Vo",
         "Type": 3
     },
     "364506": {
-        "Name": "Mamere's Painting",
-        "Desc": "A portrait Mamere painted for Paimon and you. At first glance, it doesn't look much like you and Paimon, or anything with a tangible form for that matter. Instead, it looks like waves of beautiful overlapping colors. But when calmly appreciating the portrait, you find that Mamere is conveying everything she wishes to express to you, layer by layer.<br>According to Seymour's evaluation, Mamere can create unique paintings that differ from the \"103,900 different styles of art.\" This makes her paintings priceless treasures, and those who gaze upon her paintings are always able to feel something different from Mamere's art each time they look at it.",
+        "Name": "マメールの絵",
+        "Desc": "マメールがあなたとパイモンのために描いた肖像画。一見するとあなたやパイモンのイメージとはかけ離れていて、特定の対象を描いたようには見えず、たくさんの色の波が重なり合っているようにしか見えない。しかし落ち着いてじっくり鑑賞すると、マメールが幾重にも重ねた色彩の層によってあなたたちに伝えようとしているものがわかってくる。<br>セイモアの評価によれば、マメールは「十万三千九百種類の芸術スタイル」のいずれとも異なる、唯一無二の絵を創作でき、その作品には値段の付けようがない価値があるという。鑑賞者は毎回、マメールの絵から様々な印象を感じ取ることができる。",
         "Icon": "UI_Homeworld_Interior_Fd_Walldecoration_Prop_TwistPic_01_Vo",
         "Type": 3
     },
     "363354": {
-        "Name": "Honorary Senior Researcher Award",
-        "Desc": "A medal and trophy awarded to the Honorary Senior Researcher of the Fontaine Research Institute of Kinetic Energy Engineering, these represent the Fontaine Research Institute's high degree of recognition of the Traveler's contributions. The commendation's writing style is rather distinct, and has the characteristic rigor of the Fontaine Research Institute. It is clear that as time passes, the New Fontaine Research Institute, which upholds the same strict standards for procedures and documentation, will be back on the \"right track,\" just like the previous Fontaine Research Institute.",
+        "Name": "「名誉上級研究員の奨励」",
+        "Desc": "「フォンテーヌ運動エネルギー工学科学研究院名誉上級研究員」を表彰するためのメダルとトロフィー。フォンテーヌ科学院が旅人を高く評価し贈ったもの。表彰状の風格は非常に特徴的で、フォンテーヌ科学院独自の「厳密」な部分が窺える。いずれは素晴らしい成果を発揮すると信じ、このような厳密な手順と文書を維持し続ける新フォンテーヌ科学院は、近いうちに必ず以前のフォンテーヌ科学院のような「正しい軌道」に戻ることだろう。",
         "Icon": "UI_Homeworld_Interior_Fd_Decoration_Prop_Trophy_01_Lod0",
         "Type": 3
     },
     "364507": {
-        "Name": "Heart of Clear Springs",
-        "Desc": "This exquisite and beautiful framed picture records the moment when Finch and Callirhoe were finally reunited. After endless waiting and longing, the Neighboring Nations Congenial Poetry Gala offered the opportunity for a perfect ending to their long-anticipated reunion. It's a moment of heartfelt joy that is worthy of being preserved for eternity.<br>Time may go by, and all things may change, but promises and love are always awaiting in dreams...",
+        "Name": "「清泉の心」",
+        "Desc": "美しく上品なフォトフレーム。フィンチとカリロエーが再会した瞬間を記録している。長く待ち続けながら、果てなき思いを重ね、「両国詩歌握手歓談会」をきっかけに、ついに長年待ち続けた再会の時を迎えた。この心を忘れないため、この瞬間は永遠の光と影の中に留めておく値打ちのあるものだった。<br>時が流れ、世の中が代わってしまっても、誓いや愛は常に夢の中で待ち続けている…",
         "Icon": "UI_Homeworld_Interior_Common_Walldecoration_Prop_SgDahui_01_Vo",
         "Type": 3
     },
     "373437": {
-        "Name": "\"Poisson Trigger-Transmission Fishing Rod\"",
-        "Desc": "A fully automatic fishing rod designed by combining the rich fishing experience available in Poisson and complex clockwork technology. Despite its enormous size, once properly assembled, even complete beginners can easily catch large fish using it. Of course, this doesn't mean that this tool is suitable for everyone, as this fishing rod has a complex clockwork mechanism that requires meticulous and thorough maintenance. Otherwise, malfunctions such as reel failure or hook detachment may occur frequently.<br>Considering the high costs and difficulty of learning the necessary maintenance skills, learning traditional fishing techniques with a relaxed mindset might be a viable alternative to using this device.",
+        "Name": "「ポワソン製トリガー式伝動釣り竿」",
+        "Desc": "ポワソン町の豊富な漁業経験と複雑なクロックワーク技術に基づいて設計された全自動釣り竿。この上なく巨大だが、うまく組み立てさえすれば、釣りを全く知らない初心者でも簡単に大型の魚を釣り上げられる。もちろん、これはあらゆる人に適したツールだという意味ではない。なにしろ、この釣り竿は複雑なゼンマイ構造をしており、入念で丁寧なメンテナンスが必要だ。でなければ、リールが動かなくなったり、釣り針が脱落したりといった故障が頻繁に生じるだろう。<br>…装置のメンテナンス技術を習得する高いコストと難しさを考慮すると、この釣り竿を操れなかった場合、伝統的な釣りの技術を気軽に学んでみるのも一つの選択肢かもしれない。",
         "Icon": "UI_Homeworld_Exterior_Fd_Decoration_Prop_Fishingrod_01_Vo",
         "Type": 3
     },
     "373438": {
-        "Name": "Suspensus Somnium Mechanism",
-        "Desc": "A complex and intricate adeptal mechanism created by the hand of Cloud Retainer that can miraculously soothe the mind, aid with sleep, and help those afflicted with amnesia find themselves.<br>However, as its creator said: \"We adepti can only help those who first resolve to help themselves.\" Although adeptal mechanisms are truly wondrous, they are not omnipotent. If you wish to realize your dream, you must ultimately rely upon your indefatigable efforts...",
+        "Name": "吉夢残映神器",
+        "Desc": "複雑で精緻な仙人の仕掛け。留雲借風真君の手によるもので、心を落ち着け眠りを促し、記憶を失った人が自我を見つけるのを助ける妙用がある。<br>だがまさにその作り手が言うように、「人はまず己の力で助かる道を模索し、それでも叶わなければ仙人が手を差し伸べる。」仙人の仕掛けは玄妙だが、万能なものではない。幸せな夢を実現するには、やはり個人のたゆまぬ努力に頼るべきだ…",
         "Icon": "UI_Homeworld_Ani_Exterior_Ly_Thing_Prop_LyJiguan_01",
         "Type": 3
     },
     "363364": {
-        "Name": "Handmade Brooch: \"Woven Dreams\"",
-        "Desc": "A gift from Chiori.<br>A brooch in the style of Chioriya Boutique's current logo, of which only two exist in the entire world, both designed and made by the renowned designer Chiori herself.<br>\"Create something beautiful, and there will always be people who appreciate it.\"<br>The brooch's metal cannot hold the warmth once imparted by her hand, but her words and voice are nonetheless ingrained in your mind.",
+        "Name": "手作りブローチ-「夢織」",
+        "Desc": "千織からの贈り物。<br>「千織屋」のブランドロゴをモチーフにしたブローチ。有名なデザイナー千織が自らデザインし作製したもので、世界に二つしかない。<br>「いいものは必ず人々に認められる。」<br>金属のブローチは渡された時の温もりを留めてはくれないが、彼女の言葉と声は記憶に刻み込まれている。",
         "Icon": "UI_Homeworld_Interior_Fd_Decoration_Prop_Qzxiongzhen_01_Vo",
         "Type": 3
     },
     "373184": {
-        "Name": "Cleverly Crafted Cauldron: Potion Plans Aplenty",
-        "Desc": "A key device in the alchemy store that, with the expertise lent by Albedo and Sucrose, maintains a magnificent appearance and all the functionality of an alchemy cauldron while being more user-friendly (especially to less experienced alchemists) and more internally spacious, allowing for mass production to take place. This is the gift the Honorary Knight received in thanks for their aid in managing the alchemy store.<br>It is said that this cauldron's greatest advantage is the rate at which it can accelerate the fusion and transmutation of ingredients, thus shortening the potion manufacturing cycle. However, this also makes it unsuited as a tea-making or cooking implement. After all, you wouldn't call a bottle of highly concentrated ingredients a gourmet meal... would you?",
+        "Name": "匠の錬金窯-「万能錬金具」",
+        "Desc": "アルベドとスクロースからの技術的サポートを受けて作られた、錬金ショップの重要な道具。とても華やかな見た目をしている。通常の錬金釜と同じ機能を持っていながら、基本的な操作は不慣れな錬金術師にも簡単にこなせるようになっている。内部の空間もなかなか充実しており、薬の量産に適したものとなっている。錬金ショップの経営を手伝った栄誉騎士に対する感謝の気持ちがこもった贈り物。<br>この錬金釜の最大の長所は、薬の材料が融合し反応するスピードを加速させ、薬の生産周期を大幅に短縮できるという点だそうだ。しかしそれゆえ、この釜は茶の焙煎や料理のための道具としては使えなくなった。何せ、濃縮された食材で作られたポーションは、グルメとは言えない…",
         "Icon": "UI_Homeworld_Ani_Exterior_Md_Decoration_Prop_Ljtai_01",
         "Type": 3
     }

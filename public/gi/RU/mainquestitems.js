@@ -4794,106 +4794,106 @@ var _material = {
     },
     "410011": {
         "R": 3,
-        "Name": "Windblume Gift",
-        "Desc": "A gift box that you can obtain during the Windblume Festival. Before you open it, you cannot know what's inside, but it shouldn't be anything particularly heavy...",
+        "Name": "Дар анемонии",
+        "Desc": "Эту подарочную коробку можно получить на Празднике ветряных цветов. Никто не знает, что в ней лежит. Но судя по весу, это что-то лёгкое...",
         "Icon": "UI_DisplayItemIcon_410011",
         "Type": 2
     },
     "410014": {
         "R": 3,
         "Name": "???",
-        "Desc": "A mysterious book...",
+        "Desc": "Загадочная книга...",
         "Icon": "UI_ItemIcon_120701",
         "Type": 2
     },
     "410018": {
         "R": 4,
-        "Name": "Special Furnishing Gift (I)",
-        "Desc": "A special gift you obtained during Lantern Rite, containing a most excellent furnishing for the Realm Within...",
+        "Name": "Особый подарок декора I",
+        "Desc": "Уникальный подарок, который можно получить во время Праздника морских фонарей, великолепный декор для обители...",
         "Icon": "UI_ItemIcon_118101",
         "Type": 2
     },
     "363311": {
-        "Name": "White Heron Hairpin",
-        "Desc": "A gift from Kamisato Ayaka.<br>A very high-class hairpin. The hairpin has a white heron raising its wings painted upon it. The painting is delicate and exquisite. It excellently depicts the snow-like elegance of a white heron departing the water's surface.",
+        "Name": "Заколка в форме белой цапли",
+        "Desc": "Подарок Камисато Аяки.<br>Высококачественная заколка с рисунком цапли, расправляющей крылья. Изысканный и тонкий узор точно передаёт элегантный характер белоснежной цапли в тот самый момент, когда она выходит из воды.",
         "Icon": "UI_Homeworld_Interior_Common_Thing_Hairaccessories_01_Vo",
         "Type": 3
     },
     "373335": {
-        "Name": "\"A Portrait of Paimon, the Greatest Companion\"",
-        "Desc": "The likeness of Paimon, as drawn by Albedo. Strikingly lifelike and featuring exquisite brushwork, the overall look of this image is brilliant indeed. Albedo sought Paimon's opinion in coming up with the full, proper name for this work: \"A Portrait of the Traveler's Dear and Paramount Companion, Top Gourmet, and Teyvat's Number One Guide, Paimon.\" Unfortunately, Paimon herself cannot remember this name, and so it has been truncated to \"A Portrait of Paimon, the Greatest Companion.\"",
+        "Name": "«Портрет Паймон, лучшего компаньона»",
+        "Desc": "Портрет Паймон, нарисованный Альбедо. Поразительно реалистичный и искусно сделанный, общий вид поистине великолепен. Альбедо спросил у Паймон полное, достойное название этой картины: «Портрет дорогого и главного компаньона, лучшего гурмана и специалиста по Тейвату номер один, Паймон». К сожалению, Паймон сама не смогла запомнить это название, так что оно было сокращено до «Портрет Паймон, лучшего компаньона».",
         "Icon": "UI_Homeworld_Exterior_Md_Decoration_Prop_PaintingAlbedo_01_Vo",
         "Type": 3
     },
     "374001": {
-        "Name": "Snowman Torso: Sitting Pretty",
-        "Desc": "A snowman torso with standard proportions that can be used to build a Puffy Snowman.<br>This sort of snowman mimics a sitting position. Though its legs are quite long, it looks quite cute indeed, and reminds people not at all of the terrifying snow monsters of legend.",
+        "Name": "Туловище снеговика: Мило сидит",
+        "Desc": "Туловище снеговика стандартных пропорций. Можно использовать для создания пухленького снеговичка. <br>Это туловище снеговика имитирует сидячее положение. Хотя у него довольно длинные ноги, он выглядит весьма мило и совсем не напоминает ужасающих снежных монстров из легенд.",
         "Icon": "UI_Homeworld_Exterior_Common_Prop_Thing_SnowmanBody_01_Vo",
         "Type": 3
     },
     "363328": {
-        "Name": "Miniature Zubayr Theater",
-        "Desc": "This handmade item was created by the members of the Zubayr Theater, and is as true to life as possible.<br>The original plan was also to include the fountain under the stage, the surrounding grandstands, and the shops of the Grand Bazaar, but there were many difficulties in the production process, such as water storage and circulation, the moisture resistance of wooden materials, overall weight control, and so on. After careful consideration, the makers decided to abandon the redundant design and focus all their energy on reproducing the stage.<br>She once said that when there is joy or something to celebrate, people dance, and that is why the stage is a blessing — may you put it to good use.",
+        "Name": "Театр Зубаира",
+        "Desc": "Очень реалистичное изделие ручной работы, выполненное членами Театра Зубаира.<br>Изначально планировалось включить фонтан у подножия сцены, окружающие трибуны и магазины Большого базара, но в процессе производства возникло много трудностей, таких как хранение и циркуляция воды, влагостойкость деревянных материалов, общий контроль веса и так далее. После тщательного рассмотрения продюсеры решили отказаться от излишней конструкции и сосредоточить все свои силы на сцене.<br>Однажды она сказала, что люди танцуют всегда, когда есть счастье или повод для праздника, поэтому наличие сцены - это благословение для всех.",
         "Icon": "UI_Homeworld_Interior_Xm_Decoration_Prop_TableModel_01_Lod0",
         "Type": 3
     },
     "363329": {
-        "Name": "The General Mahamatra on Duty",
-        "Desc": "The briefcase used by the General Mahamatra Cyno has an approximately cylindrical cross section and has ornaments that signify its status. This briefcase can hold more documents and implements than the standard style that the Akademiya uses. Of course, the need to use so many objects in a single investigation indicates that the task is of such extreme complexity that only a few people in the Akademiya can accomplish it — chief among them, of course, being General Mahamatra Cyno.<br>The briefcase's large size has also been an encumbrance: Every time Cyno leaves the house with this briefcase, he will invariably be spotted by various people, and word will quickly spread that \"the General Mahamatra is off on official duty,\" which can get in the way of his investigations. As such, Cyno often takes advantage of this notion by going out empty-handed and acting like he's not working, which can catch his targets off guard, or by taking the briefcase to the tavern to sit at a table for a long game of Genius Invokation TCG until any onlookers tire of watching him. With time, the briefcase has thus come to symbolize the \"unpredictable work hours of the General Mahamatra.\"",
+        "Name": "Генерал махаматра на посту",
+        "Desc": "Портфель генерала махаматры Сайно. Имеет цилиндрическое сечение и украшен статусным орнаментом. Этот портфель способен вместить больше документов и оборудования, чем стандартная модель. Тот факт, что кому-то необходимо носить с собой такое большое количество артефактов, означает, что задание, которое он собирается выполнить, особенно сложное и под силу не каждому.<br>Однако его большой размер также имеет некоторые недостатки: Сайно трудно остаться незамеченным, когда он открывает портфель, и, если его личность будет раскрыта, это может означать провал задания. Поэтому Сайно использует другие уловки: он уходит с работы с пустыми руками и делает вид, что не на службе, или подкрадывается к цели, или сидит в кафе и играет в «Священный призыв семерых», чтобы не привлекать внимание окружающих. Со временем портфель стал символом официального досуга генерала махаматры.",
         "Icon": "UI_Homeworld_Interior_Xm_Thing_Prop_Briefcase_01_Lod0",
         "Type": 3
     },
     "370519": {
-        "Name": "Kimodameshi Vivaciousness",
-        "Desc": "This exquisite and unique stall is positioned near the Test of Courage run by the Yashiro Commission. It is said that under the management of an experienced shopkeeper, one can partake in an improved version of a traditional game. A variety of colorful balloons will be left to float across shallow waters, each containing a small reward within. Whoever can use the thin paper nets in the water to collect the balloon can claim the prizes they bear.<br>It takes a special kind of skill to draw in heavier objects without causing the paper netting to tear, so while those possessing the needed dexterous mastery might get rewards, newcomers will often find themselves empty-handed. Of course, no one should be overly disappointed about this, for this is just a small leisurely game before the grandness of the festival. Should you fail this time, you can always come again. Besides, not a single game amongst the roaring festivities is one to be missed!",
+        "Name": "Жизнелюбие Кимодамэси",
+        "Desc": "Этот изысканный и неповторимый киоск расположен рядом с местом, где комиссия Ясиро проводит Испытание смелости. Говорят, что под руководством опытного хозяина киоска можно принять участие в улучшенной версии традиционной игры. На мелководье будут плавать разноцветные воздушные шары, в каждом из которых находится небольшая награда. Тот, кто сможет с помощью тонких бумажных сеток в воде достать шарик, сможет получить причитающиеся ему призы.<br>Чтобы притянуть тяжёлые предметы и при этом не порвать бумажную сетку, требуется особое мастерство. Игроки, которые обладают необходимой ловкостью, могут получить награду, в то время как новички часто оказываются с пустыми руками. Однако не стоит расстраиваться по этому поводу, ведь это всего лишь небольшое развлечение перед грандиозным фестивалем. Если в этот раз у вас не получится выиграть, вы всегда сможете вернуться к игре снова. К тому же, в разгар шумных празднеств обязательно нужно попробовать все игры!",
         "Icon": "UI_Homeworld_Exterior_Dq_Thing_Prop_Blueball_01_Lod0",
         "Type": 3
     },
     "363349": {
-        "Name": "Friendly Aranara Carving",
-        "Desc": "A carving purchased from Acara Crafts that happens to look like someone you know quite well. Her friendliness and kindliness really fit well on an Aranara's form, lifting the spirits of those who look upon the figure with an inner warmth.<br>After their initial success, Acara Crafts has been making constant improvements to their art of creating Aranara Carvings, experimenting with various colors and design combinations — all part of some happy coincidence, perhaps.<br>To that friend of yours who came to Port Ormos on her trip, this carving encapsulates the precious memory of your journey together, and the fun you had while traveling across Sumeru. Paimon has thought this aloud at least once after you obtained this unique carving: \"Maybe we'll really see this Aranara in our dreams if we place this carving by the bedside!\"",
+        "Name": "Фигурка деревянной аранары",
+        "Desc": "Деревянная фигурка, приобретённая в «Ремёслах Акары», похожа на кого-то знакомого. Её дружелюбие и доброта очень характерны для аранар. При одном только взгляде чувствуешь радость и внутреннее тепло.<br>После первого успеха «Ремёсла Акары» постоянно совершенствуют своё искусство вырезания деревянных аранар, экспериментируя с различными цветами и комбинациями дизайна. Или, возможно, у них так случайно получается.<br>Для той вашей подруги, которая, путешествуя, прибыла в Порт-Ормос, деревянная фигурка символизирует ценные воспоминания о вашем совместном путешествии по Сумеру и весело проведённом времени. После того как вы получили эту уникальную статуэтку, Паймон сказала: «Может, мы действительно увидим аранару во сне, если поставим эту фигурку у кровати!»",
         "Icon": "UI_Homeworld_Interior_Xm_Decoration_Prop_SmLnlBaijian_01_Vo",
         "Type": 3
     },
     "364506": {
-        "Name": "Mamere's Painting",
-        "Desc": "A portrait Mamere painted for Paimon and you. At first glance, it doesn't look much like you and Paimon, or anything with a tangible form for that matter. Instead, it looks like waves of beautiful overlapping colors. But when calmly appreciating the portrait, you find that Mamere is conveying everything she wishes to express to you, layer by layer.<br>According to Seymour's evaluation, Mamere can create unique paintings that differ from the \"103,900 different styles of art.\" This makes her paintings priceless treasures, and those who gaze upon her paintings are always able to feel something different from Mamere's art each time they look at it.",
+        "Name": "Картина Мамер",
+        "Desc": "Портрет, который Мамер нарисовала для вас и Паймон. На первый взгляд, на холсте нельзя угадать ни вас, ни вообще какой либо конкретный предмет. Это скорее похоже на разноцветную волну. Но если хорошенько присмотреться, то становится понятно, что Мамер таким образом выразила свои чувства к вам.<br>По словам Сеймура, Мамер способна создавать уникальные картины, используя 103900 различных стилей, и каждая картина становится бесценным шедевром. К этим полотнам всякий испытывает разные чувства.",
         "Icon": "UI_Homeworld_Interior_Fd_Walldecoration_Prop_TwistPic_01_Vo",
         "Type": 3
     },
     "363354": {
-        "Name": "Honorary Senior Researcher Award",
-        "Desc": "A medal and trophy awarded to the Honorary Senior Researcher of the Fontaine Research Institute of Kinetic Energy Engineering, these represent the Fontaine Research Institute's high degree of recognition of the Traveler's contributions. The commendation's writing style is rather distinct, and has the characteristic rigor of the Fontaine Research Institute. It is clear that as time passes, the New Fontaine Research Institute, which upholds the same strict standards for procedures and documentation, will be back on the \"right track,\" just like the previous Fontaine Research Institute.",
+        "Name": "Награда почётного старшего исследователя",
+        "Desc": "Медаль и кубок, вручаемые почётному старшему исследователю Научно-исследовательского института кинетической энергии Фонтейна, высокая степень признания заслуг путешественника со стороны Исследовательского института Фонтейна. Текст на наградах написан в довольно своеобразном стиле с присущей Исследовательскому институту Фонтейна строгостью. Очевидно, что со временем новый Исследовательский институт Фонтейна, который придерживается всё тех же строгих процедур и документации, вернётся на «правильный путь», подобно старому институту.",
         "Icon": "UI_Homeworld_Interior_Fd_Decoration_Prop_Trophy_01_Lod0",
         "Type": 3
     },
     "364507": {
-        "Name": "Heart of Clear Springs",
-        "Desc": "This exquisite and beautiful framed picture records the moment when Finch and Callirhoe were finally reunited. After endless waiting and longing, the Neighboring Nations Congenial Poetry Gala offered the opportunity for a perfect ending to their long-anticipated reunion. It's a moment of heartfelt joy that is worthy of being preserved for eternity.<br>Time may go by, and all things may change, but promises and love are always awaiting in dreams...",
+        "Name": "Сердце родника",
+        "Desc": "Изысканный снимок, на котором запечатлён момент воссоединения Финча и Каллирои. После наполненного тоской долгого ожидания воссоединение наконец-то состоялось на Международном фестивале поэзии «Братские стихи двух стран». Этот момент искренней радости достоин того, чтобы сохранить его навечно.<br>Время идёт, всё в мире меняется, но клятвы и любовь всегда ждут нас в мечтах...",
         "Icon": "UI_Homeworld_Interior_Common_Walldecoration_Prop_SgDahui_01_Vo",
         "Type": 3
     },
     "373437": {
-        "Name": "\"Poisson Trigger-Transmission Fishing Rod\"",
-        "Desc": "A fully automatic fishing rod designed by combining the rich fishing experience available in Poisson and complex clockwork technology. Despite its enormous size, once properly assembled, even complete beginners can easily catch large fish using it. Of course, this doesn't mean that this tool is suitable for everyone, as this fishing rod has a complex clockwork mechanism that requires meticulous and thorough maintenance. Otherwise, malfunctions such as reel failure or hook detachment may occur frequently.<br>Considering the high costs and difficulty of learning the necessary maintenance skills, learning traditional fishing techniques with a relaxed mindset might be a viable alternative to using this device.",
+        "Name": "«Пуассонская удочка со спусковым механизмом»",
+        "Desc": "Полностью автоматическая удочка, в конструкции которой сочетаются сложнейшие заводные технологии и накопленный за долгие годы опыт пуассонских рыбаков. Несмотря на гигантские размеры, при правильной настройке даже начинающие рыболовы смогут поймать на такую удочку крупную рыбу. Конечно, это не означает, что автоматическая удочка подходит всем и каждому: она отличается сложной механической конструкцией, которая требует предельной аккуратности и точности в обслуживании. В противном случае неисправности не заставят себя ждать: выйдет из строя автоматическая катушка, будет регулярно срываться крючок.<br>Учитывая высокую стоимость и сложность обслуживания такого механизма, научиться спокойно ловить рыбу с помощью обычной удочки - весьма разумная альтернатива.",
         "Icon": "UI_Homeworld_Exterior_Fd_Decoration_Prop_Fishingrod_01_Vo",
         "Type": 3
     },
     "373438": {
-        "Name": "Suspensus Somnium Mechanism",
-        "Desc": "A complex and intricate adeptal mechanism created by the hand of Cloud Retainer that can miraculously soothe the mind, aid with sleep, and help those afflicted with amnesia find themselves.<br>However, as its creator said: \"We adepti can only help those who first resolve to help themselves.\" Although adeptal mechanisms are truly wondrous, they are not omnipotent. If you wish to realize your dream, you must ultimately rely upon your indefatigable efforts...",
+        "Name": "Ловец сновидений",
+        "Desc": "Сложный и изощрённый механизм, созданный усилиями Хранителя Облаков. Способен чудесным образом успокоить разум, помочь уснуть и найти себя тем, кто страдает от бессонницы.<br>Но, как сказал его создатель: «Мы, Адепты, можем помочь только тем, кто хочет помочь себе сам». Хотя механизмы, созданные Адептами, поистине чудесны, они не всесильны. Если вы хотите осуществить свою мечту, то в итоге должны полагаться на собственные неустанные усилия...",
         "Icon": "UI_Homeworld_Ani_Exterior_Ly_Thing_Prop_LyJiguan_01",
         "Type": 3
     },
     "363364": {
-        "Name": "Handmade Brooch: \"Woven Dreams\"",
-        "Desc": "A gift from Chiori.<br>A brooch in the style of Chioriya Boutique's current logo, of which only two exist in the entire world, both designed and made by the renowned designer Chiori herself.<br>\"Create something beautiful, and there will always be people who appreciate it.\"<br>The brooch's metal cannot hold the warmth once imparted by her hand, but her words and voice are nonetheless ingrained in your mind.",
+        "Name": "Брошь ручной работы «Сплетение снов»",
+        "Desc": "Подарок от Тиори.<br>Брошь в стиле нынешнего логотипа «Дома Тиори». До сих пор в мире есть всего две такие броши, собственноручно изготовленные знаменитой Тиори.<br>«Всегда найдутся люди, которые смогут по достоинству оценить красивые вещи».<br>Пусть металл броши не способен сохранить тепло её рук, но слова и голос Тиори навсегда останутся в вашей памяти.",
         "Icon": "UI_Homeworld_Interior_Fd_Decoration_Prop_Qzxiongzhen_01_Vo",
         "Type": 3
     },
     "373184": {
-        "Name": "Cleverly Crafted Cauldron: Potion Plans Aplenty",
-        "Desc": "A key device in the alchemy store that, with the expertise lent by Albedo and Sucrose, maintains a magnificent appearance and all the functionality of an alchemy cauldron while being more user-friendly (especially to less experienced alchemists) and more internally spacious, allowing for mass production to take place. This is the gift the Honorary Knight received in thanks for their aid in managing the alchemy store.<br>It is said that this cauldron's greatest advantage is the rate at which it can accelerate the fusion and transmutation of ingredients, thus shortening the potion manufacturing cycle. However, this also makes it unsuited as a tea-making or cooking implement. After all, you wouldn't call a bottle of highly concentrated ingredients a gourmet meal... would you?",
+        "Name": "Искусный котёл: Изобилие зелий",
+        "Desc": "Главный инструмент магазина алхимических зелий. Благодаря технической поддержке Альбедо и Сахарозы он сохранил великолепный внешний вид и все характеристики обычного алхимического котла, но при этом стал намного удобнее в использовании (особенно для менее опытных алхимиков) и вместительнее, что открывает возможности массового производства зелий. Котёл был поднесён в дар почётному рыцарю в благодарность за помощь с магазином алхимических зелий.<br>Говорят, главное преимущество этого котла - скорость, с которой он может производить слияние и трансмутацию ингредиентов, тем самым сокращая цикл изготовления зелья. Однако именно это преимущество делает его непригодным для заваривания чая или приготовления пищи. В конце концов, вряд ли вы назовёте пузырёк с пищевым концентратом изысканным блюдом... ведь так?",
         "Icon": "UI_Homeworld_Ani_Exterior_Md_Decoration_Prop_Ljtai_01",
         "Type": 3
     }

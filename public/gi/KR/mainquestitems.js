@@ -4794,106 +4794,106 @@ var _material = {
     },
     "410011": {
         "R": 3,
-        "Name": "Windblume Gift",
-        "Desc": "A gift box that you can obtain during the Windblume Festival. Before you open it, you cannot know what's inside, but it shouldn't be anything particularly heavy...",
+        "Name": "윈드블룸의 선물",
+        "Desc": "윈드블룸 축제에서 얻을 수 있는 선물함. 열기 전엔 안에 어떤 물건이 들어있는지 알 수 없다. 무게만 놓고 본다면 그렇게 무거운 물건은 아닌 것 같다…",
         "Icon": "UI_DisplayItemIcon_410011",
         "Type": 2
     },
     "410014": {
         "R": 3,
         "Name": "???",
-        "Desc": "A mysterious book...",
+        "Desc": "신비한 서적…",
         "Icon": "UI_ItemIcon_120701",
         "Type": 2
     },
     "410018": {
         "R": 4,
-        "Name": "Special Furnishing Gift (I)",
-        "Desc": "A special gift you obtained during Lantern Rite, containing a most excellent furnishing for the Realm Within...",
+        "Name": "특별한 장식 선물 · 1",
+        "Desc": "해등절 기간에 받은 특별한 선물. 주전자 속 선계에 장식하기에 안성맞춤이다…",
         "Icon": "UI_ItemIcon_118101",
         "Type": 2
     },
     "363311": {
-        "Name": "White Heron Hairpin",
-        "Desc": "A gift from Kamisato Ayaka.<br>A very high-class hairpin. The hairpin has a white heron raising its wings painted upon it. The painting is delicate and exquisite. It excellently depicts the snow-like elegance of a white heron departing the water's surface.",
+        "Name": "백로 유광 비녀",
+        "Desc": "카미사토 아야카의 선물<br>꽤 고급스러운 비녀. 비녀 위에 백로가 날개를 활짝 펼친 그림이 새겨져 있다. 세밀하고 정교한 작화는 물 밖으로 갓 나온 백로의 서리처럼, 눈처럼 아름답고 청아한 분위기를 잘 표현해내고 있다",
         "Icon": "UI_Homeworld_Interior_Common_Thing_Hairaccessories_01_Vo",
         "Type": 3
     },
     "373335": {
-        "Name": "\"A Portrait of Paimon, the Greatest Companion\"",
-        "Desc": "The likeness of Paimon, as drawn by Albedo. Strikingly lifelike and featuring exquisite brushwork, the overall look of this image is brilliant indeed. Albedo sought Paimon's opinion in coming up with the full, proper name for this work: \"A Portrait of the Traveler's Dear and Paramount Companion, Top Gourmet, and Teyvat's Number One Guide, Paimon.\" Unfortunately, Paimon herself cannot remember this name, and so it has been truncated to \"A Portrait of Paimon, the Greatest Companion.\"",
+        "Name": "「친애하는 친구 페이몬의 초상화」",
+        "Desc": "알베도가 페이몬을 위해 그린 초상화. 섬세한 기술이 뛰어난 작품이다. 그림에 이름을 붙일 때, 페이몬의 의견을 구한 알베도는 「여행자의 사랑하는 친구이자, 수석 조수인 동시에, 일품 미식가이면서 티바트 1위 가이드인 페이몬의 초상화」를 정식 이름으로 정했지만, 페이몬조차 기억할 수 없어서 「사랑하는 친구 페이몬의 초상화」라고 줄여 부른다",
         "Icon": "UI_Homeworld_Exterior_Md_Decoration_Prop_PaintingAlbedo_01_Vo",
         "Type": 3
     },
     "374001": {
-        "Name": "Snowman Torso: Sitting Pretty",
-        "Desc": "A snowman torso with standard proportions that can be used to build a Puffy Snowman.<br>This sort of snowman mimics a sitting position. Though its legs are quite long, it looks quite cute indeed, and reminds people not at all of the terrifying snow monsters of legend.",
+        "Name": "눈사람 몸통-「얌전히 앉아!」",
+        "Desc": "표준 비율의 눈사람 몸통. 「퐁퐁 눈사람」 조립에 사용할 수 있다.<br>이 모양의 눈사람은 꼭 바닥에 주저앉은 것처럼 보인다. 다리가 길지만 얌전하게 앉아있는 느낌이라, 전설 속 공포의 대상인 눈 몬스터가 떠오르진 않는다",
         "Icon": "UI_Homeworld_Exterior_Common_Prop_Thing_SnowmanBody_01_Vo",
         "Type": 3
     },
     "363328": {
-        "Name": "Miniature Zubayr Theater",
-        "Desc": "This handmade item was created by the members of the Zubayr Theater, and is as true to life as possible.<br>The original plan was also to include the fountain under the stage, the surrounding grandstands, and the shops of the Grand Bazaar, but there were many difficulties in the production process, such as water storage and circulation, the moisture resistance of wooden materials, overall weight control, and so on. After careful consideration, the makers decided to abandon the redundant design and focus all their energy on reproducing the stage.<br>She once said that when there is joy or something to celebrate, people dance, and that is why the stage is a blessing — may you put it to good use.",
+        "Name": "미니 「주바이르 극장」",
+        "Desc": "「주바이르 극장」 단원들이 함께 제작한 수공예품, 무대의 현실 모습을 최대한 구현했다.<br>원래는 무대 밑에 있던 분수대와 주위의 관중석, 바자르의 가게들도 포함하려 했으나, 제작 과정 중 물의 저장과 순환, 목제 재료의 습기 방지, 전체적인 무게 제어 등 여러 문제를 겪었다. 여러 번 고려한 후, 제작자들은 여분의 디자인을 포기했으며, 무대에 모든 힘을 쏟기로 했다.<br>그녀는 기쁘거나 축하할 일이 있을 때마다 사람들은 춤을 추니까, 무대는 일종의 축복을 의미한다고 했다——네가 이걸 자주 사용할 수 있길 바랄게",
         "Icon": "UI_Homeworld_Interior_Xm_Decoration_Prop_TableModel_01_Lod0",
         "Type": 3
     },
     "363329": {
-        "Name": "The General Mahamatra on Duty",
-        "Desc": "The briefcase used by the General Mahamatra Cyno has an approximately cylindrical cross section and has ornaments that signify its status. This briefcase can hold more documents and implements than the standard style that the Akademiya uses. Of course, the need to use so many objects in a single investigation indicates that the task is of such extreme complexity that only a few people in the Akademiya can accomplish it — chief among them, of course, being General Mahamatra Cyno.<br>The briefcase's large size has also been an encumbrance: Every time Cyno leaves the house with this briefcase, he will invariably be spotted by various people, and word will quickly spread that \"the General Mahamatra is off on official duty,\" which can get in the way of his investigations. As such, Cyno often takes advantage of this notion by going out empty-handed and acting like he's not working, which can catch his targets off guard, or by taking the briefcase to the tavern to sit at a table for a long game of Genius Invokation TCG until any onlookers tire of watching him. With time, the briefcase has thus come to symbolize the \"unpredictable work hours of the General Mahamatra.\"",
+        "Name": "「대풍기관의 공무 시간」",
+        "Desc": "대풍기관 사이노 전용 서류 가방. 단면은 원통형에 가까우며, 신분을 드러내는 장식품이다. 아카데미아의 표준 서류 가방보다 더 많은 문서와 기구를 수납할 수 있다. 물론, 하나의 조사 활동에서 이렇게나 많은 기물을 사용해야 한다는 건 임무가 매우 복잡하며, 아카데미아 전체에서도 극소수의 사람만 완수할 수 있다는 것을 의미한다. 물론 그중 가장 뛰어난 사람은 대풍기관 사이노이다.<br>서류 가방이 너무 크다 보니 불편한 점도 존재하는데, 사이노가 이 서류 가방을 가지고 나갈 때마다, 여러 사람에게 목격되는 것이다. 「대풍기관이 공무를 집행하러 간다」는 소식이 퍼지면, 조사는 불리하게 진행될 수밖에 없다. 그래서, 사이노는 이러한 고정 관념을 이용하여 아무런 일도 없는 듯 빈손으로 외출하여 상대가 손을 쓰기도 전에 제압하든가, 이 서류 가방을 가지고 여관에서 휴식을 한다. 테이블 곁에서 한가하게 「일곱 성인의 소환」을 반나절 정도 하면, 상대방은 자신이 미행당할까 봐 긴장된 상태로 지내게 된다. 오랜 시간이 지나, 이 서류가방은 점차 일종의 상징이 됐다——「대풍기관의 공무 시간은 변덕스럽다」",
         "Icon": "UI_Homeworld_Interior_Xm_Thing_Prop_Briefcase_01_Lod0",
         "Type": 3
     },
     "370519": {
-        "Name": "Kimodameshi Vivaciousness",
-        "Desc": "This exquisite and unique stall is positioned near the Test of Courage run by the Yashiro Commission. It is said that under the management of an experienced shopkeeper, one can partake in an improved version of a traditional game. A variety of colorful balloons will be left to float across shallow waters, each containing a small reward within. Whoever can use the thin paper nets in the water to collect the balloon can claim the prizes they bear.<br>It takes a special kind of skill to draw in heavier objects without causing the paper netting to tear, so while those possessing the needed dexterous mastery might get rewards, newcomers will often find themselves empty-handed. Of course, no one should be overly disappointed about this, for this is just a small leisurely game before the grandness of the festival. Should you fail this time, you can always come again. Besides, not a single game amongst the roaring festivities is one to be missed!",
+        "Name": "「알록달록한 담력 시험의 재미」",
+        "Desc": "정교하고 보기 좋은 데다 재미까지 갖춘 노점. 야시로 봉행이 주최한 「담력 시험」 장소 근처에 배치되어 있으며 풍부한 경험을 지닌 점주의 경영 아래, 개선된 전통 놀이를 즐길 수 있다고 한다. 얕은 연못엔 알록달록한 풍선이 떠 있고, 풍선 안에는 다양한 선물이 들어 있다. 얇은 종이 그물로 풍선을 낚으면 즉시 선물을 획득할 수 있다.<br>물에 젖은 종이 그물을 찢어뜨리지 않고 무거운 물건을 건지는 건 고유의 기술이다. 경험이 풍부하거나 천부적인 재능을 가진 손님이 마음에 드는 선물을 획득하는가 하면, 어떤 손님들은 아무런 수확 없이 돌아가곤 한다. 물론 그렇다고 실망하거나 슬퍼하는 손님은 없다. 그저 축제에서 즐길 수 있는 가벼운 놀이 중 하나일 뿐이니까. 이번에 상품을 얻지 못했더라도 다음에 혹은 다다음에 오라! 즐거운 축제의 현장은 하나도 놓쳐서는 안 되니까!",
         "Icon": "UI_Homeworld_Exterior_Dq_Thing_Prop_Blueball_01_Lod0",
         "Type": 3
     },
     "363349": {
-        "Name": "Friendly Aranara Carving",
-        "Desc": "A carving purchased from Acara Crafts that happens to look like someone you know quite well. Her friendliness and kindliness really fit well on an Aranara's form, lifting the spirits of those who look upon the figure with an inner warmth.<br>After their initial success, Acara Crafts has been making constant improvements to their art of creating Aranara Carvings, experimenting with various colors and design combinations — all part of some happy coincidence, perhaps.<br>To that friend of yours who came to Port Ormos on her trip, this carving encapsulates the precious memory of your journey together, and the fun you had while traveling across Sumeru. Paimon has thought this aloud at least once after you obtained this unique carving: \"Maybe we'll really see this Aranara in our dreams if we place this carving by the bedside!\"",
+        "Name": "친절한 아란나라 목각",
+        "Desc": "「아짜라 조형소」에서 구매한 낯익은 누군가를 닮은 목각. 그녀의 친절함과 열정은 아란나라의 모습과도 잘 어울리며, 기쁨과 따스함을 선사한다.<br>첫 성공 이후 「아짜라 조형소」에서는 줄곧 「아란나라 목각」의 제작 방식을 개선하고, 다양한 색채와 형태의 조합을 시도해 왔는데 이 같은 행보가 아름다운 우연의 일치에 일조한 걸지도 모르겠다.<br>오르모스 항구에 놀러 온 낯익은 누군가에게 이 목각은 일행과 함께 수메르에서 보낸 소중한 추억을 상징한다. 이 독특한 목각을 갖게 된 후 페이몬은 「아란나라 목각을 침대 머리맡에 두면 꿈속에 똑같이 생긴 아란나라가 나올지도 몰라!」라는 행복한 생각에 잠겼다",
         "Icon": "UI_Homeworld_Interior_Xm_Decoration_Prop_SmLnlBaijian_01_Vo",
         "Type": 3
     },
     "364506": {
-        "Name": "Mamere's Painting",
-        "Desc": "A portrait Mamere painted for Paimon and you. At first glance, it doesn't look much like you and Paimon, or anything with a tangible form for that matter. Instead, it looks like waves of beautiful overlapping colors. But when calmly appreciating the portrait, you find that Mamere is conveying everything she wishes to express to you, layer by layer.<br>According to Seymour's evaluation, Mamere can create unique paintings that differ from the \"103,900 different styles of art.\" This makes her paintings priceless treasures, and those who gaze upon her paintings are always able to feel something different from Mamere's art each time they look at it.",
+        "Name": "마메흐의 작품",
+        "Desc": "마메흐가 여행자와 페이몬을 위해 그린 초상화. 처음 볼 땐 여행자나 페이몬, 특정한 형상이 아니라 아름다운 색채들이 만들어낸 파도처럼 보이지만 마음을 가라앉히고 자세히 들여다보면 마메흐가 전달하고자 하는 메시지를 발견할 수 있다.<br>시모어는 마메흐가 「103,900개의 다양한 스타일」을 그려낼 수 있으며 세상에 하나뿐인 작품은 돈으로 환산할 수 없을 만큼 가치가 있다고 평가했다. 그림을 감상하는 이들은 매번 마메흐의 그림에서 새로운 느낌을 받는다고 한다",
         "Icon": "UI_Homeworld_Interior_Fd_Walldecoration_Prop_TwistPic_01_Vo",
         "Type": 3
     },
     "363354": {
-        "Name": "Honorary Senior Researcher Award",
-        "Desc": "A medal and trophy awarded to the Honorary Senior Researcher of the Fontaine Research Institute of Kinetic Energy Engineering, these represent the Fontaine Research Institute's high degree of recognition of the Traveler's contributions. The commendation's writing style is rather distinct, and has the characteristic rigor of the Fontaine Research Institute. It is clear that as time passes, the New Fontaine Research Institute, which upholds the same strict standards for procedures and documentation, will be back on the \"right track,\" just like the previous Fontaine Research Institute.",
+        "Name": "「명예 선임 연구원상」",
+        "Desc": "「폰타인 운동 에너지 공학 연구원의 명예 선임 연구원」 신분을 표창하기 위한 상패와 트로피. 폰타인 과학원이 여행자의 헌신을 인정한다는 증거다. 표창장의 문체에서 폰타인 과학원의 독특한 「엄밀함」이 느껴진다. 시간만 주어지면 이렇게 엄밀한 절차와 문서를 유지하는 신 폰타인 과학원은 곧 과거 폰타인 과학원과 같은 「정상적인 모습」으로 돌아갈 수 있을 것이다",
         "Icon": "UI_Homeworld_Interior_Fd_Decoration_Prop_Trophy_01_Lod0",
         "Type": 3
     },
     "364507": {
-        "Name": "Heart of Clear Springs",
-        "Desc": "This exquisite and beautiful framed picture records the moment when Finch and Callirhoe were finally reunited. After endless waiting and longing, the Neighboring Nations Congenial Poetry Gala offered the opportunity for a perfect ending to their long-anticipated reunion. It's a moment of heartfelt joy that is worthy of being preserved for eternity.<br>Time may go by, and all things may change, but promises and love are always awaiting in dreams...",
+        "Name": "「샘물의 마음」",
+        "Desc": "핀치와 칼리로에가 재회하는 순간이 담겨있는 정교하고 아름다운 액자. 오랜 기다림과 끝없는 그리움 끝에 「양국 시가 우호 교류회」를 계기로 오랫동안 기다렸던 재회가 드디어 막을 내렸다. 아름다운 마음을 간직하기 위해 이 순간은 영원히 이어지는 빛과 그림자 속에 남길 만한 가치가 있다. <br>시간이 흐르고 세상이 변해도 맹세와 사랑은 늘 꿈속에서 기다리고 있을 것이다…",
         "Icon": "UI_Homeworld_Interior_Common_Walldecoration_Prop_SgDahui_01_Vo",
         "Type": 3
     },
     "373437": {
-        "Name": "\"Poisson Trigger-Transmission Fishing Rod\"",
-        "Desc": "A fully automatic fishing rod designed by combining the rich fishing experience available in Poisson and complex clockwork technology. Despite its enormous size, once properly assembled, even complete beginners can easily catch large fish using it. Of course, this doesn't mean that this tool is suitable for everyone, as this fishing rod has a complex clockwork mechanism that requires meticulous and thorough maintenance. Otherwise, malfunctions such as reel failure or hook detachment may occur frequently.<br>Considering the high costs and difficulty of learning the necessary maintenance skills, learning traditional fishing techniques with a relaxed mindset might be a viable alternative to using this device.",
+        "Name": "「푸아송 마을 자동 낚싯대」",
+        "Desc": "푸아송 마을의 풍부한 낚시 경험과 복잡한 태엽 기술로 설계된 전자동 낚싯대. 매우 크지만, 적절하게 조립하면 낚시를 모르는 초심자도 쉽게 대형 어류를 낚을 수 있다. 물론 이 도구가 모든 사람에게 잘 맞는다는 뜻은 아니다. 이 낚싯대는 복잡한 태엽 구조를 가지고 있어서 정밀하고 섬세한 유지 보수가 필요하다. 보수를 하지 못한다면 줄 회수기가 고장 나거나 낚싯바늘이 떨어지는 등의 고장이 높은 빈도로 발생한다.<br>…장치 유지 보수 기술의 높은 학습 비용과 난이도를 고려했을 때, 가벼운 마음으로 전통 낚시 기술을 배우는 것도 나쁘지 않은 선택이다",
         "Icon": "UI_Homeworld_Exterior_Fd_Decoration_Prop_Fishingrod_01_Vo",
         "Type": 3
     },
     "373438": {
-        "Name": "Suspensus Somnium Mechanism",
-        "Desc": "A complex and intricate adeptal mechanism created by the hand of Cloud Retainer that can miraculously soothe the mind, aid with sleep, and help those afflicted with amnesia find themselves.<br>However, as its creator said: \"We adepti can only help those who first resolve to help themselves.\" Although adeptal mechanisms are truly wondrous, they are not omnipotent. If you wish to realize your dream, you must ultimately rely upon your indefatigable efforts...",
+        "Name": "호몽유영 신기",
+        "Desc": "정교하고 복잡한 선가 기관. 류운차풍진군의 작품으로 정신을 안정시키고 수면을 도우며, 기억을 잃은 사람에게는 자아를 찾아주는 묘한 기능이 있다.<br>하지만 「선인은 스스로 돕는 자를 돕는다」라는 발명가의 말대로 아무리 묘한 기능이 있다 한들 만능은 아니니 아름다운 꿈을 이루려면 스스로 끊임없이 노력해야 한다…",
         "Icon": "UI_Homeworld_Ani_Exterior_Ly_Thing_Prop_LyJiguan_01",
         "Type": 3
     },
     "363364": {
-        "Name": "Handmade Brooch: \"Woven Dreams\"",
-        "Desc": "A gift from Chiori.<br>A brooch in the style of Chioriya Boutique's current logo, of which only two exist in the entire world, both designed and made by the renowned designer Chiori herself.<br>\"Create something beautiful, and there will always be people who appreciate it.\"<br>The brooch's metal cannot hold the warmth once imparted by her hand, but her words and voice are nonetheless ingrained in your mind.",
+        "Name": "수제 브로치-「꿈을 엮다」",
+        "Desc": "치오리에게 받은 선물.<br>유명 디자이너 치오리가 현재 「치오리 부티크」의 로고를 모티브로 손수 디자인하고 제작한 이 브로치는 세상에 딱 두 개뿐이다.<br>「좋은 건 사람들이 알아서 찾기 마련이야」<br>브로치의 금속 무늬는 당시 손의 온기를 잃었지만, 그녀가 남긴 말과 목소리는 여전히 기억 속에 새겨져 있다",
         "Icon": "UI_Homeworld_Interior_Fd_Decoration_Prop_Qzxiongzhen_01_Vo",
         "Type": 3
     },
     "373184": {
-        "Name": "Cleverly Crafted Cauldron: Potion Plans Aplenty",
-        "Desc": "A key device in the alchemy store that, with the expertise lent by Albedo and Sucrose, maintains a magnificent appearance and all the functionality of an alchemy cauldron while being more user-friendly (especially to less experienced alchemists) and more internally spacious, allowing for mass production to take place. This is the gift the Honorary Knight received in thanks for their aid in managing the alchemy store.<br>It is said that this cauldron's greatest advantage is the rate at which it can accelerate the fusion and transmutation of ingredients, thus shortening the potion manufacturing cycle. However, this also makes it unsuited as a tea-making or cooking implement. After all, you wouldn't call a bottle of highly concentrated ingredients a gourmet meal... would you?",
+        "Name": "연금용 솥-「무수한 포션」",
+        "Desc": "연금술 가게에서 사용한 핵심 도구. 알베도와 설탕의 기술 지원을 받았다. 외관은 화려하고 성능은 일반 연금솥과 비슷하지만, 아직 미숙한 연금술사도 사용할 수 있을 만큼 기본적인 조작이 쉽고 내부 공간도 충분해 대량 생산에 용이하다. 명예 기사로서 연금술 가게의 경영을 도운 후 선물로 받았다.<br>이런 연금솥의 가장 큰 강점은 약재를 빠르게 혼합하고 변천시켜 약재의 생산 주기를 대폭 줄여준다는 것이다. 다만 이런 특징 때문에 차를 끓이거나 요리할 때는 사용하기에 부적절하다. 농축된 식재료 포션을 미식으로 볼 순 없으니 말이다…",
         "Icon": "UI_Homeworld_Ani_Exterior_Md_Decoration_Prop_Ljtai_01",
         "Type": 3
     }

@@ -4744,11 +4744,7 @@ var _AvatarPromoteConfig = {
             "EN": "陈阳",
             "RU": "陈阳",
             "JP": "陈阳",
-            "KR": "陈阳",
-            "DE": "陈阳",
-            "FR": "陈阳",
-            "SP": "陈阳",
-            "PT": "陈阳"
+            "KR": "陈阳"
         }
     },
     "Liuyun": {
@@ -4801,11 +4797,7 @@ var _AvatarPromoteConfig = {
             "EN": "秦紫翼",
             "RU": "秦紫翼",
             "JP": "秦紫翼",
-            "KR": "秦紫翼",
-            "DE": "秦紫翼",
-            "FR": "秦紫翼",
-            "SP": "秦紫翼",
-            "PT": "秦紫翼"
+            "KR": "秦紫翼"
         }
     },
     "Gaming": {
@@ -4858,11 +4850,7 @@ var _AvatarPromoteConfig = {
             "EN": "谢莹",
             "RU": "谢莹",
             "JP": "谢莹",
-            "KR": "谢莹",
-            "DE": "谢莹",
-            "FR": "谢莹",
-            "SP": "谢莹",
-            "PT": "谢莹"
+            "KR": "谢莹"
         }
     },
     "Navia": {
@@ -4915,11 +4903,7 @@ var _AvatarPromoteConfig = {
             "EN": "小敢",
             "RU": "小敢",
             "JP": "小敢",
-            "KR": "小敢",
-            "DE": "小敢",
-            "FR": "小敢",
-            "SP": "小敢",
-            "PT": "小敢"
+            "KR": "小敢"
         }
     },
     "Chevreuse": {
@@ -4972,11 +4956,7 @@ var _AvatarPromoteConfig = {
             "EN": "潘丹妮",
             "RU": "潘丹妮",
             "JP": "潘丹妮",
-            "KR": "潘丹妮",
-            "DE": "潘丹妮",
-            "FR": "潘丹妮",
-            "SP": "潘丹妮",
-            "PT": "潘丹妮"
+            "KR": "潘丹妮"
         }
     },
     "Furina": {
@@ -5029,11 +5009,7 @@ var _AvatarPromoteConfig = {
             "EN": "钱琛",
             "RU": "钱琛",
             "JP": "钱琛",
-            "KR": "钱琛",
-            "DE": "钱琛",
-            "FR": "钱琛",
-            "SP": "钱琛",
-            "PT": "钱琛"
+            "KR": "钱琛"
         }
     },
     "Charlotte": {
@@ -5086,11 +5062,7 @@ var _AvatarPromoteConfig = {
             "EN": "阮从青",
             "RU": "阮从青",
             "JP": "阮从青",
-            "KR": "阮从青",
-            "DE": "阮从青",
-            "FR": "阮从青",
-            "SP": "阮从青",
-            "PT": "阮从青"
+            "KR": "阮从青"
         }
     },
     "Neuvillette": {
@@ -5143,11 +5115,7 @@ var _AvatarPromoteConfig = {
             "EN": "桑毓泽",
             "RU": "桑毓泽",
             "JP": "桑毓泽",
-            "KR": "桑毓泽",
-            "DE": "桑毓泽",
-            "FR": "桑毓泽",
-            "SP": "桑毓泽",
-            "PT": "桑毓泽"
+            "KR": "桑毓泽"
         }
     },
     "Wriothesley": {
@@ -5200,11 +5168,7 @@ var _AvatarPromoteConfig = {
             "EN": "刘北辰",
             "RU": "刘北辰",
             "JP": "刘北辰",
-            "KR": "刘北辰",
-            "DE": "刘北辰",
-            "FR": "刘北辰",
-            "SP": "刘北辰",
-            "PT": "刘北辰"
+            "KR": "刘北辰"
         }
     },
     "Freminet": {
@@ -5257,11 +5221,7 @@ var _AvatarPromoteConfig = {
             "EN": "锦鲤",
             "RU": "锦鲤",
             "JP": "锦鲤",
-            "KR": "锦鲤",
-            "DE": "锦鲤",
-            "FR": "锦鲤",
-            "SP": "锦鲤",
-            "PT": "锦鲤"
+            "KR": "锦鲤"
         }
     },
     "Liney": {
@@ -5314,11 +5274,7 @@ var _AvatarPromoteConfig = {
             "EN": "锦鲤",
             "RU": "锦鲤",
             "JP": "锦鲤",
-            "KR": "锦鲤",
-            "DE": "锦鲤",
-            "FR": "锦鲤",
-            "SP": "锦鲤",
-            "PT": "锦鲤"
+            "KR": "锦鲤"
         }
     },
     "Linette": {
@@ -5371,11 +5327,7 @@ var _AvatarPromoteConfig = {
             "EN": "可可味",
             "RU": "可可味",
             "JP": "可可味",
-            "KR": "可可味",
-            "DE": "可可味",
-            "FR": "可可味",
-            "SP": "可可味",
-            "PT": "可可味"
+            "KR": "可可味"
         }
     },
     "Baizhuer": {
@@ -5428,11 +5380,7 @@ var _AvatarPromoteConfig = {
             "EN": "秦且歌 & 王晓彤",
             "RU": "秦且歌&王晓彤",
             "JP": "秦且歌&王晓彤",
-            "KR": "秦且歌 & 王晓彤",
-            "DE": "秦且歌 & 王晓彤",
-            "FR": "秦且歌 & 王晓彤",
-            "SP": "秦且歌&王晓彤",
-            "PT": "秦且歌&王晓彤"
+            "KR": "秦且歌 & 王晓彤"
         }
     },
     "Kaveh": {
@@ -5485,11 +5433,7 @@ var _AvatarPromoteConfig = {
             "EN": "刘三木",
             "RU": "刘三木",
             "JP": "刘三木",
-            "KR": "刘三木",
-            "DE": "刘三木",
-            "FR": "刘三木",
-            "SP": "刘三木",
-            "PT": "刘三木"
+            "KR": "刘三木"
         }
     },
     "Mika": {
@@ -5542,11 +5486,7 @@ var _AvatarPromoteConfig = {
             "EN": "邓宥希",
             "RU": "邓宥希",
             "JP": "邓宥希",
-            "KR": "邓宥希",
-            "DE": "邓宥希",
-            "FR": "邓宥希",
-            "SP": "邓宥希",
-            "PT": "邓宥希"
+            "KR": "邓宥希"
         }
     },
     "Dehya": {
@@ -5599,11 +5539,7 @@ var _AvatarPromoteConfig = {
             "EN": "陈雨",
             "RU": "陈雨",
             "JP": "陈雨",
-            "KR": "陈雨",
-            "DE": "陈雨",
-            "FR": "陈雨",
-            "SP": "陈雨",
-            "PT": "陈雨"
+            "KR": "陈雨"
         }
     },
     "Alhatham": {
@@ -5656,11 +5592,7 @@ var _AvatarPromoteConfig = {
             "EN": "杨超然",
             "RU": "杨超然",
             "JP": "杨超然",
-            "KR": "杨超然",
-            "DE": "杨超然",
-            "FR": "杨超然",
-            "SP": "杨超然",
-            "PT": "杨超然"
+            "KR": "杨超然"
         }
     },
     "Yaoyao": {
@@ -5713,11 +5645,7 @@ var _AvatarPromoteConfig = {
             "EN": "刘颐诺",
             "RU": "刘颐诺",
             "JP": "刘颐诺",
-            "KR": "刘颐诺",
-            "DE": "刘颐诺",
-            "FR": "刘颐诺",
-            "SP": "刘颐诺",
-            "PT": "刘颐诺"
+            "KR": "刘颐诺"
         }
     },
     "Faruzan": {
@@ -5770,11 +5698,7 @@ var _AvatarPromoteConfig = {
             "EN": "阎萌萌",
             "RU": "阎萌萌",
             "JP": "阎萌萌",
-            "KR": "阎萌萌",
-            "DE": "阎萌萌",
-            "FR": "阎萌萌",
-            "SP": "阎萌萌",
-            "PT": "阎萌萌"
+            "KR": "阎萌萌"
         }
     },
     "Wanderer": {
@@ -5827,11 +5751,7 @@ var _AvatarPromoteConfig = {
             "EN": "鹿喑",
             "RU": "鹿喑",
             "JP": "鹿喑",
-            "KR": "鹿喑",
-            "DE": "鹿喑",
-            "FR": "鹿喑",
-            "SP": "鹿喑",
-            "PT": "鹿喑"
+            "KR": "鹿喑"
         }
     },
     "Layla": {
@@ -5884,11 +5804,7 @@ var _AvatarPromoteConfig = {
             "EN": "侯小菲",
             "RU": "侯小菲",
             "JP": "侯小菲",
-            "KR": "侯小菲",
-            "DE": "侯小菲",
-            "FR": "侯小菲",
-            "SP": "侯小菲",
-            "PT": "侯小菲"
+            "KR": "侯小菲"
         }
     },
     "Nahida": {
@@ -5941,11 +5857,7 @@ var _AvatarPromoteConfig = {
             "EN": "花玲",
             "RU": "花玲",
             "JP": "花玲",
-            "KR": "花玲",
-            "DE": "花玲",
-            "FR": "花玲",
-            "SP": "花玲",
-            "PT": "花玲"
+            "KR": "花玲"
         }
     },
     "Candace": {
@@ -5998,11 +5910,7 @@ var _AvatarPromoteConfig = {
             "EN": "张琦",
             "RU": "张琦",
             "JP": "张琦",
-            "KR": "张琦",
-            "DE": "张琦",
-            "FR": "张琦",
-            "SP": "张琦",
-            "PT": "张琦"
+            "KR": "张琦"
         }
     },
     "Cyno": {
@@ -6055,11 +5963,7 @@ var _AvatarPromoteConfig = {
             "EN": "李轻扬",
             "RU": "李轻扬",
             "JP": "李轻扬",
-            "KR": "李轻扬",
-            "DE": "李轻扬",
-            "FR": "李轻扬",
-            "SP": "李轻扬",
-            "PT": "李轻扬"
+            "KR": "李轻扬"
         }
     },
     "Nilou": {
@@ -6112,11 +6016,7 @@ var _AvatarPromoteConfig = {
             "EN": "紫苏九月",
             "RU": "紫苏九月",
             "JP": "紫苏九月",
-            "KR": "紫苏九月",
-            "DE": "紫苏九月",
-            "FR": "紫苏九月",
-            "SP": "紫苏九月",
-            "PT": "紫苏九月"
+            "KR": "紫苏九月"
         }
     },
     "Tighnari": {
@@ -6169,11 +6069,7 @@ var _AvatarPromoteConfig = {
             "EN": "莫然",
             "RU": "莫然",
             "JP": "莫然",
-            "KR": "莫然",
-            "DE": "莫然",
-            "FR": "莫然",
-            "SP": "莫然",
-            "PT": "莫然"
+            "KR": "莫然"
         }
     },
     "Dori": {
@@ -6226,11 +6122,7 @@ var _AvatarPromoteConfig = {
             "EN": "王晓彤",
             "RU": "王晓彤",
             "JP": "王晓彤",
-            "KR": "王晓彤",
-            "DE": "王晓彤",
-            "FR": "王晓彤",
-            "SP": "王晓彤",
-            "PT": "王晓彤"
+            "KR": "王晓彤"
         }
     },
     "Collei": {
@@ -6283,11 +6175,7 @@ var _AvatarPromoteConfig = {
             "EN": "秦文静",
             "RU": "秦文静",
             "JP": "秦文静",
-            "KR": "秦文静",
-            "DE": "秦文静",
-            "FR": "秦文静",
-            "SP": "秦文静",
-            "PT": "秦文静"
+            "KR": "秦文静"
         }
     },
     "Ayato": {
@@ -6340,11 +6228,7 @@ var _AvatarPromoteConfig = {
             "EN": "赵路",
             "RU": "赵路",
             "JP": "赵路",
-            "KR": "赵路",
-            "DE": "赵路",
-            "FR": "赵路",
-            "SP": "赵路",
-            "PT": "赵路"
+            "KR": "赵路"
         }
     },
     "Shinobu": {
@@ -6397,11 +6281,7 @@ var _AvatarPromoteConfig = {
             "EN": "杨凝",
             "RU": "杨凝",
             "JP": "杨凝",
-            "KR": "杨凝",
-            "DE": "杨凝",
-            "FR": "杨凝",
-            "SP": "杨凝",
-            "PT": "杨凝"
+            "KR": "杨凝"
         }
     },
     "Yunjin": {
@@ -6454,11 +6334,7 @@ var _AvatarPromoteConfig = {
             "EN": "贺文潇&杨扬",
             "RU": "贺文潇 & 杨扬",
             "JP": "贺文潇&杨扬",
-            "KR": "贺文潇 & 杨扬",
-            "DE": "贺文潇&杨扬",
-            "FR": "贺文潇 & 杨扬",
-            "SP": "贺文潇&杨扬",
-            "PT": "贺文潇&杨扬"
+            "KR": "贺文潇 & 杨扬"
         }
     },
     "Shenhe": {
@@ -6511,11 +6387,7 @@ var _AvatarPromoteConfig = {
             "EN": "秦紫翼",
             "RU": "秦紫翼",
             "JP": "秦紫翼",
-            "KR": "秦紫翼",
-            "DE": "秦紫翼",
-            "FR": "秦紫翼",
-            "SP": "秦紫翼",
-            "PT": "秦紫翼"
+            "KR": "秦紫翼"
         }
     },
     "Aloy": {
@@ -6568,11 +6440,7 @@ var _AvatarPromoteConfig = {
             "EN": "沐霏",
             "RU": "沐霏",
             "JP": "沐霏",
-            "KR": "沐霏",
-            "DE": "沐霏",
-            "FR": "沐霏",
-            "SP": "沐霏",
-            "PT": "沐霏"
+            "KR": "沐霏"
         }
     },
     "Momoka": {
@@ -6625,11 +6493,7 @@ var _AvatarPromoteConfig = {
             "EN": "孙艳琦",
             "RU": "孙艳琦",
             "JP": "孙艳琦",
-            "KR": "孙艳琦",
-            "DE": "孙艳琦",
-            "FR": "孙艳琦",
-            "SP": "孙艳琦",
-            "PT": "孙艳琦"
+            "KR": "孙艳琦"
         }
     },
     "Yelan": {
@@ -6682,11 +6546,7 @@ var _AvatarPromoteConfig = {
             "EN": "徐慧",
             "RU": "徐慧",
             "JP": "徐慧",
-            "KR": "徐慧",
-            "DE": "徐慧",
-            "FR": "徐慧",
-            "SP": "徐慧",
-            "PT": "徐慧"
+            "KR": "徐慧"
         }
     },
     "Heizo": {
@@ -6739,11 +6599,7 @@ var _AvatarPromoteConfig = {
             "EN": "林景",
             "RU": "林景",
             "JP": "林景",
-            "KR": "林景",
-            "DE": "林景",
-            "FR": "林景",
-            "SP": "林景",
-            "PT": "林景"
+            "KR": "林景"
         }
     },
     "Yae": {
@@ -6796,11 +6652,7 @@ var _AvatarPromoteConfig = {
             "EN": "杜冥鸦",
             "RU": "杜冥鸦",
             "JP": "杜冥鸦",
-            "KR": "杜冥鸦",
-            "DE": "杜冥鸦",
-            "FR": "杜冥鸦",
-            "SP": "杜冥鸦",
-            "PT": "杜冥鸦"
+            "KR": "杜冥鸦"
         }
     },
     "Itto": {
@@ -6853,11 +6705,7 @@ var _AvatarPromoteConfig = {
             "EN": "刘照坤",
             "RU": "刘照坤",
             "JP": "刘照坤",
-            "KR": "刘照坤",
-            "DE": "刘照坤",
-            "FR": "刘照坤",
-            "SP": "刘照坤",
-            "PT": "刘照坤"
+            "KR": "刘照坤"
         }
     },
     "Sara": {
@@ -6910,11 +6758,7 @@ var _AvatarPromoteConfig = {
             "EN": "杨梦露",
             "RU": "杨梦露",
             "JP": "杨梦露",
-            "KR": "杨梦露",
-            "DE": "杨梦露",
-            "FR": "杨梦露",
-            "SP": "杨梦露",
-            "PT": "杨梦露"
+            "KR": "杨梦露"
         }
     },
     "Gorou": {
@@ -6967,11 +6811,7 @@ var _AvatarPromoteConfig = {
             "EN": "杨昕燃",
             "RU": "杨昕燃",
             "JP": "杨昕燃",
-            "KR": "杨昕燃",
-            "DE": "杨昕燃",
-            "FR": "杨昕燃",
-            "SP": "杨昕燃",
-            "PT": "杨昕燃"
+            "KR": "杨昕燃"
         }
     },
     "Kokomi": {
@@ -7024,11 +6864,7 @@ var _AvatarPromoteConfig = {
             "EN": "龟娘",
             "RU": "龟娘",
             "JP": "龟娘",
-            "KR": "龟娘",
-            "DE": "龟娘",
-            "FR": "龟娘",
-            "SP": "龟娘",
-            "PT": "龟娘"
+            "KR": "龟娘"
         }
     },
     "Sayu": {
@@ -7081,11 +6917,7 @@ var _AvatarPromoteConfig = {
             "EN": "Sakula小舞",
             "RU": "Sakula小舞",
             "JP": "Sakula小舞",
-            "KR": "Sakula小舞",
-            "DE": "Sakula小舞",
-            "FR": "Sakula小舞",
-            "SP": "Sakula小舞",
-            "PT": "Sakula小舞"
+            "KR": "Sakula小舞"
         }
     },
     "Shougun": {
@@ -7138,11 +6970,7 @@ var _AvatarPromoteConfig = {
             "EN": "菊花花",
             "RU": "菊花花",
             "JP": "菊花花",
-            "KR": "菊花花",
-            "DE": "菊花花",
-            "FR": "菊花花",
-            "SP": "菊花花",
-            "PT": "菊花花"
+            "KR": "菊花花"
         }
     },
     "Eula": {
@@ -7195,11 +7023,7 @@ var _AvatarPromoteConfig = {
             "EN": "子音",
             "RU": "子音",
             "JP": "子音",
-            "KR": "子音",
-            "DE": "子音",
-            "FR": "子音",
-            "SP": "子音",
-            "PT": "子音"
+            "KR": "子音"
         }
     },
     "Tohma": {
@@ -7252,11 +7076,7 @@ var _AvatarPromoteConfig = {
             "EN": "张沛",
             "RU": "张沛",
             "JP": "张沛",
-            "KR": "张沛",
-            "DE": "张沛",
-            "FR": "张沛",
-            "SP": "张沛",
-            "PT": "张沛"
+            "KR": "张沛"
         }
     },
     "Yoimiya": {
@@ -7309,11 +7129,7 @@ var _AvatarPromoteConfig = {
             "EN": "金娜",
             "RU": "金娜",
             "JP": "金娜",
-            "KR": "金娜",
-            "DE": "金娜",
-            "FR": "金娜",
-            "SP": "金娜",
-            "PT": "金娜"
+            "KR": "金娜"
         }
     },
     "Feiyan": {
@@ -7366,11 +7182,7 @@ var _AvatarPromoteConfig = {
             "EN": "苏子芜",
             "RU": "苏子芜",
             "JP": "苏子芜",
-            "KR": "苏子芜",
-            "DE": "苏子芜",
-            "FR": "苏子芜",
-            "SP": "苏子芜",
-            "PT": "苏子芜"
+            "KR": "苏子芜"
         }
     },
     "Kazuha": {
@@ -7423,11 +7235,7 @@ var _AvatarPromoteConfig = {
             "EN": "斑马",
             "RU": "斑马",
             "JP": "斑马",
-            "KR": "斑马",
-            "DE": "斑马",
-            "FR": "斑马",
-            "SP": "斑马",
-            "PT": "斑马"
+            "KR": "斑马"
         }
     },
     "Hutao": {
@@ -7480,11 +7288,7 @@ var _AvatarPromoteConfig = {
             "EN": "陶典",
             "RU": "陶典",
             "JP": "陶典",
-            "KR": "陶典",
-            "DE": "陶典",
-            "FR": "陶典",
-            "SP": "陶典",
-            "PT": "陶典"
+            "KR": "陶典"
         }
     },
     "Rosaria": {
@@ -7537,11 +7341,7 @@ var _AvatarPromoteConfig = {
             "EN": "张安琪",
             "RU": "张安琪",
             "JP": "张安琪",
-            "KR": "张安琪",
-            "DE": "张安琪",
-            "FR": "张安琪",
-            "SP": "张安琪",
-            "PT": "张安琪"
+            "KR": "张安琪"
         }
     },
     "Xinyan": {
@@ -7594,11 +7394,7 @@ var _AvatarPromoteConfig = {
             "EN": "王雅欣",
             "RU": "王雅欣",
             "JP": "王雅欣",
-            "KR": "王雅欣",
-            "DE": "王雅欣",
-            "FR": "王雅欣",
-            "SP": "王雅欣",
-            "PT": "王雅欣"
+            "KR": "王雅欣"
         }
     },
     "Sucrose": {
@@ -7651,11 +7447,7 @@ var _AvatarPromoteConfig = {
             "EN": "小敢",
             "RU": "小敢",
             "JP": "小敢",
-            "KR": "小敢",
-            "DE": "小敢",
-            "FR": "小敢",
-            "SP": "小敢",
-            "PT": "小敢"
+            "KR": "小敢"
         }
     },
     "Keqing": {
@@ -7708,11 +7500,7 @@ var _AvatarPromoteConfig = {
             "EN": "谢莹",
             "RU": "谢莹",
             "JP": "谢莹",
-            "KR": "谢莹",
-            "DE": "谢莹",
-            "FR": "谢莹",
-            "SP": "谢莹",
-            "PT": "谢莹"
+            "KR": "谢莹"
         }
     },
     "Mona": {
@@ -7765,11 +7553,7 @@ var _AvatarPromoteConfig = {
             "EN": "陈婷婷",
             "RU": "陈婷婷",
             "JP": "陈婷婷",
-            "KR": "陈婷婷",
-            "DE": "陈婷婷",
-            "FR": "陈婷婷",
-            "SP": "陈婷婷",
-            "PT": "陈婷婷"
+            "KR": "陈婷婷"
         }
     },
     "Diona": {
@@ -7822,11 +7606,7 @@ var _AvatarPromoteConfig = {
             "EN": "诺亚",
             "RU": "诺亚",
             "JP": "诺亚",
-            "KR": "诺亚",
-            "DE": "诺亚",
-            "FR": "诺亚",
-            "SP": "诺亚",
-            "PT": "诺亚"
+            "KR": "诺亚"
         }
     },
     "Albedo": {
@@ -7879,11 +7659,7 @@ var _AvatarPromoteConfig = {
             "EN": "Mace",
             "RU": "Mace",
             "JP": "Mace",
-            "KR": "Mace",
-            "DE": "Mace",
-            "FR": "Mace",
-            "SP": "Mace",
-            "PT": "Mace"
+            "KR": "Mace"
         }
     },
     "Ganyu": {
@@ -7936,11 +7712,7 @@ var _AvatarPromoteConfig = {
             "EN": "林簌",
             "RU": "林簌",
             "JP": "林簌",
-            "KR": "林簌",
-            "DE": "林簌",
-            "FR": "林簌",
-            "SP": "林簌",
-            "PT": "林簌"
+            "KR": "林簌"
         }
     },
     "Chongyun": {
@@ -7993,11 +7765,7 @@ var _AvatarPromoteConfig = {
             "EN": "kinsen",
             "RU": "kinsen",
             "JP": "kinsen",
-            "KR": "kinsen",
-            "DE": "kinsen",
-            "FR": "kinsen",
-            "SP": "kinsen",
-            "PT": "kinsen"
+            "KR": "kinsen"
         }
     },
     "Qiqi": {
@@ -8050,11 +7818,7 @@ var _AvatarPromoteConfig = {
             "EN": "宴宁",
             "RU": "宴宁",
             "JP": "宴宁",
-            "KR": "宴宁",
-            "DE": "宴宁",
-            "FR": "宴宁",
-            "SP": "宴宁",
-            "PT": "宴宁"
+            "KR": "宴宁"
         }
     },
     "Noel": {
@@ -8107,11 +7871,7 @@ var _AvatarPromoteConfig = {
             "EN": "宴宁",
             "RU": "宴宁",
             "JP": "宴宁",
-            "KR": "宴宁",
-            "DE": "宴宁",
-            "FR": "宴宁",
-            "SP": "宴宁",
-            "PT": "宴宁"
+            "KR": "宴宁"
         }
     },
     "Tartaglia": {
@@ -8164,11 +7924,7 @@ var _AvatarPromoteConfig = {
             "EN": "鱼冻",
             "RU": "鱼冻",
             "JP": "鱼冻",
-            "KR": "鱼冻",
-            "DE": "鱼冻",
-            "FR": "鱼冻",
-            "SP": "鱼冻",
-            "PT": "鱼冻"
+            "KR": "鱼冻"
         }
     },
     "Bennett": {
@@ -8221,11 +7977,7 @@ var _AvatarPromoteConfig = {
             "EN": "穆雪婷",
             "RU": "穆雪婷",
             "JP": "穆雪婷",
-            "KR": "穆雪婷",
-            "DE": "穆雪婷",
-            "FR": "穆雪婷",
-            "SP": "穆雪婷",
-            "PT": "穆雪婷"
+            "KR": "穆雪婷"
         }
     },
     "Fischl": {
@@ -8278,11 +8030,7 @@ var _AvatarPromoteConfig = {
             "EN": "Mace & 赵悦程",
             "RU": "Mace&赵悦程",
             "JP": "Mace&赵悦程",
-            "KR": "Mace & 赵悦程",
-            "DE": "Mace & 赵悦程",
-            "FR": "Mace & 赵悦程",
-            "SP": "Mace&赵悦程",
-            "PT": "Mace & 赵悦程"
+            "KR": "Mace & 赵悦程"
         }
     },
     "Zhongli": {
@@ -8335,11 +8083,7 @@ var _AvatarPromoteConfig = {
             "EN": "彭博",
             "RU": "彭博",
             "JP": "彭博",
-            "KR": "彭博",
-            "DE": "彭博",
-            "FR": "彭博",
-            "SP": "彭博",
-            "PT": "彭博"
+            "KR": "彭博"
         }
     },
     "Klee": {
@@ -8392,11 +8136,7 @@ var _AvatarPromoteConfig = {
             "EN": "花玲",
             "RU": "花玲",
             "JP": "花玲",
-            "KR": "花玲",
-            "DE": "花玲",
-            "FR": "花玲",
-            "SP": "花玲",
-            "PT": "花玲"
+            "KR": "花玲"
         }
     },
     "Ningguang": {
@@ -8449,11 +8189,7 @@ var _AvatarPromoteConfig = {
             "EN": "杜冥鸦",
             "RU": "杜冥鸦",
             "JP": "杜冥鸦",
-            "KR": "杜冥鸦",
-            "DE": "杜冥鸦",
-            "FR": "杜冥鸦",
-            "SP": "杜冥鸦",
-            "PT": "杜冥鸦"
+            "KR": "杜冥鸦"
         }
     },
     "Xiao": {
@@ -8506,11 +8242,7 @@ var _AvatarPromoteConfig = {
             "EN": "kinsen",
             "RU": "kinsen",
             "JP": "kinsen",
-            "KR": "kinsen",
-            "DE": "kinsen",
-            "FR": "kinsen",
-            "SP": "kinsen",
-            "PT": "kinsen"
+            "KR": "kinsen"
         }
     },
     "Xingqiu": {
@@ -8563,11 +8295,7 @@ var _AvatarPromoteConfig = {
             "EN": "唐雅菁",
             "RU": "唐雅菁",
             "JP": "唐雅菁",
-            "KR": "唐雅菁",
-            "DE": "唐雅菁",
-            "FR": "唐雅菁",
-            "SP": "唐雅菁",
-            "PT": "唐雅菁"
+            "KR": "唐雅菁"
         }
     },
     "Beidou": {
@@ -8620,11 +8348,7 @@ var _AvatarPromoteConfig = {
             "EN": "唐雅菁",
             "RU": "唐雅菁",
             "JP": "唐雅菁",
-            "KR": "唐雅菁",
-            "DE": "唐雅菁",
-            "FR": "唐雅菁",
-            "SP": "唐雅菁",
-            "PT": "唐雅菁"
+            "KR": "唐雅菁"
         }
     },
     "Xiangling": {
@@ -8677,11 +8401,7 @@ var _AvatarPromoteConfig = {
             "EN": "小N",
             "RU": "小N",
             "JP": "小N",
-            "KR": "小N",
-            "DE": "小N",
-            "FR": "小N",
-            "SP": "小N",
-            "PT": "小N"
+            "KR": "小N"
         }
     },
     "Venti": {
@@ -8734,11 +8454,7 @@ var _AvatarPromoteConfig = {
             "EN": "喵酱",
             "RU": "喵酱",
             "JP": "喵酱",
-            "KR": "喵酱",
-            "DE": "喵酱",
-            "FR": "喵酱",
-            "SP": "喵酱",
-            "PT": "喵酱"
+            "KR": "喵酱"
         }
     },
     "Ambor": {
@@ -8791,11 +8507,7 @@ var _AvatarPromoteConfig = {
             "EN": "蔡书瑾",
             "RU": "蔡书瑾",
             "JP": "蔡书瑾",
-            "KR": "蔡书瑾",
-            "DE": "蔡书瑾",
-            "FR": "蔡书瑾",
-            "SP": "蔡书瑾",
-            "PT": "蔡书瑾"
+            "KR": "蔡书瑾"
         }
     },
     "Razor": {
@@ -8848,11 +8560,7 @@ var _AvatarPromoteConfig = {
             "EN": "周帅",
             "RU": "周帅",
             "JP": "周帅",
-            "KR": "周帅",
-            "DE": "周帅",
-            "FR": "周帅",
-            "SP": "周帅",
-            "PT": "周帅"
+            "KR": "周帅"
         }
     },
     "Diluc": {
@@ -8905,11 +8613,7 @@ var _AvatarPromoteConfig = {
             "EN": "马洋",
             "RU": "马洋",
             "JP": "马洋",
-            "KR": "马洋",
-            "DE": "马洋",
-            "FR": "马洋",
-            "SP": "马洋",
-            "PT": "马洋"
+            "KR": "马洋"
         }
     },
     "Kaeya": {
@@ -8962,11 +8666,7 @@ var _AvatarPromoteConfig = {
             "EN": "孙晔",
             "RU": "孙晔",
             "JP": "孙晔",
-            "KR": "孙晔",
-            "DE": "孙晔",
-            "FR": "孙晔",
-            "SP": "孙晔",
-            "PT": "孙晔"
+            "KR": "孙晔"
         }
     },
     "Barbara": {
@@ -9019,11 +8719,7 @@ var _AvatarPromoteConfig = {
             "EN": "宋媛媛",
             "RU": "宋媛媛",
             "JP": "宋媛媛",
-            "KR": "宋媛媛",
-            "DE": "宋媛媛",
-            "FR": "宋媛媛",
-            "SP": "宋媛媛",
-            "PT": "宋媛媛"
+            "KR": "宋媛媛"
         }
     },
     "Lisa": {
@@ -9076,11 +8772,7 @@ var _AvatarPromoteConfig = {
             "EN": "钟可",
             "RU": "钟可",
             "JP": "钟可",
-            "KR": "钟可",
-            "DE": "钟可",
-            "FR": "钟可",
-            "SP": "钟可",
-            "PT": "钟可"
+            "KR": "钟可"
         }
     },
     "Qin": {
@@ -9133,11 +8825,7 @@ var _AvatarPromoteConfig = {
             "EN": "林簌",
             "RU": "林簌",
             "JP": "林簌",
-            "KR": "林簌",
-            "DE": "林簌",
-            "FR": "林簌",
-            "SP": "林簌",
-            "PT": "林簌"
+            "KR": "林簌"
         }
     },
     "Ayaka": {
@@ -9190,11 +8878,7 @@ var _AvatarPromoteConfig = {
             "EN": "小N",
             "RU": "小N",
             "JP": "小N",
-            "KR": "小N",
-            "DE": "小N",
-            "FR": "小N",
-            "SP": "小N",
-            "PT": "小N"
+            "KR": "小N"
         }
     },
     "PlayerGirl_Wind": {
@@ -19522,130 +19206,382 @@ var _WeaponAffixConfig = {
 
 var _WeaponAffixPConfig = {
     "111301": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "对处于水元素或冰元素影响下的敌人，造成的伤害提高 <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>15%</color> / <color style='color:#99FFFF;'>18%</color> / <color style='color:#99FFFF;'>21%</color> / <color style='color:#99FFFF;'>24%</color> 。"
+                ]
+            }
+        }
     },
     "111302": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "生命值高于90%时，暴击率提升 <color style='color:#99FFFF;'>14%</color> / <color style='color:#99FFFF;'>17.5%</color> / <color style='color:#99FFFF;'>21%</color> / <color style='color:#99FFFF;'>24.5%</color> / <color style='color:#99FFFF;'>28%</color> 。"
+                ]
+            }
+        }
     },
     "111303": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "获得元素晶球或元素微粒时，恢复 <color style='color:#99FFFF;'>1%</color> / <color style='color:#99FFFF;'>1.25%</color> / <color style='color:#99FFFF;'>1.5%</color> / <color style='color:#99FFFF;'>1.75%</color> / <color style='color:#99FFFF;'>2%</color> 生命值。"
+                ]
+            }
+        }
     },
     "111304": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "触发超载、超导、感电、原激化、超激化、超绽放或雷元素扩散反应后的12秒内，攻击力提高 <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>25%</color> / <color style='color:#99FFFF;'>30%</color> / <color style='color:#99FFFF;'>35%</color> / <color style='color:#99FFFF;'>40%</color> 。"
+                ]
+            }
+        }
     },
     "111305": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "攻击命中时，有50%的概率对单个敌人造成 <color style='color:#99FFFF;'>240%</color> / <color style='color:#99FFFF;'>280%</color> / <color style='color:#99FFFF;'>320%</color> / <color style='color:#99FFFF;'>360%</color> / <color style='color:#99FFFF;'>400%</color> 攻击力的伤害。该效果每 <color style='color:#99FFFF;'>15</color> / <color style='color:#99FFFF;'>14</color> / <color style='color:#99FFFF;'>13</color> / <color style='color:#99FFFF;'>12</color> / <color style='color:#99FFFF;'>11</color> 秒只能触发一次。"
+                ]
+            }
+        }
     },
     "111306": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "施放元素爆发后，提高 <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>15%</color> / <color style='color:#99FFFF;'>18%</color> / <color style='color:#99FFFF;'>21%</color> / <color style='color:#99FFFF;'>24%</color> 攻击力和移动速度，持续15秒。"
+                ]
+            }
+        }
     },
     "111401": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "攻击造成暴击时，有 <color style='color:#99FFFF;'>60%</color> / <color style='color:#99FFFF;'>70%</color> / <color style='color:#99FFFF;'>80%</color> / <color style='color:#99FFFF;'>90%</color> / <color style='color:#99FFFF;'>100%</color> 的几率产生少量元素微粒，能为角色恢复6点元素能量。该效果每 <color style='color:#99FFFF;'>12</color> / <color style='color:#99FFFF;'>10.5</color> / <color style='color:#99FFFF;'>9</color> / <color style='color:#99FFFF;'>7.5</color> / <color style='color:#99FFFF;'>6</color> 秒只能触发一次。"
+                ]
+            }
+        }
     },
     "111402": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "普通攻击或重击命中时，会获得一个和音。积攒了5个和音后，释放音律的力量，对周围的敌人造成 <color style='color:#99FFFF;'>100%</color> / <color style='color:#99FFFF;'>125%</color> / <color style='color:#99FFFF;'>150%</color> / <color style='color:#99FFFF;'>175%</color> / <color style='color:#99FFFF;'>200%</color> 攻击力的伤害。和音最多存在30秒，每0.5秒至多获得1个和音。"
+                ]
+            }
+        }
     },
     "111403": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "元素战技造成伤害时，有 <color style='color:#99FFFF;'>40%</color> / <color style='color:#99FFFF;'>50%</color> / <color style='color:#99FFFF;'>60%</color> / <color style='color:#99FFFF;'>70%</color> / <color style='color:#99FFFF;'>80%</color> 的概率重置该技能的冷却时间，该效果每 <color style='color:#99FFFF;'>30</color> / <color style='color:#99FFFF;'>26</color> / <color style='color:#99FFFF;'>22</color> / <color style='color:#99FFFF;'>19</color> / <color style='color:#99FFFF;'>16</color> 秒只能触发一次。"
+                ]
+            }
+        }
     },
     "111404": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "攻击造成伤害时，暴击率提升 <color style='color:#99FFFF;'>8%</color> / <color style='color:#99FFFF;'>10%</color> / <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>14%</color> / <color style='color:#99FFFF;'>16%</color> ，最多堆叠5次。攻击造成暴击后，移除已有的专注效果。"
+                ]
+            }
+        }
     },
     "111405": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "对处于火元素或雷元素影响下的敌人，造成的伤害提高 <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>24%</color> / <color style='color:#99FFFF;'>28%</color> / <color style='color:#99FFFF;'>32%</color> / <color style='color:#99FFFF;'>36%</color> 。"
+                ]
+            }
+        }
     },
     "111406": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "普通攻击或重击命中时，攻击力和防御力提高 <color style='color:#99FFFF;'>4%</color> / <color style='color:#99FFFF;'>5%</color> / <color style='color:#99FFFF;'>6%</color> / <color style='color:#99FFFF;'>7%</color> / <color style='color:#99FFFF;'>8%</color> ，持续6秒，最多叠加4层。该效果每0.3秒只能触发一次。"
+                ]
+            }
+        }
     },
     "111407": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "造成元素伤害后的6秒内，角色造成的伤害提高 <color style='color:#99FFFF;'>6%</color> / <color style='color:#99FFFF;'>7.5%</color> / <color style='color:#99FFFF;'>9%</color> / <color style='color:#99FFFF;'>10.5%</color> / <color style='color:#99FFFF;'>12%</color> ，该效果最多叠加2层。该效果每1秒可以触发一次。"
+                ]
+            }
+        }
     },
     "111408": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "击败敌人后，攻击力提升 <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>15%</color> / <color style='color:#99FFFF;'>18%</color> / <color style='color:#99FFFF;'>21%</color> / <color style='color:#99FFFF;'>24%</color> ，持续30秒。该效果至多叠加3层，每层持续时间独立。"
+                ]
+            }
+        }
     },
     "111409": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "普通攻击与重击的造成的伤害提升 <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>25%</color> / <color style='color:#99FFFF;'>30%</color> / <color style='color:#99FFFF;'>35%</color> / <color style='color:#99FFFF;'>40%</color> ；此外，普通攻击与重击暴击时，回复等同于攻击力 <color style='color:#99FFFF;'>60%</color> / <color style='color:#99FFFF;'>70%</color> / <color style='color:#99FFFF;'>80%</color> / <color style='color:#99FFFF;'>90%</color> / <color style='color:#99FFFF;'>100%</color> 的生命值。该效果每5秒至多发动一次。"
+                ]
+            }
+        }
     },
     "111410": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "角色造成的伤害提升 <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>15%</color> / <color style='color:#99FFFF;'>18%</color> / <color style='color:#99FFFF;'>21%</color> / <color style='color:#99FFFF;'>24%</color> 。受到伤害后，该伤害提升效果会失效5秒。"
+                ]
+            }
+        }
     },
     "111412": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    " <color style='color:#99FFFF;'>仅在以下平台生效：</color> <br> <color style='color:#99FFFF;'>\"PlayStation Network\"</color> <br>普通攻击与重击命中敌人后有 <color style='color:#99FFFF;'>50%</color> 概率在小范围内造成 <color style='color:#99FFFF;'>200%</color> 攻击力的伤害。该效果每10秒只能触发一次；此外，旅行者装备降临之剑时，攻击力提升 <color style='color:#99FFFF;'>66</color> 点。"
+                ]
+            }
+        }
     },
     "111413": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "元素战技造成的伤害增加 <color style='color:#99FFFF;'>16%</color> / <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>24%</color> / <color style='color:#99FFFF;'>28%</color> / <color style='color:#99FFFF;'>32%</color> ，元素战技的暴击率提升 <color style='color:#99FFFF;'>6%</color> / <color style='color:#99FFFF;'>7.5%</color> / <color style='color:#99FFFF;'>9%</color> / <color style='color:#99FFFF;'>10.5%</color> / <color style='color:#99FFFF;'>12%</color> 。"
+                ]
+            }
+        }
     },
     "111414": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "施放元素战技后，获得1个胤种，该效果每5秒至多触发一次。胤种持续30秒，至多同时存在3个。施放元素爆发后，会清除持有的所有胤种，并在2秒之后，基于消耗的胤种数量，每个为该角色恢复 <color style='color:#99FFFF;'>6</color> / <color style='color:#99FFFF;'>7.5</color> / <color style='color:#99FFFF;'>9</color> / <color style='color:#99FFFF;'>10.5</color> / <color style='color:#99FFFF;'>12</color> 点元素能量。"
+                ]
+            }
+        }
     },
     "111415": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "元素战技造成的伤害值提高，提高数值相当于防御力的 <color style='color:#99FFFF;'>40%</color> / <color style='color:#99FFFF;'>50%</color> / <color style='color:#99FFFF;'>60%</color> / <color style='color:#99FFFF;'>70%</color> / <color style='color:#99FFFF;'>80%</color> 。该效果每1.5秒最多触发一次，并将在元素战技造成伤害后的0.1秒后清除效果。"
+                ]
+            }
+        }
     },
     "111416": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "普通攻击、重击或下落攻击命中敌人时，将卷起切落风，造成180%攻击力的范围伤害，并且使攻击力提升15%，持续8秒。该效果每8秒至多触发一次。"
+                ]
+            }
+        }
     },
     "111417": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "触发燃烧、原激化、超激化、蔓激化、绽放、超绽放或烈绽放后，将在角色周围产生至多存在10秒的「种识之叶」。拾取种识之叶的角色元素精通提升 <color style='color:#99FFFF;'>60</color> / <color style='color:#99FFFF;'>75</color> / <color style='color:#99FFFF;'>90</color> / <color style='color:#99FFFF;'>105</color> / <color style='color:#99FFFF;'>120</color> 点，持续12秒。每20秒至多通过这种方式产生一枚种识之叶。角色处于队伍后台时也能触发。种识之叶的效果无法叠加。"
+                ]
+            }
+        }
     },
     "111418": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "每10秒，产生如下效果：装备者的每点元素精通，都会为该角色提升 <color style='color:#99FFFF;'>0.036%</color> / <color style='color:#99FFFF;'>0.045%</color> / <color style='color:#99FFFF;'>0.054%</color> / <color style='color:#99FFFF;'>0.063%</color> / <color style='color:#99FFFF;'>0.072%</color> 元素充能效率，并基于该提升的30%为队伍中附近的其他角色提升元素充能效率，持续12秒，多件同名武器产生的此效果可以叠加。角色处于队伍后台时也能触发效果。"
+                ]
+            }
+        }
     },
     "111419": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "普通攻击、重击或下落攻击命中敌人时，将释放祟灵，造成180%攻击力的范围伤害，并且恢复等同于攻击力100%的生命值。该效果每8秒至多触发一次；装备该武器的角色造成的伤害降低50%。"
+                ]
+            }
+        }
     },
     "111420": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "普通攻击、重击或下落攻击命中敌人时，将释放祟灵，造成180%攻击力的范围伤害。该效果每8秒最多触发一次；装备该武器的角色造成的伤害降低50%。"
+                ]
+            }
+        }
     },
     "111421": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "普通攻击、重击或下落攻击命中敌人时，将释放祟灵，造成180%攻击力的范围伤害，并且恢复等同于攻击力100%的生命值。该效果每8秒至多触发一次；装备该武器的角色造成的伤害降低50%。"
+                ]
+            }
+        }
     },
     "111422": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "攻击命中敌人后，会为命中的一名敌人施加「纸伞作祟」状态，持续10秒。该效果每15秒至多触发一次；持续期间该敌人被击败时，将清除该效果的冷却时间。装备者对处于「纸伞作祟」状态下的敌人造成的伤害提升 <color style='color:#99FFFF;'>16%</color> / <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>24%</color> / <color style='color:#99FFFF;'>28%</color> / <color style='color:#99FFFF;'>32%</color> 。"
+                ]
+            }
+        }
     },
     "111424": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "元素战技与元素爆发造成的伤害提升 <color style='color:#99FFFF;'>16%</color> / <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>24%</color> / <color style='color:#99FFFF;'>28%</color> / <color style='color:#99FFFF;'>32%</color> 。元素战技命中敌人时，元素战技的暴击率提升 <color style='color:#99FFFF;'>2%</color> / <color style='color:#99FFFF;'>2.5%</color> / <color style='color:#99FFFF;'>3%</color> / <color style='color:#99FFFF;'>3.5%</color> / <color style='color:#99FFFF;'>4%</color> ；元素爆发命中敌人时，元素爆发的暴击率提升 <color style='color:#99FFFF;'>2%</color> / <color style='color:#99FFFF;'>2.5%</color> / <color style='color:#99FFFF;'>3%</color> / <color style='color:#99FFFF;'>3.5%</color> / <color style='color:#99FFFF;'>4%</color> 。上述两种效果各自持续10秒，至多叠加4次，每0.1秒至多触发一次。"
+                ]
+            }
+        }
     },
     "111425": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "施放元素战技时，攻击力提升 <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>15%</color> / <color style='color:#99FFFF;'>18%</color> / <color style='color:#99FFFF;'>21%</color> / <color style='color:#99FFFF;'>24%</color> ，持续15秒，并赋予生命值上限25%的生命之契，该效果每10秒至多触发一次。生命之契清除时，基于清除值的 <color style='color:#99FFFF;'>2.4%</color> / <color style='color:#99FFFF;'>3%</color> / <color style='color:#99FFFF;'>3.6%</color> / <color style='color:#99FFFF;'>4.2%</color> / <color style='color:#99FFFF;'>4.8%</color> 提升至多 <color style='color:#99FFFF;'>150</color> / <color style='color:#99FFFF;'>187.5</color> / <color style='color:#99FFFF;'>225</color> / <color style='color:#99FFFF;'>262.5</color> / <color style='color:#99FFFF;'>300</color> 点攻击力，持续15秒。"
+                ]
+            }
+        }
     },
     "111426": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "元素战技暴击率提升 <color style='color:#99FFFF;'>8%</color> / <color style='color:#99FFFF;'>10%</color> / <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>14%</color> / <color style='color:#99FFFF;'>16%</color> ；此外，施放元素战技后的5秒内，元素充能效率提升 <color style='color:#99FFFF;'>16%</color> / <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>24%</color> / <color style='color:#99FFFF;'>28%</color> / <color style='color:#99FFFF;'>32%</color> 。"
+                ]
+            }
+        }
     },
     "111427": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "受到治疗或进行治疗时，将赋予一枚坚忍标记，持续30秒，至多拥有三枚坚忍标记。施放元素战技或元素爆发时，将消耗所有的坚忍标记，产生持续10秒的「奋起」效果：每枚消耗的坚忍标记提高 <color style='color:#99FFFF;'>40</color> / <color style='color:#99FFFF;'>50</color> / <color style='color:#99FFFF;'>60</color> / <color style='color:#99FFFF;'>70</color> / <color style='color:#99FFFF;'>80</color> 点元素精通，并在效果产生2秒后，每枚消耗的坚忍标记为装备者恢复 <color style='color:#99FFFF;'>2</color> / <color style='color:#99FFFF;'>2.5</color> / <color style='color:#99FFFF;'>3</color> / <color style='color:#99FFFF;'>3.5</color> / <color style='color:#99FFFF;'>4</color> 点元素能量。每15秒至多触发一次奋起效果；角色处于队伍后台时也能获得坚忍标记。"
+                ]
+            }
+        }
     },
     "111428": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "装备者不具备「始基力」时：普通攻击、重击、下落攻击命中时，会释放芒性或荒性的能量冲击，造成 <color style='color:#99FFFF;'>160%</color> / <color style='color:#99FFFF;'>200%</color> / <color style='color:#99FFFF;'>240%</color> / <color style='color:#99FFFF;'>280%</color> / <color style='color:#99FFFF;'>320%</color> 攻击力的伤害。该效果每12秒至多触发一次，能量冲击的类型由水仙十字之剑当前的属性决定。"
+                ]
+            }
+        }
     },
     "111429": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "在数之不尽的故事中，能够配得上传奇勇者的武器，也是开启一切门扉迈过高潮前往命运终局的钥匙。"
+                ]
+            }
+        }
     },
     "111501": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "攻击力提高 <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>25%</color> / <color style='color:#99FFFF;'>30%</color> / <color style='color:#99FFFF;'>35%</color> / <color style='color:#99FFFF;'>40%</color> ；受到伤害时触发：高扬抗争旗号的西风鹰之魂苏醒，恢复等同于攻击力的 <color style='color:#99FFFF;'>100%</color> / <color style='color:#99FFFF;'>115%</color> / <color style='color:#99FFFF;'>130%</color> / <color style='color:#99FFFF;'>145%</color> / <color style='color:#99FFFF;'>160%</color> 的生命值，并对周围的敌人造成 <color style='color:#99FFFF;'>200%</color> / <color style='color:#99FFFF;'>230%</color> / <color style='color:#99FFFF;'>260%</color> / <color style='color:#99FFFF;'>290%</color> / <color style='color:#99FFFF;'>320%</color> 攻击力的伤害。该效果每15秒只能触发一次。"
+                ]
+            }
+        }
     },
     "111502": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "暴击率提升 <color style='color:#99FFFF;'>4%</color> / <color style='color:#99FFFF;'>5%</color> / <color style='color:#99FFFF;'>6%</color> / <color style='color:#99FFFF;'>7%</color> / <color style='color:#99FFFF;'>8%</color> ；施放元素爆发时，获得破空之势：移动速度提升 <color style='color:#99FFFF;'>10%</color> / <color style='color:#99FFFF;'>10%</color> / <color style='color:#99FFFF;'>10%</color> / <color style='color:#99FFFF;'>10%</color> / <color style='color:#99FFFF;'>10%</color> ，攻击速度提升 <color style='color:#99FFFF;'>10%</color> / <color style='color:#99FFFF;'>10%</color> / <color style='color:#99FFFF;'>10%</color> / <color style='color:#99FFFF;'>10%</color> / <color style='color:#99FFFF;'>10%</color> ，普通攻击与重击命中时，额外造成 <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>25%</color> / <color style='color:#99FFFF;'>30%</color> / <color style='color:#99FFFF;'>35%</color> / <color style='color:#99FFFF;'>40%</color> 攻击力的伤害，持续12秒。"
+                ]
+            }
+        }
     },
     "111503": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "飘游风中的「千年的大乐章」的一部分。造成的伤害提高 <color style='color:#99FFFF;'>10%</color> / <color style='color:#99FFFF;'>12.5%</color> / <color style='color:#99FFFF;'>15%</color> / <color style='color:#99FFFF;'>17.5%</color> / <color style='color:#99FFFF;'>20%</color> ；触发元素反应时，角色获得一枚奋起之符，每0.5秒内至多触发一次，角色处于队伍后台也能触发。拥有2枚奋起之符时，将消耗所有奋起之符，使附近的队伍中所有角色获得持续12秒的「千年的大乐章 · 抗争之歌」效果：普通攻击、重击、下落攻击造成的伤害提高 <color style='color:#99FFFF;'>16%</color> / <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>24%</color> / <color style='color:#99FFFF;'>28%</color> / <color style='color:#99FFFF;'>32%</color> ，攻击力提升 <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>25%</color> / <color style='color:#99FFFF;'>30%</color> / <color style='color:#99FFFF;'>35%</color> / <color style='color:#99FFFF;'>40%</color> 。触发后20秒内，无法再次获得奋起之符。「千年的大乐章」触发的多种数值效果中，同类数值效果不可叠加。"
+                ]
+            }
+        }
     },
     "111504": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "护盾强效提升 <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>25%</color> / <color style='color:#99FFFF;'>30%</color> / <color style='color:#99FFFF;'>35%</color> / <color style='color:#99FFFF;'>40%</color> 。攻击命中后的8秒内，攻击力提升 <color style='color:#99FFFF;'>4%</color> / <color style='color:#99FFFF;'>5%</color> / <color style='color:#99FFFF;'>6%</color> / <color style='color:#99FFFF;'>7%</color> / <color style='color:#99FFFF;'>8%</color> 。该效果至多可叠加5层，每0.3秒只能触发一次。此外，处于护盾庇护下时，该效果的攻击力提升效果提高100%。"
+                ]
+            }
+        }
     },
     "111505": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "生命值提升 <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>25%</color> / <color style='color:#99FFFF;'>30%</color> / <color style='color:#99FFFF;'>35%</color> / <color style='color:#99FFFF;'>40%</color> 。此外，基于装备该武器的角色生命值上限的 <color style='color:#99FFFF;'>1.2%</color> / <color style='color:#99FFFF;'>1.5%</color> / <color style='color:#99FFFF;'>1.8%</color> / <color style='color:#99FFFF;'>2.1%</color> / <color style='color:#99FFFF;'>2.4%</color> ，获得攻击力加成。"
+                ]
+            }
+        }
     },
     "111509": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "获得 <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>15%</color> / <color style='color:#99FFFF;'>18%</color> / <color style='color:#99FFFF;'>21%</color> / <color style='color:#99FFFF;'>24%</color> 所有元素伤害加成，并能获得「雾切之巴印」的威势。雾切之巴印：持有1/2/3层雾切之巴印时，获得 <color style='color:#99FFFF;'>8/16/28%</color> / <color style='color:#99FFFF;'>10/20/35%</color> / <color style='color:#99FFFF;'>12/24/42%</color> / <color style='color:#99FFFF;'>14/28/49%</color> / <color style='color:#99FFFF;'>16/32/56%</color> 自己的元素类型的元素伤害加成。在下列情况下，角色将各获得1层雾切之巴印：普通攻击造成元素伤害时，持续5秒；施放元素爆发时，持续10秒；此外，角色元素能量低于100%时，将获得1层雾切之巴印，此雾切之巴印会在角色的元素能量充满时消失。每层雾切之巴印的持续时间独立计算。"
+                ]
+            }
+        }
     },
     "111510": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "获得 <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>15%</color> / <color style='color:#99FFFF;'>18%</color> / <color style='color:#99FFFF;'>21%</color> / <color style='color:#99FFFF;'>24%</color> 所有元素伤害加成；队伍中附近的其他角色在施放元素战技时，会为装备该武器的角色产生1层「波穗」效果，至多叠加2层，每0.3秒最多触发1次。装备该武器的角色施放元素战技时，如果有积累的「波穗」效果，则将消耗已有的「波穗」，获得「波乱」：根据消耗的层数，每层提升 <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>25%</color> / <color style='color:#99FFFF;'>30%</color> / <color style='color:#99FFFF;'>35%</color> / <color style='color:#99FFFF;'>40%</color> 普通攻击伤害，持续8秒。"
+                ]
+            }
+        }
     },
     "111511": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "生命值提升 <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>25%</color> / <color style='color:#99FFFF;'>30%</color> / <color style='color:#99FFFF;'>35%</color> / <color style='color:#99FFFF;'>40%</color> 。元素战技命中敌人时，将产生持续20秒的「宏大诗篇」效果：基于装备者生命值上限的 <color style='color:#99FFFF;'>0.12%</color> / <color style='color:#99FFFF;'>0.15%</color> / <color style='color:#99FFFF;'>0.18%</color> / <color style='color:#99FFFF;'>0.21%</color> / <color style='color:#99FFFF;'>0.24%</color> ，获得元素精通提升，该效果每0.3秒至多触发一次，至多叠加3层。该效果叠加至3层或3层的持续时间刷新时，将基于装备者生命值上限的 <color style='color:#99FFFF;'>0.2%</color> / <color style='color:#99FFFF;'>0.25%</color> / <color style='color:#99FFFF;'>0.3%</color> / <color style='color:#99FFFF;'>0.35%</color> / <color style='color:#99FFFF;'>0.4%</color> ，为队伍中附近所有角色提供元素精通提升，持续20秒。"
+                ]
+            }
+        }
     },
     "111512": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "暴击率提升 <color style='color:#99FFFF;'>4%</color> / <color style='color:#99FFFF;'>5%</color> / <color style='color:#99FFFF;'>6%</color> / <color style='color:#99FFFF;'>7%</color> / <color style='color:#99FFFF;'>8%</color> ；普通攻击造成元素伤害后，获得「裁叶」效果：普通攻击和元素战技造成的伤害提高，提高值相当于元素精通的 <color style='color:#99FFFF;'>120%</color> / <color style='color:#99FFFF;'>150%</color> / <color style='color:#99FFFF;'>180%</color> / <color style='color:#99FFFF;'>210%</color> / <color style='color:#99FFFF;'>240%</color> 。该效果在生效28次或12秒后消失，每12秒至多获得一次「裁叶」效果。"
+                ]
+            }
+        }
     },
     "111513": {
         "Ver": {
@@ -19665,6 +19601,11 @@ var _WeaponAffixPConfig = {
                 ]
             },
             "4": {
+                "Affix": [
+                    "装备者的当前生命值提升或降低时，元素战技造成的伤害提升 <color style='color:#99FFFF;'>8%</color> / <color style='color:#99FFFF;'>10%</color> / <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>14%</color> / <color style='color:#99FFFF;'>16%</color> ，该效果持续6秒，至多叠加3次，每0.2秒至多触发一次；队伍中其他角色的当前生命值提升或降低时，装备者的生命值上限提升 <color style='color:#99FFFF;'>14%</color> / <color style='color:#99FFFF;'>17.5%</color> / <color style='color:#99FFFF;'>21%</color> / <color style='color:#99FFFF;'>24.5%</color> / <color style='color:#99FFFF;'>28%</color> ，该效果持续6秒，至多叠加2次，每0.2秒至多触发一次。装备者处于队伍后台时，依然能触发上述效果。"
+                ]
+            },
+            "L": {
                 "Affix": [
                     "装备者的当前生命值提升或降低时，元素战技造成的伤害提升 <color style='color:#99FFFF;'>8%</color> / <color style='color:#99FFFF;'>10%</color> / <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>14%</color> / <color style='color:#99FFFF;'>16%</color> ，该效果持续6秒，至多叠加3次，每0.2秒至多触发一次；队伍中其他角色的当前生命值提升或降低时，装备者的生命值上限提升 <color style='color:#99FFFF;'>14%</color> / <color style='color:#99FFFF;'>17.5%</color> / <color style='color:#99FFFF;'>21%</color> / <color style='color:#99FFFF;'>24.5%</color> / <color style='color:#99FFFF;'>28%</color> ，该效果持续6秒，至多叠加2次，每0.2秒至多触发一次。装备者处于队伍后台时，依然能触发上述效果。"
                 ]
@@ -19692,164 +19633,481 @@ var _WeaponAffixPConfig = {
                 "Affix": [
                     "普通攻击造成的伤害提升 <color style='color:#99FFFF;'>16%</color> / <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>24%</color> / <color style='color:#99FFFF;'>28%</color> / <color style='color:#99FFFF;'>32%</color> ，元素战技造成的伤害提升 <color style='color:#99FFFF;'>24%</color> / <color style='color:#99FFFF;'>30%</color> / <color style='color:#99FFFF;'>36%</color> / <color style='color:#99FFFF;'>42%</color> / <color style='color:#99FFFF;'>48%</color> ；队伍中附近的角色在场上造成岩元素伤害后，上述效果进一步提升100%，持续15秒。此外，装备者的防御力提升 <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>25%</color> / <color style='color:#99FFFF;'>30%</color> / <color style='color:#99FFFF;'>35%</color> / <color style='color:#99FFFF;'>40%</color> 。"
                 ]
+            },
+            "L": {
+                "Affix": [
+                    "普通攻击造成的伤害提升 <color style='color:#99FFFF;'>16%</color> / <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>24%</color> / <color style='color:#99FFFF;'>28%</color> / <color style='color:#99FFFF;'>32%</color> ，元素战技造成的伤害提升 <color style='color:#99FFFF;'>24%</color> / <color style='color:#99FFFF;'>30%</color> / <color style='color:#99FFFF;'>36%</color> / <color style='color:#99FFFF;'>42%</color> / <color style='color:#99FFFF;'>48%</color> ；队伍中附近的角色在场上造成岩元素伤害后，上述效果进一步提升100%，持续15秒。此外，装备者的防御力提升 <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>25%</color> / <color style='color:#99FFFF;'>30%</color> / <color style='color:#99FFFF;'>35%</color> / <color style='color:#99FFFF;'>40%</color> 。"
+                ]
             }
         }
     },
     "112301": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "生命值低于 <color style='color:#99FFFF;'>70%</color> / <color style='color:#99FFFF;'>75%</color> / <color style='color:#99FFFF;'>80%</color> / <color style='color:#99FFFF;'>85%</color> / <color style='color:#99FFFF;'>90%</color> 时，重击不会轻易被打断，并提高 <color style='color:#99FFFF;'>30%</color> / <color style='color:#99FFFF;'>35%</color> / <color style='color:#99FFFF;'>40%</color> / <color style='color:#99FFFF;'>45%</color> / <color style='color:#99FFFF;'>50%</color> 重击伤害。"
+                ]
+            }
+        }
     },
     "112302": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "对处于火元素或雷元素影响下的敌人，造成的伤害提高 <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>15%</color> / <color style='color:#99FFFF;'>18%</color> / <color style='color:#99FFFF;'>21%</color> / <color style='color:#99FFFF;'>24%</color> 。"
+                ]
+            }
+        }
     },
     "112303": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "击败敌人时，恢复 <color style='color:#99FFFF;'>8%</color> / <color style='color:#99FFFF;'>10%</color> / <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>14%</color> / <color style='color:#99FFFF;'>16%</color> 生命值。"
+                ]
+            }
+        }
     },
     "112304": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "触发超载、融化、燃烧、蒸发、烈绽放或火元素扩散反应后的12秒内，攻击力提高 <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>25%</color> / <color style='color:#99FFFF;'>30%</color> / <color style='color:#99FFFF;'>35%</color> / <color style='color:#99FFFF;'>40%</color> 。"
+                ]
+            }
+        }
     },
     "112305": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "施放元素战技后，普通攻击和重击命中时会在小范围内额外造成 <color style='color:#99FFFF;'>60%</color> / <color style='color:#99FFFF;'>75%</color> / <color style='color:#99FFFF;'>90%</color> / <color style='color:#99FFFF;'>105%</color> / <color style='color:#99FFFF;'>120%</color> 攻击力的伤害。该效果持续15秒，伤害每3秒只能触发一次。"
+                ]
+            }
+        }
     },
     "112306": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "普通攻击和重击命中时，攻击力提高 <color style='color:#99FFFF;'>6%</color> / <color style='color:#99FFFF;'>7%</color> / <color style='color:#99FFFF;'>8%</color> / <color style='color:#99FFFF;'>9%</color> / <color style='color:#99FFFF;'>10%</color> ，持续6秒，最多叠加4层。该效果每0.5秒只能触发一次。"
+                ]
+            }
+        }
     },
     "112401": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "攻击造成暴击时，有 <color style='color:#99FFFF;'>60%</color> / <color style='color:#99FFFF;'>70%</color> / <color style='color:#99FFFF;'>80%</color> / <color style='color:#99FFFF;'>90%</color> / <color style='color:#99FFFF;'>100%</color> 的几率产生少量元素微粒，能为角色恢复6点元素能量。该效果每 <color style='color:#99FFFF;'>12</color> / <color style='color:#99FFFF;'>10.5</color> / <color style='color:#99FFFF;'>9</color> / <color style='color:#99FFFF;'>7.5</color> / <color style='color:#99FFFF;'>6</color> 秒只能触发一次。"
+                ]
+            }
+        }
     },
     "112402": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "受到伤害时，生成一个伤害吸收量等同于生命值上限 <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>23%</color> / <color style='color:#99FFFF;'>26%</color> / <color style='color:#99FFFF;'>29%</color> / <color style='color:#99FFFF;'>32%</color> 的护盾，持续10秒或直到护盾失效,每 <color style='color:#99FFFF;'>45</color> / <color style='color:#99FFFF;'>45</color> / <color style='color:#99FFFF;'>45</color> / <color style='color:#99FFFF;'>45</color> / <color style='color:#99FFFF;'>45</color> 秒只能触发一次。角色处于护盾庇护下时，造成的伤害提升 <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>15%</color> / <color style='color:#99FFFF;'>18%</color> / <color style='color:#99FFFF;'>21%</color> / <color style='color:#99FFFF;'>24%</color> 。"
+                ]
+            }
+        }
     },
     "112403": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "元素战技造成伤害时，有 <color style='color:#99FFFF;'>40%</color> / <color style='color:#99FFFF;'>50%</color> / <color style='color:#99FFFF;'>60%</color> / <color style='color:#99FFFF;'>70%</color> / <color style='color:#99FFFF;'>80%</color> 的概率重置该技能的冷却时间，该效果每 <color style='color:#99FFFF;'>30</color> / <color style='color:#99FFFF;'>26</color> / <color style='color:#99FFFF;'>22</color> / <color style='color:#99FFFF;'>19</color> / <color style='color:#99FFFF;'>16</color> 秒只能触发一次。"
+                ]
+            }
+        }
     },
     "112404": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "攻击造成伤害时，暴击率提升 <color style='color:#99FFFF;'>8%</color> / <color style='color:#99FFFF;'>10%</color> / <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>14%</color> / <color style='color:#99FFFF;'>16%</color> ，最多堆叠5次。攻击造成暴击后，移除已有的专注效果。"
+                ]
+            }
+        }
     },
     "112405": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "对处于水元素或雷元素影响下的敌人，造成的伤害提高 <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>24%</color> / <color style='color:#99FFFF;'>28%</color> / <color style='color:#99FFFF;'>32%</color> / <color style='color:#99FFFF;'>36%</color> 。"
+                ]
+            }
+        }
     },
     "112406": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "普通攻击和重击命中时，有50%的概率对小范围内的敌人造成 <color style='color:#99FFFF;'>240%</color> / <color style='color:#99FFFF;'>300%</color> / <color style='color:#99FFFF;'>360%</color> / <color style='color:#99FFFF;'>420%</color> / <color style='color:#99FFFF;'>480%</color> 攻击力的额外伤害。该效果每15秒只能触发一次。"
+                ]
+            }
+        }
     },
     "112407": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "普通攻击和重击命中后，攻击力和防御力提高 <color style='color:#99FFFF;'>6%</color> / <color style='color:#99FFFF;'>7.5%</color> / <color style='color:#99FFFF;'>9%</color> / <color style='color:#99FFFF;'>10.5%</color> / <color style='color:#99FFFF;'>12%</color> 。该效果持续6秒，最多叠加4层，每0.5秒只能触发一次。"
+                ]
+            }
+        }
     },
     "112408": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "击败敌人后，攻击力提升 <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>15%</color> / <color style='color:#99FFFF;'>18%</color> / <color style='color:#99FFFF;'>21%</color> / <color style='color:#99FFFF;'>24%</color> ，持续30秒。该效果至多叠加3层，每层持续时间独立。"
+                ]
+            }
+        }
     },
     "112409": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "角色在场上时，每4秒提升 <color style='color:#99FFFF;'>6%</color> / <color style='color:#99FFFF;'>7%</color> / <color style='color:#99FFFF;'>8%</color> / <color style='color:#99FFFF;'>9%</color> / <color style='color:#99FFFF;'>10%</color> 造成的伤害， <color style='color:#99FFFF;'>3%</color> / <color style='color:#99FFFF;'>2.7%</color> / <color style='color:#99FFFF;'>2.4%</color> / <color style='color:#99FFFF;'>2.2%</color> / <color style='color:#99FFFF;'>2%</color> 受到的伤害。该效果最多叠加5层，不随角色退场重置，受到伤害后会减少1层效果。"
+                ]
+            }
+        }
     },
     "112410": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "队伍中每有一位璃月角色，装备该武器的角色便获得 <color style='color:#99FFFF;'>7%</color> / <color style='color:#99FFFF;'>8%</color> / <color style='color:#99FFFF;'>9%</color> / <color style='color:#99FFFF;'>10%</color> / <color style='color:#99FFFF;'>11%</color> 攻击力提升与 <color style='color:#99FFFF;'>3%</color> / <color style='color:#99FFFF;'>4%</color> / <color style='color:#99FFFF;'>5%</color> / <color style='color:#99FFFF;'>6%</color> / <color style='color:#99FFFF;'>7%</color> 暴击率提升。至多获得4层提升效果。"
+                ]
+            }
+        }
     },
     "112411": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "普通攻击与重击命中敌人时，有 <color style='color:#99FFFF;'>60%</color> / <color style='color:#99FFFF;'>70%</color> / <color style='color:#99FFFF;'>80%</color> / <color style='color:#99FFFF;'>90%</color> / <color style='color:#99FFFF;'>100%</color> 概率在敌人上方生成恒冰晶核并坠落，造成 <color style='color:#99FFFF;'>80%</color> / <color style='color:#99FFFF;'>95%</color> / <color style='color:#99FFFF;'>110%</color> / <color style='color:#99FFFF;'>125%</color> / <color style='color:#99FFFF;'>140%</color> 攻击力的范围伤害。若敌人处于冰元素影响下，则造成 <color style='color:#99FFFF;'>200%</color> / <color style='color:#99FFFF;'>240%</color> / <color style='color:#99FFFF;'>280%</color> / <color style='color:#99FFFF;'>320%</color> / <color style='color:#99FFFF;'>360%</color> 攻击力的伤害。该效果每10秒至多触发一次。"
+                ]
+            }
+        }
     },
     "112412": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "元素爆发造成的伤害提升 <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>15%</color> / <color style='color:#99FFFF;'>18%</color> / <color style='color:#99FFFF;'>21%</color> / <color style='color:#99FFFF;'>24%</color> 。元素爆发命中敌人时，有100%概率召唤大鲔冲击，造成 <color style='color:#99FFFF;'>100%</color> / <color style='color:#99FFFF;'>125%</color> / <color style='color:#99FFFF;'>150%</color> / <color style='color:#99FFFF;'>175%</color> / <color style='color:#99FFFF;'>200%</color> 攻击力的范围伤害。该效果每15秒至多触发一次。"
+                ]
+            }
+        }
     },
     "112414": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "元素战技造成的伤害提升 <color style='color:#99FFFF;'>6%</color> / <color style='color:#99FFFF;'>7.5%</color> / <color style='color:#99FFFF;'>9%</color> / <color style='color:#99FFFF;'>10.5%</color> / <color style='color:#99FFFF;'>12%</color> 。元素战技命中后，角色流失3点元素能量，并在此后的6秒内，每2秒恢复 <color style='color:#99FFFF;'>3</color> / <color style='color:#99FFFF;'>3.5</color> / <color style='color:#99FFFF;'>4</color> / <color style='color:#99FFFF;'>4.5</color> / <color style='color:#99FFFF;'>5</color> 点元素能量。该效果每10秒至多触发一次，角色处于队伍后台也能触发。"
+                ]
+            }
+        }
     },
     "112415": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "每10秒，产生如下效果：基于装备者的元素精通的 <color style='color:#99FFFF;'>24%</color> / <color style='color:#99FFFF;'>30%</color> / <color style='color:#99FFFF;'>36%</color> / <color style='color:#99FFFF;'>42%</color> / <color style='color:#99FFFF;'>48%</color> ，提升该角色的攻击力，并基于该提升的30%为队伍中附近的其他角色提升攻击力，持续12秒，多件同名武器产生的此效果可以叠加。角色处于队伍后台时也能触发效果。"
+                ]
+            }
+        }
     },
     "112416": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "队伍中所有角色的元素能量上限的总和，每1点能使装备此武器的角色的元素爆发造成的伤害提高 <color style='color:#99FFFF;'>0.12%</color> / <color style='color:#99FFFF;'>0.15%</color> / <color style='color:#99FFFF;'>0.18%</color> / <color style='color:#99FFFF;'>0.21%</color> / <color style='color:#99FFFF;'>0.24%</color> ，通过这种方式，元素爆发造成的伤害至多提高 <color style='color:#99FFFF;'>40%</color> / <color style='color:#99FFFF;'>50%</color> / <color style='color:#99FFFF;'>60%</color> / <color style='color:#99FFFF;'>70%</color> / <color style='color:#99FFFF;'>80%</color> 。"
+                ]
+            }
+        }
     },
     "112417": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "触发燃烧、原激化、超激化、蔓激化、绽放、超绽放或烈绽放后，将在角色周围产生至多存在10秒的「种识之叶」。拾取种识之叶的角色元素精通提升 <color style='color:#99FFFF;'>60</color> / <color style='color:#99FFFF;'>75</color> / <color style='color:#99FFFF;'>90</color> / <color style='color:#99FFFF;'>105</color> / <color style='color:#99FFFF;'>120</color> 点，持续12秒。每20秒至多通过这种方式产生一枚种识之叶。角色处于队伍后台时也能触发。种识之叶的效果无法叠加。"
+                ]
+            }
+        }
     },
     "112418": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "元素战技命中敌人或触发元素反应后的8秒内，攻击力提升 <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>15%</color> / <color style='color:#99FFFF;'>18%</color> / <color style='color:#99FFFF;'>21%</color> / <color style='color:#99FFFF;'>24%</color> ，元素精通提升 <color style='color:#99FFFF;'>48</color> / <color style='color:#99FFFF;'>60</color> / <color style='color:#99FFFF;'>72</color> / <color style='color:#99FFFF;'>84</color> / <color style='color:#99FFFF;'>96</color> 点。"
+                ]
+            }
+        }
     },
     "112424": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "承受火元素附着后的15秒内，攻击力提升 <color style='color:#99FFFF;'>16%</color> / <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>24%</color> / <color style='color:#99FFFF;'>28%</color> / <color style='color:#99FFFF;'>32%</color> ，每12秒至多触发一次；承受水元素、冰元素、雷元素或草元素附着后的15秒内，所有元素伤害加成提升 <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>15%</color> / <color style='color:#99FFFF;'>18%</color> / <color style='color:#99FFFF;'>21%</color> / <color style='color:#99FFFF;'>24%</color> ，每12秒至多触发一次。"
+                ]
+            }
+        }
     },
     "112425": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "受到治疗后，攻击力提升 <color style='color:#99FFFF;'>24%</color> / <color style='color:#99FFFF;'>30%</color> / <color style='color:#99FFFF;'>36%</color> / <color style='color:#99FFFF;'>42%</color> / <color style='color:#99FFFF;'>48%</color> ，持续8秒。角色处于队伍后台也能触发。"
+                ]
+            }
+        }
     },
     "112427": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "受到治疗或进行治疗时，将赋予一枚坚忍标记，持续30秒，至多拥有三枚坚忍标记。施放元素战技或元素爆发时，将消耗所有的坚忍标记，产生持续10秒的「奋起」效果：每枚消耗的坚忍标记提高 <color style='color:#99FFFF;'>40</color> / <color style='color:#99FFFF;'>50</color> / <color style='color:#99FFFF;'>60</color> / <color style='color:#99FFFF;'>70</color> / <color style='color:#99FFFF;'>80</color> 点元素精通，并在效果产生2秒后，每枚消耗的坚忍标记为装备者恢复 <color style='color:#99FFFF;'>2</color> / <color style='color:#99FFFF;'>2.5</color> / <color style='color:#99FFFF;'>3</color> / <color style='color:#99FFFF;'>3.5</color> / <color style='color:#99FFFF;'>4</color> 点元素能量。每15秒至多触发一次奋起效果；角色处于队伍后台时也能获得坚忍标记。"
+                ]
+            }
+        }
     },
     "112501": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "造成的伤害提高 <color style='color:#99FFFF;'>8%</color> / <color style='color:#99FFFF;'>10%</color> / <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>14%</color> / <color style='color:#99FFFF;'>16%</color> ；施放元素爆发后：普通攻击和重击命中时会发出真空刃，对路径上的敌人造成 <color style='color:#99FFFF;'>80%</color> / <color style='color:#99FFFF;'>100%</color> / <color style='color:#99FFFF;'>120%</color> / <color style='color:#99FFFF;'>140%</color> / <color style='color:#99FFFF;'>160%</color> 攻击力的伤害，持续20秒或直至发出8次真空刃。"
+                ]
+            }
+        }
     },
     "112502": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "攻击力提高 <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>25%</color> / <color style='color:#99FFFF;'>30%</color> / <color style='color:#99FFFF;'>35%</color> / <color style='color:#99FFFF;'>40%</color> ；攻击命中生命值低于30%的敌人时，队伍中所有成员的攻击力提高 <color style='color:#99FFFF;'>40%</color> / <color style='color:#99FFFF;'>50%</color> / <color style='color:#99FFFF;'>60%</color> / <color style='color:#99FFFF;'>70%</color> / <color style='color:#99FFFF;'>80%</color> ，持续12秒。该效果30秒只能触发一次。"
+                ]
+            }
+        }
     },
     "112503": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "飘游风中的「千年的大乐章」的一部分。攻击力提高 <color style='color:#99FFFF;'>16%</color> / <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>24%</color> / <color style='color:#99FFFF;'>28%</color> / <color style='color:#99FFFF;'>32%</color> ；普通攻击或重击命中敌人时，角色获得一枚低语之符，每0.3秒内至多触发一次。拥有4枚低语之符时，将消耗所有低语之符，使附近的队伍中所有角色获得持续12秒的「千年的大乐章 · 揭旗之歌」效果：普通攻击速度提高 <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>15%</color> / <color style='color:#99FFFF;'>18%</color> / <color style='color:#99FFFF;'>21%</color> / <color style='color:#99FFFF;'>24%</color> ，攻击力提升 <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>25%</color> / <color style='color:#99FFFF;'>30%</color> / <color style='color:#99FFFF;'>35%</color> / <color style='color:#99FFFF;'>40%</color> 。触发后20秒内，无法再次获得低语之符。「千年的大乐章」触发的多种数值效果中，同类数值效果不可叠加。"
+                ]
+            }
+        }
     },
     "112504": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "护盾强效提升 <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>25%</color> / <color style='color:#99FFFF;'>30%</color> / <color style='color:#99FFFF;'>35%</color> / <color style='color:#99FFFF;'>40%</color> 。攻击命中后的8秒内，攻击力提升 <color style='color:#99FFFF;'>4%</color> / <color style='color:#99FFFF;'>5%</color> / <color style='color:#99FFFF;'>6%</color> / <color style='color:#99FFFF;'>7%</color> / <color style='color:#99FFFF;'>8%</color> 。该效果至多可叠加5层，每0.3秒只能触发一次。此外，处于护盾庇护下时，该效果的攻击力提升效果提高100%。"
+                ]
+            }
+        }
     },
     "112510": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "防御力提高 <color style='color:#99FFFF;'>28%</color> / <color style='color:#99FFFF;'>35%</color> / <color style='color:#99FFFF;'>42%</color> / <color style='color:#99FFFF;'>49%</color> / <color style='color:#99FFFF;'>56%</color> ；普通攻击与重击造成的伤害值提高，提高数值相当于防御力的 <color style='color:#99FFFF;'>40%</color> / <color style='color:#99FFFF;'>50%</color> / <color style='color:#99FFFF;'>60%</color> / <color style='color:#99FFFF;'>70%</color> / <color style='color:#99FFFF;'>80%</color> 。"
+                ]
+            }
+        }
     },
     "112511": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "元素战技命中敌人后，攻击力提升 <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>25%</color> / <color style='color:#99FFFF;'>30%</color> / <color style='color:#99FFFF;'>35%</color> / <color style='color:#99FFFF;'>40%</color> ，持续8秒；受到伤害后，攻击力提升 <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>25%</color> / <color style='color:#99FFFF;'>30%</color> / <color style='color:#99FFFF;'>35%</color> / <color style='color:#99FFFF;'>40%</color> ，持续8秒。上述2种效果角色处于队伍后台时也能触发。此外，不处于护盾庇护下时，生命值上限提高 <color style='color:#99FFFF;'>32%</color> / <color style='color:#99FFFF;'>40%</color> / <color style='color:#99FFFF;'>48%</color> / <color style='color:#99FFFF;'>56%</color> / <color style='color:#99FFFF;'>64%</color> 。"
+                ]
+            }
+        }
     },
     "113301": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "普通攻击造成的伤害提升 <color style='color:#99FFFF;'>24%</color> / <color style='color:#99FFFF;'>30%</color> / <color style='color:#99FFFF;'>36%</color> / <color style='color:#99FFFF;'>42%</color> / <color style='color:#99FFFF;'>48%</color> 。"
+                ]
+            }
+        }
     },
     "113302": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "对普通攻击命中的敌人造成 <color style='color:#99FFFF;'>160%</color> / <color style='color:#99FFFF;'>200%</color> / <color style='color:#99FFFF;'>240%</color> / <color style='color:#99FFFF;'>280%</color> / <color style='color:#99FFFF;'>320%</color> 攻击力的额外伤害。该效果每10秒只能触发一次。"
+                ]
+            }
+        }
     },
     "113303": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "对史莱姆类敌人造成的伤害增加 <color style='color:#99FFFF;'>40%</color> / <color style='color:#99FFFF;'>50%</color> / <color style='color:#99FFFF;'>60%</color> / <color style='color:#99FFFF;'>70%</color> / <color style='color:#99FFFF;'>80%</color> 。"
+                ]
+            }
+        }
     },
     "113304": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "击败敌人时，恢复 <color style='color:#99FFFF;'>8%</color> / <color style='color:#99FFFF;'>10%</color> / <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>14%</color> / <color style='color:#99FFFF;'>16%</color> 生命值。"
+                ]
+            }
+        }
     },
     "113401": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "对处于水元素或火元素影响下的敌人，造成的伤害提高 <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>24%</color> / <color style='color:#99FFFF;'>28%</color> / <color style='color:#99FFFF;'>32%</color> / <color style='color:#99FFFF;'>36%</color> 。"
+                ]
+            }
+        }
     },
     "113402": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "施放元素战技后，普通攻击和重击造成的伤害提高 <color style='color:#99FFFF;'>8%</color> / <color style='color:#99FFFF;'>10%</color> / <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>14%</color> / <color style='color:#99FFFF;'>16%</color> 。该效果持续12秒，最多叠加2层。"
+                ]
+            }
+        }
     },
     "113403": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "获得元素微粒或元素晶球后的5秒内，普通攻击和重击额外造成 <color style='color:#99FFFF;'>20</color> / <color style='color:#99FFFF;'>25</color> / <color style='color:#99FFFF;'>30</color> / <color style='color:#99FFFF;'>35</color> / <color style='color:#99FFFF;'>40</color> %攻击力伤害。"
+                ]
+            }
+        }
     },
     "113404": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "击败敌人后，攻击力提升 <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>15%</color> / <color style='color:#99FFFF;'>18%</color> / <color style='color:#99FFFF;'>21%</color> / <color style='color:#99FFFF;'>24%</color> ，持续30秒。该效果至多叠加3层，每层持续时间独立。"
+                ]
+            }
+        }
     },
     "113405": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "身边至少有2个敌人时，获得 <color style='color:#99FFFF;'>16%</color> / <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>24%</color> / <color style='color:#99FFFF;'>28%</color> / <color style='color:#99FFFF;'>32%</color> 攻击力提升与 <color style='color:#99FFFF;'>16%</color> / <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>24%</color> / <color style='color:#99FFFF;'>28%</color> / <color style='color:#99FFFF;'>32%</color> 防御力提升；身边的敌人少于2个时，获得 <color style='color:#99FFFF;'>24%</color> / <color style='color:#99FFFF;'>30%</color> / <color style='color:#99FFFF;'>36%</color> / <color style='color:#99FFFF;'>42%</color> / <color style='color:#99FFFF;'>48%</color> 攻击力提升。"
+                ]
+            }
+        }
     },
     "113406": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "队伍中每有一位璃月角色，装备此武器的角色便获得 <color style='color:#99FFFF;'>7%</color> / <color style='color:#99FFFF;'>8%</color> / <color style='color:#99FFFF;'>9%</color> / <color style='color:#99FFFF;'>10%</color> / <color style='color:#99FFFF;'>11%</color> 攻击力提升与 <color style='color:#99FFFF;'>3%</color> / <color style='color:#99FFFF;'>4%</color> / <color style='color:#99FFFF;'>5%</color> / <color style='color:#99FFFF;'>6%</color> / <color style='color:#99FFFF;'>7%</color> 暴击率提升。至多获得4层提升效果。"
+                ]
+            }
+        }
     },
     "113407": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "攻击造成暴击时，有 <color style='color:#99FFFF;'>60%</color> / <color style='color:#99FFFF;'>70%</color> / <color style='color:#99FFFF;'>80%</color> / <color style='color:#99FFFF;'>90%</color> / <color style='color:#99FFFF;'>100%</color> 的几率产生少量元素微粒，能为角色恢复6点元素能量。该效果每 <color style='color:#99FFFF;'>12</color> / <color style='color:#99FFFF;'>10.5</color> / <color style='color:#99FFFF;'>9</color> / <color style='color:#99FFFF;'>7.5</color> / <color style='color:#99FFFF;'>6</color> 秒只能触发一次。"
+                ]
+            }
+        }
     },
     "113408": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "攻击造成伤害时，暴击率提升 <color style='color:#99FFFF;'>8%</color> / <color style='color:#99FFFF;'>10%</color> / <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>14%</color> / <color style='color:#99FFFF;'>16%</color> ，最多堆叠5次。攻击造成暴击后，移除已有的专注效果。"
+                ]
+            }
+        }
     },
     "113409": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "普通攻击与重击命中敌人时，有 <color style='color:#99FFFF;'>60%</color> / <color style='color:#99FFFF;'>70%</color> / <color style='color:#99FFFF;'>80%</color> / <color style='color:#99FFFF;'>90%</color> / <color style='color:#99FFFF;'>100%</color> 概率在敌人上方生成恒冰晶核并坠落，造成 <color style='color:#99FFFF;'>80%</color> / <color style='color:#99FFFF;'>95%</color> / <color style='color:#99FFFF;'>110%</color> / <color style='color:#99FFFF;'>125%</color> / <color style='color:#99FFFF;'>140%</color> 攻击力的范围伤害。若敌人处于冰元素影响下，则造成 <color style='color:#99FFFF;'>200%</color> / <color style='color:#99FFFF;'>240%</color> / <color style='color:#99FFFF;'>280%</color> / <color style='color:#99FFFF;'>320%</color> / <color style='color:#99FFFF;'>360%</color> 攻击力的伤害。该效果每10秒至多触发一次。"
+                ]
+            }
+        }
     },
     "113414": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "元素战技造成的伤害提升 <color style='color:#99FFFF;'>6%</color> / <color style='color:#99FFFF;'>7.5%</color> / <color style='color:#99FFFF;'>9%</color> / <color style='color:#99FFFF;'>10.5%</color> / <color style='color:#99FFFF;'>12%</color> 。元素战技命中后，角色流失3点元素能量，并在此后的6秒内，每2秒恢复 <color style='color:#99FFFF;'>3</color> / <color style='color:#99FFFF;'>3.5</color> / <color style='color:#99FFFF;'>4</color> / <color style='color:#99FFFF;'>4.5</color> / <color style='color:#99FFFF;'>5</color> 点元素能量。该效果每10秒至多触发一次，角色处于队伍后台也能触发。"
+                ]
+            }
+        }
     },
     "113415": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "元素爆发造成的伤害提升 <color style='color:#99FFFF;'>16%</color> / <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>24%</color> / <color style='color:#99FFFF;'>28%</color> / <color style='color:#99FFFF;'>32%</color> ，元素爆发的暴击率提升 <color style='color:#99FFFF;'>6%</color> / <color style='color:#99FFFF;'>7.5%</color> / <color style='color:#99FFFF;'>9%</color> / <color style='color:#99FFFF;'>10.5%</color> / <color style='color:#99FFFF;'>12%</color> 。"
+                ]
+            }
+        }
     },
     "113416": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "队伍中所有角色的元素能量上限的总和，每1点能使装备此武器的角色的元素爆发造成的伤害提高 <color style='color:#99FFFF;'>0.12%</color> / <color style='color:#99FFFF;'>0.15%</color> / <color style='color:#99FFFF;'>0.18%</color> / <color style='color:#99FFFF;'>0.21%</color> / <color style='color:#99FFFF;'>0.24%</color> ，通过这种方式，元素爆发造成的伤害至多提高 <color style='color:#99FFFF;'>40%</color> / <color style='color:#99FFFF;'>50%</color> / <color style='color:#99FFFF;'>60%</color> / <color style='color:#99FFFF;'>70%</color> / <color style='color:#99FFFF;'>80%</color> 。"
+                ]
+            }
+        }
     },
     "113417": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "触发燃烧、原激化、超激化、蔓激化、绽放、超绽放或烈绽放后，将在角色周围产生至多存在10秒的「苏生之叶」。拾取苏生之叶的角色攻击力提升 <color style='color:#99FFFF;'>16%</color> / <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>24%</color> / <color style='color:#99FFFF;'>28%</color> / <color style='color:#99FFFF;'>32%</color> ，持续12秒。每20秒至多通过这种方式产生一枚苏生之叶。角色处于队伍后台时也能触发。"
+                ]
+            }
+        }
     },
     "113419": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "触发元素反应后的10秒内，攻击力提升 <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>15%</color> / <color style='color:#99FFFF;'>18%</color> / <color style='color:#99FFFF;'>21%</color> / <color style='color:#99FFFF;'>24%</color> ，元素精通提升 <color style='color:#99FFFF;'>48</color> / <color style='color:#99FFFF;'>60</color> / <color style='color:#99FFFF;'>72</color> / <color style='color:#99FFFF;'>84</color> / <color style='color:#99FFFF;'>96</color> 点。"
+                ]
+            }
+        }
     },
     "113424": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "队伍中存在至少三种不同元素类型的角色时，元素精通提升 <color style='color:#99FFFF;'>120</color> / <color style='color:#99FFFF;'>150</color> / <color style='color:#99FFFF;'>180</color> / <color style='color:#99FFFF;'>210</color> / <color style='color:#99FFFF;'>240</color> 点。"
+                ]
+            }
+        }
     },
     "113425": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "受到治疗时，恢复 <color style='color:#99FFFF;'>8</color> / <color style='color:#99FFFF;'>10</color> / <color style='color:#99FFFF;'>12</color> / <color style='color:#99FFFF;'>14</color> / <color style='color:#99FFFF;'>16</color> 点能量，该效果每10秒至多触发一次，角色处于队伍后台时也能触发。"
+                ]
+            }
+        }
     },
     "113426": {
         "Ver": {
@@ -19872,252 +20130,737 @@ var _WeaponAffixPConfig = {
                 "Affix": [
                     "进行治疗时，恢复 <color style='color:#99FFFF;'>8</color> / <color style='color:#99FFFF;'>10</color> / <color style='color:#99FFFF;'>12</color> / <color style='color:#99FFFF;'>14</color> / <color style='color:#99FFFF;'>16</color> 点能量，该效果每10秒至多触发一次，角色处于队伍后台时也能触发。"
                 ]
+            },
+            "L": {
+                "Affix": [
+                    "进行治疗时，恢复 <color style='color:#99FFFF;'>8</color> / <color style='color:#99FFFF;'>10</color> / <color style='color:#99FFFF;'>12</color> / <color style='color:#99FFFF;'>14</color> / <color style='color:#99FFFF;'>16</color> 点能量，该效果每10秒至多触发一次，角色处于队伍后台时也能触发。"
+                ]
             }
         }
     },
     "113427": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "受到治疗或进行治疗时，将赋予一枚团结标记，持续30秒，至多拥有三枚团结标记。施放元素战技或元素爆发时，将消耗所有的团结标记，产生持续10秒的「抗争」效果：每枚消耗的团结标记提高 <color style='color:#99FFFF;'>3%</color> / <color style='color:#99FFFF;'>4%</color> / <color style='color:#99FFFF;'>5%</color> / <color style='color:#99FFFF;'>6%</color> / <color style='color:#99FFFF;'>7%</color> 攻击力与 <color style='color:#99FFFF;'>7%</color> / <color style='color:#99FFFF;'>8.5%</color> / <color style='color:#99FFFF;'>10%</color> / <color style='color:#99FFFF;'>11.5%</color> / <color style='color:#99FFFF;'>13%</color> 所有元素伤害加成。每15秒至多触发一次抗争效果；角色处于队伍后台时也能获得团结标记。"
+                ]
+            }
+        }
     },
     "113501": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "生命值提升 <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>25%</color> / <color style='color:#99FFFF;'>30%</color> / <color style='color:#99FFFF;'>35%</color> / <color style='color:#99FFFF;'>40%</color> 。此外，基于装备该武器的角色生命值上限的 <color style='color:#99FFFF;'>0.8%</color> / <color style='color:#99FFFF;'>1%</color> / <color style='color:#99FFFF;'>1.2%</color> / <color style='color:#99FFFF;'>1.4%</color> / <color style='color:#99FFFF;'>1.6%</color> ，获得攻击力加成。当装备该武器的角色生命值低于50%时，进一步获得 <color style='color:#99FFFF;'>1%</color> / <color style='color:#99FFFF;'>1.2%</color> / <color style='color:#99FFFF;'>1.4%</color> / <color style='color:#99FFFF;'>1.6%</color> / <color style='color:#99FFFF;'>1.8%</color> 基于生命值上限的攻击力提升。"
+                ]
+            }
+        }
     },
     "113502": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "暴击率提升 <color style='color:#99FFFF;'>8%</color> / <color style='color:#99FFFF;'>10%</color> / <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>14%</color> / <color style='color:#99FFFF;'>16%</color> ，普通攻击速度提升 <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>12%</color> 。此外，普通攻击与重击命中敌人时，有 <color style='color:#99FFFF;'>50%</color> / <color style='color:#99FFFF;'>50%</color> / <color style='color:#99FFFF;'>50%</color> / <color style='color:#99FFFF;'>50%</color> / <color style='color:#99FFFF;'>50%</color> 概率触发真空刃，在小范围内造成额外 <color style='color:#99FFFF;'>40%</color> / <color style='color:#99FFFF;'>55%</color> / <color style='color:#99FFFF;'>70%</color> / <color style='color:#99FFFF;'>85%</color> / <color style='color:#99FFFF;'>100%</color> 攻击力的伤害。该效果每2秒至多触发一次。"
+                ]
+            }
+        }
     },
     "113504": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "护盾强效提升 <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>25%</color> / <color style='color:#99FFFF;'>30%</color> / <color style='color:#99FFFF;'>35%</color> / <color style='color:#99FFFF;'>40%</color> 。攻击命中后的8秒内，攻击力提升 <color style='color:#99FFFF;'>4%</color> / <color style='color:#99FFFF;'>5%</color> / <color style='color:#99FFFF;'>6%</color> / <color style='color:#99FFFF;'>7%</color> / <color style='color:#99FFFF;'>8%</color> 。该效果至多可叠加5层，每0.3秒只能触发一次。此外，处于护盾庇护下时，该效果的攻击力提升效果提高100%。"
+                ]
+            }
+        }
     },
     "113505": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "命中敌人时自身攻击力提高 <color style='color:#99FFFF;'>3.2%</color> / <color style='color:#99FFFF;'>3.9%</color> / <color style='color:#99FFFF;'>4.6%</color> / <color style='color:#99FFFF;'>5.3%</color> / <color style='color:#99FFFF;'>6%</color> ，持续6秒，最高可以叠加7层。该效果每0.3秒最多触发一次。满层状态时伤害提升 <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>15%</color> / <color style='color:#99FFFF;'>18%</color> / <color style='color:#99FFFF;'>21%</color> / <color style='color:#99FFFF;'>24%</color> 。"
+                ]
+            }
+        }
     },
     "113507": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "获得 <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>15%</color> / <color style='color:#99FFFF;'>18%</color> / <color style='color:#99FFFF;'>21%</color> / <color style='color:#99FFFF;'>24%</color> 所有元素伤害加成；施放元素战技后，获得持续20秒的「圆顿」，攻击力每1秒提升 <color style='color:#99FFFF;'>3.2%</color> / <color style='color:#99FFFF;'>4%</color> / <color style='color:#99FFFF;'>4.8%</color> / <color style='color:#99FFFF;'>5.6%</color> / <color style='color:#99FFFF;'>6.4%</color> ，该攻击力提升效果至多叠加6次。当装备此武器的角色处于队伍后台时，「圆顿」的攻击力提升效果翻倍。"
+                ]
+            }
+        }
     },
     "113509": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "攻击力获得提升，提升程度相当于元素充能效率超出100%部分的 <color style='color:#99FFFF;'>28%</color> / <color style='color:#99FFFF;'>35%</color> / <color style='color:#99FFFF;'>42%</color> / <color style='color:#99FFFF;'>49%</color> / <color style='color:#99FFFF;'>56%</color> ，至多通过这种方式提升 <color style='color:#99FFFF;'>80%</color> / <color style='color:#99FFFF;'>90%</color> / <color style='color:#99FFFF;'>100%</color> / <color style='color:#99FFFF;'>110%</color> / <color style='color:#99FFFF;'>120%</color> 。施放元素爆发后的12秒内，元素充能效率提升 <color style='color:#99FFFF;'>30%</color> / <color style='color:#99FFFF;'>35%</color> / <color style='color:#99FFFF;'>40%</color> / <color style='color:#99FFFF;'>45%</color> / <color style='color:#99FFFF;'>50%</color> 。"
+                ]
+            }
+        }
     },
     "113511": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "基于装备者元素精通的 <color style='color:#99FFFF;'>52%</color> / <color style='color:#99FFFF;'>65%</color> / <color style='color:#99FFFF;'>78%</color> / <color style='color:#99FFFF;'>91%</color> / <color style='color:#99FFFF;'>104%</color> ，获得攻击力加成。元素战技命中敌人时，将产生持续10秒的「赤沙之梦」效果：基于装备者元素精通的 <color style='color:#99FFFF;'>28%</color> / <color style='color:#99FFFF;'>35%</color> / <color style='color:#99FFFF;'>42%</color> / <color style='color:#99FFFF;'>49%</color> / <color style='color:#99FFFF;'>56%</color> ，获得攻击力加成，该效果至多叠加3层。"
+                ]
+            }
+        }
     },
     "114301": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "对处于水元素或雷元素影响下的敌人，造成的伤害提高 <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>15%</color> / <color style='color:#99FFFF;'>18%</color> / <color style='color:#99FFFF;'>21%</color> / <color style='color:#99FFFF;'>24%</color> 。"
+                ]
+            }
+        }
     },
     "114302": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "主动切换角色时，新登场的角色攻击力提升 <color style='color:#99FFFF;'>24%</color> / <color style='color:#99FFFF;'>30%</color> / <color style='color:#99FFFF;'>36%</color> / <color style='color:#99FFFF;'>42%</color> / <color style='color:#99FFFF;'>48%</color> ，持续10秒。该效果每20秒只能触发一次。"
+                ]
+            }
+        }
     },
     "114303": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "获得元素微粒或元素晶球时，恢复 <color style='color:#99FFFF;'>1%</color> / <color style='color:#99FFFF;'>1.25%</color> / <color style='color:#99FFFF;'>1.5%</color> / <color style='color:#99FFFF;'>1.75%</color> / <color style='color:#99FFFF;'>2%</color> 生命值。"
+                ]
+            }
+        }
     },
     "114304": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "触发蒸发、感电、冰冻、绽放或水元素扩散后的12秒内，攻击力提高 <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>25%</color> / <color style='color:#99FFFF;'>30%</color> / <color style='color:#99FFFF;'>35%</color> / <color style='color:#99FFFF;'>40%</color> 。"
+                ]
+            }
+        }
     },
     "114305": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "击败敌人后的15秒内，移动速度和攻击力提升 <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>14%</color> / <color style='color:#99FFFF;'>16%</color> / <color style='color:#99FFFF;'>18%</color> / <color style='color:#99FFFF;'>20%</color> 。"
+                ]
+            }
+        }
     },
     "114306": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "普通攻击命中后，获得 <color style='color:#99FFFF;'>6%</color> / <color style='color:#99FFFF;'>7.5%</color> / <color style='color:#99FFFF;'>9%</color> / <color style='color:#99FFFF;'>10.5%</color> / <color style='color:#99FFFF;'>12%</color> 元素伤害加成。该效果持续6秒，最多可以叠加2层。"
+                ]
+            }
+        }
     },
     "114401": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "攻击造成暴击时，有 <color style='color:#99FFFF;'>60%</color> / <color style='color:#99FFFF;'>70%</color> / <color style='color:#99FFFF;'>80%</color> / <color style='color:#99FFFF;'>90%</color> / <color style='color:#99FFFF;'>100%</color> 的几率产生少量元素微粒，能为角色恢复6点元素能量。该效果每 <color style='color:#99FFFF;'>12</color> / <color style='color:#99FFFF;'>10.5</color> / <color style='color:#99FFFF;'>9</color> / <color style='color:#99FFFF;'>7.5</color> / <color style='color:#99FFFF;'>6</color> 秒只能触发一次。"
+                ]
+            }
+        }
     },
     "114402": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "角色登场时，随机获得一个主题曲，持续10秒。每30秒只能触发一次。宣叙调：攻击力提升 <color style='color:#99FFFF;'>60%</color> / <color style='color:#99FFFF;'>75%</color> / <color style='color:#99FFFF;'>90%</color> / <color style='color:#99FFFF;'>105%</color> / <color style='color:#99FFFF;'>120%</color> ；咏叹调：全元素伤害提升 <color style='color:#99FFFF;'>48%</color> / <color style='color:#99FFFF;'>60%</color> / <color style='color:#99FFFF;'>72%</color> / <color style='color:#99FFFF;'>84%</color> / <color style='color:#99FFFF;'>96%</color> ;间奏曲：元素精通提升 <color style='color:#99FFFF;'>240</color> / <color style='color:#99FFFF;'>300</color> / <color style='color:#99FFFF;'>360</color> / <color style='color:#99FFFF;'>420</color> / <color style='color:#99FFFF;'>480</color> 。"
+                ]
+            }
+        }
     },
     "114403": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "元素战技造成伤害时，有 <color style='color:#99FFFF;'>40%</color> / <color style='color:#99FFFF;'>50%</color> / <color style='color:#99FFFF;'>60%</color> / <color style='color:#99FFFF;'>70%</color> / <color style='color:#99FFFF;'>80%</color> 的概率重置该技能的冷却时间，该效果每 <color style='color:#99FFFF;'>30</color> / <color style='color:#99FFFF;'>26</color> / <color style='color:#99FFFF;'>22</color> / <color style='color:#99FFFF;'>19</color> / <color style='color:#99FFFF;'>16</color> 秒只能触发一次。"
+                ]
+            }
+        }
     },
     "114404": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "攻击造成伤害时，暴击率提升 <color style='color:#99FFFF;'>8%</color> / <color style='color:#99FFFF;'>10%</color> / <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>14%</color> / <color style='color:#99FFFF;'>16%</color> ，最多堆叠5次。攻击造成暴击后，移除已有的专注效果。"
+                ]
+            }
+        }
     },
     "114405": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "普通攻击命中后的6秒内，元素战技与元素爆发的伤害提高 <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>25%</color> / <color style='color:#99FFFF;'>30%</color> / <color style='color:#99FFFF;'>35%</color> / <color style='color:#99FFFF;'>40%</color> ；元素战技与元素爆发命中后的6秒内，普通攻击的伤害提高 <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>25%</color> / <color style='color:#99FFFF;'>30%</color> / <color style='color:#99FFFF;'>35%</color> / <color style='color:#99FFFF;'>40%</color> 。"
+                ]
+            }
+        }
     },
     "114406": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "施放元素爆发后6秒内，每2秒恢复 <color style='color:#99FFFF;'>4</color> / <color style='color:#99FFFF;'>4.5</color> / <color style='color:#99FFFF;'>5</color> / <color style='color:#99FFFF;'>5.5</color> / <color style='color:#99FFFF;'>6</color> 点元素能量，队伍中的所有角色每2秒恢复 <color style='color:#99FFFF;'>4%</color> / <color style='color:#99FFFF;'>4.5%</color> / <color style='color:#99FFFF;'>5%</color> / <color style='color:#99FFFF;'>5.5%</color> / <color style='color:#99FFFF;'>6%</color> 生命值。"
+                ]
+            }
+        }
     },
     "114407": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "触发元素反应后的10秒内，获得 <color style='color:#99FFFF;'>8%</color> / <color style='color:#99FFFF;'>10%</color> / <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>14%</color> / <color style='color:#99FFFF;'>16%</color> 元素伤害加成，该效果最多可以叠加2层。"
+                ]
+            }
+        }
     },
     "114408": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "击败敌人后，攻击力提升 <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>15%</color> / <color style='color:#99FFFF;'>18%</color> / <color style='color:#99FFFF;'>21%</color> / <color style='color:#99FFFF;'>24%</color> ，持续30秒。该效果至多叠加3层，每层持续时间独立。"
+                ]
+            }
+        }
     },
     "114409": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "普通攻击与重击命中时，有50%几率发射一枚昭心法球，造成 <color style='color:#99FFFF;'>240%</color> / <color style='color:#99FFFF;'>270%</color> / <color style='color:#99FFFF;'>300%</color> / <color style='color:#99FFFF;'>330%</color> / <color style='color:#99FFFF;'>360%</color> 攻击力伤害，至多在敌人之间弹射4次。该效果每 <color style='color:#99FFFF;'>12</color> / <color style='color:#99FFFF;'>11</color> / <color style='color:#99FFFF;'>10</color> / <color style='color:#99FFFF;'>9</color> / <color style='color:#99FFFF;'>8</color> 秒至多触发一次。"
+                ]
+            }
+        }
     },
     "114410": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "普通攻击命中敌人后，冲刺或替代冲刺的能力消耗的体力降低 <color style='color:#99FFFF;'>14%</color> / <color style='color:#99FFFF;'>16%</color> / <color style='color:#99FFFF;'>18%</color> / <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>22%</color> ，持续5秒。此外，使用冲刺或替代冲刺的能力后，攻击力提升 <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>25%</color> / <color style='color:#99FFFF;'>30%</color> / <color style='color:#99FFFF;'>35%</color> / <color style='color:#99FFFF;'>40%</color> ，持续5秒。"
+                ]
+            }
+        }
     },
     "114412": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "普通攻击与重击命中敌人时，有 <color style='color:#99FFFF;'>60%</color> / <color style='color:#99FFFF;'>70%</color> / <color style='color:#99FFFF;'>80%</color> / <color style='color:#99FFFF;'>90%</color> / <color style='color:#99FFFF;'>100%</color> 概率在敌人上方生成恒冰晶核并坠落，造成 <color style='color:#99FFFF;'>80%</color> / <color style='color:#99FFFF;'>95%</color> / <color style='color:#99FFFF;'>110%</color> / <color style='color:#99FFFF;'>125%</color> / <color style='color:#99FFFF;'>140%</color> 攻击力的范围伤害。若敌人处于冰元素影响下，则造成 <color style='color:#99FFFF;'>200%</color> / <color style='color:#99FFFF;'>240%</color> / <color style='color:#99FFFF;'>280%</color> / <color style='color:#99FFFF;'>320%</color> / <color style='color:#99FFFF;'>360%</color> 攻击力的伤害。该效果每10秒至多触发一次。"
+                ]
+            }
+        }
     },
     "114413": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "普通攻击命中敌人后的6秒内，重击造成的伤害提升 <color style='color:#99FFFF;'>16%</color> / <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>24%</color> / <color style='color:#99FFFF;'>28%</color> / <color style='color:#99FFFF;'>32%</color> ；重击命中敌人后的6秒内，攻击力提升 <color style='color:#99FFFF;'>8%</color> / <color style='color:#99FFFF;'>10%</color> / <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>14%</color> / <color style='color:#99FFFF;'>16%</color> 。"
+                ]
+            }
+        }
     },
     "114414": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "装备该武器的角色触发雷元素相关反应后，队伍中附近的与该元素反应相关的元素类型的角色，获得 <color style='color:#99FFFF;'>10%</color> / <color style='color:#99FFFF;'>12.5%</color> / <color style='color:#99FFFF;'>15%</color> / <color style='color:#99FFFF;'>17.5%</color> / <color style='color:#99FFFF;'>20%</color> 对应元素的元素伤害加成，持续6秒。通过这种方式，角色获得的元素伤害加成无法叠加。"
+                ]
+            }
+        }
     },
     "114415": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "施放元素战技后，元素充能效率提升 <color style='color:#99FFFF;'>24%</color> / <color style='color:#99FFFF;'>30%</color> / <color style='color:#99FFFF;'>36%</color> / <color style='color:#99FFFF;'>42%</color> / <color style='color:#99FFFF;'>48%</color> ，持续10秒。"
+                ]
+            }
+        }
     },
     "114416": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "每10秒，产生如下效果：基于装备者的元素精通的 <color style='color:#99FFFF;'>24%</color> / <color style='color:#99FFFF;'>30%</color> / <color style='color:#99FFFF;'>36%</color> / <color style='color:#99FFFF;'>42%</color> / <color style='color:#99FFFF;'>48%</color> ，提升该角色的攻击力，并基于该提升的30%为队伍中附近的其他角色提升攻击力，持续12秒，多件同名武器产生的此效果可以叠加。角色处于队伍后台时也能触发效果。"
+                ]
+            }
+        }
     },
     "114417": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "触发元素反应后，获得「盈缺」效果：元素精通提升 <color style='color:#99FFFF;'>24</color> / <color style='color:#99FFFF;'>27</color> / <color style='color:#99FFFF;'>30</color> / <color style='color:#99FFFF;'>33</color> / <color style='color:#99FFFF;'>36</color> 点，攻击力降低5%。每0.3秒至多获得一层盈缺效果，至多叠加5层。未触发元素反应时将每6秒失去一层。角色处于队伍后台时也能触发效果。"
+                ]
+            }
+        }
     },
     "114424": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "处于队伍后台超过5秒后，生命值上限提升 <color style='color:#99FFFF;'>32%</color> / <color style='color:#99FFFF;'>40%</color> / <color style='color:#99FFFF;'>48%</color> / <color style='color:#99FFFF;'>56%</color> / <color style='color:#99FFFF;'>64%</color> ，元素精通提升 <color style='color:#99FFFF;'>40</color> / <color style='color:#99FFFF;'>50</color> / <color style='color:#99FFFF;'>60</color> / <color style='color:#99FFFF;'>70</color> / <color style='color:#99FFFF;'>80</color> 点。装备者登场并留在场上10秒后，该效果将失效。"
+                ]
+            }
+        }
     },
     "114425": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "施放元素战技时，所有元素伤害加成提升 <color style='color:#99FFFF;'>8%</color> / <color style='color:#99FFFF;'>10%</color> / <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>14%</color> / <color style='color:#99FFFF;'>16%</color> ，持续15秒，并赋予生命值上限24%的生命之契，该效果每10秒至多触发一次。生命之契清除时，每清除1000点将会提供 <color style='color:#99FFFF;'>2%</color> / <color style='color:#99FFFF;'>2.5%</color> / <color style='color:#99FFFF;'>3%</color> / <color style='color:#99FFFF;'>3.5%</color> / <color style='color:#99FFFF;'>4%</color> 所有元素伤害加成，至多通过这种方式获得 <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>15%</color> / <color style='color:#99FFFF;'>18%</color> / <color style='color:#99FFFF;'>21%</color> / <color style='color:#99FFFF;'>24%</color> 所有元素伤害加成，持续15秒。"
+                ]
+            }
+        }
     },
     "114426": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "普通攻击或重击命中敌人后的6秒内，普通攻击造成的伤害提升 <color style='color:#99FFFF;'>8%</color> / <color style='color:#99FFFF;'>10%</color> / <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>14%</color> / <color style='color:#99FFFF;'>16%</color> ，重击造成的伤害提升 <color style='color:#99FFFF;'>6%</color> / <color style='color:#99FFFF;'>7.5%</color> / <color style='color:#99FFFF;'>9%</color> / <color style='color:#99FFFF;'>10.5%</color> / <color style='color:#99FFFF;'>12%</color> 。该效果至多叠加3次，每0.3秒至多触发一次。"
+                ]
+            }
+        }
     },
     "114501": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "元素伤害加成提升 <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>15%</color> / <color style='color:#99FFFF;'>18%</color> / <color style='color:#99FFFF;'>21%</color> / <color style='color:#99FFFF;'>24%</color> ；普通攻击命中时，有50%的概率获得高天流云的青睐，在15秒内主动攻击附近的敌人，造成等同于 <color style='color:#99FFFF;'>160%</color> / <color style='color:#99FFFF;'>200%</color> / <color style='color:#99FFFF;'>240%</color> / <color style='color:#99FFFF;'>280%</color> / <color style='color:#99FFFF;'>320%</color> 攻击力的伤害。该效果每30秒只能触发一次。"
+                ]
+            }
+        }
     },
     "114502": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "移动速度提高10%；在场上每4秒获得 <color style='color:#99FFFF;'>8%</color> / <color style='color:#99FFFF;'>10%</color> / <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>14%</color> / <color style='color:#99FFFF;'>16%</color> 元素伤害加成。该效果最多叠加4层，持续直到角色倒下或离场。"
+                ]
+            }
+        }
     },
     "114504": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "护盾强效提升 <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>25%</color> / <color style='color:#99FFFF;'>30%</color> / <color style='color:#99FFFF;'>35%</color> / <color style='color:#99FFFF;'>40%</color> 。攻击命中后的8秒内，攻击力提升 <color style='color:#99FFFF;'>4%</color> / <color style='color:#99FFFF;'>5%</color> / <color style='color:#99FFFF;'>6%</color> / <color style='color:#99FFFF;'>7%</color> / <color style='color:#99FFFF;'>8%</color> 。该效果至多可叠加5层，每0.3秒只能触发一次。此外，处于护盾庇护下时，该效果的攻击力提升效果提高100%。"
+                ]
+            }
+        }
     },
     "114505": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "施放元素爆发或创造护盾后的3秒内，将产生「定土玉圭」效果：每2.5秒恢复 <color style='color:#99FFFF;'>4.5</color> / <color style='color:#99FFFF;'>5</color> / <color style='color:#99FFFF;'>5.5</color> / <color style='color:#99FFFF;'>6</color> / <color style='color:#99FFFF;'>6.5</color> 点元素能量，并基于装备者的生命值上限，每1000点使其对应元素类型的元素伤害加成提高 <color style='color:#99FFFF;'>0.3%</color> / <color style='color:#99FFFF;'>0.5%</color> / <color style='color:#99FFFF;'>0.7%</color> / <color style='color:#99FFFF;'>0.9%</color> / <color style='color:#99FFFF;'>1.1%</color> ，至多提高 <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>28%</color> / <color style='color:#99FFFF;'>36%</color> / <color style='color:#99FFFF;'>44%</color> 。装备该武器的角色处于队伍后台时，依然能产生「定土玉圭」效果。"
+                ]
+            }
+        }
     },
     "114506": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "治疗加成提升 <color style='color:#99FFFF;'>10%</color> / <color style='color:#99FFFF;'>12.5%</color> / <color style='color:#99FFFF;'>15%</color> / <color style='color:#99FFFF;'>17.5%</color> / <color style='color:#99FFFF;'>20%</color> ；普通攻击造成的伤害增加，增加值为装备该武器的角色生命值上限的 <color style='color:#99FFFF;'>1%</color> / <color style='color:#99FFFF;'>1.5%</color> / <color style='color:#99FFFF;'>2%</color> / <color style='color:#99FFFF;'>2.5%</color> / <color style='color:#99FFFF;'>3%</color> 。在施放元素爆发后的12秒内，普通攻击命中敌人时恢复0.6点元素能量，每0.1秒至多通过这种方式恢复一次元素能量。"
+                ]
+            }
+        }
     },
     "114509": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "施放元素战技时，将获得「神乐舞」的效果，使装备该武器的角色的元素战技造成的伤害提高 <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>15%</color> / <color style='color:#99FFFF;'>18%</color> / <color style='color:#99FFFF;'>21%</color> / <color style='color:#99FFFF;'>24%</color> ，该效果持续16秒，至多叠加3层。持有3层时，该角色获得 <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>15%</color> / <color style='color:#99FFFF;'>18%</color> / <color style='color:#99FFFF;'>21%</color> / <color style='color:#99FFFF;'>24%</color> 所有元素伤害加成。"
+                ]
+            }
+        }
     },
     "114511": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "队伍中每个其他角色，都会依据元素类型与装备者相同与否，为装备者提供提升效果。相同：元素精通提升 <color style='color:#99FFFF;'>32</color> / <color style='color:#99FFFF;'>40</color> / <color style='color:#99FFFF;'>48</color> / <color style='color:#99FFFF;'>56</color> / <color style='color:#99FFFF;'>64</color> 点；不同：装备者元素类型的元素伤害加成提升 <color style='color:#99FFFF;'>10%</color> / <color style='color:#99FFFF;'>14%</color> / <color style='color:#99FFFF;'>18%</color> / <color style='color:#99FFFF;'>22%</color> / <color style='color:#99FFFF;'>26%</color> 。上述提升效果每种至多叠加3层。此外，队伍中装备者以外的附近角色的元素精通提升 <color style='color:#99FFFF;'>40</color> / <color style='color:#99FFFF;'>42</color> / <color style='color:#99FFFF;'>44</color> / <color style='color:#99FFFF;'>46</color> / <color style='color:#99FFFF;'>48</color> 点，多件同名武器产生的此效果可以叠加。"
+                ]
+            }
+        }
     },
     "114512": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "普通攻击速度提升 <color style='color:#99FFFF;'>10%</color> / <color style='color:#99FFFF;'>12.5%</color> / <color style='color:#99FFFF;'>15%</color> / <color style='color:#99FFFF;'>17.5%</color> / <color style='color:#99FFFF;'>20%</color> ；施放元素战技后的14秒内：普通攻击造成的伤害每1秒提升 <color style='color:#99FFFF;'>4.8%</color> / <color style='color:#99FFFF;'>6%</color> / <color style='color:#99FFFF;'>7.2%</color> / <color style='color:#99FFFF;'>8.4%</color> / <color style='color:#99FFFF;'>9.6%</color> ；普通攻击命中敌人后，普通攻击造成的伤害提升 <color style='color:#99FFFF;'>9.6%</color> / <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>14.4%</color> / <color style='color:#99FFFF;'>16.8%</color> / <color style='color:#99FFFF;'>19.2%</color> ，该效果每0.3秒至多触发1次。持续期间内，普通攻击造成的伤害至多通过上述效果提升至 <color style='color:#99FFFF;'>48%</color> / <color style='color:#99FFFF;'>60%</color> / <color style='color:#99FFFF;'>72%</color> / <color style='color:#99FFFF;'>84%</color> / <color style='color:#99FFFF;'>96%</color> 。角色退场时将移除效果，再次施放元素战技时会先移除原有的效果。"
+                ]
+            }
+        }
     },
     "114513": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "攻击力提升 <color style='color:#99FFFF;'>16%</color> / <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>24%</color> / <color style='color:#99FFFF;'>28%</color> / <color style='color:#99FFFF;'>32%</color> 。当前生命值提升或降低时，普通攻击造成的伤害提升 <color style='color:#99FFFF;'>16%</color> / <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>24%</color> / <color style='color:#99FFFF;'>28%</color> / <color style='color:#99FFFF;'>32%</color> ，重击造成的伤害提升 <color style='color:#99FFFF;'>14%</color> / <color style='color:#99FFFF;'>17.5%</color> / <color style='color:#99FFFF;'>21%</color> / <color style='color:#99FFFF;'>24.5%</color> / <color style='color:#99FFFF;'>28%</color> 。该效果持续4秒，至多叠加3层，每0.3秒至多触发一次；处于叠加3层的状态下时，攻击速度提升 <color style='color:#99FFFF;'>8%</color> / <color style='color:#99FFFF;'>10%</color> / <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>14%</color> / <color style='color:#99FFFF;'>16%</color> 。"
+                ]
+            }
+        }
     },
     "114514": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "生命值提升 <color style='color:#99FFFF;'>16%</color> / <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>24%</color> / <color style='color:#99FFFF;'>28%</color> / <color style='color:#99FFFF;'>32%</color> 。当前生命值提升或降低时，重击造成的伤害提升 <color style='color:#99FFFF;'>14%</color> / <color style='color:#99FFFF;'>18%</color> / <color style='color:#99FFFF;'>22%</color> / <color style='color:#99FFFF;'>26%</color> / <color style='color:#99FFFF;'>30%</color> 。该效果持续4秒，至多叠加3次，每0.3秒至多触发一次；叠加至3层或3层的持续时间刷新时，恢复 <color style='color:#99FFFF;'>8</color> / <color style='color:#99FFFF;'>9</color> / <color style='color:#99FFFF;'>10</color> / <color style='color:#99FFFF;'>11</color> / <color style='color:#99FFFF;'>12</color> 点元素能量，每12秒至多通过这种方式恢复一次元素能量。"
+                ]
+            }
+        }
     },
     "115301": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "对处于水元素或火元素影响下的敌人，造成的伤害提高 <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>15%</color> / <color style='color:#99FFFF;'>18%</color> / <color style='color:#99FFFF;'>21%</color> / <color style='color:#99FFFF;'>24%</color> 。"
+                ]
+            }
+        }
     },
     "115302": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "针对要害造成的伤害提升 <color style='color:#99FFFF;'>24%</color> / <color style='color:#99FFFF;'>30%</color> / <color style='color:#99FFFF;'>36%</color> / <color style='color:#99FFFF;'>42%</color> / <color style='color:#99FFFF;'>48%</color> 。"
+                ]
+            }
+        }
     },
     "115303": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "击败敌人时，恢复 <color style='color:#99FFFF;'>8%</color> / <color style='color:#99FFFF;'>10%</color> / <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>14%</color> / <color style='color:#99FFFF;'>16%</color> 生命值。"
+                ]
+            }
+        }
     },
     "115304": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "普通攻击与重击的箭矢若在发射后的0.3秒内击中敌人，则造成的伤害增加 <color style='color:#99FFFF;'>36%</color> / <color style='color:#99FFFF;'>42%</color> / <color style='color:#99FFFF;'>48%</color> / <color style='color:#99FFFF;'>54%</color> / <color style='color:#99FFFF;'>60%</color> ；否则，造成的伤害下降10%。"
+                ]
+            }
+        }
     },
     "115305": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "重击若命中要害，则额外造成 <color style='color:#99FFFF;'>100%</color> / <color style='color:#99FFFF;'>125%</color> / <color style='color:#99FFFF;'>150%</color> / <color style='color:#99FFFF;'>175%</color> / <color style='color:#99FFFF;'>200%</color> 攻击力的伤害，该伤害必定暴击。此效果每10秒只能触发一次。"
+                ]
+            }
+        }
     },
     "115306": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "对遗迹机关类敌人：造成的伤害提高 <color style='color:#99FFFF;'>40%</color> / <color style='color:#99FFFF;'>50%</color> / <color style='color:#99FFFF;'>60%</color> / <color style='color:#99FFFF;'>70%</color> / <color style='color:#99FFFF;'>80%</color> 。"
+                ]
+            }
+        }
     },
     "115401": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "攻击造成暴击时，有 <color style='color:#99FFFF;'>60%</color> / <color style='color:#99FFFF;'>70%</color> / <color style='color:#99FFFF;'>80%</color> / <color style='color:#99FFFF;'>90%</color> / <color style='color:#99FFFF;'>100%</color> 的几率产生少量元素微粒，能为角色恢复6点元素能量。该效果每 <color style='color:#99FFFF;'>12</color> / <color style='color:#99FFFF;'>10.5</color> / <color style='color:#99FFFF;'>9</color> / <color style='color:#99FFFF;'>7.5</color> / <color style='color:#99FFFF;'>6</color> 秒只能触发一次。"
+                ]
+            }
+        }
     },
     "115402": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "元素战技与元素爆发的伤害提高 <color style='color:#99FFFF;'>24%</color> / <color style='color:#99FFFF;'>30%</color> / <color style='color:#99FFFF;'>36%</color> / <color style='color:#99FFFF;'>42%</color> / <color style='color:#99FFFF;'>48%</color> 。"
+                ]
+            }
+        }
     },
     "115403": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "元素战技造成伤害时，有 <color style='color:#99FFFF;'>40%</color> / <color style='color:#99FFFF;'>50%</color> / <color style='color:#99FFFF;'>60%</color> / <color style='color:#99FFFF;'>70%</color> / <color style='color:#99FFFF;'>80%</color> 的概率重置该技能的冷却时间，该效果每 <color style='color:#99FFFF;'>30</color> / <color style='color:#99FFFF;'>26</color> / <color style='color:#99FFFF;'>22</color> / <color style='color:#99FFFF;'>19</color> / <color style='color:#99FFFF;'>16</color> 秒只能触发一次。"
+                ]
+            }
+        }
     },
     "115404": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "攻击造成伤害时，暴击率提升 <color style='color:#99FFFF;'>8%</color> / <color style='color:#99FFFF;'>10%</color> / <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>14%</color> / <color style='color:#99FFFF;'>16%</color> ，最多堆叠5次。攻击造成暴击后，移除已有的专注效果。"
+                ]
+            }
+        }
     },
     "115405": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "普通攻击造成的伤害提升 <color style='color:#99FFFF;'>40%</color> / <color style='color:#99FFFF;'>50%</color> / <color style='color:#99FFFF;'>60%</color> / <color style='color:#99FFFF;'>70%</color> / <color style='color:#99FFFF;'>80%</color> ，重击造成的伤害下降10%。"
+                ]
+            }
+        }
     },
     "115406": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "重击若命中要害，则提升10%移动速度与 <color style='color:#99FFFF;'>36%</color> / <color style='color:#99FFFF;'>45%</color> / <color style='color:#99FFFF;'>54%</color> / <color style='color:#99FFFF;'>63%</color> / <color style='color:#99FFFF;'>72%</color> 攻击力，持续10秒。"
+                ]
+            }
+        }
     },
     "115407": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "普通攻击与重击命中时，提升 <color style='color:#99FFFF;'>4%</color> / <color style='color:#99FFFF;'>5%</color> / <color style='color:#99FFFF;'>6%</color> / <color style='color:#99FFFF;'>7%</color> / <color style='color:#99FFFF;'>8%</color> 攻击力与 <color style='color:#99FFFF;'>1.2%</color> / <color style='color:#99FFFF;'>1.5%</color> / <color style='color:#99FFFF;'>1.8%</color> / <color style='color:#99FFFF;'>2.1%</color> / <color style='color:#99FFFF;'>2.4%</color> 普通攻击速度。该效果持续6秒，最多可以叠加4层，每0.3秒只能触发一次。"
+                ]
+            }
+        }
     },
     "115408": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "击败敌人后，攻击力提升 <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>15%</color> / <color style='color:#99FFFF;'>18%</color> / <color style='color:#99FFFF;'>21%</color> / <color style='color:#99FFFF;'>24%</color> ，持续30秒。该效果至多叠加3层，每层持续时间独立。"
+                ]
+            }
+        }
     },
     "115409": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "普通攻击与重击命中时，有50%几率生成一个风之眼，持续吸引周围敌人，并对其中的敌人每0.5秒造成 <color style='color:#99FFFF;'>40%</color> / <color style='color:#99FFFF;'>50%</color> / <color style='color:#99FFFF;'>60%</color> / <color style='color:#99FFFF;'>70%</color> / <color style='color:#99FFFF;'>80%</color> 攻击的伤害。该效果持续4秒，每 <color style='color:#99FFFF;'>14</color> / <color style='color:#99FFFF;'>13</color> / <color style='color:#99FFFF;'>12</color> / <color style='color:#99FFFF;'>11</color> / <color style='color:#99FFFF;'>10</color> 秒至多触发一次。"
+                ]
+            }
+        }
     },
     "115410": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "装备该武器的角色处于队伍后台时，每1秒角色造成的伤害提升 <color style='color:#99FFFF;'>2%</color> / <color style='color:#99FFFF;'>2.5%</color> / <color style='color:#99FFFF;'>3%</color> / <color style='color:#99FFFF;'>3.5%</color> / <color style='color:#99FFFF;'>4%</color> ，最多通过这种方式获得 <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>25%</color> / <color style='color:#99FFFF;'>30%</color> / <color style='color:#99FFFF;'>35%</color> / <color style='color:#99FFFF;'>40%</color> 的伤害提升；在场上超过4秒后，上述伤害提升效果每1秒会流失 <color style='color:#99FFFF;'>4%</color> / <color style='color:#99FFFF;'>5%</color> / <color style='color:#99FFFF;'>6%</color> / <color style='color:#99FFFF;'>7%</color> / <color style='color:#99FFFF;'>8%</color> ，直到降低至0%。"
+                ]
+            }
+        }
     },
     "115411": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "具有夕暮、流霞、朝晖三种状态，分别能使造成的伤害提升 <color style='color:#99FFFF;'>6%/10%/14%</color> / <color style='color:#99FFFF;'>7.5%/12.5%/17.5%</color> / <color style='color:#99FFFF;'>9%/15%/21%</color> / <color style='color:#99FFFF;'>10.5%/17.5%/24.5%</color> / <color style='color:#99FFFF;'>12%/20%/28%</color> 。攻击命中敌人后，将转换为下一种状态，每7秒至多转换一次状态。装备该武器的角色处于队伍后台时该效果依旧能触发转换。"
+                ]
+            }
+        }
     },
     "115412": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "普通攻击命中敌人后的5秒内，元素战技造成的伤害提升 <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>25%</color> / <color style='color:#99FFFF;'>30%</color> / <color style='color:#99FFFF;'>35%</color> / <color style='color:#99FFFF;'>40%</color> ；元素战技命中敌人后的5秒内，普通攻击造成的伤害提升 <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>25%</color> / <color style='color:#99FFFF;'>30%</color> / <color style='color:#99FFFF;'>35%</color> / <color style='color:#99FFFF;'>40%</color> 。"
+                ]
+            }
+        }
     },
     "115413": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "施放元素战技时，获得风之花的悠古愿望加持，攻击力提升 <color style='color:#99FFFF;'>16%</color> / <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>24%</color> / <color style='color:#99FFFF;'>28%</color> / <color style='color:#99FFFF;'>32%</color> ，持续6秒。"
+                ]
+            }
+        }
     },
     "115414": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "普通攻击造成的伤害提升 <color style='color:#99FFFF;'>16%</color> / <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>24%</color> / <color style='color:#99FFFF;'>28%</color> / <color style='color:#99FFFF;'>32%</color> ，重击造成的伤害提升 <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>15%</color> / <color style='color:#99FFFF;'>18%</color> / <color style='color:#99FFFF;'>21%</color> / <color style='color:#99FFFF;'>24%</color> 。当装备该武器的角色元素能量等于100%时，这个效果提升100%。"
+                ]
+            }
+        }
     },
     "115415": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    " <color style='color:#99FFFF;'>仅在以下平台生效：</color> <br> <color style='color:#99FFFF;'>\"PlayStation Network\"</color> <br>对敌人造成冰元素伤害后，普通攻击与重击造成的伤害提高10%，该效果持续6秒，至多叠加2次；此外，埃洛伊装备掠食者时，攻击力提升66点。"
+                ]
+            }
+        }
     },
     "115416": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "队伍中所有角色的元素能量上限的总和，每1点能使装备此武器的角色的元素爆发造成的伤害提高 <color style='color:#99FFFF;'>0.12%</color> / <color style='color:#99FFFF;'>0.15%</color> / <color style='color:#99FFFF;'>0.18%</color> / <color style='color:#99FFFF;'>0.21%</color> / <color style='color:#99FFFF;'>0.24%</color> ，通过这种方式，元素爆发造成的伤害至多提高 <color style='color:#99FFFF;'>40%</color> / <color style='color:#99FFFF;'>50%</color> / <color style='color:#99FFFF;'>60%</color> / <color style='color:#99FFFF;'>70%</color> / <color style='color:#99FFFF;'>80%</color> 。"
+                ]
+            }
+        }
     },
     "115417": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "施放元素战技或元素爆发时，将获得「森林教诲」的效果，元素精通提升 <color style='color:#99FFFF;'>60</color> / <color style='color:#99FFFF;'>80</color> / <color style='color:#99FFFF;'>100</color> / <color style='color:#99FFFF;'>120</color> / <color style='color:#99FFFF;'>140</color> 点，持续12秒。该效果将在切换角色时移除。森林教诲的持续时间结束或被移除时，将对附近一名敌人造成 <color style='color:#99FFFF;'>100%</color> / <color style='color:#99FFFF;'>120%</color> / <color style='color:#99FFFF;'>140%</color> / <color style='color:#99FFFF;'>160%</color> / <color style='color:#99FFFF;'>180%</color> 攻击力的伤害。森林教诲每20秒至多触发一次。"
+                ]
+            }
+        }
     },
     "115418": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "施放元素战技后，将触发「沿洄」效果，在攻击命中敌人时造成 <color style='color:#99FFFF;'>80%</color> / <color style='color:#99FFFF;'>100%</color> / <color style='color:#99FFFF;'>120%</color> / <color style='color:#99FFFF;'>140%</color> / <color style='color:#99FFFF;'>160%</color> 攻击力的范围伤害，该效果将在15秒或触发3次范围伤害后移除。每2秒至多通过这种方式造成一次范围伤害，每12秒至多触发一次沿洄。"
+                ]
+            }
+        }
     },
     "115419": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "重击命中敌人后的6秒内，角色元素精通提升 <color style='color:#99FFFF;'>40</color> / <color style='color:#99FFFF;'>50</color> / <color style='color:#99FFFF;'>60</color> / <color style='color:#99FFFF;'>70</color> / <color style='color:#99FFFF;'>80</color> 点。该效果至多叠加2层，每0.5秒至多触发一次。"
+                ]
+            }
+        }
     },
     "115424": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "重击命中敌人后，会向命中的敌人降下阳炎矢，造成攻击力 <color style='color:#99FFFF;'>60%</color> / <color style='color:#99FFFF;'>75%</color> / <color style='color:#99FFFF;'>90%</color> / <color style='color:#99FFFF;'>105%</color> / <color style='color:#99FFFF;'>120%</color> 的伤害，并为受到阳炎矢伤害的敌人施加持续10秒的灼心效果。装备者的重击对处于灼心状态下的敌人造成的伤害提升 <color style='color:#99FFFF;'>28%</color> / <color style='color:#99FFFF;'>35%</color> / <color style='color:#99FFFF;'>42%</color> / <color style='color:#99FFFF;'>49%</color> / <color style='color:#99FFFF;'>56%</color> 。阳炎矢每10秒至多触发一次。"
+                ]
+            }
+        }
     },
     "115425": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "受到治疗后，造成的伤害提升 <color style='color:#99FFFF;'>16%</color> / <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>24%</color> / <color style='color:#99FFFF;'>28%</color> / <color style='color:#99FFFF;'>32%</color> ，持续8秒。角色处于队伍后台也能触发。"
+                ]
+            }
+        }
     },
     "115427": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "受到治疗或进行治疗时，将赋予一枚团结标记，持续30秒，至多拥有三枚团结标记。施放元素战技或元素爆发时，将消耗所有的团结标记，产生持续10秒的「抗争」效果：每枚消耗的团结标记提高 <color style='color:#99FFFF;'>3%</color> / <color style='color:#99FFFF;'>4%</color> / <color style='color:#99FFFF;'>5%</color> / <color style='color:#99FFFF;'>6%</color> / <color style='color:#99FFFF;'>7%</color> 攻击力与 <color style='color:#99FFFF;'>7%</color> / <color style='color:#99FFFF;'>8.5%</color> / <color style='color:#99FFFF;'>10%</color> / <color style='color:#99FFFF;'>11.5%</color> / <color style='color:#99FFFF;'>13%</color> 所有元素伤害加成。每15秒至多触发一次抗争效果；角色处于队伍后台时也能获得团结标记。"
+                ]
+            }
+        }
     },
     "115501": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "暴击伤害提高 <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>25%</color> / <color style='color:#99FFFF;'>30%</color> / <color style='color:#99FFFF;'>35%</color> / <color style='color:#99FFFF;'>40%</color> ；攻击命中时有 <color style='color:#99FFFF;'>60%</color> / <color style='color:#99FFFF;'>70%</color> / <color style='color:#99FFFF;'>80%</color> / <color style='color:#99FFFF;'>90%</color> / <color style='color:#99FFFF;'>100%</color> 概率造成125%攻击力的小范围物理伤害，该效果每 <color style='color:#99FFFF;'>4</color> / <color style='color:#99FFFF;'>3.5</color> / <color style='color:#99FFFF;'>3</color> / <color style='color:#99FFFF;'>2.5</color> / <color style='color:#99FFFF;'>2</color> 秒只能触发一次。"
+                ]
+            }
+        }
     },
     "115502": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "普通攻击与重击造成的伤害提升 <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>15%</color> / <color style='color:#99FFFF;'>18%</color> / <color style='color:#99FFFF;'>21%</color> / <color style='color:#99FFFF;'>24%</color> ；普通攻击与重击的箭矢发射后每经过0.1秒，伤害还会提升 <color style='color:#99FFFF;'>8%</color> / <color style='color:#99FFFF;'>10%</color> / <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>14%</color> / <color style='color:#99FFFF;'>16%</color> ，至多提升5次。"
+                ]
+            }
+        }
     },
     "115503": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "飘游风中的「千年的大乐章」的一部分。元素精通提高 <color style='color:#99FFFF;'>60</color> / <color style='color:#99FFFF;'>75</color> / <color style='color:#99FFFF;'>90</color> / <color style='color:#99FFFF;'>105</color> / <color style='color:#99FFFF;'>120</color> 点；元素战技或元素爆发命中敌人时，角色获得一枚追思之符，每0.2秒内至多触发一次，角色处于队伍后台也能触发。拥有4枚追思之符时，将消耗所有追思之符，使附近的队伍中所有角色获得持续12秒的「千年的大乐章 · 别离之歌」效果：元素精通提高 <color style='color:#99FFFF;'>100</color> / <color style='color:#99FFFF;'>125</color> / <color style='color:#99FFFF;'>150</color> / <color style='color:#99FFFF;'>175</color> / <color style='color:#99FFFF;'>200</color> 点，攻击力提升 <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>25%</color> / <color style='color:#99FFFF;'>30%</color> / <color style='color:#99FFFF;'>35%</color> / <color style='color:#99FFFF;'>40%</color> 。触发后20秒内，无法再次获得追思之符。「千年的大乐章」触发的多种数值效果中，同类数值效果不可叠加。"
+                ]
+            }
+        }
     },
     "115507": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "元素战技和元素爆发造成的伤害提高 <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>15%</color> / <color style='color:#99FFFF;'>18%</color> / <color style='color:#99FFFF;'>21%</color> / <color style='color:#99FFFF;'>24%</color> ；普通攻击、重击、元素战技或元素爆发命中敌人后，将产生1层持续12秒的「白夜极星」效果。处于1/2/3/4层「白夜极星」效果下时，攻击力将提高 <color style='color:#99FFFF;'>10/20/30/48%</color> / <color style='color:#99FFFF;'>12.5/25/37.5/60%</color> / <color style='color:#99FFFF;'>15/30/45/72%</color> / <color style='color:#99FFFF;'>17.5/35/52.5/84%</color> / <color style='color:#99FFFF;'>20/40/60/96%</color> 。由普通攻击、重击、元素战技或元素爆发产生的「白夜极星」将分别独立存在。"
+                ]
+            }
+        }
     },
     "115508": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "生命值提升 <color style='color:#99FFFF;'>16%</color> / <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>24%</color> / <color style='color:#99FFFF;'>28%</color> / <color style='color:#99FFFF;'>32%</color> 。周围存在敌人时，装备该武器的角色造成的伤害都会提升 <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>25%</color> / <color style='color:#99FFFF;'>30%</color> / <color style='color:#99FFFF;'>35%</color> / <color style='color:#99FFFF;'>40%</color> ，不论该角色处于场上或是处于队伍后台。"
+                ]
+            }
+        }
     },
     "115509": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "攻击力提高 <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>25%</color> / <color style='color:#99FFFF;'>30%</color> / <color style='color:#99FFFF;'>35%</color> / <color style='color:#99FFFF;'>40%</color> ，并能获得「飞雷之巴印」的威势。飞雷之巴印：持有1/2/3层飞雷之巴印时，普通攻击造成的伤害提高 <color style='color:#99FFFF;'>12/24/40%</color> / <color style='color:#99FFFF;'>15/30/50%</color> / <color style='color:#99FFFF;'>18/36/60%</color> / <color style='color:#99FFFF;'>21/42/70%</color> / <color style='color:#99FFFF;'>24/48/80%</color> 。在下列情况下，角色将各获得1层飞雷之巴印：普通攻击造成伤害时，持续5秒；施放元素战技时，持续10秒；此外，角色元素能量低于100%时，将获得1层飞雷之巴印，此飞雷之巴印会在角色的元素能量充满时消失。每层飞雷之巴印的持续时间独立计算。"
+                ]
+            }
+        }
     },
     "115511": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "获得 <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>15%</color> / <color style='color:#99FFFF;'>18%</color> / <color style='color:#99FFFF;'>21%</color> / <color style='color:#99FFFF;'>24%</color> 所有元素伤害加成。重击命中敌人后，将获得「无休止的狩猎」：重击造成的伤害值提高，提高值相当于元素精通数值的 <color style='color:#99FFFF;'>160%</color> / <color style='color:#99FFFF;'>200%</color> / <color style='color:#99FFFF;'>240%</color> / <color style='color:#99FFFF;'>280%</color> / <color style='color:#99FFFF;'>320%</color> 。该效果将在生效12次或10秒后消失，每12秒至多获得一次无休止的狩猎。"
+                ]
+            }
+        }
     },
     "115512": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "重击造成的伤害提升 <color style='color:#99FFFF;'>16%</color> / <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>24%</color> / <color style='color:#99FFFF;'>28%</color> / <color style='color:#99FFFF;'>32%</color> ；队伍中每存在一位与装备者元素类型相同的角色（包括装备者自身），将获得1层「手法」效果；每存在一位元素类型不同的角色，将获得1层「演技」效果。处于1/2/3层及以上「手法」效果下时，攻击力提升 <color style='color:#99FFFF;'>16%/32%/48%</color> / <color style='color:#99FFFF;'>20%/40%/60%</color> / <color style='color:#99FFFF;'>24%/48%/72%</color> / <color style='color:#99FFFF;'>28%/56%/84%</color> / <color style='color:#99FFFF;'>32%/64%/96%</color> ；处于1/2/3层及以上「演技」效果下时，移动速度提升 <color style='color:#99FFFF;'>4%/7%/10%</color> / <color style='color:#99FFFF;'>6%/9%/12%</color> / <color style='color:#99FFFF;'>8%/11%/14%</color> / <color style='color:#99FFFF;'>10%/13%/16%</color> / <color style='color:#99FFFF;'>12%/15%/18%</color> 。"
+                ]
+            }
+        }
     },
     "112426": {
-        "Ver": {}
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "攻击力提升 <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>15%</color> / <color style='color:#99FFFF;'>18%</color> / <color style='color:#99FFFF;'>21%</color> / <color style='color:#99FFFF;'>24%</color> 。不仅如此！海沫村中曾蒙你帮助的美露莘们的声援心意充满了力量，依照她们的数目，攻击力至多进一步提升 <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>15%</color> / <color style='color:#99FFFF;'>18%</color> / <color style='color:#99FFFF;'>21%</color> / <color style='color:#99FFFF;'>24%</color> 。"
+                ]
+            }
+        }
     },
     "112512": {
         "Ver": {
-            "6": {
+            "L": {
                 "Affix": [
                     "攻击力提升 <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>25%</color> / <color style='color:#99FFFF;'>30%</color> / <color style='color:#99FFFF;'>35%</color> / <color style='color:#99FFFF;'>40%</color> ；队伍中的角色获取结晶反应产生的晶片时，会为装备者赋予1枚「约印」，使元素战技造成的伤害提升 <color style='color:#99FFFF;'>18%</color> / <color style='color:#99FFFF;'>22.5%</color> / <color style='color:#99FFFF;'>27%</color> / <color style='color:#99FFFF;'>31.5%</color> / <color style='color:#99FFFF;'>36%</color> ，约印持续15秒，至多同时持有2枚。所有约印将在装备者的元素战技造成伤害后的0.2秒后移除。"
                 ]
@@ -20138,10 +20881,10 @@ var _WeaponAffixPConfig = {
             "2": {
                 "Affix": [
                     "装备者下落攻击命中敌人后，队伍中附近的所有角色下落攻击造成的伤害提高 <color style='color:#99FFFF;'>28%</color> / <color style='color:#99FFFF;'>41%</color> / <color style='color:#99FFFF;'>54%</color> / <color style='color:#99FFFF;'>67%</color> / <color style='color:#99FFFF;'>80%</color> ，持续20秒；队伍中附近的其他角色的下落攻击命中敌人时，为装备者恢复 <color style='color:#99FFFF;'>2.5</color> / <color style='color:#99FFFF;'>2.75</color> / <color style='color:#99FFFF;'>3</color> / <color style='color:#99FFFF;'>3.25</color> / <color style='color:#99FFFF;'>3.5</color> 点元素能量，每0.7秒至多通过这种方式恢复一次元素能量。",
-                    "",
-                    "",
-                    "",
-                    ""
+                    "After the equipping character hits an opponent with a Plunging Attack, all nearby party members' Plunging Attacks deal 41% increased DMG for 20s. When other nearby party members hit opponents with Plunging Attacks, they will restore 2.75 Energy to the equipping character. Energy can be restored this way every 0.7s.",
+                    "After the equipping character hits an opponent with a Plunging Attack, all nearby party members' Plunging Attacks deal 54% increased DMG for 20s. When other nearby party members hit opponents with Plunging Attacks, they will restore 3 Energy to the equipping character. Energy can be restored this way every 0.7s.",
+                    "After the equipping character hits an opponent with a Plunging Attack, all nearby party members' Plunging Attacks deal 67% increased DMG for 20s. When other nearby party members hit opponents with Plunging Attacks, they will restore 3.25 Energy to the equipping character. Energy can be restored this way every 0.7s.",
+                    "After the equipping character hits an opponent with a Plunging Attack, all nearby party members' Plunging Attacks deal 80% increased DMG for 20s. When other nearby party members hit opponents with Plunging Attacks, they will restore 3.5 Energy to the equipping character. Energy can be restored this way every 0.7s."
                 ]
             },
             "3": {
@@ -20155,6 +20898,11 @@ var _WeaponAffixPConfig = {
                 ]
             },
             "5": {
+                "Affix": [
+                    "装备者下落攻击命中敌人后，队伍中附近的所有角色下落攻击造成的伤害提高 <color style='color:#99FFFF;'>28%</color> / <color style='color:#99FFFF;'>41%</color> / <color style='color:#99FFFF;'>54%</color> / <color style='color:#99FFFF;'>67%</color> / <color style='color:#99FFFF;'>80%</color> ，持续20秒；队伍中附近的角色的下落攻击命中敌人时，为装备者恢复 <color style='color:#99FFFF;'>2.5</color> / <color style='color:#99FFFF;'>2.75</color> / <color style='color:#99FFFF;'>3</color> / <color style='color:#99FFFF;'>3.25</color> / <color style='color:#99FFFF;'>3.5</color> 点元素能量，每0.7秒至多通过这种方式恢复一次元素能量，装备者处于队伍后台时依然能通过这种方式恢复元素能量。"
+                ]
+            },
+            "L": {
                 "Affix": [
                     "装备者下落攻击命中敌人后，队伍中附近的所有角色下落攻击造成的伤害提高 <color style='color:#99FFFF;'>28%</color> / <color style='color:#99FFFF;'>41%</color> / <color style='color:#99FFFF;'>54%</color> / <color style='color:#99FFFF;'>67%</color> / <color style='color:#99FFFF;'>80%</color> ，持续20秒；队伍中附近的角色的下落攻击命中敌人时，为装备者恢复 <color style='color:#99FFFF;'>2.5</color> / <color style='color:#99FFFF;'>2.75</color> / <color style='color:#99FFFF;'>3</color> / <color style='color:#99FFFF;'>3.25</color> / <color style='color:#99FFFF;'>3.5</color> 点元素能量，每0.7秒至多通过这种方式恢复一次元素能量，装备者处于队伍后台时依然能通过这种方式恢复元素能量。"
                 ]

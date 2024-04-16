@@ -45981,12 +45981,12 @@ var _AvatarAttackConfig = {
     "Chongyun": {
         "AttackList": [
             {
-                "Skill": "",
+                "Skill": "IceBlades",
                 "Shape": {
                     "Type": "Single",
                     "Size": []
                 },
-                "AtkTag": "",
+                "AtkTag": "IceBlades",
                 "AttTag": "",
                 "AttGrp": "独立",
                 "Element": "Ice",
@@ -46577,14 +46577,14 @@ var _AvatarAttackConfig = {
                 "AttackType": "Default"
             },
             {
-                "Skill": "",
+                "Skill": "Collei_Constellation_6",
                 "Shape": {
                     "Type": "Sphere",
                     "Size": [
                         4.0
                     ]
                 },
-                "AtkTag": "",
+                "AtkTag": "Collei_Constellation_6",
                 "AttTag": "",
                 "AttGrp": "独立",
                 "Element": "Grass",
@@ -47786,12 +47786,12 @@ var _AvatarAttackConfig = {
                 "AttackType": "Range"
             },
             {
-                "Skill": "",
+                "Skill": "Dehya_LoanDamage",
                 "Shape": {
                     "Type": "Single",
                     "Size": []
                 },
-                "AtkTag": "",
+                "AtkTag": "Dehya_LoanDamage",
                 "AttTag": "",
                 "AttGrp": "独立",
                 "Element": "Phys",
@@ -49374,14 +49374,14 @@ var _AvatarAttackConfig = {
                 "AttackType": "Default"
             },
             {
-                "Skill": "",
+                "Skill": "Constellation_2",
                 "Shape": {
                     "Type": "Sphere",
                     "Size": [
                         1.0
                     ]
                 },
-                "AtkTag": "",
+                "AtkTag": "Constellation_2",
                 "AttTag": "Constellation_2",
                 "AttGrp": "2.5s / 3次",
                 "Element": "Elec",
@@ -49402,7 +49402,7 @@ var _AvatarAttackConfig = {
                 "AttackType": "Default"
             },
             {
-                "Skill": "",
+                "Skill": "Dori_ChargingStation",
                 "Shape": {
                     "Type": "Cuboid",
                     "Size": [
@@ -49411,7 +49411,7 @@ var _AvatarAttackConfig = {
                         1.0
                     ]
                 },
-                "AtkTag": "",
+                "AtkTag": "Dori_ChargingStation",
                 "AttTag": "Dori_ChargingStation",
                 "AttGrp": "Dori_Elemental_Burst",
                 "Element": "Elec",
@@ -56052,7 +56052,7 @@ var _AvatarAttackConfig = {
                 "AttackType": "Melee"
             },
             {
-                "Skill": "",
+                "Skill": "FrozenTrap_IceReact",
                 "Shape": {
                     "Type": "Cylinder",
                     "Size": [
@@ -56060,7 +56060,7 @@ var _AvatarAttackConfig = {
                         0.6
                     ]
                 },
-                "AtkTag": "",
+                "AtkTag": "FrozenTrap_IceReact",
                 "AttTag": "",
                 "AttGrp": "独立",
                 "Element": "Ice",
@@ -56081,14 +56081,14 @@ var _AvatarAttackConfig = {
                 "AttackType": "Default"
             },
             {
-                "Skill": "",
+                "Skill": "FrozenTrap_IceReact",
                 "Shape": {
                     "Type": "Sphere",
                     "Size": [
                         1.0
                     ]
                 },
-                "AtkTag": "",
+                "AtkTag": "FrozenTrap_IceReact",
                 "AttTag": "",
                 "AttGrp": "独立",
                 "Element": "Ice",
@@ -56783,14 +56783,14 @@ var _AvatarAttackConfig = {
                 "AttackType": "Default"
             },
             {
-                "Skill": "",
+                "Skill": "Kaveh_ExtraStrike",
                 "Shape": {
                     "Type": "Sphere",
                     "Size": [
                         4.0
                     ]
                 },
-                "AtkTag": "",
+                "AtkTag": "Kaveh_ExtraStrike",
                 "AttTag": "",
                 "AttGrp": "独立",
                 "Element": "Grass",
@@ -57074,7 +57074,7 @@ var _AvatarAttackConfig = {
                 "AttackType": "Range"
             },
             {
-                "Skill": "",
+                "Skill": "Kazuha_ElementalArt_Mix_Detect",
                 "Shape": {
                     "Type": "Cylinder",
                     "Size": [
@@ -57082,7 +57082,7 @@ var _AvatarAttackConfig = {
                         4.0
                     ]
                 },
-                "AtkTag": "",
+                "AtkTag": "Kazuha_ElementalArt_Mix_Detect",
                 "AttTag": "",
                 "AttGrp": "独立",
                 "Element": "Phys",
@@ -57132,7 +57132,7 @@ var _AvatarAttackConfig = {
                 "AttackType": "Range"
             },
             {
-                "Skill": "",
+                "Skill": "Kazuha_ElementalArt_Mix_Detect",
                 "Shape": {
                     "Type": "Cylinder",
                     "Size": [
@@ -57140,7 +57140,7 @@ var _AvatarAttackConfig = {
                         4.0
                     ]
                 },
-                "AtkTag": "",
+                "AtkTag": "Kazuha_ElementalArt_Mix_Detect",
                 "AttTag": "",
                 "AttGrp": "独立",
                 "Element": "Phys",
@@ -57190,7 +57190,7 @@ var _AvatarAttackConfig = {
                 "AttackType": "Range"
             },
             {
-                "Skill": "",
+                "Skill": "Kazuha_ElementalBurst_Mix_Detect",
                 "Shape": {
                     "Type": "Cylinder",
                     "Size": [
@@ -57198,7 +57198,7 @@ var _AvatarAttackConfig = {
                         4.0
                     ]
                 },
-                "AtkTag": "",
+                "AtkTag": "Kazuha_ElementalBurst_Mix_Detect",
                 "AttTag": "",
                 "AttGrp": "独立",
                 "Element": "Phys",
@@ -57364,7 +57364,7 @@ var _AvatarAttackConfig = {
                 "AttackType": "Range"
             },
             {
-                "Skill": "",
+                "Skill": "Kazuha_ElementalBurst_Mix_Detect",
                 "Shape": {
                     "Type": "Cylinder",
                     "Size": [
@@ -57372,7 +57372,7 @@ var _AvatarAttackConfig = {
                         4.0
                     ]
                 },
-                "AtkTag": "",
+                "AtkTag": "Kazuha_ElementalBurst_Mix_Detect",
                 "AttTag": "",
                 "AttGrp": "独立",
                 "Element": "Phys",
@@ -57393,7 +57393,7 @@ var _AvatarAttackConfig = {
                 "AttackType": "Default"
             },
             {
-                "Skill": "",
+                "Skill": "FallingAttack_WindZone",
                 "Shape": {
                     "Type": "Cylinder",
                     "Size": [
@@ -57401,7 +57401,7 @@ var _AvatarAttackConfig = {
                         4.0
                     ]
                 },
-                "AtkTag": "",
+                "AtkTag": "FallingAttack_WindZone",
                 "AttTag": "",
                 "AttGrp": "独立",
                 "Element": "Phys",
@@ -58777,14 +58777,14 @@ var _AvatarAttackConfig = {
                 "AttackType": "Default"
             },
             {
-                "Skill": "",
+                "Skill": "CreateFunnel",
                 "Shape": {
                     "Type": "Sphere",
                     "Size": [
                         1.5
                     ]
                 },
-                "AtkTag": "",
+                "AtkTag": "CreateFunnel",
                 "AttTag": "Q组",
                 "AttGrp": "2.5s / 3次",
                 "Element": "Phys",
@@ -58979,14 +58979,14 @@ var _AvatarAttackConfig = {
     "Kokomi": {
         "AttackList": [
             {
-                "Skill": "",
+                "Skill": "ExtraBullet",
                 "Shape": {
                     "Type": "Sphere",
                     "Size": [
                         1.2
                     ]
                 },
-                "AtkTag": "",
+                "AtkTag": "ExtraBullet",
                 "AttTag": "",
                 "AttGrp": "独立",
                 "Element": "Water",
@@ -59816,14 +59816,14 @@ var _AvatarAttackConfig = {
                 "AttackType": "Melee"
             },
             {
-                "Skill": "",
+                "Skill": "ELementalArt",
                 "Shape": {
                     "Type": "Sphere",
                     "Size": [
                         0.8
                     ]
                 },
-                "AtkTag": "",
+                "AtkTag": "ELementalArt",
                 "AttTag": "",
                 "AttGrp": "独立",
                 "Element": "Wind",
@@ -60014,7 +60014,7 @@ var _AvatarAttackConfig = {
                 "AttackType": "Default"
             },
             {
-                "Skill": "",
+                "Skill": "Linette_ElementalBurst_Mix_Detect",
                 "Shape": {
                     "Type": "Cylinder",
                     "Size": [
@@ -60022,7 +60022,7 @@ var _AvatarAttackConfig = {
                         1.6
                     ]
                 },
-                "AtkTag": "",
+                "AtkTag": "Linette_ElementalBurst_Mix_Detect",
                 "AttTag": "",
                 "AttGrp": "独立",
                 "Element": "Phys",
@@ -60043,14 +60043,14 @@ var _AvatarAttackConfig = {
                 "AttackType": "Default"
             },
             {
-                "Skill": "",
+                "Skill": "ElementalBurst",
                 "Shape": {
                     "Type": "Sphere",
                     "Size": [
                         1.0
                     ]
                 },
-                "AtkTag": "",
+                "AtkTag": "ElementalBurst",
                 "AttTag": "ElementalBurst",
                 "AttGrp": "2.5s / 3次",
                 "Element": "Wind",
@@ -62560,14 +62560,14 @@ var _AvatarAttackConfig = {
                 "AttackType": "Default"
             },
             {
-                "Skill": "",
+                "Skill": "Elemental_Burst_Trigger",
                 "Shape": {
                     "Type": "Sphere",
                     "Size": [
                         10.0
                     ]
                 },
-                "AtkTag": "",
+                "AtkTag": "Elemental_Burst_Trigger",
                 "AttTag": "",
                 "AttGrp": "独立",
                 "Element": "Phys",
@@ -66514,14 +66514,14 @@ var _AvatarAttackConfig = {
                 "AttackType": "Melee"
             },
             {
-                "Skill": "",
+                "Skill": "UziExplode_Mix_Detect",
                 "Shape": {
                     "Type": "Sphere",
                     "Size": [
                         3.0
                     ]
                 },
-                "AtkTag": "",
+                "AtkTag": "UziExplode_Mix_Detect",
                 "AttTag": "",
                 "AttGrp": "独立",
                 "Element": "Phys",
@@ -66542,7 +66542,7 @@ var _AvatarAttackConfig = {
                 "AttackType": "Default"
             },
             {
-                "Skill": "",
+                "Skill": "Tornado_Drag_Detect",
                 "Shape": {
                     "Type": "Cuboid",
                     "Size": [
@@ -66551,7 +66551,7 @@ var _AvatarAttackConfig = {
                         7.0
                     ]
                 },
-                "AtkTag": "",
+                "AtkTag": "Tornado_Drag_Detect",
                 "AttTag": "",
                 "AttGrp": "独立",
                 "Element": "Phys",
@@ -66602,7 +66602,7 @@ var _AvatarAttackConfig = {
                 "AttackType": "Default"
             },
             {
-                "Skill": "",
+                "Skill": "Tornado_Mix_Detect",
                 "Shape": {
                     "Type": "Cuboid",
                     "Size": [
@@ -66611,7 +66611,7 @@ var _AvatarAttackConfig = {
                         7.0
                     ]
                 },
-                "AtkTag": "",
+                "AtkTag": "Tornado_Mix_Detect",
                 "AttTag": "",
                 "AttGrp": "独立",
                 "Element": "Phys",
@@ -68560,14 +68560,14 @@ var _AvatarAttackConfig = {
                 "AttackType": "Melee"
             },
             {
-                "Skill": "",
+                "Skill": "UziExplode_Mix_Detect",
                 "Shape": {
                     "Type": "Sphere",
                     "Size": [
                         3.0
                     ]
                 },
-                "AtkTag": "",
+                "AtkTag": "UziExplode_Mix_Detect",
                 "AttTag": "",
                 "AttGrp": "独立",
                 "Element": "Phys",
@@ -68588,7 +68588,7 @@ var _AvatarAttackConfig = {
                 "AttackType": "Default"
             },
             {
-                "Skill": "",
+                "Skill": "Tornado_Drag_Detect",
                 "Shape": {
                     "Type": "Cuboid",
                     "Size": [
@@ -68597,7 +68597,7 @@ var _AvatarAttackConfig = {
                         7.0
                     ]
                 },
-                "AtkTag": "",
+                "AtkTag": "Tornado_Drag_Detect",
                 "AttTag": "",
                 "AttGrp": "独立",
                 "Element": "Phys",
@@ -68648,7 +68648,7 @@ var _AvatarAttackConfig = {
                 "AttackType": "Default"
             },
             {
-                "Skill": "",
+                "Skill": "Tornado_Mix_Detect",
                 "Shape": {
                     "Type": "Cuboid",
                     "Size": [
@@ -68657,7 +68657,7 @@ var _AvatarAttackConfig = {
                         7.0
                     ]
                 },
-                "AtkTag": "",
+                "AtkTag": "Tornado_Mix_Detect",
                 "AttTag": "",
                 "AttGrp": "独立",
                 "Element": "Phys",
@@ -69333,7 +69333,7 @@ var _AvatarAttackConfig = {
     "Qin": {
         "AttackList": [
             {
-                "Skill": "",
+                "Skill": "VortexSmash_Detect",
                 "Shape": {
                     "Type": "Cuboid",
                     "Size": [
@@ -69342,7 +69342,7 @@ var _AvatarAttackConfig = {
                         2.0
                     ]
                 },
-                "AtkTag": "",
+                "AtkTag": "VortexSmash_Detect",
                 "AttTag": "",
                 "AttGrp": "独立",
                 "Element": "Phys",
@@ -69363,7 +69363,7 @@ var _AvatarAttackConfig = {
                 "AttackType": "Default"
             },
             {
-                "Skill": "",
+                "Skill": "VortexSmash_Detect_Short",
                 "Shape": {
                     "Type": "Cuboid",
                     "Size": [
@@ -69372,7 +69372,7 @@ var _AvatarAttackConfig = {
                         2.0
                     ]
                 },
-                "AtkTag": "",
+                "AtkTag": "VortexSmash_Detect_Short",
                 "AttTag": "",
                 "AttGrp": "独立",
                 "Element": "Phys",
@@ -69423,7 +69423,7 @@ var _AvatarAttackConfig = {
                 "AttackType": "Melee"
             },
             {
-                "Skill": "",
+                "Skill": "Qin_VortexSmash",
                 "Shape": {
                     "Type": "Cuboid",
                     "Size": [
@@ -69432,7 +69432,7 @@ var _AvatarAttackConfig = {
                         2.4
                     ]
                 },
-                "AtkTag": "",
+                "AtkTag": "Qin_VortexSmash",
                 "AttTag": "",
                 "AttGrp": "独立",
                 "Element": "Phys",
@@ -70432,14 +70432,14 @@ var _AvatarAttackConfig = {
                 "AttackType": "Melee"
             },
             {
-                "Skill": "",
+                "Skill": "ChargedBlade",
                 "Shape": {
                     "Type": "Cylinder",
                     "Size": [
                         1.5
                     ]
                 },
-                "AtkTag": "",
+                "AtkTag": "ChargedBlade",
                 "AttTag": "",
                 "AttGrp": "独立",
                 "Element": "Elec",
@@ -71390,12 +71390,12 @@ var _AvatarAttackConfig = {
                 "AttackType": "Default"
             },
             {
-                "Skill": "",
+                "Skill": "Sara_AttackUp_Detect",
                 "Shape": {
                     "Type": "Single",
                     "Size": []
                 },
-                "AtkTag": "",
+                "AtkTag": "Sara_AttackUp_Detect",
                 "AttTag": "",
                 "AttGrp": "独立",
                 "Element": "Phys",
@@ -71445,12 +71445,12 @@ var _AvatarAttackConfig = {
                 "AttackType": "Default"
             },
             {
-                "Skill": "",
+                "Skill": "Sara_AttackUp_Detect",
                 "Shape": {
                     "Type": "Single",
                     "Size": []
                 },
-                "AtkTag": "",
+                "AtkTag": "Sara_AttackUp_Detect",
                 "AttTag": "",
                 "AttGrp": "独立",
                 "Element": "Phys",
@@ -71529,12 +71529,12 @@ var _AvatarAttackConfig = {
                 "AttackType": "Default"
             },
             {
-                "Skill": "",
+                "Skill": "Sara_AttackUp_Detect",
                 "Shape": {
                     "Type": "Single",
                     "Size": []
                 },
-                "AtkTag": "",
+                "AtkTag": "Sara_AttackUp_Detect",
                 "AttTag": "",
                 "AttGrp": "独立",
                 "Element": "Phys",
@@ -72243,7 +72243,7 @@ var _AvatarAttackConfig = {
                 "AttackType": "Melee"
             },
             {
-                "Skill": "",
+                "Skill": "Sayu_ElementalArt_Mix_Detect",
                 "Shape": {
                     "Type": "Cylinder",
                     "Size": [
@@ -72251,7 +72251,7 @@ var _AvatarAttackConfig = {
                         1.5
                     ]
                 },
-                "AtkTag": "",
+                "AtkTag": "Sayu_ElementalArt_Mix_Detect",
                 "AttTag": "",
                 "AttGrp": "独立",
                 "Element": "Phys",
@@ -74778,7 +74778,7 @@ var _AvatarAttackConfig = {
                 "AttackType": "Default"
             },
             {
-                "Skill": "",
+                "Skill": "Hurricane_Mix_Detect",
                 "Shape": {
                     "Type": "Cuboid",
                     "Size": [
@@ -74787,7 +74787,7 @@ var _AvatarAttackConfig = {
                         5.0
                     ]
                 },
-                "AtkTag": "",
+                "AtkTag": "Hurricane_Mix_Detect",
                 "AttTag": "",
                 "AttGrp": "独立",
                 "Element": "Phys",
@@ -76988,7 +76988,7 @@ var _AvatarAttackConfig = {
                 "AttackType": "Default"
             },
             {
-                "Skill": "",
+                "Skill": "Hurricane_Mix_Detect",
                 "Shape": {
                     "Type": "Cuboid",
                     "Size": [
@@ -76997,7 +76997,7 @@ var _AvatarAttackConfig = {
                         5.0
                     ]
                 },
-                "AtkTag": "",
+                "AtkTag": "Hurricane_Mix_Detect",
                 "AttTag": "",
                 "AttGrp": "独立",
                 "Element": "Phys",
@@ -77734,7 +77734,7 @@ var _AvatarAttackConfig = {
                 "AttackType": "Default"
             },
             {
-                "Skill": "",
+                "Skill": "Elemental_Art_Detect",
                 "Shape": {
                     "Type": "Cylinder",
                     "Size": [
@@ -77742,7 +77742,7 @@ var _AvatarAttackConfig = {
                         8.0
                     ]
                 },
-                "AtkTag": "",
+                "AtkTag": "Elemental_Art_Detect",
                 "AttTag": "",
                 "AttGrp": "独立",
                 "Element": "Phys",
@@ -77821,14 +77821,14 @@ var _AvatarAttackConfig = {
                 "AttackType": "Range"
             },
             {
-                "Skill": "",
+                "Skill": "Wanderer_PermanentSkill_2",
                 "Shape": {
                     "Type": "Sphere",
                     "Size": [
                         1.0
                     ]
                 },
-                "AtkTag": "",
+                "AtkTag": "Wanderer_PermanentSkill_2",
                 "AttTag": "Wanderer_PermanentSkill_2",
                 "AttGrp": "Wanderer_PermanentSkill_2",
                 "Element": "Wind",
@@ -80051,7 +80051,7 @@ var _AvatarAttackConfig = {
                 "AttackType": "Melee"
             },
             {
-                "Skill": "",
+                "Skill": "PhantomShield_WaterReact",
                 "Shape": {
                     "Type": "Cylinder",
                     "Size": [
@@ -80059,7 +80059,7 @@ var _AvatarAttackConfig = {
                         1.0
                     ]
                 },
-                "AtkTag": "",
+                "AtkTag": "PhantomShield_WaterReact",
                 "AttTag": "",
                 "AttGrp": "独立",
                 "Element": "Water",
@@ -81722,12 +81722,12 @@ var _AvatarAttackConfig = {
                 "AttackType": "Range"
             },
             {
-                "Skill": "",
+                "Skill": "PermanentSkill_2",
                 "Shape": {
                     "Type": "Single",
                     "Size": []
                 },
-                "AtkTag": "",
+                "AtkTag": "PermanentSkill_2",
                 "AttTag": "",
                 "AttGrp": "独立",
                 "Element": "Phys",
@@ -81804,14 +81804,14 @@ var _AvatarAttackConfig = {
                 "AttackType": "Default"
             },
             {
-                "Skill": "",
+                "Skill": "Yaoyao_CheckAlliance",
                 "Shape": {
                     "Type": "Sphere",
                     "Size": [
                         1.5
                     ]
                 },
-                "AtkTag": "",
+                "AtkTag": "Yaoyao_CheckAlliance",
                 "AttTag": "",
                 "AttGrp": "独立",
                 "Element": "Phys",
@@ -81832,12 +81832,12 @@ var _AvatarAttackConfig = {
                 "AttackType": "Default"
             },
             {
-                "Skill": "",
+                "Skill": "PermanentSkill_2",
                 "Shape": {
                     "Type": "Single",
                     "Size": []
                 },
-                "AtkTag": "",
+                "AtkTag": "PermanentSkill_2",
                 "AttTag": "",
                 "AttGrp": "独立",
                 "Element": "Phys",
@@ -81914,14 +81914,14 @@ var _AvatarAttackConfig = {
                 "AttackType": "Default"
             },
             {
-                "Skill": "",
+                "Skill": "Yaoyao_Constellation_6",
                 "Shape": {
                     "Type": "Sphere",
                     "Size": [
                         4.0
                     ]
                 },
-                "AtkTag": "",
+                "AtkTag": "Yaoyao_Constellation_6",
                 "AttTag": "",
                 "AttGrp": "独立",
                 "Element": "Grass",
@@ -81942,14 +81942,14 @@ var _AvatarAttackConfig = {
                 "AttackType": "Default"
             },
             {
-                "Skill": "",
+                "Skill": "Yaoyao_CheckAlliance",
                 "Shape": {
                     "Type": "Sphere",
                     "Size": [
                         1.5
                     ]
                 },
-                "AtkTag": "",
+                "AtkTag": "Yaoyao_CheckAlliance",
                 "AttTag": "",
                 "AttGrp": "独立",
                 "Element": "Phys",
@@ -81970,14 +81970,14 @@ var _AvatarAttackConfig = {
                 "AttackType": "Default"
             },
             {
-                "Skill": "",
+                "Skill": "Yaoyao_Constellation_6",
                 "Shape": {
                     "Type": "Sphere",
                     "Size": [
                         4.0
                     ]
                 },
-                "AtkTag": "",
+                "AtkTag": "Yaoyao_Constellation_6",
                 "AttTag": "",
                 "AttGrp": "独立",
                 "Element": "Grass",
