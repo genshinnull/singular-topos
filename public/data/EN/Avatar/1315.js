@@ -1909,7 +1909,7 @@ var _avatarskilltree_ = {
             },
             "Tree3": {
                 "Name": "Point Blank",
-                "Desc": "",
+                "Desc": "<b><color style='color:#f29e38'>Translated by HomDGCat</color></b><br>When Pocket Trickshot is obtained via the Talent during Standoff, regenerates <b><color style='color:#f29e38'>10.0</color></b> Energy. This effect will also be triggered when obtaining Pocket Trickshot stacks that exceed the max.",
                 "Icon": "SkillIcon_1315_SkillTree3"
             }
         }
