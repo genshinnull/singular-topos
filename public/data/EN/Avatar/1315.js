@@ -1965,7 +1965,7 @@ var _avatarrank_ = {
         "v4": {
             "Rank": 2,
             "Name": "Milestonemonger",
-            "Desc": "",
+            "Desc": "<b><color style='color:#f29e38'>Translated by HomDGCat</color></b><br>When Pocket Trickshot is obtained via the Talent during Standoff, regenerates <b><color style='color:#f29e38'>1.0</color></b> Skill Point(s) and increases Break Effect by <b><color style='color:#f29e38'>30.0%</color></b>, lasting for <b><color style='color:#f29e38'>2.0</color></b> turn(s). This effect will be triggered up to <b><color style='color:#f29e38'>1.0</color></b> time(s), and will also be triggered when obtaining Pocket Trickshot stacks that exceed the max.",
             "Icon": "SkillIcon_1315_Rank2"
         }
     },
