@@ -4,9 +4,9 @@ var _data = [
     {
         "Ver": "2.2",
         "Talk": {
-            "Talk Options": 2527,
+            "Talk Options": 2528,
             "Sunday": 302,
-            "Firefly": 298,
+            "Firefly": 299,
             "March 7th": 214,
             "Pisce": 180,
             "Dr. Blues": 171,
