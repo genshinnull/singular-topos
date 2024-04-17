@@ -152,23 +152,34 @@ $(function () {
                         when: t.Tutorial && t.Tutorial.length
                     },
                     {
-                        div: {
-                            div: [
-                                {
-                                    img: function (k) {
-                                        return imgpre + 'images/tutorialpic/' + _tut[k.data].Img
-                                    },
-                                    class: 'tut_img'
-                                },
-                                {
-                                    p: function (k) {
-                                        return _tut[k.data].Desc
-                                    },
-                                    class: 'tut_p'
-                                }
-                            ],
-                            class: 'tut',
-                            data: t.Tutorial
+                        div: function (o) {
+                            if (!t.Tutorial) return
+                            t.Tutorial.forEach(function (l) {
+                                $(o.container).render({
+                                    p: _tut[l].Name,
+                                    style: {
+                                        width: '100%',
+                                        'font-weight': 'bold',
+                                        'text-align': 'center',
+                                        'font-size': '1.2em'
+                                    }
+                                })
+                                _tut[l].Tuts.forEach(function (m) {
+                                    $(o.container).render({
+                                        div: [
+                                            {
+                                                img: imgpre + 'images/tutorialpic/' + m.Img,
+                                                class: 'tut_img'
+                                            },
+                                            {
+                                                p: m.Desc.replaceAll("#", "</color>").replaceAll("@", "<color style='color:#f29e38;'>"),
+                                                class: 'tut_p'
+                                            }
+                                        ],
+                                        class: 'tut',
+                                    },)
+                                })
+                            })
                         },
                         class: 'event-tut fs-' + t._id,
                         style: {

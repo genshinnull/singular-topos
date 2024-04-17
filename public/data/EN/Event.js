@@ -6,24 +6,16 @@ var _event = [
         "Name": "New Hanu Games & The Clockie's Extras",
         "Ver": "2.1",
         "Tutorial": [
-            709001,
-            709101,
-            709102,
-            709103,
-            709201,
-            609501,
-            610301,
-            610401,
-            605201,
-            605202,
-            605203,
-            605204,
-            605301,
-            605401,
-            605402,
-            605403,
-            605404,
-            605501
+            7090,
+            7091,
+            7092,
+            6095,
+            6103,
+            6104,
+            6052,
+            6053,
+            6054,
+            6055
         ]
     },
     {
@@ -221,18 +213,7 @@ var _event = [
         ],
         "Ver": "2.2",
         "Tutorial": [
-            812001,
-            812002,
-            812101,
-            812102,
-            812103,
-            812104,
-            812105,
-            812106,
-            812201,
-            812202,
-            812203,
-            812204
+            8122
         ],
         "RD": {
             "236": 1,
@@ -264,23 +245,13 @@ var _event = [
         ],
         "Ver": "2.2",
         "Tutorial": [
-            814001,
-            814002,
-            814003,
-            814004,
-            814005,
-            814101,
-            814102,
-            814201,
-            814202,
-            814301,
-            814302,
-            814401,
-            814402,
-            814501,
-            814502,
-            814601,
-            814602
+            8140,
+            8141,
+            8142,
+            8143,
+            8144,
+            8145,
+            8146
         ],
         "RD": {
             "236": 0,
@@ -313,31 +284,18 @@ var _event = [
         ],
         "Ver": "2.1",
         "Tutorial": [
-            810001,
-            810002,
-            810003,
-            810101,
-            810102,
-            810201,
-            810202,
-            810301,
-            810302,
-            810401,
-            810402,
-            810501,
-            810502,
-            810601,
-            810602,
-            810701,
-            810702,
-            810801,
-            810802,
-            810901,
-            810902,
-            811101,
-            811102,
-            811201,
-            811202
+            8100,
+            8101,
+            8102,
+            8103,
+            8104,
+            8105,
+            8106,
+            8107,
+            8108,
+            8109,
+            8111,
+            8112
         ]
     },
     {
@@ -379,10 +337,7 @@ var _event = [
         ],
         "Ver": "2.1",
         "Tutorial": [
-            811001,
-            811002,
-            811003,
-            811004
+            8110
         ]
     },
     {
@@ -630,8 +585,7 @@ var _event = [
         "Desc": "View the stage-clearing lineups used by your friends for Treasures Lightward",
         "Ver": "2.2",
         "Tutorial": [
-            321501,
-            321502
+            3215
         ]
     },
     {
@@ -640,15 +594,7 @@ var _event = [
         "Desc": "As the story unfolds, you will have the chance to progress the story from other characters' POV. ",
         "Ver": "2.2",
         "Tutorial": [
-            321301,
-            321302,
-            321303,
-            321304,
-            321305,
-            321306,
-            321307,
-            321308,
-            321309
+            3213
         ]
     },
     {
@@ -1993,353 +1939,450 @@ var _item = {
 }
 
 var _tut = {
-    "811001": {
-        "Desc": "In Cosmodyssey, you need to <color=#f29e38ff>roll dice</color> to advance on the map. Trailblazers can obtain <color=#f29e38ff>Trailblaze Funds</color> through a variety of game modes.",
-        "Img": "TutorialPage_811001.png"
-    },
-    "811002": {
-        "Desc": "",
-        "Img": ""
-    },
-    "811003": {
-        "Desc": "Trailblazers can contribute their <color=#f29e38ff>Trailblaze Funds</color> to Pom-Pom. The more <color=#f29e38ff>funds</color> they contribute, the more <color=#f29e38ff>personal rewards</color> they unlock.<br>Contributions from all Trailblazers will gradually unlock Cosmic Contribution rewards.",
-        "Img": "TutorialPage_811003.png"
-    },
-    "811004": {
-        "Desc": "",
-        "Img": ""
-    },
-    "810001": {
-        "Desc": "Accumulating <color=#f29e38ff>Grit Value</color> during battle can elevate your <color=#f29e38ff>Grit Phase</color>.<br>When entering <color=#f29e38ff>\"Grit Phase 4: Power Awoken\"</color>, you can obtain powerful stage buffs and significantly improve your combat effectiveness.",
-        "Img": "TutorialPage_810001.png"
-    },
-    "810002": {
-        "Desc": "There are a total of <color=#f29e38ff>4</color> Grit Phases. With each higher phase you reach, you can additionally unlock 1 <color=#f29e38ff>Support Function</color> and obtain powerful stage buffs.<br>Before entering combat, you can choose to add different Support Functions for each stage.",
-        "Img": "TutorialPage_810002.png"
-    },
-    "810003": {
-        "Desc": "Every time a character <color=#f29e38ff>takes action</color> in combat, Grit Value will be accumulated.<br>Every stage will have unique <color=#f29e38ff>Grit Mechanics</color>, and triggering them will greatly increase Grit Value, thus allowing you to quickly elevate your Grit Phase.",
-        "Img": "TutorialPage_810003.png"
-    },
-    "810101": {
-        "Desc": "Select a non-boss enemy with <color=#f29e38ff>low HP</color> and use <color=#f29e38ff>single-target DMG</color> ability on it.<br>After defeating the enemy, deals single-target DMG with <color=#f29e38ff>huge multipliers</color> to the <color=#f29e38ff>boss</color> based on the <color=#f29e38ff>Overflow DMG</color> dealt to the defeated unit.",
-        "Img": "TutorialPage_810101.png"
-    },
-    "810102": {
-        "Desc": "During \"Grit Phase 4: Power Awoken\", non-boss enemies will have their HP drastically reduced after entering battle.<br>Attention: The boss's HP for this current stage is extremely high. You can use the <color=#f29e38ff>Overflow DMG</color> dealt when defeating <color=#f29e38ff>non-boss enemies</color> to deal high amounts of DMG to the boss.",
-        "Img": "TutorialPage_810102.png"
-    },
-    "810201": {
-        "Desc": "Use <color=#f29e38ff>AoE</color> abilities to attack enemies.<br>After defeating a non-boss enemy, deals DMG with huge multipliers to the <color=#f29e38ff>boss</color> based on the <color=#f29e38ff>Overflow DMG</color> dealt in this attack.",
-        "Img": "TutorialPage_810201.png"
-    },
-    "810202": {
-        "Desc": "During \"Grit Phase 4: Power Awoken\", non-boss enemies will have their HP drastically reduced after entering battle.<br>Attention: The boss's HP for this current stage is extremely high. You can use the <color=#f29e38ff>Overflow DMG</color> dealt when defeating <color=#f29e38ff>non-boss enemies</color> to deal high amounts of DMG to the boss.",
-        "Img": "TutorialPage_810202.png"
-    },
-    "810301": {
-        "Desc": "Do your best to make the <color=#f29e38ff>same character</color> perform consecutive actions.<br>You will accumulate a large amount of Grit Value after the same character performs <color=#f29e38ff>consecutive actions</color>",
-        "Img": "TutorialPage_810301.png"
-    },
-    "810302": {
-        "Desc": "After characters cast their <color=#f29e38ff>Ultimates</color>, their actions are Advanced Forward by <color=#f29e38ff>100%</color>.<br>You can use Ultimates to make the same character act consecutively.",
-        "Img": "TutorialPage_810301.png"
-    },
-    "810401": {
-        "Desc": "After any ally performs <color=#f29e38ff>consecutive actions</color>, a large amount of Grit Value can be obtained.<br>Defeating enemies or <color=#f29e38ff>stopping enemy actions</color> are all viable means to have allies continue to take action.",
-        "Img": "TutorialPage_810401.png"
-    },
-    "810402": {
-        "Desc": "After characters cast their <color=#f29e38ff>Ultimates</color>, their actions are Advanced Forward by <color=#f29e38ff>100%</color>.<br>You can use Ultimates to make the same character act consecutively.",
-        "Img": "TutorialPage_810401.png"
-    },
-    "810501": {
-        "Desc": "Defeat the <color=#f29e38ff>Trotters</color> in this stage to obtain a large amount of Grit Value.<br>You need to defeat the Trotter before it escapes.",
-        "Img": "TutorialPage_810501.png"
-    },
-    "810502": {
-        "Desc": "Every <color=#f29e38ff>Trotter</color> defeated will inflict all enemies with the <color=#f29e38ff>Vulnerability debuff</color>.<br>Make good use of the debuffs applied by defeating Trotters to quickly take down the boss during \"Grit Phase 4: Power Awoken\".",
-        "Img": "TutorialPage_810502.png"
-    },
-    "810601": {
-        "Desc": "Defeat the <color=#f29e38ff>Trotters</color> in this stage to obtain a large amount of Grit Value.<br>You need to defeat the Trotter before it escapes.",
-        "Img": "TutorialPage_810501.png"
-    },
-    "810602": {
-        "Desc": "Every <color=#f29e38ff>Trotter</color> defeated will inflict all enemies with random <color=#f29e38ff>DoTs</color>.<br>Make good use of the DoTs applied by defeating Trotters to quickly take down the boss during \"Grit Phase 4: Power Awoken\".",
-        "Img": "TutorialPage_810502.png"
-    },
-    "810701": {
-        "Desc": "Grit Value accumulates when allies' HP <color=#f29e38ff>increases</color> or <color=#f29e38ff>decreases</color>.",
-        "Img": "TutorialPage_810701.png"
-    },
-    "810702": {
-        "Desc": "During \"Grit Phase 4: Power Awoken\", every <color=#f29e38ff>1500</color> of HP increase or decrease grants 1 stack of buffs, up to 99 stacks.",
-        "Img": "TutorialPage_810702.png"
-    },
-    "810801": {
-        "Desc": "Break the enemy's <color=#f29e38ff>Weakness</color> or attack <color=#f29e38ff>Weakness Broken</color> enemies to accumulate Grit Value.",
-        "Img": "TutorialPage_810801.png"
-    },
-    "810802": {
-        "Desc": "Weakness Breaking <color=#f29e38ff>non-boss enemies</color> can remove the boss's <color=#f29e38ff>Weakness Protection</color>.<br>During \"Grit Phase 4: Power Awoken\", the enemy Boss will not have Weakness Protection. Attacking enemies in the <color=#f29e38ff>Weakness Broken state</color> will provide immense buffs.",
-        "Img": "TutorialPage_810802.png"
-    },
-    "810901": {
-        "Desc": "Break the enemy's <color=#f29e38ff>Weakness</color> or attack <color=#f29e38ff>Weakness Broken</color> enemies to accumulate Grit Value.",
-        "Img": "TutorialPage_810801.png"
-    },
-    "810902": {
-        "Desc": "Breaking an enemy's Weakness can inflict <color=#f29e38ff>Toughness reduction</color> on all enemies.<br>During \"Grit Phase 4: Power Awoken\", the enemy Boss will not have Weakness Protection. Attacking enemies in the <color=#f29e38ff>Weakness Broken state</color> will provide immense buffs.",
-        "Img": "TutorialPage_810902.png"
-    },
-    "811101": {
-        "Desc": "When <color=#f29e38ff>the ally positioned first</color> in the Team Setup uses their <color=#f29e38ff>Ultimate</color>, accumulates Grit Value.",
-        "Img": "TutorialPage_811101.png"
-    },
-    "811102": {
-        "Desc": "After <color=#f29e38ff>the ally positioned second</color> in the Team Setup uses their Ultimate, <color=#f29e38ff>regenerates Energy</color> for the ally positioned first, and increases their next attack's DMG.",
-        "Img": "TutorialPage_811102.png"
-    },
-    "811201": {
-        "Desc": "When <color=#f29e38ff>the ally positioned first</color> in the Team Setup uses their <color=#f29e38ff>Ultimate</color>, accumulates Grit Value.",
-        "Img": "TutorialPage_811101.png"
-    },
-    "811202": {
-        "Desc": "The ally positioned first in the Team Setup <color=#f29e38ff>gains Energy</color> when <color=#f29e38ff>other allies</color> use their Ultimates, and there is a chance that the ally positioned first will have their next attack's DMG increased.",
-        "Img": "TutorialPage_811202.png"
-    },
-    "814001": {
-        "Desc": "Defeat as many enemies as possible to raise your team's level within the allotted Cycles.<br>After your Team Level goes up, you'll be able to choose one of the randomly drawn weapons or Accessories.",
-        "Img": "TutorialPage_814001.png"
-    },
-    "814002": {
-        "Desc": "Remember to prioritize weapon upgrades and find the corresponding resonant accessories.<br>After obtaining a Lv. 8 weapon and its corresponding resonant accessory, you can then select to ascend it to an impressive Legendary Weapon.",
-        "Img": "TutorialPage_814002.png"
-    },
-    "814003": {
-        "Desc": "Having accessories with the corresponding stats or trait boosts will enhance a weapon's effectiveness.",
-        "Img": "TutorialPage_814003.png"
-    },
-    "814004": {
-        "Desc": "Make reasonable Weapon-Accessory combinations to obtain stronger combo effects.",
-        "Img": "TutorialPage_814004.png"
-    },
-    "814005": {
-        "Desc": "Don't forget to purchase items in the Cosmic Store and increase various abilities.",
-        "Img": "TutorialPage_814005.png"
-    },
-    "814101": {
-        "Desc": "This Stage's Starting Weapon: <color=#f29e38ff>Everyone For Me</color><br>Everyone For Me attacks based on a fixed SPD, launching Flame Rounds at random enemies.<br>Prioritize the upgrade of starting <color=#f29e38ff>weapon levels</color> and obtain <color=#f29e38ff>resonant accessories</color> to ascend your weapon to a <color=#f29e38ff>legendary weapon</color>!",
-        "Img": "TutorialPage_814101.png"
-    },
-    "814102": {
-        "Desc": "Recommended Weapon Combo:<br>Summon-Type: Everyone For Me, The Despicable's Kindness, Icy Fire Extinguisher, and Storm Gale Hammer<br>Related Accessory: Me For Everyone (Increases SPD of Summon Weapons) and Icefire Talisman (Increases Fire and Ice DMG)",
-        "Img": "TutorialPage_814102.png"
-    },
-    "814201": {
-        "Desc": "This Stage's Starting Weapon: <color=#f29e38ff>Thunderbolt Thorns</color><br>Applies Thunderbolt Thorns to an enemy target and when the target's turn starts, unleashes Thundershock that deals <color=#f29e38ff>DoT</color>. When the target gets defeated, transfer it to another enemy target.<br>Prioritize the upgrade of starting <color=#f29e38ff>weapon levels</color> and obtain <color=#f29e38ff>resonant accessories</color> to ascend your weapon to a <color=#f29e38ff>legendary weapon</color>!",
-        "Img": "TutorialPage_814201.png"
-    },
-    "814202": {
-        "Desc": "Recommended Weapon Combo:<br>Wind and Lightning-Type: Thunderbolt Thorns, Storm Gale Hammer, and Ranger's Longbow<br>Triggered by Defeating Enemy Targets: Storm Gale Hammer and Sweet Slumber<br>Related Accessory: Lightning Storm Shackles (Increases Wind and Lightning DMG)",
-        "Img": "TutorialPage_814202.png"
-    },
-    "814301": {
-        "Desc": "This Stage's Starting Weapon: <color=#f29e38ff>Sweet Slumber</color><br>When an ally or weapon defeats an enemy target, Sweet Slumber triggers ranged detonation, dealing Quantum DMG to adjacent enemy targets.<br>Prioritize the upgrade of starting <color=#f29e38ff>weapon levels</color> and obtain <color=#f29e38ff>resonant accessories</color> to ascend your weapon to a <color=#f29e38ff>legendary weapon</color>!",
-        "Img": "TutorialPage_814301.png"
-    },
-    "814302": {
-        "Desc": "Recommended Weapon Combo:<br>Triggered by Defeating Enemy Targets: Sweet Slumber and Storm Gale Hammer<br>Quantum, Imaginary, and Physical-Type: Sweet Slumber and Lucky Roulette<br>Action Triggered Weapon: Prayers of Beauty and Rainbow Bat",
-        "Img": "TutorialPage_814302.png"
-    },
-    "814401": {
-        "Desc": "This Stage's Starting Weapon: <color=#f29e38ff>Prayers of Beauty</color><br>Prayers of Beauty grants buffs at a fixed SPD, increasing the DMG dealt by all allies, Advancing their actions, regenerating their Energy, and restoring Skill Points.<br>Prioritize upgrading the starting <color=#f29e38ff>weapon levels</color> and obtain <color=#f29e38ff>resonant accessories</color> to ascend your weapon to a <color=#f29e38ff>legendary weapon</color>!",
-        "Img": "TutorialPage_814401.png"
-    },
-    "814402": {
-        "Desc": "Recommended Weapon Combo:<br>Action Triggered Weapon: Prayers of Beauty, Ranger's Longbow, Rainbow Bat, and Will of Architects",
-        "Img": "TutorialPage_814402.png"
-    },
-    "814501": {
-        "Desc": "This Stage's Starting Weapon: <color=#f29e38ff>Frosty Flying Sword</color><br>When allies act over 3 times consecutively, Frosty Flying Sword will launch multiple flying swords at random enemy targets. The number of swords increases with more consecutive actions taken.<br>Prioritize the upgrade of starting <color=#f29e38ff>weapon levels</color> and obtain <color=#f29e38ff>resonant accessories</color> to ascend your weapon to a <color=#f29e38ff>legendary weapon</color>!",
-        "Img": "TutorialPage_814501.png"
-    },
-    "814502": {
-        "Desc": "Recommended Weapon Combo:<br>Action Triggered Weapon: Prayers of Beauty, Ranger's Longbow, Rainbow Bat, and Will of Architects<br>Frost and Fire-Type: Everyone For Me, The Despicable's Kindness, and Icy Fire Extinguisher",
-        "Img": "TutorialPage_814502.png"
-    },
-    "814601": {
-        "Desc": "This Stage's Starting Weapon: <color=#f29e38ff>Nihility's Warning</color><br>There is a chance of inflicting Chagrined when an ally hits an enemy. Enemies will also succumb to Chagrined when they become afflicted by other debuffs. When Chagrined reaches a certain number of stacks, Nihility's Warning will unleash Quantum Dagger at the target and clear the Chagrined stacks.<br>Prioritize upgrading the starting <color=#f29e38ff>weapon levels</color> and obtain <color=#f29e38ff>resonant accessories</color> to ascend your weapon to a <color=#f29e38ff>legendary weapon</color>!",
-        "Img": "TutorialPage_814601.png"
-    },
-    "814602": {
-        "Desc": "Recommended Weapon Combo:<br>Debuff State: Nihility's Warning and Icy Fire Extinguisher<br>Triggered By Ultimate: Prayers of Beauty and Ranger's Longbow",
-        "Img": "TutorialPage_814602.png"
-    },
-    "812001": {
-        "Desc": "In the <i>Dreamjoy Memoir</i> event, you'll have a chance to participate in shooting a series of films related to the Clockie series.",
-        "Img": "TutorialPage_210202.png"
-    },
-    "812002": {
-        "Desc": "Now you've obtained the opportunity to film some <color=#f29e38ff>movies</color>, follow the guide and start shooting your first film.",
-        "Img": "TutorialPage_210202.png"
-    },
-    "812101": {
-        "Desc": "In each scene, you'll get some <color=#f29e38ff>Cost Dice</color>. These dice are effectively your filming budget as a director. You need to spend the Cost Dice in different story snippet, and scenes filmed under different budgets will generate different <color=#f29e38ff>Audience Emotions</color>.",
-        "Img": "TutorialPage_210202.png"
-    },
-    "812102": {
-        "Desc": "Clock Studios' investors will <color=#f29e38ff>review the film</color> at a designed phase of filming, and they will demand that the film satisfies the audience's needs regarding certain <color=#f29e38ff>Emotional Inclinations</color>.",
-        "Img": "TutorialPage_210202.png"
-    },
-    "812103": {
-        "Desc": "At the climax of the story snippet, the Emotional Inclination that is certain to be affected will light up. If the plot segment is gold, then it will increase the Audience Emotions. If it's blue, it will increase as well as decrease Audience Emotions. If it's gray, it will definitely decrease Audience Emotions.",
-        "Img": "TutorialPage_812103.png"
-    },
-    "812104": {
-        "Desc": "There will be varying extents of influence on different Emotional Inclinations, and it will be expressed in the form of arrowheads. The overall projected change will be visually displayed in the Emotional Inclination Bar at the top.",
-        "Img": "TutorialPage_210202.png"
-    },
-    "812105": {
-        "Desc": "This script will have a Crisis Moment. Crisis Moments will lower Audience Emotion, and a set amount of Cost Dice must be invested to end such stories.",
-        "Img": "TutorialPage_210202.png"
-    },
-    "812106": {
-        "Desc": "In this script, every has plot lines to select for each act. The direct must choose one of two directions to progress the storyline. This script doesn't need to be reviewed by an investor.",
-        "Img": "TutorialPage_210202.png"
-    },
-    "812201": {
-        "Desc": "Every act needs to pass Internal Screening before they are released, and different films have different <color=#f29e38ff>Emotion Targets</color>",
-        "Img": "TutorialPage_812201.png"
-    },
-    "812202": {
-        "Desc": "Place <color=#f29e38ff>Time Dice</color> in the Story Snippets to <color=#f29e38ff>affect the film's emotion</color>",
-        "Img": "TutorialPage_812202.png"
-    },
-    "812203": {
-        "Desc": "Different colored Story Snippets will cause different Audience Emotions to change, resulting in varied effects",
-        "Img": "TutorialPage_812203.png"
-    },
-    "812204": {
-        "Desc": "Betting Scenes allow you to draw different results in Dreamy Slots, potentially granting a large amount of Audience Emotions",
-        "Img": "TutorialPage_812204.png"
-    },
-    "709001": {
-        "Desc": "If you want to temporarily exit the game or end the transformation, you can interact with the shrinking machine again or teleport using the Map.",
-        "Img": "TutorialPage_709001.png"
-    },
-    "709101": {
-        "Desc": "Boss Stone's minions will experience true calamity when Hanu gets his Hanu Launcher! After taking aim at an enemy, hitting the fire button will unleash the Hanu Rocket and consume ammunition.",
-        "Img": "TutorialPage_709101.png"
-    },
-    "709102": {
-        "Desc": "Enemies will drop ammo after being defeated. If one round of ammo hits multiple enemies, more ammo is dropped at once.",
-        "Img": "TutorialPage_709102.png"
-    },
-    "709103": {
-        "Desc": "If Brother Hanu has no more ammo left, you can return to Hanu Launcher's position to unlock the Hanu Rocket again and replenish 1 ammo.",
-        "Img": "TutorialPage_709103.png"
-    },
-    "709201": {
-        "Desc": "If you use the Hanu Rocket to ignite the fireworks, it will trigger an explosion that defeats enemies, and is even capable of destroying walls.",
-        "Img": "TutorialPage_709201.png"
-    },
-    "609501": {
-        "Desc": "The Clockie's Extras filming experience event now has more available activities. Guests are welcome to try them out!",
-        "Img": "TutorialPage_609501.png"
-    },
-    "610301": {
-        "Desc": "When you face obstacles coming from both sides, <color=#f29e38ff>{LAYOUT_MOBILE#tap}{LAYOUT_CONTROLLER#press}{LAYOUT_KEYBOARD#click} and hold the Flip button</color> to stay in the middle of the Spheroid lane and pass them safely.",
-        "Img": "TutorialPage_610301.png"
-    },
-    "610401": {
-        "Desc": "In Sequel Mode, the tracks will continue <color=#f29e38ff>endlessly</color>. Challenge yourself and achieve your <color=#f29e38ff>highest all-time score</color>!",
-        "Img": "TutorialPage_610401.png"
-    },
-    "605201": {
-        "Desc": "{LAYOUT_MOBILE#Tap}{LAYOUT_CONTROLLER#Press}{LAYOUT_KEYBOARD#Click} the Flip button to dodge obstacles and opponents. If you dodge right before you're about to crash into a roadblock, you will trigger <color=#f29e38ff>Turbo Dash</color> and experience a short period of invulnerability.",
-        "Img": "TutorialPage_605201.png"
-    },
-    "605202": {
-        "Desc": "Energy can be accumulated by triggering Turbo Dash and picking up supplies. When energy is full, you will enter <color=#f29e38ff>Nutty Blitz</color> and experience a long period of invulnerability.",
-        "Img": "TutorialPage_605202.png"
-    },
-    "605203": {
-        "Desc": "The film's length is limited in Movie Mode. The progress bar below indicates <color=#f29e38ff>the filming progress</color>.",
-        "Img": "TutorialPage_605203.png"
-    },
-    "605204": {
-        "Desc": "<color=#f29e38ff>Audience Score</color> will be accumulated by conducting Turbo Dash, picking up supplies, or slamming into opponents or obstacles while invulnerable. Trigger the events above as many times as you can to achieve the <color=#f29e38ff>target Audience Score</color>!",
-        "Img": "TutorialPage_605204.png"
-    },
-    "605301": {
-        "Desc": "When you face obstacles coming from both sides, <color=#f29e38ff>{LAYOUT_MOBILE#tap}{LAYOUT_CONTROLLER#press}{LAYOUT_KEYBOARD#click} and hold the Flip button</color> to stay in the middle of the Spheroid lane and pass them safely.",
-        "Img": "TutorialPage_605301.png"
-    },
-    "605401": {
-        "Desc": "Select the Fire button and Hanu will fire toward the other side of the tracks. If the attack hits an opponent or an obstacle, it will trigger an <color=#f29e38ff>Action Scene</color> and you will enter a short period of invulnerability.",
-        "Img": "TutorialPage_605401.png"
-    },
-    "605402": {
-        "Desc": "Energy can be accumulated by conducting Action Scenes and picking up supplies. When energy is full, you will trigger <color=#f29e38ff>Hanu Time</color> and enter a long period of invulnerability.",
-        "Img": "TutorialPage_605402.png"
-    },
-    "605403": {
-        "Desc": "The film's length is limited in Movie Mode. The progress bar below indicates <color=#f29e38ff>the filming progress</color>.",
-        "Img": "TutorialPage_605403.png"
-    },
-    "605404": {
-        "Desc": "<color=#f29e38ff>Audience Score</color> will be accumulated by conducting Action Scenes, picking up supplies, or slamming into opponents or obstacles while invulnerable. Trigger the events above as many times as you can to achieve the <color=#f29e38ff>target Audience Score</color>!",
-        "Img": "TutorialPage_605404.png"
-    },
-    "605501": {
-        "Desc": "In Sequel Mode, the tracks will continue <color=#f29e38ff>endlessly</color>. Challenge yourself and achieve your <color=#f29e38ff>highest all-time score</color>!",
-        "Img": "TutorialPage_605501.png"
-    },
-    "321301": {
-        "Desc": "As the story unfolds, you will have the chance to progress the story from other characters' POV. When entering a character's POV for the first time, that character will automatically be placed first in your team.",
-        "Img": "TutorialPage_321301.png"
-    },
-    "321302": {
-        "Desc": "While in a non-Trailblazer POV, you can only access specific maps and cannot play certain missions as well as certain content such as Calyxes, Stagnant Shadows, Caverns of Corrosion, Echoes of War, Simulated Universe, Forgotten Hall, etc.",
-        "Img": "TutorialPage_321302.png"
-    },
-    "321303": {
-        "Desc": "If you need to change your POV to continue the story, you can select here to enter \"Fate's Ensemble.\"",
-        "Img": "TutorialPage_321303.png"
-    },
-    "321304": {
-        "Desc": "Note: The unlock state of Space Anchors in different POVs are independent of each other. The same Space Anchors must be unlocked individually when playing in a different POV.",
-        "Img": "TutorialPage_321304.png"
-    },
-    "321305": {
-        "Desc": "If you wish to play the aforementioned restricted content, you can first go to the Interastral Peace Guide, Travel Log, or Mission interface, select the button corresponding to the content, and then switch to the suitable character's POV to play the said content.",
-        "Img": "TutorialPage_321305.png"
-    },
-    "321306": {
-        "Desc": "You can check the Fate's Atlas interface to see which characters' POV an ongoing mission or completed mission is in.",
-        "Img": "TutorialPage_321306.png"
-    },
-    "321307": {
-        "Desc": "Moreover, team setups across different POVs are independent of each other but share their Status Effects, HP, Technique Points, etc.",
-        "Img": "TutorialPage_321307.png"
-    },
-    "321308": {
-        "Desc": "If you need to change your POV to continue the story, you can select here to enter \"Fate's Ensemble.\" For more details, please see Tutorials.",
-        "Img": "TutorialPage_321303.png"
-    },
-    "321309": {
-        "Desc": "On the Fate's Atlas page, the ongoing POV will be labeled as \"Current POV.\" If there are ongoing missions in this POV, then their mission types will be labeled.",
-        "Img": "TutorialPage_321309.png"
-    },
-    "321501": {
-        "Desc": "You can view your friends' clearance lineups in Treasures Lightward",
-        "Img": "TutorialPage_321501.png"
-    },
-    "321502": {
-        "Desc": "If you do not wish for your clearance data to be viewed by your friends, you can select not to display your Treasures Lightward lineups in the Settings page",
-        "Img": "TutorialPage_321502.png"
+    "8110": {
+        "Name": "Cosmodyssey",
+        "Tuts": [
+            {
+                "Desc": "In Cosmodyssey, you need to @roll dice# to advance on the map. Trailblazers can obtain @Trailblaze Funds# through a variety of game modes.",
+                "Img": "TutorialPage_811001.png"
+            },
+            {
+                "Desc": "Trailblazers can contribute their @Trailblaze Funds# to Pom-Pom. The more @funds# they contribute, the more @personal rewards# they unlock.<br>Contributions from all Trailblazers will gradually unlock Cosmic Contribution rewards.",
+                "Img": "TutorialPage_811003.png"
+            }
+        ]
+    },
+    "8100": {
+        "Name": "Tides of War: Gameplay Details",
+        "Tuts": [
+            {
+                "Desc": "Accumulating @Grit Value# during battle can elevate your @Grit Phase#.<br>When entering @\"Grit Phase 4: Power Awoken\"#, you can obtain powerful stage buffs and significantly improve your combat effectiveness.",
+                "Img": "TutorialPage_810001.png"
+            },
+            {
+                "Desc": "There are a total of @4# Grit Phases. With each higher phase you reach, you can additionally unlock 1 @Support Function# and obtain powerful stage buffs.<br>Before entering combat, you can choose to add different Support Functions for each stage.",
+                "Img": "TutorialPage_810002.png"
+            },
+            {
+                "Desc": "Every time a character @takes action# in combat, Grit Value will be accumulated.<br>Every stage will have unique @Grit Mechanics#, and triggering them will greatly increase Grit Value, thus allowing you to quickly elevate your Grit Phase.",
+                "Img": "TutorialPage_810003.png"
+            }
+        ]
+    },
+    "8101": {
+        "Name": "Overflowing Wounds: Gameplay Details",
+        "Tuts": [
+            {
+                "Desc": "Select a non-boss enemy with @low HP# and use @single-target DMG# ability on it.<br>After defeating the enemy, deals single-target DMG with @huge multipliers# to the @boss# based on the @Overflow DMG# dealt to the defeated unit.",
+                "Img": "TutorialPage_810101.png"
+            },
+            {
+                "Desc": "During \"Grit Phase 4: Power Awoken\", non-boss enemies will have their HP drastically reduced after entering battle.<br>Attention: The boss's HP for this current stage is extremely high. You can use the @Overflow DMG# dealt when defeating @non-boss enemies# to deal high amounts of DMG to the boss.",
+                "Img": "TutorialPage_810102.png"
+            }
+        ]
+    },
+    "8102": {
+        "Name": "Overflowing Wounds: Gameplay Details",
+        "Tuts": [
+            {
+                "Desc": "Use @AoE# abilities to attack enemies.<br>After defeating a non-boss enemy, deals DMG with huge multipliers to the @boss# based on the @Overflow DMG# dealt in this attack.",
+                "Img": "TutorialPage_810201.png"
+            },
+            {
+                "Desc": "During \"Grit Phase 4: Power Awoken\", non-boss enemies will have their HP drastically reduced after entering battle.<br>Attention: The boss's HP for this current stage is extremely high. You can use the @Overflow DMG# dealt when defeating @non-boss enemies# to deal high amounts of DMG to the boss.",
+                "Img": "TutorialPage_810202.png"
+            }
+        ]
+    },
+    "8103": {
+        "Name": "Perpetual Exploit: Gameplay Details",
+        "Tuts": [
+            {
+                "Desc": "Do your best to make the @same character# perform consecutive actions.<br>You will accumulate a large amount of Grit Value after the same character performs @consecutive actions#",
+                "Img": "TutorialPage_810301.png"
+            },
+            {
+                "Desc": "After characters cast their @Ultimates#, their actions are Advanced Forward by @100%#.<br>You can use Ultimates to make the same character act consecutively.",
+                "Img": "TutorialPage_810301.png"
+            }
+        ]
+    },
+    "8104": {
+        "Name": "Perpetual Exploit: Gameplay Details",
+        "Tuts": [
+            {
+                "Desc": "After any ally performs @consecutive actions#, a large amount of Grit Value can be obtained.<br>Defeating enemies or @stopping enemy actions# are all viable means to have allies continue to take action.",
+                "Img": "TutorialPage_810401.png"
+            },
+            {
+                "Desc": "After characters cast their @Ultimates#, their actions are Advanced Forward by @100%#.<br>You can use Ultimates to make the same character act consecutively.",
+                "Img": "TutorialPage_810401.png"
+            }
+        ]
+    },
+    "8105": {
+        "Name": "Trotter Effect: Gameplay Details",
+        "Tuts": [
+            {
+                "Desc": "Defeat the @Trotters# in this stage to obtain a large amount of Grit Value.<br>You need to defeat the Trotter before it escapes.",
+                "Img": "TutorialPage_810501.png"
+            },
+            {
+                "Desc": "Every @Trotter# defeated will inflict all enemies with the @Vulnerability debuff#.<br>Make good use of the debuffs applied by defeating Trotters to quickly take down the boss during \"Grit Phase 4: Power Awoken\".",
+                "Img": "TutorialPage_810502.png"
+            }
+        ]
+    },
+    "8106": {
+        "Name": "Trotter Effect: Gameplay Details",
+        "Tuts": [
+            {
+                "Desc": "Defeat the @Trotters# in this stage to obtain a large amount of Grit Value.<br>You need to defeat the Trotter before it escapes.",
+                "Img": "TutorialPage_810501.png"
+            },
+            {
+                "Desc": "Every @Trotter# defeated will inflict all enemies with random @DoTs#.<br>Make good use of the DoTs applied by defeating Trotters to quickly take down the boss during \"Grit Phase 4: Power Awoken\".",
+                "Img": "TutorialPage_810502.png"
+            }
+        ]
+    },
+    "8107": {
+        "Name": "Perilous Threshold: Gameplay Details",
+        "Tuts": [
+            {
+                "Desc": "Grit Value accumulates when allies' HP @increases# or @decreases#.",
+                "Img": "TutorialPage_810701.png"
+            },
+            {
+                "Desc": "During \"Grit Phase 4: Power Awoken\", every @1500# of HP increase or decrease grants 1 stack of buffs, up to 99 stacks.",
+                "Img": "TutorialPage_810702.png"
+            }
+        ]
+    },
+    "8108": {
+        "Name": "Weakness Assault: Gameplay Details",
+        "Tuts": [
+            {
+                "Desc": "Break the enemy's @Weakness# or attack @Weakness Broken# enemies to accumulate Grit Value.",
+                "Img": "TutorialPage_810801.png"
+            },
+            {
+                "Desc": "Weakness Breaking @non-boss enemies# can remove the boss's @Weakness Protection#.<br>During \"Grit Phase 4: Power Awoken\", the enemy Boss will not have Weakness Protection. Attacking enemies in the @Weakness Broken state# will provide immense buffs.",
+                "Img": "TutorialPage_810802.png"
+            }
+        ]
+    },
+    "8109": {
+        "Name": "Weakness Assault: Gameplay Details",
+        "Tuts": [
+            {
+                "Desc": "Break the enemy's @Weakness# or attack @Weakness Broken# enemies to accumulate Grit Value.",
+                "Img": "TutorialPage_810801.png"
+            },
+            {
+                "Desc": "Breaking an enemy's Weakness can inflict @Toughness reduction# on all enemies.<br>During \"Grit Phase 4: Power Awoken\", the enemy Boss will not have Weakness Protection. Attacking enemies in the @Weakness Broken state# will provide immense buffs.",
+                "Img": "TutorialPage_810902.png"
+            }
+        ]
+    },
+    "8111": {
+        "Name": "Supreme Leader: Gameplay Details",
+        "Tuts": [
+            {
+                "Desc": "When @the ally positioned first# in the Team Setup uses their @Ultimate#, accumulates Grit Value.",
+                "Img": "TutorialPage_811101.png"
+            },
+            {
+                "Desc": "After @the ally positioned second# in the Team Setup uses their Ultimate, @regenerates Energy# for the ally positioned first, and increases their next attack's DMG.",
+                "Img": "TutorialPage_811102.png"
+            }
+        ]
+    },
+    "8112": {
+        "Name": "Supreme Leader: Gameplay Details",
+        "Tuts": [
+            {
+                "Desc": "When @the ally positioned first# in the Team Setup uses their @Ultimate#, accumulates Grit Value.",
+                "Img": "TutorialPage_811101.png"
+            },
+            {
+                "Desc": "The ally positioned first in the Team Setup @gains Energy# when @other allies# use their Ultimates, and there is a chance that the ally positioned first will have their next attack's DMG increased.",
+                "Img": "TutorialPage_811202.png"
+            }
+        ]
+    },
+    "8140": {
+        "Name": "Tutorial",
+        "Tuts": [
+            {
+                "Desc": "Defeat as many enemies as possible to raise your team's level within the allotted Cycles.<br>After your Team Level goes up, you'll be able to choose one of the randomly drawn weapons or Accessories.",
+                "Img": "TutorialPage_814001.png"
+            },
+            {
+                "Desc": "Remember to prioritize weapon upgrades and find the corresponding resonant accessories.<br>After obtaining a Lv. 8 weapon and its corresponding resonant accessory, you can then select to ascend it to an impressive Legendary Weapon.",
+                "Img": "TutorialPage_814002.png"
+            },
+            {
+                "Desc": "Having accessories with the corresponding stats or trait boosts will enhance a weapon's effectiveness.",
+                "Img": "TutorialPage_814003.png"
+            },
+            {
+                "Desc": "Make reasonable Weapon-Accessory combinations to obtain stronger combo effects.",
+                "Img": "TutorialPage_814004.png"
+            }
+        ]
+    },
+    "8141": {
+        "Name": "Tutorial",
+        "Tuts": [
+            {
+                "Desc": "This Stage's Starting Weapon: @Everyone For Me#<br>Everyone For Me attacks based on a fixed SPD, launching Flame Rounds at random enemies.<br>Prioritize the upgrade of starting @weapon levels# and obtain @resonant accessories# to ascend your weapon to a @legendary weapon#!",
+                "Img": "TutorialPage_814101.png"
+            },
+            {
+                "Desc": "Recommended Weapon Combo:<br>Summon-Type: Everyone For Me, The Despicable's Kindness, Icy Fire Extinguisher, and Storm Gale Hammer<br>Related Accessory: Me For Everyone (Increases SPD of Summon Weapons) and Icefire Talisman (Increases Fire and Ice DMG)",
+                "Img": "TutorialPage_814102.png"
+            }
+        ]
+    },
+    "8142": {
+        "Name": "Tutorial",
+        "Tuts": [
+            {
+                "Desc": "This Stage's Starting Weapon: @Thunderbolt Thorns#<br>Applies Thunderbolt Thorns to an enemy target and when the target's turn starts, unleashes Thundershock that deals @DoT#. When the target gets defeated, transfer it to another enemy target.<br>Prioritize the upgrade of starting @weapon levels# and obtain @resonant accessories# to ascend your weapon to a @legendary weapon#!",
+                "Img": "TutorialPage_814201.png"
+            },
+            {
+                "Desc": "Recommended Weapon Combo:<br>Wind and Lightning-Type: Thunderbolt Thorns, Storm Gale Hammer, and Ranger's Longbow<br>Triggered by Defeating Enemy Targets: Storm Gale Hammer and Sweet Slumber<br>Related Accessory: Lightning Storm Shackles (Increases Wind and Lightning DMG)",
+                "Img": "TutorialPage_814202.png"
+            }
+        ]
+    },
+    "8143": {
+        "Name": "Tutorial",
+        "Tuts": [
+            {
+                "Desc": "This Stage's Starting Weapon: @Sweet Slumber#<br>When an ally or weapon defeats an enemy target, Sweet Slumber triggers ranged detonation, dealing Quantum DMG to adjacent enemy targets.<br>Prioritize the upgrade of starting @weapon levels# and obtain @resonant accessories# to ascend your weapon to a @legendary weapon#!",
+                "Img": "TutorialPage_814301.png"
+            },
+            {
+                "Desc": "Recommended Weapon Combo:<br>Triggered by Defeating Enemy Targets: Sweet Slumber and Storm Gale Hammer<br>Quantum, Imaginary, and Physical-Type: Sweet Slumber and Lucky Roulette<br>Action Triggered Weapon: Prayers of Beauty and Rainbow Bat",
+                "Img": "TutorialPage_814302.png"
+            }
+        ]
+    },
+    "8144": {
+        "Name": "Tutorial",
+        "Tuts": [
+            {
+                "Desc": "This Stage's Starting Weapon: @Frosty Flying Sword#<br>When allies act over 3 times consecutively, Frosty Flying Sword will launch multiple flying swords at random enemy targets. The number of swords increases with more consecutive actions taken.<br>Prioritize the upgrade of starting @weapon levels# and obtain @resonant accessories# to ascend your weapon to a @legendary weapon#!",
+                "Img": "TutorialPage_814501.png"
+            },
+            {
+                "Desc": "Recommended Weapon Combo:<br>Action Triggered Weapon: Prayers of Beauty, Ranger's Longbow, Rainbow Bat, and Will of Architects<br>Frost and Fire-Type: Everyone For Me, The Despicable's Kindness, and Icy Fire Extinguisher",
+                "Img": "TutorialPage_814502.png"
+            }
+        ]
+    },
+    "8145": {
+        "Name": "Tutorial",
+        "Tuts": [
+            {
+                "Desc": "This Stage's Starting Weapon: @Frosty Flying Sword#<br>When allies act over 3 times consecutively, Frosty Flying Sword will launch multiple flying swords at random enemy targets. The number of swords increases with more consecutive actions taken.<br>Prioritize the upgrade of starting @weapon levels# and obtain @resonant accessories# to ascend your weapon to a @legendary weapon#!",
+                "Img": "TutorialPage_814501.png"
+            },
+            {
+                "Desc": "Recommended Weapon Combo:<br>Action Triggered Weapon: Prayers of Beauty, Ranger's Longbow, Rainbow Bat, and Will of Architects<br>Frost and Fire-Type: Everyone For Me, The Despicable's Kindness, and Icy Fire Extinguisher",
+                "Img": "TutorialPage_814502.png"
+            }
+        ]
+    },
+    "8146": {
+        "Name": "Tutorial",
+        "Tuts": [
+            {
+                "Desc": "This Stage's Starting Weapon: @Nihility's Warning#<br>There is a chance of inflicting Chagrined when an ally hits an enemy. Enemies will also succumb to Chagrined when they become afflicted by other debuffs. When Chagrined reaches a certain number of stacks, Nihility's Warning will unleash Quantum Dagger at the target and clear the Chagrined stacks.<br>Prioritize upgrading the starting @weapon levels# and obtain @resonant accessories# to ascend your weapon to a @legendary weapon#!",
+                "Img": "TutorialPage_814601.png"
+            },
+            {
+                "Desc": "Recommended Weapon Combo:<br>Debuff State: Nihility's Warning and Icy Fire Extinguisher<br>Triggered By Ultimate: Prayers of Beauty and Ranger's Longbow",
+                "Img": "TutorialPage_814602.png"
+            }
+        ]
+    },
+    "8122": {
+        "Name": "Film Editing Gameplay Details",
+        "Tuts": [
+            {
+                "Desc": "Every act needs to pass Internal Screening before they are released, and different films have different @Emotion Targets#",
+                "Img": "TutorialPage_812201.png"
+            },
+            {
+                "Desc": "Place @Time Dice# in the Story Snippets to @affect the film's emotion#",
+                "Img": "TutorialPage_812202.png"
+            },
+            {
+                "Desc": "Different colored Story Snippets will cause different Audience Emotions to change, resulting in varied effects",
+                "Img": "TutorialPage_812203.png"
+            }
+        ]
+    },
+    "7090": {
+        "Name": "Hanu's Adventure",
+        "Tuts": [
+            {
+                "Desc": "If you want to temporarily exit the game or end the transformation, you can interact with the shrinking machine again or teleport using the Map.",
+                "Img": "TutorialPage_709001.png"
+            }
+        ]
+    },
+    "7091": {
+        "Name": "Hanu's Adventure: Part VI",
+        "Tuts": [
+            {
+                "Desc": "Boss Stone's minions will experience true calamity when Hanu gets his Hanu Launcher! After taking aim at an enemy, hitting the fire button will unleash the Hanu Rocket and consume ammunition.",
+                "Img": "TutorialPage_709101.png"
+            },
+            {
+                "Desc": "Enemies will drop ammo after being defeated. If one round of ammo hits multiple enemies, more ammo is dropped at once.",
+                "Img": "TutorialPage_709102.png"
+            },
+            {
+                "Desc": "If Brother Hanu has no more ammo left, you can return to Hanu Launcher's position to unlock the Hanu Rocket again and replenish 1 ammo.",
+                "Img": "TutorialPage_709103.png"
+            }
+        ]
+    },
+    "7092": {
+        "Name": "Hanu's Adventure: Part VII",
+        "Tuts": [
+            {
+                "Desc": "If you use the Hanu Rocket to ignite the fireworks, it will trigger an explosion that defeats enemies, and is even capable of destroying walls.",
+                "Img": "TutorialPage_709201.png"
+            }
+        ]
+    },
+    "6095": {
+        "Name": "Clockie's Extras: Filming Experience",
+        "Tuts": [
+            {
+                "Desc": "The Clockie's Extras filming experience event now has more available activities. Guests are welcome to try them out!",
+                "Img": "TutorialPage_609501.png"
+            }
+        ]
+    },
+    "6103": {
+        "Name": "Clockie's Extras: Senior Animator's Secret Volume",
+        "Tuts": [
+            {
+                "Desc": "When you face obstacles coming from both sides, @click and hold the Flip button# to stay in the middle of the Spheroid lane and pass them safely.",
+                "Img": "TutorialPage_610301.png"
+            }
+        ]
+    },
+    "6104": {
+        "Name": "Clockie's Extras: Sequel Mode",
+        "Tuts": [
+            {
+                "Desc": "In Sequel Mode, the tracks will continue @endlessly#. Challenge yourself and achieve your @highest all-time score#!",
+                "Img": "TutorialPage_610401.png"
+            }
+        ]
+    },
+    "6052": {
+        "Name": "Clockie's Extras: <i>Hamster Ball Knight: Fast & Furynuts</i>",
+        "Tuts": [
+            {
+                "Desc": "Click the Flip button to dodge obstacles and opponents. If you dodge right before you're about to crash into a roadblock, you will trigger @Turbo Dash# and experience a short period of invulnerability.",
+                "Img": "TutorialPage_605201.png"
+            },
+            {
+                "Desc": "Energy can be accumulated by triggering Turbo Dash and picking up supplies. When energy is full, you will enter @Nutty Blitz# and experience a long period of invulnerability.",
+                "Img": "TutorialPage_605202.png"
+            }
+        ]
+    },
+    "6053": {
+        "Name": "Clockie's Extras: Senior Animator's Secret Volume",
+        "Tuts": [
+            {
+                "Desc": "When you face obstacles coming from both sides, @click and hold the Flip button# to stay in the middle of the Spheroid lane and pass them safely.",
+                "Img": "TutorialPage_605301.png"
+            }
+        ]
+    },
+    "6054": {
+        "Name": "Clockie's Extras: <i>Brother Hanu: Way of the Wolf</i>",
+        "Tuts": [
+            {
+                "Desc": "Select the Fire button and Hanu will fire toward the other side of the tracks. If the attack hits an opponent or an obstacle, it will trigger an @Action Scene# and you will enter a short period of invulnerability.",
+                "Img": "TutorialPage_605401.png"
+            },
+            {
+                "Desc": "Energy can be accumulated by conducting Action Scenes and picking up supplies. When energy is full, you will trigger @Hanu Time# and enter a long period of invulnerability.",
+                "Img": "TutorialPage_605402.png"
+            }
+        ]
+    },
+    "6055": {
+        "Name": "Clockie's Extras: Sequel Mode",
+        "Tuts": [
+            {
+                "Desc": "In Sequel Mode, the tracks will continue @endlessly#. Challenge yourself and achieve your @highest all-time score#!",
+                "Img": "TutorialPage_605501.png"
+            }
+        ]
+    },
+    "3213": {
+        "Name": "Fate's Ensemble",
+        "Tuts": [
+            {
+                "Desc": "As the story unfolds, you will have the chance to progress the story from other characters' POV. When entering a character's POV for the first time, that character will automatically be placed first in your team.",
+                "Img": "TutorialPage_321301.png"
+            },
+            {
+                "Desc": "You can check the Fate's Atlas interface to see which characters' POV an ongoing mission or completed mission is in.",
+                "Img": "TutorialPage_321306.png"
+            },
+            {
+                "Desc": "If you need to change your POV to continue the story, you can select here to enter \"Fate's Ensemble.\"",
+                "Img": "TutorialPage_321303.png"
+            },
+            {
+                "Desc": "On the Fate's Atlas page, the ongoing POV will be labeled as \"Current POV.\" If there are ongoing missions in this POV, then their mission types will be labeled.",
+                "Img": "TutorialPage_321309.png"
+            },
+            {
+                "Desc": "While in a non-Trailblazer POV, you can only access specific maps and cannot play certain missions as well as certain content such as Calyxes, Stagnant Shadows, Caverns of Corrosion, Echoes of War, Simulated Universe, Forgotten Hall, etc.",
+                "Img": "TutorialPage_321302.png"
+            },
+            {
+                "Desc": "If you wish to play the aforementioned restricted content, you can first go to the Interastral Peace Guide, Travel Log, or Mission interface, select the button corresponding to the content, and then switch to the suitable character's POV to play the said content.",
+                "Img": "TutorialPage_321305.png"
+            },
+            {
+                "Desc": "Note: The unlock state of Space Anchors in different POVs are independent of each other. The same Space Anchors must be unlocked individually when playing in a different POV.",
+                "Img": "TutorialPage_321304.png"
+            },
+            {
+                "Desc": "Moreover, team setups across different POVs are independent of each other but share their Status Effects, HP, Technique Points, etc.",
+                "Img": "TutorialPage_321307.png"
+            }
+        ]
+    },
+    "3215": {
+        "Name": "Friend's Clearance Lineup",
+        "Tuts": [
+            {
+                "Desc": "You can view your friends' clearance lineups in Treasures Lightward",
+                "Img": "TutorialPage_321501.png"
+            },
+            {
+                "Desc": "If you do not wish for your clearance data to be viewed by your friends, you can select not to display your Treasures Lightward lineups in the Settings page",
+                "Img": "TutorialPage_321502.png"
+            }
+        ]
     }
 }
 
