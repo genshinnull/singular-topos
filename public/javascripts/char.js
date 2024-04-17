@@ -2426,7 +2426,10 @@ $(function () {
                             p: function (u) {
                                 return u.data.replaceAll("``", "<color style='color:#f29e38'>").replaceAll("`", "</color> ")
                             },
-                            data: _notes[this_avatar._id] ? _notes[this_avatar._id] : _changelog2[this_avatar._id]
+                            data: _notes[this_avatar._id] ? _notes[this_avatar._id] : _changelog2[this_avatar._id],
+                            style: {
+                                'margin-top': '15px'
+                            }
                         },
                         class: 'a_section_content'
                     }
