@@ -21,84 +21,7 @@ var _eventvers = [
                     104013,
                     202
                 ],
-                "Tutorial": [
-                    {
-                        "Desc": "더 많은 구역에 약재를 배치할수록 이번 제조의 <color=#F39000>배합률</color>이 증가합니다. 배합률이 <color=#F39000>100% 또는 그 이상</color>에 도달하면 제조를 완료하고 포션을 획득할 수 있습니다",
-                        "Img": "UI_Activity_AlchemySim_Potion_01"
-                    },
-                    {
-                        "Desc": "약재 중첩 배치 기술을 터득하면 약재를 제조할 때마다 연금솥 칸에 약재를 중첩해서 배치할 수 있습니다.<br>연금 레벨 상승에 따라 중첩 배치 가능한 네모칸의 수가 증가합니다",
-                        "Img": "UI_Activity_AlchemySim_Overlap_01"
-                    },
-                    {
-                        "Desc": "약재 제조 방안을 저장해 두면 빠른 제조를 진행할 수 있습니다.<br>빠른 제조 진행 시, <color=#F39000>저장된 방안에 있는 약재</color>가 자동으로 연금솥에 투입됩니다. 재고가 없는 약재는 자동 투입되지 않습니다",
-                        "Img": "UI_Activity_AlchemySim_Template_01"
-                    },
-                    {
-                        "Desc": "각 재배 구역마다 키울 약재를 개별적으로 선택할 수 있습니다. 일정 경영 주기가 지나면 약재는 성숙 상태에 진입하고, 이때부터는 수확할 수 있습니다. 수확 완료 후 재배 구역은 기존에 선택했던 약재를 <color=#F39000>자동 재배</color>합니다.<br>재배 구역의 약재를 변경하면 약재의 성숙 진도가 초기화됩니다",
-                        "Img": "UI_Activity_AlchemySim_Crop_01"
-                    },
-                    {
-                        "Desc": "연금 레벨 상승 후 더 많은 재배 가능 약재를 해금할 수 있습니다.<br>또한, 페보니우스 기사단의 지원 인력에게 자금을 지불해 재배 구역을 확장하면 동시에 더 많은 약재를 재배할 수 있습니다",
-                        "Img": "UI_Activity_AlchemySim_Crop_02"
-                    },
-                    {
-                        "Desc": "약재 분석 기능을 통해 약재를 소모하여 <color=#F39000>약재 레벨</color> 경험치를 획득할 수 있습니다.<br>약재 창고가 여유로울 때 적절하게 약재 분석 기능을 사용하면 가게에 큰 도움을 줄 수 있습니다…",
-                        "Img": "UI_Activity_AlchemySim_Refine_01"
-                    },
-                    {
-                        "Desc": "제조한 포션은 진열대에 올려 판매해야 합니다. (<color=#F39000>효능이 동일한 포션은 동시 판매 불가</color>)<br><color=#F39000>시장 정보</color>를 통해 판매해야 하는 포션을 유추할 수 있으며, 약재의 효능과 특징이 시장의 요구에 부합할수록 <color=#F39000>판매량</color>과 매출이 증가합니다.<br>모든 경영 주기마다 페이몬은 <color=#F39000>시장의 요구에 부합하는 효능과 특징을 기록</color>합니다. 만약 시장의 요구에 더욱 부합하는 효능과 특징을 찾아내면 페이몬이 해당 기록을 업데이트합니다",
-                        "Img": "UI_Activity_AlchemySim_Sell_01"
-                    },
-                    {
-                        "Desc": "경영 주기가 종료될 때마다 포션의 판매 상황을 정리하고, 포션의 판매량으로 재무보고의 평가를 결정합니다. 재무보고를 통해 진열한 포션이 시장의 요구에 부합하는지 확인할 수 있습니다",
-                        "Img": "UI_Activity_AlchemySim_Sell_02"
-                    },
-                    {
-                        "Desc": "경영 기간에는 포션 유통업자가 방문할 수 있습니다. 유통업자는 유통할 포션의 <color=#F39000>효능, 수량</color>을 명확히 요구합니다.<br>유통업자에게 <color=#F39000>2가지 우세 전략</color>을 골라 주면 수익을 확대할 수 있습니다.<br><color=#F39000>유통업자는 유통 지역을 변경하지 않기 때문에, 각 유통업자의 우세 전략은 고정됩니다</color>.<br>유통업자의 유통 재무보고 분석을 통해 유통 전략이 유효한지 확인할 수 있습니다",
-                        "Img": "UI_Activity_AlchemySim_Dealer_01"
-                    },
-                    {
-                        "Desc": "연금 시험은 포션 제조 능력을 확인하는 시험입니다. 시험은 여러 단계로 나뉘어 있고, 차례대로 시험에 응시해야 합니다. 각 시험 단계마다 3번의 도전 기회가 주어집니다. 또한 <color=#F39000>시험 중에 제조한 포션은 획득할 수 없으며, 시험 중에 사용한 약재는 모두 반환됩니다</color>",
-                        "Img": "UI_Activity_AlchemySim_Exam_01"
-                    },
-                    {
-                        "Desc": "시험 단계마다 주요 목표와 차선 목표가 존재합니다. <color=#F39000>주요 목표를 달성하면 즉시 시험에 통과합니다</color>. 차선 목표를 달성하면 이번 시험의 평가가 상승합니다. 시험 보상은 시험 평가에 따라 결정됩니다.<br>시험에 실패할 경우, 일정 주기가 지난 후에 다시 시험을 진행할 수 있습니다",
-                        "Img": "UI_Activity_AlchemySim_Exam_02"
-                    },
-                    {
-                        "Desc": "경영 매뉴얼로 현재 진행 중인 경영 주기를 직접 종료할 수 있습니다. 리사의 의자에서 휴식해도 동일한 효과를 거둘 수 있습니다",
-                        "Img": "UI_Activity_AlchemySim_Handbook_01"
-                    },
-                    {
-                        "Desc": "「경영 상태」 조회를 통해 현재 경영 주기 내 각 작업의 완료 상황을 확인할 수 있습니다. 아이콘을 누르면 목표의 위치를 추적합니다",
-                        "Img": "UI_Activity_AlchemySim_Handbook_02"
-                    },
-                    {
-                        "Desc": "자금과 특수 연금 비료를 소모해 약재의 성숙을 가속할 수 있습니다.<br>소모되는 자금은 약재 <color=#F39000>성숙에 필요한 남은 경영 주기</color>에 따라 결정됩니다",
-                        "Img": "UI_Activity_AlchemySim_Accelerate_01"
-                    },
-                    {
-                        "Desc": "경영 주기마다 시작 시 1회의 제조 기회를 보유합니다. 연금 시 사용하는 약재가 많을수록 더 높은 <color=#F39000>연금 레벨 경험치</color>와 <color=#F39000>약재 레벨 경험치</color>를 획득하고, 더 강력한 포션을 제조할 기회가 주어집니다. 제조 기회를 적절히 이용해 보세요",
-                        "Img": "UI_Activity_AlchemySim_Potion_04"
-                    },
-                    {
-                        "Desc": "약재를 배치하면 HP 등 5종의 포션 <color=#F39000>효능</color> 수치를 획득할 수 있습니다. 연금 완료 시, <color=#F39000>가장 높은</color> 수치를 가진 효능 1종으로 포션의 <color=#F39000>종류</color> 및 <color=#F39000>등급</color>이 결정됩니다. 포션의 등급은 초급, 중급, 상급, 특급 등 4가지로 나뉘며 <color=#F39000>판매가</color>에 영향을 줍니다",
-                        "Img": "UI_Activity_AlchemySim_Potion_02"
-                    },
-                    {
-                        "Desc": "효능 수치 중 <color=#F39000>다음 등급에 도달하지 못한 부분</color>은 +0 ~ +10의 <color=#F39000>포션 레벨</color>로 전환되며 포션의 <color=#F39000>판매가를 증가</color>시킵니다. 배합률 100% 초과, 화려한 포션 병 사용 또는 행운 보너스 발생 시에도 포션의 레벨이 증가할 수 있습니다",
-                        "Img": "UI_Activity_AlchemySim_Potion_03"
-                    },
-                    {
-                        "Desc": "약재는 온기, 지속 등 10가지 <color=#F39000>특징</color>을 보유하고 있습니다. 상응하는 약재를 2개 이상 배치하면 포션이 해당 특징을 발현할 수 있습니다. 약재는 초기에 최대 2가지 특징을 보유합니다",
-                        "Img": "UI_Activity_AlchemySim_Potion_05"
-                    },
-                    {
-                        "Desc": "포션 효능 중, 수치가 가장 높은 두 가지 효능이 <color=#F39000>동일한 등급에 속하고</color> 일정 수준을 달성한 경우, 복합 포션으로 전환됩니다. 복합 포션은 <color=#F39000>두 가지 효능</color>을 보유하지만 판매가는 증가하지 않습니다. 다만 더 쉽게 시장의 요구를 만족시켜 판매량을 늘릴 수 있습니다",
-                        "Img": "UI_Activity_AlchemySim_Potion_06"
-                    }
-                ]
+                "Tutorial": []
             },
             {
                 "_id": 5182,
@@ -116,26 +39,7 @@ var _eventvers = [
                     104012
                 ],
                 "Tutorial": [
-                    {
-                        "Desc": "「파이즈 토론장」에 진입해 전투를 시작한 후, <color style='color:#FFCC33;'>이동을 멈추거나 스킬을 발동</color>하면 자동으로 <color style='color:#FFCC33;'>「시간 초월」</color> 상태에 진입합니다. 이때 이동 또는 스킬 발동을 시도하면 시간이 다시 흐릅니다",
-                        "Img": "UI_Activity_AutoTimeStop_01"
-                    },
-                    {
-                        "Desc": "전투 중에 「파이즈 에너지」는 시간에 따라 지속적으로 증가하며, 적을 처치해도 「파이즈 에너지」를 획득할 수 있습니다. 「파이즈 에너지」가 일정 수치에 도달한 상태에서 <color style='color:#FFCC33;'>특정 스킬 발동 후 즉시 행동을 멈추면</color>, 필드 위에 「초월 입자」가 나타납니다",
-                        "Img": "UI_Activity_AutoTimeStop_02"
-                    },
-                    {
-                        "Desc": "뷰파인더를 조정해서 캐릭터가 「초월 입자」를 가리도록 하면 입자를 획득해 「파이즈 에너지」를 대가로 「초월 스킬」을 발동해서 랜덤 「파이즈 지원」을 획득할 수 있습니다. 「파이즈 에너지」를 최대치까지 모으면 「초월 스킬」을 <color style='color:#FFCC33;'>3</color>회 발동할 수 있습니다. 만약 50초 동안 초월 스킬을 발동하지 않으면 캐릭터가 주는 피해가 현저하게 감소합니다",
-                        "Img": "UI_Activity_AutoTimeStop_05"
-                    },
-                    {
-                        "Desc": "도전에서 간헐적으로 <color style='color:#FFCC33;'>보너스 적</color>이 등장합니다. 보너스 적은 일정 시간이 지나면 일반 적으로 변경됩니다. 보너스 적을 처치하면 더 많은 「파이즈 에너지」를 획득할 수 있습니다",
-                        "Img": "UI_Activity_AutoTimeStop_04"
-                    },
-                    {
-                        "Desc": "도전 중에 간헐적으로 <color style='color:#FFCC33;'>위협 탄막</color>과 <color style='color:#FFCC33;'>에너지 탄막</color>이 나타납니다. 위협 탄막에 맞으면 피해를 받고, 에너지 탄막에 닿으면 「파이즈 에너지」를 획득하고 검증 점수가 증가합니다",
-                        "Img": "UI_Activity_AutoTimeStop_03"
-                    }
+                    13270
                 ]
             },
             {
@@ -152,38 +56,7 @@ var _eventvers = [
                     202
                 ],
                 "Tutorial": [
-                    {
-                        "Desc": "「폭신폭신 야옹이집」을 배치할 때는 다양한 요구에 따라 가구를 선택해야 합니다.<br>가구에는 <color style='color:#FFCC33;'>쾌적, 내구, 미관</color> 3가지 속성 수치가 있습니다. 각 유형마다 적절한 가구를 1개씩 선택해, 구역 전체의 속성 수치를 조건에 <color style='color:#FFCC33;'>맞게</color> 구성해야 합니다",
-                        "Img": "UI_Activity_Catcafe_01"
-                    },
-                    {
-                        "Desc": "가구의 주요 속성은 왼쪽 상단에 <color style='color:#FFCC33;'>아이콘</color>으로 표시됩니다. 주요 속성 외에도 소량의 다른 속성을 제공합니다.<br>도전을 완료하는 데 필요한 가구의 <color style='color:#FFCC33;'>조합은 단 하나</color>뿐이며 조합 내 모든 가구의 <color style='color:#FFCC33;'>외관은 가장 조화롭게</color> 구성되어 있습니다",
-                        "Img": "UI_Activity_Catcafe_02"
-                    },
-                    {
-                        "Desc": "「폭신폭신 야옹이집」 배치 완료 후, 고양이 밥그릇에 <color style='color:#FFCC33;'>먹이 주기</color>를 하면 고양이들의 인정을 받을 수 있습니다. 먹이를 주고 나면 「야옹 왕좌」에 상응하는 고양이를 소환하거나, 직접 고양이를 초대해 같이 놀 수 있습니다",
-                        "Img": "UI_Activity_Catcafe_03"
-                    },
-                    {
-                        "Desc": "「야옹 왕좌」에서 고양이를 선택하거나, 직접 고양이를 초대해 같이 놀 수 있습니다.<br>고양이 호감도는 <color style='color:#FFCC33;'>신뢰, 친밀, 절친</color> 3가지 단계로 구성되어 있습니다",
-                        "Img": "UI_Activity_Catcafe_04"
-                    },
-                    {
-                        "Desc": "쓰다듬을 수 있는 부위는 오른쪽 귀, 왼쪽 귀, 얼굴, 하체, 상체, 꼬리, 오른발, 왼발까지 총 <color style='color:#FFCC33;'>8곳</color>입니다. 선호하는 부위는 고양이마다 다릅니다",
-                        "Img": "UI_Activity_Catcafe_05"
-                    },
-                    {
-                        "Desc": "<color style='color:#FFCC33;'>{LAYOUT_MOBILE#화면 터치로}{LAYOUT_PC#마우스 클릭으로}{LAYOUT_PS#버튼 조작으로}</color> 고양이를 쓰다듬을 수 있습니다. <color style='color:#FFCC33;'>고양이가 선호하는 부위</color>를 쓰다듬으면 호감도가 상승합니다. <color style='color:#FFCC33;'>선호하지 않는 부위</color>를 만질 경우에는 호감도가 변하지 않거나 오히려 하락합니다",
-                        "Img": "UI_Activity_Catcafe_06"
-                    },
-                    {
-                        "Desc": "같은 부위를 계속해서 쓰다듬으면 호감도 상승률이 <color style='color:#FFCC33;'>점점 낮아져</color> 더 이상 증가하지 않게 됩니다. 때문에 <color style='color:#FFCC33;'>다양한 부위</color>를 쓰다듬어야 합니다.<br>쓰다듬는 부위를 바꿔가면서 일정 횟수 이상 쓰다듬으면 고양이가 선호하는 부위의 호감도 상승률이 <color style='color:#FFCC33;'>초기화</color>됩니다",
-                        "Img": "UI_Activity_Catcafe_07"
-                    },
-                    {
-                        "Desc": "고양이 호감도 <color style='color:#FFCC33;'>단계가 상승</color>하면, 기존 <color style='color:#FFCC33;'>쓰다듬기 비선호 부위가 변경되어</color> 고양이가 쓰다듬기를 허락할 수도 있습니다.<br>고양이와 좋은 관계를 만들어 보세요!",
-                        "Img": "UI_Activity_Catcafe_08"
-                    }
+                    6155
                 ]
             },
             {
@@ -201,72 +74,7 @@ var _eventvers = [
                     104013,
                     202
                 ],
-                "Tutorial": [
-                    {
-                        "Desc": "「둥글뒹굴 집중포격」 도전에서는 원격 조종 장치로 포탑을 조종해 슬라임을 공격해야 합니다. 제한 시간 내에 최대한 많은 슬라임을 처치하고 더 높은 테스트 점수를 획득하세요.<br>대형 슬라임은 처치하기 어렵지만, 처치하면 더 높은 점수를 획득할 수 있습니다",
-                        "Img": "UI_Activity_SlimeCannon_01"
-                    },
-                    {
-                        "Desc": "캐릭터와 포탑을 잇는 방향에 위치한 축이 바로 포탑의 조준선입니다. <color=#ffcc33>캐릭터를 이동하면 포탑의 조준선을 조정할 수 있습니다</color>",
-                        "Img": "UI_Activity_SlimeCannon_02"
-                    },
-                    {
-                        "Desc": "<color=#ffcc33>발사 버튼을 누르면</color> 원격 조종 장치로 포탑을 조종해 조준한 방향으로 <color=#ffcc33>현재 장전된 포탄을 발사</color>합니다. 포탄 발사 후, 포탑은 즉시 <color=#ffacff>「번개 원소」</color>, <color=#ff9999>「불 원소」</color>, <color=#99ffff>「얼음 원소」</color>와 같은 세 가지 원소 포탄 중 한 가지를 무작위로 장전합니다. 포탄의 타입은 <color=#ffcc33>조준선의 색깔</color>을 통해 확인할 수 있습니다",
-                        "Img": "UI_Activity_SlimeCannon_03"
-                    },
-                    {
-                        "Desc": "원소 포탄이 슬라임에게 명중하면 각 원소에 따라 상응하는 원소 피해와 특수한 효과를 줍니다.<br>「과중부하 효과」: 폭발이 발생해 주변의 적을 날려버립니다.<br>「빙극 효과」: 광범위한 얼음 원소 피해와 물리 피해를 주고 적의 모든 원소 내성을 감소시킵니다.<br>「용해 효과」: 이번 공격을 대폭 강화해 공격 범위가 증가하고 추가 물리 피해를 줍니다.<br>원소 유형이 동일한 슬라임에게 명중하면 공격이 무효화됩니다",
-                        "Img": "UI_Activity_SlimeCannon_04"
-                    },
-                    {
-                        "Desc": "포탑은 시간이 지남에 따라 점차 충전됩니다. 충분한 에너지가 모이면 <color=#ffcc33>포탑에 접근</color>해 에너지를 소모하여 강력한 관통 포탄을 발사할 수 있습니다.<br>포탑은 최대 2발 분량의 관통 포탄 에너지를 축적할 수 있습니다",
-                        "Img": "UI_Activity_SlimeCannon_15"
-                    },
-                    {
-                        "Desc": "일반 테스트는 타임어택 도전입니다. 해당 테스트에서 슬라임은 움직이지 않습니다. 포탑을 조작하면서 필드에 나타나는 특수 장치를 활용해 최대한 많은 슬라임을 처치하세요",
-                        "Img": "UI_Activity_SlimeCannon_05"
-                    },
-                    {
-                        "Desc": "부하 테스트는 타임어택 도전입니다. 해당 테스트에서는 슬라임들이 계속해서 <color=#ffcc33>퇴장 라인을 향해 이동합니다</color>. 슬라임이 성공적으로 퇴장 라인에 도착하면 <color=#ffcc33>즉시 퇴장해서 처치 점수를 획득하지 못하게 됩니다</color>.<br>최대한 슬라임이 퇴장하기 전에 처치하세요",
-                        "Img": "UI_Activity_SlimeCannon_06"
-                    },
-                    {
-                        "Desc": "극한 테스트는 타임어택 도전입니다. <color=#ffcc33>테스트가 진행되는 동안 테스트 진도가 계속해서 감소합니다. 테스트 진도가 0에 도달하면 도전이 종료됩니다</color>.<br>포탑으로 슬라임을 처치하면 테스트 시간을 획득해 테스트 진도가 회복됩니다.<br>테스트 시작 후 일정 시간마다 테스트 난이도가 상승합니다. 이에 따라 테스트 진도의 감소 속도와 슬라임 처치 점수 배율도 증가합니다",
-                        "Img": "UI_Activity_SlimeCannon_07"
-                    },
-                    {
-                        "Desc": "과중부하 효과: 폭발이 발생해 주변의 적을 <color=#ffcc33>날립니다</color>.<br>슬라임을 필드 밖으로 날리면 빠르게 처치할 수 있습니다",
-                        "Img": "UI_Activity_SlimeCannon_08"
-                    },
-                    {
-                        "Desc": "빙극 효과: <color=#ffcc33>일정 범위 내</color>의 적에게 <color=#ffcc33>얼음 원소 피해와 물리 피해</color>를 주고, <color=#ffcc33>적의 모든 원소 내성이 감소합니다</color>",
-                        "Img": "UI_Activity_SlimeCannon_09"
-                    },
-                    {
-                        "Desc": "용해 효과: 이번 공격이 대폭 강화됩니다. 공격 범위가 증가하고 추가 <color=#ffcc33>물리 피해</color>를 줍니다",
-                        "Img": "UI_Activity_SlimeCannon_10"
-                    },
-                    {
-                        "Desc": "이번 테스트에는 「무한 화력」 기계 장치가 추가되어 테스트를 도와줍니다.<br>포탄이 「무한 화력」에 명중하면, 포탑은 <color=#ffcc33>특수 포탄 연속 발사</color> 상태로 전환됩니다. 특수 포탄은 적에게 <color=#ffcc33>물리 피해</color>를 줍니다. 상태 지속 시간: 6초.<br>일정 시간 내에 장치를 명중시키지 못하면 해당 장치는 사라집니다",
-                        "Img": "UI_Activity_SlimeCannon_11"
-                    },
-                    {
-                        "Desc": "이번 테스트에는 「부하 영역」 기계 장치가 추가되어 테스트를 도와줍니다.<br>포탄이 「부하 영역」에 명중하면 고위험 영역이 생성되어 <color=#ffcc33>지속적으로 주변의 슬라임을 끌어당기며 물리 피해를 줍니다</color>.<br>일정 시간 내에 장치를 명중시키지 못하면 해당 장치는 사라집니다",
-                        "Img": "UI_Activity_SlimeCannon_12"
-                    },
-                    {
-                        "Desc": "이번 테스트에는 「입체 타격」 기계 장치가 추가되어 테스트를 도와줍니다. 「입체 타격」은 <color=#ffacff>「번개 원소」</color>, <color=#ff9999>「불 원소」</color>, <color=#99ffff>「얼음 원소」</color> 총 3가지 타입으로 구성되어 있습니다. 포탄이 「입체 타격」에 명중하면, <color=#ffcc33>필드 위에 있는 같은 원소 타입의 슬라임이 전부 즉사합니다</color>.<br>일정 시간 내에 장치를 명중시키지 못하면 해당 장치는 사라집니다",
-                        "Img": "UI_Activity_SlimeCannon_13"
-                    },
-                    {
-                        "Desc": "이번 테스트에는 「모의 장애물」 기계 장치가 추가되어 포탑 테스트를 도와줍니다.<br><color=#ffcc33>관통 포탄</color>으로 해당 장치를 파괴할 수 있으며, 해당 장치는 관통 포탄을 제외한 <color=#ffcc33>모든 포탄을 저지</color>합니다",
-                        "Img": "UI_Activity_SlimeCannon_14"
-                    },
-                    {
-                        "Desc": "",
-                        "Img": "UI_Activity_SlimeCannon_15"
-                    }
-                ]
+                "Tutorial": []
             }
         ]
     }
@@ -494,5 +302,72 @@ var _items = {
         "Desc": "「복슬복슬 고양이 성」에서 볼 수 있는 고양이용 왕좌 모양 종합 가구. 고양이들이 좋아하는 실뭉치 장식과 부드러운 붉은색 방석을 설치했다.<br>고양이들 사이에는 이런 전설이 있다고 전해진다. 「운명의 순간이 강림하면, 그릇 속에 미식이 가득 찰 것이다. 호명된 고양이는 맛있는 식사를 즐기며 왕좌에 올라 지고지상한 지배자가 될지어니…」 이 때문에 많은 고양이들이 왕좌를 둘러싼 채 운명이 도래할 순간을 조용히 기다리고 있다…",
         "Icon": "UI_Homeworld_Interior_Common_Decoration_Prop_Lumaotai_01_Lod0",
         "Type": 3
+    }
+}
+
+var _tuts = {
+    "6155": {
+        "T": "복슬복슬 성 대모험",
+        "S": "튜토리얼",
+        "L": [
+            {
+                "I": "UI_Activity_Catcafe_01",
+                "D": "「폭신폭신 야옹이집」을 배치할 때는 다양한 요구에 따라 가구를 선택해야 합니다.<br>가구에는 <color style='color:#FFCC33;'>쾌적, 내구, 미관</color> 3가지 속성 수치가 있습니다. 각 유형마다 적절한 가구를 1개씩 선택해, 구역 전체의 속성 수치를 조건에 <color style='color:#FFCC33;'>맞게</color> 구성해야 합니다"
+            },
+            {
+                "I": "UI_Activity_Catcafe_02",
+                "D": "가구의 주요 속성은 왼쪽 상단에 <color style='color:#FFCC33;'>아이콘</color>으로 표시됩니다. 주요 속성 외에도 소량의 다른 속성을 제공합니다.<br>도전을 완료하는 데 필요한 가구의 <color style='color:#FFCC33;'>조합은 단 하나</color>뿐이며 조합 내 모든 가구의 <color style='color:#FFCC33;'>외관은 가장 조화롭게</color> 구성되어 있습니다"
+            },
+            {
+                "I": "UI_Activity_Catcafe_03",
+                "D": "「폭신폭신 야옹이집」 배치 완료 후, 고양이 밥그릇에 <color style='color:#FFCC33;'>먹이 주기</color>를 하면 고양이들의 인정을 받을 수 있습니다. 먹이를 주고 나면 「야옹 왕좌」에 상응하는 고양이를 소환하거나, 직접 고양이를 초대해 같이 놀 수 있습니다"
+            },
+            {
+                "I": "UI_Activity_Catcafe_04",
+                "D": "「야옹 왕좌」에서 고양이를 선택하거나, 직접 고양이를 초대해 같이 놀 수 있습니다.<br>고양이 호감도는 <color style='color:#FFCC33;'>신뢰, 친밀, 절친</color> 3가지 단계로 구성되어 있습니다"
+            },
+            {
+                "I": "UI_Activity_Catcafe_05",
+                "D": "쓰다듬을 수 있는 부위는 오른쪽 귀, 왼쪽 귀, 얼굴, 하체, 상체, 꼬리, 오른발, 왼발까지 총 <color style='color:#FFCC33;'>8곳</color>입니다. 선호하는 부위는 고양이마다 다릅니다"
+            },
+            {
+                "I": "UI_Activity_Catcafe_06",
+                "D": "<color style='color:#FFCC33;'>{LAYOUT_MOBILE#화면 터치로}{LAYOUT_PC#마우스 클릭으로}{LAYOUT_PS#버튼 조작으로}</color> 고양이를 쓰다듬을 수 있습니다. <color style='color:#FFCC33;'>고양이가 선호하는 부위</color>를 쓰다듬으면 호감도가 상승합니다. <color style='color:#FFCC33;'>선호하지 않는 부위</color>를 만질 경우에는 호감도가 변하지 않거나 오히려 하락합니다"
+            },
+            {
+                "I": "UI_Activity_Catcafe_07",
+                "D": "같은 부위를 계속해서 쓰다듬으면 호감도 상승률이 <color style='color:#FFCC33;'>점점 낮아져</color> 더 이상 증가하지 않게 됩니다. 때문에 <color style='color:#FFCC33;'>다양한 부위</color>를 쓰다듬어야 합니다.<br>쓰다듬는 부위를 바꿔가면서 일정 횟수 이상 쓰다듬으면 고양이가 선호하는 부위의 호감도 상승률이 <color style='color:#FFCC33;'>초기화</color>됩니다"
+            },
+            {
+                "I": "UI_Activity_Catcafe_08",
+                "D": "고양이 호감도 <color style='color:#FFCC33;'>단계가 상승</color>하면, 기존 <color style='color:#FFCC33;'>쓰다듬기 비선호 부위가 변경되어</color> 고양이가 쓰다듬기를 허락할 수도 있습니다.<br>고양이와 좋은 관계를 만들어 보세요!"
+            }
+        ]
+    },
+    "13270": {
+        "T": "파이즈 효과 토론",
+        "S": "튜토리얼",
+        "L": [
+            {
+                "I": "UI_Activity_AutoTimeStop_01",
+                "D": "「파이즈 토론장」에 진입해 전투를 시작한 후, <color style='color:#FFCC33;'>이동을 멈추거나 스킬을 발동</color>하면 자동으로 <color style='color:#FFCC33;'>「시간 초월」</color> 상태에 진입합니다. 이때 이동 또는 스킬 발동을 시도하면 시간이 다시 흐릅니다"
+            },
+            {
+                "I": "UI_Activity_AutoTimeStop_02",
+                "D": "전투 중에 「파이즈 에너지」는 시간에 따라 지속적으로 증가하며, 적을 처치해도 「파이즈 에너지」를 획득할 수 있습니다. 「파이즈 에너지」가 일정 수치에 도달한 상태에서 <color style='color:#FFCC33;'>특정 스킬 발동 후 즉시 행동을 멈추면</color>, 필드 위에 「초월 입자」가 나타납니다"
+            },
+            {
+                "I": "UI_Activity_AutoTimeStop_05",
+                "D": "뷰파인더를 조정해서 캐릭터가 「초월 입자」를 가리도록 하면 입자를 획득해 「파이즈 에너지」를 대가로 「초월 스킬」을 발동해서 랜덤 「파이즈 지원」을 획득할 수 있습니다. 「파이즈 에너지」를 최대치까지 모으면 「초월 스킬」을 <color style='color:#FFCC33;'>3</color>회 발동할 수 있습니다. 만약 50초 동안 초월 스킬을 발동하지 않으면 캐릭터가 주는 피해가 현저하게 감소합니다"
+            },
+            {
+                "I": "UI_Activity_AutoTimeStop_04",
+                "D": "도전에서 간헐적으로 <color style='color:#FFCC33;'>보너스 적</color>이 등장합니다. 보너스 적은 일정 시간이 지나면 일반 적으로 변경됩니다. 보너스 적을 처치하면 더 많은 「파이즈 에너지」를 획득할 수 있습니다"
+            },
+            {
+                "I": "UI_Activity_AutoTimeStop_03",
+                "D": "도전 중에 간헐적으로 <color style='color:#FFCC33;'>위협 탄막</color>과 <color style='color:#FFCC33;'>에너지 탄막</color>이 나타납니다. 위협 탄막에 맞으면 피해를 받고, 에너지 탄막에 닿으면 「파이즈 에너지」를 획득하고 검증 점수가 증가합니다"
+            }
+        ]
     }
 }

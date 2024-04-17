@@ -149,15 +149,15 @@ var GI = [
     },
     {
         "Title": {
-            "CH": "活动",
-            "EN": "Events",
-            "RU": "Событие"
+            "CH": "教程",
+            "EN": "Tutorials",
+            "RU": "Обучение"
         },
         "Features": [],
         "Href": {
-            "CH": "/gi/event",
-            "EN": "/gi/event",
-            "RU": "/gi/event"
+            "CH": "/gi/tut",
+            "EN": "/gi/tut",
+            "RU": "/gi/tut"
         }
     },
     {
@@ -201,15 +201,15 @@ var GI = [
     },
     {
         "Title": {
-            "CH": "教程",
-            "EN": "Tutorials",
-            "RU": "Обучение"
+            "CH": "活动",
+            "EN": "Events",
+            "RU": "Событие"
         },
         "Features": [],
         "Href": {
-            "CH": "/gi/tut",
-            "EN": "/gi/tut",
-            "RU": "/gi/tut"
+            "CH": "/gi/event",
+            "EN": "/gi/event",
+            "RU": "/gi/event"
         }
     },
     {
@@ -379,13 +379,13 @@ var SR = [
     },
     {
         "Title": {
-            "CH": "活动",
-            "EN": "Events"
+            "CH": "教程",
+            "EN": "Tutorials",
         },
         "Features": [],
         "Href": {
-            "CH": "/sr/event",
-            "EN": "/sr/event"
+            "CH": "/sr/tut",
+            "EN": "/sr/tut",
         }
     },
     {
@@ -423,13 +423,13 @@ var SR = [
     },
     {
         "Title": {
-            "CH": "教程",
-            "EN": "Tutorials",
+            "CH": "活动",
+            "EN": "Events"
         },
         "Features": [],
         "Href": {
-            "CH": "/sr/tut",
-            "EN": "/sr/tut",
+            "CH": "/sr/event",
+            "EN": "/sr/event"
         }
     },
     {

@@ -658,11 +658,12 @@ var links = {
         },
         {
             "Name": {
-                "CH": "活动",
-                "EN": "Events",
-                "RU": "Событие"
+                "CH": "教程",
+                "EN": "Tutorials",
+                "RU": "Обучение"
             },
-            "Link": "/gi/event"
+            "Link": "/gi/tut"
+
         },
         {
             "Name": {
@@ -690,12 +691,11 @@ var links = {
         },
         {
             "Name": {
-                "CH": "教程",
-                "EN": "Tutorials",
-                "RU": "Обучение"
+                "CH": "活动",
+                "EN": "Events",
+                "RU": "Событие"
             },
-            "Link": "/gi/tut"
-
+            "Link": "/gi/event"
         },
         {
             "Name": {
@@ -775,10 +775,10 @@ var links = {
         },
         {
             "Name": {
-                "CH": "活动",
-                "EN": "Events"
+                "CH": "教程",
+                "EN": "Tutorials"
             },
-            "Link" : "/sr/event"
+            "Link" : "/sr/tut"
         },
         {
             "Name": {
@@ -803,10 +803,10 @@ var links = {
         },
         {
             "Name": {
-                "CH": "教程",
-                "EN": "Tutorials"
+                "CH": "活动",
+                "EN": "Events"
             },
-            "Link" : "/sr/tut"
+            "Link" : "/sr/event"
         },
         {
             "Name": {

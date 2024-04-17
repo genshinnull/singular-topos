@@ -3407,7 +3407,7 @@ var _Monsters = {
         ],
         "HP": 2.0,
         "HPCurve": 1,
-        "Name": "Большой Дендро слайм"
+        "Name": "Large Dendro Slime"
     },
     "105": {
         "Color": "Elec",
@@ -3417,7 +3417,7 @@ var _Monsters = {
         ],
         "HP": 0.8,
         "HPCurve": 1,
-        "Name": "Электро слайм"
+        "Name": "Electro Slime"
     },
     "106": {
         "Color": "Elec",
@@ -3427,7 +3427,7 @@ var _Monsters = {
         ],
         "HP": 2.0,
         "HPCurve": 1,
-        "Name": "Большой Электро слайм"
+        "Name": "Large Electro Slime"
     },
     "107": {
         "Color": "Elec",
@@ -3437,7 +3437,7 @@ var _Monsters = {
         ],
         "HP": 2.0,
         "HPCurve": 1,
-        "Name": "Электро слайм-мутант"
+        "Name": "Mutated Electro Slime"
     },
     "108": {
         "Color": "Ice",
@@ -3447,7 +3447,7 @@ var _Monsters = {
         ],
         "HP": 0.8,
         "HPCurve": 1,
-        "Name": "Крио слайм"
+        "Name": "Cryo Slime"
     },
     "109": {
         "Color": "Ice",
@@ -3457,7 +3457,7 @@ var _Monsters = {
         ],
         "HP": 2.0,
         "HPCurve": 1,
-        "Name": "Большой Крио слайм"
+        "Name": "Large Cryo Slime"
     },
     "110": {
         "Color": "Water",
@@ -3467,7 +3467,7 @@ var _Monsters = {
         ],
         "HP": 0.8,
         "HPCurve": 1,
-        "Name": "Гидро слайм"
+        "Name": "Hydro Slime"
     },
     "111": {
         "Color": "Water",
@@ -3477,7 +3477,7 @@ var _Monsters = {
         ],
         "HP": 2.0,
         "HPCurve": 1,
-        "Name": "Большой Гидро слайм"
+        "Name": "Large Hydro Slime"
     },
     "112": {
         "Color": "Fire",
@@ -3487,7 +3487,7 @@ var _Monsters = {
         ],
         "HP": 0.8,
         "HPCurve": 1,
-        "Name": "Пиро слайм"
+        "Name": "Pyro Slime"
     },
     "113": {
         "Color": "Fire",
@@ -3497,7 +3497,7 @@ var _Monsters = {
         ],
         "HP": 2.0,
         "HPCurve": 1,
-        "Name": "Большой Пиро слайм"
+        "Name": "Large Pyro Slime"
     },
     "115": {
         "Color": "Rock",
@@ -3507,7 +3507,7 @@ var _Monsters = {
         ],
         "HP": 2.0,
         "HPCurve": 1,
-        "Name": "Большой Гео слайм"
+        "Name": "Large Geo Slime"
     },
     "201": {
         "Color": "Wind",
@@ -3517,7 +3517,7 @@ var _Monsters = {
         ],
         "HP": 5.0,
         "HPCurve": 1,
-        "Name": "Глаз бури"
+        "Name": "Eye of the Storm"
     },
     "404": {
         "Color": "Water",
@@ -3527,7 +3527,7 @@ var _Monsters = {
         ],
         "HP": 9.0,
         "HPCurve": 1,
-        "Name": "Гидро гипостазис"
+        "Name": "Hydro Hypostasis"
     },
     "405": {
         "Color": "Ice",
@@ -3537,7 +3537,7 @@ var _Monsters = {
         ],
         "HP": 7.0,
         "HPCurve": 1,
-        "Name": "Крио гипостазис"
+        "Name": "Cryo Hypostasis"
     },
     "4051": {
         "Color": "Ice",
@@ -3547,7 +3547,7 @@ var _Monsters = {
         ],
         "HP": 4.5,
         "HPCurve": 2,
-        "Name": "Соната снежной тропы"
+        "Name": "Sonata of the Snowy Path"
     },
     "406": {
         "Color": "Fire",
@@ -3557,7 +3557,7 @@ var _Monsters = {
         ],
         "HP": 7.0,
         "HPCurve": 1,
-        "Name": "Пиро гипостазис"
+        "Name": "Pyro Hypostasis"
     },
     "407": {
         "Color": "Grass",
@@ -3567,7 +3567,7 @@ var _Monsters = {
         ],
         "HP": 9.0,
         "HPCurve": 1,
-        "Name": "Дендро гипостазис"
+        "Name": "Dendro Hypostasis"
     },
     "5020": {
         "Color": "Water",
@@ -3577,7 +3577,7 @@ var _Monsters = {
         ],
         "HP": 1.6,
         "HPCurve": 1,
-        "Name": "Гидро мимик: Кабан"
+        "Name": "Hydro Mimic Boar"
     },
     "5021": {
         "Color": "Water",
@@ -3587,7 +3587,7 @@ var _Monsters = {
         ],
         "HP": 3.4,
         "HPCurve": 1,
-        "Name": "Гидро мимик: Кабан"
+        "Name": "Hydro Mimic Boar (Enhanced)"
     },
     "503": {
         "Color": "Water",
@@ -3597,7 +3597,7 @@ var _Monsters = {
         ],
         "HP": 0.8,
         "HPCurve": 1,
-        "Name": "Гидро мимик: Журавль"
+        "Name": "Hydro Mimic Crane"
     },
     "5040": {
         "Color": "Water",
@@ -3607,7 +3607,7 @@ var _Monsters = {
         ],
         "HP": 1.6,
         "HPCurve": 1,
-        "Name": "Гидро мимик: Краб"
+        "Name": "Hydro Mimic Crab"
     },
     "5041": {
         "Color": "Water",
@@ -3617,7 +3617,7 @@ var _Monsters = {
         ],
         "HP": 0.6,
         "HPCurve": 1,
-        "Name": "Гидро мимик: Краб"
+        "Name": "Hydro Mimic Crab (Enhanced)"
     },
     "505": {
         "Color": "Water",
@@ -3627,7 +3627,7 @@ var _Monsters = {
         ],
         "HP": 3.0,
         "HPCurve": 1,
-        "Name": "Гидро мимик: Воробей"
+        "Name": "Hydro Mimic Finch"
     },
     "506": {
         "Color": "Water",
@@ -3637,7 +3637,7 @@ var _Monsters = {
         ],
         "HP": 1.6,
         "HPCurve": 1,
-        "Name": "Гидро мимик: Утка"
+        "Name": "Hydro Mimic Mallard"
     },
     "5070": {
         "Color": "Water",
@@ -3647,7 +3647,7 @@ var _Monsters = {
         ],
         "HP": 1.4,
         "HPCurve": 1,
-        "Name": "Гидро мимик: Белка"
+        "Name": "Hydro Mimic Squirrel"
     },
     "5071": {
         "Color": "Water",
@@ -3657,7 +3657,7 @@ var _Monsters = {
         ],
         "HP": 3.4,
         "HPCurve": 1,
-        "Name": "Гидро мимик: Белка"
+        "Name": "Hydro Mimic Squirrel (Enhanced)"
     },
     "508": {
         "Color": "Water",
@@ -3667,7 +3667,7 @@ var _Monsters = {
         ],
         "HP": 3.0,
         "HPCurve": 1,
-        "Name": "Гидро мимик: Лягушка"
+        "Name": "Hydro Mimic Frog"
     },
     "509": {
         "Color": "Water",
@@ -3677,7 +3677,7 @@ var _Monsters = {
         ],
         "HP": 0.8,
         "HPCurve": 1,
-        "Name": "Гидро мимик: Коршун"
+        "Name": "Hydro Mimic Raptor"
     },
     "510": {
         "Color": "Water",
@@ -3687,7 +3687,7 @@ var _Monsters = {
         ],
         "HP": 2.5,
         "HPCurve": 2,
-        "Name": "Дробящий воду фантазм"
+        "Name": "Tainted Water-Splitting Phantasm"
     },
     "5102": {
         "Color": "Water",
@@ -3697,7 +3697,7 @@ var _Monsters = {
         ],
         "HP": 7.3,
         "HPCurve": 2,
-        "Name": "Бывалый дробящий воду фантазм"
+        "Name": "Veteran Tainted Water-Splitting Phantasm"
     },
     "511": {
         "Color": "Water",
@@ -3707,7 +3707,7 @@ var _Monsters = {
         ],
         "HP": 2,
         "HPCurve": 2,
-        "Name": "Извергающий воду фантазм"
+        "Name": "Tainted Water-Spouting Phantasm"
     },
     "5112": {
         "Color": "Water",
@@ -3717,7 +3717,7 @@ var _Monsters = {
         ],
         "HP": 6.52,
         "HPCurve": 2,
-        "Name": "Бывалый извергающий воду фантазм"
+        "Name": "Veteran Tainted Water-Spouting Phantasm"
     },
     "512": {
         "Color": "Water",
@@ -3727,7 +3727,7 @@ var _Monsters = {
         ],
         "HP": 11,
         "HPCurve": 2,
-        "Name": "Гидротульпа"
+        "Name": "Hydro Tulpa"
     },
     "513": {
         "Color": "Water",
@@ -3737,7 +3737,7 @@ var _Monsters = {
         ],
         "HP": 1.2,
         "HPCurve": 2,
-        "Name": "Полутульпа"
+        "Name": "Half-Tulpa"
     },
     "601": {
         "Color": "Water",
@@ -3747,7 +3747,7 @@ var _Monsters = {
         ],
         "HP": 0.8,
         "HPCurve": 2,
-        "Name": "Гидро призрак"
+        "Name": "Hydro Specter"
     },
     "602": {
         "Color": "Rock",
@@ -3757,7 +3757,7 @@ var _Monsters = {
         ],
         "HP": 0.8,
         "HPCurve": 2,
-        "Name": "Гео призрак"
+        "Name": "Geo Specter"
     },
     "603": {
         "Color": "Wind",
@@ -3767,7 +3767,7 @@ var _Monsters = {
         ],
         "HP": 0.8,
         "HPCurve": 2,
-        "Name": "Анемо призрак"
+        "Name": "Anemo Specter"
     },
     "604": {
         "Color": "Ice",
@@ -3777,7 +3777,7 @@ var _Monsters = {
         ],
         "HP": 0.8,
         "HPCurve": 2,
-        "Name": "Крио призрак"
+        "Name": "Cryo Specter"
     },
     "605": {
         "Color": "Elec",
@@ -3787,7 +3787,7 @@ var _Monsters = {
         ],
         "HP": 0.8,
         "HPCurve": 2,
-        "Name": "Электро призрак"
+        "Name": "Electro Specter"
     },
     "606": {
         "Color": "Fire",
@@ -3797,7 +3797,7 @@ var _Monsters = {
         ],
         "HP": 0.8,
         "HPCurve": 2,
-        "Name": "Пиро призрак"
+        "Name": "Pyro Specter"
     },
     "607": {
         "Color": "Grass",
@@ -3807,7 +3807,7 @@ var _Monsters = {
         ],
         "HP": 0.8,
         "HPCurve": 2,
-        "Name": "Дендро призрак"
+        "Name": "Dendro Specter"
     },
     "701": {
         "Color": "Elec",
@@ -3817,7 +3817,7 @@ var _Monsters = {
         ],
         "HP": 7.0,
         "HPCurve": 2,
-        "Name": "Манифестация грома"
+        "Name": "Thunder Manifestation"
     },
     "10101": {
         "_id": 10101,
@@ -3826,7 +3826,7 @@ var _Monsters = {
         ],
         "HP": 1.0,
         "HPCurve": 1,
-        "Name": "Хиличурл"
+        "Name": "Hilichurl"
     },
     "10102": {
         "_id": 10102,
@@ -3835,7 +3835,7 @@ var _Monsters = {
         ],
         "HP": 1.0,
         "HPCurve": 1,
-        "Name": "Хиличурл-боец"
+        "Name": "Hilichurl Fighter"
     },
     "10103": {
         "Color": "Wood",
@@ -3845,7 +3845,7 @@ var _Monsters = {
         ],
         "HP": 1.0,
         "HPCurve": 1,
-        "Name": "Хиличурл с деревянным щитом"
+        "Name": "Wooden Shield Hilichurl Guard"
     },
     "10105": {
         "Color": "Fire",
@@ -3855,7 +3855,7 @@ var _Monsters = {
         ],
         "HP": 0.8,
         "HPCurve": 1,
-        "Name": "Пиро хиличурл-стрелок"
+        "Name": "Pyro Hilichurl Shooter"
     },
     "10106": {
         "Color": "Fire",
@@ -3865,7 +3865,7 @@ var _Monsters = {
         ],
         "HP": 1.0,
         "HPCurve": 1,
-        "Name": "Хиличурл-гренадёр"
+        "Name": "Hilichurl Grenadier"
     },
     "10107": {
         "Color": "Fire",
@@ -3875,7 +3875,7 @@ var _Monsters = {
         ],
         "HP": 1.0,
         "HPCurve": 1,
-        "Name": "Хиличурл-берсерк"
+        "Name": "Hilichurl Berserker"
     },
     "10109": {
         "Color": "Ice",
@@ -3885,7 +3885,7 @@ var _Monsters = {
         ],
         "HP": 0.8,
         "HPCurve": 1,
-        "Name": "Крио хиличурл-стрелок"
+        "Name": "Cryo Hilichurl Shooter"
     },
     "10110": {
         "Color": "Elec",
@@ -3895,7 +3895,7 @@ var _Monsters = {
         ],
         "HP": 0.8,
         "HPCurve": 1,
-        "Name": "Электро хиличурл-стрелок"
+        "Name": "Electro Hilichurl Shooter"
     },
     "10112": {
         "Color": "Rock",
@@ -3905,7 +3905,7 @@ var _Monsters = {
         ],
         "HP": 1.0,
         "HPCurve": 1,
-        "Name": "Хиличурл с каменным щитом"
+        "Name": "Rock Shield Hilichurl Guard"
     },
     "10113": {
         "Color": "Ice",
@@ -3915,7 +3915,7 @@ var _Monsters = {
         ],
         "HP": 0.8,
         "HPCurve": 1,
-        "Name": "Крио хиличурл-гренадёр"
+        "Name": "Cryo Hilichurl Grenadier"
     },
     "10114": {
         "Color": "Ice",
@@ -3925,7 +3925,7 @@ var _Monsters = {
         ],
         "HP": 1.0,
         "HPCurve": 1,
-        "Name": "Хиличурл с ледяным щитом"
+        "Name": "Ice Shield Hilichurl Guard"
     },
     "10116": {
         "Color": "Elec",
@@ -3935,7 +3935,7 @@ var _Monsters = {
         ],
         "HP": 1.0,
         "HPCurve": 1,
-        "Name": "Электро хиличурл-гренадёр"
+        "Name": "Electro Hilichurl Grenadier"
     },
     "10201": {
         "Color": "Wood",
@@ -3945,7 +3945,7 @@ var _Monsters = {
         ],
         "HP": 3.0,
         "HPCurve": 1,
-        "Name": "Митачурл с деревянным щитом"
+        "Name": "Wooden Shieldwall Mitachurl"
     },
     "10202": {
         "Color": "Fire",
@@ -3955,7 +3955,7 @@ var _Monsters = {
         ],
         "HP": 3.0,
         "HPCurve": 1,
-        "Name": "Митачурл с огненным топором"
+        "Name": "Blazing Axe Mitachurl"
     },
     "10203": {
         "Color": "Rock",
@@ -3965,7 +3965,7 @@ var _Monsters = {
         ],
         "HP": 3.0,
         "HPCurve": 1,
-        "Name": "Митачурл с каменным щитом"
+        "Name": "Rock Shieldwall Mitachurl"
     },
     "10204": {
         "Color": "Ice",
@@ -3975,7 +3975,7 @@ var _Monsters = {
         ],
         "HP": 9.0,
         "HPCurve": 1,
-        "Name": "Лавачурл с инеевым панцирем"
+        "Name": "Frostarm Lawachurl"
     },
     "10205": {
         "Color": "Rock",
@@ -3985,7 +3985,7 @@ var _Monsters = {
         ],
         "HP": 9.0,
         "HPCurve": 1,
-        "Name": "Лавачурл с каменным панцирем"
+        "Name": "Stonehide Lawachurl"
     },
     "10206": {
         "Color": "Ice",
@@ -3995,7 +3995,7 @@ var _Monsters = {
         ],
         "HP": 3.0,
         "HPCurve": 1,
-        "Name": "Митачурл с ледяным щитом"
+        "Name": "Ice Shieldwall Mitachurl"
     },
     "10207": {
         "Color": "Elec",
@@ -4005,7 +4005,7 @@ var _Monsters = {
         ],
         "HP": 3.0,
         "HPCurve": 1,
-        "Name": "Митачурл с электрическим топором"
+        "Name": "Crackling Axe Mitachurl"
     },
     "10208": {
         "Color": "Elec",
@@ -4015,7 +4015,7 @@ var _Monsters = {
         ],
         "HP": 9.0,
         "HPCurve": 1,
-        "Name": "Лавачурл с громовым шлемом"
+        "Name": "Thunderhelm Lawachurl"
     },
     "10301": {
         "Color": "Water",
@@ -4025,7 +4025,7 @@ var _Monsters = {
         ],
         "HP": 1.0,
         "HPCurve": 1,
-        "Name": "Гидро шамачурл"
+        "Name": "Hydro Samachurl"
     },
     "10302": {
         "Color": "Grass",
@@ -4035,7 +4035,7 @@ var _Monsters = {
         ],
         "HP": 1.0,
         "HPCurve": 1,
-        "Name": "Дендро шамачурл"
+        "Name": "Dendro Samachurl"
     },
     "10303": {
         "Color": "Wind",
@@ -4045,7 +4045,7 @@ var _Monsters = {
         ],
         "HP": 1.0,
         "HPCurve": 1,
-        "Name": "Анемо шамачурл"
+        "Name": "Anemo Samachurl"
     },
     "10304": {
         "Color": "Rock",
@@ -4055,7 +4055,7 @@ var _Monsters = {
         ],
         "HP": 1.0,
         "HPCurve": 1,
-        "Name": "Гео шамачурл"
+        "Name": "Geo Samachurl"
     },
     "10305": {
         "Color": "Ice",
@@ -4065,7 +4065,7 @@ var _Monsters = {
         ],
         "HP": 1.0,
         "HPCurve": 1,
-        "Name": "Крио шамачурл"
+        "Name": "Cryo Samachurl"
     },
     "10306": {
         "Color": "Elec",
@@ -4075,7 +4075,7 @@ var _Monsters = {
         ],
         "HP": 1.0,
         "HPCurve": 1,
-        "Name": "Электро шамачурл"
+        "Name": "Electro Samachurl"
     },
     "10401": {
         "Color": "Wind",
@@ -4085,7 +4085,7 @@ var _Monsters = {
         ],
         "HP": 2.5,
         "HPCurve": 2,
-        "Name": "Анемо хиличурл-изгой"
+        "Name": "Anemo Hilichurl Rogue"
     },
     "10402": {
         "Color": "Water",
@@ -4095,7 +4095,7 @@ var _Monsters = {
         ],
         "HP": 2.5,
         "HPCurve": 2,
-        "Name": "Гидро хиличурл-изгой"
+        "Name": "Hydro Hilichurl Rogue"
     },
     "20101": {
         "Color": "Fire",
@@ -4105,7 +4105,7 @@ var _Monsters = {
         ],
         "HP": 2.0,
         "HPCurve": 1,
-        "Name": "Пиро маг Бездны"
+        "Name": "Pyro Abyss Mage"
     },
     "20102": {
         "Color": "Ice",
@@ -4115,7 +4115,7 @@ var _Monsters = {
         ],
         "HP": 2.0,
         "HPCurve": 1,
-        "Name": "Крио маг Бездны"
+        "Name": "Cryo Abyss Mage"
     },
     "20103": {
         "Color": "Water",
@@ -4125,7 +4125,7 @@ var _Monsters = {
         ],
         "HP": 2.0,
         "HPCurve": 1,
-        "Name": "Гидро маг Бездны"
+        "Name": "Hydro Abyss Mage"
     },
     "20104": {
         "Color": "Elec",
@@ -4135,7 +4135,7 @@ var _Monsters = {
         ],
         "HP": 2.0,
         "HPCurve": 1,
-        "Name": "Электро маг Бездны"
+        "Name": "Electro Abyss Mage"
     },
     "20201": {
         "Color": "Water",
@@ -4145,7 +4145,7 @@ var _Monsters = {
         ],
         "HP": 8.0,
         "HPCurve": 1,
-        "Name": "Вестник Бездны: Злые течения"
+        "Name": "Abyss Herald: Wicked Torrents"
     },
     "20202": {
         "Color": "Ice",
@@ -4155,7 +4155,7 @@ var _Monsters = {
         ],
         "HP": 8.0,
         "HPCurve": 1,
-        "Name": "Вестник Бездны: Наступление хлада"
+        "Name": "Abyss Herald: Frost Fall"
     },
     "20301": {
         "Color": "Elec",
@@ -4165,7 +4165,7 @@ var _Monsters = {
         ],
         "HP": 8.0,
         "HPCurve": 1,
-        "Name": "Чтец Бездны: Пурпурная молния"
+        "Name": "Abyss Lector: Violet Lightning"
     },
     "20302": {
         "Color": "Fire",
@@ -4175,7 +4175,7 @@ var _Monsters = {
         ],
         "HP": 8.0,
         "HPCurve": 1,
-        "Name": "Чтец Бездны: Пламя бездны"
+        "Name": "Abyss Lector: Fathomless Flames"
     },
     "20401": {
         "Color": "Rock",
@@ -4185,7 +4185,7 @@ var _Monsters = {
         ],
         "HP": 1.2,
         "HPCurve": 2,
-        "Name": "Щенок Разрыва: Камнегрыз"
+        "Name": "Rockfond Rifthound Whelp"
     },
     "20402": {
         "Color": "Elec",
@@ -4195,7 +4195,7 @@ var _Monsters = {
         ],
         "HP": 1.2,
         "HPCurve": 2,
-        "Name": "Щенок Разрыва: Громоед"
+        "Name": "Thundercraven Rifthound Whelp"
     },
     "20501": {
         "Color": "Rock",
@@ -4205,7 +4205,7 @@ var _Monsters = {
         ],
         "HP": 3.5,
         "HPCurve": 2,
-        "Name": "Гончая Разрыва: Камнегрыз"
+        "Name": "Rockfond Rifthound"
     },
     "20502": {
         "Color": "Elec",
@@ -4215,7 +4215,7 @@ var _Monsters = {
         ],
         "HP": 3.5,
         "HPCurve": 2,
-        "Name": "Гончая Разрыва: Громоед"
+        "Name": "Thundercraven Rifthound"
     },
     "20601": {
         "Color": "Rock",
@@ -4225,7 +4225,7 @@ var _Monsters = {
         ],
         "HP": 6.0,
         "HPCurve": 2,
-        "Name": "Золотой волчий вожак"
+        "Name": "Golden Wolflord"
     },
     "20701": {
         "Color": "Fire",
@@ -4235,7 +4235,7 @@ var _Monsters = {
         ],
         "HP": 2.5,
         "HPCurve": 2,
-        "Name": "Чёрный доспех: Знаменосец"
+        "Name": "Shadowy Husk: Standard Bearer"
     },
     "20702": {
         "Color": "Water",
@@ -4245,7 +4245,7 @@ var _Monsters = {
         ],
         "HP": 3.0,
         "HPCurve": 2,
-        "Name": "Чёрный доспех: Штурмовик"
+        "Name": "Shadowy Husk: Line Breaker"
     },
     "20703": {
         "Color": "Ice",
@@ -4255,7 +4255,7 @@ var _Monsters = {
         ],
         "HP": 2.0,
         "HPCurve": 2,
-        "Name": "Чёрный доспех: Гвардеец"
+        "Name": "Shadowy Husk: Defender"
     },
     "20801": {
         "Color": "Wind",
@@ -4265,7 +4265,7 @@ var _Monsters = {
         ],
         "HP": 3.5,
         "HPCurve": 2,
-        "Name": "Рыцарь Чёрного Змея: Разрезающий ветер"
+        "Name": "Black Serpent Knight: Windcutter"
     },
     "20802": {
         "Color": "Rock",
@@ -4275,7 +4275,7 @@ var _Monsters = {
         ],
         "HP": 4.0,
         "HPCurve": 2,
-        "Name": "Рыцарь Чёрного Змея: Крушащая камни секира"
+        "Name": "Black Serpent Knight: Rockbreaker Ax"
     },
     "21001": {
         "_id": 21001,
@@ -4285,7 +4285,7 @@ var _Monsters = {
         "HP": 5.0,
         "HPCurve": 2,
         "UseCustomColorName": true,
-        "Name": "Чудовищный креститель: Призывающий пламя, льды и молнии"
+        "Name": "Iniquitous Baptist - Invoker of Flame, Frost, and Fulmination"
     },
     "21002": {
         "_id": 21002,
@@ -4295,7 +4295,7 @@ var _Monsters = {
         "HP": 5.0,
         "HPCurve": 2,
         "UseCustomColorName": true,
-        "Name": "Чудовищный креститель: Несущий потоп, пламя и льды"
+        "Name": "Iniquitous Baptist - Bringer of Frost, Flood, and Flame"
     },
     "21003": {
         "_id": 21003,
@@ -4305,7 +4305,7 @@ var _Monsters = {
         "HP": 5.0,
         "HPCurve": 2,
         "UseCustomColorName": true,
-        "Name": "Чудовищный креститель: Заклинатель потопа, пламени и молний"
+        "Name": "Iniquitous Baptist - Caller of Fulmination, Flame, and Flood"
     },
     "21004": {
         "_id": 21004,
@@ -4315,7 +4315,7 @@ var _Monsters = {
         "HP": 5.0,
         "HPCurve": 2,
         "UseCustomColorName": true,
-        "Name": "Чудовищный креститель: Зовущий потоп, льды и молнии"
+        "Name": "Iniquitous Baptist - Summoner of Flood, Frost, and Fulmination"
     },
     "21101": {
         "Color": "Rock",
@@ -4325,7 +4325,7 @@ var _Monsters = {
         ],
         "HP": 3.6,
         "HPCurve": 2,
-        "Name": "Большой камнедробящий протоген расщелин"
+        "Name": "Large Shatterstone Breacher Primus"
     },
     "21102": {
         "Color": "Rock",
@@ -4335,7 +4335,7 @@ var _Monsters = {
         ],
         "HP": 1.2,
         "HPCurve": 2,
-        "Name": "Камнедробящий протоген расщелин"
+        "Name": "Shatterstone Breacher Primus"
     },
     "21103": {
         "Color": "Grass",
@@ -4345,7 +4345,7 @@ var _Monsters = {
         ],
         "HP": 4.2,
         "HPCurve": 2,
-        "Name": "Большой прорастающий протоген расщелин"
+        "Name": "Large Overgrown Breacher Primus"
     },
     "21104": {
         "Color": "Grass",
@@ -4355,7 +4355,7 @@ var _Monsters = {
         ],
         "HP": 1.5,
         "HPCurve": 2,
-        "Name": "Прорастающий протоген расщелин"
+        "Name": "Overgrown Breacher Primus"
     },
     "30101": {
         "Color": "Ice",
@@ -4365,7 +4365,7 @@ var _Monsters = {
         ],
         "HP": 4.0,
         "HPCurve": 1,
-        "Name": "Застрельщик Фатуи: Крио бомбардир"
+        "Name": "Fatui Skirmisher - Cryogunner Legionnaire"
     },
     "30102": {
         "Color": "Water",
@@ -4375,7 +4375,7 @@ var _Monsters = {
         ],
         "HP": 3.0,
         "HPCurve": 1,
-        "Name": "Застрельщик Фатуи: Гидро бомбардир"
+        "Name": "Fatui Skirmisher - Hydrogunner Legionnaire"
     },
     "30103": {
         "Color": "Elec",
@@ -4385,7 +4385,7 @@ var _Monsters = {
         ],
         "HP": 4.0,
         "HPCurve": 1,
-        "Name": "Застрельщик Фатуи: Электро молотобоец"
+        "Name": "Fatui Skirmisher - Electrohammer Vanguard"
     },
     "30104": {
         "Color": "Rock",
@@ -4395,7 +4395,7 @@ var _Monsters = {
         ],
         "HP": 3.0,
         "HPCurve": 1,
-        "Name": "Застрельщик Фатуи: Гео заклинатель"
+        "Name": "Fatui Skirmisher - Geochanter Bracer"
     },
     "30105": {
         "Color": "Wind",
@@ -4405,7 +4405,7 @@ var _Monsters = {
         ],
         "HP": 3.0,
         "HPCurve": 1,
-        "Name": "Застрельщик Фатуи: Анемо борец"
+        "Name": "Fatui Skirmisher - Anemoboxer Vanguard"
     },
     "30106": {
         "Color": "Fire",
@@ -4415,7 +4415,7 @@ var _Monsters = {
         ],
         "HP": 3.0,
         "HPCurve": 1,
-        "Name": "Застрельщик Фатуи: Пиро мушкетёр"
+        "Name": "Fatui Skirmisher - Pyroslinger Bracer"
     },
     "30201": {
         "Color": "Fire",
@@ -4425,7 +4425,7 @@ var _Monsters = {
         ],
         "HP": 5.0,
         "HPCurve": 1,
-        "Name": "Фатуи: Пиро агент"
+        "Name": "Fatui Pyro Agent"
     },
     "30301": {
         "Color": "Elec",
@@ -4435,7 +4435,7 @@ var _Monsters = {
         ],
         "HP": 5.0,
         "HPCurve": 1,
-        "Name": "Фатуи: Маг Электро цицинов"
+        "Name": "Fatui Electro Cicin Mage"
     },
     "30401": {
         "Color": "Ice",
@@ -4445,7 +4445,7 @@ var _Monsters = {
         ],
         "HP": 5.0,
         "HPCurve": 1,
-        "Name": "Фатуи: Маг Крио цицинов"
+        "Name": "Fatui Cryo Cicin Mage"
     },
     "30501": {
         "Color": "Water",
@@ -4455,7 +4455,7 @@ var _Monsters = {
         ],
         "HP": 3.0,
         "HPCurve": 2,
-        "Name": "Зеркальная дева Фатуи"
+        "Name": "Mirror Maiden"
     },
     "30601": {
         "Color": "Ice",
@@ -4465,7 +4465,7 @@ var _Monsters = {
         ],
         "HP": 4,
         "HPCurve": 2,
-        "Name": "Оперативник мороза"
+        "Name": "Frost Operative"
     },
     "30602": {
         "Color": "Wind",
@@ -4475,7 +4475,7 @@ var _Monsters = {
         ],
         "HP": 3.5,
         "HPCurve": 2,
-        "Name": "Оперативник ветра"
+        "Name": "Wind Operative"
     },
     "30603": {
         "Color": "Ice",
@@ -4485,7 +4485,7 @@ var _Monsters = {
         ],
         "HP": 33,
         "HPCurve": 2,
-        "Name": "«Изольт»"
+        "Name": "Yseut"
     },
     "30604": {
         "Color": "Wind",
@@ -4495,7 +4495,7 @@ var _Monsters = {
         ],
         "HP": 31.3,
         "HPCurve": 2,
-        "Name": "Деянейра Снежневна"
+        "Name": "Deianeira of Snezhevna"
     },
     "30605": {
         "Color": "Ice",
@@ -4505,7 +4505,7 @@ var _Monsters = {
         ],
         "HP": 6.6,
         "HPCurve": 2,
-        "Name": "Бывалый оперативник мороза"
+        "Name": "Veteran Frost Operative"
     },
     "30606": {
         "Color": "Wind",
@@ -4515,7 +4515,7 @@ var _Monsters = {
         ],
         "HP": 6.26,
         "HPCurve": 2,
-        "Name": "Бывалый оперативник ветра"
+        "Name": "Veteran Wind Operative"
     },
     "40101": {
         "_id": 40101,
@@ -4524,7 +4524,7 @@ var _Monsters = {
         ],
         "HP": 7.0,
         "HPCurve": 1,
-        "Name": "Страж руин"
+        "Name": "Ruin Guard"
     },
     "40102": {
         "_id": 40102,
@@ -4533,7 +4533,7 @@ var _Monsters = {
         ],
         "HP": 6.0,
         "HPCurve": 1,
-        "Name": "Руинный охотник"
+        "Name": "Ruin Hunter"
     },
     "40103": {
         "_id": 40103,
@@ -4542,7 +4542,7 @@ var _Monsters = {
         ],
         "HP": 9.0,
         "HPCurve": 1,
-        "Name": "Руинный молотильщик"
+        "Name": "Ruin Grader"
     },
     "40104": {
         "_id": 40104,
@@ -4551,7 +4551,7 @@ var _Monsters = {
         ],
         "HP": 8.0,
         "HPCurve": 2,
-        "Name": "Змей руин"
+        "Name": "Ruin Serpent"
     },
     "40201": {
         "_id": 40201,
@@ -4560,7 +4560,7 @@ var _Monsters = {
         ],
         "HP": 1.5,
         "HPCurve": 2,
-        "Name": "Руинный патрульный"
+        "Name": "Ruin Cruiser"
     },
     "40202": {
         "_id": 40202,
@@ -4569,7 +4569,7 @@ var _Monsters = {
         ],
         "HP": 1.5,
         "HPCurve": 2,
-        "Name": "Руинный крушитель"
+        "Name": "Ruin Destroyer"
     },
     "40203": {
         "_id": 40203,
@@ -4578,7 +4578,7 @@ var _Monsters = {
         ],
         "HP": 2.1,
         "HPCurve": 2,
-        "Name": "Руинный защитник"
+        "Name": "Ruin Defender"
     },
     "40204": {
         "_id": 40204,
@@ -4587,7 +4587,7 @@ var _Monsters = {
         ],
         "HP": 2.1,
         "HPCurve": 2,
-        "Name": "Руинный шпион"
+        "Name": "Ruin Scout"
     },
     "40211": {
         "_id": 40211,
@@ -4596,7 +4596,7 @@ var _Monsters = {
         ],
         "HP": 8.0,
         "HPCurve": 2,
-        "Name": "Бесконечный механический массив"
+        "Name": "Perpetual Mechanical Array"
     },
     "40301": {
         "_id": 40301,
@@ -4605,7 +4605,7 @@ var _Monsters = {
         ],
         "HP": 2.5,
         "HPCurve": 2,
-        "Name": "Дракон руин: Страж небес"
+        "Name": "Ruin Drake: Skywatch"
     },
     "40302": {
         "_id": 40302,
@@ -4614,7 +4614,7 @@ var _Monsters = {
         ],
         "HP": 3.5,
         "HPCurve": 2,
-        "Name": "Дракон руин: Страж земли"
+        "Name": "Ruin Drake: Earthguard"
     },
     "40303": {
         "_id": 40303,
@@ -4623,7 +4623,7 @@ var _Monsters = {
         ],
         "HP": 8.5,
         "HPCurve": 2,
-        "Name": "Дракон вечных бедствий"
+        "Name": "Aeonblight Drake"
     },
     "40401": {
         "_id": 40401,
@@ -4632,7 +4632,7 @@ var _Monsters = {
         ],
         "HP": 1.7,
         "HPCurve": 2,
-        "Name": "Первозданная конструкция: Репульсор"
+        "Name": "Primal Construct: Repulsor"
     },
     "40402": {
         "_id": 40402,
@@ -4641,7 +4641,7 @@ var _Monsters = {
         ],
         "HP": 1.7,
         "HPCurve": 2,
-        "Name": "Первозданная конструкция: Формирователь"
+        "Name": "Primal Construct: Reshaper"
     },
     "40403": {
         "_id": 40403,
@@ -4650,7 +4650,7 @@ var _Monsters = {
         ],
         "HP": 1.7,
         "HPCurve": 2,
-        "Name": "Первозданная конструкция: Разведчик"
+        "Name": "Primal Construct: Prospector"
     },
     "40501": {
         "_id": 40501,
@@ -4660,7 +4660,7 @@ var _Monsters = {
         "HP": 8.0,
         "HPCurve": 2,
         "UseCustomColorName": true,
-        "Name": "Алгоритм полуизвечной матрицы оператора наблюдения"
+        "Name": "Algorithm of Semi-Intransient Matrix of Overseer Network"
     },
     "40601": {
         "Color": "Elec",
@@ -4670,7 +4670,7 @@ var _Monsters = {
         ],
         "HP": 0.8,
         "HPCurve": 2,
-        "Name": "Мек: Протокол разведки (усия)"
+        "Name": "Recon Log Mek - Ousia"
     },
     "40602": {
         "_id": 40602,
@@ -4679,7 +4679,7 @@ var _Monsters = {
         ],
         "HP": 0.9,
         "HPCurve": 2,
-        "Name": "Мек: Улучшение вычислений (усия)"
+        "Name": "Arithmetic Enhancer Mek - Ousia"
     },
     "40632": {
         "Color": "Rock",
@@ -4689,7 +4689,7 @@ var _Monsters = {
         ],
         "HP": 7.6,
         "HPCurve": 2,
-        "Name": "Автоматический генератор полей сверхвычислений"
+        "Name": "Automated Supercomputing Field Generator"
     },
     "40604": {
         "Color": "Rock",
@@ -4699,7 +4699,7 @@ var _Monsters = {
         ],
         "HP": 1.0,
         "HPCurve": 2,
-        "Name": "Мек: Геологоразведка (усия)"
+        "Name": "Geological Survey Mek - Ousia"
     },
     "40607": {
         "Color": "Rock",
@@ -4709,7 +4709,7 @@ var _Monsters = {
         ],
         "HP": 1.2,
         "HPCurve": 2,
-        "Name": "Мек: Быстрый сбор (усия)"
+        "Name": "Nimble Harvester Mek - Ousia"
     },
     "40608": {
         "Color": "Elec",
@@ -4719,7 +4719,7 @@ var _Monsters = {
         ],
         "HP": 2.4,
         "HPCurve": 2,
-        "Name": "Спецмек: Штурм (усия)"
+        "Name": "Assault Specialist Mek - Ousia"
     },
     "40609": {
         "Color": "Fire",
@@ -4729,7 +4729,7 @@ var _Monsters = {
         ],
         "HP": 2.0,
         "HPCurve": 2,
-        "Name": "Спецмек: Подавление (усия)"
+        "Name": "Suppression Specialist Mek - Ousia"
     },
     "40610": {
         "Color": "Water",
@@ -4739,7 +4739,7 @@ var _Monsters = {
         ],
         "HP": 2.6,
         "HPCurve": 2,
-        "Name": "Спецмек: Ликвидация (усия)"
+        "Name": "Annihilation Specialist Mek - Ousia"
     },
     "40611": {
         "Color": "Ice",
@@ -4749,7 +4749,7 @@ var _Monsters = {
         ],
         "HP": 0.7,
         "HPCurve": 2,
-        "Name": "Мек: Сигнализация области (усия)"
+        "Name": "Area Alert Mek - Ousia"
     },
     "40612": {
         "Color": "Ice",
@@ -4759,7 +4759,7 @@ var _Monsters = {
         ],
         "HP": 3.5,
         "HPCurve": 2,
-        "Name": "Спецмек: Строительство (усия)"
+        "Name": "Construction Specialist Mek - Ousia"
     },
     "40651": {
         "Color": "Elec",
@@ -4769,7 +4769,7 @@ var _Monsters = {
         ],
         "HP": 0.8,
         "HPCurve": 2,
-        "Name": "Мек: Протокол разведки (пневма)"
+        "Name": "Recon Log Mek - Pneuma"
     },
     "40652": {
         "_id": 40652,
@@ -4778,7 +4778,7 @@ var _Monsters = {
         ],
         "HP": 0.9,
         "HPCurve": 2,
-        "Name": "Мек: Улучшение вычислений (пневма)"
+        "Name": "Arithmetic Enhancer Mek - Pneuma"
     },
     "40654": {
         "Color": "Water",
@@ -4788,7 +4788,7 @@ var _Monsters = {
         ],
         "HP": 1.0,
         "HPCurve": 2,
-        "Name": "Мек: Геологоразведка (пневма)"
+        "Name": "Geological Survey Mek - Pneuma"
     },
     "40657": {
         "Color": "Wind",
@@ -4798,7 +4798,7 @@ var _Monsters = {
         ],
         "HP": 1.2,
         "HPCurve": 2,
-        "Name": "Мек: Быстрый сбор (пневма)"
+        "Name": "Nimble Harvester Mek - Pneuma"
     },
     "40658": {
         "Color": "Fire",
@@ -4808,7 +4808,7 @@ var _Monsters = {
         ],
         "HP": 2.4,
         "HPCurve": 2,
-        "Name": "Спецмек: Штурм (пневма)"
+        "Name": "Assault Specialist Mek - Pneuma"
     },
     "40659": {
         "Color": "Grass",
@@ -4818,7 +4818,7 @@ var _Monsters = {
         ],
         "HP": 2.0,
         "HPCurve": 2,
-        "Name": "Спецмек: Подавление (пневма)"
+        "Name": "Suppression Specialist Mek - Pneuma"
     },
     "40660": {
         "Color": "Elec",
@@ -4828,7 +4828,7 @@ var _Monsters = {
         ],
         "HP": 2.6,
         "HPCurve": 2,
-        "Name": "Спецмек: Ликвидация (пневма)"
+        "Name": "Annihilation Specialist Mek - Pneuma"
     },
     "40662": {
         "Color": "Fire",
@@ -4838,7 +4838,7 @@ var _Monsters = {
         ],
         "HP": 3.5,
         "HPCurve": 2,
-        "Name": "Спецмек: Строительство (пневма)"
+        "Name": "Construction Specialist Mek - Pneuma"
     },
     "40701": {
         "Color": "Ice",
@@ -4848,7 +4848,7 @@ var _Monsters = {
         ],
         "HP": 7.5,
         "HPCurve": 2,
-        "Name": "Сюита ледяного ветра: Воздаяние Коппелиуса"
+        "Name": "Icewind Suite: Nemesis of Coppelius"
     },
     "40702": {
         "Color": "Wind",
@@ -4858,7 +4858,7 @@ var _Monsters = {
         ],
         "HP": 7.5,
         "HPCurve": 2,
-        "Name": "Сюита ледяного ветра: Погребение Коппелии"
+        "Name": "Icewind Suite: Dirge of Coppelia"
     },
     "40801": {
         "Color": "Rock",
@@ -4868,7 +4868,7 @@ var _Monsters = {
         ],
         "HP": 7.85,
         "HPCurve": 2,
-        "Name": "Экспериментальный генератор поля"
+        "Name": "Experimental Field Generator"
     },
     "50102": {
         "_id": 50102,
@@ -4877,7 +4877,7 @@ var _Monsters = {
         ],
         "HP": 1.2,
         "HPCurve": 1,
-        "Name": "Похитители сокровищ: Разведчик"
+        "Name": "Treasure Hoarders: Scout"
     },
     "50103": {
         "Color": "Fire",
@@ -4887,7 +4887,7 @@ var _Monsters = {
         ],
         "HP": 1.6,
         "HPCurve": 1,
-        "Name": "Похитители сокровищ: Пиро химик"
+        "Name": "Treasure Hoarders: Pyro Potioneer"
     },
     "50104": {
         "Color": "Water",
@@ -4897,7 +4897,7 @@ var _Monsters = {
         ],
         "HP": 1.6,
         "HPCurve": 1,
-        "Name": "Похититель сокровищ: Гидро химик"
+        "Name": "Treasure Hoarders: Hydro Potioneer"
     },
     "50105": {
         "Color": "Elec",
@@ -4907,7 +4907,7 @@ var _Monsters = {
         ],
         "HP": 1.6,
         "HPCurve": 1,
-        "Name": "Похитители сокровищ: Электро химик"
+        "Name": "Treasure Hoarders: Electro Potioneer"
     },
     "50106": {
         "Color": "Ice",
@@ -4917,7 +4917,7 @@ var _Monsters = {
         ],
         "HP": 1.6,
         "HPCurve": 1,
-        "Name": "Похититель сокровищ: Крио химик"
+        "Name": "Treasure Hoarders: Cryo Potioneer"
     },
     "50107": {
         "_id": 50107,
@@ -4926,7 +4926,7 @@ var _Monsters = {
         ],
         "HP": 2.0,
         "HPCurve": 1,
-        "Name": "Похитители сокровищ: Разнорабочий"
+        "Name": "Treasure Hoarders: Handyman"
     },
     "50108": {
         "_id": 50108,
@@ -4935,7 +4935,7 @@ var _Monsters = {
         ],
         "HP": 30.5,
         "HPCurve": 2,
-        "Name": "Лиям"
+        "Name": "Liam"
     },
     "50202": {
         "_id": 50202,
@@ -4944,7 +4944,7 @@ var _Monsters = {
         ],
         "HP": 1.2,
         "HPCurve": 1,
-        "Name": "Похититель сокровищ: Первоклассный стрелок"
+        "Name": "Treasure Hoarders: Marksman"
     },
     "50302": {
         "_id": 50302,
@@ -4953,7 +4953,7 @@ var _Monsters = {
         ],
         "HP": 2.0,
         "HPCurve": 1,
-        "Name": "Похитители сокровищ: Могильщик"
+        "Name": "Treasure Hoarders: Gravedigger"
     },
     "50303": {
         "_id": 50303,
@@ -4962,7 +4962,7 @@ var _Monsters = {
         ],
         "HP": 2.0,
         "HPCurve": 1,
-        "Name": "Похитители сокровищ: Морячок"
+        "Name": "Treasure Hoarders: Seaman"
     },
     "50601": {
         "_id": 50601,
@@ -4971,7 +4971,7 @@ var _Monsters = {
         ],
         "HP": 2.0,
         "HPCurve": 1,
-        "Name": "Похититель сокровищ: Боксёр"
+        "Name": "Treasure Hoarders: Pugilist"
     },
     "50602": {
         "_id": 50602,
@@ -4980,7 +4980,7 @@ var _Monsters = {
         ],
         "HP": 32,
         "HPCurve": 2,
-        "Name": "Роки Авилдсен"
+        "Name": "Rocky Avildsen"
     },
     "50701": {
         "_id": 50701,
@@ -4989,7 +4989,7 @@ var _Monsters = {
         ],
         "HP": 2.0,
         "HPCurve": 1,
-        "Name": "Похитители сокровищ: Сокрушитель"
+        "Name": "Treasure Hoarders: Crusher"
     },
     "50801": {
         "_id": 50801,
@@ -4998,7 +4998,7 @@ var _Monsters = {
         ],
         "HP": 1.0,
         "HPCurve": 2,
-        "Name": "Нобуси: Дзинтобан"
+        "Name": "Nobushi: Jintouban"
     },
     "50802": {
         "Color": "Fire",
@@ -5008,7 +5008,7 @@ var _Monsters = {
         ],
         "HP": 1.0,
         "HPCurve": 2,
-        "Name": "Нобуси: Хицукэбан"
+        "Name": "Nobushi: Hitsukeban"
     },
     "50803": {
         "Color": "Elec",
@@ -5018,7 +5018,7 @@ var _Monsters = {
         ],
         "HP": 1.0,
         "HPCurve": 2,
-        "Name": "Нобуси: Кикобан"
+        "Name": "Nobushi: Kikouban"
     },
     "50901": {
         "_id": 50901,
@@ -5027,7 +5027,7 @@ var _Monsters = {
         ],
         "HP": 20.0,
         "HPCurve": 1,
-        "Name": "Магу кэнки"
+        "Name": "Maguu Kenki"
     },
     "50902": {
         "Color": "Wind",
@@ -5037,7 +5037,7 @@ var _Monsters = {
         ],
         "HP": 16.0,
         "HPCurve": 1,
-        "Name": "Магу кэнки: Одинокий ветер"
+        "Name": "Maguu Kenki: Lone Gale"
     },
     "50903": {
         "Color": "Ice",
@@ -5047,7 +5047,7 @@ var _Monsters = {
         ],
         "HP": 16.0,
         "HPCurve": 1,
-        "Name": "Магу кэнки: Бегущий иней"
+        "Name": "Maguu Kenki: Galloping Frost"
     },
     "50904": {
         "_id": 50904,
@@ -5056,7 +5056,7 @@ var _Monsters = {
         ],
         "HP": 16.0,
         "HPCurve": 1,
-        "Name": "Магу кэнки: Маска ужаса"
+        "Name": "Maguu Kenki: Mask of Terror"
     },
     "51001": {
         "Color": "Elec",
@@ -5066,7 +5066,7 @@ var _Monsters = {
         ],
         "HP": 2.4,
         "HPCurve": 2,
-        "Name": "Кайраги: Громовое вознесение"
+        "Name": "Kairagi: Dancing Thunder"
     },
     "51002": {
         "Color": "Fire",
@@ -5076,7 +5076,7 @@ var _Monsters = {
         ],
         "HP": 2.4,
         "HPCurve": 2,
-        "Name": "Кайраги: Огненная мощь"
+        "Name": "Kairagi: Fiery Might"
     },
     "51004": {
         "Color": "Elec",
@@ -5086,7 +5086,7 @@ var _Monsters = {
         ],
         "HP": 5.4,
         "HPCurve": 2,
-        "Name": "Масанори"
+        "Name": "Midnight Masanori"
     },
     "52101": {
         "_id": 52101,
@@ -5095,7 +5095,7 @@ var _Monsters = {
         ],
         "HP": 0.8,
         "HPCurve": 2,
-        "Name": "Топорник Пустынников"
+        "Name": "Eremite Axe Vanguard"
     },
     "52102": {
         "_id": 52102,
@@ -5104,7 +5104,7 @@ var _Monsters = {
         ],
         "HP": 0.6,
         "HPCurve": 2,
-        "Name": "Арбалетчик Пустынников"
+        "Name": "Eremite Crossbow"
     },
     "52103": {
         "_id": 52103,
@@ -5113,7 +5113,7 @@ var _Monsters = {
         ],
         "HP": 0.6,
         "HPCurve": 2,
-        "Name": "Алебардщик Пустынников"
+        "Name": "Eremite Revenbeak Halberdier"
     },
     "52104": {
         "_id": 52104,
@@ -5122,7 +5122,7 @@ var _Monsters = {
         ],
         "HP": 0.8,
         "HPCurve": 2,
-        "Name": "Штурмовик Пустынников"
+        "Name": "Eremite Linebreaker"
     },
     "52105": {
         "_id": 52105,
@@ -5131,7 +5131,7 @@ var _Monsters = {
         ],
         "HP": 0.8,
         "HPCurve": 2,
-        "Name": "Мечник Пустынников"
+        "Name": "Eremite Sword-Dancer"
     },
     "53101": {
         "Color": "Water",
@@ -5141,7 +5141,7 @@ var _Monsters = {
         ],
         "HP": 1.8,
         "HPCurve": 2,
-        "Name": "Пустынник: Родник в песках"
+        "Name": "Eremite Desert Clearwater"
     },
     "53102": {
         "Color": "Ice",
@@ -5151,7 +5151,7 @@ var _Monsters = {
         ],
         "HP": 1.8,
         "HPCurve": 2,
-        "Name": "Пустынник: Пылающий лёд"
+        "Name": "Eremite Sunfrost"
     },
     "53103": {
         "Color": "Elec",
@@ -5161,7 +5161,7 @@ var _Monsters = {
         ],
         "HP": 2.0,
         "HPCurve": 2,
-        "Name": "Пустынник: Полуденный гром"
+        "Name": "Eremite Daythunder"
     },
     "54101": {
         "Color": "Rock",
@@ -5171,7 +5171,7 @@ var _Monsters = {
         ],
         "HP": 2.5,
         "HPCurve": 2,
-        "Name": "Пустынник: Зачарователь камней"
+        "Name": "Eremite Stone Enchanter"
     },
     "54102": {
         "Color": "Wind",
@@ -5181,7 +5181,7 @@ var _Monsters = {
         ],
         "HP": 2.2,
         "HPCurve": 2,
-        "Name": "Пустынник: Охотница ветров"
+        "Name": "Eremite Galehunter"
     },
     "54103": {
         "Color": "Fire",
@@ -5191,7 +5191,7 @@ var _Monsters = {
         ],
         "HP": 2.2,
         "HPCurve": 2,
-        "Name": "Пустынник: Пылающий повествователь"
+        "Name": "Eremite Scorching Loremaster"
     },
     "54104": {
         "Color": "Grass",
@@ -5201,7 +5201,7 @@ var _Monsters = {
         ],
         "HP": 2.5,
         "HPCurve": 2,
-        "Name": "Пустынник: Танцовщица лиственного круга"
+        "Name": "Eremite Floral Ring-Dancer"
     },
     "60101": {
         "Color": "Ice",
@@ -5211,7 +5211,7 @@ var _Monsters = {
         ],
         "HP": 3.0,
         "HPCurve": 1,
-        "Name": "Крио попрыгунья"
+        "Name": "Cryo Whopperflower"
     },
     "60102": {
         "Color": "Fire",
@@ -5221,7 +5221,7 @@ var _Monsters = {
         ],
         "HP": 3.0,
         "HPCurve": 1,
-        "Name": "Пиро попрыгунья"
+        "Name": "Pyro Whopperflower"
     },
     "60103": {
         "Color": "Elec",
@@ -5231,7 +5231,7 @@ var _Monsters = {
         ],
         "HP": 3.0,
         "HPCurve": 1,
-        "Name": "Электро попрыгунья"
+        "Name": "Electro Whopperflower"
     },
     "60203": {
         "Color": "Elec",
@@ -5241,7 +5241,7 @@ var _Monsters = {
         ],
         "HP": 7.0,
         "HPCurve": 1,
-        "Name": "Электро папоротник"
+        "Name": "Electro Regisvine"
     },
     "60301": {
         "Color": "Rock",
@@ -5251,7 +5251,7 @@ var _Monsters = {
         ],
         "HP": 3.0,
         "HPCurve": 1,
-        "Name": "Детёныш геовишапа"
+        "Name": "Geovishap Hatchling"
     },
     "60401": {
         "_id": 60401,
@@ -5261,7 +5261,7 @@ var _Monsters = {
         "HP": 8.0,
         "HPCurve": 1,
         "UseCustomColorName": true,
-        "Name": "Геовишап"
+        "Name": "Hydro Geovishap"
     },
     "60402": {
         "_id": 60402,
@@ -5271,7 +5271,7 @@ var _Monsters = {
         "HP": 8.0,
         "HPCurve": 1,
         "UseCustomColorName": true,
-        "Name": "Геовишап"
+        "Name": "Pyro Geovishap"
     },
     "60403": {
         "_id": 60403,
@@ -5281,7 +5281,7 @@ var _Monsters = {
         "HP": 8.0,
         "HPCurve": 1,
         "UseCustomColorName": true,
-        "Name": "Геовишап"
+        "Name": "Cryo Geovishap"
     },
     "60404": {
         "_id": 60404,
@@ -5291,7 +5291,7 @@ var _Monsters = {
         "HP": 8.0,
         "HPCurve": 1,
         "UseCustomColorName": true,
-        "Name": "Геовишап"
+        "Name": "Electro Geovishap"
     },
     "60406": {
         "Color": "Fire",
@@ -5301,7 +5301,7 @@ var _Monsters = {
         ],
         "HP": 23.9,
         "HPCurve": 2,
-        "Name": "Владыка гор Чичжан: Ицзи"
+        "Name": "Ruler of the Chizhang Mountains: Yiji"
     },
     "60407": {
         "Color": "Ice",
@@ -5311,7 +5311,7 @@ var _Monsters = {
         ],
         "HP": 23.9,
         "HPCurve": 2,
-        "Name": "Владыка гор Чичжан: Тяньюй"
+        "Name": "Ruler of the Chizhang Mountains: Tianyu"
     },
     "60410": {
         "Color": "Fire",
@@ -5321,7 +5321,7 @@ var _Monsters = {
         ],
         "HP": 7.17,
         "HPCurve": 2,
-        "Name": "Владыка гор Чичжан: Ицзи"
+        "Name": "Ruler of the Chizhang Mountains: Yiji"
     },
     "60411": {
         "Color": "Ice",
@@ -5331,7 +5331,7 @@ var _Monsters = {
         ],
         "HP": 7.17,
         "HPCurve": 2,
-        "Name": "Владыка гор Чичжан: Тяньюй"
+        "Name": "Ruler of the Chizhang Mountains: Tianyu"
     },
     "60502": {
         "_id": 60502,
@@ -5341,7 +5341,7 @@ var _Monsters = {
         "HP": 30.0,
         "HPCurve": 1,
         "UseCustomColorName": true,
-        "Name": "Древний геовишап"
+        "Name": "Pyro Primo Geovishap"
     },
     "60503": {
         "_id": 60503,
@@ -5351,7 +5351,7 @@ var _Monsters = {
         "HP": 30.0,
         "HPCurve": 1,
         "UseCustomColorName": true,
-        "Name": "Древний геовишап"
+        "Name": "Cryo Primo Geovishap"
     },
     "60506": {
         "Color": "Water",
@@ -5361,7 +5361,7 @@ var _Monsters = {
         ],
         "HP": 4.0,
         "HPCurve": 2,
-        "Name": "Вишап глубин: Исток"
+        "Name": "Primordial Bathysmal Vishap"
     },
     "60507": {
         "Color": "Ice",
@@ -5371,7 +5371,7 @@ var _Monsters = {
         ],
         "HP": 6.0,
         "HPCurve": 2,
-        "Name": "Вишап глубин: Ледогрыз"
+        "Name": "Rimebiter Bathysmal Vishap"
     },
     "60508": {
         "Color": "Elec",
@@ -5381,7 +5381,7 @@ var _Monsters = {
         ],
         "HP": 6.0,
         "HPCurve": 2,
-        "Name": "Вишап глубин: Громоглот"
+        "Name": "Bolteater Bathysmal Vishap"
     },
     "60509": {
         "Color": "Water",
@@ -5391,7 +5391,7 @@ var _Monsters = {
         ],
         "HP": 2.0,
         "HPCurve": 2,
-        "Name": "Молодой вишап глубин: Исток"
+        "Name": "Primordial Bathysmal Vishap Hatchling"
     },
     "60510": {
         "Color": "Ice",
@@ -5401,7 +5401,7 @@ var _Monsters = {
         ],
         "HP": 2.0,
         "HPCurve": 2,
-        "Name": "Молодой вишап глубин: Ледогрыз"
+        "Name": "Rimebiter Bathysmal Vishap Hatchling"
     },
     "60511": {
         "Color": "Elec",
@@ -5411,7 +5411,7 @@ var _Monsters = {
         ],
         "HP": 2.0,
         "HPCurve": 2,
-        "Name": "Молодой вишап глубин: Громоглот"
+        "Name": "Bolteater Bathysmal Vishap Hatchling"
     },
     "60513": {
         "Color": "Water",
@@ -5431,7 +5431,7 @@ var _Monsters = {
         ],
         "HP": 0.5,
         "HPCurve": 1,
-        "Name": "Электро цицин"
+        "Name": "Electro Cicin"
     },
     "60602": {
         "Color": "Water",
@@ -5441,7 +5441,7 @@ var _Monsters = {
         ],
         "HP": 0.5,
         "HPCurve": 1,
-        "Name": "Гидро цицин"
+        "Name": "Hydro Cicin"
     },
     "60603": {
         "Color": "Ice",
@@ -5451,7 +5451,7 @@ var _Monsters = {
         ],
         "HP": 0.5,
         "HPCurve": 1,
-        "Name": "Крио цицин"
+        "Name": "Cryo Cicin"
     },
     "60901": {
         "Color": "Water",
@@ -5461,7 +5461,7 @@ var _Monsters = {
         ],
         "HP": 0.5,
         "HPCurve": 2,
-        "Name": "Парящий Гидро плесенник"
+        "Name": "Floating Hydro Fungus"
     },
     "60902": {
         "Color": "Grass",
@@ -5471,7 +5471,7 @@ var _Monsters = {
         ],
         "HP": 0.5,
         "HPCurve": 2,
-        "Name": "Парящий Дендро плесенник"
+        "Name": "Floating Dendro Fungus"
     },
     "60903": {
         "Color": "Wind",
@@ -5481,7 +5481,7 @@ var _Monsters = {
         ],
         "HP": 0.5,
         "HPCurve": 2,
-        "Name": "Парящий Анемо плесенник"
+        "Name": "Floating Anemo Fungus"
     },
     "60904": {
         "Color": "Elec",
@@ -5491,7 +5491,7 @@ var _Monsters = {
         ],
         "HP": 0.5,
         "HPCurve": 2,
-        "Name": "Кружащий Электро плесенник"
+        "Name": "Whirling Electro Fungus"
     },
     "60905": {
         "Color": "Ice",
@@ -5501,7 +5501,7 @@ var _Monsters = {
         ],
         "HP": 0.5,
         "HPCurve": 2,
-        "Name": "Кружащий Крио плесенник"
+        "Name": "Whirling Cryo Fungus"
     },
     "60906": {
         "Color": "Fire",
@@ -5511,7 +5511,7 @@ var _Monsters = {
         ],
         "HP": 0.5,
         "HPCurve": 2,
-        "Name": "Кружащий Пиро плесенник"
+        "Name": "Whirling Pyro Fungus"
     },
     "60907": {
         "Color": "Fire",
@@ -5521,7 +5521,7 @@ var _Monsters = {
         ],
         "HP": 0.5,
         "HPCurve": 2,
-        "Name": "Растягивающийся Пиро плесенник"
+        "Name": "Stretchy Pyro Fungus"
     },
     "60908": {
         "Color": "Wind",
@@ -5531,7 +5531,7 @@ var _Monsters = {
         ],
         "HP": 0.5,
         "HPCurve": 2,
-        "Name": "Растягивающийся Анемо плесенник"
+        "Name": "Stretchy Anemo Fungus"
     },
     "60909": {
         "Color": "Rock",
@@ -5541,7 +5541,7 @@ var _Monsters = {
         ],
         "HP": 0.5,
         "HPCurve": 2,
-        "Name": "Растягивающийся Гео плесенник"
+        "Name": "Stretchy Geo Fungus"
     },
     "60910": {
         "Color": "Elec",
@@ -5551,7 +5551,7 @@ var _Monsters = {
         ],
         "HP": 0.5,
         "HPCurve": 2,
-        "Name": "Растягивающийся Электро плесенник"
+        "Name": "Stretchy Electro Fungus"
     },
     "61001": {
         "Color": "Water",
@@ -5561,7 +5561,7 @@ var _Monsters = {
         ],
         "HP": 3.5,
         "HPCurve": 2,
-        "Name": "Широкий поток: Священный рогатый крокодил"
+        "Name": "Consecrated Horned Crocodile"
     },
     "61002": {
         "Color": "Grass",
@@ -5571,7 +5571,7 @@ var _Monsters = {
         ],
         "HP": 3.5,
         "HPCurve": 2,
-        "Name": "Буйная поросль: Священный клыкастый зверь"
+        "Name": "Consecrated Fanged Beast"
     },
     "61003": {
         "Color": "Fire",
@@ -5581,7 +5581,7 @@ var _Monsters = {
         ],
         "HP": 3.5,
         "HPCurve": 2,
-        "Name": "Пожарище: Священный красный стервятник"
+        "Name": "Consecrated Red Vulture"
     },
     "61004": {
         "Color": "Elec",
@@ -5591,7 +5591,7 @@ var _Monsters = {
         ],
         "HP": 3.5,
         "HPCurve": 2,
-        "Name": "Буря: Священный скорпион"
+        "Name": "Consecrated Scorpion"
     },
     "61005": {
         "Color": "Wind",
@@ -5601,7 +5601,7 @@ var _Monsters = {
         ],
         "HP": 3.5,
         "HPCurve": 2,
-        "Name": "Вихрь: Священный летучий змей"
+        "Name": "Consecrated Flying Serpent"
     },
     "61101": {
         "Color": "Grass",
@@ -5611,7 +5611,7 @@ var _Monsters = {
         ],
         "HP": 7.0,
         "HPCurve": 2,
-        "Name": "Пернатый плесенник"
+        "Name": "Jadeplume Terrorshroom"
     },
     "61201": {
         "Color": "Grass",
@@ -5621,7 +5621,7 @@ var _Monsters = {
         ],
         "HP": 1.0,
         "HPCurve": 2,
-        "Name": "Крылатый Дендро моровик"
+        "Name": "Winged Dendroshroom"
     },
     "61202": {
         "Color": "Ice",
@@ -5631,7 +5631,7 @@ var _Monsters = {
         ],
         "HP": 1.4,
         "HPCurve": 2,
-        "Name": "Крылатый Крио моровик"
+        "Name": "Winged Cryoshroom"
     },
     "61203": {
         "Color": "Water",
@@ -5641,7 +5641,7 @@ var _Monsters = {
         ],
         "HP": 1.0,
         "HPCurve": 2,
-        "Name": "Земляной Гидро моровик"
+        "Name": "Grounded Hydroshroom"
     },
     "61204": {
         "Color": "Rock",
@@ -5651,7 +5651,7 @@ var _Monsters = {
         ],
         "HP": 1.4,
         "HPCurve": 2,
-        "Name": "Земляной Гео моровик"
+        "Name": "Grounded Geoshroom"
     },
     "61301": {
         "Color": "Wind",
@@ -5661,7 +5661,7 @@ var _Monsters = {
         ],
         "HP": 7.0,
         "HPCurve": 2,
-        "Name": "Унут Сетеха"
+        "Name": "Setekh Wenut"
     },
     "61401": {
         "Color": "Rock",
@@ -5691,7 +5691,7 @@ var _Monsters = {
         ],
         "HP": 1.3,
         "HPCurve": 2,
-        "Name": "Бронекраб-щитовик"
+        "Name": "Sternshield Crab"
     },
     "61602": {
         "Color": "Ice",
@@ -5701,7 +5701,7 @@ var _Monsters = {
         ],
         "HP": 1.3,
         "HPCurve": 2,
-        "Name": "Премилый морской заяц"
+        "Name": "Cherubic Sea Hare"
     },
     "61603": {
         "Color": "Elec",
@@ -5711,7 +5711,7 @@ var _Monsters = {
         ],
         "HP": 1.3,
         "HPCurve": 2,
-        "Name": "Сильный конёк-пузырёк"
+        "Name": "Bubbler Seahorse"
     },
     "61701": {
         "Color": "Fire",
@@ -5721,7 +5721,7 @@ var _Monsters = {
         ],
         "HP": 6.0,
         "HPCurve": 2,
-        "Name": "Император огня и железа"
+        "Name": "Emperor of Fire and Iron"
     },
     "61801": {
         "Color": "Elec",
@@ -5731,7 +5731,7 @@ var _Monsters = {
         ],
         "HP": 5.5,
         "HPCurve": 2,
-        "Name": "Морской конёк тысячелетней жемчужины"
+        "Name": "Millennial Pearl Seahorse"
     },
     "61901": {
         "_id": 61901,
@@ -5740,7 +5740,7 @@ var _Monsters = {
         ],
         "HP": 8.3,
         "HPCurve": 2,
-        "Name": "Суаньни-отшельник"
+        "Name": "Solitary Suanni"
     },
     "61902": {
         "_id": 61902,
@@ -5749,7 +5749,7 @@ var _Monsters = {
         ],
         "HP": 2.1,
         "HPCurve": 2,
-        "Name": "Зверь Сюаньвэнь"
+        "Name": "Xuanwen Beast"
     },
     "80203": {
         "Color": "Ice",
@@ -5759,7 +5759,7 @@ var _Monsters = {
         ],
         "HP": 11.0,
         "HPCurve": 1,
-        "Name": "Король снежных кабанов"
+        "Name": "The Great Snowboar King"
     },
     "4201": {
         "Color": "Fire",

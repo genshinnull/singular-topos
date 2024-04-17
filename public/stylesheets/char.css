@@ -36,7 +36,8 @@ popbodyy div {
     margin: 15px 0;
 }
 .content_2 .mon_body>div {
-    margin: 8px 0;
+    margin: 25px 0 0 0;
+    border: 1.5px solid #dddddd;
 }
 
 .scroller {
@@ -267,8 +268,9 @@ schedule {
     width: 100%;
 }
 .content_2 .mon_body, .content_2 .mon_body_2 {
-    margin: 0px 5px;
-    width: calc(100% - 10px);
+    margin: 0px;
+    width: 100;
+    background-color: #27363E;
 }
 
 .mon_head schedule {

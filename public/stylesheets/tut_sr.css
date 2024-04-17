@@ -176,6 +176,12 @@ schedule {
     font-weight: bold;
     margin-top: 5px;
 }
+.event-name-2 {
+    font-size: 17px;
+    text-align: center;
+    font-weight: bold;
+    margin-top: 5px;
+}
 .event-desc {
     font-size: 15px;
     text-align: center;
@@ -282,6 +288,9 @@ schedule {
     .event-name {
         font-size: 23px;
     }
+    .event-name-2 {
+        font-size: 20px;
+    }
     .event-desc {
         font-size: 16px;
     }
@@ -327,6 +336,9 @@ schedule {
     }
     .event-name {
         font-size: 26px;
+    }
+    .event-name-2 {
+        font-size: 23px;
     }
     .event-desc {
         font-size: 17px;

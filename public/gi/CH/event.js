@@ -21,84 +21,7 @@ var _eventvers = [
                     104013,
                     202
                 ],
-                "Tutorial": [
-                    {
-                        "Desc": "放入药材，覆盖更多区域，可以提升本次炼制的<color=#F39000>调和率</color>。调和率达到<color=#F39000>100%或以上</color>，即可完成炼制，获得药剂。",
-                        "Img": "UI_Activity_AlchemySim_Potion_01"
-                    },
-                    {
-                        "Desc": "掌握叠放药材的进阶技巧后，每次炼制药剂时，可以使药材在炼金釜中重叠占用方格。<br>随着炼金等级的提升，可重叠的方格数量将获得提升。",
-                        "Img": "UI_Activity_AlchemySim_Overlap_01"
-                    },
-                    {
-                        "Desc": "保存药材炼制方案后，可以进行快速炼制。<br>进行快速炼制时，<color=#F39000>保存方案内的药材</color>将会被自动置入炼金釜，库存不足的药材则无法被自动置入。",
-                        "Img": "UI_Activity_AlchemySim_Template_01"
-                    },
-                    {
-                        "Desc": "可以分别选定每个培育区域的药材。经过一定的经营周期后，药材将达到成熟状态，此时即可收获药材。完成收获后，培育区域将<color=#F39000>自动培育</color>之前选定的药材。<br>变更培育区域的药材时，药材的培育进度将不予保留。",
-                        "Img": "UI_Activity_AlchemySim_Crop_01"
-                    },
-                    {
-                        "Desc": "提升炼金等级后，可以解锁更多可供培育的药材。<br>之后可以在西风骑士团的支援人员处花费资金，拓展培育区域，从而同时培育更多药材。",
-                        "Img": "UI_Activity_AlchemySim_Crop_02"
-                    },
-                    {
-                        "Desc": "通过药材研析功能，可以直接消耗药材，获取<color=#F39000>药材等级</color>所需的经验。<br>在药材库存较为充裕时，合理使用药材研析功能，可以为店铺提供可观的助益…",
-                        "Img": "UI_Activity_AlchemySim_Refine_01"
-                    },
-                    {
-                        "Desc": "炼制出的药剂需要上架进行销售（<color=#F39000>无法同时销售功效完全相同的药剂</color>）。<color=#F39000>市场情报</color>则是销售药剂的指南：药剂有越多功效和特征符合市场需求，即可获取越高的<color=#F39000>销量</color>，从而提高收入。<br>每个经营周期，派蒙都会帮忙<color=#F39000>记录符合市场需求的功效和特征</color>。如果找到了更符合市场需求的功效和特征，派蒙会更新记录的内容。",
-                        "Img": "UI_Activity_AlchemySim_Sell_01"
-                    },
-                    {
-                        "Desc": "每个经营周期结束时，将对药剂的销售情况进行总结，药剂的销量决定了财报上的评价。通过经营财报，可以得知上架的药剂是否符合市场需求。",
-                        "Img": "UI_Activity_AlchemySim_Sell_02"
-                    },
-                    {
-                        "Desc": "店铺经营期间，可能有协助分销药剂的经销商来访。经销商对于分销药剂的<color=#F39000>功效和数量</color>有着明确的需求。<br>为经销商拟定分销策略，从多种策略中找出<color=#F39000>两种优势策略</color>，可以扩大收益。<br><color=#F39000>由于经销商不会改变分销的地区，优势策略对于每位经销商都是固定的</color>。<br>通过分析经销商的分销财报，可以确认分销策略是否有效。",
-                        "Img": "UI_Activity_AlchemySim_Dealer_01"
-                    },
-                    {
-                        "Desc": "炼金考核是对炼制药剂技术的考验。考核分为多个阶段，需要循序渐进地应对考验。每个阶段的考核都有3次挑战机会。此外，<color=#F39000>考核中产出的药剂将不会保留，且考核中消耗的药材将悉数返还</color>。",
-                        "Img": "UI_Activity_AlchemySim_Exam_01"
-                    },
-                    {
-                        "Desc": "每个阶段的考核中，都存在主要目标和次要目标。<color=#F39000>达成主要目标即可通过考核</color>；达成次要目标可以提升本次考核的评价。考核的奖励将取决于考核的评价。<br>若考核失败，一定周期后，可以重新进行该考核。",
-                        "Img": "UI_Activity_AlchemySim_Exam_02"
-                    },
-                    {
-                        "Desc": "使用经营手册，可以主动结束当前的经营周期，在丽莎的茶椅上休息，也能达成相同的效果。",
-                        "Img": "UI_Activity_AlchemySim_Handbook_01"
-                    },
-                    {
-                        "Desc": "通过查看「经营状态」，可以了解当前经营周期内各项工作的完成情况，点击图标即可追踪目标位置。",
-                        "Img": "UI_Activity_AlchemySim_Handbook_02"
-                    },
-                    {
-                        "Desc": "可以花费资金，消耗特殊的炼金肥料，加速药材的成熟，从而直接收获药材。<br>消耗的资金取决于药材<color=#F39000>原本成熟所需的剩余经营周期</color>。",
-                        "Img": "UI_Activity_AlchemySim_Accelerate_01"
-                    },
-                    {
-                        "Desc": "每个经营周期，初始拥有1次炼制机会。炼金时使用更多药材，可以获得更多<color=#F39000>炼金等级经验</color>和<color=#F39000>药材等级经验</color>，并且有机会炼制出更强的药剂，还请妥善利用炼制机会。",
-                        "Img": "UI_Activity_AlchemySim_Potion_04"
-                    },
-                    {
-                        "Desc": "放入药材，可以使药剂获得生命等5种<color=#F39000>功效</color>数值。完成炼金时，<color=#F39000>最高</color>的一种功效的数值，将决定药剂的<color=#F39000>类型</color>和<color=#F39000>品阶</color>。药剂共分初、中、高、特4个品阶，是影响<color=#F39000>售价</color>的基础因素。",
-                        "Img": "UI_Activity_AlchemySim_Potion_02"
-                    },
-                    {
-                        "Desc": "功效数值<color=#F39000>未达下一品阶的部分</color>，将被转化成+0~+10的<color=#F39000>药剂等级</color>，使药剂<color=#F39000>售价提升</color>。超过100%的调和率、使用华丽的瓶子、或者发生幸运收获也可以提升药剂等级。",
-                        "Img": "UI_Activity_AlchemySim_Potion_03"
-                    },
-                    {
-                        "Desc": "不同药材还带有温暖、持久等10种<color=#F39000>特征</color>，投入2份或以上对应药材，就可能使药剂也带有该特征。药剂初始至多带有2种特征。",
-                        "Img": "UI_Activity_AlchemySim_Potion_05"
-                    },
-                    {
-                        "Desc": "若药剂最高的两种功效数值<color=#F39000>处于同一品阶</color>且都达到一定水准时，将成为复合药剂。复合药剂兼有<color=#F39000>两种功效</color>，虽然售价不会提升，但往往更容易满足市场需求、获得不错的销量。",
-                        "Img": "UI_Activity_AlchemySim_Potion_06"
-                    }
-                ]
+                "Tutorial": []
             },
             {
                 "_id": 5182,
@@ -116,26 +39,7 @@ var _eventvers = [
                     104012
                 ],
                 "Tutorial": [
-                    {
-                        "Desc": "进入「溢神弘辩之所」并开始战斗后，如果<color style='color:#FFCC33;'>停止移动与施放技能</color>，将自动进入<color style='color:#FFCC33;'>「时停超感」</color>状态，进行任意形式的移动或尝试施放技能后，则将导致时间恢复流逝。",
-                        "Img": "UI_Activity_AutoTimeStop_01"
-                    },
-                    {
-                        "Desc": "战斗过程中，「溢神能量」会随时间持续增长，击败敌人也会获得「溢神能量」，当「溢神能量」达到一定值，且在<color style='color:#FFCC33;'>特定技能施放后立刻停止行动</color>，场上将出现「超感光粒」。",
-                        "Img": "UI_Activity_AutoTimeStop_02"
-                    },
-                    {
-                        "Desc": "调整取景框的角度，使角色遮挡「超感光粒」，则可以获取光粒，消耗「溢神能量」施放「超感技能」，并获得随机「溢神助力」，「溢神能量」累积的最大值可供施放<color style='color:#FFCC33;'>3</color>次「超感技能」。如果50秒未施放超感技能，角色伤害将显著降低。",
-                        "Img": "UI_Activity_AutoTimeStop_05"
-                    },
-                    {
-                        "Desc": "挑战中，将间歇性出现<color style='color:#FFCC33;'>焦点敌人</color>，焦点敌人在一段时间后将变成普通敌人，击败焦点敌人可以获取更多「溢神能量」。",
-                        "Img": "UI_Activity_AutoTimeStop_04"
-                    },
-                    {
-                        "Desc": "挑战中将间歇性出现<color style='color:#FFCC33;'>威胁弹幕</color>与<color style='color:#FFCC33;'>能量弹幕</color>，被威胁弹幕击中会受到伤害，触碰能量弹幕可获得「溢神能量」并增加验证分数。",
-                        "Img": "UI_Activity_AutoTimeStop_03"
-                    }
+                    13270
                 ]
             },
             {
@@ -152,38 +56,7 @@ var _eventvers = [
                     202
                 ],
                 "Tutorial": [
-                    {
-                        "Desc": "布置「软绵绵喵屋」时，需要根据不同的需求选择摆设。<br>摆设有<color style='color:#FFCC33;'>舒适，耐用，美观</color>三种属性分值。每个类型均需要选择一件合适的摆设，让整体区域的三个属性分值<color style='color:#FFCC33;'>不多不少正好</color>符合需求。",
-                        "Img": "UI_Activity_Catcafe_01"
-                    },
-                    {
-                        "Desc": "摆设的主要属性会以<color style='color:#FFCC33;'>图标</color>形式显示在界面的左上角，除了主要属性外，还会少量提供其他属性。<br>完成挑战所需摆设的<color style='color:#FFCC33;'>组合是唯一的</color>，组合内各摆设的<color style='color:#FFCC33;'>外观也是最契合的</color>。",
-                        "Img": "UI_Activity_Catcafe_02"
-                    },
-                    {
-                        "Desc": "在完成「软绵绵喵屋」的布置后，可通过在猫碗里<color style='color:#FFCC33;'>投喂食物</color>来获得猫猫的认可。投喂猫猫后，可在「咪呜呜宝座」召来对应的猫猫，或者直接邀请猫猫与其玩耍。",
-                        "Img": "UI_Activity_Catcafe_03"
-                    },
-                    {
-                        "Desc": "在「咪呜呜宝座」选择猫猫，或者直接邀请猫猫并与其一同玩耍。<br>猫猫的友好度分为<color style='color:#FFCC33;'>信赖有加，亲密无间与形影不离</color>三个状态阶段。",
-                        "Img": "UI_Activity_Catcafe_04"
-                    },
-                    {
-                        "Desc": "猫猫的可抚摸区域分为：右耳，左耳，面部，下身，上身，尾巴，右爪，左爪这<color style='color:#FFCC33;'>八个</color>部位。不同的猫猫喜欢被抚摸的部位不同。",
-                        "Img": "UI_Activity_Catcafe_05"
-                    },
-                    {
-                        "Desc": "<color style='color:#FFCC33;'>点击</color>以抚摸猫猫。若抚摸到<color style='color:#FFCC33;'>猫猫喜欢被触摸的部位</color>，则其友好度会上升，若抚摸到<color style='color:#FFCC33;'>其不喜欢被触摸的部位</color>友好度会保持不变甚至下降。",
-                        "Img": "UI_Activity_Catcafe_06"
-                    },
-                    {
-                        "Desc": "重复抚摸猫猫的同一个部位时，其友好度的<color style='color:#FFCC33;'>提升幅度将会下降</color>，直至不增长。因此需要调整手法，抚摸猫猫的<color style='color:#FFCC33;'>不同部位</color>。<br>在更换抚摸部位并抚摸超过一定次数后，猫猫各个喜欢部位的友好度提升幅度将会<color style='color:#FFCC33;'>重置</color>。",
-                        "Img": "UI_Activity_Catcafe_07"
-                    },
-                    {
-                        "Desc": "在猫猫的友好度<color style='color:#FFCC33;'>状态阶段提升</color>后，原先<color style='color:#FFCC33;'>其不喜欢被触摸的部位可能会转变</color>，允许旅行者抚摸。<br>多多探索，尝试与猫猫打好关系吧！",
-                        "Img": "UI_Activity_Catcafe_08"
-                    }
+                    6155
                 ]
             },
             {
@@ -201,72 +74,7 @@ var _eventvers = [
                     104013,
                     202
                 ],
-                "Tutorial": [
-                    {
-                        "Desc": "在「圆圆滚滚交叉火力」挑战中，旅行者需要通过遥控装置操控炮台，发射炮弹攻击史莱姆，在限定时间尽可能击败更多的史莱姆以获取更高的测试分值。<br>大型史莱姆较难击败，击败后将获取更高的分值。",
-                        "Img": "UI_Activity_SlimeCannon_01"
-                    },
-                    {
-                        "Desc": "角色与炮台的连线方向所在的轴线，即为炮台的瞄准线，<color=#ffcc33>角色移动时，即可调整炮台的瞄准线</color>。",
-                        "Img": "UI_Activity_SlimeCannon_02"
-                    },
-                    {
-                        "Desc": "<color=#ffcc33>按下发射键</color>，即可通过遥控装置操控炮台，使其朝瞄准方向<color=#ffcc33>发射当前装填的炮弹</color>。炮弹射出后，炮台会立即在<color=#ffacff>「雷元素」</color>、<color=#ff9999>「火元素」</color>、<color=#99ffff>「冰元素」</color>三种元素炮弹中随机选中一种进行装填，<color=#ffcc33>观察瞄准线的颜色</color>即可确定炮弹类型。",
-                        "Img": "UI_Activity_SlimeCannon_03"
-                    },
-                    {
-                        "Desc": "元素炮弹击中不同史莱姆后，会对其造成对应的元素伤害，并造成特殊的效应。<br>「过载效应」：发生爆炸，将附近的敌人击飞。<br>「冰极效应」：造成大范围的冰元素伤害和物理伤害，并降低敌人的所有元素抗性。<br>「消融效应」：大幅强化该次攻击，扩大攻击范围，并造成额外的物理伤害。<br>命中相同元素的史莱姆时，则会由于免疫而无效。",
-                        "Img": "UI_Activity_SlimeCannon_04"
-                    },
-                    {
-                        "Desc": "炮台会随时间逐渐充能，积累足够能量后，即可<color=#ffcc33>靠近炮台</color>，消耗能量来发射强力的贯穿炮弹。<br>炮台最多储备两发贯穿炮弹所需的能量。",
-                        "Img": "UI_Activity_SlimeCannon_15"
-                    },
-                    {
-                        "Desc": "常规测试为限时挑战。测试中，史莱姆不会移动。旅行者在操作炮台的同时，也可以利用场地中出现的特殊装置，尽可能击败更多史莱姆。",
-                        "Img": "UI_Activity_SlimeCannon_05"
-                    },
-                    {
-                        "Desc": "压力测试为限时挑战。测试中，史莱姆会不断<color=#ffcc33>朝撤退线移动</color>。史莱姆接触撤退线时会<color=#ffcc33>立刻退场，且不会增加测试分值</color>。<br>旅行者需要把握时机，尽可能在史莱姆退场前将其击败。",
-                        "Img": "UI_Activity_SlimeCannon_06"
-                    },
-                    {
-                        "Desc": "极限测试为限时挑战，<color=#ffcc33>剩余测试时间将以不断衰减的测试进度呈现，测试进度衰减至零时，挑战结束</color>。<br>旅行者通过炮台击败史莱姆，即可获得测试时间奖励，测试进度将回升。<br>测试开始后，每隔一段时间，测试难度将提高，测试进度的衰减速度和击败史莱姆的分值倍率均会获得相应提升。",
-                        "Img": "UI_Activity_SlimeCannon_07"
-                    },
-                    {
-                        "Desc": "过载效应：发生爆炸，并将附近的敌人<color=#ffcc33>击飞</color>。<br>将史莱姆击出场地边界，可以实现快速击败。",
-                        "Img": "UI_Activity_SlimeCannon_08"
-                    },
-                    {
-                        "Desc": "冰极效应：对<color=#ffcc33>一定范围内</color>的敌人造成<color=#ffcc33>冰元素伤害和物理伤害</color>，并<color=#ffcc33>降低敌人的所有元素抗性</color>。",
-                        "Img": "UI_Activity_SlimeCannon_09"
-                    },
-                    {
-                        "Desc": "消融效应：大幅强化该次攻击，扩大攻击范围，并造成额外的<color=#ffcc33>物理伤害</color>。",
-                        "Img": "UI_Activity_SlimeCannon_10"
-                    },
-                    {
-                        "Desc": "本次测试中将新增机械装置「不休火力」，用于辅助测试。<br>当「不休火力」被任意炮弹命中后，炮台将转为<color=#ffcc33>连续发射特殊炮弹</color>，特殊炮弹将对敌人造成<color=#ffcc33>物理伤害</color>，该状态持续6秒。<br>若一段时间内未被命中，该装置将会失效。",
-                        "Img": "UI_Activity_SlimeCannon_11"
-                    },
-                    {
-                        "Desc": "本次测试中新增机械装置「负载领域」，用于辅助测试。<br>当「负载领域」被任意炮弹命中时，会生成高危领域，<color=#ffcc33>持续牵引附近史莱姆并造成物理伤害</color>。<br>一段时间内未激活的装置将会失效。",
-                        "Img": "UI_Activity_SlimeCannon_12"
-                    },
-                    {
-                        "Desc": "本次测试中新增机械装置「立体打击」，用于辅助测试。「立体打击」分为<color=#ffacff>「雷元素」</color>、<color=#ff9999>「火元素」</color>、<color=#99ffff>「冰元素」</color>三种类别。「立体打击」被任意炮弹命中后，会<color=#ffcc33>瞬间击败场上所有相同元素类型的史莱姆</color>。<br>若一段时间内未被命中，该装置将会失效。",
-                        "Img": "UI_Activity_SlimeCannon_13"
-                    },
-                    {
-                        "Desc": "本次测试中新增机械装置「模拟障碍」，用于辅助炮台测试。<br><color=#ffcc33>贯穿炮弹</color>可以打碎该装置。 除贯穿炮弹外，该装置能够<color=#ffcc33>阻挡所有炮弹</color>。",
-                        "Img": "UI_Activity_SlimeCannon_14"
-                    },
-                    {
-                        "Desc": "(test)本次测试中新增的机械装置，用于辅助炮台测试。在经过一段时间的准备后，自身会激活生成回血圈，<color=#ffcc33>进入圈中的史莱姆会逐渐回血</color>。<br>激活过程不能中断，但若在激活前被任意子弹命中，则会失效。",
-                        "Img": "UI_Activity_SlimeCannon_15"
-                    }
-                ]
+                "Tutorial": []
             }
         ]
     }
@@ -494,5 +302,72 @@ var _items = {
         "Desc": "宝座造型的猫用综合陈设，安装有深受猫猫喜爱的线团挂饰与柔软舒适的莓红托板，能在「猫茸茸城堡」内见到。<br>据说，在猫猫之中有着这样的传说：「当命定之刻降临，碗中将盈满美食。那只被呼唤到名讳的猫猫，将尽享美食，登上宝座并成为至高无上的主宰…」因此，你总能看到许多猫猫围绕着宝座，静静地等待着那个命定之刻的到来…",
         "Icon": "UI_Homeworld_Interior_Common_Decoration_Prop_Lumaotai_01_Lod0",
         "Type": 3
+    }
+}
+
+var _tuts = {
+    "6155": {
+        "T": "茸茸城堡大喵险",
+        "S": "玩法教学",
+        "L": [
+            {
+                "I": "UI_Activity_Catcafe_01",
+                "D": "布置「软绵绵喵屋」时，需要根据不同的需求选择摆设。<br>摆设有<color style='color:#FFCC33;'>舒适，耐用，美观</color>三种属性分值。每个类型均需要选择一件合适的摆设，让整体区域的三个属性分值<color style='color:#FFCC33;'>不多不少正好</color>符合需求。"
+            },
+            {
+                "I": "UI_Activity_Catcafe_02",
+                "D": "摆设的主要属性会以<color style='color:#FFCC33;'>图标</color>形式显示在界面的左上角，除了主要属性外，还会少量提供其他属性。<br>完成挑战所需摆设的<color style='color:#FFCC33;'>组合是唯一的</color>，组合内各摆设的<color style='color:#FFCC33;'>外观也是最契合的</color>。"
+            },
+            {
+                "I": "UI_Activity_Catcafe_03",
+                "D": "在完成「软绵绵喵屋」的布置后，可通过在猫碗里<color style='color:#FFCC33;'>投喂食物</color>来获得猫猫的认可。投喂猫猫后，可在「咪呜呜宝座」召来对应的猫猫，或者直接邀请猫猫与其玩耍。"
+            },
+            {
+                "I": "UI_Activity_Catcafe_04",
+                "D": "在「咪呜呜宝座」选择猫猫，或者直接邀请猫猫并与其一同玩耍。<br>猫猫的友好度分为<color style='color:#FFCC33;'>信赖有加，亲密无间与形影不离</color>三个状态阶段。"
+            },
+            {
+                "I": "UI_Activity_Catcafe_05",
+                "D": "猫猫的可抚摸区域分为：右耳，左耳，面部，下身，上身，尾巴，右爪，左爪这<color style='color:#FFCC33;'>八个</color>部位。不同的猫猫喜欢被抚摸的部位不同。"
+            },
+            {
+                "I": "UI_Activity_Catcafe_06",
+                "D": "<color style='color:#FFCC33;'>点击</color>以抚摸猫猫。若抚摸到<color style='color:#FFCC33;'>猫猫喜欢被触摸的部位</color>，则其友好度会上升，若抚摸到<color style='color:#FFCC33;'>其不喜欢被触摸的部位</color>友好度会保持不变甚至下降。"
+            },
+            {
+                "I": "UI_Activity_Catcafe_07",
+                "D": "重复抚摸猫猫的同一个部位时，其友好度的<color style='color:#FFCC33;'>提升幅度将会下降</color>，直至不增长。因此需要调整手法，抚摸猫猫的<color style='color:#FFCC33;'>不同部位</color>。<br>在更换抚摸部位并抚摸超过一定次数后，猫猫各个喜欢部位的友好度提升幅度将会<color style='color:#FFCC33;'>重置</color>。"
+            },
+            {
+                "I": "UI_Activity_Catcafe_08",
+                "D": "在猫猫的友好度<color style='color:#FFCC33;'>状态阶段提升</color>后，原先<color style='color:#FFCC33;'>其不喜欢被触摸的部位可能会转变</color>，允许旅行者抚摸。<br>多多探索，尝试与猫猫打好关系吧！"
+            }
+        ]
+    },
+    "13270": {
+        "T": "弘辩的溢神效应",
+        "S": "玩法教学",
+        "L": [
+            {
+                "I": "UI_Activity_AutoTimeStop_01",
+                "D": "进入「溢神弘辩之所」并开始战斗后，如果<color style='color:#FFCC33;'>停止移动与施放技能</color>，将自动进入<color style='color:#FFCC33;'>「时停超感」</color>状态，进行任意形式的移动或尝试施放技能后，则将导致时间恢复流逝。"
+            },
+            {
+                "I": "UI_Activity_AutoTimeStop_02",
+                "D": "战斗过程中，「溢神能量」会随时间持续增长，击败敌人也会获得「溢神能量」，当「溢神能量」达到一定值，且在<color style='color:#FFCC33;'>特定技能施放后立刻停止行动</color>，场上将出现「超感光粒」。"
+            },
+            {
+                "I": "UI_Activity_AutoTimeStop_05",
+                "D": "调整取景框的角度，使角色遮挡「超感光粒」，则可以获取光粒，消耗「溢神能量」施放「超感技能」，并获得随机「溢神助力」，「溢神能量」累积的最大值可供施放<color style='color:#FFCC33;'>3</color>次「超感技能」。如果50秒未施放超感技能，角色伤害将显著降低。"
+            },
+            {
+                "I": "UI_Activity_AutoTimeStop_04",
+                "D": "挑战中，将间歇性出现<color style='color:#FFCC33;'>焦点敌人</color>，焦点敌人在一段时间后将变成普通敌人，击败焦点敌人可以获取更多「溢神能量」。"
+            },
+            {
+                "I": "UI_Activity_AutoTimeStop_03",
+                "D": "挑战中将间歇性出现<color style='color:#FFCC33;'>威胁弹幕</color>与<color style='color:#FFCC33;'>能量弹幕</color>，被威胁弹幕击中会受到伤害，触碰能量弹幕可获得「溢神能量」并增加验证分数。"
+            }
+        ]
     }
 }

@@ -144,23 +144,42 @@ $(function () {
                         when: t.Tutorial && t.Tutorial.length
                     },
                     {
-                        div: {
-                            div: [
-                                {
-                                    img: function (k) {
-                                        return imgpre + 'images/Tutorial/' + k.data.Img + '.png'
-                                    },
-                                    class: 'tut_img'
-                                },
-                                {
-                                    p: function (k) {
-                                        return k.data.Desc
-                                    },
-                                    class: 'tut_p'
-                                }
-                            ],
-                            class: 'tut',
-                            data: t.Tutorial
+                        div: function (o) {
+                            if (!t.Tutorial) return
+                            t.Tutorial.forEach(function (l) {
+                                $(o.container).render({
+                                    p: _tuts[l].T,
+                                    style: {
+                                        width: '100%',
+                                        'font-weight': 'bold',
+                                        'text-align': 'center',
+                                        'font-size': '1.2em'
+                                    }
+                                })
+                                $(o.container).render({
+                                    p: _tuts[l].S,
+                                    style: {
+                                        width: '100%',
+                                        'font-weight': 'bold',
+                                        'text-align': 'center'
+                                    }
+                                })
+                                _tuts[l].L.forEach(function (d) {
+                                    $(o.container).render({
+                                        div: [
+                                            {
+                                                img: imgpre + 'images/Tutorial/' + d.I + '.png',
+                                                class: 'tut_img'
+                                            },
+                                            {
+                                                p: d.D,
+                                                class: 'tut_p'
+                                            }
+                                        ],
+                                        class: 'tut'
+                                    })
+                                })
+                            })
                         },
                         class: 'event-tut fs-' + t._id,
                         style: {
