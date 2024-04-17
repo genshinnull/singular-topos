@@ -556,6 +556,18 @@ $(function () {
         var temp = {
             div: [
                 {
+                    p: l.EliteGroup ? ('HP <color style="color:#cc0000">' + (l.EliteGroup.HP * 100).toFixed(1) + '%</color>') : '',
+                    class: '',
+                    when: l.EliteGroup,
+                    style: {
+                        'text-align': 'center',
+                        'font-weight': 'bold',
+                        'font-size': '0.9em',
+                        'margin-top': '-5px',
+                        'margin-bottom': '15px',
+                    }
+                },
+                {
                     div: waves,
                     class: 'stage_waves'
                 }
