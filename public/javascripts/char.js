@@ -369,7 +369,7 @@ $(function () {
                     {
                         div: {
                             p: function (k) {
-                                return k.data.replaceAll("#", "</color> ").replaceAll("@", "<color style='color:#f29d38'>").replaceAll("``", "<color style='color:#f29d38'><b>").replaceAll("`", "</b></color><br>").replaceAll("$", "#")
+                                return k.data.replaceAll("#", "</color> ").replaceAll("@", "<color style='color:#f29e38'>").replaceAll("``", "<color style='color:#f29e38'><b>").replaceAll("`", "</b></color><br>").replaceAll("$", "#")
                             },
                             data: shows,
                             style: {
@@ -414,7 +414,7 @@ $(function () {
                     {
                         div: {
                             p: function (k) {
-                                return k.data.replaceAll("#", "</color> ").replaceAll("@", "<color style='color:#f29d38'>").replaceAll("``", "<color style='color:#f29d38'><b>").replaceAll("`", "</b></color><br>").replaceAll("$", "#")
+                                return k.data.replaceAll("#", "</color> ").replaceAll("@", "<color style='color:#f29e38'>").replaceAll("``", "<color style='color:#f29e38'><b>").replaceAll("`", "</b></color><br>").replaceAll("$", "#")
                             },
                             data: shows,
                             style: {
@@ -460,7 +460,7 @@ $(function () {
                         {
                             div: {
                                 p: function (k) {
-                                    return k.data.replaceAll("#", "</color> ").replaceAll("@", "<color style='color:#f29d38'>").replaceAll("``", "<color style='color:#f29d38'><b>").replaceAll("`", "</b></color><br>").replaceAll("$", "#")
+                                    return k.data.replaceAll("#", "</color> ").replaceAll("@", "<color style='color:#f29e38'>").replaceAll("``", "<color style='color:#f29e38'><b>").replaceAll("`", "</b></color><br>").replaceAll("$", "#")
                                 },
                                 data: t.Notes,
                                 style: {
@@ -601,6 +601,13 @@ $(function () {
             var ndesc = av_skill_desc(nn)
             if (odesc != ndesc) {
                 this_contents += '<br>' + odesc + '<br>@↓↓#<br>' + ndesc
+                var o_splitted = splitted(oo)
+                var n_splitted = splitted(nn)
+                for (const s of n_splitted) {
+                    if (!o_splitted.includes(s)) {
+                        this_contents += '<br>' + s.replaceAll("<color style='color:#f29e38;'>", "<color style='color:$00cc00;'>").replaceAll("<color style='color:#f29e38;'>", "<color style='color:$00cc00;'>")
+                    }
+                }
             }
 
             if (this_contents.length) {
@@ -648,6 +655,14 @@ $(function () {
         var ind = out.indexOf("<br><br><color style='color:#f29e38;'><b>")
         if (ind == -1) ind = out.length - 1
         return out.substring(0, ind).replace("@", "").replace("#", "").replace("<color style='color:#f29e38;'>", "").replace("</color>", "")
+    }
+
+    function splitted(S) {
+        var recommendLV = 1
+        if (S.MaxLevel == 15) recommendLV = 10
+        if (S.MaxLevel == 9) recommendLV = 6
+        var out = param(S.Desc, S.Params ? S.Params[recommendLV - 1] : [])
+        return out.split('<br><br>').slice(1)
     }
 
     function av_skill_stance(avd, S) {
@@ -739,7 +754,7 @@ $(function () {
                                 },
                             },
                             {
-                                p: t.Date + '<br><color style="font-size:1em;color:#f29d38;">' + ((lang == 'CH') ? '玉衡杯数据库 <b>' : 'HomDGCat Wiki <b>') + ((lang == 'CH') ? t.Ver.replaceAll('Live', '正式服') : t.Ver) + '</b></color>',
+                                p: t.Date + '<br><color style="font-size:1em;color:#f29e38;">' + ((lang == 'CH') ? '玉衡杯数据库 <b>' : 'HomDGCat Wiki <b>') + ((lang == 'CH') ? t.Ver.replaceAll('Live', '正式服') : t.Ver) + '</b></color>',
                                 style: {
                                     'font-size': '0.7em',
                                     'font-weight': 'normal',
@@ -791,7 +806,7 @@ $(function () {
                         div: [
                             {
                                 p: function (k) {
-                                    return "<color style='color:#f29d38'><b>" + k.data.Title + "</b></color><br>" + k.data.Desc.replaceAll("``", "<color style='color:#f29d38'>").replaceAll("`", "</color> ")
+                                    return "<color style='color:#f29e38'><b>" + k.data.Title + "</b></color><br>" + k.data.Desc.replaceAll("``", "<color style='color:#f29e38'>").replaceAll("`", "</color> ")
                                 },
                                 data: t.Notes,
                                 style: {
@@ -851,7 +866,7 @@ $(function () {
                         div: {
                             ul: {
                                 li: function (k) {
-                                    return k.data.replaceAll("``", "<color style='color:#f29d38'>").replaceAll("`", "</color> ")
+                                    return k.data.replaceAll("``", "<color style='color:#f29e38'>").replaceAll("`", "</color> ")
                                 },
                                 data: t,
                                 style: {
@@ -2379,7 +2394,7 @@ $(function () {
                         {
                             div: {
                                 p: function (k) {
-                                    return k.data.replaceAll("#", "</color> ").replaceAll("@", "<color style='color:#f29d38'>").replaceAll("``", "<color style='color:#f29d38'><b>").replaceAll("`", "</b></color><br>").replaceAll("$", "#")
+                                    return k.data.replaceAll("#", "</color> ").replaceAll("@", "<color style='color:#f29e38'>").replaceAll("``", "<color style='color:#f29e38'><b>").replaceAll("`", "</b></color><br>").replaceAll("$", "#")
                                 },
                                 data: [`<b>${vo} @→# ${vn}<b>`].concat(shows_1, d_avatar(this_avatar, vo, vn)),
                                 style: {
@@ -2409,7 +2424,7 @@ $(function () {
                     {
                         div: {
                             p: function (u) {
-                                return u.data.replaceAll("``", "<color style='color:#f29d38'>").replaceAll("`", "</color> ")
+                                return u.data.replaceAll("``", "<color style='color:#f29e38'>").replaceAll("`", "</color> ")
                             },
                             data: _notes[this_avatar._id] ? _notes[this_avatar._id] : _changelog2[this_avatar._id]
                         },
