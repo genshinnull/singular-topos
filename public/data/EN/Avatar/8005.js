@@ -1782,7 +1782,7 @@ var _voice_ = {
 var _notes_ = {
     "8005": [
         "Trace #1 Dance With the One's DMG increase is an <b>independent multiplier</b>.",
-        "How is Super Break DMG calculated? It is:<br><b>``(Break Base DMG) * (Attack's Toughness Reduction) * (1 + Break Effect) * (Trace #1 Boost)`</b><br>Ordinary Break DMG is<br><b>``(Break Base DMG) * (Type Multiplier) * (2 + Enemy Toughness)/4 * (1 + Break Effect)`</b><br>In the above formula, Toughness DMG's unit is 1, not 30. Break Base DMG is only related to character level."
+        "How is Super Break DMG calculated? It is:<br><b>``(Break Base DMG) * (Attack's Toughness Reduction) * (1 + Break Effect) * (Trace #1 Boost)`</b><br>Ordinary Break DMG is<br><b>``(Break Base DMG) * (Type Multiplier) * (2 + Enemy Toughness)/4 * (1 + Break Effect)`</b><br>Break Base DMG is determined by level only: ``Lv80 3767.553`"
     ]
 }
 
