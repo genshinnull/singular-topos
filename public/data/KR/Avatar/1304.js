@@ -2733,7 +2733,9 @@ var _voice_ = {
 }
 
 var _notes_ = {
-    "1304": []
+    "1304": [
+        "The probabilities of technique:<br>30% Low<br>60% Mid<br>10% High<br>If techinque was cast 4 times without giving High, the 5th cast is a guaranteed High."
+    ]
 }
 
 var _adiff_ = {
