@@ -699,16 +699,8 @@ $(function () {
     $('body').on('click', '.title', function () {
         HIDE_SHOW = 1 - HIDE_SHOW
         if (HIDE_SHOW) {
-            $('h3 .links').html(txt.Links_[lang]);
-            $('.lang').hide()
-            $('.title').html(txt.MoC[lang] + ' ' + VER_SR)
-            $('.subtitle').html(txt.HS[lang])
             $('.under').hide()
         } else {
-            $('h3 .links').html(txt.Page[lang]);
-            $('.lang').show()
-            $('.title').html(txt.Title[lang])
-            $('.subtitle').html(txt.Subtitle[lang])
             $('.under').show()
         }
     })

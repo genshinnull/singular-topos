@@ -86,7 +86,7 @@ $(function () {
                                 class: 'v_r'
                             }
                         ],
-                        class: 'ver'
+                        class: 'ver under'
                     },
                     {
                         div: [
@@ -103,7 +103,7 @@ $(function () {
                                 class: 'f_r'
                             }
                         ],
-                        class: 'floor_select'
+                        class: 'floor_select under'
                     },
                     {
                         div: [
@@ -689,15 +689,9 @@ $(function () {
     $('body').on('click', '.title', function () {
         HIDE_SHOW = 1 - HIDE_SHOW
         if (HIDE_SHOW) {
-            $('h3 .links').html(txt.Links_[lang]);
-            $('.lang').hide()
-            $('.title').html(txt.Fiction[lang] + ' ' + VER_SR)
-            $('.subtitle').html(txt.HS[lang])
+            $('.under').hide()
         } else {
-            $('h3 .links').html(txt.Page[lang]);
-            $('.lang').show()
-            $('.title').html(txt.Title[lang])
-            $('.subtitle').html(txt.Subtitle[lang])
+            $('.under').show()
         }
     })
 
