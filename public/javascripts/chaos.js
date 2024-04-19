@@ -642,7 +642,7 @@ $(function () {
                                     if (me["3"] && me["3"] > 1) {
                                         s += '<b>×' + me["3"] + '</b>'
                                     }
-                                    return s + (me["5"] ? ` <color style='color:#666;'>[${((stage_eg.HP ? stage_eg.HP : 1) * me["5"] * 100).toFixed(0)}%]</color>` : '')
+                                    return s + (me["5"] ? ` <color style='color:#666;'>[${((stage_eg ? (stage_eg.HP ? stage_eg.HP : 1) : 1) * me["5"] * 100).toFixed(0)}%]</color>` : '')
                                 },
                                 class: 'monname'
                             },
@@ -650,7 +650,7 @@ $(function () {
                                 br: ''
                             },
                             {
-                                span: 'SPD <b><color style="color:#2545ba;">' + t.SPD.toString() + '</color></b>' + (me["6"] ? ` <color style='color:#666;'>[${((stage_eg.SPD ? stage_eg.SPD : 1) * me["6"] * 100).toFixed(0)}%]</color>` : ''),
+                                span: 'SPD <b><color style="color:#2545ba;">' + t.SPD.toString() + '</color></b>' + (me["6"] ? ` <color style='color:#666;'>[${((stage_eg ? (stage_eg.SPD ? stage_eg.SPD : 1) : 1) * me["6"] * 100).toFixed(0)}%]</color>` : ''),
                                 class: 'monname'
                             },
                         ],
