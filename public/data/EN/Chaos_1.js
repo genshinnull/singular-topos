@@ -1009,7 +1009,7 @@ var _chaos = [
             {
                 "Floor": 11,
                 "ElemUpper": [
-                    "Elec",
+                    "Fire",
                     "Wind"
                 ],
                 "ElemLower": [
@@ -1023,8 +1023,8 @@ var _chaos = [
                     "Win with at least 20 Cycle(s) left",
                     "No more than 0 downed character(s)"
                 ],
-                "HPSingle": 409594,
-                "HPMulti": 230294,
+                "HPSingle": 442493,
+                "HPMulti": 263193,
                 "Upper": [
                     {
                         "Level": 92,
@@ -1050,8 +1050,8 @@ var _chaos = [
                             ],
                             [
                                 {
-                                    "ID": 101401009,
-                                    "HP": 756680,
+                                    "ID": 101401012,
+                                    "HP": 855377,
                                     "SPD": 158,
                                     "Stance": 12
                                 },
@@ -1108,8 +1108,8 @@ var _chaos = [
                                     "Stance": 10
                                 },
                                 {
-                                    "ID": 100402005,
-                                    "HP": 559285,
+                                    "ID": 100402010,
+                                    "HP": 789579,
                                     "SPD": 158,
                                     "Stance": 12
                                 }
@@ -1122,7 +1122,7 @@ var _chaos = [
                 "Floor": 12,
                 "ElemUpper": [
                     "Phys",
-                    "Quantum"
+                    "Elec"
                 ],
                 "ElemLower": [
                     "Fire",
@@ -1135,8 +1135,8 @@ var _chaos = [
                     "Win with at least 20 Cycle(s) left",
                     "No more than 0 downed character(s)"
                 ],
-                "HPSingle": 596641,
-                "HPMulti": 314242,
+                "HPSingle": 611305,
+                "HPMulti": 318432,
                 "Upper": [
                     {
                         "Level": 95,
@@ -1148,16 +1148,22 @@ var _chaos = [
                         "Monsters": [
                             [
                                 {
-                                    "ID": 8003030,
-                                    "HP": 460888,
-                                    "SPD": 158,
-                                    "Stance": 10
+                                    "ID": 2012010,
+                                    "HP": 62848,
+                                    "SPD": 132,
+                                    "Stance": 2
                                 },
                                 {
-                                    "ID": 1003010,
-                                    "HP": 418989,
+                                    "ID": 2023030,
+                                    "HP": 460888,
                                     "SPD": 158,
-                                    "Stance": 8
+                                    "Stance": 14
+                                },
+                                {
+                                    "ID": 2013020,
+                                    "HP": 502787,
+                                    "SPD": 158,
+                                    "Stance": 10
                                 }
                             ],
                             [
@@ -2288,8 +2294,8 @@ var _chaos = [
                     "Win with at least 20 Cycle(s) left",
                     "No more than 0 downed character(s)"
                 ],
-                "HPSingle": 345441,
-                "HPMulti": 246743,
+                "HPSingle": 355311,
+                "HPMulti": 256613,
                 "Upper": [
                     {
                         "Level": 92,
@@ -2315,8 +2321,8 @@ var _chaos = [
                             ],
                             [
                                 {
-                                    "ID": 101401009,
-                                    "HP": 756680,
+                                    "ID": 101401012,
+                                    "HP": 855377,
                                     "SPD": 158,
                                     "Stance": 12
                                 },
@@ -2382,8 +2388,8 @@ var _chaos = [
                     "Win with at least 20 Cycle(s) left",
                     "No more than 0 downed character(s)"
                 ],
-                "HPSingle": 477648,
-                "HPMulti": 255584,
+                "HPSingle": 540496,
+                "HPMulti": 318432,
                 "Upper": [
                     {
                         "Level": 95,
@@ -2427,8 +2433,8 @@ var _chaos = [
                                     "Stance": 10
                                 },
                                 {
-                                    "ID": 100402005,
-                                    "HP": 712282,
+                                    "ID": 100402010,
+                                    "HP": 1005574,
                                     "SPD": 158,
                                     "Stance": 12
                                 }
@@ -2473,8 +2479,8 @@ var _chaos = [
                                     "Stance": 10
                                 },
                                 {
-                                    "ID": 200401004,
-                                    "HP": 837979,
+                                    "ID": 200401007,
+                                    "HP": 1173170,
                                     "SPD": 157,
                                     "Stance": 15
                                 }
@@ -2490,7 +2496,7 @@ var _chaos = [
         "Name": "Chronicle of the White Nights Dream Kingdom",
         "Buff": {
             "Name": "Memory Turbulence",
-            "Desc": "After every attack launched by an ally, apply 1 stack of Memory Imprint to all enemies. Enemies with Memory Imprint receive <color style='color:#f29e38;'>5.0%</color> more DMG. This effect stacks up to <color style='color:#f29e38;'>6.0</color> stack(s). When Memory Imprint stacks to maximum stacks, immediately deal DMG based on a certain percentage of each enemy's respective Max HP 1 time to all enemies.<br>When enemy targets enter battle and other units in the field currently have Memory Imprints, the new enemies will receive the same number of Memory Imprint stacks as those on the field.<br>At the start of every wave of Cycle, remove Memory Imprint from all enemies.",
+            "Desc": "After every attack launched by an ally, apply 1 stack of Memory Imprint to all enemies. Enemies with Memory Imprint receive <color style='color:#f29e38;'>5.0%</color> more DMG. This effect stacks up to <color style='color:#f29e38;'>6.0</color> stack(s). When Memory Imprint stacks to maximum stacks, immediately deal DMG based on a certain percentage of each enemy's respective Max HP 1 time to all enemies.<br>When enemy targets enter battle and other units in the field currently have Memory Imprints, the new enemies will receive the same number of Memory Imprint stacks as those on the field.<br>At the start of every wave or Cycle, remove Memory Imprint from all enemies.",
             "Extra": [
                 {
                     "Name": "Minions <b>60%</b>"
@@ -6130,8 +6136,8 @@ var _chaoshp = {
             451260,
             337534,
             367648,
-            345441,
-            409594
+            355311,
+            442493
         ],
         "Multi": [
             180796,
@@ -6139,8 +6145,8 @@ var _chaoshp = {
             297438,
             209956,
             233584,
-            246743,
-            230294
+            256613,
+            263193
         ],
         "Index": {
             "1009": 0,
@@ -6168,8 +6174,8 @@ var _chaoshp = {
             385187,
             433842,
             565636,
-            477648,
-            596641
+            540496,
+            611305
         ],
         "Multi": [
             256250,
@@ -6177,8 +6183,8 @@ var _chaoshp = {
             272469,
             317880,
             410610,
-            255584,
-            314242
+            318432,
+            318432
         ],
         "Index": {
             "1009": 0,
@@ -7169,6 +7175,36 @@ var _monster = {
         ],
         "3": 1,
         "4": "\"Tomorrow in Harmonious Chords\""
+    },
+    "101401012": {
+        "1": "monsterfigure/Monster_1014010.png",
+        "2": [
+            "Fire",
+            "Elec",
+            "Wind"
+        ],
+        "3": 1,
+        "4": "Svarog"
+    },
+    "100402010": {
+        "1": "monsterfigure/Monster_1004020.png",
+        "2": [
+            "Phys",
+            "Elec",
+            "Imaginary"
+        ],
+        "3": 1,
+        "4": "Gepard"
+    },
+    "200401007": {
+        "1": "monsterfigure/Monster_2004010.png",
+        "2": [
+            "Phys",
+            "Wind",
+            "Imaginary"
+        ],
+        "3": 1,
+        "4": "Stellaron Hunter: Kafka"
     },
     "3011010": {
         "1": "monsterfigure/Monster_3011010.png",
