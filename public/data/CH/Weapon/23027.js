@@ -29,6 +29,12 @@ var _weaponskill_ = {
             "Desc": [
                 "使装备者的击破特攻提高 <color style='color:#f29e38;'>60.0%</color> / <color style='color:#f29e38;'>70.0%</color> / <color style='color:#f29e38;'>80.0%</color> / <color style='color:#f29e38;'>90.0%</color> / <color style='color:#f29e38;'>100.0%</color> ，造成的击破伤害无视目标 <color style='color:#f29e38;'>20.0%</color> / <color style='color:#f29e38;'>23.0%</color> / <color style='color:#f29e38;'>26.0%</color> / <color style='color:#f29e38;'>29.0%</color> / <color style='color:#f29e38;'>32.0%</color> 的防御力。当装备者在战斗中击破特攻大于等于 <b>150.0%</b> 时，速度提高 <color style='color:#f29e38;'>12.0%</color> / <color style='color:#f29e38;'>14.0%</color> / <color style='color:#f29e38;'>16.0%</color> / <color style='color:#f29e38;'>18.0%</color> / <color style='color:#f29e38;'>20.0%</color> 。"
             ]
+        },
+        "v5": {
+            "Name": "苦航",
+            "Desc": [
+                "使装备者的击破特攻提高 <color style='color:#f29e38;'>60.0%</color> / <color style='color:#f29e38;'>70.0%</color> / <color style='color:#f29e38;'>80.0%</color> / <color style='color:#f29e38;'>90.0%</color> / <color style='color:#f29e38;'>100.0%</color> ，造成的击破伤害无视目标 <color style='color:#f29e38;'>20.0%</color> / <color style='color:#f29e38;'>23.0%</color> / <color style='color:#f29e38;'>26.0%</color> / <color style='color:#f29e38;'>29.0%</color> / <color style='color:#f29e38;'>32.0%</color> 的防御力。当装备者在战斗中击破特攻大于等于 <b>150.0%</b> 时，速度提高 <color style='color:#f29e38;'>12.0%</color> / <color style='color:#f29e38;'>14.0%</color> / <color style='color:#f29e38;'>16.0%</color> / <color style='color:#f29e38;'>18.0%</color> / <color style='color:#f29e38;'>20.0%</color> 。"
+            ]
         }
     }
 }

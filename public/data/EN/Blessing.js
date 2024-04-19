@@ -3186,12 +3186,12 @@ var _blessing = [
         "Icon": "/IconRogueMage01.png",
         "Name": "VEP-18 Occipital Lobe",
         "Desc": [
-            "The All-Type RES PEN for characters' Ultimate DMG increases by <color style='color:#f29e38;'>20.0%</color>. When Ultimate is used, for every hit enemy target, the All-Type RES PEN for the next Ultimate's DMG will additionally increase by <color style='color:#f29e38;'>3.0%</color>.",
-            "The All-Type RES PEN for characters' Ultimate DMG increases by <color style='color:#f29e38;'>25.0%</color>. For each enemy target hit by the Ultimate that achieves the highest number of enemy hits in a single attack in this battle, the All-Type RES PEN for the Ultimate DMG additionally increases by <color style='color:#f29e38;'>3.0%</color>."
+            "The All-Type RES PEN for characters' Ultimate DMG increases by <color style='color:#f29e38;'>20.0%</color>. When an Ultimate is used, for every enemy target that is hit by this Ultimate, the All-Type RES PEN for the Ultimate DMG dealt will additionally increase by <color style='color:#f29e38;'>3.0%</color>. This effect lasts until the next time an Ultimate is used.",
+            "The All-Type RES PEN for characters' Ultimate DMG increases by <color style='color:#f29e38;'>25.0%</color>. For each enemy target hit by the Ultimate that achieves the highest number of enemy hits in a single attack in this battle, the All-Type RES PEN for Ultimate DMG dealt additionally increases by <color style='color:#f29e38;'>3.0%</color>."
         ],
         "SimpleDesc": [
-            "Ultimate gains a RES PEN bonus. The more enemies the Ultimate hits, the higher the RES PEN bonus for the next Ultimate.",
-            "Ultimate gains a RES PEN bonus. The higher the max number of enemies attacked during the battle, the higher the RES PEN bonus for the Ultimate DMG."
+            "Increases the All-Type RES PEN for characters' Ultimate DMG, and the more enemy targets the Ultimate attacks, the greater the increase in the All-Type RES PEN for the Ultimate DMG, lasting until the next time the Ultimate is used.",
+            "Increases the All-Type RES PEN for characters' Ultimate DMG. In this battle, the bigger the maximum number of enemy targets the Ultimate hits in a single attack, the greater the increase in the All-Type RES PEN for the Ultimate DMG."
         ],
         "Effects": []
     },
@@ -4232,11 +4232,11 @@ var _blessingextra = {
     },
     "23003051": {
         "Name": "Carousal of Wantonness",
-        "Desc": "Takes Wind DMG at the start of each turn for a certain number of turns."
+        "Desc": "Takes Wind DMG at the start of each turn for a certain number of turns. This effect can be stacked."
     },
     "23003052": {
         "Name": "Carousal of Revelry",
-        "Desc": "Takes Lightning DMG at the beginning of each turn for a certain number of turns."
+        "Desc": "Takes Lightning DMG at the start of each turn for a certain number of turns. This effect can be stacked."
     },
     "23025014": {
         "Name": "If We Walk in the Light",

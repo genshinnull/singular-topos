@@ -29,6 +29,12 @@ var _weaponskill_ = {
             "Desc": [
                 "使装备者的攻击力提高 <color style='color:#f29e38;'>16.0%</color> / <color style='color:#f29e38;'>20.0%</color> / <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>28.0%</color> / <color style='color:#f29e38;'>32.0%</color> 。装备者施放终结技后，造成的伤害提高 <color style='color:#f29e38;'>18.0%</color> / <color style='color:#f29e38;'>21.0%</color> / <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>27.0%</color> / <color style='color:#f29e38;'>30.0%</color> ，持续 <b>1.0</b> 回合。"
             ]
+        },
+        "v5": {
+            "Name": "联结",
+            "Desc": [
+                "使装备者的攻击力提高 <color style='color:#f29e38;'>16.0%</color> / <color style='color:#f29e38;'>20.0%</color> / <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>28.0%</color> / <color style='color:#f29e38;'>32.0%</color> 。装备者施放终结技后，造成的伤害提高 <color style='color:#f29e38;'>18.0%</color> / <color style='color:#f29e38;'>21.0%</color> / <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>27.0%</color> / <color style='color:#f29e38;'>30.0%</color> ，持续 <b>1.0</b> 回合。"
+            ]
         }
     }
 }

@@ -6218,7 +6218,7 @@ var _achievement = [
         "Ver": 2.2,
         "Series": 4,
         "Name": "Audition Wonderhouse",
-        "Desc": "Discover any hidden challenge on the Audition Special interface",
+        "Desc": "Discover any hidden challenge on the Audition Shuttle interface",
         "Reward": 5
     },
     {
@@ -6226,7 +6226,7 @@ var _achievement = [
         "Ver": 2.2,
         "Series": 4,
         "Name": "Legendary King of Audition",
-        "Desc": "Successfully triggered a total of 6.0 Audition Special hidden challenges",
+        "Desc": "Successfully triggered a total of 6.0 Audition Shuttle hidden challenges",
         "Reward": 5
     },
     {
@@ -6313,7 +6313,7 @@ var _achievement = [
         "_id": 4043215,
         "Ver": 2.2,
         "Series": 4,
-        "Name": "Twentieth Blood",
+        "Name": "Fifteenth Blood",
         "Desc": "Complete all Hanu Wars challenges",
         "Reward": 5
     },
@@ -6354,7 +6354,7 @@ var _achievement = [
         "Ver": 2.2,
         "Series": 4,
         "Name": "Final Blood",
-        "Desc": "Defeat all enemies for the first time in Hanu Wars",
+        "Desc": "Hit all targets for the first time in Hanu Wars",
         "Reward": 5
     },
     {
@@ -6370,7 +6370,7 @@ var _achievement = [
         "Ver": 2.2,
         "Series": 4,
         "Name": "Za Warudo!",
-        "Desc": "Defeat 20.0 enemies using Clock Time in Hanu Wars",
+        "Desc": "Hit 20.0 target(s) using Clock Time in Hanu Wars",
         "Reward": 5
     },
     {
@@ -6586,7 +6586,7 @@ var _achievement = [
         "Ver": 2.2,
         "Series": 7,
         "Name": "Soap Opera",
-        "Desc": "Have 4.0 characters in a sleeping state after an action from \"Tomorrow in Harmonious Chords\"",
+        "Desc": "Have 4.0 character(s) enter the sleeping state when battling \"Tomorrow in Harmonious Chords\"",
         "Reward": 5
     },
     {
@@ -6610,7 +6610,7 @@ var _achievement = [
         "Ver": 2.2,
         "Series": 7,
         "Name": "One-Act Play",
-        "Desc": "In the second phase of \"The Past, Present, and Eternal Show,\" the enemy team uses \"Dance for Sole Codex\" at most once",
+        "Desc": "In the second phase of \"The Past, Present, and Eternal Show,\" the enemy uses \"Dance for Synchrony\" at most once",
         "Reward": 5
     },
     {

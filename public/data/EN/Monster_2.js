@@ -5205,6 +5205,53 @@ var _monster_2 = {
         ],
         "Csxylic": "SCJarilo-VI/1004020"
     },
+    "100402010": {
+        "_id": 100402010,
+        "Key": "Monster_W1_Gepard_00_Config",
+        "Name": "Gepard",
+        "Desc": "Captain of the Silvermane Guards.<br>Gepard can command his soldiers to focus their attacks, and provide each of them with a barrier that blocks one attack.",
+        "Stats": {
+            "HP": 24.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 120.0,
+            "Stance": 10.0
+        },
+        "StatsExtra": {
+            "Stance": 2.0
+        },
+        "Weak": [
+            "Phys",
+            "Elec",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Fire": 0.2,
+            "Ice": 0.4,
+            "Wind": 0.2,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "DebuffRES": {
+            "CTRL": 0.5
+        },
+        "Skills": [
+            100402001,
+            100402002,
+            100402003,
+            100402004,
+            100402005
+        ],
+        "Rank": "LittleBoss",
+        "Camp": 1,
+        "Icon": "mostericon/Monster_1003020.png",
+        "Figure": "monsterfigure/Monster_1004020.png",
+        "Status": [
+            210030201,
+            210030204
+        ],
+        "Csxylic": "SCJarilo-VI/1004020"
+    },
     "100402201": {
         "_id": 100402201,
         "Key": "Monster_W1_Gepard_00_Config_RL",
@@ -5613,7 +5660,7 @@ var _monster_2 = {
         "Name": "Bronya (Complete)",
         "Desc": "A complete projection produced by compromised codes. The original reference entity is Belobog's Guardian successor and commander of the Silvermane Guards.<br>Bronya (complete) can use various tactics to attack her enemies, and greatly enhance the battle prowess of all allies.",
         "Stats": {
-            "HP": 12.0,
+            "HP": 50.0,
             "ATK": 12.00006,
             "DEF": 1.0,
             "SPD": 143.0,
@@ -10013,6 +10060,48 @@ var _monster_2 = {
         ],
         "Csxylic": "SCJarilo-VI/1014010"
     },
+    "101401012": {
+        "_id": 101401012,
+        "Key": "Monster_W1_Svarog_00_Config",
+        "Name": "Svarog",
+        "Desc": "This ancient relic from the Old World was an automated control unit left behind during the times of the Geomarrow Development Group. Unlike other mindless machines that could only receive instructions, Svarog is capable of complex thoughts.<br>In battle, Svarog summons mechanical arms to grab and control his enemies, delivering devastating attacks.",
+        "Stats": {
+            "HP": 26.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 120.0,
+            "Stance": 12.0
+        },
+        "Weak": [
+            "Fire",
+            "Elec",
+            "Wind"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.3,
+        "DebuffRES": {
+            "CTRL": 0.5
+        },
+        "Skills": [
+            101401001,
+            101401002,
+            101401004,
+            101401007
+        ],
+        "Rank": "LittleBoss",
+        "Camp": 1,
+        "Icon": "mostericon/Monster_1004020.png",
+        "Figure": "monsterfigure/Monster_1014010.png",
+        "Status": [
+            30010006
+        ],
+        "Csxylic": "SCJarilo-VI/1014010"
+    },
     "101401201": {
         "_id": 101401201,
         "Key": "Monster_W1_Svarog_00_Config_RL",
@@ -13862,6 +13951,51 @@ var _monster_2 = {
         ],
         "Csxylic": "SCStellaronHunters/2004010"
     },
+    "200401007": {
+        "_id": 200401007,
+        "Key": "Monster_W2_Kafka_00_Config",
+        "Name": "Stellaron Hunter: Kafka",
+        "Desc": "One of the Stellaron Hunters. A beautiful assassin wearing an enigmatic smile, she excels in manipulation and various weaponry. It was by her design that the Astral Express was led here, all of which was simply part of a certain plan...",
+        "Stats": {
+            "HP": 28.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 119.0,
+            "Stance": 15.0
+        },
+        "Weak": [
+            "Phys",
+            "Wind",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Fire": 0.2,
+            "Ice": 0.2,
+            "Elec": 0.4,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "DebuffRES": {
+            "Frozen": 0.5
+        },
+        "Skills": [
+            200401001,
+            200401002,
+            200401003,
+            200401004,
+            200401005,
+            200401006
+        ],
+        "Rank": "LittleBoss",
+        "Camp": 5,
+        "Icon": "mostericon/Monster_2004010.png",
+        "Figure": "monsterfigure/Monster_2004010.png",
+        "Status": [
+            30020004,
+            30020028
+        ],
+        "Csxylic": "SCStellaronHunters/2004010"
+    },
     "200402001": {
         "_id": 200402001,
         "Key": "Monster_W2_Yanqing_00_Config",
@@ -16872,6 +17006,39 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_2022060.png",
         "Csxylic": "SCTheXianzhouLuofu/2022060"
     },
+    "202206009": {
+        "_id": 202206009,
+        "Key": "Monster_W2_Abomi03_00_Config",
+        "Name": "Disciples of Sanctus Medicus: Ballistarius",
+        "Desc": "A member of the Disciples of Sanctus Medicus, the secret organization that had lain hidden in the Xianzhou Luofu.<br>They pursue cultivation using tools and merge with them. They long to revive the lost secrets of Abundance, hoping to spur Xianzhou natives toward their next stage of evolution.",
+        "Stats": {
+            "HP": 1.0,
+            "ATK": 12.00006,
+            "DEF": 1.0,
+            "SPD": 83.0,
+            "Stance": 3.0
+        },
+        "Weak": [
+            "Phys",
+            "Ice",
+            "Wind"
+        ],
+        "RESBase": {
+            "Fire": 0.2,
+            "Elec": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.1,
+        "Skills": [
+            202206001
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 2,
+        "Icon": "mostericon/Monster_2022060.png",
+        "Figure": "monsterfigure/Monster_2022060.png",
+        "Csxylic": "SCTheXianzhouLuofu/2022060"
+    },
     "202207001": {
         "_id": 202207001,
         "Key": "Monster_W2_Xuanlu_01_Config",
@@ -18701,7 +18868,7 @@ var _monster_2 = {
         "Name": "Abundant Ebon Deer",
         "Desc": "An auspicious spiritual beast wrought into being by the Ambrosial Arbor and protects its roots. Its arrival brings along exuberant vegetation and promises good fortune.<br>Once destroyed during ancient wars, the Ambrosial Arbor is mended by the Stellaron and finally revives. Rare creatures and legendary beasts made by celestials of the past all return to this world, like an old dream coming alive again.",
         "Stats": {
-            "HP": 90.0,
+            "HP": 75.0,
             "ATK": 18.0,
             "DEF": 1.0,
             "SPD": 115.0,
@@ -21511,7 +21678,7 @@ var _monster_2 = {
         "_id": 302402001,
         "Key": "Monster_W3_Sam_00_Config",
         "Name": "Stellaron Hunter: Sam",
-        "Desc": "One of the Stellaron Hunters, a mysterious warrior donning formidable armor.<br>The mecha suit possesses the power to unleash fiery attacks, engulfing the battlefield in flames.",
+        "Desc": "One of the Stellaron Hunters, a mysterious warrior donning formidable armor. The mech suit wields the power to unleash fiery onslaughts, engulfing the battlefield in flames.",
         "Stats": {
             "HP": 18.0,
             "ATK": 18.0,
@@ -21559,7 +21726,7 @@ var _monster_2 = {
         "_id": 302402002,
         "Key": "Monster_W3_Sam_00_Config",
         "Name": "Stellaron Hunter: Sam",
-        "Desc": "One of the Stellaron Hunters, a mysterious warrior donning formidable armor.<br>The mecha suit possesses the power to unleash fiery attacks, engulfing the battlefield in flames.",
+        "Desc": "One of the Stellaron Hunters, a mysterious warrior donning formidable armor. The mech suit wields the power to unleash fiery onslaughts, engulfing the battlefield in flames.",
         "Stats": {
             "HP": 73.0,
             "ATK": 14.99994,
@@ -21607,9 +21774,9 @@ var _monster_2 = {
         "_id": 302402004,
         "Key": "Monster_W3_Sam_00_Config",
         "Name": "Stellaron Hunter: Sam",
-        "Desc": "One of the Stellaron Hunters, a mysterious warrior donning formidable armor.<br>The mecha suit possesses the power to unleash fiery attacks, engulfing the battlefield in flames.",
+        "Desc": "One of the Stellaron Hunters, a mysterious warrior donning formidable armor. The mech suit wields the power to unleash fiery onslaughts, engulfing the battlefield in flames.",
         "Stats": {
-            "HP": 25.0,
+            "HP": 44.0,
             "ATK": 18.0,
             "DEF": 1.0,
             "SPD": 120.0,
@@ -26572,6 +26739,76 @@ var _monster_2 = {
             "Phys": 0.2,
             "Fire": 0.2,
             "Ice": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.0,
+        "Skills": [
+            800205001,
+            800205002,
+            800205003
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 4,
+        "Icon": "mostericon/Monster_8002050.png",
+        "Figure": "monsterfigure/Monster_8002050.png",
+        "Csxylic": "SCCosmos/8002050"
+    },
+    "800205064": {
+        "_id": 800205064,
+        "Key": "Monster_XP_Minion04_01_Config",
+        "Name": "Sequence Trotter",
+        "Desc": "An interdimensional creature lost in the stars. Docile in nature. Sweet in taste. Inedible. Spends most of its life feeding and fleeing. Travelers who encounter these creatures see them as good omens.",
+        "Stats": {
+            "HP": 4.8,
+            "ATK": 18.0,
+            "DEF": 1.5,
+            "SPD": 83.0,
+            "Stance": 3.0
+        },
+        "Weak": [
+            "Phys",
+            "Elec"
+        ],
+        "RESBase": {
+            "Fire": 0.2,
+            "Ice": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.0,
+        "Skills": [
+            800205001,
+            800205002,
+            800205003
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 4,
+        "Icon": "mostericon/Monster_8002050.png",
+        "Figure": "monsterfigure/Monster_8002050.png",
+        "Csxylic": "SCCosmos/8002050"
+    },
+    "800205065": {
+        "_id": 800205065,
+        "Key": "Monster_XP_Minion04_01_Config",
+        "Name": "Sequence Trotter",
+        "Desc": "An interdimensional creature lost in the stars. Docile in nature. Sweet in taste. Inedible. Spends most of its life feeding and fleeing. Travelers who encounter these creatures see them as good omens.",
+        "Stats": {
+            "HP": 4.8,
+            "ATK": 18.0,
+            "DEF": 1.5,
+            "SPD": 83.0,
+            "Stance": 3.0
+        },
+        "Weak": [
+            "Fire",
+            "Wind"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Elec": 0.2,
             "Quantum": 0.2,
             "Imaginary": 0.2
         },

@@ -11070,8 +11070,8 @@ var _monsterskill = {
     },
     "302501013": {
         "Key": "SkillP01",
-        "Name": "Work of Creation",
-        "Desc": "While \"Embryo of Philosophy\" Sunday is in the Im Anfang war die Kraft state, it will immediately take action after every action taken by targets and becomes immune to action delay effects caused by targets. When it becomes Weakness Broken, its action is additionally delayed. Moreover, after one stack of its Toughness is Broken, it applies <u>If We Walk in the Light</u> to targets.",
+        "Name": "창조 작업",
+        "Desc": "「『철학의 태아』 선데이」가 [태초에 힘이 있었노라] 상태일 시 아군이 행동할 때마다 즉시 행동하고, 아군이 가하는 행동 게이지 감소 효과에 면역된다. 자신의 약점이 격파되면 행동 게이지가 추가로 감소하며, 자신의 강인성이 1스택 격파될 때마다 아군에게 [<u>빛 가운데 행하면</u>]을 부여한다",
         "P": "3",
         "SP": 0,
         "EE": [
@@ -11130,7 +11130,7 @@ var _monsterskill = {
     "302501103": {
         "Key": "Skill03",
         "Name": "스킬3",
-        "Desc": "Makes a single target have a high chance of entering Alien Dream.",
+        "Desc": "높은 확률로 지정된 단일 아군을 [<u>이몽</u>] 상태에 빠트린다",
         "P": "1",
         "SP": 0,
         "EE": [
@@ -11160,7 +11160,7 @@ var _monsterskill = {
         "Elem": "Imaginary",
         "S": [
             3.0,
-            0.3
+            0.05
         ]
     },
     "302201002": {
@@ -11556,7 +11556,7 @@ var _monsterskill = {
     "300303001": {
         "Key": "Skill01",
         "Name": "악을 정화하는 채찍질",
-        "Desc": "지정된 단일 아군에게 물리 속성 피해를 가하며, 피격된 아군은 행동 게이지가 소폭 감소한다",
+        "Desc": "지정된 단일 아군에게 물리 속성 피해를 가한다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Phys",
@@ -11568,7 +11568,7 @@ var _monsterskill = {
     "300303002": {
         "Key": "Skill03",
         "Name": "마음에 새기는 징계",
-        "Desc": "지정된 단일 아군 및 인접한 목표에게 소량의 물리 속성 피해를 가하며, 피격된 아군은 행동 게이지가 소폭 감소한다",
+        "Desc": "지정된 단일 아군 및 인접한 목표에게 소량의 물리 속성 피해를 가한다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Phys",
@@ -11611,7 +11611,7 @@ var _monsterskill = {
     "300304002": {
         "Key": "Skill02",
         "Name": "깊은 어둠 속",
-        "Desc": "높은 확률로 단일 아군을 [이상한 꿈] 상태에 빠트린다",
+        "Desc": "높은 확률로 단일 아군을 [<u>이몽</u>] 상태에 빠트린다",
         "P": "1",
         "SP": 10.0,
         "EE": [
@@ -11645,7 +11645,7 @@ var _monsterskill = {
     "300304005": {
         "Key": "Skill05",
         "Name": "안면의 은총",
-        "Desc": "높은 확률로 모든 아군을 [이상한 꿈] 상태에 빠트린다",
+        "Desc": "높은 확률로 모든 아군을 [<u>이몽</u>] 상태에 빠트린다",
         "P": "1",
         "SP": 15.0,
         "Threat": true,
@@ -11697,7 +11697,7 @@ var _monsterskill = {
     "300305004": {
         "Key": "Skill04",
         "Name": "그대의 잔을 넘치게 하니",
-        "Desc": "차지 상태에 진입하고 높은 확률로 모든 아군을 [<u>만취한 연회</u>]와 [<u>연회의 죄</u>] 상태에 빠트린다. 다음번 행동에 [그대의 모든 죄를 씻으리]를 발동한다",
+        "Desc": "차지 상태에 진입하고, 높은 확률로 모든 아군을 [<u>만취한 연회</u>]와 [<u>연회의 죄</u>] 상태에 빠트린다. 다음번 행동에 [그대의 모든 죄를 씻으리]를 발동한다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Wind",
@@ -11714,7 +11714,7 @@ var _monsterskill = {
     "300305005": {
         "Key": "Skill05",
         "Name": "그대의 모든 죄를 씻으리",
-        "Desc": "모든 아군이 현재 받는 모든 지속 피해를 즉시 기폭시키고, 모든 아군의 지속 피해 효과를 해제한다",
+        "Desc": "모든 아군이 현재 받는 모든 지속 피해 효과가 즉시 피해를 1회 가하고, 모든 아군의 지속 피해 효과를 해제한다",
         "P": "1",
         "SP": 15.0,
         "Elem": "Wind",
@@ -11798,14 +11798,14 @@ var _monsterskill = {
     "301204001": {
         "Key": "Skill01",
         "Name": "헛된 명성",
-        "Desc": "지정된 단일 적에게 빙의하고 [교만의 면류관] 상태를 부여한다. 제어 상태를 해제하고 해당 목표의 강인성을 회복한다",
+        "Desc": "지정된 단일 적에게 빙의하고 [교만의 면류관] 상태를 부여한다. 제어 상태를 해제하고 해당 목표의 강인성을 회복시킨다",
         "P": "1",
         "SP": 0
     },
     "301204003": {
         "Key": "SkillP01",
         "Name": "진심의 타락",
-        "Desc": "[교만의 면류관] 상태의 적은 피격되면 HP를 회복하지만 추가로 물리 속성과 화염 속성 약점을 획득하고, 받는 격파 피해가 증가한다. 해당 목표가 처치 또는 약점 격파될 시 [교만한 면류관] 상태를 해제하고 「영원히 채워지지 않는 허영」도 처치된다",
+        "Desc": "[교만의 면류관] 상태의 적은 피격되면 HP를 회복하지만 추가로 물리 속성과 화염 속성 약점을 획득하고, 받는 격파 피해가 증가한다. 해당 목표가 처치 또는 약점 격파될 시 [교만의 면류관] 상태를 해제하고 「영원히 채워지지 않는 허영」도 처치된다",
         "P": "1",
         "SP": 0,
         "S": [
@@ -12341,7 +12341,7 @@ var _monsterskill = {
     "300303101": {
         "Key": "Skill01",
         "Name": "악을 정화하는 채찍질",
-        "Desc": "지정된 단일 아군에게 물리 속성 피해를 가하며, 피격된 아군은 행동 게이지가 소폭 감소한다",
+        "Desc": "지정된 단일 아군에게 물리 속성 피해를 가한다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Phys",
@@ -12353,7 +12353,7 @@ var _monsterskill = {
     "300303102": {
         "Key": "Skill03",
         "Name": "마음에 새기는 징계",
-        "Desc": "지정된 단일 아군 및 인접한 목표에게 소량의 물리 속성 피해를 가하며, 피격된 아군은 행동 게이지가 소폭 감소한다",
+        "Desc": "지정된 단일 아군 및 인접한 목표에게 소량의 물리 속성 피해를 가한다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Phys",
@@ -12396,7 +12396,7 @@ var _monsterskill = {
     "300304102": {
         "Key": "Skill02",
         "Name": "깊은 어둠 속",
-        "Desc": "높은 확률로 단일 아군을 [이상한 꿈] 상태에 빠트린다",
+        "Desc": "높은 확률로 단일 아군을 [<u>이몽</u>] 상태에 빠트린다",
         "P": "1",
         "SP": 10.0,
         "EE": [
@@ -12430,7 +12430,7 @@ var _monsterskill = {
     "300304105": {
         "Key": "Skill05",
         "Name": "안면의 은총",
-        "Desc": "높은 확률로 모든 아군을 [이상한 꿈] 상태에 빠트린다",
+        "Desc": "높은 확률로 모든 아군을 [<u>이몽</u>] 상태에 빠트린다",
         "P": "1",
         "SP": 15.0,
         "Threat": true,
@@ -12482,7 +12482,7 @@ var _monsterskill = {
     "300305104": {
         "Key": "Skill04",
         "Name": "그대의 잔을 넘치게 하니",
-        "Desc": "차지 상태에 진입하고 높은 확률로 모든 아군을 [<u>만취한 연회</u>]와 [<u>연회의 죄</u>] 상태에 빠트린다. 다음번 행동에 [그대의 모든 죄를 씻으리]를 발동한다",
+        "Desc": "차지 상태에 진입하고, 높은 확률로 모든 아군을 [<u>만취한 연회</u>]와 [<u>연회의 죄</u>] 상태에 빠트린다. 다음번 행동에 [그대의 모든 죄를 씻으리]를 발동한다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Wind",
@@ -12499,7 +12499,7 @@ var _monsterskill = {
     "300305105": {
         "Key": "Skill05",
         "Name": "그대의 모든 죄를 씻으리",
-        "Desc": "모든 아군이 현재 받는 모든 지속 피해를 즉시 기폭시키고, 모든 아군의 지속 피해 효과를 해제한다",
+        "Desc": "모든 아군이 현재 받는 모든 지속 피해 효과가 즉시 피해를 1회 가하고, 모든 아군의 지속 피해 효과를 해제한다",
         "P": "1",
         "SP": 15.0,
         "Elem": "Wind",
@@ -12518,7 +12518,7 @@ var _monsterskill = {
     "302501105": {
         "Key": "Skill05",
         "Name": "스킬5",
-        "Desc": "Makes all Echoes of Faded Dreams that can take action deal Imaginary DMG to a single target. If there are no Echoes of Faded Dreams that can take action, then this ability would fail to launch. After using this ability, restores Toughness for Echoes of Faded Dreams.",
+        "Desc": "행동 가능한 모든 「옛꿈의 메아리」가 지정된 단일 아군에게 허수 속성 피해를 가하도록 한다. 행동 가능한 「옛꿈의 메아리」가 없으면, 해당 스킬을 발동할 수 없다. 스킬 발동 후, 「옛꿈의 메아리」의 강인성을 회복한다",
         "P": "1",
         "SP": 0,
         "Threat": true,
@@ -12529,7 +12529,7 @@ var _monsterskill = {
     "302501107": {
         "Key": "SkillP02",
         "Name": "특성1",
-        "Desc": "The DMG dealt to the Echoes of Faded Dreams is completely redistributed to \"Harmonious Choir\" The Great Sunday instead. When this unit and Echoes of Faded Dreams become Weakness Broken, additionally delays action. For every stack of this unit's Toughness that is broken, apply the <u>If We Walk in the Light</u> state to targets.",
+        "Desc": "「옛꿈의 메아리」가 받는 피해를 전부 「『하모니 성가대』 신주의 날」이 받게 된다. 자신과 「옛꿈의 메아리」의 약점이 격파되면 행동 게이지가 추가로 감소한다. 또한, 자신의 강인성이 1스택 격파될 때마다 아군에게 [<u>빛 가운데 행하면</u>]을 부여한다",
         "P": "1",
         "SP": 0,
         "EE": [
@@ -12796,7 +12796,7 @@ var _monsterskill = {
     "300302201": {
         "Key": "Skill01",
         "Name": "무제한 음료 제공",
-        "Desc": "지정된 단일 아군에게 얼음 속성 피해를 가하며, 낮은 확률로 실드가 없는 피격된 목표를 빙결 상태에 빠트린다. 목표가 실드를 보유한 경우 피해를 가한 후 자신에게 얼음 속성 피해를 가하며, 높은 확률로 자신의 방어력을 감소시킨다",
+        "Desc": "지정된 단일 아군에게 얼음 속성 피해를 가하며, 실드가 없는 목표 명중 시 낮은 확률로 목표를 빙결 상태에 빠트린다. 목표가 실드를 보유한 경우 피해를 가한 후 자신에게 얼음 속성 피해를 가하며, 높은 확률로 자신의 방어력을 감소시킨다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Ice",
@@ -12814,7 +12814,7 @@ var _monsterskill = {
     "300302202": {
         "Key": "Skill02",
         "Name": "광란의 음료 리필",
-        "Desc": "랜덤 단일 아군에게 얼음 속성 피해를 4회 가하며, 높은 확률로 실드가 없는 피격된 목표를 빙결 상태에 빠트린다. 목표가 실드를 보유한 경우 피해를 가한 후 자신에게 얼음 속성 피해를 가하며, 높은 확률로 자신의 방어력을 감소시킨다",
+        "Desc": "랜덤 단일 아군에게 얼음 속성 피해를 4회 가하며, 단수별 공격 전 높은 확률로 실드가 없는 목표를 빙결 상태에 빠트린다. 목표가 실드를 보유한 경우 피해를 가한 후 자신에게 얼음 속성 피해를 가하며, 높은 확률로 자신의 방어력을 감소시킨다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Ice",
@@ -12962,7 +12962,7 @@ var _monsterskill = {
     "302501203": {
         "Key": "Skill03",
         "Name": "스킬3",
-        "Desc": "Makes a single target have a high chance of entering Alien Dream.",
+        "Desc": "높은 확률로 지정된 단일 아군을 [<u>이몽</u>] 상태에 빠트린다",
         "P": "1 2",
         "SP": 0,
         "Status": [
@@ -12994,7 +12994,7 @@ var _monsterskill = {
     "302501206": {
         "Key": "Skill05",
         "Name": "스킬5",
-        "Desc": "Makes all summons that can take action deal Imaginary DMG to a single target. If there are no summons that can take action, then this ability would fail to launch. After using an ability, restores Toughness for summons.",
+        "Desc": "행동 가능한 모든 「옛꿈의 메아리」가 지정된 단일 아군에게 허수 속성 피해를 가하도록 한다. 행동 가능한 「옛꿈의 메아리」가 없으면, 해당 스킬을 발동할 수 없다. 스킬 발동 후, 「옛꿈의 메아리」의 강인성을 회복한다",
         "P": "1",
         "SP": 0,
         "Threat": true,
@@ -13008,7 +13008,7 @@ var _monsterskill = {
     "302501208": {
         "Key": "Skill06",
         "Name": "스킬6",
-        "Desc": "모든 아군에게 허수 속성 피해를 가하고, 행동 가능한 모든 「옛 꿈의 메아리」가 모든 아군에게 허수 속성 피해를 가하도록 한다. 스킬 발동 후, 「옛 꿈의 메아리」의 강인성을 회복한다",
+        "Desc": "모든 아군에게 허수 속성 피해를 가하고, 행동 가능한 모든 「옛꿈의 메아리」가 모든 아군에게 허수 속성 피해를 가하도록 한다. 스킬 발동 후, 「옛꿈의 메아리」의 강인성을 회복한다",
         "P": "2",
         "SP": 15.0,
         "Elem": "Imaginary",
@@ -13026,7 +13026,7 @@ var _monsterskill = {
     "302501209": {
         "Key": "Skill07",
         "Name": "스킬7",
-        "Desc": "Enters the Buff State, gains a Shield, increases the DMG dealt, decreases the DMG taken, and makes Toughness immune to reduction.",
+        "Desc": "자신이 [그대는 참빛 속에서] 상태에 진입하고 실드를 획득한다. 가하는 피해가 증가하고 받는 피해가 감소하며, 강인성이 피해를 받지 않는다",
         "P": "2",
         "SP": 0,
         "S": [
@@ -13045,7 +13045,7 @@ var _monsterskill = {
     "302501212": {
         "Key": "Skill10",
         "Name": "스킬10",
-        "Desc": "Deals massive Imaginary DMG to all targets. This DMG application ignores 100% of the targets' DEF.",
+        "Desc": "모든 아군에게 대량의 허수 속성 피해를 가한다. 해당 피해는 목표의 방어력을 무시한다",
         "P": "3",
         "SP": 15.0,
         "Elem": "Imaginary",
@@ -13060,8 +13060,8 @@ var _monsterskill = {
     },
     "302501213": {
         "Key": "SkillP01",
-        "Name": "Talent 2",
-        "Desc": "While the Penacony Boss is in the Charged state, it will immediately take action after every action taken by targets and becomes immune to action delay effects caused by targets. When it becomes Weakness Broken, its action is additionally delayed. Moreover, after one stack of its Toughness is Broken, it applies the Shield state to targets.",
+        "Name": "창조 작업",
+        "Desc": "「『철학의 태아』 선데이」가 [태초에 힘이 있었노라] 상태일 시 아군이 행동할 때마다 즉시 행동하고, 아군이 가하는 행동 게이지 감소 효과에 면역된다. 자신의 약점이 격파되면 행동 게이지가 추가로 감소하며, 자신의 강인성이 1스택 격파될 때마다 아군에게 [<u>빛 가운데 행하면</u>]을 부여한다",
         "P": "3",
         "SP": 0,
         "EE": [
@@ -13077,7 +13077,7 @@ var _monsterskill = {
     "302501214": {
         "Key": "SkillP02",
         "Name": "특성1",
-        "Desc": "The DMG dealt to the summons is taken by Penacony Boss instead. When this unit and the summons get Weakness Broken, additionally delays action. For every stack of this unit's Toughness that is broken, apply Shield state to friendly units.",
+        "Desc": "「옛꿈의 메아리」가 받는 피해를 전부 「『하모니 성가대』 신주의 날」이 받게 된다. 자신과 「옛꿈의 메아리」의 약점이 격파되면 행동 게이지가 추가로 감소한다. 또한, 자신의 강인성이 1스택 격파될 때마다 아군에게 [<u>빛 가운데 행하면</u>]을 부여한다",
         "P": "1 2",
         "SP": 0,
         "DMG": [
@@ -13112,7 +13112,7 @@ var _monsterskill = {
     "300401004": {
         "Key": "Skill02",
         "Name": "계명 아래 완성되는 음률",
-        "Desc": "행동 게이지에 [선계]가 추가된다. [선계]가 행동할 때마다 필드 위 모든 「질서의 꼭두각시」의 제어류 디버프 상태와 약점 격파 상태가 해제되고, [오직 음률을 위해 바치는 춤]을 발동한다. 약점이 격파된 「질서의 꼭두각시」가 1기 있을 때마다 [선계]의 행동 게이지가 소폭 감소한다",
+        "Desc": "행동 서열에 [선계]가 추가된다. [선계]가 행동할 때마다 필드 위 모든 「질서의 꼭두각시」의 제어류 디버프 상태와 약점 격파 상태가 해제되고, [하나의 음률을 위해 바치는 춤]을 발동한다. 약점이 격파된 「질서의 꼭두각시」가 1기 있을 때마다 [선계]의 행동 게이지가 소폭 감소한다",
         "P": "2",
         "SP": 0,
         "S": [
@@ -13224,12 +13224,19 @@ var _monsterskill = {
     },
     "300401005": {
         "Key": "Skill05",
-        "Name": "오직 음률을 위해 바치는 춤",
-        "Desc": "High chance of inflicting <u>Carousal of Wantonness</u> or <u>Carousal of Revelry</u> to all targets with a high chance of inflicting the <u>Alien Dream</u> state on all targets, dealing massive Physical DMG.",
+        "Name": "하나의 음률을 위해 바치는 춤",
+        "Desc": "높은 확률로 지정된 모든 아군을 [<u>만취한 연회</u>] 또는 [<u>연회의 죄</u>] 상태에 빠트리고, 높은 확률로 모든 아군을 [<u>이몽</u>] 상태에 빠트리며, 모든 아군에게 대량의 물리 속성 피해를 가한다",
         "P": "2",
         "SP": 0,
         "Threat": true,
+        "DMG": [
+            2.1
+        ],
         "EE": [
+            23025011,
+            23003051,
+            23003052,
+            23025011,
             23003051,
             23003052,
             23025011
@@ -13306,7 +13313,7 @@ var _monsterskill = {
     "100402701": {
         "Key": "Skill01",
         "Name": "의지의 주먹",
-        "Desc": "지정된 단일 아군에게 소량의 얼음 속성 피해를 준다",
+        "Desc": "지정된 단일 아군에게 소량의 얼음 속성 피해를 가한다",
         "P": "1 2",
         "SP": 10.0,
         "Elem": "Ice",
@@ -13328,7 +13335,7 @@ var _monsterskill = {
     "100402703": {
         "Key": "Skill03",
         "Name": "방위 기세",
-        "Desc": "[전체 실드]를 발동해 모든 적이 받는 피해를 흡수하고, 모든 적의 강인성은 피해를 받지 않는다",
+        "Desc": "[전체 실드]를 발동해 모든 적이 받는 피해를 흡수하고, 모든 적의 강인성이 피해를 받지 않는다",
         "P": "2",
         "SP": 0,
         "S": [
@@ -13341,7 +13348,7 @@ var _monsterskill = {
     "100402704": {
         "Key": "Skill04",
         "Name": "극한 폭류",
-        "Desc": "모든 아군에게 얼음 속성 피해를 주고 자신이 가하는 피해가 소폭 증가한다. 피해 증가 효과는 중첩이 가능하다",
+        "Desc": "모든 아군에게 얼음 속성 피해를 가하고, 자신이 가하는 피해가 소폭 증가한다. 피해 증가 효과는 중첩 가능하다",
         "P": "1 2",
         "SP": 15.0,
         "Elem": "Ice",
@@ -13388,14 +13395,14 @@ var _monsterskill = {
     "300202002": {
         "Key": "PassiveSkill02",
         "Name": "나쁜꿈 추첨풀",
-        "Desc": "When receiving a killing blow from the designated attack type, triggers different effects based on the attack type. When simultaneously receiving attacks of multiple types, the effects will be triggered in the following order of priority: Lost the 50/50!, Hit the Guarantee!, and Here's the Gold!",
+        "Desc": "지정된 공격 유형의 치명적인 공격을 받을 시, 공격 유형에 따라 다른 효과가 발동된다. 동시에 여러 공격 유형의 공격을 받으면 [픽업 실패!], [천장!], [나왔다!]의 우선 순위대로 효과가 발동된다",
         "P": "1",
         "SP": 0
     },
     "101401301": {
         "Key": "Skill01",
-        "Name": "",
-        "Desc": "",
+        "Name": "제거의 주먹",
+        "Desc": "지정된 단일 아군에게 물리 속성 피해를 가한다",
         "P": "1 2",
         "SP": 15.0,
         "Elem": "Phys",
@@ -13405,8 +13412,8 @@ var _monsterskill = {
     },
     "101401302": {
         "Key": "Skill02",
-        "Name": "",
-        "Desc": "",
+        "Name": "연소 레이저",
+        "Desc": "지정된 단일 아군에게 물리 속성 피해를 가하며, 피격된 아군은 행동 게이지가 감소한다",
         "P": "1 2",
         "SP": 15.0,
         "Elem": "Phys",
@@ -13417,8 +13424,8 @@ var _monsterskill = {
     },
     "101401304": {
         "Key": "Skill04",
-        "Name": "",
-        "Desc": "",
+        "Name": "과포화 폭격",
+        "Desc": "모든 아군에게 대량의 물리 피해를 주며 높은 확률로 피격된 아군은 방어력이 감소한다. 해당 디버프 상태는 중첩 가능하다",
         "P": "2",
         "SP": 2.0,
         "Elem": "Phys",
@@ -13431,8 +13438,8 @@ var _monsterskill = {
     },
     "101401312": {
         "Key": "Skill09",
-        "Name": "",
-        "Desc": "",
+        "Name": "출력 증폭",
+        "Desc": "모든 적이 가하는 피해를 소폭 증가시키며, 피해 증가 효과는 중첩 가능하다",
         "P": "1 2",
         "SP": 0,
         "S": [
@@ -13441,15 +13448,15 @@ var _monsterskill = {
     },
     "101401313": {
         "Key": "Skill10",
-        "Name": "",
-        "Desc": "",
+        "Name": "응급 지원",
+        "Desc": "랜덤으로 [자동 기갑병•비틀], [자동 기갑병•워하운드]를 소환한다",
         "P": "1",
         "SP": 0
     },
     "101401314": {
         "Key": "Skill11",
-        "Name": "",
-        "Desc": "",
+        "Name": "전술 지원",
+        "Desc": "[자동 기갑병•다이어울프]를 소환한다",
         "P": "2",
         "SP": 0
     },
@@ -13559,18 +13566,18 @@ var _monsterskill = {
 var _ee = {
     "23025011": {
         "N": "이몽",
-        "D": "행동할 수 없다. 턴마다 소량의 HP와 에너지를 회복한다. 피격 시 받는 피해가 대폭 증가하고 [이몽] 상태가 해제된다"
+        "D": "일정 턴 동안 행동할 수 없으며, 턴이 시작될 때마다 소량의 HP를 회복한다. 피격 시 받는 피해가 대폭 증가하고, 피격되면 [이몽] 상태가 해제된다"
     },
     "23003052": {
         "N": "연회의 죄",
-        "D": "일정 턴 동안 턴이 시작될 때마다 번개 속성 피해를 받는다"
+        "D": "일정 턴 동안 턴이 시작될 때마다 번개 속성 피해를 받는다. 해당 효과는 중첩 가능하다"
     },
     "23003051": {
         "N": "만취한 연회",
-        "D": "일정 턴 동안 턴이 시작될 때마다 바람 속성 피해를 받는다"
+        "D": "일정 턴 동안 턴이 시작될 때마다 바람 속성 피해를 받는다. 해당 효과는 중첩 가능하다"
     },
     "23025014": {
-        "N": "If We Walk in the Light",
-        "D": "A Shield that absorbs DMG taken by all allies. Before the Shield is depleted or its effect expires, enemy targets' attacks won't reduce the Shielded allies' HP."
+        "N": "빛 가운데 행하면",
+        "D": "모든 아군이 받는 피해를 상쇄할 수 있는 실드를 획득한다. 실드 소진 혹은 효과가 사라지기 전까지 적의 공격은 아군의 HP를 감소시킬 수 없다"
     }
 }

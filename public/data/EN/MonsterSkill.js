@@ -9073,7 +9073,7 @@ var _monsterskill = {
     "802501007": {
         "Key": "Skill05",
         "Name": "Carapace of Nurtured Disaster",
-        "Desc": "Charges and enters the Multiply state until the next action, whereupon Ovum of Collapsed Star will be used on all targets. During the Multiply state, DMG received is greatly reduced, and each attack taken will cause a Gnaw Sting or Lesser Sting to be summoned. If this unit is Weakness Broken while in the Multiply state, it will deal Toughness-Reducing DMG equal to this unit's Max Toughness to all friendly units and increase the DMG taken by all other friendly units besides the target themselves.",
+        "Desc": "Charges and enters the Multiply state until the next action, whereupon Ovum of Collapsed Star will be used on all targets. During the Multiply state, DMG received is greatly reduced, and each attack taken will cause a Gnaw Sting and/or Lesser Sting to be summoned. If this unit is Weakness Broken while in the Multiply state, it will deal Toughness-Reducing DMG equal to this unit's Max Toughness to all friendly units and increase the DMG taken by all other friendly units besides the target themselves.",
         "P": "2",
         "SP": 0,
         "S": [
@@ -11160,7 +11160,7 @@ var _monsterskill = {
         "Elem": "Imaginary",
         "S": [
             3.0,
-            0.3
+            0.05
         ]
     },
     "302201002": {
@@ -11580,7 +11580,7 @@ var _monsterskill = {
     "300303003": {
         "Key": "Skill04",
         "Name": "Shackle-Bearing Messenger",
-        "Desc": "Locks onto one target and enters the Charge state. In the next action, use Desmios Evangelion. During the Charge state, if this unit is attacked by another target, it will also lock onto the attacking target.",
+        "Desc": "Locks onto one target and enters the Charge state. In the next action, use Desmios Evangelion. During the Charge state, if this unit is attacked by another target, it will also lock onto the attacking target. Delays the unit's action when they are Weakness Broken during the Charge state.",
         "P": "1",
         "SP": 0,
         "Elem": "Phys"
@@ -11714,7 +11714,7 @@ var _monsterskill = {
     "300305005": {
         "Key": "Skill05",
         "Name": "Wash Away All Sins For You",
-        "Desc": "Immediately detonate all DoT currently active on all targets and dispel all DoT effects on all targets.",
+        "Desc": "Immediately cause all DoT effects currently active on all targets to deal damage 1 time and dispel all DoT effects on all targets.",
         "P": "1",
         "SP": 15.0,
         "Elem": "Wind",
@@ -12365,7 +12365,7 @@ var _monsterskill = {
     "300303103": {
         "Key": "Skill04",
         "Name": "Shackle-Bearing Messenger",
-        "Desc": "Locks onto one target and enters the Charge state. In the next action, use Desmios Evangelion. During the Charge state, if this unit is attacked by another target, it will also lock onto the attacking target.",
+        "Desc": "Locks onto one target and enters the Charge state. In the next action, use Desmios Evangelion. During the Charge state, if this unit is attacked by another target, it will also lock onto the attacking target. Delays the unit's action when they are Weakness Broken during the Charge state.",
         "P": "1",
         "SP": 0,
         "Elem": "Phys"
@@ -12499,7 +12499,7 @@ var _monsterskill = {
     "300305105": {
         "Key": "Skill05",
         "Name": "Wash Away All Sins For You",
-        "Desc": "Immediately detonate all DoT currently active on all targets and dispel all DoT effects on all targets.",
+        "Desc": "Immediately cause all DoT effects currently active on all targets to deal damage 1 time and dispel all DoT effects on all targets.",
         "P": "1",
         "SP": 15.0,
         "Elem": "Wind",
@@ -12529,7 +12529,7 @@ var _monsterskill = {
     "302501107": {
         "Key": "SkillP02",
         "Name": "Talent 1",
-        "Desc": "The DMG dealt to the Echoes of Faded Dreams is completely redistributed to \"Harmonious Choir\" The Great Sunday instead. When this unit and Echoes of Faded Dreams become Weakness Broken, additionally delays action. For every stack of this unit's Toughness that is broken, apply the <u>If We Walk in the Light</u> state to targets.",
+        "Desc": "The DMG dealt to the Echoes of Faded Dreams is completely redistributed to \"Harmonious Choir\" The Great Septimus instead. When this unit and Echoes of Faded Dreams become Weakness Broken, additionally delays action. For every stack of this unit's Toughness that is broken, apply the <u>If We Walk in the Light</u> state to targets.",
         "P": "1",
         "SP": 0,
         "EE": [
@@ -13224,12 +13224,19 @@ var _monsterskill = {
     },
     "300401005": {
         "Key": "Skill05",
-        "Name": "Dance for Sole Codex",
-        "Desc": "High chance of inflicting <u>Carousal of Wantonness</u> or <u>Carousal of Revelry</u> to all targets with a high chance of inflicting the <u>Alien Dream</u> state on all targets, dealing massive Physical DMG.",
+        "Name": "Dance for Synchrony",
+        "Desc": "Has @120%# base chance of inflicting <u>Carousal of Wantonness</u> or <u>Carousal of Revelry</u> to all targets.<br> Has @50%# base chance of inflicting the <u>Alien Dream</u> state on all targets.<br>Deals <1> Physical DMG.",
         "P": "2",
         "SP": 0,
         "Threat": true,
+        "DMG": [
+            2.1
+        ],
         "EE": [
+            23025011,
+            23003051,
+            23003052,
+            23025011,
             23003051,
             23003052,
             23025011
@@ -13394,8 +13401,8 @@ var _monsterskill = {
     },
     "101401301": {
         "Key": "Skill01",
-        "Name": "",
-        "Desc": "",
+        "Name": "Banishing Punch",
+        "Desc": "Deals Physical DMG to a single target.",
         "P": "1 2",
         "SP": 15.0,
         "Elem": "Phys",
@@ -13405,8 +13412,8 @@ var _monsterskill = {
     },
     "101401302": {
         "Key": "Skill02",
-        "Name": "",
-        "Desc": "",
+        "Name": "Burning Beam",
+        "Desc": "Deals Physical DMG to a single target and delays their action.",
         "P": "1 2",
         "SP": 15.0,
         "Elem": "Phys",
@@ -13417,8 +13424,8 @@ var _monsterskill = {
     },
     "101401304": {
         "Key": "Skill04",
-        "Name": "",
-        "Desc": "",
+        "Name": "Oversaturated Bombardment",
+        "Desc": "Deals massive Physical DMG to all targets, with a high chance to reduce their DEF. This debuff can stack.",
         "P": "2",
         "SP": 2.0,
         "Elem": "Phys",
@@ -13431,8 +13438,8 @@ var _monsterskill = {
     },
     "101401312": {
         "Key": "Skill09",
-        "Name": "",
-        "Desc": "",
+        "Name": "Power Amplification",
+        "Desc": "Slightly increases the DMG dealt by all friendly units. This DMG boosting effect is stackable.",
         "P": "1 2",
         "SP": 0,
         "S": [
@@ -13441,15 +13448,15 @@ var _monsterskill = {
     },
     "101401313": {
         "Key": "Skill10",
-        "Name": "",
-        "Desc": "",
+        "Name": "Emergency Support",
+        "Desc": "Summons Automaton Beetle and Automaton Hound at random.",
         "P": "1",
         "SP": 0
     },
     "101401314": {
         "Key": "Skill11",
-        "Name": "",
-        "Desc": "",
+        "Name": "Tactical Support",
+        "Desc": "Summons Automaton Direwolf.",
         "P": "2",
         "SP": 0
     },
@@ -13563,11 +13570,11 @@ var _ee = {
     },
     "23003052": {
         "N": "Carousal of Revelry",
-        "D": "Takes Lightning DMG at the beginning of each turn for a certain number of turns."
+        "D": "Takes Lightning DMG at the start of each turn for a certain number of turns. This effect can be stacked."
     },
     "23003051": {
         "N": "Carousal of Wantonness",
-        "D": "Takes Wind DMG at the start of each turn for a certain number of turns."
+        "D": "Takes Wind DMG at the start of each turn for a certain number of turns. This effect can be stacked."
     },
     "23025014": {
         "N": "If We Walk in the Light",

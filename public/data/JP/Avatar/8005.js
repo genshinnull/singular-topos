@@ -181,6 +181,51 @@ var _avatarskill_ = {
                 0.0
             ],
             "Icon": "SkillIcon_8005_Normal"
+        },
+        "v5": {
+            "Name": "揺らめく礼儀",
+            "MaxLevel": 9,
+            "Type": "通常攻撃",
+            "Tag": "単体攻撃",
+            "Desc": "指定した敵単体に開拓者の攻撃力@ <b>#1[p]</b> #分の虚数ダメージを与える。",
+            "Params": [
+                [
+                    0.5
+                ],
+                [
+                    0.6
+                ],
+                [
+                    0.7
+                ],
+                [
+                    0.8
+                ],
+                [
+                    0.9
+                ],
+                [
+                    1.0
+                ],
+                [
+                    1.1
+                ],
+                [
+                    1.2
+                ],
+                [
+                    1.3
+                ]
+            ],
+            "BP": 1,
+            "SPAdd": 20.0,
+            "AttackType": "Normal",
+            "Stance": [
+                1.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_8005_Normal"
         }
     },
     "800502": {
@@ -419,6 +464,84 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_8005_BP"
         },
         "v4": {
+            "Name": "間奏曲が降らす雨",
+            "MaxLevel": 15,
+            "Type": "戦闘スキル",
+            "Tag": "バウンド",
+            "Desc": "指定した敵単体に開拓者の攻撃力@ <b>#1[p]</b> #分の虚数属性ダメージを与え、さらに4ヒットする。1ヒットごとに、ランダムな敵単体に開拓者の攻撃力@ <b>#1[p]</b> #分の虚数属性ダメージを与える。",
+            "Params": [
+                [
+                    0.25,
+                    2.0
+                ],
+                [
+                    0.275,
+                    2.0
+                ],
+                [
+                    0.3,
+                    2.0
+                ],
+                [
+                    0.325,
+                    2.0
+                ],
+                [
+                    0.35,
+                    2.0
+                ],
+                [
+                    0.375,
+                    2.0
+                ],
+                [
+                    0.40625,
+                    2.0
+                ],
+                [
+                    0.4375,
+                    2.0
+                ],
+                [
+                    0.46875,
+                    2.0
+                ],
+                [
+                    0.5,
+                    2.0
+                ],
+                [
+                    0.525,
+                    2.0
+                ],
+                [
+                    0.55,
+                    2.0
+                ],
+                [
+                    0.575,
+                    2.0
+                ],
+                [
+                    0.6,
+                    2.0
+                ],
+                [
+                    0.625,
+                    2.0
+                ]
+            ],
+            "BP": -1,
+            "SPAdd": 6.0,
+            "AttackType": "BPSkill",
+            "Stance": [
+                1.0,
+                0.0,
+                1.0
+            ],
+            "Icon": "SkillIcon_8005_BP"
+        },
+        "v5": {
             "Name": "間奏曲が降らす雨",
             "MaxLevel": 15,
             "Type": "戦闘スキル",
@@ -843,6 +966,100 @@ var _avatarskill_ = {
                 0.0
             ],
             "Icon": "SkillIcon_8005_Ultra"
+        },
+        "v5": {
+            "Name": "賑やかなパレード",
+            "MaxLevel": 15,
+            "Type": "必殺技",
+            "Tag": "サポート",
+            "Desc": "味方全体に「バックダンス」を付与する、 <b>#1[f]</b> ターン継続。開拓者のターンが回ってくるたびに「バックダンス」の継続時間-1ターン。「バックダンス」を持つ味方の撃破特効+@ <b>#3[p]</b> #。また、<u>弱点撃破状態</u>の敵に攻撃を行った後、その回の攻撃の削靭ダメージを1回の<u>超撃破ダメージ</u>に転換する。<br><br>@<b>弱点撃破状態</b>#<br>敵の靭性が0まで削られた時に入る特殊状態。この状態になった敵は行動順が遅延される。<br><br>@<b>超撃破ダメージ</b>#<br>撃破特効、その回の攻撃の削靭ダメージ、キャラクターレベルが高いほど、与える超撃破ダメージがアップする。\\n超撃破ダメージは会心が発生せず、ダメージアップ系効果の影響を受けない。",
+            "Params": [
+                [
+                    3.0,
+                    1.0,
+                    0.15
+                ],
+                [
+                    3.0,
+                    1.0,
+                    0.165
+                ],
+                [
+                    3.0,
+                    1.0,
+                    0.18
+                ],
+                [
+                    3.0,
+                    1.0,
+                    0.195
+                ],
+                [
+                    3.0,
+                    1.0,
+                    0.21
+                ],
+                [
+                    3.0,
+                    1.0,
+                    0.225
+                ],
+                [
+                    3.0,
+                    1.0,
+                    0.24375
+                ],
+                [
+                    3.0,
+                    1.0,
+                    0.2625
+                ],
+                [
+                    3.0,
+                    1.0,
+                    0.28125
+                ],
+                [
+                    3.0,
+                    1.0,
+                    0.3
+                ],
+                [
+                    3.0,
+                    1.0,
+                    0.315
+                ],
+                [
+                    3.0,
+                    1.0,
+                    0.33
+                ],
+                [
+                    3.0,
+                    1.0,
+                    0.345
+                ],
+                [
+                    3.0,
+                    1.0,
+                    0.36
+                ],
+                [
+                    3.0,
+                    1.0,
+                    0.375
+                ]
+            ],
+            "BP": 0,
+            "SPAdd": 5.0,
+            "SPNeed": 140.0,
+            "AttackType": "Ultra",
+            "Stance": [
+                0.0,
+                1.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_8005_Ultra"
         }
     },
     "800504": {
@@ -1093,6 +1310,68 @@ var _avatarskill_ = {
                 0.0
             ],
             "Icon": "SkillIcon_8005_Passive"
+        },
+        "v5": {
+            "Name": "エアリアルステップ",
+            "MaxLevel": 15,
+            "Type": "天賦",
+            "Tag": "妨害",
+            "Desc": "敵が弱点撃破された時、開拓者はEPを@ <b>#1[f]</b> #回復する。",
+            "Params": [
+                [
+                    5.0
+                ],
+                [
+                    5.5
+                ],
+                [
+                    6.0
+                ],
+                [
+                    6.5
+                ],
+                [
+                    7.0
+                ],
+                [
+                    7.5
+                ],
+                [
+                    8.125
+                ],
+                [
+                    8.75
+                ],
+                [
+                    9.375
+                ],
+                [
+                    10.0
+                ],
+                [
+                    10.5
+                ],
+                [
+                    11.0
+                ],
+                [
+                    11.5
+                ],
+                [
+                    12.0
+                ],
+                [
+                    12.5
+                ]
+            ],
+            "BP": 0,
+            "SPAdd": 0,
+            "Stance": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_8005_Passive"
         }
     },
     "800506": {
@@ -1154,6 +1433,25 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_8005_Normal"
         },
         "v4": {
+            "Name": "攻撃",
+            "MaxLevel": 1,
+            "Type": "",
+            "Tag": "",
+            "Desc": "敵を攻撃。戦闘に入った後、敵の対応する属性の靭性を削る。",
+            "Params": [
+                []
+            ],
+            "BP": 0,
+            "SPAdd": 0,
+            "AttackType": "MazeNormal",
+            "Stance": [
+                1.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_8005_Normal"
+        },
+        "v5": {
             "Name": "攻撃",
             "MaxLevel": 1,
             "Type": "",
@@ -1242,6 +1540,28 @@ var _avatarskill_ = {
         },
         "v4": {
             "Name": "即刻！独奏団",
+            "MaxLevel": 1,
+            "Type": "秘技",
+            "Tag": "サポート",
+            "Desc": "秘技を使用した後、次の戦闘開始時、味方全体の撃破特効+ <b>#1[p]</b> 、 <b>#2[f]</b> ターン継続。",
+            "Params": [
+                [
+                    0.3,
+                    2.0
+                ]
+            ],
+            "BP": 0,
+            "SPAdd": 0,
+            "AttackType": "Maze",
+            "Stance": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_8005_Maze"
+        },
+        "v5": {
+            "Name": "即興！独奏団",
             "MaxLevel": 1,
             "Type": "秘技",
             "Tag": "サポート",
@@ -1354,6 +1674,28 @@ var _avatarskilltree_ = {
                 "Desc": "味方が敵を弱点撃破した後、さらに敵の行動順を <b><color style='color:#f29e38'>30.0%</color></b> 遅延させる。",
                 "Icon": "SkillIcon_8005_SkillTree3"
             }
+        },
+        "v5": {
+            "Add": {
+                "BreakDamageAddedRatioBase": 0.373,
+                "ImaginaryAddedRatio": 0.144,
+                "StatusResistanceBase": 0.1
+            },
+            "Tree1": {
+                "Name": "ダンス・フォー・ミー",
+                "Desc": "フィールド上の敵の数が5以上/4/3/2/1の場合、「バックダンス」が触発する超撃破ダメージ+ <b><color style='color:#f29e38'>20.0%</color></b> / <b><color style='color:#f29e38'>30.0%</color></b> / <b><color style='color:#f29e38'>40.0%</color></b> / <b><color style='color:#f29e38'>50.0%</color></b> / <b><color style='color:#f29e38'>60.0%</color></b> 。",
+                "Icon": "SkillIcon_8005_SkillTree1"
+            },
+            "Tree2": {
+                "Name": "流れに身を任せて",
+                "Desc": "戦闘スキルを発動した時、その回の1回目の削靭ダメージ+ <b><color style='color:#f29e38'>100.0%</color></b> 。",
+                "Icon": "SkillIcon_8005_SkillTree2"
+            },
+            "Tree3": {
+                "Name": "シアターハット",
+                "Desc": "味方が敵を弱点撃破した後、さらに敵の行動順を <b><color style='color:#f29e38'>30.0%</color></b> 遅延させる。",
+                "Icon": "SkillIcon_8005_SkillTree3"
+            }
         }
     }
 }
@@ -1379,6 +1721,12 @@ var _avatarrank_ = {
             "Icon": "SkillIcon_8005_Rank1"
         },
         "v4": {
+            "Rank": 1,
+            "Name": "最高の観客席",
+            "Desc": "初めて戦闘スキルを発動した後、SPを <b><color style='color:#f29e38'>1.0</color></b> 回復する。",
+            "Icon": "SkillIcon_8005_Rank1"
+        },
+        "v5": {
             "Rank": 1,
             "Name": "最高の観客席",
             "Desc": "初めて戦闘スキルを発動した後、SPを <b><color style='color:#f29e38'>1.0</color></b> 回復する。",
@@ -1409,6 +1757,12 @@ var _avatarrank_ = {
             "Name": "牢を破る虹",
             "Desc": "戦闘開始時、開拓者のEP回復効率+ <b><color style='color:#f29e38'>25.0%</color></b> 、 <b><color style='color:#f29e38'>3.0</color></b> ターン継続。",
             "Icon": "SkillIcon_8005_Rank2"
+        },
+        "v5": {
+            "Rank": 2,
+            "Name": "牢を打ち破る虹",
+            "Desc": "戦闘開始時、開拓者のEP回復効率+ <b><color style='color:#f29e38'>25.0%</color></b> 、 <b><color style='color:#f29e38'>3.0</color></b> ターン継続。",
+            "Icon": "SkillIcon_8005_Rank2"
         }
     },
     "800503": {
@@ -1431,6 +1785,12 @@ var _avatarrank_ = {
             "Icon": "SkillIcon_8005_BP"
         },
         "v4": {
+            "Rank": 3,
+            "Name": "休止符の療養院",
+            "Desc": "戦闘スキルのLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。天賦のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。",
+            "Icon": "SkillIcon_8005_BP"
+        },
+        "v5": {
             "Rank": 3,
             "Name": "休止符の療養院",
             "Desc": "戦闘スキルのLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。天賦のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。",
@@ -1461,6 +1821,12 @@ var _avatarrank_ = {
             "Name": "ハトを隠す冠",
             "Desc": "自身以外の味方の撃破特効を、開拓者の撃破特効 <b><color style='color:#f29e38'>15.0%</color></b> + <b><color style='color:#f29e38'>[]</color></b> アップする。",
             "Icon": "SkillIcon_8005_Rank4"
+        },
+        "v5": {
+            "Rank": 4,
+            "Name": "ハトを隠す冠",
+            "Desc": "開拓者がフィールド上にいる時、自身以外の味方の撃破特効を、開拓者の撃破特効 <b><color style='color:#f29e38'>15.0%</color></b> 分アップする。",
+            "Icon": "SkillIcon_8005_Rank4"
         }
     },
     "800505": {
@@ -1487,6 +1853,12 @@ var _avatarrank_ = {
             "Name": "拍子を包み込む詩篇",
             "Desc": "必殺技のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。通常攻撃のLv.+1、最大Lv. <b><color style='color:#f29e38'>10</color></b> まで。",
             "Icon": "SkillIcon_8005_Ultra"
+        },
+        "v5": {
+            "Rank": 5,
+            "Name": "古き旋律を抱く詩篇",
+            "Desc": "必殺技のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。通常攻撃のLv.+1、最大Lv. <b><color style='color:#f29e38'>10</color></b> まで。",
+            "Icon": "SkillIcon_8005_Ultra"
         }
     },
     "800506": {
@@ -1509,6 +1881,12 @@ var _avatarrank_ = {
             "Icon": "SkillIcon_8005_Rank6"
         },
         "v4": {
+            "Rank": 6,
+            "Name": "明日<br>スポットライトの下で",
+            "Desc": "戦闘スキルのヒット数+ <b><color style='color:#f29e38'>2.0</color></b> 。",
+            "Icon": "SkillIcon_8005_Rank6"
+        },
+        "v5": {
             "Rank": 6,
             "Name": "明日<br>スポットライトの下で",
             "Desc": "戦闘スキルのヒット数+ <b><color style='color:#f29e38'>2.0</color></b> 。",
@@ -1782,7 +2160,7 @@ var _voice_ = {
 var _notes_ = {
     "8005": [
         "Trace #1 Dance With the One's DMG increase is an <b>independent multiplier</b>.",
-        "How is Super Break DMG calculated? It is:<br><b>``(Break Base DMG) * (Attack's Toughness Reduction) * (1 + Break Effect) * (Trace #1 Boost)`</b><br>Ordinary Break DMG is<br><b>``(Break Base DMG) * (Type Multiplier) * (2 + Enemy Toughness)/4 * (1 + Break Effect)`</b><br>Break Base DMG is determined by level only: ``Lv80 3767.553`"
+        "How is Super Break DMG calculated? It is:<br><b>``(Break Base DMG) * (Attack's Toughness Reduction) * (1 + Break Effect) * (Trace #1 Boost)`</b><br>Ordinary Break DMG is<br><b>``(Break Base DMG) * (Type Multiplier) * (2 + Enemy Toughness)/4 * (1 + Break Effect)`</b><br>Break Base DMG is determined by level only: ``Lv80 3767.553`<br>Toughness unit is 1, not 30"
     ]
 }
 

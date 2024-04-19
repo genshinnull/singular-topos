@@ -181,6 +181,51 @@ var _avatarskill_ = {
                 0.0
             ],
             "Icon": "SkillIcon_1315_Normal"
+        },
+        "v5": {
+            "Name": "Skullcrush Spurs",
+            "MaxLevel": 9,
+            "Type": "Basic ATK",
+            "Tag": "Single Target",
+            "Desc": "Deals Physical DMG equal to @<b>#1[p]</b># of Boothill's ATK to a single enemy.",
+            "Params": [
+                [
+                    0.5
+                ],
+                [
+                    0.6
+                ],
+                [
+                    0.7
+                ],
+                [
+                    0.8
+                ],
+                [
+                    0.9
+                ],
+                [
+                    1.0
+                ],
+                [
+                    1.1
+                ],
+                [
+                    1.2
+                ],
+                [
+                    1.3
+                ]
+            ],
+            "BP": 1,
+            "SPAdd": 20.0,
+            "AttackType": "Normal",
+            "Stance": [
+                1.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_1315_Normal"
         }
     },
     "131508": {
@@ -338,6 +383,51 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1315_Normal02"
         },
         "v4": {
+            "Name": "Fanning the Hammer",
+            "MaxLevel": 9,
+            "Type": "Basic ATK",
+            "Tag": "Single Target",
+            "Desc": "Deals Physical DMG equal to @<b>#1[p]</b># of Boothill's ATK to a single enemy target.<br>The Enhanced Basic Attack cannot recover Skill Points and can only target the enemy currently with Standoff.",
+            "Params": [
+                [
+                    1.1
+                ],
+                [
+                    1.32
+                ],
+                [
+                    1.54
+                ],
+                [
+                    1.76
+                ],
+                [
+                    1.98
+                ],
+                [
+                    2.2
+                ],
+                [
+                    2.42
+                ],
+                [
+                    2.64
+                ],
+                [
+                    2.86
+                ]
+            ],
+            "BP": 0,
+            "SPAdd": 30.0,
+            "AttackType": "Normal",
+            "Stance": [
+                2.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_1315_Normal02"
+        },
+        "v5": {
             "Name": "Fanning the Hammer",
             "MaxLevel": 9,
             "Type": "Basic ATK",
@@ -664,6 +754,99 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1315_BP"
         },
         "v4": {
+            "Name": "Sizzlin' Tango",
+            "MaxLevel": 15,
+            "Type": "Skill",
+            "Tag": "Impair",
+            "Desc": "Make a targeted enemy and Boothill enter the Standoff state. Boothill's Basic ATK becomes Enhanced, and he cannot use his Skill, lasting for <b>#3[f]</b> turn(s). The remaining turn count reduces by 1 at the start of Boothill's turn.<br>The enemy target in Standoff becomes Taunted. When the enemy target/Boothill receives an attack from the other, the DMG they receive increases by @<b>#1[p]</b>#/<b>#2[p]</b>.<br>After this target is defeated or becomes Weakness Broken, Boothill obtains 1 stack of Pocket Trickshot, then dispels Standoff.<br>This Skill cannot regenerate Energy. This turn will not end after using this Skill.",
+            "Params": [
+                [
+                    0.15,
+                    0.15,
+                    2.0
+                ],
+                [
+                    0.165,
+                    0.15,
+                    2.0
+                ],
+                [
+                    0.18,
+                    0.15,
+                    2.0
+                ],
+                [
+                    0.195,
+                    0.15,
+                    2.0
+                ],
+                [
+                    0.21,
+                    0.15,
+                    2.0
+                ],
+                [
+                    0.225,
+                    0.15,
+                    2.0
+                ],
+                [
+                    0.24375,
+                    0.15,
+                    2.0
+                ],
+                [
+                    0.2625,
+                    0.15,
+                    2.0
+                ],
+                [
+                    0.28125,
+                    0.15,
+                    2.0
+                ],
+                [
+                    0.3,
+                    0.15,
+                    2.0
+                ],
+                [
+                    0.315,
+                    0.15,
+                    2.0
+                ],
+                [
+                    0.33,
+                    0.15,
+                    2.0
+                ],
+                [
+                    0.345,
+                    0.15,
+                    2.0
+                ],
+                [
+                    0.36,
+                    0.15,
+                    2.0
+                ],
+                [
+                    0.375,
+                    0.15,
+                    2.0
+                ]
+            ],
+            "BP": -1,
+            "SPAdd": 0,
+            "AttackType": "BPSkill",
+            "Stance": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_1315_BP"
+        },
+        "v5": {
             "Name": "Sizzlin' Tango",
             "MaxLevel": 15,
             "Type": "Skill",
@@ -1101,6 +1284,100 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1315_Ultra"
         },
         "v4": {
+            "Name": "Dust Devil's Sunset Rodeo",
+            "MaxLevel": 15,
+            "Type": "Ultimate",
+            "Tag": "Single Target",
+            "Desc": "Apply Physical Weakness to a target enemy, lasting for <b>#3[f]</b> turn(s).<br>Deals Physical DMG equal to @<b>#1[p]</b># of Boothill's ATK to the target and <u>delays their action</u> by @<b>#2[p]</b>#.<br><br>@<b>Action delayed</b>#<br>Increases the target's waiting interval before the next action.",
+            "Params": [
+                [
+                    2.4,
+                    0.3,
+                    2.0
+                ],
+                [
+                    2.56,
+                    0.31,
+                    2.0
+                ],
+                [
+                    2.72,
+                    0.32,
+                    2.0
+                ],
+                [
+                    2.88,
+                    0.33,
+                    2.0
+                ],
+                [
+                    3.04,
+                    0.34,
+                    2.0
+                ],
+                [
+                    3.2,
+                    0.35,
+                    2.0
+                ],
+                [
+                    3.4,
+                    0.3625,
+                    2.0
+                ],
+                [
+                    3.6,
+                    0.375,
+                    2.0
+                ],
+                [
+                    3.8,
+                    0.3875,
+                    2.0
+                ],
+                [
+                    4.0,
+                    0.4,
+                    2.0
+                ],
+                [
+                    4.16,
+                    0.41,
+                    2.0
+                ],
+                [
+                    4.32,
+                    0.42,
+                    2.0
+                ],
+                [
+                    4.48,
+                    0.43,
+                    2.0
+                ],
+                [
+                    4.64,
+                    0.44,
+                    2.0
+                ],
+                [
+                    4.8,
+                    0.45,
+                    2.0
+                ]
+            ],
+            "BP": 0,
+            "SPAdd": 5.0,
+            "SPNeed": 115.0,
+            "AttackType": "Ultra",
+            "Stance": [
+                3.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_1315_Ultra"
+        },
+        "v5": {
             "Name": "Dust Devil's Sunset Rodeo",
             "MaxLevel": 15,
             "Type": "Ultimate",
@@ -1653,6 +1930,143 @@ var _avatarskill_ = {
                 0.0
             ],
             "Icon": "SkillIcon_1315_Passive"
+        },
+        "v5": {
+            "Name": "Five Peas in a Pod",
+            "MaxLevel": 15,
+            "Type": "Talent",
+            "Tag": "Enhance",
+            "Desc": "Every stack of Pocket Trickshot increases the Enhanced Basic Attack's Toughness-Reducing DMG by <b>#4[p]</b>, stacking up to <b>#5[f]</b> stacks.<br>If the target is <u>Weakness Broken</u> when the Enhanced Basic Attack is used, for every stack of Pocket Trickshot, deals <u>Break DMG</u> to this target equal to @<b>#1[p]</b>#/@<b>#2[p]</b>#/@<b>#3[p]</b># of Boothill's Physical Break DMG. The max Toughness taken into account by this attack cannot exceed ×<b>#6[f]</b> times of the base Toughness-Reducing DMG dealt by the Basic Attack \"Skullcrush Spurs.\"<br>After winning the battle, Boothill can retain Pocket Trickshot for the next battle.<br><br>@<b>Weakness Break State</b>#<br>When enemy targets' Toughness is reduced to 0, they will enter the Weakness Break State, which delays their actions.<br><br>@<b>Break DMG</b>#<br>Break DMG increases with higher Break Effect, higher target max Toughness, and higher character levels.<br>Break DMG cannot CRIT Hit and is not affected by DMG Boost effects.",
+            "Params": [
+                [
+                    0.35,
+                    0.6,
+                    0.85,
+                    0.5,
+                    3.0,
+                    16.0
+                ],
+                [
+                    0.385,
+                    0.66,
+                    0.935,
+                    0.5,
+                    3.0,
+                    16.0
+                ],
+                [
+                    0.42,
+                    0.72,
+                    1.02,
+                    0.5,
+                    3.0,
+                    16.0
+                ],
+                [
+                    0.455,
+                    0.78,
+                    1.105,
+                    0.5,
+                    3.0,
+                    16.0
+                ],
+                [
+                    0.49,
+                    0.84,
+                    1.19,
+                    0.5,
+                    3.0,
+                    16.0
+                ],
+                [
+                    0.525,
+                    0.9,
+                    1.275,
+                    0.5,
+                    3.0,
+                    16.0
+                ],
+                [
+                    0.56875,
+                    0.975,
+                    1.38125,
+                    0.5,
+                    3.0,
+                    16.0
+                ],
+                [
+                    0.6125,
+                    1.05,
+                    1.4875,
+                    0.5,
+                    3.0,
+                    16.0
+                ],
+                [
+                    0.65625,
+                    1.125,
+                    1.59375,
+                    0.5,
+                    3.0,
+                    16.0
+                ],
+                [
+                    0.7,
+                    1.2,
+                    1.7,
+                    0.5,
+                    3.0,
+                    16.0
+                ],
+                [
+                    0.735,
+                    1.26,
+                    1.785,
+                    0.5,
+                    3.0,
+                    16.0
+                ],
+                [
+                    0.77,
+                    1.32,
+                    1.87,
+                    0.5,
+                    3.0,
+                    16.0
+                ],
+                [
+                    0.805,
+                    1.38,
+                    1.955,
+                    0.5,
+                    3.0,
+                    16.0
+                ],
+                [
+                    0.84,
+                    1.44,
+                    2.04,
+                    0.5,
+                    3.0,
+                    16.0
+                ],
+                [
+                    0.875,
+                    1.5,
+                    2.125,
+                    0.5,
+                    3.0,
+                    16.0
+                ]
+            ],
+            "BP": 0,
+            "SPAdd": 0,
+            "Stance": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_1315_Passive"
         }
     },
     "131506": {
@@ -1714,6 +2128,25 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1315_Normal"
         },
         "v4": {
+            "Name": "Attack",
+            "MaxLevel": 1,
+            "Type": "",
+            "Tag": "",
+            "Desc": "Attack an enemy, and when the battle starts, reduce their Toughness of the corresponding Type.",
+            "Params": [
+                []
+            ],
+            "BP": 0,
+            "SPAdd": 0,
+            "AttackType": "MazeNormal",
+            "Stance": [
+                1.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_1315_Normal"
+        },
+        "v5": {
             "Name": "Attack",
             "MaxLevel": 1,
             "Type": "",
@@ -1800,6 +2233,27 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1315_Maze"
         },
         "v4": {
+            "Name": "3-9× Smile",
+            "MaxLevel": 1,
+            "Type": "Technique",
+            "Tag": "Enhance",
+            "Desc": "After the Technique is used, when using the Skill for the first time in the next battle, add Physical Weakness equal to that applied by the Ultimate to the target, lasting for <b>#1[f]</b> turn(s).",
+            "Params": [
+                [
+                    2.0
+                ]
+            ],
+            "BP": 0,
+            "SPAdd": 0,
+            "AttackType": "Maze",
+            "Stance": [
+                2.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_1315_Maze"
+        },
+        "v5": {
             "Name": "3-9× Smile",
             "MaxLevel": 1,
             "Type": "Technique",
@@ -1912,6 +2366,28 @@ var _avatarskilltree_ = {
                 "Desc": "<b><color style='color:#f29e38'>Translated by HomDGCat</color></b><br>When Pocket Trickshot is obtained via the Talent during Standoff, regenerates <b><color style='color:#f29e38'>10.0</color></b> Energy. This effect will also be triggered when obtaining Pocket Trickshot stacks that exceed the max.",
                 "Icon": "SkillIcon_1315_SkillTree3"
             }
+        },
+        "v5": {
+            "Add": {
+                "BreakDamageAddedRatioBase": 0.373,
+                "AttackAddedRatio": 0.18,
+                "HPAddedRatio": 0.1
+            },
+            "Tree1": {
+                "Name": "Ghost Load",
+                "Desc": "Increase this character's CRIT Rate / CRIT DMG. The amount increased is equal to <b><color style='color:#f29e38'>10.0%</color></b> / <b><color style='color:#f29e38'>50.0%</color></b> of Break Effect. CRIT Rate / CRIT DMG can be increased by a max of <b><color style='color:#f29e38'>30.0%</color></b> / <b><color style='color:#f29e38'>150.0%</color></b>.",
+                "Icon": "SkillIcon_1315_SkillTree1"
+            },
+            "Tree2": {
+                "Name": "Above Snakes",
+                "Desc": "Decreases the DMG this character receives from targets not in Standoff by <b><color style='color:#f29e38'>30.0%</color></b>.",
+                "Icon": "SkillIcon_1315_SkillTree2"
+            },
+            "Tree3": {
+                "Name": "Point Blank",
+                "Desc": "When obtaining Pocket Trickshot in Standoff, regenerates <b><color style='color:#f29e38'>10.0</color></b> Energy. This effect will also be triggered when obtaining Pocket Trickshot stacks that exceed the max.",
+                "Icon": "SkillIcon_1315_SkillTree3"
+            }
         }
     }
 }
@@ -1937,6 +2413,12 @@ var _avatarrank_ = {
             "Icon": "SkillIcon_1315_Rank1"
         },
         "v4": {
+            "Rank": 1,
+            "Name": "Dusty Trail's Lone Star",
+            "Desc": "At the start of battle, obtain 1 stack of Pocket Trickshot, allowing Boothill to deal DMG that ignores <b><color style='color:#f29e38'>16.0%</color></b> of enemy target's DEF.",
+            "Icon": "SkillIcon_1315_Rank1"
+        },
+        "v5": {
             "Rank": 1,
             "Name": "Dusty Trail's Lone Star",
             "Desc": "At the start of battle, obtain 1 stack of Pocket Trickshot, allowing Boothill to deal DMG that ignores <b><color style='color:#f29e38'>16.0%</color></b> of enemy target's DEF.",
@@ -1967,6 +2449,12 @@ var _avatarrank_ = {
             "Name": "Milestonemonger",
             "Desc": "<b><color style='color:#f29e38'>Translated by HomDGCat</color></b><br>When Pocket Trickshot is obtained via the Talent during Standoff, regenerates <b><color style='color:#f29e38'>1.0</color></b> Skill Point(s) and increases Break Effect by <b><color style='color:#f29e38'>30.0%</color></b>, lasting for <b><color style='color:#f29e38'>2.0</color></b> turn(s). This effect will be triggered up to <b><color style='color:#f29e38'>1.0</color></b> time(s), and will also be triggered when obtaining Pocket Trickshot stacks that exceed the max.",
             "Icon": "SkillIcon_1315_Rank2"
+        },
+        "v5": {
+            "Rank": 2,
+            "Name": "Milestonemonger",
+            "Desc": "When obtaining Pocket Trickshot in Standoff, recovers <b><color style='color:#f29e38'>1.0</color></b> Skill Point(s) and increases Break Effect by <b><color style='color:#f29e38'>30.0%</color></b>, lasting for <b><color style='color:#f29e38'>2.0</color></b> turn(s). This effect cannot be triggered repeatedly in one turn, and will also be triggered when obtaining Pocket Trickshot stacks that exceed the max.",
+            "Icon": "SkillIcon_1315_Rank2"
         }
     },
     "131503": {
@@ -1989,6 +2477,12 @@ var _avatarrank_ = {
             "Icon": "SkillIcon_1315_Ultra"
         },
         "v4": {
+            "Rank": 3,
+            "Name": "Marble Orchard's Guard",
+            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>. Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Icon": "SkillIcon_1315_Ultra"
+        },
+        "v5": {
             "Rank": 3,
             "Name": "Marble Orchard's Guard",
             "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>. Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
@@ -2019,6 +2513,12 @@ var _avatarrank_ = {
             "Name": "Cold Cuts Chef",
             "Desc": "When the enemy target in Standoff is attacked by Boothill, the DMG they receive increases by <b><color style='color:#f29e38'>12.0%</color></b>. When Boothill is attacked by the enemy target in Standoff, the effect of receiving more DMG is reduced by <b><color style='color:#f29e38'>12.0%</color></b> on him.",
             "Icon": "SkillIcon_1315_Rank4"
+        },
+        "v5": {
+            "Rank": 4,
+            "Name": "Cold Cuts Chef",
+            "Desc": "When the enemy target in Standoff is attacked by Boothill, the DMG they receive increases by <b><color style='color:#f29e38'>12.0%</color></b>. When Boothill is attacked by the enemy target in Standoff, the effect of receiving more DMG is reduced by <b><color style='color:#f29e38'>12.0%</color></b> on him.",
+            "Icon": "SkillIcon_1315_Rank4"
         }
     },
     "131505": {
@@ -2045,6 +2545,12 @@ var _avatarrank_ = {
             "Name": "Stump Speech",
             "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>. Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
             "Icon": "SkillIcon_1315_BP"
+        },
+        "v5": {
+            "Rank": 5,
+            "Name": "Stump Speech",
+            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>. Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Icon": "SkillIcon_1315_BP"
         }
     },
     "131506": {
@@ -2067,6 +2573,12 @@ var _avatarrank_ = {
             "Icon": "SkillIcon_1315_Rank6"
         },
         "v4": {
+            "Rank": 6,
+            "Name": "Crowbar Hotel's Raccoon",
+            "Desc": "When triggering the Talent's Break DMG, additionally deals Break DMG to the target equal to <b><color style='color:#f29e38'>40.0%</color></b> of the original DMG multiplier and deals Break DMG to adjacent targets equal to <b><color style='color:#f29e38'>70.0%</color></b> of the original DMG multiplier.",
+            "Icon": "SkillIcon_1315_Rank6"
+        },
+        "v5": {
             "Rank": 6,
             "Name": "Crowbar Hotel's Raccoon",
             "Desc": "When triggering the Talent's Break DMG, additionally deals Break DMG to the target equal to <b><color style='color:#f29e38'>40.0%</color></b> of the original DMG multiplier and deals Break DMG to adjacent targets equal to <b><color style='color:#f29e38'>70.0%</color></b> of the original DMG multiplier.",

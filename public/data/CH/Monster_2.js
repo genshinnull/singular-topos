@@ -5205,6 +5205,53 @@ var _monster_2 = {
         ],
         "Csxylic": "SCJarilo-VI/1004020"
     },
+    "100402010": {
+        "_id": 100402010,
+        "Key": "Monster_W1_Gepard_00_Config",
+        "Name": "杰帕德",
+        "Desc": "银鬃铁卫的戍卫长。<br>杰帕德会指挥麾下士兵集中攻击，并且能为士兵提供免疫一次攻击的屏障。",
+        "Stats": {
+            "HP": 24.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 120.0,
+            "Stance": 10.0
+        },
+        "StatsExtra": {
+            "Stance": 2.0
+        },
+        "Weak": [
+            "Phys",
+            "Elec",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Fire": 0.2,
+            "Ice": 0.4,
+            "Wind": 0.2,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "DebuffRES": {
+            "CTRL": 0.5
+        },
+        "Skills": [
+            100402001,
+            100402002,
+            100402003,
+            100402004,
+            100402005
+        ],
+        "Rank": "LittleBoss",
+        "Camp": 1,
+        "Icon": "mostericon/Monster_1003020.png",
+        "Figure": "monsterfigure/Monster_1004020.png",
+        "Status": [
+            210030201,
+            210030204
+        ],
+        "Csxylic": "SCJarilo-VI/1004020"
+    },
     "100402201": {
         "_id": 100402201,
         "Key": "Monster_W1_Gepard_00_Config_RL",
@@ -5613,7 +5660,7 @@ var _monster_2 = {
         "Name": "布洛妮娅（完整）",
         "Desc": "代码受到影响后的完整投影。参照本体为贝洛伯格守护者的继任者，银鬃铁卫的统帅。<br>布洛妮娅（完整）会使用多种战术攻击敌人，并大幅提升友军的作战能力。",
         "Stats": {
-            "HP": 12.0,
+            "HP": 50.0,
             "ATK": 12.00006,
             "DEF": 1.0,
             "SPD": 143.0,
@@ -10013,6 +10060,48 @@ var _monster_2 = {
         ],
         "Csxylic": "SCJarilo-VI/1014010"
     },
+    "101401012": {
+        "_id": 101401012,
+        "Key": "Monster_W1_Svarog_00_Config",
+        "Name": "史瓦罗",
+        "Desc": "旧世界的古老遗物，地髓开拓团的时代遗留下的自动控制单元。与大部分无智、只接受指令的机器不同，史瓦罗具有复杂的思考能力。<br>在战斗中，史瓦罗会召来机械臂抓取和控制敌人，对目标进行沉重的打击。",
+        "Stats": {
+            "HP": 26.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 120.0,
+            "Stance": 12.0
+        },
+        "Weak": [
+            "Fire",
+            "Elec",
+            "Wind"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.3,
+        "DebuffRES": {
+            "CTRL": 0.5
+        },
+        "Skills": [
+            101401001,
+            101401002,
+            101401004,
+            101401007
+        ],
+        "Rank": "LittleBoss",
+        "Camp": 1,
+        "Icon": "mostericon/Monster_1004020.png",
+        "Figure": "monsterfigure/Monster_1014010.png",
+        "Status": [
+            30010006
+        ],
+        "Csxylic": "SCJarilo-VI/1014010"
+    },
     "101401201": {
         "_id": 101401201,
         "Key": "Monster_W1_Svarog_00_Config_RL",
@@ -13862,6 +13951,51 @@ var _monster_2 = {
         ],
         "Csxylic": "SCStellaronHunters/2004010"
     },
+    "200401007": {
+        "_id": 200401007,
+        "Key": "Monster_W2_Kafka_00_Config",
+        "Name": "「星核猎手」卡芙卡",
+        "Desc": "「星核猎手」的一员，面带莫测笑容的杀手丽人，善用种类纷繁的武器和心控之术。正是她将星穹列车引至此处，以实现某个计划……",
+        "Stats": {
+            "HP": 28.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 119.0,
+            "Stance": 15.0
+        },
+        "Weak": [
+            "Phys",
+            "Wind",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Fire": 0.2,
+            "Ice": 0.2,
+            "Elec": 0.4,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "DebuffRES": {
+            "Frozen": 0.5
+        },
+        "Skills": [
+            200401001,
+            200401002,
+            200401003,
+            200401004,
+            200401005,
+            200401006
+        ],
+        "Rank": "LittleBoss",
+        "Camp": 5,
+        "Icon": "mostericon/Monster_2004010.png",
+        "Figure": "monsterfigure/Monster_2004010.png",
+        "Status": [
+            30020004,
+            30020028
+        ],
+        "Csxylic": "SCStellaronHunters/2004010"
+    },
     "200402001": {
         "_id": 200402001,
         "Key": "Monster_W2_Yanqing_00_Config",
@@ -16872,6 +17006,39 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_2022060.png",
         "Csxylic": "SCTheXianzhouLuofu/2022060"
     },
+    "202206009": {
+        "_id": 202206009,
+        "Key": "Monster_W2_Abomi03_00_Config",
+        "Name": "「药王秘传」器元士",
+        "Desc": "潜伏于罗浮仙舟中的秘密传承「药王秘传」的成员。<br>借器修道，与之连同一体。他们渴求复兴古老的丰饶之秘，令仙舟人跨入下一阶段的进化。",
+        "Stats": {
+            "HP": 1.0,
+            "ATK": 12.00006,
+            "DEF": 1.0,
+            "SPD": 83.0,
+            "Stance": 3.0
+        },
+        "Weak": [
+            "Phys",
+            "Ice",
+            "Wind"
+        ],
+        "RESBase": {
+            "Fire": 0.2,
+            "Elec": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.1,
+        "Skills": [
+            202206001
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 2,
+        "Icon": "mostericon/Monster_2022060.png",
+        "Figure": "monsterfigure/Monster_2022060.png",
+        "Csxylic": "SCTheXianzhouLuofu/2022060"
+    },
     "202207001": {
         "_id": 202207001,
         "Key": "Monster_W2_Xuanlu_01_Config",
@@ -18701,7 +18868,7 @@ var _monster_2 = {
         "Name": "丰饶玄鹿",
         "Desc": "由「建木」化生，拱卫其根系的灵瑞之兽，履迹所之，和泽滋生，枝杪郁敷。<br>自毁于太古时代的战争后，「建木」终于在星核的修补下再度生长。彼时仙人们所造的珍禽奇兽纷至沓来，宛如旧梦重临。",
         "Stats": {
-            "HP": 90.0,
+            "HP": 75.0,
             "ATK": 18.0,
             "DEF": 1.0,
             "SPD": 115.0,
@@ -21609,7 +21776,7 @@ var _monster_2 = {
         "Name": "「星核猎手」萨姆",
         "Desc": "「星核猎手」的一员，身着沉重装甲的神秘战士。他的铁甲能够释放炽焰，点燃战场，发动烈火般的攻势。",
         "Stats": {
-            "HP": 25.0,
+            "HP": 44.0,
             "ATK": 18.0,
             "DEF": 1.0,
             "SPD": 120.0,
@@ -26572,6 +26739,76 @@ var _monster_2 = {
             "Phys": 0.2,
             "Fire": 0.2,
             "Ice": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.0,
+        "Skills": [
+            800205001,
+            800205002,
+            800205003
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 4,
+        "Icon": "mostericon/Monster_8002050.png",
+        "Figure": "monsterfigure/Monster_8002050.png",
+        "Csxylic": "SCCosmos/8002050"
+    },
+    "800205064": {
+        "_id": 800205064,
+        "Key": "Monster_XP_Minion04_01_Config",
+        "Name": "序列扑满",
+        "Desc": "迷失在群星中的跨维度生物，性温，味甘，不可食用。一生中大部分时间花在进食和逃跑上。偶遇它的旅行者视之为吉兆。",
+        "Stats": {
+            "HP": 4.8,
+            "ATK": 18.0,
+            "DEF": 1.5,
+            "SPD": 83.0,
+            "Stance": 3.0
+        },
+        "Weak": [
+            "Phys",
+            "Elec"
+        ],
+        "RESBase": {
+            "Fire": 0.2,
+            "Ice": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.0,
+        "Skills": [
+            800205001,
+            800205002,
+            800205003
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 4,
+        "Icon": "mostericon/Monster_8002050.png",
+        "Figure": "monsterfigure/Monster_8002050.png",
+        "Csxylic": "SCCosmos/8002050"
+    },
+    "800205065": {
+        "_id": 800205065,
+        "Key": "Monster_XP_Minion04_01_Config",
+        "Name": "序列扑满",
+        "Desc": "迷失在群星中的跨维度生物，性温，味甘，不可食用。一生中大部分时间花在进食和逃跑上。偶遇它的旅行者视之为吉兆。",
+        "Stats": {
+            "HP": 4.8,
+            "ATK": 18.0,
+            "DEF": 1.5,
+            "SPD": 83.0,
+            "Stance": 3.0
+        },
+        "Weak": [
+            "Fire",
+            "Wind"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Elec": 0.2,
             "Quantum": 0.2,
             "Imaginary": 0.2
         },

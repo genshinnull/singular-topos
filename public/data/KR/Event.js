@@ -178,7 +178,7 @@ var _event = [
         "Icon": "SpriteOutput/UI/Quest/ExpeditionAboutBoothill/ImgExpeditionAboutBoothillBanner.png",
         "Name": "부트힐에 관한 모든 것…",
         "Desc": "관리과 연구원 지드가 우주정거장을 돌아다니며 당신을 찾고 있다. 그녀는 기밀 사항을 알려주며 이 모든 이야기는 어느 소란스러운 「우주 카우보이」부터 시작된다고 하는데……",
-        "Story": "◆ 소개 ◆<br>● 우주정거장 연구원이 컴퍼니로부터 몇 가지 의뢰를 받아 당신에게 맡겼습니다. 이 의뢰들은 모두 어느 시끄러운 「우주 카우보이」와 관련이 있는 것 같은데…….<br><br>◆ 이벤트 규칙 ◆<br>● 이벤트 오픈 시 24개의 의뢰가 게시됩니다. 의뢰는 동시에 최대 4개까지 받을 수 있습니다.<br>● 매번 최소 2명의 캐릭터를 파견해 임무를 완료해야 합니다. 파견 시 S, A, B 세 등급으로 파견 평가를 받게 됩니다. 추천 운명의 길이나 레벨이 높은 캐릭터를 사용하면 파견 평가를 높여 추가 보상을 받을 수 있습니다.<br>● 이벤트 의뢰는 일반 의뢰와 수량 제한 및 의뢰 캐릭터를 공유하지 않습니다. 모든 이벤트 의뢰는 친구의 지원 캐릭터 1명을 파견할 수 있습니다.<br><br>◆ 이벤트 보상 ◆<br>● 이벤트 기간 동안 캐릭터를 파견해 이벤트 의뢰를 완료하면 보상을 획득할 수 있습니다.",
+        "Story": "◆ 소개 ◆<br>● 우주정거장 연구원이 컴퍼니로부터 몇 가지 의뢰를 받아 당신에게 맡겼다. 이 의뢰들은 모두 어느 시끄러운 「우주 카우보이」와 관련이 있는 것 같은데……<br><br>◆ 이벤트 규칙 ◆<br>● 이벤트 오픈 시 24개의 의뢰가 게시됩니다. 의뢰는 동시에 최대 4개까지 받을 수 있습니다.<br>● 매번 최소 2명의 캐릭터를 파견해 임무를 완료해야 합니다. 파견 시 S, A, B 세 등급으로 파견 평가를 받게 됩니다. 추천 운명의 길이나 레벨이 높은 캐릭터를 사용하면 파견 평가를 높여 추가 보상을 받을 수 있습니다.<br>● 이벤트 의뢰는 일반 의뢰와 수량 제한 및 의뢰 캐릭터를 공유하지 않습니다. 모든 이벤트 의뢰는 친구의 지원 캐릭터 1명을 파견할 수 있습니다.<br><br>◆ 이벤트 보상 ◆<br>● 이벤트 기간 동안 캐릭터를 파견해 이벤트 의뢰를 완료하면 보상을 획득할 수 있습니다.",
         "Reward": [
             1,
             213,
@@ -198,7 +198,7 @@ var _event = [
         "Icon": "BtnClockPark.png",
         "Name": "≪시계 소년: 좋은꿈의 과거≫",
         "Desc": "≪시계 소년≫ 애니메이션을 제작한 클락 스튜디오가 위기에 빠졌다. 한편 영화감독은 자취를 감췄는데……",
-        "Story": "◆ 소개 ◆<br>「시계공」의 실종으로 클락 스튜디오는 운영 중단의 위기에 빠졌습니다. 어서 그들을 도와 시계 소년 영화 ≪좋은꿈의 과거≫의 편집 작업을 마치세요!<br><br>◆ 이벤트 규칙 ◆<br>● 모험 임무 「회전을 멈춘 시계」를 완료하면 ≪좋은꿈의 과거≫를 편집할 수 있습니다.<br>● 스튜디오 테마파크는 ≪좋은꿈의 과거≫의 편집 진도에 따라 자원을 지원받을 수 있으며, 100%에 도달하면 스튜디오 테마파크를 부흥시킬 개봉 이벤트를 개최할 수 있습니다. 시사회 완료 후 획득하는 자금 지원은 스튜디오 테마파크의 파괴된 스크린을 수리하는 데 사용됩니다.<br>● 편집 진도에 따라, 제작팀은 「광고 영상」을 촬영할 기회를 얻게 됩니다. 광고 영상 임무를 완료하면 보상을 획득할 수 있습니다.<br>● ≪좋은꿈의 과거≫의 편집 진도에 따라 더 많은 「광고 영상」이 개방됩니다.<br><br>◆ 영화 편집 ◆<br>● 영화 편집의 핵심은 시간 주사위를 적절히 사용하는 것입니다. 시간 주사위를 여러 플롯 장치에 분배하면, 해당하는 플롯 장치의 샷 수량이 증가합니다. 동시에 여러 관객의 피드백을 받게 되며, 영화의 스릴, 즐거움, 감동 감정에 변화가 생깁니다. 이 세 가지 관객 감정은 영화 흥패의 관건입니다.<br>● 영화가 완성되기 전, 먼저 내부 시사회가 진행됩니다. 영화마다 각기 다른 시사 기준이 있으며, 특정 조건을 달성해야만 내부 시사회를 통과할 수 있습니다.<br>● 시사회 단계를 통과하지 못한 영화는 편집 실패로 간주합니다. 또한, 영화의 세 가지 관객 감정 중 0이 된 감정이 있으면 내용에 문제가 있다는 뜻이며, 편집 실패로 판정됩니다.<br><br>◆ 외전 스토리 ◆<br>● 영화 편집 과정 중, 영화 편집을 성공적으로 마치면 조연들의 외전 필름을 얻을 수 있으며. 외전 예고편이 포함된 장면을 성공적으로 촬영하면 해당하는 외전 영화를 개방할 수 있습니다. 테마파크 스튜디오 곳곳에 있는 애니메이터들을 도와 조연들의 스토리를 완료하세요!<br><br>◆ 상시 보상 ◆<br>● 편집 과정 중, 다른 플롯을 고르면 기존과 완전히 다른 엔딩에 다다를 수 있습니다. 편집을 통해 각각의 엔딩을 달성할 때마다 시계 영화 보수에서 상응하는 보상을 획득할 수 있습니다.",
+        "Story": "◆ 소개 ◆<br>「시계공」의 실종으로 클락 스튜디오는 운영 중단의 위기에 빠졌습니다. 어서 그들을 도와 시계 소년 영화 ≪좋은꿈의 과거≫의 편집 작업을 마치세요!<br><br>◆ 이벤트 규칙 ◆<br>● 모험 임무 「회전을 멈춘 시계」를 완료하면 ≪좋은꿈의 과거≫를 편집할 수 있습니다.<br>● 스튜디오 테마파크는 ≪좋은꿈의 과거≫의 편집 진도에 따라 자원을 지원받을 수 있으며, 100%에 도달하면 스튜디오 테마파크를 부흥시킬 개봉 이벤트를 개최할 수 있습니다. 시사회 완료 후 획득하는 자금 지원은 스튜디오 테마파크의 파괴된 스크린을 수리하는 데 사용됩니다.<br>● 편집 진도에 따라, 제작팀은 「광고 영상」을 촬영할 기회를 얻게 됩니다. 광고 영상 임무를 완료하면 보상을 획득할 수 있습니다.<br>● ≪좋은꿈의 과거≫의 편집 진도에 따라 더 많은 「광고 영상」이 개방됩니다.<br><br>◆ 영화 편집 ◆<br>● 영화 편집의 핵심은 시간 주사위를 적절히 사용하는 것입니다. 시간 주사위를 여러 플롯 장치에 분배하면, 해당하는 플롯 장치의 샷 수량이 증가합니다. 동시에 여러 관객의 피드백을 받게 되며, 영화의 스릴, 즐거움, 감동 감정에 변화가 생깁니다. 이 세 가지 관객 감정은 영화 흥패의 관건입니다.<br>● 영화가 완성되기 전, 먼저 내부 시사회가 진행됩니다. 영화마다 각기 다른 시사 기준이 있으며, 특정 조건을 달성해야만 내부 시사회를 통과할 수 있습니다.<br>● 시사회 단계를 통과하지 못한 영화는 편집 실패로 간주합니다. 또한, 영화의 세 가지 관객 감정 중 0이 된 감정이 있으면 내용에 문제가 있다는 뜻이며, 편집 실패로 판정됩니다.<br><br>◆ 외전 스토리 ◆<br>● 영화 편집 과정 중, 영화 편집을 성공적으로 마치면 조연들의 외전 필름을 얻을 수 있으며, 외전 예고편이 포함된 장면을 성공적으로 촬영하면 해당하는 외전 영화를 개방할 수 있습니다. 테마파크 스튜디오 곳곳에 있는 애니메이터들을 도와 조연들의 스토리를 완료하세요!<br><br>◆ 상시 보상 ◆<br>● 편집 과정 중, 다른 플롯을 고르면 기존과 완전히 다른 엔딩에 다다를 수 있습니다. 편집을 통해 각각의 엔딩을 달성할 때마다 시계 영화 보수에서 상응하는 보상을 획득할 수 있습니다.",
         "Reward": [
             236,
             241,
@@ -231,7 +231,7 @@ var _event = [
         "Icon": "BtnEvolveBuild.png",
         "Name": "은하 방망이 협객 전설",
         "Desc": "지오반니가 당신을 모델로 한 게임을 테스트 해달라고 당신을 초대했다. 우주 곳곳의 적을 쓰러트리고 최강의 무기를 합성해 「은하 방망이 협객」의 정상에 오르자!",
-        "Story": "◆ Introduction ◆<br>Giovanni has invited you to test a game based on you. Defeat enemies from across the universe, synthesize the most powerful weapons in the cosmos, and ascend to the pinnacle of being the \"Galactic Baseballer\"!<br><br>◆ Event Rules ◆<br>● This event is made up of six stages in total with three difficulties. Each stage is made up of three combat phases.<br>● Trailblazers need to defeat a specified number of enemies during the three combat phases within a limited number of cycles to complete the challenge.<br>● Once the event starts, a specific score must be achieved in the prerequisite stage to unlock subsequent stages.<br>● When Trailblazers increase their Equilibrium Level, the enemies will increase in power accordingly.<br>● Trailblazers can select trial characters to participate in the challenge.<br>When defeating enemies in \"The Legend of Galactic Baseballer\", the amount of Energy characters regenerate is only 50% of what they normally would in regular battles.<br><br>◆ Gameplay Overview ◆<br>● Defeat enemies in the stage to gain experience and increase your Team Level.<br>● Each stage has a different Team Bonus effect. When the Team Level increases, allies will obtain level-based Stage Buff according to the current stage's Team Bonus effect.<br>● When your Team Level increases, you can choose a random \"Weapon\" or \"Accessory.\" When you get a Weapon or Accessory that you already possess, you can increase their level to obtain stronger effects.<br>● Weapons can autonomously take action or be triggered by allies to deal DMG to enemies. Meanwhile, Accessories can provide various buffs for Weapons and allies.<br>● Every Weapon has a specific resonant Accessory. When you have a max level Weapon and its resonant Accessory, you can upgrade them to a powerful Legendary Weapon in subsequent leveling.<br>● Enemies in the stages will grow stronger with each cycle and phase. Trailblazers can defeat these increasingly powerful enemies by strategically combining Weapons and Accessories and increasing weapon levels to obtain Legendary weapons.<br><br>◆ Stage Gameplay ◆<br>● In each stage, there are several waves of enemies spanning three phases. Each phase concludes with either an elite or boss enemy challenge.<br>● Each wave features a specific number of enemies, which will continuously respawn until all enemies in that wave are defeated.<br>● In each wave of battle, there is a countdown of finite cycles. When the countdown reaches zero, any remaining enemies will disappear, and you won't be able to earn points or experience from them anymore.<br>● In the elite wave of each phase, there are specific clearance objectives that require defeating a designated number of elite enemies before you can progress to the next phase of combat.<br>● Defeat more enemies and deal higher damage to the final boss to earn a higher score. If there are any cycles remaining when you clear the stage, you can earn extra points.<br>● After the completion of each phase of battle, your current Team Level, acquired Weapons, Accessories, and other data will be automatically saved. You can use the saved data to resume your challenge at the current stage after exiting for a break.<br><br>◆ Cosmic Voyage ◆<br>● From the first stage (Volcanic Planet) to the fifth stage (Blissdream Planet), each has a designated starting weapon. In the final stage (Eternal Black Hole), you can choose your own starting weapon.<br>● Starting from the fourth stage (Miniature Planet), Trailblazers can choose different Adventure Strategies at the beginning of each phase within the stage, bringing you more Stage Buffs.<br>● In the final stage (Eternal Black Hole), after the completion of three regular phases, there is an additional challenge phase where Trailblazers can challenge a formidable foe to earn higher points.<br><br>◆ Raccoon Tokens ◆<br>● Defeat enemies within stages to earn Raccoon Tokens.<br>● Cosmic Treasures will be dropped by the stages' elite waves and provide random amounts of Weapons/Accessories and Raccoon Tokens.<br>● After completing each level's challenges, you can spend Raccoon Tokens at the Cosmic Store to enhance your stats, strengthen your weapons, and purchase various gameplay features.<br><br>◆ Event Rewards ◆<br>● During the event, you can receive designated points within the stages and redeem stage rewards in the Progress Rewards section.<br>● Complete stage challenges to earn Cosmic Reputation, which increases your Reputation Rank and allows you to claim corresponding rewards.",
+        "Story": "◆ 소개 ◆<br>지오반니가 당신을 모델로 한 게임을 테스트 해달라고 당신을 초대했습니다. 우주 곳곳의 적을 쓰러트리고 최강의 무기를 합성해 「은하 방망이 협객」의 정상에 오르세요!<br><br>◆ 이벤트 규칙 ◆<br>● 이번 이벤트는 총 3가지 난이도가 있는 6개의 전투 스테이지로 구성되어 있으며, 각 스테이지마다 3개의 전투 단계로 나뉩니다.<br>● 제한된 라운드 내에서 세 전투 단계의 적을 일정 수량 처치하여 스테이지 도전을 완료하세요.<br>● 이벤트 오픈 후 선행 스테이지에서 지정된 점수를 달성해야 다음 스테이지를 개방할 수 있습니다.<br>● 「균형 레벨」을 올리면 적의 강도도 함께 증가합니다.<br>● 체험 캐릭터를 선택해 도전에 참여할 수 있습니다.<br>● 「은하 방망이 협객 전설」에서 아군 캐릭터가 적 처치 시 회복하는 에너지는 일반 전투의 50%입니다.<br><br>◆ 콘텐츠 개요 ◆<br>● 스테이지에서 적을 처치하면 경험치를 획득해 「파티 레벨」을 올릴 수 있습니다.<br>● 스테이지마다 「파티 보너스」 효과가 다릅니다. 「파티 레벨」이 오르면, 아군 캐릭터는 현재 스테이지의 「파티 보너스」 효과에 따라 상응하는 레벨 배율의 스테이지 버프를 획득합니다.<br>● 「파티 레벨」이 오르면 랜덤으로 「무기」 또는 「액세서리」를 1개 선택할 수 있습니다. 이미 보유 중인 「무기」 또는 「액세서리」를 중복으로 획득할 시, 해당 「무기」 또는 「액세서리」의 레벨이 증가해 더욱 강력한 효과를 얻게 됩니다.<br>● 「무기」는 자율 행동하거나 아군 캐릭터에 의해 발동되어 적에게 피해를 가할 수 있습니다. 「액세서리」는 「무기」 및 아군 캐릭터에게 각종 버프 효과를 제공합니다.<br>● 「무기」마다 특정한 공명 「액세서리」가 있습니다. 최고 레벨의 「무기」와 상응하는 공명 「액세서리」를 획득하면, 이후 레벨업 시 강력한 「전설 무기」로 업그레이드할 수 있습니다.<br>● 스테이지 내의 적은 웨이브 갱신과 단계 진도에 따라 점차 강해집니다. 개척자는 「무기」와 「액세서리」를 적절히 조합해 무기 레벨을 올린 후 「전설 무기」를 획득하여 점차 강해지는 적을 상대할 수 있습니다.<br><br>◆ 스테이지 안내 ◆<br>● 스테이지마다 3단계의 여러 웨이브 적 도전이 존재하며, 모든 단계는 정예 도전 또는 보스 도전으로 끝납니다.<br>● 모든 웨이브의 전투에는 지정된 수량의 적이 존재하고, 해당 웨이브의 모든 적이 처치될 때까지 적이 계속해서 리스폰됩니다.<br>● 각 웨이브의 전투에는 제한된 라운드 카운트다운이 존재하고, 카운트다운이 끝나면 처치되지 않은 적은 사라지며 더 이상 점수와 경험치를 획득할 수 없습니다.<br>● 각 단계의 정예 웨이브 전투에는 클리어 목표가 존재하며, 지정된 수량의 정예 몬스터를 처치해야 다음 단계의 전투로 넘어갈 수 있습니다.<br>● 전투에서 더 많은 수량의 적을 처치하고 최종 보스에게 더 많은 피해를 가하면, 더 높은 점수를 획득할 수 있습니다. 클리어 시 남은 라운드가 있다면 추가 점수를 획득할 수 있습니다.<br>● 각 단계의 전투 종료 후 현재 파티 레벨, 획득한 무기 및 액세서리 등 데이터는 자동으로 저장되며, 도전을 나가면 저장 파일을 사용해 현재 스테이지에 계속 도전할 수 있습니다.<br><br>◆ 은하 탐사 ◆<br>● 첫 번째 스테이지 「화산 행성」부터 다섯 번째 스테이지 「달콤한 꿈 행성」까지의 모든 스테이지에는 각각 다른 스타팅 무기가 지정됩니다. 최종 스테이지 「영원 블랙홀」에선 스타팅 무기를 직접 선택할 수 있습니다.<br>● 네 번째 스테이지 「미니어처 행성」부터는 스테이지 내의 각 단계 시작 시, 모험 전략을 선택해 더 많은 스테이지 버프를 획득할 수 있습니다.<br>● 최종 스테이지 「영원 블랙홀」에서는 일반적인 세 단계를 클리어한 후 추가 도전 단계가 개방되며, 해당 단계에서 강력한 적 1기에게 도전해 더 높은 점수를 획득할 수 있습니다.<br><br>◆ 라쿤 코인 ◆<br>● 스테이지에서 적을 처치하면 「라쿤 코인」을 획득할 수 있습니다.<br>● 「은하 보물」은 스테이지에서 정예 웨이브를 클리어한 후 드랍되며, 랜덤 수량의 「무기」/「액세서리」 및 「라쿤 코인」을 제공합니다.<br>● 각 스테이지의 도전을 완료한 후 「은하 상점」에서 라쿤 코인을 소모해 속성 증가, 무기 강화 및 각종 콘텐츠 기능 구매가 가능합니다.<br><br>◆ 이벤트 보상 ◆<br>● 이벤트 기간 동안 스테이지에서 지정된 점수를 획득하면, 「여정 보상」에서 스테이지 보상을 수령할 수 있습니다.<br>● 스테이지에 도전해 「은하 평판」을 획득하면, 「평판 레벨」을 올리고 상응하는 보상을 수령할 수 있습니다.",
         "Reward": [
             236,
             241,
@@ -1565,7 +1565,7 @@ var _item = {
         "Icon": "221005.png",
         "Pic": "221005.png",
         "Src": [
-            "Obtainable from the \"Cosmodyssey\" event."
+            "Obtained from the Cosmodyssey Event"
         ]
     },
     "221001": {
@@ -1815,8 +1815,8 @@ var _item = {
         "_id": 110192,
         "Rarity": 3,
         "Name": "숙명적인 사인",
-        "Desc": "죽은 자의 미간에 박혀 물체의 틈새를 관통한다. 이 탄환은 언제나 총알구멍이 있어야 할 곳에 있다. <color=#f29e38ff>수렵</color> 캐릭터의 운명의 길 행적이 중폭 증가한다",
-        "Story": "수많은 군인 사이의 구불구불한 틈새를 지나, 견고한 헬멧의 가장 연약한 부분을 뚫어 기고만장한 폭군의 두개골 중심에 머물며 속삭이는 듯한 한숨을 내쉰다. 그곳에 나타나는 건 마치 치명적인 우연인 듯이, 그곳에 나타나는 건 마치 모두가 종점에 도달하는 듯이.<br><br><i>「때론 총알구멍의 존재가 탄도를 앞선다」</i>",
+        "Desc": "죽은 자의 미간에 박히고, 물체의 틈새를 관통한다. 이 탄환은 언제나 총알구멍이 있어야 할 곳에 있다. <color=#f29e38ff>수렵</color> 캐릭터의 운명의 길 행적이 중폭 증가한다",
+        "Story": "수많은 군인 사이의 틈새를 지나, 견고한 투구의 가장 연약한 부분을 뚫어 기고만장한 폭군의 두개골 중심에 머물며 속삭이는 듯한 한숨을 내쉰다. 이것이 그곳에 나타난 건 치명적인 우연과 같다. 마치 모두가 종점에 도달해야 하는 것처럼.<br><br><i>「때론 총알구멍이 탄도보다 먼저 존재한다」</i>",
         "Icon": "110192.png",
         "Pic": "110192.png",
         "Src": [
@@ -2116,11 +2116,11 @@ var _tut = {
         "Name": "튜토리얼",
         "Tuts": [
             {
-                "Desc": "제한된 라운드 동안 가능한 최대한 많은 적을 처치하고 파티 레벨을 올리세요.<br>파티 레벨이 상승하면 랜덤으로 나타나는 무기 또는 액세서리를 선택할 수 있습니다",
+                "Desc": "제한된 라운드 내에 최대한 많은 적을 처치하고 파티 레벨을 올리세요.<br>파티 레벨이 오르면 랜덤으로 나타나는 무기 또는 액세서리를 선택할 수 있습니다",
                 "Img": "TutorialPage_814001.png"
             },
             {
-                "Desc": "우선 무기를 레벨업하고 상응하는 공명 액세서리를 찾는 것을 잊지 마세요.<br>Lv.8 무기와 대응하는 공명 액세서리를 획득하면 후속 레벨업에서 강력한 전설 무기로 업그레이드할 수 있습니다",
+                "Desc": "우선 무기를 레벨업하고 상응하는 공명 액세서리를 찾아보세요.<br>Lv.8 무기와 대응하는 공명 액세서리를 획득하면 후속 레벨업에서 강력한 전설 무기로 업그레이드할 수 있습니다",
                 "Img": "TutorialPage_814002.png"
             },
             {
@@ -2128,7 +2128,7 @@ var _tut = {
                 "Img": "TutorialPage_814003.png"
             },
             {
-                "Desc": "다양한 무기 조합과 액세서리를 사용하면 더욱 강력한 조합 효과를 획득할 수 있습니다",
+                "Desc": "다양한 무기 조합과 액세서리를 사용하면 더욱 강력한 조합 효과를 얻을 수 있습니다",
                 "Img": "TutorialPage_814004.png"
             }
         ]
@@ -2150,7 +2150,7 @@ var _tut = {
         "Name": "튜토리얼",
         "Tuts": [
             {
-                "Desc": "이번 스테이지 스타팅 무기: @뇌전 가시#<br>적 1기에게 [뇌전 가시]를 부여하여, 목표 턴 시작 시 @지속 피해#를 가하는 뇌격을 발사하고, 목표가 처치되면 다른 적에게 이전시킵니다.<br>스타팅 @무기 레벨#을 우선적으로 올리고 해당 무기의 @공명 액세서리#를 획득하여 @전설 무기#로 업그레이드하세요!",
+                "Desc": "이번 스테이지 스타팅 무기: @뇌전 가시#<br>적 1기에게 [뇌전 가시]를 부여하여, 목표 턴 시작 시 @지속 피해#를 가하는 뇌격을 발사하고, 목표가 처치되면 다른 적에게 옮겨갑니다.<br>스타팅 @무기 레벨#을 우선적으로 올리고 해당 무기의 @공명 액세서리#를 획득하여 @전설 무기#로 업그레이드하세요!",
                 "Img": "TutorialPage_814201.png"
             },
             {
@@ -2167,7 +2167,7 @@ var _tut = {
                 "Img": "TutorialPage_814301.png"
             },
             {
-                "Desc": "추천 무기 조합:<br>[처치 발동] 무기: 달콤한 숙면, 질풍의 거대 망치<br>[양자, 공허, 물리] 무기: 달콤한 숙면, 행운의 룰렛<br>[행동 발동] 무기: 미의 축복, 무지개 야구 방망이",
+                "Desc": "추천 무기 조합<br>단일 공격으로 적 처치 후 발동: 달콤한 숙면, 질풍의 거대 망치, 무지개 야구 방망이<br>양자, 허수, 물리 속성: 달콤한 숙면, 행운의 룰렛",
                 "Img": "TutorialPage_814302.png"
             }
         ]
@@ -2176,7 +2176,7 @@ var _tut = {
         "Name": "튜토리얼",
         "Tuts": [
             {
-                "Desc": "이번 스테이지 스타팅 무기: @미의 축복#<br>아군의 연속 행동 횟수가 3회를 초과하면 적이 행동하기 전 [서리 비검]이 랜덤 적에게 여러 개의 비검을 날립니다. 비검 개수는 연속 행동 횟수에 따라 증가합니다.<br>스타팅 @무기 레벨#을 우선적으로 올리고 해당 무기의 @공명 액세서리#를 획득하여 @전설 무기#로 업그레이드하세요!",
+                "Desc": "이번 스테이지 스타팅 무기: @서리 비검#<br>아군의 연속 행동 횟수가 3회를 초과하면 적이 행동하기 전 [서리 비검]이 랜덤 적에게 여러 개의 비검을 날리며, 비검 개수는 연속 행동 횟수에 따라 증가합니다.<br>스타팅 @무기 레벨#을 우선적으로 올리고 해당 무기의 @공명 액세서리#를 획득하여 @전설 무기#로 업그레이드하세요!",
                 "Img": "TutorialPage_814501.png"
             },
             {
@@ -2189,7 +2189,7 @@ var _tut = {
         "Name": "튜토리얼",
         "Tuts": [
             {
-                "Desc": "이번 스테이지 스타팅 무기: @미의 축복#<br>아군의 연속 행동 횟수가 3회를 초과하면 적이 행동하기 전 [서리 비검]이 랜덤 적에게 여러 개의 비검을 날립니다. 비검 개수는 연속 행동 횟수에 따라 증가합니다.<br>스타팅 @무기 레벨#을 우선적으로 올리고 해당 무기의 @공명 액세서리#를 획득하여 @전설 무기#로 업그레이드하세요!",
+                "Desc": "이번 스테이지 스타팅 무기: @서리 비검#<br>아군의 연속 행동 횟수가 3회를 초과하면 적이 행동하기 전 [서리 비검]이 랜덤 적에게 여러 개의 비검을 날리며, 비검 개수는 연속 행동 횟수에 따라 증가합니다.<br>스타팅 @무기 레벨#을 우선적으로 올리고 해당 무기의 @공명 액세서리#를 획득하여 @전설 무기#로 업그레이드하세요!",
                 "Img": "TutorialPage_814501.png"
             },
             {
@@ -2202,11 +2202,11 @@ var _tut = {
         "Name": "튜토리얼",
         "Tuts": [
             {
-                "Desc": "이번 스테이지 스타팅 무기: @공허의 경고#<br>아군 캐릭터가 적 명중 시 일정 확률로 해당 목표를 [좌절] 상태에 빠트리며, 적이 다른 디버프 상태에 빠져도 [좌절] 상태에 빠집니다. [좌절]이 일정 스택을 달성하면 [공허의 경고]가 해당 목표에게 [양자의 비도]를 발동하고 [좌절] 스택 수가 초기화됩니다.<br>스타팅 @무기 레벨#을 우선적으로 올리고 해당 무기의 @공명 액세서리#를 획득하여 @전설 무기#로 업그레이드하세요!",
+                "Desc": "이번 스테이지 스타팅 무기: @공허의 경고#<br>아군 캐릭터가 적을 명중하면 일정 확률로 해당 목표를 [좌절] 상태에 빠트리며, 적이 다른 디버프 상태에 빠져도 [좌절] 상태에 빠트립니다. [좌절]이 일정 스택을 달성하면 [공허의 경고]가 해당 목표에게 [양자의 비도]를 발동하고 [좌절] 스택 수가 초기화됩니다.<br>스타팅 @무기 레벨#을 우선적으로 올리고 해당 무기의 @공명 액세서리#를 획득하여 @전설 무기#로 업그레이드하세요!",
                 "Img": "TutorialPage_814601.png"
             },
             {
-                "Desc": "추천 무기 조합<br>디버프 상태: 공허의 경고, 서리 소화기<br>필살기 시전 시 발동: 미의 축복, 레인저의 장궁",
+                "Desc": "추천 무기 조합<br>디버프 상태: 공허의 경고, 서리 소화기<br>필살기 발동 시 발동: 미의 축복, 레인저의 장궁",
                 "Img": "TutorialPage_814602.png"
             }
         ]
@@ -2219,7 +2219,7 @@ var _tut = {
                 "Img": "TutorialPage_812201.png"
             },
             {
-                "Desc": "@시간 주사위#를 플롯에 배치하면, @영화의 감정에 영향을 줍니다#",
+                "Desc": "@시간 주사위#를 플롯에 넣으면, @영화의 감정에 영향을 줍니다#",
                 "Img": "TutorialPage_812202.png"
             },
             {
@@ -2379,7 +2379,7 @@ var _tut = {
                 "Img": "TutorialPage_321501.png"
             },
             {
-                "Desc": "자신의 클리어 데이터를 친구에게 보여주길 원하지 않는다면, 설정 화면에서 빛 따라 금 찾아 클리어 라인업을 비공개할 수 있습니다",
+                "Desc": "자신의 클리어 데이터를 친구에게 보여주고 싶지 않다면, 설정 화면에서 빛 따라 금 찾아 클리어 라인업을 비공개할 수 있습니다",
                 "Img": "TutorialPage_321502.png"
             }
         ]

@@ -29,6 +29,12 @@ var _weaponskill_ = {
             "Desc": [
                 "装備キャラの撃破特効+ <color style='color:#f29e38;'>60.0%</color> / <color style='color:#f29e38;'>70.0%</color> / <color style='color:#f29e38;'>80.0%</color> / <color style='color:#f29e38;'>90.0%</color> / <color style='color:#f29e38;'>100.0%</color> 、与える弱点撃破ダメージが敵の防御力を <color style='color:#f29e38;'>20.0%</color> / <color style='color:#f29e38;'>23.0%</color> / <color style='color:#f29e38;'>26.0%</color> / <color style='color:#f29e38;'>29.0%</color> / <color style='color:#f29e38;'>32.0%</color> 無視する。戦闘中、装備キャラの撃破特効が <b>150.0%</b> 以上の場合、速度 <color style='color:#f29e38;'>+ <b>12.0%</color> / <color style='color:#f29e38;'>+ <b>14.0%</color> / <color style='color:#f29e38;'>+ <b>16.0%</color> / <color style='color:#f29e38;'>+ <b>18.0%</color> / <color style='color:#f29e38;'>+ <b>20.0%</color> 。"
             ]
+        },
+        "v5": {
+            "Name": "苦難の航行",
+            "Desc": [
+                "装備キャラの撃破特効+ <color style='color:#f29e38;'>60.0%</color> / <color style='color:#f29e38;'>70.0%</color> / <color style='color:#f29e38;'>80.0%</color> / <color style='color:#f29e38;'>90.0%</color> / <color style='color:#f29e38;'>100.0%</color> 、与える弱点撃破ダメージが敵の防御力を <color style='color:#f29e38;'>20.0%</color> / <color style='color:#f29e38;'>23.0%</color> / <color style='color:#f29e38;'>26.0%</color> / <color style='color:#f29e38;'>29.0%</color> / <color style='color:#f29e38;'>32.0%</color> 無視する。戦闘中、装備キャラの撃破特効が <b>150.0%</b> 以上の場合、速度 <color style='color:#f29e38;'>+ <b>12.0%</color> / <color style='color:#f29e38;'>+ <b>14.0%</color> / <color style='color:#f29e38;'>+ <b>16.0%</color> / <color style='color:#f29e38;'>+ <b>18.0%</color> / <color style='color:#f29e38;'>+ <b>20.0%</color> 。"
+            ]
         }
     }
 }

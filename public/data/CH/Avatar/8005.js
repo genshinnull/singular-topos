@@ -181,6 +181,51 @@ var _avatarskill_ = {
                 0.0
             ],
             "Icon": "SkillIcon_8005_Normal"
+        },
+        "v5": {
+            "Name": "摇摆的礼仪",
+            "MaxLevel": 9,
+            "Type": "普攻",
+            "Tag": "单攻",
+            "Desc": "对指定敌方单体造成等同于开拓者@ <b>#1[p]</b> #攻击力的虚数属性伤害。",
+            "Params": [
+                [
+                    0.5
+                ],
+                [
+                    0.6
+                ],
+                [
+                    0.7
+                ],
+                [
+                    0.8
+                ],
+                [
+                    0.9
+                ],
+                [
+                    1.0
+                ],
+                [
+                    1.1
+                ],
+                [
+                    1.2
+                ],
+                [
+                    1.3
+                ]
+            ],
+            "BP": 1,
+            "SPAdd": 20.0,
+            "AttackType": "Normal",
+            "Stance": [
+                1.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_8005_Normal"
         }
     },
     "800502": {
@@ -419,6 +464,84 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_8005_BP"
         },
         "v4": {
+            "Name": "中场馈赠的雨",
+            "MaxLevel": 15,
+            "Type": "战技",
+            "Tag": "弹射",
+            "Desc": "对指定敌方单体造成等同于开拓者@ <b>#1[p]</b> #攻击力的虚数属性伤害，并额外造成4次伤害。每次伤害对随机敌方单体造成等同于开拓者@ <b>#1[p]</b> #攻击力的虚数属性伤害。<br>隐藏数值：#2[f]",
+            "Params": [
+                [
+                    0.25,
+                    2.0
+                ],
+                [
+                    0.275,
+                    2.0
+                ],
+                [
+                    0.3,
+                    2.0
+                ],
+                [
+                    0.325,
+                    2.0
+                ],
+                [
+                    0.35,
+                    2.0
+                ],
+                [
+                    0.375,
+                    2.0
+                ],
+                [
+                    0.40625,
+                    2.0
+                ],
+                [
+                    0.4375,
+                    2.0
+                ],
+                [
+                    0.46875,
+                    2.0
+                ],
+                [
+                    0.5,
+                    2.0
+                ],
+                [
+                    0.525,
+                    2.0
+                ],
+                [
+                    0.55,
+                    2.0
+                ],
+                [
+                    0.575,
+                    2.0
+                ],
+                [
+                    0.6,
+                    2.0
+                ],
+                [
+                    0.625,
+                    2.0
+                ]
+            ],
+            "BP": -1,
+            "SPAdd": 6.0,
+            "AttackType": "BPSkill",
+            "Stance": [
+                1.0,
+                0.0,
+                1.0
+            ],
+            "Icon": "SkillIcon_8005_BP"
+        },
+        "v5": {
             "Name": "中场馈赠的雨",
             "MaxLevel": 15,
             "Type": "战技",
@@ -843,6 +966,100 @@ var _avatarskill_ = {
                 0.0
             ],
             "Icon": "SkillIcon_8005_Ultra"
+        },
+        "v5": {
+            "Name": "喧嚣的舞灯巡游",
+            "MaxLevel": 15,
+            "Type": "终结技",
+            "Tag": "辅助",
+            "Desc": "为我方全体附上【伴舞】效果，持续 <b>#1[f]</b> 回合，开拓者每回合开始时持续回合数减1。持有【伴舞】的我方目标击破特攻提高@ <b>#3[p]</b> #，并且攻击处于<u>弱点击破状态</u>下的敌方目标后，会将本次攻击的削韧伤害转化为1次<u>超击破伤害</u>。<br>隐藏数值：#2[f]<br><br>@<b>弱点击破状态</b>#<br>当敌方目标的韧性被削减至0时进入的特殊状态，进入该状态的目标行动会被延后。<br><br>@<b>超击破伤害</b>#<br>击破特攻、本次攻击削韧伤害、角色等级越高，造成的超击破伤害越高。<br>超击破伤害无法暴击，不受伤害提高类效果所影响。",
+            "Params": [
+                [
+                    3.0,
+                    1.0,
+                    0.15
+                ],
+                [
+                    3.0,
+                    1.0,
+                    0.165
+                ],
+                [
+                    3.0,
+                    1.0,
+                    0.18
+                ],
+                [
+                    3.0,
+                    1.0,
+                    0.195
+                ],
+                [
+                    3.0,
+                    1.0,
+                    0.21
+                ],
+                [
+                    3.0,
+                    1.0,
+                    0.225
+                ],
+                [
+                    3.0,
+                    1.0,
+                    0.24375
+                ],
+                [
+                    3.0,
+                    1.0,
+                    0.2625
+                ],
+                [
+                    3.0,
+                    1.0,
+                    0.28125
+                ],
+                [
+                    3.0,
+                    1.0,
+                    0.3
+                ],
+                [
+                    3.0,
+                    1.0,
+                    0.315
+                ],
+                [
+                    3.0,
+                    1.0,
+                    0.33
+                ],
+                [
+                    3.0,
+                    1.0,
+                    0.345
+                ],
+                [
+                    3.0,
+                    1.0,
+                    0.36
+                ],
+                [
+                    3.0,
+                    1.0,
+                    0.375
+                ]
+            ],
+            "BP": 0,
+            "SPAdd": 5.0,
+            "SPNeed": 140.0,
+            "AttackType": "Ultra",
+            "Stance": [
+                0.0,
+                1.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_8005_Ultra"
         }
     },
     "800504": {
@@ -1093,6 +1310,68 @@ var _avatarskill_ = {
                 0.0
             ],
             "Icon": "SkillIcon_8005_Passive"
+        },
+        "v5": {
+            "Name": "全屏段的高空踏歌",
+            "MaxLevel": 15,
+            "Type": "天赋",
+            "Tag": "妨害",
+            "Desc": "当有敌方目标的弱点被击破时，开拓者立即恢复@ <b>#1[f]</b> #点能量。",
+            "Params": [
+                [
+                    5.0
+                ],
+                [
+                    5.5
+                ],
+                [
+                    6.0
+                ],
+                [
+                    6.5
+                ],
+                [
+                    7.0
+                ],
+                [
+                    7.5
+                ],
+                [
+                    8.125
+                ],
+                [
+                    8.75
+                ],
+                [
+                    9.375
+                ],
+                [
+                    10.0
+                ],
+                [
+                    10.5
+                ],
+                [
+                    11.0
+                ],
+                [
+                    11.5
+                ],
+                [
+                    12.0
+                ],
+                [
+                    12.5
+                ]
+            ],
+            "BP": 0,
+            "SPAdd": 0,
+            "Stance": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_8005_Passive"
         }
     },
     "800506": {
@@ -1154,6 +1433,25 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_8005_Normal"
         },
         "v4": {
+            "Name": "攻击",
+            "MaxLevel": 1,
+            "Type": "dev_连携",
+            "Tag": "",
+            "Desc": "攻击敌人，进入战斗后削弱敌方目标对应属性韧性。",
+            "Params": [
+                []
+            ],
+            "BP": 0,
+            "SPAdd": 0,
+            "AttackType": "MazeNormal",
+            "Stance": [
+                1.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_8005_Normal"
+        },
+        "v5": {
             "Name": "攻击",
             "MaxLevel": 1,
             "Type": "dev_连携",
@@ -1241,6 +1539,28 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_8005_Maze"
         },
         "v4": {
+            "Name": "即刻！独奏团",
+            "MaxLevel": 1,
+            "Type": "秘技",
+            "Tag": "辅助",
+            "Desc": "使用秘技后，下一次战斗开始时使我方全体的击破特攻提高 <b>#1[p]</b> ，持续 <b>#2[f]</b> 回合。",
+            "Params": [
+                [
+                    0.3,
+                    2.0
+                ]
+            ],
+            "BP": 0,
+            "SPAdd": 0,
+            "AttackType": "Maze",
+            "Stance": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_8005_Maze"
+        },
+        "v5": {
             "Name": "即刻！独奏团",
             "MaxLevel": 1,
             "Type": "秘技",
@@ -1354,6 +1674,28 @@ var _avatarskilltree_ = {
                 "Desc": "我方目标造成弱点击破后额外使敌方目标行动延后 <b><color style='color:#f29e38'>30.0%</color></b> 。",
                 "Icon": "SkillIcon_8005_SkillTree3"
             }
+        },
+        "v5": {
+            "Add": {
+                "BreakDamageAddedRatioBase": 0.373,
+                "ImaginaryAddedRatio": 0.144,
+                "StatusResistanceBase": 0.1
+            },
+            "Tree1": {
+                "Name": "卫我起舞",
+                "Desc": "当场上敌方目标数量等于5或以上/4/3/2/1名时，【伴舞】效果触发的超击破伤害提高 <b><color style='color:#f29e38'>20.0%</color></b> / <b><color style='color:#f29e38'>30.0%</color></b> / <b><color style='color:#f29e38'>40.0%</color></b> / <b><color style='color:#f29e38'>50.0%</color></b> / <b><color style='color:#f29e38'>60.0%</color></b> 。",
+                "Icon": "SkillIcon_8005_SkillTree1"
+            },
+            "Tree2": {
+                "Name": "随波逐流",
+                "Desc": "施放战技时，造成的第一次削韧伤害额外提高 <b><color style='color:#f29e38'>100.0%</color></b> 。",
+                "Icon": "SkillIcon_8005_SkillTree2"
+            },
+            "Tree3": {
+                "Name": "剧院之帽",
+                "Desc": "我方目标造成弱点击破后额外使敌方目标行动延后 <b><color style='color:#f29e38'>30.0%</color></b> 。",
+                "Icon": "SkillIcon_8005_SkillTree3"
+            }
         }
     }
 }
@@ -1379,6 +1721,12 @@ var _avatarrank_ = {
             "Icon": "SkillIcon_8005_Rank1"
         },
         "v4": {
+            "Rank": 1,
+            "Name": "您的最佳观众席",
+            "Desc": "施放首次战技后立即回复 <b><color style='color:#f29e38'>1.0</color></b> 点战技点。",
+            "Icon": "SkillIcon_8005_Rank1"
+        },
+        "v5": {
             "Rank": 1,
             "Name": "您的最佳观众席",
             "Desc": "施放首次战技后立即回复 <b><color style='color:#f29e38'>1.0</color></b> 点战技点。",
@@ -1409,6 +1757,12 @@ var _avatarrank_ = {
             "Name": "越狱的跨洋彩虹",
             "Desc": "战斗开始时，开拓者的能量恢复效率提高 <b><color style='color:#f29e38'>25.0%</color></b> ，持续 <b><color style='color:#f29e38'>3.0</color></b> 回合。",
             "Icon": "SkillIcon_8005_Rank2"
+        },
+        "v5": {
+            "Rank": 2,
+            "Name": "越狱的跨洋彩虹",
+            "Desc": "战斗开始时，开拓者的能量恢复效率提高 <b><color style='color:#f29e38'>25.0%</color></b> ，持续 <b><color style='color:#f29e38'>3.0</color></b> 回合。",
+            "Icon": "SkillIcon_8005_Rank2"
         }
     },
     "800503": {
@@ -1431,6 +1785,12 @@ var _avatarrank_ = {
             "Icon": "SkillIcon_8005_BP"
         },
         "v4": {
+            "Rank": 3,
+            "Name": "休止符的疗养院",
+            "Desc": "战技等级+2，最多不超过 <b><color style='color:#f29e38'>15</color></b> 级；天赋等级+2，最多不超过 <b><color style='color:#f29e38'>15</color></b> 级。",
+            "Icon": "SkillIcon_8005_BP"
+        },
+        "v5": {
             "Rank": 3,
             "Name": "休止符的疗养院",
             "Desc": "战技等级+2，最多不超过 <b><color style='color:#f29e38'>15</color></b> 级；天赋等级+2，最多不超过 <b><color style='color:#f29e38'>15</color></b> 级。",
@@ -1461,6 +1821,12 @@ var _avatarrank_ = {
             "Name": "袒护白鸽的冠冕",
             "Desc": "开拓者在场时，使除自身以外的队友击破特攻提高，提高数值等同于开拓者 <b><color style='color:#f29e38'>15.0%</color></b> 的击破特攻。",
             "Icon": "SkillIcon_8005_Rank4"
+        },
+        "v5": {
+            "Rank": 4,
+            "Name": "袒护白鸽的冠冕",
+            "Desc": "开拓者在场时，使除自身以外的队友击破特攻提高，提高数值等同于开拓者 <b><color style='color:#f29e38'>15.0%</color></b> 的击破特攻。",
+            "Icon": "SkillIcon_8005_Rank4"
         }
     },
     "800505": {
@@ -1487,6 +1853,12 @@ var _avatarrank_ = {
             "Name": "包庇旧节拍的诗",
             "Desc": "终结技等级+2，最多不超过 <b><color style='color:#f29e38'>15</color></b> 级；普攻等级+1，最多不超过 <b><color style='color:#f29e38'>10</color></b> 级。",
             "Icon": "SkillIcon_8005_Ultra"
+        },
+        "v5": {
+            "Rank": 5,
+            "Name": "包庇旧节拍的诗",
+            "Desc": "终结技等级+2，最多不超过 <b><color style='color:#f29e38'>15</color></b> 级；普攻等级+1，最多不超过 <b><color style='color:#f29e38'>10</color></b> 级。",
+            "Icon": "SkillIcon_8005_Ultra"
         }
     },
     "800506": {
@@ -1509,6 +1881,12 @@ var _avatarrank_ = {
             "Icon": "SkillIcon_8005_Rank6"
         },
         "v4": {
+            "Rank": 6,
+            "Name": "明天，栖息聚光之下",
+            "Desc": "战技的额外伤害次数增加 <b><color style='color:#f29e38'>2.0</color></b> 次。",
+            "Icon": "SkillIcon_8005_Rank6"
+        },
+        "v5": {
             "Rank": 6,
             "Name": "明天，栖息聚光之下",
             "Desc": "战技的额外伤害次数增加 <b><color style='color:#f29e38'>2.0</color></b> 次。",
@@ -1782,7 +2160,7 @@ var _voice_ = {
 var _notes_ = {
     "8005": [
         "行迹 #1【卫我起舞】的伤害加成是<b>独立乘区</b>。",
-        "开拓者终结技的超击破伤害是怎么算的？超击破伤害为：<br><b>``击破等级基础 * 攻击削韧伤害 * (1 + 击破特攻) * 行迹1加成`</b><br>常规击破伤害为：<br><b>``击破等级基础 * 属性倍率 * (2 + 敌方韧性)/4 * (1 + 击破特攻)`</b><br>击破等级基础只和等级有关：``80 级 3767.553`"
+        "开拓者终结技的超击破伤害是怎么算的？超击破伤害为：<br><b>``击破等级基础 * 攻击削韧伤害 * (1 + 击破特攻) * 行迹1加成`</b><br>常规击破伤害为：<br><b>``击破等级基础 * 属性倍率 * (2 + 敌方韧性)/4 * (1 + 击破特攻)`</b><br>击破等级基础只和等级有关：``80 级 3767.553`<br>韧性单位为 1 ，而不是 30 "
     ]
 }
 
