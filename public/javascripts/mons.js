@@ -677,6 +677,7 @@ $(function () {
                                         } else {
                                             var v5 = sss[4] ? sss[4] : 0
                                         }
+                                        var vlist = [v1, v2, v3, v4, v5]
                                         if (IS_DMG) {
                                             var ignoredef = skill.DEFIgnore ? skill.DEFIgnore : 0
                                             var defcoeff = (10 * LV + 200) / (10 * LV + 200 + (1 - ignoredef) * DEF)
@@ -695,8 +696,26 @@ $(function () {
                                         }
                                         var pre = skill.Desc.replaceAll("#", "</color>").replaceAll("@", "<color style='color:#f29e38;'>").replaceAll("``", "<b>").replaceAll("`", "</b>").replaceAll("\n", "<br>").replaceAll("<br><br>", '<p style="height:0.7em;width:100%;margin:0;"> </p>')
                                         pre = pre.replaceAll('<1>', s1).replaceAll('<2>', s2).replaceAll('<3>', s3).replaceAll('<4>', s4).replaceAll('<5>', s5)
-                                        pre = pre.replaceAll('$1$', irnd(v1)).replaceAll('$2$', irnd(v2)).replaceAll('$3$', irnd(v3)).replaceAll('$4$', irnd(v4)).replaceAll('$5$', irnd(v5))
-                                        pre = pre.replaceAll('$1p$', prnd(v1)).replaceAll('$2p$', prnd(v2)).replaceAll('$3p$', prnd(v3)).replaceAll('$4p$', prnd(v4)).replaceAll('$5p$', prnd(v5))
+                                        //pre = pre.replaceAll('$1$', irnd(v1)).replaceAll('$2$', irnd(v2)).replaceAll('$3$', irnd(v3)).replaceAll('$4$', irnd(v4)).replaceAll('$5$', irnd(v5))
+                                        //pre = pre.replaceAll('$1p$', prnd(v1)).replaceAll('$2p$', prnd(v2)).replaceAll('$3p$', prnd(v3)).replaceAll('$4p$', prnd(v4)).replaceAll('$5p$', prnd(v5))
+                                        while (pre.includes('$')) {
+                                            var start = pre.indexOf('$')
+                                            var end = start + 1 + pre.substring(start + 1).indexOf('$')
+                                            var separate = pre.substring(start, end).indexOf('*')
+                                            if (separate == -1) {
+                                                var coeff = 1
+                                                var param_index = pre.substring(start + 1, end)
+                                            } else {
+                                                var coeff = parseFloat(pre.substring(start + separate + 1, end))
+                                                var param_index = pre.substring(start + 1, start + separate)
+                                            }
+                                            if (param_index.includes('p')) {
+                                                var param_ = prnd(vlist[parseInt(param_index.replace('p', '')) - 1] * coeff * 100)
+                                            } else {
+                                                var param_ = irnd(vlist[parseInt(param_index) - 1] * coeff)
+                                            }
+                                            pre = pre.replaceAll(pre.substring(start, end + 1), param_)
+                                        }
                                         if (skill.EE && skill.EE.length) {
                                             if (skill.NEE && (lang3 == 'CH' || lang3 == 'EN')) {
                                                 return pre
@@ -719,7 +738,8 @@ $(function () {
                                 {
                                     p: '[ ' + (skill.S ? ((skill.S.toString() + ' ').replaceAll(",", " , ").replaceAll(".0 ", " ")) : "") + ' ]',
                                     class: 'phase',
-                                    when: (skill.S != undefined) && skill.S.length && !skill.Desc.includes("<1>") && !skill.Desc.includes("@") && !skill.Desc.includes("`") && !skill.Desc.includes("$"),
+                                    //when: (skill.S != undefined) && skill.S.length && !skill.Desc.includes("<1>") && !skill.Desc.includes("@") && !skill.Desc.includes("`") && !skill.Desc.includes("$"),
+                                    when: (skill.S != undefined) && skill.S.length,
                                     style: {
                                         'margin-top': '5px',
                                         'margin-bottom': '0px'

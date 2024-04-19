@@ -13098,7 +13098,7 @@ var _monsterskill = {
     "300401002": {
         "Key": "Skill01",
         "Name": "Appeal, Singular Grace",
-        "Desc": "When entering battle, choose a friendly unit to become Impresario, granting them an extra action each turn and a small increase to their SPD. When that friendly unit's Weakness is Broken, causes their action to be delayed and re-selects another Puppet of the Order to become Impresario. If all Puppets of the Order are Weakness Broken at this time, this unit will receive DMG and delay all Puppets of the Order's actions while also increasing the DMG they receive. When any Puppet of the Order recovers from being Weakness Broken, they will be designated as the new Impresario.",
+        "Desc": "When entering battle, choose a friendly unit to become Impresario, granting them an extra action each turn and a $2p$ increase to their SPD. When that friendly unit's Weakness is Broken, causes their action to be delayed by $1p$ and re-selects another Puppet of the Order to become Impresario. If all Puppets of the Order are Weakness Broken at this time, this unit will receive DMG equal to $3p*3$ of Max HP, and delay all Puppets of the Order's actions by $4p$ while also increasing the DMG they receive by $5p$. When any Puppet of the Order recovers from being Weakness Broken, they will be designated as the new Impresario.",
         "P": "1",
         "SP": 0,
         "S": [
@@ -13112,7 +13112,7 @@ var _monsterskill = {
     "300401004": {
         "Key": "Skill02",
         "Name": "Enact, Heed Thy Command",
-        "Desc": "Adds Commandment to the action bar. Every time Commandment acts, dispels all Crowd Control debuffs and Weakness Broken states afflicting the Puppets of the Order on the field and unleashes Dance for Sole Codex. Whenever a Puppet of the Order is Weakness Broken, Commandment will suffer a slight action delay.",
+        "Desc": "Adds Commandment to the action bar, with SPD $1$ . Every time Commandment acts, dispels all Crowd Control debuffs and Weakness Broken states afflicting the Puppets of the Order on the field and unleashes Dance for Sole Codex. Whenever a Puppet of the Order is Weakness Broken, Commandment's action is delayed by $2p$.",
         "P": "2",
         "SP": 0,
         "S": [
