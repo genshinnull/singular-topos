@@ -6600,7 +6600,8 @@ var _monster = {
             "Quantum"
         ],
         "3": 1,
-        "4": "Disciples of Sanctus Medicus: Internal Alchemist"
+        "4": "Disciples of Sanctus Medicus: Internal Alchemist",
+        "5": 1.16667
     },
     "201301002": {
         "1": "monsterfigure/Monster_2013010.png",
@@ -6610,7 +6611,8 @@ var _monster = {
             "Quantum"
         ],
         "3": 1,
-        "4": "Aurumaton Gatekeeper"
+        "4": "Aurumaton Gatekeeper",
+        "5": 1.7
     },
     "202302001": {
         "1": "monsterfigure/Monster_2023020.png",
@@ -6620,7 +6622,8 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "Abundance Sprite: Malefic Ape"
+        "4": "Abundance Sprite: Malefic Ape",
+        "5": 0.75
     },
     "800101006": {
         "1": "monsterfigure/Monster_8001010.png",
@@ -6629,7 +6632,8 @@ var _monster = {
             "Ice"
         ],
         "3": 1,
-        "4": "Flamespawn"
+        "4": "Flamespawn",
+        "5": 2.75
     },
     "800105001": {
         "1": "monsterfigure/Monster_8001050.png",
@@ -6638,7 +6642,8 @@ var _monster = {
             "Elec"
         ],
         "3": 1,
-        "4": "Windspawn"
+        "4": "Windspawn",
+        "5": 2.75
     },
     "800104001": {
         "1": "monsterfigure/Monster_8001040.png",
@@ -6647,7 +6652,8 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "Thunderspawn"
+        "4": "Thunderspawn",
+        "5": 2.75
     },
     "800102008": {
         "1": "monsterfigure/Monster_8001020.png",
@@ -6656,7 +6662,8 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "Frostspawn"
+        "4": "Frostspawn",
+        "5": 2.75
     },
     "2022070": {
         "1": "monsterfigure/Monster_2022070.png",
@@ -6735,7 +6742,8 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Entranced Ingenium: Illumination Dragonfish"
+        "4": "Entranced Ingenium: Illumination Dragonfish",
+        "5": 1.2
     },
     "202303001": {
         "1": "monsterfigure/Monster_2023030.png",
@@ -6745,7 +6753,8 @@ var _monster = {
             "Elec"
         ],
         "3": 1,
-        "4": "The Ascended"
+        "4": "The Ascended",
+        "5": 2.72727
     },
     "201102001": {
         "1": "monsterfigure/Monster_2011020.png",
@@ -6754,7 +6763,8 @@ var _monster = {
             "Quantum"
         ],
         "3": 1,
-        "4": "Entranced Ingenium: Golden Cloud Toad"
+        "4": "Entranced Ingenium: Golden Cloud Toad",
+        "5": 27.77778
     },
     "200401003": {
         "1": "monsterfigure/Monster_2004010.png",
@@ -6764,7 +6774,8 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Stellaron Hunter: Kafka"
+        "4": "Stellaron Hunter: Kafka",
+        "5": 1.60714
     },
     "201101001": {
         "1": "monsterfigure/Monster_2011010.png",
@@ -6773,7 +6784,8 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Entranced Ingenium: Obedient Dracolion"
+        "4": "Entranced Ingenium: Obedient Dracolion",
+        "5": 27.77778
     },
     "8003040": {
         "1": "monsterfigure/Monster_8003040.png",
@@ -6878,7 +6890,8 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Cloud Knight Lieutenant: Yanqing"
+        "4": "Cloud Knight Lieutenant: Yanqing",
+        "5": 1.5
     },
     "8032020": {
         "1": "monsterfigure/Monster_8032020.png",
@@ -6967,7 +6980,8 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Stellaron Hunter: Kafka"
+        "4": "Stellaron Hunter: Kafka",
+        "5": 1.42857
     },
     "3002010": {
         "1": "monsterfigure/Monster_3002010.png",
@@ -7045,7 +7059,8 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "Svarog"
+        "4": "Svarog",
+        "5": 1.4375
     },
     "3024020": {
         "1": "monsterfigure/Monster_3024020.png",
@@ -7065,7 +7080,8 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Gepard"
+        "4": "Gepard",
+        "5": 1.54546
     },
     "3014020": {
         "1": "monsterfigure/Monster_3014020.png",
@@ -7085,7 +7101,8 @@ var _monster = {
             "Quantum"
         ],
         "3": 1,
-        "4": "Cocolia"
+        "4": "Cocolia",
+        "5": 1.14286
     },
     "200402006": {
         "1": "monsterfigure/Monster_2004020.png",
@@ -7095,7 +7112,8 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Cloud Knight Lieutenant: Yanqing"
+        "4": "Cloud Knight Lieutenant: Yanqing",
+        "5": 1.66667
     },
     "3013010": {
         "1": "monsterfigure/Monster_3013010.png",
@@ -7124,7 +7142,8 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Bronya"
+        "4": "Bronya",
+        "5": 1.41667
     },
     "8034010": {
         "1": "monsterfigure/Monster_8034010.png",
@@ -7184,7 +7203,8 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "Svarog"
+        "4": "Svarog",
+        "5": 1.625
     },
     "100402010": {
         "1": "monsterfigure/Monster_1004020.png",
@@ -7194,7 +7214,8 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Gepard"
+        "4": "Gepard",
+        "5": 2.18182
     },
     "200401007": {
         "1": "monsterfigure/Monster_2004010.png",
@@ -7204,7 +7225,8 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Stellaron Hunter: Kafka"
+        "4": "Stellaron Hunter: Kafka",
+        "5": 2.0
     },
     "3011010": {
         "1": "monsterfigure/Monster_3011010.png",

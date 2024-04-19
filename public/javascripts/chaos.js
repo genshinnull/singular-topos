@@ -638,7 +638,7 @@ $(function () {
                         div: [
                             {
                                 span: function () {
-                                    var s = 'HP <b><color style="color:#cc0000;">' + t.HP.toString() + '</color></b>'
+                                    var s = 'HP <b><color style="color:#cc0000;">' + t.HP.toString() + '</color></b>' + (me["5"] ? ` <color style='color:#666;'>[${(me["5"] * 100).toFixed(0)}%]</color>` : '')
                                     if (me["3"] && me["3"] > 1) {
                                         s += '<b>×' + me["3"] + '</b>'
                                     }
@@ -650,10 +650,7 @@ $(function () {
                                 br: ''
                             },
                             {
-                                span: function () {
-                                    var s = 'SPD <b><color style="color:#2545ba;">' + t.SPD.toString() + '</color></b>'
-                                    return s
-                                },
+                                span: 'SPD <b><color style="color:#2545ba;">' + t.SPD.toString() + '</color></b>',
                                 class: 'monname'
                             },
                         ],
