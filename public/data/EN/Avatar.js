@@ -3968,33 +3968,6 @@ var _changelog_veradd = {
     ],
     "v5": [
         {
-            "HP": [
-                33.0,
-                11.0
-            ],
-            "Name": "\"Past Confined and Caged\"",
-            "_id": 3003031,
-            "Rank": 0
-        },
-        {
-            "HP": [
-                33.0,
-                11.0
-            ],
-            "Name": "\"Tomorrow in Harmonious Chords\"",
-            "_id": 3003041,
-            "Rank": 0
-        },
-        {
-            "HP": [
-                33.0,
-                11.0
-            ],
-            "Name": "\"Present Inebriated in Revelry\"",
-            "_id": 3003051,
-            "Rank": 0
-        },
-        {
             "Stance": [
                 [
                     8.0,
