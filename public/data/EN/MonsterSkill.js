@@ -11556,7 +11556,7 @@ var _monsterskill = {
     "300303001": {
         "Key": "Skill01",
         "Name": "Cleansing Flagellation",
-        "Desc": "Deals Physical DMG to a single target.",
+        "Desc": "Deals <1> Physical DMG to a single target.",
         "P": "1",
         "SP": 10.0,
         "Elem": "Phys",
@@ -11568,7 +11568,7 @@ var _monsterskill = {
     "300303002": {
         "Key": "Skill03",
         "Name": "Admonishment of the Masses",
-        "Desc": "Deals minor Physical DMG to a single target and units adjacent to the target.",
+        "Desc": "Deals <1> Physical DMG to a single target and units adjacent to the target.",
         "P": "1",
         "SP": 10.0,
         "Elem": "Phys",
@@ -11588,7 +11588,7 @@ var _monsterskill = {
     "300303004": {
         "Key": "Skill05",
         "Name": "Desmios Evangelion",
-        "Desc": "Deals massive Physical DMG that is equally distributed across all locked targets.",
+        "Desc": "Deals <1> Physical DMG that is equally distributed across all locked targets.",
         "P": "1",
         "SP": 15.0,
         "Elem": "Phys",
@@ -11600,7 +11600,7 @@ var _monsterskill = {
     "300304001": {
         "Key": "Skill01",
         "Name": "All Is Bright",
-        "Desc": "Deals Imaginary DMG to a single target.",
+        "Desc": "Deals <1> Imaginary DMG to a single target.",
         "P": "1",
         "SP": 5.0,
         "Elem": "Imaginary",
@@ -11611,7 +11611,7 @@ var _monsterskill = {
     "300304002": {
         "Key": "Skill02",
         "Name": "All Is Calm",
-        "Desc": "High chance of inflicting <u>Alien Dream</u> to a single target.",
+        "Desc": "Has $1p$ base chance of inflicting <u>Alien Dream</u> to a single target.",
         "P": "1",
         "SP": 10.0,
         "EE": [
@@ -11627,7 +11627,7 @@ var _monsterskill = {
     "300304003": {
         "Key": "Skill03",
         "Name": "Redeeming Grace",
-        "Desc": "Deals Imaginary DMG to a single target.",
+        "Desc": "Deals <1> Imaginary DMG to a single target.",
         "P": "1",
         "SP": 15.0,
         "Elem": "Imaginary",
@@ -11645,7 +11645,7 @@ var _monsterskill = {
     "300304005": {
         "Key": "Skill05",
         "Name": "Sleep In Heavenly Peace",
-        "Desc": "High chance of inflicting <u>Alien Dream</u> to all targets.",
+        "Desc": "Has $1p$ base chance of inflicting <u>Alien Dream</u> to all targets.",
         "P": "1",
         "SP": 15.0,
         "Threat": true,
@@ -13077,7 +13077,7 @@ var _monsterskill = {
     "302501214": {
         "Key": "SkillP02",
         "Name": "Talent 1",
-        "Desc": "The DMG dealt to all summons is taken by Penacony Boss instead.<br>In Phases 1 and 2, has 4 summons and has @3# layers of @8# Toughness.<br>In Phase 3, has no summons and has @9# layers of @4.8# Toughness.<br>When each layer of Toughness is broken, triggers Break DMG and stacks <1> Shield to all characters ``(shared by all)`.<br>When all layers of Toughness is broken, enters the Broken state, and action is delayed by @75%#. (@200%# in Phase 3)<br>When summons are Weakness Broken, action is delayed by @100%#.",
+        "Desc": "The DMG dealt to all summons is taken by Penacony Boss instead.<br>In Phases 1 and 2, has 4 summons and has @3# layers of @6# Toughness.<br>In Phase 3, has no summons and has @9# layers of @3.6# Toughness.<br>When each layer of Toughness is broken, triggers Break DMG and stacks <1> Shield to all characters ``(shared by all)`.<br>When all layers of Toughness is broken, enters the Broken state, and action is delayed by @75%#. (@200%# in Phase 3)<br>When summons are Weakness Broken, action is delayed by @100%#.",
         "P": "1 2",
         "SP": 0,
         "DMG": [
