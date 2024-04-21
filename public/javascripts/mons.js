@@ -694,7 +694,7 @@ $(function () {
                                             var s4 = '<color style="color:#' + COL +  ';"><b>' + (v4 * 100).toFixed(1).replace('.0', '') + '%</b></color>'
                                             var s5 = '<color style="color:#' + COL +  ';"><b>' + (v5 * 100).toFixed(1).replace('.0', '') + '%</b></color>'
                                         }
-                                        var pre = skill.Desc.replaceAll("#", "</color>").replaceAll("@", "<color style='color:#f29e38;'>").replaceAll("``", "<b>").replaceAll("`", "</b>").replaceAll("\n", "<br>").replaceAll("<br><br>", '<p style="height:0.7em;width:100%;margin:0;"> </p>')
+                                        var pre = skill.Desc.replaceAll("#", "</color>").replaceAll("@", "<color style='color:#ffcc44;'>").replaceAll("``", "<b>").replaceAll("`", "</b>").replaceAll("\n", "<br>").replaceAll("<br><br>", '<p style="height:0.7em;width:100%;margin:0;"> </p>')
                                         pre = pre.replaceAll('<1>', s1).replaceAll('<2>', s2).replaceAll('<3>', s3).replaceAll('<4>', s4).replaceAll('<5>', s5)
                                         //pre = pre.replaceAll('$1$', irnd(v1)).replaceAll('$2$', irnd(v2)).replaceAll('$3$', irnd(v3)).replaceAll('$4$', irnd(v4)).replaceAll('$5$', irnd(v5))
                                         //pre = pre.replaceAll('$1p$', prnd(v1)).replaceAll('$2p$', prnd(v2)).replaceAll('$3p$', prnd(v3)).replaceAll('$4p$', prnd(v4)).replaceAll('$5p$', prnd(v5))
@@ -723,7 +723,7 @@ $(function () {
                                                 skill.EE.forEach(function (u) {
                                                     if (already_ee.includes(u)) return
                                                     already_ee.push(u)
-                                                    pre += '<p style="height:0.7em;width:100%;margin:0;"> </p><b><color style="color:#f29e38;">' + _ee[u].N + '</color></b><br>' + _ee[u].D
+                                                    pre += '<p style="height:0.7em;width:100%;margin:0;"> </p><b><color style="color:#;">' + _ee[u].N + '</color></b><br>' + _ee[u].D
                                                 })
                                                 return pre
                                             }
@@ -1181,11 +1181,11 @@ $(function () {
     }
 
     function irnd(x) {
-        return "<color style='color:#f29e38;'>" + rnd(x) + "</color>"
+        return "<color style='color:#ffcc44;'>" + rnd(x) + "</color>"
     }
 
     function prnd(x) {
-        return "<color style='color:#f29e38;'>" + rnd(x) + "%</color>"
+        return "<color style='color:#ffcc44;'>" + rnd(x) + "%</color>"
     }
 
     function poplayer_(T, h) {
