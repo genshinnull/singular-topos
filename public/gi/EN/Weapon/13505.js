@@ -1,0 +1,19 @@
+// Auto Generated
+
+var _WeaponAffixPConfig_ = {
+    "113505": {
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "On hit, increases ATK by <color style='color:#99FFFF;'>3.2%</color> / <color style='color:#99FFFF;'>3.9%</color> / <color style='color:#99FFFF;'>4.6%</color> / <color style='color:#99FFFF;'>5.3%</color> / <color style='color:#99FFFF;'>6%</color>  for 6s. Max 7 stacks. This effect can only occur once every 0.3s. While in possession of the maximum possible stacks, DMG dealt is increased by <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>15%</color> / <color style='color:#99FFFF;'>18%</color> / <color style='color:#99FFFF;'>21%</color> / <color style='color:#99FFFF;'>24%</color> ."
+                ]
+            }
+        }
+    }
+}
+
+var weapon_story_cache_ = {
+    "193505": [
+        "<br>At Liyue's foundation, monsters and gods still ruled the seas.<br>In fear the forebears lived, and fought the sea with all they could muster.<br><br>As spring turned to fall and back again for many an eon, a behemoth arose that dominated the seas.<br>Even the Geo Archon's Geo Whale could not triumph against it.<br><br>The people of Liyue called it \"Baqiu,\" a beast without rival even in the deepest depths of the ocean abyss.<br>Its enormous waves would wash away entire settlements.<br><br>So the Geo Archon fashioned a black kite by hand with jade and stones.<br><br>The stone bird took to the unbound skies once forged.<br>Into the heart of the ocean it dove, into the battlefield with the behemoth and the whale.<br>Into the depths of the sea the behemoth sank, there to stay forever.<br>Released from its thundering roars were the people of Liyue.<br>"
+    ]
+}

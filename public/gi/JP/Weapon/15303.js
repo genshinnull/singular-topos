@@ -1,0 +1,19 @@
+// Auto Generated
+
+var _WeaponAffixPConfig_ = {
+    "115303": {
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "敵を倒したとき、HPを <color style='color:#99FFFF;'>8%</color> / <color style='color:#99FFFF;'>10%</color> / <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>14%</color> / <color style='color:#99FFFF;'>16%</color> 回復する。"
+                ]
+            }
+        }
+    }
+}
+
+var weapon_story_cache_ = {
+    "195303": [
+        "<br>A recurve bow exquisitely made from wood, bones, and animal tendons.<br>In the hands of a masterful archer, it can shoot down eagles in flight.<br>It is the pride of a hunter, and proof of mastery.<br>Pity the innocent eagles."
+    ]
+}

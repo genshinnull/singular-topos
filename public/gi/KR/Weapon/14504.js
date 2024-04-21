@@ -1,0 +1,19 @@
+// Auto Generated
+
+var _WeaponAffixPConfig_ = {
+    "114504": {
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "보호막 강화 효과가 <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>25%</color> / <color style='color:#99FFFF;'>30%</color> / <color style='color:#99FFFF;'>35%</color> / <color style='color:#99FFFF;'>40%</color>  증가한다. 공격 명중 후 공격력이 <color style='color:#99FFFF;'>4%</color> / <color style='color:#99FFFF;'>5%</color> / <color style='color:#99FFFF;'>6%</color> / <color style='color:#99FFFF;'>7%</color> / <color style='color:#99FFFF;'>8%</color>  증가한다. 지속 시간: 8초. 최대 중첩수: 5회. 해당 효과는 0.3초마다 1번 발동한다. 또한 보호막 존재 시 해당 효과의 공격력 증가 효과가 100% 증가한다"
+                ]
+            }
+        }
+    }
+}
+
+var weapon_story_cache_ = {
+    "194504": [
+        "<br>\"This is the mark of our pledge, and it is also my challenge to you.\"<br>\"All my wisdom is hidden within this stone dumbbell.\"<br>He remembers meeting the young woman with the billowing sleeves, remembers the way she acted solemn, yet seemed joyful when she presented him this token.<br>What a silly notion. There was no formal contract between them. They were merely two people walking the same path for their own reasons...<br>But he remembers the scene of their first meeting anyway, when the Glaze Lilies were still in abundant bloom.<br>He also remembers those words she spoke at the end — again, amid the Glaze Lilies.<br><br>\"Those little people are as small and fragile as dust.\"<br>\"Because they are so small, they know not when they will lose their lives to disaster or strife, and so they are afraid.\"<br>\"Because they are afraid, they try so hard to become more intelligent. This I understand.\"<br>\"So I thought that since there is such a gulf between us in strength, I should use technique and wisdom instead.\"<br>\"With your brawn and my brains, this city would surely become a great one.\"<br>Her final smile was a lonely one, even as her form dissolved into the finest dust.<br>\"It seems that our journey together has come to an end. As for that stone dumbbell, forget about it, would you?\"<br><br>\"This is the mark of our pledge, and it is also my challenge to you.\"<br>\"All my wisdom is hidden within this stone dumbbell.\"<br>\"If you can unlock it—\"<br>Many years passed, and he was never able to unlock that dumbbell, nor would he ever learn what might have followed that sentence.<br>Over the years, the wild Glaze Lilies, too, dwindled till at last they were no more.<br>"
+    ]
+}

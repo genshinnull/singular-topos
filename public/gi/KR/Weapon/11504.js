@@ -1,0 +1,19 @@
+// Auto Generated
+
+var _WeaponAffixPConfig_ = {
+    "111504": {
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "보호막 강화 효과가 <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>25%</color> / <color style='color:#99FFFF;'>30%</color> / <color style='color:#99FFFF;'>35%</color> / <color style='color:#99FFFF;'>40%</color>  증가한다. 공격 명중 후 공격력이 <color style='color:#99FFFF;'>4%</color> / <color style='color:#99FFFF;'>5%</color> / <color style='color:#99FFFF;'>6%</color> / <color style='color:#99FFFF;'>7%</color> / <color style='color:#99FFFF;'>8%</color>  증가한다. 지속 시간: 8초. 최대 중첩수: 5회. 해당 효과는 0.3초마다 1번 발동한다. 또한 보호막 존재 시 해당 효과의 공격력 증가 효과가 100% 증가한다"
+                ]
+            }
+        }
+    }
+}
+
+var weapon_story_cache_ = {
+    "191504": [
+        "<br>In the distant past, when the gods and spirits walked the land,<br>When all the land was in turmoil, people must have asked such questions...<br>\"Please tell me: where have my lover and children gone?\"<br>\"When will those who have departed return to us?\"<br>\"O great lord, how long will these horrific times persist?\"<br><br>Even the hearts of people hewn from the hardest bedrock would crack and break from the pain.<br>Even the eyes of those who remained silent, stoic in their unswerving faith in their gods, would begin to smolder.<br>Even if they did not ask such questions, their hearts would make the sounds.<br><br>The ruler of Geo thus put forth his might and carved a long blade from a pure slab of golden Cor Lapis.<br>With a single slice, he cut a corner clean off a mountain, and upon it he swore a most solemn oath to the people—<br>Those scattered, he would gather — and those who broke the contract, he would punish.<br>Those who had lost their loved ones, those robbed of their possessions, those deprived of justice — they would receive recompense.<br><br>Perhaps this is but one of the many tales that shroud the ancient land of Liyue.<br>But the solemn oath that Rex Lapis swore is nonetheless at work within it.<br>To break a contract is to make an enemy of this land where gods once ruled,<br>And sooner or later, the mountain Rex Lapis cut will fall upon those who break contracts—<br><br>A legend still circulates, saying that this weapon's true owner will one day return to walk among mortals.<br>Then, this sword will once again gleam gold, and its light will cut through the greatest of this world's injustices...<br>Just as it did when Rex Lapis made his solemn oath before the people.<br>"
+    ]
+}

@@ -1,0 +1,19 @@
+// Auto Generated
+
+var _WeaponAffixPConfig_ = {
+    "113414": {
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "元素战技造成的伤害提升 <color style='color:#99FFFF;'>6%</color> / <color style='color:#99FFFF;'>7.5%</color> / <color style='color:#99FFFF;'>9%</color> / <color style='color:#99FFFF;'>10.5%</color> / <color style='color:#99FFFF;'>12%</color> 。元素战技命中后，角色流失3点元素能量，并在此后的6秒内，每2秒恢复 <color style='color:#99FFFF;'>3</color> / <color style='color:#99FFFF;'>3.5</color> / <color style='color:#99FFFF;'>4</color> / <color style='color:#99FFFF;'>4.5</color> / <color style='color:#99FFFF;'>5</color> 点元素能量。该效果每10秒至多触发一次，角色处于队伍后台也能触发。"
+                ]
+            }
+        }
+    }
+}
+
+var weapon_story_cache_ = {
+    "193414": [
+        "<br>由喜多院文宗为了自己的枪法设计的异形战枪。<br>在外行的手中，特异的配重会使操纵十分困难。<br>但在会用的人手中，能发挥格外强大的破坏力。<br><br>喜多院在遥远的过去，原本是诛灭「祟神」的家系，<br>也在过去的诸多世代中，担任着「八酝守」的责任。<br><br>在过去的历史中，稻妻土地上曾经流传有一首童谣：<br>「大手门荒泷、胤之岩藏、长蛇喜多院、雾切高岭」<br>来形容如同欃枪般，曾经一度照亮大地的耀眼武人。<br>其中原本有许多其他名字，但都随着历史被抹去了。<br>常年身为樊篱诛杀妖邪者，难免会饮下瘴晦的污血。"
+    ]
+}

@@ -1,0 +1,19 @@
+// Auto Generated
+
+var _WeaponAffixPConfig_ = {
+    "114416": {
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "10초마다 아래의 효과가 발생한다: 장착한 캐릭터 원소 마스터리의 <color style='color:#99FFFF;'>24%</color> / <color style='color:#99FFFF;'>30%</color> / <color style='color:#99FFFF;'>36%</color> / <color style='color:#99FFFF;'>42%</color> / <color style='color:#99FFFF;'>48%</color> 만큼 해당 캐릭터의 공격력이 증가하고, 해당 증가량의 30%만큼 근처 파티 내 다른 캐릭터의 공격력이 증가한다. 지속 시간: 12초. 동명의 무기를 여러 개 장착 시 해당 효과는 중첩이 가능하다. 캐릭터가 대기 상태일 때도 발동된다"
+                ]
+            }
+        }
+    }
+}
+
+var weapon_story_cache_ = {
+    "194416": [
+        "<br>This story takes place thousands of years ago, in an era after the foolish God-King was buried by the sandstorms.<br>The wandering prince, having lost his kingdom, retreated into the cascading rainforest, surrounded by the tranquil moonlight.<br>He had come here with the ambition to conquer new lands, but ended up being pursued by the huntress with the white bow,<br>And thus did the dejected wanderer come to be trapped by vine branches and, in the cold moonlight, he heard the low growls of the tiger around him.<br><br>\"The rainforest trail road was so treacherous that mortals could only tell the way ahead by the moonlight breaking through the leaves.\"<br>\"The flickering evening stars lit the wanderer's way but also lured him into a deadly trap.\"<br>\"The huntress darted through the deepwood with her white bow, driving this intruder away time and again.\"<br>\"Together with the ancient tiger and its roar, she gave the order for his expulsion, but did not take his life.\"<br><br>The old blind poet repeated the story of the wandering prince in a cracked, hoarse voice.<br>Even though he had lost his eyes long ago, he still unconsciously looked at the evening star that lay next to the bright moon.<br>The flickering star of the night had led the wanderer toward new hope, but also to a dead end,<br><br>And years later, when the wanderer who had nothing to lose faced death, he had to make a choice...<br>When the teachings of death were whispered in his ear, he finally realized the meaning of the warning...<br><br>\"You belong to neither the forest nor death, so stay far from the king's palace.\"<br>\"If you cherish life and memory still, do not go deep into the dark and dangerous lands.\"<br><br>\"Stop repeating those silly words...\"<br>\"If my wandering fate leads me to the moon-white bow, and if the evening stars foretell my end,\"<br>\"Well then! I would rather accept my fate than die pursuing a falcon.\""
+    ]
+}

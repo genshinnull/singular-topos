@@ -1,0 +1,19 @@
+// Auto Generated
+
+var _WeaponAffixPConfig_ = {
+    "113409": {
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "通常攻撃と重撃が敵に命中した時、 <color style='color:#99FFFF;'>60%</color> / <color style='color:#99FFFF;'>70%</color> / <color style='color:#99FFFF;'>80%</color> / <color style='color:#99FFFF;'>90%</color> / <color style='color:#99FFFF;'>100%</color> の確率で敵の上に恒氷晶核が作られ落下し、攻撃力の <color style='color:#99FFFF;'>80%</color> / <color style='color:#99FFFF;'>95%</color> / <color style='color:#99FFFF;'>110%</color> / <color style='color:#99FFFF;'>125%</color> / <color style='color:#99FFFF;'>140%</color> の範囲ダメージを与える。敵が氷元素の影響を受けている場合、攻撃力の <color style='color:#99FFFF;'>200%</color> / <color style='color:#99FFFF;'>240%</color> / <color style='color:#99FFFF;'>280%</color> / <color style='color:#99FFFF;'>320%</color> / <color style='color:#99FFFF;'>360%</color> のダメージを与える。この効果は10秒毎に1回のみ発動可能。"
+                ]
+            }
+        }
+    }
+}
+
+var weapon_story_cache_ = {
+    "193409": [
+        "<br>He had a very, very long dream...<br><br>He dreamed that he and everyone else had gone on a long, long journey,<br>Into a land where green grass grew, and where soulful songs were sung.<br>He dreamed that he sang along with the gentle people of this land,<br>And danced in the skies with a dragon as beauteous as a jewel.<br><br>When he opened his eyes, he was in the sky above a mountain swept by roaring snowstorms.<br>The green, tranquil land had already been painted crimson by fire and blood,<br>And the song of that sky-blue bard's lyre was almost drowned in the howling tumult.<br>And that bejeweled, lovely dragon, like a tender lover,<br>Had now pierced his neck through with its sharp fangs.<br><br>\"Farewell, Mother! My journey is ended.\"<br>\"I shall sleep beneath this white, shining silver... and perhaps this, too, is good.\"<br>\"Farewell, O lovely bard! And farewell, O lovely dragon!\"<br>\"Would that we had met in a different time and place,\"<br>\"To meet, to sing and dance together!\"<br>So he thought most sincerely as he lay dying.<br><br>\"Now then, this great blessing that pulses through my veins,\"<br>\"And the lovely sight of the dark universe that gave me birth...\"<br>\"They are now yours to inherit.\"<br>"
+    ]
+}

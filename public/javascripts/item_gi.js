@@ -322,11 +322,11 @@ $(function () {
     }
 
     $('body').on('click', '.item-jump', function () {
-        window.open(`item/${$(this).attr('data-id')}`)
+        window.open(`/gi/item/${$(this).attr('data-id')}`)
     })
 
     $('body').on('click', '.avatar-jump', function () {
-        window.open(`char/${$(this).attr('data-id')}`)
+        window.open(`/gi/char/${$(this).attr('data-id')}`)
     })
 
 })

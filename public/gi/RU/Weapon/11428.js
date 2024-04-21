@@ -1,0 +1,19 @@
+// Auto Generated
+
+var _WeaponAffixPConfig_ = {
+    "111428": {
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "Если у экипированного персонажа нет архэ, при попадании обычной атакой, заряженной атакой или атакой в падении происходит энергетический взрыв пневмы или усии, который наносит урон в <color style='color:#99FFFF;'>160%</color> / <color style='color:#99FFFF;'>200%</color> / <color style='color:#99FFFF;'>240%</color> / <color style='color:#99FFFF;'>280%</color> / <color style='color:#99FFFF;'>320%</color>  силы атаки. Эффект может возникнуть один раз в 12 сек. Тип энергетического взрыва зависит от текущего типа Меча Нарциссенкрейца."
+                ]
+            }
+        }
+    }
+}
+
+var weapon_story_cache_ = {
+    "191428": [
+        "<br>Travels are full of meetings and partings.<br>Perhaps the only trusty and inseparable companions of a Traveler,<br>Are the sword in their hand and the dream in their heart.<br><br>Before growing old, the eternal Traveler shall pass through many worlds.<br>Leaving behind naught but stories beyond count and a slightly brighter future."
+    ]
+}

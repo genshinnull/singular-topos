@@ -1,0 +1,19 @@
+// Auto Generated
+
+var _WeaponAffixPConfig_ = {
+    "111401": {
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "攻击造成暴击时，有 <color style='color:#99FFFF;'>60%</color> / <color style='color:#99FFFF;'>70%</color> / <color style='color:#99FFFF;'>80%</color> / <color style='color:#99FFFF;'>90%</color> / <color style='color:#99FFFF;'>100%</color> 的几率产生少量元素微粒，能为角色恢复6点元素能量。该效果每 <color style='color:#99FFFF;'>12</color> / <color style='color:#99FFFF;'>10.5</color> / <color style='color:#99FFFF;'>9</color> / <color style='color:#99FFFF;'>7.5</color> / <color style='color:#99FFFF;'>6</color> 秒只能触发一次。"
+                ]
+            }
+        }
+    }
+}
+
+var weapon_story_cache_ = {
+    "191401": [
+        "<br>西风骑士团的制式长剑，通常需要经过团长和教会的双重通过才能获批配发。<br>通过研究维持蒙德的神风，蒙德的工匠学者在元素亲和的道路上取得了成果。<br>这把轻快的剑因此不但是西风骑士的殊荣，也是蒙德卫士勤奋和技术的结晶。<br>通过它能轻易导出元素力量。谨记，此剑的锋利是为了守护，而非杀伤。<br><br>传承至今的西风剑术来自光之狮艾伦德林的影子，被称为幼狼的鲁斯坦。<br>传说他能将落下的雨水一一斩落，舞剑产生的风能切断蔷薇，熄灭火把。<br>这或多或少体现了西风剑术的性格：轻、快、精准，以此守护蒙德和平。<br><br>二十七岁时，鲁斯坦获授「幼狼」之名。<br>依照西风骑士团的传统，被授予狮子或狼之名的骑士，<br>将有一日成为引领众多骑士，竭力守护蒙德的大团长。<br>但永远恪守职责，一切为了蒙德的他没能活到那一天。<br><br>鲁斯坦创造的剑术，没有人能达到他过去曾有的高度。<br>但他的热诚与守护之心，却实实在在地传承到了今天。<br>"
+    ]
+}

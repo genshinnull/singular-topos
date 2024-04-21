@@ -1,0 +1,19 @@
+// Auto Generated
+
+var _WeaponAffixPConfig_ = {
+    "111301": {
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "对处于水元素或冰元素影响下的敌人，造成的伤害提高 <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>15%</color> / <color style='color:#99FFFF;'>18%</color> / <color style='color:#99FFFF;'>21%</color> / <color style='color:#99FFFF;'>24%</color> 。"
+                ]
+            }
+        }
+    }
+}
+
+var weapon_story_cache_ = {
+    "191301": [
+        "<br>折叠多次锻打而成的坚韧钢材，<br>色泽暗淡，闪烁着冰冷的光泽。<br>曾属于著名冒险家。见识过大地的广袤深邃，<br>斩断过魔物的钢骨，也曾与贼匪的刀剑相交。<br>但在最后，<br>为了少女，他放弃了广袤的大地、深邃的天，<br>协会的同伴，以及冰冷钢铁锻铸的可靠老友。<br>"
+    ]
+}

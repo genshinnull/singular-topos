@@ -1,0 +1,19 @@
+// Auto Generated
+
+var _WeaponAffixPConfig_ = {
+    "115416": {
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "队伍中所有角色的元素能量上限的总和，每1点能使装备此武器的角色的元素爆发造成的伤害提高 <color style='color:#99FFFF;'>0.12%</color> / <color style='color:#99FFFF;'>0.15%</color> / <color style='color:#99FFFF;'>0.18%</color> / <color style='color:#99FFFF;'>0.21%</color> / <color style='color:#99FFFF;'>0.24%</color> ，通过这种方式，元素爆发造成的伤害至多提高 <color style='color:#99FFFF;'>40%</color> / <color style='color:#99FFFF;'>50%</color> / <color style='color:#99FFFF;'>60%</color> / <color style='color:#99FFFF;'>70%</color> / <color style='color:#99FFFF;'>80%</color> 。"
+                ]
+            }
+        }
+    }
+}
+
+var weapon_story_cache_ = {
+    "195416": [
+        "<br>曾为海祇岛巫女曚云所操使的长弓，<br>如月光中的潮尖浪花一般洁白明丽。<br><br>巫女以远海妖兽为友朋，为海祇的泡沫之梦与雷云相搏，<br>共心仪无间的同伴肆行波涛，在船艏激起的浪花间隐现…<br>追随海祇前往无归之途，最终共同步入惨烈的灭亡境地。<br><br>「海祇大御神大人挑起的争战，或许从开始就注定无果了。」<br>「但只要能留下记忆、种下『牺牲』之种，或许也值得吧。」<br><br>过去的歌曲曾经赞咏她曾与「海御前」身为海祇双子的默契，<br>描绘她们沐浴在船艏激起的浅白浪花中，挽弓与提枪的形姿…<br>遥远的歌儿回溯着她曾与年轻的「东山王」乘海兽夜游之事，<br>重叙着她曾向勇者诉说的破碎明日，与温柔悲伤的耳畔呢喃…<br><br>在波澜平静的日子里，巫女双子曾一起同深海的巨鲸的合唱，<br>述说渊下的惨淡白夜与漆黑常夜、大御神与灼灼发光的玉枝。<br>她曾在月下与那名除了气力别无所长的鲁莽少年如对鱼嬉闹…<br><br>「待我带回传说中那大妖天狗的面具，阿姐可一定要如约完成未竟之事。」<br><br>「好呀。若你到时还是满口妄言，我便命巨鲸扬起大浪，洗洗你的嘴巴。」<br>"
+    ]
+}

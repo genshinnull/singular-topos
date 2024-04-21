@@ -1,0 +1,19 @@
+// Auto Generated
+
+var _WeaponAffixPConfig_ = {
+    "114302": {
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "キャラを切り替えると、次に登場するキャラの攻撃力+ <color style='color:#99FFFF;'>24%</color> / <color style='color:#99FFFF;'>30%</color> / <color style='color:#99FFFF;'>36%</color> / <color style='color:#99FFFF;'>42%</color> / <color style='color:#99FFFF;'>48%</color> 、継続時間10秒。20秒に1回のみ発動可能。"
+                ]
+            }
+        }
+    }
+}
+
+var weapon_story_cache_ = {
+    "194302": [
+        "<br>Five Heroes embarked on a journey to slay the evil dragon.<br>For honor, the master swordsman.<br>For research, the knowledgeable sorceress.<br>For bounty, the swashbuckling mercenary.<br>For vengeance, the deadeye marksman.<br>For stories, the grand novelist.<br>A lotus proceeds from my mouth and flowers bloom on the page. My words are wise and clear and my thoughts are sharp like lightning.<br>I joined this party because I couldn't find a job, and anybody can be a copywriter.<br>But I'm no writer, just a regular fellow in his mid twenties without an honest job.<br>"
+    ]
+}

@@ -1,0 +1,19 @@
+// Auto Generated
+
+var _WeaponAffixPConfig_ = {
+    "115416": {
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "チーム全員の元素エネルギー上限の合計を基に、元素爆発ダメージをアップさせる。1ポイントにつき、装備したキャラクターの元素爆発ダメージ+ <color style='color:#99FFFF;'>0.12%</color> / <color style='color:#99FFFF;'>0.15%</color> / <color style='color:#99FFFF;'>0.18%</color> / <color style='color:#99FFFF;'>0.21%</color> / <color style='color:#99FFFF;'>0.24%</color> 。この方法でアップできる元素爆発ダメージは最大 <color style='color:#99FFFF;'>40%</color> / <color style='color:#99FFFF;'>50%</color> / <color style='color:#99FFFF;'>60%</color> / <color style='color:#99FFFF;'>70%</color> / <color style='color:#99FFFF;'>80%</color> まで。"
+                ]
+            }
+        }
+    }
+}
+
+var weapon_story_cache_ = {
+    "195416": [
+        "<br>The longbow once used by the Watatsumi shrine maiden Mouun,<br>It shines as pure white as the seafoam at the tip of a moonlit wave.<br><br>The shrine maiden was friends with the monsters of distant seas, and together they did battle against the thundering clouds for the sake of Watatsumi's transient dream.<br>The bosom companions rode the waves as one, looming ever in the spray created by the bows of ships...<br>On and on they went, pursuing the path of no return that Watatsumi was now on until they went together to the land of their tragic obliteration.<br><br>\"Perhaps it is true that Lord Watatsumi Omikami's war was doomed from the start.\"<br>\"But as long as we leave these memories behind, as long as we sow the seeds of sacrifice, this might all be worth it.\"<br><br>The songs of the past eulogize the tacit bond she shared with \"Umigozen\" as twins born of Watatsumi,<br>And depict them, bow drawn and spear raised, bathing in the wave-spray of a ship's bow...<br>These distant songs recount how she rode with Touzannou upon the back of a sea creature in the night,<br>The broken tomorrows she whispered of, gently and mournfully, into the hero's ear...<br><br>In yet peaceful days, the twins once sang in chorus with the great whale of the deep sea,<br>Telling of dismal days spent in the depths and the dark ever-night, and of Omikami and the radiant jade branches.<br>She once frolicked with that reckless young man, whose only strength was his strength...<br><br>\"Once I bring that legendary Great Tengu's mask back, you have to keep our promise and finish that business.\"<br><br>\"Sure, and if you're still so full of crap then, I'll get a whale to raise a wave large enough to wash that potty mouth of yours clean.\"<br>"
+    ]
+}

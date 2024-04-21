@@ -1,0 +1,19 @@
+// Auto Generated
+
+var _WeaponAffixPConfig_ = {
+    "112402": {
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "受到伤害时，生成一个伤害吸收量等同于生命值上限 <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>23%</color> / <color style='color:#99FFFF;'>26%</color> / <color style='color:#99FFFF;'>29%</color> / <color style='color:#99FFFF;'>32%</color> 的护盾，持续10秒或直到护盾失效,每 <color style='color:#99FFFF;'>45</color> / <color style='color:#99FFFF;'>45</color> / <color style='color:#99FFFF;'>45</color> / <color style='color:#99FFFF;'>45</color> / <color style='color:#99FFFF;'>45</color> 秒只能触发一次。角色处于护盾庇护下时，造成的伤害提升 <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>15%</color> / <color style='color:#99FFFF;'>18%</color> / <color style='color:#99FFFF;'>21%</color> / <color style='color:#99FFFF;'>24%</color> 。"
+                ]
+            }
+        }
+    }
+}
+
+var weapon_story_cache_ = {
+    "192402": [
+        "<br>奇异的粗重大剑，剑身上却装有华丽而精致的时钟。<br>伴随着清脆的机关咬合声，为同行者的奏乐与战斗做节拍。<br>乐团解散后，大剑被浸在酸水中，使其中的机关齿轮锈死。<br>尽管如此，如今仍是致命的兵器。<br><br>与流浪乐团同行的叛逆者名为克留兹理德，曾是劳伦斯家族中的一员。<br>在那个时代，学者与诗人并不谱史，因为旧贵族不爱觉察自己的堕落。<br>因此，他挥舞手中的剑时，剑中之钟奏响时，旧贵族才会格外胆寒。<br><br>起事失败后，克留兹理德的处分方式不明，或许从侧面印证了他的显贵出身。<br>传说他被贬黜后，怀着亡没同僚的遗志，建起了致力于推翻贵族的地下组织，<br>并在来自遥远西方的异国角斗奴的起义中鼎力相助。<br><br>在过去，更有茶余饭后的闲谈认为，克留兹理德的组织一直在工作，<br>为了守护蒙德，为西风骑士团做那些骑士不应当做的事情，<br>传说，就连「幼狼」鲁斯坦也背着大团长经营这无名组织…<br>"
+    ]
+}

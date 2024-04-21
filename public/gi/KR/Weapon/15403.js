@@ -1,0 +1,19 @@
+// Auto Generated
+
+var _WeaponAffixPConfig_ = {
+    "115403": {
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "원소전투 스킬로 피해를 줄 때 <color style='color:#99FFFF;'>40%</color> / <color style='color:#99FFFF;'>50%</color> / <color style='color:#99FFFF;'>60%</color> / <color style='color:#99FFFF;'>70%</color> / <color style='color:#99FFFF;'>80%</color> 의 확률로 해당 스킬의 재발동 대기시간이 초기화된다. 해당 효과는 <color style='color:#99FFFF;'>30</color> / <color style='color:#99FFFF;'>26</color> / <color style='color:#99FFFF;'>22</color> / <color style='color:#99FFFF;'>19</color> / <color style='color:#99FFFF;'>16</color> 초마다 1회만 발동한다"
+                ]
+            }
+        }
+    }
+}
+
+var weapon_story_cache_ = {
+    "195403": [
+        "<br>On the cliff facing the eastern sea, the ancestors worshiped the masters of Time and Anemo together.<br>The two are intimately related, as expressed in the saying, \"Anemo brings stories while Time nurtures them.\"<br>This bow tells the story of the pioneers and the hardships they went through.<br>It used to be a prop with an immobile bowstring, but the string became both flexible and sturdier with the passage of time.<br><br>This bow was once the property of the proud Lawrence Clan.<br>In the far-flung past, they used it to reenact their clan's brave victory over the frozen wilderness.<br><br>The first act of the ceremony told the tale of their forebears conquering the land through their wisdom and strength.<br>Over their long history, though this ceremony was lost, they continued to play the same role.<br><br>But this role became corrupted. Gradually, their view of themselves shifted from conquerors, to overlords, to kings.<br>Gradually, they strayed onto the path of depravity, and lost the affection of Mondstadt's winds.<br>"
+    ]
+}

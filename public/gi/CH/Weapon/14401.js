@@ -1,0 +1,19 @@
+// Auto Generated
+
+var _WeaponAffixPConfig_ = {
+    "114401": {
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "攻击造成暴击时，有 <color style='color:#99FFFF;'>60%</color> / <color style='color:#99FFFF;'>70%</color> / <color style='color:#99FFFF;'>80%</color> / <color style='color:#99FFFF;'>90%</color> / <color style='color:#99FFFF;'>100%</color> 的几率产生少量元素微粒，能为角色恢复6点元素能量。该效果每 <color style='color:#99FFFF;'>12</color> / <color style='color:#99FFFF;'>10.5</color> / <color style='color:#99FFFF;'>9</color> / <color style='color:#99FFFF;'>7.5</color> / <color style='color:#99FFFF;'>6</color> 秒只能触发一次。"
+                ]
+            }
+        }
+    }
+}
+
+var weapon_story_cache_ = {
+    "194401": [
+        "<br>西风骑士团的魔法学者间流传的秘典，记载着他们的集体智慧。<br>书上镶嵌了元素积聚凝成的结晶玉，正是西风秘典稀少的原因。<br>不是因为此种结晶珍贵。是因为西风秘典需要由学者亲手制作。<br>只有真正掌握了元素的奥妙的学者，才能炼制出这种结晶宝玉。<br><br>自骑士团建立，晨曦骑士莱艮芬德将旧贵族的室内浴场改造成书库以来，<br>无数诗人、学者、旅人的贡献，使如今的蒙德坐拥着北大陆最大的馆藏。<br>毕竟，歌声随风而去，美酒酣畅一时。只有故事与知识，是永久闪耀的。<br><br>其实如今的图书馆，只有它鼎盛时期六分之一的规模。<br>因为在「秋分大火」事件中，图书馆曾经不幸被烧毁。<br><br>在图书馆的地下室，有一对坚固的杨木大门。<br>据说大火也没能熏黑，早在图书馆建立之前，<br>早在骑士团建立之前就矗立在此的那对木门。<br>骑士团官方对外宣称那是禁书区。<br>但据说，其中藏着更幽邃的秘密…"
+    ]
+}

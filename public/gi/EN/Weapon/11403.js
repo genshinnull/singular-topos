@@ -1,0 +1,19 @@
+// Auto Generated
+
+var _WeaponAffixPConfig_ = {
+    "111403": {
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "After damaging an opponent with an Elemental Skill, the skill has a <color style='color:#99FFFF;'>40%</color> / <color style='color:#99FFFF;'>50%</color> / <color style='color:#99FFFF;'>60%</color> / <color style='color:#99FFFF;'>70%</color> / <color style='color:#99FFFF;'>80%</color>  chance to end its own CD. Can only occur once every <color style='color:#99FFFF;'>30</color> / <color style='color:#99FFFF;'>26</color> / <color style='color:#99FFFF;'>22s</color> / <color style='color:#99FFFF;'>19</color> / <color style='color:#99FFFF;'>16s</color> ."
+                ]
+            }
+        }
+    }
+}
+
+var weapon_story_cache_ = {
+    "191403": [
+        "<br>On the cliff facing the eastern sea, the ancestors worshiped the masters of Time and Anemo together.<br>The two are intimately related, as expressed in the saying, \"Anemo brings stories while Time nurtures them.\"<br>This sword tells the story of protection to show the courage to protect.<br>Originally just a prop, its blade was sharpened by the passage of time.<br><br>This sword once belonged to the kindly Gunnhildr Clan.<br>In sacrificial ceremonies, they would enact the defense of Mondstadt.<br><br>There were three acts in the ceremony dedicated to the winds of time.<br>The final act told a tale of the protection of Mondstadt, of life, and of freedom.<br><br>The ceremony and its history have now been lost.<br>But the Gunnhildr Clan continues to act as guardians of Mondstadt to this day.<br>"
+    ]
+}

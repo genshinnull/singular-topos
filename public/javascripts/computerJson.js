@@ -519,13 +519,13 @@ var computer_ = {
                 "RU": "Созвездия"
             },
             {
-                "CH": "伤害信息",
-                "EN": "Damage Data",
-                "RU": "Данные об уроне"
+                "CH": "聚焦更新",
+                "EN": "Track Updates",
+                "RU": "Журнал изменений"
             },
             {
                 "CH": "深度信息",
-                "EN": "In-Depth Data",
+                "EN": "Advanced Data",
                 "RU": "Подробные данные"
             },
             {
@@ -647,6 +647,13 @@ var computer_ = {
                 "RU": "Attack Type"
             }
         ],
+        "Live_Name": {
+            "CH": "正式",
+            "EN": "Live",
+            "JP": "公式版",
+            "KR": "공식 버전",
+            "RU": "чиновник"
+        },
         "Avatar_Data_Ball": {
             "CH": "<color style='color:#dddddd;'>ⓘ</color> 元素微粒",
             "EN": "<color style='color:#dddddd;'>ⓘ</color> Particle Generation",

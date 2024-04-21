@@ -170,7 +170,7 @@ schedule {
 .a_section_small_2,
 .a_section_small_3,
 .a_section_small_4 {
-    width: 94.7%;
+    width: calc(100% - 16px);
     display: inline-block;
     border-radius: 10px;
     background-color: #27363E;
@@ -757,12 +757,20 @@ schedule {
     .a_section_head span {
         font-size: 19px;
     }
-    .a_section_small_3 {
-        width: 46%;
+    .a_section {
+        width: calc(100% - 24px);
     }
 
-    .a_section_small_4 {
-        width: 94.7%;
+    .a_section_small {
+        width: calc(100% - 24px);
+    }
+
+    .a_section_small_1 {
+        width: calc(100% - 24px);
+    }
+
+    .a_section_small_2 {
+        width: calc(100% - 24px);
     }
 
     .gacha {
@@ -904,28 +912,21 @@ schedule {
     .mon_head schedule, .skill_phase schedule {
         font-size: 16px;
     }
-    .a_section_small {
-        width: 46%;
+    
+    .a_section {
+        width: calc(100% - 32px);
     }
 
-    .a_section_smallsmall {
-        width: 30%;
+    .a_section_small {
+        width: calc(50% - 24px);
     }
 
     .a_section_small_1 {
-        width: 36%;
+        width: calc(40% - 24px);
     }
 
     .a_section_small_2 {
-        width: 56%;
-    }
-
-    .a_section_small_3 {
-        width: 30%;
-    }
-
-    .a_section_small_4 {
-        width: 30%;
+        width: calc(60% - 24px);
     }
 
     .mon_head schedule {

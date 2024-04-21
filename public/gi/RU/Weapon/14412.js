@@ -1,0 +1,19 @@
+// Auto Generated
+
+var _WeaponAffixPConfig_ = {
+    "114412": {
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "Попадания обычной или заряженной атакой имеют <color style='color:#99FFFF;'>60%</color> / <color style='color:#99FFFF;'>70%</color> / <color style='color:#99FFFF;'>80%</color> / <color style='color:#99FFFF;'>90%</color> / <color style='color:#99FFFF;'>100%</color>  шанс создать над противником ледяной кристалл и уронить его, нанося <color style='color:#99FFFF;'>80%</color> / <color style='color:#99FFFF;'>95%</color> / <color style='color:#99FFFF;'>110%</color> / <color style='color:#99FFFF;'>125%</color> / <color style='color:#99FFFF;'>140%</color>  урона силы атаки по площади. Если противник имеет эффект Крио, то наносит ему <color style='color:#99FFFF;'>200%</color> / <color style='color:#99FFFF;'>240%</color> / <color style='color:#99FFFF;'>280%</color> / <color style='color:#99FFFF;'>320%</color> / <color style='color:#99FFFF;'>360%</color>  урона силы атаки. Может возникнуть раз в 10 сек."
+                ]
+            }
+        }
+    }
+}
+
+var weapon_story_cache_ = {
+    "194412": [
+        "<br>When the daughter of the priestess of Vindagnyr was born beneath this white tree,<br>The kingdom in the verdant mountain was filled with joy when she received her blessing.<br><br>Surely, the blessing of Sal Vindagnyr would be everlasting,<br>Just as the undying silver-white tree whose roots pierced the earth.<br>That was the hope of those who wrote the annals of that mountain kingdom.<br>Those who had recorded the tales of countless people and events believed this in their hearts,<br>That the beauty and skill of their princess would be as eternal and pure as the moonlight.<br><br>When the nail that froze the world descended suddenly,<br>And that tree, too, would be shattered by it,<br>That girl took the most complete branch,<br>Thinking to breathe new life into the tree that once overshadowed a nation.<br>But in the end, the grafted life could not flourish.<br>The cutting snowstorm eventually covered the moonlight like a curtain of countless blades...<br><br>A long, long time later, yet still long ago —<br>When the deathmatch between the dragons of darkness and wind was decided at last,<br>When corrosive blood stained the ashen valley red,<br>The tree, at last, remembered that it had not died with that entombed city,<br>And it extended its greedy roots towards the warm ichor that irrigated the land.<br><br>Because a certain someone poured out a crimson essence upon it,<br>The tree that should have long died remembered its past,<br>And bore a single fruit from the coalescence of all its might...<br><br>Here, for those who dwelt in my safe shadow, for the priests who eulogized me,<br>For that lovely maiden who oft painted upon my form,<br>For all the happiness they could not possess — I enjoin them all into this crimson, icy fruit.<br><br>To the one who can render recompense upon this poisonous world shall it go,<br>And may they carry my innocent, bitter fruit as they enact justice."
+    ]
+}

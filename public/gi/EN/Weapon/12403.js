@@ -1,0 +1,19 @@
+// Auto Generated
+
+var _WeaponAffixPConfig_ = {
+    "112403": {
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "After damaging an opponent with an Elemental Skill, the skill has a <color style='color:#99FFFF;'>40%</color> / <color style='color:#99FFFF;'>50%</color> / <color style='color:#99FFFF;'>60%</color> / <color style='color:#99FFFF;'>70%</color> / <color style='color:#99FFFF;'>80%</color>  chance to end its own CD. Can only occur once every <color style='color:#99FFFF;'>30</color> / <color style='color:#99FFFF;'>26</color> / <color style='color:#99FFFF;'>22s</color> / <color style='color:#99FFFF;'>19</color> / <color style='color:#99FFFF;'>16s</color> ."
+                ]
+            }
+        }
+    }
+}
+
+var weapon_story_cache_ = {
+    "192403": [
+        "<br>On the cliff facing the eastern sea, the ancestors worshiped the masters of Time and Anemo together.<br>The two are intimately related, as expressed in the saying, \"Anemo brings stories while Time nurtures them.\"<br>The sword tells a story of war, and was used in the enactment of war tales.<br>Originally just a prop, its blade has been hardened by the passage of time.<br><br>This sword once belonged to the Imunlaukr Clan, a clan of brave and gifted warriors who fought hard and died young.<br>In sacrificial ceremonies, they would enact duels between brave warriors stained black with blood.<br><br>In the eyes of the Imunlaukr Clan, combat existed not for protection, for glory, or for gaining territory.<br>Rather, it was for the amusement of the gods, high up in the heavens, for whom little else could serve to entertain.<br>Monsters and outlaws, they fought them all the same, with no regard for whether this time they would return to their beloveds afterwards.<br>For none of that mattered. What mattered was to roar, loud and clear, in the heat of bloody battle. That was duty fulfilled.<br><br>Such hot blood running through the veins should not have been conducive to a long history for the Imunlaukr Clan.<br>For their fight was one without end, and without hope of victory.<br>And yet, as the snow slowly melted and Mondstadt began to take shape, gradually they realized: They had found something to fight for at last.<br>"
+    ]
+}

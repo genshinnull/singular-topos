@@ -48,11 +48,16 @@ container {
     display: block;
 }
 
-.content {
+.content, .content_2 {
     padding: 20px 0px 5px;
     width: 100%;
     background-color: rgba(255, 255, 255, 1);
     min-height: 600px;
+    display: block;
+}
+
+divv div {
+    margin: 15px 0;
 }
 
 popdialog {
@@ -77,12 +82,46 @@ popbody {
     max-height: calc(100% - 40px) !important
 }
 
+#back_2 {
+    margin: 0;
+    cursor: pointer;
+    background-color: white;
+    position: absolute;
+    width: calc(100%);
+    top: 0;
+    left: 0;
+    padding: 6px 0;
+    z-index: 114514;
+    display: none;
+    color: red;
+}
+#back_2 closeicon {
+    position: absolute;
+    right: 10px;
+    font-size: 24px;
+}
+#back_1 {
+    margin-top: -6px;
+    padding-top: 6px;
+    margin-bottom: 10px;
+    cursor: pointer;
+    background-color: white;
+    color: red;
+}
+
+#back_2:hover {
+    color: black;
+}
+#back_1:hover {
+    color: black;
+}
+
 .mat-pop popbody {
     overflow-x: hidden;
 }
 
 .avatar_mat {
-    margin: 9px 6px;
+    margin: 15px 10px;
     padding: 0px 6px;
     text-align: center;
     line-height: 24px;
@@ -134,17 +173,15 @@ popbody {
 
 .a_section,
 .a_section_small,
-.a_section_smallsmall,
 .a_section_small_1,
-.a_section_small_2,
-.a_section_small_3,
-.a_section_small_4 {
-    width: 94.7%;
+.a_section_small_2 {
+    width: calc(100% - 16px);
     display: inline-block;
     border-radius: 10px;
     background-color: #27363E;
     color: #DDDDDD;
     position: relative;
+    margin: 8px 0;
 }
 
 .a_section_head,
@@ -210,16 +247,17 @@ popbody {
 
 .generation schedule {
     width: auto;
-    height: 61px;
+    height: 62px;
     padding: 0px;
     border-radius: 5px;
-    border: 1px solid black;
-    margin-left: 15px;
-    margin-right: 15px;
+    border: 1.5px solid black;
+    margin-left: 5px;
+    margin-right: 5px;
 }
 
-.generation schedule:hover {
-    border: 1px solid red
+.generation schedule.active {
+    border: 1.5px solid red;
+    background-color: transparent;
 }
 
 .generation img {
@@ -301,10 +339,10 @@ button {
 }
 
 .cl_data div {
-    margin: 15px 0;
+    margin: 8px 0;
 }
 .up_data div {
-    margin: 15px 0;
+    margin: 8px 0;
 }
 
 .cl_all .a_section div {
@@ -318,9 +356,7 @@ button {
     justify-content: space-evenly;
     display: flex;
     flex-wrap: wrap;
-    margin-top: 5px;
-    padding-left: 5px;
-    padding-right: 5px;
+    margin-top: 8px;
 }
 
 .toggle_stat {
@@ -346,14 +382,16 @@ button {
     border-radius: 10px;
     background-color: #27363E;
     color: #DDDDDD;
-    width: 94.7%;
+    width: calc(100% - 16px);
+    margin: 8px 0;
 }
 
 .battle_stat {
     border-radius: 10px;
     background-color: #27363E;
     color: #DDDDDD;
-    width: 94.7%;
+    width: calc(100% - 16px);
+    margin: 8px 0;
 }
 
 .param {
@@ -379,7 +417,7 @@ button {
 }
 
 .attack_div {
-    width: 100%;
+    width: calc(100% - 20px);
     overflow-x: scroll;
     transform: rotateX(180deg);
     scrollbar-width: thin;
@@ -732,7 +770,7 @@ tr {
     padding: 14px;
     margin-top: 7px;
     margin-bottom: 13px;
-    width: calc(100% - 10px);
+    width: calc(100% - 15px);
     line-height: 2;
     background-color: #27363E;
     color: #dddddd;
@@ -863,7 +901,7 @@ schedule.selected img {
     display: flex;
     justify-content: center;
     flex-wrap: wrap;
-    width: 100%;
+    width: calc(100% - 15px);
     background-color: #27363E;
     border-radius: 8px;
     margin: 6px 0;
@@ -882,6 +920,10 @@ schedule.selected img {
     display: flex;
     flex-direction: column;
     justify-content: center;
+}
+
+.common-area-2 {
+    min-height: 1600px;
 }
 
 @media screen and (min-width: 900px) {
@@ -907,6 +949,9 @@ schedule.selected img {
 }
 
 @media screen and (min-width: 500px) and (max-width: 800px) {
+    #back_2 {
+        width: calc(100% - 10px);
+    }
     .relic-card {
         width: calc(50% - 10px)
     }
@@ -966,7 +1011,9 @@ schedule.selected img {
     }
 
     .generation schedule {
-        height: 71px;
+        height: 72px;
+        margin-left: 10px;
+        margin-right: 10px;
     }
 
     .showtop {
@@ -981,7 +1028,7 @@ schedule.selected img {
         font-size: 16px;
     }
 
-    .content {
+    .content, .content_2 {
         padding: 20px 0px 10px;
     }
 
@@ -1015,7 +1062,6 @@ schedule.selected img {
     }
 
     .avatar_mat {
-        margin: 9px 6px;
         padding: 0px 9px;
         line-height: 27px;
     }
@@ -1082,12 +1128,28 @@ schedule.selected img {
         width: 10%
     }
 
-    .a_section_small_3 {
-        width: 46%;
+    .battle_desc {
+        width: calc(100% - 24px);
     }
 
-    .a_section_small_4 {
-        width: 94.7%;
+    .battle_stat {
+        width: calc(100% - 24px);
+    }
+
+    .a_section {
+        width: calc(100% - 24px);
+    }
+
+    .a_section_small {
+        width: calc(100% - 24px);
+    }
+
+    .a_section_small_1 {
+        width: calc(100% - 24px);
+    }
+
+    .a_section_small_2 {
+        width: calc(100% - 24px);
     }
 }
 
@@ -1142,6 +1204,9 @@ schedule.selected img {
 }
 
 @media screen and (min-width: 800px) {
+    #back_2 {
+        width: calc(100% - 10px);
+    }
     .relic-card {
         width: calc(33% - 10px)
     }
@@ -1184,7 +1249,9 @@ schedule.selected img {
     }
 
     .generation schedule {
-        height: 81px;
+        height: 82px;
+        margin-left: 15px;
+        margin-right: 15px;
     }
 
     .showtop {
@@ -1199,7 +1266,7 @@ schedule.selected img {
         font-size: 17px;
     }
 
-    .content {
+    .content, .content_2 {
         padding-top: 20px;
     }
 
@@ -1233,41 +1300,32 @@ schedule.selected img {
     }
 
     .avatar_mat {
-        margin: 9px 6px;
         padding: 0px 12px;
         line-height: 30px;
     }
 
     .battle_desc {
-        width: 50%;
+        width: calc(54% - 24px);
     }
 
     .battle_stat {
-        width: 42%;
+        width: calc(46% - 24px);
+    }
+
+    .a_section {
+        width: calc(100% - 32px);
     }
 
     .a_section_small {
-        width: 46%;
-    }
-
-    .a_section_smallsmall {
-        width: 30%;
+        width: calc(50% - 24px);
     }
 
     .a_section_small_1 {
-        width: 36%;
+        width: calc(40% - 24px);
     }
 
     .a_section_small_2 {
-        width: 56%;
-    }
-
-    .a_section_small_3 {
-        width: 30%;
-    }
-
-    .a_section_small_4 {
-        width: 30%;
+        width: calc(60% - 24px);
     }
 
     .a_select span {

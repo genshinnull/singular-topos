@@ -1898,19 +1898,16 @@ $(function () {
                 if (S.MaxLevel == 15) recommendLV = 10
                 if (S.MaxLevel == 9) recommendLV = 6
                 if (S.Stance) {
-                    var stance_0 = S.Stance[0]
-                    var stance_1 = S.Stance[1]
-                    var stance_2 = S.Stance[2]
-                    if (!Number.isInteger(stance_0)) {
-                        stance_0 = (stance_0 * 3).toFixed(0) + "/3"
-                    }
-                    if (!Number.isInteger(stance_1)) {
-                        stance_1 = (stance_1 * 3).toFixed(0) + "/3"
-                    }
-                    if (!Number.isInteger(stance_2)) {
-                        stance_2 = (stance_2 * 3).toFixed(0) + "/3"
-                    }
-                    var stanceshow = `<img class='elem_' src='${imgpre}images/Element/${this_avatar.Element}.png'>-` + (stance_0 ? ('| ' + txt.Avatar_StanceBreak_Specific[0][lang3] + "<color style='color:#" + elemcolor[this_avatar.Element] + "'><b>" + stance_0 + '</b></color> ') : '') + (stance_1 ? ('| ' + txt.Avatar_StanceBreak_Specific[1][lang3] + "<color style='color:#" + elemcolor[this_avatar.Element] + "'><b>" + stance_1 + '</b></color> ') : '') + (stance_2 ? ('| ' + txt.Avatar_StanceBreak_Specific[2][lang3] + "<color style='color:#" + elemcolor[this_avatar.Element] + "'><b>" + stance_2 + '</b></color> ') : '')
+                    var stance_0 = S.Stance[0].toString()
+                    var stance_1 = S.Stance[1].toString()
+                    var stance_2 = S.Stance[2].toString()
+                    if (stance_0 == '0.33333') stance_0 = '⅓'
+                    if (stance_0 == '0.66667') stance_0 = '⅔'
+                    if (stance_1 == '0.33333') stance_1 = '⅓'
+                    if (stance_1 == '0.66667') stance_1 = '⅔'
+                    if (stance_2 == '0.33333') stance_2 = '⅓'
+                    if (stance_2 == '0.66667') stance_2 = '⅔'
+                    var stanceshow = `<img class='elem_' src='${imgpre}images/Element/${this_avatar.Element}.png'>-` + ((stance_0 != '0') ? ('| ' + txt.Avatar_StanceBreak_Specific[0][lang3] + "<color style='color:#" + elemcolor[this_avatar.Element] + "'><b>" + stance_0 + '</b></color> ') : '') + ((stance_1 != '0') ? ('| ' + txt.Avatar_StanceBreak_Specific[1][lang3] + "<color style='color:#" + elemcolor[this_avatar.Element] + "'><b>" + stance_1 + '</b></color> ') : '') + ((stance_2 != 0) ? ('| ' + txt.Avatar_StanceBreak_Specific[2][lang3] + "<color style='color:#" + elemcolor[this_avatar.Element] + "'><b>" + stance_2 + '</b></color> ') : '')
                 } else {
                     var stanceshow = ''
                 }

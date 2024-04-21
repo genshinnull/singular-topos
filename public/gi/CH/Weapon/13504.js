@@ -1,0 +1,19 @@
+// Auto Generated
+
+var _WeaponAffixPConfig_ = {
+    "113504": {
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "护盾强效提升 <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>25%</color> / <color style='color:#99FFFF;'>30%</color> / <color style='color:#99FFFF;'>35%</color> / <color style='color:#99FFFF;'>40%</color> 。攻击命中后的8秒内，攻击力提升 <color style='color:#99FFFF;'>4%</color> / <color style='color:#99FFFF;'>5%</color> / <color style='color:#99FFFF;'>6%</color> / <color style='color:#99FFFF;'>7%</color> / <color style='color:#99FFFF;'>8%</color> 。该效果至多可叠加5层，每0.3秒只能触发一次。此外，处于护盾庇护下时，该效果的攻击力提升效果提高100%。"
+                ]
+            }
+        }
+    }
+}
+
+var weapon_story_cache_ = {
+    "193504": [
+        "<br>那是久远的过去，千帆与海兽浮波的年代。<br>是时璃月港城并不太平，海中多魔兽作乱。<br><br>传说深海之中盘踞着巨大的阴影。<br>以漩涡与水龙卷，将坚船粉碎，将猎物拥入无底的海渊。<br>又有传说，称海中有仙岛长虹浮现而出，气雾从中奔涌…<br>若有幸运者踏虹而登岛，则必将发掘出掩藏已久的秘宝。<br>又有传说道，那所谓的岛是栖息浅眠的魔兽。<br><br>水手船师之间的传说大多如此离奇。但有一个故事，他们深信不疑。<br>岩王帝君曾以长枪贯穿长虹，将肆虐大海的漩涡钉死在深海的中央。<br><br>据说那一天之后，时常有海豚与鲸在那片海域聚集徘徊，鸣叫歌唱。<br>有人说海豚与鲸在为自己所崇敬的神明哀哭吁叹，唱着婉转的悲歌。<br>也有人说它们惊叹岩王帝君的宝槊，竟确实有贯穿长虹落日的力量。<br><br>坊间也有传说认为。<br>终有一天，曾因为岩之君的神枪封印而归于死寂的漩涡会再度苏醒。<br>风会将深海的腥臭带上陆地，那是九头海蛇般的水龙卷暴起的前兆。<br>在那时，能镇住那「海里的东西」的，究竟会是谁呢…<br>"
+    ]
+}

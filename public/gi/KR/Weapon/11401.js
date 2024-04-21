@@ -1,0 +1,19 @@
+// Auto Generated
+
+var _WeaponAffixPConfig_ = {
+    "111401": {
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "치명타 시 <color style='color:#99FFFF;'>60%</color> / <color style='color:#99FFFF;'>70%</color> / <color style='color:#99FFFF;'>80%</color> / <color style='color:#99FFFF;'>90%</color> / <color style='color:#99FFFF;'>100%</color> 의 확률로 소량의 원소 구슬이 생성되고 캐릭터의 원소 에너지를 6pt 회복한다. 해당 효과는 <color style='color:#99FFFF;'>12</color> / <color style='color:#99FFFF;'>10.5</color> / <color style='color:#99FFFF;'>9</color> / <color style='color:#99FFFF;'>7.5</color> / <color style='color:#99FFFF;'>6</color> 초마다 1회만 발동한다"
+                ]
+            }
+        }
+    }
+}
+
+var weapon_story_cache_ = {
+    "191401": [
+        "<br>A standard longsword wielded by the Knights of Favonius. It is usually only issued after the approval of both the Master of the order and the Church.<br>The craftsmen in Mondstadt have achieved some results in elemental affinity by studying Mondstadt's Anemo.<br>This light and agile sword is not only an honor bestowed upon a Knight of Favonius, but also the fruit of the hard work and skills of the guardians of Mondstadt.<br>It can channel elemental power with ease. Its bearer would do well to remember that its sharp blade is intended for defending, not attacking.<br><br>The traditional art of Favonius Bladework was originated by the childhood friend and spiritual counterpart of Arundolyn, the Lion of Light, whose name was Rostam, the Wolf Pup.<br>Legend says he could chop each drop of rain out of the sky, and that the wind from his sword dance could split the rose and extinguish the torch.<br>In this lies the essence of Favonius Bladework: light, swift, and precise in the defense of Mondstadt.<br><br>At age twenty-seven, Rostam received the title of Wolf Pup.<br>Knights of Favonius tradition dictated that the titles of Lion and Wolf were reserved for those of great leadership potential.<br>Such individuals would one day assume the position of Grand Master, devoting themselves to the leadership of a multitude of knights and the safeguarding of Mondstadt.<br>But though he fulfilled his duties faithfully, and devoted himself to Mondstadt, Rostam would not live to see that day.<br><br>Since Rostam introduced the bladework style, no other practitioner has ever matched his legendary ability.<br>But his fervor, along with his will to protect Mondstadt, have stayed with the knights throughout the generations.<br>"
+    ]
+}

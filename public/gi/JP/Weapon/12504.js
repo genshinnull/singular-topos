@@ -1,0 +1,19 @@
+// Auto Generated
+
+var _WeaponAffixPConfig_ = {
+    "112504": {
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "シールド強化+ <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>25%</color> / <color style='color:#99FFFF;'>30%</color> / <color style='color:#99FFFF;'>35%</color> / <color style='color:#99FFFF;'>40%</color> 。攻撃が命中した8秒間、攻撃力+ <color style='color:#99FFFF;'>4%</color> / <color style='color:#99FFFF;'>5%</color> / <color style='color:#99FFFF;'>6%</color> / <color style='color:#99FFFF;'>7%</color> / <color style='color:#99FFFF;'>8%</color> 。この効果は最大5重まで、0.3秒毎に1回のみ発動可能。また、シールド状態の時、攻撃力アップの効果量が2倍になる。"
+                ]
+            }
+        }
+    }
+}
+
+var weapon_story_cache_ = {
+    "192504": [
+        "<br>A long time ago, a dragon there was to be found in Liyue.<br>Not a dragon that soared the skies, but one whose abode was the mountains.<br>Indeed, this ancient dragon of stone was as large as the very mountains it called home.<br><br>The legends say that it slumbered in Nantianmen, seeming not at all unlike the surrounding hills.<br>But when it awakened, even the tiniest movement, or the slightest stretch...<br>That would cause the earth to tremble and shake.<br>Then, Rex Lapis came before the dragon, seeking to stop the earth's quailing.<br><br>They say that for a long while, the land knew peace,<br>And that Rex Lapis gained another comrade by his side.<br><br>But in the end, the union of dragons, gods and men was perhaps not to be...<br><br>The dragon was sealed in the bowels of the earth. Fearing the ire of the gods and the adepti,<br>The Geovishaps, who once heeded the trembling of the rock and wrought havoc alongside the dragon,<br>Fled into the roots of the mountains.<br>But as millennia passed, the dragon began to stir once again...<br><br>The legends hold that those who triumphed over the dragon stabbed this sword into the ground next to the giant tree that subdued the ancient dragon.<br>As one of the seals, monsters and malevolent mortals would be unable to touch it.<br>Indeed, if the legends are true, only those with hearts as pure as clear mirrors could even come near it.<br>Yet, if those legends are true, how did this sword come to be lost?"
+    ]
+}

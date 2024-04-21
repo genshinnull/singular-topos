@@ -1,0 +1,19 @@
+// Auto Generated
+
+var _WeaponAffixPConfig_ = {
+    "112411": {
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "普通攻击与重击命中敌人时，有 <color style='color:#99FFFF;'>60%</color> / <color style='color:#99FFFF;'>70%</color> / <color style='color:#99FFFF;'>80%</color> / <color style='color:#99FFFF;'>90%</color> / <color style='color:#99FFFF;'>100%</color> 概率在敌人上方生成恒冰晶核并坠落，造成 <color style='color:#99FFFF;'>80%</color> / <color style='color:#99FFFF;'>95%</color> / <color style='color:#99FFFF;'>110%</color> / <color style='color:#99FFFF;'>125%</color> / <color style='color:#99FFFF;'>140%</color> 攻击力的范围伤害。若敌人处于冰元素影响下，则造成 <color style='color:#99FFFF;'>200%</color> / <color style='color:#99FFFF;'>240%</color> / <color style='color:#99FFFF;'>280%</color> / <color style='color:#99FFFF;'>320%</color> / <color style='color:#99FFFF;'>360%</color> 攻击力的伤害。该效果每10秒至多触发一次。"
+                ]
+            }
+        }
+    }
+}
+
+var weapon_story_cache_ = {
+    "192411": [
+        "<br>当葱茏的都城为山岚所封藏，<br>不绝的雪暴屏断清凉的月光，<br>其间生机与每个中断的故事，<br>皆被自青空坠下的长钉贯穿…<br><br>祭司之女将星银铸成的大剑交予异乡的勇士，<br>风雪的啸声中，她说出的话没能传达给对方。<br><br>「这里的第四幅壁画为你而准备，你的形象将会永远留在这面墙上。」<br>「为了这幅壁画，为了大家，我会一直在这里等你，祈祷你的归来…」<br><br>当雪葬之都的女儿与嫁接无果的银枝条一同凋零时，<br>命定挥舞此剑斩开冰雪的异乡人正在远方寻求答案。<br>皎洁如月光的她，最后的思念也没能传达给远行者。<br><br>「我已经很久没看过晴空与绿地了。不知道应该用什么样的蓝色、什么样的绿色，才能画出父亲想要的，冰雪消融的景象。」<br>「然后，如果能再见你一面，就好了…」<br><br>这就是他找到的答案——<br><br>异乡的勇士终于结束了徒然的旅程，<br>漆黑的污血从大剑的刃上点点滴落，<br>沉重的双脚踏上已变得陌生的雪径。<br>当疲惫的异乡人终于归往山国殿堂，<br>为他洗尘者却仅有报死的空幽回音。<br><br>「就连这里，也没有留下值得我守护的事物了吗…」<br>「天上的你们，只是想要看到生灵涂炭的惨状吧。」<br>「既然如此，就以钢铁与血的歌，给你们消遣吧。」<br>异乡人将少女交给他的，本应斩碎风雪的星银留在了壁画之间。<br>然后下山寻找充满纷争与战斗的地方，能让他泼洒鲜血的地方。<br>"
+    ]
+}

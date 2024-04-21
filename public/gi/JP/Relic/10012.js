@@ -1,0 +1,41 @@
+// Auto Generated
+
+var relic_story_cache_ = {
+    "10012": [
+        {
+            "Desc": "しおりに使われた乾燥花、書籍のにおいがする。",
+            "Story": [
+                "<br>Flowers were a rare sight for the scholar who lived in her ivory tower, buried under piles of books.<br>A young man, who admired the scholar, once gave her this exotic flower in the hope of bringing some life to the dull and lonely days she spent in her study.<br>The scholar accepted the gift gratefully and made a flower bookmark with it.<br>Ever since then, there has always been a splash of vivid color hidden somewhere in the pages of the dull piles of books.<br>"
+            ],
+            "StoryCount": 1
+        },
+        {
+            "Desc": "ペンに作られたある鳥類の尾羽、根元は洗っても消えないほどの黒である。",
+            "Story": [
+                "<br>The scholar's quill pen is made from the feather of an exotic bird.<br>After an enormous amount of writing, the feather has been stained black.<br>In all her years, the scholar never thought of changing her stained quill pen for a new one.<br>Just as an old soldier feels most at ease with his own weapon, the scholar needed her familiar quill pen.<br>"
+            ],
+            "StoryCount": 1
+        },
+        {
+            "Desc": "机に置くのに適した時計。研究に没頭する学者に時間を教える。",
+            "Story": [
+                "<br>A delicate clock placed carefully on the scholar's desk.<br>Spending days and nights in her study, the scholar lost all sense of time.<br>This exquisite clock served as a beacon guiding the scholar in her relentless pursuit of knowledge.<br>The time the scholar spent would prove to be fruitful. Knowledge would find its way to her.<br>"
+            ],
+            "StoryCount": 1
+        },
+        {
+            "Desc": "水を飲むための容器だったが、筆を洗う容器に使われたため、真っ黒に染まった。",
+            "Story": [
+                "<br>A delicate tea cup that belonged to a scholar. This treasured cup is made of light porcelain and gilded with gold stripes.<br>The dainty cup was in stark contrast with the messy room in which it was found, but seemed to suggest that the scholar was from a well-to-do family.<br>Not caring about the beauty and purpose of the tea cup, the scholar in her ivory tower dipped her quill pen in it.<br>She only saw it as a convenient ware to wash the tip. Now covered in ink stains, the cup has long since lost its former elegance.<br>"
+            ],
+            "StoryCount": 1
+        },
+        {
+            "Desc": "大量の読書によってダメージを受けた視力はこれがあれば問題ない。",
+            "Story": [
+                "<br>The pursuit of knowledge is a risky gamble. Even after devoting one's entire life to it, it may prove to have been futile.<br>The scholar spent half of her lifetime in endless research, taking notes and making calculations.<br>Having failed to find the answers she was looking for, she once hesitated and questioned her career choice, thus wasting further time.<br>Her once sharp eyesight had also been damaged by intensive reading.<br>All this, and the answers she sought were still beyond her reach.<br>"
+            ],
+            "StoryCount": 1
+        }
+    ]
+}

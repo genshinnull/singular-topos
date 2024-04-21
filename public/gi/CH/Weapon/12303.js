@@ -1,0 +1,19 @@
+// Auto Generated
+
+var _WeaponAffixPConfig_ = {
+    "112303": {
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "击败敌人时，恢复 <color style='color:#99FFFF;'>8%</color> / <color style='color:#99FFFF;'>10%</color> / <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>14%</color> / <color style='color:#99FFFF;'>16%</color> 生命值。"
+                ]
+            }
+        }
+    }
+}
+
+var weapon_story_cache_ = {
+    "192303": [
+        "<br>用轻质的白铁打造而成的双手大剑，轻巧实用，闪着冰雪与白银的光芒。<br>借助这把大剑轻巧的特点快速挥舞的话，白铁的闪光很容易让敌人目眩。<br>但这把剑通常不是作为武器使用的。<br>依照远古的战士礼仪，战友倒下时，会将闪亮的武器立在英杰殒命之地。<br>虽然这种仪式不再流行，但仍有少数人记得其中的含义…<br>"
+    ]
+}

@@ -1,0 +1,19 @@
+// Auto Generated
+
+var _WeaponAffixPConfig_ = {
+    "114512": {
+        "Ver": {
+            "L": {
+                "Affix": [
+                    "通常攻撃の攻撃速度+ <color style='color:#99FFFF;'>10%</color> / <color style='color:#99FFFF;'>12.5%</color> / <color style='color:#99FFFF;'>15%</color> / <color style='color:#99FFFF;'>17.5%</color> / <color style='color:#99FFFF;'>20%</color> 。元素スキルを発動した後の14秒間、下記の二つの効果を発動する。1秒毎に通常攻撃の与えるダメージ+ <color style='color:#99FFFF;'>4.8%</color> / <color style='color:#99FFFF;'>6%</color> / <color style='color:#99FFFF;'>7.2%</color> / <color style='color:#99FFFF;'>8.4%</color> / <color style='color:#99FFFF;'>9.6%</color> 。通常攻撃が敵に命中するたびに、通常攻撃の与えるダメージがさらに+ <color style='color:#99FFFF;'>9.6%</color> / <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>14.4%</color> / <color style='color:#99FFFF;'>16.8%</color> / <color style='color:#99FFFF;'>19.2%</color> 、この効果は0.3秒毎に1回のみ発動可能。効果継続時間中、これらの方法を通じてアップできる通常攻撃のダメージは最大 <color style='color:#99FFFF;'>48%</color> / <color style='color:#99FFFF;'>60%</color> / <color style='color:#99FFFF;'>72%</color> / <color style='color:#99FFFF;'>84%</color> / <color style='color:#99FFFF;'>96%</color> まで。キャラクターが退場する時、該当効果が解除される。また、再び元素スキルを発動すると、既存の効果はリセットされる。"
+                ]
+            }
+        }
+    }
+}
+
+var weapon_story_cache_ = {
+    "194512": [
+        "<br>Once upon the silver dunes, she danced with the three sisters of the moon.<br>Once as shadows reached across the land, blood and tears mingled to form a garden spring...<br>The Lord of Flowers was grieved, and so a sapphire city arose from her tears,<br>And beneath those azure domes, the Tighnarians grew proud as they spawned generations of wisdom.<br><br>People claimed that Tulaytullah, home to the Tighnarians, was the Lord of Flowers' most precious jewel.<br>In that golden age, even the wan face of the moon shone like warm amber.<br>In the gardens bloomed Padisarahs clothed in dream-like violet, while the swollen pomegranate raised their voices on high and sang...<br>The lattice of canals shimmered, and even the passing of deities would not see them blanketed in sandstorms.<br><br>\"Xiphos, exiled high-born, my beloved...\"<br>\"Xiphos, Blade of Tulaytullah, beloved of the Jinni...\"<br>\"May the sheen of moonlight deliver unto you peace, for tonight's dance belongs to you alone,\"<br>\"And tomorrow I must depart, for the scholars have sold me unto the court of Badanah.\"<br>\"I cannot forget how his forefathers destroyed my homeland and enslaved my people.\"<br>\"I go now to serve the hated foe, to dance, speak honeyed words, and linger amongst them like the night wind...\"<br><br>\"But beloved Xiphos... On this night, the stars and lilies belong only to you.\"<br>\"Keep my name in your heart, dearest Xiphos, if but only for this night.\"<br><br>To please the waning vassal king, the scholars who ruled Tulaytullah offered tribute,<br>And Makhaira, a court dancer, found herself as part of that inventory, forced to say farewell to her golden-eyed lover.<br>The stories that follow have been diluted by too many tongues and have been left forgotten by too many minds...<br><br>Makhaira claimed her vengeance, bringing low a desert kingdom once thought invincible...<br>But her own life was devoured by an adder, and she was drawn into slumber beneath quilts of gilded sand, never to wake.<br>Xiphos earned esteem among his kindred, yet died in vain, protecting the nobles who feared him...<br>The Blade of Tulaytullah met his end at the hands of another exiled princeling,<br>Whose banishment had been delivered unto him indeed by that serpent-hearted dancer, the daughter of a Jinni.<br><br>In the end, all people, good or evil, will find themselves ground beneath the wheels of fate,<br>And the sapphire city would fade, dissipating like tears beneath the scorching sun."
+    ]
+}
