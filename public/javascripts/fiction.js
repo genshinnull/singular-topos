@@ -674,11 +674,13 @@ $(function () {
 
     $('body').on('mouseenter', '.monster_card', function () {
         $(this).find('.hasimgname').show()
+        $(this).find('.monicon_num').hide()
         $(this).find('.hasimg').css("opacity", "0.2")
     })
 
     $('body').on('mouseleave', '.monster_card', function () {
         $(this).find('.hasimgname').hide()
+        $(this).find('.monicon_num').show()
         $(this).find('.hasimg').css("opacity", "1")
     })
 
