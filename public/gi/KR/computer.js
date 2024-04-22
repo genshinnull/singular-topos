@@ -17825,9 +17825,9 @@ var _Monsters = {
         "ClassID": 10910,
         "Name": "「아를레키노」",
         "Title": [
-            "Fourth of the Fatui Harbingers"
+            "찌릿찌릿"
         ],
-        "Desc": "<color style='color:#cc0000'>The Knave's attacks will inflict Bond of Life upon hitting a character. The Bond of Life will comsume incoming heal and cause the character to lose HP over time. When attacking characters with Bond of Life, will deal 250% of the original DMG.</color>\n",
+        "Desc": "<color style='color:#cc0000'>The Knave's attacks will inflict Bond of Life upon hitting a character. The Bond of Life will comsume incoming heal and cause the character to lose HP over time. When attacking characters with Bond of Life, will deal 250% of the original DMG.</color>\nThe Knave, Fourth of the Fatui Harbingers.\nThe ancient balemoon blood flows within her fate, granting her all that the dynasty once had — yearning, power, and curses alike.\nIn her short life, she has supped of countless agonies and drunk deep of the cup of suffering, just as her ancestors once did when they imbibed poison at the rising of the dark sun.\n\nStill, neither suffering nor fate has proved a fatal toxin to her.\nInstead, they are the firewood fueling her quietly burning hearth, and are the fire bringing her children warmth.\n\nSomeday, the hearth-fire's faint radiance shall burn the old world away, incinerating the final scion of the baleful moon as well.\nSomeday, these still immature children will break free of ancient fate and usher in the future without tears she dreams of.\nBut until that time comes, until dawn breaks, the one named Peruere shall stand guard over their fragile, sweet dreams.\n<i>\"If fate should pave for us a pale road, let us dye it the bloody crimson of the bale moon.\"</i>\n<i>\"Even a flickering, famished fire can burn all suffering away before daybreak.\"</i>",
         "Color": "Fire",
         "HP": 24,
         "HPCurve": 2,
@@ -17852,7 +17852,7 @@ var _Monsters = {
         "Title": [
             ""
         ],
-        "Desc": "<color style='color:#cc0000'>The Knave's attacks will inflict Bond of Life upon hitting a character. The Bond of Life will comsume incoming heal and cause the character to lose HP over time. When attacking characters with Bond of Life, will deal 250% of the original DMG.</color>\n",
+        "Desc": "<color style='color:#cc0000'>The Knave's attacks will inflict Bond of Life upon hitting a character. The Bond of Life will comsume incoming heal and cause the character to lose HP over time. When attacking characters with Bond of Life, will deal 250% of the original DMG.</color>\nThe Knave, Fourth of the Fatui Harbingers.\nThe ancient balemoon blood flows within her fate, granting her all that the dynasty once had — yearning, power, and curses alike.\nIn her short life, she has supped of countless agonies and drunk deep of the cup of suffering, just as her ancestors once did when they imbibed poison at the rising of the dark sun.\n\nStill, neither suffering nor fate has proved a fatal toxin to her.\nInstead, they are the firewood fueling her quietly burning hearth, and are the fire bringing her children warmth.\n\nSomeday, the hearth-fire's faint radiance shall burn the old world away, incinerating the final scion of the baleful moon as well.\nSomeday, these still immature children will break free of ancient fate and usher in the future without tears she dreams of.\nBut until that time comes, until dawn breaks, the one named Peruere shall stand guard over their fragile, sweet dreams.\n<i>\"If fate should pave for us a pale road, let us dye it the bloody crimson of the bale moon.\"</i>\n<i>\"Even a flickering, famished fire can burn all suffering away before daybreak.\"</i>",
         "Color": "Fire",
         "HP": 13.5,
         "HPCurve": 2,
@@ -18554,7 +18554,7 @@ var _Monsters = {
         "ClassID": 99990,
         "Name": "Metastable Jadeplume Terrorshroom",
         "Title": [
-            "Hates Pyro Regisvine Fruits"
+            "Hates Pyro Regisvine Fruit"
         ],
         "Desc": "<b>Live</b> Highest difficulty: No character buffs, time limit 90s.<br>Initially has <b><color style='color:#70AD47;'>10U</color> Dendro Armor</b>, increasing all RES. Destroying the armor will remove the RES increase.<br>When taking Electro DMG or suffering from Aggravate or Spread Reactions, will gain Energy. When taking Pyro DMG, will lose all Energy.<br>When Energy reaches its limit, will unleash powerful attacks for 10s~20s, then fall into paralysis for 16s.<br>After recovering, will regenerate its Dendro Armor.",
         "Color": "Grass",
