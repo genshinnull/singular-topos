@@ -368,6 +368,17 @@ var SR = [
     },
     {
         "Title": {
+            "CH": "末日幻影",
+            "EN": "Apocalyptic Shadow"
+        },
+        "Features": [],
+        "Href": {
+            "CH": "/sr/as",
+            "EN": "/sr/as"
+        }
+    },
+    {
+        "Title": {
             "CH": "任务剧情",
             "EN": "Missions Stories"
         },

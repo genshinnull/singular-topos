@@ -768,6 +768,13 @@ var links = {
         },
         {
             "Name": {
+                "CH": "末日幻影",
+                "EN": "Apocalyptic Shadow"
+            },
+            "Link" : "/sr/as"
+        },
+        {
+            "Name": {
                 "CH": "任务剧情",
                 "EN": "Missions Stories"
             },

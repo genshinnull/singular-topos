@@ -171,6 +171,72 @@ app.get('/sr/fiction', async (req, res) => {
     res.render('fiction', result);
 });
 
+app.get('/sr/as/', async (req, res) => {
+    let result = {};
+    let { lang = '', id = '', floor = '' } = req.query;
+    result.lang = lang;
+    result.cid = id;
+    result.fid = floor;
+    result.imgpre = '../../'
+    result.title = 'HomDGCat Wiki';
+    res.render('as', result);
+});
+
+app.get('/sr/as/:id', async (req, res) => {
+    let result = {};
+    let { lang = '', floor = '' } = req.query;
+    result.lang = lang;
+    result.cid = req.params.id;
+    result.fid = floor;
+    result.imgpre = '../../'
+    result.title = 'HomDGCat Wiki';
+    res.render('as', result);
+});
+
+app.get('/sr/as', async (req, res) => {
+    let result = {};
+    let { lang = '', id = '', floor = '' } = req.query;
+    result.lang = lang;
+    result.cid = id;
+    result.fid = floor;
+    result.imgpre = '../'
+    result.title = 'HomDGCat Wiki';
+    res.render('as', result);
+});
+
+app.get('/sr/shadow/', async (req, res) => {
+    let result = {};
+    let { lang = '', id = '', floor = '' } = req.query;
+    result.lang = lang;
+    result.cid = id;
+    result.fid = floor;
+    result.imgpre = '../../'
+    result.title = 'HomDGCat Wiki';
+    res.render('as', result);
+});
+
+app.get('/sr/shadow/:id', async (req, res) => {
+    let result = {};
+    let { lang = '', floor = '' } = req.query;
+    result.lang = lang;
+    result.cid = req.params.id;
+    result.fid = floor;
+    result.imgpre = '../../'
+    result.title = 'HomDGCat Wiki';
+    res.render('as', result);
+});
+
+app.get('/sr/shadow', async (req, res) => {
+    let result = {};
+    let { lang = '', id = '', floor = '' } = req.query;
+    result.lang = lang;
+    result.cid = id;
+    result.fid = floor;
+    result.imgpre = '../'
+    result.title = 'HomDGCat Wiki';
+    res.render('as', result);
+});
+
 app.get('/sr/ach/', async (req, res) => {
     let result = {};
     let { lang = '', id = '' } = req.query;
