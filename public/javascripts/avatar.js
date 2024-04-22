@@ -15,8 +15,6 @@ $(function () {
 
     relic_story_cache = {}
 
-    var ICON_NOT_SHOW = [95]
-
     var this_ver_ = ""
     var pop_ver = ""
     var ou1;

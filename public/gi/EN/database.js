@@ -5827,7 +5827,7 @@ var _Monsters = {
         "Icon": [
             "jpt"
         ],
-        "HP": 43.2,
+        "HP": 53.82,
         "HPCurve": 2,
         "Name": "Metastable Jadeplume Terrorshroom"
     }

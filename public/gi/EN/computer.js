@@ -1388,10 +1388,10 @@ var _RESStateDescTextConfig = {
         "Text": "Providing Nourishment"
     },
     "4660501_Ice": {
-        "Text": "Stern Frost"
+        "Text": "Cryo State"
     },
     "4660501_Water": {
-        "Text": "Clear Ripples"
+        "Text": "Hydro State"
     },
     "4661101_NoArmor": {
         "Text": "No Armor"
@@ -14448,7 +14448,7 @@ var _Monsters = {
         "Title": [
             "Local Legend: Primordial Bathysmal Vishap"
         ],
-        "Desc": "After 30s, will generate a <b> 16U Hydro Armor</b>, increasing all RES by 40%, and summons a big Aura Field around itself. When armor is destroyed, will remove RES increase and Aura Field.\nCharacters within the Aura Field will <color style='color:#cc0000'>lose 10 Elemental Energy</color> every 0.5s. If energy is insufficient, will instead <color style='color:#cc0000'>lose HP equal to 10% Max HP + 100</color>.",
+        "Desc": "After 30s, will generate a <b> 16U Hydro Armor</b>, increasing all RES by 80%, and summons a big Aura Field around itself. When armor is destroyed, will remove RES increase and Aura Field.\nCharacters within the Aura Field will <color style='color:#cc0000'>lose 10 Elemental Energy</color> every 0.5s. If energy is insufficient, will instead <color style='color:#cc0000'>lose HP equal to 10% Max HP + 100</color>.",
         "Color": "Water",
         "HP": 27,
         "HPCurve": 2,
@@ -14461,7 +14461,7 @@ var _Monsters = {
         "RESState": [
             {
                 "State": "HA",
-                "All": 0.4
+                "All": 0.8
             }
         ],
         "Ball": {
@@ -14484,7 +14484,7 @@ var _Monsters = {
         "Title": [
             "Local Legend: Primordial Bathysmal Vishap"
         ],
-        "Desc": "After 30s, will generate a <b> 16U Hydro Armor</b>, increasing all RES by 40%, and summons a big Aura Field around itself. When armor is destroyed, will remove RES increase and Aura Field.\nCharacters within the Aura Field will <color style='color:#cc0000'>lose 10 Elemental Energy</color> every 0.5s. If energy is insufficient, will instead <color style='color:#cc0000'>lose HP equal to 10% Max HP + 100</color>.",
+        "Desc": "After 30s, will generate a <b> 16U Hydro Armor</b>, increasing all RES by 80%, and summons a big Aura Field around itself. When armor is destroyed, will remove RES increase and Aura Field.\nCharacters within the Aura Field will <color style='color:#cc0000'>lose 10 Elemental Energy</color> every 0.5s. If energy is insufficient, will instead <color style='color:#cc0000'>lose HP equal to 10% Max HP + 100</color>.",
         "Color": "Water",
         "HP": 5.4,
         "HPCurve": 2,
@@ -14497,7 +14497,7 @@ var _Monsters = {
         "RESState": [
             {
                 "State": "HA",
-                "All": 0.4
+                "All": 0.8
             }
         ],
         "Ball": {
@@ -18459,24 +18459,30 @@ var _Monsters = {
         "Title": [
             "Round Tummy Tum Tum"
         ],
-        "Desc": "Highest difficulty: No character buffs, time limit 90s.<br>Every 40s, will switch between the Cryo \"Stern Frost\" and the Hydro \"Clear Ripples\" states. Initially under \"Stern Frost\", and the first switch is 10s into te battle.<br>Every 40s, will unleash \"Primordial Shower\", dealing massive DMG. If the character has a shield, this will only deal 20% of the original DMG. If the shield is not broken by the DMG, the Primo Geovishap will lose 10% HP.",
+        "Desc1": "Highest difficulty: No character buffs, time limit 90s.<br>Every 25s, will switch between the Cryo and Hydro states, increasing corresponding RES by 100%. Initially under Cryo state, and the first switch is 10s into the battle.<br>Every 40s, will unleash \"Primordial Shower\", dealing massive DMG. If the character has a shield, this will only deal 20% of the original DMG. If the shield is not broken by the DMG, it will backfire, the Primo Geovishap will lose 3% HP and have all RES temporarily lowered.",
         "Color": "Rock",
-        "HP": 68.04,
-        "HPCurve": 2,
+        "HP": 2252.874,
+        "HPCurve": 20,
         "ATK": 12.938,
         "ATKCurve": 4,
         "RESBase": {
             "Phys": 0.3,
-            "Rock": 0.7
+            "Rock": 0.7,
+            "Water": 0.7,
+            "Ice": 0.7
         },
         "RESState": [
             {
                 "State": "4660501_Ice",
-                "Ice": 0.6
+                "Ice": 1
             },
             {
                 "State": "4660501_Water",
-                "Water": 0.6
+                "Water": 1
+            },
+            {
+                "State": "Drake_Backfire",
+                "All": -0.5
             }
         ],
         "SkillDMG": [
@@ -18487,6 +18493,11 @@ var _Monsters = {
                 ]
             }
         ],
+        "Ball": {
+            "Type": 1,
+            "Point": 3,
+            "Drop": "332"
+        },
         "Icon": [
             "pg"
         ],
@@ -18502,9 +18513,9 @@ var _Monsters = {
         "Title": [
             "Gentle Potential Companion"
         ],
-        "Desc": "Highest difficulty: No character buffs, time limit 90s.<br>High up on its head is a <b><color style='color:#FF0000;'>36U</color> Pyro Primary Core</b>, 3 times the GU of Pyro Abys Mages' shield.<br>After destroying the Primary Core, a <b><color style='color:#FF0000;'>4U</color> Pyro Secondary Core</b> will generate at its root, and it will summon a strong pushing vortex that blows away any characters near its root.<br>After destroying the Secondary Core, it will fall into paralysis for 18s, during which all RES is greatly decreased. After recovering, will regenerate its Primary Core.",
+        "Desc": "<b>Live</b> Highest difficulty: No character buffs, time limit 90s.<br>High up on its head is a <b><color style='color:#FF0000;'>36U</color> Pyro Primary Core</b>, 3 times the GU of Pyro Abys Mages' shield.<br>After destroying the Primary Core, will unleash Firestorm, blowing characters to the edge of the arena instantly, and summon a <b><color style='color:#FF0000;'>4U</color> Pyro Secondary Core</b> at its root.<br>After destroying the Secondary Core, it will fall into paralysis for 15s, during which all RES is greatly decreased. After recovering, will regenerate its Primary Core.",
         "Color": "Fire",
-        "HP": 27,
+        "HP": 32.175,
         "HPCurve": 2,
         "ATK": 13.933,
         "ATKCurve": 4,
@@ -18521,9 +18532,14 @@ var _Monsters = {
         "RESState": [
             {
                 "State": "4661101_Weak",
-                "All": -3
+                "All": -3.5
             }
         ],
+        "Ball": {
+            "Type": 1,
+            "Point": 4,
+            "Drop": "3333"
+        },
         "Icon": [
             "pr"
         ],
@@ -18539,9 +18555,9 @@ var _Monsters = {
         "Title": [
             "Hates Pyro Regisvine Fruits"
         ],
-        "Desc": "Highest difficulty: No character buffs, time limit 90s.<br>Initially has <b><color style='color:#70AD47;'>16U</color> Dendro Armor</b>, increasing all RES. Destroying the armor will remove the RES increase.<br>When taking Electro DMG or suffering from a Catalysis Reaction, will gain Energy. When taking Pyro DMG, will lose all Energy.<br>When Energy reaches its limit, will unleash powerful attacks for 10s~20s, then fall into paralysis for 20s, during which it takes 35% increased DMG.<br>After recovering, will regenerate its Dendro Armor.",
+        "Desc1": "Highest difficulty: No character buffs, time limit 90s.<br>Initially has <b><color style='color:#70AD47;'>10U</color> Dendro Armor</b>, increasing all RES. Destroying the armor will remove the RES increase.<br>When taking Electro DMG or suffering from Aggravate or Spread Reactions, will gain Energy. When taking Pyro DMG, will lose all Energy.<br>When Energy reaches its limit, will unleash powerful attacks for 10s~20s, then fall into paralysis for 16s.<br>After recovering, will regenerate its Dendro Armor.",
         "Color": "Grass",
-        "HP": 43.2,
+        "HP": 53.82,
         "HPCurve": 2,
         "ATK": 13.933,
         "ATKCurve": 4,
@@ -18551,7 +18567,7 @@ var _Monsters = {
             "Water": 0.7,
             "Elec": 0.7,
             "Ice": 0.7,
-            "Grass": 1.5,
+            "Grass": 1.6,
             "Wind": 0.7,
             "Rock": 0.7
         },
@@ -18567,6 +18583,11 @@ var _Monsters = {
                 "Grass": -0.3
             }
         ],
+        "Ball": {
+            "Type": 5,
+            "Point": 3,
+            "Drop": "334"
+        },
         "Icon": [
             "jpt"
         ],
@@ -18582,28 +18603,33 @@ var _Monsters = {
         "Title": [
             "Best Ride"
         ],
-        "Desc": "Highest difficulty: No character buffs, time limit 90s.<br>Initially has a <b><color style='color:#7030A0;'>22U</color> Electro Millennial Pearl</b>, increasing all RES by 100%.<br>When Millennial Pearl drops to 7U by reactions, will unleash Fontemer Hoarthunder and summon 4 swiftly moving Electro Cores, each 0.4U Electro.<br>If all Cores are destroyed in time, the Millennial Pearl is destroyed and all RES increase is removed. The Millennial Pearl will respawn after 15s.<br>If the Cores are not destroyed in time, the Millennial Pearl will regenerate Electro GU.",
+        "Desc1": "Highest difficulty: No character buffs, time limit 90s.<br>Initially has a <b><color style='color:#7030A0;'>19U</color> Electro Millennial Pearl</b>, increasing all RES by 100%.<br>When Millennial Pearl drops to 7U by reactions, will unleash Fontemer Hoarthunder and summon 4 swiftly moving Electro Cores, each 0.4U Electro.<br>If all Cores are destroyed in time, the Millennial Pearl is destroyed and all RES increase is removed. The Millennial Pearl will respawn after 18s.<br>If the Cores are not destroyed in time, the Millennial Pearl will regenerate Electro GU.",
         "Color": "Elec",
-        "HP": 36,
+        "HP": 39,
         "HPCurve": 2,
         "ATK": 11.545,
         "ATKCurve": 4,
         "RESBase": {
-            "Phys": 1.1,
-            "Fire": 1.1,
-            "Water": 1.1,
-            "Elec": 1.6,
-            "Ice": 1.1,
-            "Grass": 1.1,
-            "Wind": 1.1,
-            "Rock": 1.1
+            "Phys": 1.45,
+            "Fire": 1.45,
+            "Water": 1.45,
+            "Elec": 1.95,
+            "Ice": 1.45,
+            "Grass": 1.45,
+            "Wind": 1.45,
+            "Rock": 1.45
         },
         "RESState": [
             {
                 "State": "4661101_NoArmor",
-                "All": -1
+                "All": -1.35
             }
         ],
+        "Ball": {
+            "Type": 3,
+            "Point": 4,
+            "Drop": "3333"
+        },
         "Icon": [
             "UI_MonsterIcon_SeaHorse_Primo_Electric"
         ],

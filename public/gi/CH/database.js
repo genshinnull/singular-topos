@@ -5827,7 +5827,7 @@ var _Monsters = {
         "Icon": [
             "jpt"
         ],
-        "HP": 43.2,
+        "HP": 53.82,
         "HPCurve": 2,
         "Name": "亚稳态翠翎恐蕈"
     }

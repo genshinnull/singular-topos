@@ -141,8 +141,10 @@ $(function () {
             data: data,
             template: [{
                 div: [{
-                    img: imgpre + 'homdgcat-res/monster/' + choose_icon + '.png',
-                    class: 'big-img'
+                    div: {
+                        img: imgpre + 'homdgcat-res/monster/' + choose_icon + '.png',
+                        class: 'big-img'
+                    }
                 }, {
                     div: [{
                         h5: function (d) {
