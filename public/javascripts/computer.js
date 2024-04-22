@@ -497,7 +497,10 @@ $(function () {
                     table: [{
                         thead: {
                             tr: [{
-                                th: computer_.MiscText.Computer_Result_RESBaseTitle[lang2]
+                                th: computer_.MiscText.Computer_Result_RESBaseTitle[lang2],
+                                when: function (p) {
+                                    return !p.data.NoRESBase
+                                }
                             }, {
                                 th: function (d) {
                                     var s = d.data.State;
@@ -563,7 +566,8 @@ $(function () {
                                                     var color = d.data.Color || '';
                                                     return computer_.TextColorConfig[color];
                                                 },
-                                            }
+                                            },
+                                            when: !p.data.NoRESBase
                                         }, function (d) {
                                             if (p.data.RESState && p.data.RESState.length) {
                                                 p.data.RESState.forEach(function (tt, ind_) {

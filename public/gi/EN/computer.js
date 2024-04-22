@@ -18459,7 +18459,7 @@ var _Monsters = {
         "Title": [
             "Round Tummy Tum Tum"
         ],
-        "Desc1": "Highest difficulty: No character buffs, time limit 90s.<br>Every 25s, will switch between the Cryo and Hydro states, increasing corresponding RES by 100%. Initially under Cryo state, and the first switch is 10s into the battle.<br>Every 40s, will unleash \"Primordial Shower\", dealing massive DMG. If the character has a shield, this will only deal 20% of the original DMG. If the shield is not broken by the DMG, it will backfire, the Primo Geovishap will lose 3% HP and have all RES temporarily lowered.",
+        "Desc": "<b>Live</b> Highest difficulty: No character buffs, time limit 90s.<br>Every 25s, will switch between the Cryo and Hydro states, <b>increasing corresponding RES by 100%</b>. Initially under Cryo state, and the first switch is 10s into the battle.<br>Every 40s, will unleash \"Primordial Shower\", dealing massive DMG. If the character has a shield, this will only deal 20% of the original DMG. If the shield is not broken by the DMG, it will backfire, the Primo Geovishap will lose 3% HP and have all RES temporarily lowered.",
         "Color": "Rock",
         "HP": 2252.874,
         "HPCurve": 20,
@@ -18471,6 +18471,7 @@ var _Monsters = {
             "Water": 0.7,
             "Ice": 0.7
         },
+        "NoRESBase": true,
         "RESState": [
             {
                 "State": "4660501_Ice",
@@ -18494,7 +18495,7 @@ var _Monsters = {
             }
         ],
         "Ball": {
-            "Type": 1,
+            "Type": 0,
             "Point": 3,
             "Drop": "332"
         },
@@ -18513,7 +18514,7 @@ var _Monsters = {
         "Title": [
             "Gentle Potential Companion"
         ],
-        "Desc": "<b>Live</b> Highest difficulty: No character buffs, time limit 90s.<br>High up on its head is a <b><color style='color:#FF0000;'>36U</color> Pyro Primary Core</b>, 3 times the GU of Pyro Abys Mages' shield.<br>After destroying the Primary Core, will unleash Firestorm, blowing characters to the edge of the arena instantly, and summon a <b><color style='color:#FF0000;'>4U</color> Pyro Secondary Core</b> at its root.<br>After destroying the Secondary Core, it will fall into paralysis for 15s, during which all RES is greatly decreased. After recovering, will regenerate its Primary Core.",
+        "Desc": "<b>Live</b> Highest difficulty: No character buffs, time limit 90s.<br>High up on its head is a <b><color style='color:#FF0000;'>36U</color> Pyro Primary Core</b>, 3 times the GU of Pyro AbyssMages' shield.<br>After destroying the Primary Core, will unleash Firestorm, blowing characters to the edge of the arena instantly, and summon a <b><color style='color:#FF0000;'>4U</color> Pyro Secondary Core</b> at its root.<br>After destroying the Secondary Core, it will fall into paralysis for 15s, during which all RES is greatly decreased. After recovering, will regenerate its Primary Core.",
         "Color": "Fire",
         "HP": 32.175,
         "HPCurve": 2,
@@ -18555,7 +18556,7 @@ var _Monsters = {
         "Title": [
             "Hates Pyro Regisvine Fruits"
         ],
-        "Desc1": "Highest difficulty: No character buffs, time limit 90s.<br>Initially has <b><color style='color:#70AD47;'>10U</color> Dendro Armor</b>, increasing all RES. Destroying the armor will remove the RES increase.<br>When taking Electro DMG or suffering from Aggravate or Spread Reactions, will gain Energy. When taking Pyro DMG, will lose all Energy.<br>When Energy reaches its limit, will unleash powerful attacks for 10s~20s, then fall into paralysis for 16s.<br>After recovering, will regenerate its Dendro Armor.",
+        "Desc": "<b>Live</b> Highest difficulty: No character buffs, time limit 90s.<br>Initially has <b><color style='color:#70AD47;'>10U</color> Dendro Armor</b>, increasing all RES. Destroying the armor will remove the RES increase.<br>When taking Electro DMG or suffering from Aggravate or Spread Reactions, will gain Energy. When taking Pyro DMG, will lose all Energy.<br>When Energy reaches its limit, will unleash powerful attacks for 10s~20s, then fall into paralysis for 16s.<br>After recovering, will regenerate its Dendro Armor.",
         "Color": "Grass",
         "HP": 53.82,
         "HPCurve": 2,
@@ -18603,7 +18604,7 @@ var _Monsters = {
         "Title": [
             "Best Ride"
         ],
-        "Desc1": "Highest difficulty: No character buffs, time limit 90s.<br>Initially has a <b><color style='color:#7030A0;'>19U</color> Electro Millennial Pearl</b>, increasing all RES by 100%.<br>When Millennial Pearl drops to 7U by reactions, will unleash Fontemer Hoarthunder and summon 4 swiftly moving Electro Cores, each 0.4U Electro.<br>If all Cores are destroyed in time, the Millennial Pearl is destroyed and all RES increase is removed. The Millennial Pearl will respawn after 18s.<br>If the Cores are not destroyed in time, the Millennial Pearl will regenerate Electro GU.",
+        "Desc": "<b>Live</b> Highest difficulty: No character buffs, time limit 90s.<br>Initially has a <b><color style='color:#7030A0;'>19U</color> Electro Millennial Pearl</b>, increasing all RES by 100%.<br>When Millennial Pearl drops to 7U by reactions, will unleash Fontemer Hoarthunder and summon 4 <b>swiftly moving</b> Electro Cores, each 0.4U Electro.<br>If all Cores are destroyed in time, the Millennial Pearl is destroyed and all RES increase is removed. The Millennial Pearl will respawn after 18s.<br>If the Cores are not destroyed in time, the Millennial Pearl will regenerate Electro GU.",
         "Color": "Elec",
         "HP": 39,
         "HPCurve": 2,
