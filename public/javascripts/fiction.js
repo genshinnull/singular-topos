@@ -123,7 +123,7 @@ $(function () {
                             {
                                 div: [
                                     {
-                                        p: txt.Cycle55[lang],
+                                        p: '',
                                         class: 'target_c'
                                     },
                                     {
@@ -359,6 +359,7 @@ $(function () {
                 }
             })
         })
+        $('.target_c').html(txt.Cycle55[lang].replaceAll("#", cur_floor_data.T))
         $('.target_t').empty().render({
             template: {
                 p: [

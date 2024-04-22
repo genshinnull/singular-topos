@@ -208,8 +208,8 @@ var txt = {
         "EN": "Total Cycles: "
     },
     "Cycle55": {
-        "CH": "总轮数：4+4",
-        "EN": "Total Cycles: 4+4"
+        "CH": "总轮数：#+#",
+        "EN": "Total Cycles: #+#"
     },
     "Wave": [
         {
