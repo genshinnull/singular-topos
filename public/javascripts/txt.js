@@ -642,11 +642,11 @@ var links = {
         },
         {
             "Name": {
-                "CH": "…",
-                "EN": "...",
-                "RU": "..."
+                "CH": "幻想真境",
+                "EN": "Fantasy Realm",
+                "RU": "Fantasy Realm"
             },
-            "Link": "/gi/maze"
+            "Link": "/gi/fantasy"
         },
         {
             "Name": {

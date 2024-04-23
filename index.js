@@ -1195,6 +1195,23 @@ app.get('/gi/rogue', async (req, res) => {
     res.render('maze', result);
 });
 
+app.get('/gi/fantasy/', async (req, res) => {
+    let result = {};
+    let { lang = '' } = req.query;
+    result.lang = lang;
+    result.imgpre = '../../';
+    res.render('maze', result);
+});
+
+app.get('/gi/fantasy', async (req, res) => {
+    let result = {};
+    let { lang = '' } = req.query;
+    result.lang = lang;
+    result.imgpre = '../';
+    res.render('maze', result);
+});
+
+
 const PORT = process.env.PORT | 8080
 app.listen(PORT);
 

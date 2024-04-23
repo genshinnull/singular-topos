@@ -123,15 +123,15 @@ var GI = [
     },
     {
         "Title": {
-            "CH": "…",
-            "EN": "...",
-            "RU": "..."
+            "CH": "幻想真境",
+            "EN": "Fantasy Realm",
+            "RU": "Fantasy Realm"
         },
         "Features": [],
         "Href": {
-            "CH": "/gi/maze",
-            "EN": "/gi/maze",
-            "RU": "/gi/maze"
+            "CH": "/gi/fantasy",
+            "EN": "/gi/fantasy",
+            "RU": "/gi/fantasy"
         }
     },
     {
