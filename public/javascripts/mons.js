@@ -201,6 +201,11 @@ $(function () {
                                     error: function (d) {
                                         $(d.sender).remove()
                                     }
+                                },
+                                event: {
+                                    error: function (d) {
+                                        $(d.sender).hide()
+                                    }
                                 }
                             },
                             {

@@ -457,7 +457,12 @@ $(function () {
                     },
                     {
                         img: imgpre + `homdgcat-res/Avatar/[[Icon]].png`,
-                        class: 'avatar-head'
+                        class: 'avatar-head',
+                        event: {
+                            error: function (d) {
+                                $(d.sender).hide()
+                            }
+                        }
                     },
                     {
                         p: `[[Name]]`,
@@ -935,6 +940,11 @@ $(function () {
                                             class: 'gacha',
                                             when: function (k) {
                                                 return k.data.Icon && !k.data.Icon.includes("Player")
+                                            },
+                                            event: {
+                                                error: function (d) {
+                                                    $(d.sender).hide()
+                                                }
                                             }
                                         },
                                         {
@@ -1022,6 +1032,11 @@ $(function () {
                                                                 },
                                                                 style: {
                                                                     'margin-right': '10px'
+                                                                },
+                                                                event: {
+                                                                    error: function (d) {
+                                                                        $(d.sender).hide()
+                                                                    }
                                                                 }
                                                             },
                                                         ],
@@ -1039,7 +1054,12 @@ $(function () {
                                                                 if (!mat.Icon) return imgpre + "homdgcat-res/monster/keq.png"
                                                                 return imgpre + "homdgcat-res/Mat/" + mat.Icon + ".png"
                                                             },
-                                                            class: 'img_2'
+                                                            class: 'img_2',
+                                                            event: {
+                                                                error: function (d) {
+                                                                    $(d.sender).hide()
+                                                                }
+                                                            }
                                                         },
                                                         attr: { target: '_blank' },
                                                         class: 'mat_a'
@@ -1068,6 +1088,11 @@ $(function () {
                                                                 if (!mat.Icon) return imgpre + "homdgcat-res/monster/keq.png"
                                                                 return imgpre + "homdgcat-res/Mat/" + mat.Icon + ".png"
                                                             },
+                                                            event: {
+                                                                error: function (d) {
+                                                                    $(d.sender).hide()
+                                                                }
+                                                            }
                                                         },
                                                         attr: { target: '_blank' },
                                                         class: 'mat_a'
@@ -1101,6 +1126,11 @@ $(function () {
                                                                 },
                                                                 style: {
                                                                     'margin-right': '10px'
+                                                                },
+                                                                event: {
+                                                                    error: function (d) {
+                                                                        $(d.sender).hide()
+                                                                    }
                                                                 }
                                                             },
                                                         ],
@@ -1124,7 +1154,12 @@ $(function () {
                                                                 if (!mat.Icon) return imgpre + "homdgcat-res/monster/keq.png"
                                                                 return imgpre + "homdgcat-res/Mat/" + mat.Icon + ".png"
                                                             },
-                                                            class: 'img_2'
+                                                            class: 'img_2',
+                                                            event: {
+                                                                error: function (d) {
+                                                                    $(d.sender).hide()
+                                                                }
+                                                            }
                                                         },
                                                         attr: { target: '_blank' },
                                                         class: 'mat_a'
@@ -1157,6 +1192,11 @@ $(function () {
                                                                 if (!mat) return imgpre + "homdgcat-res/monster/keq.png"
                                                                 if (!mat.Icon) return imgpre + "homdgcat-res/monster/keq.png"
                                                                 return imgpre + "homdgcat-res/Mat/" + mat.Icon + ".png"
+                                                            },
+                                                            event: {
+                                                                error: function (d) {
+                                                                    $(d.sender).hide()
+                                                                }
                                                             }
                                                         },
                                                         attr: { target: '_blank' },
@@ -1192,6 +1232,11 @@ $(function () {
                                                                 },
                                                                 style: {
                                                                     'margin-right': '10px'
+                                                                },
+                                                                event: {
+                                                                    error: function (d) {
+                                                                        $(d.sender).hide()
+                                                                    }
                                                                 }
                                                             }
                                                         ],
@@ -1216,7 +1261,12 @@ $(function () {
                                                                 if (!mat.Icon) return imgpre + "homdgcat-res/monster/keq.png"
                                                                 return imgpre + "homdgcat-res/Mat/" + mat.Icon + ".png"
                                                             },
-                                                            class: 'img_2'
+                                                            class: 'img_2',
+                                                            event: {
+                                                                error: function (d) {
+                                                                    $(d.sender).hide()
+                                                                }
+                                                            }
                                                         },
                                                         attr: { target: '_blank' },
                                                         class: 'mat_a'
@@ -1285,6 +1335,11 @@ $(function () {
                                                         {
                                                             img: imgpre + 'homdgcat-res/Avatar/' + _AvatarCostumeConfig[this_avatar._id].Namecard.Pic + '.png',
                                                             class: 'namecard',
+                                                            event: {
+                                                                error: function (d) {
+                                                                    $(d.sender).hide()
+                                                                }
+                                                            }
                                                         },
                                                         {
                                                             p: _AvatarCostumeConfig[this_avatar._id].Namecard.Desc,
@@ -1346,6 +1401,11 @@ $(function () {
                                                             {
                                                                 img: imgpre + 'homdgcat-res/Mat/UI_ItemIcon_' + dish.ID + '.png',
                                                                 class: 'avatar_costume_img',
+                                                                event: {
+                                                                    error: function (d) {
+                                                                        $(d.sender).hide()
+                                                                    }
+                                                                }
                                                             },
                                                             {
                                                                 p: dish.Desc
@@ -1357,6 +1417,11 @@ $(function () {
                                                                             div: [
                                                                                 {
                                                                                     img: imgpre + 'homdgcat-res/Mat/UI_ItemIcon_' + t + '.png',
+                                                                                    event: {
+                                                                                        error: function (d) {
+                                                                                            $(d.sender).hide()
+                                                                                        }
+                                                                                    }
                                                                                 },
                                                                                 {
                                                                                     span: n.toString(),
@@ -1423,6 +1488,11 @@ $(function () {
                                                             when: function (k) {
                                                                 return k.data.Icon
                                                             },
+                                                            event: {
+                                                                error: function (d) {
+                                                                    $(d.sender).hide()
+                                                                }
+                                                            }
                                                         },
                                                         {
                                                             div: [
@@ -1625,21 +1695,36 @@ $(function () {
                                                     return imgpre + 'homdgcat-res/AvatarSkill/' + k.data.Icon + '.png'
                                                 },
                                                 class: 'head_left',
-                                                when: show_icon
+                                                when: show_icon,
+                                                event: {
+                                                    error: function (d) {
+                                                        $(d.sender).hide()
+                                                    }
+                                                }
                                             },
                                             {
                                                 img: function (k) {
                                                     return imgpre + 'homdgcat-res/AvatarSkill/' + k.data.Icon2 + '.png'
                                                 },
                                                 class: 'head_left',
-                                                when: "Icon2"
+                                                when: "Icon2",
+                                                event: {
+                                                    error: function (d) {
+                                                        $(d.sender).hide()
+                                                    }
+                                                }
                                             },
                                             {
                                                 img: function (k) {
                                                     return imgpre + 'homdgcat-res/AvatarSkill/' + k.data.Icon3 + '.png'
                                                 },
                                                 class: 'head_left',
-                                                when: "Icon3"
+                                                when: "Icon3",
+                                                event: {
+                                                    error: function (d) {
+                                                        $(d.sender).hide()
+                                                    }
+                                                }
                                             },
                                             {
                                                 p: function (k) {
@@ -1824,21 +1909,36 @@ $(function () {
                                             return imgpre + 'homdgcat-res/AvatarSkill/' + k.data.Icon + '.png'
                                         },
                                         class: 'head_left',
-                                        when: show_icon
+                                        when: show_icon,
+                                        event: {
+                                            error: function (d) {
+                                                $(d.sender).hide()
+                                            }
+                                        }
                                     },
                                     {
                                         img: function (k) {
                                             return imgpre + 'homdgcat-res/AvatarSkill/' + k.data.Icon2 + '.png'
                                         },
                                         class: 'head_left',
-                                        when: "Icon2"
+                                        when: "Icon2",
+                                        event: {
+                                            error: function (d) {
+                                                $(d.sender).hide()
+                                            }
+                                        }
                                     },
                                     {
                                         img: function (k) {
                                             return imgpre + 'homdgcat-res/AvatarSkill/' + k.data.Icon3 + '.png'
                                         },
                                         class: 'head_left',
-                                        when: "Icon3"
+                                        when: "Icon3",
+                                        event: {
+                                            error: function (d) {
+                                                $(d.sender).hide()
+                                            }
+                                        }
                                     },
                                     {
                                         p: function (k) {
@@ -1879,21 +1979,36 @@ $(function () {
                                             return imgpre + 'homdgcat-res/AvatarSkill/' + k.data.Icon + '.png'
                                         },
                                         class: 'head_left',
-                                        when: show_icon
+                                        when: show_icon,
+                                        event: {
+                                            error: function (d) {
+                                                $(d.sender).hide()
+                                            }
+                                        }
                                     },
                                     {
                                         img: function (k) {
                                             return imgpre + 'homdgcat-res/AvatarSkill/' + k.data.Icon2 + '.png'
                                         },
                                         class: 'head_left',
-                                        when: "Icon2"
+                                        when: "Icon2",
+                                        event: {
+                                            error: function (d) {
+                                                $(d.sender).hide()
+                                            }
+                                        }
                                     },
                                     {
                                         img: function (k) {
                                             return imgpre + 'homdgcat-res/AvatarSkill/' + k.data.Icon3 + '.png'
                                         },
                                         class: 'head_left',
-                                        when: "Icon3"
+                                        when: "Icon3",
+                                        event: {
+                                            error: function (d) {
+                                                $(d.sender).hide()
+                                            }
+                                        }
                                     },
                                     {
                                         p: function (k) {
@@ -2686,7 +2801,12 @@ $(function () {
                             img: function (k) {
                                 return imgpre + 'homdgcat-res/Relic/' + k.data.Icon + '_4.png'
                             },
-                            class: 'relic-left'
+                            class: 'relic-left',
+                            event: {
+                                error: function (d) {
+                                    $(d.sender).hide()
+                                }
+                            }
                         },
                         {
                             div: {
@@ -2787,23 +2907,48 @@ $(function () {
                             div: [
                                 {
                                     img: imgpre + 'homdgcat-res/Relic/' + cur_relic.Icon + '_4.png',
-                                    class: 'relic_image'
+                                    class: 'relic_image',
+                                    event: {
+                                        error: function (d) {
+                                            $(d.sender).hide()
+                                        }
+                                    }
                                 },
                                 {
                                     img: imgpre + 'homdgcat-res/Relic/' + cur_relic.Icon + '_2.png',
-                                    class: 'relic_image'
+                                    class: 'relic_image',
+                                    event: {
+                                        error: function (d) {
+                                            $(d.sender).hide()
+                                        }
+                                    }
                                 },
                                 {
                                     img: imgpre + 'homdgcat-res/Relic/' + cur_relic.Icon + '_5.png',
-                                    class: 'relic_image'
+                                    class: 'relic_image',
+                                    event: {
+                                        error: function (d) {
+                                            $(d.sender).hide()
+                                        }
+                                    }
                                 },
                                 {
                                     img: imgpre + 'homdgcat-res/Relic/' + cur_relic.Icon + '_1.png',
-                                    class: 'relic_image'
+                                    class: 'relic_image',
+                                    event: {
+                                        error: function (d) {
+                                            $(d.sender).hide()
+                                        }
+                                    }
                                 },
                                 {
                                     img: imgpre + 'homdgcat-res/Relic/' + cur_relic.Icon + '_3.png',
-                                    class: 'relic_image'
+                                    class: 'relic_image',
+                                    event: {
+                                        error: function (d) {
+                                            $(d.sender).hide()
+                                        }
+                                    }
                                 },
                             ],
                             class: 'a_section_content',
@@ -2908,8 +3053,11 @@ $(function () {
                                             click: function () {
                                                 $('.r_select span').removeClass('active')
                                                 $('.r_select span[data-id="1"]').addClass('active')
+                                            },
+                                            error: function (d) {
+                                                $(d.sender).hide()
                                             }
-                                        }
+                                        },
                                     },
                                     style: {
                                         'margin': '0',
@@ -2988,6 +3136,11 @@ $(function () {
                                     style: {
                                         width: '50%',
                                         'min-width': '80px'
+                                    },
+                                    event: {
+                                        error: function (d) {
+                                            $(d.sender).hide()
+                                        }
                                     }
                                 },
                                 {
@@ -2998,6 +3151,11 @@ $(function () {
                                     style: {
                                         width: '50%',
                                         'min-width': '80px'
+                                    },
+                                    event: {
+                                        error: function (d) {
+                                            $(d.sender).hide()
+                                        }
                                     }
                                 },
                                 {
@@ -3176,6 +3334,11 @@ $(function () {
                                         style: {
                                             width: '40%',
                                             'max-width': '140px'
+                                        },
+                                        event: {
+                                            error: function (d) {
+                                                $(d.sender).hide()
+                                            }
                                         }
                                     },
                                     {
@@ -3183,6 +3346,11 @@ $(function () {
                                         style: {
                                             width: '40%',
                                             'max-width': '140px'
+                                        },
+                                        event: {
+                                            error: function (d) {
+                                                $(d.sender).hide()
+                                            }
                                         }
                                     },
                                 ],
@@ -3278,13 +3446,16 @@ $(function () {
                             {
                                 div: [
                                     {
-                                        a: function (k) {
-                                            return '/gi/item/' + wpn.AscMatID + '?lang=' + lang3
-                                        },
+                                        a: '/gi/item/' + wpn.AscMatID + '?lang=' + lang3,
                                         t: {
                                             img: imgpre + 'homdgcat-res/Mat/UI_ItemIcon_' + wpn.AscMatID + '.png',
                                             style: {
                                                 width: '60px'
+                                            },
+                                            event: {
+                                                error: function (d) {
+                                                    $(d.sender).hide()
+                                                }
                                             }
                                         },
                                         attr: { target: '_blank' },
@@ -3321,6 +3492,11 @@ $(function () {
                                                 },
                                                 style: {
                                                     width: '60px'
+                                                },
+                                                event: {
+                                                    error: function (d) {
+                                                        $(d.sender).hide()
+                                                    }
                                                 }
                                             },
                                         ],
@@ -3344,6 +3520,11 @@ $(function () {
                                             class: 'img_2',
                                             style: {
                                                 width: '60px'
+                                            },
+                                            event: {
+                                                error: function (d) {
+                                                    $(d.sender).hide()
+                                                }
                                             }
                                         },
                                         attr: { target: '_blank' },
@@ -3377,6 +3558,11 @@ $(function () {
                                                 },
                                                 style: {
                                                     width: '60px'
+                                                },
+                                                event: {
+                                                    error: function (d) {
+                                                        $(d.sender).hide()
+                                                    }
                                                 }
                                             },
                                         ],
@@ -3400,6 +3586,11 @@ $(function () {
                                             class: 'img_2',
                                             style: {
                                                 width: '60px'
+                                            },
+                                            event: {
+                                                error: function (d) {
+                                                    $(d.sender).hide()
+                                                }
                                             }
                                         },
                                         attr: { target: '_blank' },
@@ -3577,6 +3768,11 @@ $(function () {
                             return imgpre + 'homdgcat-res/Gacha/' + ascic.replace("AvatarIcon", "Costume") + '.png'
                         },
                         class: 'gacha',
+                        event: {
+                            error: function (d) {
+                                $(d.sender).hide()
+                            }
+                        }
                     },
                     {
                         p: ascib,
