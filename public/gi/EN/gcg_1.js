@@ -22,8 +22,102 @@ var _card = [
             "Title": "\"Driving Thunder\" Keqing",
             "Story": "She can build decks heretofore not conceived and win battles in which victory is unthinkable.",
             "K": [
-                104,
-                100,
+                5
+            ]
+        },
+        {
+            "_id": 2304,
+            "Name": "Emperor of Fire and Iron",
+            "Tag": [
+                "GCG_TAG_ELEMENT_PYRO",
+                "GCG_TAG_WEAPON_NONE",
+                "GCG_TAG_CAMP_MONSTER"
+            ],
+            "Skills": [
+                23041,
+                23042,
+                23043,
+                23044,
+                23046,
+                23047
+            ],
+            "HP": 6,
+            "SP": 2,
+            "Icon": "UI_Gcg_CardFace_Char_Monster_HermitCrabPrimo",
+            "Title": "Emperor of Fire and Iron",
+            "Story": "One of the two sovereigns who once stood at the apex of the aberrant species of the Fontemer. An Armored Crab that has avoided predation, and has constantly partook in hunting and eating. Its imperial title is made half in awe, and half in jest.",
+            "K": [
+                5,
+                53,
+                6,
+                103
+            ]
+        },
+        {
+            "_id": 2203,
+            "Name": "Abyss Herald: Wicked Torrents",
+            "Tag": [
+                "GCG_TAG_ELEMENT_HYDRO",
+                "GCG_TAG_WEAPON_NONE",
+                "GCG_TAG_CAMP_MONSTER"
+            ],
+            "Skills": [
+                22031,
+                22032,
+                22033,
+                22034,
+                22035,
+                22037,
+                22038
+            ],
+            "HP": 6,
+            "SP": 2,
+            "Icon": "UI_Gcg_CardFace_Char_Monster_InvokerHeraldWater",
+            "Title": "Abyss Herald: Wicked Torrents",
+            "Story": "The world shall be severed, and all shall be obliterated.",
+            "K": [
+                53
+            ]
+        },
+        {
+            "_id": 1509,
+            "Name": "Faruzan",
+            "Tag": [
+                "GCG_TAG_ELEMENT_ANEMO",
+                "GCG_TAG_WEAPON_BOW",
+                "GCG_TAG_NATION_SUMERU"
+            ],
+            "Skills": [
+                15091,
+                15092,
+                15093
+            ],
+            "HP": 10,
+            "SP": 2,
+            "Icon": "UI_Gcg_CardFace_Char_Avatar_Faruzan",
+            "Title": "\"Enigmatic Machinist\" Faruzan",
+            "Story": "Simple machines, mysterious world",
+            "K": []
+        },
+        {
+            "_id": 1411,
+            "Name": "Kuki Shinobu",
+            "Tag": [
+                "GCG_TAG_ELEMENT_ELECTRO",
+                "GCG_TAG_WEAPON_SWORD",
+                "GCG_TAG_NATION_INAZUMA"
+            ],
+            "Skills": [
+                14111,
+                14112,
+                14113
+            ],
+            "HP": 10,
+            "SP": 2,
+            "Icon": "UI_Gcg_CardFace_Char_Avatar_Shinobu",
+            "Title": "\"Mender of Tribulations\" Kuki Shinobu",
+            "Story": "Master of all trades, deputy of the oni.",
+            "K": [
                 5
             ]
         },
@@ -47,7 +141,6 @@ var _card = [
             "Title": "Thunder in the Mist: Electro Cicin Mage",
             "Story": "...Just as the scent of Mist Grass intoxicates the Electro Cicins, so too does the sadistic mage hanker after the pleasure of toying with her foe...",
             "K": [
-                104,
                 204
             ]
         },
@@ -69,10 +162,7 @@ var _card = [
             "Icon": "UI_Gcg_CardFace_Char_Avatar_Momoka",
             "Title": "\"Cat Upon the Eaves\" Kirara",
             "Story": "On tails twain and padded feet, to all doors shall she deliver.",
-            "K": [
-                107,
-                100
-            ]
+            "K": []
         },
         {
             "_id": 1210,
@@ -96,8 +186,7 @@ var _card = [
             "Title": "\"Ordainer of Inexorable Judgment\" Neuvillette",
             "Story": "He who looks down on all that are haughty.",
             "K": [
-                5,
-                102
+                5
             ]
         },
         {
@@ -119,9 +208,7 @@ var _card = [
             "Icon": "UI_Gcg_CardFace_Char_Avatar_Charlotte",
             "Title": "\"Lens of Verity\" Charlotte",
             "Story": "\"Your credible source of the unbelievable truth!\"",
-            "K": [
-                101
-            ]
+            "K": []
         },
         {
             "_id": 2403,
@@ -144,9 +231,7 @@ var _card = [
             "Title": "Millennial Pearl Seahorse",
             "Story": "One of the two sovereigns standing at the apex of the Fontemer Aberrants. Poets and authors view it as a proud and noble creature, thus bestowing it with its high-flown title.",
             "K": [
-                104,
-                3,
-                100
+                3
             ]
         },
         {
@@ -169,8 +254,7 @@ var _card = [
             "Title": "Cryo Hypostasis",
             "Story": "Code name: Daleth. A high-purity Cryo entity.<br>It doesn't seem all that good at ball sports...",
             "K": [
-                5,
-                101
+                5
             ]
         },
         {
@@ -193,8 +277,6 @@ var _card = [
             "Title": "\"Mujina Ninja\" Sayu",
             "Story": "By your side without a trace, like a character from a dream.",
             "K": [
-                105,
-                100,
                 53
             ]
         },
@@ -216,10 +298,7 @@ var _card = [
             "Icon": "UI_Gcg_CardFace_Char_Avatar_Tohma",
             "Title": "\"Protector From Afar\" Thoma",
             "Story": "A protector from abroad, loyal to the end.",
-            "K": [
-                100,
-                103
-            ]
+            "K": []
         },
         {
             "_id": 6604,
@@ -242,9 +321,6 @@ var _card = [
             "Title": "",
             "Story": "",
             "K": [
-                104,
-                106,
-                100,
                 1012
             ]
         },
@@ -269,10 +345,7 @@ var _card = [
             "Title": "",
             "Story": "",
             "K": [
-                106,
-                100,
-                1012,
-                103
+                1012
             ]
         },
         {
@@ -296,10 +369,7 @@ var _card = [
             "Title": "",
             "Story": "",
             "K": [
-                106,
-                100,
-                1012,
-                102
+                1012
             ]
         },
         {
@@ -323,9 +393,6 @@ var _card = [
             "Title": "",
             "Story": "",
             "K": [
-                106,
-                101,
-                100,
                 1012
             ]
         },
@@ -349,8 +416,6 @@ var _card = [
             "Title": "Ancient Geovishap Ancestor: Azhdaha",
             "Story": "The faint rattling of this dragon lord's shackles and his deep, angry growl echo through the bowels of the mountains like memories of a bygone era.",
             "K": [
-                106,
-                100,
                 1012
             ]
         },
@@ -376,8 +441,6 @@ var _card = [
             "Title": "\"Dragon of the East\" Dvalin",
             "Story": "\"How wonderful it would have been if you were as I, witnessing your noble, beautiful form as you soared through the blue sky.\"<br>\"Then you would know that this sky and this earth are both things worth fighting for.\"",
             "K": [
-                105,
-                100,
                 53
             ]
         },
@@ -400,9 +463,7 @@ var _card = [
             "Icon": "UI_Gcg_CardFace_Char_Monster_Raijin",
             "Title": "\"Lingering Hatred\" Thunder Manifestation",
             "Story": "As long as the grudges of the land do not fade, so will the roaring thunder persist.",
-            "K": [
-                104
-            ]
+            "K": []
         },
         {
             "_id": 2303,
@@ -427,8 +488,7 @@ var _card = [
             "Title": "\"Poetry and Secret Histories\" Eremite Scorching Loremaster",
             "Story": "Those who still remember will never betray the spirit of the sands yet flowing through their veins.",
             "K": [
-                310,
-                103
+                310
             ]
         },
         {
@@ -450,9 +510,7 @@ var _card = [
             "Icon": "UI_Gcg_CardFace_Char_Monster_LaSignoraHarbinger",
             "Title": "",
             "Story": "",
-            "K": [
-                103
-            ]
+            "K": []
         },
         {
             "_id": 2102,
@@ -475,8 +533,7 @@ var _card = [
             "Title": "\"The Eighth Harbinger\" La Signora",
             "Story": "The crimson dawn was reflected in her pupils, and at last, she unfolded her flaming wings and flew towards the light.<br>\"But that light is not the dawn, dear Rosalyne. That is a sea of flame that will consume everything.\"<br>Yet it mattered not, for she knew in her heart that the flames had devoured her long ago.",
             "K": [
-                1013,
-                101
+                1013
             ]
         },
         {
@@ -498,8 +555,6 @@ var _card = [
             "Title": "\"Admonishing Instruction\" Alhaitham",
             "Story": "Learning, thinking, and taking care of business.",
             "K": [
-                107,
-                100,
                 4
             ]
         },
@@ -521,10 +576,7 @@ var _card = [
             "Icon": "UI_Gcg_CardFace_Char_Avatar_Gorou",
             "Title": "\"Canine Warrior\" Gorou",
             "Story": "The leader of the pack, leading the soldiers onward!",
-            "K": [
-                106,
-                100
-            ]
+            "K": []
         },
         {
             "_id": 1508,
@@ -546,10 +598,7 @@ var _card = [
             "Icon": "UI_Gcg_CardFace_Char_Avatar_Linette",
             "Title": "\"Elegance in the Shadows\" Lynette",
             "Story": "The firmament glimpsed in a reflected moon.",
-            "K": [
-                105,
-                100
-            ]
+            "K": []
         },
         {
             "_id": 1310,
@@ -573,9 +622,7 @@ var _card = [
             "Title": "\"Spectacle of Phantasmagoria\" Lyney",
             "Story": "Those flowers in the mirror... who are they for?",
             "K": [
-                100,
-                5,
-                103
+                5
             ]
         },
         {
@@ -597,10 +644,7 @@ var _card = [
             "Icon": "UI_Gcg_CardFace_Char_Avatar_Yelan",
             "Title": "\"Valley Orchid\" Yelan",
             "Story": "The world is vast and infinite, the solitary one comes and goes as she pleases.",
-            "K": [
-                100,
-                102
-            ]
+            "K": []
         },
         {
             "_id": 1109,
@@ -620,10 +664,7 @@ var _card = [
             "Icon": "UI_Gcg_CardFace_Char_Avatar_Layla",
             "Title": "\"Fantastical Evening Star\" Layla",
             "Story": "As night falls, the stars swirl and the moon wanders amidst dreams.",
-            "K": [
-                100,
-                101
-            ]
+            "K": []
         },
         {
             "_id": 1705,
@@ -643,9 +684,7 @@ var _card = [
             "Icon": "UI_Gcg_CardFace_Char_Avatar_Baizhuer",
             "Title": "\"Beyond Mortality\" Baizhu",
             "Story": "Living with many maladies, where will one find a cure?",
-            "K": [
-                107
-            ]
+            "K": []
         },
         {
             "_id": 1410,
@@ -665,10 +704,7 @@ var _card = [
             "Icon": "UI_Gcg_CardFace_Char_Avatar_Dori",
             "Title": "\"Treasure of Dream Garden\" Dori",
             "Story": "The Mora, the merrier!",
-            "K": [
-                104,
-                100
-            ]
+            "K": []
         },
         {
             "_id": 1208,
@@ -688,10 +724,7 @@ var _card = [
             "Icon": "UI_Gcg_CardFace_Char_Avatar_Nilou",
             "Title": "\"Dance of Lotuslight\" Nilou",
             "Story": "Steps floating like lotus petals, emerging from an intoxicating dream.",
-            "K": [
-                100,
-                102
-            ]
+            "K": []
         },
         {
             "_id": 1704,
@@ -711,10 +744,7 @@ var _card = [
             "Icon": "UI_Gcg_CardFace_Char_Avatar_Yaoyao",
             "Title": "\"Burgeoning Grace\" Yaoyao",
             "Story": "An adeptal constitution.",
-            "K": [
-                107,
-                100
-            ]
+            "K": []
         },
         {
             "_id": 1506,
@@ -733,9 +763,7 @@ var _card = [
             "Icon": "UI_Gcg_CardFace_Char_Avatar_Wanderer",
             "Title": "\"Eons Adrift\" Wanderer",
             "Story": "Tribulations uncounted, trials unknowable.",
-            "K": [
-                105
-            ]
+            "K": []
         },
         {
             "_id": 1309,
@@ -759,9 +787,7 @@ var _card = [
             "Title": "\"Flame-Mane\" Dehya",
             "Story": "The eyes of a vulture, the spirit of a lion, an unbridled daughter of the desert.",
             "K": [
-                100,
-                53,
-                103
+                53
             ]
         },
         {
@@ -783,10 +809,7 @@ var _card = [
             "Icon": "UI_Gcg_CardFace_Char_Monster_Fungusgrass",
             "Title": "\"Lord of Fungi\" Jadeplume Terrorshroom",
             "Story": "If you keep silent and listen closely, you can hear the sound of the ruler of the Shroom-Kin inspecting its territory...",
-            "K": [
-                107,
-                100
-            ]
+            "K": []
         },
         {
             "_id": 2601,
@@ -808,9 +831,7 @@ var _card = [
             "Icon": "UI_Gcg_CardFace_Char_Monster_Bruterock",
             "Title": "\"Vale-Crosser\" Stonehide Lawachurl",
             "Story": "Go around — the way ahead is the realm of the \"king.\"",
-            "K": [
-                100
-            ]
+            "K": []
         },
         {
             "_id": 2501,
@@ -831,10 +852,7 @@ var _card = [
             "Icon": "UI_Gcg_CardFace_Char_Monster_Ningyo",
             "Title": "\"Ingenious Machine\" Maguu Kenki",
             "Story": "Even today, it still patrols the place where fate was severed.",
-            "K": [
-                105,
-                100
-            ]
+            "K": []
         },
         {
             "_id": 2401,
@@ -858,7 +876,6 @@ var _card = [
             "Title": "Electro Hypostasis",
             "Story": "Code name: Aleph. A high-purity Electro entity.<br>Even if you win at rock-paper-scissors, Aleph is not one to admit defeat.",
             "K": [
-                104,
                 53
             ]
         },
@@ -874,16 +891,15 @@ var _card = [
                 23021,
                 23022,
                 23023,
-                23024
+                23024,
+                23028
             ],
             "HP": 6,
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Monster_DeaconFire",
             "Title": "Abyss Lector: Fathomless Flames",
             "Story": "From chapters of canon revealed come much heeded admonishments.",
-            "K": [
-                103
-            ]
+            "K": []
         },
         {
             "_id": 2301,
@@ -904,10 +920,7 @@ var _card = [
             "Icon": "UI_Gcg_CardFace_Char_Monster_Fatuus",
             "Title": "\"Blade of Settlement\" Agent",
             "Story": "\"There is no running from your debt, be you living or otherwise.\"",
-            "K": [
-                100,
-                103
-            ]
+            "K": []
         },
         {
             "_id": 2202,
@@ -927,9 +940,7 @@ var _card = [
             "Icon": "UI_Gcg_CardFace_Char_Monster_Maidenwater",
             "Title": "\"Snezhnayan Maiden\" Mirror Envoy",
             "Story": "All secrets shall be concealed within the mirror of glaring brightness...",
-            "K": [
-                102
-            ]
+            "K": []
         },
         {
             "_id": 2201,
@@ -950,9 +961,7 @@ var _card = [
             "Icon": "UI_Gcg_CardFace_Char_Monster_Oceanid",
             "Title": "\"Lady of Clear Waters\" Rhodeia",
             "Story": "\"As long as rain falls and rivers flow... water will exist forever... \"",
-            "K": [
-                102
-            ]
+            "K": []
         },
         {
             "_id": 2101,
@@ -973,8 +982,7 @@ var _card = [
             "Title": "\"Cicin of the Hollow Mist\" Cryo Cicin Mage",
             "Story": "And so long as the Mist Grass yet lingers, the Cryo Cicins will not abandon her.",
             "K": [
-                201,
-                101
+                201
             ]
         },
         {
@@ -996,9 +1004,7 @@ var _card = [
             "Icon": "UI_Gcg_CardFace_Char_Avatar_Nahida",
             "Title": "\"Physic of Purity\" Nahida",
             "Story": "The panacea brings purity, and from the palace depths is spring renewed.",
-            "K": [
-                107
-            ]
+            "K": []
         },
         {
             "_id": 1702,
@@ -1019,8 +1025,6 @@ var _card = [
             "Title": "\"Verdant Strider\" Tighnari",
             "Story": "From a certain perspective, experience does not hold parity with wisdom.",
             "K": [
-                107,
-                100,
                 5
             ]
         },
@@ -1042,10 +1046,7 @@ var _card = [
             "Icon": "UI_Gcg_CardFace_Char_Avatar_Collei",
             "Title": "\"Sprout of Rebirth\" Collei",
             "Story": "\"'Shouting the name of your card loudly will increase its power many-fold'... You've got to be kidding, right?\"",
-            "K": [
-                107,
-                100
-            ]
+            "K": []
         },
         {
             "_id": 1605,
@@ -1065,10 +1066,7 @@ var _card = [
             "Icon": "UI_Gcg_CardFace_Char_Avatar_Itto",
             "Title": "\"Hanamizaka Heroics\" Arataki Itto",
             "Story": "Arataki \"The Ultimate TCG Champion\" Itto",
-            "K": [
-                106,
-                100
-            ]
+            "K": []
         },
         {
             "_id": 1604,
@@ -1088,10 +1086,7 @@ var _card = [
             "Icon": "UI_Gcg_CardFace_Char_Avatar_Albedo",
             "Title": "\"Kreideprinz\" Albedo",
             "Story": "Nigredo and calx, rubedo and citrinitas.",
-            "K": [
-                106,
-                100
-            ]
+            "K": []
         },
         {
             "_id": 1603,
@@ -1112,10 +1107,7 @@ var _card = [
             "Icon": "UI_Gcg_CardFace_Char_Avatar_Zhongli",
             "Title": "\"Vago Mundo\" Zhongli",
             "Story": "A hidden gemstone can illuminate the whole earth, bright and unrivaled as a star.",
-            "K": [
-                106,
-                100
-            ]
+            "K": []
         },
         {
             "_id": 1602,
@@ -1135,10 +1127,7 @@ var _card = [
             "Icon": "UI_Gcg_CardFace_Char_Avatar_Noel",
             "Title": "\"Chivalric Blossom\" Noelle",
             "Story": "You can leave arranging the table to her — really, you can.",
-            "K": [
-                106,
-                100
-            ]
+            "K": []
         },
         {
             "_id": 1601,
@@ -1158,9 +1147,7 @@ var _card = [
             "Icon": "UI_Gcg_CardFace_Char_Avatar_Ningguang",
             "Title": "\"Eclipsing Star\" Ningguang",
             "Story": "The greatest secret she keeps is that she keeps a great many of Liyue's secrets.",
-            "K": [
-                106
-            ]
+            "K": []
         },
         {
             "_id": 1505,
@@ -1181,10 +1168,7 @@ var _card = [
             "Icon": "UI_Gcg_CardFace_Char_Avatar_Kazuha",
             "Title": "Scarlet Leaves Pursue Wild Waves: Kaedehara Kazuha",
             "Story": "Flowers and birds are a dear pleasure to one winding under the moonlight.",
-            "K": [
-                105,
-                100
-            ]
+            "K": []
         },
         {
             "_id": 1504,
@@ -1204,10 +1188,7 @@ var _card = [
             "Icon": "UI_Gcg_CardFace_Char_Avatar_Xiao",
             "Title": "\"Vigilant Yaksha\" Xiao",
             "Story": "The Vigilant Yaksha, the bane of all evil.",
-            "K": [
-                105,
-                100
-            ]
+            "K": []
         },
         {
             "_id": 1503,
@@ -1227,10 +1208,7 @@ var _card = [
             "Icon": "UI_Gcg_CardFace_Char_Avatar_Venti",
             "Title": "\"Windborne Bard\" Venti",
             "Story": "\"As the four seasons in turn shall say their piece, so the four winds too shall never cease. <br>\"Of course, to look at it differently, I am the one who should be credited here, and not they.\"<br>Credits should be given where credits belong — if not for the bard who pens the song, then who shall ensure that these tales are passed on!?\"",
-            "K": [
-                105,
-                100
-            ]
+            "K": []
         },
         {
             "_id": 1502,
@@ -1250,10 +1228,7 @@ var _card = [
             "Icon": "UI_Gcg_CardFace_Char_Avatar_Qin",
             "Title": "\"Dandelion Knight\" Jean",
             "Story": "Never believes that she has done well enough — not until final victory is hers, anyway.",
-            "K": [
-                105,
-                100
-            ]
+            "K": []
         },
         {
             "_id": 1501,
@@ -1273,9 +1248,7 @@ var _card = [
             "Icon": "UI_Gcg_CardFace_Char_Avatar_Sucrose",
             "Title": "\"Harmless Sweetie\" Sucrose",
             "Story": "\"You can't rate the strength of an as-yet untested deck!\"",
-            "K": [
-                105
-            ]
+            "K": []
         },
         {
             "_id": 1409,
@@ -1296,7 +1269,6 @@ var _card = [
             "Title": "\"Witch of Purple Rose\" Lisa",
             "Story": "Pursuing the arcane mysteries of magic, and waiting quietly for an encounter with truth.",
             "K": [
-                104,
                 51
             ]
         },
@@ -1318,9 +1290,7 @@ var _card = [
             "Icon": "UI_Gcg_CardFace_Char_Avatar_Yae",
             "Title": "\"Astute Amusement\" Yae Miko",
             "Story": "\"The wise and beautiful Yae Miko.\"",
-            "K": [
-                104
-            ]
+            "K": []
         },
         {
             "_id": 1407,
@@ -1342,8 +1312,6 @@ var _card = [
             "Title": "\"Plane of Euthymia\" Raiden Shogun",
             "Story": "The tranquil thunder shall scatter this world most ephemeral.",
             "K": [
-                104,
-                100,
                 310
             ]
         },
@@ -1365,10 +1333,7 @@ var _card = [
             "Icon": "UI_Gcg_CardFace_Char_Avatar_Sara",
             "Title": "\"Crowfeather Kaburaya\" Kujou Sara",
             "Story": "\"This is an act of righteousness.\"",
-            "K": [
-                104,
-                100
-            ]
+            "K": []
         },
         {
             "_id": 1405,
@@ -1390,8 +1355,6 @@ var _card = [
             "Title": "\"Uncrowned Lord of the Ocean\" Beidou",
             "Story": "\"Remember this day, you almost won money from the Captain of the Crux.\"",
             "K": [
-                104,
-                100,
                 53
             ]
         },
@@ -1414,10 +1377,7 @@ var _card = [
             "Icon": "UI_Gcg_CardFace_Char_Avatar_Cyno",
             "Title": "\"Judicator of Secrets\" Cyno",
             "Story": "The card bears the General Mahamatra's ardent fondness, which reminds one of the scorching sun hanging above the desert.",
-            "K": [
-                104,
-                100
-            ]
+            "K": []
         },
         {
             "_id": 1402,
@@ -1437,10 +1397,7 @@ var _card = [
             "Icon": "UI_Gcg_CardFace_Char_Avatar_Razor",
             "Title": "\"Wolf Boy\" Razor",
             "Story": "\"Cards, hard.\"<br>\"But... friends...\"",
-            "K": [
-                104,
-                100
-            ]
+            "K": []
         },
         {
             "_id": 1401,
@@ -1461,8 +1418,6 @@ var _card = [
             "Title": "\"Fischl, Prinzessin der Verurteilung!\" Fischl",
             "Story": "\"Oz, mine familiar, spread thine wings and weave for me a new fate in the gloom of this night!\"<br>\"Mein Fräulein, you cannot expect me to fetch you a replacement card...\"",
             "K": [
-                104,
-                100,
                 5
             ]
         },
@@ -1484,9 +1439,7 @@ var _card = [
             "Icon": "UI_Gcg_CardFace_Char_Avatar_Feiyan",
             "Title": "Wise Innocence: Yanfei",
             "Story": "One who fails to revise the classics is liable to fall foul of the law.",
-            "K": [
-                103
-            ]
+            "K": []
         },
         {
             "_id": 1307,
@@ -1506,10 +1459,7 @@ var _card = [
             "Icon": "UI_Gcg_CardFace_Char_Avatar_Hutao",
             "Title": "\"Fragrance in Thaw\" Hu Tao",
             "Story": "\"Send one, send 'em all!\"",
-            "K": [
-                100,
-                103
-            ]
+            "K": []
         },
         {
             "_id": 1306,
@@ -1529,9 +1479,7 @@ var _card = [
             "Icon": "UI_Gcg_CardFace_Char_Avatar_Klee",
             "Title": "\"Fleeing Sunlight\" Klee",
             "Story": "Every card you draw may bring an \"explosive surprise.\"",
-            "K": [
-                103
-            ]
+            "K": []
         },
         {
             "_id": 1305,
@@ -1551,10 +1499,7 @@ var _card = [
             "Icon": "UI_Gcg_CardFace_Char_Avatar_Yoimiya",
             "Title": "\"Frolicking Flames\" Yoimiya",
             "Story": "Captain and Vanguard of Team Naganohara for the 11th Hanamizaka Street Invitational.",
-            "K": [
-                100,
-                103
-            ]
+            "K": []
         },
         {
             "_id": 1304,
@@ -1575,9 +1520,7 @@ var _card = [
             "Title": "\"Outrider\" Amber",
             "Story": "If you want to be a great player...<br>First, you have to have the courage to sit down and play.",
             "K": [
-                100,
-                5,
-                103
+                5
             ]
         },
         {
@@ -1598,10 +1541,7 @@ var _card = [
             "Icon": "UI_Gcg_CardFace_Char_Avatar_Bennett",
             "Title": "\"Trial by Fire\" Bennett",
             "Story": "Once you know that you will certainly lose, then you must certainly know the way to win.",
-            "K": [
-                100,
-                103
-            ]
+            "K": []
         },
         {
             "_id": 1302,
@@ -1621,10 +1561,7 @@ var _card = [
             "Icon": "UI_Gcg_CardFace_Char_Avatar_Xiangling",
             "Title": "\"Exquisite Delicacy\" Xiangling",
             "Story": "As a chef, she is practically omnipotent.",
-            "K": [
-                100,
-                103
-            ]
+            "K": []
         },
         {
             "_id": 1301,
@@ -1644,10 +1581,7 @@ var _card = [
             "Icon": "UI_Gcg_CardFace_Char_Avatar_Diluc",
             "Title": "\"Dark Side of Dawn\" Diluc",
             "Story": "His heart is his greatest foe.",
-            "K": [
-                100,
-                103
-            ]
+            "K": []
         },
         {
             "_id": 1207,
@@ -1669,9 +1603,7 @@ var _card = [
             "Title": "Golden Vow: Candace",
             "Story": "The crimson sand flows, an oath to defend.",
             "K": [
-                100,
-                53,
-                102
+                53
             ]
         },
         {
@@ -1692,10 +1624,7 @@ var _card = [
             "Icon": "UI_Gcg_CardFace_Char_Avatar_Ayato",
             "Title": "\"Pillar of Fortitude\" Kamisato Ayato",
             "Story": "The divinely-blessed cypress sprouts new leaves.",
-            "K": [
-                100,
-                102
-            ]
+            "K": []
         },
         {
             "_id": 1205,
@@ -1716,8 +1645,7 @@ var _card = [
             "Title": "\"Pearl of Wisdom\" Sangonomiya Kokomi",
             "Story": "To survive hardship, you must prepare for hardship.",
             "K": [
-                202,
-                102
+                202
             ]
         },
         {
@@ -1742,9 +1670,7 @@ var _card = [
             "Title": "\"Childe\" Tartaglia",
             "Story": "Should this table be considered a battlefield, then may the strongest claim the win.",
             "K": [
-                310,
-                100,
-                102
+                310
             ]
         },
         {
@@ -1768,8 +1694,7 @@ var _card = [
             "Story": "Victory or defeat — it has all been written in the stars.",
             "K": [
                 1,
-                2,
-                102
+                2
             ]
         },
         {
@@ -1791,9 +1716,7 @@ var _card = [
             "Title": "\"Juvenile Galant\" Xingqiu",
             "Story": "\"Is it just me, or are the protagonists in novels nowadays all students of some private school or another...\"",
             "K": [
-                202,
-                100,
-                102
+                202
             ]
         },
         {
@@ -1814,9 +1737,7 @@ var _card = [
             "Icon": "UI_Gcg_CardFace_Char_Avatar_Barbara",
             "Title": "\"Shining Idol\" Barbara",
             "Story": "Ready to heal hearts and soothe souls at any time.",
-            "K": [
-                102
-            ]
+            "K": []
         },
         {
             "_id": 1108,
@@ -1836,10 +1757,7 @@ var _card = [
             "Icon": "UI_Gcg_CardFace_Char_Avatar_Qiqi",
             "Title": "\"Icy Resurrection\" Qiqi",
             "Story": "Circulating endlessly, life goes on.",
-            "K": [
-                100,
-                101
-            ]
+            "K": []
         },
         {
             "_id": 1107,
@@ -1859,10 +1777,7 @@ var _card = [
             "Icon": "UI_Gcg_CardFace_Char_Avatar_Shenhe",
             "Title": "\"Lonesome Transcendence\" Shenhe",
             "Story": "The mortal realm briefly gracing, like a wisp of smoke vanishing.",
-            "K": [
-                100,
-                101
-            ]
+            "K": []
         },
         {
             "_id": 1106,
@@ -1882,10 +1797,7 @@ var _card = [
             "Icon": "UI_Gcg_CardFace_Char_Avatar_Eula",
             "Title": "\"Dance of the Shimmering Wave\" Eula",
             "Story": "It's but a game. I won't hold a grudge should luck happen to be on your side.",
-            "K": [
-                100,
-                101
-            ]
+            "K": []
         },
         {
             "_id": 1105,
@@ -1906,10 +1818,7 @@ var _card = [
             "Icon": "UI_Gcg_CardFace_Char_Avatar_Ayaka",
             "Title": "\"Frostflake Heron\" Kamisato Ayaka",
             "Story": "As graceful as the frost drifting in the wind, as elegant as a heron perched in a courtyard.",
-            "K": [
-                100,
-                101
-            ]
+            "K": []
         },
         {
             "_id": 1104,
@@ -1929,10 +1838,7 @@ var _card = [
             "Icon": "UI_Gcg_CardFace_Char_Avatar_Chongyun",
             "Title": "\"Frozen Ardor\" Chongyun",
             "Story": "\"Ugh, summer... Please pass us by in peace...\"",
-            "K": [
-                100,
-                101
-            ]
+            "K": []
         },
         {
             "_id": 1103,
@@ -1952,10 +1858,7 @@ var _card = [
             "Icon": "UI_Gcg_CardFace_Char_Avatar_Kaeya",
             "Title": "\"Frostwind Swordsman\" Kaeya",
             "Story": "Specializes in awakening knightly virtues in others.",
-            "K": [
-                100,
-                101
-            ]
+            "K": []
         },
         {
             "_id": 1102,
@@ -1975,10 +1878,7 @@ var _card = [
             "Icon": "UI_Gcg_CardFace_Char_Avatar_Diona",
             "Title": "\"Kätzlein Cocktail\" Diona",
             "Story": "1% energy dedicated to mixing drinks, 99% to... denying the reality of familiar.",
-            "K": [
-                100,
-                101
-            ]
+            "K": []
         },
         {
             "_id": 1101,
@@ -2000,13 +1900,107 @@ var _card = [
             "Title": "\"Plenilune Gaze\" Ganyu",
             "Story": "\"This press release is due tomorrow... I suppose I could work through the night and get it done.\"",
             "K": [
-                5,
-                100,
-                101
+                5
             ]
         }
     ],
     [
+        {
+            "_id": 4307,
+            "Name": "Emperor of Fire and Iron",
+            "Tag": [
+                "GCG_TAG_ELEMENT_PYRO",
+                "GCG_TAG_WEAPON_NONE",
+                "GCG_TAG_CAMP_MONSTER"
+            ],
+            "Skills": [
+                23041,
+                23042,
+                23049,
+                23044,
+                23046,
+                23047
+            ],
+            "HP": 24,
+            "SP": 2,
+            "Icon": "",
+            "K": [
+                5,
+                53,
+                6,
+                103
+            ]
+        },
+        {
+            "_id": 4306,
+            "Name": "Emperor of Fire and Iron",
+            "Tag": [
+                "GCG_TAG_ELEMENT_PYRO",
+                "GCG_TAG_WEAPON_NONE",
+                "GCG_TAG_CAMP_MONSTER"
+            ],
+            "Skills": [
+                23041,
+                23042,
+                23048,
+                23044,
+                23046,
+                23047
+            ],
+            "HP": 15,
+            "SP": 2,
+            "Icon": "",
+            "K": [
+                5,
+                53,
+                6,
+                103
+            ]
+        },
+        {
+            "_id": 4206,
+            "Name": "Abyss Herald: Wicked Torrents",
+            "Tag": [
+                "GCG_TAG_ELEMENT_HYDRO",
+                "GCG_TAG_WEAPON_NONE",
+                "GCG_TAG_CAMP_MONSTER"
+            ],
+            "Skills": [
+                22031,
+                22032,
+                22033,
+                22034,
+                22035,
+                22036,
+                22037,
+                22038
+            ],
+            "HP": 6,
+            "SP": 2,
+            "Icon": "",
+            "K": [
+                53
+            ]
+        },
+        {
+            "_id": 3410,
+            "Name": "Electro Samachurl",
+            "Tag": [
+                "GCG_TAG_ELEMENT_ELECTRO",
+                "GCG_TAG_WEAPON_NONE",
+                "GCG_TAG_CAMP_MONSTER",
+                "GCG_TAG_CAMP_HILICHURL"
+            ],
+            "Skills": [
+                34101,
+                34102,
+                34103
+            ],
+            "HP": 4,
+            "SP": 2,
+            "Icon": "",
+            "K": []
+        },
         {
             "_id": 4408,
             "Name": "Fatui Electro Cicin Mage",
@@ -2025,7 +2019,6 @@ var _card = [
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Monster_FatuusSummoner",
             "K": [
-                104,
                 204
             ]
         },
@@ -2046,9 +2039,7 @@ var _card = [
             "HP": 10,
             "SP": 3,
             "Icon": "UI_Gcg_CardFace_Char_Enemy_HoundRiftstalkerElec",
-            "K": [
-                104
-            ]
+            "K": []
         },
         {
             "_id": 3108,
@@ -2067,9 +2058,7 @@ var _card = [
             "HP": 10,
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Enemy_SlimeIce02",
-            "K": [
-                101
-            ]
+            "K": []
         },
         {
             "_id": 4407,
@@ -2089,9 +2078,7 @@ var _card = [
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Monster_SeaHorsePrimo",
             "K": [
-                104,
-                3,
-                100
+                3
             ]
         },
         {
@@ -2112,9 +2099,7 @@ var _card = [
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Monster_SeaHorsePrimo",
             "K": [
-                104,
-                3,
-                100
+                3
             ]
         },
         {
@@ -2136,8 +2121,7 @@ var _card = [
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Monster_EffigyIce",
             "K": [
-                5,
-                101
+                5
             ]
         },
         {
@@ -2159,8 +2143,7 @@ var _card = [
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Monster_EffigyIce",
             "K": [
-                5,
-                101
+                5
             ]
         },
         {
@@ -2182,8 +2165,7 @@ var _card = [
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Monster_EffigyIce",
             "K": [
-                5,
-                101
+                5
             ]
         },
         {
@@ -2203,9 +2185,7 @@ var _card = [
             "HP": 10,
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Enemy_SlimeWater02",
-            "K": [
-                102
-            ]
+            "K": []
         },
         {
             "_id": 3107,
@@ -2223,9 +2203,7 @@ var _card = [
             "HP": 4,
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Enemy_SlimeIce",
-            "K": [
-                101
-            ]
+            "K": []
         },
         {
             "_id": 4606,
@@ -2245,8 +2223,6 @@ var _card = [
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Monster_Dahaka",
             "K": [
-                106,
-                100,
                 1012
             ]
         },
@@ -2268,8 +2244,6 @@ var _card = [
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Monster_Dahaka",
             "K": [
-                106,
-                100,
                 1012
             ]
         },
@@ -2293,8 +2267,6 @@ var _card = [
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Monster_Dvalin",
             "K": [
-                105,
-                100,
                 53
             ]
         },
@@ -2318,8 +2290,6 @@ var _card = [
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Monster_Dvalin",
             "K": [
-                105,
-                100,
                 53
             ]
         },
@@ -2343,8 +2313,6 @@ var _card = [
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Monster_Dvalin",
             "K": [
-                105,
-                100,
                 53
             ]
         },
@@ -2368,8 +2336,6 @@ var _card = [
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Monster_Dvalin",
             "K": [
-                105,
-                100,
                 53
             ]
         },
@@ -2391,9 +2357,7 @@ var _card = [
             "HP": 45,
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Monster_Raijin",
-            "K": [
-                104
-            ]
+            "K": []
         },
         {
             "_id": 4404,
@@ -2413,9 +2377,7 @@ var _card = [
             "HP": 30,
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Monster_Raijin",
-            "K": [
-                104
-            ]
+            "K": []
         },
         {
             "_id": 4305,
@@ -2438,8 +2400,7 @@ var _card = [
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Monster_Muscleman",
             "K": [
-                310,
-                103
+                310
             ]
         },
         {
@@ -2459,9 +2420,7 @@ var _card = [
             "HP": 10,
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Monster_LaSignoraHarbinger",
-            "K": [
-                103
-            ]
+            "K": []
         },
         {
             "_id": 6303,
@@ -2480,9 +2439,7 @@ var _card = [
             "HP": 50,
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Monster_LaSignoraHarbinger",
-            "K": [
-                103
-            ]
+            "K": []
         },
         {
             "_id": 6302,
@@ -2501,9 +2458,7 @@ var _card = [
             "HP": 30,
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Monster_LaSignoraHarbinger",
-            "K": [
-                103
-            ]
+            "K": []
         },
         {
             "_id": 4105,
@@ -2524,8 +2479,7 @@ var _card = [
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Monster_LaSignora",
             "K": [
-                1013,
-                101
+                1013
             ]
         },
         {
@@ -2547,8 +2501,7 @@ var _card = [
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Monster_LaSignora",
             "K": [
-                1013,
-                101
+                1013
             ]
         },
         {
@@ -2570,8 +2523,7 @@ var _card = [
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Monster_LaSignora",
             "K": [
-                1013,
-                101
+                1013
             ]
         },
         {
@@ -2592,7 +2544,6 @@ var _card = [
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Enemy_RuggieroRangedOusia",
             "K": [
-                107,
                 1014
             ]
         },
@@ -2614,10 +2565,7 @@ var _card = [
             "HP": 10,
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Enemy_Eremiterock",
-            "K": [
-                106,
-                100
-            ]
+            "K": []
         },
         {
             "_id": 3408,
@@ -2638,9 +2586,7 @@ var _card = [
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Enemy_RuggieroMeleePneuma",
             "K": [
-                100,
                 5,
-                104,
                 53,
                 1014
             ]
@@ -2667,8 +2613,7 @@ var _card = [
             "K": [
                 53,
                 5,
-                1014,
-                103
+                1014
             ]
         },
         {
@@ -2690,10 +2635,8 @@ var _card = [
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Enemy_RuggieroMeleeOusia",
             "K": [
-                100,
                 53,
-                1014,
-                103
+                1014
             ]
         },
         {
@@ -2716,7 +2659,6 @@ var _card = [
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Enemy_Eremitewater",
             "K": [
-                100,
                 53,
                 310
             ]
@@ -2741,7 +2683,6 @@ var _card = [
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Enemy_Eremiteice",
             "K": [
-                100,
                 53,
                 310
             ]
@@ -2762,9 +2703,7 @@ var _card = [
             "HP": 10,
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Enemy_RuggieroRanged",
-            "K": [
-                100
-            ]
+            "K": []
         },
         {
             "_id": 3006,
@@ -2782,9 +2721,7 @@ var _card = [
             "HP": 10,
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Enemy_RuggieroMelee",
-            "K": [
-                100
-            ]
+            "K": []
         },
         {
             "_id": 3005,
@@ -2851,9 +2788,7 @@ var _card = [
             "HP": 30,
             "SP": 3,
             "Icon": "UI_Gcg_CardFace_Char_Monster_Oceanid",
-            "K": [
-                102
-            ]
+            "K": []
         },
         {
             "_id": 5301,
@@ -2874,9 +2809,7 @@ var _card = [
             "HP": 6,
             "SP": 3,
             "Icon": "UI_Gcg_CardFace_Char_Enemy_AbyssFire",
-            "K": [
-                103
-            ]
+            "K": []
         },
         {
             "_id": 5201,
@@ -2897,9 +2830,7 @@ var _card = [
             "HP": 6,
             "SP": 3,
             "Icon": "UI_Gcg_CardFace_Char_Enemy_AbyssWater",
-            "K": [
-                102
-            ]
+            "K": []
         },
         {
             "_id": 4704,
@@ -2918,10 +2849,7 @@ var _card = [
             "HP": 30,
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Monster_Fungusgrass",
-            "K": [
-                107,
-                100
-            ]
+            "K": []
         },
         {
             "_id": 4703,
@@ -2940,10 +2868,7 @@ var _card = [
             "HP": 10,
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Monster_Fungusgrass",
-            "K": [
-                107,
-                100
-            ]
+            "K": []
         },
         {
             "_id": 4702,
@@ -2962,10 +2887,7 @@ var _card = [
             "HP": 48,
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Monster_Fungusgrass",
-            "K": [
-                107,
-                100
-            ]
+            "K": []
         },
         {
             "_id": 4701,
@@ -2984,10 +2906,7 @@ var _card = [
             "HP": 36,
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Monster_Fungusgrass",
-            "K": [
-                107,
-                100
-            ]
+            "K": []
         },
         {
             "_id": 4604,
@@ -3007,9 +2926,7 @@ var _card = [
             "HP": 8,
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Monster_Bruterock",
-            "K": [
-                100
-            ]
+            "K": []
         },
         {
             "_id": 4603,
@@ -3029,9 +2946,7 @@ var _card = [
             "HP": 24,
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Monster_Bruterock",
-            "K": [
-                100
-            ]
+            "K": []
         },
         {
             "_id": 4602,
@@ -3051,9 +2966,7 @@ var _card = [
             "HP": 16,
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Monster_Bruterock",
-            "K": [
-                100
-            ]
+            "K": []
         },
         {
             "_id": 4601,
@@ -3072,9 +2985,7 @@ var _card = [
             "HP": 12,
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Monster_Bruterock",
-            "K": [
-                100
-            ]
+            "K": []
         },
         {
             "_id": 4502,
@@ -3093,10 +3004,7 @@ var _card = [
             "HP": 28,
             "SP": 3,
             "Icon": "UI_Gcg_CardFace_Char_Monster_Ningyo",
-            "K": [
-                105,
-                100
-            ]
+            "K": []
         },
         {
             "_id": 4501,
@@ -3115,10 +3023,7 @@ var _card = [
             "HP": 20,
             "SP": 3,
             "Icon": "UI_Gcg_CardFace_Char_Monster_Ningyo",
-            "K": [
-                105,
-                100
-            ]
+            "K": []
         },
         {
             "_id": 4403,
@@ -3140,7 +3045,6 @@ var _card = [
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Monster_Effigyelectric",
             "K": [
-                104,
                 53
             ]
         },
@@ -3165,7 +3069,6 @@ var _card = [
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Monster_Effigyelectric",
             "K": [
-                104,
                 53
             ]
         },
@@ -3190,7 +3093,6 @@ var _card = [
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Monster_Effigyelectric",
             "K": [
-                104,
                 53
             ]
         },
@@ -3208,14 +3110,14 @@ var _card = [
                 23023,
                 23024,
                 23025,
-                23026
+                23026,
+                23027,
+                23028
             ],
             "HP": 6,
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Monster_DeaconFire",
-            "K": [
-                103
-            ]
+            "K": []
         },
         {
             "_id": 4303,
@@ -3231,14 +3133,14 @@ var _card = [
                 23023,
                 23024,
                 23025,
-                23026
+                23026,
+                23027,
+                23028
             ],
             "HP": 6,
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Monster_DeaconFire",
-            "K": [
-                103
-            ]
+            "K": []
         },
         {
             "_id": 4302,
@@ -3257,10 +3159,7 @@ var _card = [
             "HP": 9,
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Monster_Fatuus",
-            "K": [
-                100,
-                103
-            ]
+            "K": []
         },
         {
             "_id": 4301,
@@ -3279,10 +3178,7 @@ var _card = [
             "HP": 9,
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Monster_Fatuus",
-            "K": [
-                100,
-                103
-            ]
+            "K": []
         },
         {
             "_id": 4204,
@@ -3300,9 +3196,7 @@ var _card = [
             "HP": 10,
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Monster_Maidenwater",
-            "K": [
-                102
-            ]
+            "K": []
         },
         {
             "_id": 4203,
@@ -3320,9 +3214,7 @@ var _card = [
             "HP": 10,
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Monster_Maidenwater",
-            "K": [
-                102
-            ]
+            "K": []
         },
         {
             "_id": 4202,
@@ -3342,9 +3234,7 @@ var _card = [
             "HP": 45,
             "SP": 3,
             "Icon": "UI_Gcg_CardFace_Char_Monster_Oceanid",
-            "K": [
-                102
-            ]
+            "K": []
         },
         {
             "_id": 4201,
@@ -3364,9 +3254,7 @@ var _card = [
             "HP": 30,
             "SP": 3,
             "Icon": "UI_Gcg_CardFace_Char_Monster_Oceanid",
-            "K": [
-                102
-            ]
+            "K": []
         },
         {
             "_id": 4102,
@@ -3385,8 +3273,7 @@ var _card = [
             "SP": 3,
             "Icon": "UI_Gcg_CardFace_Char_Monster_MageIce",
             "K": [
-                201,
-                101
+                201
             ]
         },
         {
@@ -3406,8 +3293,7 @@ var _card = [
             "SP": 3,
             "Icon": "UI_Gcg_CardFace_Char_Monster_MageIce",
             "K": [
-                201,
-                101
+                201
             ]
         },
         {
@@ -3427,10 +3313,7 @@ var _card = [
             "HP": 4,
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Enemy_ShamanGrass",
-            "K": [
-                107,
-                100
-            ]
+            "K": []
         },
         {
             "_id": 3702,
@@ -3451,9 +3334,7 @@ var _card = [
             "HP": 8,
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Enemy_BruteShield",
-            "K": [
-                100
-            ]
+            "K": []
         },
         {
             "_id": 3701,
@@ -3474,7 +3355,6 @@ var _card = [
             "Icon": "UI_Gcg_CardFace_Char_Enemy_UnDeltaGrass",
             "K": [
                 104,
-                107,
                 103
             ]
         },
@@ -3497,7 +3377,6 @@ var _card = [
             "Icon": "UI_Gcg_CardFace_Char_Enemy_UnDeltaRock",
             "K": [
                 104,
-                106,
                 103
             ]
         },
@@ -3518,9 +3397,7 @@ var _card = [
             "HP": 10,
             "SP": 3,
             "Icon": "UI_Gcg_CardFace_Char_Enemy_Skirnisherfatrock",
-            "K": [
-                106
-            ]
+            "K": []
         },
         {
             "_id": 3603,
@@ -3539,10 +3416,7 @@ var _card = [
             "HP": 4,
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Enemy_ShamanRock",
-            "K": [
-                106,
-                100
-            ]
+            "K": []
         },
         {
             "_id": 3602,
@@ -3561,9 +3435,7 @@ var _card = [
             "HP": 10,
             "SP": 3,
             "Icon": "UI_Gcg_CardFace_Char_Enemy_Rockdog",
-            "K": [
-                106
-            ]
+            "K": []
         },
         {
             "_id": 3601,
@@ -3583,9 +3455,7 @@ var _card = [
             "HP": 8,
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Enemy_BruteRockShield",
-            "K": [
-                100
-            ]
+            "K": []
         },
         {
             "_id": 3502,
@@ -3606,8 +3476,6 @@ var _card = [
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Enemy_Skirnisherstrongwind",
             "K": [
-                105,
-                100,
                 53,
                 310
             ]
@@ -3629,10 +3497,7 @@ var _card = [
             "HP": 4,
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Enemy_ShamanWind",
-            "K": [
-                105,
-                100
-            ]
+            "K": []
         },
         {
             "_id": 3407,
@@ -3652,10 +3517,7 @@ var _card = [
             "HP": 10,
             "SP": 3,
             "Icon": "UI_Gcg_CardFace_Char_Enemy_Skirnisherstrongele",
-            "K": [
-                104,
-                100
-            ]
+            "K": []
         },
         {
             "_id": 3406,
@@ -3673,9 +3535,7 @@ var _card = [
             "HP": 4,
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Enemy_SlimeEle",
-            "K": [
-                104
-            ]
+            "K": []
         },
         {
             "_id": 3405,
@@ -3696,8 +3556,6 @@ var _card = [
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Enemy_RoninEle",
             "K": [
-                104,
-                100,
                 53
             ]
         },
@@ -3719,9 +3577,7 @@ var _card = [
             "HP": 4,
             "SP": 3,
             "Icon": "UI_Gcg_CardFace_Char_Enemy_AbyssEle",
-            "K": [
-                104
-            ]
+            "K": []
         },
         {
             "_id": 3403,
@@ -3741,9 +3597,7 @@ var _card = [
             "HP": 8,
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Enemy_BruteEleAxe",
-            "K": [
-                100
-            ]
+            "K": []
         },
         {
             "_id": 3402,
@@ -3762,9 +3616,7 @@ var _card = [
             "HP": 3,
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Enemy_HiliElectric",
-            "K": [
-                104
-            ]
+            "K": []
         },
         {
             "_id": 3401,
@@ -3787,7 +3639,6 @@ var _card = [
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Enemy_KairagiEle",
             "K": [
-                100,
                 53
             ]
         },
@@ -3809,9 +3660,7 @@ var _card = [
             "HP": 10,
             "SP": 3,
             "Icon": "UI_Gcg_CardFace_Char_Enemy_Skirnisherfatfire",
-            "K": [
-                103
-            ]
+            "K": []
         },
         {
             "_id": 3305,
@@ -3832,9 +3681,7 @@ var _card = [
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Enemy_RoninFire",
             "K": [
-                100,
-                53,
-                103
+                53
             ]
         },
         {
@@ -3854,9 +3701,7 @@ var _card = [
             "HP": 4,
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Enemy_HiliClub",
-            "K": [
-                103
-            ]
+            "K": []
         },
         {
             "_id": 3303,
@@ -3879,7 +3724,6 @@ var _card = [
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Enemy_KairagiFire",
             "K": [
-                100,
                 53
             ]
         },
@@ -3901,9 +3745,7 @@ var _card = [
             "HP": 8,
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Enemy_BruteAxe",
-            "K": [
-                100
-            ]
+            "K": []
         },
         {
             "_id": 3301,
@@ -3923,9 +3765,7 @@ var _card = [
             "HP": 4,
             "SP": 3,
             "Icon": "UI_Gcg_CardFace_Char_Enemy_AbyssFire",
-            "K": [
-                103
-            ]
+            "K": []
         },
         {
             "_id": 3205,
@@ -3946,7 +3786,6 @@ var _card = [
             "Icon": "UI_Gcg_CardFace_Char_Enemy_UnDeltaWater",
             "K": [
                 104,
-                102,
                 103
             ]
         },
@@ -3966,9 +3805,7 @@ var _card = [
             "HP": 4,
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Enemy_SlimeWater",
-            "K": [
-                102
-            ]
+            "K": []
         },
         {
             "_id": 3203,
@@ -3988,10 +3825,7 @@ var _card = [
             "HP": 10,
             "SP": 3,
             "Icon": "UI_Gcg_CardFace_Char_Enemy_Skirnisherfatwater",
-            "K": [
-                100,
-                102
-            ]
+            "K": []
         },
         {
             "_id": 3202,
@@ -4010,10 +3844,7 @@ var _card = [
             "HP": 4,
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Enemy_ShamanWater",
-            "K": [
-                100,
-                102
-            ]
+            "K": []
         },
         {
             "_id": 3201,
@@ -4033,9 +3864,7 @@ var _card = [
             "HP": 4,
             "SP": 3,
             "Icon": "UI_Gcg_CardFace_Char_Enemy_AbyssWater",
-            "K": [
-                102
-            ]
+            "K": []
         },
         {
             "_id": 3105,
@@ -4056,7 +3885,6 @@ var _card = [
             "Icon": "UI_Gcg_CardFace_Char_Enemy_UnDeltaIce",
             "K": [
                 104,
-                101,
                 103
             ]
         },
@@ -4078,10 +3906,7 @@ var _card = [
             "HP": 10,
             "SP": 3,
             "Icon": "UI_Gcg_CardFace_Char_Enemy_Skirnisherfatice",
-            "K": [
-                100,
-                101
-            ]
+            "K": []
         },
         {
             "_id": 3103,
@@ -4101,9 +3926,7 @@ var _card = [
             "HP": 4,
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Enemy_AbyssIce",
-            "K": [
-                101
-            ]
+            "K": []
         },
         {
             "_id": 3102,
@@ -4122,9 +3945,7 @@ var _card = [
             "HP": 3,
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Enemy_HiliIce",
-            "K": [
-                101
-            ]
+            "K": []
         },
         {
             "_id": 3101,
@@ -4145,9 +3966,7 @@ var _card = [
             "HP": 8,
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Enemy_BruteIceShield",
-            "K": [
-                100
-            ]
+            "K": []
         },
         {
             "_id": 3003,
@@ -4168,7 +3987,6 @@ var _card = [
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Enemy_RoninWater",
             "K": [
-                100,
                 53
             ]
         },
@@ -4189,9 +4007,7 @@ var _card = [
             "HP": 3,
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Enemy_HiliRange",
-            "K": [
-                100
-            ]
+            "K": []
         },
         {
             "_id": 3001,
@@ -4210,12 +4026,111 @@ var _card = [
             "HP": 4,
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Enemy_Hili",
-            "K": [
-                100
-            ]
+            "K": []
         }
     ],
     [
+        {
+            "_id": 322025,
+            "Name": "The White Glove and the Fisherman",
+            "Desc": "<color style='color:#FFFFFFFF'>End Phase:</color> Create 1 <color style='color:#FFFFFFFF'>\"Called In For Cleanup\"</color> and place it randomly amongst the 5 cards at the top of your deck. If this card has only 1 <color style='color:#FFFFFFFF'>Usage(s)</color> remaining, draw 1 card.<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>Usage(s)</color>: 2</color>",
+            "Tag": [
+                "GCG_TAG_ALLY"
+            ],
+            "Icon": "UI_Gcg_CardFace_Assist_NPC_Baishoutao",
+            "Cost": {},
+            "C": [],
+            "K": [
+                2002,
+                3
+            ]
+        },
+        {
+            "_id": 322024,
+            "Name": "Taroumaru",
+            "Desc": "<color style='color:#FFFFFFFF'>When played:</color> Create 4 <color style='color:#FFFFFFFF'>Taroumaru's Savings</color> and distribute them evenly in your deck.<br>After <color style='color:#FFFFFFFF'>you have played 2 Taroumaru's Savings cards:</color> Discard this card and summon 1 <color style='color:#FFFFFFFF'>Taroumaru Enraged</color>.",
+            "Tag": [
+                "GCG_TAG_ALLY"
+            ],
+            "Icon": "UI_Gcg_CardFace_Assist_NPC_Taroumaru",
+            "Cost": {
+                "GCG_COST_DICE_VOID": 2
+            },
+            "C": [],
+            "K": [
+                2001,
+                1021
+            ]
+        },
+        {
+            "_id": 321019,
+            "Name": "Seirai Island",
+            "Desc": "<color style='color:#FFFFFFFF'>After any character on either side is healed:</color> That character gains <color style='color:#FFFFFFFF'>Distant Storm</color>. (Takes 2 Piercing DMG at the End Phase. Can be used once)<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>Duration (Rounds)</color>: 2</color>",
+            "Tag": [
+                "GCG_TAG_PLACE"
+            ],
+            "Icon": "UI_Gcg_CardFace_Assist_Location_Qinglaidao",
+            "Cost": {
+                "GCG_COST_DICE_SAME": 1
+            },
+            "C": [],
+            "K": [
+                1025,
+                4
+            ]
+        },
+        {
+            "_id": 423051,
+            "Name": "Mastery Talisman: Airborne Reinforcements",
+            "Desc": "<color style='color:#FFFFFFFF'>When you perform \"Switch Character\":</color> Consider this Switch to be a <color style='color:#FFFFFFFF'>Fast Action</color> rather than a <color style='color:#FFFFFFFF'>Combat Action</color>.<br><color style='color:#FFFFFFFF'>When you perform a <color style='color:#FFFFFFFF'>Plunging Attack</color>:</color> Deal +2 DMG.",
+            "Tag": [],
+            "Icon": "",
+            "Cost": {},
+            "C": [],
+            "K": [
+                2,
+                1,
+                52
+            ]
+        },
+        {
+            "_id": 423050,
+            "Name": "Mastery Talisman: Spirited Counterattack",
+            "Desc": "<color style='color:#FFFFFFFF'>After your character is healed:</color> This character deals +2 DMG the next time they deal DMG.",
+            "Tag": [],
+            "Icon": "",
+            "Cost": {},
+            "C": [],
+            "K": []
+        },
+        {
+            "_id": 422048,
+            "Name": "Ley Line Disorder: Armored Warfare",
+            "Desc": "If the opposing active character is not protected by either a [b]4007[a]<color style='color:#FFFFFFFF'>Shield</color> Status or a [b]4007[a]<color style='color:#FFFFFFFF'>Shield</color> Combat Status, your characters deal +2 DMG.<br><color style='color:#FFFFFFFF'>When your character is defeated:</color> If the opposing active character is not protected by either a [b]4007[a]<color style='color:#FFFFFFFF'>Shield</color> Status or a [b]4007[a]<color style='color:#FFFFFFFF'>Shield</color> Combat Status, deal 2 <color style='color:#FFFFFFFF'>Piercing DMG</color> to all opposing characters.",
+            "Tag": [],
+            "Icon": "",
+            "Cost": {},
+            "C": [],
+            "K": [
+                6,
+                5
+            ]
+        },
+        {
+            "_id": 422047,
+            "Name": "Ley Line Disorder: Frontline Tactics",
+            "Desc": "<color style='color:#FFFFFFFF'>When the Action Phase begins:</color> All your characters gain 1 <color style='color:#FFFFFFFF'>Rally Up</color>. (The next time they are defeated, ensure the character <color style='color:#FFFFFFFF'>Immunity to Defeat</color>, and heal them to 4 HP.)<br><color style='color:#FFFFFFFF'>When you trigger Rally Up's effect:</color> Your opponent gains 1 <color style='color:#FFFFFFFF'>[b]1111[a]Omni Element</color>.",
+            "Tag": [],
+            "Icon": "",
+            "Cost": {},
+            "C": [
+                402024
+            ],
+            "K": [
+                54,
+                411
+            ]
+        },
         {
             "_id": 323007,
             "Name": "Lumenstone Adjuvant",
@@ -4230,70 +4145,6 @@ var _card = [
             "C": [],
             "K": [
                 3
-            ]
-        },
-        {
-            "_id": 321018,
-            "Name": "Fortress of Meropide",
-            "Desc": "<color style='color:#FFFFFFFF'>When your active character takes DMG or is healed:</color> This card gains 1 \"Prohibition\" point. (Maximum 4 points)<br><color style='color:#FFFFFFFF'>When Action Phase begins:</color> If this card has accumulated 4 \"Prohibition\" points, then 4 points will be consumed and 1 <color style='color:#FFFFFFFF'>Strictly Prohibited</color> will be created in your opponent's playing field. (1 Event Card played by your opponent this Round will have no effect.)",
-            "Tag": [
-                "GCG_TAG_PLACE"
-            ],
-            "Icon": "UI_Gcg_CardFace_Assist_Location_BideBao",
-            "Cost": {
-                "GCG_COST_DICE_SAME": 1
-            },
-            "C": [
-                301018
-            ],
-            "K": []
-        },
-        {
-            "_id": 423049,
-            "Name": "Mastery Talisman: Sharp Focus",
-            "Desc": "Elemental DMG dealt by your characters' Normal Attacks +1.<br><color style='color:#FFFFFFFF'>After your active character takes DMG or is healed 3 times this Round:</color> Create 3 <color style='color:#FFFFFFFF'>[b]1111[a]Omni Element</color>. (Once per Round)",
-            "Tag": [],
-            "Icon": "",
-            "Cost": {},
-            "C": [],
-            "K": [
-                411
-            ]
-        },
-        {
-            "_id": 423048,
-            "Name": "Mastery Talisman: Stalwart Frontline",
-            "Desc": "DMG dealt by your Summons +1.<br><color style='color:#FFFFFFFF'>When you declare the end of your Round:</color> Create 1 <color style='color:#FFFFFFFF'>[b]1111[a]Omni Element</color> at the start of the next Round's Action Phase for each Summon on your side of the field.",
-            "Tag": [],
-            "Icon": "",
-            "Cost": {},
-            "C": [],
-            "K": [
-                411
-            ]
-        },
-        {
-            "_id": 423047,
-            "Name": "Mastery Talisman: Formation Assault",
-            "Desc": "<color style='color:#FFFFFFFF'>When your character uses an Elemental Burst:</color> Spend 3 less Elemental Dice. (Once per Round)<br><color style='color:#FFFFFFFF'>After your characters take DMG or are healed:</color> This card gains 1 \"Formation\" point. If this card already has 5 \"Formation\" points, consume 5 points, and cause all of your characters to gain 1 <color style='color:#FFFFFFFF'>[b]1110[a]Energy</color>.",
-            "Tag": [],
-            "Icon": "",
-            "Cost": {},
-            "C": [],
-            "K": [
-                310
-            ]
-        },
-        {
-            "_id": 423046,
-            "Name": "Mastery Talisman: Lightweight Tactics",
-            "Desc": "<color style='color:#FFFFFFFF'>When you play an Action Card:</color> Spend 1 less Elemental Die and create 1 <color style='color:#FFFFFFFF'>[b]1111[a]Omni Element</color>. (Up to 3 times per Round)",
-            "Tag": [],
-            "Icon": "",
-            "Cost": {},
-            "C": [],
-            "K": [
-                411
             ]
         },
         {
@@ -4315,7 +4166,7 @@ var _card = [
         {
             "_id": 323005,
             "Name": "Seed Dispensary",
-            "Desc": "<color style='color:#FFFFFFFF'>When you play an Equipment or Support Card with an original cost of 1 Elemental Die: </color>Spend 1 less Elemental Die. (Once per Round)<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>Usage(s)</color>: 2</color>",
+            "Desc": "<color style='color:#FFFFFFFF'>When you play a Support Card with an original cost of at least 2 Elemental Dice: </color>Spend 1 less Elemental Die. (Once per Round)<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>Usage(s)</color>: 2</color>",
             "Tag": [
                 "GCG_TAG_ITEM"
             ],
@@ -4388,7 +4239,7 @@ var _card = [
         {
             "_id": 322023,
             "Name": "Silver and Melus",
-            "Desc": "This card will record the number of types of Elemental DMG opposing characters have taken during this match as points of Attendant's Attentiveness. (Max 4 points)<br><color style='color:#FFFFFFFF'>End Phase:</color> If you have at least 3 Attendant's Attentiveness points, discard this card and draw cards equal to the amount of Attendant's Attentiveness points.",
+            "Desc": "This card will record the number of types of Elemental DMG opposing characters have taken during this match as points of <color style='color:#FFFFFFFF'>Attendant's Attentiveness</color>. (Max 4 points)<br><color style='color:#FFFFFFFF'>End Phase:</color> If you have at least 3 <color style='color:#FFFFFFFF'>Attendant's Attentiveness</color> points, discard this card and draw cards equal to the amount of <color style='color:#FFFFFFFF'>Attendant's Attentiveness</color> points.",
             "Tag": [
                 "GCG_TAG_ALLY"
             ],
@@ -4402,17 +4253,17 @@ var _card = [
         {
             "_id": 322022,
             "Name": "Jeht",
-            "Desc": "This card will record the number of cards discarded from your Support Zone during this match as Sophistication points. (Max 6 points)<br><color style='color:#FFFFFFFF'>After your characters use an Elemental Burst:</color> If this card has recorded at least 5 Sophistication points, discard this card and generate <color style='color:#FFFFFFFF'>[b]1111[a]Omni Element</color> equal to the number of <color style='color:#FFFFFFFF'>Sophistication points minus 2</color>.",
+            "Desc": "This card will record the number of cards discarded from your Support Zone during this match as <color style='color:#FFFFFFFF'>Sophistication</color> points. (Max 6 points)<br><color style='color:#FFFFFFFF'>After your characters use an Elemental Burst:</color> If this card has recorded at least 6 <color style='color:#FFFFFFFF'>Sophistication</color> points, discard this card and attach <color style='color:#FFFFFFFF'>Sand and Dreams</color> to your active character.",
             "Tag": [
                 "GCG_TAG_ALLY"
             ],
             "Icon": "UI_Gcg_CardFace_Assist_NPC_Jeht",
             "Cost": {
-                "GCG_COST_DICE_VOID": 2
+                "GCG_COST_DICE_SAME": 1
             },
             "C": [],
             "K": [
-                411
+                1028
             ]
         },
         {
@@ -4432,7 +4283,7 @@ var _card = [
         {
             "_id": 322020,
             "Name": "Yayoi Nanatsuki",
-            "Desc": "<color style='color:#FFFFFFFF'>When playing an [b]3004[a]Artifact card:</color> Spend 1 less Elemental Die. On top of that, for each of your characters already equipped with an [b]3004[a]Artifact on the field, you spend 1 less Elemental Die (once per Round).",
+            "Desc": "<color style='color:#FFFFFFFF'>When playing an [b]3004[a]Artifact card:</color> Spend 1 less Elemental Die. If two of your characters on the field already have an equipped [b]3004[a]Artifact, you additionally spend 1 less Elemental Die (Once per Round).",
             "Tag": [
                 "GCG_TAG_ALLY"
             ],
@@ -4723,6 +4574,22 @@ var _card = [
             ]
         },
         {
+            "_id": 321018,
+            "Name": "Fortress of Meropide",
+            "Desc": "<color style='color:#FFFFFFFF'>When your active character takes DMG or is healed:</color> This card gains 1 <color style='color:#FFFFFFFF'>\"Prohibition\"</color> point. (Maximum 4 points)<br><color style='color:#FFFFFFFF'>When Action Phase begins:</color> If this card has accumulated 4 <color style='color:#FFFFFFFF'>\"Prohibition\"</color> points, then 4 points will be consumed and 1 <color style='color:#FFFFFFFF'>Strictly Prohibited</color> will be created in your opponent's playing field. (1 Event Card played by your opponent this Round will have no effect.)",
+            "Tag": [
+                "GCG_TAG_PLACE"
+            ],
+            "Icon": "UI_Gcg_CardFace_Assist_Location_BideBao",
+            "Cost": {
+                "GCG_COST_DICE_SAME": 1
+            },
+            "C": [
+                301018
+            ],
+            "K": []
+        },
+        {
             "_id": 321017,
             "Name": "Opera Epiclese",
             "Desc": "<color style='color:#FFFFFFFF'>Before you choose an action:</color> If the original Elemental Dice cost of the cards equipped to your characters is not less than that of the opposing side, create 1 Elemental Die of your active character's element. (Once per Round)<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>Usage(s)</color>: 3</color>",
@@ -4977,6 +4844,54 @@ var _card = [
             "C": [],
             "K": [
                 3
+            ]
+        },
+        {
+            "_id": 423049,
+            "Name": "Mastery Talisman: Sharp Focus",
+            "Desc": "Elemental DMG dealt by your characters' Normal Attacks +1.<br><color style='color:#FFFFFFFF'>After your active character takes DMG or is healed 3 times this Round:</color> Create 3 <color style='color:#FFFFFFFF'>[b]1111[a]Omni Element</color>. (Once per Round)",
+            "Tag": [],
+            "Icon": "",
+            "Cost": {},
+            "C": [],
+            "K": [
+                411
+            ]
+        },
+        {
+            "_id": 423048,
+            "Name": "Mastery Talisman: Stalwart Frontline",
+            "Desc": "DMG dealt by your Summons +1.<br><color style='color:#FFFFFFFF'>When you declare the end of your Round:</color> Create 1 <color style='color:#FFFFFFFF'>[b]1111[a]Omni Element</color> at the start of the next Round's Action Phase for each Summon on your side of the field.",
+            "Tag": [],
+            "Icon": "",
+            "Cost": {},
+            "C": [],
+            "K": [
+                411
+            ]
+        },
+        {
+            "_id": 423047,
+            "Name": "Mastery Talisman: Formation Assault",
+            "Desc": "<color style='color:#FFFFFFFF'>When your character uses an Elemental Burst:</color> Spend 3 less Elemental Dice. (Once per Round)<br><color style='color:#FFFFFFFF'>After your characters take DMG or are healed:</color> This card gains 1 \"Formation\" point. If this card already has 5 \"Formation\" points, consume 5 points, and cause all of your characters to gain 1 <color style='color:#FFFFFFFF'>[b]1110[a]Energy</color>.",
+            "Tag": [],
+            "Icon": "",
+            "Cost": {},
+            "C": [],
+            "K": [
+                310
+            ]
+        },
+        {
+            "_id": 423046,
+            "Name": "Mastery Talisman: Lightweight Tactics",
+            "Desc": "<color style='color:#FFFFFFFF'>When you play an Action Card:</color> Spend 1 less Elemental Die and create 1 <color style='color:#FFFFFFFF'>[b]1111[a]Omni Element</color>. (Up to 3 times per Round)",
+            "Tag": [],
+            "Icon": "",
+            "Cost": {},
+            "C": [],
+            "K": [
+                411
             ]
         },
         {
@@ -5402,12 +5317,14 @@ var _card = [
         {
             "_id": 423009,
             "Name": "Mastery Talisman: Cycle Charge",
-            "Desc": "<color style='color:#FFFFFFFF'>When you perform \"Switch Character\":</color> Spend 1 less Elemental Die. (Twice per Round)<br>When you perform a <color style='color:#FFFFFFFF'>Plunging Attack:</color> Deal +2 DMG.",
+            "Desc": "<color style='color:#FFFFFFFF'>When you perform \"Switch Character\":</color> Spend 1 less Elemental Die. (Twice per Round)<br>When you perform a <color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>Plunging Attack</color>:</color> Deal +2 DMG.",
             "Tag": [],
             "Icon": "",
             "Cost": {},
             "C": [],
-            "K": []
+            "K": [
+                52
+            ]
         },
         {
             "_id": 423008,
@@ -6219,104 +6136,109 @@ var _card = [
             ]
         },
         {
-            "_id": 312025,
-            "Name": "Golden Troupe's Reward",
-            "Desc": "<color style='color:#FFFFFFFF'>End Phase:</color> If the character to which this is attached is on standby, this card gains 1 \"Recompense\" point. (Max 2 points)<br><color style='color:#FFFFFFFF'>When you play a [b]3006[a]Talent card or a Character uses an Elemental Skill:</color> For each \"Recompense\" point this card has, consume it to spend 1 less Elemental Die.<br>(A character can equip a maximum of 1 [b]3004[a]Artifact)",
+            "_id": 312027,
+            "Name": "Amethyst Crown",
+            "Desc": "<color style='color:#FFFFFFFF'>After an opponent takes [b]2107[a]<color style='color:#7EC236FF'>Dendro DMG</color> when the character to which this is attached is the active character:</color> Gain 1 <color style='color:#FFFFFFFF'>Crowning Crystal</color>. If your <color style='color:#FFFFFFFF'>Crowning Crystal</color> count is equal to or higher than the number of cards in your Hand, create 1 random basic Elemental Die.<br>(Max 2 per Round)<br>(A character can equip a maximum of 1 [b]3004[a]Artifact)",
             "Tag": [
                 "GCG_TAG_ARTIFACT"
             ],
-            "Icon": "UI_Gcg_CardFace_Modify_Artifact_HuangjinjutuanXiaojian",
-            "Cost": {},
+            "Icon": "UI_Gcg_CardFace_Modify_Artifact_Zijinghuaguan",
+            "Cost": {
+                "GCG_COST_DICE_SAME": 1
+            },
             "C": [],
-            "K": []
+            "K": [
+                107
+            ]
         },
         {
-            "_id": 311108,
-            "Name": "Tome of the Eternal Flow",
-            "Desc": "<color style='color:#FFFFFFFF'>The character deals +1 DMG</color>.<br><color style='color:#FFFFFFFF'>After this character takes DMG or is healed:</color> If this character has already been damaged or healed 2 times this Round, then this character's next attack this Round deals +2 additional DMG. (Once per Round)<br>(<color style='color:#FFFFFFFF'>Only [b]3201[a]Catalyst Characters</color> can equip this. A character can equip a maximum of 1 [b]3003[a]Weapon)",
+            "_id": 311408,
+            "Name": "Rightful Reward",
+            "Desc": "<color style='color:#FFFFFFFF'>Character's Elemental Burst deals +2 DMG.</color><br><color style='color:#FFFFFFFF'>After your active character takes DMG or is healed:</color> Gain 1 <color style='color:#FFFFFFFF'>Principle of Justice</color> point. If this card has already accumulated 3 such points, consume 3 points and grant this character 1 <color style='color:#FFFFFFFF'>[b]1110[a]Energy</color>.<br>(<color style='color:#FFFFFFFF'>Only [b]3204[a]Polearm Characters</color> can equip this. A character can equip a maximum of 1 [b]3003[a]Weapon)",
             "Tag": [
                 "GCG_TAG_WEAPON",
-                "GCG_TAG_WEAPON_CATALYST"
+                "GCG_TAG_WEAPON_POLE"
             ],
-            "Icon": "UI_Gcg_CardFace_Modify_Weapon_Wanshiliuyongdadian",
+            "Icon": "UI_Gcg_CardFace_Modify_Weapon_Gongyichoubao",
             "Cost": {
-                "GCG_COST_DICE_SAME": 3
+                "GCG_COST_DICE_SAME": 2
             },
             "C": [],
-            "K": []
+            "K": [
+                310
+            ]
         },
         {
-            "_id": 224041,
-            "Name": "Electro Cicin's Gleam",
-            "Desc": "<color style='color:#FFFFFFFF'>Combat Action</color>: When your active character is <color style='color:#FFFFFFFF'>Fatui Electro Cicin Mage</color>, equip this card.<br>After Fatui Electro Cicin Mage equips this card, immediately use <color style='color:#FFD780FF'>Misty Call</color> once.<br>If your Fatui Electro Cicin Mage who has this card equipped is on the field, before you choose an action: If <color style='color:#FFFFFFFF'>Electro Cicin</color>'s <color style='color:#FFFFFFFF'>Usage(s)</color> is at least 3, then <color style='color:#FFFFFFFF'>Electro Cicin</color> will immediately deal 1 [b]2104[a]<color style='color:#FFACFFFF'>Electro DMG</color>. (<color style='color:#FFFFFFFF'>Usage(s)</color> will be consumed, once per Round)<br>(You must have Fatui Electro Cicin Mage in your deck to add this card to your deck.)",
+            "_id": 223041,
+            "Name": "Molten Mail",
+            "Desc": "<color style='color:#FFFFFFFF'>When played:</color> Apply <color style='color:#FF9999FF'>[b]2103[a]Pyro Application</color> to the <color style='color:#FFFFFFFF'>Emperor of Fire and Iron</color> with this card equipped.<br>After your [b]4007[a]<color style='color:#FFFFFFFF'>Shield</color> Status other than <color style='color:#FFFFFFFF'>Armored Crab Carapace</color> or [b]4007[a]<color style='color:#FFFFFFFF'>Shield</color> Combat Status is removed: The Emperor of Fire and Iron with this card equipped gains 2 stacks of <color style='color:#FFFFFFFF'>Armored Crab Carapace</color>. (Once per Round)<br>(You must have Emperor of Fire and Iron in your deck to add this card to your deck.)",
+            "Tag": [
+                "GCG_TAG_TALENT"
+            ],
+            "Icon": "UI_Gcg_CardFace_Modify_Talent_HermitCrabPrimo",
+            "Cost": {
+                "GCG_COST_DICE_PYRO": 1
+            },
+            "C": [],
+            "K": [
+                203,
+                1023,
+                6
+            ]
+        },
+        {
+            "_id": 222031,
+            "Name": "Surging Undercurrent",
+            "Desc": "<color style='color:#FFFFFFFF'>When played:</color> If <color style='color:#FFFFFFFF'>Abyss Herald: Wicked Torrents</color>, who has this card equipped, has already triggered <color style='color:#FFFFFFFF'>Watery Rebirth</color>, then create 1 <color style='color:#FFFFFFFF'>Curse of the Undercurrent</color> on the opposing playing field.<br>When Abyss Herald: Wicked Torrents, who has this card equipped, is defeated or triggers Watery Rebirth: Create 1 <color style='color:#FFFFFFFF'>Curse of the Undercurrent</color> on the opposing playing field.<br>(You must have Abyss Herald: Wicked Torrents in your deck to add this card to your deck.)",
+            "Tag": [
+                "GCG_TAG_TALENT"
+            ],
+            "Icon": "UI_Gcg_CardFace_Modify_Talent_InvokerHeraldWater",
+            "Cost": {
+                "GCG_COST_DICE_HYDRO": 1
+            },
+            "C": [
+                122031
+            ],
+            "K": [
+                1022
+            ]
+        },
+        {
+            "_id": 215091,
+            "Name": "The Wondrous Path of Truth",
+            "Desc": "<color style='color:#FFFFFFFF'>Combat Action</color>: When your active character is <color style='color:#FFFFFFFF'>Faruzan</color>, equip this card.<br>After Faruzan equips this card, immediately use <color style='color:#FFD780FF'>The Wind's Secret Ways</color>.<br>When the <color style='color:#FFFFFFFF'>Dazzling Polyhedron</color> created by Faruzan who has this card equipped enters play and when the Action Phase begins: Create 1 <color style='color:#80FFD7FF'>[b]1105[a]Anemo</color> Die.<br>(You must have Faruzan in your deck to add this card to your deck.)",
             "Tag": [
                 "GCG_TAG_TALENT",
                 "GCG_TAG_SLOWLY"
             ],
-            "Icon": "UI_Gcg_CardFace_Modify_Talent_FatuusSummoner",
+            "Icon": "UI_Gcg_CardFace_Modify_Talent_Faruzan",
             "Cost": {
-                "GCG_COST_DICE_ELECTRO": 3
+                "GCG_COST_DICE_ANEMO": 3,
+                "GCG_COST_ENERGY": 2
             },
             "C": [
-                124041
+                115093
             ],
             "K": [
                 1,
-                3,
-                104
+                305
             ]
         },
         {
-            "_id": 217071,
-            "Name": "Countless Sights to See",
-            "Desc": "<color style='color:#FFFFFFFF'>Combat Action</color>: When your active character is <color style='color:#FFFFFFFF'>Kirara</color>, equip this card.<br>After Kirara equips this card, immediately use <color style='color:#FFD780FF'>Meow-teor Kick</color> once.<br>When your <color style='color:#FFFFFFFF'>Kirara</color> who has this card equipped is the active character, spend 1 less Elemental Die when switching characters. (Once per Round)<br>(You must have Kirara in your deck to add this card to your deck.)",
+            "_id": 214111,
+            "Name": "To Ward Weakness",
+            "Desc": "<color style='color:#FFFFFFFF'>Combat Action</color>: When your active character is <color style='color:#FFFFFFFF'>Kuki Shinobu</color>, equip this card.<br>After Kuki Shinobu equips this card, immediately use <color style='color:#FFD780FF'>Gyoei Narukami Kariyama Rite</color> once.<br>When Kuki Shinobu, who has this card equipped, is defeated, she will not be defeated but will instead heal herself to 1 HP. (Once per Round)<br>If Kuki Shinobu, who has this card equipped, does not have more than 5 HP, deal +1 DMG.<br>(You must have Kuki Shinobu in your deck to add this card to your deck.)",
             "Tag": [
                 "GCG_TAG_TALENT",
                 "GCG_TAG_SLOWLY"
             ],
-            "Icon": "UI_Gcg_CardFace_Modify_Talent_Momoka",
+            "Icon": "UI_Gcg_CardFace_Modify_Talent_Shinobu",
             "Cost": {
-                "GCG_COST_DICE_DENDRO": 3
+                "GCG_COST_DICE_ELECTRO": 3,
+                "GCG_COST_ENERGY": 2
             },
             "C": [],
-            "K": [
-                1
-            ]
-        },
-        {
-            "_id": 212101,
-            "Name": "Heir to the Ancient Sea's Authority",
-            "Desc": "<color style='color:#FFFFFFFF'>Combat Action</color>: When your active character is <color style='color:#FFFFFFFF'>Neuvillette</color>, equip this card.<br>After Neuvillette equips this card, immediately use <color style='color:#FFD780FF'>As Water Seeks Equilibrium</color> once.<br>After your characters trigger <color style='color:#80C0FFFF'>[b]2102[a]Hydro-Related Reactions</color>: Neuvillette, who has this card equipped, deals +1 DMG for the next 2 instances.<br>(You must have Neuvillette in your deck to add this card to your deck.)",
-            "Tag": [
-                "GCG_TAG_TALENT",
-                "GCG_TAG_SLOWLY"
-            ],
-            "Icon": "UI_Gcg_CardFace_Modify_Talent_Neuvillette",
-            "Cost": {
-                "GCG_COST_DICE_HYDRO": 1,
-                "GCG_COST_DICE_VOID": 2
-            },
-            "C": [],
-            "K": [
-                1,
-                212
-            ]
-        },
-        {
-            "_id": 211101,
-            "Name": "A Summation of Interest",
-            "Desc": "<color style='color:#FFFFFFFF'>Combat Action</color>: When your active character is <color style='color:#FFFFFFFF'>Charlotte</color>, equip this card.<br>After Charlotte equips this card, immediately use <color style='color:#FFD780FF'>Framing: Freezing Point Composition</color> once.<br>When your Charlotte, who has this card equipped, is on the field, and after any of your characters uses a Normal Attack: If your opponent has a character on the field with <color style='color:#FFFFFFFF'>Snappy Silhouette</color> attached, heal your active character for 2 HP. (Once per Round)<br>(You must have Charlotte in your deck to add this card to your deck.)",
-            "Tag": [
-                "GCG_TAG_TALENT",
-                "GCG_TAG_SLOWLY"
-            ],
-            "Icon": "UI_Gcg_CardFace_Modify_Talent_Charlotte",
-            "Cost": {
-                "GCG_COST_DICE_CRYO": 3
-            },
-            "C": [
-                111101
-            ],
             "K": [
                 1
             ]
@@ -6518,6 +6440,18 @@ var _card = [
             "K": []
         },
         {
+            "_id": 312025,
+            "Name": "Golden Troupe's Reward",
+            "Desc": "<color style='color:#FFFFFFFF'>End Phase:</color> If the character to which this is attached is on standby, this card gains 1 <color style='color:#FFFFFFFF'>\"Recompense\"</color> point. (Max 2 points)<br><color style='color:#FFFFFFFF'>When you play a [b]3006[a]Talent card or a Character uses an Elemental Skill:</color> For each <color style='color:#FFFFFFFF'>\"Recompense\"</color> point this card has, consume it to spend 1 less Elemental Die.<br>(A character can equip a maximum of 1 [b]3004[a]Artifact)",
+            "Tag": [
+                "GCG_TAG_ARTIFACT"
+            ],
+            "Icon": "UI_Gcg_CardFace_Modify_Artifact_HuangjinjutuanXiaojian",
+            "Cost": {},
+            "C": [],
+            "K": []
+        },
+        {
             "_id": 312023,
             "Name": "Veteran's Visage",
             "Desc": "<color style='color:#FFFFFFFF'>After this character takes DMG or is healed:</color> Based on the number of times this effect has been triggered this Round, the effects will be different.<br><color style='color:#FFFFFFFF'>First Trigger:</color> Create 1 Elemental Die of the character's Elemental Type.<br><color style='color:#FFFFFFFF'>Second Trigger:</color> Draw 1 card.<br>(A character can equip a maximum of 1 [b]3004[a]Artifact)",
@@ -6614,7 +6548,7 @@ var _card = [
         {
             "_id": 312016,
             "Name": "Ocean-Hued Clam",
-            "Desc": "<color style='color:#FFFFFFFF'>When played:</color> Heal the attached character for 2 HP.<br>For every 3 HP of healing your characters receive, this card accumulates 1 Sea-Dyed Foam (maximum of 2).<br><color style='color:#FFFFFFFF'>When this character deals DMG:</color> Consume all Sea-Dyed Foam. DMG is increased by 1 for each Sea-Dyed Foam consumed.<br>(A character can equip a maximum of 1 [b]3004[a]Artifact)",
+            "Desc": "<color style='color:#FFFFFFFF'>When played:</color> Heal the attached character for 2 HP.<br>For every 3 HP of healing your characters receive, this card accumulates 1 <color style='color:#FFFFFFFF'>Sea-Dyed Foam</color>. (Maximum of 2)<br><color style='color:#FFFFFFFF'>When this character deals DMG:</color> Consume all <color style='color:#FFFFFFFF'>Sea-Dyed Foam</color>. DMG is increased by 1 for each one consumed.<br>(A character can equip a maximum of 1 [b]3004[a]Artifact)",
             "Tag": [
                 "GCG_TAG_ARTIFACT"
             ],
@@ -6628,7 +6562,7 @@ var _card = [
         {
             "_id": 312015,
             "Name": "Crown of Watatsumi",
-            "Desc": "For every 3 HP of healing your characters receive, this card accumulates 1 Sea-Dyed Foam (maximum of 2).<br><color style='color:#FFFFFFFF'>When this character deals DMG:</color> Consume all Sea-Dyed Foam. DMG is increased by 1 for each Sea-Dyed Foam consumed.<br>(A character can equip a maximum of 1 [b]3004[a]Artifact)",
+            "Desc": "For every 3 HP of healing your characters receive, this card accumulates 1 <color style='color:#FFFFFFFF'>Sea-Dyed Foam</color>. (Maximum of 2)<br><color style='color:#FFFFFFFF'>When this character deals DMG:</color> Consume all <color style='color:#FFFFFFFF'>Sea-Dyed Foam</color>. DMG is increased by 1 for each one consumed.<br>(A character can equip a maximum of 1 [b]3004[a]Artifact)",
             "Tag": [
                 "GCG_TAG_ARTIFACT"
             ],
@@ -6642,7 +6576,7 @@ var _card = [
         {
             "_id": 312014,
             "Name": "Shimenawa's Reminiscence",
-            "Desc": "<color style='color:#FFFFFFFF'>When you play a [b]3006[a]Talent card or a Character uses an Elemental Skill:</color> Spend 1 less Elemental Die. (Once per Round)<br><color style='color:#FFFFFFFF'>If the character has at least 2 <color style='color:#FFFFFFFF'>[b]1110[a]Energy</color>,</color> this character's Normal Attacks and Elemental Skills will deal +1 DMG.<br>(A character can equip a maximum of 1 [b]3004[a]Artifact)",
+            "Desc": "<color style='color:#FFFFFFFF'>When you play a [b]3006[a]Talent card or a Character uses an Elemental Skill:</color> Spend 1 less Elemental Die. (Once per Round)<br>If the character has at least 2 <color style='color:#FFFFFFFF'>[b]1110[a]Energy</color>, this character's Normal Attacks and Elemental Skills will deal +1 DMG.<br>(A character can equip a maximum of 1 [b]3004[a]Artifact)",
             "Tag": [
                 "GCG_TAG_ARTIFACT"
             ],
@@ -7258,6 +7192,21 @@ var _card = [
             "K": []
         },
         {
+            "_id": 311108,
+            "Name": "Tome of the Eternal Flow",
+            "Desc": "<color style='color:#FFFFFFFF'>The character deals +1 DMG</color>.<br><color style='color:#FFFFFFFF'>After this character takes DMG or is healed:</color> If this character has already been damaged or healed 2 times this Round, then this character's next attack this Round deals +2 additional DMG. (Once per Round)<br>(<color style='color:#FFFFFFFF'>Only [b]3201[a]Catalyst Characters</color> can equip this. A character can equip a maximum of 1 [b]3003[a]Weapon)",
+            "Tag": [
+                "GCG_TAG_WEAPON",
+                "GCG_TAG_WEAPON_CATALYST"
+            ],
+            "Icon": "UI_Gcg_CardFace_Modify_Weapon_Wanshiliuyongdadian",
+            "Cost": {
+                "GCG_COST_DICE_SAME": 3
+            },
+            "C": [],
+            "K": []
+        },
+        {
             "_id": 311107,
             "Name": "Tulaytullah's Remembrance",
             "Desc": "<color style='color:#FFFFFFFF'>The character deals +1 DMG</color>.<br><color style='color:#FFFFFFFF'>When the character uses a <color style='color:#FFFFFFFF'>Charged Attack</color>:</color> Spend 1 less <color style='color:#FFFFFFFF'>[b]1109[a]Unaligned Element</color>. (Can be triggered up to twice per Round)<br>(<color style='color:#FFFFFFFF'>Only [b]3201[a]Catalyst Characters</color> can equip this. A character can equip a maximum of 1 [b]3003[a]Weapon)",
@@ -7278,7 +7227,7 @@ var _card = [
         {
             "_id": 311106,
             "Name": "Lost Prayer to the Sacred Winds",
-            "Desc": "<color style='color:#FFFFFFFF'>For each point of \"Bonus DMG\" this card has, character deals +1 DMG</color>.<br><color style='color:#FFFFFFFF'>End Phase:</color> This card gains 1 point of \"Bonus DMG.\" (Max 2 points)<br>(Can only be equipped by <color style='color:#FFFFFFFF'>[b]3201[a]Catalyst Characters</color>. Each Character can equip at most 1 [b]3003[a]Weapon.)",
+            "Desc": "<color style='color:#FFFFFFFF'>For each point of \"Bonus DMG\" this card has, character deals +1 DMG</color>.<br><color style='color:#FFFFFFFF'>End Phase:</color> This card gains 1 point of <color style='color:#FFFFFFFF'>\"Bonus DMG\"</color>. (Max 2 points)<br>(Can only be equipped by <color style='color:#FFFFFFFF'>[b]3201[a]Catalyst Characters</color>. Each Character can equip at most 1 [b]3003[a]Weapon.)",
             "Tag": [
                 "GCG_TAG_WEAPON",
                 "GCG_TAG_WEAPON_CATALYST"
@@ -7440,6 +7389,27 @@ var _card = [
             ]
         },
         {
+            "_id": 224041,
+            "Name": "Electro Cicin's Gleam",
+            "Desc": "<color style='color:#FFFFFFFF'>Combat Action</color>: When your active character is <color style='color:#FFFFFFFF'>Fatui Electro Cicin Mage</color>, equip this card.<br>After Fatui Electro Cicin Mage equips this card, immediately use <color style='color:#FFD780FF'>Misty Call</color> once.<br>If your Fatui Electro Cicin Mage who has this card equipped is on the field, before you choose an action: If <color style='color:#FFFFFFFF'>Electro Cicin</color>'s <color style='color:#FFFFFFFF'>Usage(s)</color> is at least 3, then <color style='color:#FFFFFFFF'>Electro Cicin</color> will immediately deal 1 [b]2104[a]<color style='color:#FFACFFFF'>Electro DMG</color>. (<color style='color:#FFFFFFFF'>Usage(s)</color> will be consumed, once per Round)<br>(You must have Fatui Electro Cicin Mage in your deck to add this card to your deck.)",
+            "Tag": [
+                "GCG_TAG_TALENT",
+                "GCG_TAG_SLOWLY"
+            ],
+            "Icon": "UI_Gcg_CardFace_Modify_Talent_FatuusSummoner",
+            "Cost": {
+                "GCG_COST_DICE_ELECTRO": 3
+            },
+            "C": [
+                124041
+            ],
+            "K": [
+                1,
+                3,
+                104
+            ]
+        },
+        {
             "_id": 224031,
             "Name": "Pearl Solidification",
             "Desc": "Can only be played if your active character is <color style='color:#FFFFFFFF'>Millennial Pearl Seahorse</color>: When played, Millennial Pearl Seahorse will have <color style='color:#FFFFFFFF'>Fontemer Pearl</color> with 1 <color style='color:#FFFFFFFF'>Usage(s)</color> attached to them. If they already have Fontemer Pearl attached, <color style='color:#FFFFFFFF'>Usage(s)</color> +1 instead.<br>When the <color style='color:#FFFFFFFF'>Fontemer Pearl</color> attached to Millennial Pearl Seahorse negates DMG from Summons, change to <color style='color:#FFFFFFFF'>Usage(s)</color> not being consumed twice per Round.<br>(Your deck must contain Millennial Pearl Seahorse to add this card to your deck)",
@@ -7458,7 +7428,7 @@ var _card = [
         {
             "_id": 224021,
             "Name": "Grieving Echo",
-            "Desc": "<color style='color:#FFFFFFFF'>Combat Action</color>: When your active character is <color style='color:#FFFFFFFF'>Thunder Manifestation</color>, equip this card.<br>After Thunder Manifestation equips this card, immediately use <color style='color:#FFD780FF'>Strifeful Lightning</color> once.<br>When your <color style='color:#FFFFFFFF'>Thunder Manifestation</color> is on the field and has this card equipped, when an opponent with <color style='color:#FFFFFFFF'>Lightning Rod</color> attached takes DMG: You draw 1 card. (Once per Round)<br>(You must have Thunder Manifestation in your deck to add this card to your deck.)",
+            "Desc": "<color style='color:#FFFFFFFF'>Combat Action</color>: When your active character is <color style='color:#FFFFFFFF'>Thunder Manifestation</color>, equip this card.<br>After Thunder Manifestation equips this card, immediately use <color style='color:#FFD780FF'>Strifeful Lightning</color> once.<br>When your Thunder Manifestation is on the field and has this card equipped, when an opponent with <color style='color:#FFFFFFFF'>Lightning Rod</color> attached takes DMG: You draw 1 card. (Once per Round)<br>(You must have Thunder Manifestation in your deck to add this card to your deck.)",
             "Tag": [
                 "GCG_TAG_TALENT",
                 "GCG_TAG_SLOWLY"
@@ -7594,7 +7564,7 @@ var _card = [
         {
             "_id": 221021,
             "Name": "Pain for Pain",
-            "Desc": "Can only be played if your active character is <color style='color:#FFFFFFFF'>La Signora</color>: When entering play, generate 3 Elemental Dice of the same Type as <color style='color:#FFFFFFFF'>La Signora</color>.<br>When this character takes at least 3 DMG: Negates 1 DMG, then apply <color style='color:#FFFFFFFF'>Sheer Cold</color> or <color style='color:#FFFFFFFF'>Blazing Heat</color> to the opposing active character based on La Signora's state. (Once per Round)<br>(Your deck must contain La Signora to add this card to your deck)",
+            "Desc": "Can only be played if your active character is La Signora: When entering play, generate 3 Elemental Dice of the same Type as <color style='color:#FFFFFFFF'>La Signora</color>.<br>When this character takes at least 3 DMG: Negates 1 DMG, then apply <color style='color:#FFFFFFFF'>Sheer Cold</color> or <color style='color:#FFFFFFFF'>Blazing Heat</color> to the opposing active character based on La Signora's state. (Once per Round)<br>(Your deck must contain La Signora to add this card to your deck.)",
             "Tag": [
                 "GCG_TAG_TALENT"
             ],
@@ -7627,6 +7597,23 @@ var _card = [
                 1,
                 3,
                 101
+            ]
+        },
+        {
+            "_id": 217071,
+            "Name": "Countless Sights to See",
+            "Desc": "<color style='color:#FFFFFFFF'>Combat Action</color>: When your active character is <color style='color:#FFFFFFFF'>Kirara</color>, equip this card.<br>After Kirara equips this card, immediately use <color style='color:#FFD780FF'>Meow-teor Kick</color> once.<br>When your Kirara who has this card equipped is the active character, spend 1 less Elemental Die when switching characters. (Once per Round)<br>(You must have Kirara in your deck to add this card to your deck.)",
+            "Tag": [
+                "GCG_TAG_TALENT",
+                "GCG_TAG_SLOWLY"
+            ],
+            "Icon": "UI_Gcg_CardFace_Modify_Talent_Momoka",
+            "Cost": {
+                "GCG_COST_DICE_DENDRO": 3
+            },
+            "C": [],
+            "K": [
+                1
             ]
         },
         {
@@ -8406,6 +8393,25 @@ var _card = [
             ]
         },
         {
+            "_id": 212101,
+            "Name": "Heir to the Ancient Sea's Authority",
+            "Desc": "<color style='color:#FFFFFFFF'>Combat Action</color>: When your active character is <color style='color:#FFFFFFFF'>Neuvillette</color>, equip this card.<br>After Neuvillette equips this card, immediately use <color style='color:#FFD780FF'>As Water Seeks Equilibrium</color> once.<br>After your characters trigger <color style='color:#80C0FFFF'>[b]2102[a]Hydro-Related Reactions</color>: Neuvillette, who has this card equipped, deals +1 DMG for the next 2 instances.<br>(You must have Neuvillette in your deck to add this card to your deck.)",
+            "Tag": [
+                "GCG_TAG_TALENT",
+                "GCG_TAG_SLOWLY"
+            ],
+            "Icon": "UI_Gcg_CardFace_Modify_Talent_Neuvillette",
+            "Cost": {
+                "GCG_COST_DICE_HYDRO": 1,
+                "GCG_COST_DICE_VOID": 2
+            },
+            "C": [],
+            "K": [
+                1,
+                212
+            ]
+        },
+        {
             "_id": 212091,
             "Name": "Turn Control",
             "Desc": "<color style='color:#FFFFFFFF'>Combat Action</color>: When your active character is <color style='color:#FFFFFFFF'>Yelan</color>, equip this card.<br>After Yelan equips this card, immediately use <color style='color:#FFD780FF'>Lingering Lifeline</color> once.<br>Roll Phase: If Yelan, who has this card equipped, is on the field, 1 Elemental Dice will be rolled as <color style='color:#FFFFFFFF'>[b]1111[a]Omni Element</color> for each Elemental Type in your party. (Max 3)<br>(You must have Yelan in your deck to add this card to your deck.)",
@@ -8577,6 +8583,25 @@ var _card = [
             },
             "C": [
                 112011
+            ],
+            "K": [
+                1
+            ]
+        },
+        {
+            "_id": 211101,
+            "Name": "A Summation of Interest",
+            "Desc": "<color style='color:#FFFFFFFF'>Combat Action</color>: When your active character is <color style='color:#FFFFFFFF'>Charlotte</color>, equip this card.<br>After Charlotte equips this card, immediately use <color style='color:#FFD780FF'>Framing: Freezing Point Composition</color> once.<br>When your Charlotte, who has this card equipped, is on the field, and after any of your characters uses a Normal Attack: If your opponent has a character on the field with <color style='color:#FFFFFFFF'>Snappy Silhouette</color> attached, heal your active character for 2 HP. (Once per Round)<br>(You must have Charlotte in your deck to add this card to your deck.)",
+            "Tag": [
+                "GCG_TAG_TALENT",
+                "GCG_TAG_SLOWLY"
+            ],
+            "Icon": "UI_Gcg_CardFace_Modify_Talent_Charlotte",
+            "Cost": {
+                "GCG_COST_DICE_CRYO": 3
+            },
+            "C": [
+                111101
             ],
             "K": [
                 1
@@ -8855,28 +8880,72 @@ var _card = [
             ]
         },
         {
-            "_id": 332030,
-            "Name": "Controlled Directional Blast",
-            "Desc": "<color style='color:#FFFFFFFF'>Can only be played when there is a total of at least 4 cards in your opponent's Support Zone and Summons Zone:</color> All Summons on both sides lose 1 Usage.",
-            "Tag": [],
-            "Icon": "UI_Gcg_CardFace_Event_Event_Kexueyuan",
+            "_id": 333015,
+            "Name": "Rainbow Macarons",
+            "Desc": "Heal the target character for 1 HP. The next 3 times this character takes DMG, they will also heal 1 HP afterward.<br>(A character can consume at most 1 [b]3101[a]Food per Round)",
+            "Tag": [
+                "GCG_TAG_FOOD"
+            ],
+            "Icon": "UI_Gcg_CardFace_Event_Food_Macarons",
             "Cost": {
-                "GCG_COST_DICE_SAME": 1
+                "GCG_COST_DICE_VOID": 2
             },
             "C": [],
             "K": []
         },
         {
-            "_id": 330007,
-            "Name": "Day of Resistance: Moment of Shattered Dreams",
-            "Desc": "During this Round, your targeted character takes -1 DMG. (Max 4 times)<br>(Only one [b]3007[a]\"Arcane Legend\" card can be played per match. This card will be in your starting hand.)",
-            "Tag": [
-                "GCG_TAG_LEGEND"
-            ],
-            "Icon": "UI_Gcg_CardFace_Event_Event_Fankang",
+            "_id": 332031,
+            "Name": "Underwater Treasure Hunt",
+            "Desc": "Create 6 <color style='color:#FFFFFFFF'>Undersea Treasure</color> and place them into your deck at random.",
+            "Tag": [],
+            "Icon": "UI_Gcg_CardFace_Event_Event_Xunbao",
             "Cost": {
-                "GCG_COST_LEGEND": 1
+                "GCG_COST_DICE_SAME": 1
             },
+            "C": [],
+            "K": [
+                2003
+            ]
+        },
+        {
+            "_id": 303230,
+            "Name": "Undersea Treasure",
+            "Desc": "Heals your active character for 1 HP and creates 1 basic Elemental Die.",
+            "Tag": [],
+            "Icon": "",
+            "Cost": {},
+            "C": [],
+            "K": []
+        },
+        {
+            "_id": 302203,
+            "Name": "\"Called In For Cleanup\"",
+            "Desc": "Your active character will deal +1 DMG the next time they deal DMG. (Can stack. Max +2)",
+            "Tag": [],
+            "Icon": "",
+            "Cost": {},
+            "C": [],
+            "K": []
+        },
+        {
+            "_id": 302202,
+            "Name": "Taroumaru's Savings",
+            "Desc": "Create 1 <color style='color:#FFFFFFFF'>[b]1111[a]Omni Element</color>.",
+            "Tag": [],
+            "Icon": "",
+            "Cost": {},
+            "C": [],
+            "K": [
+                411
+            ]
+        },
+        {
+            "_id": 88,
+            "Name": "",
+            "Desc": "",
+            "Tag": [],
+            "Icon": "",
+            "Cost": {},
             "C": [],
             "K": []
         },
@@ -9075,6 +9144,18 @@ var _card = [
             "K": []
         },
         {
+            "_id": 332030,
+            "Name": "Controlled Directional Blast",
+            "Desc": "<color style='color:#FFFFFFFF'>Can only be played when there is a total of at least 4 cards in your opponent's Support Zone and Summons Zone:</color> All Summons on both sides lose 1 Usage.",
+            "Tag": [],
+            "Icon": "UI_Gcg_CardFace_Event_Event_Kexueyuan",
+            "Cost": {
+                "GCG_COST_DICE_SAME": 1
+            },
+            "C": [],
+            "K": []
+        },
+        {
             "_id": 332029,
             "Name": "Sunyata Flower",
             "Desc": "Select a card from your Support Zone and discard it. After that, randomly generate 2 Support Cards in your hand.<br><color style='color:#FFFFFFFF'>During the Round, the next time you play a Support Card: </color>Spend 1 less Elemental Die.",
@@ -9087,7 +9168,7 @@ var _card = [
         {
             "_id": 332028,
             "Name": "Machine Assembly Line",
-            "Desc": "<color style='color:#FFFFFFFF'>Each time after your character is targeted by and takes DMG or is healed:</color> Accumulate 1 point of Battle-Readiness (Max 2 points).<br><color style='color:#FFFFFFFF'>When you play a [b]3003[a]Weapon or [b]3004[a]Artifact with an original cost of no more Dice than you have Battle-Readiness points:</color> Clear all Battle-Readiness points and play that card for free.",
+            "Desc": "<color style='color:#FFFFFFFF'>Each time after your character is targeted by and takes DMG or is healed:</color> Accumulate 1 point of <color style='color:#FFFFFFFF'>Battle-Readiness</color> (Max 2 points).<br><color style='color:#FFFFFFFF'>When you play a [b]3003[a]Weapon or [b]3004[a]Artifact with an original cost of no more Dice than you have <color style='color:#FFFFFFFF'>Battle-Readiness</color> points:</color> Clear all <color style='color:#FFFFFFFF'>Battle-Readiness</color> points and play that card for free.",
             "Tag": [],
             "Icon": "UI_Gcg_CardFace_Event_Event_Fatiaoji",
             "Cost": {},
@@ -9493,7 +9574,7 @@ var _card = [
         {
             "_id": 331602,
             "Name": "Elemental Resonance: Enduring Rock",
-            "Desc": "During this round, after your character deals [b]2106[a]<color style='color:#FFE699FF'>Geo DMG</color> next time: Should there be any Combat Status on your side that provides [b]4007[a]<color style='color:#FFFFFFFF'>Shield</color>, grant one such Status with 3 [b]4007[a]<color style='color:#FFFFFFFF'>Shield</color> points. <br>(You must have at least 2 [b]2106[a]<color style='color:#FFE699FF'>Geo</color> characters in your deck to add this card to your deck.)",
+            "Desc": "<color style='color:#FFFFFFFF'>During this round, after the next time your character deals [b]2106[a]<color style='color:#FFE699FF'>Geo DMG</color></color>: Should there be any Combat Status on your side that provides [b]4007[a]<color style='color:#FFFFFFFF'>Shield</color>, grant one such Status with 3 [b]4007[a]<color style='color:#FFFFFFFF'>Shield</color> points. <br>(You must have at least 2 [b]2106[a]<color style='color:#FFE699FF'>Geo</color> characters in your deck to add this card to your deck.)",
             "Tag": [
                 "GCG_TAG_RESONANCE"
             ],
@@ -9652,6 +9733,20 @@ var _card = [
             ],
             "Icon": "UI_Gcg_CardFace_Event_ResonanceB_Ice",
             "Cost": {},
+            "C": [],
+            "K": []
+        },
+        {
+            "_id": 330007,
+            "Name": "Day of Resistance: Moment of Shattered Dreams",
+            "Desc": "During this Round, your targeted character takes -1 DMG. (Max 4 times)<br>(Only one [b]3007[a]\"Arcane Legend\" card can be played per match. This card will be in your starting hand.)",
+            "Tag": [
+                "GCG_TAG_LEGEND"
+            ],
+            "Icon": "UI_Gcg_CardFace_Event_Event_Fankang",
+            "Cost": {
+                "GCG_COST_LEGEND": 1
+            },
             "C": [],
             "K": []
         },
@@ -10000,356 +10095,371 @@ var _card = [
 var _index = {
     "1": {
         "1403": 0,
-        "2404": 1,
-        "1707": 2,
-        "1210": 3,
-        "1110": 4,
-        "2403": 5,
-        "2103": 6,
-        "1507": 7,
-        "1311": 8,
-        "6604": 9,
-        "6603": 10,
-        "6602": 11,
-        "6601": 12,
-        "2602": 13,
-        "2502": 14,
-        "2402": 15,
-        "2303": 16,
-        "6301": 17,
-        "2102": 18,
-        "1706": 19,
-        "1606": 20,
-        "1508": 21,
-        "1310": 22,
-        "1209": 23,
-        "1109": 24,
-        "1705": 25,
-        "1410": 26,
-        "1208": 27,
-        "1704": 28,
-        "1506": 29,
-        "1309": 30,
-        "2701": 31,
-        "2601": 32,
-        "2501": 33,
-        "2401": 34,
-        "2302": 35,
-        "2301": 36,
-        "2202": 37,
-        "2201": 38,
-        "2101": 39,
-        "1703": 40,
-        "1702": 41,
-        "1701": 42,
-        "1605": 43,
-        "1604": 44,
-        "1603": 45,
-        "1602": 46,
-        "1601": 47,
-        "1505": 48,
-        "1504": 49,
-        "1503": 50,
-        "1502": 51,
-        "1501": 52,
-        "1409": 53,
-        "1408": 54,
-        "1407": 55,
-        "1406": 56,
-        "1405": 57,
-        "1404": 58,
-        "1402": 59,
-        "1401": 60,
-        "1308": 61,
-        "1307": 62,
-        "1306": 63,
-        "1305": 64,
-        "1304": 65,
-        "1303": 66,
-        "1302": 67,
-        "1301": 68,
-        "1207": 69,
-        "1206": 70,
-        "1205": 71,
-        "1204": 72,
-        "1203": 73,
-        "1202": 74,
-        "1201": 75,
-        "1108": 76,
-        "1107": 77,
-        "1106": 78,
-        "1105": 79,
-        "1104": 80,
-        "1103": 81,
-        "1102": 82,
-        "1101": 83
+        "2304": 1,
+        "2203": 2,
+        "1509": 3,
+        "1411": 4,
+        "2404": 5,
+        "1707": 6,
+        "1210": 7,
+        "1110": 8,
+        "2403": 9,
+        "2103": 10,
+        "1507": 11,
+        "1311": 12,
+        "6604": 13,
+        "6603": 14,
+        "6602": 15,
+        "6601": 16,
+        "2602": 17,
+        "2502": 18,
+        "2402": 19,
+        "2303": 20,
+        "6301": 21,
+        "2102": 22,
+        "1706": 23,
+        "1606": 24,
+        "1508": 25,
+        "1310": 26,
+        "1209": 27,
+        "1109": 28,
+        "1705": 29,
+        "1410": 30,
+        "1208": 31,
+        "1704": 32,
+        "1506": 33,
+        "1309": 34,
+        "2701": 35,
+        "2601": 36,
+        "2501": 37,
+        "2401": 38,
+        "2302": 39,
+        "2301": 40,
+        "2202": 41,
+        "2201": 42,
+        "2101": 43,
+        "1703": 44,
+        "1702": 45,
+        "1701": 46,
+        "1605": 47,
+        "1604": 48,
+        "1603": 49,
+        "1602": 50,
+        "1601": 51,
+        "1505": 52,
+        "1504": 53,
+        "1503": 54,
+        "1502": 55,
+        "1501": 56,
+        "1409": 57,
+        "1408": 58,
+        "1407": 59,
+        "1406": 60,
+        "1405": 61,
+        "1404": 62,
+        "1402": 63,
+        "1401": 64,
+        "1308": 65,
+        "1307": 66,
+        "1306": 67,
+        "1305": 68,
+        "1304": 69,
+        "1303": 70,
+        "1302": 71,
+        "1301": 72,
+        "1207": 73,
+        "1206": 74,
+        "1205": 75,
+        "1204": 76,
+        "1203": 77,
+        "1202": 78,
+        "1201": 79,
+        "1108": 80,
+        "1107": 81,
+        "1106": 82,
+        "1105": 83,
+        "1104": 84,
+        "1103": 85,
+        "1102": 86,
+        "1101": 87
     },
     "2": {
-        "4408": 0,
-        "3409": 1,
-        "3108": 2,
-        "4407": 3,
-        "4406": 4,
-        "4108": 5,
-        "4107": 6,
-        "4106": 7,
-        "3207": 8,
-        "3107": 9,
-        "4606": 10,
-        "4605": 11,
-        "4506": 12,
-        "4505": 13,
-        "4504": 14,
-        "4503": 15,
-        "4405": 16,
-        "4404": 17,
-        "4305": 18,
-        "6304": 19,
-        "6303": 20,
-        "6302": 21,
-        "4105": 22,
-        "4104": 23,
-        "4103": 24,
-        "3704": 25,
-        "3606": 26,
-        "3408": 27,
-        "3308": 28,
-        "3307": 29,
-        "3206": 30,
-        "3106": 31,
-        "3007": 32,
-        "3006": 33,
-        "3005": 34,
-        "3004": 35,
-        "4205": 36,
-        "5301": 37,
-        "5201": 38,
-        "4704": 39,
-        "4703": 40,
-        "4702": 41,
-        "4701": 42,
-        "4604": 43,
-        "4603": 44,
-        "4602": 45,
-        "4601": 46,
-        "4502": 47,
-        "4501": 48,
-        "4403": 49,
-        "4402": 50,
-        "4401": 51,
-        "4304": 52,
-        "4303": 53,
-        "4302": 54,
-        "4301": 55,
-        "4204": 56,
-        "4203": 57,
-        "4202": 58,
-        "4201": 59,
-        "4102": 60,
-        "4101": 61,
-        "3703": 62,
-        "3702": 63,
-        "3701": 64,
-        "3605": 65,
-        "3604": 66,
-        "3603": 67,
-        "3602": 68,
-        "3601": 69,
-        "3502": 70,
-        "3501": 71,
-        "3407": 72,
-        "3406": 73,
-        "3405": 74,
-        "3404": 75,
-        "3403": 76,
-        "3402": 77,
-        "3401": 78,
-        "3306": 79,
-        "3305": 80,
-        "3304": 81,
-        "3303": 82,
-        "3302": 83,
-        "3301": 84,
-        "3205": 85,
-        "3204": 86,
-        "3203": 87,
-        "3202": 88,
-        "3201": 89,
-        "3105": 90,
-        "3104": 91,
-        "3103": 92,
-        "3102": 93,
-        "3101": 94,
-        "3003": 95,
-        "3002": 96,
-        "3001": 97
+        "4307": 0,
+        "4306": 1,
+        "4206": 2,
+        "3410": 3,
+        "4408": 4,
+        "3409": 5,
+        "3108": 6,
+        "4407": 7,
+        "4406": 8,
+        "4108": 9,
+        "4107": 10,
+        "4106": 11,
+        "3207": 12,
+        "3107": 13,
+        "4606": 14,
+        "4605": 15,
+        "4506": 16,
+        "4505": 17,
+        "4504": 18,
+        "4503": 19,
+        "4405": 20,
+        "4404": 21,
+        "4305": 22,
+        "6304": 23,
+        "6303": 24,
+        "6302": 25,
+        "4105": 26,
+        "4104": 27,
+        "4103": 28,
+        "3704": 29,
+        "3606": 30,
+        "3408": 31,
+        "3308": 32,
+        "3307": 33,
+        "3206": 34,
+        "3106": 35,
+        "3007": 36,
+        "3006": 37,
+        "3005": 38,
+        "3004": 39,
+        "4205": 40,
+        "5301": 41,
+        "5201": 42,
+        "4704": 43,
+        "4703": 44,
+        "4702": 45,
+        "4701": 46,
+        "4604": 47,
+        "4603": 48,
+        "4602": 49,
+        "4601": 50,
+        "4502": 51,
+        "4501": 52,
+        "4403": 53,
+        "4402": 54,
+        "4401": 55,
+        "4304": 56,
+        "4303": 57,
+        "4302": 58,
+        "4301": 59,
+        "4204": 60,
+        "4203": 61,
+        "4202": 62,
+        "4201": 63,
+        "4102": 64,
+        "4101": 65,
+        "3703": 66,
+        "3702": 67,
+        "3701": 68,
+        "3605": 69,
+        "3604": 70,
+        "3603": 71,
+        "3602": 72,
+        "3601": 73,
+        "3502": 74,
+        "3501": 75,
+        "3407": 76,
+        "3406": 77,
+        "3405": 78,
+        "3404": 79,
+        "3403": 80,
+        "3402": 81,
+        "3401": 82,
+        "3306": 83,
+        "3305": 84,
+        "3304": 85,
+        "3303": 86,
+        "3302": 87,
+        "3301": 88,
+        "3205": 89,
+        "3204": 90,
+        "3203": 91,
+        "3202": 92,
+        "3201": 93,
+        "3105": 94,
+        "3104": 95,
+        "3103": 96,
+        "3102": 97,
+        "3101": 98,
+        "3003": 99,
+        "3002": 100,
+        "3001": 101
     },
     "3": {
-        "323007": 0,
-        "321018": 1,
-        "423049": 2,
-        "423048": 3,
-        "423047": 4,
-        "423046": 5,
-        "323006": 6,
-        "323005": 7,
-        "323004": 8,
-        "323003": 9,
-        "323002": 10,
-        "323001": 11,
-        "322023": 12,
-        "322022": 13,
-        "322021": 14,
-        "322020": 15,
-        "322019": 16,
-        "322018": 17,
-        "322017": 18,
-        "322016": 19,
-        "322015": 20,
-        "322014": 21,
-        "322013": 22,
-        "322012": 23,
-        "322011": 24,
-        "322010": 25,
-        "322009": 26,
-        "322008": 27,
-        "322007": 28,
-        "322006": 29,
-        "322005": 30,
-        "322004": 31,
-        "322003": 32,
-        "322002": 33,
-        "322001": 34,
-        "321017": 35,
-        "321016": 36,
-        "321015": 37,
-        "321014": 38,
-        "321013": 39,
-        "321012": 40,
-        "321011": 41,
-        "321010": 42,
-        "321009": 43,
-        "321008": 44,
-        "321007": 45,
-        "321006": 46,
-        "321005": 47,
-        "321004": 48,
-        "321003": 49,
-        "321002": 50,
-        "321001": 51,
-        "423045": 52,
-        "423044": 53,
-        "423043": 54,
-        "423042": 55,
-        "423041": 56,
-        "423040": 57,
-        "423039": 58,
-        "423038": 59,
-        "423037": 60,
-        "423036": 61,
-        "423035": 62,
-        "423034": 63,
-        "423033": 64,
-        "423032": 65,
-        "423031": 66,
-        "423030": 67,
-        "423029": 68,
-        "423028": 69,
-        "423027": 70,
-        "423026": 71,
-        "423025": 72,
-        "423024": 73,
-        "423023": 74,
-        "423022": 75,
-        "423021": 76,
-        "423020": 77,
-        "423019": 78,
-        "423018": 79,
-        "423017": 80,
-        "423016": 81,
-        "423015": 82,
-        "423014": 83,
-        "423013": 84,
-        "423012": 85,
-        "423011": 86,
-        "423010": 87,
-        "423009": 88,
-        "423008": 89,
-        "423007": 90,
-        "423006": 91,
-        "423005": 92,
-        "423004": 93,
-        "423003": 94,
-        "423002": 95,
-        "423001": 96,
-        "422046": 97,
-        "422045": 98,
-        "422044": 99,
-        "422043": 100,
-        "422042": 101,
-        "422041": 102,
-        "422040": 103,
-        "422039": 104,
-        "422038": 105,
-        "422037": 106,
-        "422036": 107,
-        "422035": 108,
-        "422034": 109,
-        "422033": 110,
-        "422032": 111,
-        "422031": 112,
-        "422030": 113,
-        "422029": 114,
-        "422028": 115,
-        "422027": 116,
-        "422026": 117,
-        "422025": 118,
-        "422024": 119,
-        "422023": 120,
-        "422022": 121,
-        "422021": 122,
-        "422020": 123,
-        "422019": 124,
-        "422018": 125,
-        "422017": 126,
-        "422016": 127,
-        "422015": 128,
-        "422014": 129,
-        "422013": 130,
-        "422012": 131,
-        "422011": 132,
-        "422010": 133,
-        "422009": 134,
-        "422008": 135,
-        "422007": 136,
-        "422006": 137,
-        "422005": 138,
-        "422004": 139,
-        "422003": 140,
-        "422002": 141,
-        "422001": 142,
-        "421013": 143,
-        "421012": 144,
-        "421011": 145,
-        "421010": 146,
-        "421009": 147,
-        "421008": 148,
-        "421007": 149,
-        "421006": 150,
-        "421005": 151,
-        "421004": 152,
-        "421003": 153,
-        "421002": 154,
-        "421001": 155
+        "322025": 0,
+        "322024": 1,
+        "321019": 2,
+        "423051": 3,
+        "423050": 4,
+        "422048": 5,
+        "422047": 6,
+        "323007": 7,
+        "323006": 8,
+        "323005": 9,
+        "323004": 10,
+        "323003": 11,
+        "323002": 12,
+        "323001": 13,
+        "322023": 14,
+        "322022": 15,
+        "322021": 16,
+        "322020": 17,
+        "322019": 18,
+        "322018": 19,
+        "322017": 20,
+        "322016": 21,
+        "322015": 22,
+        "322014": 23,
+        "322013": 24,
+        "322012": 25,
+        "322011": 26,
+        "322010": 27,
+        "322009": 28,
+        "322008": 29,
+        "322007": 30,
+        "322006": 31,
+        "322005": 32,
+        "322004": 33,
+        "322003": 34,
+        "322002": 35,
+        "322001": 36,
+        "321018": 37,
+        "321017": 38,
+        "321016": 39,
+        "321015": 40,
+        "321014": 41,
+        "321013": 42,
+        "321012": 43,
+        "321011": 44,
+        "321010": 45,
+        "321009": 46,
+        "321008": 47,
+        "321007": 48,
+        "321006": 49,
+        "321005": 50,
+        "321004": 51,
+        "321003": 52,
+        "321002": 53,
+        "321001": 54,
+        "423049": 55,
+        "423048": 56,
+        "423047": 57,
+        "423046": 58,
+        "423045": 59,
+        "423044": 60,
+        "423043": 61,
+        "423042": 62,
+        "423041": 63,
+        "423040": 64,
+        "423039": 65,
+        "423038": 66,
+        "423037": 67,
+        "423036": 68,
+        "423035": 69,
+        "423034": 70,
+        "423033": 71,
+        "423032": 72,
+        "423031": 73,
+        "423030": 74,
+        "423029": 75,
+        "423028": 76,
+        "423027": 77,
+        "423026": 78,
+        "423025": 79,
+        "423024": 80,
+        "423023": 81,
+        "423022": 82,
+        "423021": 83,
+        "423020": 84,
+        "423019": 85,
+        "423018": 86,
+        "423017": 87,
+        "423016": 88,
+        "423015": 89,
+        "423014": 90,
+        "423013": 91,
+        "423012": 92,
+        "423011": 93,
+        "423010": 94,
+        "423009": 95,
+        "423008": 96,
+        "423007": 97,
+        "423006": 98,
+        "423005": 99,
+        "423004": 100,
+        "423003": 101,
+        "423002": 102,
+        "423001": 103,
+        "422046": 104,
+        "422045": 105,
+        "422044": 106,
+        "422043": 107,
+        "422042": 108,
+        "422041": 109,
+        "422040": 110,
+        "422039": 111,
+        "422038": 112,
+        "422037": 113,
+        "422036": 114,
+        "422035": 115,
+        "422034": 116,
+        "422033": 117,
+        "422032": 118,
+        "422031": 119,
+        "422030": 120,
+        "422029": 121,
+        "422028": 122,
+        "422027": 123,
+        "422026": 124,
+        "422025": 125,
+        "422024": 126,
+        "422023": 127,
+        "422022": 128,
+        "422021": 129,
+        "422020": 130,
+        "422019": 131,
+        "422018": 132,
+        "422017": 133,
+        "422016": 134,
+        "422015": 135,
+        "422014": 136,
+        "422013": 137,
+        "422012": 138,
+        "422011": 139,
+        "422010": 140,
+        "422009": 141,
+        "422008": 142,
+        "422007": 143,
+        "422006": 144,
+        "422005": 145,
+        "422004": 146,
+        "422003": 147,
+        "422002": 148,
+        "422001": 149,
+        "421013": 150,
+        "421012": 151,
+        "421011": 152,
+        "421010": 153,
+        "421009": 154,
+        "421008": 155,
+        "421007": 156,
+        "421006": 157,
+        "421005": 158,
+        "421004": 159,
+        "421003": 160,
+        "421002": 161,
+        "421001": 162
     },
     "4": {
         "214031": 0,
-        "312025": 1,
-        "311108": 2,
-        "224041": 3,
-        "217071": 4,
-        "212101": 5,
-        "211101": 6,
+        "312027": 1,
+        "311408": 2,
+        "223041": 3,
+        "222031": 4,
+        "215091": 5,
+        "214111": 6,
         "312702": 7,
         "312701": 8,
         "312602": 9,
@@ -10364,214 +10474,226 @@ var _index = {
         "312201": 18,
         "312102": 19,
         "312101": 20,
-        "312023": 21,
-        "312022": 22,
-        "312021": 23,
-        "312020": 24,
-        "312019": 25,
-        "312018": 26,
-        "312017": 27,
-        "312016": 28,
-        "312015": 29,
-        "312014": 30,
-        "312013": 31,
-        "312012": 32,
-        "312011": 33,
-        "312010": 34,
-        "312009": 35,
-        "312008": 36,
-        "312007": 37,
-        "312006": 38,
-        "312005": 39,
-        "312004": 40,
-        "312003": 41,
-        "312002": 42,
-        "312001": 43,
-        "311507": 44,
-        "311506": 45,
-        "311505": 46,
-        "311504": 47,
-        "311503": 48,
-        "311502": 49,
-        "311501": 50,
-        "311407": 51,
-        "311406": 52,
-        "311405": 53,
-        "311404": 54,
-        "311403": 55,
-        "311402": 56,
-        "311401": 57,
-        "311306": 58,
-        "311305": 59,
-        "311304": 60,
-        "311303": 61,
-        "311302": 62,
-        "311301": 63,
-        "311206": 64,
-        "311205": 65,
-        "311204": 66,
-        "311203": 67,
-        "311202": 68,
-        "311201": 69,
-        "311107": 70,
-        "311106": 71,
-        "311105": 72,
-        "311104": 73,
-        "311103": 74,
-        "311102": 75,
-        "311101": 76,
-        "227011": 77,
-        "226011": 78,
-        "225021": 79,
-        "225011": 80,
-        "224031": 81,
-        "224021": 82,
-        "223031": 83,
-        "223021": 84,
-        "223011": 85,
-        "222021": 86,
-        "222011": 87,
-        "221031": 88,
-        "221021": 89,
-        "221011": 90,
-        "217061": 91,
-        "217051": 92,
-        "217041": 93,
-        "217031": 94,
-        "217021": 95,
-        "217011": 96,
-        "216061": 97,
-        "216051": 98,
-        "216041": 99,
-        "216031": 100,
-        "216021": 101,
-        "216011": 102,
-        "215081": 103,
-        "215071": 104,
-        "215061": 105,
-        "215051": 106,
-        "215041": 107,
-        "215031": 108,
-        "215021": 109,
-        "215011": 110,
-        "214101": 111,
-        "214091": 112,
-        "214081": 113,
-        "214071": 114,
-        "214061": 115,
-        "214051": 116,
-        "214041": 117,
-        "214021": 118,
-        "214011": 119,
-        "213111": 120,
-        "213101": 121,
-        "213091": 122,
-        "213081": 123,
-        "213071": 124,
-        "213061": 125,
-        "213051": 126,
-        "213041": 127,
-        "213031": 128,
-        "213021": 129,
-        "213011": 130,
-        "212091": 131,
-        "212081": 132,
-        "212071": 133,
-        "212061": 134,
-        "212051": 135,
-        "212041": 136,
-        "212031": 137,
-        "212021": 138,
-        "212011": 139,
-        "211091": 140,
-        "211081": 141,
-        "211071": 142,
-        "211061": 143,
-        "211051": 144,
-        "211041": 145,
-        "211031": 146,
-        "211021": 147,
-        "211011": 148,
-        "87": 149,
-        "86": 150,
-        "85": 151,
-        "84": 152,
-        "83": 153,
-        "82": 154,
-        "81": 155
+        "312025": 21,
+        "312023": 22,
+        "312022": 23,
+        "312021": 24,
+        "312020": 25,
+        "312019": 26,
+        "312018": 27,
+        "312017": 28,
+        "312016": 29,
+        "312015": 30,
+        "312014": 31,
+        "312013": 32,
+        "312012": 33,
+        "312011": 34,
+        "312010": 35,
+        "312009": 36,
+        "312008": 37,
+        "312007": 38,
+        "312006": 39,
+        "312005": 40,
+        "312004": 41,
+        "312003": 42,
+        "312002": 43,
+        "312001": 44,
+        "311507": 45,
+        "311506": 46,
+        "311505": 47,
+        "311504": 48,
+        "311503": 49,
+        "311502": 50,
+        "311501": 51,
+        "311407": 52,
+        "311406": 53,
+        "311405": 54,
+        "311404": 55,
+        "311403": 56,
+        "311402": 57,
+        "311401": 58,
+        "311306": 59,
+        "311305": 60,
+        "311304": 61,
+        "311303": 62,
+        "311302": 63,
+        "311301": 64,
+        "311206": 65,
+        "311205": 66,
+        "311204": 67,
+        "311203": 68,
+        "311202": 69,
+        "311201": 70,
+        "311108": 71,
+        "311107": 72,
+        "311106": 73,
+        "311105": 74,
+        "311104": 75,
+        "311103": 76,
+        "311102": 77,
+        "311101": 78,
+        "227011": 79,
+        "226011": 80,
+        "225021": 81,
+        "225011": 82,
+        "224041": 83,
+        "224031": 84,
+        "224021": 85,
+        "223031": 86,
+        "223021": 87,
+        "223011": 88,
+        "222021": 89,
+        "222011": 90,
+        "221031": 91,
+        "221021": 92,
+        "221011": 93,
+        "217071": 94,
+        "217061": 95,
+        "217051": 96,
+        "217041": 97,
+        "217031": 98,
+        "217021": 99,
+        "217011": 100,
+        "216061": 101,
+        "216051": 102,
+        "216041": 103,
+        "216031": 104,
+        "216021": 105,
+        "216011": 106,
+        "215081": 107,
+        "215071": 108,
+        "215061": 109,
+        "215051": 110,
+        "215041": 111,
+        "215031": 112,
+        "215021": 113,
+        "215011": 114,
+        "214101": 115,
+        "214091": 116,
+        "214081": 117,
+        "214071": 118,
+        "214061": 119,
+        "214051": 120,
+        "214041": 121,
+        "214021": 122,
+        "214011": 123,
+        "213111": 124,
+        "213101": 125,
+        "213091": 126,
+        "213081": 127,
+        "213071": 128,
+        "213061": 129,
+        "213051": 130,
+        "213041": 131,
+        "213031": 132,
+        "213021": 133,
+        "213011": 134,
+        "212101": 135,
+        "212091": 136,
+        "212081": 137,
+        "212071": 138,
+        "212061": 139,
+        "212051": 140,
+        "212041": 141,
+        "212031": 142,
+        "212021": 143,
+        "212011": 144,
+        "211101": 145,
+        "211091": 146,
+        "211081": 147,
+        "211071": 148,
+        "211061": 149,
+        "211051": 150,
+        "211041": 151,
+        "211031": 152,
+        "211021": 153,
+        "211011": 154,
+        "87": 155,
+        "86": 156,
+        "85": 157,
+        "84": 158,
+        "83": 159,
+        "82": 160,
+        "81": 161
     },
     "5": {
         "332018": 0,
         "114031": 1,
-        "332030": 2,
-        "330007": 3,
-        "333014": 4,
-        "333013": 5,
-        "333012": 6,
-        "333011": 7,
-        "333010": 8,
-        "333009": 9,
-        "333008": 10,
-        "333007": 11,
-        "333006": 12,
-        "333005": 13,
-        "333004": 14,
-        "333003": 15,
-        "333002": 16,
-        "333001": 17,
-        "332029": 18,
-        "332028": 19,
-        "332027": 20,
-        "332026": 21,
-        "332025": 22,
-        "332024": 23,
-        "332023": 24,
-        "332022": 25,
-        "332021": 26,
-        "332020": 27,
-        "332019": 28,
-        "332017": 29,
-        "332016": 30,
-        "332015": 31,
-        "332014": 32,
-        "332013": 33,
-        "332012": 34,
-        "332011": 35,
-        "332010": 36,
-        "332009": 37,
-        "332008": 38,
-        "332007": 39,
-        "332006": 40,
-        "332005": 41,
-        "332004": 42,
-        "332003": 43,
-        "332002": 44,
-        "332001": 45,
-        "331804": 46,
-        "331803": 47,
-        "331802": 48,
-        "331801": 49,
-        "331702": 50,
-        "331701": 51,
-        "331602": 52,
-        "331601": 53,
-        "331502": 54,
-        "331501": 55,
-        "331402": 56,
-        "331401": 57,
-        "331302": 58,
-        "331301": 59,
-        "331202": 60,
-        "331201": 61,
-        "331102": 62,
-        "331101": 63,
-        "330006": 64,
-        "330005": 65,
-        "330004": 66,
-        "330003": 67,
-        "330002": 68,
-        "330001": 69,
-        "226022": 70,
-        "224011": 71
+        "333015": 2,
+        "332031": 3,
+        "303230": 4,
+        "302203": 5,
+        "302202": 6,
+        "88": 7,
+        "333014": 8,
+        "333013": 9,
+        "333012": 10,
+        "333011": 11,
+        "333010": 12,
+        "333009": 13,
+        "333008": 14,
+        "333007": 15,
+        "333006": 16,
+        "333005": 17,
+        "333004": 18,
+        "333003": 19,
+        "333002": 20,
+        "333001": 21,
+        "332030": 22,
+        "332029": 23,
+        "332028": 24,
+        "332027": 25,
+        "332026": 26,
+        "332025": 27,
+        "332024": 28,
+        "332023": 29,
+        "332022": 30,
+        "332021": 31,
+        "332020": 32,
+        "332019": 33,
+        "332017": 34,
+        "332016": 35,
+        "332015": 36,
+        "332014": 37,
+        "332013": 38,
+        "332012": 39,
+        "332011": 40,
+        "332010": 41,
+        "332009": 42,
+        "332008": 43,
+        "332007": 44,
+        "332006": 45,
+        "332005": 46,
+        "332004": 47,
+        "332003": 48,
+        "332002": 49,
+        "332001": 50,
+        "331804": 51,
+        "331803": 52,
+        "331802": 53,
+        "331801": 54,
+        "331702": 55,
+        "331701": 56,
+        "331602": 57,
+        "331601": 58,
+        "331502": 59,
+        "331501": 60,
+        "331402": 61,
+        "331401": 62,
+        "331302": 63,
+        "331301": 64,
+        "331202": 65,
+        "331201": 66,
+        "331102": 67,
+        "331101": 68,
+        "330007": 69,
+        "330006": 70,
+        "330005": 71,
+        "330004": 72,
+        "330003": 73,
+        "330002": 74,
+        "330001": 75,
+        "226022": 76,
+        "224011": 77
     }
 }

@@ -7186,6 +7186,375 @@ var _skills = {
         "Cost": {},
         "SP": 0,
         "C": []
+    },
+    "14111": {
+        "_id": 14111,
+        "Name": "Теневой меч Синобу",
+        "Desc": "Наносит __KEY__ELEMENT, __KEY__DAMAGE ед.",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_ELECTRO": 1,
+            "GCG_COST_DICE_VOID": 2
+        },
+        "SP": 1,
+        "C": []
+    },
+    "14112": {
+        "_id": 14112,
+        "Name": "Освящающее кольцо",
+        "Desc": "Создаёт <color style='color:#FFFFFFFF'>Травяное кольцо освящения</color>. Если у этого персонажа не менее 6 HP, то он получает <color style='color:#FFFFFFFF'>Проникающий урон</color>, 2 ед.",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_ELECTRO": 3
+        },
+        "SP": 1,
+        "C": [
+            114111
+        ]
+    },
+    "14113": {
+        "_id": 14113,
+        "Name": "Обряд Гёэй Наруками Карияма",
+        "Desc": "Наносит __KEY__ELEMENT, __KEY__DAMAGE ед., восстанавливает 2 HP этому персонажу.",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_ELECTRO": 3,
+            "GCG_COST_ENERGY": 2
+        },
+        "SP": 0,
+        "C": []
+    },
+    "15091": {
+        "_id": 15091,
+        "Name": "Парфянский выстрел",
+        "Desc": "Наносит __KEY__ELEMENT, __KEY__DAMAGE ед.",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_ANEMO": 1,
+            "GCG_COST_DICE_VOID": 2
+        },
+        "SP": 1,
+        "C": []
+    },
+    "15092": {
+        "_id": 15092,
+        "Name": "Царство ветров насамджнин",
+        "Desc": "Наносит __KEY__ELEMENT, __KEY__DAMAGE ед. У персонажа возникает <color style='color:#FFFFFFFF'>Проявление бури</color>.",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_ANEMO": 3
+        },
+        "SP": 1,
+        "C": [
+            115091
+        ]
+    },
+    "15093": {
+        "_id": 15093,
+        "Name": "Тайные тропы ветров",
+        "Desc": "Наносит __KEY__ELEMENT, __KEY__DAMAGE ед. Призывает помощника: <color style='color:#FFFFFFFF'>Ослепительный многогранник</color>.",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_ANEMO": 3,
+            "GCG_COST_ENERGY": 2
+        },
+        "SP": 0,
+        "C": [
+            115093
+        ]
+    },
+    "22031": {
+        "_id": 22031,
+        "Name": "Рассекающий удар",
+        "Desc": "Наносит __KEY__ELEMENT, __KEY__DAMAGE ед.",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_HYDRO": 1,
+            "GCG_COST_DICE_VOID": 2
+        },
+        "SP": 1,
+        "C": []
+    },
+    "22032": {
+        "_id": 22032,
+        "Name": "Остриё вихря",
+        "Desc": "Наносит __KEY__ELEMENT, __KEY__DAMAGE ед., после чего начинается <color style='color:#FFFFFFFF'>Подготовка навыка</color>: <color style='color:#FFFFFFFF'>Волнистые клинки</color>.",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_HYDRO": 3
+        },
+        "SP": 1,
+        "C": []
+    },
+    "22033": {
+        "_id": 22033,
+        "Name": "Встряска водоворота",
+        "Desc": "Наносит __KEY__ELEMENT, __KEY__DAMAGE ед. Создаёт <color style='color:#FFFFFFFF'>Проклятие Скрытого течения</color> противнику.",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_HYDRO": 3,
+            "GCG_COST_ENERGY": 2
+        },
+        "SP": 0,
+        "C": [
+            122033
+        ]
+    },
+    "22034": {
+        "_id": 22034,
+        "Name": "Водное перерождение",
+        "Desc": "(Пассивный) В начале сражения у персонажа будет <color style='color:#FFFFFFFF'>Водное перерождение</color>.",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": [
+            122031
+        ]
+    },
+    "22035": {
+        "_id": 22035,
+        "Name": "Волнистые клинки",
+        "Desc": "Наносит __KEY__ELEMENT, __KEY__DAMAGE ед.",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_HYDRO": 3
+        },
+        "SP": 0,
+        "C": []
+    },
+    "22036": {
+        "_id": 22036,
+        "Name": "Заградительный поток",
+        "Desc": "(Пассивный навык) Когда персонаж вызывает <color style='color:#FFFFFFFF'>Водное перерождение</color>: персонаж получает <color style='color:#FFFFFFFF'>Импульсный щит</color>.",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": [
+            122031,
+            122035
+        ]
+    },
+    "22037": {
+        "_id": 22037,
+        "Name": "Сломанный щит",
+        "Desc": "",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": []
+    },
+    "22038": {
+        "_id": 22038,
+        "Name": "Водное перерождение",
+        "Desc": "",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": []
+    },
+    "23027": {
+        "_id": 23027,
+        "Name": "Эгида пламени бездны",
+        "Desc": "",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": []
+    },
+    "23028": {
+        "_id": 23028,
+        "Name": "Огненное перерождение",
+        "Desc": "",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": []
+    },
+    "23041": {
+        "_id": 23041,
+        "Name": "Дробящая хватка",
+        "Desc": "Наносит __KEY__ELEMENT, __KEY__DAMAGE ед.",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_PYRO": 1,
+            "GCG_COST_DICE_VOID": 2
+        },
+        "SP": 1,
+        "C": []
+    },
+    "23042": {
+        "_id": 23042,
+        "Name": "Взрывная жара",
+        "Desc": "Наносит __KEY__ELEMENT, __KEY__DAMAGE ед. Если у этого персонажа <color style='color:#FFFFFFFF'>Щит бронекраба</color> не менее 7 ур., то этот урон увеличивается на 1 ед.<br>Затем <color style='color:#FFFFFFFF'>Щит бронекраба</color> этого персонажа увеличивается на 2 ур.",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_PYRO": 3
+        },
+        "SP": 1,
+        "C": [
+            123041
+        ]
+    },
+    "23043": {
+        "_id": 23043,
+        "Name": "Взрыв на линии боя",
+        "Desc": "У персонажа начинается <color style='color:#FFFFFFFF'>Подготовка навыка</color>: <color style='color:#FFFFFFFF'>Огненный взрыв</color>.",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_PYRO": 3,
+            "GCG_COST_ENERGY": 2
+        },
+        "SP": 0,
+        "C": []
+    },
+    "23044": {
+        "_id": 23044,
+        "Name": "Имперская броня",
+        "Desc": "(Пассивный навык) <color style='color:#FFFFFFFF'>В начале битвы:</color> у персонажа сразу есть <color style='color:#FFFFFFFF'>Щит бронекраба</color> (5 ур.).<br><color style='color:#FFFFFFFF'>Когда вы совершаете любое действие</color>: если у вас есть [b]4007[a]<color style='color:#FFFFFFFF'>Щит</color> или боевой статус [b]4007[a]<color style='color:#FFFFFFFF'>Щит</color> (не считая Щит бронекраба), то все они исчезают, и за каждый исчезнувший статус активировавший этот эффект персонаж получает <color style='color:#FFFFFFFF'>Щит бронекраба</color> (2 ур.).",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": [
+            123041
+        ]
+    },
+    "23046": {
+        "_id": 23046,
+        "Name": "Огненный взрыв",
+        "Desc": "На подготовку требуется 1 раунд.<br>Наносит __KEY__ELEMENT, __KEY__DAMAGE ед. Все неактивные персонажи противника получают <color style='color:#FFFFFFFF'>Проникающий урон</color>, 2 ед. Если у этого персонажа есть <color style='color:#FFFFFFFF'>Щит бронекраба</color>, то за каждые 2 ур. Щита этот навык наносит на 1 ед. [b]2103[a]<color style='color:#FF9999FF'>Пиро урон</color>а больше.",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": [
+            123041
+        ]
+    },
+    "23047": {
+        "_id": 23047,
+        "Name": "Имперская броня",
+        "Desc": "",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": []
+    },
+    "23048": {
+        "_id": 23048,
+        "Name": "Взрыв на линии боя",
+        "Desc": "У персонажа добавляется <color style='color:#FFFFFFFF'>Щит бронекраба</color> (3 ед.). Начинается <color style='color:#FFFFFFFF'>Подготовка навыка</color>: <color style='color:#FFFFFFFF'>Огненный взрыв</color>.",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_PYRO": 3,
+            "GCG_COST_ENERGY": 2
+        },
+        "SP": 0,
+        "C": [
+            123041
+        ]
+    },
+    "23049": {
+        "_id": 23049,
+        "Name": "Взрыв на линии боя",
+        "Desc": "У персонажа добавляется <color style='color:#FFFFFFFF'>Щит бронекраба</color> (6 ед.). Начинается <color style='color:#FFFFFFFF'>Подготовка навыка</color>: <color style='color:#FFFFFFFF'>Огненный взрыв</color>.",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_PYRO": 3,
+            "GCG_COST_ENERGY": 2
+        },
+        "SP": 0,
+        "C": [
+            123041
+        ]
+    },
+    "34101": {
+        "_id": 34101,
+        "Name": "Ударный посох",
+        "Desc": "Наносит __KEY__ELEMENT, __KEY__DAMAGE ед.",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_VOID": 2
+        },
+        "SP": 1,
+        "C": []
+    },
+    "34102": {
+        "_id": 34102,
+        "Name": "Грозовой тотем",
+        "Desc": "Наносит __KEY__ELEMENT, __KEY__DAMAGE ед. Вызывает <color style='color:#FFFFFFFF'>Грозовой посох</color> у противника.",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_ELECTRO": 3
+        },
+        "SP": 1,
+        "C": [
+            134101
+        ]
+    },
+    "34103": {
+        "_id": 34103,
+        "Name": "Громовые чары",
+        "Desc": "Наносит __KEY__ELEMENT, __KEY__DAMAGE ед.",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_ELECTRO": 3,
+            "GCG_COST_ENERGY": 2
+        },
+        "SP": 0,
+        "C": []
     }
 }
 
@@ -7450,7 +7819,7 @@ var _ref = {
     "112071": {
         "_id": 112071,
         "Name": "Защита цапли",
-        "Desc": "Во время следующего действия этот персонаж использует навык: <color style='color:#FFFFFFFF'>Удар цапли</color>.<br>При подготовке навыка: даёт [b]4007[a]<color style='color:#FFFFFFFF'>Щит</color>, 2 ед., для защиты этого персонажа.",
+        "Desc": "При подготовке навыка даёт [b]4007[a]<color style='color:#FFFFFFFF'>Щит</color> (2 ед.) для защиты персонажа.",
         "Tag": [
             "GCG_TAG_SHEILD"
         ],
@@ -7670,7 +8039,7 @@ var _ref = {
     "114051": {
         "_id": 114051,
         "Name": "Призыв волны: Охват прибоя",
-        "Desc": "Во время следующего действия этот персонаж использует навык: <color style='color:#FFFFFFFF'>Покоритель волн</color>.<br>При подготовке навыка: даёт [b]4007[a]<color style='color:#FFFFFFFF'>Щит</color>, 2 ед., для защиты этого персонажа.",
+        "Desc": "При подготовке навыка даёт [b]4007[a]<color style='color:#FFFFFFFF'>Щит</color> (2 ед.) для защиты персонажа.",
         "Tag": [
             "GCG_TAG_SHEILD"
         ],
@@ -7760,6 +8129,13 @@ var _ref = {
         "Tag": [],
         "Cost": {}
     },
+    "114111": {
+        "_id": 114111,
+        "Name": "Травяное кольцо освящения",
+        "Desc": "<color style='color:#FFFFFFFF'>Когда вы меняете активного персонажа:</color> наносит [b]2104[a]<color style='color:#FFACFFFF'>Электро урон</color>, 1 ед., восстанавливает 1 HP вашему персонажу, получившему наибольший урон (1 раз за раунд).<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>Кол-во применений</color>: 3</color>",
+        "Tag": [],
+        "Cost": {}
+    },
     "115011": {
         "_id": 115011,
         "Name": "Большой Воздушный дух",
@@ -7834,6 +8210,20 @@ var _ref = {
         "_id": 115082,
         "Name": "Изумительная кошачья коробка",
         "Desc": "<color style='color:#FFFFFFFF'>Финальная фаза:</color> наносит [b]2105[a]<color style='color:#80FFD7FF'>Анемо урон</color>, 1 ед.<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>Кол-во применений</color>: 2</color><br><color style='color:#FFFFFFFF'>Когда ваш активный персонаж получает урон:</color> этот урон снижается на 1 ед. (1 раз за раунд).<br><color style='color:#FFFFFFFF'>Когда ваш персонаж получает [b]2101[a]<color style='color:#99FFFFFF'>Крио</color>/[b]2102[a]<color style='color:#80C0FFFF'>Гидро</color>/[b]2103[a]<color style='color:#FF9999FF'>Пиро</color> или [b]2104[a]<color style='color:#FFACFFFF'>Электро</color> урон:</color> элемент этой карты меняется на элемент полученного урона (можно использовать только один раз, прежде чем покинуть поле боя).",
+        "Tag": [],
+        "Cost": {}
+    },
+    "115091": {
+        "_id": 115091,
+        "Name": "Проявление бури",
+        "Desc": "<color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>Заряженная атака</color> персонажа в этом состоянии</color> расходует на 1 <color style='color:#80FFD7FF'><color style='color:#FFFFFFFF'>[b]1109[a]Неопределённый элемент</color></color> меньше, [b]2100[a]<color style='color:#FFFFFFFF'>Физический урон</color> превращается в [b]2105[a]<color style='color:#80FFD7FF'>Анемо урон</color>, а целевой персонаж получает <color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>Обвал под давлением</color></color>.<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>Кол-во применений</color>: 1</color>",
+        "Tag": [],
+        "Cost": {}
+    },
+    "115093": {
+        "_id": 115093,
+        "Name": "Ослепительный многогранник",
+        "Desc": "<color style='color:#FFFFFFFF'>Финальная фаза:</color> наносит [b]2105[a]<color style='color:#80FFD7FF'>Анемо урон</color>, 1 ед.<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>Кол-во применений</color>: 3</color><br><color style='color:#FFFFFFFF'>Когда этот помощник на поле боя: </color>[b]2105[a]<color style='color:#80FFD7FF'>Анемо урон</color>, который получают персонажи противника, увеличивается на 1 ед.",
         "Tag": [],
         "Cost": {}
     },
@@ -8122,6 +8512,27 @@ var _ref = {
         "Tag": [],
         "Cost": {}
     },
+    "122031": {
+        "_id": 122031,
+        "Name": "Водное перерождение",
+        "Desc": "<color style='color:#FFFFFFFF'>Когда персонаж в этом состоянии оказывается повержен:</color> эффект снимается, срабатывает <color style='color:#FFFFFFFF'>Возврат на поле боя</color>, восстанавливается до 4 HP. Когда этот эффект срабатывает, [b]2100[a]<color style='color:#FFFFFFFF'>Физический урон</color> персонажа превращается в [b]2102[a]<color style='color:#80C0FFFF'>Гидро урон</color> и увеличивается на 1 ед.",
+        "Tag": [],
+        "Cost": {}
+    },
+    "122033": {
+        "_id": 122033,
+        "Name": "Проклятие Скрытого течения",
+        "Desc": "<color style='color:#FFFFFFFF'>Когда персонаж в отряде использует элементальный навык или взрыв стихии:</color> расходуется на 1 дайс больше.<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>Кол-во применений</color>: 2</color>",
+        "Tag": [],
+        "Cost": {}
+    },
+    "122035": {
+        "_id": 122035,
+        "Name": "Импульсный щит",
+        "Desc": "Персонаж в этом статусе обладает <color style='color:#FFFFFFFF'>иммунитетом к любому урону</color>.<br>Этот статус даёт 2 <color style='color:#80C0FFFF'>эффекта Гидро</color> (будет расходоваться элементальными реакциями): когда эффекты закончатся, персонаж в этом статусе <color style='color:#FFFFFFFF'>не сможет использовать навык</color>, а в финальной фазе получит <color style='color:#FFFFFFFF'>Проникающий урон</color>, 6 ед.",
+        "Tag": [],
+        "Cost": {}
+    },
     "123011": {
         "_id": 123011,
         "Name": "Скрытность",
@@ -8146,14 +8557,14 @@ var _ref = {
     "123022": {
         "_id": 123022,
         "Name": "Огненное перерождение",
-        "Desc": "<color style='color:#FFFFFFFF'>Когда персонаж в этом состоянии оказывается повержен:</color> эффект снимается, срабатывает <color style='color:#FFFFFFFF'>Возврат на поле боя</color>, восстанавливается 3 HP.",
+        "Desc": "<color style='color:#FFFFFFFF'>Когда персонаж в этом состоянии оказывается повержен:</color> эффект снимается, срабатывает <color style='color:#FFFFFFFF'>Возврат на поле боя</color>, восстанавливается до 4 HP. Когда этот эффект срабатывает, [b]2103[a]<color style='color:#FF9999FF'>Пиро урон</color> персонажа увеличивается на 1 ед.",
         "Tag": [],
         "Cost": {}
     },
     "123023": {
         "_id": 123023,
         "Name": "Купол бушующего пламени",
-        "Desc": "Персонаж в этом статусе обладает <color style='color:#FFFFFFFF'>иммунитетом к любому урону</color>.<br>Этот статус даёт 2 <color style='color:#FF9999FF'>эффекта Пиро</color> (будет расходоваться элементальными реакциями): когда эффекты закончатся, персонаж в этом статусе <color style='color:#FFFFFFFF'>не сможет использовать навык</color>, а в финальной фазе получит <color style='color:#FFFFFFFF'>Проникающий урон</color>, 6 ед.<br>Пока эффект существует, [b]2103[a]<color style='color:#FF9999FF'>Пиро урон</color> увеличивается на 1 ед.",
+        "Desc": "Персонаж в этом статусе обладает <color style='color:#FFFFFFFF'>иммунитетом к любому урону</color>.<br>Этот статус даёт 2 <color style='color:#FF9999FF'>эффекта Пиро</color> (будет расходоваться элементальными реакциями): когда эффекты закончатся, персонаж в этом статусе <color style='color:#FFFFFFFF'>не сможет использовать навык</color>, а в финальной фазе получит <color style='color:#FFFFFFFF'>Проникающий урон</color>, 6 ед.",
         "Tag": [],
         "Cost": {}
     },
@@ -8183,6 +8594,15 @@ var _ref = {
         "Name": "Пиро скорпион: На страже",
         "Desc": "Пока <color style='color:#FFFFFFFF'>Дух предзнаменования: Пиро скорпион на поле боя</color>, снижает получаемый персонажем урон на 1 ед. (До 2 раз за раунд).",
         "Tag": [],
+        "Cost": {}
+    },
+    "123041": {
+        "_id": 123041,
+        "Name": "Щит бронекраба",
+        "Desc": "За каждый уровень даёт [b]4007[a]<color style='color:#FFFFFFFF'>Щит</color>, 1 ед., для защиты этого персонажа.",
+        "Tag": [
+            "GCG_TAG_SHEILD"
+        ],
         "Cost": {}
     },
     "124013": {
@@ -8531,6 +8951,13 @@ var _ref = {
         "Tag": [],
         "Cost": {}
     },
+    "134101": {
+        "_id": 134101,
+        "Name": "Грозовой посох",
+        "Desc": "<color style='color:#FFFFFFFF'>Когда игрок, на чьей стороне поля присутствует эта карта, объявляет конец раунда:</color> активный персонаж на той стороне получает [b]2104[a]<color style='color:#FFACFFFF'>Электро урон</color>, 1 ед.<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>Кол-во применений</color>: 2</color>",
+        "Tag": [],
+        "Cost": {}
+    },
     "135011": {
         "_id": 135011,
         "Name": "Торнадо",
@@ -8745,6 +9172,13 @@ var _ref = {
         "Tag": [],
         "Cost": {}
     },
+    "402024": {
+        "_id": 402024,
+        "Name": "Новые сборы",
+        "Desc": "<color style='color:#FFFFFFFF'>Когда персонаж в этом состоянии оказывается повержен:</color> эффект снимается, срабатывает <color style='color:#FFFFFFFF'>Возврат на поле боя</color>, восстанавливается 4 HP.",
+        "Tag": [],
+        "Cost": {}
+    },
     "403027": {
         "_id": 403027,
         "Name": "Энергетический блок: Пневма",
@@ -8825,6 +9259,10 @@ var _keyword = {
     "54": {
         "Name": "<color style='color:#FFFFFFFF'>Возврат на поле боя</color>",
         "Desc": "Некоторые эффекты позволяют персонажу <color style='color:#FFFFFFFF'>избежать поражения</color>, когда его здоровье падает до 0, и восстановить некоторое количество HP.<br>При этом такое событие не считается <color style='color:#FFFFFFFF'>поражением</color> персонажа. Следовательно, экипировка и статусы персонажа не снимаются, энергия не сбрасывается."
+    },
+    "55": {
+        "Name": "<color style='color:#FFFFFFFF'>Нокаут</color>",
+        "Desc": "<color style='color:#FFFFFFFF'>Персонаж не может использовать навыки.</color> Действует до конца раунда."
     },
     "100": {
         "Name": "[b]2100[a]<color style='color:#FFFFFFFF'>Физический урон</color>",
@@ -8996,7 +9434,7 @@ var _keyword = {
     },
     "1006": {
         "Name": "<color style='color:#FFFFFFFF'>Эгида пламени бездны</color>",
-        "Desc": "Даёт персонажу в этом состоянии <color style='color:#FFFFFFFF'>3 ед.[b]4007[a] <color style='color:#FFFFFFFF'>щита</color></color>.<br>Когда действие [b]4007[a]<color style='color:#FFFFFFFF'>щита</color> закончится, [b]2103[a]<color style='color:#FF9999FF'>Пиро урон</color> этого персонажа увеличится на 1 ед."
+        "Desc": "Персонаж в этом состоянии получает <color style='color:#FFFFFFFF'>[b]4007[a]Щит (2 ед.)</color>.<br><color style='color:#FFFFFFFF'>Когда [b]4007[a]Щит будет израсходован:</color> все персонажи противника получают <color style='color:#FFFFFFFF'>Проникающий урон</color>, 1 ед."
     },
     "1007": {
         "Name": "<color style='color:#FFFFFFFF'>Невероятная сила</color>",
@@ -9052,7 +9490,43 @@ var _keyword = {
     },
     "1020": {
         "Name": "<color style='color:#FFFFFFFF'>Взвешенный вердикт</color>",
-        "Desc": "<color style='color:#D3BC8E'>Обычная атака</color><br>На подготовку требуется 1 раунд.<br>Наносит [b]2102[a]<color style='color:#80C0FFFF'>Гидро урон</color>, 2 ед. Если HP не менее 6 ед., то сам персонаж получает 1 ед. проникающего урона, урон увеличивается на 1 ед."
+        "Desc": "<color style='color:#D3BC8E'>Обычная атака</color><br>На подготовку требуется 1 раунд.<br>Наносит [b]2102[a]<color style='color:#80C0FFFF'>Гидро урон</color>, 2 ед. Если HP этого персонажа не менее 6 ед., то этот урон увеличивается на 1 ед., а сам персонаж получает 1 ед. проникающего урона."
+    },
+    "1021": {
+        "Name": "Разъярённый Таромару",
+        "Desc": "<color style='color:#FFFFFFFF'>Финальная фаза</color>: наносит [b]2100[a]<color style='color:#FFFFFFFF'>физ. урон</color>, 2 ед.<br><color style='color:#FFFFFFFF'>Применения: 2</color>"
+    },
+    "1022": {
+        "Name": "<color style='color:#FFFFFFFF'>Проклятие Скрытого течения</color>",
+        "Desc": "<color style='color:#FFFFFFFF'>Когда персонаж в отряде использует элементальный навык или взрыв стихии:</color> расходуется на 1 Элементальный дайс больше.<br><color style='color:#FFFFFFFF'>Когда персонаж в отряде использует 2 навыка:</color> эффект снимается."
+    },
+    "1023": {
+        "Name": "<color style='color:#FFFFFFFF'>Щит бронекраба</color>",
+        "Desc": "Каждый уровень даёт [b]4007[a]<color style='color:#FFFFFFFF'>щит</color> (1 ед.) для защиты персонажа."
+    },
+    "1024": {
+        "Name": "<color style='color:#FFFFFFFF'>Обвал под давлением</color>",
+        "Desc": "<color style='color:#FFFFFFFF'>Финальная фаза:</color> персонаж в этом состоянии становится активным персонажем.<br><color style='color:#FFFFFFFF'>Применения: 1</color><br>У одной стороны может быть только один такой статус."
+    },
+    "1025": {
+        "Name": "<color style='color:#FFFFFFFF'>Далёкая гроза</color>",
+        "Desc": "<color style='color:#FFFFFFFF'>Финальная фаза:</color> персонажу в этом состоянии наносится <color style='color:#FFFFFFFF'>проникающий урон</color>, 2 ед.<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>Применения</color>: 1</color>"
+    },
+    "1028": {
+        "Name": "<color style='color:#FFFFFFFF'>Песок и сны</color>",
+        "Desc": "<color style='color:#FFFFFFFF'>Когда персонаж разыгрывает карту [b]3006[a]таланта или использует навык,</color> расходуется на 3 дайса меньше.<br><color style='color:#FFFFFFFF'>Применения: 1</color>"
+    },
+    "2001": {
+        "Name": "Фонд Таромару",
+        "Desc": "Стоимость: [b]1108[a] ×0<br>Вы получаете [b]1111[a]Универсальный дайс ×1."
+    },
+    "2002": {
+        "Name": "«Уборку заказывали?»",
+        "Desc": "Стоимость: [b]1108[a] ×0<br>Следующий урон, который нанесёт ваш активный персонаж, увеличится на 1 ед. Складывается до 2 раз."
+    },
+    "2003": {
+        "Name": "Подводное сокровище",
+        "Desc": "Стоимость: [b]1108[a] ×0<br>Восстанавливает 1 HP вашему активному персонажу, вы получаете 1 базовый дайс."
     }
 }
 

@@ -7186,6 +7186,375 @@ var _skills = {
         "Cost": {},
         "SP": 0,
         "C": []
+    },
+    "14111": {
+        "_id": 14111,
+        "Name": "忍流飞刃斩",
+        "Desc": "造成__KEY__DAMAGE点__KEY__ELEMENT。",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_ELECTRO": 1,
+            "GCG_COST_DICE_VOID": 2
+        },
+        "SP": 1,
+        "C": []
+    },
+    "14112": {
+        "_id": 14112,
+        "Name": "越祓雷草之轮",
+        "Desc": "生成<color style='color:#FFFFFFFF'>越祓草轮</color>。如果本角色生命值至少为6，则对自身造成2点<color style='color:#FFFFFFFF'>穿透伤害</color>。",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_ELECTRO": 3
+        },
+        "SP": 1,
+        "C": [
+            114111
+        ]
+    },
+    "14113": {
+        "_id": 14113,
+        "Name": "御咏鸣神刈山祭",
+        "Desc": "造成__KEY__DAMAGE点__KEY__ELEMENT，治疗本角色2点。",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_ELECTRO": 3,
+            "GCG_COST_ENERGY": 2
+        },
+        "SP": 0,
+        "C": []
+    },
+    "15091": {
+        "_id": 15091,
+        "Name": "迴身箭术",
+        "Desc": "造成__KEY__DAMAGE点__KEY__ELEMENT。",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_ANEMO": 1,
+            "GCG_COST_DICE_VOID": 2
+        },
+        "SP": 1,
+        "C": []
+    },
+    "15092": {
+        "_id": 15092,
+        "Name": "非想风天",
+        "Desc": "造成__KEY__DAMAGE点__KEY__ELEMENT，本角色附属<color style='color:#FFFFFFFF'>疾风示现</color>。",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_ANEMO": 3
+        },
+        "SP": 1,
+        "C": [
+            115091
+        ]
+    },
+    "15093": {
+        "_id": 15093,
+        "Name": "抟风秘道",
+        "Desc": "造成__KEY__DAMAGE点__KEY__ELEMENT，召唤<color style='color:#FFFFFFFF'>赫耀多方面体</color>。",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_ANEMO": 3,
+            "GCG_COST_ENERGY": 2
+        },
+        "SP": 0,
+        "C": [
+            115093
+        ]
+    },
+    "22031": {
+        "_id": 22031,
+        "Name": "波刃锋斩",
+        "Desc": "造成__KEY__DAMAGE点__KEY__ELEMENT。",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_HYDRO": 1,
+            "GCG_COST_DICE_VOID": 2
+        },
+        "SP": 1,
+        "C": []
+    },
+    "22032": {
+        "_id": 22032,
+        "Name": "洄涡锋刃",
+        "Desc": "造成__KEY__DAMAGE点__KEY__ELEMENT，然后<color style='color:#FFFFFFFF'>准备技能</color>：<color style='color:#FFFFFFFF'>涟锋旋刃</color>。",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_HYDRO": 3
+        },
+        "SP": 1,
+        "C": []
+    },
+    "22033": {
+        "_id": 22033,
+        "Name": "激流强震",
+        "Desc": "造成__KEY__DAMAGE点__KEY__ELEMENT。在对方场上生成<color style='color:#FFFFFFFF'>暗流的诅咒</color>。",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_HYDRO": 3,
+            "GCG_COST_ENERGY": 2
+        },
+        "SP": 0,
+        "C": [
+            122033
+        ]
+    },
+    "22034": {
+        "_id": 22034,
+        "Name": "水之新生",
+        "Desc": "【被动】战斗开始时，初始附属<color style='color:#FFFFFFFF'>水之新生</color>。",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": [
+            122031
+        ]
+    },
+    "22035": {
+        "_id": 22035,
+        "Name": "涟锋旋刃",
+        "Desc": "造成__KEY__DAMAGE点__KEY__ELEMENT。",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_HYDRO": 3
+        },
+        "SP": 0,
+        "C": []
+    },
+    "22036": {
+        "_id": 22036,
+        "Name": "激流护罩",
+        "Desc": "【被动】本角色触发<color style='color:#FFFFFFFF'>水之新生</color>时：为其附属<color style='color:#FFFFFFFF'>涌流护罩</color>。",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": [
+            122031,
+            122035
+        ]
+    },
+    "22037": {
+        "_id": 22037,
+        "Name": "护罩碎裂",
+        "Desc": "",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": []
+    },
+    "22038": {
+        "_id": 22038,
+        "Name": "水之新生",
+        "Desc": "",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": []
+    },
+    "23027": {
+        "_id": 23027,
+        "Name": "渊火加护",
+        "Desc": "",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": []
+    },
+    "23028": {
+        "_id": 23028,
+        "Name": "火之新生",
+        "Desc": "",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": []
+    },
+    "23041": {
+        "_id": 23041,
+        "Name": "重钳碎击",
+        "Desc": "造成__KEY__DAMAGE点__KEY__ELEMENT。",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_PYRO": 1,
+            "GCG_COST_DICE_VOID": 2
+        },
+        "SP": 1,
+        "C": []
+    },
+    "23042": {
+        "_id": 23042,
+        "Name": "烈焰燃绽",
+        "Desc": "造成__KEY__DAMAGE点__KEY__ELEMENT；如果本角色附属有至少7层<color style='color:#FFFFFFFF'>重甲蟹壳</color>，则此伤害+1。<br>然后，本角色附属2层<color style='color:#FFFFFFFF'>重甲蟹壳</color>。",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_PYRO": 3
+        },
+        "SP": 1,
+        "C": [
+            123041
+        ]
+    },
+    "23043": {
+        "_id": 23043,
+        "Name": "战阵爆轰",
+        "Desc": "本角色<color style='color:#FFFFFFFF'>准备技能</color>：<color style='color:#FFFFFFFF'>炽烈轰破</color>。",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_PYRO": 3,
+            "GCG_COST_ENERGY": 2
+        },
+        "SP": 0,
+        "C": []
+    },
+    "23044": {
+        "_id": 23044,
+        "Name": "帝王甲胄",
+        "Desc": "【被动】<color style='color:#FFFFFFFF'>战斗开始时：</color>初始附属5层<color style='color:#FFFFFFFF'>重甲蟹壳</color>。<br><color style='color:#FFFFFFFF'>我方执行任意行动后：</color>如果我方场上存在重甲蟹壳以外的[b]4007[a]<color style='color:#FFFFFFFF'>护盾</color>状态或[b]4007[a]<color style='color:#FFFFFFFF'>护盾</color>出战状态，则将其全部移除；每移除1个，就使角色附属2层<color style='color:#FFFFFFFF'>重甲蟹壳</color>。",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": [
+            123041
+        ]
+    },
+    "23046": {
+        "_id": 23046,
+        "Name": "炽烈轰破",
+        "Desc": "（需准备1个行动轮）<br>造成__KEY__DAMAGE点__KEY__ELEMENT，对敌方所有后台角色造成2点<color style='color:#FFFFFFFF'>穿透伤害</color>。本角色每附属有2层<color style='color:#FFFFFFFF'>重甲蟹壳</color>，就使此技能造成的[b]2103[a]<color style='color:#FF9999FF'>火元素伤害</color>+1。",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": [
+            123041
+        ]
+    },
+    "23047": {
+        "_id": 23047,
+        "Name": "帝王甲胄",
+        "Desc": "",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": []
+    },
+    "23048": {
+        "_id": 23048,
+        "Name": "战阵爆轰",
+        "Desc": "本角色附属3层<color style='color:#FFFFFFFF'>重甲蟹壳</color>并<color style='color:#FFFFFFFF'>准备技能</color>：<color style='color:#FFFFFFFF'>炽烈轰破</color>。",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_PYRO": 3,
+            "GCG_COST_ENERGY": 2
+        },
+        "SP": 0,
+        "C": [
+            123041
+        ]
+    },
+    "23049": {
+        "_id": 23049,
+        "Name": "战阵爆轰",
+        "Desc": "本角色附属6层<color style='color:#FFFFFFFF'>重甲蟹壳</color>并<color style='color:#FFFFFFFF'>准备技能</color>：<color style='color:#FFFFFFFF'>炽烈轰破</color>。",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_PYRO": 3,
+            "GCG_COST_ENERGY": 2
+        },
+        "SP": 0,
+        "C": [
+            123041
+        ]
+    },
+    "34101": {
+        "_id": 34101,
+        "Name": "法杖敲击",
+        "Desc": "造成__KEY__DAMAGE点__KEY__ELEMENT。",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_VOID": 2
+        },
+        "SP": 1,
+        "C": []
+    },
+    "34102": {
+        "_id": 34102,
+        "Name": "轰雷图腾",
+        "Desc": "造成__KEY__DAMAGE点__KEY__ELEMENT，在敌方场上生成<color style='color:#FFFFFFFF'>唤雷法杖</color>。",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_ELECTRO": 3
+        },
+        "SP": 1,
+        "C": [
+            134101
+        ]
+    },
+    "34103": {
+        "_id": 34103,
+        "Name": "落雷术",
+        "Desc": "造成__KEY__DAMAGE点__KEY__ELEMENT。",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_ELECTRO": 3,
+            "GCG_COST_ENERGY": 2
+        },
+        "SP": 0,
+        "C": []
     }
 }
 
@@ -7450,7 +7819,7 @@ var _ref = {
     "112071": {
         "_id": 112071,
         "Name": "苍鹭护盾",
-        "Desc": "本角色将在下次行动时，直接使用技能：<color style='color:#FFFFFFFF'>苍鹭震击</color>。<br>准备技能期间：提供2点[b]4007[a]<color style='color:#FFFFFFFF'>护盾</color>，保护所附属的角色。",
+        "Desc": "准备技能期间：提供2点[b]4007[a]<color style='color:#FFFFFFFF'>护盾</color>，保护所附属的角色。",
         "Tag": [
             "GCG_TAG_SHEILD"
         ],
@@ -7670,7 +8039,7 @@ var _ref = {
     "114051": {
         "_id": 114051,
         "Name": "捉浪 · 涛拥之守",
-        "Desc": "本角色将在下次行动时，直接使用技能：<color style='color:#FFFFFFFF'>踏潮</color>。<br>准备技能期间：提供2点[b]4007[a]<color style='color:#FFFFFFFF'>护盾</color>，保护所附属的角色。",
+        "Desc": "准备技能期间：提供2点[b]4007[a]<color style='color:#FFFFFFFF'>护盾</color>，保护所附属的角色。",
         "Tag": [
             "GCG_TAG_SHEILD"
         ],
@@ -7760,6 +8129,13 @@ var _ref = {
         "Tag": [],
         "Cost": {}
     },
+    "114111": {
+        "_id": 114111,
+        "Name": "越祓草轮",
+        "Desc": "<color style='color:#FFFFFFFF'>我方切换角色后：</color>造成1点[b]2104[a]<color style='color:#FFACFFFF'>雷元素伤害</color>，治疗我方受伤最多的角色1点。（每回合1次）<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>可用次数</color>：3</color>",
+        "Tag": [],
+        "Cost": {}
+    },
     "115011": {
         "_id": 115011,
         "Name": "大型风灵",
@@ -7834,6 +8210,20 @@ var _ref = {
         "_id": 115082,
         "Name": "惊奇猫猫盒",
         "Desc": "<color style='color:#FFFFFFFF'>结束阶段：</color>造成1点[b]2105[a]<color style='color:#80FFD7FF'>风元素伤害</color>。<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>可用次数</color>：2</color><br><color style='color:#FFFFFFFF'>我方出战角色受到伤害时：</color>抵消1点伤害。（每回合1次）<br><color style='color:#FFFFFFFF'>我方角色受到[b]2101[a]<color style='color:#99FFFFFF'>冰</color>/[b]2102[a]<color style='color:#80C0FFFF'>水</color>/[b]2103[a]<color style='color:#FF9999FF'>火</color>/[b]2104[a]<color style='color:#FFACFFFF'>雷</color>伤害时：</color>转换此牌的元素类型，改为造成所受到的元素类型的伤害。（离场前仅限一次）",
+        "Tag": [],
+        "Cost": {}
+    },
+    "115091": {
+        "_id": 115091,
+        "Name": "疾风示现",
+        "Desc": "<color style='color:#FFFFFFFF'>所附属角色进行<color style='color:#FFFFFFFF'>重击</color>时：</color>少花费1个<color style='color:#80FFD7FF'><color style='color:#FFFFFFFF'>[b]1109[a]无色元素</color></color>，造成的[b]2100[a]<color style='color:#FFFFFFFF'>物理伤害</color>变为[b]2105[a]<color style='color:#80FFD7FF'>风元素伤害</color>，并且使目标角色附属<color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>风压坍陷</color></color>。<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>可用次数</color>：1</color>",
+        "Tag": [],
+        "Cost": {}
+    },
+    "115093": {
+        "_id": 115093,
+        "Name": "赫耀多方面体",
+        "Desc": "<color style='color:#FFFFFFFF'>结束阶段：</color>造成1点[b]2105[a]<color style='color:#80FFD7FF'>风元素伤害</color>。<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>可用次数</color>：3</color><br><color style='color:#FFFFFFFF'>此召唤物在场时：</color>敌方角色受到的[b]2105[a]<color style='color:#80FFD7FF'>风元素伤害</color>+1。",
         "Tag": [],
         "Cost": {}
     },
@@ -8122,6 +8512,27 @@ var _ref = {
         "Tag": [],
         "Cost": {}
     },
+    "122031": {
+        "_id": 122031,
+        "Name": "水之新生",
+        "Desc": "<color style='color:#FFFFFFFF'>所附属角色被击倒时：</color>移除此效果，使角色<color style='color:#FFFFFFFF'>免于被击倒</color>，并治疗该角色到4点生命值。此效果触发后，角色造成的[b]2100[a]<color style='color:#FFFFFFFF'>物理伤害</color>变为[b]2102[a]<color style='color:#80C0FFFF'>水元素伤害</color>，且[b]2102[a]<color style='color:#80C0FFFF'>水元素伤害</color>+1。",
+        "Tag": [],
+        "Cost": {}
+    },
+    "122033": {
+        "_id": 122033,
+        "Name": "暗流的诅咒",
+        "Desc": "<color style='color:#FFFFFFFF'>所在阵营的角色使用元素战技或元素爆发时：</color>需要多花费1个元素骰。<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>可用次数</color>：2</color>",
+        "Tag": [],
+        "Cost": {}
+    },
+    "122035": {
+        "_id": 122035,
+        "Name": "涌流护罩",
+        "Desc": "所附属角色<color style='color:#FFFFFFFF'>免疫所有伤害</color>。<br>此状态提供2次<color style='color:#80C0FFFF'>水元素附着</color>（可被元素反应消耗）：耗尽后移除此效果，并使所附属角色<color style='color:#FFFFFFFF'>无法使用技能</color>且在结束阶段受到6点<color style='color:#FFFFFFFF'>穿透伤害</color>。",
+        "Tag": [],
+        "Cost": {}
+    },
     "123011": {
         "_id": 123011,
         "Name": "潜行",
@@ -8146,14 +8557,14 @@ var _ref = {
     "123022": {
         "_id": 123022,
         "Name": "火之新生",
-        "Desc": "<color style='color:#FFFFFFFF'>所附属角色被击倒时：</color>移除此效果，使角色<color style='color:#FFFFFFFF'>免于被击倒</color>，并治疗该角色到3点生命值。",
+        "Desc": "<color style='color:#FFFFFFFF'>所附属角色被击倒时：</color>移除此效果，使角色<color style='color:#FFFFFFFF'>免于被击倒</color>，并治疗该角色到4点生命值。此效果触发后，角色造成的[b]2103[a]<color style='color:#FF9999FF'>火元素伤害</color>+1。",
         "Tag": [],
         "Cost": {}
     },
     "123023": {
         "_id": 123023,
         "Name": "涌火护罩",
-        "Desc": "所附属角色<color style='color:#FFFFFFFF'>免疫所有伤害</color>。<br>此状态提供2次<color style='color:#FF9999FF'>火元素附着</color>（可被元素反应消耗）：耗尽后移除此效果，并使所附属角色<color style='color:#FFFFFFFF'>无法使用技能</color>且在结束阶段受到6点<color style='color:#FFFFFFFF'>穿透伤害</color>。<br>此效果存在期间：角色造成的[b]2103[a]<color style='color:#FF9999FF'>火元素伤害</color>+1。",
+        "Desc": "所附属角色<color style='color:#FFFFFFFF'>免疫所有伤害</color>。<br>此状态提供2次<color style='color:#FF9999FF'>火元素附着</color>（可被元素反应消耗）：耗尽后移除此效果，并使所附属角色<color style='color:#FFFFFFFF'>无法使用技能</color>且在结束阶段受到6点<color style='color:#FFFFFFFF'>穿透伤害</color>。",
         "Tag": [],
         "Cost": {}
     },
@@ -8183,6 +8594,15 @@ var _ref = {
         "Name": "炎之魔蝎 · 守势",
         "Desc": "<color style='color:#FFFFFFFF'>厄灵 · 炎之魔蝎在场时：</color>所附属角色受到的伤害-1。（每回合至多2次）",
         "Tag": [],
+        "Cost": {}
+    },
+    "123041": {
+        "_id": 123041,
+        "Name": "重甲蟹壳",
+        "Desc": "每层提供1点[b]4007[a]<color style='color:#FFFFFFFF'>护盾</color>，保护所附属角色。",
+        "Tag": [
+            "GCG_TAG_SHEILD"
+        ],
         "Cost": {}
     },
     "124013": {
@@ -8531,6 +8951,13 @@ var _ref = {
         "Tag": [],
         "Cost": {}
     },
+    "134101": {
+        "_id": 134101,
+        "Name": "唤雷法杖",
+        "Desc": "<color style='color:#FFFFFFFF'>所在阵营宣布结束后：</color>对所在阵营的出战角色造成1点[b]2104[a]<color style='color:#FFACFFFF'>雷元素伤害</color>。<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>可用次数</color>：2</color>",
+        "Tag": [],
+        "Cost": {}
+    },
     "135011": {
         "_id": 135011,
         "Name": "旋风",
@@ -8745,6 +9172,13 @@ var _ref = {
         "Tag": [],
         "Cost": {}
     },
+    "402024": {
+        "_id": 402024,
+        "Name": "重振旗鼓",
+        "Desc": "<color style='color:#FFFFFFFF'>所附属角色被击倒时：</color>移除此效果，使角色<color style='color:#FFFFFFFF'>免于被击倒</color>，并治疗该角色到4点生命值。",
+        "Tag": [],
+        "Cost": {}
+    },
     "403027": {
         "_id": 403027,
         "Name": "芒性能量块",
@@ -8825,6 +9259,10 @@ var _keyword = {
     "54": {
         "Name": "<color style='color:#FFFFFFFF'>免于被击倒</color>",
         "Desc": "一些效果会使角色在生命值被降为0的时候<color style='color:#FFFFFFFF'>免于被击倒</color>，并治疗该角色到一定生命值。<br>此时，角色不视为被<color style='color:#FFFFFFFF'>击倒</color>过。（因此，角色所附属的装备和状态不会被弃置，充能也不会被清空。）"
+    },
+    "55": {
+        "Name": "<color style='color:#FFFFFFFF'>眩晕</color>",
+        "Desc": "<color style='color:#FFFFFFFF'>角色无法使用技能。</color>（持续到回合结束）"
     },
     "100": {
         "Name": "[b]2100[a]<color style='color:#FFFFFFFF'>物理伤害</color>",
@@ -8996,7 +9434,7 @@ var _keyword = {
     },
     "1006": {
         "Name": "<color style='color:#FFFFFFFF'>渊火加护</color>",
-        "Desc": "为所附属角色提供<color style='color:#FFFFFFFF'>3点[b]4007[a]<color style='color:#FFFFFFFF'>护盾</color></color>。<br>此[b]4007[a]<color style='color:#FFFFFFFF'>护盾</color>耗尽前，所附属角色造成的[b]2103[a]<color style='color:#FF9999FF'>火元素伤害</color>+1。"
+        "Desc": "为所附属角色提供<color style='color:#FFFFFFFF'>2点[b]4007[a]<color style='color:#FFFFFFFF'>护盾</color></color>。<br><color style='color:#FFFFFFFF'>此[b]4007[a]护盾耗尽后：</color>对所有敌方角色造成1点<color style='color:#FFFFFFFF'>穿透伤害</color>。"
     },
     "1007": {
         "Name": "<color style='color:#FFFFFFFF'>乱神之怪力</color>",
@@ -9052,7 +9490,43 @@ var _keyword = {
     },
     "1020": {
         "Name": "<color style='color:#FFFFFFFF'>衡平推裁</color>",
-        "Desc": "<color style='color:#D3BC8E'>普通攻击</color><br>（需准备1个行动轮）<br>造成2点[b]2102[a]<color style='color:#80C0FFFF'>水元素伤害</color>，如果生命值至少为6，则对自身造成1点穿透伤害，使伤害+1。"
+        "Desc": "<color style='color:#D3BC8E'>普通攻击</color><br>（需准备1个行动轮）<br>造成2点[b]2102[a]<color style='color:#80C0FFFF'>水元素伤害</color>，如果本角色生命值至少为6，则此伤害+1并对自身造成1点穿透伤害。"
+    },
+    "1021": {
+        "Name": "愤怒的太郎丸",
+        "Desc": "<color style='color:#FFFFFFFF'>结束阶段：</color>造成2点[b]2100[a]<color style='color:#FFFFFFFF'>物理伤害</color>。<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>可用次数</color>：2</color>"
+    },
+    "1022": {
+        "Name": "<color style='color:#FFFFFFFF'>暗流的诅咒</color>",
+        "Desc": "<color style='color:#FFFFFFFF'>所在阵营的角色使用元素战技或元素爆发时：</color>需要多花费1个元素骰。<br><color style='color:#FFFFFFFF'>所在阵营的角色使用2个技能后：</color>移除此效果。"
+    },
+    "1023": {
+        "Name": "<color style='color:#FFFFFFFF'>重甲蟹壳</color>",
+        "Desc": "每层提供1点[b]4007[a]<color style='color:#FFFFFFFF'>护盾</color>，保护所附属角色。"
+    },
+    "1024": {
+        "Name": "<color style='color:#FFFFFFFF'>风压坍陷</color>",
+        "Desc": "<color style='color:#FFFFFFFF'>结束阶段：</color>将所附属角色切换为「出战角色」。<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>可用次数</color>：1</color><br>（同一方场上最多存在一个此状态）"
+    },
+    "1025": {
+        "Name": "<color style='color:#FFFFFFFF'>悠远雷暴</color>",
+        "Desc": "<color style='color:#FFFFFFFF'>结束阶段：</color>对所附属角色造成2点<color style='color:#FFFFFFFF'>穿透伤害</color>。<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>可用次数</color>：1</color>"
+    },
+    "1028": {
+        "Name": "<color style='color:#FFFFFFFF'>沙与梦</color>",
+        "Desc": "<color style='color:#FFFFFFFF'>对角色打出「[b]3006[a]天赋」或角色使用技能时：</color>少花费3个元素骰。<br><color style='color:#FFFFFFFF'>可用次数：1</color>"
+    },
+    "2001": {
+        "Name": "太郎丸的存款",
+        "Desc": "费用：0[b]1108[a]<br>生成1个[b]1111[a]万能元素。"
+    },
+    "2002": {
+        "Name": "「清洁工作」",
+        "Desc": "费用：0[b]1108[a]<br>我方出战角色下次造成的伤害+1。（可叠加，最多叠加到+2）"
+    },
+    "2003": {
+        "Name": "海底宝藏",
+        "Desc": "费用：0[b]1108[a]<br>治疗我方出战角色1点，生成1个随机基础元素骰。"
     }
 }
 

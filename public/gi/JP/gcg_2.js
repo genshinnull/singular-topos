@@ -7186,6 +7186,375 @@ var _skills = {
         "Cost": {},
         "SP": 0,
         "C": []
+    },
+    "14111": {
+        "_id": 14111,
+        "Name": "忍流飛刃斬り",
+        "Desc": "__KEY__ELEMENTを__KEY__DAMAGE与える。",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_ELECTRO": 1,
+            "GCG_COST_DICE_VOID": 2
+        },
+        "SP": 1,
+        "C": []
+    },
+    "14112": {
+        "_id": 14112,
+        "Name": "越祓雷草の輪",
+        "Desc": "<color style='color:#FFFFFFFF'>越祓草輪</color>を生成する。本キャラのHPが6以上の場合、自身に<color style='color:#FFFFFFFF'>貫通ダメージ</color>を2与える。",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_ELECTRO": 3
+        },
+        "SP": 1,
+        "C": [
+            114111
+        ]
+    },
+    "14113": {
+        "_id": 14113,
+        "Name": "御詠鳴神刈山祭",
+        "Desc": "__KEY__ELEMENTを__KEY__DAMAGE与え、本キャラのHPを2回復する。",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_ELECTRO": 3,
+            "GCG_COST_ENERGY": 2
+        },
+        "SP": 0,
+        "C": []
+    },
+    "15091": {
+        "_id": 15091,
+        "Name": "転回弓術",
+        "Desc": "__KEY__ELEMENTを__KEY__DAMAGE与える。",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_ANEMO": 1,
+            "GCG_COST_DICE_VOID": 2
+        },
+        "SP": 1,
+        "C": []
+    },
+    "15092": {
+        "_id": 15092,
+        "Name": "非想風天",
+        "Desc": "__KEY__ELEMENTを__KEY__DAMAGE与え、本キャラに<color style='color:#FFFFFFFF'>疾風示現</color>を付与する。",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_ANEMO": 3
+        },
+        "SP": 1,
+        "C": [
+            115091
+        ]
+    },
+    "15093": {
+        "_id": 15093,
+        "Name": "搏風秘道",
+        "Desc": "__KEY__ELEMENTを__KEY__DAMAGE与え、<color style='color:#FFFFFFFF'>赫耀多面体</color>を召喚する。",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_ANEMO": 3,
+            "GCG_COST_ENERGY": 2
+        },
+        "SP": 0,
+        "C": [
+            115093
+        ]
+    },
+    "22031": {
+        "_id": 22031,
+        "Name": "波刃斬り",
+        "Desc": "__KEY__ELEMENTを__KEY__DAMAGE与える。",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_HYDRO": 1,
+            "GCG_COST_DICE_VOID": 2
+        },
+        "SP": 1,
+        "C": []
+    },
+    "22032": {
+        "_id": 22032,
+        "Name": "渦の刃",
+        "Desc": "__KEY__ELEMENTを__KEY__DAMAGE与え、<color style='color:#FFFFFFFF'>スキル準備</color>に入る：<color style='color:#FFFFFFFF'>波打つ旋刃</color>。",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_HYDRO": 3
+        },
+        "SP": 1,
+        "C": []
+    },
+    "22033": {
+        "_id": 22033,
+        "Name": "激流強震",
+        "Desc": "__KEY__ELEMENTを__KEY__DAMAGE与える。相手のフィールドに<color style='color:#FFFFFFFF'>暗流の呪い</color>を生成する。",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_HYDRO": 3,
+            "GCG_COST_ENERGY": 2
+        },
+        "SP": 0,
+        "C": [
+            122033
+        ]
+    },
+    "22034": {
+        "_id": 22034,
+        "Name": "水の新生",
+        "Desc": "【固有】戦闘開始時、<color style='color:#FFFFFFFF'>水の新生</color>が付与される。",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": [
+            122031
+        ]
+    },
+    "22035": {
+        "_id": 22035,
+        "Name": "波打つ旋刃",
+        "Desc": "__KEY__ELEMENTを__KEY__DAMAGE与える。",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_HYDRO": 3
+        },
+        "SP": 0,
+        "C": []
+    },
+    "22036": {
+        "_id": 22036,
+        "Name": "激流バリア",
+        "Desc": "【固有】本キャラが<color style='color:#FFFFFFFF'>水の新生</color>を発動する時、本キャラに<color style='color:#FFFFFFFF'>奔流バリア</color>を付与する。",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": [
+            122031,
+            122035
+        ]
+    },
+    "22037": {
+        "_id": 22037,
+        "Name": "バリア破裂",
+        "Desc": "",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": []
+    },
+    "22038": {
+        "_id": 22038,
+        "Name": "水の新生",
+        "Desc": "",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": []
+    },
+    "23027": {
+        "_id": 23027,
+        "Name": "淵炎の加護",
+        "Desc": "",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": []
+    },
+    "23028": {
+        "_id": 23028,
+        "Name": "炎の新生",
+        "Desc": "",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": []
+    },
+    "23041": {
+        "_id": 23041,
+        "Name": "ハサミハンマー",
+        "Desc": "__KEY__ELEMENTを__KEY__DAMAGE与える。",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_PYRO": 1,
+            "GCG_COST_DICE_VOID": 2
+        },
+        "SP": 1,
+        "C": []
+    },
+    "23042": {
+        "_id": 23042,
+        "Name": "烈炎噴射",
+        "Desc": "__KEY__ELEMENTを__KEY__DAMAGE与える。本キャラが<color style='color:#FFFFFFFF'>重甲ヤドカニの殻</color>を7層以上付与されている場合、このダメージ+1。<br>その後、本キャラに<color style='color:#FFFFFFFF'>重甲ヤドカニの殻</color>を2層付与する。",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_PYRO": 3
+        },
+        "SP": 1,
+        "C": [
+            123041
+        ]
+    },
+    "23043": {
+        "_id": 23043,
+        "Name": "戦陣爆撃",
+        "Desc": "本キャラは<color style='color:#FFFFFFFF'>スキル準備</color>に入る：<color style='color:#FFFFFFFF'>熾烈轟破</color>。",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_PYRO": 3,
+            "GCG_COST_ENERGY": 2
+        },
+        "SP": 0,
+        "C": []
+    },
+    "23044": {
+        "_id": 23044,
+        "Name": "帝王の鎧",
+        "Desc": "【固有】<color style='color:#FFFFFFFF'>戦闘開始時</color>、<color style='color:#FFFFFFFF'>重甲ヤドカニの殻</color>を5層付与する。<br><color style='color:#FFFFFFFF'>味方が任意のアクションをした後</color>、味方のフィールドに重甲ヤドカニの殻以外の[b]4007[a]<color style='color:#FFFFFFFF'>シールド</color>状態、または[b]4007[a]<color style='color:#FFFFFFFF'>シールド</color>出撃状態が存在する場合、それらをすべて解除する。1個解除するたびに、キャラに<color style='color:#FFFFFFFF'>重甲ヤドカニの殻</color>を2層付与する。",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": [
+            123041
+        ]
+    },
+    "23046": {
+        "_id": 23046,
+        "Name": "熾烈轟破",
+        "Desc": "（1ターンの準備が必要）<br>__KEY__ELEMENTを__KEY__DAMAGE与える。相手の待機キャラ全員に<color style='color:#FFFFFFFF'>貫通ダメージ</color>を2与える。本キャラに付与されている<color style='color:#FFFFFFFF'>重甲ヤドカニの殻</color>が2層につき、このスキルの与える[b]2103[a]<color style='color:#FF9999FF'>炎元素ダメージ</color>+1。",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": [
+            123041
+        ]
+    },
+    "23047": {
+        "_id": 23047,
+        "Name": "帝王の鎧",
+        "Desc": "",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": []
+    },
+    "23048": {
+        "_id": 23048,
+        "Name": "戦陣爆撃",
+        "Desc": "本キャラに<color style='color:#FFFFFFFF'>重甲ヤドカニの殻</color>を3層付与し、<color style='color:#FFFFFFFF'>スキル準備</color>に入る：<color style='color:#FFFFFFFF'>熾烈轟破</color>。",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_PYRO": 3,
+            "GCG_COST_ENERGY": 2
+        },
+        "SP": 0,
+        "C": [
+            123041
+        ]
+    },
+    "23049": {
+        "_id": 23049,
+        "Name": "戦陣爆撃",
+        "Desc": "本キャラに<color style='color:#FFFFFFFF'>重甲ヤドカニの殻</color>を6層付与し、<color style='color:#FFFFFFFF'>スキル準備</color>に入る：<color style='color:#FFFFFFFF'>熾烈轟破</color>。",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_PYRO": 3,
+            "GCG_COST_ENERGY": 2
+        },
+        "SP": 0,
+        "C": [
+            123041
+        ]
+    },
+    "34101": {
+        "_id": 34101,
+        "Name": "杖叩き",
+        "Desc": "__KEY__ELEMENTを__KEY__DAMAGE与える。",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_VOID": 2
+        },
+        "SP": 1,
+        "C": []
+    },
+    "34102": {
+        "_id": 34102,
+        "Name": "轟雷トーテム",
+        "Desc": "__KEY__ELEMENTを__KEY__DAMAGE与え、相手のフィールドに<color style='color:#FFFFFFFF'>召雷の杖</color>を生成する。",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_ELECTRO": 3
+        },
+        "SP": 1,
+        "C": [
+            134101
+        ]
+    },
+    "34103": {
+        "_id": 34103,
+        "Name": "落雷の術",
+        "Desc": "__KEY__ELEMENTを__KEY__DAMAGE与える。",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_ELECTRO": 3,
+            "GCG_COST_ENERGY": 2
+        },
+        "SP": 0,
+        "C": []
     }
 }
 
@@ -7450,7 +7819,7 @@ var _ref = {
     "112071": {
         "_id": 112071,
         "Name": "蒼鷺シールド",
-        "Desc": "本キャラは次のアクションでスキル<color style='color:#FFFFFFFF'>蒼鷺盾撃</color>を直接発動する。<br>スキル準備期間中：[b]4007[a]<color style='color:#FFFFFFFF'>シールド</color>を2提供し、付与されたキャラを守る。",
+        "Desc": "スキル準備期間中：[b]4007[a]<color style='color:#FFFFFFFF'>シールド</color>を2提供し、付与されたキャラを守る。",
         "Tag": [
             "GCG_TAG_SHEILD"
         ],
@@ -7670,7 +8039,7 @@ var _ref = {
     "114051": {
         "_id": 114051,
         "Name": "浪追い · 波囲の守り",
-        "Desc": "本キャラは次のアクションでスキル<color style='color:#FFFFFFFF'>潮踏み</color>を直接発動する。<br>スキル準備期間中：[b]4007[a]<color style='color:#FFFFFFFF'>シールド</color>を2提供し、付与されたキャラを守る。",
+        "Desc": "スキル準備期間中：[b]4007[a]<color style='color:#FFFFFFFF'>シールド</color>を2提供し、付与されたキャラを守る。",
         "Tag": [
             "GCG_TAG_SHEILD"
         ],
@@ -7760,6 +8129,13 @@ var _ref = {
         "Tag": [],
         "Cost": {}
     },
+    "114111": {
+        "_id": 114111,
+        "Name": "越祓草輪",
+        "Desc": "<color style='color:#FFFFFFFF'>味方がキャラチェンジした後</color>、[b]2104[a]<color style='color:#FFACFFFF'>雷元素ダメージ</color>を1与え、HPを最も多く失った味方キャラのHPを1回復する。（各ラウンドで1回のみ）<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>使用可能回数</color>：3</color>",
+        "Tag": [],
+        "Cost": {}
+    },
     "115011": {
         "_id": 115011,
         "Name": "大型風霊",
@@ -7834,6 +8210,20 @@ var _ref = {
         "_id": 115082,
         "Name": "ビックラキャット · ボックス",
         "Desc": "<color style='color:#FFFFFFFF'>エンドフェーズ：</color>[b]2105[a]<color style='color:#80FFD7FF'>風元素ダメージ</color>を1与える。<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>使用可能回数</color>：2</color><br><color style='color:#FFFFFFFF'>味方の出撃キャラがダメージを受けた時</color>、ダメージを1相殺してくれる。（各ラウンドで1回のみ）<br><color style='color:#FFFFFFFF'>味方キャラが[b]2101[a]<color style='color:#99FFFFFF'>氷</color>/[b]2102[a]<color style='color:#80C0FFFF'>水</color>/[b]2103[a]<color style='color:#FF9999FF'>炎</color>/[b]2104[a]<color style='color:#FFACFFFF'>雷</color>元素ダメージを受けた時</color>、このカードの元素タイプが変わり、受けた元素タイプのダメージを与えるようになる。（退場するまでの間、1回のみ変化可能）",
+        "Tag": [],
+        "Cost": {}
+    },
+    "115091": {
+        "_id": 115091,
+        "Name": "疾風示現",
+        "Desc": "<color style='color:#FFFFFFFF'>付与されたキャラが<color style='color:#FFFFFFFF'>重撃</color>を行う時</color>、必要な<color style='color:#80FFD7FF'><color style='color:#FFFFFFFF'>[b]1109[a]無色元素</color></color>-1、与える[b]2100[a]<color style='color:#FFFFFFFF'>物理ダメージ</color>が[b]2105[a]<color style='color:#80FFD7FF'>風元素ダメージ</color>へと変わり、目標キャラに<color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>風圧崩潰</color></color>を付与する。<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>使用可能回数</color>：1</color>",
+        "Tag": [],
+        "Cost": {}
+    },
+    "115093": {
+        "_id": 115093,
+        "Name": "赫耀多面体",
+        "Desc": "<color style='color:#FFFFFFFF'>エンドフェーズ：</color>[b]2105[a]<color style='color:#80FFD7FF'>風元素ダメージ</color>を1与える。<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>使用可能回数</color>：3</color><br><color style='color:#FFFFFFFF'>この召喚物がフィールドに存在する時</color>、相手キャラの受ける[b]2105[a]<color style='color:#80FFD7FF'>風元素ダメージ</color>+1。",
         "Tag": [],
         "Cost": {}
     },
@@ -8122,6 +8512,27 @@ var _ref = {
         "Tag": [],
         "Cost": {}
     },
+    "122031": {
+        "_id": 122031,
+        "Name": "水の新生",
+        "Desc": "<color style='color:#FFFFFFFF'>付与されたキャラが倒された時</color>、この効果を解除してキャラが<color style='color:#FFFFFFFF'>戦闘不能にならない</color>。また該当キャラのHPを4まで回復する。この効果が発動された後、キャラの与える[b]2100[a]<color style='color:#FFFFFFFF'>物理ダメージ</color>が[b]2102[a]<color style='color:#80C0FFFF'>水元素ダメージ</color>へと変わり、かつ[b]2102[a]<color style='color:#80C0FFFF'>水元素ダメージ</color>+1。",
+        "Tag": [],
+        "Cost": {}
+    },
+    "122033": {
+        "_id": 122033,
+        "Name": "暗流の呪い",
+        "Desc": "<color style='color:#FFFFFFFF'>チームのキャラが元素スキル、または元素爆発を発動する時</color>、必要な元素サイコロの数+1。<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>使用可能回数</color>：2</color>",
+        "Tag": [],
+        "Cost": {}
+    },
+    "122035": {
+        "_id": 122035,
+        "Name": "奔流バリア",
+        "Desc": "付与されたキャラは<color style='color:#FFFFFFFF'>すべてのダメージを無効化する</color>。<br>この状態は<color style='color:#80C0FFFF'>水元素付着</color>（元素反応による消費が可能）を2回与える。回数が尽きた後に解除され、付与されていたキャラは<color style='color:#FFFFFFFF'>スキルを発動できなくなる</color>。さらに、エンドフェーズで<color style='color:#FFFFFFFF'>貫通ダメージ</color>を6受ける。",
+        "Tag": [],
+        "Cost": {}
+    },
     "123011": {
         "_id": 123011,
         "Name": "潜行",
@@ -8146,14 +8557,14 @@ var _ref = {
     "123022": {
         "_id": 123022,
         "Name": "炎の新生",
-        "Desc": "<color style='color:#FFFFFFFF'>付与されたキャラが倒された時</color>、この効果を解除してキャラが<color style='color:#FFFFFFFF'>戦闘不能にならない</color>。また該当キャラのHPを3まで回復する。",
+        "Desc": "<color style='color:#FFFFFFFF'>付与されたキャラが倒された時</color>、この効果を解除してキャラが<color style='color:#FFFFFFFF'>戦闘不能にならない</color>。また該当キャラのHPを4まで回復する。この効果が発動された後、キャラの与える[b]2103[a]<color style='color:#FF9999FF'>炎元素ダメージ</color>+1。",
         "Tag": [],
         "Cost": {}
     },
     "123023": {
         "_id": 123023,
         "Name": "湧炎バリア",
-        "Desc": "付与されたキャラは<color style='color:#FFFFFFFF'>すべてのダメージを無効化する</color>。<br>この状態は<color style='color:#FF9999FF'>炎元素付着</color>（元素反応による消費が可能）を2回与える。回数が尽きた後に解除され、付与されていたキャラは<color style='color:#FFFFFFFF'>スキルを発動できなくなる</color>。さらに、エンドフェーズで<color style='color:#FFFFFFFF'>貫通ダメージ</color>を6受ける。<br>この効果が存在する間、キャラの与える[b]2103[a]<color style='color:#FF9999FF'>炎元素ダメージ</color>+1。",
+        "Desc": "付与されたキャラは<color style='color:#FFFFFFFF'>すべてのダメージを無効化する</color>。<br>この状態は<color style='color:#FF9999FF'>炎元素付着</color>（元素反応による消費が可能）を2回与える。回数が尽きた後に解除され、付与されていたキャラは<color style='color:#FFFFFFFF'>スキルを発動できなくなる</color>。さらに、エンドフェーズで<color style='color:#FFFFFFFF'>貫通ダメージ</color>を6受ける。",
         "Tag": [],
         "Cost": {}
     },
@@ -8183,6 +8594,15 @@ var _ref = {
         "Name": "炎の魔蠍 · 守勢",
         "Desc": "<color style='color:#FFFFFFFF'>悪霊 · 炎の魔蠍がフィールドに存在する時</color>、付与されたキャラの受けるダメージ-1。（各ラウンド最大2回まで）",
         "Tag": [],
+        "Cost": {}
+    },
+    "123041": {
+        "_id": 123041,
+        "Name": "重甲ヤドカニの殻",
+        "Desc": "1層につき[b]4007[a]<color style='color:#FFFFFFFF'>シールド</color>を1提供し、付与されたキャラを守る。",
+        "Tag": [
+            "GCG_TAG_SHEILD"
+        ],
         "Cost": {}
     },
     "124013": {
@@ -8531,6 +8951,13 @@ var _ref = {
         "Tag": [],
         "Cost": {}
     },
+    "134101": {
+        "_id": 134101,
+        "Name": "召雷の杖",
+        "Desc": "<color style='color:#FFFFFFFF'>チームがラウンド終了宣言をした後</color>、チームの出撃キャラに[b]2104[a]<color style='color:#FFACFFFF'>雷元素ダメージ</color>を1与える。<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>使用可能回数</color>：2</color>",
+        "Tag": [],
+        "Cost": {}
+    },
     "135011": {
         "_id": 135011,
         "Name": "旋風",
@@ -8745,6 +9172,13 @@ var _ref = {
         "Tag": [],
         "Cost": {}
     },
+    "402024": {
+        "_id": 402024,
+        "Name": "捲土重来",
+        "Desc": "<color style='color:#FFFFFFFF'>付与されたキャラが倒された時</color>、この効果を解除してキャラが<color style='color:#FFFFFFFF'>戦闘不能にならない</color>。また該当キャラのHPを4まで回復する。",
+        "Tag": [],
+        "Cost": {}
+    },
     "403027": {
         "_id": 403027,
         "Name": "プネウマクラスター",
@@ -8825,6 +9259,10 @@ var _keyword = {
     "54": {
         "Name": "<color style='color:#FFFFFFFF'>戦闘不能にならない</color>",
         "Desc": "一部の効果によってキャラのHPが0になる時も、<color style='color:#FFFFFFFF'>戦闘不能にならず</color>、該当キャラのHPを一定値まで回復する。<br>この時、キャラは<color style='color:#FFFFFFFF'>戦闘不能</color>にカウントされない。（そのため、キャラに装備または付与されたものは破棄されず、チャージもクリアされない。）"
+    },
+    "55": {
+        "Name": "<color style='color:#FFFFFFFF'>スタン</color>",
+        "Desc": "<color style='color:#FFFFFFFF'>キャラはスキルを発動できなくなる。</color>（ラウンド終了まで続く）"
     },
     "100": {
         "Name": "[b]2100[a]<color style='color:#FFFFFFFF'>物理ダメージ</color>",
@@ -8996,7 +9434,7 @@ var _keyword = {
     },
     "1006": {
         "Name": "<color style='color:#FFFFFFFF'>淵炎の加護</color>",
-        "Desc": "付与されたキャラは<color style='color:#FFFFFFFF'>[b]4007[a]<color style='color:#FFFFFFFF'>シールド</color>を3</color>獲得する。<br>該当[b]4007[a]<color style='color:#FFFFFFFF'>シールド</color>が尽きるまで、付与されたキャラの与える[b]2103[a]<color style='color:#FF9999FF'>炎元素ダメージ</color>+1。"
+        "Desc": "付与されたキャラは<color style='color:#FFFFFFFF'>[b]4007[a]<color style='color:#FFFFFFFF'>シールド</color>を2</color>獲得する。<br><color style='color:#FFFFFFFF'>該当[b]4007[a]シールドが尽きた後</color>、相手のキャラ全員に<color style='color:#FFFFFFFF'>貫通ダメージ</color>を1与える。"
     },
     "1007": {
         "Name": "<color style='color:#FFFFFFFF'>乱神の怪力</color>",
@@ -9052,7 +9490,43 @@ var _keyword = {
     },
     "1020": {
         "Name": "<color style='color:#FFFFFFFF'>衡平な裁量</color>",
-        "Desc": "<color style='color:#D3BC8E'>通常攻撃</color><br>（1ターンの準備が必要）<br>[b]2102[a]<color style='color:#80C0FFFF'>水元素ダメージ</color>を2与える。HPが6以上の場合、自身に貫通ダメージを1与え、与えるダメージ+1。"
+        "Desc": "<color style='color:#D3BC8E'>通常攻撃</color><br>（1ターンの準備が必要）<br>[b]2102[a]<color style='color:#80C0FFFF'>水元素ダメージ</color>を2与える。本キャラのHPが6以上の場合、このダメージ+1、かつ自身に貫通ダメージを1与える。"
+    },
+    "1021": {
+        "Name": "怒った太郎丸",
+        "Desc": "<color style='color:#FFFFFFFF'>エンドフェーズ：</color>[b]2100[a]<color style='color:#FFFFFFFF'>物理ダメージ</color>を2与える。<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>使用可能回数</color>：2</color>"
+    },
+    "1022": {
+        "Name": "<color style='color:#FFFFFFFF'>暗流の呪い</color>",
+        "Desc": "<color style='color:#FFFFFFFF'>チームのキャラが元素スキル、または元素爆発を発動する時</color>、必要な元素サイコロの数+1。<br><color style='color:#FFFFFFFF'>チームのキャラがスキルを2つ発動した後</color>、この効果が解除される。"
+    },
+    "1023": {
+        "Name": "<color style='color:#FFFFFFFF'>重甲ヤドカニの殻</color>",
+        "Desc": "1層につき[b]4007[a]<color style='color:#FFFFFFFF'>シールド</color>を1提供し、付与されたキャラを守る。"
+    },
+    "1024": {
+        "Name": "<color style='color:#FFFFFFFF'>風圧崩潰</color>",
+        "Desc": "<color style='color:#FFFFFFFF'>エンドフェーズ：</color>付与されたキャラを「出撃キャラ」にチェンジする。<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>使用可能回数</color>：1</color><br>（この状態は、同一サイドに1つだけ存在可能）"
+    },
+    "1025": {
+        "Name": "<color style='color:#FFFFFFFF'>悠遠なる雷暴</color>",
+        "Desc": "<color style='color:#FFFFFFFF'>エンドフェーズ：</color>付与されたキャラに<color style='color:#FFFFFFFF'>貫通ダメージ</color>を2与える。<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>使用可能回数</color>：1</color>"
+    },
+    "1028": {
+        "Name": "<color style='color:#FFFFFFFF'>砂と夢</color>",
+        "Desc": "<color style='color:#FFFFFFFF'>キャラに「[b]3006[a]天賦」を使用する時、またはキャラがスキルを発動する時</color>、必要な元素サイコロの数-3。<br><color style='color:#FFFFFFFF'>使用可能回数：1</color>"
+    },
+    "2001": {
+        "Name": "太郎丸の貯金",
+        "Desc": "コスト：0[b]1108[a]<br>[b]1111[a]万能元素を1個生成する。"
+    },
+    "2002": {
+        "Name": "「清掃作業」",
+        "Desc": "コスト：0[b]1108[a]<br>味方の出撃キャラが次に与えるダメージ+1。（最大+2まで重ねられる）"
+    },
+    "2003": {
+        "Name": "海底の宝物",
+        "Desc": "コスト：0[b]1108[a]<br>味方の出撃キャラのHPを1回復し、ランダムで基本元素サイコロを1個生成する。"
     }
 }
 
