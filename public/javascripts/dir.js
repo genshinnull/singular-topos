@@ -125,7 +125,7 @@ var GI = [
         "Title": {
             "CH": "幻想真境剧诗",
             "EN": "Imaginarium Theater",
-            "RU": "Imaginarium Theater"
+            "RU": "Театр Воображариум"
         },
         "Features": [],
         "Href": {

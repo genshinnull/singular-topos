@@ -644,7 +644,7 @@ var links = {
             "Name": {
                 "CH": "幻想真境剧诗",
                 "EN": "Imaginarium Theater",
-                "RU": "Imaginarium Theater"
+                "RU": "Театр Воображариум"
             },
             "Link": "/gi/fantasy"
         },
