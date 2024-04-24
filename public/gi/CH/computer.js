@@ -14474,7 +14474,10 @@ var _Monsters = {
         ],
         "Grade": 3,
         "Weight": 150,
-        "EndureTemplateID": 150
+        "EndureTemplateID": 150,
+        "Csx": [
+            "ECLegends/地方传奇·深海龙蜥"
+        ]
     },
     "60513": {
         "_id": 60513,
@@ -14510,7 +14513,10 @@ var _Monsters = {
         ],
         "Grade": 3,
         "Weight": 150,
-        "EndureTemplateID": 150
+        "EndureTemplateID": 150,
+        "Csx": [
+            "ECLegends/地方传奇·深海龙蜥"
+        ]
     },
     "60601": {
         "_id": 60601,
@@ -15923,7 +15929,10 @@ var _Monsters = {
         ],
         "Grade": 3,
         "Weight": 500,
-        "EndureTemplateID": 4000
+        "EndureTemplateID": 4000,
+        "Csx": [
+            "ECMysticalBeasts/魔像督军"
+        ]
     },
     "61402": {
         "_id": 61402,
@@ -15960,7 +15969,10 @@ var _Monsters = {
         ],
         "Grade": 2,
         "Weight": 500,
-        "EndureTemplateID": 4000
+        "EndureTemplateID": 4000,
+        "Csx": [
+            "ECMysticalBeasts/魔像禁卫"
+        ]
     },
     "61510": {
         "_id": 61510,
@@ -17788,8 +17800,8 @@ var _Monsters = {
         "MultiPlayerID": 103,
         "Tutorial": "- 本体具有怒气条，<b>积攒至120点时将会吞噬角色，进入神秘空间</b>；此时无法对本体造成伤害。击败神秘空间内的「幻影」，会离开神秘空间，并<b>使本体损失20%生命值</b>，为所有角色恢复100点元素能量。<br>- 本体在战斗中每秒会积攒1点怒气，战斗80秒后将改为每秒积攒2点。本体受到伤害时，每失去1%生命值，将会积攒1点怒气。破坏「涡眼」将积攒30点怒气。<br>- 会周期性召唤「涡眼」：持续牵引角色，并对角色造成伤害。累计对其进行8次攻击，或<b>使用1次荒性或芒性攻击</b>，方可破坏涡眼。<br>- 神秘空间中的「幻影」具有本体60%的生命值，并会发动强大的攻击。在合适的时机<b>使用1次荒性或芒性攻击</b>，可使幻影<b>损失25%生命值</b>并短暂瘫痪。",
         "Csx": [
-            "ECEnemiesOfNote/吞星之鲸",
-            "ECEnemiesOfNote/吞星之鲸·幻影"
+            "ECEnemiesOfNote/吞星之鲸·幻影",
+            "ECEnemiesOfNote/吞星之鲸"
         ]
     },
     "90903": {
@@ -17842,7 +17854,11 @@ var _Monsters = {
         "Grade": 4,
         "Weight": 500,
         "EndureTemplateID": 4000,
-        "MultiPlayerID": 103
+        "MultiPlayerID": 103,
+        "Csx": [
+            "ECEnemiesOfNote/仆人1",
+            "ECEnemiesOfNote/仆人2"
+        ]
     },
     "91002": {
         "_id": 91002,
@@ -17850,7 +17866,7 @@ var _Monsters = {
         "ClassID": 10910,
         "Name": "两界之火的遗烬",
         "Title": [
-            ""
+            "佩露薇利"
         ],
         "Desc": "<color style='color:#cc0000'>仆人施放某些技能时，会消耗 1.5% 生命值。如果技能命中角色，则回复 3% 生命值并施加「生命之契」，使角色持续流失生命值。\n如果角色此时具有生命之契，则本技能造成原本 250% 的伤害。</color>\n\n愚人众执行官第四席，「仆人」。\n古老的厄月之血流淌在她的命运中，赐予她王朝曾经拥有过的一切，无论是渴望、力量还是诅咒。\n短暂的时岁里，她已见证过无数苦难，饮下过无数苦难，正如先祖在黑日升起之时饮下鸩毒那般。\n\n然而无论是苦难还是命运，对她而言从来也不是致命的毒。\n那是静燃于壁炉中的薪柴，也是为孩子们带来温暖的炉火。\n\n终有一日，如今依然微茫的炉火将焚尽旧世界的一切，也焚尽厄月最后的血裔。\n终有一日，如今依然稚嫩的孩子们会冲破昔日的命运，迎向她梦中无泪的未来。\n而在那之前，在黎明到来之前，名为佩露薇利之人，将守望那柔弱而甜美的梦。\n\n<i>「若是命运铺就苍白的旅路，那便为它染上厄月的血色」</i>\n<i>「纵是终将殄熄的残蚀之火，也足以在黎明前焚尽苦厄」</i>",
         "Color": "Fire",
@@ -17867,7 +17883,11 @@ var _Monsters = {
         "Grade": 4,
         "Weight": 500,
         "EndureTemplateID": 4000,
-        "MultiPlayerID": 103
+        "MultiPlayerID": 103,
+        "Csx": [
+            "ECEnemiesOfNote/仆人2",
+            "ECEnemiesOfNote/仆人1"
+        ]
     },
     "70350450": {
         "_id": 70350450,
@@ -18504,7 +18524,10 @@ var _Monsters = {
         ],
         "Grade": 3,
         "Weight": 300,
-        "EndureTemplateID": 4000
+        "EndureTemplateID": 4000,
+        "Csx": [
+            "ECMythicalBeasts/古岩龙蜥·凕冬"
+        ]
     },
     "4660202": {
         "_id": 4660202,
@@ -18546,7 +18569,10 @@ var _Monsters = {
         ],
         "Grade": 3,
         "Weight": 300,
-        "EndureTemplateID": 4000
+        "EndureTemplateID": 4000,
+        "Csx": [
+            "ECMythicalBeasts/焚天爆炎树"
+        ]
     },
     "4661101": {
         "_id": 4661101,
@@ -18594,7 +18620,10 @@ var _Monsters = {
         ],
         "Grade": 3,
         "Weight": 250,
-        "EndureTemplateID": 4000
+        "EndureTemplateID": 4000,
+        "Csx": [
+            "ECMythicalBeasts/亚稳态翠翎恐蕈"
+        ]
     },
     "4661801": {
         "_id": 4661801,
@@ -18636,7 +18665,10 @@ var _Monsters = {
         ],
         "Grade": 3,
         "Weight": 250,
-        "EndureTemplateID": 400
+        "EndureTemplateID": 400,
+        "Csx": [
+            "ECMythicalBeasts/千年珍珠骏麟·升怒"
+        ]
     }
 }
 

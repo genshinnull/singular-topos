@@ -14474,7 +14474,10 @@ var _Monsters = {
         ],
         "Grade": 3,
         "Weight": 150,
-        "EndureTemplateID": 150
+        "EndureTemplateID": 150,
+        "Csx": [
+            "ECLegends/地方传奇·深海龙蜥"
+        ]
     },
     "60513": {
         "_id": 60513,
@@ -14510,7 +14513,10 @@ var _Monsters = {
         ],
         "Grade": 3,
         "Weight": 150,
-        "EndureTemplateID": 150
+        "EndureTemplateID": 150,
+        "Csx": [
+            "ECLegends/地方传奇·深海龙蜥"
+        ]
     },
     "60601": {
         "_id": 60601,
@@ -15923,7 +15929,10 @@ var _Monsters = {
         ],
         "Grade": 3,
         "Weight": 500,
-        "EndureTemplateID": 4000
+        "EndureTemplateID": 4000,
+        "Csx": [
+            "ECMysticalBeasts/魔像督军"
+        ]
     },
     "61402": {
         "_id": 61402,
@@ -15960,7 +15969,10 @@ var _Monsters = {
         ],
         "Grade": 2,
         "Weight": 500,
-        "EndureTemplateID": 4000
+        "EndureTemplateID": 4000,
+        "Csx": [
+            "ECMysticalBeasts/魔像禁卫"
+        ]
     },
     "61510": {
         "_id": 61510,
@@ -17788,8 +17800,8 @@ var _Monsters = {
         "MultiPlayerID": 103,
         "Tutorial": "- The BOSS accumulates Rage during combat. <b>When Rage reaches 120, will devour you, taking you to another realm</b>. You cannot deal damage to the BOSS in the realm. To return to reality, you must defeat the Phantom inside the realm. Upon defeating the Phantom, the BOSS will <b>lose 20% HP</b>, and every party member revives 100 Elemental Energy.<br>- The BOSS gathers 1 Rage every second; after 80 seconds, will instead gather 2 Rage every second. Each time it takes damage, every 1% HP lost will increase Rage by 1. Destroying an Eye of Maelstrom will gather 30 Rage.<br>- Eyes of Maelstrom will appear in battle, pulling characters in and dealing DMG. To destroy it, either hit it 8 times, or <b>attack it once with Ousia or Pneuma</b>.<br>- The Phantom in the other realm has 60% HP of the BOSS, and will unleash powerful attacks. <b>Correctly timed Ousia or Pneuma attacks</b> will paralyze it and cause it to <b>lose 25% HP</b>.",
         "Csx": [
-            "ECEnemiesOfNote/吞星之鲸",
-            "ECEnemiesOfNote/吞星之鲸·幻影"
+            "ECEnemiesOfNote/吞星之鲸·幻影",
+            "ECEnemiesOfNote/吞星之鲸"
         ]
     },
     "90903": {
@@ -17842,7 +17854,11 @@ var _Monsters = {
         "Grade": 4,
         "Weight": 500,
         "EndureTemplateID": 4000,
-        "MultiPlayerID": 103
+        "MultiPlayerID": 103,
+        "Csx": [
+            "ECEnemiesOfNote/仆人1",
+            "ECEnemiesOfNote/仆人2"
+        ]
     },
     "91002": {
         "_id": 91002,
@@ -17850,7 +17866,7 @@ var _Monsters = {
         "ClassID": 10910,
         "Name": "Cinder of Two Worlds' Flames",
         "Title": [
-            ""
+            "Peruere"
         ],
         "Desc": "<color style='color:#cc0000'>When The Knave casts certain skills, she will lose 1.5% HP. If the skill hit a character, she will heal 3% HP and inflict Bond of Life, cause the character to lose HP over time.\nIf the character already has Bond of Life, she will deal 250% of the original DMG.</color>\nThe Knave, Fourth of the Fatui Harbingers.\nThe ancient balemoon blood flows within her fate, granting her all that the dynasty once had — yearning, power, and curses alike.\nIn her short life, she has supped of countless agonies and drunk deep of the cup of suffering, just as her ancestors once did when they imbibed poison at the rising of the dark sun.\n\nStill, neither suffering nor fate has proved a fatal toxin to her.\nInstead, they are the firewood fueling her quietly burning hearth, and are the fire bringing her children warmth.\n\nSomeday, the hearth-fire's faint radiance shall burn the old world away, incinerating the final scion of the baleful moon as well.\nSomeday, these still immature children will break free of ancient fate and usher in the future without tears she dreams of.\nBut until that time comes, until dawn breaks, the one named Peruere shall stand guard over their fragile, sweet dreams.\n<i>\"If fate should pave for us a pale road, let us dye it the bloody crimson of the bale moon.\"</i>\n<i>\"Even a flickering, famished fire can burn all suffering away before daybreak.\"</i>",
         "Color": "Fire",
@@ -17867,7 +17883,11 @@ var _Monsters = {
         "Grade": 4,
         "Weight": 500,
         "EndureTemplateID": 4000,
-        "MultiPlayerID": 103
+        "MultiPlayerID": 103,
+        "Csx": [
+            "ECEnemiesOfNote/仆人2",
+            "ECEnemiesOfNote/仆人1"
+        ]
     },
     "70350450": {
         "_id": 70350450,
@@ -18504,7 +18524,10 @@ var _Monsters = {
         ],
         "Grade": 3,
         "Weight": 300,
-        "EndureTemplateID": 4000
+        "EndureTemplateID": 4000,
+        "Csx": [
+            "ECMythicalBeasts/古岩龙蜥·凕冬"
+        ]
     },
     "4660202": {
         "_id": 4660202,
@@ -18546,7 +18569,10 @@ var _Monsters = {
         ],
         "Grade": 3,
         "Weight": 300,
-        "EndureTemplateID": 4000
+        "EndureTemplateID": 4000,
+        "Csx": [
+            "ECMythicalBeasts/焚天爆炎树"
+        ]
     },
     "4661101": {
         "_id": 4661101,
@@ -18594,7 +18620,10 @@ var _Monsters = {
         ],
         "Grade": 3,
         "Weight": 250,
-        "EndureTemplateID": 4000
+        "EndureTemplateID": 4000,
+        "Csx": [
+            "ECMythicalBeasts/亚稳态翠翎恐蕈"
+        ]
     },
     "4661801": {
         "_id": 4661801,
@@ -18636,7 +18665,10 @@ var _Monsters = {
         ],
         "Grade": 3,
         "Weight": 250,
-        "EndureTemplateID": 400
+        "EndureTemplateID": 400,
+        "Csx": [
+            "ECMythicalBeasts/千年珍珠骏麟·升怒"
+        ]
     }
 }
 
