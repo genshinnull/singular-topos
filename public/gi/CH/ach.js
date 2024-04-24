@@ -4,11 +4,15 @@ var _AchievementData = [
     {
         "_id": 0,
         "Data": {
-            "TotalNum": 1189,
+            "TotalNum": 1227,
             "Vers": [
                 {
                     "Name": "全部",
                     "ID": ""
+                },
+                {
+                    "Name": "4.6",
+                    "ID": "4.6"
                 },
                 {
                     "Name": "4.5",
@@ -27,8 +31,8 @@ var _AchievementData = [
                     "ID": "4.2"
                 }
             ],
-            "TotalPrimo": 9095,
-            "TotalNumPre": 1186
+            "TotalPrimo": 9350,
+            "TotalNumPre": 1189
         }
     }
 ]
@@ -37,8 +41,8 @@ var _AchievementGroup = [
     {
         "_id": 0,
         "Name": "天地万象",
-        "Num": 641,
-        "Reward": 3665
+        "Num": 660,
+        "Reward": 3765
     },
     {
         "_id": 17,
@@ -159,6 +163,12 @@ var _AchievementGroup = [
         "Name": "挑战者 · 第八辑",
         "Num": 6,
         "Reward": 30
+    },
+    {
+        "_id": 49,
+        "Name": "挑战者 · 第九辑",
+        "Num": 6,
+        "Reward": 35
     },
     {
         "_id": 9,
@@ -321,6 +331,12 @@ var _AchievementGroup = [
         "Name": "沉玉成辉",
         "Num": 13,
         "Reward": 145
+    },
+    {
+        "_id": 48,
+        "Name": "古海狂诗",
+        "Num": 13,
+        "Reward": 120
     }
 ]
 
@@ -761,6 +777,16 @@ var _Achievement = [
         "Name": "除了时间，什么也没丢",
         "Desc": "解开两座日晷的秘密。",
         "Ver": "",
+        "Hidden": true,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
+        "_id": 84574,
+        "Group": 0,
+        "Name": "在那梦中之墟…",
+        "Desc": "见证「空想俱乐部」的故事。",
+        "Ver": "4.6",
         "Hidden": true,
         "Reward": 5,
         "Total": 1
@@ -3186,6 +3212,96 @@ var _Achievement = [
         "Total": 1
     },
     {
+        "_id": 82199,
+        "Group": 49,
+        "Name": "白之契约者",
+        "Desc": "在一次「仆人」挑战中，不曾在具有生命之契的情况下被她的攻击命中，并击败「仆人」。",
+        "Ver": "4.6",
+        "Hidden": false,
+        "Reward": 10,
+        "Total": 1
+    },
+    {
+        "_id": 82197,
+        "Group": 49,
+        "Name": "若你渴盼鲜血…",
+        "Desc": "在一次「仆人」挑战中，释放四次血汐冲击。",
+        "Ver": "4.6",
+        "Hidden": false,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
+        "_id": 82196,
+        "Group": 49,
+        "Name": "「吉位！」",
+        "Desc": "一次挑战中，通过元素反应，使隐山猊兽分别在汇集风元素与水元素的仙力时陷入瘫痪状态。",
+        "Ver": "4.6",
+        "Hidden": false,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
+        "_id": 82195,
+        "Group": 49,
+        "Name": "鲸腹中的三日夜",
+        "Desc": "在不被幻形攻击命中的情况下逃离鲸腹。",
+        "Ver": "4.6",
+        "Hidden": false,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
+        "_id": 82194,
+        "Group": 49,
+        "Name": "未兆的封印咒缚",
+        "Desc": "击败吸收半幻人后正处于强化状态下的水形幻人。",
+        "Ver": "4.6",
+        "Hidden": false,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
+        "_id": 82193,
+        "Group": 49,
+        "Name": "剧场消防演练",
+        "Desc": "在魔像督军举剑释放怒焰冲击时，摧毁其护盾。",
+        "Ver": "4.6",
+        "Hidden": false,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
+        "_id": 82192,
+        "Group": 0,
+        "Name": "盛宴之后",
+        "Desc": "在厄月的见证下，渡越血色的盛宴。",
+        "Ver": "4.6",
+        "Hidden": true,
+        "Reward": 10,
+        "Total": 1
+    },
+    {
+        "_id": 82191,
+        "Group": 0,
+        "Name": "同样的错误",
+        "Desc": "「远程作战对我们有利…咦？」",
+        "Ver": "4.6",
+        "Hidden": true,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
+        "_id": 82190,
+        "Group": 0,
+        "Name": "「我警惕雷穆利亚人…」",
+        "Desc": "「…即使他们带着乐器。」",
+        "Ver": "4.6",
+        "Hidden": true,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
         "_id": 82189,
         "Group": 0,
         "Name": "冰与风的鼓动",
@@ -4962,6 +5078,156 @@ var _Achievement = [
         "Desc": "用弓箭射中在空中飞行的鹰。",
         "Ver": "",
         "Hidden": false,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
+        "_id": 81487,
+        "Group": 0,
+        "Name": "宽缓的归途",
+        "Desc": "帮助朱斯蒂诺返回故乡。",
+        "Ver": "4.6",
+        "Hidden": true,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
+        "_id": 81485,
+        "Group": 0,
+        "Name": "迟来的继业者",
+        "Desc": "他的愿望，将由你来完成…",
+        "Ver": "4.6",
+        "Hidden": true,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
+        "_id": 81484,
+        "Group": 0,
+        "Name": "条条大路通雷马",
+        "Desc": "造访静滞的「永恒之城」。",
+        "Ver": "4.6",
+        "Hidden": true,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
+        "_id": 81483,
+        "Group": 0,
+        "Name": "曾与世界为敌",
+        "Desc": "封印千年的龙蜥之王，苏醒了…",
+        "Ver": "4.6",
+        "Hidden": true,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
+        "_id": 81482,
+        "Group": 0,
+        "Name": "时间的神秘形式",
+        "Desc": "向钟声致敬。",
+        "Ver": "4.6",
+        "Hidden": true,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
+        "_id": 81481,
+        "Group": 0,
+        "Name": "「请转告王城的公民…」",
+        "Desc": "「我们长眠于此，至死恪守誓言…」",
+        "Ver": "4.6",
+        "Hidden": true,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
+        "_id": 81480,
+        "Group": 0,
+        "Name": "墙上的奥德赛",
+        "Desc": "完成褪色城堡的舞台演奏。",
+        "Ver": "4.6",
+        "Hidden": true,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
+        "_id": 81479,
+        "Group": 0,
+        "Name": "第十位缪斯",
+        "Desc": "得以掌握「乐章」的力量。",
+        "Ver": "4.6",
+        "Hidden": true,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
+        "_id": 81478,
+        "Group": 0,
+        "Name": "饲主的职分",
+        "Desc": "为「小呜斯」带来了新鲜的食物。",
+        "Ver": "4.6",
+        "Hidden": true,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
+        "_id": 81477,
+        "Group": 0,
+        "Name": "根本就没藏嘛！",
+        "Desc": "搜集朱利亚诺遗留的四处宝藏。",
+        "Ver": "4.6",
+        "Hidden": true,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
+        "_id": 81476,
+        "Group": 0,
+        "Name": "「漂泊的异乡人」",
+        "Desc": "使失落的曲谱重见天日。",
+        "Ver": "4.6",
+        "Hidden": true,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
+        "_id": 81475,
+        "Group": 0,
+        "Name": "为书所爱的人",
+        "Desc": "使用魔导书激活褪色城堡里的全部神秘书柜。",
+        "Ver": "4.6",
+        "Hidden": true,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
+        "_id": 81474,
+        "Group": 0,
+        "Name": "吾之所问，汝为人乎？",
+        "Desc": "第一次停住并拾取神出鬼没的魔导书。",
+        "Ver": "4.6",
+        "Hidden": true,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
+        "_id": 81473,
+        "Group": 0,
+        "Name": "龙蜥特急斯库拉号",
+        "Desc": "第一次使用斯库拉召唤的激流前往目标地点。",
+        "Ver": "4.6",
+        "Hidden": true,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
+        "_id": 81472,
+        "Group": 0,
+        "Name": "「西尼阿斯」",
+        "Desc": "战胜地方传奇 · 西尼阿斯。",
+        "Ver": "4.6",
+        "Hidden": true,
         "Reward": 5,
         "Total": 1
     },
@@ -9206,6 +9472,136 @@ var _Achievement = [
         "Total": 1
     },
     {
+        "_id": 80327,
+        "Group": 48,
+        "Name": "谐律上的咏叙诗",
+        "Desc": "完成「谐律上的咏叙诗」。",
+        "Ver": "4.6",
+        "Hidden": false,
+        "Reward": 10,
+        "Total": 1
+    },
+    {
+        "_id": 80326,
+        "Group": 48,
+        "Name": "大乐章的回声",
+        "Desc": "奏响「古老的自鸣音乐盒」中的所有乐章。",
+        "Ver": "4.6",
+        "Hidden": false,
+        "Reward": 10,
+        "Total": 1
+    },
+    {
+        "_id": 80325,
+        "Group": 48,
+        "Name": "古海的冒险家",
+        "Desc": "在诺思托伊区、旧日之海完成<color style='color:#FF0000;'><b>24</b></color>个大世界限时挑战。",
+        "Ver": "4.6",
+        "Hidden": false,
+        "Reward": 20,
+        "Total": 24
+    },
+    {
+        "_id": 80324,
+        "Group": 48,
+        "Name": "古海的冒险家",
+        "Desc": "在诺思托伊区、旧日之海完成<color style='color:#FF0000;'><b>12</b></color>个大世界限时挑战。",
+        "Ver": "4.6",
+        "Hidden": false,
+        "Reward": 10,
+        "Total": 12
+    },
+    {
+        "_id": 80323,
+        "Group": 48,
+        "Name": "古海的冒险家",
+        "Desc": "在诺思托伊区、旧日之海完成<color style='color:#FF0000;'><b>6</b></color>个大世界限时挑战。",
+        "Ver": "4.6",
+        "Hidden": false,
+        "Reward": 5,
+        "Total": 6
+    },
+    {
+        "_id": 80322,
+        "Group": 48,
+        "Name": "古海的寻宝者",
+        "Desc": "在诺思托伊区、旧日之海开启<color style='color:#FF0000;'><b>120</b></color>个宝箱。",
+        "Ver": "4.6",
+        "Hidden": false,
+        "Reward": 20,
+        "Total": 120
+    },
+    {
+        "_id": 80321,
+        "Group": 48,
+        "Name": "古海的寻宝者",
+        "Desc": "在诺思托伊区、旧日之海开启<color style='color:#FF0000;'><b>60</b></color>个宝箱。",
+        "Ver": "4.6",
+        "Hidden": false,
+        "Reward": 10,
+        "Total": 60
+    },
+    {
+        "_id": 80320,
+        "Group": 48,
+        "Name": "古海的寻宝者",
+        "Desc": "在诺思托伊区、旧日之海开启<color style='color:#FF0000;'><b>30</b></color>个宝箱。",
+        "Ver": "4.6",
+        "Hidden": false,
+        "Reward": 5,
+        "Total": 30
+    },
+    {
+        "_id": 80317,
+        "Group": 48,
+        "Name": "金宫引路人",
+        "Desc": "在诺思托伊区、旧日之海追随<color style='color:#FF0000;'><b>6</b></color>个仙灵，并点亮仙灵之庭。",
+        "Ver": "4.6",
+        "Hidden": false,
+        "Reward": 5,
+        "Total": 6
+    },
+    {
+        "_id": 80316,
+        "Group": 48,
+        "Name": "圣龛巡礼 · 古海狂诗",
+        "Desc": "解除枫丹区域中，诺思托伊区、旧日之海所有地灵龛的封印。",
+        "Ver": "4.6",
+        "Hidden": false,
+        "Reward": 10,
+        "Total": 2
+    },
+    {
+        "_id": 80315,
+        "Group": 48,
+        "Name": "从大海到大海",
+        "Desc": "解锁枫丹区域中，诺思托伊区、旧日之海所有传送锚点。",
+        "Ver": "4.6",
+        "Hidden": false,
+        "Reward": 5,
+        "Total": 23
+    },
+    {
+        "_id": 80314,
+        "Group": 48,
+        "Name": "永恒的颂福纳",
+        "Desc": "点亮枫丹区域中，旧日之海的地图。",
+        "Ver": "4.6",
+        "Hidden": false,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
+        "_id": 80313,
+        "Group": 48,
+        "Name": "我们的海",
+        "Desc": "点亮枫丹区域中，诺思托伊区的地图。",
+        "Ver": "4.6",
+        "Hidden": false,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
         "_id": 80312,
         "Group": 47,
         "Name": "沉玉祝珑",
@@ -10653,7 +11049,7 @@ var _Achievement = [
         "Ver": "",
         "Hidden": false,
         "Reward": 5,
-        "Total": 46
+        "Total": 47
     },
     {
         "_id": 80160,

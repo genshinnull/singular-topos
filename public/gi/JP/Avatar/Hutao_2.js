@@ -143,28 +143,28 @@ var _AvatarFetterConfig_ = {
                 "Title": "夜について…",
                 "Content": "昼間はどこに行っても大丈夫だけど、夜になったら気を付けて。と · く · に、私がいない時。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "好感度Lv.6後に解放"
                 ]
             },
             {
                 "Title": "手伝うことについて…",
                 "Content": "手伝ってほしい？私が必要？了解！あなたが困ってるなら、どこにいても全力で駆け付けるよ！",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "好感度Lv.6後に解放"
                 ]
             },
             {
                 "Title": "戦いについて…",
                 "Content": "私にとって、戦いは目的じゃなくて手段。戦いという手段で大切なものを守るのが目的なの。この点に関しては、あなたと一緒だね。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "好感度Lv.6後に解放"
                 ]
             },
             {
                 "Title": "「神の目」について…",
                 "Content": "「神の目」？「神の目」…うーん、その辺は縁次第ってところかな。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "好感度Lv.4後に解放"
                 ]
             },
             {
@@ -181,84 +181,84 @@ var _AvatarFetterConfig_ = {
                 "Title": "鍾離について…",
                 "Content": "鍾離さんはあんなに若いのに、性格は老人だね。何でも知ってるけど何に対しても興味がない…<br>もしかして彼…ふふ、何でもない！",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "好感度Lv.4後に解放"
                 ]
             },
             {
                 "Title": "七七について…",
                 "Content": "七七ちゃんを見かけた？どこにいるか教えて！あの子をどこかに隠してそれから……えへへへへ！",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "好感度Lv.4後に解放"
                 ]
             },
             {
                 "Title": "白朮について…",
                 "Content": "白朮？…はぁ、面倒くさい奴。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "好感度Lv.4後に解放"
                 ]
             },
             {
                 "Title": "凝光について…",
                 "Content": "「天権」凝光、地位と富の頂点にいながら、美しく賢く、万物を見据えている。すっっっごくかっこいいよ！",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "好感度Lv.4後に解放"
                 ]
             },
             {
                 "Title": "北斗について…",
                 "Content": "北斗姉は璃月の有名人よ。彼女は私を知らないけど、私は彼女を知ってる。あ～友達になりたいな。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "好感度Lv.4後に解放"
                 ]
             },
             {
                 "Title": "行秋について…",
                 "Content": "行秋坊ちゃまは本を書いてるらしいよ。どんな内容なんだろう？周りであった事を教えたら、面白い物語を書いてくれるかな。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "好感度Lv.4後に解放"
                 ]
             },
             {
                 "Title": "重雲について…",
                 "Content": "純陽の体…まさかこんな体質の人がこの世にいるなんてね。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "好感度Lv.4後に解放"
                 ]
             },
             {
                 "Title": "魈について…",
                 "Content": "仙人のこと？し、知らないよ？あわわ、お願いだから何も聞かないで！",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "好感度Lv.4後に解放"
                 ]
             },
             {
                 "Title": "刻晴について…",
                 "Content": "「玉衡」刻晴…だいぶ話しづらい人ね。ほら、あの生真面目な感じ、からかったらどうなるのかな…まさか剣で叩かれないよね…ね！？",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "好感度Lv.4後に解放"
                 ]
             },
             {
                 "Title": "香菱について…",
                 "Content": "香菱ったら面白いんだよ！ちょっと触っただけでビックリして飛び跳ねるの！ああいう子大好きよ！でもやりすぎに注意しなきゃね、グゥオパァーに怒られちゃう…",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "好感度Lv.4後に解放"
                 ]
             },
             {
                 "Title": "雲菫について…",
                 "Content": "雲菫は正式な場ではとても優雅だけど、私生活ではすごく親しみやすいよ！この前彼女と賭けをしたの。負けた人が自分の得意とする歌い方で相手の書いた歌詞を歌うんだ。璃月劇版のヒルチャー夢、んもぉ～あなたも絶対聞いた方がいいって！",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "好感度Lv.4後に解放"
                 ]
             },
             {
                 "Title": "申鶴について…",
                 "Content": "彼女は本当に面白い人だよ。他の誰とも違うの。ねぇ、私もこれから毎日、仙草を食べて山露を飲めば、彼女のように浮世離れした人になれるかな？えへへ…",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "好感度Lv.4後に解放"
                 ]
             },
             {
@@ -270,28 +270,28 @@ var _AvatarFetterConfig_ = {
                 "Title": "胡桃を知る · 2",
                 "Content": "路地裏に潜む漆黒の詩人とは、私のことよ！",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 3"
+                    "好感度Lv.3後に解放"
                 ]
             },
             {
                 "Title": "胡桃を知る · 3",
                 "Content": "「往生堂」の仕事は別に難しくも怖くもない、少し面倒なだけ。私たちを見かけたら怖がる人がいるから、何だか悲しいな。もう～そんなんじゃないのに！",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "好感度Lv.4後に解放"
                 ]
             },
             {
                 "Title": "胡桃を知る · 4",
                 "Content": "私は「往生堂」七十七代目堂主、おじいちゃんが七十五代目よ。私が初めて引き受けた仕事は、おじいちゃんの葬儀だったの。うん？意外だった？知らないうちに何年もやってきた…時間が経つのって早いね。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 5"
+                    "好感度Lv.5後に解放"
                 ]
             },
             {
                 "Title": "胡桃を知る · 5",
                 "Content": "陰陽は整然、運命は無常。死は予測できないけど、規則はある。覚えておいて、いつどんな時も、死を軽く扱っちゃだめ。死を理解し尊重してこそ、生きる価値を理解できるのよ。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "好感度Lv.6後に解放"
                 ]
             },
             {
@@ -338,28 +338,28 @@ var _AvatarFetterConfig_ = {
                 "Title": "突破した感想 · 起",
                 "Content": "おや？おやおや？",
                 "Tips": [
-                    "Unlocks at Ascension Phase 1"
+                    "突破段階「1」で解放"
                 ]
             },
             {
                 "Title": "突破した感想 · 承",
                 "Content": "うんうん、良い気持ち、ありがと！",
                 "Tips": [
-                    "Unlocks at Ascension Phase 2"
+                    "突破段階「2」で解放"
                 ]
             },
             {
                 "Title": "突破した感想 · 転",
                 "Content": "力に満ち溢れてる、こんなの初めて！何でもできる自信があるよ！",
                 "Tips": [
-                    "Unlocks at Ascension Phase 4"
+                    "突破段階「4」で解放"
                 ]
             },
             {
                 "Title": "突破した感想 · 結",
                 "Content": "力が限界に達した後に試されるのは心。あなたのおかげで、こんなにも素晴らしい境地にまでこれた。ここは心と魂が交じり合い…生から死、天地から万物、全ての理が集う場所だね。",
                 "Tips": [
-                    "Unlocks at Ascension Phase 6"
+                    "突破段階「6」で解放"
                 ]
             },
             {

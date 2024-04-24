@@ -625,6 +625,51 @@ var _codex = [
         "ID": 5,
         "Codex": [
             {
+                "Name": "旧日梦想的终点",
+                "Desc": "「我做了一个梦，在那个梦里，就连凡人也能拥有自由的意志与未定的命运…」",
+                "Image": "UI_Codex_Scenery_FDJinSeDaTingYiCeng"
+            },
+            {
+                "Name": "谐律的投影",
+                "Desc": "「命运往往不过是叫人们看到幸福的一个影子，随后就把他们推上了毁灭的道路。」",
+                "Image": "UI_Codex_Scenery_FDBiHuaDongXue"
+            },
+            {
+                "Name": "安息的殿堂",
+                "Desc": "「请赐予他们永恒的休息吧，并愿光明永久地撒在他们身上。」",
+                "Image": "UI_Codex_Scenery_FDJinSeDaTingErCeng"
+            },
+            {
+                "Name": "通往卡皮托林之阶",
+                "Desc": "耀眼的灵露曾沿着水道直抵北方的大湖，将正义与幸福传遍整个高海。那是雷穆利亚治下的和平，那是充满荣耀与希望的好时代。",
+                "Image": "UI_Codex_Scenery_FDJinSeHangDao"
+            },
+            {
+                "Name": "惟余钟声之处",
+                "Desc": "沉入海底的岩窟曾是繁荣的王城巨港。倘若旧日的钟声能够穿破海水的阻隔，迷途的灵魂或许便能找到返乡的道路。",
+                "Image": "UI_Codex_Scenery_FDDaZhongDongXue"
+            },
+            {
+                "Name": "沉睡的永恒之城",
+                "Desc": "「海底之下，亦有王都。」",
+                "Image": "UI_Codex_Scenery_FDPoSuiDeHaiYuZhuView"
+            },
+            {
+                "Name": "古老教团的奥秘之所",
+                "Desc": "他们曾发现许多秘密，但却从未找到答案。",
+                "Image": "UI_Codex_Scenery_FDJiaoShiYi"
+            },
+            {
+                "Name": "黄金褪色的舞台",
+                "Desc": "在一切伟大与光荣结束之后，失去乐章的乐师曾在此哀歌不再归来的往日。",
+                "Image": "UI_Codex_Scenery_FDXueYuanBiHua"
+            },
+            {
+                "Name": "佩特莉可的美丽传说",
+                "Desc": "佩特莉可有过许多美妙的梦想与动人的传说，但它们都未能改变小镇平静的生活。<br>每当阵阵海风吹散晚钟的声音，镇上的人们便又度过了悠闲的一日。",
+                "Image": "UI_Codex_Scenery_FDPeiTeLiKeZhen"
+            },
+            {
                 "Name": "世界的胎水",
                 "Desc": "它曾经将要再度成为众生的摇篮。",
                 "Image": "UI_Codex_Scenery_FDYuanShiTaiHai"

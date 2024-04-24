@@ -47,6 +47,69 @@ var _chapter = [
         "Intro": ""
     },
     {
+        "_id": 10191,
+        "Num": "Iridescent Arataki Rockin' for Life Tour de Force of Awesomeness: Glorious Finale",
+        "Title": "...It's the Iridescent Arataki Rockin' for Life Tour de Force of Awesomeness!",
+        "IT": "",
+        "Tab": "",
+        "Icon": "UI_ChapterIcon_GreatFestivalV2",
+        "Intro": ""
+    },
+    {
+        "_id": 10190,
+        "Num": "Iridescent Arataki Rockin' for Life Tour de Force of Awesomeness: First Leg",
+        "Title": "This Ain't Your Daddy's Iridescence Tour...",
+        "IT": "",
+        "Tab": "",
+        "Icon": "UI_ChapterIcon_GreatFestivalV2",
+        "Intro": ""
+    },
+    {
+        "_id": 10185,
+        "Num": "Canticles of Harmony: Finale",
+        "Title": "Requiem",
+        "IT": "",
+        "Tab": "",
+        "Icon": "UI_ChapterIcon_Fontaine",
+        "Intro": ""
+    },
+    {
+        "_id": 10184,
+        "Num": "Canticles of Harmony: First Movement",
+        "Title": "In the Hall of the Sea King",
+        "IT": "",
+        "Tab": "",
+        "Icon": "UI_ChapterIcon_Fontaine",
+        "Intro": ""
+    },
+    {
+        "_id": 10183,
+        "Num": "Canticles of Harmony Prelude",
+        "Title": "Petrichorror Dream",
+        "IT": "",
+        "Tab": "",
+        "Icon": "UI_ChapterIcon_Fontaine",
+        "Intro": ""
+    },
+    {
+        "_id": 10182,
+        "Num": "Canticles of Harmony: Second Movement",
+        "Title": "Prisoner in Shackles",
+        "IT": "",
+        "Tab": "",
+        "Icon": "UI_ChapterIcon_Fontaine",
+        "Intro": ""
+    },
+    {
+        "_id": 10181,
+        "Num": "Canticles of Harmony: Third Movement",
+        "Title": "Pharsalia's Rhapsody",
+        "IT": "",
+        "Tab": "",
+        "Icon": "UI_ChapterIcon_Fontaine",
+        "Intro": ""
+    },
+    {
         "_id": 10173,
         "Num": "Alchemy and Business Operations: IV",
         "Title": "A Job Well Done",
@@ -129,38 +192,38 @@ var _chapter = [
     },
     {
         "_id": 10164,
-        "Num": "Roses and Muskets: Act IV",
+        "Num": "Muskets and Roses: Act IV",
         "Title": "Where the Roses Bloom",
         "IT": "",
         "Tab": "",
-        "Icon": "UI_ChapterIcon_Filmfest",
+        "Icon": "UI_ChapterIcon_Fontaine",
         "Intro": ""
     },
     {
         "_id": 10163,
-        "Num": "Roses and Muskets: Act III",
+        "Num": "Muskets and Roses: Act III",
         "Title": "The Lone Isle Glimpsed Through Fog",
         "IT": "",
         "Tab": "",
-        "Icon": "UI_ChapterIcon_Filmfest",
+        "Icon": "UI_ChapterIcon_Fontaine",
         "Intro": ""
     },
     {
         "_id": 10162,
-        "Num": "Roses and Muskets: Act II",
+        "Num": "Muskets and Roses: Act II",
         "Title": "Fiction and Reality Inside and Outside the Frame",
         "IT": "",
         "Tab": "",
-        "Icon": "UI_ChapterIcon_Filmfest",
+        "Icon": "UI_ChapterIcon_Fontaine",
         "Intro": ""
     },
     {
         "_id": 10161,
-        "Num": "Roses and Muskets: Act I",
+        "Num": "Muskets and Roses: Act I",
         "Title": "The Crack of Muskets Breaking the Silence",
         "IT": "",
         "Tab": "",
-        "Icon": "UI_ChapterIcon_Filmfest",
+        "Icon": "UI_ChapterIcon_Fontaine",
         "Intro": ""
     },
     {
@@ -351,6 +414,24 @@ var _chapter = [
         "Tab": "",
         "Icon": "UI_ChapterIcon_Gcg",
         "Intro": ""
+    },
+    {
+        "_id": 2049,
+        "Num": "Lupus Aureus Chapter: Act II",
+        "Title": "Oathkeeper",
+        "IT": "Cyno",
+        "Tab": "",
+        "Icon": "UI_ChapterIcon_Cyno",
+        "Intro": "There's a new case in Sumeru City.<br>Considering that the person involved is in a unique situation and is closely related to General Mahamatra Cyno, the latter believes that he must be the one to pursue the investigation.<br>Yet, for the mysteries of silence and the secrets of the sands...<br>This is all just the beginning."
+    },
+    {
+        "_id": 2047,
+        "Num": "Ignis Purgatorius Chapter: Act I",
+        "Title": "When the Hearth-Flame Goes Out",
+        "IT": "Arlecchino",
+        "Tab": "",
+        "Icon": "UI_ChapterIcon_Arlecchino",
+        "Intro": "An aftershadow that should not exist wanders the House of the Hearth's halls.<br>She flits between the shadows the light does not touch, bringing goodwill but also hastening ill deeds.<br>If any ask about her past, she will speak of that buried history.<br>...But more than that, she wants to know her own ending."
     },
     {
         "_id": 2046,

@@ -88,7 +88,7 @@ var _AvatarFetterConfig_ = {
                 "Title": "雪の日…",
                 "Content": "雪だるま作りたい…付き合ってくれる？",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "好感度Lv.6後に解放"
                 ]
             },
             {
@@ -105,7 +105,7 @@ var _AvatarFetterConfig_ = {
                 "Title": "暴風の日…",
                 "Content": "手…手をつないで！ふ、吹き飛ばされる…！",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "好感度Lv.6後に解放"
                 ]
             },
             {
@@ -142,14 +142,14 @@ var _AvatarFetterConfig_ = {
                 "Title": "記憶力鍛錬について…",
                 "Content": "最近記憶力の鍛錬を頑張ったから、あなたを忘れる心配はない。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "好感度Lv.6後に解放"
                 ]
             },
             {
                 "Title": "「神の目」について…",
                 "Content": "「神の目」は時間を止められないけど、大事な人を守る力をくれた。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "好感度Lv.4後に解放"
                 ]
             },
             {
@@ -166,49 +166,49 @@ var _AvatarFetterConfig_ = {
                 "Title": "白朮について…",
                 "Content": "白先生の顔、思い出せない。でも問題はない…",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "好感度Lv.4後に解放"
                 ]
             },
             {
                 "Title": "胡桃について…",
                 "Content": "高温、嘘の笑顔と…死、嫌い。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "好感度Lv.4後に解放"
                 ]
             },
             {
                 "Title": "魈について · 名前",
                 "Content": "むっ、骨董品みたいな名前…",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "好感度Lv.4後に解放"
                 ]
             },
             {
                 "Title": "魈について · 記憶",
                 "Content": "会ったことあるの…？",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "好感度Lv.4後に解放"
                 ]
             },
             {
                 "Title": "辛炎について…",
                 "Content": "…誰？",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "好感度Lv.4後に解放"
                 ]
             },
             {
                 "Title": "ヨォーヨについて…",
                 "Content": "かわいい…ヤマガラみたい。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "好感度Lv.4後に解放"
                 ]
             },
             {
                 "Title": "冥ちゃんについて…",
                 "Content": "夜…たまに一緒に体操する人がいる気がする…気のせい？",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "好感度Lv.4後に解放"
                 ]
             },
             {
@@ -220,28 +220,28 @@ var _AvatarFetterConfig_ = {
                 "Title": "七七を知る · 2",
                 "Content": "柔軟体操すると、体を人間みたいな状態に保つことができる。でも気を抜くと、また元に戻る…",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 3"
+                    "好感度Lv.3後に解放"
                 ]
             },
             {
                 "Title": "七七を知る · 3",
                 "Content": "七七を利用しようとする人もいれば、七七を怖がる人もいる。でもあなたは…違う。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "好感度Lv.4後に解放"
                 ]
             },
             {
                 "Title": "七七を知る · 4",
                 "Content": "初めて会った時から、あなたから暖かさを感じた。嫌いな熱とは違う、心が温かくなった。ありがとう…嬉しい。今のあなたしか知らないのが残念だ。もし忘れたら…ううん、あなたを覚えるように自分に「命令」するから。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 5"
+                    "好感度Lv.5後に解放"
                 ]
             },
             {
                 "Title": "七七を知る · 5",
                 "Content": "昔は生きることだけ考えてた、生きる理由も分からなかったけど…今はあなたと生きていきたいと思う。ず、ずっと…一緒にいてくれる？本当に？うん、あなたは七七が守るから！",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "好感度Lv.6後に解放"
                 ]
             },
             {
@@ -288,28 +288,28 @@ var _AvatarFetterConfig_ = {
                 "Title": "突破した感想 · 起",
                 "Content": "ああ、強くなったの…？強くなるって何？",
                 "Tips": [
-                    "Unlocks at ascension phase 1"
+                    "突破段階「1」で解放"
                 ]
             },
             {
                 "Title": "突破した感想 · 承",
                 "Content": "ああ、理解した。強くなったら、力をコントロールするのにより精力がいる。",
                 "Tips": [
-                    "Unlocks at ascension phase 2"
+                    "突破段階「2」で解放"
                 ]
             },
             {
                 "Title": "突破した感想 · 転",
                 "Content": "昔は強さになんとも思わなかったけど、今は…もっと強くなりたい。",
                 "Tips": [
-                    "Unlocks at ascension phase 4"
+                    "突破段階「4」で解放"
                 ]
             },
             {
                 "Title": "突破した感想 · 結",
                 "Content": "あなたがいてくれたおかげだ、ありがとう…もうひとつ願いを叶えてくれる？これからは七七に守らせてほしいけど、いいかな？",
                 "Tips": [
-                    "Unlocks at ascension phase 6"
+                    "突破段階「6」で解放"
                 ]
             },
             {

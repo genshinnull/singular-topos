@@ -40,12 +40,12 @@ $(function () {
             div: [{
                 h2: function () {
                     var num = _AchievementData[0].Data.TotalNum
-                    return computer_.MiscText.Ach_Total[lang2] + " (" + verlist[verlist.length - 1].ID + ")" + (lang == "CH" ? "：" : ": ") + "<color style='color:#FF0000;'>" + num + '</color>'
+                    return computer_.MiscText.Ach_Total[lang2] + " (" + verlist[1].ID + ")" + (lang == "CH" ? "：" : ": ") + "<color style='color:#FF0000;'>" + num + '</color>'
                 }
             }, {
                 h2: function () {
                     var num = _AchievementData[0].Data.TotalNumPre
-                    return computer_.MiscText.Ach_Total[lang2] + " (" + verlist[verlist.length - 2].ID + ")" + (lang == "CH" ? "：" : ": ") + "<color style='color:#FF0000;'>" + num + '</color>'
+                    return computer_.MiscText.Ach_Total[lang2] + " (" + verlist[2].ID + ")" + (lang == "CH" ? "：" : ": ") + "<color style='color:#FF0000;'>" + num + '</color>'
                 }
             }, {
                 div: {

@@ -121,7 +121,7 @@ var _codex = [
             },
             {
                 "Name": "Jade Elegy of Bishui",
-                "Desc": "\"...The spring's cries ripple through the vales, the shrines depart from northeast shores. The heights and shallows in the southwest hide, sun and earth from each other divide, the eternal whirlpool that never churns, beautiful jade concealed within...\"",
+                "Desc": "\"...The spring's cries ripple through the vales, the shrines depart from northeast shores. The heights and shallows in the southwest hide, sun and earth from each other divide, the eternal whirlpool that never churns, the beautiful jade concealed within...\"",
                 "Image": "UI_Codex_Scenery_LYBaoJueKou"
             },
             {
@@ -624,6 +624,51 @@ var _codex = [
     {
         "ID": 5,
         "Codex": [
+            {
+                "Name": "The End of An Ancient Dream",
+                "Desc": "\"I had a dream... In that dream, even mortals had free will and their fates were undecided...\"",
+                "Image": "UI_Codex_Scenery_FDJinSeDaTingYiCeng"
+            },
+            {
+                "Name": "Harmony's Shadow",
+                "Desc": "\"Fate is often naught but a shadow in which humans may glimpse happiness, all the better to push them upon the path to destruction.\"",
+                "Image": "UI_Codex_Scenery_FDBiHuaDongXue"
+            },
+            {
+                "Name": "Domus Requiem",
+                "Desc": "\"Please grant them eternal rest, and may the light ever shine upon them.\"",
+                "Image": "UI_Codex_Scenery_FDJinSeDaTingErCeng"
+            },
+            {
+                "Name": "Gradus ad Capitolium",
+                "Desc": "The dazzling Ichor once ran through the waterways to the great lake in the north, carrying justice and gladness all across the High Sea. That was Pax Remuria — a wondrous time of glory and hope.",
+                "Image": "UI_Codex_Scenery_FDJinSeHangDao"
+            },
+            {
+                "Name": "Where Only the Bell Tolls",
+                "Desc": "This great cavern that sank beneath the waves was once a prosperous royal port. If the ancient bells' tolling could pierce the barrier of ocean, lost souls may yet find their homeward road.",
+                "Image": "UI_Codex_Scenery_FDDaZhongDongXue"
+            },
+            {
+                "Name": "Slumbering Eternal City",
+                "Desc": "\"There is a capital under the sea.\"",
+                "Image": "UI_Codex_Scenery_FDPoSuiDeHaiYuZhuView"
+            },
+            {
+                "Name": "Secret Locale of the Ancient Order",
+                "Desc": "Many secrets they uncovered here, but no answers.",
+                "Image": "UI_Codex_Scenery_FDJiaoShiYi"
+            },
+            {
+                "Name": "Stage of Faded Gold",
+                "Desc": "The conductor bereft of music once lamented a past that could never return here, at the end of all greatness and glory.",
+                "Image": "UI_Codex_Scenery_FDXueYuanBiHua"
+            },
+            {
+                "Name": "The Lovely Legends of Petrichor",
+                "Desc": "There are many beautiful and moving legends about Petrichor, but none of them have changed life in the little town.<br>Whenever the sea breeze carries the sound of the evening bell away, the townsfolk know that another leisurely day has passed.",
+                "Image": "UI_Codex_Scenery_FDPeiTeLiKeZhen"
+            },
             {
                 "Name": "The World's Amniotic Fluid",
                 "Desc": "This was once to be, again, the cradle for all life.",

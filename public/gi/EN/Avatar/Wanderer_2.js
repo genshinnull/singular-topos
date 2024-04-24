@@ -772,7 +772,7 @@ var _AvatarTeapotTalk_ = {
                     690750409
                 ],
                 "Type": 1,
-                "Text": "It's not strictly necessary. Not for me, anyway."
+                "Text": "How was that?"
             },
             "690750409": {
                 "Next": [

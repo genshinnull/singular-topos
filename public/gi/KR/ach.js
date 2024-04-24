@@ -4,11 +4,15 @@ var _AchievementData = [
     {
         "_id": 0,
         "Data": {
-            "TotalNum": 1189,
+            "TotalNum": 1227,
             "Vers": [
                 {
                     "Name": "All",
                     "ID": ""
+                },
+                {
+                    "Name": "4.6",
+                    "ID": "4.6"
                 },
                 {
                     "Name": "4.5",
@@ -27,8 +31,8 @@ var _AchievementData = [
                     "ID": "4.2"
                 }
             ],
-            "TotalPrimo": 9095,
-            "TotalNumPre": 1186
+            "TotalPrimo": 9350,
+            "TotalNumPre": 1189
         }
     }
 ]
@@ -37,8 +41,8 @@ var _AchievementGroup = [
     {
         "_id": 0,
         "Name": "천지만물",
-        "Num": 641,
-        "Reward": 3665
+        "Num": 660,
+        "Reward": 3765
     },
     {
         "_id": 17,
@@ -159,6 +163,12 @@ var _AchievementGroup = [
         "Name": "도전자·제8집",
         "Num": 6,
         "Reward": 30
+    },
+    {
+        "_id": 49,
+        "Name": "도전자·제9집",
+        "Num": 6,
+        "Reward": 35
     },
     {
         "_id": 9,
@@ -321,6 +331,12 @@ var _AchievementGroup = [
         "Name": "침옥의 광휘",
         "Num": 13,
         "Reward": 145
+    },
+    {
+        "_id": 48,
+        "Name": "고대 바다의 광시곡",
+        "Num": 13,
+        "Reward": 120
     }
 ]
 
@@ -761,6 +777,16 @@ var _Achievement = [
         "Name": "시간만 잃었다",
         "Desc": "해시계 2개의 비밀 밝히기",
         "Ver": "",
+        "Hidden": true,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
+        "_id": 84574,
+        "Group": 0,
+        "Name": "그 꿈속의 폐허…",
+        "Desc": "「공상 클럽」의 이야기 확인하기",
+        "Ver": "4.6",
         "Hidden": true,
         "Reward": 5,
         "Total": 1
@@ -3186,6 +3212,96 @@ var _Achievement = [
         "Total": 1
     },
     {
+        "_id": 82199,
+        "Group": 49,
+        "Name": "백의 계약자",
+        "Desc": "한 번의 「아를레키노」 도전에서 생명의 계약 효과가 부여된 동안 「아를레키노」의 공격에 피격되지 않고 「아를레키노」 처치하기",
+        "Ver": "4.6",
+        "Hidden": false,
+        "Reward": 10,
+        "Total": 1
+    },
+    {
+        "_id": 82197,
+        "Group": 49,
+        "Name": "피의 갈증",
+        "Desc": "한 번의 「아를레키노」 도전에서 선혈의 충격 4회 발동하기",
+        "Ver": "4.6",
+        "Hidden": false,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
+        "_id": 82196,
+        "Group": 49,
+        "Name": "「풍수!」",
+        "Desc": "한 번의 도전에서 은둔 산예가 바람 원소와 물 원소 선력을 모을 때 원소 반응으로 각각 한 번씩 그로기 상태에 빠뜨리기",
+        "Ver": "4.6",
+        "Hidden": false,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
+        "_id": 82195,
+        "Group": 49,
+        "Name": "고래 배 속에서의 사흘 밤",
+        "Desc": "환영 공격에 피격되지 않고 고래 배 속에서 탈출하기",
+        "Ver": "4.6",
+        "Hidden": false,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
+        "_id": 82194,
+        "Group": 49,
+        "Name": "뭉치면 죽는다",
+        "Desc": "불완전한 환인간을 흡수해서 강화된 상태인 물의 환인간 처치하기",
+        "Ver": "4.6",
+        "Hidden": false,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
+        "_id": 82193,
+        "Group": 49,
+        "Name": "극장 소방 훈련",
+        "Desc": "골렘 군단장이 검을 들어 성난 화염의 충격을 발동할 때 보호막 파괴하기",
+        "Ver": "4.6",
+        "Hidden": false,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
+        "_id": 82192,
+        "Group": 0,
+        "Name": "연회가 끝나고",
+        "Desc": "재액의 달이 지켜보는 가운데 핏빛 연회에서 벗어나기",
+        "Ver": "4.6",
+        "Hidden": true,
+        "Reward": 10,
+        "Total": 1
+    },
+    {
+        "_id": 82191,
+        "Group": 0,
+        "Name": "사람은 같은 실수를 반복한다",
+        "Desc": "「원거리 전투는 우리가 유리… 엥?」",
+        "Ver": "4.6",
+        "Hidden": true,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
+        "_id": 82190,
+        "Group": 0,
+        "Name": "「레무리아인을 경계하라…」",
+        "Desc": "「…그들이 악기를 선물로 가져와도」",
+        "Ver": "4.6",
+        "Hidden": true,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
         "_id": 82189,
         "Group": 0,
         "Name": "아이스윈드 게일",
@@ -4962,6 +5078,156 @@ var _Achievement = [
         "Desc": "활로 하늘을 나는 매 맞히기",
         "Ver": "",
         "Hidden": false,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
+        "_id": 81487,
+        "Group": 0,
+        "Name": "느린 귀향",
+        "Desc": "주스티노의 귀향길 돕기",
+        "Ver": "4.6",
+        "Hidden": true,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
+        "_id": 81485,
+        "Group": 0,
+        "Name": "늦은 디아도코이",
+        "Desc": "그의 염원은, 당신의 손으로 이루어지리라…",
+        "Ver": "4.6",
+        "Hidden": true,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
+        "_id": 81484,
+        "Group": 0,
+        "Name": "모든 길은 레무리아로 통한다",
+        "Desc": "고요한 「영원의 성」 방문하기",
+        "Ver": "4.6",
+        "Hidden": true,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
+        "_id": 81483,
+        "Group": 0,
+        "Name": "한때 세상과 맞선",
+        "Desc": "천 년 동안 봉인되어 있던 용 도마뱀의 왕이 깨어났다…",
+        "Ver": "4.6",
+        "Hidden": true,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
+        "_id": 81482,
+        "Group": 0,
+        "Name": "시간의 신비로운 형태",
+        "Desc": "종소리에 경의 표하기",
+        "Ver": "4.6",
+        "Hidden": true,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
+        "_id": 81481,
+        "Group": 0,
+        "Name": "「수도의 시민들에게 전해주게…」",
+        "Desc": "「우리는 죽을 때까지 사명을 완수했다고…」",
+        "Ver": "4.6",
+        "Hidden": true,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
+        "_id": 81480,
+        "Group": 0,
+        "Name": "벽 위로 울려 퍼지는 오디세이",
+        "Desc": "빛바랜 성의 무대 연주 완료하기",
+        "Ver": "4.6",
+        "Hidden": true,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
+        "_id": 81479,
+        "Group": 0,
+        "Name": "열 번째 뮤즈",
+        "Desc": "「악장」의 힘 사용법 터득하기",
+        "Ver": "4.6",
+        "Hidden": true,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
+        "_id": 81478,
+        "Group": 0,
+        "Name": "집사의 책임",
+        "Desc": "「우스」에게 신선한 음식 가져다 주기",
+        "Ver": "4.6",
+        "Hidden": true,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
+        "_id": 81477,
+        "Group": 0,
+        "Name": "전혀 숨기지 않았잖아!",
+        "Desc": "줄리아노가 4곳에 남긴 보물 수집하기",
+        "Ver": "4.6",
+        "Hidden": true,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
+        "_id": 81476,
+        "Group": 0,
+        "Name": "「방황하는 이방인」",
+        "Desc": "잃어버린 악보가 다시 빛을 보게 하기",
+        "Ver": "4.6",
+        "Hidden": true,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
+        "_id": 81475,
+        "Group": 0,
+        "Name": "책의 사랑받는 자",
+        "Desc": "마도서를 사용해서 빛바랜 성 안에 있는 신비한 책장 전부 활성화하기",
+        "Ver": "4.6",
+        "Hidden": true,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
+        "_id": 81474,
+        "Group": 0,
+        "Name": "책 사냥꾼",
+        "Desc": "처음으로 신출귀몰한 마도서를 멈추게 하고 획득하기",
+        "Ver": "4.6",
+        "Hidden": true,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
+        "_id": 81473,
+        "Group": 0,
+        "Name": "용 도마뱀 전대 스킬라 대포",
+        "Desc": "처음으로 스킬라가 소환한 격류를 사용해서 목표 지점으로 이동하기",
+        "Ver": "4.6",
+        "Hidden": true,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
+        "_id": 81472,
+        "Group": 0,
+        "Name": "「키네아스」",
+        "Desc": "지방 전설·키네아스 처치하기",
+        "Ver": "4.6",
+        "Hidden": true,
         "Reward": 5,
         "Total": 1
     },
@@ -9206,6 +9472,136 @@ var _Achievement = [
         "Total": 1
     },
     {
+        "_id": 80327,
+        "Group": 48,
+        "Name": "조화의 칸티클",
+        "Desc": "「조화의 칸티클」 완료하기",
+        "Ver": "4.6",
+        "Hidden": false,
+        "Reward": 10,
+        "Total": 1
+    },
+    {
+        "_id": 80326,
+        "Group": 48,
+        "Name": "대악장의 메아리",
+        "Desc": "「고대 자동 오르골」의 모든 악장 울리기",
+        "Ver": "4.6",
+        "Hidden": false,
+        "Reward": 10,
+        "Total": 1
+    },
+    {
+        "_id": 80325,
+        "Group": 48,
+        "Name": "고대 바다의 모험가",
+        "Desc": "노스토이 구역, 지난날의 바다에서 월드 타임어택 도전 {param0}개 클리어하기",
+        "Ver": "4.6",
+        "Hidden": false,
+        "Reward": 20,
+        "Total": 24
+    },
+    {
+        "_id": 80324,
+        "Group": 48,
+        "Name": "고대 바다의 모험가",
+        "Desc": "노스토이 구역, 지난날의 바다에서 월드 타임어택 도전 {param0}개 클리어하기",
+        "Ver": "4.6",
+        "Hidden": false,
+        "Reward": 10,
+        "Total": 12
+    },
+    {
+        "_id": 80323,
+        "Group": 48,
+        "Name": "고대 바다의 모험가",
+        "Desc": "노스토이 구역, 지난날의 바다에서 월드 타임어택 도전 {param0}개 클리어하기",
+        "Ver": "4.6",
+        "Hidden": false,
+        "Reward": 5,
+        "Total": 6
+    },
+    {
+        "_id": 80322,
+        "Group": 48,
+        "Name": "고대 바다의 트레저헌터",
+        "Desc": "노스토이 구역, 지난날의 바다에서 보물상자 {param0}개 열기",
+        "Ver": "4.6",
+        "Hidden": false,
+        "Reward": 20,
+        "Total": 120
+    },
+    {
+        "_id": 80321,
+        "Group": 48,
+        "Name": "고대 바다의 트레저헌터",
+        "Desc": "노스토이 구역, 지난날의 바다에서 보물상자 {param0}개 열기",
+        "Ver": "4.6",
+        "Hidden": false,
+        "Reward": 10,
+        "Total": 60
+    },
+    {
+        "_id": 80320,
+        "Group": 48,
+        "Name": "고대 바다의 트레저헌터",
+        "Desc": "노스토이 구역, 지난날의 바다에서 보물상자 {param0}개 열기",
+        "Ver": "4.6",
+        "Hidden": false,
+        "Reward": 5,
+        "Total": 30
+    },
+    {
+        "_id": 80317,
+        "Group": 48,
+        "Name": "황금빛 궁전 길잡이",
+        "Desc": "노스토이 구역, 지난날의 바다에서 {param0}개의 선령을 따라가 선령의 정원 밝히기",
+        "Ver": "4.6",
+        "Hidden": false,
+        "Reward": 5,
+        "Total": 6
+    },
+    {
+        "_id": 80316,
+        "Group": 48,
+        "Name": "감실 순례·고대 바다의 광시곡",
+        "Desc": "폰타인 지역의 노스토이 구역, 지난날의 바다의 모든 지령 감실 봉인 해제하기",
+        "Ver": "4.6",
+        "Hidden": false,
+        "Reward": 10,
+        "Total": 2
+    },
+    {
+        "_id": 80315,
+        "Group": 48,
+        "Name": "바다에서 바다로",
+        "Desc": "폰타인 지역의 노스토이 구역, 지난날의 바다의 모든 워프 포인트 해제하기",
+        "Ver": "4.6",
+        "Hidden": false,
+        "Reward": 5,
+        "Total": 23
+    },
+    {
+        "_id": 80314,
+        "Group": 48,
+        "Name": "영원의 심포니아",
+        "Desc": "폰타인 지역의 지난날의 바다의 지도 밝히기",
+        "Ver": "4.6",
+        "Hidden": false,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
+        "_id": 80313,
+        "Group": 48,
+        "Name": "마레 노스트룸",
+        "Desc": "폰타인 지역의 노스토이 구역의 지도 밝히기",
+        "Ver": "4.6",
+        "Hidden": false,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
         "_id": 80312,
         "Group": 47,
         "Name": "침옥의 축복",
@@ -10653,7 +11049,7 @@ var _Achievement = [
         "Ver": "",
         "Hidden": false,
         "Reward": 5,
-        "Total": 46
+        "Total": 47
     },
     {
         "_id": 80160,

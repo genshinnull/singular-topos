@@ -2,6 +2,205 @@
 
 var _tut_2 = [
     {
+        "_id": 13280,
+        "N": "Golden Carp's Leap",
+        "S": "Gameplay Tutorial",
+        "T": [
+            {
+                "I": "UI_CarpJumpBall_G_01",
+                "D": "You may glimpse wondrous pearls of water scattered in the wilds of Chenyu Vale that have absorbed errant adeptal energy and now float. Use the adeptal energy granted by Fujin to briefly transform into a Golden Carp Fish and enter them."
+            },
+            {
+                "I": "UI_CarpJumpBall_G_02",
+                "D": "Once you're inside the pearls of water, you can go anywhere you please, and you can hold the jump button to leave vertically."
+            },
+            {
+                "I": "UI_CarpJumpBall_G_03",
+                "D": "This way, you can cross over the mountains and forests with ease — just like the Golden Carp Fish in legends of yore!"
+            }
+        ],
+        "Y": 2,
+        "V": "4.4"
+    },
+    {
+        "_id": 13279,
+        "N": "Wrathful Simulacrum",
+        "S": "Gameplay Tutorial",
+        "T": [
+            {
+                "I": "UI_ShootingStatue_G_01",
+                "D": "Use the adeptal energy granted by Fujin on such peculiar stone statues to launch orbs of water in the shape of Golden Carp in the direction of your choice."
+            },
+            {
+                "I": "UI_ShootingStatue_G_02",
+                "D": "It may be a stone carving, but for some reason, it looks rather annoyed. Curious...<br>No need to fret. These huffy-looking stone carvings won't truly get mad at you regardless of your choices."
+            }
+        ],
+        "Y": 2,
+        "V": "4.4"
+    },
+    {
+        "_id": 13278,
+        "N": "Carefree Simulacrum",
+        "S": "Gameplay Tutorial",
+        "T": [
+            {
+                "I": "UI_ClicheStatue_G_01",
+                "D": "A peculiar stone carving. Use the adeptal energy granted by Fujin to move these heavy-looking stone carvings with ease.<br>It may be a stone carving, but for some reason, it looks all too carefree. Curious, just what was it modeled after...?"
+            },
+            {
+                "I": "UI_ClicheStatue_G_02",
+                "D": "Listen to their languid words and put them back in the correct places. But remember, not all the stone carvings will return to their original positions willingly."
+            }
+        ],
+        "Y": 2,
+        "V": "4.4"
+    },
+    {
+        "_id": 13277,
+        "N": "Flighty Simulacrum",
+        "S": "Gameplay Tutorial",
+        "T": [
+            {
+                "I": "UI_RunBirdRun_G_01",
+                "D": "When you approach one of these peculiar stone carvings, you'll become light as a feather — Even a small hop can send you soaring to previously unattainable heights.<br>It may be a stone carving, but for some reason, it gives off a certain ineffable lightness. Curious, just what was it modeled after...?"
+            }
+        ],
+        "Y": 2,
+        "V": "4.4"
+    },
+    {
+        "_id": 13276,
+        "N": "Scenes of Flowing Lotuses",
+        "S": "Gameplay Tutorial",
+        "T": [
+            {
+                "I": "UI_LotusLight_G_01",
+                "D": "Use adeptal energy to light the Lotus Lamps strewn about the rivers.<br>Use the Lotus Lamps' auspicious light to @briefly# light nearby lotus lanterns."
+            },
+            {
+                "I": "UI_LotusLight_G_02",
+                "D": "Adeptal energy can be used to pack up a Lotus Lantern such that it can light all Lotus Lanterns in an area around you, or to place it at a suitable location."
+            },
+            {
+                "I": "UI_LotusLight_G_03",
+                "D": "If you can light all the lotus lanterns in a single area at once, something marvelous might happen..."
+            }
+        ],
+        "Y": 2,
+        "V": "4.4"
+    },
+    {
+        "_id": 13275,
+        "N": "Jade Incense Cauldron",
+        "S": "Gameplay Tutorial",
+        "T": [
+            {
+                "I": "UI_Incense_G_01",
+                "D": "Use adeptal energy to resonate with the Jade Cauldrons scattered throughout the mountains.<br>Use the adeptal energy contained within the Jade Cauldrons to @briefly light the censers on the path of the sacred veins#."
+            },
+            {
+                "I": "UI_Incense_G_02",
+                "D": "If you can light all the censers at once, something marvelous might happen..."
+            }
+        ],
+        "Y": 2,
+        "V": "4.4"
+    },
+    {
+        "_id": 13274,
+        "N": "\"Millennia of History Have Their Eyes on Us!\"",
+        "S": "Gameplay Tutorial",
+        "T": [
+            {
+                "I": "UI_Building_G_01",
+                "D": "Use the adeptal energy granted by Fujin to restore the collapsed ancient ruins to some extent."
+            },
+            {
+                "I": "UI_Building_G_02",
+                "D": "After taking a close look at the ruins, put each object back in the correct position and orientation."
+            }
+        ],
+        "Y": 2,
+        "V": "4.4"
+    },
+    {
+        "_id": 13273,
+        "N": "Miasma",
+        "S": "Gameplay Tutorial",
+        "T": [
+            {
+                "I": "UI_YunqiBattle_G_01",
+                "D": "Since antiquity, an anomaly known as \"miasma\" has been endemic to the mountains and rivers of Chenyu Vale. If an ordinary person inadvertently inhales this gas, they will often suffer from headaches and chest pain for days."
+            },
+            {
+                "I": "UI_YunqiBattle_G_02",
+                "D": "Miasma may not be fatal to humans, but long-term exposure to it does affect wild animals and monsters, making them more violent than usual. The more powerful the monster, the more severe the effects.<br>Try defeating the @leader of the monsters#, before following the trail to the @source of the miasma# in the area and purifying it with adeptal energy."
+            }
+        ],
+        "Y": 2,
+        "V": "4.4"
+    },
+    {
+        "_id": 13272,
+        "N": "",
+        "S": "Gameplay Tutorial",
+        "T": [
+            {
+                "I": "UI_ImmortalHairpin_G_03",
+                "D": "If placed correctly, the sacred spring gushing from the Jade Hairpin will touch the Spirit Orb on the stone Carp statue and reactivate it."
+            },
+            {
+                "I": "UI_YunqiBattle_G_01",
+                "D": "Since antiquity, an anomaly known as \"miasma\" has been endemic to the mountains and rivers of Chenyu Vale. If an ordinary person inadvertently inhales this gas, they will often suffer from headaches and chest pain for days."
+            }
+        ],
+        "Y": 2,
+        "V": "4.4"
+    },
+    {
+        "_id": 13271,
+        "N": "Jade Cascade",
+        "S": "Gameplay Tutorial",
+        "T": [
+            {
+                "I": "UI_ImmortalHairpin_G_01",
+                "D": "Use the adeptal energy granted by Fujin to freely move the Jade Hairpin she left behind."
+            },
+            {
+                "I": "UI_ImmortalHairpin_G_02",
+                "D": "Move the Jade Hairpin to insert it into the right place."
+            },
+            {
+                "I": "UI_ImmortalHairpin_G_03",
+                "D": "If placed correctly, the sacred spring gushing from the Jade Hairpin will touch the Spirit Orb on the stone Carp statue and reactivate it."
+            }
+        ],
+        "Y": 2,
+        "V": "4.4"
+    },
+    {
+        "_id": 13256,
+        "N": "The Tower of Ipsissimus's Optical Couplers",
+        "S": "Gameplay Tutorial",
+        "T": [
+            {
+                "I": "UI_FontaineTutorial_GearLauncher_01",
+                "D": "This tower contains highly specialized active machines and Eliphas Beam Emitters. The roofs of some floors will contain @beam-emitting assemblies# that you can @turn# using the corresponding mechanical valves."
+            },
+            {
+                "I": "UI_FontaineTutorial_GearLauncher_02",
+                "D": "The matching item to this is a specially designed beam receptor. As the name suggests, it will only be activated after it @absorbs a beam#."
+            },
+            {
+                "I": "UI_FontaineTutorial_GearLauncher_03",
+                "D": "The wheeled assembly carrying the custom beam emitter can use mechanical means to adjust its @horizontal position#."
+            }
+        ],
+        "Y": 2,
+        "V": "0.0"
+    },
+    {
         "_id": 13249,
         "N": "A Huge Shell!",
         "S": "Gameplay Tutorial",
@@ -3572,6 +3771,32 @@ var _tut_2 = [
             }
         ],
         "Y": 4,
+        "V": "0.0"
+    },
+    {
+        "_id": 2138,
+        "N": "Emperor of Fire and Iron",
+        "S": "New Entry",
+        "T": [
+            {
+                "I": "UI_Tutorial_197",
+                "D": "An Armored Crablord that has survived for countless eons and surpassed almost all other Fontemer Aberrants. The @twin molten horns# located high up on its body are @Pyro-aligned# organs that can unleash more vicious elemental attacks and grant it even stronger defensive capabilities. When the Armored Crablord unleashes certain attacks, its twin molten horns are @closer to the ground#. This provides for a great opportunity to use @Elemental Reactions# to remove the Pyro element within."
+            }
+        ],
+        "Y": 1,
+        "V": "0.0"
+    },
+    {
+        "_id": 2137,
+        "N": "Cherubic Sea Hare",
+        "S": "New Entry",
+        "T": [
+            {
+                "I": "UI_Tutorial_196",
+                "D": "An aquatic life form that has embarked on a unique evolutionary track due to Fontaine's environmental factors. When under the effects of @Cryo#, it can unleash fiercer elemental attacks and possesses stronger defensive capabilities. If you use @Elemental Reactions# to remove its Elemental Shield, things should be easier to handle."
+            }
+        ],
+        "Y": 1,
         "V": "0.0"
     },
     {

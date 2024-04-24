@@ -88,7 +88,7 @@ var _AvatarFetterConfig_ = {
                 "Title": "눈이 올 때…",
                 "Content": "눈사람 만들고 싶은데… 같이 할래요?",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "호감도 Lv.6 달성 후 개방"
                 ]
             },
             {
@@ -105,7 +105,7 @@ var _AvatarFetterConfig_ = {
                 "Title": "강풍이 불 때…",
                 "Content": "손 꽉 잡아…! 나, 날아가겠어…!",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "호감도 Lv.6 달성 후 개방"
                 ]
             },
             {
@@ -142,14 +142,14 @@ var _AvatarFetterConfig_ = {
                 "Title": "우리에 대해 · 기억력 훈련",
                 "Content": "요새 기억력 훈련을 열심히 했거든요. 그러니 당신은 안 잊어버릴 거예요",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "호감도 Lv.6 달성 후 개방"
                 ]
             },
             {
                 "Title": "「신의 눈」에 대해…",
                 "Content": "「신의 눈」은 시간을 멈출 수 없지만, 소중한 사람들을 지킬 힘을 줬어요",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "호감도 Lv.4 달성 후 개방"
                 ]
             },
             {
@@ -166,49 +166,49 @@ var _AvatarFetterConfig_ = {
                 "Title": "백출에 대해…",
                 "Content": "백 선생님의 얼굴이 떠오르지 않지만, 별로 상관없어요…",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "호감도 Lv.4 달성 후 개방"
                 ]
             },
             {
                 "Title": "호두에 대해…",
                 "Content": "뜨거움, 가식적인 웃음… 죽음… 싫어",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "호감도 Lv.4 달성 후 개방"
                 ]
             },
             {
                 "Title": "소에 대해 · 이름",
                 "Content": "음, 무슨 골동품 같은데…",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "호감도 Lv.4 달성 후 개방"
                 ]
             },
             {
                 "Title": "소에 대해 · 기억",
                 "Content": "치치가 그 사람을 만난 적이 있었나요…?",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "호감도 Lv.4 달성 후 개방"
                 ]
             },
             {
                 "Title": "신염에 대해…",
                 "Content": "…누구지?",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "호감도 Lv.4 달성 후 개방"
                 ]
             },
             {
                 "Title": "요요에 대해…",
                 "Content": "귀여워, 작은 참새 같아요",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "호감도 Lv.4 달성 후 개방"
                 ]
             },
             {
                 "Title": "명이에 대해…",
                 "Content": "저녁에… 가끔 누가 치치랑 같이 체조를 하는 것 같은데… 착각인 걸까요?",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "호감도 Lv.4 달성 후 개방"
                 ]
             },
             {
@@ -220,28 +220,28 @@ var _AvatarFetterConfig_ = {
                 "Title": "치치에 대해 알기 · 두 번째",
                 "Content": "유연 체조를 하면 인간과 같은 몸 상태를 유지할 수 있어요. 하지만 안 하면 바로 돌아와요…",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 3"
+                    "호감도 Lv.3 달성 후 개방"
                 ]
             },
             {
                 "Title": "치치에 대해 알기 · 세 번째",
                 "Content": "어떤 사람은 절 이용하려 하고, 어떤 사람은 절 무서워해요. 근데 당신은… 그들과 달라요",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "호감도 Lv.4 달성 후 개방"
                 ]
             },
             {
                 "Title": "치치에 대해 알기 · 네 번째",
                 "Content": "처음 봤을 때부터 당신은 따듯한 느낌이었어요. 사람을 불편하게 만드는 뜨거움이 아니라 마음이 따듯해지는 느낌이에요. 고마워요… 정말 기뻐요. 단지 지금의 당신만 기억할 수 있어서 아쉬워요. 만약 치치가 당신을 잊는다면… 저흰… 아니, 당신을 기억하라고 저한테 「명령」할게요",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 5"
+                    "호감도 Lv.5 달성 후 개방"
                 ]
             },
             {
                 "Title": "치치에 대해 알기 · 다섯 번째",
                 "Content": "예전엔 아무 이유 없이 그냥 살아가려고 했어요. …하지만 이제는 알 것 같아요. 앞으론 당신과 함께 살아가고 싶어요. 당, 당신과… 영원히 함께해도 될까요? 정말요? 네! 치치가 당신을 지켜줄게요!",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "호감도 Lv.6 달성 후 개방"
                 ]
             },
             {
@@ -288,28 +288,28 @@ var _AvatarFetterConfig_ = {
                 "Title": "돌파의 느낌 · 기",
                 "Content": "아, 강해진 건가…? 강해진다는 게 뭐지?",
                 "Tips": [
-                    "Unlocks at ascension phase 1"
+                    "돌파 Lv.「1」 달성 후 개방"
                 ]
             },
             {
                 "Title": "돌파의 느낌 · 승",
                 "Content": "아, 알겠어요. 강해지면 힘을 제어하는 데 더 많은 에너지가 필요하군요",
                 "Tips": [
-                    "Unlocks at ascension phase 2"
+                    "돌파 Lv.「2」 달성 후 개방"
                 ]
             },
             {
                 "Title": "돌파의 느낌 · 전",
                 "Content": "예전엔 더 강해진다는 의미를 잘 몰랐는데, 지금은… 더욱더 강해지고 싶어요",
                 "Tips": [
-                    "Unlocks at ascension phase 4"
+                    "돌파 Lv.「4」 달성 후 개방"
                 ]
             },
             {
                 "Title": "돌파의 느낌 · 결",
                 "Content": "이 모든 건 다 당신 덕분이에요. 고마워요…제 소원 하나만 들어줄래요? 이제부턴 제가 당신을 지키게 해줘요",
                 "Tips": [
-                    "Unlocks at ascension phase 6"
+                    "돌파 Lv.「6」 달성 후 개방"
                 ]
             },
             {

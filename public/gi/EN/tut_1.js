@@ -2,777 +2,437 @@
 
 var _tut_1 = [
     {
-        "_id": 6153,
-        "N": "Decorating the Fluffy Feline Home",
+        "_id": 13330,
+        "N": "Prince of Dragonborn: Scylla",
         "S": "Gameplay Tutorial",
         "T": [
             {
-                "I": "UI_Activity_Catcafe_01",
-                "D": "You must take various requirements into consideration when setting up your Fluffy Feline Home.<br>There are three attributes in this event: <color style='color:#FFCC33;'>Comfiness, Durability, and Aesthetics#. You are required to select 1 suitable furnishing of each type in such a way that the overall area fits the three attribute requirements <color style='color:#FFCC33;'>exactly, no more and no less#."
+                "I": "UI_DITutorial_RemusJapalura01",
+                "D": "Scylla was prince over the Dragonborn in the distant past. And though he has lost his bodily form, he can still command the currents.<br>When you get within a certain distance of him, you can summon high-speed currents to move to his side. Interact with him and ask him to summon intense currents to send you to a target location.<br>If you aim at specific targets when choosing where to go, he might have other things to say as well..."
             },
             {
-                "I": "UI_Activity_Catcafe_02",
-                "D": "The <color style='color:#FFCC33;'>icon# of the furnishing's primary attribute will be displayed in the upper left corner of the interface. In addition to the main attribute, it will also provide a small amount of other attributes.<br>There is only <color style='color:#FFCC33;'>one unique combination# of furnishings that furnishes the attributes needed to complete the challenge, and the furnishings that comprise that combination <color style='color:#FFCC33;'>have appearances that complement each other the best#."
-            },
-            {
-                "I": "UI_Activity_Catcafe_03",
-                "D": "After you have completed your Fluffy Feline Home setup, you can <color style='color:#FFCC33;'>place food# into the cat food bowl to be acknowledged by them. After you have fed a cat, you can call the corresponding cat at the Throne of Meower or invite it to play directly."
-            }
-        ],
-        "Y": 3,
-        "V": "4.5"
-    },
-    {
-        "_id": 6154,
-        "N": "Playing With the Cats",
-        "S": "Gameplay Tutorial",
-        "T": [
-            {
-                "I": "UI_Activity_Catcafe_04",
-                "D": "You can select a cat from the Throne of Meower, or directly invite a cat to come and play.<br>The cat's Friendship levels are as follows: <color style='color:#FFCC33;'>Trusted, Cherished, Inseparable#."
-            },
-            {
-                "I": "UI_Activity_Catcafe_05",
-                "D": "The <color style='color:#FFCC33;'>8# points where you can pet the cat are the right ear, left ear, face, lower body, upper body, tail, right paw, and left paw. Different cats have their own preferences for where they wish to be petted."
-            },
-            {
-                "I": "UI_Activity_Catcafe_06",
-                "D": "<color style='color:#FFCC33;'>Press# in order to pet the cat. If you pet <color style='color:#FFCC33;'>right where the cat likes it#, its friendliness to you will increase, but this value will remain the same or even decrease should you pet <color style='color:#FFCC33;'>a spot that displeases the feline#."
-            },
-            {
-                "I": "UI_Activity_Catcafe_07",
-                "D": "Repeatedly petting the same part of a cat will cause friendliness <color style='color:#FFCC33;'>to increase by less and less#, until it no longer increases at all. As such, you must adjust your approach and pet the cat <color style='color:#FFCC33;'>in different spots#.<br>After you have switched up the places you are petting it a certain number of times, this cat's rate of friendliness increase will <color style='color:#FFCC33;'>reset# across all the body parts it likes to be petted."
-            },
-            {
-                "I": "UI_Activity_Catcafe_08",
-                "D": "Once a cat's Friendship level<color style='color:#FFCC33;'> has increased to the next stage#, <color style='color:#FFCC33;'>areas where it did not enjoy being petted may change#, and it may now permit you to pet it in new places.<br>Use your keen observation and get along with them, now!"
-            }
-        ],
-        "Y": 3,
-        "V": "4.5"
-    },
-    {
-        "_id": 6155,
-        "N": "Feline Fortress Furrdyssey",
-        "S": "Gameplay Tutorial",
-        "T": [
-            {
-                "I": "UI_Activity_Catcafe_01",
-                "D": "You must take various requirements into consideration when setting up your Fluffy Feline Home.<br>There are three attributes in this event: <color style='color:#FFCC33;'>Comfiness, Durability, and Aesthetics#. You are required to select 1 suitable furnishing of each type in such a way that the overall area fits the three attribute requirements <color style='color:#FFCC33;'>exactly, no more and no less#."
-            },
-            {
-                "I": "UI_Activity_Catcafe_02",
-                "D": "The <color style='color:#FFCC33;'>icon# of the furnishing's primary attribute will be displayed in the upper left corner of the interface. In addition to the main attribute, it will also provide a small amount of other attributes.<br>There is only <color style='color:#FFCC33;'>one unique combination# of furnishings that furnishes the attributes needed to complete the challenge, and the furnishings that comprise that combination <color style='color:#FFCC33;'>have appearances that complement each other the best#."
-            },
-            {
-                "I": "UI_Activity_Catcafe_03",
-                "D": "After you have completed your Fluffy Feline Home setup, you can <color style='color:#FFCC33;'>place food# into the cat food bowl to be acknowledged by them. After you have fed a cat, you can call the corresponding cat at the Throne of Meower or invite it to play directly."
-            },
-            {
-                "I": "UI_Activity_Catcafe_04",
-                "D": "You can select a cat from the Throne of Meower, or directly invite a cat to come and play.<br>The cat's Friendship levels are as follows: <color style='color:#FFCC33;'>Trusted, Cherished, Inseparable#."
-            },
-            {
-                "I": "UI_Activity_Catcafe_05",
-                "D": "The <color style='color:#FFCC33;'>8# points where you can pet the cat are the right ear, left ear, face, lower body, upper body, tail, right paw, and left paw. Different cats have their own preferences for where they wish to be petted."
-            },
-            {
-                "I": "UI_Activity_Catcafe_06",
-                "D": "<color style='color:#FFCC33;'>Press# in order to pet the cat. If you pet <color style='color:#FFCC33;'>right where the cat likes it#, its friendliness to you will increase, but this value will remain the same or even decrease should you pet <color style='color:#FFCC33;'>a spot that displeases the feline#."
-            },
-            {
-                "I": "UI_Activity_Catcafe_07",
-                "D": "Repeatedly petting the same part of a cat will cause friendliness <color style='color:#FFCC33;'>to increase by less and less#, until it no longer increases at all. As such, you must adjust your approach and pet the cat <color style='color:#FFCC33;'>in different spots#.<br>After you have switched up the places you are petting it a certain number of times, this cat's rate of friendliness increase will <color style='color:#FFCC33;'>reset# across all the body parts it likes to be petted."
-            },
-            {
-                "I": "UI_Activity_Catcafe_08",
-                "D": "Once a cat's Friendship level<color style='color:#FFCC33;'> has increased to the next stage#, <color style='color:#FFCC33;'>areas where it did not enjoy being petted may change#, and it may now permit you to pet it in new places.<br>Use your keen observation and get along with them, now!"
-            }
-        ],
-        "Y": 3,
-        "V": "4.5"
-    },
-    {
-        "_id": 13270,
-        "N": "The Great Fayz Reaction Debate",
-        "S": "Gameplay Tutorial",
-        "T": [
-            {
-                "I": "UI_Activity_AutoTimeStop_01",
-                "D": "After entering the Fayz Discursive Facility and starting the challenge, If you <color style='color:#FFCC33;'>cease movement or stop using skills#, you will automatically enter the <color style='color:#FFCC33;'>Time Dilation state#. After conducting any movement or trying to use a skill, time will flow normally again."
-            },
-            {
-                "I": "UI_Activity_AutoTimeStop_02",
-                "D": "During combat, you will accumulate Fayz Force over time. You will also obtain it from defeating opponents. Once your Fayz Force hits a certain value and you have <color style='color:#FFCC33;'>stopped all actions after unleashing certain skills#, Supersense Particles will appear on the field."
-            },
-            {
-                "I": "UI_Activity_AutoTimeStop_05",
-                "D": "Adjust your camera angle such that your character blocks the Particles from view to collect them and consume Fayz Force to use your Supersense Skill, and also obtain a random Fayz Furtherance. The maximum amount of Fayz Force that can be accumulated is sufficient to use the Supersense Skill <color style='color:#FFCC33;'>3# times. If you do not use a Supersense Skill for 50s, the DMG you deal will decrease precipitously."
-            },
-            {
-                "I": "UI_Activity_AutoTimeStop_04",
-                "D": "<color style='color:#FFCC33;'>Focus Foes# will appear at intervals during this challenge. Focus Foes will become normal opponents after some time, but defeating Focus Foes will grant more Fayz Force."
-            },
-            {
-                "I": "UI_Activity_AutoTimeStop_03",
-                "D": "<color style='color:#FFCC33;'>Menacing Projectiles# and <color style='color:#FFCC33;'>Energizing Projectiles# will appear at intervals during the challenge. You will take DMG if hit by Menacing Projectiles, while Energizing Projectiles will grant you Fayz Force and increase your Verification Score."
-            }
-        ],
-        "Y": 3,
-        "V": "4.5"
-    },
-    {
-        "_id": 13289,
-        "N": "Test Details",
-        "S": "Gameplay Tutorial",
-        "T": [
-            {
-                "I": "UI_Activity_SlimeCannon_01",
-                "D": "In Rolling Crossfire challenges, you must use the remote-controlled cannon to fire at Slimes. The more Slimes you defeat within the time limit, the higher your test score will be.<br>Large Slimes are harder to defeat, but award more points once felled."
-            },
-            {
-                "I": "UI_Activity_SlimeCannon_02",
-                "D": "The cannon will face along the axis linking your character and the cannon. <color=#ffcc33>You can adjust the turret's aim by moving your character#."
-            },
-            {
-                "I": "UI_Activity_SlimeCannon_03",
-                "D": "<color=#ffcc33>Press the \"Fire\" button# to control the cannon remotely, causing it to <color=#ffcc33>fire the shell currently loaded# in the direction it is aiming. After firing, the cannon will immediately load one of the three random elemental shell types: <color=#ffacff>Electro#, <color=#ff9999>Pyro#, or <color=#99ffff>Cryo#. <color=#ffcc33>Look at the color of the aiming guide line# to see which type of shell has been loaded."
-            },
-            {
-                "I": "UI_Activity_SlimeCannon_04",
-                "D": "After elemental shells hit different Slimes, they will deal the corresponding Elemental DMG and trigger special effects.<br>Operation Overload: Causes an explosion, sending nearby opponents flying.<br>Frigid Frost: Deals Cryo and Physical DMG over a wide area, decreasing All Elemental RES for opponents in the area.<br>Aggressive Ablation: Greatly enhances this attack, increasing its AoE and dealing additional Physical DMG.<br>Hitting Slimes of the same Elemental Type as the shell will have no effect due to immunity."
-            },
-            {
-                "I": "UI_Activity_SlimeCannon_15",
-                "D": "The turret will charge up over time. Once it has accumulated enough energy, you can <color=#ffcc33>approach the turret# and consume the energy to fire off a powerful Piercing Shell.<br>The turret can store energy for up to 2 such Piercing Shells."
-            }
-        ],
-        "Y": 3,
-        "V": "4.5"
-    },
-    {
-        "_id": 13290,
-        "N": "Standard Testing Details",
-        "S": "Gameplay Tutorial",
-        "T": [
-            {
-                "I": "UI_Activity_SlimeCannon_05",
-                "D": "Standard Tests are time-limited challenges. In such tests, Slimes will not move. You can also use special equipment that will appear on the field as you operate the turret to defeat more Slimes."
-            }
-        ],
-        "Y": 3,
-        "V": "4.5"
-    },
-    {
-        "_id": 13291,
-        "N": "Stress Testing Details",
-        "S": "Gameplay Tutorial",
-        "T": [
-            {
-                "I": "UI_Activity_SlimeCannon_06",
-                "D": "Stress Tests are time-limited challenges. During such tests, Slimes will constantly <color=#ffcc33>move toward a withdrawal line#. Once a Slime reaches the withdrawal line, it will <color=#ffcc33>immediately retreat and not add to your test score#.<br>Seize the moment and defeat as many of them as possible before they withdraw!"
-            }
-        ],
-        "Y": 3,
-        "V": "4.5"
-    },
-    {
-        "_id": 13292,
-        "N": "Limit Testing Details",
-        "S": "Gameplay Tutorial",
-        "T": [
-            {
-                "I": "UI_Activity_SlimeCannon_07",
-                "D": "Limit Tests are time-limited tests in which <color=#ffcc33>the remaining test progress will continuously tick down, with the challenge ending once the test progress hits zero#.<br>Use the turret to defeat slimes, receiving test time rewards and increasing your test progress.<br>After the test begins, the test difficulty will increase at intervals, which will increase both the rate at which test progress declines and the score multiplier for defeating slimes."
-            }
-        ],
-        "Y": 3,
-        "V": "4.5"
-    },
-    {
-        "_id": 13293,
-        "N": "Operation Overload",
-        "S": "Gameplay Tutorial",
-        "T": [
-            {
-                "I": "UI_Activity_SlimeCannon_08",
-                "D": "Operation Overload: Causes an explosion that sends nearby opponents <color=#ffcc33>flying#.<br>Knock Slimes out of bounds from the field to defeat them quickly."
-            }
-        ],
-        "Y": 3,
-        "V": "4.5"
-    },
-    {
-        "_id": 13294,
-        "N": "Frigid Frost",
-        "S": "Gameplay Tutorial",
-        "T": [
-            {
-                "I": "UI_Activity_SlimeCannon_09",
-                "D": "Frigid Frost: Deals <color=#ffcc33>Cryo and Physical DMG# to opponents in an <color=#ffcc33>AoE# and <color=#ffcc33>decreases these opponents' All Elemental RES#."
-            }
-        ],
-        "Y": 3,
-        "V": "4.5"
-    },
-    {
-        "_id": 13295,
-        "N": "Aggressive Ablation",
-        "S": "Gameplay Tutorial",
-        "T": [
-            {
-                "I": "UI_Activity_SlimeCannon_10",
-                "D": "Aggressive Ablation: greatly enhances this attack, increasing its AoE and dealing additional <color=#ffcc33>Physical DMG#."
-            }
-        ],
-        "Y": 3,
-        "V": "4.5"
-    },
-    {
-        "_id": 13296,
-        "N": "Testing Info - Standard Testing: First Round",
-        "S": "Gameplay Tutorial",
-        "T": [
-            {
-                "I": "UI_Activity_SlimeCannon_01",
-                "D": "In Rolling Crossfire challenges, you must use the remote-controlled cannon to fire at Slimes. The more Slimes you defeat within the time limit, the higher your test score will be.<br>Large Slimes are harder to defeat, but award more points once felled."
-            },
-            {
-                "I": "UI_Activity_SlimeCannon_02",
-                "D": "The cannon will face along the axis linking your character and the cannon. <color=#ffcc33>You can adjust the turret's aim by moving your character#."
-            },
-            {
-                "I": "UI_Activity_SlimeCannon_03",
-                "D": "<color=#ffcc33>Press the \"Fire\" button# to control the cannon remotely, causing it to <color=#ffcc33>fire the shell currently loaded# in the direction it is aiming. After firing, the cannon will immediately load one of the three random elemental shell types: <color=#ffacff>Electro#, <color=#ff9999>Pyro#, or <color=#99ffff>Cryo#. <color=#ffcc33>Look at the color of the aiming guide line# to see which type of shell has been loaded."
-            },
-            {
-                "I": "UI_Activity_SlimeCannon_04",
-                "D": "After elemental shells hit different Slimes, they will deal the corresponding Elemental DMG and trigger special effects.<br>Operation Overload: Causes an explosion, sending nearby opponents flying.<br>Frigid Frost: Deals Cryo and Physical DMG over a wide area, decreasing All Elemental RES for opponents in the area.<br>Aggressive Ablation: Greatly enhances this attack, increasing its AoE and dealing additional Physical DMG.<br>Hitting Slimes of the same Elemental Type as the shell will have no effect due to immunity."
-            },
-            {
-                "I": "UI_Activity_SlimeCannon_15",
-                "D": "The turret will charge up over time. Once it has accumulated enough energy, you can <color=#ffcc33>approach the turret# and consume the energy to fire off a powerful Piercing Shell.<br>The turret can store energy for up to 2 such Piercing Shells."
-            },
-            {
-                "I": "UI_Activity_SlimeCannon_11",
-                "D": "This test adds the mechanical device known as the \"Unending Firepower,\" which can be used to support the turret test.<br>After Unending Firepower is struck by any shell, the turret will switch to <color=#ffcc33>continuously firing special shells# that deal <color=#ffcc33>Physical DMG# to opponents, lasting for 6s.<br>If this device is not hit within a certain period of time, it will disappear."
-            }
-        ],
-        "Y": 3,
-        "V": "4.5"
-    },
-    {
-        "_id": 13297,
-        "N": "Testing Info - Stress Testing: First Round",
-        "S": "Gameplay Tutorial",
-        "T": [
-            {
-                "I": "UI_Activity_SlimeCannon_06",
-                "D": "Stress Tests are time-limited challenges. During such tests, Slimes will constantly <color=#ffcc33>move toward a withdrawal line#. Once a Slime reaches the withdrawal line, it will <color=#ffcc33>immediately retreat and not add to your test score#.<br>Seize the moment and defeat as many of them as possible before they withdraw!"
-            },
-            {
-                "I": "UI_Activity_SlimeCannon_12",
-                "D": "This test adds the mechanical device known as the \"Loaded Field,\" which can be used to support the turret test.<br>After Loaded Field is struck by any shell, it will create a hazardous zone that <color=#ffcc33>continuously pulls nearby Slimes in and deals Physical DMG to them#.<br>If this device is not activated within a certain period of time, it will disappear."
-            }
-        ],
-        "Y": 3,
-        "V": "4.5"
-    },
-    {
-        "_id": 13298,
-        "N": "Testing Info - Standard Testing: Second Round",
-        "S": "Gameplay Tutorial",
-        "T": [
-            {
-                "I": "UI_Activity_SlimeCannon_13",
-                "D": "This test adds the mechanical device known as the \"Solid Strike,\" which can be used to support the turret test.<br>Solid Strikes are divided into <color=#ffacff>Electro#, <color=#ff9999>Pyro#, and <color=#99ffff>Cryo# types. After a Solid Strike is hit by any shell, it will <color=#ffcc33>immediately defeat all Slimes of that same Elemental Type on the field#.<br>If this device is not hit within a certain period of time, it will disappear."
-            },
-            {
-                "I": "UI_Activity_SlimeCannon_14",
-                "D": "This test adds the mechanical device known as the \"Simulated Obstacle,\" which can be used to support the turret test.<br><color=#ffcc33>Piercing Shells# can destroy this device. Simulated Obstacles can <color=#ffcc33>block all shells# other than Piercing Shells."
-            }
-        ],
-        "Y": 3,
-        "V": "4.5"
-    },
-    {
-        "_id": 13299,
-        "N": "Testing Info - Standard Testing: Second Round",
-        "S": "Gameplay Tutorial",
-        "T": [
-            {
-                "I": "UI_Activity_SlimeCannon_15",
-                "D": ""
-            }
-        ],
-        "Y": 3,
-        "V": "4.5"
-    },
-    {
-        "_id": 13301,
-        "N": "Test Details",
-        "S": "Gameplay Tutorial",
-        "T": [
-            {
-                "I": "UI_Activity_SlimeCannon_01",
-                "D": "In Rolling Crossfire challenges, you must use the remote-controlled cannon to fire at Slimes. The more Slimes you defeat within the time limit, the higher your test score will be.<br>Large Slimes are harder to defeat, but award more points once felled."
-            }
-        ],
-        "Y": 3,
-        "V": "4.5"
-    },
-    {
-        "_id": 13307,
-        "N": "Concocting Potions",
-        "S": "Gameplay Tutorial",
-        "T": [
-            {
-                "I": "UI_Activity_AlchemySim_Potion_01",
-                "D": "Place ingredients and cover more area to increase the <color=#F39000>Tuning Rate# for this concoction. When the Tuning Rate reaches <color=#F39000>100% or higher#, you can concoct the potion and receive the finished product."
-            }
-        ],
-        "Y": 3,
-        "V": "4.5"
-    },
-    {
-        "_id": 13308,
-        "N": "Stacking Ingredients",
-        "S": "Gameplay Tutorial",
-        "T": [
-            {
-                "I": "UI_Activity_AlchemySim_Overlap_01",
-                "D": "Once you have mastered the advanced technique of stacking ingredients, each time you concoct a potion, there will be squares on which ingredients may be stacked within the cauldron.<br>As your Alchemy Level increases, the number of stackable squares will increase."
-            }
-        ],
-        "Y": 3,
-        "V": "4.5"
-    },
-    {
-        "_id": 13309,
-        "N": "Quick Concoctions",
-        "S": "Gameplay Tutorial",
-        "T": [
-            {
-                "I": "UI_Activity_AlchemySim_Template_01",
-                "D": "Save formulae to perform Quick Concoctions.<br>When you perform Quick Concoctions, <color=#F39000>your saved formula# will be automatically placed into the cauldron, though ingredients you do not have enough of in storage will not be automatically added."
-            }
-        ],
-        "Y": 3,
-        "V": "4.5"
-    },
-    {
-        "_id": 13310,
-        "N": "Cultivating Ingredients",
-        "S": "Gameplay Tutorial",
-        "T": [
-            {
-                "I": "UI_Activity_AlchemySim_Crop_01",
-                "D": "Different cultivation areas can be assigned ingredients separately. After a certain number of operation cycles, your ingredients will mature and can be harvested. Once you complete this harvest, the cultivation area will <color=#F39000>automatically cultivate# the previously selected ingredients.<br>The cultivation progress of ingredients will not be saved if you change the ingredient assigned to the cultivation area."
-            },
-            {
-                "I": "UI_Activity_AlchemySim_Crop_02",
-                "D": "After your Alchemy Level increases, you can unlock more cultivatable ingredients.<br>You will also be able to go to the Knights of Favonius support staff to expend funds and expand the cultivation area, allowing you to cultivate more ingredients at the same time."
-            }
-        ],
-        "Y": 3,
-        "V": "4.5"
-    },
-    {
-        "_id": 13311,
-        "N": "Analyzing Ingredients",
-        "S": "Gameplay Tutorial",
-        "T": [
-            {
-                "I": "UI_Activity_AlchemySim_Refine_01",
-                "D": "You can directly consume ingredients to obtain EXP towards increasing your <color=#F39000>Ingredient Level# using the Analyze Ingredient function.<br>Use this function when you have ample stocks to provide considerable benefits to your shop..."
-            }
-        ],
-        "Y": 3,
-        "V": "4.5"
-    },
-    {
-        "_id": 13312,
-        "N": "Selling Potions",
-        "S": "Gameplay Tutorial",
-        "T": [
-            {
-                "I": "UI_Activity_AlchemySim_Sell_01",
-                "D": "Potions you have concocted must be stocked before they can be sold (<color=#F39000>Potions with exactly identical efficacy cannot be stocked for sale at the same time#). <color=#F39000>Market News# is a guide to selling potions: The more the efficacies and characteristics of your potions can fulfill market demands, the greater your <color=#F39000>sales volume# will be and thus the greater your revenue.<br>During each operation cycle, Paimon will help <color=#F39000>record potion efficacies and characteristics that are in demand#. If you discover a potion with efficacies and characteristics that are even more suited to the current market, Paimon will update the record."
-            },
-            {
-                "I": "UI_Activity_AlchemySim_Sell_02",
-                "D": "When each operation cycle ends, your potion sales will be totaled up, with the financial assessment based on sales volume. Check your financial report to see if your potions are in tune with the market demand."
-            }
-        ],
-        "Y": 3,
-        "V": "4.5"
-    },
-    {
-        "_id": 13313,
-        "N": "Distributors",
-        "S": "Gameplay Tutorial",
-        "T": [
-            {
-                "I": "UI_Activity_AlchemySim_Dealer_01",
-                "D": "While the shop is operating, potion distributors who can help sell potions may drop in. These distributors will have clear requests for the <color=#F39000>efficacy and amounts# of potions they want.<br>Develop a distribution strategy with them and select <color=#F39000>two advantageous strategies# out of several to gain great benefits.<br><color=#F39000>As these distributors will not change their area of operations, these advantageous strategies will be fixed for each location.#<br>Analyze their sales and financial statements to see if your business tactics are working."
-            }
-        ],
-        "Y": 3,
-        "V": "4.5"
-    },
-    {
-        "_id": 13314,
-        "N": "Custom Orders",
-        "S": "Gameplay Tutorial",
-        "T": [
-            {
-                "I": "UI_Activity_AlchemySim_Order_01",
-                "D": "Special guests will sometimes drop by during an operation cycle. Concoct potions in accordance with their orders, and you might be able to help them out..."
-            }
-        ],
-        "Y": 3,
-        "V": "4.5"
-    },
-    {
-        "_id": 13315,
-        "N": "Alchemy Exams",
-        "S": "Gameplay Tutorial",
-        "T": [
-            {
-                "I": "UI_Activity_AlchemySim_Exam_01",
-                "D": "Alchemy Exams are tests intended to assess your potioneering techniques. The exam is split into several stages that must be completed in sequence. You have 3 attempts for each stage. Additionally, <color=#F39000>potions produced during the exams will not be saved. You will instead be refunded the ingredients consumed during the exam#."
-            },
-            {
-                "I": "UI_Activity_AlchemySim_Exam_02",
-                "D": "Each test stage comes with its primary and secondary objective(s). <color=#F39000>Complete the primary objective to pass the test#, and complete the secondary objective(s) to increase your test rating. Test rewards are based on your rating.<br>If you fail the exam, you must wait a certain period before retaking the exam."
-            }
-        ],
-        "Y": 3,
-        "V": "4.5"
-    },
-    {
-        "_id": 13316,
-        "N": "Operations Handbook",
-        "S": "Gameplay Tutorial",
-        "T": [
-            {
-                "I": "UI_Activity_AlchemySim_Handbook_01",
-                "D": "Use your Operations Handbook to actively end the current operation cycle. Resting on Lisa's chair can also achieve the same result."
-            },
-            {
-                "I": "UI_Activity_AlchemySim_Handbook_02",
-                "D": "You can view the completion status of various tasks in the current cycle. Click the icons to track your objectives."
-            }
-        ],
-        "Y": 3,
-        "V": "4.5"
-    },
-    {
-        "_id": 13317,
-        "N": "Enhancing Potions",
-        "S": "Gameplay Tutorial",
-        "T": [
-            {
-                "I": "UI_Activity_AlchemySim_PotionUpgrade_01",
-                "D": "When certain conditions have been met, you can spend funds to improve your final potion products. <color=#F39000>Enhanced Potions can be sold for a higher price#, and the potion's efficacy or special characteristics will not change."
-            }
-        ],
-        "Y": 3,
-        "V": "4.5"
-    },
-    {
-        "_id": 13323,
-        "N": "Accelerated Cultivation",
-        "S": "Gameplay Tutorial",
-        "T": [
-            {
-                "I": "UI_Activity_AlchemySim_Accelerate_01",
-                "D": "You can expend funds and consume special alchemical fertilizers to increase the rate at which your ingredients will mature, allowing you to directly obtain them.<br>The funds consumed will be decided by <color=#F39000>the amount of operational cycles remaining before the given ingredient would have matured#."
-            }
-        ],
-        "Y": 3,
-        "V": "4.5"
-    },
-    {
-        "_id": 13324,
-        "N": "The Great Fayz Reaction Debate",
-        "S": "Gameplay Tutorial",
-        "T": [
-            {
-                "I": "UI_Activity_AutoTimeStop_01",
-                "D": "After entering the Fayz Discursive Facility and starting the challenge, If you <color style='color:#FFCC33;'>cease movement or stop using skills#, you will automatically enter the <color style='color:#FFCC33;'>Time Dilation state#. After conducting any movement or trying to use a skill, time will flow normally again."
-            },
-            {
-                "I": "UI_Activity_AutoTimeStop_02",
-                "D": "During combat, you will accumulate Fayz Force over time. You will also obtain it from defeating opponents. Once your Fayz Force hits a certain value and you have <color style='color:#FFCC33;'>stopped all actions after unleashing certain skills#, Supersense Particles will appear on the field."
-            },
-            {
-                "I": "UI_Activity_AutoTimeStop_05",
-                "D": "Adjust your camera angle such that your character blocks the Particles from view to collect them and consume Fayz Force to use your Supersense Skill, and also obtain a random Fayz Furtherance. The maximum amount of Fayz Force that can be accumulated is sufficient to use the Supersense Skill <color style='color:#FFCC33;'>3# times. If you do not use a Supersense Skill for 50s, the DMG you deal will decrease precipitously."
-            }
-        ],
-        "Y": 3,
-        "V": "4.5"
-    },
-    {
-        "_id": 13325,
-        "N": "The Great Fayz Reaction Debate",
-        "S": "Gameplay Tutorial",
-        "T": [
-            {
-                "I": "UI_Activity_AutoTimeStop_03",
-                "D": "<color style='color:#FFCC33;'>Menacing Projectiles# and <color style='color:#FFCC33;'>Energizing Projectiles# will appear at intervals during the challenge. You will take DMG if hit by Menacing Projectiles, while Energizing Projectiles will grant you Fayz Force and increase your Verification Score."
-            }
-        ],
-        "Y": 3,
-        "V": "4.5"
-    },
-    {
-        "_id": 13326,
-        "N": "The Great Fayz Reaction Debate",
-        "S": "Gameplay Tutorial",
-        "T": [
-            {
-                "I": "UI_Activity_AutoTimeStop_04",
-                "D": "<color style='color:#FFCC33;'>Focus Foes# will appear at intervals during this challenge. Focus Foes will become normal opponents after some time, but defeating Focus Foes will grant more Fayz Force."
-            }
-        ],
-        "Y": 3,
-        "V": "4.5"
-    },
-    {
-        "_id": 13346,
-        "N": "Concoction Opportunities",
-        "S": "Gameplay Tutorial",
-        "T": [
-            {
-                "I": "UI_Activity_AlchemySim_Potion_04",
-                "D": "You will initially have 1 chance to concoct a potion each operation cycle. By using more ingredients when concocting a potion, you can gain more <color=#F39000>Alchemy Level Experience# and <color=#F39000>Potion Ingredient Experience#, and there is a chance to create an even stronger potion. Make good use of your opportunities to concoct potions!"
-            }
-        ],
-        "Y": 3,
-        "V": "4.5"
-    },
-    {
-        "_id": 13347,
-        "N": "Potion Efficacy, Grade, and Level",
-        "S": "Gameplay Tutorial",
-        "T": [
-            {
-                "I": "UI_Activity_AlchemySim_Potion_02",
-                "D": "When placing ingredients, you can cause the potion to gain <color=#F39000>efficacy# values of five different types, including Constitution and so on. When you finish concocting a potion, the efficacy value that is <color=#F39000>highest# will determine the potion's <color=#F39000>type# and <color=#F39000>grade#. There are four different potion grades: Beginner, Intermediate, Advanced, and Special, and this is the primary determinant of the <color=#F39000>sale price#."
-            },
-            {
-                "I": "UI_Activity_AlchemySim_Potion_03",
-                "D": "The efficacy value <color=#F39000>that was not sufficient to reach the next potion grade# will be converted to a <color=#F39000>potion level# of +0 to +10, <color=#F39000>increasing the sale price# of the potion. Increasing the Tuning Rate to over 100%, using a beautiful bottle, or receiving a Lucky Bonus can all increase the potion level."
-            }
-        ],
-        "Y": 3,
-        "V": "4.5"
-    },
-    {
-        "_id": 13348,
-        "N": "Potion Characteristics",
-        "S": "Gameplay Tutorial",
-        "T": [
-            {
-                "I": "UI_Activity_AlchemySim_Potion_05",
-                "D": "Different ingredients also have 10 different <color=#F39000>characteristics#, including Warm, Endurance, and so on. If 2 or more of the corresponding ingredients are added, the potion may also gain this characteristic. Initially, potions can have up to 2 characteristics."
-            }
-        ],
-        "Y": 3,
-        "V": "4.5"
-    },
-    {
-        "_id": 13349,
-        "N": "Combination Potions",
-        "S": "Gameplay Tutorial",
-        "T": [
-            {
-                "I": "UI_Activity_AlchemySim_Potion_06",
-                "D": "If the two highest efficacy values are <color=#F39000>of the same grade# and reach a certain standard, a Combination Potion will be produced. A Combination Potion will have <color=#F39000>two types of efficacy#, and though the sale price will not increase, it can more easily satisfy different market demands, increasing sales volume."
-            }
-        ],
-        "Y": 3,
-        "V": "4.5"
-    },
-    {
-        "_id": 13280,
-        "N": "Golden Carp's Leap",
-        "S": "Gameplay Tutorial",
-        "T": [
-            {
-                "I": "UI_CarpJumpBall_G_01",
-                "D": "You may glimpse wondrous pearls of water scattered in the wilds of Chenyu Vale that have absorbed errant adeptal energy and now float. Use the adeptal energy granted by Fujin to briefly transform into a Golden Carp Fish and enter them."
-            },
-            {
-                "I": "UI_CarpJumpBall_G_02",
-                "D": "Once you're inside the pearls of water, you can go anywhere you please, and you can hold the jump button to leave vertically."
-            },
-            {
-                "I": "UI_CarpJumpBall_G_03",
-                "D": "This way, you can cross over the mountains and forests with ease — just like the Golden Carp Fish in legends of yore!"
+                "I": "UI_DITutorial_RemusJapalura02",
+                "D": "Scylla will roam the ocean depths.<br>When you are exploring the Sea of Bygone Eras, he will move @according to the body of water you are in#."
             }
         ],
         "Y": 2,
-        "V": "4.4"
+        "V": "4.6"
     },
     {
-        "_id": 13279,
-        "N": "Wrathful Simulacrum",
+        "_id": 13329,
+        "N": "The Might of the Ancient \"Symphony\"",
         "S": "Gameplay Tutorial",
         "T": [
             {
-                "I": "UI_ShootingStatue_G_01",
-                "D": "Use the adeptal energy granted by Fujin on such peculiar stone statues to launch orbs of water in the shape of Golden Carp in the direction of your choice."
+                "I": "UI_DITutorial_RemusMagic01",
+                "D": "The enigmatic \"symphony\" seems to be from a now-destroyed civilization.<br>You can use its power to unleash @two types of soundwaves#."
             },
             {
-                "I": "UI_ShootingStatue_G_02",
-                "D": "It may be a stone carving, but for some reason, it looks rather annoyed. Curious...<br>No need to fret. These huffy-looking stone carvings won't truly get mad at you regardless of your choices."
+                "I": "UI_DITutorial_RemusMagic02",
+                "D": "Use the power of the \"Symphony\" to resonate with entities that react to the power of music.<br>@Press to activate a Pause Soundwave# and cause specific objects in the area to stop moving. Continuously @Hold to activate a Play Soundwave#, which will cause specific objects in the area to start moving or reactivate entities affected by a @Pause Soundwave#."
+            },
+            {
+                "I": "UI_DITutorial_RemusMagic03",
+                "D": "@Special musical notes# float above objects that can be influenced by the power of the \"symphony.\" When they resonate with specific soundwaves, the notes above them will also change.<br>Not all objects that can be influenced by music can resonate with different soundwaves. Most of them can only interact with a specific soundwave."
             }
         ],
         "Y": 2,
-        "V": "4.4"
+        "V": "4.6"
     },
     {
-        "_id": 13278,
-        "N": "Carefree Simulacrum",
+        "_id": 13342,
+        "N": "An Unpredictable Stage!",
         "S": "Gameplay Tutorial",
         "T": [
             {
-                "I": "UI_ClicheStatue_G_01",
-                "D": "A peculiar stone carving. Use the adeptal energy granted by Fujin to move these heavy-looking stone carvings with ease.<br>It may be a stone carving, but for some reason, it looks all too carefree. Curious, just what was it modeled after...?"
+                "I": "UI_DITutorial_RemusMural01",
+                "D": "After you load a Blank Score, you can activate the performance device to begin a glorious on-stage performance!"
             },
             {
-                "I": "UI_ClicheStatue_G_02",
-                "D": "Listen to their languid words and put them back in the correct places. But remember, not all the stone carvings will return to their original positions willingly."
+                "I": "UI_DITutorial_RemusMural02",
+                "D": "As you are performing, the stage will fire off Note Bubbles of different types.<br>If you can collect a certain number of Note Bubbles during this time, the performance will proceed normally."
+            },
+            {
+                "I": "UI_DITutorial_RemusMural03",
+                "D": "Use the power of the \"symphony\" by @Pressing to unleash a Pause Soundwave# and cause the Note Bubbles to stop moving, all the better for you to collect them.<br>While you are performing, you might encounter all sorts of unexpected situations. Find a way to conquer these challenges and complete your performance.<br>Once the giant ship Fortuna in the mural reaches its destination, your performance will have reached its perfect conclusion!"
+            },
+            {
+                "I": "UI_DITutorial_RemusMural04",
+                "D": "As the ship in the mural sails along, it will encounter storms, during which you must @collect Note Bubbles# to deploy a shield and weather the lightning. If the ship is sunk before it can deploy said shield, the performance will fail as well.<br>During a storm, the stage will also be subject to unpredictable thunderstrikes. Find a way to avoid them and complete the performance!"
             }
         ],
         "Y": 2,
-        "V": "4.4"
+        "V": "4.6"
     },
     {
-        "_id": 13277,
-        "N": "Flighty Simulacrum",
+        "_id": 13341,
+        "N": "A Mysterious Bookshelf Full of Grimoires?",
         "S": "Gameplay Tutorial",
         "T": [
             {
-                "I": "UI_RunBirdRun_G_01",
-                "D": "When you approach one of these peculiar stone carvings, you'll become light as a feather — Even a small hop can send you soaring to previously unattainable heights.<br>It may be a stone carving, but for some reason, it gives off a certain ineffable lightness. Curious, just what was it modeled after...?"
+                "I": "UI_DITutorial_RemusMagicBookshelf01",
+                "D": "You will sometimes find special bookshelves used to store grimoires within the castle.<br>Place the grimoires you find within the castle back onto the shelves to activate the musical power within."
+            },
+            {
+                "I": "UI_DITutorial_RemusMagicBookshelf02",
+                "D": "Use the power of the \"symphony\" to resonate with activated bookshelves. @Hold to unleash a Play Soundwave# that will cause the grimoires to fly off the shelves, and @Press to unleash a Pause Soundwave# that will stop them in mid-air.<br>If you can stop the grimoires in just the right positions, perhaps you can open the routes hidden behind the bookshelves..."
             }
         ],
         "Y": 2,
-        "V": "4.4"
+        "V": "4.6"
     },
     {
-        "_id": 13276,
-        "N": "Scenes of Flowing Lotuses",
+        "_id": 13340,
+        "N": "Mysterious Grimoires",
         "S": "Gameplay Tutorial",
         "T": [
             {
-                "I": "UI_LotusLight_G_01",
-                "D": "Use adeptal energy to light the Lotus Lamps strewn about the rivers.<br>Use the Lotus Lamps' auspicious light to @briefly# light nearby lotus lanterns."
+                "I": "UI_DITutorial_RemusMagicBook01",
+                "D": "Grimoires that have left their bookshelf and appear out of nowhere in the castle due to the discordant melody's influence.<br>Seize the opportunity and use the power of the \"symphony\" by @Pressing to unleash a Pause Soundwave# and stop them in mid-air."
             },
             {
-                "I": "UI_LotusLight_G_02",
-                "D": "Adeptal energy can be used to pack up a Lotus Lantern such that it can light all Lotus Lanterns in an area around you, or to place it at a suitable location."
-            },
-            {
-                "I": "UI_LotusLight_G_03",
-                "D": "If you can light all the lotus lanterns in a single area at once, something marvelous might happen..."
+                "I": "UI_DITutorial_RemusMagicBook02",
+                "D": "Pick the grimoires up and return them to the @special bookshelf# to perhaps activate some power within..."
             }
         ],
         "Y": 2,
-        "V": "4.4"
+        "V": "4.6"
     },
     {
-        "_id": 13275,
-        "N": "Jade Incense Cauldron",
+        "_id": 13339,
+        "N": "Washer Octopus",
         "S": "Gameplay Tutorial",
         "T": [
             {
-                "I": "UI_Incense_G_01",
-                "D": "Use adeptal energy to resonate with the Jade Cauldrons scattered throughout the mountains.<br>Use the adeptal energy contained within the Jade Cauldrons to @briefly light the censers on the path of the sacred veins#."
-            },
-            {
-                "I": "UI_Incense_G_02",
-                "D": "If you can light all the censers at once, something marvelous might happen..."
+                "I": "UI_DITutorial_RemusOctopus_01",
+                "D": "These underwater creatures have achieved a marvelous symbiosis with the conches left behind by an ancient civilization, and they constantly play ancient melodies.<br>They seem to come in various colors. You can resonate with the orange Washer Octopi by @Pressing to unleash a Pause Soundwave#. You cannot do so with blue ones, who must be interacted with by other means."
             }
         ],
         "Y": 2,
-        "V": "4.4"
+        "V": "4.6"
     },
     {
-        "_id": 13274,
-        "N": "\"Millennia of History Have Their Eyes on Us!\"",
+        "_id": 13338,
+        "N": "Wonderchime Flowers and Allochromatic Anemones",
         "S": "Gameplay Tutorial",
         "T": [
             {
-                "I": "UI_Building_G_01",
-                "D": "Use the adeptal energy granted by Fujin to restore the collapsed ancient ruins to some extent."
+                "I": "UI_DITutorial_RemusFansPlant_01",
+                "D": "A mysterious life form in the deep seas that consumes musical energies. The Allochromatic Anemones next to it are actually the organ by which it receives music.<br>@Hold to unleash a Play Soundwave# and change the direction the Allochromatic Anemones are facing."
             },
             {
-                "I": "UI_Building_G_02",
-                "D": "After taking a close look at the ruins, put each object back in the correct position and orientation."
+                "I": "UI_DITutorial_RemusFansPlant_02",
+                "D": "Allochromatic Anemones can receive music played by Washer Octopi. When Allochromatic Anemones receive music, Wonderchime Flowers will start to sway according to the rhythm.<br>The beat to which these flowers sway will change based on the music received."
             }
         ],
         "Y": 2,
-        "V": "4.4"
+        "V": "4.6"
     },
     {
-        "_id": 13273,
-        "N": "Miasma",
+        "_id": 13337,
+        "N": "The Auric Anglerfish!",
         "S": "Gameplay Tutorial",
         "T": [
             {
-                "I": "UI_YunqiBattle_G_01",
-                "D": "Since antiquity, an anomaly known as \"miasma\" has been endemic to the mountains and rivers of Chenyu Vale. If an ordinary person inadvertently inhales this gas, they will often suffer from headaches and chest pain for days."
-            },
-            {
-                "I": "UI_YunqiBattle_G_02",
-                "D": "Miasma may not be fatal to humans, but long-term exposure to it does affect wild animals and monsters, making them more violent than usual. The more powerful the monster, the more severe the effects.<br>Try defeating the @leader of the monsters#, before following the trail to the @source of the miasma# in the area and purifying it with adeptal energy."
+                "I": "UI_DITutorial_RemusLanternFish01",
+                "D": "The long-destroyed ancient civilization raised these memetic devices for some unknown purpose. Their mouths contain some unknown, valuable treasure.<br>When the sensors on their heads discover something amiss, their mouths will close tightly. If you wish to obtain the treasure, you could sneak up on them and @Press to unleash a Pause Soundwave at their tails# to force them to stop moving before grabbing your due reward..."
             }
         ],
         "Y": 2,
-        "V": "4.4"
+        "V": "4.6"
     },
     {
-        "_id": 13272,
-        "N": "",
+        "_id": 13336,
+        "N": "Swaying Eels in the Coral Reefs",
         "S": "Gameplay Tutorial",
         "T": [
             {
-                "I": "UI_ImmortalHairpin_G_03",
-                "D": "If placed correctly, the sacred spring gushing from the Jade Hairpin will touch the Spirit Orb on the stone Carp statue and reactivate it."
-            },
-            {
-                "I": "UI_YunqiBattle_G_01",
-                "D": "Since antiquity, an anomaly known as \"miasma\" has been endemic to the mountains and rivers of Chenyu Vale. If an ordinary person inadvertently inhales this gas, they will often suffer from headaches and chest pain for days."
+                "I": "UI_DITutorial_RemusEelCoralReefs01",
+                "D": "This sort of eel hides in the deep sea coral formations and is especially sensitive to musical melodies. When agitated by such, they will poke their heads out.<br>When @all their heads are sticking out#, @Press to unleash a Pause Soundwave# and cause them to be unable to duck back into the coral, leaving them bopping to the melody constantly..."
             }
         ],
         "Y": 2,
-        "V": "4.4"
+        "V": "4.6"
     },
     {
-        "_id": 13271,
-        "N": "Jade Cascade",
+        "_id": 13335,
+        "N": "Autoharmonic Reed Pipes",
         "S": "Gameplay Tutorial",
         "T": [
             {
-                "I": "UI_ImmortalHairpin_G_01",
-                "D": "Use the adeptal energy granted by Fujin to freely move the Jade Hairpin she left behind."
-            },
-            {
-                "I": "UI_ImmortalHairpin_G_02",
-                "D": "Move the Jade Hairpin to insert it into the right place."
-            },
-            {
-                "I": "UI_ImmortalHairpin_G_03",
-                "D": "If placed correctly, the sacred spring gushing from the Jade Hairpin will touch the Spirit Orb on the stone Carp statue and reactivate it."
+                "I": "UI_DITutorial_RemusTuner01",
+                "D": "An autoharmonic device built by an ancient civilization obsessed with music. It must be tuned to the correct mode using the power of the \"symphony.\"<br>@As you Hold and unleash Play Soundwaves#, the soundboard will keep sliding. @Release# to cause it to point at the specific note. This will allow you to change the tuning.<br>Once a set of Autoharmonic Reed Pipes have been appropriately tuned, the note floating above them will change. As to what the correct note is, you might be able to find clues nearby..."
             }
         ],
         "Y": 2,
-        "V": "4.4"
+        "V": "4.6"
+    },
+    {
+        "_id": 13333,
+        "N": "Dragonborn-Suppressing Shackles",
+        "S": "Gameplay Tutorial",
+        "T": [
+            {
+                "I": "UI_DITutorial_RemusChainPillar01",
+                "D": "The three chains that bind Scylla are wrapped around three stone pillars. Use the power of the \"symphony\" and @Hold to unleash a Play Soundwave# that will remove them.<br>Due to the lengthy passage of time, the stone pillars will sometimes become overgrown with vines, making them unable to resonate with the \"symphony.\" Remove the vines first, and then remove the chains."
+            }
+        ],
+        "Y": 2,
+        "V": "4.6"
+    },
+    {
+        "_id": 13332,
+        "N": "Resonant Anemone",
+        "S": "Gameplay Tutorial",
+        "T": [
+            {
+                "I": "UI_DITutorial_RhythmAnemone01",
+                "D": "This marvelous marine creature can resonate with the tune played by the Washer Octopus. It will enter a @resonant state# when continuously affected by music.<br>Use the power of the \"symphony\" to change the movement state of the Washer Octopus such that it can affect a nearby Resonant Anemone."
+            }
+        ],
+        "Y": 2,
+        "V": "4.6"
+    },
+    {
+        "_id": 13327,
+        "N": "A Shining, Talking Cat?",
+        "S": "Gameplay Tutorial",
+        "T": [
+            {
+                "I": "UI_DITutorial_RemusCat01",
+                "D": "Follow \"Osse\" and explore the ancient realm that lies beneath the deep waters!"
+            },
+            {
+                "I": "UI_DITutorial_RemusCat02",
+                "D": "While adventuring with \"Osse,\" you can @talk# to him at any time to get additional information.<br>Don't forget to @pet# him from time to time, alright?"
+            }
+        ],
+        "Y": 2,
+        "V": "4.6"
+    },
+    {
+        "_id": 7012,
+        "N": "Nightwind Horn",
+        "S": "Gadgets",
+        "T": [
+            {
+                "I": "UI_Tutorial_FrenchHorn_01",
+                "D": "During your performance, you can hold the note button to cause the Nightwind Horn to play a long note."
+            }
+        ],
+        "Y": 2,
+        "V": "4.6"
+    },
+    {
+        "_id": 2149,
+        "N": "Praetorian Golem",
+        "S": "New Entry",
+        "T": [
+            {
+                "I": "UI_Tutorial_207",
+                "D": "An ancient golem infused with will that uses its resilient marble body in battle. Use @methods suited to dealing with Geo# to effectively defeat its defenses."
+            }
+        ],
+        "Y": 1,
+        "V": "4.6"
+    },
+    {
+        "_id": 2148,
+        "N": "Legatus Golem",
+        "S": "New Entry",
+        "T": [
+            {
+                "I": "UI_Tutorial_208",
+                "D": "This ancient Legatus Golem uses its sturdy marble body to defend against attack while using music and searing flames to obliterate its foes. Use @methods suited to dealing with Geo# to break through its defenses. Apart from this, it will also set up resonators in combat that will assist its attacks. @Destroy these resonators# to deplete its shielding effectively."
+            }
+        ],
+        "Y": 1,
+        "V": "4.6"
+    },
+    {
+        "_id": 13318,
+        "N": "Specially-Shaped Saurian Search",
+        "S": "Gameplay Tutorial",
+        "T": [
+            {
+                "I": "UI_Activity_EffigyV5_01",
+                "D": "In the Specially-Shaped Saurian Search, you can speak to Ranjit and engage in challenges of varying difficulty. Ranjit will provide you with Negotiation Strategies that can be of great help in combat.<br>On @Fearless# difficulty, you can even @adjust your Negotiation Strategies#. @Decreasing the number of Strategies# will increase the difficulty of challenges."
+            },
+            {
+                "I": "UI_Activity_EffigyV5_03",
+                "D": "The various Negotiation Strategies are divided into Active Strategies and Long-Term Strategies. The former can be activated by you at the appropriate time. Additionally, your opponent's @HP and Level# can also change based on the @number of Negotiation Strategies# you have selected."
+            },
+            {
+                "I": "UI_Activity_EffigyV5_02",
+                "D": "Complete different challenges at different difficulties to obtain the corresponding ratings and rewards."
+            },
+            {
+                "I": "UI_Activity_EffigyV5_04",
+                "D": "You can invite a maximum of one other player to do the challenge in Co-Op Mode. The results of the challenge will be recorded for both players."
+            }
+        ],
+        "Y": 3,
+        "V": "4.6"
+    },
+    {
+        "_id": 13319,
+        "N": "Trillion Trinket Trawl",
+        "S": "Gameplay Tutorial",
+        "T": [
+            {
+                "I": "UI_Activity_GreatFESV2_DecoCollect_01",
+                "D": "Follow Dvorak's checklist by defeating specific monsters, collecting designated Teyvat regional specialties, or using the photo-taking function to take pictures of specific targets to obtain the corresponding venue decorations."
+            },
+            {
+                "I": "UI_Activity_GreatFESV2_DecoCollect_02",
+                "D": "You can go to <color style='color:#FFCC33;'>Dvorak# to decorate the venue and make it more complete."
+            }
+        ],
+        "Y": 3,
+        "V": "4.6"
+    },
+    {
+        "_id": 13320,
+        "N": "A Meeting of Melodies",
+        "S": "Gameplay Tutorial",
+        "T": [
+            {
+                "I": "UI_Activity_GreatFESV2_SheetRes_01",
+                "D": "During \"A Meeting of Melodies,\" you must choose the most suitable note from of a selection of notes to fit into the empty spaces of a track to match the hummed melody of the original song."
+            }
+        ],
+        "Y": 3,
+        "V": "4.6"
+    },
+    {
+        "_id": 13322,
+        "N": "Windtrace: Seekers and Strategy",
+        "S": "Gameplay Tutorial",
+        "T": [
+            {
+                "I": "UI_Activity_HideAndSeekV4_01",
+                "D": "During \"Windtrace: Seekers and Strategy,\" you can play as either a Rebel or a Hunter. The Hunter not only possesses faster Movement SPD and greatly decreased Stamina consumption, but can also use extremely powerful <color style='color:#FFCC33;'>Windward Arts# to seek out the opposition, expose disguises, and more.<br>As for the Rebels, they can use their <color style='color:#FFCC33;'>Windward Arts# to disguise themselves as specific objects on the map, place bait, or temporarily enter a concealed state."
+            },
+            {
+                "I": "UI_Activity_HideAndSeekV4_02",
+                "D": "The first time each Rebel is captured by a Hunter, they will be detained within a <color style='color:#FFCC33;'>\"Surveillance Zone\"# for a while.<br>Other Rebels can also approach the <color style='color:#FFCC33;'>Surveillance Zone# and help their imprisoned comrade escape.<color style='color:#FFCC33;'>#<br>When a Rebel who has been imprisoned before is once again captured, that Rebel will be eliminated from the match."
+            },
+            {
+                "I": "UI_Activity_HideAndSeekV4_03",
+                "D": "There will be 6 <color style='color:#FFCC33;'>Signaling Devices# in each Contested zone.<br>Rebels cannot be disguised or concealed when close to a Signaling Device's repair zone. Rebels must repair these devices while avoiding the Hunter's pursuit.<br>The Hunter must stop the Rebels from repairing these devices, or simply eliminate all the Rebels."
+            },
+            {
+                "I": "UI_Activity_HideAndSeekV4_04",
+                "D": "When a Rebel is repairing a Signaling Device, the device being repaired will enter the <color style='color:#FFCC33;'>High-Speed Signaling# state at regular times. In this state, the device will give off a light that everyone can see, which will be marked on the minimap.<br>A Signaling Device can be repaired by more than one Rebel."
+            },
+            {
+                "I": "UI_Activity_HideAndSeekV4_05",
+                "D": "The Rebels will win if they repair 4 Signaling Devices <color style='color:#FFCC33;'>within the time limit#.<br>If the Signaling Devices are not repaired in time, the <color style='color:#FFCC33;'>Hunter will be victorious#.<br><color style='color:#FFCC33;'>If no Rebels on the field can operate freely, e.g. all the Rebels have been captured or eliminated, the Hunter will be earn an early victory.#"
+            },
+            {
+                "I": "UI_Activity_HideAndSeekV4_06",
+                "D": "In this wave of \"Windtrace: Seekers and Strategy,\" you can play alone or matchmake with other friends to obtain Windtrace Coins. If you play a matchmade game with up to 2 other friends, you will all placed on the Rebel team.<br>Once you have obtained a certain amount of these coins, you can unlock various rewards.<br>If you have a match using a pre-made group of four players or have reached the current coin limit, playing will not net you any more Windtrace Coins."
+            }
+        ],
+        "Y": 3,
+        "V": "4.6"
+    },
+    {
+        "_id": 13328,
+        "N": "Xtreme Carnival Ensemble",
+        "S": "Gameplay Tutorial",
+        "T": [
+            {
+                "I": "UI_Activity_GreatFesV2_MUG_BASIC_01",
+                "D": "During the performance, different notes will appear on the screen. When a note falls on the Decision Line, strike the Decision Line to score points. The amount of points scored will vary depending on the timing of your stroke."
+            },
+            {
+                "I": "UI_Activity_GreatFesV2_MUG_BASIC_02",
+                "D": "A long note is represented by a long strip of light. Hold the button to play the note, then release after the light strip disappears to score points."
+            },
+            {
+                "I": "UI_Activity_GreatFesV2_MUG_BASIC_04",
+                "D": "The instrument used and the interface theme will be \"based on the music\" by default. You can go to the Settings menu to change instruments or interface theme."
+            }
+        ],
+        "Y": 3,
+        "V": "4.6"
+    },
+    {
+        "_id": 13331,
+        "N": "Ancient Autoharmonic Music Box",
+        "S": "Gameplay Tutorial",
+        "T": [
+            {
+                "I": "UI_DITutorial_RemusMusicBox01",
+                "D": "An autoharmonic music box built using some unknown means by an ancient theater troupe that once gathered in the castle. It can be used to read musical scores left behind by an ancient civilization.<br>Place the ancient musical scores you find within it to play the corresponding musical movements."
+            },
+            {
+                "I": "UI_DITutorial_RemusMusicBox02",
+                "D": "After you have played the pieces, you can use the music box to play the corresponding music.<br>Each performance will net you valuable rewards."
+            }
+        ],
+        "Y": 3,
+        "V": "4.6"
+    },
+    {
+        "_id": 13321,
+        "N": "Vibro-Crystal Harmonics Methods and Principles",
+        "S": "Gameplay Tutorial",
+        "T": [
+            {
+                "I": "UI_Activity_CrystalLink_03",
+                "D": "As the challenge proceeds, @successfully triggering the harmonic response between Transmitter and Receiver Crystals# will accrue Harmonic Points. When these points reach a certain amount, the Harmonic Strength will increase, granting characters combat buffs: @all party members' CRIT DMG will be increased#. However, if you do not trigger a harmonic response within a certain time period, the Harmonic Strength you have gained will fade..."
+            },
+            {
+                "I": "UI_Activity_CrystalLink_04",
+                "D": "During this challenge, you must @defeat opponents that constantly emerge to obtain points within the allotted time#. Once the challenge ends, you will gain different insignias based on the number of points you gained."
+            }
+        ],
+        "Y": 3,
+        "V": "4.6"
+    },
+    {
+        "_id": 13350,
+        "N": "Vibro-Crystal Harmonics Methods and Principles",
+        "S": "Gameplay Tutorial",
+        "T": [
+            {
+                "I": "UI_Activity_CrystalLink_01",
+                "D": "During the \"Vibro-Crystal Applications\" event, you must split your characters into @2 parties# for the challenge. Before you start combat, you may equip each party with a Vibro-Crystal Harmonics Schema. Combine @Transmitter Crystals and Receiver Crystals to obtain different combat buffs.#"
+            },
+            {
+                "I": "UI_Activity_CrystalLink_02",
+                "D": "@Each Transmitter Crystal can only project its radiation upon one Receiver Crystal, but each Receiver can receive transmissions from 3 Transmitters.# Using different Transmitter Crystals to trigger Receivers will increase their effects. Check the Vibro-Crystal Harmonics description to see the extent to which these buffs may extend."
+            },
+            {
+                "I": "UI_Activity_CrystalLink_03",
+                "D": "As the challenge proceeds, @successfully triggering the harmonic response between Transmitter and Receiver Crystals# will accrue Harmonic Points. When these points reach a certain amount, the Harmonic Strength will increase, granting characters combat buffs: @all party members' CRIT DMG will be increased#. However, if you do not trigger a harmonic response within a certain time period, the Harmonic Strength you have gained will fade..."
+            },
+            {
+                "I": "UI_Activity_CrystalLink_04",
+                "D": "During this challenge, you must @defeat opponents that constantly emerge to obtain points within the allotted time#. Once the challenge ends, you will gain different insignias based on the number of points you gained."
+            }
+        ],
+        "Y": 3,
+        "V": "4.6"
+    },
+    {
+        "_id": 13351,
+        "N": "Specially-Shaped Saurian Search",
+        "S": "Gameplay Tutorial",
+        "T": [
+            {
+                "I": "UI_Activity_EffigyV5_05",
+                "D": "You can @configure your party# before the battle begins during a challenge. When you enter battle, all party members will be revived, and @their HP and Elemental Energy will be restored#. Additionally, you can @adjust your Negotiation Strategies# before entering combat."
+            },
+            {
+                "I": "UI_Activity_EffigyV5_06",
+                "D": "Press the button on the@ left side of the minimap# to check for @challenge details# and information on the @Negotiation Strategies# you are currently using."
+            }
+        ],
+        "Y": 3,
+        "V": "4.6"
     },
     {
         "_id": 2147,
@@ -799,27 +459,6 @@ var _tut_1 = [
         ],
         "Y": 1,
         "V": "4.4"
-    },
-    {
-        "_id": 13256,
-        "N": "The Tower of Ipsissimus's Optical Couplers",
-        "S": "Gameplay Tutorial",
-        "T": [
-            {
-                "I": "UI_FontaineTutorial_GearLauncher_01",
-                "D": "This tower contains highly specialized active machines and Eliphas Beam Emitters. The roofs of some floors will contain @beam-emitting assemblies# that you can @turn# using the corresponding mechanical valves."
-            },
-            {
-                "I": "UI_FontaineTutorial_GearLauncher_02",
-                "D": "The matching item to this is a specially designed beam receptor. As the name suggests, it will only be activated after it @absorbs a beam#."
-            },
-            {
-                "I": "UI_FontaineTutorial_GearLauncher_03",
-                "D": "The wheeled assembly carrying the custom beam emitter can use mechanical means to adjust its @horizontal position#."
-            }
-        ],
-        "Y": 2,
-        "V": "0.0"
     },
     {
         "_id": 12091,
@@ -1127,7 +766,7 @@ var _tut_1 = [
         "T": [
             {
                 "I": "UI_Tutorial_199",
-                "D": "An elite Fatui special agent who can manipulate Anemo in battle. In combat, they will use the Hunt Down skill to attach a Life Bond to characters they hit. While Life Bond is active, the character will take continuous DMG, and Hunt Down will deal more DMG to them."
+                "D": "An elite Fatui special agent who can manipulate Anemo in battle. In combat, they will use the Hunt Down skill to attach a Bond of Life to characters they hit. While Bond of Life is active, the character will take continuous DMG, and Hunt Down will deal more DMG to them."
             }
         ],
         "Y": 1,
@@ -1140,7 +779,7 @@ var _tut_1 = [
         "T": [
             {
                 "I": "UI_Tutorial_200",
-                "D": "An elite Fatui special agent who can manipulate Cryo in battle. In combat, they will use the Hunt Down skill to attach a Life Bond to characters they hit. While Life Bond is active, the character will take continuous DMG, and Hunt Down will deal more DMG to them."
+                "D": "An elite Fatui special agent who can manipulate Cryo in battle. In combat, they will use the Hunt Down skill to attach a Bond of Life to characters they hit. While Bond of Life is active, the character will take continuous DMG, and Hunt Down will deal more DMG to them."
             }
         ],
         "Y": 1,
@@ -1154,32 +793,6 @@ var _tut_1 = [
             {
                 "I": "UI_Tutorial_198",
                 "D": "A machine created from the union between Fontaine's intricate device and special energy technologies. Based on whether it's imbued with @ousia or pneuma# energy, the machine will operate differently in battle. When either energy is annihilated upon being @attacked by its opposite#, an Overloaded state will be induced, causing the machine to lose energy and its combat capabilities."
-            }
-        ],
-        "Y": 1,
-        "V": "0.0"
-    },
-    {
-        "_id": 2138,
-        "N": "Emperor of Fire and Iron",
-        "S": "New Entry",
-        "T": [
-            {
-                "I": "UI_Tutorial_197",
-                "D": "An Armored Crablord that has survived for countless eons and surpassed almost all other Fontemer Aberrants. The @twin molten horns# located high up on its body are @Pyro-aligned# organs that can unleash more vicious elemental attacks and grant it even stronger defensive capabilities. When the Armored Crablord unleashes certain attacks, its twin molten horns are @closer to the ground#. This provides for a great opportunity to use @Elemental Reactions# to remove the Pyro element within."
-            }
-        ],
-        "Y": 1,
-        "V": "0.0"
-    },
-    {
-        "_id": 2137,
-        "N": "Cherubic Sea Hare",
-        "S": "New Entry",
-        "T": [
-            {
-                "I": "UI_Tutorial_196",
-                "D": "An aquatic life form that has embarked on a unique evolutionary track due to Fontaine's environmental factors. When under the effects of @Cryo#, it can unleash fiercer elemental attacks and possesses stronger defensive capabilities. If you use @Elemental Reactions# to remove its Elemental Shield, things should be easier to handle."
             }
         ],
         "Y": 1,

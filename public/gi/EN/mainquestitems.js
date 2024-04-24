@@ -492,6 +492,26 @@ var _reward = {
         "202": 30000,
         "104013": 6
     },
+    "174194": {
+        "102": 300,
+        "201": 40,
+        "202": 30000,
+        "104003": 2,
+        "104013": 3
+    },
+    "174195": {
+        "102": 250,
+        "201": 30,
+        "202": 30000,
+        "104003": 2
+    },
+    "174196": {
+        "102": 350,
+        "201": 40,
+        "202": 30000,
+        "104003": 4,
+        "104013": 4
+    },
     "172155": {
         "102": 300,
         "201": 40,
@@ -834,6 +854,38 @@ var _reward = {
         "363349": 1,
         "104003": 4,
         "104013": 8
+    },
+    "113035": {
+        "102": 400,
+        "202": 31125,
+        "104003": 4,
+        "104013": 7
+    },
+    "113036": {
+        "102": 400,
+        "202": 31125,
+        "104003": 4,
+        "104013": 7
+    },
+    "113037": {
+        "102": 500,
+        "202": 38100,
+        "104003": 4,
+        "104013": 8
+    },
+    "113038": {
+        "102": 500,
+        "202": 38100,
+        "104003": 4,
+        "104013": 8
+    },
+    "113039": {
+        "102": 400,
+        "201": 60,
+        "202": 31125,
+        "104330": 5,
+        "104003": 4,
+        "104013": 7
     },
     "111000": {
         "102": 175,
@@ -2140,6 +2192,18 @@ var _reward = {
         "104002": 2,
         "104001": 4
     },
+    "140157": {
+        "201": 30,
+        "172": 80,
+        "202": 50000,
+        "104003": 5
+    },
+    "140158": {
+        "201": 40,
+        "172": 80,
+        "202": 50000,
+        "104003": 5
+    },
     "173000": {
         "102": 200,
         "201": 30,
@@ -2821,6 +2885,33 @@ var _reward = {
         "363364": 1,
         "104003": 5,
         "104013": 10
+    },
+    "114023": {
+        "102": 550,
+        "202": 38100,
+        "104003": 4,
+        "104013": 8
+    },
+    "114024": {
+        "102": 450,
+        "202": 31125,
+        "104003": 4,
+        "104013": 7
+    },
+    "114025": {
+        "102": 450,
+        "202": 31125,
+        "104003": 4,
+        "104013": 7
+    },
+    "114026": {
+        "102": 550,
+        "201": 60,
+        "202": 38100,
+        "104345": 5,
+        "361510": 1,
+        "104003": 4,
+        "104013": 8
     },
     "112000": {
         "102": 350,
@@ -3547,6 +3638,17 @@ var _reward = {
         "201": 60,
         "202": 30000
     },
+    "174183": {
+        "102": 250,
+        "201": 30,
+        "202": 30000,
+        "104003": 2
+    },
+    "174184": {
+        "102": 200,
+        "201": 30,
+        "202": 35000
+    },
     "141210": {
         "201": 60,
         "104003": 3,
@@ -3923,6 +4025,14 @@ var _reward_p = {
         "104003": "5",
         "104013": "10"
     },
+    "29002": {
+        "102": "550",
+        "201": "60",
+        "202": "38100",
+        "104345": "5",
+        "104003": "4",
+        "104013": "8"
+    },
     "40201": {
         "201": "60",
         "202": "20000",
@@ -3966,7 +4076,8 @@ var _reward_p = {
         "202": "20000",
         "104002": "2",
         "104001": "4"
-    }
+    },
+    "174196": {}
 }
 
 var _material = {
@@ -4046,6 +4157,16 @@ var _material = {
             "Obtained from the \"Thelxie's Fantastic Adventures\" Event"
         ],
         "Icon": "UI_ItemIcon_166"
+    },
+    "172": {
+        "_id": 172,
+        "R": 3,
+        "Name": "Iridescence Tour Tickets",
+        "Desc": "A mysterious ticket that symbolizes the spirit of rock 'n' roll. It appears able to grant its holder hot-blooded passion...<br>You can exchange this for valuable rewards during the \"Iridescent Arataki Rockin' for Life Tour de Force of Awesomeness,\" and send an invitation to an important companion...",
+        "Src": [
+            "Obtained from the \"Iridescent Arataki Rockin' for Life Tour de Force of Awesomeness\""
+        ],
+        "Icon": "UI_ItemIcon_172"
     },
     "201": {
         "_id": 201,
@@ -4895,6 +5016,12 @@ var _material = {
         "Name": "Cleverly Crafted Cauldron: Potion Plans Aplenty",
         "Desc": "A key device in the alchemy store that, with the expertise lent by Albedo and Sucrose, maintains a magnificent appearance and all the functionality of an alchemy cauldron while being more user-friendly (especially to less experienced alchemists) and more internally spacious, allowing for mass production to take place. This is the gift the Honorary Knight received in thanks for their aid in managing the alchemy store.<br>It is said that this cauldron's greatest advantage is the rate at which it can accelerate the fusion and transmutation of ingredients, thus shortening the potion manufacturing cycle. However, this also makes it unsuited as a tea-making or cooking implement. After all, you wouldn't call a bottle of highly concentrated ingredients a gourmet meal... would you?",
         "Icon": "UI_Homeworld_Ani_Exterior_Md_Decoration_Prop_Ljtai_01",
+        "Type": 3
+    },
+    "361510": {
+        "Name": "Wall-Hearth: \"The Firewood that Banishes the Dark\"",
+        "Desc": "A stately fireplace, most elegant and gorgeous, similar to the one used in the House of the Hearth.<br>It is said that some ancient legends hold a hearth to be the symbol of \"home,\" not only providing protection for children at night, but also providing a path to a new life.<br>Though... Even if the fire has gone out, the children have now grown strong enough to protect themselves.",
+        "Icon": "UI_Homeworld_Interior_Fd_Decoration_Prop_Fireplace_01_Lod0",
         "Type": 3
     }
 }

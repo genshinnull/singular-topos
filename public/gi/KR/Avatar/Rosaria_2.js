@@ -138,28 +138,28 @@ var _AvatarFetterConfig_ = {
                 "Title": "우리에 대해 · 기도",
                 "Content": "기도하자. 신이나 다른 사람을 위해서가 아닌 자신을 위해서 말이야",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "호감도 Lv.6 달성 후 개방"
                 ]
             },
             {
                 "Title": "우리에 대해 · 전투",
                 "Content": "무리하지 말고 도움이 필요하면 날 불러",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "호감도 Lv.6 달성 후 개방"
                 ]
             },
             {
                 "Title": "「신의 눈」에 대해…",
                 "Content": "「신의 눈」은 실력의 증명이자 살아남았다는 훈장이기도 해…. 글쎄? 좋은 건 항상 양면성이 있기 마련이지. 「신의 눈」이 뭔지 단정 짓지 않을 거야. 나와는 서로를 증명하는 관계일 뿐이니까",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "호감도 Lv.4 달성 후 개방"
                 ]
             },
             {
                 "Title": "하고 싶은 이야기…",
                 "Content": "기분 좋아지는 얘기… 아, 만일일 뿐이지만 언젠가 해결할 수 없는 난관에 부딪히게 돼도 그게 인생의 끝이라고 생각하지 마. 누군가 널 그 곤경에서 꺼내줄지도 모르잖아?",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "호감도 Lv.4 달성 후 개방"
                 ]
             },
             {
@@ -171,70 +171,70 @@ var _AvatarFetterConfig_ = {
                 "Title": "다이루크에 대해…",
                 "Content": "딱 보면 알잖아? 그 부잣집 도련님은 보통 내기가 아니야. 자신을 드러내지 않고, 자신감 넘치면서… 위험한 기운이 맴돌지",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "호감도 Lv.4 달성 후 개방"
                 ]
             },
             {
                 "Title": "케이아에 대해…",
                 "Content": "케이아는 술에 취해야만 본 모습이 드러나. 말만 번지르르한 건 그의 보호색인 셈이지. 하, 아무리 연기해도 다 보여. 너도 그가 취한 모습을 한번 봐야 해",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "호감도 Lv.4 달성 후 개방"
                 ]
             },
             {
                 "Title": "벤티에 대해…",
                 "Content": "그 음유시인한텐 아주 특별한 기운이 있어…. 아직 단정 지을 순 없지만, 다른 시민들과는 뭔가 다른 것 같아",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "호감도 Lv.4 달성 후 개방"
                 ]
             },
             {
                 "Title": "바바라에 대해…",
                 "Content": "바바라는 계속 내 옆에 붙어서 예배드리고 성가대에 서라고 안달이야. 설마 빅토리아가 보낸 건가?",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "호감도 Lv.4 달성 후 개방"
                 ]
             },
             {
                 "Title": "진에 대해…",
                 "Content": "본인의 일 말고도 남의 뒤치다꺼리까지 하다니. 존경스러운 여자야",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "호감도 Lv.4 달성 후 개방"
                 ]
             },
             {
                 "Title": "알베도에 대해…",
                 "Content": "그는 마치 낡은 방에 걸려 있는 유화 그림 같아…. 무게감 있고, 신비롭고, 속을 들여다볼 수 없지. 사연 있는 사람을 싫어하진 않아",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "호감도 Lv.4 달성 후 개방"
                 ]
             },
             {
                 "Title": "리사에 대해…",
                 "Content": "근무 중에 게으름 피우는 사람은 싫어. 하지만 정시 퇴근하고 싶어하는 그녀의 마음은 이해가 돼",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "호감도 Lv.4 달성 후 개방"
                 ]
             },
             {
                 "Title": "클레에 대해…",
                 "Content": "사건 사고를 몰고 다니는 아이야. 귀여운 사고뭉치긴 하지만",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "호감도 Lv.4 달성 후 개방"
                 ]
             },
             {
                 "Title": "바르카에 대해…",
                 "Content": "좋은 뜻인 건 알지만, 영감처럼 잔소리가 심해. 그 녀석, 자기 사람들은 엄청 챙긴다니까",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "호감도 Lv.4 달성 후 개방"
                 ]
             },
             {
                 "Title": "아버지에 대해…",
                 "Content": "아버지? 정말 괴리감이 느껴지는 단어네. 나한텐 없다고 할 수도, 한 명이 아니라고 할 수도 있지. 음? 그렇게 놀랄 일인가?",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "호감도 Lv.4 달성 후 개방"
                 ]
             },
             {
@@ -246,28 +246,28 @@ var _AvatarFetterConfig_ = {
                 "Title": "로자리아에 대해 알기 · 두 번째",
                 "Content": "신을 안 믿는다고 이상한 수녀는 아니야. 세상엔 돼지고기를 싫어하는 사냥꾼, 생선을 싫어하는 어부도 있잖아? 좋아하는 것만 할 수도, 싫어하는 걸 안 할 수도 없는게 바로 일이지",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 3"
+                    "호감도 Lv.3 달성 후 개방"
                 ]
             },
             {
                 "Title": "로자리아에 대해 알기 · 세 번째",
                 "Content": "한잔할래? 이건 올해 만든 민들레주야. 맛이 아주 좋아",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "호감도 Lv.4 달성 후 개방"
                 ]
             },
             {
                 "Title": "로자리아에 대해 알기 · 네 번째",
                 "Content": "몬드는 오래됐지만 어린 하얀 야수야. 누군가 보호해 줘야 할 만큼 오래됐지만, 아직 어려서 홀로서기는 할 수 없지. 오직 이런 곳만이 날 필요로 해. 이곳에선 다른 수녀들이 시민을 보살피는 것처럼 나도 몬드를 자유롭고 평안하게 보살필 수 있거든. 왜 하얀색이냐고? …내가 검은색이니까",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 5"
+                    "호감도 Lv.5 달성 후 개방"
                 ]
             },
             {
                 "Title": "로자리아에 대해 알기 · 다섯 번째",
                 "Content": "난 가끔 지난날들의 내가 존재하고 있음을 느껴…. 또 나 자신에게 기대해왔다는 것도… 너도 이런 느낌을 받은 적이 있을 거야. 그러니까 오늘날의 네가 전혀 다른 길을 가고 있더라도 절대 과거의 자신을 부정하지 마. 예전의 네가 오늘의 널 만든 거니까. 과거를 두려워 말고 용감하게 맞서봐",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "호감도 Lv.6 달성 후 개방"
                 ]
             },
             {
@@ -314,28 +314,28 @@ var _AvatarFetterConfig_ = {
                 "Title": "돌파의 느낌 · 기",
                 "Content": "음, 나쁘지 않네",
                 "Tips": [
-                    "Unlocks at ascension phase 1"
+                    "돌파 Lv.「1」 달성 후 개방"
                 ]
             },
             {
                 "Title": "돌파의 느낌 · 승",
                 "Content": "뭐 도와줄까? 지금 한가한데",
                 "Tips": [
-                    "Unlocks at ascension phase 2"
+                    "돌파 Lv.「2」 달성 후 개방"
                 ]
             },
             {
                 "Title": "돌파의 느낌 · 전",
                 "Content": "그래. 실력이 늘면 효율이 높아지니까",
                 "Tips": [
-                    "Unlocks at ascension phase 4"
+                    "돌파 Lv.「4」 달성 후 개방"
                 ]
             },
             {
                 "Title": "돌파의 느낌 · 결",
                 "Content": "전투와 살육에 능숙한 나도 이렇게 강한 힘은 처음이야…. 고마워",
                 "Tips": [
-                    "Unlocks at ascension phase 6"
+                    "돌파 Lv.「6」 달성 후 개방"
                 ]
             },
             {

@@ -625,6 +625,51 @@ var _codex = [
         "ID": 5,
         "Codex": [
             {
+                "Name": "지난 꿈의 종착점",
+                "Desc": "「난 꿈을 꿨다. 그 꿈에서는 평범한 인간도 자유로운 의지와 정해지지 않은 운명을 가질 수 있었지…」",
+                "Image": "UI_Codex_Scenery_FDJinSeDaTingYiCeng"
+            },
+            {
+                "Name": "조화의 투영",
+                "Desc": "「운명은 행복의 그림자를 언뜻 보여주시다가 파멸의 구렁텅이에 빠뜨리시는 경우가 비일비재하다」",
+                "Image": "UI_Codex_Scenery_FDBiHuaDongXue"
+            },
+            {
+                "Name": "안식을 찾은 전당",
+                "Desc": "「그들에게 영원한 휴식을 내려 주소서. 그들에게 영원한 빛을 내려 주소서」",
+                "Image": "UI_Codex_Scenery_FDJinSeDaTingErCeng"
+            },
+            {
+                "Name": "카피톨륨으로 향하는 계단",
+                "Desc": "눈부신 영혼 이슬은 한때 수로를 따라 북부의 대호수까지 이동해 정의와 행복을 높은 바다 전역에 퍼뜨렸다. 그것은 레무리아가 이루어낸 평화였고, 영광과 희망으로 가득 찬 아름다운 시대였다",
+                "Image": "UI_Codex_Scenery_FDJinSeHangDao"
+            },
+            {
+                "Name": "종소리만 남은 곳",
+                "Desc": "바다 밑에 가라앉은 암굴은 한때 번성했던 수도의 거대한 항구였다. 지난날의 종소리가 바닷물로 이루어진 장벽을 뚫어낼 수 있다면, 길 잃은 영혼은 고향으로 돌아가는 길을 찾을 수 있을지도 모른다",
+                "Image": "UI_Codex_Scenery_FDDaZhongDongXue"
+            },
+            {
+                "Name": "잠든 영원의 성",
+                "Desc": "「파도 밑에도 도성이 있사옵니다」",
+                "Image": "UI_Codex_Scenery_FDPoSuiDeHaiYuZhuView"
+            },
+            {
+                "Name": "고대 교단의 비밀 집회소",
+                "Desc": "그들은 수많은 비밀을 발견했지만, 답을 찾아내지는 못했다",
+                "Image": "UI_Codex_Scenery_FDJiaoShiYi"
+            },
+            {
+                "Name": "빛바랜 황금의 무대",
+                "Desc": "모든 위대함과 영광이 끝난 후, 악장을 잃은 악사는 그곳에서 다시는 돌아오지 않을 과거를 애도했다",
+                "Image": "UI_Codex_Scenery_FDXueYuanBiHua"
+            },
+            {
+                "Name": "페트리코의 아름다운 전설",
+                "Desc": "페트리코에는 아름다운 꿈과 감동적인 전설이 많지만, 그 어떤 것도 이 작은 마을의 평온한 삶을 바꾸지는 못했다.<br>바닷바람이 밤의 종소리를 실어 나를 때마다 마을 사람들은 이렇게 또다시 여유로운 하루가 지나갔음을 깨닫는다",
+                "Image": "UI_Codex_Scenery_FDPeiTeLiKeZhen"
+            },
+            {
                 "Name": "세계의 양수",
                 "Desc": "이것은 한때 다시 한번 모든 생물의 요람이 될 뻔했다",
                 "Image": "UI_Codex_Scenery_FDYuanShiTaiHai"

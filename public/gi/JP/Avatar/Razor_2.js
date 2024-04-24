@@ -133,14 +133,14 @@ var _AvatarFetterConfig_ = {
                 "Title": "武器について…",
                 "Content": "オレ、鉄の爪と雷の牙ある。お前を守る。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "好感度Lv.6後に解放"
                 ]
             },
             {
                 "Title": "「神の目」について…",
                 "Content": "「神の目」、師匠のおかげ。雷の牙で戦う、「ルピカ」守る。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "好感度Lv.4後に解放"
                 ]
             },
             {
@@ -157,58 +157,58 @@ var _AvatarFetterConfig_ = {
                 "Title": "リサについて…",
                 "Content": "師匠の雷、空黒くなる。怖い、強い。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4",
-                    "Complete \"The Meaning of Lupical\""
+                    "好感度Lv.4後に解放",
+                    "シナリオ「ルピカの意味」をクリアする"
                 ]
             },
             {
                 "Title": "バーバラについて…",
                 "Content": "バーバラ、キラキラの女の子。優しい。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "好感度Lv.4後に解放"
                 ]
             },
             {
                 "Title": "ディルックについて…",
                 "Content": "ディルック、赤い、黒い。冷たくて、熱い。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "好感度Lv.4後に解放"
                 ]
             },
             {
                 "Title": "ウェンティについて…",
                 "Content": "詩…うっ、よく分からない。よく分からないけど、「ルピカ」は気に入ってる。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "好感度Lv.4後に解放"
                 ]
             },
             {
                 "Title": "ベネットについて…",
                 "Content": "ベネット、口数が多い、一緒にいると、腹いっぱいにならない。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "好感度Lv.4後に解放"
                 ]
             },
             {
                 "Title": "クレーについて…",
                 "Content": "クレー、友達！友達だけど、困る。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4",
-                    "Complete \"The Meaning of Lupical\""
+                    "好感度Lv.4後に解放",
+                    "シナリオ「ルピカの意味」をクリアする"
                 ]
             },
             {
                 "Title": "ファルカについて · 知らない",
                 "Content": "ファルカ？知らない…",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "好感度Lv.4後に解放"
                 ]
             },
             {
                 "Title": "ファルカについて · 思い出",
                 "Content": "うん…ファルカは、名前だ。あの男、高く大きい。レザーの名前、鉄の爪、彼にもらった。ううっ…会いたい。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "好感度Lv.6後に解放"
                 ]
             },
             {
@@ -220,28 +220,28 @@ var _AvatarFetterConfig_ = {
                 "Title": "レザーを知る · 2",
                 "Content": "お前強い。狼と同じくらい強い。お前と狩りするの好き。収穫多い。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 3"
+                    "好感度Lv.3後に解放"
                 ]
             },
             {
                 "Title": "レザーを知る · 3",
                 "Content": "「ルピカ」は「狼の家」。違う、「狼の家族」。オレのルピカは森の中。彼ら、オレを守る。オレをルピカだと言った。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "好感度Lv.4後に解放"
                 ]
             },
             {
                 "Title": "レザーを知る · 4",
                 "Content": "オレにはルピカしかない。<br>でもルピカ、オレには4本の足がない。本物の狼じゃない。時々、悲しい。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 5"
+                    "好感度Lv.5後に解放"
                 ]
             },
             {
                 "Title": "レザーを知る · 5",
                 "Content": "お前と一緒に走るの楽しい、お前と一緒に狩りするの楽しい。お前と一緒にいる。オレは狼、オレは人間、関係ない。<br>お前は友達、お前はオレの「ルピカ」。オレ、お前も嬉しくあってほしい。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "好感度Lv.6後に解放"
                 ]
             },
             {
@@ -288,28 +288,28 @@ var _AvatarFetterConfig_ = {
                 "Title": "突破した感想 · 起",
                 "Content": "腕、太くなった…？",
                 "Tips": [
-                    "Unlocks at ascension phase 1"
+                    "突破段階「1」で解放"
                 ]
             },
             {
                 "Title": "突破した感想 · 承",
                 "Content": "ガルルル…爪研ぎ、牙を研ぐ、もっと強く！",
                 "Tips": [
-                    "Unlocks at ascension phase 2"
+                    "突破段階「2」で解放"
                 ]
             },
             {
                 "Title": "突破した感想 · 転",
                 "Content": "走る、狩る。足りない、だめ！もっと…強くなる！",
                 "Tips": [
-                    "Unlocks at ascension phase 4"
+                    "突破段階「4」で解放"
                 ]
             },
             {
                 "Title": "突破した感想 · 結",
                 "Content": "牙、爪、足。もっと強く、もっと力を…お前を守る！",
                 "Tips": [
-                    "Unlocks at ascension phase 6"
+                    "突破段階「6」で解放"
                 ]
             },
             {

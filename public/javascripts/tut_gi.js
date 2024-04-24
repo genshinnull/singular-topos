@@ -139,7 +139,12 @@ $(function () {
                                 img: function (k) {
                                     return imgpre + 'images/Tutorial/' + k.data.I + '.png'
                                 },
-                                class: 'tut_img'
+                                class: 'tut_img',
+                                event: {
+                                    error: function (d) {
+                                        $(d.sender).remove()
+                                    }
+                                }
                             },
                             {
                                 p: function (k) {

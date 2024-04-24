@@ -4,11 +4,15 @@ var _AchievementData = [
     {
         "_id": 0,
         "Data": {
-            "TotalNum": 1189,
+            "TotalNum": 1227,
             "Vers": [
                 {
                     "Name": "All",
                     "ID": ""
+                },
+                {
+                    "Name": "4.6",
+                    "ID": "4.6"
                 },
                 {
                     "Name": "4.5",
@@ -27,8 +31,8 @@ var _AchievementData = [
                     "ID": "4.2"
                 }
             ],
-            "TotalPrimo": 9095,
-            "TotalNumPre": 1186
+            "TotalPrimo": 9350,
+            "TotalNumPre": 1189
         }
     }
 ]
@@ -37,8 +41,8 @@ var _AchievementGroup = [
     {
         "_id": 0,
         "Name": "天地万象",
-        "Num": 641,
-        "Reward": 3665
+        "Num": 660,
+        "Reward": 3765
     },
     {
         "_id": 17,
@@ -159,6 +163,12 @@ var _AchievementGroup = [
         "Name": "挑戦者·8",
         "Num": 6,
         "Reward": 30
+    },
+    {
+        "_id": 49,
+        "Name": "挑戦者·9",
+        "Num": 6,
+        "Reward": 35
     },
     {
         "_id": 9,
@@ -321,6 +331,12 @@ var _AchievementGroup = [
         "Name": "沈玉の煌き",
         "Num": 13,
         "Reward": 145
+    },
+    {
+        "_id": 48,
+        "Name": "古海のラプソディア",
+        "Num": 13,
+        "Reward": 120
     }
 ]
 
@@ -761,6 +777,16 @@ var _Achievement = [
         "Name": "時間しか失うものがない",
         "Desc": "2つの日時計の秘密を解明する。",
         "Ver": "",
+        "Hidden": true,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
+        "_id": 84574,
+        "Group": 0,
+        "Name": "夢の廃墟の中で…",
+        "Desc": "「空想クラブ」の物語を見届ける。",
+        "Ver": "4.6",
         "Hidden": true,
         "Reward": 5,
         "Total": 1
@@ -3186,6 +3212,96 @@ var _Achievement = [
         "Total": 1
     },
     {
+        "_id": 82199,
+        "Group": 49,
+        "Name": "白の契約者",
+        "Desc": "一度の「召使」への挑戦で、命の契約が付与されている状態で一度も攻撃を受けずに「召使」を倒す。",
+        "Ver": "4.6",
+        "Hidden": false,
+        "Reward": 10,
+        "Total": 1
+    },
+    {
+        "_id": 82197,
+        "Group": 49,
+        "Name": "血に飽くなきそなたを…",
+        "Desc": "一度の「召使」への挑戦で、血汐の衝撃を4回発動する。",
+        "Ver": "4.6",
+        "Hidden": false,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
+        "_id": 82196,
+        "Group": 49,
+        "Name": "「吉の方角！」",
+        "Desc": "一度の挑戦で、山隠れの猊獣が風元素と水元素の仙力を集めている時に、元素反応を利用してダウンさせる。",
+        "Ver": "4.6",
+        "Hidden": false,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
+        "_id": 82195,
+        "Group": 49,
+        "Name": "鯨の腹の中にいた三夜",
+        "Desc": "幻形の攻撃に当たることなく鯨の腹から逃げ出す。",
+        "Ver": "4.6",
+        "Hidden": false,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
+        "_id": 82194,
+        "Group": 49,
+        "Name": "しるしなき封印呪縛",
+        "Desc": "未熟な水形タルパを吸収して強化状態に入った水形タルパを倒す。",
+        "Ver": "4.6",
+        "Hidden": false,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
+        "_id": 82193,
+        "Group": 49,
+        "Name": "劇場消防演習",
+        "Desc": "魔像レガトゥスが剣を振り上げて焔怒衝撃を放つ時、そのシールドを破壊する。",
+        "Ver": "4.6",
+        "Hidden": false,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
+        "_id": 82192,
+        "Group": 0,
+        "Name": "宴のあと",
+        "Desc": "凶月が見届ける中、血の色の宴を乗り越える。",
+        "Ver": "4.6",
+        "Hidden": true,
+        "Reward": 10,
+        "Total": 1
+    },
+    {
+        "_id": 82191,
+        "Group": 0,
+        "Name": "人は同じ過ちを…",
+        "Desc": "「遠距離戦ではこっちが有利ぃ…えっ？」",
+        "Ver": "4.6",
+        "Hidden": true,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
+        "_id": 82190,
+        "Group": 0,
+        "Name": "「私はレムリア人を恐れる…」",
+        "Desc": "「…楽器を持ってくるとしても。」",
+        "Ver": "4.6",
+        "Hidden": true,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
         "_id": 82189,
         "Group": 0,
         "Name": "氷と風の鼓動",
@@ -4962,6 +5078,156 @@ var _Achievement = [
         "Desc": "弓を使用し、空を飛んでいる鷹に命中する。",
         "Ver": "",
         "Hidden": false,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
+        "_id": 81487,
+        "Group": 0,
+        "Name": "Slow Homecoming",
+        "Desc": "ジュスティーノが故郷に帰るのを手伝う。",
+        "Ver": "4.6",
+        "Hidden": true,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
+        "_id": 81485,
+        "Group": 0,
+        "Name": "遅れてきたディアドコイ",
+        "Desc": "かの者の宿願は、あなたが果たせよ…",
+        "Ver": "4.6",
+        "Hidden": true,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
+        "_id": 81484,
+        "Group": 0,
+        "Name": "すべての道はレマに通ず",
+        "Desc": "時が止まった「永遠の都」を訪ねる。",
+        "Ver": "4.6",
+        "Hidden": true,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
+        "_id": 81483,
+        "Group": 0,
+        "Name": "Contra Mundum",
+        "Desc": "数千年もの間、封印されていたヴィシャップの王が目覚めた…",
+        "Ver": "4.6",
+        "Hidden": true,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
+        "_id": 81482,
+        "Group": 0,
+        "Name": "Misteriosa Forma Del Tiempo",
+        "Desc": "鐘の音に敬意を表す。",
+        "Ver": "4.6",
+        "Hidden": true,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
+        "_id": 81481,
+        "Group": 0,
+        "Name": "「旅人よ、行きて伝えよ、王城の人々に…」",
+        "Desc": "「我等かのことばに従いてここに伏すと…」",
+        "Ver": "4.6",
+        "Hidden": true,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
+        "_id": 81480,
+        "Group": 0,
+        "Name": "壁の上のオデッセイ",
+        "Desc": "色褪せた城の舞台演奏を完了させる。",
+        "Ver": "4.6",
+        "Hidden": true,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
+        "_id": 81479,
+        "Group": 0,
+        "Name": "十番目のムーサ",
+        "Desc": "「楽章」の力を手に入れる。",
+        "Ver": "4.6",
+        "Hidden": true,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
+        "_id": 81478,
+        "Group": 0,
+        "Name": "飼い主の本分",
+        "Desc": "「ウッスー」に新鮮な食べ物をあげる。",
+        "Ver": "4.6",
+        "Hidden": true,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
+        "_id": 81477,
+        "Group": 0,
+        "Name": "全然隠してないじゃん！",
+        "Desc": "ジュリアーノが残した四つの宝を探し集める。",
+        "Ver": "4.6",
+        "Hidden": true,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
+        "_id": 81476,
+        "Group": 0,
+        "Name": "「漂流の異邦人」",
+        "Desc": "失われた楽譜に再び日の目を見せる。",
+        "Ver": "4.6",
+        "Hidden": true,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
+        "_id": 81475,
+        "Group": 0,
+        "Name": "本に愛されている人間",
+        "Desc": "魔導書を使って色褪せた城にある全ての不思議な本棚を開放する。",
+        "Ver": "4.6",
+        "Hidden": true,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
+        "_id": 81474,
+        "Group": 0,
+        "Name": "吾は問う…汝は人なりや？",
+        "Desc": "初めて神出鬼没な魔導書を止まらせて拾う。",
+        "Ver": "4.6",
+        "Hidden": true,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
+        "_id": 81473,
+        "Group": 0,
+        "Name": "ヴィシャップ戦隊スキュラ",
+        "Desc": "初めてスキュラが召喚した激流に乗って目標地点に行く。",
+        "Ver": "4.6",
+        "Hidden": true,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
+        "_id": 81472,
+        "Group": 0,
+        "Name": "「シネアス」",
+        "Desc": "地方伝説·シネアスを倒す。",
+        "Ver": "4.6",
+        "Hidden": true,
         "Reward": 5,
         "Total": 1
     },
@@ -9206,6 +9472,136 @@ var _Achievement = [
         "Total": 1
     },
     {
+        "_id": 80327,
+        "Group": 48,
+        "Name": "諧律のカンティクル",
+        "Desc": "「諧律のカンティクル」をクリアする。",
+        "Ver": "4.6",
+        "Hidden": false,
+        "Reward": 10,
+        "Total": 1
+    },
+    {
+        "_id": 80326,
+        "Group": 48,
+        "Name": "大楽章の響き",
+        "Desc": "「古いオルゴール」のすべての楽章を奏でる。",
+        "Ver": "4.6",
+        "Hidden": false,
+        "Reward": 10,
+        "Total": 1
+    },
+    {
+        "_id": 80325,
+        "Group": 48,
+        "Name": "古海の冒険者",
+        "Desc": "ノストイ地区、往日の海での時間制限挑戦を{param0}個クリアする。",
+        "Ver": "4.6",
+        "Hidden": false,
+        "Reward": 20,
+        "Total": 24
+    },
+    {
+        "_id": 80324,
+        "Group": 48,
+        "Name": "古海の冒険者",
+        "Desc": "ノストイ地区、往日の海での時間制限挑戦を{param0}個クリアする。",
+        "Ver": "4.6",
+        "Hidden": false,
+        "Reward": 10,
+        "Total": 12
+    },
+    {
+        "_id": 80323,
+        "Group": 48,
+        "Name": "古海の冒険者",
+        "Desc": "ノストイ地区、往日の海での時間制限挑戦を{param0}個クリアする。",
+        "Ver": "4.6",
+        "Hidden": false,
+        "Reward": 5,
+        "Total": 6
+    },
+    {
+        "_id": 80322,
+        "Group": 48,
+        "Name": "古海のトレジャーハンター",
+        "Desc": "ノストイ地区、往日の海で宝箱を{param0}個開ける。",
+        "Ver": "4.6",
+        "Hidden": false,
+        "Reward": 20,
+        "Total": 120
+    },
+    {
+        "_id": 80321,
+        "Group": 48,
+        "Name": "古海のトレジャーハンター",
+        "Desc": "ノストイ地区、往日の海で宝箱を{param0}個開ける。",
+        "Ver": "4.6",
+        "Hidden": false,
+        "Reward": 10,
+        "Total": 60
+    },
+    {
+        "_id": 80320,
+        "Group": 48,
+        "Name": "古海のトレジャーハンター",
+        "Desc": "ノストイ地区、往日の海で宝箱を{param0}個開ける。",
+        "Ver": "4.6",
+        "Hidden": false,
+        "Reward": 5,
+        "Total": 30
+    },
+    {
+        "_id": 80317,
+        "Group": 48,
+        "Name": "金宮の導き",
+        "Desc": "ノストイ地区、往日の海で仙霊を{param0}体追いかけ、仙霊ノ庭を灯す。",
+        "Ver": "4.6",
+        "Hidden": false,
+        "Reward": 5,
+        "Total": 6
+    },
+    {
+        "_id": 80316,
+        "Group": 48,
+        "Name": "聖壇巡礼·古海のラプソディア",
+        "Desc": "フォンテーヌ地域にあるノストイ地区、往日の海の全ての地霊壇の封印を解除する。",
+        "Ver": "4.6",
+        "Hidden": false,
+        "Reward": 10,
+        "Total": 2
+    },
+    {
+        "_id": 80315,
+        "Group": 48,
+        "Name": "海から海へ",
+        "Desc": "フォンテーヌ地域にあるノストイ地区、往日の海の全てのワープポイントを開放する。",
+        "Ver": "4.6",
+        "Hidden": false,
+        "Reward": 5,
+        "Total": 23
+    },
+    {
+        "_id": 80314,
+        "Group": 48,
+        "Name": "永遠のサンフォニア",
+        "Desc": "フォンテーヌ地域の往日の海のマップを開放する。",
+        "Ver": "4.6",
+        "Hidden": false,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
+        "_id": 80313,
+        "Group": 48,
+        "Name": "我らが海",
+        "Desc": "フォンテーヌ地域のノストイ地区のマップを開放する。",
+        "Ver": "4.6",
+        "Hidden": false,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
         "_id": 80312,
         "Group": 47,
         "Name": "沈玉の祝福",
@@ -10653,7 +11049,7 @@ var _Achievement = [
         "Ver": "",
         "Hidden": false,
         "Reward": 5,
-        "Total": 46
+        "Total": 47
     },
     {
         "_id": 80160,

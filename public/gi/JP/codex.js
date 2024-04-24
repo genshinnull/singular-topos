@@ -95,7 +95,7 @@ var _codex = [
                 "Image": "UI_Codex_Scenery_LYXuanLianShan"
             },
             {
-                "Name": "遺された王山の威厳",
+                "Name": "王山の遺烈",
                 "Desc": "かつて、古華派が隆盛していた頃、各地の豪傑がここに集い、酒を飲み交わし、歌声が絶えず聞こえていた。そして現代、門派の名は衰退した。しかし、壮大な殿堂は依然としてここにそびえ立っており、「義侠」と呼ばれていた過去の歴史が刻まれている。",
                 "Image": "UI_Codex_Scenery_LYGuHuaPaiDaMen"
             },
@@ -624,6 +624,51 @@ var _codex = [
     {
         "ID": 5,
         "Codex": [
+            {
+                "Name": "往日の夢が終わる処",
+                "Desc": "「夢を見た。その夢では、凡人でも自由な意志と未定の運命を持っていた…」",
+                "Image": "UI_Codex_Scenery_FDJinSeDaTingYiCeng"
+            },
+            {
+                "Name": "諧律の影",
+                "Desc": "「運命は往々にして人々に幸せの影を見せた後、彼らを破滅へと導く。」",
+                "Image": "UI_Codex_Scenery_FDBiHuaDongXue"
+            },
+            {
+                "Name": "安息の殿堂",
+                "Desc": "「永遠の安息を彼らに与え、絶えざる光でお照らしください。」",
+                "Image": "UI_Codex_Scenery_FDJinSeDaTingErCeng"
+            },
+            {
+                "Name": "カピトリヌスへの階段",
+                "Desc": "輝かしいイコルはかつて、水路に沿って北の大湖へと流れ込み、正義と幸福を高海の至るところに届けていた。あれはレムリアに統治された平和であり、栄光と希望に満ちた素晴らしい時代だった。",
+                "Image": "UI_Codex_Scenery_FDJinSeHangDao"
+            },
+            {
+                "Name": "鐘の音のみが響く場所",
+                "Desc": "海の底に沈んだ岩窟は、かつて繁栄した王城の大きな港だった。もし往日の鐘の音が海の隔たりを突き破ることができたら、迷える魂は故郷に帰る道を見つけられるだろう。",
+                "Image": "UI_Codex_Scenery_FDDaZhongDongXue"
+            },
+            {
+                "Name": "眠る永遠の都",
+                "Desc": "「海底の下にも、王都が佇む。」",
+                "Image": "UI_Codex_Scenery_FDPoSuiDeHaiYuZhuView"
+            },
+            {
+                "Name": "古の教団の謎を秘める場所",
+                "Desc": "彼らは多くの秘密を発見したが、答えを見つけることはできなかった。",
+                "Image": "UI_Codex_Scenery_FDJiaoShiYi"
+            },
+            {
+                "Name": "色褪せた黄金の舞台",
+                "Desc": "あらゆる「偉大」と「栄光」が消え去った後、楽章を失くした楽師はかつて、二度と戻らぬ往日を想って哀歌を奏でた。",
+                "Image": "UI_Codex_Scenery_FDXueYuanBiHua"
+            },
+            {
+                "Name": "ペトリコールの美しき伝説",
+                "Desc": "ペトリコールには美しい夢や心を動かす伝説が数多くあったが、いずれも町の平穏な暮らしを変えなかった。<br>海風が夜の鐘の音を散らす時、人々はまた長閑な一日を過ごしていく。",
+                "Image": "UI_Codex_Scenery_FDPeiTeLiKeZhen"
+            },
             {
                 "Name": "世界の羊水",
                 "Desc": "それはかつて——あらゆる命のゆりかごに再びなろうとした。",

@@ -134,7 +134,7 @@ var _AvatarFetterConfig_ = {
                 "Title": "알하이탐 자신에 대해 · 소문",
                 "Content": "음? 내 성격에 대한 소문을 들었고 신경 쓰인다고?<br>네가 어떻게 생각하든 내 알 바 아니야. 문제만 일으키지 않는다면 됐어",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "호감도 Lv.4 달성 후 개방"
                 ]
             },
             {
@@ -146,14 +146,14 @@ var _AvatarFetterConfig_ = {
                 "Title": "우리에 대해 · 도움",
                 "Content": "넌 생활력이 뛰어난 데다 주변 동료들까지 챙겨 주잖아. 딱히 내가 충고할 건 없어. 물론 너도 내 도움이 필요하지 않을 거고",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "호감도 Lv.6 달성 후 개방"
                 ]
             },
             {
                 "Title": "「신의 눈」에 대해…",
                 "Content": "풀 원소 「신의 눈」은 연구에 딱히 도움이 되지 않지만, 원소의 힘을 갖게 된 뒤로 사람을 더 세게 때릴 수 있었지. 그래서 그런대로 쓸만한 것 같아",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "호감도 Lv.4 달성 후 개방"
                 ]
             },
             {
@@ -170,60 +170,60 @@ var _AvatarFetterConfig_ = {
                 "Title": "작은 쿠사나리 화신에 대해…",
                 "Content": "신을 지나치게 얕보거나 경외할 필요 없어. 신에겐 신도가 필요하고, 신 또한 먹이사슬의 일부니까. 그래서 난 신을 구하는 일에 동참했다고 자부심을 느끼진 않아. 마찬가지로 작은 쿠사나리 화신도 날 크게 신경 쓰지 않았으면 좋겠어",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4",
-                    "Complete \"Akasha Pulses, the Kalpa Flame Rises\""
+                    "호감도 Lv.4 달성 후 개방",
+                    "「허공의 선동, 타오르는 겁화」 스토리 클리어"
                 ]
             },
             {
                 "Title": "카베에 대해 · 배려…",
                 "Content": "카베는 남을 지나치게 배려해. 성격이 너무 나약해서 그런가, 호들갑도 심하지",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "호감도 Lv.4 달성 후 개방"
                 ]
             },
             {
                 "Title": "카베에 대해 · 사기…",
                 "Content": "카베는 자칭 자선 판매 노점에서 열쇠고리 열몇 개를 사 왔어. 열쇠고리 매출은 굶주리는 아이를 위해 사용된다나 뭐라나.<br>의료 서비스조차 무료로 제공하는 수메르에서…. 그만 말하자",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "호감도 Lv.4 달성 후 개방"
                 ]
             },
             {
                 "Title": "타이나리에 대해…",
                 "Content": "사람들은 타이나리 성격이 안 좋다고들 하던데, 그건 너무 편협한 생각이야. 예전에 카베가 죽음의 땅에 집을 짓는 바람에 큰 말썽을 일으켰거든. 숲의 순찰대에도 적잖은 폐를 끼쳤지.<br>하지만 그 숲의 순찰관은 카베를 원망하기는커녕, 집에 초대해서 식사까지 대접했어…. 그렇게 착한 사람들이 있으니까 카베가 지금까지 살아남을 수 있었던 거겠지",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "호감도 Lv.4 달성 후 개방"
                 ]
             },
             {
                 "Title": "도리에 대해…",
                 "Content": "영리하고 경각심이 강한 사람이야. 꿈을 현실로 이루어내고, 삶을 잘 꾸려나갈 줄 아는 똑똑한 사람이지. 두둔하려는 건 아냐, 입장이 달라도 삶에 대한 그녀의 태도만큼은 인정해",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "호감도 Lv.4 달성 후 개방"
                 ]
             },
             {
                 "Title": "사이노에 대해…",
                 "Content": "「집단의식」 사건 때문에 풍기관의 업무량이 늘긴 했지만, 근본 원인은 나한테 있는 게 아니니까 양심의 가책을 느끼지는 않아. 사이노도 현명한 사람이라 그 일로 따지러 온 적 없지",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4",
-                    "Complete \"The Illusions of the Mob\""
+                    "호감도 Lv.4 달성 후 개방",
+                    "「집단의 허상」 스토리 클리어"
                 ]
             },
             {
                 "Title": "닐루에 대해…",
                 "Content": "예술가는 장단점이 뚜렷한 직업이야. 닐루는 장점을 아주 잘 살려서 단순하면서도 행복한 삶을 살고 있지",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4",
-                    "Complete \"Akasha Pulses, the Kalpa Flame Rises\""
+                    "호감도 Lv.4 달성 후 개방",
+                    "「허공의 선동, 타오르는 겁화」 스토리 클리어"
                 ]
             },
             {
                 "Title": "데히야에 대해…",
                 "Content": "데히야가 도금 여단에 있는 건 재능 낭비야. 내 제안을 받고 아카데미아에 오면 우리 업무도 훨씬 편해질 텐데. 물론 안정적인 삶에 흥미를 느끼지 못하는 마음은 이해가 가. 어찌 됐든 아쉽게 됐어",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4",
-                    "Complete \"Akasha Pulses, the Kalpa Flame Rises\""
+                    "호감도 Lv.4 달성 후 개방",
+                    "「허공의 선동, 타오르는 겁화」 스토리 클리어"
                 ]
             },
             {
@@ -235,28 +235,28 @@ var _AvatarFetterConfig_ = {
                 "Title": "알하이탐에 대해 알기 · 두 번째",
                 "Content": "사교에는 전혀 관심 없어. 너도 알다시피 난 대부분 사람들보다 편안하게 지내고 있지. 사교가 삶의 필수가 아니라는 사실이 증명된 셈이야",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 3"
+                    "호감도 Lv.3 달성 후 개방"
                 ]
             },
             {
                 "Title": "알하이탐에 대해 알기 · 세 번째",
                 "Content": "사람은 자기주장을 견지하면서 깨어있어야 해. 안 그러면 이런저런 돌발상황이 발생할 때 휩쓸리거나 그릇된 길에 빠질 수 있지",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "호감도 Lv.4 달성 후 개방"
                 ]
             },
             {
                 "Title": "알하이탐에 대해 알기 · 네 번째",
                 "Content": "질서가 무너지는 순간 여파는 신속하게 퍼지기 마련이지. 난 그런 상황이 싫어. 지금의 삶을 방해하잖아",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 5"
+                    "호감도 Lv.5 달성 후 개방"
                 ]
             },
             {
                 "Title": "알하이탐에 대해 알기 · 다섯 번째",
                 "Content": "퇴근하면 종종 술집에 들러 한잔하는 편이야.<br>그런 걸 알고 싶은 게 아니라고? 음, 난 여가를 공유하는 게 개인 관점을 공유하는 것보다 더 사적인 일이라고 생각하는데. 관점은 누구든 게시판에 당당하게 적고 다니잖아",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "호감도 Lv.6 달성 후 개방"
                 ]
             },
             {
@@ -303,28 +303,28 @@ var _AvatarFetterConfig_ = {
                 "Title": "돌파의 느낌 · 기",
                 "Content": "고마워",
                 "Tips": [
-                    "Unlocks at Ascension Phase 1"
+                    "돌파 Lv.「1」 달성 후 개방"
                 ]
             },
             {
                 "Title": "돌파의 느낌 · 승",
                 "Content": "일회성이 아니었군",
                 "Tips": [
-                    "Unlocks at Ascension Phase 2"
+                    "돌파 Lv.「2」 달성 후 개방"
                 ]
             },
             {
                 "Title": "돌파의 느낌 · 전",
                 "Content": "내가 강해졌는데, 어째 네가 더 기뻐하고 있군",
                 "Tips": [
-                    "Unlocks at Ascension Phase 4"
+                    "돌파 Lv.「4」 달성 후 개방"
                 ]
             },
             {
                 "Title": "돌파의 느낌 · 결",
                 "Content": "아카데미아의 게으른 녀석들한테 내가 발전하고 있다는 걸 들키면 안 돼. 녀석들이 알게 된다면 갖은 수단을 써서 성가신 일을 나한테 떠넘길 거야. 물론, 들어주지 않겠지만 요청을 받는 것만으로도 시간 낭비니까",
                 "Tips": [
-                    "Unlocks at Ascension Phase 6"
+                    "돌파 Lv.「6」 달성 후 개방"
                 ]
             },
             {

@@ -1223,11 +1223,11 @@ var _sq = {
                 },
                 {
                     "N": "Alhaitham",
-                    "T": "This Overmind would then divide tasks into numerous modules and delegate them to the collective's members, based on their assigned number."
+                    "T": "This Overmind would then divide tasks into numerous modules and delegate them to the collective's members, based on their assigned number and the task's importance."
                 },
                 {
                     "N": "Alhaitham",
-                    "T": "Lastly, members would share their memories and emotions to facilitate the rapid exchange of information within the collective."
+                    "T": "Lastly, this system must support the rapid exchange of information within the collective, or even better, allow its members to share their memories and emotions."
                 },
                 {
                     "N": "_0",
@@ -1709,7 +1709,7 @@ var _sq = {
                 },
                 {
                     "N": "Ilyas",
-                    "T": "It's fine, just a minor headache. I haven't been getting much rest lately..."
+                    "T": "I'm fine, just a minor headache. I haven't been getting much rest lately..."
                 },
                 {
                     "N": "Alyasa",

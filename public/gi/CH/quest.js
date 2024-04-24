@@ -47,6 +47,69 @@ var _chapter = [
         "Intro": ""
     },
     {
+        "_id": 10191,
+        "Num": "荒泷生命摇滚虹色大巡回 · 下",
+        "Title": "是荒泷生命摇滚虹色大巡回",
+        "IT": "",
+        "Tab": "",
+        "Icon": "UI_ChapterIcon_GreatFestivalV2",
+        "Intro": ""
+    },
+    {
+        "_id": 10190,
+        "Num": "荒泷生命摇滚虹色大巡回 · 上",
+        "Title": "不是普通的虹色巡回",
+        "IT": "",
+        "Tab": "",
+        "Icon": "UI_ChapterIcon_GreatFestivalV2",
+        "Intro": ""
+    },
+    {
+        "_id": 10185,
+        "Num": "谐律上的咏叙诗 · 终章",
+        "Title": "安魂曲",
+        "IT": "",
+        "Tab": "",
+        "Icon": "UI_ChapterIcon_Fontaine",
+        "Intro": ""
+    },
+    {
+        "_id": 10184,
+        "Num": "谐律上的咏叙诗 · 第一章",
+        "Title": "海魔王的宫殿",
+        "IT": "",
+        "Tab": "",
+        "Icon": "UI_ChapterIcon_Fontaine",
+        "Intro": ""
+    },
+    {
+        "_id": 10183,
+        "Num": "谐律上的咏叙诗 · 序曲",
+        "Title": "诡镇之梦",
+        "IT": "",
+        "Tab": "",
+        "Icon": "UI_ChapterIcon_Fontaine",
+        "Intro": ""
+    },
+    {
+        "_id": 10182,
+        "Num": "谐律上的咏叙诗 · 第二章",
+        "Title": "被缚的囚徒",
+        "IT": "",
+        "Tab": "",
+        "Icon": "UI_ChapterIcon_Fontaine",
+        "Intro": ""
+    },
+    {
+        "_id": 10181,
+        "Num": "谐律上的咏叙诗 · 第三章",
+        "Title": "法沙利亚狂想曲",
+        "IT": "",
+        "Tab": "",
+        "Icon": "UI_ChapterIcon_Fontaine",
+        "Intro": ""
+    },
+    {
         "_id": 10173,
         "Num": "炼金与经营 其四",
         "Title": "完满收工",
@@ -129,38 +192,38 @@ var _chapter = [
     },
     {
         "_id": 10164,
-        "Num": "蔷薇与铳枪 第四幕",
+        "Num": "铳枪与蔷薇 第四幕",
         "Title": "何处盛放的蔷薇",
         "IT": "",
         "Tab": "",
-        "Icon": "UI_ChapterIcon_Filmfest",
+        "Icon": "UI_ChapterIcon_Fontaine",
         "Intro": ""
     },
     {
         "_id": 10163,
-        "Num": "蔷薇与铳枪 第三幕",
+        "Num": "铳枪与蔷薇 第三幕",
         "Title": "雾中隐现的孤岛",
         "IT": "",
         "Tab": "",
-        "Icon": "UI_ChapterIcon_Filmfest",
+        "Icon": "UI_ChapterIcon_Fontaine",
         "Intro": ""
     },
     {
         "_id": 10162,
-        "Num": "蔷薇与铳枪 第二幕",
+        "Num": "铳枪与蔷薇 第二幕",
         "Title": "景框内外的虚实",
         "IT": "",
         "Tab": "",
-        "Icon": "UI_ChapterIcon_Filmfest",
+        "Icon": "UI_ChapterIcon_Fontaine",
         "Intro": ""
     },
     {
         "_id": 10161,
-        "Num": "蔷薇与铳枪 第一幕",
+        "Num": "铳枪与蔷薇 第一幕",
         "Title": "划破宁静的枪响",
         "IT": "",
         "Tab": "",
-        "Icon": "UI_ChapterIcon_Filmfest",
+        "Icon": "UI_ChapterIcon_Fontaine",
         "Intro": ""
     },
     {
@@ -351,6 +414,24 @@ var _chapter = [
         "Tab": "",
         "Icon": "UI_ChapterIcon_Gcg",
         "Intro": ""
+    },
+    {
+        "_id": 2049,
+        "Num": "金狼之章 第二幕",
+        "Title": "守诺者",
+        "IT": "赛诺",
+        "Tab": "",
+        "Icon": "UI_ChapterIcon_Cyno",
+        "Intro": "须弥城内发生了一起新案件。<br>考虑到当事人身份较为特殊，又和大风纪官赛诺关系密切，赛诺认为，他应该自己跟进此案。<br>然而，沉默的谜题，沙尘背后的秘密…<br>一切都只是开始。"
+    },
+    {
+        "_id": 2047,
+        "Num": "净炼火之章 第一幕",
+        "Title": "炉火熄灭之际",
+        "IT": "阿蕾奇诺",
+        "Tab": "",
+        "Icon": "UI_ChapterIcon_Arlecchino",
+        "Intro": "不应存在的残影游荡在壁炉之家。<br>她穿梭在火光照不到的地方，带来善意，也催生恶行。<br>若有人问起她的过去，她会讲述那段被掩埋的历史。<br>…但她更想知道自己的结局。"
     },
     {
         "_id": 2046,

@@ -4,11 +4,15 @@ var _AchievementData = [
     {
         "_id": 0,
         "Data": {
-            "TotalNum": 1189,
+            "TotalNum": 1227,
             "Vers": [
                 {
                     "Name": "All",
                     "ID": ""
+                },
+                {
+                    "Name": "4.6",
+                    "ID": "4.6"
                 },
                 {
                     "Name": "4.5",
@@ -27,8 +31,8 @@ var _AchievementData = [
                     "ID": "4.2"
                 }
             ],
-            "TotalPrimo": 9095,
-            "TotalNumPre": 1186
+            "TotalPrimo": 9350,
+            "TotalNumPre": 1189
         }
     }
 ]
@@ -37,8 +41,8 @@ var _AchievementGroup = [
     {
         "_id": 0,
         "Name": "Wonders of the World",
-        "Num": 641,
-        "Reward": 3665
+        "Num": 660,
+        "Reward": 3765
     },
     {
         "_id": 17,
@@ -159,6 +163,12 @@ var _AchievementGroup = [
         "Name": "Challenger: Series VIII",
         "Num": 6,
         "Reward": 30
+    },
+    {
+        "_id": 49,
+        "Name": "Challenger: Series IX",
+        "Num": 6,
+        "Reward": 35
     },
     {
         "_id": 9,
@@ -321,6 +331,12 @@ var _AchievementGroup = [
         "Name": "Chenyu's Splendor",
         "Num": 13,
         "Reward": 145
+    },
+    {
+        "_id": 48,
+        "Name": "Rhapsodia in the Ancient Sea",
+        "Num": 13,
+        "Reward": 120
     }
 ]
 
@@ -761,6 +777,16 @@ var _Achievement = [
         "Name": "Nothing to Lose But Time",
         "Desc": "Unlock the secrets of two sundials.",
         "Ver": "",
+        "Hidden": true,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
+        "_id": 84574,
+        "Group": 0,
+        "Name": "In Those Ruins of Dreams...",
+        "Desc": "Witness the tale of the Daydream Club.",
+        "Ver": "4.6",
         "Hidden": true,
         "Reward": 5,
         "Total": 1
@@ -3186,6 +3212,96 @@ var _Achievement = [
         "Total": 1
     },
     {
+        "_id": 82199,
+        "Group": 49,
+        "Name": "Brighter Than White",
+        "Desc": "In a single battle against The Knave, avoid being hit by her at all while being affected by a Bond of Life and defeat The Knave.",
+        "Ver": "4.6",
+        "Hidden": false,
+        "Reward": 10,
+        "Total": 1
+    },
+    {
+        "_id": 82197,
+        "Group": 49,
+        "Name": "If You're Thirsty for Blood...",
+        "Desc": "Unleash 4 Scarlet Nighttides in a single battle against The Knave.",
+        "Ver": "4.6",
+        "Hidden": false,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
+        "_id": 82196,
+        "Group": 49,
+        "Name": "\"Feng Shui Assassination!\"",
+        "Desc": "Within a single challenge, use Elemental Reactions to paralyze the Solitary Suanni while it is gathering Anemo and Hydro adeptal energy respectively.",
+        "Ver": "4.6",
+        "Hidden": false,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
+        "_id": 82195,
+        "Group": 49,
+        "Name": "Three Days and Nights in the Belly of the Great Fish",
+        "Desc": "Escape the belly of the beast without being hit at all by the phantasm(s) within.",
+        "Ver": "4.6",
+        "Hidden": false,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
+        "_id": 82194,
+        "Group": 49,
+        "Name": "Unmanifested Sealing Hex",
+        "Desc": "Defeat the Hydro Tulpa after it has become enhanced from absorbing Half-Tulpa(s).",
+        "Ver": "4.6",
+        "Hidden": false,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
+        "_id": 82193,
+        "Group": 49,
+        "Name": "Theater Fire Drill",
+        "Desc": "Destroy the Legatus Golem's shield before it can lift its blade and unleash its raging, fiery shockwave.",
+        "Ver": "4.6",
+        "Hidden": false,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
+        "_id": 82192,
+        "Group": 0,
+        "Name": "After the Feast",
+        "Desc": "Reach the other side of the blood-red banquet, with the baleful moon as your witness.",
+        "Ver": "4.6",
+        "Hidden": true,
+        "Reward": 10,
+        "Total": 1
+    },
+    {
+        "_id": 82191,
+        "Group": 0,
+        "Name": "The Same Mistakes",
+        "Desc": "\"Ranged combat is advantageous to us... Huh!?\"",
+        "Ver": "4.6",
+        "Hidden": true,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
+        "_id": 82190,
+        "Group": 0,
+        "Name": "\"Beware of Remurians...\"",
+        "Desc": "\"...Even should they carry instruments.\"",
+        "Ver": "4.6",
+        "Hidden": true,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
         "_id": 82189,
         "Group": 0,
         "Name": "A Pulse of Ice and Wind",
@@ -4962,6 +5078,156 @@ var _Achievement = [
         "Desc": "Hit a falcon mid-flight with your bow.",
         "Ver": "",
         "Hidden": false,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
+        "_id": 81487,
+        "Group": 0,
+        "Name": "Slow Homecoming",
+        "Desc": "Help Giustino return to his hometown.",
+        "Ver": "4.6",
+        "Hidden": true,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
+        "_id": 81485,
+        "Group": 0,
+        "Name": "Latecoming Diadochus",
+        "Desc": "His wish shall be yours to fulfill...",
+        "Ver": "4.6",
+        "Hidden": true,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
+        "_id": 81484,
+        "Group": 0,
+        "Name": "Omnes Viae Remam Ducunt",
+        "Desc": "Visit the static \"Eternal City.\"",
+        "Ver": "4.6",
+        "Hidden": true,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
+        "_id": 81483,
+        "Group": 0,
+        "Name": "Contra Mundum",
+        "Desc": "The king of vishaps, sealed for millennia, awakens...",
+        "Ver": "4.6",
+        "Hidden": true,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
+        "_id": 81482,
+        "Group": 0,
+        "Name": "Misteriosa Forma Del Tiempo",
+        "Desc": "Salute the sound of the bell.",
+        "Ver": "4.6",
+        "Hidden": true,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
+        "_id": 81481,
+        "Group": 0,
+        "Name": "\"Go Tell the Citizens of the Capital...\"",
+        "Desc": "\"That here, obedient to our oaths, we lie eternal...\"",
+        "Ver": "4.6",
+        "Hidden": true,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
+        "_id": 81480,
+        "Group": 0,
+        "Name": "Odyssey on the Wall",
+        "Desc": "Complete the stage performance in the Faded Castle.",
+        "Ver": "4.6",
+        "Hidden": true,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
+        "_id": 81479,
+        "Group": 0,
+        "Name": "The Tenth Muse",
+        "Desc": "Master the power of the Symphony.",
+        "Ver": "4.6",
+        "Hidden": true,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
+        "_id": 81478,
+        "Group": 0,
+        "Name": "Owner's Duty",
+        "Desc": "Bring Osse some fresh food.",
+        "Ver": "4.6",
+        "Hidden": true,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
+        "_id": 81477,
+        "Group": 0,
+        "Name": "What Do You Mean, You Hid Them?",
+        "Desc": "Collect the four treasures that Juliano left behind.",
+        "Ver": "4.6",
+        "Hidden": true,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
+        "_id": 81476,
+        "Group": 0,
+        "Name": "\"The Flying Outlander\"",
+        "Desc": "Allow the lost score to once again see the light of day.",
+        "Ver": "4.6",
+        "Hidden": true,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
+        "_id": 81475,
+        "Group": 0,
+        "Name": "Loved by Books",
+        "Desc": "Use grimoires to activate all the mysterious bookshelves in the Faded Castle.",
+        "Ver": "4.6",
+        "Hidden": true,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
+        "_id": 81474,
+        "Group": 0,
+        "Name": "I Ask of Thee, Art Thou Mankind?",
+        "Desc": "Pick up a mysterious grimoire for the first time.",
+        "Ver": "4.6",
+        "Hidden": true,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
+        "_id": 81473,
+        "Group": 0,
+        "Name": "Vishap Corps Scylla",
+        "Desc": "Use the current that Scylla summons to reach a target point for the first time.",
+        "Ver": "4.6",
+        "Hidden": true,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
+        "_id": 81472,
+        "Group": 0,
+        "Name": "Cineas",
+        "Desc": "Defeat Local Legend: Cineas",
+        "Ver": "4.6",
+        "Hidden": true,
         "Reward": 5,
         "Total": 1
     },
@@ -9206,6 +9472,136 @@ var _Achievement = [
         "Total": 1
     },
     {
+        "_id": 80327,
+        "Group": 48,
+        "Name": "Canticles of Harmony",
+        "Desc": "Complete \"Canticles of Harmony.\"",
+        "Ver": "4.6",
+        "Hidden": false,
+        "Reward": 10,
+        "Total": 1
+    },
+    {
+        "_id": 80326,
+        "Group": 48,
+        "Name": "Echoes of the Grand Symphony",
+        "Desc": "Play all the melodies within the Ancient Autoharmonic Music Box",
+        "Ver": "4.6",
+        "Hidden": false,
+        "Reward": 10,
+        "Total": 1
+    },
+    {
+        "_id": 80325,
+        "Group": 48,
+        "Name": "Ancient Sea Adventurer",
+        "Desc": "Complete <color style='color:#FF0000;'><b>24</b></color> Open World mechanism-activated Time Trial Challenges in the Nostoi Region and Sea of Bygone Eras.",
+        "Ver": "4.6",
+        "Hidden": false,
+        "Reward": 20,
+        "Total": 24
+    },
+    {
+        "_id": 80324,
+        "Group": 48,
+        "Name": "Ancient Sea Adventurer",
+        "Desc": "Complete <color style='color:#FF0000;'><b>12</b></color> Open World mechanism-activated Time Trial Challenges in the Nostoi Region and Sea of Bygone Eras.",
+        "Ver": "4.6",
+        "Hidden": false,
+        "Reward": 10,
+        "Total": 12
+    },
+    {
+        "_id": 80323,
+        "Group": 48,
+        "Name": "Ancient Sea Adventurer",
+        "Desc": "Complete <color style='color:#FF0000;'><b>6</b></color> Open World mechanism-activated Time Trial Challenges in the Nostoi Region and Sea of Bygone Eras.",
+        "Ver": "4.6",
+        "Hidden": false,
+        "Reward": 5,
+        "Total": 6
+    },
+    {
+        "_id": 80322,
+        "Group": 48,
+        "Name": "Ancient Sea Treasure Hunter",
+        "Desc": "Open <color style='color:#FF0000;'><b>120</b></color> chests in the Nostoi Region and the Sea of Bygone Eras.",
+        "Ver": "4.6",
+        "Hidden": false,
+        "Reward": 20,
+        "Total": 120
+    },
+    {
+        "_id": 80321,
+        "Group": 48,
+        "Name": "Ancient Sea Treasure Hunter",
+        "Desc": "Open <color style='color:#FF0000;'><b>60</b></color> chests in the Nostoi Region and the Sea of Bygone Eras.",
+        "Ver": "4.6",
+        "Hidden": false,
+        "Reward": 10,
+        "Total": 60
+    },
+    {
+        "_id": 80320,
+        "Group": 48,
+        "Name": "Ancient Sea Treasure Hunter",
+        "Desc": "Open <color style='color:#FF0000;'><b>30</b></color> chests in the Nostoi Region and the Sea of Bygone Eras.",
+        "Ver": "4.6",
+        "Hidden": false,
+        "Reward": 5,
+        "Total": 30
+    },
+    {
+        "_id": 80317,
+        "Group": 48,
+        "Name": "Domus Aurea Guide",
+        "Desc": "Follow <color style='color:#FF0000;'><b>6</b></color> Seelie in the Nostoi Region and Sea of Bygone Eras to their Seelie Courts.",
+        "Ver": "4.6",
+        "Hidden": false,
+        "Reward": 5,
+        "Total": 6
+    },
+    {
+        "_id": 80316,
+        "Group": 48,
+        "Name": "Sanctuary Pilgrim: Rhapsodia in the Ancient Sea",
+        "Desc": "Unlock all the Shrines of Depths in the Nostoi Region and the Sea of Bygone Eras in Fontaine.",
+        "Ver": "4.6",
+        "Hidden": false,
+        "Reward": 10,
+        "Total": 2
+    },
+    {
+        "_id": 80315,
+        "Group": 48,
+        "Name": "A Mari Usque Ad Mare",
+        "Desc": "Unlock all Teleport Waypoints in the Nostoi Region and the Sea of Bygone Eras in Fontaine.",
+        "Ver": "4.6",
+        "Hidden": false,
+        "Reward": 5,
+        "Total": 23
+    },
+    {
+        "_id": 80314,
+        "Group": 48,
+        "Name": "Sumphonia Sine Fine",
+        "Desc": "Light up the maps of the following areas in Fontaine: Sea of Bygone Eras.",
+        "Ver": "4.6",
+        "Hidden": false,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
+        "_id": 80313,
+        "Group": 48,
+        "Name": "Mare Nostrum",
+        "Desc": "Light up the maps of the following areas in Fontaine: Nostoi Region.",
+        "Ver": "4.6",
+        "Hidden": false,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
         "_id": 80312,
         "Group": 47,
         "Name": "Chenyu's Blessings of Sunken Jade",
@@ -10653,7 +11049,7 @@ var _Achievement = [
         "Ver": "",
         "Hidden": false,
         "Reward": 5,
-        "Total": 46
+        "Total": 47
     },
     {
         "_id": 80160,

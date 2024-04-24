@@ -47,6 +47,69 @@ var _chapter = [
         "Intro": ""
     },
     {
+        "_id": 10191,
+        "Num": "아라타키 로큰롤 라이프 무지갯빛 투어 · 하",
+        "Title": "아라타키 로큰롤 라이프 무지갯빛 투어라고!",
+        "IT": "",
+        "Tab": "",
+        "Icon": "UI_ChapterIcon_GreatFestivalV2",
+        "Intro": ""
+    },
+    {
+        "_id": 10190,
+        "Num": "아라타키 로큰롤 라이프 무지갯빛 투어 · 상",
+        "Title": "이건 평범한 무지갯빛 투어가 아니야",
+        "IT": "",
+        "Tab": "",
+        "Icon": "UI_ChapterIcon_GreatFestivalV2",
+        "Intro": ""
+    },
+    {
+        "_id": 10185,
+        "Num": "조화의 칸티클 · 마지막 장",
+        "Title": "진혼곡",
+        "IT": "",
+        "Tab": "",
+        "Icon": "UI_ChapterIcon_Fontaine",
+        "Intro": ""
+    },
+    {
+        "_id": 10184,
+        "Num": "조화의 칸티클 · 제1장",
+        "Title": "바닷속 마왕의 궁전",
+        "IT": "",
+        "Tab": "",
+        "Icon": "UI_ChapterIcon_Fontaine",
+        "Intro": ""
+    },
+    {
+        "_id": 10183,
+        "Num": "조화의 칸티클 · 서곡",
+        "Title": "수상한 마을의 꿈",
+        "IT": "",
+        "Tab": "",
+        "Icon": "UI_ChapterIcon_Fontaine",
+        "Intro": ""
+    },
+    {
+        "_id": 10182,
+        "Num": "조화의 칸티클 · 제2장",
+        "Title": "속박된 죄수",
+        "IT": "",
+        "Tab": "",
+        "Icon": "UI_ChapterIcon_Fontaine",
+        "Intro": ""
+    },
+    {
+        "_id": 10181,
+        "Num": "조화의 칸티클 · 제3장",
+        "Title": "파르살리아 광시곡",
+        "IT": "",
+        "Tab": "",
+        "Icon": "UI_ChapterIcon_Fontaine",
+        "Intro": ""
+    },
+    {
         "_id": 10173,
         "Num": "연금과 경영 네 번째",
         "Title": "원만한 마무리",
@@ -129,38 +192,38 @@ var _chapter = [
     },
     {
         "_id": 10164,
-        "Num": "장미와 화승총 제4막",
+        "Num": "화승총과 장미 제4막",
         "Title": "장미가 만개한 곳",
         "IT": "",
         "Tab": "",
-        "Icon": "UI_ChapterIcon_Filmfest",
+        "Icon": "UI_ChapterIcon_Fontaine",
         "Intro": ""
     },
     {
         "_id": 10163,
-        "Num": "장미와 화승총 제3막",
+        "Num": "화승총과 장미 제3막",
         "Title": "안개 속에 감춰진 외딴섬",
         "IT": "",
         "Tab": "",
-        "Icon": "UI_ChapterIcon_Filmfest",
+        "Icon": "UI_ChapterIcon_Fontaine",
         "Intro": ""
     },
     {
         "_id": 10162,
-        "Num": "장미와 화승총 제2막",
+        "Num": "화승총과 장미 제2막",
         "Title": "프레임 안팎의 허구와 진실",
         "IT": "",
         "Tab": "",
-        "Icon": "UI_ChapterIcon_Filmfest",
+        "Icon": "UI_ChapterIcon_Fontaine",
         "Intro": ""
     },
     {
         "_id": 10161,
-        "Num": "장미와 화승총 제1막",
+        "Num": "화승총과 장미 제1막",
         "Title": "정적을 깨는 총성",
         "IT": "",
         "Tab": "",
-        "Icon": "UI_ChapterIcon_Filmfest",
+        "Icon": "UI_ChapterIcon_Fontaine",
         "Intro": ""
     },
     {
@@ -351,6 +414,24 @@ var _chapter = [
         "Tab": "",
         "Icon": "UI_ChapterIcon_Gcg",
         "Intro": ""
+    },
+    {
+        "_id": 2049,
+        "Num": "황금이리의 장 제2막",
+        "Title": "약속을 지키는 자",
+        "IT": "사이노",
+        "Tab": "",
+        "Icon": "UI_ChapterIcon_Cyno",
+        "Intro": "수메르성에 새로운 사건이 일어났다.<br>당사자의 특수한 신분과 본인과의 돈독한 관계를 고려하여, 대풍기관 사이노는 자신이 이 사건을 조사해야 한다고 생각한다.<br>그러나 침묵의 수수께끼와 모래 먼지 속에 숨겨진 비밀…<br>이 모든 것은 시작에 불과하다"
+    },
+    {
+        "_id": 2047,
+        "Num": "연옥불의 장 제1막",
+        "Title": "난롯불이 꺼지는 순간",
+        "IT": "아를레키노",
+        "Tab": "",
+        "Icon": "UI_ChapterIcon_Arlecchino",
+        "Intro": "존재해서는 안 되는 잔상이 벽난로의 집을 떠돈다.<br>그녀는 빛이 닿지 않는 곳을 누비며 선의를 행하기도 하고, 악행을 저지르기도 한다.<br>누군가 그녀의 과거를 묻는다면, 그녀는 감춰진 역사를 말할 것이다.<br>…다만 그녀는 그것보다 자신의 최후을 더 알고 싶어하리라"
     },
     {
         "_id": 2046,

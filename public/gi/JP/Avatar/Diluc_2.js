@@ -149,14 +149,14 @@ var _AvatarFetterConfig_ = {
                 "Title": "証明について…",
                 "Content": "君はもう自分の決意を証明してくれたよ。じゃあ、今度は僕の意志を見てもらおう。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "好感度Lv.6後に解放"
                 ]
             },
             {
                 "Title": "「神の目」について…",
                 "Content": "目の前の道が見えない人にとって、「神の目」は神へのしるべになる。だが、信仰心を抱く者にとって、それは単なる飾りに過ぎない。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "好感度Lv.4後に解放"
                 ]
             },
             {
@@ -173,56 +173,56 @@ var _AvatarFetterConfig_ = {
                 "Title": "ガイアについて…",
                 "Content": "ガイアか……。あの男の言うことは半分しか信用できないんだ。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "好感度Lv.4後に解放"
                 ]
             },
             {
                 "Title": "リサについて…",
                 "Content": "リサは騎士団で最も頼りになる人物の一人だよ。彼女がその気になればの話だけどね。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "好感度Lv.4後に解放"
                 ]
             },
             {
                 "Title": "ジンについて · 敵",
                 "Content": "無意味な雑事はジンの最大の敵だ。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "好感度Lv.4後に解放"
                 ]
             },
             {
                 "Title": "ジンについて · 責任",
                 "Content": "彼女の誰にも勝る責任感は、かえって彼女自身の本当の役割を分からなくさせている。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "好感度Lv.4後に解放"
                 ]
             },
             {
                 "Title": "モナについて…",
                 "Content": "モンドの土地には風神の恵みがある。だから、占星術師による収穫予想はいらないと思うが。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "好感度Lv.4後に解放"
                 ]
             },
             {
                 "Title": "ディオナについて…",
                 "Content": "ディオナは僕に堅い態度を取る、それに僕自身も彼女と交流する機会に恵まれてこなかった。家族の恨みが…ん？違う？単に酒が嫌いだと？このモンドに酒の嫌いなバーテンダーがいるとはな。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "好感度Lv.4後に解放"
                 ]
             },
             {
                 "Title": "ファルカについて…",
                 "Content": "大団長ファルカ、彼の立場は理解できるが、彼のやり方は認められない。いや…言い過ぎたな、僕はとうに西風騎士団ではない。忘れてくれ。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "好感度Lv.4後に解放"
                 ]
             },
             {
                 "Title": "エウルアについて…",
                 "Content": "彼女のことは話に聞いたことがある。独自の理念を貫き、そして一族の束縛から抜け出そうとする彼女は称賛に値する人物だと僕は思う。それなのに…西風騎士団に入ってしまうとは。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "好感度Lv.4後に解放"
                 ]
             },
             {
@@ -234,28 +234,28 @@ var _AvatarFetterConfig_ = {
                 "Title": "ディルックを知る · 2",
                 "Content": "うん、騎士団のことか？フン…言うことはないな、目指す先が違うだけだ。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 3"
+                    "好感度Lv.3後に解放"
                 ]
             },
             {
                 "Title": "ディルックを知る · 3",
                 "Content": "執事以外の人とチェスをする機会はそうそうないんだ。せっかく時間があるんだ、一局どうかな。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "好感度Lv.4後に解放"
                 ]
             },
             {
                 "Title": "ディルックを知る · 4",
                 "Content": "チェックメイト。……だけど、僕をここまで追い詰めるなんて、大したものだよ。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 5"
+                    "好感度Lv.5後に解放"
                 ]
             },
             {
                 "Title": "ディルックを知る · 5",
                 "Content": "君、なかなかやるな。チェスでも戦闘でも、いつも僕に驚きをもたらしてくれる。…うん…こんな協力関係は僕にとって新鮮で珍しい…では、今後も共に行こう、「我が友」よ。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "好感度Lv.6後に解放"
                 ]
             },
             {
@@ -302,28 +302,28 @@ var _AvatarFetterConfig_ = {
                 "Title": "突破した感想 · 起",
                 "Content": "目標を達成するために、力が必要だ。",
                 "Tips": [
-                    "Unlocks at Ascension Phase 1"
+                    "突破段階「1」で解放"
                 ]
             },
             {
                 "Title": "突破した感想 · 承",
                 "Content": "この先に何があるかなんて、あまり考えないんだ。<br>たとえ、誰が僕の前に立ちはだかろうとも、僕は前へ進まなければならないから。",
                 "Tips": [
-                    "Unlocks at Ascension Phase 2"
+                    "突破段階「2」で解放"
                 ]
             },
             {
                 "Title": "突破した感想 · 転",
                 "Content": "力が強くなった…だがまだ足りない、これだけでは力の探求に過ぎない。<br>「黎明」が訪れる前に、「暗闇」を照らす人が必要なんだ…",
                 "Tips": [
-                    "Unlocks at Ascension Phase 4"
+                    "突破段階「4」で解放"
                 ]
             },
             {
                 "Title": "突破した感想 · 結",
                 "Content": "罪を消すために、僕はひとりで長い夜を歩かなければならないと思っていた。<br>しかし君のおかげで、僕はまた間違っていたと気付けた。礼を言うよ、「我が友」よ。",
                 "Tips": [
-                    "Unlocks at Ascension Phase 6"
+                    "突破段階「6」で解放"
                 ]
             },
             {

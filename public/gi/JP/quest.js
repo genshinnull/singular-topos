@@ -47,6 +47,69 @@ var _chapter = [
         "Intro": ""
     },
     {
+        "_id": 10191,
+        "Num": "荒瀧 · 生命のロックイリデッセンスビッグツアー · 下",
+        "Title": "荒瀧 · 生命のロックイリデッセンスビッグツアー！",
+        "IT": "",
+        "Tab": "",
+        "Icon": "UI_ChapterIcon_GreatFestivalV2",
+        "Intro": ""
+    },
+    {
+        "_id": 10190,
+        "Num": "荒瀧 · 生命のロックイリデッセンスビッグツアー · 上",
+        "Title": "ただのイリデッセンスツアーじゃない",
+        "IT": "",
+        "Tab": "",
+        "Icon": "UI_ChapterIcon_GreatFestivalV2",
+        "Intro": ""
+    },
+    {
+        "_id": 10185,
+        "Num": "諧律のカンティクル · 最終章",
+        "Title": "鎮魂曲",
+        "IT": "",
+        "Tab": "",
+        "Icon": "UI_ChapterIcon_Fontaine",
+        "Intro": ""
+    },
+    {
+        "_id": 10184,
+        "Num": "諧律のカンティクル · 第一章",
+        "Title": "海の魔王の宮殿にて",
+        "IT": "",
+        "Tab": "",
+        "Icon": "UI_ChapterIcon_Fontaine",
+        "Intro": ""
+    },
+    {
+        "_id": 10183,
+        "Num": "諧律のカンティクル · 序曲",
+        "Title": "奇異な町の夢",
+        "IT": "",
+        "Tab": "",
+        "Icon": "UI_ChapterIcon_Fontaine",
+        "Intro": ""
+    },
+    {
+        "_id": 10182,
+        "Num": "諧律のカンティクル · 第二章",
+        "Title": "縛られた囚人",
+        "IT": "",
+        "Tab": "",
+        "Icon": "UI_ChapterIcon_Fontaine",
+        "Intro": ""
+    },
+    {
+        "_id": 10181,
+        "Num": "諧律のカンティクル · 第三章",
+        "Title": "ファルサリアのラプソディ",
+        "IT": "",
+        "Tab": "",
+        "Icon": "UI_ChapterIcon_Fontaine",
+        "Intro": ""
+    },
+    {
         "_id": 10173,
         "Num": "錬金と経営 4",
         "Title": "任務完遂",
@@ -129,38 +192,38 @@ var _chapter = [
     },
     {
         "_id": 10164,
-        "Num": "薔薇と銃士 第四幕",
+        "Num": "銃士と薔薇 第四幕",
         "Title": "薔薇は何処に咲き誇る",
         "IT": "",
         "Tab": "",
-        "Icon": "UI_ChapterIcon_Filmfest",
+        "Icon": "UI_ChapterIcon_Fontaine",
         "Intro": ""
     },
     {
         "_id": 10163,
-        "Num": "薔薇と銃士 第三幕",
+        "Num": "銃士と薔薇 第三幕",
         "Title": "霧に隠れし孤島",
         "IT": "",
         "Tab": "",
-        "Icon": "UI_ChapterIcon_Filmfest",
+        "Icon": "UI_ChapterIcon_Fontaine",
         "Intro": ""
     },
     {
         "_id": 10162,
-        "Num": "薔薇と銃士 第二幕",
+        "Num": "銃士と薔薇 第二幕",
         "Title": "フレームの内と外に映る虚実",
         "IT": "",
         "Tab": "",
-        "Icon": "UI_ChapterIcon_Filmfest",
+        "Icon": "UI_ChapterIcon_Fontaine",
         "Intro": ""
     },
     {
         "_id": 10161,
-        "Num": "薔薇と銃士 第一幕",
+        "Num": "銃士と薔薇 第一幕",
         "Title": "静寂を切り裂く銃声",
         "IT": "",
         "Tab": "",
-        "Icon": "UI_ChapterIcon_Filmfest",
+        "Icon": "UI_ChapterIcon_Fontaine",
         "Intro": ""
     },
     {
@@ -351,6 +414,24 @@ var _chapter = [
         "Tab": "",
         "Icon": "UI_ChapterIcon_Gcg",
         "Intro": ""
+    },
+    {
+        "_id": 2049,
+        "Num": "金狼の章 第二幕",
+        "Title": "誓いを守りし者",
+        "IT": "セノ",
+        "Tab": "",
+        "Icon": "UI_ChapterIcon_Cyno",
+        "Intro": "スメールシティで新たな事件が起きた。<br>当事者の身分、そして自分との関係性を考慮した結果、大マハマトラのセノは自ら調査すべきだと考えた。<br>しかし、沈黙する謎、砂塵の裏に隠された秘密…<br>すべては始まりに過ぎなかった。"
+    },
+    {
+        "_id": 2047,
+        "Num": "浄煉の炎の章 第一幕",
+        "Title": "炉火の消える時",
+        "IT": "アルレッキーノ",
+        "Tab": "",
+        "Icon": "UI_ChapterIcon_Arlecchino",
+        "Intro": "存在するはずのないの影が壁炉の家を彷徨っている。<br>彼女は火の光の届かない場所を歩き回り、善をもたらしながら、悪も生み出している。<br>誰かが尋ねれば、彼女は埋もれた過去を語るだろう。<br>…しかしそれより、彼女は自分の結末を知りたがっている。"
     },
     {
         "_id": 2046,

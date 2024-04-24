@@ -77,6 +77,75 @@ var _eventvers = [
                 "Tutorial": []
             }
         ]
+    },
+    {
+        "Ver": "4.6",
+        "Events": [
+            {
+                "_id": 5188,
+                "Name": "Specially-Shaped Saurian Search",
+                "Desc": "One day, you and Paimon receive a mysterious commission from the Adventurers' Guild: \"Protagonist Wanted.\" You set off on a new journey, searching for wondrous companions...",
+                "Intro": "<color style='color:#D3BC8E;'>Event Guidelines</color><br>One day, you and Paimon receive a mysterious commission from the Adventurers' Guild: \"Protagonist Wanted.\" You set off on a new journey, searching for wondrous companions...<br><br><color style='color:#D3BC8E;'>Eligibility Requirements</color><br>Reach Adventure Rank 30, and complete the Archon Quest \"Song of the Dragon and Freedom.\"<br><br><color style='color:#D3BC8E;'>Event Rules</color><br>After the first day of the event, a new part of the quest will begin every two days. Complete the quest to unlock the associated challenge, until the entire quest has been unlocked on day 7.<br>During challenges, Travelers can select the difficulty and their \"Negotiation Strategies.\"<br>Different evaluations will be given based on the difficulty of the challenge chosen and the Negotiation Strategies employed, and rewards will be awarded based on the evaluation earned.",
+                "Reward": [
+                    201,
+                    104003,
+                    104339,
+                    105002,
+                    104013,
+                    202
+                ],
+                "Tutorial": []
+            },
+            {
+                "_id": 2030,
+                "Name": "Iridescent Arataki Rockin' for Life Tour de Force of Awesomeness",
+                "Desc": "On a certain day, you and Paimon receive an invitation sent by one Arataki Itto, inviting you to take part in an event. Spurred onward by the unbridled passion within, you embark on a journey to Watatsumi Island...",
+                "Intro": "<color style='color:#D3BC8E;'>Event Guidelines</color><br>On a certain day, you and Paimon receive an invitation sent by one Arataki Itto, inviting you to take part in an event. Spurred onward by the unbridled passion within, you embark on a journey to Watatsumi Island..<br><br><color style='color:#D3BC8E;'>Eligibility</color><br>Reach Adventure Rank 30 and complete the following prerequisite quest: \"Ritou Escape Plan.\" Complete the Story Quests \"Taurus Iracundus Chapter: Act I\" and \"Imperatrix Umbrosa Chapter: Act II\" to get the best experience from this event.<br><br><color style='color:#D3BC8E;'>Event Rules</color><br>The \"Iridescent Arataki Rockin' for Life Tour de Force of Awesomeness\" is split into 3 main stages:<br><br>Stage 1: Xtreme Carnival Ensemble<br>Use instruments to play music freely.<br><br>Stage 2: Trillion Trinket Trawl<br>Collect items based on Dvorak's list, and help him make everything the set needs.<br><br>Stage 3: A Meeting of Melodies<br>Converse with music enthusiasts by listening to and restoring melodies by filling in the missing notes. Then, invite them to participate in the music festival.",
+                "Reward": [
+                    201,
+                    104319,
+                    1055,
+                    220097,
+                    104322,
+                    104003,
+                    104112,
+                    105002,
+                    104013,
+                    202
+                ],
+                "Tutorial": []
+            },
+            {
+                "_id": 5189,
+                "Name": "Vibro-Crystal Applications",
+                "Desc": "Two engineers from Fontaine have arrived at the outskirts of The Chasm to develop economically viable products on the basis of Vibro-Crystal theory, and thus have decided that they require more data on the harmonic resonance between these \"Vibro-Crystals.\"<br>Connect Transmitter and Receiver Crystals to try out the various harmonic responses produced and defeat your enemies with ease.",
+                "Intro": "<color style='color:#D3BC8E;'>Event Guidelines</color><br>Two engineers from Fontaine have arrived at the outskirts of The Chasm to develop economically viable products on the basis of Vibro-Crystal theory, and thus have decided that they require more data on the harmonic resonance between these \"Vibro-Crystals.\" Connect Transmitter and Receiver Crystals to try out the various harmonic responses produced, allowing you to defeat your foes with ease and obtain great rewards.<br><br><color style='color:#D3BC8E;'>Eligibility</color><br>Reach Adventure Rank 28 and complete the Archon Quest \"The Fond Farewell.\"<br><br><color style='color:#D3BC8E;'>Event Rules</color><br>For the first 6 days of the Vibro-Crystal Applications event, one new challenge will be unlocked each day. During each challenge, you can use trial characters provided by the event or your own to set up two parties and complete the first and second halves of each combat trial.<br><br>Vibro-Crystal Resonance: Each group in each stage can configure their own Vibro-Crystal setup to obtain different combat buffs. Vibro-Crystals are divided into two types:<br>· Transmitter Crystals govern the triggers for the buff effects.<br>· Receiver Crystals govern the effects once the conditions are met.<br>Activate the Transmitter Crystals to obtain the buffs from the Receiver Crystals.<br>When multiple \"Transmitter Crystals\" are connected to the same \"Receiver Crystal,\" the effect triggered by using different conditions in the challenge will stack, giving a small boost to the stacked effect. For more details, please view the Vibro-Crystal Harmonics page.<br><br>The goal of the challenge is to defeat as many opponents as possible within the time limit to score points. When the challenge ends, you will receive insignias based on this score.<br><br>Food and other items are not available during the Vibro-Crystal Applications challenges.",
+                "Reward": [
+                    201,
+                    104003,
+                    114014,
+                    104013,
+                    202
+                ],
+                "Tutorial": [
+                    13350
+                ]
+            },
+            {
+                "_id": 5190,
+                "Name": "Windtrace: Seekers and Strategy",
+                "Desc": "The game that passes down Mondstadt's history, Windtrace, is open once more in a new form!<br>Play as the resisting Rebels and evade capture by the Hunter sent by the aristocracy by competing against one another in the Contested Zones until the hour of the hunt ends and obtain Windtrace Coins during the game to earn various rewards.",
+                "Intro": "<color style='color:#D3BC8E;'>Event Summary</color><br>Gygax of Mondstadt has been improving Windtrace, adding all sorts of new design elements and renaming it \"Windtrace: Seekers and Strategy.\" Now, he is also calling for volunteer test players. Take part to obtain Windtrace Coins and unlock different levels of rewards.<br><br><color style='color:#D3BC8E;'>Eligibility</color><br>Reach Adventure Rank 20 to take part in \"Windtrace: Seekers and Strategy.\"<br><br><color style='color:#D3BC8E;'>Event Rules</color><br>1. On each of the six days of the event after it has begun, the maximum number of Windtrace Coins you can collect is increased by 1,000.<br>2. You can earn Windtrace Coins in Solo Mode and matchmade games alongside up to 2 friends. If you use the latter method, all the members of your party will be Rebels. You will be unable to obtain Windtrace Coins while playing together with 3 friends.",
+                "Reward": [
+                    201,
+                    104003,
+                    114014,
+                    104013,
+                    202
+                ],
+                "Tutorial": []
+            }
+        ]
     }
 ]
 
@@ -98,6 +167,16 @@ var _items = {
             "Blossom of Wealth Revitalization Reward"
         ],
         "Icon": "UI_ItemIcon_202"
+    },
+    "1055": {
+        "_id": 1055,
+        "R": 4,
+        "Name": "Gorou",
+        "Desc": "The great general of Watatsumi Island's forces. He is deeply trusted by his subordinates.",
+        "Src": [
+            "Wish"
+        ],
+        "Icon": "UI_AvatarIcon_Gorou_Card"
     },
     "104003": {
         "_id": 104003,
@@ -190,6 +269,28 @@ var _items = {
         "Icon": "UI_ItemIcon_104319",
         "Link": 1
     },
+    "104322": {
+        "_id": 104322,
+        "R": 4,
+        "Name": "Philosophies of Transience",
+        "Desc": "Talent Level-Up material.<br>Transience is the dream of the nation of thunder.<br>The fleeting nature of this mortal world is the essence of beauty, for are our lives in this world not akin to the levin flash? Yet the might of the divine comes suddenly, and before the roar of eternity, who can stand?",
+        "Src": [
+            "Crafted"
+        ],
+        "Icon": "UI_ItemIcon_104322",
+        "Link": 1
+    },
+    "104339": {
+        "_id": 104339,
+        "R": 3,
+        "Name": "Guide to Equity",
+        "Desc": "Talent Level-Up Material.<br>The shore of the Nation of Water is equity.<br>Equity is the foundation upon which Fontaine was founded. Equity forms the standard of the law. If law loses the essence of equity, it will become a chessboard played for profit.",
+        "Src": [
+            "Crafted"
+        ],
+        "Icon": "UI_ItemIcon_104339",
+        "Link": 1
+    },
     "105002": {
         "_id": 105002,
         "R": 3,
@@ -207,6 +308,17 @@ var _items = {
             "Crafted"
         ],
         "Icon": "UI_ItemIcon_114003",
+        "Link": 1
+    },
+    "114014": {
+        "_id": 114014,
+        "R": 3,
+        "Name": "Lustrous Stone from Guyun",
+        "Desc": "Weapon Ascension Material.<br>The learned know that Guyun Stone Forest is far more than simply a miraculous sight on the sea to behold: It is the cemetery of the former gods of Liyue. Hatred and filth have periodically risen up from it, but all have been subdued by a demon-conquering young man.",
+        "Src": [
+            "Crafted"
+        ],
+        "Icon": "UI_ItemIcon_114014",
         "Link": 1
     },
     "114038": {
@@ -274,6 +386,14 @@ var _items = {
         ],
         "Icon": "UI_ItemIcon_114058",
         "Link": 1
+    },
+    "220097": {
+        "_id": 220097,
+        "R": 4,
+        "Name": "Nightwind Horn",
+        "Desc": "This exquisite horn is a Fontainian instrument that can be used in performances, and was a gift from Dvorak to you.<br>They say the tones of the horn are both rich and mellow as well as gentle, like a gentle evening breeze blowing among a thicket of trees. So, Fontainian composers often use horns to vividly bring the imagery of hunters and forests to life. Without a doubt, this instrument is eminently suited to a musical gala celebrating \"life.\"",
+        "Src": [],
+        "Icon": "UI_ItemIcon_220097"
     },
     "390524": {
         "_id": 390524,
@@ -367,6 +487,28 @@ var _tuts = {
             {
                 "I": "UI_Activity_AutoTimeStop_03",
                 "D": "<color style='color:#FFCC33;'>Menacing Projectiles</color> and <color style='color:#FFCC33;'>Energizing Projectiles</color> will appear at intervals during the challenge. You will take DMG if hit by Menacing Projectiles, while Energizing Projectiles will grant you Fayz Force and increase your Verification Score."
+            }
+        ]
+    },
+    "13350": {
+        "T": "Vibro-Crystal Harmonics Methods and Principles",
+        "S": "Gameplay Tutorial",
+        "L": [
+            {
+                "I": "UI_Activity_CrystalLink_01",
+                "D": "During the \"Vibro-Crystal Applications\" event, you must split your characters into <color=#FFE14BFF>2 parties</color> for the challenge. Before you start combat, you may equip each party with a Vibro-Crystal Harmonics Schema. Combine <color=#FFE14BFF>Transmitter Crystals and Receiver Crystals to obtain different combat buffs.</color>"
+            },
+            {
+                "I": "UI_Activity_CrystalLink_02",
+                "D": "<color=#FFE14BFF>Each Transmitter Crystal can only project its radiation upon one Receiver Crystal, but each Receiver can receive transmissions from 3 Transmitters.</color> Using different Transmitter Crystals to trigger Receivers will increase their effects. Check the Vibro-Crystal Harmonics description to see the extent to which these buffs may extend."
+            },
+            {
+                "I": "UI_Activity_CrystalLink_03",
+                "D": "As the challenge proceeds, <color=#FFE14BFF>successfully triggering the harmonic response between Transmitter and Receiver Crystals</color> will accrue Harmonic Points. When these points reach a certain amount, the Harmonic Strength will increase, granting characters combat buffs: <color=#FFE14BFF>all party members' CRIT DMG will be increased</color>. However, if you do not trigger a harmonic response within a certain time period, the Harmonic Strength you have gained will fade..."
+            },
+            {
+                "I": "UI_Activity_CrystalLink_04",
+                "D": "During this challenge, you must <color=#FFE14BFF>defeat opponents that constantly emerge to obtain points within the allotted time</color>. Once the challenge ends, you will gain different insignias based on the number of points you gained."
             }
         ]
     }

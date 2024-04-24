@@ -1,43 +1,7 @@
 // Auto Generated
 
 var _mq = {
-    "LineCount": [
-        {
-            "Name": "_0",
-            "ID": 0,
-            "Count": 7
-        },
-        {
-            "Name": "Chevreuse",
-            "ID": "1081",
-            "Count": 6
-        },
-        {
-            "Name": "Lyney",
-            "ID": "1071",
-            "Count": 6
-        },
-        {
-            "Name": "Lynette",
-            "ID": "518",
-            "Count": 4
-        },
-        {
-            "Name": "Investigate",
-            "ID": "13938",
-            "Count": 3
-        },
-        {
-            "Name": "Investigate",
-            "ID": "13941",
-            "Count": 1
-        },
-        {
-            "Name": "Bernard",
-            "ID": "13937",
-            "Count": 1
-        }
-    ],
+    "LineCount": [],
     "Num": "Hangout Event: Lynette - Act I",
     "Title": "Checks & Cats",
     "IT": "Lynette",
@@ -308,12 +272,7 @@ var _sq = {
     "1918523": {
         "Desc": "Follow Bonnie",
         "Talk": [
-            [
-                {
-                    "N": "Investigate",
-                    "T": ""
-                }
-            ]
+            []
         ]
     },
     "1918508": {
@@ -328,122 +287,19 @@ var _sq = {
     "1918512": {
         "Desc": "Investigate the clues in the base",
         "Talk": [
-            [
-                {
-                    "N": "Chevreuse",
-                    "T": "Aha, just as we thought — this is where the Imitation Sinthe was being made..."
-                },
-                {
-                    "N": "_0",
-                    "T": "[Medicine] (Help Chevreuse identify the drugs...)"
-                },
-                {
-                    "N": "_0",
-                    "T": "These bottles and jars... They're all Imitation Sinthe?"
-                },
-                {
-                    "N": "Chevreuse",
-                    "T": "...Looks like he's got more than just Imitation Sinthe stashed around here... In addition to the raw materials needed to synthesize the substance itself, there's a large quantity of cleaning agents and a few drugs I haven't been able to identify."
-                },
-                {
-                    "N": "Chevreuse",
-                    "T": "These cleaning agents are likely used to dispel traces of the substance... like its smell."
-                },
-                {
-                    "N": "Chevreuse",
-                    "T": "The Special Patrol did some digging into Imitation Sinthe. Our records indicate that it's very difficult for ordinary people to detect traces left behind by this stuff. I'm sure that was the case for Pierre as well."
-                },
-                {
-                    "N": "Chevreuse",
-                    "T": "It must have taken a considerable amount of time and skill to ensure all those traces get washed away."
-                },
-                {
-                    "N": "Chevreuse",
-                    "T": "But what are these other drugs for..."
-                }
-            ]
+            []
         ]
     },
     "1918510": {
         "Desc": "Investigate the clues in the base",
         "Talk": [
-            [
-                {
-                    "N": "Lynette",
-                    "T": "...When the Marechaussee Phantom searched Pierre's house, there was no sign of these barrels, right?"
-                },
-                {
-                    "N": "_0",
-                    "T": "He must've moved them. But carrying them all the way out here would attract way too much attention."
-                },
-                {
-                    "N": "Lynette",
-                    "T": "You're right. That doesn't seem like his way of doing things... How did he get them here then?"
-                },
-                {
-                    "N": "_0",
-                    "T": "(Examine the barrels...)"
-                },
-                {
-                    "N": "Investigate",
-                    "T": "(The barrels show signs of water damage. Dried-up water stains can be seen around the circumference of the barrels...)"
-                },
-                {
-                    "N": "Investigate",
-                    "T": "(There seems to be a pattern to the location of the water stains. For some reason, they appear to be limited to the lower half of the barrels.)"
-                },
-                {
-                    "N": "Investigate",
-                    "T": "(The lids don't seem very tight, leaving sizeable gaps around the edges. But, there doesn't appear to be any traces of water inside the barrels.)"
-                },
-                {
-                    "N": "Lynette",
-                    "T": "Only the lower halves of the barrels appear to have been submerged in water..."
-                }
-            ]
+            []
         ]
     },
     "1918511": {
         "Desc": "Investigate the clues in the base",
         "Talk": [
-            [
-                {
-                    "N": "Lyney",
-                    "T": "The material these bags are made of... It's quite rare..."
-                },
-                {
-                    "N": "_0",
-                    "T": "[Knowledge] (Help Lyney assess the material...)"
-                },
-                {
-                    "N": "_0",
-                    "T": "Doesn't it look similar to the material used for your Magic Pockets?"
-                },
-                {
-                    "N": "Lyney",
-                    "T": "...It's the very same, actually — Romaritime Flower fiber. But, there's something special about the composition of these bags. I took a closer look, and it appears they're not only waterproof but also corrosion and leak-resistant."
-                },
-                {
-                    "N": "Lyney",
-                    "T": "Even the strings look specially designed to keep the bags closed nice and tight."
-                },
-                {
-                    "N": "Lyney",
-                    "T": "I came across some bags made of the same material just now, but they were much smaller and thinner. From the look of them, they seemed far less durable as well."
-                },
-                {
-                    "N": "_0",
-                    "T": "So... kind of like one of those small, sealed bags?"
-                },
-                {
-                    "N": "Lyney",
-                    "T": "...Very similar, actually. Normally, it would be easy for a Guard Poodle to sniff out the Imitation Sinthe, but if it was sealed away in a bag like that, it might be possible to elude detection for some time."
-                },
-                {
-                    "N": "Lyney",
-                    "T": "But what could these big bags be for then... If the goal is to keep the Imitation Sinthe hidden and sealed away, these bags seem a bit too conspicuous..."
-                }
-            ]
+            []
         ]
     },
     "1918502": {
@@ -491,23 +347,13 @@ var _sq = {
     "1918519": {
         "Desc": "Attempt to close the case",
         "Talk": [
-            [
-                {
-                    "N": "Lynette",
-                    "T": ""
-                }
-            ]
+            []
         ]
     },
     "1918524": {
         "Desc": "",
         "Talk": [
-            [
-                {
-                    "N": "Bernard",
-                    "T": ""
-                }
-            ]
+            []
         ]
     },
     "1918525": {
