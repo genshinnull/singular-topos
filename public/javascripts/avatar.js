@@ -1,5 +1,7 @@
 $(function () {
 
+    ICON_NOT_SHOW = []
+
     _AvatarDataConfig = {}
     _AvatarSkillPConfig = {}
     _AvatarAttackConfig = {}
