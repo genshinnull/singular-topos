@@ -199,13 +199,11 @@ $(function () {
                                 class: 'avatar-head',
                                 event: {
                                     error: function (d) {
-                                        $(d.sender).remove()
-                                    }
-                                },
-                                event: {
-                                    error: function (d) {
                                         $(d.sender).hide()
                                     }
+                                },
+                                a: {
+                                    loading: 'lazy'
                                 }
                             },
                             {

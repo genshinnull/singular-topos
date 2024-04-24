@@ -464,6 +464,9 @@ $(function () {
                             error: function (d) {
                                 $(d.sender).hide()
                             }
+                        },
+                        a: {
+                            loading: 'lazy'
                         }
                     },
                     {
@@ -529,6 +532,9 @@ $(function () {
                                     'max-width': '48px',
                                     margin: '0px',
                                 },
+                                a: {
+                                    loading: 'lazy'
+                                }
                             },
                             {
                                 img: function (p) {
@@ -559,6 +565,9 @@ $(function () {
                                     width: '30%',
                                     'max-width': '48px',
                                     margin: '0px',
+                                },
+                                a: {
+                                    loading: 'lazy'
                                 }
                             },
                         ],
@@ -1341,6 +1350,9 @@ $(function () {
                                                                 error: function (d) {
                                                                     $(d.sender).hide()
                                                                 }
+                                                            },
+                                                            a: {
+                                                                loading: 'lazy'
                                                             }
                                                         },
                                                         {

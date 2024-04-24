@@ -979,6 +979,9 @@ $(function () {
                                 error: function (d) {
                                     $(d.sender).remove()
                                 }
+                            },
+                            a: {
+                                loading: 'lazy'
                             }
                         },
                         {
@@ -1141,6 +1144,9 @@ $(function () {
                                 error: function (d) {
                                     $(d.sender).remove()
                                 }
+                            },
+                            a: {
+                                loading: 'lazy'
                             }
                         },
                         {
@@ -1227,6 +1233,9 @@ $(function () {
                                 }
                             },
                             class: 'icon',
+                            a: {
+                                loading: 'lazy'
+                            }
                         },
                         {
                             p: t.Name,
@@ -2808,7 +2817,10 @@ $(function () {
                                         $(d.sender).remove()
                                     }
                                 },
-                                class: 'icon'
+                                class: 'icon',
+                                a: {
+                                    loading: 'lazy'
+                                }
                             },
                             {
                                 p: t.Name,

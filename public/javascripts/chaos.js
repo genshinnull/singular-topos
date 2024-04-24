@@ -392,7 +392,10 @@ $(function () {
                                 return imgpre + 'images/Element/' + k.data + '.png'
                             },
                             class: 'elem_',
-                            data: cur_floor_data.ElemUpper
+                            data: cur_floor_data.ElemUpper,
+                            a: {
+                                loading: 'lazy'
+                            }
                         },
                         {
                             p: txt.Chart_Subtitle[lang],
@@ -418,7 +421,10 @@ $(function () {
                                 return imgpre + 'images/Element/' + k.data + '.png'
                             },
                             class: 'elem_',
-                            data: cur_floor_data.ElemLower
+                            data: cur_floor_data.ElemLower,
+                            a: {
+                                loading: 'lazy'
+                            }
                         },
                         {
                             p: txt.Chart_Subtitle[lang],
@@ -598,6 +604,9 @@ $(function () {
                                         $(d.sender).siblings('.hasimgname').removeClass('hasimgname')
                                         $(d.sender).parent().addClass('monicon')
                                     },
+                                },
+                                a: {
+                                    loading: 'lazy'
                                 }
                             },
                             {
@@ -617,7 +626,10 @@ $(function () {
                                         return imgpre + 'images/Element/' + k.data + '.png'
                                     },
                                     class: 'elem',
-                                    data: me["2"]
+                                    data: me["2"],
+                                    a: {
+                                        loading: 'lazy'
+                                    }
                                 },
                                 class: 'monelem'
                             },

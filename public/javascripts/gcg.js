@@ -183,6 +183,14 @@ $(function () {
                             {
                                 img: imgpre + 'images/GCG/' + (t.Icon ? t.Icon : 'UI_Gcg_CardBack_01') + '.png',
                                 class: 'item-icon',
+                                event: {
+                                    error: function (d) {
+                                        $(d.sender).attr('src', imgpre + 'images/GCG/UI_Gcg_CardBack_01.png')
+                                    }
+                                },
+                                a: {
+                                    loading: 'lazy'
+                                }
                             },
                             {
                                 div: [
@@ -346,7 +354,12 @@ $(function () {
                                 div: {
                                     img: imgpre + 'images/GCG/' + (this_item.Icon ? this_item.Icon : 'UI_Gcg_CardBack_01') + '.png',
                                 },
-                                class: 'weapon_left'
+                                class: 'weapon_left',
+                                event: {
+                                    error: function (d) {
+                                        $(d.sender).attr('src', imgpre + 'images/GCG/UI_Gcg_CardBack_01.png')
+                                    }
+                                }
                             },
                             {
                                 div: [
@@ -568,7 +581,12 @@ $(function () {
                                 div: {
                                     img: imgpre + 'images/GCG/' + (this_item_2.Icon ? this_item_2.Icon : 'UI_Gcg_CardBack_01') + '.png',
                                 },
-                                class: 'weapon_left'
+                                class: 'weapon_left',
+                                event: {
+                                    error: function (d) {
+                                        $(d.sender).attr('src', imgpre + 'images/GCG/UI_Gcg_CardBack_01.png')
+                                    }
+                                }
                             },
                             {
                                 div: [
@@ -683,7 +701,12 @@ $(function () {
                                 div: {
                                     img: imgpre + 'images/GCG/' + (this_item.Icon ? this_item.Icon : 'UI_Gcg_CardBack_01') + '.png',
                                 },
-                                class: 'weapon_left'
+                                class: 'weapon_left',
+                                event: {
+                                    error: function (d) {
+                                        $(d.sender).attr('src', imgpre + 'images/GCG/UI_Gcg_CardBack_01.png')
+                                    }
+                                }
                             },
                             {
                                 div: [
@@ -871,7 +894,12 @@ $(function () {
                                 div: {
                                     img: imgpre + 'images/GCG/' + (this_item.Icon ? this_item.Icon : 'UI_Gcg_CardBack_01') + '.png',
                                 },
-                                class: 'weapon_left'
+                                class: 'weapon_left',
+                                event: {
+                                    error: function (d) {
+                                        $(d.sender).attr('src', imgpre + 'images/GCG/UI_Gcg_CardBack_01.png')
+                                    }
+                                }
                             },
                             {
                                 div: [
