@@ -6429,7 +6429,7 @@ var links = {
                 "EN": "Imaginarium Theater",
                 "RU": "Театр Воображариум"
             },
-            "Link": "/gi/fantasy"
+            "Link": "/gi/maze"
         },
         {
             "Name": {

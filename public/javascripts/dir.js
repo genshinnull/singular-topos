@@ -129,9 +129,9 @@ var GI = [
         },
         "Features": [],
         "Href": {
-            "CH": "/gi/fantasy",
-            "EN": "/gi/fantasy",
-            "RU": "/gi/fantasy"
+            "CH": "/gi/maze",
+            "EN": "/gi/maze",
+            "RU": "/gi/maze"
         }
     },
     {
