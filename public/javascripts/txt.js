@@ -642,9 +642,9 @@ var links = {
         },
         {
             "Name": {
-                "CH": "幻想真境",
-                "EN": "Fantasy Realm",
-                "RU": "Fantasy Realm"
+                "CH": "幻想真境剧诗",
+                "EN": "Imaginarium Theater",
+                "RU": "Imaginarium Theater"
             },
             "Link": "/gi/fantasy"
         },
