@@ -1590,7 +1590,7 @@ var _SpiralAbyssDPSData = [
             },
             {
                 "Ver": "4.7v1",
-                "DPS": 4751699
+                "DPS": 4468445
             }
         ]
     },
