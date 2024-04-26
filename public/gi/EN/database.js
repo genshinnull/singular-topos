@@ -637,6 +637,26 @@ var _SpiralAbyssSchedule = [
         ]
     },
     {
+        "Name": "4.7v1",
+        "Show": "4.7v1",
+        "Generation": 4,
+        "OpenTime": "2024/06/16 - 2024/07/16",
+        "Phases": [
+            92,
+            93
+        ],
+        "Blessings": [
+            88,
+            89
+        ],
+        "Floors": [
+            57,
+            58,
+            73,
+            74
+        ]
+    },
+    {
         "Name": "20",
         "Show": "Surprise 20",
         "Generation": 99,
@@ -1169,6 +1189,10 @@ var _SpiralAbyssDPSData = [
             {
                 "Ver": "4.6v4",
                 "DPS": 1819982
+            },
+            {
+                "Ver": "4.7v1",
+                "DPS": 1827431
             }
         ]
     },
@@ -1297,6 +1321,10 @@ var _SpiralAbyssDPSData = [
             {
                 "Ver": "4.6v4",
                 "DPS": 21419867
+            },
+            {
+                "Ver": "4.7v1",
+                "DPS": 20134085
             }
         ]
     },
@@ -1426,6 +1454,10 @@ var _SpiralAbyssDPSData = [
             {
                 "Ver": "4.6v4",
                 "DPS": 3835673
+            },
+            {
+                "Ver": "4.7v1",
+                "DPS": 3612335
             }
         ]
     },
@@ -1555,6 +1587,10 @@ var _SpiralAbyssDPSData = [
             {
                 "Ver": "4.6v4",
                 "DPS": 3448789
+            },
+            {
+                "Ver": "4.7v1",
+                "DPS": 4751699
             }
         ]
     },
@@ -1684,6 +1720,10 @@ var _SpiralAbyssDPSData = [
             {
                 "Ver": "4.6v4",
                 "DPS": 3944822
+            },
+            {
+                "Ver": "4.7v1",
+                "DPS": 4619065
             }
         ]
     }
@@ -2285,6 +2325,14 @@ var _SpiralAbyssBlessingConfig = {
     "87": {
         "Name": "Tactical Moon",
         "Desc": "When a character's HP value increases or decreases, that character <color style='color:#0000FF;'>gains a 16% increased All Elemental and Physical DMG Bonus</color> for 8s.<br>This effect can stack up to 3 times, and the duration of each stack is counted independently."
+    },
+    "88": {
+        "Name": "Acute Moon",
+        "Desc": "For 10s after the active character uses their Elemental Skill, <color style='color:#0000FF;'>DMG dealt by their Normal Attacks is increased by 20%</color>, and a tally will be kept when this character's Normal Attacks hit opponents. The tally can increase by 1 up to once every 0.1s, and once it reaches 3, a shockwave is unleashed at the opponent's location that <color style='color:#0000FF;'>deals True DMG to nearby opponents</color>, and the tally will be reset. Up to 1 shockwave can be unleashed this way every 1.5s, and the tally is cleared when the character leaves the field."
+    },
+    "89": {
+        "Name": "Healing Moon",
+        "Desc": "After a character receives healing, their <color style='color:#0000FF;'>Elemental Skill DMG is increased by 20%</color>. Lasts for 8s, up to 3 stacks. Each stack duration is calculated independently."
     },
     "1001": {
         "Name": "Precipitant Moon",
@@ -12955,6 +13003,608 @@ var _SpiralAbyssFloorConfig = {
                                         0
                                     ]
                                 ]
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "73": {
+        "Disorder": "All party members receive a 60% Hydro DMG Bonus.<br>All party members receive a 60% Electro DMG Bonus.",
+        "ShowVers": [
+            1
+        ],
+        "Chambers": [
+            {
+                "Name": "11-1",
+                "Level": 88,
+                "GoalType": 1,
+                "GoalParam": 0,
+                "Buff": {
+                    "Buff1": [
+                        1,
+                        2,
+                        4,
+                        5,
+                        20,
+                        21,
+                        23,
+                        24
+                    ],
+                    "Buff2": [
+                        15,
+                        25,
+                        26,
+                        28,
+                        29,
+                        30,
+                        35
+                    ],
+                    "Buff3": [
+                        7,
+                        22,
+                        31
+                    ]
+                },
+                "Upper": [
+                    {
+                        "WaveDesc": 1024,
+                        "Monsters": [
+                            {
+                                "ID": 112,
+                                "Num": 6,
+                                "Mark": true
+                            },
+                            {
+                                "ID": 105,
+                                "Num": 6,
+                                "Mark": true
+                            },
+                            {
+                                "ID": 113,
+                                "Num": 6,
+                                "Mark": true
+                            },
+                            {
+                                "ID": 106,
+                                "Num": 4,
+                                "Mark": true
+                            },
+                            {
+                                "ID": 107,
+                                "Num": 2,
+                                "Mark": true
+                            }
+                        ]
+                    }
+                ],
+                "Lower": [
+                    {
+                        "WaveDesc": 1024,
+                        "Monsters": [
+                            {
+                                "ID": 110,
+                                "Num": 6,
+                                "Mark": true
+                            },
+                            {
+                                "ID": 108,
+                                "Num": 6,
+                                "Mark": true
+                            },
+                            {
+                                "ID": 111,
+                                "Num": 6,
+                                "Mark": true
+                            },
+                            {
+                                "ID": 109,
+                                "Num": 6,
+                                "Mark": true
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "Name": "11-2",
+                "Level": 90,
+                "GoalType": 0,
+                "GoalParam": 1,
+                "Buff": {
+                    "Buff1": [
+                        1,
+                        2,
+                        4,
+                        5,
+                        20,
+                        21,
+                        23,
+                        24
+                    ],
+                    "Buff2": [
+                        15,
+                        25,
+                        26,
+                        28,
+                        29,
+                        30,
+                        35
+                    ],
+                    "Buff3": [
+                        7,
+                        22,
+                        34
+                    ]
+                },
+                "Upper": [
+                    {
+                        "WaveDesc": 1,
+                        "Monsters": [
+                            {
+                                "ID": 60404,
+                                "Num": 2,
+                                "Note": {
+                                    "Text": "Electro",
+                                    "Color": "Elec"
+                                }
+                            }
+                        ]
+                    },
+                    {
+                        "WaveDesc": 2,
+                        "Monsters": [
+                            {
+                                "ID": 60402,
+                                "Num": 2,
+                                "Note": {
+                                    "Text": "Pyro",
+                                    "Color": "Fire"
+                                }
+                            }
+                        ]
+                    }
+                ],
+                "Lower": [
+                    {
+                        "WaveDesc": 1,
+                        "Monsters": [
+                            {
+                                "ID": 5102,
+                                "Num": 1,
+                                "Note": {
+                                    "Text": "Legend",
+                                    "Color": "Water"
+                                }
+                            },
+                            {
+                                "ID": 5112,
+                                "Num": 1,
+                                "Note": {
+                                    "Text": "Legend",
+                                    "Color": "Water"
+                                }
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "Name": "11-3",
+                "Level": 92,
+                "GoalType": 0,
+                "GoalParam": 3,
+                "Buff": {
+                    "Buff1": [
+                        1,
+                        2,
+                        4,
+                        5,
+                        20,
+                        21,
+                        23,
+                        24
+                    ],
+                    "Buff2": [
+                        15,
+                        25,
+                        26,
+                        28,
+                        29,
+                        30,
+                        35
+                    ],
+                    "Buff3": [
+                        19
+                    ]
+                },
+                "Upper": [
+                    {
+                        "WaveDesc": 1,
+                        "Monsters": [
+                            {
+                                "ID": 30105,
+                                "Num": 1
+                            },
+                            {
+                                "ID": 30106,
+                                "Num": 2
+                            }
+                        ]
+                    },
+                    {
+                        "WaveDesc": 2,
+                        "Monsters": [
+                            {
+                                "ID": 40302,
+                                "Num": 2
+                            }
+                        ]
+                    }
+                ],
+                "Lower": [
+                    {
+                        "WaveDesc": 61101,
+                        "Monsters": [
+                            {
+                                "ID": 61101,
+                                "Num": 1
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "74": {
+        "Disorder": "For this floor only, the ley line flow will be normal.",
+        "ShowVers": [
+            1
+        ],
+        "Chambers": [
+            {
+                "Name": "12-1",
+                "Level": 95,
+                "GoalType": 0,
+                "GoalParam": 3,
+                "Buff": {
+                    "Buff1": [
+                        1,
+                        2,
+                        4,
+                        5,
+                        20,
+                        21,
+                        23,
+                        24
+                    ],
+                    "Buff2": [
+                        15,
+                        25,
+                        26,
+                        28,
+                        29,
+                        30,
+                        35
+                    ],
+                    "Buff3": [
+                        7,
+                        22,
+                        34
+                    ]
+                },
+                "Upper": [
+                    {
+                        "WaveDesc": 1,
+                        "Monsters": [
+                            {
+                                "ID": 40401,
+                                "Num": 1,
+                                "Affix": [
+                                    5221
+                                ]
+                            },
+                            {
+                                "ID": 40402,
+                                "Num": 1,
+                                "Affix": [
+                                    5221
+                                ]
+                            },
+                            {
+                                "ID": 40403,
+                                "Num": 1,
+                                "Affix": [
+                                    5221
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "WaveDesc": 2,
+                        "Monsters": [
+                            {
+                                "ID": 40101,
+                                "Num": 1
+                            }
+                        ]
+                    },
+                    {
+                        "WaveDesc": 3,
+                        "Monsters": [
+                            {
+                                "ID": 40302,
+                                "Num": 2
+                            }
+                        ]
+                    },
+                    {
+                        "WaveDesc": 4,
+                        "Monsters": [
+                            {
+                                "ID": 54101,
+                                "Num": 1,
+                                "Affix": [
+                                    5271
+                                ],
+                                "Note": {
+                                    "Text": "Abyss Version"
+                                }
+                            },
+                            {
+                                "ID": 54102,
+                                "Num": 1,
+                                "Affix": [
+                                    5271
+                                ],
+                                "Note": {
+                                    "Text": "Abyss Version"
+                                }
+                            }
+                        ]
+                    }
+                ],
+                "Lower": [
+                    {
+                        "WaveDesc": 1,
+                        "Monsters": [
+                            {
+                                "ID": 10302,
+                                "Num": 1
+                            },
+                            {
+                                "ID": 20101,
+                                "Note": {
+                                    "Text": "Double Shield"
+                                },
+                                "Num": 2,
+                                "Affix": [
+                                    5002
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "WaveDesc": 2,
+                        "Monsters": [
+                            {
+                                "ID": 20302,
+                                "Num": 2
+                            }
+                        ]
+                    },
+                    {
+                        "WaveDesc": 3,
+                        "Monsters": [
+                            {
+                                "ID": 20801,
+                                "Num": 2
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "Name": "12-2",
+                "Level": 98,
+                "GoalType": 0,
+                "GoalParam": 3,
+                "Buff": {
+                    "Buff1": [
+                        1,
+                        2,
+                        4,
+                        5,
+                        20,
+                        21,
+                        23,
+                        24
+                    ],
+                    "Buff2": [
+                        15,
+                        25,
+                        26,
+                        28,
+                        29,
+                        30,
+                        35
+                    ],
+                    "Buff3": [
+                        7,
+                        22,
+                        34
+                    ]
+                },
+                "Upper": [
+                    {
+                        "WaveDesc": 50901,
+                        "Monsters": [
+                            {
+                                "ID": 50901,
+                                "Num": 1,
+                                "Affix": [
+                                    9999
+                                ],
+                                "Note": {
+                                    "Text": "SP"
+                                }
+                            }
+                        ]
+                    }
+                ],
+                "Lower": [
+                    {
+                        "WaveDesc": 1,
+                        "Monsters": [
+                            {
+                                "ID": 51001,
+                                "Num": 1
+                            },
+                            {
+                                "ID": 51002,
+                                "Num": 1
+                            }
+                        ]
+                    },
+                    {
+                        "WaveDesc": 2,
+                        "Monsters": [
+                            {
+                                "ID": 40659,
+                                "Num": 2,
+                                "Note": {
+                                    "Text": "Pneuma"
+                                }
+                            }
+                        ]
+                    },
+                    {
+                        "WaveDesc": 3,
+                        "Monsters": [
+                            {
+                                "ID": 20501,
+                                "Num": 2
+                            }
+                        ]
+                    },
+                    {
+                        "WaveDesc": 4,
+                        "Monsters": [
+                            {
+                                "ID": 40652,
+                                "Num": 1,
+                                "Note": {
+                                    "Text": "Pneuma"
+                                }
+                            },
+                            {
+                                "ID": 40658,
+                                "Num": 1,
+                                "Note": {
+                                    "Text": "Pneuma"
+                                }
+                            },
+                            {
+                                "ID": 40662,
+                                "Num": 1,
+                                "Note": {
+                                    "Text": "Pneuma"
+                                }
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "Name": "12-3",
+                "Level": 100,
+                "GoalType": 0,
+                "GoalParam": 3,
+                "Buff": {
+                    "Buff1": [
+                        1,
+                        2,
+                        4,
+                        5,
+                        20,
+                        21,
+                        23,
+                        24
+                    ],
+                    "Buff2": [
+                        15,
+                        25,
+                        26,
+                        28,
+                        29,
+                        30,
+                        35
+                    ],
+                    "Buff3": [
+                        19
+                    ]
+                },
+                "Upper": [
+                    {
+                        "WaveDesc": 40501,
+                        "Monsters": [
+                            {
+                                "ID": 40501,
+                                "Num": 1,
+                                "Affix": [
+                                    5222
+                                ],
+                                "Note": {
+                                    "Text": "Abyss Version"
+                                }
+                            }
+                        ]
+                    }
+                ],
+                "Lower": [
+                    {
+                        "WaveDesc": 1,
+                        "Monsters": [
+                            {
+                                "ID": 30201,
+                                "Num": 1,
+                                "Affix": [
+                                    5001
+                                ],
+                                "Note": {
+                                    "Text": "Attack Enhance"
+                                }
+                            },
+                            {
+                                "ID": 30106,
+                                "Num": 2
+                            }
+                        ]
+                    },
+                    {
+                        "WaveDesc": 2,
+                        "Monsters": [
+                            {
+                                "ID": 61003,
+                                "Num": 1
+                            },
+                            {
+                                "ID": 61603,
+                                "Num": 2
+                            }
+                        ]
+                    },
+                    {
+                        "WaveDesc": 3,
+                        "Monsters": [
+                            {
+                                "ID": 61004,
+                                "Num": 1
+                            },
+                            {
+                                "ID": 61601,
+                                "Num": 2
                             }
                         ]
                     }

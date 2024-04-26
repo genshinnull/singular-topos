@@ -637,6 +637,26 @@ var _SpiralAbyssSchedule = [
         ]
     },
     {
+        "Name": "4.7v1",
+        "Show": "4.7v1",
+        "Generation": 4,
+        "OpenTime": "2024/06/16 - 2024/07/16",
+        "Phases": [
+            92,
+            93
+        ],
+        "Blessings": [
+            88,
+            89
+        ],
+        "Floors": [
+            57,
+            58,
+            73,
+            74
+        ]
+    },
+    {
         "Name": "20",
         "Show": "惊喜 20",
         "Generation": 99,
@@ -1169,6 +1189,10 @@ var _SpiralAbyssDPSData = [
             {
                 "Ver": "4.6v4",
                 "DPS": 1819982
+            },
+            {
+                "Ver": "4.7v1",
+                "DPS": 1827431
             }
         ]
     },
@@ -1297,6 +1321,10 @@ var _SpiralAbyssDPSData = [
             {
                 "Ver": "4.6v4",
                 "DPS": 21419867
+            },
+            {
+                "Ver": "4.7v1",
+                "DPS": 20134085
             }
         ]
     },
@@ -1426,6 +1454,10 @@ var _SpiralAbyssDPSData = [
             {
                 "Ver": "4.6v4",
                 "DPS": 3835673
+            },
+            {
+                "Ver": "4.7v1",
+                "DPS": 3612335
             }
         ]
     },
@@ -1555,6 +1587,10 @@ var _SpiralAbyssDPSData = [
             {
                 "Ver": "4.6v4",
                 "DPS": 3448789
+            },
+            {
+                "Ver": "4.7v1",
+                "DPS": 4751699
             }
         ]
     },
@@ -1684,6 +1720,10 @@ var _SpiralAbyssDPSData = [
             {
                 "Ver": "4.6v4",
                 "DPS": 3944822
+            },
+            {
+                "Ver": "4.7v1",
+                "DPS": 4619065
             }
         ]
     }
@@ -2285,6 +2325,14 @@ var _SpiralAbyssBlessingConfig = {
     "87": {
         "Name": "得策之月",
         "Desc": "角色的当前生命值提升或降低时，该角色<color style='color:#0000FF;'>获得16%所有元素伤害与物理伤害加成</color>，持续8秒。<br>此效果至多叠加3层，每层独立计时。"
+    },
+    "88": {
+        "Name": "锐进之月",
+        "Desc": "当前场上角色施放元素战技后的10秒内，<color style='color:#0000FF;'>普通攻击造成的伤害提升20%</color>，且该角色的普通攻击命中敌人时，将进行计数，每0.1秒至多进行一次计数，计数达到3次时，将在敌人的位置释放冲击波，并移除计数，对附近的敌人<color style='color:#0000FF;'>造成真实伤害</color>。每1.5秒至多通过这种方式触发一次冲击波，角色退场时将移除此效果并清空计数。"
+    },
+    "89": {
+        "Name": "攻疗之月",
+        "Desc": "角色受到治疗后，该角色的<color style='color:#0000FF;'>元素战技造成的伤害提升20%</color>。此效果持续8秒，至多叠加3层，每层独立计时。"
     },
     "1001": {
         "Name": "寒露之月",
@@ -12955,6 +13003,608 @@ var _SpiralAbyssFloorConfig = {
                                         0
                                     ]
                                 ]
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "73": {
+        "Disorder": "队伍中所有角色获得60%水元素伤害加成。<br>队伍中所有角色获得60%雷元素伤害加成。",
+        "ShowVers": [
+            1
+        ],
+        "Chambers": [
+            {
+                "Name": "11-1",
+                "Level": 88,
+                "GoalType": 1,
+                "GoalParam": 0,
+                "Buff": {
+                    "Buff1": [
+                        1,
+                        2,
+                        4,
+                        5,
+                        20,
+                        21,
+                        23,
+                        24
+                    ],
+                    "Buff2": [
+                        15,
+                        25,
+                        26,
+                        28,
+                        29,
+                        30,
+                        35
+                    ],
+                    "Buff3": [
+                        7,
+                        22,
+                        31
+                    ]
+                },
+                "Upper": [
+                    {
+                        "WaveDesc": 1024,
+                        "Monsters": [
+                            {
+                                "ID": 112,
+                                "Num": 6,
+                                "Mark": true
+                            },
+                            {
+                                "ID": 105,
+                                "Num": 6,
+                                "Mark": true
+                            },
+                            {
+                                "ID": 113,
+                                "Num": 6,
+                                "Mark": true
+                            },
+                            {
+                                "ID": 106,
+                                "Num": 4,
+                                "Mark": true
+                            },
+                            {
+                                "ID": 107,
+                                "Num": 2,
+                                "Mark": true
+                            }
+                        ]
+                    }
+                ],
+                "Lower": [
+                    {
+                        "WaveDesc": 1024,
+                        "Monsters": [
+                            {
+                                "ID": 110,
+                                "Num": 6,
+                                "Mark": true
+                            },
+                            {
+                                "ID": 108,
+                                "Num": 6,
+                                "Mark": true
+                            },
+                            {
+                                "ID": 111,
+                                "Num": 6,
+                                "Mark": true
+                            },
+                            {
+                                "ID": 109,
+                                "Num": 6,
+                                "Mark": true
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "Name": "11-2",
+                "Level": 90,
+                "GoalType": 0,
+                "GoalParam": 1,
+                "Buff": {
+                    "Buff1": [
+                        1,
+                        2,
+                        4,
+                        5,
+                        20,
+                        21,
+                        23,
+                        24
+                    ],
+                    "Buff2": [
+                        15,
+                        25,
+                        26,
+                        28,
+                        29,
+                        30,
+                        35
+                    ],
+                    "Buff3": [
+                        7,
+                        22,
+                        34
+                    ]
+                },
+                "Upper": [
+                    {
+                        "WaveDesc": 1,
+                        "Monsters": [
+                            {
+                                "ID": 60404,
+                                "Num": 2,
+                                "Note": {
+                                    "Text": "雷",
+                                    "Color": "Elec"
+                                }
+                            }
+                        ]
+                    },
+                    {
+                        "WaveDesc": 2,
+                        "Monsters": [
+                            {
+                                "ID": 60402,
+                                "Num": 2,
+                                "Note": {
+                                    "Text": "火",
+                                    "Color": "Fire"
+                                }
+                            }
+                        ]
+                    }
+                ],
+                "Lower": [
+                    {
+                        "WaveDesc": 1,
+                        "Monsters": [
+                            {
+                                "ID": 5102,
+                                "Num": 1,
+                                "Note": {
+                                    "Text": "地方传奇",
+                                    "Color": "Water"
+                                }
+                            },
+                            {
+                                "ID": 5112,
+                                "Num": 1,
+                                "Note": {
+                                    "Text": "地方传奇",
+                                    "Color": "Water"
+                                }
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "Name": "11-3",
+                "Level": 92,
+                "GoalType": 0,
+                "GoalParam": 3,
+                "Buff": {
+                    "Buff1": [
+                        1,
+                        2,
+                        4,
+                        5,
+                        20,
+                        21,
+                        23,
+                        24
+                    ],
+                    "Buff2": [
+                        15,
+                        25,
+                        26,
+                        28,
+                        29,
+                        30,
+                        35
+                    ],
+                    "Buff3": [
+                        19
+                    ]
+                },
+                "Upper": [
+                    {
+                        "WaveDesc": 1,
+                        "Monsters": [
+                            {
+                                "ID": 30105,
+                                "Num": 1
+                            },
+                            {
+                                "ID": 30106,
+                                "Num": 2
+                            }
+                        ]
+                    },
+                    {
+                        "WaveDesc": 2,
+                        "Monsters": [
+                            {
+                                "ID": 40302,
+                                "Num": 2
+                            }
+                        ]
+                    }
+                ],
+                "Lower": [
+                    {
+                        "WaveDesc": 61101,
+                        "Monsters": [
+                            {
+                                "ID": 61101,
+                                "Num": 1
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "74": {
+        "Disorder": "仅在此层，地脉的涌流平缓通顺。",
+        "ShowVers": [
+            1
+        ],
+        "Chambers": [
+            {
+                "Name": "12-1",
+                "Level": 95,
+                "GoalType": 0,
+                "GoalParam": 3,
+                "Buff": {
+                    "Buff1": [
+                        1,
+                        2,
+                        4,
+                        5,
+                        20,
+                        21,
+                        23,
+                        24
+                    ],
+                    "Buff2": [
+                        15,
+                        25,
+                        26,
+                        28,
+                        29,
+                        30,
+                        35
+                    ],
+                    "Buff3": [
+                        7,
+                        22,
+                        34
+                    ]
+                },
+                "Upper": [
+                    {
+                        "WaveDesc": 1,
+                        "Monsters": [
+                            {
+                                "ID": 40401,
+                                "Num": 1,
+                                "Affix": [
+                                    5221
+                                ]
+                            },
+                            {
+                                "ID": 40402,
+                                "Num": 1,
+                                "Affix": [
+                                    5221
+                                ]
+                            },
+                            {
+                                "ID": 40403,
+                                "Num": 1,
+                                "Affix": [
+                                    5221
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "WaveDesc": 2,
+                        "Monsters": [
+                            {
+                                "ID": 40101,
+                                "Num": 1
+                            }
+                        ]
+                    },
+                    {
+                        "WaveDesc": 3,
+                        "Monsters": [
+                            {
+                                "ID": 40302,
+                                "Num": 2
+                            }
+                        ]
+                    },
+                    {
+                        "WaveDesc": 4,
+                        "Monsters": [
+                            {
+                                "ID": 54101,
+                                "Num": 1,
+                                "Affix": [
+                                    5271
+                                ],
+                                "Note": {
+                                    "Text": "满血召唤"
+                                }
+                            },
+                            {
+                                "ID": 54102,
+                                "Num": 1,
+                                "Affix": [
+                                    5271
+                                ],
+                                "Note": {
+                                    "Text": "满血召唤"
+                                }
+                            }
+                        ]
+                    }
+                ],
+                "Lower": [
+                    {
+                        "WaveDesc": 1,
+                        "Monsters": [
+                            {
+                                "ID": 10302,
+                                "Num": 1
+                            },
+                            {
+                                "ID": 20101,
+                                "Note": {
+                                    "Text": "双倍护盾"
+                                },
+                                "Num": 2,
+                                "Affix": [
+                                    5002
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "WaveDesc": 2,
+                        "Monsters": [
+                            {
+                                "ID": 20302,
+                                "Num": 2
+                            }
+                        ]
+                    },
+                    {
+                        "WaveDesc": 3,
+                        "Monsters": [
+                            {
+                                "ID": 20801,
+                                "Num": 2
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "Name": "12-2",
+                "Level": 98,
+                "GoalType": 0,
+                "GoalParam": 3,
+                "Buff": {
+                    "Buff1": [
+                        1,
+                        2,
+                        4,
+                        5,
+                        20,
+                        21,
+                        23,
+                        24
+                    ],
+                    "Buff2": [
+                        15,
+                        25,
+                        26,
+                        28,
+                        29,
+                        30,
+                        35
+                    ],
+                    "Buff3": [
+                        7,
+                        22,
+                        34
+                    ]
+                },
+                "Upper": [
+                    {
+                        "WaveDesc": 50901,
+                        "Monsters": [
+                            {
+                                "ID": 50901,
+                                "Num": 1,
+                                "Affix": [
+                                    9999
+                                ],
+                                "Note": {
+                                    "Text": "SP"
+                                }
+                            }
+                        ]
+                    }
+                ],
+                "Lower": [
+                    {
+                        "WaveDesc": 1,
+                        "Monsters": [
+                            {
+                                "ID": 51001,
+                                "Num": 1
+                            },
+                            {
+                                "ID": 51002,
+                                "Num": 1
+                            }
+                        ]
+                    },
+                    {
+                        "WaveDesc": 2,
+                        "Monsters": [
+                            {
+                                "ID": 40659,
+                                "Num": 2,
+                                "Note": {
+                                    "Text": "芒"
+                                }
+                            }
+                        ]
+                    },
+                    {
+                        "WaveDesc": 3,
+                        "Monsters": [
+                            {
+                                "ID": 20501,
+                                "Num": 2
+                            }
+                        ]
+                    },
+                    {
+                        "WaveDesc": 4,
+                        "Monsters": [
+                            {
+                                "ID": 40652,
+                                "Num": 1,
+                                "Note": {
+                                    "Text": "芒"
+                                }
+                            },
+                            {
+                                "ID": 40658,
+                                "Num": 1,
+                                "Note": {
+                                    "Text": "芒"
+                                }
+                            },
+                            {
+                                "ID": 40662,
+                                "Num": 1,
+                                "Note": {
+                                    "Text": "芒"
+                                }
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "Name": "12-3",
+                "Level": 100,
+                "GoalType": 0,
+                "GoalParam": 3,
+                "Buff": {
+                    "Buff1": [
+                        1,
+                        2,
+                        4,
+                        5,
+                        20,
+                        21,
+                        23,
+                        24
+                    ],
+                    "Buff2": [
+                        15,
+                        25,
+                        26,
+                        28,
+                        29,
+                        30,
+                        35
+                    ],
+                    "Buff3": [
+                        19
+                    ]
+                },
+                "Upper": [
+                    {
+                        "WaveDesc": 40501,
+                        "Monsters": [
+                            {
+                                "ID": 40501,
+                                "Num": 1,
+                                "Affix": [
+                                    5222
+                                ],
+                                "Note": {
+                                    "Text": "开局隐身"
+                                }
+                            }
+                        ]
+                    }
+                ],
+                "Lower": [
+                    {
+                        "WaveDesc": 1,
+                        "Monsters": [
+                            {
+                                "ID": 30201,
+                                "Num": 1,
+                                "Affix": [
+                                    5001
+                                ],
+                                "Note": {
+                                    "Text": "强攻强化"
+                                }
+                            },
+                            {
+                                "ID": 30106,
+                                "Num": 2
+                            }
+                        ]
+                    },
+                    {
+                        "WaveDesc": 2,
+                        "Monsters": [
+                            {
+                                "ID": 61003,
+                                "Num": 1
+                            },
+                            {
+                                "ID": 61603,
+                                "Num": 2
+                            }
+                        ]
+                    },
+                    {
+                        "WaveDesc": 3,
+                        "Monsters": [
+                            {
+                                "ID": 61004,
+                                "Num": 1
+                            },
+                            {
+                                "ID": 61601,
+                                "Num": 2
                             }
                         ]
                     }
