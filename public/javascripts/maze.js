@@ -111,7 +111,7 @@ $(function () {
             },
             {
                 "CH": "关卡战斗本身没有限时。如果在限定时间内完成，则会取得「完美演出」，并获得 1 颗星。每一关完美演出的时间限制都介于 75s~90s 之间。通关时持有的星越多，获得的奖励就越丰厚。",
-                "EN": "Stage battles are not timed. If battles are completed within limited time, \"Perfect Performance\" is achieved and you will gain a Star. The Perfect Performance time limit of every stage is between 75s and 90s.<br>After finishing, the more Stars you have the more rewards you will get. "
+                "EN": "There is no time limit for simply clearing a stage. However, if battles are completed within limited time, \"Perfect Performance\" is achieved and you will gain a Star. The Perfect Performance time limit of every stage is between 75s and 90s.<br>After finishing, the more Stars you have the more rewards you will get. "
             }
         ],
         [
