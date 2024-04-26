@@ -142,8 +142,8 @@ $(function () {
                 "EN": "Rewards"
             },
             {
-                "CH": "@首次通关「幻想真境剧诗」，获得 1100 原石。#<br>每期会根据取得的最高星数获得原石奖励，@8 星可获得 620 原石#。<br>完成第 3 关后，可对换当期开幕角色的「表演诀窍」。",
-                "EN": "@Completing Imaginarium Theater for the first time rewards 1100 Primogems.#<br>In each phase, Primogems will be rewarded according to the maximum number of Stars gained: @8 Stars will give 620 Primogems#.<br>After completing stage 3, you can exchange Thespian Tricks for the current Opening Characters."
+                "CH": "@首次通关「幻想真境剧诗」，获得 1100 原石。#<br>每期会根据取得的最高星数获得原石奖励，@8 星可获得 620 原石#。<br>完成第 3 关后，可兑换特定角色的「表演诀窍」。",
+                "EN": "@Completing Imaginarium Theater for the first time rewards 1100 Primogems.#<br>In each phase, Primogems will be rewarded according to the maximum number of Stars gained: @8 Stars will give 620 Primogems#.<br>After completing stage 3, you can exchange Thespian Tricks for certain characters."
             },
             10
         ],
@@ -153,8 +153,8 @@ $(function () {
                 "EN": "Thespian Tricks"
             },
             {
-                "CH": "「表演诀窍」是特定角色的特殊动作，可在角色拍照界面使用。",
-                "EN": "Thespian Tricks are special poses of characters that can be used when taking photographs."
+                "CH": "「表演诀窍」是特定角色的特殊动作，可在角色拍照界面使用。<br><b>@4.7 表演诀窍角色：#重云、神里绫人、琴、香菱、诺艾尔、雷电将军</b>",
+                "EN": "Thespian Tricks are special poses of characters that can be used when taking photographs.<br><b>@4.7 Thespian Tricks characters: #Chongyun, Ayato, Jean, Xiangling, Noelle, Raiden Shogun</b>"
             },
             11
         ]
