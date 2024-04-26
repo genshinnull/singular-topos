@@ -110,8 +110,8 @@ $(function () {
                 "EN": "Points and Stars"
             },
             {
-                "CH": "关卡战斗本身没有限时。如果在 75s~90s 内完成，则会取得「完美演出」，并获得 1 颗星。通关时持有的星越多，获得的奖励就越丰厚。",
-                "EN": "Stage battles are not timed. If battles are completed within 75s~90s, \"Perfect Performance\" is achieved and you will gain a Star.<br>After finishing, the more Starsyou have the more rewards you will get. "
+                "CH": "关卡战斗本身没有限时。如果在限定时间内完成，则会取得「完美演出」，并获得 1 颗星。每一关完美演出的时间限制都介于 75s~90s 之间。通关时持有的星越多，获得的奖励就越丰厚。",
+                "EN": "Stage battles are not timed. If battles are completed within limited time, \"Perfect Performance\" is achieved and you will gain a Star. The Perfect Performance time limit of every stage is between 75s and 90s.<br>After finishing, the more Starsyou have the more rewards you will get. "
             }
         ],
         [
