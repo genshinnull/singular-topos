@@ -618,6 +618,16 @@ $(function () {
                                 },
                                 class: 'monelem'
                             },
+                            {
+                                span: t.Stance.toString(),
+                                class: 'monname',
+                                style: {
+                                    'margin-left': '5px',
+                                    'position': 'relative',
+                                    'bottom': '2px',
+                                    'font-weight': 'bold'
+                                }
+                            },
                         ],
                         class: 'monbottom'
                     },
@@ -637,11 +647,21 @@ $(function () {
                                 br: ''
                             },
                             {
+                                span: 'SPD <b><color style="color:#2545ba;">' + t.SPD.toString() + '</color></b>' + (me["6"] ? ` <color style='color:#666;'>[${((stage_eg ? (stage_eg.SPD ? stage_eg.SPD : 1) : 1) * me["6"] * 100).toFixed(0)}%]</color>` : ''),
+                                class: 'monname'
+                            },
+                            {
+                                br: ''
+                            },
+                            {
                                 span: function () {
-                                    var s = 'PTS <b><color style="color:;">' + t.Score.toString() + '</color></b>'
+                                    var s = '<color style="color:;">' + t.Score.toString() + '</color>'
                                     return s
                                 },
-                                class: 'monname'
+                                class: 'monname',
+                                style: {
+                                    color: '#888',
+                                }
                             },
                         ],
                         class: 'monright'

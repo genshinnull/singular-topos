@@ -74,7 +74,7 @@ popdialog {
 }
 
 .monicon {
-    height: 41px;
+    height: 48px;
     vertical-align: middle;
 }
 
@@ -86,7 +86,7 @@ popdialog {
 
 .monname {
     vertical-align: middle;
-    font-size: 13px;
+    font-size: 12px;
     white-space: nowrap;
 }
 
@@ -612,10 +612,10 @@ input[type=number] {
         font-size: 15px;
     }
     .monicon {
-        height: 45px;
+        height: 52px;
     }
     .monname {
-        font-size: 14px
+        font-size: 13px
     }
     .ver_text_name, .ver_text_time {
         font-size: 16px;
@@ -690,10 +690,10 @@ input[type=number] {
     .a_section_head input, select { font-size: 17px; }
     .a_section_head, .a_section_head span { font-size: 20px; }
     .monicon {
-        height: 49px;
+        height: 56px;
     }
     .monname {
-        font-size: 15px
+        font-size: 14px
     }
     .ver_text_name, .ver_text_time {
         font-size: 17px;
