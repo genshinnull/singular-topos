@@ -195,7 +195,7 @@ $(function () {
                                 class: 'f_r'
                             }
                         ],
-                        class: 'floor_select',
+                        class: 'floor_select under2',
                         style: {
                             'margin-top': '30px'
                         }
@@ -224,7 +224,7 @@ $(function () {
                                 class: 'v_r'
                             }
                         ],
-                        class: 'ver',
+                        class: 'ver under2',
                         style: {
                             'margin-top': '10px',
                             'margin-bottom': '40px'
@@ -724,9 +724,9 @@ $(function () {
     $('body').on('click', '.title', function () {
         HIDE_SHOW = 1 - HIDE_SHOW
         if (HIDE_SHOW) {
-            $('.under').hide()
+            $('.under2').hide()
         } else {
-            $('.under').show()
+            $('.under2').show()
         }
     })
 
