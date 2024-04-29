@@ -395,6 +395,7 @@ schedule {
     padding: 4px 8px;
     border-radius: 8px;
     border: 2px solid #dddddd;
+    margin-top: 16px;
 }
 
 .out_hp {

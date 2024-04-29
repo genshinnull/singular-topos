@@ -10346,7 +10346,7 @@ var _card = [
             "Name": "海底宝藏",
             "Desc": "治疗我方出战角色1点，生成1个随机基础元素骰。",
             "Tag": [],
-            "Icon": "",
+            "Icon": "UI_Gcg_CardFace_Summon_Xunbao",
             "Cost": {},
             "C": [],
             "K": []
@@ -10356,7 +10356,7 @@ var _card = [
             "Name": "「清洁工作」",
             "Desc": "我方出战角色下次造成的伤害+1。（可叠加，最多叠加到+2）",
             "Tag": [],
-            "Icon": "",
+            "Icon": "UI_Gcg_CardFace_Summon_Baishoutao",
             "Cost": {},
             "C": [],
             "K": []
@@ -10366,7 +10366,7 @@ var _card = [
             "Name": "太郎丸的存款",
             "Desc": "生成1个<color style='color:#FFFFFFFF'>[b]1111[a]万能元素</color>。",
             "Tag": [],
-            "Icon": "",
+            "Icon": "UI_Gcg_CardFace_Summon_Taroumaru",
             "Cost": {},
             "C": [],
             "K": [
@@ -10378,7 +10378,7 @@ var _card = [
             "Name": "禁忌知识",
             "Desc": "无法使用此牌进行元素调和，且每回合最多只能打出1张「禁忌知识」。<br>对我方出战角色造成1点<color style='color:#FFFFFFFF'>穿透伤害</color>，抓1张牌。",
             "Tag": [],
-            "Icon": "",
+            "Icon": "UI_Gcg_CardFace_Summon_ChiWangLin",
             "Cost": {},
             "C": [],
             "K": [
@@ -10390,7 +10390,7 @@ var _card = [
             "Name": "唤醒眷属",
             "Desc": "<color style='color:#FFFFFFFF'>打出此牌或<color style='color:#FFFFFFFF'>舍弃</color>此牌时：</color>召唤一个独立的增殖生命体。",
             "Tag": [],
-            "Icon": "",
+            "Icon": "UI_Gcg_CardFace_Summon_Apep",
             "Cost": {
                 "GCG_COST_DICE_DENDRO": 2
             },
@@ -10406,7 +10406,7 @@ var _card = [
             "Name": "噬骸能量块",
             "Desc": "随机<color style='color:#FFFFFFFF'>舍弃</color>1张原本元素骰费用最高的手牌，生成1个我方出战角色类型的元素骰。如果我方出战角色是「[b]3506[a]圣骸兽」角色，则使其获得1点<color style='color:#FFFFFFFF'>[b]1110[a]充能</color>。（每回合最多打出1张）",
             "Tag": [],
-            "Icon": "",
+            "Icon": "UI_Gcg_CardFace_Summon_ScorpionSacred",
             "Cost": {},
             "C": [],
             "K": [
@@ -10419,7 +10419,7 @@ var _card = [
             "Name": "圣俗杂座",
             "Desc": "在「[b]3504[a]始基力：荒性」和「[b]3505[a]始基力：芒性」之中，切换芙宁娜的形态。<br>如果我方场上存在<color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>沙龙成员</color></color>或<color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>众水的歌者</color></color>，也切换其形态。",
             "Tag": [],
-            "Icon": "",
+            "Icon": "UI_Gcg_CardFace_Event_Event_FurinaOusiaChange",
             "Cost": {},
             "C": [],
             "K": [

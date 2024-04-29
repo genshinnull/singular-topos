@@ -8841,7 +8841,8 @@ var _ref = {
         "Desc": "When in [b]3504[a]Arkhe: Pneuma or [b]3505[a]Arkhe: Ousia states, switch Furina's state.<br>If you have <color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>Salon Members</color></color> or <color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>Singer of Many Waters</color></color> on the field, change their state as well.",
         "Tag": [],
         "Cost": {},
-        "Ref": 3
+        "Ref": 3,
+        "Icon": "UI_Gcg_CardFace_Event_Event_FurinaOusiaChange"
     },
     "112114": {
         "_id": 112114,
@@ -9012,7 +9013,8 @@ var _ref = {
         "Cost": {
             "GCG_COST_DICE_ELECTRO": 3
         },
-        "Ref": 3
+        "Ref": 3,
+        "Icon": "UI_Gcg_CardFace_Summon_Keqing"
     },
     "114032": {
         "_id": 114032,
@@ -9740,7 +9742,8 @@ var _ref = {
         "Desc": "Randomly <color style='color:#FFFFFFFF'>Discard</color> 1 Card with the highest Cost in your Hand and create 1 Elemental Die of the same Type as your active character. If your active character is a [b]3506[a]Consecrated Beast, gain 1 <color style='color:#FFFFFFFF'>[b]1110[a]Energy</color> instead. (Can play 1 such card per Round)",
         "Tag": [],
         "Cost": {},
-        "Ref": 3
+        "Ref": 3,
+        "Icon": "UI_Gcg_CardFace_Summon_ScorpionSacred"
     },
     "124052": {
         "_id": 124052,
@@ -9813,7 +9816,8 @@ var _ref = {
         "Cost": {
             "GCG_COST_DICE_DENDRO": 2
         },
-        "Ref": 3
+        "Ref": 3,
+        "Icon": "UI_Gcg_CardFace_Summon_Apep"
     },
     "127022": {
         "_id": 127022,

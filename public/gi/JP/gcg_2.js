@@ -8841,7 +8841,8 @@ var _ref = {
         "Desc": "「[b]3504[a]アルケー：ウーシア」と「[b]3505[a]アルケー：プネウマ」のうち、フリーナの状態を切り替える。<br>味方のフィールドに<color style='color:#FFFFFFFF'></color>または<color style='color:#FFFFFFFF'>が存在する場合</color>、その形態も切り替える。JP0H",
         "Tag": [],
         "Cost": {},
-        "Ref": 3
+        "Ref": 3,
+        "Icon": "UI_Gcg_CardFace_Event_Event_FurinaOusiaChange"
     },
     "112114": {
         "_id": 112114,
@@ -9012,7 +9013,8 @@ var _ref = {
         "Cost": {
             "GCG_COST_DICE_ELECTRO": 3
         },
-        "Ref": 3
+        "Ref": 3,
+        "Icon": "UI_Gcg_CardFace_Summon_Keqing"
     },
     "114032": {
         "_id": 114032,
@@ -9740,7 +9742,8 @@ var _ref = {
         "Desc": "元素サイコロのコストが最も高い手札をランダムで1枚し、味方の出撃キャラの元素タイプに応じた元素サイコロを1個生成する。味方の出撃キャラが「[b]3506[a]聖骸獣」キャラの場合、<color style='color:#FFFFFFFF'>[b]1110[a]チャージ</color>を1獲得する。（各ラウンドで1枚のみ使用可能）JP0H",
         "Tag": [],
         "Cost": {},
-        "Ref": 3
+        "Ref": 3,
+        "Icon": "UI_Gcg_CardFace_Summon_ScorpionSacred"
     },
     "124052": {
         "_id": 124052,
@@ -9813,7 +9816,8 @@ var _ref = {
         "Cost": {
             "GCG_COST_DICE_DENDRO": 2
         },
-        "Ref": 3
+        "Ref": 3,
+        "Icon": "UI_Gcg_CardFace_Summon_Apep"
     },
     "127022": {
         "_id": 127022,

@@ -10346,7 +10346,7 @@ var _card = [
             "Name": "해저 보물",
             "Desc": "아군 출전 캐릭터의 HP를 1pt 치유하고, 랜덤으로 일반 원소 주사위를 1개 생성한다.",
             "Tag": [],
-            "Icon": "",
+            "Icon": "UI_Gcg_CardFace_Summon_Xunbao",
             "Cost": {},
             "C": [],
             "K": []
@@ -10356,7 +10356,7 @@ var _card = [
             "Name": "「청소 작업」",
             "Desc": "아군 출전 캐릭터가 다음번에 주는 피해+1pt (중첩 가능, 최대 중첩수: +2)",
             "Tag": [],
-            "Icon": "",
+            "Icon": "UI_Gcg_CardFace_Summon_Baishoutao",
             "Cost": {},
             "C": [],
             "K": []
@@ -10366,7 +10366,7 @@ var _card = [
             "Name": "타로마루의 저금",
             "Desc": "<color style='color:#FFFFFFFF'>[b]1111[a]만능 원소</color>를 1개 생성한다.",
             "Tag": [],
-            "Icon": "",
+            "Icon": "UI_Gcg_CardFace_Summon_Taroumaru",
             "Cost": {},
             "C": [],
             "K": [
@@ -10378,7 +10378,7 @@ var _card = [
             "Name": "금단의 지식",
             "Desc": "이 카드를 사용하여 원소 조정을 할 수 없으며 턴당 「금단의 지식」을 최대 1장만 사용할 수 있다.<br>아군 출전 캐릭터에게 <color style='color:#FFFFFFFF'>관통 피해</color>를 1pt 주고 카드를 1장 드로우한다KR0H",
             "Tag": [],
-            "Icon": "",
+            "Icon": "UI_Gcg_CardFace_Summon_ChiWangLin",
             "Cost": {},
             "C": [],
             "K": [
@@ -10390,7 +10390,7 @@ var _card = [
             "Name": "권속 소환KR0M",
             "Desc": "<color style='color:#FFFFFFFF'>이 카드를 사용 또는 <color style='color:#FFFFFFFF'>버리기</color>KR0H 시:</color> 독립된 증식 생명체KR0M를 1개 소환한다KR0H",
             "Tag": [],
-            "Icon": "",
+            "Icon": "UI_Gcg_CardFace_Summon_Apep",
             "Cost": {
                 "GCG_COST_DICE_DENDRO": 2
             },
@@ -10406,7 +10406,7 @@ var _card = [
             "Name": "성해 섭취 에너지 덩어리KR0M",
             "Desc": "랜덤으로 <color style='color:#FFFFFFFF'>버리기</color>KR0H이 원소 주사위 코스트가 가장 높은 카드를 1장 사용하고 아군 출전 캐릭터 타입의 원소 주사위를 1개 생성한다. 아군 출전 캐릭터가 「[b]3506[a]성해 짐승」 캐릭터일 경우, 해당 캐릭터가 <color style='color:#FFFFFFFF'>[b]1110[a]원소 에너지</color>를 1pt 획득한다. (턴당 최대 1장 사용)KR0M",
             "Tag": [],
-            "Icon": "",
+            "Icon": "UI_Gcg_CardFace_Summon_ScorpionSacred",
             "Cost": {},
             "C": [],
             "K": [
@@ -10419,7 +10419,7 @@ var _card = [
             "Name": "성과 속",
             "Desc": "「[b]3504[a]아르케의 힘: 우시아」와 「[b]3505[a]아르케의 힘: 프뉴마」 중에 푸리나의 형태를 전환한다.<br>아군 필드에 <color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>살롱 멤버</color></color> 또는 <color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>물들의 가수</color></color>이 있을 경우 형태를 전환한다.KR0M",
             "Tag": [],
-            "Icon": "",
+            "Icon": "UI_Gcg_CardFace_Event_Event_FurinaOusiaChange",
             "Cost": {},
             "C": [],
             "K": [

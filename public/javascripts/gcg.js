@@ -504,67 +504,113 @@ $(function () {
                                         _skills[k.data].C.forEach(function (u) {
                                             if (!_ref[u]) return
                                             $(k.container).render({
-                                                p: [
+                                                div: [
                                                     {
-                                                        img: imgpre + 'images/GCG_UI/JUMP.png',
-                                                        class: 'sps',
-                                                        when: _ref[u].Ref != undefined
-                                                    },
-                                                    '<b>' + _ref[u].Name + '</b><br>',
-                                                    {
-                                                        p: function (k) {
-                                                            if (_ref[u].Tag) {
-                                                                _ref[u].Tag.forEach(function (u) {
-                                                                    $(k.container).render({
-                                                                        span: _tag[u],
-                                                                        class: 'sbp',
-                                                                    })
-                                                                })
-                                                            }
-                                                            if (_ref[u].Cost) {
-                                                                for (const [d, n] of Object.entries(_ref[u].Cost)) {
-                                                                    $(k.container).render({
-                                                                        span: [
-                                                                            {
-                                                                                img: imgpre + 'images/GCG_UI/' + d + '.png',
-                                                                                class: 'cost_dice'
-                                                                            },
-                                                                            {
-                                                                                span: n.toString(),
-                                                                                class: 'sps_num',
-                                                                                style: {
-                                                                                    margin: '0',
-                                                                                }
-                                                                            }
-                                                                        ],
-                                                                        style: {
-                                                                            margin: '0',
-                                                                            position: 'relative',
-                                                                            top: '2px'
-                                                                        }
-                                                                    })
-                                                                }
+                                                        div: {
+                                                            img: imgpre + 'images/GCG/' + (_ref[u].Icon ? _ref[u].Icon : 'UI_Gcg_CardBack_01') + '.png',
+                                                            style: {
+                                                                'margin': '0 15px 0 0'
                                                             }
                                                         },
-                                                        when: (_ref[u].Tag && _ref[u].Tag.length) || Object.keys(_ref[u].Cost).length,
                                                         style: {
-                                                            'margin-top': function (k) {
-                                                                return (_ref[u].Cost && Object.entries(_ref[u].Cost).length) ? '-10px' : '4px'
-                                                            },
-                                                            'margin-bottom': '6px',
-                                                        }
+                                                            margin: '0',
+                                                            padding: '0',
+                                                            display: 'flex',
+                                                            'flex-direction': 'column',
+                                                            'justify-content': 'center',
+                                                            width: '100px',
+                                                            'max-width': '25%',
+                                                        },
+                                                        when: _ref[u].Ref,
                                                     },
-                                                    _ref[u].Desc.replaceAll('[b]', `<img class='sps' src='${imgpre}images/GCG_UI/`).replaceAll('[a]', `.png'>`),
+                                                    {
+                                                        div: {
+                                                            p: [
+                                                                {
+                                                                    img: imgpre + 'images/GCG_UI/JUMP.png',
+                                                                    class: 'sps',
+                                                                    when: _ref[u].Ref != undefined,
+                                                                    style: {
+                                                                        'margin-left': '0'
+                                                                    }
+                                                                },
+                                                                '<b>' + _ref[u].Name + '</b><br>',
+                                                                {
+                                                                    p: function (k) {
+                                                                        if (_ref[u].Tag) {
+                                                                            _ref[u].Tag.forEach(function (u) {
+                                                                                $(k.container).render({
+                                                                                    span: _tag[u],
+                                                                                    class: 'sbp',
+                                                                                })
+                                                                            })
+                                                                        }
+                                                                        if (_ref[u].Cost) {
+                                                                            for (const [d, n] of Object.entries(_ref[u].Cost)) {
+                                                                                $(k.container).render({
+                                                                                    span: [
+                                                                                        {
+                                                                                            img: imgpre + 'images/GCG_UI/' + d + '.png',
+                                                                                            class: 'cost_dice'
+                                                                                        },
+                                                                                        {
+                                                                                            span: n.toString(),
+                                                                                            class: 'sps_num',
+                                                                                            style: {
+                                                                                                margin: '0',
+                                                                                            }
+                                                                                        }
+                                                                                    ],
+                                                                                    style: {
+                                                                                        margin: '0',
+                                                                                        position: 'relative',
+                                                                                        top: '2px'
+                                                                                    }
+                                                                                })
+                                                                            }
+                                                                        }
+                                                                    },
+                                                                    when: (_ref[u].Tag && _ref[u].Tag.length) || Object.keys(_ref[u].Cost).length,
+                                                                    style: {
+                                                                        'margin-top': function (k) {
+                                                                            return (_ref[u].Cost && Object.entries(_ref[u].Cost).length) ? '-10px' : '4px'
+                                                                        },
+                                                                        'margin-bottom': '6px',
+                                                                    }
+                                                                },
+                                                                _ref[u].Desc.replaceAll('[b]', `<img class='sps' src='${imgpre}images/GCG_UI/`).replaceAll('[a]', `.png'>`),
+                                                            ],
+                                                            class: 'c_p',
+                                                            a: {
+                                                                'data-id': _ref[u]._id,
+                                                            },
+                                                            style: {
+                                                                'margin': _ref[u].Ref ? '0' : ''
+                                                            }
+                                                        },
+                                                        style: {
+                                                            margin: '0',
+                                                            padding: '0',
+                                                            display: 'flex',
+                                                            'flex-direction': 'column',
+                                                            'justify-content': 'center'
+                                                        }
+                                                    }
                                                 ],
-                                                class: 'c_p' + (_ref[u].Ref ? ' ref_card hover-shadow-white' : ''),
-                                                a: {
-                                                    'data-id': _ref[u]._id,
+                                                class: _ref[u].Ref ? ' ref_card hover-shadow-white' : '',
+                                                style: {
+                                                    margin: '0',
+                                                    padding: '0',
+                                                    display: 'flex'
                                                 }
                                             })
                                         })
                                     },
                                     when: function (k) {
                                         return _skills[k.data].C && _skills[k.data].C.length
+                                    },
+                                    style: {
+                                        margin: '0'
                                     }
                                 }
                             ],
@@ -794,61 +840,104 @@ $(function () {
                                 this_item.C.forEach(function (u) {
                                     if (!_ref[u]) return
                                     $(k.container).render({
-                                        p: [
+                                        div: [
                                             {
-                                                img: imgpre + 'images/GCG_UI/JUMP.png',
-                                                class: 'sps',
-                                                when: _ref[u].Ref != undefined
-                                            },
-                                            '<b>' + _ref[u].Name + '</b><br>',
-                                            {
-                                                p: function (k) {
-                                                    if (_ref[u].Tag) {
-                                                        _ref[u].Tag.forEach(function (u) {
-                                                            $(k.container).render({
-                                                                span: _tag[u],
-                                                                class: 'sbp',
-                                                            })
-                                                        })
-                                                    }
-                                                    if (_ref[u].Cost) {
-                                                        for (const [d, n] of Object.entries(_ref[u].Cost)) {
-                                                            $(k.container).render({
-                                                                span: [
-                                                                    {
-                                                                        img: imgpre + 'images/GCG_UI/' + d + '.png',
-                                                                        class: 'cost_dice'
-                                                                    },
-                                                                    {
-                                                                        span: n.toString(),
-                                                                        class: 'sps_num',
-                                                                        style: {
-                                                                            margin: '0',
-                                                                        }
-                                                                    }
-                                                                ],
-                                                                style: {
-                                                                    margin: '0',
-                                                                    position: 'relative',
-                                                                    top: '2px'
-                                                                }
-                                                            })
-                                                        }
+                                                div: {
+                                                    img: imgpre + 'images/GCG/' + (_ref[u].Icon ? _ref[u].Icon : 'UI_Gcg_CardBack_01') + '.png',
+                                                    style: {
+                                                        'margin': '0 15px 0 0'
                                                     }
                                                 },
-                                                when: (_ref[u].Tag && _ref[u].Tag.length) || Object.keys(_ref[u].Cost).length,
                                                 style: {
-                                                    'margin-top': function (k) {
-                                                        return (_ref[u].Cost && Object.entries(_ref[u].Cost).length) ? '-10px' : '4px'
-                                                    },
-                                                    'margin-bottom': '6px',
-                                                }
+                                                    margin: '0',
+                                                    padding: '0',
+                                                    display: 'flex',
+                                                    'flex-direction': 'column',
+                                                    'justify-content': 'center',
+                                                    width: '100px',
+                                                    'max-width': '25%',
+                                                },
+                                                when: _ref[u].Ref,
                                             },
-                                            _ref[u].Desc.replaceAll('[b]', `<img class='sps' src='${imgpre}images/GCG_UI/`).replaceAll('[a]', `.png'>`),
+                                            {
+                                                div: {
+                                                    p: [
+                                                        {
+                                                            img: imgpre + 'images/GCG_UI/JUMP.png',
+                                                            class: 'sps',
+                                                            when: _ref[u].Ref != undefined,
+                                                            style: {
+                                                                'margin-left': '0'
+                                                            }
+                                                        },
+                                                        '<b>' + _ref[u].Name + '</b><br>',
+                                                        {
+                                                            p: function (k) {
+                                                                if (_ref[u].Tag) {
+                                                                    _ref[u].Tag.forEach(function (u) {
+                                                                        $(k.container).render({
+                                                                            span: _tag[u],
+                                                                            class: 'sbp',
+                                                                        })
+                                                                    })
+                                                                }
+                                                                if (_ref[u].Cost) {
+                                                                    for (const [d, n] of Object.entries(_ref[u].Cost)) {
+                                                                        $(k.container).render({
+                                                                            span: [
+                                                                                {
+                                                                                    img: imgpre + 'images/GCG_UI/' + d + '.png',
+                                                                                    class: 'cost_dice'
+                                                                                },
+                                                                                {
+                                                                                    span: n.toString(),
+                                                                                    class: 'sps_num',
+                                                                                    style: {
+                                                                                        margin: '0',
+                                                                                    }
+                                                                                }
+                                                                            ],
+                                                                            style: {
+                                                                                margin: '0',
+                                                                                position: 'relative',
+                                                                                top: '2px'
+                                                                            }
+                                                                        })
+                                                                    }
+                                                                }
+                                                            },
+                                                            when: (_ref[u].Tag && _ref[u].Tag.length) || Object.keys(_ref[u].Cost).length,
+                                                            style: {
+                                                                'margin-top': function (k) {
+                                                                    return (_ref[u].Cost && Object.entries(_ref[u].Cost).length) ? '-10px' : '4px'
+                                                                },
+                                                                'margin-bottom': '6px',
+                                                            }
+                                                        },
+                                                        _ref[u].Desc.replaceAll('[b]', `<img class='sps' src='${imgpre}images/GCG_UI/`).replaceAll('[a]', `.png'>`),
+                                                    ],
+                                                    class: 'c_p',
+                                                    a: {
+                                                        'data-id': _ref[u]._id,
+                                                    },
+                                                    style: {
+                                                        'margin': _ref[u].Ref ? '0' : ''
+                                                    }
+                                                },
+                                                style: {
+                                                    margin: '0',
+                                                    padding: '0',
+                                                    display: 'flex',
+                                                    'flex-direction': 'column',
+                                                    'justify-content': 'center'
+                                                }
+                                            }
                                         ],
-                                        class: 'c_p' + (_ref[u].Ref ? ' ref_card hover-shadow-white' : ''),
-                                        a: {
-                                            'data-id': _ref[u]._id,
+                                        class: _ref[u].Ref ? ' ref_card hover-shadow-white' : '',
+                                        style: {
+                                            margin: '0',
+                                            padding: '0',
+                                            display: 'flex'
                                         }
                                     })
                                 })

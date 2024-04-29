@@ -8841,7 +8841,8 @@ var _ref = {
         "Desc": "「[b]3504[a]아르케의 힘: 우시아」와 「[b]3505[a]아르케의 힘: 프뉴마」 중에 푸리나의 형태를 전환한다.<br>아군 필드에 <color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>살롱 멤버</color></color> 또는 <color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>물들의 가수</color></color>이 있을 경우 형태를 전환한다.KR0M",
         "Tag": [],
         "Cost": {},
-        "Ref": 3
+        "Ref": 3,
+        "Icon": "UI_Gcg_CardFace_Event_Event_FurinaOusiaChange"
     },
     "112114": {
         "_id": 112114,
@@ -9012,7 +9013,8 @@ var _ref = {
         "Cost": {
             "GCG_COST_DICE_ELECTRO": 3
         },
-        "Ref": 3
+        "Ref": 3,
+        "Icon": "UI_Gcg_CardFace_Summon_Keqing"
     },
     "114032": {
         "_id": 114032,
@@ -9740,7 +9742,8 @@ var _ref = {
         "Desc": "랜덤으로 <color style='color:#FFFFFFFF'>버리기</color>KR0H이 원소 주사위 코스트가 가장 높은 카드를 1장 사용하고 아군 출전 캐릭터 타입의 원소 주사위를 1개 생성한다. 아군 출전 캐릭터가 「[b]3506[a]성해 짐승」 캐릭터일 경우, 해당 캐릭터가 <color style='color:#FFFFFFFF'>[b]1110[a]원소 에너지</color>를 1pt 획득한다. (턴당 최대 1장 사용)KR0M",
         "Tag": [],
         "Cost": {},
-        "Ref": 3
+        "Ref": 3,
+        "Icon": "UI_Gcg_CardFace_Summon_ScorpionSacred"
     },
     "124052": {
         "_id": 124052,
@@ -9813,7 +9816,8 @@ var _ref = {
         "Cost": {
             "GCG_COST_DICE_DENDRO": 2
         },
-        "Ref": 3
+        "Ref": 3,
+        "Icon": "UI_Gcg_CardFace_Summon_Apep"
     },
     "127022": {
         "_id": 127022,

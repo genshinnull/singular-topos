@@ -8841,7 +8841,8 @@ var _ref = {
         "Desc": "Фурина меняет состояние архэ: усия или архэ: пневма.<br>Если у вас на поле есть <color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>Участник салона</color></color> или <color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>Певец Потоков</color></color>, то состояние сменяется на соответствующее.",
         "Tag": [],
         "Cost": {},
-        "Ref": 3
+        "Ref": 3,
+        "Icon": "UI_Gcg_CardFace_Event_Event_FurinaOusiaChange"
     },
     "112114": {
         "_id": 112114,
@@ -9012,7 +9013,8 @@ var _ref = {
         "Cost": {
             "GCG_COST_DICE_ELECTRO": 3
         },
-        "Ref": 3
+        "Ref": 3,
+        "Icon": "UI_Gcg_CardFace_Summon_Keqing"
     },
     "114032": {
         "_id": 114032,
@@ -9740,7 +9742,8 @@ var _ref = {
         "Desc": "Происходит <color style='color:#FFFFFFFF'>Отказ</color> 1 карты из вашей руки, которая имеет наивысшую стоимость, и даёт 1 дайс, соответствующий элементу вашего активного персонажа. Если вашим активным персонажем является [b]3506[a]священный хищник, то <color style='color:#FFFFFFFF'>[b]1110[a]Энергия</color> увеличивается на 1 ед. (1 раз за раунд).",
         "Tag": [],
         "Cost": {},
-        "Ref": 3
+        "Ref": 3,
+        "Icon": "UI_Gcg_CardFace_Summon_ScorpionSacred"
     },
     "124052": {
         "_id": 124052,
@@ -9813,7 +9816,8 @@ var _ref = {
         "Cost": {
             "GCG_COST_DICE_DENDRO": 2
         },
-        "Ref": 3
+        "Ref": 3,
+        "Icon": "UI_Gcg_CardFace_Summon_Apep"
     },
     "127022": {
         "_id": 127022,

@@ -10346,7 +10346,7 @@ var _card = [
             "Name": "Подводное сокровище",
             "Desc": "Восстанавливает 1 HP вашему активному персонажу, вы получаете 1 базовый дайс.",
             "Tag": [],
-            "Icon": "",
+            "Icon": "UI_Gcg_CardFace_Summon_Xunbao",
             "Cost": {},
             "C": [],
             "K": []
@@ -10356,7 +10356,7 @@ var _card = [
             "Name": "«Уборку заказывали?»",
             "Desc": "Следующий урон, который нанесёт ваш активный персонаж, увеличится на 1 ед. Складывается до 2 раз.",
             "Tag": [],
-            "Icon": "",
+            "Icon": "UI_Gcg_CardFace_Summon_Baishoutao",
             "Cost": {},
             "C": [],
             "K": []
@@ -10366,7 +10366,7 @@ var _card = [
             "Name": "Фонд Таромару",
             "Desc": "Вы получаете <color style='color:#FFFFFFFF'>[b]1111[a]Универсальный элемент</color> ×1.",
             "Tag": [],
-            "Icon": "",
+            "Icon": "UI_Gcg_CardFace_Summon_Taroumaru",
             "Cost": {},
             "C": [],
             "K": [
@@ -10378,7 +10378,7 @@ var _card = [
             "Name": "Запретное знание",
             "Desc": "Эту карту нельзя использовать для Элементальной гармонизации. Карту запретного знания можно разыграть только 1 раз за раунд.<br>Ваш активный персонаж получает <color style='color:#FFFFFFFF'>Проникающий урон</color>, 1 ед., и вы берёте 1 карту.",
             "Tag": [],
-            "Icon": "",
+            "Icon": "UI_Gcg_CardFace_Summon_ChiWangLin",
             "Cost": {},
             "C": [],
             "K": [
@@ -10390,7 +10390,7 @@ var _card = [
             "Name": "Пробуждение фамильяра",
             "Desc": "<color style='color:#FFFFFFFF'>Когда вы разыгрываете эту карту или производите <color style='color:#FFFFFFFF'>Отказ</color> этой карты, она карта создаёт помощника</color> Размножающийся организм.",
             "Tag": [],
-            "Icon": "",
+            "Icon": "UI_Gcg_CardFace_Summon_Apep",
             "Cost": {
                 "GCG_COST_DICE_DENDRO": 2
             },
@@ -10406,7 +10406,7 @@ var _card = [
             "Name": "Энергетический блок Потрошителя",
             "Desc": "Происходит <color style='color:#FFFFFFFF'>Отказ</color> 1 карты из вашей руки, которая имеет наивысшую стоимость, и даёт 1 дайс, соответствующий элементу вашего активного персонажа. Если вашим активным персонажем является [b]3506[a]священный хищник, то <color style='color:#FFFFFFFF'>[b]1110[a]Энергия</color> увеличивается на 1 ед. (1 раз за раунд).",
             "Tag": [],
-            "Icon": "",
+            "Icon": "UI_Gcg_CardFace_Summon_ScorpionSacred",
             "Cost": {},
             "C": [],
             "K": [
@@ -10419,7 +10419,7 @@ var _card = [
             "Name": "Священные и мирские места",
             "Desc": "Фурина меняет состояние архэ: усия или архэ: пневма.<br>Если у вас на поле есть <color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>Участник салона</color></color> или <color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>Певец Потоков</color></color>, то состояние сменяется на соответствующее.",
             "Tag": [],
-            "Icon": "",
+            "Icon": "UI_Gcg_CardFace_Event_Event_FurinaOusiaChange",
             "Cost": {},
             "C": [],
             "K": [

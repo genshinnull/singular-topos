@@ -10346,7 +10346,7 @@ var _card = [
             "Name": "Undersea Treasure",
             "Desc": "Heals your active character for 1 HP and creates 1 basic Elemental Die.",
             "Tag": [],
-            "Icon": "",
+            "Icon": "UI_Gcg_CardFace_Summon_Xunbao",
             "Cost": {},
             "C": [],
             "K": []
@@ -10356,7 +10356,7 @@ var _card = [
             "Name": "\"Called In For Cleanup\"",
             "Desc": "Your active character will deal +1 DMG the next time they deal DMG. (Can stack. Max +2)",
             "Tag": [],
-            "Icon": "",
+            "Icon": "UI_Gcg_CardFace_Summon_Baishoutao",
             "Cost": {},
             "C": [],
             "K": []
@@ -10366,7 +10366,7 @@ var _card = [
             "Name": "Taroumaru's Savings",
             "Desc": "Create 1 <color style='color:#FFFFFFFF'>[b]1111[a]Omni Element</color>.",
             "Tag": [],
-            "Icon": "",
+            "Icon": "UI_Gcg_CardFace_Summon_Taroumaru",
             "Cost": {},
             "C": [],
             "K": [
@@ -10378,7 +10378,7 @@ var _card = [
             "Name": "Forbidden Knowledge",
             "Desc": "Cannot use this card in Elemental Tuning, and only one copy of \"Forbidden Knowledge\" can be played each round.<br>Deal 1 <color style='color:#FFFFFFFF'>Piercing DMG</color> to your opponent's active character and draw 1 card.",
             "Tag": [],
-            "Icon": "",
+            "Icon": "UI_Gcg_CardFace_Summon_ChiWangLin",
             "Cost": {},
             "C": [],
             "K": [
@@ -10390,7 +10390,7 @@ var _card = [
             "Name": "Awaken, My Kindred",
             "Desc": "<color style='color:#FFFFFFFF'>When you play this card or <color style='color:#FFFFFFFF'>Discard</color> this card:</color> Summon 1 independent Proliferated Organism.",
             "Tag": [],
-            "Icon": "",
+            "Icon": "UI_Gcg_CardFace_Summon_Apep",
             "Cost": {
                 "GCG_COST_DICE_DENDRO": 2
             },
@@ -10406,7 +10406,7 @@ var _card = [
             "Name": "Bonecruncher's Energy Block",
             "Desc": "Randomly <color style='color:#FFFFFFFF'>Discard</color> 1 Card with the highest Cost in your Hand and create 1 Elemental Die of the same Type as your active character. If your active character is a [b]3506[a]Consecrated Beast, gain 1 <color style='color:#FFFFFFFF'>[b]1110[a]Energy</color> instead. (Can play 1 such card per Round)",
             "Tag": [],
-            "Icon": "",
+            "Icon": "UI_Gcg_CardFace_Summon_ScorpionSacred",
             "Cost": {},
             "C": [],
             "K": [
@@ -10419,7 +10419,7 @@ var _card = [
             "Name": "Seats Sacred and Secular",
             "Desc": "When in [b]3504[a]Arkhe: Pneuma or [b]3505[a]Arkhe: Ousia states, switch Furina's state.<br>If you have <color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>Salon Members</color></color> or <color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>Singer of Many Waters</color></color> on the field, change their state as well.",
             "Tag": [],
-            "Icon": "",
+            "Icon": "UI_Gcg_CardFace_Event_Event_FurinaOusiaChange",
             "Cost": {},
             "C": [],
             "K": [

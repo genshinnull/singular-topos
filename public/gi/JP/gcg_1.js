@@ -10346,7 +10346,7 @@ var _card = [
             "Name": "海底の宝物",
             "Desc": "味方の出撃キャラのHPを1回復し、ランダムで基本元素サイコロを1個生成する。",
             "Tag": [],
-            "Icon": "",
+            "Icon": "UI_Gcg_CardFace_Summon_Xunbao",
             "Cost": {},
             "C": [],
             "K": []
@@ -10356,7 +10356,7 @@ var _card = [
             "Name": "「清掃作業」",
             "Desc": "味方の出撃キャラが次に与えるダメージ+1。（最大+2まで重ねられる）",
             "Tag": [],
-            "Icon": "",
+            "Icon": "UI_Gcg_CardFace_Summon_Baishoutao",
             "Cost": {},
             "C": [],
             "K": []
@@ -10366,7 +10366,7 @@ var _card = [
             "Name": "太郎丸の貯金",
             "Desc": "<color style='color:#FFFFFFFF'>[b]1111[a]万能元素</color>を1個生成する。",
             "Tag": [],
-            "Icon": "",
+            "Icon": "UI_Gcg_CardFace_Summon_Taroumaru",
             "Cost": {},
             "C": [],
             "K": [
@@ -10378,7 +10378,7 @@ var _card = [
             "Name": "禁忌の知識",
             "Desc": "このカードは元素調和に使用できない。「禁忌の知識」は各ラウンドで1枚のみ使用可能。<br>味方の出撃キャラに<color style='color:#FFFFFFFF'>貫通ダメージ</color>を1与え、手札を1枚引く。JP0H",
             "Tag": [],
-            "Icon": "",
+            "Icon": "UI_Gcg_CardFace_Summon_ChiWangLin",
             "Cost": {},
             "C": [],
             "K": [
@@ -10390,7 +10390,7 @@ var _card = [
             "Name": "眷属召喚JP0H",
             "Desc": "<color style='color:#FFFFFFFF'>このカードを使用、またはする時</color>、独立した増殖生命体JP0Hを1体召喚する。JP0H",
             "Tag": [],
-            "Icon": "",
+            "Icon": "UI_Gcg_CardFace_Summon_Apep",
             "Cost": {
                 "GCG_COST_DICE_DENDRO": 2
             },
@@ -10406,7 +10406,7 @@ var _card = [
             "Name": "喰骸エネルギークラスターJP0H",
             "Desc": "元素サイコロのコストが最も高い手札をランダムで1枚し、味方の出撃キャラの元素タイプに応じた元素サイコロを1個生成する。味方の出撃キャラが「[b]3506[a]聖骸獣」キャラの場合、<color style='color:#FFFFFFFF'>[b]1110[a]チャージ</color>を1獲得する。（各ラウンドで1枚のみ使用可能）JP0H",
             "Tag": [],
-            "Icon": "",
+            "Icon": "UI_Gcg_CardFace_Summon_ScorpionSacred",
             "Cost": {},
             "C": [],
             "K": [
@@ -10419,7 +10419,7 @@ var _card = [
             "Name": "聖俗の座客",
             "Desc": "「[b]3504[a]アルケー：ウーシア」と「[b]3505[a]アルケー：プネウマ」のうち、フリーナの状態を切り替える。<br>味方のフィールドに<color style='color:#FFFFFFFF'></color>または<color style='color:#FFFFFFFF'>が存在する場合</color>、その形態も切り替える。JP0H",
             "Tag": [],
-            "Icon": "",
+            "Icon": "UI_Gcg_CardFace_Event_Event_FurinaOusiaChange",
             "Cost": {},
             "C": [],
             "K": [

@@ -47,8 +47,8 @@ $(function () {
                 "EN": "Stages"
             },
             {
-                "CH": "第 3 / 6 / 8 关为首领敌人关卡，其他关均为普通关卡。<br>第一关为 80 级，此后缓慢增长，至最后一关 90 级。",
-                "EN": "The 3rd, 6th and 8th stages are Boss Stages. The other stages are ordinary stages.<br>The first stage is Lv80, and the level increases gradually, to Lv90 in the final stage."
+                "CH": "第 3 / 6 / 8 关为首领敌人关卡，其他关均为普通关卡。<br>第一关为 90 级，此后缓慢增长，至最后一关 95 级。",
+                "EN": "The 3rd, 6th and 8th stages are Boss Stages. The other stages are ordinary stages.<br>The first stage is Lv90, and the level increases gradually, to Lv95 in the final stage."
             },
             1
         ],

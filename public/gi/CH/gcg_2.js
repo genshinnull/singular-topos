@@ -8841,7 +8841,8 @@ var _ref = {
         "Desc": "在「[b]3504[a]始基力：荒性」和「[b]3505[a]始基力：芒性」之中，切换芙宁娜的形态。<br>如果我方场上存在<color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>沙龙成员</color></color>或<color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>众水的歌者</color></color>，也切换其形态。",
         "Tag": [],
         "Cost": {},
-        "Ref": 3
+        "Ref": 3,
+        "Icon": "UI_Gcg_CardFace_Event_Event_FurinaOusiaChange"
     },
     "112114": {
         "_id": 112114,
@@ -9012,7 +9013,8 @@ var _ref = {
         "Cost": {
             "GCG_COST_DICE_ELECTRO": 3
         },
-        "Ref": 3
+        "Ref": 3,
+        "Icon": "UI_Gcg_CardFace_Summon_Keqing"
     },
     "114032": {
         "_id": 114032,
@@ -9740,7 +9742,8 @@ var _ref = {
         "Desc": "随机<color style='color:#FFFFFFFF'>舍弃</color>1张原本元素骰费用最高的手牌，生成1个我方出战角色类型的元素骰。如果我方出战角色是「[b]3506[a]圣骸兽」角色，则使其获得1点<color style='color:#FFFFFFFF'>[b]1110[a]充能</color>。（每回合最多打出1张）",
         "Tag": [],
         "Cost": {},
-        "Ref": 3
+        "Ref": 3,
+        "Icon": "UI_Gcg_CardFace_Summon_ScorpionSacred"
     },
     "124052": {
         "_id": 124052,
@@ -9813,7 +9816,8 @@ var _ref = {
         "Cost": {
             "GCG_COST_DICE_DENDRO": 2
         },
-        "Ref": 3
+        "Ref": 3,
+        "Icon": "UI_Gcg_CardFace_Summon_Apep"
     },
     "127022": {
         "_id": 127022,
