@@ -505,7 +505,498 @@ var _AvatarTeapotTalkList_ = {
 var _AvatarTeapotTalk_ = {
     "90": {
         "_id": 90,
-        "Talks": {}
+        "Talks": {
+            "690900101": {
+                "Next": [
+                    690900102
+                ],
+                "Type": 1,
+                "Text": "This teapot is so much bigger on the inside... I can't believe it.",
+                "TNext": [
+                    690900201,
+                    690900301,
+                    690900401,
+                    690900501,
+                    690900601
+                ]
+            },
+            "690900102": {
+                "Next": [],
+                "Type": 1,
+                "Text": "Thank you for inviting me, Traveller. It's always nice to broaden one's horizons!"
+            },
+            "690900501": {
+                "Next": [
+                    690900502
+                ],
+                "Type": 0,
+                "Text": "Morning, Chevreuse!"
+            },
+            "690900502": {
+                "Next": [
+                    690900503
+                ],
+                "Type": 1,
+                "Text": "Good morning! I just finished patrolling the area and can confirm the perimeter is secure."
+            },
+            "690900503": {
+                "Next": [],
+                "Type": 1,
+                "Text": "But, it appears there isn't any exercise equipment here. I suppose I'll have to suspend my morning strength training for today."
+            },
+            "690900401": {
+                "Next": [
+                    690900402
+                ],
+                "Type": 0,
+                "Text": "Anything you want to do?"
+            },
+            "690900402": {
+                "Next": [
+                    690900403
+                ],
+                "Type": 1,
+                "Text": "It's rare that I get the chance to relax like this."
+            },
+            "690900403": {
+                "Next": [
+                    690900404,
+                    690900408
+                ],
+                "Type": 1,
+                "Text": "Also... I've been meaning to ask whether you would be willing to assist me with some missions. With your help, I imagine the perpetrators will practically catch themselves!"
+            },
+            "690900404": {
+                "Next": [
+                    690900405
+                ],
+                "Type": 0,
+                "Text": "Where's the fight?"
+            },
+            "690900405": {
+                "Next": [
+                    690900406
+                ],
+                "Type": 1,
+                "Text": "There's certainly a chance we may need to resort to violence. But, the readiness of your answer seems to suggest that you're quite used to that sort of thing."
+            },
+            "690900406": {
+                "Next": [
+                    690900407
+                ],
+                "Type": 1,
+                "Text": "Don't worry. That wasn't an accusation."
+            },
+            "690900407": {
+                "Next": [
+                    690900411
+                ],
+                "Type": 1,
+                "Text": "Sometimes, it's the only \"language\" people will understand. If anybody, I know that best of all."
+            },
+            "690900408": {
+                "Next": [
+                    690900409
+                ],
+                "Type": 0,
+                "Text": "And the compensation?"
+            },
+            "690900409": {
+                "Next": [
+                    690900410
+                ],
+                "Type": 1,
+                "Text": "I think you'll find me to be quite generous, especially when it comes to my friends."
+            },
+            "690900410": {
+                "Next": [
+                    690900411
+                ],
+                "Type": 1,
+                "Text": "Also, in case it sweetens the deal... if the food at the Victory Feast isn't to your taste, I'd be happy to share some of my more... criminally delicious snacks with you."
+            },
+            "690900411": {
+                "Next": [
+                    690900412
+                ],
+                "Type": 1,
+                "Text": "So, do we have an agreement?"
+            },
+            "690900412": {
+                "Next": [
+                    690900413
+                ],
+                "Type": 0,
+                "Text": "Alright, so what's the plan?"
+            },
+            "690900413": {
+                "Next": [
+                    690900414
+                ],
+                "Type": 1,
+                "Text": "For missions that require infiltration and surveillance, I was thinking that this teapot might make good cover."
+            },
+            "690900414": {
+                "Next": [
+                    690900415
+                ],
+                "Type": 1,
+                "Text": "But now I see that entering and exiting are rather complicated. So how about this... I bring the teapot on the mission with you inside as backup."
+            },
+            "690900415": {
+                "Next": [
+                    690900416
+                ],
+                "Type": 0,
+                "Text": "...I beg your pardon?"
+            },
+            "690900416": {
+                "Next": [
+                    690900417
+                ],
+                "Type": 1,
+                "Text": "When you hear me tap on the side of the teapot, you jump out, and we take down the perpetrators together."
+            },
+            "690900417": {
+                "Next": [
+                    690900418
+                ],
+                "Type": 1,
+                "Text": "\"Captain of the Special Security and Surveillance TEAPOT-rol\" does have a certain ring to it. It's decided then!"
+            },
+            "690900418": {
+                "Next": [
+                    690900419
+                ],
+                "Type": 0,
+                "Text": "Sorry, I can't give the teapot to you..."
+            },
+            "690900419": {
+                "Next": [
+                    690900420
+                ],
+                "Type": 1,
+                "Text": "Ah... I see."
+            },
+            "690900420": {
+                "Next": [],
+                "Type": 1,
+                "Text": "I suppose I'll have to train you to be a proper Garde then. If you can handle it, that is."
+            },
+            "690900801": {
+                "Next": [
+                    690900802
+                ],
+                "Type": 1,
+                "Text": "You know, I've sent quite a few people to the Fortress of Meropide."
+            },
+            "690900802": {
+                "Next": [
+                    690900803
+                ],
+                "Type": 1,
+                "Text": "Since it's a place of second chances... I hope they make the most of it and take the opportunity to redeem themselves."
+            },
+            "690900803": {
+                "Next": [],
+                "Type": 1,
+                "Text": "Most important of all, I hope they learn right from wrong, and turn away from crime in the future."
+            },
+            "690900301": {
+                "Next": [
+                    690900302
+                ],
+                "Type": 0,
+                "Text": "Would you like to have a chat with me?"
+            },
+            "690900302": {
+                "Next": [
+                    690900303
+                ],
+                "Type": 1,
+                "Text": "Okay. Due to confidentiality restrictions, I can't share any specific case details with you."
+            },
+            "690900303": {
+                "Next": [
+                    690900304
+                ],
+                "Type": 1,
+                "Text": "But I can tell you a story about the Special Security and Surveillance Patrol."
+            },
+            "690900304": {
+                "Next": [
+                    690900305
+                ],
+                "Type": 1,
+                "Text": "Some time ago, we lost one of the members of our platoon. He sacrificed himself while carrying out an important mission."
+            },
+            "690900305": {
+                "Next": [
+                    690900306
+                ],
+                "Type": 1,
+                "Text": "We arranged a funeral service for him and turned his effects over to his family."
+            },
+            "690900306": {
+                "Next": [
+                    690900307
+                ],
+                "Type": 1,
+                "Text": "The only thing we held onto was the cap from his uniform. It's a tradition. If his son decided to join the Gardes in the future, we would pass the cap down to him."
+            },
+            "690900307": {
+                "Next": [
+                    690900308
+                ],
+                "Type": 1,
+                "Text": "One day, after everything was settled, I saw a group of people gathered outside. I rushed over, thinking there was someone causing a disturbance."
+            },
+            "690900308": {
+                "Next": [
+                    690900309
+                ],
+                "Type": 0,
+                "Text": "Who was it? His son?"
+            },
+            "690900309": {
+                "Next": [
+                    690900310
+                ],
+                "Type": 1,
+                "Text": "It was. The boy grabbed one of my Gardes by the sleeve and asked, \"Have you seen my daddy?\""
+            },
+            "690900310": {
+                "Next": [
+                    690900311
+                ],
+                "Type": 1,
+                "Text": "He couldn't describe his father's appearance beyond the fact that he was \"big and tall.\" The boy just kept repeating his father's name over and over again, but there was little we could say in return."
+            },
+            "690900311": {
+                "Next": [
+                    690900312
+                ],
+                "Type": 1,
+                "Text": "We all knew that his father had long been part of covert operations for the Special Patrol and hadn't been able to return home after the birth of his son."
+            },
+            "690900312": {
+                "Next": [
+                    690900313
+                ],
+                "Type": 1,
+                "Text": "But there was something we didn't know. In order to protect his cover, he hadn't left behind a single picture of himself, even for his family."
+            },
+            "690900313": {
+                "Next": [
+                    690900314
+                ],
+                "Type": 1,
+                "Text": "The boy learned from his mother that his father was an \"Honored Garde of the Special Security and Surveillance Patrol.\""
+            },
+            "690900314": {
+                "Next": [
+                    690900315
+                ],
+                "Type": 1,
+                "Text": "But, I would imagine the word \"honor\" meant very little to him, and that it was even harder to comprehend that his father \"was never coming back.\""
+            },
+            "690900315": {
+                "Next": [
+                    690900316
+                ],
+                "Type": 0,
+                "Text": "..."
+            },
+            "690900316": {
+                "Next": [
+                    690900317
+                ],
+                "Type": 1,
+                "Text": "In the end, we escorted the boy home, and each member of my platoon left him with a gift."
+            },
+            "690900317": {
+                "Next": [
+                    690900318
+                ],
+                "Type": 1,
+                "Text": "Some gave him a pocket watch, a pen, or a badge."
+            },
+            "690900318": {
+                "Next": [
+                    690900319
+                ],
+                "Type": 0,
+                "Text": "What about you?"
+            },
+            "690900319": {
+                "Next": [
+                    690900320
+                ],
+                "Type": 1,
+                "Text": "I gave him a copy of my favorite novel."
+            },
+            "690900320": {
+                "Next": [
+                    690900321
+                ],
+                "Type": 1,
+                "Text": "I hope that he can be like the hero in that novel one day and have the resolve to follow his own path."
+            },
+            "690900321": {
+                "Next": [
+                    690900322
+                ],
+                "Type": 1,
+                "Text": "Whether he makes the choice to don his father's cap or follow a path that leads him away from the Gardes..."
+            },
+            "690900322": {
+                "Next": [],
+                "Type": 1,
+                "Text": "My only wish is that he feels proud of his father all the same."
+            },
+            "690900701": {
+                "Next": [
+                    690900702
+                ],
+                "Type": 1,
+                "Text": "This makes me feel like I'm back in the dorms at the Special Patrol headquarters."
+            },
+            "690900702": {
+                "Next": [
+                    690900703
+                ],
+                "Type": 1,
+                "Text": "All that's missing is the clothes hanging on the backs of the chairs, the half-empty coffee cups..."
+            },
+            "690900703": {
+                "Next": [],
+                "Type": 1,
+                "Text": "And of course, all my teammates, looking ready to pass out after an intense day."
+            },
+            "690900201": {
+                "Next": [
+                    690900202
+                ],
+                "Type": 0,
+                "Text": "How do you like it here?"
+            },
+            "690900202": {
+                "Next": [
+                    690900203
+                ],
+                "Type": 1,
+                "Text": "I find it quite splendid."
+            },
+            "690900203": {
+                "Next": [
+                    690900204
+                ],
+                "Type": 1,
+                "Text": "In my line of work, I'm lucky if I get to spend a couple of months out of the whole year in such comfortable surroundings."
+            },
+            "690900204": {
+                "Next": [
+                    690900205
+                ],
+                "Type": 0,
+                "Text": "Sounds like your working conditions must be pretty harsh!"
+            },
+            "690900205": {
+                "Next": [
+                    690900206
+                ],
+                "Type": 1,
+                "Text": "I can certainly think of several examples that fit that description. There was the time we had to dive into icy water during the dead of winter to intercept some smuggling ships."
+            },
+            "690900206": {
+                "Next": [
+                    690900207
+                ],
+                "Type": 1,
+                "Text": "Or, when we carried out a search for several days straight with no sleep to apprehend a fugitive. Luckily, the thick soles on our shoes make them extremely durable."
+            },
+            "690900207": {
+                "Next": [
+                    690900208
+                ],
+                "Type": 1,
+                "Text": "Then, of course, there was also the time during the summer when we had to hide ourselves in some bushes along a river while we waited to ambush a suspect."
+            },
+            "690900208": {
+                "Next": [
+                    690900209
+                ],
+                "Type": 1,
+                "Text": "There were a lot of poisonous insects around the river at that time of year with bites that can be quite deadly. But most insect repellants have a pungent odor that, if used, would have exposed our position."
+            },
+            "690900209": {
+                "Next": [
+                    690900210
+                ],
+                "Type": 1,
+                "Text": "So, all I could do was advise the members of my Platoon to keep their skin covered and remain in position until the suspect emerged and began to trade the stolen goods for Mora."
+            },
+            "690900210": {
+                "Next": [
+                    690900211,
+                    690900213
+                ],
+                "Type": 1,
+                "Text": "In the end, we managed to apprehend the suspect and the goods. But, a few members of my platoon passed out from heatstroke and were indisposed for quite some time."
+            },
+            "690900211": {
+                "Next": [
+                    690900212
+                ],
+                "Type": 0,
+                "Text": "I'm getting uncomfortable just thinking about all of that..."
+            },
+            "690900212": {
+                "Next": [
+                    690900215
+                ],
+                "Type": 1,
+                "Text": "Uncomfortable is part of the job. But we're used to it. After all, ensuring peace for the citizens of Fontaine is no small matter."
+            },
+            "690900213": {
+                "Next": [
+                    690900214
+                ],
+                "Type": 0,
+                "Text": "Did you come out of all of that unscathed, Chevreuse?"
+            },
+            "690900214": {
+                "Next": [
+                    690900215
+                ],
+                "Type": 1,
+                "Text": "That's a given. I am the captain, after all."
+            },
+            "690900215": {
+                "Next": [
+                    690900216
+                ],
+                "Type": 1,
+                "Text": "But... *sigh* The number of Gardes that have been injured in the line of duty has been increasing lately..."
+            },
+            "690900216": {
+                "Next": [],
+                "Type": 1,
+                "Text": "I should submit a request to the Maison Gardiennage to increase compensation for injured Gardes."
+            },
+            "690900601": {
+                "Next": [
+                    690900602
+                ],
+                "Type": 0,
+                "Text": "Good night, Chevreuse!"
+            },
+            "690900602": {
+                "Next": [],
+                "Type": 1,
+                "Text": "Get some rest, Traveller! I'm going make a few more rounds on patrol to walk off some... recent transgressions of the food variety."
+            }
+        }
     }
 }
 

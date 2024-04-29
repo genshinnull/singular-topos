@@ -588,7 +588,7 @@ var _sq = {
         ]
     },
     "300004": {
-        "Desc": "",
+        "Desc": "Observe the situation in the cave",
         "Talk": []
     },
     "300005": {

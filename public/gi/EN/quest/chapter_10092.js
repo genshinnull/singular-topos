@@ -69,8 +69,8 @@ var _mq = {
                 4007415,
                 4007408,
                 4007410,
-                4007412,
                 4007417,
+                4007412,
                 4007414,
                 4007409,
                 4007416
@@ -365,6 +365,10 @@ var _sq = {
         "Desc": "Pass the challenge of the starry sky",
         "Talk": []
     },
+    "4007417": {
+        "Desc": "Follow the strange star",
+        "Talk": []
+    },
     "4007412": {
         "Desc": "Talk to everyone",
         "Talk": [
@@ -435,10 +439,6 @@ var _sq = {
                 }
             ]
         ]
-    },
-    "4007417": {
-        "Desc": "Follow the strange star",
-        "Talk": []
     },
     "4007414": {
         "Desc": "Enter the mirage door",

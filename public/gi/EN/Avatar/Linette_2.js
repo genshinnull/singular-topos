@@ -581,6 +581,25 @@ var _AvatarTeapotTalk_ = {
                 "Type": 1,
                 "Text": "...Exiting standby mode. Sorry, I am not trying to ignore you. It just takes some time to get my systems back up and running."
             },
+            "690831001": {
+                "Next": [
+                    690831002
+                ],
+                "Type": 1,
+                "Text": "This reminds me of the kind of places Lyney takes me to do street magic."
+            },
+            "690831002": {
+                "Next": [
+                    690831003
+                ],
+                "Type": 1,
+                "Text": "With a parasol for comfort — and without Lyney's constant chatter — I estimate my energy recharge rate will double."
+            },
+            "690831003": {
+                "Next": [],
+                "Type": 1,
+                "Text": "I'm gonna sit here and drink some tea for a while. Wanna join me? I remember how much sugar you take in yours."
+            },
             "690830501": {
                 "Next": [
                     690830502
@@ -832,6 +851,25 @@ var _AvatarTeapotTalk_ = {
                 "Next": [],
                 "Type": 1,
                 "Text": "Also, you can rest assured that your secrets will always be safe with me."
+            },
+            "690831101": {
+                "Next": [
+                    690831102
+                ],
+                "Type": 1,
+                "Text": "You're looking in my direction, but the stage is clearly in your peripheral vision. You're hoping to see a show, aren't you..."
+            },
+            "690831102": {
+                "Next": [
+                    690831103
+                ],
+                "Type": 1,
+                "Text": "Boop-boop."
+            },
+            "690831103": {
+                "Next": [],
+                "Type": 1,
+                "Text": "Standby mode activated while Lyney completes the upstream performance process. Enjoy the show."
             },
             "690830201": {
                 "Next": [

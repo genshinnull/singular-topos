@@ -280,8 +280,8 @@ var _mq = {
                 7306124,
                 7306107,
                 7306125,
-                7306127,
-                7306126
+                7306126,
+                7306127
             ]
         },
         {
@@ -332,13 +332,13 @@ var _mq = {
                 7306630,
                 7306641,
                 7306631,
-                7306607,
-                7306609,
-                7306611,
-                7306614,
-                7306624,
+                7306634,
                 7306632,
-                7306634
+                7306624,
+                7306614,
+                7306611,
+                7306609,
+                7306607
             ]
         }
     ]
@@ -2904,25 +2904,6 @@ var _sq = {
         "Step": "Defeat Lunja and her flunkies.",
         "Talk": []
     },
-    "7306127": {
-        "Desc": "",
-        "Talk": [
-            [
-                {
-                    "N": "_1005",
-                    "T": "Well, you picked on the wrong person! The Zohrah Mushroom is ours now!"
-                },
-                {
-                    "N": "Aranakin",
-                    "T": "#Impressive! Nara {NICKNAME} made those bad \"sand grains\" run off in a couple of moves! Pow! Smash!"
-                },
-                {
-                    "N": "_1005",
-                    "T": "#That's super fighter Nara {NICKNAME} for you!"
-                }
-            ]
-        ]
-    },
     "7306126": {
         "Desc": "Talk to Aranakin",
         "Step": "Talk to Aranakin",
@@ -2939,6 +2920,25 @@ var _sq = {
                 {
                     "N": "_1005",
                     "T": "#Well, yeah, {NICKNAME} is like that sometimes."
+                }
+            ]
+        ]
+    },
+    "7306127": {
+        "Desc": "",
+        "Talk": [
+            [
+                {
+                    "N": "_1005",
+                    "T": "Well, you picked on the wrong person! The Zohrah Mushroom is ours now!"
+                },
+                {
+                    "N": "Aranakin",
+                    "T": "#Impressive! Nara {NICKNAME} made those bad \"sand grains\" run off in a couple of moves! Pow! Smash!"
+                },
+                {
+                    "N": "_1005",
+                    "T": "#That's super fighter Nara {NICKNAME} for you!"
                 }
             ]
         ]
@@ -4045,20 +4045,12 @@ var _sq = {
             ]
         ]
     },
-    "7306607": {
-        "Desc": "(tes) Reach the location of a seal",
-        "Talk": []
-    },
-    "7306609": {
-        "Desc": "(tes) Reach the location of a seal",
-        "Talk": []
-    },
-    "7306611": {
-        "Desc": "(tes) Reach the location of a seal",
-        "Talk": []
-    },
-    "7306614": {
+    "7306634": {
         "Desc": "",
+        "Talk": []
+    },
+    "7306632": {
+        "Desc": "(tes) Remove the final core",
         "Talk": []
     },
     "7306624": {
@@ -4080,12 +4072,20 @@ var _sq = {
             ]
         ]
     },
-    "7306632": {
-        "Desc": "(tes) Remove the final core",
+    "7306614": {
+        "Desc": "",
         "Talk": []
     },
-    "7306634": {
-        "Desc": "",
+    "7306611": {
+        "Desc": "(tes) Reach the location of a seal",
+        "Talk": []
+    },
+    "7306609": {
+        "Desc": "(tes) Reach the location of a seal",
+        "Talk": []
+    },
+    "7306607": {
+        "Desc": "(tes) Reach the location of a seal",
         "Talk": []
     }
 }

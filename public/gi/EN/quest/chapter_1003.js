@@ -364,7 +364,7 @@ var _sq = {
         "Talk": []
     },
     "39704": {
-        "Desc": "",
+        "Desc": "Talk to Venti",
         "Talk": [
             [
                 {

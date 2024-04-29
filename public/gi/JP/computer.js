@@ -1520,11 +1520,11 @@ var _Monsters = {
         "_id": 101,
         "KingdomID": 0,
         "ClassID": 100010,
-        "Name": "草スライム",
+        "Name": "Dendro Slime",
         "Title": [
-            "光なき星海の向こうより訪う客"
+            "Rolling Elemental"
         ],
-        "Desc": "豊富な草元素により、生態上の変化を遂げたスライム。\\n火と接触すると、激しく燃えてしまうと言う、草元素の弱点も受け継いだ。",
+        "Desc": "A slime that has undergone ecological changes due to abundant Dendro in its environment.\nIt has also taken on the weaknesses of the Dendro element, and will burn intensely the moment it meets a bright flame.",
         "Color": "Grass",
         "HP": 0.8,
         "HPCurve": 1,
@@ -1568,11 +1568,11 @@ var _Monsters = {
         "_id": 102,
         "KingdomID": 0,
         "ClassID": 100011,
-        "Name": "大型草スライム",
+        "Name": "Large Dendro Slime",
         "Title": [
-            "光なき星海の向こうより訪う客"
+            "Rolling Elemental"
         ],
-        "Desc": "豊富な草元素により、生態上の変化を遂げたスライム。\\nだが、ただの特殊な植物に寄生されただけのスライム、という可能性もある。何故なら、植物の偽装で獲物を騙す狩猟行動は、トリックフラワーと非常に似ているからだ。この可能性がある故、一部の地域の文化では、草スライムには特殊な薬用価値があると見られたりしている。",
+        "Desc": "A slime that has undergone ecological changes due to abundant Dendro in its environment.\nThere are some who see it as something similar to the Whopperflowers, hiding its true form to trick and hunt its prey, and some regard it as a slime that has been parasitized by some special plant. From this point of view, might some cultures also see these slimes as having some special medicinal value?",
         "Color": "Grass",
         "HP": 2.0,
         "HPCurve": 1,
@@ -1616,11 +1616,11 @@ var _Monsters = {
         "_id": 103,
         "KingdomID": 0,
         "ClassID": 100010,
-        "Name": "風スライム",
+        "Name": "Anemo Slime",
         "Title": [
-            "光なき星海の向こうより訪う客"
+            "Rolling Elemental"
         ],
-        "Desc": "大自然に散布する風元素から生まれた小さな魔物。\\n風元素の力により、宙に浮く能力を持っている。",
+        "Desc": "A small monster created by the coalescing of Anemo dispersed throughout nature.\nIt is able to float in the air to a certain degree due to the power of Anemo.",
         "Color": "Wind",
         "HP": 0.8,
         "HPCurve": 1,
@@ -1659,11 +1659,11 @@ var _Monsters = {
         "_id": 104,
         "KingdomID": 0,
         "ClassID": 100011,
-        "Name": "大型風スライム",
+        "Name": "Large Anemo Slime",
         "Title": [
-            "光なき星海の向こうより訪う客"
+            "Rolling Elemental"
         ],
-        "Desc": "大自然に散布する風元素から生まれた魔物。\\n普通の風スライムに比べ、高濃度の風元素を持つ為、浮遊能力も上がった。長年荒野で生活しているヒルチャールはこの特性を活かし、特殊な運搬器具を作って、謎の物資を運搬している。",
+        "Desc": "A monster created by the coalescing of Anemo dispersed throughout nature.\nOwing to being comprised of a greater concentration of Anemo, their flotation abilities are stronger than that of Anemo Slimes. The hilichurls living out in the wilds have made use of this special characteristic, creating special vehicles that use Large Anemo Slimes as a form of locomotion to transport goods from unknown sources.",
         "Color": "Wind",
         "HP": 2.0,
         "HPCurve": 1,
@@ -1702,11 +1702,11 @@ var _Monsters = {
         "_id": 105,
         "KingdomID": 0,
         "ClassID": 100010,
-        "Name": "雷スライム",
+        "Name": "Electro Slime",
         "Title": [
-            "光なき星海の向こうより訪う客"
+            "Rolling Elemental"
         ],
-        "Desc": "大自然に散布する雷元素から生まれた小さな魔物。弱い電気を放出できる。\\n分析によると、雷スライムのピョンピョン跳ねる動きは、地面の電位差を反映できる。雷元素が豊富な地域では、雷スライムの異常な動きを観察して、危険を察知することができる。",
+        "Desc": "A small monster created by the coalescing of Electro dispersed throughout nature.\nAccording to analyses, the jumping of Electro Slimes reflects the electric potential difference in the ground. In areas brimming over with Electro, their unusual movements can be observed and used to avoid danger.",
         "Color": "Elec",
         "HP": 0.8,
         "HPCurve": 1,
@@ -1750,11 +1750,11 @@ var _Monsters = {
         "_id": 106,
         "KingdomID": 0,
         "ClassID": 100011,
-        "Name": "大型雷スライム",
+        "Name": "Large Electro Slime",
         "Title": [
-            "光なき星海の向こうより訪う客"
+            "Rolling Elemental"
         ],
-        "Desc": "大自然に散布する雷元素から生まれた魔物。\\n体内の充溢した雷元素により、断続的に周囲へ放電する。一部の人は、彼らの持つエネルギーを有効利用し、生産活動へ取り組もうとしている。もしや新しい科学の誕生も、そう遠くはないかも…？",
+        "Desc": "A monster created by the coalescing of Electro dispersed throughout nature.\nDue to the abundant Electro within its form, it will deliver an electric shock to its surroundings from time to time. At present, some have attempted to harness this energy to aid in production activities. Perhaps some new science will be born from this...?",
         "Color": "Elec",
         "HP": 2.0,
         "HPCurve": 1,
@@ -1798,11 +1798,11 @@ var _Monsters = {
         "_id": 107,
         "KingdomID": 0,
         "ClassID": 100011,
-        "Name": "変異雷スライム",
+        "Name": "Mutated Electro Slime",
         "Title": [
-            "光なき星海の向こうより訪う客"
+            "Rolling Elemental"
         ],
-        "Desc": "大自然に散布する雷元素から生まれた魔物。\\n雷スライムの変異から生まれた、黄色いスライム。体内の充溢した雷元素により、断続的に周囲へ放電したり、周囲の雷スライムへ電弧を放射したりする。だが、紫色の雷スライムの間ではこのような現象は存在しない。それ故に、雷スライムは二極を持つと思われる。\\nこれらの性質は、偉大な科学の発端になるかもしれない…",
+        "Desc": "A monster created by the coalescing of Electro dispersed throughout nature.\nElectro Slimes can undergo mutations to become bright yellow. Due to the abundant Electro within its form, it will deliver an electric shock to its surroundings from time to time, and it can even cause nearby Electro Slimes to release electric arcs. This arc lightning will not bounce between purple Electro Slimes, which shows that Electro Slimes have two different polarities.\nOne wonders if some great new science could emerge from the study of such phenomena...",
         "Color": "Elec",
         "HP": 2.0,
         "HPCurve": 1,
@@ -1846,11 +1846,11 @@ var _Monsters = {
         "_id": 108,
         "KingdomID": 0,
         "ClassID": 100010,
-        "Name": "氷スライム",
+        "Name": "Cryo Slime",
         "Title": [
-            "光なき星海の向こうより訪う客"
+            "Rolling Elemental"
         ],
-        "Desc": "大自然に散布する氷元素から生まれた小さな魔物。\\n「アカツキワイナリー」は過去、競争業者に「酒の品質を保つため、氷スライムを使って酒蔵の温度コントロールをしている」と言う、デマ情報を流されたことがある。",
+        "Desc": "A small monster created through the coagulation of Cryo in the natural environment.\nCompetitors once spread malicious rumors that the Dawn Winery used Cryo Slimes to control the temperature of their wine cellar and preserve the quality of their alcohol.",
         "Color": "Ice",
         "HP": 0.8,
         "HPCurve": 1,
@@ -1894,11 +1894,11 @@ var _Monsters = {
         "_id": 109,
         "KingdomID": 0,
         "ClassID": 100011,
-        "Name": "大型氷スライム",
+        "Name": "Large Cryo Slime",
         "Title": [
-            "光なき星海の向こうより訪う客"
+            "Rolling Elemental"
         ],
-        "Desc": "大自然に散布する氷元素から生まれた魔物。\\n体内に凝縮した豊富な氷元素を利用して、大気中の水を保護シールドに変える事ができる。または同じ原理を使用して周囲の水面を凍結できる。海を簡単に渡ることができる為、ある意味最も自由なスライムである。",
+        "Desc": "A monster created through the coagulation of Cryo in the natural environment.\nThese slimes can use the abundant Cryo energies within themselves to freeze the moisture in the atmosphere and form a protective shell around themselves. They can also utilize a similar principle to freeze the water around them. On some level, this can be considered to be the freest species of slime, as it can cross oceans and seas with ease.",
         "Color": "Ice",
         "HP": 2.0,
         "HPCurve": 1,
@@ -1942,11 +1942,11 @@ var _Monsters = {
         "_id": 110,
         "KingdomID": 0,
         "ClassID": 100010,
-        "Name": "水スライム",
+        "Name": "Hydro Slime",
         "Title": [
-            "光なき星海の向こうより訪う客"
+            "Rolling Elemental"
         ],
-        "Desc": "大自然に散布する水元素から生まれた小さな魔物。\\n噂では、水源が見つかりにくい乾燥地帯や秘境へ行く時、非常用水として水スライムを持って行く人もいるらしい。しかし、高濃度の水元素を直接飲むと体によくない。",
+        "Desc": "A small monster created by the sedimentation of Hydro dispersed throughout nature.\nLegend has it that some people would use Hydro Slimes as an emergency water source, packing them in preparation for travels through dry regions or deep domains. But due to the high concentration of Hydro within these slimes, direct ingestion is, in fact, harmful to the human body.",
         "Color": "Water",
         "HP": 0.8,
         "HPCurve": 1,
@@ -1990,11 +1990,11 @@ var _Monsters = {
         "_id": 111,
         "KingdomID": 0,
         "ClassID": 100011,
-        "Name": "大型水スライム",
+        "Name": "Large Hydro Slime",
         "Title": [
-            "光なき星海の向こうより訪う客"
+            "Rolling Elemental"
         ],
-        "Desc": "大自然に散布する水元素から生まれた魔物。\\n強い力と大きい体形を持つ水スライム。水の泡を吹き出して敵を禁錮する事ができる。元素エネルギーが充実した場所では、とんでもないサイズに成長できると言われる。奔狼領では、小山みたいな巨大水スライムの目撃情報があったようだ。",
+        "Desc": "A monster created by the sedimentation of Hydro dispersed throughout nature.\nA larger and more powerful Hydro Slime that can create bubbles to entrap its enemies. It is said that they can grow to truly staggering sizes if given an energy-rich environment. Eyewitnesses have supposedly seen Hydro Slimes as large as a small mound in Wolvendom.",
         "Color": "Water",
         "HP": 2.0,
         "HPCurve": 1,
@@ -2038,11 +2038,11 @@ var _Monsters = {
         "_id": 112,
         "KingdomID": 0,
         "ClassID": 100010,
-        "Name": "炎スライム",
+        "Name": "Pyro Slime",
         "Title": [
-            "光なき星海の向こうより訪う客"
+            "Rolling Elemental"
         ],
-        "Desc": "大自然に散布する炎元素から生まれた小さな魔物。\\n知能レベルは低いが、ヒルチャールにとって広い使い道があるようだ。",
+        "Desc": "A small monster created by the sedimentation of Pyro dispersed throughout nature.\nIts intelligence is very basic, but its uses are just as broad — well, for hilichurls, that is.",
         "Color": "Fire",
         "HP": 0.8,
         "HPCurve": 1,
@@ -2086,11 +2086,11 @@ var _Monsters = {
         "_id": 113,
         "KingdomID": 0,
         "ClassID": 100011,
-        "Name": "大型炎スライム",
+        "Name": "Large Pyro Slime",
         "Title": [
-            "光なき星海の向こうより訪う客"
+            "Rolling Elemental"
         ],
-        "Desc": "大自然に散布する炎元素から生まれた魔物。\\n体形が増した割に知能レベルは低いままだが、とても熱い。乾燥する季節では、山火事を引き起こす可能性もある。怒った時は灼熱の火球を吐き、落ち込んだ時は色が暗くなる。感情を表に出しやすいスライムである。",
+        "Desc": "A monster created by the sedimentation of Pyro dispersed throughout nature.\nThough its intelligence has not increased with its size, it is very hot. During dry seasons, it can cause wildfires. It will spit forth blazing fireballs when angered, and will turn dark when it is feeling down. A most expressive slime, indeed.",
         "Color": "Fire",
         "HP": 2.0,
         "HPCurve": 1,
@@ -2134,11 +2134,11 @@ var _Monsters = {
         "_id": 114,
         "KingdomID": 0,
         "ClassID": 100010,
-        "Name": "岩スライム",
+        "Name": "Geo Slime",
         "Title": [
-            "光なき星海の向こうより訪う客"
+            "Rolling Elemental"
         ],
-        "Desc": "大自然に散布する岩元素から生まれた小さな魔物。\\n地殻には豊富な岩元素が含まれている為、結果として生まれた岩スライムは、ずっしりとちゃんとした感じがする。",
+        "Desc": "Small monsters created through the buildup of Geo within the earth.\nGenerally speaking, the crust of the earth is filled with Geo energy. Geo Slimes that are formed this way have a similarly \"down-to-earth\" sort of feeling.",
         "Color": "Rock",
         "HP": 0.8,
         "HPCurve": 1,
@@ -2177,11 +2177,11 @@ var _Monsters = {
         "_id": 115,
         "KingdomID": 0,
         "ClassID": 100011,
-        "Name": "大型岩スライム",
+        "Name": "Large Geo Slime",
         "Title": [
-            "光なき星海の向こうより訪う客"
+            "Rolling Elemental"
         ],
-        "Desc": "大自然に散布する岩元素から生まれた魔物。\\n体内エネルギーを岩の殻に凝縮し、攻撃から自身を守ることができる。宝盗団の考えによると、宝石や鉱物は岩元素を含む為、岩スライムも同じく宝石や鉱物であるかもしれない。彼らが「黄金の岩スライム王者」と呼んでいたのも、それが原因だ。",
+        "Desc": "Monsters created through the buildup of Geo within the earth.\nThey can harden the energy within their bodies into a carapace of stone that protects them and prevents damage. The legend of a \"Golden Geo Slime King\" once circulated among the Treasure Hoarders. They believed that since gemstones and ores have Geo energy in them, Geo Slimes, which also contain Geo energy, may also be a type of gemstone or ore.",
         "Color": "Rock",
         "HP": 2.0,
         "HPCurve": 1,
@@ -2220,11 +2220,11 @@ var _Monsters = {
         "_id": 201,
         "KingdomID": 0,
         "ClassID": 10002,
-        "Name": "狂風のコア",
+        "Name": "Eye of the Storm",
         "Title": [
-            "キンキン"
+            "Restless Pure Elemental"
         ],
-        "Desc": "超高品質の風元素が凝縮した後の形態。\\n狂風のコアの形成は、元素地脈が遮断され、蓄積が発生したことを意味する。容赦なく暴走する強風と、周囲を一掃する姿は、世界の痛みの象徴ともいえるだろう。",
+        "Desc": "The corporeal form of extremely high-quality Anemo energies.\nThe formation of an Eye of the Storm indicates that the elemental ley lines of a region are blocked, which has led to siltation. Its reckless, heedless wielding of storms that all but sweeps people off their feet may be due to its nature as a symbol of the world stricken by malaise.",
         "Color": "Wind",
         "HP": 5.0,
         "HPCurve": 1,
@@ -2252,11 +2252,11 @@ var _Monsters = {
         "_id": 401,
         "KingdomID": 0,
         "ClassID": 10004,
-        "Name": "無相の雷",
+        "Name": "Electro Hypostasis",
         "Title": [
-            "純水の擬態生命"
+            "Aleph"
         ],
-        "Desc": "高純度の雷元素生命体、コードネーム「アレフ」。\\n無相元素は最高の元素構造を有する物体で、元素エネルギーが噴出する所や元素地脈がふさがれている所に形成する。\\n異なる無相元素は元素の特性によって攻撃方法も違いが出る。",
+        "Desc": "Code name: Aleph. A high-purity Electro entity.\nElemental hypostases are the highest forms of elemental structures, usually formed either at a location bursting with elemental energy or at a clogged ley line.\nElemental hypostases have developed various attacks based on their elemental attributes.",
         "Color": "Elec",
         "HP": 7.0,
         "HPCurve": 1,
@@ -2289,11 +2289,11 @@ var _Monsters = {
         "_id": 402,
         "KingdomID": 0,
         "ClassID": 10004,
-        "Name": "無相の風",
+        "Name": "Anemo Hypostasis",
         "Title": [
-            "無源の水"
+            "Beth"
         ],
-        "Desc": "高純度の風元素生命体、コードネーム「ベト」。\\n「無相」というのは生き物としての形や生き方を捨てて到達する純粋なる領域。\\n無相元素に関する研究は主にスメール教令院の学者が行っている。しかし危険性が故に、コードネームとネーミング以外、目ぼしい成果がいまだにない…",
+        "Desc": "Code name: Beth. A high-purity Anemo entity.\nElemental hypostases are life forms which have completely abandoned their former appearance and biological structure, making them able to reach the highest level of elemental purity.\nResearch into hypostases is mainly led by scholars of Sumeru Akademiya, but due to the level of danger that they pose, little of substance is known about hypostases beyond their scientific name and code name.",
         "Color": "Wind",
         "HP": 7.0,
         "HPCurve": 1,
@@ -2326,11 +2326,11 @@ var _Monsters = {
         "_id": 403,
         "KingdomID": 0,
         "ClassID": 10004,
-        "Name": "無相の岩",
+        "Name": "Geo Hypostasis",
         "Title": [
-            "「アレフ」"
+            "Gimel"
         ],
-        "Desc": "高純度の岩元素生命体、コードネーム「ギメル」。\\n無相元素は限界まで濃縮された構造体で、極めて高い質量を有している。\\n外部の元素殼は安定しているが、内部の元素コアはかなり活発である。",
+        "Desc": "Code name: Gimel. A high-purity Geo entity.\nElemental hypostases are ultra-compact structures with a high mass.\nConcentrated elemental energy forms a solid shell around the core of the hypostasis, leaving only the core reactive to elemental stimuli.",
         "Color": "Rock",
         "HP": 7.0,
         "HPCurve": 1,
@@ -2363,11 +2363,11 @@ var _Monsters = {
         "_id": 404,
         "KingdomID": 0,
         "ClassID": 10004,
-        "Name": "無相の水",
+        "Name": "Hydro Hypostasis",
         "Title": [
-            "「ベト」"
+            "He"
         ],
-        "Desc": "高純度の水元素生命体、コードネーム「ヒイ」。\\n無相元素は強大な排他本能があり、挑戦者を無情に追い払う。\\n排他の対象は天然の元素まで広がっているようだ。",
+        "Desc": "Code Name: He. A high-purity Hydro entity.\nHypostases have strong rejection properties, and will mercilessly expel any that test them.\nIts rejection behavior even extends to natural elements.",
         "Color": "Water",
         "HP": 9.0,
         "HPCurve": 1,
@@ -2458,11 +2458,11 @@ var _Monsters = {
         "_id": 405,
         "KingdomID": 0,
         "ClassID": 10004,
-        "Name": "無相の氷",
+        "Name": "Cryo Hypostasis",
         "Title": [
-            "「ギメル」"
+            "Daleth"
         ],
-        "Desc": "高純度の氷元素生命体、コードネーム「ダレット」。\\n研究によると、無相元素は従来の元素生物と物質構成においてわずかな違いがある。それらの微妙な違いが、安定した形態と機械的な挙動の根源なのかもしれない。",
+        "Desc": "Code name: Daleth. A high-purity Cryo entity.\nResearch suggests that there are subtle differences between elemental hypostases and other elemental life forms in terms of their physical composition. Perhaps these differences can account for their high level of homeostasis and their almost mechanical movements.",
         "Color": "Ice",
         "HP": 7.0,
         "HPCurve": 1,
@@ -2554,11 +2554,11 @@ var _Monsters = {
         "_id": 4051,
         "KingdomID": 0,
         "ClassID": 10004,
-        "Name": "ソナタ·霜鋭の陣",
+        "Name": "Sonata of the Snowy Path",
         "Title": [
-            "「ギメル」"
+            "Daleth"
         ],
-        "Desc": "高純度の氷元素生命体、コードネーム「ダレット」。\\n研究によると、無相元素は従来の元素生物と物質構成においてわずかな違いがある。それらの微妙な違いが、安定した形態と機械的な挙動の根源なのかもしれない。",
+        "Desc": "Code name: Daleth. A high-purity Cryo entity.\nResearch suggests that there are subtle differences between elemental hypostases and other elemental life forms in terms of their physical composition. Perhaps these differences can account for their high level of homeostasis and their almost mechanical movements.",
         "Color": "Ice",
         "HP": 4.5,
         "HPCurve": 2,
@@ -2588,11 +2588,11 @@ var _Monsters = {
         "_id": 406,
         "KingdomID": 0,
         "ClassID": 10004,
-        "Name": "無相の炎",
+        "Name": "Pyro Hypostasis",
         "Title": [
-            "「ヒイ」"
+            "Ayin"
         ],
-        "Desc": "高純度の炎元素生命体、コードネーム「アイン」。\\n学者の研究によると、無相元素は当地の元素脈絡の異常と密接に関係しているという。しかし無相元素が元素脈絡に影響したのか、それとも異常な元素エネルギーが無相元素を創造したのか、真相は分かっていない。",
+        "Desc": "Code Name: Ayin. A high-purity Pyro entity.\nAccording to researchers, Elemental Hypostases are related to anomalies in local Elemental veins. But whether it is the existence of Elemental Hypostases that have affected Elemental veins or the mutated Elemental Energy that created Elemental Hypostases remains to be confirmed.",
         "Color": "Fire",
         "HP": 7.0,
         "HPCurve": 1,
@@ -2686,11 +2686,11 @@ var _Monsters = {
         "_id": 407,
         "KingdomID": 0,
         "ClassID": 10004,
-        "Name": "無相の草",
+        "Name": "Dendro Hypostasis",
         "Title": [
-            "「ダレット」"
+            "Zayin"
         ],
-        "Desc": "高純度の草元素生命体、コードネーム「ザイン」。\\n学者たちの推論によれば、無相元素には「学習」する知恵があり、そこから「擬態」をして攻撃する能力が生まれた。しかし、情報収集によって変化するということは、情報の汚染に遭う可能性もあるということだ。学習·変化の過程で、現在の研究では未だ判明していない本来の生まれた目的も歪められ、意味なきものになるであろう。",
+        "Desc": "Code Name: Zayin. A high-purity Dendro entity.\nAccording to the deductions of some researchers, Elemental Hypostases have the knowledge required to \"learn,\" which is how they use \"mimesis\" to initiate attacks. However, the ability to incorporate information to create change also opens one to the risk of information contamination. As this creature learns and changes, the purpose of its birth — no matter how academically unquantifiable it may still be — may yet become so distorted as to be rendered irrelevant.",
         "Color": "Grass",
         "HP": 9.0,
         "HPCurve": 1,
@@ -2810,7 +2810,7 @@ var _Monsters = {
     },
     "501": {
         "_id": 501,
-        "Name": "純水精霊",
+        "Name": "Oceanid",
         "Icon": [
             "oc"
         ],
@@ -2822,9 +2822,9 @@ var _Monsters = {
         "_id": 5020,
         "KingdomID": 0,
         "ClassID": 10005,
-        "Name": "幻形イノシシ·水",
+        "Name": "Hydro Mimic Boar",
         "Title": [
-            "純水精霊·クレイオ"
+            "Hydro Mimic"
         ],
         "Color": "Water",
         "HP": 1.6,
@@ -2882,9 +2882,9 @@ var _Monsters = {
         "_id": 5021,
         "KingdomID": 0,
         "ClassID": 10005,
-        "Name": "幻形イノシシ·水",
+        "Name": "Hydro Mimic Boar (Enhanced)",
         "Title": [
-            "純水精霊·クレイオ"
+            "Hydro Mimic"
         ],
         "Color": "Water",
         "HP": 3.4,
@@ -2938,9 +2938,9 @@ var _Monsters = {
         "_id": 503,
         "KingdomID": 0,
         "ClassID": 10005,
-        "Name": "幻形ツル·水",
+        "Name": "Hydro Mimic Crane",
         "Title": [
-            "純水精霊·クレイオ"
+            "Hydro Mimic"
         ],
         "Color": "Water",
         "HP": 0.8,
@@ -2992,9 +2992,9 @@ var _Monsters = {
         "_id": 5040,
         "KingdomID": 0,
         "ClassID": 10005,
-        "Name": "幻形カニ·水",
+        "Name": "Hydro Mimic Crab",
         "Title": [
-            "純水精霊·クレイオ"
+            "Hydro Mimic"
         ],
         "Color": "Water",
         "HP": 1.6,
@@ -3046,9 +3046,9 @@ var _Monsters = {
         "_id": 5041,
         "KingdomID": 0,
         "ClassID": 10005,
-        "Name": "幻形カニ·水",
+        "Name": "Hydro Mimic Crab (Enhanced)",
         "Title": [
-            "純水精霊·クレイオ"
+            "Hydro Mimic"
         ],
         "Color": "Water",
         "HP": 0.6,
@@ -3090,9 +3090,9 @@ var _Monsters = {
         "_id": 505,
         "KingdomID": 0,
         "ClassID": 10005,
-        "Name": "幻形スズメ·水",
+        "Name": "Hydro Mimic Finch",
         "Title": [
-            "純水精霊·クレイオ"
+            "Hydro Mimic"
         ],
         "Color": "Water",
         "HP": 3.0,
@@ -3156,9 +3156,9 @@ var _Monsters = {
         "_id": 506,
         "KingdomID": 0,
         "ClassID": 10005,
-        "Name": "幻形アヒル·水",
+        "Name": "Hydro Mimic Mallard",
         "Title": [
-            "純水精霊·クレイオ"
+            "Hydro Mimic"
         ],
         "Color": "Water",
         "HP": 1.6,
@@ -3216,9 +3216,9 @@ var _Monsters = {
         "_id": 5070,
         "KingdomID": 0,
         "ClassID": 10005,
-        "Name": "幻形リス·水",
+        "Name": "Hydro Mimic Squirrel",
         "Title": [
-            "純水精霊·クレイオ"
+            "Hydro Mimic"
         ],
         "Color": "Water",
         "HP": 1.4,
@@ -3276,9 +3276,9 @@ var _Monsters = {
         "_id": 5071,
         "KingdomID": 0,
         "ClassID": 10005,
-        "Name": "幻形リス·水",
+        "Name": "Hydro Mimic Squirrel (Enhanced)",
         "Title": [
-            "純水精霊·クレイオ"
+            "Hydro Mimic"
         ],
         "Color": "Water",
         "HP": 3.4,
@@ -3328,9 +3328,9 @@ var _Monsters = {
         "_id": 508,
         "KingdomID": 0,
         "ClassID": 10005,
-        "Name": "幻形カエル·水",
+        "Name": "Hydro Mimic Frog",
         "Title": [
-            "純水精霊·クレイオ"
+            "Hydro Mimic"
         ],
         "Color": "Water",
         "HP": 3.0,
@@ -3394,9 +3394,9 @@ var _Monsters = {
         "_id": 509,
         "KingdomID": 0,
         "ClassID": 10005,
-        "Name": "幻形トビ·水",
+        "Name": "Hydro Mimic Raptor",
         "Title": [
-            "純水精霊·クレイオ"
+            "Hydro Mimic"
         ],
         "Color": "Water",
         "HP": 0.8,
@@ -3448,11 +3448,11 @@ var _Monsters = {
         "_id": 510,
         "KingdomID": 0,
         "ClassID": 10008,
-        "Name": "濁水粉砕の幻霊",
+        "Name": "Tainted Water-Splitting Phantasm",
         "Title": [
-            "雷霆の怨恨の意志"
+            "Water Without Source"
         ],
-        "Desc": "フォンテーヌで純水精霊が絶滅した今の時代、水中に現れた不思議な元素生命体。\\n災いが起きてから現れたこの元素生物は、かつての純水精霊のような優美さを備えていないため、「濁水」と呼ばれている。水中に溶けた毒は既に希釈·浄化されているが、どこかに純粋な水の容れ物がない限り、フォンテーヌの水中に再び純水精霊が自然に誕生することはない。",
+        "Desc": "Today, with the Oceanids extirpated from Fontaine, strange elemental life forms have appeared in the waters.\nThe elemental spirits that appeared after the calamity lack the elegance and beauty of the Oceanids, and thus have been called \"tainted.\" Though the toxins dissolved in the water have long since been diluted and cleansed, unless there are still containers of pure water somewhere, Fontaine's waters will never again naturally birth Oceanids.",
         "Color": "Water",
         "HP": 2.5,
         "HPCurve": 2,
@@ -3498,7 +3498,7 @@ var _Monsters = {
         "_id": 5101,
         "KingdomID": 10,
         "ClassID": 11040,
-        "Name": "「湖辺のニニアン」",
+        "Name": "Ninianne of the Lake",
         "Title": [
             "Local Legend: Tainted Water-Splitting Phantasm"
         ],
@@ -3537,7 +3537,7 @@ var _Monsters = {
         "_id": 5102,
         "KingdomID": 10,
         "ClassID": 11006,
-        "Name": "百戦錬磨の濁水粉砕の幻霊",
+        "Name": "Veteran Tainted Water-Splitting Phantasm",
         "Title": [
             "Local Legend: Tainted Water-Splitting Phantasm"
         ],
@@ -3576,11 +3576,11 @@ var _Monsters = {
         "_id": 511,
         "KingdomID": 0,
         "ClassID": 10008,
-        "Name": "濁水噴出の幻霊",
+        "Name": "Tainted Water-Spouting Phantasm",
         "Title": [
-            "雷霆の怨恨の意志"
+            "Water Without Source"
         ],
-        "Desc": "フォンテーヌで純水精霊が絶滅した今の時代、水中に現れた不思議な元素生命体。\\nエゲリアの時代、純水精霊はよく人と連れ立って、各地の澄んだ泉に散らばり、世界の水脈を結びつけたことがあったという。しかし、ほとんどがその神と共に亡くなり、もはや残された者にも神はいない。",
+        "Desc": "Today, with the Oceanids extirpated from Fontaine, strange elemental life forms have appeared in the waters.\nIt is said that in Egeria's era, the Oceanids often lived alongside humans, and lived in the springs of clear waters dotted across the lands, and through this, they connected the waters of the world. But most died with their god, and for the survivors, the world no longer has any god they recognize.",
         "Color": "Water",
         "HP": 2,
         "HPCurve": 2,
@@ -3626,7 +3626,7 @@ var _Monsters = {
         "_id": 5111,
         "KingdomID": 10,
         "ClassID": 11040,
-        "Name": "「湖辺のヴィヴィアン」",
+        "Name": "Vivianne of the Lake",
         "Title": [
             "Local Legend: Tainted Water-Spouting Phantasm"
         ],
@@ -3665,7 +3665,7 @@ var _Monsters = {
         "_id": 5112,
         "KingdomID": 10,
         "ClassID": 11006,
-        "Name": "百戦錬磨の濁水噴出の幻霊",
+        "Name": "Veteran Tainted Water-Spouting Phantasm",
         "Title": [
             "Local Legend: Tainted Water-Spouting Phantasm"
         ],
@@ -3704,11 +3704,11 @@ var _Monsters = {
         "_id": 512,
         "KingdomID": 0,
         "ClassID": 10008,
-        "Name": "水形タルパ",
+        "Name": "Hydro Tulpa",
         "Title": [
-            "山岳の下で鼓動する熱潮"
+            "Awakened Egregore"
         ],
-        "Desc": "水滴が凝縮して産み出された、人の胚子のような姿を持つ魔物。\\nこれまで無数の意識が水へと溶けていった。しかし元来、水は宇宙と同様に、誕生を渇望せし魂に満ち溢れていた。「水形タルパ」と呼ばれる新生児が前者なのか、はたまた後者なのか、判別するのは難しい。だが、いずれにせよ人々が想像するほどの違いはない——太陽も、時間も、荒れ狂う波も、すべてに染み込んだ暗闇でさえも、判別できないだろう。",
+        "Desc": "A humanoid monster formed from the agglomeration of water.\nCountless wills dissolved in the water, which, like the universe, was full of souls that wished to be born. Are the newborn Hydro Tulpas from the former or the latter? They're not as different as we'd like to think, anyway. The sun can't distinguish them, and neither can time, the surging tides, or even the darkness that permeates everything.",
         "Color": "Water",
         "HP": 11,
         "HPCurve": 2,
@@ -3798,11 +3798,11 @@ var _Monsters = {
         "_id": 513,
         "KingdomID": 0,
         "ClassID": 10008,
-        "Name": "未熟な水形タルパ",
+        "Name": "Half-Tulpa",
         "Title": [
-            "山岳の下で鼓動する熱潮"
+            "Awakened Egregore"
         ],
-        "Desc": "水滴が凝縮して産み出された、人の胚子のような姿を持つ魔物。\\nこれまで無数の意識が水へと溶けていった。しかし元来、水は宇宙と同様に、誕生を渇望せし魂に満ち溢れていた。「水形タルパ」と呼ばれる新生児が前者なのか、はたまた後者なのか、判別するのは難しい。だが、いずれにせよ人々が想像するほどの違いはない——太陽も、時間も、荒れ狂う波も、すべてに染み込んだ暗闇でさえも、判別できないだろう。",
+        "Desc": "A humanoid monster formed from the agglomeration of water.\nCountless wills dissolved in the water, which, like the universe, was full of souls that wished to be born. Are the newborn Hydro Tulpas from the former or the latter? They're not as different as we'd like to think, anyway. The sun can't distinguish them, and neither can time, the surging tides, or even the darkness that permeates everything.",
         "Color": "Water",
         "HP": 1.2,
         "HPCurve": 2,
@@ -3830,11 +3830,11 @@ var _Monsters = {
         "_id": 516,
         "KingdomID": 0,
         "ClassID": 10008,
-        "Name": "ナルツィッセンクロイツ",
+        "Name": "Narzissenkreuz",
         "Title": [
-            "山岳の下で鼓動する熱潮"
+            "Awakened Egregore"
         ],
-        "Desc": "水滴が凝縮して産み出された、人の胚子のような姿を持つ魔物。\\nこれまで無数の意識が水へと溶けていった。しかし元来、水は宇宙と同様に、誕生を渇望せし魂に満ち溢れていた。「水形タルパ」と呼ばれる新生児が前者なのか、はたまた後者なのか、判別するのは難しい。だが、いずれにせよ人々が想像するほどの違いはない——太陽も、時間も、荒れ狂う波も、すべてに染み込んだ暗闇でさえも、判別できないだろう。",
+        "Desc": "A humanoid monster formed from the agglomeration of water.\nCountless wills dissolved in the water, which, like the universe, was full of souls that wished to be born. Are the newborn Hydro Tulpas from the former or the latter? They're not as different as we'd like to think, anyway. The sun can't distinguish them, and neither can time, the surging tides, or even the darkness that permeates everything.",
         "Color": "Water",
         "HP": 10.45,
         "HPCurve": 2,
@@ -3867,11 +3867,11 @@ var _Monsters = {
         "_id": 601,
         "KingdomID": 0,
         "ClassID": 10006,
-        "Name": "水フライム",
+        "Name": "Hydro Specter",
         "Title": [
-            "ビショビショ"
+            "Wandering Elemental Spirit"
         ],
-        "Desc": "高濃度の水元素から生まれ、空を浮遊する能力を持った魔物。\\n月夜の下で、川辺に浮游している水フライムは弱くて暗い光を放つ。怪しい彼らはよく通りかかる旅人に幽霊だと思われるため、多くの民話の定番となった。",
+        "Desc": "A monster birthed from a high concentration of Hydro that can float in the air.\nOn moonlit nights, Hydro Specters will give off a ghostly glow as they float by the riverbank. Their furtive forms are often mistaken by passers-by for wandering spirits, which has made them mainstays in quite a few folktales.",
         "Color": "Water",
         "HP": 0.8,
         "HPCurve": 2,
@@ -3943,11 +3943,11 @@ var _Monsters = {
         "_id": 602,
         "KingdomID": 0,
         "ClassID": 10006,
-        "Name": "岩フライム",
+        "Name": "Geo Specter",
         "Title": [
-            "ビショビショ"
+            "Wandering Elemental Spirit"
         ],
-        "Desc": "高濃度の岩元素から生まれ、空を浮遊する能力を持った魔物。\\n岩フライムが翼葉を閉じる時、ある植物の実に擬する。そのため、一部の古い伝説の中では、彼らは天の巨樹に実った果実で、不思議な薬用価値があると思われている。",
+        "Desc": "A monster birthed from a high concentration of Geo that can float in the air.\nGeo Specters mimic the fruit of certain plants when their wings are closed together. As such, they are held by some ancient tales to be the fruit of a giant tree in the sky, and are regarded as having mysterious medical value.",
         "Color": "Rock",
         "HP": 0.8,
         "HPCurve": 2,
@@ -4021,11 +4021,11 @@ var _Monsters = {
         "_id": 603,
         "KingdomID": 0,
         "ClassID": 10006,
-        "Name": "風フライム",
+        "Name": "Anemo Specter",
         "Title": [
-            "ビショビショ"
+            "Wandering Elemental Spirit"
         ],
-        "Desc": "高濃度の風元素から生まれ、空を浮遊する能力を持った魔物。\\n理論上、風元素で凝結された魔物は元から浮游能力がある。そのため、花びらのような翼葉はある擬態した器官なのかもしれない。",
+        "Desc": "A monster birthed from a high concentration of Anemo that can float in the air.\nAs reason might dictate, monsters made from coalesced Anemo already come equipped with the ability to float. As such, their petal-like wings are most likely to be a mimetic organ first and foremost.",
         "Color": "Wind",
         "HP": 0.8,
         "HPCurve": 2,
@@ -4106,11 +4106,11 @@ var _Monsters = {
         "_id": 604,
         "KingdomID": 0,
         "ClassID": 10006,
-        "Name": "氷フライム",
+        "Name": "Cryo Specter",
         "Title": [
-            "ビショビショ"
+            "Wandering Elemental Spirit"
         ],
-        "Desc": "高濃度の氷元素から生まれ、空を浮遊する能力を持った魔物。\\nある錬金術師が、フライムの調査をした。スライムと旅人は神の目を持っていないのに元素力を使えるため、フライムと全く同じだと錬金術師は思った。したがって、フライムはスライムか、あるいは旅人であると結論づけた。彼は、師に叱責された。",
+        "Desc": "A monster born from highly-concentrated Cryo elements that can float in the air.\nA certain alchemist once studied these beings, speculating that they might be a kind of Slime or the Traveler, as none of the above needed a Vision to use the elements. He was reprimanded by his teacher.",
         "Color": "Ice",
         "HP": 0.8,
         "HPCurve": 2,
@@ -4188,11 +4188,11 @@ var _Monsters = {
         "_id": 605,
         "KingdomID": 0,
         "ClassID": 10006,
-        "Name": "雷フライム",
+        "Name": "Electro Specter",
         "Title": [
-            "ビショビショ"
+            "Wandering Elemental Spirit"
         ],
-        "Desc": "高濃度の雷元素から生まれ、空を浮遊する能力を持った魔物。\\nかつて、この生き物を研究した学者がいた。双方とも元素の特異性を持ち、元素濃度の高いエリアに生まれるため、フライムと無相は全く同じだと学者は思った。したがって、フライムは無相の一種であると結論づけた。その後、彼の研究不正行為が判明した。",
+        "Desc": "A monster born from highly-concentrated Electro elements that can float in the air.\nA certain researcher once studied these creatures. He believed that they must be Hypostases of some kind. After all, they both had elemental peculiarities and were birthed from areas saturated with elemental energy, right? By the way, he was later investigated for academic corruption.",
         "Color": "Elec",
         "HP": 0.8,
         "HPCurve": 2,
@@ -4266,11 +4266,11 @@ var _Monsters = {
         "_id": 606,
         "KingdomID": 0,
         "ClassID": 10006,
-        "Name": "炎フライム",
+        "Name": "Pyro Specter",
         "Title": [
-            "ビショビショ"
+            "Wandering Elemental Spirit"
         ],
-        "Desc": "高濃度の炎元素から生まれ、空を浮遊する能力を持った魔物。\\n教令院のある学生が、彼らの生態について研究したことがある。晶蝶は空を飛ぶことができ、元素濃度の高いエリアに生まれるから、フライムと全く同じだとその学生は思った。したがって、フライムは晶蝶の一種であると結論づけた。彼は今も卒業していない。",
+        "Desc": "A monster born from highly-concentrated Pyro elements that can float in the air.\nThere was once an Akademiya student who conducted research into their behavior. He believed that Specters were a form of Crystalfly; since they both had powers of flight and both were birthed in areas saturated with elemental energy. He has not graduated yet.",
         "Color": "Fire",
         "HP": 0.8,
         "HPCurve": 2,
@@ -4348,11 +4348,11 @@ var _Monsters = {
         "_id": 607,
         "KingdomID": 0,
         "ClassID": 10006,
-        "Name": "草フライム",
+        "Name": "Dendro Specter",
         "Title": [
-            "ビショビショ"
+            "Wandering Elemental Spirit"
         ],
-        "Desc": "高濃度の草元素から生まれ、空を浮遊する能力を持った魔物。\\n因論派の研究員がかつて、草フライムの生態について研究したところ、伝説の「アランナラ」にとても似ているとの発見があった。その後、一連の調査の結果、アランナラという生物は、実は草フライムであるという結論に達した。この研究者は後に、無名の童話作家となった。",
+        "Desc": "A monster born from high-density Dendro energy that can float in the air.\nA researcher from Vahumana once did research into the ecological peculiarities of Dendro Specters, finding them to be quite similar to the legendary \"Aranara.\" His conclusion was that the Aranara were actually Dendro Specters. This researcher would become a little-known writer of fairy tales.",
         "Color": "Grass",
         "HP": 0.8,
         "HPCurve": 2,
@@ -4426,12 +4426,12 @@ var _Monsters = {
         "_id": 701,
         "KingdomID": 0,
         "ClassID": 10007,
-        "Name": "雷音権現",
+        "Name": "Thunder Manifestation",
         "Title": [
-            "純水精霊·メネスト",
-            "天雲峠の怒りの雷鳴"
+            "Stormy Resentment",
+            "Raging Thunder of Amakumo Peak"
         ],
-        "Desc": "奇妙な雷元素生命体。見た目は純水精霊に似ているが、彼女ほどの知恵と記憶は備えていない。\\n雷音権現はより原始的で純粋な怒りによって駆動している。\\nこの生き物は雷霆と共に、強大な怨恨に満ちた場所でのみ生まれるらしい。例えば、切り裂けられ、雷雲に覆われた天雲峠。大地に晴らせぬ怨恨がある限り、雷鳴も響き続けるだろう。",
+        "Desc": "An abnormal Electro elemental life form. Although it might appear similar to an Oceanid, it does not possess her intelligence or memories.\nThat which drives the Thunder Manifestation is a much more primal fury.\nIt is said that these life forms will only descend like lightning upon places that play host to great lingering resentment, such as the fragmented Amakumo Peak, where the storm clouds ever roil. As long as the grudges of the land do not fade, so will the roaring thunder persist.",
         "Color": "Elec",
         "HP": 7.0,
         "HPCurve": 2,
@@ -4536,11 +4536,11 @@ var _Monsters = {
         "_id": 10101,
         "KingdomID": 1,
         "ClassID": 101010,
-        "Name": "ヒルチャール",
+        "Name": "Hilichurl",
         "Title": [
-            "「アイン」"
+            "A Simple Creature"
         ],
-        "Desc": "テイワットの荒野を彷徨う原始住民。\\n人に似ているが、知能と精神はすでに失っている。存在自体は千年をも超えるが、歴史や文明に関する記録はない。\\n500年前の暗黒な災い以来、大地の隅々に広く分布している。力は弱く、組織性も乏しいが、時にはトラブルを引き起こす可能性がある。",
+        "Desc": "The primitive wandering inhabitants of Teyvat's wildernesses.\nThey look very similar to humanity but seem to have lost both their intellect and spirituality. Their presence on the continent has been recorded for over a thousand years, and yet they have neither history nor civilization.\nSince the pitch-black calamity from five hundred years ago, they have begun to spread in large numbers across the land. They are not very strong, and they lack organization, but they nonetheless bring sizable trouble to humans every once in a while.",
         "HP": 1.0,
         "HPCurve": 1,
         "ATK": 1.8,
@@ -4575,11 +4575,11 @@ var _Monsters = {
         "_id": 10102,
         "KingdomID": 1,
         "ClassID": 101010,
-        "Name": "ヒルチャール·戦士",
+        "Name": "Hilichurl Fighter",
         "Title": [
-            "「アイン」"
+            "A Simple Creature"
         ],
-        "Desc": "テイワットの荒野を彷徨う原始住民。\\n気性の荒い部落の戦士は、筋肉の力を信じている。筋肉モリモリで力があれば、いつか巨大な盾を持ち上ることができ、「ヒルチャール暴徒」になれるかも…？",
+        "Desc": "The primitive wandering inhabitants of Teyvat's wildernesses.\nIll-tempered warriors for their tribes, they are simple-minded believers in the power of brute force. If their muscles grow strong enough and their strength great enough, then one day they too shall raise up a great shield and become a mitachurl... Or will they?",
         "HP": 1.0,
         "HPCurve": 1,
         "ATK": 1.8,
@@ -4614,11 +4614,11 @@ var _Monsters = {
         "_id": 10103,
         "KingdomID": 1,
         "ClassID": 101010,
-        "Name": "ヒルチャール·木盾",
+        "Name": "Wooden Shield Hilichurl Guard",
         "Title": [
-            "「アイン」"
+            "A Simple Creature"
         ],
-        "Desc": "テイワットの荒野を彷徨う原始住民。\\n木盾を持つヒルチャールの戦士。木盾は丈夫な防具だけでなく、部落に属する貴重な宝でもある。報告によると、ヒルチャールはよくキャンプで料理をしている冒険者へ突進し、鍋の蓋を奪ったりする。",
+        "Desc": "The primitive wandering inhabitants of Teyvat's wildernesses.\nHilichurl warriors who have wooden shields. These shields are not only sturdy defensive tools but also treasured items within the tribe. According to many reports, hilichurls will often charge at travelers making camp to cook and will snatch their pot lids after chasing them away.",
         "Color": "Wood",
         "HP": 1.0,
         "HPCurve": 1,
@@ -4654,11 +4654,11 @@ var _Monsters = {
         "_id": 10104,
         "KingdomID": 1,
         "ClassID": 101011,
-        "Name": "ヒルチャール·射手",
+        "Name": "Hilichurl Shooter",
         "Title": [
-            "「アイン」"
+            "A Simple Creature"
         ],
-        "Desc": "テイワットの荒野を彷徨う原始住民。\\n安っぽい弩を持つヒルチャールの弓使い。実際、ヒルチャールに弩を作成する技術はない。それ故、彼らの後ろには、きっとヒルチャールを操り、機器や物資を提供する組織が存在しているだろう。もっとも疑わしいのは、ヒルチャールと頻繁に接触しているアビスの魔術師だ。",
+        "Desc": "The primitive wandering inhabitants of Teyvat's wildernesses.\nHilichurl Shooters who wield simple crossbows. Hilichurls do not, in truth, possess the craftsmanship needed to build crossbows. As such, it is commonly believed that there is an organization that controls the hilichurls from behind the scenes and furnishes them with equipment and material supplies. The Abyss Mages that often accompany these hilichurls are especially suspicious.",
         "HP": 0.8,
         "HPCurve": 1,
         "ATK": 0.9,
@@ -4702,11 +4702,11 @@ var _Monsters = {
         "_id": 10105,
         "KingdomID": 1,
         "ClassID": 101011,
-        "Name": "ヒルチャール·炎矢",
+        "Name": "Pyro Hilichurl Shooter",
         "Title": [
-            "「アイン」"
+            "A Simple Creature"
         ],
-        "Desc": "テイワットの荒野を彷徨う原始住民。\\n安っぽい弩を持つヒルチャールの弓使い。矢の先には薄い可燃物質が塗られており、敵を燃やそうとする。先代のエル·マスクはこれについて、頭のいいヒルチャールが狩りのついでに料理もこなす為の発明だと考えている。",
+        "Desc": "The primitive wandering inhabitants of Teyvat's wildernesses.\nThese archers wield simple crossbows, and their arrowheads are coated with a thin layer of flammable material that can set their targets on fire. El Musk of the previous generation believed that this is an innovation by brighter hilichurls who wished to cook their game after hunting it.",
         "Color": "Fire",
         "HP": 0.8,
         "HPCurve": 1,
@@ -4751,11 +4751,11 @@ var _Monsters = {
         "_id": 10106,
         "KingdomID": 1,
         "ClassID": 101011,
-        "Name": "ヒルチャール·爆弾",
+        "Name": "Hilichurl Grenadier",
         "Title": [
-            "「アイン」"
+            "A Simple Creature"
         ],
-        "Desc": "テイワットの荒野を彷徨う原始住民。\\n炎スライムを使って敵を攻撃する、ずる賢いヒルチャール。熟練な投げ技で炎スライムを投げるヒルチャール·爆弾は、5つの杭を同時に破壊できるかもしれない。",
+        "Desc": "The primitive wandering inhabitants of Teyvat's wildernesses.\nThese sneaky fellows are skilled in the use of Pyro Slimes, using them as weapons to attack intruders. Skilled grenadiers may be able to destroy four wooden dummies in a single throw.",
         "Color": "Fire",
         "HP": 1.0,
         "HPCurve": 1,
@@ -4791,11 +4791,11 @@ var _Monsters = {
         "_id": 10107,
         "KingdomID": 1,
         "ClassID": 101010,
-        "Name": "ヒルチャール·突進",
+        "Name": "Hilichurl Berserker",
         "Title": [
-            "「アイン」"
+            "A Simple Creature"
         ],
-        "Desc": "テイワットの荒野を彷徨う原始住民。\\n冒険者を撃退するために、燃える棒を振り回し、前へ突進する。草原や森で山火事が起きると、それはとある「騎士」のせいではなく、大体がヒルチャール·突進の仕業である。",
+        "Desc": "The primitive wandering inhabitants of Teyvat's wildernesses.\nThese hilichurls wield flaming clubs and charge with reckless abandon to chase intruding adventurers off. Most wildfires in the grasslands or forests are not actually caused by a certain special Knight, but due to the actions of these hilichurls.",
         "Color": "Fire",
         "HP": 1.0,
         "HPCurve": 1,
@@ -4831,11 +4831,11 @@ var _Monsters = {
         "_id": 10109,
         "KingdomID": 1,
         "ClassID": 101011,
-        "Name": "ヒルチャール·氷矢",
+        "Name": "Cryo Hilichurl Shooter",
         "Title": [
-            "「アイン」"
+            "A Simple Creature"
         ],
-        "Desc": "テイワットの荒野を彷徨う原始住民。\\n安っぽい弩を持つヒルチャールの弓使い。矢先には溶けない氷が付いている。寒気は血流を遅くするため、この矢が残した傷は治しにくいらしい。",
+        "Desc": "The primitive wandering inhabitants of Teyvat's wildernesses.\nThese archers wield simple crossbows, and unmelting ice shrouds their arrowheads. It is said that wounds caused by these arrowheads heal very slowly, as the cold will slow the circulation of blood.",
         "Color": "Ice",
         "HP": 0.8,
         "HPCurve": 1,
@@ -4880,11 +4880,11 @@ var _Monsters = {
         "_id": 10110,
         "KingdomID": 1,
         "ClassID": 101011,
-        "Name": "ヒルチャール·雷矢",
+        "Name": "Electro Hilichurl Shooter",
         "Title": [
-            "「アイン」"
+            "A Simple Creature"
         ],
-        "Desc": "テイワットの荒野を彷徨う原始住民。\\n安っぽい弩を持つヒルチャールの弓使い。矢先は電気水晶の破片でできていて、命中時に電撃を引き起こす。ヒルチャールの天才弓使いは、一度に5本の矢を発射できるらしい。",
+        "Desc": "The primitive wandering inhabitants of Teyvat's wildernesses.\nThese archers wield simple crossbows, and their arrowheads are crafted from carved Electro Crystals that will deliver an electric shock upon impact. They say that Hilichurl Shooters of exceptional skill can fire five crossbow bolts at once — a most impressive feat indeed.",
         "Color": "Elec",
         "HP": 0.8,
         "HPCurve": 1,
@@ -4929,11 +4929,11 @@ var _Monsters = {
         "_id": 10112,
         "KingdomID": 1,
         "ClassID": 101010,
-        "Name": "ヒルチャール·岩盾",
+        "Name": "Rock Shield Hilichurl Guard",
         "Title": [
-            "「アイン」"
+            "A Simple Creature"
         ],
-        "Desc": "テイワットの荒野を彷徨う原始住民。\\n岩元素豊富な環境で辛抱強く生きるヒルチャール。堅牢な盾の上は盤石が多重に付いている。",
+        "Desc": "The primitive wandering inhabitants of Teyvat's wildernesses.\nHardy hilichurls who have congregated in a region where Geo energies are abundant. Their impregnable shields have layers of rocky growths on them.",
         "Color": "Rock",
         "HP": 1.0,
         "HPCurve": 1,
@@ -4969,11 +4969,11 @@ var _Monsters = {
         "_id": 10113,
         "KingdomID": 1,
         "ClassID": 101011,
-        "Name": "ヒルチャール·氷弾",
+        "Name": "Cryo Hilichurl Grenadier",
         "Title": [
-            "「アイン」"
+            "A Simple Creature"
         ],
-        "Desc": "テイワットの荒野を彷徨う原始住民。\\n氷スライムを使うと食品を効率的に保存できる事に気づいたヒルチャール。他にも炎スライムと氷スライムでタル爆弾、風スライムで運搬用具を作ってしまうなど…おそらく、厳しいサバイバル生活があるからこそ、このようなアイデアが浮かんだのだろう。",
+        "Desc": "The primitive wandering inhabitants of Teyvat's wildernesses.\nHilichurls have discovered the use of Cryo Slimes in effectively keeping food fresh. Hilichurls have surprising amounts of wisdom in the practical use of Slimes, whether it be the use of Pyro and Cryo Slimes to make Exploding Barrels, or the use of Anemo Slimes in vehicles... Perhaps this is their way of adapting to their hard lot in life.",
         "Color": "Ice",
         "HP": 0.8,
         "HPCurve": 1,
@@ -5009,11 +5009,11 @@ var _Monsters = {
         "_id": 10114,
         "KingdomID": 1,
         "ClassID": 101010,
-        "Name": "ヒルチャール·氷盾",
+        "Name": "Ice Shield Hilichurl Guard",
         "Title": [
-            "「アイン」"
+            "A Simple Creature"
         ],
-        "Desc": "テイワットの荒野を彷徨う原始住民。\\nヒルチャールが強い環境適応力を持つ証明。氷元素が豊富な環境では、堅牢な氷制の盾で自分の身を守ることができる。",
+        "Desc": "The primitive wandering inhabitants of Teyvat's wildernesses.\nHilichurls display a strong sense of adaptability to their surroundings. In icy environments, they come up with ways and means to fashion this hard ice into shields to protect themselves.",
         "Color": "Ice",
         "HP": 1.0,
         "HPCurve": 1,
@@ -5049,11 +5049,11 @@ var _Monsters = {
         "_id": 10115,
         "KingdomID": 1,
         "ClassID": 101012,
-        "Name": "変わったヒルチャール",
+        "Name": "Unusual Hilichurl",
         "Title": [
-            "「ザイン」"
+            "Menace of the Mansion"
         ],
-        "Desc": "「Homu, Homu, mimi domu!」",
+        "Desc": "\"Homu, homu, mimi domu!\"",
         "HP": 1.6,
         "HPCurve": 1,
         "ATK": 3.6,
@@ -5077,11 +5077,11 @@ var _Monsters = {
         "_id": 10116,
         "KingdomID": 1,
         "ClassID": 101011,
-        "Name": "ヒルチャール·雷弾",
+        "Name": "Electro Hilichurl Grenadier",
         "Title": [
-            "「アイン」"
+            "A Simple Creature"
         ],
-        "Desc": "テイワットの荒野を彷徨う原始住民。\\n蒙昧な生活を維持しているヒルチャールにとって、雷スライムは炎スライムや風スライムのように用途が広いわけではない。いつの日か彼らも雷スライムと変異雷スライムの間の元素の流れに気づき、大きな進歩を遂げる日が来るかもしれない…？",
+        "Desc": "The primitive wandering inhabitants of Teyvat's wildernesses.\nElectro Slimes don't seem to have as many applications as Pyro Slimes or Anemo Slimes in the benighted lives of the Hilichurls. Perhaps one day they may discover the flow of Elements between Electro Slime and Mutant Electro Slime and make some great progress... ?",
         "Color": "Elec",
         "HP": 1.0,
         "HPCurve": 1,
@@ -5117,11 +5117,11 @@ var _Monsters = {
         "_id": 10201,
         "KingdomID": 1,
         "ClassID": 101020,
-        "Name": "ヒルチャール暴徒·木盾",
+        "Name": "Wooden Shieldwall Mitachurl",
         "Title": [
-            "ヒルチャール暴徒·木盾"
+            "Mitachurl: Wooden Shieldwall"
         ],
-        "Desc": "数え切れないほどの戦闘経験を持つ大型ヒルチャール。\\n草スライムを使用して頑丈な木製の盾を作成できる。\\n強靭な筋肉、威厳あるたてがみ、頼もしい背中と一食に大量の肉を呑み込む豪快さを備える。ヒルチャールの為に、容赦なく冒険者を追い払うため、部族では非常に尊い地位を持つ。",
+        "Desc": "A muscular hilichurl who has been forged in countless fights.\nThey know how to use Dendro Slimes to create tough shields which they wield in combat.\nWith their powerful muscles, glossy fur, and sturdy, reliable silhouettes, they help the hilichurls withstand the pitiless assaults of adventurers, and they hold a rather exalted rank amongst the tribes.",
         "Color": "Wood",
         "HP": 3.0,
         "HPCurve": 1,
@@ -5169,11 +5169,11 @@ var _Monsters = {
         "_id": 10202,
         "KingdomID": 1,
         "ClassID": 101020,
-        "Name": "ヒルチャール暴徒·炎斧",
+        "Name": "Blazing Axe Mitachurl",
         "Title": [
-            "ヒルチャール暴徒·炎斧"
+            "Mitachurl: Blazing Axe"
         ],
-        "Desc": "長い柄の大きな斧を持つ大型ヒルチャール。\\n攻撃時の動きは大きく、炎スライムを使って武器に炎元素を付与する事もでき、巨大な破壊力を持つ。\\n通常、ヒルチャール暴徒·炎斧のように武器の焼入れを繰り返すと、鋼の硬度が低下し、刃先が損傷を受けやすくなる。しかし、彼のパワーは十分に強力で、刃がなくてもハンマーとして使用できる。",
+        "Desc": "Muscular hilichurls who wield large two-handed axes.\nAttacks with large strikes, and will use Pyro Slimes to infuse their axes with Pyro. They are very lethal.\nUsually, repeatedly quenching a weapon the way a Blazing Axe Mitachurl does will decrease the hardness of the metal and cause the axe-head's edge to chip more easily. But such is the strength of the mitachurls that even should the edge disappear altogether, they can still use their axes as hammers.",
         "Color": "Fire",
         "HP": 3.0,
         "HPCurve": 1,
@@ -5221,11 +5221,11 @@ var _Monsters = {
         "_id": 10203,
         "KingdomID": 1,
         "ClassID": 101020,
-        "Name": "ヒルチャール暴徒·岩盾",
+        "Name": "Rock Shieldwall Mitachurl",
         "Title": [
-            "ヒルチャール暴徒·岩盾"
+            "Mitachurl: Rock Shieldwall"
         ],
-        "Desc": "岩の盾を持つ大型ヒルチャール。\\nヒルチャールにとって、肉を食べ、喧嘩し、身体を強くする事が最優先事項である。\\nヒルチャール暴徒のような大きくて強い戦士になれば、より沢山の肉を食べ、より沢山の戦いに勝ち、堅牢で巨大な岩盾を持ち上げる事も可能になるだろう。",
+        "Desc": "A muscular hilichurl that uses a rock as a shield.\nFighting and eating meat are the two most important things to hilichurls, because those are what make them grow stronger.\nAll young hilichurls dream of growing up to become a big and strong mitachurl, because that way they can eat more meat, fight more battles, and wield those (almost) impregnable giant rock shields.",
         "Color": "Rock",
         "HP": 3.0,
         "HPCurve": 1,
@@ -5273,11 +5273,11 @@ var _Monsters = {
         "_id": 10204,
         "KingdomID": 1,
         "ClassID": 101021,
-        "Name": "ヒルチャール·霜鎧の王",
+        "Name": "Frostarm Lawachurl",
         "Title": [
-            "「グル·ブカ」"
+            "Ice Sealed Lawachurl"
         ],
-        "Desc": "雪の中を彷徨う謎の「王者」。\\n同胞から「Lawa」と呼ばれる巨大なヒルチャール。極上まで鍛えた肉体は、周囲の溢れた氷と融合したかのようで、その威厳はまるで北国の氷河のようだ。",
+        "Desc": "A mysterious \"lord\" of hilichurls that stalks the snow and fog.\nThis huge hilichurl is referred to as a \"lawa\" by its brethren. Its body, honed to the very limit, almost seems to blend into its Cryo-filled environment, and its stoic nobility is like that of the frozen northland rivers.",
         "Color": "Ice",
         "HP": 9.0,
         "HPCurve": 1,
@@ -5368,11 +5368,11 @@ var _Monsters = {
         "_id": 10205,
         "KingdomID": 1,
         "ClassID": 101021,
-        "Name": "ヒルチャール·岩兜の王",
+        "Name": "Stonehide Lawachurl",
         "Title": [
-            "堅磐刻印のヒルチャール王者"
+            "Stone Sealed Lawachurl"
         ],
-        "Desc": "山々を歩き回る謎の「王者」。\\n同胞から「Lawa」と呼ばれる巨大なヒルチャール。周囲に満ちた岩元素は体の一部となり、血肉と皮膚は彫り上げた不動の岩みたいだ。",
+        "Desc": "A mysterious \"lord\" of hilichurls that walks between a thousand peaks.\nThis huge hilichurl is referred to as a \"lawa\" by its brethren. The abundant Geo energies in the environment have become part of their flesh, blood, and skin, which look as if they were chiseled out of mountain rock.",
         "Color": "Rock",
         "HP": 9.0,
         "HPCurve": 1,
@@ -5462,11 +5462,11 @@ var _Monsters = {
         "_id": 10206,
         "KingdomID": 1,
         "ClassID": 101020,
-        "Name": "ヒルチャール暴徒·氷盾",
+        "Name": "Ice Shieldwall Mitachurl",
         "Title": [
-            "ヒルチャール暴徒·氷盾"
+            "Mitachurl: Ice Shieldwall"
         ],
-        "Desc": "氷を盾として使う大型ヒルチャール。\\n通常巨大で活動的な生物は、生きる為に大量のカロリーを消費する必要がある。このような特性に対して、現代のエル·マスクは、特定の地域で活動しているヒルチャール暴徒の数がヒルチャールの総数に占める割合に基づいて、食糧の安定性と豊かさを計算する「暴徒指数」を提案した。",
+        "Desc": "A muscular hilichurl that uses solid ice as a shield, wielding it in battle.\nReason normally dictates that large creatures that see a lot of action should burn through a great number of calories to sustain themselves. As such, the present-day El Musk has proposed the \"Mitachurl Index.\" This index correlates the percentage of mitachurls within the hilichurl population to the stability and success of hilichurl foraging activity.",
         "Color": "Ice",
         "HP": 3.0,
         "HPCurve": 1,
@@ -5514,11 +5514,11 @@ var _Monsters = {
         "_id": 10207,
         "KingdomID": 1,
         "ClassID": 101020,
-        "Name": "ヒルチャール暴徒·雷斧",
+        "Name": "Crackling Axe Mitachurl",
         "Title": [
-            "ヒルチャール暴徒·雷斧"
+            "Mitachurl: Crackling Axe"
         ],
-        "Desc": "長い柄の大きな斧を持つ大型ヒルチャール。\\n攻撃時の動きは大きく、雷スライムを使って武器に雷元素を付与する事もでき、巨大な破壊力を持つ。\\n鋼鉄によって鍛造された斧は非常に良好な感電材料となる。大柄なヒルチャール暴徒·雷斧が斧を大きく振りかぶり、天雷を召喚する姿はヒルチャールたちにとって非常に壮観なものである。",
+        "Desc": "Muscular hilichurls who wield large, two-handed axes.\nAttacks with large strikes and uses Electro Slimes to infuse their axes with Electro. Their blows are very lethal.\nAxes forged from steel are highly conductive material. The image of those tall and strong Crackling Axe Mitachurls holding their axes up to summon lightning is quite majestic to the hilichurls.",
         "Color": "Elec",
         "HP": 3.0,
         "HPCurve": 1,
@@ -5566,11 +5566,11 @@ var _Monsters = {
         "_id": 10208,
         "KingdomID": 1,
         "ClassID": 101021,
-        "Name": "ヒルチャール·雷兜の王",
+        "Name": "Thunderhelm Lawachurl",
         "Title": [
-            "堅磐刻印のヒルチャール王者"
+            "Storm Sealed Lawachurl"
         ],
-        "Desc": "雷の中を彷徨う謎の「王者」。\\n同胞から「Lawa」と呼ばれる巨大なヒルチャール。巨像のような体には雷元素が豊富に充満しており、体の隙間からは元素エネルギーが電気水晶の形で滲み出している。",
+        "Desc": "A mysterious \"lord\" of hilichurls that strides through the thunderstorm.\nThis huge hilichurl is referred to as \"Lawa\" by its brethren. Its giant body is so saturated with Electro energy that Elemental Energy seeps through the cracks in its body in the form of Electro Crystal growths.",
         "Color": "Elec",
         "HP": 9.0,
         "HPCurve": 1,
@@ -5667,11 +5667,11 @@ var _Monsters = {
         "_id": 10301,
         "KingdomID": 1,
         "ClassID": 10103,
-        "Name": "ヒルチャールシャーマン·水",
+        "Name": "Hydro Samachurl",
         "Title": [
-            "ヒルチャールシャーマン·水"
+            "Hydro Samachurl"
         ],
-        "Desc": "ブツブツとよく独り言を言う年老いたヒルチャール、水元素の詠唱者。\\n元素コントロールに長けるヒルチャールは、年を取ると力がピークに達する傾向がある。波を起こし雨を召喚できるようになったこの愚かな生き物は、一体どのような過去を生きてきたのだろう?",
+        "Desc": "A wizened, mumbling hilichurl, one that chants of the power of Hydro.\nHilichurls especially gifted in commanding the elements who often reach the zenith of their skill in their twilight years. What sort of life would lead to such simple creatures being able to summon water and rains?",
         "Color": "Water",
         "HP": 1.0,
         "HPCurve": 1,
@@ -5719,11 +5719,11 @@ var _Monsters = {
         "_id": 10302,
         "KingdomID": 1,
         "ClassID": 10103,
-        "Name": "ヒルチャールシャーマン·草",
+        "Name": "Dendro Samachurl",
         "Title": [
-            "ヒルチャールシャーマン·草"
+            "Dendro Samachurl"
         ],
-        "Desc": "ブツブツとよく独り言を言う年老いたヒルチャール、草元素の詠唱者。\\n元素コントロールに長けるヒルチャールは、年を取ると力がピークに達する傾向がある。仮面の下には悔しさが潜み、人を憎しむ毒ツタは土から生え上がって来る。",
+        "Desc": "A wizened, mumbling hilichurl, one that awakens the might of Dendro.\nHilichurls especially gifted in commanding the elements who often reach the zenith of their skill in their twilight years. A grudge stirs beneath that mask, and poison ivy sprouts as hateful whispers issue forth from it.",
         "Color": "Grass",
         "HP": 1.0,
         "HPCurve": 1,
@@ -5771,11 +5771,11 @@ var _Monsters = {
         "_id": 10303,
         "KingdomID": 1,
         "ClassID": 10103,
-        "Name": "ヒルチャールシャーマン·風",
+        "Name": "Anemo Samachurl",
         "Title": [
-            "ヒルチャールシャーマン·風"
+            "Anemo Samachurl"
         ],
-        "Desc": "ブツブツとよく独り言を言う年老いたヒルチャール、風元素の詠唱者。\\n元素コントロールに長けるヒルチャールは、年を取ると力がピークに達する傾向がある。風をコントロールする能力は、正に暗闇の記憶から生まれたものである。",
+        "Desc": "A wizened, mumbling hilichurl, one that spreads the message of Anemo.\nHilichurls especially gifted in commanding the elements who often reach the zenith of their skill in their twilight years. Their ability to command the flowing winds stems from dark, forgotten memories.",
         "Color": "Wind",
         "HP": 1.0,
         "HPCurve": 1,
@@ -5823,11 +5823,11 @@ var _Monsters = {
         "_id": 10304,
         "KingdomID": 1,
         "ClassID": 10103,
-        "Name": "ヒルチャールシャーマン·岩",
+        "Name": "Geo Samachurl",
         "Title": [
-            "ヒルチャールシャーマン·岩"
+            "Geo Samachurl"
         ],
-        "Desc": "ブツブツとよく独り言を言う年老いたヒルチャール、岩元素の詠唱者。\\n元素コントロールに長けるヒルチャールは、年を取ると力がピークに達する傾向がある。千古の盤石と比較すると、最年長のヒルチャールでも子供でしかないが、記憶と経験が岩元素を操る力を導き出した。",
+        "Desc": "A wizened, mumbling hilichurl, one that listens to the strength of Geo.\nHilichurls especially gifted in commanding the elements who often reach the zenith of their skill in their twilight years. To the persevering mountains, these old hilichurls are but children, but their memories and experiences have guided them towards gaining power over rock and stone.",
         "Color": "Rock",
         "HP": 1.0,
         "HPCurve": 1,
@@ -5875,11 +5875,11 @@ var _Monsters = {
         "_id": 10305,
         "KingdomID": 1,
         "ClassID": 10103,
-        "Name": "ヒルチャールシャーマン·氷",
+        "Name": "Cryo Samachurl",
         "Title": [
-            "ヒルチャールシャーマン·氷"
+            "Cryo Samachurl"
         ],
-        "Desc": "ブツブツとよく独り言を言う年老いたヒルチャール、氷元素の詠唱者。\\n元素コントロールに長けるヒルチャールは、年を取ると力がピークに達する傾向がある。このシャーマン達は、霜の囁きを思い起こし、それを攻撃に使う技術に精通している。",
+        "Desc": "A wizened, mumbling hilichurl, one that calls upon the bite of Cryo.\nHilichurls especially gifted in commanding the elements who often reach the zenith of their skill in their twilight years. These shamans remember the frosty chants and are even more skilled in the art of using them to entrap their foes.",
         "Color": "Ice",
         "HP": 1.0,
         "HPCurve": 1,
@@ -5927,11 +5927,11 @@ var _Monsters = {
         "_id": 10306,
         "KingdomID": 1,
         "ClassID": 10103,
-        "Name": "ヒルチャールシャーマン·雷",
+        "Name": "Electro Samachurl",
         "Title": [
-            "ヒルチャールシャーマン·雷"
+            "Electro Samachurl"
         ],
-        "Desc": "ブツブツとよく独り言を言う年老いたヒルチャール、雷元素の詠唱者。\\n元素コントロールに長けるヒルチャールは、年を取ると力がピークに達する傾向がある。雷を召喚する高度な技術を掌握した今、その音で挽歌を作ってもいいかもしれない。",
+        "Desc": "A wizened, mumbling Hilichurl, one that prays to Electro.\nHilichurls especially gifted in commanding elements who often reach the zenith of their skill in their twilight years. Since they possess such advanced skill in creating electricity and summoning thunder, you may as well use the crackling sound to compose an elegy.",
         "Color": "Elec",
         "HP": 1.0,
         "HPCurve": 1,
@@ -5979,11 +5979,11 @@ var _Monsters = {
         "_id": 10401,
         "KingdomID": 1,
         "ClassID": 10104,
-        "Name": "ヒルチャールレンジャー·風",
+        "Name": "Anemo Hilichurl Rogue",
         "Title": [
-            "「ウパクンダラ·ティガ·ウヌ」"
+            "The Eternal Outsider"
         ],
-        "Desc": "どの部族にも属さないヒルチャールの流浪者。まるで、一族の運命の始まりや、今はもう失われた輝きを追い求めているかのようだ。\\n文字による伝承がなく、簡単な言語しか持たない魔物に叙事詩や伝説が存在するならば、彼らはその中の主人公となるはずだろう。",
+        "Desc": "Hilichurl wanderers who do not belong to any hilichurl tribe. It almost seems as if they are searching for the fated genesis of their kind, seeking to uncover some bygone splendor that once belonged to their people.\nIf these monsters capable of only crude language and bereft of missing history could record their own epics and legends, the hilichurl wanderers would be the heroes in said tales.",
         "Color": "Wind",
         "HP": 2.5,
         "HPCurve": 2,
@@ -6063,11 +6063,11 @@ var _Monsters = {
         "_id": 10402,
         "KingdomID": 1,
         "ClassID": 10104,
-        "Name": "ヒルチャールレンジャー·水",
+        "Name": "Hydro Hilichurl Rogue",
         "Title": [
-            "「ウパクンダラ·ティガ·ウヌ」"
+            "The Eternal Outsider"
         ],
-        "Desc": "どの部族にも属さないヒルチャールの流浪者。己を追放するかのように荒野を徘徊している。\\n時折、因縁に導かれて、助けを必要とするヒルチャールまたはその集落に手を貸す。そして、使命や因縁を終わらせた後にまた旅に出る。通常のヒルチャールより、より高い知能を持っているようだ。",
+        "Desc": "Hilichurl wanderers unaffiliated with any specific tribe. They can often be found roving the wilds as if in voluntary exile.\nThey may also lend their aid to other hilichurls or hilichurl tribes for various reasons and go their separate ways afterward. They seem to possess a higher level of intelligence than commonplace hilichurls.",
         "Color": "Water",
         "HP": 2.5,
         "HPCurve": 2,
@@ -6149,11 +6149,11 @@ var _Monsters = {
         "_id": 20101,
         "KingdomID": 2,
         "ClassID": 10201,
-        "Name": "アビスの魔術師·炎",
+        "Name": "Pyro Abyss Mage",
         "Title": [
-            "炎の詠唱者"
+            "Pyrochanter"
         ],
-        "Desc": "魔力があり、炎元素を使用して戦うアビスの魔物。\\n原因は誰も知らないが、アビスの魔術師は、ヒルチャールの言語に精通し、彼らの心を操ることができる。アビスの魔術師は、今まで誰も解けなかった失われた言葉を解明し、その言葉の力を使って魔法を働かせたという。",
+        "Desc": "Abyss creatures who command the power of Pyro in battle.\nFor unknown reasons, Abyss Mages are able to communicate with the hilichurls, thus enabling them to manipulate their minds easily. They say that Abyss Mages utter a long-forgotten language from which they draw magical power.",
         "Color": "Fire",
         "HP": 2.0,
         "HPCurve": 1,
@@ -6221,11 +6221,11 @@ var _Monsters = {
         "_id": 20102,
         "KingdomID": 2,
         "ClassID": 10201,
-        "Name": "アビスの魔術師·氷",
+        "Name": "Cryo Abyss Mage",
         "Title": [
-            "氷の詠唱者"
+            "Cryochanter"
         ],
-        "Desc": "極寒の氷元素を使用して戦うアビスの魔物。\\n大気中の水蒸気を氷に凝縮出来るなど、強力な力を持つにもかかわらず、本体はかなり貧弱。身を守るシールドが破られると、やられ放題になってしまう。",
+        "Desc": "Abyss creatures that call upon Cryo in battle.\nThough they dabble with great power and can even create icicles by condensing and freezing water vapor in the atmosphere, their bodies are very vulnerable in and of themselves. Once their protective barrier has been broken, they are at your mercy.",
         "Color": "Ice",
         "HP": 2.0,
         "HPCurve": 1,
@@ -6299,11 +6299,11 @@ var _Monsters = {
         "_id": 20103,
         "KingdomID": 2,
         "ClassID": 10201,
-        "Name": "アビスの魔術師·水",
+        "Name": "Hydro Abyss Mage",
         "Title": [
-            "水の詠唱者"
+            "Hydrochanter"
         ],
-        "Desc": "水元素を使用して戦うアビスの魔物。\\n冒険者の間では、アビスの魔術師は「アビス教団」の根底にある実行者として、世界中で活動し、様々な陰謀と破壊に従事しているという説がある。このタイプのアビスの魔術師の恐ろしさはリウマチの発作を促すと冗談半分で言っているが、実際は無視できぬ力を持っている。",
+        "Desc": "Abyss creatures that utilize Hydro energy in battle.\nStories circulate among adventurers that Abyss Mages are at the lowest rung of the Abyss Order's hierarchy and that they roam the various lands to scheme fell deeds of destruction. Though they also often make fun of these Abyss Mages, saying that the most harm they can do is to cause rheumatism or a common cold, their power is not to be underestimated.",
         "Color": "Water",
         "HP": 2.0,
         "HPCurve": 1,
@@ -6371,11 +6371,11 @@ var _Monsters = {
         "_id": 20104,
         "KingdomID": 2,
         "ClassID": 10201,
-        "Name": "アビスの魔術師·雷",
+        "Name": "Electro Abyss Mage",
         "Title": [
-            "雷の詠唱者"
+            "Electrochanter"
         ],
-        "Desc": "雷元素を使用して戦うアビスの魔物。\\nかつてアルヴァ·ニコラという学者が、教令院でアビスの魔術師·雷の使う雷元素を研究し、最終的に「ニコラコイル」という理論的武器を考察した。しかしそれは未だに実践されていない。一説によると、彼の研究資料はキノコンが蔓延したことで食べられてしまったという。",
+        "Desc": "Abyss creatures that utilize Electro in battles.\nWhile studying at the Akademiya, researcher Alva Nikola once conducted a systematic study of the methods by which Electro Abyss Mages manipulate Electro and came up with a theoretical weapon known as the Nikola Coil. However, it has yet to be put into practice. Some say that his research materials were eaten during a fungal infestation.",
         "Color": "Elec",
         "HP": 2.0,
         "HPCurve": 1,
@@ -6455,11 +6455,11 @@ var _Monsters = {
         "_id": 20201,
         "KingdomID": 2,
         "ClassID": 10202,
-        "Name": "アビスの使徒·激流",
+        "Name": "Abyss Herald: Wicked Torrents",
         "Title": [
-            "激流を操る漆黒の前兆"
+            "Dark Usher of Wicked Torrents"
         ],
-        "Desc": "水元素を操り戦う魔物、「アビス教団」に所属している。\\nこれら沈黙せし者はアビスの先駆者、すべてを巻き込む波の刃を振るい、あらゆる鎧の守りと不信に満ちた異端の心を打ち砕く。敬いなき愚者に宿命の懲戒を下す。",
+        "Desc": "Servants of the Abyss Order that use Hydro in combat.\nThese silent figures are the vanguard of the Abyss, brandishing Tidal Blades that can engulf everything in an instant, crumpling armor and obliterating heretics. They shall bring preordained damnation upon the foolish masses.",
         "Color": "Water",
         "HP": 8.0,
         "HPCurve": 1,
@@ -6555,11 +6555,11 @@ var _Monsters = {
         "_id": 20202,
         "KingdomID": 2,
         "ClassID": 10202,
-        "Name": "アビスの使徒·落霜",
+        "Name": "Abyss Herald: Frost Fall",
         "Title": [
-            "刃に氷を纏いし守秘勅使"
+            "Emissary of Frigid Blades"
         ],
-        "Desc": "氷霜の刃を操り戦う魔物、「アビス教団」に属している。\\n深邃なる福音を称えて広める聖徒もいれば、歪な頌詞を正して不協和音を取り除く使者もいる。\\n体を貫く鋼鉄の刃は氷のように冷たいと往々に言われるが、この漆黒の氷霜は魂さえも凍らせるという。",
+        "Desc": "A monster from the Abyss Order that wields frigid, icy blades in battle.\nJust as there are saints who will spread and glorify the profound gospel, there are envoys who must correct any twisted strains and remove any dissonance.\nPeople often say that steel feels like ice as it pierces the body, but this dark frost is said to freeze even the soul.",
         "Color": "Ice",
         "HP": 8.0,
         "HPCurve": 1,
@@ -6661,11 +6661,11 @@ var _Monsters = {
         "_id": 20301,
         "KingdomID": 2,
         "ClassID": 10202,
-        "Name": "アビスの詠唱者·紫電",
+        "Name": "Abyss Lector: Violet Lightning",
         "Title": [
-            "紫電を下す信仰の使者"
+            "Evangelist of Striking Thunder"
         ],
-        "Desc": "力が非常に強く、暗黒の深淵を唱える魔物、「アビス教団」に所属している。\\nアビスを布教する者であり、アビスの学者。激しい雷とともに、長きに渡り歪んだアビスの英知を異教徒に注ぐ。果てのない紫電をもって、人智をも浸食する偉大な力の存在を知らしめる。",
+        "Desc": "A monster who serves the Abyss Order and commands lightning while singing the praises of the darkness.\nThese are the evangelists and the scholars of the Abyss. Their violent lightning strikes the hearts of unbelievers with dark wisdom, warped by the shadowy depths of an eternal night, its violet glow proclaiming the existence of a great power that corrodes human intellect.",
         "Color": "Elec",
         "HP": 8.0,
         "HPCurve": 1,
@@ -6752,11 +6752,11 @@ var _Monsters = {
         "_id": 20302,
         "KingdomID": 2,
         "ClassID": 10202,
-        "Name": "アビスの詠唱者·淵炎",
+        "Name": "Abyss Lector: Fathomless Flames",
         "Title": [
-            "漆黒の身喰らう炎"
+            "The Devouring Benthic Flame"
         ],
-        "Desc": "アビスの炎を駆使し、経典の意義を追求している魔物。「アビス教団」に所属している。\\n地上の人々が彼らの名を呼ぶ時、その意味には微かな差異がある。「詠唱者」という言葉には本来、「唱導師」という意味が含まれているのである。恩寵の章を唱えることで、彼らは強大な力を手に入れる。",
+        "Desc": "Wielders of abyssal fire who pursue the meaning behind texts and scriptures. Is a member of the Abyss Order.\nThe surface people have a slightly distorted understanding of what their name means, calling them \"Lectors,\" when their name can also mean \"exegete.\" Reading the word of grace grants them great power.",
         "Color": "Fire",
         "HP": 8.0,
         "HPCurve": 1,
@@ -6843,11 +6843,11 @@ var _Monsters = {
         "_id": 20401,
         "KingdomID": 2,
         "ClassID": 10204,
-        "Name": "獣域ウェルプ·岩",
+        "Name": "Rockfond Rifthound Whelp",
         "Title": [
-            "アビスの詠唱者·イヴレフ"
+            "Gap-Infiltrating Aliens"
         ],
-        "Desc": "世界の境界線を侵食する魔血の獣。「黄金」はそれを「溶脱」と名付けた。\\n深淵の浸透と共に元素を蝕む習性を持っている。幸いなことに、今の時代では、このような魔獣の数は多くない。",
+        "Desc": "A beast with monstrous blood that is capable of eroding the boundaries of the world. \"Gold\" classified them as \"Alfisol.\"\nThey follow the encroaching abyss to devour the elements. Fortunately, there are few of them left now in this world.",
         "Color": "Rock",
         "HP": 1.2,
         "HPCurve": 2,
@@ -6923,11 +6923,11 @@ var _Monsters = {
         "_id": 20402,
         "KingdomID": 2,
         "ClassID": 10204,
-        "Name": "獣域ウェルプ·雷",
+        "Name": "Thundercraven Rifthound Whelp",
         "Title": [
-            "アビスの詠唱者·イヴレフ"
+            "Gap-Infiltrating Aliens"
         ],
-        "Desc": "世界の境界線を侵食する魔血の獣。「黄金」はそれを「溶脱」と名付けた。\\n昔の時代において、巨大な魔獣が降臨する時、ハウンドの大群が先に現れ、世界の境界線を溶かして通路を開いたという。",
+        "Desc": "A beast with monstrous blood that is capable of eroding the boundaries of the world. \"Gold\" classified them as \"Alfisol.\"\nIn times long gone, when giant monstrous beasts descended, large swarms of these hounds would go before them to deliquesce the borders of the world and open the way.",
         "Color": "Elec",
         "HP": 1.2,
         "HPCurve": 2,
@@ -7003,11 +7003,11 @@ var _Monsters = {
         "_id": 20501,
         "KingdomID": 2,
         "ClassID": 10204,
-        "Name": "獣域ハウンド·岩",
+        "Name": "Rockfond Rifthound",
         "Title": [
-            "アビスの詠唱者·イヴレフ"
+            "Gap-Infiltrating Aliens"
         ],
-        "Desc": "世界の境界線を侵食する魔血の獣。「黄金」の造物である。\\n本物の狼のように、生物のような習性が少しある。それは、地上にいる「親族」に対する憧れや嫉妬であり、彼らに取って代わることを夢見ているのかもしれない。",
+        "Desc": "A beast with monstrous blood that is capable of eroding the boundaries of the world. They were created by \"Gold.\"\nThey do display certain biological behaviors similar to those of real wolves. Perhaps they feel jealousy towards these their \"next of kin,\" and dream of replacing them someday.",
         "Color": "Rock",
         "HP": 3.5,
         "HPCurve": 2,
@@ -7097,11 +7097,11 @@ var _Monsters = {
         "_id": 20502,
         "KingdomID": 2,
         "ClassID": 10204,
-        "Name": "獣域ハウンド·雷",
+        "Name": "Thundercraven Rifthound",
         "Title": [
-            "アビスの詠唱者·イヴレフ"
+            "Gap-Infiltrating Aliens"
         ],
-        "Desc": "世界の境界線を侵食する魔血の獣。「黄金」の造物である。\\nかつては大陸を荒らしまわっていたが、その後抵抗され、一時は狩り尽くされて絶滅した。だが最近、彼らは再び現れた。清泉町や奔狼領を脅かした黒狼の群れは、まさに彼らのことである。",
+        "Desc": "A beast with monstrous blood that is capable of eroding the boundaries of the world. They were created by \"Gold.\"\nOnce upon a time, they ran riot across the continent, but they went extinct for a time due to resistance and mass hunts. Recently, however, they have re-emerged. The pack of black wolves that now threaten Springvale and Wolvendom are such creatures.",
         "Color": "Elec",
         "HP": 3.5,
         "HPCurve": 2,
@@ -7191,11 +7191,11 @@ var _Monsters = {
         "_id": 20601,
         "KingdomID": 2,
         "ClassID": 10204,
-        "Name": "黄金王獣",
+        "Name": "Golden Wolflord",
         "Title": [
-            "アビスの詠唱者·オジリック"
+            "Nameless King of the Rift"
         ],
-        "Desc": "暗闇の異界からやってきた、漆黒たるウルブズの帝王。隠爪の異獣を呼び寄せ、空間を溶かし、裂け目を作らせる権能を持つ。\\n帝王は名を持たない。何故なら彼は、「黄金」が意図せず作り出した存在だからだ。それ故、他者の世界に侵入し、名を上げることに執着している。\\nとはいえ、ウルブズは決して知能が低いわけではない。前回の侵略で敗北を喫した彼らは、人間も守護者もいない無人島を選び、帝王の降臨に備えた。",
+        "Desc": "Hailing from a dark world, this ruler of the black wolves has the power to call upon its followers, its hidden claws, to dissolve space itself and forge a rift through which it may enter.\nThe Wolflord has no name, for it was but one of \"Gold\"'s unintentional creations, and that is precisely why it is obsessed with invading worlds that do not belong to it and making a name for itself.\nThat said, the wolf pack is far from unintelligent. After suffering a defeat in its previous invasion, a deserted island where no humans or protectors dwell has been selected for them to prepare for their lord's descent.",
         "Color": "Rock",
         "HP": 6.0,
         "HPCurve": 2,
@@ -7243,11 +7243,11 @@ var _Monsters = {
         "_id": 20701,
         "KingdomID": 2,
         "ClassID": 10207,
-        "Name": "シャドウハスク·旗令",
+        "Name": "Shadowy Husk: Standard Bearer",
         "Title": [
-            "黒蛇騎士の終末"
+            "The Black Serpent Knights' End"
         ],
-        "Desc": "漆黒の兵士。かつては地下古国の誇り高き軍人だったが、今はすべての知覚や記憶を失っている。\\nしかしそれでも、王家の旗を高く掲げて戦い続ける。たとえ同志の姿や王家の祝福を忘れたとしても、この旗だけは、この者にとって絶対に降ろしてはならないものなのだ。",
+        "Desc": "A pitch-dark soldier. Once a proud warrior of an ancient underground nation, it has now lost any awareness of memory.\nBut even so, it holds the banner of the royal house aloft into battle. Though it has forgotten its comrades or any royal blessing they might have been given, it will never lay this banner down.",
         "Color": "Fire",
         "HP": 2.5,
         "HPCurve": 2,
@@ -7305,11 +7305,11 @@ var _Monsters = {
         "_id": 20702,
         "KingdomID": 2,
         "ClassID": 10207,
-        "Name": "シャドウハスク·破陣",
+        "Name": "Shadowy Husk: Line Breaker",
         "Title": [
-            "黒蛇騎士の終末"
+            "The Black Serpent Knights' End"
         ],
-        "Desc": "漆黒の兵士。かつては地下古国の誇り高き軍人だったが、今は「人」としての知性を失っている。\\n敵の殲滅と味方の守護のために敵陣を落とすという意志を心に刻んでいる——たとえ、どこに敵がいて何を守るべきなのか、教え導いてくれる者がとうにいなくても。",
+        "Desc": "A pitch-dark soldier. Once a proud warrior of an ancient underground nation, it no longer has any \"intelligence\" that it may still be called \"human.\"\nYet the desire to destroy the foe and plunge into battle to defend others is etched into this empty suit of armor, even if no one remains to tell it where the enemy is or who or what exactly must be defended.",
         "Color": "Water",
         "HP": 3.0,
         "HPCurve": 2,
@@ -7379,11 +7379,11 @@ var _Monsters = {
         "_id": 20703,
         "KingdomID": 2,
         "ClassID": 10207,
-        "Name": "シャドウハスク·守衛",
+        "Name": "Shadowy Husk: Defender",
         "Title": [
-            "黒蛇騎士の終末"
+            "The Black Serpent Knights' End"
         ],
-        "Desc": "漆黒の兵士。かつては地下古国の誇り高き軍人だったが、今はただ戦闘の記憶を残した抜け殻に過ぎない。\\n万物の最後には退廃があり、この空っぽの殻こそが、罪と呪いと時間の洗礼を受けた「黒蛇騎士」の姿なのである。",
+        "Desc": "A pitch-dark soldier. Once a proud warrior of an ancient underground nation, it is now nothing but a husk that only bears memories of battle.\nAll shall decay in the end, and this is all that is left of the Black Serpent Knights amidst the merciless march of their sins, curses, and time itself.",
         "Color": "Ice",
         "HP": 2.0,
         "HPCurve": 2,
@@ -7441,11 +7441,11 @@ var _Monsters = {
         "_id": 20801,
         "KingdomID": 2,
         "ClassID": 10207,
-        "Name": "黒蛇騎士·斬風の剣",
+        "Name": "Black Serpent Knight: Windcutter",
         "Title": [
-            "「かつてはそよ風を駆けた…」"
+            "\"Once Upon a Gentle Wind...\""
         ],
-        "Desc": "宮廷において高い地位を得た近衛兵士。「至真の術」と呼ばれる剣術で王家の敵を薙ぎ払う。\\n「末光の剣」もかつて、彼らの一員であった——王国の栄光が失われ、すべてが取り返しのつかないものになる前までは。",
+        "Desc": "A guard of some standing in the court, sundering the foes of the nation's rulers using a sword art known as \"Truthseeker.\"\nThe Twilight Sword was once one of their number. That realm's glory has been extinguished, never again to be reclaimed.",
         "Color": "Wind",
         "HP": 3.5,
         "HPCurve": 2,
@@ -7523,11 +7523,11 @@ var _Monsters = {
         "_id": 20802,
         "KingdomID": 2,
         "ClassID": 10207,
-        "Name": "黒蛇騎士·砕岩の斧",
+        "Name": "Black Serpent Knight: Rockbreaker Ax",
         "Title": [
-            "「かつて、黒水の奔流を遮った磐石の如く…」"
+            "\"Once Stood Against the Tide of Dark Waters Like Bedrock...\""
         ],
-        "Desc": "宮廷において高い地位を得た近衛兵士。「至真の術」と呼ばれる剣術で王家の敵を薙ぎ払う——\\n——至真の術は剣術とはいえ、その心得は他の様々な武器にも応用できる。王国が漆黒に覆われる時、国を守る責務を背負う武人は、往々にして選択の余地がないものだ。",
+        "Desc": "A guard of some standing in the court, sundering the foes of the nation's rulers using a sword art known as \"Truthseeker.\"\nThough Truthseeker is, strictly speaking, a sword art, its teachings can also be used with various other weapons — and in the realm's darkest hour, those who had to protect their homeland had little room to be fussy anyway.",
         "Color": "Rock",
         "HP": 4.0,
         "HPCurve": 2,
@@ -7617,11 +7617,11 @@ var _Monsters = {
         "_id": 21001,
         "KingdomID": 2,
         "ClassID": 10210,
-        "Name": "深罪の浸礼者·炎氷雷の使い手",
+        "Name": "Iniquitous Baptist - Invoker of Flame, Frost, and Fulmination",
         "Title": [
-            "黒蛇騎士·フィリバート"
+            "The Guide to the Dark Paradise"
         ],
-        "Desc": "複数の元素力を掌握したアビスの魔物。「進化」によってさらなる肢体を得た。\\n\\n<i>「『アビス』の本質は詰まるところ、元素とは相容れないものだ。だが、たとえ神の元素であっても、それに呑まれて歪められれば、やがて深邃なる意志の道具に成り果ててしまう。結果や効果の観点から簡単に言うなら、いわゆる『アビス』というのは宝盗団が持っている元素力に満ちた容器のようなものだ。そして複雑に言うならば、『神の目』とさほど大差のないものだろう…」</i>\\n——アフラシアブ洞窟にある、忘れ去られた誰かのノートより",
+        "Desc": "A monster from the Abyss that wields multiple types of Elemental Power and has gained extra limbs from its \"evolution.\"\n\n<i>\"The nature of the 'Abyss' is essentially irreconcilable with the elements. However, even the elements of gods can be entrapped and distorted before they are subsumed to become tools of the abyssal will. Just judging from outcomes and practical use, \"Abyssal powers\" seem little different from elemental items, from ones as paltry as the Treasure Hoarders' elemental containers to those as powerful as Visions...\"</i>\n—Notes left behind in Hangeh Afrasiyab by someone.",
         "UseCustomColorName": true,
         "HP": 5.0,
         "HPCurve": 2,
@@ -7723,11 +7723,11 @@ var _Monsters = {
         "_id": 21002,
         "KingdomID": 2,
         "ClassID": 10210,
-        "Name": "深罪の浸礼者·水炎氷の導き手",
+        "Name": "Iniquitous Baptist - Bringer of Frost, Flood, and Flame",
         "Title": [
-            "黒蛇騎士·フィリバート"
+            "The Guide to the Dark Paradise"
         ],
-        "Desc": "複数の元素力を掌握したアビスの魔物。「進化」によってさらなる肢体を得た。\\n\\n<i>「『アビス』の本質は詰まるところ、元素とは相容れないものだ。だが、たとえ神の元素であっても、それに呑まれて歪められれば、やがて深邃なる意志の道具に成り果ててしまう。結果や効果の観点から簡単に言うなら、いわゆる『アビス』というのは宝盗団が持っている元素力に満ちた容器のようなものだ。そして複雑に言うならば、『神の目』とさほど大差のないものだろう…」</i>\\n——アフラシアブ洞窟にある、忘れ去られた誰かのノートより",
+        "Desc": "A monster from the Abyss that wields multiple types of Elemental Power and has gained extra limbs from its \"evolution.\"\n\n<i>\"The nature of the 'Abyss' is essentially irreconcilable with the elements. However, even the elements of gods can be entrapped and distorted before they are subsumed to become tools of the abyssal will. Just judging from outcomes and practical use, \"Abyssal powers\" seem little different from elemental items, from ones as paltry as the Treasure Hoarders' elemental containers to those as powerful as Visions...\"</i>\n—Notes left behind in Hangeh Afrasiyab by someone.",
         "UseCustomColorName": true,
         "HP": 5.0,
         "HPCurve": 2,
@@ -7823,11 +7823,11 @@ var _Monsters = {
         "_id": 21003,
         "KingdomID": 2,
         "ClassID": 10210,
-        "Name": "深罪の浸礼者·水炎雷の命じ手",
+        "Name": "Iniquitous Baptist - Caller of Fulmination, Flame, and Flood",
         "Title": [
-            "黒蛇騎士·フィリバート"
+            "The Guide to the Dark Paradise"
         ],
-        "Desc": "複数の元素力を掌握したアビスの魔物。「進化」によってさらなる肢体を得た。\\n\\n<i>「『アビス』の本質は詰まるところ、元素とは相容れないものだ。だが、たとえ神の元素であっても、それに呑まれて歪められれば、やがて深邃なる意志の道具に成り果ててしまう。結果や効果の観点から簡単に言うなら、いわゆる『アビス』というのは宝盗団が持っている元素力に満ちた容器のようなものだ。そして複雑に言うならば、『神の目』とさほど大差のないものだろう…」</i>\\n——アフラシアブ洞窟にある、忘れ去られた誰かのノートより",
+        "Desc": "A monster from the Abyss that wields multiple types of Elemental Power and has gained extra limbs from its \"evolution.\"\n\n<i>\"The nature of the 'Abyss' is essentially irreconcilable with the elements. However, even the elements of gods can be entrapped and distorted before they are subsumed to become tools of the abyssal will. Just judging from outcomes and practical use, \"Abyssal powers\" seem little different from elemental items, from ones as paltry as the Treasure Hoarders' elemental containers to those as powerful as Visions...\"</i>\n—Notes left behind in Hangeh Afrasiyab by someone.",
         "UseCustomColorName": true,
         "HP": 5.0,
         "HPCurve": 2,
@@ -7923,11 +7923,11 @@ var _Monsters = {
         "_id": 21004,
         "KingdomID": 2,
         "ClassID": 10210,
-        "Name": "深罪の浸礼者·水氷雷の喚び手",
+        "Name": "Iniquitous Baptist - Summoner of Flood, Frost, and Fulmination",
         "Title": [
-            "黒蛇騎士·フィリバート"
+            "The Guide to the Dark Paradise"
         ],
-        "Desc": "複数の元素力を掌握したアビスの魔物。「進化」によってさらなる肢体を得た。\\n\\n<i>「『アビス』の本質は詰まるところ、元素とは相容れないものだ。だが、たとえ神の元素であっても、それに呑まれて歪められれば、やがて深邃なる意志の道具に成り果ててしまう。結果や効果の観点から簡単に言うなら、いわゆる『アビス』というのは宝盗団が持っている元素力に満ちた容器のようなものだ。そして複雑に言うならば、『神の目』とさほど大差のないものだろう…」</i>\\n——アフラシアブ洞窟にある、忘れ去られた誰かのノートより",
+        "Desc": "A monster from the Abyss that wields multiple types of Elemental Power and has gained extra limbs from its \"evolution.\"\n\n<i>\"The nature of the 'Abyss' is essentially irreconcilable with the elements. However, even the elements of gods can be entrapped and distorted before they are subsumed to become tools of the abyssal will. Just judging from outcomes and practical use, \"Abyssal powers\" seem little different from elemental items, from ones as paltry as the Treasure Hoarders' elemental containers to those as powerful as Visions...\"</i>\n—Notes left behind in Hangeh Afrasiyab by someone.",
         "UseCustomColorName": true,
         "HP": 5.0,
         "HPCurve": 2,
@@ -8030,11 +8030,11 @@ var _Monsters = {
         "_id": 21101,
         "KingdomID": 2,
         "ClassID": 10211,
-        "Name": "大型瓦礫ブリーチャープリムス",
+        "Name": "Large Shatterstone Breacher Primus",
         "Title": [
-            "黒蛇騎士·エイゼンシュテイン"
+            "Otherworldly Agglomerated Organism"
         ],
-        "Desc": "主にエリナスに現れる不思議な生命体。\\nメリュジーヌの認識では、ブリーチャープリムスは基本的に無害な生物であり、可愛いとさえ思っているメリュジーヌもいる。\\nメリュジーヌの美的感覚は人とは大きく食い違っている。",
+        "Desc": "A strange life form that mostly appears in Elynas.\nMelusines perceive Breacher Primuses as harmless creatures, and many even find them completely adorable.\nThe visual perception of Melusines is very different from humans.",
         "Color": "Rock",
         "HP": 3.6,
         "HPCurve": 2,
@@ -8074,11 +8074,11 @@ var _Monsters = {
         "_id": 21102,
         "KingdomID": 2,
         "ClassID": 10211,
-        "Name": "瓦礫ブリーチャープリムス",
+        "Name": "Shatterstone Breacher Primus",
         "Title": [
-            "黒蛇騎士·エイゼンシュテイン"
+            "Otherworldly Agglomerated Organism"
         ],
-        "Desc": "主にエリナスに現れる不思議な生命体。\\nウーシアの魂、またはプネウマの魂に出会うと強い刺激を受けるらしい。強い攻撃性や侵略性を持っていなくとも、こうした手段で効果的にブリーチャープリムスを追い払えるようだ。",
+        "Desc": "A strange life form that mostly appears in Elynas.\nReceives a powerful shock from encountering ousia or pneuma energy, and thus Breacher Primuses can be driven away using this relatively nonaggressive and noninvasive means.",
         "Color": "Rock",
         "HP": 1.2,
         "HPCurve": 2,
@@ -8118,11 +8118,11 @@ var _Monsters = {
         "_id": 21103,
         "KingdomID": 2,
         "ClassID": 10211,
-        "Name": "大型狂蔓ブリーチャープリムス",
+        "Name": "Large Overgrown Breacher Primus",
         "Title": [
-            "黒蛇騎士·エイゼンシュテイン"
+            "Otherworldly Agglomerated Organism"
         ],
-        "Desc": "主にエリナスに現れる不思議な生命体。\\nブリーチャープリムスは基本的な生物の特徴において既知のカテゴリーに当てはまらず、動物·植物·キノコ類·元素類のいずれにも属さない。そのためスメールの学者の間で、これは一体何なのかという議論に正式に決着が付いたことはなく、ついには学術研究テーマとすることを禁じられた。なぜなら現在の人類の知識体系において、この問題は「言語の定義と本質」同様、意味のある適切な結論を得られないからだ。",
+        "Desc": "A strange life form that mostly appears in Elynas.\nThe nature of a Breacher Primus defies known categories: Not animals, plants, Shroom-Kin, nor Elementals. The debate among scholars of Sumeru never formally reached a consensus on just what it is, until it was finally banned as a research topic. The reason is that based on the current system of knowledge, this problem is like \"the definitions presribed by language and the true nature of things,\" and it is impossible to have a meaningful, final answer.",
         "Color": "Grass",
         "HP": 4.2,
         "HPCurve": 2,
@@ -8162,11 +8162,11 @@ var _Monsters = {
         "_id": 21104,
         "KingdomID": 2,
         "ClassID": 10211,
-        "Name": "狂蔓ブリーチャープリムス",
+        "Name": "Overgrown Breacher Primus",
         "Title": [
-            "黒蛇騎士·エイゼンシュテイン"
+            "Otherworldly Agglomerated Organism"
         ],
-        "Desc": "主にエリナスに現れる不思議な生命体。\\nフォンテーヌで最初にブリーチャープリムスが観測されたのは、災いが過ぎて間もない頃だった。当時の記録には、ブリーチャープリムスが人を攻撃したというものと守ったというものが同時に残されている。",
+        "Desc": "A strange life form that mostly appears in Elynas.\nIn Fontaine, the earliest recorded observations of a Breacher Primus appear shortly after the cataclysm. Records from the time show instances of Breacher Primuses both attacking and protecting humans.",
         "Color": "Grass",
         "HP": 1.5,
         "HPCurve": 2,
@@ -8206,11 +8206,11 @@ var _Monsters = {
         "_id": 30101,
         "KingdomID": 3,
         "ClassID": 10301,
-        "Name": "ファデュイ先遣隊·重衛士·氷銃",
+        "Name": "Fatui Skirmisher - Cryogunner Legionnaire",
         "Title": [
-            "ファデュイ先遣隊·重衛士·氷銃"
+            "Fatui Skirmisher - Cryogunner Legionnaire"
         ],
-        "Desc": "ファデュイの戦争兵器に所属する兵士。\\n元素をある程度制御できる装備を備えており、火器型武器で急速凍結した冷気を噴射できる。\\n尋常じゃない元素の力を持っているが、それ相応の代価も必要だろう…",
+        "Desc": "A soldier encased within a Fatui war machine.\nArmed with equipment that can control the elements to a certain extent, their guns are capable of firing jets of frost.\nThough this may confer elemental power beyond the ken of ordinary humans, that power may yet come at a price...",
         "Color": "Ice",
         "HP": 4.0,
         "HPCurve": 1,
@@ -8255,11 +8255,11 @@ var _Monsters = {
         "_id": 30102,
         "KingdomID": 3,
         "ClassID": 10301,
-        "Name": "ファデュイ先遣隊·重衛士·水銃",
+        "Name": "Fatui Skirmisher - Hydrogunner Legionnaire",
         "Title": [
-            "ファデュイ先遣隊·重衛士·水銃"
+            "Fatui Skirmisher - Hydrogunner Legionnaire"
         ],
-        "Desc": "ファデュイの戦争兵器に所属する兵士。\\n元素をある程度制御できる装備を備えており、火器型武器で激しく水を射出できる。\\n「先遣隊」は、今後の行動の基盤を築くために、生死を問わず異国へ赴き先行任務を果たす。",
+        "Desc": "A soldier encased within a Fatui war machine.\nArmed with equipment that can control the elements to a certain extent, their guns are capable of firing jets of water.\nThese skirmishers do not question if they shall live or die as they advance into nations far from home to complete reconaissance missions and lay the groundwork for operations to come.",
         "Color": "Water",
         "HP": 3.0,
         "HPCurve": 1,
@@ -8304,11 +8304,11 @@ var _Monsters = {
         "_id": 30103,
         "KingdomID": 3,
         "ClassID": 10301,
-        "Name": "ファデュイ先遣隊·前鋒軍·雷ハンマー",
+        "Name": "Fatui Skirmisher - Electrohammer Vanguard",
         "Title": [
-            "ファデュイ先遣隊·前鋒軍·雷ハンマー"
+            "Fatui Skirmisher - Electrohammer Vanguard"
         ],
-        "Desc": "雷元素が付与されたウォーハンマーを装備したがたいのいい先遣隊兵士。\\nファデュイの軍人になると豊かな資源を獲得できる：食料に装備、そして物資。\\nしかしそれと引き換えに、故郷や家族と離れ、顔も知らない戦友に命を預けることとなる。",
+        "Desc": "A sturdily-built skirmisher armed with an Electro-powered war-hammer.\nAs a Fatui soldier, one has access to munificent resources: salaries, armaments, and supplies.\nBut at the same time, it also means much time away from home and family and putting one's life in the hands of comrades one has never met.",
         "Color": "Elec",
         "HP": 4.0,
         "HPCurve": 1,
@@ -8353,11 +8353,11 @@ var _Monsters = {
         "_id": 30104,
         "KingdomID": 3,
         "ClassID": 10301,
-        "Name": "ファデュイ先遣隊·遊撃兵·岩使い",
+        "Name": "Fatui Skirmisher - Geochanter Bracer",
         "Title": [
-            "ファデュイ先遣隊·遊撃兵·岩使い"
+            "Fatui Skirmisher - Geochanter Bracer"
         ],
-        "Desc": "岩元素を駆使してシールドを張り、戦友を守ることができる先遣隊兵士。\\n少数精鋭のデットエージェントや蛍術師と違い、先遣隊の兵士は実力も装備も比較的に弱い。\\n任務で人員と物資の消耗を最小限にするため、先遣隊はチームワークを重視する。",
+        "Desc": "A skirmisher with the ability to generate a Geo Shield and defend their allies.\nUnlike the elite Mages and Agents, Fatui Skirmishers are soldiers of lesser individual might.\nTo complete their tasks and reduce losses in men and materiel, their tactics are thus more reliant on teamwork.",
         "Color": "Rock",
         "HP": 3.0,
         "HPCurve": 1,
@@ -8402,11 +8402,11 @@ var _Monsters = {
         "_id": 30105,
         "KingdomID": 3,
         "ClassID": 10301,
-        "Name": "ファデュイ先遣隊·前鋒軍·風拳",
+        "Name": "Fatui Skirmisher - Anemoboxer Vanguard",
         "Title": [
-            "ファデュイ先遣隊·前鋒軍·風拳"
+            "Fatui Skirmisher - Anemoboxer Vanguard"
         ],
-        "Desc": "風の力を利用して戦友を蘇生させられる先遣隊の兵士。\\n故郷を離れても故郷を思い、家族と別れたが命を託せる戦友と出会う。\\n——任務と称した悪事に手を染めた時も、このような思いを抱いているかもしれない。",
+        "Desc": "A skirmisher armed with the ability to manipulate Anemo and heal their comrades.\nThey departed from their motherland and did so for its sake. They left their family, yet gained allies to stick through thick and thin with.\n—Perhaps such thoughts are what get them through the unscrupulous work that their missions entail.",
         "Color": "Wind",
         "HP": 3.0,
         "HPCurve": 1,
@@ -8445,11 +8445,11 @@ var _Monsters = {
         "_id": 30106,
         "KingdomID": 3,
         "ClassID": 10301,
-        "Name": "ファデュイ先遣隊·遊撃兵·炎銃",
+        "Name": "Fatui Skirmisher - Pyroslinger Bracer",
         "Title": [
-            "ファデュイ先遣隊·遊撃兵·炎銃"
+            "Fatui Skirmisher - Pyroslinger Bracer"
         ],
-        "Desc": "炎元素の銃を扱うファデュイの兵士。\\n先遣隊からもらった武器で元素を制御する。戦う時は積極的に元素反応を利用して戦う。\\n優れた武器と豊富な知識を持つ故、チーム戦では侮れない脅威になる。",
+        "Desc": "A Fatui soldier who wields a flaming gun.\nSkirmisher weapons can control the elements to a certain extent, and their combat tactics utilize elemental reactions.\nTheir ordnance and knowledge of squad-based combat thus constitute no small threat in battle.",
         "Color": "Fire",
         "HP": 3.0,
         "HPCurve": 1,
@@ -8494,11 +8494,11 @@ var _Monsters = {
         "_id": 30201,
         "KingdomID": 3,
         "ClassID": 10302,
-        "Name": "ファデュイ·デットエージェント·炎",
+        "Name": "Fatui Pyro Agent",
         "Title": [
-            "デットエージェント·焼き払う刃先"
+            "Agent - Incinerating Blades"
         ],
-        "Desc": "ファデュイ所属の特別部隊。\\n担当するのは金に関する仕事だけではなく、「目には目を、歯には歯を」というものもその仕事の一つである。相手が誰であろうと、ファデュイの利益に害をなす者なら、十倍返ししてもらう。",
+        "Desc": "A Fatui secret agent.\nThe duty of a Fatui agent is to settle debts — but not only those of a monetary or goods-in-kind nature.\nThey also ensure dues are paid when it comes to the principle of \"an eye for an eye.\" If there is one thing the Fatui are not known for, it is leniency, and whoever dares to oppose them will invoke the full force of their wrath.",
         "Color": "Fire",
         "HP": 5.0,
         "HPCurve": 1,
@@ -8547,11 +8547,11 @@ var _Monsters = {
         "_id": 30301,
         "KingdomID": 3,
         "ClassID": 10303,
-        "Name": "ファデュイ·雷蛍術師",
+        "Name": "Fatui Electro Cicin Mage",
         "Title": [
-            "蛍術師·雷を抱く少女"
+            "Cicin Mage - Thunder Embracer"
         ],
-        "Desc": "雷蛍を使って戦う、仮面下の素顔も過去も謎のファデュイの術師。\\n「霧虚ろ草」が好きだと言う特性を利用して、飛蛍を操り彼女のために戦わせる。霧虚ろ草の匂いは雷蛍を酔わせられるように、嗜虐性のある術師も相手を弄ぶ快感に執着する。",
+        "Desc": "A Fatui mage who can command Electro Cicins in battle. Their origins and what they look like under that mask are both mysteries.\nSimilarly to the way that Electro Cicins go crazy for Mist Grass, Cicin Mages take great pleasure in toying with their prey.",
         "Color": "Elec",
         "HP": 5.0,
         "HPCurve": 1,
@@ -8600,11 +8600,11 @@ var _Monsters = {
         "_id": 30401,
         "KingdomID": 3,
         "ClassID": 10303,
-        "Name": "ファデュイ·氷蛍術師",
+        "Name": "Fatui Cryo Cicin Mage",
         "Title": [
-            "蛍術師·霜降りの少女"
+            "Cicin Mage - Hoarfrost Wielder"
         ],
-        "Desc": "氷蛍を使って戦う、仮面下の素顔も過去も謎のファデュイの術師。\\n神の目を持たない人間は元素の力を操作することはできないが、彼女は霧虚ろ草で氷蛍を操りながら、氷の力を好き勝手に使用することができる。あてもなく彷徨っているように見える彼女は、どのような使命を抱えているのだろうか…",
+        "Desc": "A Fatui mage who can command Cryo Cicins in battle. Their origins and what they look like under that mask are both mysteries.\nReason dictates that those who lack Visions should not be able to control the elements as these mages do. However, in addition to using Mist Grass to control the Cryo Cicins, they also boldly wield the might of frost. Seeing them as they wander the land in their seemingly aimless way, one can't help but wonder about the duty that must compel them...",
         "Color": "Ice",
         "HP": 5.0,
         "HPCurve": 1,
@@ -8653,11 +8653,11 @@ var _Monsters = {
         "_id": 30501,
         "KingdomID": 3,
         "ClassID": 10305,
-        "Name": "ファデュイ·ミラーメイデン",
+        "Name": "Mirror Maiden",
         "Title": [
-            "冬国の仕女·水鏡の使者"
+            "Snezhnayan Maiden - Mirror Envoy"
         ],
-        "Desc": "水鏡を操りながら戦う、神に仕えし凛とした姿のファデュイの仕女。\\n水鏡の力を優雅に操り、それに目を奪われた者は自らの意思で幻影へと堕ちる。いかなるものも彼女の耳からは逃れられない。目を隠しているがゆえに、どんな光景を見て、どのような執念が映し出されているのかは誰にも分からない…",
+        "Desc": "A Fatui mage who can command a Hydro Mirror in battle. Her posture is highly dignified, as if she is one who worships a god.\nThe Hydro Mirror she manipulates lures those enchanted by her to willingly fall for her illusion. Nothing seems to escape her ears. No one knows what those covered eyes have seen, nor what kind of obsession might be reflected in them...",
         "Color": "Water",
         "HP": 3.0,
         "HPCurve": 2,
@@ -8697,11 +8697,11 @@ var _Monsters = {
         "_id": 30601,
         "KingdomID": 3,
         "ClassID": 10306,
-        "Name": "ファデュイ·氷霜の従者",
+        "Name": "Frost Operative",
         "Title": [
-            "従者·霜剣の律従"
+            "Rimesword Servant"
         ],
-        "Desc": "ファデュイ所属の精鋭特別部隊。\\n幼少期に選抜された者が長年に渡る教育と訓練によりふるいにかけられ、残った者が「従者」となる。ファデュイの中で最も優秀な兵士であり、優れた腕前と揺るがない忠誠心を持つ。",
+        "Desc": "An elite agent among the Fatui.\nSelected while still children, they can only become an \"Operative\" after many long years of training and teaching, after countless rounds have winnowed the field. They are the most outstanding soldiers among the Fatui, with extraordinary skill and unswerving loyalty.",
         "Color": "Ice",
         "HP": 4,
         "HPCurve": 2,
@@ -8770,11 +8770,11 @@ var _Monsters = {
         "_id": 30602,
         "KingdomID": 3,
         "ClassID": 10306,
-        "Name": "ファデュイ·烈風の従者",
+        "Name": "Wind Operative",
         "Title": [
-            "従者·幽風の鈴蘭"
+            "Gale-Lily Servant"
         ],
-        "Desc": "ファデュイ所属の精鋭特別部隊。\\n従者はファデュイにおける通常の役職ではない。命令や任務の内容に応じて、彼女たちは兵士と連携したり、単独または各地の工作員と共に諜報、対偵察、護衛、抹殺などの任務を行う。それらの特殊な任務のために、従者には往々にして様々な技能や才能が必要とされる。",
+        "Desc": "An elite agent among the Fatui.\n\"Operatives\" have no ordinary military rank among the Fatui. Based on their orders and the content of their missions, they can work in concert with other soldiers, work alone, or in tandem with the \"tacks\" hidden and scattered across the world. They spy, conduct counter-espionage, protect, assassinate, and conduct other tasks. In order to effectively carry out missions of a more special nature, \"Operatives\" also need to master all kinds of other skills and even various arts and talents.",
         "Color": "Wind",
         "HP": 3.5,
         "HPCurve": 2,
@@ -8841,7 +8841,7 @@ var _Monsters = {
         "_id": 30603,
         "KingdomID": 10,
         "ClassID": 11041,
-        "Name": "「イゾルト」",
+        "Name": "Yseut",
         "Title": [
             "Local Legend: Frost Operative"
         ],
@@ -8902,7 +8902,7 @@ var _Monsters = {
         "_id": 30604,
         "KingdomID": 10,
         "ClassID": 11042,
-        "Name": "「スネージヴナのディアンナラ」",
+        "Name": "Deianeira of Snezhevna",
         "Title": [
             "Local Legend: Wind Operative"
         ],
@@ -8961,7 +8961,7 @@ var _Monsters = {
         "_id": 30605,
         "KingdomID": 10,
         "ClassID": 11006,
-        "Name": "百戦錬磨のファデュイ·氷霜の従者",
+        "Name": "Veteran Frost Operative",
         "Title": [
             "Local Legend: Frost Operative"
         ],
@@ -9022,7 +9022,7 @@ var _Monsters = {
         "_id": 30606,
         "KingdomID": 10,
         "ClassID": 11006,
-        "Name": "百戦錬磨のファデュイ·烈風の従者",
+        "Name": "Veteran Wind Operative",
         "Title": [
             "Local Legend: Wind Operative"
         ],
@@ -9081,11 +9081,11 @@ var _Monsters = {
         "_id": 40101,
         "KingdomID": 4,
         "ClassID": 104010,
-        "Name": "遺跡守衛",
+        "Name": "Ruin Guard",
         "Title": [
-            "遺跡守衛"
+            "Ruin Guard"
         ],
-        "Desc": "古い人型戦闘機械。\\n噂では滅亡した国が残した戦闘機械で、世界各地の遺跡を辿り何も知らぬ冒険者を攻撃する。研究によると、遺跡守衛はこれらの遺跡と同源ではなく、少なくとも何千年も異なっていることを示している。なぜ遺跡守衛が存在し、「爆発的な火力」で遺跡を守るのだろうか…",
+        "Desc": "An ancient humanoid war machine.\nLegend has it that these machines were combat automatons created by a long-destroyed nation. They now wander ruins and ancient detritus, attacking offending travelers. Research indicates that the Ruin Guards and the ruins they operate in do not originate from the same source, suggesting that there may be a difference of as much as several thousand years between them on the timeline. So why then do the Ruin Guards continue staying among these ruins, using their \"explosive firepower\" to protect the crumbling walls and broken tiles?",
         "HP": 7.0,
         "HPCurve": 1,
         "ATK": 4.8,
@@ -9155,11 +9155,11 @@ var _Monsters = {
         "_id": 40102,
         "KingdomID": 4,
         "ClassID": 104010,
-        "Name": "遺跡ハンター",
+        "Name": "Ruin Hunter",
         "Title": [
-            "遺跡ハンター"
+            "Ruin Hunter"
         ],
-        "Desc": "巨大な異形戦闘機械。\\n噂では滅亡した国が残した戦闘機械。戦闘性能を上げるため、効率の悪い人型のデザインを放棄したらしい。近接攻撃でも遠隔砲撃でも威力抜群。\\n廃棄された古代兵器にもそれほどの力を持っているとは、兵器を製造した文明はどんなものだろうか…",
+        "Desc": "A giant alien-looking war machine.\nThey are said to be remnants from a lost ancient nation. It seems that the creators opted to forgo the low-performing humanoid-design in pursuit of improved combat effectiveness. They are extremely dangerous both in melee and ranged combat.\nConsidering these mere relics possess such extraordinary power, one cannot help but wonder what the civilization that produced them must have looked like at its height.",
         "HP": 6.0,
         "HPCurve": 1,
         "ATK": 14.0,
@@ -9242,11 +9242,11 @@ var _Monsters = {
         "_id": 40103,
         "KingdomID": 4,
         "ClassID": 104010,
-        "Name": "遺跡重機",
+        "Name": "Ruin Grader",
         "Title": [
-            "遺跡重機"
+            "Ruin Grader"
         ],
-        "Desc": "古い人型戦闘機械。\\n形は遺跡守衛と似ているが、その姿はより歪み、力はより強大だ。重すぎるボディを動かすために、足に追加のエネルギーコアが搭載されているようだ。",
+        "Desc": "An ancient humanoid war machine.\nTheir form is similar to that of Ruin Guards, but is more distorted and more powerful. Energy cores have been installed in both its legs, as though to power its overly heavy form.",
         "HP": 9.0,
         "HPCurve": 1,
         "ATK": 7.0,
@@ -9330,11 +9330,11 @@ var _Monsters = {
         "_id": 40104,
         "KingdomID": 4,
         "ClassID": 104011,
-        "Name": "遺跡サーペント",
+        "Name": "Ruin Serpent",
         "Title": [
-            "Ra-71128"
+            "Excavator: SI/Glp"
         ],
-        "Desc": "古代の異形自律装置。\\n伝説によると、これはすでに滅びた国が残した工務重機で、「頭部」のギア構造によって固い岩盤を簡単に掘ることができるらしい。もしこれが本当であれば、この力を借りて、大軍すら通れるような大陸各地へと繋がる道を開拓できるだろう。",
+        "Desc": "An ancient, bizarrely-shaped autonomous machine.\nIt is said that this was heavy-duty engineering equipment left behind by a nation that has been destroyed. The gear system on its \"head\" can grind its way through even the hardest bedrock. If this was the case, then carving out tunnels with which the forces of this nation might access the whole continent would have been a thing of great ease.",
         "HP": 8.0,
         "HPCurve": 2,
         "ATK": 6.0,
@@ -9409,11 +9409,11 @@ var _Monsters = {
         "_id": 40201,
         "KingdomID": 4,
         "ClassID": 10402,
-        "Name": "遺跡巡視者",
+        "Name": "Ruin Cruiser",
         "Title": [
-            "遺跡巡視者"
+            "Ruin Cruiser"
         ],
-        "Desc": "特殊な標的に対応するため、特定の形と機能が備わった異形の機械。\\n伝説によると、これはすでに滅びた国が残した戦争機械だという。広く普及している「遺跡守衛」と比べ、より高い生体工学的意義を兼ね備えている。分散化する設計と蜂を模した戦闘モードは、あらゆる形態に変化して異なる方向から攻撃することができる。",
+        "Desc": "Various bizarrely-shaped machines that have taken different forms and functions to adapt to different goals.\nLegend has it that they are war machines left behind by a nation that has already been destroyed. Compared to the more common Ruin Guards, their forms have greater value in the study of biomimesis. The inspiration for its decentralized design and combat modes seem to have come from honeybee colonies, rendering it able to change forms and to attack from different directions.",
         "HP": 1.5,
         "HPCurve": 2,
         "ATK": 4.2,
@@ -9481,11 +9481,11 @@ var _Monsters = {
         "_id": 40202,
         "KingdomID": 4,
         "ClassID": 10402,
-        "Name": "遺跡殲滅者",
+        "Name": "Ruin Destroyer",
         "Title": [
-            "遺跡殲滅者"
+            "Ruin Destroyer"
         ],
-        "Desc": "特殊な標的に対応するため、特定の形と機能が備わった異形の機械。\\n伝説によると、これはすでに滅びた国が残した戦争機械だという。広く普及している「遺跡守衛」と比べ、より高い生体工学的意義を兼ね備えている。いくつかのパーツで構成された巨大な花冠は、まるで何か恐ろしい植物のようで、どのような経験をすればこのような恐ろしい機械を設計できるのか分からない。",
+        "Desc": "Various bizarrely-shaped machines that have taken different forms and functions to adapt to different goals.\nLegend has it that they are war machines left behind by a nation that has already been destroyed. Compared to the more common Ruin Guards, their design has greater value in the study of biomimesis. The giant crown, composed of several parts, looks like some sort of frightening plant. One wonders what one has to go through in order to design such scary machine.",
         "HP": 1.5,
         "HPCurve": 2,
         "ATK": 4.2,
@@ -9553,11 +9553,11 @@ var _Monsters = {
         "_id": 40203,
         "KingdomID": 4,
         "ClassID": 10402,
-        "Name": "遺跡防衛者",
+        "Name": "Ruin Defender",
         "Title": [
-            "遺跡防衛者"
+            "Ruin Defender"
         ],
-        "Desc": "特殊な標的に対応するため、特定の形と機能が備わった異形の機械。\\n伝説によると、これはすでに滅びた国が残した戦争機械だという。広く普及している「遺跡守衛」と比べ、より高い生体工学的意義を兼ね備えている。昆虫を模した手足は、人を模した機械よりも移動に長け、各パーツによって構成されたシールドは正面からのどんな攻撃にも対応できる。",
+        "Desc": "Various bizarrely-shaped machines that have taken different forms and functions to adapt to different goals.\nLegend has it that they are war machines left behind by a nation that has already been destroyed. Compared to the more common Ruin Guards, their design has greater value in the study of biomimesis. The insect-like limbs are more agile than those of humanoid machines. The shield formed by its various components can resist any frontal attack.",
         "HP": 2.1,
         "HPCurve": 2,
         "ATK": 4.5,
@@ -9624,11 +9624,11 @@ var _Monsters = {
         "_id": 40204,
         "KingdomID": 4,
         "ClassID": 10402,
-        "Name": "遺跡偵察者",
+        "Name": "Ruin Scout",
         "Title": [
-            "遺跡偵察者"
+            "Ruin Scout"
         ],
-        "Desc": "特殊な標的に対応するため、特定の形と機能が備わった異形の機械。\\n伝説によると、これはすでに滅びた国が残した戦争機械だという。広く普及している「遺跡守衛」と比べ、より高い生体工学的意義を兼ね備えている。形も行動形式も、どういう原理で深海生物を模しているのかは分からないが、とにかく関わり合いたくないということだけは分かる。",
+        "Desc": "Various bizarrely-shaped machines that have taken different forms and functions to adapt to different goals.\nLegend has it that they are war machines left behind by a nation that has already been destroyed. Compared to the more common Ruin Guards, their design has greater value in the study of biomimesis. Exactly why the form and movements of certain deep-sea lifeforms are being imitated is not known. But either way, tangling with them is hardly the best idea.",
         "HP": 2.1,
         "HPCurve": 2,
         "ATK": 3.9,
@@ -9695,11 +9695,11 @@ var _Monsters = {
         "_id": 40211,
         "KingdomID": 4,
         "ClassID": 10402,
-        "Name": "恒常からくり陣形",
+        "Name": "Perpetual Mechanical Array",
         "Title": [
-            "Ald-70590"
+            "Perpetual Resonance SI/Ald"
         ],
-        "Desc": "危険な異形戦闘機械。\\n伝説によると、これはすでに滅びた国が残した戦争機械だという。いくつかのパーツで構成されていて、戦闘環境の変化に対応して異なる形態に変わり、様々な攻撃手段を繰り出す。\\n立方体で構成されたフォルムは、ある意味「無相元素」に似ている。",
+        "Desc": "A strange, alien machine.\nThey say that it is a war machine left behind by a nation that has already been destroyed. Composed of several different parts, it can adapt to its combat environment and employ a variety of attacks.\nThis machine, comprised of cubic shapes, is on some level very much like the elemental hypostases.",
         "HP": 8.0,
         "HPCurve": 2,
         "ATK": 7.2,
@@ -9773,11 +9773,11 @@ var _Monsters = {
         "_id": 40301,
         "KingdomID": 4,
         "ClassID": 10403,
-        "Name": "遺跡ドレイク·飛空",
+        "Name": "Ruin Drake: Skywatch",
         "Title": [
-            "遺跡ドレイク·飛空"
+            "Ruin Drake: Skywatch"
         ],
-        "Desc": "絶望的なまでの恐怖を人に与える、龍型の戦闘機械。\\n伝説によると、これはすでに滅びた国が残した戦争機械だという。「ヴィシャップ」の姿を模しているが、性能のために構造は最適化されている。本物のヴィシャップと比べて、より強力な元素の「吸収」——あるいは「カウンター」とも言うべき能力を持つ。\\nこれほど恐ろしい兵器を作り出した文明が、一体何によって滅んだというのだろうか…",
+        "Desc": "A horrifying dragon-shaped machine.\nIt is said to be a war machine left behind by a now-destroyed nation. It mimics the appearance of the beings known as Vishaps, with some functional enhancements. Such machines have an even greater ability to \"absorb\" — or perhaps the right word is \"counteract\" — elemental powers than the vishaps.\nHow, you wonder, did a civilization that could make such frightening machines of war collapse?",
         "HP": 2.5,
         "HPCurve": 2,
         "ATK": 5.0,
@@ -9850,11 +9850,11 @@ var _Monsters = {
         "_id": 40302,
         "KingdomID": 4,
         "ClassID": 10403,
-        "Name": "遺跡ドレイク·陸行",
+        "Name": "Ruin Drake: Earthguard",
         "Title": [
-            "遺跡ドレイク·陸行"
+            "Ruin Drake: Earthguard"
         ],
-        "Desc": "絶望的なまでの恐怖を人に与える、龍型の戦闘機械。\\n伝説によると、これはすでに滅びた国が残した戦争機械だという。「ヴィシャップ」の姿を模しているが、性能のために構造は最適化されている。本物のヴィシャップと比べて、より強力な元素の「吸収」——あるいは「カウンター」とも言うべき能力を持つ。\\nこの能力から見るに、これほど恐ろしい兵器を作り出した文明というのは、さぞ壮大な野心を持っていたのだろう…",
+        "Desc": "A horrifying dragon-shaped machine.\nIt is said to be a war machine left behind by a now-destroyed nation. It mimics the appearance of the beings known as Vishaps, with some functional enhancements. Such machines have an even greater ability to \"absorb\" — or perhaps the right word is \"counteract\" — elemental powers than the vishaps.\nFrom this ability, one can glimpse the scale of the ambition that the civilization that made these machines must have once held...",
         "HP": 3.5,
         "HPCurve": 2,
         "ATK": 4.0,
@@ -9929,11 +9929,11 @@ var _Monsters = {
         "_id": 40303,
         "KingdomID": 4,
         "ClassID": 10403,
-        "Name": "兆載永劫ドレイク",
+        "Name": "Aeonblight Drake",
         "Title": [
-            "Faf-56551"
+            "Perpetual Motion GL-Faf"
         ],
-        "Desc": "かつて大地を支配していた君王のように、絶望的なまでの恐怖を人に与える、龍型の戦闘機械。\\n伝説によれば、かの亡国はかつて禁忌の技術を追い求め、太古の生命に匹敵する——あるいはそれをも超える永久機関を造ろうとした。この疲れを知らぬ謎の機械巨獣の存在は示している…彼らの文明は、人が触れてはならない領域にまで達していたことを。",
+        "Desc": "This dragon-shaped combat machine is a being that inspires fear, much like the lord who once ruled these vast lands.\nIt is said that the now-destroyed realm once sought forbidden knowledge and attempted to create perpetual-motion machines that could match or even surpass primordial lifeforms. This mysterious, tireless mechanical monstrosity seems to be proof that they did indeed reach heights that mortals should never have attained.",
         "HP": 8.5,
         "HPCurve": 2,
         "ATK": 6.0,
@@ -10041,11 +10041,11 @@ var _Monsters = {
         "_id": 40401,
         "KingdomID": 4,
         "ClassID": 10404,
-        "Name": "プライマル構造体·重力場発生器",
+        "Name": "Primal Construct: Repulsor",
         "Title": [
-            "Ald-31302"
+            "Architect of the Desert Palace"
         ],
-        "Desc": "失われた砂漠の古代遺跡を守りし者。君王の清き夢を邪魔する者を、罰することの出来る力を持っている。\\nこの機械は本来、宮殿や神殿を守るためではなく、砂海に君臨した愚昧な王の、夢の楽園を再現するためのものであった。\\n今、「楽園」はとうに消え去り、機械に刻まれたマントラだけが、世界に忘れ去られた夢と約束を記録している。",
+        "Desc": "The guardians of the lost ancient desert ruins have power enough to punish any who would presume to disturb the pure dreams of their lord.\nThese machines were not first built to be temple guards or palace defenders, but instead to rebirth the paradise that the foolish desert ruler dreamed of.\nToday, that utopia is long gone, and the dreams and oaths, forgotten by the world, are now only found in the mantras inscribed upon these machines.",
         "HP": 1.7,
         "HPCurve": 2,
         "ATK": 3.6,
@@ -10100,11 +10100,11 @@ var _Monsters = {
         "_id": 40402,
         "KingdomID": 4,
         "ClassID": 10404,
-        "Name": "プライマル構造体·再構築",
+        "Name": "Primal Construct: Reshaper",
         "Title": [
-            "Ald-31302"
+            "Architect of the Desert Palace"
         ],
-        "Desc": "失われた砂漠の古代遺跡を守りし者。君王の清き夢を邪魔する者を、罰することの出来る力を持っている。\\n砂海を統治した烈日の君王はかつて、民に彼岸の楽土を約束したが、それは君王の愚昧な妄執に過ぎなかったことを現実は証明した。\\n今、「楽園」はとうに消え去り、機械に刻まれたマントラだけが、世界に忘れ去られた夢と約束を記録している。",
+        "Desc": "The guardians of the lost ancient desert ruins have power enough to punish any who would presume to disturb the pure dreams of their lord.\nThe lord of the blazing sun who once ruled this desert once promised his people a utopia on the other side of existence, though it ultimately turned out to be a mirage made of folly.\nToday, that utopia is long gone, and the dreams and oaths, forgotten by the world, are now only found in the mantras inscribed upon these machines.",
         "HP": 1.7,
         "HPCurve": 2,
         "ATK": 3.6,
@@ -10166,11 +10166,11 @@ var _Monsters = {
         "_id": 40403,
         "KingdomID": 4,
         "ClassID": 10404,
-        "Name": "プライマル構造体·探査機",
+        "Name": "Primal Construct: Prospector",
         "Title": [
-            "Ald-31302"
+            "Architect of the Desert Palace"
         ],
-        "Desc": "失われた砂漠の古代遺跡を守りし者。君王の清き夢を邪魔する者を、罰することの出来る力を持っている。\\n夢の楽園を作るため、砂海の主はかつて、禁忌の知識を探求した。この謎の機械はまさにその知識の産物。\\n今、「楽園」はとうに消え去り、機械に刻まれたマントラだけが、世界に忘れ去られた夢と約束を記録している。",
+        "Desc": "The guardians of the lost ancient desert ruins have power enough to punish any who would presume to disturb the pure dreams of their lord.\nThe master of the sands once took to studying taboo knowledge in an effort to create a dream paradise, and these machines may or may not have been the fruits of that research.\nToday, that utopia is long gone, and the dreams and oaths, forgotten by the world, are now only found in the mantras inscribed upon these machines.",
         "HP": 1.7,
         "HPCurve": 2,
         "ATK": 3.6,
@@ -10225,11 +10225,11 @@ var _Monsters = {
         "_id": 40501,
         "KingdomID": 4,
         "ClassID": 10404,
-        "Name": "半永久統制マトリックス",
+        "Name": "Algorithm of Semi-Intransient Matrix of Overseer Network",
         "Title": [
-            "Ald-46395"
+            "Tomb Guard of the Desert King"
         ],
-        "Desc": "砂漠に散らばる多くの遺跡構造体を取りまとめている永久不変の機械。中には、孤独な君王の執念が留まっているようだ。\\n夢の中の友人による教戒のためか、あるいは天上の諸聖が有する権能を手にしようと考えてのことか…王は地上に属すべきでない謎の機械たちを創り出し、これらをもって砂原の上に都市を拓いた。\\n千柱の都の廃墟にある古の晶石は、黄金の楽園の美しさを映し続ける——例え王の夢を誰一人、覚えていなくとも。",
+        "Desc": "A perpetual motion machine that rules over the many constructs scattered throughout the desert. It seems that the lonely ruler's will still indwells this device.\nPerhaps due to a friend's teachings in a dream or perhaps because he coveted the power of the holy ones in the skies, the king created mysterious devices that should not exist in this world before founding his realm in these lands.\nAmidst the ruins of the City of the Pillars, the ancient crystals still reflect the glory of the golden paradise, though none now live who remember the king's dreams.",
         "UseCustomColorName": true,
         "RevertName": true,
         "HP": 8.0,
@@ -10337,11 +10337,11 @@ var _Monsters = {
         "_id": 40601,
         "KingdomID": 4,
         "ClassID": 104060,
-        "Name": "マシナリー·偵察記録型·ウーシア",
+        "Name": "Recon Log Mek - Ousia",
         "Title": [
-            "マシナリー·偵察記録型"
+            "Recon Log Mek"
         ],
-        "Desc": "初期に設計·製造された新式クロックワーク·マシナリーの一つ。\\n「奇械公」ことギヨタンは自然哲学学院にいた時期、知的思考をシミュレートするオートマタを実際に作ったという。\\n彼がこの説を公式に認めたことはないが、この伝説はその後も数多くのエンジニアの意欲をかき立てている。数十年前に基礎的な思考能力を持ち、人間の感情を読み取れるオートマタを作ったと発表した人がいたが、最終的に関連する成果は認められなかった。",
+        "Desc": "One of the earliest new-type clockwork meka to be made.\nIt is said that during his time at the Institute of Natural Philosophy, the Lord-Artificer Guillotin created machines that could simulate genuine intelligence.\nThough he never openly admitted it, this rumor nonetheless spurred on subsequent generations of ambitious engineers. Decades ago, one of them announced that they had created a machine that not only possessed basic thinking abilities but could also read human emotions, but in the end the results went unacknowledged.",
         "Color": "Elec",
         "HP": 0.8,
         "HPCurve": 2,
@@ -10378,11 +10378,11 @@ var _Monsters = {
         "_id": 40602,
         "KingdomID": 4,
         "ClassID": 104060,
-        "Name": "マシナリー·演算力増幅器·ウーシア",
+        "Name": "Arithmetic Enhancer Mek - Ousia",
         "Title": [
-            "マシナリー·演算力増幅器"
+            "Arithmetic Enhancer Mek"
         ],
-        "Desc": "信号の中継と増幅を目的として設計·製造されたクロックワーク·マシナリー。\\nそれを駆動させるエネルギーは、ウーシアとプネウマが動力コア内部で制御可能な対消滅反応を起こしたことによって生じる。そのため、これに向けて過剰なエネルギーを放出すると本来のバランスが崩れてしまう。",
+        "Desc": "A clockwork meka designed to transmit and enhance signals.\nThe power that drives this clockwork meka is generated from a controlled annihilation reaction between ousia and pneuma in the kinetic core. As a result, overloading it with excessive energy will cause its original equilibrium to be disrupted.",
         "HP": 0.9,
         "HPCurve": 2,
         "ATK": 1.6,
@@ -10418,7 +10418,7 @@ var _Monsters = {
         "_id": 40622,
         "KingdomID": 10,
         "ClassID": 11041,
-        "Name": "自律スーパー·コンピューティング型力場生成装置",
+        "Name": "Automated Supercomputing Field Generator",
         "Title": [
             "Local Legend: Arithmetic Enhancer Mek"
         ],
@@ -10469,7 +10469,7 @@ var _Monsters = {
         "_id": 40632,
         "KingdomID": 10,
         "ClassID": 11006,
-        "Name": "自律スーパー·コンピューティング型力場生成装置",
+        "Name": "Automated Supercomputing Field Generator",
         "Title": [
             "Local Legend: Arithmetic Enhancer Mek"
         ],
@@ -10520,11 +10520,11 @@ var _Monsters = {
         "_id": 40603,
         "KingdomID": 4,
         "ClassID": 104060,
-        "Name": "マシナリー·水中観測型·ウーシア",
+        "Name": "Underwater Survey Mek - Ousia",
         "Title": [
-            "マシナリー·水中観測型"
+            "Underwater Survey Mek"
         ],
-        "Desc": "水中探査を目的として設計·製造されたクロックワーク·マシナリー。\\nクロックワーク·マシナリーの設計上、動力学ではどうにもできない場合、運動学が重要な研究対象となる。特定の目的を持った機械を設計する上で、生体工学は時に手っ取り早い解決策を教えてくれる。",
+        "Desc": "A clockwork meka designed for underwater surveying.\nIn the absence of significant breakthroughs in dynamics research, kinematics research has had the most significant impact on clockwork meka design. For machines designed to perform specific tasks, biomimesis has sometimes provided the most convenient solutions.",
         "HP": 0.6,
         "HPCurve": 7,
         "ATK": 45,
@@ -10555,11 +10555,11 @@ var _Monsters = {
         "_id": 40604,
         "KingdomID": 4,
         "ClassID": 104060,
-        "Name": "マシナリー·地質探知型·ウーシア",
+        "Name": "Geological Survey Mek - Ousia",
         "Title": [
-            "マシナリー·地質探知型"
+            "Geological Survey Mek"
         ],
-        "Desc": "地下資源および特定の鉱物の探査を目的として設計·製造されたクロックワーク·マシナリー。\\n探査する金属の種類を設定できるため、宝盗団や冒険者にも人気。",
+        "Desc": "A clockwork meka designed for surveying underground resources and certain minerals.\nDue to the fact that the desired metal type can be set, this device has proven very popular among Treasure Hoarders and Adventurers alike.",
         "Color": "Rock",
         "HP": 1.0,
         "HPCurve": 2,
@@ -10596,11 +10596,11 @@ var _Monsters = {
         "_id": 40605,
         "KingdomID": 4,
         "ClassID": 104060,
-        "Name": "マシナリー·水中巡遊型·ウーシア",
+        "Name": "Underwater Patrol Mek - Ousia",
         "Title": [
-            "マシナリー·水中巡遊型"
+            "Underwater Patrol Mek"
         ],
-        "Desc": "こうしたクロックワーク·マシナリーを設計した目的は、水中施設に悪影響を与える水生動物の探索·駆除·撲滅である。\\n第一次大水期以来、フォンテーヌ科学院はいつか起こるかもしれない第二次大水期をずっと懸念している。ある者は水没した遺跡を取り戻し、海底都市を建設する構想を練り始め、またある者は永遠に手の届かない高さに浮かぶ空の島を眺め、空中都市を夢見ている。\\n「水中巡遊型」は前者から来ているが、結果から言えば、近年は後者が優位に立っているようだ。",
+        "Desc": "This type of clockwork meka was designed to search out, repel, and if need be exterminate aquatic life forms that posed a threat to underwater equipment.\nEver since the first flood period, the Fontaine Research Institute has been preoccupied with the thought that there might be a second one. Some had the idea of taking back the ruins lost to the waves and building an underwater city, whereas others looked up to the untouchable sky islands overhead with the intention of building a metropolis in the clouds.\nUnderwater Patrol Meks were conceived by the former, but judging from the results, it is the latter that have gained the upper hand in recent years.",
         "HP": 1,
         "HPCurve": 7,
         "ATK": 50,
@@ -10631,11 +10631,11 @@ var _Monsters = {
         "_id": 40606,
         "KingdomID": 4,
         "ClassID": 104060,
-        "Name": "マシナリー·深海攻撃型·ウーシア",
+        "Name": "Deepwater Assault Mek - Ousia",
         "Title": [
-            "マシナリー·深海攻撃型"
+            "Deepwater Assault Mek"
         ],
-        "Desc": "水中で攻撃を行うことを目的として設計·製造されたクロックワーク·マシナリー。「水中巡遊型」のマシナリーと異なり、より大きく、より凶暴な敵と戦うことが想定されている。ただ、性能と製造費の代償として、小型の敵に対してはあまり力を発揮できない。\\n過去、巨大な魔獣がフォンテーヌを侵攻する悲劇が起きた。地上大湖で信頼を集めていた白い甲鉄艦隊は、国を守るために戦い、全軍が壊滅した。設計者は、このような悲劇の再発生に備えた。少なくとも水中から強力な火力で攻撃できるクロックワーク·マシナリーが、ジェネラルや兵士の前に立ち、第一の防衛ラインとなれるよう願いを込めた。",
+        "Desc": "A clockwork meka designed to conducting underwater attacks. Unlike \"Underwater Patrol Mek\" models, it is expected to take on much larger and fiercer opponents. Of course, the price it pays for such capabilities and its cost of manufacture is that is unable to fully unleash its capabilities against smaller opponents.\nLong ago, Fontaine was once scarred by the tragic invasion of a massive monster. The revered White Armada that sailed upon the great terrestrial lake was completely destroyed in defense of the nation. The designer hoped that were such a thing to happen again, the clockwork meka would possess enough naval firepower to be the first line of defense, going before the soldiers and generals.",
         "HP": 2,
         "HPCurve": 7,
         "ATK": 60,
@@ -10666,11 +10666,11 @@ var _Monsters = {
         "_id": 40607,
         "KingdomID": 4,
         "ClassID": 104060,
-        "Name": "マシナリー·機敏採集型·ウーシア",
+        "Name": "Nimble Harvester Mek - Ousia",
         "Title": [
-            "マシナリー·機敏採集型"
+            "Nimble Harvester Mek"
         ],
-        "Desc": "土砂の発掘·輸送を目的として設計·製造されたクロックワーク·マシナリー。\\nウーシアとプネウマの対消滅で生じるエネルギーが根幹となるクロックワーク·マシナリーは、フォンテーヌではとりわけ有利な条件に恵まれている。フォンテーヌの水脈と地質は、ウーシアとプネウマを貯蔵·伝導する特性があるためだ。冒険中に時折、ウーシアとプネウマのエネルギークラスターが見られるのはこのためである。",
+        "Desc": "A clockwork meka designed to dig up and transport soil.\nDue to the inherent ability of the local water and soil to store and transmit ousia and pneuma, clockwork meka powered by the annihilation of these energies are highly favored in Fontaine. This also explains why adventurers may come across Ousia and Pneuma Blocks from time to time.",
         "Color": "Rock",
         "HP": 1.2,
         "HPCurve": 2,
@@ -10707,11 +10707,11 @@ var _Monsters = {
         "_id": 40608,
         "KingdomID": 4,
         "ClassID": 104061,
-        "Name": "攻堅特化型マシナリー·ウーシア",
+        "Name": "Assault Specialist Mek - Ousia",
         "Title": [
-            "Ser.358002"
+            "Meka, Cal. Scherbius"
         ],
-        "Desc": "「偵察記録型」と同様、初期に設計·製造された新式クロックワーク·マシナリーの一つ（数百年もの月日が経った現代においては、もはやこれを「新式」と呼ぶ人はいない。これはゼンマイバネの位置エネルギーによる動力を使った従来の装置と区別するための当時の呼称である）。\\n名前は発明者の友人を記念して付けられたもので、最初に設計された目的は人を助けるためだった。だがその後の使用者は概して、これを使って人を攻撃するほうが、人を使って人を攻撃するよりも有用だと考えている。",
+        "Desc": "Alongside the Recon Log Mek, this was one of the first new-type clockwork meka to be made (though of course, after hundreds of years, no one refers to them as \"new-type\" anymore – this was simply to differentiate them from traditional clockwork mechanisms that were powered by potential energy.)\nIt was named to commemorate a friend of its inventor, and was originally designed to help people. However, its ability to attack people – thereby avoiding the need to put friendly personnel at risk – subsequently came to be seen as its real strength.",
         "Color": "Elec",
         "HP": 2.4,
         "HPCurve": 2,
@@ -10748,11 +10748,11 @@ var _Monsters = {
         "_id": 40609,
         "KingdomID": 4,
         "ClassID": 104061,
-        "Name": "制圧特化型マシナリー·ウーシア",
+        "Name": "Suppression Specialist Mek - Ousia",
         "Title": [
-            "Ser.776950"
+            "Meka, Cal. Bletchley"
         ],
-        "Desc": "「シェルビウス式」に基づいて調整されたクロックワーク·マシナリー。残念ながら、攻撃以外の能力は持ち合わせていない。\\n対消滅エネルギーに基づくクロックワーク·マシナリーは通常、特殊結晶からなる継力器を用いて、フォンテーヌの環境より抽出したウーシアとプネウマのエネルギーを利用する。だが、フォンテーヌ以外の地域でも、予め用意したエネルギークラスターによって短距離·短時間の活動が可能だ。両者の違いは装置の結晶部品の形状に表れている。",
+        "Desc": "A clockwork meka adapted from the Cal. Scherbius type. Unfortunately, aside from its ability to attack, it has no other capabilities.\nClockwork meka based on annihilation energy normally produce their energy by utilizing Repeaters composed of special crystals to refine ousia and pneuma from Fontaine's environment. But outside of Fontaine, they can use pre-prepared Energy Blocks to move over short distances for short periods of time. The difference can be observed from the shape of the crystal components on the meka.",
         "Color": "Fire",
         "HP": 2.0,
         "HPCurve": 2,
@@ -10789,11 +10789,11 @@ var _Monsters = {
         "_id": 40610,
         "KingdomID": 4,
         "ClassID": 104061,
-        "Name": "殲滅特化型マシナリー·ウーシア",
+        "Name": "Annihilation Specialist Mek - Ousia",
         "Title": [
-            "Ser.438412"
+            "Meka, Cal. Countess Byron"
         ],
-        "Desc": "フォンテーヌ運動エネルギー工学科学研究院はクロックワーク研究と設計において最も主要な機関であるにも拘わらず、民間には科学院に所属していないエンジニアや独立系工房も多い。\\nこの機械は当初、独立系エンジニアが恋人とスポンサーを記念して設計·製造したものである。最終的に都市の安全保障あるいは公共の武力機関の武器の一つとして、執律庭に採用された。",
+        "Desc": "Although the Fontaine Research Institute of Kinetic Energy Engineering is the main organization involved in clockwork meka research and design, there are also many independent engineers and workshops that are not affiliated with the Research Institute.\nThe first ever machine of this type was designed by an independent engineer to commemorate their lover and sponsor. In the end, it was acquired by the Maison Gardiennage as a tool to uphold municipal security – or, in the eyes of some, as a weapon to administer public violence.",
         "Color": "Water",
         "HP": 2.6,
         "HPCurve": 2,
@@ -10830,11 +10830,11 @@ var _Monsters = {
         "_id": 40611,
         "KingdomID": 4,
         "ClassID": 104060,
-        "Name": "マシナリー·区域警戒型·ウーシア",
+        "Name": "Area Alert Mek - Ousia",
         "Title": [
-            "マシナリー·区域警戒型"
+            "Area Alert Mek"
         ],
-        "Desc": "対消滅で生じるエネルギーを発射できる装置。厳密には、フォンテーヌ科学院が設立される前に、自然哲学学院の関連研究で生まれた試験装置である。\\nそのため、警戒·防御設備としてかなりの商業的成功を収めたにも拘わらず、ほとんどのエンジニアはこれを厳密な意味でのクロックワーク·マシナリーと見なしていない。",
+        "Desc": "A mechanism that is able to fire out the energy produced by an annihilation reaction. Strictly speaking, it was originally a test device that emerged from research undertaken by the School of Natural Philosophy before the Fontaine Research Institute had been established.\nAs such, despite its considerable commercial success as a sentinel and defensive device, most engineers do not consider it to be a true clockwork meka.",
         "Color": "Ice",
         "HP": 0.7,
         "HPCurve": 2,
@@ -10871,11 +10871,11 @@ var _Monsters = {
         "_id": 40612,
         "KingdomID": 4,
         "ClassID": 104061,
-        "Name": "建造特化型マシナリー·ウーシア",
+        "Name": "Construction Specialist Mek - Ousia",
         "Title": [
-            "シェルビウス式マシナリー"
+            "Meka, Cal. Etienne-Louis"
         ],
-        "Desc": "建築工事や発掘調査に計り知れない価値を持つ大型クロックワーク·マシナリー。その名はクレメンタイン線を建設する際にカーレスが雇ったエンジニアに由来する。\\nこのエンジニアはカーレスの資金援助を受け、ポワソントンネルを貫通させた伝説的な巨大重機「黄金楽団船」を建造した。完成後にこれと似た構造で、サイズを縮小したクロックワーク·マシナリーを設計した。",
+        "Desc": "A type of large clockwork meka which also has immeasurable value when utilized in building construction and archeological excavation. Its name comes from an engineer employed by Callas during the construction of the Clementine Line.\nWith Callas' financial backing, this engineer built the legendary \"Golden Note\" – a gigantic piece of construction machinery which was used to dig the Poisson Tunnel. Once the job was complete, this type of clockwork meka was designed with a similar structure but reduced to a smaller scale.",
         "Color": "Ice",
         "HP": 3.5,
         "HPCurve": 2,
@@ -10912,11 +10912,11 @@ var _Monsters = {
         "_id": 40651,
         "KingdomID": 4,
         "ClassID": 104065,
-        "Name": "マシナリー·偵察記録型·プネウマ",
+        "Name": "Recon Log Mek - Pneuma",
         "Title": [
-            "マシナリー·偵察記録型"
+            "Recon Log Mek"
         ],
-        "Desc": "初期に設計·製造された新式クロックワーク·マシナリーの一つ。\\n「奇械公」ことギヨタンは自然哲学学院にいた時期、知的思考をシミュレートするオートマタを実際に作ったという。\\n彼がこの説を公式に認めたことはないが、この伝説はその後も数多くのエンジニアの意欲をかき立てている。数十年前に基礎的な思考能力を持ち、人間の感情を読み取れるオートマタを作ったと発表した人がいたが、最終的に関連する成果は認められなかった。",
+        "Desc": "One of the earliest new-type clockwork meka to be made.\nIt is said that during his time at the Institute of Natural Philosophy, the Lord-Artificer Guillotin created machines that could simulate genuine intelligence.\nThough he never openly admitted it, this rumor nonetheless spurred on subsequent generations of ambitious engineers. Decades ago, one of them announced that they had created a machine that not only possessed basic thinking abilities but could also read human emotions, but in the end the results went unacknowledged.",
         "Color": "Elec",
         "HP": 0.8,
         "HPCurve": 2,
@@ -10953,11 +10953,11 @@ var _Monsters = {
         "_id": 40652,
         "KingdomID": 4,
         "ClassID": 104065,
-        "Name": "マシナリー·演算力増幅器·プネウマ",
+        "Name": "Arithmetic Enhancer Mek - Pneuma",
         "Title": [
-            "マシナリー·演算力増幅器"
+            "Arithmetic Enhancer Mek"
         ],
-        "Desc": "信号の中継と増幅を目的として設計·製造されたクロックワーク·マシナリー。\\nそれを駆動させるエネルギーは、ウーシアとプネウマが動力コア内部で制御可能な対消滅反応を起こしたことによって生じる。そのため、これに向けて過剰なエネルギーを放出すると本来のバランスが崩れてしまう。",
+        "Desc": "A clockwork meka designed to transmit and enhance signals.\nThe power that drives this clockwork meka is generated from a controlled annihilation reaction between ousia and pneuma in the kinetic core. As a result, overloading it with excessive energy will cause its original equilibrium to be disrupted.",
         "HP": 0.9,
         "HPCurve": 2,
         "ATK": 1.6,
@@ -10993,11 +10993,11 @@ var _Monsters = {
         "_id": 40653,
         "KingdomID": 4,
         "ClassID": 104065,
-        "Name": "マシナリー·水中観測型·プネウマ",
+        "Name": "Underwater Survey Mek - Pneuma",
         "Title": [
-            "マシナリー·水中観測型"
+            "Underwater Survey Mek"
         ],
-        "Desc": "水中探査を目的として設計·製造されたクロックワーク·マシナリー。\\nクロックワーク·マシナリーの設計上、動力学ではどうにもできない場合、運動学が重要な研究対象となる。特定の目的を持った機械を設計する上で、生体工学は時に手っ取り早い解決策を教えてくれる。",
+        "Desc": "A clockwork meka designed for underwater surveying.\nIn the absence of significant breakthroughs in dynamics research, kinematics research has had the most significant impact on clockwork meka design. For machines designed to perform specific tasks, biomimesis has sometimes provided the most convenient solutions.",
         "HP": 0.6,
         "HPCurve": 7,
         "ATK": 45,
@@ -11028,11 +11028,11 @@ var _Monsters = {
         "_id": 40654,
         "KingdomID": 4,
         "ClassID": 104065,
-        "Name": "マシナリー·地質探知型·プネウマ",
+        "Name": "Geological Survey Mek - Pneuma",
         "Title": [
-            "マシナリー·地質探知型"
+            "Geological Survey Mek"
         ],
-        "Desc": "地下資源および特定の鉱物の探査を目的として設計·製造されたクロックワーク·マシナリー。\\n探査する金属の種類を設定できるため、宝盗団や冒険者にも人気。",
+        "Desc": "A clockwork meka designed for surveying underground resources and certain minerals.\nDue to the fact that the desired metal type can be set, this device has proven very popular among Treasure Hoarders and Adventurers alike.",
         "Color": "Water",
         "HP": 1.0,
         "HPCurve": 2,
@@ -11069,11 +11069,11 @@ var _Monsters = {
         "_id": 40655,
         "KingdomID": 4,
         "ClassID": 104065,
-        "Name": "マシナリー·水中巡遊型·プネウマ",
+        "Name": "Underwater Patrol Mek - Pneuma",
         "Title": [
-            "マシナリー·水中巡遊型"
+            "Underwater Patrol Mek"
         ],
-        "Desc": "こうしたクロックワーク·マシナリーを設計した目的は、水中施設に悪影響を与える水生動物の探索·駆除·撲滅である。\\n第一次大水期以来、フォンテーヌ科学院はいつか起こるかもしれない第二次大水期をずっと懸念している。ある者は水没した遺跡を取り戻し、海底都市を建設する構想を練り始め、またある者は永遠に手の届かない高さに浮かぶ空の島を眺め、空中都市を夢見ている。\\n「水中巡遊型」は前者から来ているが、結果から言えば、近年は後者が優位に立っているようだ。",
+        "Desc": "This type of clockwork meka was designed to search out, repel, and if need be exterminate aquatic life forms that posed a threat to underwater equipment.\nEver since the first flood period, the Fontaine Research Institute has been preoccupied with the thought that there might be a second one. Some had the idea of taking back the ruins lost to the waves and building an underwater city, whereas others looked up to the untouchable sky islands overhead with the intention of building a metropolis in the clouds.\nUnderwater Patrol Meks were conceived by the former, but judging from the results, it is the latter that have gained the upper hand in recent years.",
         "HP": 1,
         "HPCurve": 7,
         "ATK": 50,
@@ -11104,11 +11104,11 @@ var _Monsters = {
         "_id": 40656,
         "KingdomID": 4,
         "ClassID": 104060,
-        "Name": "マシナリー·深海攻撃型·プネウマ",
+        "Name": "Deepwater Assault Mek - Pneuma",
         "Title": [
-            "マシナリー·深海攻撃型"
+            "Deepwater Assault Mek"
         ],
-        "Desc": "水中で攻撃を行うことを目的として設計·製造されたクロックワーク·マシナリー。「水中巡遊型」のマシナリーと異なり、より大きく、より凶暴な敵と戦うことが想定されている。ただ、性能と製造費の代償として、小型の敵に対してはあまり力を発揮できない。\\n過去、巨大な魔獣がフォンテーヌを侵攻する悲劇が起きた。地上大湖で信頼を集めていた白い甲鉄艦隊は、国を守るために戦い、全軍が壊滅した。設計者は、このような悲劇の再発生に備えた。少なくとも水中から強力な火力で攻撃できるクロックワーク·マシナリーが、ジェネラルや兵士の前に立ち、第一の防衛ラインとなれるよう願いを込めた。",
+        "Desc": "A clockwork meka designed to conducting underwater attacks. Unlike \"Underwater Patrol Mek\" models, it is expected to take on much larger and fiercer opponents. Of course, the price it pays for such capabilities and its cost of manufacture is that is unable to fully unleash its capabilities against smaller opponents.\nLong ago, Fontaine was once scarred by the tragic invasion of a massive monster. The revered White Armada that sailed upon the great terrestrial lake was completely destroyed in defense of the nation. The designer hoped that were such a thing to happen again, the clockwork meka would possess enough naval firepower to be the first line of defense, going before the soldiers and generals.",
         "HP": 2,
         "HPCurve": 7,
         "ATK": 60,
@@ -11139,11 +11139,11 @@ var _Monsters = {
         "_id": 40657,
         "KingdomID": 4,
         "ClassID": 104065,
-        "Name": "マシナリー·機敏採集型·プネウマ",
+        "Name": "Nimble Harvester Mek - Pneuma",
         "Title": [
-            "マシナリー·機敏採集型"
+            "Nimble Harvester Mek"
         ],
-        "Desc": "土砂の発掘·輸送を目的として設計·製造されたクロックワーク·マシナリー。\\nウーシアとプネウマの対消滅で生じるエネルギーが根幹となるクロックワーク·マシナリーは、フォンテーヌではとりわけ有利な条件に恵まれている。フォンテーヌの水脈と地質は、ウーシアとプネウマを貯蔵·伝導する特性があるためだ。冒険中に時折、ウーシアとプネウマのエネルギークラスターが見られるのはこのためである。",
+        "Desc": "A clockwork meka designed to dig up and transport soil.\nDue to the inherent ability of the local water and soil to store and transmit ousia and pneuma, clockwork meka powered by the annihilation of these energies are highly favored in Fontaine. This also explains why adventurers may come across Ousia and Pneuma Blocks from time to time.",
         "Color": "Wind",
         "HP": 1.2,
         "HPCurve": 2,
@@ -11180,11 +11180,11 @@ var _Monsters = {
         "_id": 40658,
         "KingdomID": 4,
         "ClassID": 104066,
-        "Name": "攻堅特化型マシナリー·プネウマ",
+        "Name": "Assault Specialist Mek - Pneuma",
         "Title": [
-            "Ser.358002"
+            "Meka, Cal. Scherbius"
         ],
-        "Desc": "「偵察記録型」と同様、初期に設計·製造された新式クロックワーク·マシナリーの一つ（数百年もの月日が経った現代においては、もはやこれを「新式」と呼ぶ人はいない。これはゼンマイバネの位置エネルギーによる動力を使った従来の装置と区別するための当時の呼称である）。\\n名前は発明者の友人を記念して付けられたもので、最初に設計された目的は人を助けるためだった。だがその後の使用者は概して、これを使って人を攻撃するほうが、人を使って人を攻撃するよりも有用だと考えている。",
+        "Desc": "Alongside the Recon Log Mek, this was one of the first new-type clockwork meka to be made (though of course, after hundreds of years, no one refers to them as \"new-type\" anymore – this was simply to differentiate them from traditional clockwork mechanisms that were powered by potential energy.)\nIt was named to commemorate a friend of its inventor, and was originally designed to help people. However, its ability to attack people – thereby avoiding the need to put friendly personnel at risk – subsequently came to be seen as its real strength.",
         "Color": "Fire",
         "HP": 2.4,
         "HPCurve": 2,
@@ -11221,11 +11221,11 @@ var _Monsters = {
         "_id": 40659,
         "KingdomID": 4,
         "ClassID": 104066,
-        "Name": "制圧特化型マシナリー·プネウマ",
+        "Name": "Suppression Specialist Mek - Pneuma",
         "Title": [
-            "Ser.776950"
+            "Meka, Cal. Bletchley"
         ],
-        "Desc": "「シェルビウス式」に基づいて調整されたクロックワーク·マシナリー。残念ながら、攻撃以外の能力は持ち合わせていない。\\n対消滅エネルギーに基づくクロックワーク·マシナリーは通常、特殊結晶からなる継力器を用いて、フォンテーヌの環境より抽出したウーシアとプネウマのエネルギーを利用する。だが、フォンテーヌ以外の地域でも、予め用意したエネルギークラスターによって短距離·短時間の活動が可能だ。両者の違いは装置の結晶部品の形状に表れている。",
+        "Desc": "A clockwork meka adapted from the Cal. Scherbius type. Unfortunately, aside from its ability to attack, it has no other capabilities.\nClockwork meka based on annihilation energy normally produce their energy by utilizing Repeaters composed of special crystals to refine ousia and pneuma from Fontaine's environment. But outside of Fontaine, they can use pre-prepared Energy Blocks to move over short distances for short periods of time. The difference can be observed from the shape of the crystal components on the meka.",
         "Color": "Grass",
         "HP": 2.0,
         "HPCurve": 2,
@@ -11262,11 +11262,11 @@ var _Monsters = {
         "_id": 40660,
         "KingdomID": 4,
         "ClassID": 104066,
-        "Name": "殲滅特化型マシナリー·プネウマ",
+        "Name": "Annihilation Specialist Mek - Pneuma",
         "Title": [
-            "Ser.438412"
+            "Meka, Cal. Countess Byron"
         ],
-        "Desc": "フォンテーヌ運動エネルギー工学科学研究院はクロックワーク研究と設計において最も主要な機関であるにも拘わらず、民間には科学院に所属していないエンジニアや独立系工房も多い。\\nこの機械は当初、独立系エンジニアが恋人とスポンサーを記念して設計·製造したものである。最終的に都市の安全保障あるいは公共の武力機関の武器の一つとして、執律庭に採用された。",
+        "Desc": "Although the Fontaine Research Institute of Kinetic Energy Engineering is the main organization involved in clockwork meka research and design, there are also many independent engineers and workshops that are not affiliated with the Research Institute.\nThe first ever machine of this type was designed by an independent engineer to commemorate their lover and sponsor. In the end, it was acquired by the Maison Gardiennage as a tool to uphold municipal security – or, in the eyes of some, as a weapon to administer public violence.",
         "Color": "Elec",
         "HP": 2.6,
         "HPCurve": 2,
@@ -11303,11 +11303,11 @@ var _Monsters = {
         "_id": 40661,
         "KingdomID": 4,
         "ClassID": 104065,
-        "Name": "マシナリー·区域警戒型·プネウマ",
+        "Name": "Area Alert Mek - Pneuma",
         "Title": [
-            "マシナリー·区域警戒型"
+            "Area Alert Mek"
         ],
-        "Desc": "対消滅で生じるエネルギーを発射できる装置。厳密には、フォンテーヌ科学院が設立される前に、自然哲学学院の関連研究で生まれた試験装置である。\\nそのため、警戒·防御設備としてかなりの商業的成功を収めたにも拘わらず、ほとんどのエンジニアはこれを厳密な意味でのクロックワーク·マシナリーと見なしていない。",
+        "Desc": "A mechanism that is able to fire out the energy produced by an annihilation reaction. Strictly speaking, it was originally a test device that emerged from research undertaken by the School of Natural Philosophy before the Fontaine Research Institute had been established.\nAs such, despite its considerable commercial success as a sentinel and defensive device, most engineers do not consider it to be a true clockwork meka.",
         "Color": "Water",
         "HP": 0.7,
         "HPCurve": 2,
@@ -11344,11 +11344,11 @@ var _Monsters = {
         "_id": 40662,
         "KingdomID": 4,
         "ClassID": 104066,
-        "Name": "建造特化型マシナリー·プネウマ",
+        "Name": "Construction Specialist Mek - Pneuma",
         "Title": [
-            "シェルビウス式マシナリー"
+            "Meka, Cal. Etienne-Louis"
         ],
-        "Desc": "建築工事や発掘調査に計り知れない価値を持つ大型クロックワーク·マシナリー。その名はクレメンタイン線を建設する際にカーレスが雇ったエンジニアに由来する。\\nこのエンジニアはカーレスの資金援助を受け、ポワソントンネルを貫通させた伝説的な巨大重機「黄金楽団船」を建造した。完成後にこれと似た構造で、サイズを縮小したクロックワーク·マシナリーを設計した。",
+        "Desc": "A type of large clockwork meka which also has immeasurable value when utilized in building construction and archeological excavation. Its name comes from an engineer employed by Callas during the construction of the Clementine Line.\nWith Callas' financial backing, this engineer built the legendary \"Golden Note\" – a gigantic piece of construction machinery which was used to dig the Poisson Tunnel. Once the job was complete, this type of clockwork meka was designed with a similar structure but reduced to a smaller scale.",
         "Color": "Fire",
         "HP": 3.5,
         "HPCurve": 2,
@@ -11385,11 +11385,11 @@ var _Monsters = {
         "_id": 40701,
         "KingdomID": 4,
         "ClassID": 10407,
-        "Name": "氷風組曲·コペリウスの劫罰",
+        "Name": "Icewind Suite: Nemesis of Coppelius",
         "Title": [
-            "バイロン伯爵夫人式マシナリー"
+            "Icewind Suite: Duality, Side B"
         ],
-        "Desc": "フォンテーヌ科学院が開発したオートマタの踊り子。\\nボシュエの最初の構想では、奇械ダンサーは機械的な複製の時代を超えた芸術品だった。だがボシュエが退任を余儀なくされた後、同プロジェクトを引き継いだマイヤルデがオートマタと踊り子に対して独自の見解を持っていたため、世代を経るうちに奇械ダンサーは各機能の完成度が高まると同時に、ボシュエの設計の初心から徐々に逸脱していった。",
+        "Desc": "Artificed Dancers developed by the Fontaine Research Institute.\nBossuet originally intended for Artificed Dancers to be works of art that transcended the era of mechanical reproduction. But after Bossuet was forced to resign, the project was taken over by Maillardet, who had his own unique understanding of what he wanted to achieve. As a result, while their features were perfected during the course of its development, the Artificed Dancers gradually strayed from Bossuet's original vision.\n\nNext up is a fantastical performance to be delivered by the clockwork meka Coppelius. \nAt the climax of the performance, Coppelius will halt at the center of the dance floor and expose his spare clockwork component charged with Pneuma, thereby drastically increasing the efficiency of his exertions, granting him a shield, and generating three retributive Frosthearts. \nDuring this phase, using Ousia-imbued attacks will effectively break his shield, thus progressing the performance.",
         "Color": "Ice",
         "HP": 7.5,
         "HPCurve": 2,
@@ -11425,11 +11425,11 @@ var _Monsters = {
         "_id": 40702,
         "KingdomID": 4,
         "ClassID": 10407,
-        "Name": "氷風組曲·コッペリアの葬送",
+        "Name": "Icewind Suite: Dirge of Coppelia",
         "Title": [
-            "ブレッチリー式マシナリー"
+            "Icewind Suite: Duality, Side A"
         ],
-        "Desc": "フォンテーヌ科学院が開発したオートマタの踊り子。\\nボシュエの最初の構想では、奇械ダンサーは機械的な複製の時代を超えた芸術品だった。だがボシュエが退任を余儀なくされた後、同プロジェクトを引き継いだマイヤルデがオートマタと踊り子に対して独自の見解を持っていたため、世代を経るうちに奇械ダンサーは各機能の完成度が高まると同時に、ボシュエの設計の初心から徐々に逸脱していった。",
+        "Desc": "Artificed Dancers developed by the Fontaine Research Institute.\nBossuet originally intended for Artificed Dancers to be works of art that transcended the era of mechanical reproduction. But after Bossuet was forced to resign, the project was taken over by Maillardet, who had his own unique understanding of what he wanted to achieve. As a result, while their features were perfected during the course of its development, the Artificed Dancers gradually strayed from Bossuet's original vision.\n\nNext up is a fantastical performance to be delivered by the clockwork meka Geppelia. \nAt the climax of the performance, Geppelia will halt at the center of the dance floor and expose her spare clockwork component charged with Ousia, thereby drastically increasing the efficiency of her exertions and summoning countless whirlwinds of dirge. \nDuring this phase, using Pneuma-imbued attacks will reduce her offensive capabilities and overload her, thus progressing the performance.",
         "Color": "Wind",
         "HP": 7.5,
         "HPCurve": 2,
@@ -11469,11 +11469,11 @@ var _Monsters = {
         "_id": 40801,
         "KingdomID": 4,
         "ClassID": 10408,
-        "Name": "実験用フィールド生成装置",
+        "Name": "Experimental Field Generator",
         "Title": [
-            "エティヌ·ルイ式マシナリー"
+            "Prototype Cal. Breguet"
         ],
-        "Desc": "エドウィン·イースティングハウスが生前に設計した大型装置。本来の設計意図によると、重力を「相殺」する機能を持っている。その誕生は、フォンテーヌを天空の都とするための第一歩と言われたそうだ。かつて大地を押し流す大波に、これからはもう誰も憂う必要はない。たとえ七つの国が全て深海に沈んでも、美しきフォンテーヌ廷は天空の島のように空中を漂う。宇宙の秘密さえも手の届かないものではなくなるだろう。\\n装置の核となるアルケウムには、「分離」と「沈殿」の特性があり、物質、あるいは物質以外の何かを分離できる。この性質は反転させることもできると言われているが、フォンテーヌ科学院はアルケウムの生む物理的効果にしか興味がない。",
+        "Desc": "A large device designed by the late Edwin Eastinghouse. It has the ability to \"counteract\" the effects of gravity. According to the original design intentions, this was the first step in a plan to turn Fontaine into a city in the sky, so never again would the people have to worry about the waves that once swept over the land. Even if all seven nations were to be swallowed by the deeps, the elegant Court of Fontaine would float above it all, just like Celestia. Even the secrets of the universe would no longer seem so distant.\nThe Arkhium in the device's core has the characteristics of \"splitting\" or \"precipitation,\" and can take matter, or certain things outside of matter, and separate them. It is said that this process can be reversed, but the Fontaine Research Institute is infatuated only with the physical effects it can produce.",
         "Color": "Rock",
         "HP": 7.85,
         "HPCurve": 2,
@@ -11524,11 +11524,11 @@ var _Monsters = {
         "_id": 50102,
         "KingdomID": 5,
         "ClassID": 105010,
-        "Name": "宝盗団·斥候",
+        "Name": "Treasure Hoarders: Scout",
         "Title": [
-            "宝盗団·斥候"
+            "Treasure Hoarders: Scout"
         ],
-        "Desc": "大地のあらゆるところに足を運び、未知なる秘境にまで手を染めた盗賊組織の一員。\\n組織では下見と見張りの役割を担う。貧困が原因で盗賊の道を選んだが、彼らの装備から判断すると、未だ富裕にはなっていないようだ…",
+        "Desc": "A member of the decentralized criminal organization that has footprints all over the continent and even deep within unknown domains.\nTheirs is the legwork and the tailing of targets. They usually wind up in criminal circles due to poverty or lack of education, but they don't seem to have gotten any richer after choosing a life of crime...",
         "HP": 1.2,
         "HPCurve": 1,
         "ATK": 1.2,
@@ -11566,11 +11566,11 @@ var _Monsters = {
         "_id": 50103,
         "KingdomID": 5,
         "ClassID": 105011,
-        "Name": "宝盗団·炎の薬剤師",
+        "Name": "Treasure Hoarders: Pyro Potioneer",
         "Title": [
-            "宝盗団·炎の薬剤師"
+            "Treasure Hoarders: Pyro Potioneer"
         ],
-        "Desc": "大地のあらゆるところに足を運び、未知なる秘境にまで手を染めた盗賊組織の一員。\\n化学の知識を利用し、綱を渡る人間。爆発物を調合し、組織の仲間と悪さを行う。",
+        "Desc": "A member of the decentralized criminal organization that has footprints all over the continent and even deep within unknown domains.\nRisk-takers who utilize their knowledge of chemistry to mix volatile and flammable brews that aid in their comrades' dastardly deeds.",
         "Color": "Fire",
         "HP": 1.6,
         "HPCurve": 1,
@@ -11609,11 +11609,11 @@ var _Monsters = {
         "_id": 50104,
         "KingdomID": 5,
         "ClassID": 105011,
-        "Name": "宝盗団·水の薬剤師",
+        "Name": "Treasure Hoarders: Hydro Potioneer",
         "Title": [
-            "宝盗団·水の薬剤師"
+            "Treasure Hoarders: Hydro Potioneer"
         ],
-        "Desc": "大地のあらゆるところに足を運び、未知なる秘境にまで手を染めた盗賊組織の一員。\\n一部の薬剤師は、宝盗団に入団する前、自分で調合した「霊薬」や「聖水」を町で売るインチキ商人だった。これらの霊薬と聖水は、戦いで大きな効果を発揮するだろう。",
+        "Desc": "A member of the decentralized criminal organization that has footprints all over the continent and even deep within unknown domains.\nThey say that some Treasure Hoarder Potioneers used to be charlatans who would wander villages, towns, and cities, hawking their special blends of elixirs, holy waters, and the like. These cure-alls certainly seem to serve better in combat than they ever did in chicanery.",
         "Color": "Water",
         "HP": 1.6,
         "HPCurve": 1,
@@ -11652,11 +11652,11 @@ var _Monsters = {
         "_id": 50105,
         "KingdomID": 5,
         "ClassID": 105011,
-        "Name": "宝盗団·雷の薬剤師",
+        "Name": "Treasure Hoarders: Electro Potioneer",
         "Title": [
-            "宝盗団·雷の薬剤師"
+            "Treasure Hoarders: Electro Potioneer"
         ],
-        "Desc": "大地のあらゆるところに足を運び、未知なる秘境にまで手を染めた盗賊組織の一員。\\n「薬剤師」は宝盗団のメンバーの中で、危険化学物質の配合に関する知識を持つ者である。\\n<i>「えっ？このお宝には冒険者協会の名前が書いてるの？」</i>\\n——ある盗賊団の「薬剤師」が冒険者にこう質問した",
+        "Desc": "A member of the decentralized criminal organization that has footprints all over the continent and even deep within unknown domains.\n\"Potioneer\" is the nickname given to members of the Treasure Hoarder organization who know how to brew up dangerous chemicals.\n<i>\"What? Did you think this treasure has 'Adventurers' Guild' written all over it or something?\"</i>\n—A certain Treasure Hoarder Potioneer during a confrontation with adventurers",
         "Color": "Elec",
         "HP": 1.6,
         "HPCurve": 1,
@@ -11695,11 +11695,11 @@ var _Monsters = {
         "_id": 50106,
         "KingdomID": 5,
         "ClassID": 105011,
-        "Name": "宝盗団·氷の薬剤師",
+        "Name": "Treasure Hoarders: Cryo Potioneer",
         "Title": [
-            "宝盗団·氷の薬剤師"
+            "Treasure Hoarders: Cryo Potioneer"
         ],
-        "Desc": "大地のあらゆるところに足を運び、未知なる秘境にまで手を染めた盗賊組織の一員。\\n氷の薬剤師は素早い冷却効果のある氷の霊薬を作れるため、宝盗団の間で非常に人気がある。霧氷花のない野外でも、冷たい飲み物を作ることができる。",
+        "Desc": "A member of the decentralized criminal organization that has footprints all over the continent and even deep within unknown domains.\nCryo Potioneers are quite the welcome sight amongst the Treasure Hoarders due to their elixirs having the ability to rapidly cool things down. Even out in the wild where there are no Mist Flowers to be found, they can have some cold liquor to make merry with.",
         "Color": "Ice",
         "HP": 1.6,
         "HPCurve": 1,
@@ -11738,11 +11738,11 @@ var _Monsters = {
         "_id": 50107,
         "KingdomID": 5,
         "ClassID": 105012,
-        "Name": "宝盗団·雑夫",
+        "Name": "Treasure Hoarders: Handyman",
         "Title": [
-            "宝盗団·雑夫"
+            "Treasure Hoarders: Handyman"
         ],
-        "Desc": "大地のあらゆるところに足を運び、未知なる秘境にまで手を染めた盗賊組織の一員。\\n宝盗団で肉体労働を担当する、ちょっと地位が低いメンバー。体格についても仲間からよくからかわれる。しかし敵襲の時は、驚きの活躍を果たすことができる！",
+        "Desc": "A member of the decentralized criminal organization that has footprints all over the continent and even deep within unknown domains.\nThese members do physical work and are lower on the pecking order. They are often laughed at for their physique — but when the gang comes under attack, they get a chance to show their unexpectedly high strength and agility.",
         "HP": 2.0,
         "HPCurve": 1,
         "ATK": 1.6,
@@ -11780,7 +11780,7 @@ var _Monsters = {
         "_id": 50108,
         "KingdomID": 10,
         "ClassID": 11042,
-        "Name": "「リアム」",
+        "Name": "Liam",
         "Title": [
             "Local Legend: Potioneer"
         ],
@@ -11811,11 +11811,11 @@ var _Monsters = {
         "_id": 50202,
         "KingdomID": 5,
         "ClassID": 105010,
-        "Name": "宝盗団·弓使い",
+        "Name": "Treasure Hoarders: Marksman",
         "Title": [
-            "宝盗団·弓使い"
+            "Treasure Hoarders: Marksman"
         ],
-        "Desc": "大地のあらゆるところに足を運び、未知なる秘境にまで手を染めた盗賊組織の一員。\\n「弓使い」と呼ばれてるが、実際はいじめの際のあだ名だ。結局のところ、彼らは弓のような長時間訓練を必要とする武器ではなく、弩を使用している。敵に向けて引き金を引くだけの弩は、ヒルチャールでさえ使いこなせる。",
+        "Desc": "A member of the decentralized criminal organization that has footprints all over the continent and even deep within unknown domains.\nThough they are called \"marksmen,\" this name has an undercurrent of mockery to it, as they use crossbows instead of bows, which require a long period of training to use. It must be said that even hilichurls know how to operate a crossbow. Just point the wider end at the enemy, pull the trigger, and bam — that's all there is to it.",
         "HP": 1.2,
         "HPCurve": 1,
         "ATK": 1.2,
@@ -11853,11 +11853,11 @@ var _Monsters = {
         "_id": 50302,
         "KingdomID": 5,
         "ClassID": 105012,
-        "Name": "宝盗団·盗掘者",
+        "Name": "Treasure Hoarders: Gravedigger",
         "Title": [
-            "宝盗団·盗掘者"
+            "Treasure Hoarders: Gravedigger"
         ],
-        "Desc": "大地のあらゆるところに足を運び、未知なる秘境にまで手を染めた盗賊組織の一員。\\n<i>「巨人の肩の上に立つ、というのは先人が蓄積した富を掘り起こし、奪うという意味だ。経済循環の為に使うんだ！立派だろ！」</i>\\n——ある宝盗団の「盗掘者」が遺跡のお宝を掘り起こすときに言った",
+        "Desc": "A member of the decentralized criminal organization that has footprints all over the continent and even deep within unknown domains.\n<i>\"They say that we stand on the shoulders of giants. That means digging up the accumulated wealth of our forebears, taking them with us, and... uh, returning them to the economic cycle! What a noble endeavor, am I right?\"</i>\n—A certain Treasure Hoarder Gravedigger, while delving deep into a ruin.",
         "HP": 2.0,
         "HPCurve": 1,
         "ATK": 1.6,
@@ -11895,11 +11895,11 @@ var _Monsters = {
         "_id": 50303,
         "KingdomID": 5,
         "ClassID": 105012,
-        "Name": "宝盗団·海の男児",
+        "Name": "Treasure Hoarders: Seaman",
         "Title": [
-            "宝盗団·海の男児"
+            "Treasure Hoarders: Seaman"
         ],
-        "Desc": "大地のあらゆるところに足を運び、未知なる秘境にまで手を染めた盗賊組織の一員。\\n<i>「俺たちのやった事が盗み？盗みだと？再発見と呼べ！お宝の価値をよく知る鑑定家の所へ送ってるんだ。全員が幸せになる良い事ではないか！」</i>\\n——ある宝盗団の「海の男児」が疑問を持つ新人に言った",
+        "Desc": "A member of the decentralized criminal organization that has footprints all over the continent and even deep within unknown domains.\n<i>\"Stealing? What do you mean, stealing? It's re-discovery, I tell you — the return of treasure to those who appreciate it! Makes everyone happy, to boot! How great is that, eh?\"</i>\n—A certain Treasure Hoarder Seaman, in response to a question posed by a doubtful recruit",
         "HP": 2.0,
         "HPCurve": 1,
         "ATK": 1.6,
@@ -11937,11 +11937,11 @@ var _Monsters = {
         "_id": 50601,
         "KingdomID": 5,
         "ClassID": 105012,
-        "Name": "宝盗団·拳術家",
+        "Name": "Treasure Hoarders: Pugilist",
         "Title": [
-            "宝盗団·拳術家"
+            "Treasure Hoarders: Pugilist"
         ],
-        "Desc": "大地のあらゆるところに足を運び、未知なる秘境にまで手を染めた盗賊組織の一員。\\n筋肉と戦闘に夢中な人。食べ物にはうるさく、いつも周りに筋肉の良さを謳っている。ほかのメンバーは彼に対して少々不満らしい。",
+        "Desc": "A member of the decentralized criminal organization that has footprints all over the continent and even deep within unknown domains.\nPassionate about battle and muscles, they are quite picky about food and will often boast of the benefits of having a fine musculature, leading to some dissatisfaction from their fellow Treasure Hoarders.",
         "HP": 2.0,
         "HPCurve": 1,
         "ATK": 1.6,
@@ -11979,7 +11979,7 @@ var _Monsters = {
         "_id": 50602,
         "KingdomID": 10,
         "ClassID": 11042,
-        "Name": "「ロッキー·アヴィルドセン」",
+        "Name": "Rocky Avildsen",
         "Title": [
             "Local Legend: Pugilist"
         ],
@@ -12010,11 +12010,11 @@ var _Monsters = {
         "_id": 50701,
         "KingdomID": 5,
         "ClassID": 105012,
-        "Name": "宝盗団·粉砕者",
+        "Name": "Treasure Hoarders: Crusher",
         "Title": [
-            "宝盗団·粉砕者"
+            "Treasure Hoarders: Crusher"
         ],
-        "Desc": "大地のあらゆるところに足を運び、未知なる秘境にまで手を染めた盗賊組織の一員。\\nもともとは鉱山で働いていた人。層岩巨淵の封鎖後、手当を貰っているにもかかわらず、ある理由で宝盗団に参加した。",
+        "Desc": "A member of the decentralized criminal organization that has footprints all over the continent and even deep within unknown domains.\nThis person was originally a miner — one who, even with the allowance they were provided with after the closure of the Chasm, ended up with the Treasure Hoarders for various reasons.",
         "HP": 2.0,
         "HPCurve": 1,
         "ATK": 1.6,
@@ -12052,11 +12052,11 @@ var _Monsters = {
         "_id": 50801,
         "KingdomID": 5,
         "ClassID": 10508,
-        "Name": "野伏·陣刀番",
+        "Name": "Nobushi: Jintouban",
         "Title": [
-            "野伏·陣刀番"
+            "Nobushi: Jintouban"
         ],
-        "Desc": "堕ちた浪人、「野伏」と呼ばれているが、統一された団体に属しているわけではない。\\n長年武術の道を歩み、優れた剣術を持っているが、今はもう正しい道に使うことはない。\\n生計や財産のため、時には宝盗団やファデュイと共謀することもある。",
+        "Desc": "Samurai who have fallen into banditry. Though they are called the Nobushi, they do not have a centralized organization.\nHaving pursued the path of a martial artist for a long time, they possess highly advanced sword skills but no longer use them for good.\nSometimes, they even collude with the Treasure Hoarders or Fatui out of a greed for wealth — or simply to survive.",
         "HP": 1.0,
         "HPCurve": 2,
         "ATK": 1.6,
@@ -12094,11 +12094,11 @@ var _Monsters = {
         "_id": 50802,
         "KingdomID": 5,
         "ClassID": 10508,
-        "Name": "野伏·火付番",
+        "Name": "Nobushi: Hitsukeban",
         "Title": [
-            "野伏·火付番"
+            "Nobushi: Hitsukeban"
         ],
-        "Desc": "堕ちた浪人、「野伏」と呼ばれているが、統一された団体に属しているわけではない。\\n優れた剣術を有しているだけでなく、元素を含んだ焔硝薬粉で攻撃する。客観的に見れば、これは武士道に背いているかもしれないが、それも勝利を追求する方法の一つだろう。\\n生計や財産のため、時には宝盗団やファデュイと共謀することもある。",
+        "Desc": "Samurai who have fallen into banditry. Though they are called the Nobushi, they do not have a centralized organization.\nThey not only possess highly advanced sword skills, but can also carry out flame powder attacks using the elements. Objectively speaking, perhaps this method of winning goes against the path of a martial artist.\nSometimes they even collude with the Treasure Hoarders or Fatui out of a greed for wealth — or simply to survive.",
         "Color": "Fire",
         "HP": 1.0,
         "HPCurve": 2,
@@ -12137,11 +12137,11 @@ var _Monsters = {
         "_id": 50803,
         "KingdomID": 5,
         "ClassID": 10508,
-        "Name": "野伏·機巧番",
+        "Name": "Nobushi: Kikouban",
         "Title": [
-            "野伏·機巧番"
+            "Nobushi: Kikouban"
         ],
-        "Desc": "堕ちた浪人、「野伏」と呼ばれているが、統一された団体に属しているわけではない。\\n武士として必修の剣術以外にも、弩で敵に奇襲をかけることができる。勝利のためなら手段は選ばない。武家の名を捨てた者は、時には武家の自矜さえ捨てる。\\n生計や財産のため、時には宝盗団やファデュイと共謀することもある。",
+        "Desc": "Samurai who have fallen into banditry. Though they are called the Nobushi, they do not have a centralized organization.\nThey possess highly-advanced sword skills and also use crossbows to ambush opponents, using any means to win. Those who have abandoned the title of a martial artist often abandon their dignity as well.\nSometimes they even collude with the Treasure Hoarders or Fatui out of a greed for wealth — or simply to survive.",
         "Color": "Elec",
         "HP": 1.0,
         "HPCurve": 2,
@@ -12180,11 +12180,11 @@ var _Monsters = {
         "_id": 50901,
         "KingdomID": 4,
         "ClassID": 10509,
-        "Name": "魔偶剣鬼",
+        "Name": "Maguu Kenki",
         "Title": [
-            "悪霊·草の霊蛇"
+            "Ingenious Machine: Marionette Swordmaster"
         ],
-        "Desc": "自律型人形からくり剣士。\\n話す能力と意欲がなく、剣でのみ意思疎通を図る。\\n噂によると、試作時にとある剣道流派初代宗主の記憶を統合したが、原因不明のまま制御不能になり、やがて放棄されたという。\\n歌人によると、剣鬼は因縁が断絶された場所に彷徨っているという。自身を守る凶悪の面はあの時代の有名な鬼人から取ったものだそうだ。",
+        "Desc": "A disciplined mechanical swordsman.\nDoesn't seem to have the ability nor will to speak, but instead only seeks to communicate with crossed swords.\nIt is said that this machine was made using the memories of the first-generation master of a certain sword school. However, it malfunctioned, lost control, and was ultimately discarded.\nSome sing that the machine's spirit still lingers in the place where its fate was ended. They also say that the vicious mask that serves as its guard was inspired by a famous oni from that era.",
         "HP": 20.0,
         "HPCurve": 1,
         "ATK": 8.0,
@@ -12266,9 +12266,9 @@ var _Monsters = {
         "_id": 50902,
         "KingdomID": 4,
         "ClassID": 10509,
-        "Name": "魔偶剣鬼·孤風",
+        "Name": "Maguu Kenki: Lone Gale",
         "Title": [
-            "疾風の如く素早い剣"
+            "Like the Rushing Wind"
         ],
         "Color": "Wind",
         "HP": 16.0,
@@ -12315,9 +12315,9 @@ var _Monsters = {
         "_id": 50903,
         "KingdomID": 4,
         "ClassID": 10509,
-        "Name": "魔偶剣鬼·霜馳",
+        "Name": "Maguu Kenki: Galloping Frost",
         "Title": [
-            "風霜の如く冷たい剣"
+            "Like the Biting Frost"
         ],
         "Color": "Ice",
         "HP": 16.0,
@@ -12383,9 +12383,9 @@ var _Monsters = {
         "_id": 50904,
         "KingdomID": 4,
         "ClassID": 10509,
-        "Name": "魔偶剣鬼·凶面",
+        "Name": "Maguu Kenki: Mask of Terror",
         "Title": [
-            "鬼の如く恐ろしい仮面"
+            "Like a Karmic Terror"
         ],
         "HP": 16.0,
         "HPCurve": 1,
@@ -12427,11 +12427,11 @@ var _Monsters = {
         "_id": 51001,
         "KingdomID": 5,
         "ClassID": 10510,
-        "Name": "海乱鬼·雷騰",
+        "Name": "Kairagi: Dancing Thunder",
         "Title": [
-            "海乱鬼·雷騰"
+            "Kairagi: Dancing Thunder"
         ],
-        "Desc": "堕ちた浪人。\\n高い武道の精神を持っていたが、様々な原因で使い物にならず、自暴自棄になり悪の道を歩み出した。何百年も前に失われたはずの惟神技術によって製造された符を使い、刀剣に雷霆の力を付与している。",
+        "Desc": "Samurai who have fallen into banditry.\nThey possess highly advanced martial art skills but found no use for them for various reasons. Out of desperation, they have fallen onto the path of evil. They use paper seals, created from a Kamuna art that has been lost for centuries, to infuse their blades with the power of lightning.",
         "Color": "Elec",
         "HP": 2.4,
         "HPCurve": 2,
@@ -12470,11 +12470,11 @@ var _Monsters = {
         "_id": 51002,
         "KingdomID": 5,
         "ClassID": 10510,
-        "Name": "海乱鬼·炎威",
+        "Name": "Kairagi: Fiery Might",
         "Title": [
-            "海乱鬼·炎威"
+            "Kairagi: Fiery Might"
         ],
-        "Desc": "堕ちた浪人。\\n物心が付いた頃から武術を身につけていたが、様々な理由から主君に仕える機会を失くし、正しい道から外れて悪の道に染まった。刃はただの鋼鉄のように冷たいものではなく、怨恨に満ちた憤怒の炎で燃えていた——これは、失われた惟神技術によって製造された符で、刃に炎を付与している。",
+        "Desc": "Samurai who have fallen into banditry.\nThey practiced martial arts since they were young, but lost the opportunity to serve the people due to certain reasons and turned from the righteous path. Their blade's edges are not cold like ordinary steel, but instead burn with a bitter flame. They seem to have used paper seals, created from a lost Kamuna art, to set their blades afire.",
         "Color": "Fire",
         "HP": 2.4,
         "HPCurve": 2,
@@ -12513,9 +12513,9 @@ var _Monsters = {
         "_id": 51003,
         "KingdomID": 8,
         "ClassID": 11001,
-        "Name": "「公義」",
+        "Name": "Masanori",
         "Title": [
-            "海乱鬼·雷騰"
+            "Kairagi: Dancing Thunder"
         ],
         "Color": "Elec",
         "HP": 3.0,
@@ -12545,9 +12545,9 @@ var _Monsters = {
         "_id": 51004,
         "KingdomID": 8,
         "ClassID": 11001,
-        "Name": "「公義」",
+        "Name": "Midnight Masanori",
         "Title": [
-            "海乱鬼·雷騰"
+            "Kairagi: Dancing Thunder"
         ],
         "Color": "Elec",
         "HP": 5.4,
@@ -12577,9 +12577,9 @@ var _Monsters = {
         "_id": 51101,
         "KingdomID": 5,
         "ClassID": 10511,
-        "Name": "風の魔鳶を操りしハンター",
+        "Name": "Spirit of Omen: Stone Drake",
         "Title": [
-            "風の魔鳶を操りしハンター"
+            "Spirit of Omen: Stone Drake"
         ],
         "Color": "Rock",
         "HP": 0.75,
@@ -12611,9 +12611,9 @@ var _Monsters = {
         "_id": 51102,
         "KingdomID": 5,
         "ClassID": 10511,
-        "Name": "雷鳴轟く素早き戦士",
+        "Name": "Spirit of Omen: Wind Glede",
         "Title": [
-            "雷鳴轟く素早き戦士"
+            "Spirit of Omen: Wind Glede"
         ],
         "Color": "Wind",
         "HP": 0.66,
@@ -12645,9 +12645,9 @@ var _Monsters = {
         "_id": 51103,
         "KingdomID": 5,
         "ClassID": 10511,
-        "Name": "悪霊·炎の魔蠍",
+        "Name": "Spirit of Omen: Pyro Scorpion",
         "Title": [
-            "悪霊·炎の魔蠍"
+            "Spirit of Omen: Pyro Scorpion"
         ],
         "Color": "Fire",
         "HP": 0.66,
@@ -12679,9 +12679,9 @@ var _Monsters = {
         "_id": 51104,
         "KingdomID": 5,
         "ClassID": 10511,
-        "Name": "悪霊·草の霊蛇",
+        "Name": "Spirit of Omen: Dendro Spirit-Serpent",
         "Title": [
-            "悪霊·草の霊蛇"
+            "Spirit of Omen: Dendro Spirit-Serpent"
         ],
         "Color": "Grass",
         "HP": 0.75,
@@ -12713,11 +12713,11 @@ var _Monsters = {
         "_id": 52101,
         "KingdomID": 5,
         "ClassID": 10521,
-        "Name": "エルマイト旅団·アックス",
+        "Name": "Eremite Axe Vanguard",
         "Title": [
-            "英樹"
+            "Martial Desert Descendant"
         ],
-        "Desc": "黄金のような砂漠より訪れし、まとまりのない傭兵集団の一員。報酬さえ貰えれば、どんな人物の下でも働く。\\n斧を振るう女戦士は、臆することなく乱闘のさなかに入っていき、戦友の為に戦機を作る。\\n砂漠の故郷で彼女たちは焚き火の傍に座り、砂の海に消えた、遠い昔の歌を奏でる。",
+        "Desc": "A member of a loosely-organized mercenary corps from the golden desert sands. Will work for anyone as long as the pay is good.\nThese ax-wielding ladies often wade into the slaughter without fear, creating openings for their comrades to capitalize on.\nThey will sometimes sit by the fireside in their sand-swept homeland and play songs that were lost in that golden sea.",
         "HP": 0.8,
         "HPCurve": 2,
         "ATK": 1.6,
@@ -12755,11 +12755,11 @@ var _Monsters = {
         "_id": 52102,
         "KingdomID": 5,
         "ClassID": 10521,
-        "Name": "エルマイト旅団·クロスボウ",
+        "Name": "Eremite Crossbow",
         "Title": [
-            "英樹"
+            "Martial Desert Descendant"
         ],
-        "Desc": "黄金のような砂漠より訪れし、まとまりのない傭兵集団の一員。報酬さえ貰えれば、どんな人物の下でも働く。\\n伝統的に、エルマイト旅団は弓で敵と戦うことが多かった。だが、教令院がバザールでクロスボウの購入を許可して以来、長年の練習が必要とされる弓を未だに使用しているのは誇り高き射手のみとなった。",
+        "Desc": "A member of a loosely-organized mercenary corps hailing from a place where the sands shine like gold. Will work for anyone as long as the pay is good.\nThe Eremite tradition is to use bows to engage their foes, but ever since the Akademiya permitted them to buy crossbows at the bazaars, only the proudest shooters would still use bows, which take many years of practice to master.",
         "HP": 0.6,
         "HPCurve": 2,
         "ATK": 2.0,
@@ -12797,11 +12797,11 @@ var _Monsters = {
         "_id": 52103,
         "KingdomID": 5,
         "ClassID": 10521,
-        "Name": "エルマイト旅団·ベクドコルバン",
+        "Name": "Eremite Revenbeak Halberdier",
         "Title": [
-            "英樹"
+            "Martial Desert Descendant"
         ],
-        "Desc": "黄金のような砂漠より訪れし、まとまりのない傭兵集団の一員。報酬さえ貰えれば、どんな人物の下でも働く。\\n「ベクドコルバン」という名の武器で戦う。昔、砂漠の神に仕える隠者が身分を象徴するものとして持っていたという伝説がある。しかし、この武器の真の名前は、広大な砂漠の中ですでに失われている。",
+        "Desc": "A member of a loosely-organized mercenary corps from the golden desert sands. Will work for anyone as long as the pay is good.\nThese warriors use Ravenbeak Halberds in battle. It is said that ascetics who served the deity of the desert would carry these halberds as symbols of their office. These weapons once had a true name, but it has long been lost to the desert sands.",
         "HP": 0.6,
         "HPCurve": 2,
         "ATK": 2.0,
@@ -12839,11 +12839,11 @@ var _Monsters = {
         "_id": 52104,
         "KingdomID": 5,
         "ClassID": 10521,
-        "Name": "エルマイト旅団·ラインブレイカー",
+        "Name": "Eremite Linebreaker",
         "Title": [
-            "英樹"
+            "Martial Desert Descendant"
         ],
-        "Desc": "黄金のような砂漠より訪れし、まとまりのない傭兵集団の一員。報酬さえ貰えれば、どんな人物の下でも働く。\\n独特なジャマダハルをその手に持つ武道家で、より強い相手を求めてエルマイト旅団に入団した。これは報酬のためというよりも、武芸の高みを追究するためである。",
+        "Desc": "A member of a loosely-organized mercenary corps from the golden desert sands. Will work for anyone as long as the pay is good.\nThis warrior wields a unique fist blade and joined the Eremites to seek out stronger foes. Rather than the pay, these warriors fight more to attain greater martial might.",
         "HP": 0.8,
         "HPCurve": 2,
         "ATK": 1.6,
@@ -12881,11 +12881,11 @@ var _Monsters = {
         "_id": 52105,
         "KingdomID": 5,
         "ClassID": 10521,
-        "Name": "エルマイト旅団·ソードダンサー",
+        "Name": "Eremite Sword-Dancer",
         "Title": [
-            "英樹"
+            "Martial Desert Descendant"
         ],
-        "Desc": "黄金のような砂漠より訪れし、まとまりのない傭兵集団の一員。報酬さえ貰えれば、どんな人物の下でも働く。\\nシャムシールを扱うのが得意な砂漠の戦士。今はなき文明から受け継がれたその技は、戦うためだけのものではない。そこから発展した剣舞も、各国で大人気の曲芸となったのだ。\\nこの大きな彎刀は、騎馬戦で使われていたらしい。",
+        "Desc": "A member of a loosely-organized mercenary corps from the golden desert sands. Will work for anyone as long as the pay is good.\nThis desert warrior wields a large curved blade in battle. The skills such fighters boast of have been passed down since the days when their now-lost civilization was still extant, and are not only techniques to be used in battle, but also serve well as a performing art popular in various lands.\nIt is said that this sword art was once practiced from horseback.",
         "HP": 0.8,
         "HPCurve": 2,
         "ATK": 1.6,
@@ -12923,11 +12923,11 @@ var _Monsters = {
         "_id": 53101,
         "KingdomID": 5,
         "ClassID": 10531,
-        "Name": "エルマイト旅団·サンドウォーター",
+        "Name": "Eremite Desert Clearwater",
         "Title": [
-            "金之助"
+            "Fluid Sword-Dancer"
         ],
-        "Desc": "黄金のような砂漠より訪れし、まとまりのない傭兵集団の一員。報酬さえ貰えれば、どんな人物の下でも働く。\\nグラヴェルの唄の古き夢に迷い込んだ少女は、任務執行中の殺し合いが趣味で、それこそが真に価値のある報酬だと思っている。この一族に生まれた女性は、砂漠を彷徨う亡霊に気に入られてしまうことが多く、そのせいで若くして死ぬという伝説がある。\\n使用する武器には不吉な悪霊が宿っており、危機的状況に陥った時にその悪霊が目覚める。敗者の慟哭だけが、その怒りを鎮められるが——その敗者が武器の主であるか、敵であるかは、全く関係ない。",
+        "Desc": "A member of a loosely-organized mercenary corps from the golden desert sands. Will work for anyone as long as the pay is good.\nA young lady lost in the ancient dream of the desert songs. To her, the thrill of bloody battle is her true reward. Legend has it that the women of this tribe are often afflicted by the wandering spirits of the desert, a condition that leads many of them to an early end. Perhaps this one can only be free of these apparitions when her blood is up in combat.\nAn ominous, fragmented spirit is sealed within the weapon she uses, awakening in moments of peril. Once it does, it can only be silenced by the cries of the vanquished — whether that be its wielder, or its wielder's foe.",
         "Color": "Water",
         "HP": 1.8,
         "HPCurve": 2,
@@ -12975,11 +12975,11 @@ var _Monsters = {
         "_id": 53102,
         "KingdomID": 5,
         "ClassID": 10531,
-        "Name": "エルマイト旅団·サンフロスト",
+        "Name": "Eremite Sunfrost",
         "Title": [
-            "善一郎"
+            "Frosty Mercenary"
         ],
-        "Desc": "黄金のような砂漠より訪れし、まとまりのない傭兵集団の一員。報酬さえ貰えれば、どんな人物の下でも働く。\\n責務と任務以外には全く興味がないプロの傭兵。「任務の遂行」が唯一の行動指針であり、傭兵市場でも最高レベルのギャラ。\\n使用する武器には不吉な悪霊が宿っており、危機的状況に陥った時にその悪霊が目覚める。敗者の慟哭だけが、その怒りを鎮められるが——その敗者が武器の主であるか、敵であるかは、全く関係ない。",
+        "Desc": "A member of a loosely-organized mercenary corps from the golden desert sands. Will work for anyone as long as the pay is good.\nA professional mercenary who cares about nothing outside of work and the mission at hand. To such people, their only game plan is to complete the mission, and their high asking prices on the market match that committment.\nAn ominous, fragmented spirit is sealed within the weapon they use, awakening in moments of peril. Once it does, it can only be silenced by the cries of the vanquished — whether that be its wielder, or its wielder's foe.",
         "Color": "Ice",
         "HP": 1.8,
         "HPCurve": 2,
@@ -13027,11 +13027,11 @@ var _Monsters = {
         "_id": 53103,
         "KingdomID": 5,
         "ClassID": 10531,
-        "Name": "エルマイト旅団·デイサンダー",
+        "Name": "Eremite Daythunder",
         "Title": [
-            "武術を生業とする砂の遺民"
+            "Thunderclap Warrior"
         ],
-        "Desc": "黄金のような砂漠より訪れし、まとまりのない傭兵集団の一員。報酬さえ貰えれば、どんな人物の下でも働く。\\n戦うことを天職とする、真正の戦士部族の末裔。巨大な斧を軽々と振り回す野蛮なイメージとは裏腹に、この一族の戦士は、廃墟となった砂の都の古文と詩歌に精通している。\\n使用する武器には不吉な悪霊が宿っており、危機的状況に陥った時にその悪霊が目覚める。敗者の慟哭だけが、その怒りを鎮められるが——その敗者が武器の主であるか、敵であるかは、全く関係ない。",
+        "Desc": "A member of a loosely-organized mercenary corps from the golden desert sands. Will work for anyone as long as the pay is good.\nA true scion of a warrior tribe, such warriors see battle as their ordained purpose, and unlike some barbarian who wields a large ax with ease, these tribespeople are also quite well-versed in the lore and songs of the desert ruins.\nAn ominous, fragmented spirit is sealed within the weapon they use, awakening in moments of peril. Once it does, it can only be silenced by the cries of the vanquished — whether that be its wielder, or its wielder's foe.",
         "Color": "Elec",
         "HP": 2.0,
         "HPCurve": 2,
@@ -13079,11 +13079,11 @@ var _Monsters = {
         "_id": 54101,
         "KingdomID": 5,
         "ClassID": 10541,
-        "Name": "エルマイト旅団·ストーンエンチャンター",
+        "Name": "Eremite Stone Enchanter",
         "Title": [
-            "凍てつくように清冷なる傭兵"
+            "Servant of the Stone Drake"
         ],
-        "Desc": "砂漠より訪れし、まとまりのない傭兵集団の一員。報酬さえ貰えれば、どんな人物の下でも働く。\\n古代、この重装戦士は烈日の君王が最も信頼する護衛であった。そのためか、彼らは今でも太陽のような金色の輝きを放つ。\\n使用する武器には不吉な悪霊が宿っており、危機的状況に陥った時にその悪霊が目覚める。敗者の慟哭だけが、その怒りを鎮められるが——その敗者が武器の主であるか、敵であるかは、全く関係ない。",
+        "Desc": "A person hailing from the loosely-organized mercenary bands of the desert. Will work for anyone as long as the pay is good.\nIn ancient days, these heavily-equipped warriors were the domain of the personal, trusted guards of the Lord of the Blazing Sun. It is perhaps on this account that they gleam like the golden sun itself to this day.\nOminous, fragmented spirits are sealed within the weapons they use, awakening in moments of peril. Once these weapons awaken, they can only be silenced by the cries of the vanquished — whether that be their wielders or their wielders' foes.",
         "Color": "Rock",
         "HP": 2.5,
         "HPCurve": 2,
@@ -13135,11 +13135,11 @@ var _Monsters = {
         "_id": 54102,
         "KingdomID": 5,
         "ClassID": 10541,
-        "Name": "エルマイト旅団·ゲイルハンター",
+        "Name": "Eremite Galehunter",
         "Title": [
-            "泉のように躍動するソードダンサー"
+            "Retainer of the Wind Glede"
         ],
-        "Desc": "砂漠より訪れし、まとまりのない傭兵集団の一員。報酬さえ貰えれば、どんな人物の下でも働く。\\nクロスボウが広く普及したため、現在エルマイト部族は最も手練れの戦士しか長弓を使って戦わない。彼女たちは両目になどは頼らず、ただ風砂の流れる音で敵の在り処を感じ取る。\\n使用する武器には不吉な悪霊が宿っており、危機的状況に陥った時にその悪霊が目覚める。敗者の慟哭だけが、その怒りを鎮められるが——その敗者が武器の主であるか、敵であるかは、全く関係ない。",
+        "Desc": "A person hailing from the loosely-organized mercenary bands of the desert. Will work for anyone as long as the pay is good.\nIn this age where crossbows are in widespread use, only the most experienced of Eremite warriors know how to use a longbow in battle. They do not even need their eyes — merely their ears with which they sense the flow of wind and sand alike — to judge the location of their foes.\nOminous, fragmented spirits are sealed within the weapons they use, awakening in moments of peril. Once these weapons awaken, they can only be silenced by the cries of the vanquished — whether that be their wielders or their wielders' foes.",
         "Color": "Wind",
         "HP": 2.2,
         "HPCurve": 2,
@@ -13191,11 +13191,11 @@ var _Monsters = {
         "_id": 54103,
         "KingdomID": 5,
         "ClassID": 10541,
-        "Name": "エルマイト旅団·サンドロアマスター",
+        "Name": "Eremite Scorching Loremaster",
         "Title": [
-            "悪霊·岩の魔蜥"
+            "Augury of the Foretold Flame"
         ],
-        "Desc": "砂漠より訪れし、まとまりのない傭兵集団の一員。報酬さえ貰えれば、どんな人物の下でも働くが、砂海の根幹を忘れることはない。\\n文明が崩壊した後、砂漠の物語は風の中の灯火のように、雲の中の雨のように、口々に語り継がれる歌と秘史と一緒に受け継がれていった。だが、伝承の過程で多くの物語が変化し、また多くの物語が失われた。\\n「エルマイト旅団」とは、無知あるいは軽蔑から砂海の数多の部族を区別しない、よそ者が使う彼らへの総称である。エルマイト旅団と呼ばれる者の中の多くは、既に砂漠の物語を忘れている。そして、今でも多くの物語を覚えている者は、体に流れる砂漠の血筋を裏切りはしない。",
+        "Desc": "A person hailing from the loosely-organized mercenary bands of the desert. Even though they will work for anyone as long as the pay is good, they will never forget their roots in the Great Red Sand.\nAfter the collapse of its civilizations, the stories of the desert were passed down generation after generation in oral tradition just like the sparks in the wind and the rain in the clouds. As time passed, some stories were lost while others survived, albeit with significant changes.\n\"The Eremites\" is the umbrella term given to the tribes of the desert by those too ignorant or disdainful to learn the tribes' myriad differences. Within those referred to as the Eremites, many have also indeed already forgotten the tales of the desert. Fear not, however, for those who still remember will never betray the spirit of the sands yet flowing through their veins.",
         "Color": "Fire",
         "HP": 2.2,
         "HPCurve": 2,
@@ -13247,11 +13247,11 @@ var _Monsters = {
         "_id": 54104,
         "KingdomID": 5,
         "ClassID": 10541,
-        "Name": "エルマイト旅団·フローラルリングダンサー",
+        "Name": "Eremite Floral Ring-Dancer",
         "Title": [
-            "悪霊·炎の魔蠍"
+            "Ring-Bladed Snake-Dancer"
         ],
-        "Desc": "砂漠より訪れし、まとまりのない傭兵集団の一員。報酬さえ貰えれば、どんな人物の下でも働く。\\n砂の民には音楽と舞踏の伝統がある。最初は神への礼賛。それから王の歓心を買うための演武と戦闘の技術となった。砂漠の伝説によると、寝所や高い塔で王を暗殺した舞姫がいた。彼らの神と王都が流砂に沈んだ今でも、踊り子の記憶は変わらず民族の血筋に刻まれている。\\n使用する武器には不吉な悪霊が宿っており、危機的状況に陥った時にその悪霊が目覚める。敗者の慟哭だけが、その怒りを鎮められるが——その敗者が武器の主であるか、敵であるかは、全く関係ない。",
+        "Desc": "A person hailing from the loosely-organized mercenary bands of the desert. They will work for anyone as long as the pay is good.\nThe children of the desert have a rich tradition of song and dance. Originally used to praise and serve the gods, the crafts were later adapted for battle and the seduction of kings. Many tales of the sands feature dancers who murdered kings relaxed in their beds or standing atop high towers. Even though all such gods and kings have now faded into the flowing sands, the memory of dance yet persists in the desert-dwellers' veins.\nOminous, fragmented spirits are sealed within the weapons they use, awakening in moments of peril. Once these weapons awaken, they can only be silenced by the cries of the vanquished — whether that be their wielders or their wielders' foes.",
         "Color": "Grass",
         "HP": 2.5,
         "HPCurve": 2,
@@ -13303,11 +13303,11 @@ var _Monsters = {
         "_id": 60101,
         "KingdomID": 6,
         "ClassID": 10601,
-        "Name": "トリックフラワー·氷",
+        "Name": "Cryo Whopperflower",
         "Title": [
-            "漂う元素の精霊"
+            "Opportunistic Mimetic Plant"
         ],
-        "Desc": "神出鬼没な擬態植物の魔物。氷元素を利用して戦う。\\n土の中に隠れて獲物を獲る習性がある。時間と養分さえ足りれば、巨大な急凍樹になる可能性もある…",
+        "Desc": "A mimetic plant monster that appears out of nowhere and uses Cryo in combat.\nThese plants lurk under the surface and ambush unsuspecting prey. With the passage of years, sufficient nutrition, and the right environment, it could even take root somewhere and grow into a giant Cryo Regisvine...",
         "Color": "Ice",
         "HP": 3.0,
         "HPCurve": 1,
@@ -13359,11 +13359,11 @@ var _Monsters = {
         "_id": 60102,
         "KingdomID": 6,
         "ClassID": 10601,
-        "Name": "トリックフラワー·炎",
+        "Name": "Pyro Whopperflower",
         "Title": [
-            "漂う元素の精霊"
+            "Opportunistic Mimetic Plant"
         ],
-        "Desc": "神出鬼没な擬態植物の魔物。炎元素を利用して戦う。\\nテイワットでは、元素に取り憑かれた植物が存在する。故に知性を持たされた。その割に、養分に対する欲求も伸び続けている…",
+        "Desc": "A mimetic plant monster that attacks without warning and uses Pyro to hunt its prey.\nThe world of Teyvat plays host to plants infused with the elements. Having gained a measure of intellect, their \"nutritional needs\" have also greatly increased...",
         "Color": "Fire",
         "HP": 3.0,
         "HPCurve": 1,
@@ -13415,11 +13415,11 @@ var _Monsters = {
         "_id": 60103,
         "KingdomID": 6,
         "ClassID": 10601,
-        "Name": "トリックフラワー·雷",
+        "Name": "Electro Whopperflower",
         "Title": [
-            "漂う元素の精霊"
+            "Opportunistic Mimetic Plant"
         ],
-        "Desc": "元気満々な擬態植物の魔物。雷元素で獲物を攻撃する。\\n元素エネルギーが満タンになると、花冠から強力な電流を放つ。そのため、これを他の用途に利用しようとする学者も存在し…",
+        "Desc": "Energetic mimetic Plant monsters that use Electro to attack their prey.\nWhen fully-charged with Electro energy, they can unleash a strong electric current from their crowns. As such, some researchers have tried to apply them in other areas...",
         "Color": "Elec",
         "HP": 3.0,
         "HPCurve": 1,
@@ -13471,13 +13471,13 @@ var _Monsters = {
         "_id": 60201,
         "KingdomID": 6,
         "ClassID": 10602,
-        "Name": "急凍樹",
+        "Name": "Cryo Regisvine",
         "Title": [
-            "慌ただしい純粋な元素",
-            "隙間を狙う擬態植物",
-            "極寒の氷の花"
+            "Evercold Iceflower",
+            "Giant Frostbreath Calamus",
+            "Silent Frost Bloom"
         ],
-        "Desc": "地脈の中の霜雪が藤に付着してできた魔物。\\n研究によると、植物は世界の器官のように、元素の流れを調和している。地表に出ると、その結晶は霧氷花、トリックフラワーなどの元素エネルギーに満ちた植物になる。\\nこのような特定の環境で育った特定の植物は、長い年月の中で、急凍樹のように凶暴な魔物になるかもしれない…",
+        "Desc": "A monster formed from a vine that was imbued with the essence of biting frost within the ley lines.\nSome studies suggest that plants are like the organs of the world, harmonizing the turbulent elemental energies of the ley lines. Concrete examples of this phenomena are Mist Flowers, Whopperflowers, and the like, which brim over with elemental energy.\nIn certain circumstances, certain plants will turn into creatures of monstrous size and intent — such as the Cryo Regisvines — in the course of many years.",
         "Color": "Ice",
         "HP": 7.0,
         "HPCurve": 1,
@@ -13518,13 +13518,13 @@ var _Monsters = {
         "_id": 60202,
         "KingdomID": 6,
         "ClassID": 10602,
-        "Name": "爆炎樹",
+        "Name": "Pyro Regisvine",
         "Title": [
-            "氷霜を吐く巨大な藤",
-            "静かに咲いている霜花",
-            "満開の炎の花"
+            "Raging Fireflower",
+            "Giant Everblaze Calamus",
+            "Flickering Blaze Bloom"
         ],
-        "Desc": "地脈の中で流れている上古の炎を吸収した巨大な藤。\\n消えることのない怒りの炎のような植物。\\n「元素」には感情と願いが秘められていると、詩人や歌手、さらに一部の学者までそう思っている。もしそれが本当なら、燃え続ける爆炎樹は一体どんな感情を持ち、大地の束縛から逃げようと足掻いているのだろう…",
+        "Desc": "A giant vine that has absorbed the ancient flame that rages within the ley lines.\nIt is restless as if filled with endless fury.\nPoets, bards, and even some academics believe that elements also contain emotions and hopes. If this is true, then one can only wonder what emotions cause the Pyro Regisvine to burn eternally, writhing like one longing to be free of the confines of the earth...",
         "Color": "Fire",
         "HP": 7.0,
         "HPCurve": 1,
@@ -13565,13 +13565,13 @@ var _Monsters = {
         "_id": 60203,
         "KingdomID": 6,
         "ClassID": 10602,
-        "Name": "迅電樹",
+        "Name": "Electro Regisvine",
         "Title": [
-            "常に燃えている巨大な藤",
-            "揺らめく灼熱の火花",
-            "震霆の雷の花"
+            "Mournful Rumbleflower",
+            "Giant Sparksurge Calamus",
+            "Thunderous Blast Bloom"
         ],
-        "Desc": "地脈に流れる高圧電流を吸い取る、巨大なツル草の魔物。\\n樹冠からは、大地の怒りを発散させるように、次々と電気を放出する。\\nかつて妙論派の学者たちは、迅電樹の周りに複雑な電気回路を配列すれば、そこから得た電気を街まで送り、使うことができるだろうと提唱した。しかしこの計画に素論派の学者たちは猛反対し、電気を使うことの危険性を証明するために10匹のキノシシを犠牲にした。",
+        "Desc": "A huge vine that has morphed into a monster through the conduction of high-voltage currents through the Ley Lines.\nElectricity surges constantly from its canopy like the unending rage of the earth itself.\nKshahrewar researchers once submitted that a complex circuit matrix might be set up around this creature to carry electrical energy to the city for use there. This plan was stridently opposed by scholars from Spantamad, who sacrificed 10 Shroomboars to drive home the point about the dangers of utilizing electricity.",
         "Color": "Elec",
         "HP": 7.0,
         "HPCurve": 1,
@@ -13612,11 +13612,11 @@ var _Monsters = {
         "_id": 60301,
         "KingdomID": 6,
         "ClassID": 10603,
-        "Name": "ベビーヴィシャップ·岩",
+        "Name": "Geovishap Hatchling",
         "Title": [
-            "烈焔と史詩を紡ぐ神託"
+            "A Hatchling Dreaming of Dragonhood"
         ],
-        "Desc": "岩性質の硬い甲羅を持つ小型ヴィシャップ。\\n動きが非常に機敏であり、侮ってはいけない相手である。スメール教令院の研究によると、たとえ幼獣もいずれ「龍」になれる素質を持っている。天災や害敵に遭わない限り、いつか幼獣も山を揺るがす巨大な魔物になれるだろう。",
+        "Desc": "A young vishap with a hard Geo exoskeleton.\nVishaps are exceptionally agile creatures that one would be wise not to underestimate in battle. Experts from Sumeru Akademiya believe that they become dragons when fully grown. By avoiding predators and natural disasters, perhaps they can even live long enough to become formidable beasts that reign over entire mountains.",
         "Color": "Rock",
         "HP": 3.0,
         "HPCurve": 1,
@@ -13656,11 +13656,11 @@ var _Monsters = {
         "_id": 60401,
         "KingdomID": 6,
         "ClassID": 10603,
-        "Name": "ヴィシャップ·岩",
+        "Name": "Hydro Geovishap",
         "Title": [
-            "霊蛇と共に舞うチャクラムの武人"
+            "Rock-Hard Geo Beast"
         ],
-        "Desc": "成年の岩のヴィシャップ。\\n話によると、ベビーヴィシャップ·岩は長い年月を経験すると、自分を守る甲羅を脱ぎ、「ヴィシャップ·岩」に成長する。しかし、古くて偉大なる「エンシェントヴィシャップ·岩」も含め、彼らヴィシャップ·岩は長年山の下で休眠状態を保ち、動き始めたのは最近の事だ。故にこの説は、いまだ直接的な観測によって証明されていない。",
+        "Desc": "A mature Geovishap.\nIt is said that after many years have passed, Geovishap Hatchlings will shed the armor that originally protected them and become Geovishaps. However, these two and the older, greater Primo Geovishaps have spent many years hibernating under the mountains, and have only emerged and become active in recent times. As such, none can personally attest to having witnessed or recorded such a thing in person.",
         "UseCustomColorName": true,
         "HP": 8.0,
         "HPCurve": 1,
@@ -13709,11 +13709,11 @@ var _Monsters = {
         "_id": 60402,
         "KingdomID": 6,
         "ClassID": 10603,
-        "Name": "ヴィシャップ·岩",
+        "Name": "Pyro Geovishap",
         "Title": [
-            "霊蛇と共に舞うチャクラムの武人"
+            "Rock-Hard Geo Beast"
         ],
-        "Desc": "成年の岩のヴィシャップ。\\n話によると、ベビーヴィシャップ·岩は長い年月を経験すると、自分を守る甲羅を脱ぎ、「ヴィシャップ·岩」に成長する。しかし、古くて偉大なる「エンシェントヴィシャップ·岩」も含め、彼らヴィシャップ·岩は長年山の下で休眠状態を保ち、動き始めたのは最近の事だ。故にこの説は、いまだ直接的な観測によって証明されていない。",
+        "Desc": "A mature Geovishap.\nIt is said that after many years have passed, Geovishap Hatchlings will shed the armor that originally protected them and become Geovishaps. However, these two and the older, greater Primo Geovishaps have spent many years hibernating under the mountains, and have only emerged and become active in recent times. As such, none can personally attest to having witnessed or recorded such a thing in person.",
         "UseCustomColorName": true,
         "HP": 8.0,
         "HPCurve": 1,
@@ -13762,11 +13762,11 @@ var _Monsters = {
         "_id": 60403,
         "KingdomID": 6,
         "ClassID": 10603,
-        "Name": "ヴィシャップ·岩",
+        "Name": "Cryo Geovishap",
         "Title": [
-            "霊蛇と共に舞うチャクラムの武人"
+            "Rock-Hard Geo Beast"
         ],
-        "Desc": "成年の岩のヴィシャップ。\\n話によると、ベビーヴィシャップ·岩は長い年月を経験すると、自分を守る甲羅を脱ぎ、「ヴィシャップ·岩」に成長する。しかし、古くて偉大なる「エンシェントヴィシャップ·岩」も含め、彼らヴィシャップ·岩は長年山の下で休眠状態を保ち、動き始めたのは最近の事だ。故にこの説は、いまだ直接的な観測によって証明されていない。",
+        "Desc": "A mature Geovishap.\nIt is said that after many years have passed, Geovishap Hatchlings will shed the armor that originally protected them and become Geovishaps. However, these two and the older, greater Primo Geovishaps have spent many years hibernating under the mountains, and have only emerged and become active in recent times. As such, none can personally attest to having witnessed or recorded such a thing in person.",
         "UseCustomColorName": true,
         "HP": 8.0,
         "HPCurve": 1,
@@ -13815,11 +13815,11 @@ var _Monsters = {
         "_id": 60404,
         "KingdomID": 6,
         "ClassID": 10603,
-        "Name": "ヴィシャップ·岩",
+        "Name": "Electro Geovishap",
         "Title": [
-            "霊蛇と共に舞うチャクラムの武人"
+            "Rock-Hard Geo Beast"
         ],
-        "Desc": "成年の岩のヴィシャップ。\\n話によると、ベビーヴィシャップ·岩は長い年月を経験すると、自分を守る甲羅を脱ぎ、「ヴィシャップ·岩」に成長する。しかし、古くて偉大なる「エンシェントヴィシャップ·岩」も含め、彼らヴィシャップ·岩は長年山の下で休眠状態を保ち、動き始めたのは最近の事だ。故にこの説は、いまだ直接的な観測によって証明されていない。",
+        "Desc": "A mature Geovishap.\nIt is said that after many years have passed, Geovishap Hatchlings will shed the armor that originally protected them and become Geovishaps. However, these two and the older, greater Primo Geovishaps have spent many years hibernating under the mountains, and have only emerged and become active in recent times. As such, none can personally attest to having witnessed or recorded such a thing in person.",
         "UseCustomColorName": true,
         "HP": 8.0,
         "HPCurve": 1,
@@ -13868,7 +13868,7 @@ var _Monsters = {
         "_id": 60406,
         "KingdomID": 10,
         "ClassID": 11044,
-        "Name": "赤璋巡岳府君·移即",
+        "Name": "Ruler of the Chizhang Mountains: Yiji",
         "Title": [
             "Local Legend: Pyro Geovishap"
         ],
@@ -13903,7 +13903,7 @@ var _Monsters = {
         "_id": 60407,
         "KingdomID": 10,
         "ClassID": 11044,
-        "Name": "赤璋巡岳府君·天虞",
+        "Name": "Ruler of the Chizhang Mountains: Tianyu",
         "Title": [
             "Local Legend: Cryo Geovishap"
         ],
@@ -13938,7 +13938,7 @@ var _Monsters = {
         "_id": 60410,
         "KingdomID": 10,
         "ClassID": 11006,
-        "Name": "赤璋巡岳府君·移即",
+        "Name": "Ruler of the Chizhang Mountains: Yiji",
         "Title": [
             "Local Legend: Pyro Geovishap"
         ],
@@ -13973,7 +13973,7 @@ var _Monsters = {
         "_id": 60411,
         "KingdomID": 10,
         "ClassID": 11006,
-        "Name": "赤璋巡岳府君·天虞",
+        "Name": "Ruler of the Chizhang Mountains: Tianyu",
         "Title": [
             "Local Legend: Cryo Geovishap"
         ],
@@ -14008,12 +14008,12 @@ var _Monsters = {
         "_id": 60501,
         "KingdomID": 6,
         "ClassID": 10603,
-        "Name": "エンシェントヴィシャップ·岩",
+        "Name": "Hydro Primo Geovishap",
         "Title": [
-            "万般機巧·からくり剣豪",
-            "巨龍を夢見る幼獣"
+            "Geo Dragon Who Once Raged With the King",
+            "Long-Slumbering Earthshaker Dragon"
         ],
-        "Desc": "長い年月を経験し、偉大な力を持つ巨大なヴィシャップ·岩、元素の異変に適応することができる。\\n話によると、天穹の谷を滅ぼした「龍災」の後、「ヴィシャップ·岩」と「エンシェントヴィシャップ·岩」たちは大地に埋まり、復活のチャンスを待ち続けている…",
+        "Desc": "After many years, the awesomely powerful Primo Geovishaps grow accustomed to changes in their elemental environment.\nFolktales hold that after the great \"draconic calamity\" that led to the ruination of Tianqiu Valley, the overlord of the Geovishaps and Primo Geovishaps was imprisoned deep beneath the earth, and so too did they burrow into deep and unseen places, awaiting their chance to rise once more...",
         "UseCustomColorName": true,
         "HP": 30.0,
         "HPCurve": 1,
@@ -14056,12 +14056,12 @@ var _Monsters = {
         "_id": 60502,
         "KingdomID": 6,
         "ClassID": 10603,
-        "Name": "エンシェントヴィシャップ·岩",
+        "Name": "Pyro Primo Geovishap",
         "Title": [
-            "万般機巧·からくり剣豪",
-            "巨龍を夢見る幼獣"
+            "Geo Dragon Who Once Raged With the King",
+            "Long-Slumbering Earthshaker Dragon"
         ],
-        "Desc": "長い年月を経験し、偉大な力を持つ巨大なヴィシャップ·岩、元素の異変に適応することができる。\\n話によると、天穹の谷を滅ぼした「龍災」の後、「ヴィシャップ·岩」と「エンシェントヴィシャップ·岩」たちは大地に埋まり、復活のチャンスを待ち続けている…",
+        "Desc": "After many years, the awesomely powerful Primo Geovishaps grow accustomed to changes in their elemental environment.\nFolktales hold that after the great \"draconic calamity\" that led to the ruination of Tianqiu Valley, the overlord of the Geovishaps and Primo Geovishaps was imprisoned deep beneath the earth, and so too did they burrow into deep and unseen places, awaiting their chance to rise once more...",
         "UseCustomColorName": true,
         "HP": 30.0,
         "HPCurve": 1,
@@ -14104,12 +14104,12 @@ var _Monsters = {
         "_id": 60503,
         "KingdomID": 6,
         "ClassID": 10603,
-        "Name": "エンシェントヴィシャップ·岩",
+        "Name": "Cryo Primo Geovishap",
         "Title": [
-            "万般機巧·からくり剣豪",
-            "巨龍を夢見る幼獣"
+            "Geo Dragon Who Once Raged With the King",
+            "Long-Slumbering Earthshaker Dragon"
         ],
-        "Desc": "長い年月を経験し、偉大な力を持つ巨大なヴィシャップ·岩、元素の異変に適応することができる。\\n話によると、天穹の谷を滅ぼした「龍災」の後、「ヴィシャップ·岩」と「エンシェントヴィシャップ·岩」たちは大地に埋まり、復活のチャンスを待ち続けている…",
+        "Desc": "After many years, the awesomely powerful Primo Geovishaps grow accustomed to changes in their elemental environment.\nFolktales hold that after the great \"draconic calamity\" that led to the ruination of Tianqiu Valley, the overlord of the Geovishaps and Primo Geovishaps was imprisoned deep beneath the earth, and so too did they burrow into deep and unseen places, awaiting their chance to rise once more...",
         "UseCustomColorName": true,
         "HP": 30.0,
         "HPCurve": 1,
@@ -14152,12 +14152,12 @@ var _Monsters = {
         "_id": 60504,
         "KingdomID": 6,
         "ClassID": 10603,
-        "Name": "エンシェントヴィシャップ·岩",
+        "Name": "Electro Primo Geovishap",
         "Title": [
-            "万般機巧·からくり剣豪",
-            "巨龍を夢見る幼獣"
+            "Geo Dragon Who Once Raged With the King",
+            "Long-Slumbering Earthshaker Dragon"
         ],
-        "Desc": "長い年月を経験し、偉大な力を持つ巨大なヴィシャップ·岩、元素の異変に適応することができる。\\n話によると、天穹の谷を滅ぼした「龍災」の後、「ヴィシャップ·岩」と「エンシェントヴィシャップ·岩」たちは大地に埋まり、復活のチャンスを待ち続けている…",
+        "Desc": "After many years, the awesomely powerful Primo Geovishaps grow accustomed to changes in their elemental environment.\nFolktales hold that after the great \"draconic calamity\" that led to the ruination of Tianqiu Valley, the overlord of the Geovishaps and Primo Geovishaps was imprisoned deep beneath the earth, and so too did they burrow into deep and unseen places, awaiting their chance to rise once more...",
         "UseCustomColorName": true,
         "HP": 30.0,
         "HPCurve": 1,
@@ -14200,11 +14200,11 @@ var _Monsters = {
         "_id": 60506,
         "KingdomID": 6,
         "ClassID": 10605,
-        "Name": "アビサルヴィシャップ·原種",
+        "Name": "Primordial Bathysmal Vishap",
         "Title": [
-            "強固たる盤岩の猛獣"
+            "Deep Sea-Dwelling Beast"
         ],
-        "Desc": "海淵で生きるヴィシャップ。\\nかつて彼らは、深海を支配する種族であった——更に遠い昔には、龍がこの世界を支配していた。しかし、古の七王は天からの力に敗れ、次々に朽ちていった。\\n昨今では、海淵より離れた場所にヴィシャップが出現したとの噂がある。人の支配する世界に馴染めずとも、しかし世界は依然として彼らのものだ。",
+        "Desc": "A vishap that dwells deep beneath the abyssal depths.\nThey were once the dominant race in the depths — and indeed, dragons were the overlords of the whole world in an even more ancient age. But their former Seven Sovereigns were defeated by a power from the heavens, withering one by one.\nRecently, vishaps have appeared away from the depths. While they may have trouble assimilating in a world ruled by humans, this is still their world.",
         "Color": "Water",
         "HP": 4.0,
         "HPCurve": 2,
@@ -14244,11 +14244,11 @@ var _Monsters = {
         "_id": 60507,
         "KingdomID": 6,
         "ClassID": 10605,
-        "Name": "アビサルヴィシャップ·噛氷",
+        "Name": "Rimebiter Bathysmal Vishap",
         "Title": [
-            "珊瑚の守護者"
+            "Coral Defenders"
         ],
-        "Desc": "海淵で生きるヴィシャップ。環境に適応するため、氷元素の個体が現れた。\\nアリが性別や役割によって異なる形態を持つのと同様、人間の到来が紛争を引き起こした結果、アビサルヴィシャップは進化を始めた。これらのヴィシャップは、普通のアビサルヴィシャップよりもずっと強い。",
+        "Desc": "A vishap that dwells deep beneath the oceans. Due to certain social adaptations, it has manifested a form aligned with the Cryo element.\nThe coming of humans sparked a conflict and a resultant evolution within the Bathysmal Vishaps, just as ants might divide up labor and biological characteristics, thus appearing in different forms. These vishaps are stronger than their ordinary kin.",
         "Color": "Ice",
         "HP": 6.0,
         "HPCurve": 2,
@@ -14278,11 +14278,11 @@ var _Monsters = {
         "_id": 60508,
         "KingdomID": 6,
         "ClassID": 10605,
-        "Name": "アビサルヴィシャップ·吞雷",
+        "Name": "Bolteater Bathysmal Vishap",
         "Title": [
-            "珊瑚の守護者"
+            "Coral Defenders"
         ],
-        "Desc": "海淵で生きるヴィシャップ。環境に適応するため、雷元素の個体が現れた。\\n古の七王が衰えた後、新たな七王が次々に誕生した。しかし、アビサルヴィシャップは進化の過程で、種としての純粋さを失ってしまった。もう、彼らの群れから水の龍は誕生しない。予言では、新たな水の龍は人の姿で降臨すると言われている…\\n今や完全な力を取り戻した水の龍は、彼らを同族とみなす一方で、もう一つの種族と道を同じくしている。人との共存を選んだならば、「眷属」も人と密接に交流できるものを選ぶべきだと考えたからか、あるいは単純に彼女らのポテンシャルに気づいたからなのか。真相は定かではない。",
+        "Desc": "A vishap that dwells deep beneath the abyssal depths. Due to the social division of labor, it has manifested a form aligned with the Electro element.\nFollowing the demise of the Ancient Seven Sovereigns, a new generation of Sovereigns is presently being born. But now that the Bathysmal Vishaps have evolved in this manner, they have lost their purity. As such, the Dragon of Water will no longer be born from among their ranks. Prophecy holds that the new Dragon of Water will descend in the form of a human...\nThough the Dragons of Water that have returned to their complete form still see them as one of their own, they are closer to another race. Perhaps they figured that it is better to be closer to humans, since they chose to work with them, or perhaps they see their potential...",
         "Color": "Elec",
         "HP": 6.0,
         "HPCurve": 2,
@@ -14312,11 +14312,11 @@ var _Monsters = {
         "_id": 60509,
         "KingdomID": 6,
         "ClassID": 10605,
-        "Name": "アビサルヴィシャップの幼体·原種",
+        "Name": "Primordial Bathysmal Vishap Hatchling",
         "Title": [
-            "強固たる盤岩の猛獣"
+            "Deep Sea-Dwelling Beast"
         ],
-        "Desc": "海淵で生きるヴィシャップ。\\nかつて彼らは、深海を支配する種族であった——更に遠い昔には、龍がこの世界を支配していた。しかし、古の七王は天からの力に敗れ、次々に朽ちていった。\\n昨今では、海淵より離れた場所にヴィシャップが出現したとの噂がある。人の支配する世界に馴染めずとも、しかし世界は依然として彼らのものだ。",
+        "Desc": "A vishap that dwells deep beneath the abyssal depths.\nThey were once the dominant race in the depths — and indeed, dragons were the overlords of the whole world in an even more ancient age. But their former Seven Sovereigns were defeated by a power from the heavens, withering one by one.\nRecently, vishaps have appeared away from the depths. While they may have trouble assimilating in a world ruled by humans, this is still their world.",
         "Color": "Water",
         "HP": 2.0,
         "HPCurve": 2,
@@ -14356,11 +14356,11 @@ var _Monsters = {
         "_id": 60510,
         "KingdomID": 6,
         "ClassID": 10605,
-        "Name": "アビサルヴィシャップの幼体·噛氷",
+        "Name": "Rimebiter Bathysmal Vishap Hatchling",
         "Title": [
-            "強固たる盤岩の猛獣"
+            "Deep Sea-Dwelling Beast"
         ],
-        "Desc": "海淵で生きるヴィシャップ。環境に適応するため、氷元素の個体が現れた。\\nアリが性別や役割によって異なる形態を持つのと同様、人間の到来が紛争を引き起こした結果、アビサルヴィシャップは進化を始めた。これらのヴィシャップは、普通のアビサルヴィシャップよりもずっと強い。",
+        "Desc": "A vishap that dwells deep beneath the oceans. Due to certain social adaptations, it has manifested a form aligned with the Cryo element.\nThe coming of humans sparked a conflict and a resultant evolution within the Bathysmal Vishaps, just as ants might divide up labor and biological characteristics, thus appearing in different forms. These vishaps are stronger than their ordinary kin.",
         "Color": "Ice",
         "HP": 2.0,
         "HPCurve": 2,
@@ -14400,11 +14400,11 @@ var _Monsters = {
         "_id": 60511,
         "KingdomID": 6,
         "ClassID": 10605,
-        "Name": "アビサルヴィシャップの幼体·吞雷",
+        "Name": "Bolteater Bathysmal Vishap Hatchling",
         "Title": [
-            "強固たる盤岩の猛獣"
+            "Deep Sea-Dwelling Beast"
         ],
-        "Desc": "海淵で生きるヴィシャップ。環境に適応するため、雷元素の個体が現れた。\\n古の七王が衰えた後、新たな七王が次々に誕生した。しかし、アビサルヴィシャップは進化の過程で、種としての純粋さを失ってしまった。もう、彼らの群れから水の龍は誕生しない。予言では、新たな水の龍は人の姿で降臨すると言われている…\\n今や完全な力を取り戻した水の龍は、彼らを同族とみなす一方で、もう一つの種族と道を同じくしている。人との共存を選んだならば、「眷属」も人と密接に交流できるものを選ぶべきだと考えたからか、あるいは単純に彼女らのポテンシャルに気づいたからなのか。真相は定かではない。",
+        "Desc": "A vishap that dwells deep beneath the abyssal depths. Due to the social division of labor, it has manifested a form aligned with the Electro element.\nFollowing the demise of the Ancient Seven Sovereigns, a new generation of Sovereigns is presently being born. But now that the Bathysmal Vishaps have evolved in this manner, they have lost their purity. As such, the Dragon of Water will no longer be born from among their ranks. Prophecy holds that the new Dragon of Water will descend in the form of a human...\nThough the Dragons of Water that have returned to their complete form still see them as one of their own, they are closer to another race. Perhaps they figured that it is better to be closer to humans, since they chose to work with them, or perhaps they see their potential...",
         "Color": "Elec",
         "HP": 2.0,
         "HPCurve": 2,
@@ -14444,7 +14444,7 @@ var _Monsters = {
         "_id": 60512,
         "KingdomID": 10,
         "ClassID": 11046,
-        "Name": "シネアス",
+        "Name": "Cinius",
         "Title": [
             "Local Legend: Primordial Bathysmal Vishap"
         ],
@@ -14483,7 +14483,7 @@ var _Monsters = {
         "_id": 60513,
         "KingdomID": 10,
         "ClassID": 11006,
-        "Name": "シネアス",
+        "Name": "Local Legend: Cinius",
         "Title": [
             "Local Legend: Primordial Bathysmal Vishap"
         ],
@@ -14522,11 +14522,11 @@ var _Monsters = {
         "_id": 60601,
         "KingdomID": 6,
         "ClassID": 10606,
-        "Name": "雷蛍",
+        "Name": "Electro Cicin",
         "Title": [
-            "ファトゥス第四位"
+            "Zap-and-Tingle"
         ],
-        "Desc": "雷元素をわずかに導く小さな生き物。\\n他の蛍類と共に「飛蛍」と呼ばれる。力は小さいが、特定の環境下である程度ダメージを起こすことができる。",
+        "Desc": "Little creatures that can ever so slightly manipulate Electro.\nThey and other such creatures are known collectively as Cicins, and though they are individually weak, they can cause significant damage under the right circumstances.",
         "Color": "Elec",
         "HP": 0.5,
         "HPCurve": 1,
@@ -14555,11 +14555,11 @@ var _Monsters = {
         "_id": 60602,
         "KingdomID": 6,
         "ClassID": 10606,
-        "Name": "水蛍",
+        "Name": "Hydro Cicin",
         "Title": [
-            "真ん丸い元素の力"
+            "Slip-and-Slide"
         ],
-        "Desc": "水元素をわずかに導く小さな生き物。\\n他の蛍類と共に「飛蛍」と呼ばれる。「霧虚ろ草」という珍しい不思議な植物に懐く性質を使い、ファデュイの術師は飛蛍を使う戦い方を発明した。",
+        "Desc": "Little creatures that can ever so slightly manipulate Hydro.\nThey and other such creatures are known collectively as Cicins, and they truly adore the rare and wonderful Mist Grass plant. It is by exploiting this relationship that the Fatui Mages have sought to commandeer Cicins in battle.",
         "Color": "Water",
         "HP": 0.5,
         "HPCurve": 1,
@@ -14588,11 +14588,11 @@ var _Monsters = {
         "_id": 60603,
         "KingdomID": 6,
         "ClassID": 10606,
-        "Name": "氷蛍",
+        "Name": "Cryo Cicin",
         "Title": [
-            "ビリビリ"
+            "Chilly-and-Cold"
         ],
-        "Desc": "氷元素をわずかに導く小さな生き物。\\n他の蛍類と共に「飛蛍」と呼ばれる。力は小さいが、独特な移動方式で掠食者の攻撃を回避する。",
+        "Desc": "Little creatures that can ever so slightly manipulate Cryo.\nThey and other such creatures are known collectively as Cicins. They are individually very weak, but it is precisely because they are weak that they have evolved unique methods of movement that allow them to avoid predators.",
         "Color": "Ice",
         "HP": 0.5,
         "HPCurve": 1,
@@ -14621,11 +14621,11 @@ var _Monsters = {
         "_id": 60901,
         "KingdomID": 6,
         "ClassID": 10609,
-        "Name": "プカプカ水キノコン",
+        "Name": "Floating Hydro Fungus",
         "Title": [
-            "「龍王」と共に山岳を揺るがした岩龍"
+            "Spores Float, So Do Fungi Float Too?"
         ],
-        "Desc": "一定の知能を有する胞子生物。とても高い環境適応能力を持っている。\\n聞いた話によると、とても不味いらしい。しかしこのようなキノコンは水分を豊富に含んでいるため、非常時には水源にもなる…",
+        "Desc": "A spore organism of some intelligence. It possesses extreme adaptability.\nIt is said that it tastes awful. However, such fungi have lots of moisture within them, and so can be used as an emergency water source...",
         "Color": "Water",
         "HP": 0.5,
         "HPCurve": 2,
@@ -14683,11 +14683,11 @@ var _Monsters = {
         "_id": 60902,
         "KingdomID": 6,
         "ClassID": 10609,
-        "Name": "プカプカ草キノコン",
+        "Name": "Floating Dendro Fungus",
         "Title": [
-            "「龍王」と共に山岳を揺るがした岩龍"
+            "Spores Float, So Do Fungi Float Too?"
         ],
-        "Desc": "一定の知能を有する胞子生物。とても高い環境適応能力を持っている。\\nかつて、とある学者はこの生物を草フライムの一種であると断言したことがある。しかし批判された末に彼は言葉を変え、それは「文学的」な表現に過ぎないと主張した。",
+        "Desc": "A spore organism of some intelligence. It possesses extreme adaptability.\nA researcher once said that these are some species of Dendro Specter. After this view was criticized, he changed his tack, claiming that this was just a literary turn of phrase.",
         "Color": "Grass",
         "HP": 0.5,
         "HPCurve": 2,
@@ -14744,11 +14744,11 @@ var _Monsters = {
         "_id": 60903,
         "KingdomID": 6,
         "ClassID": 10609,
-        "Name": "プカプカ風キノコン",
+        "Name": "Floating Anemo Fungus",
         "Title": [
-            "「龍王」と共に山岳を揺るがした岩龍"
+            "Spores Float, So Do Fungi Float Too?"
         ],
-        "Desc": "一定の知能を有する胞子生物。とても高い環境適応能力を持っている。\\n決して小さくはないカサを持つが、このカサ状組織の中は空であるため、食材として利用するのは難しい。",
+        "Desc": "A spore organism of some intelligence. It possesses extreme adaptability.\nThis mushroom may have a sizable cap, but the umbrella-shaped structure is in fact hollow, and thus does not make for a particularly good meal.",
         "Color": "Wind",
         "HP": 0.5,
         "HPCurve": 2,
@@ -14806,11 +14806,11 @@ var _Monsters = {
         "_id": 60904,
         "KingdomID": 6,
         "ClassID": 10609,
-        "Name": "グルグル雷キノコン",
+        "Name": "Whirling Electro Fungus",
         "Title": [
-            "長き眠りから目覚めた動地の龍"
+            "Spin to Win"
         ],
-        "Desc": "一定の知能を有する胞子生物。とても高い環境適応能力を持っている。\\nとある研究によると、この類のキノコンに流れる電流の方向は、時間の経過に合わせて周期的に変化するらしい。この特性の研究がさらに発展すれば、より広い用途に利用できるかもしれない…",
+        "Desc": "A spore organism of some intelligence. It possesses extreme adaptability.\nResearch has shown that this sort of fungal beast's internal electric current will change periodically. If further developed, perhaps this study may give rise to a wide range of uses...",
         "Color": "Elec",
         "HP": 0.5,
         "HPCurve": 2,
@@ -14868,11 +14868,11 @@ var _Monsters = {
         "_id": 60905,
         "KingdomID": 6,
         "ClassID": 10609,
-        "Name": "グルグル氷キノコン",
+        "Name": "Whirling Cryo Fungus",
         "Title": [
-            "長き眠りから目覚めた動地の龍"
+            "Spin to Win"
         ],
-        "Desc": "一定の知能を有する胞子生物。とても高い環境適応能力を持っている。\\n氷で冷やしてもキノコンは美味しくならない。しかし、少なくとも暑さをしのぐ効果くらいはある。",
+        "Desc": "A spore organism of some intelligence. It possesses extreme adaptability.\nPutting Fungi on ice does not make them taste any better, but it does at least help with relieving the heat.",
         "Color": "Ice",
         "HP": 0.5,
         "HPCurve": 2,
@@ -14930,11 +14930,11 @@ var _Monsters = {
         "_id": 60906,
         "KingdomID": 6,
         "ClassID": 10609,
-        "Name": "グルグル炎キノコン",
+        "Name": "Whirling Pyro Fungus",
         "Title": [
-            "長き眠りから目覚めた動地の龍"
+            "Spin to Win"
         ],
-        "Desc": "一定の知能を有する胞子生物。とても高い環境適応能力を持っている。\\n豊富な炎元素を内包しており、乾燥する季節には山火事を引き起こす。森にとっては非常に危険な侵襲種である。",
+        "Desc": "A spore organism of some intelligence. It possesses extreme adaptability.\nDue to the abundant amount of Pyro these creatures contain, they have a tendency to cause forest fires during dry seasons, and thus are considered a dangerous invasive species to the forest.",
         "Color": "Fire",
         "HP": 0.5,
         "HPCurve": 2,
@@ -14992,11 +14992,11 @@ var _Monsters = {
         "_id": 60907,
         "KingdomID": 6,
         "ClassID": 10609,
-        "Name": "ボヨヨン炎キノコン",
+        "Name": "Stretchy Pyro Fungus",
         "Title": [
-            "深海に潜伏する水生猛獣"
+            "Super Elastic"
         ],
-        "Desc": "一定の知能を有する胞子生物。とても高い環境適応能力を持っている。\\n怒りっぽい性格に見えるが、実はとてもやさしい。近寄り過ぎなければ、安全面の心配はしなくて済むかも？",
+        "Desc": "A spore organism of some intelligence. It possesses extreme adaptability.\nThis creature only looks explosive — it is, in fact, a most gentle soul, so long as you don't get too close...",
         "Color": "Fire",
         "HP": 0.5,
         "HPCurve": 2,
@@ -15054,11 +15054,11 @@ var _Monsters = {
         "_id": 60908,
         "KingdomID": 6,
         "ClassID": 10609,
-        "Name": "ボヨヨン風キノコン",
+        "Name": "Stretchy Anemo Fungus",
         "Title": [
-            "深海に潜伏する水生猛獣"
+            "Super Elastic"
         ],
-        "Desc": "一定の知能を有する胞子生物。とても高い環境適応能力を持っている。\\n伸びる体で素早く栄養を吸収するキノコン。傘のような形は、風の流れに応じて回転する。",
+        "Desc": "A spore organism of some intelligence. It possesses extreme adaptability.\nThis mushroom quickly absorbs nutrients through its extended column, and its umbrella-shaped cap turns where the wind's flow carries it.",
         "Color": "Wind",
         "HP": 0.5,
         "HPCurve": 2,
@@ -15116,11 +15116,11 @@ var _Monsters = {
         "_id": 60909,
         "KingdomID": 6,
         "ClassID": 10609,
-        "Name": "ボヨヨン岩キノコン",
+        "Name": "Stretchy Geo Fungus",
         "Title": [
-            "深海に潜伏する水生猛獣"
+            "Super Elastic"
         ],
-        "Desc": "一定の知能を有する胞子生物。とても高い環境適応能力を持っている。\\n岩元素がカサに凝縮し、硬い殻を形成している。重い頭を振り回すために、きっと体の構造も他の同類よりもぎっしりしているのだろう。",
+        "Desc": "A spore organism of some intelligence. It possesses extreme adaptability.\nThese shrooms' caps have hard outer layers derived from concretions of Geo energy. Its bodily structure is also quite likely to be denser than others of its kind so as to withstand the heavy weight of its cap.",
         "Color": "Rock",
         "HP": 0.5,
         "HPCurve": 2,
@@ -15178,11 +15178,11 @@ var _Monsters = {
         "_id": 60910,
         "KingdomID": 6,
         "ClassID": 10609,
-        "Name": "ボヨヨン雷キノコン",
+        "Name": "Stretchy Electro Fungus",
         "Title": [
-            "深海に潜伏する水生猛獣"
+            "Super Elastic"
         ],
-        "Desc": "一定の知能を有する胞子生物。とても高い環境適応能力を持っている。\\n他のキノコンとは異なり、カサの他に発光する触角が生えている。危険に遭遇すると、小さな電気の球を出して自分を守る。",
+        "Desc": "A spore organism of some intelligence. It possesses extreme adaptability.\nUnlike other Fungi, this creature possesses a cap with a luminous tendril sticking out of it. When in danger, it will release small electric orbs as a form of self-defense.",
         "Color": "Elec",
         "HP": 0.5,
         "HPCurve": 2,
@@ -15240,11 +15240,11 @@ var _Monsters = {
         "_id": 61001,
         "KingdomID": 6,
         "ClassID": 10610,
-        "Name": "滄流·聖骸ツノワニ",
+        "Name": "Consecrated Horned Crocodile",
         "Title": [
-            "偉大なる命を蝕む炎の獣"
+            "The Surging One, Devourer of the Mighty"
         ],
-        "Desc": "偉大なる生命体を蝕むことで歪み、変異を起こした爬虫類。\\nその威厳ある姿を持つ猛獣は、時に人々より畏敬の念を抱かれ、偉大なる力の化身だと見なされる。そして、その印象を借りることで、自らの力を引き立てるために使われることもある。しかし、真に「偉大なる力」を体に取り入れた獣の多くは、落命の結末を迎えることになる。その中の限られた存在だけが新たな姿を得て、進化を遂げるのだ。",
+        "Desc": "A reptile that has mutated after feeding from greater lifeforms.\nMajestic beasts are sometimes revered by human beings as the embodiment of a greater power, their visages turned to analogy to feed in reference to a person, feeding their ego. However, the majority of beasts that have absorbed the \"greater power\" were slain by the overwhelming nature of the power itself. Only a few among their number evolved new forms.",
         "Color": "Water",
         "HP": 3.5,
         "HPCurve": 2,
@@ -15290,11 +15290,11 @@ var _Monsters = {
         "_id": 61002,
         "KingdomID": 6,
         "ClassID": 10610,
-        "Name": "狂蔓·聖骸牙獣",
+        "Name": "Consecrated Fanged Beast",
         "Title": [
-            "偉大なる命を蝕む雷の獣"
+            "The Lush One, Devourer of the Mighty"
         ],
-        "Desc": "偉大なる生命体を蝕むことで歪み、変異を起こした捕食者。\\n弱肉強食こそ自然の摂理であるが、愛玩動物と聖骸獣はその例外である。人の餌も、腐敗することのない遺骸も、その裏に意志があるかどうかにかかわらず、本質は罠だ。最強たる存在の贈り物を貪ることの代償は、檻に閉じ込められることよりもずっと悲惨なものである。",
+        "Desc": "A predator that has mutated after feeding from greater lifeforms.\nSurvival of the fittest is written in the law of nature. But pets and Consecrated Beasts are exceptions. Human beings' baits and the remains of immortal beings are essentially deliberate or unintentional traps. The price of coveting the gift of the strongest is much more painful than being locked in a cage.",
         "Color": "Grass",
         "HP": 3.5,
         "HPCurve": 2,
@@ -15340,11 +15340,11 @@ var _Monsters = {
         "_id": 61003,
         "KingdomID": 6,
         "ClassID": 10610,
-        "Name": "赤炎·聖骸赤鷲",
+        "Name": "Consecrated Red Vulture",
         "Title": [
-            "愛されし菌類の王者"
+            "The Burning One, Devourer of the Mighty"
         ],
-        "Desc": "偉大なる生命体を蝕むことで歪み、変異を起こした腐肉食猛禽類。\\n聖骸獣が飲み込んだ死骸の中には、永遠に静寂へと沈まない意志が常に存在している。これらの意志と力によって、聖骸獣もまた無限の殺戮と亡骸を求めてしまう。",
+        "Desc": "A scavenging bird of prey that has mutated after feeding from greater lifeforms.\nThe greater lifeforms devoured by Consecrated Beasts often have nigh-immortal consciousness that can never be fully silenced or eradicated. The very power and consciousness gained by Consecrated Beasts devouring these lifeforms will, in turn, drive them to seek more violence and carrion.",
         "Color": "Fire",
         "HP": 3.5,
         "HPCurve": 2,
@@ -15432,11 +15432,11 @@ var _Monsters = {
         "_id": 61004,
         "KingdomID": 6,
         "ClassID": 10610,
-        "Name": "蒼雷·聖骸サソリ",
+        "Name": "Consecrated Scorpion",
         "Title": [
-            "幽林に住むキノコン王"
+            "The Fulgurous One, Devourer of the Mighty"
         ],
-        "Desc": "偉大なる生命体を蝕むことで歪み、変異を起こした節足動物。\\n生物には進化する法則がある。そして聖骸獣の法則は、遥か昔に亡くなった強い生物の遺骸を同族より先に見つける十分な運である。動物と人間の共通性は往々にして、人間が認めるものより多い。",
+        "Desc": "An arthropod that has mutated after feeding from greater lifeforms.\nLifeforms are governed by the laws of evolution, Consecrated Beasts exploited these rules by being fortunate enough to discover a long-dead carcass of a greater being before any of their competition ever did. Animals and humans often have far more in common than the latter is willing to acknowledge.",
         "Color": "Elec",
         "HP": 3.5,
         "HPCurve": 2,
@@ -15482,11 +15482,11 @@ var _Monsters = {
         "_id": 61005,
         "KingdomID": 6,
         "ClassID": 10610,
-        "Name": "御風·聖骸トビヘビ",
+        "Name": "Consecrated Flying Serpent",
         "Title": [
-            "おびただしい砂利の最後の親王"
+            "The Whirling One, Devourer of the Mighty"
         ],
-        "Desc": "偉大なる生命体を蝕むことで歪み、変異を起こした爬虫類。\\n元素を操る異能を手にしても、聖骸獣はその体内にある朽ちない亡骸を完全には消化できない。その力は動物本体と融合しており、そこから生長した骨の甲羅の成分は稲妻で生産される製錬素材に似ていると言われている。",
+        "Desc": "A reptile that has mutated after feeding from greater lifeforms.\nThough now imbued with the power of elemental manipulation, the Consecrated Beasts themselves still cannot fully digest the pieces of flesh they devoured from the immortal carcasses that they ate. Instead, the pieces slowly fused with the beasts themselves, weaving a bony shell over their body, one that shares a similar composition to a certain type of smelting material from Inazuma.",
         "Color": "Wind",
         "HP": 3.5,
         "HPCurve": 2,
@@ -15532,12 +15532,12 @@ var _Monsters = {
         "_id": 61101,
         "KingdomID": 6,
         "ClassID": 10611,
-        "Name": "マッシュラプトル",
+        "Name": "Jadeplume Terrorshroom",
         "Title": [
-            "菌類の守護者",
-            "胞子の牧者"
+            "The Beloved King of Fungi",
+            "Deepwood Shroomlord"
         ],
-        "Desc": "長い年月を経て、独特な姿に進化した大型キノコン。\\nその知能はすでに動物並みか、またはそれを凌駕するほどのもの。積極的に獲物を狩って養分を摂取できる。しっぽには美しい翠色の羽が生えているが、これは素論派が崇める古代聖獣の羽と非常によく似ている。擬態進化のロジックで考える限り、この2つの生物がかつて一緒に大地を歩んでいた可能性は高いと思われる。",
+        "Desc": "Over many long years, this large fungal beast has morphed into a unique form.\nIts intelligence has already reached and perhaps has even surpassed real animals, and it will actively hunt prey to obtain sustenance. Its tail has a lovely jade plumage that seems very similar to that of the ancient sacred beast that the Spantamad school reveres. As far as the logic of mimesis is concerned, it seems quite likely that the two beings once walked the earth together.",
         "Color": "Grass",
         "HP": 7.0,
         "HPCurve": 2,
@@ -15578,13 +15578,13 @@ var _Monsters = {
         "_id": 61201,
         "KingdomID": 6,
         "ClassID": 10612,
-        "Name": "パタパタ草マッシュロン",
+        "Name": "Winged Dendroshroom",
         "Title": [
-            "胞子が浮遊するってことは、キノコンも？",
-            "スピンで勝利に導く",
-            "驚異的な弾力"
+            "Shroom Sentinel",
+            "Spore Shepherd",
+            "The Shroom Surpassing"
         ],
-        "Desc": "胞子でできた擬態生物。とても高い環境適応能力を持っている。\\n外見だけでなく、生活習慣まで鳥類を模倣している。胞子で作られた翼で空を飛び、さらに遠くへ胞子を撒き散らすことができる。\\nキノコンたちの間ではリーダーのような立場にあり、それに見合うだけの高い知性を持っている。",
+        "Desc": "A mimetic life form made out of spores that has extreme adaptability.\nGoing well past mere appearances, this being even imitates the habits of birds. It can use its spore-built wings to fly in the sky, spreading yet more spores to yet more distant places.\nThis creature has a position of command amongst colonies of Fungi and exhibits heightened intelligence to match.",
         "Color": "Grass",
         "HP": 1.0,
         "HPCurve": 2,
@@ -15641,13 +15641,13 @@ var _Monsters = {
         "_id": 61202,
         "KingdomID": 6,
         "ClassID": 10612,
-        "Name": "パタパタ氷マッシュロン",
+        "Name": "Winged Cryoshroom",
         "Title": [
-            "胞子が浮遊するってことは、キノコンも？",
-            "スピンで勝利に導く",
-            "驚異的な弾力"
+            "Shroom Sentinel",
+            "Spore Shepherd",
+            "The Shroom Surpassing"
         ],
-        "Desc": "胞子でできた擬態生物。とても高い環境適応能力を持っている。\\n外見だけでなく、生活習慣まで鳥類を模倣している。飛行するとき、美しい氷の花を撒き散らすが、その晶核も実は胞子でできている。\\nキノコンたちの間ではリーダーのような立場にあり、それに見合うだけの高い知性を持っている。",
+        "Desc": "A mimetic life form made out of spores that has extreme adaptability.\nGoing well past mere appearances, this being even imitates the habits of birds. When it flies about, it will scatter icy flowers in its wake. These crystal cores, too, are spores.\nThis creature has a position of command amongst colonies of fungal beasts and exhibits heightened intelligence to match.",
         "Color": "Ice",
         "HP": 1.4,
         "HPCurve": 2,
@@ -15705,13 +15705,13 @@ var _Monsters = {
         "_id": 61203,
         "KingdomID": 6,
         "ClassID": 10612,
-        "Name": "トコトコ水マッシュロン",
+        "Name": "Grounded Hydroshroom",
         "Title": [
-            "胞子が浮遊するってことは、キノコンも？",
-            "スピンで勝利に導く",
-            "驚異的な弾力"
+            "Shroom Sentinel",
+            "Spore Shepherd",
+            "The Shroom Surpassing"
         ],
-        "Desc": "胞子でできた擬態生物。とても高い環境適応能力を持っている。\\n鳥類のような見た目だが、飛ぶことはできないようだ。水元素の影響のせいか、同類に比べると動きがとても機敏である。とある研究は、このキノコンが単一生命でなく、実は無数の小さな胞子の集合体なのだと主張している。\\nキノコンたちの間ではリーダーのような立場にあり、それに見合うだけの高い知性を持っている。",
+        "Desc": "A mimetic life form made out of spores that has extreme adaptability.\nThis creature may look like a bird, but it cannot fly. Due to the influence of Hydro energies, it is astoundingly agile compared to others of its kind. Some research has inferred that this creature is in fact an aggregation of countless tiny spores rather than a single entity.\nThis creature has a position of command amongst colonies of Fungi and exhibits heightened intelligence to match.",
         "Color": "Water",
         "HP": 1.0,
         "HPCurve": 2,
@@ -15769,13 +15769,13 @@ var _Monsters = {
         "_id": 61204,
         "KingdomID": 6,
         "ClassID": 10612,
-        "Name": "トコトコ岩マッシュロン",
+        "Name": "Grounded Geoshroom",
         "Title": [
-            "胞子が浮遊するってことは、キノコンも？",
-            "スピンで勝利に導く",
-            "驚異的な弾力"
+            "Shroom Sentinel",
+            "Spore Shepherd",
+            "The Shroom Surpassing"
         ],
-        "Desc": "胞子でできた擬態生物。とても高い環境適応能力を持っている。\\n岩元素の影響を受け、一部の組織はどうやら完全に角質化しているようだ。元よりキノコンは胞子から進化したことを考えると、もしかすると時間が経てば、これをベースに全く異なる新しい形体の命が生まれるかもしれない。\\nキノコンたちの間ではリーダーのような立場にあり、それに見合うだけの高い知性を持っている。",
+        "Desc": "A mimetic life form made out of spores that has extreme adaptability.\nThis being has undergone almost complete keratinization due to the influence of Geo. When one considers that Fungi evolved from spores, perhaps this one might even be the foundation for a further evolution into some new life form altogether — if given time, that is.\nThis creature has a position of command amongst colonies of fungal beasts and exhibits heightened intelligence to match.",
         "Color": "Rock",
         "HP": 1.4,
         "HPCurve": 2,
@@ -15833,11 +15833,11 @@ var _Monsters = {
         "_id": 61301,
         "KingdomID": 6,
         "ClassID": 10613,
-        "Name": "風蝕ウェネト",
+        "Name": "Setekh Wenut",
         "Title": [
-            "キノコの群れの超越者"
+            "The Last Prince of the Sands"
         ],
-        "Desc": "砂海の奥に生息する目のない捕食者。音や地響きを頼りに獲物の気配を探す。\\n時間の概念が生まれるよりも昔のこと、彼らは大地を覆った芳草や巨木を統制していた。そして、彼らの主宰はその子孫たちと共に、湿った土の中を行き来していた——まるで魚が水の中を泳ぐかのように。\\n長い長い時間が過ぎて、空からの恵みは泥を砂礫にした。多くの命が潰えて、多くの種族が消えた。そして、この地を頼りに生きている一族は「ウェネト」となった。\\n生物的習性に共通点があるためか、砂漠の民は「ウェネト」を流砂ウナギが蛹になって成熟した後の完全体だという誤った認識を持っているようだ。",
+        "Desc": "An eyeless predator that dwells within the depths of the desert and uses sound and vibrations to seek out its prey.\nLegend has it that in the ancient past before even the concept of time was created, these creatures thrived with their progenitors and offspring in a land of verdant grass and colossal trees, traversing through slick soil like fishes diving through the wet.\nWith the passage of eons, the gifts of heaven have long reduced the soils to sand, rendering a great many creatures extinct. This branch of their genus was able to survive by adapting more toward earth-based living, and became known as the \"Wenut.\"\nSome desert folk still mistakenly believe that Wenut is the final point of a quicksand eel's life cycle, likely due to superficial similarities between the species' behaviors.",
         "Color": "Wind",
         "HP": 7.0,
         "HPCurve": 2,
@@ -15888,12 +15888,12 @@ var _Monsters = {
         "_id": 61401,
         "KingdomID": 6,
         "ClassID": 10614,
-        "Name": "「白石と黄銅の彫像」",
+        "Name": "\"Statue of Marble and Brass\"",
         "Title": [
-            "魔像レガトゥス",
-            "不滅の軍団の司令官"
+            "Legatus Golem",
+            "Legatus of Legion Athanatoi"
         ],
-        "Desc": "白石と黄銅で作られたケンタウロスの巨像。硬い石からなる体の下には、イコルの血が流れている。軍団の統帥のような姿でそびえ立ち、その威厳を冒そうとする者を常に踏みにじろうとする。\\n沈んだ古代文明はこう考えていた——戦争は音楽と同じように、リズムに従うべき芸術だと。軍団の統帥は楽団の指揮者のように、手中の盾と剣を琴の弦と弓に見立てて、無情の戦場で烈火の旋律を奏でるべきだと考えた。\\n「戦争とは、普遍的な幸福に通じる必要悪である。」魔像の軍団を率い、かつて高海全土を征服した調律師がそう語った。",
+        "Desc": "<color style='color:#cc0000'>Has <b>32U Geo Armor</b>, 4 times the strength of Geo Slimes and 1.6 times the strength of the Local Legend Field Generator.\nWill regenerate the armor 10s after it was destroyed. Every 30s, a Musical Note will appear. Hitting the Note 6 times will destroy it and consume 20% of the Geo Armor.</color>\nA centaur-shaped golem forged of marble and brass. Under the hard stone exterior flows Ichor blood. Towering as one who commands a legion, it is ready to trample any foe that might transgress against its honor.\nThe now sunken civilization believed that war was as music, an art of rhythms to be followed. Therefore, one who marshals a legion must be like a conductor, whose shield and sword are like the strings and bow of a violin, performing a blazing melody like the raging flames upon the merciless battlefield.\n\"War is a necessary evil on the path to all-encompassing peace.\" Thus spake a Harmost, one who once led the golem legions to conquest over the entire high sea.",
         "Color": "Rock",
         "HP": 8.0,
         "HPCurve": 2,
@@ -15938,12 +15938,12 @@ var _Monsters = {
         "_id": 61402,
         "KingdomID": 6,
         "ClassID": 10614,
-        "Name": "魔像プラエトリアニ",
+        "Name": "Praetorian Golem",
         "Title": [
-            "黄金楽章の守護者",
-            "不滅の軍団の衛兵"
+            "Guardian of the Golden Symphony",
+            "Praetorians of Legion Athanatoi"
         ],
-        "Desc": "戦士の姿をした動く彫像。如何なる者であろうと、この彫像の守る地に大胆にも踏み入ろうとすれば、その刃を向けられる。だが、それを動かしているのは魂なのか、はたまた魔法なのかは未だ不明である。\\n伝説によると、魔像で構成された軍団はかつて高海の上の諸国を征服したという。この魔像もその一員かもしれない。海底に沈んだ高塔と宮殿は、運命の輪に歯向かう者の結末を見届けた。",
+        "Desc": "<color style='color:#cc0000'>Has <b>12U Geo Armor</b>, 1.5 times the strength of Geo Slimes and 0.6 times the strength of the Local Legend Field Generator. Will regenerate the armor 8s after it was destroyed.</color>\nA moving statue shaped like a warrior who will swing their sword at all who dare trespass upon the area under their guardianship. It is unclear if it is a soul or magic that powers them.\nThey say that legions of golems once conquered the nations that called the high sea home, and this might have been amongst their number. The great towers and palaces that now sleep beneath the waves once bore witness to the fate of those who stand in the path of the wheel of fate.",
         "Color": "Rock",
         "HP": 2.0,
         "HPCurve": 2,
@@ -15978,11 +15978,11 @@ var _Monsters = {
         "_id": 61510,
         "KingdomID": 8,
         "ClassID": 10805,
-        "Name": "狩猟刀エイ",
+        "Name": "Hunter's Ray",
         "Title": [
-            "偉大なる命を蝕む風の獣"
+            "Life Evolved by the Fontemer"
         ],
-        "Desc": "水刃を放つことができるエイ。\\n原海アベラントには、奇怪な「異なる色」の生物が存在する。一説にはこの亜種は生物ではなく、この海に肉体をもって生まれたことも、餌を飲み込んだこともない霊魂で、原海が認めた者や原海を操る者に祝福を与えるという。もちろん自然哲学の心得がある人は、こんな根も葉もない説を認めないだろう。",
+        "Desc": "A stingray that can release blades of water.\nAmong the Fontemer Aberrants, there are certain strange \"Xenochromatic\" lifeforms. It is said that these are not actually living creatures, but rather spirits from the ocean that have neither taken physical form nor swallowed bait. They are said to bestow blessings upon those accepted by the Fontemer as well as those that are able to control it. Of course, those that have a deeper understanding of natural philosophy would discount such groundless speculation.",
         "Color": "Water",
         "HP": 1.0,
         "HPCurve": 7,
@@ -16014,11 +16014,11 @@ var _Monsters = {
         "_id": 61520,
         "KingdomID": 8,
         "ClassID": 10805,
-        "Name": "重甲ヤドカニ",
+        "Name": "Armored Crab",
         "Title": [
-            "偉大なる命を蝕む風の獣"
+            "Life Evolved by the Fontemer"
         ],
-        "Desc": "巻貝や貝殻の中に住んでいるカニ。\\n野生動物にありがちな攻撃性はほとんどない。なぜなら食欲以外の攻撃性はたいていテリトリー意識によるものだが、重甲ヤドカニのテリトリーは背中にしょっている小さな家だからだ。",
+        "Desc": "A crab that makes its home in borrowed shells.\nIt seems not to have any of the aggressiveness possessed by many wild animals. Perhaps it is because animals who attack for purposes other than obtaining food possess some degree of territoriality, yet the territory of the Armored Crab is naught but the small home upon its back.",
         "Color": "Water",
         "HP": 0.39,
         "HPCurve": 2,
@@ -16055,11 +16055,11 @@ var _Monsters = {
         "_id": 61530,
         "KingdomID": 8,
         "ClassID": 10805,
-        "Name": "プクプク獣",
+        "Name": "Blubberbeast",
         "Title": [
-            "偉大なる命を蝕む風の獣"
+            "Life Evolved by the Fontemer"
         ],
-        "Desc": "フォンテーヌ水域に生息する哺乳類。抑揚をつけた鳴き声を発することで仲間とやり取りできる。密度の原理からすると、音を伝える媒質としては、空気よりも水のほうが遥かに効率がよい。プクプク獣からのインスピレーションに基づき、科学院のある人物は画像をデータに変換して瞬時に送る技術を発明したのだが、実験には技術的制約が多く、科学院の外においてはあまり使われていない。\\nしかし実際、はるか古の時代に、液体と音に基づくデータ伝送技術はすでに存在していた。世の中に、真新しいことなどない。",
+        "Desc": "A type of mammal that resides in the watery regions of Fontaine. It communicates with its companions through melodious sounds.\nDue to its density, water is a much more efficient medium of sound than air. Drawing inspiration from the Blubberbeast, someone from the Research Institute invented a type of technology that converted images into data to facilitate instant transmission. But due to the technical limitations of the experiment, it never became widely adopted outside the Institute.\nIn reality, however, data transmission technology based on fluid and sound has existed since ancient times. As the saying goes, there's nothing new under the sun.",
         "Color": "Water",
         "HP": 0.65,
         "HPCurve": 2,
@@ -16095,11 +16095,11 @@ var _Monsters = {
         "_id": 61540,
         "KingdomID": 8,
         "ClassID": 10805,
-        "Name": "ボウシクラゲ",
+        "Name": "Hat Jellyfish",
         "Title": [
-            "偉大なる命を蝕む風の獣"
+            "Life Evolved by the Fontemer"
         ],
-        "Desc": "水弾を発射して狩りをする水生動物。\\n帽子のように見えるが、食事をする口器はその「帽子」の底にあるので、頭にかぶるのは賢明な行為とは言えない。過去にそれを実証した人もいる。「後になって思えば、あれは確かに愚かな行為だった。」",
+        "Desc": "An aquatic creature that hunts by firing watery projectiles.\nAlthough it looks like a hat, it actually eats from its underside, so attempting to wear it is strongly disadvised. In the words of someone who once did this: \"That wasn't very clever, was it?\"",
         "Color": "Water",
         "HP": 1.0,
         "HPCurve": 7,
@@ -16131,11 +16131,11 @@ var _Monsters = {
         "_id": 61550,
         "KingdomID": 8,
         "ClassID": 10805,
-        "Name": "アワアワタツノコ",
+        "Name": "Bubbly Seahorse",
         "Title": [
-            "偉大なる命を蝕む風の獣"
+            "Life Evolved by the Fontemer"
         ],
-        "Desc": "水弾を発射して狩りをする水生動物。\\n（数少ない）原海アベラント愛好家の間で、アワアワタツノコはかなりファンが多い。もちろん原海アベラント愛好家もクロックワーク·マシナリー愛好家と同じように、集団内でさらに細分化されたグループは他のグループに対してかなり攻撃的であるが。",
+        "Desc": "An aquatic creature that hunts by firing watery projectiles.\nAmong the (admittedly somewhat sparse) ranks of Fontemer Aberrant enthusiasts, Bubbly Seahorses have many fans. As with clockwork meka enthusiasts, a small minority of Fontemer Aberrant enthusiasts can be very standoffish when it comes to people whose opinions differ from their own.",
         "Color": "Water",
         "HP": 0.6,
         "HPCurve": 7,
@@ -16168,11 +16168,11 @@ var _Monsters = {
         "_id": 61560,
         "KingdomID": 8,
         "ClassID": 10805,
-        "Name": "マンマルタコ",
+        "Name": "Ball Octopus",
         "Title": [
-            "偉大なる命を蝕む風の獣"
+            "Life Evolved by the Fontemer"
         ],
-        "Desc": "水弾を発射して狩りをする水生動物。\\nもちろん、水弾を発射することは原海アベラントの中では珍しい能力ではないが、観光客をはじめとするアマチュア潜水士にとって、こうした高圧水流は少なからず怪我のもととなる。ダイビング保護具が分厚いのには二つの理由があり、水圧に抵抗するためと、原海アベラントの攻撃を防ぐためである。",
+        "Desc": "An aquatic creature that hunts by firing watery projectiles.\nThe ability to fire water bombs is of course not uncommon among Fontemer Aberrants. But for your average careless diver, most of whom are tourists, a high-pressure water current of this kind can pose a significant threat. The thickness of diving equipment is therefore necessary for two reasons – firstly, to resist the pressure of the water itself, but secondly, to protect against the attacks of Fontemer Aberrants.",
         "Color": "Water",
         "HP": 0.6,
         "HPCurve": 7,
@@ -16204,11 +16204,11 @@ var _Monsters = {
         "_id": 61570,
         "KingdomID": 8,
         "ClassID": 10805,
-        "Name": "アンジェリックアプリシア",
+        "Name": "Angelic Sea Hare",
         "Title": [
-            "偉大なる命を蝕む風の獣"
+            "Life Evolved by the Fontemer"
         ],
-        "Desc": "水弾を発射して狩りをする水生動物。\\n進化という観点から言えば、原海アベラントはフォンテーヌの特殊な環境に沿って変化した水生動物である。従って過去のある時点まで、フォンテーヌの原始的な水生動物は、テイワットの他の地域の水生動物とあまり変わらなかったと考えられる。",
+        "Desc": "An aquatic creature that hunts by firing watery projectiles.\nFrom an evolutionary perspective, it is assumed that Fontemer Aberrants have developed from aquatic creatures due to environmental factors specific to Fontaine. As such, it can be inferred that at some point in the past, Fontaine's original aquatic lifeforms differed little from those native to the other regions of Teyvat.",
         "Color": "Water",
         "HP": 0.6,
         "HPCurve": 7,
@@ -16240,11 +16240,11 @@ var _Monsters = {
         "_id": 61601,
         "KingdomID": 6,
         "ClassID": 10616,
-        "Name": "堅盾重甲ヤドカニ",
+        "Name": "Sternshield Crab",
         "Title": [
-            "偉大なる命を蝕む風の獣"
+            "Life Evolved by the Fontemer"
         ],
-        "Desc": "巻貝や貝殻の中に住んでいるカニ。\\n重甲ヤドカニは成長の過程で自分の体格に合った殻を絶えず探し続ける。重甲ヤドカニが自分の住まいを探し求める数奇な運命を描いた童話がベストセラーになったことがある。子ども向けのストーリーだったが、その後の反響を見れば、他の多くの童話と同じく、大人により深い感銘を与えたことは明らかだ。",
+        "Desc": "A crab that makes its home in borrowed shells.\nArmored Crabs are constantly searching for shells that fit their bodies as they grow. A storybook that told the tale of the trials of an Armored Crab searching for a suitable shell was extremely popular in Fontaine for a time. Though the story is filled with childlike wonder, the reaction after proved that, like many fairytales, it touched adults even more deeply.",
         "Color": "Fire",
         "HP": 1.3,
         "HPCurve": 2,
@@ -16287,11 +16287,11 @@ var _Monsters = {
         "_id": 61602,
         "KingdomID": 6,
         "ClassID": 10616,
-        "Name": "チェルビックアプリシア",
+        "Name": "Cherubic Sea Hare",
         "Title": [
-            "偉大なる命を蝕む風の獣"
+            "Life Evolved by the Fontemer"
         ],
-        "Desc": "アンジェリックアプリシアの成体後の形態。背中の「翼」は、実際には元素エネルギーを蓄えておく脂肪の塊である。\\nこの水生動物は一生涯食べ続け、実際の活動には必要のない栄養分を大量に蓄える。海が干上がるような終末の日が来れば、長期間生き延びられたり、他の生物の重要な養分になったりするかもしれない。",
+        "Desc": "The adult form of an Angelic Sea Hare. The \"wings\" on its back are actually fat used for storing elemental energy.\nThis type of sea creature spends its whole life eating and conserving energy far beyond its actual requirements. Perhaps if the oceans dry out some day, they will be able to continue to survive – or simply become an important source of nutrition for other creatures...",
         "Color": "Ice",
         "HP": 1.3,
         "HPCurve": 2,
@@ -16334,11 +16334,11 @@ var _Monsters = {
         "_id": 61603,
         "KingdomID": 6,
         "ClassID": 10616,
-        "Name": "アワアワタツノコ·オス",
+        "Name": "Bubbler Seahorse",
         "Title": [
-            "偉大なる命を蝕む風の獣"
+            "Life Evolved by the Fontemer"
         ],
-        "Desc": "オスのアワアワタツノコの成魚後の形態。攻撃性が非常に強い。\\nかつてタツノコの王者に出会った人がいたが、長い四肢を持つ高慢な生き物だったという。",
+        "Desc": "The adult form of a male Bubbly Seahorse. It is extremely aggressive.\nSome people even claim to have encountered champions among the seahorses. It is said that they are proud beings with four long limbs.",
         "Color": "Elec",
         "HP": 1.3,
         "HPCurve": 2,
@@ -16381,9 +16381,9 @@ var _Monsters = {
         "_id": 61611,
         "KingdomID": 10,
         "ClassID": 11040,
-        "Name": "「オーシャン巡回法官」",
+        "Name": "Ocean Circuit Judge",
         "Title": [
-            "地方伝説·重甲ヤドカニ"
+            "Local Legend: Armored Crab"
         ],
         "Desc": "",
         "Color": "Water",
@@ -16406,9 +16406,9 @@ var _Monsters = {
         "_id": 61612,
         "KingdomID": 10,
         "ClassID": 11040,
-        "Name": "「深谷の剣」",
+        "Name": "Swords of the Gorge",
         "Title": [
-            "地方伝説·狩猟刀エイ"
+            "Local Legend: Hunter's Ray"
         ],
         "Desc": "",
         "Color": "Water",
@@ -16431,9 +16431,9 @@ var _Monsters = {
         "_id": 61613,
         "KingdomID": 10,
         "ClassID": 11040,
-        "Name": "「隠者の王·ドアーチュ」",
+        "Name": "Dobharcu, Lord of the Hidden",
         "Title": [
-            "地方伝説·プクプク獣"
+            "Local Legend: Blubberbeast"
         ],
         "Desc": "",
         "Color": "Water",
@@ -16456,9 +16456,9 @@ var _Monsters = {
         "_id": 61621,
         "KingdomID": 10,
         "ClassID": 11040,
-        "Name": "「鉄皮の子爵」",
+        "Name": "Iron Viscount",
         "Title": [
-            "地方伝説·重甲ヤドカニ"
+            "Local Legend: Armored Crab"
         ],
         "Desc": "",
         "Color": "Water",
@@ -16481,9 +16481,9 @@ var _Monsters = {
         "_id": 61622,
         "KingdomID": 10,
         "ClassID": 11040,
-        "Name": "「双生妖精の騎士」",
+        "Name": "The Fairy Knight Twins",
         "Title": [
-            "地方伝説·狩猟刀エイ"
+            "Local Legend: Hunter's Ray"
         ],
         "Desc": "",
         "Color": "Water",
@@ -16506,9 +16506,9 @@ var _Monsters = {
         "_id": 61623,
         "KingdomID": 10,
         "ClassID": 11040,
-        "Name": "「消えゆく老兵」",
+        "Name": "Fading Veteran",
         "Title": [
-            "地方伝説·プクプク獣"
+            "Local Legend: Blubberbeast"
         ],
         "Desc": "",
         "Color": "Water",
@@ -16531,9 +16531,9 @@ var _Monsters = {
         "_id": 61624,
         "KingdomID": 10,
         "ClassID": 11041,
-        "Name": "「極彩色のルケア」",
+        "Name": "Luachra the Brilliant",
         "Title": [
-            "地方伝説·チェルビックアプリシア"
+            "Local Legend: Cherubic Sea Hare"
         ],
         "Desc": "",
         "Color": "Ice",
@@ -16556,9 +16556,9 @@ var _Monsters = {
         "_id": 61625,
         "KingdomID": 10,
         "ClassID": 11042,
-        "Name": "「シャサニョン」",
+        "Name": "Chassanion",
         "Title": [
-            "地方伝説·ボウシクラゲ"
+            "Local Legend: Hat Jellyfish"
         ],
         "Desc": "",
         "Color": "Water",
@@ -16582,9 +16582,9 @@ var _Monsters = {
         "_id": 61635,
         "KingdomID": 10,
         "ClassID": 11042,
-        "Name": "「魔剣クルージュ」",
+        "Name": "Mageblade Corrouge",
         "Title": [
-            "地方伝説·ボウシクラゲ"
+            "Local Legend: Hat Jellyfish"
         ],
         "Desc": "",
         "Color": "Water",
@@ -16608,11 +16608,11 @@ var _Monsters = {
         "_id": 61701,
         "KingdomID": 6,
         "ClassID": 10617,
-        "Name": "鉄甲熔炎帝王",
+        "Name": "Emperor of Fire and Iron",
         "Title": [
-            "偉大なる命を蝕む水の獣"
+            "Searing Tide Pulsing Beneath the Mountains"
         ],
-        "Desc": "原海アベラントの頂点に君臨する二大覇者のうちの一種。昔から船乗りの間で語り継がれてきた。\\n天敵に遭うことなく、ずっと狩りや食事を続けられる重甲ヤドカニは、成長と共に絶えず自分に適した巻貝や貝殻を探し、新しい鎧とする。しかし最後には大きくなりすぎてしまう。第一次大水期より前に、巨大な重甲ヤドカニが船を襲い、最終的に休職中の海軍司令官バザル·エルトンに撃退されたという記録がある。\\nつい、こんな世界を想像してしまう——テイワットのあらゆる人を排除し、際限なく成長する鉄甲熔炎帝王。かの者はついに、この上なく華美な白い鎧「パレ·メルモニア」を身にまとう。もちろん、そんな世界ではふざけて「鉄甲熔炎帝王」などと呼ぶ人はもういないだろうが…",
+        "Desc": "One of the two sovereigns who once stood at the apex of the aberrant species of the Fontemer, and the subject of many a tale among sailors.\nAn Armored Crab that avoids predation, and can keep hunting and eating, will continue to grow, continually seeking out suitable shells to become its new armor. But eventually, it became simply too gargantuan. Before the first flood period, a massive Armored Crab once attacked a ship, and was finally forced back into the depths by Basil Elton, who had not yet been reinstated as a naval commander.\nImagine this world: All of humanity has been purged from Teyvat, and the ever-growing Emperor of Fire and Iron eventually wears the Palais Mermonia upon its body like a luxurious coat of white stone. Of course, in such a world, there naturally would be no one to call it, half-jokingly and half in awe, the \"Emperor of Fire and Iron.\"",
         "Color": "Fire",
         "HP": 6.0,
         "HPCurve": 2,
@@ -16654,11 +16654,11 @@ var _Monsters = {
         "_id": 61801,
         "KingdomID": 6,
         "ClassID": 10617,
-        "Name": "千年真珠の海駿",
+        "Name": "Millennial Pearl Seahorse",
         "Title": [
-            "偉大なる命を蝕む草の獣"
+            "Nameless Lord of the Great Lake"
         ],
-        "Desc": "原海アベラントの頂点に君臨する二大覇者のうちの一種。\\n詩人や物書きはよく、その独立した行動を孤高かつ高潔と評するが、このように描写されるのは、つまるところその姿が端麗で優美だからだ。そのため、それは「海駿」と呼ばれ、重甲ヤドカニの王は「帝王」なのである。\\nフォンテーヌに伝わる逸話では、かつて原海アベラントの中で非常に苛烈な戦争が勃発し、「千年真珠の海駿」と「鉄甲熔炎帝王」のみが生き残って大きな湖を南北に分断した。『ドアーチュの歌』では、戦争の結末がこのように描かれた。嵐王と呼ばれる巨大な狩猟刀エイが死を前にして大きな波を起こし、いわゆる「第一次大水期」を引き起こした…。\\nこれらはもちろん、ファンタジーの欠片もない現実生活に受け入れたくないがためのロマンチックな空想に過ぎない。原海アベラントは結局のところ、ただの水生動物に過ぎず、美しく、または朽ち果てた王宮は登場しないし、気持ちが高ぶるような、あるいは悪辣な言葉を投げかけられることもないのである。",
+        "Desc": "One of the two sovereigns standing at the apex of the Fontemer Aberrants.\nPoets and authors often proclaim it to be proud and noble due to its solitary tendencies, but the true reason behind such adulatory descriptions is its elegant and slender body. As such, it is a \"Pearl Seahorse,\" while the suzerain of the Armored Crabs is an \"Emperor.\"\nIn the legends and rumors of Fontaine, a brutal war was once waged among the Aberrants of the Fontemer, leaving only the \"Millennial Pearl Seahorse\" and \"Emperor of Fire and Iron\" splitting the great lake into two courts, one ruling over the north, the other the south. In the \"Song of Dobharcu,\" the writer describes the outcome of the war: the great Hunter's Ray known as the Stormlord stirred huge waves in its death throes, causing what is now known by the people as the \"first diluvian period\"...\nOf course, all of this is nothing more than the romantic imaginations of people who are unwilling to accept the bland realities of the world. For the Fontemer Aberrants are in fact just simple aquatic animals, and they have no grand courts nor fallen kingdoms, nor do they possess words meant to exalt or curse.",
         "Color": "Elec",
         "HP": 5.5,
         "HPCurve": 2,
@@ -16713,11 +16713,11 @@ var _Monsters = {
         "_id": 61901,
         "KingdomID": 6,
         "ClassID": 10619,
-        "Name": "山隠れの猊獣",
+        "Name": "Solitary Suanni",
         "Title": [
-            "目覚めた生命"
+            "Ancient Lord of the Mountains"
         ],
-        "Desc": "優雅で驕傲な霊獣。仙力が漂う深い山にしか生息しない。\\n古来より、この仙獣は福運の象徴とされている。山に身を隠し、俗世から離れて過ごすその習性は、歴代の文人たちにいつも感銘を与えてきた。沈玉の谷の地元の古い伝説では、猊獣の長は「山主」と呼ばれ、その地位は往々にして仙人と同等とされる。\\n別の説によると、現在山林に潜んでいる玄文獣もこの仙獣の子孫だという。ただ仙縁が浅く、このように高貴な血脈を受け継ぐことが難しかったため、凶暴な野獣に退化したそうだ。この説は玄文獣の起源に関する別の説とは食い違っているが、それでも猊獣に関する数少ない記載では、出現するときは多くの玄文獣を従者として伴っていることが多い。\\n現在、沈玉の谷でよく知られる「獣舞劇」は、伝説の中の猊獣の動作や表情を模して演じられたものである。しかし実際に猊獣を見たことのある人はごくごく少なく、ほとんどの人は想像によってこの生き物の姿を描くことしかできない。数千年の変遷と芸術的な演出の結果、「獣頭」は最終的に現在のスタイルに固定された。",
+        "Desc": "These elegant and proud mystical beasts only live in mountains shrouded in adeptal energy.\nSince ancient times, they have been considered a symbol of good fortune, and their preference for living aloof from the material world has been admired by intellectuals for generations. In ancient legends from Chenyu Vale, the leader of the suanni was called the Mountain Lord and was considered to be of the same standing as the adepti.\nAnother theory claims that the Xuanwen Beasts that roam the mountains these days are the descendants of the suanni, but that the thinning of their blood over the years has caused them to devolve into violent creatures. Although this contradicts another theory regarding the origin of Xuanwen Beasts, the few records of the suanni often show them attended by a large number of Xuanwen Beasts.\nThese days, the well-known Wushou Dance in Chenyu Vale came from the movements of the suanni. But since only a handful of people have actually seen such creatures, most can only imagine what they look like. After thousands of years of changes and different artistic interpretations, the Wushou Dance costume head has developed into its current style.",
         "HP": 8.3,
         "HPCurve": 2,
         "ATK": 8.0,
@@ -16782,11 +16782,11 @@ var _Monsters = {
         "_id": 61902,
         "KingdomID": 6,
         "ClassID": 10619,
-        "Name": "玄文獣",
+        "Name": "Xuanwen Beast",
         "Title": [
-            "悠久の群山の主"
+            "Assailing Shadow"
         ],
-        "Desc": "沈玉の谷の山林に生息する獰猛な野獣。濃い模様の色から「玄文」と名付けられた。\\n沈玉の谷の民話によると、遥か昔、妖魔を退治し、民を守っていたこれらの猛獣は、ある仙人の眷属だったらしい。仙人が逝去した後、これらは凶暴な野獣へと退化したそうだ。その伝説を確かめる術はなく、仙人の正体にも諸説あるが、唯一確かなのは、安全面を考えて、こうした荒々しい生き物には軽々しく近づかないほうがいいということだ。\\n千年もの間、人間による開拓が進められてきたことで、こうした野獣の生息空間はどんどん狭まっていった。今、この猛獣の姿を見ることができるのは、人が滅多に立ち入らない沈玉の谷の高く険しい山中のみである…",
+        "Desc": "Xuanwen Beasts, named for the dark patterns on their bodies, are fierce creatures that inhabit the mountains of Chenyu Vale.\nIn the region's folklore, these beasts were the servants of an adeptus in ancient times, tasked with vanquishing evil and protecting the region. However, they devolved into brutal creatures after said adeptus passed away. These legends cannot be verified, and no one knows the true identity of this adeptus. This much is for sure, however — one should stay away from these aggressive creatures for one's safety.\nFor over a thousand years, these beasts have lost a tremendous amount of territory that once belonged to them to relentless human encroachment. These days, they can only occasionally be spotted in the remote mountains of Chenyu Vale...",
         "HP": 2.1,
         "HPCurve": 2,
         "ATK": 4.4,
@@ -16826,11 +16826,11 @@ var _Monsters = {
         "_id": 80203,
         "KingdomID": 8,
         "ClassID": 10801,
-        "Name": "雪のイノシシ王",
+        "Name": "The Great Snowboar King",
         "Title": [
-            "ドラゴンスパインの真の王者…？"
+            "The true ruler of Dragonspine?"
         ],
-        "Desc": "雪の中で生活し、氷に封印された仲間の回復を待つ「王者」。\\n遠い過去、荒野の狩人の間では、人気のない極寒の土地が生き返り、命知らずの来客が氷の洞窟の静寂を乱すと、雪のイノシシどもを繁栄に導いた「王者」が眠りから目覚める、と言う伝説があった。「王者」は身に纏う氷を振り落とし、礼儀を知らぬ客にお仕置きを与えると言われている。",
+        "Desc": "Amidst the snow and ice dwells an ancient king waiting to be awakened by its ice-entombed brethren.\nIn the distant past beyond memory, a certain legend circulated among hunters out in the wild: when the land sealed by ice returns to life and when an uninvited guest disturbs the deep, frozen silence, the lord and leader of the snowboars unto greatness will awaken from slumber, shake off the ice that shackles it, and bring judgment upon those disrespectful interlopers.",
         "Color": "Ice",
         "HP": 11.0,
         "HPCurve": 1,
@@ -16881,11 +16881,11 @@ var _Monsters = {
         "_id": 80221,
         "KingdomID": 8,
         "ClassID": 10806,
-        "Name": "フワフワヤギ",
+        "Name": "Fluff-Fleece Sheep",
         "Title": [
-            "フワフワヤギ"
+            "Fluff-Fleece Sheep"
         ],
-        "Desc": "テイワット大陸の各地に生息する動物。性格は温順で、最も早くから人間に飼いならされた家畜の一種である。\\nその名が示す通り、フワフワヤギの毛は暖かで柔らかく、衣類を編むのに適した材料である。また口当たりのよい羊ミルクも、人々に好まれている。伝説によれば遠い昔、先人の祭祀では、この「フワフワ毛」と呼ばれる生き物もかなり重要な役割を果たしていたらしい——だがそれは今日では関係のない別の話だ。",
+        "Desc": "These gentle beasts can be found all over Teyvat and were among the earliest livestock tamed by humans.\nFluff-Fleece Goat, as their name indicates, have soft and warm fur that is used to weave clothing. Humans also love them for their delicious milk. In the distant past, these beasts, often called \"Soft-Furs,\" played an important role in the ceremonial affairs of the region's ancestral people, but that's a story for another time.",
         "HP": 0.8,
         "HPCurve": 1,
         "ATK": 1.2,
@@ -16904,11 +16904,11 @@ var _Monsters = {
         "_id": 80601,
         "KingdomID": 8,
         "ClassID": 10803,
-        "Name": "スピノクロコ",
+        "Name": "Spinocrocodile",
         "Title": [
-            "スピノクロコ"
+            "Spinocrocodile"
         ],
-        "Desc": "太古の昔から沼と湖に生息している生き物。凶暴な性格の持ち主で、水中から襲ってくる可能性がある。\\nスメールの土地で生きてきた歴史は、雨林の存在自体よりも長い。まだ獣面の神が玉座に座っていた頃にはすでに、彼らは神の使者として崇められていた。今でも砂漠の住人たちは、この生き物の頭部にある赤い棘を、昔の神々の遺物として見ている。",
+        "Desc": "An ancient life form that dwells in the lake swamp. Ferocious by nature, it will attack from underwater.\nIts evolutionary history in this land precedes even the advent of Sumeru's forest. In the age when gods with beast's faces still had dominion over the world, these creatures were worshiped as gods by humans. Even today, the desert dwellers see their spiny red crowns as relics of ancient deities.",
         "HP": 0.8,
         "HPCurve": 1,
         "ATK": 0.8,
@@ -16927,11 +16927,11 @@ var _Monsters = {
         "_id": 80602,
         "KingdomID": 8,
         "ClassID": 10803,
-        "Name": "リシュボラン虎",
+        "Name": "Rishboland Tiger",
         "Title": [
-            "リシュボラン虎"
+            "Rishboland Tiger"
         ],
-        "Desc": "林に生息する猛獣で、森の王者でもある。\\n森を自分たちの領地とし、普段は国王のように辺境を見回る。そして侵入者に遭遇すれば、容赦なく攻撃を仕掛ける。\\n顔の横側、鬢の部分には派手な毛が生えている。学者によれば、これは距離を測る時に使えるらしい。\\nかつての森には、森を守護する霊獣——真の「虎」がいたという伝説がある。その死後、猫に近い姿をしたこの猛獣は、「虎」の名を受け継いだのだ。",
+        "Desc": "A beast that resides in the woods. The king of the jungle.\nIt regards the entire woodland realm as its territory, and will often survey its domain even as a true king might. Any intruder shall be set upon with extreme prejudice.\nIt has almost exaggerated amount of fluff on its temple, and research indicates that this allows it to measure distances.\nIt is said that the forests once played host to a true \"tiger,\" a divine beast that defended the woods. Upon its death, these creatures that resemble cats far more became the successors to its mighty name.",
         "HP": 0.8,
         "HPCurve": 1,
         "ATK": 1.2,
@@ -16950,11 +16950,11 @@ var _Monsters = {
         "_id": 80603,
         "KingdomID": 8,
         "ClassID": 10804,
-        "Name": "赤鷲",
+        "Name": "Red Vulture",
         "Title": [
-            "赤鷲"
+            "Red Vulture"
         ],
-        "Desc": "骸を啄む大型の鳥類。赤い羽が陽光に照らされ、ややまばらに見える。\\nこれらの鷲は元々砂漠に生息していたわけではなく、キングデシェレトの支配下にあった古代文明が滅んだ後に出現した。また、その特殊な習性から、砂漠の住人からは死と災いをもたらす生き物だと考えられている。",
+        "Desc": "This large bird consumes remains, and its red feathers often seem a little sparse under the sunlight.\nThese members of the eagle family are not actually native to the desert, instead appearing in the desert after the disappearance of the ancient civilization ruled by King Deshret. They have also come to be seen as harbingers of death or disaster by some migrants from the desert due to their unique living habits.",
         "HP": 0.6,
         "HPCurve": 1,
         "ATK": 1.0,
@@ -16973,11 +16973,11 @@ var _Monsters = {
         "_id": 80604,
         "KingdomID": 8,
         "ClassID": 10804,
-        "Name": "サソリ",
+        "Name": "Scorpion",
         "Title": [
-            "サソリ"
+            "Scorpion"
         ],
-        "Desc": "砂岩の下に生息する大型節足動物。毒液での狩りを得意とする。\\n攻撃を受けると猛毒の液体を分泌するため、遥か昔から陰謀家や錬金術師に目を付けられ、色んな毒薬の一般的な原材料となった。やはり、サソリよりも怖いのは人の心だ。",
+        "Desc": "Large arthropods that live beneath the sandstone that specialize in using their venom to hunt.\nDue to their ability to secrete highly toxic fluids when under attack, they have long been much sought-after by plotters and alchemists alike, with these fluids becoming common ingredients in poison-making. Indeed, human hearts are yet more dangerous than venomous scorpions.",
         "HP": 0.8,
         "HPCurve": 1,
         "ATK": 1.2,
@@ -17000,7 +17000,7 @@ var _Monsters = {
         "Title": [
             "Small Sumpter Beast"
         ],
-        "Desc": "駄獣は人類の友達。温厚なこの生物は、生産と運送に欠かせない頼もしい味方だ。\\nスメールでは、駄獣の数が富を象徴する。大型のキャラバンやエルマイト旅団は通常、大規模な駄獣隊を有しており、これによって砂漠と森の両方に、十分な物資や商品を運ぶことが可能になっている。",
+        "Desc": "Sumpter Beasts are friends of humanity. These gentle-hearted creatures are indispensable elements of production and transportation.\nIn Sumeru, your wealth is symbolized by the number of Sumpter Beasts you own. Large merchant caravans and Eremites usually come with very sizable trains of Sumpter Beasts indeed, and this allows them to carry ample supplies and goods across both desert and forest alike.\nSumpter Beasts can adapt to various different natural environments. Long before the forest merchants ever noticed them, these hardworking animals were already the much-relied-upon domesticated beasts of the desert peoples.",
         "HP": 0.2,
         "HPCurve": 1,
         "ATK": 1.0,
@@ -17023,7 +17023,7 @@ var _Monsters = {
         "Title": [
             "Medium Sumpter Beast"
         ],
-        "Desc": "駄獣は人類の友達。温厚なこの生物は、生産と運送に欠かせない頼もしい味方だ。\\nスメールでは、駄獣の数が富を象徴する。大型のキャラバンやエルマイト旅団は通常、大規模な駄獣隊を有しており、これによって砂漠と森の両方に、十分な物資や商品を運ぶことが可能になっている。",
+        "Desc": "Sumpter Beasts are friends of humanity. These gentle-hearted creatures are indispensable elements of production and transportation.\nIn Sumeru, your wealth is symbolized by the number of Sumpter Beasts you own. Large merchant caravans and Eremites usually come with very sizable trains of Sumpter Beasts indeed, and this allows them to carry ample supplies and goods across both desert and forest alike.\nSumpter Beasts can adapt to various different natural environments. Long before the forest merchants ever noticed them, these hardworking animals were already the much-relied-upon domesticated beasts of the desert peoples.",
         "HP": 0.6,
         "HPCurve": 1,
         "ATK": 1.4,
@@ -17046,7 +17046,7 @@ var _Monsters = {
         "Title": [
             "Large Sumpter Beast"
         ],
-        "Desc": "駄獣は人類の友達。温厚なこの生物は、生産と運送に欠かせない頼もしい味方だ。\\nスメールでは、駄獣の数が富を象徴する。大型のキャラバンやエルマイト旅団は通常、大規模な駄獣隊を有しており、これによって砂漠と森の両方に、十分な物資や商品を運ぶことが可能になっている。",
+        "Desc": "Sumpter Beasts are friends of humanity. These gentle-hearted creatures are indispensable elements of production and transportation.\nIn Sumeru, your wealth is symbolized by the number of Sumpter Beasts you own. Large merchant caravans and Eremites usually come with very sizable trains of Sumpter Beasts indeed, and this allows them to carry ample supplies and goods across both desert and forest alike.\nSumpter Beasts can adapt to various different natural environments. Long before the forest merchants ever noticed them, these hardworking animals were already the much-relied-upon domesticated beasts of the desert peoples.",
         "HP": 1.0,
         "HPCurve": 1,
         "ATK": 1.8,
@@ -17069,7 +17069,7 @@ var _Monsters = {
         "Title": [
             "Small Sumpter Beast with Package"
         ],
-        "Desc": "駄獣は人類の友達。温厚なこの生物は、生産と運送に欠かせない頼もしい味方だ。\\nスメールでは、駄獣の数が富を象徴する。大型のキャラバンやエルマイト旅団は通常、大規模な駄獣隊を有しており、これによって砂漠と森の両方に、十分な物資や商品を運ぶことが可能になっている。",
+        "Desc": "Sumpter Beasts are friends of humanity. These gentle-hearted creatures are indispensable elements of production and transportation.\nIn Sumeru, your wealth is symbolized by the number of Sumpter Beasts you own. Large merchant caravans and Eremites usually come with very sizable trains of Sumpter Beasts indeed, and this allows them to carry ample supplies and goods across both desert and forest alike.\nSumpter Beasts can adapt to various different natural environments. Long before the forest merchants ever noticed them, these hardworking animals were already the much-relied-upon domesticated beasts of the desert peoples.",
         "HP": 0.8,
         "HPCurve": 1,
         "ATK": 1.0,
@@ -17092,7 +17092,7 @@ var _Monsters = {
         "Title": [
             "Medium Sumpter Beast with Package"
         ],
-        "Desc": "駄獣は人類の友達。温厚なこの生物は、生産と運送に欠かせない頼もしい味方だ。\\nスメールでは、駄獣の数が富を象徴する。大型のキャラバンやエルマイト旅団は通常、大規模な駄獣隊を有しており、これによって砂漠と森の両方に、十分な物資や商品を運ぶことが可能になっている。",
+        "Desc": "Sumpter Beasts are friends of humanity. These gentle-hearted creatures are indispensable elements of production and transportation.\nIn Sumeru, your wealth is symbolized by the number of Sumpter Beasts you own. Large merchant caravans and Eremites usually come with very sizable trains of Sumpter Beasts indeed, and this allows them to carry ample supplies and goods across both desert and forest alike.\nSumpter Beasts can adapt to various different natural environments. Long before the forest merchants ever noticed them, these hardworking animals were already the much-relied-upon domesticated beasts of the desert peoples.",
         "HP": 1.2,
         "HPCurve": 1,
         "ATK": 1.4,
@@ -17115,7 +17115,7 @@ var _Monsters = {
         "Title": [
             "Large Sumpter Beast with Package"
         ],
-        "Desc": "駄獣は人類の友達。温厚なこの生物は、生産と運送に欠かせない頼もしい味方だ。\\nスメールでは、駄獣の数が富を象徴する。大型のキャラバンやエルマイト旅団は通常、大規模な駄獣隊を有しており、これによって砂漠と森の両方に、十分な物資や商品を運ぶことが可能になっている。",
+        "Desc": "Sumpter Beasts are friends of humanity. These gentle-hearted creatures are indispensable elements of production and transportation.\nIn Sumeru, your wealth is symbolized by the number of Sumpter Beasts you own. Large merchant caravans and Eremites usually come with very sizable trains of Sumpter Beasts indeed, and this allows them to carry ample supplies and goods across both desert and forest alike.\nSumpter Beasts can adapt to various different natural environments. Long before the forest merchants ever noticed them, these hardworking animals were already the much-relied-upon domesticated beasts of the desert peoples.",
         "HP": 1.6,
         "HPCurve": 1,
         "ATK": 1.8,
@@ -17134,11 +17134,11 @@ var _Monsters = {
         "_id": 80615,
         "KingdomID": 8,
         "ClassID": 10804,
-        "Name": "トビヘビ",
+        "Name": "Flying Serpent",
         "Title": [
-            "トビヘビ"
+            "Flying Serpent"
         ],
-        "Desc": "ある程度の浮遊ができる爬虫類。\\n実はトビヘビには「飛ぶ」能力が備わっていない。浮遊する力は鳥と同じ中空の骨格と、その中の風元素の残滓によるものである。砂漠は風元素の国ではないが、すべてを蝕む風は一年を通して唸っている。都市も歴史も、砂海の風によって細かな砂となる。この風と共生できる動物だけが、すべてが土に帰った後も砂海で生きているのだ。",
+        "Desc": "A reptile with a limited ability to hover.\nFlying serpents do not truly possess the ability to fly; their ability to hover seems to derive from their bird-like hollow bones and the sparkle of Anemo that imbues them with a subtle influence over the wind. The desert is a far way from the nation of Anemo, but its lands are still ever-graced by gales intent on eroding everything. Everything, from cities to history, will eventually be razed to sand grains by the winnowing currents that drift over the Great Red Sand. Only creatures such as the flying serpents, which have learned to live with the wind, can continue to survive in the desert long after all has been reduced to dust.",
         "HP": 0.6,
         "HPCurve": 1,
         "ATK": 0.8,
@@ -17157,11 +17157,11 @@ var _Monsters = {
         "_id": 90101,
         "KingdomID": 9,
         "ClassID": 10901,
-        "Name": "風魔龍·トワリン",
+        "Name": "Stormterror Dvalin",
         "Title": [
-            "昔日の天空の王者"
+            "Erstwhile King of the Skies"
         ],
-        "Desc": "モンドの「四風守護」の一柱、東風の龍トワリン。\\n長い年月と無限の暗闇の中、かつて澄んでいた宝石も埃で暗くなり、誇り高き龍も侵食され、憎しみに満ちた。\\nしかし、いずれ埃は簡単に拭き取れ、闇と毒もかき消せる。\\n\\n<i>「自由に大空を飛べ。」</i>\\n<i>「ボクたちが出会ったときのように、ボクは風の詩を歌いながら大地を歩き、</i>\\n<i>君は高天の上で世界を見下ろしていた。」</i>\\n<i>「今、空には風雪が無く、大地は緑でいっぱいで、さぞ美しいだろう。」</i>\\n<i>「もし、君が大地を歩み、牧歌や風鈴が奏でる歌を聴いたり、ミツのように甘い酒を味わったりしていれば…」</i>\\n<i>「もし、君がボクのように、君の青い空を飛んでる孤独な、美しい姿を見ることがあれば…」</i>\\n<i>「君もきっと分かってくるだろう。このような大空と大地は、戦う価値があるということを。」</i>",
+        "Desc": "One of The Four Winds of Mondstadt: Dvalin, the Dragon of the East.\nWith the passage of long years and amid boundless darkness, even the purest gem will become dulled by dust, and even the noble dragon might be corrupted and cankered by hatred.\nBut never forget that dust can be wiped away, and the power of doubt and poison can be shattered.\n\n<i>\"Fly freely in the sky.</i>\n<i>\"Just like you did in those days when we met, when I walked upon this land and sang the songs of the wind,</i>\n<i>\"And you soared on high, looking down on the world from above.</i>\n<i>\"Today, the sky is no longer swept by wind and snow. The green grass grows all over the earth, and it is beautiful.</i>\n<i>\"If you too could walk the earth and listen to the songs of shepherds and the scattered sound of wind chimes in the distance, if you could have tasted wine as sweet as honey, you would understand.</i>\n<i>\"How wonderful it would have been if you were as I, witnessing your noble, beautiful form as you soared through the blue sky.</i>\n<i>\"Then you would know that this sky and this earth are both things worth fighting for.\"</i>",
         "Color": "Wind",
         "HP": 9.0,
         "HPCurve": 1,
@@ -17181,11 +17181,11 @@ var _Monsters = {
         "_id": 90201,
         "KingdomID": 9,
         "ClassID": 10902,
-        "Name": "アンドリアス",
+        "Name": "Andrius",
         "Title": [
-            "奔狼の領主"
+            "Dominator of Wolves"
         ],
-        "Desc": "奔狼領を見守る「ルピカ」、尊く崇高な魂。\\n群狼が脅威に晒された時に、彼は狼の姿で現れ、自らの蒼牙と鋭爪を示す。\\n\\n奔狼領の狼はモンド人にとって不気味な影である。\\n一瞬で樹木の間を駆ける残影、予測不可能な遠吠え、森の中から微かに感じられる目線。\\nだが、人は狼の冷酷な目と直視できる機会はほとんどない。何故ならここには「王狼」が民の為に定めた掟があるからだ。",
+        "Desc": "The noblest and greatest of souls, who watches over the lupical of Wolvendom.\nWhen the wolfpack is imperiled, it will emerge in the form of a wolf and show forth its fangs and claws.\n\nThe wolves of Wolvendom are frightening phantoms to the people of Mondstadt:\nA blurred shape flashing through the forest, a chilling howl in the indeterminate distance, the creeping sense of eyes constantly nailed to their backs...\nHumans rarely have the opportunity to lock their eyes with a wolf, for this is the law Lupus Boreas laid down for its race.",
         "HP": 18.0,
         "HPCurve": 1,
         "ATK": 7.2,
@@ -17212,11 +17212,11 @@ var _Monsters = {
         "_id": 90301,
         "KingdomID": 9,
         "ClassID": 10903,
-        "Name": "「公子」",
+        "Name": "Childe P1",
         "Title": [
-            "ファトゥス第十一位"
+            "Eleventh of the Fatui Harbingers"
         ],
-        "Desc": "ファデュイの執行官第十一位、「公子」タルタリヤ。\\n不吉な「邪眼」から力を吸い取り、暗闇の地で習得した武術で戦う。\\n\\n無限の戦闘欲を持つ純粋な戦士。\\n血まみれの争い、生と死の挑戦は、彼にとって喜びの試練に過ぎない。\\n若い「公子」の戦績は広く知られている。\\nだが、彼自身にとってはどうでもいい話だ。\\n\\n何故なら…\\n<i>「お前の運命は争いの嵐の目となる。」</i>\\n<i>「兵刃を交える音は、常にお前の旋律。」</i>\\n<i>「暗闇の記憶に足を踏み入れ、」</i>\\n<i>「世界を破壊する力を手に入れるがいい。」</i>。",
+        "Desc": "\"Childe\" Tartaglia, Eleventh of the Fatui Harbingers.\nHe draws power from the ominous Delusion he possesses and fights using martial arts that he learned in a land of darkness.\n\nHe is a pure warrior with an insatiable lust for battle.\nEach bloody conflict, each life-and-death struggle is a delightful trial to him.\nPeople say that the young Childe is famed throughout the land for his battle prowess.\nBut he has never taken big talk of this kind to heart.\n\nAfter all...\n<i>\"You shall ever be the eye of the storm,</i>\n<i>\"And the clashing of steel shall ever accompany you.</i>\n<i>\"The pitch-black memory of stepping into uttermost darkness,</i>\n<i>\"Shall, at last, become the strength by which you will overturn this world.\"</i>",
         "Color": "Water",
         "HP": 6.0,
         "HPCurve": 1,
@@ -17252,11 +17252,11 @@ var _Monsters = {
         "_id": 90302,
         "KingdomID": 9,
         "ClassID": 10903,
-        "Name": "「公子」",
+        "Name": "Childe P2",
         "Title": [
-            "邪眼解放"
+            "Delusion Unleashed"
         ],
-        "Desc": "ファデュイの執行官第十一位、「公子」タルタリヤ。\\n不吉な「邪眼」から力を吸い取り、暗闇の地で習得した武術で戦う。\\n\\n無限の戦闘欲を持つ純粋な戦士。\\n血まみれの争い、生と死の挑戦は、彼にとって喜びの試練に過ぎない。\\n若い「公子」の戦績は広く知られている。\\nだが、彼自身にとってはどうでもいい話だ。\\n\\n何故なら…\\n<i>「お前の運命は争いの嵐の目となる。」</i>\\n<i>「兵刃を交える音は、常にお前の旋律。」</i>\\n<i>「暗闇の記憶に足を踏み入れ、」</i>\\n<i>「世界を破壊する力を手に入れるがいい。」</i>。",
+        "Desc": "\"Childe\" Tartaglia, Eleventh of the Fatui Harbingers.\nHe draws power from the ominous Delusion he possesses and fights using martial arts that he learned in a land of darkness.\n\nHe is a pure warrior with an insatiable lust for battle.\nEach bloody conflict, each life-and-death struggle is a delightful trial to him.\nPeople say that the young Childe is famed throughout the land for his battle prowess.\nBut he has never taken big talk of this kind to heart.\n\nAfter all...\n<i>\"You shall ever be the eye of the storm,</i>\n<i>\"And the clashing of steel shall ever accompany you.</i>\n<i>\"The pitch-black memory of stepping into uttermost darkness,</i>\n<i>\"Shall, at last, become the strength by which you will overturn this world.\"</i>",
         "Color": "Elec",
         "HP": 6.0,
         "HPCurve": 1,
@@ -17292,11 +17292,11 @@ var _Monsters = {
         "_id": 90303,
         "KingdomID": 9,
         "ClassID": 10903,
-        "Name": "「公子」",
+        "Name": "Childe P3",
         "Title": [
             "Foul Legacy Transformation"
         ],
-        "Desc": "ファデュイの執行官第十一位、「公子」タルタリヤ。\\n不吉な「邪眼」から力を吸い取り、暗闇の地で習得した武術で戦う。\\n\\n無限の戦闘欲を持つ純粋な戦士。\\n血まみれの争い、生と死の挑戦は、彼にとって喜びの試練に過ぎない。\\n若い「公子」の戦績は広く知られている。\\nだが、彼自身にとってはどうでもいい話だ。\\n\\n何故なら…\\n<i>「お前の運命は争いの嵐の目となる。」</i>\\n<i>「兵刃を交える音は、常にお前の旋律。」</i>\\n<i>「暗闇の記憶に足を踏み入れ、」</i>\\n<i>「世界を破壊する力を手に入れるがいい。」</i>。",
+        "Desc": "\"Childe\" Tartaglia, Eleventh of the Fatui Harbingers.\nHe draws power from the ominous Delusion he possesses and fights using martial arts that he learned in a land of darkness.\n\nHe is a pure warrior with an insatiable lust for battle.\nEach bloody conflict, each life-and-death struggle is a delightful trial to him.\nPeople say that the young Childe is famed throughout the land for his battle prowess.\nBut he has never taken big talk of this kind to heart.\n\nAfter all...\n<i>\"You shall ever be the eye of the storm,</i>\n<i>\"And the clashing of steel shall ever accompany you.</i>\n<i>\"The pitch-black memory of stepping into uttermost darkness,</i>\n<i>\"Shall, at last, become the strength by which you will overturn this world.\"</i>",
         "HP": 10.0,
         "HPCurve": 1,
         "ATK": 14.0,
@@ -17325,11 +17325,11 @@ var _Monsters = {
         "_id": 90401,
         "KingdomID": 9,
         "ClassID": 10904,
-        "Name": "若陀龍王",
+        "Name": "Azhdaha",
         "Title": [
-            "封印されし岩龍の王"
+            "Sealed Lord of Vishaps"
         ],
-        "Desc": "その寿命は山岳の如く、いにしえより生きる巨龍。\\n遥か昔、記憶に忘れられし時代、巨竜は岩王帝君と同じ道を歩んでいた。しかし、やがて道を違え、暗き地の底へと封印される。長い年月を経るにつれ、その力は徐々に失われ、形すらも歪んでいった。\\n鎖の振動と巨龍の轟きが、山々の間に響き渡ったという。",
+        "Desc": "An enormous dragon as ancient as the mountains themselves.\nIn an age that has all but faded from memory, he stood shoulder to shoulder with one who ruled over a harbor of stone. But in the end, the two came into conflict, and the dragon was banished to a dark place deep underground. Over the long years of his imprisonment, his power has slowly dissipated. He has also become disfigured from the various kinds of erosion he has been subjected to.\nThe faint rattling of this dragon lord's shackles and his deep, angry growl echo through the bowels of the mountains like memories of a bygone era.",
         "Color": "Rock",
         "HP": 36.0,
         "HPCurve": 1,
@@ -17368,11 +17368,11 @@ var _Monsters = {
         "_id": 90501,
         "KingdomID": 9,
         "ClassID": 10905,
-        "Name": "「淑女」",
+        "Name": "La Signora P1",
         "Title": [
-            "ファトゥス第八位"
+            "Eighth of the Fatui Harbingers"
         ],
-        "Desc": "ファトゥス第八位の「淑女」。\\n邪眼の権能を行使する他のファデュイとは違い、邪眼は全てを飲み込む烈火を抑制するものである。殺し合いの兵器と呼ぶより、拘束の道具と呼んだ方がより適切だ。\\nそれは長きに渡る年月の間、積み重なった余燼が邪眼の霜の封印を破った後、彼女に塗った歪んだメイクである。\\n\\n瞳に夜明けの茜色が映り、彼女は最後、烈焔の翼を広げ、払暁へ飛んでいった。\\n<i>「しかしあれは暁ではない、親愛なるロザリンよ。あれは、全てを燃やし尽くす火の海だ。」</i>\\n光の中で、その声は彼女にそう言った。\\n\\nだが、それでも構わない。彼女は分かっていた、自らがすでに烈火に呑まれていることを。",
+        "Desc": "Signora, the Eighth of the Fatui Harbingers.\nUnlike other Fatui who use the authority granted by Delusions, her Delusion is meant to shackle a flame that will devour everything. As opposed to a weapon used to kill, it might be more fitting to consider this a tool of imprisonment.\nAnd it was the embers of that flame, which had accumulated over many long years, that would break through the frosty seal of the Delusion and apply a warped rouge upon her.\n\nThe crimson dawn was reflected in her pupils, and at last, she unfolded her flaming wings and flew towards the light.\n<i>\"But that light is not the dawn, dear Rosalyne. That is a sea of flame that will consume everything.\"</i>\nA voice spoke to her amidst the light.\n\nYet it mattered not, for she knew in her heart that the flames had devoured her long ago.",
         "Color": "Ice",
         "HP": 5.0,
         "HPCurve": 2,
@@ -17396,11 +17396,11 @@ var _Monsters = {
         "_id": 90502,
         "KingdomID": 9,
         "ClassID": 10905,
-        "Name": "焚尽の灼炎魔女",
+        "Name": "Crimson Witch of Embers",
         "Title": [
-            "ロザリン·クルーズチカ·ローエファルタ"
+            "Rosalyne-Kruzchka Lohefalter"
         ],
-        "Desc": "ファトゥス第八位の「淑女」。\\n邪眼の権能を行使する他のファデュイとは違い、邪眼は全てを飲み込む烈火を抑制するものである。殺し合いの兵器と呼ぶより、拘束の道具と呼んだ方がより適切だ。\\nそれは長きに渡る年月の間、積み重なった余燼が邪眼の霜の封印を破った後、彼女に塗った歪んだメイクである。\\n\\n瞳に夜明けの茜色が映り、彼女は最後、烈焔の翼を広げ、払暁へ飛んでいった。\\n<i>「しかしあれは暁ではない、親愛なるロザリンよ。あれは、全てを燃やし尽くす火の海だ。」</i>\\n光の中で、その声は彼女にそう言った。\\n\\nだが、それでも構わない。彼女は分かっていた、自らがすでに烈火に呑まれていることを。",
+        "Desc": "Signora, the Eighth of the Fatui Harbingers.\nUnlike other Fatui who use the authority granted by Delusions, her Delusion is meant to shackle a flame that will devour everything. As opposed to a weapon used to kill, it might be more fitting to consider this a tool of imprisonment.\nAnd it was the embers of that flame, which had accumulated over many long years, that would break through the frosty seal of the Delusion and apply a warped rouge upon her.\n\nThe crimson dawn was reflected in her pupils, and at last, she unfolded her flaming wings and flew towards the light.\n<i>\"But that light is not the dawn, dear Rosalyne. That is a sea of flame that will consume everything.\"</i>\nA voice spoke to her amidst the light.\n\nYet it mattered not, for she knew in her heart that the flames had devoured her long ago.",
         "Color": "Fire",
         "HP": 10.0,
         "HPCurve": 2,
@@ -17424,11 +17424,11 @@ var _Monsters = {
         "_id": 90602,
         "KingdomID": 9,
         "ClassID": 10906,
-        "Name": "禍津御建鳴神命",
+        "Name": "Magatsu Mitake Narukami no Mikoto",
         "Title": [
-            "雷電の稲妻殿"
+            "Raiden no Inazuma Tono"
         ],
-        "Desc": "雷電将軍の権能を代行する人形。「永遠」を脅かす敵と対抗するための姿である。\\n「永遠」を遂行する雷電影の協力者として、彼女は一切の疑問や恐怖、そして雑念を抱かず、常に全力で身を尽くしてきた。\\n眞と影の時代において、影は自分と同じような責任を負い、惨憺たる喪失を味わったと彼女は聞いた。\\n二つの影が重なったとき、「彼女」の永遠の意志であったはずのものに、無数の亀裂が見えた。運命は輪廻するもの。彼女は約束通り、宣戦布告しなければならない。\\n\\n<i>「この身は、無上なる威厳を象徴し、一国を統べる権限を与えられ、『雷電将軍』の一切を凝集したもの」</i>\\n<i>「当然のことながら、影が前進する中、絶え間なく失われていく苦しみと、永遠を目指す決心も受け継いでいます」</i>\\n<i>「決心、勇猛、愛慕、憎悪…そのすべてが時間という長い川の中で歪み、変わっていくのです」</i>\\n<i>「『規則』のみが、永遠を保つことができる」</i>",
+        "Desc": "This is the form that the puppet that inherited the Raiden Shogun's authority takes when she is opposing those who threaten Eternity.\nAs the Raiden Shogun's assistant in pursuing eternity, she has never doubted, never felt fear, never given anything less than her best, never been disturbed by idle thoughts.\nShe once heard about how Ei had shouldered a similar duty when Makoto was also present, suffering much agonizing loss in the process.\nWhen the two shadows overlapped once more, however, she could only see the countless fine fractures in what should have been \"her\" eternal will. Since fate is destined for cyclicality, she must fulfill her promise and declare war on \"her.\"\n\n<i>Mine is the most supreme and noble form. Power over the realm has been vested within me, and I am the essence of all that is the \"Raiden Shogun.\"</i>\n<i>\"Naturally, I have also inherited the pain of Ei's countless losses and her will to attain Eternity.</i>\n<i>\"Resolve, valor, love, hate... They will all twist in the river of time.</i>\n<i>\"But the 'rules' will never change.\"</i>",
         "Color": "Elec",
         "HP": 20.0,
         "HPCurve": 2,
@@ -17459,11 +17459,11 @@ var _Monsters = {
         "_id": 90701,
         "KingdomID": 9,
         "ClassID": 10907,
-        "Name": "「正機の神」",
+        "Name": "Shouki no Kami P1",
         "Title": [
-            "七葉寂照秘密主"
+            "Everlasting Lord of Arcane Wisdom"
         ],
-        "Desc": "スメール教令院に属する六大学院の力を集めて創った人造正機神。真の神に匹敵するほどの力を持つ。\\n世の人がこれを偽りの神と呼ぶならば、彼らは「神」という言葉の真意を理解していない。\\nもし人を超えた者を神とするのならば、\\n正機の神はまさにすべてを知り、この上ない力を背負う、人を越えた者と言えよう。\\nもし人を愛する者を神とするのならば、\\n正機の神は人に平等な失敗を与えることを知る、人を愛する者と言えよう。\\nもし人を観る者を神とするのならば\\n……\\n…………\\n正機の神は無数の愛別離、怨憎会、そして嗔痴を覗きみているがゆえに、人を観る者と言えよう。\\n\\n<i>「汝らは幸福を手にし過ぎた」</i>\\n<i>「おかげで汝らは愚かに、傲慢になり——恐ろしいほど貪欲になった」</i>\\n<i>「この時代を終わらせよう！」</i>\\n<i>「新しき神に、古き神の敗北を告げさせるのだ」</i>\\n<i>「哀れなる人類よ…跪くならば今のうちだ」</i>",
+        "Desc": "Shouki no Kami, as an artificial divinity created using all the might of Sumeru's Six Darshans, has power that rivals that of true gods.\nBut those of this world who call such a being a \"false deity\" misunderstand the true meaning of the word.\nShouki no Kami now understands countless things and shoulders unassailable might, and may be said to surpass mortals.\nIf gods must love mortals,\nthen Shouki no Kami, who grants failure in equal measure to humanity, loves them also.\nIf gods must watch over humanity,\n...\n...\nthen Shouki no Kami, who has borne witness to infinite love, hatred, partings, grudges, and maddening anger — thus does he watch over mortals.\n\n<i>\"Too much happiness you have had!\"</i>\n<i>\"It has made you foolish. Arrogant. Horrifying in your greed.\"</i>\n<i>\"Let this era end!\"</i>\n<i>\"Let the new god announce the defeat of the old.\"</i>\n<i>\"Foolish mortal... There is yet time for you to kneel.\"</i>",
         "HP": 10.0,
         "HPCurve": 2,
         "ATK": 5.0,
@@ -17486,11 +17486,11 @@ var _Monsters = {
         "_id": 90702,
         "KingdomID": 9,
         "ClassID": 10907,
-        "Name": "「正機の神」",
+        "Name": "Shouki no Kami P2",
         "Title": [
-            "七葉寂照秘密主"
+            "Everlasting Lord of Arcane Wisdom"
         ],
-        "Desc": "スメール教令院に属する六大学院の力を集めて創った人造正機神。真の神に匹敵するほどの力を持つ。\\n世の人がこれを偽りの神と呼ぶならば、彼らは「神」という言葉の真意を理解していない。\\nもし人を超えた者を神とするのならば、\\n正機の神はまさにすべてを知り、この上ない力を背負う、人を越えた者と言えよう。\\nもし人を愛する者を神とするのならば、\\n正機の神は人に平等な失敗を与えることを知る、人を愛する者と言えよう。\\nもし人を観る者を神とするのならば\\n……\\n…………\\n正機の神は無数の愛別離、怨憎会、そして嗔痴を覗きみているがゆえに、人を観る者と言えよう。\\n\\n<i>「汝らは幸福を手にし過ぎた」</i>\\n<i>「おかげで汝らは愚かに、傲慢になり——恐ろしいほど貪欲になった」</i>\\n<i>「この時代を終わらせよう！」</i>\\n<i>「新しき神に、古き神の敗北を告げさせるのだ」</i>\\n<i>「哀れなる人類よ…跪くならば今のうちだ」</i>",
+        "Desc": "Shouki no Kami, as an artificial divinity created using all the might of Sumeru's Six Darshans, has power that rivals that of true gods.\nBut those of this world who call such a being a \"false deity\" misunderstand the true meaning of the word.\nShouki no Kami now understands countless things and shoulders unassailable might, and may be said to surpass mortals.\nIf gods must love mortals,\nthen Shouki no Kami, who grants failure in equal measure to humanity, loves them also.\nIf gods must watch over humanity,\n...\n...\nthen Shouki no Kami, who has borne witness to infinite love, hatred, partings, grudges, and maddening anger — thus does he watch over mortals.\n\n<i>\"Too much happiness you have had!\"</i>\n<i>\"It has made you foolish. Arrogant. Horrifying in your greed.\"</i>\n<i>\"Let this era end!\"</i>\n<i>\"Let the new god announce the defeat of the old.\"</i>\n<i>\"Foolish mortal... There is yet time for you to kneel.\"</i>",
         "HP": 9.0,
         "HPCurve": 2,
         "ATK": 6.0,
@@ -17530,11 +17530,11 @@ var _Monsters = {
         "_id": 90800,
         "KingdomID": 9,
         "ClassID": 109080,
-        "Name": "起源オアシスの守護者",
+        "Name": "Warden of Oasis Prime",
         "Title": [
-            "「火種」によって蘇った生命"
+            "Revived By the Fire Seed"
         ],
-        "Desc": "アペプはかつて数多の子孫と共に、芳しい海にある百尺の巨木と千里と続く蔓草の中で棲んでいた——その姿はまるで水を得た魚のようであった。やがて草木が枯れて塵となると、無数の砂粒のように小さな生き物が、その土地に脆い城と国を築いた。\\nアペプはかつて数多の子孫と共に、砂海を熱き湯のように沸き返らせ、城を落ち葉のように吹き散らした。やがて新たな砂海の王と故郷を失った王は和解し、陽の光に照らされる砂丘はすべて人と神に属すこととなった。そして、龍のオアシスはその心の中に残った。\\nアペプはかつて数多の子孫と共に進化の知識を共有した。なぜなら、流水が腐ることはないが、朽ちた木は必ず倒れるからである。そして最後、砂の王との約束を果たして究極の知恵を手に入れた。それ以降、その目には終末の景色、果てしない世界の滅亡しか映せない。\\nアペプはかつて独りで世界の滅亡の景色に溺れていた。すべての人、神、龍、獣、鳥、魚と——それからすべての記憶、知恵、言葉、怨嗟は色のない塵となって、最後の月光は白炎の雨となり荒土に落ちる。\\n……\\nアペプはかつて砂海の底を行宮ではなく、そこを自身の墓だと考えていた。「知恵」の毒は、すぐさまアペプを幾星霜の怨嗟と怒りから解放させた。アペプは既に、終末の色を欠いた景色に退屈を感じていた。やがて、もっとも若い神と金色の旅人によってアペプは思い出すことになる。自分が過去に支配していた青々とした土地が金メッキの荒原となり、自分の子孫がそこで生きるために醜く姿を歪めていようとも、その心の中にはかつてのオアシスの景色がずっと大切に残っていることを。",
+        "Desc": "Apep walked through the water like a fish with its many offspring in a sea of fragrant grass, gigantic trees, and unimaginably long vines. Finally, the grass, trees, and vines withered and turned into dust, while countless beings as minute as grains of gravel built a fragile kingdom upon Apep's land.\nApep and its offspring let the sea of sand rage like boiling water and swept houses down as if they were falling leaves. Until the day when the new Lord of Sand reconciled with the king who lost their homeland, the dunes under the sun belonged to humanity, while the dragon's oasis remained in the hearts of the dragons.\nApep shared the knowledge of evolution with its many offspring, because spreading knowledge ensures dissemination while the stagnation of hoarded wisdom courted only decay. Till the day the promise between it and the Lord of Sand was finally attained, with ultimate wisdom claimed. Henceforth, it reaped only sights of oblivion, of an endless calamity.\nApep found itself swallowed alone amidst the scenery of the catastrophe. All the people, gods, dragons, beasts, birds, and fish. All memories, wisdom, words, and hatred were ground into colorless dust, and the last of the moonlight burned away into a rain of pale fire, falling on the barren land.\n...\nApep once deemed the bottom of the sea of sand to be its grave, not the palace of a dispossessed king. The poison of \"wisdom\" would soon free Apep from the hatred and anger festering within it over countless moons. Apep had grown weary of the colorless apocalypse. Then, finally, the young god and the golden Traveler let it recall once again, even though the verdant land it once ruled had been reduced to this gilded wasteland, even though Apep and its many offspring had grown twisted and wretched to secure their continued survival therein, Apep still treasured the sight and scenes of the oasis, sparkling in its heart.",
         "Color": "Grass",
         "HP": 8.0,
         "HPCurve": 2,
@@ -17558,11 +17558,11 @@ var _Monsters = {
         "_id": 90801,
         "KingdomID": 9,
         "ClassID": 109080,
-        "Name": "終末オアシスの守護者",
+        "Name": "Warden of the Last Oasis",
         "Title": [
-            "千年もの「世界の滅亡」を経て進化した生命"
+            "Evolved From an Apocalyptic Millennium"
         ],
-        "Desc": "アペプはかつて数多の子孫と共に、芳しい海にある百尺の巨木と千里と続く蔓草の中で棲んでいた——その姿はまるで水を得た魚のようであった。やがて草木が枯れて塵となると、無数の砂粒のように小さな生き物が、その土地に脆い城と国を築いた。\\nアペプはかつて数多の子孫と共に、砂海を熱き湯のように沸き返らせ、城を落ち葉のように吹き散らした。やがて新たな砂海の王と故郷を失った王は和解し、陽の光に照らされる砂丘はすべて人と神に属すこととなった。そして、龍のオアシスはその心の中に残った。\\nアペプはかつて数多の子孫と共に進化の知識を共有した。なぜなら、流水が腐ることはないが、朽ちた木は必ず倒れるからである。そして最後、砂の王との約束を果たして究極の知恵を手に入れた。それ以降、その目には終末の景色、果てしない世界の滅亡しか映せない。\\nアペプはかつて独りで世界の滅亡の景色に溺れていた。すべての人、神、龍、獣、鳥、魚と——それからすべての記憶、知恵、言葉、怨嗟は色のない塵となって、最後の月光は白炎の雨となり荒土に落ちる。\\n……\\nアペプはかつて砂海の底を行宮ではなく、そこを自身の墓だと考えていた。「知恵」の毒は、すぐさまアペプを幾星霜の怨嗟と怒りから解放させた。アペプは既に、終末の色を欠いた景色に退屈を感じていた。やがて、もっとも若い神と金色の旅人によってアペプは思い出すことになる。自分が過去に支配していた青々とした土地が金メッキの荒原となり、自分の子孫がそこで生きるために醜く姿を歪めていようとも、その心の中にはかつてのオアシスの景色がずっと大切に残っていることを。",
+        "Desc": "Apep walked through the water like a fish with its many offspring in a sea of fragrant grass, gigantic trees, and unimaginably long vines. Finally, the grass, trees, and vines withered and turned into dust, while countless beings as minute as grains of gravel built a fragile kingdom upon Apep's land.\nApep and its offspring let the sea of sand rage like boiling water and swept houses down as if they were falling leaves. Until the day when the new Lord of Sand reconciled with the king who lost their homeland, the dunes under the sun belonged to humanity, while the dragon's oasis remained in the hearts of the dragons.\nApep shared the knowledge of evolution with its many offspring, because spreading knowledge ensures dissemination while the stagnation of hoarded wisdom courted only decay. Till the day the promise between it and the Lord of Sand was finally attained, with ultimate wisdom claimed. Henceforth, it reaped only sights of oblivion, of an endless calamity.\nApep found itself swallowed alone amidst the scenery of the catastrophe. All the people, gods, dragons, beasts, birds, and fish. All memories, wisdom, words, and hatred were ground into colorless dust, and the last of the moonlight burned away into a rain of pale fire, falling on the barren land.\n...\nApep once deemed the bottom of the sea of sand to be its grave, not the palace of a dispossessed king. The poison of \"wisdom\" would soon free Apep from the hatred and anger festering within it over countless moons. Apep had grown weary of the colorless apocalypse. Then, finally, the young god and the golden Traveler let it recall once again, even though the verdant land it once ruled had been reduced to this gilded wasteland, even though Apep and its many offspring had grown twisted and wretched to secure their continued survival therein, Apep still treasured the sight and scenes of the oasis, sparkling in its heart.",
         "Color": "Grass",
         "HP": 9.0,
         "HPCurve": 2,
@@ -17586,9 +17586,9 @@ var _Monsters = {
         "_id": 90802,
         "KingdomID": 9,
         "ClassID": 109081,
-        "Name": "基本増殖生命体",
+        "Name": "Preliminary Proliferating Organism",
         "Title": [
-            "千年もの「世界の滅亡」を経て進化した生命"
+            "Evolved From an Apocalyptic Millennium"
         ],
         "Color": "Grass",
         "HP": 0.8,
@@ -17612,9 +17612,9 @@ var _Monsters = {
         "_id": 90803,
         "KingdomID": 9,
         "ClassID": 109081,
-        "Name": "捕食増殖生命体",
+        "Name": "Predatory Proliferating Organism",
         "Title": [
-            "千年もの「世界の滅亡」を経て進化した生命"
+            "Evolved From an Apocalyptic Millennium"
         ],
         "Color": "Grass",
         "HP": 1.2,
@@ -17638,9 +17638,9 @@ var _Monsters = {
         "_id": 90804,
         "KingdomID": 9,
         "ClassID": 109081,
-        "Name": "防衛増殖生命体",
+        "Name": "Protective Proliferating Organism",
         "Title": [
-            "千年もの「世界の滅亡」を経て進化した生命"
+            "Evolved From an Apocalyptic Millennium"
         ],
         "Color": "Grass",
         "HP": 1.6,
@@ -17664,9 +17664,9 @@ var _Monsters = {
         "_id": 90805,
         "KingdomID": 9,
         "ClassID": 109081,
-        "Name": "飼育増殖生命体",
+        "Name": "Provender Proliferating Organism",
         "Title": [
-            "千年もの「世界の滅亡」を経て進化した生命"
+            "Evolved From an Apocalyptic Millennium"
         ],
         "Color": "Grass",
         "HP": 1.6,
@@ -17696,9 +17696,9 @@ var _Monsters = {
         "_id": 90806,
         "KingdomID": 9,
         "ClassID": 109081,
-        "Name": "破壊増殖生命体",
+        "Name": "Pernicious Proliferating Organism",
         "Title": [
-            "千年もの「世界の滅亡」を経て進化した生命"
+            "Evolved From an Apocalyptic Millennium"
         ],
         "Color": "Grass",
         "HP": 1.0,
@@ -17722,9 +17722,9 @@ var _Monsters = {
         "_id": 90807,
         "KingdomID": 9,
         "ClassID": 109081,
-        "Name": "巣作り増殖生命体",
+        "Name": "Perch Proliferating Organism",
         "Title": [
-            "千年もの「世界の滅亡」を経て進化した生命"
+            "Evolved From an Apocalyptic Millennium"
         ],
         "Color": "Grass",
         "HP": 1.2,
@@ -17748,11 +17748,11 @@ var _Monsters = {
         "_id": 90901,
         "KingdomID": 9,
         "ClassID": 10909,
-        "Name": "呑星の鯨",
+        "Name": "All-Devouring Narwhal",
         "Title": [
-            "地上大湖の無名の主"
+            "Visitor From the Far Side of the Sea of Stars"
         ],
-        "Desc": "謎の異界の巨獣。\\n詩人はしばしば、星空を海原に例える。その目で月の浮かばない漆黒の海面、あるいは夢で、銀河に似た光を放つ無数の浮遊生物を見たことがあるのかもしれない。もしくは、海面に降り注ぐ月明かりが波に散らされる様子が、輝く星に思えた可能性がある。最も幻想的な物語、または荒唐無稽なでたらめの中で、宇宙の最奥にある真の星々もまた、テイワットのように活気に溢れている。そして宇宙そのものは、まるで海原のようだ。しかし現実的に考えれば、生命に満ちた深邃な宇宙が本当に存在するのなら、なぜそれらの生命はいまだにテイワット人との邂逅を果たせていないのだろう？\\nもしかすると宇宙は、テイワットへと浸入し続けているのかもしれない。より上位の意志が彼らとの境界を定めたのは、おそらくこの世界を守るためだろう。",
+        "Desc": "A mysterious and gargantuan creature from another world.\nPoets often liken the starry sky to the ocean. They've seen or dreamt of countless bioluminescent plankton floating on a moonless sea, resembling a galaxy, or the moonlight ripped apart by waves on the sea's surface, like shimmering stars. In the most fantastical stories or outrageous lies, the stars found in the depths of the cosmos might be teeming with life, much like Teyvat, and the universe itself is akin to an ocean. Realistically speaking, however, if a profound universe full of life exists, why hasn't any of that life made contact with Teyvat?\nMaybe the universe has been constantly trying to infiltrate Teyvat, or maybe a higher power created borders to protect this world.",
         "Color": "Water",
         "HP": 20.0,
         "HPCurve": 2,
@@ -17778,11 +17778,11 @@ var _Monsters = {
         "_id": 90902,
         "KingdomID": 9,
         "ClassID": 10909,
-        "Name": "呑星の鯨",
+        "Name": "All-Devouring Narwhal - Phantom",
         "Title": [
-            "地上大湖の無名の主"
+            "Visitor from the Far Side of the Sea of Stars"
         ],
-        "Desc": "謎の異界の巨獣。\\n詩人はしばしば、星空を海原に例える。その目で月の浮かばない漆黒の海面、あるいは夢で、銀河に似た光を放つ無数の浮遊生物を見たことがあるのかもしれない。もしくは、海面に降り注ぐ月明かりが波に散らされる様子が、輝く星に思えた可能性がある。最も幻想的な物語、または荒唐無稽なでたらめの中で、宇宙の最奥にある真の星々もまた、テイワットのように活気に溢れている。そして宇宙そのものは、まるで海原のようだ。しかし現実的に考えれば、生命に満ちた深邃な宇宙が本当に存在するのなら、なぜそれらの生命はいまだにテイワット人との邂逅を果たせていないのだろう？\\nもしかすると宇宙は、テイワットへと浸入し続けているのかもしれない。より上位の意志が彼らとの境界を定めたのは、おそらくこの世界を守るためだろう。",
+        "Desc": "A mysterious and gargantuan creature from another world.\nPoets often liken the starry sky to the ocean. They've seen or dreamt of countless bioluminescent plankton floating on a moonless sea, resembling a galaxy, or the moonlight ripped apart by waves on the sea's surface, like shimmering stars. In the most fantastical stories or outrageous lies, the stars found in the depths of the cosmos might be teeming with life, much like Teyvat, and the universe itself is akin to an ocean. Realistically speaking, however, if a profound universe full of life exists, why hasn't any of that life made contact with Teyvat?\nMaybe the universe has been constantly trying to infiltrate Teyvat, or maybe a higher power created borders to protect this world.",
         "Color": "Elec",
         "HP": 12.0,
         "HPCurve": 2,
@@ -17808,11 +17808,11 @@ var _Monsters = {
         "_id": 90903,
         "KingdomID": 9,
         "ClassID": 10909,
-        "Name": "呑星の鯨",
+        "Name": "Eye of the Maelstrom",
         "Title": [
-            "地上大湖の無名の主"
+            "Visitor from the Far Side of the Sea of Stars"
         ],
-        "Desc": "謎の異界の巨獣。\\n詩人はしばしば、星空を海原に例える。その目で月の浮かばない漆黒の海面、あるいは夢で、銀河に似た光を放つ無数の浮遊生物を見たことがあるのかもしれない。もしくは、海面に降り注ぐ月明かりが波に散らされる様子が、輝く星に思えた可能性がある。最も幻想的な物語、または荒唐無稽なでたらめの中で、宇宙の最奥にある真の星々もまた、テイワットのように活気に溢れている。そして宇宙そのものは、まるで海原のようだ。しかし現実的に考えれば、生命に満ちた深邃な宇宙が本当に存在するのなら、なぜそれらの生命はいまだにテイワット人との邂逅を果たせていないのだろう？\\nもしかすると宇宙は、テイワットへと浸入し続けているのかもしれない。より上位の意志が彼らとの境界を定めたのは、おそらくこの世界を守るためだろう。",
+        "Desc": "A mysterious and gargantuan creature from another world.\nPoets often liken the starry sky to the ocean. They've seen or dreamt of countless bioluminescent plankton floating on a moonless sea, resembling a galaxy, or the moonlight ripped apart by waves on the sea's surface, like shimmering stars. In the most fantastical stories or outrageous lies, the stars found in the depths of the cosmos might be teeming with life, much like Teyvat, and the universe itself is akin to an ocean. Realistically speaking, however, if a profound universe full of life exists, why hasn't any of that life made contact with Teyvat?\nMaybe the universe has been constantly trying to infiltrate Teyvat, or maybe a higher power created borders to protect this world.",
         "Color": "Water",
         "HP": 10,
         "HPCurve": 2,
@@ -17835,11 +17835,11 @@ var _Monsters = {
         "_id": 91001,
         "KingdomID": 9,
         "ClassID": 10910,
-        "Name": "「召使」",
+        "Name": "The Knave",
         "Title": [
-            "ファトゥス第四位"
+            "Fourth of the Fatui Harbingers"
         ],
-        "Desc": "ファデュイ執行官第四位「召使」。\\n彼女の運命には古き凶月の血が流れている。それは渇望も、力も、呪いも、王朝が有した全てを彼女に授けた。\\n短い年月の間に彼女は無数の苦難を見届け、そして味わってきた——黒い日が昇った時に、先祖が毒を飲んだように。\\n\\nだが苦難であれ運命であれ、彼女にとっては決して致命的な毒ではない。\\nそれは壁炉の中で静かに燃える薪であり、子供たちに暖かさをもたらすための炉火でもある。\\n\\nいつの日か、今も微弱な炉火が旧世界の全てを燃やし、凶月の最後の血裔も焼き尽くすだろう。\\nいつの日か、今も未熟な子供たちが往日の運命を打ち破り、彼女が夢見る涙のない未来を迎えるだろう。\\nその日まで——夜明けが訪れるまで——ペルヴェーレという者は、その弱く甘い夢を見守る。\\n\\n<i>「運命が蒼白の道を築いたならば、それを凶月の血色に染めよう」</i>\\n<i>「たとえ消えかけの蝋燭の火でも、夜明けの前に苦厄を焼き尽くすには十分だろう」</i>",
+        "Desc": "<color style='color:#cc0000'>When The Knave casts certain skills, she will lose 1.5% HP. If the skill hit a character, she will heal 3% HP and inflict Bond of Life, cause the character to lose HP over time.\nIf the character already has Bond of Life, she will deal 250% of the original DMG.</color>\nThe Knave, Fourth of the Fatui Harbingers.\nThe ancient balemoon blood flows within her fate, granting her all that the dynasty once had — yearning, power, and curses alike.\nIn her short life, she has supped of countless agonies and drunk deep of the cup of suffering, just as her ancestors once did when they imbibed poison at the rising of the dark sun.\n\nStill, neither suffering nor fate has proved a fatal toxin to her.\nInstead, they are the firewood fueling her quietly burning hearth, and are the fire bringing her children warmth.\n\nSomeday, the hearth-fire's faint radiance shall burn the old world away, incinerating the final scion of the baleful moon as well.\nSomeday, these still immature children will break free of ancient fate and usher in the future without tears she dreams of.\nBut until that time comes, until dawn breaks, the one named Peruere shall stand guard over their fragile, sweet dreams.\n<i>\"If fate should pave for us a pale road, let us dye it the bloody crimson of the bale moon.\"</i>\n<i>\"Even a flickering, famished fire can burn all suffering away before daybreak.\"</i>",
         "Color": "Fire",
         "HP": 24,
         "HPCurve": 2,
@@ -17864,11 +17864,11 @@ var _Monsters = {
         "_id": 91002,
         "KingdomID": 9,
         "ClassID": 10910,
-        "Name": "双界の炎の余燼",
+        "Name": "Cinder of Two Worlds' Flames",
         "Title": [
-            "ペルヴェーレ"
+            "Peruere"
         ],
-        "Desc": "ファデュイ執行官第四位「召使」。\\n彼女の運命には古き凶月の血が流れている。それは渇望も、力も、呪いも、王朝が有した全てを彼女に授けた。\\n短い年月の間に彼女は無数の苦難を見届け、そして味わってきた——黒い日が昇った時に、先祖が毒を飲んだように。\\n\\nだが苦難であれ運命であれ、彼女にとっては決して致命的な毒ではない。\\nそれは壁炉の中で静かに燃える薪であり、子供たちに暖かさをもたらすための炉火でもある。\\n\\nいつの日か、今も微弱な炉火が旧世界の全てを燃やし、凶月の最後の血裔も焼き尽くすだろう。\\nいつの日か、今も未熟な子供たちが往日の運命を打ち破り、彼女が夢見る涙のない未来を迎えるだろう。\\nその日まで——夜明けが訪れるまで——ペルヴェーレという者は、その弱く甘い夢を見守る。\\n\\n<i>「運命が蒼白の道を築いたならば、それを凶月の血色に染めよう」</i>\\n<i>「たとえ消えかけの蝋燭の火でも、夜明けの前に苦厄を焼き尽くすには十分だろう」</i>",
+        "Desc": "<color style='color:#cc0000'>When The Knave casts certain skills, she will lose 1.5% HP. If the skill hit a character, she will heal 3% HP and inflict Bond of Life, cause the character to lose HP over time.\nIf the character already has Bond of Life, she will deal 250% of the original DMG.</color>\nThe Knave, Fourth of the Fatui Harbingers.\nThe ancient balemoon blood flows within her fate, granting her all that the dynasty once had — yearning, power, and curses alike.\nIn her short life, she has supped of countless agonies and drunk deep of the cup of suffering, just as her ancestors once did when they imbibed poison at the rising of the dark sun.\n\nStill, neither suffering nor fate has proved a fatal toxin to her.\nInstead, they are the firewood fueling her quietly burning hearth, and are the fire bringing her children warmth.\n\nSomeday, the hearth-fire's faint radiance shall burn the old world away, incinerating the final scion of the baleful moon as well.\nSomeday, these still immature children will break free of ancient fate and usher in the future without tears she dreams of.\nBut until that time comes, until dawn breaks, the one named Peruere shall stand guard over their fragile, sweet dreams.\n<i>\"If fate should pave for us a pale road, let us dye it the bloody crimson of the bale moon.\"</i>\n<i>\"Even a flickering, famished fire can burn all suffering away before daybreak.\"</i>",
         "Color": "Fire",
         "HP": 13.5,
         "HPCurve": 2,
@@ -17923,9 +17923,9 @@ var _Monsters = {
         "_id": 3700701,
         "KingdomID": 10,
         "ClassID": 11004,
-        "Name": "雷音権現·裂鳴",
+        "Name": "Crackling Thunder Manifestation",
         "Title": [
-            "浄化：悲雷の断末魔"
+            "Descaling: Thundering Grief"
         ],
         "Desc": "Challenge the Crackling Thunder Manifestation.\nWho knows what miseries the grieving, confused Thunder Manifestation that wanders here has witnessed. It transforms its hatred into fierce lightning regardless of what living thing it detects, and it will try to completely destroy everything, until it is left alone amidst deafening silence...",
         "Color": "Elec",
@@ -17952,9 +17952,9 @@ var _Monsters = {
         "_id": 3740303,
         "KingdomID": 10,
         "ClassID": 11004,
-        "Name": "兆載永劫ドレイク·重装",
+        "Name": "Aeonblight Drake (Heavy Assault Pack)",
         "Title": [
-            "敬虔：万劫なる熾炎の鋼鉄"
+            "Piety: Calamity of Blazing Steel"
         ],
         "Desc": "Challenge the Aeonblight Drake (Heavy Assault Pack).\nIt appears no different from an Aeonblight Drake, but comes with even more dangerous weaponry that heretofore has only appeared in legends and a small number of reports. Now, it roams this mysterious Domain, directing its fearsome firepower against all it detects...",
         "HP": 7.5,
@@ -17999,9 +17999,9 @@ var _Monsters = {
         "_id": 3760507,
         "KingdomID": 10,
         "ClassID": 11004,
-        "Name": "アビサルヴィシャップ·鳴霜",
+        "Name": "Frostshrieker Bathysmal Vishap",
         "Title": [
-            "孤影：ドラゴエアの絞旋"
+            "Shadow: Twined Dragonheirs"
         ],
         "Desc": "Challenge the Booming Bathysmal Vishap Herd: the Frostshrieker and the Blitzroarer.\nHaving barged into this area, the Bathysmal Vishaps will struggle to return whence they came. Having sensed danger nearby, they will now attack any who would pose a threat to them with great might and savagery...",
         "Color": "Ice",
@@ -18032,9 +18032,9 @@ var _Monsters = {
         "_id": 3760508,
         "KingdomID": 10,
         "ClassID": 11004,
-        "Name": "アビサルヴィシャップ·哮霆",
+        "Name": "Blitzroarer Bathysmal Vishap",
         "Title": [
-            "孤影：ドラゴエアの絞旋"
+            "Shadow: Twined Dragonheirs"
         ],
         "Desc": "Challenge the Booming Bathysmal Vishap Herd: the Frostshrieker and the Blitzroarer.\nHaving barged into this area, the Bathysmal Vishaps will struggle to return whence they came. Having sensed danger nearby, they will now attack any who would pose a threat to them with great might and savagery...",
         "Color": "Elec",
@@ -18065,9 +18065,9 @@ var _Monsters = {
         "_id": 3700000,
         "KingdomID": 10,
         "ClassID": 11004,
-        "Name": "離垢者の正心別宴",
+        "Name": "Feast of the Solemn Departed",
         "Title": [
-            "平穏への旅、三〇〇由旬！"
+            "Three-Realm Banquet of Stillness"
         ],
         "Desc": "Challenge the Crackling Thunder Manifestation, Aeonblight Drake (Heavy Assault Pack), and the Booming Bathysmal Vishap Herd in succession.\nApproach this battle against your deadly foes with absolute calm, and should you overcome, you will be well on your way toward the apex of martial prowess...",
         "HP": 0.0,
@@ -18087,7 +18087,7 @@ var _Monsters = {
         "ClassID": 12138,
         "Name": "Friendly Hydro Mimic Squirrel",
         "Title": [
-            "雷霆の怨恨の意志"
+            "Water Without Source"
         ],
         "Desc": "3.8 new map new friend",
         "Color": "Water",
@@ -18116,7 +18116,7 @@ var _Monsters = {
         "_id": 35210101,
         "KingdomID": 12,
         "ClassID": 12130,
-        "Name": "ラナ",
+        "Name": "Rana",
         "Title": [
             "Aranyaka's Beginning and End"
         ],
@@ -18136,9 +18136,9 @@ var _Monsters = {
         "_id": 35210201,
         "KingdomID": 12,
         "ClassID": 12135,
-        "Name": "イドリシ",
+        "Name": "Idrisi",
         "Title": [
-            "「アフマルの鬚」成員"
+            "Member of Dakan Al-Ahmar"
         ],
         "Desc": "A character from Dehya's Story Quest. A member of Dakan Al-Ahmar, the group of Eremites formerly lead by Dehya's father.",
         "HP": 1,
@@ -18156,9 +18156,9 @@ var _Monsters = {
         "_id": 35210402,
         "KingdomID": 12,
         "ClassID": 12135,
-        "Name": "ティクリッティ",
+        "Name": "Tikriti",
         "Title": [
-            "「アフマルの鬚」成員"
+            "Member of Dakan Al-Ahmar"
         ],
         "Desc": "A character from Dehya's Story Quest. A member of Dakan Al-Ahmar, the group of Eremites formerly lead by Dehya's father.",
         "HP": 1,
@@ -18176,9 +18176,9 @@ var _Monsters = {
         "_id": 35210502,
         "KingdomID": 12,
         "ClassID": 12135,
-        "Name": "バシャール",
+        "Name": "Bashar",
         "Title": [
-            "「アフマルの鬚」成員"
+            "Member of Dakan Al-Ahmar"
         ],
         "Desc": "A character from Dehya's Story Quest. A member of Dakan Al-Ahmar, the group of Eremites formerly lead by Dehya's father.",
         "HP": 1,
@@ -18196,7 +18196,7 @@ var _Monsters = {
         "_id": 35210202,
         "KingdomID": 12,
         "ClassID": 12136,
-        "Name": "バダウィ",
+        "Name": "Badawi",
         "Title": [
             "Kaveh's Client"
         ],
@@ -18216,7 +18216,7 @@ var _Monsters = {
         "_id": 35310101,
         "KingdomID": 12,
         "ClassID": 12131,
-        "Name": "ジェイド",
+        "Name": "Jeht",
         "Title": [
             "Pearl of the Desert"
         ],
@@ -18237,9 +18237,9 @@ var _Monsters = {
         "_id": 35310301,
         "KingdomID": 12,
         "ClassID": 12131,
-        "Name": "ジェブライラ",
+        "Name": "Jebrael",
         "Title": [
-            "「トトメスの双刃」"
+            "\"The Twin Blades of Thutmose\""
         ],
         "Desc": "One of the Twin Blades of Thutmose. Jeht's father. Left Thutmose long ago and is hunted by Samail, the other Twin Blade of Thutmose.",
         "Color": "Elec",
@@ -18258,7 +18258,7 @@ var _Monsters = {
         "_id": 35410101,
         "KingdomID": 12,
         "ClassID": 12134,
-        "Name": "アザリク",
+        "Name": "Azariq",
         "Title": [
             "\"The Traitor\""
         ],
@@ -18282,9 +18282,9 @@ var _Monsters = {
         "_id": 35410201,
         "KingdomID": 12,
         "ClassID": 12134,
-        "Name": "タッドラー",
+        "Name": "Tadhla",
         "Title": [
-            "タニットの「猟鷹」"
+            "Tanit's \"Falcon\""
         ],
         "Desc": "A member of the Tanit Tribe.",
         "Color": "Wind",
@@ -18306,9 +18306,9 @@ var _Monsters = {
         "_id": 42,
         "KingdomID": 1,
         "ClassID": 101012,
-        "Name": "刻晴",
+        "Name": "Keqing",
         "Title": [
-            "疾雷快雨"
+            "Driving Thunder"
         ],
         "Color": "Elec",
         "HP": 42,
@@ -18328,7 +18328,7 @@ var _Monsters = {
         "ClassID": 99999,
         "Name": "Mysterious Samachurl",
         "Title": [
-            "？？？"
+            "???"
         ],
         "HP": 11.7785630153,
         "HPCurve": 2,
@@ -18357,7 +18357,7 @@ var _Monsters = {
         "ClassID": 101012,
         "Name": "Keqing - Blooming Flicker",
         "Title": [
-            "疾雷快雨"
+            "Driving Thunder"
         ],
         "Color": "Fire",
         "HP": 42,
@@ -18377,7 +18377,7 @@ var _Monsters = {
         "ClassID": 101012,
         "Name": "Keqing - Mountain Stream",
         "Title": [
-            "疾雷快雨"
+            "Driving Thunder"
         ],
         "Color": "Water",
         "HP": 42,
@@ -18397,7 +18397,7 @@ var _Monsters = {
         "ClassID": 101012,
         "Name": "Keqing - Descending Frost",
         "Title": [
-            "疾雷快雨"
+            "Driving Thunder"
         ],
         "Color": "Ice",
         "HP": 42,
@@ -18417,7 +18417,7 @@ var _Monsters = {
         "ClassID": 101012,
         "Name": "Keqing - Archean Flora",
         "Title": [
-            "疾雷快雨"
+            "Driving Thunder"
         ],
         "Color": "Grass",
         "HP": 42,
@@ -18437,7 +18437,7 @@ var _Monsters = {
         "ClassID": 101012,
         "Name": "Keqing - Sepulchral Wind",
         "Title": [
-            "疾雷快雨"
+            "Driving Thunder"
         ],
         "Color": "Wind",
         "HP": 42,
@@ -18457,7 +18457,7 @@ var _Monsters = {
         "ClassID": 101012,
         "Name": "Keqing - Looming Monolith",
         "Title": [
-            "疾雷快雨"
+            "Driving Thunder"
         ],
         "Color": "Rock",
         "HP": 42,
@@ -18475,9 +18475,9 @@ var _Monsters = {
         "_id": 4660501,
         "KingdomID": 11,
         "ClassID": 99990,
-        "Name": "エンシェントヴィシャップ·岩·冥冬",
+        "Name": "Wintry Primo Geovishap",
         "Title": [
-            "お腹プヨプヨ"
+            "Round Tummy Tum Tum"
         ],
         "Desc": "<b>Live</b> Highest difficulty: No character buffs, time limit 90s.<br>Every 25s, will switch between the Cryo and Hydro states, <b>increasing corresponding RES by 100%</b>. Initially under Cryo state, and the first switch is 10s into the battle.<br>Every 40s, will unleash \"Primordial Shower\", dealing massive DMG. If the character has a shield, this will only deal 20% of the original DMG. If the shield is not broken by the DMG, it will backfire, the Primo Geovishap will lose 3% HP and have all RES temporarily lowered.",
         "Color": "Rock",
@@ -18533,9 +18533,9 @@ var _Monsters = {
         "_id": 4660202,
         "KingdomID": 11,
         "ClassID": 99990,
-        "Name": "天を灼く爆炎樹",
+        "Name": "Sky-Searing Pyro Regisvine",
         "Title": [
-            "温厚な仲間候補"
+            "Gentle Potential Companion"
         ],
         "Desc": "<b>Live</b> Highest difficulty: No character buffs, time limit 90s.<br>High up on its head is a <b><color style='color:#FF0000;'>36U</color> Pyro Primary Core</b>, 3 times the GU of Pyro AbyssMages' shield.<br>After destroying the Primary Core, will unleash Firestorm, blowing characters to the edge of the arena instantly, and summon a <b><color style='color:#FF0000;'>4U</color> Pyro Secondary Core</b> at its root.<br>After destroying the Secondary Core, it will fall into paralysis for 15s, during which all RES is greatly decreased. After recovering, will regenerate its Primary Core.",
         "Color": "Fire",
@@ -18578,9 +18578,9 @@ var _Monsters = {
         "_id": 4661101,
         "KingdomID": 11,
         "ClassID": 99990,
-        "Name": "マッシュラプトル·メタステイブル",
+        "Name": "Metastable Jadeplume Terrorshroom",
         "Title": [
-            "爆炎樹の実が嫌い"
+            "Hates Pyro Regisvine Fruit"
         ],
         "Desc": "<b>Live</b> Highest difficulty: No character buffs, time limit 90s.<br>Initially has <b><color style='color:#70AD47;'>10U</color> Dendro Armor</b>, increasing all RES. Destroying the armor will remove the RES increase.<br>When taking Electro DMG or suffering from Aggravate or Spread Reactions, will gain Energy. When taking Pyro DMG, will lose all Energy.<br>When Energy reaches its limit, will unleash powerful attacks for 10s~20s, then fall into paralysis for 16s.<br>After recovering, will regenerate its Dendro Armor.",
         "Color": "Grass",
@@ -18629,9 +18629,9 @@ var _Monsters = {
         "_id": 4661801,
         "KingdomID": 11,
         "ClassID": 99990,
-        "Name": "千年真珠の海駿·憤怒",
+        "Name": "Enraged Millennial Pearl Seahorse",
         "Title": [
-            "最高の乗り物"
+            "Best Ride"
         ],
         "Desc": "<b>Live</b> Highest difficulty: No character buffs, time limit 90s.<br>Initially has a <b><color style='color:#7030A0;'>19U</color> Electro Millennial Pearl</b>, increasing all RES by 100%.<br>When Millennial Pearl drops to 7U by reactions, will unleash Fontemer Hoarthunder and summon 4 <b>swiftly moving</b> Electro Cores, each 0.4U Electro.<br>If all Cores are destroyed in time, the Millennial Pearl is destroyed and all RES increase is removed. The Millennial Pearl will respawn after 18s.<br>If the Cores are not destroyed in time, the Millennial Pearl will regenerate Electro GU.",
         "Color": "Elec",

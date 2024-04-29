@@ -503,7 +503,563 @@ var _AvatarTeapotTalkList_ = {
 var _AvatarTeapotTalk_ = {
     "93": {
         "_id": 93,
-        "Talks": {}
+        "Talks": {
+            "690930701": {
+                "Next": [
+                    690930702
+                ],
+                "Type": 1,
+                "Text": "Oh? What a quiet and tranquil spot, and it's modeled after a human village..."
+            },
+            "690930702": {
+                "Next": [
+                    690930703
+                ],
+                "Type": 1,
+                "Text": "A perfect place to sit and meditate..."
+            },
+            "690930703": {
+                "Next": [],
+                "Type": 1,
+                "Text": "How did you... Hmph, clearly you somehow found out that one has been tinkering away with one's mechanisms and getting no sleep during the nights..."
+            },
+            "690930201": {
+                "Next": [
+                    690930202
+                ],
+                "Type": 0,
+                "Text": "How do you like it here?"
+            },
+            "690930202": {
+                "Next": [
+                    690930203
+                ],
+                "Type": 1,
+                "Text": "It brims with adeptal energy, the views are expansive... Yes, it is most to one's liking."
+            },
+            "690930203": {
+                "Next": [
+                    690930204
+                ],
+                "Type": 1,
+                "Text": "Speaking of adeptal energy... mortals cannot wield the power of Sub-Space Creation with which this abode was made. Whence did you procure this treasure?"
+            },
+            "690930204": {
+                "Next": [
+                    690930205
+                ],
+                "Type": 0,
+                "Text": "It was a gift from Madame Ping."
+            },
+            "690930205": {
+                "Next": [
+                    690930206
+                ],
+                "Type": 1,
+                "Text": "Ah, I see."
+            },
+            "690930206": {
+                "Next": [
+                    690930207
+                ],
+                "Type": 1,
+                "Text": "Streetward Rambler has always been fond of natural scenery, and often laments its transient nature, for the most pleasant sights tend to disappear with the change of seasons..."
+            },
+            "690930207": {
+                "Next": [
+                    690930208
+                ],
+                "Type": 1,
+                "Text": "Small wonder, then, that she utilized the power of Sub-Space Creation to preserve her favorite sights within this teapot."
+            },
+            "690930208": {
+                "Next": [
+                    690930209
+                ],
+                "Type": 1,
+                "Text": "Yet it is you, through your furnishing endeavors, who have transformed this sub-space into the most homely of lodgings."
+            },
+            "690930209": {
+                "Next": [
+                    690930210,
+                    690930213
+                ],
+                "Type": 1,
+                "Text": "The next time one feels reticent to seek sustenance in the outdoors... perhaps one shall invite oneself over for dinner."
+            },
+            "690930210": {
+                "Next": [
+                    690930211
+                ],
+                "Type": 0,
+                "Text": "You're always welcome."
+            },
+            "690930211": {
+                "Next": [
+                    690930212
+                ],
+                "Type": 1,
+                "Text": "Oh? You accept the idea with such alacrity..."
+            },
+            "690930212": {
+                "Next": [],
+                "Type": 1,
+                "Text": "Then it is settled. One looks forward to your cooking."
+            },
+            "690930213": {
+                "Next": [
+                    690930214
+                ],
+                "Type": 0,
+                "Text": "I'm not always in the mood to cook..."
+            },
+            "690930214": {
+                "Next": [
+                    690930215
+                ],
+                "Type": 1,
+                "Text": "Well then, since one presumed to issue one's own invitation, you may leave the cooking to one's new and improved Supreme Cuisine Machine."
+            },
+            "690930215": {
+                "Next": [],
+                "Type": 1,
+                "Text": "We can eat anything that you desire. Whatever your imagination can conjure, one's machine can surely cook."
+            },
+            "690930801": {
+                "Next": [
+                    690930802
+                ],
+                "Type": 1,
+                "Text": "You brought me all the way out here just to show me the food stalls? Well, this was most unnecessary. These recipes look quite elementary — one could just as easily make them in the comfort of one's own home."
+            },
+            "690930802": {
+                "Next": [
+                    690930803
+                ],
+                "Type": 1,
+                "Text": "Hmm? Oh my, that wonderful aroma..."
+            },
+            "690930803": {
+                "Next": [],
+                "Type": 1,
+                "Text": "Ahem... Well, since we're already here, we might as well take a seat and order some delicacies!"
+            },
+            "690930301": {
+                "Next": [
+                    690930302
+                ],
+                "Type": 0,
+                "Text": "Would you like to have a chat with me?"
+            },
+            "690930302": {
+                "Next": [
+                    690930303
+                ],
+                "Type": 1,
+                "Text": "Oh? Most appealing. One does have a formidable aptitude for conversation."
+            },
+            "690930303": {
+                "Next": [
+                    690930304
+                ],
+                "Type": 1,
+                "Text": "However, one is currently preoccupied with a technical conundrum of great importance... We may need to postpone any idle colloquy for later."
+            },
+            "690930304": {
+                "Next": [
+                    690930305
+                ],
+                "Type": 0,
+                "Text": "What sort of technical conundrum is this?"
+            },
+            "690930305": {
+                "Next": [
+                    690930306
+                ],
+                "Type": 1,
+                "Text": "One once developed a supreme housekeeping machine to perform domestic chores such as sweeping and tidying."
+            },
+            "690930306": {
+                "Next": [
+                    690930307
+                ],
+                "Type": 1,
+                "Text": "To enhance its functionality, one added a sound response module so that it could be operated with voice commands."
+            },
+            "690930307": {
+                "Next": [
+                    690930308
+                ],
+                "Type": 1,
+                "Text": "However, the module is flawed. For instance, if one is too far away from the machine, it cannot detect the audio signal, and thus cannot be remotely operated..."
+            },
+            "690930308": {
+                "Next": [
+                    690930309
+                ],
+                "Type": 1,
+                "Text": "...Do you have any suggestions on how to resolve this problem?"
+            },
+            "690930309": {
+                "Next": [
+                    690930310
+                ],
+                "Type": 0,
+                "Text": "Just yell a little louder?"
+            },
+            "690930310": {
+                "Next": [
+                    690930311
+                ],
+                "Type": 1,
+                "Text": "Hmm... A viable solution, technically speaking, although a little inelegant."
+            },
+            "690930311": {
+                "Next": [
+                    690930312
+                ],
+                "Type": 1,
+                "Text": "However... yes... Your suggestion has pointed one towards yet another solution. One simply needs to fashion... a sound amplification machine."
+            },
+            "690930312": {
+                "Next": [
+                    690930313,
+                    690930314
+                ],
+                "Type": 1,
+                "Text": "With just a little adeptal energy, such a device could amplify sounds from hundreds of miles away, then pass the relevant commands to other audio-activated mechanisms... One shall have full command over one's contraptions without the need to move a muscle. Glorious!"
+            },
+            "690930313": {
+                "Next": [
+                    690930315
+                ],
+                "Type": 0,
+                "Text": "Adeptal energy makes everything so much easier..."
+            },
+            "690930314": {
+                "Next": [
+                    690930315
+                ],
+                "Type": 0,
+                "Text": "Is there any problem that mechanics can't solve?"
+            },
+            "690930315": {
+                "Next": [
+                    690930316
+                ],
+                "Type": 1,
+                "Text": "...Very well, we may consider this conundrum resolved. Now, back to our conversation."
+            },
+            "690930316": {
+                "Next": [
+                    690930317,
+                    690930319
+                ],
+                "Type": 1,
+                "Text": "When you said that you wanted to have a \"chat,\" did you mean that you would like for one to tell you a story?"
+            },
+            "690930317": {
+                "Next": [
+                    690930318
+                ],
+                "Type": 0,
+                "Text": "Yup! I'll make us some tea."
+            },
+            "690930318": {
+                "Next": [
+                    690930321
+                ],
+                "Type": 1,
+                "Text": "Oh, you are a good child. Yes, with some fine tea to soothe the throat, one shall be able to talk far more fluidly."
+            },
+            "690930319": {
+                "Next": [
+                    690930320
+                ],
+                "Type": 0,
+                "Text": "Yup! I'm sure you have some cool stories."
+            },
+            "690930320": {
+                "Next": [
+                    690930321
+                ],
+                "Type": 1,
+                "Text": "No, not \"some\"... All of one's stories should qualify as \"cool.\""
+            },
+            "690930321": {
+                "Next": [
+                    690930322
+                ],
+                "Type": 1,
+                "Text": "Nevertheless... Ahem, one ought to refrain from sharing certain stories with you until having sought permission from some old friends."
+            },
+            "690930322": {
+                "Next": [
+                    690930323
+                ],
+                "Type": 1,
+                "Text": "The girls whom you already know quite well, for instance... *sigh* To utter but a word about their childhoods is to hazard their faces scrunching up as if they had bitten into a sour lemon..."
+            },
+            "690930323": {
+                "Next": [
+                    690930324,
+                    690930325
+                ],
+                "Type": 1,
+                "Text": "Truly, one is most at ease when speaking with you. Still... you have spoken little of the things you and Paimon have experience in the past."
+            },
+            "690930324": {
+                "Next": [
+                    690930326
+                ],
+                "Type": 0,
+                "Text": "Uhh, I just remembered that I've got something to do..."
+            },
+            "690930325": {
+                "Next": [
+                    690930326
+                ],
+                "Type": 0,
+                "Text": "Wait here a sec, I'll go get that tea!"
+            },
+            "690930326": {
+                "Next": [
+                    690930327
+                ],
+                "Type": 1,
+                "Text": "Hmph... The ruse is quite unnecessary. If there are things you do not wish to speak of, so be it — one shall enquire no further."
+            },
+            "690930327": {
+                "Next": [],
+                "Type": 1,
+                "Text": "Go. We may pick up this conversation again when you feel more comfortable telling your story. Whatever you share, one vows to never tell a soul."
+            },
+            "690930401": {
+                "Next": [
+                    690930402
+                ],
+                "Type": 0,
+                "Text": "Anything you want to do?"
+            },
+            "690930402": {
+                "Next": [
+                    690930403
+                ],
+                "Type": 1,
+                "Text": "No, in fact, nothing in particular... Mortals are wont to rush from one endeavor to the next, but this is because their lifespan is short. They fear being left behind by their peers if they waste but a little of the time they have."
+            },
+            "690930403": {
+                "Next": [
+                    690930404
+                ],
+                "Type": 1,
+                "Text": "One... has never felt that kind of distress."
+            },
+            "690930404": {
+                "Next": [
+                    690930405
+                ],
+                "Type": 1,
+                "Text": "By nature, adepti are not part of the human world. For us, centuries can pass by in a flash. Not to mention that one prefers to focus single mindedly on the study of mechanisms, and tends to not to be distracted by worldly attachments."
+            },
+            "690930405": {
+                "Next": [
+                    690930406
+                ],
+                "Type": 1,
+                "Text": "Except, perhaps... Hmm, yes... The exception would be one's disciples... One cares for them as if they were one's own children."
+            },
+            "690930406": {
+                "Next": [
+                    690930407
+                ],
+                "Type": 0,
+                "Text": "Then, uh... Why don't we just... chill out and relax?"
+            },
+            "690930407": {
+                "Next": [
+                    690930408
+                ],
+                "Type": 1,
+                "Text": "Hehe... Now that is another of one's areas of expertise."
+            },
+            "690930408": {
+                "Next": [
+                    690930409
+                ],
+                "Type": 1,
+                "Text": "Very well. In that case, allow one to share with you some rather novel means of relaxation."
+            },
+            "690930409": {
+                "Next": [
+                    690930410
+                ],
+                "Type": 0,
+                "Text": "You mean... there's an art to it?"
+            },
+            "690930410": {
+                "Next": [
+                    690930411
+                ],
+                "Type": 1,
+                "Text": "There is indeed. One has quite the compilation of methods right here. Behold:"
+            },
+            "690930411": {
+                "Next": [
+                    690930412,
+                    690930414
+                ],
+                "Type": 1,
+                "Text": "\"Play mahjong with strangers,\" \"Go to Mt. Hulao to knock on some amber\"... Whenever one feels in need of relaxation, one simply draws at random from this collection."
+            },
+            "690930412": {
+                "Next": [
+                    690930413
+                ],
+                "Type": 0,
+                "Text": "Sounds like an odd lottery you have going there..."
+            },
+            "690930413": {
+                "Next": [
+                    690930416
+                ],
+                "Type": 1,
+                "Text": "And what, pray tell, is wrong with a little oddity in service of relaxation and fun?"
+            },
+            "690930414": {
+                "Next": [
+                    690930415
+                ],
+                "Type": 0,
+                "Text": "I've already done quite a few of these things."
+            },
+            "690930415": {
+                "Next": [
+                    690930416
+                ],
+                "Type": 1,
+                "Text": "Oh? Would you care to share your thoughts on the experience? One is quite curious."
+            },
+            "690930416": {
+                "Next": [
+                    690930417,
+                    690930418
+                ],
+                "Type": 1,
+                "Text": "And of course, if you have other suggestions on novel ways to relax, one is all ears."
+            },
+            "690930417": {
+                "Next": [
+                    690930419
+                ],
+                "Type": 0,
+                "Text": "For today... I just want to zone out."
+            },
+            "690930418": {
+                "Next": [
+                    690930419
+                ],
+                "Type": 0,
+                "Text": "For today... I just want to not think about anything."
+            },
+            "690930419": {
+                "Next": [
+                    690930420
+                ],
+                "Type": 1,
+                "Text": "Hmm, there is certainly merit to simply letting the mind wander freely. In idleness, we often find sparks of inspiration that might otherwise go unnoticed."
+            },
+            "690930420": {
+                "Next": [
+                    690930421
+                ],
+                "Type": 1,
+                "Text": "Still, one is at something of a loss regarding where to best partake in such an activity within this teapot..."
+            },
+            "690930421": {
+                "Next": [
+                    690930422
+                ],
+                "Type": 1,
+                "Text": "You can change the scenery here at will to suit your mood, correct? Then perhaps... could you craft a likeness of Jueyun Karst?"
+            },
+            "690930422": {
+                "Next": [
+                    690930423
+                ],
+                "Type": 1,
+                "Text": "...No, on second thought, save yourself the trouble. Let us pay a visit to the real Jueyun Karst. Would you care to soar the skies by one's side? One could easily make that happen with one's mastery over wind and cloud."
+            },
+            "690930423": {
+                "Next": [
+                    690930424
+                ],
+                "Type": 0,
+                "Text": "Sounds good to me."
+            },
+            "690930424": {
+                "Next": [],
+                "Type": 1,
+                "Text": "Then it is decided. One needs just a moment to make a plan and retrieve a mechanism or two, and then we shall be on our way!"
+            },
+            "690930501": {
+                "Next": [
+                    690930502
+                ],
+                "Type": 0,
+                "Text": "Good morning, Xianyun."
+            },
+            "690930502": {
+                "Next": [
+                    690930503
+                ],
+                "Type": 1,
+                "Text": "Good morning. I see you are a fellow early riser."
+            },
+            "690930503": {
+                "Next": [],
+                "Type": 1,
+                "Text": "Is this because a hero's work never ends? Or are you simply hungry for breakfast? In either case, be sure to wrap up warm. We don't want you catching a cold."
+            },
+            "690930601": {
+                "Next": [
+                    690930602
+                ],
+                "Type": 0,
+                "Text": "Good night, Xianyun."
+            },
+            "690930602": {
+                "Next": [
+                    690930603
+                ],
+                "Type": 1,
+                "Text": "Good night. The tranquility here in the hours after dark provides an ideal opportunity to focus on mechanical studies."
+            },
+            "690930603": {
+                "Next": [],
+                "Type": 1,
+                "Text": "You also have an interest in mechanics? Well then, do you wish to be one's assistant for the evening?"
+            },
+            "690930101": {
+                "Next": [
+                    690930102
+                ],
+                "Type": 1,
+                "Text": "This realm offers pleasing scenery, a state of quietude, and excellent amenities. Very suitable for those who wish to study the art of mechanics in peace.",
+                "TNext": [
+                    690930401,
+                    690930501,
+                    690930601,
+                    690930201,
+                    690930301
+                ]
+            },
+            "690930102": {
+                "Next": [],
+                "Type": 1,
+                "Text": "Were you perchance inspired by one's own abode?"
+            }
+        }
     }
 }
 

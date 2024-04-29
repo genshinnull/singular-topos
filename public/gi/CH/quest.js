@@ -47,6 +47,15 @@ var _chapter = [
         "Intro": ""
     },
     {
+        "_id": 101203,
+        "Num": "",
+        "Title": "",
+        "IT": "",
+        "Tab": "",
+        "Icon": "",
+        "Intro": ""
+    },
+    {
         "_id": 10191,
         "Num": "荒泷生命摇滚虹色大巡回 · 下",
         "Title": "是荒泷生命摇滚虹色大巡回",
@@ -416,20 +425,38 @@ var _chapter = [
         "Intro": ""
     },
     {
+        "_id": 2050,
+        "Num": "",
+        "Title": "",
+        "IT": "克洛琳德",
+        "Tab": "UI_LegendQuestImg_Clorinde",
+        "Icon": "",
+        "Intro": ""
+    },
+    {
         "_id": 2049,
         "Num": "金狼之章 第二幕",
         "Title": "守诺者",
         "IT": "赛诺",
-        "Tab": "",
+        "Tab": "UI_LegendQuestImg_Cyno",
         "Icon": "UI_ChapterIcon_Cyno",
         "Intro": "须弥城内发生了一起新案件。<br>考虑到当事人身份较为特殊，又和大风纪官赛诺关系密切，赛诺认为，他应该自己跟进此案。<br>然而，沉默的谜题，沙尘背后的秘密…<br>一切都只是开始。"
+    },
+    {
+        "_id": 2048,
+        "Num": "",
+        "Title": "",
+        "IT": "希格雯",
+        "Tab": "UI_LegendQuestImg_Sigewinne",
+        "Icon": "",
+        "Intro": ""
     },
     {
         "_id": 2047,
         "Num": "净炼火之章 第一幕",
         "Title": "炉火熄灭之际",
         "IT": "阿蕾奇诺",
-        "Tab": "",
+        "Tab": "UI_LegendQuestImg_Arlecchino",
         "Icon": "UI_ChapterIcon_Arlecchino",
         "Intro": "不应存在的残影游荡在壁炉之家。<br>她穿梭在火光照不到的地方，带来善意，也催生恶行。<br>若有人问起她的过去，她会讲述那段被掩埋的历史。<br>…但她更想知道自己的结局。"
     },
@@ -540,6 +567,15 @@ var _chapter = [
         "Tab": "UI_LegendQuestImg_Alhatham",
         "Icon": "UI_ChapterIcon_Alhatham",
         "Intro": "关于代理贤者的传说成了教令院的热门话题，话题中的贤者本人却依旧特立独行。<br>有人的地方就会形成集群，集群之外的人渴望融入其中，集群之内的人沉沦在虚假的惬意里。<br>…直至脆弱的链接断裂，乌合之众散如泥沙。"
+    },
+    {
+        "_id": 1406,
+        "Num": "",
+        "Title": "",
+        "IT": "旅人",
+        "Tab": "UI_LegendQuestImg_Lvren",
+        "Icon": "",
+        "Intro": ""
     },
     {
         "_id": 1405,

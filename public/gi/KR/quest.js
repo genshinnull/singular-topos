@@ -47,6 +47,15 @@ var _chapter = [
         "Intro": ""
     },
     {
+        "_id": 101203,
+        "Num": "",
+        "Title": "",
+        "IT": "",
+        "Tab": "",
+        "Icon": "",
+        "Intro": ""
+    },
+    {
         "_id": 10191,
         "Num": "아라타키 로큰롤 라이프 무지갯빛 투어 · 하",
         "Title": "아라타키 로큰롤 라이프 무지갯빛 투어라고!",
@@ -416,22 +425,40 @@ var _chapter = [
         "Intro": ""
     },
     {
+        "_id": 2050,
+        "Num": "",
+        "Title": "",
+        "IT": "클로린드",
+        "Tab": "UI_LegendQuestImg_Clorinde",
+        "Icon": "",
+        "Intro": ""
+    },
+    {
         "_id": 2049,
         "Num": "황금이리의 장 제2막",
         "Title": "약속을 지키는 자",
         "IT": "사이노",
-        "Tab": "",
+        "Tab": "UI_LegendQuestImg_Cyno",
         "Icon": "UI_ChapterIcon_Cyno",
-        "Intro": "수메르성에 새로운 사건이 일어났다.<br>당사자의 특수한 신분과 본인과의 돈독한 관계를 고려하여, 대풍기관 사이노는 자신이 이 사건을 조사해야 한다고 생각한다.<br>그러나 침묵의 수수께끼와 모래 먼지 속에 숨겨진 비밀…<br>이 모든 것은 시작에 불과하다"
+        "Intro": ""
+    },
+    {
+        "_id": 2048,
+        "Num": "",
+        "Title": "",
+        "IT": "시그윈",
+        "Tab": "UI_LegendQuestImg_Sigewinne",
+        "Icon": "",
+        "Intro": ""
     },
     {
         "_id": 2047,
         "Num": "연옥불의 장 제1막",
         "Title": "난롯불이 꺼지는 순간",
         "IT": "아를레키노",
-        "Tab": "",
+        "Tab": "UI_LegendQuestImg_Arlecchino",
         "Icon": "UI_ChapterIcon_Arlecchino",
-        "Intro": "존재해서는 안 되는 잔상이 벽난로의 집을 떠돈다.<br>그녀는 빛이 닿지 않는 곳을 누비며 선의를 행하기도 하고, 악행을 저지르기도 한다.<br>누군가 그녀의 과거를 묻는다면, 그녀는 감춰진 역사를 말할 것이다.<br>…다만 그녀는 그것보다 자신의 최후을 더 알고 싶어하리라"
+        "Intro": ""
     },
     {
         "_id": 2046,
@@ -540,6 +567,15 @@ var _chapter = [
         "Tab": "UI_LegendQuestImg_Alhatham",
         "Icon": "UI_ChapterIcon_Alhatham",
         "Intro": "현자 대행에 관한 소문이 아카데미아의 화제가 되고 있지만, 화제의 중심에 있는 현자 본인은 여전히 홀로 자신의 길을 걷고 있다.<br>사람이 있는 곳에서는 집단이 형성된다. 집단의 밖에 있는 사람은 그 안에 포함되기를 갈망하고, 집단의 안에 있는 사람은 거짓의 쾌락에 빠진다.<br>…위태로운 연결 고리가 끊어지면 무질서한 무리는 진흙과 모래처럼 흩어질 것이다"
+    },
+    {
+        "_id": 1406,
+        "Num": "",
+        "Title": "",
+        "IT": "여행자",
+        "Tab": "UI_LegendQuestImg_Lvren",
+        "Icon": "",
+        "Intro": ""
     },
     {
         "_id": 1405,

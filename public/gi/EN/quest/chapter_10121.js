@@ -144,7 +144,7 @@ var _mq = {
         {
             "_id": 73235,
             "Name": "Awakening's Real Sound",
-            "Desc": "You need the help of the Pari Mihir and Rashnu to obtain the Chaplet. Rashnu seems to be around the giant tree at the Hills of Barsom...",
+            "Desc": "You need the help of the Pari Mihir and Rashnu to obtain the Chaplet. Rashnu seems be around the giant tree at the Hills of Barsom...",
             "Track": [
                 73231,
                 73251

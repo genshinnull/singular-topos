@@ -47,9 +47,18 @@ var _chapter = [
         "Intro": ""
     },
     {
+        "_id": 101203,
+        "Num": "",
+        "Title": "",
+        "IT": "",
+        "Tab": "",
+        "Icon": "",
+        "Intro": ""
+    },
+    {
         "_id": 10191,
-        "Num": "Iridescent Arataki Rockin' for Life Tour de Force of Awesomeness: Glorious Finale",
-        "Title": "...It's the Iridescent Arataki Rockin' for Life Tour de Force of Awesomeness!",
+        "Num": "",
+        "Title": "",
         "IT": "",
         "Tab": "",
         "Icon": "UI_ChapterIcon_GreatFestivalV2",
@@ -57,8 +66,8 @@ var _chapter = [
     },
     {
         "_id": 10190,
-        "Num": "Iridescent Arataki Rockin' for Life Tour de Force of Awesomeness: First Leg",
-        "Title": "This Ain't Your Daddy's Iridescence Tour...",
+        "Num": "",
+        "Title": "",
         "IT": "",
         "Tab": "",
         "Icon": "UI_ChapterIcon_GreatFestivalV2",
@@ -416,22 +425,40 @@ var _chapter = [
         "Intro": ""
     },
     {
+        "_id": 2050,
+        "Num": "",
+        "Title": "",
+        "IT": "Clorinde",
+        "Tab": "UI_LegendQuestImg_Clorinde",
+        "Icon": "",
+        "Intro": ""
+    },
+    {
         "_id": 2049,
-        "Num": "Lupus Aureus Chapter: Act II",
-        "Title": "Oathkeeper",
+        "Num": "",
+        "Title": "",
         "IT": "Cyno",
-        "Tab": "",
+        "Tab": "UI_LegendQuestImg_Cyno",
         "Icon": "UI_ChapterIcon_Cyno",
-        "Intro": "There's a new case in Sumeru City.<br>Considering that the person involved is in a unique situation and is closely related to General Mahamatra Cyno, the latter believes that he must be the one to pursue the investigation.<br>Yet, for the mysteries of silence and the secrets of the sands...<br>This is all just the beginning."
+        "Intro": ""
+    },
+    {
+        "_id": 2048,
+        "Num": "",
+        "Title": "",
+        "IT": "Sigewinne",
+        "Tab": "UI_LegendQuestImg_Sigewinne",
+        "Icon": "",
+        "Intro": ""
     },
     {
         "_id": 2047,
-        "Num": "Ignis Purgatorius Chapter: Act I",
-        "Title": "When the Hearth-Flame Goes Out",
+        "Num": "",
+        "Title": "",
         "IT": "Arlecchino",
-        "Tab": "",
+        "Tab": "UI_LegendQuestImg_Arlecchino",
         "Icon": "UI_ChapterIcon_Arlecchino",
-        "Intro": "An aftershadow that should not exist wanders the House of the Hearth's halls.<br>She flits between the shadows the light does not touch, bringing goodwill but also hastening ill deeds.<br>If any ask about her past, she will speak of that buried history.<br>...But more than that, she wants to know her own ending."
+        "Intro": ""
     },
     {
         "_id": 2046,
@@ -540,6 +567,15 @@ var _chapter = [
         "Tab": "UI_LegendQuestImg_Alhatham",
         "Icon": "UI_ChapterIcon_Alhatham",
         "Intro": "Rumors about the Acting Grand Sage have become a popular topic at the Akademiya, while the Acting Grand Sage in question still remains as unbound by convention as ever.<br>Where there are people, there will be a collective. Those outside of it are desperate to fit in, while those already inside relish their false sense of bliss.<br>...Until the fragile bonds are broken, and the mindless crowd disperses like sand."
+    },
+    {
+        "_id": 1406,
+        "Num": "",
+        "Title": "",
+        "IT": "Traveler",
+        "Tab": "UI_LegendQuestImg_Lvren",
+        "Icon": "",
+        "Intro": ""
     },
     {
         "_id": 1405,

@@ -752,6 +752,11 @@ var _AvatarTeapotTalk_ = {
                 "Type": 1,
                 "Text": "...I hope you can forgive me."
             },
+            "690851103": {
+                "Next": [],
+                "Type": 1,
+                "Text": "...Sorry! I tend to get carried away when I start talking about this kind of stuff. Um, with your permission, though, I could definitely tweak them so they run a lot better! At least, I—I think I could..."
+            },
             "690850601": {
                 "Next": [
                     690850602
@@ -790,6 +795,25 @@ var _AvatarTeapotTalk_ = {
                 "Type": 1,
                 "Text": "I'm here."
             },
+            "690851001": {
+                "Next": [
+                    690851002
+                ],
+                "Type": 1,
+                "Text": "These buildings and those spherical lamps — they use this style in Merusea Village, don't they? I recognize them from a picture album."
+            },
+            "690851002": {
+                "Next": [
+                    690851003
+                ],
+                "Type": 1,
+                "Text": "Legends say that the home of the Melusines is a secluded little village deep under the water, far away from the rest of the world — the kind of village you read about in fairytales. But I've always believed it's real."
+            },
+            "690851003": {
+                "Next": [],
+                "Type": 1,
+                "Text": "Um... But please don't tell anyone else I said that. Most people would probably think I'm just being childish..."
+            },
             "690850501": {
                 "Next": [
                     690850502
@@ -808,6 +832,13 @@ var _AvatarTeapotTalk_ = {
                 "Next": [],
                 "Type": 1,
                 "Text": "I'm... just going to stay here if you don't have any special assignments."
+            },
+            "690851102": {
+                "Next": [
+                    690851103
+                ],
+                "Type": 1,
+                "Text": "And the motor in this kind of fan is always running at critical velocity, which poses a safety issue..."
             },
             "690850401": {
                 "Next": [
@@ -941,6 +972,13 @@ var _AvatarTeapotTalk_ = {
                 "Next": [],
                 "Type": 1,
                 "Text": "Ahh, thank you so much! I'm... not dreaming, am I?"
+            },
+            "690851101": {
+                "Next": [
+                    690851102
+                ],
+                "Type": 1,
+                "Text": "With storage heaters like this, adding an extra layer of heating elements makes them more durable than is usually advertized."
             },
             "690850301": {
                 "Next": [

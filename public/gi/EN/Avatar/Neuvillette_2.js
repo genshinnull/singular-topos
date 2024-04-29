@@ -544,7 +544,410 @@ var _AvatarTeapotTalkList_ = {
 var _AvatarTeapotTalk_ = {
     "87": {
         "_id": 87,
-        "Talks": {}
+        "Talks": {
+            "690870401": {
+                "Next": [
+                    690870402
+                ],
+                "Type": 0,
+                "Text": "Anything you'd like to do?"
+            },
+            "690870402": {
+                "Next": [
+                    690870403
+                ],
+                "Type": 1,
+                "Text": "If you mean what I'd like to do right now, I think I would enjoy taking a nice walk."
+            },
+            "690870403": {
+                "Next": [
+                    690870404
+                ],
+                "Type": 1,
+                "Text": "But, if you're asking about the long-term, then I'd want all life to be able to live on in the original forms that are rightfully theirs."
+            },
+            "690870404": {
+                "Next": [
+                    690870405
+                ],
+                "Type": 1,
+                "Text": "It's merely that... as of now, even existence in such a natural state must be fought for most fiercely."
+            },
+            "690870405": {
+                "Next": [
+                    690870406
+                ],
+                "Type": 0,
+                "Text": "Sounds kinda intense."
+            },
+            "690870406": {
+                "Next": [
+                    690870407
+                ],
+                "Type": 1,
+                "Text": "You're right. I'm saying that more for myself to hear than anything else."
+            },
+            "690870407": {
+                "Next": [
+                    690870408
+                ],
+                "Type": 1,
+                "Text": "If you too find yourself subject to grave injustice, yet bound by rules that are twisted and warped..."
+            },
+            "690870408": {
+                "Next": [
+                    690870409
+                ],
+                "Type": 1,
+                "Text": "You must be willing to step up and right those wrongs."
+            },
+            "690870409": {
+                "Next": [
+                    690870410
+                ],
+                "Type": 1,
+                "Text": "If you cannot break free from the eggshell, the world is naught but a prison where you are blinded and confined."
+            },
+            "690870410": {
+                "Next": [
+                    690870411
+                ],
+                "Type": 1,
+                "Text": "Don't be afraid of bleak desolation and poverty outside the prison, and don't fret about your stable rations being cut off once the prison is destroyed."
+            },
+            "690870411": {
+                "Next": [
+                    690870412
+                ],
+                "Type": 1,
+                "Text": "Outside that world... I'll always be waiting for you."
+            },
+            "690870412": {
+                "Next": [],
+                "Type": 0,
+                "Text": "Okay, I'll remember that."
+            },
+            "690870301": {
+                "Next": [
+                    690870302
+                ],
+                "Type": 0,
+                "Text": "Would you like to chat?"
+            },
+            "690870302": {
+                "Next": [
+                    690870303
+                ],
+                "Type": 1,
+                "Text": "Of course, is there anything you would like to know?"
+            },
+            "690870303": {
+                "Next": [
+                    690870304
+                ],
+                "Type": 1,
+                "Text": "For example, my experiences of taste-testing the renowned springs of the world?"
+            },
+            "690870304": {
+                "Next": [
+                    690870305
+                ],
+                "Type": 0,
+                "Text": "Uh, unfortunately... I don't really have a taste for spring water."
+            },
+            "690870305": {
+                "Next": [
+                    690870306
+                ],
+                "Type": 1,
+                "Text": "Ah, then you are missing out on a great many good things in life..."
+            },
+            "690870306": {
+                "Next": [
+                    690870307
+                ],
+                "Type": 1,
+                "Text": "Perhaps that can't be helped, some things come naturally to certain people, but not to others."
+            },
+            "690870307": {
+                "Next": [
+                    690870308
+                ],
+                "Type": 1,
+                "Text": "Did you know that Vishaps lose the ability to distinguish colors over the course of their evolution?"
+            },
+            "690870308": {
+                "Next": [
+                    690870309
+                ],
+                "Type": 1,
+                "Text": "After the window of opportunity closes, they won't ever be able to enjoy colorful paintings again."
+            },
+            "690870309": {
+                "Next": [
+                    690870310
+                ],
+                "Type": 1,
+                "Text": "Oh, I just learn things like this out of personal interest."
+            },
+            "690870310": {
+                "Next": [
+                    690870311
+                ],
+                "Type": 0,
+                "Text": "I feel like I've heard this somewhere before..."
+            },
+            "690870311": {
+                "Next": [
+                    690870312
+                ],
+                "Type": 1,
+                "Text": "Two things I've learned from the story of Vishaps are:"
+            },
+            "690870312": {
+                "Next": [
+                    690870313
+                ],
+                "Type": 1,
+                "Text": "First, we must respect the differences between all species as well as all individuals within a species."
+            },
+            "690870313": {
+                "Next": [
+                    690870314
+                ],
+                "Type": 1,
+                "Text": "And second, we mustn't squander the best years of our lives."
+            },
+            "690870314": {
+                "Next": [
+                    690870315,
+                    690870318
+                ],
+                "Type": 1,
+                "Text": "How about you? Can you think of anything you should do when you are young, and not wait until you are too old and begin to regret it?"
+            },
+            "690870315": {
+                "Next": [
+                    690870316
+                ],
+                "Type": 0,
+                "Text": "To love others and be loved in return?"
+            },
+            "690870316": {
+                "Next": [
+                    690870317
+                ],
+                "Type": 1,
+                "Text": "Ah, an excellent answer. It exceeds my expectations."
+            },
+            "690870317": {
+                "Next": [],
+                "Type": 1,
+                "Text": "If only people could actually do that, it would be wonderful... Failure to do so only floods the world with sorrow."
+            },
+            "690870318": {
+                "Next": [
+                    690870319
+                ],
+                "Type": 0,
+                "Text": "To travel all around the world?"
+            },
+            "690870319": {
+                "Next": [
+                    690870320
+                ],
+                "Type": 1,
+                "Text": "Hmm, a good answer."
+            },
+            "690870320": {
+                "Next": [],
+                "Type": 1,
+                "Text": "But I think it's never too late to do that. I'm also planning to travel the world in the future, you know."
+            },
+            "690870201": {
+                "Next": [
+                    690870202
+                ],
+                "Type": 0,
+                "Text": "How do you like it here?"
+            },
+            "690870202": {
+                "Next": [
+                    690870203
+                ],
+                "Type": 1,
+                "Text": "The scenery here is pleasant. It makes one feel happy."
+            },
+            "690870203": {
+                "Next": [
+                    690870204,
+                    690870208
+                ],
+                "Type": 1,
+                "Text": "But I've been meaning to ask, does it never rain here?"
+            },
+            "690870204": {
+                "Next": [
+                    690870205
+                ],
+                "Type": 0,
+                "Text": "No, never."
+            },
+            "690870205": {
+                "Next": [
+                    690870206
+                ],
+                "Type": 1,
+                "Text": "I see."
+            },
+            "690870206": {
+                "Next": [
+                    690870207
+                ],
+                "Type": 1,
+                "Text": "Well, I suppose that makes sense... Worlds such as this are created as a sanctuary from wind and rain."
+            },
+            "690870207": {
+                "Next": [],
+                "Type": 1,
+                "Text": "Pay it no heed... it's nothing."
+            },
+            "690870208": {
+                "Next": [
+                    690870209
+                ],
+                "Type": 0,
+                "Text": "But we do have Inazuman hot springs here."
+            },
+            "690870209": {
+                "Next": [
+                    690870210
+                ],
+                "Type": 1,
+                "Text": "Oh, splendid."
+            },
+            "690870210": {
+                "Next": [
+                    690870211
+                ],
+                "Type": 1,
+                "Text": "I've long heard tell of the hot springs in Inazuma. Did not expect that I'd see them here."
+            },
+            "690870211": {
+                "Next": [
+                    690870212
+                ],
+                "Type": 1,
+                "Text": "Hm? You mean the water is just artificially heated?"
+            },
+            "690870212": {
+                "Next": [
+                    690870213
+                ],
+                "Type": 1,
+                "Text": "That's quite understandable. Even long ago, I had heard that there are no natural hot springs in Inazuma either, and that their current facilities were imported and developed by their treasury department."
+            },
+            "690870213": {
+                "Next": [],
+                "Type": 1,
+                "Text": "The experience is not much different from that of an authentic, natural hot spring."
+            },
+            "690871101": {
+                "Next": [
+                    690871102
+                ],
+                "Type": 1,
+                "Text": "The office desk is, in my estimation, one of humanity's most eminently practical inventions."
+            },
+            "690871102": {
+                "Next": [
+                    690871103
+                ],
+                "Type": 1,
+                "Text": "When receiving strangers, the presence of a physical boundary always proves more effective than a verbal reminder at encouraging disagreeable persons to act with relative decorum."
+            },
+            "690871103": {
+                "Next": [],
+                "Type": 1,
+                "Text": "And so, to me, the office desk is an item of great importance."
+            },
+            "690870601": {
+                "Next": [
+                    690870602
+                ],
+                "Type": 0,
+                "Text": "Good night, Neuvillette."
+            },
+            "690870602": {
+                "Next": [
+                    690870603
+                ],
+                "Type": 1,
+                "Text": "Good night, Traveller."
+            },
+            "690870603": {
+                "Next": [],
+                "Type": 1,
+                "Text": "Forget your troubles and enjoy a good night's rest."
+            },
+            "690870101": {
+                "Next": [
+                    690870102
+                ],
+                "Type": 1,
+                "Text": "Ah, it's you, Traveller.",
+                "TNext": [
+                    690870401,
+                    690870501,
+                    690870601,
+                    690870201,
+                    690870301
+                ]
+            },
+            "690870102": {
+                "Next": [],
+                "Type": 1,
+                "Text": "I've been waiting for the owner to show up. One cannot simply walk around without first obtaining permission."
+            },
+            "690871001": {
+                "Next": [
+                    690871002
+                ],
+                "Type": 1,
+                "Text": "This bears a striking resemblance to the Fountain of Lucine. Sadly, the water here comes from a different source, so there is, of course, no way to replicate the taste."
+            },
+            "690871002": {
+                "Next": [
+                    690871003
+                ],
+                "Type": 1,
+                "Text": "Nevertheless, prior experience tells me that to most people, the visual similarity alone would be enough to prompt them to say a phrase such as: \"This area has a very Fountain of Lucine flavor.\""
+            },
+            "690871003": {
+                "Next": [],
+                "Type": 1,
+                "Text": "...My cup is empty. May I avail myself of your fountain?"
+            },
+            "690870501": {
+                "Next": [
+                    690870502
+                ],
+                "Type": 0,
+                "Text": "Good morning, Iudex."
+            },
+            "690870502": {
+                "Next": [
+                    690870503
+                ],
+                "Type": 1,
+                "Text": "Hello. You may forgo the formalities."
+            },
+            "690870503": {
+                "Next": [],
+                "Type": 1,
+                "Text": "The weather here seems to always be... pleasant."
+            }
+        }
     }
 }
 

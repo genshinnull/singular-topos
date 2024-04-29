@@ -629,6 +629,25 @@ var _AvatarTeapotTalk_ = {
                 "Type": 1,
                 "Text": "In which case, I'll be looking forward to more of your hospitality!"
             },
+            "690841101": {
+                "Next": [
+                    690841102
+                ],
+                "Type": 1,
+                "Text": "I assume, since you've taken the trouble to set up this gorgeous stage, that you're hoping to host a spectacular performance here."
+            },
+            "690841102": {
+                "Next": [
+                    690841103
+                ],
+                "Type": 1,
+                "Text": "Hey, how about the greatest magician in all of Teyvat? It just so happens that he has an open slot in his schedule at this very moment..."
+            },
+            "690841103": {
+                "Next": [],
+                "Type": 1,
+                "Text": "It looks like you may be the only audience member — but don't worry. The show will go ahead as scheduled."
+            },
             "690840601": {
                 "Next": [
                     690840602
@@ -666,6 +685,25 @@ var _AvatarTeapotTalk_ = {
                 "Next": [],
                 "Type": 1,
                 "Text": "I just knew you would be making an appearance here!"
+            },
+            "690841001": {
+                "Next": [
+                    690841002
+                ],
+                "Type": 1,
+                "Text": "Wow, you really thought of everything! I just love this style of table and chairs! The color, the design... so many memories."
+            },
+            "690841002": {
+                "Next": [
+                    690841003
+                ],
+                "Type": 1,
+                "Text": "It takes me right back to when Lynette and I were little, and we used to do magic tricks on the street. Just like this: Check your pockets."
+            },
+            "690841003": {
+                "Next": [],
+                "Type": 1,
+                "Text": "Haha, yep, you guessed it — I made my move while you were focused on the table and chairs."
             },
             "690840501": {
                 "Next": [

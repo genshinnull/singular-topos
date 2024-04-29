@@ -47,9 +47,18 @@ var _chapter = [
         "Intro": ""
     },
     {
+        "_id": 101203,
+        "Num": "",
+        "Title": "",
+        "IT": "",
+        "Tab": "",
+        "Icon": "",
+        "Intro": ""
+    },
+    {
         "_id": 10191,
-        "Num": "荒瀧 · 生命のロックイリデッセンスビッグツアー · 下",
-        "Title": "荒瀧 · 生命のロックイリデッセンスビッグツアー！",
+        "Num": "",
+        "Title": "",
         "IT": "",
         "Tab": "",
         "Icon": "UI_ChapterIcon_GreatFestivalV2",
@@ -57,8 +66,8 @@ var _chapter = [
     },
     {
         "_id": 10190,
-        "Num": "荒瀧 · 生命のロックイリデッセンスビッグツアー · 上",
-        "Title": "ただのイリデッセンスツアーじゃない",
+        "Num": "",
+        "Title": "",
         "IT": "",
         "Tab": "",
         "Icon": "UI_ChapterIcon_GreatFestivalV2",
@@ -103,7 +112,7 @@ var _chapter = [
     {
         "_id": 10181,
         "Num": "諧律のカンティクル · 第三章",
-        "Title": "ファルサリアのラプソディ",
+        "Title": "パルサリアのラプソディ",
         "IT": "",
         "Tab": "",
         "Icon": "UI_ChapterIcon_Fontaine",
@@ -416,22 +425,40 @@ var _chapter = [
         "Intro": ""
     },
     {
+        "_id": 2050,
+        "Num": "",
+        "Title": "",
+        "IT": "クロリンデ",
+        "Tab": "UI_LegendQuestImg_Clorinde",
+        "Icon": "",
+        "Intro": ""
+    },
+    {
         "_id": 2049,
-        "Num": "金狼の章 第二幕",
-        "Title": "誓いを守りし者",
+        "Num": "",
+        "Title": "",
         "IT": "セノ",
-        "Tab": "",
+        "Tab": "UI_LegendQuestImg_Cyno",
         "Icon": "UI_ChapterIcon_Cyno",
-        "Intro": "スメールシティで新たな事件が起きた。<br>当事者の身分、そして自分との関係性を考慮した結果、大マハマトラのセノは自ら調査すべきだと考えた。<br>しかし、沈黙する謎、砂塵の裏に隠された秘密…<br>すべては始まりに過ぎなかった。"
+        "Intro": ""
+    },
+    {
+        "_id": 2048,
+        "Num": "",
+        "Title": "",
+        "IT": "シグウィン",
+        "Tab": "UI_LegendQuestImg_Sigewinne",
+        "Icon": "",
+        "Intro": ""
     },
     {
         "_id": 2047,
-        "Num": "浄煉の炎の章 第一幕",
-        "Title": "炉火の消える時",
+        "Num": "",
+        "Title": "",
         "IT": "アルレッキーノ",
-        "Tab": "",
+        "Tab": "UI_LegendQuestImg_Arlecchino",
         "Icon": "UI_ChapterIcon_Arlecchino",
-        "Intro": "存在するはずのないの影が壁炉の家を彷徨っている。<br>彼女は火の光の届かない場所を歩き回り、善をもたらしながら、悪も生み出している。<br>誰かが尋ねれば、彼女は埋もれた過去を語るだろう。<br>…しかしそれより、彼女は自分の結末を知りたがっている。"
+        "Intro": ""
     },
     {
         "_id": 2046,
@@ -540,6 +567,15 @@ var _chapter = [
         "Tab": "UI_LegendQuestImg_Alhatham",
         "Icon": "UI_ChapterIcon_Alhatham",
         "Intro": "代理賢者に関する噂は教令院の話題になっているが、話題の中心にいる賢者本人は構わず独立独行している。<br>人間のいるところには必ず群れができる。群れの外にいる者は中に入りたいと望み、群れの中にいる者は偽りの心地よさに溺れる。<br>…それは脆弱な鎖が断ち切られ、烏合の衆が泥や砂のように崩れるまで…"
+    },
+    {
+        "_id": 1406,
+        "Num": "",
+        "Title": "",
+        "IT": "Traveler",
+        "Tab": "UI_LegendQuestImg_Lvren",
+        "Icon": "",
+        "Intro": ""
     },
     {
         "_id": 1405,

@@ -33,7 +33,7 @@ var relic_story_cache_ = {
         {
             "Desc": "A standard-issue honorary instructor's cap, only granted to those who turn down a promotion.",
             "Story": [
-                "<br>\"I don't have the talent to command an army as its general,<br>Nor am I qualified for anything beyond being a soldier.<br>All I can do is to be a strict instructor to these children,<br>So that they might survive on the battlefield a bit longer.\"<br>"
+                ""
             ],
             "StoryCount": 1
         }

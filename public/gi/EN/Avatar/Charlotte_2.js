@@ -492,7 +492,460 @@ var _AvatarTeapotTalkList_ = {
 var _AvatarTeapotTalk_ = {
     "88": {
         "_id": 88,
-        "Talks": {}
+        "Talks": {
+            "690880401": {
+                "Next": [
+                    690880402
+                ],
+                "Type": 0,
+                "Text": "Anything you'd like to do?"
+            },
+            "690880402": {
+                "Next": [
+                    690880403
+                ],
+                "Type": 1,
+                "Text": "Well... I'd like to take some photos for work, if it's alright with you?"
+            },
+            "690880403": {
+                "Next": [
+                    690880404
+                ],
+                "Type": 1,
+                "Text": "I'd love to do a story about that big plump talking finch, for example. Now that would be an interesting read!"
+            },
+            "690880404": {
+                "Next": [
+                    690880405
+                ],
+                "Type": 0,
+                "Text": "You'd have to ask Tubby for her permission on that..."
+            },
+            "690880405": {
+                "Next": [
+                    690880406
+                ],
+                "Type": 1,
+                "Text": "Ahh, so Tubby's its name... Don't worry, I'm a professional! I always make sure to get people's consent before publishing anything that's specifically about them."
+            },
+            "690880406": {
+                "Next": [
+                    690880407
+                ],
+                "Type": 1,
+                "Text": "Speaking of consent, would you have any objections to the general public learning about this wondrous teapot of yours?"
+            },
+            "690880407": {
+                "Next": [
+                    690880408
+                ],
+                "Type": 0,
+                "Text": "Please keep my poor teapot out of the talons of The Steambird, Charlotte..."
+            },
+            "690880408": {
+                "Next": [
+                    690880409
+                ],
+                "Type": 1,
+                "Text": "Sure thing. If you're not comfortable with me reporting on it, I'll keep it out of the news."
+            },
+            "690880409": {
+                "Next": [
+                    690880410
+                ],
+                "Type": 1,
+                "Text": "But... Could you at least tell me... who made this teapot for you?"
+            },
+            "690880410": {
+                "Next": [
+                    690880411
+                ],
+                "Type": 0,
+                "Text": "It was an adeptus from Liyue."
+            },
+            "690880411": {
+                "Next": [
+                    690880412
+                ],
+                "Type": 1,
+                "Text": "An adeptus? Wow! Uh... Maybe you could introduce me? I'm so fascinated by the adepti — I'd love to learn more about them."
+            },
+            "690880412": {
+                "Next": [
+                    690880413
+                ],
+                "Type": 1,
+                "Text": "I hear there's all sorts of rules and taboos you have to observe when you're seeking an adeptus... Are you able to go over all of that with me?"
+            },
+            "690880413": {
+                "Next": [
+                    690880414
+                ],
+                "Type": 0,
+                "Text": "It's not that complicated. I can just take you there."
+            },
+            "690880414": {
+                "Next": [
+                    690880415
+                ],
+                "Type": 1,
+                "Text": "Really!? Amazing. Well that settles it — I'll put it in my schedule and come find you when I'm ready. No backing out, okay?"
+            },
+            "690880415": {
+                "Next": [
+                    690880416
+                ],
+                "Type": 1,
+                "Text": "...I knew you were well-connected, but wow, fraternizing with the adepti? That's really incredible."
+            },
+            "690880416": {
+                "Next": [
+                    690880417
+                ],
+                "Type": 1,
+                "Text": "Now that I've got a friend like you, I'll never need to worry about networking again! Hahaha..."
+            },
+            "690880417": {
+                "Next": [
+                    690880418
+                ],
+                "Type": 1,
+                "Text": "An exclusive interview with an adeptus... What would a good title be? ...\"Investigating an Adeptus\"?"
+            },
+            "690880418": {
+                "Next": [
+                    690880419
+                ],
+                "Type": 1,
+                "Text": "No, no, no, it needs to sound more reverent — they'd probably have me thrown down the mountain for suggesting that..."
+            },
+            "690880419": {
+                "Next": [],
+                "Type": 1,
+                "Text": "Journey to Jueyun... Ooh, that's it! I think I'll go with: \"Journey to Jueyun: Liyue's Pilgrim Trail.\""
+            },
+            "690880301": {
+                "Next": [
+                    690880302
+                ],
+                "Type": 0,
+                "Text": "Would you like to have a chat with me?"
+            },
+            "690880302": {
+                "Next": [
+                    690880303
+                ],
+                "Type": 1,
+                "Text": "Sure — anything you wanna know about in particular? Ooh, I know... I'll tell you about the time that \"Bedazzled!\" caused a huge scandal."
+            },
+            "690880303": {
+                "Next": [
+                    690880304
+                ],
+                "Type": 1,
+                "Text": "They once ran a special report which claimed that the production and promotion of Fonta was part of a sinister plot by the Fontaine Research Institute."
+            },
+            "690880304": {
+                "Next": [
+                    690880305
+                ],
+                "Type": 0,
+                "Text": "Sounds like a tasty conspiracy theory."
+            },
+            "690880305": {
+                "Next": [
+                    690880306
+                ],
+                "Type": 1,
+                "Text": "Right? Anyway, they put forward a theory that long-term consumption of Fonta makes human teeth and bones incredibly fragile."
+            },
+            "690880306": {
+                "Next": [
+                    690880307
+                ],
+                "Type": 1,
+                "Text": "It would end up destroying people's bodies to the point where they could no longer take care of themselves — even walking and eating would be agonizingly difficult."
+            },
+            "690880307": {
+                "Next": [
+                    690880308
+                ],
+                "Type": 1,
+                "Text": "Finally, people would be forced into relying on machines just to survive. And that's when the Fontaine Research Institute, who develops all kinds of meka, would swoop in to save the day and turn a huge profit in the process."
+            },
+            "690880308": {
+                "Next": [
+                    690880309
+                ],
+                "Type": 0,
+                "Text": "That's extremely far-fetched..."
+            },
+            "690880309": {
+                "Next": [
+                    690880310
+                ],
+                "Type": 1,
+                "Text": "Most of my colleagues and I thought so, too. As far as we're concerned, \"Bedazzled!\" makes up things like this all the time, so we thought nothing of it."
+            },
+            "690880310": {
+                "Next": [
+                    690880311
+                ],
+                "Type": 1,
+                "Text": "But it turned out that a whole bunch of people who already hated Fonta were completely convinced it was true... Well, either that, or they saw it as a good opportunity to vent their grievances."
+            },
+            "690880311": {
+                "Next": [
+                    690880312
+                ],
+                "Type": 1,
+                "Text": "Either way, after that article was published, the Maison Gestion was inundated with complaint letters accusing Fonta of harming children."
+            },
+            "690880312": {
+                "Next": [
+                    690880313
+                ],
+                "Type": 1,
+                "Text": "They claimed that Fonta doesn't just damage childrens' teeth, but also stunts their growth, discourages them from drinking plain water, and ruins their appetites..."
+            },
+            "690880313": {
+                "Next": [
+                    690880314
+                ],
+                "Type": 1,
+                "Text": "It all got so out of hand that Mr. Heinry got pressured into doing a public interview with The Steambird, in which he stated that he would personally prove that Fonta was harmless..."
+            },
+            "690880314": {
+                "Next": [
+                    690880315
+                ],
+                "Type": 0,
+                "Text": "How did he plan to do that?"
+            },
+            "690880315": {
+                "Next": [
+                    690880316
+                ],
+                "Type": 1,
+                "Text": "He declared that he would start drinking three cups of Fonta every day until he turned 60."
+            },
+            "690880316": {
+                "Next": [
+                    690880317
+                ],
+                "Type": 1,
+                "Text": "He also promised to publish the results of his monthly physical check-ups in The Steambird to make them available for public scrutiny."
+            },
+            "690880317": {
+                "Next": [
+                    690880318
+                ],
+                "Type": 0,
+                "Text": "I shouldn't laugh, but... This is a hilarious story."
+            },
+            "690880318": {
+                "Next": [
+                    690880319
+                ],
+                "Type": 1,
+                "Text": "Hahaha, it really is. We've been joking about it in the office ever since. He's never gonna live this one down."
+            },
+            "690880319": {
+                "Next": [
+                    690880320
+                ],
+                "Type": 1,
+                "Text": "To his credit though, Mr. Heinry managed to turn the whole fiasco into a huge publicity stunt for Fonta. Their sales really rocketed for a while off the back of this."
+            },
+            "690880320": {
+                "Next": [],
+                "Type": 1,
+                "Text": "And for all his big promises about publishing his monthly medical reports and drinking Fonta till he turned 60... Well, a few months later, everyone had moved on and forgotten all about it."
+            },
+            "690880201": {
+                "Next": [
+                    690880202
+                ],
+                "Type": 0,
+                "Text": "How do you like it here?"
+            },
+            "690880202": {
+                "Next": [
+                    690880203
+                ],
+                "Type": 1,
+                "Text": "It's idyllic. And the lighting is perfect — you can take the most beautiful photos from literally any angle."
+            },
+            "690880203": {
+                "Next": [
+                    690880204,
+                    690880208
+                ],
+                "Type": 1,
+                "Text": "And yet... We're currently inside your teapot... right?"
+            },
+            "690880204": {
+                "Next": [
+                    690880205
+                ],
+                "Type": 0,
+                "Text": "That's right. Does that worry you?"
+            },
+            "690880205": {
+                "Next": [
+                    690880206
+                ],
+                "Type": 1,
+                "Text": "No, not really. I was just wondering... What happens if someone opens the lid and pours water in?"
+            },
+            "690880206": {
+                "Next": [
+                    690880207
+                ],
+                "Type": 1,
+                "Text": "How would that manifest in here? A flood? A storm? Would the water level start rising from beneath our feet?"
+            },
+            "690880207": {
+                "Next": [],
+                "Type": 1,
+                "Text": "I'd love to record that as it happens... Would you mind heading outside for a second and pouring some water in?"
+            },
+            "690880208": {
+                "Next": [
+                    690880209
+                ],
+                "Type": 0,
+                "Text": "I don't use this pot to brew tea. So don't worry."
+            },
+            "690880209": {
+                "Next": [
+                    690880210
+                ],
+                "Type": 1,
+                "Text": "Really? You've never brewed tea in here? Ah, well that's a shame. I was going to ask you about how this unique environment affects the flavor of the tea."
+            },
+            "690880210": {
+                "Next": [
+                    690880211
+                ],
+                "Type": 1,
+                "Text": "I heard this legend during an interview with someone from Liyue once. They said there was once an adeptus who poured half of the Bishui River into their teapot to brew some tea..."
+            },
+            "690880211": {
+                "Next": [
+                    690880212
+                ],
+                "Type": 1,
+                "Text": "When the tea was ready, the adeptus poured the whole pot back into the river, and that's how the river got its distinct color."
+            },
+            "690880212": {
+                "Next": [],
+                "Type": 1,
+                "Text": "No idea if there's any truth to it... I'd sure like to taste the water from the Bishui River if I ever got the chance, just to see if there's any hint of a tea flavor."
+            },
+            "690881101": {
+                "Next": [
+                    690881102
+                ],
+                "Type": 1,
+                "Text": "Hey, my place in the Court of Fontaine has the same furniture! But somehow, the sight of it has a weird way of making me sleepy..."
+            },
+            "690881102": {
+                "Next": [
+                    690881103
+                ],
+                "Type": 1,
+                "Text": "Oh, I know what it is... There've been times in the past when I've worked pretty much around the clock trying to make a deadline, and I'd be constantly going back and forth between a bed and a chair that are the spitting image of these."
+            },
+            "690881103": {
+                "Next": [],
+                "Type": 1,
+                "Text": "If it's okay with you, could I use this place as my secret writing chamber once in a while?"
+            },
+            "690880601": {
+                "Next": [
+                    690880602
+                ],
+                "Type": 0,
+                "Text": "Good night, Charlotte."
+            },
+            "690880602": {
+                "Next": [
+                    690880603
+                ],
+                "Type": 1,
+                "Text": "Good night! Ahh... At this hour, I'd usually be proofreading a manuscript or drafting my next one..."
+            },
+            "690880603": {
+                "Next": [
+                    690880604
+                ],
+                "Type": 1,
+                "Text": "I'm not used to having so much free time. Hahaha..."
+            },
+            "690880604": {
+                "Next": [],
+                "Type": 1,
+                "Text": "*gasp* Wait... Did I submit my latest article? I think I did...? Yeah, pretty sure I did..."
+            },
+            "690880101": {
+                "Next": [
+                    690880102
+                ],
+                "Type": 1,
+                "Text": "Hey, there you are! This sure is a mysterious place...",
+                "TNext": [
+                    690880201,
+                    690880301,
+                    690880401,
+                    690880501,
+                    690880601
+                ]
+            },
+            "690880102": {
+                "Next": [],
+                "Type": 1,
+                "Text": "I've taken a ton of photos — and boy, do I have a list of questions for you!"
+            },
+            "690881001": {
+                "Next": [
+                    690881002
+                ],
+                "Type": 1,
+                "Text": "Whoa, this is giving me deja vu... Takes me right back to when I was a rookie journalist, scouring the streets for potential news stories."
+            },
+            "690881002": {
+                "Next": [
+                    690881003
+                ],
+                "Type": 1,
+                "Text": "Where you get a lot of people gathered in one place, information starts to circulate. It's out of that environment that news is born. So we're not likely to stumble across any big stories today, with only you and me here."
+            },
+            "690881003": {
+                "Next": [],
+                "Type": 1,
+                "Text": "But that aside — if you're looking to stock up that newsstand, I recommend The Steambird."
+            },
+            "690880501": {
+                "Next": [
+                    690880502
+                ],
+                "Type": 0,
+                "Text": "Good morning, Charlotte."
+            },
+            "690880502": {
+                "Next": [
+                    690880503
+                ],
+                "Type": 1,
+                "Text": "Morning! Oh, snap, look at the time — I'd better go grab today's paper."
+            },
+            "690880503": {
+                "Next": [],
+                "Type": 1,
+                "Text": "I'll bring a copy back for you as well."
+            }
+        }
     }
 }
 

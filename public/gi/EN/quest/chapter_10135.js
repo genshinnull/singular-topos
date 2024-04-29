@@ -744,7 +744,7 @@ var _sq = {
                 },
                 {
                     "N": "Narrator On Speaker",
-                    "T": "(Knock the door.)"
+                    "T": "Over the years, the lookouts on the high cliffs became a unique tribe, known as the \"Cliff Keepers\"..."
                 },
                 {
                     "N": "???",

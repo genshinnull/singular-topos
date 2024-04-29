@@ -33,7 +33,7 @@ var relic_story_cache_ = {
         {
             "Desc": "제식의 교관 모자. 승진을 거부한 장교만이 얻을 수 있는 특별한 영예다",
             "Story": [
-                "<br>\"I don't have the talent to command an army as its general,<br>Nor am I qualified for anything beyond being a soldier.<br>All I can do is to be a strict instructor to these children,<br>So that they might survive on the battlefield a bit longer.\"<br>"
+                ""
             ],
             "StoryCount": 1
         }

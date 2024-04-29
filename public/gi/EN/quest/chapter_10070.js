@@ -71,12 +71,12 @@ var _mq = {
                 7300011,
                 7300008,
                 7300020,
-                7300012,
-                7300013,
-                7300014,
-                7300015,
+                7300019,
                 7300018,
-                7300019
+                7300015,
+                7300014,
+                7300013,
+                7300012
             ]
         },
         {
@@ -174,8 +174,8 @@ var _mq = {
                 7302611,
                 7302612,
                 7302613,
-                7302601,
-                7302602
+                7302602,
+                7302601
             ]
         },
         {
@@ -1761,310 +1761,13 @@ var _sq = {
         "Desc": "Talk to Royinjan",
         "Talk": []
     },
-    "7300012": {
+    "7300019": {
         "Desc": "",
-        "Talk": [
-            [
-                {
-                    "N": "Royinjan",
-                    "T": "..."
-                },
-                {
-                    "N": "Royinjan",
-                    "T": "I see how it is. You're not buying anything, are you? I didn't do decades of business here just to be messed with!"
-                },
-                {
-                    "N": "_1005",
-                    "T": "No, no, that's not what we meant..."
-                },
-                {
-                    "N": "Royinjan",
-                    "T": "500,000, that's the final deal!"
-                },
-                {
-                    "N": "_1005",
-                    "T": "Hmm... What are we gonna do, Jazari?"
-                },
-                {
-                    "N": "Jazari",
-                    "T": "*sob* I'll have to accept that for the sake of my research..."
-                }
-            ]
-        ]
+        "Talk": []
     },
-    "7300013": {
+    "7300018": {
         "Desc": "",
-        "Talk": [
-            [
-                {
-                    "N": "_1005",
-                    "T": "Well, here's the remaining funding..."
-                },
-                {
-                    "N": "Jazari",
-                    "T": "Hmm, wait. What is this?"
-                },
-                {
-                    "N": "Jazari",
-                    "T": "Isn't this just a normal Chaos Core!?"
-                },
-                {
-                    "N": "Royinjan",
-                    "T": "Nonsense. That's no ordinary Chaos Core, but the core of a Ruin Guard prototype found in Stormterror's Lair."
-                },
-                {
-                    "N": "Royinjan",
-                    "T": "See the marks left by the Great Wolf King of the North? This is a unique treasure alright, and no mistake!"
-                },
-                {
-                    "N": "_1005",
-                    "T": "Eh? Then isn't this the one we saw at Stormterror's Lair? Didn't Dain take it?"
-                },
-                {
-                    "N": "_1005",
-                    "T": "This one's got to be a fake!"
-                },
-                {
-                    "N": "_0",
-                    "T": "Antiques are sold for their stories."
-                },
-                {
-                    "N": "Royinjan",
-                    "T": "Whoa, that's impressive understanding for someone your age."
-                },
-                {
-                    "N": "_1005",
-                    "T": "Wait, but that's not the point!"
-                },
-                {
-                    "N": "_0",
-                    "T": "Maybe he was deceived, too."
-                },
-                {
-                    "N": "Royinjan",
-                    "T": "Well, I don't know about this Dain fellow, but I sure have heard of Stormterror's Lair. Anyway, if you have different insights about antiques, we could discuss them in private..."
-                },
-                {
-                    "N": "Jazari",
-                    "T": "Whatever this is, it's definitely not the Amiti Device."
-                },
-                {
-                    "N": "Jazari",
-                    "T": "What I'm looking for is a key that can open up the Ruin Golem on Devantaka Mountain."
-                },
-                {
-                    "N": "Jazari",
-                    "T": "According to my research, it should be in the hands of your grandfather, Mr. Hasad, the Golden Adventurer."
-                },
-                {
-                    "N": "Jazari",
-                    "T": "Well, at least that was the case several decades ago..."
-                },
-                {
-                    "N": "???",
-                    "T": "Jazari describes the story of Mr. Hasad the Golden Adventurer as recorded in documents."
-                },
-                {
-                    "N": "Royinjan",
-                    "T": "Oh, come on. You should have just said this earlier."
-                },
-                {
-                    "N": "Jazari",
-                    "T": "You didn't exactly let me..."
-                },
-                {
-                    "N": "Royinjan",
-                    "T": "Haha, but that really brings back memories. It's been so long since I last heard stories about my grandpa."
-                },
-                {
-                    "N": "Royinjan",
-                    "T": "When I was little, grandpa would often tell me stories of his adventures. I thought then that he was just bragging, but what do you know, he actually was that awesome."
-                },
-                {
-                    "N": "Royinjan",
-                    "T": "Speaking of which, it is mostly because of him that I became an appraiser of antiques. All the stories about treasures were just so intriguing."
-                },
-                {
-                    "N": "Royinjan",
-                    "T": "Still, the thing you spoke of is not here with me."
-                },
-                {
-                    "N": "_1005",
-                    "T": "Eh? You haven't sold it off, have you?"
-                },
-                {
-                    "N": "Royinjan",
-                    "T": "I wish I did... But treasures don't stay where they don't belong, as they say. I mean, isn't that what happens in all treasure-hunting legends?"
-                },
-                {
-                    "N": "Royinjan",
-                    "T": "Well, Grandpa didn't care about any of that stuff, but according to him, that device engraved with ancient characters was lost during one of his adventures in some underground cave."
-                },
-                {
-                    "N": "Royinjan",
-                    "T": "That was a long story, one which he told me so many times. But... I can't remember a single word of it now."
-                },
-                {
-                    "N": "Royinjan",
-                    "T": "Actually, I even planned a treasure hunt for it with some others back then. And as to whether we really found it again... Well, if we did, it should still be hidden in a secret base at Vimara Village."
-                },
-                {
-                    "N": "_0",
-                    "T": "A secret base at Vimara Village?"
-                },
-                {
-                    "N": "_0",
-                    "T": "Did you grow up in Vimara Village, too?"
-                },
-                {
-                    "N": "Royinjan",
-                    "T": "Haha, I always went there to play when I was just a kid. You know how kids love their secret bases."
-                },
-                {
-                    "N": "Jazari",
-                    "T": "Could you please show us to the secret base? Perhaps we could find some clues there."
-                },
-                {
-                    "N": "Royinjan",
-                    "T": "So this thing is that important to you, huh? Still, I haven't been back for over ten years..."
-                },
-                {
-                    "N": "_0",
-                    "T": "It's an important matter pertaining to scientific research."
-                },
-                {
-                    "N": "_0",
-                    "T": "It's an important matter pertaining to Mora."
-                },
-                {
-                    "N": "Royinjan",
-                    "T": "Alright. Since you bought something from me, I'll take you there. But try to manage your expectations, okay? I really can't remember what happened that long ago."
-                },
-                {
-                    "N": "Jazari",
-                    "T": "We're counting on you either way..."
-                },
-                {
-                    "N": "_1005",
-                    "T": "Hooray! To the secret base we go!"
-                }
-            ]
-        ]
-    },
-    "7300014": {
-        "Desc": "",
-        "Talk": [
-            [
-                {
-                    "N": "_1005",
-                    "T": "Well, here's the remaining funding..."
-                },
-                {
-                    "N": "Jazari",
-                    "T": "Now, let me see... Wait, this is by no means the Amiti Device I spoke of."
-                },
-                {
-                    "N": "Jazari",
-                    "T": "What I'm looking for is a key that can open up the Ruin Golem on Devantaka Mountain."
-                },
-                {
-                    "N": "Jazari",
-                    "T": "According to my research, it should be in the hands of your grandfather, Mr. Hasad, the Golden Adventurer."
-                },
-                {
-                    "N": "Jazari",
-                    "T": "Well, at least that was the case several decades ago..."
-                },
-                {
-                    "N": "???",
-                    "T": "Jazari describes the story of Hasad the Golden Adventurer as stated by the documents."
-                },
-                {
-                    "N": "Royinjan",
-                    "T": "Oh, come on. You should have just said this earlier."
-                },
-                {
-                    "N": "Jazari",
-                    "T": "You didn't exactly let me..."
-                },
-                {
-                    "N": "Royinjan",
-                    "T": "Haha, but that really brings back memories. It's been so long since I last heard stories about my grandpa."
-                },
-                {
-                    "N": "Royinjan",
-                    "T": "When I was little, grandpa would often tell me stories of his adventures. I thought then that he was just bragging, but what do you know, he actually was that awesome."
-                },
-                {
-                    "N": "Royinjan",
-                    "T": "Speaking of which, it is mostly because of him that I became an appraiser of antiques. All the stories about treasures were just so intriguing."
-                },
-                {
-                    "N": "Royinjan",
-                    "T": "Still, the thing you spoke of is not here with me."
-                },
-                {
-                    "N": "_1005",
-                    "T": "Eh? You haven't sold it off, have you?"
-                },
-                {
-                    "N": "Royinjan",
-                    "T": "I wish I did... But treasures don't stay where they don't belong, as they say. I mean, isn't that what happens in all treasure-hunting legends?"
-                },
-                {
-                    "N": "Royinjan",
-                    "T": "Well, Grandpa didn't care about any of that stuff, but according to him, that device engraved with ancient characters was lost during one of his adventures in some underground cave."
-                },
-                {
-                    "N": "Royinjan",
-                    "T": "That was a long story, one which he told me so many times. But... I can't remember a single word of it now."
-                },
-                {
-                    "N": "Royinjan",
-                    "T": "Actually, I even planned a treasure hunt for it with some others back then. And as to whether we really found it again... Well, if we did, it should still be hidden in a secret base at Vimara Village."
-                },
-                {
-                    "N": "_0",
-                    "T": "A secret base at Vimara Village?"
-                },
-                {
-                    "N": "_0",
-                    "T": "Did you grow up in Vimara Village, too?"
-                },
-                {
-                    "N": "Royinjan",
-                    "T": "Haha, I always went there to play when I was just a kid. You know how kids love their secret bases."
-                },
-                {
-                    "N": "Jazari",
-                    "T": "Could you please show us to the secret base? Perhaps we could find some clues there."
-                },
-                {
-                    "N": "Royinjan",
-                    "T": "So this thing is that important to you, huh? Still, I haven't been back for many years..."
-                },
-                {
-                    "N": "_0",
-                    "T": "It's an important matter pertaining to scientific research."
-                },
-                {
-                    "N": "_0",
-                    "T": "It's an important matter pertaining to Mora."
-                },
-                {
-                    "N": "Royinjan",
-                    "T": "Alright. Since you bought something from me, I'll take you there. But do manage your expectations, okay? I really can't remember what happened that long ago."
-                },
-                {
-                    "N": "Jazari",
-                    "T": "We're counting on you either way..."
-                },
-                {
-                    "N": "_1005",
-                    "T": "Hooray! To the secret base we go!"
-                }
-            ]
-        ]
+        "Talk": []
     },
     "7300015": {
         "Desc": "",
@@ -2357,13 +2060,310 @@ var _sq = {
             ]
         ]
     },
-    "7300018": {
+    "7300014": {
         "Desc": "",
-        "Talk": []
+        "Talk": [
+            [
+                {
+                    "N": "_1005",
+                    "T": "Well, here's the remaining funding..."
+                },
+                {
+                    "N": "Jazari",
+                    "T": "Now, let me see... Wait, this is by no means the Amiti Device I spoke of."
+                },
+                {
+                    "N": "Jazari",
+                    "T": "What I'm looking for is a key that can open up the Ruin Golem on Devantaka Mountain."
+                },
+                {
+                    "N": "Jazari",
+                    "T": "According to my research, it should be in the hands of your grandfather, Mr. Hasad, the Golden Adventurer."
+                },
+                {
+                    "N": "Jazari",
+                    "T": "Well, at least that was the case several decades ago..."
+                },
+                {
+                    "N": "???",
+                    "T": "Jazari describes the story of Hasad the Golden Adventurer as stated by the documents."
+                },
+                {
+                    "N": "Royinjan",
+                    "T": "Oh, come on. You should have just said this earlier."
+                },
+                {
+                    "N": "Jazari",
+                    "T": "You didn't exactly let me..."
+                },
+                {
+                    "N": "Royinjan",
+                    "T": "Haha, but that really brings back memories. It's been so long since I last heard stories about my grandpa."
+                },
+                {
+                    "N": "Royinjan",
+                    "T": "When I was little, grandpa would often tell me stories of his adventures. I thought then that he was just bragging, but what do you know, he actually was that awesome."
+                },
+                {
+                    "N": "Royinjan",
+                    "T": "Speaking of which, it is mostly because of him that I became an appraiser of antiques. All the stories about treasures were just so intriguing."
+                },
+                {
+                    "N": "Royinjan",
+                    "T": "Still, the thing you spoke of is not here with me."
+                },
+                {
+                    "N": "_1005",
+                    "T": "Eh? You haven't sold it off, have you?"
+                },
+                {
+                    "N": "Royinjan",
+                    "T": "I wish I did... But treasures don't stay where they don't belong, as they say. I mean, isn't that what happens in all treasure-hunting legends?"
+                },
+                {
+                    "N": "Royinjan",
+                    "T": "Well, Grandpa didn't care about any of that stuff, but according to him, that device engraved with ancient characters was lost during one of his adventures in some underground cave."
+                },
+                {
+                    "N": "Royinjan",
+                    "T": "That was a long story, one which he told me so many times. But... I can't remember a single word of it now."
+                },
+                {
+                    "N": "Royinjan",
+                    "T": "Actually, I even planned a treasure hunt for it with some others back then. And as to whether we really found it again... Well, if we did, it should still be hidden in a secret base at Vimara Village."
+                },
+                {
+                    "N": "_0",
+                    "T": "A secret base at Vimara Village?"
+                },
+                {
+                    "N": "_0",
+                    "T": "Did you grow up in Vimara Village, too?"
+                },
+                {
+                    "N": "Royinjan",
+                    "T": "Haha, I always went there to play when I was just a kid. You know how kids love their secret bases."
+                },
+                {
+                    "N": "Jazari",
+                    "T": "Could you please show us to the secret base? Perhaps we could find some clues there."
+                },
+                {
+                    "N": "Royinjan",
+                    "T": "So this thing is that important to you, huh? Still, I haven't been back for many years..."
+                },
+                {
+                    "N": "_0",
+                    "T": "It's an important matter pertaining to scientific research."
+                },
+                {
+                    "N": "_0",
+                    "T": "It's an important matter pertaining to Mora."
+                },
+                {
+                    "N": "Royinjan",
+                    "T": "Alright. Since you bought something from me, I'll take you there. But do manage your expectations, okay? I really can't remember what happened that long ago."
+                },
+                {
+                    "N": "Jazari",
+                    "T": "We're counting on you either way..."
+                },
+                {
+                    "N": "_1005",
+                    "T": "Hooray! To the secret base we go!"
+                }
+            ]
+        ]
     },
-    "7300019": {
+    "7300013": {
         "Desc": "",
-        "Talk": []
+        "Talk": [
+            [
+                {
+                    "N": "_1005",
+                    "T": "Well, here's the remaining funding..."
+                },
+                {
+                    "N": "Jazari",
+                    "T": "Hmm, wait. What is this?"
+                },
+                {
+                    "N": "Jazari",
+                    "T": "Isn't this just a normal Chaos Core!?"
+                },
+                {
+                    "N": "Royinjan",
+                    "T": "Nonsense. That's no ordinary Chaos Core, but the core of a Ruin Guard prototype found in Stormterror's Lair."
+                },
+                {
+                    "N": "Royinjan",
+                    "T": "See the marks left by the Great Wolf King of the North? This is a unique treasure alright, and no mistake!"
+                },
+                {
+                    "N": "_1005",
+                    "T": "Eh? Then isn't this the one we saw at Stormterror's Lair? Didn't Dain take it?"
+                },
+                {
+                    "N": "_1005",
+                    "T": "This one's got to be a fake!"
+                },
+                {
+                    "N": "_0",
+                    "T": "Antiques are sold for their stories."
+                },
+                {
+                    "N": "Royinjan",
+                    "T": "Whoa, that's impressive understanding for someone your age."
+                },
+                {
+                    "N": "_1005",
+                    "T": "Wait, but that's not the point!"
+                },
+                {
+                    "N": "_0",
+                    "T": "Maybe he was deceived, too."
+                },
+                {
+                    "N": "Royinjan",
+                    "T": "Well, I don't know about this Dain fellow, but I sure have heard of Stormterror's Lair. Anyway, if you have different insights about antiques, we could discuss them in private..."
+                },
+                {
+                    "N": "Jazari",
+                    "T": "Whatever this is, it's definitely not the Amiti Device."
+                },
+                {
+                    "N": "Jazari",
+                    "T": "What I'm looking for is a key that can open up the Ruin Golem on Devantaka Mountain."
+                },
+                {
+                    "N": "Jazari",
+                    "T": "According to my research, it should be in the hands of your grandfather, Mr. Hasad, the Golden Adventurer."
+                },
+                {
+                    "N": "Jazari",
+                    "T": "Well, at least that was the case several decades ago..."
+                },
+                {
+                    "N": "???",
+                    "T": "Jazari describes the story of Mr. Hasad the Golden Adventurer as recorded in documents."
+                },
+                {
+                    "N": "Royinjan",
+                    "T": "Oh, come on. You should have just said this earlier."
+                },
+                {
+                    "N": "Jazari",
+                    "T": "You didn't exactly let me..."
+                },
+                {
+                    "N": "Royinjan",
+                    "T": "Haha, but that really brings back memories. It's been so long since I last heard stories about my grandpa."
+                },
+                {
+                    "N": "Royinjan",
+                    "T": "When I was little, grandpa would often tell me stories of his adventures. I thought then that he was just bragging, but what do you know, he actually was that awesome."
+                },
+                {
+                    "N": "Royinjan",
+                    "T": "Speaking of which, it is mostly because of him that I became an appraiser of antiques. All the stories about treasures were just so intriguing."
+                },
+                {
+                    "N": "Royinjan",
+                    "T": "Still, the thing you spoke of is not here with me."
+                },
+                {
+                    "N": "_1005",
+                    "T": "Eh? You haven't sold it off, have you?"
+                },
+                {
+                    "N": "Royinjan",
+                    "T": "I wish I did... But treasures don't stay where they don't belong, as they say. I mean, isn't that what happens in all treasure-hunting legends?"
+                },
+                {
+                    "N": "Royinjan",
+                    "T": "Well, Grandpa didn't care about any of that stuff, but according to him, that device engraved with ancient characters was lost during one of his adventures in some underground cave."
+                },
+                {
+                    "N": "Royinjan",
+                    "T": "That was a long story, one which he told me so many times. But... I can't remember a single word of it now."
+                },
+                {
+                    "N": "Royinjan",
+                    "T": "Actually, I even planned a treasure hunt for it with some others back then. And as to whether we really found it again... Well, if we did, it should still be hidden in a secret base at Vimara Village."
+                },
+                {
+                    "N": "_0",
+                    "T": "A secret base at Vimara Village?"
+                },
+                {
+                    "N": "_0",
+                    "T": "Did you grow up in Vimara Village, too?"
+                },
+                {
+                    "N": "Royinjan",
+                    "T": "Haha, I always went there to play when I was just a kid. You know how kids love their secret bases."
+                },
+                {
+                    "N": "Jazari",
+                    "T": "Could you please show us to the secret base? Perhaps we could find some clues there."
+                },
+                {
+                    "N": "Royinjan",
+                    "T": "So this thing is that important to you, huh? Still, I haven't been back for over ten years..."
+                },
+                {
+                    "N": "_0",
+                    "T": "It's an important matter pertaining to scientific research."
+                },
+                {
+                    "N": "_0",
+                    "T": "It's an important matter pertaining to Mora."
+                },
+                {
+                    "N": "Royinjan",
+                    "T": "Alright. Since you bought something from me, I'll take you there. But try to manage your expectations, okay? I really can't remember what happened that long ago."
+                },
+                {
+                    "N": "Jazari",
+                    "T": "We're counting on you either way..."
+                },
+                {
+                    "N": "_1005",
+                    "T": "Hooray! To the secret base we go!"
+                }
+            ]
+        ]
+    },
+    "7300012": {
+        "Desc": "",
+        "Talk": [
+            [
+                {
+                    "N": "Royinjan",
+                    "T": "..."
+                },
+                {
+                    "N": "Royinjan",
+                    "T": "I see how it is. You're not buying anything, are you? I didn't do decades of business here just to be messed with!"
+                },
+                {
+                    "N": "_1005",
+                    "T": "No, no, that's not what we meant..."
+                },
+                {
+                    "N": "Royinjan",
+                    "T": "500,000, that's the final deal!"
+                },
+                {
+                    "N": "_1005",
+                    "T": "Hmm... What are we gonna do, Jazari?"
+                },
+                {
+                    "N": "Jazari",
+                    "T": "*sob* I'll have to accept that for the sake of my research..."
+                }
+            ]
+        ]
     },
     "7302905": {
         "Desc": "Go to the designated area",
@@ -3908,6 +3908,10 @@ var _sq = {
             ]
         ]
     },
+    "7302602": {
+        "Desc": "",
+        "Talk": []
+    },
     "7302601": {
         "Desc": "",
         "Talk": [
@@ -4078,10 +4082,6 @@ var _sq = {
                 }
             ]
         ]
-    },
-    "7302602": {
-        "Desc": "",
-        "Talk": []
     },
     "7302701": {
         "Desc": "Leave the Ruin Golem",

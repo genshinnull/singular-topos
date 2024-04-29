@@ -498,7 +498,498 @@ var _AvatarTeapotTalkList_ = {
 var _AvatarTeapotTalk_ = {
     "92": {
         "_id": 92,
-        "Talks": {}
+        "Talks": {
+            "690920320": {
+                "Next": [
+                    690920321
+                ],
+                "Type": 1,
+                "Text": "Cool, cool... You seem to know all sorts of amazing people from all over the place."
+            },
+            "690920321": {
+                "Next": [
+                    690920322
+                ],
+                "Type": 1,
+                "Text": "Makes sense though. Everyone adores you — you're smart, talented, and there isn't a bad bone in your body."
+            },
+            "690920322": {
+                "Next": [],
+                "Type": 1,
+                "Text": "What's that? Me too? Hahaha, if you say so!"
+            },
+            "690920201": {
+                "Next": [
+                    690920202
+                ],
+                "Type": 0,
+                "Text": "How do you like it here?"
+            },
+            "690920202": {
+                "Next": [
+                    690920203
+                ],
+                "Type": 1,
+                "Text": "Are you kidding me? Isn't it obvious?"
+            },
+            "690920203": {
+                "Next": [
+                    690920204
+                ],
+                "Type": 1,
+                "Text": "Well, I dunno how you haven't noticed, but I totally love it here! I mean, you built this whole place from the ground up! How cool is that!?"
+            },
+            "690920204": {
+                "Next": [
+                    690920205
+                ],
+                "Type": 1,
+                "Text": "To get specific though, here's three reasons why I dig this place: It's fun, chill, and I can sleep with both eyes closed!"
+            },
+            "690920205": {
+                "Next": [
+                    690920206
+                ],
+                "Type": 0,
+                "Text": "So, in a word, it's dope?"
+            },
+            "690920206": {
+                "Next": [
+                    690920207
+                ],
+                "Type": 1,
+                "Text": "Hahaha! You got that from me, didn't you?"
+            },
+            "690920207": {
+                "Next": [
+                    690920208
+                ],
+                "Type": 1,
+                "Text": "Anyway, look — I wanna level with you. In my mind, there's a fine line between graciously accepting the hospitality of your host and being a leech."
+            },
+            "690920208": {
+                "Next": [
+                    690920209
+                ],
+                "Type": 1,
+                "Text": "Now, I know you won't let me pay any rent while I'm here, 'cause we're friends and all, but I will at least insist on making myself useful. So, if you catch me cleaning or gardening at any point — don't try and stop me."
+            },
+            "690920209": {
+                "Next": [
+                    690920210
+                ],
+                "Type": 0,
+                "Text": "I couldn't possibly make a guest do my chores..."
+            },
+            "690920210": {
+                "Next": [
+                    690920211
+                ],
+                "Type": 1,
+                "Text": "Knew you'd say that. But if all I am is a guest, does that mean you want me to treat this like a hotel?"
+            },
+            "690920211": {
+                "Next": [
+                    690920212
+                ],
+                "Type": 1,
+                "Text": "Or would you rather I made myself at home?"
+            },
+            "690920212": {
+                "Next": [
+                    690920213
+                ],
+                "Type": 0,
+                "Text": "Of course!"
+            },
+            "690920213": {
+                "Next": [
+                    690920214
+                ],
+                "Type": 1,
+                "Text": "Okay, so do you have any objection to me cleaning up after myself while I'm in my own home?"
+            },
+            "690920214": {
+                "Next": [],
+                "Type": 1,
+                "Text": "I'll give you to the count of three to raise any objections — ready? Three! Okay, great, no objections! Glad that's settled."
+            },
+            "690920601": {
+                "Next": [
+                    690920602
+                ],
+                "Type": 0,
+                "Text": "Good night, Gaming."
+            },
+            "690920602": {
+                "Next": [
+                    690920603
+                ],
+                "Type": 1,
+                "Text": "Oh okay, night! You got enough blankets, yeah? Make sure you wrap up nice 'n' warm."
+            },
+            "690920603": {
+                "Next": [
+                    690920604
+                ],
+                "Type": 1,
+                "Text": "If you can't get to sleep and you need some company, lemme know! Whether there's stuff you wanna get off your mind, or you just wanna catch up on work, I'm down for hanging out."
+            },
+            "690920604": {
+                "Next": [],
+                "Type": 1,
+                "Text": "If you have a bad night, I'll make you an herbal tea tomorrow. No seriously, nighttime restlessness is all 'cause of heatiness, too."
+            },
+            "690920101": {
+                "Next": [
+                    690920102
+                ],
+                "Type": 1,
+                "Text": "Hey buddy! Good to see you again.",
+                "TNext": [
+                    690920201,
+                    690920301,
+                    690920401,
+                    690920501,
+                    690920601
+                ]
+            },
+            "690920102": {
+                "Next": [],
+                "Type": 1,
+                "Text": "This place is dope! And so huge..."
+            },
+            "690920501": {
+                "Next": [
+                    690920502
+                ],
+                "Type": 0,
+                "Text": "Good morning, Gaming."
+            },
+            "690920502": {
+                "Next": [
+                    690920503
+                ],
+                "Type": 1,
+                "Text": "Good morning to you too! I just finished my run, then practiced my horse stance and a few kicks."
+            },
+            "690920503": {
+                "Next": [],
+                "Type": 1,
+                "Text": "How's your day looking? I still got a few more moves to practice here, but do you wanna meet at the teahouse after I'm done?"
+            },
+            "690920401": {
+                "Next": [
+                    690920402
+                ],
+                "Type": 0,
+                "Text": "Anything you want to do?"
+            },
+            "690920402": {
+                "Next": [
+                    690920403
+                ],
+                "Type": 1,
+                "Text": "You know, I haven't done a high-pole Wushou dance in aaages! I might go and gather some wood that I can sand down and use as Plum Blossom Poles."
+            },
+            "690920403": {
+                "Next": [
+                    690920404
+                ],
+                "Type": 1,
+                "Text": "I should be able to find some in the area, but I wanna check first — do you have any Money Trees or Lucky Bamboo growing here?"
+            },
+            "690920404": {
+                "Next": [
+                    690920405,
+                    690920409
+                ],
+                "Type": 1,
+                "Text": "If so, I'll make a note of where they are so I can keep my distance. Wouldn't want to scratch one by mistake, that would ruin everything..."
+            },
+            "690920405": {
+                "Next": [
+                    690920406
+                ],
+                "Type": 0,
+                "Text": "What do Money Trees and Lucky Bamboo look like?"
+            },
+            "690920406": {
+                "Next": [
+                    690920407
+                ],
+                "Type": 1,
+                "Text": "You know, I'm not actually sure. I've delivered loads of them for business clients before, but they all seemed like different species."
+            },
+            "690920407": {
+                "Next": [
+                    690920408
+                ],
+                "Type": 1,
+                "Text": "Dude, getting those things from where they grow in the mountains down into the city is a mammoth task. Not only is it a long journey, but they don't let you prune any of the branches off, and you have to water them according to a strict schedule..."
+            },
+            "690920408": {
+                "Next": [
+                    690920413
+                ],
+                "Type": 1,
+                "Text": "It's no joke. Fighting off ten bandits is an easier job than shifting one of those..."
+            },
+            "690920409": {
+                "Next": [
+                    690920410
+                ],
+                "Type": 0,
+                "Text": "Do you believe Money Trees can really make you rich?"
+            },
+            "690920410": {
+                "Next": [
+                    690920411
+                ],
+                "Type": 1,
+                "Text": "How would I know? Apparently they're so expensive, you'll bankrupt yourself buying one — I don't have the Mora to find out what happens after that!"
+            },
+            "690920411": {
+                "Next": [
+                    690920412
+                ],
+                "Type": 1,
+                "Text": "We actually have one at home though. My dad pays a visit to it first thing every morning."
+            },
+            "690920412": {
+                "Next": [
+                    690920413
+                ],
+                "Type": 1,
+                "Text": "It hasn't made him rich so far, but I guess it does a good job of getting him to start each day fantasizing about being rich...? Uh, don't tell my dad I said that, or he'll be like, \"Come here, son, I made a knuckle sandwich just for you!\""
+            },
+            "690920413": {
+                "Next": [
+                    690920414
+                ],
+                "Type": 1,
+                "Text": "Hehe, anyway, it's easy to poke fun at business people and their strange rituals when I don't know the first thing about business. But a client's a client, so I'll always respect their wishes down to the last detail."
+            },
+            "690920414": {
+                "Next": [
+                    690920415
+                ],
+                "Type": 1,
+                "Text": "If they say it has to be watered at such-and-such a time of day on the dot, or left in the sun for exactly x minutes, then I'll do exactly as they say. No questions asked."
+            },
+            "690920415": {
+                "Next": [
+                    690920416
+                ],
+                "Type": 0,
+                "Text": "Sounds like you know at least the first thing about doing business."
+            },
+            "690920416": {
+                "Next": [
+                    690920417
+                ],
+                "Type": 1,
+                "Text": "Haha, that was a figure of speech and you know it. Being true to your word isn't a business skill, it's just the decent thing to do."
+            },
+            "690920417": {
+                "Next": [
+                    690920418
+                ],
+                "Type": 1,
+                "Text": "It's basic respect to keep your promises to other people. But you know that, obviously — you always say what you mean and mean what you say. Your word is your bond."
+            },
+            "690920418": {
+                "Next": [
+                    690920419
+                ],
+                "Type": 1,
+                "Text": "In any case, I gotta hold up my end of the deal to keep my job. I couldn't afford to do my Wushou dance without it."
+            },
+            "690920419": {
+                "Next": [
+                    690920420
+                ],
+                "Type": 1,
+                "Text": "Anyway, will you join me to gather some wood for Plum Blossom Poles? I'll repay you in the form of a Wushou dance called \"Auspicious Beast Versus Money Tree.\" Sound good?"
+            },
+            "690920420": {
+                "Next": [],
+                "Type": 0,
+                "Text": "Why didn't you say so? Let's go, I wanna see that!"
+            },
+            "690920701": {
+                "Next": [
+                    690920702
+                ],
+                "Type": 1,
+                "Text": "Some of the greatest heroes come from the humblest of origins. I think that the same goes for good food too."
+            },
+            "690920702": {
+                "Next": [
+                    690920703
+                ],
+                "Type": 1,
+                "Text": "There's an intimacy and charm to humble roadside stalls that no fancy restaurant could hope to replicate. Plus, you get to try food from a bunch of different chefs in the same place."
+            },
+            "690920703": {
+                "Next": [],
+                "Type": 1,
+                "Text": "The question is... Which place shall we start with? Any recommendations?"
+            },
+            "690920801": {
+                "Next": [
+                    690920802
+                ],
+                "Type": 1,
+                "Text": "I've been burning the candle at both ends recently, with nighttime guard duty for some of my clients in between delivery jobs. We take turns, but it still means I rarely get to sleep the whole night."
+            },
+            "690920802": {
+                "Next": [
+                    690920803
+                ],
+                "Type": 1,
+                "Text": "That's on top of the fact that getting proper rest on a delivery job is impossible. I doze a bit, but sitting up so that I'm ready to leap into action at the first sign that something's amiss..."
+            },
+            "690920803": {
+                "Next": [],
+                "Type": 1,
+                "Text": "It's so nice to have a break from all that... *yawn* I'm so ready to switch off and get a good night's sleep."
+            },
+            "690920301": {
+                "Next": [
+                    690920302
+                ],
+                "Type": 0,
+                "Text": "Would you like to have a chat with me?"
+            },
+            "690920302": {
+                "Next": [
+                    690920303
+                ],
+                "Type": 1,
+                "Text": "Heck yeah! Always! And especially now, since you suggested it and everything."
+            },
+            "690920303": {
+                "Next": [
+                    690920304,
+                    690920309
+                ],
+                "Type": 1,
+                "Text": "But before that — is your throat dry? Course it is, so's mine. Lemme make some tea real quick..."
+            },
+            "690920304": {
+                "Next": [
+                    690920305
+                ],
+                "Type": 0,
+                "Text": "You have a very entertaining way of talking!"
+            },
+            "690920305": {
+                "Next": [
+                    690920306
+                ],
+                "Type": 1,
+                "Text": "Huh? Oh, heh... Sorry, I bet half of what I say goes right over your head, huh?"
+            },
+            "690920306": {
+                "Next": [
+                    690920307
+                ],
+                "Type": 1,
+                "Text": "I must get it from my mom. She raised me, so all my habits come from her, including my turns of phrase."
+            },
+            "690920307": {
+                "Next": [
+                    690920308
+                ],
+                "Type": 1,
+                "Text": "If I ever say something that you don't understand, or it goes down like a lead balloon, please stop me and demand that I explain what I mean in normal-person terms."
+            },
+            "690920308": {
+                "Next": [
+                    690920313
+                ],
+                "Type": 1,
+                "Text": "Really, I insist — it's no trouble. Besides, hang out with me enough and I'm sure you'll be speaking fluent Gaming-ese before long!"
+            },
+            "690920309": {
+                "Next": [
+                    690920310
+                ],
+                "Type": 0,
+                "Text": "Gonna brew one of your signature herbal teas?"
+            },
+            "690920310": {
+                "Next": [
+                    690920311
+                ],
+                "Type": 1,
+                "Text": "Oh, uh... Sorry to disappoint. I'm afraid all I have with me is this Single-Origin Yauwan from my hometown..."
+            },
+            "690920311": {
+                "Next": [
+                    690920312
+                ],
+                "Type": 1,
+                "Text": "But, if you want, I can take a look around your garden and scrounge some infusable foliage and whatnot to put aside for drying."
+            },
+            "690920312": {
+                "Next": [
+                    690920313
+                ],
+                "Type": 1,
+                "Text": "Then, in the future, I can make herbal teas on demand for you — Oh, everyone else here."
+            },
+            "690920313": {
+                "Next": [
+                    690920314
+                ],
+                "Type": 1,
+                "Text": "Ah, and if we're drinking tea, we're gonna need some nibbles!"
+            },
+            "690920314": {
+                "Next": [
+                    690920315
+                ],
+                "Type": 1,
+                "Text": "Luckily, I brought a sizeable stash of Winter Melon Cakes with me. Here's some for you... and here's a bunch for all your other guests..."
+            },
+            "690920315": {
+                "Next": [
+                    690920316
+                ],
+                "Type": 1,
+                "Text": "Wait! I almost forgot to count what's-her-face! Li'l Chubbikins, the one by the entrance."
+            },
+            "690920316": {
+                "Next": [
+                    690920317
+                ],
+                "Type": 0,
+                "Text": "...\"Chubbikins\"?"
+            },
+            "690920317": {
+                "Next": [
+                    690920318
+                ],
+                "Type": 1,
+                "Text": "Oh, sorry, I just mean she's round and chubby. Has she always lived here? It seems like it."
+            },
+            "690920318": {
+                "Next": [
+                    690920319
+                ],
+                "Type": 0,
+                "Text": "Her name is Tubby. And yes, she was here even before me."
+            },
+            "690920319": {
+                "Next": [
+                    690920320
+                ],
+                "Type": 1,
+                "Text": "Ahh, okay, Tubby, Tubby... My bad."
+            }
+        }
     }
 }
 

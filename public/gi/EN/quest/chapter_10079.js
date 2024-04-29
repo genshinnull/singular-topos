@@ -197,8 +197,8 @@ var _mq = {
                 7303619,
                 7303620,
                 7303638,
-                7303608,
-                7303611
+                7303611,
+                7303608
             ]
         },
         {
@@ -2324,6 +2324,33 @@ var _sq = {
         "Step": "There's only one more enemy to defeat. Keep pressing forward.",
         "Talk": []
     },
+    "7303611": {
+        "Desc": "",
+        "Talk": [
+            [
+                {
+                    "N": "Inscription of Remembrance",
+                    "T": "..."
+                },
+                {
+                    "N": "_0",
+                    "T": "(Try to sense the memories within the inscription...)"
+                },
+                {
+                    "N": "Inscription of Remembrance",
+                    "T": "We will be victorious. The living will overcome the dead, and we'll meet again one day in Sarva."
+                },
+                {
+                    "N": "Inscription of Remembrance",
+                    "T": "\"Friends will stroll through the forest again. That which is good will return, and the painful memories will vanish. Just like a stream purifying itself or a withered tree sprouting once more.\""
+                },
+                {
+                    "N": "Inscription of Remembrance",
+                    "T": "...This is my inscription. Goodbye."
+                }
+            ]
+        ]
+    },
     "7303608": {
         "Desc": "",
         "Talk": [
@@ -2359,33 +2386,6 @@ var _sq = {
                 {
                     "N": "Arama",
                     "T": "Alright. We'll set out whenever you are ready."
-                }
-            ]
-        ]
-    },
-    "7303611": {
-        "Desc": "",
-        "Talk": [
-            [
-                {
-                    "N": "Inscription of Remembrance",
-                    "T": "..."
-                },
-                {
-                    "N": "_0",
-                    "T": "(Try to sense the memories within the inscription...)"
-                },
-                {
-                    "N": "Inscription of Remembrance",
-                    "T": "We will be victorious. The living will overcome the dead, and we'll meet again one day in Sarva."
-                },
-                {
-                    "N": "Inscription of Remembrance",
-                    "T": "\"Friends will stroll through the forest again. That which is good will return, and the painful memories will vanish. Just like a stream purifying itself or a withered tree sprouting once more.\""
-                },
-                {
-                    "N": "Inscription of Remembrance",
-                    "T": "...This is my inscription. Goodbye."
                 }
             ]
         ]
