@@ -55,8 +55,8 @@ var __AvatarInfoConfig = [
         },
         "NA": [
             "Sigewinne",
-            "Sethos",
-            "Clorinde"
+            "Clorinde",
+            "Sethos"
         ],
         "NW": [
             15513,
