@@ -105,35 +105,6 @@ var _card = [
             ]
         },
         {
-            "_id": 2304,
-            "Name": "铁甲熔火帝皇",
-            "Tag": [
-                "GCG_TAG_ELEMENT_PYRO",
-                "GCG_TAG_WEAPON_NONE",
-                "GCG_TAG_CAMP_MONSTER"
-            ],
-            "Skills": [
-                23041,
-                23042,
-                23043,
-                23044,
-                23046,
-                23047
-            ],
-            "HP": 6,
-            "SP": 2,
-            "Icon": "UI_Gcg_CardFace_Char_Monster_HermitCrabPrimo",
-            "Title": "铁甲熔火帝皇",
-            "Story": "矗立在原海异种顶端的两位霸主之一，不遇天敌，不倦狩猎并成长之蟹。有着半是敬畏，半是戏谑的「帝皇」之称。",
-            "K": [
-                100,
-                5,
-                6,
-                103,
-                53
-            ]
-        },
-        {
             "_id": 2204,
             "Name": "吞星之鲸",
             "Tag": [
@@ -156,34 +127,6 @@ var _card = [
                 56,
                 100,
                 5,
-                102
-            ]
-        },
-        {
-            "_id": 2203,
-            "Name": "深渊使徒 · 激流",
-            "Tag": [
-                "GCG_TAG_ELEMENT_HYDRO",
-                "GCG_TAG_WEAPON_NONE",
-                "GCG_TAG_CAMP_MONSTER"
-            ],
-            "Skills": [
-                22031,
-                22032,
-                22033,
-                22034,
-                22035,
-                22037,
-                22038
-            ],
-            "HP": 6,
-            "SP": 2,
-            "Icon": "UI_Gcg_CardFace_Char_Monster_InvokerHeraldWater",
-            "Title": "深渊使徒 · 激流",
-            "Story": "断绝诸世，万物湮灭。",
-            "K": [
-                100,
-                53,
                 102
             ]
         },
@@ -236,53 +179,6 @@ var _card = [
                 53,
                 56,
                 57
-            ]
-        },
-        {
-            "_id": 1509,
-            "Name": "珐露珊",
-            "Tag": [
-                "GCG_TAG_ELEMENT_ANEMO",
-                "GCG_TAG_WEAPON_BOW",
-                "GCG_TAG_NATION_SUMERU"
-            ],
-            "Skills": [
-                15091,
-                15092,
-                15093
-            ],
-            "HP": 10,
-            "SP": 2,
-            "Icon": "UI_Gcg_CardFace_Char_Avatar_Faruzan",
-            "Title": "机逐封秘 · 珐露珊",
-            "Story": "机巧易解，世殊难算。",
-            "K": [
-                105,
-                100
-            ]
-        },
-        {
-            "_id": 1411,
-            "Name": "久岐忍",
-            "Tag": [
-                "GCG_TAG_ELEMENT_ELECTRO",
-                "GCG_TAG_WEAPON_SWORD",
-                "GCG_TAG_NATION_INAZUMA"
-            ],
-            "Skills": [
-                14111,
-                14112,
-                14113
-            ],
-            "HP": 10,
-            "SP": 2,
-            "Icon": "UI_Gcg_CardFace_Char_Avatar_Shinobu",
-            "Title": "烦恼刈除 · 久岐忍",
-            "Story": "百业通才，鬼之副手。",
-            "K": [
-                104,
-                100,
-                5
             ]
         },
         {
@@ -386,6 +282,110 @@ var _card = [
             "Story": "罪囚于斯，深水无漪。",
             "K": [
                 101
+            ]
+        },
+        {
+            "_id": 2304,
+            "Name": "铁甲熔火帝皇",
+            "Tag": [
+                "GCG_TAG_ELEMENT_PYRO",
+                "GCG_TAG_WEAPON_NONE",
+                "GCG_TAG_CAMP_MONSTER"
+            ],
+            "Skills": [
+                23041,
+                23042,
+                23043,
+                23044,
+                23046,
+                23047
+            ],
+            "HP": 6,
+            "SP": 2,
+            "Icon": "UI_Gcg_CardFace_Char_Monster_HermitCrabPrimo",
+            "Title": "铁甲熔火帝皇",
+            "Story": "矗立在原海异种顶端的两位霸主之一，不遇天敌，不倦狩猎并成长之蟹。有着半是敬畏，半是戏谑的「帝皇」之称。",
+            "K": [
+                100,
+                5,
+                6,
+                103,
+                53
+            ]
+        },
+        {
+            "_id": 2203,
+            "Name": "深渊使徒 · 激流",
+            "Tag": [
+                "GCG_TAG_ELEMENT_HYDRO",
+                "GCG_TAG_WEAPON_NONE",
+                "GCG_TAG_CAMP_MONSTER"
+            ],
+            "Skills": [
+                22031,
+                22032,
+                22033,
+                22034,
+                22035,
+                22037,
+                22038
+            ],
+            "HP": 6,
+            "SP": 2,
+            "Icon": "UI_Gcg_CardFace_Char_Monster_InvokerHeraldWater",
+            "Title": "深渊使徒 · 激流",
+            "Story": "断绝诸世，万物湮灭。",
+            "K": [
+                100,
+                53,
+                102
+            ]
+        },
+        {
+            "_id": 1509,
+            "Name": "珐露珊",
+            "Tag": [
+                "GCG_TAG_ELEMENT_ANEMO",
+                "GCG_TAG_WEAPON_BOW",
+                "GCG_TAG_NATION_SUMERU"
+            ],
+            "Skills": [
+                15091,
+                15092,
+                15093
+            ],
+            "HP": 10,
+            "SP": 2,
+            "Icon": "UI_Gcg_CardFace_Char_Avatar_Faruzan",
+            "Title": "机逐封秘 · 珐露珊",
+            "Story": "机巧易解，世殊难算。",
+            "K": [
+                105,
+                100
+            ]
+        },
+        {
+            "_id": 1411,
+            "Name": "久岐忍",
+            "Tag": [
+                "GCG_TAG_ELEMENT_ELECTRO",
+                "GCG_TAG_WEAPON_SWORD",
+                "GCG_TAG_NATION_INAZUMA"
+            ],
+            "Skills": [
+                14111,
+                14112,
+                14113
+            ],
+            "HP": 10,
+            "SP": 2,
+            "Icon": "UI_Gcg_CardFace_Char_Avatar_Shinobu",
+            "Title": "烦恼刈除 · 久岐忍",
+            "Story": "百业通才，鬼之副手。",
+            "K": [
+                104,
+                100,
+                5
             ]
         },
         {
@@ -2416,60 +2416,6 @@ var _card = [
             ]
         },
         {
-            "_id": 4307,
-            "Name": "铁甲熔火帝皇",
-            "Tag": [
-                "GCG_TAG_ELEMENT_PYRO",
-                "GCG_TAG_WEAPON_NONE",
-                "GCG_TAG_CAMP_MONSTER"
-            ],
-            "Skills": [
-                23041,
-                23042,
-                23049,
-                23044,
-                23046,
-                23047
-            ],
-            "HP": 24,
-            "SP": 2,
-            "Icon": "UI_Gcg_CardFace_Char_Monster_HermitCrabPrimo",
-            "K": [
-                100,
-                5,
-                6,
-                103,
-                53
-            ]
-        },
-        {
-            "_id": 4306,
-            "Name": "铁甲熔火帝皇",
-            "Tag": [
-                "GCG_TAG_ELEMENT_PYRO",
-                "GCG_TAG_WEAPON_NONE",
-                "GCG_TAG_CAMP_MONSTER"
-            ],
-            "Skills": [
-                23041,
-                23042,
-                23048,
-                23044,
-                23046,
-                23047
-            ],
-            "HP": 15,
-            "SP": 2,
-            "Icon": "UI_Gcg_CardFace_Char_Monster_HermitCrabPrimo",
-            "K": [
-                100,
-                5,
-                6,
-                103,
-                53
-            ]
-        },
-        {
             "_id": 4208,
             "Name": "吞星之鲸",
             "Tag": [
@@ -2518,33 +2464,6 @@ var _card = [
             ]
         },
         {
-            "_id": 4206,
-            "Name": "深渊使徒 · 激流",
-            "Tag": [
-                "GCG_TAG_ELEMENT_HYDRO",
-                "GCG_TAG_WEAPON_NONE",
-                "GCG_TAG_CAMP_MONSTER"
-            ],
-            "Skills": [
-                22031,
-                22032,
-                22033,
-                22034,
-                22035,
-                22036,
-                22037,
-                22038
-            ],
-            "HP": 6,
-            "SP": 2,
-            "Icon": "UI_Gcg_CardFace_Char_Monster_InvokerHeraldWater",
-            "K": [
-                100,
-                53,
-                102
-            ]
-        },
-        {
             "_id": 3411,
             "Name": "歼灭特化型机关 · 芒",
             "Tag": [
@@ -2566,28 +2485,6 @@ var _card = [
                 104,
                 100,
                 1014
-            ]
-        },
-        {
-            "_id": 3410,
-            "Name": "雷丘丘萨满",
-            "Tag": [
-                "GCG_TAG_ELEMENT_ELECTRO",
-                "GCG_TAG_WEAPON_NONE",
-                "GCG_TAG_CAMP_MONSTER",
-                "GCG_TAG_CAMP_HILICHURL"
-            ],
-            "Skills": [
-                34101,
-                34102,
-                34103
-            ],
-            "HP": 4,
-            "SP": 2,
-            "Icon": "UI_Gcg_CardFace_Char_Enemy_ShamanElectric",
-            "K": [
-                104,
-                100
             ]
         },
         {
@@ -2697,6 +2594,109 @@ var _card = [
             "SP": 1,
             "Icon": "UI_Gcg_CardFace_Char_Enemy_Pylon",
             "K": [
+                100
+            ]
+        },
+        {
+            "_id": 4307,
+            "Name": "铁甲熔火帝皇",
+            "Tag": [
+                "GCG_TAG_ELEMENT_PYRO",
+                "GCG_TAG_WEAPON_NONE",
+                "GCG_TAG_CAMP_MONSTER"
+            ],
+            "Skills": [
+                23041,
+                23042,
+                23049,
+                23044,
+                23046,
+                23047
+            ],
+            "HP": 24,
+            "SP": 2,
+            "Icon": "UI_Gcg_CardFace_Char_Monster_HermitCrabPrimo",
+            "K": [
+                100,
+                5,
+                6,
+                103,
+                53
+            ]
+        },
+        {
+            "_id": 4306,
+            "Name": "铁甲熔火帝皇",
+            "Tag": [
+                "GCG_TAG_ELEMENT_PYRO",
+                "GCG_TAG_WEAPON_NONE",
+                "GCG_TAG_CAMP_MONSTER"
+            ],
+            "Skills": [
+                23041,
+                23042,
+                23048,
+                23044,
+                23046,
+                23047
+            ],
+            "HP": 15,
+            "SP": 2,
+            "Icon": "UI_Gcg_CardFace_Char_Monster_HermitCrabPrimo",
+            "K": [
+                100,
+                5,
+                6,
+                103,
+                53
+            ]
+        },
+        {
+            "_id": 4206,
+            "Name": "深渊使徒 · 激流",
+            "Tag": [
+                "GCG_TAG_ELEMENT_HYDRO",
+                "GCG_TAG_WEAPON_NONE",
+                "GCG_TAG_CAMP_MONSTER"
+            ],
+            "Skills": [
+                22031,
+                22032,
+                22033,
+                22034,
+                22035,
+                22036,
+                22037,
+                22038
+            ],
+            "HP": 6,
+            "SP": 2,
+            "Icon": "UI_Gcg_CardFace_Char_Monster_InvokerHeraldWater",
+            "K": [
+                100,
+                53,
+                102
+            ]
+        },
+        {
+            "_id": 3410,
+            "Name": "雷丘丘萨满",
+            "Tag": [
+                "GCG_TAG_ELEMENT_ELECTRO",
+                "GCG_TAG_WEAPON_NONE",
+                "GCG_TAG_CAMP_MONSTER",
+                "GCG_TAG_CAMP_HILICHURL"
+            ],
+            "Skills": [
+                34101,
+                34102,
+                34103
+            ],
+            "HP": 4,
+            "SP": 2,
+            "Icon": "UI_Gcg_CardFace_Char_Enemy_ShamanElectric",
+            "K": [
+                104,
                 100
             ]
         },
@@ -4943,38 +4943,6 @@ var _card = [
             ]
         },
         {
-            "_id": 322025,
-            "Name": "白手套和渔夫",
-            "Desc": "<color style='color:#FFFFFFFF'>结束阶段：</color>生成1张<color style='color:#FFFFFFFF'>「清洁工作」</color>，随机将其置入我方牌库顶部5张牌之中。如果此牌的<color style='color:#FFFFFFFF'>可用次数</color>仅剩余1，则抓1张牌。<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>可用次数</color>：2</color>",
-            "Tag": [
-                "GCG_TAG_ALLY"
-            ],
-            "Icon": "UI_Gcg_CardFace_Assist_NPC_Baishoutao",
-            "Cost": {},
-            "C": [],
-            "K": [
-                2002,
-                3
-            ]
-        },
-        {
-            "_id": 322024,
-            "Name": "太郎丸",
-            "Desc": "<color style='color:#FFFFFFFF'>入场时：</color>生成4张<color style='color:#FFFFFFFF'>太郎丸的存款</color>，均匀地置入我方牌库中。<br><color style='color:#FFFFFFFF'>我方打出2张太郎丸的存款后：</color>弃置此牌，召唤<color style='color:#FFFFFFFF'>愤怒的太郎丸</color>。",
-            "Tag": [
-                "GCG_TAG_ALLY"
-            ],
-            "Icon": "UI_Gcg_CardFace_Assist_NPC_Taroumaru",
-            "Cost": {
-                "GCG_COST_DICE_VOID": 2
-            },
-            "C": [],
-            "K": [
-                2001,
-                1021
-            ]
-        },
-        {
             "_id": 321021,
             "Name": "中央实验室遗址",
             "Desc": "<color style='color:#FFFFFFFF'>我方<color style='color:#FFFFFFFF'>舍弃</color>或<color style='color:#FFFFFFFF'>调和</color>1张牌后：</color>此牌累积1点<color style='color:#FFFFFFFF'>「实验进展」</color>。每当<color style='color:#FFFFFFFF'>「实验进展」</color>达到3点、6点、9点时，就获得1个万能元素骰。然后，如果<color style='color:#FFFFFFFF'>「实验进展」</color>至少为9点，则弃置此牌。",
@@ -5003,23 +4971,6 @@ var _card = [
             "C": [],
             "K": [
                 2004
-            ]
-        },
-        {
-            "_id": 321019,
-            "Name": "清籁岛",
-            "Desc": "<color style='color:#FFFFFFFF'>任意阵营的角色受到治疗后：</color>使该角色附属<color style='color:#FFFFFFFF'>悠远雷暴</color>。（结束阶段受到2点穿透伤害，可用1次）<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>持续回合</color>：2</color>",
-            "Tag": [
-                "GCG_TAG_PLACE"
-            ],
-            "Icon": "UI_Gcg_CardFace_Assist_Location_Qinglaidao",
-            "Cost": {
-                "GCG_COST_DICE_SAME": 1
-            },
-            "C": [],
-            "K": [
-                1025,
-                4
             ]
         },
         {
@@ -5058,30 +5009,6 @@ var _card = [
             "_id": 423052,
             "Name": "机巧符术 · 放手一搏",
             "Desc": "如果我方手牌数量不多于1，则我方角色造成的伤害+2。",
-            "Tag": [],
-            "Icon": "",
-            "Cost": {},
-            "C": [],
-            "K": []
-        },
-        {
-            "_id": 423051,
-            "Name": "机巧符术 · 空中援兵",
-            "Desc": "<color style='color:#FFFFFFFF'>我方执行「切换角色」行动时：</color>将此次切换视为「<color style='color:#FFFFFFFF'>快速行动</color>」而非「<color style='color:#FFFFFFFF'>战斗行动</color>」。<br><color style='color:#FFFFFFFF'>我方进行<color style='color:#FFFFFFFF'>下落攻击</color>时：</color>造成的伤害+2。",
-            "Tag": [],
-            "Icon": "",
-            "Cost": {},
-            "C": [],
-            "K": [
-                2,
-                1,
-                52
-            ]
-        },
-        {
-            "_id": 423050,
-            "Name": "机巧符术 · 昂扬反击",
-            "Desc": "<color style='color:#FFFFFFFF'>我方角色受到治疗后：</color>该角色下次造成的伤害+2。",
             "Tag": [],
             "Icon": "",
             "Cost": {},
@@ -5178,34 +5105,6 @@ var _card = [
             "C": [],
             "K": [
                 6
-            ]
-        },
-        {
-            "_id": 422048,
-            "Name": "地脉异常 · 着甲作战",
-            "Desc": "如果敌方出战角色未受到[b]4007[a]<color style='color:#FFFFFFFF'>护盾</color>状态或[b]4007[a]<color style='color:#FFFFFFFF'>护盾</color>出战状态保护，则我方角色造成的伤害+2。<br><color style='color:#FFFFFFFF'>我方角色被击倒时：</color>如果敌方出战角色未受到[b]4007[a]<color style='color:#FFFFFFFF'>护盾</color>状态或[b]4007[a]<color style='color:#FFFFFFFF'>护盾</color>出战状态保护，则对所有敌方角色造成2点<color style='color:#FFFFFFFF'>穿透伤害</color>。",
-            "Tag": [],
-            "Icon": "",
-            "Cost": {},
-            "C": [],
-            "K": [
-                6,
-                5
-            ]
-        },
-        {
-            "_id": 422047,
-            "Name": "地脉异常 · 战前策略",
-            "Desc": "<color style='color:#FFFFFFFF'>行动阶段开始时：</color>我方所有角色附属<color style='color:#FFFFFFFF'>重振旗鼓</color>。（下次被击倒时<color style='color:#FFFFFFFF'>免于被击倒</color>，并治疗到4点生命值）<br><color style='color:#FFFFFFFF'>触发重振旗鼓的效果时：</color>对方获得1个<color style='color:#FFFFFFFF'>[b]1111[a]万能元素</color>。",
-            "Tag": [],
-            "Icon": "",
-            "Cost": {},
-            "C": [
-                402024
-            ],
-            "K": [
-                54,
-                411
             ]
         },
         {
@@ -5312,6 +5211,38 @@ var _card = [
             },
             "C": [],
             "K": []
+        },
+        {
+            "_id": 322025,
+            "Name": "白手套和渔夫",
+            "Desc": "<color style='color:#FFFFFFFF'>结束阶段：</color>生成1张<color style='color:#FFFFFFFF'>「清洁工作」</color>，随机将其置入我方牌库顶部5张牌之中。如果此牌的<color style='color:#FFFFFFFF'>可用次数</color>仅剩余1，则抓1张牌。<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>可用次数</color>：2</color>",
+            "Tag": [
+                "GCG_TAG_ALLY"
+            ],
+            "Icon": "UI_Gcg_CardFace_Assist_NPC_Baishoutao",
+            "Cost": {},
+            "C": [],
+            "K": [
+                2002,
+                3
+            ]
+        },
+        {
+            "_id": 322024,
+            "Name": "太郎丸",
+            "Desc": "<color style='color:#FFFFFFFF'>入场时：</color>生成4张<color style='color:#FFFFFFFF'>太郎丸的存款</color>，均匀地置入我方牌库中。<br><color style='color:#FFFFFFFF'>我方打出2张太郎丸的存款后：</color>弃置此牌，召唤<color style='color:#FFFFFFFF'>愤怒的太郎丸</color>。",
+            "Tag": [
+                "GCG_TAG_ALLY"
+            ],
+            "Icon": "UI_Gcg_CardFace_Assist_NPC_Taroumaru",
+            "Cost": {
+                "GCG_COST_DICE_VOID": 2
+            },
+            "C": [],
+            "K": [
+                2001,
+                1021
+            ]
         },
         {
             "_id": 322023,
@@ -5651,6 +5582,23 @@ var _card = [
             ]
         },
         {
+            "_id": 321019,
+            "Name": "清籁岛",
+            "Desc": "<color style='color:#FFFFFFFF'>任意阵营的角色受到治疗后：</color>使该角色附属<color style='color:#FFFFFFFF'>悠远雷暴</color>。（结束阶段受到2点穿透伤害，可用1次）<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>持续回合</color>：2</color>",
+            "Tag": [
+                "GCG_TAG_PLACE"
+            ],
+            "Icon": "UI_Gcg_CardFace_Assist_Location_Qinglaidao",
+            "Cost": {
+                "GCG_COST_DICE_SAME": 1
+            },
+            "C": [],
+            "K": [
+                1025,
+                4
+            ]
+        },
+        {
             "_id": 321018,
             "Name": "梅洛彼得堡",
             "Desc": "<color style='color:#FFFFFFFF'>我方出战角色受到伤害或治疗后：</color>此牌累积1点<color style='color:#FFFFFFFF'>「禁令」</color>。（最多累积到4点）<br><color style='color:#FFFFFFFF'>行动阶段开始时：</color>如果此牌已有4点<color style='color:#FFFFFFFF'>「禁令」</color>，则消耗4点，在对方场上生成<color style='color:#FFFFFFFF'>严格禁令</color>。（本回合中打出的1张事件牌无效）",
@@ -5922,6 +5870,30 @@ var _card = [
             "K": [
                 3
             ]
+        },
+        {
+            "_id": 423051,
+            "Name": "机巧符术 · 空中援兵",
+            "Desc": "<color style='color:#FFFFFFFF'>我方执行「切换角色」行动时：</color>将此次切换视为「<color style='color:#FFFFFFFF'>快速行动</color>」而非「<color style='color:#FFFFFFFF'>战斗行动</color>」。<br><color style='color:#FFFFFFFF'>我方进行<color style='color:#FFFFFFFF'>下落攻击</color>时：</color>造成的伤害+2。",
+            "Tag": [],
+            "Icon": "",
+            "Cost": {},
+            "C": [],
+            "K": [
+                2,
+                1,
+                52
+            ]
+        },
+        {
+            "_id": 423050,
+            "Name": "机巧符术 · 昂扬反击",
+            "Desc": "<color style='color:#FFFFFFFF'>我方角色受到治疗后：</color>该角色下次造成的伤害+2。",
+            "Tag": [],
+            "Icon": "",
+            "Cost": {},
+            "C": [],
+            "K": []
         },
         {
             "_id": 423049,
@@ -6494,6 +6466,34 @@ var _card = [
             "C": [],
             "K": [
                 3
+            ]
+        },
+        {
+            "_id": 422048,
+            "Name": "地脉异常 · 着甲作战",
+            "Desc": "如果敌方出战角色未受到[b]4007[a]<color style='color:#FFFFFFFF'>护盾</color>状态或[b]4007[a]<color style='color:#FFFFFFFF'>护盾</color>出战状态保护，则我方角色造成的伤害+2。<br><color style='color:#FFFFFFFF'>我方角色被击倒时：</color>如果敌方出战角色未受到[b]4007[a]<color style='color:#FFFFFFFF'>护盾</color>状态或[b]4007[a]<color style='color:#FFFFFFFF'>护盾</color>出战状态保护，则对所有敌方角色造成2点<color style='color:#FFFFFFFF'>穿透伤害</color>。",
+            "Tag": [],
+            "Icon": "",
+            "Cost": {},
+            "C": [],
+            "K": [
+                6,
+                5
+            ]
+        },
+        {
+            "_id": 422047,
+            "Name": "地脉异常 · 战前策略",
+            "Desc": "<color style='color:#FFFFFFFF'>行动阶段开始时：</color>我方所有角色附属<color style='color:#FFFFFFFF'>重振旗鼓</color>。（下次被击倒时<color style='color:#FFFFFFFF'>免于被击倒</color>，并治疗到4点生命值）<br><color style='color:#FFFFFFFF'>触发重振旗鼓的效果时：</color>对方获得1个<color style='color:#FFFFFFFF'>[b]1111[a]万能元素</color>。",
+            "Tag": [],
+            "Icon": "",
+            "Cost": {},
+            "C": [
+                402024
+            ],
+            "K": [
+                54,
+                411
             ]
         },
         {
@@ -7231,22 +7231,6 @@ var _card = [
             ]
         },
         {
-            "_id": 312027,
-            "Name": "紫晶的花冠",
-            "Desc": "<color style='color:#FFFFFFFF'>所附属角色为出战角色，敌方受到[b]2107[a]<color style='color:#7EC236FF'>草元素伤害</color>后：</color>累积1枚<color style='color:#FFFFFFFF'>「花冠水晶」</color>。如果<color style='color:#FFFFFFFF'>「花冠水晶」</color>大于等于我方手牌数，则生成1个随机基础元素骰。<br>（每回合至多生成2个）<br>（角色最多装备1件「[b]3004[a]圣遗物」）",
-            "Tag": [
-                "GCG_TAG_ARTIFACT"
-            ],
-            "Icon": "UI_Gcg_CardFace_Modify_Artifact_Zijinghuaguan",
-            "Cost": {
-                "GCG_COST_DICE_SAME": 1
-            },
-            "C": [],
-            "K": [
-                107
-            ]
-        },
-        {
             "_id": 312026,
             "Name": "黄金剧团",
             "Desc": "<color style='color:#FFFFFFFF'>结束阶段：</color>如果所附属角色在后台，则此牌累积2点<color style='color:#FFFFFFFF'>「报酬」</color>。（最多累积4点）<br><color style='color:#FFFFFFFF'>对角色打出「[b]3006[a]天赋」或角色使用「元素战技」时：</color>此牌每有1点<color style='color:#FFFFFFFF'>「报酬」</color>，就将其消耗，以少花费1个元素骰。<br>（角色最多装备1件「[b]3004[a]圣遗物」）",
@@ -7289,23 +7273,6 @@ var _card = [
             "C": [],
             "K": [
                 309
-            ]
-        },
-        {
-            "_id": 311408,
-            "Name": "公义的酬报",
-            "Desc": "<color style='color:#FFFFFFFF'>角色使用「元素爆发」造成的伤害+2</color>。<br><color style='color:#FFFFFFFF'>我方出战角色受到伤害或治疗后：</color>累积1点<color style='color:#FFFFFFFF'>「公义之理」</color>。如果此牌已累积3点<color style='color:#FFFFFFFF'>「公义之理」</color>，则消耗3点<color style='color:#FFFFFFFF'>「公义之理」</color>，使角色获得1点<color style='color:#FFFFFFFF'>[b]1110[a]充能</color>。<br>（<color style='color:#FFFFFFFF'>「[b]3204[a]长柄武器」角色</color>才能装备。角色最多装备1件「[b]3003[a]武器」）",
-            "Tag": [
-                "GCG_TAG_WEAPON",
-                "GCG_TAG_WEAPON_POLE"
-            ],
-            "Icon": "UI_Gcg_CardFace_Modify_Weapon_Gongyichoubao",
-            "Cost": {
-                "GCG_COST_DICE_SAME": 2
-            },
-            "C": [],
-            "K": [
-                310
             ]
         },
         {
@@ -7405,24 +7372,6 @@ var _card = [
             "K": []
         },
         {
-            "_id": 223041,
-            "Name": "熔火铁甲",
-            "Desc": "<color style='color:#FFFFFFFF'>入场时：</color>对装备有此牌的<color style='color:#FFFFFFFF'>铁甲熔火帝皇</color><color style='color:#FF9999FF'>附着[b]2103[a]火元素</color>。<br>我方除<color style='color:#FFFFFFFF'>重甲蟹壳</color>以外的[b]4007[a]<color style='color:#FFFFFFFF'>护盾</color>状态或[b]4007[a]<color style='color:#FFFFFFFF'>护盾</color>出战状态被移除后：装备有此牌的铁甲熔火帝皇附属2层<color style='color:#FFFFFFFF'>重甲蟹壳</color>。（每回合1次）<br>（牌组中包含铁甲熔火帝皇，才能加入牌组）",
-            "Tag": [
-                "GCG_TAG_TALENT"
-            ],
-            "Icon": "UI_Gcg_CardFace_Modify_Talent_HermitCrabPrimo",
-            "Cost": {
-                "GCG_COST_DICE_PYRO": 1
-            },
-            "C": [],
-            "K": [
-                203,
-                1023,
-                6
-            ]
-        },
-        {
             "_id": 222041,
             "Name": "无光鲸噬",
             "Desc": "<color style='color:#FFFFFFFF'>战斗行动</color>：我方出战角色为<color style='color:#FFFFFFFF'>吞星之鲸</color>时，装备此牌。<br>吞星之鲸装备此牌后，立刻使用一次<color style='color:#FFD780FF'>迸落星雨</color>。<br>装备有此牌的吞星之鲸使用<color style='color:#FFFFFFFF'>迸落星雨</color><color style='color:#FFFFFFFF'>舍弃</color>1张手牌后：治疗此角色该手牌元素骰费用的点数。（每回合1次）<br>（牌组中包含吞星之鲸，才能加入牌组）",
@@ -7438,24 +7387,6 @@ var _card = [
             "K": [
                 1,
                 56
-            ]
-        },
-        {
-            "_id": 222031,
-            "Name": "暗流涌动",
-            "Desc": "<color style='color:#FFFFFFFF'>入场时：</color>如果装备有此牌的<color style='color:#FFFFFFFF'>深渊使徒 · 激流</color>已触发过<color style='color:#FFFFFFFF'>水之新生</color>，则在对方场上生成<color style='color:#FFFFFFFF'>暗流的诅咒</color>。<br>装备有此牌的深渊使徒 · 激流被击倒或触发<color style='color:#FFFFFFFF'>水之新生</color>时：在对方场上生成<color style='color:#FFFFFFFF'>暗流的诅咒</color>。<br>（牌组中包含深渊使徒 · 激流，才能加入牌组）",
-            "Tag": [
-                "GCG_TAG_TALENT"
-            ],
-            "Icon": "UI_Gcg_CardFace_Modify_Talent_InvokerHeraldWater",
-            "Cost": {
-                "GCG_COST_DICE_HYDRO": 1
-            },
-            "C": [
-                122031
-            ],
-            "K": [
-                1022
             ]
         },
         {
@@ -7494,45 +7425,6 @@ var _card = [
             "C": [
                 116073
             ],
-            "K": [
-                1
-            ]
-        },
-        {
-            "_id": 215091,
-            "Name": "妙道合真",
-            "Desc": "<color style='color:#FFFFFFFF'>战斗行动</color>：我方出战角色为<color style='color:#FFFFFFFF'>珐露珊</color>时，装备此牌。<br>珐露珊装备此牌后，立刻使用一次<color style='color:#FFD780FF'>抟风秘道</color>。<br>装备有此牌的珐露珊所生成的<color style='color:#FFFFFFFF'>赫耀多方面体</color>，会在其入场时和行动阶段开始时生成1个<color style='color:#80FFD7FF'>[b]1105[a]风元素</color>。<br>（牌组中包含珐露珊，才能加入牌组）",
-            "Tag": [
-                "GCG_TAG_TALENT",
-                "GCG_TAG_SLOWLY"
-            ],
-            "Icon": "UI_Gcg_CardFace_Modify_Talent_Faruzan",
-            "Cost": {
-                "GCG_COST_DICE_ANEMO": 3,
-                "GCG_COST_ENERGY": 2
-            },
-            "C": [
-                115093
-            ],
-            "K": [
-                1,
-                305
-            ]
-        },
-        {
-            "_id": 214111,
-            "Name": "割舍软弱之心",
-            "Desc": "<color style='color:#FFFFFFFF'>战斗行动</color>：我方出战角色为<color style='color:#FFFFFFFF'>久岐忍</color>时，装备此牌。<br>久岐忍装备此牌后，立刻使用一次<color style='color:#FFD780FF'>御咏鸣神刈山祭</color>。<br>装备有此牌的久岐忍被击倒时：角色免于被击倒，并治疗该角色到1点生命值。（每回合1次）<br>如果装备有此牌的久岐忍生命值不多于5，则该角色造成的伤害+1。<br>（牌组中包含久岐忍，才能加入牌组）",
-            "Tag": [
-                "GCG_TAG_TALENT",
-                "GCG_TAG_SLOWLY"
-            ],
-            "Icon": "UI_Gcg_CardFace_Modify_Talent_Shinobu",
-            "Cost": {
-                "GCG_COST_DICE_ELECTRO": 3,
-                "GCG_COST_ENERGY": 2
-            },
-            "C": [],
             "K": [
                 1
             ]
@@ -7786,6 +7678,22 @@ var _card = [
             },
             "C": [],
             "K": []
+        },
+        {
+            "_id": 312027,
+            "Name": "紫晶的花冠",
+            "Desc": "<color style='color:#FFFFFFFF'>所附属角色为出战角色，敌方受到[b]2107[a]<color style='color:#7EC236FF'>草元素伤害</color>后：</color>累积1枚<color style='color:#FFFFFFFF'>「花冠水晶」</color>。如果<color style='color:#FFFFFFFF'>「花冠水晶」</color>大于等于我方手牌数，则生成1个随机基础元素骰。<br>（每回合至多生成2个）<br>（角色最多装备1件「[b]3004[a]圣遗物」）",
+            "Tag": [
+                "GCG_TAG_ARTIFACT"
+            ],
+            "Icon": "UI_Gcg_CardFace_Modify_Artifact_Zijinghuaguan",
+            "Cost": {
+                "GCG_COST_DICE_SAME": 1
+            },
+            "C": [],
+            "K": [
+                107
+            ]
         },
         {
             "_id": 312025,
@@ -8241,6 +8149,23 @@ var _card = [
             },
             "C": [],
             "K": []
+        },
+        {
+            "_id": 311408,
+            "Name": "公义的酬报",
+            "Desc": "<color style='color:#FFFFFFFF'>角色使用「元素爆发」造成的伤害+2</color>。<br><color style='color:#FFFFFFFF'>我方出战角色受到伤害或治疗后：</color>累积1点<color style='color:#FFFFFFFF'>「公义之理」</color>。如果此牌已累积3点<color style='color:#FFFFFFFF'>「公义之理」</color>，则消耗3点<color style='color:#FFFFFFFF'>「公义之理」</color>，使角色获得1点<color style='color:#FFFFFFFF'>[b]1110[a]充能</color>。<br>（<color style='color:#FFFFFFFF'>「[b]3204[a]长柄武器」角色</color>才能装备。角色最多装备1件「[b]3003[a]武器」）",
+            "Tag": [
+                "GCG_TAG_WEAPON",
+                "GCG_TAG_WEAPON_POLE"
+            ],
+            "Icon": "UI_Gcg_CardFace_Modify_Weapon_Gongyichoubao",
+            "Cost": {
+                "GCG_COST_DICE_SAME": 2
+            },
+            "C": [],
+            "K": [
+                310
+            ]
         },
         {
             "_id": 311407,
@@ -8793,6 +8718,24 @@ var _card = [
             ]
         },
         {
+            "_id": 223041,
+            "Name": "熔火铁甲",
+            "Desc": "<color style='color:#FFFFFFFF'>入场时：</color>对装备有此牌的<color style='color:#FFFFFFFF'>铁甲熔火帝皇</color><color style='color:#FF9999FF'>附着[b]2103[a]火元素</color>。<br>我方除<color style='color:#FFFFFFFF'>重甲蟹壳</color>以外的[b]4007[a]<color style='color:#FFFFFFFF'>护盾</color>状态或[b]4007[a]<color style='color:#FFFFFFFF'>护盾</color>出战状态被移除后：装备有此牌的铁甲熔火帝皇附属2层<color style='color:#FFFFFFFF'>重甲蟹壳</color>。（每回合1次）<br>（牌组中包含铁甲熔火帝皇，才能加入牌组）",
+            "Tag": [
+                "GCG_TAG_TALENT"
+            ],
+            "Icon": "UI_Gcg_CardFace_Modify_Talent_HermitCrabPrimo",
+            "Cost": {
+                "GCG_COST_DICE_PYRO": 1
+            },
+            "C": [],
+            "K": [
+                203,
+                1023,
+                6
+            ]
+        },
+        {
             "_id": 223031,
             "Name": "魔蝎烈祸",
             "Desc": "<color style='color:#FFFFFFFF'>战斗行动</color>：我方出战角色为<color style='color:#FFFFFFFF'>镀金旅团 · 炽沙叙事人</color>时，装备此牌。<br>镀金旅团 · 炽沙叙事人装备此牌后，立刻使用一次<color style='color:#FFD780FF'>厄灵苏醒 · 炎之魔蝎</color>。<br>装备有此牌的镀金旅团 · 炽沙叙事人生成的<color style='color:#FFFFFFFF'>厄灵 · 炎之魔蝎</color>在镀金旅团 · 炽沙叙事人使用过<color style='color:#FFFFFFFF'>「普通攻击」</color>或<color style='color:#FFFFFFFF'>「元素战技」</color>的回合中，造成的伤害+1；<br><color style='color:#FFFFFFFF'>厄灵 · 炎之魔蝎</color>的减伤效果改为每回合至多2次。<br>（牌组中包含镀金旅团 · 炽沙叙事人，才能加入牌组）",
@@ -8850,6 +8793,24 @@ var _card = [
                 3,
                 100,
                 103
+            ]
+        },
+        {
+            "_id": 222031,
+            "Name": "暗流涌动",
+            "Desc": "<color style='color:#FFFFFFFF'>入场时：</color>如果装备有此牌的<color style='color:#FFFFFFFF'>深渊使徒 · 激流</color>已触发过<color style='color:#FFFFFFFF'>水之新生</color>，则在对方场上生成<color style='color:#FFFFFFFF'>暗流的诅咒</color>。<br>装备有此牌的深渊使徒 · 激流被击倒或触发<color style='color:#FFFFFFFF'>水之新生</color>时：在对方场上生成<color style='color:#FFFFFFFF'>暗流的诅咒</color>。<br>（牌组中包含深渊使徒 · 激流，才能加入牌组）",
+            "Tag": [
+                "GCG_TAG_TALENT"
+            ],
+            "Icon": "UI_Gcg_CardFace_Modify_Talent_InvokerHeraldWater",
+            "Cost": {
+                "GCG_COST_DICE_HYDRO": 1
+            },
+            "C": [
+                122031
+            ],
+            "K": [
+                1022
             ]
         },
         {
@@ -9208,6 +9169,27 @@ var _card = [
             ]
         },
         {
+            "_id": 215091,
+            "Name": "妙道合真",
+            "Desc": "<color style='color:#FFFFFFFF'>战斗行动</color>：我方出战角色为<color style='color:#FFFFFFFF'>珐露珊</color>时，装备此牌。<br>珐露珊装备此牌后，立刻使用一次<color style='color:#FFD780FF'>抟风秘道</color>。<br>装备有此牌的珐露珊所生成的<color style='color:#FFFFFFFF'>赫耀多方面体</color>，会在其入场时和行动阶段开始时生成1个<color style='color:#80FFD7FF'>[b]1105[a]风元素</color>。<br>（牌组中包含珐露珊，才能加入牌组）",
+            "Tag": [
+                "GCG_TAG_TALENT",
+                "GCG_TAG_SLOWLY"
+            ],
+            "Icon": "UI_Gcg_CardFace_Modify_Talent_Faruzan",
+            "Cost": {
+                "GCG_COST_DICE_ANEMO": 3,
+                "GCG_COST_ENERGY": 2
+            },
+            "C": [
+                115093
+            ],
+            "K": [
+                1,
+                305
+            ]
+        },
+        {
             "_id": 215081,
             "Name": "如影流露的冷刃",
             "Desc": "<color style='color:#FFFFFFFF'>战斗行动</color>：我方出战角色为<color style='color:#FFFFFFFF'>琳妮特</color>时，装备此牌。<br>琳妮特装备此牌后，立刻使用一次<color style='color:#FFD780FF'>谜影障身法</color>。<br>装备有此牌的琳妮特每回合第二次使用<color style='color:#FFFFFFFF'>谜影障身法</color>时：伤害+2，并强制敌方切换到前一个角色。<br>（牌组中包含琳妮特，才能加入牌组）",
@@ -9356,6 +9338,24 @@ var _card = [
             "C": [
                 115011
             ],
+            "K": [
+                1
+            ]
+        },
+        {
+            "_id": 214111,
+            "Name": "割舍软弱之心",
+            "Desc": "<color style='color:#FFFFFFFF'>战斗行动</color>：我方出战角色为<color style='color:#FFFFFFFF'>久岐忍</color>时，装备此牌。<br>久岐忍装备此牌后，立刻使用一次<color style='color:#FFD780FF'>御咏鸣神刈山祭</color>。<br>装备有此牌的久岐忍被击倒时：角色免于被击倒，并治疗该角色到1点生命值。（每回合1次）<br>如果装备有此牌的久岐忍生命值不多于5，则该角色造成的伤害+1。<br>（牌组中包含久岐忍，才能加入牌组）",
+            "Tag": [
+                "GCG_TAG_TALENT",
+                "GCG_TAG_SLOWLY"
+            ],
+            "Icon": "UI_Gcg_CardFace_Modify_Talent_Shinobu",
+            "Cost": {
+                "GCG_COST_DICE_ELECTRO": 3,
+                "GCG_COST_ENERGY": 2
+            },
+            "C": [],
             "K": [
                 1
             ]
@@ -10229,20 +10229,6 @@ var _card = [
             ]
         },
         {
-            "_id": 333015,
-            "Name": "缤纷马卡龙",
-            "Desc": "治疗目标角色1点，该角色接下来3次受到伤害后再治疗其1点。<br>（每回合每个角色最多食用1次「[b]3101[a]料理」）",
-            "Tag": [
-                "GCG_TAG_FOOD"
-            ],
-            "Icon": "UI_Gcg_CardFace_Event_Food_Macarons",
-            "Cost": {
-                "GCG_COST_DICE_VOID": 2
-            },
-            "C": [],
-            "K": []
-        },
-        {
             "_id": 332032,
             "Name": "幻戏倒计时：3",
             "Desc": "将我方所有元素骰转换为<color style='color:#FFFFFFFF'>[b]1111[a]万能元素</color>，抓4张牌。<br><color style='color:#FFFFFFFF'>此牌在手牌或牌库中被<color style='color:#FFFFFFFF'>舍弃</color>后：</color>将1张元素骰费用比此卡少1个的「幻戏倒计时」放置到你的牌库顶。",
@@ -10255,20 +10241,6 @@ var _card = [
             "K": [
                 411,
                 56
-            ]
-        },
-        {
-            "_id": 332031,
-            "Name": "海中寻宝",
-            "Desc": "生成6张<color style='color:#FFFFFFFF'>海底宝藏</color>，随机地置入我方牌库中。",
-            "Tag": [],
-            "Icon": "UI_Gcg_CardFace_Event_Event_Xunbao",
-            "Cost": {
-                "GCG_COST_DICE_SAME": 1
-            },
-            "C": [],
-            "K": [
-                2003
             ]
         },
         {
@@ -10342,38 +10314,6 @@ var _card = [
             ]
         },
         {
-            "_id": 303230,
-            "Name": "海底宝藏",
-            "Desc": "治疗我方出战角色1点，生成1个随机基础元素骰。",
-            "Tag": [],
-            "Icon": "UI_Gcg_CardFace_Summon_Xunbao",
-            "Cost": {},
-            "C": [],
-            "K": []
-        },
-        {
-            "_id": 302203,
-            "Name": "「清洁工作」",
-            "Desc": "我方出战角色下次造成的伤害+1。（可叠加，最多叠加到+2）",
-            "Tag": [],
-            "Icon": "UI_Gcg_CardFace_Summon_Baishoutao",
-            "Cost": {},
-            "C": [],
-            "K": []
-        },
-        {
-            "_id": 302202,
-            "Name": "太郎丸的存款",
-            "Desc": "生成1个<color style='color:#FFFFFFFF'>[b]1111[a]万能元素</color>。",
-            "Tag": [],
-            "Icon": "UI_Gcg_CardFace_Summon_Taroumaru",
-            "Cost": {},
-            "C": [],
-            "K": [
-                411
-            ]
-        },
-        {
             "_id": 301020,
             "Name": "禁忌知识",
             "Desc": "无法使用此牌进行元素调和，且每回合最多只能打出1张「禁忌知识」。<br>对我方出战角色造成1点<color style='color:#FFFFFFFF'>穿透伤害</color>，抓1张牌。",
@@ -10428,12 +10368,16 @@ var _card = [
             ]
         },
         {
-            "_id": 88,
-            "Name": "",
-            "Desc": "",
-            "Tag": [],
-            "Icon": "",
-            "Cost": {},
+            "_id": 333015,
+            "Name": "缤纷马卡龙",
+            "Desc": "治疗目标角色1点，该角色接下来3次受到伤害后再治疗其1点。<br>（每回合每个角色最多食用1次「[b]3101[a]料理」）",
+            "Tag": [
+                "GCG_TAG_FOOD"
+            ],
+            "Icon": "UI_Gcg_CardFace_Event_Food_Macarons",
+            "Cost": {
+                "GCG_COST_DICE_VOID": 2
+            },
             "C": [],
             "K": []
         },
@@ -10630,6 +10574,20 @@ var _card = [
             "Cost": {},
             "C": [],
             "K": []
+        },
+        {
+            "_id": 332031,
+            "Name": "海中寻宝",
+            "Desc": "生成6张<color style='color:#FFFFFFFF'>海底宝藏</color>，随机地置入我方牌库中。",
+            "Tag": [],
+            "Icon": "UI_Gcg_CardFace_Event_Event_Xunbao",
+            "Cost": {
+                "GCG_COST_DICE_SAME": 1
+            },
+            "C": [],
+            "K": [
+                2003
+            ]
         },
         {
             "_id": 332030,
@@ -11362,6 +11320,48 @@ var _card = [
             "K": [
                 1
             ]
+        },
+        {
+            "_id": 303230,
+            "Name": "海底宝藏",
+            "Desc": "治疗我方出战角色1点，生成1个随机基础元素骰。",
+            "Tag": [],
+            "Icon": "UI_Gcg_CardFace_Summon_Xunbao",
+            "Cost": {},
+            "C": [],
+            "K": []
+        },
+        {
+            "_id": 302203,
+            "Name": "「清洁工作」",
+            "Desc": "我方出战角色下次造成的伤害+1。（可叠加，最多叠加到+2）",
+            "Tag": [],
+            "Icon": "UI_Gcg_CardFace_Summon_Baishoutao",
+            "Cost": {},
+            "C": [],
+            "K": []
+        },
+        {
+            "_id": 302202,
+            "Name": "太郎丸的存款",
+            "Desc": "生成1个<color style='color:#FFFFFFFF'>[b]1111[a]万能元素</color>。",
+            "Tag": [],
+            "Icon": "UI_Gcg_CardFace_Summon_Taroumaru",
+            "Cost": {},
+            "C": [],
+            "K": [
+                411
+            ]
+        },
+        {
+            "_id": 88,
+            "Name": "",
+            "Desc": "",
+            "Tag": [],
+            "Icon": "",
+            "Cost": {},
+            "C": [],
+            "K": []
         }
     ],
     [
@@ -11586,17 +11586,17 @@ var _index = {
         "2702": 1,
         "2503": 2,
         "2405": 3,
-        "2304": 4,
-        "2204": 5,
-        "2203": 6,
-        "1708": 7,
-        "1607": 8,
-        "1509": 9,
-        "1411": 10,
-        "1312": 11,
-        "1212": 12,
-        "1211": 13,
-        "1111": 14,
+        "2204": 4,
+        "1708": 5,
+        "1607": 6,
+        "1312": 7,
+        "1212": 8,
+        "1211": 9,
+        "1111": 10,
+        "2304": 11,
+        "2203": 12,
+        "1509": 13,
+        "1411": 14,
         "2404": 15,
         "1707": 16,
         "1210": 17,
@@ -11684,18 +11684,18 @@ var _index = {
     "2": {
         "4706": 0,
         "4705": 1,
-        "4307": 2,
-        "4306": 3,
-        "4208": 4,
-        "4207": 5,
-        "4206": 6,
-        "3411": 7,
-        "3410": 8,
-        "3208": 9,
-        "3011": 10,
-        "3010": 11,
-        "3009": 12,
-        "3008": 13,
+        "4208": 2,
+        "4207": 3,
+        "3411": 4,
+        "3208": 5,
+        "3011": 6,
+        "3010": 7,
+        "3009": 8,
+        "3008": 9,
+        "4307": 10,
+        "4306": 11,
+        "4206": 12,
+        "3410": 13,
         "4408": 14,
         "3409": 15,
         "3108": 16,
@@ -11798,124 +11798,124 @@ var _index = {
     "3": {
         "323008": 0,
         "322026": 1,
-        "322025": 2,
-        "322024": 3,
-        "321021": 4,
-        "321020": 5,
-        "321019": 6,
-        "423055": 7,
-        "423054": 8,
-        "423053": 9,
-        "423052": 10,
-        "423051": 11,
-        "423050": 12,
-        "422056": 13,
-        "422055": 14,
-        "422054": 15,
-        "422053": 16,
-        "422052": 17,
-        "422051": 18,
-        "422050": 19,
-        "422049": 20,
-        "422048": 21,
-        "422047": 22,
-        "323007": 23,
-        "323006": 24,
-        "323005": 25,
-        "323004": 26,
-        "323003": 27,
-        "323002": 28,
-        "323001": 29,
-        "322023": 30,
-        "322022": 31,
-        "322021": 32,
-        "322020": 33,
-        "322019": 34,
-        "322018": 35,
-        "322017": 36,
-        "322016": 37,
-        "322015": 38,
-        "322014": 39,
-        "322013": 40,
-        "322012": 41,
-        "322011": 42,
-        "322010": 43,
-        "322009": 44,
-        "322008": 45,
-        "322007": 46,
-        "322006": 47,
-        "322005": 48,
-        "322004": 49,
-        "322003": 50,
-        "322002": 51,
-        "322001": 52,
-        "321018": 53,
-        "321017": 54,
-        "321016": 55,
-        "321015": 56,
-        "321014": 57,
-        "321013": 58,
-        "321012": 59,
-        "321011": 60,
-        "321010": 61,
-        "321009": 62,
-        "321008": 63,
-        "321007": 64,
-        "321006": 65,
-        "321005": 66,
-        "321004": 67,
-        "321003": 68,
-        "321002": 69,
-        "321001": 70,
-        "423049": 71,
-        "423048": 72,
-        "423047": 73,
-        "423046": 74,
-        "423045": 75,
-        "423044": 76,
-        "423043": 77,
-        "423042": 78,
-        "423041": 79,
-        "423040": 80,
-        "423039": 81,
-        "423038": 82,
-        "423037": 83,
-        "423036": 84,
-        "423035": 85,
-        "423034": 86,
-        "423033": 87,
-        "423032": 88,
-        "423031": 89,
-        "423030": 90,
-        "423029": 91,
-        "423028": 92,
-        "423027": 93,
-        "423026": 94,
-        "423025": 95,
-        "423024": 96,
-        "423023": 97,
-        "423022": 98,
-        "423021": 99,
-        "423020": 100,
-        "423019": 101,
-        "423018": 102,
-        "423017": 103,
-        "423016": 104,
-        "423015": 105,
-        "423014": 106,
-        "423013": 107,
-        "423012": 108,
-        "423011": 109,
-        "423010": 110,
-        "423009": 111,
-        "423008": 112,
-        "423007": 113,
-        "423006": 114,
-        "423005": 115,
-        "423004": 116,
-        "423003": 117,
-        "423002": 118,
-        "423001": 119,
+        "321021": 2,
+        "321020": 3,
+        "423055": 4,
+        "423054": 5,
+        "423053": 6,
+        "423052": 7,
+        "422056": 8,
+        "422055": 9,
+        "422054": 10,
+        "422053": 11,
+        "422052": 12,
+        "422051": 13,
+        "422050": 14,
+        "422049": 15,
+        "323007": 16,
+        "323006": 17,
+        "323005": 18,
+        "323004": 19,
+        "323003": 20,
+        "323002": 21,
+        "323001": 22,
+        "322025": 23,
+        "322024": 24,
+        "322023": 25,
+        "322022": 26,
+        "322021": 27,
+        "322020": 28,
+        "322019": 29,
+        "322018": 30,
+        "322017": 31,
+        "322016": 32,
+        "322015": 33,
+        "322014": 34,
+        "322013": 35,
+        "322012": 36,
+        "322011": 37,
+        "322010": 38,
+        "322009": 39,
+        "322008": 40,
+        "322007": 41,
+        "322006": 42,
+        "322005": 43,
+        "322004": 44,
+        "322003": 45,
+        "322002": 46,
+        "322001": 47,
+        "321019": 48,
+        "321018": 49,
+        "321017": 50,
+        "321016": 51,
+        "321015": 52,
+        "321014": 53,
+        "321013": 54,
+        "321012": 55,
+        "321011": 56,
+        "321010": 57,
+        "321009": 58,
+        "321008": 59,
+        "321007": 60,
+        "321006": 61,
+        "321005": 62,
+        "321004": 63,
+        "321003": 64,
+        "321002": 65,
+        "321001": 66,
+        "423051": 67,
+        "423050": 68,
+        "423049": 69,
+        "423048": 70,
+        "423047": 71,
+        "423046": 72,
+        "423045": 73,
+        "423044": 74,
+        "423043": 75,
+        "423042": 76,
+        "423041": 77,
+        "423040": 78,
+        "423039": 79,
+        "423038": 80,
+        "423037": 81,
+        "423036": 82,
+        "423035": 83,
+        "423034": 84,
+        "423033": 85,
+        "423032": 86,
+        "423031": 87,
+        "423030": 88,
+        "423029": 89,
+        "423028": 90,
+        "423027": 91,
+        "423026": 92,
+        "423025": 93,
+        "423024": 94,
+        "423023": 95,
+        "423022": 96,
+        "423021": 97,
+        "423020": 98,
+        "423019": 99,
+        "423018": 100,
+        "423017": 101,
+        "423016": 102,
+        "423015": 103,
+        "423014": 104,
+        "423013": 105,
+        "423012": 106,
+        "423011": 107,
+        "423010": 108,
+        "423009": 109,
+        "423008": 110,
+        "423007": 111,
+        "423006": 112,
+        "423005": 113,
+        "423004": 114,
+        "423003": 115,
+        "423002": 116,
+        "423001": 117,
+        "422048": 118,
+        "422047": 119,
         "422046": 120,
         "422045": 121,
         "422044": 122,
@@ -11979,135 +11979,135 @@ var _index = {
     "4": {
         "214031": 0,
         "312028": 1,
-        "312027": 2,
-        "312026": 3,
-        "312024": 4,
-        "311508": 5,
-        "311408": 6,
-        "311307": 7,
-        "311207": 8,
-        "311109": 9,
-        "227021": 10,
-        "225031": 11,
-        "224051": 12,
-        "223041": 13,
-        "222041": 14,
-        "222031": 15,
-        "217081": 16,
-        "216071": 17,
-        "215091": 18,
-        "214111": 19,
-        "213121": 20,
-        "212111": 21,
-        "211111": 22,
-        "312702": 23,
-        "312701": 24,
-        "312602": 25,
-        "312601": 26,
-        "312502": 27,
-        "312501": 28,
-        "312402": 29,
-        "312401": 30,
-        "312302": 31,
-        "312301": 32,
-        "312202": 33,
-        "312201": 34,
-        "312102": 35,
-        "312101": 36,
-        "312025": 37,
-        "312023": 38,
-        "312022": 39,
-        "312021": 40,
-        "312020": 41,
-        "312019": 42,
-        "312018": 43,
-        "312017": 44,
-        "312016": 45,
-        "312015": 46,
-        "312014": 47,
-        "312013": 48,
-        "312012": 49,
-        "312011": 50,
-        "312010": 51,
-        "312009": 52,
-        "312008": 53,
-        "312007": 54,
-        "312006": 55,
-        "312005": 56,
-        "312004": 57,
-        "312003": 58,
-        "312002": 59,
-        "312001": 60,
-        "311507": 61,
-        "311506": 62,
-        "311505": 63,
-        "311504": 64,
-        "311503": 65,
-        "311502": 66,
-        "311501": 67,
-        "311407": 68,
-        "311406": 69,
-        "311405": 70,
-        "311404": 71,
-        "311403": 72,
-        "311402": 73,
-        "311401": 74,
-        "311306": 75,
-        "311305": 76,
-        "311304": 77,
-        "311303": 78,
-        "311302": 79,
-        "311301": 80,
-        "311206": 81,
-        "311205": 82,
-        "311204": 83,
-        "311203": 84,
-        "311202": 85,
-        "311201": 86,
-        "311108": 87,
-        "311107": 88,
-        "311106": 89,
-        "311105": 90,
-        "311104": 91,
-        "311103": 92,
-        "311102": 93,
-        "311101": 94,
-        "227011": 95,
-        "226011": 96,
-        "225021": 97,
-        "225011": 98,
-        "224041": 99,
-        "224031": 100,
-        "224021": 101,
-        "223031": 102,
-        "223021": 103,
-        "223011": 104,
-        "222021": 105,
-        "222011": 106,
-        "221031": 107,
-        "221021": 108,
-        "221011": 109,
-        "217071": 110,
-        "217061": 111,
-        "217051": 112,
-        "217041": 113,
-        "217031": 114,
-        "217021": 115,
-        "217011": 116,
-        "216061": 117,
-        "216051": 118,
-        "216041": 119,
-        "216031": 120,
-        "216021": 121,
-        "216011": 122,
-        "215081": 123,
-        "215071": 124,
-        "215061": 125,
-        "215051": 126,
-        "215041": 127,
-        "215031": 128,
-        "215021": 129,
-        "215011": 130,
+        "312026": 2,
+        "312024": 3,
+        "311508": 4,
+        "311307": 5,
+        "311207": 6,
+        "311109": 7,
+        "227021": 8,
+        "225031": 9,
+        "224051": 10,
+        "222041": 11,
+        "217081": 12,
+        "216071": 13,
+        "213121": 14,
+        "212111": 15,
+        "211111": 16,
+        "312702": 17,
+        "312701": 18,
+        "312602": 19,
+        "312601": 20,
+        "312502": 21,
+        "312501": 22,
+        "312402": 23,
+        "312401": 24,
+        "312302": 25,
+        "312301": 26,
+        "312202": 27,
+        "312201": 28,
+        "312102": 29,
+        "312101": 30,
+        "312027": 31,
+        "312025": 32,
+        "312023": 33,
+        "312022": 34,
+        "312021": 35,
+        "312020": 36,
+        "312019": 37,
+        "312018": 38,
+        "312017": 39,
+        "312016": 40,
+        "312015": 41,
+        "312014": 42,
+        "312013": 43,
+        "312012": 44,
+        "312011": 45,
+        "312010": 46,
+        "312009": 47,
+        "312008": 48,
+        "312007": 49,
+        "312006": 50,
+        "312005": 51,
+        "312004": 52,
+        "312003": 53,
+        "312002": 54,
+        "312001": 55,
+        "311507": 56,
+        "311506": 57,
+        "311505": 58,
+        "311504": 59,
+        "311503": 60,
+        "311502": 61,
+        "311501": 62,
+        "311408": 63,
+        "311407": 64,
+        "311406": 65,
+        "311405": 66,
+        "311404": 67,
+        "311403": 68,
+        "311402": 69,
+        "311401": 70,
+        "311306": 71,
+        "311305": 72,
+        "311304": 73,
+        "311303": 74,
+        "311302": 75,
+        "311301": 76,
+        "311206": 77,
+        "311205": 78,
+        "311204": 79,
+        "311203": 80,
+        "311202": 81,
+        "311201": 82,
+        "311108": 83,
+        "311107": 84,
+        "311106": 85,
+        "311105": 86,
+        "311104": 87,
+        "311103": 88,
+        "311102": 89,
+        "311101": 90,
+        "227011": 91,
+        "226011": 92,
+        "225021": 93,
+        "225011": 94,
+        "224041": 95,
+        "224031": 96,
+        "224021": 97,
+        "223041": 98,
+        "223031": 99,
+        "223021": 100,
+        "223011": 101,
+        "222031": 102,
+        "222021": 103,
+        "222011": 104,
+        "221031": 105,
+        "221021": 106,
+        "221011": 107,
+        "217071": 108,
+        "217061": 109,
+        "217051": 110,
+        "217041": 111,
+        "217031": 112,
+        "217021": 113,
+        "217011": 114,
+        "216061": 115,
+        "216051": 116,
+        "216041": 117,
+        "216031": 118,
+        "216021": 119,
+        "216011": 120,
+        "215091": 121,
+        "215081": 122,
+        "215071": 123,
+        "215061": 124,
+        "215051": 125,
+        "215041": 126,
+        "215031": 127,
+        "215021": 128,
+        "215011": 129,
+        "214111": 130,
         "214101": 131,
         "214091": 132,
         "214081": 133,
@@ -12159,91 +12159,91 @@ var _index = {
     "5": {
         "332018": 0,
         "114031": 1,
-        "333015": 2,
-        "332032": 3,
-        "332031": 4,
-        "331805": 5,
-        "330008": 6,
-        "332035": 7,
-        "332034": 8,
-        "332033": 9,
-        "303230": 10,
-        "302203": 11,
-        "302202": 12,
-        "301020": 13,
-        "127021": 14,
-        "124051": 15,
-        "112113": 16,
-        "88": 17,
-        "333014": 18,
-        "333013": 19,
-        "333012": 20,
-        "333011": 21,
-        "333010": 22,
-        "333009": 23,
-        "333008": 24,
-        "333007": 25,
-        "333006": 26,
-        "333005": 27,
-        "333004": 28,
-        "333003": 29,
-        "333002": 30,
-        "333001": 31,
-        "332030": 32,
-        "332029": 33,
-        "332028": 34,
-        "332027": 35,
-        "332026": 36,
-        "332025": 37,
-        "332024": 38,
-        "332023": 39,
-        "332022": 40,
-        "332021": 41,
-        "332020": 42,
-        "332019": 43,
-        "332017": 44,
-        "332016": 45,
-        "332015": 46,
-        "332014": 47,
-        "332013": 48,
-        "332012": 49,
-        "332011": 50,
-        "332010": 51,
-        "332009": 52,
-        "332008": 53,
-        "332007": 54,
-        "332006": 55,
-        "332005": 56,
-        "332004": 57,
-        "332003": 58,
-        "332002": 59,
-        "332001": 60,
-        "331804": 61,
-        "331803": 62,
-        "331802": 63,
-        "331801": 64,
-        "331702": 65,
-        "331701": 66,
-        "331602": 67,
-        "331601": 68,
-        "331502": 69,
-        "331501": 70,
-        "331402": 71,
-        "331401": 72,
-        "331302": 73,
-        "331301": 74,
-        "331202": 75,
-        "331201": 76,
-        "331102": 77,
-        "331101": 78,
-        "330007": 79,
-        "330006": 80,
-        "330005": 81,
-        "330004": 82,
-        "330003": 83,
-        "330002": 84,
-        "330001": 85,
-        "226022": 86,
-        "224011": 87
+        "332032": 2,
+        "331805": 3,
+        "330008": 4,
+        "332035": 5,
+        "332034": 6,
+        "332033": 7,
+        "301020": 8,
+        "127021": 9,
+        "124051": 10,
+        "112113": 11,
+        "333015": 12,
+        "333014": 13,
+        "333013": 14,
+        "333012": 15,
+        "333011": 16,
+        "333010": 17,
+        "333009": 18,
+        "333008": 19,
+        "333007": 20,
+        "333006": 21,
+        "333005": 22,
+        "333004": 23,
+        "333003": 24,
+        "333002": 25,
+        "333001": 26,
+        "332031": 27,
+        "332030": 28,
+        "332029": 29,
+        "332028": 30,
+        "332027": 31,
+        "332026": 32,
+        "332025": 33,
+        "332024": 34,
+        "332023": 35,
+        "332022": 36,
+        "332021": 37,
+        "332020": 38,
+        "332019": 39,
+        "332017": 40,
+        "332016": 41,
+        "332015": 42,
+        "332014": 43,
+        "332013": 44,
+        "332012": 45,
+        "332011": 46,
+        "332010": 47,
+        "332009": 48,
+        "332008": 49,
+        "332007": 50,
+        "332006": 51,
+        "332005": 52,
+        "332004": 53,
+        "332003": 54,
+        "332002": 55,
+        "332001": 56,
+        "331804": 57,
+        "331803": 58,
+        "331802": 59,
+        "331801": 60,
+        "331702": 61,
+        "331701": 62,
+        "331602": 63,
+        "331601": 64,
+        "331502": 65,
+        "331501": 66,
+        "331402": 67,
+        "331401": 68,
+        "331302": 69,
+        "331301": 70,
+        "331202": 71,
+        "331201": 72,
+        "331102": 73,
+        "331101": 74,
+        "330007": 75,
+        "330006": 76,
+        "330005": 77,
+        "330004": 78,
+        "330003": 79,
+        "330002": 80,
+        "330001": 81,
+        "226022": 82,
+        "224011": 83,
+        "303230": 84,
+        "302203": 85,
+        "302202": 86,
+        "88": 87
     }
 }

@@ -105,35 +105,6 @@ var _card = [
             ]
         },
         {
-            "_id": 2304,
-            "Name": "Император огня и железа",
-            "Tag": [
-                "GCG_TAG_ELEMENT_PYRO",
-                "GCG_TAG_WEAPON_NONE",
-                "GCG_TAG_CAMP_MONSTER"
-            ],
-            "Skills": [
-                23041,
-                23042,
-                23043,
-                23044,
-                23046,
-                23047
-            ],
-            "HP": 6,
-            "SP": 2,
-            "Icon": "UI_Gcg_CardFace_Char_Monster_HermitCrabPrimo",
-            "Title": "Император огня и железа",
-            "Story": "Один из двух правителей, некогда возвышавшихся над инородами Фонтмера. Этот бронекраб избежал хищников, а потому постоянно охотился и питался. Его императорский титул - отчасти шутка, отчасти устрашение.",
-            "K": [
-                100,
-                5,
-                6,
-                103,
-                53
-            ]
-        },
-        {
             "_id": 2204,
             "Name": "Всепожирающий нарвал",
             "Tag": [
@@ -156,34 +127,6 @@ var _card = [
                 56,
                 100,
                 5,
-                102
-            ]
-        },
-        {
-            "_id": 2203,
-            "Name": "Вестник Бездны: Злые течения",
-            "Tag": [
-                "GCG_TAG_ELEMENT_HYDRO",
-                "GCG_TAG_WEAPON_NONE",
-                "GCG_TAG_CAMP_MONSTER"
-            ],
-            "Skills": [
-                22031,
-                22032,
-                22033,
-                22034,
-                22035,
-                22037,
-                22038
-            ],
-            "HP": 6,
-            "SP": 2,
-            "Icon": "UI_Gcg_CardFace_Char_Monster_InvokerHeraldWater",
-            "Title": "Вестник Бездны: Злые течения",
-            "Story": "Мир разделится, всё сгинет во мраке.",
-            "K": [
-                100,
-                53,
                 102
             ]
         },
@@ -236,53 +179,6 @@ var _card = [
                 53,
                 56,
                 57
-            ]
-        },
-        {
-            "_id": 1509,
-            "Name": "Фарузан",
-            "Tag": [
-                "GCG_TAG_ELEMENT_ANEMO",
-                "GCG_TAG_WEAPON_BOW",
-                "GCG_TAG_NATION_SUMERU"
-            ],
-            "Skills": [
-                15091,
-                15092,
-                15093
-            ],
-            "HP": 10,
-            "SP": 2,
-            "Icon": "UI_Gcg_CardFace_Char_Avatar_Faruzan",
-            "Title": "Загадочный механик: Фарузан",
-            "Story": "Простые механизмы, загадочный мир.",
-            "K": [
-                105,
-                100
-            ]
-        },
-        {
-            "_id": 1411,
-            "Name": "Куки Синобу",
-            "Tag": [
-                "GCG_TAG_ELEMENT_ELECTRO",
-                "GCG_TAG_WEAPON_SWORD",
-                "GCG_TAG_NATION_INAZUMA"
-            ],
-            "Skills": [
-                14111,
-                14112,
-                14113
-            ],
-            "HP": 10,
-            "SP": 2,
-            "Icon": "UI_Gcg_CardFace_Char_Avatar_Shinobu",
-            "Title": "Избавительница: Куки Синобу",
-            "Story": "Искусная мастерица, помощница óни",
-            "K": [
-                104,
-                100,
-                5
             ]
         },
         {
@@ -386,6 +282,110 @@ var _card = [
             "Story": "Воды вины глубоки.",
             "K": [
                 101
+            ]
+        },
+        {
+            "_id": 2304,
+            "Name": "Император огня и железа",
+            "Tag": [
+                "GCG_TAG_ELEMENT_PYRO",
+                "GCG_TAG_WEAPON_NONE",
+                "GCG_TAG_CAMP_MONSTER"
+            ],
+            "Skills": [
+                23041,
+                23042,
+                23043,
+                23044,
+                23046,
+                23047
+            ],
+            "HP": 6,
+            "SP": 2,
+            "Icon": "UI_Gcg_CardFace_Char_Monster_HermitCrabPrimo",
+            "Title": "Император огня и железа",
+            "Story": "Один из двух правителей, некогда возвышавшихся над инородами Фонтмера. Этот бронекраб избежал хищников, а потому постоянно охотился и питался. Его императорский титул - отчасти шутка, отчасти устрашение.",
+            "K": [
+                100,
+                5,
+                6,
+                103,
+                53
+            ]
+        },
+        {
+            "_id": 2203,
+            "Name": "Вестник Бездны: Злые течения",
+            "Tag": [
+                "GCG_TAG_ELEMENT_HYDRO",
+                "GCG_TAG_WEAPON_NONE",
+                "GCG_TAG_CAMP_MONSTER"
+            ],
+            "Skills": [
+                22031,
+                22032,
+                22033,
+                22034,
+                22035,
+                22037,
+                22038
+            ],
+            "HP": 6,
+            "SP": 2,
+            "Icon": "UI_Gcg_CardFace_Char_Monster_InvokerHeraldWater",
+            "Title": "Вестник Бездны: Злые течения",
+            "Story": "Мир разделится, всё сгинет во мраке.",
+            "K": [
+                100,
+                53,
+                102
+            ]
+        },
+        {
+            "_id": 1509,
+            "Name": "Фарузан",
+            "Tag": [
+                "GCG_TAG_ELEMENT_ANEMO",
+                "GCG_TAG_WEAPON_BOW",
+                "GCG_TAG_NATION_SUMERU"
+            ],
+            "Skills": [
+                15091,
+                15092,
+                15093
+            ],
+            "HP": 10,
+            "SP": 2,
+            "Icon": "UI_Gcg_CardFace_Char_Avatar_Faruzan",
+            "Title": "Загадочный механик: Фарузан",
+            "Story": "Простые механизмы, загадочный мир.",
+            "K": [
+                105,
+                100
+            ]
+        },
+        {
+            "_id": 1411,
+            "Name": "Куки Синобу",
+            "Tag": [
+                "GCG_TAG_ELEMENT_ELECTRO",
+                "GCG_TAG_WEAPON_SWORD",
+                "GCG_TAG_NATION_INAZUMA"
+            ],
+            "Skills": [
+                14111,
+                14112,
+                14113
+            ],
+            "HP": 10,
+            "SP": 2,
+            "Icon": "UI_Gcg_CardFace_Char_Avatar_Shinobu",
+            "Title": "Избавительница: Куки Синобу",
+            "Story": "Искусная мастерица, помощница óни",
+            "K": [
+                104,
+                100,
+                5
             ]
         },
         {
@@ -2416,60 +2416,6 @@ var _card = [
             ]
         },
         {
-            "_id": 4307,
-            "Name": "Император огня и железа",
-            "Tag": [
-                "GCG_TAG_ELEMENT_PYRO",
-                "GCG_TAG_WEAPON_NONE",
-                "GCG_TAG_CAMP_MONSTER"
-            ],
-            "Skills": [
-                23041,
-                23042,
-                23049,
-                23044,
-                23046,
-                23047
-            ],
-            "HP": 24,
-            "SP": 2,
-            "Icon": "UI_Gcg_CardFace_Char_Monster_HermitCrabPrimo",
-            "K": [
-                100,
-                5,
-                6,
-                103,
-                53
-            ]
-        },
-        {
-            "_id": 4306,
-            "Name": "Император огня и железа",
-            "Tag": [
-                "GCG_TAG_ELEMENT_PYRO",
-                "GCG_TAG_WEAPON_NONE",
-                "GCG_TAG_CAMP_MONSTER"
-            ],
-            "Skills": [
-                23041,
-                23042,
-                23048,
-                23044,
-                23046,
-                23047
-            ],
-            "HP": 15,
-            "SP": 2,
-            "Icon": "UI_Gcg_CardFace_Char_Monster_HermitCrabPrimo",
-            "K": [
-                100,
-                5,
-                6,
-                103,
-                53
-            ]
-        },
-        {
             "_id": 4208,
             "Name": "Всепожирающий нарвал",
             "Tag": [
@@ -2518,33 +2464,6 @@ var _card = [
             ]
         },
         {
-            "_id": 4206,
-            "Name": "Вестник Бездны: Злые течения",
-            "Tag": [
-                "GCG_TAG_ELEMENT_HYDRO",
-                "GCG_TAG_WEAPON_NONE",
-                "GCG_TAG_CAMP_MONSTER"
-            ],
-            "Skills": [
-                22031,
-                22032,
-                22033,
-                22034,
-                22035,
-                22036,
-                22037,
-                22038
-            ],
-            "HP": 6,
-            "SP": 2,
-            "Icon": "UI_Gcg_CardFace_Char_Monster_InvokerHeraldWater",
-            "K": [
-                100,
-                53,
-                102
-            ]
-        },
-        {
             "_id": 3411,
             "Name": "Спецмек: Ликвидация (пневма)",
             "Tag": [
@@ -2566,28 +2485,6 @@ var _card = [
                 104,
                 100,
                 1014
-            ]
-        },
-        {
-            "_id": 3410,
-            "Name": "Электро шамачурл",
-            "Tag": [
-                "GCG_TAG_ELEMENT_ELECTRO",
-                "GCG_TAG_WEAPON_NONE",
-                "GCG_TAG_CAMP_MONSTER",
-                "GCG_TAG_CAMP_HILICHURL"
-            ],
-            "Skills": [
-                34101,
-                34102,
-                34103
-            ],
-            "HP": 4,
-            "SP": 2,
-            "Icon": "UI_Gcg_CardFace_Char_Enemy_ShamanElectric",
-            "K": [
-                104,
-                100
             ]
         },
         {
@@ -2697,6 +2594,109 @@ var _card = [
             "SP": 1,
             "Icon": "UI_Gcg_CardFace_Char_Enemy_Pylon",
             "K": [
+                100
+            ]
+        },
+        {
+            "_id": 4307,
+            "Name": "Император огня и железа",
+            "Tag": [
+                "GCG_TAG_ELEMENT_PYRO",
+                "GCG_TAG_WEAPON_NONE",
+                "GCG_TAG_CAMP_MONSTER"
+            ],
+            "Skills": [
+                23041,
+                23042,
+                23049,
+                23044,
+                23046,
+                23047
+            ],
+            "HP": 24,
+            "SP": 2,
+            "Icon": "UI_Gcg_CardFace_Char_Monster_HermitCrabPrimo",
+            "K": [
+                100,
+                5,
+                6,
+                103,
+                53
+            ]
+        },
+        {
+            "_id": 4306,
+            "Name": "Император огня и железа",
+            "Tag": [
+                "GCG_TAG_ELEMENT_PYRO",
+                "GCG_TAG_WEAPON_NONE",
+                "GCG_TAG_CAMP_MONSTER"
+            ],
+            "Skills": [
+                23041,
+                23042,
+                23048,
+                23044,
+                23046,
+                23047
+            ],
+            "HP": 15,
+            "SP": 2,
+            "Icon": "UI_Gcg_CardFace_Char_Monster_HermitCrabPrimo",
+            "K": [
+                100,
+                5,
+                6,
+                103,
+                53
+            ]
+        },
+        {
+            "_id": 4206,
+            "Name": "Вестник Бездны: Злые течения",
+            "Tag": [
+                "GCG_TAG_ELEMENT_HYDRO",
+                "GCG_TAG_WEAPON_NONE",
+                "GCG_TAG_CAMP_MONSTER"
+            ],
+            "Skills": [
+                22031,
+                22032,
+                22033,
+                22034,
+                22035,
+                22036,
+                22037,
+                22038
+            ],
+            "HP": 6,
+            "SP": 2,
+            "Icon": "UI_Gcg_CardFace_Char_Monster_InvokerHeraldWater",
+            "K": [
+                100,
+                53,
+                102
+            ]
+        },
+        {
+            "_id": 3410,
+            "Name": "Электро шамачурл",
+            "Tag": [
+                "GCG_TAG_ELEMENT_ELECTRO",
+                "GCG_TAG_WEAPON_NONE",
+                "GCG_TAG_CAMP_MONSTER",
+                "GCG_TAG_CAMP_HILICHURL"
+            ],
+            "Skills": [
+                34101,
+                34102,
+                34103
+            ],
+            "HP": 4,
+            "SP": 2,
+            "Icon": "UI_Gcg_CardFace_Char_Enemy_ShamanElectric",
+            "K": [
+                104,
                 100
             ]
         },
@@ -4943,38 +4943,6 @@ var _card = [
             ]
         },
         {
-            "_id": 322025,
-            "Name": "Белая Перчатка и Рыбак",
-            "Desc": "<color style='color:#FFFFFFFF'>Финальная фаза</color>: вы получаете карту <color style='color:#FFFFFFFF'>«Уборку заказывали?»</color> ×1, которая помещается в случайное место среди верхних 5 карт вашей колоды. Если <color style='color:#FFFFFFFF'>Кол-во применений</color> этой карты равняются 1, вы берёте 1 карту.<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>Кол-во применений</color>: 2</color>",
-            "Tag": [
-                "GCG_TAG_ALLY"
-            ],
-            "Icon": "UI_Gcg_CardFace_Assist_NPC_Baishoutao",
-            "Cost": {},
-            "C": [],
-            "K": [
-                2002,
-                3
-            ]
-        },
-        {
-            "_id": 322024,
-            "Name": "Таромару",
-            "Desc": "<color style='color:#FFFFFFFF'>При розыгрыше:</color> вы получаете <color style='color:#FFFFFFFF'>Фонд Таромару</color> ×3 и равномерно распределяете их по колоде.<br>Когда вы <color style='color:#FFFFFFFF'>сыграете 2 карты</color>: эта карта сбрасывается, призывается 1 <color style='color:#FFFFFFFF'>Разъярённый Таромару</color>.",
-            "Tag": [
-                "GCG_TAG_ALLY"
-            ],
-            "Icon": "UI_Gcg_CardFace_Assist_NPC_Taroumaru",
-            "Cost": {
-                "GCG_COST_DICE_VOID": 2
-            },
-            "C": [],
-            "K": [
-                2001,
-                1021
-            ]
-        },
-        {
             "_id": 321021,
             "Name": "Центральная лаборатория",
             "Desc": "<color style='color:#FFFFFFFF'>Когда вы производите <color style='color:#FFFFFFFF'>Отказ</color> или <color style='color:#FFFFFFFF'>Гармонизация</color> 1 карты:</color> эта карта получает 1 ед. <color style='color:#FFFFFFFF'>Экспериментального прогресса</color>. Когда он достигает 3, 6 и 9 ед., вы получаете 1 Универсальный дайс. После этого, если <color style='color:#FFFFFFFF'>Экспериментальный прогресс</color> не менее 9 ед., эта карта сбрасывается.",
@@ -5003,23 +4971,6 @@ var _card = [
             "C": [],
             "K": [
                 2004
-            ]
-        },
-        {
-            "_id": 321019,
-            "Name": "Остров Сэйрай",
-            "Desc": "<color style='color:#FFFFFFFF'>Когда любой персонаж у любого игрока получает лечение,</color> то он также получает <color style='color:#FFFFFFFF'>Далёкая гроза</color>. В финальной фазе получает 2 ед. проникающего урона. Используется только 1 раз.<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>Продолжительность (в раундах)</color>: 2</color>",
-            "Tag": [
-                "GCG_TAG_PLACE"
-            ],
-            "Icon": "UI_Gcg_CardFace_Assist_Location_Qinglaidao",
-            "Cost": {
-                "GCG_COST_DICE_SAME": 1
-            },
-            "C": [],
-            "K": [
-                1025,
-                4
             ]
         },
         {
@@ -5058,30 +5009,6 @@ var _card = [
             "_id": 423052,
             "Name": "Талисман мастерства: Всё или ничего",
             "Desc": "Если у вас в руке не более 1 карты, то урон вашего персонажа увеличивается на 2 ед.",
-            "Tag": [],
-            "Icon": "",
-            "Cost": {},
-            "C": [],
-            "K": []
-        },
-        {
-            "_id": 423051,
-            "Name": "Талисман мастерства: Подкрепление с воздуха",
-            "Desc": "<color style='color:#FFFFFFFF'>Когда вы сменяете персонажа</color>, это учитывается как <color style='color:#FFFFFFFF'>Быстрое действие</color>, а не как <color style='color:#FFFFFFFF'>Боевое действие</color>.<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>Атака в падении</color></color> наносит на 2 ед. урона больше.",
-            "Tag": [],
-            "Icon": "",
-            "Cost": {},
-            "C": [],
-            "K": [
-                2,
-                1,
-                52
-            ]
-        },
-        {
-            "_id": 423050,
-            "Name": "Талисман мастерства: Дух сопротивления",
-            "Desc": "<color style='color:#FFFFFFFF'>Когда ваш персонаж получает лечение</color>: следующий урон этого персонажа увеличивается на 2 ед.",
             "Tag": [],
             "Icon": "",
             "Cost": {},
@@ -5178,34 +5105,6 @@ var _card = [
             "C": [],
             "K": [
                 6
-            ]
-        },
-        {
-            "_id": 422048,
-            "Name": "Аномалия артерий земли: Битва в доспехах",
-            "Desc": "Если активный персонаж противника не защищён [b]4007[a]<color style='color:#FFFFFFFF'>Щит</color>ом или боевым статусом [b]4007[a]<color style='color:#FFFFFFFF'>Щит</color>, ваш персонаж наносит на 2 ед. урона больше.<br><color style='color:#FFFFFFFF'>Когда ваш персонаж оказывается повержен:</color> если активный персонаж противника не защищён [b]4007[a]<color style='color:#FFFFFFFF'>Щит</color>ом или боевым статусом [b]4007[a]<color style='color:#FFFFFFFF'>Щит</color>, все персонажи противника получают <color style='color:#FFFFFFFF'>Проникающий урон</color>, 2 ед.",
-            "Tag": [],
-            "Icon": "",
-            "Cost": {},
-            "C": [],
-            "K": [
-                6,
-                5
-            ]
-        },
-        {
-            "_id": 422047,
-            "Name": "Аномалия артерий земли: Фронтовые тактики",
-            "Desc": "<color style='color:#FFFFFFFF'>В начале фазы ходов</color>: все ваши персонажи получают <color style='color:#FFFFFFFF'>Новые сборы ЪЪЪ</color> ×1. В следующий раз, когда кто-то из этих персонажей будет повержен, произойдёт <color style='color:#FFFFFFFF'>Возврат на поле боя</color> и такой персонаж восстановит 4 HP.<br><color style='color:#FFFFFFFF'>При срабатывании эффекта</color>: ваш противник получает 1 <color style='color:#FFFFFFFF'>[b]1111[a]Универсальный элемент</color>.",
-            "Tag": [],
-            "Icon": "",
-            "Cost": {},
-            "C": [
-                402024
-            ],
-            "K": [
-                54,
-                411
             ]
         },
         {
@@ -5312,6 +5211,38 @@ var _card = [
             },
             "C": [],
             "K": []
+        },
+        {
+            "_id": 322025,
+            "Name": "Белая Перчатка и Рыбак",
+            "Desc": "<color style='color:#FFFFFFFF'>Финальная фаза</color>: вы получаете карту <color style='color:#FFFFFFFF'>«Уборку заказывали?»</color> ×1, которая помещается в случайное место среди верхних 5 карт вашей колоды. Если <color style='color:#FFFFFFFF'>Кол-во применений</color> этой карты равняются 1, вы берёте 1 карту.<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>Кол-во применений</color>: 2</color>",
+            "Tag": [
+                "GCG_TAG_ALLY"
+            ],
+            "Icon": "UI_Gcg_CardFace_Assist_NPC_Baishoutao",
+            "Cost": {},
+            "C": [],
+            "K": [
+                2002,
+                3
+            ]
+        },
+        {
+            "_id": 322024,
+            "Name": "Таромару",
+            "Desc": "<color style='color:#FFFFFFFF'>При розыгрыше:</color> вы получаете <color style='color:#FFFFFFFF'>Фонд Таромару</color> ×3 и равномерно распределяете их по колоде.<br>Когда вы <color style='color:#FFFFFFFF'>сыграете 2 карты</color>: эта карта сбрасывается, призывается 1 <color style='color:#FFFFFFFF'>Разъярённый Таромару</color>.",
+            "Tag": [
+                "GCG_TAG_ALLY"
+            ],
+            "Icon": "UI_Gcg_CardFace_Assist_NPC_Taroumaru",
+            "Cost": {
+                "GCG_COST_DICE_VOID": 2
+            },
+            "C": [],
+            "K": [
+                2001,
+                1021
+            ]
         },
         {
             "_id": 322023,
@@ -5651,6 +5582,23 @@ var _card = [
             ]
         },
         {
+            "_id": 321019,
+            "Name": "Остров Сэйрай",
+            "Desc": "<color style='color:#FFFFFFFF'>Когда любой персонаж у любого игрока получает лечение,</color> то он также получает <color style='color:#FFFFFFFF'>Далёкая гроза</color>. В финальной фазе получает 2 ед. проникающего урона. Используется только 1 раз.<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>Продолжительность (в раундах)</color>: 2</color>",
+            "Tag": [
+                "GCG_TAG_PLACE"
+            ],
+            "Icon": "UI_Gcg_CardFace_Assist_Location_Qinglaidao",
+            "Cost": {
+                "GCG_COST_DICE_SAME": 1
+            },
+            "C": [],
+            "K": [
+                1025,
+                4
+            ]
+        },
+        {
             "_id": 321018,
             "Name": "Крепость Меропид",
             "Desc": "<color style='color:#FFFFFFFF'>Когда ваш активный персонаж получает урон или лечение:</color> карта получает 1 <color style='color:#FFFFFFFF'>Запрет</color> (но не более 4).<br><color style='color:#FFFFFFFF'>В начале фазы ходов:</color> если карта накопила 4 <color style='color:#FFFFFFFF'>Запрета</color>, они сбрасываются, а у противника появляется <color style='color:#FFFFFFFF'>Строгий запрет</color>. Одна карта события противника в этом раунде не сработает.",
@@ -5922,6 +5870,30 @@ var _card = [
             "K": [
                 3
             ]
+        },
+        {
+            "_id": 423051,
+            "Name": "Талисман мастерства: Подкрепление с воздуха",
+            "Desc": "<color style='color:#FFFFFFFF'>Когда вы сменяете персонажа</color>, это учитывается как <color style='color:#FFFFFFFF'>Быстрое действие</color>, а не как <color style='color:#FFFFFFFF'>Боевое действие</color>.<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>Атака в падении</color></color> наносит на 2 ед. урона больше.",
+            "Tag": [],
+            "Icon": "",
+            "Cost": {},
+            "C": [],
+            "K": [
+                2,
+                1,
+                52
+            ]
+        },
+        {
+            "_id": 423050,
+            "Name": "Талисман мастерства: Дух сопротивления",
+            "Desc": "<color style='color:#FFFFFFFF'>Когда ваш персонаж получает лечение</color>: следующий урон этого персонажа увеличивается на 2 ед.",
+            "Tag": [],
+            "Icon": "",
+            "Cost": {},
+            "C": [],
+            "K": []
         },
         {
             "_id": 423049,
@@ -6494,6 +6466,34 @@ var _card = [
             "C": [],
             "K": [
                 3
+            ]
+        },
+        {
+            "_id": 422048,
+            "Name": "Аномалия артерий земли: Битва в доспехах",
+            "Desc": "Если активный персонаж противника не защищён [b]4007[a]<color style='color:#FFFFFFFF'>Щит</color>ом или боевым статусом [b]4007[a]<color style='color:#FFFFFFFF'>Щит</color>, ваш персонаж наносит на 2 ед. урона больше.<br><color style='color:#FFFFFFFF'>Когда ваш персонаж оказывается повержен:</color> если активный персонаж противника не защищён [b]4007[a]<color style='color:#FFFFFFFF'>Щит</color>ом или боевым статусом [b]4007[a]<color style='color:#FFFFFFFF'>Щит</color>, все персонажи противника получают <color style='color:#FFFFFFFF'>Проникающий урон</color>, 2 ед.",
+            "Tag": [],
+            "Icon": "",
+            "Cost": {},
+            "C": [],
+            "K": [
+                6,
+                5
+            ]
+        },
+        {
+            "_id": 422047,
+            "Name": "Аномалия артерий земли: Фронтовые тактики",
+            "Desc": "<color style='color:#FFFFFFFF'>В начале фазы ходов</color>: все ваши персонажи получают <color style='color:#FFFFFFFF'>Новые сборы ЪЪЪ</color> ×1. В следующий раз, когда кто-то из этих персонажей будет повержен, произойдёт <color style='color:#FFFFFFFF'>Возврат на поле боя</color> и такой персонаж восстановит 4 HP.<br><color style='color:#FFFFFFFF'>При срабатывании эффекта</color>: ваш противник получает 1 <color style='color:#FFFFFFFF'>[b]1111[a]Универсальный элемент</color>.",
+            "Tag": [],
+            "Icon": "",
+            "Cost": {},
+            "C": [
+                402024
+            ],
+            "K": [
+                54,
+                411
             ]
         },
         {
@@ -7231,22 +7231,6 @@ var _card = [
             ]
         },
         {
-            "_id": 312027,
-            "Name": "Аметистовый венец",
-            "Desc": "<color style='color:#FFFFFFFF'>Когда персонаж с этой картой является активным персонажем, а противник получает [b]2107[a]<color style='color:#7EC236FF'>Дендро урон</color>:</color> накапливается 1 <color style='color:#FFFFFFFF'>Кристальный венок</color>. Если ваше кол-во <color style='color:#FFFFFFFF'>венков</color> равно числу карт в вашей руке или больше, вы получаете 1 случайный дайс базового элемента.<br>За один раунд можно получить не более 2 дайсов.<br>Персонаж может экипировать только 1 [b]3004[a]артефакт.",
-            "Tag": [
-                "GCG_TAG_ARTIFACT"
-            ],
-            "Icon": "UI_Gcg_CardFace_Modify_Artifact_Zijinghuaguan",
-            "Cost": {
-                "GCG_COST_DICE_SAME": 1
-            },
-            "C": [],
-            "K": [
-                107
-            ]
-        },
-        {
             "_id": 312026,
             "Name": "Золотая труппа",
             "Desc": "<color style='color:#FFFFFFFF'>Финальная фаза:</color> если персонаж в этом состоянии не является активным, эта карта получает 2 ед. <color style='color:#FFFFFFFF'>Вознаграждения</color> (но не более 4 единиц).<br><color style='color:#FFFFFFFF'>Когда персонаж использует элементальный навык или разыгрывает карту [b]3006[a]таланта:</color> расходует <color style='color:#FFFFFFFF'>Вознаграждение</color>, при этом каждая единица снижает стоимость на 1 дайс.<br>Персонаж может экипировать только 1 [b]3004[a]артефакт.",
@@ -7289,23 +7273,6 @@ var _card = [
             "C": [],
             "K": [
                 309
-            ]
-        },
-        {
-            "_id": 311408,
-            "Name": "Справедливая награда",
-            "Desc": "<color style='color:#FFFFFFFF'>Взрыв стихии персонажа наносит на 2 ед. урона больше.</color><br><color style='color:#FFFFFFFF'>Когда ваш активный персонаж получает урон или лечение:</color> накапливается 1 ед. <color style='color:#FFFFFFFF'>Принципа правосудия</color>. Если карта уже накопила 3 ед., то они расходуются, а персонажу даётся <color style='color:#FFFFFFFF'>[b]1110[a]Энергия</color> ×1.<br>Только персонажи с <color style='color:#FFFFFFFF'>[b]3204[a]Древковым оружием</color> могут экипировать эту карту. Персонаж может экипировать только 1 [b]3003[a]оружие.",
-            "Tag": [
-                "GCG_TAG_WEAPON",
-                "GCG_TAG_WEAPON_POLE"
-            ],
-            "Icon": "UI_Gcg_CardFace_Modify_Weapon_Gongyichoubao",
-            "Cost": {
-                "GCG_COST_DICE_SAME": 2
-            },
-            "C": [],
-            "K": [
-                310
             ]
         },
         {
@@ -7405,24 +7372,6 @@ var _card = [
             "K": []
         },
         {
-            "_id": 223041,
-            "Name": "Оплавленная кольчуга",
-            "Desc": "<color style='color:#FFFFFFFF'>При розыгрыше:</color> ваш <color style='color:#FFFFFFFF'>Император огня и железа</color> получает <color style='color:#FF9999FF'>Эффект [b]2103[a]Пиро</color>.<br>Когда ваш [b]4007[a]<color style='color:#FFFFFFFF'>Щит</color> (кроме <color style='color:#FFFFFFFF'>Щит бронекраба</color>) или боевой статус [b]4007[a]<color style='color:#FFFFFFFF'>Щит</color> снимается: Император огня и железа с этой картой получает <color style='color:#FFFFFFFF'>Щит бронекраба</color> (2 уровня, 1 раз за раунд).<br>Чтобы добавить эту карту в колоду, там уже должна быть карта Император огня и железа.",
-            "Tag": [
-                "GCG_TAG_TALENT"
-            ],
-            "Icon": "UI_Gcg_CardFace_Modify_Talent_HermitCrabPrimo",
-            "Cost": {
-                "GCG_COST_DICE_PYRO": 1
-            },
-            "C": [],
-            "K": [
-                203,
-                1023,
-                6
-            ]
-        },
-        {
             "_id": 222041,
             "Name": "Пожирание темноты ЪЪЪ",
             "Desc": "<color style='color:#FFFFFFFF'>Боевое действие</color>: Эта карта экипируется, когда вашим активным персонажем является <color style='color:#FFFFFFFF'>Всепожирающий нарвал</color>.<br>Когда Всепожирающий нарвал экипирует эту карту, сразу используется <color style='color:#FFD780FF'>Метеоритный шторм</color>.<br>Когда Всепожирающий нарвал с этой картой производит <color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>Отказ</color></color> карты в руке с помощью карты <color style='color:#FFFFFFFF'>Метеоритный шторм</color>, этот персонаж восстанавливает кол-во HP, равное стоимости карты (1 раз за раунд).<br>Чтобы добавить эту карту в колоду, там уже должна быть карта Всепожирающий нарвал.",
@@ -7438,24 +7387,6 @@ var _card = [
             "K": [
                 1,
                 56
-            ]
-        },
-        {
-            "_id": 222031,
-            "Name": "Скрытое течение",
-            "Desc": "<color style='color:#FFFFFFFF'>При розыгрыше:</color> если <color style='color:#FFFFFFFF'>Вестник Бездны: Злые течения</color> с этой картой уже вызвал <color style='color:#FFFFFFFF'>Водное перерождение</color>, то у противника появляется <color style='color:#FFFFFFFF'>Проклятие Скрытого течения</color>.<br>Когда Вестник Бездны: Злые течения с этой картой оказывается повержен или когда он вызывает <color style='color:#FFFFFFFF'>Водное перерождение</color>, у противника появляется <color style='color:#FFFFFFFF'>Проклятие Скрытого течения</color>.<br>Чтобы добавить эту карту в колоду, там уже должна быть карта Вестник Бездны: Злые течения.",
-            "Tag": [
-                "GCG_TAG_TALENT"
-            ],
-            "Icon": "UI_Gcg_CardFace_Modify_Talent_InvokerHeraldWater",
-            "Cost": {
-                "GCG_COST_DICE_HYDRO": 1
-            },
-            "C": [
-                122031
-            ],
-            "K": [
-                1022
             ]
         },
         {
@@ -7494,45 +7425,6 @@ var _card = [
             "C": [
                 116073
             ],
-            "K": [
-                1
-            ]
-        },
-        {
-            "_id": 215091,
-            "Name": "Дивный путь истины",
-            "Desc": "<color style='color:#FFFFFFFF'>Боевое действие</color>: Эта карта экипируется, когда вашим активным персонажем является <color style='color:#FFFFFFFF'>Фарузан</color>.<br>Когда Фарузан экипирует эту карту, сразу используются <color style='color:#FFD780FF'>Тайные тропы ветров</color> (1 раз).<br><color style='color:#FFFFFFFF'>Ослепительный многогранник</color>, созданный Фарузан, при розыгрыше и в начале фазы ходов даёт вам <color style='color:#80FFD7FF'>[b]1105[a]Анемо дайс</color> ×1<br>Чтобы добавить эту карту в колоду, там уже должна быть карта Фарузан.",
-            "Tag": [
-                "GCG_TAG_TALENT",
-                "GCG_TAG_SLOWLY"
-            ],
-            "Icon": "UI_Gcg_CardFace_Modify_Talent_Faruzan",
-            "Cost": {
-                "GCG_COST_DICE_ANEMO": 3,
-                "GCG_COST_ENERGY": 2
-            },
-            "C": [
-                115093
-            ],
-            "K": [
-                1,
-                305
-            ]
-        },
-        {
-            "_id": 214111,
-            "Name": "Отказ от слабости",
-            "Desc": "<color style='color:#FFFFFFFF'>Боевое действие</color>: Эта карта экипируется, если вашим активным персонажем является <color style='color:#FFFFFFFF'>Куки Синобу</color>.<br>Когда Куки Синобу экипирует эту карту, сразу же используется <color style='color:#FFD780FF'>Обряд Гёэй Наруками Карияма</color> (1 раз).<br>Когда Куки Синобу с этой картой оказывается повержена, она возвращается в строй и восстанавливает 1 HP. Только 1 раз за раунд.<br>Если у Куки Синобу с этой картой не более 5 HP, то её урон увеличивается на 1 ед.<br>Эту карту можно добавить в колоду, только если в колоде уже есть Куки Синобу.",
-            "Tag": [
-                "GCG_TAG_TALENT",
-                "GCG_TAG_SLOWLY"
-            ],
-            "Icon": "UI_Gcg_CardFace_Modify_Talent_Shinobu",
-            "Cost": {
-                "GCG_COST_DICE_ELECTRO": 3,
-                "GCG_COST_ENERGY": 2
-            },
-            "C": [],
             "K": [
                 1
             ]
@@ -7786,6 +7678,22 @@ var _card = [
             },
             "C": [],
             "K": []
+        },
+        {
+            "_id": 312027,
+            "Name": "Аметистовый венец",
+            "Desc": "<color style='color:#FFFFFFFF'>Когда персонаж с этой картой является активным персонажем, а противник получает [b]2107[a]<color style='color:#7EC236FF'>Дендро урон</color>:</color> накапливается 1 <color style='color:#FFFFFFFF'>Кристальный венок</color>. Если ваше кол-во <color style='color:#FFFFFFFF'>венков</color> равно числу карт в вашей руке или больше, вы получаете 1 случайный дайс базового элемента.<br>За один раунд можно получить не более 2 дайсов.<br>Персонаж может экипировать только 1 [b]3004[a]артефакт.",
+            "Tag": [
+                "GCG_TAG_ARTIFACT"
+            ],
+            "Icon": "UI_Gcg_CardFace_Modify_Artifact_Zijinghuaguan",
+            "Cost": {
+                "GCG_COST_DICE_SAME": 1
+            },
+            "C": [],
+            "K": [
+                107
+            ]
         },
         {
             "_id": 312025,
@@ -8241,6 +8149,23 @@ var _card = [
             },
             "C": [],
             "K": []
+        },
+        {
+            "_id": 311408,
+            "Name": "Справедливая награда",
+            "Desc": "<color style='color:#FFFFFFFF'>Взрыв стихии персонажа наносит на 2 ед. урона больше.</color><br><color style='color:#FFFFFFFF'>Когда ваш активный персонаж получает урон или лечение:</color> накапливается 1 ед. <color style='color:#FFFFFFFF'>Принципа правосудия</color>. Если карта уже накопила 3 ед., то они расходуются, а персонажу даётся <color style='color:#FFFFFFFF'>[b]1110[a]Энергия</color> ×1.<br>Только персонажи с <color style='color:#FFFFFFFF'>[b]3204[a]Древковым оружием</color> могут экипировать эту карту. Персонаж может экипировать только 1 [b]3003[a]оружие.",
+            "Tag": [
+                "GCG_TAG_WEAPON",
+                "GCG_TAG_WEAPON_POLE"
+            ],
+            "Icon": "UI_Gcg_CardFace_Modify_Weapon_Gongyichoubao",
+            "Cost": {
+                "GCG_COST_DICE_SAME": 2
+            },
+            "C": [],
+            "K": [
+                310
+            ]
         },
         {
             "_id": 311407,
@@ -8793,6 +8718,24 @@ var _card = [
             ]
         },
         {
+            "_id": 223041,
+            "Name": "Оплавленная кольчуга",
+            "Desc": "<color style='color:#FFFFFFFF'>При розыгрыше:</color> ваш <color style='color:#FFFFFFFF'>Император огня и железа</color> получает <color style='color:#FF9999FF'>Эффект [b]2103[a]Пиро</color>.<br>Когда ваш [b]4007[a]<color style='color:#FFFFFFFF'>Щит</color> (кроме <color style='color:#FFFFFFFF'>Щит бронекраба</color>) или боевой статус [b]4007[a]<color style='color:#FFFFFFFF'>Щит</color> снимается: Император огня и железа с этой картой получает <color style='color:#FFFFFFFF'>Щит бронекраба</color> (2 уровня, 1 раз за раунд).<br>Чтобы добавить эту карту в колоду, там уже должна быть карта Император огня и железа.",
+            "Tag": [
+                "GCG_TAG_TALENT"
+            ],
+            "Icon": "UI_Gcg_CardFace_Modify_Talent_HermitCrabPrimo",
+            "Cost": {
+                "GCG_COST_DICE_PYRO": 1
+            },
+            "C": [],
+            "K": [
+                203,
+                1023,
+                6
+            ]
+        },
+        {
             "_id": 223031,
             "Name": "Огневихрь скорпиона",
             "Desc": "<color style='color:#FFFFFFFF'>Боевое действие</color>: Эта карта экипируется, когда вашим активным персонажем является <color style='color:#FFFFFFFF'>Пустынник: Пылающий повествователь</color>.<br>Когда Пустынник: Пылающий повествователь экипирует эту карту, сразу используется <color style='color:#FFD780FF'>Пробуждение духа предзнаменования: Пиро скорпион</color> (1 раз).<br>В раундах, где Пустынник: Пылающий повествователь использует <color style='color:#FFFFFFFF'>обычную атаку</color> или <color style='color:#FFFFFFFF'>элементальный навык</color>, созданный персонажем с этой картой <color style='color:#FFFFFFFF'>Дух предзнаменования: Пиро скорпион</color> увеличивает урон на 1 ед.<br><color style='color:#FFFFFFFF'>Дух предзнаменования: Пиро скорпион</color> теперь может получить снижение урона дважды за раунд.<br>Чтобы добавить эту карту в колоду, там уже должна быть карта Пустынник: Пылающий повествователь.",
@@ -8850,6 +8793,24 @@ var _card = [
                 3,
                 100,
                 103
+            ]
+        },
+        {
+            "_id": 222031,
+            "Name": "Скрытое течение",
+            "Desc": "<color style='color:#FFFFFFFF'>При розыгрыше:</color> если <color style='color:#FFFFFFFF'>Вестник Бездны: Злые течения</color> с этой картой уже вызвал <color style='color:#FFFFFFFF'>Водное перерождение</color>, то у противника появляется <color style='color:#FFFFFFFF'>Проклятие Скрытого течения</color>.<br>Когда Вестник Бездны: Злые течения с этой картой оказывается повержен или когда он вызывает <color style='color:#FFFFFFFF'>Водное перерождение</color>, у противника появляется <color style='color:#FFFFFFFF'>Проклятие Скрытого течения</color>.<br>Чтобы добавить эту карту в колоду, там уже должна быть карта Вестник Бездны: Злые течения.",
+            "Tag": [
+                "GCG_TAG_TALENT"
+            ],
+            "Icon": "UI_Gcg_CardFace_Modify_Talent_InvokerHeraldWater",
+            "Cost": {
+                "GCG_COST_DICE_HYDRO": 1
+            },
+            "C": [
+                122031
+            ],
+            "K": [
+                1022
             ]
         },
         {
@@ -9208,6 +9169,27 @@ var _card = [
             ]
         },
         {
+            "_id": 215091,
+            "Name": "Дивный путь истины",
+            "Desc": "<color style='color:#FFFFFFFF'>Боевое действие</color>: Эта карта экипируется, когда вашим активным персонажем является <color style='color:#FFFFFFFF'>Фарузан</color>.<br>Когда Фарузан экипирует эту карту, сразу используются <color style='color:#FFD780FF'>Тайные тропы ветров</color> (1 раз).<br><color style='color:#FFFFFFFF'>Ослепительный многогранник</color>, созданный Фарузан, при розыгрыше и в начале фазы ходов даёт вам <color style='color:#80FFD7FF'>[b]1105[a]Анемо дайс</color> ×1<br>Чтобы добавить эту карту в колоду, там уже должна быть карта Фарузан.",
+            "Tag": [
+                "GCG_TAG_TALENT",
+                "GCG_TAG_SLOWLY"
+            ],
+            "Icon": "UI_Gcg_CardFace_Modify_Talent_Faruzan",
+            "Cost": {
+                "GCG_COST_DICE_ANEMO": 3,
+                "GCG_COST_ENERGY": 2
+            },
+            "C": [
+                115093
+            ],
+            "K": [
+                1,
+                305
+            ]
+        },
+        {
             "_id": 215081,
             "Name": "Лезвие хладной тени",
             "Desc": "<color style='color:#FFFFFFFF'>Боевое действие</color>: Эта карта экипируется, когда вашим активным персонажем является <color style='color:#FFFFFFFF'>Линетт</color>.<br>Когда Линетт экипирует эту карту, сразу используется <color style='color:#FFD780FF'>Таинственный трюк с исчезновением</color> (1 раз).<br>Когда Линетт с этой картой использует <color style='color:#FFFFFFFF'>Таинственный трюк с исчезновением</color> во второй раз: наносит на 2 ед. урона больше, заставляет противника переключиться на предыдущего персонажа.<br>Чтобы добавить эту карту в колоду, там уже должна быть карта Линетт.",
@@ -9356,6 +9338,24 @@ var _card = [
             "C": [
                 115011
             ],
+            "K": [
+                1
+            ]
+        },
+        {
+            "_id": 214111,
+            "Name": "Отказ от слабости",
+            "Desc": "<color style='color:#FFFFFFFF'>Боевое действие</color>: Эта карта экипируется, если вашим активным персонажем является <color style='color:#FFFFFFFF'>Куки Синобу</color>.<br>Когда Куки Синобу экипирует эту карту, сразу же используется <color style='color:#FFD780FF'>Обряд Гёэй Наруками Карияма</color> (1 раз).<br>Когда Куки Синобу с этой картой оказывается повержена, она возвращается в строй и восстанавливает 1 HP. Только 1 раз за раунд.<br>Если у Куки Синобу с этой картой не более 5 HP, то её урон увеличивается на 1 ед.<br>Эту карту можно добавить в колоду, только если в колоде уже есть Куки Синобу.",
+            "Tag": [
+                "GCG_TAG_TALENT",
+                "GCG_TAG_SLOWLY"
+            ],
+            "Icon": "UI_Gcg_CardFace_Modify_Talent_Shinobu",
+            "Cost": {
+                "GCG_COST_DICE_ELECTRO": 3,
+                "GCG_COST_ENERGY": 2
+            },
+            "C": [],
             "K": [
                 1
             ]
@@ -10229,20 +10229,6 @@ var _card = [
             ]
         },
         {
-            "_id": 333015,
-            "Name": "Радужные макароны",
-            "Desc": "Восстанавливает 1 HP цели. Когда персонаж будет получать урон в следующие 4 раза, он также будет восстанавливать по 1 HP.<br>(Персонаж может съесть не более 1 [b]3101[a]блюда за 1 раунд)",
-            "Tag": [
-                "GCG_TAG_FOOD"
-            ],
-            "Icon": "UI_Gcg_CardFace_Event_Food_Macarons",
-            "Cost": {
-                "GCG_COST_DICE_VOID": 2
-            },
-            "C": [],
-            "K": []
-        },
-        {
             "_id": 332032,
             "Name": "Отсчёт до представления: 3",
             "Desc": "Каждый из ваших дайсов превращается в <color style='color:#FFFFFFFF'>[b]1111[a]Универсальный элемент</color>, а вы берёте 4 карты.<br><color style='color:#FFFFFFFF'>Когда происходит <color style='color:#FFFFFFFF'>Отказ</color> карты в руке или в колоде</color>, на вершину её колоды помещается карта «Отсчёт до представления», стоимостью на 1 дайс меньше той карты, которая была на вершине вашей колоды.",
@@ -10255,20 +10241,6 @@ var _card = [
             "K": [
                 411,
                 56
-            ]
-        },
-        {
-            "_id": 332031,
-            "Name": "Поиск подводных сокровищ",
-            "Desc": "6 карт <color style='color:#FFFFFFFF'>Подводное сокровище</color> попадают в случайные места вашей колоды.",
-            "Tag": [],
-            "Icon": "UI_Gcg_CardFace_Event_Event_Xunbao",
-            "Cost": {
-                "GCG_COST_DICE_SAME": 1
-            },
-            "C": [],
-            "K": [
-                2003
             ]
         },
         {
@@ -10342,38 +10314,6 @@ var _card = [
             ]
         },
         {
-            "_id": 303230,
-            "Name": "Подводное сокровище",
-            "Desc": "Восстанавливает 1 HP вашему активному персонажу, вы получаете 1 базовый дайс.",
-            "Tag": [],
-            "Icon": "UI_Gcg_CardFace_Summon_Xunbao",
-            "Cost": {},
-            "C": [],
-            "K": []
-        },
-        {
-            "_id": 302203,
-            "Name": "«Уборку заказывали?»",
-            "Desc": "Следующий урон, который нанесёт ваш активный персонаж, увеличится на 1 ед. Складывается до 2 раз.",
-            "Tag": [],
-            "Icon": "UI_Gcg_CardFace_Summon_Baishoutao",
-            "Cost": {},
-            "C": [],
-            "K": []
-        },
-        {
-            "_id": 302202,
-            "Name": "Фонд Таромару",
-            "Desc": "Вы получаете <color style='color:#FFFFFFFF'>[b]1111[a]Универсальный элемент</color> ×1.",
-            "Tag": [],
-            "Icon": "UI_Gcg_CardFace_Summon_Taroumaru",
-            "Cost": {},
-            "C": [],
-            "K": [
-                411
-            ]
-        },
-        {
             "_id": 301020,
             "Name": "Запретное знание",
             "Desc": "Эту карту нельзя использовать для Элементальной гармонизации. Карту запретного знания можно разыграть только 1 раз за раунд.<br>Ваш активный персонаж получает <color style='color:#FFFFFFFF'>Проникающий урон</color>, 1 ед., и вы берёте 1 карту.",
@@ -10428,12 +10368,16 @@ var _card = [
             ]
         },
         {
-            "_id": 88,
-            "Name": "",
-            "Desc": "",
-            "Tag": [],
-            "Icon": "",
-            "Cost": {},
+            "_id": 333015,
+            "Name": "Радужные макароны",
+            "Desc": "Восстанавливает 1 HP цели. Когда персонаж будет получать урон в следующие 4 раза, он также будет восстанавливать по 1 HP.<br>(Персонаж может съесть не более 1 [b]3101[a]блюда за 1 раунд)",
+            "Tag": [
+                "GCG_TAG_FOOD"
+            ],
+            "Icon": "UI_Gcg_CardFace_Event_Food_Macarons",
+            "Cost": {
+                "GCG_COST_DICE_VOID": 2
+            },
             "C": [],
             "K": []
         },
@@ -10630,6 +10574,20 @@ var _card = [
             "Cost": {},
             "C": [],
             "K": []
+        },
+        {
+            "_id": 332031,
+            "Name": "Поиск подводных сокровищ",
+            "Desc": "6 карт <color style='color:#FFFFFFFF'>Подводное сокровище</color> попадают в случайные места вашей колоды.",
+            "Tag": [],
+            "Icon": "UI_Gcg_CardFace_Event_Event_Xunbao",
+            "Cost": {
+                "GCG_COST_DICE_SAME": 1
+            },
+            "C": [],
+            "K": [
+                2003
+            ]
         },
         {
             "_id": 332030,
@@ -11362,6 +11320,48 @@ var _card = [
             "K": [
                 1
             ]
+        },
+        {
+            "_id": 303230,
+            "Name": "Подводное сокровище",
+            "Desc": "Восстанавливает 1 HP вашему активному персонажу, вы получаете 1 базовый дайс.",
+            "Tag": [],
+            "Icon": "UI_Gcg_CardFace_Summon_Xunbao",
+            "Cost": {},
+            "C": [],
+            "K": []
+        },
+        {
+            "_id": 302203,
+            "Name": "«Уборку заказывали?»",
+            "Desc": "Следующий урон, который нанесёт ваш активный персонаж, увеличится на 1 ед. Складывается до 2 раз.",
+            "Tag": [],
+            "Icon": "UI_Gcg_CardFace_Summon_Baishoutao",
+            "Cost": {},
+            "C": [],
+            "K": []
+        },
+        {
+            "_id": 302202,
+            "Name": "Фонд Таромару",
+            "Desc": "Вы получаете <color style='color:#FFFFFFFF'>[b]1111[a]Универсальный элемент</color> ×1.",
+            "Tag": [],
+            "Icon": "UI_Gcg_CardFace_Summon_Taroumaru",
+            "Cost": {},
+            "C": [],
+            "K": [
+                411
+            ]
+        },
+        {
+            "_id": 88,
+            "Name": "",
+            "Desc": "",
+            "Tag": [],
+            "Icon": "",
+            "Cost": {},
+            "C": [],
+            "K": []
         }
     ],
     [
@@ -11586,17 +11586,17 @@ var _index = {
         "2702": 1,
         "2503": 2,
         "2405": 3,
-        "2304": 4,
-        "2204": 5,
-        "2203": 6,
-        "1708": 7,
-        "1607": 8,
-        "1509": 9,
-        "1411": 10,
-        "1312": 11,
-        "1212": 12,
-        "1211": 13,
-        "1111": 14,
+        "2204": 4,
+        "1708": 5,
+        "1607": 6,
+        "1312": 7,
+        "1212": 8,
+        "1211": 9,
+        "1111": 10,
+        "2304": 11,
+        "2203": 12,
+        "1509": 13,
+        "1411": 14,
         "2404": 15,
         "1707": 16,
         "1210": 17,
@@ -11684,18 +11684,18 @@ var _index = {
     "2": {
         "4706": 0,
         "4705": 1,
-        "4307": 2,
-        "4306": 3,
-        "4208": 4,
-        "4207": 5,
-        "4206": 6,
-        "3411": 7,
-        "3410": 8,
-        "3208": 9,
-        "3011": 10,
-        "3010": 11,
-        "3009": 12,
-        "3008": 13,
+        "4208": 2,
+        "4207": 3,
+        "3411": 4,
+        "3208": 5,
+        "3011": 6,
+        "3010": 7,
+        "3009": 8,
+        "3008": 9,
+        "4307": 10,
+        "4306": 11,
+        "4206": 12,
+        "3410": 13,
         "4408": 14,
         "3409": 15,
         "3108": 16,
@@ -11798,124 +11798,124 @@ var _index = {
     "3": {
         "323008": 0,
         "322026": 1,
-        "322025": 2,
-        "322024": 3,
-        "321021": 4,
-        "321020": 5,
-        "321019": 6,
-        "423055": 7,
-        "423054": 8,
-        "423053": 9,
-        "423052": 10,
-        "423051": 11,
-        "423050": 12,
-        "422056": 13,
-        "422055": 14,
-        "422054": 15,
-        "422053": 16,
-        "422052": 17,
-        "422051": 18,
-        "422050": 19,
-        "422049": 20,
-        "422048": 21,
-        "422047": 22,
-        "323007": 23,
-        "323006": 24,
-        "323005": 25,
-        "323004": 26,
-        "323003": 27,
-        "323002": 28,
-        "323001": 29,
-        "322023": 30,
-        "322022": 31,
-        "322021": 32,
-        "322020": 33,
-        "322019": 34,
-        "322018": 35,
-        "322017": 36,
-        "322016": 37,
-        "322015": 38,
-        "322014": 39,
-        "322013": 40,
-        "322012": 41,
-        "322011": 42,
-        "322010": 43,
-        "322009": 44,
-        "322008": 45,
-        "322007": 46,
-        "322006": 47,
-        "322005": 48,
-        "322004": 49,
-        "322003": 50,
-        "322002": 51,
-        "322001": 52,
-        "321018": 53,
-        "321017": 54,
-        "321016": 55,
-        "321015": 56,
-        "321014": 57,
-        "321013": 58,
-        "321012": 59,
-        "321011": 60,
-        "321010": 61,
-        "321009": 62,
-        "321008": 63,
-        "321007": 64,
-        "321006": 65,
-        "321005": 66,
-        "321004": 67,
-        "321003": 68,
-        "321002": 69,
-        "321001": 70,
-        "423049": 71,
-        "423048": 72,
-        "423047": 73,
-        "423046": 74,
-        "423045": 75,
-        "423044": 76,
-        "423043": 77,
-        "423042": 78,
-        "423041": 79,
-        "423040": 80,
-        "423039": 81,
-        "423038": 82,
-        "423037": 83,
-        "423036": 84,
-        "423035": 85,
-        "423034": 86,
-        "423033": 87,
-        "423032": 88,
-        "423031": 89,
-        "423030": 90,
-        "423029": 91,
-        "423028": 92,
-        "423027": 93,
-        "423026": 94,
-        "423025": 95,
-        "423024": 96,
-        "423023": 97,
-        "423022": 98,
-        "423021": 99,
-        "423020": 100,
-        "423019": 101,
-        "423018": 102,
-        "423017": 103,
-        "423016": 104,
-        "423015": 105,
-        "423014": 106,
-        "423013": 107,
-        "423012": 108,
-        "423011": 109,
-        "423010": 110,
-        "423009": 111,
-        "423008": 112,
-        "423007": 113,
-        "423006": 114,
-        "423005": 115,
-        "423004": 116,
-        "423003": 117,
-        "423002": 118,
-        "423001": 119,
+        "321021": 2,
+        "321020": 3,
+        "423055": 4,
+        "423054": 5,
+        "423053": 6,
+        "423052": 7,
+        "422056": 8,
+        "422055": 9,
+        "422054": 10,
+        "422053": 11,
+        "422052": 12,
+        "422051": 13,
+        "422050": 14,
+        "422049": 15,
+        "323007": 16,
+        "323006": 17,
+        "323005": 18,
+        "323004": 19,
+        "323003": 20,
+        "323002": 21,
+        "323001": 22,
+        "322025": 23,
+        "322024": 24,
+        "322023": 25,
+        "322022": 26,
+        "322021": 27,
+        "322020": 28,
+        "322019": 29,
+        "322018": 30,
+        "322017": 31,
+        "322016": 32,
+        "322015": 33,
+        "322014": 34,
+        "322013": 35,
+        "322012": 36,
+        "322011": 37,
+        "322010": 38,
+        "322009": 39,
+        "322008": 40,
+        "322007": 41,
+        "322006": 42,
+        "322005": 43,
+        "322004": 44,
+        "322003": 45,
+        "322002": 46,
+        "322001": 47,
+        "321019": 48,
+        "321018": 49,
+        "321017": 50,
+        "321016": 51,
+        "321015": 52,
+        "321014": 53,
+        "321013": 54,
+        "321012": 55,
+        "321011": 56,
+        "321010": 57,
+        "321009": 58,
+        "321008": 59,
+        "321007": 60,
+        "321006": 61,
+        "321005": 62,
+        "321004": 63,
+        "321003": 64,
+        "321002": 65,
+        "321001": 66,
+        "423051": 67,
+        "423050": 68,
+        "423049": 69,
+        "423048": 70,
+        "423047": 71,
+        "423046": 72,
+        "423045": 73,
+        "423044": 74,
+        "423043": 75,
+        "423042": 76,
+        "423041": 77,
+        "423040": 78,
+        "423039": 79,
+        "423038": 80,
+        "423037": 81,
+        "423036": 82,
+        "423035": 83,
+        "423034": 84,
+        "423033": 85,
+        "423032": 86,
+        "423031": 87,
+        "423030": 88,
+        "423029": 89,
+        "423028": 90,
+        "423027": 91,
+        "423026": 92,
+        "423025": 93,
+        "423024": 94,
+        "423023": 95,
+        "423022": 96,
+        "423021": 97,
+        "423020": 98,
+        "423019": 99,
+        "423018": 100,
+        "423017": 101,
+        "423016": 102,
+        "423015": 103,
+        "423014": 104,
+        "423013": 105,
+        "423012": 106,
+        "423011": 107,
+        "423010": 108,
+        "423009": 109,
+        "423008": 110,
+        "423007": 111,
+        "423006": 112,
+        "423005": 113,
+        "423004": 114,
+        "423003": 115,
+        "423002": 116,
+        "423001": 117,
+        "422048": 118,
+        "422047": 119,
         "422046": 120,
         "422045": 121,
         "422044": 122,
@@ -11979,135 +11979,135 @@ var _index = {
     "4": {
         "214031": 0,
         "312028": 1,
-        "312027": 2,
-        "312026": 3,
-        "312024": 4,
-        "311508": 5,
-        "311408": 6,
-        "311307": 7,
-        "311207": 8,
-        "311109": 9,
-        "227021": 10,
-        "225031": 11,
-        "224051": 12,
-        "223041": 13,
-        "222041": 14,
-        "222031": 15,
-        "217081": 16,
-        "216071": 17,
-        "215091": 18,
-        "214111": 19,
-        "213121": 20,
-        "212111": 21,
-        "211111": 22,
-        "312702": 23,
-        "312701": 24,
-        "312602": 25,
-        "312601": 26,
-        "312502": 27,
-        "312501": 28,
-        "312402": 29,
-        "312401": 30,
-        "312302": 31,
-        "312301": 32,
-        "312202": 33,
-        "312201": 34,
-        "312102": 35,
-        "312101": 36,
-        "312025": 37,
-        "312023": 38,
-        "312022": 39,
-        "312021": 40,
-        "312020": 41,
-        "312019": 42,
-        "312018": 43,
-        "312017": 44,
-        "312016": 45,
-        "312015": 46,
-        "312014": 47,
-        "312013": 48,
-        "312012": 49,
-        "312011": 50,
-        "312010": 51,
-        "312009": 52,
-        "312008": 53,
-        "312007": 54,
-        "312006": 55,
-        "312005": 56,
-        "312004": 57,
-        "312003": 58,
-        "312002": 59,
-        "312001": 60,
-        "311507": 61,
-        "311506": 62,
-        "311505": 63,
-        "311504": 64,
-        "311503": 65,
-        "311502": 66,
-        "311501": 67,
-        "311407": 68,
-        "311406": 69,
-        "311405": 70,
-        "311404": 71,
-        "311403": 72,
-        "311402": 73,
-        "311401": 74,
-        "311306": 75,
-        "311305": 76,
-        "311304": 77,
-        "311303": 78,
-        "311302": 79,
-        "311301": 80,
-        "311206": 81,
-        "311205": 82,
-        "311204": 83,
-        "311203": 84,
-        "311202": 85,
-        "311201": 86,
-        "311108": 87,
-        "311107": 88,
-        "311106": 89,
-        "311105": 90,
-        "311104": 91,
-        "311103": 92,
-        "311102": 93,
-        "311101": 94,
-        "227011": 95,
-        "226011": 96,
-        "225021": 97,
-        "225011": 98,
-        "224041": 99,
-        "224031": 100,
-        "224021": 101,
-        "223031": 102,
-        "223021": 103,
-        "223011": 104,
-        "222021": 105,
-        "222011": 106,
-        "221031": 107,
-        "221021": 108,
-        "221011": 109,
-        "217071": 110,
-        "217061": 111,
-        "217051": 112,
-        "217041": 113,
-        "217031": 114,
-        "217021": 115,
-        "217011": 116,
-        "216061": 117,
-        "216051": 118,
-        "216041": 119,
-        "216031": 120,
-        "216021": 121,
-        "216011": 122,
-        "215081": 123,
-        "215071": 124,
-        "215061": 125,
-        "215051": 126,
-        "215041": 127,
-        "215031": 128,
-        "215021": 129,
-        "215011": 130,
+        "312026": 2,
+        "312024": 3,
+        "311508": 4,
+        "311307": 5,
+        "311207": 6,
+        "311109": 7,
+        "227021": 8,
+        "225031": 9,
+        "224051": 10,
+        "222041": 11,
+        "217081": 12,
+        "216071": 13,
+        "213121": 14,
+        "212111": 15,
+        "211111": 16,
+        "312702": 17,
+        "312701": 18,
+        "312602": 19,
+        "312601": 20,
+        "312502": 21,
+        "312501": 22,
+        "312402": 23,
+        "312401": 24,
+        "312302": 25,
+        "312301": 26,
+        "312202": 27,
+        "312201": 28,
+        "312102": 29,
+        "312101": 30,
+        "312027": 31,
+        "312025": 32,
+        "312023": 33,
+        "312022": 34,
+        "312021": 35,
+        "312020": 36,
+        "312019": 37,
+        "312018": 38,
+        "312017": 39,
+        "312016": 40,
+        "312015": 41,
+        "312014": 42,
+        "312013": 43,
+        "312012": 44,
+        "312011": 45,
+        "312010": 46,
+        "312009": 47,
+        "312008": 48,
+        "312007": 49,
+        "312006": 50,
+        "312005": 51,
+        "312004": 52,
+        "312003": 53,
+        "312002": 54,
+        "312001": 55,
+        "311507": 56,
+        "311506": 57,
+        "311505": 58,
+        "311504": 59,
+        "311503": 60,
+        "311502": 61,
+        "311501": 62,
+        "311408": 63,
+        "311407": 64,
+        "311406": 65,
+        "311405": 66,
+        "311404": 67,
+        "311403": 68,
+        "311402": 69,
+        "311401": 70,
+        "311306": 71,
+        "311305": 72,
+        "311304": 73,
+        "311303": 74,
+        "311302": 75,
+        "311301": 76,
+        "311206": 77,
+        "311205": 78,
+        "311204": 79,
+        "311203": 80,
+        "311202": 81,
+        "311201": 82,
+        "311108": 83,
+        "311107": 84,
+        "311106": 85,
+        "311105": 86,
+        "311104": 87,
+        "311103": 88,
+        "311102": 89,
+        "311101": 90,
+        "227011": 91,
+        "226011": 92,
+        "225021": 93,
+        "225011": 94,
+        "224041": 95,
+        "224031": 96,
+        "224021": 97,
+        "223041": 98,
+        "223031": 99,
+        "223021": 100,
+        "223011": 101,
+        "222031": 102,
+        "222021": 103,
+        "222011": 104,
+        "221031": 105,
+        "221021": 106,
+        "221011": 107,
+        "217071": 108,
+        "217061": 109,
+        "217051": 110,
+        "217041": 111,
+        "217031": 112,
+        "217021": 113,
+        "217011": 114,
+        "216061": 115,
+        "216051": 116,
+        "216041": 117,
+        "216031": 118,
+        "216021": 119,
+        "216011": 120,
+        "215091": 121,
+        "215081": 122,
+        "215071": 123,
+        "215061": 124,
+        "215051": 125,
+        "215041": 126,
+        "215031": 127,
+        "215021": 128,
+        "215011": 129,
+        "214111": 130,
         "214101": 131,
         "214091": 132,
         "214081": 133,
@@ -12159,91 +12159,91 @@ var _index = {
     "5": {
         "332018": 0,
         "114031": 1,
-        "333015": 2,
-        "332032": 3,
-        "332031": 4,
-        "331805": 5,
-        "330008": 6,
-        "332035": 7,
-        "332034": 8,
-        "332033": 9,
-        "303230": 10,
-        "302203": 11,
-        "302202": 12,
-        "301020": 13,
-        "127021": 14,
-        "124051": 15,
-        "112113": 16,
-        "88": 17,
-        "333014": 18,
-        "333013": 19,
-        "333012": 20,
-        "333011": 21,
-        "333010": 22,
-        "333009": 23,
-        "333008": 24,
-        "333007": 25,
-        "333006": 26,
-        "333005": 27,
-        "333004": 28,
-        "333003": 29,
-        "333002": 30,
-        "333001": 31,
-        "332030": 32,
-        "332029": 33,
-        "332028": 34,
-        "332027": 35,
-        "332026": 36,
-        "332025": 37,
-        "332024": 38,
-        "332023": 39,
-        "332022": 40,
-        "332021": 41,
-        "332020": 42,
-        "332019": 43,
-        "332017": 44,
-        "332016": 45,
-        "332015": 46,
-        "332014": 47,
-        "332013": 48,
-        "332012": 49,
-        "332011": 50,
-        "332010": 51,
-        "332009": 52,
-        "332008": 53,
-        "332007": 54,
-        "332006": 55,
-        "332005": 56,
-        "332004": 57,
-        "332003": 58,
-        "332002": 59,
-        "332001": 60,
-        "331804": 61,
-        "331803": 62,
-        "331802": 63,
-        "331801": 64,
-        "331702": 65,
-        "331701": 66,
-        "331602": 67,
-        "331601": 68,
-        "331502": 69,
-        "331501": 70,
-        "331402": 71,
-        "331401": 72,
-        "331302": 73,
-        "331301": 74,
-        "331202": 75,
-        "331201": 76,
-        "331102": 77,
-        "331101": 78,
-        "330007": 79,
-        "330006": 80,
-        "330005": 81,
-        "330004": 82,
-        "330003": 83,
-        "330002": 84,
-        "330001": 85,
-        "226022": 86,
-        "224011": 87
+        "332032": 2,
+        "331805": 3,
+        "330008": 4,
+        "332035": 5,
+        "332034": 6,
+        "332033": 7,
+        "301020": 8,
+        "127021": 9,
+        "124051": 10,
+        "112113": 11,
+        "333015": 12,
+        "333014": 13,
+        "333013": 14,
+        "333012": 15,
+        "333011": 16,
+        "333010": 17,
+        "333009": 18,
+        "333008": 19,
+        "333007": 20,
+        "333006": 21,
+        "333005": 22,
+        "333004": 23,
+        "333003": 24,
+        "333002": 25,
+        "333001": 26,
+        "332031": 27,
+        "332030": 28,
+        "332029": 29,
+        "332028": 30,
+        "332027": 31,
+        "332026": 32,
+        "332025": 33,
+        "332024": 34,
+        "332023": 35,
+        "332022": 36,
+        "332021": 37,
+        "332020": 38,
+        "332019": 39,
+        "332017": 40,
+        "332016": 41,
+        "332015": 42,
+        "332014": 43,
+        "332013": 44,
+        "332012": 45,
+        "332011": 46,
+        "332010": 47,
+        "332009": 48,
+        "332008": 49,
+        "332007": 50,
+        "332006": 51,
+        "332005": 52,
+        "332004": 53,
+        "332003": 54,
+        "332002": 55,
+        "332001": 56,
+        "331804": 57,
+        "331803": 58,
+        "331802": 59,
+        "331801": 60,
+        "331702": 61,
+        "331701": 62,
+        "331602": 63,
+        "331601": 64,
+        "331502": 65,
+        "331501": 66,
+        "331402": 67,
+        "331401": 68,
+        "331302": 69,
+        "331301": 70,
+        "331202": 71,
+        "331201": 72,
+        "331102": 73,
+        "331101": 74,
+        "330007": 75,
+        "330006": 76,
+        "330005": 77,
+        "330004": 78,
+        "330003": 79,
+        "330002": 80,
+        "330001": 81,
+        "226022": 82,
+        "224011": 83,
+        "303230": 84,
+        "302203": 85,
+        "302202": 86,
+        "88": 87
     }
 }

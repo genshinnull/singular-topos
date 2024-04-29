@@ -105,35 +105,6 @@ var _card = [
             ]
         },
         {
-            "_id": 2304,
-            "Name": "용암철갑 제왕",
-            "Tag": [
-                "GCG_TAG_ELEMENT_PYRO",
-                "GCG_TAG_WEAPON_NONE",
-                "GCG_TAG_CAMP_MONSTER"
-            ],
-            "Skills": [
-                23041,
-                23042,
-                23043,
-                23044,
-                23046,
-                23047
-            ],
-            "HP": 6,
-            "SP": 2,
-            "Icon": "UI_Gcg_CardFace_Char_Monster_HermitCrabPrimo",
-            "Title": "용암철갑 제왕",
-            "Story": "원류바다 이종의 최정상에 있는 두 패자 중 하나. 천적이 없으며, 항상 사냥하고 성장하는 중갑 게다. 사람들은 반쯤은 경외심으로, 반쯤은 장난으로 이를 「용암철갑 제왕」이라고 부른다",
-            "K": [
-                100,
-                5,
-                6,
-                103,
-                53
-            ]
-        },
-        {
             "_id": 2204,
             "Name": "별을 삼킨 고래",
             "Tag": [
@@ -156,34 +127,6 @@ var _card = [
                 56,
                 100,
                 5,
-                102
-            ]
-        },
-        {
-            "_id": 2203,
-            "Name": "심연 사도 · 격류",
-            "Tag": [
-                "GCG_TAG_ELEMENT_HYDRO",
-                "GCG_TAG_WEAPON_NONE",
-                "GCG_TAG_CAMP_MONSTER"
-            ],
-            "Skills": [
-                22031,
-                22032,
-                22033,
-                22034,
-                22035,
-                22037,
-                22038
-            ],
-            "HP": 6,
-            "SP": 2,
-            "Icon": "UI_Gcg_CardFace_Char_Monster_InvokerHeraldWater",
-            "Title": "심연 사도 · 격류",
-            "Story": "온 세대를 단절하리! 만물이여 소멸하라!",
-            "K": [
-                100,
-                53,
                 102
             ]
         },
@@ -236,53 +179,6 @@ var _card = [
                 53,
                 56,
                 57
-            ]
-        },
-        {
-            "_id": 1509,
-            "Name": "파루잔",
-            "Tag": [
-                "GCG_TAG_ELEMENT_ANEMO",
-                "GCG_TAG_WEAPON_BOW",
-                "GCG_TAG_NATION_SUMERU"
-            ],
-            "Skills": [
-                15091,
-                15092,
-                15093
-            ],
-            "HP": 10,
-            "SP": 2,
-            "Icon": "UI_Gcg_CardFace_Char_Avatar_Faruzan",
-            "Title": "수수께끼의 장치학자 · 파루잔",
-            "Story": "풀리는 장치, 안 풀리는 운명",
-            "K": [
-                105,
-                100
-            ]
-        },
-        {
-            "_id": 1411,
-            "Name": "쿠키 시노부",
-            "Tag": [
-                "GCG_TAG_ELEMENT_ELECTRO",
-                "GCG_TAG_WEAPON_SWORD",
-                "GCG_TAG_NATION_INAZUMA"
-            ],
-            "Skills": [
-                14111,
-                14112,
-                14113
-            ],
-            "HP": 10,
-            "SP": 2,
-            "Icon": "UI_Gcg_CardFace_Char_Avatar_Shinobu",
-            "Title": "번뇌의 제거자 · 쿠키 시노부",
-            "Story": "다재다능한 오니의 조력자",
-            "K": [
-                104,
-                100,
-                5
             ]
         },
         {
@@ -386,6 +282,110 @@ var _card = [
             "Story": "죄가 잠긴 심해엔 물결이 일지 않는다",
             "K": [
                 101
+            ]
+        },
+        {
+            "_id": 2304,
+            "Name": "용암철갑 제왕",
+            "Tag": [
+                "GCG_TAG_ELEMENT_PYRO",
+                "GCG_TAG_WEAPON_NONE",
+                "GCG_TAG_CAMP_MONSTER"
+            ],
+            "Skills": [
+                23041,
+                23042,
+                23043,
+                23044,
+                23046,
+                23047
+            ],
+            "HP": 6,
+            "SP": 2,
+            "Icon": "UI_Gcg_CardFace_Char_Monster_HermitCrabPrimo",
+            "Title": "용암철갑 제왕",
+            "Story": "원류바다 이종의 최정상에 있는 두 패자 중 하나. 천적이 없으며, 항상 사냥하고 성장하는 중갑 게다. 사람들은 반쯤은 경외심으로, 반쯤은 장난으로 이를 「용암철갑 제왕」이라고 부른다",
+            "K": [
+                100,
+                5,
+                6,
+                103,
+                53
+            ]
+        },
+        {
+            "_id": 2203,
+            "Name": "심연 사도 · 격류",
+            "Tag": [
+                "GCG_TAG_ELEMENT_HYDRO",
+                "GCG_TAG_WEAPON_NONE",
+                "GCG_TAG_CAMP_MONSTER"
+            ],
+            "Skills": [
+                22031,
+                22032,
+                22033,
+                22034,
+                22035,
+                22037,
+                22038
+            ],
+            "HP": 6,
+            "SP": 2,
+            "Icon": "UI_Gcg_CardFace_Char_Monster_InvokerHeraldWater",
+            "Title": "심연 사도 · 격류",
+            "Story": "온 세대를 단절하리! 만물이여 소멸하라!",
+            "K": [
+                100,
+                53,
+                102
+            ]
+        },
+        {
+            "_id": 1509,
+            "Name": "파루잔",
+            "Tag": [
+                "GCG_TAG_ELEMENT_ANEMO",
+                "GCG_TAG_WEAPON_BOW",
+                "GCG_TAG_NATION_SUMERU"
+            ],
+            "Skills": [
+                15091,
+                15092,
+                15093
+            ],
+            "HP": 10,
+            "SP": 2,
+            "Icon": "UI_Gcg_CardFace_Char_Avatar_Faruzan",
+            "Title": "수수께끼의 장치학자 · 파루잔",
+            "Story": "풀리는 장치, 안 풀리는 운명",
+            "K": [
+                105,
+                100
+            ]
+        },
+        {
+            "_id": 1411,
+            "Name": "쿠키 시노부",
+            "Tag": [
+                "GCG_TAG_ELEMENT_ELECTRO",
+                "GCG_TAG_WEAPON_SWORD",
+                "GCG_TAG_NATION_INAZUMA"
+            ],
+            "Skills": [
+                14111,
+                14112,
+                14113
+            ],
+            "HP": 10,
+            "SP": 2,
+            "Icon": "UI_Gcg_CardFace_Char_Avatar_Shinobu",
+            "Title": "번뇌의 제거자 · 쿠키 시노부",
+            "Story": "다재다능한 오니의 조력자",
+            "K": [
+                104,
+                100,
+                5
             ]
         },
         {
@@ -2416,60 +2416,6 @@ var _card = [
             ]
         },
         {
-            "_id": 4307,
-            "Name": "용암철갑 제왕",
-            "Tag": [
-                "GCG_TAG_ELEMENT_PYRO",
-                "GCG_TAG_WEAPON_NONE",
-                "GCG_TAG_CAMP_MONSTER"
-            ],
-            "Skills": [
-                23041,
-                23042,
-                23049,
-                23044,
-                23046,
-                23047
-            ],
-            "HP": 24,
-            "SP": 2,
-            "Icon": "UI_Gcg_CardFace_Char_Monster_HermitCrabPrimo",
-            "K": [
-                100,
-                5,
-                6,
-                103,
-                53
-            ]
-        },
-        {
-            "_id": 4306,
-            "Name": "용암철갑 제왕",
-            "Tag": [
-                "GCG_TAG_ELEMENT_PYRO",
-                "GCG_TAG_WEAPON_NONE",
-                "GCG_TAG_CAMP_MONSTER"
-            ],
-            "Skills": [
-                23041,
-                23042,
-                23048,
-                23044,
-                23046,
-                23047
-            ],
-            "HP": 15,
-            "SP": 2,
-            "Icon": "UI_Gcg_CardFace_Char_Monster_HermitCrabPrimo",
-            "K": [
-                100,
-                5,
-                6,
-                103,
-                53
-            ]
-        },
-        {
             "_id": 4208,
             "Name": "별을 삼킨 고래",
             "Tag": [
@@ -2518,33 +2464,6 @@ var _card = [
             ]
         },
         {
-            "_id": 4206,
-            "Name": "심연 사도 · 격류",
-            "Tag": [
-                "GCG_TAG_ELEMENT_HYDRO",
-                "GCG_TAG_WEAPON_NONE",
-                "GCG_TAG_CAMP_MONSTER"
-            ],
-            "Skills": [
-                22031,
-                22032,
-                22033,
-                22034,
-                22035,
-                22036,
-                22037,
-                22038
-            ],
-            "HP": 6,
-            "SP": 2,
-            "Icon": "UI_Gcg_CardFace_Char_Monster_InvokerHeraldWater",
-            "K": [
-                100,
-                53,
-                102
-            ]
-        },
-        {
             "_id": 3411,
             "Name": "섬멸 특화 타입 장치 · 프뉴마",
             "Tag": [
@@ -2566,28 +2485,6 @@ var _card = [
                 104,
                 100,
                 1014
-            ]
-        },
-        {
-            "_id": 3410,
-            "Name": "번개 츄츄 샤먼",
-            "Tag": [
-                "GCG_TAG_ELEMENT_ELECTRO",
-                "GCG_TAG_WEAPON_NONE",
-                "GCG_TAG_CAMP_MONSTER",
-                "GCG_TAG_CAMP_HILICHURL"
-            ],
-            "Skills": [
-                34101,
-                34102,
-                34103
-            ],
-            "HP": 4,
-            "SP": 2,
-            "Icon": "UI_Gcg_CardFace_Char_Enemy_ShamanElectric",
-            "K": [
-                104,
-                100
             ]
         },
         {
@@ -2697,6 +2594,109 @@ var _card = [
             "SP": 1,
             "Icon": "UI_Gcg_CardFace_Char_Enemy_Pylon",
             "K": [
+                100
+            ]
+        },
+        {
+            "_id": 4307,
+            "Name": "용암철갑 제왕",
+            "Tag": [
+                "GCG_TAG_ELEMENT_PYRO",
+                "GCG_TAG_WEAPON_NONE",
+                "GCG_TAG_CAMP_MONSTER"
+            ],
+            "Skills": [
+                23041,
+                23042,
+                23049,
+                23044,
+                23046,
+                23047
+            ],
+            "HP": 24,
+            "SP": 2,
+            "Icon": "UI_Gcg_CardFace_Char_Monster_HermitCrabPrimo",
+            "K": [
+                100,
+                5,
+                6,
+                103,
+                53
+            ]
+        },
+        {
+            "_id": 4306,
+            "Name": "용암철갑 제왕",
+            "Tag": [
+                "GCG_TAG_ELEMENT_PYRO",
+                "GCG_TAG_WEAPON_NONE",
+                "GCG_TAG_CAMP_MONSTER"
+            ],
+            "Skills": [
+                23041,
+                23042,
+                23048,
+                23044,
+                23046,
+                23047
+            ],
+            "HP": 15,
+            "SP": 2,
+            "Icon": "UI_Gcg_CardFace_Char_Monster_HermitCrabPrimo",
+            "K": [
+                100,
+                5,
+                6,
+                103,
+                53
+            ]
+        },
+        {
+            "_id": 4206,
+            "Name": "심연 사도 · 격류",
+            "Tag": [
+                "GCG_TAG_ELEMENT_HYDRO",
+                "GCG_TAG_WEAPON_NONE",
+                "GCG_TAG_CAMP_MONSTER"
+            ],
+            "Skills": [
+                22031,
+                22032,
+                22033,
+                22034,
+                22035,
+                22036,
+                22037,
+                22038
+            ],
+            "HP": 6,
+            "SP": 2,
+            "Icon": "UI_Gcg_CardFace_Char_Monster_InvokerHeraldWater",
+            "K": [
+                100,
+                53,
+                102
+            ]
+        },
+        {
+            "_id": 3410,
+            "Name": "번개 츄츄 샤먼",
+            "Tag": [
+                "GCG_TAG_ELEMENT_ELECTRO",
+                "GCG_TAG_WEAPON_NONE",
+                "GCG_TAG_CAMP_MONSTER",
+                "GCG_TAG_CAMP_HILICHURL"
+            ],
+            "Skills": [
+                34101,
+                34102,
+                34103
+            ],
+            "HP": 4,
+            "SP": 2,
+            "Icon": "UI_Gcg_CardFace_Char_Enemy_ShamanElectric",
+            "K": [
+                104,
                 100
             ]
         },
@@ -4943,38 +4943,6 @@ var _card = [
             ]
         },
         {
-            "_id": 322025,
-            "Name": "흰 장갑과 어부",
-            "Desc": "<color style='color:#FFFFFFFF'>종료 단계: </color><color style='color:#FFFFFFFF'>「청소 작업」</color>을 1장 생성하고, 해당 카드를 아군 카드 덱 상단의 카드 5장 중에 랜덤으로 넣는다. 만약 해당 카드의 남은 <color style='color:#FFFFFFFF'>사용 가능 횟수</color>가 1회인 경우, 카드 1장을 드로우한다.<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>사용 가능 횟수</color>: 2</color>",
-            "Tag": [
-                "GCG_TAG_ALLY"
-            ],
-            "Icon": "UI_Gcg_CardFace_Assist_NPC_Baishoutao",
-            "Cost": {},
-            "C": [],
-            "K": [
-                2002,
-                3
-            ]
-        },
-        {
-            "_id": 322024,
-            "Name": "타로마루",
-            "Desc": "<color style='color:#FFFFFFFF'>필드 입장 시: </color><color style='color:#FFFFFFFF'>타로마루의 저금</color>을 3장 생성하고, 아군 카드 덱에 균일하게 넣는다.<br><color style='color:#FFFFFFFF'>아군이 타로마루의 저금을 2장 사용 후:</color> 해당 카드를 버리고 <color style='color:#FFFFFFFF'>분노한 타로마루</color>를 소환한다.",
-            "Tag": [
-                "GCG_TAG_ALLY"
-            ],
-            "Icon": "UI_Gcg_CardFace_Assist_NPC_Taroumaru",
-            "Cost": {
-                "GCG_COST_DICE_VOID": 2
-            },
-            "C": [],
-            "K": [
-                2001,
-                1021
-            ]
-        },
-        {
             "_id": 321021,
             "Name": "중앙 실험실 유적KR0M",
             "Desc": "<color style='color:#FFFFFFFF'>아군이 <color style='color:#FFFFFFFF'>버리기</color>KR0H 또는 <color style='color:#FFFFFFFF'>조정</color>KR0H 카드를 1장 사용한 후: </color>해당 카드에 <color style='color:#FFFFFFFF'>「실험 진행도」</color>를 1pt 누적한다. <color style='color:#FFFFFFFF'>「실험 진행도」</color>가 3pt, 6pt, 9pt에 도달할 때마다 만능 원소 주사위를 1개 획득한다. 그 후 <color style='color:#FFFFFFFF'>「실험 진행도」</color>가 9pt 이상일 경우 해당 카드를 버린다.KR0M",
@@ -5003,23 +4971,6 @@ var _card = [
             "C": [],
             "K": [
                 2004
-            ]
-        },
-        {
-            "_id": 321019,
-            "Name": "세이라이섬",
-            "Desc": "<color style='color:#FFFFFFFF'>임의 진영의 캐릭터가 치유를 받은 후: </color>해당 캐릭터에게 <color style='color:#FFFFFFFF'>아득한 뇌폭</color>을 부착한다. (종료 단계에 관통 피해를 2pt 받는다. 1회 사용 가능)<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>지속 턴</color>: 2</color>",
-            "Tag": [
-                "GCG_TAG_PLACE"
-            ],
-            "Icon": "UI_Gcg_CardFace_Assist_Location_Qinglaidao",
-            "Cost": {
-                "GCG_COST_DICE_SAME": 1
-            },
-            "C": [],
-            "K": [
-                1025,
-                4
             ]
         },
         {
@@ -5058,30 +5009,6 @@ var _card = [
             "_id": 423052,
             "Name": "노련한 부적술 · 극한 싸움KR0M",
             "Desc": "아군 핸드 카드가 1장 이하일 경우 아군 캐릭터가 주는 피해+2ptKR0M",
-            "Tag": [],
-            "Icon": "",
-            "Cost": {},
-            "C": [],
-            "K": []
-        },
-        {
-            "_id": 423051,
-            "Name": "노련한 부적술 · 공중 지원군",
-            "Desc": "<color style='color:#FFFFFFFF'>아군이 「캐릭터 교체」 행동 진행 시:</color> 이번 교체를 「<color style='color:#FFFFFFFF'>전투 행동</color>」이 아닌 「<color style='color:#FFFFFFFF'>빠른 행동</color>」으로 간주한다.<br><color style='color:#FFFFFFFF'>아군이 <color style='color:#FFFFFFFF'>낙하 공격</color> 시: </color>주는 피해+2pt",
-            "Tag": [],
-            "Icon": "",
-            "Cost": {},
-            "C": [],
-            "K": [
-                2,
-                1,
-                52
-            ]
-        },
-        {
-            "_id": 423050,
-            "Name": "노련한 부적술 · 고양된 반격",
-            "Desc": "<color style='color:#FFFFFFFF'>아군 캐릭터가 치유를 받은 후:</color> 해당 캐릭터가 다음번에 주는 피해+2pt",
             "Tag": [],
             "Icon": "",
             "Cost": {},
@@ -5178,34 +5105,6 @@ var _card = [
             "C": [],
             "K": [
                 6
-            ]
-        },
-        {
-            "_id": 422048,
-            "Name": "지맥 이상 · 착갑 전투",
-            "Desc": "상대 출전 캐릭터가 [b]4007[a]<color style='color:#FFFFFFFF'>보호막</color> 상태 또는 [b]4007[a]<color style='color:#FFFFFFFF'>보호막</color> 출전 상태의 보호를 받지 않으면 아군 캐릭터가 주는 피해+2pt<br><color style='color:#FFFFFFFF'>아군 캐릭터가 처치될 시: </color>상대 출전 캐릭터가 [b]4007[a]<color style='color:#FFFFFFFF'>보호막</color> 상태 또는 [b]4007[a]<color style='color:#FFFFFFFF'>보호막</color> 출전 상태의 보호를 받지 않으면 모든 상대 캐릭터에게 <color style='color:#FFFFFFFF'>관통 피해</color>를 2pt 준다.",
-            "Tag": [],
-            "Icon": "",
-            "Cost": {},
-            "C": [],
-            "K": [
-                6,
-                5
-            ]
-        },
-        {
-            "_id": 422047,
-            "Name": "지맥 이상 · 사전 전략",
-            "Desc": "<color style='color:#FFFFFFFF'>행동 단계 시작 시: </color>모든 아군 캐릭터에게 <color style='color:#FFFFFFFF'>기세 회복</color>을 부착한다. (다음에 처치될 시 <color style='color:#FFFFFFFF'>처치 면역</color> 및 HP를 4pt 회복)<br><color style='color:#FFFFFFFF'>기세 회복 효과 발동 시: </color>상대가 <color style='color:#FFFFFFFF'>[b]1111[a]만능 원소</color>를 1개 획득한다.",
-            "Tag": [],
-            "Icon": "",
-            "Cost": {},
-            "C": [
-                402024
-            ],
-            "K": [
-                54,
-                411
             ]
         },
         {
@@ -5312,6 +5211,38 @@ var _card = [
             },
             "C": [],
             "K": []
+        },
+        {
+            "_id": 322025,
+            "Name": "흰 장갑과 어부",
+            "Desc": "<color style='color:#FFFFFFFF'>종료 단계: </color><color style='color:#FFFFFFFF'>「청소 작업」</color>을 1장 생성하고, 해당 카드를 아군 카드 덱 상단의 카드 5장 중에 랜덤으로 넣는다. 만약 해당 카드의 남은 <color style='color:#FFFFFFFF'>사용 가능 횟수</color>가 1회인 경우, 카드 1장을 드로우한다.<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>사용 가능 횟수</color>: 2</color>",
+            "Tag": [
+                "GCG_TAG_ALLY"
+            ],
+            "Icon": "UI_Gcg_CardFace_Assist_NPC_Baishoutao",
+            "Cost": {},
+            "C": [],
+            "K": [
+                2002,
+                3
+            ]
+        },
+        {
+            "_id": 322024,
+            "Name": "타로마루",
+            "Desc": "<color style='color:#FFFFFFFF'>필드 입장 시: </color><color style='color:#FFFFFFFF'>타로마루의 저금</color>을 3장 생성하고, 아군 카드 덱에 균일하게 넣는다.<br><color style='color:#FFFFFFFF'>아군이 타로마루의 저금을 2장 사용 후:</color> 해당 카드를 버리고 <color style='color:#FFFFFFFF'>분노한 타로마루</color>를 소환한다.",
+            "Tag": [
+                "GCG_TAG_ALLY"
+            ],
+            "Icon": "UI_Gcg_CardFace_Assist_NPC_Taroumaru",
+            "Cost": {
+                "GCG_COST_DICE_VOID": 2
+            },
+            "C": [],
+            "K": [
+                2001,
+                1021
+            ]
         },
         {
             "_id": 322023,
@@ -5651,6 +5582,23 @@ var _card = [
             ]
         },
         {
+            "_id": 321019,
+            "Name": "세이라이섬",
+            "Desc": "<color style='color:#FFFFFFFF'>임의 진영의 캐릭터가 치유를 받은 후: </color>해당 캐릭터에게 <color style='color:#FFFFFFFF'>아득한 뇌폭</color>을 부착한다. (종료 단계에 관통 피해를 2pt 받는다. 1회 사용 가능)<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>지속 턴</color>: 2</color>",
+            "Tag": [
+                "GCG_TAG_PLACE"
+            ],
+            "Icon": "UI_Gcg_CardFace_Assist_Location_Qinglaidao",
+            "Cost": {
+                "GCG_COST_DICE_SAME": 1
+            },
+            "C": [],
+            "K": [
+                1025,
+                4
+            ]
+        },
+        {
             "_id": 321018,
             "Name": "메로피드 요새",
             "Desc": "<color style='color:#FFFFFFFF'>아군 출전 캐릭터가 피해 또는 치유를 받은 후:</color> 이 카드에 <color style='color:#FFFFFFFF'>「금지령」</color>을 1pt 누적한다. (최대 4pt까지 누적 가능)<br><color style='color:#FFFFFFFF'>행동 단계 시작 시:</color> 이 카드가 <color style='color:#FFFFFFFF'>「금지령」</color>을 4pt 보유한 경우, 4pt를 소모해 적 필드에 <color style='color:#FFFFFFFF'>엄격한 금지령</color>을 생성한다. (이번 턴에 사용한 이벤트 카드 1장 무효화)",
@@ -5922,6 +5870,30 @@ var _card = [
             "K": [
                 3
             ]
+        },
+        {
+            "_id": 423051,
+            "Name": "노련한 부적술 · 공중 지원군",
+            "Desc": "<color style='color:#FFFFFFFF'>아군이 「캐릭터 교체」 행동 진행 시:</color> 이번 교체를 「<color style='color:#FFFFFFFF'>전투 행동</color>」이 아닌 「<color style='color:#FFFFFFFF'>빠른 행동</color>」으로 간주한다.<br><color style='color:#FFFFFFFF'>아군이 <color style='color:#FFFFFFFF'>낙하 공격</color> 시: </color>주는 피해+2pt",
+            "Tag": [],
+            "Icon": "",
+            "Cost": {},
+            "C": [],
+            "K": [
+                2,
+                1,
+                52
+            ]
+        },
+        {
+            "_id": 423050,
+            "Name": "노련한 부적술 · 고양된 반격",
+            "Desc": "<color style='color:#FFFFFFFF'>아군 캐릭터가 치유를 받은 후:</color> 해당 캐릭터가 다음번에 주는 피해+2pt",
+            "Tag": [],
+            "Icon": "",
+            "Cost": {},
+            "C": [],
+            "K": []
         },
         {
             "_id": 423049,
@@ -6494,6 +6466,34 @@ var _card = [
             "C": [],
             "K": [
                 3
+            ]
+        },
+        {
+            "_id": 422048,
+            "Name": "지맥 이상 · 착갑 전투",
+            "Desc": "상대 출전 캐릭터가 [b]4007[a]<color style='color:#FFFFFFFF'>보호막</color> 상태 또는 [b]4007[a]<color style='color:#FFFFFFFF'>보호막</color> 출전 상태의 보호를 받지 않으면 아군 캐릭터가 주는 피해+2pt<br><color style='color:#FFFFFFFF'>아군 캐릭터가 처치될 시: </color>상대 출전 캐릭터가 [b]4007[a]<color style='color:#FFFFFFFF'>보호막</color> 상태 또는 [b]4007[a]<color style='color:#FFFFFFFF'>보호막</color> 출전 상태의 보호를 받지 않으면 모든 상대 캐릭터에게 <color style='color:#FFFFFFFF'>관통 피해</color>를 2pt 준다.",
+            "Tag": [],
+            "Icon": "",
+            "Cost": {},
+            "C": [],
+            "K": [
+                6,
+                5
+            ]
+        },
+        {
+            "_id": 422047,
+            "Name": "지맥 이상 · 사전 전략",
+            "Desc": "<color style='color:#FFFFFFFF'>행동 단계 시작 시: </color>모든 아군 캐릭터에게 <color style='color:#FFFFFFFF'>기세 회복</color>을 부착한다. (다음에 처치될 시 <color style='color:#FFFFFFFF'>처치 면역</color> 및 HP를 4pt 회복)<br><color style='color:#FFFFFFFF'>기세 회복 효과 발동 시: </color>상대가 <color style='color:#FFFFFFFF'>[b]1111[a]만능 원소</color>를 1개 획득한다.",
+            "Tag": [],
+            "Icon": "",
+            "Cost": {},
+            "C": [
+                402024
+            ],
+            "K": [
+                54,
+                411
             ]
         },
         {
@@ -7231,22 +7231,6 @@ var _card = [
             ]
         },
         {
-            "_id": 312027,
-            "Name": "자수정 화관",
-            "Desc": "<color style='color:#FFFFFFFF'>부착 캐릭터가 출전 캐릭터일 때 상대가 [b]2107[a]<color style='color:#7EC236FF'>풀 원소 피해</color>를 받은 후:</color> <color style='color:#FFFFFFFF'>「화관 수정」</color>을 1pt 누적한다. <color style='color:#FFFFFFFF'>「화관 수정」</color>이 아군 핸드 카드 수 이상일 경우, 랜덤으로 일반 원소 주사위를 1개 생성한다.<br>(턴당 최대 2개 생성)<br>(캐릭터는 「[b]3004[a]성유물」을 1개만 장착할 수 있다)",
-            "Tag": [
-                "GCG_TAG_ARTIFACT"
-            ],
-            "Icon": "UI_Gcg_CardFace_Modify_Artifact_Zijinghuaguan",
-            "Cost": {
-                "GCG_COST_DICE_SAME": 1
-            },
-            "C": [],
-            "K": [
-                107
-            ]
-        },
-        {
             "_id": 312026,
             "Name": "황금 극단",
             "Desc": "<color style='color:#FFFFFFFF'>종료 단계: </color>부착 캐릭터가 대기 중일 경우, 이 카드에 <color style='color:#FFFFFFFF'>「보수」</color>를 2pt 누적한다.(최대 4pt 누적)<br><color style='color:#FFFFFFFF'>캐릭터에게 「[b]3006[a]특성」을 사용하거나 캐릭터가 「원소전투 스킬」 사용 시:</color> 이 카드의 <color style='color:#FFFFFFFF'>「보수」</color>를 소모하고 1pt당 원소 주사위 소모 개수-1.<br>(캐릭터는 「[b]3004[a]성유물」을 최대 1개만 장착할 수 있다)",
@@ -7289,23 +7273,6 @@ var _card = [
             "C": [],
             "K": [
                 309
-            ]
-        },
-        {
-            "_id": 311408,
-            "Name": "공의의 보상",
-            "Desc": "<color style='color:#FFFFFFFF'>캐릭터가 「원소폭발」로 주는 피해+2pt</color><br><color style='color:#FFFFFFFF'>아군 출전 캐릭터가 피해 또는 치유를 받은 후:</color> <color style='color:#FFFFFFFF'>「공의의 원칙」</color>을 1pt 누적한다. 해당 카드가 <color style='color:#FFFFFFFF'>「공의의 원칙」</color> 3pt를 누적하면, <color style='color:#FFFFFFFF'>「공의의 원칙」</color> 3pt를 소모하고 캐릭터가 <color style='color:#FFFFFFFF'>[b]1110[a]원소 에너지</color>를 1pt 획득한다.<br>(<color style='color:#FFFFFFFF'>「[b]3204[a]장병기」 캐릭터</color>만 장착 가능. 캐릭터는 「[b]3003[a]무기」를 1개만 장착할 수 있다)",
-            "Tag": [
-                "GCG_TAG_WEAPON",
-                "GCG_TAG_WEAPON_POLE"
-            ],
-            "Icon": "UI_Gcg_CardFace_Modify_Weapon_Gongyichoubao",
-            "Cost": {
-                "GCG_COST_DICE_SAME": 2
-            },
-            "C": [],
-            "K": [
-                310
             ]
         },
         {
@@ -7405,24 +7372,6 @@ var _card = [
             "K": []
         },
         {
-            "_id": 223041,
-            "Name": "용암철갑",
-            "Desc": "<color style='color:#FFFFFFFF'>필드 입장 시: </color>해당 카드를 장착한 <color style='color:#FFFFFFFF'>용암철갑 제왕</color>에게 <color style='color:#FF9999FF'>[b]2103[a]불 원소 부착</color> 효과를 준다.<br>아군이 <color style='color:#FFFFFFFF'>중갑 게딱지</color> 이외의 [b]4007[a]<color style='color:#FFFFFFFF'>보호막</color> 상태 또는 [b]4007[a]<color style='color:#FFFFFFFF'>보호막</color> 출전 상태가 제거된 후: 해당 카드를 장착한 용암철갑 제왕에게 <color style='color:#FFFFFFFF'>중갑 게딱지</color> 2스택이 부착된다. (턴당 1회)<br>(카드 덱에 용암철갑 제왕이 있어야만 카드 덱에 추가 가능)",
-            "Tag": [
-                "GCG_TAG_TALENT"
-            ],
-            "Icon": "UI_Gcg_CardFace_Modify_Talent_HermitCrabPrimo",
-            "Cost": {
-                "GCG_COST_DICE_PYRO": 1
-            },
-            "C": [],
-            "K": [
-                203,
-                1023,
-                6
-            ]
-        },
-        {
             "_id": 222041,
             "Name": "빛을 삼키는 고래KR0M",
             "Desc": "<color style='color:#FFFFFFFF'>전투 행동</color>: 아군 출전 캐릭터가 <color style='color:#FFFFFFFF'>별을 삼킨 고래</color>일 때 이 카드를 장착할 수 있다.<br>별을 삼킨 고래가 이 카드를 장착 후 즉시 <color style='color:#FFD780FF'>쏟아치는 유성우KR0H</color>를 1회 사용한다.<br>이 카드를 장착한 별을 삼킨 고래가 <color style='color:#FFFFFFFF'>쏟아치는 유성우KR0H</color>의 <color style='color:#FFFFFFFF'>버리기</color>KR0H 카드 1장을 사용 후: 해당 캐릭터의 핸드 카드 원소 주사위 코스트의 점수만큼 치유한다. (턴당 1회)<br>(카드 덱에 별을 삼킨 고래가 있어야만 카드 덱에 추가할 수 있다)KR0M",
@@ -7438,24 +7387,6 @@ var _card = [
             "K": [
                 1,
                 56
-            ]
-        },
-        {
-            "_id": 222031,
-            "Name": "솟구치는 암류",
-            "Desc": "<color style='color:#FFFFFFFF'>필드 입장 시: </color>해당 카드를 장착한 <color style='color:#FFFFFFFF'>심연 사도 · 격류</color>가 이미 <color style='color:#FFFFFFFF'>물의 신생</color>을 발동했을 경우, 상대 필드에 <color style='color:#FFFFFFFF'>암류의 저주</color>를 생성한다.<br>해당 카드를 장착한 심연 사도 · 격류가 처치되거나 <color style='color:#FFFFFFFF'>물의 신생</color>이 발동될 시: 상대 필드에 <color style='color:#FFFFFFFF'>암류의 저주</color>를 생성한다.<br>(카드 덱에 심연 사도 · 격류가 있어야만 카드 덱에 추가 가능)",
-            "Tag": [
-                "GCG_TAG_TALENT"
-            ],
-            "Icon": "UI_Gcg_CardFace_Modify_Talent_InvokerHeraldWater",
-            "Cost": {
-                "GCG_COST_DICE_HYDRO": 1
-            },
-            "C": [
-                122031
-            ],
-            "K": [
-                1022
             ]
         },
         {
@@ -7494,45 +7425,6 @@ var _card = [
             "C": [
                 116073
             ],
-            "K": [
-                1
-            ]
-        },
-        {
-            "_id": 215091,
-            "Name": "진리로 통하는 길",
-            "Desc": "<color style='color:#FFFFFFFF'>전투 행동</color>：아군 출전 캐릭터가 <color style='color:#FFFFFFFF'>파루잔</color>일 때 해당 카드를 장착할 수 있다.<br>파루잔이 해당 카드를 장착하면 즉시 <color style='color:#FFD780FF'>바람의 비밀 통로</color>를 1회 사용한다.<br>해당 카드를 장착한 파루잔이 생성한 <color style='color:#FFFFFFFF'>빛나는 다방면체</color>가 필드 입장 및 행동 단계 시작 시: <color style='color:#80FFD7FF'>[b]1105[a]바람 원소</color>를 1개 생성한다.<br>(카드 덱에 파루잔이 있어야만 카드 덱에 추가 가능)",
-            "Tag": [
-                "GCG_TAG_TALENT",
-                "GCG_TAG_SLOWLY"
-            ],
-            "Icon": "UI_Gcg_CardFace_Modify_Talent_Faruzan",
-            "Cost": {
-                "GCG_COST_DICE_ANEMO": 3,
-                "GCG_COST_ENERGY": 2
-            },
-            "C": [
-                115093
-            ],
-            "K": [
-                1,
-                305
-            ]
-        },
-        {
-            "_id": 214111,
-            "Name": "나약을 떨쳐내는 마음",
-            "Desc": "<color style='color:#FFFFFFFF'>전투 행동</color>：아군 출전 캐릭터가 <color style='color:#FFFFFFFF'>쿠키 시노부</color>일 때 해당 카드를 장착할 수 있다.<br>쿠키 시노부가 해당 카드를 장착하면 즉시 <color style='color:#FFD780FF'>교에 나루카미 카리야마 의식</color>을 1회 사용한다.<br>해당 카드를 장착한 쿠키 시노부가 처치될 시: 해당 캐릭터가 처치에 면역되고 HP를 1pt 회복한다. (턴당 1회)<br>해당 카드를 장착한 쿠키 시노부의 HP가 5pt 이하일 경우 해당 캐릭터가 주는 피해+1pt<br>(카드 덱에 쿠키 시노부가 있어야만 카드 덱에 추가 가능)",
-            "Tag": [
-                "GCG_TAG_TALENT",
-                "GCG_TAG_SLOWLY"
-            ],
-            "Icon": "UI_Gcg_CardFace_Modify_Talent_Shinobu",
-            "Cost": {
-                "GCG_COST_DICE_ELECTRO": 3,
-                "GCG_COST_ENERGY": 2
-            },
-            "C": [],
             "K": [
                 1
             ]
@@ -7786,6 +7678,22 @@ var _card = [
             },
             "C": [],
             "K": []
+        },
+        {
+            "_id": 312027,
+            "Name": "자수정 화관",
+            "Desc": "<color style='color:#FFFFFFFF'>부착 캐릭터가 출전 캐릭터일 때 상대가 [b]2107[a]<color style='color:#7EC236FF'>풀 원소 피해</color>를 받은 후:</color> <color style='color:#FFFFFFFF'>「화관 수정」</color>을 1pt 누적한다. <color style='color:#FFFFFFFF'>「화관 수정」</color>이 아군 핸드 카드 수 이상일 경우, 랜덤으로 일반 원소 주사위를 1개 생성한다.<br>(턴당 최대 2개 생성)<br>(캐릭터는 「[b]3004[a]성유물」을 1개만 장착할 수 있다)",
+            "Tag": [
+                "GCG_TAG_ARTIFACT"
+            ],
+            "Icon": "UI_Gcg_CardFace_Modify_Artifact_Zijinghuaguan",
+            "Cost": {
+                "GCG_COST_DICE_SAME": 1
+            },
+            "C": [],
+            "K": [
+                107
+            ]
         },
         {
             "_id": 312025,
@@ -8241,6 +8149,23 @@ var _card = [
             },
             "C": [],
             "K": []
+        },
+        {
+            "_id": 311408,
+            "Name": "공의의 보상",
+            "Desc": "<color style='color:#FFFFFFFF'>캐릭터가 「원소폭발」로 주는 피해+2pt</color><br><color style='color:#FFFFFFFF'>아군 출전 캐릭터가 피해 또는 치유를 받은 후:</color> <color style='color:#FFFFFFFF'>「공의의 원칙」</color>을 1pt 누적한다. 해당 카드가 <color style='color:#FFFFFFFF'>「공의의 원칙」</color> 3pt를 누적하면, <color style='color:#FFFFFFFF'>「공의의 원칙」</color> 3pt를 소모하고 캐릭터가 <color style='color:#FFFFFFFF'>[b]1110[a]원소 에너지</color>를 1pt 획득한다.<br>(<color style='color:#FFFFFFFF'>「[b]3204[a]장병기」 캐릭터</color>만 장착 가능. 캐릭터는 「[b]3003[a]무기」를 1개만 장착할 수 있다)",
+            "Tag": [
+                "GCG_TAG_WEAPON",
+                "GCG_TAG_WEAPON_POLE"
+            ],
+            "Icon": "UI_Gcg_CardFace_Modify_Weapon_Gongyichoubao",
+            "Cost": {
+                "GCG_COST_DICE_SAME": 2
+            },
+            "C": [],
+            "K": [
+                310
+            ]
         },
         {
             "_id": 311407,
@@ -8793,6 +8718,24 @@ var _card = [
             ]
         },
         {
+            "_id": 223041,
+            "Name": "용암철갑",
+            "Desc": "<color style='color:#FFFFFFFF'>필드 입장 시: </color>해당 카드를 장착한 <color style='color:#FFFFFFFF'>용암철갑 제왕</color>에게 <color style='color:#FF9999FF'>[b]2103[a]불 원소 부착</color> 효과를 준다.<br>아군이 <color style='color:#FFFFFFFF'>중갑 게딱지</color> 이외의 [b]4007[a]<color style='color:#FFFFFFFF'>보호막</color> 상태 또는 [b]4007[a]<color style='color:#FFFFFFFF'>보호막</color> 출전 상태가 제거된 후: 해당 카드를 장착한 용암철갑 제왕에게 <color style='color:#FFFFFFFF'>중갑 게딱지</color> 2스택이 부착된다. (턴당 1회)<br>(카드 덱에 용암철갑 제왕이 있어야만 카드 덱에 추가 가능)",
+            "Tag": [
+                "GCG_TAG_TALENT"
+            ],
+            "Icon": "UI_Gcg_CardFace_Modify_Talent_HermitCrabPrimo",
+            "Cost": {
+                "GCG_COST_DICE_PYRO": 1
+            },
+            "C": [],
+            "K": [
+                203,
+                1023,
+                6
+            ]
+        },
+        {
             "_id": 223031,
             "Name": "전갈의 큰 재앙",
             "Desc": "<color style='color:#FFFFFFFF'>전투 행동</color>: 아군 출전 캐릭터가 <color style='color:#FFFFFFFF'>도금 여단 · 모래의 이야기꾼</color>일 때 해당 카드를 장착할 수 있다.<br>도금 여단 · 모래의 이야기꾼이 해당 카드를 장착하면 즉시 <color style='color:#FFD780FF'>악령 소생 · 마의 화염 전갈</color>을 1회 사용한다.<br>해당 카드를 장착한 도금 여단 · 모래의 이야기꾼이 생성한 <color style='color:#FFFFFFFF'>악령 · 마의 화염 전갈</color>은 도금 여단 · 모래의 이야기꾼이 <color style='color:#FFFFFFFF'>「일반 공격」</color> 또는 <color style='color:#FFFFFFFF'>「원소전투 스킬」</color>을 사용한 턴에 주는 피해가 1pt 증가한다.<br><color style='color:#FFFFFFFF'>악령 · 마의 화염 전갈</color>의 피해 감소 효과가 턴당 최대 2회로 변경된다.<br>(카드 덱에 도금 여단 · 모래의 이야기꾼이 있어야만 카드 덱에 추가 가능)",
@@ -8850,6 +8793,24 @@ var _card = [
                 3,
                 100,
                 103
+            ]
+        },
+        {
+            "_id": 222031,
+            "Name": "솟구치는 암류",
+            "Desc": "<color style='color:#FFFFFFFF'>필드 입장 시: </color>해당 카드를 장착한 <color style='color:#FFFFFFFF'>심연 사도 · 격류</color>가 이미 <color style='color:#FFFFFFFF'>물의 신생</color>을 발동했을 경우, 상대 필드에 <color style='color:#FFFFFFFF'>암류의 저주</color>를 생성한다.<br>해당 카드를 장착한 심연 사도 · 격류가 처치되거나 <color style='color:#FFFFFFFF'>물의 신생</color>이 발동될 시: 상대 필드에 <color style='color:#FFFFFFFF'>암류의 저주</color>를 생성한다.<br>(카드 덱에 심연 사도 · 격류가 있어야만 카드 덱에 추가 가능)",
+            "Tag": [
+                "GCG_TAG_TALENT"
+            ],
+            "Icon": "UI_Gcg_CardFace_Modify_Talent_InvokerHeraldWater",
+            "Cost": {
+                "GCG_COST_DICE_HYDRO": 1
+            },
+            "C": [
+                122031
+            ],
+            "K": [
+                1022
             ]
         },
         {
@@ -9208,6 +9169,27 @@ var _card = [
             ]
         },
         {
+            "_id": 215091,
+            "Name": "진리로 통하는 길",
+            "Desc": "<color style='color:#FFFFFFFF'>전투 행동</color>：아군 출전 캐릭터가 <color style='color:#FFFFFFFF'>파루잔</color>일 때 해당 카드를 장착할 수 있다.<br>파루잔이 해당 카드를 장착하면 즉시 <color style='color:#FFD780FF'>바람의 비밀 통로</color>를 1회 사용한다.<br>해당 카드를 장착한 파루잔이 생성한 <color style='color:#FFFFFFFF'>빛나는 다방면체</color>가 필드 입장 및 행동 단계 시작 시: <color style='color:#80FFD7FF'>[b]1105[a]바람 원소</color>를 1개 생성한다.<br>(카드 덱에 파루잔이 있어야만 카드 덱에 추가 가능)",
+            "Tag": [
+                "GCG_TAG_TALENT",
+                "GCG_TAG_SLOWLY"
+            ],
+            "Icon": "UI_Gcg_CardFace_Modify_Talent_Faruzan",
+            "Cost": {
+                "GCG_COST_DICE_ANEMO": 3,
+                "GCG_COST_ENERGY": 2
+            },
+            "C": [
+                115093
+            ],
+            "K": [
+                1,
+                305
+            ]
+        },
+        {
             "_id": 215081,
             "Name": "서늘한 그림자 검",
             "Desc": "<color style='color:#FFFFFFFF'>전투 행동</color>: 아군 출전 캐릭터가 <color style='color:#FFFFFFFF'>리넷</color>일 때 해당 카드를 장착할 수 있다.<br>리넷이 해당 카드를 장착하면 즉시 <color style='color:#FFD780FF'>그림자 은신술</color>을 1회 사용한다.<br>해당 카드를 장착한 리넷이 턴마다 두 번째로 <color style='color:#FFFFFFFF'>그림자 은신술</color> 사용 시: 피해+2pt 및 상대의 출전 캐릭터를 이전 캐릭터로 강제 교체한다.<br>(카드 덱에 리넷이 있어야만 카드 덱에 추가 가능)",
@@ -9356,6 +9338,24 @@ var _card = [
             "C": [
                 115011
             ],
+            "K": [
+                1
+            ]
+        },
+        {
+            "_id": 214111,
+            "Name": "나약을 떨쳐내는 마음",
+            "Desc": "<color style='color:#FFFFFFFF'>전투 행동</color>：아군 출전 캐릭터가 <color style='color:#FFFFFFFF'>쿠키 시노부</color>일 때 해당 카드를 장착할 수 있다.<br>쿠키 시노부가 해당 카드를 장착하면 즉시 <color style='color:#FFD780FF'>교에 나루카미 카리야마 의식</color>을 1회 사용한다.<br>해당 카드를 장착한 쿠키 시노부가 처치될 시: 해당 캐릭터가 처치에 면역되고 HP를 1pt 회복한다. (턴당 1회)<br>해당 카드를 장착한 쿠키 시노부의 HP가 5pt 이하일 경우 해당 캐릭터가 주는 피해+1pt<br>(카드 덱에 쿠키 시노부가 있어야만 카드 덱에 추가 가능)",
+            "Tag": [
+                "GCG_TAG_TALENT",
+                "GCG_TAG_SLOWLY"
+            ],
+            "Icon": "UI_Gcg_CardFace_Modify_Talent_Shinobu",
+            "Cost": {
+                "GCG_COST_DICE_ELECTRO": 3,
+                "GCG_COST_ENERGY": 2
+            },
+            "C": [],
             "K": [
                 1
             ]
@@ -10229,20 +10229,6 @@ var _card = [
             ]
         },
         {
-            "_id": 333015,
-            "Name": "알록달록 마카롱",
-            "Desc": "대상 캐릭터의 HP를 1pt 치유하고, 해당 캐릭터가 이후 4회의 피해를 받으면 다시 1pt 치유한다.<br>(각 캐릭터는 턴마다 「[b]3101[a]요리」를 최대 1회 섭취할 수 있다)",
-            "Tag": [
-                "GCG_TAG_FOOD"
-            ],
-            "Icon": "UI_Gcg_CardFace_Event_Food_Macarons",
-            "Cost": {
-                "GCG_COST_DICE_VOID": 2
-            },
-            "C": [],
-            "K": []
-        },
-        {
             "_id": 332032,
             "Name": "환상극 카운트다운: 3KR0M",
             "Desc": "아군의 모든 원소 주사위를 <color style='color:#FFFFFFFF'>[b]1111[a]만능 원소</color>로 전환하고 카드를 4장 드로우한다.<br><color style='color:#FFFFFFFF'>해당 카드가 핸드 카드 또는 카드 덱에서 <color style='color:#FFFFFFFF'>버리기</color>KR0H된 후: </color>원소 주사위 코스트가 해당 카드보다 1개 적은 「환상극 카운트다운」을 카드 덱 위에 배치한다.KR0M",
@@ -10255,20 +10241,6 @@ var _card = [
             "K": [
                 411,
                 56
-            ]
-        },
-        {
-            "_id": 332031,
-            "Name": "바다 보물 찾기",
-            "Desc": "<color style='color:#FFFFFFFF'>해저 보물</color>을 6장 생성하고, 아군 카드 덱에 랜덤으로 넣는다.",
-            "Tag": [],
-            "Icon": "UI_Gcg_CardFace_Event_Event_Xunbao",
-            "Cost": {
-                "GCG_COST_DICE_SAME": 1
-            },
-            "C": [],
-            "K": [
-                2003
             ]
         },
         {
@@ -10342,38 +10314,6 @@ var _card = [
             ]
         },
         {
-            "_id": 303230,
-            "Name": "해저 보물",
-            "Desc": "아군 출전 캐릭터의 HP를 1pt 치유하고, 랜덤으로 일반 원소 주사위를 1개 생성한다.",
-            "Tag": [],
-            "Icon": "UI_Gcg_CardFace_Summon_Xunbao",
-            "Cost": {},
-            "C": [],
-            "K": []
-        },
-        {
-            "_id": 302203,
-            "Name": "「청소 작업」",
-            "Desc": "아군 출전 캐릭터가 다음번에 주는 피해+1pt (중첩 가능, 최대 중첩수: +2)",
-            "Tag": [],
-            "Icon": "UI_Gcg_CardFace_Summon_Baishoutao",
-            "Cost": {},
-            "C": [],
-            "K": []
-        },
-        {
-            "_id": 302202,
-            "Name": "타로마루의 저금",
-            "Desc": "<color style='color:#FFFFFFFF'>[b]1111[a]만능 원소</color>를 1개 생성한다.",
-            "Tag": [],
-            "Icon": "UI_Gcg_CardFace_Summon_Taroumaru",
-            "Cost": {},
-            "C": [],
-            "K": [
-                411
-            ]
-        },
-        {
             "_id": 301020,
             "Name": "금단의 지식",
             "Desc": "이 카드를 사용하여 원소 조정을 할 수 없으며 턴당 「금단의 지식」을 최대 1장만 사용할 수 있다.<br>아군 출전 캐릭터에게 <color style='color:#FFFFFFFF'>관통 피해</color>를 1pt 주고 카드를 1장 드로우한다KR0H",
@@ -10428,12 +10368,16 @@ var _card = [
             ]
         },
         {
-            "_id": 88,
-            "Name": "",
-            "Desc": "",
-            "Tag": [],
-            "Icon": "",
-            "Cost": {},
+            "_id": 333015,
+            "Name": "알록달록 마카롱",
+            "Desc": "대상 캐릭터의 HP를 1pt 치유하고, 해당 캐릭터가 이후 4회의 피해를 받으면 다시 1pt 치유한다.<br>(각 캐릭터는 턴마다 「[b]3101[a]요리」를 최대 1회 섭취할 수 있다)",
+            "Tag": [
+                "GCG_TAG_FOOD"
+            ],
+            "Icon": "UI_Gcg_CardFace_Event_Food_Macarons",
+            "Cost": {
+                "GCG_COST_DICE_VOID": 2
+            },
             "C": [],
             "K": []
         },
@@ -10630,6 +10574,20 @@ var _card = [
             "Cost": {},
             "C": [],
             "K": []
+        },
+        {
+            "_id": 332031,
+            "Name": "바다 보물 찾기",
+            "Desc": "<color style='color:#FFFFFFFF'>해저 보물</color>을 6장 생성하고, 아군 카드 덱에 랜덤으로 넣는다.",
+            "Tag": [],
+            "Icon": "UI_Gcg_CardFace_Event_Event_Xunbao",
+            "Cost": {
+                "GCG_COST_DICE_SAME": 1
+            },
+            "C": [],
+            "K": [
+                2003
+            ]
         },
         {
             "_id": 332030,
@@ -11362,6 +11320,48 @@ var _card = [
             "K": [
                 1
             ]
+        },
+        {
+            "_id": 303230,
+            "Name": "해저 보물",
+            "Desc": "아군 출전 캐릭터의 HP를 1pt 치유하고, 랜덤으로 일반 원소 주사위를 1개 생성한다.",
+            "Tag": [],
+            "Icon": "UI_Gcg_CardFace_Summon_Xunbao",
+            "Cost": {},
+            "C": [],
+            "K": []
+        },
+        {
+            "_id": 302203,
+            "Name": "「청소 작업」",
+            "Desc": "아군 출전 캐릭터가 다음번에 주는 피해+1pt (중첩 가능, 최대 중첩수: +2)",
+            "Tag": [],
+            "Icon": "UI_Gcg_CardFace_Summon_Baishoutao",
+            "Cost": {},
+            "C": [],
+            "K": []
+        },
+        {
+            "_id": 302202,
+            "Name": "타로마루의 저금",
+            "Desc": "<color style='color:#FFFFFFFF'>[b]1111[a]만능 원소</color>를 1개 생성한다.",
+            "Tag": [],
+            "Icon": "UI_Gcg_CardFace_Summon_Taroumaru",
+            "Cost": {},
+            "C": [],
+            "K": [
+                411
+            ]
+        },
+        {
+            "_id": 88,
+            "Name": "",
+            "Desc": "",
+            "Tag": [],
+            "Icon": "",
+            "Cost": {},
+            "C": [],
+            "K": []
         }
     ],
     [
@@ -11586,17 +11586,17 @@ var _index = {
         "2702": 1,
         "2503": 2,
         "2405": 3,
-        "2304": 4,
-        "2204": 5,
-        "2203": 6,
-        "1708": 7,
-        "1607": 8,
-        "1509": 9,
-        "1411": 10,
-        "1312": 11,
-        "1212": 12,
-        "1211": 13,
-        "1111": 14,
+        "2204": 4,
+        "1708": 5,
+        "1607": 6,
+        "1312": 7,
+        "1212": 8,
+        "1211": 9,
+        "1111": 10,
+        "2304": 11,
+        "2203": 12,
+        "1509": 13,
+        "1411": 14,
         "2404": 15,
         "1707": 16,
         "1210": 17,
@@ -11684,18 +11684,18 @@ var _index = {
     "2": {
         "4706": 0,
         "4705": 1,
-        "4307": 2,
-        "4306": 3,
-        "4208": 4,
-        "4207": 5,
-        "4206": 6,
-        "3411": 7,
-        "3410": 8,
-        "3208": 9,
-        "3011": 10,
-        "3010": 11,
-        "3009": 12,
-        "3008": 13,
+        "4208": 2,
+        "4207": 3,
+        "3411": 4,
+        "3208": 5,
+        "3011": 6,
+        "3010": 7,
+        "3009": 8,
+        "3008": 9,
+        "4307": 10,
+        "4306": 11,
+        "4206": 12,
+        "3410": 13,
         "4408": 14,
         "3409": 15,
         "3108": 16,
@@ -11798,124 +11798,124 @@ var _index = {
     "3": {
         "323008": 0,
         "322026": 1,
-        "322025": 2,
-        "322024": 3,
-        "321021": 4,
-        "321020": 5,
-        "321019": 6,
-        "423055": 7,
-        "423054": 8,
-        "423053": 9,
-        "423052": 10,
-        "423051": 11,
-        "423050": 12,
-        "422056": 13,
-        "422055": 14,
-        "422054": 15,
-        "422053": 16,
-        "422052": 17,
-        "422051": 18,
-        "422050": 19,
-        "422049": 20,
-        "422048": 21,
-        "422047": 22,
-        "323007": 23,
-        "323006": 24,
-        "323005": 25,
-        "323004": 26,
-        "323003": 27,
-        "323002": 28,
-        "323001": 29,
-        "322023": 30,
-        "322022": 31,
-        "322021": 32,
-        "322020": 33,
-        "322019": 34,
-        "322018": 35,
-        "322017": 36,
-        "322016": 37,
-        "322015": 38,
-        "322014": 39,
-        "322013": 40,
-        "322012": 41,
-        "322011": 42,
-        "322010": 43,
-        "322009": 44,
-        "322008": 45,
-        "322007": 46,
-        "322006": 47,
-        "322005": 48,
-        "322004": 49,
-        "322003": 50,
-        "322002": 51,
-        "322001": 52,
-        "321018": 53,
-        "321017": 54,
-        "321016": 55,
-        "321015": 56,
-        "321014": 57,
-        "321013": 58,
-        "321012": 59,
-        "321011": 60,
-        "321010": 61,
-        "321009": 62,
-        "321008": 63,
-        "321007": 64,
-        "321006": 65,
-        "321005": 66,
-        "321004": 67,
-        "321003": 68,
-        "321002": 69,
-        "321001": 70,
-        "423049": 71,
-        "423048": 72,
-        "423047": 73,
-        "423046": 74,
-        "423045": 75,
-        "423044": 76,
-        "423043": 77,
-        "423042": 78,
-        "423041": 79,
-        "423040": 80,
-        "423039": 81,
-        "423038": 82,
-        "423037": 83,
-        "423036": 84,
-        "423035": 85,
-        "423034": 86,
-        "423033": 87,
-        "423032": 88,
-        "423031": 89,
-        "423030": 90,
-        "423029": 91,
-        "423028": 92,
-        "423027": 93,
-        "423026": 94,
-        "423025": 95,
-        "423024": 96,
-        "423023": 97,
-        "423022": 98,
-        "423021": 99,
-        "423020": 100,
-        "423019": 101,
-        "423018": 102,
-        "423017": 103,
-        "423016": 104,
-        "423015": 105,
-        "423014": 106,
-        "423013": 107,
-        "423012": 108,
-        "423011": 109,
-        "423010": 110,
-        "423009": 111,
-        "423008": 112,
-        "423007": 113,
-        "423006": 114,
-        "423005": 115,
-        "423004": 116,
-        "423003": 117,
-        "423002": 118,
-        "423001": 119,
+        "321021": 2,
+        "321020": 3,
+        "423055": 4,
+        "423054": 5,
+        "423053": 6,
+        "423052": 7,
+        "422056": 8,
+        "422055": 9,
+        "422054": 10,
+        "422053": 11,
+        "422052": 12,
+        "422051": 13,
+        "422050": 14,
+        "422049": 15,
+        "323007": 16,
+        "323006": 17,
+        "323005": 18,
+        "323004": 19,
+        "323003": 20,
+        "323002": 21,
+        "323001": 22,
+        "322025": 23,
+        "322024": 24,
+        "322023": 25,
+        "322022": 26,
+        "322021": 27,
+        "322020": 28,
+        "322019": 29,
+        "322018": 30,
+        "322017": 31,
+        "322016": 32,
+        "322015": 33,
+        "322014": 34,
+        "322013": 35,
+        "322012": 36,
+        "322011": 37,
+        "322010": 38,
+        "322009": 39,
+        "322008": 40,
+        "322007": 41,
+        "322006": 42,
+        "322005": 43,
+        "322004": 44,
+        "322003": 45,
+        "322002": 46,
+        "322001": 47,
+        "321019": 48,
+        "321018": 49,
+        "321017": 50,
+        "321016": 51,
+        "321015": 52,
+        "321014": 53,
+        "321013": 54,
+        "321012": 55,
+        "321011": 56,
+        "321010": 57,
+        "321009": 58,
+        "321008": 59,
+        "321007": 60,
+        "321006": 61,
+        "321005": 62,
+        "321004": 63,
+        "321003": 64,
+        "321002": 65,
+        "321001": 66,
+        "423051": 67,
+        "423050": 68,
+        "423049": 69,
+        "423048": 70,
+        "423047": 71,
+        "423046": 72,
+        "423045": 73,
+        "423044": 74,
+        "423043": 75,
+        "423042": 76,
+        "423041": 77,
+        "423040": 78,
+        "423039": 79,
+        "423038": 80,
+        "423037": 81,
+        "423036": 82,
+        "423035": 83,
+        "423034": 84,
+        "423033": 85,
+        "423032": 86,
+        "423031": 87,
+        "423030": 88,
+        "423029": 89,
+        "423028": 90,
+        "423027": 91,
+        "423026": 92,
+        "423025": 93,
+        "423024": 94,
+        "423023": 95,
+        "423022": 96,
+        "423021": 97,
+        "423020": 98,
+        "423019": 99,
+        "423018": 100,
+        "423017": 101,
+        "423016": 102,
+        "423015": 103,
+        "423014": 104,
+        "423013": 105,
+        "423012": 106,
+        "423011": 107,
+        "423010": 108,
+        "423009": 109,
+        "423008": 110,
+        "423007": 111,
+        "423006": 112,
+        "423005": 113,
+        "423004": 114,
+        "423003": 115,
+        "423002": 116,
+        "423001": 117,
+        "422048": 118,
+        "422047": 119,
         "422046": 120,
         "422045": 121,
         "422044": 122,
@@ -11979,135 +11979,135 @@ var _index = {
     "4": {
         "214031": 0,
         "312028": 1,
-        "312027": 2,
-        "312026": 3,
-        "312024": 4,
-        "311508": 5,
-        "311408": 6,
-        "311307": 7,
-        "311207": 8,
-        "311109": 9,
-        "227021": 10,
-        "225031": 11,
-        "224051": 12,
-        "223041": 13,
-        "222041": 14,
-        "222031": 15,
-        "217081": 16,
-        "216071": 17,
-        "215091": 18,
-        "214111": 19,
-        "213121": 20,
-        "212111": 21,
-        "211111": 22,
-        "312702": 23,
-        "312701": 24,
-        "312602": 25,
-        "312601": 26,
-        "312502": 27,
-        "312501": 28,
-        "312402": 29,
-        "312401": 30,
-        "312302": 31,
-        "312301": 32,
-        "312202": 33,
-        "312201": 34,
-        "312102": 35,
-        "312101": 36,
-        "312025": 37,
-        "312023": 38,
-        "312022": 39,
-        "312021": 40,
-        "312020": 41,
-        "312019": 42,
-        "312018": 43,
-        "312017": 44,
-        "312016": 45,
-        "312015": 46,
-        "312014": 47,
-        "312013": 48,
-        "312012": 49,
-        "312011": 50,
-        "312010": 51,
-        "312009": 52,
-        "312008": 53,
-        "312007": 54,
-        "312006": 55,
-        "312005": 56,
-        "312004": 57,
-        "312003": 58,
-        "312002": 59,
-        "312001": 60,
-        "311507": 61,
-        "311506": 62,
-        "311505": 63,
-        "311504": 64,
-        "311503": 65,
-        "311502": 66,
-        "311501": 67,
-        "311407": 68,
-        "311406": 69,
-        "311405": 70,
-        "311404": 71,
-        "311403": 72,
-        "311402": 73,
-        "311401": 74,
-        "311306": 75,
-        "311305": 76,
-        "311304": 77,
-        "311303": 78,
-        "311302": 79,
-        "311301": 80,
-        "311206": 81,
-        "311205": 82,
-        "311204": 83,
-        "311203": 84,
-        "311202": 85,
-        "311201": 86,
-        "311108": 87,
-        "311107": 88,
-        "311106": 89,
-        "311105": 90,
-        "311104": 91,
-        "311103": 92,
-        "311102": 93,
-        "311101": 94,
-        "227011": 95,
-        "226011": 96,
-        "225021": 97,
-        "225011": 98,
-        "224041": 99,
-        "224031": 100,
-        "224021": 101,
-        "223031": 102,
-        "223021": 103,
-        "223011": 104,
-        "222021": 105,
-        "222011": 106,
-        "221031": 107,
-        "221021": 108,
-        "221011": 109,
-        "217071": 110,
-        "217061": 111,
-        "217051": 112,
-        "217041": 113,
-        "217031": 114,
-        "217021": 115,
-        "217011": 116,
-        "216061": 117,
-        "216051": 118,
-        "216041": 119,
-        "216031": 120,
-        "216021": 121,
-        "216011": 122,
-        "215081": 123,
-        "215071": 124,
-        "215061": 125,
-        "215051": 126,
-        "215041": 127,
-        "215031": 128,
-        "215021": 129,
-        "215011": 130,
+        "312026": 2,
+        "312024": 3,
+        "311508": 4,
+        "311307": 5,
+        "311207": 6,
+        "311109": 7,
+        "227021": 8,
+        "225031": 9,
+        "224051": 10,
+        "222041": 11,
+        "217081": 12,
+        "216071": 13,
+        "213121": 14,
+        "212111": 15,
+        "211111": 16,
+        "312702": 17,
+        "312701": 18,
+        "312602": 19,
+        "312601": 20,
+        "312502": 21,
+        "312501": 22,
+        "312402": 23,
+        "312401": 24,
+        "312302": 25,
+        "312301": 26,
+        "312202": 27,
+        "312201": 28,
+        "312102": 29,
+        "312101": 30,
+        "312027": 31,
+        "312025": 32,
+        "312023": 33,
+        "312022": 34,
+        "312021": 35,
+        "312020": 36,
+        "312019": 37,
+        "312018": 38,
+        "312017": 39,
+        "312016": 40,
+        "312015": 41,
+        "312014": 42,
+        "312013": 43,
+        "312012": 44,
+        "312011": 45,
+        "312010": 46,
+        "312009": 47,
+        "312008": 48,
+        "312007": 49,
+        "312006": 50,
+        "312005": 51,
+        "312004": 52,
+        "312003": 53,
+        "312002": 54,
+        "312001": 55,
+        "311507": 56,
+        "311506": 57,
+        "311505": 58,
+        "311504": 59,
+        "311503": 60,
+        "311502": 61,
+        "311501": 62,
+        "311408": 63,
+        "311407": 64,
+        "311406": 65,
+        "311405": 66,
+        "311404": 67,
+        "311403": 68,
+        "311402": 69,
+        "311401": 70,
+        "311306": 71,
+        "311305": 72,
+        "311304": 73,
+        "311303": 74,
+        "311302": 75,
+        "311301": 76,
+        "311206": 77,
+        "311205": 78,
+        "311204": 79,
+        "311203": 80,
+        "311202": 81,
+        "311201": 82,
+        "311108": 83,
+        "311107": 84,
+        "311106": 85,
+        "311105": 86,
+        "311104": 87,
+        "311103": 88,
+        "311102": 89,
+        "311101": 90,
+        "227011": 91,
+        "226011": 92,
+        "225021": 93,
+        "225011": 94,
+        "224041": 95,
+        "224031": 96,
+        "224021": 97,
+        "223041": 98,
+        "223031": 99,
+        "223021": 100,
+        "223011": 101,
+        "222031": 102,
+        "222021": 103,
+        "222011": 104,
+        "221031": 105,
+        "221021": 106,
+        "221011": 107,
+        "217071": 108,
+        "217061": 109,
+        "217051": 110,
+        "217041": 111,
+        "217031": 112,
+        "217021": 113,
+        "217011": 114,
+        "216061": 115,
+        "216051": 116,
+        "216041": 117,
+        "216031": 118,
+        "216021": 119,
+        "216011": 120,
+        "215091": 121,
+        "215081": 122,
+        "215071": 123,
+        "215061": 124,
+        "215051": 125,
+        "215041": 126,
+        "215031": 127,
+        "215021": 128,
+        "215011": 129,
+        "214111": 130,
         "214101": 131,
         "214091": 132,
         "214081": 133,
@@ -12159,91 +12159,91 @@ var _index = {
     "5": {
         "332018": 0,
         "114031": 1,
-        "333015": 2,
-        "332032": 3,
-        "332031": 4,
-        "331805": 5,
-        "330008": 6,
-        "332035": 7,
-        "332034": 8,
-        "332033": 9,
-        "303230": 10,
-        "302203": 11,
-        "302202": 12,
-        "301020": 13,
-        "127021": 14,
-        "124051": 15,
-        "112113": 16,
-        "88": 17,
-        "333014": 18,
-        "333013": 19,
-        "333012": 20,
-        "333011": 21,
-        "333010": 22,
-        "333009": 23,
-        "333008": 24,
-        "333007": 25,
-        "333006": 26,
-        "333005": 27,
-        "333004": 28,
-        "333003": 29,
-        "333002": 30,
-        "333001": 31,
-        "332030": 32,
-        "332029": 33,
-        "332028": 34,
-        "332027": 35,
-        "332026": 36,
-        "332025": 37,
-        "332024": 38,
-        "332023": 39,
-        "332022": 40,
-        "332021": 41,
-        "332020": 42,
-        "332019": 43,
-        "332017": 44,
-        "332016": 45,
-        "332015": 46,
-        "332014": 47,
-        "332013": 48,
-        "332012": 49,
-        "332011": 50,
-        "332010": 51,
-        "332009": 52,
-        "332008": 53,
-        "332007": 54,
-        "332006": 55,
-        "332005": 56,
-        "332004": 57,
-        "332003": 58,
-        "332002": 59,
-        "332001": 60,
-        "331804": 61,
-        "331803": 62,
-        "331802": 63,
-        "331801": 64,
-        "331702": 65,
-        "331701": 66,
-        "331602": 67,
-        "331601": 68,
-        "331502": 69,
-        "331501": 70,
-        "331402": 71,
-        "331401": 72,
-        "331302": 73,
-        "331301": 74,
-        "331202": 75,
-        "331201": 76,
-        "331102": 77,
-        "331101": 78,
-        "330007": 79,
-        "330006": 80,
-        "330005": 81,
-        "330004": 82,
-        "330003": 83,
-        "330002": 84,
-        "330001": 85,
-        "226022": 86,
-        "224011": 87
+        "332032": 2,
+        "331805": 3,
+        "330008": 4,
+        "332035": 5,
+        "332034": 6,
+        "332033": 7,
+        "301020": 8,
+        "127021": 9,
+        "124051": 10,
+        "112113": 11,
+        "333015": 12,
+        "333014": 13,
+        "333013": 14,
+        "333012": 15,
+        "333011": 16,
+        "333010": 17,
+        "333009": 18,
+        "333008": 19,
+        "333007": 20,
+        "333006": 21,
+        "333005": 22,
+        "333004": 23,
+        "333003": 24,
+        "333002": 25,
+        "333001": 26,
+        "332031": 27,
+        "332030": 28,
+        "332029": 29,
+        "332028": 30,
+        "332027": 31,
+        "332026": 32,
+        "332025": 33,
+        "332024": 34,
+        "332023": 35,
+        "332022": 36,
+        "332021": 37,
+        "332020": 38,
+        "332019": 39,
+        "332017": 40,
+        "332016": 41,
+        "332015": 42,
+        "332014": 43,
+        "332013": 44,
+        "332012": 45,
+        "332011": 46,
+        "332010": 47,
+        "332009": 48,
+        "332008": 49,
+        "332007": 50,
+        "332006": 51,
+        "332005": 52,
+        "332004": 53,
+        "332003": 54,
+        "332002": 55,
+        "332001": 56,
+        "331804": 57,
+        "331803": 58,
+        "331802": 59,
+        "331801": 60,
+        "331702": 61,
+        "331701": 62,
+        "331602": 63,
+        "331601": 64,
+        "331502": 65,
+        "331501": 66,
+        "331402": 67,
+        "331401": 68,
+        "331302": 69,
+        "331301": 70,
+        "331202": 71,
+        "331201": 72,
+        "331102": 73,
+        "331101": 74,
+        "330007": 75,
+        "330006": 76,
+        "330005": 77,
+        "330004": 78,
+        "330003": 79,
+        "330002": 80,
+        "330001": 81,
+        "226022": 82,
+        "224011": 83,
+        "303230": 84,
+        "302203": 85,
+        "302202": 86,
+        "88": 87
     }
 }
