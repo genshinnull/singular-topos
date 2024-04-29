@@ -138,35 +138,35 @@ var _AvatarFetterConfig_ = {
                 "Title": "信頼について…",
                 "Content": "穢されるな、その時我は手加減しないぞ。<br>…無論、「お前」なら、揺るぎはしないだろうが。",
                 "Tips": [
-                    "好感度Lv.6後に解放"
+                    "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
                 "Title": "眠たさについて…",
                 "Content": "っ！？誰だ！…ん？我が立ったまま寝てたと？仙人を愚弄するか！",
                 "Tips": [
-                    "好感度Lv.6後に解放"
+                    "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
                 "Title": "海灯祭について…",
                 "Content": "海灯祭？また凡人が光るゴミを海に流す時期か…なぜこうも稚拙なのか。<br>ただ、お前が退屈しているというのなら、付き合ってやらんこともないぞ。",
                 "Tips": [
-                    "好感度Lv.6後に解放"
+                    "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
                 "Title": "「神の目」について · 欲望",
                 "Content": "「神の目」、欲望？ふんっ、凡人の基準で仙人を測るな。我に欲望などない。",
                 "Tips": [
-                    "好感度Lv.3後に解放"
+                    "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
                 "Title": "「神の目」について · 理由",
                 "Content": "隠すつもりはないが、欲望を他人に教えるべきではない。<br>人間も願い事を他人に教えたら叶わなくなるという習わしがあるじゃないか…ん？全然違う？",
                 "Tips": [
-                    "好感度Lv.5後に解放"
+                    "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
@@ -183,58 +183,58 @@ var _AvatarFetterConfig_ = {
                 "Title": "鍾離について…",
                 "Content": "うむ…質問だが、鍾離様は普段何を…ん？鳥の散歩？花見？骨董鑑賞？<br>そんなことして、一体どんな深意が…",
                 "Tips": [
-                    "好感度Lv.4後に解放",
-                    "シナリオ「迫る客星」をクリアする"
+                    "Unlocks at Friendship Lv. 4",
+                    "Complete \"A New Star Approaches\""
                 ]
             },
             {
                 "Title": "北斗について…",
                 "Content": "北斗か？彼女とは特に交流はないが、冥海の巨獣の件は事実だろう。「海山」を倒したその実力は認めている。",
                 "Tips": [
-                    "好感度Lv.4後に解放"
+                    "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
                 "Title": "白朮について…",
                 "Content": "…痛みを和らげる薬を白朮に頼んで作ってもらうと？ははっ…気持ちはありがたいが、凡人の薬は仙人には効かんのだ。",
                 "Tips": [
-                    "好感度Lv.4後に解放"
+                    "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
                 "Title": "胡桃について…",
                 "Content": "胡桃？あやつは困るほど元気だな。幸い、彼女は面白いから、つまらない人間になる心配はなさそうだが。",
                 "Tips": [
-                    "好感度Lv.4後に解放"
+                    "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
                 "Title": "ウェンティについて…",
                 "Content": "ウェンティ…？なるほど、ウェンティと言うのだな。彼の奏でる曲は…いや、なんでもない。",
                 "Tips": [
-                    "好感度Lv.4後に解放"
+                    "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
                 "Title": "甘雨について…",
                 "Content": "甘雨は仙獣でも凡人でもない、仙と人間の世界を渡り歩き、己が責務を頼りに自我を保っている、それ故迷うのも当然だ。…我？殺戮と生きることしか知らない夜叉が瑞獣を導けと？…馬鹿げた話だな。",
                 "Tips": [
-                    "好感度Lv.4後に解放"
+                    "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
                 "Title": "申鶴について…",
                 "Content": "申鶴はかなりお前を信頼しているようだな。それもそのはず。何せお前のようにお人よしで温かい者はそういない。",
                 "Tips": [
-                    "好感度Lv.4後に解放",
-                    "シナリオ「風立ちし鶴の帰郷」をクリアする"
+                    "Unlocks at Friendship Lv. 4",
+                    "Complete \"The Crane Returns on the Wind\""
                 ]
             },
             {
                 "Title": "夜蘭について…",
                 "Content": "千岩軍が層岩巨淵に残した痕跡を、そいつは一人で調査したと聞いた。単独で真相を追い求めるとは、腕の立つ人物なのだろう。",
                 "Tips": [
-                    "好感度Lv.4後に解放"
+                    "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
@@ -246,28 +246,28 @@ var _AvatarFetterConfig_ = {
                 "Title": "魈を知る · 2",
                 "Content": "この千年もの間、我は幾万の魂を狩ってきた。面倒事に巻き込まれたくないなら、我から離れろ。我を「道具」のように扱うがよい。",
                 "Tips": [
-                    "好感度Lv.3後に解放"
+                    "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
                 "Title": "魈を知る · 3",
                 "Content": "「それら」の声は…よく我の耳元で聞こえる。咆哮、号泣…殺せと叫んでいる…<br>…これは我の選択、そして報いだ。お前とは関係ない。",
                 "Tips": [
-                    "好感度Lv.4後に解放"
+                    "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
                 "Title": "魈を知る · 4",
                 "Content": "モラクス…？その名について、どれほど知っている？<br>彼は我に「魈」という名を与え、我を長い苦しみから解放した方だ。<br>彼に不敬なことをしたら、たとえお前でも許さない。",
                 "Tips": [
-                    "好感度Lv.5後に解放"
+                    "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
                 "Title": "魈を知る · 5",
                 "Content": "もう遅い。我らの繋がりは過密になりすぎた。お前が諦めたくとも、もう間に合わない。ん？考えたことがない？<br>…はぁ、「靖妖儺舞」、我の戦いは止まらん。<br>だが、お前のことはもっと知りたいと思っている。",
                 "Tips": [
-                    "好感度Lv.6後に解放"
+                    "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
@@ -319,28 +319,28 @@ var _AvatarFetterConfig_ = {
                 "Title": "突破した感想 · 起",
                 "Content": "この程度、驚くほどではない。",
                 "Tips": [
-                    "突破段階「1」で解放"
+                    "Unlocks at Ascension Phase 1"
                 ]
             },
             {
                 "Title": "突破した感想 · 承",
                 "Content": "新たな力？この力も、殺すことにしか使えない。",
                 "Tips": [
-                    "突破段階「2」で解放"
+                    "Unlocks at Ascension Phase 2"
                 ]
             },
             {
                 "Title": "突破した感想 · 転",
                 "Content": "力の果ては自滅だ。答えろ、なぜそこまで執着するのか…",
                 "Tips": [
-                    "突破段階「4」で解放"
+                    "Unlocks at Ascension Phase 4"
                 ]
             },
             {
                 "Title": "突破した感想 · 結",
                 "Content": "我の槍纓は、無数の魂を屠ってきた。我自身も、闇に飲まれてしまった。<br>——お前はそんな我を怖がらずに、我を…「仲間」だと思っている。<br>…お前は我を救いたいのか？…理解できぬ生き物だな。",
                 "Tips": [
-                    "突破段階「6」で解放"
+                    "Unlocks at Ascension Phase 6"
                 ]
             },
             {

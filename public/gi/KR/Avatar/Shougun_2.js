@@ -95,7 +95,7 @@ var _AvatarFetterConfig_ = {
                 "Title": "번개가 칠 때…",
                 "Content": "흐음, 설마 겁먹은 거야? 이상하네, 세상에서 가장 뛰어나고 무시무시한 뇌정의 화신이 지금 네 곁에 있다고",
                 "Tips": [
-                    "「천수백안의 세상」 스토리 클리어"
+                    "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
@@ -117,14 +117,14 @@ var _AvatarFetterConfig_ = {
                 "Title": "점심 인사…",
                 "Content": "아, 디저트가 먹고 싶어. 응? 안 된다고? 「이 시간에 디저트를 먹는 사람이 어디 있어요」라니, 그게 무슨 소리야? 저번엔 내가 쇼군이라서 아무도 얘기 못 했던 거라고? 흠, 그랬구나",
                 "Tips": [
-                    "「천수백안의 세상」 스토리 클리어"
+                    "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
                 "Title": "저녁 인사…",
                 "Content": "유성의 실체에 대해 알고 있어? 하하, 실은 아득한 찰나의 빛일 뿐이야. 음? 그게 실은 너라고? 그럼 너도 텐구였던 건가?",
                 "Tips": [
-                    "「천수백안의 세상」 스토리 클리어"
+                    "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
@@ -151,31 +151,31 @@ var _AvatarFetterConfig_ = {
                 "Title": "우리에 대해 · 호위꾼",
                 "Content": "네가 이번 미복잠행의 호위라고는 하나, 위험한 상황에서 굳이 대신 나설 필요는 없어. 쇼군의 몸은 꽤 단단하고 망가지면 교체할 수도 있고. 그러니까 위험한 상황이 닥치면 쇼군을 앞세우면 돼",
                 "Tips": [
-                    "호감도 Lv.6 달성 후 개방",
-                    "「천수백안의 세상」 스토리 클리어"
+                    "Unlocks at Friendship Lv. 6",
+                    "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
                 "Title": "우리에 대해 · 계승",
                 "Content": "이나즈마의 치도술, 검술 그리고 단조 기법 중 대부분은 내가 직접 전수한 거야. 그 후 개인의 자질에 따라 갈래가 나뉘어 제각기 성과를 맺었지.<br>어때, 내 공격을 한 번 더 받아 볼래? 그러고도 무사하다면, 이나즈마에서 새로운 유파를 창설해도 좋아. 아아, 무예를 갈고닦는 수련은 정말 짜릿하고 황홀해",
                 "Tips": [
-                    "호감도 Lv.6 달성 후 개방",
-                    "「천수백안의 세상」 스토리 클리어"
+                    "Unlocks at Friendship Lv. 6",
+                    "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
                 "Title": "「신의 눈」에 대해…",
                 "Content": "바깥 세계에 그렇게 오랫동안 번개 원소 신의 눈이 나타나지 않았다고? 제약 때문에 깊게 설명해줄 순 없지만… 신의 눈을 하사하는 건 내 의지로 가능한 일이 아니야. 중요한 건 인간의 「갈망」, 그리고…",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방",
-                    "「천수백안의 세상」 스토리 클리어"
+                    "Unlocks at Friendship Lv. 4",
+                    "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
                 "Title": "하고 싶은 이야기…",
                 "Content": "나에 대해서 할 얘기 있냐고? 없다. 너야말로 신의 눈도 없이 어찌 원소의 힘을 다룰 수 있는 건지 소상히 설명해 봐라",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방"
+                    "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
@@ -187,101 +187,101 @@ var _AvatarFetterConfig_ = {
                 "Title": "야에 미코에 대해…",
                 "Content": "그 녀석? 처음엔 유부 하나에도 홀랑 넘어가는 녀석이었는데, 지금은 이렇게 뛰어난 지략을 갖추게 되었다니, 기특하지. 다만 이 몸이 한 수 당한 건 좀 괘씸해. 나를 위해서라곤 하나, 다음에 만나면 분명 비웃을 거란 말이지…. 흠, 그럼 차라리 먼저 베어버려야겠다. 어차피 녀석도 피할 테니",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방",
-                    "「천수백안의 세상」 스토리 클리어"
+                    "Unlocks at Friendship Lv. 4",
+                    "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
                 "Title": "카미사토 아야토에 대해…",
                 "Content": "카미사토 일가는 명실상부한 이나즈마의 명문가야. 전에 삼봉행 업무에 관련해서 아야토가 술수를 꽤나 부리긴 했지만, 그 충심이 가상해서 과거의 잘못은 더 이상 추궁하지 않겠다",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방"
+                    "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
                 "Title": "카미사토 아야카에 대해…",
                 "Content": "카미사토 일가는 명실상부한 이나즈마의 명문가지. 음, 나와 쇼군의 평가가 같단 말이지. 흠, 아야카는 검술도 뛰어난 편이야",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방",
-                    "「천수백안의 세상」 스토리 클리어"
+                    "Unlocks at Friendship Lv. 4",
+                    "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
                 "Title": "쿠죠 사라에 대해…",
                 "Content": "무예가 뛰어난 충신이자, 「호걸」이라는 호칭에 걸맞는 인물이지. 이토록 뛰어난 인물이 있으니 쿠죠 가문의 미래가 밝겠어",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방"
+                    "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
                 "Title": "요이미야에 대해…",
                 "Content": "누구라고? 아, 그 폭죽 장인. 찰나의 환상을 만들어내는 자, 한 여름날 밤의 환각에 취해 살아가는 자. 허나 그렇다 한들 모두 이 몸의 백성인 것을.<br>응, 텐료 봉행 영지에서 폭죽놀이를 한다고? 누가, 그 여인이?",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방",
-                    "「천수백안의 세상」 스토리 클리어"
+                    "Unlocks at Friendship Lv. 4",
+                    "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
                 "Title": "토마에 대해…",
                 "Content": "그의 신의 눈을 빼앗을 뻔한 일은 사실 내게도 어느 정도의 책임이 있어. 하지만 사과는 쇼군이 하는 게 좋지 않을까…? 알겠어. 나도 반성할게",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방",
-                    "「천수백안의 세상」 스토리 클리어"
+                    "Unlocks at Friendship Lv. 4",
+                    "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
                 "Title": "산고노미야 코코미에 대해…",
                 "Content": "이 몸이 오로바스를 베어버린 건 사실이다. 하지만 그와 동시에 산호궁 백성들이 와타츠미 신의 이름으로 그의 희생을 기리는 제사를 지내는 걸 허락해주었지. 현재 산고노미야는 나루카미 분샤를 파괴하고 막부에 반기를 들고 있어. 와타츠미 신의 아라히토가미 무녀로서 그녀는 반드시 책임을 져야만 해",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방"
+                    "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
                 "Title": "쿠니쿠즈시에 대해…",
                 "Content": "녀석은 쇼군을 만들 때 나온 부산물이야. 그 녀석을 제멋대로 날뛰게 내버려두는 건 미안한 마음이 들어서랄까",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방",
-                    "「천수백안의 세상」 스토리 클리어"
+                    "Unlocks at Friendship Lv. 4",
+                    "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
                 "Title": "아라타키 이토에 대해…",
                 "Content": "누구?",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방"
+                    "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
                 "Title": "모락스에 대해…",
                 "Content": "전에 그와 잔을 기울일 때까지만 해도 나는 신들의 말석에 자리한 일개 그림자 무사에 불과했어. 그가 그러한 선택을 했단 말이지. 허나, 다음 세대에서도 그는 분명 계속해서 많은 사람을 만나게 되겠군",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방",
-                    "「천수백안의 세상」 스토리 클리어"
+                    "Unlocks at Friendship Lv. 4",
+                    "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
                 "Title": "벤티에 대해…",
                 "Content": "바람 신의 화신은 아직도 그 이름으로 불리고 있는 건가? 솔직히, 처음 만났을 때부터 어쩐지 나와는 절대 맞지 않을 것 같은 느낌이 들더란 말이지. 그리고 확실히 술을 잘 마시더라고",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방",
-                    "「천수백안의 세상」 스토리 클리어"
+                    "Unlocks at Friendship Lv. 4",
+                    "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
                 "Title": "부에르에 대해…",
                 "Content": "난 그 겸손함을 존경해. 겸손도 지혜의 미덕이긴 하지만. 그 권능으로 상상을 초월하는 일을 할 수 있을 텐데도, 부에르는 그걸 「바로잡음과 수호」에만 쓰니까… 정말 온유한 신이지",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방",
-                    "「허공의 선동, 타오르는 겁화」 스토리 클리어"
+                    "Unlocks at Friendship Lv. 4",
+                    "Complete \"Akasha Pulses, the Kalpa Flame Rises\""
                 ]
             },
             {
                 "Title": "푸리나에 대해…",
                 "Content": "「라이덴 쇼군」은 나의 의지가 흔들리지 않았음을 확인하기 위해 나와 의식 속에서 수백 년을 싸웠지. 네가 말한 푸리나라는 자는 인간의 몸으로 500년 동안 연기를 해왔고, 그건 매 순간 정신적인 「실전」을 치른 것과 다름없어. 난 그자를 인정해. 그 정도 의지라면 이미 신의 경지에 올랐다 할 수 있지",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방",
-                    "「죄인의 원무곡」 스토리 클리어",
-                    "「찰나의 꿈」 스토리 클리어"
+                    "Unlocks at Friendship Lv. 4",
+                    "Complete \"Masquerade of the Guilty\"",
+                    "Complete \"Transient Dreams\""
                 ]
             },
             {
@@ -293,31 +293,31 @@ var _AvatarFetterConfig_ = {
                 "Title": "라이덴 쇼군에 대해 알기 · 두 번째",
                 "Content": "민간에서는 뇌우가 내리는 날 「쿠와바라 쿠와바라」라는 주문을 외우면 폭풍우에도 무사하다고 굳게 믿고 있지. 내 변덕으로 인한 뇌폭이라면 절대 너를 해치지 않을 것이다. 하지만 자연적으로 생성된 뇌우라면 얘기가 달라",
                 "Tips": [
-                    "호감도 Lv.3 달성 후 개방"
+                    "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
                 "Title": "에이(影)에 대해 알기 · 세 번째",
                 "Content": "《진설》이라는 책에 쓰인 건 대부분 사실이야. 그때 그녀는 섬의 일로 눈코 뜰 새 없이 바빴고 그림자 무사로서 난 그녀의 이름으로 와타츠미를 평정하는 진영에 나타났었어. 하지만 그 후의 스토리는 사람들이 멋대로 지어낸 거야. 본디 나는 검술에 심취한 무인일 뿐, 백성을 감화시키는 덕행은 행한 적이 없어",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방",
-                    "「천수백안의 세상」 스토리 클리어"
+                    "Unlocks at Friendship Lv. 4",
+                    "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
                 "Title": "에이(影)에 대해 알기 · 네 번째",
                 "Content": "「영원함」을 좇는 건 어쩌면 일종의 도피일지도 몰라. 결국 내가 택한 것도 목을 잔뜩 움츠린 겁쟁이 거북이 같은 방법이지. 하지만 거북이는 본디 장수의 상징, 영원함을 좇는다는 건 점점 이렇게 되어가는 게 아닐까",
                 "Tips": [
-                    "호감도 Lv.5 달성 후 개방",
-                    "「천수백안의 세상」 스토리 클리어"
+                    "Unlocks at Friendship Lv. 5",
+                    "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
                 "Title": "에이(影)에 대해 알기 · 다섯 번째",
                 "Content": "내가 두려운 이유는 500년 전 그녀의 소멸과 「그것」을 직접 목격했기 때문이야. 하지만 만약… 만약 너였다면, 분명 모두 구할 수 있었을 거야. 만약 너였다면, 분명 세상을 구해낼 수 있었겠지. 내가 이나즈마의 모든 걸 전부 기억하는 것처럼, 네가 나를 기억해준다면 난 영원히 살아있을 수 있어",
                 "Tips": [
-                    "호감도 Lv.6 달성 후 개방",
-                    "「천수백안의 세상」 스토리 클리어"
+                    "Unlocks at Friendship Lv. 6",
+                    "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
@@ -329,14 +329,14 @@ var _AvatarFetterConfig_ = {
                 "Title": "에이(影)의 고민…",
                 "Content": "요리해달란 말만 하지 마. 난 뭐든 해낼 수 있지만, 요리는 영 아니라서",
                 "Tips": [
-                    "「천수백안의 세상」 스토리 클리어"
+                    "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
                 "Title": "좋아하는 음식…",
                 "Content": "쇼군 말 안 들어도 돼. 제일 좋아하는 건 화과자! 이가 썩으면 갈면 될 거 아냐. 화과자가 영원함을 좇는 일에 방해가 될 리 없어",
                 "Tips": [
-                    "「천수백안의 세상」 스토리 클리어"
+                    "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
@@ -363,21 +363,21 @@ var _AvatarFetterConfig_ = {
                 "Title": "선물 획득 · 네 번째",
                 "Content": "맛있네. 기분도 많이 좋아졌어, 고마워",
                 "Tips": [
-                    "「천수백안의 세상」 스토리 클리어"
+                    "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
                 "Title": "선물 획득 · 다섯 번째",
                 "Content": "괜찮아 보이네, 어떻게 만든 거야?",
                 "Tips": [
-                    "「천수백안의 세상」 스토리 클리어"
+                    "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
                 "Title": "선물 획득 · 여섯 번째",
                 "Content": "미안, 사양할게",
                 "Tips": [
-                    "「천수백안의 세상」 스토리 클리어"
+                    "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
@@ -394,28 +394,28 @@ var _AvatarFetterConfig_ = {
                 "Title": "돌파의 느낌 · 기",
                 "Content": "이 몸의 유파 중, 「초전(初傳)」의 자리는 태도의 아홉 가지 검의 길과 기본적인 치도술을 배울 수 있다. 다른 유파와 별다른 점이 없지. 다른 유파가 내 유파와 별다른 점이 없다고 해야 하나",
                 "Tips": [
-                    "돌파 Lv.「1」 달성 후 개방"
+                    "Unlocks at Ascension Phase 1"
                 ]
             },
             {
                 "Title": "돌파의 느낌 · 승",
                 "Content": "이 몸의 유파 중, 「중전(中傳)」의 자리에서 태도술은 각종 「구조」와 변화를 연마해야 하고, 치도술은 「절」과 「반」의 이치를 터득해야 해",
                 "Tips": [
-                    "돌파 Lv.「2」 달성 후 개방"
+                    "Unlocks at Ascension Phase 2"
                 ]
             },
             {
                 "Title": "돌파의 느낌 · 전",
                 "Content": "이 몸의 유파 중, 「개전(皆傳)」의 자리에서는 여러 오의를 부단히 연마해야 한다. 허나 아쉽게도 그중 대부분은 원소의 힘을 필요로 하는지라 평범한 사람에게는 무척이나 어려운 일이야. 세간의 유파 중 거의 대부분은 이 경지에 다다르지 못하지",
                 "Tips": [
-                    "돌파 Lv.「4」 달성 후 개방"
+                    "Unlocks at Ascension Phase 4"
                 ]
             },
             {
                 "Title": "돌파의 느낌 · 결",
                 "Content": "오의 중의 오의, 그러니까 「무상」과 무쌍이 어우러진 일격을 뜻하는 말이야. 네가 대련 상대가 되어주니 어쩐지 검이 더 빨라질 것 같은 느낌인데?",
                 "Tips": [
-                    "돌파 Lv.「6」 달성 후 개방"
+                    "Unlocks at Ascension Phase 6"
                 ]
             },
             {

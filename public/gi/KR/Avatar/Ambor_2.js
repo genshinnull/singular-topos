@@ -143,14 +143,14 @@ var _AvatarFetterConfig_ = {
                 "Title": "우리에 대해 · 비행",
                 "Content": "네 가르침 덕분에 실력이 빨리 늘었어. 아, 나, 나도 바보는 아니야. 그 정도는 안다고! 엥, 왜 웃어? 좋아, 시합하자고, 지금 당장!",
                 "Tips": [
-                    "호감도 Lv.6 달성 후 개방"
+                    "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
                 "Title": "「신의 눈」에 대해…",
                 "Content": "신의 눈, 신이 날 인정했다는 거겠지. 그래, 난 최고의 정찰 기사가 될 거야!",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방"
+                    "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
@@ -167,92 +167,92 @@ var _AvatarFetterConfig_ = {
                 "Title": "진에 대해 · 도움",
                 "Content": "어… 진 단장이야. 진을 도울 일이 있는지 가볼게",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방"
+                    "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
                 "Title": "진에 대해 · 친절",
                 "Content": "진 단장은 아직 일하는 중이야…? 가자, 가서 진과 커피 한잔하자",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방"
+                    "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
                 "Title": "리사에 대해 · 이야기 듣기",
                 "Content": "한가해지면 같이 리사한테 가보자! 전에 드래곤 스파인에 있는 보물 이야기를 듣다가 말았거든, 으… 다음 내용이 궁금해!",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방"
+                    "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
                 "Title": "리사에 대해 · 감탄",
                 "Content": "리사는 잠자는 시간 외엔 책만 보는 것 같아! 정말 대단해. 난 그렇게 엉덩이가 무겁지 않아",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방"
+                    "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
                 "Title": "케이아에 대해 · 우려",
                 "Content": "…뭔가 불안한 느낌! 방금 케이아 선배와 함께 있었지? 케이아 선배가 귀찮게 굴지 않았어?",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방"
+                    "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
                 "Title": "케이아에 대해 · 원흉",
                 "Content": "화단의 민들레가 시들시들해 보이네. 흠… 분명 그 녀석 짓이야!",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방"
+                    "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
                 "Title": "베넷에 대해…",
                 "Content": "응? 베넷이라…. 어디서 들어본 것 같은데... 아! 모험가 길드의 그 열정적인 남자애. 응, 비경 근처에서 가끔 만난 적 있어. 보물찾기에 아주 열성이더라구",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방"
+                    "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
                 "Title": "클레에 대해…",
                 "Content": "클레는 장난이 종종 심하지만, 기사단 사람들은 모두 클레를 좋아해. 음… 또 진에게 잡혀 갇히는 일이 없도록 잘 지켜봐야겠어",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방"
+                    "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
                 "Title": "알베도에 대해…",
                 "Content": "알베도는 대부분 공방에 틀어박혀서 뭔가 대단한 것들을 연구하지. 하지만 볼 때마다 뭘 생각하고 있는지 통 모르겠어. 흠, 도저히 짐작이 안 돼…",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방"
+                    "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
                 "Title": "노엘에 대해…",
                 "Content": "노엘? 노엘은 근성이 정말 강하지. 네가 선배니까 그 애를 좀 잘 돌봐줘",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방"
+                    "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
                 "Title": "유라에 대해…",
                 "Content": "유라는 내 좋은 친구야! 유라의 농담에 적응하면 친해지기 쉽다는 걸 알 수 있어. 유라는 가문의 성씨 때문에 항상 사람들한테 오해받거든. 어떻게 해야 사람들이 걔를 이해해줄까…?",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방"
+                    "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
                 "Title": "콜레이에 대해…",
                 "Content": "콜레이가 편지로 「비늘병」이 완치되었다고 알려줬어…. 정말 다행이야! 지금 당장 날아가서 꽉 껴안아 주고 싶어. 몬드에 있는 우리가 많이 보고 싶나 봐. 홀로서기 할 수 있는 날이 오면 와서 직접 성장 스토리를 들려주겠대…. 아, 다음 하르파스툼 축제 때 만날 수 있었으면 좋겠다. 벌써 기대돼!",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방",
-                    "「허공의 선동, 타오르는 겁화」 스토리 클리어"
+                    "Unlocks at Friendship Lv. 4",
+                    "Complete \"Akasha Pulses, the Kalpa Flame Rises\""
                 ]
             },
             {
                 "Title": "미카에 대해…",
                 "Content": "아! 미카는 유라의 오랜 대원이야. 처음에는 나와 유라가 친해서 그런지 나한테도 대장님이라고 불렀어. 내 정찰 노하우를 알려준 뒤부터는 계속 선배라고 부르는데… 어찌나 쑥스럽던지. 맡고 있는 분야가 다른데 선후배가 어디 있어. 지도를 그리는 건 미카가 전문가라 난 아무리 해도 따라잡을 수 없는걸",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방"
+                    "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
@@ -264,28 +264,28 @@ var _AvatarFetterConfig_ = {
                 "Title": "엠버에 대해 알기 · 두 번째",
                 "Content": "어떻게 비행 챔피언이 됐는지 알려줄게! 가장 중요한 건 용기야!",
                 "Tips": [
-                    "호감도 Lv.3 달성 후 개방"
+                    "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
                 "Title": "엠버에 대해 알기 · 세 번째",
                 "Content": "사실 난 수수께끼 잘 못 맞혀, 하르파스툼 축제에서 수수께끼 맞히기 코너는 항상 돌아서 가지…. 넌 안 그래?",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방"
+                    "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
                 "Title": "엠버에 대해 알기 · 네 번째",
                 "Content": "난 할아버지 때문에 기사단에 가입했어. 그리고 진 단장 때문에 기사단에 남았지. 이제 너와 함께 몬드 이외의 세상을 구경하게 돼서 기뻐",
                 "Tips": [
-                    "호감도 Lv.5 달성 후 개방"
+                    "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
                 "Title": "엠버에 대해 알기 · 다섯 번째",
                 "Content": "난 더 멀리 나가고 싶어. 하늘의 끝을 보고 싶다고! 너도 계속 나와 함께할 거지?",
                 "Tips": [
-                    "호감도 Lv.6 달성 후 개방"
+                    "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
@@ -332,28 +332,28 @@ var _AvatarFetterConfig_ = {
                 "Title": "돌파의 느낌 · 기",
                 "Content": "와! 순풍을 탄 것 마냥 가벼운데~",
                 "Tips": [
-                    "돌파 Lv.「1」 달성 후 개방"
+                    "Unlocks at ascension phase 1"
                 ]
             },
             {
                 "Title": "돌파의 느낌 · 승",
                 "Content": "지금의 속도라면 누구도 따라올 수 없겠지!?",
                 "Tips": [
-                    "돌파 Lv.「2」 달성 후 개방"
+                    "Unlocks at ascension phase 2"
                 ]
             },
             {
                 "Title": "돌파의 느낌 · 전",
                 "Content": "몬드의 하늘이 작아진 것 같아…. 아니면 내 시야가 넓어진 건가?",
                 "Tips": [
-                    "돌파 Lv.「4」 달성 후 개방"
+                    "Unlocks at ascension phase 4"
                 ]
             },
             {
                 "Title": "돌파의 느낌 · 결",
                 "Content": "지금의 난 처음 만났을 때보다 훨씬 강해졌지? 헤헤, 진짜 고마워! 내가 허니캐럿그릴을 대접할게. 날 따라와! 얼른~",
                 "Tips": [
-                    "돌파 Lv.「6」 달성 후 개방"
+                    "Unlocks at ascension phase 6"
                 ]
             },
             {

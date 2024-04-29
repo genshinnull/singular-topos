@@ -143,28 +143,28 @@ var _AvatarFetterConfig_ = {
                 "Title": "우리에 대해 · 밤",
                 "Content": "낮엔 마음껏 돌아다녀도 되지만, 밤엔 조심해. 내가 없을 땐 특히 더",
                 "Tips": [
-                    "호감도 Lv.6 달성 후 개방"
+                    "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
                 "Title": "우리에 대해 · 조수",
                 "Content": "혹시… 도움이 필요해…? 내가 있잖아! 네가 도와달라고 하면 언제든 최선을 다할게",
                 "Tips": [
-                    "호감도 Lv.6 달성 후 개방"
+                    "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
                 "Title": "우리에 대해 · 전투",
                 "Content": "싸우는 건 귀찮아. 나한테 전투는 목적이 아니라 수단이야. 전투라는 수단을 통해 포기할 수 없는 것들을 지키는 거지. 이런 점에서 우린 닮은 것 같아",
                 "Tips": [
-                    "호감도 Lv.6 달성 후 개방"
+                    "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
                 "Title": "「신의 눈」에 대해…",
                 "Content": "「신의 눈」… 「신의 눈」? 음, 그건 그냥 운명에 맡기면 돼",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방"
+                    "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
@@ -181,84 +181,84 @@ var _AvatarFetterConfig_ = {
                 "Title": "종려에 대해…",
                 "Content": "종려 씨는 생긴 건 젊은데 성격은 아재 같다니까. 아는 것도 많으면서 관심 있는 건 없나 봐…. 설마… 히히<br>뭐, 알아서 하겠지!",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방"
+                    "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
                 "Title": "치치에 대해…",
                 "Content": "혹시 치치 못 봤니? 빨리 어디 있는지 말해줘. 치치를 숨겨야 한단 말이야. 흐흐!",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방"
+                    "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
                 "Title": "백출에 대해…",
                 "Content": "백출? 흥, 귀찮은 사람이야",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방"
+                    "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
                 "Title": "응광에 대해…",
                 "Content": "천권 응광은 최고의 갑부야. 아름답고 매력적인 데다가, 똑똑하고 수완도 좋다니까!",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방"
+                    "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
                 "Title": "북두에 대해…",
                 "Content": "북두 언니는 리월의 유명 인사야. 언니는 날 모르지만 난 언니를 잘 안다고. 아~ 북두 언니랑 친구하고 싶다",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방"
+                    "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
                 "Title": "행추에 대해…",
                 "Content": "행추 도령이 책을 쓰고 있다던데? 이야기책인가? 아니면 괴담? 내 시시콜콜한 경험담을 다 들려주고 싶네. 그걸 책으로 엮으면 재밌을 텐데",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방"
+                    "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
                 "Title": "중운에 대해…",
                 "Content": "순수한 양의 체질로 음과 양이 하나가 되다니? 세상에 진짜 이런 체질이 있을 줄이야",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방"
+                    "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
                 "Title": "소에 대해…",
                 "Content": "선인의 일을 내가 어떻게 알겠어? 어머머, 천기누설은 금물이라구! 나한테 묻지 마!",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방"
+                    "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
                 "Title": "각청에 대해…",
                 "Content": "「옥형」각청… 친해지기 힘든 사람이야. 헤헤, 그 진지한 모습은 진짜 놀리고 싶다니까~ 설마 검으로 내 머릴 내려치진 않겠지? …그치?",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방"
+                    "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
                 "Title": "향릉에 대해…",
                 "Content": "향릉은 정말 재밌어! 살짝 건드리기만 해도 깜짝깜짝 놀란다니까! 이쪽 사람들은 향릉 같은 애를 제일 좋아해~ 그래도 수위 조절은 필수야. 안 그럼 누룽지한테 혼나거든",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방"
+                    "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
                 "Title": "운근에 대해…",
                 "Content": "운근은 정식적인 자리에서 되게 우아한데, 사적인 자리에선 정말 쉽게 친해질 수 있어! 전에 그녀와 내기를 했는데, 진 사람이 자기만의 창법으로 상대방이 적은 가사를 부르는 거였어. 후후, 연극 톤의 츄츄가는 꼭 한번 들어봐야 한다니까!",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방"
+                    "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
                 "Title": "신학에 대해…",
                 "Content": "그녀는 참 재밌는 사람이야, 다른 사람들과는 다르지. 있지, 내가 지금부터 매일 선인초와 산 이슬을 먹고 마시면, 그녀처럼 속세에 물들지 않은 듯한 사람이 될 수 있을까? 헤헤…",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방"
+                    "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
@@ -270,28 +270,28 @@ var _AvatarFetterConfig_ = {
                 "Title": "호두에 대해 알기 · 두 번째",
                 "Content": "골목에 숨어있는 어둠의 시인, 그게 바로 나야!",
                 "Tips": [
-                    "호감도 Lv.3 달성 후 개방"
+                    "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
                 "Title": "호두에 대해 알기 · 세 번째",
                 "Content": "나한테 「왕생당」 일은 별로 어렵지도, 무섭지도 않아. 그냥 좀 번거로울 뿐이지. 근데 사람들은 밤에 우리가 일하는 것만 봐도 벌벌 떨어대니. 휴~ 그 사람들은 뭘 몰라!",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방"
+                    "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
                 "Title": "호두에 대해 알기 · 네 번째",
                 "Content": "난 「왕생당」의 77대 당주고 우리 할아버지는 75대 당주셨어. 내 첫 업무는 바로 할아버지의 장례를 치르는 거였지. 하하, 의외지? 이 일을 한 지도 꽤 됐네…. 시간 참 빨라",
                 "Tips": [
-                    "호감도 Lv.5 달성 후 개방"
+                    "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
                 "Title": "호두에 대해 알기 · 다섯 번째",
                 "Content": "음양은 질서 정연하고 운명은 수시로 변하지. 죽음은 예측할 수 없지만, 나름의 규칙이 있어. 언제 어디서나, 어떤 이유에서든 인간은 「죽음」을 경시해선 안 된다는 거 잊지 마. 죽음을 이해하고 존중해야지만 삶의 가치를 깨달을 수 있어",
                 "Tips": [
-                    "호감도 Lv.6 달성 후 개방"
+                    "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
@@ -338,28 +338,28 @@ var _AvatarFetterConfig_ = {
                 "Title": "돌파의 느낌 · 기",
                 "Content": "어라? 어라라?",
                 "Tips": [
-                    "돌파 Lv.「1」 달성 후 개방"
+                    "Unlocks at Ascension Phase 1"
                 ]
             },
             {
                 "Title": "돌파의 느낌 · 승",
                 "Content": "응응, 좋아~ 고마워!",
                 "Tips": [
-                    "돌파 Lv.「2」 달성 후 개방"
+                    "Unlocks at Ascension Phase 2"
                 ]
             },
             {
                 "Title": "돌파의 느낌 · 전",
                 "Content": "이럴 수가! 호두 지금 힘이 막 샘솟는 것 같아. 자신감이 넘쳐!",
                 "Tips": [
-                    "돌파 Lv.「4」 달성 후 개방"
+                    "Unlocks at Ascension Phase 4"
                 ]
             },
             {
                 "Title": "돌파의 느낌 · 결",
                 "Content": "힘이 최고치에 달하면 그때부턴 마음에 대한 시련이 시작되지. 네 덕분에 여기까지 올 수 있었어. 여기선 마음과 영혼이 구름이 돼서… 삶과 죽음, 그리고 천지 만물이 전부 우리 손에 있는 것만 같아",
                 "Tips": [
-                    "돌파 Lv.「6」 달성 후 개방"
+                    "Unlocks at Ascension Phase 6"
                 ]
             },
             {

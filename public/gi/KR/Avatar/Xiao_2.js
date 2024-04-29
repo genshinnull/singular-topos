@@ -138,35 +138,35 @@ var _AvatarFetterConfig_ = {
                 "Title": "우리에 대해 · 믿음",
                 "Content": "오염되지 마, 그럼 안 봐줄 거야.<br>…그러니까 내 말은 의지가 굳은 「너」라면 끝까지 흔들리지 않을 거야",
                 "Tips": [
-                    "호감도 Lv.6 달성 후 개방"
+                    "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
                 "Title": "우리에 대해 · 졸음",
                 "Content": "누, 누구냐!? 음? …내가 서서 잤다고? 선인에게 건방지군!",
                 "Tips": [
-                    "호감도 Lv.6 달성 후 개방"
+                    "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
                 "Title": "우리에 대해 · 해등절",
                 "Content": "해등절? 또 인간들이 바다에 빛나는 쓰레기를 쏟아부을 때가 됐군. 왜 이리 유치한 짓을 하는지.<br>근데, 네가 심심하다면 같이 가 줄게",
                 "Tips": [
-                    "호감도 Lv.6 달성 후 개방"
+                    "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
                 "Title": "「신의 눈」에 대해 · 욕망",
                 "Content": "「신의 눈」, 욕망? 인간의 기준으로 선인을 짐작하지 마. 난 욕망이 없어",
                 "Tips": [
-                    "호감도 Lv.3 달성 후 개방"
+                    "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
                 "Title": "「신의 눈」에 대해 · 이유",
                 "Content": "일부러 감추려는 게 아니야, 내 욕망은 다른 사람에게는 말할 수 없어.<br>인간 세상에는 소원을 말하는 순간 무효라는 규칙이 있잖아. 어…? 그 뜻이 아니라고?",
                 "Tips": [
-                    "호감도 Lv.5 달성 후 개방"
+                    "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
@@ -183,58 +183,58 @@ var _AvatarFetterConfig_ = {
                 "Title": "종려에 대해…",
                 "Content": "흠… 뭘 좀 묻지. 종려 님은 평소에 어떤 일을…? 새장을 들고 산책? 꽃구경? 골동품 감정?<br>… 종려 님은 무슨 뜻으로 그런 걸 하시는 거지…",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방",
-                    "「다가오는 객성」 스토리 클리어"
+                    "Unlocks at Friendship Lv. 4",
+                    "Complete \"A New Star Approaches\""
                 ]
             },
             {
                 "Title": "북두에 대해…",
                 "Content": "북두? 난 그녀와 친분이 없어. 하지만 바다 괴수를 쓰러뜨린 건 사실이야. 인간이 「해산」을 처치하다니, 실력은 인정할 만해",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방"
+                    "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
                 "Title": "백출에 대해…",
                 "Content": "너… 백출에게 내 고통을 줄여줄 약물을 만들어 달라고 부탁했어? 흠… 마음은 고맙게 받지. 하지만 평범한 인간들의 약물은 선인에게 전혀 듣지 않아",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방"
+                    "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
                 "Title": "호두에 대해…",
                 "Content": "호두? 그 아이는 골치 아플 정도로 활발해. 그래도 재미있는 구석이 있으니까 따분한 인간으로 자랄 걱정은 없어",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방"
+                    "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
                 "Title": "벤티에 대해…",
                 "Content": "벤티…? 이름이 벤티였구나, 그가 연주하는 곡은… 아니, 아무것도 아니야",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방"
+                    "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
                 "Title": "감우에 대해…",
                 "Content": "감우는 신수도 아니고 범인도 아닌, 선인과 인간의 경계에 걸쳐진 존재야. 책임감으로 자신을 지탱하고 있으니, 혼란스럽겠지. …내가? 살육과 생존의 길밖에 모르는 야차한테, 상서로운 신수를 인도하라니, 말도 안 되는 소리야",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방"
+                    "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
                 "Title": "신학에 대해…",
                 "Content": "신학은 널 굉장히 신뢰하는 것 같더군. 그것도 그럴 것이 세상에 너처럼 착하고 열정적인 사람이 얼마나 있겠어",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방",
-                    "「바람이 불면 돌아오는 학」 스토리 클리어"
+                    "Unlocks at Friendship Lv. 4",
+                    "Complete \"The Crane Returns on the Wind\""
                 ]
             },
             {
                 "Title": "야란에 대해…",
                 "Content": "전에 층암거연에서 천암군과 관련된 흔적을 조사했다고 들었어. 그곳에 혼자 비밀을 찾으러 가다니, 보통내기가 아니군",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방"
+                    "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
@@ -246,28 +246,28 @@ var _AvatarFetterConfig_ = {
                 "Title": "소에 대해 알기 · 두 번째",
                 "Content": "천년 동안, 난 셀 수 없이 많은 원혼을 죽였어. 곤란한 일을 당하지 않으려면 내게서 멀리 떨어져. 날 그냥 「도구」로 여겨",
                 "Tips": [
-                    "호감도 Lv.3 달성 후 개방"
+                    "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
                 "Title": "소에 대해 알기 · 세 번째",
                 "Content": "귓가에 자꾸… 「그들」의 목소리가 들려. 포효, 울부짖는 소리… 살육이라고 울부짖지…<br>이건 내 선택의 대가야. 너와는 상관없어",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방"
+                    "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
                 "Title": "소에 대해 알기 · 네 번째",
                 "Content": "모락스? 이 이름에 대해 얼마나 알고 있지?<br>그분은 내게 「소」라는 이름을 지어주고, 날 기나긴 고통에서 해방시켜 주셨어.<br>그분께 불경하게 군다면 너라도 용서할 수 없어",
                 "Tips": [
-                    "호감도 Lv.5 달성 후 개방"
+                    "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
                 "Title": "소에 대해 알기 · 다섯 번째",
                 "Content": "이미 늦었어, 우리 사이엔 얽힌 게 너무 많아. 네가 포기하려 해도 늦었어. 음? 포기를 생각해 본 적 없다고?<br>…「나자의 춤」, 내 전투는 멈추지 않아.<br>하지만 너에 대해서 더 많이 알고 싶어",
                 "Tips": [
-                    "호감도 Lv.6 달성 후 개방"
+                    "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
@@ -319,28 +319,28 @@ var _AvatarFetterConfig_ = {
                 "Title": "돌파의 느낌 · 기",
                 "Content": "이 정도로 괜히 놀라지 마",
                 "Tips": [
-                    "돌파 Lv.「1」 달성 후 개방"
+                    "Unlocks at Ascension Phase 1"
                 ]
             },
             {
                 "Title": "돌파의 느낌 · 승",
                 "Content": "새로운 힘? 이 힘은 참살에나 쓰일 뿐이야",
                 "Tips": [
-                    "돌파 Lv.「2」 달성 후 개방"
+                    "Unlocks at Ascension Phase 2"
                 ]
             },
             {
                 "Title": "돌파의 느낌 · 전",
                 "Content": "힘의 끝은 자아의 파멸이지, 대답해. 어째서 그렇게 집착하는지",
                 "Tips": [
-                    "돌파 Lv.「4」 달성 후 개방"
+                    "Unlocks at Ascension Phase 4"
                 ]
             },
             {
                 "Title": "돌파의 느낌 · 결",
                 "Content": "내 창은 이미 무수한 영혼을 도륙했어. 나 자신도 어둠에 잠식되었고. ——그런데 넌 이런 날 움직이고…「동료」로 삼았어.<br>…날 구하고 싶은 건가? 넌… 정말 이해하기 힘든 생명체군",
                 "Tips": [
-                    "돌파 Lv.「6」 달성 후 개방"
+                    "Unlocks at Ascension Phase 6"
                 ]
             },
             {

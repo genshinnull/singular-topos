@@ -460,7 +460,7 @@ var _AvatarCostumeConfig_ = {
             "JD": 108178,
             "Name": "<b>\"My Way\"</b>",
             "Eff": "Revives a character and restores 15% of Max HP, then restores an additional 550 HP.",
-            "Desc": "Yanfei's specialty. The dish is essentially Crab Roe Tofu done to an incredible degree of regularity. Its dimensions and flavor are all faithfully rendered according to the \"Crab Roe Tofu Laws\" in the recipe, with not a single letter omitted.",
+            "Desc": "Yanfei's specialty is Crab Roe Tofu done to an incredible degree of regularity. Its dimensions and flavor are all faithfully rendered according to the \"Crab Roe Tofu Laws\" in the recipe, with not a single letter omitted.",
             "Recipe": {
                 "100074": 1,
                 "100088": 1

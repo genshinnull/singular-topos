@@ -472,6 +472,84 @@ var _skills = {
             111102
         ]
     },
+    "11111": {
+        "_id": 11111,
+        "Name": "Свирепые кулаки стужи",
+        "Desc": "Наносит <b><color style='color:#99FFFF;'>[b]2101[a]<color style='color:#99FFFFFF'>Крио урон</color></color></b>, <b>1</b> ед.",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_CRYO": 1,
+            "GCG_COST_DICE_VOID": 2
+        },
+        "SP": 1,
+        "C": []
+    },
+    "11112": {
+        "_id": 11112,
+        "Name": "Стремительный ледяной клык",
+        "Desc": "Наносит <b><color style='color:#99FFFF;'>[b]2101[a]<color style='color:#99FFFFFF'>Крио урон</color></color></b>, <b>2</b> ед. У персонажа возникает <color style='color:#FFFFFFFF'>Леденящее наказание</color>.",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_CRYO": 3
+        },
+        "SP": 1,
+        "C": [
+            111111
+        ]
+    },
+    "11113": {
+        "_id": 11113,
+        "Name": "Укус чернозлатого волка",
+        "Desc": "Наносит <b><color style='color:#99FFFF;'>[b]2101[a]<color style='color:#99FFFFFF'>Крио урон</color></color></b>, <b>3</b> ед., вы получаете <color style='color:#FFFFFFFF'>Остатки льдин ЪЪЪ</color>.<br><color style='color:#FFFFFFFF'>Каждый раз, когда персонаж получает по 2 ед. урона или лечения в течение этого раунда,</color> этот навык расходует на 1 дайс меньше (макс. 2).",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_CRYO": 3,
+            "GCG_COST_ENERGY": 3
+        },
+        "SP": 0,
+        "C": [
+            111112
+        ]
+    },
+    "11114": {
+        "_id": 11114,
+        "Name": "",
+        "Desc": "",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": []
+    },
+    "11115": {
+        "_id": 11115,
+        "Name": "",
+        "Desc": "",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": []
+    },
+    "11116": {
+        "_id": 11116,
+        "Name": "Укус чернозлатого волка",
+        "Desc": "<color style='color:#FFFFFFFF'>Каждый раз, когда персонаж получает по 2 ед. урона или лечения в течение этого раунда,</color> взрыв стихии расходует на 1 дайс меньше (макс. 2).",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": []
+    },
     "12011": {
         "_id": 12011,
         "Name": "Шёпот воды",
@@ -995,7 +1073,7 @@ var _skills = {
     "12104": {
         "_id": 12104,
         "Name": "Взвешенный вердикт",
-        "Desc": "На подготовку требуется 1 раунд.<br>Наносит <b><color style='color:#80C0FF;'>[b]2102[a]<color style='color:#80C0FFFF'>Гидро урон</color></color></b>, <b>2</b> ед. Если HP не менее 6, то <color style='color:#FFFFFFFF'>Проникающий урон</color>, который получает персонаж, увеличивается на 1 ед.",
+        "Desc": "На подготовку требуется 1 раунд.<br>Наносит <b><color style='color:#80C0FF;'>[b]2102[a]<color style='color:#80C0FFFF'>Гидро урон</color></color></b>, <b>2</b> ед. Если HP этого персонажа не менее 6, то этот урон увеличивается на 1 ед., а персонаж получает <color style='color:#FFFFFFFF'>Проникающий урон</color>, 1 ед.",
         "Tag": [
             "GCG_SKILL_TAG_A"
         ],
@@ -1011,6 +1089,110 @@ var _skills = {
         "Cost": {},
         "SP": 0,
         "C": []
+    },
+    "12111": {
+        "_id": 12111,
+        "Name": "Приглашение на одиночный танец",
+        "Desc": "Наносит <b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>Физический урон</color></color></b>, <b>2</b> ед.<br><color style='color:#FFFFFFFF'>Один раз за раунд:</color> если у вас нет карты <color style='color:#FFFFFFFF'>Священные и мирские места</color> в руке, вы получаете карту <color style='color:#FFFFFFFF'>Священные и мирские места</color> в руку.",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_HYDRO": 1,
+            "GCG_COST_DICE_VOID": 2
+        },
+        "SP": 1,
+        "C": [
+            112113
+        ]
+    },
+    "12112": {
+        "_id": 12112,
+        "Name": "Салон одиноких сердец",
+        "Desc": "Когда Фурина в форме [b]3504[a]усия, призывается <color style='color:#FFFFFFFF'>Участник салона</color>.<br>Когда Фурина в форме [b]3505[a]пневма, призывается <color style='color:#FFFFFFFF'>Певец Потоков</color>.",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_HYDRO": 3
+        },
+        "SP": 1,
+        "C": [
+            112111,
+            112112
+        ]
+    },
+    "12113": {
+        "_id": 12113,
+        "Name": "Да возрадуются люди",
+        "Desc": "Наносит <b><color style='color:#80C0FF;'>[b]2102[a]<color style='color:#80C0FFFF'>Гидро урон</color></color></b>, <b>3</b> ед., вы получаете <color style='color:#FFFFFFFF'>Всемирное веселье</color>.",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_HYDRO": 3,
+            "GCG_COST_ENERGY": 2
+        },
+        "SP": 0,
+        "C": [
+            112114
+        ]
+    },
+    "12114": {
+        "_id": 12114,
+        "Name": "",
+        "Desc": "",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": []
+    },
+    "12115": {
+        "_id": 12115,
+        "Name": "Архэ: Священные и мирские места",
+        "Desc": "(Пассивный навык) В начале битвы вы получаете карту <color style='color:#FFFFFFFF'>Священные и мирские места</color>.",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": [
+            112113
+        ]
+    },
+    "12121": {
+        "_id": 12121,
+        "Name": "Приглашение на одиночный танец",
+        "Desc": "Наносит <b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>Физический урон</color></color></b>, <b>2</b> ед.<br><color style='color:#FFFFFFFF'>Один раз за раунд:</color> вы получаете карту <color style='color:#FFFFFFFF'>Священные и мирские места</color> в руку.",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_HYDRO": 1,
+            "GCG_COST_DICE_VOID": 2
+        },
+        "SP": 1,
+        "C": [
+            112113
+        ]
+    },
+    "12122": {
+        "_id": 12122,
+        "Name": "Салон одиноких сердец",
+        "Desc": "Когда Фурина в форме [b]3505[a]пневма, призывается <color style='color:#FFFFFFFF'>Певец Потоков</color>.<br>Когда Фурина в форме [b]3504[a]усия, призывается <color style='color:#FFFFFFFF'>Участник салона</color>.",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_HYDRO": 3
+        },
+        "SP": 1,
+        "C": [
+            112112,
+            112111
+        ]
     },
     "13011": {
         "_id": 13011,
@@ -1536,6 +1718,51 @@ var _skills = {
             113112
         ]
     },
+    "13121": {
+        "_id": 13121,
+        "Name": "Танец в огне",
+        "Desc": "Наносит <b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>Физический урон</color></color></b>, <b>2</b> ед.",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_PYRO": 1,
+            "GCG_COST_DICE_VOID": 2
+        },
+        "SP": 1,
+        "C": []
+    },
+    "13122": {
+        "_id": 13122,
+        "Name": "Решительный жар",
+        "Desc": "Наносит <b><color style='color:#FF9999;'>[b]2103[a]<color style='color:#FF9999FF'>Пиро урон</color></color></b>, <b>2</b> ед., затем производит <color style='color:#FFFFFFFF'>Отказ</color> 1 наиболее дорогой карты. При этом вы получаете <color style='color:#FFFFFFFF'>Щит страсти</color>.",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_PYRO": 3
+        },
+        "SP": 1,
+        "C": [
+            113121
+        ]
+    },
+    "13123": {
+        "_id": 13123,
+        "Name": "Струны протеста",
+        "Desc": "Наносит <b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>Физический урон</color></color></b>, <b>3</b> ед., наносит <color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>Проникающий урон</color>, 2 ед.</color> всем неактивным персонажам противника, производит <color style='color:#FFFFFFFF'>Отказ</color> всех ваших карт в руке, вы получаете <color style='color:#FFFFFFFF'>Праздничные огни</color>.",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_PYRO": 3,
+            "GCG_COST_ENERGY": 2
+        },
+        "SP": 0,
+        "C": [
+            113123
+        ]
+    },
     "14011": {
         "_id": 14011,
         "Name": "Стрела возмездия",
@@ -2016,6 +2243,49 @@ var _skills = {
             114102
         ]
     },
+    "14111": {
+        "_id": 14111,
+        "Name": "Теневой меч Синобу",
+        "Desc": "Наносит <b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>Физический урон</color></color></b>, <b>2</b> ед.",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_ELECTRO": 1,
+            "GCG_COST_DICE_VOID": 2
+        },
+        "SP": 1,
+        "C": []
+    },
+    "14112": {
+        "_id": 14112,
+        "Name": "Освящающее кольцо",
+        "Desc": "Создаёт <color style='color:#FFFFFFFF'>Травяное кольцо освящения</color>. Если у этого персонажа не менее 6 HP, то он получает <color style='color:#FFFFFFFF'>Проникающий урон</color>, 2 ед.",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_ELECTRO": 3
+        },
+        "SP": 1,
+        "C": [
+            114111
+        ]
+    },
+    "14113": {
+        "_id": 14113,
+        "Name": "Обряд Гёэй Наруками Карияма",
+        "Desc": "Наносит <b><color style='color:#FFACFF;'>[b]2104[a]<color style='color:#FFACFFFF'>Электро урон</color></color></b>, <b>4</b> ед., восстанавливает 2 HP этому персонажу.",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_ELECTRO": 3,
+            "GCG_COST_ENERGY": 2
+        },
+        "SP": 0,
+        "C": []
+    },
     "15011": {
         "_id": 15011,
         "Name": "Базовая эссенция ветра",
@@ -2390,6 +2660,51 @@ var _skills = {
             115082
         ]
     },
+    "15091": {
+        "_id": 15091,
+        "Name": "Парфянский выстрел",
+        "Desc": "Наносит <b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>Физический урон</color></color></b>, <b>2</b> ед.",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_ANEMO": 1,
+            "GCG_COST_DICE_VOID": 2
+        },
+        "SP": 1,
+        "C": []
+    },
+    "15092": {
+        "_id": 15092,
+        "Name": "Царство ветров насамджнин",
+        "Desc": "Наносит <b><color style='color:#80FFD7;'>[b]2105[a]<color style='color:#80FFD7FF'>Анемо урон</color></color></b>, <b>3</b> ед. У персонажа возникает <color style='color:#FFFFFFFF'>Проявление бури</color>.",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_ANEMO": 3
+        },
+        "SP": 1,
+        "C": [
+            115091
+        ]
+    },
+    "15093": {
+        "_id": 15093,
+        "Name": "Тайные тропы ветров",
+        "Desc": "Наносит <b><color style='color:#80FFD7;'>[b]2105[a]<color style='color:#80FFD7FF'>Анемо урон</color></color></b>, <b>1</b> ед. Призывает помощника: <color style='color:#FFFFFFFF'>Ослепительный многогранник</color>.",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_ANEMO": 3,
+            "GCG_COST_ENERGY": 2
+        },
+        "SP": 0,
+        "C": [
+            115093
+        ]
+    },
     "16011": {
         "_id": 16011,
         "Name": "Сверкающий дождь",
@@ -2677,6 +2992,74 @@ var _skills = {
             116061,
             116062
         ]
+    },
+    "16071": {
+        "_id": 16071,
+        "Name": "Облачный удар",
+        "Desc": "Наносит <b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>Физический урон</color></color></b>, <b>2</b> ед.",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_GEO": 1,
+            "GCG_COST_DICE_VOID": 2
+        },
+        "SP": 1,
+        "C": []
+    },
+    "16072": {
+        "_id": 16072,
+        "Name": "Вихревое представление",
+        "Desc": "Вы получаете <color style='color:#FFFFFFFF'>Строй облачных флагов</color>, персонаж получает <color style='color:#FFFFFFFF'>Щит кружащих облаков</color>, начинается <color style='color:#FFFFFFFF'>Подготовка навыка</color>: <color style='color:#FFFFFFFF'>Взмах копьём</color>.",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_GEO": 3
+        },
+        "SP": 1,
+        "C": [
+            116073,
+            116071
+        ]
+    },
+    "16073": {
+        "_id": 16073,
+        "Name": "Стяг разрушителя скал",
+        "Desc": "Наносит <b><color style='color:#FFE699;'>[b]2106[a]<color style='color:#FFE699FF'>Гео урон</color></color></b>, <b>2</b> ед., вы получаете <color style='color:#FFFFFFFF'>Строй облачных флагов</color> (3 уровня).",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_GEO": 3,
+            "GCG_COST_ENERGY": 2
+        },
+        "SP": 0,
+        "C": [
+            116073
+        ]
+    },
+    "16074": {
+        "_id": 16074,
+        "Name": "Взмах копьём",
+        "Desc": "Наносит <b><color style='color:#FFE699;'>[b]2106[a]<color style='color:#FFE699FF'>Гео урон</color></color></b>, <b>2</b> ед. Если вы уже разыграли хотя бы одну карту <color style='color:#FFFFFFFF'>Отказ</color> или <color style='color:#FFFFFFFF'>Гармонизация</color> в этом раунде, этот урон увеличивается на 1 ед.",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": []
+    },
+    "16075": {
+        "_id": 16075,
+        "Name": "",
+        "Desc": "",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": []
     },
     "17011": {
         "_id": 17011,
@@ -3004,6 +3387,52 @@ var _skills = {
         "SP": 0,
         "C": [
             117073
+        ]
+    },
+    "17081": {
+        "_id": 17081,
+        "Name": "Схематическая настройка",
+        "Desc": "Наносит <b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>Физический урон</color></color></b>, <b>2</b> ед.",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_DENDRO": 1,
+            "GCG_COST_DICE_VOID": 2
+        },
+        "SP": 1,
+        "C": []
+    },
+    "17082": {
+        "_id": 17082,
+        "Name": "Творческое мастерство",
+        "Desc": "Наносит <b><color style='color:#99FF88;'>[b]2107[a]<color style='color:#7EC236FF'>Дендро урон</color></color></b>, <b>2</b> ед., вы получаете <color style='color:#FFFFFFFF'>Взрывное сканирование</color>.",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_DENDRO": 3
+        },
+        "SP": 1,
+        "C": [
+            117082
+        ]
+    },
+    "17083": {
+        "_id": 17083,
+        "Name": "Расписной купол",
+        "Desc": "Наносит <b><color style='color:#99FF88;'>[b]2107[a]<color style='color:#7EC236FF'>Дендро урон</color></color></b>, <b>3</b> ед., этот персонаж получает <color style='color:#FFFFFFFF'>Помощь Мехрака</color>, создаёт <color style='color:#FFFFFFFF'>Взрывное сканирование</color> (2 уровня).",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_DENDRO": 3,
+            "GCG_COST_ENERGY": 2
+        },
+        "SP": 0,
+        "C": [
+            117081,
+            117082
         ]
     },
     "21011": {
@@ -3383,6 +3812,169 @@ var _skills = {
         "SP": 0,
         "C": []
     },
+    "22031": {
+        "_id": 22031,
+        "Name": "Рассекающий удар",
+        "Desc": "Наносит <b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>Физический урон</color></color></b>, <b>2</b> ед.",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_HYDRO": 1,
+            "GCG_COST_DICE_VOID": 2
+        },
+        "SP": 1,
+        "C": []
+    },
+    "22032": {
+        "_id": 22032,
+        "Name": "Остриё вихря",
+        "Desc": "Наносит <b><color style='color:#80C0FF;'>[b]2102[a]<color style='color:#80C0FFFF'>Гидро урон</color></color></b>, <b>2</b> ед., после чего начинается <color style='color:#FFFFFFFF'>Подготовка навыка</color>: <color style='color:#FFFFFFFF'>Волнистые клинки</color>.",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_HYDRO": 3
+        },
+        "SP": 1,
+        "C": []
+    },
+    "22033": {
+        "_id": 22033,
+        "Name": "Встряска водоворота",
+        "Desc": "Наносит <b><color style='color:#80C0FF;'>[b]2102[a]<color style='color:#80C0FFFF'>Гидро урон</color></color></b>, <b>3</b> ед. Создаёт <color style='color:#FFFFFFFF'>Проклятие Скрытого течения</color> противнику.",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_HYDRO": 3,
+            "GCG_COST_ENERGY": 2
+        },
+        "SP": 0,
+        "C": [
+            122033
+        ]
+    },
+    "22034": {
+        "_id": 22034,
+        "Name": "Водное перерождение",
+        "Desc": "(Пассивный) В начале сражения у персонажа будет <color style='color:#FFFFFFFF'>Водное перерождение</color>.",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": [
+            122031
+        ]
+    },
+    "22035": {
+        "_id": 22035,
+        "Name": "Волнистые клинки",
+        "Desc": "Наносит <b><color style='color:#80C0FF;'>[b]2102[a]<color style='color:#80C0FFFF'>Гидро урон</color></color></b>, <b>1</b> ед.",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_HYDRO": 3
+        },
+        "SP": 0,
+        "C": []
+    },
+    "22036": {
+        "_id": 22036,
+        "Name": "Заградительный поток",
+        "Desc": "(Пассивный навык) Когда персонаж вызывает <color style='color:#FFFFFFFF'>Водное перерождение</color>: персонаж получает <color style='color:#FFFFFFFF'>Импульсный щит</color>.",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": [
+            122031,
+            122035
+        ]
+    },
+    "22037": {
+        "_id": 22037,
+        "Name": "Сломанный щит",
+        "Desc": "",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": []
+    },
+    "22038": {
+        "_id": 22038,
+        "Name": "Водное перерождение",
+        "Desc": "",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": []
+    },
+    "22041": {
+        "_id": 22041,
+        "Name": "Рассекающие волны",
+        "Desc": "Наносит <b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>Физический урон</color></color></b>, <b>2</b> ед.",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_HYDRO": 1,
+            "GCG_COST_DICE_VOID": 2
+        },
+        "SP": 1,
+        "C": []
+    },
+    "22042": {
+        "_id": 22042,
+        "Name": "Метеоритный шторм",
+        "Desc": "Наносит <b><color style='color:#80C0FF;'>[b]2102[a]<color style='color:#80C0FFFF'>Гидро урон</color></color></b>, <b>2</b> ед. За каждые 3 ед. <color style='color:#FFFFFFFF'>Аномальная анатомия</color> персонажа этот урон увеличивается на 1 ед. (не более 4 ед.). После этого происходит <color style='color:#FFFFFFFF'>Отказ</color> самой дорогой карты в руке.",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_HYDRO": 3
+        },
+        "SP": 1,
+        "C": [
+            122042
+        ]
+    },
+    "22043": {
+        "_id": 22043,
+        "Name": "Разрушительный пожиратель",
+        "Desc": "Наносит <b><color style='color:#80C0FF;'>[b]2102[a]<color style='color:#80C0FFFF'>Гидро урон</color></color></b>, <b>1</b> ед., наносит <color style='color:#FFFFFFFF'>Проникающий урон</color>, 1 ед. всем неактивным персонажам противника. Призывает помощника <color style='color:#FFFFFFFF'>Тёмные тени</color>.",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_HYDRO": 3,
+            "GCG_COST_ENERGY": 2
+        },
+        "SP": 0,
+        "C": [
+            122043
+        ]
+    },
+    "22044": {
+        "_id": 22044,
+        "Name": "Бесконечный аппетит",
+        "Desc": "(Пассивный навык) В начале битвы вы получаете карту <color style='color:#FFFFFFFF'>Подземелье поглощения</color>.",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": [
+            122041
+        ]
+    },
     "23011": {
         "_id": 23011,
         "Name": "Укол",
@@ -3520,6 +4112,28 @@ var _skills = {
         "SP": 0,
         "C": []
     },
+    "23027": {
+        "_id": 23027,
+        "Name": "Эгида пламени бездны",
+        "Desc": "",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": []
+    },
+    "23028": {
+        "_id": 23028,
+        "Name": "Огненное перерождение",
+        "Desc": "",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": []
+    },
     "23031": {
         "_id": 23031,
         "Name": "Палящий свет",
@@ -3600,6 +4214,118 @@ var _skills = {
         "Cost": {},
         "SP": 0,
         "C": []
+    },
+    "23041": {
+        "_id": 23041,
+        "Name": "Дробящая хватка",
+        "Desc": "Наносит <b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>Физический урон</color></color></b>, <b>2</b> ед.",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_PYRO": 1,
+            "GCG_COST_DICE_VOID": 2
+        },
+        "SP": 1,
+        "C": []
+    },
+    "23042": {
+        "_id": 23042,
+        "Name": "Взрывная жара",
+        "Desc": "Наносит <b><color style='color:#FF9999;'>[b]2103[a]<color style='color:#FF9999FF'>Пиро урон</color></color></b>, <b>1</b> ед. Если у этого персонажа <color style='color:#FFFFFFFF'>Щит бронекраба</color> не менее 7 ур., то этот урон увеличивается на 1 ед.<br>Затем <color style='color:#FFFFFFFF'>Щит бронекраба</color> этого персонажа увеличивается на 2 ур.",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_PYRO": 3
+        },
+        "SP": 1,
+        "C": [
+            123041
+        ]
+    },
+    "23043": {
+        "_id": 23043,
+        "Name": "Взрыв на линии боя",
+        "Desc": "У персонажа начинается <color style='color:#FFFFFFFF'>Подготовка навыка</color>: <color style='color:#FFFFFFFF'>Огненный взрыв</color>.",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_PYRO": 3,
+            "GCG_COST_ENERGY": 2
+        },
+        "SP": 0,
+        "C": []
+    },
+    "23044": {
+        "_id": 23044,
+        "Name": "Имперская броня",
+        "Desc": "(Пассивный навык) <color style='color:#FFFFFFFF'>В начале битвы:</color> у персонажа сразу есть <color style='color:#FFFFFFFF'>Щит бронекраба</color> (5 ур.).<br><color style='color:#FFFFFFFF'>Когда вы совершаете любое действие</color>: если у вас есть [b]4007[a]<color style='color:#FFFFFFFF'>Щит</color> или боевой статус [b]4007[a]<color style='color:#FFFFFFFF'>Щит</color> (не считая Щит бронекраба), то все они исчезают, и за каждый исчезнувший статус активировавший этот эффект персонаж получает <color style='color:#FFFFFFFF'>Щит бронекраба</color> (2 ур.).",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": [
+            123041
+        ]
+    },
+    "23046": {
+        "_id": 23046,
+        "Name": "Огненный взрыв",
+        "Desc": "На подготовку требуется 1 раунд.<br>Наносит <b><color style='color:#FF9999;'>[b]2103[a]<color style='color:#FF9999FF'>Пиро урон</color></color></b>, <b>1</b> ед. Все неактивные персонажи противника получают <color style='color:#FFFFFFFF'>Проникающий урон</color>, 2 ед. Если у этого персонажа есть <color style='color:#FFFFFFFF'>Щит бронекраба</color>, то за каждые 2 ур. Щита этот навык наносит на 1 ед. [b]2103[a]<color style='color:#FF9999FF'>Пиро урон</color>а больше.",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": [
+            123041
+        ]
+    },
+    "23047": {
+        "_id": 23047,
+        "Name": "Имперская броня",
+        "Desc": "",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": []
+    },
+    "23048": {
+        "_id": 23048,
+        "Name": "Взрыв на линии боя",
+        "Desc": "У персонажа добавляется <color style='color:#FFFFFFFF'>Щит бронекраба</color> (3 ед.). Начинается <color style='color:#FFFFFFFF'>Подготовка навыка</color>: <color style='color:#FFFFFFFF'>Огненный взрыв</color>.",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_PYRO": 3,
+            "GCG_COST_ENERGY": 2
+        },
+        "SP": 0,
+        "C": [
+            123041
+        ]
+    },
+    "23049": {
+        "_id": 23049,
+        "Name": "Взрыв на линии боя",
+        "Desc": "У персонажа добавляется <color style='color:#FFFFFFFF'>Щит бронекраба</color> (6 ед.). Начинается <color style='color:#FFFFFFFF'>Подготовка навыка</color>: <color style='color:#FFFFFFFF'>Огненный взрыв</color>.",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_PYRO": 3,
+            "GCG_COST_ENERGY": 2
+        },
+        "SP": 0,
+        "C": [
+            123041
+        ]
     },
     "24011": {
         "_id": 24011,
@@ -3934,6 +4660,65 @@ var _skills = {
         "SP": 0,
         "C": []
     },
+    "24051": {
+        "_id": 24051,
+        "Name": "Удар скорпиона",
+        "Desc": "Наносит <b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>Физический урон</color></color></b>, <b>2</b> ед.",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_ELECTRO": 1,
+            "GCG_COST_DICE_VOID": 2
+        },
+        "SP": 1,
+        "C": []
+    },
+    "24052": {
+        "_id": 24052,
+        "Name": "Шипастый хребет",
+        "Desc": "Наносит <b><color style='color:#FFACFF;'>[b]2104[a]<color style='color:#FFACFFFF'>Электро урон</color></color></b>, <b>3</b> ед.<br>Создаёт карту <color style='color:#FFFFFFFF'>Энергетический блок Потрошителя</color> и помещает её среди первых двух карт вашей колоды.",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_ELECTRO": 3
+        },
+        "SP": 1,
+        "C": [
+            124051
+        ]
+    },
+    "24053": {
+        "_id": 24053,
+        "Name": "Громогласный снаряд",
+        "Desc": "Наносит <b><color style='color:#FFACFF;'>[b]2104[a]<color style='color:#FFACFFFF'>Электро урон</color></color></b>, <b>3</b> ед., сбрасывает до 3 карт <color style='color:#FFFFFFFF'>Энергетический блок Потрошителя</color> из руки, создаёт <color style='color:#FFFFFFFF'>Громогласная западня</color> на поле противника.",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_ELECTRO": 3,
+            "GCG_COST_ENERGY": 2
+        },
+        "SP": 0,
+        "C": [
+            124051,
+            124052
+        ]
+    },
+    "24054": {
+        "_id": 24054,
+        "Name": "Бессмертные останки: Электро",
+        "Desc": "(Пассивный навык) В конце раунда создаёт <color style='color:#FFFFFFFF'>Энергетический блок Потрошителя</color> ×2 и помещает их в случайные места среди верхних 10 карт вашей колоды.",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": [
+            124051
+        ]
+    },
     "25011": {
         "_id": 25011,
         "Name": "Итимондзи",
@@ -4071,6 +4856,77 @@ var _skills = {
         "Cost": {},
         "SP": 0,
         "C": []
+    },
+    "25031": {
+        "_id": 25031,
+        "Name": "Кружащий хвост",
+        "Desc": "Наносит <b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>Физический урон</color></color></b>, <b>2</b> ед.",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_ANEMO": 1,
+            "GCG_COST_DICE_VOID": 2
+        },
+        "SP": 1,
+        "C": []
+    },
+    "25032": {
+        "_id": 25032,
+        "Name": "Вихревой удар",
+        "Desc": "Наносит <b><color style='color:#80FFD7;'>[b]2105[a]<color style='color:#80FFD7FF'>Анемо урон</color></color></b>, <b>2</b> ед., вы берёте <color style='color:#FFFFFFFF'>Энергетический блок Потрошителя</color> (1 карту). За каждую карту <color style='color:#FFFFFFFF'>Энергетический блок Потрошителя</color> в руке вы берёте 1 карту (до 2 карт за раунд).",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_ANEMO": 3
+        },
+        "SP": 1,
+        "C": [
+            124051
+        ]
+    },
+    "25033": {
+        "_id": 25033,
+        "Name": "Шквальное торнадо",
+        "Desc": "Наносит <b><color style='color:#80FFD7;'>[b]2105[a]<color style='color:#80FFD7FF'>Анемо урон</color></color></b>, <b>2</b> ед., происходит <color style='color:#FFFFFFFF'>Отказ</color> всех карты <color style='color:#FFFFFFFF'>Энергетический блок Потрошителя</color> в руке. <color style='color:#FFFFFFFF'>Отказ</color> каждых двух карт удваивает этот урон.",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_ANEMO": 3,
+            "GCG_COST_ENERGY": 2
+        },
+        "SP": 0,
+        "C": [
+            124051
+        ]
+    },
+    "25034": {
+        "_id": 25034,
+        "Name": "Бессмертные останки: Анемо",
+        "Desc": "(Пассивный навык) В начале битвы вы получаете 6 карт <color style='color:#FFFFFFFF'>Энергетический блок Потрошителя</color>, которые попадают в вашу колоду.",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": [
+            124051
+        ]
+    },
+    "25035": {
+        "_id": 25035,
+        "Name": "Бессмертные останки: Анемо",
+        "Desc": "(Пассивный навык) В начале битвы вы получаете 6 карт <color style='color:#FFFFFFFF'>Энергетический блок Потрошителя</color>, которые попадают в вашу колоду.",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": [
+            124051
+        ]
     },
     "26011": {
         "_id": 26011,
@@ -4297,6 +5153,68 @@ var _skills = {
         "SP": 0,
         "C": [
             127011
+        ]
+    },
+    "27021": {
+        "_id": 27021,
+        "Name": "Клинок изгнанника",
+        "Desc": "Наносит <b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>Физический урон</color></color></b>, <b>2</b> ед.",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_DENDRO": 1,
+            "GCG_COST_DICE_VOID": 2
+        },
+        "SP": 1,
+        "C": []
+    },
+    "27022": {
+        "_id": 27022,
+        "Name": "Поток жизни",
+        "Desc": "Наносит <b><color style='color:#99FF88;'>[b]2107[a]<color style='color:#7EC236FF'>Дендро урон</color></color></b>, <b>2</b> ед., вы берёте 1 карту <color style='color:#FFFFFFFF'>Пробуждение фамильяра</color>, вы получаете карту <color style='color:#FFFFFFFF'>Забота оазиса</color> (1 уровень).",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_DENDRO": 3
+        },
+        "SP": 1,
+        "C": [
+            127021,
+            127026
+        ]
+    },
+    "27023": {
+        "_id": 27023,
+        "Name": "Последнее падение",
+        "Desc": "Наносит <b><color style='color:#99FF88;'>[b]2107[a]<color style='color:#7EC236FF'>Дендро урон</color></color></b>, <b>4</b> ед., вы берёте 1 карту <color style='color:#FFFFFFFF'>Пробуждение фамильяра</color>, вы получаете карту <color style='color:#FFFFFFFF'>Забота оазиса</color> (2 уровня).",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_DENDRO": 3,
+            "GCG_COST_ENERGY": 2
+        },
+        "SP": 0,
+        "C": [
+            127021,
+            127026
+        ]
+    },
+    "27024": {
+        "_id": 27024,
+        "Name": "Призыв размножения",
+        "Desc": "(Пассивный навык) В начале сражения создаёт 6 <color style='color:#FFFFFFFF'>Пробуждение фамильяра</color> и случайно кладёт их в колоду. Когда вы призываете 4 <color style='color:#FFFFFFFF'>Размножающийся организм</color>, этот персонаж получает <color style='color:#FFFFFFFF'>Пробуждённое Сердце оазиса</color> и <color style='color:#FFFFFFFF'>[b]4007[a]<color style='color:#FFFFFFFF'>Щит</color></color>, 2 ед.",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": [
+            127021,
+            127022,
+            127027
         ]
     },
     "30011": {
@@ -4667,6 +5585,218 @@ var _skills = {
     "30073": {
         "_id": 30073,
         "Name": "Взрывной выстрел",
+        "Desc": "Наносит <b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>Физический урон</color></color></b>, <b>4</b> ед.",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_SAME": 3,
+            "GCG_COST_ENERGY": 2
+        },
+        "SP": 0,
+        "C": []
+    },
+    "30081": {
+        "_id": 30081,
+        "Name": "Таран",
+        "Desc": "Наносит <b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>Физический урон</color></color></b>, <b>1</b> ед.",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_VOID": 2
+        },
+        "SP": 1,
+        "C": []
+    },
+    "30082": {
+        "_id": 30082,
+        "Name": "Тяжёлый таран",
+        "Desc": "Наносит <b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>Физический урон</color></color></b>, <b>2</b> ед.",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_SAME": 3
+        },
+        "SP": 1,
+        "C": []
+    },
+    "30083": {
+        "_id": 30083,
+        "Name": "Накачка",
+        "Desc": "Наносит <b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>Физический урон</color></color></b>, <b>3</b> ед., персонаж возвращается в состояние архэ по умолчанию.",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_SAME": 3,
+            "GCG_COST_ENERGY": 1
+        },
+        "SP": 0,
+        "C": []
+    },
+    "30091": {
+        "_id": 30091,
+        "Name": "Таран",
+        "Desc": "Наносит <b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>Физический урон</color></color></b>, <b>2</b> ед.",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_VOID": 3
+        },
+        "SP": 1,
+        "C": []
+    },
+    "30092": {
+        "_id": 30092,
+        "Name": "Усиление энергии: усия",
+        "Desc": "Наносит <b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>Физический урон</color></color></b>, <b>2</b> ед. У персонажа возникает <color style='color:#FFFFFFFF'>Усиление энергии: усия</color>.",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_SAME": 3
+        },
+        "SP": 1,
+        "C": [
+            130091
+        ]
+    },
+    "30093": {
+        "_id": 30093,
+        "Name": "Детонация: усия",
+        "Desc": "Наносит <b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>Физический урон</color></color></b>, <b>3</b> ед. У персонажа возникает <color style='color:#FFFFFFFF'>Усиление энергии: усия</color>.",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_SAME": 3,
+            "GCG_COST_ENERGY": 1
+        },
+        "SP": 0,
+        "C": [
+            130091
+        ]
+    },
+    "30094": {
+        "_id": 30094,
+        "Name": "Усиление каркаса: усия",
+        "Desc": "Ваш персонаж наносит на 1 ед. урона больше.",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": []
+    },
+    "30095": {
+        "_id": 30095,
+        "Name": "Энергетическое свойство: усия",
+        "Desc": "<color style='color:#FFFFFFFF'>Получив урон от персонажа с [b]3505[a]архэ: пневма,</color> этот персонаж получает состояние «<color style='color:#FFFFFFFF'>Деактивировано</color>» и <color style='color:#FFFFFFFF'>не может использовать навыки</color> до конца раунда.",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": []
+    },
+    "30101": {
+        "_id": 30101,
+        "Name": "Таран",
+        "Desc": "Наносит <b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>Физический урон</color></color></b>, <b>2</b> ед.",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_VOID": 3
+        },
+        "SP": 1,
+        "C": []
+    },
+    "30102": {
+        "_id": 30102,
+        "Name": "Усиление энергии: пневма",
+        "Desc": "Наносит <b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>Физический урон</color></color></b>, <b>2</b> ед. У персонажа возникает <color style='color:#FFFFFFFF'>Усиление энергии: пневма</color>.",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_SAME": 3
+        },
+        "SP": 1,
+        "C": [
+            130101
+        ]
+    },
+    "30103": {
+        "_id": 30103,
+        "Name": "Детонация: пневма",
+        "Desc": "Наносит <b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>Физический урон</color></color></b>, <b>2</b> ед. У персонажа возникает <color style='color:#FFFFFFFF'>Усиление энергии: пневма</color>.",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_SAME": 3,
+            "GCG_COST_ENERGY": 1
+        },
+        "SP": 0,
+        "C": [
+            130101
+        ]
+    },
+    "30104": {
+        "_id": 30104,
+        "Name": "Ремонт каркаса: пневма",
+        "Desc": "<color style='color:#FFFFFFFF'>Когда ваш персонаж использует навык:</color> ваш персонаж, получивший наибольший урон, восстанавливает 1 HP.",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": []
+    },
+    "30105": {
+        "_id": 30105,
+        "Name": "Энергетическое свойство: пневма",
+        "Desc": "<color style='color:#FFFFFFFF'>Получив урон от персонажа с [b]3504[a]архэ: усия,</color> этот персонаж получает состояние «<color style='color:#FFFFFFFF'>Деактивировано</color>» и <color style='color:#FFFFFFFF'>не может использовать навыки</color> до конца раунда.",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": []
+    },
+    "30111": {
+        "_id": 30111,
+        "Name": "Лёгкий удар",
+        "Desc": "Наносит <b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>Физический урон</color></color></b>, <b>1</b> ед.",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_VOID": 2
+        },
+        "SP": 1,
+        "C": []
+    },
+    "30112": {
+        "_id": 30112,
+        "Name": "Пронзающее дуновение",
+        "Desc": "Наносит <b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>Физический урон</color></color></b>, <b>3</b> ед.",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_SAME": 3
+        },
+        "SP": 1,
+        "C": []
+    },
+    "30113": {
+        "_id": 30113,
+        "Name": "Сокрушительный пинок",
         "Desc": "Наносит <b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>Физический урон</color></color></b>, <b>4</b> ед.",
         "Tag": [
             "GCG_SKILL_TAG_Q"
@@ -5528,6 +6658,71 @@ var _skills = {
             "GCG_COST_DICE_HYDRO": 3,
             "GCG_COST_ENERGY": 2
         },
+        "SP": 0,
+        "C": []
+    },
+    "32081": {
+        "_id": 32081,
+        "Name": "Яростный пинок",
+        "Desc": "Наносит <b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>Физический урон</color></color></b>, <b>2</b> ед.",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_HYDRO": 1,
+            "GCG_COST_DICE_VOID": 2
+        },
+        "SP": 1,
+        "C": []
+    },
+    "32082": {
+        "_id": 32082,
+        "Name": "Вихрь клинков",
+        "Desc": "Наносит <b><color style='color:#80C0FF;'>[b]2102[a]<color style='color:#80C0FFFF'>Гидро урон</color></color></b>, <b>3</b> ед.",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_HYDRO": 3
+        },
+        "SP": 1,
+        "C": []
+    },
+    "32083": {
+        "_id": 32083,
+        "Name": "Острый вальс",
+        "Desc": "Наносит <b><color style='color:#80C0FF;'>[b]2102[a]<color style='color:#80C0FFFF'>Гидро урон</color></color></b>, <b>5</b> ед.",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_HYDRO": 3,
+            "GCG_COST_ENERGY": 2
+        },
+        "SP": 0,
+        "C": []
+    },
+    "32084": {
+        "_id": 32084,
+        "Name": "Единица поддержки: усия",
+        "Desc": "(Пассивный навык) В начале битвы вы сразу получаете карту <color style='color:#FFFFFFFF'>Мек: Сигнализация области (усия)</color>.",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": [
+            132081
+        ]
+    },
+    "32085": {
+        "_id": 32085,
+        "Name": "Архэ: усия",
+        "Desc": "<color style='color:#FFFFFFFF'>Получив урон от персонажа с [b]3505[a]архэ: пневма,</color> этот персонаж получает состояние «<color style='color:#FFFFFFFF'>Деактивировано</color>» и <color style='color:#FFFFFFFF'>не может использовать навыки</color> до конца раунда.",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
         "SP": 0,
         "C": []
     },
@@ -6531,6 +7726,113 @@ var _skills = {
             134091
         ]
     },
+    "34101": {
+        "_id": 34101,
+        "Name": "Ударный посох",
+        "Desc": "Наносит <b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>Физический урон</color></color></b>, <b>1</b> ед.",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_VOID": 2
+        },
+        "SP": 1,
+        "C": []
+    },
+    "34102": {
+        "_id": 34102,
+        "Name": "Грозовой тотем",
+        "Desc": "Наносит <b><color style='color:#FFACFF;'>[b]2104[a]<color style='color:#FFACFFFF'>Электро урон</color></color></b>, <b>2</b> ед. Вызывает <color style='color:#FFFFFFFF'>Грозовой посох</color> у противника.",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_ELECTRO": 3
+        },
+        "SP": 1,
+        "C": [
+            134101
+        ]
+    },
+    "34103": {
+        "_id": 34103,
+        "Name": "Громовые чары",
+        "Desc": "Наносит <b><color style='color:#FFACFF;'>[b]2104[a]<color style='color:#FFACFFFF'>Электро урон</color></color></b>, <b>5</b> ед.",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_ELECTRO": 3,
+            "GCG_COST_ENERGY": 2
+        },
+        "SP": 0,
+        "C": []
+    },
+    "34111": {
+        "_id": 34111,
+        "Name": "Пронзающее дуновение",
+        "Desc": "Наносит <b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>Физический урон</color></color></b>, <b>2</b> ед.",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_ELECTRO": 1,
+            "GCG_COST_DICE_VOID": 2
+        },
+        "SP": 1,
+        "C": []
+    },
+    "34112": {
+        "_id": 34112,
+        "Name": "Молниеносный налёт",
+        "Desc": "Наносит <b><color style='color:#FFACFF;'>[b]2104[a]<color style='color:#FFACFFFF'>Электро урон</color></color></b>, <b>3</b> ед.",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_ELECTRO": 3
+        },
+        "SP": 1,
+        "C": []
+    },
+    "34113": {
+        "_id": 34113,
+        "Name": "Скачущий гром",
+        "Desc": "Наносит <b><color style='color:#FFACFF;'>[b]2104[a]<color style='color:#FFACFFFF'>Электро урон</color></color></b>, <b>5</b> ед.",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_ELECTRO": 3,
+            "GCG_COST_ENERGY": 2
+        },
+        "SP": 0,
+        "C": []
+    },
+    "34114": {
+        "_id": 34114,
+        "Name": "Единица поддержки: пневма",
+        "Desc": "(Пассивный навык) В начале битвы вы сразу получаете карту <color style='color:#FFFFFFFF'>Мек: Сигнализация области (пневма)</color>.",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": [
+            134111
+        ]
+    },
+    "34115": {
+        "_id": 34115,
+        "Name": "Архэ: пневма",
+        "Desc": "<color style='color:#FFFFFFFF'>Получив урон от персонажа с [b]3504[a]архэ: усия,</color> этот персонаж получает состояние «<color style='color:#FFFFFFFF'>Деактивировано</color>» и <color style='color:#FFFFFFFF'>не может использовать навыки</color> до конца раунда.",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": []
+    },
     "35011": {
         "_id": 35011,
         "Name": "Удар посохом",
@@ -7186,375 +8488,6 @@ var _skills = {
         "Cost": {},
         "SP": 0,
         "C": []
-    },
-    "14111": {
-        "_id": 14111,
-        "Name": "Теневой меч Синобу",
-        "Desc": "Наносит __KEY__ELEMENT, __KEY__DAMAGE ед.",
-        "Tag": [
-            "GCG_SKILL_TAG_A"
-        ],
-        "Cost": {
-            "GCG_COST_DICE_ELECTRO": 1,
-            "GCG_COST_DICE_VOID": 2
-        },
-        "SP": 1,
-        "C": []
-    },
-    "14112": {
-        "_id": 14112,
-        "Name": "Освящающее кольцо",
-        "Desc": "Создаёт <color style='color:#FFFFFFFF'>Травяное кольцо освящения</color>. Если у этого персонажа не менее 6 HP, то он получает <color style='color:#FFFFFFFF'>Проникающий урон</color>, 2 ед.",
-        "Tag": [
-            "GCG_SKILL_TAG_E"
-        ],
-        "Cost": {
-            "GCG_COST_DICE_ELECTRO": 3
-        },
-        "SP": 1,
-        "C": [
-            114111
-        ]
-    },
-    "14113": {
-        "_id": 14113,
-        "Name": "Обряд Гёэй Наруками Карияма",
-        "Desc": "Наносит __KEY__ELEMENT, __KEY__DAMAGE ед., восстанавливает 2 HP этому персонажу.",
-        "Tag": [
-            "GCG_SKILL_TAG_Q"
-        ],
-        "Cost": {
-            "GCG_COST_DICE_ELECTRO": 3,
-            "GCG_COST_ENERGY": 2
-        },
-        "SP": 0,
-        "C": []
-    },
-    "15091": {
-        "_id": 15091,
-        "Name": "Парфянский выстрел",
-        "Desc": "Наносит __KEY__ELEMENT, __KEY__DAMAGE ед.",
-        "Tag": [
-            "GCG_SKILL_TAG_A"
-        ],
-        "Cost": {
-            "GCG_COST_DICE_ANEMO": 1,
-            "GCG_COST_DICE_VOID": 2
-        },
-        "SP": 1,
-        "C": []
-    },
-    "15092": {
-        "_id": 15092,
-        "Name": "Царство ветров насамджнин",
-        "Desc": "Наносит __KEY__ELEMENT, __KEY__DAMAGE ед. У персонажа возникает <color style='color:#FFFFFFFF'>Проявление бури</color>.",
-        "Tag": [
-            "GCG_SKILL_TAG_E"
-        ],
-        "Cost": {
-            "GCG_COST_DICE_ANEMO": 3
-        },
-        "SP": 1,
-        "C": [
-            115091
-        ]
-    },
-    "15093": {
-        "_id": 15093,
-        "Name": "Тайные тропы ветров",
-        "Desc": "Наносит __KEY__ELEMENT, __KEY__DAMAGE ед. Призывает помощника: <color style='color:#FFFFFFFF'>Ослепительный многогранник</color>.",
-        "Tag": [
-            "GCG_SKILL_TAG_Q"
-        ],
-        "Cost": {
-            "GCG_COST_DICE_ANEMO": 3,
-            "GCG_COST_ENERGY": 2
-        },
-        "SP": 0,
-        "C": [
-            115093
-        ]
-    },
-    "22031": {
-        "_id": 22031,
-        "Name": "Рассекающий удар",
-        "Desc": "Наносит __KEY__ELEMENT, __KEY__DAMAGE ед.",
-        "Tag": [
-            "GCG_SKILL_TAG_A"
-        ],
-        "Cost": {
-            "GCG_COST_DICE_HYDRO": 1,
-            "GCG_COST_DICE_VOID": 2
-        },
-        "SP": 1,
-        "C": []
-    },
-    "22032": {
-        "_id": 22032,
-        "Name": "Остриё вихря",
-        "Desc": "Наносит __KEY__ELEMENT, __KEY__DAMAGE ед., после чего начинается <color style='color:#FFFFFFFF'>Подготовка навыка</color>: <color style='color:#FFFFFFFF'>Волнистые клинки</color>.",
-        "Tag": [
-            "GCG_SKILL_TAG_E"
-        ],
-        "Cost": {
-            "GCG_COST_DICE_HYDRO": 3
-        },
-        "SP": 1,
-        "C": []
-    },
-    "22033": {
-        "_id": 22033,
-        "Name": "Встряска водоворота",
-        "Desc": "Наносит __KEY__ELEMENT, __KEY__DAMAGE ед. Создаёт <color style='color:#FFFFFFFF'>Проклятие Скрытого течения</color> противнику.",
-        "Tag": [
-            "GCG_SKILL_TAG_Q"
-        ],
-        "Cost": {
-            "GCG_COST_DICE_HYDRO": 3,
-            "GCG_COST_ENERGY": 2
-        },
-        "SP": 0,
-        "C": [
-            122033
-        ]
-    },
-    "22034": {
-        "_id": 22034,
-        "Name": "Водное перерождение",
-        "Desc": "(Пассивный) В начале сражения у персонажа будет <color style='color:#FFFFFFFF'>Водное перерождение</color>.",
-        "Tag": [
-            "GCG_SKILL_TAG_PASSIVE"
-        ],
-        "Cost": {},
-        "SP": 0,
-        "C": [
-            122031
-        ]
-    },
-    "22035": {
-        "_id": 22035,
-        "Name": "Волнистые клинки",
-        "Desc": "Наносит __KEY__ELEMENT, __KEY__DAMAGE ед.",
-        "Tag": [
-            "GCG_SKILL_TAG_E"
-        ],
-        "Cost": {
-            "GCG_COST_DICE_HYDRO": 3
-        },
-        "SP": 0,
-        "C": []
-    },
-    "22036": {
-        "_id": 22036,
-        "Name": "Заградительный поток",
-        "Desc": "(Пассивный навык) Когда персонаж вызывает <color style='color:#FFFFFFFF'>Водное перерождение</color>: персонаж получает <color style='color:#FFFFFFFF'>Импульсный щит</color>.",
-        "Tag": [
-            "GCG_SKILL_TAG_PASSIVE"
-        ],
-        "Cost": {},
-        "SP": 0,
-        "C": [
-            122031,
-            122035
-        ]
-    },
-    "22037": {
-        "_id": 22037,
-        "Name": "Сломанный щит",
-        "Desc": "",
-        "Tag": [
-            "GCG_SKILL_TAG_PASSIVE"
-        ],
-        "Cost": {},
-        "SP": 0,
-        "C": []
-    },
-    "22038": {
-        "_id": 22038,
-        "Name": "Водное перерождение",
-        "Desc": "",
-        "Tag": [
-            "GCG_SKILL_TAG_PASSIVE"
-        ],
-        "Cost": {},
-        "SP": 0,
-        "C": []
-    },
-    "23027": {
-        "_id": 23027,
-        "Name": "Эгида пламени бездны",
-        "Desc": "",
-        "Tag": [
-            "GCG_SKILL_TAG_PASSIVE"
-        ],
-        "Cost": {},
-        "SP": 0,
-        "C": []
-    },
-    "23028": {
-        "_id": 23028,
-        "Name": "Огненное перерождение",
-        "Desc": "",
-        "Tag": [
-            "GCG_SKILL_TAG_PASSIVE"
-        ],
-        "Cost": {},
-        "SP": 0,
-        "C": []
-    },
-    "23041": {
-        "_id": 23041,
-        "Name": "Дробящая хватка",
-        "Desc": "Наносит __KEY__ELEMENT, __KEY__DAMAGE ед.",
-        "Tag": [
-            "GCG_SKILL_TAG_A"
-        ],
-        "Cost": {
-            "GCG_COST_DICE_PYRO": 1,
-            "GCG_COST_DICE_VOID": 2
-        },
-        "SP": 1,
-        "C": []
-    },
-    "23042": {
-        "_id": 23042,
-        "Name": "Взрывная жара",
-        "Desc": "Наносит __KEY__ELEMENT, __KEY__DAMAGE ед. Если у этого персонажа <color style='color:#FFFFFFFF'>Щит бронекраба</color> не менее 7 ур., то этот урон увеличивается на 1 ед.<br>Затем <color style='color:#FFFFFFFF'>Щит бронекраба</color> этого персонажа увеличивается на 2 ур.",
-        "Tag": [
-            "GCG_SKILL_TAG_E"
-        ],
-        "Cost": {
-            "GCG_COST_DICE_PYRO": 3
-        },
-        "SP": 1,
-        "C": [
-            123041
-        ]
-    },
-    "23043": {
-        "_id": 23043,
-        "Name": "Взрыв на линии боя",
-        "Desc": "У персонажа начинается <color style='color:#FFFFFFFF'>Подготовка навыка</color>: <color style='color:#FFFFFFFF'>Огненный взрыв</color>.",
-        "Tag": [
-            "GCG_SKILL_TAG_Q"
-        ],
-        "Cost": {
-            "GCG_COST_DICE_PYRO": 3,
-            "GCG_COST_ENERGY": 2
-        },
-        "SP": 0,
-        "C": []
-    },
-    "23044": {
-        "_id": 23044,
-        "Name": "Имперская броня",
-        "Desc": "(Пассивный навык) <color style='color:#FFFFFFFF'>В начале битвы:</color> у персонажа сразу есть <color style='color:#FFFFFFFF'>Щит бронекраба</color> (5 ур.).<br><color style='color:#FFFFFFFF'>Когда вы совершаете любое действие</color>: если у вас есть [b]4007[a]<color style='color:#FFFFFFFF'>Щит</color> или боевой статус [b]4007[a]<color style='color:#FFFFFFFF'>Щит</color> (не считая Щит бронекраба), то все они исчезают, и за каждый исчезнувший статус активировавший этот эффект персонаж получает <color style='color:#FFFFFFFF'>Щит бронекраба</color> (2 ур.).",
-        "Tag": [
-            "GCG_SKILL_TAG_PASSIVE"
-        ],
-        "Cost": {},
-        "SP": 0,
-        "C": [
-            123041
-        ]
-    },
-    "23046": {
-        "_id": 23046,
-        "Name": "Огненный взрыв",
-        "Desc": "На подготовку требуется 1 раунд.<br>Наносит __KEY__ELEMENT, __KEY__DAMAGE ед. Все неактивные персонажи противника получают <color style='color:#FFFFFFFF'>Проникающий урон</color>, 2 ед. Если у этого персонажа есть <color style='color:#FFFFFFFF'>Щит бронекраба</color>, то за каждые 2 ур. Щита этот навык наносит на 1 ед. [b]2103[a]<color style='color:#FF9999FF'>Пиро урон</color>а больше.",
-        "Tag": [
-            "GCG_SKILL_TAG_Q"
-        ],
-        "Cost": {},
-        "SP": 0,
-        "C": [
-            123041
-        ]
-    },
-    "23047": {
-        "_id": 23047,
-        "Name": "Имперская броня",
-        "Desc": "",
-        "Tag": [
-            "GCG_SKILL_TAG_PASSIVE"
-        ],
-        "Cost": {},
-        "SP": 0,
-        "C": []
-    },
-    "23048": {
-        "_id": 23048,
-        "Name": "Взрыв на линии боя",
-        "Desc": "У персонажа добавляется <color style='color:#FFFFFFFF'>Щит бронекраба</color> (3 ед.). Начинается <color style='color:#FFFFFFFF'>Подготовка навыка</color>: <color style='color:#FFFFFFFF'>Огненный взрыв</color>.",
-        "Tag": [
-            "GCG_SKILL_TAG_Q"
-        ],
-        "Cost": {
-            "GCG_COST_DICE_PYRO": 3,
-            "GCG_COST_ENERGY": 2
-        },
-        "SP": 0,
-        "C": [
-            123041
-        ]
-    },
-    "23049": {
-        "_id": 23049,
-        "Name": "Взрыв на линии боя",
-        "Desc": "У персонажа добавляется <color style='color:#FFFFFFFF'>Щит бронекраба</color> (6 ед.). Начинается <color style='color:#FFFFFFFF'>Подготовка навыка</color>: <color style='color:#FFFFFFFF'>Огненный взрыв</color>.",
-        "Tag": [
-            "GCG_SKILL_TAG_Q"
-        ],
-        "Cost": {
-            "GCG_COST_DICE_PYRO": 3,
-            "GCG_COST_ENERGY": 2
-        },
-        "SP": 0,
-        "C": [
-            123041
-        ]
-    },
-    "34101": {
-        "_id": 34101,
-        "Name": "Ударный посох",
-        "Desc": "Наносит __KEY__ELEMENT, __KEY__DAMAGE ед.",
-        "Tag": [
-            "GCG_SKILL_TAG_A"
-        ],
-        "Cost": {
-            "GCG_COST_DICE_VOID": 2
-        },
-        "SP": 1,
-        "C": []
-    },
-    "34102": {
-        "_id": 34102,
-        "Name": "Грозовой тотем",
-        "Desc": "Наносит __KEY__ELEMENT, __KEY__DAMAGE ед. Вызывает <color style='color:#FFFFFFFF'>Грозовой посох</color> у противника.",
-        "Tag": [
-            "GCG_SKILL_TAG_E"
-        ],
-        "Cost": {
-            "GCG_COST_DICE_ELECTRO": 3
-        },
-        "SP": 1,
-        "C": [
-            134101
-        ]
-    },
-    "34103": {
-        "_id": 34103,
-        "Name": "Громовые чары",
-        "Desc": "Наносит __KEY__ELEMENT, __KEY__DAMAGE ед.",
-        "Tag": [
-            "GCG_SKILL_TAG_Q"
-        ],
-        "Cost": {
-            "GCG_COST_DICE_ELECTRO": 3,
-            "GCG_COST_ENERGY": 2
-        },
-        "SP": 0,
-        "C": []
     }
 }
 
@@ -7663,7 +8596,7 @@ var _ref = {
     "111062": {
         "_id": 111062,
         "Name": "Меч света",
-        "Desc": "<color style='color:#FFFFFFFF'>Когда Эола использует обычную атаку или элементальный навык:</color> эта карта накапливает 2 уровня энергии, но Эола энергию не получит.<br><color style='color:#FFFFFFFF'>Финальная фаза:</color> карта сбрасывается, наносит [b]2100[a]<color style='color:#FFFFFFFF'>Физический урон</color>, 3 ед. За каждый уровень энергии добавляется 1 ед. урона.<br>Эффекты, влияющие на <color style='color:#FFFFFFFF'>Кол-во применений</color> этой карты, будут применяться к <color style='color:#FFFFFFFF'>уровням энергии</color>.",
+        "Desc": "<color style='color:#FFFFFFFF'>Когда Эола использует обычную атаку или элементальный навык:</color> эта карта накапливает 2 <color style='color:#FFFFFFFF'>уровня энергии</color>, но Эола энергию не получит.<br><color style='color:#FFFFFFFF'>Финальная фаза:</color> карта сбрасывается, наносит [b]2100[a]<color style='color:#FFFFFFFF'>Физический урон</color>, 3 ед. За каждый <color style='color:#FFFFFFFF'>уровень энергии</color> добавляется 1 ед. урона.<br>Эффекты, влияющие на <color style='color:#FFFFFFFF'>Кол-во применений</color> этой карты, будут применяться к <color style='color:#FFFFFFFF'>уровням энергии</color>.",
         "Tag": [],
         "Cost": {}
     },
@@ -7729,6 +8662,20 @@ var _ref = {
         "_id": 111102,
         "Name": "Место происшествия",
         "Desc": "<color style='color:#FFFFFFFF'>Финальная фаза:</color> наносит [b]2101[a]<color style='color:#99FFFFFF'>Крио урон</color>, 1 ед., восстанавливает 1 HP активному персонажу.<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>Кол-во применений</color>: 2</color>",
+        "Tag": [],
+        "Cost": {}
+    },
+    "111111": {
+        "_id": 111111,
+        "Name": "Леденящее наказание",
+        "Desc": "<color style='color:#FFFFFFFF'>Когда персонаж использует обычную атаку:</color> если у персонажа не менее 6 HP, расходуется на 1 [b]1101[a]<color style='color:#99FFFFFF'>Крио</color> меньше, наносится на 2 ед. урона больше, а также <color style='color:#FFFFFFFF'>Проникающий урон</color>, 1 ед.<br>Если у персонажа не более 5 HP, то дополнительно наносит 1 ед. урона и восстанавливает 2 HP при завершении действия навыка.<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>Кол-во применений</color>: 2</color>",
+        "Tag": [],
+        "Cost": {}
+    },
+    "111112": {
+        "_id": 111112,
+        "Name": "Остатки льдин ЪЪЪ",
+        "Desc": "<color style='color:#FFFFFFFF'>Прежде, чем вы выберете действие:</color> наносит [b]2101[a]<color style='color:#99FFFFFF'>Крио урон</color>, 2 ед.<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>Кол-во применений</color>: 1</color>",
         "Tag": [],
         "Cost": {}
     },
@@ -7874,6 +8821,35 @@ var _ref = {
         "Tag": [],
         "Cost": {}
     },
+    "112111": {
+        "_id": 112111,
+        "Name": "Участник салона",
+        "Desc": "<color style='color:#FFFFFFFF'>Финальная фаза:</color> наносит [b]2102[a]<color style='color:#80C0FFFF'>Гидро урон</color>, 1 ед. Если у вас есть персонаж с HP, равным или больше 6, то персонаж, получивший наименьший урон в вашем отряде получает <color style='color:#FFFFFFFF'>Проникающий урон</color>, 1 ед., после чего наносится [b]2102[a]<color style='color:#80C0FFFF'>Гидро урон</color>, 1 ед.<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>Кол-во применений</color>: 2</color> (складывается до 4 раз).",
+        "Tag": [],
+        "Cost": {}
+    },
+    "112112": {
+        "_id": 112112,
+        "Name": "Певец Потоков",
+        "Desc": "<color style='color:#FFFFFFFF'>Финальная фаза:</color> восстанавливает 1 HP всем вашим персонажам. Если какой-либо из них имеет не более 5 HP, то дополнительно восстанавливает наиболее пострадавшему персонажу 1 HP.<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>Кол-во применений</color>: 2</color> (складывается до 4 раз).",
+        "Tag": [],
+        "Cost": {}
+    },
+    "112113": {
+        "_id": 112113,
+        "Name": "Священные и мирские места",
+        "Desc": "Фурина меняет состояние архэ: усия или архэ: пневма.<br>Если у вас на поле есть <color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>Участник салона</color></color> или <color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>Певец Потоков</color></color>, то состояние сменяется на соответствующее.",
+        "Tag": [],
+        "Cost": {},
+        "Ref": 3
+    },
+    "112114": {
+        "_id": 112114,
+        "Name": "Всемирное веселье",
+        "Desc": "<color style='color:#FFFFFFFF'>Когда ваш активный персонаж получает лечение или урон:</color> накапливается <color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>Веселье</color></color> (1 ед.).<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>Продолжительность (в раундах)</color>: 2</color>",
+        "Tag": [],
+        "Cost": {}
+    },
     "113011": {
         "_id": 113011,
         "Name": "Пиро инфузия",
@@ -7995,6 +8971,22 @@ var _ref = {
         "Tag": [],
         "Cost": {}
     },
+    "113121": {
+        "_id": 113121,
+        "Name": "Щит страсти",
+        "Desc": "У вашего активного персонажа прибавляется <color style='color:#FFFFFFFF'>[b]4007[a]<color style='color:#FFFFFFFF'>Щит</color>, 2 ед.</color>.",
+        "Tag": [
+            "GCG_TAG_SHEILD"
+        ],
+        "Cost": {}
+    },
+    "113123": {
+        "_id": 113123,
+        "Name": "Праздничные огни",
+        "Desc": "<color style='color:#FFFFFFFF'>Когда вы объявляете конец раунда:</color> если у вас в руке не больше 1 карты, то наносится [b]2103[a]<color style='color:#FF9999FF'>Пиро урон</color>, 1 ед.<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>Кол-во применений</color>: 2</color>",
+        "Tag": [],
+        "Cost": {}
+    },
     "114011": {
         "_id": 114011,
         "Name": "Оз",
@@ -8012,7 +9004,7 @@ var _ref = {
     "114031": {
         "_id": 114031,
         "Name": "Громовой стилет",
-        "Desc": "<color style='color:#FFFFFFFF'>Боевое действие</color>: Делает Кэ Цин вашим активным персонажем и применяет Возвращение звезды 1 раз. После применения навыка Возвращение звезды у Кэ Цин возникнет <color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>Электро инфузия</color></color> без создания ещё одного Громового стилета.<br>Когда Кэ Цин использует Возвращение звезды с этой картой в руке: вместо создания ещё одного Громового стилета карта сбрасывается и у Кэ Цин возникает <color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>Электро инфузия</color></color>.",
+        "Desc": "<color style='color:#FFFFFFFF'>Боевое действие</color>: Делает Кэ Цин вашим активным персонажем и применяет Возвращение звезды 1 раз. После применения навыка Возвращение звезды у Кэ Цин возникнет <color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>Электро инфузия</color></color> без создания ещё одного Громового стилета.<br>Когда Кэ Цин использует Возвращение звезды с этой картой в руке: вместо создания ещё одного Громового стилета происходит <color style='color:#FFFFFFFF'>Отказ</color> карты и у Кэ Цин возникает <color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>Электро инфузия</color></color>.",
         "Tag": [
             "GCG_TAG_TALENT",
             "GCG_TAG_SLOWLY"
@@ -8083,7 +9075,7 @@ var _ref = {
     "114072": {
         "_id": 114072,
         "Name": "Чакра вожделения",
-        "Desc": "<color style='color:#FFFFFFFF'>Когда другой ваш персонаж использует взрыв стихии:</color> накапливается 1 ед. Решимости (до 3 единиц).<br><color style='color:#FFFFFFFF'>Когда персонаж в этом состоянии использует Тайное искусство: Мусо синсэцу:</color> расходуется вся Решимость, за каждую единицу Решимости наносится 1 ед. урона.",
+        "Desc": "<color style='color:#FFFFFFFF'>Когда другой ваш персонаж использует взрыв стихии:</color> накапливается 1 ед. <color style='color:#FFFFFFFF'>Решимости</color> (до 3 единиц).<br><color style='color:#FFFFFFFF'>Когда персонаж в этом состоянии использует Тайное искусство: Мусо синсэцу:</color> расходуется вся <color style='color:#FFFFFFFF'>Решимость</color>, за каждую единицу <color style='color:#FFFFFFFF'>Решимости</color> наносится 1 ед. урона.",
         "Tag": [],
         "Cost": {}
     },
@@ -8132,7 +9124,7 @@ var _ref = {
     "114111": {
         "_id": 114111,
         "Name": "Травяное кольцо освящения",
-        "Desc": "<color style='color:#FFFFFFFF'>Когда вы меняете активного персонажа:</color> наносит [b]2104[a]<color style='color:#FFACFFFF'>Электро урон</color>, 1 ед., восстанавливает 1 HP вашему персонажу, получившему наибольший урон (1 раз за раунд).<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>Кол-во применений</color>: 3</color>",
+        "Desc": "<color style='color:#FFFFFFFF'>Когда вы меняете активного персонажа:</color> наносит [b]2104[a]<color style='color:#FFACFFFF'>Электро урон</color>, 1 ед., восстанавливает 1 HP вашему активному персонажу (1 раз за раунд).<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>Кол-во применений</color>: 3</color>",
         "Tag": [],
         "Cost": {}
     },
@@ -8317,6 +9309,22 @@ var _ref = {
         "Tag": [],
         "Cost": {}
     },
+    "116071": {
+        "_id": 116071,
+        "Name": "Щит кружащих облаков",
+        "Desc": "При подготовке навыка даёт [b]4007[a]<color style='color:#FFFFFFFF'>Щит</color> (2 ед.) для защиты персонажа.",
+        "Tag": [
+            "GCG_TAG_SHEILD"
+        ],
+        "Cost": {}
+    },
+    "116073": {
+        "_id": 116073,
+        "Name": "Строй облачных флагов",
+        "Desc": "Когда ваш персонаж совершает обычную атаку: наносит на 1 ед. урона больше.<br>Если у вас в руке не больше 1 карты, то расходуется на 1 дайс меньше.<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>Кол-во применений</color>: 1</color> (складывается до 4 раз).",
+        "Tag": [],
+        "Cost": {}
+    },
     "117011": {
         "_id": 117011,
         "Name": "Куйлейн-Анбар",
@@ -8409,6 +9417,20 @@ var _ref = {
         "_id": 117073,
         "Name": "Семена кошачьей мяты",
         "Desc": "<color style='color:#FFFFFFFF'>Когда на стороне с этой картой сыграют 2 карты действия:</color> активный персонаж на той стороне получает [b]2107[a]<color style='color:#7EC236FF'>Дендро урон</color>, 1 ед.<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>Кол-во применений</color>: 2</color>",
+        "Tag": [],
+        "Cost": {}
+    },
+    "117081": {
+        "_id": 117081,
+        "Name": "Помощь Мехрака",
+        "Desc": "Персонаж наносит на 1 ед. урона больше при обычной атаке, а нанесённый [b]2100[a]<color style='color:#FFFFFFFF'>Физический урон</color> превращается в [b]2107[a]<color style='color:#7EC236FF'>Дендро урон</color>.<br><color style='color:#FFFFFFFF'>Когда персонаж совершает обычную атаку:</color> создаётся <color style='color:#FFFFFFFF'>Взрывное сканирование</color>.<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>Продолжительность (в раундах)</color>: 2</color>",
+        "Tag": [],
+        "Cost": {}
+    },
+    "117082": {
+        "_id": 117082,
+        "Name": "Взрывное сканирование",
+        "Desc": "<color style='color:#FFFFFFFF'>Перед тем как оба соперника выберут действия:</color> если у вас на поле есть Дендро ядро или Ядро изобилия, то <color style='color:#FFFFFFFF'>Кол-во применений</color> снижается на 1 ед., затем происходит <color style='color:#FFFFFFFF'>Отказ</color> карты сверху вашей колоды. Затем наносится [b]2107[a]<color style='color:#7EC236FF'>Дендро урон</color>, равный 1 ед. плюс стоимость разыгрывания карты, с которой произошло <color style='color:#FFFFFFFF'>Отказ</color>.<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>Кол-во применений</color>: 1</color> (складывается до 3 раз).",
         "Tag": [],
         "Cost": {}
     },
@@ -8530,6 +9552,27 @@ var _ref = {
         "_id": 122035,
         "Name": "Импульсный щит",
         "Desc": "Персонаж в этом статусе обладает <color style='color:#FFFFFFFF'>иммунитетом к любому урону</color>.<br>Этот статус даёт 2 <color style='color:#80C0FFFF'>эффекта Гидро</color> (будет расходоваться элементальными реакциями): когда эффекты закончатся, персонаж в этом статусе <color style='color:#FFFFFFFF'>не сможет использовать навык</color>, а в финальной фазе получит <color style='color:#FFFFFFFF'>Проникающий урон</color>, 6 ед.",
+        "Tag": [],
+        "Cost": {}
+    },
+    "122041": {
+        "_id": 122041,
+        "Name": "Подземелье поглощения",
+        "Desc": "Ваши карты <color style='color:#FFFFFFFF'>Отказ</color> и <color style='color:#FFFFFFFF'>Гармонизация</color> будут поглощены.<br>Каждые 3 поглощённые карты увеличивают макс. HP Всепожирающего нарвала на 1 ед. За каждую карту той же стоимости он дополнительно получит 1 HP. Если все три карты имеют одинаковую стоимость, то дополнительно добавляется ещё 1 HP.",
+        "Tag": [],
+        "Cost": {}
+    },
+    "122042": {
+        "_id": 122042,
+        "Name": "Аномальная анатомия",
+        "Desc": "За каждый уровень <color style='color:#FFFFFFFF'>Всепожирающий нарвал</color> получает 1 ед. к макс. HP.",
+        "Tag": [],
+        "Cost": {}
+    },
+    "122043": {
+        "_id": 122043,
+        "Name": "Тёмные тени",
+        "Desc": "<color style='color:#FFFFFFFF'>При розыгрыше:</color> вы получаете силу атаки, равную стоимости самой дорогой поглощённой карты, а также получаете <color style='color:#FFFFFFFF'>Кол-во применений</color> в зависимости от количества поглощённых карт.<br><color style='color:#FFFFFFFF'>Финальная фаза и объявление конца раунда: </color>наносит [b]2104[a]<color style='color:#FFACFFFF'>Электро урон</color>, равный силе атаки этой карты.<br><color style='color:#FFFFFFFF'>Когда ваш активный персонаж получает урон:</color> если <color style='color:#FFFFFFFF'>Кол-во применений</color> этой карты не менее 3, то сначала расходуется 1 ед. <color style='color:#FFFFFFFF'>Кол-во применений</color>, чтобы снизить получаемый урон на 1 ед. После подсчёта урона карта теряет 1 ед. <color style='color:#FFFFFFFF'>Кол-во применений</color>.",
         "Tag": [],
         "Cost": {}
     },
@@ -8691,6 +9734,21 @@ var _ref = {
         ],
         "Cost": {}
     },
+    "124051": {
+        "_id": 124051,
+        "Name": "Энергетический блок Потрошителя",
+        "Desc": "Происходит <color style='color:#FFFFFFFF'>Отказ</color> 1 карты из вашей руки, которая имеет наивысшую стоимость, и даёт 1 дайс, соответствующий элементу вашего активного персонажа. Если вашим активным персонажем является [b]3506[a]священный хищник, то <color style='color:#FFFFFFFF'>[b]1110[a]Энергия</color> увеличивается на 1 ед. (1 раз за раунд).",
+        "Tag": [],
+        "Cost": {},
+        "Ref": 3
+    },
+    "124052": {
+        "_id": 124052,
+        "Name": "Громогласная западня",
+        "Desc": "<color style='color:#FFFFFFFF'>Когда персонаж в отряде использует навык: </color>активному персонажу той стороны наносится [b]2104[a]<color style='color:#FFACFFFF'>Электро урон</color>, 2 ед.<br><color style='color:#FFFFFFFF'>Кол-во применений</color>: начальное значение соответствует кол-ву сброшенных при создании карт <color style='color:#FFFFFFFF'>Энергетический блок Потрошителя</color>(не более 3).",
+        "Tag": [],
+        "Cost": {}
+    },
     "125011": {
         "_id": 125011,
         "Name": "Теневой клинок: Одинокий ветер",
@@ -8743,7 +9801,38 @@ var _ref = {
     "127011": {
         "_id": 127011,
         "Name": "Сила оживления",
-        "Desc": "<color style='color:#FFFFFFFF'>Когда этот персонаж наносит элементальный урон:</color> вы получаете 1 уровень Силы оживления (складывается до 3 раз).<br><color style='color:#FFFFFFFF'>Финальная фаза:</color> если Сила оживления достигла максимума, она сбрасывается, а персонаж теряет всю энергию.",
+        "Desc": "<color style='color:#FFFFFFFF'>Когда этот персонаж наносит элементальный урон:</color> вы получаете 1 уровень <color style='color:#FFFFFFFF'>Силы оживления</color> (складывается до 3 раз).<br><color style='color:#FFFFFFFF'>Финальная фаза:</color> если <color style='color:#FFFFFFFF'>Сила оживления</color> достигла максимума, она сбрасывается, а персонаж теряет всю энергию.",
+        "Tag": [],
+        "Cost": {}
+    },
+    "127021": {
+        "_id": 127021,
+        "Name": "Пробуждение фамильяра",
+        "Desc": "<color style='color:#FFFFFFFF'>Когда вы разыгрываете эту карту или производите <color style='color:#FFFFFFFF'>Отказ</color> этой карты, она карта создаёт помощника</color> Размножающийся организм.",
+        "Tag": [],
+        "Cost": {
+            "GCG_COST_DICE_DENDRO": 2
+        },
+        "Ref": 3
+    },
+    "127022": {
+        "_id": 127022,
+        "Name": "Размножающийся организм",
+        "Desc": "<color style='color:#FFFFFFFF'>Финальная фаза:</color> наносит [b]2107[a]<color style='color:#7EC236FF'>Дендро урон</color>, 1 ед.<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>Кол-во применений</color>: 1</color>",
+        "Tag": [],
+        "Cost": {}
+    },
+    "127026": {
+        "_id": 127026,
+        "Name": "Забота оазиса",
+        "Desc": "<color style='color:#FFFFFFFF'>Когда вы разыгрываете Пробуждение фамильяра: </color> расходуется на 1 дайс меньше.<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>Кол-во применений</color>: 1</color> (складывается до 3 раз).",
+        "Tag": [],
+        "Cost": {}
+    },
+    "127027": {
+        "_id": 127027,
+        "Name": "Пробуждённое Сердце оазиса",
+        "Desc": "Персонаж с этой картой наносит на 3 ед. урона больше. <color style='color:#FFFFFFFF'>Когда персонаж с этой картой использует навык:</color><color style='color:#FFFFFFFF'>Забота оазиса</color> исчезает с поля боя. За каждый снятый уровень эффекта персонаж восстанавливает 1 HP.",
         "Tag": [],
         "Cost": {}
     },
@@ -8751,6 +9840,20 @@ var _ref = {
         "_id": 130041,
         "Name": "Снаряд-следопыт",
         "Desc": "<color style='color:#FFFFFFFF'>После смены персонажа в отряде:</color> тот персонаж, на которого вы переключились, получает [b]2100[a]<color style='color:#FFFFFFFF'>Физический урон</color>, 2 ед.<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>Кол-во применений</color>: 2</color>",
+        "Tag": [],
+        "Cost": {}
+    },
+    "130091": {
+        "_id": 130091,
+        "Name": "Усиление энергии: усия",
+        "Desc": "Когда карта Усиление каркаса: усия у этого персонажа становится активной, он будет наносить дополнительно 1 ед. урона.",
+        "Tag": [],
+        "Cost": {}
+    },
+    "130101": {
+        "_id": 130101,
+        "Name": "Усиление энергии: пневма",
+        "Desc": "Когда активируется Ремонт каркаса: пневма у этого персонажа, он восстанавливает 1 HP.",
         "Tag": [],
         "Cost": {}
     },
@@ -8851,6 +9954,13 @@ var _ref = {
         ],
         "Cost": {}
     },
+    "132081": {
+        "_id": 132081,
+        "Name": "Мек: Сигнализация области (усия)",
+        "Desc": "<color style='color:#FFFFFFFF'>Когда противник использует 3 карты действий,</color> наносит [b]2101[a]<color style='color:#99FFFFFF'>Крио урон</color>, 1 ед.<br><color style='color:#FFFFFFFF'>Когда персонаж получает урон [b]3505[a]архэ: пневма</color>, эффект снимается.",
+        "Tag": [],
+        "Cost": {}
+    },
     "133011": {
         "_id": 133011,
         "Name": "Пиро купол",
@@ -8947,7 +10057,7 @@ var _ref = {
     "134091": {
         "_id": 134091,
         "Name": "Пожиратель элементов",
-        "Desc": "Когда обладатель статуса получает [b]2104[a]<color style='color:#FFACFFFF'>Электро урон</color>, ему добавляется 1 уровень Пожирателя элементов (суммарно не более 2 уровней).<br>Персонаж, достигший второго уровня Пожирателя элементов, увеличивает свой [b]2104[a]<color style='color:#FFACFFFF'>Электро урон</color> на 1 ед., а получаемый им [b]2104[a]<color style='color:#FFACFFFF'>Электро урон</color> увеличивается на 2 ед.",
+        "Desc": "Когда обладатель статуса получает [b]2104[a]<color style='color:#FFACFFFF'>Электро урон</color>, ему добавляется 1 уровень <color style='color:#FFFFFFFF'>Пожирателя элементов</color> (суммарно не более 2 уровней).<br>Персонаж, достигший второго уровня <color style='color:#FFFFFFFF'>Пожирателя элементов</color>, увеличивает свой [b]2104[a]<color style='color:#FFACFFFF'>Электро урон</color> на 1 ед., а получаемый им [b]2104[a]<color style='color:#FFACFFFF'>Электро урон</color> увеличивается на 2 ед.",
         "Tag": [],
         "Cost": {}
     },
@@ -8955,6 +10065,13 @@ var _ref = {
         "_id": 134101,
         "Name": "Грозовой посох",
         "Desc": "<color style='color:#FFFFFFFF'>Когда игрок, на чьей стороне поля присутствует эта карта, объявляет конец раунда:</color> активный персонаж на той стороне получает [b]2104[a]<color style='color:#FFACFFFF'>Электро урон</color>, 1 ед.<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>Кол-во применений</color>: 2</color>",
+        "Tag": [],
+        "Cost": {}
+    },
+    "134111": {
+        "_id": 134111,
+        "Name": "Мек: Сигнализация области (пневма)",
+        "Desc": "<color style='color:#FFFFFFFF'>Когда противник использует 3 карты действий,</color> наносит [b]2102[a]<color style='color:#80C0FFFF'>Гидро урон</color>, 1 ед.<br><color style='color:#FFFFFFFF'>Когда персонаж получает урон [b]3504[a]архэ: усия</color>, эффект снимается.",
         "Tag": [],
         "Cost": {}
     },
@@ -8989,7 +10106,7 @@ var _ref = {
     "136022": {
         "_id": 136022,
         "Name": "Пожиратель элементов",
-        "Desc": "Когда обладатель статуса получает [b]2106[a]<color style='color:#FFE699FF'>Гео урон</color>, ему добавляется 1 уровень Пожирателя элементов (суммарно не более 2 уровней).<br>Персонаж, достигший второго уровня Пожирателя элементов, увеличивает свой [b]2106[a]<color style='color:#FFE699FF'>Гео урон</color> на 1 ед., а получаемый им [b]2106[a]<color style='color:#FFE699FF'>Гео урон</color> увеличивается на 2 ед.",
+        "Desc": "Когда обладатель статуса получает [b]2106[a]<color style='color:#FFE699FF'>Гео урон</color>, ему добавляется 1 уровень <color style='color:#FFFFFFFF'>Пожирателя элементов</color> (суммарно не более 2 уровней).<br>Персонаж, достигший второго уровня <color style='color:#FFFFFFFF'>Пожирателя элементов</color>, увеличивает свой [b]2106[a]<color style='color:#FFE699FF'>Гео урон</color> на 1 ед., а получаемый им [b]2106[a]<color style='color:#FFE699FF'>Гео урон</color> увеличивается на 2 ед.",
         "Tag": [],
         "Cost": {}
     },
@@ -9174,8 +10291,22 @@ var _ref = {
     },
     "402024": {
         "_id": 402024,
-        "Name": "Новые сборы",
+        "Name": "Новые сборы ЪЪЪ",
         "Desc": "<color style='color:#FFFFFFFF'>Когда персонаж в этом состоянии оказывается повержен:</color> эффект снимается, срабатывает <color style='color:#FFFFFFFF'>Возврат на поле боя</color>, восстанавливается 4 HP.",
+        "Tag": [],
+        "Cost": {}
+    },
+    "402025": {
+        "_id": 402025,
+        "Name": "Таинственная слабость",
+        "Desc": "<color style='color:#FFFFFFFF'>Когда персонаж в отряде использует навык:</color> расходуется на 1 Элементальный дайс больше.",
+        "Tag": [],
+        "Cost": {}
+    },
+    "402026": {
+        "_id": 402026,
+        "Name": "Таинственное истощение",
+        "Desc": "<color style='color:#FFFFFFFF'>Когда персонаж в отряде использует навык:</color> расходуется на 2 Элементальных дайса больше.",
         "Tag": [],
         "Cost": {}
     },
@@ -9263,6 +10394,14 @@ var _keyword = {
     "55": {
         "Name": "<color style='color:#FFFFFFFF'>Нокаут</color>",
         "Desc": "<color style='color:#FFFFFFFF'>Персонаж не может использовать навыки.</color> Действует до конца раунда."
+    },
+    "56": {
+        "Name": "<color style='color:#FFFFFFFF'>Отказ</color>",
+        "Desc": "Карта действия может быть сброшена из руки или из колоды с помощью карт действий или эффектов персонажей."
+    },
+    "57": {
+        "Name": "<color style='color:#FFFFFFFF'>Гармонизация</color>",
+        "Desc": "Карта действия сброшена из руки для выполнения Элементальной гармонизации."
     },
     "100": {
         "Name": "[b]2100[a]<color style='color:#FFFFFFFF'>Физический урон</color>",
@@ -9512,9 +10651,37 @@ var _keyword = {
         "Name": "<color style='color:#FFFFFFFF'>Далёкая гроза</color>",
         "Desc": "<color style='color:#FFFFFFFF'>Финальная фаза:</color> персонажу в этом состоянии наносится <color style='color:#FFFFFFFF'>проникающий урон</color>, 2 ед.<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>Применения</color>: 1</color>"
     },
+    "1026": {
+        "Name": "<color style='color:#FFFFFFFF'>Пожирающее желание</color>",
+        "Desc": "За каждые три карты, поглощённые Всепожирающим нарвалом, его макс. HP увеличится на 1 ед. Если у этих трёх карт одинаковая стоимость, макс. HP увеличится ещё на 1 ед."
+    },
+    "1027": {
+        "Name": "<color style='color:#FFFFFFFF'>Звёздное подобие</color>",
+        "Desc": "Каждый уровень увеличивает макс. HP Всепожирающего нарвала на 1 ед."
+    },
     "1028": {
         "Name": "<color style='color:#FFFFFFFF'>Песок и сны</color>",
         "Desc": "<color style='color:#FFFFFFFF'>Когда персонаж разыгрывает карту [b]3006[a]таланта или использует навык,</color> расходуется на 3 дайса меньше.<br><color style='color:#FFFFFFFF'>Применения: 1</color>"
+    },
+    "1029": {
+        "Name": "<color style='color:#FFFFFFFF'>Веселье</color>",
+        "Desc": "Ваш урон увеличивается на 1 ед.<br><color style='color:#FFFFFFFF'>Применения: 1</color> (складывается неограниченное кол-во раз)."
+    },
+    "1030": {
+        "Name": "<color style='color:#FFFFFFFF'>Центр внимания</color>",
+        "Desc": "<color style='color:#FFFFFFFF'>Когда персонаж совершает обычную атаку:</color> [b]2100[a]<color style='color:#FFFFFFFF'>Физический урон</color> конвертируется в [b]2102[a]<color style='color:#80C0FFFF'>Гидро урон</color>. Если персонаж находится в состоянии [b]3504[a]усия, то все ваши неактивные персонажи восстанавливают 1 HP. Если персонаж находится в состоянии [b]3505[a]пневма, то урон увеличивается на 2 ед., а затем один из персонажей, получивший наименьшее кол-во урона, получает 1 ед. проникающего урона.<br><color style='color:#FFFFFFFF'>Применения: 1</color>"
+    },
+    "1031": {
+        "Name": "<color style='color:#FFFFFFFF'>Участник салона</color>",
+        "Desc": "<color style='color:#FFFFFFFF'>Финальная фаза:</color> наносит [b]2102[a]<color style='color:#80C0FFFF'>Гидро урон</color>, 1 ед. Если у вас есть персонаж с HP не менее 6 ед., то одному из ваших персонажей, который получил наименьший урон, наносится <color style='color:#FFFFFFFF'>проникающий урон</color>, 1 ед., а затем наносится [b]2102[a]<color style='color:#80C0FFFF'>Гидро урон</color>, 1 ед.<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>Применения:</color> 2</color> (складывается до 4 раз)."
+    },
+    "1032": {
+        "Name": "<color style='color:#FFFFFFFF'>Певец Потоков</color>",
+        "Desc": "<color style='color:#FFFFFFFF'>Финальная фаза:</color> восстанавливает 1 HP всем вашим персонажам. Если какой-либо из них имеет не более 5 HP, то дополнительно восстанавливает наиболее пострадавшему персонажу 1 HP.<br><color style='color:#FFFFFFFF'>Применения: 2</color> (складывается до 4 раз)."
+    },
+    "1033": {
+        "Name": "<color style='color:#FFFFFFFF'>Взрывное сканирование</color>",
+        "Desc": "<color style='color:#FFFFFFFF'>Перед тем как оба соперника выберут действия:</color> если у вас на поле есть Дендро ядро или Ядро изобилия, <color style='color:#FFFFFFFF'>количество применений</color> их снижается на 1, а вы сбрасываете 1 карту сверху вашей колоды. Затем наносится [b]2107[a]<color style='color:#7EC236FF'>Дендро урон</color>, равный 1 ед. плюс стоимость разыгрывания <color style='color:#FFFFFFFF'>карты</color>, которую вы <color style='color:#FFFFFFFF'>сбросили</color>.<br><color style='color:#FFFFFFFF'>Применения: 1</color> (складывается до 3 раз)."
     },
     "2001": {
         "Name": "Фонд Таромару",
@@ -9527,6 +10694,10 @@ var _keyword = {
     "2003": {
         "Name": "Подводное сокровище",
         "Desc": "Стоимость: [b]1108[a] ×0<br>Восстанавливает 1 HP вашему активному персонажу, вы получаете 1 базовый дайс."
+    },
+    "2004": {
+        "Name": "Запретное знание",
+        "Desc": "Стоимость: 0[b]1108[a].<br>Эту карту нельзя использовать для Элементальной гармонизации. Карту запретного знания можно разыграть только 1 раз за раунд.<br>Ваш активный персонаж получает проникающий урон, 1 ед., и вы берёте 1 карту."
     }
 }
 
@@ -9549,6 +10720,7 @@ var _tag = {
     "GCG_TAG_CAMP_MONSTER": "Монстр",
     "GCG_TAG_CAMP_KAIRAGI": "Кайраги",
     "GCG_TAG_CAMP_EREMITE": "Пустынники",
+    "506": "Священный хищник",
     "GCG_TAG_WEAPON_NONE": "Прочее",
     "GCG_TAG_WEAPON_CATALYST": "Катализатор",
     "GCG_TAG_WEAPON_BOW": "Стрелковое",

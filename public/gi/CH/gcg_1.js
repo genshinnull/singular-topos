@@ -22,7 +22,86 @@ var _card = [
             "Title": "霆霓快雨 · 刻晴",
             "Story": "她能构筑出许多从未设想过的牌组，拿下许多难以想象的胜利。",
             "K": [
+                104,
+                100,
                 5
+            ]
+        },
+        {
+            "_id": 2702,
+            "Name": "阿佩普的绿洲守望者",
+            "Tag": [
+                "GCG_TAG_ELEMENT_DENDRO",
+                "GCG_TAG_WEAPON_NONE",
+                "GCG_TAG_CAMP_MONSTER"
+            ],
+            "Skills": [
+                27021,
+                27022,
+                27023,
+                27024
+            ],
+            "HP": 10,
+            "SP": 2,
+            "Icon": "UI_Gcg_CardFace_Char_Monster_Apep",
+            "Title": "智慧终景 · 阿佩普的绿洲守望者",
+            "Story": "阿佩普曾独自沉溺于末日的风景当中。所有的人、神、龙、走兽、飞鸟与游鱼，所有记忆、智慧、话语与仇恨将都磨为无色尘粉，最后一轮明月之光则化作白焰之雨落在荒土之上。<br>……<br>阿佩普曾视沙海之底为自己的墓场，而非失乡之王的行宫。「智慧」的毒很快就会让它从无数个月亮的仇恨与愤怒中解脱。它已经对终末缺乏颜色的景象感到厌倦了。直到最终年轻的神明与金色的旅人让它再度回想起，即便自己曾经主宰的青绿土地已经化作饰金的荒原，即便自己与子嗣为了在其中生存而变得扭曲丑陋，但它的心中始终珍藏着那一角绿洲的景象。",
+            "K": [
+                107,
+                100,
+                6
+            ]
+        },
+        {
+            "_id": 2503,
+            "Name": "圣骸飞蛇",
+            "Tag": [
+                "GCG_TAG_ELEMENT_ANEMO",
+                "GCG_TAG_WEAPON_NONE",
+                "GCG_TAG_CAMP_MONSTER",
+                506
+            ],
+            "Skills": [
+                25031,
+                25032,
+                25033,
+                25034,
+                25035
+            ],
+            "HP": 10,
+            "SP": 2,
+            "Icon": "UI_Gcg_CardFace_Char_Monster_ChrysopeleaSacred",
+            "Title": "亡骸恶风 · 圣骸飞蛇",
+            "Story": "因为啃噬伟大的生命体，而扭曲异变的飞蛇，驾驭着凌厉的狂风。",
+            "K": [
+                56,
+                105,
+                100
+            ]
+        },
+        {
+            "_id": 2405,
+            "Name": "圣骸毒蝎",
+            "Tag": [
+                "GCG_TAG_ELEMENT_ELECTRO",
+                "GCG_TAG_WEAPON_NONE",
+                "GCG_TAG_CAMP_MONSTER",
+                506
+            ],
+            "Skills": [
+                24051,
+                24052,
+                24053,
+                24054
+            ],
+            "HP": 10,
+            "SP": 2,
+            "Icon": "UI_Gcg_CardFace_Char_Monster_ScorpionSacred",
+            "Title": "亡骸遗毒 · 圣骸毒蝎",
+            "Story": "因为啃噬伟大的生命体，而扭曲异变的毒蝎，操纵着险恶的轰雷。",
+            "K": [
+                104,
+                100
             ]
         },
         {
@@ -47,10 +126,37 @@ var _card = [
             "Title": "铁甲熔火帝皇",
             "Story": "矗立在原海异种顶端的两位霸主之一，不遇天敌，不倦狩猎并成长之蟹。有着半是敬畏，半是戏谑的「帝皇」之称。",
             "K": [
+                100,
                 5,
-                53,
                 6,
-                103
+                103,
+                53
+            ]
+        },
+        {
+            "_id": 2204,
+            "Name": "吞星之鲸",
+            "Tag": [
+                "GCG_TAG_ELEMENT_HYDRO",
+                "GCG_TAG_WEAPON_NONE",
+                "GCG_TAG_CAMP_MONSTER"
+            ],
+            "Skills": [
+                22041,
+                22042,
+                22043,
+                22044
+            ],
+            "HP": 5,
+            "SP": 2,
+            "Icon": "UI_Gcg_CardFace_Char_Monster_Ptahur",
+            "Title": "深秘异兽 · 吞星之鲸",
+            "Story": "在最魔幻的故事里或是最疯癫的诳语中，宇宙深处真正的星辰或许也如提瓦特一般充满了生机，而宇宙本身就如同海洋。<br>或许宇宙渗入提瓦特的过程从未停止；也许更高的意志为它划定了边界是为了保护这个世界。",
+            "K": [
+                56,
+                100,
+                5,
+                102
             ]
         },
         {
@@ -76,7 +182,60 @@ var _card = [
             "Title": "深渊使徒 · 激流",
             "Story": "断绝诸世，万物湮灭。",
             "K": [
-                53
+                100,
+                53,
+                102
+            ]
+        },
+        {
+            "_id": 1708,
+            "Name": "卡维",
+            "Tag": [
+                "GCG_TAG_ELEMENT_DENDRO",
+                "GCG_TAG_WEAPON_CLAYMORE",
+                "GCG_TAG_NATION_SUMERU"
+            ],
+            "Skills": [
+                17081,
+                17082,
+                17083
+            ],
+            "HP": 10,
+            "SP": 2,
+            "Icon": "UI_Gcg_CardFace_Char_Avatar_Kaveh",
+            "Title": "天穹之镜 · 卡维",
+            "Story": "体悟、仁爱与识美之知。",
+            "K": [
+                107,
+                100
+            ]
+        },
+        {
+            "_id": 1607,
+            "Name": "云堇",
+            "Tag": [
+                "GCG_TAG_ELEMENT_GEO",
+                "GCG_TAG_WEAPON_POLE",
+                "GCG_TAG_NATION_LIYUE"
+            ],
+            "Skills": [
+                16071,
+                16072,
+                16073,
+                16074,
+                16075
+            ],
+            "HP": 10,
+            "SP": 2,
+            "Icon": "UI_Gcg_CardFace_Char_Avatar_Yunjin",
+            "Title": "红毹婵娟 · 云堇",
+            "Story": "红毹婵娟，庄谐并举。",
+            "K": [
+                100,
+                106,
+                53,
+                56,
+                57
             ]
         },
         {
@@ -97,7 +256,10 @@ var _card = [
             "Icon": "UI_Gcg_CardFace_Char_Avatar_Faruzan",
             "Title": "机逐封秘 · 珐露珊",
             "Story": "机巧易解，世殊难算。",
-            "K": []
+            "K": [
+                105,
+                100
+            ]
         },
         {
             "_id": 1411,
@@ -118,7 +280,112 @@ var _card = [
             "Title": "烦恼刈除 · 久岐忍",
             "Story": "百业通才，鬼之副手。",
             "K": [
+                104,
+                100,
                 5
+            ]
+        },
+        {
+            "_id": 1312,
+            "Name": "辛焱",
+            "Tag": [
+                "GCG_TAG_ELEMENT_PYRO",
+                "GCG_TAG_WEAPON_CLAYMORE",
+                "GCG_TAG_NATION_LIYUE"
+            ],
+            "Skills": [
+                13121,
+                13122,
+                13123
+            ],
+            "HP": 10,
+            "SP": 2,
+            "Icon": "UI_Gcg_CardFace_Char_Avatar_Xinyan",
+            "Title": "燥热旋律 · 辛焱",
+            "Story": "摇滚时间到！",
+            "K": [
+                56,
+                100,
+                5,
+                103
+            ]
+        },
+        {
+            "_id": 1212,
+            "Name": "芙宁娜",
+            "Tag": [
+                "GCG_TAG_ELEMENT_HYDRO",
+                "GCG_TAG_WEAPON_SWORD",
+                "GCG_TAG_NATION_FONTAINE",
+                "GCG_TAG_ARKHE_OUSIA"
+            ],
+            "Skills": [
+                12121,
+                12122,
+                12113,
+                12114,
+                12115
+            ],
+            "HP": 10,
+            "SP": 2,
+            "Icon": "UI_Gcg_CardFace_Char_Avatar_FurinaOusia",
+            "Title": "",
+            "Story": "",
+            "K": [
+                100,
+                102
+            ]
+        },
+        {
+            "_id": 1211,
+            "Name": "芙宁娜",
+            "Tag": [
+                "GCG_TAG_ELEMENT_HYDRO",
+                "GCG_TAG_WEAPON_SWORD",
+                "GCG_TAG_NATION_FONTAINE",
+                "GCG_TAG_ARKHE_PNEUMA"
+            ],
+            "Skills": [
+                12111,
+                12112,
+                12113,
+                12114,
+                12115
+            ],
+            "HP": 10,
+            "SP": 2,
+            "Icon": "UI_Gcg_CardFace_Char_Avatar_Furina",
+            "Title": "不休独舞 · 芙宁娜",
+            "Story": "永世领唱，无尽圆舞。",
+            "K": [
+                100,
+                102
+            ]
+        },
+        {
+            "_id": 1111,
+            "Name": "莱欧斯利",
+            "Tag": [
+                "GCG_TAG_ELEMENT_CRYO",
+                "GCG_TAG_WEAPON_CATALYST",
+                "GCG_TAG_NATION_FONTAINE",
+                "GCG_TAG_ARKHE_PNEUMA"
+            ],
+            "Skills": [
+                11111,
+                11112,
+                11113,
+                11114,
+                11115,
+                11116
+            ],
+            "HP": 10,
+            "SP": 3,
+            "Icon": "UI_Gcg_CardFace_Char_Avatar_Wriothesley",
+            "Title": "寂罪的密使 · 莱欧斯利",
+            "Story": "罪囚于斯，深水无漪。",
+            "K": [
+                101
             ]
         },
         {
@@ -141,6 +408,7 @@ var _card = [
             "Title": "雾虚霆闪 · 雷萤术士",
             "Story": "…正如雾虚草的气味会令雷萤迷醉，嗜虐的术士也贪恋着戏弄对手的快感…",
             "K": [
+                104,
                 204
             ]
         },
@@ -162,7 +430,10 @@ var _card = [
             "Icon": "UI_Gcg_CardFace_Char_Avatar_Momoka",
             "Title": "檐宇猫游 · 绮良良",
             "Story": "歧尾骏足，通达万户。",
-            "K": []
+            "K": [
+                107,
+                100
+            ]
         },
         {
             "_id": 1210,
@@ -186,7 +457,8 @@ var _card = [
             "Title": "谕告的潮音 · 那维莱特",
             "Story": "凡高大者，无不蔑视。",
             "K": [
-                5
+                5,
+                102
             ]
         },
         {
@@ -208,7 +480,9 @@ var _card = [
             "Icon": "UI_Gcg_CardFace_Char_Avatar_Charlotte",
             "Title": "朗镜索真 · 夏洛蒂",
             "Story": "「真实至上，故事超群！」",
-            "K": []
+            "K": [
+                101
+            ]
         },
         {
             "_id": 2403,
@@ -231,7 +505,9 @@ var _card = [
             "Title": "千年珍珠骏麟",
             "Story": "矗立在原海异种顶端的两位霸主之一，因身姿修长优美，被诗人与作者视为孤傲而高洁的生灵，获称「骏麟」。",
             "K": [
-                3
+                104,
+                3,
+                100
             ]
         },
         {
@@ -254,7 +530,8 @@ var _card = [
             "Title": "无相之冰",
             "Story": "代号为「塔勒特」的高级冰元素生命。<br>似乎很不擅长球类运动…",
             "K": [
-                5
+                5,
+                101
             ]
         },
         {
@@ -277,6 +554,8 @@ var _card = [
             "Title": "忍里之貉 · 早柚",
             "Story": "一梦作伴，万野无踪。",
             "K": [
+                105,
+                100,
                 53
             ]
         },
@@ -298,7 +577,10 @@ var _card = [
             "Icon": "UI_Gcg_CardFace_Char_Avatar_Tohma",
             "Title": "渡来介者 · 托马",
             "Story": "渡来介者，赤袖丹心。",
-            "K": []
+            "K": [
+                100,
+                103
+            ]
         },
         {
             "_id": 6604,
@@ -321,6 +603,9 @@ var _card = [
             "Title": "",
             "Story": "",
             "K": [
+                104,
+                106,
+                100,
                 1012
             ]
         },
@@ -345,7 +630,10 @@ var _card = [
             "Title": "",
             "Story": "",
             "K": [
-                1012
+                106,
+                100,
+                1012,
+                103
             ]
         },
         {
@@ -369,7 +657,10 @@ var _card = [
             "Title": "",
             "Story": "",
             "K": [
-                1012
+                106,
+                100,
+                1012,
+                102
             ]
         },
         {
@@ -393,6 +684,9 @@ var _card = [
             "Title": "",
             "Story": "",
             "K": [
+                106,
+                101,
+                100,
                 1012
             ]
         },
@@ -416,6 +710,8 @@ var _card = [
             "Title": "古岩龙祖 · 若陀龙王",
             "Story": "枷锁的隐隐震响与龙祖低沉的怒吼，同记忆一般在山峦间回荡。",
             "K": [
+                106,
+                100,
                 1012
             ]
         },
@@ -441,6 +737,8 @@ var _card = [
             "Title": "东风之龙 · 特瓦林",
             "Story": "「如果你曾是我，看见过你在蓝蓝的天上滑翔的孤高模样，见识过你的美丽身姿就好了。」<br>「如此，你就会明白，这样的天空与大地，是值得为之奋战的。」",
             "K": [
+                105,
+                100,
                 53
             ]
         },
@@ -463,7 +761,9 @@ var _card = [
             "Icon": "UI_Gcg_CardFace_Char_Monster_Raijin",
             "Title": "弥留之恨 · 雷音权现",
             "Story": "只要土地中的怨恨不消，那雷鸣也不会断绝吧。",
-            "K": []
+            "K": [
+                104
+            ]
         },
         {
             "_id": 2303,
@@ -488,7 +788,8 @@ var _card = [
             "Title": "诗与秘史 · 炽沙叙事人",
             "Story": "如今仍然能记起许多故事的人，是不会背叛流淌在体内的沙漠血脉的。",
             "K": [
-                310
+                310,
+                103
             ]
         },
         {
@@ -510,7 +811,9 @@ var _card = [
             "Icon": "UI_Gcg_CardFace_Char_Monster_LaSignoraHarbinger",
             "Title": "",
             "Story": "",
-            "K": []
+            "K": [
+                103
+            ]
         },
         {
             "_id": 2102,
@@ -533,7 +836,8 @@ var _card = [
             "Title": "第八执行官 · 「女士」",
             "Story": "瞳仁中倒映着破晓的赤红，她最后展开烈焰之翼向黎明飞去。<br>「但那并不是曙光，亲爱的罗莎琳。那是焚尽一切的火海。」<br>但这也没什么所谓。因为她心中明白，自己早已被烈火吞没。",
             "K": [
-                1013
+                1013,
+                101
             ]
         },
         {
@@ -555,6 +859,8 @@ var _card = [
             "Title": "诲韬诤言 · 艾尔海森",
             "Story": "学识、思考及处事之道。",
             "K": [
+                107,
+                100,
                 4
             ]
         },
@@ -576,7 +882,10 @@ var _card = [
             "Icon": "UI_Gcg_CardFace_Char_Avatar_Gorou",
             "Title": "戎犬锵锵 · 五郎",
             "Story": "锵锵领兵行！",
-            "K": []
+            "K": [
+                106,
+                100
+            ]
         },
         {
             "_id": 1508,
@@ -598,7 +907,10 @@ var _card = [
             "Icon": "UI_Gcg_CardFace_Char_Avatar_Linette",
             "Title": "丽影绮行 · 琳妮特",
             "Story": "水中窥月，洞见夜明。",
-            "K": []
+            "K": [
+                105,
+                100
+            ]
         },
         {
             "_id": 1310,
@@ -622,7 +934,9 @@ var _card = [
             "Title": "惑光幻戏 · 林尼",
             "Story": "镜中捧花，赠予何人。",
             "K": [
-                5
+                100,
+                5,
+                103
             ]
         },
         {
@@ -644,7 +958,10 @@ var _card = [
             "Icon": "UI_Gcg_CardFace_Char_Avatar_Yelan",
             "Title": "兰生幽谷 · 夜兰",
             "Story": "天地一渺渺，幽客自来去。",
-            "K": []
+            "K": [
+                100,
+                102
+            ]
         },
         {
             "_id": 1109,
@@ -664,7 +981,10 @@ var _card = [
             "Icon": "UI_Gcg_CardFace_Char_Avatar_Layla",
             "Title": "绮思晚星 · 莱依拉",
             "Story": "夜沉星移，月笼梦行。",
-            "K": []
+            "K": [
+                100,
+                101
+            ]
         },
         {
             "_id": 1705,
@@ -684,7 +1004,9 @@ var _card = [
             "Icon": "UI_Gcg_CardFace_Char_Avatar_Baizhuer",
             "Title": "遵生合和 · 白术",
             "Story": "生老三千疾，何处可问医。",
-            "K": []
+            "K": [
+                107
+            ]
         },
         {
             "_id": 1410,
@@ -704,7 +1026,10 @@ var _card = [
             "Icon": "UI_Gcg_CardFace_Char_Avatar_Dori",
             "Title": "梦园藏金 · 多莉",
             "Story": "摩拉多多，快乐多多！",
-            "K": []
+            "K": [
+                104,
+                100
+            ]
         },
         {
             "_id": 1208,
@@ -724,7 +1049,10 @@ var _card = [
             "Icon": "UI_Gcg_CardFace_Char_Avatar_Nilou",
             "Title": "莲光落舞筵 · 妮露",
             "Story": "莲步轻舞，出尘醉梦。",
-            "K": []
+            "K": [
+                100,
+                102
+            ]
         },
         {
             "_id": 1704,
@@ -744,7 +1072,10 @@ var _card = [
             "Icon": "UI_Gcg_CardFace_Char_Avatar_Yaoyao",
             "Title": "仙蕊玲珑 · 瑶瑶",
             "Story": "玲珑玉质，身含仙骨。",
-            "K": []
+            "K": [
+                107,
+                100
+            ]
         },
         {
             "_id": 1506,
@@ -763,7 +1094,9 @@ var _card = [
             "Icon": "UI_Gcg_CardFace_Char_Avatar_Wanderer",
             "Title": "久世浮倾 · 流浪者",
             "Story": "千般劫渡，不可得知。",
-            "K": []
+            "K": [
+                105
+            ]
         },
         {
             "_id": 1309,
@@ -787,7 +1120,9 @@ var _card = [
             "Title": "炽鬃之狮 · 迪希雅",
             "Story": "鹫鸟的眼睛，狮子的灵魂，沙漠自由的女儿。",
             "K": [
-                53
+                100,
+                53,
+                103
             ]
         },
         {
@@ -809,7 +1144,10 @@ var _card = [
             "Icon": "UI_Gcg_CardFace_Char_Monster_Fungusgrass",
             "Title": "幽蕈之王 · 翠翎恐蕈",
             "Story": "悄声静听，可以听到幽林之中，蕈类王者巡视领土的脚步…",
-            "K": []
+            "K": [
+                107,
+                100
+            ]
         },
         {
             "_id": 2601,
@@ -831,7 +1169,9 @@ var _card = [
             "Icon": "UI_Gcg_CardFace_Char_Monster_Bruterock",
             "Title": "千嶂漫行 · 丘丘岩盔王",
             "Story": "绕道而行吧，因为前方是属于「王」的领域。",
-            "K": []
+            "K": [
+                100
+            ]
         },
         {
             "_id": 2501,
@@ -852,7 +1192,10 @@ var _card = [
             "Icon": "UI_Gcg_CardFace_Char_Monster_Ningyo",
             "Title": "万般机巧 · 魔偶剑鬼",
             "Story": "今日，其仍徘徊在因缘断绝之地。",
-            "K": []
+            "K": [
+                105,
+                100
+            ]
         },
         {
             "_id": 2401,
@@ -876,6 +1219,7 @@ var _card = [
             "Title": "无相之雷",
             "Story": "代号为「阿莱夫」的高级雷元素生命。<br>就算猜拳获胜，它一般也不会认输。",
             "K": [
+                104,
                 53
             ]
         },
@@ -899,7 +1243,9 @@ var _card = [
             "Icon": "UI_Gcg_CardFace_Char_Monster_DeaconFire",
             "Title": "深渊咏者 · 渊火",
             "Story": "章典示现，劝听箴言。",
-            "K": []
+            "K": [
+                103
+            ]
         },
         {
             "_id": 2301,
@@ -920,7 +1266,10 @@ var _card = [
             "Icon": "UI_Gcg_CardFace_Char_Monster_Fatuus",
             "Title": "清算之刃 · 债务处理人",
             "Story": "「死债不可免，活债更难逃…」",
-            "K": []
+            "K": [
+                100,
+                103
+            ]
         },
         {
             "_id": 2202,
@@ -940,7 +1289,9 @@ var _card = [
             "Icon": "UI_Gcg_CardFace_Char_Monster_Maidenwater",
             "Title": "冬国仕女 · 水镜使者",
             "Story": "一切隐秘，都将深藏于潋光的水镜之中吧…",
-            "K": []
+            "K": [
+                102
+            ]
         },
         {
             "_id": 2201,
@@ -961,7 +1312,9 @@ var _card = [
             "Icon": "UI_Gcg_CardFace_Char_Monster_Oceanid",
             "Title": "净水之主 · 洛蒂娅",
             "Story": "「但，只要百川奔流，雨露不休，水就不会消失…」",
-            "K": []
+            "K": [
+                102
+            ]
         },
         {
             "_id": 2101,
@@ -982,7 +1335,8 @@ var _card = [
             "Title": "雾虚召萤 · 冰萤术士",
             "Story": "至少在雾虚草耗尽之前，冰萤不会离她而去。",
             "K": [
-                201
+                201,
+                101
             ]
         },
         {
@@ -1004,7 +1358,9 @@ var _card = [
             "Icon": "UI_Gcg_CardFace_Char_Avatar_Nahida",
             "Title": "白草净华 · 纳西妲",
             "Story": "白草净华，幽宫启蛰。",
-            "K": []
+            "K": [
+                107
+            ]
         },
         {
             "_id": 1702,
@@ -1025,6 +1381,8 @@ var _card = [
             "Title": "浅蔚轻行 · 提纳里",
             "Story": "从某种角度来说，经验并不等同于智慧。",
             "K": [
+                107,
+                100,
                 5
             ]
         },
@@ -1046,7 +1404,10 @@ var _card = [
             "Icon": "UI_Gcg_CardFace_Char_Avatar_Collei",
             "Title": "萃念初蘖 · 柯莱",
             "Story": "「大声喊出卡牌的名字会让它威力加倍…这一定是虚构的吧？」",
-            "K": []
+            "K": [
+                107,
+                100
+            ]
         },
         {
             "_id": 1605,
@@ -1066,7 +1427,10 @@ var _card = [
             "Icon": "UI_Gcg_CardFace_Char_Avatar_Itto",
             "Title": "花坂豪快 · 荒泷一斗",
             "Story": "「荒泷卡牌游戏王中王一斗」",
-            "K": []
+            "K": [
+                106,
+                100
+            ]
         },
         {
             "_id": 1604,
@@ -1086,7 +1450,10 @@ var _card = [
             "Icon": "UI_Gcg_CardFace_Char_Avatar_Albedo",
             "Title": "白垩之子 · 阿贝多",
             "Story": "黑土与白垩，赤成与黄金。",
-            "K": []
+            "K": [
+                106,
+                100
+            ]
         },
         {
             "_id": 1603,
@@ -1107,7 +1474,10 @@ var _card = [
             "Icon": "UI_Gcg_CardFace_Char_Avatar_Zhongli",
             "Title": "尘世闲游 · 钟离",
             "Story": "韬玉之石，可明八荒；灿若天星，纵横无双 。",
-            "K": []
+            "K": [
+                106,
+                100
+            ]
         },
         {
             "_id": 1602,
@@ -1127,7 +1497,10 @@ var _card = [
             "Icon": "UI_Gcg_CardFace_Char_Avatar_Noel",
             "Title": "未授勋之花 · 诺艾尔",
             "Story": "整理牌桌这种事，真的可以交给她。",
-            "K": []
+            "K": [
+                106,
+                100
+            ]
         },
         {
             "_id": 1601,
@@ -1147,7 +1520,9 @@ var _card = [
             "Icon": "UI_Gcg_CardFace_Char_Avatar_Ningguang",
             "Title": "掩月天权 · 凝光",
             "Story": "她保守着一个最大的秘密，那就是自己保守着璃月港的许多秘密。",
-            "K": []
+            "K": [
+                106
+            ]
         },
         {
             "_id": 1505,
@@ -1168,7 +1543,10 @@ var _card = [
             "Icon": "UI_Gcg_CardFace_Char_Avatar_Kazuha",
             "Title": "红叶逐荒波 · 枫原万叶",
             "Story": "拾花鸟之一趣，照月风之长路。",
-            "K": []
+            "K": [
+                105,
+                100
+            ]
         },
         {
             "_id": 1504,
@@ -1188,7 +1566,10 @@ var _card = [
             "Icon": "UI_Gcg_CardFace_Char_Avatar_Xiao",
             "Title": "护法夜叉 · 魈",
             "Story": "护法夜叉，靖妖降魔。",
-            "K": []
+            "K": [
+                105,
+                100
+            ]
         },
         {
             "_id": 1503,
@@ -1208,7 +1589,10 @@ var _card = [
             "Icon": "UI_Gcg_CardFace_Char_Avatar_Venti",
             "Title": "风色诗人 · 温迪",
             "Story": "「四季轮转，四风从不止息。」<br>「当然啦，功劳也不是它们的，主要是我的。」<br>「要是没有吟游诗人，谁去把这些传唱？」",
-            "K": []
+            "K": [
+                105,
+                100
+            ]
         },
         {
             "_id": 1502,
@@ -1228,7 +1612,10 @@ var _card = [
             "Icon": "UI_Gcg_CardFace_Char_Avatar_Qin",
             "Title": "蒲公英骑士 · 琴",
             "Story": "在夺得最终的胜利之前，她总是认为自己做得还不够好。",
-            "K": []
+            "K": [
+                105,
+                100
+            ]
         },
         {
             "_id": 1501,
@@ -1248,7 +1635,9 @@ var _card = [
             "Icon": "UI_Gcg_CardFace_Char_Avatar_Sucrose",
             "Title": "无害甜度 · 砂糖",
             "Story": "「没有实战过的牌组不值得判断强度！」",
-            "K": []
+            "K": [
+                105
+            ]
         },
         {
             "_id": 1409,
@@ -1269,6 +1658,7 @@ var _card = [
             "Title": "蔷薇魔女 · 丽莎",
             "Story": "追寻魔导的奥秘，静待真相的机缘。",
             "K": [
+                104,
                 51
             ]
         },
@@ -1290,7 +1680,9 @@ var _card = [
             "Icon": "UI_Gcg_CardFace_Char_Avatar_Yae",
             "Title": "浮世笑百姿 · 八重神子",
             "Story": "「兼具智慧与美貌的八重神子大人」",
-            "K": []
+            "K": [
+                104
+            ]
         },
         {
             "_id": 1407,
@@ -1312,6 +1704,8 @@ var _card = [
             "Title": "一心净土 · 雷电将军",
             "Story": "鸣雷寂灭，浮世泡影。",
             "K": [
+                104,
+                100,
                 310
             ]
         },
@@ -1333,7 +1727,10 @@ var _card = [
             "Icon": "UI_Gcg_CardFace_Char_Avatar_Sara",
             "Title": "黑羽鸣镝 · 九条裟罗",
             "Story": "「此为，大义之举。」",
-            "K": []
+            "K": [
+                104,
+                100
+            ]
         },
         {
             "_id": 1405,
@@ -1355,6 +1752,8 @@ var _card = [
             "Title": "无冕的龙王 · 北斗",
             "Story": "「记住这一天，你差点赢了南十字船队老大的钱。」",
             "K": [
+                104,
+                100,
                 53
             ]
         },
@@ -1377,7 +1776,10 @@ var _card = [
             "Icon": "UI_Gcg_CardFace_Char_Avatar_Cyno",
             "Title": "缄秘的裁遣 · 赛诺",
             "Story": "卡牌中蕴藏的，是大风纪官如沙漠烈日般炙热的喜爱之情。",
-            "K": []
+            "K": [
+                104,
+                100
+            ]
         },
         {
             "_id": 1402,
@@ -1397,7 +1799,10 @@ var _card = [
             "Icon": "UI_Gcg_CardFace_Char_Avatar_Razor",
             "Title": "狼少年 · 雷泽",
             "Story": "「牌，难。」<br>「但，有朋友…」",
-            "K": []
+            "K": [
+                104,
+                100
+            ]
         },
         {
             "_id": 1401,
@@ -1418,6 +1823,8 @@ var _card = [
             "Title": "断罪皇女！！ · 菲谢尔",
             "Story": "「奥兹！我之眷属，展开羽翼，替我在幽夜中寻求全新的命运之线吧！」<br>「小姐，我可没办法帮你换一张牌啊…」",
             "K": [
+                104,
+                100,
                 5
             ]
         },
@@ -1439,7 +1846,9 @@ var _card = [
             "Icon": "UI_Gcg_CardFace_Char_Avatar_Feiyan",
             "Title": "智明无邪 · 烟绯",
             "Story": "不期修古，不法常可。",
-            "K": []
+            "K": [
+                103
+            ]
         },
         {
             "_id": 1307,
@@ -1459,7 +1868,10 @@ var _card = [
             "Icon": "UI_Gcg_CardFace_Char_Avatar_Hutao",
             "Title": "雪霁梅香 · 胡桃",
             "Story": "「送走，全送走。」",
-            "K": []
+            "K": [
+                100,
+                103
+            ]
         },
         {
             "_id": 1306,
@@ -1479,7 +1891,9 @@ var _card = [
             "Icon": "UI_Gcg_CardFace_Char_Avatar_Klee",
             "Title": "逃跑的太阳 · 可莉",
             "Story": "每一次抽牌，都可能带来一次「爆炸性惊喜」。",
-            "K": []
+            "K": [
+                103
+            ]
         },
         {
             "_id": 1305,
@@ -1499,7 +1913,10 @@ var _card = [
             "Icon": "UI_Gcg_CardFace_Char_Avatar_Yoimiya",
             "Title": "琉焰华舞 · 宵宫",
             "Story": "花见坂第十一届全街邀请赛「长野原队」队长兼首发牌手。",
-            "K": []
+            "K": [
+                100,
+                103
+            ]
         },
         {
             "_id": 1304,
@@ -1520,7 +1937,9 @@ var _card = [
             "Title": "侦察骑士 · 安柏",
             "Story": "如果想要成为一名伟大的牌手…<br>首先，要有坐上牌桌的勇气。",
             "K": [
-                5
+                100,
+                5,
+                103
             ]
         },
         {
@@ -1541,7 +1960,10 @@ var _card = [
             "Icon": "UI_Gcg_CardFace_Char_Avatar_Bennett",
             "Title": "命运试金石 · 班尼特",
             "Story": "当你知道自己一定会输时，那你肯定也知道如何能赢。",
-            "K": []
+            "K": [
+                100,
+                103
+            ]
         },
         {
             "_id": 1302,
@@ -1561,7 +1983,10 @@ var _card = [
             "Icon": "UI_Gcg_CardFace_Char_Avatar_Xiangling",
             "Title": "万民百味 · 香菱",
             "Story": "身为一个厨师，她几乎什么都做得到。",
-            "K": []
+            "K": [
+                100,
+                103
+            ]
         },
         {
             "_id": 1301,
@@ -1581,7 +2006,10 @@ var _card = [
             "Icon": "UI_Gcg_CardFace_Char_Avatar_Diluc",
             "Title": "晨曦暗面 · 迪卢克",
             "Story": "他的心是他最大的敌人。",
-            "K": []
+            "K": [
+                100,
+                103
+            ]
         },
         {
             "_id": 1207,
@@ -1603,7 +2031,9 @@ var _card = [
             "Title": "浮金的誓愿 · 坎蒂丝",
             "Story": "赤沙浮金，恪誓戍御。",
             "K": [
-                53
+                100,
+                53,
+                102
             ]
         },
         {
@@ -1624,7 +2054,10 @@ var _card = [
             "Icon": "UI_Gcg_CardFace_Char_Avatar_Ayato",
             "Title": "磐祭叶守 · 神里绫人",
             "Story": "神守之柏，已焕新材。",
-            "K": []
+            "K": [
+                100,
+                102
+            ]
         },
         {
             "_id": 1205,
@@ -1645,7 +2078,8 @@ var _card = [
             "Title": "真珠之智 · 珊瑚宫心海",
             "Story": "未雨绸缪，临危莫乱。",
             "K": [
-                202
+                202,
+                102
             ]
         },
         {
@@ -1670,7 +2104,9 @@ var _card = [
             "Title": "「公子」 · 达达利亚",
             "Story": "牌局亦为战场，能者方可争先。",
             "K": [
-                310
+                310,
+                100,
+                102
             ]
         },
         {
@@ -1694,7 +2130,8 @@ var _card = [
             "Story": "无论胜负平弃，都是命当如此。",
             "K": [
                 1,
-                2
+                2,
+                102
             ]
         },
         {
@@ -1716,7 +2153,9 @@ var _card = [
             "Title": "古华飞云 · 行秋",
             "Story": "「怎么最近小说里的主角，都是些私塾里的学生…」",
             "K": [
-                202
+                202,
+                100,
+                102
             ]
         },
         {
@@ -1737,7 +2176,9 @@ var _card = [
             "Icon": "UI_Gcg_CardFace_Char_Avatar_Barbara",
             "Title": "闪耀偶像 · 芭芭拉",
             "Story": "无论何时都能治愈人心。",
-            "K": []
+            "K": [
+                102
+            ]
         },
         {
             "_id": 1108,
@@ -1757,7 +2198,10 @@ var _card = [
             "Icon": "UI_Gcg_CardFace_Char_Avatar_Qiqi",
             "Title": "冻冻回魂夜 · 七七",
             "Story": "流转不息，生生不绝。",
-            "K": []
+            "K": [
+                100,
+                101
+            ]
         },
         {
             "_id": 1107,
@@ -1777,7 +2221,10 @@ var _card = [
             "Icon": "UI_Gcg_CardFace_Char_Avatar_Shenhe",
             "Title": "孤辰茕怀 · 申鹤",
             "Story": "红尘渺渺，因果烟消。",
-            "K": []
+            "K": [
+                100,
+                101
+            ]
         },
         {
             "_id": 1106,
@@ -1797,7 +2244,10 @@ var _card = [
             "Icon": "UI_Gcg_CardFace_Char_Avatar_Eula",
             "Title": "浪沫的旋舞 · 优菈",
             "Story": "这只是一场游戏，无论是取胜或落败，你都不会因此被添上罪状。",
-            "K": []
+            "K": [
+                100,
+                101
+            ]
         },
         {
             "_id": 1105,
@@ -1818,7 +2268,10 @@ var _card = [
             "Icon": "UI_Gcg_CardFace_Char_Avatar_Ayaka",
             "Title": "白鹭霜华 · 神里绫华",
             "Story": "如霜凝华，如鹭在庭。",
-            "K": []
+            "K": [
+                100,
+                101
+            ]
         },
         {
             "_id": 1104,
@@ -1838,7 +2291,10 @@ var _card = [
             "Icon": "UI_Gcg_CardFace_Char_Avatar_Chongyun",
             "Title": "雪融有踪 · 重云",
             "Story": "「夏天啊，你还是悄悄过去吧…」",
-            "K": []
+            "K": [
+                100,
+                101
+            ]
         },
         {
             "_id": 1103,
@@ -1858,7 +2314,10 @@ var _card = [
             "Icon": "UI_Gcg_CardFace_Char_Avatar_Kaeya",
             "Title": "寒风剑士 · 凯亚",
             "Story": "他很擅长在他人身上发掘出「骑士般的美德」。",
-            "K": []
+            "K": [
+                100,
+                101
+            ]
         },
         {
             "_id": 1102,
@@ -1878,7 +2337,10 @@ var _card = [
             "Icon": "UI_Gcg_CardFace_Char_Avatar_Diona",
             "Title": "猫尾特调 · 迪奥娜",
             "Story": "用1%的力气调酒，99%的力气…拒绝失败。",
-            "K": []
+            "K": [
+                100,
+                101
+            ]
         },
         {
             "_id": 1101,
@@ -1900,11 +2362,59 @@ var _card = [
             "Title": "循循守月 · 甘雨",
             "Story": "「既然是明早前要，那这份通稿，只要熬夜写完就好。」",
             "K": [
-                5
+                5,
+                100,
+                101
             ]
         }
     ],
     [
+        {
+            "_id": 4706,
+            "Name": "阿佩普的绿洲守望者",
+            "Tag": [
+                "GCG_TAG_ELEMENT_DENDRO",
+                "GCG_TAG_WEAPON_NONE",
+                "GCG_TAG_CAMP_MONSTER"
+            ],
+            "Skills": [
+                27021,
+                27022,
+                27023,
+                27024
+            ],
+            "HP": 35,
+            "SP": 2,
+            "Icon": "UI_Gcg_CardFace_Char_Monster_Apep",
+            "K": [
+                107,
+                100,
+                6
+            ]
+        },
+        {
+            "_id": 4705,
+            "Name": "阿佩普的绿洲守望者",
+            "Tag": [
+                "GCG_TAG_ELEMENT_DENDRO",
+                "GCG_TAG_WEAPON_NONE",
+                "GCG_TAG_CAMP_MONSTER"
+            ],
+            "Skills": [
+                27021,
+                27022,
+                27023,
+                27024
+            ],
+            "HP": 20,
+            "SP": 2,
+            "Icon": "UI_Gcg_CardFace_Char_Monster_Apep",
+            "K": [
+                107,
+                100,
+                6
+            ]
+        },
         {
             "_id": 4307,
             "Name": "铁甲熔火帝皇",
@@ -1923,12 +2433,13 @@ var _card = [
             ],
             "HP": 24,
             "SP": 2,
-            "Icon": "",
+            "Icon": "UI_Gcg_CardFace_Char_Monster_HermitCrabPrimo",
             "K": [
+                100,
                 5,
-                53,
                 6,
-                103
+                103,
+                53
             ]
         },
         {
@@ -1949,12 +2460,61 @@ var _card = [
             ],
             "HP": 15,
             "SP": 2,
-            "Icon": "",
+            "Icon": "UI_Gcg_CardFace_Char_Monster_HermitCrabPrimo",
             "K": [
+                100,
                 5,
-                53,
                 6,
-                103
+                103,
+                53
+            ]
+        },
+        {
+            "_id": 4208,
+            "Name": "吞星之鲸",
+            "Tag": [
+                "GCG_TAG_ELEMENT_HYDRO",
+                "GCG_TAG_WEAPON_NONE",
+                "GCG_TAG_CAMP_MONSTER"
+            ],
+            "Skills": [
+                22041,
+                22042,
+                22043,
+                22044
+            ],
+            "HP": 15,
+            "SP": 2,
+            "Icon": "UI_Gcg_CardFace_Char_Monster_Ptahur",
+            "K": [
+                56,
+                100,
+                5,
+                102
+            ]
+        },
+        {
+            "_id": 4207,
+            "Name": "吞星之鲸",
+            "Tag": [
+                "GCG_TAG_ELEMENT_HYDRO",
+                "GCG_TAG_WEAPON_NONE",
+                "GCG_TAG_CAMP_MONSTER"
+            ],
+            "Skills": [
+                22041,
+                22042,
+                22043,
+                22044
+            ],
+            "HP": 12,
+            "SP": 2,
+            "Icon": "UI_Gcg_CardFace_Char_Monster_Ptahur",
+            "K": [
+                56,
+                100,
+                5,
+                102
             ]
         },
         {
@@ -1977,9 +2537,35 @@ var _card = [
             ],
             "HP": 6,
             "SP": 2,
-            "Icon": "",
+            "Icon": "UI_Gcg_CardFace_Char_Monster_InvokerHeraldWater",
             "K": [
-                53
+                100,
+                53,
+                102
+            ]
+        },
+        {
+            "_id": 3411,
+            "Name": "歼灭特化型机关 · 芒",
+            "Tag": [
+                "GCG_TAG_ELEMENT_ELECTRO",
+                "GCG_TAG_WEAPON_NONE",
+                "GCG_TAG_CAMP_MONSTER"
+            ],
+            "Skills": [
+                34111,
+                34112,
+                34113,
+                34114,
+                34115
+            ],
+            "HP": 10,
+            "SP": 2,
+            "Icon": "UI_Gcg_CardFace_Char_Enemy_BradamanteOusia",
+            "K": [
+                104,
+                100,
+                1014
             ]
         },
         {
@@ -1998,8 +2584,121 @@ var _card = [
             ],
             "HP": 4,
             "SP": 2,
-            "Icon": "",
-            "K": []
+            "Icon": "UI_Gcg_CardFace_Char_Enemy_ShamanElectric",
+            "K": [
+                104,
+                100
+            ]
+        },
+        {
+            "_id": 3208,
+            "Name": "歼灭特化型机关 · 荒",
+            "Tag": [
+                "GCG_TAG_ELEMENT_HYDRO",
+                "GCG_TAG_WEAPON_NONE",
+                "GCG_TAG_CAMP_MONSTER"
+            ],
+            "Skills": [
+                32081,
+                32082,
+                32083,
+                32084,
+                32085
+            ],
+            "HP": 10,
+            "SP": 2,
+            "Icon": "UI_Gcg_CardFace_Char_Enemy_BradamantePneuma",
+            "K": [
+                100,
+                102,
+                1014
+            ]
+        },
+        {
+            "_id": 3011,
+            "Name": "歼灭特化型机关",
+            "Tag": [
+                "GCG_TAG_ELEMENT_NONE",
+                "GCG_TAG_WEAPON_NONE",
+                "GCG_TAG_CAMP_MONSTER"
+            ],
+            "Skills": [
+                30111,
+                30112,
+                30113
+            ],
+            "HP": 10,
+            "SP": 2,
+            "Icon": "UI_Gcg_CardFace_Char_Enemy_Bradamante",
+            "K": [
+                100
+            ]
+        },
+        {
+            "_id": 3010,
+            "Name": "机关 · 算力增幅器 · 芒",
+            "Tag": [
+                "GCG_TAG_ELEMENT_NONE",
+                "GCG_TAG_WEAPON_NONE",
+                "GCG_TAG_CAMP_MONSTER"
+            ],
+            "Skills": [
+                30101,
+                30102,
+                30103,
+                30104,
+                30105
+            ],
+            "HP": 4,
+            "SP": 1,
+            "Icon": "UI_Gcg_CardFace_Char_Enemy_PylonOusia",
+            "K": [
+                100,
+                1014
+            ]
+        },
+        {
+            "_id": 3009,
+            "Name": "机关 · 算力增幅器 · 荒",
+            "Tag": [
+                "GCG_TAG_ELEMENT_NONE",
+                "GCG_TAG_WEAPON_NONE",
+                "GCG_TAG_CAMP_MONSTER"
+            ],
+            "Skills": [
+                30091,
+                30092,
+                30093,
+                30094,
+                30095
+            ],
+            "HP": 4,
+            "SP": 1,
+            "Icon": "UI_Gcg_CardFace_Char_Enemy_PylonPneuma",
+            "K": [
+                100,
+                1014
+            ]
+        },
+        {
+            "_id": 3008,
+            "Name": "机关 · 算力增幅器",
+            "Tag": [
+                "GCG_TAG_ELEMENT_NONE",
+                "GCG_TAG_WEAPON_NONE",
+                "GCG_TAG_CAMP_MONSTER"
+            ],
+            "Skills": [
+                30081,
+                30082,
+                30083
+            ],
+            "HP": 4,
+            "SP": 1,
+            "Icon": "UI_Gcg_CardFace_Char_Enemy_Pylon",
+            "K": [
+                100
+            ]
         },
         {
             "_id": 4408,
@@ -2019,6 +2718,7 @@ var _card = [
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Monster_FatuusSummoner",
             "K": [
+                104,
                 204
             ]
         },
@@ -2039,7 +2739,9 @@ var _card = [
             "HP": 10,
             "SP": 3,
             "Icon": "UI_Gcg_CardFace_Char_Enemy_HoundRiftstalkerElec",
-            "K": []
+            "K": [
+                104
+            ]
         },
         {
             "_id": 3108,
@@ -2058,7 +2760,9 @@ var _card = [
             "HP": 10,
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Enemy_SlimeIce02",
-            "K": []
+            "K": [
+                101
+            ]
         },
         {
             "_id": 4407,
@@ -2078,7 +2782,9 @@ var _card = [
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Monster_SeaHorsePrimo",
             "K": [
-                3
+                104,
+                3,
+                100
             ]
         },
         {
@@ -2099,7 +2805,9 @@ var _card = [
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Monster_SeaHorsePrimo",
             "K": [
-                3
+                104,
+                3,
+                100
             ]
         },
         {
@@ -2121,7 +2829,8 @@ var _card = [
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Monster_EffigyIce",
             "K": [
-                5
+                5,
+                101
             ]
         },
         {
@@ -2143,7 +2852,8 @@ var _card = [
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Monster_EffigyIce",
             "K": [
-                5
+                5,
+                101
             ]
         },
         {
@@ -2165,7 +2875,8 @@ var _card = [
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Monster_EffigyIce",
             "K": [
-                5
+                5,
+                101
             ]
         },
         {
@@ -2185,7 +2896,9 @@ var _card = [
             "HP": 10,
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Enemy_SlimeWater02",
-            "K": []
+            "K": [
+                102
+            ]
         },
         {
             "_id": 3107,
@@ -2203,7 +2916,9 @@ var _card = [
             "HP": 4,
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Enemy_SlimeIce",
-            "K": []
+            "K": [
+                101
+            ]
         },
         {
             "_id": 4606,
@@ -2223,6 +2938,8 @@ var _card = [
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Monster_Dahaka",
             "K": [
+                106,
+                100,
                 1012
             ]
         },
@@ -2244,6 +2961,8 @@ var _card = [
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Monster_Dahaka",
             "K": [
+                106,
+                100,
                 1012
             ]
         },
@@ -2267,6 +2986,8 @@ var _card = [
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Monster_Dvalin",
             "K": [
+                105,
+                100,
                 53
             ]
         },
@@ -2290,6 +3011,8 @@ var _card = [
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Monster_Dvalin",
             "K": [
+                105,
+                100,
                 53
             ]
         },
@@ -2313,6 +3036,8 @@ var _card = [
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Monster_Dvalin",
             "K": [
+                105,
+                100,
                 53
             ]
         },
@@ -2336,6 +3061,8 @@ var _card = [
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Monster_Dvalin",
             "K": [
+                105,
+                100,
                 53
             ]
         },
@@ -2357,7 +3084,9 @@ var _card = [
             "HP": 45,
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Monster_Raijin",
-            "K": []
+            "K": [
+                104
+            ]
         },
         {
             "_id": 4404,
@@ -2377,7 +3106,9 @@ var _card = [
             "HP": 30,
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Monster_Raijin",
-            "K": []
+            "K": [
+                104
+            ]
         },
         {
             "_id": 4305,
@@ -2400,7 +3131,8 @@ var _card = [
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Monster_Muscleman",
             "K": [
-                310
+                310,
+                103
             ]
         },
         {
@@ -2420,7 +3152,9 @@ var _card = [
             "HP": 10,
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Monster_LaSignoraHarbinger",
-            "K": []
+            "K": [
+                103
+            ]
         },
         {
             "_id": 6303,
@@ -2439,7 +3173,9 @@ var _card = [
             "HP": 50,
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Monster_LaSignoraHarbinger",
-            "K": []
+            "K": [
+                103
+            ]
         },
         {
             "_id": 6302,
@@ -2458,7 +3194,9 @@ var _card = [
             "HP": 30,
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Monster_LaSignoraHarbinger",
-            "K": []
+            "K": [
+                103
+            ]
         },
         {
             "_id": 4105,
@@ -2479,7 +3217,8 @@ var _card = [
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Monster_LaSignora",
             "K": [
-                1013
+                1013,
+                101
             ]
         },
         {
@@ -2501,7 +3240,8 @@ var _card = [
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Monster_LaSignora",
             "K": [
-                1013
+                1013,
+                101
             ]
         },
         {
@@ -2523,7 +3263,8 @@ var _card = [
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Monster_LaSignora",
             "K": [
-                1013
+                1013,
+                101
             ]
         },
         {
@@ -2544,6 +3285,7 @@ var _card = [
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Enemy_RuggieroRangedOusia",
             "K": [
+                107,
                 1014
             ]
         },
@@ -2565,7 +3307,10 @@ var _card = [
             "HP": 10,
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Enemy_Eremiterock",
-            "K": []
+            "K": [
+                106,
+                100
+            ]
         },
         {
             "_id": 3408,
@@ -2586,7 +3331,9 @@ var _card = [
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Enemy_RuggieroMeleePneuma",
             "K": [
+                100,
                 5,
+                104,
                 53,
                 1014
             ]
@@ -2613,7 +3360,8 @@ var _card = [
             "K": [
                 53,
                 5,
-                1014
+                1014,
+                103
             ]
         },
         {
@@ -2635,8 +3383,10 @@ var _card = [
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Enemy_RuggieroMeleeOusia",
             "K": [
+                100,
                 53,
-                1014
+                1014,
+                103
             ]
         },
         {
@@ -2659,6 +3409,7 @@ var _card = [
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Enemy_Eremitewater",
             "K": [
+                100,
                 53,
                 310
             ]
@@ -2683,6 +3434,7 @@ var _card = [
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Enemy_Eremiteice",
             "K": [
+                100,
                 53,
                 310
             ]
@@ -2703,7 +3455,9 @@ var _card = [
             "HP": 10,
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Enemy_RuggieroRanged",
-            "K": []
+            "K": [
+                100
+            ]
         },
         {
             "_id": 3006,
@@ -2721,7 +3475,9 @@ var _card = [
             "HP": 10,
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Enemy_RuggieroMelee",
-            "K": []
+            "K": [
+                100
+            ]
         },
         {
             "_id": 3005,
@@ -2788,7 +3544,9 @@ var _card = [
             "HP": 30,
             "SP": 3,
             "Icon": "UI_Gcg_CardFace_Char_Monster_Oceanid",
-            "K": []
+            "K": [
+                102
+            ]
         },
         {
             "_id": 5301,
@@ -2809,7 +3567,9 @@ var _card = [
             "HP": 6,
             "SP": 3,
             "Icon": "UI_Gcg_CardFace_Char_Enemy_AbyssFire",
-            "K": []
+            "K": [
+                103
+            ]
         },
         {
             "_id": 5201,
@@ -2830,7 +3590,9 @@ var _card = [
             "HP": 6,
             "SP": 3,
             "Icon": "UI_Gcg_CardFace_Char_Enemy_AbyssWater",
-            "K": []
+            "K": [
+                102
+            ]
         },
         {
             "_id": 4704,
@@ -2849,7 +3611,10 @@ var _card = [
             "HP": 30,
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Monster_Fungusgrass",
-            "K": []
+            "K": [
+                107,
+                100
+            ]
         },
         {
             "_id": 4703,
@@ -2868,7 +3633,10 @@ var _card = [
             "HP": 10,
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Monster_Fungusgrass",
-            "K": []
+            "K": [
+                107,
+                100
+            ]
         },
         {
             "_id": 4702,
@@ -2887,7 +3655,10 @@ var _card = [
             "HP": 48,
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Monster_Fungusgrass",
-            "K": []
+            "K": [
+                107,
+                100
+            ]
         },
         {
             "_id": 4701,
@@ -2906,7 +3677,10 @@ var _card = [
             "HP": 36,
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Monster_Fungusgrass",
-            "K": []
+            "K": [
+                107,
+                100
+            ]
         },
         {
             "_id": 4604,
@@ -2926,7 +3700,9 @@ var _card = [
             "HP": 8,
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Monster_Bruterock",
-            "K": []
+            "K": [
+                100
+            ]
         },
         {
             "_id": 4603,
@@ -2946,7 +3722,9 @@ var _card = [
             "HP": 24,
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Monster_Bruterock",
-            "K": []
+            "K": [
+                100
+            ]
         },
         {
             "_id": 4602,
@@ -2966,7 +3744,9 @@ var _card = [
             "HP": 16,
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Monster_Bruterock",
-            "K": []
+            "K": [
+                100
+            ]
         },
         {
             "_id": 4601,
@@ -2985,7 +3765,9 @@ var _card = [
             "HP": 12,
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Monster_Bruterock",
-            "K": []
+            "K": [
+                100
+            ]
         },
         {
             "_id": 4502,
@@ -3004,7 +3786,10 @@ var _card = [
             "HP": 28,
             "SP": 3,
             "Icon": "UI_Gcg_CardFace_Char_Monster_Ningyo",
-            "K": []
+            "K": [
+                105,
+                100
+            ]
         },
         {
             "_id": 4501,
@@ -3023,7 +3808,10 @@ var _card = [
             "HP": 20,
             "SP": 3,
             "Icon": "UI_Gcg_CardFace_Char_Monster_Ningyo",
-            "K": []
+            "K": [
+                105,
+                100
+            ]
         },
         {
             "_id": 4403,
@@ -3045,6 +3833,7 @@ var _card = [
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Monster_Effigyelectric",
             "K": [
+                104,
                 53
             ]
         },
@@ -3069,6 +3858,7 @@ var _card = [
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Monster_Effigyelectric",
             "K": [
+                104,
                 53
             ]
         },
@@ -3093,6 +3883,7 @@ var _card = [
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Monster_Effigyelectric",
             "K": [
+                104,
                 53
             ]
         },
@@ -3117,7 +3908,9 @@ var _card = [
             "HP": 6,
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Monster_DeaconFire",
-            "K": []
+            "K": [
+                103
+            ]
         },
         {
             "_id": 4303,
@@ -3140,7 +3933,9 @@ var _card = [
             "HP": 6,
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Monster_DeaconFire",
-            "K": []
+            "K": [
+                103
+            ]
         },
         {
             "_id": 4302,
@@ -3159,7 +3954,10 @@ var _card = [
             "HP": 9,
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Monster_Fatuus",
-            "K": []
+            "K": [
+                100,
+                103
+            ]
         },
         {
             "_id": 4301,
@@ -3178,7 +3976,10 @@ var _card = [
             "HP": 9,
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Monster_Fatuus",
-            "K": []
+            "K": [
+                100,
+                103
+            ]
         },
         {
             "_id": 4204,
@@ -3196,7 +3997,9 @@ var _card = [
             "HP": 10,
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Monster_Maidenwater",
-            "K": []
+            "K": [
+                102
+            ]
         },
         {
             "_id": 4203,
@@ -3214,7 +4017,9 @@ var _card = [
             "HP": 10,
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Monster_Maidenwater",
-            "K": []
+            "K": [
+                102
+            ]
         },
         {
             "_id": 4202,
@@ -3234,7 +4039,9 @@ var _card = [
             "HP": 45,
             "SP": 3,
             "Icon": "UI_Gcg_CardFace_Char_Monster_Oceanid",
-            "K": []
+            "K": [
+                102
+            ]
         },
         {
             "_id": 4201,
@@ -3254,7 +4061,9 @@ var _card = [
             "HP": 30,
             "SP": 3,
             "Icon": "UI_Gcg_CardFace_Char_Monster_Oceanid",
-            "K": []
+            "K": [
+                102
+            ]
         },
         {
             "_id": 4102,
@@ -3273,7 +4082,8 @@ var _card = [
             "SP": 3,
             "Icon": "UI_Gcg_CardFace_Char_Monster_MageIce",
             "K": [
-                201
+                201,
+                101
             ]
         },
         {
@@ -3293,7 +4103,8 @@ var _card = [
             "SP": 3,
             "Icon": "UI_Gcg_CardFace_Char_Monster_MageIce",
             "K": [
-                201
+                201,
+                101
             ]
         },
         {
@@ -3313,7 +4124,10 @@ var _card = [
             "HP": 4,
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Enemy_ShamanGrass",
-            "K": []
+            "K": [
+                107,
+                100
+            ]
         },
         {
             "_id": 3702,
@@ -3334,7 +4148,9 @@ var _card = [
             "HP": 8,
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Enemy_BruteShield",
-            "K": []
+            "K": [
+                100
+            ]
         },
         {
             "_id": 3701,
@@ -3355,6 +4171,7 @@ var _card = [
             "Icon": "UI_Gcg_CardFace_Char_Enemy_UnDeltaGrass",
             "K": [
                 104,
+                107,
                 103
             ]
         },
@@ -3377,6 +4194,7 @@ var _card = [
             "Icon": "UI_Gcg_CardFace_Char_Enemy_UnDeltaRock",
             "K": [
                 104,
+                106,
                 103
             ]
         },
@@ -3397,7 +4215,9 @@ var _card = [
             "HP": 10,
             "SP": 3,
             "Icon": "UI_Gcg_CardFace_Char_Enemy_Skirnisherfatrock",
-            "K": []
+            "K": [
+                106
+            ]
         },
         {
             "_id": 3603,
@@ -3416,7 +4236,10 @@ var _card = [
             "HP": 4,
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Enemy_ShamanRock",
-            "K": []
+            "K": [
+                106,
+                100
+            ]
         },
         {
             "_id": 3602,
@@ -3435,7 +4258,9 @@ var _card = [
             "HP": 10,
             "SP": 3,
             "Icon": "UI_Gcg_CardFace_Char_Enemy_Rockdog",
-            "K": []
+            "K": [
+                106
+            ]
         },
         {
             "_id": 3601,
@@ -3455,7 +4280,9 @@ var _card = [
             "HP": 8,
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Enemy_BruteRockShield",
-            "K": []
+            "K": [
+                100
+            ]
         },
         {
             "_id": 3502,
@@ -3476,6 +4303,8 @@ var _card = [
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Enemy_Skirnisherstrongwind",
             "K": [
+                105,
+                100,
                 53,
                 310
             ]
@@ -3497,7 +4326,10 @@ var _card = [
             "HP": 4,
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Enemy_ShamanWind",
-            "K": []
+            "K": [
+                105,
+                100
+            ]
         },
         {
             "_id": 3407,
@@ -3517,7 +4349,10 @@ var _card = [
             "HP": 10,
             "SP": 3,
             "Icon": "UI_Gcg_CardFace_Char_Enemy_Skirnisherstrongele",
-            "K": []
+            "K": [
+                104,
+                100
+            ]
         },
         {
             "_id": 3406,
@@ -3535,7 +4370,9 @@ var _card = [
             "HP": 4,
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Enemy_SlimeEle",
-            "K": []
+            "K": [
+                104
+            ]
         },
         {
             "_id": 3405,
@@ -3556,6 +4393,8 @@ var _card = [
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Enemy_RoninEle",
             "K": [
+                104,
+                100,
                 53
             ]
         },
@@ -3577,7 +4416,9 @@ var _card = [
             "HP": 4,
             "SP": 3,
             "Icon": "UI_Gcg_CardFace_Char_Enemy_AbyssEle",
-            "K": []
+            "K": [
+                104
+            ]
         },
         {
             "_id": 3403,
@@ -3597,7 +4438,9 @@ var _card = [
             "HP": 8,
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Enemy_BruteEleAxe",
-            "K": []
+            "K": [
+                100
+            ]
         },
         {
             "_id": 3402,
@@ -3616,7 +4459,9 @@ var _card = [
             "HP": 3,
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Enemy_HiliElectric",
-            "K": []
+            "K": [
+                104
+            ]
         },
         {
             "_id": 3401,
@@ -3639,6 +4484,7 @@ var _card = [
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Enemy_KairagiEle",
             "K": [
+                100,
                 53
             ]
         },
@@ -3660,7 +4506,9 @@ var _card = [
             "HP": 10,
             "SP": 3,
             "Icon": "UI_Gcg_CardFace_Char_Enemy_Skirnisherfatfire",
-            "K": []
+            "K": [
+                103
+            ]
         },
         {
             "_id": 3305,
@@ -3681,7 +4529,9 @@ var _card = [
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Enemy_RoninFire",
             "K": [
-                53
+                100,
+                53,
+                103
             ]
         },
         {
@@ -3701,7 +4551,9 @@ var _card = [
             "HP": 4,
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Enemy_HiliClub",
-            "K": []
+            "K": [
+                103
+            ]
         },
         {
             "_id": 3303,
@@ -3724,6 +4576,7 @@ var _card = [
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Enemy_KairagiFire",
             "K": [
+                100,
                 53
             ]
         },
@@ -3745,7 +4598,9 @@ var _card = [
             "HP": 8,
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Enemy_BruteAxe",
-            "K": []
+            "K": [
+                100
+            ]
         },
         {
             "_id": 3301,
@@ -3765,7 +4620,9 @@ var _card = [
             "HP": 4,
             "SP": 3,
             "Icon": "UI_Gcg_CardFace_Char_Enemy_AbyssFire",
-            "K": []
+            "K": [
+                103
+            ]
         },
         {
             "_id": 3205,
@@ -3786,6 +4643,7 @@ var _card = [
             "Icon": "UI_Gcg_CardFace_Char_Enemy_UnDeltaWater",
             "K": [
                 104,
+                102,
                 103
             ]
         },
@@ -3805,7 +4663,9 @@ var _card = [
             "HP": 4,
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Enemy_SlimeWater",
-            "K": []
+            "K": [
+                102
+            ]
         },
         {
             "_id": 3203,
@@ -3825,7 +4685,10 @@ var _card = [
             "HP": 10,
             "SP": 3,
             "Icon": "UI_Gcg_CardFace_Char_Enemy_Skirnisherfatwater",
-            "K": []
+            "K": [
+                100,
+                102
+            ]
         },
         {
             "_id": 3202,
@@ -3844,7 +4707,10 @@ var _card = [
             "HP": 4,
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Enemy_ShamanWater",
-            "K": []
+            "K": [
+                100,
+                102
+            ]
         },
         {
             "_id": 3201,
@@ -3864,7 +4730,9 @@ var _card = [
             "HP": 4,
             "SP": 3,
             "Icon": "UI_Gcg_CardFace_Char_Enemy_AbyssWater",
-            "K": []
+            "K": [
+                102
+            ]
         },
         {
             "_id": 3105,
@@ -3885,6 +4753,7 @@ var _card = [
             "Icon": "UI_Gcg_CardFace_Char_Enemy_UnDeltaIce",
             "K": [
                 104,
+                101,
                 103
             ]
         },
@@ -3906,7 +4775,10 @@ var _card = [
             "HP": 10,
             "SP": 3,
             "Icon": "UI_Gcg_CardFace_Char_Enemy_Skirnisherfatice",
-            "K": []
+            "K": [
+                100,
+                101
+            ]
         },
         {
             "_id": 3103,
@@ -3926,7 +4798,9 @@ var _card = [
             "HP": 4,
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Enemy_AbyssIce",
-            "K": []
+            "K": [
+                101
+            ]
         },
         {
             "_id": 3102,
@@ -3945,7 +4819,9 @@ var _card = [
             "HP": 3,
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Enemy_HiliIce",
-            "K": []
+            "K": [
+                101
+            ]
         },
         {
             "_id": 3101,
@@ -3966,7 +4842,9 @@ var _card = [
             "HP": 8,
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Enemy_BruteIceShield",
-            "K": []
+            "K": [
+                100
+            ]
         },
         {
             "_id": 3003,
@@ -3987,6 +4865,7 @@ var _card = [
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Enemy_RoninWater",
             "K": [
+                100,
                 53
             ]
         },
@@ -4007,7 +4886,9 @@ var _card = [
             "HP": 3,
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Enemy_HiliRange",
-            "K": []
+            "K": [
+                100
+            ]
         },
         {
             "_id": 3001,
@@ -4026,10 +4907,41 @@ var _card = [
             "HP": 4,
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Enemy_Hili",
-            "K": []
+            "K": [
+                100
+            ]
         }
     ],
     [
+        {
+            "_id": 323008,
+            "Name": "苦舍桓",
+            "Desc": "<color style='color:#FFFFFFFF'>行动阶段开始时：</color><color style='color:#FFFFFFFF'>舍弃</color>最多2张原本元素骰费用最高的手牌，每<color style='color:#FFFFFFFF'>舍弃</color>1张，此牌就累积1点<color style='color:#FFFFFFFF'>「记忆和梦」</color>。（最多2点）<br><color style='color:#FFFFFFFF'>我方角色使用技能时：</color>如果我方本回合未打出过行动牌，则消耗1点<color style='color:#FFFFFFFF'>「记忆和梦」</color>，以使此技能少花费1个元素骰。",
+            "Tag": [
+                "GCG_TAG_ITEM"
+            ],
+            "Icon": "UI_Gcg_CardFace_Assist_Prop_KuSheHeng",
+            "Cost": {},
+            "C": [],
+            "K": [
+                56
+            ]
+        },
+        {
+            "_id": 322026,
+            "Name": "亚瑟先生",
+            "Desc": "<color style='color:#FFFFFFFF'>我方<color style='color:#FFFFFFFF'>舍弃</color>或<color style='color:#FFFFFFFF'>调和</color>1张牌后：</color>此牌累积1点<color style='color:#FFFFFFFF'>「新闻线索」</color>。（最多累积到2点）<br><color style='color:#FFFFFFFF'>结束阶段：</color>如果此牌已累积2点<color style='color:#FFFFFFFF'>「新闻线索」</color>，则扣除2点，复制对方牌库顶的1张牌加入我方手牌。",
+            "Tag": [
+                "GCG_TAG_ALLY"
+            ],
+            "Icon": "UI_Gcg_CardFace_Assist_NPC_MrArthur",
+            "Cost": {},
+            "C": [],
+            "K": [
+                56,
+                57
+            ]
+        },
         {
             "_id": 322025,
             "Name": "白手套和渔夫",
@@ -4063,6 +4975,37 @@ var _card = [
             ]
         },
         {
+            "_id": 321021,
+            "Name": "中央实验室遗址",
+            "Desc": "<color style='color:#FFFFFFFF'>我方<color style='color:#FFFFFFFF'>舍弃</color>或<color style='color:#FFFFFFFF'>调和</color>1张牌后：</color>此牌累积1点<color style='color:#FFFFFFFF'>「实验进展」</color>。每当<color style='color:#FFFFFFFF'>「实验进展」</color>达到3点、6点、9点时，就获得1个万能元素骰。然后，如果<color style='color:#FFFFFFFF'>「实验进展」</color>至少为9点，则弃置此牌。",
+            "Tag": [
+                "GCG_TAG_PLACE"
+            ],
+            "Icon": "UI_Gcg_CardFace_Assist_Location_FontaineSci",
+            "Cost": {
+                "GCG_COST_DICE_SAME": 1
+            },
+            "C": [],
+            "K": [
+                56,
+                57
+            ]
+        },
+        {
+            "_id": 321020,
+            "Name": "赤王陵",
+            "Desc": "<color style='color:#FFFFFFFF'>对方累积抓4张牌后：</color>弃置此牌，在对方牌库顶生成2张<color style='color:#FFFFFFFF'>禁忌知识</color>。然后直到本回合结束前，对方每抓2张牌，就立刻在对方牌库顶生成1张<color style='color:#FFFFFFFF'>禁忌知识</color>。",
+            "Tag": [
+                "GCG_TAG_PLACE"
+            ],
+            "Icon": "UI_Gcg_CardFace_Assist_Location_ChiWangLin",
+            "Cost": {},
+            "C": [],
+            "K": [
+                2004
+            ]
+        },
+        {
             "_id": 321019,
             "Name": "清籁岛",
             "Desc": "<color style='color:#FFFFFFFF'>任意阵营的角色受到治疗后：</color>使该角色附属<color style='color:#FFFFFFFF'>悠远雷暴</color>。（结束阶段受到2点穿透伤害，可用1次）<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>持续回合</color>：2</color>",
@@ -4078,6 +5021,48 @@ var _card = [
                 1025,
                 4
             ]
+        },
+        {
+            "_id": 423055,
+            "Name": "机巧符术 · 乘胜追击",
+            "Desc": "<color style='color:#FFFFFFFF'>敌方角色受到元素反应伤害后：</color>抓2张牌，生成1个<color style='color:#FFFFFFFF'>[b]1111[a]万能元素</color>。（每回合至多生效2次）",
+            "Tag": [],
+            "Icon": "",
+            "Cost": {},
+            "C": [],
+            "K": [
+                411
+            ]
+        },
+        {
+            "_id": 423054,
+            "Name": "机巧符术 · 不惧伤痛",
+            "Desc": "<color style='color:#FFFFFFFF'>我方出战角色受到伤害后：</color>治疗我方出战角色1点。",
+            "Tag": [],
+            "Icon": "",
+            "Cost": {},
+            "C": [],
+            "K": []
+        },
+        {
+            "_id": 423053,
+            "Name": "机巧符术 · 节俭对策",
+            "Desc": "<color style='color:#FFFFFFFF'>我方打出行动牌时：</color>少花费2个元素骰，并且抓1张牌。（每回合至多生效3次）",
+            "Tag": [],
+            "Icon": "",
+            "Cost": {},
+            "C": [],
+            "K": []
+        },
+        {
+            "_id": 423052,
+            "Name": "机巧符术 · 放手一搏",
+            "Desc": "如果我方手牌数量不多于1，则我方角色造成的伤害+2。",
+            "Tag": [],
+            "Icon": "",
+            "Cost": {},
+            "C": [],
+            "K": []
         },
         {
             "_id": 423051,
@@ -4102,6 +5087,98 @@ var _card = [
             "Cost": {},
             "C": [],
             "K": []
+        },
+        {
+            "_id": 422056,
+            "Name": "地脉异常 · 巧取猛将",
+            "Desc": "<color style='color:#FFFFFFFF'>行动阶段开始时：</color><color style='color:#FFFFFFFF'>舍弃</color>敌方原本元素骰费用最高的2张手牌。如果敌方手牌数量不足2张，则改为使敌方失去2个元素骰。",
+            "Tag": [],
+            "Icon": "",
+            "Cost": {},
+            "C": [],
+            "K": [
+                56
+            ]
+        },
+        {
+            "_id": 422055,
+            "Name": "地脉异常 · 巧取领队",
+            "Desc": "<color style='color:#FFFFFFFF'>行动阶段开始时：</color><color style='color:#FFFFFFFF'>舍弃</color>敌方元素骰费用最高的1张手牌。如果敌方没有手牌，则改为使敌方失去1个元素骰。",
+            "Tag": [],
+            "Icon": "",
+            "Cost": {},
+            "C": [],
+            "K": [
+                56
+            ]
+        },
+        {
+            "_id": 422054,
+            "Name": "地脉异常 · 破阵气势",
+            "Desc": "我方角色造成的伤害+2。",
+            "Tag": [],
+            "Icon": "",
+            "Cost": {},
+            "C": [],
+            "K": []
+        },
+        {
+            "_id": 422053,
+            "Name": "地脉异常 · 掠阵气势",
+            "Desc": "我方角色造成的伤害+1。",
+            "Tag": [],
+            "Icon": "",
+            "Cost": {},
+            "C": [],
+            "K": []
+        },
+        {
+            "_id": 422052,
+            "Name": "地脉异常 · 力竭诱因",
+            "Desc": "<color style='color:#FFFFFFFF'>战斗开始时：</color>在敌方场上生成谜之力竭。（使用技能需多花费2个元素骰）",
+            "Tag": [],
+            "Icon": "",
+            "Cost": {},
+            "C": [
+                402026
+            ],
+            "K": []
+        },
+        {
+            "_id": 422051,
+            "Name": "地脉异常 · 虚弱诱因",
+            "Desc": "<color style='color:#FFFFFFFF'>战斗开始时：</color>在敌方场上生成谜之虚弱。（使用技能需多花费1个元素骰）",
+            "Tag": [],
+            "Icon": "",
+            "Cost": {},
+            "C": [
+                402025
+            ],
+            "K": []
+        },
+        {
+            "_id": 422050,
+            "Name": "地脉异常 · 狂放气焰",
+            "Desc": "<color style='color:#FFFFFFFF'>敌方打出行动牌后：</color>获得4点[b]4007[a]<color style='color:#FFFFFFFF'>护盾</color>，保护我方出战角色。（可叠加）",
+            "Tag": [],
+            "Icon": "",
+            "Cost": {},
+            "C": [],
+            "K": [
+                6
+            ]
+        },
+        {
+            "_id": 422049,
+            "Name": "地脉异常 · 嚣张气焰",
+            "Desc": "<color style='color:#FFFFFFFF'>敌方打出行动牌后：</color>获得2点[b]4007[a]<color style='color:#FFFFFFFF'>护盾</color>，保护我方出战角色。（可叠加）",
+            "Tag": [],
+            "Icon": "",
+            "Cost": {},
+            "C": [],
+            "K": [
+                6
+            ]
         },
         {
             "_id": 422048,
@@ -6136,6 +7213,24 @@ var _card = [
             ]
         },
         {
+            "_id": 312028,
+            "Name": "乐园遗落之花",
+            "Desc": "<color style='color:#FFFFFFFF'>所附属角色为出战角色，敌方受到伤害后：</color>如果此伤害是[b]2107[a]<color style='color:#7EC236FF'>草元素伤害</color>或发生了<color style='color:#7EC236FF'>[b]2107[a]草元素相关反应</color>，则累积2枚<color style='color:#FFFFFFFF'>「花冠水晶」</color>。如果<color style='color:#FFFFFFFF'>「花冠水晶」</color>大于等于我方手牌数，则生成1个<color style='color:#FFFFFFFF'>[b]1111[a]万能元素</color>。<br>（每回合至多生成2个）<br>（角色最多装备1件「[b]3004[a]圣遗物」）",
+            "Tag": [
+                "GCG_TAG_ARTIFACT"
+            ],
+            "Icon": "UI_Gcg_CardFace_Modify_Artifact_ZijinghuaguanDa",
+            "Cost": {
+                "GCG_COST_DICE_SAME": 2
+            },
+            "C": [],
+            "K": [
+                107,
+                217,
+                411
+            ]
+        },
+        {
             "_id": 312027,
             "Name": "紫晶的花冠",
             "Desc": "<color style='color:#FFFFFFFF'>所附属角色为出战角色，敌方受到[b]2107[a]<color style='color:#7EC236FF'>草元素伤害</color>后：</color>累积1枚<color style='color:#FFFFFFFF'>「花冠水晶」</color>。如果<color style='color:#FFFFFFFF'>「花冠水晶」</color>大于等于我方手牌数，则生成1个随机基础元素骰。<br>（每回合至多生成2个）<br>（角色最多装备1件「[b]3004[a]圣遗物」）",
@@ -6149,6 +7244,51 @@ var _card = [
             "C": [],
             "K": [
                 107
+            ]
+        },
+        {
+            "_id": 312026,
+            "Name": "黄金剧团",
+            "Desc": "<color style='color:#FFFFFFFF'>结束阶段：</color>如果所附属角色在后台，则此牌累积2点<color style='color:#FFFFFFFF'>「报酬」</color>。（最多累积4点）<br><color style='color:#FFFFFFFF'>对角色打出「[b]3006[a]天赋」或角色使用「元素战技」时：</color>此牌每有1点<color style='color:#FFFFFFFF'>「报酬」</color>，就将其消耗，以少花费1个元素骰。<br>（角色最多装备1件「[b]3004[a]圣遗物」）",
+            "Tag": [
+                "GCG_TAG_ARTIFACT"
+            ],
+            "Icon": "UI_Gcg_CardFace_Modify_Artifact_Huangjinjutuanda",
+            "Cost": {
+                "GCG_COST_DICE_SAME": 2
+            },
+            "C": [],
+            "K": []
+        },
+        {
+            "_id": 312024,
+            "Name": "逐影猎人",
+            "Desc": "<color style='color:#FFFFFFFF'>角色受到伤害或治疗后：</color>根据本回合触发此效果的次数，执行不同的效果。<br><color style='color:#FFFFFFFF'>第一次触发：</color>生成1个此角色类型的元素骰。<br><color style='color:#FFFFFFFF'>第二次触发：</color>抓1张牌。<br><color style='color:#FFFFFFFF'>第三次触发：</color>生成1个此角色类型的元素骰。<br>（角色最多装备1件「[b]3004[a]圣遗物」）",
+            "Tag": [
+                "GCG_TAG_ARTIFACT"
+            ],
+            "Icon": "UI_Gcg_CardFace_Modify_Artifact_ZhuYingDa",
+            "Cost": {
+                "GCG_COST_DICE_VOID": 3
+            },
+            "C": [],
+            "K": []
+        },
+        {
+            "_id": 311508,
+            "Name": "静水流涌之辉",
+            "Desc": "<color style='color:#FFFFFFFF'>我方角色受到伤害或治疗后：</color>此牌累积1点<color style='color:#FFFFFFFF'>「湖光」</color>。<br><color style='color:#FFFFFFFF'>角色进行普通攻击时：</color>如果已有10点<color style='color:#FFFFFFFF'>「湖光」</color>，则消耗10点，使此技能少花费2个<color style='color:#FFFFFFFF'>[b]1109[a]无色元素</color>且造成的伤害+1，并且治疗所附属角色1点。<br>（<color style='color:#FFFFFFFF'>「[b]3205[a]单手剑」角色</color>才能装备。角色最多装备1件「[b]3003[a]武器」）",
+            "Tag": [
+                "GCG_TAG_WEAPON",
+                "GCG_TAG_WEAPON_SWORD"
+            ],
+            "Icon": "UI_Gcg_CardFace_Modify_Weapon_Jinshuiliuyong",
+            "Cost": {
+                "GCG_COST_DICE_SAME": 2
+            },
+            "C": [],
+            "K": [
+                309
             ]
         },
         {
@@ -6169,6 +7309,102 @@ var _card = [
             ]
         },
         {
+            "_id": 311307,
+            "Name": "森林王器",
+            "Desc": "<color style='color:#FFFFFFFF'>角色造成的伤害+1</color>。<br><color style='color:#FFFFFFFF'>进场后：</color>所附属角色在本回合中，下次使用「普通攻击」后：生成2个此角色类型的元素骰。<br>（<color style='color:#FFFFFFFF'>「[b]3203[a]双手剑」角色</color>才能装备。角色最多装备1件「[b]3003[a]武器」）",
+            "Tag": [
+                "GCG_TAG_WEAPON",
+                "GCG_TAG_WEAPON_CLAYMORE"
+            ],
+            "Icon": "UI_Gcg_CardFace_Modify_Weapon_Shenlinwangqi",
+            "Cost": {
+                "GCG_COST_DICE_VOID": 3
+            },
+            "C": [],
+            "K": []
+        },
+        {
+            "_id": 311207,
+            "Name": "竭泽",
+            "Desc": "<color style='color:#FFFFFFFF'>我方打出名称不存在于初始牌组中的行动牌后：</color>此牌累积1点<color style='color:#FFFFFFFF'>「渔猎」</color>。（最多累积2点）<br><color style='color:#FFFFFFFF'>角色使用技能时：</color>如果此牌已有<color style='color:#FFFFFFFF'>「渔猎」</color>，则消耗所有<color style='color:#FFFFFFFF'>「渔猎」</color>，使此技能伤害+1，并且每消耗1点<color style='color:#FFFFFFFF'>「渔猎」</color>就抓1张牌。<br>（<color style='color:#FFFFFFFF'>「[b]3202[a]弓」角色</color>才能装备。角色最多装备1件「[b]3003[a]武器」）",
+            "Tag": [
+                "GCG_TAG_WEAPON",
+                "GCG_TAG_WEAPON_BOW"
+            ],
+            "Icon": "UI_Gcg_CardFace_Modify_Weapon_Jieze",
+            "Cost": {
+                "GCG_COST_DICE_SAME": 2
+            },
+            "C": [],
+            "K": []
+        },
+        {
+            "_id": 311109,
+            "Name": "金流监督",
+            "Desc": "<color style='color:#FFFFFFFF'>角色受到伤害或治疗后：</color>使角色本回合中下一次<color style='color:#FFFFFFFF'>「普通攻击」</color>少花费1个<color style='color:#FFFFFFFF'>[b]1109[a]无色元素</color>，且造成的伤害+1。（每回合至多2次）<br>（<color style='color:#FFFFFFFF'>「[b]3201[a]法器」角色</color>才能装备。角色最多装备1件「[b]3003[a]武器」）",
+            "Tag": [
+                "GCG_TAG_WEAPON",
+                "GCG_TAG_WEAPON_CATALYST"
+            ],
+            "Icon": "UI_Gcg_CardFace_Modify_Weapon_Jinliujiandu",
+            "Cost": {
+                "GCG_COST_DICE_SAME": 2
+            },
+            "C": [],
+            "K": [
+                309
+            ]
+        },
+        {
+            "_id": 227021,
+            "Name": "万千子嗣",
+            "Desc": "<color style='color:#FFFFFFFF'>入场时：</color>生成4张<color style='color:#FFFFFFFF'>唤醒眷属</color>，随机置入我方牌库。<br>装备有此牌的阿佩普的绿洲守望者在场时:我方增殖生命体造成的伤害+1。",
+            "Tag": [
+                "GCG_TAG_TALENT"
+            ],
+            "Icon": "UI_Gcg_CardFace_Modify_Talent_Apep",
+            "Cost": {
+                "GCG_COST_DICE_DENDRO": 2
+            },
+            "C": [
+                127021,
+                127022
+            ],
+            "K": []
+        },
+        {
+            "_id": 225031,
+            "Name": "亡风啸卷",
+            "Desc": "<color style='color:#FFFFFFFF'>入场时：</color>生成1张<color style='color:#FFFFFFFF'>噬骸能量块</color>，置入我方手牌。<br>装备有此牌的圣骸飞蛇在场，我方打出噬骸能量块后：本回合中，我方下次切换角色后生成1个出战角色类型的元素骰。",
+            "Tag": [
+                "GCG_TAG_TALENT"
+            ],
+            "Icon": "UI_Gcg_CardFace_Modify_Talent_ChrysopeleaSacred",
+            "Cost": {
+                "GCG_COST_DICE_ANEMO": 1
+            },
+            "C": [
+                124051
+            ],
+            "K": []
+        },
+        {
+            "_id": 224051,
+            "Name": "亡雷凝蓄",
+            "Desc": "<color style='color:#FFFFFFFF'>入场时：</color>生成1张<color style='color:#FFFFFFFF'>噬骸能量块</color>，置入我方手牌。<br>装备有此牌的圣骸毒蝎在场，我方打出噬骸能量块后：抓1张牌，然后生成1张噬骸能量块，随机置入我方牌库中。",
+            "Tag": [
+                "GCG_TAG_TALENT"
+            ],
+            "Icon": "UI_Gcg_CardFace_Modify_Talent_ScorpionSacred",
+            "Cost": {
+                "GCG_COST_DICE_ELECTRO": 1
+            },
+            "C": [
+                124051
+            ],
+            "K": []
+        },
+        {
             "_id": 223041,
             "Name": "熔火铁甲",
             "Desc": "<color style='color:#FFFFFFFF'>入场时：</color>对装备有此牌的<color style='color:#FFFFFFFF'>铁甲熔火帝皇</color><color style='color:#FF9999FF'>附着[b]2103[a]火元素</color>。<br>我方除<color style='color:#FFFFFFFF'>重甲蟹壳</color>以外的[b]4007[a]<color style='color:#FFFFFFFF'>护盾</color>状态或[b]4007[a]<color style='color:#FFFFFFFF'>护盾</color>出战状态被移除后：装备有此牌的铁甲熔火帝皇附属2层<color style='color:#FFFFFFFF'>重甲蟹壳</color>。（每回合1次）<br>（牌组中包含铁甲熔火帝皇，才能加入牌组）",
@@ -6187,6 +7423,24 @@ var _card = [
             ]
         },
         {
+            "_id": 222041,
+            "Name": "无光鲸噬",
+            "Desc": "<color style='color:#FFFFFFFF'>战斗行动</color>：我方出战角色为<color style='color:#FFFFFFFF'>吞星之鲸</color>时，装备此牌。<br>吞星之鲸装备此牌后，立刻使用一次<color style='color:#FFD780FF'>迸落星雨</color>。<br>装备有此牌的吞星之鲸使用<color style='color:#FFFFFFFF'>迸落星雨</color><color style='color:#FFFFFFFF'>舍弃</color>1张手牌后：治疗此角色该手牌元素骰费用的点数。（每回合1次）<br>（牌组中包含吞星之鲸，才能加入牌组）",
+            "Tag": [
+                "GCG_TAG_TALENT",
+                "GCG_TAG_SLOWLY"
+            ],
+            "Icon": "UI_Gcg_CardFace_Modify_Talent_Ptahur",
+            "Cost": {
+                "GCG_COST_DICE_HYDRO": 4
+            },
+            "C": [],
+            "K": [
+                1,
+                56
+            ]
+        },
+        {
             "_id": 222031,
             "Name": "暗流涌动",
             "Desc": "<color style='color:#FFFFFFFF'>入场时：</color>如果装备有此牌的<color style='color:#FFFFFFFF'>深渊使徒 · 激流</color>已触发过<color style='color:#FFFFFFFF'>水之新生</color>，则在对方场上生成<color style='color:#FFFFFFFF'>暗流的诅咒</color>。<br>装备有此牌的深渊使徒 · 激流被击倒或触发<color style='color:#FFFFFFFF'>水之新生</color>时：在对方场上生成<color style='color:#FFFFFFFF'>暗流的诅咒</color>。<br>（牌组中包含深渊使徒 · 激流，才能加入牌组）",
@@ -6202,6 +7456,46 @@ var _card = [
             ],
             "K": [
                 1022
+            ]
+        },
+        {
+            "_id": 217081,
+            "Name": "预算师的技艺",
+            "Desc": "<color style='color:#FFFFFFFF'>战斗行动</color>：我方出战角色为<color style='color:#FFFFFFFF'>卡维</color>时，装备此牌。<br>卡维装备此牌后，立刻使用一次<color style='color:#FFD780FF'>画则巧施</color>。<br>装备有此牌的<color style='color:#FFFFFFFF'>卡维</color>为出战角色，我方触发<color style='color:#FFFFFFFF'>迸发扫描</color>的效果后：将1张所<color style='color:#FFFFFFFF'>舍弃</color>卡牌的复制加入你的手牌。如果该牌为「[b]3104[a]场地」牌，则使本回合中我方下次打出「[b]3104[a]场地」时少花费2个元素骰。（每回合1次）<br>（牌组中包含卡维，才能加入牌组）",
+            "Tag": [
+                "GCG_TAG_TALENT",
+                "GCG_TAG_SLOWLY"
+            ],
+            "Icon": "UI_Gcg_CardFace_Modify_Talent_Kaveh",
+            "Cost": {
+                "GCG_COST_DICE_DENDRO": 3
+            },
+            "C": [
+                117082
+            ],
+            "K": [
+                1,
+                56
+            ]
+        },
+        {
+            "_id": 216071,
+            "Name": "庄谐并举",
+            "Desc": "<color style='color:#FFFFFFFF'>战斗行动</color>：我方出战角色为<color style='color:#FFFFFFFF'>云堇</color>时，装备此牌。<br>云堇装备此牌后，立刻使用一次<color style='color:#FFD780FF'>破嶂见旌仪</color>。<br>装备有此牌的云堇在场时，如果我方没有手牌，则<color style='color:#FFFFFFFF'>飞云旗阵</color>会使普通攻击造成的伤害额外+2。<br>（牌组中包含云堇，才能加入牌组）",
+            "Tag": [
+                "GCG_TAG_TALENT",
+                "GCG_TAG_SLOWLY"
+            ],
+            "Icon": "UI_Gcg_CardFace_Modify_Talent_Yunjin",
+            "Cost": {
+                "GCG_COST_DICE_GEO": 3,
+                "GCG_COST_ENERGY": 2
+            },
+            "C": [
+                116073
+            ],
+            "K": [
+                1
             ]
         },
         {
@@ -6237,6 +7531,60 @@ var _card = [
             "Cost": {
                 "GCG_COST_DICE_ELECTRO": 3,
                 "GCG_COST_ENERGY": 2
+            },
+            "C": [],
+            "K": [
+                1
+            ]
+        },
+        {
+            "_id": 213121,
+            "Name": "地狱里摇摆",
+            "Desc": "<color style='color:#FFFFFFFF'>战斗行动</color>：我方出战角色为<color style='color:#FFFFFFFF'>辛焱</color>时，装备此牌。<br>辛焱装备此牌后，立刻使用一次<color style='color:#FFD780FF'>炎舞</color>。<br>装备有此牌的辛焱使用技能时：如果我方手牌数量不多于1，则造成的伤害+2。（每回合1次）<br>（牌组中包含辛焱，才能加入牌组）",
+            "Tag": [
+                "GCG_TAG_TALENT",
+                "GCG_TAG_SLOWLY"
+            ],
+            "Icon": "UI_Gcg_CardFace_Modify_Talent_Xinyan",
+            "Cost": {
+                "GCG_COST_DICE_PYRO": 1,
+                "GCG_COST_DICE_VOID": 2
+            },
+            "C": [],
+            "K": [
+                1
+            ]
+        },
+        {
+            "_id": 212111,
+            "Name": "「诸君听我颂，共举爱之杯！」",
+            "Desc": "<color style='color:#FFFFFFFF'>战斗行动</color>：我方出战角色为<color style='color:#FFFFFFFF'>芙宁娜</color>时，装备此牌。<br>芙宁娜装备此牌后，立刻使用一次<color style='color:#FFD780FF'>孤心沙龙</color>。<br>装备有此牌的芙宁娜使用<color style='color:#FFFFFFFF'>孤心沙龙</color>时，会对自身附属<color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>万众瞩目</color></color>。（角色普通攻击时根据形态触发不同效果）<br>（牌组中包含芙宁娜，才能加入牌组）",
+            "Tag": [
+                "GCG_TAG_TALENT",
+                "GCG_TAG_SLOWLY"
+            ],
+            "Icon": "UI_Gcg_CardFace_Modify_Talent_Furina",
+            "Cost": {
+                "GCG_COST_DICE_HYDRO": 3
+            },
+            "C": [],
+            "K": [
+                1,
+                1030
+            ]
+        },
+        {
+            "_id": 211111,
+            "Name": "予行恶者以惩惧",
+            "Desc": "<color style='color:#FFFFFFFF'>战斗行动</color>：我方出战角色为<color style='color:#FFFFFFFF'>莱欧斯利</color>时，装备此牌。<br>莱欧斯利装备此牌后，立刻使用一次<color style='color:#FFD780FF'>迅烈倾霜拳</color>。<br>装备有此牌的莱欧斯利受到伤害或治疗后，此牌累积1点<color style='color:#FFFFFFFF'>「惩戒计数」</color>。<br>装备有此牌的莱欧斯利使用技能时：如果已有3点<color style='color:#FFFFFFFF'>「惩戒计数」</color>，则消耗3点使此技能伤害+1。<br>（牌组中包含莱欧斯利，才能加入牌组）",
+            "Tag": [
+                "GCG_TAG_TALENT",
+                "GCG_TAG_SLOWLY"
+            ],
+            "Icon": "UI_Gcg_CardFace_Modify_Talent_Wriothesley",
+            "Cost": {
+                "GCG_COST_DICE_CRYO": 1,
+                "GCG_COST_DICE_VOID": 2
             },
             "C": [],
             "K": [
@@ -7317,7 +8665,7 @@ var _card = [
         {
             "_id": 227011,
             "Name": "孢子增殖",
-            "Desc": "<color style='color:#FFFFFFFF'>战斗行动</color>：我方出战角色为<color style='color:#FFFFFFFF'>翠翎恐蕈</color>时，装备此牌。<br>翠翎恐蕈装备此牌后，立刻使用一次<color style='color:#FFD780FF'>不稳定孢子云</color>。<br>装备有此牌的翠翎恐蕈，可累积的「活化激能」层数+1。<br>（牌组中包含翠翎恐蕈，才能加入牌组）",
+            "Desc": "<color style='color:#FFFFFFFF'>战斗行动</color>：我方出战角色为<color style='color:#FFFFFFFF'>翠翎恐蕈</color>时，装备此牌。<br>翠翎恐蕈装备此牌后，立刻使用一次<color style='color:#FFD780FF'>不稳定孢子云</color>。<br>装备有此牌的翠翎恐蕈，可累积的<color style='color:#FFFFFFFF'>「活化激能」</color>层数+1。<br>（牌组中包含翠翎恐蕈，才能加入牌组）",
             "Tag": [
                 "GCG_TAG_TALENT",
                 "GCG_TAG_SLOWLY"
@@ -8072,7 +9420,7 @@ var _card = [
         {
             "_id": 214071,
             "Name": "万千的愿望",
-            "Desc": "<color style='color:#FFFFFFFF'>战斗行动</color>：我方出战角色为<color style='color:#FFFFFFFF'>雷电将军</color>时，装备此牌。<br>雷电将军装备此牌后，立刻使用一次<color style='color:#FFD780FF'>奥义 · 梦想真说</color>。<br>装备有此牌的雷电将军使用<color style='color:#FFFFFFFF'>奥义 · 梦想真说</color>时：每消耗1点「愿力」，都使造成的伤害额外+1。<br>（牌组中包含雷电将军，才能加入牌组）",
+            "Desc": "<color style='color:#FFFFFFFF'>战斗行动</color>：我方出战角色为<color style='color:#FFFFFFFF'>雷电将军</color>时，装备此牌。<br>雷电将军装备此牌后，立刻使用一次<color style='color:#FFD780FF'>奥义 · 梦想真说</color>。<br>装备有此牌的雷电将军使用<color style='color:#FFFFFFFF'>奥义 · 梦想真说</color>时：每消耗1点<color style='color:#FFFFFFFF'>「愿力」</color>，都使造成的伤害额外+1。<br>（牌组中包含雷电将军，才能加入牌组）",
             "Tag": [
                 "GCG_TAG_TALENT",
                 "GCG_TAG_SLOWLY"
@@ -8666,7 +10014,7 @@ var _card = [
         {
             "_id": 211061,
             "Name": "战欲涌现",
-            "Desc": "<color style='color:#FFFFFFFF'>战斗行动</color>：我方出战角色为<color style='color:#FFFFFFFF'>优菈</color>时，装备此牌。<br>优菈装备此牌后，立刻使用一次<color style='color:#FFD780FF'>凝浪之光剑</color>。<br>装备有此牌的优菈使用<color style='color:#FFFFFFFF'>冰潮的涡旋</color>时：额外为<color style='color:#FFFFFFFF'>光降之剑</color>累积1点「能量层数」。<br>（牌组中包含优菈，才能加入牌组）",
+            "Desc": "<color style='color:#FFFFFFFF'>战斗行动</color>：我方出战角色为<color style='color:#FFFFFFFF'>优菈</color>时，装备此牌。<br>优菈装备此牌后，立刻使用一次<color style='color:#FFD780FF'>凝浪之光剑</color>。<br>装备有此牌的优菈使用<color style='color:#FFFFFFFF'>冰潮的涡旋</color>时：额外为<color style='color:#FFFFFFFF'>光降之剑</color>累积1点<color style='color:#FFFFFFFF'>「能量层数」</color>。<br>（牌组中包含优菈，才能加入牌组）",
             "Tag": [
                 "GCG_TAG_TALENT",
                 "GCG_TAG_SLOWLY"
@@ -8864,7 +10212,7 @@ var _card = [
         {
             "_id": 114031,
             "Name": "雷楔",
-            "Desc": "<color style='color:#FFFFFFFF'>战斗行动</color>：将刻晴切换到场上，立刻使用星斗归位。本次星斗归位会为刻晴附属<color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>雷元素附魔</color></color>，但是不会再生成雷楔。<br>（刻晴使用星斗归位时，如果此牌在手中：不会再生成雷楔，而是改为弃置此牌，并为刻晴附属<color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>雷元素附魔</color></color>）",
+            "Desc": "<color style='color:#FFFFFFFF'>战斗行动</color>：将刻晴切换到场上，立刻使用星斗归位。本次星斗归位会为刻晴附属<color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>雷元素附魔</color></color>，但是不会再生成雷楔。<br>（刻晴使用星斗归位时，如果此牌在手中：不会再生成雷楔，而是改为<color style='color:#FFFFFFFF'>舍弃</color>此牌，并为刻晴附属<color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>雷元素附魔</color></color>）",
             "Tag": [
                 "GCG_TAG_TALENT",
                 "GCG_TAG_SLOWLY"
@@ -8876,7 +10224,8 @@ var _card = [
             "C": [],
             "K": [
                 1,
-                1002
+                1002,
+                56
             ]
         },
         {
@@ -8894,6 +10243,21 @@ var _card = [
             "K": []
         },
         {
+            "_id": 332032,
+            "Name": "幻戏倒计时：3",
+            "Desc": "将我方所有元素骰转换为<color style='color:#FFFFFFFF'>[b]1111[a]万能元素</color>，抓4张牌。<br><color style='color:#FFFFFFFF'>此牌在手牌或牌库中被<color style='color:#FFFFFFFF'>舍弃</color>后：</color>将1张元素骰费用比此卡少1个的「幻戏倒计时」放置到你的牌库顶。",
+            "Tag": [],
+            "Icon": "UI_Gcg_CardFace_Event_Event_MagicCount3",
+            "Cost": {
+                "GCG_COST_DICE_SAME": 3
+            },
+            "C": [],
+            "K": [
+                411,
+                56
+            ]
+        },
+        {
             "_id": 332031,
             "Name": "海中寻宝",
             "Desc": "生成6张<color style='color:#FFFFFFFF'>海底宝藏</color>，随机地置入我方牌库中。",
@@ -8905,6 +10269,76 @@ var _card = [
             "C": [],
             "K": [
                 2003
+            ]
+        },
+        {
+            "_id": 331805,
+            "Name": "水与正义",
+            "Desc": "平均分配我方未被击倒的角色的生命值，然后治疗所有我方角色1点。<br>（牌组包含至少2个「[b]3405[a]枫丹」角色，才能加入牌组）",
+            "Tag": [],
+            "Icon": "UI_Gcg_CardFace_Event_Event_WaterJustice",
+            "Cost": {
+                "GCG_COST_DICE_SAME": 1
+            },
+            "C": [],
+            "K": []
+        },
+        {
+            "_id": 330008,
+            "Name": "旧日鏖战",
+            "Desc": "敌方出战角色失去1点<color style='color:#FFFFFFFF'>[b]1110[a]充能</color>。<br>（整局游戏只能打出一张「[b]3007[a]秘传」卡牌；这张牌一定在你的起始手牌中）",
+            "Tag": [
+                "GCG_TAG_LEGEND"
+            ],
+            "Icon": "UI_Gcg_CardFace_Event_Event_LeiShenZhan",
+            "Cost": {
+                "GCG_COST_LEGEND": 1
+            },
+            "C": [],
+            "K": [
+                310
+            ]
+        },
+        {
+            "_id": 332035,
+            "Name": "幻戏开始！",
+            "Desc": "将我方所有元素骰转换为<color style='color:#FFFFFFFF'>[b]1111[a]万能元素</color>，抓4张牌。",
+            "Tag": [],
+            "Icon": "UI_Gcg_CardFace_Event_Event_MagicCount0",
+            "Cost": {},
+            "C": [],
+            "K": [
+                411
+            ]
+        },
+        {
+            "_id": 332034,
+            "Name": "幻戏倒计时：1",
+            "Desc": "将我方所有元素骰转换为<color style='color:#FFFFFFFF'>[b]1111[a]万能元素</color>，抓4张牌。<br><color style='color:#FFFFFFFF'>此牌在手牌或牌库中被<color style='color:#FFFFFFFF'>舍弃</color>后：</color>将1张元素骰费用比此卡少1个的「幻戏倒计时」放置到你的牌库顶。",
+            "Tag": [],
+            "Icon": "UI_Gcg_CardFace_Event_Event_MagicCount1",
+            "Cost": {
+                "GCG_COST_DICE_SAME": 1
+            },
+            "C": [],
+            "K": [
+                411,
+                56
+            ]
+        },
+        {
+            "_id": 332033,
+            "Name": "幻戏倒计时：2",
+            "Desc": "将我方所有元素骰转换为<color style='color:#FFFFFFFF'>[b]1111[a]万能元素</color>，抓4张牌。<br><color style='color:#FFFFFFFF'>此牌在手牌或牌库中被<color style='color:#FFFFFFFF'>舍弃</color>后：</color>将1张元素骰费用比此卡少1个的「幻戏倒计时」放置到你的牌库顶。",
+            "Tag": [],
+            "Icon": "UI_Gcg_CardFace_Event_Event_MagicCount2",
+            "Cost": {
+                "GCG_COST_DICE_SAME": 2
+            },
+            "C": [],
+            "K": [
+                411,
+                56
             ]
         },
         {
@@ -8937,6 +10371,60 @@ var _card = [
             "C": [],
             "K": [
                 411
+            ]
+        },
+        {
+            "_id": 301020,
+            "Name": "禁忌知识",
+            "Desc": "无法使用此牌进行元素调和，且每回合最多只能打出1张「禁忌知识」。<br>对我方出战角色造成1点<color style='color:#FFFFFFFF'>穿透伤害</color>，抓1张牌。",
+            "Tag": [],
+            "Icon": "",
+            "Cost": {},
+            "C": [],
+            "K": [
+                5
+            ]
+        },
+        {
+            "_id": 127021,
+            "Name": "唤醒眷属",
+            "Desc": "<color style='color:#FFFFFFFF'>打出此牌或<color style='color:#FFFFFFFF'>舍弃</color>此牌时：</color>召唤一个独立的增殖生命体。",
+            "Tag": [],
+            "Icon": "",
+            "Cost": {
+                "GCG_COST_DICE_DENDRO": 2
+            },
+            "C": [
+                127022
+            ],
+            "K": [
+                56
+            ]
+        },
+        {
+            "_id": 124051,
+            "Name": "噬骸能量块",
+            "Desc": "随机<color style='color:#FFFFFFFF'>舍弃</color>1张原本元素骰费用最高的手牌，生成1个我方出战角色类型的元素骰。如果我方出战角色是「[b]3506[a]圣骸兽」角色，则使其获得1点<color style='color:#FFFFFFFF'>[b]1110[a]充能</color>。（每回合最多打出1张）",
+            "Tag": [],
+            "Icon": "",
+            "Cost": {},
+            "C": [],
+            "K": [
+                56,
+                310
+            ]
+        },
+        {
+            "_id": 112113,
+            "Name": "圣俗杂座",
+            "Desc": "在「[b]3504[a]始基力：荒性」和「[b]3505[a]始基力：芒性」之中，切换芙宁娜的形态。<br>如果我方场上存在<color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>沙龙成员</color></color>或<color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>众水的歌者</color></color>，也切换其形态。",
+            "Tag": [],
+            "Icon": "",
+            "Cost": {},
+            "C": [],
+            "K": [
+                1031,
+                1032
             ]
         },
         {
@@ -10095,605 +11583,667 @@ var _card = [
 var _index = {
     "1": {
         "1403": 0,
-        "2304": 1,
-        "2203": 2,
-        "1509": 3,
-        "1411": 4,
-        "2404": 5,
-        "1707": 6,
-        "1210": 7,
-        "1110": 8,
-        "2403": 9,
-        "2103": 10,
-        "1507": 11,
-        "1311": 12,
-        "6604": 13,
-        "6603": 14,
-        "6602": 15,
-        "6601": 16,
-        "2602": 17,
-        "2502": 18,
-        "2402": 19,
-        "2303": 20,
-        "6301": 21,
-        "2102": 22,
-        "1706": 23,
-        "1606": 24,
-        "1508": 25,
-        "1310": 26,
-        "1209": 27,
-        "1109": 28,
-        "1705": 29,
-        "1410": 30,
-        "1208": 31,
-        "1704": 32,
-        "1506": 33,
-        "1309": 34,
-        "2701": 35,
-        "2601": 36,
-        "2501": 37,
-        "2401": 38,
-        "2302": 39,
-        "2301": 40,
-        "2202": 41,
-        "2201": 42,
-        "2101": 43,
-        "1703": 44,
-        "1702": 45,
-        "1701": 46,
-        "1605": 47,
-        "1604": 48,
-        "1603": 49,
-        "1602": 50,
-        "1601": 51,
-        "1505": 52,
-        "1504": 53,
-        "1503": 54,
-        "1502": 55,
-        "1501": 56,
-        "1409": 57,
-        "1408": 58,
-        "1407": 59,
-        "1406": 60,
-        "1405": 61,
-        "1404": 62,
-        "1402": 63,
-        "1401": 64,
-        "1308": 65,
-        "1307": 66,
-        "1306": 67,
-        "1305": 68,
-        "1304": 69,
-        "1303": 70,
-        "1302": 71,
-        "1301": 72,
-        "1207": 73,
-        "1206": 74,
-        "1205": 75,
-        "1204": 76,
-        "1203": 77,
-        "1202": 78,
-        "1201": 79,
-        "1108": 80,
-        "1107": 81,
-        "1106": 82,
-        "1105": 83,
-        "1104": 84,
-        "1103": 85,
-        "1102": 86,
-        "1101": 87
+        "2702": 1,
+        "2503": 2,
+        "2405": 3,
+        "2304": 4,
+        "2204": 5,
+        "2203": 6,
+        "1708": 7,
+        "1607": 8,
+        "1509": 9,
+        "1411": 10,
+        "1312": 11,
+        "1212": 12,
+        "1211": 13,
+        "1111": 14,
+        "2404": 15,
+        "1707": 16,
+        "1210": 17,
+        "1110": 18,
+        "2403": 19,
+        "2103": 20,
+        "1507": 21,
+        "1311": 22,
+        "6604": 23,
+        "6603": 24,
+        "6602": 25,
+        "6601": 26,
+        "2602": 27,
+        "2502": 28,
+        "2402": 29,
+        "2303": 30,
+        "6301": 31,
+        "2102": 32,
+        "1706": 33,
+        "1606": 34,
+        "1508": 35,
+        "1310": 36,
+        "1209": 37,
+        "1109": 38,
+        "1705": 39,
+        "1410": 40,
+        "1208": 41,
+        "1704": 42,
+        "1506": 43,
+        "1309": 44,
+        "2701": 45,
+        "2601": 46,
+        "2501": 47,
+        "2401": 48,
+        "2302": 49,
+        "2301": 50,
+        "2202": 51,
+        "2201": 52,
+        "2101": 53,
+        "1703": 54,
+        "1702": 55,
+        "1701": 56,
+        "1605": 57,
+        "1604": 58,
+        "1603": 59,
+        "1602": 60,
+        "1601": 61,
+        "1505": 62,
+        "1504": 63,
+        "1503": 64,
+        "1502": 65,
+        "1501": 66,
+        "1409": 67,
+        "1408": 68,
+        "1407": 69,
+        "1406": 70,
+        "1405": 71,
+        "1404": 72,
+        "1402": 73,
+        "1401": 74,
+        "1308": 75,
+        "1307": 76,
+        "1306": 77,
+        "1305": 78,
+        "1304": 79,
+        "1303": 80,
+        "1302": 81,
+        "1301": 82,
+        "1207": 83,
+        "1206": 84,
+        "1205": 85,
+        "1204": 86,
+        "1203": 87,
+        "1202": 88,
+        "1201": 89,
+        "1108": 90,
+        "1107": 91,
+        "1106": 92,
+        "1105": 93,
+        "1104": 94,
+        "1103": 95,
+        "1102": 96,
+        "1101": 97
     },
     "2": {
-        "4307": 0,
-        "4306": 1,
-        "4206": 2,
-        "3410": 3,
-        "4408": 4,
-        "3409": 5,
-        "3108": 6,
-        "4407": 7,
-        "4406": 8,
-        "4108": 9,
-        "4107": 10,
-        "4106": 11,
-        "3207": 12,
-        "3107": 13,
-        "4606": 14,
-        "4605": 15,
-        "4506": 16,
-        "4505": 17,
-        "4504": 18,
-        "4503": 19,
-        "4405": 20,
-        "4404": 21,
-        "4305": 22,
-        "6304": 23,
-        "6303": 24,
-        "6302": 25,
-        "4105": 26,
-        "4104": 27,
-        "4103": 28,
-        "3704": 29,
-        "3606": 30,
-        "3408": 31,
-        "3308": 32,
-        "3307": 33,
-        "3206": 34,
-        "3106": 35,
-        "3007": 36,
-        "3006": 37,
-        "3005": 38,
-        "3004": 39,
-        "4205": 40,
-        "5301": 41,
-        "5201": 42,
-        "4704": 43,
-        "4703": 44,
-        "4702": 45,
-        "4701": 46,
-        "4604": 47,
-        "4603": 48,
-        "4602": 49,
-        "4601": 50,
-        "4502": 51,
-        "4501": 52,
-        "4403": 53,
-        "4402": 54,
-        "4401": 55,
-        "4304": 56,
-        "4303": 57,
-        "4302": 58,
-        "4301": 59,
-        "4204": 60,
-        "4203": 61,
-        "4202": 62,
-        "4201": 63,
-        "4102": 64,
-        "4101": 65,
-        "3703": 66,
-        "3702": 67,
-        "3701": 68,
-        "3605": 69,
-        "3604": 70,
-        "3603": 71,
-        "3602": 72,
-        "3601": 73,
-        "3502": 74,
-        "3501": 75,
-        "3407": 76,
-        "3406": 77,
-        "3405": 78,
-        "3404": 79,
-        "3403": 80,
-        "3402": 81,
-        "3401": 82,
-        "3306": 83,
-        "3305": 84,
-        "3304": 85,
-        "3303": 86,
-        "3302": 87,
-        "3301": 88,
-        "3205": 89,
-        "3204": 90,
-        "3203": 91,
-        "3202": 92,
-        "3201": 93,
-        "3105": 94,
-        "3104": 95,
-        "3103": 96,
-        "3102": 97,
-        "3101": 98,
-        "3003": 99,
-        "3002": 100,
-        "3001": 101
+        "4706": 0,
+        "4705": 1,
+        "4307": 2,
+        "4306": 3,
+        "4208": 4,
+        "4207": 5,
+        "4206": 6,
+        "3411": 7,
+        "3410": 8,
+        "3208": 9,
+        "3011": 10,
+        "3010": 11,
+        "3009": 12,
+        "3008": 13,
+        "4408": 14,
+        "3409": 15,
+        "3108": 16,
+        "4407": 17,
+        "4406": 18,
+        "4108": 19,
+        "4107": 20,
+        "4106": 21,
+        "3207": 22,
+        "3107": 23,
+        "4606": 24,
+        "4605": 25,
+        "4506": 26,
+        "4505": 27,
+        "4504": 28,
+        "4503": 29,
+        "4405": 30,
+        "4404": 31,
+        "4305": 32,
+        "6304": 33,
+        "6303": 34,
+        "6302": 35,
+        "4105": 36,
+        "4104": 37,
+        "4103": 38,
+        "3704": 39,
+        "3606": 40,
+        "3408": 41,
+        "3308": 42,
+        "3307": 43,
+        "3206": 44,
+        "3106": 45,
+        "3007": 46,
+        "3006": 47,
+        "3005": 48,
+        "3004": 49,
+        "4205": 50,
+        "5301": 51,
+        "5201": 52,
+        "4704": 53,
+        "4703": 54,
+        "4702": 55,
+        "4701": 56,
+        "4604": 57,
+        "4603": 58,
+        "4602": 59,
+        "4601": 60,
+        "4502": 61,
+        "4501": 62,
+        "4403": 63,
+        "4402": 64,
+        "4401": 65,
+        "4304": 66,
+        "4303": 67,
+        "4302": 68,
+        "4301": 69,
+        "4204": 70,
+        "4203": 71,
+        "4202": 72,
+        "4201": 73,
+        "4102": 74,
+        "4101": 75,
+        "3703": 76,
+        "3702": 77,
+        "3701": 78,
+        "3605": 79,
+        "3604": 80,
+        "3603": 81,
+        "3602": 82,
+        "3601": 83,
+        "3502": 84,
+        "3501": 85,
+        "3407": 86,
+        "3406": 87,
+        "3405": 88,
+        "3404": 89,
+        "3403": 90,
+        "3402": 91,
+        "3401": 92,
+        "3306": 93,
+        "3305": 94,
+        "3304": 95,
+        "3303": 96,
+        "3302": 97,
+        "3301": 98,
+        "3205": 99,
+        "3204": 100,
+        "3203": 101,
+        "3202": 102,
+        "3201": 103,
+        "3105": 104,
+        "3104": 105,
+        "3103": 106,
+        "3102": 107,
+        "3101": 108,
+        "3003": 109,
+        "3002": 110,
+        "3001": 111
     },
     "3": {
-        "322025": 0,
-        "322024": 1,
-        "321019": 2,
-        "423051": 3,
-        "423050": 4,
-        "422048": 5,
-        "422047": 6,
-        "323007": 7,
-        "323006": 8,
-        "323005": 9,
-        "323004": 10,
-        "323003": 11,
-        "323002": 12,
-        "323001": 13,
-        "322023": 14,
-        "322022": 15,
-        "322021": 16,
-        "322020": 17,
-        "322019": 18,
-        "322018": 19,
-        "322017": 20,
-        "322016": 21,
-        "322015": 22,
-        "322014": 23,
-        "322013": 24,
-        "322012": 25,
-        "322011": 26,
-        "322010": 27,
-        "322009": 28,
-        "322008": 29,
-        "322007": 30,
-        "322006": 31,
-        "322005": 32,
-        "322004": 33,
-        "322003": 34,
-        "322002": 35,
-        "322001": 36,
-        "321018": 37,
-        "321017": 38,
-        "321016": 39,
-        "321015": 40,
-        "321014": 41,
-        "321013": 42,
-        "321012": 43,
-        "321011": 44,
-        "321010": 45,
-        "321009": 46,
-        "321008": 47,
-        "321007": 48,
-        "321006": 49,
-        "321005": 50,
-        "321004": 51,
-        "321003": 52,
-        "321002": 53,
-        "321001": 54,
-        "423049": 55,
-        "423048": 56,
-        "423047": 57,
-        "423046": 58,
-        "423045": 59,
-        "423044": 60,
-        "423043": 61,
-        "423042": 62,
-        "423041": 63,
-        "423040": 64,
-        "423039": 65,
-        "423038": 66,
-        "423037": 67,
-        "423036": 68,
-        "423035": 69,
-        "423034": 70,
-        "423033": 71,
-        "423032": 72,
-        "423031": 73,
-        "423030": 74,
-        "423029": 75,
-        "423028": 76,
-        "423027": 77,
-        "423026": 78,
-        "423025": 79,
-        "423024": 80,
-        "423023": 81,
-        "423022": 82,
-        "423021": 83,
-        "423020": 84,
-        "423019": 85,
-        "423018": 86,
-        "423017": 87,
-        "423016": 88,
-        "423015": 89,
-        "423014": 90,
-        "423013": 91,
-        "423012": 92,
-        "423011": 93,
-        "423010": 94,
-        "423009": 95,
-        "423008": 96,
-        "423007": 97,
-        "423006": 98,
-        "423005": 99,
-        "423004": 100,
-        "423003": 101,
-        "423002": 102,
-        "423001": 103,
-        "422046": 104,
-        "422045": 105,
-        "422044": 106,
-        "422043": 107,
-        "422042": 108,
-        "422041": 109,
-        "422040": 110,
-        "422039": 111,
-        "422038": 112,
-        "422037": 113,
-        "422036": 114,
-        "422035": 115,
-        "422034": 116,
-        "422033": 117,
-        "422032": 118,
-        "422031": 119,
-        "422030": 120,
-        "422029": 121,
-        "422028": 122,
-        "422027": 123,
-        "422026": 124,
-        "422025": 125,
-        "422024": 126,
-        "422023": 127,
-        "422022": 128,
-        "422021": 129,
-        "422020": 130,
-        "422019": 131,
-        "422018": 132,
-        "422017": 133,
-        "422016": 134,
-        "422015": 135,
-        "422014": 136,
-        "422013": 137,
-        "422012": 138,
-        "422011": 139,
-        "422010": 140,
-        "422009": 141,
-        "422008": 142,
-        "422007": 143,
-        "422006": 144,
-        "422005": 145,
-        "422004": 146,
-        "422003": 147,
-        "422002": 148,
-        "422001": 149,
-        "421013": 150,
-        "421012": 151,
-        "421011": 152,
-        "421010": 153,
-        "421009": 154,
-        "421008": 155,
-        "421007": 156,
-        "421006": 157,
-        "421005": 158,
-        "421004": 159,
-        "421003": 160,
-        "421002": 161,
-        "421001": 162
+        "323008": 0,
+        "322026": 1,
+        "322025": 2,
+        "322024": 3,
+        "321021": 4,
+        "321020": 5,
+        "321019": 6,
+        "423055": 7,
+        "423054": 8,
+        "423053": 9,
+        "423052": 10,
+        "423051": 11,
+        "423050": 12,
+        "422056": 13,
+        "422055": 14,
+        "422054": 15,
+        "422053": 16,
+        "422052": 17,
+        "422051": 18,
+        "422050": 19,
+        "422049": 20,
+        "422048": 21,
+        "422047": 22,
+        "323007": 23,
+        "323006": 24,
+        "323005": 25,
+        "323004": 26,
+        "323003": 27,
+        "323002": 28,
+        "323001": 29,
+        "322023": 30,
+        "322022": 31,
+        "322021": 32,
+        "322020": 33,
+        "322019": 34,
+        "322018": 35,
+        "322017": 36,
+        "322016": 37,
+        "322015": 38,
+        "322014": 39,
+        "322013": 40,
+        "322012": 41,
+        "322011": 42,
+        "322010": 43,
+        "322009": 44,
+        "322008": 45,
+        "322007": 46,
+        "322006": 47,
+        "322005": 48,
+        "322004": 49,
+        "322003": 50,
+        "322002": 51,
+        "322001": 52,
+        "321018": 53,
+        "321017": 54,
+        "321016": 55,
+        "321015": 56,
+        "321014": 57,
+        "321013": 58,
+        "321012": 59,
+        "321011": 60,
+        "321010": 61,
+        "321009": 62,
+        "321008": 63,
+        "321007": 64,
+        "321006": 65,
+        "321005": 66,
+        "321004": 67,
+        "321003": 68,
+        "321002": 69,
+        "321001": 70,
+        "423049": 71,
+        "423048": 72,
+        "423047": 73,
+        "423046": 74,
+        "423045": 75,
+        "423044": 76,
+        "423043": 77,
+        "423042": 78,
+        "423041": 79,
+        "423040": 80,
+        "423039": 81,
+        "423038": 82,
+        "423037": 83,
+        "423036": 84,
+        "423035": 85,
+        "423034": 86,
+        "423033": 87,
+        "423032": 88,
+        "423031": 89,
+        "423030": 90,
+        "423029": 91,
+        "423028": 92,
+        "423027": 93,
+        "423026": 94,
+        "423025": 95,
+        "423024": 96,
+        "423023": 97,
+        "423022": 98,
+        "423021": 99,
+        "423020": 100,
+        "423019": 101,
+        "423018": 102,
+        "423017": 103,
+        "423016": 104,
+        "423015": 105,
+        "423014": 106,
+        "423013": 107,
+        "423012": 108,
+        "423011": 109,
+        "423010": 110,
+        "423009": 111,
+        "423008": 112,
+        "423007": 113,
+        "423006": 114,
+        "423005": 115,
+        "423004": 116,
+        "423003": 117,
+        "423002": 118,
+        "423001": 119,
+        "422046": 120,
+        "422045": 121,
+        "422044": 122,
+        "422043": 123,
+        "422042": 124,
+        "422041": 125,
+        "422040": 126,
+        "422039": 127,
+        "422038": 128,
+        "422037": 129,
+        "422036": 130,
+        "422035": 131,
+        "422034": 132,
+        "422033": 133,
+        "422032": 134,
+        "422031": 135,
+        "422030": 136,
+        "422029": 137,
+        "422028": 138,
+        "422027": 139,
+        "422026": 140,
+        "422025": 141,
+        "422024": 142,
+        "422023": 143,
+        "422022": 144,
+        "422021": 145,
+        "422020": 146,
+        "422019": 147,
+        "422018": 148,
+        "422017": 149,
+        "422016": 150,
+        "422015": 151,
+        "422014": 152,
+        "422013": 153,
+        "422012": 154,
+        "422011": 155,
+        "422010": 156,
+        "422009": 157,
+        "422008": 158,
+        "422007": 159,
+        "422006": 160,
+        "422005": 161,
+        "422004": 162,
+        "422003": 163,
+        "422002": 164,
+        "422001": 165,
+        "421013": 166,
+        "421012": 167,
+        "421011": 168,
+        "421010": 169,
+        "421009": 170,
+        "421008": 171,
+        "421007": 172,
+        "421006": 173,
+        "421005": 174,
+        "421004": 175,
+        "421003": 176,
+        "421002": 177,
+        "421001": 178
     },
     "4": {
         "214031": 0,
-        "312027": 1,
-        "311408": 2,
-        "223041": 3,
-        "222031": 4,
-        "215091": 5,
-        "214111": 6,
-        "312702": 7,
-        "312701": 8,
-        "312602": 9,
-        "312601": 10,
-        "312502": 11,
-        "312501": 12,
-        "312402": 13,
-        "312401": 14,
-        "312302": 15,
-        "312301": 16,
-        "312202": 17,
-        "312201": 18,
-        "312102": 19,
-        "312101": 20,
-        "312025": 21,
-        "312023": 22,
-        "312022": 23,
-        "312021": 24,
-        "312020": 25,
-        "312019": 26,
-        "312018": 27,
-        "312017": 28,
-        "312016": 29,
-        "312015": 30,
-        "312014": 31,
-        "312013": 32,
-        "312012": 33,
-        "312011": 34,
-        "312010": 35,
-        "312009": 36,
-        "312008": 37,
-        "312007": 38,
-        "312006": 39,
-        "312005": 40,
-        "312004": 41,
-        "312003": 42,
-        "312002": 43,
-        "312001": 44,
-        "311507": 45,
-        "311506": 46,
-        "311505": 47,
-        "311504": 48,
-        "311503": 49,
-        "311502": 50,
-        "311501": 51,
-        "311407": 52,
-        "311406": 53,
-        "311405": 54,
-        "311404": 55,
-        "311403": 56,
-        "311402": 57,
-        "311401": 58,
-        "311306": 59,
-        "311305": 60,
-        "311304": 61,
-        "311303": 62,
-        "311302": 63,
-        "311301": 64,
-        "311206": 65,
-        "311205": 66,
-        "311204": 67,
-        "311203": 68,
-        "311202": 69,
-        "311201": 70,
-        "311108": 71,
-        "311107": 72,
-        "311106": 73,
-        "311105": 74,
-        "311104": 75,
-        "311103": 76,
-        "311102": 77,
-        "311101": 78,
-        "227011": 79,
-        "226011": 80,
-        "225021": 81,
-        "225011": 82,
-        "224041": 83,
-        "224031": 84,
-        "224021": 85,
-        "223031": 86,
-        "223021": 87,
-        "223011": 88,
-        "222021": 89,
-        "222011": 90,
-        "221031": 91,
-        "221021": 92,
-        "221011": 93,
-        "217071": 94,
-        "217061": 95,
-        "217051": 96,
-        "217041": 97,
-        "217031": 98,
-        "217021": 99,
-        "217011": 100,
-        "216061": 101,
-        "216051": 102,
-        "216041": 103,
-        "216031": 104,
-        "216021": 105,
-        "216011": 106,
-        "215081": 107,
-        "215071": 108,
-        "215061": 109,
-        "215051": 110,
-        "215041": 111,
-        "215031": 112,
-        "215021": 113,
-        "215011": 114,
-        "214101": 115,
-        "214091": 116,
-        "214081": 117,
-        "214071": 118,
-        "214061": 119,
-        "214051": 120,
-        "214041": 121,
-        "214021": 122,
-        "214011": 123,
-        "213111": 124,
-        "213101": 125,
-        "213091": 126,
-        "213081": 127,
-        "213071": 128,
-        "213061": 129,
-        "213051": 130,
-        "213041": 131,
-        "213031": 132,
-        "213021": 133,
-        "213011": 134,
-        "212101": 135,
-        "212091": 136,
-        "212081": 137,
-        "212071": 138,
-        "212061": 139,
-        "212051": 140,
-        "212041": 141,
-        "212031": 142,
-        "212021": 143,
-        "212011": 144,
-        "211101": 145,
-        "211091": 146,
-        "211081": 147,
-        "211071": 148,
-        "211061": 149,
-        "211051": 150,
-        "211041": 151,
-        "211031": 152,
-        "211021": 153,
-        "211011": 154,
-        "87": 155,
-        "86": 156,
-        "85": 157,
-        "84": 158,
-        "83": 159,
-        "82": 160,
-        "81": 161
+        "312028": 1,
+        "312027": 2,
+        "312026": 3,
+        "312024": 4,
+        "311508": 5,
+        "311408": 6,
+        "311307": 7,
+        "311207": 8,
+        "311109": 9,
+        "227021": 10,
+        "225031": 11,
+        "224051": 12,
+        "223041": 13,
+        "222041": 14,
+        "222031": 15,
+        "217081": 16,
+        "216071": 17,
+        "215091": 18,
+        "214111": 19,
+        "213121": 20,
+        "212111": 21,
+        "211111": 22,
+        "312702": 23,
+        "312701": 24,
+        "312602": 25,
+        "312601": 26,
+        "312502": 27,
+        "312501": 28,
+        "312402": 29,
+        "312401": 30,
+        "312302": 31,
+        "312301": 32,
+        "312202": 33,
+        "312201": 34,
+        "312102": 35,
+        "312101": 36,
+        "312025": 37,
+        "312023": 38,
+        "312022": 39,
+        "312021": 40,
+        "312020": 41,
+        "312019": 42,
+        "312018": 43,
+        "312017": 44,
+        "312016": 45,
+        "312015": 46,
+        "312014": 47,
+        "312013": 48,
+        "312012": 49,
+        "312011": 50,
+        "312010": 51,
+        "312009": 52,
+        "312008": 53,
+        "312007": 54,
+        "312006": 55,
+        "312005": 56,
+        "312004": 57,
+        "312003": 58,
+        "312002": 59,
+        "312001": 60,
+        "311507": 61,
+        "311506": 62,
+        "311505": 63,
+        "311504": 64,
+        "311503": 65,
+        "311502": 66,
+        "311501": 67,
+        "311407": 68,
+        "311406": 69,
+        "311405": 70,
+        "311404": 71,
+        "311403": 72,
+        "311402": 73,
+        "311401": 74,
+        "311306": 75,
+        "311305": 76,
+        "311304": 77,
+        "311303": 78,
+        "311302": 79,
+        "311301": 80,
+        "311206": 81,
+        "311205": 82,
+        "311204": 83,
+        "311203": 84,
+        "311202": 85,
+        "311201": 86,
+        "311108": 87,
+        "311107": 88,
+        "311106": 89,
+        "311105": 90,
+        "311104": 91,
+        "311103": 92,
+        "311102": 93,
+        "311101": 94,
+        "227011": 95,
+        "226011": 96,
+        "225021": 97,
+        "225011": 98,
+        "224041": 99,
+        "224031": 100,
+        "224021": 101,
+        "223031": 102,
+        "223021": 103,
+        "223011": 104,
+        "222021": 105,
+        "222011": 106,
+        "221031": 107,
+        "221021": 108,
+        "221011": 109,
+        "217071": 110,
+        "217061": 111,
+        "217051": 112,
+        "217041": 113,
+        "217031": 114,
+        "217021": 115,
+        "217011": 116,
+        "216061": 117,
+        "216051": 118,
+        "216041": 119,
+        "216031": 120,
+        "216021": 121,
+        "216011": 122,
+        "215081": 123,
+        "215071": 124,
+        "215061": 125,
+        "215051": 126,
+        "215041": 127,
+        "215031": 128,
+        "215021": 129,
+        "215011": 130,
+        "214101": 131,
+        "214091": 132,
+        "214081": 133,
+        "214071": 134,
+        "214061": 135,
+        "214051": 136,
+        "214041": 137,
+        "214021": 138,
+        "214011": 139,
+        "213111": 140,
+        "213101": 141,
+        "213091": 142,
+        "213081": 143,
+        "213071": 144,
+        "213061": 145,
+        "213051": 146,
+        "213041": 147,
+        "213031": 148,
+        "213021": 149,
+        "213011": 150,
+        "212101": 151,
+        "212091": 152,
+        "212081": 153,
+        "212071": 154,
+        "212061": 155,
+        "212051": 156,
+        "212041": 157,
+        "212031": 158,
+        "212021": 159,
+        "212011": 160,
+        "211101": 161,
+        "211091": 162,
+        "211081": 163,
+        "211071": 164,
+        "211061": 165,
+        "211051": 166,
+        "211041": 167,
+        "211031": 168,
+        "211021": 169,
+        "211011": 170,
+        "87": 171,
+        "86": 172,
+        "85": 173,
+        "84": 174,
+        "83": 175,
+        "82": 176,
+        "81": 177
     },
     "5": {
         "332018": 0,
         "114031": 1,
         "333015": 2,
-        "332031": 3,
-        "303230": 4,
-        "302203": 5,
-        "302202": 6,
-        "88": 7,
-        "333014": 8,
-        "333013": 9,
-        "333012": 10,
-        "333011": 11,
-        "333010": 12,
-        "333009": 13,
-        "333008": 14,
-        "333007": 15,
-        "333006": 16,
-        "333005": 17,
-        "333004": 18,
-        "333003": 19,
-        "333002": 20,
-        "333001": 21,
-        "332030": 22,
-        "332029": 23,
-        "332028": 24,
-        "332027": 25,
-        "332026": 26,
-        "332025": 27,
-        "332024": 28,
-        "332023": 29,
-        "332022": 30,
-        "332021": 31,
-        "332020": 32,
-        "332019": 33,
-        "332017": 34,
-        "332016": 35,
-        "332015": 36,
-        "332014": 37,
-        "332013": 38,
-        "332012": 39,
-        "332011": 40,
-        "332010": 41,
-        "332009": 42,
-        "332008": 43,
-        "332007": 44,
-        "332006": 45,
-        "332005": 46,
-        "332004": 47,
-        "332003": 48,
-        "332002": 49,
-        "332001": 50,
-        "331804": 51,
-        "331803": 52,
-        "331802": 53,
-        "331801": 54,
-        "331702": 55,
-        "331701": 56,
-        "331602": 57,
-        "331601": 58,
-        "331502": 59,
-        "331501": 60,
-        "331402": 61,
-        "331401": 62,
-        "331302": 63,
-        "331301": 64,
-        "331202": 65,
-        "331201": 66,
-        "331102": 67,
-        "331101": 68,
-        "330007": 69,
-        "330006": 70,
-        "330005": 71,
-        "330004": 72,
-        "330003": 73,
-        "330002": 74,
-        "330001": 75,
-        "226022": 76,
-        "224011": 77
+        "332032": 3,
+        "332031": 4,
+        "331805": 5,
+        "330008": 6,
+        "332035": 7,
+        "332034": 8,
+        "332033": 9,
+        "303230": 10,
+        "302203": 11,
+        "302202": 12,
+        "301020": 13,
+        "127021": 14,
+        "124051": 15,
+        "112113": 16,
+        "88": 17,
+        "333014": 18,
+        "333013": 19,
+        "333012": 20,
+        "333011": 21,
+        "333010": 22,
+        "333009": 23,
+        "333008": 24,
+        "333007": 25,
+        "333006": 26,
+        "333005": 27,
+        "333004": 28,
+        "333003": 29,
+        "333002": 30,
+        "333001": 31,
+        "332030": 32,
+        "332029": 33,
+        "332028": 34,
+        "332027": 35,
+        "332026": 36,
+        "332025": 37,
+        "332024": 38,
+        "332023": 39,
+        "332022": 40,
+        "332021": 41,
+        "332020": 42,
+        "332019": 43,
+        "332017": 44,
+        "332016": 45,
+        "332015": 46,
+        "332014": 47,
+        "332013": 48,
+        "332012": 49,
+        "332011": 50,
+        "332010": 51,
+        "332009": 52,
+        "332008": 53,
+        "332007": 54,
+        "332006": 55,
+        "332005": 56,
+        "332004": 57,
+        "332003": 58,
+        "332002": 59,
+        "332001": 60,
+        "331804": 61,
+        "331803": 62,
+        "331802": 63,
+        "331801": 64,
+        "331702": 65,
+        "331701": 66,
+        "331602": 67,
+        "331601": 68,
+        "331502": 69,
+        "331501": 70,
+        "331402": 71,
+        "331401": 72,
+        "331302": 73,
+        "331301": 74,
+        "331202": 75,
+        "331201": 76,
+        "331102": 77,
+        "331101": 78,
+        "330007": 79,
+        "330006": 80,
+        "330005": 81,
+        "330004": 82,
+        "330003": 83,
+        "330002": 84,
+        "330001": 85,
+        "226022": 86,
+        "224011": 87
     }
 }

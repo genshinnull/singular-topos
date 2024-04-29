@@ -144,7 +144,7 @@ var _AvatarFetterConfig_ = {
                 "Title": "종려 자신에 대해…",
                 "Content": "규칙이 없다면 일을 이룰 수 없어. 평범한 사람이나 선인이나 각자의 임무를 다해야 리월이 계속 평화롭지",
                 "Tips": [
-                    "「다가오는 객성」 스토리 클리어"
+                    "Complete \"A New Star Approaches\""
                 ]
             },
             {
@@ -156,29 +156,29 @@ var _AvatarFetterConfig_ = {
                 "Title": "우리에 대해 · 계약",
                 "Content": "너와 나와 「계약」으로 맺어진 벗——그럼 계약 범위 안의 일이라면 나와 상의할 수 있어",
                 "Tips": [
-                    "호감도 Lv.6 달성 후 개방"
+                    "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
                 "Title": "우리에 대해 · 공평",
                 "Content": "「계약」 밖의 일을 상의해도 돼. 이 땅에서 이렇게 오래 살았으니 웬만한 일은 대략 알지. 물론 네가 날 위해 해주었으면 하는 일이 있긴 해. 그래야 「공평」한 셈이니까",
                 "Tips": [
-                    "호감도 Lv.6 달성 후 개방",
-                    "「다가오는 객성」 스토리 클리어"
+                    "Unlocks at Friendship Lv. 6",
+                    "Complete \"A New Star Approaches\""
                 ]
             },
             {
                 "Title": "우리에 대해 · 곤혹",
                 "Content": "「계약」은 「우정」과 「정」을 구분하고 측정할 수 없어. 그럼 대체 어떻게 해야 우리 우정의 무게를 잴 수 있을까? 「친구」, 너는 답을 아는가?",
                 "Tips": [
-                    "호감도 Lv.6 달성 후 개방"
+                    "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
                 "Title": "「신의 눈」에 대해…",
                 "Content": "「신의 눈」… 역시 일종의 「계약」이야. 모든 힘에는 대가가 따른다는 걸 알아야 해. 천 개의 권력에는 천 개의 책임이 따라",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방"
+                    "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
@@ -195,101 +195,101 @@ var _AvatarFetterConfig_ = {
                 "Title": "소에 대해…",
                 "Content": "귀리 평원의 어린 선인…. 아… 지금까지 그는 자신의 직책을 이행하고 있어…. 이 「열리진심산」을 그에게 전해줘. 맞다, 페이몬이 훔쳐 먹지 못하게 해. 이것의 약효는… 아무나 감당할 수 있는 게 아니야",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방",
-                    "「다가오는 객성」 스토리 클리어"
+                    "Unlocks at Friendship Lv. 4",
+                    "Complete \"A New Star Approaches\""
                 ]
             },
             {
                 "Title": "벤티에 대해…",
                 "Content": "으… 진한 술 냄새. 그 시인이 방금 왔었군, 고상한 구석은 하나도 없는 주정뱅이 시인 같으니라고! 자네… 으, 그의 유혹에 넘어가 진탕 마셨군. 말도 제대로 못하고… 기다려 내가 「정신 드는 차」를 끓여오지. 6시간이면 되니 잠깐 기다려…",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방",
-                    "「다가오는 객성」 스토리 클리어"
+                    "Unlocks at Friendship Lv. 4",
+                    "Complete \"A New Star Approaches\""
                 ]
             },
             {
                 "Title": "응광에 대해…",
                 "Content": "매일 처리하는 일이 아무리 많아도 그녀는 진취적인 마음을 잃지 않아. 정말 대단하지. 그 당시 그녀가 맨발로 요광 해안에서 남쪽 마을로 향하며 물건을 팔던 생각이 나는군. 시간은 평범한 사람에겐 너무 잔혹해…",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방",
-                    "「다가오는 객성」 스토리 클리어"
+                    "Unlocks at Friendship Lv. 4",
+                    "Complete \"A New Star Approaches\""
                 ]
             },
             {
                 "Title": "호두에 대해…",
                 "Content": "지금의 당주? 크흠… 나 그 아이는 상대 못 해",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방"
+                    "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
                 "Title": "타르탈리아에 대해 · 침착",
                 "Content": "스네즈나야에서 온 그 무사는 아직도 리월에 있는 건가? 흐흠, 괜찮아, 만약 그가 널 해코지하면 날 불러",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방"
+                    "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
                 "Title": "타르탈리아에 대해 · 술상",
                 "Content": "우인단 내에서 「타르탈리아」의 소문이 또 안 좋아진 모양이야. 하지만 그와 같은 자라면 분명 자신에 대한 불만을 없애버리기 위해 적극적으로 나서겠지. 흠… 다음번 술자리에서 또 재밌는 얘기를 많이 들을 수 있겠군. 여행자, 너도 올래?",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방",
-                    "「다가오는 객성」 스토리 클리어"
+                    "Unlocks at Friendship Lv. 4",
+                    "Complete \"A New Star Approaches\""
                 ]
             },
             {
                 "Title": "감우에 대해…",
                 "Content": "리월의 번영은 절대 「암왕제군」의 신탁에 의해서만 완성된 게 아니다. 「계약」에 응답한 무수한 바위 신의 백성들이 있었기에 가능했지. 그중에서도 감우는 취임한 지 가장 오래됐어. 그녀의 과거라면… 그녀가 날 원망할 수도 있으니, 가서 직접 물어보게",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방",
-                    "「다가오는 객성」 스토리 클리어"
+                    "Unlocks at Friendship Lv. 4",
+                    "Complete \"A New Star Approaches\""
                 ]
             },
             {
                 "Title": "각청에 대해…",
                 "Content": "그녀는 현재 칠성 중에서 가장 「신을 공경하지 않는 사람」이야. 하지만 난 이런 사람이 꽤 마음에 들어. 「자신이 맞다고 생각하는 걸 과감히 이야기하고 행동으로 옮기는 것」——리월에 이런 사람이 있기에 나도 은퇴를 생각할 수 있었지",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방",
-                    "「다가오는 객성」 스토리 클리어"
+                    "Unlocks at Friendship Lv. 4",
+                    "Complete \"A New Star Approaches\""
                 ]
             },
             {
                 "Title": "연비에 대해…",
                 "Content": "그녀는 나와 「계약」을 맺지 않았지만, 자신만의 방식으로 리월 각 분야의 규칙을 지키며 편파적인 관념을 바로잡고 있어. 언젠가 그녀의 아버지가 먼 여행에서 돌아오면 나보다 더 뿌듯해하겠지",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방",
-                    "「다가오는 객성」 스토리 클리어"
+                    "Unlocks at Friendship Lv. 4",
+                    "Complete \"A New Star Approaches\""
                 ]
             },
             {
                 "Title": "바알에 대해…",
                 "Content": "시간은 모든 의지를 단련해. 그리고 그녀는 신념을 위해 모든 걸 내던질 사람이고. 어쩌면 그래서 여기까지 왔는지도 모르지. 기회 되면 나도 그녀가 모든 걸 바쳐서 이루고자 하는 「영원」을 보고 싶군",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방"
+                    "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
                 "Title": "부에르에 대해…",
                 "Content": "지혜의 신 부에르, 그녀는 수메르를 통치하는 것 외에도 세계수를 수호하는 일도 책임지고 있어. 그 위대한 지혜가 아니었다면 분명 해내기 어려웠을 거야. 특히 세계수를 구해낸 일은 티바트의 모든 생명이 감사해야 할 일이지",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방",
-                    "「허공의 선동, 타오르는 겁화」 스토리 클리어"
+                    "Unlocks at Friendship Lv. 4",
+                    "Complete \"Akasha Pulses, the Kalpa Flame Rises\""
                 ]
             },
             {
                 "Title": "푸리나에 대해…",
                 "Content": "나라를 구하기 위해 「자기 자신」과 계약하고 500년 동안 그 계약을 지키며 천리의 눈을 속여왔다라…. 난 스스로 행해야 하는 모든 「정의」를 존중한다네. 신성은 사라지고 신좌 또한 더는 존재하지 않지만, 폰타인의 역사로 봤을 때 푸리나는 여전히 인정받아 마땅한 정의의 신일세",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방",
-                    "「죄인의 원무곡」 스토리 클리어"
+                    "Unlocks at Friendship Lv. 4",
+                    "Complete \"Masquerade of the Guilty\""
                 ]
             },
             {
                 "Title": "한운에 대해…",
                 "Content": "여러 상인에게서 「한운」에 관한 일화를 들었다네. 겉으론 거만하고 과묵한 것처럼 보이지만, 실제로 대화를 나누면 솔직하고 올곧은 성격이라 좋은 친구가 될 만한 자라고 하더군. 실로 기쁜 일이지. 다만 「통이 크다」는 평가는… 흠… 나도 많이 들어본 말인데 말이지…",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방",
-                    "「천 리를 밝히는 달」 스토리 클리어"
+                    "Unlocks at Friendship Lv. 4",
+                    "Complete \"A Thousand Moonlit Miles\""
                 ]
             },
             {
@@ -301,30 +301,30 @@ var _AvatarFetterConfig_ = {
                 "Title": "종려에 대해 알기 · 두 번째",
                 "Content": "「흑암 공장」의 기원에 대해 들어봤어?<br>옛날에 사람들은 천형산에서 광맥을 캐면서 안에 공장 시설을 지었어. 그러다 점점 동대륙 최대의 공장이 되었지. 산속의 비밀 통로는 거미줄처럼 퍼져있어서 땅속 깊은 곳의 고대 유적과도 연결돼. 그 통로를 다 알고 있는 사람은 아마 없을 거야",
                 "Tips": [
-                    "호감도 Lv.3 달성 후 개방"
+                    "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
                 "Title": "종려에 대해 알기 · 세 번째",
                 "Content": "「해등절」의 기원에 대해 들어봤어?<br>아주 오래전 전쟁에서 리월 사람은 전사들이 집에 오는 길을 헤매지 않고 마음을 잃지 않도록 밤에 빛나는 등을 물에 띄웠다고 해. 이런 일을 기억하는 사람은 이제 없겠지만",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방"
+                    "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
                 "Title": "종려에 대해 알기 · 네 번째",
                 "Content": "「계약의 신」의 일에 대해 들어봤어?<br>그는 기억력이 뛰어나. 라이벌의 이름, 리월항 선박 부처가 세워지고 나서 건조한 선박의 기항 일자를 잊은 적이 없어. 어쨌든 기억력이 그렇게 좋으니 모든 「계약」을 기억할 수 있지.<br>하지만 기억력이 좋다는 건 때론 불쾌한 일이기도 해",
                 "Tips": [
-                    "호감도 Lv.5 달성 후 개방",
-                    "「다가오는 객성」 스토리 클리어"
+                    "Unlocks at Friendship Lv. 5",
+                    "Complete \"A New Star Approaches\""
                 ]
             },
             {
                 "Title": "종려에 대해 알기 · 다섯 번째",
                 "Content": "너무 오래 산 사람은 기억 속에서만 옛 전우, 과거의 풍경을 찾을 수 있어.<br>그렇다고 해도 난 너와 만난 걸 후회하지 않아 「친구」. 이별하는 날이 온다고 해도 자넨 내 기억 속에 황금처럼 반짝일 거야",
                 "Tips": [
-                    "호감도 Lv.6 달성 후 개방",
-                    "「다가오는 객성」 스토리 클리어"
+                    "Unlocks at Friendship Lv. 6",
+                    "Complete \"A New Star Approaches\""
                 ]
             },
             {
@@ -336,7 +336,7 @@ var _AvatarFetterConfig_ = {
                 "Title": "종려의 고민…",
                 "Content": "사람들이 「계약」을 준수하고 계약의 규칙에 따라 행동하는 것은 「공평」하길 원해서야. 다만 이 점을 의식하지 못할 뿐이지",
                 "Tips": [
-                    "「다가오는 객성」 스토리 클리어"
+                    "Complete \"A New Star Approaches\""
                 ]
             },
             {
@@ -373,31 +373,31 @@ var _AvatarFetterConfig_ = {
                 "Title": "돌파의 느낌 · 기",
                 "Content": "힘이 점점 돌아오는 것 같군. 많지는 않지만, 쓸모 있어",
                 "Tips": [
-                    "돌파 Lv.「1」 달성 후 개방"
+                    "Unlocks at ascension phase 1"
                 ]
             },
             {
                 "Title": "돌파의 느낌 · 승",
                 "Content": "힘이 커지니 몸의 부담도 급격히 증가하는군. 난 괜찮아. 내 몸의 구조는 일반인과 다르니 걱정할 것 없어",
                 "Tips": [
-                    "돌파 Lv.「2」 달성 후 개방",
-                    "「다가오는 객성」 스토리 클리어"
+                    "Unlocks at ascension phase 2",
+                    "Complete \"A New Star Approaches\""
                 ]
             },
             {
                 "Title": "돌파의 느낌 · 전",
                 "Content": "신의 눈으로 원소의 힘을 쓰는 것은 평범한 사람에게는 대단한 일이었군. 그랬어, 그때 그들이 이런 각오로 내 옆에 섰던 거였어",
                 "Tips": [
-                    "돌파 Lv.「4」 달성 후 개방",
-                    "「다가오는 객성」 스토리 클리어"
+                    "Unlocks at ascension phase 4",
+                    "Complete \"A New Star Approaches\""
                 ]
             },
             {
                 "Title": "돌파의 느낌 · 결",
                 "Content": "신의 심장을 내려놓고 나서도 이런 경치를 볼 수 있을지는 몰랐네, 고마워 「친구」…. 참, 내게 새로운 계약이 있는데 같이 보겠나?",
                 "Tips": [
-                    "돌파 Lv.「6」 달성 후 개방",
-                    "「다가오는 객성」 스토리 클리어"
+                    "Unlocks at ascension phase 6",
+                    "Complete \"A New Star Approaches\""
                 ]
             },
             {

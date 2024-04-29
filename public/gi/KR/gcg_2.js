@@ -472,6 +472,84 @@ var _skills = {
             111102
         ]
     },
+    "11111": {
+        "_id": 11111,
+        "Name": "된서리 연타",
+        "Desc": "<b><color style='color:#99FFFF;'>[b]2101[a]<color style='color:#99FFFFFF'>얼음 원소 피해</color></color></b>를 <b>1</b>pt 준다.KR0H",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_CRYO": 1,
+            "GCG_COST_DICE_VOID": 2
+        },
+        "SP": 1,
+        "C": []
+    },
+    "11112": {
+        "_id": 11112,
+        "Name": "얼음송곳니 돌진",
+        "Desc": "<b><color style='color:#99FFFF;'>[b]2101[a]<color style='color:#99FFFFFF'>얼음 원소 피해</color></color></b>를 <b>2</b>pt 주고 본 캐릭터에게 <color style='color:#FFFFFFFF'>혹한의 징벌</color>을 부착한다KR0H",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_CRYO": 3
+        },
+        "SP": 1,
+        "C": [
+            111111
+        ]
+    },
+    "11113": {
+        "_id": 11113,
+        "Name": "짓씹는 흑금늑대",
+        "Desc": "<b><color style='color:#99FFFF;'>[b]2101[a]<color style='color:#99FFFFFF'>얼음 원소 피해</color></color></b>를 <b>3</b>pt 주고 <color style='color:#FFFFFFFF'>남겨진 위엄의 얼음 기둥KR0M</color>을 생성한다.<br><color style='color:#FFFFFFFF'>본 캐릭터가 이번 턴에 피해 또는 치유를 2회 누적할 때마다</color> 해당 스킬은 원소 주사위 소모 개수-1(최대-2)KR0H",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_CRYO": 3,
+            "GCG_COST_ENERGY": 3
+        },
+        "SP": 0,
+        "C": [
+            111112
+        ]
+    },
+    "11114": {
+        "_id": 11114,
+        "Name": "",
+        "Desc": "",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": []
+    },
+    "11115": {
+        "_id": 11115,
+        "Name": "",
+        "Desc": "",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": []
+    },
+    "11116": {
+        "_id": 11116,
+        "Name": "짓씹는 흑금늑대",
+        "Desc": "<color style='color:#FFFFFFFF'>본 캐릭터가 이번 턴에 피해 또는 치유를 2회 누적할 때마다</color> 원소 폭발은 원소 주사위 소모 개수-1(최대-2)KR0H",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": []
+    },
     "12011": {
         "_id": 12011,
         "Name": "물의 노래",
@@ -995,7 +1073,7 @@ var _skills = {
     "12104": {
         "_id": 12104,
         "Name": "공정한 판결",
-        "Desc": "(1차례 행동 준비 필요)<br><b><color style='color:#80C0FF;'>[b]2102[a]<color style='color:#80C0FFFF'>물 원소 피해</color></color></b>를 <b>2</b>pt 준다. 만약 HP가 6pt 이상일 경우, 자신에게 <color style='color:#FFFFFFFF'>관통 피해</color>를 1pt 주고 피해+1pt",
+        "Desc": "(1차례 행동 준비 필요)<br><b><color style='color:#80C0FF;'>[b]2102[a]<color style='color:#80C0FFFF'>물 원소 피해</color></color></b>를 <b>2</b>pt 준다. 만약 본 캐릭터의 HP가 6pt 이상일 경우, 1pt의 피해를 더 주고, 자신에게 <color style='color:#FFFFFFFF'>관통 피해</color>를 1pt 준다.",
         "Tag": [
             "GCG_SKILL_TAG_A"
         ],
@@ -1011,6 +1089,110 @@ var _skills = {
         "Cost": {},
         "SP": 0,
         "C": []
+    },
+    "12111": {
+        "_id": 12111,
+        "Name": "독무자의 초대",
+        "Desc": "<b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>물리 피해</color></color></b>를 <b>2</b>pt 준다.<br><color style='color:#FFFFFFFF'>턴당 1회:</color>: 핸드 카드에 <color style='color:#FFFFFFFF'>성과 속</color>이 없을 경우 핸드 카드 <color style='color:#FFFFFFFF'>성과 속을 생성한다</color>KR0H",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_HYDRO": 1,
+            "GCG_COST_DICE_VOID": 2
+        },
+        "SP": 1,
+        "C": [
+            112113
+        ]
+    },
+    "12112": {
+        "_id": 12112,
+        "Name": "고고한 살롱",
+        "Desc": "푸리나현재 「[b]3504[a]아르케의 힘: 우시아」 상태로 <color style='color:#FFFFFFFF'>살롱 멤버</color>를 소환한다.<br>(푸리나가 「[b]3505[a]아르케의 힘: 프뉴마」 상태일 때 <color style='color:#FFFFFFFF'>물들의 가수</color>를 소환하는 것으로 전환된다)KR0H",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_HYDRO": 3
+        },
+        "SP": 1,
+        "C": [
+            112111,
+            112112
+        ]
+    },
+    "12113": {
+        "_id": 12113,
+        "Name": "성대한 카니발",
+        "Desc": "<b><color style='color:#80C0FF;'>[b]2102[a]<color style='color:#80C0FFFF'>물 원소 피해</color></color></b>를 <b>3</b>pt 주고 <color style='color:#FFFFFFFF'>열광의 도가니</color>을 생성한다.",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_HYDRO": 3,
+            "GCG_COST_ENERGY": 2
+        },
+        "SP": 0,
+        "C": [
+            112114
+        ]
+    },
+    "12114": {
+        "_id": 12114,
+        "Name": "",
+        "Desc": "",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": []
+    },
+    "12115": {
+        "_id": 12115,
+        "Name": "아르케의 힘: 성과 속",
+        "Desc": "[패시브] 전투 시작 시, <color style='color:#FFFFFFFF'>성과 속</color> 핸드카드를 생성한다KR0H",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": [
+            112113
+        ]
+    },
+    "12121": {
+        "_id": 12121,
+        "Name": "독무자의 초대",
+        "Desc": "<b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>물리 피해</color></color></b>를 <b>2</b>pt 준다.<br><color style='color:#FFFFFFFF'>턴당 1회:</color>: 핸드 카드 생성 및 <color style='color:#FFFFFFFF'>성과 속</color>KR0H",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_HYDRO": 1,
+            "GCG_COST_DICE_VOID": 2
+        },
+        "SP": 1,
+        "C": [
+            112113
+        ]
+    },
+    "12122": {
+        "_id": 12122,
+        "Name": "고고한 살롱",
+        "Desc": "푸리나현재 「[b]3505[a]아르케의 힘: 프뉴마」 상태로 <color style='color:#FFFFFFFF'>물들의 가수</color>를 소환한다.<br>(푸리나가 「[b]3504[a]아르케의 힘: 우시아」 상태일 때 <color style='color:#FFFFFFFF'>살롱 멤버</color>를 소환하는 것으로 전환된다)KR0H",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_HYDRO": 3
+        },
+        "SP": 1,
+        "C": [
+            112112,
+            112111
+        ]
     },
     "13011": {
         "_id": 13011,
@@ -1536,6 +1718,51 @@ var _skills = {
             113112
         ]
     },
+    "13121": {
+        "_id": 13121,
+        "Name": "염무",
+        "Desc": "<b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>물리 피해</color></color></b>를 <b>2</b>pt 준다.KR0H",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_PYRO": 1,
+            "GCG_COST_DICE_VOID": 2
+        },
+        "SP": 1,
+        "C": []
+    },
+    "13122": {
+        "_id": 13122,
+        "Name": "정열의 연주",
+        "Desc": "<b><color style='color:#FF9999;'>[b]2103[a]<color style='color:#FF9999FF'>불 원소 피해</color></color></b>를 <b>2</b>pt 주고 랜덤으로 원소 주사위 코스트가 가장 높은 핸드 카드를 1장 <color style='color:#FFFFFFFF'>버리기</color>KR0H하고 <color style='color:#FFFFFFFF'>열정의 보호막KR0H</color>을 생성한다KR0H",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_PYRO": 3
+        },
+        "SP": 1,
+        "C": [
+            113121
+        ]
+    },
+    "13123": {
+        "_id": 13123,
+        "Name": "반항의 피치카토",
+        "Desc": "<b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>물리 피해</color></color></b>를 <b>3</b>pt 주고 모든 적 대기 캐릭터에게 <color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>관통 피해</color></color>를 2pt 준다. 아군의 모든 핸드 카드를 <color style='color:#FFFFFFFF'>버리기</color>KR0H하면 <color style='color:#FFFFFFFF'>불의 기운KR0H</color>이 생성된다.KR0H",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_PYRO": 3,
+            "GCG_COST_ENERGY": 2
+        },
+        "SP": 0,
+        "C": [
+            113123
+        ]
+    },
     "14011": {
         "_id": 14011,
         "Name": "죄멸의 화살",
@@ -2016,6 +2243,49 @@ var _skills = {
             114102
         ]
     },
+    "14111": {
+        "_id": 14111,
+        "Name": "시노부류 비인참",
+        "Desc": "<b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>물리 피해</color></color></b>를 <b>2</b>pt 준다.",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_ELECTRO": 1,
+            "GCG_COST_DICE_VOID": 2
+        },
+        "SP": 1,
+        "C": []
+    },
+    "14112": {
+        "_id": 14112,
+        "Name": "제액의 뇌초지륜",
+        "Desc": "<color style='color:#FFFFFFFF'>제액의 륜</color>을 생성한다. 본 캐릭터의 HP가 6pt 이상일 경우 자신에게 <color style='color:#FFFFFFFF'>관통 피해</color>를 2pt 준다.",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_ELECTRO": 3
+        },
+        "SP": 1,
+        "C": [
+            114111
+        ]
+    },
+    "14113": {
+        "_id": 14113,
+        "Name": "교에 나루카미 카리야마 의식",
+        "Desc": "<b><color style='color:#FFACFF;'>[b]2104[a]<color style='color:#FFACFFFF'>번개 원소 피해</color></color></b>를 <b>4</b>pt 주고 본 캐릭터의 HP를 2pt 치유한다.",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_ELECTRO": 3,
+            "GCG_COST_ENERGY": 2
+        },
+        "SP": 0,
+        "C": []
+    },
     "15011": {
         "_id": 15011,
         "Name": "약식 풍령 작성",
@@ -2390,6 +2660,51 @@ var _skills = {
             115082
         ]
     },
+    "15091": {
+        "_id": 15091,
+        "Name": "회전 궁술",
+        "Desc": "<b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>물리 피해</color></color></b>를 <b>2</b>pt 준다.",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_ANEMO": 1,
+            "GCG_COST_DICE_VOID": 2
+        },
+        "SP": 1,
+        "C": []
+    },
+    "15092": {
+        "_id": 15092,
+        "Name": "번뇌를 날리는 바람",
+        "Desc": "<b><color style='color:#80FFD7;'>[b]2105[a]<color style='color:#80FFD7FF'>바람 원소 피해</color></color></b>를 <b>3</b>pt 주고 본 캐릭터에게 <color style='color:#FFFFFFFF'>질풍 시현</color>을 부착한다.",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_ANEMO": 3
+        },
+        "SP": 1,
+        "C": [
+            115091
+        ]
+    },
+    "15093": {
+        "_id": 15093,
+        "Name": "바람의 비밀 통로",
+        "Desc": "<b><color style='color:#80FFD7;'>[b]2105[a]<color style='color:#80FFD7FF'>바람 원소 피해</color></color></b>를 <b>1</b>pt 주고 <color style='color:#FFFFFFFF'>빛나는 다방면체</color>를 소환한다.",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_ANEMO": 3,
+            "GCG_COST_ENERGY": 2
+        },
+        "SP": 0,
+        "C": [
+            115093
+        ]
+    },
     "16011": {
         "_id": 16011,
         "Name": "천금투",
@@ -2677,6 +2992,74 @@ var _skills = {
             116061,
             116062
         ]
+    },
+    "16071": {
+        "_id": 16071,
+        "Name": "구름을 스치는 격투",
+        "Desc": "<b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>물리 피해</color></color></b>를 <b>2</b>pt 준다.KR0H",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_GEO": 1,
+            "GCG_COST_DICE_VOID": 2
+        },
+        "SP": 1,
+        "C": []
+    },
+    "16072": {
+        "_id": 16072,
+        "Name": "선운개상",
+        "Desc": "<color style='color:#FFFFFFFF'>비운의 깃발</color>을 생성하고 본 캐릭터에게 <color style='color:#FFFFFFFF'>소용돌이 구름 보호막KR0H</color>을 부착하고 <color style='color:#FFFFFFFF'>스킬 준비</color>를 한다: <color style='color:#FFFFFFFF'>창의 번영KR0H</color>KR0H",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_GEO": 3
+        },
+        "SP": 1,
+        "C": [
+            116073,
+            116071
+        ]
+    },
+    "16073": {
+        "_id": 16073,
+        "Name": "절벽을 깎는 깃발",
+        "Desc": "<b><color style='color:#FFE699;'>[b]2106[a]<color style='color:#FFE699FF'>바위 원소 피해</color></color></b>를 <b>2</b>pt 주고 <color style='color:#FFFFFFFF'>비운의 깃발</color>을 3스택 생성한다KR0H",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_GEO": 3,
+            "GCG_COST_ENERGY": 2
+        },
+        "SP": 0,
+        "C": [
+            116073
+        ]
+    },
+    "16074": {
+        "_id": 16074,
+        "Name": "창의 번영KR0H",
+        "Desc": "<b><color style='color:#FFE699;'>[b]2106[a]<color style='color:#FFE699FF'>바위 원소 피해</color></color></b>를 <b>2</b>pt 주고 이번 턴에 아군이 카드를 최소 1장 <color style='color:#FFFFFFFF'>버리기</color>KR0H 또는 <color style='color:#FFFFFFFF'>조정</color>KR0H하면 해당 피해+1.KR0H",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": []
+    },
+    "16075": {
+        "_id": 16075,
+        "Name": "",
+        "Desc": "",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": []
     },
     "17011": {
         "_id": 17011,
@@ -3004,6 +3387,52 @@ var _skills = {
         "SP": 0,
         "C": [
             117073
+        ]
+    },
+    "17081": {
+        "_id": 17081,
+        "Name": "회전 측량",
+        "Desc": "<b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>물리 피해</color></color></b>를 <b>2</b>pt 준다.KR0H",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_DENDRO": 1,
+            "GCG_COST_DICE_VOID": 2
+        },
+        "SP": 1,
+        "C": []
+    },
+    "17082": {
+        "_id": 17082,
+        "Name": "기예 발휘",
+        "Desc": "<b><color style='color:#99FF88;'>[b]2107[a]<color style='color:#7EC236FF'>풀 원소 피해</color></color></b>를 <b>2</b>pt 주고 <color style='color:#FFFFFFFF'>폭발 스캔KR0M</color>을 생성한다KR0H",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_DENDRO": 3
+        },
+        "SP": 1,
+        "C": [
+            117082
+        ]
+    },
+    "17083": {
+        "_id": 17083,
+        "Name": "하늘 채색",
+        "Desc": "<b><color style='color:#99FF88;'>[b]2107[a]<color style='color:#7EC236FF'>풀 원소 피해</color></color></b>를 <b>3</b>pt 주고 본 캐릭터에게 <color style='color:#FFFFFFFF'>메흐락의 도움KR0H</color>을 부착하며 <color style='color:#FFFFFFFF'>폭발 스캔KR0M</color>을 생성한다.KR0H",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_DENDRO": 3,
+            "GCG_COST_ENERGY": 2
+        },
+        "SP": 0,
+        "C": [
+            117081,
+            117082
         ]
     },
     "21011": {
@@ -3383,6 +3812,169 @@ var _skills = {
         "SP": 0,
         "C": []
     },
+    "22031": {
+        "_id": 22031,
+        "Name": "파도 칼날 베기",
+        "Desc": "<b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>물리 피해</color></color></b>를 <b>2</b>pt 준다.",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_HYDRO": 1,
+            "GCG_COST_DICE_VOID": 2
+        },
+        "SP": 1,
+        "C": []
+    },
+    "22032": {
+        "_id": 22032,
+        "Name": "소용돌이 칼날",
+        "Desc": "<b><color style='color:#80C0FF;'>[b]2102[a]<color style='color:#80C0FFFF'>물 원소 피해</color></color></b>를 <b>2</b>pt 주고 <color style='color:#FFFFFFFF'>회전 물결 칼날</color>의 <color style='color:#FFFFFFFF'>스킬 준비</color>를 한다.",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_HYDRO": 3
+        },
+        "SP": 1,
+        "C": []
+    },
+    "22033": {
+        "_id": 22033,
+        "Name": "진동하는 격류",
+        "Desc": "<b><color style='color:#80C0FF;'>[b]2102[a]<color style='color:#80C0FFFF'>물 원소 피해</color></color></b>를 <b>3</b>pt 주고 상대방 필드에 <color style='color:#FFFFFFFF'>암류의 저주</color>를 생성한다.",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_HYDRO": 3,
+            "GCG_COST_ENERGY": 2
+        },
+        "SP": 0,
+        "C": [
+            122033
+        ]
+    },
+    "22034": {
+        "_id": 22034,
+        "Name": "물의 신생",
+        "Desc": "[패시브] 전투 시작 시, 시작부터 <color style='color:#FFFFFFFF'>물의 신생</color>이 부착된다.",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": [
+            122031
+        ]
+    },
+    "22035": {
+        "_id": 22035,
+        "Name": "회전 물결 칼날",
+        "Desc": "<b><color style='color:#80C0FF;'>[b]2102[a]<color style='color:#80C0FFFF'>물 원소 피해</color></color></b>를 <b>1</b>pt 준다.",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_HYDRO": 3
+        },
+        "SP": 0,
+        "C": []
+    },
+    "22036": {
+        "_id": 22036,
+        "Name": "격류 보호막",
+        "Desc": "[패시브] 본 캐릭터가 <color style='color:#FFFFFFFF'>물의 신생</color>을 발동할 때 해당 캐릭터에게 <color style='color:#FFFFFFFF'>솟구치는 보호막</color>이 부착된다.",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": [
+            122031,
+            122035
+        ]
+    },
+    "22037": {
+        "_id": 22037,
+        "Name": "보호막 파괴",
+        "Desc": "",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": []
+    },
+    "22038": {
+        "_id": 22038,
+        "Name": "물의 신생",
+        "Desc": "",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": []
+    },
+    "22041": {
+        "_id": 22041,
+        "Name": "부서지는 파도의 소용돌이KR0H",
+        "Desc": "<b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>물리 피해</color></color></b>를 <b>2</b>pt 준다.KR0H",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_HYDRO": 1,
+            "GCG_COST_DICE_VOID": 2
+        },
+        "SP": 1,
+        "C": []
+    },
+    "22042": {
+        "_id": 22042,
+        "Name": "쏟아치는 유성우KR0H",
+        "Desc": "<b><color style='color:#80C0FF;'>[b]2102[a]<color style='color:#80C0FFFF'>물 원소 피해</color></color></b>-<b>2</b>pt 및 이 캐릭터가 <color style='color:#FFFFFFFF'>기이한 몸KR0M</color>를 3pt씩 얻을 때마다 피해+1(최대 +4) 및 원소 주사위 코스트가 가장 높은 핸드 카드를 <color style='color:#FFFFFFFF'>버리기</color>KR0H한다KR0H",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_HYDRO": 3
+        },
+        "SP": 1,
+        "C": [
+            122042
+        ]
+    },
+    "22043": {
+        "_id": 22043,
+        "Name": "고래의 포식KR0H",
+        "Desc": "<b><color style='color:#80C0FF;'>[b]2102[a]<color style='color:#80C0FFFF'>물 원소 피해</color></color></b>를 <b>1</b>pt 주고 적의 모든 대기 캐릭터에게 <color style='color:#FFFFFFFF'>관통 피해</color>를 1pt 주며 <color style='color:#FFFFFFFF'>검은 환영KR0M</color>를 소환한다KR0H",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_HYDRO": 3,
+            "GCG_COST_ENERGY": 2
+        },
+        "SP": 0,
+        "C": [
+            122043
+        ]
+    },
+    "22044": {
+        "_id": 22044,
+        "Name": "끝없는 식욕KR0H",
+        "Desc": "[패시브] 전투 시작 시, <color style='color:#FFFFFFFF'>심비의 영역KR0M</color>을 생성한다KR0H",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": [
+            122041
+        ]
+    },
     "23011": {
         "_id": 23011,
         "Name": "찌르기",
@@ -3520,6 +4112,28 @@ var _skills = {
         "SP": 0,
         "C": []
     },
+    "23027": {
+        "_id": 23027,
+        "Name": "심연 불꽃의 가호",
+        "Desc": "",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": []
+    },
+    "23028": {
+        "_id": 23028,
+        "Name": "불의 신생",
+        "Desc": "",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": []
+    },
     "23031": {
         "_id": 23031,
         "Name": "용해의 빛",
@@ -3600,6 +4214,118 @@ var _skills = {
         "Cost": {},
         "SP": 0,
         "C": []
+    },
+    "23041": {
+        "_id": 23041,
+        "Name": "집게 파쇄격",
+        "Desc": "<b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>물리 피해</color></color></b>를 <b>2</b>pt 준다.",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_PYRO": 1,
+            "GCG_COST_DICE_VOID": 2
+        },
+        "SP": 1,
+        "C": []
+    },
+    "23042": {
+        "_id": 23042,
+        "Name": "용암 불꽃",
+        "Desc": "<b><color style='color:#FF9999;'>[b]2103[a]<color style='color:#FF9999FF'>불 원소 피해</color></color></b>를 <b>1</b>pt 준다. 본 캐릭터에게 <color style='color:#FFFFFFFF'>중갑 게딱지</color>가 7스택 이상 부착된 경우, 이번 피해+1pt<br>이후 본 캐릭터에게 <color style='color:#FFFFFFFF'>중갑 게딱지</color>를 2스택 부착한다.",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_PYRO": 3
+        },
+        "SP": 1,
+        "C": [
+            123041
+        ]
+    },
+    "23043": {
+        "_id": 23043,
+        "Name": "적진 포격",
+        "Desc": "본 캐릭터가 <color style='color:#FFFFFFFF'>용암 폭발</color>의 <color style='color:#FFFFFFFF'>스킬 준비</color>를 한다.",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_PYRO": 3,
+            "GCG_COST_ENERGY": 2
+        },
+        "SP": 0,
+        "C": []
+    },
+    "23044": {
+        "_id": 23044,
+        "Name": "제왕의 갑주",
+        "Desc": "[패시브] <color style='color:#FFFFFFFF'>전투 시작 시:</color> 시작부터 <color style='color:#FFFFFFFF'>중갑 게딱지</color> 5스택을 부착한다.<br><color style='color:#FFFFFFFF'>아군이 임의의 행동 후:</color> 아군 필드에 중갑 게딱지 이외의 [b]4007[a]<color style='color:#FFFFFFFF'>보호막</color> 상태 또는 [b]4007[a]<color style='color:#FFFFFFFF'>보호막</color> 출전 상태가 있을 경우 이를 전부 제거하고, 1개 제거할 때마다 캐릭터에게 <color style='color:#FFFFFFFF'>중갑 게딱지</color>를 2스택 부착한다.",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": [
+            123041
+        ]
+    },
+    "23046": {
+        "_id": 23046,
+        "Name": "용암 폭발",
+        "Desc": "(1차례 행동 준비 필요)<br><b><color style='color:#FF9999;'>[b]2103[a]<color style='color:#FF9999FF'>불 원소 피해</color></color></b>를 <b>1</b>pt 주고 상대의 모든 대기 캐릭터에게 <color style='color:#FFFFFFFF'>관통 피해</color>를 2pt 준다. 본 캐릭터가 보유한 <color style='color:#FFFFFFFF'>중갑 게딱지</color> 2스택마다 이 스킬이 주는 [b]2103[a]<color style='color:#FF9999FF'>불 원소 피해</color>+1pt",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": [
+            123041
+        ]
+    },
+    "23047": {
+        "_id": 23047,
+        "Name": "제왕의 갑주",
+        "Desc": "",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": []
+    },
+    "23048": {
+        "_id": 23048,
+        "Name": "적진 포격",
+        "Desc": "본 캐릭터에게 <color style='color:#FFFFFFFF'>중갑 게딱지</color>을 3스택 부착하고 <color style='color:#FFFFFFFF'>용암 폭발</color>의 <color style='color:#FFFFFFFF'>스킬 준비</color>를 한다.",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_PYRO": 3,
+            "GCG_COST_ENERGY": 2
+        },
+        "SP": 0,
+        "C": [
+            123041
+        ]
+    },
+    "23049": {
+        "_id": 23049,
+        "Name": "적진 포격",
+        "Desc": "본 캐릭터에게 <color style='color:#FFFFFFFF'>중갑 게딱지</color>을 6스택 부착하고 <color style='color:#FFFFFFFF'>용암 폭발</color>의 <color style='color:#FFFFFFFF'>스킬 준비</color>를 한다.",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_PYRO": 3,
+            "GCG_COST_ENERGY": 2
+        },
+        "SP": 0,
+        "C": [
+            123041
+        ]
     },
     "24011": {
         "_id": 24011,
@@ -3934,6 +4660,65 @@ var _skills = {
         "SP": 0,
         "C": []
     },
+    "24051": {
+        "_id": 24051,
+        "Name": "전갈의 발톱 공격KR0H",
+        "Desc": "<b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>물리 피해</color></color></b>를 <b>2</b>pt 준다.KR0H",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_ELECTRO": 1,
+            "GCG_COST_DICE_VOID": 2
+        },
+        "SP": 1,
+        "C": []
+    },
+    "24052": {
+        "_id": 24052,
+        "Name": "전갈의 꼬리 공격KR0H",
+        "Desc": "<b><color style='color:#FFACFF;'>[b]2104[a]<color style='color:#FFACFFFF'>번개 원소 피해</color></color></b>를 <b>3</b>pt 준다.<br><color style='color:#FFFFFFFF'>성해 섭취 에너지 덩어리KR0M</color>를 1장 생성하고, 이 카드를 아군 카드 덱 상단의 카드 2장 사이에 랜덤으로 넣는다KR0H",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_ELECTRO": 3
+        },
+        "SP": 1,
+        "C": [
+            124051
+        ]
+    },
+    "24053": {
+        "_id": 24053,
+        "Name": "독침 난사KR0H",
+        "Desc": "<b><color style='color:#FFACFF;'>[b]2104[a]<color style='color:#FFACFFFF'>번개 원소 피해</color></color></b>를 <b>3</b>pt 주고 핸드 카드 중에서 <color style='color:#FFFFFFFF'>성해 섭취 에너지 덩어리KR0M</color>를 최대 3장까지 버릴 수 있고 상대의 필드에 <color style='color:#FFFFFFFF'>뇌촘 함정KR0M</color>을 생성한다KR0H",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_ELECTRO": 3,
+            "GCG_COST_ENERGY": 2
+        },
+        "SP": 0,
+        "C": [
+            124051,
+            124052
+        ]
+    },
+    "24054": {
+        "_id": 24054,
+        "Name": "불멸의 주검 · 번개KR0H",
+        "Desc": "[패시브] 턴 종료 시, <color style='color:#FFFFFFFF'>성해 섭취 에너지 덩어리KR0M</color>를 2장 생성하고, 이 카드를 아군 카드 덱 상단의 카드 10장 중에 랜덤으로 넣는다KR0H",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": [
+            124051
+        ]
+    },
     "25011": {
         "_id": 25011,
         "Name": "이치몬지",
@@ -4071,6 +4856,77 @@ var _skills = {
         "Cost": {},
         "SP": 0,
         "C": []
+    },
+    "25031": {
+        "_id": 25031,
+        "Name": "꼬리의 속공KR0H",
+        "Desc": "<b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>물리 피해</color></color></b>를 <b>2</b>pt 준다.KR0H",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_ANEMO": 1,
+            "GCG_COST_DICE_VOID": 2
+        },
+        "SP": 1,
+        "C": []
+    },
+    "25032": {
+        "_id": 25032,
+        "Name": "회오리바람KR0H",
+        "Desc": "<b><color style='color:#80FFD7;'>[b]2105[a]<color style='color:#80FFD7FF'>바람 원소 피해</color></color></b>를 <b>2</b>pt 준다.<color style='color:#FFFFFFFF'>성해 섭취 에너지 덩어리KR0M</color> 를 1장 드로우한 후 핸드 카드에 <color style='color:#FFFFFFFF'>성해 섭취 에너지 덩어리KR0M</color>가 1장씩 늘어날 때마다 카드를 1장 드로우할 수 있다(턴당 최대 2장)KR0H",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_ANEMO": 3
+        },
+        "SP": 1,
+        "C": [
+            124051
+        ]
+    },
+    "25033": {
+        "_id": 25033,
+        "Name": "불규칙한 바람 소용돌이KR0H",
+        "Desc": "<b><color style='color:#80FFD7;'>[b]2105[a]<color style='color:#80FFD7FF'>바람 원소 피해</color></color></b>를 <b>2</b>pt 주고 핸드 카드 중에서 모든 <color style='color:#FFFFFFFF'>성해 섭취 에너지 덩어리KR0M</color>를 <color style='color:#FFFFFFFF'>버리기</color>KR0H한다. 2장을 <color style='color:#FFFFFFFF'>버리기</color>KR0H할 때마다 피해는 2배로 증가한다. (1회만 증가)KR0H",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_ANEMO": 3,
+            "GCG_COST_ENERGY": 2
+        },
+        "SP": 0,
+        "C": [
+            124051
+        ]
+    },
+    "25034": {
+        "_id": 25034,
+        "Name": "불멸의 주검 · 바람KR0H",
+        "Desc": "[패시브] 전투 시작 시, <color style='color:#FFFFFFFF'>성해 섭취 에너지 덩어리KR0M</color>을 6장 생성해 카드 더미에 넣는다KR0H",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": [
+            124051
+        ]
+    },
+    "25035": {
+        "_id": 25035,
+        "Name": "불멸의 주검 · 바람KR0H",
+        "Desc": "[패시브] 전투 시작 시, <color style='color:#FFFFFFFF'>성해 섭취 에너지 덩어리KR0M</color>을 6장 생성해 카드 더미에 넣는다KR0H",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": [
+            124051
+        ]
     },
     "26011": {
         "_id": 26011,
@@ -4297,6 +5153,68 @@ var _skills = {
         "SP": 0,
         "C": [
             127011
+        ]
+    },
+    "27021": {
+        "_id": 27021,
+        "Name": "갈 곳을 잃은 강공격KR0H",
+        "Desc": "<b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>물리 피해</color></color></b>를 <b>2</b>pt 준다.KR0H",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_DENDRO": 1,
+            "GCG_COST_DICE_VOID": 2
+        },
+        "SP": 1,
+        "C": []
+    },
+    "27022": {
+        "_id": 27022,
+        "Name": "생명의 흐름KR0H",
+        "Desc": "<b><color style='color:#99FF88;'>[b]2107[a]<color style='color:#7EC236FF'>풀 원소 피해</color></color></b>-<b>2</b>pt 및 <color style='color:#FFFFFFFF'>권속 소환KR0M</color>를 1장 드로우할 때마다 <color style='color:#FFFFFFFF'>오아시스의 양분KR0M</color>을 1스택 생성한다KR0H",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_DENDRO": 3
+        },
+        "SP": 1,
+        "C": [
+            127021,
+            127026
+        ]
+    },
+    "27023": {
+        "_id": 27023,
+        "Name": "최후의 몰락KR0H",
+        "Desc": "<b><color style='color:#99FF88;'>[b]2107[a]<color style='color:#7EC236FF'>풀 원소 피해</color></color></b>-<b>4</b>pt 및 <color style='color:#FFFFFFFF'>권속 소환KR0M</color>를 1장 드로우할 때마다 <color style='color:#FFFFFFFF'>오아시스의 양분KR0M</color>을 2스택 생성한다KR0H",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_DENDRO": 3,
+            "GCG_COST_ENERGY": 2
+        },
+        "SP": 0,
+        "C": [
+            127021,
+            127026
+        ]
+    },
+    "27024": {
+        "_id": 27024,
+        "Name": "증식의 순기능KR0H",
+        "Desc": "[패시브] 전투 시작 시, <color style='color:#FFFFFFFF'>권속 소환KR0M</color>를 6장 생성하고 카드 덱에 랜덤으로 넣는다. 아군이 <color style='color:#FFFFFFFF'>증식 생명체KR0M</color>를 4개 소환 후 이 캐릭터는 <color style='color:#FFFFFFFF'>다시 타오르는 오아시스의 심장KR0H</color>에 부착되며 <color style='color:#FFFFFFFF'>[b]4007[a]<color style='color:#FFFFFFFF'>보호막</color></color>을 2pt 획득한다KR0H",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": [
+            127021,
+            127022,
+            127027
         ]
     },
     "30011": {
@@ -4667,6 +5585,218 @@ var _skills = {
     "30073": {
         "_id": 30073,
         "Name": "폭발 사격",
+        "Desc": "<b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>물리 피해</color></color></b>를 <b>4</b>pt 준다.",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_SAME": 3,
+            "GCG_COST_ENERGY": 2
+        },
+        "SP": 0,
+        "C": []
+    },
+    "30081": {
+        "_id": 30081,
+        "Name": "돌진",
+        "Desc": "<b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>물리 피해</color></color></b>를 <b>1</b>pt 준다.",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_VOID": 2
+        },
+        "SP": 1,
+        "C": []
+    },
+    "30082": {
+        "_id": 30082,
+        "Name": "강력한 돌진KR0H",
+        "Desc": "<b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>물리 피해</color></color></b>를 <b>2</b>pt 준다.",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_SAME": 3
+        },
+        "SP": 1,
+        "C": []
+    },
+    "30083": {
+        "_id": 30083,
+        "Name": "축적된 에너지KR0H",
+        "Desc": "<b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>물리 피해</color></color></b>를 <b>3</b>pt 주며, 이 캐릭터는  원래의 「우시아」/「프뉴마」 상태로 회복한다KR0H",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_SAME": 3,
+            "GCG_COST_ENERGY": 1
+        },
+        "SP": 0,
+        "C": []
+    },
+    "30091": {
+        "_id": 30091,
+        "Name": "돌진",
+        "Desc": "<b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>물리 피해</color></color></b>를 <b>2</b>pt 준다.",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_VOID": 3
+        },
+        "SP": 1,
+        "C": []
+    },
+    "30092": {
+        "_id": 30092,
+        "Name": "에너지 증폭 · 우시아",
+        "Desc": "<b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>물리 피해</color></color></b>를 <b>2</b>pt 주고 본 캐릭터에게 <color style='color:#FFFFFFFF'>에너지 강화 · 우시아KR0M</color>를 부착한다KR0H",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_SAME": 3
+        },
+        "SP": 1,
+        "C": [
+            130091
+        ]
+    },
+    "30093": {
+        "_id": 30093,
+        "Name": "에너지 폭파 · 우시아",
+        "Desc": "<b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>물리 피해</color></color></b>를 <b>3</b>pt 주고 본 캐릭터에게 <color style='color:#FFFFFFFF'>에너지 강화 · 우시아KR0M</color>를 부착한다KR0H",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_SAME": 3,
+            "GCG_COST_ENERGY": 1
+        },
+        "SP": 0,
+        "C": [
+            130091
+        ]
+    },
+    "30094": {
+        "_id": 30094,
+        "Name": "기체 강화 · 우시아",
+        "Desc": "아군 캐릭터가 주는 피해+1ptKR0H",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": []
+    },
+    "30095": {
+        "_id": 30095,
+        "Name": "에너지원 특징: 우시아",
+        "Desc": "<color style='color:#FFFFFFFF'>「[b]3505[a]아르케의 힘: 프뉴마」 성질을 가진 캐릭터에게 피해를 받은 후:</color> 이 캐릭터가 <color style='color:#FFFFFFFF'>「에너지 상실 형태」</color>로 전환되고 이번 턴이 종료되기 전까지 <color style='color:#FFFFFFFF'>스킬을 사용할 수 없다</color>.",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": []
+    },
+    "30101": {
+        "_id": 30101,
+        "Name": "돌진",
+        "Desc": "<b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>물리 피해</color></color></b>를 <b>2</b>pt 준다.",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_VOID": 3
+        },
+        "SP": 1,
+        "C": []
+    },
+    "30102": {
+        "_id": 30102,
+        "Name": "에너지 증폭 · 프뉴마",
+        "Desc": "<b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>물리 피해</color></color></b>를 <b>2</b>pt 주고 본 캐릭터에게 <color style='color:#FFFFFFFF'>SP 강화 · 프뉴마KR0M</color>를 부착한다KR0H",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_SAME": 3
+        },
+        "SP": 1,
+        "C": [
+            130101
+        ]
+    },
+    "30103": {
+        "_id": 30103,
+        "Name": "에너지 폭파 · 프뉴마",
+        "Desc": "<b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>물리 피해</color></color></b>를 <b>2</b>pt 주고 본 캐릭터에게 <color style='color:#FFFFFFFF'>SP 강화 · 프뉴마KR0M</color>를 부착한다KR0H",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_SAME": 3,
+            "GCG_COST_ENERGY": 1
+        },
+        "SP": 0,
+        "C": [
+            130101
+        ]
+    },
+    "30104": {
+        "_id": 30104,
+        "Name": "기체 복구 · 프뉴마",
+        "Desc": "<color style='color:#FFFFFFFF'>아군 캐릭터가 스킬 사용 후:</color> 피해를 가장 많이 받은 아군 캐릭터의 HP를 1pt 치유한다.KR0H",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": []
+    },
+    "30105": {
+        "_id": 30105,
+        "Name": "에너지원 특징: 프뉴마",
+        "Desc": "<color style='color:#FFFFFFFF'>「[b]3504[a]아르케의 힘: 우시아」 성질을 가진 캐릭터에게 피해를 받은 후:</color> 이 캐릭터가 <color style='color:#FFFFFFFF'>「에너지 상실 형태」</color>로 전환되고 이번 턴이 종료되기 전까지 <color style='color:#FFFFFFFF'>스킬을 사용할 수 없다</color>.",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": []
+    },
+    "30111": {
+        "_id": 30111,
+        "Name": "신속하고 가벼운 공격KR0H",
+        "Desc": "<b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>물리 피해</color></color></b>를 <b>1</b>pt 준다.",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_VOID": 2
+        },
+        "SP": 1,
+        "C": []
+    },
+    "30112": {
+        "_id": 30112,
+        "Name": "찌르기 공격KR0H",
+        "Desc": "<b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>물리 피해</color></color></b>를 <b>3</b>pt 준다.",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_SAME": 3
+        },
+        "SP": 1,
+        "C": []
+    },
+    "30113": {
+        "_id": 30113,
+        "Name": "발날 틀어차기KR0H",
         "Desc": "<b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>물리 피해</color></color></b>를 <b>4</b>pt 준다.",
         "Tag": [
             "GCG_SKILL_TAG_Q"
@@ -5528,6 +6658,71 @@ var _skills = {
             "GCG_COST_DICE_HYDRO": 3,
             "GCG_COST_ENERGY": 2
         },
+        "SP": 0,
+        "C": []
+    },
+    "32081": {
+        "_id": 32081,
+        "Name": "맹렬한 발차기KR0H",
+        "Desc": "<b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>물리 피해</color></color></b>를 <b>2</b>pt 준다.",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_HYDRO": 1,
+            "GCG_COST_DICE_VOID": 2
+        },
+        "SP": 1,
+        "C": []
+    },
+    "32082": {
+        "_id": 32082,
+        "Name": "작두 춤KR0H",
+        "Desc": "<b><color style='color:#80C0FF;'>[b]2102[a]<color style='color:#80C0FFFF'>물 원소 피해</color></color></b>를 <b>3</b>pt 준다.",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_HYDRO": 3
+        },
+        "SP": 1,
+        "C": []
+    },
+    "32083": {
+        "_id": 32083,
+        "Name": "회오리치는 검무KR0H",
+        "Desc": "<b><color style='color:#80C0FF;'>[b]2102[a]<color style='color:#80C0FFFF'>물 원소 피해</color></color></b>를 <b>5</b>pt 준다.",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_HYDRO": 3,
+            "GCG_COST_ENERGY": 2
+        },
+        "SP": 0,
+        "C": []
+    },
+    "32084": {
+        "_id": 32084,
+        "Name": "지원 부대 · 우시아",
+        "Desc": "[패시브] 전투 시작 시, 초기에 <color style='color:#FFFFFFFF'>장치 · 구역 경비 타입 · 우시아KR0M</color>를 생성한다KR0H",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": [
+            132081
+        ]
+    },
+    "32085": {
+        "_id": 32085,
+        "Name": "에너지원 특성 · 우시아",
+        "Desc": "<color style='color:#FFFFFFFF'>「[b]3505[a]아르케의 힘: 프뉴마」 성질을 가진 캐릭터에게 피해를 받은 후:</color> 이 캐릭터가 <color style='color:#FFFFFFFF'>「에너지 상실 형태」</color>로 전환되고 이번 턴이 종료되기 전까지 <color style='color:#FFFFFFFF'>스킬을 사용할 수 없다</color>.",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
         "SP": 0,
         "C": []
     },
@@ -6531,6 +7726,113 @@ var _skills = {
             134091
         ]
     },
+    "34101": {
+        "_id": 34101,
+        "Name": "지팡이 때리기",
+        "Desc": "<b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>물리 피해</color></color></b>를 <b>1</b>pt 준다.",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_VOID": 2
+        },
+        "SP": 1,
+        "C": []
+    },
+    "34102": {
+        "_id": 34102,
+        "Name": "우레 토템",
+        "Desc": "<b><color style='color:#FFACFF;'>[b]2104[a]<color style='color:#FFACFFFF'>번개 원소 피해</color></color></b>를 <b>2</b>pt 주고 상대 필드에 <color style='color:#FFFFFFFF'>번개 소환 지팡이</color>을 생성한다.",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_ELECTRO": 3
+        },
+        "SP": 1,
+        "C": [
+            134101
+        ]
+    },
+    "34103": {
+        "_id": 34103,
+        "Name": "낙뢰술",
+        "Desc": "<b><color style='color:#FFACFF;'>[b]2104[a]<color style='color:#FFACFFFF'>번개 원소 피해</color></color></b>를 <b>5</b>pt 준다.",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_ELECTRO": 3,
+            "GCG_COST_ENERGY": 2
+        },
+        "SP": 0,
+        "C": []
+    },
+    "34111": {
+        "_id": 34111,
+        "Name": "찌르기 공격KR0H",
+        "Desc": "<b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>물리 피해</color></color></b>를 <b>2</b>pt 준다.",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_ELECTRO": 1,
+            "GCG_COST_DICE_VOID": 2
+        },
+        "SP": 1,
+        "C": []
+    },
+    "34112": {
+        "_id": 34112,
+        "Name": "천둥벼락의 습격KR0H",
+        "Desc": "<b><color style='color:#FFACFF;'>[b]2104[a]<color style='color:#FFACFFFF'>번개 원소 피해</color></color></b>를 <b>3</b>pt 준다.",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_ELECTRO": 3
+        },
+        "SP": 1,
+        "C": []
+    },
+    "34113": {
+        "_id": 34113,
+        "Name": "질주하는 번개 공격KR0H",
+        "Desc": "<b><color style='color:#FFACFF;'>[b]2104[a]<color style='color:#FFACFFFF'>번개 원소 피해</color></color></b>를 <b>5</b>pt 준다.",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_ELECTRO": 3,
+            "GCG_COST_ENERGY": 2
+        },
+        "SP": 0,
+        "C": []
+    },
+    "34114": {
+        "_id": 34114,
+        "Name": "지원 부대 · 프뉴마",
+        "Desc": "[패시브] 전투 시작 시, 초기에 <color style='color:#FFFFFFFF'>장치 · 구역 경비 타입 · 프뉴마KR0M</color>를 생성한다KR0H",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": [
+            134111
+        ]
+    },
+    "34115": {
+        "_id": 34115,
+        "Name": "에너지원 특성 · 프뉴마",
+        "Desc": "<color style='color:#FFFFFFFF'>「[b]3504[a]아르케의 힘: 우시아」 성질을 가진 캐릭터에게 피해를 받은 후:</color> 이 캐릭터가 <color style='color:#FFFFFFFF'>「에너지 상실 형태」</color>로 전환되고 이번 턴이 종료되기 전까지 <color style='color:#FFFFFFFF'>스킬을 사용할 수 없다</color>.",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": []
+    },
     "35011": {
         "_id": 35011,
         "Name": "지팡이 공격",
@@ -7186,375 +8488,6 @@ var _skills = {
         "Cost": {},
         "SP": 0,
         "C": []
-    },
-    "14111": {
-        "_id": 14111,
-        "Name": "시노부류 비인참",
-        "Desc": "__KEY__ELEMENT를 __KEY__DAMAGEpt 준다.",
-        "Tag": [
-            "GCG_SKILL_TAG_A"
-        ],
-        "Cost": {
-            "GCG_COST_DICE_ELECTRO": 1,
-            "GCG_COST_DICE_VOID": 2
-        },
-        "SP": 1,
-        "C": []
-    },
-    "14112": {
-        "_id": 14112,
-        "Name": "제액의 뇌초지륜",
-        "Desc": "<color style='color:#FFFFFFFF'>제액의 륜</color>을 생성한다. 본 캐릭터의 HP가 6pt 이상일 경우 자신에게 <color style='color:#FFFFFFFF'>관통 피해</color>를 2pt 준다.",
-        "Tag": [
-            "GCG_SKILL_TAG_E"
-        ],
-        "Cost": {
-            "GCG_COST_DICE_ELECTRO": 3
-        },
-        "SP": 1,
-        "C": [
-            114111
-        ]
-    },
-    "14113": {
-        "_id": 14113,
-        "Name": "교에 나루카미 카리야마 의식",
-        "Desc": "__KEY__ELEMENT를 __KEY__DAMAGEpt 주고 본 캐릭터의 HP를 2pt 치유한다.",
-        "Tag": [
-            "GCG_SKILL_TAG_Q"
-        ],
-        "Cost": {
-            "GCG_COST_DICE_ELECTRO": 3,
-            "GCG_COST_ENERGY": 2
-        },
-        "SP": 0,
-        "C": []
-    },
-    "15091": {
-        "_id": 15091,
-        "Name": "회전 궁술",
-        "Desc": "__KEY__ELEMENT를 __KEY__DAMAGEpt 준다.",
-        "Tag": [
-            "GCG_SKILL_TAG_A"
-        ],
-        "Cost": {
-            "GCG_COST_DICE_ANEMO": 1,
-            "GCG_COST_DICE_VOID": 2
-        },
-        "SP": 1,
-        "C": []
-    },
-    "15092": {
-        "_id": 15092,
-        "Name": "번뇌를 날리는 바람",
-        "Desc": "__KEY__ELEMENT를 __KEY__DAMAGEpt 주고 본 캐릭터에게 <color style='color:#FFFFFFFF'>질풍 시현</color>을 부착한다.",
-        "Tag": [
-            "GCG_SKILL_TAG_E"
-        ],
-        "Cost": {
-            "GCG_COST_DICE_ANEMO": 3
-        },
-        "SP": 1,
-        "C": [
-            115091
-        ]
-    },
-    "15093": {
-        "_id": 15093,
-        "Name": "바람의 비밀 통로",
-        "Desc": "__KEY__ELEMENT를 __KEY__DAMAGEpt 주고 <color style='color:#FFFFFFFF'>빛나는 다방면체</color>를 소환한다.",
-        "Tag": [
-            "GCG_SKILL_TAG_Q"
-        ],
-        "Cost": {
-            "GCG_COST_DICE_ANEMO": 3,
-            "GCG_COST_ENERGY": 2
-        },
-        "SP": 0,
-        "C": [
-            115093
-        ]
-    },
-    "22031": {
-        "_id": 22031,
-        "Name": "파도 칼날 베기",
-        "Desc": "__KEY__ELEMENT를 __KEY__DAMAGEpt 준다.",
-        "Tag": [
-            "GCG_SKILL_TAG_A"
-        ],
-        "Cost": {
-            "GCG_COST_DICE_HYDRO": 1,
-            "GCG_COST_DICE_VOID": 2
-        },
-        "SP": 1,
-        "C": []
-    },
-    "22032": {
-        "_id": 22032,
-        "Name": "소용돌이 칼날",
-        "Desc": "__KEY__ELEMENT를 __KEY__DAMAGEpt 주고 <color style='color:#FFFFFFFF'>회전 물결 칼날</color>의 <color style='color:#FFFFFFFF'>스킬 준비</color>를 한다.",
-        "Tag": [
-            "GCG_SKILL_TAG_E"
-        ],
-        "Cost": {
-            "GCG_COST_DICE_HYDRO": 3
-        },
-        "SP": 1,
-        "C": []
-    },
-    "22033": {
-        "_id": 22033,
-        "Name": "진동하는 격류",
-        "Desc": "__KEY__ELEMENT를 __KEY__DAMAGEpt 주고 상대방 필드에 <color style='color:#FFFFFFFF'>암류의 저주</color>를 생성한다.",
-        "Tag": [
-            "GCG_SKILL_TAG_Q"
-        ],
-        "Cost": {
-            "GCG_COST_DICE_HYDRO": 3,
-            "GCG_COST_ENERGY": 2
-        },
-        "SP": 0,
-        "C": [
-            122033
-        ]
-    },
-    "22034": {
-        "_id": 22034,
-        "Name": "물의 신생",
-        "Desc": "[패시브] 전투 시작 시, 시작부터 <color style='color:#FFFFFFFF'>물의 신생</color>이 부착된다.",
-        "Tag": [
-            "GCG_SKILL_TAG_PASSIVE"
-        ],
-        "Cost": {},
-        "SP": 0,
-        "C": [
-            122031
-        ]
-    },
-    "22035": {
-        "_id": 22035,
-        "Name": "회전 물결 칼날",
-        "Desc": "__KEY__ELEMENT를 __KEY__DAMAGEpt 준다.",
-        "Tag": [
-            "GCG_SKILL_TAG_E"
-        ],
-        "Cost": {
-            "GCG_COST_DICE_HYDRO": 3
-        },
-        "SP": 0,
-        "C": []
-    },
-    "22036": {
-        "_id": 22036,
-        "Name": "격류 보호막",
-        "Desc": "[패시브] 본 캐릭터가 <color style='color:#FFFFFFFF'>물의 신생</color>을 발동할 때 해당 캐릭터에게 <color style='color:#FFFFFFFF'>솟구치는 보호막</color>이 부착된다.",
-        "Tag": [
-            "GCG_SKILL_TAG_PASSIVE"
-        ],
-        "Cost": {},
-        "SP": 0,
-        "C": [
-            122031,
-            122035
-        ]
-    },
-    "22037": {
-        "_id": 22037,
-        "Name": "보호막 파괴",
-        "Desc": "",
-        "Tag": [
-            "GCG_SKILL_TAG_PASSIVE"
-        ],
-        "Cost": {},
-        "SP": 0,
-        "C": []
-    },
-    "22038": {
-        "_id": 22038,
-        "Name": "물의 신생",
-        "Desc": "",
-        "Tag": [
-            "GCG_SKILL_TAG_PASSIVE"
-        ],
-        "Cost": {},
-        "SP": 0,
-        "C": []
-    },
-    "23027": {
-        "_id": 23027,
-        "Name": "심연 불꽃의 가호",
-        "Desc": "",
-        "Tag": [
-            "GCG_SKILL_TAG_PASSIVE"
-        ],
-        "Cost": {},
-        "SP": 0,
-        "C": []
-    },
-    "23028": {
-        "_id": 23028,
-        "Name": "불의 신생",
-        "Desc": "",
-        "Tag": [
-            "GCG_SKILL_TAG_PASSIVE"
-        ],
-        "Cost": {},
-        "SP": 0,
-        "C": []
-    },
-    "23041": {
-        "_id": 23041,
-        "Name": "집게 파쇄격",
-        "Desc": "__KEY__ELEMENT를 __KEY__DAMAGEpt 준다.",
-        "Tag": [
-            "GCG_SKILL_TAG_A"
-        ],
-        "Cost": {
-            "GCG_COST_DICE_PYRO": 1,
-            "GCG_COST_DICE_VOID": 2
-        },
-        "SP": 1,
-        "C": []
-    },
-    "23042": {
-        "_id": 23042,
-        "Name": "용암 불꽃",
-        "Desc": "__KEY__ELEMENT를 __KEY__DAMAGEpt 준다. 본 캐릭터에게 <color style='color:#FFFFFFFF'>중갑 게딱지</color>가 7스택 이상 부착된 경우, 이번 피해+1pt<br>이후 본 캐릭터에게 <color style='color:#FFFFFFFF'>중갑 게딱지</color>를 2스택 부착한다.",
-        "Tag": [
-            "GCG_SKILL_TAG_E"
-        ],
-        "Cost": {
-            "GCG_COST_DICE_PYRO": 3
-        },
-        "SP": 1,
-        "C": [
-            123041
-        ]
-    },
-    "23043": {
-        "_id": 23043,
-        "Name": "적진 포격",
-        "Desc": "본 캐릭터가 <color style='color:#FFFFFFFF'>용암 폭발</color>의 <color style='color:#FFFFFFFF'>스킬 준비</color>를 한다.",
-        "Tag": [
-            "GCG_SKILL_TAG_Q"
-        ],
-        "Cost": {
-            "GCG_COST_DICE_PYRO": 3,
-            "GCG_COST_ENERGY": 2
-        },
-        "SP": 0,
-        "C": []
-    },
-    "23044": {
-        "_id": 23044,
-        "Name": "제왕의 갑주",
-        "Desc": "[패시브] <color style='color:#FFFFFFFF'>전투 시작 시:</color> 시작부터 <color style='color:#FFFFFFFF'>중갑 게딱지</color> 5스택을 부착한다.<br><color style='color:#FFFFFFFF'>아군이 임의의 행동 후:</color> 아군 필드에 중갑 게딱지 이외의 [b]4007[a]<color style='color:#FFFFFFFF'>보호막</color> 상태 또는 [b]4007[a]<color style='color:#FFFFFFFF'>보호막</color> 출전 상태가 있을 경우 이를 전부 제거하고, 1개 제거할 때마다 캐릭터에게 <color style='color:#FFFFFFFF'>중갑 게딱지</color>를 2스택 부착한다.",
-        "Tag": [
-            "GCG_SKILL_TAG_PASSIVE"
-        ],
-        "Cost": {},
-        "SP": 0,
-        "C": [
-            123041
-        ]
-    },
-    "23046": {
-        "_id": 23046,
-        "Name": "용암 폭발",
-        "Desc": "(1차례 행동 준비 필요)<br>__KEY__ELEMENT를 __KEY__DAMAGEpt 주고 상대의 모든 대기 캐릭터에게 <color style='color:#FFFFFFFF'>관통 피해</color>를 2pt 준다. 본 캐릭터가 보유한 <color style='color:#FFFFFFFF'>중갑 게딱지</color> 2스택마다 이 스킬이 주는 [b]2103[a]<color style='color:#FF9999FF'>불 원소 피해</color>+1pt",
-        "Tag": [
-            "GCG_SKILL_TAG_Q"
-        ],
-        "Cost": {},
-        "SP": 0,
-        "C": [
-            123041
-        ]
-    },
-    "23047": {
-        "_id": 23047,
-        "Name": "제왕의 갑주",
-        "Desc": "",
-        "Tag": [
-            "GCG_SKILL_TAG_PASSIVE"
-        ],
-        "Cost": {},
-        "SP": 0,
-        "C": []
-    },
-    "23048": {
-        "_id": 23048,
-        "Name": "적진 포격",
-        "Desc": "본 캐릭터에게 <color style='color:#FFFFFFFF'>중갑 게딱지</color>을 3스택 부착하고 <color style='color:#FFFFFFFF'>용암 폭발</color>의 <color style='color:#FFFFFFFF'>스킬 준비</color>를 한다.",
-        "Tag": [
-            "GCG_SKILL_TAG_Q"
-        ],
-        "Cost": {
-            "GCG_COST_DICE_PYRO": 3,
-            "GCG_COST_ENERGY": 2
-        },
-        "SP": 0,
-        "C": [
-            123041
-        ]
-    },
-    "23049": {
-        "_id": 23049,
-        "Name": "적진 포격",
-        "Desc": "본 캐릭터에게 <color style='color:#FFFFFFFF'>중갑 게딱지</color>을 6스택 부착하고 <color style='color:#FFFFFFFF'>용암 폭발</color>의 <color style='color:#FFFFFFFF'>스킬 준비</color>를 한다.",
-        "Tag": [
-            "GCG_SKILL_TAG_Q"
-        ],
-        "Cost": {
-            "GCG_COST_DICE_PYRO": 3,
-            "GCG_COST_ENERGY": 2
-        },
-        "SP": 0,
-        "C": [
-            123041
-        ]
-    },
-    "34101": {
-        "_id": 34101,
-        "Name": "지팡이 때리기",
-        "Desc": "__KEY__ELEMENT를 __KEY__DAMAGEpt 준다.",
-        "Tag": [
-            "GCG_SKILL_TAG_A"
-        ],
-        "Cost": {
-            "GCG_COST_DICE_VOID": 2
-        },
-        "SP": 1,
-        "C": []
-    },
-    "34102": {
-        "_id": 34102,
-        "Name": "우레 토템",
-        "Desc": "__KEY__ELEMENT를 __KEY__DAMAGEpt 주고 상대 필드에 <color style='color:#FFFFFFFF'>번개 소환 지팡이</color>을 생성한다.",
-        "Tag": [
-            "GCG_SKILL_TAG_E"
-        ],
-        "Cost": {
-            "GCG_COST_DICE_ELECTRO": 3
-        },
-        "SP": 1,
-        "C": [
-            134101
-        ]
-    },
-    "34103": {
-        "_id": 34103,
-        "Name": "낙뢰술",
-        "Desc": "__KEY__ELEMENT를 __KEY__DAMAGEpt 준다.",
-        "Tag": [
-            "GCG_SKILL_TAG_Q"
-        ],
-        "Cost": {
-            "GCG_COST_DICE_ELECTRO": 3,
-            "GCG_COST_ENERGY": 2
-        },
-        "SP": 0,
-        "C": []
     }
 }
 
@@ -7663,7 +8596,7 @@ var _ref = {
     "111062": {
         "_id": 111062,
         "Name": "빛의 검",
-        "Desc": "<color style='color:#FFFFFFFF'>유라가 「일반 공격」 또는 「원소전투 스킬」 사용 시:</color> 해당 카드에 「에너지 스택」을 2pt 누적한다. 단, 유라는 원소 에너지를 획득하지 않는다.<br><color style='color:#FFFFFFFF'>종료 단계:</color> 이 카드를 버리고 [b]2100[a]<color style='color:#FFFFFFFF'>물리 피해</color>를 3pt 준다. 「에너지 스택」 1pt마다 이번 피해+1pt<br>(해당 카드 「<color style='color:#FFFFFFFF'>사용 가능 횟수</color>」에 영향을 주는 효과는 「<color style='color:#FFFFFFFF'>에너지 스택</color>」에 반영됨)",
+        "Desc": "<color style='color:#FFFFFFFF'>유라가 「일반 공격」 또는 「원소전투 스킬」 사용 시:</color> 해당 카드에 <color style='color:#FFFFFFFF'>「에너지 스택」</color>을 2pt 누적한다. 단, 유라는 원소 에너지를 획득하지 않는다.<br><color style='color:#FFFFFFFF'>종료 단계:</color> 이 카드를 버리고 [b]2100[a]<color style='color:#FFFFFFFF'>물리 피해</color>를 3pt 준다. <color style='color:#FFFFFFFF'>「에너지 스택」</color> 1pt마다 이번 피해+1pt<br>(해당 카드 「<color style='color:#FFFFFFFF'>사용 가능 횟수</color>」에 영향을 주는 효과는 <color style='color:#FFFFFFFF'>「에너지 스택」</color>에 반영됨)KR0M",
         "Tag": [],
         "Cost": {}
     },
@@ -7729,6 +8662,20 @@ var _ref = {
         "_id": 111102,
         "Name": "취재 현장",
         "Desc": "<color style='color:#FFFFFFFF'>종료 단계:</color> [b]2101[a]<color style='color:#99FFFFFF'>얼음 원소 피해</color>를 1pt 주고 아군 출전 캐릭터의 HP를 1pt 치유한다.<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>사용 가능 횟수</color>: 2</color>",
+        "Tag": [],
+        "Cost": {}
+    },
+    "111111": {
+        "_id": 111111,
+        "Name": "혹한의 징벌",
+        "Desc": "<color style='color:#FFFFFFFF'>캐릭터가 일반 공격 시:</color> 캐릭터의 HP가 6 이상이면 해당 스킬의 [b]1101[a]<color style='color:#99FFFFFF'>얼음 원소</color> 소모 개수-1, 피해+2pt, 자신에게 <color style='color:#FFFFFFFF'>관통 피해</color>를 1pt 준다.<br>캐릭터의 HP가 5 이하이면 피해+1pt, 해당 스킬 결산 후 캐릭터 HP를 2pt 치유한다.<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>사용 가능 횟수</color>: 2</color>KR0M",
+        "Tag": [],
+        "Cost": {}
+    },
+    "111112": {
+        "_id": 111112,
+        "Name": "남겨진 위엄의 얼음 기둥KR0M",
+        "Desc": "<color style='color:#FFFFFFFF'>아군이 행동하기 전:</color> [b]2101[a]<color style='color:#99FFFFFF'>얼음 원소 피해</color>를 2pt 준다.<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>사용 가능 횟수</color>: 1</color>",
         "Tag": [],
         "Cost": {}
     },
@@ -7874,6 +8821,35 @@ var _ref = {
         "Tag": [],
         "Cost": {}
     },
+    "112111": {
+        "_id": 112111,
+        "Name": "살롱 멤버",
+        "Desc": "<color style='color:#FFFFFFFF'>종료 단계:</color> [b]2102[a]<color style='color:#80C0FFFF'>물 원소 피해</color>를 1pt 준다. 아군에 HP가 6 이상인 캐릭터가 존재할 경우 피해를 가장 적게 받은 아군 캐릭터 1명에게 <color style='color:#FFFFFFFF'>관통 피해</color>를 1pt 주고, 다시 [b]2102[a]<color style='color:#80C0FFFF'>물 원소 피해</color>를 1pt 준다.<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>사용 가능 횟수</color>: 2</color>(중첩 가능, 최대 중첩수: 4회)KR0H",
+        "Tag": [],
+        "Cost": {}
+    },
+    "112112": {
+        "_id": 112112,
+        "Name": "물들의 가수",
+        "Desc": "<color style='color:#FFFFFFFF'>종료 단계: </color>모든 아군 캐릭터의 HP를 1pt 치유한다. 아군에 HP가 5 이하인 캐릭터가 존재할 경우 피해를 가장 많이 받은 캐릭터의 HP를 1pt 치유한다.<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>사용 가능 횟수</color>: 2</color>(중첩 가능, 최대 중첩수: 4회)KR0H",
+        "Tag": [],
+        "Cost": {}
+    },
+    "112113": {
+        "_id": 112113,
+        "Name": "성과 속",
+        "Desc": "「[b]3504[a]아르케의 힘: 우시아」와 「[b]3505[a]아르케의 힘: 프뉴마」 중에 푸리나의 형태를 전환한다.<br>아군 필드에 <color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>살롱 멤버</color></color> 또는 <color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>물들의 가수</color></color>이 있을 경우 형태를 전환한다.KR0M",
+        "Tag": [],
+        "Cost": {},
+        "Ref": 3
+    },
+    "112114": {
+        "_id": 112114,
+        "Name": "열광의 도가니",
+        "Desc": "<color style='color:#FFFFFFFF'>아군 출전 캐릭터가 피해 또는 치유를 받은 후:</color> <color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>광란도</color></color>가 1pt 중첩된다.<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>지속 턴</color>:2</color>KR0H",
+        "Tag": [],
+        "Cost": {}
+    },
     "113011": {
         "_id": 113011,
         "Name": "불 원소 부여",
@@ -7995,6 +8971,22 @@ var _ref = {
         "Tag": [],
         "Cost": {}
     },
+    "113121": {
+        "_id": 113121,
+        "Name": "열정의 보호막KR0H",
+        "Desc": "아군 출전 캐릭터에게 <color style='color:#FFFFFFFF'>[b]4007[a]<color style='color:#FFFFFFFF'>보호막</color>을 2pt</color> 제공한다.",
+        "Tag": [
+            "GCG_TAG_SHEILD"
+        ],
+        "Cost": {}
+    },
+    "113123": {
+        "_id": 113123,
+        "Name": "불의 기운KR0H",
+        "Desc": "<color style='color:#FFFFFFFF'>아군이 종료를 선언했을 때:</color> 아군 핸드 카드가 1장 이하일 경우 [b]2103[a]<color style='color:#FF9999FF'>불 원소 피해</color>+1pt.<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>사용 가능 횟수</color>:2</color>KR0H",
+        "Tag": [],
+        "Cost": {}
+    },
     "114011": {
         "_id": 114011,
         "Name": "오즈",
@@ -8012,7 +9004,7 @@ var _ref = {
     "114031": {
         "_id": 114031,
         "Name": "뇌설",
-        "Desc": "<color style='color:#FFFFFFFF'>전투 행동</color>: 각청을 필드로 교체하고 성신 회귀를 즉시 발동한다. 해당 성신 회귀는 각청에게 <color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>번개 원소 부여</color></color> 효과를 주지만 뇌설을 재생성하지 않는다.<br>(각청이 성신 회귀를 사용 시, 만약 핸드에 이 카드가 있으면 뇌설을 재생성하지 않고 카드를 버린다. 또한 각청에게 <color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>번개 원소 부여</color></color> 효과를 준다)",
+        "Desc": "<color style='color:#FFFFFFFF'>전투 행동</color>: 각청을 필드로 교체하고 성신 회귀를 즉시 발동한다. 이번 성신 회귀는 각청에게 <color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>번개 원소 부여</color></color> 효과를 주지만 뇌설을 재생성하지 않는다.<br>(각청이 성신 회귀를 사용 시, 만약 핸드에 이 카드가 있으면 뇌설을 재생성하지 않고 해당 카드를 <color style='color:#FFFFFFFF'>버리기</color>KR0H하고 각청에게 <color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>번개 원소 부여</color></color> 효과를 준다)KR0M",
         "Tag": [
             "GCG_TAG_TALENT",
             "GCG_TAG_SLOWLY"
@@ -8083,7 +9075,7 @@ var _ref = {
     "114072": {
         "_id": 114072,
         "Name": "염원이 깃든 백안지륜",
-        "Desc": "<color style='color:#FFFFFFFF'>다른 아군 캐릭터가 「원소폭발」 사용 후:</color> 「원력」이 1pt 누적된다. (최대 3pt까지 누적)<br><color style='color:#FFFFFFFF'>부착 캐릭터가 오의 · 몽상진설 사용 시:</color> 모든 「원력」을 소모한다. 「원력」 1pt당 주는 피해가 1pt 증가한다.",
+        "Desc": "<color style='color:#FFFFFFFF'>다른 아군 캐릭터가 「원소폭발」 사용 후:</color> <color style='color:#FFFFFFFF'>「원력」</color>이 1pt 누적된다. (최대 3pt까지 누적)<br><color style='color:#FFFFFFFF'>부착 캐릭터가 오의 · 몽상진설 사용 시:</color> 모든 <color style='color:#FFFFFFFF'>「원력」</color>을 소모한다. <color style='color:#FFFFFFFF'>「원력」</color> 1pt당 주는 피해가 1pt 증가한다.KR0M",
         "Tag": [],
         "Cost": {}
     },
@@ -8132,7 +9124,7 @@ var _ref = {
     "114111": {
         "_id": 114111,
         "Name": "제액의 륜",
-        "Desc": "<color style='color:#FFFFFFFF'>아군 캐릭터 교체 후:</color> [b]2104[a]<color style='color:#FFACFFFF'>번개 원소 피해</color>를 1pt 주고 피해를 가장 많이 받은 아군 캐릭터의 HP를 1pt 치유한다. (턴당 1회)<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>사용 가능 횟수</color>: 3</color>",
+        "Desc": "<color style='color:#FFFFFFFF'>아군 캐릭터 교체 후:</color> [b]2104[a]<color style='color:#FFACFFFF'>번개 원소 피해</color>를 1pt 주고 아군 출전 캐릭터의 HP를 1pt 치유한다. (턴당 1회)<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>사용 가능 횟수</color>: 3</color>",
         "Tag": [],
         "Cost": {}
     },
@@ -8317,6 +9309,22 @@ var _ref = {
         "Tag": [],
         "Cost": {}
     },
+    "116071": {
+        "_id": 116071,
+        "Name": "소용돌이 구름 보호막KR0H",
+        "Desc": "스킬 준비 기간: [b]4007[a]<color style='color:#FFFFFFFF'>보호막</color>을 2pt 제공해 부착 캐릭터를 보호한다.KR0M",
+        "Tag": [
+            "GCG_TAG_SHEILD"
+        ],
+        "Cost": {}
+    },
+    "116073": {
+        "_id": 116073,
+        "Name": "비운의 깃발",
+        "Desc": "아군 캐릭터가 일반 공격 시: 주는 피해+1pt<br>아군 핸드 카드가 1장 이하일 경우 해당 스킬의 원소 주사위 소모 개수-1<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>사용 가능 횟수</color>: 1</color>(중첩 가능, 최대 4회 중첩)KR0M",
+        "Tag": [],
+        "Cost": {}
+    },
     "117011": {
         "_id": 117011,
         "Name": "콜린엔바",
@@ -8409,6 +9417,20 @@ var _ref = {
         "_id": 117073,
         "Name": "카다멈 열매",
         "Desc": "<color style='color:#FFFFFFFF'>소속 진영이 행동 카드 2장 사용 후: </color>소속 진영의 출전 캐릭터에게 [b]2107[a]<color style='color:#7EC236FF'>풀 원소 피해</color>를 1pt 준다.<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>사용 가능 횟수</color>: 2</color>",
+        "Tag": [],
+        "Cost": {}
+    },
+    "117081": {
+        "_id": 117081,
+        "Name": "메흐락의 도움KR0H",
+        "Desc": "캐릭터가 「일반 공격」으로 주는 피해+1pt, 주는 [b]2100[a]<color style='color:#FFFFFFFF'>물리 피해</color>가 [b]2107[a]<color style='color:#7EC236FF'>풀 원소 피해</color>로 전환된다.<br><color style='color:#FFFFFFFF'>캐릭터가 일반 공격 후: </color><color style='color:#FFFFFFFF'>폭발 스캔</color>KR0H를 생성한다.<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>지속 턴</color>: 2</color>KR0M",
+        "Tag": [],
+        "Cost": {}
+    },
+    "117082": {
+        "_id": 117082,
+        "Name": "폭발 스캔KR0M",
+        "Desc": "<color style='color:#FFFFFFFF'>양측 플레이어가 행동을 선택하기 전:</color> 아군 필드에 풀 원핵 또는 풍요의 핵이 존재하는 경우, 해당 카드의 <color style='color:#FFFFFFFF'>사용 가능 횟수</color>-1 및 아군 카드 덱 상단의 카드 1장에 <color style='color:#FFFFFFFF'>버리기</color>KR0H 적용한다. 그 후, 해당 <color style='color:#FFFFFFFF'>버리기</color>KR0H 카드의 원소 주사위 코스트+1의 [b]2107[a]<color style='color:#7EC236FF'>풀 원소 피해</color>를 준다.<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>사용 가능 횟수</color>: 1</color>(중첩 가능, 최대 중첩수: 3회)KR0LKR0M",
         "Tag": [],
         "Cost": {}
     },
@@ -8530,6 +9552,27 @@ var _ref = {
         "_id": 122035,
         "Name": "솟구치는 보호막",
         "Desc": "부착 캐릭터는 <color style='color:#FFFFFFFF'>모든 피해에 면역</color>된다.<br>해당 상태는 <color style='color:#80C0FFFF'>물 원소 부착</color>을 2회 제공한다(원소 반응으로 소모 가능): 소진된 후 해당 효과는 제거되며, 부착 캐릭터는 <color style='color:#FFFFFFFF'>스킬을 사용할 수 없다</color>. 또한 종료 단계에 <color style='color:#FFFFFFFF'>관통 피해</color>를 6pt 받는다.",
+        "Tag": [],
+        "Cost": {}
+    },
+    "122041": {
+        "_id": 122041,
+        "Name": "심비의 영역KR0M",
+        "Desc": "아군의 <color style='color:#FFFFFFFF'>버리기</color>KR0H 또는 <color style='color:#FFFFFFFF'>조정</color>KR0H 카드가 삼켜집니다.<br>카드를 3장 삼킬 때마다 별을 삼킨 고래가 추가로 최대 HP를 1pt 획득하며, 원소 주사위 코스트가 같은 카드가 있을 경우 추가로 1pt 획득합니다. 만약 3장이 모두 같은 카드일 경우, 추가로 1pt를 획득합니다KR0M",
+        "Tag": [],
+        "Cost": {}
+    },
+    "122042": {
+        "_id": 122042,
+        "Name": "기이한 몸KR0M",
+        "Desc": "스택당 <color style='color:#FFFFFFFF'>별을 삼킨 고래</color>에게 최대 HP 1pt를 제공한다KR0H",
+        "Tag": [],
+        "Cost": {}
+    },
+    "122043": {
+        "_id": 122043,
+        "Name": "검은 환영KR0M",
+        "Desc": "<color style='color:#FFFFFFFF'>필드 입장 시: </color>아군이 삼킨 카드 중에서 원소 주사위 코스트가 가장 높은 카드의 「공격력」을 획득하고 해당 코스트와 동일한 <color style='color:#FFFFFFFF'>사용 가능 횟수</color>를 획득한다.<br><color style='color:#FFFFFFFF'>종료 단계 및 아군이 종료 선언 시: </color>해당 카드의 「공격력」의 [b]2104[a]<color style='color:#FFACFFFF'>번개 원소 피해</color>를 준다.<br><color style='color:#FFFFFFFF'>아군 출전 캐릭터가 피해를 받을 시: </color>만약 해당 카드의 <color style='color:#FFFFFFFF'>사용 가능 횟수</color>가 3 이상일 경우, 우선 <color style='color:#FFFFFFFF'>사용 가능 횟수</color>를 1회 소모해 피해를 1pt 상쇄한다. 피해 결산 후, 해당 카드의 <color style='color:#FFFFFFFF'>사용 가능 횟수</color>가 1 감소한다.KR0M",
         "Tag": [],
         "Cost": {}
     },
@@ -8691,6 +9734,21 @@ var _ref = {
         ],
         "Cost": {}
     },
+    "124051": {
+        "_id": 124051,
+        "Name": "성해 섭취 에너지 덩어리KR0M",
+        "Desc": "랜덤으로 <color style='color:#FFFFFFFF'>버리기</color>KR0H이 원소 주사위 코스트가 가장 높은 카드를 1장 사용하고 아군 출전 캐릭터 타입의 원소 주사위를 1개 생성한다. 아군 출전 캐릭터가 「[b]3506[a]성해 짐승」 캐릭터일 경우, 해당 캐릭터가 <color style='color:#FFFFFFFF'>[b]1110[a]원소 에너지</color>를 1pt 획득한다. (턴당 최대 1장 사용)KR0M",
+        "Tag": [],
+        "Cost": {},
+        "Ref": 3
+    },
+    "124052": {
+        "_id": 124052,
+        "Name": "뇌촘 함정KR0M",
+        "Desc": "<color style='color:#FFFFFFFF'>소속 진영의 캐릭터가 스킬 사용 후: </color>소속 진영의 출전 캐릭터에게 [b]2104[a]<color style='color:#FFACFFFF'>번개 원소 피해</color>를 2pt 준다.<br><color style='color:#FFFFFFFF'>사용 가능 횟수</color>: 초기 생성 시 버린 <color style='color:#FFFFFFFF'>성해 섭취 에너지 덩어리KR0M</color> 장수. (최대 중첩수: 3)KR0KKR0M",
+        "Tag": [],
+        "Cost": {}
+    },
     "125011": {
         "_id": 125011,
         "Name": "검의 그림자 · 고독한 바람",
@@ -8743,7 +9801,38 @@ var _ref = {
     "127011": {
         "_id": 127011,
         "Name": "활력 자극",
-        "Desc": "<color style='color:#FFFFFFFF'>본 캐릭터가 원소 피해를 주거나 피격된 후:</color> 「활력 자극」이 1스택 누적된다. (최대 중첩수: 3스택)<br><color style='color:#FFFFFFFF'>종료 단계:</color> 「활력 자극」이 최대 스택을 달성하면 스택이 전부 사라지며 캐릭터는 모든 원소 에너지를 잃는다.",
+        "Desc": "<color style='color:#FFFFFFFF'>본 캐릭터가 원소 피해를 주거나 피격된 후:</color> <color style='color:#FFFFFFFF'>「활력 자극」</color>이 1스택 누적된다. (최대 중첩수: 3스택)<br><color style='color:#FFFFFFFF'>종료 단계:</color> 만약 <color style='color:#FFFFFFFF'>「활력 자극」</color> 스택 수가 최대치에 도달했다면 스택이 전부 사라지며 캐릭터는 모든 원소 에너지를 잃는다.KR0M",
+        "Tag": [],
+        "Cost": {}
+    },
+    "127021": {
+        "_id": 127021,
+        "Name": "권속 소환KR0M",
+        "Desc": "<color style='color:#FFFFFFFF'>이 카드를 사용 또는 <color style='color:#FFFFFFFF'>버리기</color>KR0H 시:</color> 독립된 증식 생명체KR0M를 1개 소환한다KR0H",
+        "Tag": [],
+        "Cost": {
+            "GCG_COST_DICE_DENDRO": 2
+        },
+        "Ref": 3
+    },
+    "127022": {
+        "_id": 127022,
+        "Name": "증식 생명체KR0M",
+        "Desc": "<color style='color:#FFFFFFFF'>종료 단계:</color> [b]2107[a]<color style='color:#7EC236FF'>풀 원소 피해</color>를 1pt 준다.<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>사용 가능 횟수</color>: 1</color>KR0H",
+        "Tag": [],
+        "Cost": {}
+    },
+    "127026": {
+        "_id": 127026,
+        "Name": "오아시스의 양분KR0M",
+        "Desc": "<color style='color:#FFFFFFFF'>아군이 권속 소환KR0M를 사용 시:</color> 원소 주사위 소모 개수-1.<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>사용 가능 횟수</color>: 1</color>(3까지 중첩 가능)KR0H",
+        "Tag": [],
+        "Cost": {}
+    },
+    "127027": {
+        "_id": 127027,
+        "Name": "다시 타오르는 오아시스의 심장KR0H",
+        "Desc": "부착 캐릭터가 주는 피해+3. <color style='color:#FFFFFFFF'>부착 캐릭터가 스킬 발동 후:</color> 아군 필드의 <color style='color:#FFFFFFFF'>오아시스의 양분KR0M</color>을 제거한다. 1스택을 제거할 때마다 부착 캐릭터를 1pt 치유한다.KR0HKR0M",
         "Tag": [],
         "Cost": {}
     },
@@ -8751,6 +9840,20 @@ var _ref = {
         "_id": 130041,
         "Name": "유도폭탄",
         "Desc": "<color style='color:#FFFFFFFF'>소속 진영 캐릭터 교체 후:</color> 교체 후 출전한 캐릭터에게 [b]2100[a]<color style='color:#FFFFFFFF'>물리 피해</color>를 2pt 준다.<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>사용 가능 횟수</color>: 2</color>",
+        "Tag": [],
+        "Cost": {}
+    },
+    "130091": {
+        "_id": 130091,
+        "Name": "에너지 강화 · 우시아KR0M",
+        "Desc": "부착 캐릭터의 기체 강화 · 우시아이 적용되면, 아군 캐릭터가 주는 피해가 추가로 1pt 증가한다.KR0M",
+        "Tag": [],
+        "Cost": {}
+    },
+    "130101": {
+        "_id": 130101,
+        "Name": "SP 강화 · 프뉴마KR0M",
+        "Desc": "부착 캐릭터의 기체 복구 · 프뉴마 발동 시, 제공되는 치유량+1ptKR0M",
         "Tag": [],
         "Cost": {}
     },
@@ -8851,6 +9954,13 @@ var _ref = {
         ],
         "Cost": {}
     },
+    "132081": {
+        "_id": 132081,
+        "Name": "장치 · 구역 경비 타입 · 우시아KR0M",
+        "Desc": "<color style='color:#FFFFFFFF'>상대가 행동 카드 3장 사용 후: </color> [b]2101[a]<color style='color:#99FFFFFF'>얼음 원소 피해</color>를 1pt 준다.<br><color style='color:#FFFFFFFF'>「[b]3505[a]아르케의 힘: 프뉴마」를 가진 캐릭터에게 피해를 받은 후: </color> 해당 효과가 제거된다.KR0M",
+        "Tag": [],
+        "Cost": {}
+    },
     "133011": {
         "_id": 133011,
         "Name": "불 원소 보호막",
@@ -8947,7 +10057,7 @@ var _ref = {
     "134091": {
         "_id": 134091,
         "Name": "마력의 갈증",
-        "Desc": "[b]2104[a]<color style='color:#FFACFFFF'>번개 원소 피해</color>를 받은 후, 「마력의 갈증」이 1단계 중첩된다. (최대 2단계까지 중첩 가능)<br>「마력의 갈증」 2단계 보유 시, 캐릭터가 주는 [b]2104[a]<color style='color:#FFACFFFF'>번개 원소 피해</color>+1pt 및 받는 [b]2104[a]<color style='color:#FFACFFFF'>번개 원소 피해</color>+2pt",
+        "Desc": "[b]2104[a]<color style='color:#FFACFFFF'>번개 원소 피해</color>를 받은 후 <color style='color:#FFFFFFFF'>「마력의 갈증」</color>이 1단계 중첩된다. (최대 2단계까지 중첩 가능)<br><color style='color:#FFFFFFFF'>「마력의 갈증」</color> 2단계 보유 시, 캐릭터가 주는 [b]2104[a]<color style='color:#FFACFFFF'>번개 원소 피해</color>+1pt 및 받는 [b]2104[a]<color style='color:#FFACFFFF'>번개 원소 피해</color>+2ptKR0M",
         "Tag": [],
         "Cost": {}
     },
@@ -8955,6 +10065,13 @@ var _ref = {
         "_id": 134101,
         "Name": "번개 소환 지팡이",
         "Desc": "<color style='color:#FFFFFFFF'>소속 진영이 종료 선언 후: </color>소속 진영의 출전 캐릭터에게 [b]2104[a]<color style='color:#FFACFFFF'>번개 원소 피해</color>를 1pt 준다.<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>사용 가능 횟수</color>: 2</color>",
+        "Tag": [],
+        "Cost": {}
+    },
+    "134111": {
+        "_id": 134111,
+        "Name": "장치 · 구역 경비 타입 · 프뉴마KR0M",
+        "Desc": "<color style='color:#FFFFFFFF'>상대가 행동 카드 3장 사용 후: </color>[b]2102[a]<color style='color:#80C0FFFF'>물 원소 피해</color>를 1pt 준다.<br><color style='color:#FFFFFFFF'>「[b]3504[a]아르케의 힘: 우시아」를 가진 캐릭터에게 피해를 받은 후: </color>해당 효과가 제거된다.KR0M",
         "Tag": [],
         "Cost": {}
     },
@@ -8989,7 +10106,7 @@ var _ref = {
     "136022": {
         "_id": 136022,
         "Name": "마력의 갈증",
-        "Desc": "[b]2106[a]<color style='color:#FFE699FF'>바위 원소 피해</color>를 받은 후, 「마력의 갈증」이 1단계 중첩된다. (최대 2단계까지 중첩 가능)<br>2단계 「마력의 갈증」 보유 시, 캐릭터가 주는 [b]2106[a]<color style='color:#FFE699FF'>바위 원소 피해</color>+1pt, 받는 [b]2106[a]<color style='color:#FFE699FF'>바위 원소 피해</color>+2pt",
+        "Desc": "[b]2106[a]<color style='color:#FFE699FF'>바위 원소 피해</color>를 받은 후 <color style='color:#FFFFFFFF'>「마력의 갈증」</color>이 1단계 중첩된다. (최대 2단계까지 중첩 가능)<br>2단계 <color style='color:#FFFFFFFF'>「마력의 갈증」</color> 보유 시, 캐릭터가 주는 [b]2106[a]<color style='color:#FFE699FF'>바위 원소 피해</color>+1pt, 받는 [b]2106[a]<color style='color:#FFE699FF'>바위 원소 피해</color>+2ptKR0M",
         "Tag": [],
         "Cost": {}
     },
@@ -9179,6 +10296,20 @@ var _ref = {
         "Tag": [],
         "Cost": {}
     },
+    "402025": {
+        "_id": 402025,
+        "Name": "수수께끼 허약KR0M",
+        "Desc": "<color style='color:#FFFFFFFF'>소속 진영의 캐릭터가 스킬 사용 시:</color> 원소 주사위 1개를 추가로 소모한다.KR0M",
+        "Tag": [],
+        "Cost": {}
+    },
+    "402026": {
+        "_id": 402026,
+        "Name": "수수께끼 진화KR0M",
+        "Desc": "<color style='color:#FFFFFFFF'>소속 진영 캐릭터가 스킬 사용 시:</color> 원소 주사위 2개를 추가로 소모한다.KR0M",
+        "Tag": [],
+        "Cost": {}
+    },
     "403027": {
         "_id": 403027,
         "Name": "프뉴마 에너지 덩어리",
@@ -9263,6 +10394,14 @@ var _keyword = {
     "55": {
         "Name": "<color style='color:#FFFFFFFF'>기절</color>",
         "Desc": "<color style='color:#FFFFFFFF'>캐릭터 스킬 사용 불가</color> (턴 종료까지 지속)"
+    },
+    "56": {
+        "Name": "<color style='color:#FFFFFFFF'>버리기</color>KR0H",
+        "Desc": "通过行动牌或角色技能的效果，将行动牌从手牌或牌库中弃置。KR0H"
+    },
+    "57": {
+        "Name": "<color style='color:#FFFFFFFF'>조정</color>KR0H",
+        "Desc": "为了进行원소调和，而将行动牌从手牌中弃置。KR0H"
     },
     "100": {
         "Name": "[b]2100[a]<color style='color:#FFFFFFFF'>물리 피해</color>",
@@ -9512,9 +10651,37 @@ var _keyword = {
         "Name": "<color style='color:#FFFFFFFF'>아득한 뇌폭</color>",
         "Desc": "<color style='color:#FFFFFFFF'>종료 단계: </color>부착 캐릭터에게 <color style='color:#FFFFFFFF'>관통 피해</color>를 2pt 준다.<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>사용 가능 횟수</color>: 1</color>"
     },
+    "1026": {
+        "Name": "<color style='color:#FFFFFFFF'>삼켜진 욕망</color>KR0H",
+        "Desc": "카드를 3장 삼킬 때마다 별을 삼킨 고래가 최대 HP를 1pt 추가 획득한다. 이 카드 3장의 원소 주사위 코스트가 같을 경우 추가로 1pt를 획득한다KR0H"
+    },
+    "1027": {
+        "Name": "<color style='color:#FFFFFFFF'>별의 형태</color>KR0H",
+        "Desc": "스택당 별을 삼킨 고래가 최대 HP 추가+1KR0H"
+    },
     "1028": {
         "Name": "<color style='color:#FFFFFFFF'>모래와 꿈</color>",
         "Desc": "<color style='color:#FFFFFFFF'>캐릭터에게 「[b]3006[a]특성」 사용 또는 캐릭터가 스킬 사용 시:</color> 원소 주사위 소모 개수-3<br><color style='color:#FFFFFFFF'>사용 가능 횟수: 1</color>"
+    },
+    "1029": {
+        "Name": "<color style='color:#FFFFFFFF'>광란도</color>",
+        "Desc": "아군이 주는 피해+1.<br><color style='color:#FFFFFFFF'>사용 가능 횟수: 1</color>(중첩 가능, 제한 없음)"
+    },
+    "1030": {
+        "Name": "<color style='color:#FFFFFFFF'>만인의 주목</color>KR0H",
+        "Desc": "<color style='color:#FFFFFFFF'>캐릭터가 일반 공격 시:</color> 캐릭터가 주는 [b]2100[a]<color style='color:#FFFFFFFF'>물리 피해</color>가 [b]2102[a]<color style='color:#80C0FFFF'>물 원소 피해</color>로 바뀐다. 캐릭터가 「[b]3504[a]우시아」 상태인 경우 모든 아군 대기 캐릭터 치유+1pt. , 「[b]3505[a]우시아」 상태인 경우 피해+2 및 피해를 가장 적게 받은 아군 캐릭터 1명에게 관통 피해+1pt.<br><color style='color:#FFFFFFFF'>사용 가능 횟수: 1</color>"
+    },
+    "1031": {
+        "Name": "<color style='color:#FFFFFFFF'>살롱 멤버</color>",
+        "Desc": "<color style='color:#FFFFFFFF'>종료 단계:</color> [b]2102[a]<color style='color:#80C0FFFF'>물 원소 피해</color>를 1pt 준다. 아군에 HP가 6 이상인 캐릭터가 존재할 경우 피해를 가장 적게 받은 아군 캐릭터 1명에게 [b]2102[a]<color style='color:#80C0FFFF'>물 원소 피해</color>를 1pt 주고, 다시 <color style='color:#80C0FFFF'>물 원소 피해</color>를 1pt 준다.<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>사용 가능 횟수</color>: 2</color>(중첩 가능, 최대 중첩수: 4회)KR0H"
+    },
+    "1032": {
+        "Name": "<color style='color:#FFFFFFFF'>물들의 가수</color>",
+        "Desc": "<color style='color:#FFFFFFFF'>종료 단계: </color>모든 아군 캐릭터의 HP를 1pt 치유한다. 아군에 HP가 5 이하인 캐릭터가 존재할 경우 피해를 가장 많이 받은 캐릭터의 HP를 1pt 치유한다.<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>사용 가능 횟수</color>: 2</color>(중첩 가능, 최대 중첩수: 4회)KR0H"
+    },
+    "1033": {
+        "Name": "<color style='color:#FFFFFFFF'>폭발 스캔</color>KR0H",
+        "Desc": "<color style='color:#FFFFFFFF'>양측 플레이어는 행동을 선택하기 전:</color> 아군 필드에 풀 원핵 또는 풍요의 핵이 존재하는 경우 <color style='color:#FFFFFFFF'>사용 가능 횟수</color>가 1회 감소하고 아군 카드 덱에서 카드를 1장 폐기한다. 또한 폐기한 카드의 원소 주사위 코스트+1인 풀 원소 피해를 준다.<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>사용 가능 횟수</color>: 1</color>(3까지 중첩 가능)KR0H(수정필요)"
     },
     "2001": {
         "Name": "타로마루의 저금",
@@ -9527,6 +10694,10 @@ var _keyword = {
     "2003": {
         "Name": "해저 보물",
         "Desc": "코스트: 0[b]1108[a]<br>아군 출전 캐릭터의 HP를 1pt 치유하고, 랜덤으로 일반 원소 주사위를 1개 생성한다."
+    },
+    "2004": {
+        "Name": "금단의 지식",
+        "Desc": "코스트: 0[b]1108[a]<br>이 카드를 사용하여 원소 조정을 할 수 없으며 턴당 「금단의 지식」을 최대 1장만 사용할 수 있다.<br>아군 출전 캐릭터에게 관통 피해를 1pt 주고 카드를 1장 드로우한다KR0H"
     }
 }
 
@@ -9549,6 +10720,7 @@ var _tag = {
     "GCG_TAG_CAMP_MONSTER": "마물",
     "GCG_TAG_CAMP_KAIRAGI": "해란귀",
     "GCG_TAG_CAMP_EREMITE": "도금 여단",
+    "506": "성해 짐승",
     "GCG_TAG_WEAPON_NONE": "기타 무기",
     "GCG_TAG_WEAPON_CATALYST": "법구",
     "GCG_TAG_WEAPON_BOW": "활",

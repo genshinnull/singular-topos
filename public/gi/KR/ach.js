@@ -4,11 +4,15 @@ var _AchievementData = [
     {
         "_id": 0,
         "Data": {
-            "TotalNum": 1227,
+            "TotalNum": 1241,
             "Vers": [
                 {
                     "Name": "All",
                     "ID": ""
+                },
+                {
+                    "Name": "4.7",
+                    "ID": "4.7"
                 },
                 {
                     "Name": "4.6",
@@ -31,8 +35,8 @@ var _AchievementData = [
                     "ID": "4.2"
                 }
             ],
-            "TotalPrimo": 9350,
-            "TotalNumPre": 1189
+            "TotalPrimo": 9465,
+            "TotalNumPre": 1227
         }
     }
 ]
@@ -41,8 +45,8 @@ var _AchievementGroup = [
     {
         "_id": 0,
         "Name": "천지만물",
-        "Num": 660,
-        "Reward": 3765
+        "Num": 664,
+        "Reward": 3790
     },
     {
         "_id": 17,
@@ -337,6 +341,12 @@ var _AchievementGroup = [
         "Name": "고대 바다의 광시곡",
         "Num": 13,
         "Reward": 120
+    },
+    {
+        "_id": 50,
+        "Name": "현실 속 환상극·제1집KR0M",
+        "Num": 10,
+        "Reward": 90
     }
 ]
 
@@ -1498,6 +1508,46 @@ var _Achievement = [
         "Desc": "「언어 교류」 중 츄츄족과의 교류 성공하기",
         "Ver": "",
         "Hidden": false,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
+        "_id": 84320,
+        "Group": 0,
+        "Name": "???",
+        "Desc": "???",
+        "Ver": "4.7",
+        "Hidden": true,
+        "Reward": 10,
+        "Total": 1
+    },
+    {
+        "_id": 84319,
+        "Group": 0,
+        "Name": "???",
+        "Desc": "???",
+        "Ver": "4.7",
+        "Hidden": true,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
+        "_id": 84318,
+        "Group": 0,
+        "Name": "???",
+        "Desc": "???",
+        "Ver": "4.7",
+        "Hidden": true,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
+        "_id": 84317,
+        "Group": 0,
+        "Name": "???",
+        "Desc": "???",
+        "Ver": "4.7",
+        "Hidden": true,
         "Reward": 5,
         "Total": 1
     },
@@ -3209,6 +3259,106 @@ var _Achievement = [
         "Ver": "",
         "Hidden": true,
         "Reward": 20,
+        "Total": 1
+    },
+    {
+        "_id": 82212,
+        "Group": 50,
+        "Name": "첫 공연의 밤KR0M",
+        "Desc": "현실 속 환상극: 임의 난이도의 제8막 공연 완료하기KR0M",
+        "Ver": "4.7",
+        "Hidden": false,
+        "Reward": 20,
+        "Total": 1
+    },
+    {
+        "_id": 82211,
+        "Group": 50,
+        "Name": "첫 공연의 밤KR0M",
+        "Desc": "현실 속 환상극: 임의 난이도의 제6막 공연 완료하기KR0M",
+        "Ver": "4.7",
+        "Hidden": false,
+        "Reward": 10,
+        "Total": 1
+    },
+    {
+        "_id": 82210,
+        "Group": 50,
+        "Name": "첫 공연의 밤KR0M",
+        "Desc": "현실 속 환상극: 임의 난이도의 제3막 공연 완료하기KR0M",
+        "Ver": "4.7",
+        "Hidden": false,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
+        "_id": 82209,
+        "Group": 50,
+        "Name": "마법의 쓰임새KR0M",
+        "Desc": "어린 늑대가 제공한 [연극 보상]에서 연기 비결 누적 3회 학습KR0M",
+        "Ver": "4.7",
+        "Hidden": false,
+        "Reward": 5,
+        "Total": 3
+    },
+    {
+        "_id": 82208,
+        "Group": 50,
+        "Name": "보석보다 귀한 것KR0M",
+        "Desc": "장난감 메달 누적 9개 획득KR0M",
+        "Ver": "4.7",
+        "Hidden": false,
+        "Reward": 20,
+        "Total": 9
+    },
+    {
+        "_id": 82207,
+        "Group": 50,
+        "Name": "보석보다 귀한 것KR0M",
+        "Desc": "장난감 메달 누적 6개 획득KR0M",
+        "Ver": "4.7",
+        "Hidden": false,
+        "Reward": 10,
+        "Total": 6
+    },
+    {
+        "_id": 82206,
+        "Group": 50,
+        "Name": "보석보다 귀한 것KR0M",
+        "Desc": "장난감 메달 누적 3개 획득KR0M",
+        "Ver": "4.7",
+        "Hidden": false,
+        "Reward": 5,
+        "Total": 3
+    },
+    {
+        "_id": 82205,
+        "Group": 50,
+        "Name": "믿음직한 나레이터KR0M",
+        "Desc": "현실 속 환상극: 임의의 난이도에서 모든 연출을 완료했을 때 기묘한 버프 사건을 최소 8회 선택하기KR0M",
+        "Ver": "4.7",
+        "Hidden": false,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
+        "_id": 82204,
+        "Group": 50,
+        "Name": "예측 불가한 운명의 선물KR0M",
+        "Desc": "현실 속 환상극: 임의의 난이도에서 모든 연극을 완료 후 신비로운 수확 사건을 최소 8회 선택하기KR0M",
+        "Ver": "4.7",
+        "Hidden": false,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
+        "_id": 82203,
+        "Group": 50,
+        "Name": "합동 공연 뮤지컬KR0M",
+        "Desc": "현실 속 환상극: 조연 캐릭터를 초대한 상태로 연극 끝날 때까지 진행하기KR0M",
+        "Ver": "4.7",
+        "Hidden": false,
+        "Reward": 5,
         "Total": 1
     },
     {

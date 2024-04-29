@@ -140,8 +140,8 @@ var _AvatarFetterConfig_ = {
                 "Title": "{REALNAME[ID(1)]} 자신에 대해 · 심장",
                 "Content": "그건 아무래도 상관없어. 내 것이 될 수 없는 것에 집착해봤자 시간 낭비일 뿐이니까. 지금 난 더 중요한 할 일이 있어",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방",
-                    "「뒤집힌 기원」 스토리 클리어"
+                    "Unlocks at Friendship Lv. 4",
+                    "Complete \"Inversion of Genesis\""
                 ]
             },
             {
@@ -153,16 +153,16 @@ var _AvatarFetterConfig_ = {
                 "Title": "우리에 대해 · 동료",
                 "Content": "난 「정의」에 귀의하지는 않겠지만 은혜를 갚겠다는 약속은 꼭 지킬 거야.<br>그나저나 나와 함께한다면 곤란해질 텐데 괜찮겠어? 다른 사람들이 너를 죄인과 「결탁」하는 악당 취급해도 난 책임 안 진다",
                 "Tips": [
-                    "호감도 Lv.6 달성 후 개방",
-                    "「뒤집힌 기원」 스토리 클리어"
+                    "Unlocks at Friendship Lv. 6",
+                    "Complete \"Inversion of Genesis\""
                 ]
             },
             {
                 "Title": "「신의 눈」에 대해…",
                 "Content": "「신의 주시」라는 건 상당히 불쾌하지만 쓸 수 있는 힘을 굳이 따지고 거를 필요는 없지. 넌 「바람 원소」에 깊은 의미가 담겨 있다고 생각한다고? 훗, 어째서 그렇게 생각하지? 신이란 제멋대로인 존재야. 내가 보여줬잖아",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방",
-                    "「뒤집힌 기원」 스토리 클리어"
+                    "Unlocks at Friendship Lv. 4",
+                    "Complete \"Inversion of Genesis\""
                 ]
             },
             {
@@ -179,110 +179,110 @@ var _AvatarFetterConfig_ = {
                 "Title": "작은 쿠사나리 화신에 대해…",
                 "Content": "그녀는 이용 가치가 있다는 이유만으로 날 살려둔 건 아닐 거야. 현명하고 자비로운 마음 때문일 수도 있고, 아니면 내 고독한 그림자를 보고… 내가 악의적인 추측을 하고 있다고? 하, 당연하잖아! 난 착한 사람이 아니니까",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방",
-                    "「뒤집힌 기원」 스토리 클리어"
+                    "Unlocks at Friendship Lv. 4",
+                    "Complete \"Inversion of Genesis\""
                 ]
             },
             {
                 "Title": "라이덴 쇼군에 대해…",
                 "Content": "자신의 창조물을 나 몰라라 했으면서, 차마 간섭할 수 없었다고 미화했지…",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방"
+                    "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
                 "Title": "「여왕」에 대해…",
                 "Content": "사람들은 그녀의 자애를 찬양하지만, 「사랑」도 「죄」가 될 수 있단 건 모르지. 보상 심리에 빠진다고 할까나?",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방"
+                    "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
                 "Title": "「피에로」에 대해…",
                 "Content": "「피에로」가 켄리아의 유민이란 사실을 제외하면 나도 딱히 아는 게 없어. 제대로 된 대화를 해봤어야 알지. 하지만 나한테 바라는 건 있는지, 꽤 중요한 임무를 여러 번 맡기더라고. 「심연」으로 향하는 것도 그중 하나였어",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방"
+                    "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
                 "Title": "「카피타노」에 대해…",
                 "Content": "「강직하고 청렴한 『카피타노』」, 「정직하고 과감한 『카피타노』」, 「수많은 공을 세운 『카피타노』」…. 우인단에서 도는 말들을 얼마나 많이 들었는지 귀에 딱지가 앉을 지경이야. 하지만 절대적인 「올곧음」만큼 위험한 게 있을까? 더구나 「카피타노」는 절대적인 실력까지 갖추고 있지",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방"
+                    "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
                 "Title": "「도토레」에 대해…",
                 "Content": "안타깝게도 「도토레」가 작은 쿠사나리 화신의 말에 따라 수많은 조각을 소멸시키는 바람에, 그 자식을 한 조각씩 없애는 즐거움이 사라졌어",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방",
-                    "「뒤집힌 기원」 스토리 클리어"
+                    "Unlocks at Friendship Lv. 4",
+                    "Complete \"Inversion of Genesis\""
                 ]
             },
             {
                 "Title": "「콜롬비나」에 대해…",
                 "Content": "너라면 「언제나」 멍하며, 「뭘 하든」 무덤덤한 「콜롬비나」를 만나면 어떻게 할 거야? 난 일단 한번 싸워볼 거고, 넌… 착한 게 탈이니까 피하는 게 좋을 거야",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방"
+                    "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
                 "Title": "「아를레키노」에 대해…",
                 "Content": "「아를레키노」는 위선자야. 「우아」하고 「친절」하게 사람을 대하는 건 그들을 더 쉽게 「통제」하기 위함이지. 그녀의 광기를 마주한 사람들은 이미 다… 후~",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방"
+                    "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
                 "Title": "「풀치넬라」에 대해…",
                 "Content": "「풀치넬라」가 진심으로 아무런 대가 없이 자기 가족을 돌봐주고 있다고 생각하는 건 「타르탈리아」밖에 없어. 실제로 「풀치넬라」가 많이 도와주긴 했지만 그건 「네 가족은 내 손에 있다」는 경고나 다름없겠지?",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방"
+                    "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
                 "Title": "「산드로네」에 대해…",
                 "Content": "「산드로네」는 연구에만 몰두하는 괴짜야. 하지만 그런 극단적인 행보에도 불구하고 만들어내는 건 쓰레기뿐이지. 집행관 서열도 나보다 한 단계 낮았고 말이야. 정말 불쌍한걸",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방"
+                    "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
                 "Title": "「판탈로네」에 대해…",
                 "Content": "그 서열 9위 말하는 거구나. 「판탈로네」는 「공정 거래」에 너무 집착한 나머지 신과 인간의 타고 난 불평등까지 뒤집어엎을 생각을 하고 있어. 뭐 평범한 인간이 과분한 망상을 하는 건 특이한 게 아니지. 「판탈로네」는 능력만큼이나 안목도 평범해서 「도토레」와 손잡고 있어. 흥, 결과는 안 봐도 뻔해",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방"
+                    "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
                 "Title": "「타르탈리아」에 대해…",
                 "Content": "머리가 나쁘면 몸이라도 좋아야 하는데 「타르탈리아」는 둘 다 엉망이야. 집행관 말석조차 과분해서 우인단의 수준을 떨어뜨리고 있지. 우인단을 나와서 정말 다행이야",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방"
+                    "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
                 "Title": "「시뇨라」에 대해…",
                 "Content": "「시뇨라」의 재에는 아무것도 없지. 난 미래를 잃은 사람에게는 관심 없어",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방",
-                    "「천수백안의 세상」 스토리 클리어"
+                    "Unlocks at Friendship Lv. 4",
+                    "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
                 "Title": "야에 미코에 대해…",
                 "Content": "입만 산 요괴야. 신의 총애를 등에 업고 인간을 위하는 척하면서 자신의 즐거움만을 좇고 있지",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방",
-                    "「천수백안의 세상」 스토리 클리어"
+                    "Unlocks at Friendship Lv. 4",
+                    "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
                 "Title": "카에데하라 카즈하에 대해…",
                 "Content": "네가 말하는 카에데하라 가문의 후손은 혹시…. 뭐? 그 녀석도 바람 원소의 「신의 눈」을 가지고 있으며, 라이덴 쇼군의 검을 막아냈다고? 후후후… 하하하하하하하하!",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방",
-                    "「뒤집힌 기원」 스토리 클리어"
+                    "Unlocks at Friendship Lv. 4",
+                    "Complete \"Inversion of Genesis\""
                 ]
             },
             {
@@ -294,31 +294,31 @@ var _AvatarFetterConfig_ = {
                 "Title": "{REALNAME[ID(1)]}에 대해 알기 · 두 번째",
                 "Content": "아, 과거를 청산하려고 날 찾아오는 사람이 많을 거야. 난 오는 사람 막지 않는 주의라 상관없어. 오히려 기대되는걸",
                 "Tips": [
-                    "호감도 Lv.3 달성 후 개방"
+                    "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
                 "Title": "{REALNAME[ID(1)]}에 대해 알기 · 세 번째",
                 "Content": "신이 되면 쓸데없는 감정은 다 버릴 수 있을 줄 알았는데, 지금은 생각이 바뀌었어. 적어도 「분노」만큼은 참 편리한 도구인 것 같아. 어디서 비롯됐든 말이야.<br>세상에 화 한 번 안 낸 인간이 있다고? 놀랍군, 정말 성깔이 하나도 없는 걸까?",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방",
-                    "「뒤집힌 기원」 스토리 클리어"
+                    "Unlocks at Friendship Lv. 4",
+                    "Complete \"Inversion of Genesis\""
                 ]
             },
             {
                 "Title": "{REALNAME[ID(1)]}에 대해 알기 · 네 번째",
                 "Content": "세계수에 들어간 순간, 난 차라리 내가 이 세상에 존재하지 않았으면 좋겠다는 생각을 했어.<br>그리고 세계수는 내 소원을 들어주었지. 하지만 내가 원하는 결과를 주진 않았어. 이 땅의 운명은 앞으로도 계속 이 땅을 밟고 살아가는 죄인을 농락할 거야",
                 "Tips": [
-                    "호감도 Lv.5 달성 후 개방",
-                    "「뒤집힌 기원」 스토리 클리어"
+                    "Unlocks at Friendship Lv. 5",
+                    "Complete \"Inversion of Genesis\""
                 ]
             },
             {
                 "Title": "{REALNAME[ID(1)]}에 대해 알기 · 다섯 번째",
                 "Content": "너와 나 사이에 접점이 있는 건 사실이지만 언젠가는 다른 길을 걷게 될 거야. 그때 무슨 일이 생길지는, 때가 되면 알 수 있겠지?",
                 "Tips": [
-                    "호감도 Lv.6 달성 후 개방",
-                    "「뒤집힌 기원」 스토리 클리어"
+                    "Unlocks at Friendship Lv. 6",
+                    "Complete \"Inversion of Genesis\""
                 ]
             },
             {
@@ -365,28 +365,28 @@ var _AvatarFetterConfig_ = {
                 "Title": "돌파의 느낌 · 기",
                 "Content": "…애쓴 게 보이네",
                 "Tips": [
-                    "돌파 Lv.「1」 달성 후 개방"
+                    "Unlocks at Ascension Phase 1"
                 ]
             },
             {
                 "Title": "돌파의 느낌 · 승",
                 "Content": "바람이 불어오잖아…. 너 무슨 짓을 한 거야?",
                 "Tips": [
-                    "돌파 Lv.「2」 달성 후 개방"
+                    "Unlocks at Ascension Phase 2"
                 ]
             },
             {
                 "Title": "돌파의 느낌 · 전",
                 "Content": "나한테 힘을 주다니, 뒷감당할 자신은 있어? …알았어",
                 "Tips": [
-                    "돌파 Lv.「4」 달성 후 개방"
+                    "Unlocks at Ascension Phase 4"
                 ]
             },
             {
                 "Title": "돌파의 느낌 · 결",
                 "Content": "네 힘이 되어줄 순 있지만 날 동료로 여기는 건 위험한 생각이야. 네가 마주하고 있는 게 무엇인지 다시 생각해 봐. 그래도 두렵지 않으면 내 뒤에 서도 좋아",
                 "Tips": [
-                    "돌파 Lv.「6」 달성 후 개방"
+                    "Unlocks at Ascension Phase 6"
                 ]
             },
             {
@@ -772,7 +772,7 @@ var _AvatarTeapotTalk_ = {
                     690750409
                 ],
                 "Type": 1,
-                "Text": "방금 그 곡 어땠어요?"
+                "Text": "아니, 적어도 난 필요 없어"
             },
             "690750409": {
                 "Next": [

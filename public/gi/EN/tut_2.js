@@ -2,6 +2,49 @@
 
 var _tut_2 = [
     {
+        "_id": 13332,
+        "N": "Resonant Anemone",
+        "S": "Gameplay Tutorial",
+        "T": [
+            {
+                "I": "UI_DITutorial_RhythmAnemone01",
+                "D": "This marvelous marine creature can resonate with the tune played by the Washer Octopus. It will enter a @resonant state# when continuously affected by music.<br>Use the power of the \"symphony\" to change the movement state of the Washer Octopus such that it can affect a nearby Resonating Anemone."
+            }
+        ],
+        "Y": 2,
+        "V": "4.6"
+    },
+    {
+        "_id": 13327,
+        "N": "A Shining, Talking Cat?",
+        "S": "Gameplay Tutorial",
+        "T": [
+            {
+                "I": "UI_DITutorial_RemusCat01",
+                "D": "Follow \"Osse\" and explore the ancient realm that lies beneath the deep waters!"
+            },
+            {
+                "I": "UI_DITutorial_RemusCat02",
+                "D": "While adventuring with \"Osse,\" you can @talk# to him at any time to get additional information.<br>Don't forget to @pet# him from time to time, alright?"
+            }
+        ],
+        "Y": 2,
+        "V": "4.6"
+    },
+    {
+        "_id": 7012,
+        "N": "Nightwind Horn",
+        "S": "Gadgets",
+        "T": [
+            {
+                "I": "UI_Tutorial_FrenchHorn_01",
+                "D": "During your performance, you can hold the note button to cause the Nightwind Horn to play a long note."
+            }
+        ],
+        "Y": 2,
+        "V": "4.6"
+    },
+    {
         "_id": 13280,
         "N": "Golden Carp's Leap",
         "S": "Gameplay Tutorial",
@@ -3517,6 +3560,131 @@ var _tut_2 = [
             }
         ],
         "Y": 2,
+        "V": "0.0"
+    },
+    {
+        "_id": 12084,
+        "N": "Genius Invokation TCG: System Tutorial",
+        "S": "Gameplay Tutorial",
+        "T": [
+            {
+                "I": "UI_Gcg_OutSide_08",
+                "D": "Find @challengers in the open world# or enter the tavern after reaching Player Level 2 to play matches against @weekly visiting# challengers and earn Player EXP, which will increase your Player Level. As your Player Level increases, you will unlock new functions and matches. Upon reaching a certain Player Level, you can also challenge Prince in Ascension Challenges to further elevate your maximum level capacity."
+            },
+            {
+                "I": "UI_Gcg_OutSide_12",
+                "D": "Genius Invokation is a popular card game with @players coming from all corners of the world#. Face them in matches and overcome them to get @Player EXP and Lucky Coins#. Should you be fortunate, some rivals might even gift you certain cards as a parting gift after the culmination of your duel. As your Player Level increases, the number of challengers you can face and the matches you can partake in will also increase..."
+            },
+            {
+                "I": "UI_Gcg_OutSide_10",
+                "D": "You can use the @invitation board# to send invitations to registered challengers and partake in matches. Should you prevail in these matches, you can also earn corresponding @Character and Talent Cards#."
+            },
+            {
+                "I": "UI_Gcg_OutSide_11",
+                "D": "You can use the invitation board and connect with your friends via Co-Op to engage in matchmaking. As your Player Level grows, you can also challenge faraway strangers to duels of skill."
+            },
+            {
+                "I": "UI_Gcg_OutSide_09",
+                "D": "Spend the Lucky Coins you earn from Genius Invokation TCG matches to purchase @cards and dynamic skins#, amongst other items from the Card Shop at The Cat's Tail."
+            }
+        ],
+        "Y": 4,
+        "V": "0.0"
+    },
+    {
+        "_id": 13151,
+        "N": "About the Multi-Layered Map",
+        "S": "Important Message",
+        "T": [
+            {
+                "I": "UI_MultiLayerMap_01",
+                "D": "You will sometimes encounter Teleport Waypoint and Domain Entrance Map Pins bearing such sub-icons.<br>These symbols indicate that the destination is located in a multi-layered area. After you unlock the corresponding map layer, you can interact with said pins to open the corresponding sub-map."
+            },
+            {
+                "I": "UI_MultiLayerMap_02",
+                "D": "Use the layer markers on the right of the Map interface to switch between layers within the same group or select the big icon to return to the top-level map."
+            },
+            {
+                "I": "UI_MultiLayerMap_03",
+                "D": "When browsing map layers, the sub-icon of the Map Pin(s) for the current layer will appear in bright blue."
+            },
+            {
+                "I": "UI_MultiLayerMap_04",
+                "D": "Dotted lines will be used for indicators (Quest targets, Event targets, etc.) that are not located in the current map layer."
+            },
+            {
+                "I": "UI_MultiLayerMap_05",
+                "D": "Additionally, when an area in the center of the map contains different layers that you have previously entered, you can use the layer-switching marker to swap over to the corresponding map."
+            }
+        ],
+        "Y": 4,
+        "V": "0.0"
+    },
+    {
+        "_id": 3105,
+        "N": "Capacities of the Catch",
+        "S": "Important Message",
+        "T": [
+            {
+                "I": "UI_Tutorial_Fishing_Exchange_01",
+                "D": "You can exchange caught fish at Fishing Associations in various regions for various materials."
+            },
+            {
+                "I": "UI_Tutorial_Fishing_Exchange_02",
+                "D": "You can also use them as meat in cooking."
+            }
+        ],
+        "Y": 4,
+        "V": "0.0"
+    },
+    {
+        "_id": 3104,
+        "N": "Ornamental Fish",
+        "S": "Important Message",
+        "T": [
+            {
+                "I": "UI_Tutorial_Fishing_Homeworld_01",
+                "D": "There are certain lively and more valuable specimens of each fish species known as Ornamental Fish, and Fishing Points with such fish at them will have more obvious ripples effects."
+            },
+            {
+                "I": "UI_Tutorial_Fishing_Homeworld_02",
+                "D": "Ornamental Fish can be raised in a Pool of Sapphire Grace within your Serenitea Pot. You can obtain the blueprint for building the Pool at the Fishing Association in Liyue."
+            }
+        ],
+        "Y": 4,
+        "V": "0.0"
+    },
+    {
+        "_id": 3103,
+        "N": "Fishing",
+        "S": "Important Message",
+        "T": [
+            {
+                "I": "UI_Tutorial_Fishing_01",
+                "D": "If you should see ripples in a nearby water body, this means that it is a Fishing Point. Get close to this Fishing Point and interact with it to start fishing.<br>Fish are quite sensitive to their surroundings. If you stand too close or perform combat actions, the fish will be frightened and will scatter, and they will take a while to calm down and come closer to the water body again."
+            },
+            {
+                "I": "UI_Tutorial_Fishing_02",
+                "D": "Different water bodies contain different species of fish. While preparing to fish, you can view the species that can be found here and select the appropriate rod and bait.<br>You can obtain blueprints for making bait from various Fishing Associations. Learning them will allow you to make bait at any Crafting Bench.<br>Note that different fish are attracted to different kinds of bait~"
+            },
+            {
+                "I": "UI_Tutorial_Fishing_03",
+                "D": "Hold the Cast Rod button to enter aiming mode: let go of said button to flick your bait and hook out.<br>If your hook lands too far from the fish, its ability to attract them will greatly decrease.<br>If it lands too close by, the fish will be startled and will flee the scene."
+            },
+            {
+                "I": "UI_Tutorial_Fishing_04",
+                "D": "When the fish are on the hook, {LAYOUT_MOBILE#tap}{LAYOUT_PC#click}{LAYOUT_PS#press} the Raise Hook button, or the fish might finish eating the bait and flee.<br>Once you've successfully raised your hook, the fish will start to struggle."
+            },
+            {
+                "I": "UI_Tutorial_Fishing_05",
+                "D": "When the fish enters a struggling state, you can hold and release the Fish button to adjust your fishing line tension and keep it in the yellow Ideal Tension Zone. Fishing progress will only increase if you stay in the Ideal Tension Zone. Otherwise, progress will drop.<br>Once progress is full, you will have successfully caught this fish."
+            },
+            {
+                "I": "UI_Tutorial_Fishing_06",
+                "D": "Fish on the hook will sometimes enter periods of intense struggle. At this time, the speed at which line tension may change will be affected, and the Ideal Tension Zone will turn orange and start to fluctuate slightly.<br>If your fishing progress hits rock bottom, the fish will try to escape. The Tension Zone will then turn red and start to fluctuate."
+            }
+        ],
+        "Y": 4,
         "V": "0.0"
     },
     {

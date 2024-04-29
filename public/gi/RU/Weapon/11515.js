@@ -1,0 +1,24 @@
+// Auto Generated
+
+var _WeaponAffixPConfig_ = {
+    "111515": {
+        "Ver": {
+            "1": {
+                "Affix": [
+                    "Увеличивает крит. урон на <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>25%</color> / <color style='color:#99FFFF;'>30%</color> / <color style='color:#99FFFF;'>35%</color> / <color style='color:#99FFFF;'>40%</color> . Когда Долг жизни увеличивается, наносимый персонажем урон повышается на <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>15%</color> / <color style='color:#99FFFF;'>18%</color> / <color style='color:#99FFFF;'>21%</color> / <color style='color:#99FFFF;'>24%</color>  на 6 сек. Этот эффект может складываться до 3 раз."
+                ]
+            },
+            "2": {
+                "Affix": [
+                    "Крит. урон увеличивается на <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>25%</color> / <color style='color:#99FFFF;'>30%</color> / <color style='color:#99FFFF;'>35%</color> / <color style='color:#99FFFF;'>40%</color> . Когда Долг жизни возрастает, наносимый экипированным персонажем урон увеличивается на <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>15%</color> / <color style='color:#99FFFF;'>18%</color> / <color style='color:#99FFFF;'>21%</color> / <color style='color:#99FFFF;'>24%</color>  на 6 сек. Этот эффект может складываться до 3 раз."
+                ]
+            }
+        }
+    }
+}
+
+var weapon_story_cache_ = {
+    "191515": [
+        ""
+    ]
+}

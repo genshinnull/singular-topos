@@ -119,7 +119,7 @@ var _eventvers = [
                 "_id": 5189,
                 "Name": "Vibro-Crystal Applications",
                 "Desc": "Two engineers from Fontaine have arrived at the outskirts of The Chasm to develop economically viable products on the basis of Vibro-Crystal theory, and thus have decided that they require more data on the harmonic resonance between these \"Vibro-Crystals.\"<br>Connect Transmitter and Receiver Crystals to try out the various harmonic responses produced and defeat your enemies with ease.",
-                "Intro": "<color style='color:#D3BC8E;'>Event Guidelines</color><br>Two engineers from Fontaine have arrived at the outskirts of The Chasm to develop economically viable products on the basis of Vibro-Crystal theory, and thus have decided that they require more data on the harmonic resonance between these \"Vibro-Crystals.\" Connect Transmitter and Receiver Crystals to try out the various harmonic responses produced, allowing you to defeat your foes with ease and obtain great rewards.<br><br><color style='color:#D3BC8E;'>Eligibility</color><br>Reach Adventure Rank 28 and complete the Archon Quest \"The Fond Farewell.\"<br><br><color style='color:#D3BC8E;'>Event Rules</color><br>For the first 6 days of the Vibro-Crystal Applications event, one new challenge will be unlocked each day. During each challenge, you can use trial characters provided by the event or your own to set up two parties and complete the first and second halves of each combat trial.<br><br>Vibro-Crystal Resonance: Each group in each stage can configure their own Vibro-Crystal setup to obtain different combat buffs. Vibro-Crystals are divided into two types:<br>· Transmitter Crystals govern the triggers for the buff effects.<br>· Receiver Crystals govern the effects once the conditions are met.<br>Activate the Transmitter Crystals to obtain the buffs from the Receiver Crystals.<br>When multiple \"Transmitter Crystals\" are connected to the same \"Receiver Crystal,\" the effect triggered by using different conditions in the challenge will stack, giving a small boost to the stacked effect. For more details, please view the Vibro-Crystal Harmonics page.<br><br>The goal of the challenge is to defeat as many opponents as possible within the time limit to score points. When the challenge ends, you will receive insignias based on this score.<br><br>Food and other items are not available during the Vibro-Crystal Applications challenges.",
+                "Intro": "<color style='color:#D3BC8E;'>Event Guidelines</color><br>Two engineers from Fontaine have arrived at the outskirts of The Chasm to develop economically viable products on the basis of Vibro-Crystal theory, and thus have decided that they require more data on the harmonic resonance between these \"Vibro-Crystals.\" Connect Transmitter and Receiver Crystals to try out the various harmonic responses produced, allowing you to defeat your foes with ease and obtain great rewards.<br><br><color style='color:#D3BC8E;'>Eligibility</color><br>Reach Adventure Rank 28 and complete the Archon Quest \"Rite of Parting.\"<br><br><color style='color:#D3BC8E;'>Event Rules</color><br>For the first 6 days of the Vibro-Crystal Applications event, one new challenge will be unlocked each day. During each challenge, you can use trial characters provided by the event or your own to set up two parties and complete the first and second halves of each combat trial.<br><br>Vibro-Crystal Resonance: Each group in each stage can configure their own Vibro-Crystal setup to obtain different combat buffs. Vibro-Crystals are divided into two types:<br>· Transmitter Crystals govern the triggers for the buff effects.<br>· Receiver Crystals govern the effects once the conditions are met.<br>Activate the Transmitter Crystals to obtain the buffs from the Receiver Crystals.<br>When multiple \"Transmitter Crystals\" are connected to the same \"Receiver Crystal,\" the effect triggered by using different conditions in the challenge will stack, giving a small boost to the stacked effect. For more details, please view the Vibro-Crystal Harmonics page.<br><br>The goal of the challenge is to defeat as many opponents as possible within the time limit to score points. When the challenge ends, you will receive insignias based on this score.<br><br>Food and other items are not available during the Vibro-Crystal Applications challenges.",
                 "Reward": [
                     201,
                     104003,
@@ -140,6 +140,78 @@ var _eventvers = [
                     201,
                     104003,
                     114014,
+                    104013,
+                    202
+                ],
+                "Tutorial": []
+            }
+        ]
+    },
+    {
+        "Ver": "4.7",
+        "Events": [
+            {
+                "_id": 5191,
+                "Name": "Spino Doubleblaster",
+                "Desc": "In an unremarkable part of Belleau Region, you and Paimon hear a loud boom...",
+                "Intro": "<color style='color:#D3BC8E;'>Event Guidelines</color><br>In an unremarkable part of Belleau Region, you and Paimon hear a loud boom...<br><br><color style='color:#D3BC8E;'>Eligbility</color><br>Reach Adventure Rank 20, and complete the Archon Quest \"Song of the Dragon and Freedom.\"<br><br><color style='color:#D3BC8E;'>Event Rules</color><br>Activate the water cannon with a most peculiar appearance and hit the floating targets to complete timed shooting challenges. After the event begins, 2 new challenges will be unlocked every day for the first 4 days.",
+                "Reward": [
+                    201,
+                    393185,
+                    104003,
+                    114050,
+                    105002,
+                    104013,
+                    202
+                ],
+                "Tutorial": []
+            },
+            {
+                "_id": 5192,
+                "Name": "Endless Forms Most Martial",
+                "Desc": "The battlefield is constantly changing and never static. Only by grasping new opportunities as they arise can victory be guaranteed.<br>Set up a suitable party based on the special characteristics and effects present, using the advantages they grant to secure your triumph!",
+                "Intro": "<color style='color:#D3BC8E;'>Event Details</color>The battlefield is constantly changing and never static. Only by grasping new opportunities as they arise can victory be guaranteed.<br>Set up a suitable party based on the special characteristics and effects present, using the advantages they grant to secure your triumph!<br><br><color style='color:#D3BC8E;'>Eligibility</color><br>Reach Adventure Rank 20.<br><br><color style='color:#D3BC8E;'>Event Rules</color><br>Travelers need to set up appropriate teams to participate in challenges using their characters and trial characters provided.<br><br>During challenges, Travelers need to defeat opponents using the specified methods. Defeating opponents any other way will not count towards challenge completion. In addition, Food and other items may not be used during the challenges.",
+                "Reward": [
+                    201,
+                    104003,
+                    104339,
+                    105002,
+                    104013,
+                    202
+                ],
+                "Tutorial": [
+                    13360
+                ]
+            },
+            {
+                "_id": 2031,
+                "Name": "Mutual Security Enhancing Simulation",
+                "Desc": "In order to improve the security situation throughout Teyvat, the Millelith and the armed forces of neighboring nations are working together to hold a cooperative wargame, seeking ways to improve their tactics...",
+                "Intro": "<color style='color:#D3BC8E;'>Event Guidelines</color><br>In order to improve the security situation throughout Teyvat, the Millelith and the armed forces of neighboring nations are working together to hold a cooperative wargame, seeking ways to improve their tactics...<br><br><color style='color:#D3BC8E;'>Eiligibility</color><br>Reach Adventure Rank 20 and complete the quest \"Song of the Dragon and Freedom.\" (Complete the Archon Quest \"Masquerade of the Guilty\" to get the best experience from this event.)<br><br><color style='color:#D3BC8E;'>Event Rules</color><br>There are two types of stages in \"Mutual Security Enhancing Simulation\": Assault scenarios and Defense scenarios. Travelers must carefully consider the objectives, analyze enemy formations, and select units to deploy to complete challenges.<br>Gain Analysis Progress from completing challenges, which can be used to unlock various goods and rewards.",
+                "Reward": [
+                    201,
+                    104319,
+                    15426,
+                    104003,
+                    104112,
+                    104311,
+                    114014,
+                    104013,
+                    202
+                ],
+                "Tutorial": [
+                    13353
+                ]
+            },
+            {
+                "_id": 5199,
+                "Name": "Record of Reflective Writing",
+                "Desc": "Upon returning to Mondstadt, you encounter a light novelist. Following her script, you embark on a wondrous journey of reading and reverie...",
+                "Intro": "<color style='color:#D3BC8E;'>Event Guidelines</color><br>Upon returning to Mondstadt, you encounter a light novelist. Following her script, you embark on a wondrous journey of reading and reverie...<br><br><color style='color:#D3BC8E;'>Eligibility</color><br>Reach Adventure Rank 20. (Complete the Archon Quest \"Omnipresence Over Mortals\" first to get the best experience from this event.)<br><br><color style='color:#D3BC8E;'>Event Rules</color><br>For the first 6 days of the event, a new challenge will unlock every day. During the fifth stage, Travelers will need to use the designated characters to complete the challenge. During the sixth stage, Travelers may choose two characters from among the designated characters to complete the challenge.<br><br>The objective of the challenge is to collect as many Labyrinth Coins as possible to earn points within the time limit while avoiding mechanisms firing curtains of bullets. During each stage, Adventure Skills can be used to assist you. In addition, characters cannot use Elemental Bursts, Food, or Items during challenges.",
+                "Reward": [
+                    201,
+                    104003,
+                    104302,
                     104013,
                     202
                 ],
@@ -256,6 +328,17 @@ var _items = {
             "Crafted"
         ],
         "Icon": "UI_ItemIcon_104303",
+        "Link": 1
+    },
+    "104311": {
+        "_id": 104311,
+        "R": 3,
+        "Name": "Guide to Prosperity",
+        "Desc": "Talent Level-Up material.<br>Prosperity is the people's pursuit in the land of Geo.<br>Prosperity is the promise made by Liyue to its children: To repay the hard-working laborers with enough gold to brighten up this land.",
+        "Src": [
+            "Crafted"
+        ],
+        "Icon": "UI_ItemIcon_104311",
         "Link": 1
     },
     "104319": {
@@ -403,11 +486,26 @@ var _items = {
         "Src": [],
         "Icon": "UI_ItemIcon_Home_Common"
     },
+    "393185": {
+        "_id": 393185,
+        "R": 4,
+        "Name": "Improved Crococannon",
+        "Desc": "A detailed step-by-step blueprint for making an Improved Crococannon.<br>After using this item, you can view it in the Creation Screen.",
+        "Src": [],
+        "Icon": "UI_ItemIcon_Home_Common"
+    },
     "13426": {
         "R": 4,
         "Name": "Dialogues of the Desert Sages",
         "Desc": "A caduceus symbolizing the glory of alchemy, made from special alloys to match its special status. It is exceedingly rigid and heavy, and would probably hurt pretty bad if used as a cudgel.",
         "Icon": "UI_EquipIcon_Pole_Caduceus",
+        "Type": 1
+    },
+    "15426": {
+        "R": 4,
+        "Name": "Cloudweaver",
+        "Desc": "",
+        "Icon": "UI_EquipIcon_Bow_Ultimatum",
         "Type": 1
     },
     "410020": {
@@ -496,7 +594,7 @@ var _tuts = {
         "L": [
             {
                 "I": "UI_Activity_CrystalLink_01",
-                "D": "During the \"Vibro-Crystal Applications\" event, you must split your characters into <color=#FFE14BFF>2 parties</color> for the challenge. Before you start combat, you may equip each party with a Vibro-Crystal Harmonics Schema. Combine <color=#FFE14BFF>Transmitter Crystals and Receiver Crystals to obtain different combat buffs.</color>"
+                "D": "During the \"Vibro-Crystal Application\" event, you must split your characters into <color=#FFE14BFF>2 parties</color> for the challenge. Before you start combat, you may equip each party with a Vibro-Crystal Harmonics Schema. Combine <color=#FFE14BFF>Transmitter Crystals and Receiver Crystals to obtain different combat buffs.</color>"
             },
             {
                 "I": "UI_Activity_CrystalLink_02",
@@ -509,6 +607,42 @@ var _tuts = {
             {
                 "I": "UI_Activity_CrystalLink_04",
                 "D": "During this challenge, you must <color=#FFE14BFF>defeat opponents that constantly emerge to obtain points within the allotted time</color>. Once the challenge ends, you will gain different insignias based on the number of points you gained."
+            }
+        ]
+    },
+    "13353": {
+        "T": "Mutual Security Enhancing Simulation",
+        "S": "Gameplay Tutorial",
+        "L": [
+            {
+                "I": "UI_Activity_MvM_01",
+                "D": "After selecting a combat unit, it can be deployed within your base's staging area.<br>After combat units have been deployed, they will automatically advance toward the depths of the enemy base and engage in battle."
+            },
+            {
+                "I": "UI_Activity_MvM_02",
+                "D": "Leadership Skills have 3 usages.<br>Tap to use the Skill immediately or hold to aim the Skill. While aiming, Sprint or Jump to cancel using it."
+            },
+            {
+                "I": "UI_Activity_MvM_03",
+                "D": "Different combat units have different sets of advantages: Melee units suppress Ranged units, Ranged units suppress Flying units, and Flying units suppress Melee units.<br>At the same time, AoE units have a significant advantage against Squad units."
+            },
+            {
+                "I": "UI_Activity_MvM_04",
+                "D": "The units in the first rank are more resilient in battle, able to absorb more damage and protect other units to an extent."
+            }
+        ]
+    },
+    "13360": {
+        "T": "\"Endless Forms Most Martial\"",
+        "S": "Gameplay Tutorial",
+        "L": [
+            {
+                "I": "UI_Activity_AcrobaticsBattle_01",
+                "D": "In \"Endless Forms Most Martial,\" you need to <color=#FFE14BFF>defeat opponents in the specified manner</color> to accumulate progress towards the challenge goals. Defeating them in other ways will not grant progress toward challenge goals."
+            },
+            {
+                "I": "UI_Activity_AcrobaticsBattle_02",
+                "D": "Defeat opponents to gain Phase Variance. Once you have enough Phase Variance, you will enter <color=#FFE14BFF>Phase Shift</color> for a certain duration, gaining <color=#FFE14BFF>powerful buff(s)</color> that can help you complete the challenge goals quickly. Defeat opponents in the specified manner to gain Phase Variance more quickly."
             }
         ]
     }

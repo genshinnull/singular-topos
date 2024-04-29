@@ -4,11 +4,15 @@ var _AchievementData = [
     {
         "_id": 0,
         "Data": {
-            "TotalNum": 1227,
+            "TotalNum": 1241,
             "Vers": [
                 {
                     "Name": "全部",
                     "ID": ""
+                },
+                {
+                    "Name": "4.7",
+                    "ID": "4.7"
                 },
                 {
                     "Name": "4.6",
@@ -31,8 +35,8 @@ var _AchievementData = [
                     "ID": "4.2"
                 }
             ],
-            "TotalPrimo": 9350,
-            "TotalNumPre": 1189
+            "TotalPrimo": 9465,
+            "TotalNumPre": 1227
         }
     }
 ]
@@ -41,8 +45,8 @@ var _AchievementGroup = [
     {
         "_id": 0,
         "Name": "天地万象",
-        "Num": 660,
-        "Reward": 3765
+        "Num": 664,
+        "Reward": 3790
     },
     {
         "_id": 17,
@@ -337,6 +341,12 @@ var _AchievementGroup = [
         "Name": "古海狂诗",
         "Num": 13,
         "Reward": 120
+    },
+    {
+        "_id": 50,
+        "Name": "幻想真境剧诗 · 第一辑",
+        "Num": 10,
+        "Reward": 90
     }
 ]
 
@@ -1498,6 +1508,46 @@ var _Achievement = [
         "Desc": "在「语言交流」中与丘丘人交流成功。",
         "Ver": "",
         "Hidden": false,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
+        "_id": 84320,
+        "Group": 0,
+        "Name": "？？？",
+        "Desc": "？？？",
+        "Ver": "4.7",
+        "Hidden": true,
+        "Reward": 10,
+        "Total": 1
+    },
+    {
+        "_id": 84319,
+        "Group": 0,
+        "Name": "？？？",
+        "Desc": "？？？",
+        "Ver": "4.7",
+        "Hidden": true,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
+        "_id": 84318,
+        "Group": 0,
+        "Name": "？？？",
+        "Desc": "？？？",
+        "Ver": "4.7",
+        "Hidden": true,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
+        "_id": 84317,
+        "Group": 0,
+        "Name": "？？？",
+        "Desc": "？？？",
+        "Ver": "4.7",
+        "Hidden": true,
         "Reward": 5,
         "Total": 1
     },
@@ -3209,6 +3259,106 @@ var _Achievement = [
         "Ver": "",
         "Hidden": true,
         "Reward": 20,
+        "Total": 1
+    },
+    {
+        "_id": 82212,
+        "Group": 50,
+        "Name": "首演之夜",
+        "Desc": "幻想真境剧诗：完成任意难度的第8幕演出。",
+        "Ver": "4.7",
+        "Hidden": false,
+        "Reward": 20,
+        "Total": 1
+    },
+    {
+        "_id": 82211,
+        "Group": 50,
+        "Name": "首演之夜",
+        "Desc": "幻想真境剧诗：完成任意难度的第6幕演出。",
+        "Ver": "4.7",
+        "Hidden": false,
+        "Reward": 10,
+        "Total": 1
+    },
+    {
+        "_id": 82210,
+        "Group": 50,
+        "Name": "首演之夜",
+        "Desc": "幻想真境剧诗：完成任意难度的第3幕演出。",
+        "Ver": "4.7",
+        "Hidden": false,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
+        "_id": 82209,
+        "Group": 50,
+        "Name": "魔法的用途",
+        "Desc": "在小狼提供的「剧演嘉奖」中，累计学习过3次表演诀窍。",
+        "Ver": "4.7",
+        "Hidden": false,
+        "Reward": 5,
+        "Total": 3
+    },
+    {
+        "_id": 82208,
+        "Group": 50,
+        "Name": "比珠宝还珍贵",
+        "Desc": "累计获得9枚玩具勋章。",
+        "Ver": "4.7",
+        "Hidden": false,
+        "Reward": 20,
+        "Total": 9
+    },
+    {
+        "_id": 82207,
+        "Group": 50,
+        "Name": "比珠宝还珍贵",
+        "Desc": "累计获得6枚玩具勋章。",
+        "Ver": "4.7",
+        "Hidden": false,
+        "Reward": 10,
+        "Total": 6
+    },
+    {
+        "_id": 82206,
+        "Group": 50,
+        "Name": "比珠宝还珍贵",
+        "Desc": "累计获得3枚玩具勋章。",
+        "Ver": "4.7",
+        "Hidden": false,
+        "Reward": 5,
+        "Total": 3
+    },
+    {
+        "_id": 82205,
+        "Group": 50,
+        "Name": "可靠的叙事者",
+        "Desc": "幻想真境剧诗：在任意难度下，完成整场演出时，选择过至少8次奇妙助益事件。",
+        "Ver": "4.7",
+        "Hidden": false,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
+        "_id": 82204,
+        "Group": 50,
+        "Name": "无法预测的命运馈赠",
+        "Desc": "幻想真境剧诗：在任意难度下，完成整场演出时，选择过至少8次神秘收获事件。",
+        "Ver": "4.7",
+        "Hidden": false,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
+        "_id": 82203,
+        "Group": 50,
+        "Name": "协演的歌舞剧",
+        "Desc": "幻想真境剧诗：邀请过助演角色的情况下，完成整场演出。",
+        "Ver": "4.7",
+        "Hidden": false,
+        "Reward": 5,
         "Total": 1
     },
     {

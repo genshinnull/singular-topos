@@ -4,11 +4,15 @@ var _AchievementData = [
     {
         "_id": 0,
         "Data": {
-            "TotalNum": 1227,
+            "TotalNum": 1241,
             "Vers": [
                 {
                     "Name": "All",
                     "ID": ""
+                },
+                {
+                    "Name": "4.7",
+                    "ID": "4.7"
                 },
                 {
                     "Name": "4.6",
@@ -31,8 +35,8 @@ var _AchievementData = [
                     "ID": "4.2"
                 }
             ],
-            "TotalPrimo": 9350,
-            "TotalNumPre": 1189
+            "TotalPrimo": 9465,
+            "TotalNumPre": 1227
         }
     }
 ]
@@ -41,8 +45,8 @@ var _AchievementGroup = [
     {
         "_id": 0,
         "Name": "天地万象",
-        "Num": 660,
-        "Reward": 3765
+        "Num": 664,
+        "Reward": 3790
     },
     {
         "_id": 17,
@@ -337,6 +341,12 @@ var _AchievementGroup = [
         "Name": "古海のラプソディア",
         "Num": 13,
         "Reward": 120
+    },
+    {
+        "_id": 50,
+        "Name": "Imaginarium Theater: The First Collection",
+        "Num": 10,
+        "Reward": 90
     }
 ]
 
@@ -1498,6 +1508,46 @@ var _Achievement = [
         "Desc": "「言語の交流」でヒルチャールとの交流を成功させる。",
         "Ver": "",
         "Hidden": false,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
+        "_id": 84320,
+        "Group": 0,
+        "Name": "？？？",
+        "Desc": "？？？",
+        "Ver": "4.7",
+        "Hidden": true,
+        "Reward": 10,
+        "Total": 1
+    },
+    {
+        "_id": 84319,
+        "Group": 0,
+        "Name": "？？？",
+        "Desc": "？？？",
+        "Ver": "4.7",
+        "Hidden": true,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
+        "_id": 84318,
+        "Group": 0,
+        "Name": "？？？",
+        "Desc": "？？？",
+        "Ver": "4.7",
+        "Hidden": true,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
+        "_id": 84317,
+        "Group": 0,
+        "Name": "？？？",
+        "Desc": "？？？",
+        "Ver": "4.7",
+        "Hidden": true,
         "Reward": 5,
         "Total": 1
     },
@@ -3212,10 +3262,110 @@ var _Achievement = [
         "Total": 1
     },
     {
+        "_id": 82212,
+        "Group": 50,
+        "Name": "Opening Night",
+        "Desc": "Complete Act 8 in the Imaginarium Theater on any difficulty.",
+        "Ver": "4.7",
+        "Hidden": false,
+        "Reward": 20,
+        "Total": 1
+    },
+    {
+        "_id": 82211,
+        "Group": 50,
+        "Name": "Opening Night",
+        "Desc": "Complete Act 6 in the Imaginarium Theater on any difficulty.",
+        "Ver": "4.7",
+        "Hidden": false,
+        "Reward": 10,
+        "Total": 1
+    },
+    {
+        "_id": 82210,
+        "Group": 50,
+        "Name": "Opening Night",
+        "Desc": "Complete Act 3 in the Imaginarium Theater on any difficulty.",
+        "Ver": "4.7",
+        "Hidden": false,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
+        "_id": 82209,
+        "Group": 50,
+        "Name": "The Uses of Magic",
+        "Desc": "Learn 3 total Thespian Tricks from Wolfy's Thespian Trove.",
+        "Ver": "4.7",
+        "Hidden": false,
+        "Reward": 5,
+        "Total": 3
+    },
+    {
+        "_id": 82208,
+        "Group": 50,
+        "Name": "More Precious Than Gems",
+        "Desc": "Obtain a total of 9 Toy Medals.",
+        "Ver": "4.7",
+        "Hidden": false,
+        "Reward": 20,
+        "Total": 9
+    },
+    {
+        "_id": 82207,
+        "Group": 50,
+        "Name": "More Precious Than Gems",
+        "Desc": "Obtain a total of 6 Toy Medals.",
+        "Ver": "4.7",
+        "Hidden": false,
+        "Reward": 10,
+        "Total": 6
+    },
+    {
+        "_id": 82206,
+        "Group": 50,
+        "Name": "More Precious Than Gems",
+        "Desc": "Obtain a total of 3 Toy Medals.",
+        "Ver": "4.7",
+        "Hidden": false,
+        "Reward": 5,
+        "Total": 3
+    },
+    {
+        "_id": 82205,
+        "Group": 50,
+        "Name": "Reliable Narrator",
+        "Desc": "Complete an entire performance in the Imaginarium Theater on any difficulty having selected at least 8 Wondrous Boon events.",
+        "Ver": "4.7",
+        "Hidden": false,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
+        "_id": 82204,
+        "Group": 50,
+        "Name": "Fate's Fickle Favor",
+        "Desc": "Complete an entire performance in the Imaginarium Theater on any difficulty having selected at least 8 Mystery Cache events.",
+        "Ver": "4.7",
+        "Hidden": false,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
+        "_id": 82203,
+        "Group": 50,
+        "Name": "Musical Co-Star",
+        "Desc": "Complete an entire performance in the Imaginarium Theater after having invited a Supporting Cast member.",
+        "Ver": "4.7",
+        "Hidden": false,
+        "Reward": 5,
+        "Total": 1
+    },
+    {
         "_id": 82199,
         "Group": 49,
-        "Name": "白の契約者",
-        "Desc": "一度の「召使」への挑戦で、命の契約が付与されている状態で一度も攻撃を受けずに「召使」を倒す。",
+        "Name": "???",
+        "Desc": "???",
         "Ver": "4.6",
         "Hidden": false,
         "Reward": 10,
@@ -3224,8 +3374,8 @@ var _Achievement = [
     {
         "_id": 82197,
         "Group": 49,
-        "Name": "血に飽くなきそなたを…",
-        "Desc": "一度の「召使」への挑戦で、血汐の衝撃を4回発動する。",
+        "Name": "???",
+        "Desc": "???",
         "Ver": "4.6",
         "Hidden": false,
         "Reward": 5,
@@ -3274,8 +3424,8 @@ var _Achievement = [
     {
         "_id": 82192,
         "Group": 0,
-        "Name": "宴のあと",
-        "Desc": "凶月が見届ける中、血の色の宴を乗り越える。",
+        "Name": "???",
+        "Desc": "???",
         "Ver": "4.6",
         "Hidden": true,
         "Reward": 10,
@@ -3284,8 +3434,8 @@ var _Achievement = [
     {
         "_id": 82191,
         "Group": 0,
-        "Name": "人は同じ過ちを…",
-        "Desc": "「遠距離戦ではこっちが有利ぃ…えっ？」",
+        "Name": "???",
+        "Desc": "???",
         "Ver": "4.6",
         "Hidden": true,
         "Reward": 5,
@@ -5115,7 +5265,7 @@ var _Achievement = [
         "_id": 81483,
         "Group": 0,
         "Name": "Contra Mundum",
-        "Desc": "数千年もの間、封印されていたヴィシャップの王が目覚めた…",
+        "Desc": "千年も封印されたヴィシャップの王が目覚めた…",
         "Ver": "4.6",
         "Hidden": true,
         "Reward": 5,
@@ -5195,7 +5345,7 @@ var _Achievement = [
         "_id": 81475,
         "Group": 0,
         "Name": "本に愛されている人間",
-        "Desc": "魔導書を使って色褪せた城にある全ての不思議な本棚を開放する。",
+        "Desc": "魔導書を使って色褪せた城にある全ての不思議な本棚を開放する。JP0H",
         "Ver": "4.6",
         "Hidden": true,
         "Reward": 5,

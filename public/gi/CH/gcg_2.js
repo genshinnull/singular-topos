@@ -472,6 +472,84 @@ var _skills = {
             111102
         ]
     },
+    "11111": {
+        "_id": 11111,
+        "Name": "迅烈倾霜拳",
+        "Desc": "造成 <b>1</b> 点<b><color style='color:#99FFFF;'>[b]2101[a]<color style='color:#99FFFFFF'>冰元素伤害</color></color></b>。",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_CRYO": 1,
+            "GCG_COST_DICE_VOID": 2
+        },
+        "SP": 1,
+        "C": []
+    },
+    "11112": {
+        "_id": 11112,
+        "Name": "冰牙突驰",
+        "Desc": "造成 <b>2</b> 点<b><color style='color:#99FFFF;'>[b]2101[a]<color style='color:#99FFFFFF'>冰元素伤害</color></color></b>，本角色附属<color style='color:#FFFFFFFF'>寒烈的惩裁</color>。",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_CRYO": 3
+        },
+        "SP": 1,
+        "C": [
+            111111
+        ]
+    },
+    "11113": {
+        "_id": 11113,
+        "Name": "黑金狼噬",
+        "Desc": "造成 <b>3</b> 点<b><color style='color:#99FFFF;'>[b]2101[a]<color style='color:#99FFFFFF'>冰元素伤害</color></color></b>，生成<color style='color:#FFFFFFFF'>余威冰锥</color>。<br><color style='color:#FFFFFFFF'>本角色在本回合中受到伤害或治疗每累计到2次时：</color>此技能少花费1个元素骰（最多少花费2个）。",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_CRYO": 3,
+            "GCG_COST_ENERGY": 3
+        },
+        "SP": 0,
+        "C": [
+            111112
+        ]
+    },
+    "11114": {
+        "_id": 11114,
+        "Name": "",
+        "Desc": "",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": []
+    },
+    "11115": {
+        "_id": 11115,
+        "Name": "",
+        "Desc": "",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": []
+    },
+    "11116": {
+        "_id": 11116,
+        "Name": "黑金狼噬",
+        "Desc": "<color style='color:#FFFFFFFF'>本角色在本回合中受到伤害或治疗每累计到2次时：</color>元素爆发少花费1个元素骰（最多少花费2个）。",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": []
+    },
     "12011": {
         "_id": 12011,
         "Name": "水之浅唱",
@@ -995,7 +1073,7 @@ var _skills = {
     "12104": {
         "_id": 12104,
         "Name": "衡平推裁",
-        "Desc": "（需准备1个行动轮）<br>造成 <b>2</b> 点<b><color style='color:#80C0FF;'>[b]2102[a]<color style='color:#80C0FFFF'>水元素伤害</color></color></b>，如果生命值至少为6，则对自身造成1点<color style='color:#FFFFFFFF'>穿透伤害</color>使伤害+1。",
+        "Desc": "（需准备1个行动轮）<br>造成 <b>2</b> 点<b><color style='color:#80C0FF;'>[b]2102[a]<color style='color:#80C0FFFF'>水元素伤害</color></color></b>，如果本角色生命值至少为6，则此伤害+1并对自身造成1点<color style='color:#FFFFFFFF'>穿透伤害</color>。",
         "Tag": [
             "GCG_SKILL_TAG_A"
         ],
@@ -1011,6 +1089,110 @@ var _skills = {
         "Cost": {},
         "SP": 0,
         "C": []
+    },
+    "12111": {
+        "_id": 12111,
+        "Name": "独舞之邀",
+        "Desc": "造成 <b>2</b> 点<b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>物理伤害</color></color></b>。<br><color style='color:#FFFFFFFF'>每回合1次：</color>：如果手牌中没有<color style='color:#FFFFFFFF'>圣俗杂座</color>，则生成手牌<color style='color:#FFFFFFFF'>圣俗杂座</color>。",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_HYDRO": 1,
+            "GCG_COST_DICE_VOID": 2
+        },
+        "SP": 1,
+        "C": [
+            112113
+        ]
+    },
+    "12112": {
+        "_id": 12112,
+        "Name": "孤心沙龙",
+        "Desc": "<color style='color:#FFFFFFFF'>芙宁娜</color>当前处于「[b]3504[a]始基力：荒性」形态：召唤<color style='color:#FFFFFFFF'>沙龙成员</color>。<br>（芙宁娜处于「[b]3505[a]始基力：芒性」形态时，会改为召唤<color style='color:#FFFFFFFF'>众水的歌者</color>）",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_HYDRO": 3
+        },
+        "SP": 1,
+        "C": [
+            112111,
+            112112
+        ]
+    },
+    "12113": {
+        "_id": 12113,
+        "Name": "万众狂欢",
+        "Desc": "造成 <b>3</b> 点<b><color style='color:#80C0FF;'>[b]2102[a]<color style='color:#80C0FFFF'>水元素伤害</color></color></b>，生成<color style='color:#FFFFFFFF'>普世欢腾</color>。",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_HYDRO": 3,
+            "GCG_COST_ENERGY": 2
+        },
+        "SP": 0,
+        "C": [
+            112114
+        ]
+    },
+    "12114": {
+        "_id": 12114,
+        "Name": "",
+        "Desc": "",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": []
+    },
+    "12115": {
+        "_id": 12115,
+        "Name": "始基力：圣俗杂座",
+        "Desc": "【被动】战斗开始时，生成手牌<color style='color:#FFFFFFFF'>圣俗杂座</color>。",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": [
+            112113
+        ]
+    },
+    "12121": {
+        "_id": 12121,
+        "Name": "独舞之邀",
+        "Desc": "造成 <b>2</b> 点<b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>物理伤害</color></color></b>。<br><color style='color:#FFFFFFFF'>每回合1次：</color>：生成手牌<color style='color:#FFFFFFFF'>圣俗杂座</color>。",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_HYDRO": 1,
+            "GCG_COST_DICE_VOID": 2
+        },
+        "SP": 1,
+        "C": [
+            112113
+        ]
+    },
+    "12122": {
+        "_id": 12122,
+        "Name": "孤心沙龙",
+        "Desc": "<color style='color:#FFFFFFFF'>芙宁娜</color>当前处于「[b]3505[a]始基力：芒性」形态：召唤<color style='color:#FFFFFFFF'>众水的歌者</color>。<br>（芙宁娜处于「[b]3504[a]始基力：荒性」形态时，会改为召唤<color style='color:#FFFFFFFF'>沙龙成员</color>）",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_HYDRO": 3
+        },
+        "SP": 1,
+        "C": [
+            112112,
+            112111
+        ]
     },
     "13011": {
         "_id": 13011,
@@ -1536,6 +1718,51 @@ var _skills = {
             113112
         ]
     },
+    "13121": {
+        "_id": 13121,
+        "Name": "炎舞",
+        "Desc": "造成 <b>2</b> 点<b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>物理伤害</color></color></b>。",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_PYRO": 1,
+            "GCG_COST_DICE_VOID": 2
+        },
+        "SP": 1,
+        "C": []
+    },
+    "13122": {
+        "_id": 13122,
+        "Name": "热情拂扫",
+        "Desc": "造成 <b>2</b> 点<b><color style='color:#FF9999;'>[b]2103[a]<color style='color:#FF9999FF'>火元素伤害</color></color></b>，随机<color style='color:#FFFFFFFF'>舍弃</color>1张原本元素骰费用最高的手牌，生成<color style='color:#FFFFFFFF'>热情护盾</color>。",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_PYRO": 3
+        },
+        "SP": 1,
+        "C": [
+            113121
+        ]
+    },
+    "13123": {
+        "_id": 13123,
+        "Name": "叛逆刮弦",
+        "Desc": "造成 <b>3</b> 点<b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>物理伤害</color></color></b>，对所有敌方后台角色造成2点<color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>穿透伤害</color></color>；<color style='color:#FFFFFFFF'>舍弃</color>我方所有手牌，生成<color style='color:#FFFFFFFF'>氛围烈焰</color>。",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_PYRO": 3,
+            "GCG_COST_ENERGY": 2
+        },
+        "SP": 0,
+        "C": [
+            113123
+        ]
+    },
     "14011": {
         "_id": 14011,
         "Name": "罪灭之矢",
@@ -2016,6 +2243,49 @@ var _skills = {
             114102
         ]
     },
+    "14111": {
+        "_id": 14111,
+        "Name": "忍流飞刃斩",
+        "Desc": "造成 <b>2</b> 点<b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>物理伤害</color></color></b>。",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_ELECTRO": 1,
+            "GCG_COST_DICE_VOID": 2
+        },
+        "SP": 1,
+        "C": []
+    },
+    "14112": {
+        "_id": 14112,
+        "Name": "越祓雷草之轮",
+        "Desc": "生成<color style='color:#FFFFFFFF'>越祓草轮</color>。如果本角色生命值至少为6，则对自身造成2点<color style='color:#FFFFFFFF'>穿透伤害</color>。",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_ELECTRO": 3
+        },
+        "SP": 1,
+        "C": [
+            114111
+        ]
+    },
+    "14113": {
+        "_id": 14113,
+        "Name": "御咏鸣神刈山祭",
+        "Desc": "造成 <b>4</b> 点<b><color style='color:#FFACFF;'>[b]2104[a]<color style='color:#FFACFFFF'>雷元素伤害</color></color></b>，治疗本角色2点。",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_ELECTRO": 3,
+            "GCG_COST_ENERGY": 2
+        },
+        "SP": 0,
+        "C": []
+    },
     "15011": {
         "_id": 15011,
         "Name": "简式风灵作成",
@@ -2390,6 +2660,51 @@ var _skills = {
             115082
         ]
     },
+    "15091": {
+        "_id": 15091,
+        "Name": "迴身箭术",
+        "Desc": "造成 <b>2</b> 点<b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>物理伤害</color></color></b>。",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_ANEMO": 1,
+            "GCG_COST_DICE_VOID": 2
+        },
+        "SP": 1,
+        "C": []
+    },
+    "15092": {
+        "_id": 15092,
+        "Name": "非想风天",
+        "Desc": "造成 <b>3</b> 点<b><color style='color:#80FFD7;'>[b]2105[a]<color style='color:#80FFD7FF'>风元素伤害</color></color></b>，本角色附属<color style='color:#FFFFFFFF'>疾风示现</color>。",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_ANEMO": 3
+        },
+        "SP": 1,
+        "C": [
+            115091
+        ]
+    },
+    "15093": {
+        "_id": 15093,
+        "Name": "抟风秘道",
+        "Desc": "造成 <b>1</b> 点<b><color style='color:#80FFD7;'>[b]2105[a]<color style='color:#80FFD7FF'>风元素伤害</color></color></b>，召唤<color style='color:#FFFFFFFF'>赫耀多方面体</color>。",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_ANEMO": 3,
+            "GCG_COST_ENERGY": 2
+        },
+        "SP": 0,
+        "C": [
+            115093
+        ]
+    },
     "16011": {
         "_id": 16011,
         "Name": "千金掷",
@@ -2677,6 +2992,74 @@ var _skills = {
             116061,
             116062
         ]
+    },
+    "16071": {
+        "_id": 16071,
+        "Name": "拂云出手",
+        "Desc": "造成 <b>2</b> 点<b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>物理伤害</color></color></b>。",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_GEO": 1,
+            "GCG_COST_DICE_VOID": 2
+        },
+        "SP": 1,
+        "C": []
+    },
+    "16072": {
+        "_id": 16072,
+        "Name": "旋云开相",
+        "Desc": "生成<color style='color:#FFFFFFFF'>飞云旗阵</color>，本角色附属<color style='color:#FFFFFFFF'>旋云护盾</color>并<color style='color:#FFFFFFFF'>准备技能</color>：<color style='color:#FFFFFFFF'>长枪开相</color>。",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_GEO": 3
+        },
+        "SP": 1,
+        "C": [
+            116073,
+            116071
+        ]
+    },
+    "16073": {
+        "_id": 16073,
+        "Name": "破嶂见旌仪",
+        "Desc": "造成 <b>2</b> 点<b><color style='color:#FFE699;'>[b]2106[a]<color style='color:#FFE699FF'>岩元素伤害</color></color></b>，生成3层<color style='color:#FFFFFFFF'>飞云旗阵</color>。",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_GEO": 3,
+            "GCG_COST_ENERGY": 2
+        },
+        "SP": 0,
+        "C": [
+            116073
+        ]
+    },
+    "16074": {
+        "_id": 16074,
+        "Name": "长枪开相",
+        "Desc": "造成 <b>2</b> 点<b><color style='color:#FFE699;'>[b]2106[a]<color style='color:#FFE699FF'>岩元素伤害</color></color></b>；如果本回合中我方<color style='color:#FFFFFFFF'>舍弃</color>或<color style='color:#FFFFFFFF'>调和</color>过至少1张牌，则此伤害+1。",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": []
+    },
+    "16075": {
+        "_id": 16075,
+        "Name": "",
+        "Desc": "",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": []
     },
     "17011": {
         "_id": 17011,
@@ -3004,6 +3387,52 @@ var _skills = {
         "SP": 0,
         "C": [
             117073
+        ]
+    },
+    "17081": {
+        "_id": 17081,
+        "Name": "旋规设矩",
+        "Desc": "造成 <b>2</b> 点<b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>物理伤害</color></color></b>。",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_DENDRO": 1,
+            "GCG_COST_DICE_VOID": 2
+        },
+        "SP": 1,
+        "C": []
+    },
+    "17082": {
+        "_id": 17082,
+        "Name": "画则巧施",
+        "Desc": "造成 <b>2</b> 点<b><color style='color:#99FF88;'>[b]2107[a]<color style='color:#7EC236FF'>草元素伤害</color></color></b>，生成<color style='color:#FFFFFFFF'>迸发扫描</color>。",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_DENDRO": 3
+        },
+        "SP": 1,
+        "C": [
+            117082
+        ]
+    },
+    "17083": {
+        "_id": 17083,
+        "Name": "繁绘隅穹",
+        "Desc": "造成 <b>3</b> 点<b><color style='color:#99FF88;'>[b]2107[a]<color style='color:#7EC236FF'>草元素伤害</color></color></b>，本角色附属<color style='color:#FFFFFFFF'>梅赫拉克的助力</color>，生成2层<color style='color:#FFFFFFFF'>迸发扫描</color>。",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_DENDRO": 3,
+            "GCG_COST_ENERGY": 2
+        },
+        "SP": 0,
+        "C": [
+            117081,
+            117082
         ]
     },
     "21011": {
@@ -3383,6 +3812,169 @@ var _skills = {
         "SP": 0,
         "C": []
     },
+    "22031": {
+        "_id": 22031,
+        "Name": "波刃锋斩",
+        "Desc": "造成 <b>2</b> 点<b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>物理伤害</color></color></b>。",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_HYDRO": 1,
+            "GCG_COST_DICE_VOID": 2
+        },
+        "SP": 1,
+        "C": []
+    },
+    "22032": {
+        "_id": 22032,
+        "Name": "洄涡锋刃",
+        "Desc": "造成 <b>2</b> 点<b><color style='color:#80C0FF;'>[b]2102[a]<color style='color:#80C0FFFF'>水元素伤害</color></color></b>，然后<color style='color:#FFFFFFFF'>准备技能</color>：<color style='color:#FFFFFFFF'>涟锋旋刃</color>。",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_HYDRO": 3
+        },
+        "SP": 1,
+        "C": []
+    },
+    "22033": {
+        "_id": 22033,
+        "Name": "激流强震",
+        "Desc": "造成 <b>3</b> 点<b><color style='color:#80C0FF;'>[b]2102[a]<color style='color:#80C0FFFF'>水元素伤害</color></color></b>。在对方场上生成<color style='color:#FFFFFFFF'>暗流的诅咒</color>。",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_HYDRO": 3,
+            "GCG_COST_ENERGY": 2
+        },
+        "SP": 0,
+        "C": [
+            122033
+        ]
+    },
+    "22034": {
+        "_id": 22034,
+        "Name": "水之新生",
+        "Desc": "【被动】战斗开始时，初始附属<color style='color:#FFFFFFFF'>水之新生</color>。",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": [
+            122031
+        ]
+    },
+    "22035": {
+        "_id": 22035,
+        "Name": "涟锋旋刃",
+        "Desc": "造成 <b>1</b> 点<b><color style='color:#80C0FF;'>[b]2102[a]<color style='color:#80C0FFFF'>水元素伤害</color></color></b>。",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_HYDRO": 3
+        },
+        "SP": 0,
+        "C": []
+    },
+    "22036": {
+        "_id": 22036,
+        "Name": "激流护罩",
+        "Desc": "【被动】本角色触发<color style='color:#FFFFFFFF'>水之新生</color>时：为其附属<color style='color:#FFFFFFFF'>涌流护罩</color>。",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": [
+            122031,
+            122035
+        ]
+    },
+    "22037": {
+        "_id": 22037,
+        "Name": "护罩碎裂",
+        "Desc": "",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": []
+    },
+    "22038": {
+        "_id": 22038,
+        "Name": "水之新生",
+        "Desc": "",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": []
+    },
+    "22041": {
+        "_id": 22041,
+        "Name": "碎涛旋跃",
+        "Desc": "造成 <b>2</b> 点<b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>物理伤害</color></color></b>。",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_HYDRO": 1,
+            "GCG_COST_DICE_VOID": 2
+        },
+        "SP": 1,
+        "C": []
+    },
+    "22042": {
+        "_id": 22042,
+        "Name": "迸落星雨",
+        "Desc": "造成 <b>2</b> 点<b><color style='color:#80C0FF;'>[b]2102[a]<color style='color:#80C0FFFF'>水元素伤害</color></color></b>，此角色每有3点<color style='color:#FFFFFFFF'>无尽食欲</color>提供的额外最大生命，此伤害+1（最多+4）。然后<color style='color:#FFFFFFFF'>舍弃</color>1张原本元素骰费用最高的手牌。",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_HYDRO": 3
+        },
+        "SP": 1,
+        "C": [
+            122042
+        ]
+    },
+    "22043": {
+        "_id": 22043,
+        "Name": "横噬鲸吞",
+        "Desc": "造成 <b>1</b> 点<b><color style='color:#80C0FF;'>[b]2102[a]<color style='color:#80C0FFFF'>水元素伤害</color></color></b>，对敌方所有后台角色造成1点<color style='color:#FFFFFFFF'>穿透伤害</color>。召唤<color style='color:#FFFFFFFF'>黑色幻影</color>。",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_HYDRO": 3,
+            "GCG_COST_ENERGY": 2
+        },
+        "SP": 0,
+        "C": [
+            122043
+        ]
+    },
+    "22044": {
+        "_id": 22044,
+        "Name": "无尽食欲",
+        "Desc": "【被动】战斗开始时，生成<color style='color:#FFFFFFFF'>深噬之域</color>。",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": [
+            122041
+        ]
+    },
     "23011": {
         "_id": 23011,
         "Name": "突刺",
@@ -3520,6 +4112,28 @@ var _skills = {
         "SP": 0,
         "C": []
     },
+    "23027": {
+        "_id": 23027,
+        "Name": "渊火加护",
+        "Desc": "",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": []
+    },
+    "23028": {
+        "_id": 23028,
+        "Name": "火之新生",
+        "Desc": "",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": []
+    },
     "23031": {
         "_id": 23031,
         "Name": "烧蚀之光",
@@ -3600,6 +4214,118 @@ var _skills = {
         "Cost": {},
         "SP": 0,
         "C": []
+    },
+    "23041": {
+        "_id": 23041,
+        "Name": "重钳碎击",
+        "Desc": "造成 <b>2</b> 点<b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>物理伤害</color></color></b>。",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_PYRO": 1,
+            "GCG_COST_DICE_VOID": 2
+        },
+        "SP": 1,
+        "C": []
+    },
+    "23042": {
+        "_id": 23042,
+        "Name": "烈焰燃绽",
+        "Desc": "造成 <b>1</b> 点<b><color style='color:#FF9999;'>[b]2103[a]<color style='color:#FF9999FF'>火元素伤害</color></color></b>；如果本角色附属有至少7层<color style='color:#FFFFFFFF'>重甲蟹壳</color>，则此伤害+1。<br>然后，本角色附属2层<color style='color:#FFFFFFFF'>重甲蟹壳</color>。",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_PYRO": 3
+        },
+        "SP": 1,
+        "C": [
+            123041
+        ]
+    },
+    "23043": {
+        "_id": 23043,
+        "Name": "战阵爆轰",
+        "Desc": "本角色<color style='color:#FFFFFFFF'>准备技能</color>：<color style='color:#FFFFFFFF'>炽烈轰破</color>。",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_PYRO": 3,
+            "GCG_COST_ENERGY": 2
+        },
+        "SP": 0,
+        "C": []
+    },
+    "23044": {
+        "_id": 23044,
+        "Name": "帝王甲胄",
+        "Desc": "【被动】<color style='color:#FFFFFFFF'>战斗开始时：</color>初始附属5层<color style='color:#FFFFFFFF'>重甲蟹壳</color>。<br><color style='color:#FFFFFFFF'>我方执行任意行动后：</color>如果我方场上存在重甲蟹壳以外的[b]4007[a]<color style='color:#FFFFFFFF'>护盾</color>状态或[b]4007[a]<color style='color:#FFFFFFFF'>护盾</color>出战状态，则将其全部移除；每移除1个，就使角色附属2层<color style='color:#FFFFFFFF'>重甲蟹壳</color>。",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": [
+            123041
+        ]
+    },
+    "23046": {
+        "_id": 23046,
+        "Name": "炽烈轰破",
+        "Desc": "（需准备1个行动轮）<br>造成 <b>1</b> 点<b><color style='color:#FF9999;'>[b]2103[a]<color style='color:#FF9999FF'>火元素伤害</color></color></b>，对敌方所有后台角色造成2点<color style='color:#FFFFFFFF'>穿透伤害</color>。本角色每附属有2层<color style='color:#FFFFFFFF'>重甲蟹壳</color>，就使此技能造成的[b]2103[a]<color style='color:#FF9999FF'>火元素伤害</color>+1。",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": [
+            123041
+        ]
+    },
+    "23047": {
+        "_id": 23047,
+        "Name": "帝王甲胄",
+        "Desc": "",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": []
+    },
+    "23048": {
+        "_id": 23048,
+        "Name": "战阵爆轰",
+        "Desc": "本角色附属3层<color style='color:#FFFFFFFF'>重甲蟹壳</color>并<color style='color:#FFFFFFFF'>准备技能</color>：<color style='color:#FFFFFFFF'>炽烈轰破</color>。",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_PYRO": 3,
+            "GCG_COST_ENERGY": 2
+        },
+        "SP": 0,
+        "C": [
+            123041
+        ]
+    },
+    "23049": {
+        "_id": 23049,
+        "Name": "战阵爆轰",
+        "Desc": "本角色附属6层<color style='color:#FFFFFFFF'>重甲蟹壳</color>并<color style='color:#FFFFFFFF'>准备技能</color>：<color style='color:#FFFFFFFF'>炽烈轰破</color>。",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_PYRO": 3,
+            "GCG_COST_ENERGY": 2
+        },
+        "SP": 0,
+        "C": [
+            123041
+        ]
     },
     "24011": {
         "_id": 24011,
@@ -3934,6 +4660,65 @@ var _skills = {
         "SP": 0,
         "C": []
     },
+    "24051": {
+        "_id": 24051,
+        "Name": "蝎爪钳击",
+        "Desc": "造成 <b>2</b> 点<b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>物理伤害</color></color></b>。",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_ELECTRO": 1,
+            "GCG_COST_DICE_VOID": 2
+        },
+        "SP": 1,
+        "C": []
+    },
+    "24052": {
+        "_id": 24052,
+        "Name": "蝎尾锥刺",
+        "Desc": "造成 <b>3</b> 点<b><color style='color:#FFACFF;'>[b]2104[a]<color style='color:#FFACFFFF'>雷元素伤害</color></color></b>。<br>生成1张<color style='color:#FFFFFFFF'>噬骸能量块</color>，随机置入我方牌库顶部2张牌之中。",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_ELECTRO": 3
+        },
+        "SP": 1,
+        "C": [
+            124051
+        ]
+    },
+    "24053": {
+        "_id": 24053,
+        "Name": "雷锥散射",
+        "Desc": "造成 <b>3</b> 点<b><color style='color:#FFACFF;'>[b]2104[a]<color style='color:#FFACFFFF'>雷元素伤害</color></color></b>，弃置手牌中最多3张<color style='color:#FFFFFFFF'>噬骸能量块</color>，在对方场上生成<color style='color:#FFFFFFFF'>雷锥陷阱</color>。",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_ELECTRO": 3,
+            "GCG_COST_ENERGY": 2
+        },
+        "SP": 0,
+        "C": [
+            124051,
+            124052
+        ]
+    },
+    "24054": {
+        "_id": 24054,
+        "Name": "不朽亡骸 · 雷",
+        "Desc": "【被动】回合结束时，生成2张<color style='color:#FFFFFFFF'>噬骸能量块</color>，随机置入我方牌库顶部10张牌之中。",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": [
+            124051
+        ]
+    },
     "25011": {
         "_id": 25011,
         "Name": "一文字",
@@ -4071,6 +4856,77 @@ var _skills = {
         "Cost": {},
         "SP": 0,
         "C": []
+    },
+    "25031": {
+        "_id": 25031,
+        "Name": "旋尾迅击",
+        "Desc": "造成 <b>2</b> 点<b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>物理伤害</color></color></b>。",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_ANEMO": 1,
+            "GCG_COST_DICE_VOID": 2
+        },
+        "SP": 1,
+        "C": []
+    },
+    "25032": {
+        "_id": 25032,
+        "Name": "盘绕风引",
+        "Desc": "造成 <b>2</b> 点<b><color style='color:#80FFD7;'>[b]2105[a]<color style='color:#80FFD7FF'>风元素伤害</color></color></b>，抓1张<color style='color:#FFFFFFFF'>噬骸能量块</color>；然后，手牌中每有1张<color style='color:#FFFFFFFF'>噬骸能量块</color>，抓1张牌（每回合最多抓2张)。",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_ANEMO": 3
+        },
+        "SP": 1,
+        "C": [
+            124051
+        ]
+    },
+    "25033": {
+        "_id": 25033,
+        "Name": "错落风涡",
+        "Desc": "造成 <b>2</b> 点<b><color style='color:#80FFD7;'>[b]2105[a]<color style='color:#80FFD7FF'>风元素伤害</color></color></b>，<color style='color:#FFFFFFFF'>舍弃</color>手牌中所有的<color style='color:#FFFFFFFF'>噬骸能量块</color>，每<color style='color:#FFFFFFFF'>舍弃</color>2张，此次伤害翻倍1次。",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_ANEMO": 3,
+            "GCG_COST_ENERGY": 2
+        },
+        "SP": 0,
+        "C": [
+            124051
+        ]
+    },
+    "25034": {
+        "_id": 25034,
+        "Name": "不朽亡骸 · 风",
+        "Desc": "【被动】战斗开始时，生成6张<color style='color:#FFFFFFFF'>噬骸能量块</color>，均匀放入牌库。",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": [
+            124051
+        ]
+    },
+    "25035": {
+        "_id": 25035,
+        "Name": "不朽亡骸 · 风",
+        "Desc": "【被动】战斗开始时，生成6张<color style='color:#FFFFFFFF'>噬骸能量块</color>，均匀放入牌库。",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": [
+            124051
+        ]
     },
     "26011": {
         "_id": 26011,
@@ -4297,6 +5153,68 @@ var _skills = {
         "SP": 0,
         "C": [
             127011
+        ]
+    },
+    "27021": {
+        "_id": 27021,
+        "Name": "失乡重击",
+        "Desc": "造成 <b>2</b> 点<b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>物理伤害</color></color></b>。",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_DENDRO": 1,
+            "GCG_COST_DICE_VOID": 2
+        },
+        "SP": 1,
+        "C": []
+    },
+    "27022": {
+        "_id": 27022,
+        "Name": "生命流束",
+        "Desc": "造成 <b>2</b> 点<b><color style='color:#99FF88;'>[b]2107[a]<color style='color:#7EC236FF'>草元素伤害</color></color></b>，抓1张<color style='color:#FFFFFFFF'>唤醒眷属</color>，生成1层<color style='color:#FFFFFFFF'>绿洲之滋养</color>。",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_DENDRO": 3
+        },
+        "SP": 1,
+        "C": [
+            127021,
+            127026
+        ]
+    },
+    "27023": {
+        "_id": 27023,
+        "Name": "终景迸落",
+        "Desc": "造成 <b>4</b> 点<b><color style='color:#99FF88;'>[b]2107[a]<color style='color:#7EC236FF'>草元素伤害</color></color></b>，抓1张<color style='color:#FFFFFFFF'>唤醒眷属</color>，生成2层<color style='color:#FFFFFFFF'>绿洲之滋养</color>。",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_DENDRO": 3,
+            "GCG_COST_ENERGY": 2
+        },
+        "SP": 0,
+        "C": [
+            127021,
+            127026
+        ]
+    },
+    "27024": {
+        "_id": 27024,
+        "Name": "增殖感召",
+        "Desc": "【被动】战斗开始时，生成6张<color style='color:#FFFFFFFF'>唤醒眷属</color>，随机放入牌库。我方召唤4个<color style='color:#FFFFFFFF'>增殖生命体</color>后，此角色附属<color style='color:#FFFFFFFF'>重燃的绿洲之心</color>，并获得2点<color style='color:#FFFFFFFF'>[b]4007[a]<color style='color:#FFFFFFFF'>护盾</color></color>。",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": [
+            127021,
+            127022,
+            127027
         ]
     },
     "30011": {
@@ -4667,6 +5585,218 @@ var _skills = {
     "30073": {
         "_id": 30073,
         "Name": "爆发射击",
+        "Desc": "造成 <b>4</b> 点<b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>物理伤害</color></color></b>。",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_SAME": 3,
+            "GCG_COST_ENERGY": 2
+        },
+        "SP": 0,
+        "C": []
+    },
+    "30081": {
+        "_id": 30081,
+        "Name": "冲撞",
+        "Desc": "造成 <b>1</b> 点<b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>物理伤害</color></color></b>。",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_VOID": 2
+        },
+        "SP": 1,
+        "C": []
+    },
+    "30082": {
+        "_id": 30082,
+        "Name": "强劲冲撞",
+        "Desc": "造成 <b>2</b> 点<b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>物理伤害</color></color></b>。",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_SAME": 3
+        },
+        "SP": 1,
+        "C": []
+    },
+    "30083": {
+        "_id": 30083,
+        "Name": "积蓄能量",
+        "Desc": "造成 <b>3</b> 点<b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>物理伤害</color></color></b>，此角色恢复到原本的「荒」/「芒」形态。",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_SAME": 3,
+            "GCG_COST_ENERGY": 1
+        },
+        "SP": 0,
+        "C": []
+    },
+    "30091": {
+        "_id": 30091,
+        "Name": "冲撞",
+        "Desc": "造成 <b>2</b> 点<b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>物理伤害</color></color></b>。",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_VOID": 3
+        },
+        "SP": 1,
+        "C": []
+    },
+    "30092": {
+        "_id": 30092,
+        "Name": "能量增幅 · 荒",
+        "Desc": "造成 <b>2</b> 点<b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>物理伤害</color></color></b>，本角色附属<color style='color:#FFFFFFFF'>能量强化 · 荒</color>。",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_SAME": 3
+        },
+        "SP": 1,
+        "C": [
+            130091
+        ]
+    },
+    "30093": {
+        "_id": 30093,
+        "Name": "能量爆轰 · 荒",
+        "Desc": "造成 <b>3</b> 点<b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>物理伤害</color></color></b>，本角色附属<color style='color:#FFFFFFFF'>能量强化 · 荒</color>。",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_SAME": 3,
+            "GCG_COST_ENERGY": 1
+        },
+        "SP": 0,
+        "C": [
+            130091
+        ]
+    },
+    "30094": {
+        "_id": 30094,
+        "Name": "机体强化 · 荒",
+        "Desc": "我方角色造成的伤害+1。",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": []
+    },
+    "30095": {
+        "_id": 30095,
+        "Name": "能源特征：荒性",
+        "Desc": "<color style='color:#FFFFFFFF'>受到具有「[b]3505[a]始基力：芒性」的角色造成的伤害后：</color>此角色转换为<color style='color:#FFFFFFFF'>「失能形态」</color>，并且直到本回合结束前<color style='color:#FFFFFFFF'>无法使用技能</color>。",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": []
+    },
+    "30101": {
+        "_id": 30101,
+        "Name": "冲撞",
+        "Desc": "造成 <b>2</b> 点<b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>物理伤害</color></color></b>。",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_VOID": 3
+        },
+        "SP": 1,
+        "C": []
+    },
+    "30102": {
+        "_id": 30102,
+        "Name": "能量增幅 ·  · 芒",
+        "Desc": "造成 <b>2</b> 点<b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>物理伤害</color></color></b>，本角色附属<color style='color:#FFFFFFFF'>能量强化 · 芒</color>。",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_SAME": 3
+        },
+        "SP": 1,
+        "C": [
+            130101
+        ]
+    },
+    "30103": {
+        "_id": 30103,
+        "Name": "能量爆轰 · 芒",
+        "Desc": "造成 <b>2</b> 点<b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>物理伤害</color></color></b>，本角色附属<color style='color:#FFFFFFFF'>能量强化 · 芒</color>。",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_SAME": 3,
+            "GCG_COST_ENERGY": 1
+        },
+        "SP": 0,
+        "C": [
+            130101
+        ]
+    },
+    "30104": {
+        "_id": 30104,
+        "Name": "机体修复 · 芒",
+        "Desc": "<color style='color:#FFFFFFFF'>我方角色使用技能后：</color>治疗我方受伤最多的角色1点。",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": []
+    },
+    "30105": {
+        "_id": 30105,
+        "Name": "能源特征：芒性",
+        "Desc": "<color style='color:#FFFFFFFF'>受到具有「[b]3504[a]始基力：荒性」的角色造成的伤害后：</color>此角色转换为<color style='color:#FFFFFFFF'>「失能形态」</color>，并且直到本回合结束前<color style='color:#FFFFFFFF'>无法使用技能</color>。",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": []
+    },
+    "30111": {
+        "_id": 30111,
+        "Name": "迅捷轻击",
+        "Desc": "造成 <b>1</b> 点<b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>物理伤害</color></color></b>。",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_VOID": 2
+        },
+        "SP": 1,
+        "C": []
+    },
+    "30112": {
+        "_id": 30112,
+        "Name": "军刺直击",
+        "Desc": "造成 <b>3</b> 点<b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>物理伤害</color></color></b>。",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_SAME": 3
+        },
+        "SP": 1,
+        "C": []
+    },
+    "30113": {
+        "_id": 30113,
+        "Name": "踢击斜斩",
         "Desc": "造成 <b>4</b> 点<b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>物理伤害</color></color></b>。",
         "Tag": [
             "GCG_SKILL_TAG_Q"
@@ -5528,6 +6658,71 @@ var _skills = {
             "GCG_COST_DICE_HYDRO": 3,
             "GCG_COST_ENERGY": 2
         },
+        "SP": 0,
+        "C": []
+    },
+    "32081": {
+        "_id": 32081,
+        "Name": "迅猛踢击",
+        "Desc": "造成 <b>2</b> 点<b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>物理伤害</color></color></b>。",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_HYDRO": 1,
+            "GCG_COST_DICE_VOID": 2
+        },
+        "SP": 1,
+        "C": []
+    },
+    "32082": {
+        "_id": 32082,
+        "Name": "蹈刃旋舞",
+        "Desc": "造成 <b>3</b> 点<b><color style='color:#80C0FF;'>[b]2102[a]<color style='color:#80C0FFFF'>水元素伤害</color></color></b>。",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_HYDRO": 3
+        },
+        "SP": 1,
+        "C": []
+    },
+    "32083": {
+        "_id": 32083,
+        "Name": "舞刃霰旋",
+        "Desc": "造成 <b>5</b> 点<b><color style='color:#80C0FF;'>[b]2102[a]<color style='color:#80C0FFFF'>水元素伤害</color></color></b>。",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_HYDRO": 3,
+            "GCG_COST_ENERGY": 2
+        },
+        "SP": 0,
+        "C": []
+    },
+    "32084": {
+        "_id": 32084,
+        "Name": "支援单位 · 荒",
+        "Desc": "【被动】战斗开始时，初始生成<color style='color:#FFFFFFFF'>机关 · 区域警戒型 · 荒</color>。",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": [
+            132081
+        ]
+    },
+    "32085": {
+        "_id": 32085,
+        "Name": "能源特性 · 荒",
+        "Desc": "<color style='color:#FFFFFFFF'>受到具有「[b]3505[a]始基力：芒性」的角色造成的伤害后：</color>此角色转换为<color style='color:#FFFFFFFF'>「失能形态」</color>，并且直到本回合结束前<color style='color:#FFFFFFFF'>无法使用技能</color>。",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
         "SP": 0,
         "C": []
     },
@@ -6531,6 +7726,113 @@ var _skills = {
             134091
         ]
     },
+    "34101": {
+        "_id": 34101,
+        "Name": "法杖敲击",
+        "Desc": "造成 <b>1</b> 点<b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>物理伤害</color></color></b>。",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_VOID": 2
+        },
+        "SP": 1,
+        "C": []
+    },
+    "34102": {
+        "_id": 34102,
+        "Name": "轰雷图腾",
+        "Desc": "造成 <b>2</b> 点<b><color style='color:#FFACFF;'>[b]2104[a]<color style='color:#FFACFFFF'>雷元素伤害</color></color></b>，在敌方场上生成<color style='color:#FFFFFFFF'>唤雷法杖</color>。",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_ELECTRO": 3
+        },
+        "SP": 1,
+        "C": [
+            134101
+        ]
+    },
+    "34103": {
+        "_id": 34103,
+        "Name": "落雷术",
+        "Desc": "造成 <b>5</b> 点<b><color style='color:#FFACFF;'>[b]2104[a]<color style='color:#FFACFFFF'>雷元素伤害</color></color></b>。",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_ELECTRO": 3,
+            "GCG_COST_ENERGY": 2
+        },
+        "SP": 0,
+        "C": []
+    },
+    "34111": {
+        "_id": 34111,
+        "Name": "军刺直击",
+        "Desc": "造成 <b>2</b> 点<b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>物理伤害</color></color></b>。",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_ELECTRO": 1,
+            "GCG_COST_DICE_VOID": 2
+        },
+        "SP": 1,
+        "C": []
+    },
+    "34112": {
+        "_id": 34112,
+        "Name": "霆电掠袭",
+        "Desc": "造成 <b>3</b> 点<b><color style='color:#FFACFF;'>[b]2104[a]<color style='color:#FFACFFFF'>雷元素伤害</color></color></b>。",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_ELECTRO": 3
+        },
+        "SP": 1,
+        "C": []
+    },
+    "34113": {
+        "_id": 34113,
+        "Name": "腾跃霆击",
+        "Desc": "造成 <b>5</b> 点<b><color style='color:#FFACFF;'>[b]2104[a]<color style='color:#FFACFFFF'>雷元素伤害</color></color></b>。",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_ELECTRO": 3,
+            "GCG_COST_ENERGY": 2
+        },
+        "SP": 0,
+        "C": []
+    },
+    "34114": {
+        "_id": 34114,
+        "Name": "支援单位 · 芒",
+        "Desc": "【被动】战斗开始时，初始生成<color style='color:#FFFFFFFF'>机关 · 区域警戒型 · 芒</color>。",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": [
+            134111
+        ]
+    },
+    "34115": {
+        "_id": 34115,
+        "Name": "能源特性 · 芒",
+        "Desc": "<color style='color:#FFFFFFFF'>受到具有「[b]3504[a]始基力：荒性」的角色造成的伤害后：</color>此角色转换为<color style='color:#FFFFFFFF'>「失能形态」</color>，并且直到本回合结束前<color style='color:#FFFFFFFF'>无法使用技能</color>。",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": []
+    },
     "35011": {
         "_id": 35011,
         "Name": "杖击",
@@ -7186,375 +8488,6 @@ var _skills = {
         "Cost": {},
         "SP": 0,
         "C": []
-    },
-    "14111": {
-        "_id": 14111,
-        "Name": "忍流飞刃斩",
-        "Desc": "造成__KEY__DAMAGE点__KEY__ELEMENT。",
-        "Tag": [
-            "GCG_SKILL_TAG_A"
-        ],
-        "Cost": {
-            "GCG_COST_DICE_ELECTRO": 1,
-            "GCG_COST_DICE_VOID": 2
-        },
-        "SP": 1,
-        "C": []
-    },
-    "14112": {
-        "_id": 14112,
-        "Name": "越祓雷草之轮",
-        "Desc": "生成<color style='color:#FFFFFFFF'>越祓草轮</color>。如果本角色生命值至少为6，则对自身造成2点<color style='color:#FFFFFFFF'>穿透伤害</color>。",
-        "Tag": [
-            "GCG_SKILL_TAG_E"
-        ],
-        "Cost": {
-            "GCG_COST_DICE_ELECTRO": 3
-        },
-        "SP": 1,
-        "C": [
-            114111
-        ]
-    },
-    "14113": {
-        "_id": 14113,
-        "Name": "御咏鸣神刈山祭",
-        "Desc": "造成__KEY__DAMAGE点__KEY__ELEMENT，治疗本角色2点。",
-        "Tag": [
-            "GCG_SKILL_TAG_Q"
-        ],
-        "Cost": {
-            "GCG_COST_DICE_ELECTRO": 3,
-            "GCG_COST_ENERGY": 2
-        },
-        "SP": 0,
-        "C": []
-    },
-    "15091": {
-        "_id": 15091,
-        "Name": "迴身箭术",
-        "Desc": "造成__KEY__DAMAGE点__KEY__ELEMENT。",
-        "Tag": [
-            "GCG_SKILL_TAG_A"
-        ],
-        "Cost": {
-            "GCG_COST_DICE_ANEMO": 1,
-            "GCG_COST_DICE_VOID": 2
-        },
-        "SP": 1,
-        "C": []
-    },
-    "15092": {
-        "_id": 15092,
-        "Name": "非想风天",
-        "Desc": "造成__KEY__DAMAGE点__KEY__ELEMENT，本角色附属<color style='color:#FFFFFFFF'>疾风示现</color>。",
-        "Tag": [
-            "GCG_SKILL_TAG_E"
-        ],
-        "Cost": {
-            "GCG_COST_DICE_ANEMO": 3
-        },
-        "SP": 1,
-        "C": [
-            115091
-        ]
-    },
-    "15093": {
-        "_id": 15093,
-        "Name": "抟风秘道",
-        "Desc": "造成__KEY__DAMAGE点__KEY__ELEMENT，召唤<color style='color:#FFFFFFFF'>赫耀多方面体</color>。",
-        "Tag": [
-            "GCG_SKILL_TAG_Q"
-        ],
-        "Cost": {
-            "GCG_COST_DICE_ANEMO": 3,
-            "GCG_COST_ENERGY": 2
-        },
-        "SP": 0,
-        "C": [
-            115093
-        ]
-    },
-    "22031": {
-        "_id": 22031,
-        "Name": "波刃锋斩",
-        "Desc": "造成__KEY__DAMAGE点__KEY__ELEMENT。",
-        "Tag": [
-            "GCG_SKILL_TAG_A"
-        ],
-        "Cost": {
-            "GCG_COST_DICE_HYDRO": 1,
-            "GCG_COST_DICE_VOID": 2
-        },
-        "SP": 1,
-        "C": []
-    },
-    "22032": {
-        "_id": 22032,
-        "Name": "洄涡锋刃",
-        "Desc": "造成__KEY__DAMAGE点__KEY__ELEMENT，然后<color style='color:#FFFFFFFF'>准备技能</color>：<color style='color:#FFFFFFFF'>涟锋旋刃</color>。",
-        "Tag": [
-            "GCG_SKILL_TAG_E"
-        ],
-        "Cost": {
-            "GCG_COST_DICE_HYDRO": 3
-        },
-        "SP": 1,
-        "C": []
-    },
-    "22033": {
-        "_id": 22033,
-        "Name": "激流强震",
-        "Desc": "造成__KEY__DAMAGE点__KEY__ELEMENT。在对方场上生成<color style='color:#FFFFFFFF'>暗流的诅咒</color>。",
-        "Tag": [
-            "GCG_SKILL_TAG_Q"
-        ],
-        "Cost": {
-            "GCG_COST_DICE_HYDRO": 3,
-            "GCG_COST_ENERGY": 2
-        },
-        "SP": 0,
-        "C": [
-            122033
-        ]
-    },
-    "22034": {
-        "_id": 22034,
-        "Name": "水之新生",
-        "Desc": "【被动】战斗开始时，初始附属<color style='color:#FFFFFFFF'>水之新生</color>。",
-        "Tag": [
-            "GCG_SKILL_TAG_PASSIVE"
-        ],
-        "Cost": {},
-        "SP": 0,
-        "C": [
-            122031
-        ]
-    },
-    "22035": {
-        "_id": 22035,
-        "Name": "涟锋旋刃",
-        "Desc": "造成__KEY__DAMAGE点__KEY__ELEMENT。",
-        "Tag": [
-            "GCG_SKILL_TAG_E"
-        ],
-        "Cost": {
-            "GCG_COST_DICE_HYDRO": 3
-        },
-        "SP": 0,
-        "C": []
-    },
-    "22036": {
-        "_id": 22036,
-        "Name": "激流护罩",
-        "Desc": "【被动】本角色触发<color style='color:#FFFFFFFF'>水之新生</color>时：为其附属<color style='color:#FFFFFFFF'>涌流护罩</color>。",
-        "Tag": [
-            "GCG_SKILL_TAG_PASSIVE"
-        ],
-        "Cost": {},
-        "SP": 0,
-        "C": [
-            122031,
-            122035
-        ]
-    },
-    "22037": {
-        "_id": 22037,
-        "Name": "护罩碎裂",
-        "Desc": "",
-        "Tag": [
-            "GCG_SKILL_TAG_PASSIVE"
-        ],
-        "Cost": {},
-        "SP": 0,
-        "C": []
-    },
-    "22038": {
-        "_id": 22038,
-        "Name": "水之新生",
-        "Desc": "",
-        "Tag": [
-            "GCG_SKILL_TAG_PASSIVE"
-        ],
-        "Cost": {},
-        "SP": 0,
-        "C": []
-    },
-    "23027": {
-        "_id": 23027,
-        "Name": "渊火加护",
-        "Desc": "",
-        "Tag": [
-            "GCG_SKILL_TAG_PASSIVE"
-        ],
-        "Cost": {},
-        "SP": 0,
-        "C": []
-    },
-    "23028": {
-        "_id": 23028,
-        "Name": "火之新生",
-        "Desc": "",
-        "Tag": [
-            "GCG_SKILL_TAG_PASSIVE"
-        ],
-        "Cost": {},
-        "SP": 0,
-        "C": []
-    },
-    "23041": {
-        "_id": 23041,
-        "Name": "重钳碎击",
-        "Desc": "造成__KEY__DAMAGE点__KEY__ELEMENT。",
-        "Tag": [
-            "GCG_SKILL_TAG_A"
-        ],
-        "Cost": {
-            "GCG_COST_DICE_PYRO": 1,
-            "GCG_COST_DICE_VOID": 2
-        },
-        "SP": 1,
-        "C": []
-    },
-    "23042": {
-        "_id": 23042,
-        "Name": "烈焰燃绽",
-        "Desc": "造成__KEY__DAMAGE点__KEY__ELEMENT；如果本角色附属有至少7层<color style='color:#FFFFFFFF'>重甲蟹壳</color>，则此伤害+1。<br>然后，本角色附属2层<color style='color:#FFFFFFFF'>重甲蟹壳</color>。",
-        "Tag": [
-            "GCG_SKILL_TAG_E"
-        ],
-        "Cost": {
-            "GCG_COST_DICE_PYRO": 3
-        },
-        "SP": 1,
-        "C": [
-            123041
-        ]
-    },
-    "23043": {
-        "_id": 23043,
-        "Name": "战阵爆轰",
-        "Desc": "本角色<color style='color:#FFFFFFFF'>准备技能</color>：<color style='color:#FFFFFFFF'>炽烈轰破</color>。",
-        "Tag": [
-            "GCG_SKILL_TAG_Q"
-        ],
-        "Cost": {
-            "GCG_COST_DICE_PYRO": 3,
-            "GCG_COST_ENERGY": 2
-        },
-        "SP": 0,
-        "C": []
-    },
-    "23044": {
-        "_id": 23044,
-        "Name": "帝王甲胄",
-        "Desc": "【被动】<color style='color:#FFFFFFFF'>战斗开始时：</color>初始附属5层<color style='color:#FFFFFFFF'>重甲蟹壳</color>。<br><color style='color:#FFFFFFFF'>我方执行任意行动后：</color>如果我方场上存在重甲蟹壳以外的[b]4007[a]<color style='color:#FFFFFFFF'>护盾</color>状态或[b]4007[a]<color style='color:#FFFFFFFF'>护盾</color>出战状态，则将其全部移除；每移除1个，就使角色附属2层<color style='color:#FFFFFFFF'>重甲蟹壳</color>。",
-        "Tag": [
-            "GCG_SKILL_TAG_PASSIVE"
-        ],
-        "Cost": {},
-        "SP": 0,
-        "C": [
-            123041
-        ]
-    },
-    "23046": {
-        "_id": 23046,
-        "Name": "炽烈轰破",
-        "Desc": "（需准备1个行动轮）<br>造成__KEY__DAMAGE点__KEY__ELEMENT，对敌方所有后台角色造成2点<color style='color:#FFFFFFFF'>穿透伤害</color>。本角色每附属有2层<color style='color:#FFFFFFFF'>重甲蟹壳</color>，就使此技能造成的[b]2103[a]<color style='color:#FF9999FF'>火元素伤害</color>+1。",
-        "Tag": [
-            "GCG_SKILL_TAG_Q"
-        ],
-        "Cost": {},
-        "SP": 0,
-        "C": [
-            123041
-        ]
-    },
-    "23047": {
-        "_id": 23047,
-        "Name": "帝王甲胄",
-        "Desc": "",
-        "Tag": [
-            "GCG_SKILL_TAG_PASSIVE"
-        ],
-        "Cost": {},
-        "SP": 0,
-        "C": []
-    },
-    "23048": {
-        "_id": 23048,
-        "Name": "战阵爆轰",
-        "Desc": "本角色附属3层<color style='color:#FFFFFFFF'>重甲蟹壳</color>并<color style='color:#FFFFFFFF'>准备技能</color>：<color style='color:#FFFFFFFF'>炽烈轰破</color>。",
-        "Tag": [
-            "GCG_SKILL_TAG_Q"
-        ],
-        "Cost": {
-            "GCG_COST_DICE_PYRO": 3,
-            "GCG_COST_ENERGY": 2
-        },
-        "SP": 0,
-        "C": [
-            123041
-        ]
-    },
-    "23049": {
-        "_id": 23049,
-        "Name": "战阵爆轰",
-        "Desc": "本角色附属6层<color style='color:#FFFFFFFF'>重甲蟹壳</color>并<color style='color:#FFFFFFFF'>准备技能</color>：<color style='color:#FFFFFFFF'>炽烈轰破</color>。",
-        "Tag": [
-            "GCG_SKILL_TAG_Q"
-        ],
-        "Cost": {
-            "GCG_COST_DICE_PYRO": 3,
-            "GCG_COST_ENERGY": 2
-        },
-        "SP": 0,
-        "C": [
-            123041
-        ]
-    },
-    "34101": {
-        "_id": 34101,
-        "Name": "法杖敲击",
-        "Desc": "造成__KEY__DAMAGE点__KEY__ELEMENT。",
-        "Tag": [
-            "GCG_SKILL_TAG_A"
-        ],
-        "Cost": {
-            "GCG_COST_DICE_VOID": 2
-        },
-        "SP": 1,
-        "C": []
-    },
-    "34102": {
-        "_id": 34102,
-        "Name": "轰雷图腾",
-        "Desc": "造成__KEY__DAMAGE点__KEY__ELEMENT，在敌方场上生成<color style='color:#FFFFFFFF'>唤雷法杖</color>。",
-        "Tag": [
-            "GCG_SKILL_TAG_E"
-        ],
-        "Cost": {
-            "GCG_COST_DICE_ELECTRO": 3
-        },
-        "SP": 1,
-        "C": [
-            134101
-        ]
-    },
-    "34103": {
-        "_id": 34103,
-        "Name": "落雷术",
-        "Desc": "造成__KEY__DAMAGE点__KEY__ELEMENT。",
-        "Tag": [
-            "GCG_SKILL_TAG_Q"
-        ],
-        "Cost": {
-            "GCG_COST_DICE_ELECTRO": 3,
-            "GCG_COST_ENERGY": 2
-        },
-        "SP": 0,
-        "C": []
     }
 }
 
@@ -7663,7 +8596,7 @@ var _ref = {
     "111062": {
         "_id": 111062,
         "Name": "光降之剑",
-        "Desc": "<color style='color:#FFFFFFFF'>优菈使用「普通攻击」或「元素战技」时：</color>此牌累积2点「能量层数」，但是优菈不会获得充能。<br><color style='color:#FFFFFFFF'>结束阶段：</color>弃置此牌，造成3点[b]2100[a]<color style='color:#FFFFFFFF'>物理伤害</color>；每有1点「能量层数」，都使此伤害+1。<br>（影响此牌「<color style='color:#FFFFFFFF'>可用次数</color>」的效果会作用于「<color style='color:#FFFFFFFF'>能量层数</color>」。）",
+        "Desc": "<color style='color:#FFFFFFFF'>优菈使用「普通攻击」或「元素战技」时：</color>此牌累积2点<color style='color:#FFFFFFFF'>「能量层数」</color>，但是优菈不会获得充能。<br><color style='color:#FFFFFFFF'>结束阶段：</color>弃置此牌，造成3点[b]2100[a]<color style='color:#FFFFFFFF'>物理伤害</color>；每有1点<color style='color:#FFFFFFFF'>「能量层数」</color>，都使此伤害+1。<br>（影响此牌「<color style='color:#FFFFFFFF'>可用次数</color>」的效果会作用于<color style='color:#FFFFFFFF'>「能量层数」</color>。）",
         "Tag": [],
         "Cost": {}
     },
@@ -7729,6 +8662,20 @@ var _ref = {
         "_id": 111102,
         "Name": "临事场域",
         "Desc": "<color style='color:#FFFFFFFF'>结束阶段：</color>造成1点[b]2101[a]<color style='color:#99FFFFFF'>冰元素伤害</color>，治疗我方出战角色1点。<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>可用次数</color>：2</color>",
+        "Tag": [],
+        "Cost": {}
+    },
+    "111111": {
+        "_id": 111111,
+        "Name": "寒烈的惩裁",
+        "Desc": "<color style='color:#FFFFFFFF'>角色进行普通攻击时：</color>如果角色生命至少为6，则此技能少花费1个[b]1101[a]<color style='color:#99FFFFFF'>冰元素</color>，伤害+2，且对自身造成1点<color style='color:#FFFFFFFF'>穿透伤害</color>。<br>如果角色生命不多于5，则使此伤害+1，并且技能结算后治疗角色2点。<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>可用次数</color>：2</color>",
+        "Tag": [],
+        "Cost": {}
+    },
+    "111112": {
+        "_id": 111112,
+        "Name": "余威冰锥",
+        "Desc": "<color style='color:#FFFFFFFF'>我方选择行动前：</color>造成2点[b]2101[a]<color style='color:#99FFFFFF'>冰元素伤害</color>。<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>可用次数</color>：1</color>",
         "Tag": [],
         "Cost": {}
     },
@@ -7874,6 +8821,35 @@ var _ref = {
         "Tag": [],
         "Cost": {}
     },
+    "112111": {
+        "_id": 112111,
+        "Name": "沙龙成员",
+        "Desc": "<color style='color:#FFFFFFFF'>结束阶段：</color>造成1点[b]2102[a]<color style='color:#80C0FFFF'>水元素伤害</color>。如果我方存在生命值至少为6的角色，则对一位受伤最少的我方角色造成1点<color style='color:#FFFFFFFF'>穿透伤害</color>，然后再造成1点[b]2102[a]<color style='color:#80C0FFFF'>水元素伤害</color>。<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>可用次数</color>：2</color>（可叠加，最多叠加到4次）",
+        "Tag": [],
+        "Cost": {}
+    },
+    "112112": {
+        "_id": 112112,
+        "Name": "众水的歌者",
+        "Desc": "<color style='color:#FFFFFFFF'>结束阶段：</color>治疗所有我方角色1点。如果我方存在生命值不多于5的角色，则再治疗一位受伤最多的角色1点。<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>可用次数</color>：2</color>（可叠加，最多叠加到4次）",
+        "Tag": [],
+        "Cost": {}
+    },
+    "112113": {
+        "_id": 112113,
+        "Name": "圣俗杂座",
+        "Desc": "在「[b]3504[a]始基力：荒性」和「[b]3505[a]始基力：芒性」之中，切换芙宁娜的形态。<br>如果我方场上存在<color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>沙龙成员</color></color>或<color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>众水的歌者</color></color>，也切换其形态。",
+        "Tag": [],
+        "Cost": {},
+        "Ref": 3
+    },
+    "112114": {
+        "_id": 112114,
+        "Name": "普世欢腾",
+        "Desc": "<color style='color:#FFFFFFFF'>我方出战角色受到伤害或治疗后：</color>叠加1点<color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>狂欢值</color></color>。<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>持续回合</color>：2</color>",
+        "Tag": [],
+        "Cost": {}
+    },
     "113011": {
         "_id": 113011,
         "Name": "火元素附魔",
@@ -7995,6 +8971,22 @@ var _ref = {
         "Tag": [],
         "Cost": {}
     },
+    "113121": {
+        "_id": 113121,
+        "Name": "热情护盾",
+        "Desc": "为我方出战角色提供<color style='color:#FFFFFFFF'>2点[b]4007[a]<color style='color:#FFFFFFFF'>护盾</color></color>。",
+        "Tag": [
+            "GCG_TAG_SHEILD"
+        ],
+        "Cost": {}
+    },
+    "113123": {
+        "_id": 113123,
+        "Name": "氛围烈焰",
+        "Desc": "<color style='color:#FFFFFFFF'>我方宣布结束时：</color>如果我方的手牌数量不多于1，则造成1点[b]2103[a]<color style='color:#FF9999FF'>火元素伤害</color>。<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>可用次数</color>：2</color>",
+        "Tag": [],
+        "Cost": {}
+    },
     "114011": {
         "_id": 114011,
         "Name": "奥兹",
@@ -8012,7 +9004,7 @@ var _ref = {
     "114031": {
         "_id": 114031,
         "Name": "雷楔",
-        "Desc": "<color style='color:#FFFFFFFF'>战斗行动</color>：将刻晴切换到场上，立刻使用星斗归位。本次星斗归位会为刻晴附属<color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>雷元素附魔</color></color>，但是不会再生成雷楔。<br>（刻晴使用星斗归位时，如果此牌在手中：不会再生成雷楔，而是改为弃置此牌，并为刻晴附属<color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>雷元素附魔</color></color>）",
+        "Desc": "<color style='color:#FFFFFFFF'>战斗行动</color>：将刻晴切换到场上，立刻使用星斗归位。本次星斗归位会为刻晴附属<color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>雷元素附魔</color></color>，但是不会再生成雷楔。<br>（刻晴使用星斗归位时，如果此牌在手中：不会再生成雷楔，而是改为<color style='color:#FFFFFFFF'>舍弃</color>此牌，并为刻晴附属<color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>雷元素附魔</color></color>）",
         "Tag": [
             "GCG_TAG_TALENT",
             "GCG_TAG_SLOWLY"
@@ -8083,7 +9075,7 @@ var _ref = {
     "114072": {
         "_id": 114072,
         "Name": "诸愿百眼之轮",
-        "Desc": "<color style='color:#FFFFFFFF'>其他我方角色使用「元素爆发」后：</color>累积1点「愿力」。（最多累积3点）<br><color style='color:#FFFFFFFF'>所附属角色使用奥义 · 梦想真说时：</color>消耗所有「愿力」，每点「愿力」使造成的伤害+1。",
+        "Desc": "<color style='color:#FFFFFFFF'>其他我方角色使用「元素爆发」后：</color>累积1点<color style='color:#FFFFFFFF'>「愿力」</color>。（最多累积3点）<br><color style='color:#FFFFFFFF'>所附属角色使用奥义 · 梦想真说时：</color>消耗所有<color style='color:#FFFFFFFF'>「愿力」</color>，每点<color style='color:#FFFFFFFF'>「愿力」</color>使造成的伤害+1。",
         "Tag": [],
         "Cost": {}
     },
@@ -8317,6 +9309,22 @@ var _ref = {
         "Tag": [],
         "Cost": {}
     },
+    "116071": {
+        "_id": 116071,
+        "Name": "旋云护盾",
+        "Desc": "准备技能期间：提供2点[b]4007[a]<color style='color:#FFFFFFFF'>护盾</color>，保护所附属的角色。",
+        "Tag": [
+            "GCG_TAG_SHEILD"
+        ],
+        "Cost": {}
+    },
+    "116073": {
+        "_id": 116073,
+        "Name": "飞云旗阵",
+        "Desc": "我方角色进行普通攻击时：造成的伤害+1。<br>如果我方手牌数量不多于1，则此技能少花费1个元素骰。<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>可用次数</color>：1</color>（可叠加，最多叠加到4次）",
+        "Tag": [],
+        "Cost": {}
+    },
     "117011": {
         "_id": 117011,
         "Name": "柯里安巴",
@@ -8409,6 +9417,20 @@ var _ref = {
         "_id": 117073,
         "Name": "猫草豆蔻",
         "Desc": "<color style='color:#FFFFFFFF'>所在阵营打出2张行动牌后：</color>对所在阵营的出战角色造成1点[b]2107[a]<color style='color:#7EC236FF'>草元素伤害</color>。<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>可用次数</color>：2</color>",
+        "Tag": [],
+        "Cost": {}
+    },
+    "117081": {
+        "_id": 117081,
+        "Name": "梅赫拉克的助力",
+        "Desc": "角色「普通攻击」造成的伤害+1，且造成的[b]2100[a]<color style='color:#FFFFFFFF'>物理伤害</color>变为[b]2107[a]<color style='color:#7EC236FF'>草元素伤害</color>。<br><color style='color:#FFFFFFFF'>角色普通攻击后：</color>生成<color style='color:#FFFFFFFF'>迸发扫描</color>。<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>持续回合</color>：2</color>",
+        "Tag": [],
+        "Cost": {}
+    },
+    "117082": {
+        "_id": 117082,
+        "Name": "迸发扫描",
+        "Desc": "<color style='color:#FFFFFFFF'>双方选择行动前：</color>如果我方场上存在草原核或丰穰之核，则使其<color style='color:#FFFFFFFF'>可用次数</color>-1，并<color style='color:#FFFFFFFF'>舍弃</color>我方牌库顶的1张卡牌。然后，造成所<color style='color:#FFFFFFFF'>舍弃</color>卡牌原本元素骰费用+1的[b]2107[a]<color style='color:#7EC236FF'>草元素伤害</color>。<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>可用次数</color>：1</color>（可叠加，最多叠加到3次）",
         "Tag": [],
         "Cost": {}
     },
@@ -8530,6 +9552,27 @@ var _ref = {
         "_id": 122035,
         "Name": "涌流护罩",
         "Desc": "所附属角色<color style='color:#FFFFFFFF'>免疫所有伤害</color>。<br>此状态提供2次<color style='color:#80C0FFFF'>水元素附着</color>（可被元素反应消耗）：耗尽后移除此效果，并使所附属角色<color style='color:#FFFFFFFF'>无法使用技能</color>且在结束阶段受到6点<color style='color:#FFFFFFFF'>穿透伤害</color>。",
+        "Tag": [],
+        "Cost": {}
+    },
+    "122041": {
+        "_id": 122041,
+        "Name": "深噬之域",
+        "Desc": "我方<color style='color:#FFFFFFFF'>舍弃</color>或<color style='color:#FFFFFFFF'>调和</color>的手牌，会被吞噬。<br><color style='color:#FFFFFFFF'>每吞噬3张牌：</color>吞星之鲸获得1点额外最大生命；如果其中存在原本元素骰费用值相同的牌，则额外获得1点；如果3张均相同，再额外获得1点。",
+        "Tag": [],
+        "Cost": {}
+    },
+    "122042": {
+        "_id": 122042,
+        "Name": "奇异之躯",
+        "Desc": "每层为<color style='color:#FFFFFFFF'>吞星之鲸</color>提供1点最大生命。",
+        "Tag": [],
+        "Cost": {}
+    },
+    "122043": {
+        "_id": 122043,
+        "Name": "黑色幻影",
+        "Desc": "<color style='color:#FFFFFFFF'>入场时：</color>获得我方已吞噬卡牌中最高元素骰费用值的「攻击力」，获得该费用的已吞噬卡牌数量的<color style='color:#FFFFFFFF'>可用次数</color>。<br><color style='color:#FFFFFFFF'>结束阶段和我方宣布结束时：</color>造成此牌「攻击力」值的[b]2104[a]<color style='color:#FFACFFFF'>雷元素伤害</color>。<br><color style='color:#FFFFFFFF'>我方出战角色受到伤害时：</color>如果此牌<color style='color:#FFFFFFFF'>可用次数</color>至少为3，则先消耗1次<color style='color:#FFFFFFFF'>可用次数</color>以抵消1点伤害。伤害结算后，此牌<color style='color:#FFFFFFFF'>可用次数</color>-1。",
         "Tag": [],
         "Cost": {}
     },
@@ -8691,6 +9734,21 @@ var _ref = {
         ],
         "Cost": {}
     },
+    "124051": {
+        "_id": 124051,
+        "Name": "噬骸能量块",
+        "Desc": "随机<color style='color:#FFFFFFFF'>舍弃</color>1张原本元素骰费用最高的手牌，生成1个我方出战角色类型的元素骰。如果我方出战角色是「[b]3506[a]圣骸兽」角色，则使其获得1点<color style='color:#FFFFFFFF'>[b]1110[a]充能</color>。（每回合最多打出1张）",
+        "Tag": [],
+        "Cost": {},
+        "Ref": 3
+    },
+    "124052": {
+        "_id": 124052,
+        "Name": "雷锥陷阱",
+        "Desc": "<color style='color:#FFFFFFFF'>所在阵营的角色使用技能后：</color>对所在阵营的出战角色造成2点[b]2104[a]<color style='color:#FFACFFFF'>雷元素伤害</color>。<br><color style='color:#FFFFFFFF'>可用次数</color>：初始为创建时所弃置的<color style='color:#FFFFFFFF'>噬骸能量块</color>张数。（最多叠加到3）",
+        "Tag": [],
+        "Cost": {}
+    },
     "125011": {
         "_id": 125011,
         "Name": "剑影 · 孤风",
@@ -8743,7 +9801,38 @@ var _ref = {
     "127011": {
         "_id": 127011,
         "Name": "活化激能",
-        "Desc": "<color style='color:#FFFFFFFF'>本角色造成或受到元素伤害后：</color>累积1层「活化激能」。（最多累积3层）<br><color style='color:#FFFFFFFF'>结束阶段：</color>如果「活化激能」层数已达到上限，就将其清空。同时，角色失去所有充能。",
+        "Desc": "<color style='color:#FFFFFFFF'>本角色造成或受到元素伤害后：</color>累积1层<color style='color:#FFFFFFFF'>「活化激能」</color>。（最多累积3层）<br><color style='color:#FFFFFFFF'>结束阶段：</color>如果<color style='color:#FFFFFFFF'>「活化激能」</color>层数已达到上限，就将其清空。同时，角色失去所有充能。",
+        "Tag": [],
+        "Cost": {}
+    },
+    "127021": {
+        "_id": 127021,
+        "Name": "唤醒眷属",
+        "Desc": "<color style='color:#FFFFFFFF'>打出此牌或<color style='color:#FFFFFFFF'>舍弃</color>此牌时：</color>召唤一个独立的增殖生命体。",
+        "Tag": [],
+        "Cost": {
+            "GCG_COST_DICE_DENDRO": 2
+        },
+        "Ref": 3
+    },
+    "127022": {
+        "_id": 127022,
+        "Name": "增殖生命体",
+        "Desc": "<color style='color:#FFFFFFFF'>结束阶段：</color>造成1点[b]2107[a]<color style='color:#7EC236FF'>草元素伤害</color>。<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>可用次数</color>：1</color>",
+        "Tag": [],
+        "Cost": {}
+    },
+    "127026": {
+        "_id": 127026,
+        "Name": "绿洲之滋养",
+        "Desc": "<color style='color:#FFFFFFFF'>我方打出唤醒眷属时：</color>少花费1个元素骰。<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>可用次数</color>：1</color>（可叠加到3）",
+        "Tag": [],
+        "Cost": {}
+    },
+    "127027": {
+        "_id": 127027,
+        "Name": "重燃的绿洲之心",
+        "Desc": "所附属角色造成的伤害+3。<color style='color:#FFFFFFFF'>所附属角色使用技能后：</color>移除我方场上的<color style='color:#FFFFFFFF'>绿洲之滋养</color>，每移除1层就治疗所附属角色1点。",
         "Tag": [],
         "Cost": {}
     },
@@ -8751,6 +9840,20 @@ var _ref = {
         "_id": 130041,
         "Name": "追踪爆弹",
         "Desc": "<color style='color:#FFFFFFFF'>所在阵营切换角色后：</color>对切换到的角色造成2点[b]2100[a]<color style='color:#FFFFFFFF'>物理伤害</color>。<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>可用次数</color>：2</color>",
+        "Tag": [],
+        "Cost": {}
+    },
+    "130091": {
+        "_id": 130091,
+        "Name": "能量强化 · 荒",
+        "Desc": "所附属角色的机体强化 · 荒生效时，会使我方角色造成的伤害额外+1。",
+        "Tag": [],
+        "Cost": {}
+    },
+    "130101": {
+        "_id": 130101,
+        "Name": "能量强化 · 芒",
+        "Desc": "所附属角色的机体修复 · 芒触发时，提供的治疗量+1。",
         "Tag": [],
         "Cost": {}
     },
@@ -8851,6 +9954,13 @@ var _ref = {
         ],
         "Cost": {}
     },
+    "132081": {
+        "_id": 132081,
+        "Name": "机关 · 区域警戒型 · 荒",
+        "Desc": "<color style='color:#FFFFFFFF'>敌方打出3张行动牌后：</color>造成1点[b]2101[a]<color style='color:#99FFFFFF'>冰元素伤害</color>。<br><color style='color:#FFFFFFFF'>受到具有「[b]3505[a]始基力：芒性」的角色造成的伤害后：</color>移除此效果。",
+        "Tag": [],
+        "Cost": {}
+    },
     "133011": {
         "_id": 133011,
         "Name": "火元素护罩",
@@ -8947,7 +10057,7 @@ var _ref = {
     "134091": {
         "_id": 134091,
         "Name": "嗜魔",
-        "Desc": "受到[b]2104[a]<color style='color:#FFACFFFF'>雷元素伤害</color>后，叠加1级「嗜魔」。（最多叠加到2级）<br>具有2级「嗜魔」时，角色造成的[b]2104[a]<color style='color:#FFACFFFF'>雷元素伤害</color>+1，受到的[b]2104[a]<color style='color:#FFACFFFF'>雷元素伤害</color>+2。",
+        "Desc": "受到[b]2104[a]<color style='color:#FFACFFFF'>雷元素伤害</color>后，叠加1级<color style='color:#FFFFFFFF'>「嗜魔」</color>。（最多叠加到2级）<br>具有2级<color style='color:#FFFFFFFF'>「嗜魔」</color>时，角色造成的[b]2104[a]<color style='color:#FFACFFFF'>雷元素伤害</color>+1，受到的[b]2104[a]<color style='color:#FFACFFFF'>雷元素伤害</color>+2。",
         "Tag": [],
         "Cost": {}
     },
@@ -8955,6 +10065,13 @@ var _ref = {
         "_id": 134101,
         "Name": "唤雷法杖",
         "Desc": "<color style='color:#FFFFFFFF'>所在阵营宣布结束后：</color>对所在阵营的出战角色造成1点[b]2104[a]<color style='color:#FFACFFFF'>雷元素伤害</color>。<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>可用次数</color>：2</color>",
+        "Tag": [],
+        "Cost": {}
+    },
+    "134111": {
+        "_id": 134111,
+        "Name": "机关 · 区域警戒型 · 芒",
+        "Desc": "<color style='color:#FFFFFFFF'>敌方打出3张行动牌后：</color>造成1点[b]2102[a]<color style='color:#80C0FFFF'>水元素伤害</color>。<br><color style='color:#FFFFFFFF'>受到具有「[b]3504[a]始基力：荒性」的角色造成的伤害后：</color>移除此效果。",
         "Tag": [],
         "Cost": {}
     },
@@ -8989,7 +10106,7 @@ var _ref = {
     "136022": {
         "_id": 136022,
         "Name": "嗜魔",
-        "Desc": "受到[b]2106[a]<color style='color:#FFE699FF'>岩元素伤害</color>后，叠加1级「嗜魔」。（最多叠加到2级）<br>具有2级「嗜魔」时，角色造成的[b]2106[a]<color style='color:#FFE699FF'>岩元素伤害</color>+1，受到的[b]2106[a]<color style='color:#FFE699FF'>岩元素伤害</color>+2。",
+        "Desc": "受到[b]2106[a]<color style='color:#FFE699FF'>岩元素伤害</color>后，叠加1级<color style='color:#FFFFFFFF'>「嗜魔」</color>。（最多叠加到2级）<br>具有2级<color style='color:#FFFFFFFF'>「嗜魔」</color>时，角色造成的[b]2106[a]<color style='color:#FFE699FF'>岩元素伤害</color>+1，受到的[b]2106[a]<color style='color:#FFE699FF'>岩元素伤害</color>+2。",
         "Tag": [],
         "Cost": {}
     },
@@ -9179,6 +10296,20 @@ var _ref = {
         "Tag": [],
         "Cost": {}
     },
+    "402025": {
+        "_id": 402025,
+        "Name": "谜之虚弱",
+        "Desc": "<color style='color:#FFFFFFFF'>所在阵营的角色使用技能时：</color>需要多花费1个元素骰。",
+        "Tag": [],
+        "Cost": {}
+    },
+    "402026": {
+        "_id": 402026,
+        "Name": "谜之力竭",
+        "Desc": "<color style='color:#FFFFFFFF'>所在阵营的角色使用技能时：</color>需要多花费2个元素骰。",
+        "Tag": [],
+        "Cost": {}
+    },
     "403027": {
         "_id": 403027,
         "Name": "芒性能量块",
@@ -9263,6 +10394,14 @@ var _keyword = {
     "55": {
         "Name": "<color style='color:#FFFFFFFF'>眩晕</color>",
         "Desc": "<color style='color:#FFFFFFFF'>角色无法使用技能。</color>（持续到回合结束）"
+    },
+    "56": {
+        "Name": "<color style='color:#FFFFFFFF'>舍弃</color>",
+        "Desc": "通过行动牌或角色技能的效果，将行动牌从手牌或牌库中弃置。"
+    },
+    "57": {
+        "Name": "<color style='color:#FFFFFFFF'>调和</color>",
+        "Desc": "为了进行元素调和，而将行动牌从手牌中弃置。"
     },
     "100": {
         "Name": "[b]2100[a]<color style='color:#FFFFFFFF'>物理伤害</color>",
@@ -9512,9 +10651,37 @@ var _keyword = {
         "Name": "<color style='color:#FFFFFFFF'>悠远雷暴</color>",
         "Desc": "<color style='color:#FFFFFFFF'>结束阶段：</color>对所附属角色造成2点<color style='color:#FFFFFFFF'>穿透伤害</color>。<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>可用次数</color>：1</color>"
     },
+    "1026": {
+        "Name": "<color style='color:#FFFFFFFF'>吞噬欲望</color>",
+        "Desc": "每吞噬3张牌，吞星之鲸获得1点额外最大生命。如果这3张牌的元素骰费用相同，则额外获得1点。"
+    },
+    "1027": {
+        "Name": "<color style='color:#FFFFFFFF'>星辰之躯</color>",
+        "Desc": "每层使吞星之鲸获得1点额外最大生命。"
+    },
     "1028": {
         "Name": "<color style='color:#FFFFFFFF'>沙与梦</color>",
         "Desc": "<color style='color:#FFFFFFFF'>对角色打出「[b]3006[a]天赋」或角色使用技能时：</color>少花费3个元素骰。<br><color style='color:#FFFFFFFF'>可用次数：1</color>"
+    },
+    "1029": {
+        "Name": "<color style='color:#FFFFFFFF'>狂欢值</color>",
+        "Desc": "我方造成的伤害+1。（包括角色引发的扩散伤害）<br><color style='color:#FFFFFFFF'>可用次数：1</color>（可叠加，没有上限）"
+    },
+    "1030": {
+        "Name": "<color style='color:#FFFFFFFF'>万众瞩目</color>",
+        "Desc": "<color style='color:#FFFFFFFF'>角色进行普通攻击时：</color>使角色造成的[b]2100[a]<color style='color:#FFFFFFFF'>物理伤害</color>变为[b]2102[a]<color style='color:#80C0FFFF'>水元素伤害</color>。如果角色处于「[b]3504[a]荒」形态，则治疗我方所有后台角色1点；如果角色处于「[b]3505[a]芒」形态，则此伤害+2，但是对一位受伤最少的我方角色造成1点穿透伤害。<br><color style='color:#FFFFFFFF'>可用次数：1</color>"
+    },
+    "1031": {
+        "Name": "<color style='color:#FFFFFFFF'>沙龙成员</color>",
+        "Desc": "<color style='color:#FFFFFFFF'>结束阶段：</color>造成1点[b]2102[a]<color style='color:#80C0FFFF'>水元素伤害</color>。如果我方存在生命值至少为6的角色，则对一位受伤最少的我方角色造成1点<color style='color:#FFFFFFFF'>穿透伤害</color>，然后再造成1点[b]2102[a]<color style='color:#80C0FFFF'>水元素伤害</color>。<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>可用次数</color>：2</color>（可叠加，最多叠加到4次）"
+    },
+    "1032": {
+        "Name": "<color style='color:#FFFFFFFF'>众水的歌者</color>",
+        "Desc": "<color style='color:#FFFFFFFF'>结束阶段：</color>治疗所有我方角色1点。如果我方存在生命值不多于5的角色，则再治疗一位受伤最多的角色1点。<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>可用次数</color>：2</color>（可叠加，最多叠加到4次）"
+    },
+    "1033": {
+        "Name": "<color style='color:#FFFFFFFF'>迸发扫描</color>",
+        "Desc": "<color style='color:#FFFFFFFF'>双方选择行动前：</color>如果我方场上存在草原核或丰穰之核，则使其<color style='color:#FFFFFFFF'>可用次数</color>-1，并<color style='color:#FFFFFFFF'>舍弃</color>我方牌库顶的1张卡牌。然后，造成所<color style='color:#FFFFFFFF'>舍弃</color>卡牌的元素骰费用+1的[b]2107[a]<color style='color:#7EC236FF'>草元素伤害</color>。<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>可用次数</color>：1</color>（可叠加，最多叠加到3次）"
     },
     "2001": {
         "Name": "太郎丸的存款",
@@ -9527,6 +10694,10 @@ var _keyword = {
     "2003": {
         "Name": "海底宝藏",
         "Desc": "费用：0[b]1108[a]<br>治疗我方出战角色1点，生成1个随机基础元素骰。"
+    },
+    "2004": {
+        "Name": "禁忌知识",
+        "Desc": "费用：0[b]1108[a]<br>无法使用此牌进行元素调和，且每回合最多只能打出1张「禁忌知识」。<br>对我方出战角色造成1点穿透伤害，抓1张牌。"
     }
 }
 
@@ -9549,6 +10720,7 @@ var _tag = {
     "GCG_TAG_CAMP_MONSTER": "魔物",
     "GCG_TAG_CAMP_KAIRAGI": "海乱鬼",
     "GCG_TAG_CAMP_EREMITE": "镀金旅团",
+    "506": "圣骸兽",
     "GCG_TAG_WEAPON_NONE": "其他武器",
     "GCG_TAG_WEAPON_CATALYST": "法器",
     "GCG_TAG_WEAPON_BOW": "弓",

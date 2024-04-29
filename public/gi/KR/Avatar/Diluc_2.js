@@ -149,14 +149,14 @@ var _AvatarFetterConfig_ = {
                 "Title": "우리에 대해 · 증명",
                 "Content": "넌 이미 결심을 증명해 보였어, 그럼 이제 내 의지를 증명하지",
                 "Tips": [
-                    "호감도 Lv.6 달성 후 개방"
+                    "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
                 "Title": "「신의 눈」에 대해…",
                 "Content": "앞길이 잘 보이지 않는 사람에게 「신의 눈」은 신이 내린 등불일 수도 있지. 하지만 신념을 가진 사람에겐 그저 있으나 마나 한 표창일 뿐이야",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방"
+                    "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
@@ -173,56 +173,56 @@ var _AvatarFetterConfig_ = {
                 "Title": "케이아에 대해…",
                 "Content": "케이아… 그자가 하는 말은 반밖에 못 믿겠어",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방"
+                    "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
                 "Title": "리사에 대해…",
                 "Content": "리사, 기사단에서 가장 의지할 수 있는 일원이 될 수 있지. 그녀가 원한다면",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방"
+                    "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
                 "Title": "진에 대해 · 적",
                 "Content": "무의미한 잡일은 진의 가장 큰 적이야",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방"
+                    "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
                 "Title": "진에 대해 · 의무",
                 "Content": "그녀는 과한 책임감 때문에 자신의 진정한 직책을 제대로 모르고 있어",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방"
+                    "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
                 "Title": "모나에 대해…",
                 "Content": "몬드의 땅은 바람 신의 은총이 넘쳐서 점성술사를 동원해 수확을 예측할 필요가 없겠지",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방"
+                    "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
                 "Title": "디오나에 대해…",
                 "Content": "디오나가 퉁명하게 굴어서 말 붙일 기회를 잡지 못했어. 가족의 원한이 걸린 거라면…. 음, 아냐? 그냥 술이 싫은 거라고? 몬드에서 술을 싫어하는 바텐더가 있을 줄이야",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방"
+                    "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
                 "Title": "바르카에 대해…",
                 "Content": "바르카 대단장, 나는 그의 입장을 이해할 수 있지만, 그의 방식은 인정할 수 없어. 흠… 내가 실언했네. 난 이젠 페보니우스 기사단의 기사가 아니니 내가 한 말은 잊어버려",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방"
+                    "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
                 "Title": "유라에 대해…",
                 "Content": "그녀에 대해 들어본 적 있어. 자기만의 이념이 확고하더군. 가문의 속박에서부터 벗어나려는 기세도 인정할만해. 그런데… 그 페보니우스 기사단에 들어갔다니",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방"
+                    "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
@@ -234,28 +234,28 @@ var _AvatarFetterConfig_ = {
                 "Title": "다이루크에 대해 알기 · 두 번째",
                 "Content": "응, 기사단? 흥… 별로 할 말이 없어. 가려는 길이 다른 것뿐이야",
                 "Tips": [
-                    "호감도 Lv.3 달성 후 개방"
+                    "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
                 "Title": "다이루크에 대해 알기 · 세 번째",
                 "Content": "집사 말고 다른 사람과 대국을 하는 건 오랜만이군. 모처럼 한가한데, 한 판 하지",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방"
+                    "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
                 "Title": "다이루크에 대해 알기 · 네 번째",
                 "Content": "체크메이트, 날 이렇게 몰아붙이다니, 제법이군",
                 "Tips": [
-                    "호감도 Lv.5 달성 후 개방"
+                    "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
                 "Title": "다이루크에 대해 알기 · 다섯 번째",
                 "Content": "자네 꽤 실력 있군. 체스도 그렇고, 함께하는 전투도 아주 믿음직해. 아니… 이런 협력관계는 나한테도 신기해…. 그럼 앞으로도 함께하지, 「친구」",
                 "Tips": [
-                    "호감도 Lv.6 달성 후 개방"
+                    "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
@@ -302,28 +302,28 @@ var _AvatarFetterConfig_ = {
                 "Title": "돌파의 느낌 · 기",
                 "Content": "목표 달성을 위해 힘은 반드시 필요해",
                 "Tips": [
-                    "돌파 Lv.「1」 달성 후 개방"
+                    "Unlocks at Ascension Phase 1"
                 ]
             },
             {
                 "Title": "돌파의 느낌 · 승",
                 "Content": "나아가는 길에 뭐가 있냐고? 그런 건 별로 신경쓰지 않아.<br>누가 앞을 가로막고 있다 해도 난 전진해야 돼",
                 "Tips": [
-                    "돌파 Lv.「2」 달성 후 개방"
+                    "Unlocks at Ascension Phase 2"
                 ]
             },
             {
                 "Title": "돌파의 느낌 · 전",
                 "Content": "힘이 강해졌어…. 아직 부족하지만, 전방을 향한 탐색은 멈출 수 없어.<br>「여명」이 오기 전 「어둠」을 조금이라도 밝힐 사람이 있어야 해",
                 "Tips": [
-                    "돌파 Lv.「4」 달성 후 개방"
+                    "Unlocks at Ascension Phase 4"
                 ]
             },
             {
                 "Title": "돌파의 느낌 · 결",
                 "Content": "난 악을 소탕하려면 기나긴 밤을 홀로 걸어야 한다고 생각했어.<br>하지만 네 의지에 내가 틀렸다는 걸 또 한 번 깨달았지. 「동료」, 고마워",
                 "Tips": [
-                    "돌파 Lv.「6」 달성 후 개방"
+                    "Unlocks at Ascension Phase 6"
                 ]
             },
             {

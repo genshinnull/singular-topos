@@ -4,11 +4,15 @@ var _AchievementData = [
     {
         "_id": 0,
         "Data": {
-            "TotalNum": 1227,
+            "TotalNum": 1241,
             "Vers": [
                 {
                     "Name": "All",
                     "ID": ""
+                },
+                {
+                    "Name": "4.7",
+                    "ID": "4.7"
                 },
                 {
                     "Name": "4.6",
@@ -31,8 +35,8 @@ var _AchievementData = [
                     "ID": "4.2"
                 }
             ],
-            "TotalPrimo": 9350,
-            "TotalNumPre": 1189
+            "TotalPrimo": 9465,
+            "TotalNumPre": 1227
         }
     }
 ]
@@ -466,7 +470,8 @@ var _LoadTip = [
                     61,
                     62,
                     63,
-                    64
+                    64,
+                    66
                 ],
                 "Ver": ""
             },
@@ -2171,15 +2176,6 @@ var _LoadTip = [
                 "Ver": ""
             },
             {
-                "_id": 1107,
-                "Name": "深境螺旋",
-                "Desc": "「淵月螺旋」の報酬は月に2回リセットされる。<br>この法則は、とある宇宙にある月の位相変化に関係しているらしい。",
-                "Stage": [
-                    7
-                ],
-                "Ver": ""
-            },
-            {
                 "_id": 1108,
                 "Name": "深境螺旋",
                 "Desc": "「淵星」が不足している時は、さらなる深い「層」への扉を開くことができない。<br>このような暗い概念的な星は、大地でよく見かけるあるシンボルに似ているという説がある…",
@@ -2532,7 +2528,8 @@ var _LoadTip = [
                     61,
                     62,
                     63,
-                    64
+                    64,
+                    66
                 ],
                 "Ver": ""
             },
@@ -10876,6 +10873,204 @@ var _LoadTip = [
                     64
                 ],
                 "Ver": "4.6"
+            },
+            {
+                "_id": 1765,
+                "Name": "\"Imaginarium Theater\"",
+                "Desc": "During performances, you may sometimes receive external support from the audience...",
+                "Stage": [
+                    66
+                ],
+                "Ver": "4.7"
+            },
+            {
+                "_id": 1766,
+                "Name": "\"Imaginarium Theater\"",
+                "Desc": "During performances, complete bonus objectives to increase the overall performance rating...",
+                "Stage": [
+                    66
+                ],
+                "Ver": "4.7"
+            },
+            {
+                "_id": 1767,
+                "Name": "\"Imaginarium Theater\"",
+                "Desc": "During performances, you will sometimes encounter \"Stage Effects.\" Only by paying attention to the variables introduced by such effects can a masterful performance be put on...",
+                "Stage": [
+                    66
+                ],
+                "Ver": "4.7"
+            },
+            {
+                "_id": 1768,
+                "Name": "\"Imaginarium Theater\"",
+                "Desc": "A challenge left behind by a witch from days past that requires a cast composed of many companions to collaborate in order to complete.<br>Just as she wrote in her tale, friendship and the journey itself were the keys to guiding the heroes.",
+                "Stage": [
+                    66
+                ],
+                "Ver": "4.7"
+            },
+            {
+                "_id": 1769,
+                "Name": "\"Wolfy\"",
+                "Desc": "A soft and cuddly stuffed toy that seems somewhat similar to a character in a certain fairytale...",
+                "Stage": [
+                    65
+                ],
+                "Ver": "4.7"
+            },
+            {
+                "_id": 1770,
+                "Name": "\"Wolfy\"",
+                "Desc": "A diligent and serious concierge.<br>Though he may be naught but a stuffed toy, he's still really hardworking.",
+                "Stage": [
+                    65
+                ],
+                "Ver": "4.7"
+            },
+            {
+                "_id": 1771,
+                "Name": "\"Wolfy\"",
+                "Desc": "Wolfy will exchange the Toy Medals you've accumulated through your performances for precious \"Thespian Tricks\"!",
+                "Stage": [
+                    65
+                ],
+                "Ver": "4.7"
+            },
+            {
+                "_id": 1772,
+                "Name": "Thespian Tricks",
+                "Desc": "\"All living things are actors upon fate's stage, rising and falling with the curtains, the applause, and flourishing blossoms.\"",
+                "Stage": [
+                    65
+                ],
+                "Ver": "4.7"
+            },
+            {
+                "_id": 1773,
+                "Name": "Thespian Tricks",
+                "Desc": "As the theme of the Imaginarium Theater changes, Wolfy may think up new \"Thespian Tricks.\"",
+                "Stage": [
+                    65
+                ],
+                "Ver": "4.7"
+            },
+            {
+                "_id": 1774,
+                "Name": "Theater Prep Room",
+                "Desc": "A mysterious room in the depths of the Knights of Favonius Library.<br>Just what is it used for...?",
+                "Stage": [
+                    65
+                ],
+                "Ver": "4.7"
+            },
+            {
+                "_id": 1775,
+                "Name": "Theater Prep Room",
+                "Desc": "A safe and comfortable place. Only guests who have received invitations may enter.<br>It is said to be located between \"the reality of fantasy\" and the \"fantasy of reality.\"",
+                "Stage": [
+                    65
+                ],
+                "Ver": "4.7"
+            },
+            {
+                "_id": 1776,
+                "Name": "Theater Prep Room",
+                "Desc": "A safe and comfortable place. Only guests who have received invitations may enter.<br>Begin performances in the \"Imaginarium Theater\" through the \"Fantasia Tome\" in the Theater Prep Room.",
+                "Stage": [
+                    65
+                ],
+                "Ver": "4.7"
+            },
+            {
+                "_id": 1777,
+                "Name": "Theater Prep Room",
+                "Desc": "A safe and comfortable place. Only guests who have received invitations may enter.<br>You may also invite companions to share enjoy free time and delicious refreshments together.",
+                "Stage": [
+                    65
+                ],
+                "Ver": "4.7"
+            },
+            {
+                "_id": 1778,
+                "Name": "Theater Prep Room",
+                "Desc": "According to the official, public proclamations of the Knights of Favonius, the massive, sturdy poplar door in the basement of the Library leads to the Restricted Section.<br>Few know the true nature of the Restricted Section, which is said to hide secrets far more profound and inscrutable...",
+                "Stage": [
+                    65
+                ],
+                "Ver": "4.7"
+            },
+            {
+                "_id": 1779,
+                "Name": "\"Imaginarium Theater\"",
+                "Desc": "The only constant in this world is change, and the theater's theme is no exception.<br>The theme of the Imaginarium Theater changes over time, revealing new challenges and treasures. So, too, will the eligibility requirements also change, as well as the Special Guest Stars.",
+                "Stage": [
+                    66
+                ],
+                "Ver": "4.7"
+            },
+            {
+                "_id": 1780,
+                "Name": "\"Imaginarium Theater\"",
+                "Desc": "You can only form a team out of companions who meet the eligibility requirements for the current season.<br>However, there are also special guests that are not subject to these restrictions who may freely participate.",
+                "Stage": [
+                    66
+                ],
+                "Ver": "4.7"
+            },
+            {
+                "_id": 1781,
+                "Name": "\"Imaginarium Theater\"",
+                "Desc": "Select whatever performance difficulty you'd like.<br>The number of possible \"stories\" is infinite, as are the number of choices \"you\" can make.",
+                "Stage": [
+                    66
+                ],
+                "Ver": "4.7"
+            },
+            {
+                "_id": 1782,
+                "Name": "\"Imaginarium Theater\"",
+                "Desc": "The number of Acts your companions can perform in during a single show depends on \"Vigor.\"<br>Stories yearn for \"that which is new,\" much like the world itself.",
+                "Stage": [
+                    66
+                ],
+                "Ver": "4.7"
+            },
+            {
+                "_id": 1783,
+                "Name": "\"Imaginarium Theater\"",
+                "Desc": "During performances, you may encounter Wondrous Boons, which will provide your cast with various buffs in battle.<br>The twists and turns of the plot are unpredictable, but at least they are far gentler than the whims of the fate that governs the world.",
+                "Stage": [
+                    66
+                ],
+                "Ver": "4.7"
+            },
+            {
+                "_id": 1784,
+                "Name": "\"Imaginarium Theater\"",
+                "Desc": "During performances, you may encounter \"Mystery Caches.\"<br>Blessings are not the only favors bestowed by fate. \"Caches\" can sometimes appear as \"trials.\"",
+                "Stage": [
+                    66
+                ],
+                "Ver": "4.7"
+            },
+            {
+                "_id": 1785,
+                "Name": "Self-Serve Divination Machine",
+                "Desc": "A device most wondrous left behind by a certain witch that can be operated by virtually anyone.<br>It is said it can read the course of fate from the pages of books.",
+                "Stage": [
+                    66
+                ],
+                "Ver": "4.7"
+            },
+            {
+                "_id": 1786,
+                "Name": "Self-Serve Divination Machine",
+                "Desc": "A device most wondrous left behind by a certain witch that can be operated by virtually anyone.<br>Sometimes, the results it produces seem to be wholly unrelated to horoscopes...",
+                "Stage": [
+                    66
+                ],
+                "Ver": "4.7"
             }
         ]
     }

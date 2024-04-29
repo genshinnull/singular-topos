@@ -119,14 +119,14 @@ var _AvatarFetterConfig_ = {
                 "Title": "우리에 대해 · 서약",
                 "Content": "맹세 같은 건 좀 촌스럽잖아. 그래도 네가 원한다면 너와 함께하겠다고 맹세할게",
                 "Tips": [
-                    "호감도 Lv.6 달성 후 개방"
+                    "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
                 "Title": "우리에 대해 · 전진",
                 "Content": "난 내 전부를 걸고 너와 끝까지 함께 가겠어. 주저하거나 널 저버리는 일은 없을 거야",
                 "Tips": [
-                    "호감도 Lv.6 달성 후 개방"
+                    "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
@@ -148,28 +148,28 @@ var _AvatarFetterConfig_ = {
                 "Title": "에일로이에 대해 알기 · 두 번째",
                 "Content": "난 부모가 없어. 로스트라는 분이 날 키워주셨지. 엄격하지만 마음은 따뜻한 사람이야, 시원시원하고. 그는 내게 많은 걸 가르쳐줬어…. 정말 그립네",
                 "Tips": [
-                    "호감도 Lv.3 달성 후 개방"
+                    "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
                 "Title": "에일로이에 대해 알기 · 세 번째",
                 "Content": "예전에 난 꽤 오랫동안 생모를 찾았지만, 결국 찾지 못했어. 대신 아주 오래된 메시지를 찾았지. 내… 「클론 모체」가 남긴 거였어. 그 메시지를 들어보니 그녀는 날 아주 잘 아는 것 같았지. 날 격려해주는 느낌도 들었고",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방"
+                    "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
                 "Title": "에일로이에 대해 알기 · 네 번째",
                 "Content": "난 친구 없이 컸어. 나중에 여행하다 많은 사람을 만났지만, 그 세계를 떠날 때도 그들과 친밀한 사이는 아니었어. 그래서 너와 이렇게 오랜 시간을 보내며 친구가 될 수 있어서 정말 기뻐",
                 "Tips": [
-                    "호감도 Lv.5 달성 후 개방"
+                    "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
                 "Title": "에일로이에 대해 알기 · 다섯 번째",
                 "Content": "난 사람을 쉽게 믿지 않지만 넌 믿을 수 있어. 넌 내 진정한 파트너야. 내가 남을 이렇게 평가하는 건 드문 일이라고",
                 "Tips": [
-                    "호감도 Lv.6 달성 후 개방"
+                    "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
@@ -201,28 +201,28 @@ var _AvatarFetterConfig_ = {
                 "Title": "돌파의 느낌 · 기",
                 "Content": "좋아, 진전이 제법 있어. 하지만 여기서 멈출 순 없지",
                 "Tips": [
-                    "돌파 Lv.「1」 달성 후 개방"
+                    "Unlocks at Ascension Phase 1"
                 ]
             },
             {
                 "Title": "돌파의 느낌 · 승",
                 "Content": "성장하고 더 강해지는 건 좋은 일이야",
                 "Tips": [
-                    "돌파 Lv.「2」 달성 후 개방"
+                    "Unlocks at Ascension Phase 2"
                 ]
             },
             {
                 "Title": "돌파의 느낌 · 전",
                 "Content": "아무리 뛰어난 사냥꾼이라도 더 발전할 수 있어. 지금에 만족해서 배움을 멈추면 안 돼",
                 "Tips": [
-                    "돌파 Lv.「4」 달성 후 개방"
+                    "Unlocks at Ascension Phase 4"
                 ]
             },
             {
                 "Title": "돌파의 느낌 · 결",
                 "Content": "너와 막 여행을 시작했을 때, 넌 내가 모르는 세계에서 온 낯선 사람일 뿐이었어. 하지만 지금은 많은 걸 함께 한 친구지. 약속할게. 내 활과 화살은 언제나 너와 함께할 거야",
                 "Tips": [
-                    "돌파 Lv.「6」 달성 후 개방"
+                    "Unlocks at Ascension Phase 6"
                 ]
             },
             {

@@ -146,6 +146,78 @@ var _eventvers = [
                 "Tutorial": []
             }
         ]
+    },
+    {
+        "Ver": "4.7",
+        "Events": [
+            {
+                "_id": 5191,
+                "Name": "Spino Doubleblaster",
+                "Desc": "In an unremarkable part of Belleau Region, you and Paimon hear a loud boom...",
+                "Intro": "<color style='color:#D3BC8E;'>Event Guidelines</color><br>In an unremarkable part of Belleau Region, you and Paimon hear a loud boom...<br><br><color style='color:#D3BC8E;'>Eligbility</color><br>Reach Adventure Rank 20, and complete the Archon Quest \"Song of the Dragon and Freedom.\"<br><br><color style='color:#D3BC8E;'>Event Rules</color><br>Activate the water cannon with a most peculiar appearance and hit the floating targets to complete timed shooting challenges. After the event begins, 2 new challenges will be unlocked every day for the first 4 days.",
+                "Reward": [
+                    201,
+                    393185,
+                    104003,
+                    114050,
+                    105002,
+                    104013,
+                    202
+                ],
+                "Tutorial": []
+            },
+            {
+                "_id": 5192,
+                "Name": "Endless Forms Most Martial",
+                "Desc": "The battlefield is constantly changing and never static. Only by grasping new opportunities as they arise can victory be guaranteed.<br>Set up a suitable party based on the special characteristics and effects present, using the advantages they grant to secure your triumph!",
+                "Intro": "<color style='color:#D3BC8E;'>Event Details</color>The battlefield is constantly changing and never static. Only by grasping new opportunities as they arise can victory be guaranteed.<br>Set up a suitable party based on the special characteristics and effects present, using the advantages they grant to secure your triumph!<br><br><color style='color:#D3BC8E;'>Eligibility</color><br>Reach Adventure Rank 20.<br><br><color style='color:#D3BC8E;'>Event Rules</color><br>Travelers need to set up appropriate teams to participate in challenges using their characters and trial characters provided.<br><br>During challenges, Travelers need to defeat opponents using the specified methods. Defeating opponents any other way will not count towards challenge completion. In addition, Food and other items may not be used during the challenges.",
+                "Reward": [
+                    201,
+                    104003,
+                    104339,
+                    105002,
+                    104013,
+                    202
+                ],
+                "Tutorial": [
+                    13360
+                ]
+            },
+            {
+                "_id": 2031,
+                "Name": "Mutual Security Enhancing Simulation",
+                "Desc": "In order to improve the security situation throughout Teyvat, the Millelith and the armed forces of neighboring nations are working together to hold a cooperative wargame, seeking ways to improve their tactics...",
+                "Intro": "<color style='color:#D3BC8E;'>Event Guidelines</color><br>In order to improve the security situation throughout Teyvat, the Millelith and the armed forces of neighboring nations are working together to hold a cooperative wargame, seeking ways to improve their tactics...<br><br><color style='color:#D3BC8E;'>Eiligibility</color><br>Reach Adventure Rank 20 and complete the quest \"Song of the Dragon and Freedom.\" (Complete the Archon Quest \"Masquerade of the Guilty\" to get the best experience from this event.)<br><br><color style='color:#D3BC8E;'>Event Rules</color><br>There are two types of stages in \"Mutual Security Enhancing Simulation\": Assault scenarios and Defense scenarios. Travelers must carefully consider the objectives, analyze enemy formations, and select units to deploy to complete challenges.<br>Gain Analysis Progress from completing challenges, which can be used to unlock various goods and rewards.",
+                "Reward": [
+                    201,
+                    104319,
+                    15426,
+                    104003,
+                    104112,
+                    104311,
+                    114014,
+                    104013,
+                    202
+                ],
+                "Tutorial": [
+                    13353
+                ]
+            },
+            {
+                "_id": 5199,
+                "Name": "Record of Reflective Writing",
+                "Desc": "Upon returning to Mondstadt, you encounter a light novelist. Following her script, you embark on a wondrous journey of reading and reverie...",
+                "Intro": "<color style='color:#D3BC8E;'>Event Guidelines</color><br>Upon returning to Mondstadt, you encounter a light novelist. Following her script, you embark on a wondrous journey of reading and reverie...<br><br><color style='color:#D3BC8E;'>Eligibility</color><br>Reach Adventure Rank 20. (Complete the Archon Quest \"Omnipresence Over Mortals\" first to get the best experience from this event.)<br><br><color style='color:#D3BC8E;'>Event Rules</color><br>For the first 6 days of the event, a new challenge will unlock every day. During the fifth stage, Travelers will need to use the designated characters to complete the challenge. During the sixth stage, Travelers may choose two characters from among the designated characters to complete the challenge.<br><br>The objective of the challenge is to collect as many Labyrinth Coins as possible to earn points within the time limit while avoiding mechanisms firing curtains of bullets. During each stage, Adventure Skills can be used to assist you. In addition, characters cannot use Elemental Bursts, Food, or Items during challenges.",
+                "Reward": [
+                    201,
+                    104003,
+                    104302,
+                    104013,
+                    202
+                ],
+                "Tutorial": []
+            }
+        ]
     }
 ]
 
@@ -256,6 +328,17 @@ var _items = {
             "合成で獲得"
         ],
         "Icon": "UI_ItemIcon_104303",
+        "Link": 1
+    },
+    "104311": {
+        "_id": 104311,
+        "R": 3,
+        "Name": "「繁栄」の導き",
+        "Desc": "天賦育成素材。<br>岩の国が追い求めるものは繁栄である。<br>繁栄は璃月がその民に対する約束である。働き者には繁栄を、この土地には黄金を。",
+        "Src": [
+            "合成で獲得"
+        ],
+        "Icon": "UI_ItemIcon_104311",
         "Link": 1
     },
     "104319": {
@@ -369,7 +452,7 @@ var _items = {
         "_id": 114054,
         "R": 3,
         "Name": "純聖な雫の昇華",
-        "Desc": "武器に突破の力を付与する材料。<br>「原始の海から生まれた生き物は、必ず同じ運命に帰るでしょう。」調律師のボエティウスはかつてこう語った。「しかし、何かを越えていく人間には無限の可能性が秘められていて、たとえ原始の胎海でも、それを全部溶かすことはできません…」<br>傲慢な僭主はかつて、民に肉体を捨て、独立した永遠の命を手に入れてもらうよう、知恵と記憶を保存する、純水に溶けないイコルを作ろうとした。<br>だが、精神と肉体の転換による苦しみは、凡人には耐えられるものではなかった。僭主の命令はボロボロの魂を引き裂いた…<br>多くの魂の慟哭により、イコルは黒く染められ、調和を失った精神には、混乱と狂気だけが残されていた。",
+        "Desc": "武器に突破の力を付与する材料。<br>「原始の海から生まれた生き物は、必ず同じ運命に帰るでしょう。」調律師のボエティウスはかつてこう語った。「しかし、何かを越えていく人間には無限の可能性が秘められていて、たとえ原始の胎海でも、それを全部溶かすことはできません…」<br>傲慢な僭主はかつて、民に肉体を捨て、独立した永遠の命を手に入れてもらうよう、知恵と記憶を保存する、純水に溶けないイーコールを作ろうとした。<br>だが、精神と肉体の転換による苦しみは、凡人には耐えられるものではなかった。僭主の命令はボロボロの魂を引き裂いた…<br>多くの魂の慟哭により、イーコールは黒く染められ、調和を失った精神には、混乱と狂気だけが残されていた。",
         "Src": [
             "合成で獲得"
         ],
@@ -380,7 +463,7 @@ var _items = {
         "_id": 114058,
         "R": 3,
         "Name": "無垢な海の酒盃",
-        "Desc": "武器に突破の力を付与する材料。<br>どのような帝国が千年にも続けられるだろう？龍の国から帰ってきた後、僭主はそう考えた。<br>不朽なる石と、原始の水から抽出されたイコルを組み合わせ、黒い鉄のように固い種族を作り上げた——魔法の石を皮膚に、イコルを血に。それから、野蛮に戻る呪いを恐れることはもうない…<br>沈黙する魔像は、未だに素晴らしい帝国の夢を見ている——いつの間にか、帝国の滅亡から千年も経ったのだが。",
+        "Desc": "武器に突破の力を付与する材料。<br>どのような帝国が千年にも続けられるだろう？龍の国から帰ってきた後、僭主はそう考えた。<br>不朽なる石と、原始の水から抽出されたイーコールを組み合わせ、黒い鉄のように固い種族を作り上げた——魔法の石を皮膚に、イーコールを血に。それから、野蛮に戻る呪いを恐れることはもうない…<br>沈黙する魔像は、未だに素晴らしい帝国の夢を見ている——いつの間にか、帝国の滅亡から千年も経ったのだが。",
         "Src": [
             "合成で獲得"
         ],
@@ -403,11 +486,26 @@ var _items = {
         "Src": [],
         "Icon": "UI_ItemIcon_Home_Common"
     },
+    "393185": {
+        "_id": 393185,
+        "R": 4,
+        "Name": "Improved Crococannon",
+        "Desc": "A detailed step-by-step blueprint for making an Improved Crococannon.<br>After using this item, you can view it in the Creation Screen.",
+        "Src": [],
+        "Icon": "UI_ItemIcon_Home_Common"
+    },
     "13426": {
         "R": 4,
         "Name": "砂中の賢者達の問答",
         "Desc": "錬金術の栄光を象徴するケーリュケイオン。その特殊な位置づけから特別な合金が使われている。非常に剛性が高く重いため、これを使って人を殴ったらかなり痛そうだ。",
         "Icon": "UI_EquipIcon_Pole_Caduceus",
+        "Type": 1
+    },
+    "15426": {
+        "R": 4,
+        "Name": "築雲JP0B",
+        "Desc": "",
+        "Icon": "UI_EquipIcon_Bow_Ultimatum",
         "Type": 1
     },
     "410020": {
@@ -436,7 +534,7 @@ var _tuts = {
             },
             {
                 "I": "UI_Activity_Catcafe_02",
-                "D": "調度品のメインステータスは、調度品画像の左上に表示される<color style='color:#FFCC33;'>アイコン</color>から確認できます。調度品はメインステータスだけでなく、他のステータスも少しだけアップさせます。<br>挑戦クリアに必要な調度品の<color style='color:#FFCC33;'>組み合わせ方は一通りのみ</color>で、組み合わせにある調度品の<color style='color:#FFCC33;'>見た目も最も相性がいい</color>ものとなります。"
+                "D": "調度品のメインステータスは、調度品画像の左上に表示される<color style='color:#FFCC33;'>アイコン</color>から確認できます。調度品はメインステータスだけでなく、他のステータスも少しだけアップさせます。<br>挑戦クリアに必要な調度品の<color style='color:#FFCC33;'>組み合わせ方</color>は一通りのみで、組み合わせにある調度品の<color style='color:#FFCC33;'>見た目も最も相性がいい</color>ものとなります。"
             },
             {
                 "I": "UI_Activity_Catcafe_03",
@@ -456,7 +554,7 @@ var _tuts = {
             },
             {
                 "I": "UI_Activity_Catcafe_07",
-                "D": "猫の同じ部位を繰り返し撫でると、懐き具合の<color style='color:#FFCC33;'>上昇幅が下がり</color>、上がらなくなることがあります。そういったときは、アプローチ方法を調整し、<color style='color:#FFCC33;'>部位を変える</color>必要があります。<br>部位を変えながら一定回数撫でた後、喜ばれる部位の懐き具合の上昇幅が<color style='color:#FFCC33;'>リセット</color>されます。"
+                "D": "猫の同じ部位を繰り返し撫でると、懐き具合の<color style='color:#FFCC33;'>上昇幅が下がり</color>、上がらなくなることがあります。そういったときは、アプローチ方法を調整し、<color style='color:#FFCC33;'>部位を変える</color>必要があります。部位を変えながら一定回数撫でた後、喜ばれる部位の懐き具合の上昇幅が<color style='color:#FFCC33;'>リセット</color>されます。"
             },
             {
                 "I": "UI_Activity_Catcafe_08",
@@ -496,7 +594,7 @@ var _tuts = {
         "L": [
             {
                 "I": "UI_Activity_CrystalLink_01",
-                "D": "イベント「振晶の応用研究」では、キャラクターを<color=#FFE14BFF>2つのチーム</color>に編入して挑戦を行います。戦闘開始前、2つのチームに振晶映射をセットし、<color=#FFE14BFF>発振晶と受振晶を組み合わせて、さまざまな強化効果を獲得しましょう</color>。"
+                "D": "イベント「振晶の応用実験」では、キャラクターを<color=#FFE14BFF>2つのチーム</color>に編入して挑戦を行います。戦闘開始前、2つのチームに振晶映射をセットし、<color=#FFE14BFF>発振晶と受振晶を組み合わせて、さまざまな強化効果を獲得しましょう</color>。"
             },
             {
                 "I": "UI_Activity_CrystalLink_02",
@@ -509,6 +607,42 @@ var _tuts = {
             {
                 "I": "UI_Activity_CrystalLink_04",
                 "D": "戦闘中、<color=#FFE14BFF>制限時間内に次々と現れる敵を倒し、ポイントを獲得しましょう</color>。挑戦終了時には、獲得したポイントに応じて、異なるメダルを獲得できます。"
+            }
+        ]
+    },
+    "13353": {
+        "T": "Mutual Security Enhancing Simulation",
+        "S": "チュートリアル",
+        "L": [
+            {
+                "I": "UI_Activity_MvM_01",
+                "D": "交戦ユニットを選択すると、そのユニットを味方陣地内の配置可能エリアに配置できます。<br>交戦ユニットが配置された後、自動的に敵陣地の奥深くに向かって進み、敵と戦います。JP0B"
+            },
+            {
+                "I": "UI_Activity_MvM_02",
+                "D": "リーダースキルの使用可能回数は3回。<br>一回押しで直接スキルを発動でき、長押しで照準モードに入ります。照準中にダッシュまたはジャンプを行うと、発動をキャンセルできます。JP0B"
+            },
+            {
+                "I": "UI_Activity_MvM_03",
+                "D": "交戦ユニットの間に相性ルールがあります。近接ユニットが遠距離ユニットに強い、遠距離ユニットが空中ユニットに強い、空中ユニットが近接ユニットに強いです。<br>同時に、範囲ダメージを与えられるユニットは、小隊ユニットに対して大きなアドバンテージを持っています。JP0B"
+            },
+            {
+                "I": "UI_Activity_MvM_04",
+                "D": "前列のユニットの戦闘耐性がより高く、より高いダメージに耐えられます。他のユニットをある程度守ることができます。JP0B"
+            }
+        ]
+    },
+    "13360": {
+        "T": "\"Endless Forms Most Martial\"",
+        "S": "チュートリアル",
+        "L": [
+            {
+                "I": "UI_Activity_AcrobaticsBattle_01",
+                "D": "「千変万化の豪武譚」では、<color=#FFE14BFF>指定の方法で敵を倒し</color>、挑戦目標の進捗を上げる必要があります。他の方法で敵を倒しても挑戦目標の進捗は累積されません。JP0B"
+            },
+            {
+                "I": "UI_Activity_AcrobaticsBattle_02",
+                "D": "敵を倒すと秩序変数を蓄積できます。秩序変数が一定数になると一定時間継続する<color=#FFE14BFF>「位相転移」</color>状態に入り、<color=#FFE14BFF>強力な助力効果</color>が得られます。これにより、より速く挑戦目標を達成できます。指定の方法で敵を倒すと、より早く秩序変数を蓄積できます。JP0B"
             }
         ]
     }

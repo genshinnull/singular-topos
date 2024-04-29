@@ -1,0 +1,24 @@
+// Auto Generated
+
+var _WeaponAffixPConfig_ = {
+    "111515": {
+        "Ver": {
+            "1": {
+                "Affix": [
+                    "暴击伤害提升 <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>25%</color> / <color style='color:#99FFFF;'>30%</color> / <color style='color:#99FFFF;'>35%</color> / <color style='color:#99FFFF;'>40%</color> ；生命之契的数值增加时，装备者造成的伤害提升 <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>15%</color> / <color style='color:#99FFFF;'>18%</color> / <color style='color:#99FFFF;'>21%</color> / <color style='color:#99FFFF;'>24%</color> 。该效果持续6秒，至多叠加3次。"
+                ]
+            },
+            "2": {
+                "Affix": [
+                    "暴击伤害提升 <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>25%</color> / <color style='color:#99FFFF;'>30%</color> / <color style='color:#99FFFF;'>35%</color> / <color style='color:#99FFFF;'>40%</color> ；生命之契的数值增加时，装备者造成的伤害提升 <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>15%</color> / <color style='color:#99FFFF;'>18%</color> / <color style='color:#99FFFF;'>21%</color> / <color style='color:#99FFFF;'>24%</color> 。该效果持续6秒，至多叠加3次。"
+                ]
+            }
+        }
+    }
+}
+
+var weapon_story_cache_ = {
+    "191515": [
+        ""
+    ]
+}

@@ -472,6 +472,84 @@ var _skills = {
             111102
         ]
     },
+    "11111": {
+        "_id": 11111,
+        "Name": "フロストコンビネーション",
+        "Desc": "<b><color style='color:#99FFFF;'>[b]2101[a]<color style='color:#99FFFFFF'>氷元素ダメージ</color></color></b>を <b>1</b> 与える。",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_CRYO": 1,
+            "GCG_COST_DICE_VOID": 2
+        },
+        "SP": 1,
+        "C": []
+    },
+    "11112": {
+        "_id": 11112,
+        "Name": "アイスファング · ラッシュ",
+        "Desc": "<b><color style='color:#99FFFF;'>[b]2101[a]<color style='color:#99FFFFFF'>氷元素ダメージ</color></color></b>を <b>2</b> 与え、本キャラに<color style='color:#FFFFFFFF'>烈霜の懲戒</color>を付与する。",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_CRYO": 3
+        },
+        "SP": 1,
+        "C": [
+            111111
+        ]
+    },
+    "11113": {
+        "_id": 11113,
+        "Name": "ガンメタル · ウルフバイト",
+        "Desc": "<b><color style='color:#99FFFF;'>[b]2101[a]<color style='color:#99FFFFFF'>氷元素ダメージ</color></color></b>を <b>3</b> 与え、<color style='color:#FFFFFFFF'>余威の氷柱JP0H</color>を生成する。<br><color style='color:#FFFFFFFF'>本ラウンドで、このキャラがダメージ、または治療効果を2回受けるたびに、</color>このスキルに必要な元素サイコロの数-1（最大で-2となる）JP0H",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_CRYO": 3,
+            "GCG_COST_ENERGY": 3
+        },
+        "SP": 0,
+        "C": [
+            111112
+        ]
+    },
+    "11114": {
+        "_id": 11114,
+        "Name": "",
+        "Desc": "",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": []
+    },
+    "11115": {
+        "_id": 11115,
+        "Name": "",
+        "Desc": "",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": []
+    },
+    "11116": {
+        "_id": 11116,
+        "Name": "Darkgold Wolfbite",
+        "Desc": "<color style='color:#FFFFFFFF'>When this character takes DMG or is healed 2 times in total this Round:</color> Elemental Burst costs 1 less Elemental Die (Max 2 less Cost).",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": []
+    },
     "12011": {
         "_id": 12011,
         "Name": "水の囁き",
@@ -995,7 +1073,7 @@ var _skills = {
     "12104": {
         "_id": 12104,
         "Name": "衡平な裁量",
-        "Desc": "（1ターンの準備が必要）<br><b><color style='color:#80C0FF;'>[b]2102[a]<color style='color:#80C0FFFF'>水元素ダメージ</color></color></b>を <b>2</b> 与える。HPが6以上の場合、自身に<color style='color:#FFFFFFFF'>貫通ダメージ</color>を1与え、与えるダメージ+1。",
+        "Desc": "（1ターンの準備が必要）<br><b><color style='color:#80C0FF;'>[b]2102[a]<color style='color:#80C0FFFF'>水元素ダメージ</color></color></b>を <b>2</b> 与える。本キャラのHPが6以上の場合、このダメージ+1、かつ自身に貫通ダメージを1与える。JP0B",
         "Tag": [
             "GCG_SKILL_TAG_A"
         ],
@@ -1011,6 +1089,110 @@ var _skills = {
         "Cost": {},
         "SP": 0,
         "C": []
+    },
+    "12111": {
+        "_id": 12111,
+        "Name": "ソリストの誘い",
+        "Desc": "Deals <b>2</b> <b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>Physical DMG</color></color></b>.<br><color style='color:#FFFFFFFF'>Once per Round:</color> If you do not have <color style='color:#FFFFFFFF'>Seats Sacred and Secular</color> in your Hand, create 1 <color style='color:#FFFFFFFF'>Seats Sacred and Secular</color> card in your Hand.",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_HYDRO": 1,
+            "GCG_COST_DICE_VOID": 2
+        },
+        "SP": 1,
+        "C": [
+            112113
+        ]
+    },
+    "12112": {
+        "_id": 12112,
+        "Name": "サロン · ソリティア",
+        "Desc": "Furina is currently in the [b]3504[a]Arkhe: Ousia state. Summons <color style='color:#FFFFFFFF'>Salon Members</color>.<br>(When Furina is in the [b]3505[a]Arkhe: Pneuma state, she will summon <color style='color:#FFFFFFFF'>Singer of Many Waters</color> instead)",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_HYDRO": 3
+        },
+        "SP": 1,
+        "C": [
+            112111,
+            112112
+        ]
+    },
+    "12113": {
+        "_id": 12113,
+        "Name": "万民のカルナバル",
+        "Desc": "<b><color style='color:#80C0FF;'>[b]2102[a]<color style='color:#80C0FFFF'>水元素ダメージ</color></color></b>を <b>3</b> 与え、<color style='color:#FFFFFFFF'>もろびとこぞりて</color>を生成する。",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_HYDRO": 3,
+            "GCG_COST_ENERGY": 2
+        },
+        "SP": 0,
+        "C": [
+            112114
+        ]
+    },
+    "12114": {
+        "_id": 12114,
+        "Name": "",
+        "Desc": "",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": []
+    },
+    "12115": {
+        "_id": 12115,
+        "Name": "Arkhe: Seats Sacred and Secular",
+        "Desc": "(Passive) When battle begins, create 1 <color style='color:#FFFFFFFF'>Seats Sacred and Secular</color> card in your Hand.",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": [
+            112113
+        ]
+    },
+    "12121": {
+        "_id": 12121,
+        "Name": "ソリストの誘い",
+        "Desc": "<b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>物理ダメージ</color></color></b>を <b>2</b> 与える。<br><color style='color:#FFFFFFFF'>各ラウンドで1回のみ</color>：手札<color style='color:#FFFFFFFF'>聖俗の座客</color>を生成する。JP0H",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_HYDRO": 1,
+            "GCG_COST_DICE_VOID": 2
+        },
+        "SP": 1,
+        "C": [
+            112113
+        ]
+    },
+    "12122": {
+        "_id": 12122,
+        "Name": "サロン · ソリティア",
+        "Desc": "Furina is currently in the [b]3504[a]Arkhe: Pneuma state. Summons <color style='color:#FFFFFFFF'>Singer of Many Waters</color>.<br>(When Furina is in the [b]3505[a]Arkhe: Ousia state, she will summon <color style='color:#FFFFFFFF'>Salon Members</color> instead)",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_HYDRO": 3
+        },
+        "SP": 1,
+        "C": [
+            112112,
+            112111
+        ]
     },
     "13011": {
         "_id": 13011,
@@ -1536,6 +1718,51 @@ var _skills = {
             113112
         ]
     },
+    "13121": {
+        "_id": 13121,
+        "Name": "炎舞",
+        "Desc": "<b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>物理ダメージ</color></color></b>を <b>2</b> 与える。",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_PYRO": 1,
+            "GCG_COST_DICE_VOID": 2
+        },
+        "SP": 1,
+        "C": []
+    },
+    "13122": {
+        "_id": 13122,
+        "Name": "情熱の薙ぎ払い",
+        "Desc": "<b><color style='color:#FF9999;'>[b]2103[a]<color style='color:#FF9999FF'>炎元素ダメージ</color></color></b>を <b>2</b> 与え、ランダムで元素サイコロのコストが最も高い手札を1枚し、<color style='color:#FFFFFFFF'>情熱シールドJP0H</color>を生成する。JP0H",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_PYRO": 3
+        },
+        "SP": 1,
+        "C": [
+            113121
+        ]
+    },
+    "13123": {
+        "_id": 13123,
+        "Name": "反逆の弾き",
+        "Desc": "Deals <b>3</b> <b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>Physical DMG</color></color></b>, deals 2 <color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>Piercing DMG</color></color> to all opposing characters on standby; <color style='color:#FFFFFFFF'>Discard</color> all cards in your Hand, creates 1 <color style='color:#FFFFFFFF'>Festive Fires</color>.",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_PYRO": 3,
+            "GCG_COST_ENERGY": 2
+        },
+        "SP": 0,
+        "C": [
+            113123
+        ]
+    },
     "14011": {
         "_id": 14011,
         "Name": "罪滅ぼしの矢",
@@ -2016,6 +2243,49 @@ var _skills = {
             114102
         ]
     },
+    "14111": {
+        "_id": 14111,
+        "Name": "忍流飛刃斬り",
+        "Desc": "<b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>物理ダメージ</color></color></b>を <b>2</b> 与える。",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_ELECTRO": 1,
+            "GCG_COST_DICE_VOID": 2
+        },
+        "SP": 1,
+        "C": []
+    },
+    "14112": {
+        "_id": 14112,
+        "Name": "越祓雷草の輪",
+        "Desc": "<color style='color:#FFFFFFFF'>越祓草輪</color>を生成する。本キャラのHPが6以上の場合、自身に<color style='color:#FFFFFFFF'>貫通ダメージ</color>を2与える。",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_ELECTRO": 3
+        },
+        "SP": 1,
+        "C": [
+            114111
+        ]
+    },
+    "14113": {
+        "_id": 14113,
+        "Name": "御詠鳴神刈山祭",
+        "Desc": "<b><color style='color:#FFACFF;'>[b]2104[a]<color style='color:#FFACFFFF'>雷元素ダメージ</color></color></b>を <b>4</b> 与え、本キャラのHPを2回復する。",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_ELECTRO": 3,
+            "GCG_COST_ENERGY": 2
+        },
+        "SP": 0,
+        "C": []
+    },
     "15011": {
         "_id": 15011,
         "Name": "簡式風霊作成",
@@ -2390,6 +2660,51 @@ var _skills = {
             115082
         ]
     },
+    "15091": {
+        "_id": 15091,
+        "Name": "転回弓術",
+        "Desc": "<b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>物理ダメージ</color></color></b>を <b>2</b> 与える。",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_ANEMO": 1,
+            "GCG_COST_DICE_VOID": 2
+        },
+        "SP": 1,
+        "C": []
+    },
+    "15092": {
+        "_id": 15092,
+        "Name": "非想風天",
+        "Desc": "<b><color style='color:#80FFD7;'>[b]2105[a]<color style='color:#80FFD7FF'>風元素ダメージ</color></color></b>を <b>3</b> 与え、本キャラに<color style='color:#FFFFFFFF'>疾風示現</color>を付与する。",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_ANEMO": 3
+        },
+        "SP": 1,
+        "C": [
+            115091
+        ]
+    },
+    "15093": {
+        "_id": 15093,
+        "Name": "搏風秘道",
+        "Desc": "<b><color style='color:#80FFD7;'>[b]2105[a]<color style='color:#80FFD7FF'>風元素ダメージ</color></color></b>を <b>1</b> 与え、<color style='color:#FFFFFFFF'>赫耀多面体</color>を召喚する。",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_ANEMO": 3,
+            "GCG_COST_ENERGY": 2
+        },
+        "SP": 0,
+        "C": [
+            115093
+        ]
+    },
     "16011": {
         "_id": 16011,
         "Name": "千金擲",
@@ -2677,6 +2992,74 @@ var _skills = {
             116061,
             116062
         ]
+    },
+    "16071": {
+        "_id": 16071,
+        "Name": "拂雲出手",
+        "Desc": "<b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>物理ダメージ</color></color></b>を <b>2</b> 与える。",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_GEO": 1,
+            "GCG_COST_DICE_VOID": 2
+        },
+        "SP": 1,
+        "C": []
+    },
+    "16072": {
+        "_id": 16072,
+        "Name": "旋雲開相",
+        "Desc": "<color style='color:#FFFFFFFF'>飛雲旗陣</color>を生成し、本キャラに<color style='color:#FFFFFFFF'>旋雲シールドJP0H</color>を付与し、<color style='color:#FFFFFFFF'>スキル準備</color>に入る：<color style='color:#FFFFFFFF'>長槍開相JP0H</color>。JP0H",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_GEO": 3
+        },
+        "SP": 1,
+        "C": [
+            116073,
+            116071
+        ]
+    },
+    "16073": {
+        "_id": 16073,
+        "Name": "破嶂の旌儀",
+        "Desc": "<b><color style='color:#FFE699;'>[b]2106[a]<color style='color:#FFE699FF'>岩元素ダメージ</color></color></b>を <b>2</b> 与え、<color style='color:#FFFFFFFF'>飛雲旗陣</color>を3層生成する。JP0H",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_GEO": 3,
+            "GCG_COST_ENERGY": 2
+        },
+        "SP": 0,
+        "C": [
+            116073
+        ]
+    },
+    "16074": {
+        "_id": 16074,
+        "Name": "長槍開相JP0H",
+        "Desc": "Deals <b>2</b> <b><color style='color:#FFE699;'>[b]2106[a]<color style='color:#FFE699FF'>Geo DMG</color></color></b>. If you have <color style='color:#FFFFFFFF'>Discard</color> or <color style='color:#FFFFFFFF'>Tune</color> at least 1 card this Round, this deals +1 DMG.",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": []
+    },
+    "16075": {
+        "_id": 16075,
+        "Name": "",
+        "Desc": "",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": []
     },
     "17011": {
         "_id": 17011,
@@ -3004,6 +3387,52 @@ var _skills = {
         "SP": 0,
         "C": [
             117073
+        ]
+    },
+    "17081": {
+        "_id": 17081,
+        "Name": "円規定則",
+        "Desc": "<b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>物理ダメージ</color></color></b>を <b>2</b> 与える。",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_DENDRO": 1,
+            "GCG_COST_DICE_VOID": 2
+        },
+        "SP": 1,
+        "C": []
+    },
+    "17082": {
+        "_id": 17082,
+        "Name": "精緻なる絵図",
+        "Desc": "<b><color style='color:#99FF88;'>[b]2107[a]<color style='color:#7EC236FF'>草元素ダメージ</color></color></b>を <b>2</b> 与え、<color style='color:#FFFFFFFF'>炸裂スキャンJP0H</color>を生成する。",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_DENDRO": 3
+        },
+        "SP": 1,
+        "C": [
+            117082
+        ]
+    },
+    "17083": {
+        "_id": 17083,
+        "Name": "ムカルナスの描像",
+        "Desc": "Deals <b>3</b> <b><color style='color:#99FF88;'>[b]2107[a]<color style='color:#7EC236FF'>Dendro DMG</color></color></b>. This character gains <color style='color:#FFFFFFFF'>Mehrak's Assistance</color>, creating 2 stacks of<color style='color:#FFFFFFFF'>Burst Scan</color>.",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_DENDRO": 3,
+            "GCG_COST_ENERGY": 2
+        },
+        "SP": 0,
+        "C": [
+            117081,
+            117082
         ]
     },
     "21011": {
@@ -3383,6 +3812,169 @@ var _skills = {
         "SP": 0,
         "C": []
     },
+    "22031": {
+        "_id": 22031,
+        "Name": "波刃斬り",
+        "Desc": "<b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>物理ダメージ</color></color></b>を <b>2</b> 与える。",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_HYDRO": 1,
+            "GCG_COST_DICE_VOID": 2
+        },
+        "SP": 1,
+        "C": []
+    },
+    "22032": {
+        "_id": 22032,
+        "Name": "渦の刃",
+        "Desc": "<b><color style='color:#80C0FF;'>[b]2102[a]<color style='color:#80C0FFFF'>水元素ダメージ</color></color></b>を <b>2</b> 与え、<color style='color:#FFFFFFFF'>スキル準備</color>に入る：<color style='color:#FFFFFFFF'>波打つ旋刃</color>。",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_HYDRO": 3
+        },
+        "SP": 1,
+        "C": []
+    },
+    "22033": {
+        "_id": 22033,
+        "Name": "激流強震",
+        "Desc": "<b><color style='color:#80C0FF;'>[b]2102[a]<color style='color:#80C0FFFF'>水元素ダメージ</color></color></b>を <b>3</b> 与える。相手のフィールドに<color style='color:#FFFFFFFF'>暗流の呪い</color>を生成する。",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_HYDRO": 3,
+            "GCG_COST_ENERGY": 2
+        },
+        "SP": 0,
+        "C": [
+            122033
+        ]
+    },
+    "22034": {
+        "_id": 22034,
+        "Name": "水の新生",
+        "Desc": "【固有】戦闘開始時、<color style='color:#FFFFFFFF'>水の新生</color>が付与される。",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": [
+            122031
+        ]
+    },
+    "22035": {
+        "_id": 22035,
+        "Name": "波打つ旋刃",
+        "Desc": "<b><color style='color:#80C0FF;'>[b]2102[a]<color style='color:#80C0FFFF'>水元素ダメージ</color></color></b>を <b>1</b> 与える。",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_HYDRO": 3
+        },
+        "SP": 0,
+        "C": []
+    },
+    "22036": {
+        "_id": 22036,
+        "Name": "激流バリア",
+        "Desc": "【固有】本キャラが<color style='color:#FFFFFFFF'>水の新生</color>を発動する時、本キャラに<color style='color:#FFFFFFFF'>奔流バリア</color>を付与する。",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": [
+            122031,
+            122035
+        ]
+    },
+    "22037": {
+        "_id": 22037,
+        "Name": "バリア破裂",
+        "Desc": "",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": []
+    },
+    "22038": {
+        "_id": 22038,
+        "Name": "水の新生",
+        "Desc": "",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": []
+    },
+    "22041": {
+        "_id": 22041,
+        "Name": "Shattering Waves",
+        "Desc": "<b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>物理ダメージ</color></color></b>を <b>2</b> 与える。",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_HYDRO": 1,
+            "GCG_COST_DICE_VOID": 2
+        },
+        "SP": 1,
+        "C": []
+    },
+    "22042": {
+        "_id": 22042,
+        "Name": "Starfall Shower",
+        "Desc": "Deals <b>2</b> <b><color style='color:#80C0FF;'>[b]2102[a]<color style='color:#80C0FFFF'>Hydro DMG</color></color></b>. This character deals +1 DMG for every 3 <color style='color:#FFFFFFFF'>Anomalous Anatomy</color> they have (Max +4.) After this, <color style='color:#FFFFFFFF'>Discard</color> the card with the highest Elemental Dice Cost in your Hand.",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_HYDRO": 3
+        },
+        "SP": 1,
+        "C": [
+            122042
+        ]
+    },
+    "22043": {
+        "_id": 22043,
+        "Name": "Ravaging Devourer",
+        "Desc": "<b><color style='color:#80C0FF;'>[b]2102[a]<color style='color:#80C0FFFF'>水元素ダメージ</color></color></b>を <b>1</b> 与え、相手の待機キャラ全員に<color style='color:#FFFFFFFF'>貫通ダメージ</color>を1与える。<color style='color:#FFFFFFFF'>黒き幻影JP0H</color>を召喚する。",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_HYDRO": 3,
+            "GCG_COST_ENERGY": 2
+        },
+        "SP": 0,
+        "C": [
+            122043
+        ]
+    },
+    "22044": {
+        "_id": 22044,
+        "Name": "Insatiable Appetite",
+        "Desc": "【固有】戦闘開始時、<color style='color:#FFFFFFFF'>呑噬の領域JP0H</color>を生成する。",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": [
+            122041
+        ]
+    },
     "23011": {
         "_id": 23011,
         "Name": "突刺",
@@ -3520,6 +4112,28 @@ var _skills = {
         "SP": 0,
         "C": []
     },
+    "23027": {
+        "_id": 23027,
+        "Name": "淵炎の加護",
+        "Desc": "",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": []
+    },
+    "23028": {
+        "_id": 23028,
+        "Name": "炎の新生",
+        "Desc": "",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": []
+    },
     "23031": {
         "_id": 23031,
         "Name": "融蝕の光",
@@ -3600,6 +4214,118 @@ var _skills = {
         "Cost": {},
         "SP": 0,
         "C": []
+    },
+    "23041": {
+        "_id": 23041,
+        "Name": "ハサミハンマー",
+        "Desc": "<b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>物理ダメージ</color></color></b>を <b>2</b> 与える。",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_PYRO": 1,
+            "GCG_COST_DICE_VOID": 2
+        },
+        "SP": 1,
+        "C": []
+    },
+    "23042": {
+        "_id": 23042,
+        "Name": "烈炎噴射",
+        "Desc": "<b><color style='color:#FF9999;'>[b]2103[a]<color style='color:#FF9999FF'>炎元素ダメージ</color></color></b>を <b>1</b> 与える。本キャラが<color style='color:#FFFFFFFF'>重甲ヤドカニの殻</color>を7層以上付与されている場合、このダメージ+1。<br>その後、本キャラに<color style='color:#FFFFFFFF'>重甲ヤドカニの殻</color>を2層付与する。",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_PYRO": 3
+        },
+        "SP": 1,
+        "C": [
+            123041
+        ]
+    },
+    "23043": {
+        "_id": 23043,
+        "Name": "戦陣爆撃",
+        "Desc": "本キャラは<color style='color:#FFFFFFFF'>スキル準備</color>に入る：<color style='color:#FFFFFFFF'>熾烈轟破</color>。",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_PYRO": 3,
+            "GCG_COST_ENERGY": 2
+        },
+        "SP": 0,
+        "C": []
+    },
+    "23044": {
+        "_id": 23044,
+        "Name": "帝王の鎧",
+        "Desc": "【固有】<color style='color:#FFFFFFFF'>戦闘開始時</color>、<color style='color:#FFFFFFFF'>重甲ヤドカニの殻</color>を5層付与する。<br><color style='color:#FFFFFFFF'>味方が任意のアクションをした後</color>、味方のフィールドに重甲ヤドカニの殻以外の[b]4007[a]<color style='color:#FFFFFFFF'>シールド</color>状態、または[b]4007[a]<color style='color:#FFFFFFFF'>シールド</color>出撃状態が存在する場合、それらをすべて解除する。1個解除するたびに、キャラに<color style='color:#FFFFFFFF'>重甲ヤドカニの殻</color>を2層付与する。",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": [
+            123041
+        ]
+    },
+    "23046": {
+        "_id": 23046,
+        "Name": "熾烈轟破",
+        "Desc": "（1ターンの準備が必要）<br><b><color style='color:#FF9999;'>[b]2103[a]<color style='color:#FF9999FF'>炎元素ダメージ</color></color></b>を <b>1</b> 与える。相手の待機キャラ全員に<color style='color:#FFFFFFFF'>貫通ダメージ</color>を2与える。本キャラに付与されている<color style='color:#FFFFFFFF'>重甲ヤドカニの殻</color>が2層につき、このスキルの与える[b]2103[a]<color style='color:#FF9999FF'>炎元素ダメージ</color>+1。",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": [
+            123041
+        ]
+    },
+    "23047": {
+        "_id": 23047,
+        "Name": "帝王の鎧",
+        "Desc": "",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": []
+    },
+    "23048": {
+        "_id": 23048,
+        "Name": "戦陣爆撃",
+        "Desc": "本キャラに<color style='color:#FFFFFFFF'>重甲ヤドカニの殻</color>を3層付与し、<color style='color:#FFFFFFFF'>スキル準備</color>に入る：<color style='color:#FFFFFFFF'>熾烈轟破</color>。",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_PYRO": 3,
+            "GCG_COST_ENERGY": 2
+        },
+        "SP": 0,
+        "C": [
+            123041
+        ]
+    },
+    "23049": {
+        "_id": 23049,
+        "Name": "戦陣爆撃",
+        "Desc": "本キャラに<color style='color:#FFFFFFFF'>重甲ヤドカニの殻</color>を6層付与し、<color style='color:#FFFFFFFF'>スキル準備</color>に入る：<color style='color:#FFFFFFFF'>熾烈轟破</color>。",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_PYRO": 3,
+            "GCG_COST_ENERGY": 2
+        },
+        "SP": 0,
+        "C": [
+            123041
+        ]
     },
     "24011": {
         "_id": 24011,
@@ -3934,6 +4660,65 @@ var _skills = {
         "SP": 0,
         "C": []
     },
+    "24051": {
+        "_id": 24051,
+        "Name": "Scorpion Strike",
+        "Desc": "<b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>物理ダメージ</color></color></b>を <b>2</b> 与える。",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_ELECTRO": 1,
+            "GCG_COST_DICE_VOID": 2
+        },
+        "SP": 1,
+        "C": []
+    },
+    "24052": {
+        "_id": 24052,
+        "Name": "Stinging Spine",
+        "Desc": "<b><color style='color:#FFACFF;'>[b]2104[a]<color style='color:#FFACFFFF'>雷元素ダメージ</color></color></b>を <b>3</b> 与える。<br><color style='color:#FFFFFFFF'>喰骸エネルギークラスターJP0H</color>を1枚生成し、ランダムで味方のデッキの一番上にある2枚のカードのうちに配置する。JP0H",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_ELECTRO": 3
+        },
+        "SP": 1,
+        "C": [
+            124051
+        ]
+    },
+    "24053": {
+        "_id": 24053,
+        "Name": "Thunderbore Blast",
+        "Desc": "<b><color style='color:#FFACFF;'>[b]2104[a]<color style='color:#FFACFFFF'>雷元素ダメージ</color></color></b>を <b>3</b> 与え、手札から<color style='color:#FFFFFFFF'>喰骸エネルギークラスターJP0H</color>を最大3枚まで破棄し、相手のフィールドに<color style='color:#FFFFFFFF'>雷棘トラップJP0H</color>を生成する。JP0H",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_ELECTRO": 3,
+            "GCG_COST_ENERGY": 2
+        },
+        "SP": 0,
+        "C": [
+            124051,
+            124052
+        ]
+    },
+    "24054": {
+        "_id": 24054,
+        "Name": "Immortal Remnants: Electro",
+        "Desc": "【固有】ラウンド終了時、<color style='color:#FFFFFFFF'>喰骸エネルギークラスターJP0H</color>を2枚生成し、ランダムで味方のデッキの一番上にある10枚のカードのうちに配置する。JP0H",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": [
+            124051
+        ]
+    },
     "25011": {
         "_id": 25011,
         "Name": "一文字",
@@ -4071,6 +4856,77 @@ var _skills = {
         "Cost": {},
         "SP": 0,
         "C": []
+    },
+    "25031": {
+        "_id": 25031,
+        "Name": "Whirling Tail",
+        "Desc": "<b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>物理ダメージ</color></color></b>を <b>2</b> 与える。",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_ANEMO": 1,
+            "GCG_COST_DICE_VOID": 2
+        },
+        "SP": 1,
+        "C": []
+    },
+    "25032": {
+        "_id": 25032,
+        "Name": "Swirling Squall",
+        "Desc": "Deal <b>2</b> <b><color style='color:#80FFD7;'>[b]2105[a]<color style='color:#80FFD7FF'>Anemo DMG</color></color></b> and draw 1 <color style='color:#FFFFFFFF'>Bonecruncher's Energy Block</color> card. Draw 1 card for each <color style='color:#FFFFFFFF'>Bonecruncher's Energy Block</color> card in your Hand (Up to 2 cards per Round).",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_ANEMO": 3
+        },
+        "SP": 1,
+        "C": [
+            124051
+        ]
+    },
+    "25033": {
+        "_id": 25033,
+        "Name": "Scattershot Vortex",
+        "Desc": "Deals <b>2</b> <b><color style='color:#80FFD7;'>[b]2105[a]<color style='color:#80FFD7FF'>Anemo DMG</color></color></b>. <color style='color:#FFFFFFFF'>Discard</color> all <color style='color:#FFFFFFFF'>Bonecruncher's Energy Block</color> cards in your Hand. Double the DMG dealt once for every 2 cards you <color style='color:#FFFFFFFF'>Discard</color>.",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_ANEMO": 3,
+            "GCG_COST_ENERGY": 2
+        },
+        "SP": 0,
+        "C": [
+            124051
+        ]
+    },
+    "25034": {
+        "_id": 25034,
+        "Name": "Immortal Remnants: Anemo",
+        "Desc": "(Passive) When battle begins, create 6 <color style='color:#FFFFFFFF'>Bonecruncher's Energy Block</color> and place them evenly into your deck.",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": [
+            124051
+        ]
+    },
+    "25035": {
+        "_id": 25035,
+        "Name": "Immortal Remnants: Anemo",
+        "Desc": "(Passive) When battle begins, create 6 <color style='color:#FFFFFFFF'>Bonecruncher's Energy Block</color> and place them evenly into your deck.",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": [
+            124051
+        ]
     },
     "26011": {
         "_id": 26011,
@@ -4297,6 +5153,68 @@ var _skills = {
         "SP": 0,
         "C": [
             127011
+        ]
+    },
+    "27021": {
+        "_id": 27021,
+        "Name": "Strike of the Dispossessed",
+        "Desc": "<b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>物理ダメージ</color></color></b>を <b>2</b> 与える。",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_DENDRO": 1,
+            "GCG_COST_DICE_VOID": 2
+        },
+        "SP": 1,
+        "C": []
+    },
+    "27022": {
+        "_id": 27022,
+        "Name": "Life Stream",
+        "Desc": "Deals <b>2</b> <b><color style='color:#99FF88;'>[b]2107[a]<color style='color:#7EC236FF'>Dendro DMG</color></color></b>, draw 1 <color style='color:#FFFFFFFF'>Awaken, My Kindred</color> card and create 1 stack of <color style='color:#FFFFFFFF'>Oasis Nourishment</color>.",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_DENDRO": 3
+        },
+        "SP": 1,
+        "C": [
+            127021,
+            127026
+        ]
+    },
+    "27023": {
+        "_id": 27023,
+        "Name": "The End Falls",
+        "Desc": "Deals <b>4</b> <b><color style='color:#99FF88;'>[b]2107[a]<color style='color:#7EC236FF'>Dendro DMG</color></color></b>, draw 1 <color style='color:#FFFFFFFF'>Awaken, My Kindred</color> card and create 2 stacks of <color style='color:#FFFFFFFF'>Oasis Nourishment</color>.",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_DENDRO": 3,
+            "GCG_COST_ENERGY": 2
+        },
+        "SP": 0,
+        "C": [
+            127021,
+            127026
+        ]
+    },
+    "27024": {
+        "_id": 27024,
+        "Name": "Invokation of Propagation",
+        "Desc": "(Passive) When battle begins, create 6 <color style='color:#FFFFFFFF'>Awaken, My Kindred</color> and randomly place them into your deck. After you summon 4 <color style='color:#FFFFFFFF'>Proliferated Organism</color>, this character gains <color style='color:#FFFFFFFF'>Reignited Heart of Oasis</color> and obtains 2 <color style='color:#FFFFFFFF'>[b]4007[a]<color style='color:#FFFFFFFF'>Shield</color></color>.",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": [
+            127021,
+            127022,
+            127027
         ]
     },
     "30011": {
@@ -4668,6 +5586,218 @@ var _skills = {
         "_id": 30073,
         "Name": "爆発射撃",
         "Desc": "<b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>物理ダメージ</color></color></b>を <b>4</b> 与える。",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_SAME": 3,
+            "GCG_COST_ENERGY": 2
+        },
+        "SP": 0,
+        "C": []
+    },
+    "30081": {
+        "_id": 30081,
+        "Name": "Ram",
+        "Desc": "Deals <b>1</b> <b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>Physical DMG</color></color></b>.",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_VOID": 2
+        },
+        "SP": 1,
+        "C": []
+    },
+    "30082": {
+        "_id": 30082,
+        "Name": "Brutal Ram",
+        "Desc": "Deals <b>2</b> <b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>Physical DMG</color></color></b>.",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_SAME": 3
+        },
+        "SP": 1,
+        "C": []
+    },
+    "30083": {
+        "_id": 30083,
+        "Name": "Charging Up",
+        "Desc": "Deals <b>3</b> <b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>Physical DMG</color></color></b> and causes this character to be restored to their original Pneuma/Ousia form.",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_SAME": 3,
+            "GCG_COST_ENERGY": 1
+        },
+        "SP": 0,
+        "C": []
+    },
+    "30091": {
+        "_id": 30091,
+        "Name": "Ram",
+        "Desc": "Deals <b>2</b> <b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>Physical DMG</color></color></b>.",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_VOID": 3
+        },
+        "SP": 1,
+        "C": []
+    },
+    "30092": {
+        "_id": 30092,
+        "Name": "Energy Boost: Ousia",
+        "Desc": "Deals <b>2</b> <b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>Physical DMG</color></color></b>. This character gains <color style='color:#FFFFFFFF'>Energy Boost: Ousia</color>.",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_SAME": 3
+        },
+        "SP": 1,
+        "C": [
+            130091
+        ]
+    },
+    "30093": {
+        "_id": 30093,
+        "Name": "Energy Burst: Ousia",
+        "Desc": "Deals <b>3</b> <b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>Physical DMG</color></color></b>. This character gains <color style='color:#FFFFFFFF'>Energy Boost: Ousia</color>.",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_SAME": 3,
+            "GCG_COST_ENERGY": 1
+        },
+        "SP": 0,
+        "C": [
+            130091
+        ]
+    },
+    "30094": {
+        "_id": 30094,
+        "Name": "Frame Enhancement: Ousia",
+        "Desc": "Your characters deal +1 DMG.",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": []
+    },
+    "30095": {
+        "_id": 30095,
+        "Name": "Arkhe: Ousia",
+        "Desc": "<color style='color:#FFFFFFFF'>After being damaged by characters with \"[b]3505[a]Arkhe: Pneuma,\"</color> this character will become <color style='color:#FFFFFFFF'>Deactivated</color>, and <color style='color:#FFFFFFFF'>cannot use skills</color> until this Round ends.",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": []
+    },
+    "30101": {
+        "_id": 30101,
+        "Name": "Ram",
+        "Desc": "Deals <b>2</b> <b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>Physical DMG</color></color></b>.",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_VOID": 3
+        },
+        "SP": 1,
+        "C": []
+    },
+    "30102": {
+        "_id": 30102,
+        "Name": "Energy Boost: Pneuma",
+        "Desc": "Deals <b>2</b> <b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>Physical DMG</color></color></b>. This character gains <color style='color:#FFFFFFFF'>Energy Boost: Pneuma</color>.",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_SAME": 3
+        },
+        "SP": 1,
+        "C": [
+            130101
+        ]
+    },
+    "30103": {
+        "_id": 30103,
+        "Name": "Energy Burst: Pneuma",
+        "Desc": "Deals <b>2</b> <b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>Physical DMG</color></color></b>. This character gains <color style='color:#FFFFFFFF'>Energy Boost: Pneuma</color>.",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_SAME": 3,
+            "GCG_COST_ENERGY": 1
+        },
+        "SP": 0,
+        "C": [
+            130101
+        ]
+    },
+    "30104": {
+        "_id": 30104,
+        "Name": "Frame Repair: Pneuma",
+        "Desc": "<color style='color:#FFFFFFFF'>After youe character uses a Skill:</color> Heal your most injured character for 1 HP.",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": []
+    },
+    "30105": {
+        "_id": 30105,
+        "Name": "Arkhe: Pneuma",
+        "Desc": "<color style='color:#FFFFFFFF'>After being damaged by characters with \"[b]3504[a]Arkhe: Ousia,\"</color> this character will become <color style='color:#FFFFFFFF'>Deactivated</color>, and <color style='color:#FFFFFFFF'>cannot use skills</color> until this Round ends.",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": []
+    },
+    "30111": {
+        "_id": 30111,
+        "Name": "Light Strike",
+        "Desc": "Deals <b>1</b> <b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>Physical DMG</color></color></b>.",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_VOID": 2
+        },
+        "SP": 1,
+        "C": []
+    },
+    "30112": {
+        "_id": 30112,
+        "Name": "Piercing Blow",
+        "Desc": "Deals <b>3</b> <b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>Physical DMG</color></color></b>.",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_SAME": 3
+        },
+        "SP": 1,
+        "C": []
+    },
+    "30113": {
+        "_id": 30113,
+        "Name": "Slash Kick",
+        "Desc": "Deals <b>4</b> <b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>Physical DMG</color></color></b>.",
         "Tag": [
             "GCG_SKILL_TAG_Q"
         ],
@@ -5528,6 +6658,71 @@ var _skills = {
             "GCG_COST_DICE_HYDRO": 3,
             "GCG_COST_ENERGY": 2
         },
+        "SP": 0,
+        "C": []
+    },
+    "32081": {
+        "_id": 32081,
+        "Name": "Vicious Kicks",
+        "Desc": "Deals <b>2</b> <b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>Physical DMG</color></color></b>.",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_HYDRO": 1,
+            "GCG_COST_DICE_VOID": 2
+        },
+        "SP": 1,
+        "C": []
+    },
+    "32082": {
+        "_id": 32082,
+        "Name": "Whirling Legblades",
+        "Desc": "Deals <b>3</b> <b><color style='color:#80C0FF;'>[b]2102[a]<color style='color:#80C0FFFF'>Hydro DMG</color></color></b>.",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_HYDRO": 3
+        },
+        "SP": 1,
+        "C": []
+    },
+    "32083": {
+        "_id": 32083,
+        "Name": "Bladed Waltz",
+        "Desc": "Deals <b>5</b> <b><color style='color:#80C0FF;'>[b]2102[a]<color style='color:#80C0FFFF'>Hydro DMG</color></color></b>.",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_HYDRO": 3,
+            "GCG_COST_ENERGY": 2
+        },
+        "SP": 0,
+        "C": []
+    },
+    "32084": {
+        "_id": 32084,
+        "Name": "Support Unit: Ousia",
+        "Desc": "(Passive) When battle begins, create 1 initial <color style='color:#FFFFFFFF'>Area Alert Mek - Ousia</color>.",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": [
+            132081
+        ]
+    },
+    "32085": {
+        "_id": 32085,
+        "Name": "Arkhe: Ousia",
+        "Desc": "<color style='color:#FFFFFFFF'>After being damaged by characters with \"[b]3505[a]Arkhe: Pneuma,\"</color> this character will become <color style='color:#FFFFFFFF'>Deactivated</color>, and <color style='color:#FFFFFFFF'>cannot use skills</color> until this Round ends.",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
         "SP": 0,
         "C": []
     },
@@ -6531,6 +7726,113 @@ var _skills = {
             134091
         ]
     },
+    "34101": {
+        "_id": 34101,
+        "Name": "杖叩き",
+        "Desc": "<b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>物理ダメージ</color></color></b>を <b>1</b> 与える。",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_VOID": 2
+        },
+        "SP": 1,
+        "C": []
+    },
+    "34102": {
+        "_id": 34102,
+        "Name": "轟雷トーテム",
+        "Desc": "<b><color style='color:#FFACFF;'>[b]2104[a]<color style='color:#FFACFFFF'>雷元素ダメージ</color></color></b>を <b>2</b> 与え、相手のフィールドに<color style='color:#FFFFFFFF'>召雷の杖</color>を生成する。",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_ELECTRO": 3
+        },
+        "SP": 1,
+        "C": [
+            134101
+        ]
+    },
+    "34103": {
+        "_id": 34103,
+        "Name": "落雷の術",
+        "Desc": "<b><color style='color:#FFACFF;'>[b]2104[a]<color style='color:#FFACFFFF'>雷元素ダメージ</color></color></b>を <b>5</b> 与える。",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_ELECTRO": 3,
+            "GCG_COST_ENERGY": 2
+        },
+        "SP": 0,
+        "C": []
+    },
+    "34111": {
+        "_id": 34111,
+        "Name": "Piercing Blow",
+        "Desc": "Deals <b>2</b> <b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>Physical DMG</color></color></b>.",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_ELECTRO": 1,
+            "GCG_COST_DICE_VOID": 2
+        },
+        "SP": 1,
+        "C": []
+    },
+    "34112": {
+        "_id": 34112,
+        "Name": "Lightning Raid",
+        "Desc": "Deals <b>3</b> <b><color style='color:#FFACFF;'>[b]2104[a]<color style='color:#FFACFFFF'>Electro DMG</color></color></b>.",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_ELECTRO": 3
+        },
+        "SP": 1,
+        "C": []
+    },
+    "34113": {
+        "_id": 34113,
+        "Name": "Leaping Thunder",
+        "Desc": "Deals <b>5</b> <b><color style='color:#FFACFF;'>[b]2104[a]<color style='color:#FFACFFFF'>Electro DMG</color></color></b>.",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_ELECTRO": 3,
+            "GCG_COST_ENERGY": 2
+        },
+        "SP": 0,
+        "C": []
+    },
+    "34114": {
+        "_id": 34114,
+        "Name": "Support Unit: Pneuma",
+        "Desc": "(Passive) When battle begins, create 1 initial <color style='color:#FFFFFFFF'>Area Alert Mek - Pneuma</color>.",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": [
+            134111
+        ]
+    },
+    "34115": {
+        "_id": 34115,
+        "Name": "Arkhe: Pneuma",
+        "Desc": "<color style='color:#FFFFFFFF'>After being damaged by characters with \"[b]3504[a]Arkhe: Ousia,\"</color> this character will become <color style='color:#FFFFFFFF'>Deactivated</color>, and <color style='color:#FFFFFFFF'>cannot use skills</color> until this Round ends.",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": []
+    },
     "35011": {
         "_id": 35011,
         "Name": "ロッド叩き",
@@ -7186,375 +8488,6 @@ var _skills = {
         "Cost": {},
         "SP": 0,
         "C": []
-    },
-    "14111": {
-        "_id": 14111,
-        "Name": "忍流飛刃斬り",
-        "Desc": "__KEY__ELEMENTを__KEY__DAMAGE与える。",
-        "Tag": [
-            "GCG_SKILL_TAG_A"
-        ],
-        "Cost": {
-            "GCG_COST_DICE_ELECTRO": 1,
-            "GCG_COST_DICE_VOID": 2
-        },
-        "SP": 1,
-        "C": []
-    },
-    "14112": {
-        "_id": 14112,
-        "Name": "越祓雷草の輪",
-        "Desc": "<color style='color:#FFFFFFFF'>越祓草輪</color>を生成する。本キャラのHPが6以上の場合、自身に<color style='color:#FFFFFFFF'>貫通ダメージ</color>を2与える。",
-        "Tag": [
-            "GCG_SKILL_TAG_E"
-        ],
-        "Cost": {
-            "GCG_COST_DICE_ELECTRO": 3
-        },
-        "SP": 1,
-        "C": [
-            114111
-        ]
-    },
-    "14113": {
-        "_id": 14113,
-        "Name": "御詠鳴神刈山祭",
-        "Desc": "__KEY__ELEMENTを__KEY__DAMAGE与え、本キャラのHPを2回復する。",
-        "Tag": [
-            "GCG_SKILL_TAG_Q"
-        ],
-        "Cost": {
-            "GCG_COST_DICE_ELECTRO": 3,
-            "GCG_COST_ENERGY": 2
-        },
-        "SP": 0,
-        "C": []
-    },
-    "15091": {
-        "_id": 15091,
-        "Name": "転回弓術",
-        "Desc": "__KEY__ELEMENTを__KEY__DAMAGE与える。",
-        "Tag": [
-            "GCG_SKILL_TAG_A"
-        ],
-        "Cost": {
-            "GCG_COST_DICE_ANEMO": 1,
-            "GCG_COST_DICE_VOID": 2
-        },
-        "SP": 1,
-        "C": []
-    },
-    "15092": {
-        "_id": 15092,
-        "Name": "非想風天",
-        "Desc": "__KEY__ELEMENTを__KEY__DAMAGE与え、本キャラに<color style='color:#FFFFFFFF'>疾風示現</color>を付与する。",
-        "Tag": [
-            "GCG_SKILL_TAG_E"
-        ],
-        "Cost": {
-            "GCG_COST_DICE_ANEMO": 3
-        },
-        "SP": 1,
-        "C": [
-            115091
-        ]
-    },
-    "15093": {
-        "_id": 15093,
-        "Name": "搏風秘道",
-        "Desc": "__KEY__ELEMENTを__KEY__DAMAGE与え、<color style='color:#FFFFFFFF'>赫耀多面体</color>を召喚する。",
-        "Tag": [
-            "GCG_SKILL_TAG_Q"
-        ],
-        "Cost": {
-            "GCG_COST_DICE_ANEMO": 3,
-            "GCG_COST_ENERGY": 2
-        },
-        "SP": 0,
-        "C": [
-            115093
-        ]
-    },
-    "22031": {
-        "_id": 22031,
-        "Name": "波刃斬り",
-        "Desc": "__KEY__ELEMENTを__KEY__DAMAGE与える。",
-        "Tag": [
-            "GCG_SKILL_TAG_A"
-        ],
-        "Cost": {
-            "GCG_COST_DICE_HYDRO": 1,
-            "GCG_COST_DICE_VOID": 2
-        },
-        "SP": 1,
-        "C": []
-    },
-    "22032": {
-        "_id": 22032,
-        "Name": "渦の刃",
-        "Desc": "__KEY__ELEMENTを__KEY__DAMAGE与え、<color style='color:#FFFFFFFF'>スキル準備</color>に入る：<color style='color:#FFFFFFFF'>波打つ旋刃</color>。",
-        "Tag": [
-            "GCG_SKILL_TAG_E"
-        ],
-        "Cost": {
-            "GCG_COST_DICE_HYDRO": 3
-        },
-        "SP": 1,
-        "C": []
-    },
-    "22033": {
-        "_id": 22033,
-        "Name": "激流強震",
-        "Desc": "__KEY__ELEMENTを__KEY__DAMAGE与える。相手のフィールドに<color style='color:#FFFFFFFF'>暗流の呪い</color>を生成する。",
-        "Tag": [
-            "GCG_SKILL_TAG_Q"
-        ],
-        "Cost": {
-            "GCG_COST_DICE_HYDRO": 3,
-            "GCG_COST_ENERGY": 2
-        },
-        "SP": 0,
-        "C": [
-            122033
-        ]
-    },
-    "22034": {
-        "_id": 22034,
-        "Name": "水の新生",
-        "Desc": "【固有】戦闘開始時、<color style='color:#FFFFFFFF'>水の新生</color>が付与される。",
-        "Tag": [
-            "GCG_SKILL_TAG_PASSIVE"
-        ],
-        "Cost": {},
-        "SP": 0,
-        "C": [
-            122031
-        ]
-    },
-    "22035": {
-        "_id": 22035,
-        "Name": "波打つ旋刃",
-        "Desc": "__KEY__ELEMENTを__KEY__DAMAGE与える。",
-        "Tag": [
-            "GCG_SKILL_TAG_E"
-        ],
-        "Cost": {
-            "GCG_COST_DICE_HYDRO": 3
-        },
-        "SP": 0,
-        "C": []
-    },
-    "22036": {
-        "_id": 22036,
-        "Name": "激流バリア",
-        "Desc": "【固有】本キャラが<color style='color:#FFFFFFFF'>水の新生</color>を発動する時、本キャラに<color style='color:#FFFFFFFF'>奔流バリア</color>を付与する。",
-        "Tag": [
-            "GCG_SKILL_TAG_PASSIVE"
-        ],
-        "Cost": {},
-        "SP": 0,
-        "C": [
-            122031,
-            122035
-        ]
-    },
-    "22037": {
-        "_id": 22037,
-        "Name": "バリア破裂",
-        "Desc": "",
-        "Tag": [
-            "GCG_SKILL_TAG_PASSIVE"
-        ],
-        "Cost": {},
-        "SP": 0,
-        "C": []
-    },
-    "22038": {
-        "_id": 22038,
-        "Name": "水の新生",
-        "Desc": "",
-        "Tag": [
-            "GCG_SKILL_TAG_PASSIVE"
-        ],
-        "Cost": {},
-        "SP": 0,
-        "C": []
-    },
-    "23027": {
-        "_id": 23027,
-        "Name": "淵炎の加護",
-        "Desc": "",
-        "Tag": [
-            "GCG_SKILL_TAG_PASSIVE"
-        ],
-        "Cost": {},
-        "SP": 0,
-        "C": []
-    },
-    "23028": {
-        "_id": 23028,
-        "Name": "炎の新生",
-        "Desc": "",
-        "Tag": [
-            "GCG_SKILL_TAG_PASSIVE"
-        ],
-        "Cost": {},
-        "SP": 0,
-        "C": []
-    },
-    "23041": {
-        "_id": 23041,
-        "Name": "ハサミハンマー",
-        "Desc": "__KEY__ELEMENTを__KEY__DAMAGE与える。",
-        "Tag": [
-            "GCG_SKILL_TAG_A"
-        ],
-        "Cost": {
-            "GCG_COST_DICE_PYRO": 1,
-            "GCG_COST_DICE_VOID": 2
-        },
-        "SP": 1,
-        "C": []
-    },
-    "23042": {
-        "_id": 23042,
-        "Name": "烈炎噴射",
-        "Desc": "__KEY__ELEMENTを__KEY__DAMAGE与える。本キャラが<color style='color:#FFFFFFFF'>重甲ヤドカニの殻</color>を7層以上付与されている場合、このダメージ+1。<br>その後、本キャラに<color style='color:#FFFFFFFF'>重甲ヤドカニの殻</color>を2層付与する。",
-        "Tag": [
-            "GCG_SKILL_TAG_E"
-        ],
-        "Cost": {
-            "GCG_COST_DICE_PYRO": 3
-        },
-        "SP": 1,
-        "C": [
-            123041
-        ]
-    },
-    "23043": {
-        "_id": 23043,
-        "Name": "戦陣爆撃",
-        "Desc": "本キャラは<color style='color:#FFFFFFFF'>スキル準備</color>に入る：<color style='color:#FFFFFFFF'>熾烈轟破</color>。",
-        "Tag": [
-            "GCG_SKILL_TAG_Q"
-        ],
-        "Cost": {
-            "GCG_COST_DICE_PYRO": 3,
-            "GCG_COST_ENERGY": 2
-        },
-        "SP": 0,
-        "C": []
-    },
-    "23044": {
-        "_id": 23044,
-        "Name": "帝王の鎧",
-        "Desc": "【固有】<color style='color:#FFFFFFFF'>戦闘開始時</color>、<color style='color:#FFFFFFFF'>重甲ヤドカニの殻</color>を5層付与する。<br><color style='color:#FFFFFFFF'>味方が任意のアクションをした後</color>、味方のフィールドに重甲ヤドカニの殻以外の[b]4007[a]<color style='color:#FFFFFFFF'>シールド</color>状態、または[b]4007[a]<color style='color:#FFFFFFFF'>シールド</color>出撃状態が存在する場合、それらをすべて解除する。1個解除するたびに、キャラに<color style='color:#FFFFFFFF'>重甲ヤドカニの殻</color>を2層付与する。",
-        "Tag": [
-            "GCG_SKILL_TAG_PASSIVE"
-        ],
-        "Cost": {},
-        "SP": 0,
-        "C": [
-            123041
-        ]
-    },
-    "23046": {
-        "_id": 23046,
-        "Name": "熾烈轟破",
-        "Desc": "（1ターンの準備が必要）<br>__KEY__ELEMENTを__KEY__DAMAGE与える。相手の待機キャラ全員に<color style='color:#FFFFFFFF'>貫通ダメージ</color>を2与える。本キャラに付与されている<color style='color:#FFFFFFFF'>重甲ヤドカニの殻</color>が2層につき、このスキルの与える[b]2103[a]<color style='color:#FF9999FF'>炎元素ダメージ</color>+1。",
-        "Tag": [
-            "GCG_SKILL_TAG_Q"
-        ],
-        "Cost": {},
-        "SP": 0,
-        "C": [
-            123041
-        ]
-    },
-    "23047": {
-        "_id": 23047,
-        "Name": "帝王の鎧",
-        "Desc": "",
-        "Tag": [
-            "GCG_SKILL_TAG_PASSIVE"
-        ],
-        "Cost": {},
-        "SP": 0,
-        "C": []
-    },
-    "23048": {
-        "_id": 23048,
-        "Name": "戦陣爆撃",
-        "Desc": "本キャラに<color style='color:#FFFFFFFF'>重甲ヤドカニの殻</color>を3層付与し、<color style='color:#FFFFFFFF'>スキル準備</color>に入る：<color style='color:#FFFFFFFF'>熾烈轟破</color>。",
-        "Tag": [
-            "GCG_SKILL_TAG_Q"
-        ],
-        "Cost": {
-            "GCG_COST_DICE_PYRO": 3,
-            "GCG_COST_ENERGY": 2
-        },
-        "SP": 0,
-        "C": [
-            123041
-        ]
-    },
-    "23049": {
-        "_id": 23049,
-        "Name": "戦陣爆撃",
-        "Desc": "本キャラに<color style='color:#FFFFFFFF'>重甲ヤドカニの殻</color>を6層付与し、<color style='color:#FFFFFFFF'>スキル準備</color>に入る：<color style='color:#FFFFFFFF'>熾烈轟破</color>。",
-        "Tag": [
-            "GCG_SKILL_TAG_Q"
-        ],
-        "Cost": {
-            "GCG_COST_DICE_PYRO": 3,
-            "GCG_COST_ENERGY": 2
-        },
-        "SP": 0,
-        "C": [
-            123041
-        ]
-    },
-    "34101": {
-        "_id": 34101,
-        "Name": "杖叩き",
-        "Desc": "__KEY__ELEMENTを__KEY__DAMAGE与える。",
-        "Tag": [
-            "GCG_SKILL_TAG_A"
-        ],
-        "Cost": {
-            "GCG_COST_DICE_VOID": 2
-        },
-        "SP": 1,
-        "C": []
-    },
-    "34102": {
-        "_id": 34102,
-        "Name": "轟雷トーテム",
-        "Desc": "__KEY__ELEMENTを__KEY__DAMAGE与え、相手のフィールドに<color style='color:#FFFFFFFF'>召雷の杖</color>を生成する。",
-        "Tag": [
-            "GCG_SKILL_TAG_E"
-        ],
-        "Cost": {
-            "GCG_COST_DICE_ELECTRO": 3
-        },
-        "SP": 1,
-        "C": [
-            134101
-        ]
-    },
-    "34103": {
-        "_id": 34103,
-        "Name": "落雷の術",
-        "Desc": "__KEY__ELEMENTを__KEY__DAMAGE与える。",
-        "Tag": [
-            "GCG_SKILL_TAG_Q"
-        ],
-        "Cost": {
-            "GCG_COST_DICE_ELECTRO": 3,
-            "GCG_COST_ENERGY": 2
-        },
-        "SP": 0,
-        "C": []
     }
 }
 
@@ -7663,7 +8596,7 @@ var _ref = {
     "111062": {
         "_id": 111062,
         "Name": "光臨の剣",
-        "Desc": "<color style='color:#FFFFFFFF'>エウルアが「通常攻撃」または「元素スキル」を発動すると</color>、このカードに「エネルギー量」を2層重ねる。ただし、エウルアはチャージを獲得できない。<br><color style='color:#FFFFFFFF'>エンドフェーズ：</color>このカードを破棄し、[b]2100[a]<color style='color:#FFFFFFFF'>物理ダメージ</color>を3与える。「エネルギー量」1層につき、このダメージ+1。<br>（このカードの「<color style='color:#FFFFFFFF'>使用可能回数</color>」に影響を与える効果は代わりに「<color style='color:#FFFFFFFF'>エネルギー量</color>」に影響を与えるようになる。）",
+        "Desc": "<color style='color:#FFFFFFFF'>エウルアが「通常攻撃」または「元素スキル」を発動すると</color>、このカードに<color style='color:#FFFFFFFF'>「エネルギー量」</color>を2層重ねる。ただし、エウルアはチャージを獲得できない。<br><color style='color:#FFFFFFFF'>エンドフェーズ：</color>このカードを破棄し、[b]2100[a]<color style='color:#FFFFFFFF'>物理ダメージ</color>を3与える。<color style='color:#FFFFFFFF'>「エネルギー量」</color>1層につき、このダメージ+1。<br>（このカードの「<color style='color:#FFFFFFFF'>使用可能回数</color>」に影響を与える効果は代わりに<color style='color:#FFFFFFFF'>「エネルギー量」</color>に影響を与えるようになる。）",
         "Tag": [],
         "Cost": {}
     },
@@ -7729,6 +8662,20 @@ var _ref = {
         "_id": 111102,
         "Name": "スクープフィールド",
         "Desc": "<color style='color:#FFFFFFFF'>エンドフェーズ：</color>[b]2101[a]<color style='color:#99FFFFFF'>氷元素ダメージ</color>を1与え、味方の出撃キャラのHPを1回復する。<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>使用可能回数</color>：2</color>",
+        "Tag": [],
+        "Cost": {}
+    },
+    "111111": {
+        "_id": 111111,
+        "Name": "烈霜の懲戒",
+        "Desc": "<color style='color:#FFFFFFFF'>キャラが通常攻撃を行う時</color>、キャラのHPが6以上の場合、このスキルに必要な[b]1101[a]<color style='color:#99FFFFFF'>氷元素</color>-1、ダメージ+2。また、自身に<color style='color:#FFFFFFFF'>貫通ダメージ</color>を1与える。<br>キャラのHPが5以下の場合、このダメージ+1、スキル処理完了後、キャラのHPを2回復する。<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>使用可能回数</color>：2</color>JP0H",
+        "Tag": [],
+        "Cost": {}
+    },
+    "111112": {
+        "_id": 111112,
+        "Name": "余威の氷柱JP0H",
+        "Desc": "<color style='color:#FFFFFFFF'>味方がアクションをする前に</color>、[b]2101[a]<color style='color:#99FFFFFF'>氷元素ダメージ</color>を2与える。<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>使用可能回数</color>：1</color>",
         "Tag": [],
         "Cost": {}
     },
@@ -7874,6 +8821,35 @@ var _ref = {
         "Tag": [],
         "Cost": {}
     },
+    "112111": {
+        "_id": 112111,
+        "Name": "サロンメンバー",
+        "Desc": "<color style='color:#FFFFFFFF'>エンドフェーズ：</color>[b]2102[a]<color style='color:#80C0FFFF'>水元素ダメージ</color>を1与える。味方にHPが6以上のキャラが存在する場合、被ダメージが最も少ない味方キャラ1人に<color style='color:#FFFFFFFF'>貫通ダメージ</color>を1与え、さらに[b]2102[a]<color style='color:#80C0FFFF'>水元素ダメージ</color>を1与える。<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>使用可能回数</color>：2</color>（最大4まで重ねられる）JP0H",
+        "Tag": [],
+        "Cost": {}
+    },
+    "112112": {
+        "_id": 112112,
+        "Name": "衆の水の歌い手",
+        "Desc": "<color style='color:#FFFFFFFF'>エンドフェーズ：</color>味方のチーム全員のHPを1回復する。味方にHPが5以下のキャラが存在する場合、さらに、HPを最も多く失ったキャラのHPを1回復する。<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>使用可能回数</color>：2</color>（最大4まで重ねられる）JP0H",
+        "Tag": [],
+        "Cost": {}
+    },
+    "112113": {
+        "_id": 112113,
+        "Name": "聖俗の座客",
+        "Desc": "「[b]3504[a]アルケー：ウーシア」と「[b]3505[a]アルケー：プネウマ」のうち、フリーナの状態を切り替える。<br>味方のフィールドに<color style='color:#FFFFFFFF'></color>または<color style='color:#FFFFFFFF'>が存在する場合</color>、その形態も切り替える。JP0H",
+        "Tag": [],
+        "Cost": {},
+        "Ref": 3
+    },
+    "112114": {
+        "_id": 112114,
+        "Name": "もろびとこぞりて",
+        "Desc": "<color style='color:#FFFFFFFF'>味方の出撃キャラがダメージ、または治療を受けた後</color>、<color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>テンション</color>JP0H</color>を1重ねる。<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>継続ラウンド数</color>：2</color>JP0H",
+        "Tag": [],
+        "Cost": {}
+    },
     "113011": {
         "_id": 113011,
         "Name": "炎元素付与",
@@ -7995,6 +8971,22 @@ var _ref = {
         "Tag": [],
         "Cost": {}
     },
+    "113121": {
+        "_id": 113121,
+        "Name": "情熱シールドJP0H",
+        "Desc": "味方の出撃キャラは<color style='color:#FFFFFFFF'>[b]4007[a]<color style='color:#FFFFFFFF'>シールド</color>を2</color>獲得する。",
+        "Tag": [
+            "GCG_TAG_SHEILD"
+        ],
+        "Cost": {}
+    },
+    "113123": {
+        "_id": 113123,
+        "Name": "烈火のオーラJP0H",
+        "Desc": "<color style='color:#FFFFFFFF'>味方がラウンド終了宣言をする時</color>、味方の手札の数が1枚以下の場合、[b]2103[a]<color style='color:#FF9999FF'>炎元素ダメージ</color>を1与える。<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>使用可能回数</color>：2</color>JP0H",
+        "Tag": [],
+        "Cost": {}
+    },
     "114011": {
         "_id": 114011,
         "Name": "オズ",
@@ -8012,7 +9004,7 @@ var _ref = {
     "114031": {
         "_id": 114031,
         "Name": "雷楔",
-        "Desc": "<color style='color:#FFFFFFFF'>戦闘アクション</color>：刻晴を出撃キャラにチェンジし、直ちに星辰帰位を発動する。この星辰帰位は刻晴に<color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>雷元素付与</color></color>を与える。ただし、雷楔は生成しない。<br>（刻晴が星辰帰位を発動する時、このカードが手札にある場合：雷楔が生成されない代わりに、このカードを破棄し、刻晴に<color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>雷元素付与</color></color>を与える）",
+        "Desc": "<color style='color:#FFFFFFFF'>戦闘アクション</color>：刻晴を出撃キャラにチェンジし、直ちに星辰帰位を発動する。この星辰帰位は刻晴に<color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>雷元素付与</color></color>を与える。ただし、雷楔は生成しない。<br>（刻晴が星辰帰位を発動する時、このカードが手札にある場合：雷楔が生成されない代わりに、このカードをし、刻晴に<color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>雷元素付与</color></color>を与える）",
         "Tag": [
             "GCG_TAG_TALENT",
             "GCG_TAG_SLOWLY"
@@ -8083,7 +9075,7 @@ var _ref = {
     "114072": {
         "_id": 114072,
         "Name": "諸願百目の輪",
-        "Desc": "<color style='color:#FFFFFFFF'>他の味方キャラが「元素爆発」を発動した後</color>、「願力」を1蓄積する。（最大3まで蓄積可能）<br><color style='color:#FFFFFFFF'>付与されたキャラが奥義 · 夢想真説を発動する時</color>、「願力」をすべて消費し、1消費するごとに与えるダメージ+1。",
+        "Desc": "<color style='color:#FFFFFFFF'>他の味方キャラが「元素爆発」を発動した後</color>、<color style='color:#FFFFFFFF'>「願力」</color>を1蓄積する。（最大3まで蓄積可能）<br><color style='color:#FFFFFFFF'>付与されたキャラが奥義 · 夢想真説を発動する時</color>、<color style='color:#FFFFFFFF'>「願力」</color>をすべて消費し、1消費するごとに与えるダメージ+1。",
         "Tag": [],
         "Cost": {}
     },
@@ -8132,7 +9124,7 @@ var _ref = {
     "114111": {
         "_id": 114111,
         "Name": "越祓草輪",
-        "Desc": "<color style='color:#FFFFFFFF'>味方がキャラチェンジした後</color>、[b]2104[a]<color style='color:#FFACFFFF'>雷元素ダメージ</color>を1与え、HPを最も多く失った味方キャラのHPを1回復する。（各ラウンドで1回のみ）<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>使用可能回数</color>：3</color>",
+        "Desc": "<color style='color:#FFFFFFFF'>味方がキャラチェンジした後</color>、[b]2104[a]<color style='color:#FFACFFFF'>雷元素ダメージ</color>を1与え、味方の出撃キャラのHPを1回復する。（各ラウンドで1回のみ）<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>使用可能回数</color>：3</color>",
         "Tag": [],
         "Cost": {}
     },
@@ -8317,6 +9309,22 @@ var _ref = {
         "Tag": [],
         "Cost": {}
     },
+    "116071": {
+        "_id": 116071,
+        "Name": "旋雲シールドJP0H",
+        "Desc": "スキル準備期間中：[b]4007[a]<color style='color:#FFFFFFFF'>シールド</color>を2提供し、付与されたキャラを守る。",
+        "Tag": [
+            "GCG_TAG_SHEILD"
+        ],
+        "Cost": {}
+    },
+    "116073": {
+        "_id": 116073,
+        "Name": "飛雲旗陣",
+        "Desc": "味方のキャラが通常攻撃を行う時、与えるダメージ+1。<br>味方の手札の数が1枚以下の場合、このスキルの必要な元素サイコロの数-1。<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>使用可能回数</color>：1</color>（最大4回まで重ねられる）JP0H",
+        "Tag": [],
+        "Cost": {}
+    },
     "117011": {
         "_id": 117011,
         "Name": "コレアンバー",
@@ -8409,6 +9417,20 @@ var _ref = {
         "_id": 117073,
         "Name": "ニャルダモン",
         "Desc": "<color style='color:#FFFFFFFF'>チームがアクションカードを2枚使用した後</color>、チームの出撃キャラに[b]2107[a]<color style='color:#7EC236FF'>草元素ダメージ</color>を1与える。<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>使用可能回数</color>：2</color>",
+        "Tag": [],
+        "Cost": {}
+    },
+    "117081": {
+        "_id": 117081,
+        "Name": "メラックの助けJP0H",
+        "Desc": "キャラの「通常攻撃」の与えるダメージ+1、かつ[b]2100[a]<color style='color:#FFFFFFFF'>物理ダメージ</color>が[b]2107[a]<color style='color:#7EC236FF'>草元素ダメージ</color>へと変わる。<br><color style='color:#FFFFFFFF'>キャラが通常攻撃を発動した後</color>、を生成する。<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>継続ラウンド数</color>：2</color>JP0H",
+        "Tag": [],
+        "Cost": {}
+    },
+    "117082": {
+        "_id": 117082,
+        "Name": "炸裂スキャンJP0H",
+        "Desc": "<color style='color:#FFFFFFFF'>双方がアクションをする前に</color>、味方のフィールドに草原核または豊穣の核が存在する場合、その<color style='color:#FFFFFFFF'>使用可能回数</color>-1、味方デッキの一番上のカードを1枚する。その後、したカードの元素サイコロのコスト+1の[b]2107[a]<color style='color:#7EC236FF'>草元素ダメージ</color>を与える。<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>使用可能回数</color>：1</color>（最大3回まで重ねられる）JP0H",
         "Tag": [],
         "Cost": {}
     },
@@ -8530,6 +9552,27 @@ var _ref = {
         "_id": 122035,
         "Name": "奔流バリア",
         "Desc": "付与されたキャラは<color style='color:#FFFFFFFF'>すべてのダメージを無効化する</color>。<br>この状態は<color style='color:#80C0FFFF'>水元素付着</color>（元素反応による消費が可能）を2回与える。回数が尽きた後に解除され、付与されていたキャラは<color style='color:#FFFFFFFF'>スキルを発動できなくなる</color>。さらに、エンドフェーズで<color style='color:#FFFFFFFF'>貫通ダメージ</color>を6受ける。",
+        "Tag": [],
+        "Cost": {}
+    },
+    "122041": {
+        "_id": 122041,
+        "Name": "呑噬の領域JP0H",
+        "Desc": "またはされた味方のカードは呑み込まれる。<br>3枚のカードを呑み込むたびに、呑星の鯨のHP上限+1。3枚のカードのうち、元素サイコロのコストが同じのカードがある場合、さらにHP上限+1。3枚とも同じだった場合、さらにHP上限+1。JP0H",
+        "Tag": [],
+        "Cost": {}
+    },
+    "122042": {
+        "_id": 122042,
+        "Name": "怪異の躰JP0H",
+        "Desc": "1層につき、<color style='color:#FFFFFFFF'>呑星の鯨</color>の最大HP+1。JP0H",
+        "Tag": [],
+        "Cost": {}
+    },
+    "122043": {
+        "_id": 122043,
+        "Name": "黒き幻影JP0H",
+        "Desc": "<color style='color:#FFFFFFFF'>登場時</color>、味方が吞み込まれたカードの中で元素サイコロのコストが最も高いカードのコストに相当する「攻撃力」と、呑み込んだ該当コストのカードの枚数分の<color style='color:#FFFFFFFF'>使用可能回数</color>を獲得する。<br><color style='color:#FFFFFFFF'>エンドフェーズまたは味方が終了宣言をした時</color>、「攻撃力」分の[b]2104[a]<color style='color:#FFACFFFF'>雷元素ダメージ</color>を与える。<br><color style='color:#FFFFFFFF'>味方の出撃キャラがダメージを受けた時</color>、このカードの<color style='color:#FFFFFFFF'>使用可能回数</color>が3以上の場合、<color style='color:#FFFFFFFF'>使用可能回数</color>を1消費してダメージを1相殺してくれる。ダメージを相殺した後、このカードの<color style='color:#FFFFFFFF'>使用可能回数</color>-1。JP0H",
         "Tag": [],
         "Cost": {}
     },
@@ -8691,6 +9734,21 @@ var _ref = {
         ],
         "Cost": {}
     },
+    "124051": {
+        "_id": 124051,
+        "Name": "喰骸エネルギークラスターJP0H",
+        "Desc": "元素サイコロのコストが最も高い手札をランダムで1枚し、味方の出撃キャラの元素タイプに応じた元素サイコロを1個生成する。味方の出撃キャラが「[b]3506[a]聖骸獣」キャラの場合、<color style='color:#FFFFFFFF'>[b]1110[a]チャージ</color>を1獲得する。（各ラウンドで1枚のみ使用可能）JP0H",
+        "Tag": [],
+        "Cost": {},
+        "Ref": 3
+    },
+    "124052": {
+        "_id": 124052,
+        "Name": "雷棘トラップJP0H",
+        "Desc": "<color style='color:#FFFFFFFF'>チームのキャラがスキルを発動した後</color>、そのチームの出撃キャラに[b]2104[a]<color style='color:#FFACFFFF'>雷元素ダメージ</color>を2与える。<br><color style='color:#FFFFFFFF'>使用可能回数</color>：使用時に破棄された<color style='color:#FFFFFFFF'>喰骸エネルギークラスターJP0H</color>の枚数に相当する。（最大3まで重ねられる）JP0H",
+        "Tag": [],
+        "Cost": {}
+    },
     "125011": {
         "_id": 125011,
         "Name": "剣影 · 孤風",
@@ -8743,7 +9801,38 @@ var _ref = {
     "127011": {
         "_id": 127011,
         "Name": "活発激能",
-        "Desc": "<color style='color:#FFFFFFFF'>本キャラが元素ダメージを与える、または受ける時</color>、「活発激能」を1層重ねる。（最大3層まで重ね掛け可能）<br><color style='color:#FFFFFFFF'>エンドフェーズ：</color>「活発激能」の層数が上限に達した場合、層数がクリアされる。同時に、キャラはすべてのチャージを失う。",
+        "Desc": "<color style='color:#FFFFFFFF'>本キャラが元素ダメージを与える、または受ける時</color>、<color style='color:#FFFFFFFF'>「活発激能」</color>を1層重ねる。（最大3層まで重ね掛け可能）<br><color style='color:#FFFFFFFF'>エンドフェーズ：</color><color style='color:#FFFFFFFF'>「活発激能」</color>の層数が上限に達した場合、層数がクリアされる。同時に、キャラはすべてのチャージを失う。",
+        "Tag": [],
+        "Cost": {}
+    },
+    "127021": {
+        "_id": 127021,
+        "Name": "眷属召喚JP0H",
+        "Desc": "<color style='color:#FFFFFFFF'>このカードを使用、またはする時</color>、独立した増殖生命体JP0Hを1体召喚する。JP0H",
+        "Tag": [],
+        "Cost": {
+            "GCG_COST_DICE_DENDRO": 2
+        },
+        "Ref": 3
+    },
+    "127022": {
+        "_id": 127022,
+        "Name": "増殖生命体JP0H",
+        "Desc": "<color style='color:#FFFFFFFF'>エンドフェーズ：</color>[b]2107[a]<color style='color:#7EC236FF'>草元素ダメージ</color>を1与える。<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>使用可能回数</color>：1</color>",
+        "Tag": [],
+        "Cost": {}
+    },
+    "127026": {
+        "_id": 127026,
+        "Name": "オアシスの養分供給JP0H",
+        "Desc": "<color style='color:#FFFFFFFF'>味方が眷属召喚JP0Hを使用する時</color>、必要な元素サイコロの数-1。<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>使用可能回数</color>：1</color>（最大3まで重ねられる）JP0H",
+        "Tag": [],
+        "Cost": {}
+    },
+    "127027": {
+        "_id": 127027,
+        "Name": "蘇るオアシスの心JP0H",
+        "Desc": "付与されたキャラの与えるダメージ+3。<color style='color:#FFFFFFFF'>付与されたキャラがスキルを発動した後</color>、味方のフィールド上の<color style='color:#FFFFFFFF'>オアシスの養分供給JP0H</color>を取り除く。1層につき、付与されたキャラのHPを1回復する。JP0H",
         "Tag": [],
         "Cost": {}
     },
@@ -8751,6 +9840,20 @@ var _ref = {
         "_id": 130041,
         "Name": "追跡爆弾",
         "Desc": "<color style='color:#FFFFFFFF'>チームがキャラチェンジした後</color>、変更後のキャラに[b]2100[a]<color style='color:#FFFFFFFF'>物理ダメージ</color>を2与える。<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>使用可能回数</color>：2</color>",
+        "Tag": [],
+        "Cost": {}
+    },
+    "130091": {
+        "_id": 130091,
+        "Name": "エネルギー強化 · ウーシアJP0H",
+        "Desc": "付与されたキャラのが発動する時、味方キャラの与えるダメージがさらに+1。JP0H",
+        "Tag": [],
+        "Cost": {}
+    },
+    "130101": {
+        "_id": 130101,
+        "Name": "エネルギー強化 · プネウマJP0H",
+        "Desc": "付与されたキャラがを発動する時、与える回復量+1。JP0H",
         "Tag": [],
         "Cost": {}
     },
@@ -8851,6 +9954,13 @@ var _ref = {
         ],
         "Cost": {}
     },
+    "132081": {
+        "_id": 132081,
+        "Name": "マシナリー · 区域警戒型 · ウーシア",
+        "Desc": "<color style='color:#FFFFFFFF'>相手がアクションカードを3枚使用した後</color>、[b]2101[a]<color style='color:#99FFFFFF'>氷元素ダメージ</color>を1与える。<br><color style='color:#FFFFFFFF'>「[b]3505[a]アルケー：プネウマ」を帯びたダメージを受けた後</color>、この効果は解除される。JP0H",
+        "Tag": [],
+        "Cost": {}
+    },
     "133011": {
         "_id": 133011,
         "Name": "炎元素バリア",
@@ -8947,7 +10057,7 @@ var _ref = {
     "134091": {
         "_id": 134091,
         "Name": "喰魔",
-        "Desc": "[b]2104[a]<color style='color:#FFACFFFF'>雷元素ダメージ</color>を受けた後、「喰魔」を1層重ねる。（最大2まで重ねられる）<br>「喰魔」が2層の時、キャラの与える[b]2104[a]<color style='color:#FFACFFFF'>雷元素ダメージ</color>+1、受ける[b]2104[a]<color style='color:#FFACFFFF'>雷元素ダメージ</color>+2。",
+        "Desc": "[b]2104[a]<color style='color:#FFACFFFF'>雷元素ダメージ</color>を受けた後、<color style='color:#FFFFFFFF'>「喰魔」</color>を1層重ねる。（最大2まで重ねられる）<br><color style='color:#FFFFFFFF'>「喰魔」</color>が2層の時、キャラの与える[b]2104[a]<color style='color:#FFACFFFF'>雷元素ダメージ</color>+1、受ける[b]2104[a]<color style='color:#FFACFFFF'>雷元素ダメージ</color>+2。",
         "Tag": [],
         "Cost": {}
     },
@@ -8955,6 +10065,13 @@ var _ref = {
         "_id": 134101,
         "Name": "召雷の杖",
         "Desc": "<color style='color:#FFFFFFFF'>チームがラウンド終了宣言をした後</color>、チームの出撃キャラに[b]2104[a]<color style='color:#FFACFFFF'>雷元素ダメージ</color>を1与える。<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>使用可能回数</color>：2</color>",
+        "Tag": [],
+        "Cost": {}
+    },
+    "134111": {
+        "_id": 134111,
+        "Name": "マシナリー · 区域警戒型 · プネウマ",
+        "Desc": "<color style='color:#FFFFFFFF'>相手がアクションカードを3枚使用した後</color>、[b]2102[a]<color style='color:#80C0FFFF'>水元素ダメージ</color>を1与える。<br><color style='color:#FFFFFFFF'>「[b]3504[a]アルケー：ウーシア」を帯びたダメージを受けた後</color>、この効果は解除される。JP0H",
         "Tag": [],
         "Cost": {}
     },
@@ -8989,7 +10106,7 @@ var _ref = {
     "136022": {
         "_id": 136022,
         "Name": "喰魔",
-        "Desc": "[b]2106[a]<color style='color:#FFE699FF'>岩元素ダメージ</color>を受けた後、「喰魔」を1層重ねる。（最大2まで重ねられる）<br>「喰魔」が2層の時、キャラの与える[b]2106[a]<color style='color:#FFE699FF'>岩元素ダメージ</color>+1、受ける[b]2106[a]<color style='color:#FFE699FF'>岩元素ダメージ</color>+2。",
+        "Desc": "[b]2106[a]<color style='color:#FFE699FF'>岩元素ダメージ</color>を受けた後、<color style='color:#FFFFFFFF'>「喰魔」</color>を1層重ねる。（最大2まで重ねられる）<br><color style='color:#FFFFFFFF'>「喰魔」</color>が2層の時、キャラの与える[b]2106[a]<color style='color:#FFE699FF'>岩元素ダメージ</color>+1、受ける[b]2106[a]<color style='color:#FFE699FF'>岩元素ダメージ</color>+2。",
         "Tag": [],
         "Cost": {}
     },
@@ -9179,6 +10296,20 @@ var _ref = {
         "Tag": [],
         "Cost": {}
     },
+    "402025": {
+        "_id": 402025,
+        "Name": "Mysterious Weakening",
+        "Desc": "<color style='color:#FFFFFFFF'>When character(s) on this side of the playing field use Skills:</color> They must spend 1 extra Elemental Die.",
+        "Tag": [],
+        "Cost": {}
+    },
+    "402026": {
+        "_id": 402026,
+        "Name": "Mysterious Enervation",
+        "Desc": "<color style='color:#FFFFFFFF'>When character(s) on this side of the playing field use Skills:</color> They must spend 2 extra Elemental Die.",
+        "Tag": [],
+        "Cost": {}
+    },
     "403027": {
         "_id": 403027,
         "Name": "プネウマクラスター",
@@ -9263,6 +10394,14 @@ var _keyword = {
     "55": {
         "Name": "<color style='color:#FFFFFFFF'>スタン</color>",
         "Desc": "<color style='color:#FFFFFFFF'>キャラはスキルを発動できなくなる。</color>（ラウンド終了まで続く）"
+    },
+    "56": {
+        "Name": "<color style='color:#FFFFFFFF'>Discard</color>",
+        "Desc": "Use Action Cards or Character Skill effects to Discard Action Cards from Hand or Deck."
+    },
+    "57": {
+        "Name": "<color style='color:#FFFFFFFF'>Tune</color>",
+        "Desc": "Discard Action Cards from Hand to initiate Elemental Tuning"
     },
     "100": {
         "Name": "[b]2100[a]<color style='color:#FFFFFFFF'>物理ダメージ</color>",
@@ -9490,7 +10629,7 @@ var _keyword = {
     },
     "1020": {
         "Name": "<color style='color:#FFFFFFFF'>衡平な裁量</color>",
-        "Desc": "<color style='color:#D3BC8E'>通常攻撃</color><br>（1ターンの準備が必要）<br>[b]2102[a]<color style='color:#80C0FFFF'>水元素ダメージ</color>を2与える。本キャラのHPが6以上の場合、このダメージ+1、かつ自身に貫通ダメージを1与える。"
+        "Desc": "<color style='color:#D3BC8E'>通常攻撃</color><br>（1ターンの準備が必要）<br>[b]2102[a]<color style='color:#80C0FFFF'>水元素ダメージ</color>を2与える。本キャラのHPが6以上の場合、このダメージ+1、かつ自身に貫通ダメージを1与える。JP0B"
     },
     "1021": {
         "Name": "怒った太郎丸",
@@ -9512,9 +10651,37 @@ var _keyword = {
         "Name": "<color style='color:#FFFFFFFF'>悠遠なる雷暴</color>",
         "Desc": "<color style='color:#FFFFFFFF'>エンドフェーズ：</color>付与されたキャラに<color style='color:#FFFFFFFF'>貫通ダメージ</color>を2与える。<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>使用可能回数</color>：1</color>"
     },
+    "1026": {
+        "Name": "<color style='color:#FFFFFFFF'>呑噬する欲望</color>JP0H",
+        "Desc": "3枚のカードを呑み込むと、呑星の鯨のHP上限+1。元素サイコロのコストが3枚とも同じだった場合、さらにHP上限+1。JP0H"
+    },
+    "1027": {
+        "Name": "<color style='color:#FFFFFFFF'>星々を秘めた体</color>JP0H",
+        "Desc": "1層につき、呑星の鯨の最大HP+1。JP0H"
+    },
     "1028": {
         "Name": "<color style='color:#FFFFFFFF'>砂と夢</color>",
         "Desc": "<color style='color:#FFFFFFFF'>キャラに「[b]3006[a]天賦」を使用する時、またはキャラがスキルを発動する時</color>、必要な元素サイコロの数-3。<br><color style='color:#FFFFFFFF'>使用可能回数：1</color>"
+    },
+    "1029": {
+        "Name": "<color style='color:#FFFFFFFF'>テンション</color>JP0H",
+        "Desc": "味方の与えるダメージ+1。<br><color style='color:#FFFFFFFF'>使用可能回数：1</color>（重ねられる上限はない）JP0H"
+    },
+    "1030": {
+        "Name": "<color style='color:#FFFFFFFF'>Center of Attention</color>",
+        "Desc": "<color style='color:#FFFFFFFF'>When the character uses a Normal Attack:</color> [b]2100[a]<color style='color:#FFFFFFFF'>Physical DMG</color> dealt by the character is converted to [b]2102[a]<color style='color:#80C0FFFF'>Hydro DMG</color>.If the character is in the [b]3504[a]Ousia state, heal all of your characters on standby for 1 HP. If the character is in the [b]3505[a]Pneuma state, +2 DMG for this instance, but deal 1 <color style='color:#FFFFFFFF'>Piercing DMG</color> to your character who has taken the least DMG.<br><color style='color:#FFFFFFFF'>Usage(s): 1</color>"
+    },
+    "1031": {
+        "Name": "<color style='color:#FFFFFFFF'>Salon Members</color>",
+        "Desc": "<color style='color:#FFFFFFFF'>End Phase:</color> Deal 1 [b]2102[a]<color style='color:#80C0FFFF'>Hydro DMG</color>. If your side has characters with at least 6 HP, deal 1 <color style='color:#FFFFFFFF'>Piercing DMG</color> to your character who has taken the least DMG, and deal another 1 [b]2102[a]<color style='color:#80C0FFFF'>Hydro DMG</color>.<br><color style='color:#FFFFFFFF'>Usages: 2</color> (Can stack. Max 4 stacks)"
+    },
+    "1032": {
+        "Name": "<color style='color:#FFFFFFFF'>Singer of Many Waters</color>",
+        "Desc": "<color style='color:#FFFFFFFF'>End Phase:</color> Heal all your characters for 1 HP. If your side has characters with no more than 5 HP, heal the most injured character for an additional 1 HP.<br><color style='color:#FFFFFFFF'>Usages: 2</color> (Can stack. Max 4 stacks)"
+    },
+    "1033": {
+        "Name": "<color style='color:#FFFFFFFF'>Burst Scan</color>",
+        "Desc": "<color style='color:#FFFFFFFF'>Before either side chooses their action:</color> If your side has Dendro Cores or Bountiful Cores, -1 to their <color style='color:#FFFFFFFF'>Usages</color>, and <color style='color:#FFFFFFFF'>Discard</color> 1 card at the top of your deck. After this, deal [b]2107[a]<color style='color:#7EC236FF'>Dendro DMG</color> equal to the Elemental Dice Cost of the destroyed card +1.<br><color style='color:#FFFFFFFF'>Usage: 1</color> (Can stack. Max 3 stacks)"
     },
     "2001": {
         "Name": "太郎丸の貯金",
@@ -9527,6 +10694,10 @@ var _keyword = {
     "2003": {
         "Name": "海底の宝物",
         "Desc": "コスト：0[b]1108[a]<br>味方の出撃キャラのHPを1回復し、ランダムで基本元素サイコロを1個生成する。"
+    },
+    "2004": {
+        "Name": "禁忌の知識",
+        "Desc": "コスト：0[b]1108[a]<br>このカードは元素調和に使用できない。「禁忌の知識」は各ラウンドで1枚のみ使用可能。<br>味方の出撃キャラに貫通ダメージを1与え、手札を1枚引く。JP0H"
     }
 }
 
@@ -9549,6 +10720,7 @@ var _tag = {
     "GCG_TAG_CAMP_MONSTER": "魔物",
     "GCG_TAG_CAMP_KAIRAGI": "海乱鬼",
     "GCG_TAG_CAMP_EREMITE": "エルマイト旅団",
+    "506": "Consecrated Beast",
     "GCG_TAG_WEAPON_NONE": "他の武器",
     "GCG_TAG_WEAPON_CATALYST": "法器",
     "GCG_TAG_WEAPON_BOW": "弓",

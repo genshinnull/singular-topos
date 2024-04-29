@@ -472,6 +472,84 @@ var _skills = {
             111102
         ]
     },
+    "11111": {
+        "_id": 11111,
+        "Name": "Forceful Fists of Frost",
+        "Desc": "Deals <b>1</b> <b><color style='color:#99FFFF;'>[b]2101[a]<color style='color:#99FFFFFF'>Cryo DMG</color></color></b>.",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_CRYO": 1,
+            "GCG_COST_DICE_VOID": 2
+        },
+        "SP": 1,
+        "C": []
+    },
+    "11112": {
+        "_id": 11112,
+        "Name": "Icefang Rush",
+        "Desc": "Deals <b>2</b> <b><color style='color:#99FFFF;'>[b]2101[a]<color style='color:#99FFFFFF'>Cryo DMG</color></color></b>. This character gains <color style='color:#FFFFFFFF'>Chilling Penalty</color>.",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_CRYO": 3
+        },
+        "SP": 1,
+        "C": [
+            111111
+        ]
+    },
+    "11113": {
+        "_id": 11113,
+        "Name": "Darkgold Wolfbite",
+        "Desc": "Deals <b>3</b> <b><color style='color:#99FFFF;'>[b]2101[a]<color style='color:#99FFFFFF'>Cryo DMG</color></color></b>, creates 1 <color style='color:#FFFFFFFF'>Lingering Icicles</color>.<br><color style='color:#FFFFFFFF'>When this character takes DMG or is healed 2 times in total this Round:</color> This Skill costs 1 less Elemental Die (Max 2 less Cost).",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_CRYO": 3,
+            "GCG_COST_ENERGY": 3
+        },
+        "SP": 0,
+        "C": [
+            111112
+        ]
+    },
+    "11114": {
+        "_id": 11114,
+        "Name": "",
+        "Desc": "",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": []
+    },
+    "11115": {
+        "_id": 11115,
+        "Name": "",
+        "Desc": "",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": []
+    },
+    "11116": {
+        "_id": 11116,
+        "Name": "Darkgold Wolfbite",
+        "Desc": "<color style='color:#FFFFFFFF'>When this character takes DMG or is healed 2 times in total this Round:</color> Elemental Burst costs 1 less Elemental Die (Max 2 less Cost).",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": []
+    },
     "12011": {
         "_id": 12011,
         "Name": "Whisper of Water",
@@ -995,7 +1073,7 @@ var _skills = {
     "12104": {
         "_id": 12104,
         "Name": "Equitable Judgment",
-        "Desc": "(Prepare for 1 turn)<br>Deals <b>2</b> <b><color style='color:#80C0FF;'>[b]2102[a]<color style='color:#80C0FFFF'>Hydro DMG</color></color></b>. If character has at least 6 HP, then they deal 1 <color style='color:#FFFFFFFF'>Piercing DMG</color> to themselves and deal +1 DMG.",
+        "Desc": "(Prepare for 1 turn)<br>Deals <b>2</b> <b><color style='color:#80C0FF;'>[b]2102[a]<color style='color:#80C0FFFF'>Hydro DMG</color></color></b>. If this character has at least 6 HP, then this DMG is increased by 1 and this character deals 1 Piercing DMG to himself.",
         "Tag": [
             "GCG_SKILL_TAG_A"
         ],
@@ -1011,6 +1089,110 @@ var _skills = {
         "Cost": {},
         "SP": 0,
         "C": []
+    },
+    "12111": {
+        "_id": 12111,
+        "Name": "Soloist's Solicitation",
+        "Desc": "Deals <b>2</b> <b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>Physical DMG</color></color></b>.<br><color style='color:#FFFFFFFF'>Once per Round:</color> If you do not have <color style='color:#FFFFFFFF'>Seats Sacred and Secular</color> in your Hand, create 1 <color style='color:#FFFFFFFF'>Seats Sacred and Secular</color> card in your Hand.",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_HYDRO": 1,
+            "GCG_COST_DICE_VOID": 2
+        },
+        "SP": 1,
+        "C": [
+            112113
+        ]
+    },
+    "12112": {
+        "_id": 12112,
+        "Name": "Salon Solitaire",
+        "Desc": "Furina is currently in the [b]3504[a]Arkhe: Ousia state. Summons <color style='color:#FFFFFFFF'>Salon Members</color>.<br>(When Furina is in the [b]3505[a]Arkhe: Pneuma state, she will summon <color style='color:#FFFFFFFF'>Singer of Many Waters</color> instead)",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_HYDRO": 3
+        },
+        "SP": 1,
+        "C": [
+            112111,
+            112112
+        ]
+    },
+    "12113": {
+        "_id": 12113,
+        "Name": "Let the People Rejoice",
+        "Desc": "Deals <b>3</b> <b><color style='color:#80C0FF;'>[b]2102[a]<color style='color:#80C0FFFF'>Hydro DMG</color></color></b>, creates 1 <color style='color:#FFFFFFFF'>Universal Revelry</color>.",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_HYDRO": 3,
+            "GCG_COST_ENERGY": 2
+        },
+        "SP": 0,
+        "C": [
+            112114
+        ]
+    },
+    "12114": {
+        "_id": 12114,
+        "Name": "",
+        "Desc": "",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": []
+    },
+    "12115": {
+        "_id": 12115,
+        "Name": "Arkhe: Seats Sacred and Secular",
+        "Desc": "(Passive) When battle begins, create 1 <color style='color:#FFFFFFFF'>Seats Sacred and Secular</color> card in your Hand.",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": [
+            112113
+        ]
+    },
+    "12121": {
+        "_id": 12121,
+        "Name": "Soloist's Solicitation",
+        "Desc": "Deals <b>2</b> <b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>Physical DMG</color></color></b>.<br><color style='color:#FFFFFFFF'>Once per Round:</color> Create 1 <color style='color:#FFFFFFFF'>Seats Sacred and Secular</color> card in your Hand.",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_HYDRO": 1,
+            "GCG_COST_DICE_VOID": 2
+        },
+        "SP": 1,
+        "C": [
+            112113
+        ]
+    },
+    "12122": {
+        "_id": 12122,
+        "Name": "Salon Solitaire",
+        "Desc": "Furina is currently in the [b]3504[a]Arkhe: Pneuma state. Summons <color style='color:#FFFFFFFF'>Singer of Many Waters</color>.<br>(When Furina is in the [b]3505[a]Arkhe: Ousia state, she will summon <color style='color:#FFFFFFFF'>Salon Members</color> instead)",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_HYDRO": 3
+        },
+        "SP": 1,
+        "C": [
+            112112,
+            112111
+        ]
     },
     "13011": {
         "_id": 13011,
@@ -1536,6 +1718,51 @@ var _skills = {
             113112
         ]
     },
+    "13121": {
+        "_id": 13121,
+        "Name": "Dance on Fire",
+        "Desc": "Deals <b>2</b> <b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>Physical DMG</color></color></b>.",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_PYRO": 1,
+            "GCG_COST_DICE_VOID": 2
+        },
+        "SP": 1,
+        "C": []
+    },
+    "13122": {
+        "_id": 13122,
+        "Name": "Sweeping Fervor",
+        "Desc": "Deals <b>2</b> <b><color style='color:#FF9999;'>[b]2103[a]<color style='color:#FF9999FF'>Pyro DMG</color></color></b>, randomly <color style='color:#FFFFFFFF'>Discard</color> 1 card with the highest Elemental Dice Cost in your Hand, and creates 1 <color style='color:#FFFFFFFF'>Shield of Passion</color>.",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_PYRO": 3
+        },
+        "SP": 1,
+        "C": [
+            113121
+        ]
+    },
+    "13123": {
+        "_id": 13123,
+        "Name": "Riff Revolution",
+        "Desc": "Deals <b>3</b> <b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>Physical DMG</color></color></b>, deals 2 <color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>Piercing DMG</color></color> to all opposing characters on standby; <color style='color:#FFFFFFFF'>Discard</color> all cards in your Hand, creates 1 <color style='color:#FFFFFFFF'>Festive Fires</color>.",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_PYRO": 3,
+            "GCG_COST_ENERGY": 2
+        },
+        "SP": 0,
+        "C": [
+            113123
+        ]
+    },
     "14011": {
         "_id": 14011,
         "Name": "Bolts of Downfall",
@@ -2016,6 +2243,49 @@ var _skills = {
             114102
         ]
     },
+    "14111": {
+        "_id": 14111,
+        "Name": "Shinobu's Shadowsword",
+        "Desc": "Deals <b>2</b> <b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>Physical DMG</color></color></b>.",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_ELECTRO": 1,
+            "GCG_COST_DICE_VOID": 2
+        },
+        "SP": 1,
+        "C": []
+    },
+    "14112": {
+        "_id": 14112,
+        "Name": "Sanctifying Ring",
+        "Desc": "Summons a <color style='color:#FFFFFFFF'>Grass Ring of Sanctification</color>. If this character has at least 6 HP, then she deals 2 <color style='color:#FFFFFFFF'>Piercing DMG</color> to herself.",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_ELECTRO": 3
+        },
+        "SP": 1,
+        "C": [
+            114111
+        ]
+    },
+    "14113": {
+        "_id": 14113,
+        "Name": "Gyoei Narukami Kariyama Rite",
+        "Desc": "Deals <b>4</b> <b><color style='color:#FFACFF;'>[b]2104[a]<color style='color:#FFACFFFF'>Electro DMG</color></color></b>, heals this character for 2 HP.",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_ELECTRO": 3,
+            "GCG_COST_ENERGY": 2
+        },
+        "SP": 0,
+        "C": []
+    },
     "15011": {
         "_id": 15011,
         "Name": "Wind Spirit Creation",
@@ -2390,6 +2660,51 @@ var _skills = {
             115082
         ]
     },
+    "15091": {
+        "_id": 15091,
+        "Name": "Parthian Shot",
+        "Desc": "Deals <b>2</b> <b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>Physical DMG</color></color></b>.",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_ANEMO": 1,
+            "GCG_COST_DICE_VOID": 2
+        },
+        "SP": 1,
+        "C": []
+    },
+    "15092": {
+        "_id": 15092,
+        "Name": "Wind Realm of Nasamjnin",
+        "Desc": "Deals <b>3</b> <b><color style='color:#80FFD7;'>[b]2105[a]<color style='color:#80FFD7FF'>Anemo DMG</color></color></b>. This character gains <color style='color:#FFFFFFFF'>Manifest Gale</color>.",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_ANEMO": 3
+        },
+        "SP": 1,
+        "C": [
+            115091
+        ]
+    },
+    "15093": {
+        "_id": 15093,
+        "Name": "The Wind's Secret Ways",
+        "Desc": "Deals <b>1</b> <b><color style='color:#80FFD7;'>[b]2105[a]<color style='color:#80FFD7FF'>Anemo DMG</color></color></b>, summons 1 <color style='color:#FFFFFFFF'>Dazzling Polyhedron</color>.",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_ANEMO": 3,
+            "GCG_COST_ENERGY": 2
+        },
+        "SP": 0,
+        "C": [
+            115093
+        ]
+    },
     "16011": {
         "_id": 16011,
         "Name": "Sparkling Scatter",
@@ -2677,6 +2992,74 @@ var _skills = {
             116061,
             116062
         ]
+    },
+    "16071": {
+        "_id": 16071,
+        "Name": "Cloud-Grazing Strike",
+        "Desc": "Deals <b>2</b> <b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>Physical DMG</color></color></b>.",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_GEO": 1,
+            "GCG_COST_DICE_VOID": 2
+        },
+        "SP": 1,
+        "C": []
+    },
+    "16072": {
+        "_id": 16072,
+        "Name": "Opening Flourish",
+        "Desc": "Creates 1 <color style='color:#FFFFFFFF'>Flying Cloud Flag Formation</color>, attaches <color style='color:#FFFFFFFF'>Shield of Swirling Clouds</color> to this character and <color style='color:#FFFFFFFF'>Prepare Skill</color>: <color style='color:#FFFFFFFF'>Spear Flourish</color>.",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_GEO": 3
+        },
+        "SP": 1,
+        "C": [
+            116073,
+            116071
+        ]
+    },
+    "16073": {
+        "_id": 16073,
+        "Name": "Cliffbreaker's Banner",
+        "Desc": "Deals <b>2</b> <b><color style='color:#FFE699;'>[b]2106[a]<color style='color:#FFE699FF'>Geo DMG</color></color></b>, creates 3 stacks of <color style='color:#FFFFFFFF'>Flying Cloud Flag Formation</color>.",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_GEO": 3,
+            "GCG_COST_ENERGY": 2
+        },
+        "SP": 0,
+        "C": [
+            116073
+        ]
+    },
+    "16074": {
+        "_id": 16074,
+        "Name": "Spear Flourish",
+        "Desc": "Deals <b>2</b> <b><color style='color:#FFE699;'>[b]2106[a]<color style='color:#FFE699FF'>Geo DMG</color></color></b>. If you have <color style='color:#FFFFFFFF'>Discard</color> or <color style='color:#FFFFFFFF'>Tune</color> at least 1 card this Round, this deals +1 DMG.",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": []
+    },
+    "16075": {
+        "_id": 16075,
+        "Name": "",
+        "Desc": "",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": []
     },
     "17011": {
         "_id": 17011,
@@ -3004,6 +3387,52 @@ var _skills = {
         "SP": 0,
         "C": [
             117073
+        ]
+    },
+    "17081": {
+        "_id": 17081,
+        "Name": "Schematic Setup",
+        "Desc": "Deals <b>2</b> <b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>Physical DMG</color></color></b>.",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_DENDRO": 1,
+            "GCG_COST_DICE_VOID": 2
+        },
+        "SP": 1,
+        "C": []
+    },
+    "17082": {
+        "_id": 17082,
+        "Name": "Artistic Ingenuity",
+        "Desc": "Deals <b>2</b> <b><color style='color:#99FF88;'>[b]2107[a]<color style='color:#7EC236FF'>Dendro DMG</color></color></b>, creates 1 <color style='color:#FFFFFFFF'>Burst Scan</color>.",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_DENDRO": 3
+        },
+        "SP": 1,
+        "C": [
+            117082
+        ]
+    },
+    "17083": {
+        "_id": 17083,
+        "Name": "Painted Dome",
+        "Desc": "Deals <b>3</b> <b><color style='color:#99FF88;'>[b]2107[a]<color style='color:#7EC236FF'>Dendro DMG</color></color></b>. This character gains <color style='color:#FFFFFFFF'>Mehrak's Assistance</color>, creating 2 stacks of<color style='color:#FFFFFFFF'>Burst Scan</color>.",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_DENDRO": 3,
+            "GCG_COST_ENERGY": 2
+        },
+        "SP": 0,
+        "C": [
+            117081,
+            117082
         ]
     },
     "21011": {
@@ -3383,6 +3812,169 @@ var _skills = {
         "SP": 0,
         "C": []
     },
+    "22031": {
+        "_id": 22031,
+        "Name": "Rippling Slash",
+        "Desc": "Deals <b>2</b> <b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>Physical DMG</color></color></b>.",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_HYDRO": 1,
+            "GCG_COST_DICE_VOID": 2
+        },
+        "SP": 1,
+        "C": []
+    },
+    "22032": {
+        "_id": 22032,
+        "Name": "Vortex Edge",
+        "Desc": "Deals <b>2</b> <b><color style='color:#80C0FF;'>[b]2102[a]<color style='color:#80C0FFFF'>Hydro DMG</color></color></b>, then performs \"<color style='color:#FFFFFFFF'>Prepare Skill</color>\" for <color style='color:#FFFFFFFF'>Rippling Blades</color>.",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_HYDRO": 3
+        },
+        "SP": 1,
+        "C": []
+    },
+    "22033": {
+        "_id": 22033,
+        "Name": "Torrential Shock",
+        "Desc": "Deals <b>3</b> <b><color style='color:#80C0FF;'>[b]2102[a]<color style='color:#80C0FFFF'>Hydro DMG</color></color></b>. Creates 1 <color style='color:#FFFFFFFF'>Curse of the Undercurrent</color> on the opponent's side of the field.",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_HYDRO": 3,
+            "GCG_COST_ENERGY": 2
+        },
+        "SP": 0,
+        "C": [
+            122033
+        ]
+    },
+    "22034": {
+        "_id": 22034,
+        "Name": "Watery Rebirth",
+        "Desc": "(Passive) When the battle begins, this character gains <color style='color:#FFFFFFFF'>Watery Rebirth</color>.",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": [
+            122031
+        ]
+    },
+    "22035": {
+        "_id": 22035,
+        "Name": "Rippling Blades",
+        "Desc": "Deals <b>1</b> <b><color style='color:#80C0FF;'>[b]2102[a]<color style='color:#80C0FFFF'>Hydro DMG</color></color></b>.",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_HYDRO": 3
+        },
+        "SP": 0,
+        "C": []
+    },
+    "22036": {
+        "_id": 22036,
+        "Name": "Torrential Barrier",
+        "Desc": "(Passive) When this character triggers <color style='color:#FFFFFFFF'>Watery Rebirth</color>: Attach <color style='color:#FFFFFFFF'>Surging Shield</color> to them.",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": [
+            122031,
+            122035
+        ]
+    },
+    "22037": {
+        "_id": 22037,
+        "Name": "Broken Shield",
+        "Desc": "",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": []
+    },
+    "22038": {
+        "_id": 22038,
+        "Name": "Watery Rebirth",
+        "Desc": "",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": []
+    },
+    "22041": {
+        "_id": 22041,
+        "Name": "Shattering Waves",
+        "Desc": "Deals <b>2</b> <b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>Physical DMG</color></color></b>.",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_HYDRO": 1,
+            "GCG_COST_DICE_VOID": 2
+        },
+        "SP": 1,
+        "C": []
+    },
+    "22042": {
+        "_id": 22042,
+        "Name": "Starfall Shower",
+        "Desc": "Deals <b>2</b> <b><color style='color:#80C0FF;'>[b]2102[a]<color style='color:#80C0FFFF'>Hydro DMG</color></color></b>. This character deals +1 DMG for every 3 <color style='color:#FFFFFFFF'>Anomalous Anatomy</color> they have (Max +4.) After this, <color style='color:#FFFFFFFF'>Discard</color> the card with the highest Elemental Dice Cost in your Hand.",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_HYDRO": 3
+        },
+        "SP": 1,
+        "C": [
+            122042
+        ]
+    },
+    "22043": {
+        "_id": 22043,
+        "Name": "Ravaging Devourer",
+        "Desc": "Deals <b>1</b> <b><color style='color:#80C0FF;'>[b]2102[a]<color style='color:#80C0FFFF'>Hydro DMG</color></color></b>, deals 1 <color style='color:#FFFFFFFF'>Piercing DMG</color> to all opposing characters on standby. Summons 1 <color style='color:#FFFFFFFF'>Dark Shadow</color>.",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_HYDRO": 3,
+            "GCG_COST_ENERGY": 2
+        },
+        "SP": 0,
+        "C": [
+            122043
+        ]
+    },
+    "22044": {
+        "_id": 22044,
+        "Name": "Insatiable Appetite",
+        "Desc": "(Passive) When battle begins, create 1 <color style='color:#FFFFFFFF'>Deep Devourer's Domain</color>.",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": [
+            122041
+        ]
+    },
     "23011": {
         "_id": 23011,
         "Name": "Thrust",
@@ -3520,6 +4112,28 @@ var _skills = {
         "SP": 0,
         "C": []
     },
+    "23027": {
+        "_id": 23027,
+        "Name": "Aegis of Abyssal Flame",
+        "Desc": "",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": []
+    },
+    "23028": {
+        "_id": 23028,
+        "Name": "Fiery Rebirth",
+        "Desc": "",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": []
+    },
     "23031": {
         "_id": 23031,
         "Name": "Searing Glare",
@@ -3600,6 +4214,118 @@ var _skills = {
         "Cost": {},
         "SP": 0,
         "C": []
+    },
+    "23041": {
+        "_id": 23041,
+        "Name": "Shatterclamp Strike",
+        "Desc": "Deals <b>2</b> <b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>Physical DMG</color></color></b>.",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_PYRO": 1,
+            "GCG_COST_DICE_VOID": 2
+        },
+        "SP": 1,
+        "C": []
+    },
+    "23042": {
+        "_id": 23042,
+        "Name": "Buster Blaze",
+        "Desc": "Deals <b>1</b> <b><color style='color:#FF9999;'>[b]2103[a]<color style='color:#FF9999FF'>Pyro DMG</color></color></b>. If this character has at least 7 <color style='color:#FFFFFFFF'>Armored Crab Carapace</color> stacks, this DMG +1.<br>After that, this character gains 2 <color style='color:#FFFFFFFF'>Armored Crab Carapace</color> stacks.",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_PYRO": 3
+        },
+        "SP": 1,
+        "C": [
+            123041
+        ]
+    },
+    "23043": {
+        "_id": 23043,
+        "Name": "Battle-Line Detonation",
+        "Desc": "This character's <color style='color:#FFFFFFFF'>Prepare Skill</color>: <color style='color:#FFFFFFFF'>Searing Blast</color>.",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_PYRO": 3,
+            "GCG_COST_ENERGY": 2
+        },
+        "SP": 0,
+        "C": []
+    },
+    "23044": {
+        "_id": 23044,
+        "Name": "Imperial Panoply",
+        "Desc": "(Passive) <color style='color:#FFFFFFFF'>When combat begins:</color> Gain 5 initial <color style='color:#FFFFFFFF'>Armored Crab Carapace</color> stacks.<br><color style='color:#FFFFFFFF'>After your side performs any action:</color> If your side has any [b]4007[a]<color style='color:#FFFFFFFF'>Shield</color> Status or [b]4007[a]<color style='color:#FFFFFFFF'>Shield</color> Combat Status other than Armored Crab Carapace, these other effects will be canceled. For each effect canceled, this character gains 2 <color style='color:#FFFFFFFF'>Armored Crab Carapace</color> stacks.",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": [
+            123041
+        ]
+    },
+    "23046": {
+        "_id": 23046,
+        "Name": "Searing Blast",
+        "Desc": "(Prepare for 1 turn)<br>Deals <b>1</b> <b><color style='color:#FF9999;'>[b]2103[a]<color style='color:#FF9999FF'>Pyro DMG</color></color></b>, deals 2 <color style='color:#FFFFFFFF'>Piercing DMG</color> to all opposing standby characters. This skill deals +1 [b]2103[a]<color style='color:#FF9999FF'>Pyro DMG</color> for every 2 <color style='color:#FFFFFFFF'>Armored Crab Carapace</color> stacks this character has.",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": [
+            123041
+        ]
+    },
+    "23047": {
+        "_id": 23047,
+        "Name": "Imperial Panoply",
+        "Desc": "",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": []
+    },
+    "23048": {
+        "_id": 23048,
+        "Name": "Battle-Line Detonation",
+        "Desc": "This character gains 3 stacks of <color style='color:#FFFFFFFF'>Armored Crab Carapace</color> and <color style='color:#FFFFFFFF'>Prepare Skill</color>: <color style='color:#FFFFFFFF'>Searing Blast</color>.",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_PYRO": 3,
+            "GCG_COST_ENERGY": 2
+        },
+        "SP": 0,
+        "C": [
+            123041
+        ]
+    },
+    "23049": {
+        "_id": 23049,
+        "Name": "Battle-Line Detonation",
+        "Desc": "This character gains 6 stacks of <color style='color:#FFFFFFFF'>Armored Crab Carapace</color> and <color style='color:#FFFFFFFF'>Prepare Skill</color>: <color style='color:#FFFFFFFF'>Searing Blast</color>.",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_PYRO": 3,
+            "GCG_COST_ENERGY": 2
+        },
+        "SP": 0,
+        "C": [
+            123041
+        ]
     },
     "24011": {
         "_id": 24011,
@@ -3934,6 +4660,65 @@ var _skills = {
         "SP": 0,
         "C": []
     },
+    "24051": {
+        "_id": 24051,
+        "Name": "Scorpion Strike",
+        "Desc": "Deals <b>2</b> <b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>Physical DMG</color></color></b>.",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_ELECTRO": 1,
+            "GCG_COST_DICE_VOID": 2
+        },
+        "SP": 1,
+        "C": []
+    },
+    "24052": {
+        "_id": 24052,
+        "Name": "Stinging Spine",
+        "Desc": "Deals <b>3</b> <b><color style='color:#FFACFF;'>[b]2104[a]<color style='color:#FFACFFFF'>Electro DMG</color></color></b>.<br>Create 1 <color style='color:#FFFFFFFF'>Bonecruncher's Energy Block</color> card and randomly place it within the top 2 cards of your deck.",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_ELECTRO": 3
+        },
+        "SP": 1,
+        "C": [
+            124051
+        ]
+    },
+    "24053": {
+        "_id": 24053,
+        "Name": "Thunderbore Blast",
+        "Desc": "Deals <b>3</b> <b><color style='color:#FFACFF;'>[b]2104[a]<color style='color:#FFACFFFF'>Electro DMG</color></color></b>. Discard up to 3 <color style='color:#FFFFFFFF'>Bonecruncher's Energy Block</color> cards from your Hand, and create 1 <color style='color:#FFFFFFFF'>Thunderbore Trap</color> on the opposing side of the field.",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_ELECTRO": 3,
+            "GCG_COST_ENERGY": 2
+        },
+        "SP": 0,
+        "C": [
+            124051,
+            124052
+        ]
+    },
+    "24054": {
+        "_id": 24054,
+        "Name": "Immortal Remnants: Electro",
+        "Desc": "(Passive) When the Round ends, create 2 <color style='color:#FFFFFFFF'>Bonecruncher's Energy Block</color> cards and randomly place them within the top 10 cards of your deck.",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": [
+            124051
+        ]
+    },
     "25011": {
         "_id": 25011,
         "Name": "Ichimonji",
@@ -4071,6 +4856,77 @@ var _skills = {
         "Cost": {},
         "SP": 0,
         "C": []
+    },
+    "25031": {
+        "_id": 25031,
+        "Name": "Whirling Tail",
+        "Desc": "Deals <b>2</b> <b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>Physical DMG</color></color></b>.",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_ANEMO": 1,
+            "GCG_COST_DICE_VOID": 2
+        },
+        "SP": 1,
+        "C": []
+    },
+    "25032": {
+        "_id": 25032,
+        "Name": "Swirling Squall",
+        "Desc": "Deal <b>2</b> <b><color style='color:#80FFD7;'>[b]2105[a]<color style='color:#80FFD7FF'>Anemo DMG</color></color></b> and draw 1 <color style='color:#FFFFFFFF'>Bonecruncher's Energy Block</color> card. Draw 1 card for each <color style='color:#FFFFFFFF'>Bonecruncher's Energy Block</color> card in your Hand (Up to 2 cards per Round).",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_ANEMO": 3
+        },
+        "SP": 1,
+        "C": [
+            124051
+        ]
+    },
+    "25033": {
+        "_id": 25033,
+        "Name": "Scattershot Vortex",
+        "Desc": "Deals <b>2</b> <b><color style='color:#80FFD7;'>[b]2105[a]<color style='color:#80FFD7FF'>Anemo DMG</color></color></b>. <color style='color:#FFFFFFFF'>Discard</color> all <color style='color:#FFFFFFFF'>Bonecruncher's Energy Block</color> cards in your Hand. Double the DMG dealt once for every 2 cards you <color style='color:#FFFFFFFF'>Discard</color>.",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_ANEMO": 3,
+            "GCG_COST_ENERGY": 2
+        },
+        "SP": 0,
+        "C": [
+            124051
+        ]
+    },
+    "25034": {
+        "_id": 25034,
+        "Name": "Immortal Remnants: Anemo",
+        "Desc": "(Passive) When battle begins, create 6 <color style='color:#FFFFFFFF'>Bonecruncher's Energy Block</color> and place them evenly into your deck.",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": [
+            124051
+        ]
+    },
+    "25035": {
+        "_id": 25035,
+        "Name": "Immortal Remnants: Anemo",
+        "Desc": "(Passive) When battle begins, create 6 <color style='color:#FFFFFFFF'>Bonecruncher's Energy Block</color> and place them evenly into your deck.",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": [
+            124051
+        ]
     },
     "26011": {
         "_id": 26011,
@@ -4297,6 +5153,68 @@ var _skills = {
         "SP": 0,
         "C": [
             127011
+        ]
+    },
+    "27021": {
+        "_id": 27021,
+        "Name": "Strike of the Dispossessed",
+        "Desc": "Deals <b>2</b> <b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>Physical DMG</color></color></b>.",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_DENDRO": 1,
+            "GCG_COST_DICE_VOID": 2
+        },
+        "SP": 1,
+        "C": []
+    },
+    "27022": {
+        "_id": 27022,
+        "Name": "Life Stream",
+        "Desc": "Deals <b>2</b> <b><color style='color:#99FF88;'>[b]2107[a]<color style='color:#7EC236FF'>Dendro DMG</color></color></b>, draw 1 <color style='color:#FFFFFFFF'>Awaken, My Kindred</color> card and create 1 stack of <color style='color:#FFFFFFFF'>Oasis Nourishment</color>.",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_DENDRO": 3
+        },
+        "SP": 1,
+        "C": [
+            127021,
+            127026
+        ]
+    },
+    "27023": {
+        "_id": 27023,
+        "Name": "The End Falls",
+        "Desc": "Deals <b>4</b> <b><color style='color:#99FF88;'>[b]2107[a]<color style='color:#7EC236FF'>Dendro DMG</color></color></b>, draw 1 <color style='color:#FFFFFFFF'>Awaken, My Kindred</color> card and create 2 stacks of <color style='color:#FFFFFFFF'>Oasis Nourishment</color>.",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_DENDRO": 3,
+            "GCG_COST_ENERGY": 2
+        },
+        "SP": 0,
+        "C": [
+            127021,
+            127026
+        ]
+    },
+    "27024": {
+        "_id": 27024,
+        "Name": "Invokation of Propagation",
+        "Desc": "(Passive) When battle begins, create 6 <color style='color:#FFFFFFFF'>Awaken, My Kindred</color> and randomly place them into your deck. After you summon 4 <color style='color:#FFFFFFFF'>Proliferated Organism</color>, this character gains <color style='color:#FFFFFFFF'>Reignited Heart of Oasis</color> and obtains 2 <color style='color:#FFFFFFFF'>[b]4007[a]<color style='color:#FFFFFFFF'>Shield</color></color>.",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": [
+            127021,
+            127022,
+            127027
         ]
     },
     "30011": {
@@ -4667,6 +5585,218 @@ var _skills = {
     "30073": {
         "_id": 30073,
         "Name": "Burst Fire",
+        "Desc": "Deals <b>4</b> <b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>Physical DMG</color></color></b>.",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_SAME": 3,
+            "GCG_COST_ENERGY": 2
+        },
+        "SP": 0,
+        "C": []
+    },
+    "30081": {
+        "_id": 30081,
+        "Name": "Ram",
+        "Desc": "Deals <b>1</b> <b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>Physical DMG</color></color></b>.",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_VOID": 2
+        },
+        "SP": 1,
+        "C": []
+    },
+    "30082": {
+        "_id": 30082,
+        "Name": "Brutal Ram",
+        "Desc": "Deals <b>2</b> <b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>Physical DMG</color></color></b>.",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_SAME": 3
+        },
+        "SP": 1,
+        "C": []
+    },
+    "30083": {
+        "_id": 30083,
+        "Name": "Charging Up",
+        "Desc": "Deals <b>3</b> <b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>Physical DMG</color></color></b> and causes this character to be restored to their original Pneuma/Ousia form.",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_SAME": 3,
+            "GCG_COST_ENERGY": 1
+        },
+        "SP": 0,
+        "C": []
+    },
+    "30091": {
+        "_id": 30091,
+        "Name": "Ram",
+        "Desc": "Deals <b>2</b> <b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>Physical DMG</color></color></b>.",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_VOID": 3
+        },
+        "SP": 1,
+        "C": []
+    },
+    "30092": {
+        "_id": 30092,
+        "Name": "Energy Boost: Ousia",
+        "Desc": "Deals <b>2</b> <b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>Physical DMG</color></color></b>. This character gains <color style='color:#FFFFFFFF'>Energy Boost: Ousia</color>.",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_SAME": 3
+        },
+        "SP": 1,
+        "C": [
+            130091
+        ]
+    },
+    "30093": {
+        "_id": 30093,
+        "Name": "Energy Burst: Ousia",
+        "Desc": "Deals <b>3</b> <b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>Physical DMG</color></color></b>. This character gains <color style='color:#FFFFFFFF'>Energy Boost: Ousia</color>.",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_SAME": 3,
+            "GCG_COST_ENERGY": 1
+        },
+        "SP": 0,
+        "C": [
+            130091
+        ]
+    },
+    "30094": {
+        "_id": 30094,
+        "Name": "Frame Enhancement: Ousia",
+        "Desc": "Your characters deal +1 DMG.",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": []
+    },
+    "30095": {
+        "_id": 30095,
+        "Name": "Arkhe: Ousia",
+        "Desc": "<color style='color:#FFFFFFFF'>After being damaged by characters with \"[b]3505[a]Arkhe: Pneuma,\"</color> this character will become <color style='color:#FFFFFFFF'>Deactivated</color>, and <color style='color:#FFFFFFFF'>cannot use skills</color> until this Round ends.",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": []
+    },
+    "30101": {
+        "_id": 30101,
+        "Name": "Ram",
+        "Desc": "Deals <b>2</b> <b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>Physical DMG</color></color></b>.",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_VOID": 3
+        },
+        "SP": 1,
+        "C": []
+    },
+    "30102": {
+        "_id": 30102,
+        "Name": "Energy Boost: Pneuma",
+        "Desc": "Deals <b>2</b> <b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>Physical DMG</color></color></b>. This character gains <color style='color:#FFFFFFFF'>Energy Boost: Pneuma</color>.",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_SAME": 3
+        },
+        "SP": 1,
+        "C": [
+            130101
+        ]
+    },
+    "30103": {
+        "_id": 30103,
+        "Name": "Energy Burst: Pneuma",
+        "Desc": "Deals <b>2</b> <b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>Physical DMG</color></color></b>. This character gains <color style='color:#FFFFFFFF'>Energy Boost: Pneuma</color>.",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_SAME": 3,
+            "GCG_COST_ENERGY": 1
+        },
+        "SP": 0,
+        "C": [
+            130101
+        ]
+    },
+    "30104": {
+        "_id": 30104,
+        "Name": "Frame Repair: Pneuma",
+        "Desc": "<color style='color:#FFFFFFFF'>After youe character uses a Skill:</color> Heal your most injured character for 1 HP.",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": []
+    },
+    "30105": {
+        "_id": 30105,
+        "Name": "Arkhe: Pneuma",
+        "Desc": "<color style='color:#FFFFFFFF'>After being damaged by characters with \"[b]3504[a]Arkhe: Ousia,\"</color> this character will become <color style='color:#FFFFFFFF'>Deactivated</color>, and <color style='color:#FFFFFFFF'>cannot use skills</color> until this Round ends.",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": []
+    },
+    "30111": {
+        "_id": 30111,
+        "Name": "Light Strike",
+        "Desc": "Deals <b>1</b> <b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>Physical DMG</color></color></b>.",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_VOID": 2
+        },
+        "SP": 1,
+        "C": []
+    },
+    "30112": {
+        "_id": 30112,
+        "Name": "Piercing Blow",
+        "Desc": "Deals <b>3</b> <b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>Physical DMG</color></color></b>.",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_SAME": 3
+        },
+        "SP": 1,
+        "C": []
+    },
+    "30113": {
+        "_id": 30113,
+        "Name": "Slash Kick",
         "Desc": "Deals <b>4</b> <b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>Physical DMG</color></color></b>.",
         "Tag": [
             "GCG_SKILL_TAG_Q"
@@ -5528,6 +6658,71 @@ var _skills = {
             "GCG_COST_DICE_HYDRO": 3,
             "GCG_COST_ENERGY": 2
         },
+        "SP": 0,
+        "C": []
+    },
+    "32081": {
+        "_id": 32081,
+        "Name": "Vicious Kicks",
+        "Desc": "Deals <b>2</b> <b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>Physical DMG</color></color></b>.",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_HYDRO": 1,
+            "GCG_COST_DICE_VOID": 2
+        },
+        "SP": 1,
+        "C": []
+    },
+    "32082": {
+        "_id": 32082,
+        "Name": "Whirling Legblades",
+        "Desc": "Deals <b>3</b> <b><color style='color:#80C0FF;'>[b]2102[a]<color style='color:#80C0FFFF'>Hydro DMG</color></color></b>.",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_HYDRO": 3
+        },
+        "SP": 1,
+        "C": []
+    },
+    "32083": {
+        "_id": 32083,
+        "Name": "Bladed Waltz",
+        "Desc": "Deals <b>5</b> <b><color style='color:#80C0FF;'>[b]2102[a]<color style='color:#80C0FFFF'>Hydro DMG</color></color></b>.",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_HYDRO": 3,
+            "GCG_COST_ENERGY": 2
+        },
+        "SP": 0,
+        "C": []
+    },
+    "32084": {
+        "_id": 32084,
+        "Name": "Support Unit: Ousia",
+        "Desc": "(Passive) When battle begins, create 1 initial <color style='color:#FFFFFFFF'>Area Alert Mek - Ousia</color>.",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": [
+            132081
+        ]
+    },
+    "32085": {
+        "_id": 32085,
+        "Name": "Arkhe: Ousia",
+        "Desc": "<color style='color:#FFFFFFFF'>After being damaged by characters with \"[b]3505[a]Arkhe: Pneuma,\"</color> this character will become <color style='color:#FFFFFFFF'>Deactivated</color>, and <color style='color:#FFFFFFFF'>cannot use skills</color> until this Round ends.",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
         "SP": 0,
         "C": []
     },
@@ -6531,6 +7726,113 @@ var _skills = {
             134091
         ]
     },
+    "34101": {
+        "_id": 34101,
+        "Name": "Striking Staff",
+        "Desc": "Deals <b>1</b> <b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>Physical DMG</color></color></b>.",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_VOID": 2
+        },
+        "SP": 1,
+        "C": []
+    },
+    "34102": {
+        "_id": 34102,
+        "Name": "Thunderclap Totem",
+        "Desc": "Deals <b>2</b> <b><color style='color:#FFACFF;'>[b]2104[a]<color style='color:#FFACFFFF'>Electro DMG</color></color></b>, creates 1 <color style='color:#FFFFFFFF'>Thundercall Staff</color> on the opponent's side of the field.",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_ELECTRO": 3
+        },
+        "SP": 1,
+        "C": [
+            134101
+        ]
+    },
+    "34103": {
+        "_id": 34103,
+        "Name": "Thunderstrike Hex",
+        "Desc": "Deals <b>5</b> <b><color style='color:#FFACFF;'>[b]2104[a]<color style='color:#FFACFFFF'>Electro DMG</color></color></b>.",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_ELECTRO": 3,
+            "GCG_COST_ENERGY": 2
+        },
+        "SP": 0,
+        "C": []
+    },
+    "34111": {
+        "_id": 34111,
+        "Name": "Piercing Blow",
+        "Desc": "Deals <b>2</b> <b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>Physical DMG</color></color></b>.",
+        "Tag": [
+            "GCG_SKILL_TAG_A"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_ELECTRO": 1,
+            "GCG_COST_DICE_VOID": 2
+        },
+        "SP": 1,
+        "C": []
+    },
+    "34112": {
+        "_id": 34112,
+        "Name": "Lightning Raid",
+        "Desc": "Deals <b>3</b> <b><color style='color:#FFACFF;'>[b]2104[a]<color style='color:#FFACFFFF'>Electro DMG</color></color></b>.",
+        "Tag": [
+            "GCG_SKILL_TAG_E"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_ELECTRO": 3
+        },
+        "SP": 1,
+        "C": []
+    },
+    "34113": {
+        "_id": 34113,
+        "Name": "Leaping Thunder",
+        "Desc": "Deals <b>5</b> <b><color style='color:#FFACFF;'>[b]2104[a]<color style='color:#FFACFFFF'>Electro DMG</color></color></b>.",
+        "Tag": [
+            "GCG_SKILL_TAG_Q"
+        ],
+        "Cost": {
+            "GCG_COST_DICE_ELECTRO": 3,
+            "GCG_COST_ENERGY": 2
+        },
+        "SP": 0,
+        "C": []
+    },
+    "34114": {
+        "_id": 34114,
+        "Name": "Support Unit: Pneuma",
+        "Desc": "(Passive) When battle begins, create 1 initial <color style='color:#FFFFFFFF'>Area Alert Mek - Pneuma</color>.",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": [
+            134111
+        ]
+    },
+    "34115": {
+        "_id": 34115,
+        "Name": "Arkhe: Pneuma",
+        "Desc": "<color style='color:#FFFFFFFF'>After being damaged by characters with \"[b]3504[a]Arkhe: Ousia,\"</color> this character will become <color style='color:#FFFFFFFF'>Deactivated</color>, and <color style='color:#FFFFFFFF'>cannot use skills</color> until this Round ends.",
+        "Tag": [
+            "GCG_SKILL_TAG_PASSIVE"
+        ],
+        "Cost": {},
+        "SP": 0,
+        "C": []
+    },
     "35011": {
         "_id": 35011,
         "Name": "Staff Strike",
@@ -7186,375 +8488,6 @@ var _skills = {
         "Cost": {},
         "SP": 0,
         "C": []
-    },
-    "14111": {
-        "_id": 14111,
-        "Name": "Shinobu's Shadowsword",
-        "Desc": "Deals __KEY__DAMAGE __KEY__ELEMENT.",
-        "Tag": [
-            "GCG_SKILL_TAG_A"
-        ],
-        "Cost": {
-            "GCG_COST_DICE_ELECTRO": 1,
-            "GCG_COST_DICE_VOID": 2
-        },
-        "SP": 1,
-        "C": []
-    },
-    "14112": {
-        "_id": 14112,
-        "Name": "Sanctifying Ring",
-        "Desc": "Summons a <color style='color:#FFFFFFFF'>Grass Ring of Sanctification</color>. If this character has at least 6 HP, then she deals 2 <color style='color:#FFFFFFFF'>Piercing DMG</color> to herself.",
-        "Tag": [
-            "GCG_SKILL_TAG_E"
-        ],
-        "Cost": {
-            "GCG_COST_DICE_ELECTRO": 3
-        },
-        "SP": 1,
-        "C": [
-            114111
-        ]
-    },
-    "14113": {
-        "_id": 14113,
-        "Name": "Gyoei Narukami Kariyama Rite",
-        "Desc": "Deals __KEY__DAMAGE __KEY__ELEMENT, heals this character for 2 HP.",
-        "Tag": [
-            "GCG_SKILL_TAG_Q"
-        ],
-        "Cost": {
-            "GCG_COST_DICE_ELECTRO": 3,
-            "GCG_COST_ENERGY": 2
-        },
-        "SP": 0,
-        "C": []
-    },
-    "15091": {
-        "_id": 15091,
-        "Name": "Parthian Shot",
-        "Desc": "Deals __KEY__DAMAGE __KEY__ELEMENT.",
-        "Tag": [
-            "GCG_SKILL_TAG_A"
-        ],
-        "Cost": {
-            "GCG_COST_DICE_ANEMO": 1,
-            "GCG_COST_DICE_VOID": 2
-        },
-        "SP": 1,
-        "C": []
-    },
-    "15092": {
-        "_id": 15092,
-        "Name": "Wind Realm of Nasamjnin",
-        "Desc": "Deals __KEY__DAMAGE __KEY__ELEMENT. This character gains <color style='color:#FFFFFFFF'>Manifest Gale</color>.",
-        "Tag": [
-            "GCG_SKILL_TAG_E"
-        ],
-        "Cost": {
-            "GCG_COST_DICE_ANEMO": 3
-        },
-        "SP": 1,
-        "C": [
-            115091
-        ]
-    },
-    "15093": {
-        "_id": 15093,
-        "Name": "The Wind's Secret Ways",
-        "Desc": "Deals __KEY__DAMAGE __KEY__ELEMENT, summons 1 <color style='color:#FFFFFFFF'>Dazzling Polyhedron</color>.",
-        "Tag": [
-            "GCG_SKILL_TAG_Q"
-        ],
-        "Cost": {
-            "GCG_COST_DICE_ANEMO": 3,
-            "GCG_COST_ENERGY": 2
-        },
-        "SP": 0,
-        "C": [
-            115093
-        ]
-    },
-    "22031": {
-        "_id": 22031,
-        "Name": "Rippling Slash",
-        "Desc": "Deals __KEY__DAMAGE __KEY__ELEMENT.",
-        "Tag": [
-            "GCG_SKILL_TAG_A"
-        ],
-        "Cost": {
-            "GCG_COST_DICE_HYDRO": 1,
-            "GCG_COST_DICE_VOID": 2
-        },
-        "SP": 1,
-        "C": []
-    },
-    "22032": {
-        "_id": 22032,
-        "Name": "Vortex Edge",
-        "Desc": "Deals __KEY__DAMAGE __KEY__ELEMENT, then performs \"<color style='color:#FFFFFFFF'>Prepare Skill</color>\" for <color style='color:#FFFFFFFF'>Rippling Blades</color>.",
-        "Tag": [
-            "GCG_SKILL_TAG_E"
-        ],
-        "Cost": {
-            "GCG_COST_DICE_HYDRO": 3
-        },
-        "SP": 1,
-        "C": []
-    },
-    "22033": {
-        "_id": 22033,
-        "Name": "Torrential Shock",
-        "Desc": "Deals __KEY__DAMAGE __KEY__ELEMENT. Creates 1 <color style='color:#FFFFFFFF'>Curse of the Undercurrent</color> on the opponent's side of the field.",
-        "Tag": [
-            "GCG_SKILL_TAG_Q"
-        ],
-        "Cost": {
-            "GCG_COST_DICE_HYDRO": 3,
-            "GCG_COST_ENERGY": 2
-        },
-        "SP": 0,
-        "C": [
-            122033
-        ]
-    },
-    "22034": {
-        "_id": 22034,
-        "Name": "Watery Rebirth",
-        "Desc": "(Passive) When the battle begins, this character gains <color style='color:#FFFFFFFF'>Watery Rebirth</color>.",
-        "Tag": [
-            "GCG_SKILL_TAG_PASSIVE"
-        ],
-        "Cost": {},
-        "SP": 0,
-        "C": [
-            122031
-        ]
-    },
-    "22035": {
-        "_id": 22035,
-        "Name": "Rippling Blades",
-        "Desc": "Deals __KEY__DAMAGE __KEY__ELEMENT.",
-        "Tag": [
-            "GCG_SKILL_TAG_E"
-        ],
-        "Cost": {
-            "GCG_COST_DICE_HYDRO": 3
-        },
-        "SP": 0,
-        "C": []
-    },
-    "22036": {
-        "_id": 22036,
-        "Name": "Torrential Barrier",
-        "Desc": "(Passive) When this character triggers <color style='color:#FFFFFFFF'>Watery Rebirth</color>: Attach <color style='color:#FFFFFFFF'>Surging Shield</color> to them.",
-        "Tag": [
-            "GCG_SKILL_TAG_PASSIVE"
-        ],
-        "Cost": {},
-        "SP": 0,
-        "C": [
-            122031,
-            122035
-        ]
-    },
-    "22037": {
-        "_id": 22037,
-        "Name": "Broken Shield",
-        "Desc": "",
-        "Tag": [
-            "GCG_SKILL_TAG_PASSIVE"
-        ],
-        "Cost": {},
-        "SP": 0,
-        "C": []
-    },
-    "22038": {
-        "_id": 22038,
-        "Name": "Watery Rebirth",
-        "Desc": "",
-        "Tag": [
-            "GCG_SKILL_TAG_PASSIVE"
-        ],
-        "Cost": {},
-        "SP": 0,
-        "C": []
-    },
-    "23027": {
-        "_id": 23027,
-        "Name": "Aegis of Abyssal Flame",
-        "Desc": "",
-        "Tag": [
-            "GCG_SKILL_TAG_PASSIVE"
-        ],
-        "Cost": {},
-        "SP": 0,
-        "C": []
-    },
-    "23028": {
-        "_id": 23028,
-        "Name": "Fiery Rebirth",
-        "Desc": "",
-        "Tag": [
-            "GCG_SKILL_TAG_PASSIVE"
-        ],
-        "Cost": {},
-        "SP": 0,
-        "C": []
-    },
-    "23041": {
-        "_id": 23041,
-        "Name": "Shatterclamp Strike",
-        "Desc": "Deals __KEY__DAMAGE __KEY__ELEMENT.",
-        "Tag": [
-            "GCG_SKILL_TAG_A"
-        ],
-        "Cost": {
-            "GCG_COST_DICE_PYRO": 1,
-            "GCG_COST_DICE_VOID": 2
-        },
-        "SP": 1,
-        "C": []
-    },
-    "23042": {
-        "_id": 23042,
-        "Name": "Buster Blaze",
-        "Desc": "Deals __KEY__DAMAGE __KEY__ELEMENT. If this character has at least 7 <color style='color:#FFFFFFFF'>Armored Crab Carapace</color> stacks, this DMG +1.<br>After that, this character gains 2 <color style='color:#FFFFFFFF'>Armored Crab Carapace</color> stacks.",
-        "Tag": [
-            "GCG_SKILL_TAG_E"
-        ],
-        "Cost": {
-            "GCG_COST_DICE_PYRO": 3
-        },
-        "SP": 1,
-        "C": [
-            123041
-        ]
-    },
-    "23043": {
-        "_id": 23043,
-        "Name": "Battle-Line Detonation",
-        "Desc": "This character's <color style='color:#FFFFFFFF'>Prepare Skill</color>: <color style='color:#FFFFFFFF'>Searing Blast</color>.",
-        "Tag": [
-            "GCG_SKILL_TAG_Q"
-        ],
-        "Cost": {
-            "GCG_COST_DICE_PYRO": 3,
-            "GCG_COST_ENERGY": 2
-        },
-        "SP": 0,
-        "C": []
-    },
-    "23044": {
-        "_id": 23044,
-        "Name": "Imperial Panoply",
-        "Desc": "(Passive) <color style='color:#FFFFFFFF'>When combat begins:</color> Gain 5 initial <color style='color:#FFFFFFFF'>Armored Crab Carapace</color> stacks.<br><color style='color:#FFFFFFFF'>After your side performs any action:</color> If your side has any [b]4007[a]<color style='color:#FFFFFFFF'>Shield</color> Status or [b]4007[a]<color style='color:#FFFFFFFF'>Shield</color> Combat Status other than Armored Crab Carapace, these other effects will be canceled. For each effect canceled, this character gains 2 <color style='color:#FFFFFFFF'>Armored Crab Carapace</color> stacks.",
-        "Tag": [
-            "GCG_SKILL_TAG_PASSIVE"
-        ],
-        "Cost": {},
-        "SP": 0,
-        "C": [
-            123041
-        ]
-    },
-    "23046": {
-        "_id": 23046,
-        "Name": "Searing Blast",
-        "Desc": "(Prepare for 1 turn)<br>Deals __KEY__DAMAGE __KEY__ELEMENT, deals 2 <color style='color:#FFFFFFFF'>Piercing DMG</color> to all opposing standby characters. This skill deals +1 [b]2103[a]<color style='color:#FF9999FF'>Pyro DMG</color> for every 2 <color style='color:#FFFFFFFF'>Armored Crab Carapace</color> stacks this character has.",
-        "Tag": [
-            "GCG_SKILL_TAG_Q"
-        ],
-        "Cost": {},
-        "SP": 0,
-        "C": [
-            123041
-        ]
-    },
-    "23047": {
-        "_id": 23047,
-        "Name": "Imperial Panoply",
-        "Desc": "",
-        "Tag": [
-            "GCG_SKILL_TAG_PASSIVE"
-        ],
-        "Cost": {},
-        "SP": 0,
-        "C": []
-    },
-    "23048": {
-        "_id": 23048,
-        "Name": "Battle-Line Detonation",
-        "Desc": "This character gains 3 stacks of <color style='color:#FFFFFFFF'>Armored Crab Carapace</color> and <color style='color:#FFFFFFFF'>Prepare Skill</color>: <color style='color:#FFFFFFFF'>Searing Blast</color>.",
-        "Tag": [
-            "GCG_SKILL_TAG_Q"
-        ],
-        "Cost": {
-            "GCG_COST_DICE_PYRO": 3,
-            "GCG_COST_ENERGY": 2
-        },
-        "SP": 0,
-        "C": [
-            123041
-        ]
-    },
-    "23049": {
-        "_id": 23049,
-        "Name": "Battle-Line Detonation",
-        "Desc": "This character gains 6 stacks of <color style='color:#FFFFFFFF'>Armored Crab Carapace</color> and <color style='color:#FFFFFFFF'>Prepare Skill</color>: <color style='color:#FFFFFFFF'>Searing Blast</color>.",
-        "Tag": [
-            "GCG_SKILL_TAG_Q"
-        ],
-        "Cost": {
-            "GCG_COST_DICE_PYRO": 3,
-            "GCG_COST_ENERGY": 2
-        },
-        "SP": 0,
-        "C": [
-            123041
-        ]
-    },
-    "34101": {
-        "_id": 34101,
-        "Name": "Striking Staff",
-        "Desc": "Deals __KEY__DAMAGE __KEY__ELEMENT.",
-        "Tag": [
-            "GCG_SKILL_TAG_A"
-        ],
-        "Cost": {
-            "GCG_COST_DICE_VOID": 2
-        },
-        "SP": 1,
-        "C": []
-    },
-    "34102": {
-        "_id": 34102,
-        "Name": "Thunderclap Totem",
-        "Desc": "Deals __KEY__DAMAGE __KEY__ELEMENT, creates 1 <color style='color:#FFFFFFFF'>Thundercall Staff</color> on the opponent's side of the field.",
-        "Tag": [
-            "GCG_SKILL_TAG_E"
-        ],
-        "Cost": {
-            "GCG_COST_DICE_ELECTRO": 3
-        },
-        "SP": 1,
-        "C": [
-            134101
-        ]
-    },
-    "34103": {
-        "_id": 34103,
-        "Name": "Thunderstrike Hex",
-        "Desc": "Deals __KEY__DAMAGE __KEY__ELEMENT.",
-        "Tag": [
-            "GCG_SKILL_TAG_Q"
-        ],
-        "Cost": {
-            "GCG_COST_DICE_ELECTRO": 3,
-            "GCG_COST_ENERGY": 2
-        },
-        "SP": 0,
-        "C": []
     }
 }
 
@@ -7663,7 +8596,7 @@ var _ref = {
     "111062": {
         "_id": 111062,
         "Name": "Lightfall Sword",
-        "Desc": "<color style='color:#FFFFFFFF'>When Eula uses a Normal Attack or Elemental Skill</color>, this card will accumulate 2 Zeal stacks, but Eula will not gain Energy.<br><color style='color:#FFFFFFFF'>End Phase:</color> Discard this card and deal 3 [b]2100[a]<color style='color:#FFFFFFFF'>Physical DMG</color>. Each Zeal stack adds 1 DMG to this damage instance.<br>(Effects on this card's <color style='color:#FFFFFFFF'>Usage(s)</color> will apply to <color style='color:#FFFFFFFF'>Zeal</color>.)",
+        "Desc": "<color style='color:#FFFFFFFF'>When Eula uses a Normal Attack or Elemental Skill</color>, this card will accumulate 2 <color style='color:#FFFFFFFF'>Zeal stacks</color>, but Eula will not gain Energy.<br><color style='color:#FFFFFFFF'>End Phase:</color> Discard this card and deal 3 [b]2100[a]<color style='color:#FFFFFFFF'>Physical DMG</color>. Each Zeal stack adds 1 DMG to this damage instance.<br>(Effects on this card's <color style='color:#FFFFFFFF'>Usage(s)</color> will apply to <color style='color:#FFFFFFFF'>Zeal</color>.)",
         "Tag": [],
         "Cost": {}
     },
@@ -7729,6 +8662,20 @@ var _ref = {
         "_id": 111102,
         "Name": "Newsflash Field",
         "Desc": "<color style='color:#FFFFFFFF'>End Phase:</color> Deal 1 [b]2101[a]<color style='color:#99FFFFFF'>Cryo DMG</color>, heal your active character for 1 HP.<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>Usage(s)</color>: 2</color>",
+        "Tag": [],
+        "Cost": {}
+    },
+    "111111": {
+        "_id": 111111,
+        "Name": "Chilling Penalty",
+        "Desc": "<color style='color:#FFFFFFFF'>When the character uses a Normal Attack:</color> If this character has at least 6 HP remaining, this Skill costs 1 less [b]1101[a]<color style='color:#99FFFFFF'>Cryo Die</color>, deals +2 DMG, and deals 1 <color style='color:#FFFFFFFF'>Piercing DMG</color>.<br>If the character has no more than 5 HP, deals +1 DMG and heals the character once the Skill is finalized for 2 HP.<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>Usage(s)</color>: 2</color>",
+        "Tag": [],
+        "Cost": {}
+    },
+    "111112": {
+        "_id": 111112,
+        "Name": "Lingering Icicles",
+        "Desc": "<color style='color:#FFFFFFFF'>Before you choose your action:</color> Deal 2 [b]2101[a]<color style='color:#99FFFFFF'>Cryo DMG</color>.<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>Usage(s)</color>: 1</color>",
         "Tag": [],
         "Cost": {}
     },
@@ -7874,6 +8821,35 @@ var _ref = {
         "Tag": [],
         "Cost": {}
     },
+    "112111": {
+        "_id": 112111,
+        "Name": "Salon Members",
+        "Desc": "<color style='color:#FFFFFFFF'>End Phase:</color> Deal 1 [b]2102[a]<color style='color:#80C0FFFF'>Hydro DMG</color>. If your side has characters with at least 6 HP, deal 1 <color style='color:#FFFFFFFF'>Piercing DMG</color> to your character who has taken the least DMG, and deal another [b]2102[a]<color style='color:#80C0FFFF'>Hydro DMG</color>.<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>Usage(s)</color>: 2</color> (Can stack. Max 4 stacks)",
+        "Tag": [],
+        "Cost": {}
+    },
+    "112112": {
+        "_id": 112112,
+        "Name": "Singer of Many Waters",
+        "Desc": "<color style='color:#FFFFFFFF'>End Phase:</color> Heal all your characters for 1 HP. If your side has characters with no more than 5 HP, heal the most injured character for an additional 1 HP.<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>Usage(s)</color>: 2</color> (Can stack. Max 4 stacks)",
+        "Tag": [],
+        "Cost": {}
+    },
+    "112113": {
+        "_id": 112113,
+        "Name": "Seats Sacred and Secular",
+        "Desc": "When in [b]3504[a]Arkhe: Pneuma or [b]3505[a]Arkhe: Ousia states, switch Furina's state.<br>If you have <color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>Salon Members</color></color> or <color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>Singer of Many Waters</color></color> on the field, change their state as well.",
+        "Tag": [],
+        "Cost": {},
+        "Ref": 3
+    },
+    "112114": {
+        "_id": 112114,
+        "Name": "Universal Revelry",
+        "Desc": "<color style='color:#FFFFFFFF'>After your active character takes DMG or is healed: </color>Add 1 stack of <color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>Revelry</color></color>.<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>Duration (Rounds)</color>: 2</color>",
+        "Tag": [],
+        "Cost": {}
+    },
     "113011": {
         "_id": 113011,
         "Name": "Pyro Infusion",
@@ -7995,6 +8971,22 @@ var _ref = {
         "Tag": [],
         "Cost": {}
     },
+    "113121": {
+        "_id": 113121,
+        "Name": "Shield of Passion",
+        "Desc": "Grants <color style='color:#FFFFFFFF'>2 [b]4007[a]<color style='color:#FFFFFFFF'>Shield</color> points</color> to your active character.",
+        "Tag": [
+            "GCG_TAG_SHEILD"
+        ],
+        "Cost": {}
+    },
+    "113123": {
+        "_id": 113123,
+        "Name": "Festive Fires",
+        "Desc": "<color style='color:#FFFFFFFF'>When you declare the end of your Round:</color> If your Hand has no more than 1 card, deal 1 [b]2103[a]<color style='color:#FF9999FF'>Pyro DMG</color><br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>Usage(s)</color>: 2</color>",
+        "Tag": [],
+        "Cost": {}
+    },
     "114011": {
         "_id": 114011,
         "Name": "Oz",
@@ -8012,7 +9004,7 @@ var _ref = {
     "114031": {
         "_id": 114031,
         "Name": "Lightning Stiletto",
-        "Desc": "<color style='color:#FFFFFFFF'>Combat Action</color>: Switch your Keqing in to be the active character and immediately use Stellar Restoration once. This instance of Stellar Restoration will grant Keqing <color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>Electro Infusion</color></color> without creating another Lightning Stiletto.<br>(When Keqing uses Stellar Restoration with this card in Hand: Instead of creating another Lightning Stiletto, discard this card and Keqing gains <color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>Electro Infusion</color></color>)",
+        "Desc": "<color style='color:#FFFFFFFF'>Combat Action</color>: Switch your Keqing in to be the active character and immediately use Stellar Restoration once. This instance of Stellar Restoration will grant Keqing <color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>Electro Infusion</color></color> without creating another Lightning Stiletto.<br>(When Keqing uses Stellar Restoration with this card in Hand: Instead of creating another Lightning Stiletto, <color style='color:#FFFFFFFF'>Discard</color> this card and Keqing gains <color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>Electro Infusion</color></color>)",
         "Tag": [
             "GCG_TAG_TALENT",
             "GCG_TAG_SLOWLY"
@@ -8083,7 +9075,7 @@ var _ref = {
     "114072": {
         "_id": 114072,
         "Name": "Chakra Desiderata",
-        "Desc": "<color style='color:#FFFFFFFF'>After your other characters use Elemental Bursts:</color> Gain 1 Resolve. (Max 3)<br><color style='color:#FFFFFFFF'>When the character to which this is attached uses Secret Art: Musou Shinsetsu:</color> Consume all Resolve and deal +1 DMG per Resolve.",
+        "Desc": "<color style='color:#FFFFFFFF'>After your other characters use Elemental Bursts:</color> Gain 1 <color style='color:#FFFFFFFF'>Resolve</color>. (Max 3)<br><color style='color:#FFFFFFFF'>When the character to which this is attached uses Secret Art: Musou Shinsetsu:</color> Consume all <color style='color:#FFFFFFFF'>Resolve</color> and deal +1 DMG per <color style='color:#FFFFFFFF'>Resolve</color>.",
         "Tag": [],
         "Cost": {}
     },
@@ -8132,7 +9124,7 @@ var _ref = {
     "114111": {
         "_id": 114111,
         "Name": "Grass Ring of Sanctification",
-        "Desc": "<color style='color:#FFFFFFFF'>After you switch characters:</color> Deal 1 [b]2104[a]<color style='color:#FFACFFFF'>Electro DMG</color>, heal the character on your team that has taken the most damage for 1 HP. (Once per Round)<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>Usage(s)</color>: 3</color>",
+        "Desc": "<color style='color:#FFFFFFFF'>After you switch characters:</color> Deal 1 [b]2104[a]<color style='color:#FFACFFFF'>Electro DMG</color>, heal your active character for 1 HP. (Once per Round)<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>Usage(s)</color>: 3</color>",
         "Tag": [],
         "Cost": {}
     },
@@ -8317,6 +9309,22 @@ var _ref = {
         "Tag": [],
         "Cost": {}
     },
+    "116071": {
+        "_id": 116071,
+        "Name": "Shield of Swirling Clouds",
+        "Desc": "While preparing this Skill: Grant 2 [b]4007[a]<color style='color:#FFFFFFFF'>Shield</color> points to the character to which this is attached.",
+        "Tag": [
+            "GCG_TAG_SHEILD"
+        ],
+        "Cost": {}
+    },
+    "116073": {
+        "_id": 116073,
+        "Name": "Flying Cloud Flag Formation",
+        "Desc": "When your character uses a Normal Attack: Deal +1 DMG.<br>If you have no more than 1 card in your Hand, this Skill costs 1 less Elemental Die.<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>Usage(s)</color>: 1</color> (Can stack. Max 4 stacks)",
+        "Tag": [],
+        "Cost": {}
+    },
     "117011": {
         "_id": 117011,
         "Name": "Cuilein-Anbar",
@@ -8409,6 +9417,20 @@ var _ref = {
         "_id": 117073,
         "Name": "Cat Grass Cardamom",
         "Desc": "<color style='color:#FFFFFFFF'>After the side of the field that this card is on has played 2 Action Cards:</color> Deal 1 [b]2107[a]<color style='color:#7EC236FF'>Dendro DMG</color> to the active character on that side.<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>Usage(s)</color>: 2</color>",
+        "Tag": [],
+        "Cost": {}
+    },
+    "117081": {
+        "_id": 117081,
+        "Name": "Mehrak's Assistance",
+        "Desc": "The character's Normal Attacks deal +1 DMG, and the [b]2100[a]<color style='color:#FFFFFFFF'>Physical DMG</color> they deal is converted to [b]2107[a]<color style='color:#7EC236FF'>Dendro DMG</color>. <br><color style='color:#FFFFFFFF'>After the character uses a Normal Attack:</color> Create a <color style='color:#FFFFFFFF'>Burst Scan</color>.<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>Duration (Rounds)</color>: 2</color>",
+        "Tag": [],
+        "Cost": {}
+    },
+    "117082": {
+        "_id": 117082,
+        "Name": "Burst Scan",
+        "Desc": "<color style='color:#FFFFFFFF'>Before either side chooses their action:</color> If your side has Dendro Core or Bountiful Core, -1 to their <color style='color:#FFFFFFFF'>Usage(s)</color>, and <color style='color:#FFFFFFFF'>Discard</color> 1 card at the top of your deck. After this, deal [b]2107[a]<color style='color:#7EC236FF'>Dendro DMG</color> equal to the Elemental Dice Cost of the card you <color style='color:#FFFFFFFF'>Discard</color> +1.<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>Usage(s)</color>: 1</color> (Can stack. Max 3 stacks)",
         "Tag": [],
         "Cost": {}
     },
@@ -8530,6 +9552,27 @@ var _ref = {
         "_id": 122035,
         "Name": "Surging Shield",
         "Desc": "The character to which this is attached is <color style='color:#FFFFFFFF'>immune to all DMG</color>.<br>This status will provide 2 instances of <color style='color:#80C0FFFF'>Hydro Application</color> (Can be depleted using Elemental Reactions): Once the instances are depleted, this effect will be removed, and the character to which this is attached will be <color style='color:#FFFFFFFF'>unable to use Skills</color> and take 6 <color style='color:#FFFFFFFF'>Piercing DMG</color> in the End Phase.",
+        "Tag": [],
+        "Cost": {}
+    },
+    "122041": {
+        "_id": 122041,
+        "Name": "Deep Devourer's Domain",
+        "Desc": "Your <color style='color:#FFFFFFFF'>Discard</color> or <color style='color:#FFFFFFFF'>Tune</color> cards will be consumed.<br>For every 3 cards consumed, the All-Devouring Narwhal gains 1 extra Max HP. If there are any 2 Cards amongst these that have the same Cost, gain 1 extra Max HP. If any 3 Cards have the same Cost, gain 1 extra Max HP again.",
+        "Tag": [],
+        "Cost": {}
+    },
+    "122042": {
+        "_id": 122042,
+        "Name": "Anomalous Anatomy",
+        "Desc": "Each stack grants 1 Max HP to the <color style='color:#FFFFFFFF'>All-Devouring Narwhal</color>.",
+        "Tag": [],
+        "Cost": {}
+    },
+    "122043": {
+        "_id": 122043,
+        "Name": "Dark Shadow",
+        "Desc": "<color style='color:#FFFFFFFF'>When played:</color> Gain \"Attack Power\" equal to the Cost of the devoured card with the highest Cost, and gain <color style='color:#FFFFFFFF'>Usage(s)</color> based on the number of devoured Cards with said Cost.<br><color style='color:#FFFFFFFF'>End Phase and when you declare the end of your Round:</color> Deals [b]2104[a]<color style='color:#FFACFFFF'>Electro DMG</color> equal to \"Attack Power.\"<br><color style='color:#FFFFFFFF'>When your active character takes DMG:</color> If this card has at least 3 <color style='color:#FFFFFFFF'>Usage(s)</color> remaining, first consume 1 <color style='color:#FFFFFFFF'>Usage(s)</color> to reduce DMG taken by 1. Once the DMG has been finalized, this card's <color style='color:#FFFFFFFF'>Usage(s)</color> -1.",
         "Tag": [],
         "Cost": {}
     },
@@ -8691,6 +9734,21 @@ var _ref = {
         ],
         "Cost": {}
     },
+    "124051": {
+        "_id": 124051,
+        "Name": "Bonecruncher's Energy Block",
+        "Desc": "Randomly <color style='color:#FFFFFFFF'>Discard</color> 1 Card with the highest Cost in your Hand and create 1 Elemental Die of the same Type as your active character. If your active character is a [b]3506[a]Consecrated Beast, gain 1 <color style='color:#FFFFFFFF'>[b]1110[a]Energy</color> instead. (Can play 1 such card per Round)",
+        "Tag": [],
+        "Cost": {},
+        "Ref": 3
+    },
+    "124052": {
+        "_id": 124052,
+        "Name": "Thunderbore Trap",
+        "Desc": "<color style='color:#FFFFFFFF'>After a character on this side of the field uses a Skill:</color> Deals 2 [b]2104[a]<color style='color:#FFACFFFF'>Electro DMG</color> to their team's active character.<br><color style='color:#FFFFFFFF'>Usage(s)</color>: Initial amount equal to the number of <color style='color:#FFFFFFFF'>Bonecruncher's Energy Block</color> discarded when created. (Max 3 stacks)",
+        "Tag": [],
+        "Cost": {}
+    },
     "125011": {
         "_id": 125011,
         "Name": "Shadowsword: Lone Gale",
@@ -8743,7 +9801,38 @@ var _ref = {
     "127011": {
         "_id": 127011,
         "Name": "Radical Vitality",
-        "Desc": "<color style='color:#FFFFFFFF'>After this character deals or takes Elemental DMG:</color> Gain 1 stack of Radical Vitality. (Max 3 stacks)<br><color style='color:#FFFFFFFF'>End Phase:</color> If Radical Vitality stacks reach maximum, they will be cleared and the character will lose all Energy.",
+        "Desc": "<color style='color:#FFFFFFFF'>After this character deals or takes Elemental DMG:</color> Gain 1 stack of <color style='color:#FFFFFFFF'>Radical Vitality</color>. (Max 3 stacks)<br><color style='color:#FFFFFFFF'>End Phase:</color> If <color style='color:#FFFFFFFF'>Radical Vitality</color> stacks reach maximum, they will be cleared and the character will lose all Energy.",
+        "Tag": [],
+        "Cost": {}
+    },
+    "127021": {
+        "_id": 127021,
+        "Name": "Awaken, My Kindred",
+        "Desc": "<color style='color:#FFFFFFFF'>When you play this card or <color style='color:#FFFFFFFF'>Discard</color> this card:</color> Summon 1 independent Proliferated Organism.",
+        "Tag": [],
+        "Cost": {
+            "GCG_COST_DICE_DENDRO": 2
+        },
+        "Ref": 3
+    },
+    "127022": {
+        "_id": 127022,
+        "Name": "Proliferated Organism",
+        "Desc": "<color style='color:#FFFFFFFF'>End Phase:</color> Deal 1 [b]2107[a]<color style='color:#7EC236FF'>Dendro DMG</color>.<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>Usage(s)</color>: 1</color>",
+        "Tag": [],
+        "Cost": {}
+    },
+    "127026": {
+        "_id": 127026,
+        "Name": "Oasis Nourishment",
+        "Desc": "<color style='color:#FFFFFFFF'>When you play Awaken, My Kindred:</color> Spend 1 less Elemental Die.<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>Usage(s)</color>: 1</color> (Up to 3 stacks)",
+        "Tag": [],
+        "Cost": {}
+    },
+    "127027": {
+        "_id": 127027,
+        "Name": "Reignited Heart of Oasis",
+        "Desc": "The attached character deals +3 DMG. <color style='color:#FFFFFFFF'>After the attached character uses a Skill:</color> Remove the <color style='color:#FFFFFFFF'>Oasis Nourishment</color> on your side. Each stack removed heals the attached character for 1 HP.",
         "Tag": [],
         "Cost": {}
     },
@@ -8751,6 +9840,20 @@ var _ref = {
         "_id": 130041,
         "Name": "Seeking Missile",
         "Desc": "<color style='color:#FFFFFFFF'>After a character switch takes place in this play area:</color> Deal 2 [b]2100[a]<color style='color:#FFFFFFFF'>Physical DMG</color> to the character activated.<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>Usage(s)</color>: 2</color>",
+        "Tag": [],
+        "Cost": {}
+    },
+    "130091": {
+        "_id": 130091,
+        "Name": "Energy Boost: Ousia",
+        "Desc": "When the Frame Enhancement: Ousia attached to this character takes effect, they will deal +1 additional DMG.",
+        "Tag": [],
+        "Cost": {}
+    },
+    "130101": {
+        "_id": 130101,
+        "Name": "Energy Boost: Pneuma",
+        "Desc": "When the Frame Repair: Pneuma attached to this character triggers, it will heal +1 HP.",
         "Tag": [],
         "Cost": {}
     },
@@ -8851,6 +9954,13 @@ var _ref = {
         ],
         "Cost": {}
     },
+    "132081": {
+        "_id": 132081,
+        "Name": "Area Alert Mek - Ousia",
+        "Desc": "<color style='color:#FFFFFFFF'>After your opponent plays 3 Action Cards</color>, deal 1 [b]2101[a]<color style='color:#99FFFFFF'>Cryo DMG</color>.<br><color style='color:#FFFFFFFF'>When taking DMG from a character with [b]3505[a]Arkhe: Pneuma:</color> Cancel this effect.",
+        "Tag": [],
+        "Cost": {}
+    },
     "133011": {
         "_id": 133011,
         "Name": "Pyro Shield",
@@ -8947,7 +10057,7 @@ var _ref = {
     "134091": {
         "_id": 134091,
         "Name": "Elemental Devourer",
-        "Desc": "After taking [b]2104[a]<color style='color:#FFACFFFF'>Electro DMG</color>, stack 1 level of Elemental Devourer. (Max 2 levels)<br>When 2 levels of Elemental Devourer have been gained, character deals +1 [b]2104[a]<color style='color:#FFACFFFF'>Electro DMG</color> and takes +2 [b]2104[a]<color style='color:#FFACFFFF'>Electro DMG</color>.",
+        "Desc": "After taking [b]2104[a]<color style='color:#FFACFFFF'>Electro DMG</color>, stack 1 level of <color style='color:#FFFFFFFF'>Elemental Devourer</color>. (Max 2 levels)<br>When 2 levels of <color style='color:#FFFFFFFF'>Elemental Devourer</color> have been gained, character deals +1 [b]2104[a]<color style='color:#FFACFFFF'>Electro DMG</color> and takes +2 [b]2104[a]<color style='color:#FFACFFFF'>Electro DMG</color>.",
         "Tag": [],
         "Cost": {}
     },
@@ -8955,6 +10065,13 @@ var _ref = {
         "_id": 134101,
         "Name": "Thundercall Staff",
         "Desc": "<color style='color:#FFFFFFFF'>After the side of the field that this card is on declares the end of their Round:</color> Deals 1 [b]2104[a]<color style='color:#FFACFFFF'>Electro DMG</color> to the active character on that side.<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>Usage(s)</color>: 2</color>",
+        "Tag": [],
+        "Cost": {}
+    },
+    "134111": {
+        "_id": 134111,
+        "Name": "Area Alert Mek - Pneuma",
+        "Desc": "<color style='color:#FFFFFFFF'>After your opponent plays 3 Action Cards</color>, deal 1 [b]2102[a]<color style='color:#80C0FFFF'>Hydro DMG</color>.<br><color style='color:#FFFFFFFF'>When taking DMG from a character with [b]3504[a]Arkhe: Ousia:</color> Cancel this effect.",
         "Tag": [],
         "Cost": {}
     },
@@ -8989,7 +10106,7 @@ var _ref = {
     "136022": {
         "_id": 136022,
         "Name": "Elemental Devourer",
-        "Desc": "After taking [b]2106[a]<color style='color:#FFE699FF'>Geo DMG</color>, stack 1 level of Elemental Devourer. (Max 2 levels)<br>When 2 levels of Elemental Devourer have been gained, character deals +1 [b]2106[a]<color style='color:#FFE699FF'>Geo DMG</color> and takes +2 [b]2106[a]<color style='color:#FFE699FF'>Geo DMG</color>.",
+        "Desc": "After taking [b]2106[a]<color style='color:#FFE699FF'>Geo DMG</color>, stack 1 level of <color style='color:#FFFFFFFF'>Elemental Devourer</color>. (Max 2 levels)<br>When 2 levels of <color style='color:#FFFFFFFF'>Elemental Devourer</color> have been gained, character deals +1 [b]2106[a]<color style='color:#FFE699FF'>Geo DMG</color> and takes +2 [b]2106[a]<color style='color:#FFE699FF'>Geo DMG</color>.",
         "Tag": [],
         "Cost": {}
     },
@@ -9179,6 +10296,20 @@ var _ref = {
         "Tag": [],
         "Cost": {}
     },
+    "402025": {
+        "_id": 402025,
+        "Name": "Mysterious Weakening",
+        "Desc": "<color style='color:#FFFFFFFF'>When character(s) on this side of the playing field use Skills:</color> They must spend 1 extra Elemental Die.",
+        "Tag": [],
+        "Cost": {}
+    },
+    "402026": {
+        "_id": 402026,
+        "Name": "Mysterious Enervation",
+        "Desc": "<color style='color:#FFFFFFFF'>When character(s) on this side of the playing field use Skills:</color> They must spend 2 extra Elemental Die.",
+        "Tag": [],
+        "Cost": {}
+    },
     "403027": {
         "_id": 403027,
         "Name": "Pneuma Block",
@@ -9263,6 +10394,14 @@ var _keyword = {
     "55": {
         "Name": "<color style='color:#FFFFFFFF'>Stunned</color>",
         "Desc": "<color style='color:#FFFFFFFF'>Character cannot use Skills.</color> (Lasts until the end of this Round)"
+    },
+    "56": {
+        "Name": "<color style='color:#FFFFFFFF'>Discard</color>",
+        "Desc": "Use Action Cards or Character Skill effects to Discard Action Cards from Hand or Deck."
+    },
+    "57": {
+        "Name": "<color style='color:#FFFFFFFF'>Tune</color>",
+        "Desc": "Discard Action Cards from Hand to initiate Elemental Tuning"
     },
     "100": {
         "Name": "[b]2100[a]<color style='color:#FFFFFFFF'>Physical DMG</color>",
@@ -9434,7 +10573,7 @@ var _keyword = {
     },
     "1006": {
         "Name": "<color style='color:#FFFFFFFF'>Aegis of Abyssal Flame</color>",
-        "Desc": "Provide <color style='color:#FFFFFFFF'>2 [b]4007[a]<color style='color:#FFFFFFFF'>Shield</color> points</color> to the character to which this card is attached.<br><color style='color:#FFFFFFFF'>After said [b]4007[a]Shield points are depleted:</color> Deal 1 <color style='color:#FFFFFFFF'>Piercing DMG</color> to all opposing characters."
+        "Desc": "Provide <color style='color:#FFFFFFFF'>2 [b]4007[a]<color style='color:#FFFFFFFF'>Shield</color> points</color> to the character to which this card is attached.<br><color style='color:#FFFFFFFF'>After this [b]4007[a]Shield is depleted:</color> Deal 1 <color style='color:#FFFFFFFF'>Piercing DMG</color> to all opposing characters."
     },
     "1007": {
         "Name": "<color style='color:#FFFFFFFF'>Superlative Superstrength</color>",
@@ -9506,15 +10645,43 @@ var _keyword = {
     },
     "1024": {
         "Name": "<color style='color:#FFFFFFFF'>Pressurized Collapse</color>",
-        "Desc": "<color style='color:#FFFFFFFF'>End Phase: </color>Switch the character to which this is attached to be the Active Character.<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>Usage(s)</color>: 1</color><br>(Only 1 such effect can be on the same side of the playing field)"
+        "Desc": "<color style='color:#FFFFFFFF'>End Phase:</color> Switch the character to which this is attached to be the Active Character.<br><color style='color:#FFFFFFFF'>Usage(s): 1</color><br>(Only 1 such effect can be on the same side of the playing field)"
     },
     "1025": {
         "Name": "<color style='color:#FFFFFFFF'>Distant Storm</color>",
         "Desc": "<color style='color:#FFFFFFFF'>End Phase:</color> Deal 2 <color style='color:#FFFFFFFF'>Piercing DMG</color> to the character to which this is attached.<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>Usage(s)</color>:1</color>"
     },
+    "1026": {
+        "Name": "<color style='color:#FFFFFFFF'>Devouring Desire</color>",
+        "Desc": "For every 3 cards consumed, the All-Devouring Narwhal gains 1 extra Max HP. If these 3 cards cost the same amount of Elemental Dice, gain another 1 extra Max HP."
+    },
+    "1027": {
+        "Name": "<color style='color:#FFFFFFFF'>Starry Semblance</color>",
+        "Desc": "Each stack increases the All-Devouring Narwhal's Max HP by 1."
+    },
     "1028": {
         "Name": "<color style='color:#FFFFFFFF'>Sand and Dreams</color>",
-        "Desc": "<color style='color:#FFFFFFFF'>When you play a [b]3006[a]Talent card or a Character uses a Skill:</color> Spend 3 less Elemental Dice.<br><color style='color:#FFFFFFFF'>Usages: 1</color>"
+        "Desc": "<color style='color:#FFFFFFFF'>When you play a [b]3006[a]Talent card or a Character uses a Skill:</color> Spend 3 less Elemental Die.<br><color style='color:#FFFFFFFF'>Usages: 1</color>"
+    },
+    "1029": {
+        "Name": "<color style='color:#FFFFFFFF'>Revelry</color>",
+        "Desc": "Your side deals +1 DMG.<br><color style='color:#FFFFFFFF'>Usages: 1</color> (Can stack. No stack limit)"
+    },
+    "1030": {
+        "Name": "<color style='color:#FFFFFFFF'>Center of Attention</color>",
+        "Desc": "<color style='color:#FFFFFFFF'>When the character uses a Normal Attack:</color> [b]2100[a]<color style='color:#FFFFFFFF'>Physical DMG</color> dealt by the character is converted to [b]2102[a]<color style='color:#80C0FFFF'>Hydro DMG</color>.If the character is in the [b]3504[a]Ousia state, heal all of your characters on standby for 1 HP. If the character is in the [b]3505[a]Pneuma state, +2 DMG for this instance, but deal 1 <color style='color:#FFFFFFFF'>Piercing DMG</color> to your character who has taken the least DMG.<br><color style='color:#FFFFFFFF'>Usage(s): 1</color>"
+    },
+    "1031": {
+        "Name": "<color style='color:#FFFFFFFF'>Salon Members</color>",
+        "Desc": "<color style='color:#FFFFFFFF'>End Phase:</color> Deal 1 [b]2102[a]<color style='color:#80C0FFFF'>Hydro DMG</color>. If your side has characters with at least 6 HP, deal 1 <color style='color:#FFFFFFFF'>Piercing DMG</color> to your character who has taken the least DMG, and deal another 1 [b]2102[a]<color style='color:#80C0FFFF'>Hydro DMG</color>.<br><color style='color:#FFFFFFFF'>Usages: 2</color> (Can stack. Max 4 stacks)"
+    },
+    "1032": {
+        "Name": "<color style='color:#FFFFFFFF'>Singer of Many Waters</color>",
+        "Desc": "<color style='color:#FFFFFFFF'>End Phase:</color> Heal all your characters for 1 HP. If your side has characters with no more than 5 HP, heal the most injured character for an additional 1 HP.<br><color style='color:#FFFFFFFF'>Usages: 2</color> (Can stack. Max 4 stacks)"
+    },
+    "1033": {
+        "Name": "<color style='color:#FFFFFFFF'>Burst Scan</color>",
+        "Desc": "<color style='color:#FFFFFFFF'>Before either side chooses their action:</color> If your side has Dendro Cores or Bountiful Cores, -1 to their <color style='color:#FFFFFFFF'>Usages</color>, and <color style='color:#FFFFFFFF'>Discard</color> 1 card at the top of your deck. After this, deal [b]2107[a]<color style='color:#7EC236FF'>Dendro DMG</color> equal to the Elemental Dice Cost of the destroyed card +1.<br><color style='color:#FFFFFFFF'>Usage: 1</color> (Can stack. Max 3 stacks)"
     },
     "2001": {
         "Name": "Taroumaru's Savings",
@@ -9527,6 +10694,10 @@ var _keyword = {
     "2003": {
         "Name": "Undersea Treasure",
         "Desc": "Cost: 0[b]1108[a]<br>Heals your active character for 1 HP and creates 1 basic Elemental Die."
+    },
+    "2004": {
+        "Name": "Forbidden Knowledge",
+        "Desc": "Cost: 0[b]1108[a]<br>Cannot use this card in Elemental Tuning, and only one copy of \"Forbidden Knowledge\" can be played each round.<br>Deal 1 Piercing DMG to your opponent's active character and draw 1 card."
     }
 }
 
@@ -9549,6 +10720,7 @@ var _tag = {
     "GCG_TAG_CAMP_MONSTER": "Monster",
     "GCG_TAG_CAMP_KAIRAGI": "Kairagi",
     "GCG_TAG_CAMP_EREMITE": "The Eremites",
+    "506": "Consecrated Beast",
     "GCG_TAG_WEAPON_NONE": "Other Weapons",
     "GCG_TAG_WEAPON_CATALYST": "Catalyst",
     "GCG_TAG_WEAPON_BOW": "Bow",

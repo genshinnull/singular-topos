@@ -66,7 +66,7 @@ var _AvatarFetterConfig_ = {
             },
             {
                 "Title": "Chat: Creative Writing",
-                "Content": "Traveling to other worlds is all that anyone seems to be writing about these days. Huh, goodness knows what they find so disappointing about their own world.",
+                "Content": "Traveling to other worlds is all that anyone seems be writing about these days. Huh, goodness knows what they find so disappointing about their own world.",
                 "Tips": []
             },
             {

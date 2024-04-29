@@ -133,14 +133,14 @@ var _AvatarFetterConfig_ = {
                 "Title": "우리에 대해 · 무기",
                 "Content": "난 강철 발톱과 번개의 이빨을 가지고 있어. 내가 널 지켜줄게",
                 "Tips": [
-                    "호감도 Lv.6 달성 후 개방"
+                    "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
                 "Title": "「신의 눈」에 대해…",
                 "Content": "「신의 눈」, 사부가 도와줬어. 번개야 싸우자. 「루피카」를 지켜",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방"
+                    "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
@@ -157,58 +157,58 @@ var _AvatarFetterConfig_ = {
                 "Title": "리사에 대해…",
                 "Content": "사부의 번개, 하늘이 어두워질 거야. 엄청 무섭고 엄청 쎄",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방",
-                    "「루피카의 의미」 스토리 클리어"
+                    "Unlocks at Friendship Lv. 4",
+                    "Complete \"The Meaning of Lupical\""
                 ]
             },
             {
                 "Title": "바바라에 대해…",
                 "Content": "바바라는 반짝반짝 빛나는 소녀야. 엄청 착해",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방"
+                    "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
                 "Title": "다이루크에 대해…",
                 "Content": "다이루크는 빨갛고 까맣고… 그리고 차갑고 뜨거워",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방"
+                    "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
                 "Title": "벤티에 대해…",
                 "Content": "시가… 음 몰라. 잘 모르지만 「루피카」 좋아해",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방"
+                    "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
                 "Title": "베넷에 대해…",
                 "Content": "베넷, 말이 많아. 그와 함께라면 배불리 먹을 수 없어",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방"
+                    "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
                 "Title": "클레에 대해…",
                 "Content": "클레, 친구! 친구지만 골치 아파",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방",
-                    "「루피카의 의미」 스토리 클리어"
+                    "Unlocks at Friendship Lv. 4",
+                    "Complete \"The Meaning of Lupical\""
                 ]
             },
             {
                 "Title": "바르카에 대해 · 낯섦",
                 "Content": "바르카? 몰라…",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방"
+                    "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
                 "Title": "바르카에 대해 · 추억",
                 "Content": "아… 바르카는 이름이야. 그 남자는 숭고하고 위대해. 레이저라는 이름, 강철 발톱, 그가 줬어. 음… 그 사람이 보고 싶어",
                 "Tips": [
-                    "호감도 Lv.6 달성 후 개방"
+                    "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
@@ -220,28 +220,28 @@ var _AvatarFetterConfig_ = {
                 "Title": "레이저에 대해 알기 · 두 번째",
                 "Content": "넌 강해. 늑대처럼! 너랑 사냥하면 수확이 많아서 좋아",
                 "Tips": [
-                    "호감도 Lv.3 달성 후 개방"
+                    "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
                 "Title": "레이저에 대해 알기 · 세 번째",
                 "Content": "루피카는 「늑대의 집」이… 아냐! 「늑대의 가족」. 내 루피카는 숲속에 있어. 그들은 날 지켜주면서 나한테 루피카라고 했어",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방"
+                    "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
                 "Title": "레이저에 대해 알기 · 네 번째",
                 "Content": "난 루피카밖에 없어.<br>하지만 루피카라고 해도 난 다리가 2개밖에 없어서 진짜 늑대가 될 수 없어. 때때로 마음이 괴로워…",
                 "Tips": [
-                    "호감도 Lv.5 달성 후 개방"
+                    "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
                 "Title": "레이저에 대해 알기 · 다섯 번째",
                 "Content": "너랑 같이 달리면 즐거워. 너랑 같이 사냥하면 즐거워. 너랑 같이 있으면, 내가 늑대이든, 사람이든, 전혀 상관없어.<br>넌 내 친구, 넌 내 「루피카」야. 너도 즐거우면 좋겠어",
                 "Tips": [
-                    "호감도 Lv.6 달성 후 개방"
+                    "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
@@ -288,28 +288,28 @@ var _AvatarFetterConfig_ = {
                 "Title": "돌파의 느낌 · 기",
                 "Content": "팔뚝이 더 두꺼워졌네…?",
                 "Tips": [
-                    "돌파 Lv.「1」 달성 후 개방"
+                    "Unlocks at ascension phase 1"
                 ]
             },
             {
                 "Title": "돌파의 느낌 · 승",
                 "Content": "발톱과 이빨을 갈고 더 강해져야 해!",
                 "Tips": [
-                    "돌파 Lv.「2」 달성 후 개방"
+                    "Unlocks at ascension phase 2"
                 ]
             },
             {
                 "Title": "돌파의 느낌 · 전",
                 "Content": "달리고, 사냥. 부족해, 안 돼! 난 더 강해져야 해",
                 "Tips": [
-                    "돌파 Lv.「4」 달성 후 개방"
+                    "Unlocks at ascension phase 4"
                 ]
             },
             {
                 "Title": "돌파의 느낌 · 결",
                 "Content": "이빨, 발톱, 다리. 더 강하고 힘이 있어야 널 지켜!",
                 "Tips": [
-                    "돌파 Lv.「6」 달성 후 개방"
+                    "Unlocks at ascension phase 6"
                 ]
             },
             {

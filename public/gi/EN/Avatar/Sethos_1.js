@@ -1,0 +1,788 @@
+// Auto Generated
+
+var _AvatarDataConfig_ = {
+    "Sethos": {}
+}
+
+var _AvatarSkillPConfig_ = {
+    "Sethos": {
+        "Ver": {
+            "1": {
+                "BattleSkills": [
+                    {
+                        "Name": "Normal Attack: Royal Reed Bowmanship",
+                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 3 consecutive shots with a bow.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Performs a more precise <color style='color:#FFD780;'>Aimed Shot</color> with increased DMG.<br>While aiming, the power of Electro will accumulate on the arrowhead before the arrow is fired. Has different effects based on how long the energy has been charged:<br> · Charge Level 1: Fires off an arrow carrying the power of lightning that deals <color style='color:#FFACFF;'>Electro DMG</color>.<br> · Charge Level 2: Fires off a <color style='color:#FFD780;'>Shadowpiercing Shot</color> which can pierce enemies, dealing <color style='color:#FFACFF;'>Electro DMG</color> to enemies along its path. After the Shadowpiercing Shot is fully charged, Sethos cannot move around.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Fires off a shower of arrows in mid-air before falling and striking the ground, dealing AoE DMG upon impact.",
+                        "Num": 1,
+                        "Lock": 15.0,
+                        "Icon": "Skill_A_02",
+                        "ParamDesc": [
+                            {
+                                "Desc": "1-Hit DMG",
+                                "ParamLevelList": [
+                                    "52.614%",
+                                    "56.897%",
+                                    "61.179%",
+                                    "67.297%",
+                                    "71.579%",
+                                    "76.474%",
+                                    "83.203%",
+                                    "89.933%",
+                                    "96.663%",
+                                    "104.004%",
+                                    "111.346%",
+                                    "118.687%",
+                                    "126.029%",
+                                    "133.37%",
+                                    "140.712%"
+                                ]
+                            },
+                            {
+                                "Desc": "2-Hit DMG",
+                                "ParamLevelList": [
+                                    "23.796%+26.608%",
+                                    "25.733%+28.774%",
+                                    "27.67%+30.94%",
+                                    "30.437%+34.034%",
+                                    "32.374%+36.2%",
+                                    "34.587%+38.675%",
+                                    "37.631%+42.078%",
+                                    "40.675%+45.482%",
+                                    "43.719%+48.885%",
+                                    "47.039%+52.598%",
+                                    "50.359%+56.311%",
+                                    "53.68%+60.024%",
+                                    "57.0%+63.736%",
+                                    "60.321%+67.449%",
+                                    "63.641%+71.162%"
+                                ]
+                            },
+                            {
+                                "Desc": "3-Hit DMG",
+                                "ParamLevelList": [
+                                    "73.987%",
+                                    "80.0%",
+                                    "86.031%",
+                                    "94.634%",
+                                    "100.656%",
+                                    "107.539%",
+                                    "117.002%",
+                                    "126.466%",
+                                    "135.929%",
+                                    "146.253%",
+                                    "156.576%",
+                                    "166.9%",
+                                    "177.224%",
+                                    "187.548%",
+                                    "197.871%"
+                                ]
+                            },
+                            {
+                                "Desc": "Aimed Shot",
+                                "ParamLevelList": [
+                                    "43.86%",
+                                    "47.43%",
+                                    "51.0%",
+                                    "56.1%",
+                                    "59.67%",
+                                    "63.75%",
+                                    "69.36%",
+                                    "74.97%",
+                                    "80.58%",
+                                    "86.7%",
+                                    "92.82%",
+                                    "98.94%",
+                                    "105.06%",
+                                    "111.18%",
+                                    "117.3%"
+                                ]
+                            },
+                            {
+                                "Desc": "Aimed Shot Charge Level 1",
+                                "ParamLevelList": [
+                                    "124.0%",
+                                    "133.3%",
+                                    "142.6%",
+                                    "155.0%",
+                                    "164.3%",
+                                    "173.6%",
+                                    "186.0%",
+                                    "198.4%",
+                                    "210.8%",
+                                    "223.2%",
+                                    "235.6%",
+                                    "248.0%",
+                                    "263.5%",
+                                    "279.0%",
+                                    "294.5%"
+                                ]
+                            },
+                            {
+                                "Desc": "Shadowpiercing Shot DMG",
+                                "ParamLevelList": [
+                                    "140.0% ATK+134.56% Elemental Mastery",
+                                    "150.5% ATK+144.652% Elemental Mastery",
+                                    "161.0% ATK+154.744% Elemental Mastery",
+                                    "175.0% ATK+168.2% Elemental Mastery",
+                                    "185.5% ATK+178.292% Elemental Mastery",
+                                    "196.0% ATK+188.384% Elemental Mastery",
+                                    "210.0% ATK+201.84% Elemental Mastery",
+                                    "224.0% ATK+215.296% Elemental Mastery",
+                                    "238.0% ATK+228.752% Elemental Mastery",
+                                    "252.0% ATK+242.208% Elemental Mastery",
+                                    "266.0% ATK+255.664% Elemental Mastery",
+                                    "280.0% ATK+269.12% Elemental Mastery",
+                                    "297.5% ATK+285.94% Elemental Mastery",
+                                    "315.0% ATK+302.76% Elemental Mastery",
+                                    "332.5% ATK+319.58% Elemental Mastery"
+                                ]
+                            },
+                            {
+                                "Desc": "Plunge DMG",
+                                "ParamLevelList": [
+                                    "56.829%",
+                                    "61.454%",
+                                    "66.08%",
+                                    "72.688%",
+                                    "77.314%",
+                                    "82.6%",
+                                    "89.869%",
+                                    "97.138%",
+                                    "104.406%",
+                                    "112.336%",
+                                    "120.266%",
+                                    "128.195%",
+                                    "136.125%",
+                                    "144.054%",
+                                    "151.984%"
+                                ]
+                            },
+                            {
+                                "Desc": "Low/High Plunge DMG",
+                                "ParamLevelList": [
+                                    "113.634%/141.934%",
+                                    "122.883%/153.487%",
+                                    "132.132%/165.04%",
+                                    "145.345%/181.544%",
+                                    "154.594%/193.097%",
+                                    "165.165%/206.3%",
+                                    "179.7%/224.454%",
+                                    "194.234%/242.609%",
+                                    "208.769%/260.763%",
+                                    "224.624%/280.568%",
+                                    "240.48%/300.373%",
+                                    "256.336%/320.178%",
+                                    "272.192%/339.982%",
+                                    "288.048%/359.787%",
+                                    "303.904%/379.592%"
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "Name": "Ancient Rite: Thunderous Roar of Sand",
+                        "Desc": "Gathers the might of thunder, dealing <color style='color:#FFACFF;'>AoE Electro DMG</color> to enemies in front and quickly retreating. If this attack triggers Electro-Charged, Superconduct, Overloaded, Quicken, Aggravate, Hyperbloom, or Electro Swirl reactions, Sethos recovers a certain amount of Elemental Energy.<br><br><i>\"The God indwelt Priest, the Magi who turned pits to springs, the singers of the sea of sand still spread their stories... But I know those are not legends, for they are our ancestors.\"</i>",
+                        "Num": 1,
+                        "Lock": 8.0,
+                        "Icon": "Skill_S_Sethos_01",
+                        "ParamDesc": [
+                            {
+                                "Desc": "Skill DMG",
+                                "ParamLevelList": [
+                                    "115.6%",
+                                    "124.27%",
+                                    "132.94%",
+                                    "144.5%",
+                                    "153.17%",
+                                    "161.84%",
+                                    "173.4%",
+                                    "184.96%",
+                                    "196.52%",
+                                    "208.08%",
+                                    "219.64%",
+                                    "231.2%",
+                                    "245.65%",
+                                    "260.1%",
+                                    "274.55%"
+                                ]
+                            },
+                            {
+                                "Desc": "Energy Regeneration",
+                                "ParamLevelList": [
+                                    "12.0",
+                                    "12.0",
+                                    "12.0",
+                                    "12.0",
+                                    "12.0",
+                                    "12.0",
+                                    "12.0",
+                                    "12.0",
+                                    "12.0",
+                                    "12.0",
+                                    "12.0",
+                                    "12.0",
+                                    "12.0",
+                                    "12.0",
+                                    "12.0"
+                                ]
+                            },
+                            {
+                                "Desc": "CD",
+                                "ParamLevelList": [
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s"
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "Name": "Secret Rite: Twilight Shadowpiercer",
+                        "Desc": "Perform a secret rite, entering the \"Twilight Meditation\" state, during which Sethos's normal attacks will be converted into enemy-piercing <color style='color:#FFD780;'>Dusk Bolts</color>: Deal <color style='color:#FFACFF;'>Electro DMG</color> to opponents in its path, with DMG increased based on Sethos's Elemental Mastery.<br>DMG dealt by Dusk Bolts is considered Charged Attack DMG.<br><br><i>The archives of the Temple of Silence preserve many tomes left behind by Akhtamun, from the era of King Deshret. Many secret rituals of great power are recorded within, but even among the Temple of Silence, very few could master them.</i>",
+                        "Num": 1,
+                        "Lock": 15.0,
+                        "Icon": "Skill_E_Sethos_01",
+                        "ParamDesc": [
+                            {
+                                "Desc": "Dusk Bolt DMG Increase",
+                                "ParamLevelList": [
+                                    "170.56% Elemental Mastery",
+                                    "183.352% Elemental Mastery",
+                                    "196.144% Elemental Mastery",
+                                    "213.2% Elemental Mastery",
+                                    "225.992% Elemental Mastery",
+                                    "238.784% Elemental Mastery",
+                                    "255.84% Elemental Mastery",
+                                    "272.896% Elemental Mastery",
+                                    "289.952% Elemental Mastery",
+                                    "307.008% Elemental Mastery",
+                                    "324.064% Elemental Mastery",
+                                    "341.12% Elemental Mastery",
+                                    "362.44% Elemental Mastery",
+                                    "383.76% Elemental Mastery",
+                                    "405.08% Elemental Mastery"
+                                ]
+                            },
+                            {
+                                "Desc": "Twilight Meditation Duration",
+                                "ParamLevelList": [
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s"
+                                ]
+                            },
+                            {
+                                "Desc": "CD",
+                                "ParamLevelList": [
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s"
+                                ]
+                            },
+                            {
+                                "Desc": "Energy Cost",
+                                "ParamLevelList": [
+                                    "60.0",
+                                    "60.0",
+                                    "60.0",
+                                    "60.0",
+                                    "60.0",
+                                    "60.0",
+                                    "60.0",
+                                    "60.0",
+                                    "60.0",
+                                    "60.0",
+                                    "60.0",
+                                    "60.0",
+                                    "60.0",
+                                    "60.0",
+                                    "60.0"
+                                ]
+                            }
+                        ]
+                    }
+                ],
+                "PassiveSkills": [
+                    {
+                        "Name": "Black Kite's Enigma",
+                        "Desc": "When Aiming, the charging time is decreased by 0.285s based on each point of Sethos's current Elemental Energy that is not over 20. Charging time can be reduced to a minimum of 0.3s through this method. If a <color style='color:#FFD780;'>Shadowpiercing Shot</color> is fired, consume the corresponding amount of Elemental Energy; if it is a Charge Level 1 shot, then consume 50% of the corresponding amount of Elemental Energy.",
+                        "Icon": "UI_Talent_S_Sethos_05"
+                    },
+                    {
+                        "Name": "The Sand King's Boon",
+                        "Desc": "Every 15s, Sethos gains the \"Scorching Sandshade\" effect, increasing the DMG dealt by <color style='color:#FFD780;'>Shadowpiercing Shots</color> by 600% of Sethos's Elemental Mastery.<br>The Scorching Sandshade effect lasts for up to 5s, and will be removed after 4 Shadowpiercing Shots strike opponents. When the first Shadowpiercing Shot affected by Scorching Sandshade hits an opponent, the timer for Scorching Sandshade's expiration will be reset.",
+                        "Icon": "UI_Talent_S_Sethos_06"
+                    },
+                    {
+                        "Name": "Reflected Revelation",
+                        "Desc": "Displays the location of nearby <color style='color:#FFD780;'>resources unique to Sumeru</color> on the mini-map.",
+                        "Icon": "UI_Talent_S_Tighnari_07"
+                    }
+                ],
+                "Constellations": [
+                    {
+                        "Level": 1,
+                        "Name": "Spiritual Song of the Sealed Shrine",
+                        "Desc": "The CRIT Rate of <color style='color:#FFD780;'>Shadowpiercing Shot</color> is increased by 15%.",
+                        "Icon": "UI_Talent_S_Sethos_01"
+                    },
+                    {
+                        "Level": 2,
+                        "Name": "Papyrus Scripture of Silent Secrets",
+                        "Desc": "When the following conditions are met, Sethos gains a 15% <color style='color:#FFACFF;'>Electro DMG Bonus</color> for 10s (may stack up to 2 times, counted independently):<br> · Regaining Elemental Energy via <color style='color:#FFD780;'>Ancient Rite: Thunderous Roar of Sand</color>;<br> · Using <color style='color:#FFD780;'>Secret Rite: Twilight Shadowpiercer</color>;<br> · Consuming Elemental Energy through the Talent Black Kite's Enigma. You must first unlock the Passive Talent \"Black Kite's Enigma.\"",
+                        "Icon": "UI_Talent_S_Sethos_02"
+                    },
+                    {
+                        "Level": 3,
+                        "Name": "Rising Lunar Sage's Ode",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Normal Attack: Royal Reed Bowmanship</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Icon": "UI_Talent_U_Sethos_01"
+                    },
+                    {
+                        "Level": 4,
+                        "Name": "Collection of Benevolent Feathers",
+                        "Desc": "When <color style='color:#FFD780;'>Shadowpiercing Shot</color> or <color style='color:#FFD780;'>Dusk Bolt</color> strike 2 or more opponents, all nearby party members gain 80 Elemental Mastery for 10s.",
+                        "Icon": "UI_Talent_S_Sethos_03"
+                    },
+                    {
+                        "Level": 5,
+                        "Name": "Record of the Desolate God's Burning Sands",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Secret Rite: Twilight Shadowpiercer</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Icon": "UI_Talent_U_Sethos_02"
+                    },
+                    {
+                        "Level": 6,
+                        "Name": "Tome of the Temple of the Roaming Sun",
+                        "Desc": "After <color style='color:#FFD780;'>Shadowpiercing Shot</color> strikes an opponent, the Elemental Energy consumed by the Passive Talent Black Kite's Enigma will be returned. This effect can be triggered up to once every 15s. You must first unlock the Passive Talent \"Black Kite's Enigma.\"",
+                        "Icon": "UI_Talent_S_Sethos_04"
+                    }
+                ]
+            },
+            "2": {
+                "BattleSkills": [
+                    {
+                        "Name": "Normal Attack: Royal Reed Bowmanship",
+                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 3 consecutive shots with a bow.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Performs a more precise <color style='color:#FFD780;'>Aimed Shot</color> with increased DMG.<br>While aiming, the power of Electro will accumulate on the arrowhead before the arrow is fired. Has different effects based on how long the energy has been charged:<br> · Charge Level 1: Fires off an arrow carrying the power of lightning that deals <color style='color:#FFACFF;'>Electro DMG</color>.<br> · Charge Level 2: Fires off a <color style='color:#FFD780;'>Shadowpiercing Shot</color> which can pierce enemies, dealing <color style='color:#FFACFF;'>Electro DMG</color> to enemies along its path. After the Shadowpiercing Shot is fully charged, Sethos cannot move around.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Fires off a shower of arrows in mid-air before falling and striking the ground, dealing AoE DMG upon impact.",
+                        "Num": 1,
+                        "Lock": 15.0,
+                        "Icon": "Skill_A_02",
+                        "ParamDesc": [
+                            {
+                                "Desc": "1-Hit DMG",
+                                "ParamLevelList": [
+                                    "52.614%",
+                                    "56.897%",
+                                    "61.179%",
+                                    "67.297%",
+                                    "71.579%",
+                                    "76.474%",
+                                    "83.203%",
+                                    "89.933%",
+                                    "96.663%",
+                                    "104.004%",
+                                    "111.346%",
+                                    "118.687%",
+                                    "126.029%",
+                                    "133.37%",
+                                    "140.712%"
+                                ]
+                            },
+                            {
+                                "Desc": "2-Hit DMG",
+                                "ParamLevelList": [
+                                    "23.796%+26.608%",
+                                    "25.733%+28.774%",
+                                    "27.67%+30.94%",
+                                    "30.437%+34.034%",
+                                    "32.374%+36.2%",
+                                    "34.587%+38.675%",
+                                    "37.631%+42.078%",
+                                    "40.675%+45.482%",
+                                    "43.719%+48.885%",
+                                    "47.039%+52.598%",
+                                    "50.359%+56.311%",
+                                    "53.68%+60.024%",
+                                    "57.0%+63.736%",
+                                    "60.321%+67.449%",
+                                    "63.641%+71.162%"
+                                ]
+                            },
+                            {
+                                "Desc": "3-Hit DMG",
+                                "ParamLevelList": [
+                                    "73.987%",
+                                    "80.0%",
+                                    "86.031%",
+                                    "94.634%",
+                                    "100.656%",
+                                    "107.539%",
+                                    "117.002%",
+                                    "126.466%",
+                                    "135.929%",
+                                    "146.253%",
+                                    "156.576%",
+                                    "166.9%",
+                                    "177.224%",
+                                    "187.548%",
+                                    "197.871%"
+                                ]
+                            },
+                            {
+                                "Desc": "Aimed Shot",
+                                "ParamLevelList": [
+                                    "43.86%",
+                                    "47.43%",
+                                    "51.0%",
+                                    "56.1%",
+                                    "59.67%",
+                                    "63.75%",
+                                    "69.36%",
+                                    "74.97%",
+                                    "80.58%",
+                                    "86.7%",
+                                    "92.82%",
+                                    "98.94%",
+                                    "105.06%",
+                                    "111.18%",
+                                    "117.3%"
+                                ]
+                            },
+                            {
+                                "Desc": "Aimed Shot Charge Level 1",
+                                "ParamLevelList": [
+                                    "124.0%",
+                                    "133.3%",
+                                    "142.6%",
+                                    "155.0%",
+                                    "164.3%",
+                                    "173.6%",
+                                    "186.0%",
+                                    "198.4%",
+                                    "210.8%",
+                                    "223.2%",
+                                    "235.6%",
+                                    "248.0%",
+                                    "263.5%",
+                                    "279.0%",
+                                    "294.5%"
+                                ]
+                            },
+                            {
+                                "Desc": "Shadowpiercing Shot DMG",
+                                "ParamLevelList": [
+                                    "140.0% ATK+134.56% Elemental Mastery",
+                                    "150.5% ATK+144.652% Elemental Mastery",
+                                    "161.0% ATK+154.744% Elemental Mastery",
+                                    "175.0% ATK+168.2% Elemental Mastery",
+                                    "185.5% ATK+178.292% Elemental Mastery",
+                                    "196.0% ATK+188.384% Elemental Mastery",
+                                    "210.0% ATK+201.84% Elemental Mastery",
+                                    "224.0% ATK+215.296% Elemental Mastery",
+                                    "238.0% ATK+228.752% Elemental Mastery",
+                                    "252.0% ATK+242.208% Elemental Mastery",
+                                    "266.0% ATK+255.664% Elemental Mastery",
+                                    "280.0% ATK+269.12% Elemental Mastery",
+                                    "297.5% ATK+285.94% Elemental Mastery",
+                                    "315.0% ATK+302.76% Elemental Mastery",
+                                    "332.5% ATK+319.58% Elemental Mastery"
+                                ]
+                            },
+                            {
+                                "Desc": "Plunge DMG",
+                                "ParamLevelList": [
+                                    "56.829%",
+                                    "61.454%",
+                                    "66.08%",
+                                    "72.688%",
+                                    "77.314%",
+                                    "82.6%",
+                                    "89.869%",
+                                    "97.138%",
+                                    "104.406%",
+                                    "112.336%",
+                                    "120.266%",
+                                    "128.195%",
+                                    "136.125%",
+                                    "144.054%",
+                                    "151.984%"
+                                ]
+                            },
+                            {
+                                "Desc": "Low/High Plunge DMG",
+                                "ParamLevelList": [
+                                    "113.634%/141.934%",
+                                    "122.883%/153.487%",
+                                    "132.132%/165.04%",
+                                    "145.345%/181.544%",
+                                    "154.594%/193.097%",
+                                    "165.165%/206.3%",
+                                    "179.7%/224.454%",
+                                    "194.234%/242.609%",
+                                    "208.769%/260.763%",
+                                    "224.624%/280.568%",
+                                    "240.48%/300.373%",
+                                    "256.336%/320.178%",
+                                    "272.192%/339.982%",
+                                    "288.048%/359.787%",
+                                    "303.904%/379.592%"
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "Name": "Ancient Rite: The Thundering Sands",
+                        "Desc": "Gathers the might of thunder, dealing <color style='color:#FFACFF;'>AoE Electro DMG</color> to enemies in front and quickly retreating. If this attack triggers Electro-Charged, Superconduct, Overloaded, Quicken, Aggravate, Hyperbloom, or Electro Swirl reactions, Sethos recovers a certain amount of Elemental Energy.<br><br><i>\"The God indwelt Priest, the Magi who turned pits to springs, the singers of the sea of sand still spread their stories... But I know those are not legends, for they are our ancestors.\"</i>",
+                        "Num": 1,
+                        "Lock": 8.0,
+                        "Icon": "Skill_S_Sethos_01",
+                        "ParamDesc": [
+                            {
+                                "Desc": "Skill DMG",
+                                "ParamLevelList": [
+                                    "115.6%",
+                                    "124.27%",
+                                    "132.94%",
+                                    "144.5%",
+                                    "153.17%",
+                                    "161.84%",
+                                    "173.4%",
+                                    "184.96%",
+                                    "196.52%",
+                                    "208.08%",
+                                    "219.64%",
+                                    "231.2%",
+                                    "245.65%",
+                                    "260.1%",
+                                    "274.55%"
+                                ]
+                            },
+                            {
+                                "Desc": "Energy Regeneration",
+                                "ParamLevelList": [
+                                    "12.0",
+                                    "12.0",
+                                    "12.0",
+                                    "12.0",
+                                    "12.0",
+                                    "12.0",
+                                    "12.0",
+                                    "12.0",
+                                    "12.0",
+                                    "12.0",
+                                    "12.0",
+                                    "12.0",
+                                    "12.0",
+                                    "12.0",
+                                    "12.0"
+                                ]
+                            },
+                            {
+                                "Desc": "CD",
+                                "ParamLevelList": [
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s"
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "Name": "Secret Rite: Twilight Shadowpiercer",
+                        "Desc": "Perform a secret rite, entering the \"Twilight Meditation\" state, during which Sethos's Normal Attacks will be converted into enemy-piercing <color style='color:#FFD780;'>Dusk Bolts</color>: Deal <color style='color:#FFACFF;'>Electro DMG</color> to opponents in its path, with DMG increased based on Sethos's Elemental Mastery.<br>DMG dealt by Dusk Bolts is considered Charged Attack DMG.<br>This effect will be canceled when Sethos leaves the field.<br><br><i>The archives of the Temple of Silence preserve many tomes left behind by Akhtamun, from the era of King Deshret. Many secret rituals of great power are recorded within, but even among the Temple of Silence, very few could master them.</i>",
+                        "Num": 1,
+                        "Lock": 15.0,
+                        "Icon": "Skill_E_Sethos_01",
+                        "ParamDesc": [
+                            {
+                                "Desc": "Dusk Bolt DMG Increase",
+                                "ParamLevelList": [
+                                    "170.56% Elemental Mastery",
+                                    "183.352% Elemental Mastery",
+                                    "196.144% Elemental Mastery",
+                                    "213.2% Elemental Mastery",
+                                    "225.992% Elemental Mastery",
+                                    "238.784% Elemental Mastery",
+                                    "255.84% Elemental Mastery",
+                                    "272.896% Elemental Mastery",
+                                    "289.952% Elemental Mastery",
+                                    "307.008% Elemental Mastery",
+                                    "324.064% Elemental Mastery",
+                                    "341.12% Elemental Mastery",
+                                    "362.44% Elemental Mastery",
+                                    "383.76% Elemental Mastery",
+                                    "405.08% Elemental Mastery"
+                                ]
+                            },
+                            {
+                                "Desc": "Twilight Meditation Duration",
+                                "ParamLevelList": [
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s"
+                                ]
+                            },
+                            {
+                                "Desc": "CD",
+                                "ParamLevelList": [
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s"
+                                ]
+                            },
+                            {
+                                "Desc": "Energy Cost",
+                                "ParamLevelList": [
+                                    "60.0",
+                                    "60.0",
+                                    "60.0",
+                                    "60.0",
+                                    "60.0",
+                                    "60.0",
+                                    "60.0",
+                                    "60.0",
+                                    "60.0",
+                                    "60.0",
+                                    "60.0",
+                                    "60.0",
+                                    "60.0",
+                                    "60.0",
+                                    "60.0"
+                                ]
+                            }
+                        ]
+                    }
+                ],
+                "PassiveSkills": [
+                    {
+                        "Name": "Black Kite's Enigma",
+                        "Desc": "When Aiming, the charging time is decreased by 0.285s based on each point of Sethos's current Elemental Energy that is not over 20. Charging time can be reduced to a minimum of 0.3s through this method. If a <color style='color:#FFD780;'>Shadowpiercing Shot</color> is fired, consume the corresponding amount of Elemental Energy; if it is a Charge Level 1 shot, then consume 50% of the corresponding amount of Elemental Energy.",
+                        "Icon": "UI_Talent_S_Sethos_05"
+                    },
+                    {
+                        "Name": "The Sand King's Boon",
+                        "Desc": "Every 15s, Sethos gains the \"Scorching Sandshade\" effect, increasing the DMG dealt by <color style='color:#FFD780;'>Shadowpiercing Shots</color> by 600% of Sethos's Elemental Mastery.<br>The Scorching Sandshade effect lasts for up to 5s, and will be removed after 4 Shadowpiercing Shots strike opponents. When the first Shadowpiercing Shot affected by Scorching Sandshade hits an opponent, the timer for Scorching Sandshade's expiration will be reset.",
+                        "Icon": "UI_Talent_S_Sethos_06"
+                    },
+                    {
+                        "Name": "Reflected Revelation",
+                        "Desc": "Displays the location of nearby <color style='color:#FFD780;'>resources unique to Sumeru</color> on the mini-map.",
+                        "Icon": "UI_Talent_S_Tighnari_07"
+                    }
+                ],
+                "Constellations": [
+                    {
+                        "Level": 1,
+                        "Name": "Sealed Shrine's Spiritsong",
+                        "Desc": "The CRIT Rate of <color style='color:#FFD780;'>Shadowpiercing Shot</color> is increased by 15%.",
+                        "Icon": "UI_Talent_S_Sethos_01"
+                    },
+                    {
+                        "Level": 2,
+                        "Name": "Papyrus Scripture of Silent Secrets",
+                        "Desc": "When the following conditions are met, Sethos gains a 15% <color style='color:#FFACFF;'>Electro DMG Bonus</color> for 10s (may stack up to 2 times, counted independently):<br> · Regaining Elemental Energy via <color style='color:#FFD780;'>Ancient Rite: The Thundering Sands</color>;<br> · Using <color style='color:#FFD780;'>Secret Rite: Twilight Shadowpiercer</color>;<br> · Consuming Elemental Energy through the Passive Talent \"Black Kite's Enigma.\" You must first unlock \"Black Kite's Enigma.\"",
+                        "Icon": "UI_Talent_S_Sethos_02"
+                    },
+                    {
+                        "Level": 3,
+                        "Name": "Ode to the Moonrise Sage",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Normal Attack: Royal Reed Bowmanship</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Icon": "UI_Talent_U_Sethos_01"
+                    },
+                    {
+                        "Level": 4,
+                        "Name": "Beneficent Plumage",
+                        "Desc": "When <color style='color:#FFD780;'>Shadowpiercing Shot</color> or <color style='color:#FFD780;'>Dusk Bolt</color> strike 2 or more opponents, all nearby party members gain 80 Elemental Mastery for 10s.",
+                        "Icon": "UI_Talent_S_Sethos_03"
+                    },
+                    {
+                        "Level": 5,
+                        "Name": "Record of the Desolate God's Burning Sands",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Secret Rite: Twilight Shadowpiercer</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Icon": "UI_Talent_U_Sethos_02"
+                    },
+                    {
+                        "Level": 6,
+                        "Name": "Tome of the Sojourning Sun Temple",
+                        "Desc": "After <color style='color:#FFD780;'>Shadowpiercing Shot</color> strikes an opponent, the Elemental Energy consumed by the Passive Talent \"Black Kite's Enigma\" will be returned. This effect can be triggered up to once every 15s. You must first unlock the Passive Talent \"Black Kite's Enigma.\"",
+                        "Icon": "UI_Talent_S_Sethos_04"
+                    }
+                ]
+            }
+        }
+    }
+}
+
+var _AvatarAttackConfig_ = {
+    "Sethos": {}
+}

@@ -2,6 +2,637 @@
 
 var _tut_1 = [
     {
+        "_id": 13373,
+        "N": "Imaginarium Theater: Thespian Trove",
+        "S": "Gameplay Tutorial",
+        "T": [
+            {
+                "I": "UI_RoleCombat_PoseShop",
+                "D": "The Thespian Tricks available from the Thespian Trove will be reset along with each new season of the Imaginarium Theater.<br>After exchanging for Thespian Tricks, you can use them on the corresponding character's photo page."
+            }
+        ],
+        "Y": 4,
+        "V": "4.7"
+    },
+    {
+        "_id": 13378,
+        "N": "",
+        "S": "",
+        "T": [
+            {
+                "I": "UI_RoleCombat_BasicRule04",
+                "D": "After completing Performance Challenges in the \"Imaginarium Theater,\" you can select a wide variety of rewards. Clearing the Performance Challenge in at least @3# will unlock Wolfy's \"Thespian Trove.\" There, you can exchange Toy Medals for Thespian Tricks."
+            }
+        ],
+        "Y": 4,
+        "V": "4.7"
+    },
+    {
+        "_id": 13345,
+        "N": "Imaginarium Theater: Party Setup",
+        "S": "Gameplay Tutorial",
+        "T": [
+            {
+                "I": "UI_RoleCombat_BattleRule01",
+                "D": "As the challenge proceeds, you can use \"Retry Challenge\" to change your party setup and try the challenge again. The composition of your party setup is key to completing your performance."
+            },
+            {
+                "I": "UI_RoleCombat_BattleRule02",
+                "D": "Each character who takes part in performances will start with 2 Vigor. Each time they complete a Combat Event, they will lose 1 Vigor, and a random character from your Principal Cast will be selected to join the party."
+            }
+        ],
+        "Y": 4,
+        "V": "4.7"
+    },
+    {
+        "_id": 13344,
+        "N": "Imaginarium Theater: Performance Events",
+        "S": "Gameplay Tutorial",
+        "T": [
+            {
+                "I": "UI_RoleCombat_EventRule01",
+                "D": "All sorts of events can happen during an Imaginarium Theater challenge. Of these, Companion Events allow you to invite character(s) into your standby team. Wondrous Boons can grant your party combat buffs. Mystery Caches can grant specific buffs but also carry a certain amount of risk."
+            },
+            {
+                "I": "UI_RoleCombat_EventRule03",
+                "D": "After selecting Companion Events, Wondrous Boons, or Mystery Cahces, the lineup of selectable events will be reset. Only the remaining Combat Events will be retained.<br>Characters who have yet to be added to the Alternate or Principal Casts have a chance to provide External Audience Support for Companion Events and Wondrous Boons, bringing additional benefits."
+            },
+            {
+                "I": "UI_RoleCombat_EventRule02",
+                "D": "After selecting a Combat Event, step on stage and begin the Performance Challenge."
+            }
+        ],
+        "Y": 4,
+        "V": "4.7"
+    },
+    {
+        "_id": 13343,
+        "N": "Imaginarium Theater: Begin Challenge",
+        "S": "Gameplay Tutorial",
+        "T": [
+            {
+                "I": "UI_RoleCombat_BasicRule01",
+                "D": "You can use the Tome of Reveries in the theater prep room to start the \"Imaginarium Theater\" challenge."
+            },
+            {
+                "I": "UI_RoleCombat_BasicRule02",
+                "D": "The theme of the \"Imaginarium Theater\" will change every so often, with the participation conditions and special guest characters changing along with it.<br>The Opening Characters of each season will gain Fantastical Blessings, which will grant them special buffs in Performance Challenges and in your adventures across Teyvat."
+            },
+            {
+                "I": "UI_RoleCombat_BasicRule03",
+                "D": "You must select companions to form your challenge party according to the restrictions set by performance requirements. Each character starts with @2# Vigor. Each time they complete an Act's Performance Challenge, they will lose @1# Vigor."
+            }
+        ],
+        "Y": 4,
+        "V": "4.7"
+    },
+    {
+        "_id": 13352,
+        "N": "Mutual Security Enhancing Simulation",
+        "S": "Gameplay Tutorial",
+        "T": [
+            {
+                "I": "UI_Activity_MvM_01",
+                "D": "After selecting a combat unit, it can be deployed within your base's staging area.<br>After combat units have been deployed, they will automatically advance toward the depths of the enemy base and engage in battle."
+            },
+            {
+                "I": "UI_Activity_MvM_02",
+                "D": "Leadership Skills have 3 usages.<br>Tap to use the Skill immediately or hold to aim the Skill. While aiming, Sprint or Jump to cancel using it."
+            },
+            {
+                "I": "UI_Activity_MvM_03",
+                "D": "Different combat units have different sets of advantages: Melee units suppress Ranged units, Ranged units suppress Flying units, and Flying units suppress Melee units.<br>At the same time, AoE units have a significant advantage against Squad units."
+            },
+            {
+                "I": "UI_Activity_MvM_04",
+                "D": "The units in the first rank are more resilient in battle, able to absorb more damage and protect other units to an extent."
+            }
+        ],
+        "Y": 3,
+        "V": "4.7"
+    },
+    {
+        "_id": 13354,
+        "N": "Mutual Security Enhancing Simulation",
+        "S": "Gameplay Tutorial",
+        "T": [
+            {
+                "I": "UI_Activity_MvM_01",
+                "D": "After selecting a combat unit, it can be deployed within your base's staging area.<br>After combat units have been deployed, they will automatically advance toward the depths of the enemy base and engage in battle."
+            },
+            {
+                "I": "UI_Activity_MvM_02",
+                "D": "Leadership Skills have 3 usages.<br>Tap to use the Skill immediately or hold to aim the Skill. While aiming, Sprint or Jump to cancel using it."
+            },
+            {
+                "I": "UI_Activity_MvM_03",
+                "D": "Different combat units have different sets of advantages: Melee units suppress Ranged units, Ranged units suppress Flying units, and Flying units suppress Melee units.<br>At the same time, AoE units have a significant advantage against Squad units."
+            },
+            {
+                "I": "UI_Activity_MvM_04",
+                "D": "The units in the first rank are more resilient in battle, able to absorb more damage and protect other units to an extent."
+            },
+            {
+                "I": "UI_Activity_MvM_11",
+                "D": "Stronghold Mechanisms will be reset as an enemy Stronghold Mechanism a short time after they are destroyed.<br>Units can be deployed near your own Stronghold Mechanisms."
+            },
+            {
+                "I": "UI_Activity_MvM_13",
+                "D": "When there are only units from a single faction nearby, the Stronghold Flag will be captured by the faction after a certain period.<br>The faction controlling the Flag gains deployable units 25% faster. When you control the Flag, you can deploy units nearby."
+            }
+        ],
+        "Y": 3,
+        "V": "4.7"
+    },
+    {
+        "_id": 13355,
+        "N": "Mutual Security Enhancing Simulation",
+        "S": "Gameplay Tutorial",
+        "T": [
+            {
+                "I": "UI_Activity_MvM_01",
+                "D": "After selecting a combat unit, it can be deployed within your base's staging area.<br>After combat units have been deployed, they will automatically advance toward the depths of the enemy base and engage in battle."
+            },
+            {
+                "I": "UI_Activity_MvM_02",
+                "D": "Leadership Skills have 3 usages.<br>Tap to use the Skill immediately or hold to aim the Skill. While aiming, Sprint or Jump to cancel using it."
+            },
+            {
+                "I": "UI_Activity_MvM_03",
+                "D": "Different combat units have different sets of advantages: Melee units suppress Ranged units, Ranged units suppress Flying units, and Flying units suppress Melee units.<br>At the same time, AoE units have a significant advantage against Squad units."
+            },
+            {
+                "I": "UI_Activity_MvM_04",
+                "D": "The units in the first rank are more resilient in battle, able to absorb more damage and protect other units to an extent."
+            },
+            {
+                "I": "UI_Activity_MvM_21",
+                "D": "Defense scenarios consist of 3 rounds. In each round, enemies will attack from different directions. You must protect your own Stronghold through the battle, taking as little damage as possible."
+            },
+            {
+                "I": "UI_Activity_MvM_22",
+                "D": "After enemy units are defeated, they will drop Support Beacons.<br>Support Beacons can be used to deploy allied combat units and mechanisms."
+            },
+            {
+                "I": "UI_Activity_MvM_23",
+                "D": "During Defense scenarios, after your combat units are no longer engaged in battle, they will return to the position they were originally deployed to. When deploying, take care to choose appropriately."
+            }
+        ],
+        "Y": 3,
+        "V": "4.7"
+    },
+    {
+        "_id": 13356,
+        "N": "Mutual Security Enhancing Simulation",
+        "S": "Gameplay Tutorial",
+        "T": [
+            {
+                "I": "UI_Activity_MvM_11",
+                "D": "Stronghold Mechanisms will be reset as an enemy Stronghold Mechanism a short time after they are destroyed.<br>Units can be deployed near your own Stronghold Mechanisms."
+            }
+        ],
+        "Y": 3,
+        "V": "4.7"
+    },
+    {
+        "_id": 13357,
+        "N": "Mutual Security Enhancing Simulation",
+        "S": "Gameplay Tutorial",
+        "T": [
+            {
+                "I": "UI_Activity_MvM_13",
+                "D": "When there are only units from a single faction nearby, the Stronghold Flag will be captured by the faction after a certain period.<br>The faction controlling the Flag gains deployable units 25% faster. When you control the Flag, you can deploy units nearby."
+            }
+        ],
+        "Y": 3,
+        "V": "4.7"
+    },
+    {
+        "_id": 13358,
+        "N": "Mutual Security Enhancing Simulation",
+        "S": "Gameplay Tutorial",
+        "T": [
+            {
+                "I": "UI_Activity_MvM_21",
+                "D": "Defense scenarios consist of 3 rounds. In each round, enemies will attack from different directions. You must protect your own Stronghold through the battle, taking as little damage as possible."
+            },
+            {
+                "I": "UI_Activity_MvM_22",
+                "D": "After enemy units are defeated, they will drop Support Beacons.<br>Support Beacons can be used to deploy allied combat units and mechanisms."
+            },
+            {
+                "I": "UI_Activity_MvM_23",
+                "D": "During Defense scenarios, after your combat units are no longer engaged in battle, they will return to the position they were originally deployed to. When deploying, take care to choose appropriately."
+            }
+        ],
+        "Y": 3,
+        "V": "4.7"
+    },
+    {
+        "_id": 13359,
+        "N": "Mutual Security Enhancing Simulation",
+        "S": "Gameplay Tutorial",
+        "T": [
+            {
+                "I": "UI_Activity_MvM_01",
+                "D": "After selecting a combat unit, it can be deployed within your base's staging area.<br>After combat units have been deployed, they will automatically advance toward the depths of the enemy base and engage in battle."
+            }
+        ],
+        "Y": 3,
+        "V": "4.7"
+    },
+    {
+        "_id": 13360,
+        "N": "\"Endless Forms Most Martial\"",
+        "S": "Gameplay Tutorial",
+        "T": [
+            {
+                "I": "UI_Activity_AcrobaticsBattle_01",
+                "D": "In \"Endless Forms Most Martial,\" you need to @defeat opponents in the specified manner# to accumulate progress towards the challenge goals. Defeating them in other ways will not grant progress toward challenge goals."
+            },
+            {
+                "I": "UI_Activity_AcrobaticsBattle_02",
+                "D": "Defeat opponents to gain Phase Variance. Once you have enough Phase Variance, you will enter @Phase Shift# for a certain duration, gaining @powerful buff(s)# that can help you complete the challenge goals quickly. Defeat opponents in the specified manner to gain Phase Variance more quickly."
+            }
+        ],
+        "Y": 3,
+        "V": "4.7"
+    },
+    {
+        "_id": 13361,
+        "N": "Spino Doubleblaster",
+        "S": "Gameplay Tutorial",
+        "T": [
+            {
+                "I": "UI_Activity_Watergun_01",
+                "D": "Working off of the blueprints left behind by Chatillon, the engineer Brest made improvements to this iteration of the toy watercannon, allowing it to safely use Hydro-elemental ammo for entertainment purposes.<br>When the watercannon fires, it will consume its Energy Reserve. The Energy Reserve is slowly replenished over time, but it call also be restored by hitting EZ-Charge Balls.<br>@You can adjust the watercannon controls under the \"Settings\" in the Event UI.#"
+            },
+            {
+                "I": "UI_Activity_Watergun_02",
+                "D": "There are many kinds of Target Balls: Ordinormie Balls, Tinyvantage Balls, Brouhaha Balls, Dual-Charged Balls, and EZ-Charge Balls.<br>You can view the various unique effects of these Target Balls under stage specifics."
+            },
+            {
+                "I": "UI_Activity_Watergun_03",
+                "D": "Hitting Target Balls successively within a fixed amount of time will build your Combo. Maintaining a high Combo is key to getting a high score..."
+            }
+        ],
+        "Y": 3,
+        "V": "4.7"
+    },
+    {
+        "_id": 13362,
+        "N": "Spino Doubleblaster",
+        "S": "Gameplay Tutorial",
+        "T": [
+            {
+                "I": "UI_Activity_Watergun_01",
+                "D": "Working off of the blueprints left behind by Chatillon, the engineer Brest made improvements to this iteration of the toy watercannon, allowing it to safely use Hydro-elemental ammo for entertainment purposes.<br>When the watercannon fires, it will consume its Energy Reserve. The Energy Reserve is slowly replenished over time, but it call also be restored by hitting EZ-Charge Balls.<br>@You can adjust the watercannon controls under the \"Settings\" in the Event UI.#"
+            },
+            {
+                "I": "UI_Activity_Watergun_02",
+                "D": "There are many kinds of Target Balls: Ordinormie Balls, Tinyvantage Balls, Brouhaha Balls, Dual-Charged Balls, and EZ-Charge Balls.<br>You can view the various unique effects of these Target Balls under stage specifics."
+            },
+            {
+                "I": "UI_Activity_Watergun_03",
+                "D": "Hitting Target Balls successively within a fixed amount of time will build your Combo. Maintaining a high Combo is key to getting a high score..."
+            },
+            {
+                "I": "UI_Activity_Watergun_07",
+                "D": "In each attraction, the \"Improved Crococannon\" is equipped with @ different firing modes,# and these modes can be used to handle different kinds of Target Ball setups.<br>Standard Mode consumes less energy, while Overdrive consumes more energy, and causes an explosion when Target Balls are hit."
+            },
+            {
+                "I": "UI_Activity_Watergun_04",
+                "D": "Destroying Ordinormie Balls and Tinyvantage Balls will grant you points.<br>Destroying a Dual-Charged Ball will cause an explosion that deals DMG to nearby Target Balls."
+            },
+            {
+                "I": "UI_Activity_Watergun_05",
+                "D": "After breaking an EZ-Charge Ball, the Energy Reserve will be slightly replenished. The amount restored cannot exceed the maximum energy of the Improved Crococannon."
+            },
+            {
+                "I": "UI_Activity_Watergun_09",
+                "D": "Target Balls affected by the @Self-Destruct Protocol# will self-destruct after a period of time. Their destruction will not count toward your score."
+            }
+        ],
+        "Y": 3,
+        "V": "4.7"
+    },
+    {
+        "_id": 13363,
+        "N": "Spino Doubleblaster",
+        "S": "Gameplay Tutorial",
+        "T": [
+            {
+                "I": "UI_Activity_Watergun_01",
+                "D": "Working off of the blueprints left behind by Chatillon, the engineer Brest made improvements to this iteration of the toy watercannon, allowing it to safely use Hydro-elemental ammo for entertainment purposes.<br>When the watercannon fires, it will consume its Energy Reserve. The Energy Reserve is slowly replenished over time, but it call also be restored by hitting EZ-Charge Balls.<br>@You can adjust the watercannon controls under the \"Settings\" in the Event UI.#"
+            },
+            {
+                "I": "UI_Activity_Watergun_02",
+                "D": "There are many kinds of Target Balls: Ordinormie Balls, Tinyvantage Balls, Brouhaha Balls, Dual-Charged Balls, and EZ-Charge Balls.<br>You can view the various unique effects of these Target Balls under stage specifics."
+            },
+            {
+                "I": "UI_Activity_Watergun_03",
+                "D": "Hitting Target Balls successively within a fixed amount of time will build your Combo. Maintaining a high Combo is key to getting a high score..."
+            },
+            {
+                "I": "UI_Activity_Watergun_07",
+                "D": "In each attraction, the \"Improved Crococannon\" is equipped with @ different firing modes,# and these modes can be used to handle different kinds of Target Ball setups.<br>Standard Mode consumes less energy, while Overdrive consumes more energy, and causes an explosion when Target Balls are hit."
+            },
+            {
+                "I": "UI_Activity_Watergun_04",
+                "D": "Destroying Ordinormie Balls and Tinyvantage Balls will grant you points.<br>Destroying a Dual-Charged Ball will cause an explosion that deals DMG to nearby Target Balls."
+            },
+            {
+                "I": "UI_Activity_Watergun_05",
+                "D": "After breaking an EZ-Charge Ball, the Energy Reserve will be slightly replenished. The amount restored cannot exceed the maximum energy of the Improved Crococannon."
+            },
+            {
+                "I": "UI_Activity_Watergun_09",
+                "D": "Target Balls affected by the @Self-Destruct Protocol# will self-destruct after a period of time. Their destruction will not count toward your score."
+            },
+            {
+                "I": "UI_Activity_Watergun_08",
+                "D": "Firing a Horizontal Salvo can hit three targets that are lined up horizontally at once. Firing a Vertical Salvo can hit a vertical line of three once."
+            },
+            {
+                "I": "UI_Activity_Watergun_06",
+                "D": "Destroying Brouhaha Balls will deduct points from your score and @end your current Combo#."
+            }
+        ],
+        "Y": 3,
+        "V": "4.7"
+    },
+    {
+        "_id": 13364,
+        "N": "Spino Doubleblaster",
+        "S": "Gameplay Tutorial",
+        "T": [
+            {
+                "I": "UI_Activity_Watergun_01",
+                "D": "Working off of the blueprints left behind by Chatillon, the engineer Brest made improvements to this iteration of the toy watercannon, allowing it to safely use Hydro-elemental ammo for entertainment purposes.<br>When the watercannon fires, it will consume its Energy Reserve. The Energy Reserve is slowly replenished over time, but it call also be restored by hitting EZ-Charge Balls.<br>@You can adjust the watercannon controls under the \"Settings\" in the Event UI.#"
+            },
+            {
+                "I": "UI_Activity_Watergun_02",
+                "D": "There are many kinds of Target Balls: Ordinormie Balls, Tinyvantage Balls, Brouhaha Balls, Dual-Charged Balls, and EZ-Charge Balls.<br>You can view the various unique effects of these Target Balls under stage specifics."
+            },
+            {
+                "I": "UI_Activity_Watergun_03",
+                "D": "Hitting Target Balls successively within a fixed amount of time will build your Combo. Maintaining a high Combo is key to getting a high score..."
+            },
+            {
+                "I": "UI_Activity_Watergun_07",
+                "D": "In each attraction, the \"Improved Crococannon\" is equipped with @ different firing modes,# and these modes can be used to handle different kinds of Target Ball setups.<br>Standard Mode consumes less energy, while Overdrive consumes more energy, and causes an explosion when Target Balls are hit."
+            },
+            {
+                "I": "UI_Activity_Watergun_04",
+                "D": "Destroying Ordinormie Balls and Tinyvantage Balls will grant you points.<br>Destroying a Dual-Charged Ball will cause an explosion that deals DMG to nearby Target Balls."
+            },
+            {
+                "I": "UI_Activity_Watergun_05",
+                "D": "After breaking an EZ-Charge Ball, the Energy Reserve will be slightly replenished. The amount restored cannot exceed the maximum energy of the Improved Crococannon."
+            },
+            {
+                "I": "UI_Activity_Watergun_09",
+                "D": "Target Balls affected by the @Self-Destruct Protocol# will self-destruct after a period of time. Their destruction will not count toward your score."
+            },
+            {
+                "I": "UI_Activity_Watergun_08",
+                "D": "Firing a Horizontal Salvo can hit three targets that are lined up horizontally at once. Firing a Vertical Salvo can hit a vertical line of three once."
+            },
+            {
+                "I": "UI_Activity_Watergun_06",
+                "D": "Destroying Brouhaha Balls will deduct points from your score and @end your current Combo#."
+            },
+            {
+                "I": "UI_Activity_Watergun_10",
+                "D": "Tenacious Blubberballs are exceptionally large Target Balls, and are very tough, requiring many hits to be destroyed.<br>Destroying them will net you a ton of points, and @the faster you break them, the more points you get#."
+            },
+            {
+                "I": "UI_Activity_Watergun_11",
+                "D": "Tenacious Blubberballs will briefly expose weakpoints, and if @enough weakpoints are destroyed# within the window of expore, the Tenacious Blubberball will become paralyzed.<br>@Paralyzed Tenacious Blubberballs take more damage when hit#"
+            },
+            {
+                "I": "UI_Activity_Watergun_12",
+                "D": "Tenacious Blubberballs will summon Ichthyfish, and have them school around itself. While Ichthyfish are present, they will periodically restore durability to the Tenacious Blubberball. @After all Ichthyfish are destroyed# the Tenacious Blubberball will be stunned, and the Energy Reserve of the Improved Crococannon will be replenished."
+            }
+        ],
+        "Y": 3,
+        "V": "4.7"
+    },
+    {
+        "_id": 13365,
+        "N": "Spino Doubleblaster",
+        "S": "Gameplay Tutorial",
+        "T": [
+            {
+                "I": "UI_Activity_Watergun_01",
+                "D": "Working off of the blueprints left behind by Chatillon, the engineer Brest made improvements to this iteration of the toy watercannon, allowing it to safely use Hydro-elemental ammo for entertainment purposes.<br>When the watercannon fires, it will consume its Energy Reserve. The Energy Reserve is slowly replenished over time, but it call also be restored by hitting EZ-Charge Balls.<br>@You can adjust the watercannon controls under the \"Settings\" in the Event UI.#"
+            },
+            {
+                "I": "UI_Activity_Watergun_02",
+                "D": "There are many kinds of Target Balls: Ordinormie Balls, Tinyvantage Balls, Brouhaha Balls, Dual-Charged Balls, and EZ-Charge Balls.<br>You can view the various unique effects of these Target Balls under stage specifics."
+            },
+            {
+                "I": "UI_Activity_Watergun_03",
+                "D": "Hitting Target Balls successively within a fixed amount of time will build your Combo. Maintaining a high Combo is key to getting a high score..."
+            },
+            {
+                "I": "UI_Activity_Watergun_07",
+                "D": "In each attraction, the \"Improved Crococannon\" is equipped with @ different firing modes,# and these modes can be used to handle different kinds of Target Ball setups.<br>Standard Mode consumes less energy, while Overdrive consumes more energy, and causes an explosion when Target Balls are hit."
+            },
+            {
+                "I": "UI_Activity_Watergun_04",
+                "D": "Destroying Ordinormie Balls and Tinyvantage Balls will grant you points.<br>Destroying a Dual-Charged Ball will cause an explosion that deals DMG to nearby Target Balls."
+            },
+            {
+                "I": "UI_Activity_Watergun_05",
+                "D": "After breaking an EZ-Charge Ball, the Energy Reserve will be slightly replenished. The amount restored cannot exceed the maximum energy of the Improved Crococannon."
+            },
+            {
+                "I": "UI_Activity_Watergun_09",
+                "D": "Target Balls affected by the @Self-Destruct Protocol# will self-destruct after a period of time. Their destruction will not count toward your score."
+            },
+            {
+                "I": "UI_Activity_Watergun_08",
+                "D": "Firing a Horizontal Salvo can hit three targets that are lined up horizontally at once. Firing a Vertical Salvo can hit a vertical line of three once."
+            },
+            {
+                "I": "UI_Activity_Watergun_06",
+                "D": "Destroying Brouhaha Balls will deduct points from your score and @end your current Combo#."
+            },
+            {
+                "I": "UI_Activity_Watergun_10",
+                "D": "Tenacious Blubberballs are exceptionally large Target Balls, and are very tough, requiring many hits to be destroyed.<br>Destroying them will net you a ton of points, and @the faster you break them, the more points you get#."
+            },
+            {
+                "I": "UI_Activity_Watergun_11",
+                "D": "Tenacious Blubberballs will briefly expose weakpoints, and if @enough weakpoints are destroyed# within the window of expore, the Tenacious Blubberball will become paralyzed.<br>@Paralyzed Tenacious Blubberballs take more damage when hit#"
+            },
+            {
+                "I": "UI_Activity_Watergun_12",
+                "D": "Tenacious Blubberballs will summon Ichthyfish, and have them school around itself. While Ichthyfish are present, they will periodically restore durability to the Tenacious Blubberball. @After all Ichthyfish are destroyed# the Tenacious Blubberball will be stunned, and the Energy Reserve of the Improved Crococannon will be replenished."
+            },
+            {
+                "I": "UI_Activity_Watergun_13",
+                "D": "Tenacious Blubberballs will summon Ichthyfish, and have them move around the field. While Ichthyfish are present, the Tenacious Blubberball will conceal itself and become immune to all damage. @After all Ichthyfish are destroyed# the Tenacious Blubberball will be stunned, it will lose its concealment, and the Energy Reserve of the Improved Crococannon will be replenished."
+            }
+        ],
+        "Y": 3,
+        "V": "4.7"
+    },
+    {
+        "_id": 13366,
+        "N": "Spino Doubleblaster",
+        "S": "Gameplay Tutorial",
+        "T": [
+            {
+                "I": "UI_Activity_Watergun_07",
+                "D": "In each attraction, the \"Improved Crococannon\" is equipped with @ different firing modes,# and these modes can be used to handle different kinds of Target Ball setups.<br>Standard Mode consumes less energy, while Overdrive consumes more energy, and causes an explosion when Target Balls are hit."
+            },
+            {
+                "I": "UI_Activity_Watergun_04",
+                "D": "Destroying Ordinormie Balls and Tinyvantage Balls will grant you points.<br>Destroying a Dual-Charged Ball will cause an explosion that deals DMG to nearby Target Balls."
+            },
+            {
+                "I": "UI_Activity_Watergun_05",
+                "D": "After breaking an EZ-Charge Ball, the Energy Reserve will be slightly replenished. The amount restored cannot exceed the maximum energy of the Improved Crococannon."
+            },
+            {
+                "I": "UI_Activity_Watergun_09",
+                "D": "Target Balls affected by the @Self-Destruct Protocol# will self-destruct after a period of time. Their destruction will not count toward your score."
+            }
+        ],
+        "Y": 3,
+        "V": "4.7"
+    },
+    {
+        "_id": 13367,
+        "N": "Spino Doubleblaster",
+        "S": "Gameplay Tutorial",
+        "T": [
+            {
+                "I": "UI_Activity_Watergun_08",
+                "D": "Firing a Horizontal Salvo can hit three targets that are lined up horizontally at once. Firing a Vertical Salvo can hit a vertical line of three once."
+            },
+            {
+                "I": "UI_Activity_Watergun_06",
+                "D": "Destroying Brouhaha Balls will deduct points from your score and @end your current Combo#."
+            }
+        ],
+        "Y": 3,
+        "V": "4.7"
+    },
+    {
+        "_id": 13368,
+        "N": "Tenacious Blubberballs",
+        "S": "Gameplay Tutorial",
+        "T": [
+            {
+                "I": "UI_Activity_Watergun_10",
+                "D": "Tenacious Blubberballs are exceptionally large Target Balls, and are very tough, requiring many hits to be destroyed.<br>Destroying them will net you a ton of points, and @the faster you break them, the more points you get#."
+            },
+            {
+                "I": "UI_Activity_Watergun_11",
+                "D": "Tenacious Blubberballs will briefly expose weakpoints, and if @enough weakpoints are destroyed# within the window of expore, the Tenacious Blubberball will become paralyzed.<br>@Paralyzed Tenacious Blubberballs take more damage when hit#"
+            },
+            {
+                "I": "UI_Activity_Watergun_12",
+                "D": "Tenacious Blubberballs will summon Ichthyfish, and have them school around itself. While Ichthyfish are present, they will periodically restore durability to the Tenacious Blubberball. @After all Ichthyfish are destroyed# the Tenacious Blubberball will be stunned, and the Energy Reserve of the Improved Crococannon will be replenished."
+            }
+        ],
+        "Y": 3,
+        "V": "4.7"
+    },
+    {
+        "_id": 13369,
+        "N": "Tenacious Blubberballs",
+        "S": "Gameplay Tutorial",
+        "T": [
+            {
+                "I": "UI_Activity_Watergun_13",
+                "D": "Tenacious Blubberballs will summon Ichthyfish, and have them move around the field. While Ichthyfish are present, the Tenacious Blubberball will conceal itself and become immune to all damage. @After all Ichthyfish are destroyed# the Tenacious Blubberball will be stunned, it will lose its concealment, and the Energy Reserve of the Improved Crococannon will be replenished."
+            }
+        ],
+        "Y": 3,
+        "V": "4.7"
+    },
+    {
+        "_id": 13372,
+        "N": "Record of Reflective Writing",
+        "S": "Gameplay Tutorial",
+        "T": [
+            {
+                "I": "UI_Activity_BulletHell01",
+                "D": "The challenge is split into <color=#ffcc33>Collection# and <color=#ffcc33>Evasion# phases, with the two progressively alternating. You must evade the barrage from mechanisms while collecting Labyrinth Coins before time is up. Collect Labyrinth Coins to gain points, Adventure Risk, and Risk Level. <color=#ffcc33>The higher the Risk Level, the greater the volume of incoming fire, and the higher the quality of Labyrinth Coins#."
+            },
+            {
+                "I": "UI_Activity_BulletHell02",
+                "D": "The mechanisms fire several types of ammo: Normal Bullets, Homing Rounds, and Laser Webs. You will lose HP after getting hit by Normal Bullets, Homing Rounds, or Laser Webs, and will also lose some Adventure Risk. <color=#ffcc33>If your HP gets zeroed out, it will be reset along with your Adventure Risk#, and you will gain <color=#ffcc33>temporary invincibility#. Elemental shields cannot block Normal Bullets, Homing Rounds, or Laser Webs."
+            },
+            {
+                "I": "UI_Activity_BulletHell04",
+                "D": "Defeat Wicked Warlocks to earn Labyrinth Coins. larger Wicked Warlocks have higher HP. Use your <color=#ffcc33>Elemental Skill# to quickly defeat them."
+            },
+            {
+                "I": "UI_Activity_BulletHell03",
+                "D": "Use your Adventure Techniques well to decrease the threat of the bullet barrages and accrue score faster. <color=#ffcc33>Can be used up to 3 time(s) in a single challenge#.<br>After using your Adventure Technique, <color=#ffcc33>gain all the following effects at the same time#: 1. <br><color=#ffcc33>Turn all the incoming fire on the field from the mechanisms into Labyrinth Coins#.<br>2. <color=#ffcc33>Your character's Movement SPD will be increased, their movement will not consume Stamina, and they will become invincible# for 7s.<br>3. Your character gains an <color=#ffcc33>Auto-Attack Aura#, which will automatically attack all Wicked Warlocks within range once every 2s for 7s."
+            }
+        ],
+        "Y": 3,
+        "V": "4.7"
+    },
+    {
+        "_id": 13374,
+        "N": "Record of Reflective Writing",
+        "S": "Gameplay Tutorial",
+        "T": [
+            {
+                "I": "UI_Activity_BulletHell03",
+                "D": "After using this stage's Adventure Technique, <color=#ffcc33>all the incoming fire on the field will be turned into Labyrinth Coins#. Can be used up to 3 times per challenge."
+            }
+        ],
+        "Y": 3,
+        "V": "4.7"
+    },
+    {
+        "_id": 13375,
+        "N": "Record of Reflective Writing",
+        "S": "Gameplay Tutorial",
+        "T": [
+            {
+                "I": "UI_Activity_BulletHell03",
+                "D": "After using this stage's Aventure Technique, <color=#ffcc33>your character's Movement SPD will be increased, their movement will not consume Stamina, and they will become invincible# for 10s. Can be used up to 3 times per challenge."
+            }
+        ],
+        "Y": 3,
+        "V": "4.7"
+    },
+    {
+        "_id": 13376,
+        "N": "Record of Reflective Writing",
+        "S": "Gameplay Tutorial",
+        "T": [
+            {
+                "I": "UI_Activity_BulletHell03",
+                "D": "After using this stage's Adventure Technique, your character gains an <color=#ffcc33>Auto-Attack Aura#, which will automatically attack all targets within range once every 2s. Can be used up to 3 times per challenge."
+            }
+        ],
+        "Y": 3,
+        "V": "4.7"
+    },
+    {
+        "_id": 13377,
+        "N": "Record of Reflective Writing",
+        "S": "Gameplay Tutorial",
+        "T": [
+            {
+                "I": "UI_Activity_BulletHell03",
+                "D": "After using this stage's Adventure Technique, <color=#ffcc33>gain all the following effects at the same time#: <br>1. <color=#ffcc33>Turn all the incoming fire on the field from the mechanisms into Labyrinth COins#.<br>2. <color=#ffcc33>Your character's movement speed will be increased, their movement will not consume Stamina, and they will become invincible# for 10s.<br>3. Your character gains an <color=#ffcc33>Auto-Attack Aura#, which will automatically attack all targets within range once every 2s for 10s."
+            }
+        ],
+        "Y": 3,
+        "V": "4.7"
+    },
+    {
         "_id": 13330,
         "N": "Prince of Dragonborn: Scylla",
         "S": "Gameplay Tutorial",
@@ -181,49 +812,6 @@ var _tut_1 = [
         "V": "4.6"
     },
     {
-        "_id": 13332,
-        "N": "Resonant Anemone",
-        "S": "Gameplay Tutorial",
-        "T": [
-            {
-                "I": "UI_DITutorial_RhythmAnemone01",
-                "D": "This marvelous marine creature can resonate with the tune played by the Washer Octopus. It will enter a @resonant state# when continuously affected by music.<br>Use the power of the \"symphony\" to change the movement state of the Washer Octopus such that it can affect a nearby Resonant Anemone."
-            }
-        ],
-        "Y": 2,
-        "V": "4.6"
-    },
-    {
-        "_id": 13327,
-        "N": "A Shining, Talking Cat?",
-        "S": "Gameplay Tutorial",
-        "T": [
-            {
-                "I": "UI_DITutorial_RemusCat01",
-                "D": "Follow \"Osse\" and explore the ancient realm that lies beneath the deep waters!"
-            },
-            {
-                "I": "UI_DITutorial_RemusCat02",
-                "D": "While adventuring with \"Osse,\" you can @talk# to him at any time to get additional information.<br>Don't forget to @pet# him from time to time, alright?"
-            }
-        ],
-        "Y": 2,
-        "V": "4.6"
-    },
-    {
-        "_id": 7012,
-        "N": "Nightwind Horn",
-        "S": "Gadgets",
-        "T": [
-            {
-                "I": "UI_Tutorial_FrenchHorn_01",
-                "D": "During your performance, you can hold the note button to cause the Nightwind Horn to play a long note."
-            }
-        ],
-        "Y": 2,
-        "V": "4.6"
-    },
-    {
         "_id": 2149,
         "N": "Praetorian Golem",
         "S": "New Entry",
@@ -247,191 +835,6 @@ var _tut_1 = [
             }
         ],
         "Y": 1,
-        "V": "4.6"
-    },
-    {
-        "_id": 13318,
-        "N": "Specially-Shaped Saurian Search",
-        "S": "Gameplay Tutorial",
-        "T": [
-            {
-                "I": "UI_Activity_EffigyV5_01",
-                "D": "In the Specially-Shaped Saurian Search, you can speak to Ranjit and engage in challenges of varying difficulty. Ranjit will provide you with Negotiation Strategies that can be of great help in combat.<br>On @Fearless# difficulty, you can even @adjust your Negotiation Strategies#. @Decreasing the number of Strategies# will increase the difficulty of challenges."
-            },
-            {
-                "I": "UI_Activity_EffigyV5_03",
-                "D": "The various Negotiation Strategies are divided into Active Strategies and Long-Term Strategies. The former can be activated by you at the appropriate time. Additionally, your opponent's @HP and Level# can also change based on the @number of Negotiation Strategies# you have selected."
-            },
-            {
-                "I": "UI_Activity_EffigyV5_02",
-                "D": "Complete different challenges at different difficulties to obtain the corresponding ratings and rewards."
-            },
-            {
-                "I": "UI_Activity_EffigyV5_04",
-                "D": "You can invite a maximum of one other player to do the challenge in Co-Op Mode. The results of the challenge will be recorded for both players."
-            }
-        ],
-        "Y": 3,
-        "V": "4.6"
-    },
-    {
-        "_id": 13319,
-        "N": "Trillion Trinket Trawl",
-        "S": "Gameplay Tutorial",
-        "T": [
-            {
-                "I": "UI_Activity_GreatFESV2_DecoCollect_01",
-                "D": "Follow Dvorak's checklist by defeating specific monsters, collecting designated Teyvat regional specialties, or using the photo-taking function to take pictures of specific targets to obtain the corresponding venue decorations."
-            },
-            {
-                "I": "UI_Activity_GreatFESV2_DecoCollect_02",
-                "D": "You can go to <color style='color:#FFCC33;'>Dvorak# to decorate the venue and make it more complete."
-            }
-        ],
-        "Y": 3,
-        "V": "4.6"
-    },
-    {
-        "_id": 13320,
-        "N": "A Meeting of Melodies",
-        "S": "Gameplay Tutorial",
-        "T": [
-            {
-                "I": "UI_Activity_GreatFESV2_SheetRes_01",
-                "D": "During \"A Meeting of Melodies,\" you must choose the most suitable note from of a selection of notes to fit into the empty spaces of a track to match the hummed melody of the original song."
-            }
-        ],
-        "Y": 3,
-        "V": "4.6"
-    },
-    {
-        "_id": 13322,
-        "N": "Windtrace: Seekers and Strategy",
-        "S": "Gameplay Tutorial",
-        "T": [
-            {
-                "I": "UI_Activity_HideAndSeekV4_01",
-                "D": "During \"Windtrace: Seekers and Strategy,\" you can play as either a Rebel or a Hunter. The Hunter not only possesses faster Movement SPD and greatly decreased Stamina consumption, but can also use extremely powerful <color style='color:#FFCC33;'>Windward Arts# to seek out the opposition, expose disguises, and more.<br>As for the Rebels, they can use their <color style='color:#FFCC33;'>Windward Arts# to disguise themselves as specific objects on the map, place bait, or temporarily enter a concealed state."
-            },
-            {
-                "I": "UI_Activity_HideAndSeekV4_02",
-                "D": "The first time each Rebel is captured by a Hunter, they will be detained within a <color style='color:#FFCC33;'>\"Surveillance Zone\"# for a while.<br>Other Rebels can also approach the <color style='color:#FFCC33;'>Surveillance Zone# and help their imprisoned comrade escape.<color style='color:#FFCC33;'>#<br>When a Rebel who has been imprisoned before is once again captured, that Rebel will be eliminated from the match."
-            },
-            {
-                "I": "UI_Activity_HideAndSeekV4_03",
-                "D": "There will be 6 <color style='color:#FFCC33;'>Signaling Devices# in each Contested zone.<br>Rebels cannot be disguised or concealed when close to a Signaling Device's repair zone. Rebels must repair these devices while avoiding the Hunter's pursuit.<br>The Hunter must stop the Rebels from repairing these devices, or simply eliminate all the Rebels."
-            },
-            {
-                "I": "UI_Activity_HideAndSeekV4_04",
-                "D": "When a Rebel is repairing a Signaling Device, the device being repaired will enter the <color style='color:#FFCC33;'>High-Speed Signaling# state at regular times. In this state, the device will give off a light that everyone can see, which will be marked on the minimap.<br>A Signaling Device can be repaired by more than one Rebel."
-            },
-            {
-                "I": "UI_Activity_HideAndSeekV4_05",
-                "D": "The Rebels will win if they repair 4 Signaling Devices <color style='color:#FFCC33;'>within the time limit#.<br>If the Signaling Devices are not repaired in time, the <color style='color:#FFCC33;'>Hunter will be victorious#.<br><color style='color:#FFCC33;'>If no Rebels on the field can operate freely, e.g. all the Rebels have been captured or eliminated, the Hunter will be earn an early victory.#"
-            },
-            {
-                "I": "UI_Activity_HideAndSeekV4_06",
-                "D": "In this wave of \"Windtrace: Seekers and Strategy,\" you can play alone or matchmake with other friends to obtain Windtrace Coins. If you play a matchmade game with up to 2 other friends, you will all placed on the Rebel team.<br>Once you have obtained a certain amount of these coins, you can unlock various rewards.<br>If you have a match using a pre-made group of four players or have reached the current coin limit, playing will not net you any more Windtrace Coins."
-            }
-        ],
-        "Y": 3,
-        "V": "4.6"
-    },
-    {
-        "_id": 13328,
-        "N": "Xtreme Carnival Ensemble",
-        "S": "Gameplay Tutorial",
-        "T": [
-            {
-                "I": "UI_Activity_GreatFesV2_MUG_BASIC_01",
-                "D": "During the performance, different notes will appear on the screen. When a note falls on the Decision Line, strike the Decision Line to score points. The amount of points scored will vary depending on the timing of your stroke."
-            },
-            {
-                "I": "UI_Activity_GreatFesV2_MUG_BASIC_02",
-                "D": "A long note is represented by a long strip of light. Hold the button to play the note, then release after the light strip disappears to score points."
-            },
-            {
-                "I": "UI_Activity_GreatFesV2_MUG_BASIC_04",
-                "D": "The instrument used and the interface theme will be \"based on the music\" by default. You can go to the Settings menu to change instruments or interface theme."
-            }
-        ],
-        "Y": 3,
-        "V": "4.6"
-    },
-    {
-        "_id": 13331,
-        "N": "Ancient Autoharmonic Music Box",
-        "S": "Gameplay Tutorial",
-        "T": [
-            {
-                "I": "UI_DITutorial_RemusMusicBox01",
-                "D": "An autoharmonic music box built using some unknown means by an ancient theater troupe that once gathered in the castle. It can be used to read musical scores left behind by an ancient civilization.<br>Place the ancient musical scores you find within it to play the corresponding musical movements."
-            },
-            {
-                "I": "UI_DITutorial_RemusMusicBox02",
-                "D": "After you have played the pieces, you can use the music box to play the corresponding music.<br>Each performance will net you valuable rewards."
-            }
-        ],
-        "Y": 3,
-        "V": "4.6"
-    },
-    {
-        "_id": 13321,
-        "N": "Vibro-Crystal Harmonics Methods and Principles",
-        "S": "Gameplay Tutorial",
-        "T": [
-            {
-                "I": "UI_Activity_CrystalLink_03",
-                "D": "As the challenge proceeds, @successfully triggering the harmonic response between Transmitter and Receiver Crystals# will accrue Harmonic Points. When these points reach a certain amount, the Harmonic Strength will increase, granting characters combat buffs: @all party members' CRIT DMG will be increased#. However, if you do not trigger a harmonic response within a certain time period, the Harmonic Strength you have gained will fade..."
-            },
-            {
-                "I": "UI_Activity_CrystalLink_04",
-                "D": "During this challenge, you must @defeat opponents that constantly emerge to obtain points within the allotted time#. Once the challenge ends, you will gain different insignias based on the number of points you gained."
-            }
-        ],
-        "Y": 3,
-        "V": "4.6"
-    },
-    {
-        "_id": 13350,
-        "N": "Vibro-Crystal Harmonics Methods and Principles",
-        "S": "Gameplay Tutorial",
-        "T": [
-            {
-                "I": "UI_Activity_CrystalLink_01",
-                "D": "During the \"Vibro-Crystal Applications\" event, you must split your characters into @2 parties# for the challenge. Before you start combat, you may equip each party with a Vibro-Crystal Harmonics Schema. Combine @Transmitter Crystals and Receiver Crystals to obtain different combat buffs.#"
-            },
-            {
-                "I": "UI_Activity_CrystalLink_02",
-                "D": "@Each Transmitter Crystal can only project its radiation upon one Receiver Crystal, but each Receiver can receive transmissions from 3 Transmitters.# Using different Transmitter Crystals to trigger Receivers will increase their effects. Check the Vibro-Crystal Harmonics description to see the extent to which these buffs may extend."
-            },
-            {
-                "I": "UI_Activity_CrystalLink_03",
-                "D": "As the challenge proceeds, @successfully triggering the harmonic response between Transmitter and Receiver Crystals# will accrue Harmonic Points. When these points reach a certain amount, the Harmonic Strength will increase, granting characters combat buffs: @all party members' CRIT DMG will be increased#. However, if you do not trigger a harmonic response within a certain time period, the Harmonic Strength you have gained will fade..."
-            },
-            {
-                "I": "UI_Activity_CrystalLink_04",
-                "D": "During this challenge, you must @defeat opponents that constantly emerge to obtain points within the allotted time#. Once the challenge ends, you will gain different insignias based on the number of points you gained."
-            }
-        ],
-        "Y": 3,
-        "V": "4.6"
-    },
-    {
-        "_id": 13351,
-        "N": "Specially-Shaped Saurian Search",
-        "S": "Gameplay Tutorial",
-        "T": [
-            {
-                "I": "UI_Activity_EffigyV5_05",
-                "D": "You can @configure your party# before the battle begins during a challenge. When you enter battle, all party members will be revived, and @their HP and Elemental Energy will be restored#. Additionally, you can @adjust your Negotiation Strategies# before entering combat."
-            },
-            {
-                "I": "UI_Activity_EffigyV5_06",
-                "D": "Press the button on the@ left side of the minimap# to check for @challenge details# and information on the @Negotiation Strategies# you are currently using."
-            }
-        ],
-        "Y": 3,
         "V": "4.6"
     },
     {
@@ -579,131 +982,6 @@ var _tut_1 = [
         "V": "0.0"
     },
     {
-        "_id": 12084,
-        "N": "Genius Invokation TCG: System Tutorial",
-        "S": "Gameplay Tutorial",
-        "T": [
-            {
-                "I": "UI_Gcg_OutSide_08",
-                "D": "Find @challengers in the open world# or enter the tavern after reaching Player Level 2 to play matches against @weekly visiting# challengers and earn Player EXP, which will increase your Player Level. As your Player Level increases, you will unlock new functions and matches. Upon reaching a certain Player Level, you can also challenge Prince in Ascension Challenges to further elevate your maximum level capacity."
-            },
-            {
-                "I": "UI_Gcg_OutSide_12",
-                "D": "Genius Invokation is a popular card game with @players coming from all corners of the world#. Face them in matches and overcome them to get @Player EXP and Lucky Coins#. Should you be fortunate, some rivals might even gift you certain cards as a parting gift after the culmination of your duel. As your Player Level increases, the number of challengers you can face and the matches you can partake in will also increase..."
-            },
-            {
-                "I": "UI_Gcg_OutSide_10",
-                "D": "You can use the @invitation board# to send invitations to registered challengers and partake in matches. Should you prevail in these matches, you can also earn corresponding @Character and Talent Cards#."
-            },
-            {
-                "I": "UI_Gcg_OutSide_11",
-                "D": "You can use the invitation board and connect with your friends via Co-Op to engage in matchmaking. As your Player Level grows, you can also challenge faraway strangers to duels of skill."
-            },
-            {
-                "I": "UI_Gcg_OutSide_09",
-                "D": "Spend the Lucky Coins you earn from Genius Invokation TCG matches to purchase @cards and dynamic skins#, amongst other items from the Card Shop at The Cat's Tail."
-            }
-        ],
-        "Y": 4,
-        "V": "0.0"
-    },
-    {
-        "_id": 13151,
-        "N": "About the Multi-Layered Map",
-        "S": "Important Message",
-        "T": [
-            {
-                "I": "UI_MultiLayerMap_01",
-                "D": "You will sometimes encounter Teleport Waypoint and Domain Entrance Map Pins bearing such sub-icons.<br>These symbols indicate that the destination is located in a multi-layered area. After you unlock the corresponding map layer, you can interact with said pins to open the corresponding sub-map."
-            },
-            {
-                "I": "UI_MultiLayerMap_02",
-                "D": "Use the layer markers on the right of the Map interface to switch between layers within the same group or select the big icon to return to the top-level map."
-            },
-            {
-                "I": "UI_MultiLayerMap_03",
-                "D": "When browsing map layers, the sub-icon of the Map Pin(s) for the current layer will appear in bright blue."
-            },
-            {
-                "I": "UI_MultiLayerMap_04",
-                "D": "Dotted lines will be used for indicators (Quest targets, Event targets, etc.) that are not located in the current map layer."
-            },
-            {
-                "I": "UI_MultiLayerMap_05",
-                "D": "Additionally, when an area in the center of the map contains different layers that you have previously entered, you can use the layer-switching marker to swap over to the corresponding map."
-            }
-        ],
-        "Y": 4,
-        "V": "0.0"
-    },
-    {
-        "_id": 3105,
-        "N": "Capacities of the Catch",
-        "S": "Important Message",
-        "T": [
-            {
-                "I": "UI_Tutorial_Fishing_Exchange_01",
-                "D": "You can exchange caught fish at Fishing Associations in various regions for various materials."
-            },
-            {
-                "I": "UI_Tutorial_Fishing_Exchange_02",
-                "D": "You can also use them as meat in cooking."
-            }
-        ],
-        "Y": 4,
-        "V": "0.0"
-    },
-    {
-        "_id": 3104,
-        "N": "Ornamental Fish",
-        "S": "Important Message",
-        "T": [
-            {
-                "I": "UI_Tutorial_Fishing_Homeworld_01",
-                "D": "There are certain lively and more valuable specimens of each fish species known as Ornamental Fish, and Fishing Points with such fish at them will have more obvious ripples effects."
-            },
-            {
-                "I": "UI_Tutorial_Fishing_Homeworld_02",
-                "D": "Ornamental Fish can be raised in a Pool of Sapphire Grace within your Serenitea Pot. You can obtain the blueprint for building the Pool at the Fishing Association in Liyue."
-            }
-        ],
-        "Y": 4,
-        "V": "0.0"
-    },
-    {
-        "_id": 3103,
-        "N": "Fishing",
-        "S": "Important Message",
-        "T": [
-            {
-                "I": "UI_Tutorial_Fishing_01",
-                "D": "If you should see ripples in a nearby water body, this means that it is a Fishing Point. Get close to this Fishing Point and interact with it to start fishing.<br>Fish are quite sensitive to their surroundings. If you stand too close or perform combat actions, the fish will be frightened and will scatter, and they will take a while to calm down and come closer to the water body again."
-            },
-            {
-                "I": "UI_Tutorial_Fishing_02",
-                "D": "Different water bodies contain different species of fish. While preparing to fish, you can view the species that can be found here and select the appropriate rod and bait.<br>You can obtain blueprints for making bait from various Fishing Associations. Learning them will allow you to make bait at any Crafting Bench.<br>Note that different fish are attracted to different kinds of bait~"
-            },
-            {
-                "I": "UI_Tutorial_Fishing_03",
-                "D": "Hold the Cast Rod button to enter aiming mode: let go of said button to flick your bait and hook out.<br>If your hook lands too far from the fish, its ability to attract them will greatly decrease.<br>If it lands too close by, the fish will be startled and will flee the scene."
-            },
-            {
-                "I": "UI_Tutorial_Fishing_04",
-                "D": "When the fish are on the hook, {LAYOUT_MOBILE#tap}{LAYOUT_PC#click}{LAYOUT_PS#press} the Raise Hook button, or the fish might finish eating the bait and flee.<br>Once you've successfully raised your hook, the fish will start to struggle."
-            },
-            {
-                "I": "UI_Tutorial_Fishing_05",
-                "D": "When the fish enters a struggling state, you can hold and release the Fish button to adjust your fishing line tension and keep it in the yellow Ideal Tension Zone. Fishing progress will only increase if you stay in the Ideal Tension Zone. Otherwise, progress will drop.<br>Once progress is full, you will have successfully caught this fish."
-            },
-            {
-                "I": "UI_Tutorial_Fishing_06",
-                "D": "Fish on the hook will sometimes enter periods of intense struggle. At this time, the speed at which line tension may change will be affected, and the Ideal Tension Zone will turn orange and start to fluctuate slightly.<br>If your fishing progress hits rock bottom, the fish will try to escape. The Tension Zone will then turn red and start to fluctuate."
-            }
-        ],
-        "Y": 4,
-        "V": "0.0"
-    },
-    {
         "_id": 2145,
         "N": "Local Legend",
         "S": "New Entry",
@@ -766,7 +1044,7 @@ var _tut_1 = [
         "T": [
             {
                 "I": "UI_Tutorial_199",
-                "D": "An elite Fatui special agent who can manipulate Anemo in battle. In combat, they will use the Hunt Down skill to attach a Bond of Life to characters they hit. While Bond of Life is active, the character will take continuous DMG, and Hunt Down will deal more DMG to them."
+                "D": "An elite Fatui special agent who can manipulate Anemo in battle. In combat, they will use the Hunt Down skill to attach a Life Bond to characters they hit. While Life Bond is active, the character will take continuous DMG, and Hunt Down will deal more DMG to them."
             }
         ],
         "Y": 1,
@@ -779,7 +1057,7 @@ var _tut_1 = [
         "T": [
             {
                 "I": "UI_Tutorial_200",
-                "D": "An elite Fatui special agent who can manipulate Cryo in battle. In combat, they will use the Hunt Down skill to attach a Bond of Life to characters they hit. While Bond of Life is active, the character will take continuous DMG, and Hunt Down will deal more DMG to them."
+                "D": "An elite Fatui special agent who can manipulate Cryo in battle. In combat, they will use the Hunt Down skill to attach a Life Bond to characters they hit. While Life Bond is active, the character will take continuous DMG, and Hunt Down will deal more DMG to them."
             }
         ],
         "Y": 1,
