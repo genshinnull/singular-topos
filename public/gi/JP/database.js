@@ -637,8 +637,8 @@ var _SpiralAbyssSchedule = [
         ]
     },
     {
-        "Name": "4.7v1",
-        "Show": "4.7v1",
+        "Name": "4.7v2",
+        "Show": "4.7v2",
         "Generation": 4,
         "OpenTime": "2024/06/16 - 2024/07/16",
         "Phases": [
@@ -1191,7 +1191,7 @@ var _SpiralAbyssDPSData = [
                 "DPS": 1819982
             },
             {
-                "Ver": "4.7v1",
+                "Ver": "4.7v2",
                 "DPS": 1827431
             }
         ]
@@ -1323,8 +1323,8 @@ var _SpiralAbyssDPSData = [
                 "DPS": 21419867
             },
             {
-                "Ver": "4.7v1",
-                "DPS": 20134085
+                "Ver": "4.7v2",
+                "DPS": 21023277
             }
         ]
     },
@@ -1456,8 +1456,8 @@ var _SpiralAbyssDPSData = [
                 "DPS": 3835673
             },
             {
-                "Ver": "4.7v1",
-                "DPS": 3612335
+                "Ver": "4.7v2",
+                "DPS": 3544192
             }
         ]
     },
@@ -1589,7 +1589,7 @@ var _SpiralAbyssDPSData = [
                 "DPS": 3448789
             },
             {
-                "Ver": "4.7v1",
+                "Ver": "4.7v2",
                 "DPS": 4468445
             }
         ]
@@ -1722,7 +1722,7 @@ var _SpiralAbyssDPSData = [
                 "DPS": 3944822
             },
             {
-                "Ver": "4.7v1",
+                "Ver": "4.7v2",
                 "DPS": 4619065
             }
         ]
@@ -12293,7 +12293,7 @@ var _SpiralAbyssFloorConfig = {
                                     5002
                                 ],
                                 "Note": {
-                                    "Text": "Double Shield"
+                                    "Text": "200% Shield"
                                 }
                             },
                             {
@@ -13013,7 +13013,8 @@ var _SpiralAbyssFloorConfig = {
     "73": {
         "Disorder": "All party members receive a 60% Hydro DMG Bonus.<br>All party members receive a 60% Electro DMG Bonus.",
         "ShowVers": [
-            1
+            1,
+            2
         ],
         "Chambers": [
             {
@@ -13260,7 +13261,8 @@ var _SpiralAbyssFloorConfig = {
     "74": {
         "Disorder": "For this floor only, the ley line flow will be normal.",
         "ShowVers": [
-            1
+            1,
+            2
         ],
         "Chambers": [
             {
@@ -13343,7 +13345,7 @@ var _SpiralAbyssFloorConfig = {
                         "WaveDesc": 4,
                         "Monsters": [
                             {
-                                "ID": 54101,
+                                "ID": 54103,
                                 "Num": 1,
                                 "Affix": [
                                     5271
@@ -13376,11 +13378,12 @@ var _SpiralAbyssFloorConfig = {
                             {
                                 "ID": 20101,
                                 "Note": {
-                                    "Text": "Double Shield"
+                                    "Text": "Double Shield<br><color style='color:#FF0000;'>Smolderind Flames</color>"
                                 },
                                 "Num": 2,
                                 "Affix": [
-                                    5002
+                                    5002,
+                                    1028
                                 ]
                             }
                         ]
