@@ -615,8 +615,8 @@ var _SpiralAbyssSchedule = [
         ]
     },
     {
-        "Name": "4.6v4",
-        "Show": "4.6v4",
+        "Name": "4.6",
+        "Show": "4.6",
         "Generation": 4,
         "OpenTime": "2024/05/01 - 2024/06/15",
         "Phases": [
@@ -11908,7 +11908,8 @@ var _SpiralAbyssFloorConfig = {
             1,
             2,
             3,
-            4
+            4,
+            0
         ],
         "Chambers": [
             {
@@ -12365,7 +12366,8 @@ var _SpiralAbyssFloorConfig = {
             1,
             2,
             3,
-            4
+            4,
+            0
         ],
         "Chambers": [
             {
@@ -12429,7 +12431,7 @@ var _SpiralAbyssFloorConfig = {
                                 "Num": 1,
                                 "Pos": [
                                     [
-                                        2,
+                                        0,
                                         0
                                     ]
                                 ]
@@ -12617,7 +12619,8 @@ var _SpiralAbyssFloorConfig = {
                     {
                         "WaveDesc": 40701,
                         "Vers": [
-                            4
+                            4,
+                            0
                         ],
                         "Monsters": [
                             {
@@ -12863,7 +12866,8 @@ var _SpiralAbyssFloorConfig = {
                         "Vers": [
                             2,
                             3,
-                            4
+                            4,
+                            0
                         ],
                         "Monsters": [
                             {
@@ -12887,7 +12891,8 @@ var _SpiralAbyssFloorConfig = {
                         "Vers": [
                             2,
                             3,
-                            4
+                            4,
+                            0
                         ],
                         "Monsters": [
                             {
@@ -12921,7 +12926,8 @@ var _SpiralAbyssFloorConfig = {
                         "Vers": [
                             2,
                             3,
-                            4
+                            4,
+                            0
                         ],
                         "Monsters": [
                             {
@@ -12948,7 +12954,8 @@ var _SpiralAbyssFloorConfig = {
                         "Vers": [
                             2,
                             3,
-                            4
+                            4,
+                            0
                         ],
                         "Monsters": [
                             {
