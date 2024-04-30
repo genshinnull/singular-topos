@@ -3081,7 +3081,7 @@ var _SpiralAbyssAffixDescConfig = {
     "5002": {
         "Show": {
             "Color": "Grey",
-            "Text": " (Double Shield)"
+            "Text": " (200% Shield)"
         },
         "Hover": "<b>Abyss Mage</b><br>- Shield durability doubles. (Pyro Cryo Hydro 24, Electro 16)<br>- When a character attacks its shield, applies its element on the character."
     },
@@ -12781,7 +12781,7 @@ var _SpiralAbyssFloorConfig = {
                             {
                                 "ID": 20102,
                                 "Note": {
-                                    "Text": "Double Shield<br><color style='color:#00B0F0;'>Condensed Ice</color>"
+                                    "Text": "200% Shield<br><color style='color:#00B0F0;'>Condensed Ice</color>"
                                 },
                                 "Num": 1,
                                 "Affix": [
@@ -13378,7 +13378,7 @@ var _SpiralAbyssFloorConfig = {
                             {
                                 "ID": 20101,
                                 "Note": {
-                                    "Text": "Double Shield<br><color style='color:#FF0000;'>Smolderind Flames</color>"
+                                    "Text": "200% Shield<br><color style='color:#FF0000;'>Smoldering Flames</color>"
                                 },
                                 "Num": 2,
                                 "Affix": [

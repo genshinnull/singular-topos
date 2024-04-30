@@ -3081,7 +3081,7 @@ var _SpiralAbyssAffixDescConfig = {
     "5002": {
         "Show": {
             "Color": "Grey",
-            "Text": " (双倍护盾)"
+            "Text": " (200% 护盾)"
         },
         "Hover": "<b>深渊法师</b><br>- 护盾量翻倍（火/水/冰 24，雷 16）。<br>- 角色攻击护盾时会被强制附着对应元素。"
     },
