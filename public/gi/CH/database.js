@@ -1187,7 +1187,7 @@ var _SpiralAbyssDPSData = [
                 "DPS": 1721835
             },
             {
-                "Ver": "4.6v4",
+                "Ver": "4.6",
                 "DPS": 1819982
             },
             {
@@ -1319,7 +1319,7 @@ var _SpiralAbyssDPSData = [
                 "DPS": 18078432
             },
             {
-                "Ver": "4.6v4",
+                "Ver": "4.6",
                 "DPS": 21419867
             },
             {
@@ -1452,7 +1452,7 @@ var _SpiralAbyssDPSData = [
                 "DPS": 4043151
             },
             {
-                "Ver": "4.6v4",
+                "Ver": "4.6",
                 "DPS": 3835673
             },
             {
@@ -1585,7 +1585,7 @@ var _SpiralAbyssDPSData = [
                 "DPS": 3912229
             },
             {
-                "Ver": "4.6v4",
+                "Ver": "4.6",
                 "DPS": 3448789
             },
             {
@@ -1718,7 +1718,7 @@ var _SpiralAbyssDPSData = [
                 "DPS": 4187321
             },
             {
-                "Ver": "4.6v4",
+                "Ver": "4.6",
                 "DPS": 3944822
             },
             {
