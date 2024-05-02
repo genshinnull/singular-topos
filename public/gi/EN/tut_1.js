@@ -562,19 +562,19 @@ var _tut_1 = [
         "T": [
             {
                 "I": "UI_Activity_BulletHell01",
-                "D": "The challenge is split into <color=#ffcc33>Collection# and <color=#ffcc33>Evasion# phases, with the two progressively alternating. You must evade the barrage from mechanisms while collecting Labyrinth Coins before time is up. Collect Labyrinth Coins to gain points, Adventure Risk, and Risk Level. <color=#ffcc33>The higher the Risk Level, the greater the volume of incoming fire, and the higher the quality of Labyrinth Coins#."
+                "D": "The challenge is split into <color style='color:#ffcc33'>Collection# and <color style='color:#ffcc33'>Evasion# phases, with the two progressively alternating. You must evade the barrage from mechanisms while collecting Labyrinth Coins before time is up. Collect Labyrinth Coins to gain points, Adventure Risk, and Risk Level. <color style='color:#ffcc33'>The higher the Risk Level, the greater the volume of incoming fire, and the higher the quality of Labyrinth Coins#."
             },
             {
                 "I": "UI_Activity_BulletHell02",
-                "D": "The mechanisms fire several types of ammo: Normal Bullets, Homing Rounds, and Laser Webs. You will lose HP after getting hit by Normal Bullets, Homing Rounds, or Laser Webs, and will also lose some Adventure Risk. <color=#ffcc33>If your HP gets zeroed out, it will be reset along with your Adventure Risk#, and you will gain <color=#ffcc33>temporary invincibility#. Elemental shields cannot block Normal Bullets, Homing Rounds, or Laser Webs."
+                "D": "The mechanisms fire several types of ammo: Normal Bullets, Homing Rounds, and Laser Webs. You will lose HP after getting hit by Normal Bullets, Homing Rounds, or Laser Webs, and will also lose some Adventure Risk. <color style='color:#ffcc33'>If your HP gets zeroed out, it will be reset along with your Adventure Risk#, and you will gain <color style='color:#ffcc33'>temporary invincibility#. Elemental shields cannot block Normal Bullets, Homing Rounds, or Laser Webs."
             },
             {
                 "I": "UI_Activity_BulletHell04",
-                "D": "Defeat Wicked Warlocks to earn Labyrinth Coins. larger Wicked Warlocks have higher HP. Use your <color=#ffcc33>Elemental Skill# to quickly defeat them."
+                "D": "Defeat Wicked Warlocks to earn Labyrinth Coins. larger Wicked Warlocks have higher HP. Use your <color style='color:#ffcc33'>Elemental Skill# to quickly defeat them."
             },
             {
                 "I": "UI_Activity_BulletHell03",
-                "D": "Use your Adventure Techniques well to decrease the threat of the bullet barrages and accrue score faster. <color=#ffcc33>Can be used up to 3 time(s) in a single challenge#.<br>After using your Adventure Technique, <color=#ffcc33>gain all the following effects at the same time#: 1. <br><color=#ffcc33>Turn all the incoming fire on the field from the mechanisms into Labyrinth Coins#.<br>2. <color=#ffcc33>Your character's Movement SPD will be increased, their movement will not consume Stamina, and they will become invincible# for 7s.<br>3. Your character gains an <color=#ffcc33>Auto-Attack Aura#, which will automatically attack all Wicked Warlocks within range once every 2s for 7s."
+                "D": "Use your Adventure Techniques well to decrease the threat of the bullet barrages and accrue score faster. <color style='color:#ffcc33'>Can be used up to 3 time(s) in a single challenge#.<br>After using your Adventure Technique, <color style='color:#ffcc33'>gain all the following effects at the same time#: 1. <br><color style='color:#ffcc33'>Turn all the incoming fire on the field from the mechanisms into Labyrinth Coins#.<br>2. <color style='color:#ffcc33'>Your character's Movement SPD will be increased, their movement will not consume Stamina, and they will become invincible# for 7s.<br>3. Your character gains an <color style='color:#ffcc33'>Auto-Attack Aura#, which will automatically attack all Wicked Warlocks within range once every 2s for 7s."
             }
         ],
         "Y": 3,
@@ -587,7 +587,7 @@ var _tut_1 = [
         "T": [
             {
                 "I": "UI_Activity_BulletHell03",
-                "D": "After using this stage's Adventure Technique, <color=#ffcc33>all the incoming fire on the field will be turned into Labyrinth Coins#. Can be used up to 3 times per challenge."
+                "D": "After using this stage's Adventure Technique, <color style='color:#ffcc33'>all the incoming fire on the field will be turned into Labyrinth Coins#. Can be used up to 3 times per challenge."
             }
         ],
         "Y": 3,
@@ -600,7 +600,7 @@ var _tut_1 = [
         "T": [
             {
                 "I": "UI_Activity_BulletHell03",
-                "D": "After using this stage's Aventure Technique, <color=#ffcc33>your character's Movement SPD will be increased, their movement will not consume Stamina, and they will become invincible# for 10s. Can be used up to 3 times per challenge."
+                "D": "After using this stage's Aventure Technique, <color style='color:#ffcc33'>your character's Movement SPD will be increased, their movement will not consume Stamina, and they will become invincible# for 10s. Can be used up to 3 times per challenge."
             }
         ],
         "Y": 3,
@@ -613,7 +613,7 @@ var _tut_1 = [
         "T": [
             {
                 "I": "UI_Activity_BulletHell03",
-                "D": "After using this stage's Adventure Technique, your character gains an <color=#ffcc33>Auto-Attack Aura#, which will automatically attack all targets within range once every 2s. Can be used up to 3 times per challenge."
+                "D": "After using this stage's Adventure Technique, your character gains an <color style='color:#ffcc33'>Auto-Attack Aura#, which will automatically attack all targets within range once every 2s. Can be used up to 3 times per challenge."
             }
         ],
         "Y": 3,
@@ -626,7 +626,7 @@ var _tut_1 = [
         "T": [
             {
                 "I": "UI_Activity_BulletHell03",
-                "D": "After using this stage's Adventure Technique, <color=#ffcc33>gain all the following effects at the same time#: <br>1. <color=#ffcc33>Turn all the incoming fire on the field from the mechanisms into Labyrinth COins#.<br>2. <color=#ffcc33>Your character's movement speed will be increased, their movement will not consume Stamina, and they will become invincible# for 10s.<br>3. Your character gains an <color=#ffcc33>Auto-Attack Aura#, which will automatically attack all targets within range once every 2s for 10s."
+                "D": "After using this stage's Adventure Technique, <color style='color:#ffcc33'>gain all the following effects at the same time#: <br>1. <color style='color:#ffcc33'>Turn all the incoming fire on the field from the mechanisms into Labyrinth COins#.<br>2. <color style='color:#ffcc33'>Your character's movement speed will be increased, their movement will not consume Stamina, and they will become invincible# for 10s.<br>3. Your character gains an <color style='color:#ffcc33'>Auto-Attack Aura#, which will automatically attack all targets within range once every 2s for 10s."
             }
         ],
         "Y": 3,
