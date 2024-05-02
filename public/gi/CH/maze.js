@@ -641,3 +641,140 @@ var _bgm = [
         "Name": "星灯晕染之街"
     }
 ]
+
+var _plane = [
+    {
+        "Ver": "4.7",
+        "Time": "2024/06/05 - 2024/06/30",
+        "Planes": [
+            {
+                "_id": 1,
+                "Name": "第一位面",
+                "Chambers": [
+                    {
+                        "_id": 1,
+                        "Name": "第一幕",
+                        "Tag": "战斗",
+                        "Level": 90,
+                        "Time": 75,
+                        "Desc": "",
+                        "Monsters": []
+                    },
+                    {
+                        "_id": 2,
+                        "Name": "第二幕",
+                        "Tag": "战斗",
+                        "Level": 90,
+                        "Time": 75,
+                        "Desc": "",
+                        "Monsters": []
+                    },
+                    {
+                        "_id": 3,
+                        "Name": "第三幕",
+                        "Tag": "首领",
+                        "Level": 90,
+                        "Time": 80,
+                        "Desc": "",
+                        "Monsters": [
+                            61101
+                        ]
+                    }
+                ]
+            },
+            {
+                "_id": 2,
+                "Name": "第二位面",
+                "Chambers": [
+                    {
+                        "_id": 4,
+                        "Name": "第四幕",
+                        "Tag": "守护",
+                        "Level": 92,
+                        "Time": 180,
+                        "Desc": "在180s内守护秘境镇石，每击败一个敌人使剩余时间额外减少5s",
+                        "Monsters": []
+                    },
+                    {
+                        "_id": 5,
+                        "Name": "第五幕",
+                        "Tag": "无尽",
+                        "Level": 92,
+                        "Time": 90,
+                        "Desc": "在有限时间内面对不断来袭的怪物，尽可能击败更多的悬赏敌人",
+                        "Monsters": []
+                    },
+                    {
+                        "_id": 6,
+                        "Name": "第六幕",
+                        "Tag": "首领",
+                        "Level": 92,
+                        "Time": 90,
+                        "Desc": "",
+                        "Monsters": [
+                            60507,
+                            60508
+                        ]
+                    }
+                ]
+            },
+            {
+                "_id": 3,
+                "Name": "第三位面",
+                "Chambers": [
+                    {
+                        "_id": 7,
+                        "Name": "第七幕",
+                        "Tag": "战斗",
+                        "Level": 95,
+                        "Time": 85,
+                        "Desc": "",
+                        "Monsters": []
+                    },
+                    {
+                        "_id": 8,
+                        "Name": "第八幕",
+                        "Tag": "首领",
+                        "Level": 95,
+                        "Time": 75,
+                        "Desc": "",
+                        "Monsters": [
+                            40701
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+]
+
+var _mons = {
+    "61101": {
+        "Name": "翠翎恐蕈",
+        "HP": 7.0,
+        "HPCurve": 2,
+        "Icon": "jpt",
+        "Color": "Grass"
+    },
+    "60507": {
+        "Name": "深海龙蜥 · 啮冰",
+        "HP": 6.0,
+        "HPCurve": 2,
+        "Icon": "cd",
+        "Color": "Ice"
+    },
+    "60508": {
+        "Name": "深海龙蜥 · 吞雷",
+        "HP": 6.0,
+        "HPCurve": 2,
+        "Icon": "cd",
+        "Color": "Elec"
+    },
+    "40701": {
+        "Name": "冰风组曲 · 科培琉司的劫罚",
+        "HP": 7.5,
+        "HPCurve": 2,
+        "Icon": "UI_MonsterIcon_MachinaIustitia_Nutcracker",
+        "Color": "Ice"
+    }
+}

@@ -22,73 +22,73 @@ var _overall = [
 var _effects = [
     {
         "_id": 1,
-        "Name": "Crackling Cage",
-        "Desc": "A Plasma Field will be generated at the edge of the challenge area once the challenge begins. While within the field, characters will be hit by a lightning strike once every <color style='color:#f39001'>2</color>s and take Electro DMG. The area covered by the field will gradually expand as the challenge proceeds.",
+        "Name": "雷の檻JP0B",
+        "Desc": "挑戦開始後、フィールドの周りにプラズマの力場が発生する。キャラクターがプラズマの力場の中にいる時、<color style='color:#f39001'>2</color>秒毎に落雷を受け、雷元素ダメージを受ける。プラズマの力場は挑戦の進捗につれて、フィールドの中心へと蔓延する。",
         "Icon": "UI_Icon_RoleCombat_Buff_02"
     },
     {
         "_id": 2,
-        "Name": "Perilous Pyrotechnics",
-        "Desc": "Defeated opponents will drop unstable High-Energy Crystal Cores that will explode when characters get close to them, dealing Geo DMG to nearby characters and opponents.",
+        "Name": "危険なクラッカーJP0B",
+        "Desc": "敵が倒されると不安定な高エネルギーの晶核をドロップする。キャラクターが晶核に近づくと爆発し、周囲のキャラクターと敵に岩元素ダメージを与える。JP0B",
         "Icon": "UI_Icon_RoleCombat_Buff_01"
     },
     {
         "_id": 3,
-        "Name": "Candescent Chaos",
-        "Desc": "A Chaos Cluster will chase characters around once the challenge begins. When the Chaos Cluster touches a character or opponents, it will deal immense DMG to them. If it touches a character, it will disappear. The size and DMG dealt by these clusters will gradually bleed away and grow smaller, but its speed will also gradually increase.",
+        "Name": "混沌のライトJP0B",
+        "Desc": "挑戦開始後、キャラクターを追尾する混沌のエネルギー塊が出現する。エネルギー塊がキャラクターまたは敵に触れると、大ダメージを与える。触れた対象がキャラクターの場合、エネルギー塊は消失する。エネルギー塊の大きさとダメージは時間につれて縮小するが、スピードは段々とアップする。",
         "Icon": "UI_Icon_RoleCombat_Buff_01"
     },
     {
         "_id": 4,
-        "Name": "Desolation",
-        "Desc": "A Dendro Cluster will chase characters around once the challenge begins. When the Cluster touches a character or opponents, it will deal immense Dendro DMG to them. If it touches a character, it will disappear. The size and DMG dealt by these clusters will gradually bleed away and grow smaller, but its speed will also gradually increase.",
+        "Name": "荒涼エフェクトJP0B",
+        "Desc": "挑戦開始後、キャラクターを追尾する草元素のエネルギー塊が出現する。エネルギー塊がキャラクターまたは敵に触れると、大量の草元素ダメージを与える。触れた対象がキャラクターの場合、エネルギー塊は消失する。エネルギー塊の大きさとダメージは時間につれて縮小するが、スピードは段々とアップする。JP0B",
         "Icon": "UI_Icon_RoleCombat_Buff_01"
     },
     {
         "_id": 5,
-        "Name": "Performance Restricted Zone",
-        "Desc": "Danger zones that constantly move will appear when the challenge begins. When a character is in these dangerous areas, you will take True DMG from the Prohibition for every 2s you stay within a danger zone.",
+        "Name": "パフォーマンスの禁区JP0B",
+        "Desc": "挑戦開始後、常に動く危険エリアが出現する。キャラクターが危険エリアにいる時、2秒毎に禁令打撃を1回受け、確定ダメージを受ける。JP0B",
         "Icon": "UI_Icon_RoleCombat_Buff_01"
     },
     {
         "_id": 6,
-        "Name": "Tough Fight Scene",
-        "Desc": "Elite opponents will have Attendants that will defend them. Each Attendant will increase the Leader's Element RES and Physical RES by <color style='color:#f39001'>10%</color>. The Attendants will restore the Leader's HP every <color style='color:#f39001'>10</color>s, with each Attendant restoring <color style='color:#f39001'>5%</color> HP. When there are no Attendants, the elite opponent will lose the aforementioned enhancement and restoration effects.",
+        "Name": "ハードなアクションJP0B",
+        "Desc": "精鋭の敵と護衛役の従者がいる。従者1体につき、精鋭の敵の全元素耐性と物理耐性+<color style='color:#f39001'>10%</color>。<color style='color:#f39001'>10</color>秒ごとに、従者1体につき、精鋭の敵のHPを<color style='color:#f39001'>5%</color>回復する。フィールド上に従者がいない時、精鋭の敵は上記強化効果と回復効果を失う。JP0B",
         "Icon": "UI_Icon_RoleCombat_Buff_01"
     },
     {
         "_id": 7,
-        "Name": "Horrific Explosion",
-        "Desc": "Some opponents will enter the field with time bombs on them that will explode after a period of time, dealing DMG to nearby characters. After a time bomb-equipped opponent is defeated, the bomb will be transferred to the last opponent to take the field with its timing reset. However, the maximum explosion timer will decrease each time it is transferred, and the DMG will also increase.",
+        "Name": "恐怖の爆発JP0B",
+        "Desc": "一部の敵はタイマー爆弾を持って登場する。一定時間後に爆弾は爆発し、近くのキャラクターにダメージを与える。爆弾を持つ敵が倒された後、爆弾はフィールド上にいる最も近い他の敵に移動し、カウントダウンをリセットする。ただし、移動するたびに爆弾の残り時間が減少し、与えるダメージもアップされる。JP0B",
         "Icon": "UI_Icon_RoleCombat_Buff_01"
     },
     {
         "_id": 8,
-        "Name": "Enemy Stunt Double",
-        "Desc": "The HP of all opponents affected by this will periodically change: After changing, all their HP values will be the same as the HP of the affected opponent with the highest current HP.",
+        "Name": "敵の代役JP0B",
+        "Desc": "一定時間ごとに、この効果の影響を受けているフィールド上すべての敵のHPが以下のように変化する。変化後のHPは、上記の敵のうち、現在HPが最も高い敵と同じ。JP0B",
         "Icon": "UI_Icon_RoleCombat_Buff_01"
     },
     {
         "_id": 9,
-        "Name": "Last Stand",
-        "Desc": "Opponents under this effect gain <color style='color:#f39001'>25%</color> ATK. For each opponent defeated, all opponents on the field deal <color style='color:#f39001'>20%</color> increased DMG to characters. Max <color style='color:#f39001'>3</color> stacks.",
+        "Name": "強烈な対抗JP0B",
+        "Desc": "この効果の影響を受けている敵の攻撃力+<color style='color:#f39001'>25%</color>。敵を1体倒すたびに、フィールド上すべての敵がキャラクターに与えるダメージ+<color style='color:#f39001'>20%</color>、最大<color style='color:#f39001'>3</color>層まで重ね掛け可能。JP0B",
         "Icon": "UI_Icon_RoleCombat_Buff_01"
     },
     {
         "_id": 10,
-        "Name": "Thrilling Duel",
-        "Desc": "When the active character is within the Duel Zone of an elite opponent, that character's DMG will be increased by <color style='color:#f39001'>40%</color>. When they are outside a Duel Zone, they will take DMG every <color style='color:#f39001'>2</color>s.",
+        "Name": "スリル満載の決闘JP0B",
+        "Desc": "フィールド上キャラクターが精鋭の敵の決闘領域内にいる時、該当キャラクターの与えるダメージ+<color style='color:#f39001'>40%</color>。一方、決闘領域の外にいる時、該当キャラクターは<color style='color:#f39001'>2</color>秒毎にダメージを受ける。JP0B",
         "Icon": "UI_Icon_RoleCombat_Buff_01"
     },
     {
         "_id": 11,
-        "Name": "Cunning Foe",
-        "Desc": "Opponents affected by this will deal increased DMG to the Ley Line Monolith.",
+        "Name": "狡猾な相手JP0B",
+        "Desc": "この効果の影響を受けている敵が地脈鎮石に与えるダメージがアップする。JP0B",
         "Icon": "UI_Icon_RoleCombat_Buff_01"
     },
     {
         "_id": 12,
-        "Name": "Treacherous Thunder",
+        "Name": "危険な落雷JP0B",
         "Desc": "A period of time after the challenge begins, thunder will descend and strike your characters.",
         "Icon": "UI_Icon_RoleCombat_Buff_02"
     },
@@ -103,152 +103,152 @@ var _effects = [
 var _events = [
     {
         "_id": 1,
-        "Name": "Companion: A Thousand Encounters",
-        "Desc": "When future Events are drawn, one of the selectable events is guaranteed to be a <color style='color:#f39001'>Companion Event</color>",
+        "Name": "仲間·数多の出会いJP0B",
+        "Desc": "イベントを引く時、選択待ちイベントに<color style='color:#f39001'>仲間イベント</color>が必ず含まれるJP0B",
         "Icon": "UI_Img_RoleCombat_RoleEvent_FunctionIcon_04"
     },
     {
         "_id": 2,
-        "Name": "Surprise: Reroll!",
-        "Desc": "Gain <color style='color:#f39001'>2</color> chances to reroll selectable events",
+        "Name": "サプライズ·リロールJP0B",
+        "Desc": "選択待ちイベントのリセット回数を<color style='color:#f39001'>2</color>回獲得JP0B",
         "Icon": "UI_Img_RoleCombat_RoleEvent_FunctionIcon_04"
     },
     {
         "_id": 3,
-        "Name": "Boon: A Thousand Wonders",
-        "Desc": "When choosing a Wondrous Boon Event, selectable events increase by <color style='color:#f39001'>1</color>",
+        "Name": "援助·数多のワンダーJP0B",
+        "Desc": "ワンダー援助イベントを選択する時、選択待ちイベント+<color style='color:#f39001'>1</color>JP0B",
         "Icon": "UI_Img_RoleCombat_RoleEvent_FunctionIcon_04"
     },
     {
         "_id": 4,
-        "Name": "Surprise: A Thousand Mysteries",
-        "Desc": "When choosing a Mystery Cache Event, selectable events increase by <color style='color:#f39001'>1</color>",
+        "Name": "サプライズ·数多のミステリーJP0B",
+        "Desc": "ミステリー収穫イベントを選択する時、選択待ちイベント+<color style='color:#f39001'>1</color>JP0B",
         "Icon": "UI_Img_RoleCombat_RoleEvent_FunctionIcon_04"
     },
     {
         "_id": 5,
-        "Name": "Boon: Ingenious Choice",
-        "Desc": "When choosing a Wondrous Boon Event, you can reset selectable events <color style='color:#f39001'>1</color> times",
+        "Name": "援助·巧妙な選択JP0B",
+        "Desc": "ワンダー援助イベントを選択する時、選択待ちイベントを<color style='color:#f39001'>1</color>回リセット可能JP0B",
         "Icon": "UI_Img_RoleCombat_RoleEvent_FunctionIcon_04"
     },
     {
         "_id": 6,
-        "Name": "Surprise: Keen Choice",
-        "Desc": "When choosing a Mystery Cache Event, you can reset selectable events <color style='color:#f39001'>1</color> times",
+        "Name": "サプライズ·鋭い選択JP0B",
+        "Desc": "ミステリー収穫イベントを選択する時、選択待ちイベントを<color style='color:#f39001'>1</color>回リセット可能JP0B",
         "Icon": "UI_Img_RoleCombat_RoleEvent_FunctionIcon_04"
     },
     {
         "_id": 7,
-        "Name": "Surprise: Prearranged Program",
-        "Desc": "<color style='color:#f39001'>1</color> additional selectable event options",
+        "Name": "サプライズ·予備プログラムJP0B",
+        "Desc": "選択待ちイベントが<color style='color:#f39001'>1</color>件増加JP0B",
         "Icon": "UI_Img_RoleCombat_RoleEvent_FunctionIcon_04"
     },
     {
         "_id": 8,
-        "Name": "Companion: Rotating Cast",
-        "Desc": "When choosing characters to join the Principal Cast after a Combat Event finishes, you can reset the selectable lineup <color style='color:#f39001'>1</color> times",
+        "Name": "仲間·機敏な編成JP0B",
+        "Desc": "戦闘イベント終了後、キャラクターを抽選してチームに加わる時、選択待ち編成を<color style='color:#f39001'>1</color>回リセット可能JP0B",
         "Icon": "UI_Img_RoleCombat_RoleEvent_FunctionIcon_04"
     },
     {
         "_id": 9,
-        "Name": "Companion: A Thousand Thespians",
-        "Desc": "Increase the selectable lineup of characters to join your Principal Cast by <color style='color:#f39001'>1</color> after Combat Event finishes",
+        "Name": "仲間·数多の役者JP0B",
+        "Desc": "戦闘イベント終了後、キャラクターを抽選してチームに加わる時、選択待ち編成のキャラクターが<color style='color:#f39001'>1</color>名増加するJP0B",
         "Icon": "UI_Img_RoleCombat_RoleEvent_FunctionIcon_04"
     },
     {
         "_id": 10,
-        "Name": "Surprise: A Thousand Benefits",
-        "Desc": "Obtain <color style='color:#f39001'>15</color> more Fantasia Flowers after a Combat Event finishes",
+        "Name": "サプライズ·数多の収穫JP0B",
+        "Desc": "戦闘イベント終了後、獲得できる「幻戯の花」+<color style='color:#f39001'>15</color>JP0B",
         "Icon": "UI_Img_RoleCombat_RoleEvent_FunctionIcon_04"
     },
     {
         "_id": 11,
-        "Name": "Boon: Passionate Support",
-        "Desc": "You are <color style='color:#f39001'>guaranteed</color> to trigger support enhancement effects the next <color style='color:#f39001'>2</color> times you choose Companion or Wondrous Boon Events",
+        "Name": "援助·情熱的な応援JP0B",
+        "Desc": "この後<color style='color:#f39001'>2</color>回まで、仲間イベントやワンダー援助イベントを選択する時、<color style='color:#f39001'>必ず</color>応援強化効果が発動するJP0B",
         "Icon": "UI_Img_RoleCombat_RoleEvent_FunctionIcon_04"
     },
     {
         "_id": 1001,
-        "Name": "Companion: Impromptu Encore",
-        "Desc": "Randomly return <color style='color:#f39001'>1</color> characters with 0 Vigor to the Alternate Cast, but characters will begin the current Combat Event with <color style='color:#f39001'>50%</color> HP",
+        "Name": "仲間·即興再演JP0B",
+        "Desc": "「活力」が0になったランダム<color style='color:#f39001'>1</color>名のキャラクターが予備編成に戻る。なお、該当のキャラクターはHP<color style='color:#f39001'>50%</color>でこの戦闘挑戦を開始するJP0B",
         "Icon": "UI_Img_RoleCombat_RoleEvent_FunctionIcon_03"
     },
     {
         "_id": 1002,
-        "Name": "Companion: Congenial Comeback",
-        "Desc": "Restores 1 Vigor to <color style='color:#f39001'>1</color> random characters, but the character(s) will lose <color style='color:#f39001'>5%</color> of their Max HP each time they deal a CRIT Hit, triggering up to once every 1s",
+        "Name": "仲間·情熱の再演JP0B",
+        "Desc": "ランダムで<color style='color:#f39001'>1</color>名のキャラクターの「活力」を1ポイント回復する。なお、この戦闘挑戦において、キャラクターが会心ダメージを与えるたびに、HP上限<color style='color:#f39001'>5%</color>のHPを失う。この効果は1秒毎に1回のみ発動JP0B",
         "Icon": "UI_Img_RoleCombat_RoleEvent_FunctionIcon_03"
     },
     {
         "_id": 1003,
-        "Name": "Boon: Trump Card",
-        "Desc": "All Fantasia Flowers in your possession are consumed. Gain <color style='color:#f39001'>1</color> random Wondrous Boons",
+        "Name": "援助·切り札アイテムJP0B",
+        "Desc": "現在所持中の「幻戯の花」をすべて失い、ランダムでワンダー援助を<color style='color:#f39001'>1</color>個獲得するJP0B",
         "Icon": "UI_Img_RoleCombat_RoleEvent_FunctionIcon_03"
     },
     {
         "_id": 1004,
-        "Name": "Companion: Star-Studded Cast",
-        "Desc": "All Fantasia Flowers in your possession are consumed. <color style='color:#f39001'>1</color> characters are randomly selected to join your Principal Cast",
+        "Name": "仲間·華麗な編成JP0B",
+        "Desc": "現在所持中の「幻戯の花」をすべて失い、ランダムで<color style='color:#f39001'>1</color>名のキャラクターを選択して待機チームに加えるJP0B",
         "Icon": "UI_Img_RoleCombat_RoleEvent_FunctionIcon_03"
     },
     {
         "_id": 2001,
-        "Name": "Boon: Consecutive Countermeasures",
-        "Desc": "Gain <color style='color:#f39001'>1</color> random Wondrous Boons, but after the Combat Event finishes, skip over adding a new character to your Principal Cast",
+        "Name": "援助·バーストショット対策JP0B",
+        "Desc": "ランダムでワンダー援助を<color style='color:#f39001'>1</color>個獲得する。なお、戦闘イベント終了後、キャラクターを待機チームに招待するのをスキップするJP0B",
         "Icon": "UI_Img_RoleCombat_RoleEvent_FunctionIcon_01"
     },
     {
         "_id": 2002,
-        "Name": "Companion: Variable Cast",
-        "Desc": "Invite <color style='color:#f39001'>1</color> random characters to join the Principal Cast, but after the current Combat Event, skip inviting a new character to the Principal Cast",
+        "Name": "仲間·柔軟な編成JP0B",
+        "Desc": "ランダムでキャラクターを<color style='color:#f39001'>1</color>名招待し、待機チームに加える。なお、戦闘イベント終了後、キャラクターを待機チームに招待するのをスキップするJP0B",
         "Icon": "UI_Img_RoleCombat_RoleEvent_FunctionIcon_01"
     },
     {
         "_id": 2003,
-        "Name": "Companion: Overtime Performance",
-        "Desc": "Restore <color style='color:#f39001'>1</color> Vigor to <color style='color:#f39001'>1</color> random characters, but gain <color style='color:#f39001'>30</color> fewer Fantasia Flowers after the Combat Event finishes",
+        "Name": "仲間·オーバータイム出演JP0B",
+        "Desc": "ランダムで<color style='color:#f39001'>1</color>名のキャラクターが「活力」を<color style='color:#ffb54e'>1</color>ポイント回復する。なお、戦闘イベント終了後、獲得できる「幻戯の花」-<color style='color:#f39001'>30</color>JP0B",
         "Icon": "UI_Img_RoleCombat_RoleEvent_FunctionIcon_01"
     },
     {
         "_id": 2004,
-        "Name": "Companion: Role Reprisal",
-        "Desc": "<color style='color:#f39001'>1</color> random characters with 0 Vigor return to your Principal Cast, but you gain <color style='color:#f39001'>20</color> fewer Fantasia Flowers after the Combat Event ends",
+        "Name": "仲間·特別再演JP0B",
+        "Desc": "「活力」が0になったランダム<color style='color:#f39001'>1</color>名のキャラクターが待機編成に戻る。なお、戦闘イベント終了後、獲得できる「幻戯の花」-<color style='color:#f39001'>20</color>JP0B",
         "Icon": "UI_Img_RoleCombat_RoleEvent_FunctionIcon_01"
     },
     {
         "_id": 3001,
-        "Name": "Surprise: Intermission Award",
-        "Desc": "Randomly obtain one of the following: <color style='color:#f39001'>20</color>/<color style='color:#f39001'>60</color>/<color style='color:#f39001'>90</color> Fantasia Flowers",
+        "Name": "サプライズ·幕間報酬JP0B",
+        "Desc": "ランダムで以下の報酬を獲得：「幻戯の花」を<color style='color:#f39001'>20</color>獲得する/「幻戯の花」を<color style='color:#f39001'>60</color>獲得する/「幻戯の花」を<color style='color:#f39001'>90</color>獲得するJP0B",
         "Icon": "UI_Img_RoleCombat_RoleEvent_FunctionIcon_02"
     },
     {
         "_id": 3002,
-        "Name": "Prize: Try Your Luck",
-        "Desc": "There is a chance to gain <color style='color:#f39001'>90</color> Fantasia Flowers.",
+        "Name": "プレゼント·運試しJP0B",
+        "Desc": "一定の確率で「幻戯の花」を<color style='color:#f39001'>90</color>獲得するJP0B",
         "Icon": "UI_Img_RoleCombat_RoleEvent_FunctionIcon_02"
     },
     {
         "_id": 3003,
-        "Name": "Companion: Spontaneous Encore",
-        "Desc": "Randomly restore 1 Vigor to <color style='color:#f39001'>1</color> or <color style='color:#f39001'>2</color> characters",
+        "Name": "仲間·即興アンコールJP0B",
+        "Desc": "ランダムで<color style='color:#f39001'>1</color>名、または<color style='color:#f39001'>2</color>名のキャラクターの「活力」を1ポイント回復するJP0B",
         "Icon": "UI_Img_RoleCombat_RoleEvent_FunctionIcon_02"
     },
     {
         "_id": 3004,
-        "Name": "Boon: Wondrous Gift Box",
-        "Desc": "Gain <color style='color:#f39001'>1</color> random Wondrous Boons",
+        "Name": "援助·ギフトボックスJP0B",
+        "Desc": "ランダムで<color style='color:#f39001'>1</color>個のワンダー援助を獲得するJP0B",
         "Icon": "UI_Img_RoleCombat_RoleEvent_FunctionIcon_02"
     },
     {
         "_id": 3005,
-        "Name": "Companion: Raring to Go",
-        "Desc": "Randomly return <color style='color:#f39001'>2</color> characters with 0 Vigor back to the Alternate Cast",
+        "Name": "仲間·晴れやかな気分JP0B",
+        "Desc": "「活力」が0になったランダム<color style='color:#f39001'>2</color>名のキャラクターが予備チームに戻るJP0B",
         "Icon": "UI_Img_RoleCombat_RoleEvent_FunctionIcon_02"
     },
     {
         "_id": 3006,
-        "Name": "Companion: Cool Color Combo",
-        "Desc": "Randomly return <color style='color:#f39001'>4</color> characters of a random Elemental Type with 0 Vigor back to the Alternate Cast",
+        "Name": "仲間·配色のバランスJP0B",
+        "Desc": "元素タイプがランダム、かつ「活力」が0になった<color style='color:#f39001'>4</color>名のキャラクターが予備チームに戻るJP0B",
         "Icon": "UI_Img_RoleCombat_RoleEvent_FunctionIcon_02"
     }
 ]
@@ -256,142 +256,142 @@ var _events = [
 var _blessings = [
     {
         "_id": 1,
-        "Name": "Performing Straight Through, with Gusto",
-        "Desc1": "After a character defeats an opponent, they gain a <color style='color:#f39001'>10%</color> All Elemental and Physical DMG bonus for <color style='color:#f39001'>15</color>s. This effect can stack up to <color style='color:#f39001'>3</color> times",
-        "Desc2": "After a character defeats an opponent, they gain a <color style='color:#f39001'>15%</color> All Elemental and Physical DMG bonus for <color style='color:#f39001'>15</color>s. This effect can stack up to <color style='color:#f39001'>3</color> times",
+        "Name": "盛大なアイキャッチJP0B",
+        "Desc1": "敵を倒した後、該当キャラクターの全元素ダメージおよび物理ダメージ+<color style='color:#f39001'>10%</color>、継続時間<color style='color:#f39001'>15</color>秒。この効果は最大<color style='color:#f39001'>3</color>層まで重ね掛け可能JP0B",
+        "Desc2": "敵を倒した後、該当キャラクターの全元素ダメージおよび物理ダメージ+<color style='color:#f39001'>15%</color>、継続時間<color style='color:#f39001'>15</color>秒。この効果は最大<color style='color:#f39001'>3</color>層まで重ね掛け可能JP0B",
         "Icon": "UI_Icon_RoleCombat_FightBuff_01"
     },
     {
         "_id": 2,
-        "Name": "Unbroken Dance",
-        "Desc1": "A teamwide tally will be kept of opponents defeated. When the tally reaches <color style='color:#f39001'>30</color>, the count will reset, and all party members will be healed for <color style='color:#f39001'>20%</color> of their max HP",
-        "Desc2": "A teamwide tally will be kept of opponents defeated. When the tally reaches <color style='color:#f39001'>45</color>, the count will reset, and all party members will be healed for <color style='color:#f39001'>20%</color> of their max HP",
+        "Name": "連綿と続くステップJP0B",
+        "Desc1": "敵を倒した後、チームに対してカウントが行われる。カウントが<color style='color:#f39001'>30</color>に達すると、カウントをクリアし、チーム全員のHPを回復する。回復量はキャラクターHP上限の<color style='color:#f39001'>20%</color>に相当するJP0B",
+        "Desc2": "敵を倒した後、チームに対してカウントが行われる。カウントが<color style='color:#f39001'>45</color>に達すると、カウントをクリアし、チーム全員のHPを回復する。回復量はキャラクターHP上限の<color style='color:#f39001'>20%</color>に相当するJP0B",
         "Icon": "UI_Icon_RoleCombat_FightBuff_02"
     },
     {
         "_id": 3,
-        "Name": "Myriad Multicolored Decorations",
-        "Desc1": "When an opponent is defeated, there is a <color style='color:#f39001'>50%</color> chance to unleash an Elemental shockwave at the opponent's location, randomly dealing AoE Pyro/Hydro/Electro/Cryo/Dendro/Geo/Anemo DMG. This effect can be triggered up to once every <color style='color:#f39001'>10</color>s.",
-        "Desc2": "When an opponent is defeated, there is a <color style='color:#f39001'>50%</color> chance to unleash an <color style='color:#f39001'>enhanced</color> Elemental shockwave at the opponent's location, randomly dealing AoE Pyro/Hydro/Electro/Cryo/Dendro/Geo/Anemo DMG. This effect can be triggered up to once every <color style='color:#f39001'>10</color>s.",
+        "Name": "カラフルな飾りJP0B",
+        "Desc1": "敵を倒した時、<color style='color:#f39001'>50%</color>の確率で敵の位置に元素衝撃波を放ち、ランダムに炎/水/雷/氷/草/岩/風元素範囲ダメージを与える。この効果は<color style='color:#f39001'>10</color>秒毎に1回のみ発動可能JP0B",
+        "Desc2": "敵を倒した時、<color style='color:#f39001'>50%</color>の確率で敵の位置に<color style='color:#f39001'>強化された</color>元素衝撃波を放ち、ランダムに炎/水/雷/氷/草/岩/風元素範囲ダメージを与える。この効果は<color style='color:#f39001'>10</color>秒毎に1回のみ発動可能JP0B",
         "Icon": "UI_Icon_RoleCombat_FightBuff_03"
     },
     {
         "_id": 4,
-        "Name": "High Spirits",
-        "Desc1": "DMG dealt by all party members is increased by <color style='color:#f39001'>3%</color>. For each point of Vigor characters in the party have, DMG dealt is further increased by <color style='color:#f39001'>3%</color>, up to <color style='color:#f39001'>27%</color>",
-        "Desc2": "DMG dealt by all party members is increased by <color style='color:#f39001'>4.5%</color>. For each point of Vigor characters in the party have, DMG dealt is further increased by <color style='color:#f39001'>4.5%</color>, up to <color style='color:#f39001'>40.5%</color>",
+        "Name": "ハイテンションJP0B",
+        "Desc1": "チーム全員の与えるダメージ+<color style='color:#f39001'>3%</color>。チーム内のキャラクターの「活力」が1につき、与えるダメージがさらに+<color style='color:#f39001'>3%</color>。最大<color style='color:#f39001'>27%</color>までJP0B",
+        "Desc2": "チーム全員の与えるダメージ+<color style='color:#f39001'>4.5%</color>。チーム内のキャラクターの「活力」が1につき、与えるダメージがさらに+<color style='color:#f39001'>4.5%</color>。最大<color style='color:#f39001'>40.5%</color>までJP0B",
         "Icon": "UI_Icon_RoleCombat_FightBuff_04"
     },
     {
         "_id": 5,
-        "Name": "Tit-for-Tat Counterplay",
-        "Desc1": "(Only takes effect in Battle: Climactic Showdowns) For <color style='color:#f39001'>30</color>s after characters take the field, their Normal Attacks, Charged Attacks, and Plunging Attacks gain <color style='color:#f39001'>30%</color> increased CRIT Rate and <color style='color:#f39001'>{3}%</color> increased Crit DMG, but take <color style='color:#f39001'>30%</color> more DMG",
-        "Desc2": "(Only takes effect in Battle: Climactic Showdowns) For <color style='color:#f39001'>30</color>s after characters take the field, their Normal Attacks, Charged Attacks, and Plunging Attacks gain <color style='color:#f39001'>45%</color> increased CRIT Rate and <color style='color:#f39001'>{3}%</color> increased Crit DMG, but take <color style='color:#f39001'>30%</color> more DMG",
+        "Name": "激しい競演JP0B",
+        "Desc1": "（「戦闘·強敵対決」でのみ発動）キャラクター登場後の<color style='color:#f39001'>30</color>秒間、通常攻撃、重撃、落下攻撃の会心率+<color style='color:#f39001'>30%</color>、会心ダメージ+<color style='color:#f39001'>{3}%</color>。なお、受けるダメージ+<color style='color:#f39001'>30%</color>JP0B",
+        "Desc2": "（「戦闘·強敵対決」でのみ発動）キャラクター登場後の<color style='color:#f39001'>30</color>秒間、通常攻撃、重撃、落下攻撃の会心率+<color style='color:#f39001'>45%</color>、会心ダメージ+<color style='color:#f39001'>{3}%</color>。なお、受けるダメージ+<color style='color:#f39001'>30%</color>JP0B",
         "Icon": "UI_Icon_RoleCombat_FightBuff_05"
     },
     {
         "_id": 6,
-        "Name": "Falling Action",
-        "Desc1": "A teamwide tally will be kept after Elemental Bursts are used. When the tally reaches <color style='color:#f39001'>4</color>, the count will be reset and all party members will regain <color style='color:#f39001'>10</color> Elemental Energy",
-        "Desc2": "A teamwide tally will be kept after Elemental Bursts are used. When the tally reaches <color style='color:#f39001'>4</color>, the count will be reset and all party members will regain <color style='color:#f39001'>15</color> Elemental Energy",
+        "Name": "緩やかなシナリオJP0B",
+        "Desc1": "元素爆発を発動した後、チームに対してカウントが行われる。カウントが<color style='color:#f39001'>4</color>に達すると、カウントをクリアし、チーム全員の元素エネルギーを<color style='color:#f39001'>10</color>ポイント回復するJP0B",
+        "Desc2": "元素爆発を発動した後、チームに対してカウントが行われる。カウントが<color style='color:#f39001'>4</color>に達すると、カウントをクリアし、チーム全員の元素エネルギーを<color style='color:#f39001'>15</color>ポイント回復するJP0B",
         "Icon": "UI_Icon_RoleCombat_FightBuff_07"
     },
     {
         "_id": 7,
-        "Name": "Rising Action",
-        "Desc1": "Character's ATK is increased by <color style='color:#f39001'>20%</color> for <color style='color:#f39001'>3</color>s after receiving healing",
-        "Desc2": "Character's ATK is increased by <color style='color:#f39001'>30%</color> for <color style='color:#f39001'>3</color>s after receiving healing",
+        "Name": "奮い立つシナリオJP0B",
+        "Desc1": "治療を受けた後の<color style='color:#f39001'>3</color>秒間、キャラクターの攻撃力+<color style='color:#f39001'>20%</color>JP0B",
+        "Desc2": "治療を受けた後の<color style='color:#f39001'>3</color>秒間、キャラクターの攻撃力+<color style='color:#f39001'>30%</color>JP0B",
         "Icon": "UI_Icon_RoleCombat_FightBuff_08"
     },
     {
         "_id": 8,
-        "Name": "Wind Visual Effects",
-        "Desc1": "After the active character triggers a Swirl reaction on an opponent, CRIT DMG increases by <color style='color:#f39001'>10%</color> for <color style='color:#f39001'>6</color>s. This effect can stack up to <color style='color:#f39001'>3</color> times and is removed when the character leaves the field",
-        "Desc2": "After the active character triggers a Swirl reaction on an opponent, CRIT DMG increases by <color style='color:#f39001'>15%</color> for <color style='color:#f39001'>6</color>s. This effect can stack up to <color style='color:#f39001'>3</color> times and is removed when the character leaves the field",
+        "Name": "強風エフェクトJP0B",
+        "Desc1": "フィールド上のキャラクターが敵に拡散反応を起こした後、会心ダメージ+<color style='color:#f39001'>10%</color>、継続時間<color style='color:#f39001'>6</color>秒。この効果は最大<color style='color:#f39001'>3</color>層まで重ね掛け可能。キャラクターが退場時に解除されるJP0B",
+        "Desc2": "フィールド上のキャラクターが敵に拡散反応を起こした後、会心ダメージ+<color style='color:#f39001'>15%</color>、継続時間<color style='color:#f39001'>6</color>秒。この効果は最大<color style='color:#f39001'>3</color>層まで重ね掛け可能。キャラクターが退場時に解除されるJP0B",
         "Icon": "UI_Icon_RoleCombat_FightBuff_06"
     },
     {
         "_id": 9,
-        "Name": "Whirlwind Lighting Effects",
-        "Desc1": "A tally will be kept for characters after they trigger a Swirl reaction on an opponent. When the tally reaches <color style='color:#f39001'>3</color>, the count will be reset and a vortex shockwave will be unleashed at the opponent's position, dealing AoE Anemo DMG. This effect can be triggered up to once every <color style='color:#f39001'>6</color>s",
-        "Desc2": "A tally will be kept for characters after they trigger a Swirl reaction on an opponent. When the tally reaches <color style='color:#f39001'>3</color>, the count will be reset and an <color style='color:#f39001'>enhanced</color> Vortex Shockwave will be unleashed at the opponent's position, dealing AoE Anemo DMG. This effect can be triggered up to once every 6s",
+        "Name": "烈風エフェクトJP0B",
+        "Desc1": "敵に拡散反応を起こした後、該当キャラクターに対してカウントが行われる。カウントが<color style='color:#f39001'>3</color>に達すると、カウントをクリアし、敵の位置にサイクロン衝撃波を放ち、風元素範囲ダメージを与える。この効果は<color style='color:#f39001'>6</color>秒毎に1回のみ発動可能JP0B",
+        "Desc2": "敵に拡散反応を起こした後、該当キャラクターに対してカウントが行われる。カウントが<color style='color:#f39001'>3</color>に達すると、カウントをクリアし、敵の位置に<color style='color:#f39001'>強化された</color>サイクロン衝撃波を放ち、風元素範囲ダメージを与える。この効果は6秒毎に1回のみ発動可能JP0B",
         "Icon": "UI_Icon_RoleCombat_FightBuff_09"
     },
     {
         "_id": 10,
-        "Name": "Pyrotechnic Special Effects",
-        "Desc1": "A tally will be kept for the active character when they use Normal, Charged, or Plunging Attacks to deal Pyro DMG to an opponent. When the tally reaches <color style='color:#f39001'>4</color>, the count will be reset and an Infernal Shockwave will be unleashed at the opponent's position, dealing AoE Pyro DMG. This effect can be triggered up to once every <color=f39001>3</color>s, and the count will be cleared when the character leaves the field",
-        "Desc2": "A tally will be kept for the active character when they use Normal, Charged, or Plunging Attacks to deal Pyro DMG to an opponent. When the tally reaches <color style='color:#f39001'>4</color>, the count will be reset and an Infernal Shockwave will be unleashed at the opponent's position, dealing AoE Pyro DMG. This effect can be triggered up to once every <color=f39001>3</color>s, and the count will be cleared when the character leaves the field",
+        "Name": "爆燃エフェクトJP0B",
+        "Desc1": "フィールド上のキャラクターが通常攻撃、重撃、または落下攻撃で敵に炎元素ダメージを与えた時、該当キャラクターに対してカウントが行われる。カウントが<color style='color:#f39001'>4</color>に達すると、カウントをクリアし、敵の位置に烈焔衝撃波を放ち、炎元素範囲ダメージを与える。この効果は<color style='color:#f39001'>3</color>秒毎に1回のみ発動可能。キャラクターが退場する時、カウントはリセットされるJP0B",
+        "Desc2": "フィールド上のキャラクターが通常攻撃、重撃、または落下攻撃で敵に炎元素ダメージを与えた時、該当キャラクターに対してカウントが行われる。カウントが<color style='color:#f39001'>4</color>に達すると、カウントをクリアし、敵の位置に<color style='color:#f39001'>強化された</color>烈焔衝撃波を放ち、炎元素範囲ダメージを与える。この効果は<color style='color:#f39001'>3</color>秒毎に1回のみ発動可能。キャラクターが退場する時、カウントはリセットされるJP0B",
         "Icon": "UI_Icon_RoleCombat_FightBuff_10"
     },
     {
         "_id": 11,
-        "Name": "Lightning Lighting Effects",
-        "Desc1": "The active character receives <color style='color:#f39001'>15%</color> more DMG; when they receive healing, call down Thunderstrikes on up to 5 nearby opponents, dealing Electro DMG. This effect can be triggered up to once every <color style='color:#f39001'>3</color>s.",
-        "Desc2": "The active character receives <color style='color:#f39001'>15%</color> more DMG; when they receive healing, call down <color style='color:#f39001'>enhanced</color> Thunderstrikes on up to 5 nearby opponents, dealing Electro DMG. This effect can be triggered up to once every <color style='color:#f39001'>3</color>s.",
+        "Name": "雷霆エフェクトJP0B",
+        "Desc1": "フィールド上キャラクターの受けるダメージ+<color style='color:#f39001'>15%</color>。フィールド上のキャラクターが治療を受けた時、近くの5体までの敵に落雷を落とし、雷元素ダメージを与える。この効果は<color style='color:#f39001'>3</color>秒毎に1回のみ発動可能JP0B",
+        "Desc2": "フィールド上キャラクターの受けるダメージ+<color style='color:#f39001'>15%</color>。フィールド上のキャラクターが治療を受けた時、近くの5体までの敵に<color style='color:#f39001'>強化された</color>落雷を落とし、雷元素ダメージを与える。この効果は<color style='color:#f39001'>3</color>秒毎に1回のみ発動可能JP0B",
         "Icon": "UI_Icon_RoleCombat_FightBuff_11"
     },
     {
         "_id": 12,
-        "Name": "Sword of Damocles Decoration",
-        "Desc1": "When non-active characters deal Elemental Skill DMG to opponents, mark them for <color style='color:#f39001'>6</color>s. When active characters deal DMG of the same Elemental Type to marked opponents, a Radiant Blade descends on them dealing Physical DMG. This effect can be triggered up to once every <color style='color:#f39001'>2</color>s",
-        "Desc2": "When non-active characters deal Elemental Skill DMG to opponents, mark them for <color style='color:#f39001'>6</color>s. When active characters deal DMG of the same Elemental Type to marked opponents, an <color style='color:#f39001'>enhanced</color> Radiant Blade descends on them dealing Physical DMG. This effect can be triggered up to once every <color style='color:#f39001'>2</color>s",
+        "Name": "吊り下げ剣飾JP0B",
+        "Desc1": "待機中のキャラクターが敵に元素スキルダメージを与えた時、その敵に<color style='color:#f39001'>6</color>秒間継続するマークを付与する。フィールド上のキャラクターがマークされている敵に同じ元素タイプのダメージを与えた時、その敵に輝光の剣を降らせ、物理ダメージを与える。この効果は<color style='color:#f39001'>2</color>秒毎に1回のみ発動可能JP0B",
+        "Desc2": "待機中のキャラクターが敵に元素スキルダメージを与えた時、その敵に<color style='color:#f39001'>6</color>秒間継続するマークを付与する。フィールド上のキャラクターがマークされている敵に同じ元素タイプのダメージを与えた時、その敵に<color style='color:#f39001'>強化された</color>輝光の剣を降らせ、物理ダメージを与える。この効果は<color style='color:#f39001'>2</color>秒毎に1回のみ発動可能JP0B",
         "Icon": "UI_Icon_RoleCombat_FightBuff_12"
     },
     {
         "_id": 13,
-        "Name": "Lightning Focus",
-        "Desc1": "When the attacks of the active character hit an opponent and they have more than <color style='color:#f39001'>70%</color> Elemental Energy, unleash a Boltburst Shockwave at the opponent's position that deals AoE Electro DMG. This effect can be triggered up to once every <color style='color:#f39001'>6</color>s",
-        "Desc2": "When the attacks of the active character hit an opponent and they have more than <color style='color:#f39001'>70%</color> Elemental Energy, unleash an <color style='color:#f39001'>enhanced</color> Boltburst Shockwave at the opponent's position that deals AoE Electro DMG. This effect can be triggered up to once every <color style='color:#f39001'>6</color>s",
+        "Name": "雷光フォーカスJP0B",
+        "Desc1": "元素エネルギーが<color style='color:#f39001'>70%</color>を超えているフィールド上キャラクターの攻撃が敵に命中したとき、敵の位置に雷暴衝撃波を放ち、雷元素範囲ダメージを与える。この効果は<color style='color:#f39001'>6</color>秒毎に1回のみ発動可能JP0B",
+        "Desc2": "元素エネルギーが<color style='color:#f39001'>70%</color>を超えているフィールド上キャラクターの攻撃が敵に命中したとき、敵の位置に<color style='color:#f39001'>強化された</color>雷暴衝撃波を放ち、雷元素範囲ダメージを与える。この効果は<color style='color:#f39001'>6</color>秒毎に1回のみ発動可能JP0B",
         "Icon": "UI_Icon_RoleCombat_FightBuff_13"
     },
     {
         "_id": 14,
-        "Name": "Stunning Stage Lighting",
-        "Desc1": "A tally will be kept for the active character when they deal a CRIT Hit to an opponent. When the tally reaches <color style='color:#f39001'>4</color>, the count will be reset and an elemental shockwave will be unleashed at the opponent's position, randomly dealing AoE Pyro, Hydro, Electro, or Cryo DMG. This effect can be triggered up to once every <color style='color:#f39001'>3</color>s, and the count will be cleared when the character leaves the field",
-        "Desc2": "A tally will be kept for the active character when they deal a CRIT Hit to an opponent. When the tally reaches <color style='color:#f39001'>4</color>, the count will be reset and an <color style='color:#f39001'>enhanced</color> elemental shockwave will be unleashed at the opponent's position, randomly dealing AoE Pyro, Hydro, Electro, or Cryo DMG. This effect can be triggered up to once every <color style='color:#f39001'>3</color>s, and the count will be cleared when the character leaves the field",
+        "Name": "煌めくライトJP0B",
+        "Desc1": "フィールド上のキャラクターが敵に会心ダメージを与えた時、該当キャラクターに対してカウントが行われる。カウントが<color style='color:#f39001'>4</color>に達すると、カウントをクリアし、敵の位置に元素衝撃波を放ち、ランダムに炎/水/雷/氷元素範囲ダメージを与える。この効果は<color style='color:#f39001'>3</color>秒毎に1回のみ発動可能。キャラクターが退場する時、カウントはリセットされるJP0B",
+        "Desc2": "フィールド上のキャラクターが敵に会心ダメージを与えた時、該当キャラクターに対してカウントが行われる。カウントが<color style='color:#f39001'>4</color>に達すると、カウントをクリアし、敵の位置に<color style='color:#f39001'>強化された</color>元素衝撃波を放ち、ランダムに炎/水/雷/氷元素範囲ダメージを与える。この効果は<color style='color:#f39001'>3</color>秒毎に1回のみ発動可能。キャラクターが退場する時、カウントはリセットされるJP0B",
         "Icon": "UI_Icon_RoleCombat_FightBuff_14"
     },
     {
         "_id": 15,
-        "Name": "Flickering Shock",
-        "Desc1": "When Overloaded is triggered on an opponent, a shockwave will be unleashed at the opponent's position, dealing Physical DMG. This effect can be triggered up to once every <color style='color:#f39001'>4</color>s",
-        "Desc2": "When Overloaded is triggered on an opponent, an <color style='color:#f39001'>enhanced</color> shockwave will be unleashed at the opponent's position, dealing Physical DMG. This effect can be triggered up to once every <color style='color:#f39001'>4</color>s",
+        "Name": "閃光衝撃JP0B",
+        "Desc1": "敵に過負荷反応を起こした時、敵の位置に衝撃波を放ち、物理ダメージを与える。この効果は<color style='color:#f39001'>4</color>秒毎に1回のみ発動可能JP0B",
+        "Desc2": "敵に過負荷反応を起こした時、敵の位置に<color style='color:#f39001'>強化された</color>衝撃波を放ち、物理ダメージを与える。この効果は<color style='color:#f39001'>4</color>秒毎に1回のみ発動可能JP0B",
         "Icon": "UI_Icon_RoleCombat_FightBuff_15"
     },
     {
         "_id": 22,
-        "Name": "Revenge Sequence",
-        "Desc1": "After the value of their Bond of Life increases or decreases, that character's ATK increases by <color style='color:#f39001'>12%</color> for <color style='color:#f39001'>8</color>s. Max <color style='color:#f39001'>4</color> stacks, each stack is independent",
-        "Desc2": "After the value of their Bond of Life increases or decreases, that character's ATK increases by <color style='color:#f39001'>18%</color> for <color style='color:#f39001'>8</color>s. Max <color style='color:#f39001'>4</color> stacks, each stack is independent",
+        "Name": "復讐シーンJP0B",
+        "Desc1": "命の契約の数値が増減した後、該当キャラクターの攻撃力+<color style='color:#f39001'>12%</color>、継続時間<color style='color:#f39001'>8</color>秒。この効果は最大<color style='color:#f39001'>4</color>層まで重ね掛け可能。継続時間は層ごとに独立してカウントされるJP0B",
+        "Desc2": "命の契約の数値が増減した後、該当キャラクターの攻撃力+<color style='color:#f39001'>18%</color>、継続時間<color style='color:#f39001'>8</color>秒。この効果は最大<color style='color:#f39001'>4</color>層まで重ね掛け可能。継続時間は層ごとに独立してカウントされるJP0B",
         "Icon": "UI_Icon_RoleCombat_FightBuff_22"
     },
     {
         "_id": 23,
-        "Name": "Moment to Shine",
-        "Desc1": "Characters gain a <color style='color:#f39001'>18%</color> All Elemental and Physical DMG bonus for <color style='color:#f39001'>5</color>s after triggering an Overloaded reaction on opponents",
-        "Desc2": "Characters gain a <color style='color:#f39001'>27%</color> All Elemental and Physical DMG bonus for <color style='color:#f39001'>5</color>s after triggering an Overloaded reaction on opponents",
+        "Name": "輝く瞬間JP0B",
+        "Desc1": "キャラクターが敵に過負荷反応を起こした後、全元素ダメージおよび物理ダメージ+<color style='color:#f39001'>18%</color>、継続時間<color style='color:#f39001'>5</color>秒JP0B",
+        "Desc2": "キャラクターが敵に過負荷反応を起こした後、全元素ダメージおよび物理ダメージ+<color style='color:#f39001'>27%</color>、継続時間<color style='color:#f39001'>5</color>秒JP0B",
         "Icon": "UI_Icon_RoleCombat_FightBuff_23"
     },
     {
         "_id": 24,
-        "Name": "Burning Passion",
-        "Desc1": "When a character triggers Vaporize, Melt, Overloaded, Burning, Burgeon, Pyro Swirl, or Pyro Crystallize reactions on an opponent, the affected opponents' All Elemental RES and Physical RES is reduced by <color style='color:#f39001'>10%</color> for <color style='color:#f39001'>3</color>s",
-        "Desc2": "When a character triggers Vaporize, Melt, Overloaded, Burning, Burgeon, Pyro Swirl, or Pyro Crystallize reactions on an opponent, the affected opponents' All Elemental RES and Physical RES is reduced by <color style='color:#f39001'>15%</color> for <color style='color:#f39001'>3</color>s",
+        "Name": "灼熱の情熱JP0B",
+        "Desc1": "キャラクターが敵に蒸発、溶解、過負荷、燃焼、烈開花、炎元素拡散、炎元素結晶反応を起こした後、敵の全元素耐性および物理耐性-<color style='color:#f39001'>10%</color>、継続時間<color style='color:#f39001'>3</color>秒JP0B",
+        "Desc2": "キャラクターが敵に蒸発、溶解、過負荷、燃焼、烈開花、炎元素拡散、炎元素結晶反応を起こした後、敵の全元素耐性および物理耐性-<color style='color:#f39001'>15%</color>、継続時間<color style='color:#f39001'>3</color>秒JP0B",
         "Icon": "UI_Icon_RoleCombat_FightBuff_24"
     },
     {
         "_id": 25,
-        "Name": "Tightly Plotted",
-        "Desc1": "For <color style='color:#f39001'>8</color>s after the active character uses an Elemental Skill, the CRIT Rate for that character's Normal Attacks increases by <color style='color:#f39001'>10%</color> and CRIT DMG increases by <color style='color:#f39001'>20%</color>",
-        "Desc2": "For <color style='color:#f39001'>8</color>s after the active character uses an Elemental Skill, the CRIT Rate for that character's Normal Attacks increases by <color style='color:#f39001'>15%</color> and CRIT DMG increases by <color style='color:#f39001'>30%</color>",
+        "Name": "緻密な筋立てJP0B",
+        "Desc1": "フィールド上のキャラクターが元素スキルを発動した後の<color style='color:#f39001'>8</color>秒間、該当キャラクターの通常攻撃の会心率+<color style='color:#f39001'>10%</color>、会心ダメージ+<color style='color:#f39001'>20%</color>JP0B",
+        "Desc2": "フィールド上のキャラクターが元素スキルを発動した後の<color style='color:#f39001'>8</color>秒間、該当キャラクターの通常攻撃の会心率+<color style='color:#f39001'>15%</color>、会心ダメージ+<color style='color:#f39001'>30%</color>JP0B",
         "Icon": "UI_Icon_RoleCombat_FightBuff_25"
     },
     {
         "_id": 26,
-        "Name": "Pivotal Moment",
-        "Desc1": "After this character receives healing, the DMG their Elemental Skill deals is increased by <color style='color:#F39000FF'>8%</color> for <color style='color:#f39001'>8</color>s. Up to <color style='color:#f39001'>3</color> stacks, each stack is independent",
-        "Desc2": "After this character receives healing, the DMG their Elemental Skill deals is increased by <color style='color:#F39000FF'>12%</color> for <color style='color:#f39001'>8</color>s. Up to <color style='color:#f39001'>3</color> stacks, each stack is independent",
+        "Name": "キーモーメントJP0B",
+        "Desc1": "キャラクターが治療を受けた後、該当キャラクターの元素スキルダメージ+<color style='color:#f39001'>8%</color>、継続時間<color style='color:#f39001'>8</color>秒。この効果は最大<color style='color:#f39001'>3</color>層まで重ね掛け可能。継続時間は層ごとに独立してカウントされるJP0B",
+        "Desc2": "キャラクターが治療を受けた後、該当キャラクターの元素スキルダメージ+<color style='color:#f39001'>12%</color>、継続時間<color style='color:#f39001'>8</color>秒。この効果は最大<color style='color:#f39001'>3</color>層まで重ね掛け可能。継続時間は層ごとに独立してカウントされるJP0B",
         "Icon": "UI_Icon_RoleCombat_FightBuff_26"
     }
 ]
@@ -602,42 +602,179 @@ var _slips = [
 var _bgm = [
     {
         "_id": 1,
-        "Name": "???"
+        "Name": "？？？"
     },
     {
         "_id": 2,
-        "Name": "Surging Reminiscence"
+        "Name": "滄波の追想"
     },
     {
         "_id": 3,
-        "Name": "The Rotating Realm"
+        "Name": "歯車の王国"
     },
     {
         "_id": 4,
-        "Name": "Rhythm of Inquiry"
+        "Name": "探究のリズム"
     },
     {
         "_id": 5,
-        "Name": "Magick Without Tears"
+        "Name": "涙なき魔術"
     },
     {
         "_id": 6,
-        "Name": "Happy Journey"
+        "Name": "楽しい旅"
     },
     {
         "_id": 7,
-        "Name": "Angel's Share"
+        "Name": "エンジェルズシェア"
     },
     {
         "_id": 8,
-        "Name": "Journey of Hope"
+        "Name": "希望の旅"
     },
     {
         "_id": 9,
-        "Name": "Melody of Hidden Seeds"
+        "Name": "生命の谷のメロディー"
     },
     {
         "_id": 10,
-        "Name": "Coruscating Street"
+        "Name": "星灯りに染まる街"
     }
 ]
+
+var _plane = [
+    {
+        "Ver": "4.7",
+        "Time": "2024/06/05 - 2024/06/30",
+        "Planes": [
+            {
+                "_id": 1,
+                "Name": "Plane I",
+                "Chambers": [
+                    {
+                        "_id": 1,
+                        "Name": "Act 1",
+                        "Tag": "Combat",
+                        "Level": 90,
+                        "Time": 75,
+                        "Desc": "",
+                        "Monsters": []
+                    },
+                    {
+                        "_id": 2,
+                        "Name": "Act 2",
+                        "Tag": "Combat",
+                        "Level": 90,
+                        "Time": 75,
+                        "Desc": "",
+                        "Monsters": []
+                    },
+                    {
+                        "_id": 3,
+                        "Name": "Act 3",
+                        "Tag": "Boss",
+                        "Level": 90,
+                        "Time": 80,
+                        "Desc": "",
+                        "Monsters": [
+                            61101
+                        ]
+                    }
+                ]
+            },
+            {
+                "_id": 2,
+                "Name": "Plane II",
+                "Chambers": [
+                    {
+                        "_id": 4,
+                        "Name": "Act 4",
+                        "Tag": "Defense",
+                        "Level": 92,
+                        "Time": 180,
+                        "Desc": "Defend the Domain Monolith for 180s. Defeating an opponent will deduct remaining time by 5s.",
+                        "Monsters": []
+                    },
+                    {
+                        "_id": 5,
+                        "Name": "Act 5",
+                        "Tag": "Endless",
+                        "Level": 92,
+                        "Time": 90,
+                        "Desc": "Face endless waves of enemies within limited time, and defeat as many Bounty Enemies as possible.",
+                        "Monsters": []
+                    },
+                    {
+                        "_id": 6,
+                        "Name": "Act 6",
+                        "Tag": "Boss",
+                        "Level": 92,
+                        "Time": 90,
+                        "Desc": "",
+                        "Monsters": [
+                            60507,
+                            60508
+                        ]
+                    }
+                ]
+            },
+            {
+                "_id": 3,
+                "Name": "Plane III",
+                "Chambers": [
+                    {
+                        "_id": 7,
+                        "Name": "Act 7",
+                        "Tag": "Combat",
+                        "Level": 95,
+                        "Time": 85,
+                        "Desc": "",
+                        "Monsters": []
+                    },
+                    {
+                        "_id": 8,
+                        "Name": "Act 8",
+                        "Tag": "Boss",
+                        "Level": 95,
+                        "Time": 75,
+                        "Desc": "",
+                        "Monsters": [
+                            40701
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+]
+
+var _mons = {
+    "61101": {
+        "Name": "Jadeplume Terrorshroom",
+        "HP": 7.0,
+        "HPCurve": 2,
+        "Icon": "jpt",
+        "Color": "Grass"
+    },
+    "60507": {
+        "Name": "Rimebiter Bathysmal Vishap",
+        "HP": 6.0,
+        "HPCurve": 2,
+        "Icon": "cd",
+        "Color": "Ice"
+    },
+    "60508": {
+        "Name": "Bolteater Bathysmal Vishap",
+        "HP": 6.0,
+        "HPCurve": 2,
+        "Icon": "cd",
+        "Color": "Elec"
+    },
+    "40701": {
+        "Name": "Icewind Suite: Nemesis of Coppelius",
+        "HP": 7.5,
+        "HPCurve": 2,
+        "Icon": "UI_MonsterIcon_MachinaIustitia_Nutcracker",
+        "Color": "Ice"
+    }
+}

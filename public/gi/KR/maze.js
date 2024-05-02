@@ -22,80 +22,80 @@ var _overall = [
 var _effects = [
     {
         "_id": 1,
-        "Name": "Crackling Cage",
-        "Desc": "A Plasma Field will be generated at the edge of the challenge area once the challenge begins. While within the field, characters will be hit by a lightning strike once every <color style='color:#f39001'>2</color>s and take Electro DMG. The area covered by the field will gradually expand as the challenge proceeds.",
+        "Name": "뇌전 우리",
+        "Desc": "도전 시작 후, 필드 외곽에 플라즈마 역장이 생성된다. 캐릭터가 플라즈마 역장 안에 있을 시, <color style='color:#f39001'>2</color>초마다 한 번씩 낙뢰가 떨어져 번개 원소 피해를 받는다. 플라즈마 역장의 범위는 도전의 진행도에 따라 필드 중심을 향해 점점 확장된다KR0M",
         "Icon": "UI_Icon_RoleCombat_Buff_02"
     },
     {
         "_id": 2,
-        "Name": "Perilous Pyrotechnics",
-        "Desc": "Defeated opponents will drop unstable High-Energy Crystal Cores that will explode when characters get close to them, dealing Geo DMG to nearby characters and opponents.",
+        "Name": "위험한 불꽃놀이KR0M",
+        "Desc": "적을 처치하면 불안정한 고에너지 수정 코어를 드랍하며, 캐릭터가 수정 코어 가까이 가면 수정 코어는 폭발하여 주변 캐릭터와 적에게 바위 원소 피해를 준다",
         "Icon": "UI_Icon_RoleCombat_Buff_01"
     },
     {
         "_id": 3,
-        "Name": "Candescent Chaos",
-        "Desc": "A Chaos Cluster will chase characters around once the challenge begins. When the Chaos Cluster touches a character or opponents, it will deal immense DMG to them. If it touches a character, it will disappear. The size and DMG dealt by these clusters will gradually bleed away and grow smaller, but its speed will also gradually increase.",
+        "Name": "혼돈의 등불KR0M",
+        "Desc": "도전 시작 후, 캐릭터를 추격하는 혼돈의 에너지 덩어리가 나타난다. 에너지 덩어리가 캐릭터 혹은 마물에 닿으면 대량의 피해를 주며, 캐릭터와 닿을 경우 해당 에너지 덩어리는 소멸한다. 에너지 덩어리의 크기와 주는 피해는 시간에 따라 점점 줄어들고 속도는 점점 빨라진다",
         "Icon": "UI_Icon_RoleCombat_Buff_01"
     },
     {
         "_id": 4,
-        "Name": "Desolation",
-        "Desc": "A Dendro Cluster will chase characters around once the challenge begins. When the Cluster touches a character or opponents, it will deal immense Dendro DMG to them. If it touches a character, it will disappear. The size and DMG dealt by these clusters will gradually bleed away and grow smaller, but its speed will also gradually increase.",
+        "Name": "황폐 특수 효과KR0M",
+        "Desc": "도전 시작 후, 캐릭터를 추격하는 풀 원소 에너지 덩어리가 나타난다. 에너지 덩어리가 캐릭터 혹은 마물에 닿으면 대량의 풀 원소 피해를 주며, 캐릭터와 닿을 경우 해당 에너지 덩어리는 소멸한다. 에너지 덩어리의 크기와 주는 피해는 시간에 따라 점점 줄어들고 속도는 점점 빨라진다",
         "Icon": "UI_Icon_RoleCombat_Buff_01"
     },
     {
         "_id": 5,
-        "Name": "Performance Restricted Zone",
-        "Desc": "Danger zones that constantly move will appear when the challenge begins. When a character is in these dangerous areas, you will take True DMG from the Prohibition for every 2s you stay within a danger zone.",
+        "Name": "공연 금지 구역",
+        "Desc": "도전 시작 후, 계속해서 이동하는 위험 구역이 나타난다. 캐릭터가 위험 구역 내에 있을 시, 2초마다 한 번씩 금지령 타격을 받고 고정 피해를 받는다KR0M",
         "Icon": "UI_Icon_RoleCombat_Buff_01"
     },
     {
         "_id": 6,
-        "Name": "Tough Fight Scene",
-        "Desc": "Elite opponents will have Attendants that will defend them. Each Attendant will increase the Leader's Element RES and Physical RES by <color style='color:#f39001'>10%</color>. The Attendants will restore the Leader's HP every <color style='color:#f39001'>10</color>s, with each Attendant restoring <color style='color:#f39001'>5%</color> HP. When there are no Attendants, the elite opponent will lose the aforementioned enhancement and restoration effects.",
+        "Name": "힘든 전투KR0M",
+        "Desc": "정예 적은 자신을 호위하는 부하를 가지고 있다. 부하 1기마다 자신의 모든 원소 내성과 물리 내성을 <color style='color:#f39001'>10%</color> 증가시키고, <color style='color:#f39001'>10</color>초마다 부하 1기가 HP를 회복시킨다. 필드 위에 부하가 없으면 정예 적은 위와 위의 효과를 잃는다KR0M",
         "Icon": "UI_Icon_RoleCombat_Buff_01"
     },
     {
         "_id": 7,
-        "Name": "Horrific Explosion",
-        "Desc": "Some opponents will enter the field with time bombs on them that will explode after a period of time, dealing DMG to nearby characters. After a time bomb-equipped opponent is defeated, the bomb will be transferred to the last opponent to take the field with its timing reset. However, the maximum explosion timer will decrease each time it is transferred, and the DMG will also increase.",
+        "Name": "무시무시한 폭발KR0M",
+        "Desc": "일부 적은 등장 시 시한폭탄을 보유하고 있으며, 일정 시간이 지나면 시한폭탄이 폭발해 주변에 있는 캐릭터에게 피해를 준다. 폭탄을 보유한 적이 처치된 후, 폭탄은 필드 위 가장 가까운 적에게 이동해 카운트다운을 다시 시작한다. 하지만 이동할 때마다 폭탄의 폭발 시간이 줄어드고 주는 피해도 증가한다",
         "Icon": "UI_Icon_RoleCombat_Buff_01"
     },
     {
         "_id": 8,
-        "Name": "Enemy Stunt Double",
-        "Desc": "The HP of all opponents affected by this will periodically change: After changing, all their HP values will be the same as the HP of the affected opponent with the highest current HP.",
+        "Name": "적 대타KR0M",
+        "Desc": "일정 시간마다 해당 효과의 영향을 받는 필드 위 모든 적의 HP가 변화한다: 변화 후의 HP는 상술한 적 중 HP가 가장 높은 적의 HP와 동일하다",
         "Icon": "UI_Icon_RoleCombat_Buff_01"
     },
     {
         "_id": 9,
-        "Name": "Last Stand",
-        "Desc": "Opponents under this effect gain <color style='color:#f39001'>25%</color> ATK. For each opponent defeated, all opponents on the field deal <color style='color:#f39001'>20%</color> increased DMG to characters. Max <color style='color:#f39001'>3</color> stacks.",
+        "Name": "격렬한 저항",
+        "Desc": "해당 효과의 영향을 받은 적의 공격력이 <color style='color:#f39001'>25%</color> 증가한다. 적을 1명 처치할 때마다 현재 필드 위 모든 적이 캐릭터에게 주는 피해가 <color style='color:#f39001'>20%</color> 증가한다. 최대 중첩수: <color style='color:#f39001'>3</color>스택KR0M",
         "Icon": "UI_Icon_RoleCombat_Buff_01"
     },
     {
         "_id": 10,
-        "Name": "Thrilling Duel",
-        "Desc": "When the active character is within the Duel Zone of an elite opponent, that character's DMG will be increased by <color style='color:#f39001'>40%</color>. When they are outside a Duel Zone, they will take DMG every <color style='color:#f39001'>2</color>s.",
+        "Name": "위험한 대결KR0M",
+        "Desc": "필드 위 캐릭터가 정예 적의 결투 영역 내에 있을 시, 해당 캐릭터가 주는 피해가 <color style='color:#f39001'>40%</color> 증가한다. 필드 위 캐릭터가 정예 적의 결투 영역 밖에 있을 시, 해당 캐릭터는 <color style='color:#f39001'>2</color>초마다 피해를 입는다KR0M",
         "Icon": "UI_Icon_RoleCombat_Buff_01"
     },
     {
         "_id": 11,
-        "Name": "Cunning Foe",
-        "Desc": "Opponents affected by this will deal increased DMG to the Ley Line Monolith.",
+        "Name": "교활한 상대KR0M",
+        "Desc": "해당 효과의 영향을 받은 적이 지맥 제압석에 주는 피해가 증가한다",
         "Icon": "UI_Icon_RoleCombat_Buff_01"
     },
     {
         "_id": 12,
-        "Name": "Treacherous Thunder",
-        "Desc": "A period of time after the challenge begins, thunder will descend and strike your characters.",
+        "Name": "위험한 낙뢰KR0M",
+        "Desc": "도전 시작 후 일정 시간이 지나면 낙뢰가 캐릭터를 공격합니다KR0M",
         "Icon": "UI_Icon_RoleCombat_Buff_02"
     },
     {
         "_id": 13,
-        "Name": "Survival Pressure",
-        "Desc": "A period of time after the challenge begins, all party members will continuously lose small amounts of HP.",
+        "Name": "생존 난이도KR0M",
+        "Desc": "도전 시작 후 일정 시간이 지나면 파티 내 모든 캐릭터의 HP가 소폭 지속 감소한다KR0M",
         "Icon": "UI_Icon_RoleCombat_Buff_02"
     }
 ]
@@ -103,152 +103,152 @@ var _effects = [
 var _events = [
     {
         "_id": 1,
-        "Name": "Companion: A Thousand Encounters",
-        "Desc": "When future Events are drawn, one of the selectable events is guaranteed to be a <color style='color:#f39001'>Companion Event</color>",
+        "Name": "서번트·많은 만남KR0M",
+        "Desc": "다음에 사건을 뽑을 시, 대기 사건에 <color style='color:#f39001'>동료 사건</color>이 확정 포함된다KR0M",
         "Icon": "UI_Img_RoleCombat_RoleEvent_FunctionIcon_04"
     },
     {
         "_id": 2,
-        "Name": "Surprise: Reroll!",
-        "Desc": "Gain <color style='color:#f39001'>2</color> chances to reroll selectable events",
+        "Name": "서프라이즈·주사위 다시 굴리기KR0M",
+        "Desc": "대기 사건 초기화 횟수 <color style='color:#f39001'>2</color>회 획득KR0M",
         "Icon": "UI_Img_RoleCombat_RoleEvent_FunctionIcon_04"
     },
     {
         "_id": 3,
-        "Name": "Boon: A Thousand Wonders",
-        "Desc": "When choosing a Wondrous Boon Event, selectable events increase by <color style='color:#f39001'>1</color>",
+        "Name": "버프·많은 사건KR0M",
+        "Desc": "기묘한 버프 사건 선택 시, 대기 사건이 <color style='color:#f39001'>1</color>개 증가한다KR0M",
         "Icon": "UI_Img_RoleCombat_RoleEvent_FunctionIcon_04"
     },
     {
         "_id": 4,
-        "Name": "Surprise: A Thousand Mysteries",
-        "Desc": "When choosing a Mystery Cache Event, selectable events increase by <color style='color:#f39001'>1</color>",
+        "Name": "서프라이즈·많은 수수께끼KR0M",
+        "Desc": "신비한 수확 사건 선택 시, 대기 사건이 <color style='color:#f39001'>1</color>개 증가한다KR0M",
         "Icon": "UI_Img_RoleCombat_RoleEvent_FunctionIcon_04"
     },
     {
         "_id": 5,
-        "Name": "Boon: Ingenious Choice",
-        "Desc": "When choosing a Wondrous Boon Event, you can reset selectable events <color style='color:#f39001'>1</color> times",
+        "Name": "버프·교묘한 선택KR0M",
+        "Desc": "기묘한 버프 사건 선택 시, 대기 사건을 <color style='color:#f39001'>1</color>회 초기화할 수 있다KR0M",
         "Icon": "UI_Img_RoleCombat_RoleEvent_FunctionIcon_04"
     },
     {
         "_id": 6,
-        "Name": "Surprise: Keen Choice",
-        "Desc": "When choosing a Mystery Cache Event, you can reset selectable events <color style='color:#f39001'>1</color> times",
+        "Name": "서프라이즈·예리한 선택KR0M",
+        "Desc": "수수께끼 수확 사건 선택 시 남은 사건을 <color style='color:#f39001'>1</color>회 리셋할 수 있습니다KR0M",
         "Icon": "UI_Img_RoleCombat_RoleEvent_FunctionIcon_04"
     },
     {
         "_id": 7,
-        "Name": "Surprise: Prearranged Program",
-        "Desc": "<color style='color:#f39001'>1</color> additional selectable event options",
+        "Name": "서프라이즈·예비 프로그램KR0M",
+        "Desc": "대기 사건이 <color style='color:#f39001'>1</color>개 증가한다KR0M",
         "Icon": "UI_Img_RoleCombat_RoleEvent_FunctionIcon_04"
     },
     {
         "_id": 8,
-        "Name": "Companion: Rotating Cast",
-        "Desc": "When choosing characters to join the Principal Cast after a Combat Event finishes, you can reset the selectable lineup <color style='color:#f39001'>1</color> times",
+        "Name": "동료·민첩한 라인업KR0M",
+        "Desc": "전투 이벤트 종료 후 캐릭터를 뽑아 대기 파티에 가입시키면 대기 라인업을 <color style='color:#f39001'>1</color>회 초기화할 수 있다KR0M",
         "Icon": "UI_Img_RoleCombat_RoleEvent_FunctionIcon_04"
     },
     {
         "_id": 9,
-        "Name": "Companion: A Thousand Thespians",
-        "Desc": "Increase the selectable lineup of characters to join your Principal Cast by <color style='color:#f39001'>1</color> after Combat Event finishes",
+        "Name": "동료·많은 배우KR0M",
+        "Desc": "전투 이벤트 종료 후 캐릭터를 뽑아 대기 파티에 가입시키면, 대기 라인업의 캐릭터 수가 <color style='color:#f39001'>1</color>명 증가합니다KR0M",
         "Icon": "UI_Img_RoleCombat_RoleEvent_FunctionIcon_04"
     },
     {
         "_id": 10,
-        "Name": "Surprise: A Thousand Benefits",
-        "Desc": "Obtain <color style='color:#f39001'>15</color> more Fantasia Flowers after a Combat Event finishes",
+        "Name": "서프라이즈·큰 수익KR0M",
+        "Desc": "전투 사건 종료 후, 획득하는 [환상의 꽃]이 <color style='color:#f39001'>15</color>개 증가한다KR0M",
         "Icon": "UI_Img_RoleCombat_RoleEvent_FunctionIcon_04"
     },
     {
         "_id": 11,
-        "Name": "Boon: Passionate Support",
-        "Desc": "You are <color style='color:#f39001'>guaranteed</color> to trigger support enhancement effects the next <color style='color:#f39001'>2</color> times you choose Companion or Wondrous Boon Events",
+        "Name": "버프·열정적인 응원KR0M",
+        "Desc": "후속 <color style='color:#f39001'>2</color>회 동안 동료 사건 혹은 기묘한 버프 사건 선택 시 <color style='color:#f39001'>반드시</color> 응원 강화 효과를 발동한다KR0M",
         "Icon": "UI_Img_RoleCombat_RoleEvent_FunctionIcon_04"
     },
     {
         "_id": 1001,
-        "Name": "Companion: Impromptu Encore",
-        "Desc": "Randomly return <color style='color:#f39001'>1</color> characters with 0 Vigor to the Alternate Cast, but characters will begin the current Combat Event with <color style='color:#f39001'>50%</color> HP",
+        "Name": "동료·즉흥 연기KR0M",
+        "Desc": "랜덤으로 지구력 0인 캐릭터 <color style='color:#f39001'>1</color>명을 예비 라인업으로 돌려보내는 대신, 캐릭터는 <color style='color:#f39001'>50%</color>의 HP로 현재 전투 도전을 시작한다KR0M",
         "Icon": "UI_Img_RoleCombat_RoleEvent_FunctionIcon_03"
     },
     {
         "_id": 1002,
-        "Name": "Companion: Congenial Comeback",
-        "Desc": "Restores 1 Vigor to <color style='color:#f39001'>1</color> random characters, but the character(s) will lose <color style='color:#f39001'>5%</color> of their Max HP each time they deal a CRIT Hit, triggering up to once every 1s",
+        "Name": "동료·성황리 재공연KR0M",
+        "Desc": "랜덤으로 캐릭터 <color style='color:#f39001'>1</color>명의 지구력을 1pt 회복하지만, 현재 전투 도전에서 캐릭터가 크리티컬을 발생시킬 때마다 최대 HP의 <color style='color:#f39001'>5%</color>를 잃는다. 해당 효과는 1초마다 최대 1회 발동한다KR0M",
         "Icon": "UI_Img_RoleCombat_RoleEvent_FunctionIcon_03"
     },
     {
         "_id": 1003,
-        "Name": "Boon: Trump Card",
-        "Desc": "All Fantasia Flowers in your possession are consumed. Gain <color style='color:#f39001'>1</color> random Wondrous Boons",
+        "Name": "버프·비장의 도구KR0M",
+        "Desc": "현재 보유한 모든 [환상의 꽃]을 소모하고 랜덤으로 기묘한 버프를 <color style='color:#f39001'>1</color>개 획득한다KR0M",
         "Icon": "UI_Img_RoleCombat_RoleEvent_FunctionIcon_03"
     },
     {
         "_id": 1004,
-        "Name": "Companion: Star-Studded Cast",
-        "Desc": "All Fantasia Flowers in your possession are consumed. <color style='color:#f39001'>1</color> characters are randomly selected to join your Principal Cast",
+        "Name": "동료·화려한 라인업KR0M",
+        "Desc": "현재 보유한 모든 [환상의 꽃]을 소모하고, 랜덤으로 캐릭터 <color style='color:#f39001'>1</color>명을 선택해 대기 파티에 가입시킨다KR0M",
         "Icon": "UI_Img_RoleCombat_RoleEvent_FunctionIcon_03"
     },
     {
         "_id": 2001,
-        "Name": "Boon: Consecutive Countermeasures",
-        "Desc": "Gain <color style='color:#f39001'>1</color> random Wondrous Boons, but after the Combat Event finishes, skip over adding a new character to your Principal Cast",
+        "Name": "버프·연속 대책KR0M",
+        "Desc": "랜덤으로 기묘한 버프 <color style='color:#f39001'>1</color>개를 획득한다. 하지만 전투 사건 완료 후, 파티에 캐릭터 초대 단계를 건너뛴다KR0M",
         "Icon": "UI_Img_RoleCombat_RoleEvent_FunctionIcon_01"
     },
     {
         "_id": 2002,
-        "Name": "Companion: Variable Cast",
-        "Desc": "Invite <color style='color:#f39001'>1</color> random characters to join the Principal Cast, but after the current Combat Event, skip inviting a new character to the Principal Cast",
+        "Name": "동료·유연한 라인업KR0M",
+        "Desc": "랜덤으로 캐릭터 <color style='color:#f39001'>1</color>명을 대기 파티에 가입시킨다. 단, 전투 사건 완료 후 파티에 캐릭터 초대 단계를 건너뛴다KR0M",
         "Icon": "UI_Img_RoleCombat_RoleEvent_FunctionIcon_01"
     },
     {
         "_id": 2003,
-        "Name": "Companion: Overtime Performance",
-        "Desc": "Restore <color style='color:#f39001'>1</color> Vigor to <color style='color:#f39001'>1</color> random characters, but gain <color style='color:#f39001'>30</color> fewer Fantasia Flowers after the Combat Event finishes",
+        "Name": "동료·연장 공연KR0M",
+        "Desc": "랜덤으로 캐릭터 <color style='color:#f39001'>1</color>명의 지구력을 <color style='color:#f39001'>1</color>pt 회복한다. 단, 전투 사건 종료 후 획득하는 [환상의 꽃]이 <color style='color:#f39001'>30</color>개 감소한다KR0M",
         "Icon": "UI_Img_RoleCombat_RoleEvent_FunctionIcon_01"
     },
     {
         "_id": 2004,
-        "Name": "Companion: Role Reprisal",
-        "Desc": "<color style='color:#f39001'>1</color> random characters with 0 Vigor return to your Principal Cast, but you gain <color style='color:#f39001'>20</color> fewer Fantasia Flowers after the Combat Event ends",
+        "Name": "동료·재연KR0M",
+        "Desc": "랜덤으로 지구력 0인 캐릭터 <color style='color:#f39001'>1</color>명을 대기 라인업으로 돌려보낸다. 단, 전투 사건 종료 후 획득하는 [환상의 꽃]이 <color style='color:#f39001'>20</color>개 감소한다KR0M",
         "Icon": "UI_Img_RoleCombat_RoleEvent_FunctionIcon_01"
     },
     {
         "_id": 3001,
-        "Name": "Surprise: Intermission Award",
-        "Desc": "Randomly obtain one of the following: <color style='color:#f39001'>20</color>/<color style='color:#f39001'>60</color>/<color style='color:#f39001'>90</color> Fantasia Flowers",
+        "Name": "서프라이즈·막간의 포상KR0M",
+        "Desc": "아래 보상 중 랜덤 획득: [환상의 꽃] <color style='color:#f39001'>20</color>개/[환상의 꽃] <color style='color:#f39001'>60</color>개/[환상의 꽃] <color style='color:#f39001'>90</color>개KR0M",
         "Icon": "UI_Img_RoleCombat_RoleEvent_FunctionIcon_02"
     },
     {
         "_id": 3002,
-        "Name": "Prize: Try Your Luck",
-        "Desc": "There is a chance to gain <color style='color:#f39001'>90</color> Fantasia Flowers.",
+        "Name": "선물·운에 맡겨KR0M",
+        "Desc": "<color style='color:#f39001'>90</color>개의 「환상의 꽃」 획득 가능KR0M",
         "Icon": "UI_Img_RoleCombat_RoleEvent_FunctionIcon_02"
     },
     {
         "_id": 3003,
-        "Name": "Companion: Spontaneous Encore",
-        "Desc": "Randomly restore 1 Vigor to <color style='color:#f39001'>1</color> or <color style='color:#f39001'>2</color> characters",
+        "Name": "동료·즉흥 연극KR0M",
+        "Desc": "랜덤으로 캐릭터 <color style='color:#f39001'>1</color>명 또는 <color style='color:#f39001'>2</color>명의 지구력을 1pt 회복한다KR0M",
         "Icon": "UI_Img_RoleCombat_RoleEvent_FunctionIcon_02"
     },
     {
         "_id": 3004,
-        "Name": "Boon: Wondrous Gift Box",
-        "Desc": "Gain <color style='color:#f39001'>1</color> random Wondrous Boons",
+        "Name": "버프·마법 선물 상자KR0M",
+        "Desc": "랜덤으로 기묘한 버프를 <color style='color:#f39001'>1</color>개 획득한다KR0M",
         "Icon": "UI_Img_RoleCombat_RoleEvent_FunctionIcon_02"
     },
     {
         "_id": 3005,
-        "Name": "Companion: Raring to Go",
-        "Desc": "Randomly return <color style='color:#f39001'>2</color> characters with 0 Vigor back to the Alternate Cast",
+        "Name": "서번트·정신 격려KR0M",
+        "Desc": "랜덤으로 지구력 0인 캐릭터 <color style='color:#f39001'>2</color>명이 예비 파티로 복귀한다KR0M",
         "Icon": "UI_Img_RoleCombat_RoleEvent_FunctionIcon_02"
     },
     {
         "_id": 3006,
-        "Name": "Companion: Cool Color Combo",
-        "Desc": "Randomly return <color style='color:#f39001'>4</color> characters of a random Elemental Type with 0 Vigor back to the Alternate Cast",
+        "Name": "동료·색감 조합KR0M",
+        "Desc": "랜덤으로 원소 흥미 0pt 및 지구력 0인 캐릭터 <color style='color:#f39001'>4</color>명이 예비 파티로 복귀한다KR0M",
         "Icon": "UI_Img_RoleCombat_RoleEvent_FunctionIcon_02"
     }
 ]
@@ -256,142 +256,142 @@ var _events = [
 var _blessings = [
     {
         "_id": 1,
-        "Name": "Performing Straight Through, with Gusto",
-        "Desc1": "After a character defeats an opponent, they gain a <color style='color:#f39001'>10%</color> All Elemental and Physical DMG bonus for <color style='color:#f39001'>15</color>s. This effect can stack up to <color style='color:#f39001'>3</color> times",
-        "Desc2": "After a character defeats an opponent, they gain a <color style='color:#f39001'>15%</color> All Elemental and Physical DMG bonus for <color style='color:#f39001'>15</color>s. This effect can stack up to <color style='color:#f39001'>3</color> times",
+        "Name": "달아오른 공연장",
+        "Desc1": "적 처치 후, 해당 캐릭터가 <color style='color:#f39001'>10%</color>의 모든 원소 피해 보너스와 물리 피해 보너스를 획득한다. 지속 시간: <color style='color:#f39001'>15</color>초, 최대 중첩수: <color style='color:#f39001'>3</color>스택",
+        "Desc2": "적 처치 후, 해당 캐릭터가 <color style='color:#f39001'>15%</color>의 모든 원소 피해 보너스와 물리 피해 보너스를 획득한다. 지속 시간: <color style='color:#f39001'>15</color>초, 최대 중첩수: <color style='color:#f39001'>3</color>스택",
         "Icon": "UI_Icon_RoleCombat_FightBuff_01"
     },
     {
         "_id": 2,
-        "Name": "Unbroken Dance",
-        "Desc1": "A teamwide tally will be kept of opponents defeated. When the tally reaches <color style='color:#f39001'>30</color>, the count will reset, and all party members will be healed for <color style='color:#f39001'>20%</color> of their max HP",
-        "Desc2": "A teamwide tally will be kept of opponents defeated. When the tally reaches <color style='color:#f39001'>45</color>, the count will reset, and all party members will be healed for <color style='color:#f39001'>20%</color> of their max HP",
+        "Name": "멈추지 않는 춤사위",
+        "Desc1": "적 처치 후 파티 카운트를 진행한다. 카운트 <color style='color:#f39001'>30</color> 달성 시 카운트가 초기화되며 캐릭터 HP 최대치의 <color style='color:#f39001'>20%</color>만큼 파티 내 모든 캐릭터의 HP를 회복한다",
+        "Desc2": "적 처치 후 파티 카운트를 진행한다. 카운트 <color style='color:#f39001'>45</color> 달성 시 카운트가 초기화되며 캐릭터 HP 최대치의 <color style='color:#f39001'>20%</color>만큼 파티 내 모든 캐릭터의 HP를 회복한다",
         "Icon": "UI_Icon_RoleCombat_FightBuff_02"
     },
     {
         "_id": 3,
-        "Name": "Myriad Multicolored Decorations",
-        "Desc1": "When an opponent is defeated, there is a <color style='color:#f39001'>50%</color> chance to unleash an Elemental shockwave at the opponent's location, randomly dealing AoE Pyro/Hydro/Electro/Cryo/Dendro/Geo/Anemo DMG. This effect can be triggered up to once every <color style='color:#f39001'>10</color>s.",
-        "Desc2": "When an opponent is defeated, there is a <color style='color:#f39001'>50%</color> chance to unleash an <color style='color:#f39001'>enhanced</color> Elemental shockwave at the opponent's location, randomly dealing AoE Pyro/Hydro/Electro/Cryo/Dendro/Geo/Anemo DMG. This effect can be triggered up to once every <color style='color:#f39001'>10</color>s.",
+        "Name": "각양 색색의 장식",
+        "Desc1": "적 처치 시 <color style='color:#f39001'>50%</color>의 확률로 적의 위치에 원소 충격파를 발동해 무작위로 불/물/번개/얼음/풀/바위/바람 원소 범위 피해를 준다. 해당 효과는 <color style='color:#f39001'>10</color>초마다 최대 1회 발동된다",
+        "Desc2": "적 처치 시 <color style='color:#f39001'>50%</color>의 확률로 적의 위치에 <color style='color:#f39001'>강화</color> 원소 충격파를 발동해 무작위로 불/물/번개/얼음/풀/바위/바람 원소 범위 피해를 준다. 해당 효과는 <color style='color:#f39001'>10</color>초마다 최대 1회 발동한다",
         "Icon": "UI_Icon_RoleCombat_FightBuff_03"
     },
     {
         "_id": 4,
-        "Name": "High Spirits",
-        "Desc1": "DMG dealt by all party members is increased by <color style='color:#f39001'>3%</color>. For each point of Vigor characters in the party have, DMG dealt is further increased by <color style='color:#f39001'>3%</color>, up to <color style='color:#f39001'>27%</color>",
-        "Desc2": "DMG dealt by all party members is increased by <color style='color:#f39001'>4.5%</color>. For each point of Vigor characters in the party have, DMG dealt is further increased by <color style='color:#f39001'>4.5%</color>, up to <color style='color:#f39001'>40.5%</color>",
+        "Name": "높은 텐션KR0H",
+        "Desc1": "파티 내 모든 캐릭터가 주는 피해가 <color style='color:#f39001'>3%</color> 증가하고, 파티 내 캐릭터가 보유한 지구력 1pt마다 주는 피해가 <color style='color:#f39001'>3%</color> 추가 증가한다. 최대 <color style='color:#f39001'>27%</color> 증가한다KR0M",
+        "Desc2": "파티 내 모든 캐릭터가 주는 피해가 <color style='color:#f39001'>4.5%</color> 증가하고, 파티 내 캐릭터가 보유한 지구력 1pt마다 주는 피해가 <color style='color:#f39001'>4.5%</color> 추가 증가한다. 최대 <color style='color:#f39001'>40.5%</color> 증가한다KR0M",
         "Icon": "UI_Icon_RoleCombat_FightBuff_04"
     },
     {
         "_id": 5,
-        "Name": "Tit-for-Tat Counterplay",
-        "Desc1": "(Only takes effect in Battle: Climactic Showdowns) For <color style='color:#f39001'>30</color>s after characters take the field, their Normal Attacks, Charged Attacks, and Plunging Attacks gain <color style='color:#f39001'>30%</color> increased CRIT Rate and <color style='color:#f39001'>{3}%</color> increased Crit DMG, but take <color style='color:#f39001'>30%</color> more DMG",
-        "Desc2": "(Only takes effect in Battle: Climactic Showdowns) For <color style='color:#f39001'>30</color>s after characters take the field, their Normal Attacks, Charged Attacks, and Plunging Attacks gain <color style='color:#f39001'>45%</color> increased CRIT Rate and <color style='color:#f39001'>{3}%</color> increased Crit DMG, but take <color style='color:#f39001'>30%</color> more DMG",
+        "Name": "첨예한 대립KR0H",
+        "Desc1": "(「전투·강적 대결」에서만 효과 적용) 캐릭터 등장 후 <color style='color:#f39001'>30</color>초 동안 일반 공격, 강공격, 낙하 공격의 치명타 확률이 <color style='color:#f39001'>30%</color>, 치명타 피해가 <color style='color:#f39001'>{3}%</color> 증가한다. 받는 피해는 <color style='color:#f39001'>30%</color> 증가한다KR0M",
+        "Desc2": "(「전투·강적 대결」에서만 효과 적용) 캐릭터 등장 후 <color style='color:#f39001'>30</color>초 동안 일반 공격, 강공격, 낙하 공격의 치명타 확률이 <color style='color:#f39001'>45%</color>, 치명타 피해가 <color style='color:#f39001'>{3}%</color> 증가한다. 받는 피해는 <color style='color:#f39001'>30%</color> 증가한다KR0M",
         "Icon": "UI_Icon_RoleCombat_FightBuff_05"
     },
     {
         "_id": 6,
-        "Name": "Falling Action",
-        "Desc1": "A teamwide tally will be kept after Elemental Bursts are used. When the tally reaches <color style='color:#f39001'>4</color>, the count will be reset and all party members will regain <color style='color:#f39001'>10</color> Elemental Energy",
-        "Desc2": "A teamwide tally will be kept after Elemental Bursts are used. When the tally reaches <color style='color:#f39001'>4</color>, the count will be reset and all party members will regain <color style='color:#f39001'>15</color> Elemental Energy",
+        "Name": "차분한 분위기KR0H",
+        "Desc1": "원소폭발 발동 후 파티에 카운트를 진행한다. 카운트가 <color style='color:#f39001'>4</color>pt에 도달하면 카운트가 초기화되고, 파티 내 모든 캐릭터의 원소 에너지가 <color style='color:#f39001'>10</color>pt 회복된다KR0M",
+        "Desc2": "원소폭발 발동 후 파티에 카운트를 진행한다. 카운트가 <color style='color:#f39001'>4</color>pt에 도달하면 카운트가 초기화되고, 파티 내 모든 캐릭터의 원소 에너지가 <color style='color:#f39001'>15</color>pt 회복된다KR0M",
         "Icon": "UI_Icon_RoleCombat_FightBuff_07"
     },
     {
         "_id": 7,
-        "Name": "Rising Action",
-        "Desc1": "Character's ATK is increased by <color style='color:#f39001'>20%</color> for <color style='color:#f39001'>3</color>s after receiving healing",
-        "Desc2": "Character's ATK is increased by <color style='color:#f39001'>30%</color> for <color style='color:#f39001'>3</color>s after receiving healing",
+        "Name": "격앙된 분위기KR0H",
+        "Desc1": "치유 받은 후 <color style='color:#f39001'>3</color>초 동안 캐릭터의 공격력이 <color style='color:#f39001'>20%</color> 증가한다KR0M",
+        "Desc2": "치유 받은 후 <color style='color:#f39001'>3</color>초 동안 캐릭터의 공격력이 <color style='color:#f39001'>30%</color> 증가한다KR0M",
         "Icon": "UI_Icon_RoleCombat_FightBuff_08"
     },
     {
         "_id": 8,
-        "Name": "Wind Visual Effects",
-        "Desc1": "After the active character triggers a Swirl reaction on an opponent, CRIT DMG increases by <color style='color:#f39001'>10%</color> for <color style='color:#f39001'>6</color>s. This effect can stack up to <color style='color:#f39001'>3</color> times and is removed when the character leaves the field",
-        "Desc2": "After the active character triggers a Swirl reaction on an opponent, CRIT DMG increases by <color style='color:#f39001'>15%</color> for <color style='color:#f39001'>6</color>s. This effect can stack up to <color style='color:#f39001'>3</color> times and is removed when the character leaves the field",
+        "Name": "바람이 부는 시각 효과KR0H",
+        "Desc1": "필드 위 캐릭터가 적에게 확산 반응을 발동하면 치명타 피해가 <color style='color:#f39001'>10%</color> 증가한다. 지속 시간: <color style='color:#f39001'>6</color>초, 최대 중첩수: <color style='color:#f39001'>3</color>스택, 캐릭터 퇴장 시 제거된다KR0M",
+        "Desc2": "필드 위 캐릭터가 적에게 확산 반응을 발동하면 치명타 피해가 <color style='color:#f39001'>15%</color> 증가한다. 지속 시간: <color style='color:#f39001'>6</color>초, 최대 중첩수: <color style='color:#f39001'>3</color>스택, 캐릭터 퇴장 시 제거된다KR0M",
         "Icon": "UI_Icon_RoleCombat_FightBuff_06"
     },
     {
         "_id": 9,
-        "Name": "Whirlwind Lighting Effects",
-        "Desc1": "A tally will be kept for characters after they trigger a Swirl reaction on an opponent. When the tally reaches <color style='color:#f39001'>3</color>, the count will be reset and a vortex shockwave will be unleashed at the opponent's position, dealing AoE Anemo DMG. This effect can be triggered up to once every <color style='color:#f39001'>6</color>s",
-        "Desc2": "A tally will be kept for characters after they trigger a Swirl reaction on an opponent. When the tally reaches <color style='color:#f39001'>3</color>, the count will be reset and an <color style='color:#f39001'>enhanced</color> Vortex Shockwave will be unleashed at the opponent's position, dealing AoE Anemo DMG. This effect can be triggered up to once every 6s",
+        "Name": "열풍 광원 효과",
+        "Desc1": "적에게 확산 반응 발동 후, 해당 캐릭터에게 카운트를 진행한다. 카운트가 <color style='color:#f39001'>3</color>pt에 도달하면 카운트가 초기화되며, 적의 위치에 소용돌이 충격파를 발동해 바람 원소 범위 피해를 준다. 해당 효과는 <color style='color:#f39001'>6</color>초마다 최대 1회 발동된다KR0M",
+        "Desc2": "적에게 확산 반응을 발동한 후, 해당 캐릭터에게 카운트를 진행한다. 카운트가 <color style='color:#f39001'>3</color>pt에 도달하면 카운트가 초기화되며 적의 위치에 <color style='color:#f39001'>강화</color> 소용돌이 충격파를 발동해 바람 원소 범위 피해를 준다. 해당 효과는 6초마다 최대 1회 발동된다KR0M",
         "Icon": "UI_Icon_RoleCombat_FightBuff_09"
     },
     {
         "_id": 10,
-        "Name": "Pyrotechnic Special Effects",
-        "Desc1": "A tally will be kept for the active character when they use Normal, Charged, or Plunging Attacks to deal Pyro DMG to an opponent. When the tally reaches <color style='color:#f39001'>4</color>, the count will be reset and an Infernal Shockwave will be unleashed at the opponent's position, dealing AoE Pyro DMG. This effect can be triggered up to once every <color=f39001>3</color>s, and the count will be cleared when the character leaves the field",
-        "Desc2": "A tally will be kept for the active character when they use Normal, Charged, or Plunging Attacks to deal Pyro DMG to an opponent. When the tally reaches <color style='color:#f39001'>4</color>, the count will be reset and an Infernal Shockwave will be unleashed at the opponent's position, dealing AoE Pyro DMG. This effect can be triggered up to once every <color=f39001>3</color>s, and the count will be cleared when the character leaves the field",
+        "Name": "폭파 특수 효과",
+        "Desc1": "현재 필드 위 캐릭터가 일반 공격, 강공격, 낙하 공격으로 적에게 불 원소 피해를 줄 시, 해당 캐릭터에게 카운트를 진행한다. 카운트가 <color style='color:#f39001'>4</color>pt 달성 시, 카운트가 초기화되며 적의 위치에 화염 충격파를 발동해 불 원소 범위 피해를 준다. 해당 효과는 <color style='color:#f39001'>3</color>초마다 최대 1회 발동된다. 캐릭터 퇴장 시 카운트가 제거된다KR0M",
+        "Desc2": "현재 필드 위 캐릭터가 일반 공격, 강공격, 낙하 공격으로 적에게 불 원소 피해를 줄 시, 해당 캐릭터에게 카운트를 진행한다. 카운트가 <color style='color:#f39001'>4</color>pt 달성 시, 카운트가 초기화되며 적의 위치에 <color style='color:#f39001'>강화</color> 화염 충격파를 발동해 불 원소 범위 피해를 준다. 해당 효과는 <color style='color:#f39001'>3</color>초마다 최대 1회 발동된다. 캐릭터 퇴장 시 카운트가 제거된다KR0M",
         "Icon": "UI_Icon_RoleCombat_FightBuff_10"
     },
     {
         "_id": 11,
-        "Name": "Lightning Lighting Effects",
-        "Desc1": "The active character receives <color style='color:#f39001'>15%</color> more DMG; when they receive healing, call down Thunderstrikes on up to 5 nearby opponents, dealing Electro DMG. This effect can be triggered up to once every <color style='color:#f39001'>3</color>s.",
-        "Desc2": "The active character receives <color style='color:#f39001'>15%</color> more DMG; when they receive healing, call down <color style='color:#f39001'>enhanced</color> Thunderstrikes on up to 5 nearby opponents, dealing Electro DMG. This effect can be triggered up to once every <color style='color:#f39001'>3</color>s.",
+        "Name": "벼락 광원 효과",
+        "Desc1": "현재 필드 위 캐릭터가 받는 피해가 <color style='color:#f39001'>15%</color> 증가한다. 캐릭터가 현재 필드 위에서 치유를 받을 시, 주변 최대 5명의 적에게 낙뢰를 내려 번개 원소 피해를 준다. 해당 효과는 <color style='color:#f39001'>3</color>초마다 최대 1회 발동한다KR0M",
+        "Desc2": "현재 필드 위 캐릭터가 받는 피해가 <color style='color:#f39001'>15%</color> 증가한다. 캐릭터가 현재 필드 위에서 치유를 받을 시, 주변 최대 5명의 적에게 <color style='color:#f39001'>강화</color> 낙뢰를 내려 번개 원소 피해를 준다. 해당 효과는 <color style='color:#f39001'>3</color>초마다 최대 1회 발동한다KR0M",
         "Icon": "UI_Icon_RoleCombat_FightBuff_11"
     },
     {
         "_id": 12,
-        "Name": "Sword of Damocles Decoration",
-        "Desc1": "When non-active characters deal Elemental Skill DMG to opponents, mark them for <color style='color:#f39001'>6</color>s. When active characters deal DMG of the same Elemental Type to marked opponents, a Radiant Blade descends on them dealing Physical DMG. This effect can be triggered up to once every <color style='color:#f39001'>2</color>s",
-        "Desc2": "When non-active characters deal Elemental Skill DMG to opponents, mark them for <color style='color:#f39001'>6</color>s. When active characters deal DMG of the same Elemental Type to marked opponents, an <color style='color:#f39001'>enhanced</color> Radiant Blade descends on them dealing Physical DMG. This effect can be triggered up to once every <color style='color:#f39001'>2</color>s",
+        "Name": "매달린 검 장식",
+        "Desc1": "대기 중인 캐릭터가 적에게 원소전투 스킬 피해를 줄 시, 해당 적에게 <color style='color:#f39001'>6</color>초 동안 지속되는 표식을 부여한다. 현재 필드 위에 있는 캐릭터가 표식을 보유한 적에게 같은 원소 타입의 피해를 줄 시, 해당 적에게 광휘의 검을 내려 물리 피해를 준다. 해당 효과는 <color style='color:#f39001'>2</color>초마다 최대 1회 발동된다KR0M",
+        "Desc2": "대기 중인 캐릭터가 적에게 원소전투 스킬 피해를 줄 시, 해당 적에게 <color style='color:#f39001'>6</color>초 동안 지속되는 표식을 부여한다. 현재 필드 위에 있는 캐릭터가 표식을 보유한 적에게 같은 원소 타입의 피해를 줄 시, 해당 적에게 광휘의 검을 <color style='color:#f39001'>강화</color>해 물리 피해를 준다. 해당 효과는 <color style='color:#f39001'>2</color>초마다 최대 1회 발동된다KR0M",
         "Icon": "UI_Icon_RoleCombat_FightBuff_12"
     },
     {
         "_id": 13,
-        "Name": "Lightning Focus",
-        "Desc1": "When the attacks of the active character hit an opponent and they have more than <color style='color:#f39001'>70%</color> Elemental Energy, unleash a Boltburst Shockwave at the opponent's position that deals AoE Electro DMG. This effect can be triggered up to once every <color style='color:#f39001'>6</color>s",
-        "Desc2": "When the attacks of the active character hit an opponent and they have more than <color style='color:#f39001'>70%</color> Elemental Energy, unleash an <color style='color:#f39001'>enhanced</color> Boltburst Shockwave at the opponent's position that deals AoE Electro DMG. This effect can be triggered up to once every <color style='color:#f39001'>6</color>s",
+        "Name": "뇌광 집중 조명",
+        "Desc1": "원소 에너지가 <color style='color:#f39001'>70%</color> 이상인 필드 위 캐릭터의 공격이 적에게 명중하면, 적의 위치에 뇌폭 충격파를 발동해 번개 원소 범위 피해를 준다. 해당 효과는 <color style='color:#f39001'>6</color>초마다 최대 1회 발동한다KR0M",
+        "Desc2": "원소 에너지가 <color style='color:#f39001'>70%</color> 이상인 현재 필드 위 캐릭터의 공격이 적에게 명중하면, 적의 위치에 <color style='color:#f39001'>강화</color> 뇌폭 충격파를 발동해 번개 원소 범위 피해를 준다. 해당 효과는 <color style='color:#f39001'>6</color>초마다 최대 1회 발동된다KR0M",
         "Icon": "UI_Icon_RoleCombat_FightBuff_13"
     },
     {
         "_id": 14,
-        "Name": "Stunning Stage Lighting",
-        "Desc1": "A tally will be kept for the active character when they deal a CRIT Hit to an opponent. When the tally reaches <color style='color:#f39001'>4</color>, the count will be reset and an elemental shockwave will be unleashed at the opponent's position, randomly dealing AoE Pyro, Hydro, Electro, or Cryo DMG. This effect can be triggered up to once every <color style='color:#f39001'>3</color>s, and the count will be cleared when the character leaves the field",
-        "Desc2": "A tally will be kept for the active character when they deal a CRIT Hit to an opponent. When the tally reaches <color style='color:#f39001'>4</color>, the count will be reset and an <color style='color:#f39001'>enhanced</color> elemental shockwave will be unleashed at the opponent's position, randomly dealing AoE Pyro, Hydro, Electro, or Cryo DMG. This effect can be triggered up to once every <color style='color:#f39001'>3</color>s, and the count will be cleared when the character leaves the field",
+        "Name": "화려한 조명",
+        "Desc1": "현재 필드 위 캐릭터가 적에게 치명타 발생 시, 해당 캐릭터에게 카운트를 진행한다. 카운트가 <color style='color:#f39001'>4</color>pt 달성 시 초기화되며 적의 위치에 원소 충격파를 발동해 랜덤으로 불/물/번개/얼음 원소 범위 피해를 준다. 해당 효과는 <color style='color:#f39001'>3</color>초마다 최대 1회 발동된다. 캐릭터 퇴장 시 카운트가 제거된다KR0M",
+        "Desc2": "현재 필드 위 캐릭터가 적에게 치명타 발생 시, 해당 캐릭터에게 카운트를 진행한다. 카운트가 <color style='color:#f39001'>4</color>pt 달성 시 초기화되며 적의 위치에 <color style='color:#f39001'>강화</color> 원소 충격파를 발동해 랜덤으로 불/물/번개/얼음 원소 범위 피해를 준다. 해당 효과는 <color style='color:#f39001'>3</color>초마다 최대 1회 발동된다. 캐릭터 퇴장 시 카운트가 제거된다KR0M",
         "Icon": "UI_Icon_RoleCombat_FightBuff_14"
     },
     {
         "_id": 15,
-        "Name": "Flickering Shock",
-        "Desc1": "When Overloaded is triggered on an opponent, a shockwave will be unleashed at the opponent's position, dealing Physical DMG. This effect can be triggered up to once every <color style='color:#f39001'>4</color>s",
-        "Desc2": "When Overloaded is triggered on an opponent, an <color style='color:#f39001'>enhanced</color> shockwave will be unleashed at the opponent's position, dealing Physical DMG. This effect can be triggered up to once every <color style='color:#f39001'>4</color>s",
+        "Name": "번쩍이는 충격",
+        "Desc1": "적에게 과부하 반응 발동 시 적의 위치에 충격파를 발동해 물리 피해를 준다. 해당 효과는 <color style='color:#f39001'>4</color>초마다 최대 1회 발동된다KR0M",
+        "Desc2": "적에게 과부하 반응 발동 시, 적의 위치에 충격파를 <color style='color:#f39001'>강화</color>해 물리 피해를 준다. 해당 효과는 <color style='color:#f39001'>4</color>초마다 최대 1회 발동된다KR0M",
         "Icon": "UI_Icon_RoleCombat_FightBuff_15"
     },
     {
         "_id": 22,
-        "Name": "Revenge Sequence",
-        "Desc1": "After the value of their Bond of Life increases or decreases, that character's ATK increases by <color style='color:#f39001'>12%</color> for <color style='color:#f39001'>8</color>s. Max <color style='color:#f39001'>4</color> stacks, each stack is independent",
-        "Desc2": "After the value of their Bond of Life increases or decreases, that character's ATK increases by <color style='color:#f39001'>18%</color> for <color style='color:#f39001'>8</color>s. Max <color style='color:#f39001'>4</color> stacks, each stack is independent",
+        "Name": "복수 장면",
+        "Desc1": "생명의 계약 수치 증가 또는 감소 후, 해당 캐릭터의 공격력이 <color style='color:#f39001'>12%</color> 증가한다. 지속 시간: <color style='color:#f39001'>8</color>초, 최대 중첩수: <color style='color:#f39001'>4</color>스택. 스택마다 지속 시간은 독립적으로 계산한다KR0M",
+        "Desc2": "생명의 계약 수치 증가 또는 감소 후, 해당 캐릭터의 공격력이 <color style='color:#f39001'>18%</color> 증가한다. 지속 시간: <color style='color:#f39001'>8</color>초, 최대 중첩수: <color style='color:#f39001'>4</color>스택. 스택마다 지속 시간은 독립적으로 계산한다KR0M",
         "Icon": "UI_Icon_RoleCombat_FightBuff_22"
     },
     {
         "_id": 23,
-        "Name": "Moment to Shine",
-        "Desc1": "Characters gain a <color style='color:#f39001'>18%</color> All Elemental and Physical DMG bonus for <color style='color:#f39001'>5</color>s after triggering an Overloaded reaction on opponents",
-        "Desc2": "Characters gain a <color style='color:#f39001'>27%</color> All Elemental and Physical DMG bonus for <color style='color:#f39001'>5</color>s after triggering an Overloaded reaction on opponents",
+        "Name": "빛나는 순간",
+        "Desc1": "캐릭터가 적에게 과부하 반응 발동 후, 모든 원소 피해 보너스와 물리 피해 보너스를 <color style='color:#f39001'>18%</color> 획득한다. 지속 시간: <color style='color:#f39001'>5</color>초KR0M",
+        "Desc2": "캐릭터가 적에게 과부하 반응 발동 후, 모든 원소 피해 보너스와 물리 피해 보너스를 <color style='color:#f39001'>27%</color> 획득한다. 지속 시간: <color style='color:#f39001'>5</color>초KR0M",
         "Icon": "UI_Icon_RoleCombat_FightBuff_23"
     },
     {
         "_id": 24,
-        "Name": "Burning Passion",
-        "Desc1": "When a character triggers Vaporize, Melt, Overloaded, Burning, Burgeon, Pyro Swirl, or Pyro Crystallize reactions on an opponent, the affected opponents' All Elemental RES and Physical RES is reduced by <color style='color:#f39001'>10%</color> for <color style='color:#f39001'>3</color>s",
-        "Desc2": "When a character triggers Vaporize, Melt, Overloaded, Burning, Burgeon, Pyro Swirl, or Pyro Crystallize reactions on an opponent, the affected opponents' All Elemental RES and Physical RES is reduced by <color style='color:#f39001'>15%</color> for <color style='color:#f39001'>3</color>s",
+        "Name": "뜨거운 흥미",
+        "Desc1": "캐릭터가 적에게 증발, 융해, 과부하, 연소, 발화, 불 원소 확산, 불 원소 결정 반응 발동 후, 적의 모든 원소 내성과 물리 내성이 <color style='color:#f39001'>10%</color> 감소한다. 지속 시간: <color style='color:#f39001'>3</color>초KR0M",
+        "Desc2": "캐릭터가 적에게 증발, 융해, 과부하, 연소, 발화, 불 원소 확산, 불 원소 결정 반응 발동 후, 적의 모든 원소 내성과 물리 내성이 <color style='color:#f39001'>15%</color> 감소한다. 지속 시간: <color style='color:#f39001'>3</color>초KR0M",
         "Icon": "UI_Icon_RoleCombat_FightBuff_24"
     },
     {
         "_id": 25,
-        "Name": "Tightly Plotted",
-        "Desc1": "For <color style='color:#f39001'>8</color>s after the active character uses an Elemental Skill, the CRIT Rate for that character's Normal Attacks increases by <color style='color:#f39001'>10%</color> and CRIT DMG increases by <color style='color:#f39001'>20%</color>",
-        "Desc2": "For <color style='color:#f39001'>8</color>s after the active character uses an Elemental Skill, the CRIT Rate for that character's Normal Attacks increases by <color style='color:#f39001'>15%</color> and CRIT DMG increases by <color style='color:#f39001'>30%</color>",
+        "Name": "치밀한 구성",
+        "Desc1": "필드 위 캐릭터가 원소전투 스킬을 발동한 후 <color style='color:#f39001'>8</color>초 동안 해당 캐릭터의 일반 공격의 치명타 확률이 <color style='color:#f39001'>10%</color> 증가하고 치명타 피해가 <color style='color:#f39001'>20%</color> 증가한다KR0M",
+        "Desc2": "필드 위 캐릭터가 원소전투 스킬을 발동한 후 <color style='color:#f39001'>8</color>초 동안 해당 캐릭터의 일반 공격의 치명타 확률이 <color style='color:#f39001'>15%</color> 증가하고 치명타 피해가 <color style='color:#f39001'>30%</color> 증가한다KR0M",
         "Icon": "UI_Icon_RoleCombat_FightBuff_25"
     },
     {
         "_id": 26,
-        "Name": "Pivotal Moment",
-        "Desc1": "After this character receives healing, the DMG their Elemental Skill deals is increased by <color style='color:#F39000FF'>8%</color> for <color style='color:#f39001'>8</color>s. Up to <color style='color:#f39001'>3</color> stacks, each stack is independent",
-        "Desc2": "After this character receives healing, the DMG their Elemental Skill deals is increased by <color style='color:#F39000FF'>12%</color> for <color style='color:#f39001'>8</color>s. Up to <color style='color:#f39001'>3</color> stacks, each stack is independent",
+        "Name": "하이라이트",
+        "Desc1": "캐릭터가 치유받은 후, 해당 캐릭터가 주는 원소전투 스킬 피해가 <color style='color:#f39001'>8%</color> 증가한다. 지속 시간: <color style='color:#f39001'>8</color>초, 최대 중첩수: <color style='color:#f39001'>3</color>스택. 스택마다 지속 시간은 독립적으로 계산된다KR0M",
+        "Desc2": "캐릭터가 치유받은 후, 해당 캐릭터가 주는 원소전투 스킬 피해가 <color style='color:#f39001'>12%</color> 증가한다. 지속 시간: <color style='color:#f39001'>8</color>초, 최대 중첩수: <color style='color:#f39001'>3</color>스택. 스택마다 지속 시간은 독립적으로 계산된다KR0M",
         "Icon": "UI_Icon_RoleCombat_FightBuff_26"
     }
 ]
@@ -400,202 +400,202 @@ var _slips = [
     {
         "_id": 1,
         "Name": "",
-        "Desc": "\"A swordsman's blade and their heart are linked.<br>To change one's spirit is to change one's sword.<br>The sword of one who seeks to defend is calm and controlled, while a blade of fury is keen and spiteful.\"<br>— Shifting Forms of Favonius Bladework (I)<br><br>To hold regret and sorrow within oneself is unspeakable agony, to roast your very soul.<br>Do not allow your soul to be scorched, charred black by flame.<br>A mind consumed by misery and agony is a lure for tragedy and destruction.<br>Know, then, to nourish your heart as if it were a flower to be cared for.<br>A spring of sweet waters lies within the depths of your soul — and even amid despair, there is hope."
+        "Desc": "「검사의 검은 자신의 마음과 연결되어 있다.<br>마음을 바꾸는 것은 자신의 검을 바꾸는 것과 다름없다.<br>수호의 마음으로 휘두른 검은 평화롭고 절제되어 있으며, 분노로 휘두른 검은 날카롭고 독기가 서려 있다」<br>——페보니우스 검술 변천사·서장<br><br>원한과 슬픔이 마음을 고문할 때 고통을 털어놓을 대상이 없으면,<br>영혼이 까맣게 타버리지 않도록 조심하라.<br>슬픔과 고통에 빠져 있으면 비극과 파멸에 쉽게 이끌린다.<br>늘 꽃을 가꾸듯 자신의 영혼을 가꿔라.<br>샘물은 당신의 영혼 깊은 곳에 숨어있으니까, 절망 속에도 희망은 있기 마련이다"
     },
     {
         "_id": 2,
         "Name": "",
-        "Desc": "\"There is time for you and me, enough to hesitate a hundred times.<br>Dally and daydream a hundred times, before one eats one's bread and tea.<br>Shake one's head and give up a hundred times, as the wrinkles climb to your eyes and no teeth remain to adorn your mouth.\"<br>— Breeze Amidst the Forest: Spins-In-Circles Simon<br><br>If you fall to stagnation, the way forward and back will be obscured.<br>At such times, any rash decision is merely an opportunity for future misfortune to ambush you.<br>Know that stopping to think things over is no sign of weakness, but always remember that your body is subject to the ticking clock.<br>And when the timepiece rings, you must make your move."
+        "Desc": "「너와 나에게는 늘 시간이 있다. 망설일 시간은 백 번도 넘친다.<br>망설임도 백 번, 허황된 생각도 백 번. 빵을 먹고 차를 마시기 전까지.<br>백 번을 고개를 저으며 포기했다. 주름은 눈가를 타고 이미 이에 대한 생각은 잊혔다」<br>——숲속의 바람·빙빙 도는 시몬<br><br>상황이 복잡해져 나아갈 길과 물러설 길을 알 수 없다.<br>이때 급하게 결정한 건 후에 일어날 불행을 미리 알리는 것이다.<br>발걸음을 멈추고 생각하는 것은 결코 나약한 행동이 아니다.<br>하지만 몸의 시계가 늘 작동하고 있다는 것을 명심해야 한다.<br>시곗바늘이 움직이면 마지막 한 걸음을 반드시 내디딜 것이다KR0M"
     },
     {
         "_id": 3,
         "Name": "",
-        "Desc": "\"It would appear that the hilichurls possess no concept of either the past or future, living only in the present.<br>They do not intentionally store food for survival, nor do they honor the memory of their deceased forebears.\"<br>— Hilichurl Cultural Customs (II)<br><br>Random little things can bring great happiness, inspiring laughter and smiles into which sunlight seeps.<br>Yet one can never have too much joy, and thus, the happiness of the present should be treasured.<br>Our lives are made up of countless fleeting \"present\" moments that pass us by.<br>Even hilichurls, therefore, know the meaning of \"living in the present.\"<br>Seize these beautiful moments and string them together into joys still greater."
+        "Desc": "「츄츄족은 마치 『과거』와 『미래』라는 개념은 없고 오직 『현재』를 위해서만 살아가는 것 같다. 그들은 이후의 생존을 위해 양식을 저장한다던가 죽은 선배들을 기념하지도 않는다」<br>——츄츄족 풍습 고찰·2권<br><br>우연한 사소한 일이 즐거움을 가져다주고, 웃음 속에 햇빛이 스며든다.<br>즐거움은 많을수록 좋다. 그러므로 지금의 즐거움은 소중히 여겨야 한다.<br>인생은 무수히 많은 「현재」로 이루어져 있다.<br>그리고 「현재를 살라」는 가르침은 츄츄족조차 알고 있다.<br>이 아름다운 순간을 하나로 엮으면 행복을 얻을 수 있을 것이다"
     },
     {
         "_id": 4,
         "Name": "",
-        "Desc": "\"The newly built holy place was vast and elegant. The artisans had poured all their talent and imagination into its construction.<br>The believers, overcome by euphoria, could not know that a single brick was missing from beneath the freshly painted altar.<br>Even the lead artisan had forgotten about this.<br>But in a mere three years, the whole structure would collapse in a storm for want of that single missing brick.\"<br>— Tales of the Holy Place<br><br>What we wish in our hearts to make reality, we pour all our soul into making perfect.<br>But beware the flaws that lie beneath a shining surface.<br>The surface of the sea is often calmest just before a tidal wave, and disaster needs but an instant to strike.<br>The flight of birds signals the coming tempest, and the mountains roar before an avalanche.<br>All evils have their portents, so be sure to keep your eyes wide open."
+        "Desc": "「장인들의 모든 재능과 상상력을 쏟아부어 새로 세운 성당은 높고 우아했다.<br>흥분에 취한 신도들은 알지 못했다. 아직 마르지 않은 성좌 밑에 벽돌이 하나 빠졌다는 사실을 말이다.<br>최고의 장인조차 그 사실을 잊었다.<br>그리고 3년 후, 빠진 벽돌 하나로 인해 성당 전체가 폭풍우에 무너졌다」——성당 역사<br><br>상상이 이루어지고 눈앞의 모든 것이 완벽해 보여도 방심하지 말라.<br>위험은 완벽함 아래에 숨어있을 수 있다.<br>해일 전야는 고요하지만, 해일은 순식간에 들이닥친다.<br>마치 새들이 폭풍우를 예언하거나 산속 굉음이 눈사태를 알리는 것처럼 말이다.<br>모든 불행에는 징조가 있으니까 눈 똑바로 떠야 한다"
     },
     {
         "_id": 5,
         "Name": "",
-        "Desc": "\"Apples and sunsettias are the most common and economical fruits available on the markets during harvest season.<br>Between the two, apples have the longer ripening period, and are consequently sweeter, possessing greater sugar content.\"<br>— Mondstadt Botanical Yearbook<br><br>Having persevered to the very end, the light of dawn is but a heartbeat away.<br>Your lengthy exhaustion shall receive succor, and the future is suffused with honeyed sweetness.<br>The fruit of your sweating brow is about to ripen — you need only reach out and pluck it.<br>The harvest reaped by the hardworking is the most marvelous tale in this world.<br>So rejoice and be merry, for this labor shall soon be your richest reward."
+        "Desc": "「수확철 시장에서 가장 흔한 경제 과일은 사과와 일몰 열매다.<br>사과는 일몰 열매보다 열매기가 더 길고 당도와 당분이 더 높다」<br>——몬드 식물 연구 연감<br><br>마지막 고비까지 버텼다. 여명이 바로 눈앞이다.<br>긴 피로는 위로받을 것이고 달콤한 미래의 향기가 풍겨올 것이다.<br>땀으로 가꾼 과일이 무르익었으니까 수확하면 된다.<br>노력한 사람이 보상받는 것은 세상에서 가장 아름다운 이야기다.<br>기뻐하라, 이 고생은 결국 소중한 재산이 될 것이니"
     },
     {
         "_id": 6,
         "Name": "",
-        "Desc": "\"All I have said above is based on daily experience, but what of things beyond that basis?<br>Just as the wise have said, once intelligence departs the borders of experience, it enters the realm of flighty fantasy,<br>And thus, this tome can provide no answers to such questions.\"<br>— Along with Divinity (IX)<br><br>It is futile to agonize over things that have yet to come to pass.<br>Rather than hesitate, why not take the first step, boldly pushing forward?<br>The path ahead may be fraught with unknown difficulties, but it matters not.<br>In this, your past experiences shall be your greatest teacher."
+        "Desc": "「여기까지 말한 것들은 모두 일상적인 경험에서 비롯된 판단이다. 그럼 경험 이외에는 어떨까?<br>철학가들이 말하길, 이성이 경험의 경계를 넘으면 더 이상 적당한 판단이 되지 못하고 허황된 공상이 되기 때문이다.<br>따라서 이 책은 답할 수 없는 질문이다.」<br>——신과 함께하는 여정·9권<br><br>일어나지 않은 일을 고민해 봤자 헛수고다.<br>망설이지 말고 용감하게 앞으로 나아가자.<br>앞길에 있을 미지의 어려움은 상관없다.<br>지나온 경험은 너의 가장 훌륭한 스승이 될 테니까KR0M"
     },
     {
         "_id": 7,
         "Name": "",
-        "Desc": "\"Watching the rose blooms as they twist and twine<br>Like arms scatt'ring gold seeds they do thrust out<br>Their red skirts flowing in the wind do wind<br>Withered  — their gold the yard is strewn about.\"<br>— Breeze Upon the Lake: A Midsummer Night's Song<br><br>Do not allow trivial everyday drudgery to trip you up,<br>Nor should you let those boring anxieties take over your life.<br>Strike out, while the fire in your heart yet burns!<br>Bloom at the most opportune time like the rose,<br>Even if the price is that you must wither, shall it not have been worth it?"
+        "Desc": "[피어나는 장미에 감싸여 있어,<br>금을 뿌리는 팔을 뻗어라.<br>붉은 치맛자락은 바람에 흩날리고,<br>시들면 금실로 정원을 물들인다.]<br>——호수바람·한여름 밤의 노래<br><br>그런 사소한 일로 발걸음을 멈추지 말고,<br>따분한 근심에 삶을 빼앗기지 말라.<br>마음속의 불꽃이 꺼지기 전에 움직이자!<br>장미꽃처럼 가장 아름다운 계절에 피어나라.<br>그 가격으로 시들어 버릴지라도 아깝지 않다.KR0M"
     },
     {
         "_id": 8,
         "Name": "",
-        "Desc": "\"Don't fret, my friend.\"<br>Said the sly fox with a chuckle,<br><br>\"Just stay in that tree hollow first. Once you've digested that fruit in your tummy and return to how you were, you'll be able to get out just fine.\"<br>— Mondstadt Fables Omnibus (XII): The Tale of Two Foxes<br><br>The answer to intractable troubles can prove beyond the scope of your best efforts.<br>But perhaps it is not a question of ability, but one of timing.<br>In your darkest hour, the light at the end of the tunnel may be seen most clearly, and all the problems that beset you may be effortlessly solved.<br>Come, friend. No need to be anxious about such things. Simply let time bring you an answer."
+        "Desc": "「『서두르지 말게, 친구』」<br>교활한 여우가 웃으며 말했다.<br><br>「넌 일단 나무 구멍에 있어. 배 속의 열매를 다 소화하고 원래 모습으로 돌아오면 자연스레 나올 수 있어」<br>——몬드 동물 우화집·12권·두 마리 여우의 이야기<br><br>순간 해결하기 어려운 곤경에 빠졌을 때는 아무리 머리를 쥐어 짜도 답을 얻을 수 없다.<br>능력이 부족해서가 아니라 그냥 시기가 아직 오지 않아서일지도 모른다.<br>때가 돼서 모든 문제가 자연스레 해결될 것이다.<br>친구여, 당황하지 말고 시간을 기다려 보자KR0M"
     },
     {
         "_id": 9,
         "Name": "",
-        "Desc": "\"At last, when aristocratic rule was established,<br>The wondrous era brought about by their trailblazing would end.<br>The people remembered their heroic ancestors with fondness,<br>But they had to, at last, confront the dark reality facing them.\"<br>— History of Kings and Clans: Tyrants, Heirs, and Rebels (I)<br><br>Nostalgia is a tempting prospect when plagued by difficulty and doubt.<br>Yet no matter how one yearns and reminiscences, those past joys have long turned to smoke and mist.<br>If you lack the courage to step forward, the path to the future shall never open."
+        "Desc": "「드디어 귀족 통치가 확립되자<br>개척 정신이 활발하던 시대가 끝났다.<br>영광스러운 선조들을 아무리 그리워하더라도<br>사람들은 결국 눈앞의 어둡고 칙칙한 현실을 마주해야만 했다」<br>——왕과 귀족사·참주, 귀족과 반역자·1권<br><br>어려움과 막막함에 빠졌을 때 종종 과거를 그리워하곤 한다.<br>그러나 아무리 그리워하더라도 과거의 즐거움은 연기처럼 사라져버린다.<br>용감하게 발걸음을 내딛지 않으면 미래로 향하는 길은 열리지 않는다KR0M"
     },
     {
         "_id": 10,
         "Name": "",
-        "Desc": "\"Weep not for the withered leaf,<br>In spring winds shall it sprout again.<br>And even the dew of autumn's dawn,<br>Must fall as nourishing rain.\"<br>— Breeze Amidst the Forest: Third Autumn Wind Song<br><br>They say that fate is fickle, but the seasons turn as they ever have.<br>Know that shriveled glory is but a pale shade of living.<br>Things in life cannot be forced into being, so one might as well go with the flow and embrace what comes.<br>Whether laughter or tears, all are part and parcel of living."
+        "Desc": "「시들어가는 낙엽을 위해 애탄할 필요 없어,<br>다음 해의 봄바람이 불어오면 새싹이 피겠지.<br>가을의 아침 이슬이 맑아지듯,<br>산림을 적셔 내릴 비가 되리라.」<br>——숲속의 바람·가을바람 셋째 악장<br><br>운명은 변하지 않지만, 사계절은 늘 처음처럼 돌아온다.<br>일시의 성쇠는 삶의 찰나에 불과하다는 것을 알아야 한다.<br>세상의 일은 억지로 할 수 없으니, 자연의 흐름에 순응하는 것이 좋을 것이다.<br>웃음과 눈물은 결국 삶의 맛이니까KR0M"
     },
     {
         "_id": 11,
         "Name": "",
-        "Desc": "\"Once, I quarreled much with this world,<br>But the flame of my rage has since been quelled by life.<br>That was the epitaph I once wrote for myself,<br>But those are all empty words now,<br>For the good doctor has plucked that terrible, harmful button from my throat.\"<br>— Breeze Amidst the Forest: Anecdotal Anthology Part VI<br><br>When unfortunate incidents occur, good luck waves at you from secret places.<br>You will find an opportunity for a \"turnaround\" hidden in the most unexpected of corners.<br>What comes after can only be \"better and best.\"<br>Perhaps taking the opportunity to sort things out at home will result in unexpected gains?"
+        "Desc": "「나는 이 세상과 많은 논쟁을 했었다.<br>이제 나의 분노는 생명이 사그라들면서 가라앉았다. <br>이건 원래 내가 스스로에게 새길 묘지명이었다.<br>하지만 이젠 이 글자들은 헛되고 쓸모없다.<br>좋은 의사가 내 목구멍에 있는 악랄한 단추를 빼냈다」<br>——숲속의 바람·이야기 모음집 여섯 번째<br><br>불행한 상황이 발생했을 때, 행운은 어두운 곳에서 조용히 손을 흔든다.<br>예상치 못한 곳에 종종 「전환점」이 숨겨져 있다.<br>이어지는 일은 모두 더 좋은, 가장 좋은 일이 될 것이다.<br>이 기회에 거처를 정리하면 의외의 수확이 있을 수도 있다KR0M"
     },
     {
         "_id": 12,
         "Name": "",
-        "Desc": "\"Just yesterday he was a high and mighty tyrant, claiming to hold the peoples' fate in his hands.<br>Yet today, he has transformed into an earnest believer, begging for the Anemo Archon's forgiveness.<br>Let us throw him into the dungeons!<br>For did he not spend his life before in opulent luxury, nothing more than a prisoner to desire?\"<br>— History of Kings and Clans: Tyrants, Heirs, and Rebels (XII)<br><br>Dissatifaction with present circumstances is suffocating, leading to much inward lamentation.<br>Fortune favors those who reach out early, so make preparations to make that stitch in time.<br>If you wait until sunset's final rays shine upon the treetops and the springwater beneath your feet is but parched riverbed...<br>At that point, no amount of inspired action will salvage the situation."
+        "Desc": "「그는 어제까지만 해도 오만한 참주로, 백성의 운명을 총감독하는 사람이라고 자처했으나,<br>오늘날 돌연 몸을 돌려 독실한 신도가 되어 바람 신의 용서를 구했다.<br>그러니 가두자!<br>어찌 됐든 그가 눈부시고 생기 넘치던 앞부분의 삶은 욕망의 죄수에 불과했으니까」<br>——왕과 왕실사·참주, 귀족과 반역자·12권<br><br>현 상황에 대한 불만족은 사람을 괴로워 할 만큼 컸다. 그는 늘 몰래 탄식했다.<br>행운이 자신을 돕는다면, 그는 빠른 시일 내에 변화를 이루어야 한다.<br>해가 지고 나면 나무 끝에 드리운 빛과 발밑의 샘물이 가뭄의 바다가 되어 있을 때…<br>그렇게 허둥지둥 행동하는 것은 이미 늦었다KR0M"
     },
     {
         "_id": 13,
         "Name": "",
-        "Desc": "\"Slimes can indeed be eaten. Not directly, of course, but in the form of thick, chewy ramen — after stretching one out multiple times, of course.<br>Consecrated Scorpions from a distant nation, deprived of head and tail and generously sprinkled with numbing Mist Grass Pollen, can be as delicious as crabs.<br>And have you seen the cross-cut atop a Geo Fungus's head? That's the surest sign of edibility!\"<br>— Monstrous Gastronomy: Preface<br><br>People often say that you should not eat mushrooms you find growing by the road.<br>Yet how often they forget the basic principles of how to survive in dire circumstances.<br>Open your mind! Use what is before you to cut a path forward.<br>Surely, something preferable to being forced to eat monsters will happen to you."
+        "Desc": "「슬라임은 먹을 수 있지만, 그냥 먹는 게 아니라 끊어서 매끈하게 밀어서 만든 라멘이다.<br>이국의 성해 전갈은 처리 방법에 따라 머리와 꼬리를 잘라내고 마비 효과가 있는 말린 꽃 가루를 뿌리면 게처럼 맛있게 먹을 수 있다.<br>바위 버섯몬 머리 위에 있는 십자가 나이프 보이지? 그것도 먹을 수 있다는 증거다」<br>——마물 식용 안내서·서문<br><br>사람들은 항상 길가에서 자라는 야생 버섯은 먹으면 안 된다고 한다.<br>하지만 그들은 이 세상에는 절망 속에서 살아남는 방법도 있다는 걸 간과하고 있다.<br>사고방식을 넓혀 현재 있는 물건을 활용해 생생함을 불어넣어야 한다.<br>마물을 억지로 먹는 것보다 더 즐거운 일이 일어날 수도 있다KR0M"
     },
     {
         "_id": 14,
         "Name": "",
-        "Desc": "\"'I love everyone. Youths brown- or golden-eyed, overbearing friends, and even those considered mediocre.<br>Why, for these many loving gazes to slip away from my side like fine Dandelion Wine spilled to the ground undrunk... Such a thing would be completely intolerable!<br>How could you, then, accuse me of being fickle in my affections?'<br>'No, my friend. If you love all people, that just means that you have never learned what it means to truly love.'\"<br>— Breeze Upon the Lake: Anecdotal Anthology Part VII<br><br>Overflowing synonymity often proves shallow and thin-spread, while experiences born of purity cut deeper.<br>Focus on what you're looking forward to most, and you'll be rewarded far more than you imagine.<br>Embrace sincere hope in your heart, and see the future of your dreams run toward you."
+        "Desc": "「『난 모두를 사랑해. 갈색 눈동자를 가진 소년을 사랑하고, 당돌감 넘치는 친구를 사랑하며, 심지어 평범한 사람까지 사랑해. <br>마치 천 잔의 술을 마시지 않은 민들레 술을 쏟아부어 사랑을 담은 천 개의 눈빛이 내 곁을 떠나가 버리는 것처럼… 이건 도저히 참을 수가 없어. <br>어떻게 사랑에 취해 있다며 나를 질책할 수 있지?』<br>『아뇨, 나의 친구. 만약 당신이 모두를 사랑한다면, 그건 당신이 아직 진정한 사랑을 몰라서 그런 것이야』 」<br>——호수바람·이야기 모음집 제7권<br><br>흘러넘치는 동의어는 종종 얕으면서 깊은 경험을 가져다준다.<br>가장 바라는 일에 열심히 노력하면 예상을 뛰어넘는 보답을 얻을 수 있다.<br>경건한 기대를 품고 있으면, 꿈꿔온 미래가 당신을 향해 나아갈 것이다KR0M"
     },
     {
         "_id": 15,
         "Name": "",
-        "Desc": "\"Pike the Fox stole an apple pie and a bottle of grape wine.<br>A masterful digger was Pike.<br>Pike got a new necktie and woolen stockings.<br>These were secured on account of a cute little friend.<br>Now, Pike's friend suggested that they stop their hole-digging. Instead, they should move into a tall, impressive building, and there make acquaintance with refined company.<br>No problem, Pike said. One last job, and we'll retire.<br>Ker-thunk! The metal cage descended from on high, trapping Pike and his friend, and the howl of hunting hounds set them a-trembling.<br>What should they do? Pike looked this way and that frantically.<br>Quick, his friend shouted, quick! Dig a hole! Our way out is underground! Come on!\"<br>— Mondstadt Fables Omnibus (IV): Pike the Fox<br><br>Though you may hold sweet, mellow wine in your hand, the wine in another's cup seems finer still.<br>Still, do not forget the fundamental differences that exist between yourself and others.<br>Polish the dust-lined pearl in your heart, for that is a precious thing.<br>And just like that fox's fine friend, be a fine \"you.\""
+        "Desc": "「여우파이크는 사과파이 하나와 와인 한 병을 훔쳤다.<br>여우파이크는 구멍 뚫기 실력이 뛰어났다.<br>여우파이크는 새 넥타이와 양털 양말을 얻게 되었다.<br>이는 여우파이크가 귀여운 친구를 사귀었기 때문이었다.<br>여우 친구는 앞으로 더는 구멍 뚫지 말고 높은 곳에 살면서 우아한 친구들을 사귀자고 제안했다.<br>좋아, 여우파이크는 알겠다고 했다. 이번만 하면 멈출 것이다.<br>쿵쿵! 철창이 하늘에서 떨어졌다. 여우파이크와 친구는 꽉 잡혀 버렸고, 사냥개의 짖음에 두려움을 느꼈다.<br>어떡하지? 여우파이크가 주위를 둘러봤다.<br>친구는 빨리! 빨리 구멍을 파서 밑에서 빠져나가자고 했다!」<br>——몬드 동물 우화집·4권·여우파이크<br><br>달콤한 술이라도 옆에 있는 사람의 술은 늘 더 진하게 느껴진다.<br>하지만 자신과 타인의 차이점을 잊어선 안 된다.<br>자주 마음속의 먼지를 닦아내는 진주는 귀중한 물건이다.<br>대단한 여우 친구처럼 자신을 뛰어낸다.KR0M"
     },
     {
         "_id": 16,
         "Name": "",
-        "Desc": "\"'There's no point being careful only after having been trapped in a cage.'<br>The cat said to the nightingale hung by by the windowsill.<br>'Even if you should never sing again during the day, it would make no difference.'\"<br>— Mondstadt Fables Omnibus (VI): The Caged Bird<br><br>Regret is futile once misfortune has already befallen you.<br>A thousand \"if onlys\" will not change the present situation.<br>Friend, do not let self-blame and regret halt your steps.<br>You can only save yourself by actively working your way out."
+        "Desc": "「『넌 이제 와서 조심할 필요가 없다. 이미 우리에 갇혔으니까』<br>고양이가 창문에 붙어있는 밤꾀꼬리에게 말했다.<br>『네가 이제 낮에 노래를 부르지 않아도 소용없어.』」<br>——몬드 동물 우화집·권6·새장 속 새<br><br>불행을 겪어도 후회해도 소용없다.<br>만에 하나 말을 되뇌본다고 해도 상황은 바뀌지 않는다.<br>친구여, 자책과 후회 때문에 제자리에 멈춰 서지 말라.<br>극적으로 어려움에 맞서야 자신을 구할 수 있다KR0M"
     },
     {
         "_id": 17,
         "Name": "",
-        "Desc": "\"The child was about to depart, and his destitute mother could only bring a hand-drawn likeness of the god as a votive offering.<br>So simple and crude was the portrait that it would be worth nothing on the market.<br>Still, O Anemo Archon, please protect him. Protect that child,<br>For even in so meager a gift is held a mother's true heart.\"<br>— Breeze Amidst the Forest: Ode to the Thousand Winds<br><br>Wealth can add color to your life,<br>But it cannot add true happiness.<br>The value of an item lies not in its appearance,<br>For love and sincerity are the truest treasures."
+        "Desc": "「아이가 곧 먼 길을 떠나게 되었고, 가난한 어머니는 그저 손수 그린 신상을 바칠 수밖에 없었다.<br>그림은 그리 수준 높지 않았고, 시장에 가져가도 팔 수 없을 것이다.<br>그래도 바람의 신이시여, 부디 그를 보우해주시라.<br>아무리 작은 선물이라도 어머니의 진심이 담겨있으니 말이다」<br>——숲속의 바람·천풍의 시<br><br>부는 당신의 삶을 빛나게 할 수 있지만,<br>진정한 행복을 가져다주진 못한다.<br>사물의 가치는 겉모습에 따라 결정되는 것이 아니라,<br>사랑과 진심이야말로 가장 귀중한 보물이다KR0M"
     },
     {
         "_id": 18,
         "Name": "",
-        "Desc": "\"She once threw down the tyrant's tall tower, and she once broke the chains of slavery,<br>Countless other great deeds did she perform, but she has departed.<br>For the sake of our freedom and future, forget not her story!\"<br>— History of Kings and Clans: Tyrants, Heirs, and Rebels (V)<br><br>History's mighty heroes have forged the lives we lead today,<br>And their stories give us the courage to face our struggles.<br>When such difficulties bog us down, it may behoove us to think upon our forebears!<br>Perhaps their sagas can be to us a font of wisdom and strength."
+        "Desc": "「그녀는 폭군이 쌓아 올린 탑을 무너뜨렸고, 노예의 수갑을 부쉈다.<br>그녀는 무수한 위대한 업적을 세웠지만, 이제 그녀는 떠났다.<br>그녀의 이야기를 잊어선 안 되며, 우리의 자유와 내일을 위해서」<br>——왕과 귀족사·참주, 귀족과 반역자·5권<br><br>역사 속의 위대한 영웅은 우리의 삶을 만들었고,<br>그들의 업적은 우리가 어려움을 마주할 때 용기를 줄 것이다.<br>곤경에 처했을 때 조상들을 떠올려 보자.<br>그들의 이야기에서 지혜와 힘을 얻을 수 있을지도 모르니까KR0M"
     },
     {
         "_id": 19,
         "Name": "",
-        "Desc": "\"When you hear the gentle breeze blowing over the fields, that is my voice calling you, brother.<br>Take my hand and journey with me, for to wander alone in distant lands is lonely indeed.<br>Let us pass through forests and long nights together, until we return to the homeland we've yearned for.\"<br>— Breeze Upon the Lake: The Wayfarer's Song<br><br>Refreshing springs and flowers, the summer breeze, familiar streets...<br>Every person has a \"homeland\" in their hearts that belongs only to them.<br>When you feel exhausted, slow down a little and look to the past.<br>It is the past, after all, that grants us the strength to move forward."
+        "Desc": "「바람이 야전을 스치는 소리를 들으면, 그건 너를 부르는 소리일 거야. 나의 형제여.<br>타향에서 홀로 떠도는 것이 얼마나 외로운지, 내 손을 잡고 함께 밤길을 떠나자.<br>함께 숲과 긴 밤을 지나 우리가 고향으로 돌아가는 길을 밝혀보자」<br>——호수바람·먼 길의 노래<br><br>샘물과 꽃다발, 여름바람과 익숙한 거리.<br>사람들에게는 자신만의 고향이 있다.<br>힘들 때는 걸음을 멈추고 뒤돌아보자.<br>그 과거는 우리에게 앞으로 나아갈 힘을 줬으니까KR0M"
     },
     {
         "_id": 20,
         "Name": "",
-        "Desc": "\"The Seneschal called upon all his oratory powers in his appeal to the people to repair the holy sanctuary.<br>He would speak differently to different congregations.<br>To the old, he spoke of the divine might and saving grace. To the young, he painted a picture of prospective prosperity that would be purchased by the planned procurement of the property.<br>Till at last, the repairs were agreed upon by all.\"<br>— Tales of the Holy Place<br><br>The road ahead is a tangle of unexpected circumstances.<br>Sticking to dusty old strictures will only lead to further difficulties.<br>As such, be adaptable — use different strategies tailored to your situation to achieve victory."
+        "Desc": "[이 성당을 세우기 위해 주교는 천부적인 연설 재능을 발휘했다.<br>그는 신도마다 다른 방식으로 설득했다.<br>노인에게는 신의 기적과 은혜를 강조하고, 젊은이에게는 성당이 세워지면 앞으로 펼쳐질 번영과 전망을 말하곤 했다.<br>결국 성당 건설 계획은 모든 신도들의 동의를 얻었다]<br>——성당 역사<br><br>앞으로 나아가는 길에서 예측할 수 없는 상황은 항상 발견할 수 있다.<br>과거의 규칙에 얽매이면 곤경에 빠지기 마련이다.<br>다양한 상황에 다양한 대책을 활용하는 것이 승리의 지름길이다 KR0M"
     },
     {
         "_id": 21,
         "Name": "",
-        "Desc": "\"It thought that its time had come, and so put the heavy purse down.<br>Pretending to forget its master's command, it looked for a brief, sweet dream, or perhaps an eternal peace.<br>But as it lay down, it realized that the food for which it had been searching, the key to surviving this great snowfall...<br>Had at some point been hung upon its own tail.\"— Wolfhook and Weasel Thief's 200-Step Winter<br><br>Ill fortune often brings anxiety, and it will whisper ceaselessly in your ear.<br>It will tell you that you must keep your eyes on the prize, that you should keep moving toward it.<br>But rushing forward in a panic may instead make your wish impossible to realize.<br>Perhaps you lacked the needed calm or ignored vital help that might have been close to hand—<br>Like a wolfhook that got caught on your coat at some unknown point, becoming the perfect sustenance in time of dire need."
+        "Desc": "「녀석은 자신의 시간이 온 뒤 무거운 돈주머니를 내려놓을 것이라 생각했다.<br>주인의 명령을 잊은 척하고 잠깐의 행복을 찾으려 했다. 영원한 고요함을 찾으려 했다.<br>하지만 녀석이 엎드렸을 때 찾고 있던 먹이가 이 폭설을 견디는 데 중요한 밥이었다는 걸 깨달았다….<br>언제 자신의 꼬리에 달았는지 모르겠다」<br>——고리고리 열매와 보물 사냥 족제비의 200보 겨울 이야기<br><br>악운은 늘 근심을 불러일으키며 귓가에 속삭인다.<br>녀석은 목표를 뚫고 계속 나아가라고 말한다.<br>하지만 당황해하며 나아가는 것은 뜻대로 이루어지기 어렵다.<br>어쩌면 담담함이 부족해 주변의 중요한 도움을 소홀히 했는지도 모른다——<br>마치 언제 자신의 겉옷에 걸려 든 고리고리 열매가 곤경에 처한 절묘한 식량이 되는 것처럼 말이다KR0M"
     },
     {
         "_id": 22,
         "Name": "",
-        "Desc": "\"The walls circling the tower were too grand, too majestic, and so the bricks and tiles needed were as numerous as grains of sand upon a beach.<br>Surely, who would notice if a few sandgrains were missing? So thinking, the artisan tarried.<br>He would do a little every day, note the work he had done, and leave the rest for tomorrow.<br>Yet, the 'tomorrows' left to him were numbered.<br>The warriors who lifted high rebellion's song would enter through those gaps, saving them seven-tenths of the losses they might have otherwise suffered storming the walls...<br>The artisan watched this from afar, the secret delight in his heart mixed with fear and apprehension.<br>Fortune had smiled upon him this time, for his laxity had inadvertently birthed great beneficence.<br>But what about next time?\"<br>— The Ones the Wind Forgot: Decarabian's People<br><br>To cast one's hopes upon tomorrow in exchange for a brief moment of peace...<br>That something is tried and true is an intoxicating thought.<br>But what if the \"you\" of tomorrow is also waiting on opportunities created in the past?<br>Waiting for all the previously invested effort that has been built up for this moment to bring about some transformation?<br>This test of promise-keeping could only ever be approached one way.<br>Know that delay and regret are inseparable twins.<br>Perhaps it is best to take action immediately, both today and tomorrow."
+        "Desc": "「고탑을 둘러싼 성벽은 너무나 거대하여, 필요한 벽돌은 마치 바닷모래 같았다.<br>바닷모래가 몇 알이라도 부족하다면 일반인은 알아채기 어려울 것이다. 장인은 이렇게 생각하며 여유롭게 느긋하게 움직였다.<br>매일 성과를 점검하고, 끝나지 않은 일은 다음 날로 미뤄두었다.<br>하지만 그가 맡은 『다음 날』은 절대 충분하지 않았다.<br>반항의 전사들이 틈을 타 성벽을 점령하지 않고 7할의 사상자를 막아낼 때까지 기다렸다….<br>장인은 먼 곳에서 바라보며 실망과 희열이 교차하는 마음을 가졌다.<br>이번에는 운이 그를 돕고, 무의식중에 좋은 일을 이룬 것이다.<br>그럼 다음은 어떨까?<br>당장이라도 달려야 할 것 같은 운명에 희망을 걸어 잠시나마 안심할 수 있는 것이다….<br>백번 실패해도 계속 노력하면 언젠가는 성과를 맺을 수 있을 것이다.<br>하지만 만약 내일의 자신도 과거의 기회를 기다리고 있는 거라면?<br>지금까지의 노력이 결실을 맺고 변화를 이룬 것일까?<br>이 약속을 지키는 시련은 앞날로 향하는 길뿐이다.<br>거부와 후회는 필연적인 쌍둥이 같은 존재다.<br>앞으로 무엇을 하든 당장 움직이는 게 좋을 것이다KR0M"
     },
     {
         "_id": 23,
         "Name": "",
-        "Desc": "\"All is silent,<br>Upon Starsnatch Cliff.<br>No winds are heard,<br>On the treetops,<br>No shape of birds,<br>So swiftly stop and rest,<br>Hurry not to press on.\"<br>— Breeze Amidst the Forest: Traveler's Night-Song<br><br>To persevere is no doubt important, but only rest can fight one's fatigue.<br>Though your labors shall bear fruit, do not overlook the beauty that lies before you.<br>Rest as needed. Do not miss out on such joys near at hand."
+        "Desc": "「별을 따는 절벽 꼭대기에서<br>모든 것이 고요하다.<br>모든 나뭇가지 꼭대기에서<br>바람을 듣지 못하고<br>새의 그림자도 보이지 않는다.<br>어서 발걸음을 멈추고<br>너무 조급하게 앞으로 나아가지 말자」<br>——숲속의 바람·여행자의 밤의 노래<br><br>앞으로 나아가는 것도 중요하지만, 휴식은 피로를 없앨 수 있다.<br>힘든 일에는 수확이 있지만, 그 과정에서 현재의 아름다움을 놓치기 쉽다.<br>적절히 발걸음을 멈추고 쉬자, 옆에 있는 행복을 놓치지 말자KR0M"
     },
     {
         "_id": 24,
         "Name": "",
-        "Desc": "\"That the people of Vindagnyr revered the gods thusly is beyond doubt. Yet they were just as surely duped and deceived if they believed their duty to the gods beneficial to their lives in this world. The end that fate had decreed for them could not be called 'beautiful,' no matter how you look at it.\"<br>Along with Divinity (III)<br><br>You go forward with dreams and hope in your heart, but not without an indistinct sense of unease.<br>If you desire guidance or answers, rely not on that which is external and illusory.<br>The world is filled with a cacophony of views, but among them, your inner voice alone can know that which is truest."
+        "Desc": "「빈다그니르의 사람들은 이렇게 신을 경외하고 있다는 건 의심할 여지가 없었다. 하지만 다른 한편으로 따지면, 그들이 자신들이 신에게 바치는 의무가 그들의 삶에 도움이 된다고 생각한다면, 속은 게 분명하다. 운명이 그들에게 정해준 결말은 어떤 시각에서 봐도 아름답지 않았기 때문이다」<br>——신과 함께하는 여정·3권<br><br>꿈과 희망을 품고 나아가면서도, 마음속에는 여전히 불안함이 느껴진다.<br>길을 인도하고 답을 원한다면, 허무맹랑한 외물에 의존할 필요가 없다.<br>왜냐하면 세상의 수많은 말들 중에 가장 진실된 것은 바로 마음의 소리뿐이기 때문이다KR0M"
     },
     {
         "_id": 25,
         "Name": "",
-        "Desc": "\"Cover the flatbread with delicious mushrooms, cheese, and vegetables, and then roast it. The heated cheese can be pulled into long, thin threads, which makes for addictive bites. The fresh 'shrooms and crisp vegetables shall tread upon the path of cheese, hand in hand, and dance on the tip of your tongue.\"<br>— Mondstadt Gourmet Anthology (I): Mushroom Pizza<br><br>To hold regret and sorrow within oneself is unspeakable agony, to roast your very soul.<br>But just as Mushroom Pizza must go through the flames,<br>To become as fragrant as it is, persist, persist resolutely in your path.<br>One day, that hard work shall become something worthy of dance and song."
+        "Desc": "「밀가루 반죽 위에 맛있는 버섯과 치즈, 야채를 깔아 구워낸 음식. 따끈한 치즈가 길게 늘어져 한입 베어 먹으면 환상적인 맛을 느낄 수 있다. 신선한 버섯과 아삭한 야채는 부드러운 치즈 생트를 밟으며 혀끝에서 춤을 춘다」<br>——몬드 미식 총람·1권·버섯피자<br><br>원망과 슬픔이 마음을 응집하고 고통을 털어놓을 사람이 없다.<br>하지만 버섯피자처럼 뜨거운 불에 구워내야만,<br>달콤한 향기를 퍼트릴 수 있다. 굳센 의지로 앞으로 나아가라.<br>언젠가 연마한 고통은 그리움을 불러올 춤곡이 될 것이다KR0M"
     },
     {
         "_id": 26,
         "Name": "",
-        "Desc": "\"This plain bathes in an everlasting breeze. An ancient, monumental tree left behind by a heroine from a bygone era speaks softly amidst the winds.\"<br>— Mondstadt Travel Guide: Windrise<br><br>As our ancestors said, in barren soil are the seeds of tomorrow buried.<br>Dreams and hope will eventually penetrate that dark, hardened earth, growing into a tree that touches the skies.<br>Enjoy the present moment, for this journey shall nourish the future."
+        "Desc": "「절대 멈추지 않는 약산들이 이 들판을 씻고 있으며, 과거의 영웅이 남긴 거대한 나무가 바람 속에서 가볍게 울부짖고 있다」<br>——몬드 관광 가이드·바람이 시작되는 곳<br><br>선조들의 말처럼 척박한 토지 속에도 미래의 씨앗이 숨겨져 있다.<br>꿈과 희망은 결국 어두운 땅을 뚫고 높이 솟은 큰 나무가 될 것이다.<br>이 순간의 경험을 소중히 여겨라, 이 여정은 미래를 꿰뚫고 있다KR0M"
     },
     {
         "_id": 27,
         "Name": "",
-        "Desc": "(The handwriting here is exquisite, to the point of seeming like some sort of printout. This doesn't look like a fortune slip...)<br>To be honest, we weren't the most familiar of people in the organization Alice founded. But I find that things and people around me have changed much in the many years that followed... and now, you are amongst the few I am most acquainted with.<br>I must confess that I did not initially understand what Alice saw in you. Being \"interesting\" was the measuring stick, said she, and being the \"most interesting\" was the only criterion for being invited to join. Later, I realized that I had only thought that I had understood your stories. That your acuity for the world's operating principles could perhaps sometimes surpass that of astrology. Sometimes, that is!<br>I, too, have grown old, and I do not know how long I have left. So yes, I admit that I really do miss you, just a little. Not that I would actually go over to keep you company or anything, though."
+        "Desc": "(정교하고 화려하며, 책자에 인쇄된 것처럼 필체가 있다. 점괘용으로 보이진 않는다…)<br>사실 앨리스가 세운 결사회에서 잘 지내는 것 같진 않았던 거예요. 하지만 시간이 지나고 보니 주변 사람과 사건들이 너무 빨리 변하는 거 같아요. 당신은 제가 가장 잘 아는 사람 중 하나예요.<br>처음에는 앨리스가 당신을 왜 높이 평가하는지 이해할 수 없었어요. 앨리스가 「재밌다」는 것이 기준이고, 「가장 재밌다」는 것이 끌어들인 유일한 기준이라는 걸 나중에야 알게 되었죠. 당신이 쓴 이야기는 그때 알아들은 줄 알았죠. 어쩌면 당신은 세계의 법칙에 대해 예리하고, 가끔은 점성술보다 더 잘 알고 있을지도 모르죠. 물론 가끔뿐입니다!<br>저도 이제 나이가 많아서 얼마나 더 살 수 있을지 모르겠어요. 물론 말은 해봤죠. 당신이 진짜라고 생각하는 건 사실이지만, 당신과 함께할 생각은 없어요KR0M"
     },
     {
         "_id": 28,
         "Name": "",
-        "Desc": "(Handwriting that appears rather cutesy. This seems nothing like a fortune slip...)<br>I travel around Teyvat every so often to see if any landscape-altering changes have happened in the meantime, rewriting my seven-nation travel guide once sufficiently few people remember my name.<br>But I've been feeling tired of late for some reason. Might be the coming of spring.<br>In Mondstadt, I met a girl who looked very much like you when you were little. I walked with her for a bit out of boredom, and as it turned out, she just so happened to be returning a book to the library. One of yours, in fact.<br>So I got it in my head to brag a little — I do have signed copies in my possession, after all! Didn't expect her to say that she didn't like your stories.<br>Thinking that she hadn't understood, I explained that the boar, the wolf, and the forest were all symbols. That they were each stand-ins, making the story a most deep mystery indeed.<br>You know what she said? \"I know that. But the world has changed.\"<br>Ah, how I wish you were there at that moment! You'd have it out with her right there and then, and you'd end off by saying: \"Well who's the author here, you or me?\" But for some reason, I said nothing at all.<br>She looked askance at me for a few moments before pulling a hanky out and wiping the sweat born from the sweltering spring off my face. Then she waved, and disappeared completely into the crowd, bouncing pigtails and all.<br>I was so furious, you know — why, it almost brought me to tears! Really, what's a little girl's word on the state of the wider world, anyway? And so I must go see for myself. On that note, I shan't tarry here thinking about you too much. Today is a good day for traveling, after all."
+        "Desc": "(귀여운 글씨, 점치는 데 쓰이는 점괘 같지는 않다…)<br>난 주기적으로 티바트 곳곳을 여행하며 지형을 변화시킬 정도로 하늘과 땅이 뒤집어지는 기이한 일이 일어나지 않았는지 확인하곤 해. 날 기억하는 사람이 얼마 남지 않게 되면 7개국 여행 가이드를 다시 쓰려고.<br>하지만 최근에는 좀 지쳤어. 왠지 모르겠지만 봄이 와서 그런가 봐.<br>몬드에서 네가 어렸을 때와 비슷하게 생긴 여자아이를 만났어. 심심해서 그 아이를 따라 걸었는데 도서관에 책을 반납하러 가는 길이더라고. 마침 네가 쓴 이야기였어.<br>나에겐 무려 네 사인본이 있다고 어린아이 앞에서 자랑하려고 했는데 네 이야기를 좋아하지 않는다고 하더라.<br>난 그 아이가 네 이야기를 이해하지 못했다고 생각해서 멧돼지, 늑대, 숲은 다 상징이라고 설명했어. 그것들은 모두 각자 상징하는 게 있고 그 모든 건 아주 심오하다고 말이야.<br>그랬더니 이해는 하지만 세상이 바뀌었다고 하더라.<br>그때 네가 여기에 있었으면 좋겠다고 생각했어. 그녀와 한바탕 논쟁을 벌이고 마지막에 「됐어. 내가 너보다 훨씬 더 잘 알아!」라고 해주면 좋았을 텐데. 하지만 왠지 모르게 난 아무 말도 하지 않았어.<br>여자아이는 고개를 갸우뚱 기울이며 날 잠깐 바라보더니, 손수건을 꺼내 봄 날씨가 더워서 얼굴에 난 내 땀을 닦아주고는 손을 흔들고 몸을 돌려 인파 속으로 사라졌어. 폴짝폴짝 튀어 오르는 땋은 머리가 순식간에 모습을 감추어버렸지.<br>난 너무 화가 나서 울 뻔했어. 세상이 바뀌었다는 여자아이의 말을 곧이곧대로 받아들일 순 없잖아? 그래서 직접 확인해 보기로 했어. 그래서 널 그만 그리워하려고. 오늘은 여행을 떠나기 좋은 날이야. 귀여운 글씨, 점치는 데 쓰이는 점괘 같지는 않다…)<br>난 주기적으로 티바트 곳곳을 여행하며 지형을 변화시킬 정도로 하늘과 땅이 뒤집어지는 기이한 일이 일어나지 않았는지 확인하곤 해. 날 기억하는 사람이 얼마 남지 않게 되면 7개국 여행 가이드를 다시 쓰려고.<br>하지만 최근에는 좀 지쳤어. 왠지 모르겠지만 봄이 와서 그런가 봐.<br>몬드에서 네가 어렸을 때와 비슷하게 생긴 여자아이를 만났어. 심심해서 그 아이를 따라 걸었는데 도서관에 책을 반납하러 가는 길이더라고. 마침 네가 쓴 이야기였어.<br>나에겐 무려 네 사인본이 있다고 어린아이 앞에서 자랑하려고 했는데 네 이야기를 좋아하지 않는다고 하더라.<br>난 그 아이가 네 이야기를 이해하지 못했다고 생각해서 멧돼지, 늑대, 숲은 다 상징이라고 설명했어. 그것들은 모두 각자 상징하는 게 있고 그 모든 건 아주 심오하다고 말이야.<br>그랬더니 이해는 하지만 세상이 바뀌었다고 하더라.<br>그때 네가 여기에 있었으면 좋겠다고 생각했어. 그녀와 한바탕 논쟁을 벌이고 마지막에 「됐어. 내가 너보다 훨씬 더 잘 알아!」라고 해주면 좋았을 텐데. 하지만 왠지 모르게 난 아무 말도 하지 않았어.<br>여자아이는 고개를 갸우뚱 기울이며 날 잠깐 바라보더니, 손수건을 꺼내 봄 날씨가 더워서 얼굴에 난 내 땀을 닦아주고는 손을 흔들고 몸을 돌려 인파 속으로 사라졌어. 폴짝폴짝 튀어 오르는 땋은 머리가 순식간에 모습을 감추어버렸지.<br>난 너무 화가 나서 울 뻔했어. 세상이 바뀌었다는 여자아이의 말을 곧이곧대로 받아들일 순 없잖아? 그래서 직접 확인해 보기로 했어. 그래서 널 그만 그리워하려고. 오늘은 여행을 떠나기 좋은 날이야.KR0L"
     },
     {
         "_id": 29,
         "Name": "",
-        "Desc": "(Messy handwriting. This doesn't seem much like a fortune slip...)<br>In truth, I said all I wished to say to you in the end, but Alice still advised me to write a little, saying that what I cannot say aloud, I can always write, surely. That is the case, though I have spoken directly into peoples' minds for so long... that I never practiced my penmanship anyway.<br>No need to worry if I've pried into any of your innermost thoughts, I've never done anything like that. If that does not reassure you, let me share one of my secrets with you. Having been suffocated by my inability to speak, I wound up being an incredibly talkative person at first. Alice noted that those who used their real mouths to blather on with had far fewer problems than I, since I would set my head abuzz and give myself quite a headache whenever I spoke. She advised me to speak more steadily and present an air of mystery and nobility — which is how I wound up speaking the way you remember.<br>I'm off, in any case. There's not much to worry about here with you — so why don't you watch over me instead?"
+        "Desc": "(글씨가 엉망진창이다. 점치는 데 쓰는 점괘가 아닌 것 같다…)<br>사실 너한테 하고 싶은 말은 이게 마지막이야. 하지만 앨리스가 쓰다 말까 봐 쓰라고 하더라고. 말을 잘 하지 못하는 건 사실이지만 글은 잘 쓸 수 있잖아. 하지만 말은 잘 하지 못하는데 글은 잘 쓰잖아. 네 생각을 염탐할까 봐 걱정하지 마. 난 그런 거 안 해. 그래도 걱정된다면 내 비밀을 하나 알려줄게. 말을 잘하지 못하는 게 문제가 아니라 말하기만 하면 머리가 아프다는 걸 알았어. 앨리스가 말을 잘하면 난 오히려 더 문제가 될 거라고 했지. 그래서 머리가 아픈 거야. 앨리스가 말을 잘하면 신비롭고 고귀해 보이라고 했어. 그래서 이런 말투가 된 거고.<br>그럼 난 이만 가볼게. 너도 별일 없으니까 나 잘 봐줘KR0M"
     },
     {
         "_id": 30,
         "Name": "",
-        "Desc": "(Neat handwriting. This does not look like a fortune-telling slip...)<br>Barbie's gotten old, letting her emotions get in the way of proper writing. Not so I — as the first Mayor, I requested Alice to help me settle various trifling matters in Snezhnaya. And in exchange, she asked that I pen a passage in here.<br>I do not believe in any world after death, so we must live our best while we still draw breath. As such, I do not think you will read a word I write here — I write to myself alone.<br>Neither of us ever had any magic or combat training. We are simply ordinary. As such, we might be able to come to an understanding, though I believe otherwise. Alice was too ██ing good to you. Back in the day, she dragged me through waterways, blowing furnaces up, catching a cat within a Domain... The process was complicated and far from straightforward, but in any case, it was meant to protect the people around us.<br>You might have wondered, is this the price of getting along with this gaggle of mad women? I doubt you would agree with that assessment, nor would I. Those were, after all, the most precious days of our time together, were they not?"
+        "Desc": "(깔끔한 글씨, 점괘용은 아닌 것 같다…)<br>바비는 나이가 들어 감정에 휩싸여 뭔가를 쓰는 데 어려움을 겪고 있다. 하지만 난 달라. 첫 번째 시장으로서 앨리스에게 스네즈나야의 골칫덩어리를 처리해달라고 부탁할 것이다. 그 대가로 그녀는 내게 글을 써 달라고 했다.<br>난 죽은 후에 세계가 있다는 걸 믿지 않기에 살아있을 때는 최선을 다해야 한다. 그래서 내가 쓴 글은 네가 볼 수 있는 글자가 없는 거야. 이건 나 자신에게 쓴 거지.<br>우리는 법력도 없고 전투 훈련도 받은 적이 없는 평범한 사람이다. 그래서 서로를 이해할 수 있을지도 모르지만, 사실 난 그렇지 않다고 생각한다. 앨리스는 너에게 ██ 잘해줬기 때문이다. 그녀는 당시 날 붙잡고 하수도를 통과하고, 용광로를 폭파시켰으며, 비경에서 고양이를 잡았다…. 굉장히 복잡하고 복잡한 경험이었지만 결국은 주변 사람들을 지키기 위함이었다.<br>넌 이런 미친 여인들과 좋은 관계를 유지하기 위해 필요한 대가가 이런 거라고 생각할까? 난 그렇게 생각하지 않는다. 너도 그렇게 생각하지 않을 것이다. 우리가 함께 겪은 시간 중에 가장 소중한 시간이니까KR0M"
     },
     {
         "_id": 31,
         "Name": "",
-        "Desc": "\"In amongst the darkness of the trees, soft patches of white could be seen weaving between the shadows.<br>With unfaltering trust, I followed the fox round and about, soon emerging from the dark forest in a seemingly faraway land.<br>There, in the moonlight, a sea of dandelions lay before me, stretching as far as the eye could see.\"<br>— The Fox in the Dandelion Sea (IV)<br><br>Everyone has moments where they feel trapped by doubt.<br>Believe in your heart and where it leads you, and go forth even amidst uncertainty.<br>Someday, you too will become like a dandelion,<br>Unfettered, floating and flying free toward your distant dream.<br>The path to the future is not paved with only tears and moonlight."
+        "Desc": "「숲의 검은 그림자 사이로 부드러운 하얀 빛이 이따금 드러났다.<br>여우를 믿었던 나는 그 뒤를 따라 빙글빙글 돌다 보니 어두운 숲을 빠져나왔다.<br>달빛 아래, 끝없는 민들레 바다가 나의 눈앞에 펼쳐졌다」<br>——민들레 바다의 여우·4권<br><br>누구든지 혼란에 빠질 때가 있다.<br>마음의 안내를 믿고 혼란 속을 걷는 것이다.<br>언젠가는 당신도 민들레처럼,<br>아무런 구속 없이 꿈의 먼 곳으로 날아갈 것이다.<br>미래로 향하는 길엔 눈물과 달빛만이 아니다KR0M"
     },
     {
         "_id": 32,
         "Name": "",
-        "Desc": "\"As things are I can no longer say,<br>Which is night and which is day.<br>If the dawn wind shall sing no more,<br>What shall we pray or sing hymns for?<br><br>O mine heart, you must like Ragnvindr be,<br>Exorcise the night and light the morn,<br>And let freedom's flowers bloom brilliantly,<br>Their torch across the plains by the west wind borne.\"— Breeze Upon the Lake: Songs of Dawnlight Part VI<br><br>Any choice you make will change the present situation.<br>Do not be troubled by this, however, and step out ahead boldly onto the road ahead.<br>Carry hope in your heart and press on resolutely, just as the legendary knights once did.<br>And where the sun sets, the morning wind shall bring about a new day."
+        "Desc": "「지금까지도 나는 분간이 가지 않는다.<br>어디가 여명이고 어디가 밤인가.<br>만약 아침의 바람이 더 이상 노래하지 않는다면,<br>더 이상 기도와 찬양을 할 것인가?<br><br>마음이여, 라겐펜더처럼,<br>어둠을 몰아내고 새벽의 빛을 밝혀라,<br>자유의 꽃이 활짝 피어나라,<br>서풍이 부는 들판까지 가득 피어나라」<br>——호수바람·빛의 노래 여섯 번째<br><br>어떤 선택을 내리든 지금의 상황은 바뀌게 될 것이다.<br>그러나 걱정할 필요는 없다. 용감하게 앞으로 나아가자.<br>전설 속의 기사처럼 희망을 품고 굳건히 앞을 향해라.<br>태양이 지는 곳에서 새벽의 바람은 새로운 하루를 가져온다KR0M"
     },
     {
         "_id": 33,
         "Name": "",
-        "Desc": "\"You witch, you who ensnares human hearts, now let me atone for my sin.<br>Let me fall along with you, should you go to the Anemo Archon's punishment,<br>For the destruction reflected in your eyes is greater than all the hymns in this world.\"<br>— The Mondstadt Tower (III)<br>In pursuing a beautiful dream, one may find it as elusive as Inès's enchanting song.<br>Know that obstinate is not derogatory by any means, for it is only another way of saying \"conviction.\"<br>But remember that the meaning of such a pursuit lies in the journey itself.<br>Do not forget the beautiful vision you beheld at the beginning amidst your chase."
+        "Desc": "「너 같은 마녀가 내 죄를 속죄하게 만들다니,<br>바람의 신의 벌을 받게 되면 나도 함께 타락하리라.<br>너의 눈에 비친 파멸은 세상의 모든 찬송 노래보다 훨씬 더 강렬하니까」<br>——몬드의 고탑·3권<br><br>아름다운 꿈을 좇고 있으나, 그 꿈은 이나스의 노래처럼 닿을 수 없다.<br>집착은 결코 긍정적인 것이 아니다. 신념이라고 또 하는 말이다.<br>하지만 잊지 말아라. 꿈을 좇는 여정의 의미는 여정 그 자체에 있다.<br>너무 오래 쫓아 가는 것 때문에 최초의 목적을 잊어버리지 말라KR0M"
     },
     {
         "_id": 34,
         "Name": "",
-        "Desc": "\"The mellifluous sound of the lyre and the sweet dawn dreams,<br>Bar my love's homeward steps, it seems.<br>Dandelion, dandelion, bear my song to her ears,<br>And should this sigh, this evening breeze she hear,<br>Might the form I yearn for yet return?\"<br>— Breeze Upon the Lake: Song of Spring and Rose<br><br>Circumstances may not match your expectations, but in them also lurk new opportunities.<br>As long as you hold hope for the future in your heart, joyful days shall come again, right on schedule."
+        "Desc": "「저 아득한 하프 소리와 아침 햇살 속의 달콤한 꿈이 나의 사랑하는 이의 귀로에 방해가 되었다.<br>민들레여, 그녀에게 내 노래를 전해줘.<br>이 탄식을 들었다면, 이 밤바람을 들었다면,<br>그녀가 꿈속에서 그리워하던 그 모습을 다시 볼 수 있을까?」<br>——호수바람·샘물과 장미의 노래<br><br>상황은 처음 기대했던 것과 다르겠지만, 새로운 기회는 똑같이 숨겨져 있다.<br>미래에 대한 희망을 품는 한, 행운은 예정된 날엔 찾아온다KR0M"
     },
     {
         "_id": 35,
         "Name": "",
-        "Desc": "\"Of these, Sweet Madame was a delicacy greatly loved by the early people of Mondstadt. All a family would need after a hard day's work was a little honey-marinated, roasted Fowl accompanied by a gentle evening breeze, and they could enjoy a delicious meal together. The Sweet Flower juices would seep into the tender meat, making for a dish most delectable.\"<br>— History of Kings and Clans: The Cultivation of Mondstadt (V)<br><br>Your long labors shall at last be rewarded, and days of relaxation shall soon arrive.<br>Go, enjoy song and merriment with the friends who accompanied you.<br>After all, neither fine treasure nor food can surpass the wondrous time you spent together."
+        "Desc": "「그중에서도 달콤달콤 닭고기 스튜가 몬드 선조들의 사랑을 받았다. 힘든 하루를 마무리 짓고 부드러운 밤바람을 맞으며 꿀에 절여 담근 새고기를 구워 먹으면 가족과 함께 맛있는 식사를 즐길 수 있다. 부드러운 새고기에 달콤달콤 달콤 달콤 꿀이 배어 나와 달콤하고 맛있다.」<br>——왕과 귀족 역사·몬드의 개척 시대·권5<br><br>오랜 노력이 드디어 보답받았고, 휴식의 날이 다가왔다.<br>함께 걸어온 동료들과 달콤한 노래와 웃음을 나누자.<br>보물과 미식 모두 함께 보낸 시간보다 소중한 것은 없으니까KR0M"
     },
     {
         "_id": 36,
         "Name": "",
-        "Desc": "\"Hear you now these words I speak unto you. You are highborn. A ruling scion. Fresh leaves on a laurel crown. Nobility. Speak slowly, think deeply, and do not shout, lest you be taken for a shameless ignoramus.\"<br>— History of Kings and Clans: Tyrants, Heirs, and Rebels (III)<br><br>The days of the aristocracy are long dead and gone, but the instructive words from those days remain incisive.<br>Do not pride yourself on trivial achievements, or indulge yourself on impoverished benefits.<br>Arrogance blinds you in both eyes, such that you cannot see disaster staring you in the face.<br>Remain humble and maintain control — that is how you will achieve still greater things."
+        "Desc": "「당신은 고귀한 혈통에서 나왔으며, 통치자의 아들이자 귀족의 새싹이니, 말을 천천히 하고 심사숙고하여 큰 소리로 외치지 말라. 그러면 우둔한 자로 여겨질 수 있으니 부끄러움을 알아야 한다」<br>——왕과 왕실사·참주, 귀족과 반역자·3권<br><br>귀족의 시대는 이미 오래전 역사가 되었지만, 그 가르침은 여전히 깊게 남아 있다.<br>사소한 성과에 뿌듯해하지 말고 가난한 이익을 내버려 두지 말라.<br>오만함은 눈을 멀게 하고 머지않은 재난을 알아채지 못하게 한다.<br>겸손과 절제를 유지하면 더 큰 성과를 거둘 수 있다KR0M"
     },
     {
         "_id": 37,
         "Name": "",
-        "Desc": "\"There is a row of lush grape fields, astride that yonder lake.<br>The wind upon that land lies still, sweet fragrance to awake.<br><br>Yet darkened dusk is soon to fall, the storm shall shred the vines.<br>Harvest now, come one, come all, lest we drink the bitter wines.\"<br>— Breeze Amidst the Forest: Harvest Song<br><br>Just as flowers do not spring from the soil without cause, so too is it with how all and sundry denounce any gains made without putting in the work.<br>No amount of sighs will free you from a muck of trouble, and fields watered with negativity bear harvests of disaster.<br>Do not revel in indolence's sweet stupor, for it forges the shackles of defeat and lures people to terrible downfall."
+        "Desc": "「푸른 포도밭이 저 호수의 물가에 있네.<br>바람이 넓은 대지에 머물며 와인의 향기가 저택을 가득 채웠네.<br>칠흑의 노을이 다가오고 폭우가 밭을 휩쓸겠구나.<br>친구들이여, 어서 포도를 수확해라. 와인이 써지지 않도록」<br>——숲속의 바람·풍년 노래<br><br>토지가 갑자기 꽃을 피우지 않는 것처럼, 사람들은 노력 없이 얻은 것을 손가락질한다.<br>탄식은 고통에서 벗어날 수 없고, 소극적인 것은 재앙과 악과를 뿌리트는 수밖에 없다.<br>달콤한 나태함에 취하지 말자. 그것은 사람을 유혹하고 타락하게 하는 족쇄이다KR0M"
     },
     {
         "_id": 38,
         "Name": "",
-        "Desc": "\"The keen blade that pierced him was forged from the gladiator's shackles. All that the nobility leaned upon became the root of their downfall.\"<br>— History of Kings and Clans: Tyrants, Heirs, and Rebels (XI)<br><br>The problem before you is complex and unusual, as impregnable as a tower.<br>But do not lose your way, for the answer is hidden within nonetheless.<br>Just as a blade can be forged from chains, so are your surroundings your secret strength."
+        "Desc": "「그를 꿰뚫은 예리한 검은 검투사의 수갑으로 만들어졌다. 귀족이 의지하던 모든 것들은 그들이 스스로를 멸망시키는 원인이 됐다」<br>——참주, 귀족 자제, 그리고 반항아·11권<br><br>눈앞의 문제는 난공불락의 높은 탑처럼 너무나 복잡하다.<br>하지만 이 때문에 당황하거나 방황하지 말자. 답은 이 문제에 숨겨져 있으니까.<br>마치 예리한 검이 수갑으로 주조되는 것처럼 주변의 힘이 바로 비법이다"
     },
     {
         "_id": 39,
         "Name": "",
-        "Desc": "\"No wisdom in this world is set in stone and squirreled away. All knowledge should be discovered by those who come after. In this search, phenomena shall present propositions, while experimentation and induction shall birth the conclusion to said proposition.\"<br>— Alchemy 101: Preface<br><br>Knowledge stored in books does not wisdom make, no more than the reflection in a lake is the real thing.<br>Fools drink themselves into hypothetical stupors, while the sagacious seek truth earnestly.<br>Do not be deceived by false paralysis, but do not make reckless decisions either.<br>Cool rationality is the font of hope within chaos."
+        "Desc": "「돌에 새겨져 숨겨진 지혜는 이 세상에 존재하지 않으며 모든 지혜는 후대의 사람들이 찾아야 한다. 찾는 과정에서 현상은 명제를 만들고, 명제에 대한 실험과 귀납은 결론을 도출한다」<br>——연금술 초급·서론<br><br>책에 적힌 지식은 지혜가 아니며, 호수에 비친 그림자는 진실이 아니다.<br>우인은 허상에 취하고, 현자는 진실을 찾아 떠난다.<br>허상에 마비되고 속아 넘어가지 말 것이며, 섣불리 결정을 내리지도 말아야 한다.<br>냉정하고 이성적인 머리만이 혼란 속에서 희망을 찾을 수 있다"
     },
     {
         "_id": 40,
         "Name": "",
-        "Desc": "\"The gentle breeze arrives, as grass and tree slowly revive.<br>Birds in chorus, flowers bloom, nature springs alive.<br>Ah, my love, listen now as to you my innermost feelings I confide.\"<br>— Breeze Amidst the Forest: Early Spring Series Part III<br><br>Spring sneaks up silently, and all things are renewed.<br>If you wish to gain something from it, then set out on your journey immediately.<br>Fortune favors the bold, so fear not the road ahead. Do not tarry for too long, or you may regret it."
+        "Desc": "「산들바람이 불어오고, 초목은 조금씩 자라난다.<br>새들은 노래하고, 꽃들은 활짝 피어났다.<br>나의 사랑이여, 내 속마음을 들어주세요.」<br>——숲속의 바람·초봄·세 번째<br><br>봄은 조용히 찾아왔고, 만물이 깨어나기 시작했다.<br>무언갈 얻고 싶다면, 여정을 떠나야 한다.<br>행운은 용감한 자를 총애하니 앞길을 걱정할 필요가 없다.<br>후회할지도 모르니 너무 오래 망설이지 말자"
     }
 ]
 
@@ -626,7 +626,7 @@ var _bgm = [
     },
     {
         "_id": 7,
-        "Name": "Angel's Share"
+        "Name": "Angel’s Share"
     },
     {
         "_id": 8,
@@ -641,3 +641,140 @@ var _bgm = [
         "Name": "Coruscating Street"
     }
 ]
+
+var _plane = [
+    {
+        "Ver": "4.7",
+        "Time": "2024/06/05 - 2024/06/30",
+        "Planes": [
+            {
+                "_id": 1,
+                "Name": "Plane I",
+                "Chambers": [
+                    {
+                        "_id": 1,
+                        "Name": "Act 1",
+                        "Tag": "Combat",
+                        "Level": 90,
+                        "Time": 75,
+                        "Desc": "",
+                        "Monsters": []
+                    },
+                    {
+                        "_id": 2,
+                        "Name": "Act 2",
+                        "Tag": "Combat",
+                        "Level": 90,
+                        "Time": 75,
+                        "Desc": "",
+                        "Monsters": []
+                    },
+                    {
+                        "_id": 3,
+                        "Name": "Act 3",
+                        "Tag": "Boss",
+                        "Level": 90,
+                        "Time": 80,
+                        "Desc": "",
+                        "Monsters": [
+                            61101
+                        ]
+                    }
+                ]
+            },
+            {
+                "_id": 2,
+                "Name": "Plane II",
+                "Chambers": [
+                    {
+                        "_id": 4,
+                        "Name": "Act 4",
+                        "Tag": "Defense",
+                        "Level": 92,
+                        "Time": 180,
+                        "Desc": "Defend the Domain Monolith for 180s. Defeating an opponent will deduct remaining time by 5s.",
+                        "Monsters": []
+                    },
+                    {
+                        "_id": 5,
+                        "Name": "Act 5",
+                        "Tag": "Endless",
+                        "Level": 92,
+                        "Time": 90,
+                        "Desc": "Face endless waves of enemies within limited time, and defeat as many Bounty Enemies as possible.",
+                        "Monsters": []
+                    },
+                    {
+                        "_id": 6,
+                        "Name": "Act 6",
+                        "Tag": "Boss",
+                        "Level": 92,
+                        "Time": 90,
+                        "Desc": "",
+                        "Monsters": [
+                            60507,
+                            60508
+                        ]
+                    }
+                ]
+            },
+            {
+                "_id": 3,
+                "Name": "Plane III",
+                "Chambers": [
+                    {
+                        "_id": 7,
+                        "Name": "Act 7",
+                        "Tag": "Combat",
+                        "Level": 95,
+                        "Time": 85,
+                        "Desc": "",
+                        "Monsters": []
+                    },
+                    {
+                        "_id": 8,
+                        "Name": "Act 8",
+                        "Tag": "Boss",
+                        "Level": 95,
+                        "Time": 75,
+                        "Desc": "",
+                        "Monsters": [
+                            40701
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+]
+
+var _mons = {
+    "61101": {
+        "Name": "Jadeplume Terrorshroom",
+        "HP": 7.0,
+        "HPCurve": 2,
+        "Icon": "jpt",
+        "Color": "Grass"
+    },
+    "60507": {
+        "Name": "Rimebiter Bathysmal Vishap",
+        "HP": 6.0,
+        "HPCurve": 2,
+        "Icon": "cd",
+        "Color": "Ice"
+    },
+    "60508": {
+        "Name": "Bolteater Bathysmal Vishap",
+        "HP": 6.0,
+        "HPCurve": 2,
+        "Icon": "cd",
+        "Color": "Elec"
+    },
+    "40701": {
+        "Name": "Icewind Suite: Nemesis of Coppelius",
+        "HP": 7.5,
+        "HPCurve": 2,
+        "Icon": "UI_MonsterIcon_MachinaIustitia_Nutcracker",
+        "Color": "Ice"
+    }
+}

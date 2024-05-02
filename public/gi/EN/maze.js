@@ -641,3 +641,140 @@ var _bgm = [
         "Name": "Coruscating Street"
     }
 ]
+
+var _plane = [
+    {
+        "Ver": "4.7",
+        "Time": "2024/06/05 - 2024/06/30",
+        "Planes": [
+            {
+                "_id": 1,
+                "Name": "Plane I",
+                "Chambers": [
+                    {
+                        "_id": 1,
+                        "Name": "Act 1",
+                        "Tag": "Combat",
+                        "Level": 90,
+                        "Time": 75,
+                        "Desc": "",
+                        "Monsters": []
+                    },
+                    {
+                        "_id": 2,
+                        "Name": "Act 2",
+                        "Tag": "Combat",
+                        "Level": 90,
+                        "Time": 75,
+                        "Desc": "",
+                        "Monsters": []
+                    },
+                    {
+                        "_id": 3,
+                        "Name": "Act 3",
+                        "Tag": "Boss",
+                        "Level": 90,
+                        "Time": 80,
+                        "Desc": "",
+                        "Monsters": [
+                            61101
+                        ]
+                    }
+                ]
+            },
+            {
+                "_id": 2,
+                "Name": "Plane II",
+                "Chambers": [
+                    {
+                        "_id": 4,
+                        "Name": "Act 4",
+                        "Tag": "Defense",
+                        "Level": 92,
+                        "Time": 180,
+                        "Desc": "Defend the Domain Monolith for 180s. Defeating an opponent will deduct remaining time by 5s.",
+                        "Monsters": []
+                    },
+                    {
+                        "_id": 5,
+                        "Name": "Act 5",
+                        "Tag": "Endless",
+                        "Level": 92,
+                        "Time": 90,
+                        "Desc": "Face endless waves of enemies within limited time, and defeat as many Bounty Enemies as possible.",
+                        "Monsters": []
+                    },
+                    {
+                        "_id": 6,
+                        "Name": "Act 6",
+                        "Tag": "Boss",
+                        "Level": 92,
+                        "Time": 90,
+                        "Desc": "",
+                        "Monsters": [
+                            60507,
+                            60508
+                        ]
+                    }
+                ]
+            },
+            {
+                "_id": 3,
+                "Name": "Plane III",
+                "Chambers": [
+                    {
+                        "_id": 7,
+                        "Name": "Act 7",
+                        "Tag": "Combat",
+                        "Level": 95,
+                        "Time": 85,
+                        "Desc": "",
+                        "Monsters": []
+                    },
+                    {
+                        "_id": 8,
+                        "Name": "Act 8",
+                        "Tag": "Boss",
+                        "Level": 95,
+                        "Time": 75,
+                        "Desc": "",
+                        "Monsters": [
+                            40701
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+]
+
+var _mons = {
+    "61101": {
+        "Name": "Jadeplume Terrorshroom",
+        "HP": 7.0,
+        "HPCurve": 2,
+        "Icon": "jpt",
+        "Color": "Grass"
+    },
+    "60507": {
+        "Name": "Rimebiter Bathysmal Vishap",
+        "HP": 6.0,
+        "HPCurve": 2,
+        "Icon": "cd",
+        "Color": "Ice"
+    },
+    "60508": {
+        "Name": "Bolteater Bathysmal Vishap",
+        "HP": 6.0,
+        "HPCurve": 2,
+        "Icon": "cd",
+        "Color": "Elec"
+    },
+    "40701": {
+        "Name": "Icewind Suite: Nemesis of Coppelius",
+        "HP": 7.5,
+        "HPCurve": 2,
+        "Icon": "UI_MonsterIcon_MachinaIustitia_Nutcracker",
+        "Color": "Ice"
+    }
+}
