@@ -285,8 +285,8 @@ var _blessings = [
     {
         "_id": 5,
         "Name": "激しい競演JP0B",
-        "Desc1": "（「戦闘·強敵対決」でのみ発動）キャラクター登場後の<color style='color:#f39001'>30</color>秒間、通常攻撃、重撃、落下攻撃の会心率+<color style='color:#f39001'>30%</color>、会心ダメージ+<color style='color:#f39001'>{3}%</color>。なお、受けるダメージ+<color style='color:#f39001'>30%</color>JP0B",
-        "Desc2": "（「戦闘·強敵対決」でのみ発動）キャラクター登場後の<color style='color:#f39001'>30</color>秒間、通常攻撃、重撃、落下攻撃の会心率+<color style='color:#f39001'>45%</color>、会心ダメージ+<color style='color:#f39001'>{3}%</color>。なお、受けるダメージ+<color style='color:#f39001'>30%</color>JP0B",
+        "Desc1": "（「戦闘·強敵対決」でのみ発動）キャラクター登場後の<color style='color:#f39001'>30</color>秒間、通常攻撃、重撃、落下攻撃の会心率+<color style='color:#f39001'>30%</color>、会心ダメージ+<color style='color:#f39001'>60%</color>。なお、受けるダメージ+<color style='color:#f39001'>30%</color>JP0B",
+        "Desc2": "（「戦闘·強敵対決」でのみ発動）キャラクター登場後の<color style='color:#f39001'>30</color>秒間、通常攻撃、重撃、落下攻撃の会心率+<color style='color:#f39001'>45%</color>、会心ダメージ+<color style='color:#f39001'>60%</color>。なお、受けるダメージ+<color style='color:#f39001'>30%</color>JP0B",
         "Icon": "UI_Icon_RoleCombat_FightBuff_05"
     },
     {
@@ -697,7 +697,7 @@ var _plane = [
                         "Tag": "Defense",
                         "Level": 92,
                         "Time": 200,
-                        "Desc": "Defend the Domain Monolith. Defeating an opponent will deduct the remaining time by 5s.",
+                        "Desc": "Defend the Domain Monolith in fixed time. Defeating an opponent will deduct the remaining time by 5s.",
                         "Monsters": []
                     },
                     {

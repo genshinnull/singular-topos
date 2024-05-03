@@ -285,8 +285,8 @@ var _blessings = [
     {
         "_id": 5,
         "Name": "Напряжённая дуэль",
-        "Desc1": "(Работает только в КульминацииЪЪЪ) В течение <color style='color:#f39001'>30</color> сек. после выхода персонажа на поле боя его обычные атаки, заряженные атаки и атаки в падении получают <color style='color:#f39001'>30%</color> увеличение шанса крит. попадания и <color style='color:#f39001'>{3}%</color> увеличение крит. урона, но персонаж получает на <color style='color:#f39001'>30%</color> больше урона.",
-        "Desc2": "(Работает только в КульминацииЪЪЪ) В течение <color style='color:#f39001'>30</color> сек. после выхода персонажа на поле боя его обычные атаки, заряженные атаки и атаки в падении получают <color style='color:#f39001'>45%</color> увеличение шанса крит. попадания и <color style='color:#f39001'>{3}%</color> увеличение крит. урона, но персонаж получает на <color style='color:#f39001'>30%</color> больше урона.",
+        "Desc1": "(Работает только в КульминацииЪЪЪ) В течение <color style='color:#f39001'>30</color> сек. после выхода персонажа на поле боя его обычные атаки, заряженные атаки и атаки в падении получают <color style='color:#f39001'>30%</color> увеличение шанса крит. попадания и <color style='color:#f39001'>60%</color> увеличение крит. урона, но персонаж получает на <color style='color:#f39001'>30%</color> больше урона.",
+        "Desc2": "(Работает только в КульминацииЪЪЪ) В течение <color style='color:#f39001'>30</color> сек. после выхода персонажа на поле боя его обычные атаки, заряженные атаки и атаки в падении получают <color style='color:#f39001'>45%</color> увеличение шанса крит. попадания и <color style='color:#f39001'>60%</color> увеличение крит. урона, но персонаж получает на <color style='color:#f39001'>30%</color> больше урона.",
         "Icon": "UI_Icon_RoleCombat_FightBuff_05"
     },
     {
@@ -697,7 +697,7 @@ var _plane = [
                         "Tag": "Defense",
                         "Level": 92,
                         "Time": 200,
-                        "Desc": "Defend the Domain Monolith. Defeating an opponent will deduct the remaining time by 5s.",
+                        "Desc": "Defend the Domain Monolith in fixed time. Defeating an opponent will deduct the remaining time by 5s.",
                         "Monsters": []
                     },
                     {

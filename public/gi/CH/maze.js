@@ -285,8 +285,8 @@ var _blessings = [
     {
         "_id": 5,
         "Name": "针锋对戏",
-        "Desc1": "（仅在「战斗 · 强敌对决」中生效）角色登场后的<color style='color:#f39001'>30</color>秒内，普通攻击、重击与下落攻击的暴击率提升<color style='color:#f39001'>30%</color>，暴击伤害提升<color style='color:#f39001'>{3}%</color>，但承受的伤害提升<color style='color:#f39001'>30%</color>",
-        "Desc2": "（仅在「战斗 · 强敌对决」中生效）角色登场后的<color style='color:#f39001'>30</color>秒内，普通攻击、重击与下落攻击的暴击率提升<color style='color:#f39001'>45%</color>，暴击伤害提升<color style='color:#f39001'>{3}%</color>，但承受的伤害提升<color style='color:#f39001'>30%</color>",
+        "Desc1": "（仅在「战斗 · 强敌对决」中生效）角色登场后的<color style='color:#f39001'>30</color>秒内，普通攻击、重击与下落攻击的暴击率提升<color style='color:#f39001'>30%</color>，暴击伤害提升<color style='color:#f39001'>60%</color>，但承受的伤害提升<color style='color:#f39001'>30%</color>",
+        "Desc2": "（仅在「战斗 · 强敌对决」中生效）角色登场后的<color style='color:#f39001'>30</color>秒内，普通攻击、重击与下落攻击的暴击率提升<color style='color:#f39001'>45%</color>，暴击伤害提升<color style='color:#f39001'>60%</color>，但承受的伤害提升<color style='color:#f39001'>30%</color>",
         "Icon": "UI_Icon_RoleCombat_FightBuff_05"
     },
     {
@@ -697,7 +697,7 @@ var _plane = [
                         "Tag": "守护",
                         "Level": 92,
                         "Time": 200,
-                        "Desc": "在规定内守护秘境镇石，每击败一个敌人使剩余时间额外减少5s",
+                        "Desc": "在规定时间内守护秘境镇石，每击败一个敌人使剩余时间额外减少5s",
                         "Monsters": []
                     },
                     {
@@ -705,7 +705,7 @@ var _plane = [
                         "Name": "第五幕",
                         "Tag": "无尽",
                         "Level": 92,
-                        "Time": 120,
+                        "Time": 90,
                         "Desc": "在有限时间内面对不断来袭的怪物，尽可能击败更多的悬赏敌人",
                         "Monsters": []
                     },

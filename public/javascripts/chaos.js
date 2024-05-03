@@ -63,6 +63,16 @@ $(function () {
             template: {
                 div: [
                     {
+                        p: txt.N_C[lang3],
+                        style: {
+                            'text-align': 'center',
+                            'font-weight': 'bold',
+                            'font-size': '1.6em',
+                            'margin-bottom': '-10px',
+                            'margin-top': '15px',
+                        }
+                    },
+                    {
                         div: [
                             {
                                 div: '◁',

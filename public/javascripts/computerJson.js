@@ -1320,23 +1320,23 @@ var computer_ = {
         "Maze_Opening": {
             "CH": "开幕角色",
             "EN": "Opening Characters",
-            "JP": "",
-            "KR": "",
-            "RU": "",
+            "JP": "開幕キャラ",
+            "KR": "개막 캐릭터",
+            "RU": "Персонажи, открывающие представление",
         },
         "Maze_Invitation": {
             "CH": "特邀角色",
             "EN": "Special Invitations",
-            "JP": "",
-            "KR": "",
-            "RU": "",
+            "JP": "特別招待キャラ",
+            "KR": "초청 캐릭터",
+            "RU": "Специально приглашённые персонажи",
         },
         "Maze_Name": {
             "CH": "幻想真境剧诗",
             "EN": "Imaginarium Theater",
-            "JP": "",
-            "KR": "",
-            "RU": "",
+            "JP": "Imaginarium Theater",
+            "KR": "현실 속 환상극",
+            "RU": "Театр «Воображариум»",
         }
     },
     "LevelCurves": {

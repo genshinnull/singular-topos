@@ -285,8 +285,8 @@ var _blessings = [
     {
         "_id": 5,
         "Name": "Tit-for-Tat Counterplay",
-        "Desc1": "(Only takes effect in Battle: Climactic Showdowns) For <color style='color:#f39001'>30</color>s after characters take the field, their Normal Attacks, Charged Attacks, and Plunging Attacks gain <color style='color:#f39001'>30%</color> increased CRIT Rate and <color style='color:#f39001'>{3}%</color> increased Crit DMG, but take <color style='color:#f39001'>30%</color> more DMG",
-        "Desc2": "(Only takes effect in Battle: Climactic Showdowns) For <color style='color:#f39001'>30</color>s after characters take the field, their Normal Attacks, Charged Attacks, and Plunging Attacks gain <color style='color:#f39001'>45%</color> increased CRIT Rate and <color style='color:#f39001'>{3}%</color> increased Crit DMG, but take <color style='color:#f39001'>30%</color> more DMG",
+        "Desc1": "(Only takes effect in Battle: Climactic Showdowns) For <color style='color:#f39001'>30</color>s after characters take the field, their Normal Attacks, Charged Attacks, and Plunging Attacks gain <color style='color:#f39001'>30%</color> increased CRIT Rate and <color style='color:#f39001'>60%</color> increased Crit DMG, but take <color style='color:#f39001'>30%</color> more DMG",
+        "Desc2": "(Only takes effect in Battle: Climactic Showdowns) For <color style='color:#f39001'>30</color>s after characters take the field, their Normal Attacks, Charged Attacks, and Plunging Attacks gain <color style='color:#f39001'>45%</color> increased CRIT Rate and <color style='color:#f39001'>60%</color> increased Crit DMG, but take <color style='color:#f39001'>30%</color> more DMG",
         "Icon": "UI_Icon_RoleCombat_FightBuff_05"
     },
     {
@@ -697,7 +697,7 @@ var _plane = [
                         "Tag": "Defense",
                         "Level": 92,
                         "Time": 200,
-                        "Desc": "Defend the Domain Monolith. Defeating an opponent will deduct the remaining time by 5s.",
+                        "Desc": "Defend the Domain Monolith in fixed time. Defeating an opponent will deduct the remaining time by 5s.",
                         "Monsters": []
                     },
                     {

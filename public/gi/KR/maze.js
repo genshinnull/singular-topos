@@ -285,8 +285,8 @@ var _blessings = [
     {
         "_id": 5,
         "Name": "첨예한 대립KR0H",
-        "Desc1": "(「전투·강적 대결」에서만 효과 적용) 캐릭터 등장 후 <color style='color:#f39001'>30</color>초 동안 일반 공격, 강공격, 낙하 공격의 치명타 확률이 <color style='color:#f39001'>30%</color>, 치명타 피해가 <color style='color:#f39001'>{3}%</color> 증가한다. 받는 피해는 <color style='color:#f39001'>30%</color> 증가한다KR0M",
-        "Desc2": "(「전투·강적 대결」에서만 효과 적용) 캐릭터 등장 후 <color style='color:#f39001'>30</color>초 동안 일반 공격, 강공격, 낙하 공격의 치명타 확률이 <color style='color:#f39001'>45%</color>, 치명타 피해가 <color style='color:#f39001'>{3}%</color> 증가한다. 받는 피해는 <color style='color:#f39001'>30%</color> 증가한다KR0M",
+        "Desc1": "(「전투·강적 대결」에서만 효과 적용) 캐릭터 등장 후 <color style='color:#f39001'>30</color>초 동안 일반 공격, 강공격, 낙하 공격의 치명타 확률이 <color style='color:#f39001'>30%</color>, 치명타 피해가 <color style='color:#f39001'>60%</color> 증가한다. 받는 피해는 <color style='color:#f39001'>30%</color> 증가한다KR0M",
+        "Desc2": "(「전투·강적 대결」에서만 효과 적용) 캐릭터 등장 후 <color style='color:#f39001'>30</color>초 동안 일반 공격, 강공격, 낙하 공격의 치명타 확률이 <color style='color:#f39001'>45%</color>, 치명타 피해가 <color style='color:#f39001'>60%</color> 증가한다. 받는 피해는 <color style='color:#f39001'>30%</color> 증가한다KR0M",
         "Icon": "UI_Icon_RoleCombat_FightBuff_05"
     },
     {
@@ -697,7 +697,7 @@ var _plane = [
                         "Tag": "Defense",
                         "Level": 92,
                         "Time": 200,
-                        "Desc": "Defend the Domain Monolith. Defeating an opponent will deduct the remaining time by 5s.",
+                        "Desc": "Defend the Domain Monolith in fixed time. Defeating an opponent will deduct the remaining time by 5s.",
                         "Monsters": []
                     },
                     {
