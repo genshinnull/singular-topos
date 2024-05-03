@@ -705,7 +705,7 @@ var _plane = [
                         "Name": "Act 5",
                         "Tag": "Endless",
                         "Level": 92,
-                        "Time": 90,
+                        "Time": 120,
                         "Desc": "Face endless waves of enemies within limited time, and defeat as many Bounty Enemies as possible.",
                         "Monsters": []
                     },
