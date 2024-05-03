@@ -462,6 +462,24 @@ var txt = {
         "CH": " 图片 ",
         "EN": " Pictures "
     },
+    "N_C": {
+        "CH": "混沌回忆",
+        "EN": "Memory of Chaos",
+        "JP": "",
+        "KR": ""
+    },
+    "N_F": {
+        "CH": "虚构叙事",
+        "EN": "Pure Fiction",
+        "JP": "",
+        "KR": ""
+    },
+    "N_A": {
+        "CH": "末日幻影",
+        "EN": "Apocalyptic Shadow",
+        "JP": "",
+        "KR": ""
+    },
 }
 
 var elemcolor = {
@@ -771,7 +789,7 @@ var links = {
                 "CH": "末日幻影",
                 "EN": "Apocalyptic Shadow"
             },
-            "Link" : "/sr/as"
+            "Link" : "/sr/shadow"
         },
         {
             "Name": {

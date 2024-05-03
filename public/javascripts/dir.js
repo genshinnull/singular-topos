@@ -373,8 +373,8 @@ var SR = [
         },
         "Features": [],
         "Href": {
-            "CH": "/sr/as",
-            "EN": "/sr/as"
+            "CH": "/sr/shadow",
+            "EN": "/sr/shadow"
         }
     },
     {

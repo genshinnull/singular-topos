@@ -1287,6 +1287,57 @@ var computer_ = {
             "EN": " Pictures ",
             "RU": " Картинки "
         },
+        "Maze_S": [
+            {
+                "CH": "总览",
+                "EN": "Overall"
+            },
+            {
+                "CH": "简介",
+                "EN": "Tutorial"
+            },
+            {
+                "CH": "舞台效果",
+                "EN": "Stage FX"
+            },
+            {
+                "CH": "事件",
+                "EN": "Events"
+            },
+            {
+                "CH": "奇妙助益",
+                "EN": "Wondrous Boons"
+            },
+            {
+                "CH": "签文",
+                "EN": "Theater Slips"
+            },
+            {
+                "CH": "BGM",
+                "EN": "BGM"
+            },
+        ],
+        "Maze_Opening": {
+            "CH": "开幕角色",
+            "EN": "Opening Characters",
+            "JP": "",
+            "KR": "",
+            "RU": "",
+        },
+        "Maze_Invitation": {
+            "CH": "特邀角色",
+            "EN": "Special Invitations",
+            "JP": "",
+            "KR": "",
+            "RU": "",
+        },
+        "Maze_Name": {
+            "CH": "幻想真境剧诗",
+            "EN": "Imaginarium Theater",
+            "JP": "",
+            "KR": "",
+            "RU": "",
+        }
     },
     "LevelCurves": {
         "1": {
@@ -3968,6 +4019,19 @@ var computer_ = {
         "Grey": "#808080",
         "None": "#000000",
     },
+    "TextColorLightConfig": {
+        "Fire": "#FF9999",
+        "Water": "#80C0FF",
+        "Elec": "#FFACFF",
+        "Ice": "#99FFFF",
+        "Grass": "#99FF88",
+        "Wind": "#80FFD7",
+        "Rock": "#FFE699",
+        "Wood": "#FFE699",
+        "Pink": "#FF66FF",
+        "Grey": "#808080",
+        "None": "#dddddd",
+    },
     "GradeConfig": {
         "0": {
             "Color": "#A0A0A0",
@@ -6554,7 +6618,7 @@ var links = {
                 "CH": "末日幻影",
                 "EN": "Apocalyptic Shadow"
             },
-            "Link" : "/sr/as"
+            "Link" : "/sr/shadow"
         },
         {
             "Name": {
