@@ -646,6 +646,11 @@ var _plane = [
     {
         "Ver": "4.7",
         "Time": "2024/06/05 - 2024/06/30",
+        "Elem": [
+            "Fire",
+            "Elec",
+            "Wind"
+        ],
         "Planes": [
             {
                 "_id": 1,
@@ -691,8 +696,8 @@ var _plane = [
                         "Name": "Act 4",
                         "Tag": "Defense",
                         "Level": 92,
-                        "Time": 180,
-                        "Desc": "Defend the Domain Monolith for 180s. Defeating an opponent will deduct remaining time by 5s.",
+                        "Time": 200,
+                        "Desc": "Defend the Domain Monolith. Defeating an opponent will deduct the remaining time by 5s.",
                         "Monsters": []
                     },
                     {
