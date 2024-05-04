@@ -26,7 +26,7 @@ $(function () {
 
     function begin() {
 
-        isNew = 1
+        isNew = _eventvers.length
         $('container').render({
             template: {
                 div: [
