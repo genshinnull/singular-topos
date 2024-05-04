@@ -1310,7 +1310,7 @@ var computer_ = {
             },
             {
                 "CH": "签文",
-                "EN": "Theater Slips"
+                "EN": "Fortune Slips"
             },
             {
                 "CH": "BGM",
