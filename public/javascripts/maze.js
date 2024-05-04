@@ -361,7 +361,7 @@ $(function () {
                                 'text-align': 'center',
                                 'font-weight': 'bold',
                                 'font-size': '1.4em',
-                                'margin-top': '12px'
+                                'margin-top': '18px'
                             }
                         },
                         {
@@ -398,7 +398,8 @@ $(function () {
                                         div: function (d) {
                                             d.data.Monsters.forEach(function (u) {
                                                 $(d.container).render({
-                                                    div: [
+                                                    a: '/gi/monster/' + u,
+                                                    t: [
                                                         {
                                                             img: function (d) {
                                                                 return imgpre + `homdgcat-res/monster/${_mons[u].Icon}.png`
@@ -414,12 +415,14 @@ $(function () {
                                                                     p: _mons[u].Name,
                                                                     style: {
                                                                         color: computer_.TextColorLightConfig[_mons[u].Color],
-                                                                        //'font-weight': 'bold',
                                                                     }
                                                                 },
                                                                 {
                                                                     p: function (k) {
                                                                         return '<b>' + (_mons[u].HP * (computer_.LevelCurves[d.data.Level][_mons[u].HPCurve]) * 1.8).toFixed(0) + '</b>'
+                                                                    },
+                                                                    style: {
+                                                                        color: '#dddddd',
                                                                     }
                                                                 }
                                                             ],
@@ -436,7 +439,10 @@ $(function () {
                                                         display: 'flex',
                                                         'margin-bottom': '10px',
                                                         'justify-content': 'center',
-                                                    }
+                                                    },
+                                                    attr: {
+                                                        target: '_blank'
+                                                    },
                                                 })
                                             })
                                         },
@@ -448,7 +454,7 @@ $(function () {
                             style: {
                                 display: 'flex',
                                 'justify-content': 'space-evenly',
-                                'margin': '10px 0 -10px',
+                                'margin': '0px 0 -10px',
                                 'flex-wrap': 'wrap'
                             }
                         }

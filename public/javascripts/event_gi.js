@@ -26,7 +26,7 @@ $(function () {
 
     function begin() {
 
-        isNew = 1
+        isNew = _eventvers.length
         $('container').render({
             template: {
                 div: [
@@ -89,6 +89,7 @@ $(function () {
                         div: {
                             img: function (k) {
                                 if (_items[k.data].Type == 1) return imgpre + 'homdgcat-res/Weapon/' + _items[k.data].Icon + '.png'
+                                if (_items[k.data].Icon.includes('AvatarIcon')) return imgpre + 'homdgcat-res/Avatar/' + _items[k.data].Icon.replace('_Card', '') + '.png'
                                 return imgpre + 'homdgcat-res/Mat/' + _items[k.data].Icon + '.png'
                             },
                             data: t.Reward,
