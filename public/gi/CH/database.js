@@ -640,13 +640,17 @@ var _SpiralAbyssSchedule = [
         "Name": "4.7v2",
         "Show": "4.7v2",
         "Generation": 4,
-        "OpenTime": "2024/06/16 - 2024/07/16",
+        "OpenTime": "2024/06/16 - 2024/08/16",
         "Phases": [
             92,
-            93
+            93,
+            94,
+            95
         ],
         "Blessings": [
             88,
+            88,
+            89,
             89
         ],
         "Floors": [
@@ -12662,7 +12666,13 @@ var _SpiralAbyssFloorConfig = {
                                         -5,
                                         -4
                                     ]
-                                ]
+                                ],
+                                "Affix": [
+                                    5001
+                                ],
+                                "Note": {
+                                    "Text": "强攻强化"
+                                }
                             }
                         ]
                     },
