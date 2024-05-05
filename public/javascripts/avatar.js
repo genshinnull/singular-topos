@@ -4047,14 +4047,14 @@ $(function () {
         }
     })
 
-    $('body').on('click', '.title', function () {
+    $('body').on('dblclick', '.title', function () {
         easymode = 1 - easymode
         if (!easymode) {
-            $('.tlsub').show()
-            $('.links').show()
+            $('.generation').show()
+            $('.common-area').show()
         } else {
-            $('.tlsub').hide()
-            $('.links').hide()
+            $('.generation').hide()
+            $('.common-area').hide()
         }
     })
 
