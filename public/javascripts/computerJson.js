@@ -6648,6 +6648,13 @@ var links = {
         },
         {
             "Name": {
+                "CH": "台词数统计",
+                "EN": "Line Count"
+            },
+            "Link" : "/sr/linecount"
+        },
+        {
+            "Name": {
                 "CH": "成就",
                 "EN": "Achievements"
             },

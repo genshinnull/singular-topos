@@ -412,6 +412,17 @@ var SR = [
     },
     {
         "Title": {
+            "CH": "台词数统计",
+            "EN": "Line Count"
+        },
+        "Features": [],
+        "Href": {
+            "CH": "/sr/linecount",
+            "EN": "/sr/linecount"
+        }
+    },
+    {
+        "Title": {
             "CH": "成就",
             "EN": "Achievements"
         },
