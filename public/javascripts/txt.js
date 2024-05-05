@@ -301,8 +301,8 @@ var txt = {
         "RU": "Журнал изменений"
     },
     "Upcoming": {
-        "CH": "未来信息",
-        "EN": "Upcoming Stuff",
+        "CH": "远景信息",
+        "EN": "Distant Future",
         "RU": "Предстоящие"
     },
     "HNotes": {
@@ -811,13 +811,6 @@ var links = {
                 "EN": "Items"
             },
             "Link" : "/sr/item"
-        },
-        {
-            "Name": {
-                "CH": "台词数统计",
-                "EN": "Line Count"
-            },
-            "Link" : "/sr/linecount"
         },
         {
             "Name": {

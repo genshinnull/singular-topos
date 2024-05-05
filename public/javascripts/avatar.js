@@ -157,10 +157,11 @@ $(function () {
         this_ver_ = __AvatarInfoConfig[0].Note
         pop_ver = " " + this_ver_
 
-        var cl_select = {}
-        _changelog[0].Data.forEach(function (t, i) {
-            cl_select[t.Ver] = i
-        })
+        _VS = __AvatarInfoConfig[0].VS
+        console.log(_VS)
+
+        _NA = __AvatarInfoConfig[0].NA
+        _NW = __AvatarInfoConfig[0].NW
 
         $('container').render({
             template: [
@@ -174,6 +175,7 @@ $(function () {
                                         cl_show = 1 - cl_show
                                         if (cl_show) {
                                             $('.cl_all').show()
+                                            renderCL($('.changelog select').val())
                                         } else {
                                             $('.cl_all').hide()
                                         }
@@ -193,7 +195,7 @@ $(function () {
                                 {
                                     div: {
                                         select: '',
-                                        options: cl_select,
+                                        options: clvers(_VS, 1)[0],
                                         style: {
                                             border: '2px solid black',
                                             'border-radius': '5px'
@@ -390,7 +392,8 @@ $(function () {
             ],
         })
 
-        renderCL($('.changelog select').val() || 0)
+        $('.changelog select').val(clvers(_VS, 1)[1])
+        if (cl_show) renderCL($('.changelog select').val())
 
         $('.sort').hide()
 
@@ -649,6 +652,22 @@ $(function () {
                     }
                 }
             }
+        } else {
+            if (!loaded_a_2.includes(cur_avatar_name)) {
+                let script_computer_3 = document.createElement('script')
+                script_computer_3.src = `/gi/${lang3}/Avatar/${cur_avatar_name}_2.js`
+                document.head.append(script_computer_3)
+                script_computer_3.onload = function () {
+                    
+                    _AvatarFetterConfig = {..._AvatarFetterConfig, ..._AvatarFetterConfig_}
+                    _AvatarCostumeConfig = {..._AvatarCostumeConfig, ..._AvatarCostumeConfig_}
+                    _AvatarTeapotTalkList = {..._AvatarTeapotTalkList, ..._AvatarTeapotTalkList_}
+                    _AvatarTeapotTalk = {..._AvatarTeapotTalk, ..._AvatarTeapotTalk_}
+                    acs_cache = {...acs_cache, ...acs_cache_}
+
+                    loaded_a_2.push(cur_avatar_name)
+                }
+            }
         }
 
         console.log(cur_avatar_id)
@@ -803,6 +822,46 @@ $(function () {
         }
         $('.a_data').show();
         $('select').val(avatar_stat_ver)
+        if (type == "Track Updates") {
+            var clv = clvers(_AvatarSkillPConfig[avatar].Ver, 0)
+            $('.cl_choose').render({
+                select: '',
+                options: clv[0]
+            })
+            if (clv.length) {
+                var need_render = changes_avatar(avatar, clv[1].substring(1, 2), clv[1].substring(0, 1))
+                need_render.forEach(function (w) {
+                    $('.a_data').render({
+                        div: [
+                            {
+                                div: [
+                                    {
+                                        img: imgpre + `homdgcat-res/Avatar/UI_AvatarIcon_${avatar}.png`,
+                                        class: 'head_left',
+                                        event: {
+                                            error: function (d) {
+                                                $(d.sender).hide()
+                                            }
+                                        }
+                                    },
+                                    {
+                                        p: w.N,
+                                        class: 'head_right hr_1'
+                                    }
+                                ],
+                                class: 'a_section_head head_withimg'
+                            },
+                            {
+                                div: w.V,
+                                class: 'a_section_content '
+                            }
+                        ],
+                        class: 'a_section delete'
+                    })
+                })
+                $('.cl_choose select').val(clv[1])
+            }
+        }
         $('.skill_lv_input').on('change', function () {
             var now_lv = $(this).val()
             $('div').has(this).next().next().find('.lv').hide()
@@ -2062,7 +2121,42 @@ $(function () {
         } else if (type == "Track Updates") {
             dr = {
                 "Track Updates": [
-                    temp_2,
+                    {
+                        div: {
+                            div: [
+                                {
+                                    p: this_avatar.Name,
+                                    style: {
+                                        'text-align': 'center',
+                                        margin: '0px auto 15px',
+                                        width: '100%',
+                                        color: color0,
+                                        'font-weight': 'bold'
+                                    }
+                                },
+                                {
+                                    p: computer_.MiscText.Chart_Subtitle[lang],
+                                    style: {
+                                        margin: '-5px auto 15px',
+                                        'font-size': '14px',
+                                        'text-align': 'center',
+                                        'color': '#f29e38',
+                                        width: '100%',
+                                        'font-weight': 'normal'
+                                    }
+                                },
+                                {
+                                    span: computer_.MiscText.StatVerChoose[lang]
+                                },
+                                {
+                                    span: '',
+                                    class: 'cl_choose'
+                                }
+                            ],
+                            class: 'a_section_head stat_ver_choose_wrap'
+                        },
+                        class: 'a_section'
+                    },
                 ]
             }
         } else if (type == "Advanced Data") {
@@ -2767,39 +2861,134 @@ $(function () {
 
     function renderCL(v) {
         $('.cl_data').empty()
-        _changelog[0].Data[v].Logs.forEach(function (t) {
+        _NA.forEach(function (u) {
+            if (!loaded_a_1.includes(u)) {
+                let script_computer_2 = document.createElement('script')
+                script_computer_2.src = `/gi/${lang3}/Avatar/${u}_1.js`
+                document.head.append(script_computer_2)
+                script_computer_2.onload = function () {
+                    _AvatarDataConfig = {..._AvatarDataConfig, ..._AvatarDataConfig_}
+                    _AvatarSkillPConfig = {..._AvatarSkillPConfig, ..._AvatarSkillPConfig_}
+                    _AvatarAttackConfig = {..._AvatarAttackConfig, ..._AvatarAttackConfig_}
+                    loaded_a_1.push(u)
+                    cl_write_avatar(u, v.substring(1, 2), v.substring(0, 1))
+                }
+            } else {
+                cl_write_avatar(u, v.substring(1, 2), v.substring(0, 1))
+            }
+        })
+        _NW.forEach(function (u) {
+            if (!loaded_w.includes(u)) {
+                let script_computer_2 = document.createElement('script')
+                script_computer_2.src = `/gi/${lang3}/Weapon/${u}.js`
+                document.head.append(script_computer_2)
+                script_computer_2.onload = function () {
+                    _WeaponAffixPConfig = {..._WeaponAffixPConfig, ..._WeaponAffixPConfig_}
+                    weapon_story_cache = {...weapon_story_cache, ...weapon_story_cache_}
+                    loaded_w.push(u)
+                    cl_write_weapon(u, v.substring(1, 2), v.substring(0, 1))
+                }
+            } else {
+                cl_write_weapon(u, v.substring(1, 2), v.substring(0, 1))
+            }
+        })
+    }
+
+    function cl_write_avatar(u, v1, v2) {
+        console.log(u + v1 + v2)
+        var results = changes_avatar(u, v1, v2)
+        results.forEach(function (w) {
             $('.cl_data').render({
                 div: [
                     {
-                        div: {
-                            p: t.Name,
-                            style: {
-                                color: t.Color ? colors[t.Color] : ''
-                            }
-                        },
-                        class: 'a_section_head'
-                    },
-                    {
-                        div: {
-                            ul: {
-                                li: function (k) {
-                                    return k.data
-                                },
-                                data: t.Notes,
-                                style: {
-                                    'margin-top': '10px'
+                        div: [
+                            {
+                                img: imgpre + `homdgcat-res/Avatar/UI_AvatarIcon_${u}.png`,
+                                class: 'head_left',
+                                event: {
+                                    error: function (d) {
+                                        $(d.sender).hide()
+                                    }
                                 }
                             },
-                            style: {
-                                'margin-top': '-10px'
-                            },
-                        },
-                        class: 'a_section_content'
+                            {
+                                p: w.N,
+                                class: 'head_right hr_1'
+                            }
+                        ],
+                        class: 'a_section_head head_withimg'
                     },
+                    {
+                        div: w.V,
+                        class: 'a_section_content',
+                        style: {
+                            display: 'none'
+                        }
+                    }
                 ],
-                class: 'a_section'
+                class: 'a_section delete'
             })
         })
+    }
+
+    function cl_write_weapon(v, v1, v2) {
+        o_this = 0
+        for (const i in _WeaponConfig) {
+            if (_WeaponConfig[i]._id == v) {
+                o_this = _WeaponConfig[i]
+                break
+            }
+        }
+        _old = _WeaponAffixPConfig[o_this.EquipAffixID].Ver[v1].Affix.join("<br>").replaceAll("<color style='color:#99FFFFFF'>", "@").replaceAll("</color>", "$").replaceAll("<br> ", "")
+        _new = _WeaponAffixPConfig[o_this.EquipAffixID].Ver[v2].Affix.join("<br>").replaceAll("<color style='color:#99FFFFFF'>", "@").replaceAll("</color>", "$").replaceAll("<br> ", "")
+        if (lang3 == "CH" || lang3 == "JP") {
+            desc_diff = Diff.diffWords(_old, _new)
+        } else {
+            desc_diff = Diff.diffWords(_old, _new)
+        }
+        desc_change = ""
+        desc_diff.forEach(function (u) {
+            if (u.added) {
+                desc_change += "<span style='background-color:#006600'>" + u.value + "</span>"
+            } else if (u.removed) {
+                if (desc_diff.length < 36) desc_change += "<span style='background-color:#880000'><del>" + u.value + "</del></span>"
+            } else {
+                desc_change += u.value
+            }
+        })
+        if (_old == _new) desc_change = ""
+        if (desc_change.length) {
+            $('.cl_data').render({
+                div: [
+                    {
+                        div: [
+                            {
+                                img: imgpre + `homdgcat-res/Weapon/${o_this.Icons[1]}.png`,
+                                class: 'head_left',
+                                event: {
+                                    error: function (d) {
+                                        $(d.sender).hide()
+                                    }
+                                }
+                            },
+                            {
+                                p: o_this.Name,
+                                class: 'head_right hr_1'
+                            }
+                        ],
+                        class: 'a_section_head head_withimg'
+                    },
+                    {
+                        div: "<b><color style='color:#f29e38;'>" + o_this.EquipAffixName + "</color></b><br>" + desc_change.replaceAll("@", "<color style='color:#99FFFFFF'>").replaceAll("$", "</color>"),
+                        class: 'a_section_content',
+                        style: {
+                            display: 'none'
+                        }
+                    }
+                ],
+                class: 'a_section delete'
+            })
+        }
     }
 
     $('body').on('change', '.changelog select', function () {
@@ -3875,6 +4064,7 @@ $(function () {
         $('.scroller').scrollTop($('h3').height())
         window.location.hash = ''
         $('h3 .tlsub').html(computer_.MiscText.Translate_.replaceAll("'>", `${window.location.hash}'>`));
+        $('.changelog select').val(clvers(_VS, 1)[1])
     }
     
     window.onhashchange = function() {
@@ -3894,5 +4084,210 @@ $(function () {
             $('#back_2').hide()
         }
     }
+
+    function clvers(data, oi) {
+        if (oi) {
+            _data = data
+        } else {
+            _data = Object.keys(data)
+        }
+        ver_text = {
+            "1": "v1",
+            "2": "v2",
+            "3": "v3",
+            "4": "v4",
+            "5": "v5",
+            "6": "v6",
+            "L": computer_.MiscText.Live_Name[lang3]
+        }
+        clvers_out = {}
+        for (var j = 1; j < _data.length; j++) {
+            clvers_out[ver_text[_data[j - 1]] + " - " + ver_text[_data[j]]] = _data[j] + _data[j - 1]
+            var _default = _data[j] + _data[j - 1]
+            var _default_ = ver_text[_data[j - 1]] + " - " + ver_text[_data[j]]
+        }
+        return [clvers_out, _default, _default_]
+    }
+
+    function changes_avatar(codename, v1, v2) {
+
+        var show_1 = ["A", "E", "Q", "P"]
+        var show_2 = ["P1", "P2", "P3"]
+        var show_3 = ["C1", "C2", "C3", "C4", "C5", "C6"]
+
+        var out = []
+
+        battle_old = _AvatarSkillPConfig[codename].Ver[v1].BattleSkills
+        battle_new = _AvatarSkillPConfig[codename].Ver[v2].BattleSkills
+
+        for (const j in battle_new) {
+            param_change = ""
+            paramdesc_old = get_paramdesc(battle_old[j])
+            paramdesc_new = get_paramdesc(battle_new[j])
+            c_o = []
+            c_n = []
+            for (const k in paramdesc_old) {
+                if (paramdesc_old[k] != paramdesc_new[k]) c_o.push(paramdesc_old[k])
+            }
+            for (const k in paramdesc_new) {
+                if (paramdesc_new[k] != paramdesc_old[k]) c_n.push(paramdesc_new[k])
+            }
+            if (c_o.legth || c_n.length) {
+                param_change = c_o.join("<br>") + "<br><color style='color:#f29e38'>↓↓</color><br>" + c_n.join("<br>")
+            }
+            if (lang3 == "CH" || lang3 == "JP") {
+                desc_diff = Diff.diffChars(battle_old[j].Desc, battle_new[j].Desc)
+            } else {
+                desc_diff = Diff.diffWords(battle_old[j].Desc, battle_new[j].Desc)
+            }
+            desc_change = ""
+            desc_diff.forEach(function (u) {
+                if (u.added) {
+                    desc_change += "<span style='background-color:#006600'>" + u.value + "</span>"
+                } else if (u.removed) {
+                    if (desc_diff.length < 20) desc_change += "<span style='background-color:#880000'><del>" + u.value + "</del></span>"
+                } else {
+                    desc_change += u.value
+                }
+            })
+            if (battle_old[j].Desc == battle_new[j].Desc) desc_change = ""
+            if (param_change.length || desc_change.length) {
+                if (param_change.length && desc_change.length) {
+                    out.push({
+                        "N": "<color style='color:#f29e38'>" + show_1[j] + "</color> " + battle_new[j].Name + " +",
+                        "V": param_change + "<br><br>" + desc_change,
+                    })
+                } else {
+                    out.push({
+                        "N": "<color style='color:#f29e38'>" + show_1[j] + "</color> " + battle_new[j].Name + " +",
+                        "V": param_change + desc_change,
+                    })
+                }
+            }
+        }
+
+        passive_old = _AvatarSkillPConfig[codename].Ver[v1].PassiveSkills
+        passive_new = _AvatarSkillPConfig[codename].Ver[v2].PassiveSkills
+
+        for (const j in passive_new) {
+            passive_change = ""
+            if (lang3 == "CH" || lang3 == "JP") {
+                passive_diff = Diff.diffChars(passive_old[j].Desc, passive_new[j].Desc)
+            } else {
+                passive_diff = Diff.diffWords(passive_old[j].Desc, passive_new[j].Desc)
+            }
+            passive_diff.forEach(function (u) {
+                if (u.added) {
+                    passive_change += "<span style='background-color:#006600'>" + u.value + "</span>"
+                } else if (u.removed) {
+                    if (passive_diff.length < 20) passive_change += "<span style='background-color:#880000'><del>" + u.value + "</del></span>"
+                } else {
+                    if (passive_diff.length > 1) {
+                        passive_change += u.value
+                    }
+                }
+            })
+            if ((passive_diff.length >= 20) && (!passive_change.includes("<br>"))) {
+                passive_change = passive_old[j].Desc + "<br><color style='color:#f29e38'>↓↓</color><br>" + passive_new[j].Desc
+            }
+            if (passive_old[j].Desc == passive_new[j].Desc) passive_change = ""
+            if (passive_change.length) {
+                out.push({
+                    "N": "<color style='color:#f29e38'>" + show_2[j] + "</color> " + passive_new[j].Name + " +",
+                    "V": passive_change
+                })
+            }
+        }
+
+        const_old = _AvatarSkillPConfig[codename].Ver[v1].Constellations
+        const_new = _AvatarSkillPConfig[codename].Ver[v2].Constellations
+
+        for (const j in const_new) {
+            const_change = ""
+            if (lang3 == "CH" || lang3 == "JP") {
+                const_diff = Diff.diffChars(const_old[j].Desc, const_new[j].Desc)
+            } else {
+                const_diff = Diff.diffWords(const_old[j].Desc, const_new[j].Desc)
+            }
+            const_diff.forEach(function (u) {
+                if (u.added) {
+                    const_change += "<span style='background-color:#006600'>" + u.value + "</span>"
+                } else if (u.removed) {
+                    if (const_diff.length < 20) const_change += "<span style='background-color:#880000'><del>" + u.value + "</del></span>"
+                } else {
+                    if (const_diff.length > 1) {
+                        const_change += u.value
+                    }
+                }
+            })
+            if ((const_diff.length >= 20) && (!const_change.includes("<br>"))) {
+                const_change = const_old[j].Desc + "<br><color style='color:#f29e38'>↓↓</color><br>" + const_new[j].Desc
+            }
+            if (const_old[j].Desc == const_new[j].Desc) const_change = ""
+            if (const_change.length) {
+                out.push({
+                    "N": "<color style='color:#f29e38'>" + show_3[j] + "</color> " + const_new[j].Name + " +",
+                    "V": const_change
+                })
+            }
+        }
+
+        return out
+
+    }
+
+    function get_paramdesc(skillobj) {
+        var out = []
+        for (const j in skillobj.ParamDesc) {
+            if (skillobj.ParamDesc[j].ParamLevelList.length > 9) {
+                out.push(skillobj.ParamDesc[j].Desc + " : <color style='color:#f29e38'>" + skillobj.ParamDesc[j].ParamLevelList[9] + "</color>")
+            } else {
+                out.push(skillobj.ParamDesc[j].Desc + " : <color style='color:#f29e38'>" + skillobj.ParamDesc[j].ParamLevelList[0] + "</color>")
+            }
+        }
+        if (skillobj.Lock) {
+            out.push(computer_.MiscText.Avatar_ExtraParamName_Lock[lang2] + " : <color style='color:#f29e38'>" + skillobj.Lock + "</color>")
+        }
+        return out
+    }
+
+    $('body').on('change', '.cl_choose select', function () {
+        $('.delete').remove()
+        var new_ver = $('.cl_choose select').val()
+        var need_render = changes_avatar(cur_avatar_name, new_ver.substring(1, 2), new_ver.substring(0, 1))
+        need_render.forEach(function (w) {
+            $('.a_data').render({
+                div: [
+                    {
+                        div: [
+                            {
+                                img: imgpre + `homdgcat-res/Avatar/UI_AvatarIcon_${cur_avatar_name}.png`,
+                                class: 'head_left',
+                                event: {
+                                    error: function (d) {
+                                        $(d.sender).hide()
+                                    }
+                                }
+                            },
+                            {
+                                p: w.N,
+                                class: 'head_right hr_1'
+                            }
+                        ],
+                        class: 'a_section_head head_withimg'
+                    },
+                    {
+                        div: w.V,
+                        class: 'a_section_content '
+                    }
+                ],
+                class: 'a_section delete'
+            })
+        })
+    })
+
+    $('body').on('click', '.delete .a_section_head', function () {
+        $(this).siblings(".a_section_content").toggle()
+    })
 
 });

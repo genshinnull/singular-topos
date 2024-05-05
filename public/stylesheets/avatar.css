@@ -308,7 +308,7 @@ button {
     margin: 0px 15px;
 }
 
-.stat_ver_choose select {
+.stat_ver_choose select, .cl_choose select {
     width: 108px;
     text-align: center;
     font-size: 16px;
@@ -924,6 +924,10 @@ schedule.selected img {
 
 .common-area-2 {
     min-height: 1600px;
+}
+
+.delete .a_section_head {
+    cursor: pointer;
 }
 
 @media screen and (min-width: 900px) {

@@ -1116,6 +1116,11 @@ var computer_ = {
             "EN": "Track Updates",
             "RU": "Журнал изменений"
         },
+        "HN": {
+            "CH": "妮可少女的研究",
+            "EN": "HomDGCat's Notes",
+            "RU": "Заметки HomDGCat"
+        },
         "StatVerChoose": {
             "CH": "版本",
             "EN": "Version",
@@ -6640,13 +6645,6 @@ var links = {
                 "EN": "Items"
             },
             "Link" : "/sr/item"
-        },
-        {
-            "Name": {
-                "CH": "台词数统计",
-                "EN": "Line Count"
-            },
-            "Link" : "/sr/linecount"
         },
         {
             "Name": {
