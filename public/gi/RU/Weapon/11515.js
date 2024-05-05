@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "1": {
                 "Affix": [
-                    "Увеличивает крит. урон на <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>25%</color> / <color style='color:#99FFFF;'>30%</color> / <color style='color:#99FFFF;'>35%</color> / <color style='color:#99FFFF;'>40%</color> . Когда Долг жизни увеличивается, наносимый персонажем урон повышается на <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>15%</color> / <color style='color:#99FFFF;'>18%</color> / <color style='color:#99FFFF;'>21%</color> / <color style='color:#99FFFF;'>24%</color>  на 6 сек. Этот эффект может складываться до 3 раз."
+                    "Увеличивает крит. урон на <color style='color:#99FFFFFF;'>20%</color> / <color style='color:#99FFFFFF;'>25%</color> / <color style='color:#99FFFFFF;'>30%</color> / <color style='color:#99FFFFFF;'>35%</color> / <color style='color:#99FFFFFF;'>40%</color> . Когда Долг жизни увеличивается, наносимый персонажем урон повышается на <color style='color:#99FFFFFF;'>12%</color> / <color style='color:#99FFFFFF;'>15%</color> / <color style='color:#99FFFFFF;'>18%</color> / <color style='color:#99FFFFFF;'>21%</color> / <color style='color:#99FFFFFF;'>24%</color>  на 6 сек. Этот эффект может складываться до 3 раз."
                 ]
             },
             "2": {

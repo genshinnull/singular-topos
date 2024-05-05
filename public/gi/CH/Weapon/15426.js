@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "1": {
                 "Affix": [
-                    "元素能量减少时，装备者的元素精通提升 <color style='color:#99FFFF;'>48</color> / <color style='color:#99FFFF;'>60</color> / <color style='color:#99FFFF;'>72</color> / <color style='color:#99FFFF;'>84</color> / <color style='color:#99FFFF;'>96</color> 点。该效果持续10秒，至多叠加2层。"
+                    "元素能量减少时，装备者的元素精通提升 <color style='color:#99FFFFFF;'>48</color> / <color style='color:#99FFFFFF;'>60</color> / <color style='color:#99FFFFFF;'>72</color> / <color style='color:#99FFFFFF;'>84</color> / <color style='color:#99FFFFFF;'>96</color> 点。该效果持续10秒，至多叠加2层。"
                 ]
             },
             "2": {

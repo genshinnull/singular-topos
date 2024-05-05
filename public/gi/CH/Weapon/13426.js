@@ -5,22 +5,22 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "1": {
                 "Affix": [
-                    "进行治疗时，恢复 <color style='color:#99FFFF;'>8</color> / <color style='color:#99FFFF;'>10</color> / <color style='color:#99FFFF;'>12</color> / <color style='color:#99FFFF;'>14</color> / <color style='color:#99FFFF;'>16</color> 点能量，该效果每10秒至多触发一次，角色处于队伍后台时也能触发。"
+                    "进行治疗时，恢复 <color style='color:#99FFFFFF;'>8</color> / <color style='color:#99FFFFFF;'>10</color> / <color style='color:#99FFFFFF;'>12</color> / <color style='color:#99FFFFFF;'>14</color> / <color style='color:#99FFFFFF;'>16</color> 点能量，该效果每10秒至多触发一次，角色处于队伍后台时也能触发。"
                 ]
             },
             "2": {
                 "Affix": [
-                    "进行治疗时，恢复 <color style='color:#99FFFF;'>8</color> / <color style='color:#99FFFF;'>10</color> / <color style='color:#99FFFF;'>12</color> / <color style='color:#99FFFF;'>14</color> / <color style='color:#99FFFF;'>16</color> 点能量，该效果每10秒至多触发一次，角色处于队伍后台时也能触发。"
+                    "进行治疗时，恢复 <color style='color:#99FFFFFF;'>8</color> / <color style='color:#99FFFFFF;'>10</color> / <color style='color:#99FFFFFF;'>12</color> / <color style='color:#99FFFFFF;'>14</color> / <color style='color:#99FFFFFF;'>16</color> 点能量，该效果每10秒至多触发一次，角色处于队伍后台时也能触发。"
                 ]
             },
             "3": {
                 "Affix": [
-                    "进行治疗时，恢复 <color style='color:#99FFFF;'>8</color> / <color style='color:#99FFFF;'>10</color> / <color style='color:#99FFFF;'>12</color> / <color style='color:#99FFFF;'>14</color> / <color style='color:#99FFFF;'>16</color> 点能量，该效果每10秒至多触发一次，角色处于队伍后台时也能触发。"
+                    "进行治疗时，恢复 <color style='color:#99FFFFFF;'>8</color> / <color style='color:#99FFFFFF;'>10</color> / <color style='color:#99FFFFFF;'>12</color> / <color style='color:#99FFFFFF;'>14</color> / <color style='color:#99FFFFFF;'>16</color> 点能量，该效果每10秒至多触发一次，角色处于队伍后台时也能触发。"
                 ]
             },
             "4": {
                 "Affix": [
-                    "进行治疗时，恢复 <color style='color:#99FFFF;'>8</color> / <color style='color:#99FFFF;'>10</color> / <color style='color:#99FFFF;'>12</color> / <color style='color:#99FFFF;'>14</color> / <color style='color:#99FFFF;'>16</color> 点能量，该效果每10秒至多触发一次，角色处于队伍后台时也能触发。"
+                    "进行治疗时，恢复 <color style='color:#99FFFFFF;'>8</color> / <color style='color:#99FFFFFF;'>10</color> / <color style='color:#99FFFFFF;'>12</color> / <color style='color:#99FFFFFF;'>14</color> / <color style='color:#99FFFFFF;'>16</color> 点能量，该效果每10秒至多触发一次，角色处于队伍后台时也能触发。"
                 ]
             },
             "L": {

@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "1": {
                 "Affix": [
-                    "キャラクターが元素エネルギーを消費、または失う時、元素熟知+ <color style='color:#99FFFF;'>48</color> / <color style='color:#99FFFF;'>60</color> / <color style='color:#99FFFF;'>72</color> / <color style='color:#99FFFF;'>84</color> / <color style='color:#99FFFF;'>96</color> 、継続時間10秒。この効果は最大2層まで重ね掛け可能。JP0B"
+                    "キャラクターが元素エネルギーを消費、または失う時、元素熟知+ <color style='color:#99FFFFFF;'>48</color> / <color style='color:#99FFFFFF;'>60</color> / <color style='color:#99FFFFFF;'>72</color> / <color style='color:#99FFFFFF;'>84</color> / <color style='color:#99FFFFFF;'>96</color> 、継続時間10秒。この効果は最大2層まで重ね掛け可能。JP0B"
                 ]
             },
             "2": {
