@@ -4136,9 +4136,9 @@ $(function () {
                 param_change = c_o.join("<br>") + "<br><color style='color:#f29e38'>↓↓</color><br>" + c_n.join("<br>")
             }
             if (lang3 == "CH" || lang3 == "JP") {
-                desc_diff = Diff.diffChars(battle_old[j].Desc, battle_new[j].Desc)
+                desc_diff = Diff.diffChars(battle_old[j].Desc.replaceAll("<br>", "$"), battle_new[j].Desc.replaceAll("<br>", "$"))
             } else {
-                desc_diff = Diff.diffWords(battle_old[j].Desc, battle_new[j].Desc)
+                desc_diff = Diff.diffWords(battle_old[j].Desc.replaceAll("<br>", "$"), battle_new[j].Desc.replaceAll("<br>", "$"))
             }
             desc_change = ""
             desc_diff.forEach(function (u) {
@@ -4155,12 +4155,12 @@ $(function () {
                 if (param_change.length && desc_change.length) {
                     out.push({
                         "N": "<color style='color:#f29e38'>" + show_1[j] + "</color> " + battle_new[j].Name + " +",
-                        "V": param_change + "<br><br>" + desc_change,
+                        "V": (param_change + "<br><br>" + desc_change).replaceAll("$", "<br>"),
                     })
                 } else {
                     out.push({
                         "N": "<color style='color:#f29e38'>" + show_1[j] + "</color> " + battle_new[j].Name + " +",
-                        "V": param_change + desc_change,
+                        "V": (param_change + desc_change).replaceAll("$", "<br>"),
                     })
                 }
             }
@@ -4172,9 +4172,9 @@ $(function () {
         for (const j in passive_new) {
             passive_change = ""
             if (lang3 == "CH" || lang3 == "JP") {
-                passive_diff = Diff.diffChars(passive_old[j].Desc, passive_new[j].Desc)
+                passive_diff = Diff.diffChars(passive_old[j].Desc.replaceAll("<br>", "$"), passive_new[j].Desc.replaceAll("<br>", "$"))
             } else {
-                passive_diff = Diff.diffWords(passive_old[j].Desc, passive_new[j].Desc)
+                passive_diff = Diff.diffWords(passive_old[j].Desc.replaceAll("<br>", "$"), passive_new[j].Desc.replaceAll("<br>", "$"))
             }
             passive_diff.forEach(function (u) {
                 if (u.added) {
@@ -4194,7 +4194,7 @@ $(function () {
             if (passive_change.length) {
                 out.push({
                     "N": "<color style='color:#f29e38'>" + show_2[j] + "</color> " + passive_new[j].Name + " +",
-                    "V": passive_change
+                    "V": passive_change.replaceAll("$", "<br>")
                 })
             }
         }
@@ -4205,9 +4205,9 @@ $(function () {
         for (const j in const_new) {
             const_change = ""
             if (lang3 == "CH" || lang3 == "JP") {
-                const_diff = Diff.diffChars(const_old[j].Desc, const_new[j].Desc)
+                const_diff = Diff.diffChars(const_old[j].Desc.replaceAll("<br>", "$"), const_new[j].Desc.replaceAll("<br>", "$"))
             } else {
-                const_diff = Diff.diffWords(const_old[j].Desc, const_new[j].Desc)
+                const_diff = Diff.diffWords(const_old[j].Desc.replaceAll("<br>", "$"), const_new[j].Desc.replaceAll("<br>", "$"))
             }
             const_diff.forEach(function (u) {
                 if (u.added) {
@@ -4227,7 +4227,7 @@ $(function () {
             if (const_change.length) {
                 out.push({
                     "N": "<color style='color:#f29e38'>" + show_3[j] + "</color> " + const_new[j].Name + " +",
-                    "V": const_change
+                    "V": const_change.replaceAll("$", "<br>")
                 })
             }
         }
