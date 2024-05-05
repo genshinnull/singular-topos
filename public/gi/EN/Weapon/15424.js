@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "After a Charged Attack hits an opponent, a Sunfire Arrow will descend upon the opponent hit, dealing <color style='color:#99FFFF;'>60%</color> / <color style='color:#99FFFF;'>75%</color> / <color style='color:#99FFFF;'>90%</color> / <color style='color:#99FFFF;'>105%</color> / <color style='color:#99FFFF;'>120%</color>  ATK as DMG, and applying the Heartsearer effect to the opponent damaged by said Arrow for 10s. Opponents affected by Heartsearer take <color style='color:#99FFFF;'>28%</color> / <color style='color:#99FFFF;'>35%</color> / <color style='color:#99FFFF;'>42%</color> / <color style='color:#99FFFF;'>49%</color> / <color style='color:#99FFFF;'>56%</color>  more Charged Attack DMG from the wielder. A Sunfire Arrow can be triggered once every 10s."
+                    "After a Charged Attack hits an opponent, a Sunfire Arrow will descend upon the opponent hit, dealing <color style='color:#99FFFFFF'>60%</color> / <color style='color:#99FFFFFF'>75%</color> / <color style='color:#99FFFFFF'>90%</color> / <color style='color:#99FFFFFF'>105%</color> / <color style='color:#99FFFFFF'>120%</color>  ATK as DMG, and applying the Heartsearer effect to the opponent damaged by said Arrow for 10s. Opponents affected by Heartsearer take <color style='color:#99FFFFFF'>28%</color> / <color style='color:#99FFFFFF'>35%</color> / <color style='color:#99FFFFFF'>42%</color> / <color style='color:#99FFFFFF'>49%</color> / <color style='color:#99FFFFFF'>56%</color>  more Charged Attack DMG from the wielder. A Sunfire Arrow can be triggered once every 10s."
                 ]
             }
         }

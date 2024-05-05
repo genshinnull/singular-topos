@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "Increases DMG dealt against opponents affected by Pyro or Electro by <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>15%</color> / <color style='color:#99FFFF;'>18%</color> / <color style='color:#99FFFF;'>21%</color> / <color style='color:#99FFFF;'>24%</color> ."
+                    "Increases DMG dealt against opponents affected by Pyro or Electro by <color style='color:#99FFFFFF'>12%</color> / <color style='color:#99FFFFFF'>15%</color> / <color style='color:#99FFFFFF'>18%</color> / <color style='color:#99FFFFFF'>21%</color> / <color style='color:#99FFFFFF'>24%</color> ."
                 ]
             }
         }

@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "After defeating an opponent, ATK is increased by <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>15%</color> / <color style='color:#99FFFF;'>18%</color> / <color style='color:#99FFFF;'>21%</color> / <color style='color:#99FFFF;'>24%</color>  for 30s. This effect has a maximum of 3 stacks, and the duration of each stack is independent of the others."
+                    "After defeating an opponent, ATK is increased by <color style='color:#99FFFFFF'>12%</color> / <color style='color:#99FFFFFF'>15%</color> / <color style='color:#99FFFFFF'>18%</color> / <color style='color:#99FFFFFF'>21%</color> / <color style='color:#99FFFFFF'>24%</color>  for 30s. This effect has a maximum of 3 stacks, and the duration of each stack is independent of the others."
                 ]
             }
         }

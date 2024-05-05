@@ -10,7 +10,7 @@ var _WeaponAffixPConfig_ = {
             },
             "2": {
                 "Affix": [
-                    "С понижением энергии мастерство стихий экипированного персонажа увеличивается на <color style='color:#99FFFF;'>40</color> / <color style='color:#99FFFF;'>50</color> / <color style='color:#99FFFF;'>60</color> / <color style='color:#99FFFF;'>70</color> / <color style='color:#99FFFF;'>80</color>  ед. Эффект длится 18 сек. и складывается до 2 раз."
+                    "С понижением энергии мастерство стихий экипированного персонажа увеличивается на <color style='color:#99FFFFFF'>40</color> / <color style='color:#99FFFFFF'>50</color> / <color style='color:#99FFFFFF'>60</color> / <color style='color:#99FFFFFF'>70</color> / <color style='color:#99FFFFFF'>80</color>  ед. Эффект длится 18 сек. и складывается до 2 раз."
                 ]
             }
         }

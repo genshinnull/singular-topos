@@ -10,7 +10,7 @@ var _WeaponAffixPConfig_ = {
             },
             "2": {
                 "Affix": [
-                    "After Elemental Energy is decreased, the equipping character's Elemental Mastery will increase by <color style='color:#99FFFF;'>40</color> / <color style='color:#99FFFF;'>50</color> / <color style='color:#99FFFF;'>60</color> / <color style='color:#99FFFF;'>70</color> / <color style='color:#99FFFF;'>80</color>  for 18s. Max 2 stacks."
+                    "After Elemental Energy is decreased, the equipping character's Elemental Mastery will increase by <color style='color:#99FFFFFF'>40</color> / <color style='color:#99FFFFFF'>50</color> / <color style='color:#99FFFFFF'>60</color> / <color style='color:#99FFFFFF'>70</color> / <color style='color:#99FFFFFF'>80</color>  for 18s. Max 2 stacks."
                 ]
             }
         }

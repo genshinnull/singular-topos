@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "每10秒，产生如下效果：装备者的每点元素精通，都会为该角色提升 <color style='color:#99FFFF;'>0.036%</color> / <color style='color:#99FFFF;'>0.045%</color> / <color style='color:#99FFFF;'>0.054%</color> / <color style='color:#99FFFF;'>0.063%</color> / <color style='color:#99FFFF;'>0.072%</color> 元素充能效率，并基于该提升的30%为队伍中附近的其他角色提升元素充能效率，持续12秒，多件同名武器产生的此效果可以叠加。角色处于队伍后台时也能触发效果。"
+                    "每10秒，产生如下效果：装备者的每点元素精通，都会为该角色提升 <color style='color:#99FFFFFF'>0.036%</color> / <color style='color:#99FFFFFF'>0.045%</color> / <color style='color:#99FFFFFF'>0.054%</color> / <color style='color:#99FFFFFF'>0.063%</color> / <color style='color:#99FFFFFF'>0.072%</color> 元素充能效率，并基于该提升的30%为队伍中附近的其他角色提升元素充能效率，持续12秒，多件同名武器产生的此效果可以叠加。角色处于队伍后台时也能触发效果。"
                 ]
             }
         }

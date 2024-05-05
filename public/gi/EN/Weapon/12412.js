@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "Increases Elemental Burst DMG by <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>15%</color> / <color style='color:#99FFFF;'>18%</color> / <color style='color:#99FFFF;'>21%</color> / <color style='color:#99FFFF;'>24%</color> . When Elemental Burst hits opponents, there is a 100% chance of summoning a huge onrush of tuna that deals <color style='color:#99FFFF;'>100%</color> / <color style='color:#99FFFF;'>125%</color> / <color style='color:#99FFFF;'>150%</color> / <color style='color:#99FFFF;'>175%</color> / <color style='color:#99FFFF;'>200%</color>  ATK as AoE DMG. This effect can occur once every 15s."
+                    "Increases Elemental Burst DMG by <color style='color:#99FFFFFF'>12%</color> / <color style='color:#99FFFFFF'>15%</color> / <color style='color:#99FFFFFF'>18%</color> / <color style='color:#99FFFFFF'>21%</color> / <color style='color:#99FFFFFF'>24%</color> . When Elemental Burst hits opponents, there is a 100% chance of summoning a huge onrush of tuna that deals <color style='color:#99FFFFFF'>100%</color> / <color style='color:#99FFFFFF'>125%</color> / <color style='color:#99FFFFFF'>150%</color> / <color style='color:#99FFFFFF'>175%</color> / <color style='color:#99FFFFFF'>200%</color>  ATK as AoE DMG. This effect can occur once every 15s."
                 ]
             }
         }

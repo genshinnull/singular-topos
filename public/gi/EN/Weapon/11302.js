@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "When HP is above 90%, increases CRIT Rate by <color style='color:#99FFFF;'>14%</color> / <color style='color:#99FFFF;'>17.5%</color> / <color style='color:#99FFFF;'>21%</color> / <color style='color:#99FFFF;'>24.5%</color> / <color style='color:#99FFFF;'>28%</color> ."
+                    "When HP is above 90%, increases CRIT Rate by <color style='color:#99FFFFFF'>14%</color> / <color style='color:#99FFFFFF'>17.5%</color> / <color style='color:#99FFFFFF'>21%</color> / <color style='color:#99FFFFFF'>24.5%</color> / <color style='color:#99FFFFFF'>28%</color> ."
                 ]
             }
         }

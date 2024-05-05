@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "施放元素爆发后6秒内，每2秒恢复 <color style='color:#99FFFF;'>4</color> / <color style='color:#99FFFF;'>4.5</color> / <color style='color:#99FFFF;'>5</color> / <color style='color:#99FFFF;'>5.5</color> / <color style='color:#99FFFF;'>6</color> 点元素能量，队伍中的所有角色每2秒恢复 <color style='color:#99FFFF;'>4%</color> / <color style='color:#99FFFF;'>4.5%</color> / <color style='color:#99FFFF;'>5%</color> / <color style='color:#99FFFF;'>5.5%</color> / <color style='color:#99FFFF;'>6%</color> 生命值。"
+                    "施放元素爆发后6秒内，每2秒恢复 <color style='color:#99FFFFFF'>4</color> / <color style='color:#99FFFFFF'>4.5</color> / <color style='color:#99FFFFFF'>5</color> / <color style='color:#99FFFFFF'>5.5</color> / <color style='color:#99FFFFFF'>6</color> 点元素能量，队伍中的所有角色每2秒恢复 <color style='color:#99FFFFFF'>4%</color> / <color style='color:#99FFFFFF'>4.5%</color> / <color style='color:#99FFFFFF'>5%</color> / <color style='color:#99FFFFFF'>5.5%</color> / <color style='color:#99FFFFFF'>6%</color> 生命值。"
                 ]
             }
         }

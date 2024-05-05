@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "攻击造成伤害时，暴击率提升 <color style='color:#99FFFF;'>8%</color> / <color style='color:#99FFFF;'>10%</color> / <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>14%</color> / <color style='color:#99FFFF;'>16%</color> ，最多堆叠5次。攻击造成暴击后，移除已有的专注效果。"
+                    "攻击造成伤害时，暴击率提升 <color style='color:#99FFFFFF'>8%</color> / <color style='color:#99FFFFFF'>10%</color> / <color style='color:#99FFFFFF'>12%</color> / <color style='color:#99FFFFFF'>14%</color> / <color style='color:#99FFFFFF'>16%</color> ，最多堆叠5次。攻击造成暴击后，移除已有的专注效果。"
                 ]
             }
         }

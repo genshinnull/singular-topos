@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "Increases Normal and Charged Attack DMG by <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>15%</color> / <color style='color:#99FFFF;'>18%</color> / <color style='color:#99FFFF;'>21%</color> / <color style='color:#99FFFF;'>24%</color> . After a Normal or Charged Attack is fired, DMG dealt increases by a further <color style='color:#99FFFF;'>8%</color> / <color style='color:#99FFFF;'>10%</color> / <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>14%</color> / <color style='color:#99FFFF;'>16%</color>  every 0.1s the arrow is in the air for up to 5 times."
+                    "Increases Normal and Charged Attack DMG by <color style='color:#99FFFFFF'>12%</color> / <color style='color:#99FFFFFF'>15%</color> / <color style='color:#99FFFFFF'>18%</color> / <color style='color:#99FFFFFF'>21%</color> / <color style='color:#99FFFFFF'>24%</color> . After a Normal or Charged Attack is fired, DMG dealt increases by a further <color style='color:#99FFFFFF'>8%</color> / <color style='color:#99FFFFFF'>10%</color> / <color style='color:#99FFFFFF'>12%</color> / <color style='color:#99FFFFFF'>14%</color> / <color style='color:#99FFFFFF'>16%</color>  every 0.1s the arrow is in the air for up to 5 times."
                 ]
             }
         }

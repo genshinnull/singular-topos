@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "연소, 활성, 촉진, 발산, 개화, 만개 혹은 발화 발동 후, 캐릭터 주변에 최대 10초 동안 존재하는 「소생의 잎사귀」가 생성된다. 소생의 잎사귀를 습득한 캐릭터는 공격력이 <color style='color:#99FFFF;'>16%</color> / <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>24%</color> / <color style='color:#99FFFF;'>28%</color> / <color style='color:#99FFFF;'>32%</color>  증가한다. 지속 시간: 12초. 해당 방식으로 20초마다 소생의 잎사귀를 최대 1개 생성한다. 캐릭터가 대기 상태일 때도 발동된다"
+                    "연소, 활성, 촉진, 발산, 개화, 만개 혹은 발화 발동 후, 캐릭터 주변에 최대 10초 동안 존재하는 「소생의 잎사귀」가 생성된다. 소생의 잎사귀를 습득한 캐릭터는 공격력이 <color style='color:#99FFFFFF'>16%</color> / <color style='color:#99FFFFFF'>20%</color> / <color style='color:#99FFFFFF'>24%</color> / <color style='color:#99FFFFFF'>28%</color> / <color style='color:#99FFFFFF'>32%</color>  증가한다. 지속 시간: 12초. 해당 방식으로 20초마다 소생의 잎사귀를 최대 1개 생성한다. 캐릭터가 대기 상태일 때도 발동된다"
                 ]
             }
         }

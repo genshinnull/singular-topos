@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "移动速度提高10%；在场上每4秒获得 <color style='color:#99FFFF;'>8%</color> / <color style='color:#99FFFF;'>10%</color> / <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>14%</color> / <color style='color:#99FFFF;'>16%</color> 元素伤害加成。该效果最多叠加4层，持续直到角色倒下或离场。"
+                    "移动速度提高10%；在场上每4秒获得 <color style='color:#99FFFFFF'>8%</color> / <color style='color:#99FFFFFF'>10%</color> / <color style='color:#99FFFFFF'>12%</color> / <color style='color:#99FFFFFF'>14%</color> / <color style='color:#99FFFFFF'>16%</color> 元素伤害加成。该效果最多叠加4层，持续直到角色倒下或离场。"
                 ]
             }
         }

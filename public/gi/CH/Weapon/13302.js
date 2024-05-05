@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "对普通攻击命中的敌人造成 <color style='color:#99FFFF;'>160%</color> / <color style='color:#99FFFF;'>200%</color> / <color style='color:#99FFFF;'>240%</color> / <color style='color:#99FFFF;'>280%</color> / <color style='color:#99FFFF;'>320%</color> 攻击力的额外伤害。该效果每10秒只能触发一次。"
+                    "对普通攻击命中的敌人造成 <color style='color:#99FFFFFF'>160%</color> / <color style='color:#99FFFFFF'>200%</color> / <color style='color:#99FFFFFF'>240%</color> / <color style='color:#99FFFFFF'>280%</color> / <color style='color:#99FFFFFF'>320%</color> 攻击力的额外伤害。该效果每10秒只能触发一次。"
                 ]
             }
         }

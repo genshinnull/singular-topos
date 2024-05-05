@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "After damaging an opponent with an Elemental Skill, the skill has a <color style='color:#99FFFF;'>40%</color> / <color style='color:#99FFFF;'>50%</color> / <color style='color:#99FFFF;'>60%</color> / <color style='color:#99FFFF;'>70%</color> / <color style='color:#99FFFF;'>80%</color>  chance to end its own CD. Can only occur once every <color style='color:#99FFFF;'>30</color> / <color style='color:#99FFFF;'>26</color> / <color style='color:#99FFFF;'>22s</color> / <color style='color:#99FFFF;'>19</color> / <color style='color:#99FFFF;'>16s</color> ."
+                    "After damaging an opponent with an Elemental Skill, the skill has a <color style='color:#99FFFFFF'>40%</color> / <color style='color:#99FFFFFF'>50%</color> / <color style='color:#99FFFFFF'>60%</color> / <color style='color:#99FFFFFF'>70%</color> / <color style='color:#99FFFFFF'>80%</color>  chance to end its own CD. Can only occur once every <color style='color:#99FFFFFF'>30</color> / <color style='color:#99FFFFFF'>26</color> / <color style='color:#99FFFFFF'>22s</color> / <color style='color:#99FFFFFF'>19</color> / <color style='color:#99FFFFFF'>16s</color> ."
                 ]
             }
         }

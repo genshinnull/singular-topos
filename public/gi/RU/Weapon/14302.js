@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "При переключении персонажа увеличивает силу атаки вошедшего на поле боя персонажа на <color style='color:#99FFFF;'>24%</color> / <color style='color:#99FFFF;'>30%</color> / <color style='color:#99FFFF;'>36%</color> / <color style='color:#99FFFF;'>42%</color> / <color style='color:#99FFFF;'>48%</color>  в течение 10 сек. Может возникнуть раз в 20 сек."
+                    "При переключении персонажа увеличивает силу атаки вошедшего на поле боя персонажа на <color style='color:#99FFFFFF'>24%</color> / <color style='color:#99FFFFFF'>30%</color> / <color style='color:#99FFFFFF'>36%</color> / <color style='color:#99FFFFFF'>42%</color> / <color style='color:#99FFFFFF'>48%</color>  в течение 10 сек. Может возникнуть раз в 20 сек."
                 ]
             }
         }

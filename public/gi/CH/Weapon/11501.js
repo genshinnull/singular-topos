@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "攻击力提高 <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>25%</color> / <color style='color:#99FFFF;'>30%</color> / <color style='color:#99FFFF;'>35%</color> / <color style='color:#99FFFF;'>40%</color> ；受到伤害时触发：高扬抗争旗号的西风鹰之魂苏醒，恢复等同于攻击力的 <color style='color:#99FFFF;'>100%</color> / <color style='color:#99FFFF;'>115%</color> / <color style='color:#99FFFF;'>130%</color> / <color style='color:#99FFFF;'>145%</color> / <color style='color:#99FFFF;'>160%</color> 的生命值，并对周围的敌人造成 <color style='color:#99FFFF;'>200%</color> / <color style='color:#99FFFF;'>230%</color> / <color style='color:#99FFFF;'>260%</color> / <color style='color:#99FFFF;'>290%</color> / <color style='color:#99FFFF;'>320%</color> 攻击力的伤害。该效果每15秒只能触发一次。"
+                    "攻击力提高 <color style='color:#99FFFFFF'>20%</color> / <color style='color:#99FFFFFF'>25%</color> / <color style='color:#99FFFFFF'>30%</color> / <color style='color:#99FFFFFF'>35%</color> / <color style='color:#99FFFFFF'>40%</color> ；受到伤害时触发：高扬抗争旗号的西风鹰之魂苏醒，恢复等同于攻击力的 <color style='color:#99FFFFFF'>100%</color> / <color style='color:#99FFFFFF'>115%</color> / <color style='color:#99FFFFFF'>130%</color> / <color style='color:#99FFFFFF'>145%</color> / <color style='color:#99FFFFFF'>160%</color> 的生命值，并对周围的敌人造成 <color style='color:#99FFFFFF'>200%</color> / <color style='color:#99FFFFFF'>230%</color> / <color style='color:#99FFFFFF'>260%</color> / <color style='color:#99FFFFFF'>290%</color> / <color style='color:#99FFFFFF'>320%</color> 攻击力的伤害。该效果每15秒只能触发一次。"
                 ]
             }
         }

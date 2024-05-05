@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "원소전투 스킬로 피해를 줄 때 <color style='color:#99FFFF;'>40%</color> / <color style='color:#99FFFF;'>50%</color> / <color style='color:#99FFFF;'>60%</color> / <color style='color:#99FFFF;'>70%</color> / <color style='color:#99FFFF;'>80%</color> 의 확률로 해당 스킬의 재발동 대기시간이 초기화된다. 해당 효과는 <color style='color:#99FFFF;'>30</color> / <color style='color:#99FFFF;'>26</color> / <color style='color:#99FFFF;'>22</color> / <color style='color:#99FFFF;'>19</color> / <color style='color:#99FFFF;'>16</color> 초마다 1회만 발동한다"
+                    "원소전투 스킬로 피해를 줄 때 <color style='color:#99FFFFFF'>40%</color> / <color style='color:#99FFFFFF'>50%</color> / <color style='color:#99FFFFFF'>60%</color> / <color style='color:#99FFFFFF'>70%</color> / <color style='color:#99FFFFFF'>80%</color> 의 확률로 해당 스킬의 재발동 대기시간이 초기화된다. 해당 효과는 <color style='color:#99FFFFFF'>30</color> / <color style='color:#99FFFFFF'>26</color> / <color style='color:#99FFFFFF'>22</color> / <color style='color:#99FFFFFF'>19</color> / <color style='color:#99FFFFFF'>16</color> 초마다 1회만 발동한다"
                 ]
             }
         }

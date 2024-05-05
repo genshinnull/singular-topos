@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "Dealing Elemental DMG increases all DMG by <color style='color:#99FFFF;'>6%</color> / <color style='color:#99FFFF;'>7.5%</color> / <color style='color:#99FFFF;'>9%</color> / <color style='color:#99FFFF;'>10.5%</color> / <color style='color:#99FFFF;'>12%</color>  for 6s. Max 2 stacks. Can occur once every 1s."
+                    "Dealing Elemental DMG increases all DMG by <color style='color:#99FFFFFF'>6%</color> / <color style='color:#99FFFFFF'>7.5%</color> / <color style='color:#99FFFFFF'>9%</color> / <color style='color:#99FFFFFF'>10.5%</color> / <color style='color:#99FFFFFF'>12%</color>  for 6s. Max 2 stacks. Can occur once every 1s."
                 ]
             }
         }

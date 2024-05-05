@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "元素战技造成的伤害提升 <color style='color:#99FFFF;'>6%</color> / <color style='color:#99FFFF;'>7.5%</color> / <color style='color:#99FFFF;'>9%</color> / <color style='color:#99FFFF;'>10.5%</color> / <color style='color:#99FFFF;'>12%</color> 。元素战技命中后，角色流失3点元素能量，并在此后的6秒内，每2秒恢复 <color style='color:#99FFFF;'>3</color> / <color style='color:#99FFFF;'>3.5</color> / <color style='color:#99FFFF;'>4</color> / <color style='color:#99FFFF;'>4.5</color> / <color style='color:#99FFFF;'>5</color> 点元素能量。该效果每10秒至多触发一次，角色处于队伍后台也能触发。"
+                    "元素战技造成的伤害提升 <color style='color:#99FFFFFF'>6%</color> / <color style='color:#99FFFFFF'>7.5%</color> / <color style='color:#99FFFFFF'>9%</color> / <color style='color:#99FFFFFF'>10.5%</color> / <color style='color:#99FFFFFF'>12%</color> 。元素战技命中后，角色流失3点元素能量，并在此后的6秒内，每2秒恢复 <color style='color:#99FFFFFF'>3</color> / <color style='color:#99FFFFFF'>3.5</color> / <color style='color:#99FFFFFF'>4</color> / <color style='color:#99FFFFFF'>4.5</color> / <color style='color:#99FFFFFF'>5</color> 点元素能量。该效果每10秒至多触发一次，角色处于队伍后台也能触发。"
                 ]
             }
         }

@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "Within 10s after an Elemental Reaction is triggered, ATK is increased by <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>15%</color> / <color style='color:#99FFFF;'>18%</color> / <color style='color:#99FFFF;'>21%</color> / <color style='color:#99FFFF;'>24%</color>  and Elemental Mastery is increased by <color style='color:#99FFFF;'>48</color> / <color style='color:#99FFFF;'>60</color> / <color style='color:#99FFFF;'>72</color> / <color style='color:#99FFFF;'>84</color> / <color style='color:#99FFFF;'>96</color> ."
+                    "Within 10s after an Elemental Reaction is triggered, ATK is increased by <color style='color:#99FFFFFF'>12%</color> / <color style='color:#99FFFFFF'>15%</color> / <color style='color:#99FFFFFF'>18%</color> / <color style='color:#99FFFFFF'>21%</color> / <color style='color:#99FFFFFF'>24%</color>  and Elemental Mastery is increased by <color style='color:#99FFFFFF'>48</color> / <color style='color:#99FFFFFF'>60</color> / <color style='color:#99FFFFFF'>72</color> / <color style='color:#99FFFFFF'>84</color> / <color style='color:#99FFFFFF'>96</color> ."
                 ]
             }
         }

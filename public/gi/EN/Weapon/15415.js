@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    " <color style='color:#99FFFF;'>Effective only on the following platform: </color> <br> <color style='color:#99FFFF;'>\"PlayStation Network\"</color> <br>Dealing Cryo DMG to opponents increases this character's Normal and Charged Attack DMG by 10% for 6s. This effect can have a maximum of 2 stacks. Additionally, when Aloy equips Predator, ATK is increased by 66."
+                    " <color style='color:#99FFFFFF'>Effective only on the following platform: </color> <br> <color style='color:#99FFFFFF'>\"PlayStation Network\"</color> <br>Dealing Cryo DMG to opponents increases this character's Normal and Charged Attack DMG by 10% for 6s. This effect can have a maximum of 2 stacks. Additionally, when Aloy equips Predator, ATK is increased by 66."
                 ]
             }
         }

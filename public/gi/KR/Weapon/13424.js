@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "파티 내 각기 다른 원소 타입의 캐릭터가 3명 이상 존재할 경우, 원소 마스터리가 <color style='color:#99FFFF;'>120pt</color> / <color style='color:#99FFFF;'>150pt</color> / <color style='color:#99FFFF;'>180pt</color> / <color style='color:#99FFFF;'>210pt</color> / <color style='color:#99FFFF;'>240pt</color>  증가한다"
+                    "파티 내 각기 다른 원소 타입의 캐릭터가 3명 이상 존재할 경우, 원소 마스터리가 <color style='color:#99FFFFFF'>120pt</color> / <color style='color:#99FFFFFF'>150pt</color> / <color style='color:#99FFFFFF'>180pt</color> / <color style='color:#99FFFFFF'>210pt</color> / <color style='color:#99FFFFFF'>240pt</color>  증가한다"
                 ]
             }
         }

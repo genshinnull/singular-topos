@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "造成的伤害提高 <color style='color:#99FFFF;'>8%</color> / <color style='color:#99FFFF;'>10%</color> / <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>14%</color> / <color style='color:#99FFFF;'>16%</color> ；施放元素爆发后：普通攻击和重击命中时会发出真空刃，对路径上的敌人造成 <color style='color:#99FFFF;'>80%</color> / <color style='color:#99FFFF;'>100%</color> / <color style='color:#99FFFF;'>120%</color> / <color style='color:#99FFFF;'>140%</color> / <color style='color:#99FFFF;'>160%</color> 攻击力的伤害，持续20秒或直至发出8次真空刃。"
+                    "造成的伤害提高 <color style='color:#99FFFFFF'>8%</color> / <color style='color:#99FFFFFF'>10%</color> / <color style='color:#99FFFFFF'>12%</color> / <color style='color:#99FFFFFF'>14%</color> / <color style='color:#99FFFFFF'>16%</color> ；施放元素爆发后：普通攻击和重击命中时会发出真空刃，对路径上的敌人造成 <color style='color:#99FFFFFF'>80%</color> / <color style='color:#99FFFFFF'>100%</color> / <color style='color:#99FFFFFF'>120%</color> / <color style='color:#99FFFFFF'>140%</color> / <color style='color:#99FFFFFF'>160%</color> 攻击力的伤害，持续20秒或直至发出8次真空刃。"
                 ]
             }
         }

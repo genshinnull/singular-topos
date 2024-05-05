@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "파티 내에 리월 출신 캐릭터가 1명 존재할 때마다 해당 무기를 장착한 캐릭터의 공격력이 <color style='color:#99FFFF;'>7%</color> / <color style='color:#99FFFF;'>8%</color> / <color style='color:#99FFFF;'>9%</color> / <color style='color:#99FFFF;'>10%</color> / <color style='color:#99FFFF;'>11%</color>  증가하고 치명타 확률이 <color style='color:#99FFFF;'>3%</color> / <color style='color:#99FFFF;'>4%</color> / <color style='color:#99FFFF;'>5%</color> / <color style='color:#99FFFF;'>6%</color> / <color style='color:#99FFFF;'>7%</color>  증가한다. 최대 중첩수: 4회"
+                    "파티 내에 리월 출신 캐릭터가 1명 존재할 때마다 해당 무기를 장착한 캐릭터의 공격력이 <color style='color:#99FFFFFF'>7%</color> / <color style='color:#99FFFFFF'>8%</color> / <color style='color:#99FFFFFF'>9%</color> / <color style='color:#99FFFFFF'>10%</color> / <color style='color:#99FFFFFF'>11%</color>  증가하고 치명타 확률이 <color style='color:#99FFFFFF'>3%</color> / <color style='color:#99FFFFFF'>4%</color> / <color style='color:#99FFFFFF'>5%</color> / <color style='color:#99FFFFFF'>6%</color> / <color style='color:#99FFFFFF'>7%</color>  증가한다. 최대 중첩수: 4회"
                 ]
             }
         }

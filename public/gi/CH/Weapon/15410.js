@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "装备该武器的角色处于队伍后台时，每1秒角色造成的伤害提升 <color style='color:#99FFFF;'>2%</color> / <color style='color:#99FFFF;'>2.5%</color> / <color style='color:#99FFFF;'>3%</color> / <color style='color:#99FFFF;'>3.5%</color> / <color style='color:#99FFFF;'>4%</color> ，最多通过这种方式获得 <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>25%</color> / <color style='color:#99FFFF;'>30%</color> / <color style='color:#99FFFF;'>35%</color> / <color style='color:#99FFFF;'>40%</color> 的伤害提升；在场上超过4秒后，上述伤害提升效果每1秒会流失 <color style='color:#99FFFF;'>4%</color> / <color style='color:#99FFFF;'>5%</color> / <color style='color:#99FFFF;'>6%</color> / <color style='color:#99FFFF;'>7%</color> / <color style='color:#99FFFF;'>8%</color> ，直到降低至0%。"
+                    "装备该武器的角色处于队伍后台时，每1秒角色造成的伤害提升 <color style='color:#99FFFFFF'>2%</color> / <color style='color:#99FFFFFF'>2.5%</color> / <color style='color:#99FFFFFF'>3%</color> / <color style='color:#99FFFFFF'>3.5%</color> / <color style='color:#99FFFFFF'>4%</color> ，最多通过这种方式获得 <color style='color:#99FFFFFF'>20%</color> / <color style='color:#99FFFFFF'>25%</color> / <color style='color:#99FFFFFF'>30%</color> / <color style='color:#99FFFFFF'>35%</color> / <color style='color:#99FFFFFF'>40%</color> 的伤害提升；在场上超过4秒后，上述伤害提升效果每1秒会流失 <color style='color:#99FFFFFF'>4%</color> / <color style='color:#99FFFFFF'>5%</color> / <color style='color:#99FFFFFF'>6%</color> / <color style='color:#99FFFFFF'>7%</color> / <color style='color:#99FFFFFF'>8%</color> ，直到降低至0%。"
                 ]
             }
         }

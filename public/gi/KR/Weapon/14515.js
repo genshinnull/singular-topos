@@ -38,7 +38,7 @@ var _WeaponAffixPConfig_ = {
             },
             "L": {
                 "Affix": [
-                    "장착 캐릭터의 낙하 공격이 적에게 명중 후, 주변에 있는 파티 내 모든 캐릭터의 낙하 공격이 주는 피해가 <color style='color:#99FFFF;'>28%</color> / <color style='color:#99FFFF;'>41%</color> / <color style='color:#99FFFF;'>54%</color> / <color style='color:#99FFFF;'>67%</color> / <color style='color:#99FFFF;'>80%</color>  증가한다. 지속 시간: 20초. 주변에 있는 파티 내 캐릭터의 낙하 공격이 적에게 명중 시, 장착 캐릭터의 원소 에너지를 <color style='color:#99FFFF;'>2.5</color> / <color style='color:#99FFFF;'>2.75</color> / <color style='color:#99FFFF;'>3</color> / <color style='color:#99FFFF;'>3.25</color> / <color style='color:#99FFFF;'>3.5</color> pt 회복한다. 0.7초마다 해당 방식으로 원소 에너지를 최대 1회 회복하며, 장착 캐릭터가 대기 상태 시에도 해당 방식으로 원소 에너지를 회복한다"
+                    "장착 캐릭터의 낙하 공격이 적에게 명중 후, 주변에 있는 파티 내 모든 캐릭터의 낙하 공격이 주는 피해가 <color style='color:#99FFFFFF'>28%</color> / <color style='color:#99FFFFFF'>41%</color> / <color style='color:#99FFFFFF'>54%</color> / <color style='color:#99FFFFFF'>67%</color> / <color style='color:#99FFFFFF'>80%</color>  증가한다. 지속 시간: 20초. 주변에 있는 파티 내 캐릭터의 낙하 공격이 적에게 명중 시, 장착 캐릭터의 원소 에너지를 <color style='color:#99FFFFFF'>2.5</color> / <color style='color:#99FFFFFF'>2.75</color> / <color style='color:#99FFFFFF'>3</color> / <color style='color:#99FFFFFF'>3.25</color> / <color style='color:#99FFFFFF'>3.5</color> pt 회복한다. 0.7초마다 해당 방식으로 원소 에너지를 최대 1회 회복하며, 장착 캐릭터가 대기 상태 시에도 해당 방식으로 원소 에너지를 회복한다"
                 ]
             }
         }

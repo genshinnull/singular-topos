@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "队伍中每个其他角色，都会依据元素类型与装备者相同与否，为装备者提供提升效果。相同：元素精通提升 <color style='color:#99FFFF;'>32</color> / <color style='color:#99FFFF;'>40</color> / <color style='color:#99FFFF;'>48</color> / <color style='color:#99FFFF;'>56</color> / <color style='color:#99FFFF;'>64</color> 点；不同：装备者元素类型的元素伤害加成提升 <color style='color:#99FFFF;'>10%</color> / <color style='color:#99FFFF;'>14%</color> / <color style='color:#99FFFF;'>18%</color> / <color style='color:#99FFFF;'>22%</color> / <color style='color:#99FFFF;'>26%</color> 。上述提升效果每种至多叠加3层。此外，队伍中装备者以外的附近角色的元素精通提升 <color style='color:#99FFFF;'>40</color> / <color style='color:#99FFFF;'>42</color> / <color style='color:#99FFFF;'>44</color> / <color style='color:#99FFFF;'>46</color> / <color style='color:#99FFFF;'>48</color> 点，多件同名武器产生的此效果可以叠加。"
+                    "队伍中每个其他角色，都会依据元素类型与装备者相同与否，为装备者提供提升效果。相同：元素精通提升 <color style='color:#99FFFFFF'>32</color> / <color style='color:#99FFFFFF'>40</color> / <color style='color:#99FFFFFF'>48</color> / <color style='color:#99FFFFFF'>56</color> / <color style='color:#99FFFFFF'>64</color> 点；不同：装备者元素类型的元素伤害加成提升 <color style='color:#99FFFFFF'>10%</color> / <color style='color:#99FFFFFF'>14%</color> / <color style='color:#99FFFFFF'>18%</color> / <color style='color:#99FFFFFF'>22%</color> / <color style='color:#99FFFFFF'>26%</color> 。上述提升效果每种至多叠加3层。此外，队伍中装备者以外的附近角色的元素精通提升 <color style='color:#99FFFFFF'>40</color> / <color style='color:#99FFFFFF'>42</color> / <color style='color:#99FFFFFF'>44</color> / <color style='color:#99FFFFFF'>46</color> / <color style='color:#99FFFFFF'>48</color> 点，多件同名武器产生的此效果可以叠加。"
                 ]
             }
         }

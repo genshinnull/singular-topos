@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "When HP falls below <color style='color:#99FFFF;'>70%</color> / <color style='color:#99FFFF;'>75%</color> / <color style='color:#99FFFF;'>80%</color> / <color style='color:#99FFFF;'>85%</color> / <color style='color:#99FFFF;'>90%</color> , increases Charged Attack DMG by <color style='color:#99FFFF;'>30%</color> / <color style='color:#99FFFF;'>35%</color> / <color style='color:#99FFFF;'>40%</color> / <color style='color:#99FFFF;'>45%</color> / <color style='color:#99FFFF;'>50%</color>  and Charged Attacks become harder to interrupt."
+                    "When HP falls below <color style='color:#99FFFFFF'>70%</color> / <color style='color:#99FFFFFF'>75%</color> / <color style='color:#99FFFFFF'>80%</color> / <color style='color:#99FFFFFF'>85%</color> / <color style='color:#99FFFFFF'>90%</color> , increases Charged Attack DMG by <color style='color:#99FFFFFF'>30%</color> / <color style='color:#99FFFFFF'>35%</color> / <color style='color:#99FFFFFF'>40%</color> / <color style='color:#99FFFFFF'>45%</color> / <color style='color:#99FFFFFF'>50%</color>  and Charged Attacks become harder to interrupt."
                 ]
             }
         }

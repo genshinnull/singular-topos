@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "치유를 받거나 치유를 진행할 경우, 인내 표식이 1개 부여된다. 지속 시간: 30초. 최대 3개의 인내 표식을 보유할 수 있다. 원소전투 스킬 또는 원소폭발 발동 시, 모든 인내 표식을 소모해 10초 동안 지속되는 「궐기」 효과를 생성한다: 소모한 인내 표식마다 원소 마스터리가 <color style='color:#99FFFF;'>40</color> / <color style='color:#99FFFF;'>50</color> / <color style='color:#99FFFF;'>60</color> / <color style='color:#99FFFF;'>70</color> / <color style='color:#99FFFF;'>80</color> pt 증가한다. 또한 효과 생성 2초 후, 소모한 인내 표식마다 장착 캐릭터의 원소 에너지를 <color style='color:#99FFFF;'>2</color> / <color style='color:#99FFFF;'>2.5</color> / <color style='color:#99FFFF;'>3</color> / <color style='color:#99FFFF;'>3.5</color> / <color style='color:#99FFFF;'>4</color> pt 회복한다. 궐기 효과는 15초마다 최대 1회 발동된다. 캐릭터가 대기 상태일 때도 인내 표식을 획득할 수 있다"
+                    "치유를 받거나 치유를 진행할 경우, 인내 표식이 1개 부여된다. 지속 시간: 30초. 최대 3개의 인내 표식을 보유할 수 있다. 원소전투 스킬 또는 원소폭발 발동 시, 모든 인내 표식을 소모해 10초 동안 지속되는 「궐기」 효과를 생성한다: 소모한 인내 표식마다 원소 마스터리가 <color style='color:#99FFFFFF'>40</color> / <color style='color:#99FFFFFF'>50</color> / <color style='color:#99FFFFFF'>60</color> / <color style='color:#99FFFFFF'>70</color> / <color style='color:#99FFFFFF'>80</color> pt 증가한다. 또한 효과 생성 2초 후, 소모한 인내 표식마다 장착 캐릭터의 원소 에너지를 <color style='color:#99FFFFFF'>2</color> / <color style='color:#99FFFFFF'>2.5</color> / <color style='color:#99FFFFFF'>3</color> / <color style='color:#99FFFFFF'>3.5</color> / <color style='color:#99FFFFFF'>4</color> pt 회복한다. 궐기 효과는 15초마다 최대 1회 발동된다. 캐릭터가 대기 상태일 때도 인내 표식을 획득할 수 있다"
                 ]
             }
         }

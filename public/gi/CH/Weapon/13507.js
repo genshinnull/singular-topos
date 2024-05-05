@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "获得 <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>15%</color> / <color style='color:#99FFFF;'>18%</color> / <color style='color:#99FFFF;'>21%</color> / <color style='color:#99FFFF;'>24%</color> 所有元素伤害加成；施放元素战技后，获得持续20秒的「圆顿」，攻击力每1秒提升 <color style='color:#99FFFF;'>3.2%</color> / <color style='color:#99FFFF;'>4%</color> / <color style='color:#99FFFF;'>4.8%</color> / <color style='color:#99FFFF;'>5.6%</color> / <color style='color:#99FFFF;'>6.4%</color> ，该攻击力提升效果至多叠加6次。当装备此武器的角色处于队伍后台时，「圆顿」的攻击力提升效果翻倍。"
+                    "获得 <color style='color:#99FFFFFF'>12%</color> / <color style='color:#99FFFFFF'>15%</color> / <color style='color:#99FFFFFF'>18%</color> / <color style='color:#99FFFFFF'>21%</color> / <color style='color:#99FFFFFF'>24%</color> 所有元素伤害加成；施放元素战技后，获得持续20秒的「圆顿」，攻击力每1秒提升 <color style='color:#99FFFFFF'>3.2%</color> / <color style='color:#99FFFFFF'>4%</color> / <color style='color:#99FFFFFF'>4.8%</color> / <color style='color:#99FFFFFF'>5.6%</color> / <color style='color:#99FFFFFF'>6.4%</color> ，该攻击力提升效果至多叠加6次。当装备此武器的角色处于队伍后台时，「圆顿」的攻击力提升效果翻倍。"
                 ]
             }
         }

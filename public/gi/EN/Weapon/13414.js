@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "Increases Elemental Skill DMG by <color style='color:#99FFFF;'>6%</color> / <color style='color:#99FFFF;'>7.5%</color> / <color style='color:#99FFFF;'>9%</color> / <color style='color:#99FFFF;'>10.5%</color> / <color style='color:#99FFFF;'>12%</color> . After Elemental Skill hits an opponent, the character loses 3 Energy but regenerates <color style='color:#99FFFF;'>3</color> / <color style='color:#99FFFF;'>3.5</color> / <color style='color:#99FFFF;'>4</color> / <color style='color:#99FFFF;'>4.5</color> / <color style='color:#99FFFF;'>5</color>  Energy every 2s for the next 6s. This effect can occur once every 10s. Can be triggered even when the character is not on the field."
+                    "Increases Elemental Skill DMG by <color style='color:#99FFFFFF'>6%</color> / <color style='color:#99FFFFFF'>7.5%</color> / <color style='color:#99FFFFFF'>9%</color> / <color style='color:#99FFFFFF'>10.5%</color> / <color style='color:#99FFFFFF'>12%</color> . After Elemental Skill hits an opponent, the character loses 3 Energy but regenerates <color style='color:#99FFFFFF'>3</color> / <color style='color:#99FFFFFF'>3.5</color> / <color style='color:#99FFFFFF'>4</color> / <color style='color:#99FFFFFF'>4.5</color> / <color style='color:#99FFFFFF'>5</color>  Energy every 2s for the next 6s. This effect can occur once every 10s. Can be triggered even when the character is not on the field."
                 ]
             }
         }

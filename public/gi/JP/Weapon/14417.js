@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "元素反応を起こすと、「盈虚」効果を獲得する。「盈虚」効果：元素熟知+ <color style='color:#99FFFF;'>24</color> / <color style='color:#99FFFF;'>27</color> / <color style='color:#99FFFF;'>30</color> / <color style='color:#99FFFF;'>33</color> / <color style='color:#99FFFF;'>36</color> 、攻撃力-5%。「盈虚」効果は最大5層まで重ね掛けでき、0.3秒毎に最大1層獲得可能。元素反応を起こさないでいると、6秒毎に1層失う。キャラクターが待機中でも発動できる。"
+                    "元素反応を起こすと、「盈虚」効果を獲得する。「盈虚」効果：元素熟知+ <color style='color:#99FFFFFF'>24</color> / <color style='color:#99FFFFFF'>27</color> / <color style='color:#99FFFFFF'>30</color> / <color style='color:#99FFFFFF'>33</color> / <color style='color:#99FFFFFF'>36</color> 、攻撃力-5%。「盈虚」効果は最大5層まで重ね掛けでき、0.3秒毎に最大1層獲得可能。元素反応を起こさないでいると、6秒毎に1層失う。キャラクターが待機中でも発動できる。"
                 ]
             }
         }

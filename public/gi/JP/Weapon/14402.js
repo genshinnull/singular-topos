@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "キャラ登場時、ランダムにテーマ曲を1つ獲得する、継続時間10秒。30秒毎に1回のみ発動可能。叙唱：攻撃力+ <color style='color:#99FFFF;'>60%</color> / <color style='color:#99FFFF;'>75%</color> / <color style='color:#99FFFF;'>90%</color> / <color style='color:#99FFFF;'>105%</color> / <color style='color:#99FFFF;'>120%</color> 。詠唱：全元素ダメージ+ <color style='color:#99FFFF;'>48%</color> / <color style='color:#99FFFF;'>60%</color> / <color style='color:#99FFFF;'>72%</color> / <color style='color:#99FFFF;'>84%</color> / <color style='color:#99FFFF;'>96%</color> 。間奏曲：元素熟知+ <color style='color:#99FFFF;'>240</color> / <color style='color:#99FFFF;'>300</color> / <color style='color:#99FFFF;'>360</color> / <color style='color:#99FFFF;'>420</color> / <color style='color:#99FFFF;'>480</color> 。"
+                    "キャラ登場時、ランダムにテーマ曲を1つ獲得する、継続時間10秒。30秒毎に1回のみ発動可能。叙唱：攻撃力+ <color style='color:#99FFFFFF'>60%</color> / <color style='color:#99FFFFFF'>75%</color> / <color style='color:#99FFFFFF'>90%</color> / <color style='color:#99FFFFFF'>105%</color> / <color style='color:#99FFFFFF'>120%</color> 。詠唱：全元素ダメージ+ <color style='color:#99FFFFFF'>48%</color> / <color style='color:#99FFFFFF'>60%</color> / <color style='color:#99FFFFFF'>72%</color> / <color style='color:#99FFFFFF'>84%</color> / <color style='color:#99FFFFFF'>96%</color> 。間奏曲：元素熟知+ <color style='color:#99FFFFFF'>240</color> / <color style='color:#99FFFFFF'>300</color> / <color style='color:#99FFFFFF'>360</color> / <color style='color:#99FFFFFF'>420</color> / <color style='color:#99FFFFFF'>480</color> 。"
                 ]
             }
         }

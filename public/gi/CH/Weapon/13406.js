@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "队伍中每有一位璃月角色，装备此武器的角色便获得 <color style='color:#99FFFF;'>7%</color> / <color style='color:#99FFFF;'>8%</color> / <color style='color:#99FFFF;'>9%</color> / <color style='color:#99FFFF;'>10%</color> / <color style='color:#99FFFF;'>11%</color> 攻击力提升与 <color style='color:#99FFFF;'>3%</color> / <color style='color:#99FFFF;'>4%</color> / <color style='color:#99FFFF;'>5%</color> / <color style='color:#99FFFF;'>6%</color> / <color style='color:#99FFFF;'>7%</color> 暴击率提升。至多获得4层提升效果。"
+                    "队伍中每有一位璃月角色，装备此武器的角色便获得 <color style='color:#99FFFFFF'>7%</color> / <color style='color:#99FFFFFF'>8%</color> / <color style='color:#99FFFFFF'>9%</color> / <color style='color:#99FFFFFF'>10%</color> / <color style='color:#99FFFFFF'>11%</color> 攻击力提升与 <color style='color:#99FFFFFF'>3%</color> / <color style='color:#99FFFFFF'>4%</color> / <color style='color:#99FFFFFF'>5%</color> / <color style='color:#99FFFFFF'>6%</color> / <color style='color:#99FFFFFF'>7%</color> 暴击率提升。至多获得4层提升效果。"
                 ]
             }
         }

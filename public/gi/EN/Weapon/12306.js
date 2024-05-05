@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "On hit, Normal or Charged Attacks increase ATK by <color style='color:#99FFFF;'>6%</color> / <color style='color:#99FFFF;'>7%</color> / <color style='color:#99FFFF;'>8%</color> / <color style='color:#99FFFF;'>9%</color> / <color style='color:#99FFFF;'>10%</color>  for 6s. Max 4 stacks. Can occur once every 0.5s."
+                    "On hit, Normal or Charged Attacks increase ATK by <color style='color:#99FFFFFF'>6%</color> / <color style='color:#99FFFFFF'>7%</color> / <color style='color:#99FFFFFF'>8%</color> / <color style='color:#99FFFFFF'>9%</color> / <color style='color:#99FFFFFF'>10%</color>  for 6s. Max 4 stacks. Can occur once every 0.5s."
                 ]
             }
         }

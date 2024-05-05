@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "普通攻击命中敌人后，冲刺或替代冲刺的能力消耗的体力降低 <color style='color:#99FFFF;'>14%</color> / <color style='color:#99FFFF;'>16%</color> / <color style='color:#99FFFF;'>18%</color> / <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>22%</color> ，持续5秒。此外，使用冲刺或替代冲刺的能力后，攻击力提升 <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>25%</color> / <color style='color:#99FFFF;'>30%</color> / <color style='color:#99FFFF;'>35%</color> / <color style='color:#99FFFF;'>40%</color> ，持续5秒。"
+                    "普通攻击命中敌人后，冲刺或替代冲刺的能力消耗的体力降低 <color style='color:#99FFFFFF'>14%</color> / <color style='color:#99FFFFFF'>16%</color> / <color style='color:#99FFFFFF'>18%</color> / <color style='color:#99FFFFFF'>20%</color> / <color style='color:#99FFFFFF'>22%</color> ，持续5秒。此外，使用冲刺或替代冲刺的能力后，攻击力提升 <color style='color:#99FFFFFF'>20%</color> / <color style='color:#99FFFFFF'>25%</color> / <color style='color:#99FFFFFF'>30%</color> / <color style='color:#99FFFFFF'>35%</color> / <color style='color:#99FFFFFF'>40%</color> ，持续5秒。"
                 ]
             }
         }

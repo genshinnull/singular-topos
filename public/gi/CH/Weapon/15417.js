@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "施放元素战技或元素爆发时，将获得「森林教诲」的效果，元素精通提升 <color style='color:#99FFFF;'>60</color> / <color style='color:#99FFFF;'>80</color> / <color style='color:#99FFFF;'>100</color> / <color style='color:#99FFFF;'>120</color> / <color style='color:#99FFFF;'>140</color> 点，持续12秒。该效果将在切换角色时移除。森林教诲的持续时间结束或被移除时，将对附近一名敌人造成 <color style='color:#99FFFF;'>100%</color> / <color style='color:#99FFFF;'>120%</color> / <color style='color:#99FFFF;'>140%</color> / <color style='color:#99FFFF;'>160%</color> / <color style='color:#99FFFF;'>180%</color> 攻击力的伤害。森林教诲每20秒至多触发一次。"
+                    "施放元素战技或元素爆发时，将获得「森林教诲」的效果，元素精通提升 <color style='color:#99FFFFFF'>60</color> / <color style='color:#99FFFFFF'>80</color> / <color style='color:#99FFFFFF'>100</color> / <color style='color:#99FFFFFF'>120</color> / <color style='color:#99FFFFFF'>140</color> 点，持续12秒。该效果将在切换角色时移除。森林教诲的持续时间结束或被移除时，将对附近一名敌人造成 <color style='color:#99FFFFFF'>100%</color> / <color style='color:#99FFFFFF'>120%</color> / <color style='color:#99FFFFFF'>140%</color> / <color style='color:#99FFFFFF'>160%</color> / <color style='color:#99FFFFFF'>180%</color> 攻击力的伤害。森林教诲每20秒至多触发一次。"
                 ]
             }
         }

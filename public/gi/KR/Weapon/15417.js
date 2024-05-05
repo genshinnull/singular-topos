@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "원소전투 스킬 또는 원소폭발 발동 시 「숲의 가르침」 효과를 획득하고 원소 마스터리가 <color style='color:#99FFFF;'>60</color> / <color style='color:#99FFFF;'>80</color> / <color style='color:#99FFFF;'>100</color> / <color style='color:#99FFFF;'>120</color> / <color style='color:#99FFFF;'>140</color> pt 증가한다. 지속 시간: 12초. 해당 효과는 캐릭터 교체 시 사라진다. 숲의 가르침의 지속 시간이 종료되거나 효과가 사라지면 주변의 적 1명에게 공격력 <color style='color:#99FFFF;'>100%</color> / <color style='color:#99FFFF;'>120%</color> / <color style='color:#99FFFF;'>140%</color> / <color style='color:#99FFFF;'>160%</color> / <color style='color:#99FFFF;'>180%</color> 의 피해를 준다. 숲의 가르침은 20초마다 최대 1회 발동된다"
+                    "원소전투 스킬 또는 원소폭발 발동 시 「숲의 가르침」 효과를 획득하고 원소 마스터리가 <color style='color:#99FFFFFF'>60</color> / <color style='color:#99FFFFFF'>80</color> / <color style='color:#99FFFFFF'>100</color> / <color style='color:#99FFFFFF'>120</color> / <color style='color:#99FFFFFF'>140</color> pt 증가한다. 지속 시간: 12초. 해당 효과는 캐릭터 교체 시 사라진다. 숲의 가르침의 지속 시간이 종료되거나 효과가 사라지면 주변의 적 1명에게 공격력 <color style='color:#99FFFFFF'>100%</color> / <color style='color:#99FFFFFF'>120%</color> / <color style='color:#99FFFFFF'>140%</color> / <color style='color:#99FFFFFF'>160%</color> / <color style='color:#99FFFFFF'>180%</color> 의 피해를 준다. 숲의 가르침은 20초마다 최대 1회 발동된다"
                 ]
             }
         }

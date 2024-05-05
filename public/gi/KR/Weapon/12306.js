@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "일반 공격과 강공격 명중 시 공격력이 <color style='color:#99FFFF;'>6%</color> / <color style='color:#99FFFF;'>7%</color> / <color style='color:#99FFFF;'>8%</color> / <color style='color:#99FFFF;'>9%</color> / <color style='color:#99FFFF;'>10%</color>  증가한다. 지속 시간: 6초. 최대 중첩수: 4회. 해당 효과는 0.5초마다 1번 발동한다"
+                    "일반 공격과 강공격 명중 시 공격력이 <color style='color:#99FFFFFF'>6%</color> / <color style='color:#99FFFFFF'>7%</color> / <color style='color:#99FFFFFF'>8%</color> / <color style='color:#99FFFFFF'>9%</color> / <color style='color:#99FFFFFF'>10%</color>  증가한다. 지속 시간: 6초. 최대 중첩수: 4회. 해당 효과는 0.5초마다 1번 발동한다"
                 ]
             }
         }

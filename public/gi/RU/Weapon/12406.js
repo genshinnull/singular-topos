@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "При попадании обычной или заряженной атакой имеет 50% шанс нанести дополнительные <color style='color:#99FFFF;'>240%</color> / <color style='color:#99FFFF;'>300%</color> / <color style='color:#99FFFF;'>360%</color> / <color style='color:#99FFFF;'>420%</color> / <color style='color:#99FFFF;'>480%</color>  урона в небольшом радиусе. Может возникнуть раз в 15 сек."
+                    "При попадании обычной или заряженной атакой имеет 50% шанс нанести дополнительные <color style='color:#99FFFFFF'>240%</color> / <color style='color:#99FFFFFF'>300%</color> / <color style='color:#99FFFFFF'>360%</color> / <color style='color:#99FFFFFF'>420%</color> / <color style='color:#99FFFFFF'>480%</color>  урона в небольшом радиусе. Может возникнуть раз в 15 сек."
                 ]
             }
         }

@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "普通攻击与重击命中时，有50%几率发射一枚昭心法球，造成 <color style='color:#99FFFF;'>240%</color> / <color style='color:#99FFFF;'>270%</color> / <color style='color:#99FFFF;'>300%</color> / <color style='color:#99FFFF;'>330%</color> / <color style='color:#99FFFF;'>360%</color> 攻击力伤害，至多在敌人之间弹射4次。该效果每 <color style='color:#99FFFF;'>12</color> / <color style='color:#99FFFF;'>11</color> / <color style='color:#99FFFF;'>10</color> / <color style='color:#99FFFF;'>9</color> / <color style='color:#99FFFF;'>8</color> 秒至多触发一次。"
+                    "普通攻击与重击命中时，有50%几率发射一枚昭心法球，造成 <color style='color:#99FFFFFF'>240%</color> / <color style='color:#99FFFFFF'>270%</color> / <color style='color:#99FFFFFF'>300%</color> / <color style='color:#99FFFFFF'>330%</color> / <color style='color:#99FFFFFF'>360%</color> 攻击力伤害，至多在敌人之间弹射4次。该效果每 <color style='color:#99FFFFFF'>12</color> / <color style='color:#99FFFFFF'>11</color> / <color style='color:#99FFFFFF'>10</color> / <color style='color:#99FFFFFF'>9</color> / <color style='color:#99FFFFFF'>8</color> 秒至多触发一次。"
                 ]
             }
         }

@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "触发元素反应后，获得「盈缺」效果：元素精通提升 <color style='color:#99FFFF;'>24</color> / <color style='color:#99FFFF;'>27</color> / <color style='color:#99FFFF;'>30</color> / <color style='color:#99FFFF;'>33</color> / <color style='color:#99FFFF;'>36</color> 点，攻击力降低5%。每0.3秒至多获得一层盈缺效果，至多叠加5层。未触发元素反应时将每6秒失去一层。角色处于队伍后台时也能触发效果。"
+                    "触发元素反应后，获得「盈缺」效果：元素精通提升 <color style='color:#99FFFFFF'>24</color> / <color style='color:#99FFFFFF'>27</color> / <color style='color:#99FFFFFF'>30</color> / <color style='color:#99FFFFFF'>33</color> / <color style='color:#99FFFFFF'>36</color> 点，攻击力降低5%。每0.3秒至多获得一层盈缺效果，至多叠加5层。未触发元素反应时将每6秒失去一层。角色处于队伍后台时也能触发效果。"
                 ]
             }
         }

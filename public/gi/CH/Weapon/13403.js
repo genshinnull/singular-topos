@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "获得元素微粒或元素晶球后的5秒内，普通攻击和重击额外造成 <color style='color:#99FFFF;'>20</color> / <color style='color:#99FFFF;'>25</color> / <color style='color:#99FFFF;'>30</color> / <color style='color:#99FFFF;'>35</color> / <color style='color:#99FFFF;'>40</color> %攻击力伤害。"
+                    "获得元素微粒或元素晶球后的5秒内，普通攻击和重击额外造成 <color style='color:#99FFFFFF'>20</color> / <color style='color:#99FFFFFF'>25</color> / <color style='color:#99FFFFFF'>30</color> / <color style='color:#99FFFFFF'>35</color> / <color style='color:#99FFFFFF'>40</color> %攻击力伤害。"
                 ]
             }
         }

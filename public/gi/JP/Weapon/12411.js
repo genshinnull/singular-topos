@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "通常攻撃と重撃が敵に命中した時、 <color style='color:#99FFFF;'>60%</color> / <color style='color:#99FFFF;'>70%</color> / <color style='color:#99FFFF;'>80%</color> / <color style='color:#99FFFF;'>90%</color> / <color style='color:#99FFFF;'>100%</color> の確率で敵の上に恒氷晶核が作られ落下し、攻撃力の <color style='color:#99FFFF;'>80%</color> / <color style='color:#99FFFF;'>95%</color> / <color style='color:#99FFFF;'>110%</color> / <color style='color:#99FFFF;'>125%</color> / <color style='color:#99FFFF;'>140%</color> の範囲ダメージを与える。敵が氷元素の影響を受けている場合、攻撃力の <color style='color:#99FFFF;'>200%</color> / <color style='color:#99FFFF;'>240%</color> / <color style='color:#99FFFF;'>280%</color> / <color style='color:#99FFFF;'>320%</color> / <color style='color:#99FFFF;'>360%</color> のダメージを与える。この効果は10秒毎に1回のみ発動可能。"
+                    "通常攻撃と重撃が敵に命中した時、 <color style='color:#99FFFFFF'>60%</color> / <color style='color:#99FFFFFF'>70%</color> / <color style='color:#99FFFFFF'>80%</color> / <color style='color:#99FFFFFF'>90%</color> / <color style='color:#99FFFFFF'>100%</color> の確率で敵の上に恒氷晶核が作られ落下し、攻撃力の <color style='color:#99FFFFFF'>80%</color> / <color style='color:#99FFFFFF'>95%</color> / <color style='color:#99FFFFFF'>110%</color> / <color style='color:#99FFFFFF'>125%</color> / <color style='color:#99FFFFFF'>140%</color> の範囲ダメージを与える。敵が氷元素の影響を受けている場合、攻撃力の <color style='color:#99FFFFFF'>200%</color> / <color style='color:#99FFFFFF'>240%</color> / <color style='color:#99FFFFFF'>280%</color> / <color style='color:#99FFFFFF'>320%</color> / <color style='color:#99FFFFFF'>360%</color> のダメージを与える。この効果は10秒毎に1回のみ発動可能。"
                 ]
             }
         }

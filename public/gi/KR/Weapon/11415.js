@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "원소전투 스킬 피해량이 방어력의 <color style='color:#99FFFF;'>40%</color> / <color style='color:#99FFFF;'>50%</color> / <color style='color:#99FFFF;'>60%</color> / <color style='color:#99FFFF;'>70%</color> / <color style='color:#99FFFF;'>80%</color> 만큼 증가한다. 해당 효과는 1.5초마다 최대 1회 발동되며, 원소전투 스킬로 피해를 준 다음 0.1초 후에 효과가 사라진다"
+                    "원소전투 스킬 피해량이 방어력의 <color style='color:#99FFFFFF'>40%</color> / <color style='color:#99FFFFFF'>50%</color> / <color style='color:#99FFFFFF'>60%</color> / <color style='color:#99FFFFFF'>70%</color> / <color style='color:#99FFFFFF'>80%</color> 만큼 증가한다. 해당 효과는 1.5초마다 최대 1회 발동되며, 원소전투 스킬로 피해를 준 다음 0.1초 후에 효과가 사라진다"
                 ]
             }
         }

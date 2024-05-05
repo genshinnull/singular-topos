@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "일반 공격과 강공격 화살은 발사 후 0.3초 내에 적을 명중하면 주는 피해가 <color style='color:#99FFFF;'>36%</color> / <color style='color:#99FFFF;'>42%</color> / <color style='color:#99FFFF;'>48%</color> / <color style='color:#99FFFF;'>54%</color> / <color style='color:#99FFFF;'>60%</color>  증가한다. 반대일 경우 주는 피해가 10% 감소한다"
+                    "일반 공격과 강공격 화살은 발사 후 0.3초 내에 적을 명중하면 주는 피해가 <color style='color:#99FFFFFF'>36%</color> / <color style='color:#99FFFFFF'>42%</color> / <color style='color:#99FFFFFF'>48%</color> / <color style='color:#99FFFFFF'>54%</color> / <color style='color:#99FFFFFF'>60%</color>  증가한다. 반대일 경우 주는 피해가 10% 감소한다"
                 ]
             }
         }

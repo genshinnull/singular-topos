@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "On hit, Normal or Charged Attacks have a 50% chance to deal an additional <color style='color:#99FFFF;'>240%</color> / <color style='color:#99FFFF;'>300%</color> / <color style='color:#99FFFF;'>360%</color> / <color style='color:#99FFFF;'>420%</color> / <color style='color:#99FFFF;'>480%</color>  ATK DMG to opponents within a small AoE. Can only occur once every 15s."
+                    "On hit, Normal or Charged Attacks have a 50% chance to deal an additional <color style='color:#99FFFFFF'>240%</color> / <color style='color:#99FFFFFF'>300%</color> / <color style='color:#99FFFFFF'>360%</color> / <color style='color:#99FFFFFF'>420%</color> / <color style='color:#99FFFFFF'>480%</color>  ATK DMG to opponents within a small AoE. Can only occur once every 15s."
                 ]
             }
         }

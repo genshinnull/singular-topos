@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "After using an Elemental Skill, on hit, Normal and Charged Attacks deal additional DMG equal to <color style='color:#99FFFF;'>60%</color> / <color style='color:#99FFFF;'>75%</color> / <color style='color:#99FFFF;'>90%</color> / <color style='color:#99FFFF;'>105%</color> / <color style='color:#99FFFF;'>120%</color>  of ATK in a small AoE. Effect lasts 15s. DMG can only occur once every 3s."
+                    "After using an Elemental Skill, on hit, Normal and Charged Attacks deal additional DMG equal to <color style='color:#99FFFFFF'>60%</color> / <color style='color:#99FFFFFF'>75%</color> / <color style='color:#99FFFFFF'>90%</color> / <color style='color:#99FFFFFF'>105%</color> / <color style='color:#99FFFFFF'>120%</color>  of ATK in a small AoE. Effect lasts 15s. DMG can only occur once every 3s."
                 ]
             }
         }

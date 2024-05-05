@@ -38,7 +38,7 @@ var _WeaponAffixPConfig_ = {
             },
             "L": {
                 "Affix": [
-                    "装备者下落攻击命中敌人后，队伍中附近的所有角色下落攻击造成的伤害提高 <color style='color:#99FFFF;'>28%</color> / <color style='color:#99FFFF;'>41%</color> / <color style='color:#99FFFF;'>54%</color> / <color style='color:#99FFFF;'>67%</color> / <color style='color:#99FFFF;'>80%</color> ，持续20秒；队伍中附近的角色的下落攻击命中敌人时，为装备者恢复 <color style='color:#99FFFF;'>2.5</color> / <color style='color:#99FFFF;'>2.75</color> / <color style='color:#99FFFF;'>3</color> / <color style='color:#99FFFF;'>3.25</color> / <color style='color:#99FFFF;'>3.5</color> 点元素能量，每0.7秒至多通过这种方式恢复一次元素能量，装备者处于队伍后台时依然能通过这种方式恢复元素能量。"
+                    "装备者下落攻击命中敌人后，队伍中附近的所有角色下落攻击造成的伤害提高 <color style='color:#99FFFFFF'>28%</color> / <color style='color:#99FFFFFF'>41%</color> / <color style='color:#99FFFFFF'>54%</color> / <color style='color:#99FFFFFF'>67%</color> / <color style='color:#99FFFFFF'>80%</color> ，持续20秒；队伍中附近的角色的下落攻击命中敌人时，为装备者恢复 <color style='color:#99FFFFFF'>2.5</color> / <color style='color:#99FFFFFF'>2.75</color> / <color style='color:#99FFFFFF'>3</color> / <color style='color:#99FFFFFF'>3.25</color> / <color style='color:#99FFFFFF'>3.5</color> 点元素能量，每0.7秒至多通过这种方式恢复一次元素能量，装备者处于队伍后台时依然能通过这种方式恢复元素能量。"
                 ]
             }
         }

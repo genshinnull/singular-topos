@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "重击若命中要害，则额外造成 <color style='color:#99FFFF;'>100%</color> / <color style='color:#99FFFF;'>125%</color> / <color style='color:#99FFFF;'>150%</color> / <color style='color:#99FFFF;'>175%</color> / <color style='color:#99FFFF;'>200%</color> 攻击力的伤害，该伤害必定暴击。此效果每10秒只能触发一次。"
+                    "重击若命中要害，则额外造成 <color style='color:#99FFFFFF'>100%</color> / <color style='color:#99FFFFFF'>125%</color> / <color style='color:#99FFFFFF'>150%</color> / <color style='color:#99FFFFFF'>175%</color> / <color style='color:#99FFFFFF'>200%</color> 攻击力的伤害，该伤害必定暴击。此效果每10秒只能触发一次。"
                 ]
             }
         }

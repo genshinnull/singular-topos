@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "Obtain the \"Wax and Wane\" effect after an Elemental Reaction is triggered, gaining <color style='color:#99FFFF;'>24</color> / <color style='color:#99FFFF;'>27</color> / <color style='color:#99FFFF;'>30</color> / <color style='color:#99FFFF;'>33</color> / <color style='color:#99FFFF;'>36</color>  Elemental Mastery while losing 5% ATK. For every 0.3s, 1 stack of Wax and Wane can be gained. Max 5 stacks. For every 6s that go by without an Elemental Reaction being triggered, 1 stack will be lost. This effect can be triggered even when the character is off-field."
+                    "Obtain the \"Wax and Wane\" effect after an Elemental Reaction is triggered, gaining <color style='color:#99FFFFFF'>24</color> / <color style='color:#99FFFFFF'>27</color> / <color style='color:#99FFFFFF'>30</color> / <color style='color:#99FFFFFF'>33</color> / <color style='color:#99FFFFFF'>36</color>  Elemental Mastery while losing 5% ATK. For every 0.3s, 1 stack of Wax and Wane can be gained. Max 5 stacks. For every 6s that go by without an Elemental Reaction being triggered, 1 stack will be lost. This effect can be triggered even when the character is off-field."
                 ]
             }
         }

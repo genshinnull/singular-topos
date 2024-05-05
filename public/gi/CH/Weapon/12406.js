@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "普通攻击和重击命中时，有50%的概率对小范围内的敌人造成 <color style='color:#99FFFF;'>240%</color> / <color style='color:#99FFFF;'>300%</color> / <color style='color:#99FFFF;'>360%</color> / <color style='color:#99FFFF;'>420%</color> / <color style='color:#99FFFF;'>480%</color> 攻击力的额外伤害。该效果每15秒只能触发一次。"
+                    "普通攻击和重击命中时，有50%的概率对小范围内的敌人造成 <color style='color:#99FFFFFF'>240%</color> / <color style='color:#99FFFFFF'>300%</color> / <color style='color:#99FFFFFF'>360%</color> / <color style='color:#99FFFFFF'>420%</color> / <color style='color:#99FFFFFF'>480%</color> 攻击力的额外伤害。该效果每15秒只能触发一次。"
                 ]
             }
         }

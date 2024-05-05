@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "공격 명중 시 50%의 확률로 단일 타깃에게 공격력 <color style='color:#99FFFF;'>240%</color> / <color style='color:#99FFFF;'>280%</color> / <color style='color:#99FFFF;'>320%</color> / <color style='color:#99FFFF;'>360%</color> / <color style='color:#99FFFF;'>400%</color> 의 피해를 준다. 해당 효과는 <color style='color:#99FFFF;'>15</color> / <color style='color:#99FFFF;'>14</color> / <color style='color:#99FFFF;'>13</color> / <color style='color:#99FFFF;'>12</color> / <color style='color:#99FFFF;'>11</color> 초마다 1회만 발동한다"
+                    "공격 명중 시 50%의 확률로 단일 타깃에게 공격력 <color style='color:#99FFFFFF'>240%</color> / <color style='color:#99FFFFFF'>280%</color> / <color style='color:#99FFFFFF'>320%</color> / <color style='color:#99FFFFFF'>360%</color> / <color style='color:#99FFFFFF'>400%</color> 의 피해를 준다. 해당 효과는 <color style='color:#99FFFFFF'>15</color> / <color style='color:#99FFFFFF'>14</color> / <color style='color:#99FFFFFF'>13</color> / <color style='color:#99FFFFFF'>12</color> / <color style='color:#99FFFFFF'>11</color> 초마다 1회만 발동한다"
                 ]
             }
         }

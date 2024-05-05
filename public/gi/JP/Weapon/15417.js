@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "元素スキルまたは元素爆発を発動すると、継続時間12秒の「森の教え」効果を獲得し、元素熟知+ <color style='color:#99FFFF;'>60</color> / <color style='color:#99FFFF;'>80</color> / <color style='color:#99FFFF;'>100</color> / <color style='color:#99FFFF;'>120</color> / <color style='color:#99FFFF;'>140</color> 。この効果はキャラクターを切り替えるとクリアされる。「森の教え」効果の継続時間終了またはクリア時に、近くの敵1体に攻撃力 <color style='color:#99FFFF;'>100%</color> / <color style='color:#99FFFF;'>120%</color> / <color style='color:#99FFFF;'>140%</color> / <color style='color:#99FFFF;'>160%</color> / <color style='color:#99FFFF;'>180%</color> 分のダメージを与える。「森の教え」効果は20秒毎に1回のみ獲得できる。"
+                    "元素スキルまたは元素爆発を発動すると、継続時間12秒の「森の教え」効果を獲得し、元素熟知+ <color style='color:#99FFFFFF'>60</color> / <color style='color:#99FFFFFF'>80</color> / <color style='color:#99FFFFFF'>100</color> / <color style='color:#99FFFFFF'>120</color> / <color style='color:#99FFFFFF'>140</color> 。この効果はキャラクターを切り替えるとクリアされる。「森の教え」効果の継続時間終了またはクリア時に、近くの敵1体に攻撃力 <color style='color:#99FFFFFF'>100%</color> / <color style='color:#99FFFFFF'>120%</color> / <color style='color:#99FFFFFF'>140%</color> / <color style='color:#99FFFFFF'>160%</color> / <color style='color:#99FFFFFF'>180%</color> 分のダメージを与える。「森の教え」効果は20秒毎に1回のみ獲得できる。"
                 ]
             }
         }

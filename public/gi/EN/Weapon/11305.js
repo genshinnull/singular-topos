@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "On hit, has a 50% chance to deal <color style='color:#99FFFF;'>240%</color> / <color style='color:#99FFFF;'>280%</color> / <color style='color:#99FFFF;'>320%</color> / <color style='color:#99FFFF;'>360%</color> / <color style='color:#99FFFF;'>400%</color>  ATK DMG to a single target. Can only occur once every <color style='color:#99FFFF;'>15</color> / <color style='color:#99FFFF;'>14</color> / <color style='color:#99FFFF;'>13</color> / <color style='color:#99FFFF;'>12</color> / <color style='color:#99FFFF;'>11</color> s."
+                    "On hit, has a 50% chance to deal <color style='color:#99FFFFFF'>240%</color> / <color style='color:#99FFFFFF'>280%</color> / <color style='color:#99FFFFFF'>320%</color> / <color style='color:#99FFFFFF'>360%</color> / <color style='color:#99FFFFFF'>400%</color>  ATK DMG to a single target. Can only occur once every <color style='color:#99FFFFFF'>15</color> / <color style='color:#99FFFFFF'>14</color> / <color style='color:#99FFFFFF'>13</color> / <color style='color:#99FFFFFF'>12</color> / <color style='color:#99FFFFFF'>11</color> s."
                 ]
             }
         }

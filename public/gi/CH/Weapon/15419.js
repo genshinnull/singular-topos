@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "重击命中敌人后的6秒内，角色元素精通提升 <color style='color:#99FFFF;'>40</color> / <color style='color:#99FFFF;'>50</color> / <color style='color:#99FFFF;'>60</color> / <color style='color:#99FFFF;'>70</color> / <color style='color:#99FFFF;'>80</color> 点。该效果至多叠加2层，每0.5秒至多触发一次。"
+                    "重击命中敌人后的6秒内，角色元素精通提升 <color style='color:#99FFFFFF'>40</color> / <color style='color:#99FFFFFF'>50</color> / <color style='color:#99FFFFFF'>60</color> / <color style='color:#99FFFFFF'>70</color> / <color style='color:#99FFFFFF'>80</color> 点。该效果至多叠加2层，每0.5秒至多触发一次。"
                 ]
             }
         }

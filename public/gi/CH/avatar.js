@@ -54,9 +54,9 @@ var __AvatarInfoConfig = [
             "_KR": "李甫熙"
         },
         "NA": [
-            "Sigewinne",
+            "Sethos",
             "Clorinde",
-            "Sethos"
+            "Sigewinne"
         ],
         "NW": [
             15513,
@@ -64,7 +64,10 @@ var __AvatarInfoConfig = [
             11515
         ],
         "NR": [],
-        "VS": {},
+        "VS": [
+            "1",
+            "2"
+        ],
         "Note": "4.7v2"
     },
     {
@@ -4843,18 +4846,10 @@ var _changelog = [
                 "Ver": "4.5v4",
                 "Logs": [
                     {
-                        "Name": "有乐御簾切",
+                        "Name": "...",
                         "Color": "Rock",
                         "Notes": [
-                            "新增英文故事（中文v1就有）"
-                        ]
-                    },
-                    {
-                        "Name": "千织",
-                        "Color": "Rock",
-                        "Notes": [
-                            "英文文案改动。",
-                            "探测岩元素创造物的范围增加至 30 米，<b>大于渊月螺旋场地半径</b>。"
+                            "国内站点【聚焦更新】功能暂未开放，请暂时前往海外站点 <a href='https://homdgcat.wiki/gi/change' style='text-decoration:none;color:#f29e38'>homdgcat.wiki/gi/change</a>"
                         ]
                     }
                 ]

@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    " <color style='color:#99FFFF;'>Effective only on the following platform: </color> <br> <color style='color:#99FFFF;'>\"PlayStation Network\"</color> <br>Hitting opponents with Normal and Charged Attacks grants a <color style='color:#99FFFF;'>50%</color>  chance to deal <color style='color:#99FFFF;'>200%</color>  ATK as DMG in a small AoE. This effect can only occur once every 10s. Additionally, if the Traveler equips the Sword of Descension, their ATK is increased by <color style='color:#99FFFF;'>66</color> ."
+                    " <color style='color:#99FFFFFF'>Effective only on the following platform: </color> <br> <color style='color:#99FFFFFF'>\"PlayStation Network\"</color> <br>Hitting opponents with Normal and Charged Attacks grants a <color style='color:#99FFFFFF'>50%</color>  chance to deal <color style='color:#99FFFFFF'>200%</color>  ATK as DMG in a small AoE. This effect can only occur once every 10s. Additionally, if the Traveler equips the Sword of Descension, their ATK is increased by <color style='color:#99FFFFFF'>66</color> ."
                 ]
             }
         }

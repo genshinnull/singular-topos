@@ -25,7 +25,7 @@ var _WeaponAffixPConfig_ = {
             },
             "L": {
                 "Affix": [
-                    "装備者の現在HPが増減する時、元素スキルのダメージ+ <color style='color:#99FFFF;'>8%</color> / <color style='color:#99FFFF;'>10%</color> / <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>14%</color> / <color style='color:#99FFFF;'>16%</color> 、継続時間6秒、最大3層まで重ね掛けでき、0.2秒毎に1回のみ発動可能。チーム内にいる他のキャラクターの現在HPが増減する時、装備者のHP上限+ <color style='color:#99FFFF;'>14%</color> / <color style='color:#99FFFF;'>17.5%</color> / <color style='color:#99FFFF;'>21%</color> / <color style='color:#99FFFF;'>24.5%</color> / <color style='color:#99FFFF;'>28%</color> 、継続時間6秒、最大2層まで重ね掛けでき、0.2秒毎に1回のみ発動可能。装備したキャラクターが待機している場合にも効果を発動できる。"
+                    "装備者の現在HPが増減する時、元素スキルのダメージ+ <color style='color:#99FFFFFF'>8%</color> / <color style='color:#99FFFFFF'>10%</color> / <color style='color:#99FFFFFF'>12%</color> / <color style='color:#99FFFFFF'>14%</color> / <color style='color:#99FFFFFF'>16%</color> 、継続時間6秒、最大3層まで重ね掛けでき、0.2秒毎に1回のみ発動可能。チーム内にいる他のキャラクターの現在HPが増減する時、装備者のHP上限+ <color style='color:#99FFFFFF'>14%</color> / <color style='color:#99FFFFFF'>17.5%</color> / <color style='color:#99FFFFFF'>21%</color> / <color style='color:#99FFFFFF'>24.5%</color> / <color style='color:#99FFFFFF'>28%</color> 、継続時間6秒、最大2層まで重ね掛けでき、0.2秒毎に1回のみ発動可能。装備したキャラクターが待機している場合にも効果を発動できる。"
                 ]
             }
         }

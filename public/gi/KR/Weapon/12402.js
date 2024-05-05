@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "피격 시 HP 최대치의 <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>23%</color> / <color style='color:#99FFFF;'>26%</color> / <color style='color:#99FFFF;'>29%</color> / <color style='color:#99FFFF;'>32%</color>  피해를 흡수하는 보호막이 생성된다. 보호막은 10초간 지속하거나 보호막이 파괴될 때까지 유지된다. <color style='color:#99FFFF;'>45</color> / <color style='color:#99FFFF;'>45</color> / <color style='color:#99FFFF;'>45</color> / <color style='color:#99FFFF;'>45</color> / <color style='color:#99FFFF;'>45</color> 초마다 1회 발동한다. 보호막이 존재 시 캐릭터가 주는 피해가 <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>15%</color> / <color style='color:#99FFFF;'>18%</color> / <color style='color:#99FFFF;'>21%</color> / <color style='color:#99FFFF;'>24%</color>  증가한다"
+                    "피격 시 HP 최대치의 <color style='color:#99FFFFFF'>20%</color> / <color style='color:#99FFFFFF'>23%</color> / <color style='color:#99FFFFFF'>26%</color> / <color style='color:#99FFFFFF'>29%</color> / <color style='color:#99FFFFFF'>32%</color>  피해를 흡수하는 보호막이 생성된다. 보호막은 10초간 지속하거나 보호막이 파괴될 때까지 유지된다. <color style='color:#99FFFFFF'>45</color> / <color style='color:#99FFFFFF'>45</color> / <color style='color:#99FFFFFF'>45</color> / <color style='color:#99FFFFFF'>45</color> / <color style='color:#99FFFFFF'>45</color> 초마다 1회 발동한다. 보호막이 존재 시 캐릭터가 주는 피해가 <color style='color:#99FFFFFF'>12%</color> / <color style='color:#99FFFFFF'>15%</color> / <color style='color:#99FFFFFF'>18%</color> / <color style='color:#99FFFFFF'>21%</color> / <color style='color:#99FFFFFF'>24%</color>  증가한다"
                 ]
             }
         }

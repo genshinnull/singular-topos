@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "击败敌人后的15秒内，移动速度和攻击力提升 <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>14%</color> / <color style='color:#99FFFF;'>16%</color> / <color style='color:#99FFFF;'>18%</color> / <color style='color:#99FFFF;'>20%</color> 。"
+                    "击败敌人后的15秒内，移动速度和攻击力提升 <color style='color:#99FFFFFF'>12%</color> / <color style='color:#99FFFFFF'>14%</color> / <color style='color:#99FFFFFF'>16%</color> / <color style='color:#99FFFFFF'>18%</color> / <color style='color:#99FFFFFF'>20%</color> 。"
                 ]
             }
         }

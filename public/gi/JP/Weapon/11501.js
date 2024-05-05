@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "攻撃力+ <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>25%</color> / <color style='color:#99FFFF;'>30%</color> / <color style='color:#99FFFF;'>35%</color> / <color style='color:#99FFFF;'>40%</color> 。ダメージを受けると発動：抗争の旗を高く掲げる西風の鷹の魂が蘇り、攻撃力の <color style='color:#99FFFF;'>100%</color> / <color style='color:#99FFFF;'>115%</color> / <color style='color:#99FFFF;'>130%</color> / <color style='color:#99FFFF;'>145%</color> / <color style='color:#99FFFF;'>160%</color> 分のHPを回復し、周りの敵に攻撃力の <color style='color:#99FFFF;'>200%</color> / <color style='color:#99FFFF;'>230%</color> / <color style='color:#99FFFF;'>260%</color> / <color style='color:#99FFFF;'>290%</color> / <color style='color:#99FFFF;'>320%</color> のダメージを与える。15秒毎に1回のみ発動可能。"
+                    "攻撃力+ <color style='color:#99FFFFFF'>20%</color> / <color style='color:#99FFFFFF'>25%</color> / <color style='color:#99FFFFFF'>30%</color> / <color style='color:#99FFFFFF'>35%</color> / <color style='color:#99FFFFFF'>40%</color> 。ダメージを受けると発動：抗争の旗を高く掲げる西風の鷹の魂が蘇り、攻撃力の <color style='color:#99FFFFFF'>100%</color> / <color style='color:#99FFFFFF'>115%</color> / <color style='color:#99FFFFFF'>130%</color> / <color style='color:#99FFFFFF'>145%</color> / <color style='color:#99FFFFFF'>160%</color> 分のHPを回復し、周りの敵に攻撃力の <color style='color:#99FFFFFF'>200%</color> / <color style='color:#99FFFFFF'>230%</color> / <color style='color:#99FFFFFF'>260%</color> / <color style='color:#99FFFFFF'>290%</color> / <color style='color:#99FFFFFF'>320%</color> のダメージを与える。15秒毎に1回のみ発動可能。"
                 ]
             }
         }

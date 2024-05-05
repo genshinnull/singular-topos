@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "队伍中存在至少三种不同元素类型的角色时，元素精通提升 <color style='color:#99FFFF;'>120</color> / <color style='color:#99FFFF;'>150</color> / <color style='color:#99FFFF;'>180</color> / <color style='color:#99FFFF;'>210</color> / <color style='color:#99FFFF;'>240</color> 点。"
+                    "队伍中存在至少三种不同元素类型的角色时，元素精通提升 <color style='color:#99FFFFFF'>120</color> / <color style='color:#99FFFFFF'>150</color> / <color style='color:#99FFFFFF'>180</color> / <color style='color:#99FFFFFF'>210</color> / <color style='color:#99FFFFFF'>240</color> 点。"
                 ]
             }
         }

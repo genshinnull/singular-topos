@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "Has three states, Evengleam, Afterglow, and Dawnblaze, which increase DMG dealt by <color style='color:#99FFFF;'>6%/10%/14%</color> / <color style='color:#99FFFF;'>7.5%/12.5%/17.5%</color> / <color style='color:#99FFFF;'>9%/15%/21%</color> / <color style='color:#99FFFF;'>10.5%/17.5%/24.5%</color> / <color style='color:#99FFFF;'>12%/20%/28%</color>  respectively. When attacks hit opponents, this weapon will switch to the next state. This weapon can change states once every 7s. The character equipping this weapon can still trigger the state switch while not on the field."
+                    "Has three states, Evengleam, Afterglow, and Dawnblaze, which increase DMG dealt by <color style='color:#99FFFFFF'>6%/10%/14%</color> / <color style='color:#99FFFFFF'>7.5%/12.5%/17.5%</color> / <color style='color:#99FFFFFF'>9%/15%/21%</color> / <color style='color:#99FFFFFF'>10.5%/17.5%/24.5%</color> / <color style='color:#99FFFFFF'>12%/20%/28%</color>  respectively. When attacks hit opponents, this weapon will switch to the next state. This weapon can change states once every 7s. The character equipping this weapon can still trigger the state switch while not on the field."
                 ]
             }
         }

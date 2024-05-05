@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "Если персонаж не на поле боя более 5 сек., макс. HP увеличивается на <color style='color:#99FFFF;'>32%</color> / <color style='color:#99FFFF;'>40%</color> / <color style='color:#99FFFF;'>48%</color> / <color style='color:#99FFFF;'>56%</color> / <color style='color:#99FFFF;'>64%</color> , а мастерство стихий - на <color style='color:#99FFFF;'>40</color> / <color style='color:#99FFFF;'>50</color> / <color style='color:#99FFFF;'>60</color> / <color style='color:#99FFFF;'>70</color> / <color style='color:#99FFFF;'>80</color>  ед. После вступления персонажа в бой эффект длится 10 сек., после чего исчезает."
+                    "Если персонаж не на поле боя более 5 сек., макс. HP увеличивается на <color style='color:#99FFFFFF'>32%</color> / <color style='color:#99FFFFFF'>40%</color> / <color style='color:#99FFFFFF'>48%</color> / <color style='color:#99FFFFFF'>56%</color> / <color style='color:#99FFFFFF'>64%</color> , а мастерство стихий - на <color style='color:#99FFFFFF'>40</color> / <color style='color:#99FFFFFF'>50</color> / <color style='color:#99FFFFFF'>60</color> / <color style='color:#99FFFFFF'>70</color> / <color style='color:#99FFFFFF'>80</color>  ед. После вступления персонажа в бой эффект длится 10 сек., после чего исчезает."
                 ]
             }
         }

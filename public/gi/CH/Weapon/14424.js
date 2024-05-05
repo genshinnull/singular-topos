@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "处于队伍后台超过5秒后，生命值上限提升 <color style='color:#99FFFF;'>32%</color> / <color style='color:#99FFFF;'>40%</color> / <color style='color:#99FFFF;'>48%</color> / <color style='color:#99FFFF;'>56%</color> / <color style='color:#99FFFF;'>64%</color> ，元素精通提升 <color style='color:#99FFFF;'>40</color> / <color style='color:#99FFFF;'>50</color> / <color style='color:#99FFFF;'>60</color> / <color style='color:#99FFFF;'>70</color> / <color style='color:#99FFFF;'>80</color> 点。装备者登场并留在场上10秒后，该效果将失效。"
+                    "处于队伍后台超过5秒后，生命值上限提升 <color style='color:#99FFFFFF'>32%</color> / <color style='color:#99FFFFFF'>40%</color> / <color style='color:#99FFFFFF'>48%</color> / <color style='color:#99FFFFFF'>56%</color> / <color style='color:#99FFFFFF'>64%</color> ，元素精通提升 <color style='color:#99FFFFFF'>40</color> / <color style='color:#99FFFFFF'>50</color> / <color style='color:#99FFFFFF'>60</color> / <color style='color:#99FFFFFF'>70</color> / <color style='color:#99FFFFFF'>80</color> 点。装备者登场并留在场上10秒后，该效果将失效。"
                 ]
             }
         }

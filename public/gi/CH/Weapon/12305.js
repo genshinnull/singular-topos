@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "施放元素战技后，普通攻击和重击命中时会在小范围内额外造成 <color style='color:#99FFFF;'>60%</color> / <color style='color:#99FFFF;'>75%</color> / <color style='color:#99FFFF;'>90%</color> / <color style='color:#99FFFF;'>105%</color> / <color style='color:#99FFFF;'>120%</color> 攻击力的伤害。该效果持续15秒，伤害每3秒只能触发一次。"
+                    "施放元素战技后，普通攻击和重击命中时会在小范围内额外造成 <color style='color:#99FFFFFF'>60%</color> / <color style='color:#99FFFFFF'>75%</color> / <color style='color:#99FFFFFF'>90%</color> / <color style='color:#99FFFFFF'>105%</color> / <color style='color:#99FFFFFF'>120%</color> 攻击力的伤害。该效果持续15秒，伤害每3秒只能触发一次。"
                 ]
             }
         }

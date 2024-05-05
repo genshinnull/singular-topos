@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "装備したキャラクターの元素熟知の <color style='color:#99FFFF;'>52%</color> / <color style='color:#99FFFF;'>65%</color> / <color style='color:#99FFFF;'>78%</color> / <color style='color:#99FFFF;'>91%</color> / <color style='color:#99FFFF;'>104%</color> を基準に攻撃力がアップする。元素スキルが敵に命中すると、継続時間10秒の「赤砂の夢」効果が発動する。「赤砂の夢」：装備したキャラクターの元素熟知の <color style='color:#99FFFF;'>28%</color> / <color style='color:#99FFFF;'>35%</color> / <color style='color:#99FFFF;'>42%</color> / <color style='color:#99FFFF;'>49%</color> / <color style='color:#99FFFF;'>56%</color> を基準に攻撃力がアップする、この効果は最大3層まで重ね掛け可能。"
+                    "装備したキャラクターの元素熟知の <color style='color:#99FFFFFF'>52%</color> / <color style='color:#99FFFFFF'>65%</color> / <color style='color:#99FFFFFF'>78%</color> / <color style='color:#99FFFFFF'>91%</color> / <color style='color:#99FFFFFF'>104%</color> を基準に攻撃力がアップする。元素スキルが敵に命中すると、継続時間10秒の「赤砂の夢」効果が発動する。「赤砂の夢」：装備したキャラクターの元素熟知の <color style='color:#99FFFFFF'>28%</color> / <color style='color:#99FFFFFF'>35%</color> / <color style='color:#99FFFFFF'>42%</color> / <color style='color:#99FFFFFF'>49%</color> / <color style='color:#99FFFFFF'>56%</color> を基準に攻撃力がアップする、この効果は最大3層まで重ね掛け可能。"
                 ]
             }
         }

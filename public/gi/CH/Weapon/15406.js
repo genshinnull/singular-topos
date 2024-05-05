@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "重击若命中要害，则提升10%移动速度与 <color style='color:#99FFFF;'>36%</color> / <color style='color:#99FFFF;'>45%</color> / <color style='color:#99FFFF;'>54%</color> / <color style='color:#99FFFF;'>63%</color> / <color style='color:#99FFFF;'>72%</color> 攻击力，持续10秒。"
+                    "重击若命中要害，则提升10%移动速度与 <color style='color:#99FFFFFF'>36%</color> / <color style='color:#99FFFFFF'>45%</color> / <color style='color:#99FFFFFF'>54%</color> / <color style='color:#99FFFFFF'>63%</color> / <color style='color:#99FFFFFF'>72%</color> 攻击力，持续10秒。"
                 ]
             }
         }

@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "Charged Attack hits on weak points increase Movement SPD by 10% and ATK by <color style='color:#99FFFF;'>36%</color> / <color style='color:#99FFFF;'>45%</color> / <color style='color:#99FFFF;'>54%</color> / <color style='color:#99FFFF;'>63%</color> / <color style='color:#99FFFF;'>72%</color>  for 10s."
+                    "Charged Attack hits on weak points increase Movement SPD by 10% and ATK by <color style='color:#99FFFFFF'>36%</color> / <color style='color:#99FFFFFF'>45%</color> / <color style='color:#99FFFFFF'>54%</color> / <color style='color:#99FFFFFF'>63%</color> / <color style='color:#99FFFFFF'>72%</color>  for 10s."
                 ]
             }
         }

@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "HP+ <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>25%</color> / <color style='color:#99FFFF;'>30%</color> / <color style='color:#99FFFF;'>35%</color> / <color style='color:#99FFFF;'>40%</color> 。また、キャラクターのHP上限の <color style='color:#99FFFF;'>0.8%</color> / <color style='color:#99FFFF;'>1%</color> / <color style='color:#99FFFF;'>1.2%</color> / <color style='color:#99FFFF;'>1.4%</color> / <color style='color:#99FFFF;'>1.6%</color> 分、攻撃力がアップする。キャラクターのHPが50%未満の時、攻撃力が更にHP上限の <color style='color:#99FFFF;'>1%</color> / <color style='color:#99FFFF;'>1.2%</color> / <color style='color:#99FFFF;'>1.4%</color> / <color style='color:#99FFFF;'>1.6%</color> / <color style='color:#99FFFF;'>1.8%</color> 分アップする。"
+                    "HP+ <color style='color:#99FFFFFF'>20%</color> / <color style='color:#99FFFFFF'>25%</color> / <color style='color:#99FFFFFF'>30%</color> / <color style='color:#99FFFFFF'>35%</color> / <color style='color:#99FFFFFF'>40%</color> 。また、キャラクターのHP上限の <color style='color:#99FFFFFF'>0.8%</color> / <color style='color:#99FFFFFF'>1%</color> / <color style='color:#99FFFFFF'>1.2%</color> / <color style='color:#99FFFFFF'>1.4%</color> / <color style='color:#99FFFFFF'>1.6%</color> 分、攻撃力がアップする。キャラクターのHPが50%未満の時、攻撃力が更にHP上限の <color style='color:#99FFFFFF'>1%</color> / <color style='color:#99FFFFFF'>1.2%</color> / <color style='color:#99FFFFFF'>1.4%</color> / <color style='color:#99FFFFFF'>1.6%</color> / <color style='color:#99FFFFFF'>1.8%</color> 分アップする。"
                 ]
             }
         }

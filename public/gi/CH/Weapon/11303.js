@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "获得元素晶球或元素微粒时，恢复 <color style='color:#99FFFF;'>1%</color> / <color style='color:#99FFFF;'>1.25%</color> / <color style='color:#99FFFF;'>1.5%</color> / <color style='color:#99FFFF;'>1.75%</color> / <color style='color:#99FFFF;'>2%</color> 生命值。"
+                    "获得元素晶球或元素微粒时，恢复 <color style='color:#99FFFFFF'>1%</color> / <color style='color:#99FFFFFF'>1.25%</color> / <color style='color:#99FFFFFF'>1.5%</color> / <color style='color:#99FFFFFF'>1.75%</color> / <color style='color:#99FFFFFF'>2%</color> 生命值。"
                 ]
             }
         }

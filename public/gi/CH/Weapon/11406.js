@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "普通攻击或重击命中时，攻击力和防御力提高 <color style='color:#99FFFF;'>4%</color> / <color style='color:#99FFFF;'>5%</color> / <color style='color:#99FFFF;'>6%</color> / <color style='color:#99FFFF;'>7%</color> / <color style='color:#99FFFF;'>8%</color> ，持续6秒，最多叠加4层。该效果每0.3秒只能触发一次。"
+                    "普通攻击或重击命中时，攻击力和防御力提高 <color style='color:#99FFFFFF'>4%</color> / <color style='color:#99FFFFFF'>5%</color> / <color style='color:#99FFFFFF'>6%</color> / <color style='color:#99FFFFFF'>7%</color> / <color style='color:#99FFFFFF'>8%</color> ，持续6秒，最多叠加4层。该效果每0.3秒只能触发一次。"
                 ]
             }
         }

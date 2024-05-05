@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "施放元素爆发或创造护盾后的3秒内，将产生「定土玉圭」效果：每2.5秒恢复 <color style='color:#99FFFF;'>4.5</color> / <color style='color:#99FFFF;'>5</color> / <color style='color:#99FFFF;'>5.5</color> / <color style='color:#99FFFF;'>6</color> / <color style='color:#99FFFF;'>6.5</color> 点元素能量，并基于装备者的生命值上限，每1000点使其对应元素类型的元素伤害加成提高 <color style='color:#99FFFF;'>0.3%</color> / <color style='color:#99FFFF;'>0.5%</color> / <color style='color:#99FFFF;'>0.7%</color> / <color style='color:#99FFFF;'>0.9%</color> / <color style='color:#99FFFF;'>1.1%</color> ，至多提高 <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>28%</color> / <color style='color:#99FFFF;'>36%</color> / <color style='color:#99FFFF;'>44%</color> 。装备该武器的角色处于队伍后台时，依然能产生「定土玉圭」效果。"
+                    "施放元素爆发或创造护盾后的3秒内，将产生「定土玉圭」效果：每2.5秒恢复 <color style='color:#99FFFFFF'>4.5</color> / <color style='color:#99FFFFFF'>5</color> / <color style='color:#99FFFFFF'>5.5</color> / <color style='color:#99FFFFFF'>6</color> / <color style='color:#99FFFFFF'>6.5</color> 点元素能量，并基于装备者的生命值上限，每1000点使其对应元素类型的元素伤害加成提高 <color style='color:#99FFFFFF'>0.3%</color> / <color style='color:#99FFFFFF'>0.5%</color> / <color style='color:#99FFFFFF'>0.7%</color> / <color style='color:#99FFFFFF'>0.9%</color> / <color style='color:#99FFFFFF'>1.1%</color> ，至多提高 <color style='color:#99FFFFFF'>12%</color> / <color style='color:#99FFFFFF'>20%</color> / <color style='color:#99FFFFFF'>28%</color> / <color style='color:#99FFFFFF'>36%</color> / <color style='color:#99FFFFFF'>44%</color> 。装备该武器的角色处于队伍后台时，依然能产生「定土玉圭」效果。"
                 ]
             }
         }

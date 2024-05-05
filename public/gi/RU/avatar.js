@@ -54,9 +54,9 @@ var __AvatarInfoConfig = [
             "_KR": "Lee Bo-hee"
         },
         "NA": [
-            "Sigewinne",
+            "Sethos",
             "Clorinde",
-            "Sethos"
+            "Sigewinne"
         ],
         "NW": [
             15513,
@@ -64,7 +64,10 @@ var __AvatarInfoConfig = [
             11515
         ],
         "NR": [],
-        "VS": {},
+        "VS": [
+            "1",
+            "2"
+        ],
         "Note": "4.7v2"
     },
     {
@@ -4843,18 +4846,10 @@ var _changelog = [
                 "Ver": "4.5v4",
                 "Logs": [
                     {
-                        "Name": "Uraku Misugiri",
+                        "Name": "...",
                         "Color": "Rock",
                         "Notes": [
-                            "Added Weapon Story. Also added the story of the 4-star polearm Dialogues of the Desert Sages."
-                        ]
-                    },
-                    {
-                        "Name": "Chiori",
-                        "Color": "Rock",
-                        "Notes": [
-                            "Description changed: E's Construct triggered Sode and C2's Kinu dolls all spawn next to the active character now.",
-                            "The range of detecting Geo Constructs is boosted to 30m, <b>greater than the radius of the Spiral Abyss</b>."
+                            "The <b>Track Updates</b> feature is currently available at <a href='https://homdgcat.wiki/gi/change' style='text-decoration:none;color:#f29e38'>homdgcat.wiki/gi/change</a>."
                         ]
                     }
                 ]

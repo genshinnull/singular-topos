@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "치유를 받은 후 주는 피해가 <color style='color:#99FFFF;'>16%</color> / <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>24%</color> / <color style='color:#99FFFF;'>28%</color> / <color style='color:#99FFFF;'>32%</color>  증가한다. 지속 시간: 8초. 해당 효과는 캐릭터가 대기 상태일 때도 발동된다"
+                    "치유를 받은 후 주는 피해가 <color style='color:#99FFFFFF'>16%</color> / <color style='color:#99FFFFFF'>20%</color> / <color style='color:#99FFFFFF'>24%</color> / <color style='color:#99FFFFFF'>28%</color> / <color style='color:#99FFFFFF'>32%</color>  증가한다. 지속 시간: 8초. 해당 효과는 캐릭터가 대기 상태일 때도 발동된다"
                 ]
             }
         }

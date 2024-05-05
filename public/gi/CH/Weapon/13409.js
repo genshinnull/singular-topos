@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "普通攻击与重击命中敌人时，有 <color style='color:#99FFFF;'>60%</color> / <color style='color:#99FFFF;'>70%</color> / <color style='color:#99FFFF;'>80%</color> / <color style='color:#99FFFF;'>90%</color> / <color style='color:#99FFFF;'>100%</color> 概率在敌人上方生成恒冰晶核并坠落，造成 <color style='color:#99FFFF;'>80%</color> / <color style='color:#99FFFF;'>95%</color> / <color style='color:#99FFFF;'>110%</color> / <color style='color:#99FFFF;'>125%</color> / <color style='color:#99FFFF;'>140%</color> 攻击力的范围伤害。若敌人处于冰元素影响下，则造成 <color style='color:#99FFFF;'>200%</color> / <color style='color:#99FFFF;'>240%</color> / <color style='color:#99FFFF;'>280%</color> / <color style='color:#99FFFF;'>320%</color> / <color style='color:#99FFFF;'>360%</color> 攻击力的伤害。该效果每10秒至多触发一次。"
+                    "普通攻击与重击命中敌人时，有 <color style='color:#99FFFFFF'>60%</color> / <color style='color:#99FFFFFF'>70%</color> / <color style='color:#99FFFFFF'>80%</color> / <color style='color:#99FFFFFF'>90%</color> / <color style='color:#99FFFFFF'>100%</color> 概率在敌人上方生成恒冰晶核并坠落，造成 <color style='color:#99FFFFFF'>80%</color> / <color style='color:#99FFFFFF'>95%</color> / <color style='color:#99FFFFFF'>110%</color> / <color style='color:#99FFFFFF'>125%</color> / <color style='color:#99FFFFFF'>140%</color> 攻击力的范围伤害。若敌人处于冰元素影响下，则造成 <color style='color:#99FFFFFF'>200%</color> / <color style='color:#99FFFFFF'>240%</color> / <color style='color:#99FFFFFF'>280%</color> / <color style='color:#99FFFFFF'>320%</color> / <color style='color:#99FFFFFF'>360%</color> 攻击力的伤害。该效果每10秒至多触发一次。"
                 ]
             }
         }

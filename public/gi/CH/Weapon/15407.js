@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "普通攻击与重击命中时，提升 <color style='color:#99FFFF;'>4%</color> / <color style='color:#99FFFF;'>5%</color> / <color style='color:#99FFFF;'>6%</color> / <color style='color:#99FFFF;'>7%</color> / <color style='color:#99FFFF;'>8%</color> 攻击力与 <color style='color:#99FFFF;'>1.2%</color> / <color style='color:#99FFFF;'>1.5%</color> / <color style='color:#99FFFF;'>1.8%</color> / <color style='color:#99FFFF;'>2.1%</color> / <color style='color:#99FFFF;'>2.4%</color> 普通攻击速度。该效果持续6秒，最多可以叠加4层，每0.3秒只能触发一次。"
+                    "普通攻击与重击命中时，提升 <color style='color:#99FFFFFF'>4%</color> / <color style='color:#99FFFFFF'>5%</color> / <color style='color:#99FFFFFF'>6%</color> / <color style='color:#99FFFFFF'>7%</color> / <color style='color:#99FFFFFF'>8%</color> 攻击力与 <color style='color:#99FFFFFF'>1.2%</color> / <color style='color:#99FFFFFF'>1.5%</color> / <color style='color:#99FFFFFF'>1.8%</color> / <color style='color:#99FFFFFF'>2.1%</color> / <color style='color:#99FFFFFF'>2.4%</color> 普通攻击速度。该效果持续6秒，最多可以叠加4层，每0.3秒只能触发一次。"
                 ]
             }
         }

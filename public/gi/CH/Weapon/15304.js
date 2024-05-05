@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "普通攻击与重击的箭矢若在发射后的0.3秒内击中敌人，则造成的伤害增加 <color style='color:#99FFFF;'>36%</color> / <color style='color:#99FFFF;'>42%</color> / <color style='color:#99FFFF;'>48%</color> / <color style='color:#99FFFF;'>54%</color> / <color style='color:#99FFFF;'>60%</color> ；否则，造成的伤害下降10%。"
+                    "普通攻击与重击的箭矢若在发射后的0.3秒内击中敌人，则造成的伤害增加 <color style='color:#99FFFFFF'>36%</color> / <color style='color:#99FFFFFF'>42%</color> / <color style='color:#99FFFFFF'>48%</color> / <color style='color:#99FFFFFF'>54%</color> / <color style='color:#99FFFFFF'>60%</color> ；否则，造成的伤害下降10%。"
                 ]
             }
         }

@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "角色在场上时，每4秒提升 <color style='color:#99FFFF;'>6%</color> / <color style='color:#99FFFF;'>7%</color> / <color style='color:#99FFFF;'>8%</color> / <color style='color:#99FFFF;'>9%</color> / <color style='color:#99FFFF;'>10%</color> 造成的伤害， <color style='color:#99FFFF;'>3%</color> / <color style='color:#99FFFF;'>2.7%</color> / <color style='color:#99FFFF;'>2.4%</color> / <color style='color:#99FFFF;'>2.2%</color> / <color style='color:#99FFFF;'>2%</color> 受到的伤害。该效果最多叠加5层，不随角色退场重置，受到伤害后会减少1层效果。"
+                    "角色在场上时，每4秒提升 <color style='color:#99FFFFFF'>6%</color> / <color style='color:#99FFFFFF'>7%</color> / <color style='color:#99FFFFFF'>8%</color> / <color style='color:#99FFFFFF'>9%</color> / <color style='color:#99FFFFFF'>10%</color> 造成的伤害， <color style='color:#99FFFFFF'>3%</color> / <color style='color:#99FFFFFF'>2.7%</color> / <color style='color:#99FFFFFF'>2.4%</color> / <color style='color:#99FFFFFF'>2.2%</color> / <color style='color:#99FFFFFF'>2%</color> 受到的伤害。该效果最多叠加5层，不随角色退场重置，受到伤害后会减少1层效果。"
                 ]
             }
         }

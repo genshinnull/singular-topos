@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "모든 원소 피해 보너스를 <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>15%</color> / <color style='color:#99FFFF;'>18%</color> / <color style='color:#99FFFF;'>21%</color> / <color style='color:#99FFFF;'>24%</color>  획득한다. 강공격으로 적 명중 후, 「무한 사냥」을 획득한다: 강공격으로 주는 피해가 원소 마스터리 수치의 <color style='color:#99FFFF;'>160%</color> / <color style='color:#99FFFF;'>200%</color> / <color style='color:#99FFFF;'>240%</color> / <color style='color:#99FFFF;'>280%</color> / <color style='color:#99FFFF;'>320%</color> 만큼 증가한다. 해당 효과는 12회 발동 또는 10초 후 사라지고, 12초마다 무한 사냥 효과를 최대 1회 획득할 수 있다"
+                    "모든 원소 피해 보너스를 <color style='color:#99FFFFFF'>12%</color> / <color style='color:#99FFFFFF'>15%</color> / <color style='color:#99FFFFFF'>18%</color> / <color style='color:#99FFFFFF'>21%</color> / <color style='color:#99FFFFFF'>24%</color>  획득한다. 강공격으로 적 명중 후, 「무한 사냥」을 획득한다: 강공격으로 주는 피해가 원소 마스터리 수치의 <color style='color:#99FFFFFF'>160%</color> / <color style='color:#99FFFFFF'>200%</color> / <color style='color:#99FFFFFF'>240%</color> / <color style='color:#99FFFFFF'>280%</color> / <color style='color:#99FFFFFF'>320%</color> 만큼 증가한다. 해당 효과는 12회 발동 또는 10초 후 사라지고, 12초마다 무한 사냥 효과를 최대 1회 획득할 수 있다"
                 ]
             }
         }

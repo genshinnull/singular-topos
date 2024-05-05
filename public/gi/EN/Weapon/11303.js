@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "Each Elemental Orb or Particle collected restores <color style='color:#99FFFF;'>1%</color> / <color style='color:#99FFFF;'>1.25%</color> / <color style='color:#99FFFF;'>1.5%</color> / <color style='color:#99FFFF;'>1.75%</color> / <color style='color:#99FFFF;'>2%</color>  HP."
+                    "Each Elemental Orb or Particle collected restores <color style='color:#99FFFFFF'>1%</color> / <color style='color:#99FFFFFF'>1.25%</color> / <color style='color:#99FFFFFF'>1.5%</color> / <color style='color:#99FFFFFF'>1.75%</color> / <color style='color:#99FFFFFF'>2%</color>  HP."
                 ]
             }
         }

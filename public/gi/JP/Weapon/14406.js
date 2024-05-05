@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "元素爆発を発動した後の6秒間、2秒毎に元素エネルギーを <color style='color:#99FFFF;'>4</color> / <color style='color:#99FFFF;'>4.5</color> / <color style='color:#99FFFF;'>5</color> / <color style='color:#99FFFF;'>5.5</color> / <color style='color:#99FFFF;'>6</color> 回復し、チーム全員のHPを2秒毎に <color style='color:#99FFFF;'>4%</color> / <color style='color:#99FFFF;'>4.5%</color> / <color style='color:#99FFFF;'>5%</color> / <color style='color:#99FFFF;'>5.5%</color> / <color style='color:#99FFFF;'>6%</color> 回復する。"
+                    "元素爆発を発動した後の6秒間、2秒毎に元素エネルギーを <color style='color:#99FFFFFF'>4</color> / <color style='color:#99FFFFFF'>4.5</color> / <color style='color:#99FFFFFF'>5</color> / <color style='color:#99FFFFFF'>5.5</color> / <color style='color:#99FFFFFF'>6</color> 回復し、チーム全員のHPを2秒毎に <color style='color:#99FFFFFF'>4%</color> / <color style='color:#99FFFFFF'>4.5%</color> / <color style='color:#99FFFFFF'>5%</color> / <color style='color:#99FFFFFF'>5.5%</color> / <color style='color:#99FFFFFF'>6%</color> 回復する。"
                 ]
             }
         }

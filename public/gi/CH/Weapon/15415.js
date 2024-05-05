@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    " <color style='color:#99FFFF;'>仅在以下平台生效：</color> <br> <color style='color:#99FFFF;'>\"PlayStation Network\"</color> <br>对敌人造成冰元素伤害后，普通攻击与重击造成的伤害提高10%，该效果持续6秒，至多叠加2次；此外，埃洛伊装备掠食者时，攻击力提升66点。"
+                    " <color style='color:#99FFFFFF'>仅在以下平台生效：</color> <br> <color style='color:#99FFFFFF'>\"PlayStation Network\"</color> <br>对敌人造成冰元素伤害后，普通攻击与重击造成的伤害提高10%，该效果持续6秒，至多叠加2次；此外，埃洛伊装备掠食者时，攻击力提升66点。"
                 ]
             }
         }

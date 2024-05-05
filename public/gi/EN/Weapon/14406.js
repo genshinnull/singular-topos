@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "Using an Elemental Burst regenerates <color style='color:#99FFFF;'>4</color> / <color style='color:#99FFFF;'>4.5</color> / <color style='color:#99FFFF;'>5</color> / <color style='color:#99FFFF;'>5.5</color> / <color style='color:#99FFFF;'>6</color>  Energy every 2s for 6s. All party members will regenerate <color style='color:#99FFFF;'>4%</color> / <color style='color:#99FFFF;'>4.5%</color> / <color style='color:#99FFFF;'>5%</color> / <color style='color:#99FFFF;'>5.5%</color> / <color style='color:#99FFFF;'>6%</color>  HP every 2s for this duration."
+                    "Using an Elemental Burst regenerates <color style='color:#99FFFFFF'>4</color> / <color style='color:#99FFFFFF'>4.5</color> / <color style='color:#99FFFFFF'>5</color> / <color style='color:#99FFFFFF'>5.5</color> / <color style='color:#99FFFFFF'>6</color>  Energy every 2s for 6s. All party members will regenerate <color style='color:#99FFFFFF'>4%</color> / <color style='color:#99FFFFFF'>4.5%</color> / <color style='color:#99FFFFFF'>5%</color> / <color style='color:#99FFFFFF'>5.5%</color> / <color style='color:#99FFFFFF'>6%</color>  HP every 2s for this duration."
                 ]
             }
         }

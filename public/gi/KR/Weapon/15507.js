@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "원소전투 스킬과 원소폭발로 주는 피해가 <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>15%</color> / <color style='color:#99FFFF;'>18%</color> / <color style='color:#99FFFF;'>21%</color> / <color style='color:#99FFFF;'>24%</color>  증가한다. 일반 공격, 강공격, 원소전투 스킬 또는 원소폭발이 적에게 명중하면 12초간 지속되는 「백야의 극성」 효과를 1스택 획득한다. 「백야의 극성」은 1/2/3/4스택 마다 공격력이 <color style='color:#99FFFF;'>10/20/30/48%</color> / <color style='color:#99FFFF;'>12.5/25/37.5/60%</color> / <color style='color:#99FFFF;'>15/30/45/72%</color> / <color style='color:#99FFFF;'>17.5/35/52.5/84%</color> / <color style='color:#99FFFF;'>20/40/60/96%</color>  증가한다. 일반 공격, 강공격, 원소전투 스킬 또는 원소폭발이 생성한 「백야의 극성」은 각각 독립적으로 존재한다"
+                    "원소전투 스킬과 원소폭발로 주는 피해가 <color style='color:#99FFFFFF'>12%</color> / <color style='color:#99FFFFFF'>15%</color> / <color style='color:#99FFFFFF'>18%</color> / <color style='color:#99FFFFFF'>21%</color> / <color style='color:#99FFFFFF'>24%</color>  증가한다. 일반 공격, 강공격, 원소전투 스킬 또는 원소폭발이 적에게 명중하면 12초간 지속되는 「백야의 극성」 효과를 1스택 획득한다. 「백야의 극성」은 1/2/3/4스택 마다 공격력이 <color style='color:#99FFFFFF'>10/20/30/48%</color> / <color style='color:#99FFFFFF'>12.5/25/37.5/60%</color> / <color style='color:#99FFFFFF'>15/30/45/72%</color> / <color style='color:#99FFFFFF'>17.5/35/52.5/84%</color> / <color style='color:#99FFFFFF'>20/40/60/96%</color>  증가한다. 일반 공격, 강공격, 원소전투 스킬 또는 원소폭발이 생성한 「백야의 극성」은 각각 독립적으로 존재한다"
                 ]
             }
         }

@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "적 명중 시 자신의 공격력이 <color style='color:#99FFFF;'>3.2%</color> / <color style='color:#99FFFF;'>3.9%</color> / <color style='color:#99FFFF;'>4.6%</color> / <color style='color:#99FFFF;'>5.3%</color> / <color style='color:#99FFFF;'>6%</color>  증가한다. 지속 시간: 6초. 최대 중첩수: 7회. 해당 효과는 0.3초마다 1번 발동한다. 최대 중첩 시 피해가 <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>15%</color> / <color style='color:#99FFFF;'>18%</color> / <color style='color:#99FFFF;'>21%</color> / <color style='color:#99FFFF;'>24%</color>  증가한다"
+                    "적 명중 시 자신의 공격력이 <color style='color:#99FFFFFF'>3.2%</color> / <color style='color:#99FFFFFF'>3.9%</color> / <color style='color:#99FFFFFF'>4.6%</color> / <color style='color:#99FFFFFF'>5.3%</color> / <color style='color:#99FFFFFF'>6%</color>  증가한다. 지속 시간: 6초. 최대 중첩수: 7회. 해당 효과는 0.3초마다 1번 발동한다. 최대 중첩 시 피해가 <color style='color:#99FFFFFF'>12%</color> / <color style='color:#99FFFFFF'>15%</color> / <color style='color:#99FFFFFF'>18%</color> / <color style='color:#99FFFFFF'>21%</color> / <color style='color:#99FFFFFF'>24%</color>  증가한다"
                 ]
             }
         }

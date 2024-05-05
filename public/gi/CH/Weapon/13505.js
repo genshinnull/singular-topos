@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "命中敌人时自身攻击力提高 <color style='color:#99FFFF;'>3.2%</color> / <color style='color:#99FFFF;'>3.9%</color> / <color style='color:#99FFFF;'>4.6%</color> / <color style='color:#99FFFF;'>5.3%</color> / <color style='color:#99FFFF;'>6%</color> ，持续6秒，最高可以叠加7层。该效果每0.3秒最多触发一次。满层状态时伤害提升 <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>15%</color> / <color style='color:#99FFFF;'>18%</color> / <color style='color:#99FFFF;'>21%</color> / <color style='color:#99FFFF;'>24%</color> 。"
+                    "命中敌人时自身攻击力提高 <color style='color:#99FFFFFF'>3.2%</color> / <color style='color:#99FFFFFF'>3.9%</color> / <color style='color:#99FFFFFF'>4.6%</color> / <color style='color:#99FFFFFF'>5.3%</color> / <color style='color:#99FFFFFF'>6%</color> ，持续6秒，最高可以叠加7层。该效果每0.3秒最多触发一次。满层状态时伤害提升 <color style='color:#99FFFFFF'>12%</color> / <color style='color:#99FFFFFF'>15%</color> / <color style='color:#99FFFFFF'>18%</color> / <color style='color:#99FFFFFF'>21%</color> / <color style='color:#99FFFFFF'>24%</color> 。"
                 ]
             }
         }

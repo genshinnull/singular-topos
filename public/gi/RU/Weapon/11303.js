@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "Подобранные элементальные сферы и частицы восстанавливают <color style='color:#99FFFF;'>1%</color> / <color style='color:#99FFFF;'>1,25%</color> / <color style='color:#99FFFF;'>1,5%</color> / <color style='color:#99FFFF;'>1,75%</color> / <color style='color:#99FFFF;'>2%</color>  HP."
+                    "Подобранные элементальные сферы и частицы восстанавливают <color style='color:#99FFFFFF'>1%</color> / <color style='color:#99FFFFFF'>1,25%</color> / <color style='color:#99FFFFFF'>1,5%</color> / <color style='color:#99FFFFFF'>1,75%</color> / <color style='color:#99FFFFFF'>2%</color>  HP."
                 ]
             }
         }

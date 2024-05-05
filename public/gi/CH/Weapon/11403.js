@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "元素战技造成伤害时，有 <color style='color:#99FFFF;'>40%</color> / <color style='color:#99FFFF;'>50%</color> / <color style='color:#99FFFF;'>60%</color> / <color style='color:#99FFFF;'>70%</color> / <color style='color:#99FFFF;'>80%</color> 的概率重置该技能的冷却时间，该效果每 <color style='color:#99FFFF;'>30</color> / <color style='color:#99FFFF;'>26</color> / <color style='color:#99FFFF;'>22</color> / <color style='color:#99FFFF;'>19</color> / <color style='color:#99FFFF;'>16</color> 秒只能触发一次。"
+                    "元素战技造成伤害时，有 <color style='color:#99FFFFFF'>40%</color> / <color style='color:#99FFFFFF'>50%</color> / <color style='color:#99FFFFFF'>60%</color> / <color style='color:#99FFFFFF'>70%</color> / <color style='color:#99FFFFFF'>80%</color> 的概率重置该技能的冷却时间，该效果每 <color style='color:#99FFFFFF'>30</color> / <color style='color:#99FFFFFF'>26</color> / <color style='color:#99FFFFFF'>22</color> / <color style='color:#99FFFFFF'>19</color> / <color style='color:#99FFFFFF'>16</color> 秒只能触发一次。"
                 ]
             }
         }

@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "元素スキルを発動した後、通常攻撃と重撃が命中する際に、狭範囲で攻撃力の <color style='color:#99FFFF;'>60%</color> / <color style='color:#99FFFF;'>75%</color> / <color style='color:#99FFFF;'>90%</color> / <color style='color:#99FFFF;'>105%</color> / <color style='color:#99FFFF;'>120%</color> のダメージを与える、継続時間15秒、ダメージは3秒毎に1回のみ発動可能。"
+                    "元素スキルを発動した後、通常攻撃と重撃が命中する際に、狭範囲で攻撃力の <color style='color:#99FFFFFF'>60%</color> / <color style='color:#99FFFFFF'>75%</color> / <color style='color:#99FFFFFF'>90%</color> / <color style='color:#99FFFFFF'>105%</color> / <color style='color:#99FFFFFF'>120%</color> のダメージを与える、継続時間15秒、ダメージは3秒毎に1回のみ発動可能。"
                 ]
             }
         }

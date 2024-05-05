@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "원소전투 스킬 발동 후 일반 공격과 강공격이 적에게 명중 시 작은 범위 내에 공격력 <color style='color:#99FFFF;'>60%</color> / <color style='color:#99FFFF;'>75%</color> / <color style='color:#99FFFF;'>90%</color> / <color style='color:#99FFFF;'>105%</color> / <color style='color:#99FFFF;'>120%</color> 의 피해를 추가로 준다. 지속 시간: 15초. 해당 피해 효과는 3초마다 1번 발동한다"
+                    "원소전투 스킬 발동 후 일반 공격과 강공격이 적에게 명중 시 작은 범위 내에 공격력 <color style='color:#99FFFFFF'>60%</color> / <color style='color:#99FFFFFF'>75%</color> / <color style='color:#99FFFFFF'>90%</color> / <color style='color:#99FFFFFF'>105%</color> / <color style='color:#99FFFFFF'>120%</color> 의 피해를 추가로 준다. 지속 시간: 15초. 해당 피해 효과는 3초마다 1번 발동한다"
                 ]
             }
         }

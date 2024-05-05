@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    " <color style='color:#99FFFF;'>仅在以下平台生效：</color> <br> <color style='color:#99FFFF;'>\"PlayStation Network\"</color> <br>普通攻击与重击命中敌人后有 <color style='color:#99FFFF;'>50%</color> 概率在小范围内造成 <color style='color:#99FFFF;'>200%</color> 攻击力的伤害。该效果每10秒只能触发一次；此外，旅行者装备降临之剑时，攻击力提升 <color style='color:#99FFFF;'>66</color> 点。"
+                    " <color style='color:#99FFFFFF'>仅在以下平台生效：</color> <br> <color style='color:#99FFFFFF'>\"PlayStation Network\"</color> <br>普通攻击与重击命中敌人后有 <color style='color:#99FFFFFF'>50%</color> 概率在小范围内造成 <color style='color:#99FFFFFF'>200%</color> 攻击力的伤害。该效果每10秒只能触发一次；此外，旅行者装备降临之剑时，攻击力提升 <color style='color:#99FFFFFF'>66</color> 点。"
                 ]
             }
         }

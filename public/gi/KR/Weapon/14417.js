@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "원소 반응 발동 후, 「영결」 효과를 획득한다: 원소 마스터리가 <color style='color:#99FFFF;'>24</color> / <color style='color:#99FFFF;'>27</color> / <color style='color:#99FFFF;'>30</color> / <color style='color:#99FFFF;'>33</color> / <color style='color:#99FFFF;'>36</color> pt 증가하고 공격력이 5% 감소한다. 0.3초마다 영결 효과를 최대 1스택 획득한다. 최대 중첩수: 5회. 원소 반응을 발동하지 않으면 6초마다 1스택이 감소한다. 캐릭터가 대기 상태일 때도 발동된다"
+                    "원소 반응 발동 후, 「영결」 효과를 획득한다: 원소 마스터리가 <color style='color:#99FFFFFF'>24</color> / <color style='color:#99FFFFFF'>27</color> / <color style='color:#99FFFFFF'>30</color> / <color style='color:#99FFFFFF'>33</color> / <color style='color:#99FFFFFF'>36</color> pt 증가하고 공격력이 5% 감소한다. 0.3초마다 영결 효과를 최대 1스택 획득한다. 최대 중첩수: 5회. 원소 반응을 발동하지 않으면 6초마다 1스택이 감소한다. 캐릭터가 대기 상태일 때도 발동된다"
                 ]
             }
         }

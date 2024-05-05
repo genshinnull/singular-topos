@@ -14,7 +14,7 @@ var _WeaponAffixPConfig_ = {
             },
             "2": {
                 "Affix": [
-                    "장착 캐릭터가 「간호」 효과를 획득한다. 1/2/3스택 간호 효과 보유 시, HP 최대치가 <color style='color:#99FFFF;'>12%/24%/40%</color> / <color style='color:#99FFFF;'>15%/30%/50%</color> / <color style='color:#99FFFF;'>18%/36%/60%</color> / <color style='color:#99FFFF;'>21%/42%/70%</color> / <color style='color:#99FFFF;'>24%/48%/80%</color>  증가한다. 다음 상황에서 장착 캐릭터가 간호를 각각 1스택 획득한다: 원소전투 스킬 발동 시, 지속 시간: 25초. 생명의 계약 수치 증가 시, 지속 시간: 25초. 치유 진행 시, 지속 시간: 20초. 장착 캐릭터가 대기 상태일 때도 발동한다. 간호 스택마다 지속 시간은 독립적으로 계산된다. 또한 3스택 간호 상태 시, 원소폭발의 치명타 확률이 <color style='color:#99FFFF;'>28%</color> / <color style='color:#99FFFF;'>35%</color> / <color style='color:#99FFFF;'>42%</color> / <color style='color:#99FFFF;'>49%</color> / <color style='color:#99FFFF;'>56%</color>  증가한다. 해당 효과는 「간호」가 3스택 미만이면 4초 후에 사라진다"
+                    "장착 캐릭터가 「간호」 효과를 획득한다. 1/2/3스택 간호 효과 보유 시, HP 최대치가 <color style='color:#99FFFFFF'>12%/24%/40%</color> / <color style='color:#99FFFFFF'>15%/30%/50%</color> / <color style='color:#99FFFFFF'>18%/36%/60%</color> / <color style='color:#99FFFFFF'>21%/42%/70%</color> / <color style='color:#99FFFFFF'>24%/48%/80%</color>  증가한다. 다음 상황에서 장착 캐릭터가 간호를 각각 1스택 획득한다: 원소전투 스킬 발동 시, 지속 시간: 25초. 생명의 계약 수치 증가 시, 지속 시간: 25초. 치유 진행 시, 지속 시간: 20초. 장착 캐릭터가 대기 상태일 때도 발동한다. 간호 스택마다 지속 시간은 독립적으로 계산된다. 또한 3스택 간호 상태 시, 원소폭발의 치명타 확률이 <color style='color:#99FFFFFF'>28%</color> / <color style='color:#99FFFFFF'>35%</color> / <color style='color:#99FFFFFF'>42%</color> / <color style='color:#99FFFFFF'>49%</color> / <color style='color:#99FFFFFF'>56%</color>  증가한다. 해당 효과는 「간호」가 3스택 미만이면 4초 후에 사라진다"
                 ]
             }
         }

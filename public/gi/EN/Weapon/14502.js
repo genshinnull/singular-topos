@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "Increases Movement SPD by 10%. When in battle, gain an <color style='color:#99FFFF;'>8%</color> / <color style='color:#99FFFF;'>10%</color> / <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>14%</color> / <color style='color:#99FFFF;'>16%</color>  Elemental DMG Bonus every 4s. Max 4 stacks. Lasts until the character falls or leaves combat."
+                    "Increases Movement SPD by 10%. When in battle, gain an <color style='color:#99FFFFFF'>8%</color> / <color style='color:#99FFFFFF'>10%</color> / <color style='color:#99FFFFFF'>12%</color> / <color style='color:#99FFFFFF'>14%</color> / <color style='color:#99FFFFFF'>16%</color>  Elemental DMG Bonus every 4s. Max 4 stacks. Lasts until the character falls or leaves combat."
                 ]
             }
         }

@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "В течение 6 сек. после использования взрыва стихий восстанавливается <color style='color:#99FFFF;'>4</color> / <color style='color:#99FFFF;'>4,5</color> / <color style='color:#99FFFF;'>5</color> / <color style='color:#99FFFF;'>5,5</color> / <color style='color:#99FFFF;'>6</color>  ед. энергии каждые 2 сек., а все члены отряда восстанавливают по <color style='color:#99FFFF;'>4%</color> / <color style='color:#99FFFF;'>4,5%</color> / <color style='color:#99FFFF;'>5%</color> / <color style='color:#99FFFF;'>5,5%</color> / <color style='color:#99FFFF;'>6%</color>  HP каждые 2 сек."
+                    "В течение 6 сек. после использования взрыва стихий восстанавливается <color style='color:#99FFFFFF'>4</color> / <color style='color:#99FFFFFF'>4,5</color> / <color style='color:#99FFFFFF'>5</color> / <color style='color:#99FFFFFF'>5,5</color> / <color style='color:#99FFFFFF'>6</color>  ед. энергии каждые 2 сек., а все члены отряда восстанавливают по <color style='color:#99FFFFFF'>4%</color> / <color style='color:#99FFFFFF'>4,5%</color> / <color style='color:#99FFFFFF'>5%</color> / <color style='color:#99FFFFFF'>5,5%</color> / <color style='color:#99FFFFFF'>6%</color>  HP каждые 2 сек."
                 ]
             }
         }

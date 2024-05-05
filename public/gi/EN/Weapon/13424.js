@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "When there are at least 3 different Elemental Types in your party, Elemental Mastery will be increased by <color style='color:#99FFFF;'>120.</color> / <color style='color:#99FFFF;'>150.</color> / <color style='color:#99FFFF;'>180.</color> / <color style='color:#99FFFF;'>210.</color> / <color style='color:#99FFFF;'>240.</color> "
+                    "When there are at least 3 different Elemental Types in your party, Elemental Mastery will be increased by <color style='color:#99FFFFFF'>120.</color> / <color style='color:#99FFFFFF'>150.</color> / <color style='color:#99FFFFFF'>180.</color> / <color style='color:#99FFFFFF'>210.</color> / <color style='color:#99FFFFFF'>240.</color> "
                 ]
             }
         }

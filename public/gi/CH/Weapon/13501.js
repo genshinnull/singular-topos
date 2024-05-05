@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "生命值提升 <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>25%</color> / <color style='color:#99FFFF;'>30%</color> / <color style='color:#99FFFF;'>35%</color> / <color style='color:#99FFFF;'>40%</color> 。此外，基于装备该武器的角色生命值上限的 <color style='color:#99FFFF;'>0.8%</color> / <color style='color:#99FFFF;'>1%</color> / <color style='color:#99FFFF;'>1.2%</color> / <color style='color:#99FFFF;'>1.4%</color> / <color style='color:#99FFFF;'>1.6%</color> ，获得攻击力加成。当装备该武器的角色生命值低于50%时，进一步获得 <color style='color:#99FFFF;'>1%</color> / <color style='color:#99FFFF;'>1.2%</color> / <color style='color:#99FFFF;'>1.4%</color> / <color style='color:#99FFFF;'>1.6%</color> / <color style='color:#99FFFF;'>1.8%</color> 基于生命值上限的攻击力提升。"
+                    "生命值提升 <color style='color:#99FFFFFF'>20%</color> / <color style='color:#99FFFFFF'>25%</color> / <color style='color:#99FFFFFF'>30%</color> / <color style='color:#99FFFFFF'>35%</color> / <color style='color:#99FFFFFF'>40%</color> 。此外，基于装备该武器的角色生命值上限的 <color style='color:#99FFFFFF'>0.8%</color> / <color style='color:#99FFFFFF'>1%</color> / <color style='color:#99FFFFFF'>1.2%</color> / <color style='color:#99FFFFFF'>1.4%</color> / <color style='color:#99FFFFFF'>1.6%</color> ，获得攻击力加成。当装备该武器的角色生命值低于50%时，进一步获得 <color style='color:#99FFFFFF'>1%</color> / <color style='color:#99FFFFFF'>1.2%</color> / <color style='color:#99FFFFFF'>1.4%</color> / <color style='color:#99FFFFFF'>1.6%</color> / <color style='color:#99FFFFFF'>1.8%</color> 基于生命值上限的攻击力提升。"
                 ]
             }
         }

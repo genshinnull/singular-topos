@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "受到伤害时，生成一个伤害吸收量等同于生命值上限 <color style='color:#99FFFF;'>20%</color> / <color style='color:#99FFFF;'>23%</color> / <color style='color:#99FFFF;'>26%</color> / <color style='color:#99FFFF;'>29%</color> / <color style='color:#99FFFF;'>32%</color> 的护盾，持续10秒或直到护盾失效,每 <color style='color:#99FFFF;'>45</color> / <color style='color:#99FFFF;'>45</color> / <color style='color:#99FFFF;'>45</color> / <color style='color:#99FFFF;'>45</color> / <color style='color:#99FFFF;'>45</color> 秒只能触发一次。角色处于护盾庇护下时，造成的伤害提升 <color style='color:#99FFFF;'>12%</color> / <color style='color:#99FFFF;'>15%</color> / <color style='color:#99FFFF;'>18%</color> / <color style='color:#99FFFF;'>21%</color> / <color style='color:#99FFFF;'>24%</color> 。"
+                    "受到伤害时，生成一个伤害吸收量等同于生命值上限 <color style='color:#99FFFFFF'>20%</color> / <color style='color:#99FFFFFF'>23%</color> / <color style='color:#99FFFFFF'>26%</color> / <color style='color:#99FFFFFF'>29%</color> / <color style='color:#99FFFFFF'>32%</color> 的护盾，持续10秒或直到护盾失效,每 <color style='color:#99FFFFFF'>45</color> / <color style='color:#99FFFFFF'>45</color> / <color style='color:#99FFFFFF'>45</color> / <color style='color:#99FFFFFF'>45</color> / <color style='color:#99FFFFFF'>45</color> 秒只能触发一次。角色处于护盾庇护下时，造成的伤害提升 <color style='color:#99FFFFFF'>12%</color> / <color style='color:#99FFFFFF'>15%</color> / <color style='color:#99FFFFFF'>18%</color> / <color style='color:#99FFFFFF'>21%</color> / <color style='color:#99FFFFFF'>24%</color> 。"
                 ]
             }
         }

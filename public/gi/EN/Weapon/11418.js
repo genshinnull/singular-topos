@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "The following effect will trigger every 10s: The equipping character will gain <color style='color:#99FFFF;'>0.036%</color> / <color style='color:#99FFFF;'>0.045%</color> / <color style='color:#99FFFF;'>0.054%</color> / <color style='color:#99FFFF;'>0.063%</color> / <color style='color:#99FFFF;'>0.072%</color>  Energy Recharge for each point of Elemental Mastery they possess for 12s, with nearby party members gaining 30% of this buff for the same duration. Multiple instances of this weapon can allow this buff to stack. This effect will still trigger even if the character is not on the field."
+                    "The following effect will trigger every 10s: The equipping character will gain <color style='color:#99FFFFFF'>0.036%</color> / <color style='color:#99FFFFFF'>0.045%</color> / <color style='color:#99FFFFFF'>0.054%</color> / <color style='color:#99FFFFFF'>0.063%</color> / <color style='color:#99FFFFFF'>0.072%</color>  Energy Recharge for each point of Elemental Mastery they possess for 12s, with nearby party members gaining 30% of this buff for the same duration. Multiple instances of this weapon can allow this buff to stack. This effect will still trigger even if the character is not on the field."
                 ]
             }
         }

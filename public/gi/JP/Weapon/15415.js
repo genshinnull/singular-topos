@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    " <color style='color:#99FFFF;'>以下のプラットフォームでのみ有効です。</color> <br> <color style='color:#99FFFF;'>\"PlayStation Network\"</color> <br>敵に氷元素ダメージを与えた後、通常攻撃と重撃ダメージ+10%、継続時間6秒、最大2重まで。また、アーロイがプレデターを装備している場合、攻撃力+66。"
+                    " <color style='color:#99FFFFFF'>以下のプラットフォームでのみ有効です。</color> <br> <color style='color:#99FFFFFF'>\"PlayStation Network\"</color> <br>敵に氷元素ダメージを与えた後、通常攻撃と重撃ダメージ+10%、継続時間6秒、最大2重まで。また、アーロイがプレデターを装備している場合、攻撃力+66。"
                 ]
             }
         }

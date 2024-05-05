@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "При получении лечения персонаж восстанавливает <color style='color:#99FFFF;'>8</color> / <color style='color:#99FFFF;'>10</color> / <color style='color:#99FFFF;'>12</color> / <color style='color:#99FFFF;'>14</color> / <color style='color:#99FFFF;'>16</color>  ед. энергии. Эффект может возникнуть один раз в 10 сек. и срабатывает, даже когда персонаж не на поле боя."
+                    "При получении лечения персонаж восстанавливает <color style='color:#99FFFFFF'>8</color> / <color style='color:#99FFFFFF'>10</color> / <color style='color:#99FFFFFF'>12</color> / <color style='color:#99FFFFFF'>14</color> / <color style='color:#99FFFFFF'>16</color>  ед. энергии. Эффект может возникнуть один раз в 10 сек. и срабатывает, даже когда персонаж не на поле боя."
                 ]
             }
         }

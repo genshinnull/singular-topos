@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "Normal and Charged Attacks have a 50% chance to fire a Bolt of Perception, dealing <color style='color:#99FFFF;'>240%</color> / <color style='color:#99FFFF;'>270%</color> / <color style='color:#99FFFF;'>300%</color> / <color style='color:#99FFFF;'>330%</color> / <color style='color:#99FFFF;'>360%</color>  ATK as DMG. This bolt can bounce between opponents a maximum of 4 times. This effect can occur once every <color style='color:#99FFFF;'>12</color> / <color style='color:#99FFFF;'>11</color> / <color style='color:#99FFFF;'>10</color> / <color style='color:#99FFFF;'>9</color> / <color style='color:#99FFFF;'>8</color> s."
+                    "Normal and Charged Attacks have a 50% chance to fire a Bolt of Perception, dealing <color style='color:#99FFFFFF'>240%</color> / <color style='color:#99FFFFFF'>270%</color> / <color style='color:#99FFFFFF'>300%</color> / <color style='color:#99FFFFFF'>330%</color> / <color style='color:#99FFFFFF'>360%</color>  ATK as DMG. This bolt can bounce between opponents a maximum of 4 times. This effect can occur once every <color style='color:#99FFFFFF'>12</color> / <color style='color:#99FFFFFF'>11</color> / <color style='color:#99FFFFFF'>10</color> / <color style='color:#99FFFFFF'>9</color> / <color style='color:#99FFFFFF'>8</color> s."
                 ]
             }
         }

@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "具有夕暮、流霞、朝晖三种状态，分别能使造成的伤害提升 <color style='color:#99FFFF;'>6%/10%/14%</color> / <color style='color:#99FFFF;'>7.5%/12.5%/17.5%</color> / <color style='color:#99FFFF;'>9%/15%/21%</color> / <color style='color:#99FFFF;'>10.5%/17.5%/24.5%</color> / <color style='color:#99FFFF;'>12%/20%/28%</color> 。攻击命中敌人后，将转换为下一种状态，每7秒至多转换一次状态。装备该武器的角色处于队伍后台时该效果依旧能触发转换。"
+                    "具有夕暮、流霞、朝晖三种状态，分别能使造成的伤害提升 <color style='color:#99FFFFFF'>6%/10%/14%</color> / <color style='color:#99FFFFFF'>7.5%/12.5%/17.5%</color> / <color style='color:#99FFFFFF'>9%/15%/21%</color> / <color style='color:#99FFFFFF'>10.5%/17.5%/24.5%</color> / <color style='color:#99FFFFFF'>12%/20%/28%</color> 。攻击命中敌人后，将转换为下一种状态，每7秒至多转换一次状态。装备该武器的角色处于队伍后台时该效果依旧能触发转换。"
                 ]
             }
         }
