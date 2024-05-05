@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "1": {
                 "Affix": [
-                    "캐릭터가 원소 에너지 소모 또는 유실 시 원소 마스터리를 <color style='color:#99FFFFFF;'>48</color> / <color style='color:#99FFFFFF;'>60</color> / <color style='color:#99FFFFFF;'>72</color> / <color style='color:#99FFFFFF;'>84</color> / <color style='color:#99FFFFFF;'>96</color> pt 획득한다. 지속 시간: 10초, 최대 중첩수: 2스택"
+                    "캐릭터가 원소 에너지 소모 또는 유실 시 원소 마스터리를 <color style='color:#99FFFFFF'>48</color> / <color style='color:#99FFFFFF'>60</color> / <color style='color:#99FFFFFF'>72</color> / <color style='color:#99FFFFFF'>84</color> / <color style='color:#99FFFFFF'>96</color> pt 획득한다. 지속 시간: 10초, 최대 중첩수: 2스택"
                 ]
             },
             "2": {

@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "1": {
                 "Affix": [
-                    "Когда экипированный персонаж расходует или теряет энергию, он получает <color style='color:#99FFFFFF;'>48</color> / <color style='color:#99FFFFFF;'>60</color> / <color style='color:#99FFFFFF;'>72</color> / <color style='color:#99FFFFFF;'>84</color> / <color style='color:#99FFFFFF;'>96</color>  ед. мастерства стихий на 10 сек. Этот эффект может складываться до 2 раз."
+                    "Когда экипированный персонаж расходует или теряет энергию, он получает <color style='color:#99FFFFFF'>48</color> / <color style='color:#99FFFFFF'>60</color> / <color style='color:#99FFFFFF'>72</color> / <color style='color:#99FFFFFF'>84</color> / <color style='color:#99FFFFFF'>96</color>  ед. мастерства стихий на 10 сек. Этот эффект может складываться до 2 раз."
                 ]
             },
             "2": {

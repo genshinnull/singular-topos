@@ -5,22 +5,22 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "1": {
                 "Affix": [
-                    "When the wielder performs healing, restore <color style='color:#99FFFFFF;'>8</color> / <color style='color:#99FFFFFF;'>10</color> / <color style='color:#99FFFFFF;'>12</color> / <color style='color:#99FFFFFF;'>14</color> / <color style='color:#99FFFFFF;'>16</color>  Energy. This effect can be triggered once every 10s and can occur even when the character is not on the field."
+                    "When the wielder performs healing, restore <color style='color:#99FFFFFF'>8</color> / <color style='color:#99FFFFFF'>10</color> / <color style='color:#99FFFFFF'>12</color> / <color style='color:#99FFFFFF'>14</color> / <color style='color:#99FFFFFF'>16</color>  Energy. This effect can be triggered once every 10s and can occur even when the character is not on the field."
                 ]
             },
             "2": {
                 "Affix": [
-                    "When the wielder performs healing, restore <color style='color:#99FFFFFF;'>8</color> / <color style='color:#99FFFFFF;'>10</color> / <color style='color:#99FFFFFF;'>12</color> / <color style='color:#99FFFFFF;'>14</color> / <color style='color:#99FFFFFF;'>16</color>  Energy. This effect can be triggered once every 10s and can occur even when the character is not on the field."
+                    "When the wielder performs healing, restore <color style='color:#99FFFFFF'>8</color> / <color style='color:#99FFFFFF'>10</color> / <color style='color:#99FFFFFF'>12</color> / <color style='color:#99FFFFFF'>14</color> / <color style='color:#99FFFFFF'>16</color>  Energy. This effect can be triggered once every 10s and can occur even when the character is not on the field."
                 ]
             },
             "3": {
                 "Affix": [
-                    "When the wielder performs healing, restore <color style='color:#99FFFFFF;'>8</color> / <color style='color:#99FFFFFF;'>10</color> / <color style='color:#99FFFFFF;'>12</color> / <color style='color:#99FFFFFF;'>14</color> / <color style='color:#99FFFFFF;'>16</color>  Energy. This effect can be triggered once every 10s and can occur even when the character is not on the field."
+                    "When the wielder performs healing, restore <color style='color:#99FFFFFF'>8</color> / <color style='color:#99FFFFFF'>10</color> / <color style='color:#99FFFFFF'>12</color> / <color style='color:#99FFFFFF'>14</color> / <color style='color:#99FFFFFF'>16</color>  Energy. This effect can be triggered once every 10s and can occur even when the character is not on the field."
                 ]
             },
             "4": {
                 "Affix": [
-                    "When the wielder performs healing, restore <color style='color:#99FFFFFF;'>8</color> / <color style='color:#99FFFFFF;'>10</color> / <color style='color:#99FFFFFF;'>12</color> / <color style='color:#99FFFFFF;'>14</color> / <color style='color:#99FFFFFF;'>16</color>  Energy. This effect can be triggered once every 10s and can occur even when the character is not on the field."
+                    "When the wielder performs healing, restore <color style='color:#99FFFFFF'>8</color> / <color style='color:#99FFFFFF'>10</color> / <color style='color:#99FFFFFF'>12</color> / <color style='color:#99FFFFFF'>14</color> / <color style='color:#99FFFFFF'>16</color>  Energy. This effect can be triggered once every 10s and can occur even when the character is not on the field."
                 ]
             },
             "L": {

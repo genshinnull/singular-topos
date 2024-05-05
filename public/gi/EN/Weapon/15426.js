@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "1": {
                 "Affix": [
-                    "Gain <color style='color:#99FFFFFF;'>48</color> / <color style='color:#99FFFFFF;'>60</color> / <color style='color:#99FFFFFF;'>72</color> / <color style='color:#99FFFFFF;'>84</color> / <color style='color:#99FFFFFF;'>96</color>  Elemental Mastery for 10s when the equipping character consumes or loses Elemental Energy. Max 2 stacks."
+                    "Gain <color style='color:#99FFFFFF'>48</color> / <color style='color:#99FFFFFF'>60</color> / <color style='color:#99FFFFFF'>72</color> / <color style='color:#99FFFFFF'>84</color> / <color style='color:#99FFFFFF'>96</color>  Elemental Mastery for 10s when the equipping character consumes or loses Elemental Energy. Max 2 stacks."
                 ]
             },
             "2": {
