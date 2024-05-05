@@ -2972,7 +2972,7 @@ $(function () {
                                 }
                             },
                             {
-                                p: o_this.Name,
+                                p: o_this.Name + " +",
                                 class: 'head_right hr_1'
                             }
                         ],
