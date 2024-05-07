@@ -1188,7 +1188,7 @@ var _curio = [
     {
         "_id": 6505,
         "Name": "Revitalization-310",
-        "Desc": "After <color style='color:#f29e38;'>Nihility</color> characters inflict a debuff, there is a 100.0% base chance to cause the target to gain 1.0 stack(s) of <u>Embrittlement</u>. This effect triggers a max of 1.0 time(s) on a single enemy target with each action<br><br><b>Embrittlement<br>SPD decreases by 10.0%. When 10.0 stack(s) of Embrittlement is present, remove Embrittlement and become Frozen, lasting for 1.0 turn(s).",
+        "Desc": "After <color style='color:#f29e38;'>Nihility</color> characters inflict a debuff, there is a 100.0% base chance to cause the target to gain 1.0 stack(s) of <u>Embrittlement</u>. This effect triggers a max of 1.0 time(s) on a single enemy target with each action<br><br><b>Embrittlement</b><br>SPD decreases by 10.0%. When 10.0 stack(s) of Embrittlement is present, remove Embrittlement and become Frozen, lasting for 1.0 turn(s).",
         "Story": "...",
         "Icon": "1097.png",
         "Ver": "2.3"
@@ -1196,7 +1196,7 @@ var _curio = [
     {
         "_id": 6506,
         "Name": "Dreamdive Can",
-        "Desc": "After non-Harmony characters perform their attacks, they will provide 1.0 stack(s) of <u>Chord</u> to random allied <color style='color:#f29e38;'>Harmony</color> characters, up to a max of 15.0 stack(s)<br><br><b>Chord<br>Removed after using a Basic Attack and deal DMG to the attacked target based on the number of stacks.",
+        "Desc": "After non-Harmony characters perform their attacks, they will provide 1.0 stack(s) of <u>Chord</u> to random allied <color style='color:#f29e38;'>Harmony</color> characters, up to a max of 15.0 stack(s)<br><br><b>Chord</b><br>Removed after using a Basic Attack and deal DMG to the attacked target based on the number of stacks.",
         "Story": "...",
         "Icon": "1106.png",
         "Ver": "2.3"
