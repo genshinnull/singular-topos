@@ -6988,7 +6988,8 @@ var _monster = {
         "Rank": "Minion",
         "Camp": 0,
         "Icon": "mostericon/Monster_3021030.png",
-        "Figure": "monsterfigure/Monster_3021030.png"
+        "Figure": "monsterfigure/Monster_3021030.png",
+        "New": true
     },
     "3021040": {
         "_id": 3021040,
@@ -7090,7 +7091,8 @@ var _monster = {
         "Rank": "Minion",
         "Camp": 0,
         "Icon": "mostericon/Monster_3021040.png",
-        "Figure": "monsterfigure/Monster_3021040.png"
+        "Figure": "monsterfigure/Monster_3021040.png",
+        "New": true
     },
     "3022010": {
         "_id": 3022010,
@@ -11088,6 +11090,9 @@ var _monsterlist = [
     100401404,
     100501404,
     100402604,
+    3021032,
+    3021042,
+    3021052,
     3024023,
     8034011,
     3004011,
@@ -11864,12 +11869,10 @@ var _monsterlist = [
     302103001,
     302103002,
     3021031,
-    3021032,
     3021040,
     302104001,
     302104002,
     3021041,
-    3021042,
     3022010,
     3024010,
     302401001,
