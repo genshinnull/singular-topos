@@ -1,7 +1,31 @@
 // Auto Generated
 
 var _AvatarDataConfig_ = {
-    "Sethos": {}
+    "Sethos": {
+        "BallList": [
+            {
+                "When": "Elemental Skill Cast",
+                "DropArray": [
+                    {
+                        "Num": 2,
+                        "Chance": 1
+                    }
+                ]
+            },
+            {
+                "When": "CD",
+                "CD": 0.5
+            }
+        ],
+        "EndureList": [
+            {
+                "Skill": "Elemental Skill Motion",
+                "Endure": 0.6
+            }
+        ],
+        "WindZoneList": [],
+        "OtherDataList": []
+    }
 }
 
 var _AvatarSkillPConfig_ = {
@@ -784,5 +808,447 @@ var _AvatarSkillPConfig_ = {
 }
 
 var _AvatarAttackConfig_ = {
-    "Sethos": {}
+    "Sethos": {
+        "AttackList": [
+            {
+                "Skill": "Elem Skill",
+                "Shape": {
+                    "Type": "Sphere",
+                    "Size": [
+                        4.5
+                    ]
+                },
+                "AtkTag": "Elem Skill",
+                "AttTag": "",
+                "AttGrp": "Independent",
+                "Element": "Elec",
+                "GU": 1.0,
+                "Poise": 50.0,
+                "ForceType": 2,
+                "Force": [
+                    800.0,
+                    0.0
+                ],
+                "Blunt": false,
+                "Arkhe": 0.0,
+                "HTime": 0.0,
+                "HScale": 0.0,
+                "BeHalt": false,
+                "CanInfuse": false,
+                "StrikeType": "Default",
+                "AttackType": "Melee",
+                "RetreatType": "ByAttacker"
+            },
+            {
+                "Skill": "Shadowpiercing Shot",
+                "Shape": {
+                    "Type": "Single",
+                    "Size": []
+                },
+                "AtkTag": "Charged ATK",
+                "AttTag": "",
+                "AttGrp": "Independent",
+                "Element": "Elec",
+                "GU": 2.0,
+                "Poise": 150.0,
+                "ForceType": 1,
+                "Force": [
+                    200.0,
+                    0.0
+                ],
+                "Blunt": false,
+                "Arkhe": 0.0,
+                "HTime": 0.0,
+                "HScale": 0.0,
+                "BeHalt": false,
+                "CanInfuse": false,
+                "StrikeType": "Default",
+                "AttackType": "Range",
+                "RetreatType": "ByAttacker"
+            },
+            {
+                "Skill": "Q Normal ATK 1",
+                "Shape": {
+                    "Type": "Single",
+                    "Size": []
+                },
+                "AtkTag": "Charged ATK",
+                "AttTag": "Q Group",
+                "AttGrp": "2.5s / 3 hits",
+                "Element": "Elec",
+                "GU": 1.0,
+                "Poise": 18.879,
+                "ForceType": 1,
+                "Force": [
+                    200.0,
+                    0.0
+                ],
+                "Blunt": false,
+                "Arkhe": 0.0,
+                "HTime": 0.0,
+                "HScale": 0.0,
+                "BeHalt": false,
+                "CanInfuse": false,
+                "StrikeType": "Default",
+                "AttackType": "Melee",
+                "RetreatType": "ByAttacker"
+            },
+            {
+                "Skill": "Q Normal ATK 2-1",
+                "Shape": {
+                    "Type": "Single",
+                    "Size": []
+                },
+                "AtkTag": "Charged ATK",
+                "AttTag": "Q Group",
+                "AttGrp": "2.5s / 3 hits",
+                "Element": "Elec",
+                "GU": 1.0,
+                "Poise": 8.791,
+                "ForceType": 1,
+                "Force": [
+                    200.0,
+                    0.0
+                ],
+                "Blunt": false,
+                "Arkhe": 0.0,
+                "HTime": 0.0,
+                "HScale": 0.0,
+                "BeHalt": false,
+                "CanInfuse": false,
+                "StrikeType": "Default",
+                "AttackType": "Melee",
+                "RetreatType": "ByAttacker"
+            },
+            {
+                "Skill": "Q Normal ATK 2-2",
+                "Shape": {
+                    "Type": "Single",
+                    "Size": []
+                },
+                "AtkTag": "Charged ATK",
+                "AttTag": "Q Group",
+                "AttGrp": "2.5s / 3 hits",
+                "Element": "Elec",
+                "GU": 1.0,
+                "Poise": 8.791,
+                "ForceType": 1,
+                "Force": [
+                    200.0,
+                    0.0
+                ],
+                "Blunt": false,
+                "Arkhe": 0.0,
+                "HTime": 0.0,
+                "HScale": 0.0,
+                "BeHalt": false,
+                "CanInfuse": false,
+                "StrikeType": "Default",
+                "AttackType": "Melee",
+                "RetreatType": "ByAttacker"
+            },
+            {
+                "Skill": "Q Normal ATK 3",
+                "Shape": {
+                    "Type": "Single",
+                    "Size": []
+                },
+                "AtkTag": "Charged ATK",
+                "AttTag": "Q Group",
+                "AttGrp": "2.5s / 3 hits",
+                "Element": "Elec",
+                "GU": 1.0,
+                "Poise": 25.809,
+                "ForceType": 1,
+                "Force": [
+                    200.0,
+                    0.0
+                ],
+                "Blunt": false,
+                "Arkhe": 0.0,
+                "HTime": 0.0,
+                "HScale": 0.0,
+                "BeHalt": false,
+                "CanInfuse": false,
+                "StrikeType": "Default",
+                "AttackType": "Melee",
+                "RetreatType": "ByAttacker"
+            },
+            {
+                "Skill": "Normal ATK 1",
+                "Shape": {
+                    "Type": "Cuboid",
+                    "Size": [
+                        1.0,
+                        0.1,
+                        0.1
+                    ]
+                },
+                "AtkTag": "Normal ATK 1",
+                "AttTag": "",
+                "AttGrp": "Independent",
+                "Element": "Phys",
+                "GU": 4.0,
+                "Poise": 18.879,
+                "ForceType": 0,
+                "Force": [
+                    0.0,
+                    0.0
+                ],
+                "Blunt": false,
+                "Arkhe": 0.0,
+                "HTime": 0.0,
+                "HScale": 0.0,
+                "BeHalt": false,
+                "CanInfuse": false,
+                "StrikeType": "Pierce",
+                "AttackType": "Default",
+                "RetreatType": "ByAttacker"
+            },
+            {
+                "Skill": "Normal ATK 2-1",
+                "Shape": {
+                    "Type": "Cuboid",
+                    "Size": [
+                        1.0,
+                        0.1,
+                        0.1
+                    ]
+                },
+                "AtkTag": "Normal ATK 2",
+                "AttTag": "",
+                "AttGrp": "Independent",
+                "Element": "Phys",
+                "GU": 4.0,
+                "Poise": 8.791,
+                "ForceType": 0,
+                "Force": [
+                    0.0,
+                    0.0
+                ],
+                "Blunt": false,
+                "Arkhe": 0.0,
+                "HTime": 0.0,
+                "HScale": 0.0,
+                "BeHalt": false,
+                "CanInfuse": false,
+                "StrikeType": "Pierce",
+                "AttackType": "Default",
+                "RetreatType": "ByAttacker"
+            },
+            {
+                "Skill": "Normal ATK 2-2",
+                "Shape": {
+                    "Type": "Cuboid",
+                    "Size": [
+                        1.0,
+                        0.1,
+                        0.1
+                    ]
+                },
+                "AtkTag": "Normal ATK 2",
+                "AttTag": "",
+                "AttGrp": "Independent",
+                "Element": "Phys",
+                "GU": 4.0,
+                "Poise": 8.791,
+                "ForceType": 0,
+                "Force": [
+                    0.0,
+                    0.0
+                ],
+                "Blunt": false,
+                "Arkhe": 0.0,
+                "HTime": 0.0,
+                "HScale": 0.0,
+                "BeHalt": false,
+                "CanInfuse": false,
+                "StrikeType": "Pierce",
+                "AttackType": "Default",
+                "RetreatType": "ByAttacker"
+            },
+            {
+                "Skill": "Normal ATK 3",
+                "Shape": {
+                    "Type": "Cuboid",
+                    "Size": [
+                        1.0,
+                        0.1,
+                        0.1
+                    ]
+                },
+                "AtkTag": "Normal ATK 3",
+                "AttTag": "",
+                "AttGrp": "Independent",
+                "Element": "Phys",
+                "GU": 4.0,
+                "Poise": 25.809,
+                "ForceType": 0,
+                "Force": [
+                    0.0,
+                    0.0
+                ],
+                "Blunt": false,
+                "Arkhe": 0.0,
+                "HTime": 0.0,
+                "HScale": 0.0,
+                "BeHalt": false,
+                "CanInfuse": false,
+                "StrikeType": "Pierce",
+                "AttackType": "Default",
+                "RetreatType": "ByAttacker"
+            },
+            {
+                "Skill": "Aimed Shot",
+                "Shape": {
+                    "Type": "Cuboid",
+                    "Size": [
+                        1.0,
+                        0.1,
+                        0.1
+                    ]
+                },
+                "AtkTag": "Charged ATK",
+                "AttTag": "",
+                "AttGrp": "Independent",
+                "Element": "Phys",
+                "GU": 4.0,
+                "Poise": 10.0,
+                "ForceType": 1,
+                "Force": [
+                    200.0,
+                    0.0
+                ],
+                "Blunt": false,
+                "Arkhe": 0.0,
+                "HTime": 0.0,
+                "HScale": 0.0,
+                "BeHalt": false,
+                "CanInfuse": false,
+                "StrikeType": "Pierce",
+                "AttackType": "Default",
+                "RetreatType": "ByAttacker"
+            },
+            {
+                "Skill": "Aimed Charge I",
+                "Shape": {
+                    "Type": "Cuboid",
+                    "Size": [
+                        1.0,
+                        0.1,
+                        0.1
+                    ]
+                },
+                "AtkTag": "Charged ATK",
+                "AttTag": "",
+                "AttGrp": "Independent",
+                "Element": "Elec",
+                "GU": 1.0,
+                "Poise": 20.0,
+                "ForceType": 1,
+                "Force": [
+                    200.0,
+                    0.0
+                ],
+                "Blunt": false,
+                "Arkhe": 0.0,
+                "HTime": 0.0,
+                "HScale": 0.0,
+                "BeHalt": false,
+                "CanInfuse": false,
+                "StrikeType": "Pierce",
+                "AttackType": "Default",
+                "RetreatType": "ByAttacker"
+            },
+            {
+                "Skill": "Plunging",
+                "Shape": {
+                    "Type": "Sphere",
+                    "Size": [
+                        1.0
+                    ]
+                },
+                "AtkTag": "Plunge ATK",
+                "AttTag": "",
+                "AttGrp": "Independent",
+                "Element": "Phys",
+                "GU": 0.0,
+                "Poise": 10.0,
+                "ForceType": 1,
+                "Force": [
+                    200.0,
+                    0.0
+                ],
+                "Blunt": false,
+                "Arkhe": 0.0,
+                "HTime": 0.0,
+                "HScale": 0.0,
+                "BeHalt": false,
+                "CanInfuse": false,
+                "StrikeType": "Pierce",
+                "AttackType": "Melee",
+                "RetreatType": "ByAttacker"
+            },
+            {
+                "Skill": "Low Plunge",
+                "Shape": {
+                    "Type": "Cylinder",
+                    "Size": [
+                        3.0,
+                        2.0
+                    ]
+                },
+                "AtkTag": "Plunge ATK",
+                "AttTag": "",
+                "AttGrp": "Independent",
+                "Element": "Phys",
+                "GU": 1.0,
+                "Poise": 50.0,
+                "ForceType": 1,
+                "Force": [
+                    200.0,
+                    0.0
+                ],
+                "Blunt": false,
+                "Arkhe": 0.0,
+                "HTime": 0.0,
+                "HScale": 0.0,
+                "BeHalt": false,
+                "CanInfuse": false,
+                "StrikeType": "Pierce",
+                "AttackType": "Melee",
+                "RetreatType": "ByAttacker"
+            },
+            {
+                "Skill": "High Plunge",
+                "Shape": {
+                    "Type": "Cylinder",
+                    "Size": [
+                        3.5,
+                        2.0
+                    ]
+                },
+                "AtkTag": "Plunge ATK",
+                "AttTag": "",
+                "AttGrp": "Independent",
+                "Element": "Phys",
+                "GU": 1.0,
+                "Poise": 100.0,
+                "ForceType": 2,
+                "Force": [
+                    200.0,
+                    0.0
+                ],
+                "Blunt": false,
+                "Arkhe": 0.0,
+                "HTime": 0.0,
+                "HScale": 0.0,
+                "BeHalt": false,
+                "CanInfuse": false,
+                "StrikeType": "Pierce",
+                "AttackType": "Melee",
+                "RetreatType": "ByAttacker"
+            }
+        ]
+    }
 }

@@ -1,7 +1,31 @@
 // Auto Generated
 
 var _AvatarDataConfig_ = {
-    "Sethos": {}
+    "Sethos": {
+        "BallList": [
+            {
+                "When": "元素战技开启",
+                "DropArray": [
+                    {
+                        "Num": 2,
+                        "Chance": 1
+                    }
+                ]
+            },
+            {
+                "When": "冷却时间",
+                "CD": 0.5
+            }
+        ],
+        "EndureList": [
+            {
+                "Skill": "元素战技动作期间",
+                "Endure": 0.6
+            }
+        ],
+        "WindZoneList": [],
+        "OtherDataList": []
+    }
 }
 
 var _AvatarSkillPConfig_ = {
@@ -784,5 +808,447 @@ var _AvatarSkillPConfig_ = {
 }
 
 var _AvatarAttackConfig_ = {
-    "Sethos": {}
+    "Sethos": {
+        "AttackList": [
+            {
+                "Skill": "元素战技",
+                "Shape": {
+                    "Type": "Sphere",
+                    "Size": [
+                        4.5
+                    ]
+                },
+                "AtkTag": "元素战技",
+                "AttTag": "",
+                "AttGrp": "独立",
+                "Element": "Elec",
+                "GU": 1.0,
+                "Poise": 50.0,
+                "ForceType": 2,
+                "Force": [
+                    800.0,
+                    0.0
+                ],
+                "Blunt": false,
+                "Arkhe": 0.0,
+                "HTime": 0.0,
+                "HScale": 0.0,
+                "BeHalt": false,
+                "CanInfuse": false,
+                "StrikeType": "Default",
+                "AttackType": "Melee",
+                "RetreatType": "ByAttacker"
+            },
+            {
+                "Skill": "贯影箭",
+                "Shape": {
+                    "Type": "Single",
+                    "Size": []
+                },
+                "AtkTag": "重击",
+                "AttTag": "",
+                "AttGrp": "独立",
+                "Element": "Elec",
+                "GU": 2.0,
+                "Poise": 150.0,
+                "ForceType": 1,
+                "Force": [
+                    200.0,
+                    0.0
+                ],
+                "Blunt": false,
+                "Arkhe": 0.0,
+                "HTime": 0.0,
+                "HScale": 0.0,
+                "BeHalt": false,
+                "CanInfuse": false,
+                "StrikeType": "Default",
+                "AttackType": "Range",
+                "RetreatType": "ByAttacker"
+            },
+            {
+                "Skill": "大招 普攻1",
+                "Shape": {
+                    "Type": "Single",
+                    "Size": []
+                },
+                "AtkTag": "重击",
+                "AttTag": "大招组",
+                "AttGrp": "2.5s / 3次",
+                "Element": "Elec",
+                "GU": 1.0,
+                "Poise": 18.879,
+                "ForceType": 1,
+                "Force": [
+                    200.0,
+                    0.0
+                ],
+                "Blunt": false,
+                "Arkhe": 0.0,
+                "HTime": 0.0,
+                "HScale": 0.0,
+                "BeHalt": false,
+                "CanInfuse": false,
+                "StrikeType": "Default",
+                "AttackType": "Melee",
+                "RetreatType": "ByAttacker"
+            },
+            {
+                "Skill": "大招 普攻2-1",
+                "Shape": {
+                    "Type": "Single",
+                    "Size": []
+                },
+                "AtkTag": "重击",
+                "AttTag": "大招组",
+                "AttGrp": "2.5s / 3次",
+                "Element": "Elec",
+                "GU": 1.0,
+                "Poise": 8.791,
+                "ForceType": 1,
+                "Force": [
+                    200.0,
+                    0.0
+                ],
+                "Blunt": false,
+                "Arkhe": 0.0,
+                "HTime": 0.0,
+                "HScale": 0.0,
+                "BeHalt": false,
+                "CanInfuse": false,
+                "StrikeType": "Default",
+                "AttackType": "Melee",
+                "RetreatType": "ByAttacker"
+            },
+            {
+                "Skill": "大招 普攻2-2",
+                "Shape": {
+                    "Type": "Single",
+                    "Size": []
+                },
+                "AtkTag": "重击",
+                "AttTag": "大招组",
+                "AttGrp": "2.5s / 3次",
+                "Element": "Elec",
+                "GU": 1.0,
+                "Poise": 8.791,
+                "ForceType": 1,
+                "Force": [
+                    200.0,
+                    0.0
+                ],
+                "Blunt": false,
+                "Arkhe": 0.0,
+                "HTime": 0.0,
+                "HScale": 0.0,
+                "BeHalt": false,
+                "CanInfuse": false,
+                "StrikeType": "Default",
+                "AttackType": "Melee",
+                "RetreatType": "ByAttacker"
+            },
+            {
+                "Skill": "大招 普攻3",
+                "Shape": {
+                    "Type": "Single",
+                    "Size": []
+                },
+                "AtkTag": "重击",
+                "AttTag": "大招组",
+                "AttGrp": "2.5s / 3次",
+                "Element": "Elec",
+                "GU": 1.0,
+                "Poise": 25.809,
+                "ForceType": 1,
+                "Force": [
+                    200.0,
+                    0.0
+                ],
+                "Blunt": false,
+                "Arkhe": 0.0,
+                "HTime": 0.0,
+                "HScale": 0.0,
+                "BeHalt": false,
+                "CanInfuse": false,
+                "StrikeType": "Default",
+                "AttackType": "Melee",
+                "RetreatType": "ByAttacker"
+            },
+            {
+                "Skill": "普通攻击1",
+                "Shape": {
+                    "Type": "Cuboid",
+                    "Size": [
+                        1.0,
+                        0.1,
+                        0.1
+                    ]
+                },
+                "AtkTag": "普通攻击1",
+                "AttTag": "",
+                "AttGrp": "独立",
+                "Element": "Phys",
+                "GU": 4.0,
+                "Poise": 18.879,
+                "ForceType": 0,
+                "Force": [
+                    0.0,
+                    0.0
+                ],
+                "Blunt": false,
+                "Arkhe": 0.0,
+                "HTime": 0.0,
+                "HScale": 0.0,
+                "BeHalt": false,
+                "CanInfuse": false,
+                "StrikeType": "Pierce",
+                "AttackType": "Default",
+                "RetreatType": "ByAttacker"
+            },
+            {
+                "Skill": "普通攻击2-1",
+                "Shape": {
+                    "Type": "Cuboid",
+                    "Size": [
+                        1.0,
+                        0.1,
+                        0.1
+                    ]
+                },
+                "AtkTag": "普通攻击2",
+                "AttTag": "",
+                "AttGrp": "独立",
+                "Element": "Phys",
+                "GU": 4.0,
+                "Poise": 8.791,
+                "ForceType": 0,
+                "Force": [
+                    0.0,
+                    0.0
+                ],
+                "Blunt": false,
+                "Arkhe": 0.0,
+                "HTime": 0.0,
+                "HScale": 0.0,
+                "BeHalt": false,
+                "CanInfuse": false,
+                "StrikeType": "Pierce",
+                "AttackType": "Default",
+                "RetreatType": "ByAttacker"
+            },
+            {
+                "Skill": "普通攻击2-2",
+                "Shape": {
+                    "Type": "Cuboid",
+                    "Size": [
+                        1.0,
+                        0.1,
+                        0.1
+                    ]
+                },
+                "AtkTag": "普通攻击2",
+                "AttTag": "",
+                "AttGrp": "独立",
+                "Element": "Phys",
+                "GU": 4.0,
+                "Poise": 8.791,
+                "ForceType": 0,
+                "Force": [
+                    0.0,
+                    0.0
+                ],
+                "Blunt": false,
+                "Arkhe": 0.0,
+                "HTime": 0.0,
+                "HScale": 0.0,
+                "BeHalt": false,
+                "CanInfuse": false,
+                "StrikeType": "Pierce",
+                "AttackType": "Default",
+                "RetreatType": "ByAttacker"
+            },
+            {
+                "Skill": "普通攻击3",
+                "Shape": {
+                    "Type": "Cuboid",
+                    "Size": [
+                        1.0,
+                        0.1,
+                        0.1
+                    ]
+                },
+                "AtkTag": "普通攻击3",
+                "AttTag": "",
+                "AttGrp": "独立",
+                "Element": "Phys",
+                "GU": 4.0,
+                "Poise": 25.809,
+                "ForceType": 0,
+                "Force": [
+                    0.0,
+                    0.0
+                ],
+                "Blunt": false,
+                "Arkhe": 0.0,
+                "HTime": 0.0,
+                "HScale": 0.0,
+                "BeHalt": false,
+                "CanInfuse": false,
+                "StrikeType": "Pierce",
+                "AttackType": "Default",
+                "RetreatType": "ByAttacker"
+            },
+            {
+                "Skill": "瞄准射击",
+                "Shape": {
+                    "Type": "Cuboid",
+                    "Size": [
+                        1.0,
+                        0.1,
+                        0.1
+                    ]
+                },
+                "AtkTag": "重击",
+                "AttTag": "",
+                "AttGrp": "独立",
+                "Element": "Phys",
+                "GU": 4.0,
+                "Poise": 10.0,
+                "ForceType": 1,
+                "Force": [
+                    200.0,
+                    0.0
+                ],
+                "Blunt": false,
+                "Arkhe": 0.0,
+                "HTime": 0.0,
+                "HScale": 0.0,
+                "BeHalt": false,
+                "CanInfuse": false,
+                "StrikeType": "Pierce",
+                "AttackType": "Default",
+                "RetreatType": "ByAttacker"
+            },
+            {
+                "Skill": "蓄力一段射击",
+                "Shape": {
+                    "Type": "Cuboid",
+                    "Size": [
+                        1.0,
+                        0.1,
+                        0.1
+                    ]
+                },
+                "AtkTag": "重击",
+                "AttTag": "",
+                "AttGrp": "独立",
+                "Element": "Elec",
+                "GU": 1.0,
+                "Poise": 20.0,
+                "ForceType": 1,
+                "Force": [
+                    200.0,
+                    0.0
+                ],
+                "Blunt": false,
+                "Arkhe": 0.0,
+                "HTime": 0.0,
+                "HScale": 0.0,
+                "BeHalt": false,
+                "CanInfuse": false,
+                "StrikeType": "Pierce",
+                "AttackType": "Default",
+                "RetreatType": "ByAttacker"
+            },
+            {
+                "Skill": "下坠期间",
+                "Shape": {
+                    "Type": "Sphere",
+                    "Size": [
+                        1.0
+                    ]
+                },
+                "AtkTag": "下落攻击",
+                "AttTag": "",
+                "AttGrp": "独立",
+                "Element": "Phys",
+                "GU": 0.0,
+                "Poise": 10.0,
+                "ForceType": 1,
+                "Force": [
+                    200.0,
+                    0.0
+                ],
+                "Blunt": false,
+                "Arkhe": 0.0,
+                "HTime": 0.0,
+                "HScale": 0.0,
+                "BeHalt": false,
+                "CanInfuse": false,
+                "StrikeType": "Pierce",
+                "AttackType": "Melee",
+                "RetreatType": "ByAttacker"
+            },
+            {
+                "Skill": "低空下坠",
+                "Shape": {
+                    "Type": "Cylinder",
+                    "Size": [
+                        3.0,
+                        2.0
+                    ]
+                },
+                "AtkTag": "下落攻击",
+                "AttTag": "",
+                "AttGrp": "独立",
+                "Element": "Phys",
+                "GU": 1.0,
+                "Poise": 50.0,
+                "ForceType": 1,
+                "Force": [
+                    200.0,
+                    0.0
+                ],
+                "Blunt": false,
+                "Arkhe": 0.0,
+                "HTime": 0.0,
+                "HScale": 0.0,
+                "BeHalt": false,
+                "CanInfuse": false,
+                "StrikeType": "Pierce",
+                "AttackType": "Melee",
+                "RetreatType": "ByAttacker"
+            },
+            {
+                "Skill": "高空下坠",
+                "Shape": {
+                    "Type": "Cylinder",
+                    "Size": [
+                        3.5,
+                        2.0
+                    ]
+                },
+                "AtkTag": "下落攻击",
+                "AttTag": "",
+                "AttGrp": "独立",
+                "Element": "Phys",
+                "GU": 1.0,
+                "Poise": 100.0,
+                "ForceType": 2,
+                "Force": [
+                    200.0,
+                    0.0
+                ],
+                "Blunt": false,
+                "Arkhe": 0.0,
+                "HTime": 0.0,
+                "HScale": 0.0,
+                "BeHalt": false,
+                "CanInfuse": false,
+                "StrikeType": "Pierce",
+                "AttackType": "Melee",
+                "RetreatType": "ByAttacker"
+            }
+        ]
+    }
 }

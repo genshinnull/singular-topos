@@ -1,7 +1,23 @@
 // Auto Generated
 
 var _AvatarDataConfig_ = {
-    "Sigewinne": {}
+    "Sigewinne": {
+        "BallList": [],
+        "EndureList": [],
+        "WindZoneList": [
+            {
+                "Skill": "Burst Casting Push",
+                "Target": "Monsters and the Grass, weight ≤ 250",
+                "Duration": 2.0,
+                "Radius": 3.0,
+                "Inner": 0.0,
+                "Strength": -3.0,
+                "Attenuation": 2.0,
+                "Reverse": false
+            }
+        ],
+        "OtherDataList": []
+    }
 }
 
 var _AvatarSkillPConfig_ = {

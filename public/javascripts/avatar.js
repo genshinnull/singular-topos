@@ -2422,6 +2422,24 @@ $(function () {
                                                             },
                                                             {
                                                                 td: function (p) {
+                                                                    var a = computer_.AvatarForceConfig[p.data.ForceType][lang]
+                                                                    if (a == "None" || a == "无") { a = "" }
+                                                                    return a
+                                                                }
+                                                            },
+                                                            {
+                                                                td: `[[RetreatType]]`
+                                                            },
+                                                            {
+                                                                td: function (p) {
+                                                                    a = "(" + p.data.Force[0] + ", " + p.data.Force[1] + ")"
+                                                                    if (a == "(0, 0)") { a = "" }
+                                                                    return a
+                                                                },
+                                                                class: 'attack_center'
+                                                            },
+                                                            {
+                                                                td: function (p) {
                                                                     if (p.data.Blunt) {
                                                                         return "✔"
                                                                     }
@@ -2431,21 +2449,6 @@ $(function () {
                                                             },
                                                             {
                                                                 td: `[[Poise]]`,
-                                                                class: 'attack_center'
-                                                            },
-                                                            {
-                                                                td: function (p) {
-                                                                    var a = computer_.AvatarForceConfig[p.data.ForceType][lang]
-                                                                    if (a == "None" || a == "无") { a = "" }
-                                                                    return a
-                                                                }
-                                                            },
-                                                            {
-                                                                td: function (p) {
-                                                                    a = "(" + p.data.Force[0] + ", " + p.data.Force[1] + ")"
-                                                                    if (a == "(0, 0)") { a = "" }
-                                                                    return a
-                                                                },
                                                                 class: 'attack_center'
                                                             },
                                                             {

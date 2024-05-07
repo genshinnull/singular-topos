@@ -592,6 +592,21 @@ var computer_ = {
                 "RU": "ICD"
             },
             {
+                "CH": "冲击",
+                "EN": "Hit Type",
+                "RU": "Hit Type"
+            },
+            {
+                "CH": "冲击方向",
+                "EN": "Hit Direction",
+                "RU": "Hit Direction"
+            },
+            {
+                "CH": "冲击力",
+                "EN": "Hit Force",
+                "RU": "Hit Force"
+            },
+            {
                 "CH": "钝击",
                 "EN": "Blunt",
                 "RU": "Blunt"
@@ -600,16 +615,6 @@ var computer_ = {
                 "CH": "削韧",
                 "EN": "Poise DMG",
                 "RU": "Poise DMG"
-            },
-            {
-                "CH": "冲击",
-                "EN": "Hit Type",
-                "RU": "Hit Type"
-            },
-            {
-                "CH": "冲击力",
-                "EN": "Hit Force",
-                "RU": "Hit Force"
             },
             {
                 "CH": "始基力",

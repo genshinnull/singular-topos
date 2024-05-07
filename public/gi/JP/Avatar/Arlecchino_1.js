@@ -14,24 +14,35 @@ var _AvatarDataConfig_ = {
             },
             {
                 "When": "CD",
-                "CD": 0.5
+                "CD": 1.5
             }
         ],
         "EndureList": [
             {
-                "Skill": "Elemental Skill Motion",
+                "Skill": "C1 Red Death NA/CA",
                 "Endure": 0
             },
             {
                 "Skill": "Elemental Skill Motion",
+                "Endure": 0
+            },
+            {
+                "Skill": "Special Charged ATK Motion",
                 "Endure": 0.2
-            },
-            {
-                "Skill": "Red Death NA/CA",
-                "Endure": 0
             }
         ],
-        "WindZoneList": [],
+        "WindZoneList": [
+            {
+                "Skill": "Burst Casting Push",
+                "Target": "Monsters and the Grass, weight ≤ 250",
+                "Duration": 0,
+                "Radius": 3.0,
+                "Inner": 0.0,
+                "Strength": -3.0,
+                "Attenuation": 2.0,
+                "Reverse": false
+            }
+        ],
         "OtherDataList": [
             "Elemental Skill's DoT (Blood-Debt Directive) does not generate particles.",
             "Constellation 2's Balemoon Bloodfire applies 1GU Pyro <b>independently</b>, but <b>does not count as Normal ATK, Charged ATK, Plunge ATK, Elemental Skill or Elemental Burst DMG</b>, and thus cannot generate particles and does not take boosts given to a certain skill type (e.g. Elemental Skill DMG Bonus).",

@@ -14,10 +14,14 @@ var _AvatarDataConfig_ = {
             },
             {
                 "When": "冷却时间",
-                "CD": 0.5
+                "CD": 1.5
             }
         ],
         "EndureList": [
+            {
+                "Skill": "一命 红死之宴 普通攻击/重击",
+                "Endure": 0
+            },
             {
                 "Skill": "元素战技动作期间",
                 "Endure": 0
@@ -25,13 +29,20 @@ var _AvatarDataConfig_ = {
             {
                 "Skill": "特殊重击期间",
                 "Endure": 0.2
-            },
-            {
-                "Skill": "红死之宴 普通攻击/重击",
-                "Endure": 0
             }
         ],
-        "WindZoneList": [],
+        "WindZoneList": [
+            {
+                "Skill": "元素爆发动画气场",
+                "Target": "怪物和草地，重量≤250",
+                "Duration": 0,
+                "Radius": 3.0,
+                "Inner": 0.0,
+                "Strength": -3.0,
+                "Attenuation": 2.0,
+                "Reverse": false
+            }
+        ],
         "OtherDataList": [
             "元素战技的持续伤害（血偿勒令），不能触发产球。",
             "2 命的厄月血火（900% 倍率）是1元素量<b>独立附着</b>，但<b>不属于元素战技、元素爆发、普通攻击、重击、下落攻击伤害</b>，无法产生元素微粒，也无法享受任何基于技能类型的加成。",

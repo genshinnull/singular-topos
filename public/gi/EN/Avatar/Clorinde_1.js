@@ -1,7 +1,12 @@
 // Auto Generated
 
 var _AvatarDataConfig_ = {
-    "Clorinde": {}
+    "Clorinde": {
+        "BallList": [],
+        "EndureList": [],
+        "WindZoneList": [],
+        "OtherDataList": []
+    }
 }
 
 var _AvatarSkillPConfig_ = {
