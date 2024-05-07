@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "120901": {
         "Pre": {
-            "Name": "서늘한 칼끝",
+            "Name": "Frost Thorn",
             "MaxLevel": 9,
-            "Type": "일반 공격",
-            "Tag": "단일 공격",
-            "Desc": "지정된 단일 적에게 연경 공격력 @<b>#1[p]</b>#만큼의 얼음 속성 피해를 준다",
+            "Type": "Basic ATK",
+            "Tag": "Single Target",
+            "Desc": "Deals Ice DMG equal to @<b>#1[p]</b># of Yanqing's ATK to a single enemy.",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "120902": {
         "Pre": {
-            "Name": "삼척추수",
+            "Name": "Darting Ironthorn",
             "MaxLevel": 15,
-            "Type": "전투 스킬",
-            "Tag": "단일 공격",
-            "Desc": "지정된 단일 적에게 연경 공격력 @<b>#1[p]</b>#만큼의 얼음 속성 피해를 준다. 이때 연경에게 [신검합일] 효과를 부여한다. 지속 시간: 1턴",
+            "Type": "Skill",
+            "Tag": "Single Target",
+            "Desc": "Deals Ice DMG equal to @<b>#1[p]</b># of Yanqing's ATK to a single enemy and activates Soulsteel Sync for 1 turn.",
             "Params": [
                 [
                     1.1
@@ -115,11 +115,11 @@ var _avatarskill_ = {
     },
     "120903": {
         "Pre": {
-            "Name": "비바람을 가르는 제비",
+            "Name": "Amidst the Raining Bliss",
             "MaxLevel": 15,
-            "Type": "필살기",
-            "Tag": "단일 공격",
-            "Desc": "자신의 치명타 확률이 <b>#1[p]</b> 증가하고 만일 연경이 [신검합일] 효과를 가지고 있다면 치명타 피해가 추가로 @<b>#2[p]</b># 증가한다. <u>버프 효과</u>는 1턴 동안 지속된다. 이후 지정된 단일 적에게 연경 공격력 @<b>#3[p]</b>#만큼의 얼음 속성 피해를 준다<br><br>@<b>버프 효과</b>#<br>전투에 버프 효과가 있는 모든 지속 상태. 특별 안내가 없다면 해제 가능하다",
+            "Type": "Ultimate",
+            "Tag": "Single Target",
+            "Desc": "Increases Yanqing's CRIT Rate by <b>#1[p]</b>. When Soulsteel Sync is active, increases Yanqing's CRIT DMG by an extra @<b>#2[p]</b>#. This <u>buff</u> lasts for one turn. Afterwards, deals Ice DMG equal to @<b>#3[p]</b># of Yanqing's ATK to a single enemy.<br><br>@<b>Buff</b>#<br>Can buff combat ability for a period of time, which can be dispelled unless otherwise specified.",
             "Params": [
                 [
                     0.6,
@@ -199,7 +199,6 @@ var _avatarskill_ = {
             ],
             "BP": 0,
             "SPAdd": 5.0,
-            "SPNeed": 140.0,
             "AttackType": "Ultra",
             "Stance": [
                 3.0,
@@ -211,11 +210,11 @@ var _avatarskill_ = {
     },
     "120904": {
         "Pre": {
-            "Name": "호검여영(呼劍如影)",
+            "Name": "One With the Sword",
             "MaxLevel": 15,
-            "Type": "특성",
-            "Tag": "단일 공격",
-            "Desc": "연경이 [신검합일] 상태일 경우 피격될 확률이 감소하고 자신의 치명타 확률이 @<b>#1[p]</b>#, 치명타 피해가 @<b>#2[p]</b># 증가한다. 적에게 공격을 발동한 후, @<b>#3[p]</b>#의 <u>고정 확률</u>로 <u>추가 공격</u>을 발동해 연경 공격력 @<b>#4[p]</b>#만큼의 얼음 속성 피해를 주고 <b>#6[p]</b>의 <u>기본 확률</u>로 1턴 동안 대상을 빙결 상태에 빠트린다.<br>빙결 상태인 적은 행동할 수 없으며, 턴이 시작될 때마다 연경 공격력 @<b>#5[p]</b>#만큼의 얼음 속성 <u>추가 피해</u>를 받는다.<br>연경이 피해를 받으면 [신검합일] 효과는 소멸된다<br><br>@<b>추가 공격</b>#<br>조건을 만족하면 자동으로 발동되는 효과. 목표에게 추가로 공격을 1회 발동한다<br><br>@<b>추가 피해</b>#<br>피격자에게 추가로 1회 피해를 가한다. 이번 피해는 1회 공격을 가한 것으로 간주하지 않는다",
+            "Type": "Talent",
+            "Tag": "Single Target",
+            "Desc": "When Soulsteel Sync is active, Yanqing is less likely to be attacked by enemies. Yanqing's CRIT Rate increases by @<b>#1[p]</b># and his CRIT DMG increases by @<b>#2[p]</b>#. After Yanqing attacks an enemy, there is a @<b>#3[p]</b># <u>fixed chance</u> to perform a <u>follow-up attack</u>, dealing Ice DMG equal to @<b>#4[p]</b># of Yanqing's ATK to the enemy, which has a <b>#6[p]</b> <u>base chance</u> to Freeze the enemy for 1 turn.<br>The Frozen target cannot take action and receives <u>Additional</u> Ice DMG equal to @<b>#5[p]</b># of Yanqing's ATK at the beginning of each turn.<br>When Yanqing receives DMG, the Soulsteel Sync effect will disappear.<br><br>@<b>Follow-Up Attack</b>#<br>Unleashes an extra attack on the target. This effect is triggered automatically when requirements are met.<br><br>@<b>Additional DMG</b>#<br>Causes the target being hit to take extra DMG, which is not considered an attack.",
             "Params": [
                 [
                     0.15,
@@ -350,11 +349,11 @@ var _avatarskill_ = {
     },
     "120906": {
         "Pre": {
-            "Name": "공격",
+            "Name": "Attack",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "적을 공격하며, 전투 진입 후 적에게 대응하는 속성의 강인성을 소모시킨다",
+            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
             "Params": [
                 []
             ],
@@ -371,11 +370,11 @@ var _avatarskill_ = {
     },
     "120907": {
         "Pre": {
-            "Name": "어검의 비결",
+            "Name": "The One True Sword",
             "MaxLevel": 1,
-            "Type": "비술",
-            "Tag": "강화",
-            "Desc": "비술 발동 후 다음 전투 시작 시 연경은 현재 HP 백분율이 <b>#1[p]</b> 이상인 적에게 가하는 피해가 <b>#2[p]</b> 증가한다. 지속 시간: <b>#3[f]</b>턴",
+            "Type": "Technique",
+            "Tag": "Enhance",
+            "Desc": "After using his Technique, at the start of the next battle, Yanqing deals <b>#2[p]</b> more DMG for <b>#3[f]</b> turn(s) to enemies whose current HP is <b>#1[p]</b> or higher.",
             "Params": [
                 [
                     0.5,
@@ -405,18 +404,18 @@ var _avatarskilltree_ = {
                 "HPAddedRatio": 0.1
             },
             "Tree1": {
-                "Name": "서슬 퍼런 선물",
-                "Desc": "공격 발동 후 얼음 속성 약점을 보유한 적에게 연경 공격력 <b><color style='color:#f29e38'>30.0%</color></b>만큼의 얼음 속성 추가 피해를 가한다",
+                "Name": "Icing on the Kick",
+                "Desc": "When Yanqing attacks, deals Additional Ice DMG equal to <b><color style='color:#f29e38'>30.0%</color></b> of Yanqing's ATK to enemies with Ice Weakness.",
                 "Icon": "SkillIcon_1209_SkillTree1"
             },
             "Tree2": {
-                "Name": "고결",
-                "Desc": "[신검합일] 상태일 경우 효과 저항이 <b><color style='color:#f29e38'>20.0%</color></b> 증가한다",
+                "Name": "Frost Favors the Brave",
+                "Desc": "When Soulsteel Sync is active, Effect RES increases by <b><color style='color:#f29e38'>20.0%</color></b>.",
                 "Icon": "SkillIcon_1209_SkillTree2"
             },
             "Tree3": {
-                "Name": "명검",
-                "Desc": "치명타 발동 시 속도가 <b><color style='color:#f29e38'>10.0%</color></b> 증가한다. 지속 시간: <b><color style='color:#f29e38'>2.0</color></b>턴",
+                "Name": "Gentle Blade",
+                "Desc": "When a CRIT Hit is triggered, increases SPD by <b><color style='color:#f29e38'>10.0%</color></b> for <b><color style='color:#f29e38'>2.0</color></b> turn(s).",
                 "Icon": "SkillIcon_1209_SkillTree3"
             }
         }
@@ -427,48 +426,48 @@ var _avatarrank_ = {
     "120901": {
         "Pre": {
             "Rank": 1,
-            "Name": "칼날의 섬광",
-            "Desc": "연경이 적을 공격할 때, 대상이 빙결 상태일 경우 즉시 대상에게 연경 공격력 <b><color style='color:#f29e38'>60.0%</color></b>만큼의 얼음 속성 추가 피해를 준다",
+            "Name": "Svelte Saber",
+            "Desc": "When Yanqing attacks a Frozen enemy, he deals Additional Ice DMG equal to <b><color style='color:#f29e38'>60.0%</color></b> of his ATK.",
             "Icon": "SkillIcon_1209_Rank1"
         }
     },
     "120902": {
         "Pre": {
             "Rank": 2,
-            "Name": "공명",
-            "Desc": "[신검합일] 효과 상태일 경우 에너지 회복효율이 추가로 <b><color style='color:#f29e38'>10.0%</color></b> 증가한다",
+            "Name": "Supine Serenade",
+            "Desc": "When Soulsteel Sync is active, Energy Regeneration Rate increases by an extra <b><color style='color:#f29e38'>10.0%</color></b>.",
             "Icon": "SkillIcon_1209_Rank2"
         }
     },
     "120903": {
         "Pre": {
             "Rank": 3,
-            "Name": "검술의 극의",
-            "Desc": "전투 스킬 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 일반 공격 레벨+1, 최대 Lv.<b><color style='color:#f29e38'>10</color></b>",
+            "Name": "Sword Savant",
+            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
             "Icon": "SkillIcon_1209_BP"
         }
     },
     "120904": {
         "Pre": {
             "Rank": 4,
-            "Name": "서릿발",
-            "Desc": "현재 HP 백분율이 <b><color style='color:#f29e38'>80.0%</color></b> 이상일 경우, 자신의 얼음 속성 저항 관통이 <b><color style='color:#f29e38'>12.0%</color></b> 증가한다",
+            "Name": "Searing Sting",
+            "Desc": "When the current HP percentage is <b><color style='color:#f29e38'>80.0%</color></b> or higher, Ice RES PEN increases by <b><color style='color:#f29e38'>12.0%</color></b>.",
             "Icon": "SkillIcon_1209_Rank4"
         }
     },
     "120905": {
         "Pre": {
             "Rank": 5,
-            "Name": "무골",
-            "Desc": "필살기 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 특성 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>",
+            "Name": "Surging Strife",
+            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
             "Icon": "SkillIcon_1209_Ultra"
         }
     },
     "120906": {
         "Pre": {
             "Rank": 6,
-            "Name": "자유자재",
-            "Desc": "적 처치 시 [신검합일] 또는 필살기 버프 효과를 보유 중일 경우, 해당 버프 효과의 지속 시간이 모두 1턴 연장된다",
+            "Name": "Swift Swoop",
+            "Desc": "If the buffs from Soulsteel Sync or the Ultimate are in effect when an enemy is defeated, the duration of these buffs is extended by 1 turn.",
             "Icon": "SkillIcon_1209_Rank6"
         }
     }

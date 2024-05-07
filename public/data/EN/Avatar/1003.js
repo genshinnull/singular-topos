@@ -199,7 +199,6 @@ var _avatarskill_ = {
             ],
             "BP": 0,
             "SPAdd": 5.0,
-            "SPNeed": 120.0,
             "AttackType": "Ultra",
             "Stance": [
                 0.0,
@@ -315,7 +314,7 @@ var _avatarskill_ = {
             "MaxLevel": 1,
             "Type": "Technique",
             "Tag": "Impair",
-            "Desc": "After using Technique, creates a dimension that lasts for <b>#4[f]</b> second(s). After entering battle with enemies in the dimension, there is a <b>#1[p]</b> <u>base chance</u> to increase Fire DMG taken by enemies by <b>#2[p]</b> for <b>#3[f]</b> turn(s). Only 1 dimension created by allies can exist at the same time.",
+            "Desc": "After using Technique, creates a special dimension that lasts for <b>#4[f]</b> second(s). After entering battle with enemies in the special dimension, there is a <b>#1[p]</b> <u>base chance</u> to increase Fire DMG taken by enemies by <b>#2[p]</b> for <b>#3[f]</b> turn(s). Only 1 dimension created by allies can exist at the same time.",
             "Params": [
                 [
                     1.0,

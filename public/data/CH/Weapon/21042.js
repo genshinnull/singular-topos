@@ -9,7 +9,7 @@ var _weaponskill_ = {
         "Live": {
             "Name": "传承",
             "Desc": [
-                "使装备者的击破特攻提高 <color style='color:#f29e38;'>28.0%</color> / <color style='color:#f29e38;'>35.0%</color> / <color style='color:#f29e38;'>42.0%</color> / <color style='color:#f29e38;'>49.0%</color> / <color style='color:#f29e38;'>56.0%</color> 。当装备者释放终结技时，暴击率提高 <color style='color:#f29e38;'>15.0%</color> / <color style='color:#f29e38;'>18.75%</color> / <color style='color:#f29e38;'>22.5%</color> / <color style='color:#f29e38;'>26.25%</color> / <color style='color:#f29e38;'>30.0%</color> ，持续 <b>2.0</b> 回合。"
+                "使装备者的击破特攻提高 <color style='color:#f29e38;'>28.0%</color> / <color style='color:#f29e38;'>35.0%</color> / <color style='color:#f29e38;'>42.0%</color> / <color style='color:#f29e38;'>49.0%</color> / <color style='color:#f29e38;'>56.0%</color> 。当装备者施放终结技时，暴击率提高 <color style='color:#f29e38;'>15.0%</color> / <color style='color:#f29e38;'>18.75%</color> / <color style='color:#f29e38;'>22.5%</color> / <color style='color:#f29e38;'>26.25%</color> / <color style='color:#f29e38;'>30.0%</color> ，持续 <b>2.0</b> 回合。"
             ]
         }
     }

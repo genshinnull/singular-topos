@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "110601": {
         "Pre": {
-            "Name": "빙점 사격",
+            "Name": "Frost Shot",
             "MaxLevel": 9,
-            "Type": "일반 공격",
-            "Tag": "단일 공격",
-            "Desc": "지정된 단일 적에게 페라 공격력 @<b>#1[p]</b>#만큼의 얼음 속성 피해를 준다",
+            "Type": "Basic ATK",
+            "Tag": "Single Target",
+            "Desc": "Deals Ice DMG equal to @<b>#1[p]</b># of Pela's ATK to a single target enemy.",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "110602": {
         "Pre": {
-            "Name": "저온 방해",
+            "Name": "Frostbite",
             "MaxLevel": 15,
-            "Type": "전투 스킬",
-            "Tag": "단일 공격",
-            "Desc": "지정된 단일 적의 <u>버프 효과</u> <b>#2[f]</b>개를 해제하고, 페라 공격력 @<b>#1[p]</b>#만큼의 얼음 속성 피해를 준다<br><br>@<b>버프 효과</b>#<br>전투에 버프 효과가 있는 모든 지속 상태. 특별 안내가 없다면 해제 가능하다",
+            "Type": "Skill",
+            "Tag": "Single Target",
+            "Desc": "Removes <b>#2[f]</b> <u>buff(s)</u> and deals Ice DMG equal to @<b>#1[p]</b># of Pela's ATK to a single target enemy.<br><br>@<b>Buff</b>#<br>Can buff combat ability for a period of time, which can be dispelled unless otherwise specified.",
             "Params": [
                 [
                     1.05,
@@ -130,11 +130,11 @@ var _avatarskill_ = {
     },
     "110603": {
         "Pre": {
-            "Name": "영역 제압",
+            "Name": "Zone Suppression",
             "MaxLevel": 15,
-            "Type": "필살기",
-            "Tag": "범위 공격",
-            "Desc": "<b>#1[p]</b>의 <u>기본 확률</u>로 각 단일 적을 [분석] 상태에 빠트리는 동시에 모든 적에게 페라 공격력 @<b>#4[p]</b>#만큼의 얼음 속성 피해를 가한다.<br>[분석] 상태의 적은 방어력이 @<b>#2[p]</b># 감소한다. 지속 시간: <b>#3[f]</b>턴",
+            "Type": "Ultimate",
+            "Tag": "AoE",
+            "Desc": "Deals Ice DMG equal to @<b>#4[p]</b># of Pela's ATK to all enemies, with a <b>#1[p]</b> <u>base chance</u> to inflict Exposed on all enemies.<br>When Exposed, enemies' DEF is reduced by @<b>#2[p]</b># for <b>#3[f]</b> turn(s).",
             "Params": [
                 [
                     1.0,
@@ -229,7 +229,6 @@ var _avatarskill_ = {
             ],
             "BP": 0,
             "SPAdd": 5.0,
-            "SPNeed": 110.0,
             "AttackType": "Ultra",
             "Stance": [
                 0.0,
@@ -241,11 +240,11 @@ var _avatarskill_ = {
     },
     "110604": {
         "Pre": {
-            "Name": "데이터 수집",
+            "Name": "Data Collecting",
             "MaxLevel": 15,
-            "Type": "특성",
-            "Tag": "서포트",
-            "Desc": "공격 발동 후 적이 <u>디버프 효과</u> 상태를 보유하면, 페라는 에너지 @<b>#1[f]</b>#pt를 추가로 회복한다. 해당 효과는 공격마다 1회만 발동할 수 있다<br><br>@<b>디버프 효과</b>#<br>전투 중 디버프 효과가 있는 모든 지속 상태는 특별 설명이 없다면 해제할 수 있다",
+            "Type": "Talent",
+            "Tag": "Support",
+            "Desc": "If the enemy is <u>debuffed</u> after Pela's attack, Pela will restore @<b>#1[f]</b># additional Energy. This effect can only be triggered 1 time per attack.<br><br>@<b>Debuff</b>#<br>Debuffs are negative status effects that render units weaker. Unless otherwise specified, debuffs can be dispelled.",
             "Params": [
                 [
                     5.0
@@ -305,11 +304,11 @@ var _avatarskill_ = {
     },
     "110606": {
         "Pre": {
-            "Name": "공격",
+            "Name": "Attack",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "적을 공격하며, 전투 진입 후 적에게 대응하는 속성의 강인성을 소모시킨다",
+            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
             "Params": [
                 []
             ],
@@ -326,11 +325,11 @@ var _avatarskill_ = {
     },
     "110607": {
         "Pre": {
-            "Name": "기선 제압",
+            "Name": "Preemptive Strike",
             "MaxLevel": 1,
-            "Type": "비술",
+            "Type": "Technique",
             "Tag": "",
-            "Desc": "적을 바로 공격하며, 전투 진입 후 임의의 단일 적에게 페라 공격력 <b>#4[p]</b>만큼의 얼음 속성 피해를 준다. 동시에 <b>#1[p]</b>의 <u>기본 확률</u>로 각 단일 적의 방어력이 <b>#2[p]</b> 감소한다. 지속 시간: <b>#3[f]</b>턴",
+            "Desc": "Immediately attacks the enemy. Upon entering battle, Pela deals Ice DMG equal to <b>#4[p]</b> of her ATK to a random enemy, with a <b>#1[p]</b> <u>base chance</u> of lowering the DEF of all enemies by <b>#2[p]</b> for <b>#3[f]</b> turn(s).",
             "Params": [
                 [
                     1.0,
@@ -361,18 +360,18 @@ var _avatarskilltree_ = {
                 "StatusProbabilityBase": 0.1
             },
             "Tree1": {
-                "Name": "통격",
-                "Desc": "디버프 효과를 보유한 적에게 가하는 피해가 <b><color style='color:#f29e38'>20.0%</color></b> 증가한다",
+                "Name": "Bash",
+                "Desc": "Deals <b><color style='color:#f29e38'>20.0%</color></b> more DMG to debuffed enemies.",
                 "Icon": "SkillIcon_1106_SkillTree1"
             },
             "Tree2": {
-                "Name": "비책",
-                "Desc": "페라가 필드에 있으면 모든 아군의 효과 명중이 <b><color style='color:#f29e38'>10.0%</color></b> 증가한다",
+                "Name": "The Secret Strategy",
+                "Desc": "When Pela is on the battlefield, all allies' Effect Hit Rate increases by <b><color style='color:#f29e38'>10.0%</color></b>.",
                 "Icon": "SkillIcon_1106_SkillTree2"
             },
             "Tree3": {
-                "Name": "추격 토벌",
-                "Desc": "전투 스킬 발동으로 버프 효과를 해제할 시 다음 공격으로 가하는 피해가 <b><color style='color:#f29e38'>20.0%</color></b> 증가한다",
+                "Name": "Wipe Out",
+                "Desc": "Using Skill to remove buff(s) increases the DMG of the next attack by <b><color style='color:#f29e38'>20.0%</color></b>.",
                 "Icon": "SkillIcon_1106_SkillTree3"
             }
         }
@@ -383,48 +382,48 @@ var _avatarrank_ = {
     "110601": {
         "Pre": {
             "Rank": 1,
-            "Name": "승리의 피드백",
-            "Desc": "적이 처치될 경우 페라는 에너지를 <b><color style='color:#f29e38'>5.0</color></b>pt 회복한다",
+            "Name": "Victory Report",
+            "Desc": "When an enemy is defeated, Pela regenerates <b><color style='color:#f29e38'>5.0</color></b> Energy.",
             "Icon": "SkillIcon_1106_Rank1"
         }
     },
     "110602": {
         "Pre": {
             "Rank": 2,
-            "Name": "무한 질주",
-            "Desc": "전투 스킬을 발동해 버프 효과를 해제하면 속도가 <b><color style='color:#f29e38'>10.0%</color></b> 증가한다. 지속 시간: <b><color style='color:#f29e38'>2.0</color></b>턴",
+            "Name": "Adamant Charge",
+            "Desc": "Using Skill to remove buff(s) increases SPD by <b><color style='color:#f29e38'>10.0%</color></b> for <b><color style='color:#f29e38'>2.0</color></b> turn(s).",
             "Icon": "SkillIcon_1106_Rank2"
         }
     },
     "110603": {
         "Pre": {
             "Rank": 3,
-            "Name": "성장 억제",
-            "Desc": "전투 스킬 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 일반 공격 레벨+1, 최대 Lv.<b><color style='color:#f29e38'>10</color></b>",
+            "Name": "Suppressive Force",
+            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
             "Icon": "SkillIcon_1106_BP"
         }
     },
     "110604": {
         "Pre": {
             "Rank": 4,
-            "Name": "완벽 해부",
-            "Desc": "전투 스킬 발동 시 <b><color style='color:#f29e38'>100.0%</color></b>의 기본 확률로 적의 얼음 속성 저항이 <b><color style='color:#f29e38'>12.0%</color></b> 감소한다. 지속 시간: <b><color style='color:#f29e38'>2.0</color></b>턴",
+            "Name": "Full Analysis",
+            "Desc": "When Skill is used, there is a <b><color style='color:#f29e38'>100.0%</color></b> base chance to reduce the target enemy's Ice RES by <b><color style='color:#f29e38'>12.0%</color></b> for <b><color style='color:#f29e38'>2.0</color></b> turn(s).",
             "Icon": "SkillIcon_1106_Rank4"
         }
     },
     "110605": {
         "Pre": {
             "Rank": 5,
-            "Name": "빙점 방해",
-            "Desc": "필살기 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 특성 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>",
+            "Name": "Absolute Jeopardy",
+            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
             "Icon": "SkillIcon_1106_Ultra"
         }
     },
     "110606": {
         "Pre": {
             "Rank": 6,
-            "Name": "힘 없는 추격",
-            "Desc": "공격 발동 후 적이 디버프 효과를 보유한 경우, 페라 공격력 <b><color style='color:#f29e38'>40.0%</color></b>만큼의 얼음 속성 추가 피해를 준다",
+            "Name": "Feeble Pursuit",
+            "Desc": "When Pela attacks a debuffed enemy, she deals Additional Ice DMG equal to <b><color style='color:#f29e38'>40.0%</color></b> of Pela's ATK to the enemy.",
             "Icon": "SkillIcon_1106_Rank6"
         }
     }

@@ -2,10 +2,118 @@
 
 var _avatar = [
     {
+        "_id": 1310,
+        "Ver": "2.3v1",
+        "Name": "Firefly",
+        "Desc": "A member of the Stellaron Hunters, wearing a set of mechanized armor known as \"SAM.\" Her character is marked by unwavering loyalty and determination.<br>Engineered as a weapon against the Swarm, she experiences accelerated growth, but a tragically shortened lifespan.<br>She joined the Stellaron Hunters in search of a way to defy her fated demise.",
+        "Rarity": 5,
+        "Element": "Fire",
+        "Path": "Destruction",
+        "SP": 240.0,
+        "Skills": [
+            131001,
+            131002,
+            131003,
+            131004,
+            131006,
+            131007,
+            131009,
+            131008
+        ],
+        "Ranks": [
+            131001,
+            131002,
+            131003,
+            131004,
+            131005,
+            131006
+        ],
+        "Icon": "avatarshopicon/1310",
+        "Pic": "avatardrawcard/1310.png",
+        "Mat": [
+            114013,
+            110422,
+            110183,
+            110505
+        ],
+        "Stats": {
+            "HP": 814.968,
+            "ATK": 756.756,
+            "DEF": 776.16,
+            "SPD": 92.0,
+            "Aggro": 125.0
+        },
+        "CV": [
+            "",
+            "",
+            "",
+            ""
+        ],
+        "Camp": 0,
+        "ISN": "",
+        "ISD": "",
+        "V": [
+            "v1"
+        ]
+    },
+    {
+        "_id": 1314,
+        "Ver": "2.3v1",
+        "Name": "Jade",
+        "Desc": "A senior manager in the IPC Strategic Investment Department and one of the Ten Stonehearts, known for her cornerstone \"Jade of Credit.\"<br>A cold and elegant moneylender, she is skilled at understanding the human heart, with a personal hobby called \"Bonajade Exchange.\"<br>She's willing to wait patiently for high-value acquisitions and adept at extracting value from seemingly destitute clients.",
+        "Rarity": 5,
+        "Element": "Quantum",
+        "Path": "Erudition",
+        "SP": 140.0,
+        "Skills": [
+            131401,
+            131402,
+            131403,
+            131404,
+            131406,
+            131407
+        ],
+        "Ranks": [
+            131401,
+            131402,
+            131403,
+            131404,
+            131405,
+            131406
+        ],
+        "Icon": "avatarshopicon/1314",
+        "Pic": "avatardrawcard/1314.png",
+        "Mat": [
+            114003,
+            110426,
+            110203,
+            110505
+        ],
+        "Stats": {
+            "HP": 1086.624,
+            "ATK": 659.736,
+            "DEF": 509.355,
+            "SPD": 103.0,
+            "Aggro": 75.0
+        },
+        "CV": [
+            "",
+            "",
+            "",
+            ""
+        ],
+        "Camp": 0,
+        "ISN": "",
+        "ISD": "",
+        "V": [
+            "v1"
+        ]
+    },
+    {
         "_id": 1309,
         "Ver": "2.2v5",
-        "Name": "로빈",
-        "Desc": "페나코니에서 태어난 은하에서 유명한 헤일로족 가수. 차분하고 우아한 분위기의 소녀다.<br>이번에 가족의 초대를 받고 고향으로 돌아와 「조화의 축제」에서 손님들을 위해 노래를 부르게 되었다.<br>「화합」의 힘을 빌려 노랫소리를 전하고, 팬들뿐만 아니라 만계의 생령들에게 「공명」을 일으킬 수 있다",
+        "Name": "Robin",
+        "Desc": "A Halovian singer who was born in Penacony and has risen to cosmic fame. An elegant and demure young lady.<br>This time, she has been invited home by The Family to grace everyone with song during the Charmony Festival.<br>She can use the power of \"Harmony\" to broadcast her music, manifesting \"resonance\" among not only her fans but all manner of lifeforms.",
         "Rarity": 5,
         "Element": "Phys",
         "Path": "Harmony",
@@ -61,8 +169,8 @@ var _avatar = [
     {
         "_id": 1315,
         "Ver": "2.2v5",
-        "Name": "부트힐",
-        "Desc": "은하를 떠도는 개조 인간 카우보이. 극도로 낙관적이고 자유분방하다.<br>「갤럭시 레인저」의 일원으로, 악을 처단하기 위해서라면 무슨 짓이든 할 수 있다——<br>그의 대담한 행동은 복수의 대상인 「스타피스 컴퍼니」의 이목을 끌기 위함이다",
+        "Name": "Boothill",
+        "Desc": "A cyborg cowboy drifting among the stars. Extremely optimistic and unrestrained.<br>He is a member of the Galaxy Rangers who swore to punish the wretched by any and all means...<br>His flamboyant and brash actions were all to draw the attention of the Interastral Peace Corporation — the target of his revenge.",
         "Rarity": 5,
         "Element": "Phys",
         "Path": "Hunt",
@@ -119,8 +227,8 @@ var _avatar = [
     {
         "_id": 8005,
         "Ver": "2.2v5",
-        "Name": "{NICKNAME}",
-        "Desc": "은하열차에 탑승한 {F#소녀}{M#소년}<br>스텔라론이 가져온 위기를 해결하기 위해, 은하열차와의 동행을 선택한다",
+        "Name": "Trailblazer",
+        "Desc": "A {F#girl}{M#boy} who boarded the Astral Express.<br>They chose to travel with the Astral Express to eliminate the dangers posed by the Stellaron.",
         "Rarity": 5,
         "Element": "Imaginary",
         "Path": "Harmony",
@@ -176,8 +284,8 @@ var _avatar = [
     {
         "_id": 8006,
         "Ver": "2.2v5",
-        "Name": "{NICKNAME}",
-        "Desc": "은하열차에 탑승한 {F#소녀}{M#소년}<br>스텔라론이 가져온 위기를 해결하기 위해, 은하열차와의 동행을 선택한다",
+        "Name": "Trailblazer",
+        "Desc": "A {F#girl}{M#boy} who boarded the Astral Express.<br>They chose to travel with the Astral Express to eliminate the dangers posed by the Stellaron.",
         "Rarity": 5,
         "Element": "Imaginary",
         "Path": "Harmony",
@@ -233,8 +341,8 @@ var _avatar = [
     {
         "_id": 1301,
         "Ver": "2.1",
-        "Name": "갤러거",
-        "Desc": "페나코니 사냥개 가문의 보안관. 손님에게 예의를 차리지만 경계심이 있다. 복잡한 과거가 있는 것 같지만, 절대 먼저 이야기를 꺼내지 않는다",
+        "Name": "Gallagher",
+        "Desc": "A security officer of the Bloodhound Family at Penacony. He is always courteous toward visiting guests but keeps his vigilance about him. He seems to carry a weight of a complicated past, yet he never voluntarily divulges any details.",
         "Rarity": 4,
         "Element": "Fire",
         "Path": "Abundance",
@@ -291,8 +399,8 @@ var _avatar = [
     {
         "_id": 1304,
         "Ver": "2.1",
-        "Name": "어벤츄린",
-        "Desc": "스타피스 컴퍼니 「전략투자부」의 고위 간부.<br>리스크를 즐기며, 미소를 띠고 있지만 진심을 가늠하기 어렵다",
+        "Name": "Aventurine",
+        "Desc": "A high-ranking executive of the IPC's Strategic Investment Department.<br>A risk-taker, his constant smile makes it difficult for people to discern his true feelings.",
         "Rarity": 5,
         "Element": "Imaginary",
         "Path": "Preservation",
@@ -348,8 +456,8 @@ var _avatar = [
     {
         "_id": 1308,
         "Ver": "2.1",
-        "Name": "아케론",
-        "Desc": "「갤럭시 레인저」를 자칭하는 여행자. 본명은 알 수 없다.<br>긴 검 한 자루를 차고 홀로 은하를 항해하고 있다",
+        "Name": "Acheron",
+        "Desc": "A drifter claiming to be a Galaxy Ranger. Her true name is unknown.<br>She walks the cosmos alone, carrying with her a long sword.",
         "Rarity": 5,
         "Element": "Elec",
         "Path": "Nihility",
@@ -409,8 +517,8 @@ var _avatar = [
     {
         "_id": 1306,
         "Ver": "2.0",
-        "Name": "스파클",
-        "Desc": "「가면의 우인」 멤버 중 한 명, 종잡을 수 없으며 목적을 이루기 위해 수단과 방법을 가리지 않는다.<br>역할극에 심취한 위험한 연극 대가. 천의 얼굴을 지닌 그녀는 수많은 모습을 가지고 있다.<br>스파클에게 재물, 지위, 권력 따위는 중요하지 않다. 그녀를 움직일 수 있는 건 오직 「재미」 뿐이다",
+        "Name": "Sparkle",
+        "Desc": "A member of the Masked Fools. Inscrutable and unscrupulous.<br>A dangerous maestro of theatrics, utterly engrossed in the art of performance. Adorned with innumerable masks, she is the hero with a thousand faces.<br>Wealth, status, power... None of those matters to Sparkle. The only thing that can get her attention is \"amusement.\"",
         "Rarity": 5,
         "Element": "Quantum",
         "Path": "Harmony",
@@ -463,8 +571,8 @@ var _avatar = [
     {
         "_id": 1307,
         "Ver": "2.0",
-        "Name": "블랙 스완",
-        "Desc": "기억의 정원의 기억하는 자. 나른하고 신비로운 점술가.<br>인내심을 가지고 타인의 「기억」을 경청하여 운명을 읽는다",
+        "Name": "Black Swan",
+        "Desc": "A Memokeeper of the Garden of Recollection. An indolent and mysterious soothsayer.<br>\"Remembrance\" of men are hers to heed, threads of fate are hers to tug.",
         "Rarity": 5,
         "Element": "Wind",
         "Path": "Nihility",
@@ -517,8 +625,8 @@ var _avatar = [
     {
         "_id": 1312,
         "Ver": "2.0",
-        "Name": "미샤",
-        "Desc": "예의바른 페나코니 호텔의 벨보이.<br>무명객을 동경하며, 언젠가 자신만의 여행을 떠나는 걸 꿈꾼다",
+        "Name": "Misha",
+        "Desc": "A well-behaved young man serving as a hotel bellboy in Penacony.<br>Misha has a great longing for the Nameless and dreams of one day embarking on a journey of his own.",
         "Rarity": 4,
         "Element": "Ice",
         "Path": "Destruction",
@@ -571,8 +679,8 @@ var _avatar = [
     {
         "_id": 1214,
         "Ver": "1.6",
-        "Name": "설의",
-        "Desc": "선주 「나부」의 생사를 감찰하는 기관 「시왕사」의 판관.<br>이미 죽은 지 오래지만, 인형의 몸을 빌려 「환생」하여 사명을 이행한다",
+        "Name": "Xueyi",
+        "Desc": "Judge of the Ten-Lords Commission, which presides over the jurisdiction of life and death on the Luofu.<br>For years after her death, she inhabited a puppet body and returned to the world to fulfill her mission.",
         "Rarity": 4,
         "Element": "Quantum",
         "Path": "Destruction",
@@ -624,8 +732,8 @@ var _avatar = [
     {
         "_id": 1303,
         "Ver": "1.6",
-        "Name": "완•매",
-        "Desc": "지니어스 클럽 회원이자 생명과학 분야의 전문가로, 헤르타 일행과 함께 시뮬레이션 우주를 연구하고 있다",
+        "Name": "Ruan Mei",
+        "Desc": "A member of the Genius Society and an expert in life sciences. She teamed up with Herta and others to develop the Simulated Universe.",
         "Rarity": 5,
         "Element": "Ice",
         "Path": "Harmony",
@@ -677,8 +785,8 @@ var _avatar = [
     {
         "_id": 1305,
         "Ver": "1.6",
-        "Name": "Dr. 레이시오",
-        "Desc": "지식학회 학자.<br>성정이 괴팍하고 언사가 야박하지만 품위가 있다.<br>기이한 석고 마스크 아래의 용모는 의외로 준수하다",
+        "Name": "Dr. Ratio",
+        "Desc": "Member of the Intelligentsia Guild.<br>Eccentric temperament, sharp-tongued but with an elegant demeanor.<br>The face under the strange alabaster head sculpture is apparently unexpectedly handsome.",
         "Rarity": 5,
         "Element": "Imaginary",
         "Path": "Hunt",
@@ -730,8 +838,8 @@ var _avatar = [
     {
         "_id": 1215,
         "Ver": "1.5",
-        "Name": "한아",
-        "Desc": "선주 「나부」 시왕사의 판관.<br>시왕의 명을 받아 명참천필을 관장하고 여러 가지 죄업을 판독하고 업보를 판결한다",
+        "Name": "Hanya",
+        "Desc": "One of the judges of the Xianzhou Luofu's Ten-Lords Commission.<br>Ordained by the Ten-Lords and wielding the authority of the Oracle Brush, she reads the multitudes of human sins and transgressions, then issues punishments and karmic retribution.",
         "Rarity": 4,
         "Element": "Phys",
         "Path": "Harmony",
@@ -783,8 +891,8 @@ var _avatar = [
     {
         "_id": 1217,
         "Ver": "1.5",
-        "Name": "곽향",
-        "Desc": "선주 나부 시왕사의 견습 판관, 세양에게 빙의된 여우족 여자아이.<br>겁 많은 성격에 연약하고 여러 괴상한 일들을 두려워하지만, 악귀를 처리하는 직책을 맡고 있다",
+        "Name": "Huohuo",
+        "Desc": "A trainee Ten-Lords Commission Judge of the Xianzhou Luofu, she is a young foxian girl possessed by a heliobus.<br>She is a timid and weak girl who is afraid of all kinds of strange things, but is responsible for luring and subduing evil spirits.",
         "Rarity": 5,
         "Element": "Wind",
         "Path": "Abundance",
@@ -836,8 +944,8 @@ var _avatar = [
     {
         "_id": 1302,
         "Ver": "1.5",
-        "Name": "아젠티",
-        "Desc": "「미(美)의 기사단」의 고전적인 기사. 실종된 「미」의 에이언즈 이드릴라를 경건한 마음으로 흠모하고 있다.<br>정직하고 당당하며, 우주를 유람하면서 이드릴라의 명성을 널리 알린다",
+        "Name": "Argenti",
+        "Desc": "A paragon knight of the Knights of Beauty who is piously seeking his missing Aeon, Idrila the Beauty.<br>Forthright and candid, he wanders the cosmos espousing the virtues of Idrila's good name.",
         "Rarity": 5,
         "Element": "Phys",
         "Path": "Erudition",
@@ -890,8 +998,8 @@ var _avatar = [
     {
         "_id": 1112,
         "Ver": "1.4",
-        "Name": "토파즈&복순이",
-        "Desc": "스타피스 컴퍼니 소속 「전략투자부」 고위 간부 토파즈. 특수채무규찰팀을 이끈다.<br>어린 나이에 「10인의 스톤하트」 중 한 명이 되었다. 초석은 「독촉의 황옥」이다.<br>파트너인 차원 저금통 「복순이」는 「부」가 있는 곳을 예민하게 감지할 수 있으며, 보안, 독촉, 계리 등 업무도 척척이다.<br>오늘날 그들은 함께 은하를 여행하며 컴퍼니 업무 전개에 영향을 주는 채무 분쟁을 규찰하고 있다",
+        "Name": "Topaz & Numby",
+        "Desc": "Topaz is the Leader of the Special Debts Picket Team and high-level manager of the Strategic Investment Department under the Interastral Peace Corporation.<br>A member of the \"Ten Stonehearts\" at a young age, Topaz's foundational expertise is \"debt retrieval.\"<br>Her partner, the Warp Trotter \"Numby,\" is also capable of keenly perceiving where \"riches\" are located, ensuring that jobs based in security, debt collection, and actuarial varieties are of no great challenge.<br>At presently they are traveling the cosmos together, seeking all manner of liability disputes that might be affecting the stable progression of the IPC's businesses.",
         "Rarity": 5,
         "Element": "Fire",
         "Path": "Hunt",
@@ -943,8 +1051,8 @@ var _avatar = [
     {
         "_id": 1210,
         "Ver": "1.4",
-        "Name": "계네빈",
-        "Desc": "선주 「나부」에 방문한 행위 예술가——혹은 길거리 예술가<br>삼시세끼가 보장된 상황에서 자신의 새로운 삶을 나부에서 추구하고 있다",
+        "Name": "Guinaifen",
+        "Desc": "A performance artist visiting the Xianzhou Luofu — in other words, a street performer.<br>She's chasing a new life on the Luofu when not concerned with food and shelter.",
         "Rarity": 4,
         "Element": "Fire",
         "Path": "Nihility",
@@ -996,8 +1104,8 @@ var _avatar = [
     {
         "_id": 1212,
         "Ver": "1.4",
-        "Name": "경류",
-        "Desc": "과거 나부 검술의 일인자이자 운기군 불패신화의 창조자.<br>오늘날 그녀의 이름은 역사에서 지워졌고, 마각의 몸의 경계를 걷는 선주의 역적이 되었다",
+        "Name": "Jingliu",
+        "Desc": "Former Sword Champion of the Luofu, and the creator of the Cloud Knights' legends of undefeated might.<br>Now, her name has been wiped from the records, and she is a traitor of the Xianzhou walking on the fine line between sanity and mara-struck.",
         "Rarity": 5,
         "Element": "Ice",
         "Path": "Destruction",
@@ -1050,8 +1158,8 @@ var _avatar = [
     {
         "_id": 1110,
         "Ver": "1.3",
-        "Name": "링스",
-        "Desc": "벨로보그의 설원 탐험가, 랜도 가문의 막내 여동생.<br>담담한 성격에 행동력이 매우 강하다. 종종 홀로 설원을 탐험한다",
+        "Name": "Lynx",
+        "Desc": "A Belobogian Snow Plains Explorer, and the youngest of the Landau siblings.<br>Calm and collected, with a strong drive for action. Often embarks on solo adventures to explore the snowy wilderness.",
         "Rarity": 4,
         "Element": "Quantum",
         "Path": "Abundance",
@@ -1103,8 +1211,8 @@ var _avatar = [
     {
         "_id": 1208,
         "Ver": "1.3",
-        "Name": "부현",
-        "Desc": "선주 「나부」 태복사(太卜司)의 수뇌.<br>제3의 눈과 궁관진을 통해 선주의 항로와 일의 길흉을 점친다",
+        "Name": "Fu Xuan",
+        "Desc": "Head of the Divination Commission on the Luofu.<br>The person who uses the third eye and Matrix of Prescience to foretell the route of Xianzhou and the outcomes of events.",
         "Rarity": 5,
         "Element": "Quantum",
         "Path": "Preservation",
@@ -1156,8 +1264,8 @@ var _avatar = [
     {
         "_id": 1213,
         "Ver": "1.3",
-        "Name": "단항•음월",
-        "Desc": "단항의 비디아다라족으로서의 본모습, 전생의 「음월군」이 남긴 힘.<br>이맛전의 각관을 받으면 그 죄인의 모든 공과를 이어받아야 한다",
+        "Name": "Dan Heng • Imbibitor Lunae",
+        "Desc": "Dan Heng's true form from his Vidyadhara lineage carries the residual power left behind by his past incarnation, the Imbibitor Lunae.<br>Upon accepting the majestic horns atop his crown, he must accept all the merits and faults attributed to that sinner.",
         "Rarity": 5,
         "Element": "Imaginary",
         "Path": "Destruction",
@@ -1213,8 +1321,8 @@ var _avatar = [
     {
         "_id": 1005,
         "Ver": "1.2",
-        "Name": "카프카",
-        "Desc": "「스텔라론 헌터」의 멤버, 시크하고 차분한 분위기의 오피스룩 미녀.<br>언령술을 사용해 {NICKNAME}이(가) 스텔라론을 흡수할 수 있도록 계책을 꾸몄다.<br>취미는 코트 구매 및 정리하기",
+        "Name": "Kafka",
+        "Desc": "A member of the Stellaron Hunters. A dashing, collected, and professional beauty.<br>Used the enchantment of Spirit Whisper to set up Trailblazer to absorb the Stellaron.<br>Her hobby is shopping for and organizing her collection of coats.",
         "Rarity": 5,
         "Element": "Elec",
         "Path": "Nihility",
@@ -1266,8 +1374,8 @@ var _avatar = [
     {
         "_id": 1111,
         "Ver": "1.2",
-        "Name": "루카",
-        "Desc": "벨로보그 하층 구역의 챔피언 격투선수, 「와일드 파이어」의 실력파 멤버 중 하나.<br>격투 클럽의 연속 디펜딩 챔피언, 자신의 열정으로 하층 구역의 꿈이 있는 아이들을 격려한다",
+        "Name": "Luka",
+        "Desc": "The boxing champion in Belobog's Underworld, and one of Wildfire's most capable fighters.<br>The consecutive reigning champion of the Fight Club, whose enthusiasm inspires children of the Underworld to dream big.",
         "Rarity": 4,
         "Element": "Phys",
         "Path": "Nihility",
@@ -1320,8 +1428,8 @@ var _avatar = [
     {
         "_id": 1205,
         "Ver": "1.2",
-        "Name": "블레이드",
-        "Desc": "「스텔라론 헌터」의 멤버, 전장에 몸을 내던지는 검객<br>「운명의 노예」에 충성을 다하며 무서운 자가 치유 능력을 가지고 있다",
+        "Name": "Blade",
+        "Desc": "A member of the Stellaron Hunters, and a swordsman who abandoned his body to become a blade.<br>Pledges loyalty to \"Destiny's Slave,\" and possesses a terrifying self-healing ability.",
         "Rarity": 5,
         "Element": "Wind",
         "Path": "Destruction",
@@ -1374,8 +1482,8 @@ var _avatar = [
     {
         "_id": 1006,
         "Ver": "1.1",
-        "Name": "은랑",
-        "Desc": "「스텔라론 헌터」의 멤버, 프로 해커.<br>우주를 몰입감 넘치는 대형 시뮬레이션 게임으로 여기며 즐기고 있다.<br>현실 데이터를 수정할 수 있는 「에테르 편집」을 마스터했다",
+        "Name": "Silver Wolf",
+        "Desc": "A member of the Stellaron Hunters and a genius hacker.<br>She sees the universe as a massive immersive simulation game and has fun with it.<br>She's mastered the skill known as \"aether editing,\" which can be used to tamper with the data of reality.",
         "Rarity": 5,
         "Element": "Quantum",
         "Path": "Nihility",
@@ -1427,8 +1535,8 @@ var _avatar = [
     {
         "_id": 1203,
         "Ver": "1.1",
-        "Name": "나찰",
-        "Desc": "늘 관을 지니고 다니는 하늘 밖의 바다에서 온 의술이 뛰어난 화외 행상",
+        "Name": "Luocha",
+        "Desc": "Carrying a coffin wherever he goes, he is a foreign trader who came from beyond the stellar seas.<br>Has excellent medical skills.",
         "Rarity": 5,
         "Element": "Imaginary",
         "Path": "Abundance",
@@ -1480,8 +1588,8 @@ var _avatar = [
     {
         "_id": 1207,
         "Ver": "1.1",
-        "Name": "어공",
-        "Desc": "선주「나부」 천박사(天舶司)의 수장이다. 수많은 전장을 거쳐온 노련한 비행사이자 궁수다.<br>지금은 쏟아져 내리는 공무 때문에 몸을 빼기 어려운 상태다.",
+        "Name": "Yukong",
+        "Desc": "Head of the Sky-Faring Commission on the Xianzhou Luofu. Yukong was a seasoned pilot and a deadshot.<br>Since heading up the commission, she's been buried under mountains of paperwork.",
         "Rarity": 4,
         "Element": "Imaginary",
         "Path": "Harmony",
@@ -1533,8 +1641,8 @@ var _avatar = [
     {
         "_id": 1001,
         "Ver": "1.0",
-        "Name": "Mar. 7th",
-        "Desc": "얼음 속에 깊이 잠들어 있던 기억을 잃은 소녀<br>출생의 진실을 찾기 위해 은하열차에 올랐다<br>본인을 위해 약 67가지의 「출생 스토리」를 준비해뒀다",
+        "Name": "March 7th",
+        "Desc": "A girl who once slumbered in eternal ice and knows nothing about her past.<br>To find out the truth about her origins, she decided to travel with the Astral Express.<br>As of right now, she has prepared about 67 different versions of her life story for herself.",
         "Rarity": 4,
         "Element": "Ice",
         "Path": "Preservation",
@@ -1586,8 +1694,8 @@ var _avatar = [
     {
         "_id": 1002,
         "Ver": "1.0",
-        "Name": "단항",
-        "Desc": "자신의 과거를 깊이 숨긴, 차가운 분위기의 과묵한 청년<br>혈예 동족을 피하기 위해 은하열차에 올랐다",
+        "Name": "Dan Heng",
+        "Desc": "A cold and reserved young man who is reticent about his past.<br>To avoid his kin, he decided to travel with the Astral Express.",
         "Rarity": 4,
         "Element": "Wind",
         "Path": "Hunt",
@@ -1639,8 +1747,8 @@ var _avatar = [
     {
         "_id": 1003,
         "Ver": "1.0",
-        "Name": "히메코",
-        "Desc": "은하열차의 복원가<br>광활한 별하늘을 보기 위해 은하열차와 함께하는 것을 택했다<br>취미는 핸드메이드 커피 만들기",
+        "Name": "Himeko",
+        "Desc": "The one who repaired the Astral Express.<br>To witness the vast starry sky, she decided to travel with the Astral Express.<br>Her hobby is brewing hand-made coffee.",
         "Rarity": 5,
         "Element": "Fire",
         "Path": "Erudition",
@@ -1692,8 +1800,8 @@ var _avatar = [
     {
         "_id": 1004,
         "Ver": "1.0",
-        "Name": "웰트",
-        "Desc": "의젓하고 진중한 열차팀의 선배<br>오랜만의 모험을 즐기자 가슴 깊은 곳의 뜨거운 피가 다시금 끓어오른다<br>가끔 공책에 모험 여정을 그린다",
+        "Name": "Welt",
+        "Desc": "A seasoned member of the Express Crew.<br>The passion buried in his heart burns anew as he enjoys this fresh adventure.<br>Occasionally, he would sketch the experiences in a notebook.",
         "Rarity": 5,
         "Element": "Imaginary",
         "Path": "Nihility",
@@ -1745,8 +1853,8 @@ var _avatar = [
     {
         "_id": 1008,
         "Ver": "1.0",
-        "Name": "아를란",
-        "Desc": "우주정거장 「헤르타」 방위과 책임자<br>말주변이 없으며, 연구를 사랑하는 사람들이 편히 연구할 수 있도록 보호하고자 한다",
+        "Name": "Arlan",
+        "Desc": "The head of Herta Space Station's Security Department.<br>This quiet boy hopes to protect the researchers who value their pursuit of knowledge, and to help them to complete their work.",
         "Rarity": 4,
         "Element": "Elec",
         "Path": "Destruction",
@@ -1798,8 +1906,8 @@ var _avatar = [
     {
         "_id": 1009,
         "Ver": "1.0",
-        "Name": "아스타",
-        "Desc": "우주정거장 「헤르타」의 책임자, 명문가 출신의 아가씨<br>호기심 넘치는 천문학 연구자로 자기주장이 강한 연구원을 다루는데 능하다",
+        "Name": "Asta",
+        "Desc": "The lead researcher of Herta Space Station and a lady from a renowned family.<br>She's an astronomer overflowing with curiosity, and excels at managing the disparate staff of the space station.",
         "Rarity": 4,
         "Element": "Fire",
         "Path": "Harmony",
@@ -1851,8 +1959,8 @@ var _avatar = [
     {
         "_id": 1013,
         "Ver": "1.0",
-        "Name": "헤르타",
-        "Desc": "「지니어스 클럽」 #83 회원, 우주정거장의 진짜 주인.<br>지혜롭지만 공감 능력이 전혀 없는 과학자다",
+        "Name": "Herta",
+        "Desc": "Member 83 of the Genius Society. The real master of the space station.<br>An incredibly intelligent yet unsympathetic scientist.",
         "Rarity": 4,
         "Element": "Ice",
         "Path": "Erudition",
@@ -1904,8 +2012,8 @@ var _avatar = [
     {
         "_id": 1101,
         "Ver": "1.0",
-        "Name": "브로냐",
-        "Desc": "벨로보그 「수호자」의 계승자.<br>공주의 고고함과 군인의 꿋꿋함이 공존한다",
+        "Name": "Bronya",
+        "Desc": "Heir apparent to the Supreme Guardian of Belobog.<br>She possesses pride befitting of a princess, but also the determination and integrity of a soldier.",
         "Rarity": 5,
         "Element": "Wind",
         "Path": "Harmony",
@@ -1957,8 +2065,8 @@ var _avatar = [
     {
         "_id": 1102,
         "Ver": "1.0",
-        "Name": "제레",
-        "Desc": "지하 대항 조직 「와일드 파이어」의 핵심 인물, 별칭 「나비」<br>솔직하고 시원시원하지만, 내면에 섬세함과 예리함을 숨기고 있다",
+        "Name": "Seele",
+        "Desc": "A resident of the Underworld and the backbone of Wildfire. She goes by the alias \"Babochka.\"<br>She has a frank personality, but there is a delicate and sensitive hidden side to her deep in her heart.",
         "Rarity": 5,
         "Element": "Quantum",
         "Path": "Hunt",
@@ -2010,8 +2118,8 @@ var _avatar = [
     {
         "_id": 1103,
         "Ver": "1.0",
-        "Name": "서벌",
-        "Desc": "축성가 기술 부서의 연구원이었던 벨로보그의 엔지니어<br>게파드•랜도의 누나지만 남동생과 전혀 다른 성격을 가졌다<br>한파 이전에 있던 「로큰롤」이라는 고대 음악에 빠져있다",
+        "Name": "Serval",
+        "Desc": "A Belobog mechanic who used to be a researcher for the Technology Division of the Architects.<br>As Gepard Landau's elder sister, her personality stands in stark contrast to her brother's.<br>She loves an ancient form of music known as \"rock 'n' roll\" that was popular before the Eternal Freeze.",
         "Rarity": 4,
         "Element": "Elec",
         "Path": "Erudition",
@@ -2063,8 +2171,8 @@ var _avatar = [
     {
         "_id": 1104,
         "Ver": "1.0",
-        "Name": "게파드",
-        "Desc": "실버메인 철위대의 방위관, 벨로보그 최고의 전사 중 하나<br>겉과 속이 같고 빈틈없이 항상 성실하다",
+        "Name": "Gepard",
+        "Desc": "A captain in the Silvermane Guards and an outstanding warrior of Belobog.<br>He is meticulous and vigilant to the core and is always true to himself.",
         "Rarity": 5,
         "Element": "Ice",
         "Path": "Preservation",
@@ -2116,8 +2224,8 @@ var _avatar = [
     {
         "_id": 1105,
         "Ver": "1.0",
-        "Name": "나타샤",
-        "Desc": "벨로보그 하층 구역의 의사이자 아이들의 보호자<br>상냥하고 친근한 성격 이면에 위험한 모습도 숨겨져 있다",
+        "Name": "Natasha",
+        "Desc": "A doctor from the Underworld and a caregiver of children.<br>Alongside her kindness and caring, she also has a hidden dangerous side.",
         "Rarity": 4,
         "Element": "Phys",
         "Path": "Abundance",
@@ -2169,8 +2277,8 @@ var _avatar = [
     {
         "_id": 1106,
         "Ver": "1.0",
-        "Name": "페라",
-        "Desc": "실버메인 철위대의 정보관.<br>진중한 성격 덕에 철위대 멤버들에게 존경을 받고 있다",
+        "Name": "Pela",
+        "Desc": "An intelligence officer for the Silvermane Guards.<br>She has a serious personality and is revered by other members of the Silvermane Guards.",
         "Rarity": 4,
         "Element": "Ice",
         "Path": "Nihility",
@@ -2222,8 +2330,8 @@ var _avatar = [
     {
         "_id": 1107,
         "Ver": "1.0",
-        "Name": "클라라",
-        "Desc": "로봇과 함께 생활하는 방랑 소녀<br>내향적이고 상냥하며, 순수한 마음을 지녔다<br>하층 구역의 모든 사람들이 서로의 「가족」이 되기를 간절히 바란다",
+        "Name": "Clara",
+        "Desc": "A vagrant girl who lives with robots.<br>She is introverted, gentle, and has a pure heart.<br>She wishes for all Underworlders to become a family.",
         "Rarity": 5,
         "Element": "Phys",
         "Path": "Destruction",
@@ -2275,8 +2383,8 @@ var _avatar = [
     {
         "_id": 1108,
         "Ver": "1.0",
-        "Name": "삼포",
-        "Desc": "지상 지하를 자유롭게 넘나드는 밀수꾼<br>붙임성이 좋고 열정적이며, 유머러스한 성격으로 농담을 잘한다",
+        "Name": "Sampo",
+        "Desc": "A merchant who freely travels between the Overworld and the Underworld.<br>He acts like he is everyone's friend, is enthusiastically humorous, and is good at bantering.",
         "Rarity": 4,
         "Element": "Wind",
         "Path": "Nihility",
@@ -2328,8 +2436,8 @@ var _avatar = [
     {
         "_id": 1109,
         "Ver": "1.0",
-        "Name": "후크",
-        "Desc": "지하 모험단 「두더지파」의 대장(자칭)<br>자유를 사랑하며 인생을 끊이지 않는 모험이라고 생각한다",
+        "Name": "Hook",
+        "Desc": "Boss (self-proclaimed) of an Underworld adventure squad, The Moles.<br>She loves freedom and sees life as a series of adventures.",
         "Rarity": 4,
         "Element": "Fire",
         "Path": "Destruction",
@@ -2382,8 +2490,8 @@ var _avatar = [
     {
         "_id": 1201,
         "Ver": "1.0",
-        "Name": "청작",
-        "Desc": "선주 「나부」의 태복사 소속 점술가 겸 서고 관리자<br>업무를 너무 태만히 한 탓에 곧 「문지기」로 좌천될 예정이라고 한다",
+        "Name": "Qingque",
+        "Desc": "Diviner of the Divination Commission on the Xianzhou Luofu, and a librarian.<br>Always slacks off and is about to be demoted to a \"door guardian.\"",
         "Rarity": 4,
         "Element": "Quantum",
         "Path": "Erudition",
@@ -2436,8 +2544,8 @@ var _avatar = [
     {
         "_id": 1202,
         "Ver": "1.0",
-        "Name": "정운",
-        "Desc": "선주 「나부」 천박사(天舶司)의 사절<br>상단을 따라 수많은 세계를 돌아다니며 무역과 연맹 관련 업무를 처리해왔다",
+        "Name": "Tingyun",
+        "Desc": "Amicassador of the Sky-Faring Commission of the Xianzhou Luofu.<br>She travels with business delegates, forging trade relationships and alliances with many worlds.",
         "Rarity": 4,
         "Element": "Elec",
         "Path": "Harmony",
@@ -2489,8 +2597,8 @@ var _avatar = [
     {
         "_id": 1204,
         "Ver": "1.0",
-        "Name": "경원",
-        "Desc": "선주 연맹 천궁의 7대 장군 중 하나로 나부 운기군을 통솔하는 「신책 장군」<br>전대 「나부」 검술의 일인자를 스승으로 모셨으나, 무예로 이름을 날리지는 않았다",
+        "Name": "Jing Yuan",
+        "Desc": "The Divine Foresight, one of the Seven Arbiter-Generals of the Xianzhou Alliance, leads the Cloud Knights of the Xianzhou Luofu.<br>A student of the Luofu's previous Sword Champion, though not known for his martial prowess.",
         "Rarity": 5,
         "Element": "Elec",
         "Path": "Erudition",
@@ -2542,8 +2650,8 @@ var _avatar = [
     {
         "_id": 1206,
         "Ver": "1.0",
-        "Name": "소상",
-        "Desc": "선주 「요청(曜青)」출생, 「나부」의 운기군을 찾아가 수련을 받은 신병<br>어머니가 주신 가문의 검을 몸에 지니고 앞으로의 미래를 동경하고 있다",
+        "Name": "Sushang",
+        "Desc": "Born on the Xianzhou Yaoqing, sent to the Cloud Knights of the Luofu for military training.<br>She wields her family sword, a gift from her mother, and longs for the future she will go on to write.",
         "Rarity": 4,
         "Element": "Phys",
         "Path": "Hunt",
@@ -2595,8 +2703,8 @@ var _avatar = [
     {
         "_id": 1209,
         "Ver": "1.0",
-        "Name": "연경",
-        "Desc": "경원 장군의 호위무사이다. 어린 나이임에도 불구하고 천재라 불릴 정도로 뛰어난 검술을 지니고 있다.<br>검 한 자루만 있으면 누구에게도 지지 않는다.",
+        "Name": "Yanqing",
+        "Desc": "General Jing Yuan's retainer. A gifted swordsman who hasn't even come of age.<br>No one can best Yanqing when he holds a sword in hand.",
         "Rarity": 5,
         "Element": "Ice",
         "Path": "Hunt",
@@ -2648,8 +2756,8 @@ var _avatar = [
     {
         "_id": 1211,
         "Ver": "1.0",
-        "Name": "백로",
-        "Desc": "선주 「나부」 비디아다라족의 큰어른, 「약을 품은 용녀」라 불리는 의사<br>독자적인 의학 이론과 용맥만이 실행할 수 있는 「의료 수단」으로 생명을 구하고 치료한다",
+        "Name": "Bailu",
+        "Desc": "The High Elder of the Vidyadhara, who is also known as the \"Healer Lady\" on the Luofu.<br>She uses her unique medical science and the medical treatment that can only be provided by the Vidyadhara dragon race to save lives.",
         "Rarity": 5,
         "Element": "Elec",
         "Path": "Abundance",
@@ -2701,8 +2809,8 @@ var _avatar = [
     {
         "_id": 8001,
         "Ver": "1.0",
-        "Name": "{NICKNAME}",
-        "Desc": "은하열차에 탑승한 {F#소녀}{M#소년}<br>스텔라론이 가져온 위기를 해결하기 위해, 은하열차와의 동행을 선택한다",
+        "Name": "Trailblazer",
+        "Desc": "A {F#girl}{M#boy} who boarded the Astral Express.<br>{F#She}{M#He} chose to travel with the Astral Express to eliminate the dangers posed by the Stellaron.",
         "Rarity": 5,
         "Element": "Phys",
         "Path": "Destruction",
@@ -2756,8 +2864,8 @@ var _avatar = [
     {
         "_id": 8002,
         "Ver": "1.0",
-        "Name": "{NICKNAME}",
-        "Desc": "은하열차에 탑승한 {F#소녀}{M#소년}<br>스텔라론이 가져온 위기를 해결하기 위해, 은하열차와의 동행을 선택한다",
+        "Name": "Trailblazer",
+        "Desc": "A {F#girl}{M#boy} who boarded the Astral Express.<br>{F#She}{M#He} chose to travel with the Astral Express to eliminate the dangers posed by the Stellaron.",
         "Rarity": 5,
         "Element": "Phys",
         "Path": "Destruction",
@@ -2811,8 +2919,8 @@ var _avatar = [
     {
         "_id": 8003,
         "Ver": "1.0",
-        "Name": "{NICKNAME}",
-        "Desc": "은하열차에 탑승한 {F#소녀}{M#소년}<br>스텔라론이 가져온 위기를 해결하기 위해, 은하열차와의 동행을 선택한다",
+        "Name": "Trailblazer",
+        "Desc": "A {F#girl}{M#boy} who boarded the Astral Express.<br>{F#She}{M#He} chose to travel with the Astral Express to eliminate the dangers posed by the Stellaron.",
         "Rarity": 5,
         "Element": "Fire",
         "Path": "Preservation",
@@ -2865,8 +2973,8 @@ var _avatar = [
     {
         "_id": 8004,
         "Ver": "1.0",
-        "Name": "{NICKNAME}",
-        "Desc": "은하열차에 탑승한 {F#소녀}{M#소년}<br>스텔라론이 가져온 위기를 해결하기 위해, 은하열차와의 동행을 선택한다",
+        "Name": "Trailblazer",
+        "Desc": "A {F#girl}{M#boy} who boarded the Astral Express.<br>{F#She}{M#He} chose to travel with the Astral Express to eliminate the dangers posed by the Stellaron.",
         "Rarity": 5,
         "Element": "Fire",
         "Path": "Preservation",
@@ -2920,351 +3028,363 @@ var _avatar = [
 
 var _item = {
     "110111": {
-        "Name": "부서진 칼날",
+        "Name": "Shattered Blade",
         "Icon": "itemicon/110111.png"
     },
     "110112": {
-        "Name": "무생의 칼날",
+        "Name": "Lifeless Blade",
         "Icon": "itemicon/110112.png"
     },
     "110113": {
-        "Name": "정화의 칼날",
+        "Name": "Worldbreaker Blade",
         "Icon": "itemicon/110113.png"
     },
     "110121": {
-        "Name": "짐승 사냥용 화살",
+        "Name": "Arrow of the Beast Hunter",
         "Icon": "itemicon/110121.png"
     },
     "110122": {
-        "Name": "악마 사냥용 화살",
+        "Name": "Arrow of the Demon Slayer",
         "Icon": "itemicon/110122.png"
     },
     "110123": {
-        "Name": "별 쫓는 화살",
+        "Name": "Arrow of the Starchaser",
         "Icon": "itemicon/110123.png"
     },
     "110131": {
-        "Name": "영감의 열쇠",
+        "Name": "Key of Inspiration",
         "Icon": "itemicon/110131.png"
     },
     "110132": {
-        "Name": "계몽의 열쇠",
+        "Name": "Key of Knowledge",
         "Icon": "itemicon/110132.png"
     },
     "110133": {
-        "Name": "지식의 열쇠",
+        "Name": "Key of Wisdom",
         "Icon": "itemicon/110133.png"
     },
     "110141": {
-        "Name": "청동의 집념",
+        "Name": "Endurance of Bronze",
         "Icon": "itemicon/110141.png"
     },
     "110142": {
-        "Name": "한철의 맹세",
+        "Name": "Oath of Steel",
         "Icon": "itemicon/110142.png"
     },
     "110143": {
-        "Name": "앰버의 수호",
+        "Name": "Safeguard of Amber",
         "Icon": "itemicon/110143.png"
     },
     "110151": {
-        "Name": "어두운 흑요",
+        "Name": "Obsidian of Dread",
         "Icon": "itemicon/110151.png"
     },
     "110152": {
-        "Name": "허공의 흑요",
+        "Name": "Obsidian of Desolation",
         "Icon": "itemicon/110152.png"
     },
     "110153": {
-        "Name": "타락의 흑요",
+        "Name": "Obsidian of Obsession",
         "Icon": "itemicon/110153.png"
     },
     "110161": {
-        "Name": "조화의 가락",
+        "Name": "Harmonic Tune",
         "Icon": "itemicon/110161.png"
     },
     "110162": {
-        "Name": "가족의 찬가",
+        "Name": "Ancestral Hymn",
         "Icon": "itemicon/110162.png"
     },
     "110163": {
-        "Name": "별들의 악장",
+        "Name": "Stellaris Symphony",
         "Icon": "itemicon/110163.png"
     },
     "110171": {
-        "Name": "풍요의 씨앗",
+        "Name": "Seed of Abundance",
         "Icon": "itemicon/110171.png"
     },
     "110172": {
-        "Name": "생명의 새싹",
+        "Name": "Sprout of Life",
         "Icon": "itemicon/110172.png"
     },
     "110173": {
-        "Name": "영원의 꽃",
+        "Name": "Flower of Eternity",
         "Icon": "itemicon/110173.png"
     },
     "110181": {
-        "Name": "보리인의 송곳니",
+        "Name": "Borisin Teeth",
         "Icon": "itemicon/110181.png"
     },
     "110182": {
-        "Name": "늑대 독 송곳니",
+        "Name": "Lupitoxin Sawteeth",
         "Icon": "itemicon/110182.png"
     },
     "110183": {
-        "Name": "달의 광기 이빨",
+        "Name": "Moon Madness Fang",
         "Icon": "itemicon/110183.png"
     },
     "110191": {
-        "Name": "운철 탄환",
+        "Name": "Meteoric Bullet",
         "Icon": "itemicon/110191.png"
     },
     "110192": {
-        "Name": "숙명적인 사인",
+        "Name": "Destined Expiration",
         "Icon": "itemicon/110192.png"
     },
     "110193": {
-        "Name": "시간을 역행하는 일격",
+        "Name": "Countertemporal Shot",
         "Icon": "itemicon/110193.png"
     },
+    "110201": {
+        "Name": "Rough Sketch",
+        "Icon": "itemicon/110201.png"
+    },
+    "110202": {
+        "Name": "Dynamic Outlining",
+        "Icon": "itemicon/110202.png"
+    },
+    "110203": {
+        "Name": "Exquisite Colored Draft",
+        "Icon": "itemicon/110203.png"
+    },
     "110211": {
-        "Name": "흩어진 별모래",
+        "Name": "Scattered Stardust",
         "Icon": "itemicon/110211.png"
     },
     "110212": {
-        "Name": "유성 결정",
+        "Name": "Crystal Meteorites",
         "Icon": "itemicon/110212.png"
     },
     "110213": {
-        "Name": "신성한 앰버",
+        "Name": "Divine Amber",
         "Icon": "itemicon/110213.png"
     },
     "110221": {
-        "Name": "열렬의 영혼",
+        "Name": "Fiery Spirit",
         "Icon": "itemicon/110221.png"
     },
     "110222": {
-        "Name": "불꽃의 정령",
+        "Name": "Starfire Essence",
         "Icon": "itemicon/110222.png"
     },
     "110223": {
-        "Name": "천공을 불태우는 마귀",
+        "Name": "Heaven Incinerator",
         "Icon": "itemicon/110223.png"
     },
     "110231": {
-        "Name": "구름 위 음표",
+        "Name": "Firmament Note",
         "Icon": "itemicon/110231.png"
     },
     "110232": {
-        "Name": "천상의 소절",
+        "Name": "Celestial Section",
         "Icon": "itemicon/110232.png"
     },
     "110233": {
-        "Name": "천외의 악장",
+        "Name": "Heavenly Melody",
         "Icon": "itemicon/110233.png"
     },
     "110241": {
-        "Name": "이계 나무의 씨앗",
+        "Name": "Alien Tree Seed",
         "Icon": "itemicon/110241.png"
     },
     "110242": {
-        "Name": "생장의 꽃꿀",
+        "Name": "Nourishing Honey",
         "Icon": "itemicon/110242.png"
     },
     "110243": {
-        "Name": "만상의 과실",
+        "Name": "Myriad Fruit",
         "Icon": "itemicon/110243.png"
     },
     "110400": {
-        "Name": "깊은 별의 외형질",
+        "Name": "Enigmatic Ectostella",
         "Icon": "itemicon/110400.png"
     },
     "110401": {
-        "Name": "강철 늑대의 깨진 이빨",
+        "Name": "Broken Teeth of Iron Wolf",
         "Icon": "itemicon/110401.png"
     },
     "110402": {
-        "Name": "상온 갑각",
+        "Name": "Endotherm Chitin",
         "Icon": "itemicon/110402.png"
     },
     "110403": {
-        "Name": "눈보라의 뿔",
+        "Name": "Horn of Snow",
         "Icon": "itemicon/110403.png"
     },
     "110404": {
-        "Name": "과거 그림자의 번개 왕관",
+        "Name": "Lightning Crown of the Past Shadow",
         "Icon": "itemicon/110404.png"
     },
     "110405": {
-        "Name": "폭풍의 눈",
+        "Name": "Storm Eye",
         "Icon": "itemicon/110405.png"
     },
     "110406": {
-        "Name": "환영의 무쇠",
+        "Name": "Void Cast Iron",
         "Icon": "itemicon/110406.png"
     },
     "110407": {
-        "Name": "과거 그림자의 황금 장식",
+        "Name": "Golden Crown of the Past Shadow",
         "Icon": "itemicon/110407.png"
     },
     "110411": {
-        "Name": "명부 명령",
+        "Name": "Netherworld Token",
         "Icon": "itemicon/110411.png"
     },
     "110412": {
-        "Name": "과열된 강철 칼날",
+        "Name": "Searing Steel Blade",
         "Icon": "itemicon/110412.png"
     },
     "110413": {
-        "Name": "혹한 갑각",
+        "Name": "Gelid Chitin",
         "Icon": "itemicon/110413.png"
     },
     "110414": {
-        "Name": "조형자의 번개 지팡이",
+        "Name": "Shape Shifter's Lightning Staff",
         "Icon": "itemicon/110414.png"
     },
     "110415": {
-        "Name": "천인의 유해",
+        "Name": "Ascendant Debris",
         "Icon": "itemicon/110415.png"
     },
     "110416": {
-        "Name": "괴수의 못",
+        "Name": "Nail of the Ape",
         "Icon": "itemicon/110416.png"
     },
     "110417": {
-        "Name": "진령칙부",
+        "Name": "Suppressing Edict",
         "Icon": "itemicon/110417.png"
     },
     "114002": {
-        "Name": "꿈 흐름 밸브",
+        "Name": "Dream Flow Valve",
         "Icon": "itemicon/114002.png"
     },
     "114003": {
-        "Name": "꿈 제조 모터",
+        "Name": "Dream Making Engine",
         "Icon": "itemicon/114003.png"
     },
     "114001": {
-        "Name": "꿈 저장 부품",
+        "Name": "Dream Collection Component",
         "Icon": "itemicon/114001.png"
     },
     "110421": {
-        "Name": "스타피스 사원증",
+        "Name": "IPC Work Permit",
         "Icon": "itemicon/110421.png"
     },
     "110422": {
-        "Name": "격분한 심장",
+        "Name": "Raging Heart",
         "Icon": "itemicon/110422.png"
     },
     "110423": {
-        "Name": "꿈 아이스박스",
+        "Name": "Dream Fridge",
         "Icon": "itemicon/110423.png"
     },
     "110426": {
-        "Name": "꿈 토치",
+        "Name": "Dream Flamer",
         "Icon": "itemicon/110426.png"
     },
     "114011": {
-        "Name": "생각의 가루",
+        "Name": "Tatters of Thought",
         "Icon": "itemicon/114011.png"
     },
     "114012": {
-        "Name": "인상의 파편",
+        "Name": "Fragments of Impression",
         "Icon": "itemicon/114012.png"
     },
     "114013": {
-        "Name": "욕망의 거울 조각",
+        "Name": "Shards of Desires",
         "Icon": "itemicon/114013.png"
     },
     "113001": {
-        "Name": "영생의 새싹",
+        "Name": "Immortal Scionette",
         "Icon": "itemicon/113001.png"
     },
     "113002": {
-        "Name": "영생의 꽃",
+        "Name": "Immortal Aeroblossom",
         "Icon": "itemicon/113002.png"
     },
     "113003": {
-        "Name": "영생의 가지",
+        "Name": "Immortal Lumintwig",
         "Icon": "itemicon/113003.png"
     },
     "113011": {
-        "Name": "공조 기계 부품",
+        "Name": "Artifex's Module",
         "Icon": "itemicon/113011.png"
     },
     "113012": {
-        "Name": "공조 톱니바퀴",
+        "Name": "Artifex's Cogwheel",
         "Icon": "itemicon/113012.png"
     },
     "113013": {
-        "Name": "공조 환류 심장",
+        "Name": "Artifex's Gyreheart",
         "Icon": "itemicon/113013.png"
     },
     "112001": {
-        "Name": "철위대 배지",
+        "Name": "Silvermane Badge",
         "Icon": "itemicon/112001.png"
     },
     "112002": {
-        "Name": "철위대 표식",
+        "Name": "Silvermane Insignia",
         "Icon": "itemicon/112002.png"
     },
     "112003": {
-        "Name": "철위대 훈장",
+        "Name": "Silvermane Medal",
         "Icon": "itemicon/112003.png"
     },
     "112011": {
-        "Name": "고대 부속품",
+        "Name": "Ancient Part",
         "Icon": "itemicon/112011.png"
     },
     "112012": {
-        "Name": "고대 전동축",
+        "Name": "Ancient Spindle",
         "Icon": "itemicon/112012.png"
     },
     "112013": {
-        "Name": "고대 엔진",
+        "Name": "Ancient Engine",
         "Icon": "itemicon/112013.png"
     },
     "111001": {
-        "Name": "소멸된 코어",
+        "Name": "Extinguished Core",
         "Icon": "itemicon/111001.png"
     },
     "111002": {
-        "Name": "희미한 빛의 코어",
+        "Name": "Glimmering Core",
         "Icon": "itemicon/111002.png"
     },
     "111003": {
-        "Name": "꿈틀대는 코어",
+        "Name": "Squirming Core",
         "Icon": "itemicon/111003.png"
     },
     "111011": {
-        "Name": "약탈의 본능",
+        "Name": "Thief's Instinct",
         "Icon": "itemicon/111011.png"
     },
     "111012": {
-        "Name": "변조된 야망",
+        "Name": "Usurper's Scheme",
         "Icon": "itemicon/111012.png"
     },
     "110501": {
-        "Name": "파멸자의 말로",
+        "Name": "Destroyer's Final Road",
         "Icon": "itemicon/110501.png"
     },
     "111013": {
-        "Name": "짓밟힌 의지",
+        "Name": "Conqueror's Will",
         "Icon": "itemicon/111013.png"
     },
     "110503": {
-        "Name": "무한한 가짜의 여한",
+        "Name": "Regret of Infinite Ochema",
         "Icon": "itemicon/110503.png"
     },
     "110502": {
-        "Name": "수호자의 비원(悲願)",
+        "Name": "Guardian's Lament",
         "Icon": "itemicon/110502.png"
     },
     "110504": {
-        "Name": "별을 갉아먹고 재앙을 낳는 구악",
+        "Name": "Past Evils of the Borehole Planet Disaster",
         "Icon": "itemicon/110504.png"
     },
     "110505": {
-        "Name": "보스 재료",
+        "Name": "Boss Materials",
         "Icon": "itemicon/110505.png"
     }
 }
@@ -3289,606 +3409,630 @@ var _propiconname = {
 }
 
 var _propname = {
-    "IceAddedRatio": "피해 강화•얼음",
-    "DefenceAddedRatio": "방어 강화",
-    "StatusResistanceBase": "효과 저항 강화",
-    "WindAddedRatio": "피해 강화•바람",
-    "AttackAddedRatio": "공격 강화",
-    "FireAddedRatio": "피해 강화•화염",
-    "ImaginaryAddedRatio": "피해 강화•허수",
-    "StatusProbabilityBase": "효과 명중 강화",
-    "HPAddedRatio": "HP 강화",
-    "QuantumAddedRatio": "피해 강화•양자",
-    "CriticalChanceBase": "치명타 확률 강화",
-    "CriticalDamageBase": "치명타 피해 강화",
-    "PhysicalAddedRatio": "피해 강화•물리",
-    "ThunderAddedRatio": "피해 강화•번개",
-    "BreakDamageAddedRatioBase": "격파 강화",
-    "SpeedDelta": "속도 강화"
+    "IceAddedRatio": "DMG Boost: Ice",
+    "DefenceAddedRatio": "DEF Boost",
+    "StatusResistanceBase": "Effect RES Boost",
+    "WindAddedRatio": "DMG Boost: Wind",
+    "AttackAddedRatio": "ATK Boost",
+    "FireAddedRatio": "DMG Boost: Fire",
+    "ImaginaryAddedRatio": "DMG Boost: Imaginary",
+    "StatusProbabilityBase": "Effect Hit Rate Boost",
+    "HPAddedRatio": "HP Boost",
+    "QuantumAddedRatio": "DMG Boost: Quantum",
+    "CriticalChanceBase": "CRIT Rate Boost",
+    "CriticalDamageBase": "CRIT DMG Boost",
+    "PhysicalAddedRatio": "DMG Boost: Physical",
+    "ThunderAddedRatio": "DMG Boost: Lightning",
+    "BreakDamageAddedRatioBase": "Break Enhance",
+    "SpeedDelta": "SPD Boost"
 }
 
 var _camp = {
-    "100": "은하열차",
-    "101": "스텔라론 헌터",
-    "102": "우주정거장 「헤르타」",
-    "103": "벨로보그",
-    "104": "선주 「나부」",
-    "105": "스타피스 컴퍼니",
-    "106": "미(美)의 기사단",
-    "107": "지식학회",
-    "108": "페나코니",
-    "109": "기억의 정원",
-    "110": "가면의 우인",
-    "111": "갤럭시 레인저",
-    "112": "자멸자"
+    "100": "Astral Express",
+    "101": "Stellaron Hunters",
+    "102": "Herta Space Station",
+    "103": "Belobog",
+    "104": "The Xianzhou Luofu",
+    "105": "Interastral Peace Corporation",
+    "106": "The Knights of Beauty",
+    "107": "Intelligentsia Guild",
+    "108": "Penacony",
+    "109": "Garden of Recollection",
+    "110": "Masked Fools",
+    "111": "Galaxy Ranger",
+    "112": "Self-Annihilator"
 }
 
 var _search_avatar = {
-    "1309": 0,
-    "知更鸟": 0,
-    "ROBIN": 0,
-    "1315": 1,
-    "波提欧": 1,
-    "BOOTHILL": 1,
-    "8005": 2,
-    "开拓者": 53,
-    "TRAILBLAZER": 53,
-    "8006": 3,
-    "1301": 4,
-    "加拉赫": 4,
-    "GALLAGHER": 4,
-    "1304": 5,
-    "砂金": 5,
-    "AVENTURINE": 5,
-    "1308": 6,
-    "黄泉": 6,
-    "ACHERON": 6,
-    "1306": 7,
-    "花火": 7,
-    "SPARKLE": 7,
-    "1307": 8,
-    "黑天鹅": 8,
-    "BLACKSWAN": 8,
-    "1312": 9,
-    "米沙": 9,
-    "MISHA": 9,
-    "1214": 10,
-    "雪衣": 10,
-    "XUEYI": 10,
-    "1303": 11,
-    "阮·梅": 11,
-    "RUANMEI": 11,
-    "1305": 12,
-    "真理医生": 12,
-    "DR.RATIO": 12,
-    "1215": 13,
-    "寒鸦": 13,
-    "HANYA": 13,
-    "1217": 14,
-    "藿藿": 14,
-    "HUOHUO": 14,
-    "1302": 15,
-    "银枝": 15,
-    "ARGENTI": 15,
-    "1112": 16,
-    "托帕&账账": 16,
-    "TOPAZ&NUMBY": 16,
-    "1210": 17,
-    "桂乃芬": 17,
-    "GUINAIFEN": 17,
-    "1212": 18,
-    "镜流": 18,
-    "JINGLIU": 18,
-    "1110": 19,
-    "玲可": 19,
-    "LYNX": 19,
-    "1208": 20,
-    "符玄": 20,
-    "FUXUAN": 20,
-    "1213": 21,
-    "丹恒·饮月": 21,
-    "DANHENG•IMBIBITORLUNAE": 21,
-    "1005": 22,
-    "卡芙卡": 22,
-    "KAFKA": 22,
-    "1111": 23,
-    "卢卡": 23,
-    "LUKA": 23,
-    "1205": 24,
-    "刃": 24,
-    "BLADE": 24,
-    "1006": 25,
-    "银狼": 25,
-    "SILVERWOLF": 25,
-    "1203": 26,
-    "罗刹": 26,
-    "LUOCHA": 26,
-    "1207": 27,
-    "驭空": 27,
-    "YUKONG": 27,
-    "1001": 28,
-    "三月七": 28,
-    "MARCH7TH": 28,
-    "1002": 29,
-    "丹恒": 29,
-    "DANHENG": 29,
-    "1003": 30,
-    "姬子": 30,
-    "HIMEKO": 30,
-    "1004": 31,
-    "瓦尔特": 31,
-    "WELT": 31,
-    "1008": 32,
-    "阿兰": 32,
-    "ARLAN": 32,
-    "1009": 33,
-    "艾丝妲": 33,
-    "ASTA": 33,
-    "1013": 34,
-    "黑塔": 34,
-    "HERTA": 34,
-    "1101": 35,
-    "布洛妮娅": 35,
-    "BRONYA": 35,
-    "1102": 36,
-    "希儿": 36,
-    "SEELE": 36,
-    "1103": 37,
-    "希露瓦": 37,
-    "SERVAL": 37,
-    "1104": 38,
-    "杰帕德": 38,
-    "GEPARD": 38,
-    "1105": 39,
-    "娜塔莎": 39,
-    "NATASHA": 39,
-    "1106": 40,
-    "佩拉": 40,
-    "PELA": 40,
-    "1107": 41,
-    "克拉拉": 41,
-    "CLARA": 41,
-    "1108": 42,
-    "桑博": 42,
-    "SAMPO": 42,
-    "1109": 43,
-    "虎克": 43,
-    "HOOK": 43,
-    "1201": 44,
-    "青雀": 44,
-    "QINGQUE": 44,
-    "1202": 45,
-    "停云": 45,
-    "TINGYUN": 45,
-    "1204": 46,
-    "景元": 46,
-    "JINGYUAN": 46,
-    "1206": 47,
-    "素裳": 47,
-    "SUSHANG": 47,
-    "1209": 48,
-    "彦卿": 48,
-    "YANQING": 48,
-    "1211": 49,
-    "白露": 49,
-    "BAILU": 49,
-    "8001": 50,
-    "8002": 51,
-    "8003": 52,
-    "8004": 53
+    "1310": 0,
+    "流萤": 0,
+    "FIREFLY": 0,
+    "1314": 1,
+    "翡翠": 1,
+    "JADE": 1,
+    "1309": 2,
+    "知更鸟": 2,
+    "ROBIN": 2,
+    "1315": 3,
+    "波提欧": 3,
+    "BOOTHILL": 3,
+    "8005": 4,
+    "开拓者": 55,
+    "TRAILBLAZER": 55,
+    "8006": 5,
+    "1301": 6,
+    "加拉赫": 6,
+    "GALLAGHER": 6,
+    "1304": 7,
+    "砂金": 7,
+    "AVENTURINE": 7,
+    "1308": 8,
+    "黄泉": 8,
+    "ACHERON": 8,
+    "1306": 9,
+    "花火": 9,
+    "SPARKLE": 9,
+    "1307": 10,
+    "黑天鹅": 10,
+    "BLACKSWAN": 10,
+    "1312": 11,
+    "米沙": 11,
+    "MISHA": 11,
+    "1214": 12,
+    "雪衣": 12,
+    "XUEYI": 12,
+    "1303": 13,
+    "阮·梅": 13,
+    "RUANMEI": 13,
+    "1305": 14,
+    "真理医生": 14,
+    "DR.RATIO": 14,
+    "1215": 15,
+    "寒鸦": 15,
+    "HANYA": 15,
+    "1217": 16,
+    "藿藿": 16,
+    "HUOHUO": 16,
+    "1302": 17,
+    "银枝": 17,
+    "ARGENTI": 17,
+    "1112": 18,
+    "托帕&账账": 18,
+    "TOPAZ&NUMBY": 18,
+    "1210": 19,
+    "桂乃芬": 19,
+    "GUINAIFEN": 19,
+    "1212": 20,
+    "镜流": 20,
+    "JINGLIU": 20,
+    "1110": 21,
+    "玲可": 21,
+    "LYNX": 21,
+    "1208": 22,
+    "符玄": 22,
+    "FUXUAN": 22,
+    "1213": 23,
+    "丹恒·饮月": 23,
+    "DANHENG•IMBIBITORLUNAE": 23,
+    "1005": 24,
+    "卡芙卡": 24,
+    "KAFKA": 24,
+    "1111": 25,
+    "卢卡": 25,
+    "LUKA": 25,
+    "1205": 26,
+    "刃": 26,
+    "BLADE": 26,
+    "1006": 27,
+    "银狼": 27,
+    "SILVERWOLF": 27,
+    "1203": 28,
+    "罗刹": 28,
+    "LUOCHA": 28,
+    "1207": 29,
+    "驭空": 29,
+    "YUKONG": 29,
+    "1001": 30,
+    "三月七": 30,
+    "MARCH7TH": 30,
+    "1002": 31,
+    "丹恒": 31,
+    "DANHENG": 31,
+    "1003": 32,
+    "姬子": 32,
+    "HIMEKO": 32,
+    "1004": 33,
+    "瓦尔特": 33,
+    "WELT": 33,
+    "1008": 34,
+    "阿兰": 34,
+    "ARLAN": 34,
+    "1009": 35,
+    "艾丝妲": 35,
+    "ASTA": 35,
+    "1013": 36,
+    "黑塔": 36,
+    "HERTA": 36,
+    "1101": 37,
+    "布洛妮娅": 37,
+    "BRONYA": 37,
+    "1102": 38,
+    "希儿": 38,
+    "SEELE": 38,
+    "1103": 39,
+    "希露瓦": 39,
+    "SERVAL": 39,
+    "1104": 40,
+    "杰帕德": 40,
+    "GEPARD": 40,
+    "1105": 41,
+    "娜塔莎": 41,
+    "NATASHA": 41,
+    "1106": 42,
+    "佩拉": 42,
+    "PELA": 42,
+    "1107": 43,
+    "克拉拉": 43,
+    "CLARA": 43,
+    "1108": 44,
+    "桑博": 44,
+    "SAMPO": 44,
+    "1109": 45,
+    "虎克": 45,
+    "HOOK": 45,
+    "1201": 46,
+    "青雀": 46,
+    "QINGQUE": 46,
+    "1202": 47,
+    "停云": 47,
+    "TINGYUN": 47,
+    "1204": 48,
+    "景元": 48,
+    "JINGYUAN": 48,
+    "1206": 49,
+    "素裳": 49,
+    "SUSHANG": 49,
+    "1209": 50,
+    "彦卿": 50,
+    "YANQING": 50,
+    "1211": 51,
+    "白露": 51,
+    "BAILU": 51,
+    "8001": 52,
+    "8002": 53,
+    "8003": 54,
+    "8004": 55
 }
 
 var _search_weapon = {
-    "23027": 0,
-    "驶向第二次生命": 0,
-    "SAILINGTOWARDSASECONDLIFE": 0,
-    "23026": 1,
-    "夜色流光溢彩": 1,
-    "FLOWINGNIGHTGLOW": 1,
-    "22002": 2,
-    "为了明日的旅途": 2,
-    "FORTOMORROWSJOURNEY": 2,
-    "21044": 3,
-    "无边曼舞": 3,
-    "BOUNDLESSCHOREO": 3,
-    "23024": 4,
-    "行于流逝的岸": 4,
-    "ALONGTHEPASSINGSHORE": 4,
-    "23023": 5,
-    "命运从未公平": 5,
-    "INHERENTLYUNJUSTDESTINY": 5,
-    "23022": 6,
-    "重塑时光之忆": 6,
-    "REFORGEDREMEMBRANCE": 6,
-    "23021": 7,
-    "游戏尘寰": 7,
-    "EARTHLYESCAPADE": 7,
-    "23020": 8,
-    "纯粹思维的洗礼": 8,
-    "BAPTISMOFPURETHOUGHT": 8,
-    "23019": 9,
-    "镜中故我": 9,
-    "PASTSELFINMIRROR": 9,
-    "23018": 10,
-    "片刻，留在眼底": 10,
-    "ANINSTANTBEFOREAGAZE": 10,
-    "23017": 11,
-    "惊魂夜": 11,
-    "NIGHTOFFRIGHT": 11,
-    "23016": 12,
-    "烦恼着，幸福着": 12,
-    "WORRISOME,BLISSFUL": 12,
-    "23015": 13,
-    "比阳光更明亮的": 13,
-    "BRIGHTERTHANTHESUN": 13,
-    "23014": 14,
-    "此身为剑": 14,
-    "ISHALLBEMYOWNSWORD": 14,
-    "23013": 15,
-    "时节不居": 15,
-    "TIMEWAITSFORNOONE": 15,
-    "23012": 16,
-    "如泥酣眠": 16,
-    "SLEEPLIKETHEDEAD": 16,
-    "23011": 17,
-    "她已闭上双眼": 17,
-    "SHEALREADYSHUTHEREYES": 17,
-    "23010": 18,
-    "拂晓之前": 18,
-    "BEFOREDAWN": 18,
-    "23009": 19,
-    "到不了的彼岸": 19,
-    "THEUNREACHABLESIDE": 19,
-    "23008": 20,
-    "棺的回响": 20,
-    "ECHOESOFTHECOFFIN": 20,
-    "23007": 21,
-    "雨一直下": 21,
-    "INCESSANTRAIN": 21,
-    "23006": 22,
-    "只需等待": 22,
-    "PATIENCEISALLYOUNEED": 22,
-    "23005": 23,
-    "制胜的瞬间": 23,
-    "MOMENTOFVICTORY": 23,
-    "23004": 24,
-    "以世界之名": 24,
-    "INTHENAMEOFTHEWORLD": 24,
-    "23003": 25,
-    "但战斗还未结束": 25,
-    "BUTTHEBATTLEISNTOVER": 25,
-    "23002": 26,
-    "无可取代的东西": 26,
-    "SOMETHINGIRREPLACEABLE": 26,
-    "23001": 27,
-    "于夜色中": 27,
-    "INTHENIGHT": 27,
-    "23000": 28,
-    "银河铁道之夜": 28,
-    "NIGHTONTHEMILKYWAY": 28,
-    "24003": 29,
-    "孤独的疗愈": 29,
-    "SOLITARYHEALING": 29,
-    "24002": 30,
-    "记忆的质料": 30,
-    "TEXTUREOFMEMORIES": 30,
-    "24001": 31,
-    "星海巡航": 31,
-    "CRUISINGINTHESTELLARSEA": 31,
-    "24000": 32,
-    "记一位星神的陨落": 32,
-    "ONTHEFALLOFANAEON": 32,
-    "22001": 33,
-    "嘿，我在这儿": 33,
-    "HEY,OVERHERE": 33,
-    "22000": 34,
-    "新手任务开始前": 34,
-    "BEFORETHETUTORIALMISSIONSTARTS": 34,
-    "21043": 35,
-    "两个人的演唱会": 35,
-    "CONCERTFORTWO": 35,
-    "21042": 36,
-    "铭记于心的约定": 36,
-    "INDELIBLEPROMISE": 36,
-    "21041": 37,
-    "好戏开演": 37,
-    "ITSSHOWTIME": 37,
-    "21040": 38,
-    "银河沦陷日": 38,
-    "THEDAYTHECOSMOSFELL": 38,
-    "21039": 39,
-    "织造命运之线": 39,
-    "DESTINYSTHREADSFOREWOVEN": 39,
-    "21038": 40,
-    "在火的远处": 40,
-    "FLAMESAFAR": 40,
-    "21037": 41,
-    "最后的赢家": 41,
-    "FINALVICTOR": 41,
-    "21036": 42,
-    "美梦小镇大冒险": 42,
-    "DREAMVILLEADVENTURE": 42,
-    "21035": 43,
-    "何物为真": 43,
-    "WHATISREAL?": 43,
-    "21034": 44,
-    "今日亦是和平的一日": 44,
-    "TODAYISANOTHERPEACEFULDAY": 44,
-    "21033": 45,
-    "无处可逃": 45,
-    "NOWHERETORUN": 45,
-    "21032": 46,
-    "镂月裁云之意": 46,
-    "CARVETHEMOON,WEAVETHECLOUDS": 46,
-    "21031": 47,
-    "重返幽冥": 47,
-    "RETURNTODARKNESS": 47,
-    "21030": 48,
-    "这就是我啦！": 48,
-    "THISISME!": 48,
-    "21029": 49,
-    "后会有期": 49,
-    "WEWILLMEETAGAIN": 49,
-    "21028": 50,
-    "暖夜不会漫长": 50,
-    "WARMTHSHORTENSCOLDNIGHTS": 50,
-    "21027": 51,
-    "早餐的仪式感": 51,
-    "THESERIOUSNESSOFBREAKFAST": 51,
-    "21026": 52,
-    "汪！散步时间！": 52,
-    "WOOF!WALKTIME!": 52,
-    "21025": 53,
-    "过往未来": 53,
-    "PASTANDFUTURE": 53,
-    "21024": 54,
-    "春水初生": 54,
-    "RIVERFLOWSINSPRING": 54,
-    "21023": 55,
-    "我们是地火": 55,
-    "WEAREWILDFIRE": 55,
-    "21022": 56,
-    "延长记号": 56,
-    "FERMATA": 56,
-    "21021": 57,
-    "等价交换": 57,
-    "QUIDPROQUO": 57,
-    "21020": 58,
-    "天才们的休憩": 58,
-    "GENIUSESREPOSE": 58,
-    "21019": 59,
-    "在蓝天下": 59,
-    "UNDERTHEBLUESKY": 59,
-    "21018": 60,
-    "舞！舞！舞！": 60,
-    "DANCE!DANCE!DANCE!": 60,
-    "21017": 61,
-    "点个关注吧！": 61,
-    "SUBSCRIBEFORMORE!": 61,
-    "21016": 62,
-    "宇宙市场趋势": 62,
-    "TRENDOFTHEUNIVERSALMARKET": 62,
-    "21015": 63,
-    "决心如汗珠般闪耀": 63,
-    "RESOLUTIONSHINESASPEARLSOFSWEAT": 63,
-    "21014": 64,
-    "此时恰好": 64,
-    "PERFECTTIMING": 64,
-    "21013": 65,
-    "别让世界静下来": 65,
-    "MAKETHEWORLDCLAMOR": 65,
-    "21012": 66,
-    "秘密誓心": 66,
-    "ASECRETVOW": 66,
-    "21011": 67,
-    "与行星相会": 67,
-    "PLANETARYRENDEZVOUS": 67,
-    "21010": 68,
-    "论剑": 68,
-    "SWORDPLAY": 68,
-    "21009": 69,
-    "朗道的选择": 69,
-    "LANDAUSCHOICE": 69,
-    "21008": 70,
-    "猎物的视线": 70,
-    "EYESOFTHEPREY": 70,
-    "21007": 71,
-    "同一种心情": 71,
-    "SHAREDFEELING": 71,
-    "21006": 72,
-    "「我」的诞生": 72,
-    "THEBIRTHOFTHESELF": 72,
-    "21005": 73,
-    "鼹鼠党欢迎你": 73,
-    "THEMOLESWELCOMEYOU": 73,
-    "21004": 74,
-    "记忆中的模样": 74,
-    "MEMORIESOFTHEPAST": 74,
-    "21003": 75,
-    "唯有沉默": 75,
-    "ONLYSILENCEREMAINS": 75,
-    "21002": 76,
-    "余生的第一天": 76,
-    "DAYONEOFMYNEWLIFE": 76,
-    "21001": 77,
-    "晚安与睡颜": 77,
-    "GOODNIGHTANDSLEEPWELL": 77,
-    "21000": 78,
-    "一场术后对话": 78,
-    "POSTOPCONVERSATION": 78,
-    "20020": 79,
-    "睿见": 79,
-    "SAGACITY": 79,
-    "20019": 80,
-    "调和": 80,
-    "MEDIATION": 80,
-    "20018": 81,
-    "匿影": 81,
-    "HIDDENSHADOW": 81,
-    "20017": 82,
-    "开疆": 82,
-    "PIONEERING": 82,
-    "20016": 83,
-    "俱殁": 83,
-    "MUTUALDEMISE": 83,
-    "20015": 84,
-    "蕃息": 84,
-    "MULTIPLICATION": 84,
-    "20014": 85,
-    "相抗": 85,
-    "ADVERSARIAL": 85,
-    "20013": 86,
-    "灵钥": 86,
-    "PASSKEY": 86,
-    "20012": 87,
-    "轮契": 87,
-    "MESHINGCOGS": 87,
-    "20011": 88,
-    "渊环": 88,
-    "LOOP": 88,
-    "20010": 89,
-    "戍御": 89,
-    "DEFENSE": 89,
-    "20009": 90,
-    "乐圮": 90,
-    "SHATTEREDHOME": 90,
-    "20008": 91,
-    "嘉果": 91,
-    "FINEFRUIT": 91,
-    "20007": 92,
-    "离弦": 92,
-    "DARTINGARROW": 92,
-    "20006": 93,
-    "智库": 93,
-    "DATABANK": 93,
-    "20005": 94,
-    "齐颂": 94,
-    "CHORUS": 94,
-    "20004": 95,
-    "幽邃": 95,
-    "VOID": 95,
-    "20003": 96,
-    "琥珀": 96,
-    "AMBER": 96,
-    "20002": 97,
-    "天倾": 97,
-    "COLLAPSINGSKY": 97,
-    "20001": 98,
-    "物穰": 98,
-    "CORNUCOPIA": 98,
-    "20000": 99,
-    "锋镝": 99,
-    "ARROWS": 99
+    "23028": 0,
+    "偏偏希望无价": 0,
+    "YETHOPEISPRICELESS": 0,
+    "23025": 1,
+    "梦应归于何处": 1,
+    "WHEREABOUTSSHOULDDREAMSREST": 1,
+    "24004": 2,
+    "不息的演算": 2,
+    "ETERNALCALCULUS": 2,
+    "21045": 3,
+    "谐乐静默之后": 3,
+    "AFTERTHECHARMONYFALL": 3,
+    "23027": 4,
+    "驶向第二次生命": 4,
+    "SAILINGTOWARDSASECONDLIFE": 4,
+    "23026": 5,
+    "夜色流光溢彩": 5,
+    "FLOWINGNIGHTGLOW": 5,
+    "23024": 6,
+    "行于流逝的岸": 6,
+    "ALONGTHEPASSINGSHORE": 6,
+    "23023": 7,
+    "命运从未公平": 7,
+    "INHERENTLYUNJUSTDESTINY": 7,
+    "23022": 8,
+    "重塑时光之忆": 8,
+    "REFORGEDREMEMBRANCE": 8,
+    "23021": 9,
+    "游戏尘寰": 9,
+    "EARTHLYESCAPADE": 9,
+    "23020": 10,
+    "纯粹思维的洗礼": 10,
+    "BAPTISMOFPURETHOUGHT": 10,
+    "23019": 11,
+    "镜中故我": 11,
+    "PASTSELFINMIRROR": 11,
+    "23018": 12,
+    "片刻，留在眼底": 12,
+    "ANINSTANTBEFOREAGAZE": 12,
+    "23017": 13,
+    "惊魂夜": 13,
+    "NIGHTOFFRIGHT": 13,
+    "23016": 14,
+    "烦恼着，幸福着": 14,
+    "WORRISOME,BLISSFUL": 14,
+    "23015": 15,
+    "比阳光更明亮的": 15,
+    "BRIGHTERTHANTHESUN": 15,
+    "23014": 16,
+    "此身为剑": 16,
+    "ISHALLBEMYOWNSWORD": 16,
+    "23013": 17,
+    "时节不居": 17,
+    "TIMEWAITSFORNOONE": 17,
+    "23012": 18,
+    "如泥酣眠": 18,
+    "SLEEPLIKETHEDEAD": 18,
+    "23011": 19,
+    "她已闭上双眼": 19,
+    "SHEALREADYSHUTHEREYES": 19,
+    "23010": 20,
+    "拂晓之前": 20,
+    "BEFOREDAWN": 20,
+    "23009": 21,
+    "到不了的彼岸": 21,
+    "THEUNREACHABLESIDE": 21,
+    "23008": 22,
+    "棺的回响": 22,
+    "ECHOESOFTHECOFFIN": 22,
+    "23007": 23,
+    "雨一直下": 23,
+    "INCESSANTRAIN": 23,
+    "23006": 24,
+    "只需等待": 24,
+    "PATIENCEISALLYOUNEED": 24,
+    "23005": 25,
+    "制胜的瞬间": 25,
+    "MOMENTOFVICTORY": 25,
+    "23004": 26,
+    "以世界之名": 26,
+    "INTHENAMEOFTHEWORLD": 26,
+    "23003": 27,
+    "但战斗还未结束": 27,
+    "BUTTHEBATTLEISNTOVER": 27,
+    "23002": 28,
+    "无可取代的东西": 28,
+    "SOMETHINGIRREPLACEABLE": 28,
+    "23001": 29,
+    "于夜色中": 29,
+    "INTHENIGHT": 29,
+    "23000": 30,
+    "银河铁道之夜": 30,
+    "NIGHTONTHEMILKYWAY": 30,
+    "24003": 31,
+    "孤独的疗愈": 31,
+    "SOLITARYHEALING": 31,
+    "24002": 32,
+    "记忆的质料": 32,
+    "TEXTUREOFMEMORIES": 32,
+    "24001": 33,
+    "星海巡航": 33,
+    "CRUISINGINTHESTELLARSEA": 33,
+    "24000": 34,
+    "记一位星神的陨落": 34,
+    "ONTHEFALLOFANAEON": 34,
+    "22002": 35,
+    "为了明日的旅途": 35,
+    "FORTOMORROWSJOURNEY": 35,
+    "22001": 36,
+    "嘿，我在这儿": 36,
+    "HEY,OVERHERE": 36,
+    "22000": 37,
+    "新手任务开始前": 37,
+    "BEFORETHETUTORIALMISSIONSTARTS": 37,
+    "21044": 38,
+    "无边曼舞": 38,
+    "BOUNDLESSCHOREO": 38,
+    "21043": 39,
+    "两个人的演唱会": 39,
+    "CONCERTFORTWO": 39,
+    "21042": 40,
+    "铭记于心的约定": 40,
+    "INDELIBLEPROMISE": 40,
+    "21041": 41,
+    "好戏开演": 41,
+    "ITSSHOWTIME": 41,
+    "21040": 42,
+    "银河沦陷日": 42,
+    "THEDAYTHECOSMOSFELL": 42,
+    "21039": 43,
+    "织造命运之线": 43,
+    "DESTINYSTHREADSFOREWOVEN": 43,
+    "21038": 44,
+    "在火的远处": 44,
+    "FLAMESAFAR": 44,
+    "21037": 45,
+    "最后的赢家": 45,
+    "FINALVICTOR": 45,
+    "21036": 46,
+    "美梦小镇大冒险": 46,
+    "DREAMVILLEADVENTURE": 46,
+    "21035": 47,
+    "何物为真": 47,
+    "WHATISREAL?": 47,
+    "21034": 48,
+    "今日亦是和平的一日": 48,
+    "TODAYISANOTHERPEACEFULDAY": 48,
+    "21033": 49,
+    "无处可逃": 49,
+    "NOWHERETORUN": 49,
+    "21032": 50,
+    "镂月裁云之意": 50,
+    "CARVETHEMOON,WEAVETHECLOUDS": 50,
+    "21031": 51,
+    "重返幽冥": 51,
+    "RETURNTODARKNESS": 51,
+    "21030": 52,
+    "这就是我啦！": 52,
+    "THISISME!": 52,
+    "21029": 53,
+    "后会有期": 53,
+    "WEWILLMEETAGAIN": 53,
+    "21028": 54,
+    "暖夜不会漫长": 54,
+    "WARMTHSHORTENSCOLDNIGHTS": 54,
+    "21027": 55,
+    "早餐的仪式感": 55,
+    "THESERIOUSNESSOFBREAKFAST": 55,
+    "21026": 56,
+    "汪！散步时间！": 56,
+    "WOOF!WALKTIME!": 56,
+    "21025": 57,
+    "过往未来": 57,
+    "PASTANDFUTURE": 57,
+    "21024": 58,
+    "春水初生": 58,
+    "RIVERFLOWSINSPRING": 58,
+    "21023": 59,
+    "我们是地火": 59,
+    "WEAREWILDFIRE": 59,
+    "21022": 60,
+    "延长记号": 60,
+    "FERMATA": 60,
+    "21021": 61,
+    "等价交换": 61,
+    "QUIDPROQUO": 61,
+    "21020": 62,
+    "天才们的休憩": 62,
+    "GENIUSESREPOSE": 62,
+    "21019": 63,
+    "在蓝天下": 63,
+    "UNDERTHEBLUESKY": 63,
+    "21018": 64,
+    "舞！舞！舞！": 64,
+    "DANCE!DANCE!DANCE!": 64,
+    "21017": 65,
+    "点个关注吧！": 65,
+    "SUBSCRIBEFORMORE!": 65,
+    "21016": 66,
+    "宇宙市场趋势": 66,
+    "TRENDOFTHEUNIVERSALMARKET": 66,
+    "21015": 67,
+    "决心如汗珠般闪耀": 67,
+    "RESOLUTIONSHINESASPEARLSOFSWEAT": 67,
+    "21014": 68,
+    "此时恰好": 68,
+    "PERFECTTIMING": 68,
+    "21013": 69,
+    "别让世界静下来": 69,
+    "MAKETHEWORLDCLAMOR": 69,
+    "21012": 70,
+    "秘密誓心": 70,
+    "ASECRETVOW": 70,
+    "21011": 71,
+    "与行星相会": 71,
+    "PLANETARYRENDEZVOUS": 71,
+    "21010": 72,
+    "论剑": 72,
+    "SWORDPLAY": 72,
+    "21009": 73,
+    "朗道的选择": 73,
+    "LANDAUSCHOICE": 73,
+    "21008": 74,
+    "猎物的视线": 74,
+    "EYESOFTHEPREY": 74,
+    "21007": 75,
+    "同一种心情": 75,
+    "SHAREDFEELING": 75,
+    "21006": 76,
+    "「我」的诞生": 76,
+    "THEBIRTHOFTHESELF": 76,
+    "21005": 77,
+    "鼹鼠党欢迎你": 77,
+    "THEMOLESWELCOMEYOU": 77,
+    "21004": 78,
+    "记忆中的模样": 78,
+    "MEMORIESOFTHEPAST": 78,
+    "21003": 79,
+    "唯有沉默": 79,
+    "ONLYSILENCEREMAINS": 79,
+    "21002": 80,
+    "余生的第一天": 80,
+    "DAYONEOFMYNEWLIFE": 80,
+    "21001": 81,
+    "晚安与睡颜": 81,
+    "GOODNIGHTANDSLEEPWELL": 81,
+    "21000": 82,
+    "一场术后对话": 82,
+    "POSTOPCONVERSATION": 82,
+    "20020": 83,
+    "睿见": 83,
+    "SAGACITY": 83,
+    "20019": 84,
+    "调和": 84,
+    "MEDIATION": 84,
+    "20018": 85,
+    "匿影": 85,
+    "HIDDENSHADOW": 85,
+    "20017": 86,
+    "开疆": 86,
+    "PIONEERING": 86,
+    "20016": 87,
+    "俱殁": 87,
+    "MUTUALDEMISE": 87,
+    "20015": 88,
+    "蕃息": 88,
+    "MULTIPLICATION": 88,
+    "20014": 89,
+    "相抗": 89,
+    "ADVERSARIAL": 89,
+    "20013": 90,
+    "灵钥": 90,
+    "PASSKEY": 90,
+    "20012": 91,
+    "轮契": 91,
+    "MESHINGCOGS": 91,
+    "20011": 92,
+    "渊环": 92,
+    "LOOP": 92,
+    "20010": 93,
+    "戍御": 93,
+    "DEFENSE": 93,
+    "20009": 94,
+    "乐圮": 94,
+    "SHATTEREDHOME": 94,
+    "20008": 95,
+    "嘉果": 95,
+    "FINEFRUIT": 95,
+    "20007": 96,
+    "离弦": 96,
+    "DARTINGARROW": 96,
+    "20006": 97,
+    "智库": 97,
+    "DATABANK": 97,
+    "20005": 98,
+    "齐颂": 98,
+    "CHORUS": 98,
+    "20004": 99,
+    "幽邃": 99,
+    "VOID": 99,
+    "20003": 100,
+    "琥珀": 100,
+    "AMBER": 100,
+    "20002": 101,
+    "天倾": 101,
+    "COLLAPSINGSKY": 101,
+    "20001": 102,
+    "物穰": 102,
+    "CORNUCOPIA": 102,
+    "20000": 103,
+    "锋镝": 103,
+    "ARROWS": 103
 }
 
 var _search_relic = {
-    "314": 0,
-    "出云显世与高天神国": 0,
-    "IZUMOGENSEIANDTAKAMADIVINEREALM": 0,
-    "313": 1,
-    "无主荒星茨冈尼亚": 1,
-    "SIGONIA,THEUNCLAIMEDDESOLATION": 1,
-    "312": 2,
-    "梦想之地匹诺康尼": 2,
-    "PENACONY,LANDOFTHEDREAMS": 2,
-    "311": 3,
-    "苍穹战线格拉默": 3,
-    "FIRMAMENTFRONTLINE:GLAMOTH": 3,
-    "310": 4,
-    "折断的龙骨": 4,
-    "BROKENKEEL": 4,
-    "309": 5,
-    "繁星竞技场": 5,
-    "RUTILANTARENA": 5,
-    "308": 6,
-    "生命的翁瓦克": 6,
-    "SPRIGHTLYVONWACQ": 6,
-    "307": 7,
-    "盗贼公国塔利亚": 7,
-    "TALIA:KINGDOMOFBANDITRY": 7,
-    "306": 8,
-    "停转的萨尔索图": 8,
-    "INERTSALSOTTO": 8,
-    "305": 9,
-    "星体差分机": 9,
-    "CELESTIALDIFFERENTIATOR": 9,
-    "304": 10,
-    "筑城者的贝洛伯格": 10,
-    "BELOBOGOFTHEARCHITECTS": 10,
-    "303": 11,
-    "泛银河商业公司": 11,
-    "PANCOSMICCOMMERCIALENTERPRISE": 11,
-    "302": 12,
-    "不老者的仙舟": 12,
-    "FLEETOFTHEAGELESS": 12,
-    "301": 13,
-    "太空封印站": 13,
-    "SPACESEALINGSTATION": 13,
-    "118": 14,
-    "机心戏梦的钟表匠": 14,
-    "WATCHMAKER,MASTEROFDREAMMACHINATIONS": 14,
-    "117": 15,
-    "死水深潜的先驱": 15,
-    "PIONEERDIVEROFDEADWATERS": 15,
-    "116": 16,
-    "幽锁深牢的系囚": 16,
-    "PRISONERINDEEPCONFINEMENT": 16,
-    "115": 17,
-    "毁烬焚骨的大公": 17,
-    "THEASHBLAZINGGRANDDUKE": 17,
-    "114": 18,
-    "骇域漫游的信使": 18,
-    "MESSENGERTRAVERSINGHACKERSPACE": 18,
-    "113": 19,
-    "宝命长存的莳者": 19,
-    "LONGEVOUSDISCIPLE": 19,
-    "112": 20,
-    "盗匪荒漠的废土客": 20,
-    "WASTELANDEROFBANDITRYDESERT": 20,
-    "111": 21,
-    "流星追迹的怪盗": 21,
-    "THIEFOFSHOOTINGMETEOR": 21,
-    "110": 22,
-    "晨昏交界的翔鹰": 22,
-    "EAGLEOFTWILIGHTLINE": 22,
-    "109": 23,
-    "激奏雷电的乐队": 23,
-    "BANDOFSIZZLINGTHUNDER": 23,
-    "108": 24,
-    "繁星璀璨的天才": 24,
-    "GENIUSOFBRILLIANTSTARS": 24,
-    "107": 25,
-    "熔岩锻铸的火匠": 25,
-    "FIRESMITHOFLAVAFORGING": 25,
-    "106": 26,
-    "戍卫风雪的铁卫": 26,
-    "GUARDOFWUTHERINGSNOW": 26,
-    "105": 27,
-    "街头出身的拳王": 27,
-    "CHAMPIONOFSTREETWISEBOXING": 27,
-    "104": 28,
-    "密林卧雪的猎人": 28,
-    "HUNTEROFGLACIALFOREST": 28,
-    "103": 29,
-    "净庭教宗的圣骑士": 29,
-    "KNIGHTOFPURITYPALACE": 29,
-    "102": 30,
-    "野穗伴行的快枪手": 30,
-    "MUSKETEEROFWILDWHEAT": 30,
-    "101": 31,
-    "云无留迹的过客": 31,
-    "PASSERBYOFWANDERINGCLOUD": 31
+    "316": 0,
+    "劫火莲灯铸炼宫": 0,
+    "FORGEOFTHEKALPAGNILANTERN": 0,
+    "315": 1,
+    "奔狼的都蓝王朝": 1,
+    "DURAN,DYNASTYOFRUNNINGWOLVES": 1,
+    "314": 2,
+    "出云显世与高天神国": 2,
+    "IZUMOGENSEIANDTAKAMADIVINEREALM": 2,
+    "313": 3,
+    "无主荒星茨冈尼亚": 3,
+    "SIGONIA,THEUNCLAIMEDDESOLATION": 3,
+    "312": 4,
+    "梦想之地匹诺康尼": 4,
+    "PENACONY,LANDOFTHEDREAMS": 4,
+    "311": 5,
+    "苍穹战线格拉默": 5,
+    "FIRMAMENTFRONTLINE:GLAMOTH": 5,
+    "310": 6,
+    "折断的龙骨": 6,
+    "BROKENKEEL": 6,
+    "309": 7,
+    "繁星竞技场": 7,
+    "RUTILANTARENA": 7,
+    "308": 8,
+    "生命的翁瓦克": 8,
+    "SPRIGHTLYVONWACQ": 8,
+    "307": 9,
+    "盗贼公国塔利亚": 9,
+    "TALIA:KINGDOMOFBANDITRY": 9,
+    "306": 10,
+    "停转的萨尔索图": 10,
+    "INERTSALSOTTO": 10,
+    "305": 11,
+    "星体差分机": 11,
+    "CELESTIALDIFFERENTIATOR": 11,
+    "304": 12,
+    "筑城者的贝洛伯格": 12,
+    "BELOBOGOFTHEARCHITECTS": 12,
+    "303": 13,
+    "泛银河商业公司": 13,
+    "PANCOSMICCOMMERCIALENTERPRISE": 13,
+    "302": 14,
+    "不老者的仙舟": 14,
+    "FLEETOFTHEAGELESS": 14,
+    "301": 15,
+    "太空封印站": 15,
+    "SPACESEALINGSTATION": 15,
+    "120": 16,
+    "风举云飞的勇烈": 16,
+    "THEWINDSOARINGVALOROUS": 16,
+    "119": 17,
+    "荡除蠹灾的铁骑": 17,
+    "IRONCAVALRYAGAINSTTHESCOURGE": 17,
+    "118": 18,
+    "机心戏梦的钟表匠": 18,
+    "WATCHMAKER,MASTEROFDREAMMACHINATIONS": 18,
+    "117": 19,
+    "死水深潜的先驱": 19,
+    "PIONEERDIVEROFDEADWATERS": 19,
+    "116": 20,
+    "幽锁深牢的系囚": 20,
+    "PRISONERINDEEPCONFINEMENT": 20,
+    "115": 21,
+    "毁烬焚骨的大公": 21,
+    "THEASHBLAZINGGRANDDUKE": 21,
+    "114": 22,
+    "骇域漫游的信使": 22,
+    "MESSENGERTRAVERSINGHACKERSPACE": 22,
+    "113": 23,
+    "宝命长存的莳者": 23,
+    "LONGEVOUSDISCIPLE": 23,
+    "112": 24,
+    "盗匪荒漠的废土客": 24,
+    "WASTELANDEROFBANDITRYDESERT": 24,
+    "111": 25,
+    "流星追迹的怪盗": 25,
+    "THIEFOFSHOOTINGMETEOR": 25,
+    "110": 26,
+    "晨昏交界的翔鹰": 26,
+    "EAGLEOFTWILIGHTLINE": 26,
+    "109": 27,
+    "激奏雷电的乐队": 27,
+    "BANDOFSIZZLINGTHUNDER": 27,
+    "108": 28,
+    "繁星璀璨的天才": 28,
+    "GENIUSOFBRILLIANTSTARS": 28,
+    "107": 29,
+    "熔岩锻铸的火匠": 29,
+    "FIRESMITHOFLAVAFORGING": 29,
+    "106": 30,
+    "戍卫风雪的铁卫": 30,
+    "GUARDOFWUTHERINGSNOW": 30,
+    "105": 31,
+    "街头出身的拳王": 31,
+    "CHAMPIONOFSTREETWISEBOXING": 31,
+    "104": 32,
+    "密林卧雪的猎人": 32,
+    "HUNTEROFGLACIALFOREST": 32,
+    "103": 33,
+    "净庭教宗的圣骑士": 33,
+    "KNIGHTOFPURITYPALACE": 33,
+    "102": 34,
+    "野穗伴行的快枪手": 34,
+    "MUSKETEEROFWILDWHEAT": 34,
+    "101": 35,
+    "云无留迹的过客": 35,
+    "PASSERBYOFWANDERINGCLOUD": 35
 }
 
 var _changelog_avatar = {
-    "1309": {},
-    "1315": {
-        "v2": [
-            "Overworld shoot distance @40m → 15m#<br>Reference: March 7th 14.4m, Bronya 14m, Qingque 12m."
-        ]
-    },
-    "8005": {},
-    "8006": {}
+    "1310": "",
+    "1314": ""
 }
 
 var _changelog_veradd = {
@@ -4217,39 +4361,96 @@ var _hidden = [
     }
 ]
 
-var cl_select = {
-    "v4 - v5": 4,
-    "v3 - v4": 3,
-    "v2 - v3": 2,
-    "v1 - v2": 1
-}
+var cl_select = {}
 
 var cl_vers = [
-    "v1",
-    "v2",
-    "v3",
-    "v4",
-    "v5"
+    "v1"
 ]
 
 var _diff_avatar = [
-    1309,
-    1315,
-    8005,
-    8006
+    1310,
+    1314
 ]
 
 var _diff_weapon = [
-    23027,
-    21044,
-    22002,
-    23026
+    24004,
+    23025,
+    23028,
+    21045
 ]
 
 var _weapon = [
     {
+        "_id": 23028,
+        "Name": "Yet Hope Is Priceless",
+        "Rarity": 5,
+        "Path": "Erudition",
+        "Skill": 23028,
+        "Pic": "23028.png",
+        "Mat": [
+            114003,
+            110203
+        ],
+        "Stats": {
+            "HP": 952.56,
+            "ATK": 582.12,
+            "DEF": 529.2
+        }
+    },
+    {
+        "_id": 23025,
+        "Name": "Whereabouts Should Dreams Rest",
+        "Rarity": 5,
+        "Path": "Destruction",
+        "Skill": 23025,
+        "Pic": "23025.png",
+        "Mat": [
+            114013,
+            110183
+        ],
+        "Stats": {
+            "HP": 846.72,
+            "ATK": 635.04,
+            "DEF": 529.2
+        }
+    },
+    {
+        "_id": 24004,
+        "Name": "Eternal Calculus",
+        "Rarity": 5,
+        "Path": "Erudition",
+        "Skill": 24004,
+        "Pic": "24004.png",
+        "Mat": [
+            111003,
+            110203
+        ],
+        "Stats": {
+            "HP": 1058.4,
+            "ATK": 529.2,
+            "DEF": 396.9
+        }
+    },
+    {
+        "_id": 21045,
+        "Name": "After the Charmony Fall",
+        "Rarity": 4,
+        "Path": "Erudition",
+        "Skill": 21045,
+        "Pic": "21045.png",
+        "Mat": [
+            114013,
+            110203
+        ],
+        "Stats": {
+            "HP": 846.72,
+            "ATK": 476.28,
+            "DEF": 396.9
+        }
+    },
+    {
         "_id": 23027,
-        "Name": "두 번째 생명을 향해",
+        "Name": "Sailing Towards a Second Life",
         "Rarity": 5,
         "Path": "Hunt",
         "Skill": 23027,
@@ -4266,7 +4467,7 @@ var _weapon = [
     },
     {
         "_id": 23026,
-        "Name": "찬란하게 빛나는 밤",
+        "Name": "Flowing Nightglow",
         "Rarity": 5,
         "Path": "Harmony",
         "Skill": 23026,
@@ -4282,42 +4483,8 @@ var _weapon = [
         }
     },
     {
-        "_id": 22002,
-        "Name": "내일을 위한 여정",
-        "Rarity": 4,
-        "Path": "Harmony",
-        "Skill": 22002,
-        "Pic": "22002.png",
-        "Mat": [
-            114003,
-            110233
-        ],
-        "Stats": {
-            "HP": 952.56,
-            "ATK": 476.28,
-            "DEF": 330.75
-        }
-    },
-    {
-        "_id": 21044,
-        "Name": "끝없는 춤",
-        "Rarity": 4,
-        "Path": "Nihility",
-        "Skill": 21044,
-        "Pic": "21044.png",
-        "Mat": [
-            114013,
-            110223
-        ],
-        "Stats": {
-            "HP": 952.56,
-            "ATK": 476.28,
-            "DEF": 330.75
-        }
-    },
-    {
         "_id": 23024,
-        "Name": "흘러가는 강가를 따라",
+        "Name": "Along the Passing Shore",
         "Rarity": 5,
         "Path": "Nihility",
         "Skill": 23024,
@@ -4334,7 +4501,7 @@ var _weapon = [
     },
     {
         "_id": 23023,
-        "Name": "언제나 불공평한 운명",
+        "Name": "Inherently Unjust Destiny",
         "Rarity": 5,
         "Path": "Preservation",
         "Skill": 23023,
@@ -4351,7 +4518,7 @@ var _weapon = [
     },
     {
         "_id": 23022,
-        "Name": "시간의 기억에 대한 재구성",
+        "Name": "Reforged Remembrance",
         "Rarity": 5,
         "Path": "Nihility",
         "Skill": 23022,
@@ -4368,7 +4535,7 @@ var _weapon = [
     },
     {
         "_id": 23021,
-        "Name": "속세에서의 유희",
+        "Name": "Earthly Escapade",
         "Rarity": 5,
         "Path": "Harmony",
         "Skill": 23021,
@@ -4385,7 +4552,7 @@ var _weapon = [
     },
     {
         "_id": 23020,
-        "Name": "순수 사유의 세례",
+        "Name": "Baptism of Pure Thought",
         "Rarity": 5,
         "Path": "Hunt",
         "Skill": 23020,
@@ -4402,7 +4569,7 @@ var _weapon = [
     },
     {
         "_id": 23019,
-        "Name": "거울 속 지난날의 나",
+        "Name": "Past Self in Mirror",
         "Rarity": 5,
         "Path": "Harmony",
         "Skill": 23019,
@@ -4419,7 +4586,7 @@ var _weapon = [
     },
     {
         "_id": 23018,
-        "Name": "눈에 담긴 순간",
+        "Name": "An Instant Before A Gaze",
         "Rarity": 5,
         "Path": "Erudition",
         "Skill": 23018,
@@ -4436,7 +4603,7 @@ var _weapon = [
     },
     {
         "_id": 23017,
-        "Name": "섬뜩한 밤",
+        "Name": "Night of Fright",
         "Rarity": 5,
         "Path": "Abundance",
         "Skill": 23017,
@@ -4453,7 +4620,7 @@ var _weapon = [
     },
     {
         "_id": 23016,
-        "Name": "고민, 그리고 행복",
+        "Name": "Worrisome, Blissful",
         "Rarity": 5,
         "Path": "Hunt",
         "Skill": 23016,
@@ -4470,7 +4637,7 @@ var _weapon = [
     },
     {
         "_id": 23015,
-        "Name": "태양보다 밝게 빛나는 것",
+        "Name": "Brighter Than the Sun",
         "Rarity": 5,
         "Path": "Destruction",
         "Skill": 23015,
@@ -4487,7 +4654,7 @@ var _weapon = [
     },
     {
         "_id": 23014,
-        "Name": "이 몸이 검이니",
+        "Name": "I Shall Be My Own Sword",
         "Rarity": 5,
         "Path": "Destruction",
         "Skill": 23014,
@@ -4504,7 +4671,7 @@ var _weapon = [
     },
     {
         "_id": 23013,
-        "Name": "세월은 흐를 뿐",
+        "Name": "Time Waits for No One",
         "Rarity": 5,
         "Path": "Abundance",
         "Skill": 23013,
@@ -4521,7 +4688,7 @@ var _weapon = [
     },
     {
         "_id": 23012,
-        "Name": "깊게 든 단잠",
+        "Name": "Sleep Like the Dead",
         "Rarity": 5,
         "Path": "Hunt",
         "Skill": 23012,
@@ -4538,7 +4705,7 @@ var _weapon = [
     },
     {
         "_id": 23011,
-        "Name": "그녀는 두 눈을 감았네",
+        "Name": "She Already Shut Her Eyes",
         "Rarity": 5,
         "Path": "Preservation",
         "Skill": 23011,
@@ -4555,7 +4722,7 @@ var _weapon = [
     },
     {
         "_id": 23010,
-        "Name": "동트기 전",
+        "Name": "Before Dawn",
         "Rarity": 5,
         "Path": "Erudition",
         "Skill": 23010,
@@ -4572,7 +4739,7 @@ var _weapon = [
     },
     {
         "_id": 23009,
-        "Name": "닿을 수 없는 저편",
+        "Name": "The Unreachable Side",
         "Rarity": 5,
         "Path": "Destruction",
         "Skill": 23009,
@@ -4589,7 +4756,7 @@ var _weapon = [
     },
     {
         "_id": 23008,
-        "Name": "관의 울림",
+        "Name": "Echoes of the Coffin",
         "Rarity": 5,
         "Path": "Abundance",
         "Skill": 23008,
@@ -4606,7 +4773,7 @@ var _weapon = [
     },
     {
         "_id": 23007,
-        "Name": "계속 내리는 비",
+        "Name": "Incessant Rain",
         "Rarity": 5,
         "Path": "Nihility",
         "Skill": 23007,
@@ -4623,7 +4790,7 @@ var _weapon = [
     },
     {
         "_id": 23006,
-        "Name": "필요한 건 기다림뿐",
+        "Name": "Patience Is All You Need",
         "Rarity": 5,
         "Path": "Nihility",
         "Skill": 23006,
@@ -4640,7 +4807,7 @@ var _weapon = [
     },
     {
         "_id": 23005,
-        "Name": "승리의 순간",
+        "Name": "Moment of Victory",
         "Rarity": 5,
         "Path": "Preservation",
         "Skill": 23005,
@@ -4657,7 +4824,7 @@ var _weapon = [
     },
     {
         "_id": 23004,
-        "Name": "세계의 이름으로",
+        "Name": "In the Name of the World",
         "Rarity": 5,
         "Path": "Nihility",
         "Skill": 23004,
@@ -4674,7 +4841,7 @@ var _weapon = [
     },
     {
         "_id": 23003,
-        "Name": "아직 전투는 끝나지 않았다",
+        "Name": "But the Battle Isn't Over",
         "Rarity": 5,
         "Path": "Harmony",
         "Skill": 23003,
@@ -4691,7 +4858,7 @@ var _weapon = [
     },
     {
         "_id": 23002,
-        "Name": "대체할 수 없는 것",
+        "Name": "Something Irreplaceable",
         "Rarity": 5,
         "Path": "Destruction",
         "Skill": 23002,
@@ -4708,7 +4875,7 @@ var _weapon = [
     },
     {
         "_id": 23001,
-        "Name": "야경 속에서",
+        "Name": "In the Night",
         "Rarity": 5,
         "Path": "Hunt",
         "Skill": 23001,
@@ -4725,7 +4892,7 @@ var _weapon = [
     },
     {
         "_id": 23000,
-        "Name": "은하철도의 밤",
+        "Name": "Night on the Milky Way",
         "Rarity": 5,
         "Path": "Erudition",
         "Skill": 23000,
@@ -4742,7 +4909,7 @@ var _weapon = [
     },
     {
         "_id": 24003,
-        "Name": "고독의 치유",
+        "Name": "Solitary Healing",
         "Rarity": 5,
         "Path": "Nihility",
         "Skill": 24003,
@@ -4759,7 +4926,7 @@ var _weapon = [
     },
     {
         "_id": 24002,
-        "Name": "기억의 소재",
+        "Name": "Texture of Memories",
         "Rarity": 5,
         "Path": "Preservation",
         "Skill": 24002,
@@ -4776,7 +4943,7 @@ var _weapon = [
     },
     {
         "_id": 24001,
-        "Name": "별바다 순항",
+        "Name": "Cruising in the Stellar Sea",
         "Rarity": 5,
         "Path": "Hunt",
         "Skill": 24001,
@@ -4793,7 +4960,7 @@ var _weapon = [
     },
     {
         "_id": 24000,
-        "Name": "어떤 에이언즈의 몰락",
+        "Name": "On the Fall of an Aeon",
         "Rarity": 5,
         "Path": "Destruction",
         "Skill": 24000,
@@ -4809,8 +4976,25 @@ var _weapon = [
         }
     },
     {
+        "_id": 22002,
+        "Name": "For Tomorrow's Journey",
+        "Rarity": 4,
+        "Path": "Harmony",
+        "Skill": 22002,
+        "Pic": "22002.png",
+        "Mat": [
+            114003,
+            110233
+        ],
+        "Stats": {
+            "HP": 952.56,
+            "ATK": 476.28,
+            "DEF": 330.75
+        }
+    },
+    {
         "_id": 22001,
-        "Name": "저기, 나 여기 있어",
+        "Name": "Hey, Over Here",
         "Rarity": 4,
         "Path": "Abundance",
         "Skill": 22001,
@@ -4827,7 +5011,7 @@ var _weapon = [
     },
     {
         "_id": 22000,
-        "Name": "초보자 임무 시작 전",
+        "Name": "Before the Tutorial Mission Starts",
         "Rarity": 4,
         "Path": "Nihility",
         "Skill": 22000,
@@ -4843,8 +5027,25 @@ var _weapon = [
         }
     },
     {
+        "_id": 21044,
+        "Name": "Boundless Choreo",
+        "Rarity": 4,
+        "Path": "Nihility",
+        "Skill": 21044,
+        "Pic": "21044.png",
+        "Mat": [
+            114013,
+            110223
+        ],
+        "Stats": {
+            "HP": 952.56,
+            "ATK": 476.28,
+            "DEF": 330.75
+        }
+    },
+    {
         "_id": 21043,
-        "Name": "두 사람의 콘서트",
+        "Name": "Concert for Two",
         "Rarity": 4,
         "Path": "Preservation",
         "Skill": 21043,
@@ -4861,7 +5062,7 @@ var _weapon = [
     },
     {
         "_id": 21042,
-        "Name": "마음에 새긴 약속",
+        "Name": "Indelible Promise",
         "Rarity": 4,
         "Path": "Destruction",
         "Skill": 21042,
@@ -4878,7 +5079,7 @@ var _weapon = [
     },
     {
         "_id": 21041,
-        "Name": "쇼타임",
+        "Name": "It's Showtime",
         "Rarity": 4,
         "Path": "Nihility",
         "Skill": 21041,
@@ -4895,7 +5096,7 @@ var _weapon = [
     },
     {
         "_id": 21040,
-        "Name": "은하 함락의 날",
+        "Name": "The Day The Cosmos Fell",
         "Rarity": 4,
         "Path": "Erudition",
         "Skill": 21040,
@@ -4912,7 +5113,7 @@ var _weapon = [
     },
     {
         "_id": 21039,
-        "Name": "운명의 실을 엮다",
+        "Name": "Destiny's Threads Forewoven",
         "Rarity": 4,
         "Path": "Preservation",
         "Skill": 21039,
@@ -4929,7 +5130,7 @@ var _weapon = [
     },
     {
         "_id": 21038,
-        "Name": "불의 먼 곳에서",
+        "Name": "Flames Afar",
         "Rarity": 4,
         "Path": "Destruction",
         "Skill": 21038,
@@ -4946,7 +5147,7 @@ var _weapon = [
     },
     {
         "_id": 21037,
-        "Name": "최후의 승자",
+        "Name": "Final Victor",
         "Rarity": 4,
         "Path": "Hunt",
         "Skill": 21037,
@@ -4963,7 +5164,7 @@ var _weapon = [
     },
     {
         "_id": 21036,
-        "Name": "좋은꿈 마을 대모험",
+        "Name": "Dreamville Adventure",
         "Rarity": 4,
         "Path": "Harmony",
         "Skill": 21036,
@@ -4980,7 +5181,7 @@ var _weapon = [
     },
     {
         "_id": 21035,
-        "Name": "무엇이 진실인가",
+        "Name": "What Is Real?",
         "Rarity": 4,
         "Path": "Abundance",
         "Skill": 21035,
@@ -4997,7 +5198,7 @@ var _weapon = [
     },
     {
         "_id": 21034,
-        "Name": "오늘도 평화로운 하루",
+        "Name": "Today Is Another Peaceful Day",
         "Rarity": 4,
         "Path": "Erudition",
         "Skill": 21034,
@@ -5014,7 +5215,7 @@ var _weapon = [
     },
     {
         "_id": 21033,
-        "Name": "도망칠 곳은 없다",
+        "Name": "Nowhere to Run",
         "Rarity": 4,
         "Path": "Destruction",
         "Skill": 21033,
@@ -5031,7 +5232,7 @@ var _weapon = [
     },
     {
         "_id": 21032,
-        "Name": "누월재운의 뜻",
+        "Name": "Carve the Moon, Weave the Clouds",
         "Rarity": 4,
         "Path": "Harmony",
         "Skill": 21032,
@@ -5048,7 +5249,7 @@ var _weapon = [
     },
     {
         "_id": 21031,
-        "Name": "또다시 저승으로",
+        "Name": "Return to Darkness",
         "Rarity": 4,
         "Path": "Hunt",
         "Skill": 21031,
@@ -5065,7 +5266,7 @@ var _weapon = [
     },
     {
         "_id": 21030,
-        "Name": "이게 바로 나야!",
+        "Name": "This Is Me!",
         "Rarity": 4,
         "Path": "Preservation",
         "Skill": 21030,
@@ -5082,7 +5283,7 @@ var _weapon = [
     },
     {
         "_id": 21029,
-        "Name": "훗날 기약",
+        "Name": "We Will Meet Again",
         "Rarity": 4,
         "Path": "Nihility",
         "Skill": 21029,
@@ -5099,7 +5300,7 @@ var _weapon = [
     },
     {
         "_id": 21028,
-        "Name": "따듯한 밤은 길지 않고",
+        "Name": "Warmth Shortens Cold Nights",
         "Rarity": 4,
         "Path": "Abundance",
         "Skill": 21028,
@@ -5116,7 +5317,7 @@ var _weapon = [
     },
     {
         "_id": 21027,
-        "Name": "느낌 있는 아침 식사 루틴",
+        "Name": "The Seriousness of Breakfast",
         "Rarity": 4,
         "Path": "Erudition",
         "Skill": 21027,
@@ -5133,7 +5334,7 @@ var _weapon = [
     },
     {
         "_id": 21026,
-        "Name": "멍! 산책 시간!",
+        "Name": "Woof! Walk Time!",
         "Rarity": 4,
         "Path": "Destruction",
         "Skill": 21026,
@@ -5150,7 +5351,7 @@ var _weapon = [
     },
     {
         "_id": 21025,
-        "Name": "과거와 미래",
+        "Name": "Past and Future",
         "Rarity": 4,
         "Path": "Harmony",
         "Skill": 21025,
@@ -5167,7 +5368,7 @@ var _weapon = [
     },
     {
         "_id": 21024,
-        "Name": "움트는 봄물",
+        "Name": "River Flows in Spring",
         "Rarity": 4,
         "Path": "Hunt",
         "Skill": 21024,
@@ -5184,7 +5385,7 @@ var _weapon = [
     },
     {
         "_id": 21023,
-        "Name": "우리는 와일드 파이어",
+        "Name": "We Are Wildfire",
         "Rarity": 4,
         "Path": "Preservation",
         "Skill": 21023,
@@ -5201,7 +5402,7 @@ var _weapon = [
     },
     {
         "_id": 21022,
-        "Name": "페르마타",
+        "Name": "Fermata",
         "Rarity": 4,
         "Path": "Nihility",
         "Skill": 21022,
@@ -5218,7 +5419,7 @@ var _weapon = [
     },
     {
         "_id": 21021,
-        "Name": "등가교환",
+        "Name": "Quid Pro Quo",
         "Rarity": 4,
         "Path": "Abundance",
         "Skill": 21021,
@@ -5235,7 +5436,7 @@ var _weapon = [
     },
     {
         "_id": 21020,
-        "Name": "천재들의 휴식",
+        "Name": "Geniuses' Repose",
         "Rarity": 4,
         "Path": "Erudition",
         "Skill": 21020,
@@ -5252,7 +5453,7 @@ var _weapon = [
     },
     {
         "_id": 21019,
-        "Name": "푸른 하늘 아래",
+        "Name": "Under the Blue Sky",
         "Rarity": 4,
         "Path": "Destruction",
         "Skill": 21019,
@@ -5269,7 +5470,7 @@ var _weapon = [
     },
     {
         "_id": 21018,
-        "Name": "댄스! 댄스! 댄스!",
+        "Name": "Dance! Dance! Dance!",
         "Rarity": 4,
         "Path": "Harmony",
         "Skill": 21018,
@@ -5286,7 +5487,7 @@ var _weapon = [
     },
     {
         "_id": 21017,
-        "Name": "팔로우를 부탁해!",
+        "Name": "Subscribe for More!",
         "Rarity": 4,
         "Path": "Hunt",
         "Skill": 21017,
@@ -5303,7 +5504,7 @@ var _weapon = [
     },
     {
         "_id": 21016,
-        "Name": "우주 시장 동향",
+        "Name": "Trend of the Universal Market",
         "Rarity": 4,
         "Path": "Preservation",
         "Skill": 21016,
@@ -5320,7 +5521,7 @@ var _weapon = [
     },
     {
         "_id": 21015,
-        "Name": "땀방울처럼 빛나는 결심",
+        "Name": "Resolution Shines As Pearls of Sweat",
         "Rarity": 4,
         "Path": "Nihility",
         "Skill": 21015,
@@ -5337,7 +5538,7 @@ var _weapon = [
     },
     {
         "_id": 21014,
-        "Name": "알맞은 타이밍",
+        "Name": "Perfect Timing",
         "Rarity": 4,
         "Path": "Abundance",
         "Skill": 21014,
@@ -5354,7 +5555,7 @@ var _weapon = [
     },
     {
         "_id": 21013,
-        "Name": "세상을 진정시키지 마",
+        "Name": "Make the World Clamor",
         "Rarity": 4,
         "Path": "Erudition",
         "Skill": 21013,
@@ -5371,7 +5572,7 @@ var _weapon = [
     },
     {
         "_id": 21012,
-        "Name": "비밀 맹세",
+        "Name": "A Secret Vow",
         "Rarity": 4,
         "Path": "Destruction",
         "Skill": 21012,
@@ -5388,7 +5589,7 @@ var _weapon = [
     },
     {
         "_id": 21011,
-        "Name": "행성과의 만남",
+        "Name": "Planetary Rendezvous",
         "Rarity": 4,
         "Path": "Harmony",
         "Skill": 21011,
@@ -5405,7 +5606,7 @@ var _weapon = [
     },
     {
         "_id": 21010,
-        "Name": "논검",
+        "Name": "Swordplay",
         "Rarity": 4,
         "Path": "Hunt",
         "Skill": 21010,
@@ -5422,7 +5623,7 @@ var _weapon = [
     },
     {
         "_id": 21009,
-        "Name": "랜도의 선택",
+        "Name": "Landau's Choice",
         "Rarity": 4,
         "Path": "Preservation",
         "Skill": 21009,
@@ -5439,7 +5640,7 @@ var _weapon = [
     },
     {
         "_id": 21008,
-        "Name": "사냥감의 시선",
+        "Name": "Eyes of the Prey",
         "Rarity": 4,
         "Path": "Nihility",
         "Skill": 21008,
@@ -5456,7 +5657,7 @@ var _weapon = [
     },
     {
         "_id": 21007,
-        "Name": "같은 심정",
+        "Name": "Shared Feeling",
         "Rarity": 4,
         "Path": "Abundance",
         "Skill": 21007,
@@ -5473,7 +5674,7 @@ var _weapon = [
     },
     {
         "_id": 21006,
-        "Name": "「나」의 탄생",
+        "Name": "The Birth of the Self",
         "Rarity": 4,
         "Path": "Erudition",
         "Skill": 21006,
@@ -5490,7 +5691,7 @@ var _weapon = [
     },
     {
         "_id": 21005,
-        "Name": "두더지파가 환영해",
+        "Name": "The Moles Welcome You",
         "Rarity": 4,
         "Path": "Destruction",
         "Skill": 21005,
@@ -5507,7 +5708,7 @@ var _weapon = [
     },
     {
         "_id": 21004,
-        "Name": "기억 속 모습",
+        "Name": "Memories of the Past",
         "Rarity": 4,
         "Path": "Harmony",
         "Skill": 21004,
@@ -5524,7 +5725,7 @@ var _weapon = [
     },
     {
         "_id": 21003,
-        "Name": "침묵만이",
+        "Name": "Only Silence Remains",
         "Rarity": 4,
         "Path": "Hunt",
         "Skill": 21003,
@@ -5541,7 +5742,7 @@ var _weapon = [
     },
     {
         "_id": 21002,
-        "Name": "여생의 첫날",
+        "Name": "Day One of My New Life",
         "Rarity": 4,
         "Path": "Preservation",
         "Skill": 21002,
@@ -5558,7 +5759,7 @@ var _weapon = [
     },
     {
         "_id": 21001,
-        "Name": "밤 인사와 잠든 얼굴",
+        "Name": "Good Night and Sleep Well",
         "Rarity": 4,
         "Path": "Nihility",
         "Skill": 21001,
@@ -5575,7 +5776,7 @@ var _weapon = [
     },
     {
         "_id": 21000,
-        "Name": "수술 후의 대화",
+        "Name": "Post-Op Conversation",
         "Rarity": 4,
         "Path": "Abundance",
         "Skill": 21000,
@@ -5592,7 +5793,7 @@ var _weapon = [
     },
     {
         "_id": 20020,
-        "Name": "식견",
+        "Name": "Sagacity",
         "Rarity": 3,
         "Path": "Erudition",
         "Skill": 20020,
@@ -5609,7 +5810,7 @@ var _weapon = [
     },
     {
         "_id": 20019,
-        "Name": "어울림",
+        "Name": "Mediation",
         "Rarity": 3,
         "Path": "Harmony",
         "Skill": 20019,
@@ -5626,7 +5827,7 @@ var _weapon = [
     },
     {
         "_id": 20018,
-        "Name": "숨은 그림자",
+        "Name": "Hidden Shadow",
         "Rarity": 3,
         "Path": "Nihility",
         "Skill": 20018,
@@ -5643,7 +5844,7 @@ var _weapon = [
     },
     {
         "_id": 20017,
-        "Name": "강토 개척",
+        "Name": "Pioneering",
         "Rarity": 3,
         "Path": "Preservation",
         "Skill": 20017,
@@ -5660,7 +5861,7 @@ var _weapon = [
     },
     {
         "_id": 20016,
-        "Name": "전멸",
+        "Name": "Mutual Demise",
         "Rarity": 3,
         "Path": "Destruction",
         "Skill": 20016,
@@ -5677,7 +5878,7 @@ var _weapon = [
     },
     {
         "_id": 20015,
-        "Name": "증식",
+        "Name": "Multiplication",
         "Rarity": 3,
         "Path": "Abundance",
         "Skill": 20015,
@@ -5694,7 +5895,7 @@ var _weapon = [
     },
     {
         "_id": 20014,
-        "Name": "대립",
+        "Name": "Adversarial",
         "Rarity": 3,
         "Path": "Hunt",
         "Skill": 20014,
@@ -5711,7 +5912,7 @@ var _weapon = [
     },
     {
         "_id": 20013,
-        "Name": "영험한 열쇠",
+        "Name": "Passkey",
         "Rarity": 3,
         "Path": "Erudition",
         "Skill": 20013,
@@ -5728,7 +5929,7 @@ var _weapon = [
     },
     {
         "_id": 20012,
-        "Name": "맞물린 톱니",
+        "Name": "Meshing Cogs",
         "Rarity": 3,
         "Path": "Harmony",
         "Skill": 20012,
@@ -5745,7 +5946,7 @@ var _weapon = [
     },
     {
         "_id": 20011,
-        "Name": "심연의 고리",
+        "Name": "Loop",
         "Rarity": 3,
         "Path": "Nihility",
         "Skill": 20011,
@@ -5762,7 +5963,7 @@ var _weapon = [
     },
     {
         "_id": 20010,
-        "Name": "수비",
+        "Name": "Defense",
         "Rarity": 3,
         "Path": "Preservation",
         "Skill": 20010,
@@ -5779,7 +5980,7 @@ var _weapon = [
     },
     {
         "_id": 20009,
-        "Name": "무너진 행복",
+        "Name": "Shattered Home",
         "Rarity": 3,
         "Path": "Destruction",
         "Skill": 20009,
@@ -5796,7 +5997,7 @@ var _weapon = [
     },
     {
         "_id": 20008,
-        "Name": "알찬 열매",
+        "Name": "Fine Fruit",
         "Rarity": 3,
         "Path": "Abundance",
         "Skill": 20008,
@@ -5813,7 +6014,7 @@ var _weapon = [
     },
     {
         "_id": 20007,
-        "Name": "시위를 떠난 화살",
+        "Name": "Darting Arrow",
         "Rarity": 3,
         "Path": "Hunt",
         "Skill": 20007,
@@ -5830,7 +6031,7 @@ var _weapon = [
     },
     {
         "_id": 20006,
-        "Name": "아카이브",
+        "Name": "Data Bank",
         "Rarity": 3,
         "Path": "Erudition",
         "Skill": 20006,
@@ -5847,7 +6048,7 @@ var _weapon = [
     },
     {
         "_id": 20005,
-        "Name": "합창",
+        "Name": "Chorus",
         "Rarity": 3,
         "Path": "Harmony",
         "Skill": 20005,
@@ -5864,7 +6065,7 @@ var _weapon = [
     },
     {
         "_id": 20004,
-        "Name": "그윽",
+        "Name": "Void",
         "Rarity": 3,
         "Path": "Nihility",
         "Skill": 20004,
@@ -5881,7 +6082,7 @@ var _weapon = [
     },
     {
         "_id": 20003,
-        "Name": "앰버",
+        "Name": "Amber",
         "Rarity": 3,
         "Path": "Preservation",
         "Skill": 20003,
@@ -5898,7 +6099,7 @@ var _weapon = [
     },
     {
         "_id": 20002,
-        "Name": "천경",
+        "Name": "Collapsing Sky",
         "Rarity": 3,
         "Path": "Destruction",
         "Skill": 20002,
@@ -5915,7 +6116,7 @@ var _weapon = [
     },
     {
         "_id": 20001,
-        "Name": "풍작",
+        "Name": "Cornucopia",
         "Rarity": 3,
         "Path": "Abundance",
         "Skill": 20001,
@@ -5932,7 +6133,7 @@ var _weapon = [
     },
     {
         "_id": 20000,
-        "Name": "화살촉",
+        "Name": "Arrows",
         "Rarity": 3,
         "Path": "Hunt",
         "Skill": 20000,
@@ -5951,289 +6152,323 @@ var _weapon = [
 
 var _relic = [
     {
+        "_id": 316,
+        "Name": "Forge of the Kalpagni Lantern",
+        "Icon": "71035.png",
+        "Skills": [
+            "Increase the wearer's SPD by <b>6.0%</b>. When the wearer hits enemy targets with Fire Weakness, the wearer's Break Effect increases by <b>40.0%</b>, lasting for <b>1.0</b> turn(s)."
+        ]
+    },
+    {
+        "_id": 315,
+        "Name": "Duran, Dynasty of Running Wolves",
+        "Icon": "71034.png",
+        "Skills": [
+            "When allies use follow-up attacks, the wearer receives 1 stack of Merit, stacking up to <b>6.0</b> times. Every stack of Merit increases the DMG dealt by the wearer's follow-up attacks by <b>4.0%</b>. When there are <b>6.0</b> stacks, additionally increases the wearer's CRIT DMG by <b>24.0%</b>."
+        ]
+    },
+    {
         "_id": 314,
-        "Name": "이즈모 현세와 타카마 신국",
+        "Name": "Izumo Gensei and Takama Divine Realm",
         "Icon": "71031.png",
         "Skills": [
-            "장착한 캐릭터의 공격력이 <b>12.0%</b> 증가한다. 전투 진입 시 장착한 캐릭터와 운명의 길이 같은 동료가 최소 1명 존재할 경우, 장착한 캐릭터의 치명타 확률이 <b>12.0%</b> 증가한다"
+            "Increases the wearer's ATK by <b>12.0%</b>. When entering battle, if at least one other ally follows the same Path as the wearer, then the wearer's CRIT Rate increases by <b>12.0%</b>."
         ]
     },
     {
         "_id": 313,
-        "Name": "주인 없는 황폐한 별 츠가냐",
+        "Name": "Sigonia, the Unclaimed Desolation",
         "Icon": "71030.png",
         "Skills": [
-            "장착한 캐릭터의 치명타 확률이 <b>4.0%</b> 증가한다. 적이 처치될 시 장착한 캐릭터의 치명타 피해가 <b>4.0%</b> 증가한다. 최대 중첩수: <b>10.0</b>"
+            "Increases the wearer's CRIT Rate by <b>4.0%</b>. When an enemy target gets defeated, the wearer's CRIT DMG increases by <b>4.0%</b>, stacking up to <b>10.0</b> time(s)."
         ]
     },
     {
         "_id": 312,
-        "Name": "꿈의 땅 페나코니",
+        "Name": "Penacony, Land of the Dreams",
         "Icon": "71027.png",
         "Skills": [
-            "장착한 캐릭터의 에너지 회복효율이 <b>5.0%</b> 증가한다. 장착한 캐릭터와 같은 속성의 파티 내 다른 아군 캐릭터가 주는 피해가 <b>10.0%</b> 증가한다"
+            "Increases wearer's Energy Regeneration Rate by <b>5.0%</b>. Increases DMG by <b>10.0%</b> for all other allies that are of the same Type as the wearer."
         ]
     },
     {
         "_id": 311,
-        "Name": "창공 전선 그라모스",
+        "Name": "Firmament Frontline: Glamoth",
         "Icon": "71026.png",
         "Skills": [
-            "장착한 캐릭터의 공격력이 <b>12.0%</b> 증가한다. 장착한 캐릭터의 속도가 <b>135.0</b>/<b>160.0</b> 이상일 경우, 장착한 캐릭터가 가하는 피해가 <b>12.0%</b>/<b>18.0%</b> 증가한다"
+            "Increases the wearer's ATK by <b>12.0%</b>. When the wearer's SPD is equal to or higher than <b>135.0</b>/<b>160.0</b>, the wearer deals <b>12.0%</b>/<b>18.0%</b> more DMG."
         ]
     },
     {
         "_id": 310,
-        "Name": "부러진 용골",
+        "Name": "Broken Keel",
         "Icon": "71023.png",
         "Skills": [
-            "장착한 캐릭터의 효과 저항이 <b>10.0%</b> 증가한다. 장착한 캐릭터의 효과 저항이 <b>30.0%</b> 이상일 경우 모든 아군의 치명타 피해가 <b>10.0%</b> 증가한다"
+            "Increases the wearer's Effect RES by <b>10.0%</b>. When the wearer's Effect RES is at <b>30.0%</b> or higher, all allies' CRIT DMG increases by <b>10.0%</b>."
         ]
     },
     {
         "_id": 309,
-        "Name": "뭇별 경기장",
+        "Name": "Rutilant Arena",
         "Icon": "71022.png",
         "Skills": [
-            "장착한 캐릭터의 치명타 확률이 <b>8.0%</b> 증가한다. 장착한 캐릭터의 치명타 확률이 <b>70.0%</b> 이상일 경우, 일반 공격과 전투 스킬 발동이 가하는 피해가 <b>20.0%</b> 증가한다"
+            "Increases the wearer's CRIT Rate by <b>8.0%</b>. When the wearer's current CRIT Rate reaches <b>70.0%</b> or higher, the wearer's Basic ATK and Skill DMG increase by <b>20.0%</b>."
         ]
     },
     {
         "_id": 308,
-        "Name": "생명의 바커 공",
+        "Name": "Sprightly Vonwacq",
         "Icon": "71019.png",
         "Skills": [
-            "장착한 캐릭터의 에너지 회복효율이 <b>5.0%</b> 증가한다. 장착한 캐릭터의 속도가 <b>120.0</b> 이상일 경우 전투 진입 시 즉시 행동 게이지가 <b>40.0%</b> 증가한다"
+            "Increases the wearer's Energy Regeneration Rate by <b>5.0%</b>. When the wearer's SPD reaches <b>120.0</b> or higher, the wearer's action is Advanced Forward by <b>40.0%</b> immediately upon entering battle."
         ]
     },
     {
         "_id": 307,
-        "Name": "도적국 탈리아",
+        "Name": "Talia: Kingdom of Banditry",
         "Icon": "71018.png",
         "Skills": [
-            "장착한 캐릭터의 격파 특수효과가 <b>16.0%</b> 증가한다. 장착한 캐릭터의 속도가 <b>145.0</b> 이상일 경우 격파 특수효과가 추가로 <b>20.0%</b> 증가한다"
+            "Increases the wearer's Break Effect by <b>16.0%</b>. When the wearer's SPD reaches <b>145.0</b> or higher, the wearer's Break Effect increases by an extra <b>20.0%</b>."
         ]
     },
     {
         "_id": 306,
-        "Name": "회전을 멈춘 살소토",
+        "Name": "Inert Salsotto",
         "Icon": "71017.png",
         "Skills": [
-            "장착한 캐릭터의 치명타 확률이 <b>8.0%</b> 증가한다. 장착한 캐릭터의 치명타 확률이 <b>50.0%</b> 이상일 경우, 필살기와 추가 공격이 가하는 피해가 <b>15.0%</b> 증가한다"
+            "Increases the wearer's CRIT Rate by <b>8.0%</b>. When the wearer's current CRIT Rate reaches <b>50.0%</b> or higher, the wearer's Ultimate and follow-up attack DMG increases by <b>15.0%</b>."
         ]
     },
     {
         "_id": 305,
-        "Name": "천체 차분기관",
+        "Name": "Celestial Differentiator",
         "Icon": "71016.png",
         "Skills": [
-            "장착한 캐릭터의 치명타 피해가 <b>16.0%</b> 증가한다. 장착한 캐릭터의 치명타 피해가 <b>120.0%</b> 이상일 경우, 전투 진입 후 장착한 캐릭터의 치명타 확률이 <b>60.0%</b> 증가한다. 첫 공격 발동 후까지 지속하고 종료된다"
+            "Increases the wearer's CRIT DMG by <b>16.0%</b>. When the wearer's current CRIT DMG reaches <b>120.0%</b> or higher, after entering battle, the wearer's CRIT Rate increases by <b>60.0%</b> until the end of their first attack."
         ]
     },
     {
         "_id": 304,
-        "Name": "축성가의 벨로보그",
+        "Name": "Belobog of the Architects",
         "Icon": "71015.png",
         "Skills": [
-            "장착한 캐릭터의 방어력이 <b>15.0%</b> 증가한다. 장착한 캐릭터의 효과 명중이 <b>50.0%</b> 이상일 경우 방어력이 추가로 <b>15.0%</b> 증가한다"
+            "Increases the wearer's DEF by <b>15.0%</b>. When the wearer's Effect Hit Rate is <b>50.0%</b> or higher, the wearer gains an extra <b>15.0%</b> DEF."
         ]
     },
     {
         "_id": 303,
-        "Name": "범은하 상사",
+        "Name": "Pan-Cosmic Commercial Enterprise",
         "Icon": "71014.png",
         "Skills": [
-            "장착한 캐릭터의 효과 명중이 <b>10.0%</b> 증가한다. 동시에 장착한 캐릭터의 현재 효과 명중 <b>25.0%</b>만큼의 공격력이 증가하며 최대 <b>25.0%</b> 증가한다"
+            "Increases the wearer's Effect Hit Rate by <b>10.0%</b>. Meanwhile, the wearer's ATK increases by an amount that is equal to <b>25.0%</b> of the current Effect Hit Rate, up to a maximum of <b>25.0%</b>."
         ]
     },
     {
         "_id": 302,
-        "Name": "불로인의 선주",
+        "Name": "Fleet of the Ageless",
         "Icon": "71013.png",
         "Skills": [
-            "장착한 캐릭터의 HP 최대치가 <b>12.0%</b> 증가한다. 장착한 캐릭터의 속도가 <b>120.0</b> 이상일 경우 모든 아군의 공격력이 <b>8.0%</b> 증가한다"
+            "Increases the wearer's Max HP by <b>12.0%</b>. When the wearer's SPD reaches <b>120.0</b> or higher, all allies' ATK increases by <b>8.0%</b>."
         ]
     },
     {
         "_id": 301,
-        "Name": "우주 봉인 정거장",
+        "Name": "Space Sealing Station",
         "Icon": "71012.png",
         "Skills": [
-            "장착한 캐릭터의 공격력이 <b>12.0%</b> 증가한다. 장착한 캐릭터의 속도가 <b>120.0</b> 이상일 경우 공격력이 추가로 <b>12.0%</b> 증가한다"
+            "Increases the wearer's ATK by <b>12.0%</b>. When the wearer's SPD reaches <b>120.0</b> or higher, the wearer's ATK increases by an extra <b>12.0%</b>."
+        ]
+    },
+    {
+        "_id": 120,
+        "Name": "The Wind-Soaring Valorous",
+        "Icon": "71033.png",
+        "Skills": [
+            "ATK increases by <b>12.0%</b>.",
+            "When the wearer uses an Ultimate or launches follow-up attacks, increases the wearer's DMG dealt by <b>20.0%</b>. This effect stacks up to <b>2.0</b> time(s) and will be dispelled at the end of the wearer's turn."
+        ]
+    },
+    {
+        "_id": 119,
+        "Name": "Iron Cavalry Against the Scourge",
+        "Icon": "71032.png",
+        "Skills": [
+            "Increases Break Effect by <b>16.0%</b>.",
+            "If the wearer's Break Effect is <b>150.0%</b>/<b>250.0%</b> or higher, ignores <b>10.0%</b>/<b>18.0%</b> of the enemy target's DEF when dealing Break DMG to them."
         ]
     },
     {
         "_id": 118,
-        "Name": "꿈을 조작하는 시계공",
+        "Name": "Watchmaker, Master of Dream Machinations",
         "Icon": "71029.png",
         "Skills": [
-            "격파 특수효과 <b>16.0%</b> 증가",
-            "장착한 캐릭터가 아군에게 필살기 발동 시, 모든 아군의 격파 특수효과가 <b>30.0%</b> 증가한다. 지속 시간: <b>2.0</b>턴. 해당 효과는 중첩할 수 없다"
+            "Increases Break Effect by <b>16.0%</b>.",
+            "When the wearer uses their Ultimate on an ally, all allies' Break Effect increases by <b>30.0%</b> for <b>2.0</b> turn(s). This effect cannot be stacked."
         ]
     },
     {
         "_id": 117,
-        "Name": "사수에 잠수한 선구자",
+        "Name": "Pioneer Diver of Dead Waters",
         "Icon": "71028.png",
         "Skills": [
-            "디버프 상태의 영향을 받은 적에게 가하는 피해가 <b>12.0%</b> 증가한다",
-            "치명타 확률이 <b>4.0%</b> 증가하고 장착한 캐릭터가 <b>2.0</b>/<b>3.0</b>개 이상의 디버프 효과에 빠진 적에게 가하는 치명타 피해가 <b>8.0%</b>/<b>12.0%</b> 증가한다. 장착한 캐릭터가 적에게 디버프 효과 부여 시 상기 효과가 <b>100%</b> 증가한다, 지속 시간: <b>1.0</b>턴"
+            "Increases DMG dealt to enemies with debuffs by <b>12.0%</b>.",
+            "Increases CRIT Rate by <b>4.0%</b>. The wearer deals <b>8.0%</b>/<b>12.0%</b> increased CRIT DMG to enemies with at least <b>2.0</b>/<b>3.0</b> debuffs. After the wearer inflicts a debuff on enemy targets, the aforementioned effects increase by <b>100%</b>, lasting for <b>1.0</b> turn(s)."
         ]
     },
     {
         "_id": 116,
-        "Name": "깊은 감옥에 수감된 죄수",
+        "Name": "Prisoner in Deep Confinement",
         "Icon": "71025.png",
         "Skills": [
-            "공격력 <b>12.0%</b> 증가",
-            "장착한 캐릭터가 적에게 피해를 가할 시 적이 받는 지속 피해 효과 1개마다 대상의 방어력을 <b>6.0%</b> 무시한다. 지속 피해 효과는 최대 <b>3.0</b>개까지 계산한다"
+            "ATK increases by <b>12.0%</b>.",
+            "For every DoT the target enemy is afflicted with, the wearer will ignore <b>6.0%</b> of its DEF when dealing DMG to it. This effect is valid for a max of <b>3.0</b> DoTs."
         ]
     },
     {
         "_id": 115,
-        "Name": "재와 뼈마저 불사르는 대공",
+        "Name": "The Ashblazing Grand Duke",
         "Icon": "71024.png",
         "Skills": [
-            "추가 공격으로 가하는 피해 <b>20.0%</b> 증가",
-            "장착한 캐릭터가 추가 공격을 가할 시, 추가 공격이 가한 피해 횟수에 따라 피해를 가할 때마다 장착한 캐릭터의 공격력이 <b>6.0%</b> 증가한다. 최대 중첩수: <b>8.0</b>회. 지속 시간: <b>3.0</b>턴. 해당 효과는 장착한 캐릭터가 다음 추가 공격 발동 시 해제된다"
+            "Increases the DMG dealt by follow-up attacks by <b>20.0%</b>.",
+            "When the wearer uses follow-up attacks, increases the wearer's ATK by <b>6.0%</b> for every time the follow-up attack deals DMG. This effect can stack up to <b>8.0</b> time(s) and lasts for <b>3.0</b> turn(s). This effect is removed the next time the wearer uses a follow-up attack."
         ]
     },
     {
         "_id": 114,
-        "Name": "가상공간을 누비는 메신저",
+        "Name": "Messenger Traversing Hackerspace",
         "Icon": "71021.png",
         "Skills": [
-            "속도 <b>6.0%</b> 증가",
-            "장착한 캐릭터가 아군에게 필살기 발동 시 모든 아군의 속도가 <b>12.0%</b> 증가한다. 지속 시간: <b>1.0</b>턴. 해당 효과는 중첩되지 않는다"
+            "Increases SPD by <b>6.0%</b>.",
+            "When the wearer uses their Ultimate on an ally, SPD for all allies increases by <b>12.0%</b> for <b>1.0</b> turn(s). This effect cannot be stacked."
         ]
     },
     {
         "_id": 113,
-        "Name": "장수를 원하는 제자",
+        "Name": "Longevous Disciple",
         "Icon": "71020.png",
         "Skills": [
-            "HP 최대치 <b>12.0%</b> 증가",
-            "장착한 캐릭터가 피격되거나 아군에 의해 HP가 소모되면 치명타 확률이 <b>8.0%</b> 증가한다. 지속 시간: <b>2.0</b>턴. 해당 효과 최대 중첩수: <b>2.0</b>스택"
+            "Increases Max HP by <b>12.0%</b>.",
+            "When the wearer is hit or has their HP consumed by an ally or themselves, their CRIT Rate increases by <b>8.0%</b> for <b>2.0</b> turn(s) and up to <b>2.0</b> stacks."
         ]
     },
     {
         "_id": 112,
-        "Name": "황무지의 도적, 황야인",
+        "Name": "Wastelander of Banditry Desert",
         "Icon": "71011.png",
         "Skills": [
-            "허수 속성 피해 <b>10.0%</b> 증가",
-            "장착한 캐릭터가 디버프 효과에 빠진 적에게 피해를 가할 시 치명타 확률이 <b>10.0%</b> 증가한다. 속박 상태에 빠진 적에게 피해를 가할 시 치명타 피해가 <b>20.0%</b> 증가한다"
+            "Increases Imaginary DMG by <b>10.0%</b>.",
+            "When attacking debuffed enemies, the wearer's CRIT Rate increases by <b>10.0%</b>, and their CRIT DMG increases by <b>20.0%</b> against Imprisoned enemies."
         ]
     },
     {
         "_id": 111,
-        "Name": "유성을 쫓는 괴도",
+        "Name": "Thief of Shooting Meteor",
         "Icon": "71010.png",
         "Skills": [
-            "격파 특수효과 <b>16.0%</b> 증가",
-            "장착한 캐릭터의 격파 특수효과가 <b>16.0%</b> 증가한다. 장착한 캐릭터는 적의 약점을 격파한 후 에너지를 <b>3.0</b>pt 회복한다"
+            "Increases Break Effect by <b>16.0%</b>.",
+            "Increases the wearer's Break Effect by <b>16.0%</b>. After the wearer inflicts Weakness Break on an enemy, regenerates <b>3.0</b> Energy."
         ]
     },
     {
         "_id": 110,
-        "Name": "밤낮의 경계를 나는 매",
+        "Name": "Eagle of Twilight Line",
         "Icon": "71009.png",
         "Skills": [
-            "바람 속성 피해 <b>10.0%</b> 증가",
-            "장착한 캐릭터는 필살기 발동 후 행동 게이지가 <b>25.0%</b> 증가한다"
+            "Increases Wind DMG by <b>10.0%</b>.",
+            "After the wearer uses their Ultimate, their action is Advanced Forward by <b>25.0%</b>."
         ]
     },
     {
         "_id": 109,
-        "Name": "뇌전을 울리는 밴드",
+        "Name": "Band of Sizzling Thunder",
         "Icon": "71008.png",
         "Skills": [
-            "번개 속성 피해 <b>10.0%</b> 증가",
-            "장착한 캐릭터는 전투 스킬 발동 시 공격력이 <b>20.0%</b> 증가한다. 지속 시간: <b>1.0</b>턴"
+            "Increases Lightning DMG by <b>10.0%</b>.",
+            "When the wearer uses their Skill, increases the wearer's ATK by <b>20.0%</b> for <b>1.0</b> turn(s)."
         ]
     },
     {
         "_id": 108,
-        "Name": "별처럼 빛나는 천재",
+        "Name": "Genius of Brilliant Stars",
         "Icon": "71007.png",
         "Skills": [
-            "양자 속성 피해 <b>10.0%</b> 증가",
-            "장착한 캐릭터는 적에게 피해를 줄 때 <b>10.0%</b>의 방어력을 무시한다. 목표가 양자 속성 약점을 보유할 경우, 추가로 <b>10.0%</b>의 방어력을 무시한다"
+            "Increases Quantum DMG by <b>10.0%</b>.",
+            "When the wearer deals DMG to the target enemy, ignores <b>10.0%</b> DEF. If the target enemy has Quantum Weakness, the wearer additionally ignores <b>10.0%</b> DEF."
         ]
     },
     {
         "_id": 107,
-        "Name": "용암 단조의 화장(火匠)",
+        "Name": "Firesmith of Lava-Forging",
         "Icon": "71006.png",
         "Skills": [
-            "화염 속성 피해 <b>10.0%</b> 증가",
-            "장착한 캐릭터의 전투 스킬이 가하는 피해가 <b>12.0%</b> 증가하고, 필살기 발동 후 다음번 공격이 가하는 화염 속성 피해가 <b>12.0%</b> 증가한다"
+            "Increases Fire DMG by <b>10.0%</b>.",
+            "Increases the wearer's Skill DMG by <b>12.0%</b>. After unleashing Ultimate, increases the wearer's Fire DMG by <b>12.0%</b> for the next attack."
         ]
     },
     {
         "_id": 106,
-        "Name": "눈보라에 맞서는 철위대",
+        "Name": "Guard of Wuthering Snow",
         "Icon": "71005.png",
         "Skills": [
-            "받는 피해 <b>8.0%</b> 감소",
-            "턴 시작 시 장착한 캐릭터의 현재 HP 백분율이 <b>50.0%</b> 이하일 경우, 자신 HP 최대치 <b>8.0%</b>만큼의 HP를 회복하고 에너지를 <b>5.0</b>pt 회복한다"
+            "Reduces DMG taken by <b>8.0%</b>.",
+            "At the beginning of the turn, if the wearer's HP is equal to or less than <b>50.0%</b>, restores HP equal to <b>8.0%</b> of their Max HP and regenerates <b>5.0</b> Energy."
         ]
     },
     {
         "_id": 105,
-        "Name": "스트리트 격투왕",
+        "Name": "Champion of Streetwise Boxing",
         "Icon": "71004.png",
         "Skills": [
-            "물리 속성 피해 <b>10.0%</b> 증가",
-            "장착한 캐릭터는 공격 발동 혹은 피격 후 해당 전투에서 공격력이 <b>5.0%</b> 증가한다. 최대 중첩수: <b>5.0</b>스택"
+            "Increases Physical DMG by <b>10.0%</b>.",
+            "After the wearer attacks or is hit, their ATK increases by <b>5.0%</b> for the rest of the battle. This effect can stack up to <b>5.0</b> time(s)."
         ]
     },
     {
         "_id": 104,
-        "Name": "혹한 밀림의 사냥꾼",
+        "Name": "Hunter of Glacial Forest",
         "Icon": "71003.png",
         "Skills": [
-            "얼음 속성 피해 <b>10.0%</b> 증가",
-            "장착한 캐릭터는 필살기 발동 시 치명타 피해가 <b>25.0%</b> 증가한다. 지속 시간: <b>2.0</b>턴"
+            "Increases Ice DMG by <b>10.0%</b>.",
+            "After the wearer uses their Ultimate, their CRIT DMG increases by <b>25.0%</b> for <b>2.0</b> turn(s)."
         ]
     },
     {
         "_id": 103,
-        "Name": "정토 교황의 팔라딘",
+        "Name": "Knight of Purity Palace",
         "Icon": "71002.png",
         "Skills": [
-            "방어력 <b>15.0%</b> 증가",
-            "장착한 캐릭터가 제공하는 실드량이 <b>20.0%</b> 증가한다"
+            "Increases DEF by <b>15.0%</b>.",
+            "Increases the max DMG that can be absorbed by the Shield created by the wearer by <b>20.0%</b>."
         ]
     },
     {
         "_id": 102,
-        "Name": "들이삭과 동행하는 거너",
+        "Name": "Musketeer of Wild Wheat",
         "Icon": "71001.png",
         "Skills": [
-            "공격력 <b>12.0%</b> 증가",
-            "장착한 캐릭터의 속도가 <b>6.0%</b> 증가한다. 일반 공격이 가하는 피해가 <b>10.0%</b> 증가한다"
+            "ATK increases by <b>12.0%</b>.",
+            "The wearer's SPD increases by <b>6.0%</b> and Basic ATK DMG increases by <b>10.0%</b>."
         ]
     },
     {
         "_id": 101,
-        "Name": "흔적을 남기지 않은 과객",
+        "Name": "Passerby of Wandering Cloud",
         "Icon": "71000.png",
         "Skills": [
-            "치유량 <b>10.0%</b> 증가",
-            "전투 시작 시 즉시 아군의 전투 스킬 포인트를 1pt 회복한다"
+            "Increases Outgoing Healing by <b>10.0%</b>.",
+            "At the start of the battle, immediately regenerates 1 Skill Point."
         ]
     }
 ]
 
 var _avatarskill = {
-    "130901": {
+    "131001": {
         "v1": {
-            "Name": "날카로운 날갯짓 소리",
+            "Name": "Order: Flare Propulsion",
             "MaxLevel": 9,
-            "Type": "일반 공격",
-            "Tag": "단일 공격",
-            "Desc": "지정된 단일 적에게 로빈 공격력 @<b>#1[p]</b>#만큼의 물리 속성 피해를 준다",
+            "Type": "Basic ATK",
+            "Tag": "Single Target",
+            "Desc": "Deals Fire DMG equal to @<b>#1[p]</b># of SAM's ATK to a single target enemy.",
             "Params": [
                 [
                     0.5
@@ -6271,5528 +6506,957 @@ var _avatarskill = {
                 0.0,
                 0.0
             ],
-            "Icon": "SkillIcon_1309_Normal"
-        },
-        "v2": {
-            "Name": "날카로운 날갯짓 소리",
-            "MaxLevel": 9,
-            "Type": "일반 공격",
-            "Tag": "단일 공격",
-            "Desc": "지정된 단일 적에게 로빈 공격력 @<b>#1[p]</b>#만큼의 물리 속성 피해를 준다",
-            "Params": [
-                [
-                    0.5
-                ],
-                [
-                    0.6
-                ],
-                [
-                    0.7
-                ],
-                [
-                    0.8
-                ],
-                [
-                    0.9
-                ],
-                [
-                    1.0
-                ],
-                [
-                    1.1
-                ],
-                [
-                    1.2
-                ],
-                [
-                    1.3
-                ]
-            ],
-            "BP": 1,
-            "SPAdd": 20.0,
-            "AttackType": "Normal",
-            "Stance": [
-                1.0,
-                0.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_1309_Normal"
-        },
-        "v3": {
-            "Name": "날갯짓으로 전해지는 노랫소리",
-            "MaxLevel": 9,
-            "Type": "일반 공격",
-            "Tag": "단일 공격",
-            "Desc": "지정된 단일 적에게 로빈 공격력 @<b>#1[p]</b>#만큼의 물리 속성 피해를 준다",
-            "Params": [
-                [
-                    0.5
-                ],
-                [
-                    0.6
-                ],
-                [
-                    0.7
-                ],
-                [
-                    0.8
-                ],
-                [
-                    0.9
-                ],
-                [
-                    1.0
-                ],
-                [
-                    1.1
-                ],
-                [
-                    1.2
-                ],
-                [
-                    1.3
-                ]
-            ],
-            "BP": 1,
-            "SPAdd": 20.0,
-            "AttackType": "Normal",
-            "Stance": [
-                1.0,
-                0.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_1309_Normal"
-        },
-        "v4": {
-            "Name": "날갯짓으로 전해지는 노랫소리",
-            "MaxLevel": 9,
-            "Type": "일반 공격",
-            "Tag": "단일 공격",
-            "Desc": "지정된 단일 적에게 로빈 공격력 @<b>#1[p]</b>#만큼의 물리 속성 피해를 준다",
-            "Params": [
-                [
-                    0.5
-                ],
-                [
-                    0.6
-                ],
-                [
-                    0.7
-                ],
-                [
-                    0.8
-                ],
-                [
-                    0.9
-                ],
-                [
-                    1.0
-                ],
-                [
-                    1.1
-                ],
-                [
-                    1.2
-                ],
-                [
-                    1.3
-                ]
-            ],
-            "BP": 1,
-            "SPAdd": 20.0,
-            "AttackType": "Normal",
-            "Stance": [
-                1.0,
-                0.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_1309_Normal"
-        },
-        "v5": {
-            "Name": "날갯짓으로 전해지는 노랫소리",
-            "MaxLevel": 9,
-            "Type": "일반 공격",
-            "Tag": "단일 공격",
-            "Desc": "지정된 단일 적에게 로빈 공격력의 @<b>#1[p]</b>#만큼 물리 속성 피해를 가한다",
-            "Params": [
-                [
-                    0.5
-                ],
-                [
-                    0.6
-                ],
-                [
-                    0.7
-                ],
-                [
-                    0.8
-                ],
-                [
-                    0.9
-                ],
-                [
-                    1.0
-                ],
-                [
-                    1.1
-                ],
-                [
-                    1.2
-                ],
-                [
-                    1.3
-                ]
-            ],
-            "BP": 1,
-            "SPAdd": 20.0,
-            "AttackType": "Normal",
-            "Stance": [
-                1.0,
-                0.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_1309_Normal"
+            "Icon": "SkillIcon_1310_Normal"
         }
     },
-    "130902": {
+    "131002": {
         "v1": {
-            "Name": "깃털의 아리아",
+            "Name": "Order: Aerial Bombardment",
             "MaxLevel": 15,
-            "Type": "전투 스킬",
-            "Tag": "서포트",
-            "Desc": "모든 아군이 가하는 피해를 @<b>#1[p]</b># 증가시킨다, 지속 시간: <b>#2[f]</b>턴. 로빈 턴이 시작될 때마다 지속 턴 횟수가 1 감소한다",
+            "Type": "Skill",
+            "Tag": "Single Target",
+            "Desc": "Consumes SAM's HP equal to <b>#2[p]</b> of SAM's Max HP and regenerates a fixed amount of Energy equal to <b>#2[p]</b> of SAM's Max Energy. Deals Fire DMG equal to @<b>#1[p]</b># of SAM's ATK to a single target enemy. If the current HP is not sufficient, then SAM's HP is reduced to 1 when using this Skill.",
             "Params": [
                 [
-                    0.25,
-                    3.0
+                    1.25,
+                    0.5
                 ],
                 [
-                    0.275,
-                    3.0
+                    1.375,
+                    0.5
                 ],
                 [
-                    0.3,
-                    3.0
+                    1.5,
+                    0.5
                 ],
                 [
-                    0.325,
-                    3.0
+                    1.625,
+                    0.5
                 ],
                 [
-                    0.35,
-                    3.0
+                    1.75,
+                    0.5
                 ],
                 [
-                    0.375,
-                    3.0
+                    1.875,
+                    0.5
                 ],
                 [
-                    0.40625,
-                    3.0
+                    2.03125,
+                    0.5
                 ],
                 [
-                    0.4375,
-                    3.0
+                    2.1875,
+                    0.5
                 ],
                 [
-                    0.46875,
-                    3.0
+                    2.34375,
+                    0.5
                 ],
                 [
-                    0.5,
-                    3.0
+                    2.5,
+                    0.5
                 ],
                 [
-                    0.525,
-                    3.0
+                    2.625,
+                    0.5
                 ],
                 [
-                    0.55,
-                    3.0
+                    2.75,
+                    0.5
                 ],
                 [
-                    0.575,
-                    3.0
+                    2.875,
+                    0.5
                 ],
                 [
-                    0.6,
-                    3.0
+                    3.0,
+                    0.5
                 ],
                 [
-                    0.625,
-                    3.0
+                    3.125,
+                    0.5
                 ]
             ],
             "BP": -1,
-            "SPAdd": 30.0,
+            "SPAdd": 0,
             "AttackType": "BPSkill",
             "Stance": [
-                0.0,
+                2.0,
                 0.0,
                 0.0
             ],
-            "Icon": "SkillIcon_1309_BP"
-        },
-        "v2": {
-            "Name": "깃털의 아리아",
-            "MaxLevel": 15,
-            "Type": "전투 스킬",
-            "Tag": "서포트",
-            "Desc": "모든 아군이 가하는 피해를 @<b>#1[p]</b># 증가시킨다, 지속 시간: <b>#2[f]</b>턴. 로빈 턴이 시작될 때마다 지속 턴 횟수가 1 감소한다",
-            "Params": [
-                [
-                    0.25,
-                    3.0
-                ],
-                [
-                    0.275,
-                    3.0
-                ],
-                [
-                    0.3,
-                    3.0
-                ],
-                [
-                    0.325,
-                    3.0
-                ],
-                [
-                    0.35,
-                    3.0
-                ],
-                [
-                    0.375,
-                    3.0
-                ],
-                [
-                    0.40625,
-                    3.0
-                ],
-                [
-                    0.4375,
-                    3.0
-                ],
-                [
-                    0.46875,
-                    3.0
-                ],
-                [
-                    0.5,
-                    3.0
-                ],
-                [
-                    0.525,
-                    3.0
-                ],
-                [
-                    0.55,
-                    3.0
-                ],
-                [
-                    0.575,
-                    3.0
-                ],
-                [
-                    0.6,
-                    3.0
-                ],
-                [
-                    0.625,
-                    3.0
-                ]
-            ],
-            "BP": -1,
-            "SPAdd": 30.0,
-            "AttackType": "BPSkill",
-            "Stance": [
-                0.0,
-                0.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_1309_BP"
-        },
-        "v3": {
-            "Name": "깃털의 아리아",
-            "MaxLevel": 15,
-            "Type": "전투 스킬",
-            "Tag": "서포트",
-            "Desc": "모든 아군이 가하는 피해를 @<b>#1[p]</b># 증가시킨다, 지속 시간: <b>#2[f]</b>턴. 로빈 턴이 시작될 때마다 지속 턴 횟수가 1 감소한다",
-            "Params": [
-                [
-                    0.25,
-                    3.0
-                ],
-                [
-                    0.275,
-                    3.0
-                ],
-                [
-                    0.3,
-                    3.0
-                ],
-                [
-                    0.325,
-                    3.0
-                ],
-                [
-                    0.35,
-                    3.0
-                ],
-                [
-                    0.375,
-                    3.0
-                ],
-                [
-                    0.40625,
-                    3.0
-                ],
-                [
-                    0.4375,
-                    3.0
-                ],
-                [
-                    0.46875,
-                    3.0
-                ],
-                [
-                    0.5,
-                    3.0
-                ],
-                [
-                    0.525,
-                    3.0
-                ],
-                [
-                    0.55,
-                    3.0
-                ],
-                [
-                    0.575,
-                    3.0
-                ],
-                [
-                    0.6,
-                    3.0
-                ],
-                [
-                    0.625,
-                    3.0
-                ]
-            ],
-            "BP": -1,
-            "SPAdd": 30.0,
-            "AttackType": "BPSkill",
-            "Stance": [
-                0.0,
-                0.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_1309_BP"
-        },
-        "v4": {
-            "Name": "깃털의 아리아",
-            "MaxLevel": 15,
-            "Type": "전투 스킬",
-            "Tag": "서포트",
-            "Desc": "모든 아군이 가하는 피해를 @<b>#1[p]</b># 증가시킨다, 지속 시간: <b>#2[f]</b>턴. 로빈 턴이 시작될 때마다 지속 턴 횟수가 1 감소한다",
-            "Params": [
-                [
-                    0.25,
-                    3.0
-                ],
-                [
-                    0.275,
-                    3.0
-                ],
-                [
-                    0.3,
-                    3.0
-                ],
-                [
-                    0.325,
-                    3.0
-                ],
-                [
-                    0.35,
-                    3.0
-                ],
-                [
-                    0.375,
-                    3.0
-                ],
-                [
-                    0.40625,
-                    3.0
-                ],
-                [
-                    0.4375,
-                    3.0
-                ],
-                [
-                    0.46875,
-                    3.0
-                ],
-                [
-                    0.5,
-                    3.0
-                ],
-                [
-                    0.525,
-                    3.0
-                ],
-                [
-                    0.55,
-                    3.0
-                ],
-                [
-                    0.575,
-                    3.0
-                ],
-                [
-                    0.6,
-                    3.0
-                ],
-                [
-                    0.625,
-                    3.0
-                ]
-            ],
-            "BP": -1,
-            "SPAdd": 30.0,
-            "AttackType": "BPSkill",
-            "Stance": [
-                0.0,
-                0.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_1309_BP"
-        },
-        "v5": {
-            "Name": "깃털의 아리아",
-            "MaxLevel": 15,
-            "Type": "전투 스킬",
-            "Tag": "서포트",
-            "Desc": "모든 아군이 가하는 피해를 @<b>#1[p]</b># 증가시킨다, 지속 시간: <b>#2[f]</b>턴. 로빈 턴이 시작될 때마다 지속 턴 횟수가 1 감소한다",
-            "Params": [
-                [
-                    0.25,
-                    3.0
-                ],
-                [
-                    0.275,
-                    3.0
-                ],
-                [
-                    0.3,
-                    3.0
-                ],
-                [
-                    0.325,
-                    3.0
-                ],
-                [
-                    0.35,
-                    3.0
-                ],
-                [
-                    0.375,
-                    3.0
-                ],
-                [
-                    0.40625,
-                    3.0
-                ],
-                [
-                    0.4375,
-                    3.0
-                ],
-                [
-                    0.46875,
-                    3.0
-                ],
-                [
-                    0.5,
-                    3.0
-                ],
-                [
-                    0.525,
-                    3.0
-                ],
-                [
-                    0.55,
-                    3.0
-                ],
-                [
-                    0.575,
-                    3.0
-                ],
-                [
-                    0.6,
-                    3.0
-                ],
-                [
-                    0.625,
-                    3.0
-                ]
-            ],
-            "BP": -1,
-            "SPAdd": 30.0,
-            "AttackType": "BPSkill",
-            "Stance": [
-                0.0,
-                0.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_1309_BP"
+            "Icon": "SkillIcon_1310_BP"
         }
     },
-    "130903": {
+    "131003": {
         "v1": {
-            "Name": "울려 퍼진 천음, 별의 푸가",
+            "Name": "Firefly Type-IV: Complete Combustion",
             "MaxLevel": 15,
-            "Type": "필살기",
-            "Tag": "서포트",
-            "Desc": "로빈이 [협주] 상태에 진입하고, 모든 아군의 공격력을 증가시킨다. 증가 수치는 로빈 공격력의 @<b>#1[p]</b>#+@<b>#3[f]</b>#pt만큼이며, 자신 이외의 동료를 즉시 행동하게 한다. 아군이 공격을 발동할 때마다 추가로 자신의 공격력 @<b>#4[p]</b>#만큼의 물리 속성 <u>추가 피해</u>를 1회 가한다. 해당 피해의 치명타 확률은 <b>#5[p]</b>, 치명타 피해는 <b>#6[p]</b>로 고정된다.<br>[협주] 상태일 시 로빈은 <u>제어류 디버프 상태</u>에 면역되고, [협주] 상태 종료 전에는 자신의 턴에 진입하지 않으며 행동할 수 없다.<br>행동 서열에 [협주] 카운트다운이 나타나면, 카운트다운 턴 시작 시 로빈은 [협주] 상태를 종료하고 즉시 행동한다. 카운트다운이 보유한 고정 속도는 <b>#2[f]</b>pt이다<br><br>@<b>추가 피해</b>#<br>피격자에게 추가로 1회 피해를 가한다. 이번 피해는 1회 공격을 가한 것으로 간주하지 않는다<br><br>@<b>제어류 디버프 상태</b>#<br>빙결, 얽힘, 속박, 지배, 노발대발, 강렬한 진탕, 이몽",
+            "Type": "Ultimate",
+            "Tag": "Enhance",
+            "Desc": "Upon entering the Complete Combustion state, Advances SAM's Action by <b>100%</b> and gains Enhanced Basic ATK and Enhanced Skill. While in Complete Combustion, increases SPD by @<b>#3[f]</b>#, and when using the Enhanced Basic ATK or Enhanced Skill, increases SAM's Weakness Break efficiency by <b>#2[p]</b>, increases the DMG the <u>Weakness Broken</u> enemy target receives by @<b>#1[p]</b>#, lasting until the current attack ends.<br>A countdown timer for the Complete Combustion state appears on the Action Order. When the countdown turn starts, SAM exits the Complete Combustion state. The countdown has a fixed SPD of <b>#4[f]</b>.<br>SAM cannot use Ultimate while in Complete Combustion.<br><br>@<b>Weakness Break State</b>#<br>When enemy targets' Toughness is reduced to 0, they will enter the Weakness Break State, which delays their actions.",
             "Params": [
                 [
-                    0.152,
-                    90.0,
+                    0.072,
+                    0.5,
+                    25.0,
+                    90.0
+                ],
+                [
+                    0.0768,
+                    0.5,
+                    27.5,
+                    90.0
+                ],
+                [
+                    0.0816,
+                    0.5,
+                    30.0,
+                    90.0
+                ],
+                [
+                    0.0864,
+                    0.5,
+                    32.5,
+                    90.0
+                ],
+                [
+                    0.0912,
+                    0.5,
+                    35.0,
+                    90.0
+                ],
+                [
+                    0.096,
+                    0.5,
+                    37.5,
+                    90.0
+                ],
+                [
+                    0.102,
+                    0.5,
+                    40.625,
+                    90.0
+                ],
+                [
+                    0.108,
+                    0.5,
+                    43.75,
+                    90.0
+                ],
+                [
+                    0.114,
+                    0.5,
+                    46.875,
+                    90.0
+                ],
+                [
+                    0.12,
+                    0.5,
                     50.0,
-                    0.72,
-                    1.0,
-                    1.5
+                    90.0
                 ],
                 [
-                    0.1596,
-                    90.0,
-                    65.0,
-                    0.768,
-                    1.0,
-                    1.5
+                    0.1248,
+                    0.5,
+                    52.5,
+                    90.0
                 ],
                 [
-                    0.1672,
-                    90.0,
-                    80.0,
-                    0.816,
-                    1.0,
-                    1.5
+                    0.1296,
+                    0.5,
+                    55.0,
+                    90.0
                 ],
                 [
-                    0.1748,
-                    90.0,
-                    95.0,
-                    0.864,
-                    1.0,
-                    1.5
+                    0.1344,
+                    0.5,
+                    57.5,
+                    90.0
                 ],
                 [
-                    0.1824,
-                    90.0,
-                    110.0,
-                    0.912,
-                    1.0,
-                    1.5
+                    0.1392,
+                    0.5,
+                    60.0,
+                    90.0
                 ],
                 [
-                    0.19,
-                    90.0,
-                    125.0,
-                    0.96,
-                    1.0,
-                    1.5
-                ],
-                [
-                    0.1995,
-                    90.0,
-                    143.75,
-                    1.02,
-                    1.0,
-                    1.5
-                ],
-                [
-                    0.209,
-                    90.0,
-                    162.5,
-                    1.08,
-                    1.0,
-                    1.5
-                ],
-                [
-                    0.2185,
-                    90.0,
-                    181.25,
-                    1.14,
-                    1.0,
-                    1.5
-                ],
-                [
-                    0.228,
-                    90.0,
-                    200.0,
-                    1.2,
-                    1.0,
-                    1.5
-                ],
-                [
-                    0.2356,
-                    90.0,
-                    215.0,
-                    1.248,
-                    1.0,
-                    1.5
-                ],
-                [
-                    0.2432,
-                    90.0,
-                    230.0,
-                    1.296,
-                    1.0,
-                    1.5
-                ],
-                [
-                    0.2508,
-                    90.0,
-                    245.0,
-                    1.344,
-                    1.0,
-                    1.5
-                ],
-                [
-                    0.2584,
-                    90.0,
-                    260.0,
-                    1.392,
-                    1.0,
-                    1.5
-                ],
-                [
-                    0.266,
-                    90.0,
-                    275.0,
-                    1.44,
-                    1.0,
-                    1.5
+                    0.144,
+                    0.5,
+                    62.5,
+                    90.0
                 ]
             ],
             "BP": 0,
             "SPAdd": 5.0,
-            "SPNeed": 160.0,
             "AttackType": "Ultra",
             "Stance": [
                 0.0,
                 0.0,
                 0.0
             ],
-            "Icon": "SkillIcon_1309_Ultra"
-        },
-        "v2": {
-            "Name": "울려 퍼진 천음, 별의 푸가",
-            "MaxLevel": 15,
-            "Type": "필살기",
-            "Tag": "서포트",
-            "Desc": "로빈이 [협주] 상태에 진입하고, 모든 아군의 공격력을 증가시킨다. 증가 수치는 로빈 공격력의 @<b>#1[p]</b>#+@<b>#3[f]</b>#pt만큼이며, 자신 이외의 동료를 즉시 행동하게 한다. 아군이 공격을 발동할 때마다 추가로 자신의 공격력 @<b>#4[p]</b>#만큼의 물리 속성 <u>추가 피해</u>를 1회 가한다. 해당 피해의 치명타 확률은 <b>#5[p]</b>, 치명타 피해는 <b>#6[p]</b>로 고정된다.<br>[협주] 상태일 시 로빈은 <u>제어류 디버프 상태</u>에 면역되고, [협주] 상태 종료 전에는 자신의 턴에 진입하지 않으며 행동할 수 없다.<br>행동 서열에 [협주] 카운트다운이 나타나면, 카운트다운 턴 시작 시 로빈은 [협주] 상태를 종료하고 즉시 행동한다. 카운트다운이 보유한 고정 속도는 <b>#2[f]</b>pt이다<br><br>@<b>추가 피해</b>#<br>피격자에게 추가로 1회 피해를 가한다. 이번 피해는 1회 공격을 가한 것으로 간주하지 않는다<br><br>@<b>제어류 디버프 상태</b>#<br>빙결, 얽힘, 속박, 지배, 노발대발, 강렬한 진탕, 이몽",
-            "Params": [
-                [
-                    0.152,
-                    90.0,
-                    50.0,
-                    0.72,
-                    1.0,
-                    1.5
-                ],
-                [
-                    0.1596,
-                    90.0,
-                    65.0,
-                    0.768,
-                    1.0,
-                    1.5
-                ],
-                [
-                    0.1672,
-                    90.0,
-                    80.0,
-                    0.816,
-                    1.0,
-                    1.5
-                ],
-                [
-                    0.1748,
-                    90.0,
-                    95.0,
-                    0.864,
-                    1.0,
-                    1.5
-                ],
-                [
-                    0.1824,
-                    90.0,
-                    110.0,
-                    0.912,
-                    1.0,
-                    1.5
-                ],
-                [
-                    0.19,
-                    90.0,
-                    125.0,
-                    0.96,
-                    1.0,
-                    1.5
-                ],
-                [
-                    0.1995,
-                    90.0,
-                    143.75,
-                    1.02,
-                    1.0,
-                    1.5
-                ],
-                [
-                    0.209,
-                    90.0,
-                    162.5,
-                    1.08,
-                    1.0,
-                    1.5
-                ],
-                [
-                    0.2185,
-                    90.0,
-                    181.25,
-                    1.14,
-                    1.0,
-                    1.5
-                ],
-                [
-                    0.228,
-                    90.0,
-                    200.0,
-                    1.2,
-                    1.0,
-                    1.5
-                ],
-                [
-                    0.2356,
-                    90.0,
-                    215.0,
-                    1.248,
-                    1.0,
-                    1.5
-                ],
-                [
-                    0.2432,
-                    90.0,
-                    230.0,
-                    1.296,
-                    1.0,
-                    1.5
-                ],
-                [
-                    0.2508,
-                    90.0,
-                    245.0,
-                    1.344,
-                    1.0,
-                    1.5
-                ],
-                [
-                    0.2584,
-                    90.0,
-                    260.0,
-                    1.392,
-                    1.0,
-                    1.5
-                ],
-                [
-                    0.266,
-                    90.0,
-                    275.0,
-                    1.44,
-                    1.0,
-                    1.5
-                ]
-            ],
-            "BP": 0,
-            "SPAdd": 5.0,
-            "SPNeed": 160.0,
-            "AttackType": "Ultra",
-            "Stance": [
-                0.0,
-                0.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_1309_Ultra"
-        },
-        "v3": {
-            "Name": "천음의 합주, 뭇별의 푸가",
-            "MaxLevel": 15,
-            "Type": "필살기",
-            "Tag": "서포트",
-            "Desc": "로빈이 [협주] 상태에 진입하고, 자신 이외의 동료를 즉시 행동하게 한다.<br>[협주] 상태 시 모든 아군의 공격력이 증가한다. 증가 수치는 로빈 공격력의 @<b>#1[p]</b>#+@<b>#3[f]</b>#pt이며, 아군이 공격을 발동할 때마다 로빈은 추가로 자신의 공격력 @<b>#4[p]</b>#만큼 물리 속성 <u>추가 피해</u>를 1회 가한다. 해당 피해의 치명타 확률은 <b>#5[p]</b>, 치명타 피해는 <b>#6[p]</b>로 고정된다.<br>[협주] 상태일 시 로빈은 <u>제어류 디버프 상태</u>에 면역되고, [협주] 상태 종료 전에는 자신의 턴에 진입하지 않으며 행동할 수 없다.<br>행동 서열에 [협주] 카운트다운이 나타나고, 카운트다운 턴 시작 시 로빈은 [협주] 상태를 종료하고 즉시 행동한다. 카운트다운이 보유한 고정 속도는 <b>#2[f]</b>pt이다<br><br>@<b>추가 피해</b>#<br>피격자에게 추가로 1회 피해를 가한다. 이번 피해는 1회 공격을 가한 것으로 간주하지 않는다<br><br>@<b>제어류 디버프 상태</b>#<br>빙결, 얽힘, 속박, 지배, 노발대발, 강렬한 진탕, 이몽",
-            "Params": [
-                [
-                    0.152,
-                    90.0,
-                    50.0,
-                    0.72,
-                    1.0,
-                    1.5
-                ],
-                [
-                    0.1596,
-                    90.0,
-                    65.0,
-                    0.768,
-                    1.0,
-                    1.5
-                ],
-                [
-                    0.1672,
-                    90.0,
-                    80.0,
-                    0.816,
-                    1.0,
-                    1.5
-                ],
-                [
-                    0.1748,
-                    90.0,
-                    95.0,
-                    0.864,
-                    1.0,
-                    1.5
-                ],
-                [
-                    0.1824,
-                    90.0,
-                    110.0,
-                    0.912,
-                    1.0,
-                    1.5
-                ],
-                [
-                    0.19,
-                    90.0,
-                    125.0,
-                    0.96,
-                    1.0,
-                    1.5
-                ],
-                [
-                    0.1995,
-                    90.0,
-                    143.75,
-                    1.02,
-                    1.0,
-                    1.5
-                ],
-                [
-                    0.209,
-                    90.0,
-                    162.5,
-                    1.08,
-                    1.0,
-                    1.5
-                ],
-                [
-                    0.2185,
-                    90.0,
-                    181.25,
-                    1.14,
-                    1.0,
-                    1.5
-                ],
-                [
-                    0.228,
-                    90.0,
-                    200.0,
-                    1.2,
-                    1.0,
-                    1.5
-                ],
-                [
-                    0.2356,
-                    90.0,
-                    215.0,
-                    1.248,
-                    1.0,
-                    1.5
-                ],
-                [
-                    0.2432,
-                    90.0,
-                    230.0,
-                    1.296,
-                    1.0,
-                    1.5
-                ],
-                [
-                    0.2508,
-                    90.0,
-                    245.0,
-                    1.344,
-                    1.0,
-                    1.5
-                ],
-                [
-                    0.2584,
-                    90.0,
-                    260.0,
-                    1.392,
-                    1.0,
-                    1.5
-                ],
-                [
-                    0.266,
-                    90.0,
-                    275.0,
-                    1.44,
-                    1.0,
-                    1.5
-                ]
-            ],
-            "BP": 0,
-            "SPAdd": 5.0,
-            "SPNeed": 160.0,
-            "AttackType": "Ultra",
-            "Stance": [
-                0.0,
-                0.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_1309_Ultra"
-        },
-        "v4": {
-            "Name": "천음의 합주, 뭇별의 푸가",
-            "MaxLevel": 15,
-            "Type": "필살기",
-            "Tag": "서포트",
-            "Desc": "로빈이 [협주] 상태에 진입하고, 자신 이외의 동료를 즉시 행동하게 한다.<br>[협주] 상태 시 모든 아군의 공격력이 증가한다. 증가 수치는 로빈 공격력의 @<b>#1[p]</b>#+@<b>#3[f]</b>#pt이며, 아군이 공격을 발동할 때마다 로빈은 추가로 자신의 공격력 @<b>#4[p]</b>#만큼 물리 속성 <u>추가 피해</u>를 1회 가한다. 해당 피해의 치명타 확률은 <b>#5[p]</b>, 치명타 피해는 <b>#6[p]</b>로 고정된다.<br>[협주] 상태일 시 로빈은 <u>제어류 디버프 상태</u>에 면역되고, [협주] 상태 종료 전에는 자신의 턴에 진입하지 않으며 행동할 수 없다.<br>행동 서열에 [협주] 카운트다운이 나타나고, 카운트다운 턴 시작 시 로빈은 [협주] 상태를 종료하고 즉시 행동한다. 카운트다운이 보유한 고정 속도는 <b>#2[f]</b>pt이다<br><br>@<b>추가 피해</b>#<br>피격자에게 추가로 1회 피해를 가한다. 이번 피해는 1회 공격을 가한 것으로 간주하지 않는다<br><br>@<b>제어류 디버프 상태</b>#<br>빙결, 얽힘, 속박, 지배, 노발대발, 강렬한 진탕, 이몽",
-            "Params": [
-                [
-                    0.152,
-                    90.0,
-                    50.0,
-                    0.72,
-                    1.0,
-                    1.5
-                ],
-                [
-                    0.1596,
-                    90.0,
-                    65.0,
-                    0.768,
-                    1.0,
-                    1.5
-                ],
-                [
-                    0.1672,
-                    90.0,
-                    80.0,
-                    0.816,
-                    1.0,
-                    1.5
-                ],
-                [
-                    0.1748,
-                    90.0,
-                    95.0,
-                    0.864,
-                    1.0,
-                    1.5
-                ],
-                [
-                    0.1824,
-                    90.0,
-                    110.0,
-                    0.912,
-                    1.0,
-                    1.5
-                ],
-                [
-                    0.19,
-                    90.0,
-                    125.0,
-                    0.96,
-                    1.0,
-                    1.5
-                ],
-                [
-                    0.1995,
-                    90.0,
-                    143.75,
-                    1.02,
-                    1.0,
-                    1.5
-                ],
-                [
-                    0.209,
-                    90.0,
-                    162.5,
-                    1.08,
-                    1.0,
-                    1.5
-                ],
-                [
-                    0.2185,
-                    90.0,
-                    181.25,
-                    1.14,
-                    1.0,
-                    1.5
-                ],
-                [
-                    0.228,
-                    90.0,
-                    200.0,
-                    1.2,
-                    1.0,
-                    1.5
-                ],
-                [
-                    0.2356,
-                    90.0,
-                    215.0,
-                    1.248,
-                    1.0,
-                    1.5
-                ],
-                [
-                    0.2432,
-                    90.0,
-                    230.0,
-                    1.296,
-                    1.0,
-                    1.5
-                ],
-                [
-                    0.2508,
-                    90.0,
-                    245.0,
-                    1.344,
-                    1.0,
-                    1.5
-                ],
-                [
-                    0.2584,
-                    90.0,
-                    260.0,
-                    1.392,
-                    1.0,
-                    1.5
-                ],
-                [
-                    0.266,
-                    90.0,
-                    275.0,
-                    1.44,
-                    1.0,
-                    1.5
-                ]
-            ],
-            "BP": 0,
-            "SPAdd": 5.0,
-            "SPNeed": 160.0,
-            "AttackType": "Ultra",
-            "Stance": [
-                0.0,
-                0.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_1309_Ultra"
-        },
-        "v5": {
-            "Name": "천음의 합주, 뭇별의 푸가",
-            "MaxLevel": 15,
-            "Type": "필살기",
-            "Tag": "서포트",
-            "Desc": "로빈이 [협주] 상태에 진입하고, 자신 이외의 동료를 즉시 행동하게 한다.<br>[협주] 상태 시 모든 아군의 공격력이 증가한다. 증가 수치는 로빈 공격력의 @<b>#1[p]</b>#+@<b>#3[f]</b>#pt이며, 아군이 공격을 발동할 때마다 로빈은 추가로 자신의 공격력 @<b>#4[p]</b>#만큼 물리 속성 <u>추가 피해</u>를 1회 가한다. 해당 피해의 치명타 확률은 <b>#5[p]</b>, 치명타 피해는 <b>#6[p]</b>로 고정된다.<br>[협주] 상태일 시 로빈은 <u>제어류 디버프 상태</u>에 면역되고, [협주] 상태 종료 전에는 자신의 턴에 진입하지 않으며 행동할 수 없다.<br>행동 서열에 [협주] 카운트다운이 나타나고, 카운트다운 턴 시작 시 로빈은 [협주] 상태를 종료하고 즉시 행동한다. 카운트다운이 보유한 고정 속도는 <b>#2[f]</b>pt이다<br><br>@<b>추가 피해</b>#<br>피격자에게 추가로 1회 피해를 가한다. 이번 피해는 1회 공격을 가한 것으로 간주하지 않는다<br><br>@<b>제어류 디버프 상태</b>#<br>빙결, 얽힘, 속박, 지배, 노발대발, 강렬한 진탕, 이몽",
-            "Params": [
-                [
-                    0.152,
-                    90.0,
-                    50.0,
-                    0.72,
-                    1.0,
-                    1.5
-                ],
-                [
-                    0.1596,
-                    90.0,
-                    65.0,
-                    0.768,
-                    1.0,
-                    1.5
-                ],
-                [
-                    0.1672,
-                    90.0,
-                    80.0,
-                    0.816,
-                    1.0,
-                    1.5
-                ],
-                [
-                    0.1748,
-                    90.0,
-                    95.0,
-                    0.864,
-                    1.0,
-                    1.5
-                ],
-                [
-                    0.1824,
-                    90.0,
-                    110.0,
-                    0.912,
-                    1.0,
-                    1.5
-                ],
-                [
-                    0.19,
-                    90.0,
-                    125.0,
-                    0.96,
-                    1.0,
-                    1.5
-                ],
-                [
-                    0.1995,
-                    90.0,
-                    143.75,
-                    1.02,
-                    1.0,
-                    1.5
-                ],
-                [
-                    0.209,
-                    90.0,
-                    162.5,
-                    1.08,
-                    1.0,
-                    1.5
-                ],
-                [
-                    0.2185,
-                    90.0,
-                    181.25,
-                    1.14,
-                    1.0,
-                    1.5
-                ],
-                [
-                    0.228,
-                    90.0,
-                    200.0,
-                    1.2,
-                    1.0,
-                    1.5
-                ],
-                [
-                    0.2356,
-                    90.0,
-                    215.0,
-                    1.248,
-                    1.0,
-                    1.5
-                ],
-                [
-                    0.2432,
-                    90.0,
-                    230.0,
-                    1.296,
-                    1.0,
-                    1.5
-                ],
-                [
-                    0.2508,
-                    90.0,
-                    245.0,
-                    1.344,
-                    1.0,
-                    1.5
-                ],
-                [
-                    0.2584,
-                    90.0,
-                    260.0,
-                    1.392,
-                    1.0,
-                    1.5
-                ],
-                [
-                    0.266,
-                    90.0,
-                    275.0,
-                    1.44,
-                    1.0,
-                    1.5
-                ]
-            ],
-            "BP": 0,
-            "SPAdd": 5.0,
-            "SPNeed": 160.0,
-            "AttackType": "Ultra",
-            "Stance": [
-                0.0,
-                0.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_1309_Ultra"
+            "Icon": "SkillIcon_1310_Ultra"
         }
     },
-    "130904": {
+    "131004": {
         "v1": {
-            "Name": "조성 합송",
+            "Name": "Chrysalid Pyronexus",
             "MaxLevel": 15,
-            "Type": "특성",
-            "Tag": "서포트",
-            "Desc": "모든 아군의 치명타 피해가 @<b>#1[p]</b># 증가하고, 아군이 적 공격 후 로빈이 추가로 자신의 에너지를 <b>#2[f]</b>pt 회복한다",
+            "Type": "Talent",
+            "Tag": "Talent",
+            "Desc": "The lower the HP, the lower the DMG received. When HP is <b>#3[p]</b> or lower, the DMG Reduction reaches its maximum effect, reducing up to a maximum of @<b>#1[p]</b>#. During the Complete Combustion, the DMG Reduction remains at its maximum effect, and the Effect RES increases by @<b>#4[p]</b>#.<br>If Energy is lower than <b>#2[p]</b> when the battle starts, regenerates Energy to <b>#2[p]</b>. Once Energy is regenerated to its maximum, dispels all <u>debuffs</u> on SAM.<br><br>@<b>Debuff</b>#<br>Debuffs are negative status effects that render units weaker. Unless otherwise specified, debuffs can be dispelled.",
             "Params": [
-                [
-                    0.05,
-                    2.0
-                ],
-                [
-                    0.065,
-                    2.0
-                ],
-                [
-                    0.08,
-                    2.0
-                ],
-                [
-                    0.095,
-                    2.0
-                ],
-                [
-                    0.11,
-                    2.0
-                ],
-                [
-                    0.125,
-                    2.0
-                ],
-                [
-                    0.14375,
-                    2.0
-                ],
-                [
-                    0.1625,
-                    2.0
-                ],
-                [
-                    0.18125,
-                    2.0
-                ],
                 [
                     0.2,
-                    2.0
-                ],
-                [
-                    0.215,
-                    2.0
-                ],
-                [
-                    0.23,
-                    2.0
-                ],
-                [
-                    0.245,
-                    2.0
-                ],
-                [
-                    0.26,
-                    2.0
-                ],
-                [
-                    0.275,
-                    2.0
-                ]
-            ],
-            "BP": 0,
-            "SPAdd": 0,
-            "Stance": [
-                0.0,
-                0.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_1309_Passive"
-        },
-        "v2": {
-            "Name": "조성 합송",
-            "MaxLevel": 15,
-            "Type": "특성",
-            "Tag": "서포트",
-            "Desc": "모든 아군의 치명타 피해가 @<b>#1[p]</b># 증가하고, 아군이 적 공격 후 로빈이 추가로 자신의 에너지를 <b>#2[f]</b>pt 회복한다",
-            "Params": [
-                [
-                    0.05,
-                    2.0
-                ],
-                [
-                    0.065,
-                    2.0
-                ],
-                [
-                    0.08,
-                    2.0
-                ],
-                [
-                    0.095,
-                    2.0
-                ],
-                [
-                    0.11,
-                    2.0
-                ],
-                [
-                    0.125,
-                    2.0
-                ],
-                [
-                    0.14375,
-                    2.0
-                ],
-                [
-                    0.1625,
-                    2.0
-                ],
-                [
-                    0.18125,
-                    2.0
-                ],
-                [
+                    0.5,
                     0.2,
-                    2.0
-                ],
-                [
-                    0.215,
-                    2.0
-                ],
-                [
-                    0.23,
-                    2.0
-                ],
-                [
-                    0.245,
-                    2.0
-                ],
-                [
-                    0.26,
-                    2.0
-                ],
-                [
-                    0.275,
-                    2.0
-                ]
-            ],
-            "BP": 0,
-            "SPAdd": 0,
-            "Stance": [
-                0.0,
-                0.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_1309_Passive"
-        },
-        "v3": {
-            "Name": "조성의 합창",
-            "MaxLevel": 15,
-            "Type": "특성",
-            "Tag": "서포트",
-            "Desc": "모든 아군의 치명타 피해가 @<b>#1[p]</b># 증가하고, 아군이 적 공격 후 로빈이 추가로 자신의 에너지를 <b>#2[f]</b>pt 회복한다",
-            "Params": [
-                [
-                    0.05,
-                    2.0
-                ],
-                [
-                    0.065,
-                    2.0
-                ],
-                [
-                    0.08,
-                    2.0
-                ],
-                [
-                    0.095,
-                    2.0
-                ],
-                [
-                    0.11,
-                    2.0
-                ],
-                [
-                    0.125,
-                    2.0
-                ],
-                [
-                    0.14375,
-                    2.0
-                ],
-                [
-                    0.1625,
-                    2.0
-                ],
-                [
-                    0.18125,
-                    2.0
-                ],
-                [
-                    0.2,
-                    2.0
-                ],
-                [
-                    0.215,
-                    2.0
-                ],
-                [
-                    0.23,
-                    2.0
-                ],
-                [
-                    0.245,
-                    2.0
-                ],
-                [
-                    0.26,
-                    2.0
-                ],
-                [
-                    0.275,
-                    2.0
-                ]
-            ],
-            "BP": 0,
-            "SPAdd": 0,
-            "Stance": [
-                0.0,
-                0.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_1309_Passive"
-        },
-        "v4": {
-            "Name": "조성의 합창",
-            "MaxLevel": 15,
-            "Type": "특성",
-            "Tag": "서포트",
-            "Desc": "모든 아군의 치명타 피해가 @<b>#1[p]</b># 증가하고, 아군이 적 공격 후 로빈이 추가로 자신의 에너지를 <b>#2[f]</b>pt 회복한다",
-            "Params": [
-                [
-                    0.05,
-                    2.0
-                ],
-                [
-                    0.065,
-                    2.0
-                ],
-                [
-                    0.08,
-                    2.0
-                ],
-                [
-                    0.095,
-                    2.0
-                ],
-                [
-                    0.11,
-                    2.0
-                ],
-                [
-                    0.125,
-                    2.0
-                ],
-                [
-                    0.14375,
-                    2.0
-                ],
-                [
-                    0.1625,
-                    2.0
-                ],
-                [
-                    0.18125,
-                    2.0
-                ],
-                [
-                    0.2,
-                    2.0
-                ],
-                [
-                    0.215,
-                    2.0
-                ],
-                [
-                    0.23,
-                    2.0
-                ],
-                [
-                    0.245,
-                    2.0
-                ],
-                [
-                    0.26,
-                    2.0
-                ],
-                [
-                    0.275,
-                    2.0
-                ]
-            ],
-            "BP": 0,
-            "SPAdd": 0,
-            "Stance": [
-                0.0,
-                0.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_1309_Passive"
-        },
-        "v5": {
-            "Name": "조성의 합창",
-            "MaxLevel": 15,
-            "Type": "특성",
-            "Tag": "서포트",
-            "Desc": "모든 아군의 치명타 피해가 @<b>#1[p]</b># 증가하고, 아군이 적 공격 후 로빈이 추가로 자신의 에너지를 <b>#2[f]</b>pt 회복한다",
-            "Params": [
-                [
-                    0.05,
-                    2.0
-                ],
-                [
-                    0.065,
-                    2.0
-                ],
-                [
-                    0.08,
-                    2.0
-                ],
-                [
-                    0.095,
-                    2.0
-                ],
-                [
-                    0.11,
-                    2.0
-                ],
-                [
-                    0.125,
-                    2.0
-                ],
-                [
-                    0.14375,
-                    2.0
-                ],
-                [
-                    0.1625,
-                    2.0
-                ],
-                [
-                    0.18125,
-                    2.0
-                ],
-                [
-                    0.2,
-                    2.0
-                ],
-                [
-                    0.215,
-                    2.0
-                ],
-                [
-                    0.23,
-                    2.0
-                ],
-                [
-                    0.245,
-                    2.0
-                ],
-                [
-                    0.26,
-                    2.0
-                ],
-                [
-                    0.275,
-                    2.0
-                ]
-            ],
-            "BP": 0,
-            "SPAdd": 0,
-            "Stance": [
-                0.0,
-                0.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_1309_Passive"
-        }
-    },
-    "130906": {
-        "v1": {
-            "Name": "공격",
-            "MaxLevel": 1,
-            "Type": "",
-            "Tag": "",
-            "Desc": "적을 공격하며, 전투 진입 후 적에게 대응하는 속성의 강인성을 소모시킨다",
-            "Params": [
-                []
-            ],
-            "BP": 0,
-            "SPAdd": 0,
-            "AttackType": "MazeNormal",
-            "Stance": [
-                1.0,
-                0.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_1309_Normal"
-        },
-        "v2": {
-            "Name": "공격",
-            "MaxLevel": 1,
-            "Type": "",
-            "Tag": "",
-            "Desc": "적을 공격하며, 전투 진입 후 적에게 대응하는 속성의 강인성을 소모시킨다",
-            "Params": [
-                []
-            ],
-            "BP": 0,
-            "SPAdd": 0,
-            "AttackType": "MazeNormal",
-            "Stance": [
-                1.0,
-                0.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_1309_Normal"
-        },
-        "v3": {
-            "Name": "공격",
-            "MaxLevel": 1,
-            "Type": "",
-            "Tag": "",
-            "Desc": "적을 공격하며, 전투 진입 후 적에게 대응하는 속성의 강인성을 소모시킨다",
-            "Params": [
-                []
-            ],
-            "BP": 0,
-            "SPAdd": 0,
-            "AttackType": "MazeNormal",
-            "Stance": [
-                1.0,
-                0.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_1309_Normal"
-        },
-        "v4": {
-            "Name": "공격",
-            "MaxLevel": 1,
-            "Type": "",
-            "Tag": "",
-            "Desc": "적을 공격하며, 전투 진입 후 적에게 대응하는 속성의 강인성을 소모시킨다",
-            "Params": [
-                []
-            ],
-            "BP": 0,
-            "SPAdd": 0,
-            "AttackType": "MazeNormal",
-            "Stance": [
-                1.0,
-                0.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_1309_Normal"
-        },
-        "v5": {
-            "Name": "공격",
-            "MaxLevel": 1,
-            "Type": "",
-            "Tag": "",
-            "Desc": "적을 공격하며, 전투 진입 후 적에게 대응하는 속성의 강인성을 소모시킨다",
-            "Params": [
-                []
-            ],
-            "BP": 0,
-            "SPAdd": 0,
-            "AttackType": "MazeNormal",
-            "Stance": [
-                1.0,
-                0.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_1309_Normal"
-        }
-    },
-    "130907": {
-        "v1": {
-            "Name": "감취의 서곡",
-            "MaxLevel": 1,
-            "Type": "비술",
-            "Tag": "서포트",
-            "Desc": "비술 발동 후 자기 주변에 <b>#1[f]</b>초 동안 지속되는 특수 영역을 펼친다. 영역 내의 적은 로빈에게 공격을 발동하지 않고, 영역이 전개되어 있는 동안 로빈을 따라다닌다. 영역이 전개되어 있는 동안 전투에 진입하면, 웨이브가 시작될 때마다 로빈은 추가로 에너지를 <b>#2[f]</b>pt 회복한다. 아군이 만든 영역 효과는 최대 1개만 존재할 수 있다",
-            "Params": [
-                [
-                    15.0,
-                    5.0
-                ]
-            ],
-            "BP": 0,
-            "SPAdd": 0,
-            "AttackType": "Maze",
-            "Stance": [
-                0.0,
-                0.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_1309_Maze"
-        },
-        "v2": {
-            "Name": "감취의 서곡",
-            "MaxLevel": 1,
-            "Type": "비술",
-            "Tag": "서포트",
-            "Desc": "비술 발동 후 자기 주변에 <b>#1[f]</b>초 동안 지속되는 특수 영역을 펼친다. 영역 내의 적은 로빈에게 공격을 발동하지 않고, 영역이 전개되어 있는 동안 로빈을 따라다닌다. 영역이 전개되어 있는 동안 전투에 진입하면, 웨이브가 시작될 때마다 로빈은 추가로 에너지를 <b>#2[f]</b>pt 회복한다. 아군이 만든 영역 효과는 최대 1개만 존재할 수 있다",
-            "Params": [
-                [
-                    15.0,
-                    5.0
-                ]
-            ],
-            "BP": 0,
-            "SPAdd": 0,
-            "AttackType": "Maze",
-            "Stance": [
-                0.0,
-                0.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_1309_Maze"
-        },
-        "v3": {
-            "Name": "심취의 서곡",
-            "MaxLevel": 1,
-            "Type": "비술",
-            "Tag": "서포트",
-            "Desc": "비술 발동 후 자기 주변에 <b>#1[f]</b>초 동안 지속되는 특수 영역을 펼친다. 영역 내의 적은 로빈에게 공격을 발동하지 않고, 영역이 전개되어 있는 동안 로빈을 따라다닌다. 영역이 전개되어 있는 동안 전투에 진입하면, 웨이브가 시작될 때마다 로빈은 에너지를 <b>#2[f]</b>pt 회복한다. 아군이 만든 영역 효과는 최대 1개만 존재할 수 있다",
-            "Params": [
-                [
-                    15.0,
-                    5.0
-                ]
-            ],
-            "BP": 0,
-            "SPAdd": 0,
-            "AttackType": "Maze",
-            "Stance": [
-                0.0,
-                0.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_1309_Maze"
-        },
-        "v4": {
-            "Name": "심취의 서곡",
-            "MaxLevel": 1,
-            "Type": "비술",
-            "Tag": "서포트",
-            "Desc": "비술 발동 후 자기 주변에 <b>#1[f]</b>초 동안 지속되는 특수 영역을 펼친다. 영역 내의 적은 로빈에게 공격을 발동하지 않고, 영역이 전개되어 있는 동안 로빈을 따라다닌다. 영역이 전개되어 있는 동안 전투에 진입하면, 웨이브가 시작될 때마다 로빈은 에너지를 <b>#2[f]</b>pt 회복한다. 아군이 만든 영역 효과는 최대 1개만 존재할 수 있다",
-            "Params": [
-                [
-                    15.0,
-                    5.0
-                ]
-            ],
-            "BP": 0,
-            "SPAdd": 0,
-            "AttackType": "Maze",
-            "Stance": [
-                0.0,
-                0.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_1309_Maze"
-        },
-        "v5": {
-            "Name": "심취의 서곡",
-            "MaxLevel": 1,
-            "Type": "비술",
-            "Tag": "서포트",
-            "Desc": "비술 발동 후 자기 주변에 <b>#1[f]</b>초 동안 지속되는 특수 영역을 펼친다. 영역 내의 적은 로빈을 공격하지 않고, 영역이 전개되어 있는 동안 로빈을 따라다닌다. 영역이 전개되어 있는 동안 전투에 진입하면, 웨이브가 시작될 때마다 로빈은 에너지를 <b>#2[f]</b>pt 회복한다. 아군이 만든 영역 효과는 최대 1개만 존재할 수 있다",
-            "Params": [
-                [
-                    15.0,
-                    5.0
-                ]
-            ],
-            "BP": 0,
-            "SPAdd": 0,
-            "AttackType": "Maze",
-            "Stance": [
-                0.0,
-                0.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_1309_Maze"
-        }
-    },
-    "131501": {
-        "v1": {
-            "Name": "두개골을 부수는 편자",
-            "MaxLevel": 9,
-            "Type": "일반 공격",
-            "Tag": "단일 공격",
-            "Desc": "지정된 단일 적에게 부트힐 공격력의 @<b>#1[p]</b>#만큼 물리 속성 피해를 준다",
-            "Params": [
-                [
-                    0.5
-                ],
-                [
-                    0.6
-                ],
-                [
-                    0.7
-                ],
-                [
-                    0.8
-                ],
-                [
-                    0.9
-                ],
-                [
-                    1.0
-                ],
-                [
-                    1.1
-                ],
-                [
-                    1.2
-                ],
-                [
-                    1.3
-                ]
-            ],
-            "BP": 1,
-            "SPAdd": 20.0,
-            "AttackType": "Normal",
-            "Stance": [
-                1.0,
-                0.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_1315_Normal"
-        },
-        "v2": {
-            "Name": "두개골을 부수는 발굽",
-            "MaxLevel": 9,
-            "Type": "일반 공격",
-            "Tag": "단일 공격",
-            "Desc": "지정된 단일 적에게 부트힐 공격력 @<b>#1[p]</b>#만큼의 물리 속성 피해를 가한다",
-            "Params": [
-                [
-                    0.5
-                ],
-                [
-                    0.6
-                ],
-                [
-                    0.7
-                ],
-                [
-                    0.8
-                ],
-                [
-                    0.9
-                ],
-                [
-                    1.0
-                ],
-                [
-                    1.1
-                ],
-                [
-                    1.2
-                ],
-                [
-                    1.3
-                ]
-            ],
-            "BP": 1,
-            "SPAdd": 20.0,
-            "AttackType": "Normal",
-            "Stance": [
-                1.0,
-                0.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_1315_Normal"
-        },
-        "v3": {
-            "Name": "두개골을 부수는 발굽",
-            "MaxLevel": 9,
-            "Type": "일반 공격",
-            "Tag": "단일 공격",
-            "Desc": "지정된 단일 적에게 부트힐 공격력 @<b>#1[p]</b>#만큼의 물리 속성 피해를 가한다",
-            "Params": [
-                [
-                    0.5
-                ],
-                [
-                    0.6
-                ],
-                [
-                    0.7
-                ],
-                [
-                    0.8
-                ],
-                [
-                    0.9
-                ],
-                [
-                    1.0
-                ],
-                [
-                    1.1
-                ],
-                [
-                    1.2
-                ],
-                [
-                    1.3
-                ]
-            ],
-            "BP": 1,
-            "SPAdd": 20.0,
-            "AttackType": "Normal",
-            "Stance": [
-                1.0,
-                0.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_1315_Normal"
-        },
-        "v4": {
-            "Name": "두개골을 부수는 발굽",
-            "MaxLevel": 9,
-            "Type": "일반 공격",
-            "Tag": "단일 공격",
-            "Desc": "지정된 단일 적에게 부트힐 공격력 @<b>#1[p]</b>#만큼의 물리 속성 피해를 가한다",
-            "Params": [
-                [
-                    0.5
-                ],
-                [
-                    0.6
-                ],
-                [
-                    0.7
-                ],
-                [
-                    0.8
-                ],
-                [
-                    0.9
-                ],
-                [
-                    1.0
-                ],
-                [
-                    1.1
-                ],
-                [
-                    1.2
-                ],
-                [
-                    1.3
-                ]
-            ],
-            "BP": 1,
-            "SPAdd": 20.0,
-            "AttackType": "Normal",
-            "Stance": [
-                1.0,
-                0.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_1315_Normal"
-        },
-        "v5": {
-            "Name": "두개골을 부수는 발굽",
-            "MaxLevel": 9,
-            "Type": "일반 공격",
-            "Tag": "단일 공격",
-            "Desc": "지정된 단일 적에게 부트힐 공격력 @<b>#1[p]</b>#만큼의 물리 속성 피해를 가한다",
-            "Params": [
-                [
-                    0.5
-                ],
-                [
-                    0.6
-                ],
-                [
-                    0.7
-                ],
-                [
-                    0.8
-                ],
-                [
-                    0.9
-                ],
-                [
-                    1.0
-                ],
-                [
-                    1.1
-                ],
-                [
-                    1.2
-                ],
-                [
-                    1.3
-                ]
-            ],
-            "BP": 1,
-            "SPAdd": 20.0,
-            "AttackType": "Normal",
-            "Stance": [
-                1.0,
-                0.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_1315_Normal"
-        }
-    },
-    "131508": {
-        "v1": {
-            "Name": "망치 연타",
-            "MaxLevel": 9,
-            "Type": "일반 공격",
-            "Tag": "단일 공격",
-            "Desc": "지정된 단일 적에게 부트힐 공격력 @<b>#1[p]</b>#만큼의 물리 피해를 가한다. [우세 포켓]을 1스택 보유할 때마다 추가로 1단 공격을 발동해 목표에게 부트힐 공격력 @<b>#2[p]</b>#만큼의 피해를 가한다. 해당 공격은 에너지를 회복할 수 없다.<br>[망치 연타]는 전투 스킬 포인트를 회복할 수 없으며, [절명의 대치] 상태의 적만을 목표로 삼을 수 있다",
-            "Params": [
-                [
-                    0.9,
                     0.1
                 ],
                 [
-                    1.08,
-                    0.12
+                    0.22,
+                    0.5,
+                    0.2,
+                    0.115
                 ],
                 [
-                    1.26,
-                    0.14
+                    0.24,
+                    0.5,
+                    0.2,
+                    0.13
                 ],
                 [
-                    1.44,
+                    0.26,
+                    0.5,
+                    0.2,
+                    0.145
+                ],
+                [
+                    0.28,
+                    0.5,
+                    0.2,
                     0.16
                 ],
                 [
-                    1.62,
-                    0.18
+                    0.3,
+                    0.5,
+                    0.2,
+                    0.175
                 ],
                 [
-                    1.8,
-                    0.2
+                    0.325,
+                    0.5,
+                    0.2,
+                    0.19375
                 ],
                 [
-                    1.98,
-                    0.22
+                    0.35,
+                    0.5,
+                    0.2,
+                    0.2125
                 ],
                 [
-                    2.16,
-                    0.24
+                    0.375,
+                    0.5,
+                    0.2,
+                    0.23125
                 ],
                 [
-                    2.34,
-                    0.26
+                    0.4,
+                    0.5,
+                    0.2,
+                    0.25
+                ],
+                [
+                    0.42,
+                    0.5,
+                    0.2,
+                    0.265
+                ],
+                [
+                    0.44,
+                    0.5,
+                    0.2,
+                    0.28
+                ],
+                [
+                    0.46,
+                    0.5,
+                    0.2,
+                    0.295
+                ],
+                [
+                    0.48,
+                    0.5,
+                    0.2,
+                    0.31
+                ],
+                [
+                    0.5,
+                    0.5,
+                    0.2,
+                    0.325
                 ]
             ],
             "BP": 0,
-            "SPAdd": 30.0,
-            "AttackType": "Normal",
+            "SPAdd": 0,
+            "Stance": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_1310_Passive"
+        }
+    },
+    "131006": {
+        "v1": {
+            "Name": "Attack",
+            "MaxLevel": 1,
+            "Type": "",
+            "Tag": "",
+            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Params": [
+                []
+            ],
+            "BP": 0,
+            "SPAdd": 0,
+            "AttackType": "MazeNormal",
+            "Stance": [
+                1.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_1310_Normal"
+        }
+    },
+    "131007": {
+        "v1": {
+            "Name": "Δ Order: Meteoric Incineration",
+            "MaxLevel": 1,
+            "Type": "Technique",
+            "Tag": "",
+            "Desc": "Leaps into the air and moves without restrictions for <b>#1[f]</b> seconds, which can be ended early by launching a Plunging Attack. When this duration ends, SAM descends and immediately attacks all enemies within a set area. At the start of each wave, applies a Fire Weakness to enemies without one, lasting for <b>#3[f]</b> turn(s). Then, deals Fire DMG equal to <b>#2[p]</b> of SAM's ATK to all enemies.",
+            "Params": [
+                [
+                    5.0,
+                    2.0,
+                    2.0
+                ]
+            ],
+            "BP": 0,
+            "SPAdd": 0,
+            "AttackType": "Maze",
             "Stance": [
                 2.0,
                 0.0,
-                1.0
+                0.0
             ],
-            "Icon": "SkillIcon_1315_Normal02"
-        },
-        "v2": {
-            "Name": "망치 연타",
-            "MaxLevel": 9,
-            "Type": "일반 공격",
-            "Tag": "단일 공격",
-            "Desc": "지정된 단일 적에게 부트힐 공격력 @<b>#1[p]</b>#만큼의 물리 피해를 가한다. [우세 포켓]을 1스택 보유할 때마다 추가로 1단 공격을 발동해 목표에게 부트힐 공격력 @<b>#2[p]</b>#만큼의 피해를 가한다. 해당 공격은 에너지를 회복할 수 없다.<br>[망치 연타]는 전투 스킬 포인트를 회복할 수 없으며, [절명의 대치] 상태의 적만을 목표로 삼을 수 있다",
+            "Icon": "SkillIcon_1310_Maze"
+        }
+    },
+    "131009": {
+        "v1": {
+            "Name": "Firefly Type-IV: Deathstar Overload",
+            "MaxLevel": 15,
+            "Type": "Skill",
+            "Tag": "Blast",
+            "Desc": "Restores HP by an amount equal to <b>#3[p]</b> of this unit's Max HP. Applies Fire Weakness to a single target enemy if it does not already have one, lasting for <b>#4[f]</b> turn(s). Deals Fire DMG equal to <b>#5[f]</b> × Break Effect + @<b>#1[p]</b># of SAM's ATK to the target enemy. At the same time, deals Fire DMG equal to <b>#6[f]</b> × Break Effect + @<b>#2[p]</b># of SAM's ATK to adjacent targets. The Break Effect taken into the calculation is capped at <b>#7[p]</b>.",
             "Params": [
                 [
+                    2.4,
+                    1.2,
+                    0.35,
+                    2.0,
+                    0.5,
+                    0.25,
+                    3.6
+                ],
+                [
+                    2.56,
+                    1.28,
+                    0.35,
+                    2.0,
+                    0.5,
+                    0.25,
+                    3.6
+                ],
+                [
+                    2.72,
+                    1.36,
+                    0.35,
+                    2.0,
+                    0.5,
+                    0.25,
+                    3.6
+                ],
+                [
+                    2.88,
+                    1.44,
+                    0.35,
+                    2.0,
+                    0.5,
+                    0.25,
+                    3.6
+                ],
+                [
+                    3.04,
+                    1.52,
+                    0.35,
+                    2.0,
+                    0.5,
+                    0.25,
+                    3.6
+                ],
+                [
+                    3.2,
+                    1.6,
+                    0.35,
+                    2.0,
+                    0.5,
+                    0.25,
+                    3.6
+                ],
+                [
+                    3.4,
+                    1.7,
+                    0.35,
+                    2.0,
+                    0.5,
+                    0.25,
+                    3.6
+                ],
+                [
+                    3.6,
+                    1.8,
+                    0.35,
+                    2.0,
+                    0.5,
+                    0.25,
+                    3.6
+                ],
+                [
+                    3.8,
+                    1.9,
+                    0.35,
+                    2.0,
+                    0.5,
+                    0.25,
+                    3.6
+                ],
+                [
+                    4.0,
+                    2.0,
+                    0.35,
+                    2.0,
+                    0.5,
+                    0.25,
+                    3.6
+                ],
+                [
+                    4.16,
+                    2.08,
+                    0.35,
+                    2.0,
+                    0.5,
+                    0.25,
+                    3.6
+                ],
+                [
+                    4.32,
+                    2.16,
+                    0.35,
+                    2.0,
+                    0.5,
+                    0.25,
+                    3.6
+                ],
+                [
+                    4.48,
+                    2.24,
+                    0.35,
+                    2.0,
+                    0.5,
+                    0.25,
+                    3.6
+                ],
+                [
+                    4.64,
+                    2.32,
+                    0.35,
+                    2.0,
+                    0.5,
+                    0.25,
+                    3.6
+                ],
+                [
+                    4.8,
+                    2.4,
+                    0.35,
+                    2.0,
+                    0.5,
+                    0.25,
+                    3.6
+                ]
+            ],
+            "BP": -1,
+            "SPAdd": 0,
+            "AttackType": "BPSkill",
+            "Stance": [
+                3.0,
+                0.0,
+                1.5
+            ],
+            "Icon": "SkillIcon_1310_BP02"
+        }
+    },
+    "131008": {
+        "v1": {
+            "Name": "Firefly Type-IV: Pyrogenic Decimation",
+            "MaxLevel": 9,
+            "Type": "Basic ATK",
+            "Tag": "Single Target",
+            "Desc": "Restores HP by an amount equal to <b>#2[p]</b> of this unit's Max HP. Deals Fire DMG equal to @<b>#1[p]</b># of SAM's ATK to a single target enemy.",
+            "Params": [
+                [
+                    1.5,
+                    0.2
+                ],
+                [
+                    1.7,
+                    0.2
+                ],
+                [
+                    1.9,
+                    0.2
+                ],
+                [
+                    2.1,
+                    0.2
+                ],
+                [
+                    2.3,
+                    0.2
+                ],
+                [
+                    2.5,
+                    0.2
+                ],
+                [
+                    2.7,
+                    0.2
+                ],
+                [
+                    2.9,
+                    0.2
+                ],
+                [
+                    3.1,
+                    0.2
+                ]
+            ],
+            "BP": 1,
+            "SPAdd": 0,
+            "AttackType": "Normal",
+            "Stance": [
+                1.5,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_1310_Normal02"
+        }
+    },
+    "131401": {
+        "v1": {
+            "Name": "Lash of Riches",
+            "MaxLevel": 9,
+            "Type": "Basic ATK",
+            "Tag": "Blast",
+            "Desc": "Deals Quantum DMG equal to @<b>#1[p]</b># of Jade's ATK to a single target enemy, and Quantum DMG equal to @<b>#2[p]</b># of Jade's ATK to adjacent enemies.",
+            "Params": [
+                [
+                    0.45,
+                    0.15
+                ],
+                [
+                    0.54,
+                    0.18
+                ],
+                [
+                    0.63,
+                    0.21
+                ],
+                [
+                    0.72,
+                    0.24
+                ],
+                [
+                    0.81,
+                    0.27
+                ],
+                [
                     0.9,
-                    0.1
+                    0.3
+                ],
+                [
+                    0.99,
+                    0.33
                 ],
                 [
                     1.08,
-                    0.12
+                    0.36
                 ],
                 [
-                    1.26,
-                    0.14
-                ],
-                [
-                    1.44,
-                    0.16
-                ],
-                [
-                    1.62,
-                    0.18
-                ],
-                [
-                    1.8,
-                    0.2
-                ],
-                [
-                    1.98,
-                    0.22
-                ],
-                [
-                    2.16,
-                    0.24
-                ],
-                [
-                    2.34,
-                    0.26
+                    1.17,
+                    0.39
                 ]
             ],
-            "BP": 0,
-            "SPAdd": 30.0,
+            "BP": 1,
+            "SPAdd": 20.0,
             "AttackType": "Normal",
             "Stance": [
-                2.0,
+                1.0,
                 0.0,
-                1.0
+                0.5
             ],
-            "Icon": "SkillIcon_1315_Normal02"
-        },
-        "v3": {
-            "Name": "리볼버 패닝",
-            "MaxLevel": 9,
-            "Type": "일반 공격",
-            "Tag": "단일 공격",
-            "Desc": "지정된 단일 적에게 부트힐 공격력 @<b>#1[p]</b>#만큼의 물리 피해를 가한다. [우세 포켓]을 1스택 보유할 때마다 추가로 1단 공격을 발동해 목표에게 부트힐 공격력 @<b>#2[p]</b>#만큼의 피해를 가한다. 해당 공격은 에너지를 회복할 수 없다.<br>[망치 연타]는 전투 스킬 포인트를 회복할 수 없으며, [절명의 대치] 상태의 적만을 목표로 삼을 수 있다",
+            "Icon": "SkillIcon_1314_Normal"
+        }
+    },
+    "131402": {
+        "v1": {
+            "Name": "Acquisition Surety",
+            "MaxLevel": 15,
+            "Type": "Skill",
+            "Tag": "Enhance",
+            "Desc": "Makes a single target ally become a Debt Collector and increases their SPD by <b>#1[f]</b>, lasting for <b>#4[f]</b> turn(s).<br>After a Debt Collector attacks, deals 1 instance of <u>Additional</u> Quantum DMG equal to @<b>#3[p]</b># of Jade's ATK to each enemy target hit, and consumes the Debt Collector's HP by an amount equal to <b>#2[p]</b> of their Max HP. If their current HP is insufficient, reduces their HP to 1.<br>If Jade becomes a Debt Collector, she cannot gain the SPD boost effect, and her attacks do not consume HP.<br>When a Debt Collector exists on the field, Jade cannot use her Skill. At the start of Jade's every turn, the Debt Collector's duration reduces by 1.",
             "Params": [
                 [
-                    1.1
+                    30.0,
+                    0.05,
+                    0.1,
+                    3.0
                 ],
                 [
+                    30.0,
+                    0.05,
+                    0.11,
+                    3.0
+                ],
+                [
+                    30.0,
+                    0.05,
+                    0.12,
+                    3.0
+                ],
+                [
+                    30.0,
+                    0.05,
+                    0.13,
+                    3.0
+                ],
+                [
+                    30.0,
+                    0.05,
+                    0.14,
+                    3.0
+                ],
+                [
+                    30.0,
+                    0.05,
+                    0.15,
+                    3.0
+                ],
+                [
+                    30.0,
+                    0.05,
+                    0.1625,
+                    3.0
+                ],
+                [
+                    30.0,
+                    0.05,
+                    0.175,
+                    3.0
+                ],
+                [
+                    30.0,
+                    0.05,
+                    0.1875,
+                    3.0
+                ],
+                [
+                    30.0,
+                    0.05,
+                    0.2,
+                    3.0
+                ],
+                [
+                    30.0,
+                    0.05,
+                    0.21,
+                    3.0
+                ],
+                [
+                    30.0,
+                    0.05,
+                    0.22,
+                    3.0
+                ],
+                [
+                    30.0,
+                    0.05,
+                    0.23,
+                    3.0
+                ],
+                [
+                    30.0,
+                    0.05,
+                    0.24,
+                    3.0
+                ],
+                [
+                    30.0,
+                    0.05,
+                    0.25,
+                    3.0
+                ]
+            ],
+            "BP": -1,
+            "SPAdd": 30.0,
+            "AttackType": "BPSkill",
+            "Stance": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_1314_BP"
+        }
+    },
+    "131403": {
+        "v1": {
+            "Name": "Vow of the Deep",
+            "MaxLevel": 15,
+            "Type": "Ultimate",
+            "Tag": "AoE",
+            "Desc": "Deals Quantum DMG equal to @<b>#3[p]</b># of Jade's ATK to all enemies. At the same time, enhances <u>follow-up attack</u> from Jade's Talent, increasing the follow-up attack's DMG multiplier by @<b>#1[p]</b>#. This enhancing effect can activate <b>#2[f]</b> time(s).<br><br>@<b>Follow-Up Attack</b>#<br>Unleashes an extra attack on the target. This effect is triggered automatically when requirements are met.",
+            "Params": [
+                [
+                    0.4,
+                    2.0,
+                    1.2
+                ],
+                [
+                    0.44,
+                    2.0,
                     1.32
                 ],
                 [
-                    1.54
-                ],
-                [
-                    1.76
-                ],
-                [
-                    1.98
-                ],
-                [
-                    2.2
-                ],
-                [
-                    2.42
-                ],
-                [
-                    2.64
-                ],
-                [
-                    2.86
-                ]
-            ],
-            "BP": 0,
-            "SPAdd": 30.0,
-            "AttackType": "Normal",
-            "Stance": [
-                2.0,
-                0.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_1315_Normal02"
-        },
-        "v4": {
-            "Name": "리볼버 패닝",
-            "MaxLevel": 9,
-            "Type": "일반 공격",
-            "Tag": "단일 공격",
-            "Desc": "지정된 단일 적에게 부트힐 공격력 @<b>#1[p]</b>#만큼의 물리 피해를 가한다. [우세 포켓]을 1스택 보유할 때마다 추가로 1단 공격을 발동해 목표에게 부트힐 공격력 @<b>#2[p]</b>#만큼의 피해를 가한다. 해당 공격은 에너지를 회복할 수 없다.<br>[망치 연타]는 전투 스킬 포인트를 회복할 수 없으며, [절명의 대치] 상태의 적만을 목표로 삼을 수 있다",
-            "Params": [
-                [
-                    1.1
-                ],
-                [
-                    1.32
-                ],
-                [
-                    1.54
-                ],
-                [
-                    1.76
-                ],
-                [
-                    1.98
-                ],
-                [
-                    2.2
-                ],
-                [
-                    2.42
-                ],
-                [
-                    2.64
-                ],
-                [
-                    2.86
-                ]
-            ],
-            "BP": 0,
-            "SPAdd": 30.0,
-            "AttackType": "Normal",
-            "Stance": [
-                2.0,
-                0.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_1315_Normal02"
-        },
-        "v5": {
-            "Name": "리볼버 패닝",
-            "MaxLevel": 9,
-            "Type": "일반 공격",
-            "Tag": "단일 공격",
-            "Desc": "지정된 단일 적에게 부트힐 공격력의 @<b>#1[p]</b>#만큼 물리 속성 피해를 가한다.<br>강화된 일반 공격은 전투 스킬 포인트를 회복할 수 없으며, [목숨 건 대치] 상태의 적만을 목표로 삼을 수 있다",
-            "Params": [
-                [
-                    1.1
-                ],
-                [
-                    1.32
-                ],
-                [
-                    1.54
-                ],
-                [
-                    1.76
-                ],
-                [
-                    1.98
-                ],
-                [
-                    2.2
-                ],
-                [
-                    2.42
-                ],
-                [
-                    2.64
-                ],
-                [
-                    2.86
-                ]
-            ],
-            "BP": 0,
-            "SPAdd": 30.0,
-            "AttackType": "Normal",
-            "Stance": [
-                2.0,
-                0.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_1315_Normal02"
-        }
-    },
-    "131502": {
-        "v1": {
-            "Name": "뜨거운 모래의 탱고",
-            "MaxLevel": 15,
-            "Type": "전투 스킬",
-            "Tag": "방해",
-            "Desc": "자신 및 지정된 단일 적에게 [절명의 대치]를 활성화한다. 지속 시간: <b>#3[f]</b>턴. 필드 위에 [절명의 대치]가 공격할 수 있는 적이 존재하지 않을 경우 [절명의 대치]가 해제된다.<br>[절명의 대치] 상태에서 적은 도발 상태에 빠지고, 부트힐은 전투 스킬을 발동할 수 없으며, 일반 공격 [두개골을 부수는 편자]가 [망치 연타]로 강화된다. [절명의 대치] 상태인 적/부트힐이 상대방에게 피격 시 받는 피해가 @<b>#1[p]</b>#/<b>#2[p]</b> 증가한다.<br>해당 전투 스킬은 에너지를 회복할 수 없다. 해당 전투 스킬 발동 후, 이번 턴이 종료되지 않는다",
-            "Params": [
-                [
-                    0.15,
-                    0.15,
-                    2.0
-                ],
-                [
-                    0.165,
-                    0.15,
-                    2.0
-                ],
-                [
-                    0.18,
-                    0.15,
-                    2.0
-                ],
-                [
-                    0.195,
-                    0.15,
-                    2.0
-                ],
-                [
-                    0.21,
-                    0.15,
-                    2.0
-                ],
-                [
-                    0.225,
-                    0.15,
-                    2.0
-                ],
-                [
-                    0.24375,
-                    0.15,
-                    2.0
-                ],
-                [
-                    0.2625,
-                    0.15,
-                    2.0
-                ],
-                [
-                    0.28125,
-                    0.15,
-                    2.0
-                ],
-                [
-                    0.3,
-                    0.15,
-                    2.0
-                ],
-                [
-                    0.315,
-                    0.15,
-                    2.0
-                ],
-                [
-                    0.33,
-                    0.15,
-                    2.0
-                ],
-                [
-                    0.345,
-                    0.15,
-                    2.0
-                ],
-                [
-                    0.36,
-                    0.15,
-                    2.0
-                ],
-                [
-                    0.375,
-                    0.15,
-                    2.0
-                ]
-            ],
-            "BP": -1,
-            "SPAdd": 0,
-            "AttackType": "BPSkill",
-            "Stance": [
-                0.0,
-                0.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_1315_BP"
-        },
-        "v2": {
-            "Name": "뜨거운 모래의 탱고",
-            "MaxLevel": 15,
-            "Type": "전투 스킬",
-            "Tag": "방해",
-            "Desc": "자신 및 지정된 단일 적에게 [절명의 대치]를 활성화한다. 지속 시간: <b>#3[f]</b>턴. 필드 위에 [절명의 대치]가 공격할 수 있는 적이 존재하지 않을 경우 [절명의 대치]가 해제된다.<br>[절명의 대치] 상태에서 적은 도발 상태에 빠지고, 부트힐은 전투 스킬을 발동할 수 없으며, 일반 공격 [두개골을 부수는 발굽]이 [망치 연타]로 강화된다. [절명의 대치] 상태인 적/부트힐이 상대방에게 피격 시 받는 피해가 @<b>#1[p]</b>#/<b>#2[p]</b> 증가한다.<br>해당 전투 스킬은 에너지를 회복할 수 없다. 해당 전투 스킬 발동 후, 이번 턴이 종료되지 않는다",
-            "Params": [
-                [
-                    0.15,
-                    0.15,
-                    2.0
-                ],
-                [
-                    0.165,
-                    0.15,
-                    2.0
-                ],
-                [
-                    0.18,
-                    0.15,
-                    2.0
-                ],
-                [
-                    0.195,
-                    0.15,
-                    2.0
-                ],
-                [
-                    0.21,
-                    0.15,
-                    2.0
-                ],
-                [
-                    0.225,
-                    0.15,
-                    2.0
-                ],
-                [
-                    0.24375,
-                    0.15,
-                    2.0
-                ],
-                [
-                    0.2625,
-                    0.15,
-                    2.0
-                ],
-                [
-                    0.28125,
-                    0.15,
-                    2.0
-                ],
-                [
-                    0.3,
-                    0.15,
-                    2.0
-                ],
-                [
-                    0.315,
-                    0.15,
-                    2.0
-                ],
-                [
-                    0.33,
-                    0.15,
-                    2.0
-                ],
-                [
-                    0.345,
-                    0.15,
-                    2.0
-                ],
-                [
-                    0.36,
-                    0.15,
-                    2.0
-                ],
-                [
-                    0.375,
-                    0.15,
-                    2.0
-                ]
-            ],
-            "BP": -1,
-            "SPAdd": 0,
-            "AttackType": "BPSkill",
-            "Stance": [
-                0.0,
-                0.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_1315_BP"
-        },
-        "v3": {
-            "Name": "뜨거운 자갈 위 탱고",
-            "MaxLevel": 15,
-            "Type": "전투 스킬",
-            "Tag": "방해",
-            "Desc": "자신 및 지정된 단일 적에게 [절명의 대치]를 활성화한다. 지속 시간: <b>#3[f]</b>턴. 필드 위에 [절명의 대치]가 공격할 수 있는 적이 존재하지 않을 경우 [절명의 대치]가 해제된다.<br>[절명의 대치] 상태에서 적은 도발 상태에 빠지고, 부트힐은 전투 스킬을 발동할 수 없으며, 일반 공격 [두개골을 부수는 발굽]이 [망치 연타]로 강화된다. [절명의 대치] 상태인 적/부트힐이 상대방에게 피격 시 받는 피해가 @<b>#1[p]</b>#/<b>#2[p]</b> 증가한다.<br>해당 전투 스킬은 에너지를 회복할 수 없다. 해당 전투 스킬 발동 후, 이번 턴이 종료되지 않는다",
-            "Params": [
-                [
-                    0.15,
-                    0.15,
-                    2.0
-                ],
-                [
-                    0.165,
-                    0.15,
-                    2.0
-                ],
-                [
-                    0.18,
-                    0.15,
-                    2.0
-                ],
-                [
-                    0.195,
-                    0.15,
-                    2.0
-                ],
-                [
-                    0.21,
-                    0.15,
-                    2.0
-                ],
-                [
-                    0.225,
-                    0.15,
-                    2.0
-                ],
-                [
-                    0.24375,
-                    0.15,
-                    2.0
-                ],
-                [
-                    0.2625,
-                    0.15,
-                    2.0
-                ],
-                [
-                    0.28125,
-                    0.15,
-                    2.0
-                ],
-                [
-                    0.3,
-                    0.15,
-                    2.0
-                ],
-                [
-                    0.315,
-                    0.15,
-                    2.0
-                ],
-                [
-                    0.33,
-                    0.15,
-                    2.0
-                ],
-                [
-                    0.345,
-                    0.15,
-                    2.0
-                ],
-                [
-                    0.36,
-                    0.15,
-                    2.0
-                ],
-                [
-                    0.375,
-                    0.15,
-                    2.0
-                ]
-            ],
-            "BP": -1,
-            "SPAdd": 0,
-            "AttackType": "BPSkill",
-            "Stance": [
-                0.0,
-                0.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_1315_BP"
-        },
-        "v4": {
-            "Name": "뜨거운 자갈 위 탱고",
-            "MaxLevel": 15,
-            "Type": "전투 스킬",
-            "Tag": "방해",
-            "Desc": "지정된 단일 적과 자신이 [목숨 건 대치] 상태에 진입한다. 부트힐의 일반 공격이 강화되고 전투 스킬을 발동할 수 없다, 지속 시간: <b>#3[f]</b>턴, 부트힐의 턴이 시작될 때마다 지속 턴 수가 1 감소한다.<br>[목숨 건 대치] 상태의 적은 도발 상태에 진입한다. 해당 목표/부트힐이 상대의 공격을 받을 시 받는 피해가 @<b>#1[p]</b>#/<b>#2[p]</b> 증가한다.<br>해당 목표가 처치되거나 약점이 격파된 후, 부트힐은 [포켓 어드벤티지]를 1스택 획득하고, [목숨 건 대치]가 해제된다.<br>해당 전투 스킬은 에너지를 회복할 수 없다. 해당 전투 스킬 발동 후, 이번 턴은 종료되지 않는다",
-            "Params": [
-                [
-                    0.15,
-                    0.15,
-                    2.0
-                ],
-                [
-                    0.165,
-                    0.15,
-                    2.0
-                ],
-                [
-                    0.18,
-                    0.15,
-                    2.0
-                ],
-                [
-                    0.195,
-                    0.15,
-                    2.0
-                ],
-                [
-                    0.21,
-                    0.15,
-                    2.0
-                ],
-                [
-                    0.225,
-                    0.15,
-                    2.0
-                ],
-                [
-                    0.24375,
-                    0.15,
-                    2.0
-                ],
-                [
-                    0.2625,
-                    0.15,
-                    2.0
-                ],
-                [
-                    0.28125,
-                    0.15,
-                    2.0
-                ],
-                [
-                    0.3,
-                    0.15,
-                    2.0
-                ],
-                [
-                    0.315,
-                    0.15,
-                    2.0
-                ],
-                [
-                    0.33,
-                    0.15,
-                    2.0
-                ],
-                [
-                    0.345,
-                    0.15,
-                    2.0
-                ],
-                [
-                    0.36,
-                    0.15,
-                    2.0
-                ],
-                [
-                    0.375,
-                    0.15,
-                    2.0
-                ]
-            ],
-            "BP": -1,
-            "SPAdd": 0,
-            "AttackType": "BPSkill",
-            "Stance": [
-                0.0,
-                0.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_1315_BP"
-        },
-        "v5": {
-            "Name": "뜨거운 자갈 위 탱고",
-            "MaxLevel": 15,
-            "Type": "전투 스킬",
-            "Tag": "방해",
-            "Desc": "지정된 단일 적과 자신이 [목숨 건 대치] 상태에 진입한다. 부트힐의 일반 공격이 강화되고 전투 스킬을 발동할 수 없다, 지속 시간: <b>#3[f]</b>턴, 부트힐의 턴이 시작될 때마다 지속 턴 수가 1 감소한다.<br>[목숨 건 대치] 상태의 적은 도발 상태에 진입한다. 해당 목표/부트힐이 상대의 공격을 받을 시 받는 피해가 @<b>#1[p]</b>#/<b>#2[p]</b> 증가한다.<br>해당 목표가 처치되거나 약점이 격파된 후, 부트힐은 [포켓 어드벤티지]를 1스택 획득하고, [목숨 건 대치]가 해제된다.<br>해당 전투 스킬은 에너지를 회복할 수 없다. 해당 전투 스킬 발동 후, 이번 턴은 종료되지 않는다",
-            "Params": [
-                [
-                    0.15,
-                    0.15,
-                    2.0
-                ],
-                [
-                    0.165,
-                    0.15,
-                    2.0
-                ],
-                [
-                    0.18,
-                    0.15,
-                    2.0
-                ],
-                [
-                    0.195,
-                    0.15,
-                    2.0
-                ],
-                [
-                    0.21,
-                    0.15,
-                    2.0
-                ],
-                [
-                    0.225,
-                    0.15,
-                    2.0
-                ],
-                [
-                    0.24375,
-                    0.15,
-                    2.0
-                ],
-                [
-                    0.2625,
-                    0.15,
-                    2.0
-                ],
-                [
-                    0.28125,
-                    0.15,
-                    2.0
-                ],
-                [
-                    0.3,
-                    0.15,
-                    2.0
-                ],
-                [
-                    0.315,
-                    0.15,
-                    2.0
-                ],
-                [
-                    0.33,
-                    0.15,
-                    2.0
-                ],
-                [
-                    0.345,
-                    0.15,
-                    2.0
-                ],
-                [
-                    0.36,
-                    0.15,
-                    2.0
-                ],
-                [
-                    0.375,
-                    0.15,
-                    2.0
-                ]
-            ],
-            "BP": -1,
-            "SPAdd": 0,
-            "AttackType": "BPSkill",
-            "Stance": [
-                0.0,
-                0.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_1315_BP"
-        }
-    },
-    "131503": {
-        "v1": {
-            "Name": "회오리바람의 석양",
-            "MaxLevel": 15,
-            "Type": "필살기",
-            "Tag": "단일 공격",
-            "Desc": "<b>#5[p]</b>의 <u>기본 확률</u>로 지정된 단일 적에게 물리 약점을 부여한다. 지속 시간: <b>#4[f]</b>턴.<br>해당 목표에게 부트힐 공격력의 @<b>#1[p]</b>#만큼 물리 속성 피해를 가하고, 해당 목표의 <u>행동 게이지를 감소</u>시킨다. 행동 게이지 감소 수치는 부트힐 격파 특수효과의 <b>#2[p]</b>에 <b>#3[p]</b>를 더한 값이다<br><br>@<b>행동 게이지 감소</b>#<br>목표의 다음 행동 전 대기 간격을 연장한다",
-            "Params": [
-                [
-                    2.4,
-                    0.1,
-                    0.1,
+                    0.48,
                     2.0,
-                    1.5
+                    1.44
                 ],
                 [
-                    2.56,
-                    0.1,
-                    0.1,
+                    0.52,
                     2.0,
-                    1.5
-                ],
-                [
-                    2.72,
-                    0.1,
-                    0.1,
-                    2.0,
-                    1.5
-                ],
-                [
-                    2.88,
-                    0.1,
-                    0.1,
-                    2.0,
-                    1.5
-                ],
-                [
-                    3.04,
-                    0.1,
-                    0.1,
-                    2.0,
-                    1.5
-                ],
-                [
-                    3.2,
-                    0.1,
-                    0.1,
-                    2.0,
-                    1.5
-                ],
-                [
-                    3.4,
-                    0.1,
-                    0.1,
-                    2.0,
-                    1.5
-                ],
-                [
-                    3.6,
-                    0.1,
-                    0.1,
-                    2.0,
-                    1.5
-                ],
-                [
-                    3.8,
-                    0.1,
-                    0.1,
-                    2.0,
-                    1.5
-                ],
-                [
-                    4.0,
-                    0.1,
-                    0.1,
-                    2.0,
-                    1.5
-                ],
-                [
-                    4.16,
-                    0.1,
-                    0.1,
-                    2.0,
-                    1.5
-                ],
-                [
-                    4.32,
-                    0.1,
-                    0.1,
-                    2.0,
-                    1.5
-                ],
-                [
-                    4.48,
-                    0.1,
-                    0.1,
-                    2.0,
-                    1.5
-                ],
-                [
-                    4.64,
-                    0.1,
-                    0.1,
-                    2.0,
-                    1.5
-                ],
-                [
-                    4.8,
-                    0.1,
-                    0.1,
-                    2.0,
-                    1.5
-                ]
-            ],
-            "BP": 0,
-            "SPAdd": 5.0,
-            "SPNeed": 120.0,
-            "AttackType": "Ultra",
-            "Stance": [
-                3.0,
-                0.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_1315_Ultra"
-        },
-        "v2": {
-            "Name": "회오리바람의 석양",
-            "MaxLevel": 15,
-            "Type": "필살기",
-            "Tag": "단일 공격",
-            "Desc": "<b>#5[p]</b>의 <u>기본 확률</u>로 지정된 단일 적에게 물리 약점을 부여한다. 지속 시간: <b>#4[f]</b>턴.<br>해당 목표에게 부트힐 공격력의 @<b>#1[p]</b>#만큼 물리 속성 피해를 가하고, 해당 목표의 <u>행동 게이지를 감소</u>시킨다. 행동 게이지 감소 수치는 부트힐 격파 특수효과의 <b>#2[p]</b>에 <b>#3[p]</b>를 더한 값이다<br><br>@<b>행동 게이지 감소</b>#<br>목표의 다음 행동 전 대기 간격을 연장한다",
-            "Params": [
-                [
-                    2.4,
-                    0.1,
-                    0.1,
-                    2.0,
-                    1.5
-                ],
-                [
-                    2.56,
-                    0.1,
-                    0.1,
-                    2.0,
-                    1.5
-                ],
-                [
-                    2.72,
-                    0.1,
-                    0.1,
-                    2.0,
-                    1.5
-                ],
-                [
-                    2.88,
-                    0.1,
-                    0.1,
-                    2.0,
-                    1.5
-                ],
-                [
-                    3.04,
-                    0.1,
-                    0.1,
-                    2.0,
-                    1.5
-                ],
-                [
-                    3.2,
-                    0.1,
-                    0.1,
-                    2.0,
-                    1.5
-                ],
-                [
-                    3.4,
-                    0.1,
-                    0.1,
-                    2.0,
-                    1.5
-                ],
-                [
-                    3.6,
-                    0.1,
-                    0.1,
-                    2.0,
-                    1.5
-                ],
-                [
-                    3.8,
-                    0.1,
-                    0.1,
-                    2.0,
-                    1.5
-                ],
-                [
-                    4.0,
-                    0.1,
-                    0.1,
-                    2.0,
-                    1.5
-                ],
-                [
-                    4.16,
-                    0.1,
-                    0.1,
-                    2.0,
-                    1.5
-                ],
-                [
-                    4.32,
-                    0.1,
-                    0.1,
-                    2.0,
-                    1.5
-                ],
-                [
-                    4.48,
-                    0.1,
-                    0.1,
-                    2.0,
-                    1.5
-                ],
-                [
-                    4.64,
-                    0.1,
-                    0.1,
-                    2.0,
-                    1.5
-                ],
-                [
-                    4.8,
-                    0.1,
-                    0.1,
-                    2.0,
-                    1.5
-                ]
-            ],
-            "BP": 0,
-            "SPAdd": 5.0,
-            "SPNeed": 120.0,
-            "AttackType": "Ultra",
-            "Stance": [
-                3.0,
-                0.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_1315_Ultra"
-        },
-        "v3": {
-            "Name": "더스트 데빌의 선셋 로데오",
-            "MaxLevel": 15,
-            "Type": "필살기",
-            "Tag": "단일 공격",
-            "Desc": "<b>#5[p]</b>의 <u>기본 확률</u>로 지정된 단일 적에게 물리 약점을 부여한다. 지속 시간: <b>#4[f]</b>턴.<br>해당 목표에게 부트힐 공격력의 @<b>#1[p]</b>#만큼 물리 속성 피해를 가하고, 해당 목표의 <u>행동 게이지를 감소</u>시킨다. 행동 게이지 감소 수치는 부트힐 격파 특수효과의 <b>#2[p]</b>에 <b>#3[p]</b>를 더한 값이다<br><br>@<b>행동 게이지 감소</b>#<br>목표의 다음 행동 전 대기 간격을 연장한다",
-            "Params": [
-                [
-                    2.4,
-                    0.3,
-                    2.0
-                ],
-                [
-                    2.56,
-                    0.31,
-                    2.0
-                ],
-                [
-                    2.72,
-                    0.32,
-                    2.0
-                ],
-                [
-                    2.88,
-                    0.33,
-                    2.0
-                ],
-                [
-                    3.04,
-                    0.34,
-                    2.0
-                ],
-                [
-                    3.2,
-                    0.35,
-                    2.0
-                ],
-                [
-                    3.4,
-                    0.3625,
-                    2.0
-                ],
-                [
-                    3.6,
-                    0.375,
-                    2.0
-                ],
-                [
-                    3.8,
-                    0.3875,
-                    2.0
-                ],
-                [
-                    4.0,
-                    0.4,
-                    2.0
-                ],
-                [
-                    4.16,
-                    0.41,
-                    2.0
-                ],
-                [
-                    4.32,
-                    0.42,
-                    2.0
-                ],
-                [
-                    4.48,
-                    0.43,
-                    2.0
-                ],
-                [
-                    4.64,
-                    0.44,
-                    2.0
-                ],
-                [
-                    4.8,
-                    0.45,
-                    2.0
-                ]
-            ],
-            "BP": 0,
-            "SPAdd": 5.0,
-            "SPNeed": 115.0,
-            "AttackType": "Ultra",
-            "Stance": [
-                3.0,
-                0.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_1315_Ultra"
-        },
-        "v4": {
-            "Name": "더스트 데빌의 선셋 로데오",
-            "MaxLevel": 15,
-            "Type": "필살기",
-            "Tag": "단일 공격",
-            "Desc": "지정된 단일 적에게 물리 약점을 부여한다, 지속 시간: <b>#3[f]</b>턴<br>해당 목표에게 부트힐 공격력의 @<b>#1[p]</b>#만큼 물리 속성 피해를 가하고, 행동 게이지를 @<b>#2[p]</b># <u>감소</u>시킨다<br><br>@<b>행동 게이지 감소</b>#<br>목표의 다음 행동 전 대기 간격을 연장한다",
-            "Params": [
-                [
-                    2.4,
-                    0.3,
-                    2.0
-                ],
-                [
-                    2.56,
-                    0.31,
-                    2.0
-                ],
-                [
-                    2.72,
-                    0.32,
-                    2.0
-                ],
-                [
-                    2.88,
-                    0.33,
-                    2.0
-                ],
-                [
-                    3.04,
-                    0.34,
-                    2.0
-                ],
-                [
-                    3.2,
-                    0.35,
-                    2.0
-                ],
-                [
-                    3.4,
-                    0.3625,
-                    2.0
-                ],
-                [
-                    3.6,
-                    0.375,
-                    2.0
-                ],
-                [
-                    3.8,
-                    0.3875,
-                    2.0
-                ],
-                [
-                    4.0,
-                    0.4,
-                    2.0
-                ],
-                [
-                    4.16,
-                    0.41,
-                    2.0
-                ],
-                [
-                    4.32,
-                    0.42,
-                    2.0
-                ],
-                [
-                    4.48,
-                    0.43,
-                    2.0
-                ],
-                [
-                    4.64,
-                    0.44,
-                    2.0
-                ],
-                [
-                    4.8,
-                    0.45,
-                    2.0
-                ]
-            ],
-            "BP": 0,
-            "SPAdd": 5.0,
-            "SPNeed": 115.0,
-            "AttackType": "Ultra",
-            "Stance": [
-                3.0,
-                0.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_1315_Ultra"
-        },
-        "v5": {
-            "Name": "더스트 데빌의 선셋 로데오",
-            "MaxLevel": 15,
-            "Type": "필살기",
-            "Tag": "단일 공격",
-            "Desc": "지정된 단일 적에게 물리 약점을 부여한다, 지속 시간: <b>#3[f]</b>턴<br>해당 목표에게 부트힐 공격력의 @<b>#1[p]</b>#만큼 물리 속성 피해를 가하고, 행동 게이지를 @<b>#2[p]</b># <u>감소</u>시킨다<br><br>@<b>행동 게이지 감소</b>#<br>목표의 다음 행동 전 대기 간격을 연장한다",
-            "Params": [
-                [
-                    2.4,
-                    0.3,
-                    2.0
-                ],
-                [
-                    2.56,
-                    0.31,
-                    2.0
-                ],
-                [
-                    2.72,
-                    0.32,
-                    2.0
-                ],
-                [
-                    2.88,
-                    0.33,
-                    2.0
-                ],
-                [
-                    3.04,
-                    0.34,
-                    2.0
-                ],
-                [
-                    3.2,
-                    0.35,
-                    2.0
-                ],
-                [
-                    3.4,
-                    0.3625,
-                    2.0
-                ],
-                [
-                    3.6,
-                    0.375,
-                    2.0
-                ],
-                [
-                    3.8,
-                    0.3875,
-                    2.0
-                ],
-                [
-                    4.0,
-                    0.4,
-                    2.0
-                ],
-                [
-                    4.16,
-                    0.41,
-                    2.0
-                ],
-                [
-                    4.32,
-                    0.42,
-                    2.0
-                ],
-                [
-                    4.48,
-                    0.43,
-                    2.0
-                ],
-                [
-                    4.64,
-                    0.44,
-                    2.0
-                ],
-                [
-                    4.8,
-                    0.45,
-                    2.0
-                ]
-            ],
-            "BP": 0,
-            "SPAdd": 5.0,
-            "SPNeed": 115.0,
-            "AttackType": "Ultra",
-            "Stance": [
-                3.0,
-                0.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_1315_Ultra"
-        }
-    },
-    "131504": {
-        "v1": {
-            "Name": "탄창 속 다섯 발",
-            "MaxLevel": 15,
-            "Type": "특성",
-            "Tag": "강화",
-            "Desc": "[절명의 대치] 상태의 적이 처치되거나 약점이 격파되면 [절명의 대치]가 해제되며 부트힐은 [우세 포켓]을 1스택 획득한다, 최대 중첩수: <b>#2[f]</b>스택<br>[리볼버 패닝]을 발동하는 동안 목표가 <u>약점 격파 상태</u>면 보유한 [우세 포켓] 1스택당 목표의 강인성 최대치에 기반해 해당 목표에게 부트힐 물리 속성 격파 피해의 @<b>#1[p]</b>#만큼 <u>격파 피해</u>를 가한다. 계산되는 강인성 최대치는 일반 공격의 기본 강인성 소모의 <b>#3[p]</b>를 초과하지 않는다.<br>전투 승리 후, 부트힐은 [우세 포켓]을 다음 전투까지 보류할 수 있다<br><br>@<b>약점 격파 상태</b>#<br>적의 강인성이 소모되어 0이 됐을 시 진입하는 특수한 상태. 해당 상태에 진입한 목표는 행동 게이지가 감소한다<br><br>@<b>격파 피해</b>#<br>격파 특수효과를 제외한 자신의 기타 속성치 버프의 피해 유형을 받지 않는다. 캐릭터 레벨, 적 최대 강인성 수치가 높을수록 가하는 격파 피해도 증가한다",
-            "Params": [
-                [
-                    0.28,
-                    3.0,
-                    16.0
-                ],
-                [
-                    0.308,
-                    3.0,
-                    16.0
-                ],
-                [
-                    0.336,
-                    3.0,
-                    16.0
-                ],
-                [
-                    0.364,
-                    3.0,
-                    16.0
-                ],
-                [
-                    0.392,
-                    3.0,
-                    16.0
-                ],
-                [
-                    0.42,
-                    3.0,
-                    16.0
-                ],
-                [
-                    0.455,
-                    3.0,
-                    16.0
-                ],
-                [
-                    0.49,
-                    3.0,
-                    16.0
-                ],
-                [
-                    0.525,
-                    3.0,
-                    16.0
+                    1.56
                 ],
                 [
                     0.56,
-                    3.0,
-                    16.0
+                    2.0,
+                    1.68
                 ],
                 [
-                    0.588,
-                    3.0,
-                    16.0
+                    0.6,
+                    2.0,
+                    1.8
                 ],
                 [
-                    0.616,
-                    3.0,
-                    16.0
-                ],
-                [
-                    0.644,
-                    3.0,
-                    16.0
-                ],
-                [
-                    0.672,
-                    3.0,
-                    16.0
+                    0.65,
+                    2.0,
+                    1.95
                 ],
                 [
                     0.7,
-                    3.0,
-                    16.0
+                    2.0,
+                    2.1
+                ],
+                [
+                    0.75,
+                    2.0,
+                    2.25
+                ],
+                [
+                    0.8,
+                    2.0,
+                    2.4
+                ],
+                [
+                    0.84,
+                    2.0,
+                    2.52
+                ],
+                [
+                    0.88,
+                    2.0,
+                    2.64
+                ],
+                [
+                    0.92,
+                    2.0,
+                    2.76
+                ],
+                [
+                    0.96,
+                    2.0,
+                    2.88
+                ],
+                [
+                    1.0,
+                    2.0,
+                    3.0
                 ]
             ],
             "BP": 0,
-            "SPAdd": 0,
+            "SPAdd": 5.0,
+            "AttackType": "Ultra",
             "Stance": [
                 0.0,
-                0.0,
+                2.0,
                 0.0
             ],
-            "Icon": "SkillIcon_1315_Passive"
-        },
-        "v2": {
-            "Name": "탄창 속 다섯 발",
-            "MaxLevel": 15,
-            "Type": "특성",
-            "Tag": "강화",
-            "Desc": "[절명의 대치] 상태의 적이 처치되거나 약점이 격파되면 [절명의 대치]가 해제되며 부트힐은 [우세 포켓]을 1스택 획득한다, 최대 중첩수: <b>#2[f]</b>스택<br>[리볼버 패닝]을 발동하는 동안 목표가 <u>약점 격파 상태</u>면 보유한 [우세 포켓] 1스택당 목표의 강인성 최대치에 기반해 해당 목표에게 부트힐 물리 속성 격파 피해의 @<b>#1[p]</b>#만큼 <u>격파 피해</u>를 가한다. 계산되는 강인성 최대치는 일반 공격의 기본 강인성 소모의 <b>#3[p]</b>를 초과하지 않는다.<br>전투 승리 후, 부트힐은 [우세 포켓]을 다음 전투까지 보류할 수 있다<br><br>@<b>약점 격파 상태</b>#<br>적의 강인성이 소모되어 0이 됐을 시 진입하는 특수한 상태. 해당 상태에 진입한 목표는 행동 게이지가 감소한다<br><br>@<b>격파 피해</b>#<br>격파 특수효과를 제외한 자신의 기타 속성치 버프의 피해 유형을 받지 않는다. 캐릭터 레벨, 적 최대 강인성 수치가 높을수록 가하는 격파 피해도 증가한다",
-            "Params": [
-                [
-                    0.28,
-                    3.0,
-                    16.0
-                ],
-                [
-                    0.308,
-                    3.0,
-                    16.0
-                ],
-                [
-                    0.336,
-                    3.0,
-                    16.0
-                ],
-                [
-                    0.364,
-                    3.0,
-                    16.0
-                ],
-                [
-                    0.392,
-                    3.0,
-                    16.0
-                ],
-                [
-                    0.42,
-                    3.0,
-                    16.0
-                ],
-                [
-                    0.455,
-                    3.0,
-                    16.0
-                ],
-                [
-                    0.49,
-                    3.0,
-                    16.0
-                ],
-                [
-                    0.525,
-                    3.0,
-                    16.0
-                ],
-                [
-                    0.56,
-                    3.0,
-                    16.0
-                ],
-                [
-                    0.588,
-                    3.0,
-                    16.0
-                ],
-                [
-                    0.616,
-                    3.0,
-                    16.0
-                ],
-                [
-                    0.644,
-                    3.0,
-                    16.0
-                ],
-                [
-                    0.672,
-                    3.0,
-                    16.0
-                ],
-                [
-                    0.7,
-                    3.0,
-                    16.0
-                ]
-            ],
-            "BP": 0,
-            "SPAdd": 0,
-            "Stance": [
-                0.0,
-                0.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_1315_Passive"
-        },
-        "v3": {
-            "Name": "실린더 속 다섯 발",
-            "MaxLevel": 15,
-            "Type": "특성",
-            "Tag": "강화",
-            "Desc": "[절명의 대치] 상태의 적이 처치되거나 약점이 격파되면 [절명의 대치]가 해제되며 부트힐은 [우세 포켓]을 1스택 획득한다, 최대 중첩수: <b>#2[f]</b>스택<br>[리볼버 패닝]을 발동하는 동안 목표가 <u>약점 격파 상태</u>면 보유한 [우세 포켓] 1스택당 목표의 강인성 최대치에 기반해 해당 목표에게 부트힐 물리 속성 격파 피해의 @<b>#1[p]</b>#만큼 <u>격파 피해</u>를 가한다. 계산되는 강인성 최대치는 일반 공격의 기본 강인성 소모의 <b>#3[p]</b>를 초과하지 않는다.<br>전투 승리 후, 부트힐은 [우세 포켓]을 다음 전투까지 보류할 수 있다<br><br>@<b>약점 격파 상태</b>#<br>적의 강인성이 소모되어 0이 됐을 시 진입하는 특수한 상태. 해당 상태에 진입한 목표는 행동 게이지가 감소한다<br><br>@<b>격파 피해</b>#<br>격파 특수효과를 제외한 자신의 기타 속성치 버프의 피해 유형을 받지 않는다. 캐릭터 레벨, 적 최대 강인성 수치가 높을수록 가하는 격파 피해도 증가한다",
-            "Params": [
-                [
-                    0.35,
-                    0.6,
-                    0.85,
-                    0.5,
-                    3.0,
-                    16.0
-                ],
-                [
-                    0.385,
-                    0.66,
-                    0.935,
-                    0.5,
-                    3.0,
-                    16.0
-                ],
-                [
-                    0.42,
-                    0.72,
-                    1.02,
-                    0.5,
-                    3.0,
-                    16.0
-                ],
-                [
-                    0.455,
-                    0.78,
-                    1.105,
-                    0.5,
-                    3.0,
-                    16.0
-                ],
-                [
-                    0.49,
-                    0.84,
-                    1.19,
-                    0.5,
-                    3.0,
-                    16.0
-                ],
-                [
-                    0.525,
-                    0.9,
-                    1.275,
-                    0.5,
-                    3.0,
-                    16.0
-                ],
-                [
-                    0.56875,
-                    0.975,
-                    1.38125,
-                    0.5,
-                    3.0,
-                    16.0
-                ],
-                [
-                    0.6125,
-                    1.05,
-                    1.4875,
-                    0.5,
-                    3.0,
-                    16.0
-                ],
-                [
-                    0.65625,
-                    1.125,
-                    1.59375,
-                    0.5,
-                    3.0,
-                    16.0
-                ],
-                [
-                    0.7,
-                    1.2,
-                    1.7,
-                    0.5,
-                    3.0,
-                    16.0
-                ],
-                [
-                    0.735,
-                    1.26,
-                    1.785,
-                    0.5,
-                    3.0,
-                    16.0
-                ],
-                [
-                    0.77,
-                    1.32,
-                    1.87,
-                    0.5,
-                    3.0,
-                    16.0
-                ],
-                [
-                    0.805,
-                    1.38,
-                    1.955,
-                    0.5,
-                    3.0,
-                    16.0
-                ],
-                [
-                    0.84,
-                    1.44,
-                    2.04,
-                    0.5,
-                    3.0,
-                    16.0
-                ],
-                [
-                    0.875,
-                    1.5,
-                    2.125,
-                    0.5,
-                    3.0,
-                    16.0
-                ]
-            ],
-            "BP": 0,
-            "SPAdd": 0,
-            "Stance": [
-                0.0,
-                0.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_1315_Passive"
-        },
-        "v4": {
-            "Name": "실린더 속 다섯 발",
-            "MaxLevel": 15,
-            "Type": "특성",
-            "Tag": "강화",
-            "Desc": "[절명의 대치] 상태의 적이 처치되거나 약점이 격파되면 [절명의 대치]가 해제되며 부트힐은 [우세 포켓]을 1스택 획득한다, 최대 중첩수: <b>#2[f]</b>스택<br>[리볼버 패닝]을 발동하는 동안 목표가 <u>약점 격파 상태</u>면 보유한 [우세 포켓] 1스택당 목표의 강인성 최대치에 기반해 해당 목표에게 부트힐 물리 속성 격파 피해의 @<b>#1[p]</b>#만큼 <u>격파 피해</u>를 가한다. 계산되는 강인성 최대치는 일반 공격의 기본 강인성 소모의 <b>#3[p]</b>를 초과하지 않는다.<br>전투 승리 후, 부트힐은 [우세 포켓]을 다음 전투까지 보류할 수 있다<br><br>@<b>약점 격파 상태</b>#<br>적의 강인성이 소모되어 0이 됐을 시 진입하는 특수한 상태. 해당 상태에 진입한 목표는 행동 게이지가 감소한다<br><br>@<b>격파 피해</b>#<br>격파 특수효과를 제외한 자신의 기타 속성치 버프의 피해 유형을 받지 않는다. 캐릭터 레벨, 적 최대 강인성 수치가 높을수록 가하는 격파 피해도 증가한다",
-            "Params": [
-                [
-                    0.35,
-                    0.6,
-                    0.85,
-                    0.5,
-                    3.0,
-                    16.0
-                ],
-                [
-                    0.385,
-                    0.66,
-                    0.935,
-                    0.5,
-                    3.0,
-                    16.0
-                ],
-                [
-                    0.42,
-                    0.72,
-                    1.02,
-                    0.5,
-                    3.0,
-                    16.0
-                ],
-                [
-                    0.455,
-                    0.78,
-                    1.105,
-                    0.5,
-                    3.0,
-                    16.0
-                ],
-                [
-                    0.49,
-                    0.84,
-                    1.19,
-                    0.5,
-                    3.0,
-                    16.0
-                ],
-                [
-                    0.525,
-                    0.9,
-                    1.275,
-                    0.5,
-                    3.0,
-                    16.0
-                ],
-                [
-                    0.56875,
-                    0.975,
-                    1.38125,
-                    0.5,
-                    3.0,
-                    16.0
-                ],
-                [
-                    0.6125,
-                    1.05,
-                    1.4875,
-                    0.5,
-                    3.0,
-                    16.0
-                ],
-                [
-                    0.65625,
-                    1.125,
-                    1.59375,
-                    0.5,
-                    3.0,
-                    16.0
-                ],
-                [
-                    0.7,
-                    1.2,
-                    1.7,
-                    0.5,
-                    3.0,
-                    16.0
-                ],
-                [
-                    0.735,
-                    1.26,
-                    1.785,
-                    0.5,
-                    3.0,
-                    16.0
-                ],
-                [
-                    0.77,
-                    1.32,
-                    1.87,
-                    0.5,
-                    3.0,
-                    16.0
-                ],
-                [
-                    0.805,
-                    1.38,
-                    1.955,
-                    0.5,
-                    3.0,
-                    16.0
-                ],
-                [
-                    0.84,
-                    1.44,
-                    2.04,
-                    0.5,
-                    3.0,
-                    16.0
-                ],
-                [
-                    0.875,
-                    1.5,
-                    2.125,
-                    0.5,
-                    3.0,
-                    16.0
-                ]
-            ],
-            "BP": 0,
-            "SPAdd": 0,
-            "Stance": [
-                0.0,
-                0.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_1315_Passive"
-        },
-        "v5": {
-            "Name": "실린더 속 다섯 발",
-            "MaxLevel": 15,
-            "Type": "특성",
-            "Tag": "강화",
-            "Desc": "[포켓 어드벤티지] 1스택마다 강화된 일반 공격으로 가하는 강인성 감소 피해가 <b>#4[p]</b> 증가한다. 최대 중첩수: <b>#5[f]</b>스택.<br>강화된 일반 공격 발동 중에 목표가 <u>약점 격파 상태</u>일 경우, [포켓 어드벤티지] 스택 수에 따라 목표에게 부트힐 물리 속성 격파 피해의 @<b>#1[p]</b>#/@<b>#2[p]</b>#/@<b>#3[p]</b>#만큼의 <u>격파 피해</u>를 가한다. 해당 피해에 계산되는 강인성 최대치는 일반 공격 [두개골을 부수는 발굽]의 기초 강인성 감소 피해의 <b>#6[f]</b>배를 넘을 수 없다.<br>전투 승리 후, 부트힐은 [포켓 어드벤티지]를 다음 전투까지 보류할 수 있다<br><br>@<b>약점 격파 상태</b>#<br>적의 강인성이 소모되어 0이 됐을 시 진입하는 특수한 상태. 해당 상태에 진입한 목표는 행동 게이지가 감소한다<br><br>@<b>격파 피해</b>#<br>격파 특수효과, 목표의 강인성 최대치, 캐릭터 레벨이 높을수록 가하는 격파 피해가 증가한다.\\n격파 피해는 치명타가 발동하지 않으며, 피해 증가류 효과의 영향을 받지 않는다",
-            "Params": [
-                [
-                    0.35,
-                    0.6,
-                    0.85,
-                    0.5,
-                    3.0,
-                    16.0
-                ],
-                [
-                    0.385,
-                    0.66,
-                    0.935,
-                    0.5,
-                    3.0,
-                    16.0
-                ],
-                [
-                    0.42,
-                    0.72,
-                    1.02,
-                    0.5,
-                    3.0,
-                    16.0
-                ],
-                [
-                    0.455,
-                    0.78,
-                    1.105,
-                    0.5,
-                    3.0,
-                    16.0
-                ],
-                [
-                    0.49,
-                    0.84,
-                    1.19,
-                    0.5,
-                    3.0,
-                    16.0
-                ],
-                [
-                    0.525,
-                    0.9,
-                    1.275,
-                    0.5,
-                    3.0,
-                    16.0
-                ],
-                [
-                    0.56875,
-                    0.975,
-                    1.38125,
-                    0.5,
-                    3.0,
-                    16.0
-                ],
-                [
-                    0.6125,
-                    1.05,
-                    1.4875,
-                    0.5,
-                    3.0,
-                    16.0
-                ],
-                [
-                    0.65625,
-                    1.125,
-                    1.59375,
-                    0.5,
-                    3.0,
-                    16.0
-                ],
-                [
-                    0.7,
-                    1.2,
-                    1.7,
-                    0.5,
-                    3.0,
-                    16.0
-                ],
-                [
-                    0.735,
-                    1.26,
-                    1.785,
-                    0.5,
-                    3.0,
-                    16.0
-                ],
-                [
-                    0.77,
-                    1.32,
-                    1.87,
-                    0.5,
-                    3.0,
-                    16.0
-                ],
-                [
-                    0.805,
-                    1.38,
-                    1.955,
-                    0.5,
-                    3.0,
-                    16.0
-                ],
-                [
-                    0.84,
-                    1.44,
-                    2.04,
-                    0.5,
-                    3.0,
-                    16.0
-                ],
-                [
-                    0.875,
-                    1.5,
-                    2.125,
-                    0.5,
-                    3.0,
-                    16.0
-                ]
-            ],
-            "BP": 0,
-            "SPAdd": 0,
-            "Stance": [
-                0.0,
-                0.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_1315_Passive"
+            "Icon": "SkillIcon_1314_Ultra"
         }
     },
-    "131506": {
+    "131404": {
         "v1": {
-            "Name": "공격",
-            "MaxLevel": 1,
-            "Type": "",
-            "Tag": "",
-            "Desc": "적을 공격하며, 전투 진입 후 적에게 대응하는 속성의 강인성을 소모시킨다",
-            "Params": [
-                []
-            ],
-            "BP": 0,
-            "SPAdd": 0,
-            "AttackType": "MazeNormal",
-            "Stance": [
-                1.0,
-                0.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_1315_Normal"
-        },
-        "v2": {
-            "Name": "공격",
-            "MaxLevel": 1,
-            "Type": "",
-            "Tag": "",
-            "Desc": "적을 공격하며, 전투 진입 후 적에게 대응하는 속성의 강인성을 소모시킨다",
-            "Params": [
-                []
-            ],
-            "BP": 0,
-            "SPAdd": 0,
-            "AttackType": "MazeNormal",
-            "Stance": [
-                1.0,
-                0.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_1315_Normal"
-        },
-        "v3": {
-            "Name": "공격",
-            "MaxLevel": 1,
-            "Type": "",
-            "Tag": "",
-            "Desc": "적을 공격하며, 전투 진입 후 적에게 대응하는 속성의 강인성을 소모시킨다",
-            "Params": [
-                []
-            ],
-            "BP": 0,
-            "SPAdd": 0,
-            "AttackType": "MazeNormal",
-            "Stance": [
-                1.0,
-                0.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_1315_Normal"
-        },
-        "v4": {
-            "Name": "공격",
-            "MaxLevel": 1,
-            "Type": "",
-            "Tag": "",
-            "Desc": "적을 공격하며, 전투 진입 후 적에게 대응하는 속성의 강인성을 소모시킨다",
-            "Params": [
-                []
-            ],
-            "BP": 0,
-            "SPAdd": 0,
-            "AttackType": "MazeNormal",
-            "Stance": [
-                1.0,
-                0.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_1315_Normal"
-        },
-        "v5": {
-            "Name": "공격",
-            "MaxLevel": 1,
-            "Type": "",
-            "Tag": "",
-            "Desc": "적을 공격하며, 전투 진입 후 적에게 대응하는 속성의 강인성을 소모시킨다",
-            "Params": [
-                []
-            ],
-            "BP": 0,
-            "SPAdd": 0,
-            "AttackType": "MazeNormal",
-            "Stance": [
-                1.0,
-                0.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_1315_Normal"
-        }
-    },
-    "131507": {
-        "v1": {
-            "Name": "3x9의 미소",
-            "MaxLevel": 1,
-            "Type": "비술",
-            "Tag": "강화",
-            "Desc": "비술 사용 후 다음번 전투에서 처음으로 전투 스킬을 발동하면 <b>#1[p]</b>의 <u>기본 확률</u>로 목표에게 필살기와 동일한 물리 약점을 부여한다. 지속 시간: <b>#2[f]</b>턴",
+            "Name": "Fang of Flare Flaying",
+            "MaxLevel": 15,
+            "Type": "Talent",
+            "Tag": "Talent",
+            "Desc": "After Jade or an ally that had become the Debt Collector attacks, Jade gains 1 Charge for each enemy target attacked. When the Charge reaches <b>#3[f]</b>, consume <b>#3[f]</b> Charges to launch <u>follow-up attack</u> 1 time, dealing Quantum DMG equal to @<b>#5[p]</b># of Jade's ATK to all enemies. This <u>follow-up attack</u> does not generate Charge.<br>Jade immediately gains <b>#4[f]</b> stack(s) of Pawned Asset when launching her Talent's <u>follow-up attack</u>, with each stack of Pawned Asset increasing her CRIT DMG by @<b>#1[p]</b>#. This effect can stack up to <b>#2[f]</b> times.",
             "Params": [
                 [
-                    1.5,
-                    1.0
-                ]
-            ],
-            "BP": 0,
-            "SPAdd": 0,
-            "AttackType": "Maze",
-            "Stance": [
-                2.0,
-                0.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_1315_Maze"
-        },
-        "v2": {
-            "Name": "3x9의 미소",
-            "MaxLevel": 1,
-            "Type": "비술",
-            "Tag": "강화",
-            "Desc": "비술 사용 후 다음번 전투에서 처음으로 전투 스킬을 발동하면 <b>#1[p]</b>의 <u>기본 확률</u>로 목표에게 필살기와 동일한 물리 약점을 부여한다. 지속 시간: <b>#2[f]</b>턴",
-            "Params": [
-                [
-                    1.5,
-                    1.0
-                ]
-            ],
-            "BP": 0,
-            "SPAdd": 0,
-            "AttackType": "Maze",
-            "Stance": [
-                2.0,
-                0.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_1315_Maze"
-        },
-        "v3": {
-            "Name": "3-9x의 미소",
-            "MaxLevel": 1,
-            "Type": "비술",
-            "Tag": "강화",
-            "Desc": "비술 사용 후 다음번 전투에서 처음으로 전투 스킬을 발동하면 <b>#1[p]</b>의 <u>기본 확률</u>로 목표에게 필살기와 동일한 물리 약점을 부여한다. 지속 시간: <b>#2[f]</b>턴",
-            "Params": [
-                [
-                    2.0
-                ]
-            ],
-            "BP": 0,
-            "SPAdd": 0,
-            "AttackType": "Maze",
-            "Stance": [
-                2.0,
-                0.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_1315_Maze"
-        },
-        "v4": {
-            "Name": "3-9x의 미소",
-            "MaxLevel": 1,
-            "Type": "비술",
-            "Tag": "강화",
-            "Desc": "비술 사용 후 다음번 전투에서 처음으로 전투 스킬을 발동하면 <b>#1[p]</b>의 <u>기본 확률</u>로 목표에게 필살기와 동일한 물리 약점을 부여한다. 지속 시간: <b>#2[f]</b>턴",
-            "Params": [
-                [
-                    2.0
-                ]
-            ],
-            "BP": 0,
-            "SPAdd": 0,
-            "AttackType": "Maze",
-            "Stance": [
-                2.0,
-                0.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_1315_Maze"
-        },
-        "v5": {
-            "Name": "3-9x의 미소",
-            "MaxLevel": 1,
-            "Type": "비술",
-            "Tag": "강화",
-            "Desc": "비술 사용 후 다음번 전투에서 처음 전투 스킬을 발동할 시, 목표에게 필살기와 동일한 물리 약점을 부여한다. 지속 시간: <b>#1[f]</b>턴",
-            "Params": [
-                [
-                    2.0
-                ]
-            ],
-            "BP": 0,
-            "SPAdd": 0,
-            "AttackType": "Maze",
-            "Stance": [
-                2.0,
-                0.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_1315_Maze"
-        }
-    },
-    "800501": {
-        "v1": {
-            "Name": "흔들리는 예의",
-            "MaxLevel": 9,
-            "Type": "일반 공격",
-            "Tag": "단일 공격",
-            "Desc": "지정된 단일 적에게 개척자 공격력의 @<b>#1[p]</b>#만큼 허수 속성 피해를 가한다",
-            "Params": [
-                [
-                    0.5
-                ],
-                [
+                    0.012,
+                    50.0,
+                    8.0,
+                    5.0,
                     0.6
                 ],
                 [
-                    0.7
-                ],
-                [
-                    0.8
-                ],
-                [
-                    0.9
-                ],
-                [
-                    1.0
-                ],
-                [
-                    1.1
-                ],
-                [
-                    1.2
-                ],
-                [
-                    1.3
-                ]
-            ],
-            "BP": 1,
-            "SPAdd": 20.0,
-            "AttackType": "Normal",
-            "Stance": [
-                1.0,
-                0.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_8005_Normal"
-        },
-        "v2": {
-            "Name": "흔들리는 예의",
-            "MaxLevel": 9,
-            "Type": "일반 공격",
-            "Tag": "단일 공격",
-            "Desc": "지정된 단일 적에게 개척자 공격력의 @<b>#1[p]</b>#만큼 허수 속성 피해를 가한다",
-            "Params": [
-                [
-                    0.5
-                ],
-                [
-                    0.6
-                ],
-                [
-                    0.7
-                ],
-                [
-                    0.8
-                ],
-                [
-                    0.9
-                ],
-                [
-                    1.0
-                ],
-                [
-                    1.1
-                ],
-                [
-                    1.2
-                ],
-                [
-                    1.3
-                ]
-            ],
-            "BP": 1,
-            "SPAdd": 20.0,
-            "AttackType": "Normal",
-            "Stance": [
-                1.0,
-                0.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_8005_Normal"
-        },
-        "v3": {
-            "Name": "흔들리는 예의",
-            "MaxLevel": 9,
-            "Type": "일반 공격",
-            "Tag": "단일 공격",
-            "Desc": "지정된 단일 적에게 개척자 공격력의 @<b>#1[p]</b>#만큼 허수 속성 피해를 가한다",
-            "Params": [
-                [
-                    0.5
-                ],
-                [
-                    0.6
-                ],
-                [
-                    0.7
-                ],
-                [
-                    0.8
-                ],
-                [
-                    0.9
-                ],
-                [
-                    1.0
-                ],
-                [
-                    1.1
-                ],
-                [
-                    1.2
-                ],
-                [
-                    1.3
-                ]
-            ],
-            "BP": 1,
-            "SPAdd": 20.0,
-            "AttackType": "Normal",
-            "Stance": [
-                1.0,
-                0.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_8005_Normal"
-        },
-        "v4": {
-            "Name": "스윙 댄스 에티켓",
-            "MaxLevel": 9,
-            "Type": "일반 공격",
-            "Tag": "단일 공격",
-            "Desc": "지정된 단일 적에게 개척자 공격력의 @<b>#1[p]</b>#만큼 허수 속성 피해를 가한다",
-            "Params": [
-                [
-                    0.5
-                ],
-                [
-                    0.6
-                ],
-                [
-                    0.7
-                ],
-                [
-                    0.8
-                ],
-                [
-                    0.9
-                ],
-                [
-                    1.0
-                ],
-                [
-                    1.1
-                ],
-                [
-                    1.2
-                ],
-                [
-                    1.3
-                ]
-            ],
-            "BP": 1,
-            "SPAdd": 20.0,
-            "AttackType": "Normal",
-            "Stance": [
-                1.0,
-                0.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_8005_Normal"
-        },
-        "v5": {
-            "Name": "스윙 댄스 에티켓",
-            "MaxLevel": 9,
-            "Type": "일반 공격",
-            "Tag": "단일 공격",
-            "Desc": "지정된 단일 적에게 개척자 공격력의 @<b>#1[p]</b>#만큼 허수 속성 피해를 가한다",
-            "Params": [
-                [
-                    0.5
-                ],
-                [
-                    0.6
-                ],
-                [
-                    0.7
-                ],
-                [
-                    0.8
-                ],
-                [
-                    0.9
-                ],
-                [
-                    1.0
-                ],
-                [
-                    1.1
-                ],
-                [
-                    1.2
-                ],
-                [
-                    1.3
-                ]
-            ],
-            "BP": 1,
-            "SPAdd": 20.0,
-            "AttackType": "Normal",
-            "Stance": [
-                1.0,
-                0.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_8005_Normal"
-        }
-    },
-    "800502": {
-        "v1": {
-            "Name": "인터미션이 선물한 비",
-            "MaxLevel": 15,
-            "Type": "전투 스킬",
-            "Tag": "바운스",
-            "Desc": "지정된 단일 적에게 개척자 공격력 @<b>#1[p]</b>#만큼의 허수 속성 피해를 가하며, 추가로 피해를 4회 가한다. 피해를 가할 때마다 임의의 단일 적에게 개척자 공격력 @<b>#1[p]</b>#만큼의 허수 속성 피해를 가한다",
-            "Params": [
-                [
-                    0.25,
-                    2.0
-                ],
-                [
-                    0.275,
-                    2.0
-                ],
-                [
-                    0.3,
-                    2.0
-                ],
-                [
-                    0.325,
-                    2.0
-                ],
-                [
-                    0.35,
-                    2.0
-                ],
-                [
-                    0.375,
-                    2.0
-                ],
-                [
-                    0.40625,
-                    2.0
-                ],
-                [
-                    0.4375,
-                    2.0
-                ],
-                [
-                    0.46875,
-                    2.0
-                ],
-                [
-                    0.5,
-                    2.0
-                ],
-                [
-                    0.525,
-                    2.0
-                ],
-                [
-                    0.55,
-                    2.0
-                ],
-                [
-                    0.575,
-                    2.0
-                ],
-                [
-                    0.6,
-                    2.0
-                ],
-                [
-                    0.625,
-                    2.0
-                ]
-            ],
-            "BP": -1,
-            "SPAdd": 6.0,
-            "AttackType": "BPSkill",
-            "Stance": [
-                1.0,
-                0.0,
-                1.0
-            ],
-            "Icon": "SkillIcon_8005_BP"
-        },
-        "v2": {
-            "Name": "인터미션이 선물한 비",
-            "MaxLevel": 15,
-            "Type": "전투 스킬",
-            "Tag": "바운스",
-            "Desc": "지정된 단일 적에게 개척자 공격력 @<b>#1[p]</b>#만큼의 허수 속성 피해를 가하며, 추가로 피해를 4회 가한다. 피해를 가할 때마다 임의의 단일 적에게 개척자 공격력 @<b>#1[p]</b>#만큼의 허수 속성 피해를 가한다",
-            "Params": [
-                [
-                    0.25,
-                    2.0
-                ],
-                [
-                    0.275,
-                    2.0
-                ],
-                [
-                    0.3,
-                    2.0
-                ],
-                [
-                    0.325,
-                    2.0
-                ],
-                [
-                    0.35,
-                    2.0
-                ],
-                [
-                    0.375,
-                    2.0
-                ],
-                [
-                    0.40625,
-                    2.0
-                ],
-                [
-                    0.4375,
-                    2.0
-                ],
-                [
-                    0.46875,
-                    2.0
-                ],
-                [
-                    0.5,
-                    2.0
-                ],
-                [
-                    0.525,
-                    2.0
-                ],
-                [
-                    0.55,
-                    2.0
-                ],
-                [
-                    0.575,
-                    2.0
-                ],
-                [
-                    0.6,
-                    2.0
-                ],
-                [
-                    0.625,
-                    2.0
-                ]
-            ],
-            "BP": -1,
-            "SPAdd": 6.0,
-            "AttackType": "BPSkill",
-            "Stance": [
-                1.0,
-                0.0,
-                1.0
-            ],
-            "Icon": "SkillIcon_8005_BP"
-        },
-        "v3": {
-            "Name": "인터미션에 내리는 비",
-            "MaxLevel": 15,
-            "Type": "전투 스킬",
-            "Tag": "바운스",
-            "Desc": "지정된 단일 적에게 개척자 공격력 @<b>#1[p]</b>#만큼의 허수 속성 피해를 가하며, 추가로 피해를 4회 가한다. 피해를 가할 때마다 임의의 단일 적에게 개척자 공격력 @<b>#1[p]</b>#만큼의 허수 속성 피해를 가한다",
-            "Params": [
-                [
-                    0.25,
-                    2.0
-                ],
-                [
-                    0.275,
-                    2.0
-                ],
-                [
-                    0.3,
-                    2.0
-                ],
-                [
-                    0.325,
-                    2.0
-                ],
-                [
-                    0.35,
-                    2.0
-                ],
-                [
-                    0.375,
-                    2.0
-                ],
-                [
-                    0.40625,
-                    2.0
-                ],
-                [
-                    0.4375,
-                    2.0
-                ],
-                [
-                    0.46875,
-                    2.0
-                ],
-                [
-                    0.5,
-                    2.0
-                ],
-                [
-                    0.525,
-                    2.0
-                ],
-                [
-                    0.55,
-                    2.0
-                ],
-                [
-                    0.575,
-                    2.0
-                ],
-                [
-                    0.6,
-                    2.0
-                ],
-                [
-                    0.625,
-                    2.0
-                ]
-            ],
-            "BP": -1,
-            "SPAdd": 6.0,
-            "AttackType": "BPSkill",
-            "Stance": [
-                1.0,
-                0.0,
-                1.0
-            ],
-            "Icon": "SkillIcon_8005_BP"
-        },
-        "v4": {
-            "Name": "인터미션에 내리는 비",
-            "MaxLevel": 15,
-            "Type": "전투 스킬",
-            "Tag": "바운스",
-            "Desc": "지정된 단일 적에게 개척자 공격력 @<b>#1[p]</b>#만큼의 허수 속성 피해를 가하며, 추가로 피해를 4회 가한다. 피해를 가할 때마다 임의의 단일 적에게 개척자 공격력 @<b>#1[p]</b>#만큼의 허수 속성 피해를 가한다",
-            "Params": [
-                [
-                    0.25,
-                    2.0
-                ],
-                [
-                    0.275,
-                    2.0
-                ],
-                [
-                    0.3,
-                    2.0
-                ],
-                [
-                    0.325,
-                    2.0
-                ],
-                [
-                    0.35,
-                    2.0
-                ],
-                [
-                    0.375,
-                    2.0
-                ],
-                [
-                    0.40625,
-                    2.0
-                ],
-                [
-                    0.4375,
-                    2.0
-                ],
-                [
-                    0.46875,
-                    2.0
-                ],
-                [
-                    0.5,
-                    2.0
-                ],
-                [
-                    0.525,
-                    2.0
-                ],
-                [
-                    0.55,
-                    2.0
-                ],
-                [
-                    0.575,
-                    2.0
-                ],
-                [
-                    0.6,
-                    2.0
-                ],
-                [
-                    0.625,
-                    2.0
-                ]
-            ],
-            "BP": -1,
-            "SPAdd": 6.0,
-            "AttackType": "BPSkill",
-            "Stance": [
-                1.0,
-                0.0,
-                1.0
-            ],
-            "Icon": "SkillIcon_8005_BP"
-        },
-        "v5": {
-            "Name": "인터미션에 내리는 비",
-            "MaxLevel": 15,
-            "Type": "전투 스킬",
-            "Tag": "바운스",
-            "Desc": "지정된 단일 적에게 개척자 공격력 @<b>#1[p]</b>#만큼의 허수 속성 피해를 가하며, 추가로 피해를 4회 가한다. 피해를 가할 때마다 임의의 단일 적에게 개척자 공격력 @<b>#1[p]</b>#만큼의 허수 속성 피해를 가한다",
-            "Params": [
-                [
-                    0.25,
-                    2.0
-                ],
-                [
-                    0.275,
-                    2.0
-                ],
-                [
-                    0.3,
-                    2.0
-                ],
-                [
-                    0.325,
-                    2.0
-                ],
-                [
-                    0.35,
-                    2.0
-                ],
-                [
-                    0.375,
-                    2.0
-                ],
-                [
-                    0.40625,
-                    2.0
-                ],
-                [
-                    0.4375,
-                    2.0
-                ],
-                [
-                    0.46875,
-                    2.0
-                ],
-                [
-                    0.5,
-                    2.0
-                ],
-                [
-                    0.525,
-                    2.0
-                ],
-                [
-                    0.55,
-                    2.0
-                ],
-                [
-                    0.575,
-                    2.0
-                ],
-                [
-                    0.6,
-                    2.0
-                ],
-                [
-                    0.625,
-                    2.0
-                ]
-            ],
-            "BP": -1,
-            "SPAdd": 6.0,
-            "AttackType": "BPSkill",
-            "Stance": [
-                1.0,
-                0.0,
-                1.0
-            ],
-            "Icon": "SkillIcon_8005_BP"
-        }
-    },
-    "800503": {
-        "v1": {
-            "Name": "화려한 조명 퍼레이드",
-            "MaxLevel": 15,
-            "Type": "필살기",
-            "Tag": "서포트",
-            "Desc": "모든 아군에게 [춤 파트너] 효과를 부여한다. 지속 시간: <b>#1[f]</b>턴. 개척자의 턴이 시작될 때마다 지속 턴 횟수가 1회 감소한다. [춤 파트너]를 보유한 아군이 <u>약점 격파 상태</u>의 적 공격 후, 공격자의 격파 특수효과 @<b>#2[p]</b>#와 이번 공격의 강인성 감소 피해만큼의 추가 <u>격파 피해</u>를 1회 가한다<br><br>@<b>약점 격파 상태</b>#<br>적의 강인성이 소모되어 0이 됐을 시 진입하는 특수한 상태. 해당 상태에 진입한 목표는 행동 게이지가 감소한다<br><br>@<b>격파 피해</b>#<br>격파 특수효과를 제외한 자신의 기타 속성치 버프의 피해 유형을 받지 않는다. 캐릭터 레벨, 적 최대 강인성 수치가 높을수록 가하는 격파 피해도 증가한다",
-            "Params": [
-                [
-                    3.0,
-                    0.6
-                ],
-                [
-                    3.0,
-                    0.64
-                ],
-                [
-                    3.0,
-                    0.68
-                ],
-                [
-                    3.0,
+                    0.0132,
+                    50.0,
+                    8.0,
+                    5.0,
+                    0.66
+                ],
+                [
+                    0.0144,
+                    50.0,
+                    8.0,
+                    5.0,
                     0.72
                 ],
                 [
-                    3.0,
-                    0.76
+                    0.0156,
+                    50.0,
+                    8.0,
+                    5.0,
+                    0.78
                 ],
                 [
-                    3.0,
-                    0.8
+                    0.0168,
+                    50.0,
+                    8.0,
+                    5.0,
+                    0.84
                 ],
                 [
-                    3.0,
-                    0.85
-                ],
-                [
-                    3.0,
+                    0.018,
+                    50.0,
+                    8.0,
+                    5.0,
                     0.9
                 ],
                 [
-                    3.0,
-                    0.95
+                    0.0195,
+                    50.0,
+                    8.0,
+                    5.0,
+                    0.975
                 ],
                 [
-                    3.0,
-                    1.0
+                    0.021,
+                    50.0,
+                    8.0,
+                    5.0,
+                    1.05
                 ],
                 [
-                    3.0,
-                    1.04
+                    0.0225,
+                    50.0,
+                    8.0,
+                    5.0,
+                    1.125
                 ],
                 [
-                    3.0,
-                    1.08
-                ],
-                [
-                    3.0,
-                    1.12
-                ],
-                [
-                    3.0,
-                    1.16
-                ],
-                [
-                    3.0,
+                    0.024,
+                    50.0,
+                    8.0,
+                    5.0,
                     1.2
+                ],
+                [
+                    0.0252,
+                    50.0,
+                    8.0,
+                    5.0,
+                    1.26
+                ],
+                [
+                    0.0264,
+                    50.0,
+                    8.0,
+                    5.0,
+                    1.32
+                ],
+                [
+                    0.0276,
+                    50.0,
+                    8.0,
+                    5.0,
+                    1.38
+                ],
+                [
+                    0.0288,
+                    50.0,
+                    8.0,
+                    5.0,
+                    1.44
+                ],
+                [
+                    0.03,
+                    50.0,
+                    8.0,
+                    5.0,
+                    1.5
                 ]
             ],
             "BP": 0,
-            "SPAdd": 5.0,
-            "SPNeed": 140.0,
-            "AttackType": "Ultra",
+            "SPAdd": 10.0,
             "Stance": [
                 0.0,
                 1.0,
                 0.0
             ],
-            "Icon": "SkillIcon_8005_Ultra"
-        },
-        "v2": {
-            "Name": "화려한 조명 퍼레이드",
-            "MaxLevel": 15,
-            "Type": "필살기",
-            "Tag": "서포트",
-            "Desc": "모든 아군에게 [춤 파트너] 효과를 부여한다. 지속 시간: <b>#1[f]</b>턴. 개척자의 턴이 시작될 때마다 지속 턴 횟수가 1회 감소한다. [춤 파트너]를 보유한 아군이 <u>약점 격파 상태</u>의 적을 공격하면 공격자의 격파 특수효과 @<b>#2[p]</b>#와 이번 공격의 강인성 감소 피해에 따라 추가 <u>격파 피해</u>를 1회 가한다<br><br>@<b>약점 격파 상태</b>#<br>적의 강인성이 소모되어 0이 됐을 시 진입하는 특수한 상태. 해당 상태에 진입한 목표는 행동 게이지가 감소한다<br><br>@<b>격파 피해</b>#<br>격파 특수효과를 제외한 자신의 기타 속성치 버프의 피해 유형을 받지 않는다. 캐릭터 레벨, 적 최대 강인성 수치가 높을수록 가하는 격파 피해도 증가한다",
-            "Params": [
-                [
-                    3.0,
-                    0.6
-                ],
-                [
-                    3.0,
-                    0.64
-                ],
-                [
-                    3.0,
-                    0.68
-                ],
-                [
-                    3.0,
-                    0.72
-                ],
-                [
-                    3.0,
-                    0.76
-                ],
-                [
-                    3.0,
-                    0.8
-                ],
-                [
-                    3.0,
-                    0.85
-                ],
-                [
-                    3.0,
-                    0.9
-                ],
-                [
-                    3.0,
-                    0.95
-                ],
-                [
-                    3.0,
-                    1.0
-                ],
-                [
-                    3.0,
-                    1.04
-                ],
-                [
-                    3.0,
-                    1.08
-                ],
-                [
-                    3.0,
-                    1.12
-                ],
-                [
-                    3.0,
-                    1.16
-                ],
-                [
-                    3.0,
-                    1.2
-                ]
-            ],
-            "BP": 0,
-            "SPAdd": 5.0,
-            "SPNeed": 140.0,
-            "AttackType": "Ultra",
-            "Stance": [
-                0.0,
-                1.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_8005_Ultra"
-        },
-        "v3": {
-            "Name": "떠들썩한 풋라이트 퍼레이드",
-            "MaxLevel": 15,
-            "Type": "필살기",
-            "Tag": "서포트",
-            "Desc": "모든 아군에게 [춤 파트너] 효과를 부여한다. 지속 시간: <b>#1[f]</b>턴. 개척자의 턴이 시작될 때마다 지속 턴 횟수가 1회 감소한다. [춤 파트너]를 보유한 아군이 <u>약점 격파 상태</u>의 적을 공격하면 공격자의 격파 특수효과 @<b>#2[p]</b>#와 이번 공격의 강인성 감소 피해에 따라 추가 <u>격파 피해</u>를 1회 가한다<br><br>@<b>약점 격파 상태</b>#<br>적의 강인성이 소모되어 0이 됐을 시 진입하는 특수한 상태. 해당 상태에 진입한 목표는 행동 게이지가 감소한다<br><br>@<b>Super Break DMG</b>#<br>Super Break DMG increases with higher Break Effect, higher Toughness-Reducing DMG from this attack, and higher character levels.<br>Super Break DMG cannot CRIT Hit and is not affected by DMG Boost effects.",
-            "Params": [
-                [
-                    3.0,
-                    1.0,
-                    0.15
-                ],
-                [
-                    3.0,
-                    1.0,
-                    0.165
-                ],
-                [
-                    3.0,
-                    1.0,
-                    0.18
-                ],
-                [
-                    3.0,
-                    1.0,
-                    0.195
-                ],
-                [
-                    3.0,
-                    1.0,
-                    0.21
-                ],
-                [
-                    3.0,
-                    1.0,
-                    0.225
-                ],
-                [
-                    3.0,
-                    1.0,
-                    0.24375
-                ],
-                [
-                    3.0,
-                    1.0,
-                    0.2625
-                ],
-                [
-                    3.0,
-                    1.0,
-                    0.28125
-                ],
-                [
-                    3.0,
-                    1.0,
-                    0.3
-                ],
-                [
-                    3.0,
-                    1.0,
-                    0.315
-                ],
-                [
-                    3.0,
-                    1.0,
-                    0.33
-                ],
-                [
-                    3.0,
-                    1.0,
-                    0.345
-                ],
-                [
-                    3.0,
-                    1.0,
-                    0.36
-                ],
-                [
-                    3.0,
-                    1.0,
-                    0.375
-                ]
-            ],
-            "BP": 0,
-            "SPAdd": 5.0,
-            "SPNeed": 140.0,
-            "AttackType": "Ultra",
-            "Stance": [
-                0.0,
-                1.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_8005_Ultra"
-        },
-        "v4": {
-            "Name": "떠들썩한 풋라이트 퍼레이드",
-            "MaxLevel": 15,
-            "Type": "필살기",
-            "Tag": "서포트",
-            "Desc": "모든 아군에게 [춤 파트너] 효과를 부여한다. 지속 시간: <b>#1[f]</b>턴. 개척자의 턴이 시작될 때마다 지속 턴 횟수가 1회 감소한다. [춤 파트너]를 보유한 아군이 <u>약점 격파 상태</u>의 적을 공격하면 공격자의 격파 특수효과 @<b>#2[p]</b>#와 이번 공격의 강인성 감소 피해에 따라 추가 <u>격파 피해</u>를 1회 가한다<br><br>@<b>약점 격파 상태</b>#<br>적의 강인성이 소모되어 0이 됐을 시 진입하는 특수한 상태. 해당 상태에 진입한 목표는 행동 게이지가 감소한다<br><br>@<b>Super Break DMG</b>#<br>Super Break DMG increases with higher Break Effect, higher Toughness-Reducing DMG from this attack, and higher character levels.<br>Super Break DMG cannot CRIT Hit and is not affected by DMG Boost effects.",
-            "Params": [
-                [
-                    3.0,
-                    1.0,
-                    0.15
-                ],
-                [
-                    3.0,
-                    1.0,
-                    0.165
-                ],
-                [
-                    3.0,
-                    1.0,
-                    0.18
-                ],
-                [
-                    3.0,
-                    1.0,
-                    0.195
-                ],
-                [
-                    3.0,
-                    1.0,
-                    0.21
-                ],
-                [
-                    3.0,
-                    1.0,
-                    0.225
-                ],
-                [
-                    3.0,
-                    1.0,
-                    0.24375
-                ],
-                [
-                    3.0,
-                    1.0,
-                    0.2625
-                ],
-                [
-                    3.0,
-                    1.0,
-                    0.28125
-                ],
-                [
-                    3.0,
-                    1.0,
-                    0.3
-                ],
-                [
-                    3.0,
-                    1.0,
-                    0.315
-                ],
-                [
-                    3.0,
-                    1.0,
-                    0.33
-                ],
-                [
-                    3.0,
-                    1.0,
-                    0.345
-                ],
-                [
-                    3.0,
-                    1.0,
-                    0.36
-                ],
-                [
-                    3.0,
-                    1.0,
-                    0.375
-                ]
-            ],
-            "BP": 0,
-            "SPAdd": 5.0,
-            "SPNeed": 140.0,
-            "AttackType": "Ultra",
-            "Stance": [
-                0.0,
-                1.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_8005_Ultra"
-        },
-        "v5": {
-            "Name": "떠들썩한 풋라이트 퍼레이드",
-            "MaxLevel": 15,
-            "Type": "필살기",
-            "Tag": "서포트",
-            "Desc": "모든 아군에게 [댄스 파트너] 효과를 부여한다. 지속 시간: <b>#1[f]</b>턴. 개척자의 턴이 시작될 때마다 지속되는 턴 횟수가 1회 감소한다. [댄스 파트너]를 보유한 아군의 격파 특수효과가 @<b>#3[p]</b># 증가하고, <u>약점 격파 상태</u>의 적을 공격하면 이번 공격의 강인성 감소 피해가 1회의 <u>슈퍼 격파 피해</u>로 전환된다<br><br>@<b>약점 격파 상태</b>#<br>적의 강인성이 소모되어 0이 됐을 시 진입하는 특수한 상태. 해당 상태에 진입한 목표는 행동 게이지가 감소한다<br><br>@<b>슈퍼 격파 피해</b>#<br>격파 특수효과, 이번 공격의 강인성 감소 피해, 캐릭터 레벨이 높을수록 가하는 슈퍼 격파 피해가 증가한다.\\n슈퍼 격파 피해는 치명타가 발동하지 않으며, 피해 증가류 효과의 영향을 받지 않는다",
-            "Params": [
-                [
-                    3.0,
-                    1.0,
-                    0.15
-                ],
-                [
-                    3.0,
-                    1.0,
-                    0.165
-                ],
-                [
-                    3.0,
-                    1.0,
-                    0.18
-                ],
-                [
-                    3.0,
-                    1.0,
-                    0.195
-                ],
-                [
-                    3.0,
-                    1.0,
-                    0.21
-                ],
-                [
-                    3.0,
-                    1.0,
-                    0.225
-                ],
-                [
-                    3.0,
-                    1.0,
-                    0.24375
-                ],
-                [
-                    3.0,
-                    1.0,
-                    0.2625
-                ],
-                [
-                    3.0,
-                    1.0,
-                    0.28125
-                ],
-                [
-                    3.0,
-                    1.0,
-                    0.3
-                ],
-                [
-                    3.0,
-                    1.0,
-                    0.315
-                ],
-                [
-                    3.0,
-                    1.0,
-                    0.33
-                ],
-                [
-                    3.0,
-                    1.0,
-                    0.345
-                ],
-                [
-                    3.0,
-                    1.0,
-                    0.36
-                ],
-                [
-                    3.0,
-                    1.0,
-                    0.375
-                ]
-            ],
-            "BP": 0,
-            "SPAdd": 5.0,
-            "SPNeed": 140.0,
-            "AttackType": "Ultra",
-            "Stance": [
-                0.0,
-                1.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_8005_Ultra"
+            "Icon": "SkillIcon_1314_Passive"
         }
     },
-    "800504": {
+    "131406": {
         "v1": {
-            "Name": "하늘을 걷는 박자",
-            "MaxLevel": 15,
-            "Type": "특성",
-            "Tag": "방해",
-            "Desc": "적의 약점 격파 시 개척자는 즉시 에너지를 @<b>#1[f]</b>#pt 회복한다",
-            "Params": [
-                [
-                    5.0
-                ],
-                [
-                    5.5
-                ],
-                [
-                    6.0
-                ],
-                [
-                    6.5
-                ],
-                [
-                    7.0
-                ],
-                [
-                    7.5
-                ],
-                [
-                    8.125
-                ],
-                [
-                    8.75
-                ],
-                [
-                    9.375
-                ],
-                [
-                    10.0
-                ],
-                [
-                    10.5
-                ],
-                [
-                    11.0
-                ],
-                [
-                    11.5
-                ],
-                [
-                    12.0
-                ],
-                [
-                    12.5
-                ]
-            ],
-            "BP": 0,
-            "SPAdd": 0,
-            "Stance": [
-                0.0,
-                0.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_8005_Passive"
-        },
-        "v2": {
-            "Name": "하늘을 걷는 박자",
-            "MaxLevel": 15,
-            "Type": "특성",
-            "Tag": "방해",
-            "Desc": "적의 약점이 격파되면 개척자는 즉시 에너지를 @<b>#1[f]</b>#pt 회복한다",
-            "Params": [
-                [
-                    5.0
-                ],
-                [
-                    5.5
-                ],
-                [
-                    6.0
-                ],
-                [
-                    6.5
-                ],
-                [
-                    7.0
-                ],
-                [
-                    7.5
-                ],
-                [
-                    8.125
-                ],
-                [
-                    8.75
-                ],
-                [
-                    9.375
-                ],
-                [
-                    10.0
-                ],
-                [
-                    10.5
-                ],
-                [
-                    11.0
-                ],
-                [
-                    11.5
-                ],
-                [
-                    12.0
-                ],
-                [
-                    12.5
-                ]
-            ],
-            "BP": 0,
-            "SPAdd": 0,
-            "Stance": [
-                0.0,
-                0.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_8005_Passive"
-        },
-        "v3": {
-            "Name": "올 채널 에어리얼 댄스",
-            "MaxLevel": 15,
-            "Type": "특성",
-            "Tag": "방해",
-            "Desc": "적의 약점이 격파되면 개척자는 즉시 에너지를 @<b>#1[f]</b>#pt 회복한다",
-            "Params": [
-                [
-                    5.0
-                ],
-                [
-                    5.5
-                ],
-                [
-                    6.0
-                ],
-                [
-                    6.5
-                ],
-                [
-                    7.0
-                ],
-                [
-                    7.5
-                ],
-                [
-                    8.125
-                ],
-                [
-                    8.75
-                ],
-                [
-                    9.375
-                ],
-                [
-                    10.0
-                ],
-                [
-                    10.5
-                ],
-                [
-                    11.0
-                ],
-                [
-                    11.5
-                ],
-                [
-                    12.0
-                ],
-                [
-                    12.5
-                ]
-            ],
-            "BP": 0,
-            "SPAdd": 0,
-            "Stance": [
-                0.0,
-                0.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_8005_Passive"
-        },
-        "v4": {
-            "Name": "올 채널 에어리얼 댄스",
-            "MaxLevel": 15,
-            "Type": "특성",
-            "Tag": "방해",
-            "Desc": "적의 약점이 격파되면 개척자는 즉시 에너지를 @<b>#1[f]</b>#pt 회복한다",
-            "Params": [
-                [
-                    5.0
-                ],
-                [
-                    5.5
-                ],
-                [
-                    6.0
-                ],
-                [
-                    6.5
-                ],
-                [
-                    7.0
-                ],
-                [
-                    7.5
-                ],
-                [
-                    8.125
-                ],
-                [
-                    8.75
-                ],
-                [
-                    9.375
-                ],
-                [
-                    10.0
-                ],
-                [
-                    10.5
-                ],
-                [
-                    11.0
-                ],
-                [
-                    11.5
-                ],
-                [
-                    12.0
-                ],
-                [
-                    12.5
-                ]
-            ],
-            "BP": 0,
-            "SPAdd": 0,
-            "Stance": [
-                0.0,
-                0.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_8005_Passive"
-        },
-        "v5": {
-            "Name": "올 채널 에어리얼 댄스",
-            "MaxLevel": 15,
-            "Type": "특성",
-            "Tag": "방해",
-            "Desc": "적의 약점이 격파되면 개척자는 즉시 에너지를 @<b>#1[f]</b>#pt 회복한다",
-            "Params": [
-                [
-                    5.0
-                ],
-                [
-                    5.5
-                ],
-                [
-                    6.0
-                ],
-                [
-                    6.5
-                ],
-                [
-                    7.0
-                ],
-                [
-                    7.5
-                ],
-                [
-                    8.125
-                ],
-                [
-                    8.75
-                ],
-                [
-                    9.375
-                ],
-                [
-                    10.0
-                ],
-                [
-                    10.5
-                ],
-                [
-                    11.0
-                ],
-                [
-                    11.5
-                ],
-                [
-                    12.0
-                ],
-                [
-                    12.5
-                ]
-            ],
-            "BP": 0,
-            "SPAdd": 0,
-            "Stance": [
-                0.0,
-                0.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_8005_Passive"
-        }
-    },
-    "800506": {
-        "v1": {
-            "Name": "공격",
+            "Name": "Attack",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "적을 공격하며, 전투 진입 후 적에게 대응하는 속성의 강인성을 소모시킨다",
+            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
             "Params": [
                 []
             ],
@@ -11804,1678 +7468,21 @@ var _avatarskill = {
                 0.0,
                 0.0
             ],
-            "Icon": "SkillIcon_8005_Normal"
-        },
-        "v2": {
-            "Name": "공격",
-            "MaxLevel": 1,
-            "Type": "",
-            "Tag": "",
-            "Desc": "적을 공격하며, 전투 진입 후 적에게 대응하는 속성의 강인성을 소모시킨다",
-            "Params": [
-                []
-            ],
-            "BP": 0,
-            "SPAdd": 0,
-            "AttackType": "MazeNormal",
-            "Stance": [
-                1.0,
-                0.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_8005_Normal"
-        },
-        "v3": {
-            "Name": "공격",
-            "MaxLevel": 1,
-            "Type": "",
-            "Tag": "",
-            "Desc": "적을 공격하며, 전투 진입 후 적에게 대응하는 속성의 강인성을 소모시킨다",
-            "Params": [
-                []
-            ],
-            "BP": 0,
-            "SPAdd": 0,
-            "AttackType": "MazeNormal",
-            "Stance": [
-                1.0,
-                0.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_8005_Normal"
-        },
-        "v4": {
-            "Name": "공격",
-            "MaxLevel": 1,
-            "Type": "",
-            "Tag": "",
-            "Desc": "적을 공격하며, 전투 진입 후 적에게 대응하는 속성의 강인성을 소모시킨다",
-            "Params": [
-                []
-            ],
-            "BP": 0,
-            "SPAdd": 0,
-            "AttackType": "MazeNormal",
-            "Stance": [
-                1.0,
-                0.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_8005_Normal"
-        },
-        "v5": {
-            "Name": "공격",
-            "MaxLevel": 1,
-            "Type": "",
-            "Tag": "",
-            "Desc": "적을 공격하며, 전투 진입 후 적에게 대응하는 속성의 강인성을 소모시킨다",
-            "Params": [
-                []
-            ],
-            "BP": 0,
-            "SPAdd": 0,
-            "AttackType": "MazeNormal",
-            "Stance": [
-                1.0,
-                0.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_8005_Normal"
+            "Icon": "SkillIcon_1314_Normal"
         }
     },
-    "800507": {
+    "131407": {
         "v1": {
-            "Name": "원맨 밴드 출격!",
+            "Name": "Visionary Predation",
             "MaxLevel": 1,
-            "Type": "비술",
-            "Tag": "서포트",
-            "Desc": "비술 발동 후 다음 전투 시작 시 모든 아군의 격파 특수효과가 <b>#1[p]</b> 증가한다. 지속 시간: <b>#2[f]</b>턴",
+            "Type": "Technique",
+            "Tag": "",
+            "Desc": "After using the Technique, inflicts enemies within a set area with Blind Fealty for <b>#1[f]</b> second(s). Enemies inflicted with Blind Fealty will not actively attack allies. When entering battle via actively attacking enemies inflicted with Blind Fealty, all enemies with Blind Fealty will enter combat simultaneously. Deals Quantum DMG equal to <b>#2[p]</b> of Jade's ATK to all enemies, and immediately gains <b>#3[f]</b> stack(s) of Pawned Asset.",
             "Params": [
                 [
-                    0.3,
-                    2.0
-                ]
-            ],
-            "BP": 0,
-            "SPAdd": 0,
-            "AttackType": "Maze",
-            "Stance": [
-                0.0,
-                0.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_8005_Maze"
-        },
-        "v2": {
-            "Name": "원맨 밴드 출격!",
-            "MaxLevel": 1,
-            "Type": "비술",
-            "Tag": "서포트",
-            "Desc": "비술 발동 후 다음 전투 시작 시 모든 아군의 격파 특수효과가 <b>#1[p]</b> 증가한다. 지속 시간: <b>#2[f]</b>턴",
-            "Params": [
-                [
-                    0.3,
-                    2.0
-                ]
-            ],
-            "BP": 0,
-            "SPAdd": 0,
-            "AttackType": "Maze",
-            "Stance": [
-                0.0,
-                0.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_8005_Maze"
-        },
-        "v3": {
-            "Name": "원맨 밴드, 출격!",
-            "MaxLevel": 1,
-            "Type": "비술",
-            "Tag": "서포트",
-            "Desc": "비술 발동 후 다음 전투 시작 시 모든 아군의 격파 특수효과가 <b>#1[p]</b> 증가한다. 지속 시간: <b>#2[f]</b>턴",
-            "Params": [
-                [
-                    0.3,
-                    2.0
-                ]
-            ],
-            "BP": 0,
-            "SPAdd": 0,
-            "AttackType": "Maze",
-            "Stance": [
-                0.0,
-                0.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_8005_Maze"
-        },
-        "v4": {
-            "Name": "원맨 밴드, 출격!",
-            "MaxLevel": 1,
-            "Type": "비술",
-            "Tag": "서포트",
-            "Desc": "비술 발동 후 다음 전투 시작 시 모든 아군의 격파 특수효과가 <b>#1[p]</b> 증가한다. 지속 시간: <b>#2[f]</b>턴",
-            "Params": [
-                [
-                    0.3,
-                    2.0
-                ]
-            ],
-            "BP": 0,
-            "SPAdd": 0,
-            "AttackType": "Maze",
-            "Stance": [
-                0.0,
-                0.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_8005_Maze"
-        },
-        "v5": {
-            "Name": "원맨 밴드, 출격!",
-            "MaxLevel": 1,
-            "Type": "비술",
-            "Tag": "서포트",
-            "Desc": "비술 발동 후 다음 전투 시작 시 모든 아군의 격파 특수효과가 <b>#1[p]</b> 증가한다. 지속 시간: <b>#2[f]</b>턴",
-            "Params": [
-                [
-                    0.3,
-                    2.0
-                ]
-            ],
-            "BP": 0,
-            "SPAdd": 0,
-            "AttackType": "Maze",
-            "Stance": [
-                0.0,
-                0.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_8005_Maze"
-        }
-    },
-    "800601": {
-        "v1": {
-            "Name": "흔들리는 예의",
-            "MaxLevel": 9,
-            "Type": "일반 공격",
-            "Tag": "단일 공격",
-            "Desc": "지정된 단일 적에게 개척자 공격력의 @<b>#1[p]</b>#만큼 허수 속성 피해를 가한다",
-            "Params": [
-                [
-                    0.5
-                ],
-                [
-                    0.6
-                ],
-                [
-                    0.7
-                ],
-                [
-                    0.8
-                ],
-                [
-                    0.9
-                ],
-                [
-                    1.0
-                ],
-                [
-                    1.1
-                ],
-                [
-                    1.2
-                ],
-                [
-                    1.3
-                ]
-            ],
-            "BP": 1,
-            "SPAdd": 20.0,
-            "AttackType": "Normal",
-            "Stance": [
-                1.0,
-                0.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_8005_Normal"
-        },
-        "v2": {
-            "Name": "흔들리는 예의",
-            "MaxLevel": 9,
-            "Type": "일반 공격",
-            "Tag": "단일 공격",
-            "Desc": "지정된 단일 적에게 개척자 공격력의 @<b>#1[p]</b>#만큼 허수 속성 피해를 가한다",
-            "Params": [
-                [
-                    0.5
-                ],
-                [
-                    0.6
-                ],
-                [
-                    0.7
-                ],
-                [
-                    0.8
-                ],
-                [
-                    0.9
-                ],
-                [
-                    1.0
-                ],
-                [
-                    1.1
-                ],
-                [
-                    1.2
-                ],
-                [
-                    1.3
-                ]
-            ],
-            "BP": 1,
-            "SPAdd": 20.0,
-            "AttackType": "Normal",
-            "Stance": [
-                1.0,
-                0.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_8005_Normal"
-        },
-        "v3": {
-            "Name": "흔들리는 예의",
-            "MaxLevel": 9,
-            "Type": "일반 공격",
-            "Tag": "단일 공격",
-            "Desc": "지정된 단일 적에게 개척자 공격력의 @<b>#1[p]</b>#만큼 허수 속성 피해를 가한다",
-            "Params": [
-                [
-                    0.5
-                ],
-                [
-                    0.6
-                ],
-                [
-                    0.7
-                ],
-                [
-                    0.8
-                ],
-                [
-                    0.9
-                ],
-                [
-                    1.0
-                ],
-                [
-                    1.1
-                ],
-                [
-                    1.2
-                ],
-                [
-                    1.3
-                ]
-            ],
-            "BP": 1,
-            "SPAdd": 20.0,
-            "AttackType": "Normal",
-            "Stance": [
-                1.0,
-                0.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_8005_Normal"
-        },
-        "v4": {
-            "Name": "스윙 댄스 에티켓",
-            "MaxLevel": 9,
-            "Type": "일반 공격",
-            "Tag": "단일 공격",
-            "Desc": "지정된 단일 적에게 개척자 공격력의 @<b>#1[p]</b>#만큼 허수 속성 피해를 가한다",
-            "Params": [
-                [
-                    0.5
-                ],
-                [
-                    0.6
-                ],
-                [
-                    0.7
-                ],
-                [
-                    0.8
-                ],
-                [
-                    0.9
-                ],
-                [
-                    1.0
-                ],
-                [
-                    1.1
-                ],
-                [
-                    1.2
-                ],
-                [
-                    1.3
-                ]
-            ],
-            "BP": 1,
-            "SPAdd": 20.0,
-            "AttackType": "Normal",
-            "Stance": [
-                1.0,
-                0.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_8005_Normal"
-        },
-        "v5": {
-            "Name": "스윙 댄스 에티켓",
-            "MaxLevel": 9,
-            "Type": "일반 공격",
-            "Tag": "단일 공격",
-            "Desc": "지정된 단일 적에게 개척자 공격력의 @<b>#1[p]</b>#만큼 허수 속성 피해를 가한다",
-            "Params": [
-                [
-                    0.5
-                ],
-                [
-                    0.6
-                ],
-                [
-                    0.7
-                ],
-                [
-                    0.8
-                ],
-                [
-                    0.9
-                ],
-                [
-                    1.0
-                ],
-                [
-                    1.1
-                ],
-                [
-                    1.2
-                ],
-                [
-                    1.3
-                ]
-            ],
-            "BP": 1,
-            "SPAdd": 20.0,
-            "AttackType": "Normal",
-            "Stance": [
-                1.0,
-                0.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_8005_Normal"
-        }
-    },
-    "800602": {
-        "v1": {
-            "Name": "인터미션이 선물한 비",
-            "MaxLevel": 15,
-            "Type": "전투 스킬",
-            "Tag": "바운스",
-            "Desc": "지정된 단일 적에게 개척자 공격력 @<b>#1[p]</b>#만큼의 허수 속성 피해를 가하며, 추가로 피해를 4회 가한다. 피해를 가할 때마다 임의의 단일 적에게 개척자 공격력 @<b>#1[p]</b>#만큼의 허수 속성 피해를 가한다",
-            "Params": [
-                [
-                    0.25,
-                    2.0
-                ],
-                [
-                    0.275,
-                    2.0
-                ],
-                [
-                    0.3,
-                    2.0
-                ],
-                [
-                    0.325,
-                    2.0
-                ],
-                [
-                    0.35,
-                    2.0
-                ],
-                [
-                    0.375,
-                    2.0
-                ],
-                [
-                    0.40625,
-                    2.0
-                ],
-                [
-                    0.4375,
-                    2.0
-                ],
-                [
-                    0.46875,
-                    2.0
-                ],
-                [
+                    10.0,
                     0.5,
-                    2.0
-                ],
-                [
-                    0.525,
-                    2.0
-                ],
-                [
-                    0.55,
-                    2.0
-                ],
-                [
-                    0.575,
-                    2.0
-                ],
-                [
-                    0.6,
-                    2.0
-                ],
-                [
-                    0.625,
-                    2.0
-                ]
-            ],
-            "BP": -1,
-            "SPAdd": 6.0,
-            "AttackType": "BPSkill",
-            "Stance": [
-                1.0,
-                0.0,
-                1.0
-            ],
-            "Icon": "SkillIcon_8005_BP"
-        },
-        "v2": {
-            "Name": "인터미션이 선물한 비",
-            "MaxLevel": 15,
-            "Type": "전투 스킬",
-            "Tag": "바운스",
-            "Desc": "지정된 단일 적에게 개척자 공격력 @<b>#1[p]</b>#만큼의 허수 속성 피해를 가하며, 추가로 피해를 4회 가한다. 피해를 가할 때마다 임의의 단일 적에게 개척자 공격력 @<b>#1[p]</b>#만큼의 허수 속성 피해를 가한다",
-            "Params": [
-                [
-                    0.25,
-                    2.0
-                ],
-                [
-                    0.275,
-                    2.0
-                ],
-                [
-                    0.3,
-                    2.0
-                ],
-                [
-                    0.325,
-                    2.0
-                ],
-                [
-                    0.35,
-                    2.0
-                ],
-                [
-                    0.375,
-                    2.0
-                ],
-                [
-                    0.40625,
-                    2.0
-                ],
-                [
-                    0.4375,
-                    2.0
-                ],
-                [
-                    0.46875,
-                    2.0
-                ],
-                [
-                    0.5,
-                    2.0
-                ],
-                [
-                    0.525,
-                    2.0
-                ],
-                [
-                    0.55,
-                    2.0
-                ],
-                [
-                    0.575,
-                    2.0
-                ],
-                [
-                    0.6,
-                    2.0
-                ],
-                [
-                    0.625,
-                    2.0
-                ]
-            ],
-            "BP": -1,
-            "SPAdd": 6.0,
-            "AttackType": "BPSkill",
-            "Stance": [
-                1.0,
-                0.0,
-                1.0
-            ],
-            "Icon": "SkillIcon_8005_BP"
-        },
-        "v3": {
-            "Name": "인터미션에 내리는 비",
-            "MaxLevel": 15,
-            "Type": "전투 스킬",
-            "Tag": "바운스",
-            "Desc": "지정된 단일 적에게 개척자 공격력 @<b>#1[p]</b>#만큼의 허수 속성 피해를 가하며, 추가로 피해를 4회 가한다. 피해를 가할 때마다 임의의 단일 적에게 개척자 공격력 @<b>#1[p]</b>#만큼의 허수 속성 피해를 가한다",
-            "Params": [
-                [
-                    0.25,
-                    2.0
-                ],
-                [
-                    0.275,
-                    2.0
-                ],
-                [
-                    0.3,
-                    2.0
-                ],
-                [
-                    0.325,
-                    2.0
-                ],
-                [
-                    0.35,
-                    2.0
-                ],
-                [
-                    0.375,
-                    2.0
-                ],
-                [
-                    0.40625,
-                    2.0
-                ],
-                [
-                    0.4375,
-                    2.0
-                ],
-                [
-                    0.46875,
-                    2.0
-                ],
-                [
-                    0.5,
-                    2.0
-                ],
-                [
-                    0.525,
-                    2.0
-                ],
-                [
-                    0.55,
-                    2.0
-                ],
-                [
-                    0.575,
-                    2.0
-                ],
-                [
-                    0.6,
-                    2.0
-                ],
-                [
-                    0.625,
-                    2.0
-                ]
-            ],
-            "BP": -1,
-            "SPAdd": 6.0,
-            "AttackType": "BPSkill",
-            "Stance": [
-                1.0,
-                0.0,
-                1.0
-            ],
-            "Icon": "SkillIcon_8005_BP"
-        },
-        "v4": {
-            "Name": "인터미션에 내리는 비",
-            "MaxLevel": 15,
-            "Type": "전투 스킬",
-            "Tag": "바운스",
-            "Desc": "지정된 단일 적에게 개척자 공격력 @<b>#1[p]</b>#만큼의 허수 속성 피해를 가하며, 추가로 피해를 4회 가한다. 피해를 가할 때마다 임의의 단일 적에게 개척자 공격력 @<b>#1[p]</b>#만큼의 허수 속성 피해를 가한다",
-            "Params": [
-                [
-                    0.25,
-                    2.0
-                ],
-                [
-                    0.275,
-                    2.0
-                ],
-                [
-                    0.3,
-                    2.0
-                ],
-                [
-                    0.325,
-                    2.0
-                ],
-                [
-                    0.35,
-                    2.0
-                ],
-                [
-                    0.375,
-                    2.0
-                ],
-                [
-                    0.40625,
-                    2.0
-                ],
-                [
-                    0.4375,
-                    2.0
-                ],
-                [
-                    0.46875,
-                    2.0
-                ],
-                [
-                    0.5,
-                    2.0
-                ],
-                [
-                    0.525,
-                    2.0
-                ],
-                [
-                    0.55,
-                    2.0
-                ],
-                [
-                    0.575,
-                    2.0
-                ],
-                [
-                    0.6,
-                    2.0
-                ],
-                [
-                    0.625,
-                    2.0
-                ]
-            ],
-            "BP": -1,
-            "SPAdd": 6.0,
-            "AttackType": "BPSkill",
-            "Stance": [
-                1.0,
-                0.0,
-                1.0
-            ],
-            "Icon": "SkillIcon_8005_BP"
-        },
-        "v5": {
-            "Name": "인터미션에 내리는 비",
-            "MaxLevel": 15,
-            "Type": "전투 스킬",
-            "Tag": "바운스",
-            "Desc": "지정된 단일 적에게 개척자 공격력 @<b>#1[p]</b>#만큼의 허수 속성 피해를 가하며, 추가로 피해를 4회 가한다. 피해를 가할 때마다 임의의 단일 적에게 개척자 공격력 @<b>#1[p]</b>#만큼의 허수 속성 피해를 가한다",
-            "Params": [
-                [
-                    0.25,
-                    2.0
-                ],
-                [
-                    0.275,
-                    2.0
-                ],
-                [
-                    0.3,
-                    2.0
-                ],
-                [
-                    0.325,
-                    2.0
-                ],
-                [
-                    0.35,
-                    2.0
-                ],
-                [
-                    0.375,
-                    2.0
-                ],
-                [
-                    0.40625,
-                    2.0
-                ],
-                [
-                    0.4375,
-                    2.0
-                ],
-                [
-                    0.46875,
-                    2.0
-                ],
-                [
-                    0.5,
-                    2.0
-                ],
-                [
-                    0.525,
-                    2.0
-                ],
-                [
-                    0.55,
-                    2.0
-                ],
-                [
-                    0.575,
-                    2.0
-                ],
-                [
-                    0.6,
-                    2.0
-                ],
-                [
-                    0.625,
-                    2.0
-                ]
-            ],
-            "BP": -1,
-            "SPAdd": 6.0,
-            "AttackType": "BPSkill",
-            "Stance": [
-                1.0,
-                0.0,
-                1.0
-            ],
-            "Icon": "SkillIcon_8005_BP"
-        }
-    },
-    "800603": {
-        "v1": {
-            "Name": "화려한 조명 퍼레이드",
-            "MaxLevel": 15,
-            "Type": "필살기",
-            "Tag": "서포트",
-            "Desc": "모든 아군에게 [춤 파트너] 효과를 부여한다. 지속 시간: <b>#1[f]</b>턴. 개척자의 턴이 시작될 때마다 지속 턴 횟수가 1회 감소한다. [춤 파트너]를 보유한 아군이 <u>약점 격파 상태</u>의 적 공격 후, 공격자의 격파 특수효과@<b>#2[p]</b>#와 이번 공격의 강인성 감소 피해만큼의 추가 <u>격파 피해</u>를 1회 가한다<br><br>@<b>약점 격파 상태</b>#<br>적의 강인성이 소모되어 0이 됐을 시 진입하는 특수한 상태. 해당 상태에 진입한 목표는 행동 게이지가 감소한다<br><br>@<b>격파 피해</b>#<br>격파 특수효과를 제외한 자신의 기타 속성치 버프의 피해 유형을 받지 않는다. 캐릭터 레벨, 적 최대 강인성 수치가 높을수록 가하는 격파 피해도 증가한다",
-            "Params": [
-                [
-                    3.0,
-                    0.6
-                ],
-                [
-                    3.0,
-                    0.64
-                ],
-                [
-                    3.0,
-                    0.68
-                ],
-                [
-                    3.0,
-                    0.72
-                ],
-                [
-                    3.0,
-                    0.76
-                ],
-                [
-                    3.0,
-                    0.8
-                ],
-                [
-                    3.0,
-                    0.85
-                ],
-                [
-                    3.0,
-                    0.9
-                ],
-                [
-                    3.0,
-                    0.95
-                ],
-                [
-                    3.0,
-                    1.0
-                ],
-                [
-                    3.0,
-                    1.04
-                ],
-                [
-                    3.0,
-                    1.08
-                ],
-                [
-                    3.0,
-                    1.12
-                ],
-                [
-                    3.0,
-                    1.16
-                ],
-                [
-                    3.0,
-                    1.2
-                ]
-            ],
-            "BP": 0,
-            "SPAdd": 5.0,
-            "SPNeed": 140.0,
-            "AttackType": "Ultra",
-            "Stance": [
-                0.0,
-                1.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_8005_Ultra"
-        },
-        "v2": {
-            "Name": "화려한 조명 퍼레이드",
-            "MaxLevel": 15,
-            "Type": "필살기",
-            "Tag": "서포트",
-            "Desc": "모든 아군에게 [춤 파트너] 효과를 부여한다. 지속 시간: <b>#1[f]</b>턴. 개척자의 턴이 시작될 때마다 지속 턴 횟수가 1회 감소한다. [춤 파트너]를 보유한 아군이 <u>약점 격파 상태</u>의 적을 공격하면 공격자의 격파 특수효과 @<b>#2[p]</b>#와 이번 공격의 강인성 감소 피해에 따라 추가 <u>격파 피해</u>를 1회 가한다<br><br>@<b>약점 격파 상태</b>#<br>적의 강인성이 소모되어 0이 됐을 시 진입하는 특수한 상태. 해당 상태에 진입한 목표는 행동 게이지가 감소한다<br><br>@<b>격파 피해</b>#<br>격파 특수효과를 제외한 자신의 기타 속성치 버프의 피해 유형을 받지 않는다. 캐릭터 레벨, 적 최대 강인성 수치가 높을수록 가하는 격파 피해도 증가한다",
-            "Params": [
-                [
-                    3.0,
-                    0.6
-                ],
-                [
-                    3.0,
-                    0.64
-                ],
-                [
-                    3.0,
-                    0.68
-                ],
-                [
-                    3.0,
-                    0.72
-                ],
-                [
-                    3.0,
-                    0.76
-                ],
-                [
-                    3.0,
-                    0.8
-                ],
-                [
-                    3.0,
-                    0.85
-                ],
-                [
-                    3.0,
-                    0.9
-                ],
-                [
-                    3.0,
-                    0.95
-                ],
-                [
-                    3.0,
-                    1.0
-                ],
-                [
-                    3.0,
-                    1.04
-                ],
-                [
-                    3.0,
-                    1.08
-                ],
-                [
-                    3.0,
-                    1.12
-                ],
-                [
-                    3.0,
-                    1.16
-                ],
-                [
-                    3.0,
-                    1.2
-                ]
-            ],
-            "BP": 0,
-            "SPAdd": 5.0,
-            "SPNeed": 140.0,
-            "AttackType": "Ultra",
-            "Stance": [
-                0.0,
-                1.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_8005_Ultra"
-        },
-        "v3": {
-            "Name": "떠들썩한 풋라이트 퍼레이드",
-            "MaxLevel": 15,
-            "Type": "필살기",
-            "Tag": "서포트",
-            "Desc": "모든 아군에게 [춤 파트너] 효과를 부여한다. 지속 시간: <b>#1[f]</b>턴. 개척자의 턴이 시작될 때마다 지속 턴 횟수가 1회 감소한다. [춤 파트너]를 보유한 아군이 <u>약점 격파 상태</u>의 적을 공격하면 공격자의 격파 특수효과 @<b>#2[p]</b>#와 이번 공격의 강인성 감소 피해에 따라 추가 <u>격파 피해</u>를 1회 가한다<br><br>@<b>약점 격파 상태</b>#<br>적의 강인성이 소모되어 0이 됐을 시 진입하는 특수한 상태. 해당 상태에 진입한 목표는 행동 게이지가 감소한다<br><br>@<b>Super Break DMG</b>#<br>Super Break DMG increases with higher Break Effect, higher Toughness-Reducing DMG from this attack, and higher character levels.<br>Super Break DMG cannot CRIT Hit and is not affected by DMG Boost effects.",
-            "Params": [
-                [
-                    3.0,
-                    1.0,
-                    0.15
-                ],
-                [
-                    3.0,
-                    1.0,
-                    0.165
-                ],
-                [
-                    3.0,
-                    1.0,
-                    0.18
-                ],
-                [
-                    3.0,
-                    1.0,
-                    0.195
-                ],
-                [
-                    3.0,
-                    1.0,
-                    0.21
-                ],
-                [
-                    3.0,
-                    1.0,
-                    0.225
-                ],
-                [
-                    3.0,
-                    1.0,
-                    0.24375
-                ],
-                [
-                    3.0,
-                    1.0,
-                    0.2625
-                ],
-                [
-                    3.0,
-                    1.0,
-                    0.28125
-                ],
-                [
-                    3.0,
-                    1.0,
-                    0.3
-                ],
-                [
-                    3.0,
-                    1.0,
-                    0.315
-                ],
-                [
-                    3.0,
-                    1.0,
-                    0.33
-                ],
-                [
-                    3.0,
-                    1.0,
-                    0.345
-                ],
-                [
-                    3.0,
-                    1.0,
-                    0.36
-                ],
-                [
-                    3.0,
-                    1.0,
-                    0.375
-                ]
-            ],
-            "BP": 0,
-            "SPAdd": 5.0,
-            "SPNeed": 140.0,
-            "AttackType": "Ultra",
-            "Stance": [
-                0.0,
-                1.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_8005_Ultra"
-        },
-        "v4": {
-            "Name": "떠들썩한 풋라이트 퍼레이드",
-            "MaxLevel": 15,
-            "Type": "필살기",
-            "Tag": "서포트",
-            "Desc": "모든 아군에게 [춤 파트너] 효과를 부여한다. 지속 시간: <b>#1[f]</b>턴. 개척자의 턴이 시작될 때마다 지속 턴 횟수가 1회 감소한다. [춤 파트너]를 보유한 아군이 <u>약점 격파 상태</u>의 적을 공격하면 공격자의 격파 특수효과 @<b>#2[p]</b>#와 이번 공격의 강인성 감소 피해에 따라 추가 <u>격파 피해</u>를 1회 가한다<br><br>@<b>약점 격파 상태</b>#<br>적의 강인성이 소모되어 0이 됐을 시 진입하는 특수한 상태. 해당 상태에 진입한 목표는 행동 게이지가 감소한다<br><br>@<b>Super Break DMG</b>#<br>Super Break DMG increases with higher Break Effect, higher Toughness-Reducing DMG from this attack, and higher character levels.<br>Super Break DMG cannot CRIT Hit and is not affected by DMG Boost effects.",
-            "Params": [
-                [
-                    3.0,
-                    1.0,
-                    0.15
-                ],
-                [
-                    3.0,
-                    1.0,
-                    0.165
-                ],
-                [
-                    3.0,
-                    1.0,
-                    0.18
-                ],
-                [
-                    3.0,
-                    1.0,
-                    0.195
-                ],
-                [
-                    3.0,
-                    1.0,
-                    0.21
-                ],
-                [
-                    3.0,
-                    1.0,
-                    0.225
-                ],
-                [
-                    3.0,
-                    1.0,
-                    0.24375
-                ],
-                [
-                    3.0,
-                    1.0,
-                    0.2625
-                ],
-                [
-                    3.0,
-                    1.0,
-                    0.28125
-                ],
-                [
-                    3.0,
-                    1.0,
-                    0.3
-                ],
-                [
-                    3.0,
-                    1.0,
-                    0.315
-                ],
-                [
-                    3.0,
-                    1.0,
-                    0.33
-                ],
-                [
-                    3.0,
-                    1.0,
-                    0.345
-                ],
-                [
-                    3.0,
-                    1.0,
-                    0.36
-                ],
-                [
-                    3.0,
-                    1.0,
-                    0.375
-                ]
-            ],
-            "BP": 0,
-            "SPAdd": 5.0,
-            "SPNeed": 140.0,
-            "AttackType": "Ultra",
-            "Stance": [
-                0.0,
-                1.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_8005_Ultra"
-        },
-        "v5": {
-            "Name": "떠들썩한 풋라이트 퍼레이드",
-            "MaxLevel": 15,
-            "Type": "필살기",
-            "Tag": "서포트",
-            "Desc": "모든 아군에게 [댄스 파트너] 효과를 부여한다. 지속 시간: <b>#1[f]</b>턴. 개척자의 턴이 시작될 때마다 지속되는 턴 횟수가 1회 감소한다. [댄스 파트너]를 보유한 아군의 격파 특수효과가 @<b>#3[p]</b># 증가하고, <u>약점 격파 상태</u>의 적을 공격하면 이번 공격의 강인성 감소 피해가 1회의 <u>슈퍼 격파 피해</u>로 전환된다<br><br>@<b>약점 격파 상태</b>#<br>적의 강인성이 소모되어 0이 됐을 시 진입하는 특수한 상태. 해당 상태에 진입한 목표는 행동 게이지가 감소한다<br><br>@<b>슈퍼 격파 피해</b>#<br>격파 특수효과, 이번 공격의 강인성 감소 피해, 캐릭터 레벨이 높을수록 가하는 슈퍼 격파 피해가 증가한다.\\n슈퍼 격파 피해는 치명타가 발동하지 않으며, 피해 증가류 효과의 영향을 받지 않는다",
-            "Params": [
-                [
-                    3.0,
-                    1.0,
-                    0.15
-                ],
-                [
-                    3.0,
-                    1.0,
-                    0.165
-                ],
-                [
-                    3.0,
-                    1.0,
-                    0.18
-                ],
-                [
-                    3.0,
-                    1.0,
-                    0.195
-                ],
-                [
-                    3.0,
-                    1.0,
-                    0.21
-                ],
-                [
-                    3.0,
-                    1.0,
-                    0.225
-                ],
-                [
-                    3.0,
-                    1.0,
-                    0.24375
-                ],
-                [
-                    3.0,
-                    1.0,
-                    0.2625
-                ],
-                [
-                    3.0,
-                    1.0,
-                    0.28125
-                ],
-                [
-                    3.0,
-                    1.0,
-                    0.3
-                ],
-                [
-                    3.0,
-                    1.0,
-                    0.315
-                ],
-                [
-                    3.0,
-                    1.0,
-                    0.33
-                ],
-                [
-                    3.0,
-                    1.0,
-                    0.345
-                ],
-                [
-                    3.0,
-                    1.0,
-                    0.36
-                ],
-                [
-                    3.0,
-                    1.0,
-                    0.375
-                ]
-            ],
-            "BP": 0,
-            "SPAdd": 5.0,
-            "SPNeed": 140.0,
-            "AttackType": "Ultra",
-            "Stance": [
-                0.0,
-                1.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_8005_Ultra"
-        }
-    },
-    "800604": {
-        "v1": {
-            "Name": "하늘을 걷는 박자",
-            "MaxLevel": 15,
-            "Type": "특성",
-            "Tag": "방해",
-            "Desc": "적의 약점 격파 시 개척자는 즉시 에너지를 @<b>#1[f]</b>#pt 회복한다",
-            "Params": [
-                [
-                    5.0
-                ],
-                [
-                    5.5
-                ],
-                [
-                    6.0
-                ],
-                [
-                    6.5
-                ],
-                [
-                    7.0
-                ],
-                [
-                    7.5
-                ],
-                [
-                    8.125
-                ],
-                [
-                    8.75
-                ],
-                [
-                    9.375
-                ],
-                [
-                    10.0
-                ],
-                [
-                    10.5
-                ],
-                [
-                    11.0
-                ],
-                [
-                    11.5
-                ],
-                [
-                    12.0
-                ],
-                [
-                    12.5
-                ]
-            ],
-            "BP": 0,
-            "SPAdd": 0,
-            "Stance": [
-                0.0,
-                0.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_8005_Passive"
-        },
-        "v2": {
-            "Name": "하늘을 걷는 박자",
-            "MaxLevel": 15,
-            "Type": "특성",
-            "Tag": "방해",
-            "Desc": "적의 약점이 격파되면 개척자는 즉시 에너지를 @<b>#1[f]</b>#pt 회복한다",
-            "Params": [
-                [
-                    5.0
-                ],
-                [
-                    5.5
-                ],
-                [
-                    6.0
-                ],
-                [
-                    6.5
-                ],
-                [
-                    7.0
-                ],
-                [
-                    7.5
-                ],
-                [
-                    8.125
-                ],
-                [
-                    8.75
-                ],
-                [
-                    9.375
-                ],
-                [
-                    10.0
-                ],
-                [
-                    10.5
-                ],
-                [
-                    11.0
-                ],
-                [
-                    11.5
-                ],
-                [
-                    12.0
-                ],
-                [
-                    12.5
-                ]
-            ],
-            "BP": 0,
-            "SPAdd": 0,
-            "Stance": [
-                0.0,
-                0.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_8005_Passive"
-        },
-        "v3": {
-            "Name": "올 채널 에어리얼 댄스",
-            "MaxLevel": 15,
-            "Type": "특성",
-            "Tag": "방해",
-            "Desc": "적의 약점이 격파되면 개척자는 즉시 에너지를 @<b>#1[f]</b>#pt 회복한다",
-            "Params": [
-                [
-                    5.0
-                ],
-                [
-                    5.5
-                ],
-                [
-                    6.0
-                ],
-                [
-                    6.5
-                ],
-                [
-                    7.0
-                ],
-                [
-                    7.5
-                ],
-                [
-                    8.125
-                ],
-                [
-                    8.75
-                ],
-                [
-                    9.375
-                ],
-                [
-                    10.0
-                ],
-                [
-                    10.5
-                ],
-                [
-                    11.0
-                ],
-                [
-                    11.5
-                ],
-                [
-                    12.0
-                ],
-                [
-                    12.5
-                ]
-            ],
-            "BP": 0,
-            "SPAdd": 0,
-            "Stance": [
-                0.0,
-                0.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_8005_Passive"
-        },
-        "v4": {
-            "Name": "올 채널 에어리얼 댄스",
-            "MaxLevel": 15,
-            "Type": "특성",
-            "Tag": "방해",
-            "Desc": "적의 약점이 격파되면 개척자는 즉시 에너지를 @<b>#1[f]</b>#pt 회복한다",
-            "Params": [
-                [
-                    5.0
-                ],
-                [
-                    5.5
-                ],
-                [
-                    6.0
-                ],
-                [
-                    6.5
-                ],
-                [
-                    7.0
-                ],
-                [
-                    7.5
-                ],
-                [
-                    8.125
-                ],
-                [
-                    8.75
-                ],
-                [
-                    9.375
-                ],
-                [
-                    10.0
-                ],
-                [
-                    10.5
-                ],
-                [
-                    11.0
-                ],
-                [
-                    11.5
-                ],
-                [
-                    12.0
-                ],
-                [
-                    12.5
-                ]
-            ],
-            "BP": 0,
-            "SPAdd": 0,
-            "Stance": [
-                0.0,
-                0.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_8005_Passive"
-        },
-        "v5": {
-            "Name": "올 채널 에어리얼 댄스",
-            "MaxLevel": 15,
-            "Type": "특성",
-            "Tag": "방해",
-            "Desc": "적의 약점이 격파되면 개척자는 즉시 에너지를 @<b>#1[f]</b>#pt 회복한다",
-            "Params": [
-                [
-                    5.0
-                ],
-                [
-                    5.5
-                ],
-                [
-                    6.0
-                ],
-                [
-                    6.5
-                ],
-                [
-                    7.0
-                ],
-                [
-                    7.5
-                ],
-                [
-                    8.125
-                ],
-                [
-                    8.75
-                ],
-                [
-                    9.375
-                ],
-                [
-                    10.0
-                ],
-                [
-                    10.5
-                ],
-                [
-                    11.0
-                ],
-                [
-                    11.5
-                ],
-                [
-                    12.0
-                ],
-                [
-                    12.5
-                ]
-            ],
-            "BP": 0,
-            "SPAdd": 0,
-            "Stance": [
-                0.0,
-                0.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_8005_Passive"
-        }
-    },
-    "800606": {
-        "v1": {
-            "Name": "공격",
-            "MaxLevel": 1,
-            "Type": "",
-            "Tag": "",
-            "Desc": "적을 공격하며, 전투 진입 후 적에게 대응하는 속성의 강인성을 소모시킨다",
-            "Params": [
-                []
-            ],
-            "BP": 0,
-            "SPAdd": 0,
-            "AttackType": "MazeNormal",
-            "Stance": [
-                1.0,
-                0.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_8005_Normal"
-        },
-        "v2": {
-            "Name": "공격",
-            "MaxLevel": 1,
-            "Type": "",
-            "Tag": "",
-            "Desc": "적을 공격하며, 전투 진입 후 적에게 대응하는 속성의 강인성을 소모시킨다",
-            "Params": [
-                []
-            ],
-            "BP": 0,
-            "SPAdd": 0,
-            "AttackType": "MazeNormal",
-            "Stance": [
-                1.0,
-                0.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_8005_Normal"
-        },
-        "v3": {
-            "Name": "공격",
-            "MaxLevel": 1,
-            "Type": "",
-            "Tag": "",
-            "Desc": "적을 공격하며, 전투 진입 후 적에게 대응하는 속성의 강인성을 소모시킨다",
-            "Params": [
-                []
-            ],
-            "BP": 0,
-            "SPAdd": 0,
-            "AttackType": "MazeNormal",
-            "Stance": [
-                1.0,
-                0.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_8005_Normal"
-        },
-        "v4": {
-            "Name": "공격",
-            "MaxLevel": 1,
-            "Type": "",
-            "Tag": "",
-            "Desc": "적을 공격하며, 전투 진입 후 적에게 대응하는 속성의 강인성을 소모시킨다",
-            "Params": [
-                []
-            ],
-            "BP": 0,
-            "SPAdd": 0,
-            "AttackType": "MazeNormal",
-            "Stance": [
-                1.0,
-                0.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_8005_Normal"
-        },
-        "v5": {
-            "Name": "공격",
-            "MaxLevel": 1,
-            "Type": "",
-            "Tag": "",
-            "Desc": "적을 공격하며, 전투 진입 후 적에게 대응하는 속성의 강인성을 소모시킨다",
-            "Params": [
-                []
-            ],
-            "BP": 0,
-            "SPAdd": 0,
-            "AttackType": "MazeNormal",
-            "Stance": [
-                1.0,
-                0.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_8005_Normal"
-        }
-    },
-    "800607": {
-        "v1": {
-            "Name": "원맨 밴드 출격!",
-            "MaxLevel": 1,
-            "Type": "비술",
-            "Tag": "서포트",
-            "Desc": "비술 발동 후 다음 전투 시작 시 모든 아군의 격파 특수효과가 <b>#1[p]</b> 증가한다. 지속 시간: <b>#2[f]</b>턴",
-            "Params": [
-                [
-                    0.3,
-                    2.0
+                    15.0
                 ]
             ],
             "BP": 0,
@@ -13486,1865 +7493,174 @@ var _avatarskill = {
                 0.0,
                 0.0
             ],
-            "Icon": "SkillIcon_8005_Maze"
-        },
-        "v2": {
-            "Name": "원맨 밴드 출격!",
-            "MaxLevel": 1,
-            "Type": "비술",
-            "Tag": "서포트",
-            "Desc": "비술 발동 후 다음 전투 시작 시 모든 아군의 격파 특수효과가 <b>#1[p]</b> 증가한다. 지속 시간: <b>#2[f]</b>턴",
-            "Params": [
-                [
-                    0.3,
-                    2.0
-                ]
-            ],
-            "BP": 0,
-            "SPAdd": 0,
-            "AttackType": "Maze",
-            "Stance": [
-                0.0,
-                0.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_8005_Maze"
-        },
-        "v3": {
-            "Name": "원맨 밴드, 출격!",
-            "MaxLevel": 1,
-            "Type": "비술",
-            "Tag": "서포트",
-            "Desc": "비술 발동 후 다음 전투 시작 시 모든 아군의 격파 특수효과가 <b>#1[p]</b> 증가한다. 지속 시간: <b>#2[f]</b>턴",
-            "Params": [
-                [
-                    0.3,
-                    2.0
-                ]
-            ],
-            "BP": 0,
-            "SPAdd": 0,
-            "AttackType": "Maze",
-            "Stance": [
-                0.0,
-                0.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_8005_Maze"
-        },
-        "v4": {
-            "Name": "원맨 밴드, 출격!",
-            "MaxLevel": 1,
-            "Type": "비술",
-            "Tag": "서포트",
-            "Desc": "비술 발동 후 다음 전투 시작 시 모든 아군의 격파 특수효과가 <b>#1[p]</b> 증가한다. 지속 시간: <b>#2[f]</b>턴",
-            "Params": [
-                [
-                    0.3,
-                    2.0
-                ]
-            ],
-            "BP": 0,
-            "SPAdd": 0,
-            "AttackType": "Maze",
-            "Stance": [
-                0.0,
-                0.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_8005_Maze"
-        },
-        "v5": {
-            "Name": "원맨 밴드, 출격!",
-            "MaxLevel": 1,
-            "Type": "비술",
-            "Tag": "서포트",
-            "Desc": "비술 발동 후 다음 전투 시작 시 모든 아군의 격파 특수효과가 <b>#1[p]</b> 증가한다. 지속 시간: <b>#2[f]</b>턴",
-            "Params": [
-                [
-                    0.3,
-                    2.0
-                ]
-            ],
-            "BP": 0,
-            "SPAdd": 0,
-            "AttackType": "Maze",
-            "Stance": [
-                0.0,
-                0.0,
-                0.0
-            ],
-            "Icon": "SkillIcon_8005_Maze"
+            "Icon": "SkillIcon_1314_Maze"
         }
     }
 }
 
 var _avatarskilltree = {
-    "1309": {
+    "1310": {
         "v1": {
             "Add": {
-                "AttackAddedRatio": 0.28,
-                "HPAddedRatio": 0.18,
+                "BreakDamageAddedRatioBase": 0.373,
+                "StatusResistanceBase": 0.18,
                 "SpeedDelta": 5.0
             },
             "Tree1": {
-                "Name": "화려한 가락",
-                "Desc": "전투 시작 시 자신의 행동 게이지가 <b><color style='color:#f29e38'>25.0%</color></b> 증가한다",
-                "Icon": "SkillIcon_1309_SkillTree1"
+                "Name": "Module α: Antilag Outburst",
+                "Desc": "While in Complete Combustion, attacking enemies without Fire Weakness can also reduce Toughness by an amount equal to <b><color style='color:#f29e38'>55.0%</color></b> of the original ability's Toughness Reduction.",
+                "Icon": "SkillIcon_1310_SkillTree1"
             },
             "Tree2": {
-                "Name": "즉흥 장식음",
-                "Desc": "[협주] 상태일 때, 모든 아군이 추가 공격을 발동하여 가하는 치명타 피해가 <b><color style='color:#f29e38'>10.0%</color></b> 증가한다",
-                "Icon": "SkillIcon_1309_SkillTree2"
+                "Name": "Module β: Autoreactive Armor",
+                "Desc": "For every <b><color style='color:#f29e38'>100.0</color></b> of SAM's ATK that exceeds <b><color style='color:#f29e38'>2400.0</color></b>, increases SAM's Break Effect by <b><color style='color:#f29e38'>6.0%</color></b>, up to a maximum increase of <b><color style='color:#f29e38'>60.0%</color></b>.",
+                "Icon": "SkillIcon_1310_SkillTree2"
             },
             "Tree3": {
-                "Name": "시퀀스 악구",
-                "Desc": "자신의 현재 HP 백분율이 <b><color style='color:#f29e38'>50.0%</color></b> 이하일 경우, 특성 발동 시 자신의 HP 최대치 <b><color style='color:#f29e38'>2.0%</color></b>만큼 HP를 추가로 회복한다",
-                "Icon": "SkillIcon_1309_SkillTree3"
-            }
-        },
-        "v2": {
-            "Add": {
-                "AttackAddedRatio": 0.28,
-                "HPAddedRatio": 0.18,
-                "SpeedDelta": 5.0
-            },
-            "Tree1": {
-                "Name": "화려한 가락",
-                "Desc": "전투 시작 시 자신의 행동 게이지가 <b><color style='color:#f29e38'>25.0%</color></b> 증가한다",
-                "Icon": "SkillIcon_1309_SkillTree1"
-            },
-            "Tree2": {
-                "Name": "즉흥 장식음",
-                "Desc": "[협주] 상태일 때, 모든 아군이 추가 공격을 발동하여 가하는 치명타 피해가 <b><color style='color:#f29e38'>10.0%</color></b> 증가한다",
-                "Icon": "SkillIcon_1309_SkillTree2"
-            },
-            "Tree3": {
-                "Name": "시퀀스 악구",
-                "Desc": "자신의 현재 HP 백분율이 <b><color style='color:#f29e38'>50.0%</color></b> 이하일 경우, 특성 발동 시 자신의 HP 최대치 <b><color style='color:#f29e38'>2.0%</color></b>만큼 HP를 추가로 회복한다",
-                "Icon": "SkillIcon_1309_SkillTree3"
-            }
-        },
-        "v3": {
-            "Add": {
-                "AttackAddedRatio": 0.28,
-                "HPAddedRatio": 0.18,
-                "SpeedDelta": 5.0
-            },
-            "Tree1": {
-                "Name": "화려한 가락",
-                "Desc": "전투 시작 시 자신의 행동 게이지가 <b><color style='color:#f29e38'>25.0%</color></b> 증가한다",
-                "Icon": "SkillIcon_1309_SkillTree1"
-            },
-            "Tree2": {
-                "Name": "즉흥 꾸밈음",
-                "Desc": "[협주] 상태일 때, 모든 아군이 추가 공격을 발동하여 가하는 치명타 피해가 <b><color style='color:#f29e38'>10.0%</color></b> 증가한다",
-                "Icon": "SkillIcon_1309_SkillTree2"
-            },
-            "Tree3": {
-                "Name": "시퀀스 악구",
-                "Desc": "자신의 현재 HP 백분율이 <b><color style='color:#f29e38'>500.0%</color></b> 이하일 경우, 특성 발동 시 자신의 HP 최대치 <b><color style='color:#f29e38'>[]</color></b>만큼 HP를 추가로 회복한다",
-                "Icon": "SkillIcon_1309_SkillTree3"
-            }
-        },
-        "v4": {
-            "Add": {
-                "AttackAddedRatio": 0.28,
-                "HPAddedRatio": 0.18,
-                "SpeedDelta": 5.0
-            },
-            "Tree1": {
-                "Name": "콜로라투라 카덴차",
-                "Desc": "전투 시작 시 자신의 행동 게이지가 <b><color style='color:#f29e38'>25.0%</color></b> 증가한다",
-                "Icon": "SkillIcon_1309_SkillTree1"
-            },
-            "Tree2": {
-                "Name": "즉흥 꾸밈음",
-                "Desc": "[협주] 상태일 때, 모든 아군이 추가 공격을 발동하여 가하는 치명타 피해가 <b><color style='color:#f29e38'>25.0%</color></b> 증가한다",
-                "Icon": "SkillIcon_1309_SkillTree2"
-            },
-            "Tree3": {
-                "Name": "시퀀스 악절",
-                "Desc": "전투 스킬 발동 시 추가로 에너지를 <b><color style='color:#f29e38'>5.0</color></b>pt 회복한다",
-                "Icon": "SkillIcon_1309_SkillTree3"
-            }
-        },
-        "v5": {
-            "Add": {
-                "AttackAddedRatio": 0.28,
-                "HPAddedRatio": 0.18,
-                "SpeedDelta": 5.0
-            },
-            "Tree1": {
-                "Name": "콜로라투라 카덴차",
-                "Desc": "전투 시작 시 자신의 행동 게이지가 <b><color style='color:#f29e38'>25.0%</color></b> 증가한다",
-                "Icon": "SkillIcon_1309_SkillTree1"
-            },
-            "Tree2": {
-                "Name": "즉흥 꾸밈음",
-                "Desc": "[협주] 상태일 때, 모든 아군이 추가 공격을 발동하여 가하는 치명타 피해가 <b><color style='color:#f29e38'>25.0%</color></b> 증가한다",
-                "Icon": "SkillIcon_1309_SkillTree2"
-            },
-            "Tree3": {
-                "Name": "시퀀스 악절",
-                "Desc": "전투 스킬 발동 시 추가로 에너지를 <b><color style='color:#f29e38'>5.0</color></b>pt 회복한다",
-                "Icon": "SkillIcon_1309_SkillTree3"
+                "Name": "Module γ: Core Overload",
+                "Desc": "If SAM is in Complete Combustion with a Break Effect that is <b><color style='color:#f29e38'>250.0%</color></b>/<b><color style='color:#f29e38'>360.0%</color></b> or higher, additionally ignores <b><color style='color:#f29e38'>30.0%</color></b>/<b><color style='color:#f29e38'>40.0%</color></b> of the target's DEF when attacking.",
+                "Icon": "SkillIcon_1310_SkillTree3"
             }
         }
     },
-    "1315": {
+    "1314": {
         "v1": {
             "Add": {
-                "BreakDamageAddedRatioBase": 0.373,
+                "QuantumAddedRatio": 0.224,
                 "AttackAddedRatio": 0.18,
-                "HPAddedRatio": 0.1
-            },
-            "Tree1": {
-                "Name": "유령 장전",
-                "Desc": "자신의 치명타 확률 / 치명타 피해가 증가한다. 증가 수치는 격파 특수효과의 <b><color style='color:#f29e38'>10.0%</color></b> / <b><color style='color:#f29e38'>50.0%</color></b>이며, 치명타 확률 / 치명타 피해는 최대 <b><color style='color:#f29e38'>30.0%</color></b> / <b><color style='color:#f29e38'>150.0%</color></b> 증가한다",
-                "Icon": "SkillIcon_1315_SkillTree1"
-            },
-            "Tree2": {
-                "Name": "뱀의 상행",
-                "Desc": "[절명의 대치] 상태가 아닌 목표에게 받는 피해가 <b><color style='color:#f29e38'>30.0%</color></b> 감소한다",
-                "Icon": "SkillIcon_1315_SkillTree2"
-            },
-            "Tree3": {
-                "Name": "영거리 사격",
-                "Desc": "특성을 발동하여 [우세 포켓] 획득 시, 에너지를 <b><color style='color:#f29e38'>10.0</color></b>pt 회복한다. 해당 효과는 초과한 [우세 포켓]을 획득할 때도 발동된다",
-                "Icon": "SkillIcon_1315_SkillTree3"
-            }
-        },
-        "v2": {
-            "Add": {
-                "BreakDamageAddedRatioBase": 0.373,
-                "AttackAddedRatio": 0.18,
-                "HPAddedRatio": 0.1
-            },
-            "Tree1": {
-                "Name": "유령 장전",
-                "Desc": "자신의 치명타 확률 / 치명타 피해가 증가한다. 증가 수치는 격파 특수효과의 <b><color style='color:#f29e38'>10.0%</color></b> / <b><color style='color:#f29e38'>50.0%</color></b>이며, 치명타 확률 / 치명타 피해는 최대 <b><color style='color:#f29e38'>30.0%</color></b> / <b><color style='color:#f29e38'>150.0%</color></b> 증가한다",
-                "Icon": "SkillIcon_1315_SkillTree1"
-            },
-            "Tree2": {
-                "Name": "뱀의 상행",
-                "Desc": "[절명의 대치] 상태가 아닌 목표에게 받는 피해가 <b><color style='color:#f29e38'>30.0%</color></b> 감소한다",
-                "Icon": "SkillIcon_1315_SkillTree2"
-            },
-            "Tree3": {
-                "Name": "영거리 사격",
-                "Desc": "특성을 발동하여 [우세 포켓] 획득 시, 에너지를 <b><color style='color:#f29e38'>10.0</color></b>pt 회복한다. 해당 효과는 초과한 [우세 포켓]을 획득할 때도 발동된다",
-                "Icon": "SkillIcon_1315_SkillTree3"
-            }
-        },
-        "v3": {
-            "Add": {
-                "BreakDamageAddedRatioBase": 0.373,
-                "AttackAddedRatio": 0.18,
-                "HPAddedRatio": 0.1
-            },
-            "Tree1": {
-                "Name": "고스트 로딩",
-                "Desc": "자신의 치명타 확률 / 치명타 피해가 증가한다. 증가 수치는 격파 특수효과의 <b><color style='color:#f29e38'>10.0%</color></b> / <b><color style='color:#f29e38'>50.0%</color></b>이며, 치명타 확률 / 치명타 피해는 최대 <b><color style='color:#f29e38'>30.0%</color></b> / <b><color style='color:#f29e38'>150.0%</color></b> 증가한다",
-                "Icon": "SkillIcon_1315_SkillTree1"
-            },
-            "Tree2": {
-                "Name": "어보브 스네이크",
-                "Desc": "[목숨 건 대치] 상태가 아닌 목표에게 받는 피해가 <b><color style='color:#f29e38'>30.0%</color></b> 감소한다",
-                "Icon": "SkillIcon_1315_SkillTree2"
-            },
-            "Tree3": {
-                "Name": "포인트 블랭크",
-                "Desc": "특성을 발동하여 [포켓 어드벤티지] 획득 시, 에너지를 <b><color style='color:#f29e38'>10.0</color></b>pt 회복한다. 해당 효과는 초과한 [포켓 어드벤티지]를 획득할 때도 발동된다",
-                "Icon": "SkillIcon_1315_SkillTree3"
-            }
-        },
-        "v4": {
-            "Add": {
-                "BreakDamageAddedRatioBase": 0.373,
-                "AttackAddedRatio": 0.18,
-                "HPAddedRatio": 0.1
-            },
-            "Tree1": {
-                "Name": "고스트 로딩",
-                "Desc": "자신의 치명타 확률 / 치명타 피해가 증가한다. 증가 수치는 격파 특수효과의 <b><color style='color:#f29e38'>10.0%</color></b> / <b><color style='color:#f29e38'>50.0%</color></b>이며, 치명타 확률 / 치명타 피해는 최대 <b><color style='color:#f29e38'>30.0%</color></b> / <b><color style='color:#f29e38'>150.0%</color></b> 증가한다",
-                "Icon": "SkillIcon_1315_SkillTree1"
-            },
-            "Tree2": {
-                "Name": "어보브 스네이크",
-                "Desc": "[목숨 건 대치] 상태가 아닌 목표에게 받는 피해가 <b><color style='color:#f29e38'>30.0%</color></b> 감소한다",
-                "Icon": "SkillIcon_1315_SkillTree2"
-            },
-            "Tree3": {
-                "Name": "포인트 블랭크",
-                "Desc": "",
-                "Icon": "SkillIcon_1315_SkillTree3"
-            }
-        },
-        "v5": {
-            "Add": {
-                "BreakDamageAddedRatioBase": 0.373,
-                "AttackAddedRatio": 0.18,
-                "HPAddedRatio": 0.1
-            },
-            "Tree1": {
-                "Name": "고스트 로딩",
-                "Desc": "자신의 치명타 확률 / 치명타 피해가 증가한다. 증가 수치는 격파 특수효과의 <b><color style='color:#f29e38'>10.0%</color></b> / <b><color style='color:#f29e38'>50.0%</color></b>이며, 치명타 확률 / 치명타 피해는 최대 <b><color style='color:#f29e38'>30.0%</color></b> / <b><color style='color:#f29e38'>150.0%</color></b> 증가한다",
-                "Icon": "SkillIcon_1315_SkillTree1"
-            },
-            "Tree2": {
-                "Name": "어보브 스네이크",
-                "Desc": "[목숨 건 대치] 상태가 아닌 목표에게 받는 피해가 <b><color style='color:#f29e38'>30.0%</color></b> 감소한다",
-                "Icon": "SkillIcon_1315_SkillTree2"
-            },
-            "Tree3": {
-                "Name": "포인트 블랭크",
-                "Desc": "[목숨 건 대치] 상태에서 [포켓 어드벤티지] 획득 시, 에너지를 <b><color style='color:#f29e38'>10.0</color></b>pt 회복한다. 해당 효과는 [포켓 어드벤티지]를 초과해 획득할 때도 발동된다",
-                "Icon": "SkillIcon_1315_SkillTree3"
-            }
-        }
-    },
-    "8005": {
-        "v1": {
-            "Add": {
-                "BreakDamageAddedRatioBase": 0.373,
-                "ImaginaryAddedRatio": 0.144,
                 "StatusResistanceBase": 0.1
             },
             "Tree1": {
-                "Name": "나와 함께 춤을",
-                "Desc": "적이 5기 이상일 경우, [춤 파트너] 효과로 발동되는 격파 피해가 <b><color style='color:#f29e38'>30.0%</color></b> 증가한다. 적이 1기 감소할 때마다 [춤 파트너] 효과로 발동되는 격파 피해가 추가로 <b><color style='color:#f29e38'>10.0%</color></b> 증가한다",
-                "Icon": "SkillIcon_8005_SkillTree1"
+                "Name": "Reverse Repo",
+                "Desc": "When enemy targets enter combat, Jade gains <b><color style='color:#f29e38'>1.0</color></b> stack(s) of Pawned Asset. When a Debt Collector ally's turn starts, Jade additionally gains <b><color style='color:#f29e38'>3.0</color></b> stack(s) of Pawned Asset.",
+                "Icon": "SkillIcon_1314_SkillTree1"
             },
             "Tree2": {
-                "Name": "흐름에 몸을 맡기고",
-                "Desc": "전투 스킬로 가하는 첫 번째 강인성 피해가 <b><color style='color:#f29e38'>100.0%</color></b> 증가한다",
-                "Icon": "SkillIcon_8005_SkillTree2"
+                "Name": "Collateral Ticket",
+                "Desc": "When the battle starts, Jade's action is advanced forward by <b><color style='color:#f29e38'>50.0%</color></b>.",
+                "Icon": "SkillIcon_1314_SkillTree2"
             },
             "Tree3": {
-                "Name": "극장의 모자",
-                "Desc": "아군이 약점 격파를 가한 후 추가로 적의 행동 게이지가<b><color style='color:#f29e38'>30.0%</color></b> 증가한다",
-                "Icon": "SkillIcon_8005_SkillTree3"
-            }
-        },
-        "v2": {
-            "Add": {
-                "BreakDamageAddedRatioBase": 0.373,
-                "ImaginaryAddedRatio": 0.144,
-                "StatusResistanceBase": 0.1
-            },
-            "Tree1": {
-                "Name": "나와 함께 춤을",
-                "Desc": "적이 5기 이상일 경우, [춤 파트너] 효과로 발동되는 격파 피해가 <b><color style='color:#f29e38'>30.0%</color></b> 증가한다. 적이 1기 감소할 때마다 [춤 파트너] 효과로 발동되는 격파 피해가 추가로 <b><color style='color:#f29e38'>10.0%</color></b> 증가한다",
-                "Icon": "SkillIcon_8005_SkillTree1"
-            },
-            "Tree2": {
-                "Name": "흐름에 몸을 맡기고",
-                "Desc": "전투 스킬로 가하는 첫 번째 강인성 감소 피해가 추가로 <b><color style='color:#f29e38'>100.0%</color></b> 증가한다",
-                "Icon": "SkillIcon_8005_SkillTree2"
-            },
-            "Tree3": {
-                "Name": "극장의 모자",
-                "Desc": "아군은 약점 격파를 가한 후 추가로 적의 행동 게이지를<b><color style='color:#f29e38'>30.0%</color></b> 감소시킨다",
-                "Icon": "SkillIcon_8005_SkillTree3"
-            }
-        },
-        "v3": {
-            "Add": {
-                "BreakDamageAddedRatioBase": 0.373,
-                "ImaginaryAddedRatio": 0.144,
-                "StatusResistanceBase": 0.1
-            },
-            "Tree1": {
-                "Name": "나와 함께 춤을",
-                "Desc": "적이 5기 이상일 경우, [춤 파트너] 효과로 발동되는 격파 피해가 <b><color style='color:#f29e38'>20.0%</color></b> 증가한다. 적이 1기 감소할 때마다 [춤 파트너] 효과로 발동되는 격파 피해가 추가로 <b><color style='color:#f29e38'>30.0%</color></b> 증가한다",
-                "Icon": "SkillIcon_8005_SkillTree1"
-            },
-            "Tree2": {
-                "Name": "흐름에 몸을 맡기고",
-                "Desc": "전투 스킬로 가하는 첫 번째 강인성 감소 피해가 추가로 <b><color style='color:#f29e38'>100.0%</color></b> 증가한다",
-                "Icon": "SkillIcon_8005_SkillTree2"
-            },
-            "Tree3": {
-                "Name": "극장의 모자",
-                "Desc": "아군은 약점 격파를 가한 후 추가로 적의 행동 게이지를<b><color style='color:#f29e38'>30.0%</color></b> 감소시킨다",
-                "Icon": "SkillIcon_8005_SkillTree3"
-            }
-        },
-        "v4": {
-            "Add": {
-                "BreakDamageAddedRatioBase": 0.373,
-                "ImaginaryAddedRatio": 0.144,
-                "StatusResistanceBase": 0.1
-            },
-            "Tree1": {
-                "Name": "나와 함께 춤을",
-                "Desc": "적이 5기 이상일 경우, [춤 파트너] 효과로 발동되는 격파 피해가 <b><color style='color:#f29e38'>20.0%</color></b> 증가한다. 적이 1기 감소할 때마다 [춤 파트너] 효과로 발동되는 격파 피해가 추가로 <b><color style='color:#f29e38'>30.0%</color></b> 증가한다",
-                "Icon": "SkillIcon_8005_SkillTree1"
-            },
-            "Tree2": {
-                "Name": "흐름에 몸을 맡기고",
-                "Desc": "전투 스킬 발동 시, 가하는 첫 번째 강인성 감소 피해가 추가로 <b><color style='color:#f29e38'>100.0%</color></b> 증가한다",
-                "Icon": "SkillIcon_8005_SkillTree2"
-            },
-            "Tree3": {
-                "Name": "극장의 모자",
-                "Desc": "아군은 약점 격파를 가한 후 추가로 적의 행동 게이지를<b><color style='color:#f29e38'>30.0%</color></b> 감소시킨다",
-                "Icon": "SkillIcon_8005_SkillTree3"
-            }
-        },
-        "v5": {
-            "Add": {
-                "BreakDamageAddedRatioBase": 0.373,
-                "ImaginaryAddedRatio": 0.144,
-                "StatusResistanceBase": 0.1
-            },
-            "Tree1": {
-                "Name": "나와 함께 춤을",
-                "Desc": "필드 위 적이 5기 이상/4기/3기/2기/1기일 때, [댄스 파트너] 효과로 발동되는 슈퍼 격파 피해가 <b><color style='color:#f29e38'>20.0%</color></b>/<b><color style='color:#f29e38'>30.0%</color></b>/<b><color style='color:#f29e38'>40.0%</color></b>/<b><color style='color:#f29e38'>60.0%</color></b> 증가한다",
-                "Icon": "SkillIcon_8005_SkillTree1"
-            },
-            "Tree2": {
-                "Name": "흐름에 몸을 맡기고",
-                "Desc": "전투 스킬 발동 시, 가하는 첫 번째 강인성 감소 피해가 추가로 <b><color style='color:#f29e38'>100.0%</color></b> 증가한다",
-                "Icon": "SkillIcon_8005_SkillTree2"
-            },
-            "Tree3": {
-                "Name": "극장의 모자",
-                "Desc": "아군은 약점 격파를 가한 후 추가로 적의 행동 게이지를<b><color style='color:#f29e38'>30.0%</color></b> 감소시킨다",
-                "Icon": "SkillIcon_8005_SkillTree3"
-            }
-        }
-    },
-    "8006": {
-        "v1": {
-            "Add": {
-                "BreakDamageAddedRatioBase": 0.373,
-                "ImaginaryAddedRatio": 0.144,
-                "StatusResistanceBase": 0.1
-            },
-            "Tree1": {
-                "Name": "나와 함께 춤을",
-                "Desc": "적이 5기 이상일 경우, [춤 파트너] 효과로 발동되는 격파 피해가 <b><color style='color:#f29e38'>30.0%</color></b> 증가한다. 적이 1기 감소할 때마다 [춤 파트너] 효과로 발동되는 격파 피해가 추가로 <b><color style='color:#f29e38'>10.0%</color></b> 증가한다",
-                "Icon": "SkillIcon_8005_SkillTree1"
-            },
-            "Tree2": {
-                "Name": "흐름에 몸을 맡기고",
-                "Desc": "전투 스킬로 가하는 첫 번째 강인성 피해가 <b><color style='color:#f29e38'>100.0%</color></b> 증가한다",
-                "Icon": "SkillIcon_8005_SkillTree2"
-            },
-            "Tree3": {
-                "Name": "극장의 모자",
-                "Desc": "아군이 약점 격파를 가한 후 추가로 적의 행동 게이지가<b><color style='color:#f29e38'>30.0%</color></b> 증가한다",
-                "Icon": "SkillIcon_8005_SkillTree3"
-            }
-        },
-        "v2": {
-            "Add": {
-                "BreakDamageAddedRatioBase": 0.373,
-                "ImaginaryAddedRatio": 0.144,
-                "StatusResistanceBase": 0.1
-            },
-            "Tree1": {
-                "Name": "나와 함께 춤을",
-                "Desc": "적이 5기 이상일 경우, [춤 파트너] 효과로 발동되는 격파 피해가 <b><color style='color:#f29e38'>30.0%</color></b> 증가한다. 적이 1기 감소할 때마다 [춤 파트너] 효과로 발동되는 격파 피해가 추가로 <b><color style='color:#f29e38'>10.0%</color></b> 증가한다",
-                "Icon": "SkillIcon_8005_SkillTree1"
-            },
-            "Tree2": {
-                "Name": "흐름에 몸을 맡기고",
-                "Desc": "전투 스킬로 가하는 첫 번째 강인성 감소 피해가 추가로 <b><color style='color:#f29e38'>100.0%</color></b> 증가한다",
-                "Icon": "SkillIcon_8005_SkillTree2"
-            },
-            "Tree3": {
-                "Name": "극장의 모자",
-                "Desc": "아군은 약점 격파를 가한 후 추가로 적의 행동 게이지를<b><color style='color:#f29e38'>30.0%</color></b> 감소시킨다",
-                "Icon": "SkillIcon_8005_SkillTree3"
-            }
-        },
-        "v3": {
-            "Add": {
-                "BreakDamageAddedRatioBase": 0.373,
-                "ImaginaryAddedRatio": 0.144,
-                "StatusResistanceBase": 0.1
-            },
-            "Tree1": {
-                "Name": "나와 함께 춤을",
-                "Desc": "적이 5기 이상일 경우, [춤 파트너] 효과로 발동되는 격파 피해가 <b><color style='color:#f29e38'>20.0%</color></b> 증가한다. 적이 1기 감소할 때마다 [춤 파트너] 효과로 발동되는 격파 피해가 추가로 <b><color style='color:#f29e38'>30.0%</color></b> 증가한다",
-                "Icon": "SkillIcon_8005_SkillTree1"
-            },
-            "Tree2": {
-                "Name": "흐름에 몸을 맡기고",
-                "Desc": "전투 스킬로 가하는 첫 번째 강인성 감소 피해가 추가로 <b><color style='color:#f29e38'>100.0%</color></b> 증가한다",
-                "Icon": "SkillIcon_8005_SkillTree2"
-            },
-            "Tree3": {
-                "Name": "극장의 모자",
-                "Desc": "아군은 약점 격파를 가한 후 추가로 적의 행동 게이지를<b><color style='color:#f29e38'>30.0%</color></b> 감소시킨다",
-                "Icon": "SkillIcon_8005_SkillTree3"
-            }
-        },
-        "v4": {
-            "Add": {
-                "BreakDamageAddedRatioBase": 0.373,
-                "ImaginaryAddedRatio": 0.144,
-                "StatusResistanceBase": 0.1
-            },
-            "Tree1": {
-                "Name": "나와 함께 춤을",
-                "Desc": "적이 5기 이상일 경우, [춤 파트너] 효과로 발동되는 격파 피해가 <b><color style='color:#f29e38'>20.0%</color></b> 증가한다. 적이 1기 감소할 때마다 [춤 파트너] 효과로 발동되는 격파 피해가 추가로 <b><color style='color:#f29e38'>30.0%</color></b> 증가한다",
-                "Icon": "SkillIcon_8005_SkillTree1"
-            },
-            "Tree2": {
-                "Name": "흐름에 몸을 맡기고",
-                "Desc": "전투 스킬 발동 시, 가하는 첫 번째 강인성 감소 피해가 추가로 <b><color style='color:#f29e38'>100.0%</color></b> 증가한다",
-                "Icon": "SkillIcon_8005_SkillTree2"
-            },
-            "Tree3": {
-                "Name": "극장의 모자",
-                "Desc": "아군은 약점 격파를 가한 후 추가로 적의 행동 게이지를<b><color style='color:#f29e38'>30.0%</color></b> 감소시킨다",
-                "Icon": "SkillIcon_8005_SkillTree3"
-            }
-        },
-        "v5": {
-            "Add": {
-                "BreakDamageAddedRatioBase": 0.373,
-                "ImaginaryAddedRatio": 0.144,
-                "StatusResistanceBase": 0.1
-            },
-            "Tree1": {
-                "Name": "나와 함께 춤을",
-                "Desc": "필드 위 적이 5기 이상/4기/3기/2기/1기일 때, [댄스 파트너] 효과로 발동되는 슈퍼 격파 피해가 <b><color style='color:#f29e38'>20.0%</color></b>/<b><color style='color:#f29e38'>30.0%</color></b>/<b><color style='color:#f29e38'>40.0%</color></b>/<b><color style='color:#f29e38'>60.0%</color></b> 증가한다",
-                "Icon": "SkillIcon_8005_SkillTree1"
-            },
-            "Tree2": {
-                "Name": "흐름에 몸을 맡기고",
-                "Desc": "전투 스킬 발동 시, 가하는 첫 번째 강인성 감소 피해가 추가로 <b><color style='color:#f29e38'>100.0%</color></b> 증가한다",
-                "Icon": "SkillIcon_8005_SkillTree2"
-            },
-            "Tree3": {
-                "Name": "극장의 모자",
-                "Desc": "아군은 약점 격파를 가한 후 추가로 적의 행동 게이지를<b><color style='color:#f29e38'>30.0%</color></b> 감소시킨다",
-                "Icon": "SkillIcon_8005_SkillTree3"
+                "Name": "Asset Forfeiture",
+                "Desc": "Each stack of the Talent's Pawned Asset additionally increases Jade's ATK by <b><color style='color:#f29e38'>0.5%</color></b>.",
+                "Icon": "SkillIcon_1314_SkillTree3"
             }
         }
     }
 }
 
 var _avatarrank = {
-    "130901": {
+    "131001": {
         "v1": {
             "Rank": 1,
-            "Name": "미소의 나라",
-            "Desc": "로빈이 [협주] 상태일 시 아군 목표는 일반 공격, 전투 스킬, 필살기를 발동할 때마다 [꾸밈음] 1스택을 획득한다. [꾸밈음]을 보유한 목표는 속도가 <b><color style='color:#f29e38'>15.0%</color></b> 증가한다, 최대 중첩수: <b><color style='color:#f29e38'>2.0</color></b>스택. 동시에 공격 후 로빈이 추가로 가하는 물리 속성 추가 피해 배율이 <b><color style='color:#f29e38'>72.0%</color></b> 증가한다",
-            "Icon": "SkillIcon_1309_Rank1"
-        },
-        "v2": {
-            "Rank": 1,
-            "Name": "미소의 나라",
-            "Desc": "로빈이 [협주] 상태일 시 아군 목표는 일반 공격, 전투 스킬, 필살기를 발동할 때마다 [꾸밈음] 1스택을 획득한다. [꾸밈음]을 보유한 목표는 속도가 <b><color style='color:#f29e38'>15.0%</color></b> 증가한다, 최대 중첩수: <b><color style='color:#f29e38'>2.0</color></b>스택. 동시에 공격 후 로빈이 추가로 가하는 물리 속성 추가 피해 배율이 <b><color style='color:#f29e38'>72.0%</color></b> 증가한다",
-            "Icon": "SkillIcon_1309_Rank1"
-        },
-        "v3": {
-            "Rank": 1,
-            "Name": "미소의 국가",
-            "Desc": "로빈이 [협주] 상태일 시 아군 목표는 일반 공격, 전투 스킬, 필살기를 발동할 때마다 [꾸밈음] 1스택을 획득한다. [꾸밈음]을 보유한 목표는 속도가 <b><color style='color:#f29e38'>12.0%</color></b> 증가한다, 최대 중첩수: <b><color style='color:#f29e38'>2.0</color></b>스택. 동시에 공격 후 로빈이 추가로 가하는 물리 속성 추가 피해 배율이 <b><color style='color:#f29e38'>[]</color></b> 증가한다",
-            "Icon": "SkillIcon_1309_Rank1"
-        },
-        "v4": {
-            "Rank": 1,
-            "Name": "미소의 국가",
-            "Desc": "로빈이 [협주] 상태일 시 아군 목표는 일반 공격, 전투 스킬, 필살기를 발동할 때마다 [꾸밈음] 1스택을 획득한다. [꾸밈음]을 보유한 목표는 속도가 <b><color style='color:#f29e38'>24.0%</color></b> 증가한다, 최대 중첩수: <b><color style='color:#f29e38'>[]</color></b>스택. 동시에 공격 후 로빈이 추가로 가하는 물리 속성 추가 피해 배율이 <b><color style='color:#f29e38'>[]</color></b> 증가한다",
-            "Icon": "SkillIcon_1309_Rank1"
-        },
-        "v5": {
-            "Rank": 1,
-            "Name": "미소의 국가",
-            "Desc": "[협주] 상태일 때 모든 아군의 모든 속성 저항 관통이 <b><color style='color:#f29e38'>24.0%</color></b> 증가한다",
-            "Icon": "SkillIcon_1309_Rank1"
+            "Name": "In Reddened Chrysalis, I Once Rest",
+            "Desc": "When using the Enhanced Skill, ignores <b><color style='color:#f29e38'>15.0%</color></b> of the target's DEF. And the Enhanced Skill does not consume Skill Points.",
+            "Icon": "SkillIcon_1310_Rank1"
         }
     },
-    "130902": {
+    "131002": {
         "v1": {
             "Rank": 2,
-            "Name": "두 사람의 애프터눈 티",
-            "Desc": "특성의 치명타 피해 증가 효과가 추가로 <b><color style='color:#f29e38'>20.0%</color></b> 증가하고, 에너지 회복 효과가 추가로 <b><color style='color:#f29e38'>1.0</color></b>pt 증가한다",
-            "Icon": "SkillIcon_1309_Rank2"
-        },
-        "v2": {
-            "Rank": 2,
-            "Name": "두 사람의 애프터눈 티",
-            "Desc": "특성의 치명타 피해 증가 효과가 추가로 <b><color style='color:#f29e38'>20.0%</color></b> 증가하고, 에너지 회복 효과가 추가로 <b><color style='color:#f29e38'>1.0</color></b>pt 증가한다",
-            "Icon": "SkillIcon_1309_Rank2"
-        },
-        "v3": {
-            "Rank": 2,
-            "Name": "두 사람의 애프터눈 티",
-            "Desc": "특성의 치명타 피해 증가 효과가 추가로 <b><color style='color:#f29e38'>20.0%</color></b> 증가하고, 에너지 회복 효과가 추가로 <b><color style='color:#f29e38'>1.0</color></b>pt 증가한다",
-            "Icon": "SkillIcon_1309_Rank2"
-        },
-        "v4": {
-            "Rank": 2,
-            "Name": "두 사람의 애프터눈 티",
-            "Desc": "특성의 치명타 피해 증가 효과가 추가로 <b><color style='color:#f29e38'>16.0%</color></b> 증가하고, 에너지 회복 효과가 추가로 <b><color style='color:#f29e38'>1.0</color></b>pt 증가한다",
-            "Icon": "SkillIcon_1309_Rank2"
-        },
-        "v5": {
-            "Rank": 2,
-            "Name": "두 사람의 애프터눈 티",
-            "Desc": "[협주] 상태일 때 모든 아군의 속도가 <b><color style='color:#f29e38'>16.0%</color></b> 증가한다. 특성의 에너지 회복 효과가 추가로 <b><color style='color:#f29e38'>1.0</color></b> 증가한다",
-            "Icon": "SkillIcon_1309_Rank2"
+            "Name": "From Shattered Sky, I Free Fall",
+            "Desc": "When using the Enhanced Basic ATK or the Enhanced Skill in Complete Combustion state to defeat an enemy target or cause them to be Weakness Broken, SAM immediately gains 1 extra turn. This effect can trigger again after <b><color style='color:#f29e38'>1.0</color></b> turn(s).",
+            "Icon": "SkillIcon_1310_Rank2"
         }
     },
-    "130903": {
+    "131003": {
         "v1": {
             "Rank": 3,
-            "Name": "거꾸로 걸린 현",
-            "Desc": "전투 스킬 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 필살기 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>",
-            "Icon": "SkillIcon_1309_BP"
-        },
-        "v2": {
-            "Rank": 3,
-            "Name": "거꾸로 걸린 현",
-            "Desc": "전투 스킬 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 필살기 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>",
-            "Icon": "SkillIcon_1309_BP"
-        },
-        "v3": {
-            "Rank": 3,
-            "Name": "거꾸로 걸린 현",
-            "Desc": "전투 스킬 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 필살기 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>",
-            "Icon": "SkillIcon_1309_BP"
-        },
-        "v4": {
-            "Rank": 3,
-            "Name": "뒤집힌 현의 궁전",
-            "Desc": "전투 스킬 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 필살기 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>",
-            "Icon": "SkillIcon_1309_BP"
-        },
-        "v5": {
-            "Rank": 3,
-            "Name": "뒤집힌 현의 궁전",
-            "Desc": "전투 스킬 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 필살기 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>",
-            "Icon": "SkillIcon_1309_BP"
+            "Name": "Amidst Silenced Stars, I Deep Sleep",
+            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Icon": "SkillIcon_1310_BP"
         }
     },
-    "130904": {
+    "131004": {
         "v1": {
             "Rank": 4,
-            "Name": "빗방울의 열쇠",
-            "Desc": "필살기 발동 시 모든 아군의 제어류 디버프 상태를 해제하고, 모든 아군은 로빈이 [협주] 상태 동안의 효과 저항이<b><color style='color:#f29e38'>50.0%</color></b> 증가한다",
-            "Icon": "SkillIcon_1309_Rank4"
-        },
-        "v2": {
-            "Rank": 4,
-            "Name": "빗방울의 열쇠",
-            "Desc": "필살기 발동 시 모든 아군의 제어류 디버프 상태를 해제하고, 모든 아군은 로빈이 [협주] 상태 동안의 효과 저항이<b><color style='color:#f29e38'>50.0%</color></b> 증가한다",
-            "Icon": "SkillIcon_1309_Rank4"
-        },
-        "v3": {
-            "Rank": 4,
-            "Name": "빗방울의 열쇠",
-            "Desc": "필살기 발동 시 모든 아군의 제어류 디버프 상태를 해제하고, 모든 아군은 로빈이 [협주] 상태일 동안 효과 저항이<b><color style='color:#f29e38'>50.0%</color></b> 증가한다",
-            "Icon": "SkillIcon_1309_Rank4"
-        },
-        "v4": {
-            "Rank": 4,
-            "Name": "빗방울의 열쇠",
-            "Desc": "필살기 발동 시 모든 아군의 제어류 디버프 상태를 해제하고, 모든 아군은 로빈이 [협주] 상태일 동안 효과 저항이<b><color style='color:#f29e38'>50.0%</color></b> 증가한다",
-            "Icon": "SkillIcon_1309_Rank4"
-        },
-        "v5": {
-            "Rank": 4,
-            "Name": "빗방울의 열쇠",
-            "Desc": "필살기 발동 시 모든 아군의 제어류 디버프 상태를 해제하고, 모든 아군은 로빈이 [협주] 상태일 동안 효과 저항이<b><color style='color:#f29e38'>50.0%</color></b> 증가한다",
-            "Icon": "SkillIcon_1309_Rank4"
+            "Name": "Upon Lighted Firefly, I Soon Gaze",
+            "Desc": "While in Complete Combustion, SAM is immune to Crowd Control debuffs. This effect can only trigger <b><color style='color:#f29e38'>2.0</color></b> time(s) during each Complete Combustion.",
+            "Icon": "SkillIcon_1310_Rank4"
         }
     },
-    "130905": {
+    "131005": {
         "v1": {
             "Rank": 5,
-            "Name": "고독한 별의 눈물",
-            "Desc": "일반 공격 레벨+1, 최대 Lv.<b><color style='color:#f29e38'>10</color></b>. 특성 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>",
-            "Icon": "SkillIcon_1309_Normal"
-        },
-        "v2": {
-            "Rank": 5,
-            "Name": "고독한 별의 눈물",
-            "Desc": "일반 공격 레벨+1, 최대 Lv.<b><color style='color:#f29e38'>10</color></b>. 특성 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>",
-            "Icon": "SkillIcon_1309_Normal"
-        },
-        "v3": {
-            "Rank": 5,
-            "Name": "고독한 별의 눈물",
-            "Desc": "일반 공격 레벨+1, 최대 Lv.<b><color style='color:#f29e38'>10</color></b>. 특성 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>",
-            "Icon": "SkillIcon_1309_Normal"
-        },
-        "v4": {
-            "Rank": 5,
-            "Name": "고독한 별의 눈물",
-            "Desc": "일반 공격 레벨+1, 최대 Lv.<b><color style='color:#f29e38'>10</color></b>. 특성 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>",
-            "Icon": "SkillIcon_1309_Normal"
-        },
-        "v5": {
-            "Rank": 5,
-            "Name": "고독한 별의 눈물",
-            "Desc": "일반 공격 레벨+1, 최대 Lv.<b><color style='color:#f29e38'>10</color></b>. 특성 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>",
-            "Icon": "SkillIcon_1309_Normal"
+            "Name": "From Undreamt Night, I Thence Shine",
+            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Icon": "SkillIcon_1310_Ultra"
         }
     },
-    "130906": {
+    "131006": {
         "v1": {
             "Rank": 6,
-            "Name": "달 그늘의 자정",
-            "Desc": "로빈이 [협주] 상태일 때 모든 아군의 모든 속성 저항 관통이 <b><color style='color:#f29e38'>20.0%</color></b> 증가하고, 발동되는 첫 <b><color style='color:#f29e38'>6.0</color></b>회 추가 피해의 치명타 피해가 <b><color style='color:#f29e38'>200.0%</color></b> 증가한다. 필살기 발동 후 발동 횟수가 초기화된다",
-            "Icon": "SkillIcon_1309_Rank6"
-        },
-        "v2": {
-            "Rank": 6,
-            "Name": "달 그늘의 자정",
-            "Desc": "로빈이 [협주] 상태일 때 모든 아군의 모든 속성 저항 관통이 <b><color style='color:#f29e38'>20.0%</color></b> 증가하고, 발동되는 첫 <b><color style='color:#f29e38'>6.0</color></b>회 추가 피해의 치명타 피해가 <b><color style='color:#f29e38'>200.0%</color></b> 증가한다. 필살기 발동 후 발동 횟수가 초기화된다",
-            "Icon": "SkillIcon_1309_Rank6"
-        },
-        "v3": {
-            "Rank": 6,
-            "Name": "달이 숨은 자정",
-            "Desc": "로빈이 [협주] 상태일 때 모든 아군의 모든 속성 저항 관통이 <b><color style='color:#f29e38'>800.0%</color></b> 증가하고, 발동되는 첫 <b><color style='color:#f29e38'>4.5</color></b>회 추가 피해의 치명타 피해가 <b><color style='color:#f29e38'>[]</color></b> 증가한다. 필살기 발동 후 발동 횟수가 초기화된다",
-            "Icon": "SkillIcon_1309_Rank6"
-        },
-        "v4": {
-            "Rank": 6,
-            "Name": "달이 숨은 자정",
-            "Desc": "로빈이 [협주] 상태일 때 모든 아군의 모든 속성 저항 관통이 <b><color style='color:#f29e38'>800.0%</color></b> 증가하고, 발동되는 첫 <b><color style='color:#f29e38'>4.5</color></b>회 추가 피해의 치명타 피해가 <b><color style='color:#f29e38'>[]</color></b> 증가한다. 필살기 발동 후 발동 횟수가 초기화된다",
-            "Icon": "SkillIcon_1309_Rank6"
-        },
-        "v5": {
-            "Rank": 6,
-            "Name": "달이 숨은 자정",
-            "Desc": "[협주] 상태일 때 필살기로 가하는 물리 속성 추가 피해의 치명타 피해가 추가로 <b><color style='color:#f29e38'>450.0%</color></b> 증가한다. [달이 숨은 자정] 효과는 최대 <b><color style='color:#f29e38'>8.0</color></b>회 발동되며, 필살기를 발동할 때마다 발동 횟수가 초기화된다",
-            "Icon": "SkillIcon_1309_Rank6"
+            "Name": "In Finalized Morrow, I Full Bloom",
+            "Desc": "While in Complete Combustion, increases SAM's Fire RES PEN by <b><color style='color:#f29e38'>12.0%</color></b>. When using the Enhanced Basic ATK or Enhanced Skill, increases the Weakness Break efficiency by <b><color style='color:#f29e38'>50.0%</color></b>.",
+            "Icon": "SkillIcon_1310_Rank6"
         }
     },
-    "131501": {
+    "131401": {
         "v1": {
             "Rank": 1,
-            "Name": "먼지 속 고독한 별",
-            "Desc": "전투 시작 시 [우세 포켓] 1스택을 획득한다. 부트힐이 피해를 가할 시 적의 방어력을 <b><color style='color:#f29e38'>16.0%</color></b> 무시한다",
-            "Icon": "SkillIcon_1315_Rank1"
-        },
-        "v2": {
-            "Rank": 1,
-            "Name": "먼지 속 고독한 별",
-            "Desc": "전투 시작 시 [우세 포켓] 1스택을 획득한다. 부트힐이 피해를 가할 시 적의 방어력을 <b><color style='color:#f29e38'>16.0%</color></b> 무시한다",
-            "Icon": "SkillIcon_1315_Rank1"
-        },
-        "v3": {
-            "Rank": 1,
-            "Name": "황야의 론스타",
-            "Desc": "전투 시작 시 [포켓 어드벤티지] 1스택을 획득한다. 부트힐이 피해를 가할 시 적의 방어력을 <b><color style='color:#f29e38'>16.0%</color></b> 무시한다",
-            "Icon": "SkillIcon_1315_Rank1"
-        },
-        "v4": {
-            "Rank": 1,
-            "Name": "황야의 론스타",
-            "Desc": "전투 시작 시 [포켓 어드벤티지] 1스택을 획득한다. 부트힐이 피해를 가할 시 적의 방어력을 <b><color style='color:#f29e38'>16.0%</color></b> 무시한다",
-            "Icon": "SkillIcon_1315_Rank1"
-        },
-        "v5": {
-            "Rank": 1,
-            "Name": "황야의 론스타",
-            "Desc": "전투 시작 시 [포켓 어드벤티지] 1스택을 획득한다. 부트힐이 피해를 가할 시 적의 방어력을 <b><color style='color:#f29e38'>16.0%</color></b> 무시한다",
-            "Icon": "SkillIcon_1315_Rank1"
+            "Name": "Altruism? Nevertheless Tradable",
+            "Desc": "The follow-up attack DMG from Jade's Talent increases by <b><color style='color:#f29e38'>20.0%</color></b>. Every time Jade gets Charged, she additionally gains <b><color style='color:#f29e38'>1.0</color></b> point(s) of Charge.",
+            "Icon": "SkillIcon_1314_Rank1"
         }
     },
-    "131502": {
+    "131402": {
         "v1": {
             "Rank": 2,
-            "Name": "마일스톤 상인",
-            "Desc": "특성을 발동하여 [우세 포켓] 획득 시, 전투 스킬 포인트를 <b><color style='color:#f29e38'>1.0</color></b>개 회복하고 격파 특수효과가 <b><color style='color:#f29e38'>30.0%</color></b> 증가한다, 지속 시간: <b><color style='color:#f29e38'>2.0</color></b>턴. 해당 효과는 초과한 [우세 포켓]을 획득할 때도 발동된다",
-            "Icon": "SkillIcon_1315_Rank2"
-        },
-        "v2": {
-            "Rank": 2,
-            "Name": "마일스톤 상인",
-            "Desc": "특성을 발동하여 [우세 포켓] 획득 시, 전투 스킬 포인트를 <b><color style='color:#f29e38'>1.0</color></b>개 회복하고 격파 특수효과가 <b><color style='color:#f29e38'>30.0%</color></b> 증가한다, 지속 시간: <b><color style='color:#f29e38'>2.0</color></b>턴. 해당 효과는 초과한 [우세 포켓]을 획득할 때도 발동된다",
-            "Icon": "SkillIcon_1315_Rank2"
-        },
-        "v3": {
-            "Rank": 2,
-            "Name": "마일스톤 딜러",
-            "Desc": "특성을 발동하여 [포켓 어드벤티지] 획득 시, 전투 스킬 포인트를 <b><color style='color:#f29e38'>1.0</color></b>개 회복하고 격파 특수효과가 <b><color style='color:#f29e38'>30.0%</color></b> 증가한다, 지속 시간: <b><color style='color:#f29e38'>2.0</color></b>턴. 해당 효과는 초과한 [포켓 어드벤티지]를 획득할 때도 발동된다",
-            "Icon": "SkillIcon_1315_Rank2"
-        },
-        "v4": {
-            "Rank": 2,
-            "Name": "마일스톤 딜러",
-            "Desc": "",
-            "Icon": "SkillIcon_1315_Rank2"
-        },
-        "v5": {
-            "Rank": 2,
-            "Name": "마일스톤 딜러",
-            "Desc": "[목숨 건 대치] 상태에서 [포켓 어드벤티지] 획득 시, 전투 스킬 포인트를 <b><color style='color:#f29e38'>1.0</color></b>개 회복하고 격파 특수효과가 <b><color style='color:#f29e38'>30.0%</color></b> 증가한다. 지속 시간: <b><color style='color:#f29e38'>2.0</color></b>턴. 해당 효과는 1턴 내에 중복 발동할 수 없으며, [포켓 어드벤티지]를 초과해 획득할 때도 발동된다",
-            "Icon": "SkillIcon_1315_Rank2"
+            "Name": "Morality? Herein Authenticated",
+            "Desc": "When there are <b><color style='color:#f29e38'>15.0</color></b> stacks of Pawned Asset, Jade's CRIT Rate increases by <b><color style='color:#f29e38'>18.0%</color></b>.",
+            "Icon": "SkillIcon_1314_Rank2"
         }
     },
-    "131503": {
+    "131403": {
         "v1": {
             "Rank": 3,
-            "Name": "대리석 과수원의 파수꾼",
-            "Desc": "필살기 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 일반 공격 레벨+1, 최대 Lv.<b><color style='color:#f29e38'>10</color></b>",
-            "Icon": "SkillIcon_1315_Ultra"
-        },
-        "v2": {
-            "Rank": 3,
-            "Name": "대리석 과수원의 파수꾼",
-            "Desc": "필살기 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 일반 공격 레벨+1, 최대 Lv.<b><color style='color:#f29e38'>10</color></b>",
-            "Icon": "SkillIcon_1315_Ultra"
-        },
-        "v3": {
-            "Rank": 3,
-            "Name": "대리석 과수원의 파수꾼",
-            "Desc": "필살기 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 일반 공격 레벨+1, 최대 Lv.<b><color style='color:#f29e38'>10</color></b>",
-            "Icon": "SkillIcon_1315_Ultra"
-        },
-        "v4": {
-            "Rank": 3,
-            "Name": "대리석 과수원의 파수꾼",
-            "Desc": "필살기 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 일반 공격 레벨+1, 최대 Lv.<b><color style='color:#f29e38'>10</color></b>",
-            "Icon": "SkillIcon_1315_Ultra"
-        },
-        "v5": {
-            "Rank": 3,
-            "Name": "대리석 과수원의 파수꾼",
-            "Desc": "필살기 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 일반 공격 레벨+1, 최대 Lv.<b><color style='color:#f29e38'>10</color></b>",
-            "Icon": "SkillIcon_1315_Ultra"
+            "Name": "Honesty? Soon Mortgaged",
+            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Icon": "SkillIcon_1314_BP"
         }
     },
-    "131504": {
+    "131404": {
         "v1": {
             "Rank": 4,
-            "Name": "냉육 셰프",
-            "Desc": "[절명의 대치] 상태의 적이 부트힐의 피격 시 받는 피해가 추가로 <b><color style='color:#f29e38'>12.0%</color></b> 증가한다. 부트힐이 [절명의 대치] 상태의 적에게 피격 시 받는 피해 증가 효과가 <b><color style='color:#f29e38'>12.0%</color></b> 감소한다",
-            "Icon": "SkillIcon_1315_Rank4"
-        },
-        "v2": {
-            "Rank": 4,
-            "Name": "냉육 셰프",
-            "Desc": "[절명의 대치] 상태의 적이 부트힐의 피격 시 받는 피해가 추가로 <b><color style='color:#f29e38'>12.0%</color></b> 증가한다. 부트힐이 [절명의 대치] 상태의 적에게 피격 시 받는 피해 증가 효과가 <b><color style='color:#f29e38'>12.0%</color></b> 감소한다",
-            "Icon": "SkillIcon_1315_Rank4"
-        },
-        "v3": {
-            "Rank": 4,
-            "Name": "냉육 주방장",
-            "Desc": "[목숨 건 대치] 상태의 적이 부트힐에게 피격 시 받는 피해가 추가로 <b><color style='color:#f29e38'>12.0%</color></b> 증가한다. 부트힐이 [목숨 건 대치] 상태의 적에게 피격 시 받는 피해 증가 효과가 <b><color style='color:#f29e38'>12.0%</color></b> 감소한다",
-            "Icon": "SkillIcon_1315_Rank4"
-        },
-        "v4": {
-            "Rank": 4,
-            "Name": "냉육 주방장",
-            "Desc": "[목숨 건 대치] 상태의 적이 부트힐에게 피격 시 받는 피해가 추가로 <b><color style='color:#f29e38'>12.0%</color></b> 증가한다. 부트힐이 [목숨 건 대치] 상태의 적에게 피격 시 받는 피해 증가 효과가 <b><color style='color:#f29e38'>12.0%</color></b> 감소한다",
-            "Icon": "SkillIcon_1315_Rank4"
-        },
-        "v5": {
-            "Rank": 4,
-            "Name": "냉육 주방장",
-            "Desc": "[목숨 건 대치] 상태의 적이 부트힐에게 피격 시 받는 피해가 추가로 <b><color style='color:#f29e38'>12.0%</color></b> 증가한다. 부트힐이 [목숨 건 대치] 상태의 적에게 피격 시 받는 피해 증가 효과가 <b><color style='color:#f29e38'>12.0%</color></b> 감소한다",
-            "Icon": "SkillIcon_1315_Rank4"
+            "Name": "Sincerity? Put Option Only",
+            "Desc": "When using Ultimate, the DMG Jade deals ignores <b><color style='color:#f29e38'>12.0%</color></b> of enemy targets' DEF, lasting for <b><color style='color:#f29e38'>3.0</color></b> turn(s).",
+            "Icon": "SkillIcon_1314_Rank4"
         }
     },
-    "131505": {
+    "131405": {
         "v1": {
             "Rank": 5,
-            "Name": "그루터기 연설가",
-            "Desc": "전투 스킬 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 특성 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>",
-            "Icon": "SkillIcon_1315_BP"
-        },
-        "v2": {
-            "Rank": 5,
-            "Name": "그루터기 연설가",
-            "Desc": "전투 스킬 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 특성 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>",
-            "Icon": "SkillIcon_1315_BP"
-        },
-        "v3": {
-            "Rank": 5,
-            "Name": "그루터기 연설가",
-            "Desc": "전투 스킬 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 특성 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>",
-            "Icon": "SkillIcon_1315_BP"
-        },
-        "v4": {
-            "Rank": 5,
-            "Name": "그루터기 연설가",
-            "Desc": "전투 스킬 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 특성 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>",
-            "Icon": "SkillIcon_1315_BP"
-        },
-        "v5": {
-            "Rank": 5,
-            "Name": "그루터기 연설가",
-            "Desc": "전투 스킬 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 특성 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>",
-            "Icon": "SkillIcon_1315_BP"
+            "Name": "Hope? Hitherto Forfeited",
+            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Icon": "SkillIcon_1314_Ultra"
         }
     },
-    "131506": {
+    "131406": {
         "v1": {
             "Rank": 6,
-            "Name": "쇠창살 여관의 라쿤",
-            "Desc": "특성을 발동하여 격파 피해를 가할 시, 목표에게 추가로 기존 피해 배율의 <b><color style='color:#f29e38'>35.0%</color></b>만큼 격파 피해를 가하고, 인접한 목표에게 추가로 기존 피해 배율의 <b><color style='color:#f29e38'>65.0%</color></b>만큼 격파 피해를 가한다",
-            "Icon": "SkillIcon_1315_Rank6"
-        },
-        "v2": {
-            "Rank": 6,
-            "Name": "쇠창살 여관의 라쿤",
-            "Desc": "특성을 발동하여 격파 피해를 가할 시, 목표에게 추가로 기존 피해 배율의 <b><color style='color:#f29e38'>35.0%</color></b>만큼 격파 피해를 가하고, 인접한 목표에게 추가로 기존 피해 배율의 <b><color style='color:#f29e38'>65.0%</color></b>만큼 격파 피해를 가한다",
-            "Icon": "SkillIcon_1315_Rank6"
-        },
-        "v3": {
-            "Rank": 6,
-            "Name": "쇠창살 여관의 라쿤",
-            "Desc": "특성을 발동하여 격파 피해를 가할 시, 목표에게 추가로 기존 피해 배율의 <b><color style='color:#f29e38'>40.0%</color></b>만큼 격파 피해를 가하고, 인접한 목표에게 추가로 기존 피해 배율의 <b><color style='color:#f29e38'>70.0%</color></b>만큼 격파 피해를 가한다",
-            "Icon": "SkillIcon_1315_Rank6"
-        },
-        "v4": {
-            "Rank": 6,
-            "Name": "쇠창살 여관의 라쿤",
-            "Desc": "특성을 발동하여 격파 피해를 가할 시, 목표에게 추가로 기존 피해 배율의 <b><color style='color:#f29e38'>40.0%</color></b>만큼 격파 피해를 가하고, 인접한 목표에게 추가로 기존 피해 배율의 <b><color style='color:#f29e38'>70.0%</color></b>만큼 격파 피해를 가한다",
-            "Icon": "SkillIcon_1315_Rank6"
-        },
-        "v5": {
-            "Rank": 6,
-            "Name": "쇠창살 여관의 라쿤",
-            "Desc": "특성을 발동하여 격파 피해를 가할 시, 목표에게 추가로 기존 피해 배율의 <b><color style='color:#f29e38'>40.0%</color></b>만큼 격파 피해를 가하고, 인접한 목표에게 추가로 기존 피해 배율의 <b><color style='color:#f29e38'>70.0%</color></b>만큼 격파 피해를 가한다",
-            "Icon": "SkillIcon_1315_Rank6"
-        }
-    },
-    "800501": {
-        "v1": {
-            "Rank": 1,
-            "Name": "최고의 관객석",
-            "Desc": "처음으로 전투 스킬을 발동한 후 즉시 전투 스킬 포인트를 <b><color style='color:#f29e38'>1.0</color></b>pt 회복한다",
-            "Icon": "SkillIcon_8005_Rank1"
-        },
-        "v2": {
-            "Rank": 1,
-            "Name": "최고의 관객석",
-            "Desc": "처음으로 전투 스킬을 발동한 후 즉시 전투 스킬 포인트를 <b><color style='color:#f29e38'>1.0</color></b>pt 회복한다",
-            "Icon": "SkillIcon_8005_Rank1"
-        },
-        "v3": {
-            "Rank": 1,
-            "Name": "최고의 관중석",
-            "Desc": "처음으로 전투 스킬을 발동한 후 즉시 전투 스킬 포인트를 <b><color style='color:#f29e38'>1.0</color></b>pt 회복한다",
-            "Icon": "SkillIcon_8005_Rank1"
-        },
-        "v4": {
-            "Rank": 1,
-            "Name": "최고의 관중석",
-            "Desc": "처음으로 전투 스킬을 발동한 후 즉시 전투 스킬 포인트를 <b><color style='color:#f29e38'>1.0</color></b>pt 회복한다",
-            "Icon": "SkillIcon_8005_Rank1"
-        },
-        "v5": {
-            "Rank": 1,
-            "Name": "최고의 관중석",
-            "Desc": "처음으로 전투 스킬을 발동한 후 즉시 전투 스킬 포인트를 <b><color style='color:#f29e38'>1.0</color></b>pt 회복한다",
-            "Icon": "SkillIcon_8005_Rank1"
-        }
-    },
-    "800502": {
-        "v1": {
-            "Rank": 2,
-            "Name": "탈옥의 무지개 스텝",
-            "Desc": "전투 시작 시 개척자의 에너지 회복효율이 <b><color style='color:#f29e38'>25.0%</color></b> 증가한다. 지속 시간: <b><color style='color:#f29e38'>3.0</color></b>턴",
-            "Icon": "SkillIcon_8005_Rank2"
-        },
-        "v2": {
-            "Rank": 2,
-            "Name": "탈옥의 무지개 스텝",
-            "Desc": "전투 시작 시 개척자의 에너지 회복효율이 <b><color style='color:#f29e38'>25.0%</color></b> 증가한다. 지속 시간: <b><color style='color:#f29e38'>3.0</color></b>턴",
-            "Icon": "SkillIcon_8005_Rank2"
-        },
-        "v3": {
-            "Rank": 2,
-            "Name": "탈옥의 레인보우 스텝",
-            "Desc": "전투 시작 시 개척자의 에너지 회복효율이 <b><color style='color:#f29e38'>25.0%</color></b> 증가한다. 지속 시간: <b><color style='color:#f29e38'>3.0</color></b>턴",
-            "Icon": "SkillIcon_8005_Rank2"
-        },
-        "v4": {
-            "Rank": 2,
-            "Name": "탈옥의 레인보우 스텝",
-            "Desc": "전투 시작 시 개척자의 에너지 회복효율이 <b><color style='color:#f29e38'>25.0%</color></b> 증가한다. 지속 시간: <b><color style='color:#f29e38'>3.0</color></b>턴",
-            "Icon": "SkillIcon_8005_Rank2"
-        },
-        "v5": {
-            "Rank": 2,
-            "Name": "탈옥의 레인보우 스텝",
-            "Desc": "전투 시작 시 개척자의 에너지 회복효율이 <b><color style='color:#f29e38'>25.0%</color></b> 증가한다. 지속 시간: <b><color style='color:#f29e38'>3.0</color></b>턴",
-            "Icon": "SkillIcon_8005_Rank2"
-        }
-    },
-    "800503": {
-        "v1": {
-            "Rank": 3,
-            "Name": "쉼표 요양원",
-            "Desc": "전투 스킬 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 특성 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>",
-            "Icon": "SkillIcon_8005_BP"
-        },
-        "v2": {
-            "Rank": 3,
-            "Name": "쉼표 요양원",
-            "Desc": "전투 스킬 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 특성 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>",
-            "Icon": "SkillIcon_8005_BP"
-        },
-        "v3": {
-            "Rank": 3,
-            "Name": "쉼표의 요양원",
-            "Desc": "전투 스킬 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 특성 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>",
-            "Icon": "SkillIcon_8005_BP"
-        },
-        "v4": {
-            "Rank": 3,
-            "Name": "쉼표의 요양원",
-            "Desc": "전투 스킬 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 특성 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>",
-            "Icon": "SkillIcon_8005_BP"
-        },
-        "v5": {
-            "Rank": 3,
-            "Name": "쉼표의 요양원",
-            "Desc": "전투 스킬 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 특성 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>",
-            "Icon": "SkillIcon_8005_BP"
-        }
-    },
-    "800504": {
-        "v1": {
-            "Rank": 4,
-            "Name": "비둘기를 감춘 모자",
-            "Desc": "자신 이외의 동료의 격파 특수효과가 증가하고, 증가 수치는 개척자 격파 특수효과 <b><color style='color:#f29e38'>15.0%</color></b>+<b><color style='color:#f29e38'>30.0%</color></b>이다",
-            "Icon": "SkillIcon_8005_Rank4"
-        },
-        "v2": {
-            "Rank": 4,
-            "Name": "비둘기를 감춘 모자",
-            "Desc": "자신 이외의 동료의 격파 특수효과가 증가시킨다. 증가 수치는 개척자 격파 특수효과 <b><color style='color:#f29e38'>15.0%</color></b>+<b><color style='color:#f29e38'>30.0%</color></b>만큼이다",
-            "Icon": "SkillIcon_8005_Rank4"
-        },
-        "v3": {
-            "Rank": 4,
-            "Name": "비둘기를 감춘 모자",
-            "Desc": "자신 이외의 동료의 격파 특수효과가 증가시킨다. 증가 수치는 개척자 격파 특수효과 <b><color style='color:#f29e38'>15.0%</color></b>+<b><color style='color:#f29e38'>[]</color></b>만큼이다",
-            "Icon": "SkillIcon_8005_Rank4"
-        },
-        "v4": {
-            "Rank": 4,
-            "Name": "비둘기를 감춘 모자",
-            "Desc": "자신 이외의 동료의 격파 특수효과가 증가시킨다. 증가 수치는 개척자 격파 특수효과 <b><color style='color:#f29e38'>15.0%</color></b>+<b><color style='color:#f29e38'>[]</color></b>만큼이다",
-            "Icon": "SkillIcon_8005_Rank4"
-        },
-        "v5": {
-            "Rank": 4,
-            "Name": "비둘기를 감춘 모자",
-            "Desc": "개척자가 필드에 있을 시, 자신을 제외한 동료의 격파 특수효과를 개척자의 격파 특수효과의 <b><color style='color:#f29e38'>15.0%</color></b>만큼 증가시킨다",
-            "Icon": "SkillIcon_8005_Rank4"
-        }
-    },
-    "800505": {
-        "v1": {
-            "Rank": 5,
-            "Name": "오래된 리듬을 간직한 시",
-            "Desc": "필살기 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 일반 공격 레벨+1, 최대 Lv.<b><color style='color:#f29e38'>10</color></b>",
-            "Icon": "SkillIcon_8005_Ultra"
-        },
-        "v2": {
-            "Rank": 5,
-            "Name": "오래된 리듬을 간직한 시",
-            "Desc": "필살기 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 일반 공격 레벨+1, 최대 Lv.<b><color style='color:#f29e38'>10</color></b>",
-            "Icon": "SkillIcon_8005_Ultra"
-        },
-        "v3": {
-            "Rank": 5,
-            "Name": "오래된 리듬을 간직한 시",
-            "Desc": "필살기 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 일반 공격 레벨+1, 최대 Lv.<b><color style='color:#f29e38'>10</color></b>",
-            "Icon": "SkillIcon_8005_Ultra"
-        },
-        "v4": {
-            "Rank": 5,
-            "Name": "오래된 리듬을 간직한 시",
-            "Desc": "필살기 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 일반 공격 레벨+1, 최대 Lv.<b><color style='color:#f29e38'>10</color></b>",
-            "Icon": "SkillIcon_8005_Ultra"
-        },
-        "v5": {
-            "Rank": 5,
-            "Name": "오래된 리듬을 간직한 시",
-            "Desc": "필살기 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 일반 공격 레벨+1, 최대 Lv.<b><color style='color:#f29e38'>10</color></b>",
-            "Icon": "SkillIcon_8005_Ultra"
-        }
-    },
-    "800506": {
-        "v1": {
-            "Rank": 6,
-            "Name": "내일은 스포트라이트 속에서 휴식을",
-            "Desc": "전투 스킬의 추가 피해 횟수가 <b><color style='color:#f29e38'>2.0</color></b>회 증가한다",
-            "Icon": "SkillIcon_8005_Rank6"
-        },
-        "v2": {
-            "Rank": 6,
-            "Name": "내일은 스포트라이트 속에서 휴식을",
-            "Desc": "전투 스킬의 추가 피해 횟수가 <b><color style='color:#f29e38'>2.0</color></b>회 증가한다",
-            "Icon": "SkillIcon_8005_Rank6"
-        },
-        "v3": {
-            "Rank": 6,
-            "Name": "내일은 스포트라이트 속에서 휴식을",
-            "Desc": "전투 스킬의 추가 피해 횟수가 <b><color style='color:#f29e38'>2.0</color></b>회 증가한다",
-            "Icon": "SkillIcon_8005_Rank6"
-        },
-        "v4": {
-            "Rank": 6,
-            "Name": "내일은 스포트라이트 아래서 휴식을",
-            "Desc": "전투 스킬의 추가 피해 횟수가 <b><color style='color:#f29e38'>2.0</color></b>회 증가한다",
-            "Icon": "SkillIcon_8005_Rank6"
-        },
-        "v5": {
-            "Rank": 6,
-            "Name": "내일은 스포트라이트 아래서 휴식을",
-            "Desc": "전투 스킬의 추가 피해 횟수가 <b><color style='color:#f29e38'>2.0</color></b>회 증가한다",
-            "Icon": "SkillIcon_8005_Rank6"
-        }
-    },
-    "800601": {
-        "v1": {
-            "Rank": 1,
-            "Name": "최고의 관객석",
-            "Desc": "처음으로 전투 스킬을 발동한 후 즉시 전투 스킬 포인트를 <b><color style='color:#f29e38'>1.0</color></b>pt 회복한다",
-            "Icon": "SkillIcon_8005_Rank1"
-        },
-        "v2": {
-            "Rank": 1,
-            "Name": "최고의 관객석",
-            "Desc": "처음으로 전투 스킬을 발동한 후 즉시 전투 스킬 포인트를 <b><color style='color:#f29e38'>1.0</color></b>pt 회복한다",
-            "Icon": "SkillIcon_8005_Rank1"
-        },
-        "v3": {
-            "Rank": 1,
-            "Name": "최고의 관중석",
-            "Desc": "처음으로 전투 스킬을 발동한 후 즉시 전투 스킬 포인트를 <b><color style='color:#f29e38'>1.0</color></b>pt 회복한다",
-            "Icon": "SkillIcon_8005_Rank1"
-        },
-        "v4": {
-            "Rank": 1,
-            "Name": "최고의 관중석",
-            "Desc": "처음으로 전투 스킬을 발동한 후 즉시 전투 스킬 포인트를 <b><color style='color:#f29e38'>1.0</color></b>pt 회복한다",
-            "Icon": "SkillIcon_8005_Rank1"
-        },
-        "v5": {
-            "Rank": 1,
-            "Name": "최고의 관중석",
-            "Desc": "처음으로 전투 스킬을 발동한 후 즉시 전투 스킬 포인트를 <b><color style='color:#f29e38'>1.0</color></b>pt 회복한다",
-            "Icon": "SkillIcon_8005_Rank1"
-        }
-    },
-    "800602": {
-        "v1": {
-            "Rank": 2,
-            "Name": "탈옥의 무지개 스텝",
-            "Desc": "전투 시작 시 개척자의 에너지 회복효율이 <b><color style='color:#f29e38'>25.0%</color></b> 증가한다. 지속 시간: <b><color style='color:#f29e38'>3.0</color></b>턴",
-            "Icon": "SkillIcon_8005_Rank2"
-        },
-        "v2": {
-            "Rank": 2,
-            "Name": "탈옥의 무지개 스텝",
-            "Desc": "전투 시작 시 개척자의 에너지 회복효율이 <b><color style='color:#f29e38'>25.0%</color></b> 증가한다. 지속 시간: <b><color style='color:#f29e38'>3.0</color></b>턴",
-            "Icon": "SkillIcon_8005_Rank2"
-        },
-        "v3": {
-            "Rank": 2,
-            "Name": "탈옥의 레인보우 스텝",
-            "Desc": "전투 시작 시 개척자의 에너지 회복효율이 <b><color style='color:#f29e38'>25.0%</color></b> 증가한다. 지속 시간: <b><color style='color:#f29e38'>3.0</color></b>턴",
-            "Icon": "SkillIcon_8005_Rank2"
-        },
-        "v4": {
-            "Rank": 2,
-            "Name": "탈옥의 레인보우 스텝",
-            "Desc": "전투 시작 시 개척자의 에너지 회복효율이 <b><color style='color:#f29e38'>25.0%</color></b> 증가한다. 지속 시간: <b><color style='color:#f29e38'>3.0</color></b>턴",
-            "Icon": "SkillIcon_8005_Rank2"
-        },
-        "v5": {
-            "Rank": 2,
-            "Name": "탈옥의 레인보우 스텝",
-            "Desc": "전투 시작 시 개척자의 에너지 회복효율이 <b><color style='color:#f29e38'>25.0%</color></b> 증가한다. 지속 시간: <b><color style='color:#f29e38'>3.0</color></b>턴",
-            "Icon": "SkillIcon_8005_Rank2"
-        }
-    },
-    "800603": {
-        "v1": {
-            "Rank": 3,
-            "Name": "쉼표 요양원",
-            "Desc": "전투 스킬 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 특성 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>",
-            "Icon": "SkillIcon_8005_BP"
-        },
-        "v2": {
-            "Rank": 3,
-            "Name": "쉼표 요양원",
-            "Desc": "전투 스킬 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 특성 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>",
-            "Icon": "SkillIcon_8005_BP"
-        },
-        "v3": {
-            "Rank": 3,
-            "Name": "쉼표의 요양원",
-            "Desc": "전투 스킬 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 특성 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>",
-            "Icon": "SkillIcon_8005_BP"
-        },
-        "v4": {
-            "Rank": 3,
-            "Name": "쉼표의 요양원",
-            "Desc": "전투 스킬 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 특성 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>",
-            "Icon": "SkillIcon_8005_BP"
-        },
-        "v5": {
-            "Rank": 3,
-            "Name": "쉼표의 요양원",
-            "Desc": "전투 스킬 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 특성 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>",
-            "Icon": "SkillIcon_8005_BP"
-        }
-    },
-    "800604": {
-        "v1": {
-            "Rank": 4,
-            "Name": "비둘기를 감춘 모자",
-            "Desc": "자신 이외의 동료의 격파 특수효과가 증가하고, 증가 수치는 개척자 격파 특수효과 <b><color style='color:#f29e38'>15.0%</color></b>+<b><color style='color:#f29e38'>30.0%</color></b>이다",
-            "Icon": "SkillIcon_8005_Rank4"
-        },
-        "v2": {
-            "Rank": 4,
-            "Name": "비둘기를 감춘 모자",
-            "Desc": "자신 이외의 동료의 격파 특수효과가 증가시킨다. 증가 수치는 개척자 격파 특수효과 <b><color style='color:#f29e38'>15.0%</color></b>+<b><color style='color:#f29e38'>30.0%</color></b>만큼이다",
-            "Icon": "SkillIcon_8005_Rank4"
-        },
-        "v3": {
-            "Rank": 4,
-            "Name": "비둘기를 감춘 모자",
-            "Desc": "자신 이외의 동료의 격파 특수효과가 증가시킨다. 증가 수치는 개척자 격파 특수효과 <b><color style='color:#f29e38'>15.0%</color></b>+<b><color style='color:#f29e38'>[]</color></b>만큼이다",
-            "Icon": "SkillIcon_8005_Rank4"
-        },
-        "v4": {
-            "Rank": 4,
-            "Name": "비둘기를 감춘 모자",
-            "Desc": "자신 이외의 동료의 격파 특수효과가 증가시킨다. 증가 수치는 개척자 격파 특수효과 <b><color style='color:#f29e38'>15.0%</color></b>+<b><color style='color:#f29e38'>[]</color></b>만큼이다",
-            "Icon": "SkillIcon_8005_Rank4"
-        },
-        "v5": {
-            "Rank": 4,
-            "Name": "비둘기를 감춘 모자",
-            "Desc": "개척자가 필드에 있을 시, 자신을 제외한 동료의 격파 특수효과를 개척자의 격파 특수효과의 <b><color style='color:#f29e38'>15.0%</color></b>만큼 증가시킨다",
-            "Icon": "SkillIcon_8005_Rank4"
-        }
-    },
-    "800605": {
-        "v1": {
-            "Rank": 5,
-            "Name": "오래된 리듬을 간직한 시",
-            "Desc": "필살기 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 일반 공격 레벨+1, 최대 Lv.<b><color style='color:#f29e38'>10</color></b>",
-            "Icon": "SkillIcon_8005_Ultra"
-        },
-        "v2": {
-            "Rank": 5,
-            "Name": "오래된 리듬을 간직한 시",
-            "Desc": "필살기 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 일반 공격 레벨+1, 최대 Lv.<b><color style='color:#f29e38'>10</color></b>",
-            "Icon": "SkillIcon_8005_Ultra"
-        },
-        "v3": {
-            "Rank": 5,
-            "Name": "오래된 리듬을 간직한 시",
-            "Desc": "필살기 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 일반 공격 레벨+1, 최대 Lv.<b><color style='color:#f29e38'>10</color></b>",
-            "Icon": "SkillIcon_8005_Ultra"
-        },
-        "v4": {
-            "Rank": 5,
-            "Name": "오래된 리듬을 간직한 시",
-            "Desc": "필살기 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 일반 공격 레벨+1, 최대 Lv.<b><color style='color:#f29e38'>10</color></b>",
-            "Icon": "SkillIcon_8005_Ultra"
-        },
-        "v5": {
-            "Rank": 5,
-            "Name": "오래된 리듬을 간직한 시",
-            "Desc": "필살기 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 일반 공격 레벨+1, 최대 Lv.<b><color style='color:#f29e38'>10</color></b>",
-            "Icon": "SkillIcon_8005_Ultra"
-        }
-    },
-    "800606": {
-        "v1": {
-            "Rank": 6,
-            "Name": "내일은 스포트라이트 속에서 휴식을",
-            "Desc": "전투 스킬의 추가 피해 횟수가 <b><color style='color:#f29e38'>2.0</color></b>회 증가한다",
-            "Icon": "SkillIcon_8005_Rank6"
-        },
-        "v2": {
-            "Rank": 6,
-            "Name": "내일은 스포트라이트 속에서 휴식을",
-            "Desc": "전투 스킬의 추가 피해 횟수가 <b><color style='color:#f29e38'>2.0</color></b>회 증가한다",
-            "Icon": "SkillIcon_8005_Rank6"
-        },
-        "v3": {
-            "Rank": 6,
-            "Name": "내일은 스포트라이트 속에서 휴식을",
-            "Desc": "전투 스킬의 추가 피해 횟수가 <b><color style='color:#f29e38'>2.0</color></b>회 증가한다",
-            "Icon": "SkillIcon_8005_Rank6"
-        },
-        "v4": {
-            "Rank": 6,
-            "Name": "내일은 스포트라이트 아래서 휴식을",
-            "Desc": "전투 스킬의 추가 피해 횟수가 <b><color style='color:#f29e38'>2.0</color></b>회 증가한다",
-            "Icon": "SkillIcon_8005_Rank6"
-        },
-        "v5": {
-            "Rank": 6,
-            "Name": "내일은 스포트라이트 아래서 휴식을",
-            "Desc": "전투 스킬의 추가 피해 횟수가 <b><color style='color:#f29e38'>2.0</color></b>회 증가한다",
-            "Icon": "SkillIcon_8005_Rank6"
+            "Name": "Equity? Pending Sponsorship",
+            "Desc": "When there are Debt Collector allies on the field, Jade's Quantum RES PEN increases by <b><color style='color:#f29e38'>20.0%</color></b>, and Jade gains the Debt Collector state.",
+            "Icon": "SkillIcon_1314_Rank6"
         }
     }
 }
 
 var _story = {
-    "1309": [],
-    "1315": [],
-    "8005": [
-        {
-            "_id": 11,
-            "Story": "스텔라론이 가져온 위기를 해결하기 위해, {F#소녀}{M#소년} {NICKNAME}은(는) 은하열차와의 동행을 선택한다"
-        },
-        {
-            "_id": 12,
-            "Story": "기억나는 게 많지 않다.<br>당신은 이곳에서도 온 것도, 다른 곳에서 온 것도 아니다. 당신은 아무데도 가고 싶지 않다——<br>그때 흐릿한 목소리가 귓가에 들려온다. 그 가련하면서도 사랑스러운 설득, 긴가민가한 재촉……<br>씨가 뿌리내린다. 눈을 떠보니 목소리의 주인은 이미 사리지고 없다<br><br>하지만 목소리는 점점 뚜렷해진다.<br>느긋한 보살핌, 차분한 충고, 의연한 끈기, 친절한 안내……<br>당신은 비단실이 내일을 엮는 것을 본다<br><br>거대한 야수가 한없이 추락한다.<br>금빛 눈동자가 어둠속에서 반짝이고, 당신도 더이상 과거에 버려지지 않는다.<br>당신도 기나긴 여정을 개척할 것이고, 당신이 지나온 가시덤불은 길이 되었다<br><br>열차의 출발 경적은 당신이 다가올 미래로 향하길 원한다<br>——당신 자신의 의지로"
-        },
-        {
-            "_id": 13,
-            "Story": "당신은 「보존의 도시」에 당도한다.<br>눈보라 뒤 바람은 칼날 같지만 불씨는 살아있다.<br>먼 곳에서는 듣지 않을 것이다. 대지는 똑같이 흔들리고, 울부짖는 사람들만 바람을 맞으며 올라간다<br><br>외적과 한파, 균혈 후 보루가 썩어 문드러지기 시작한다.<br>당신은 도움의 손길을 내밀지만 버려진다.<br>예전에 당신을 무시하고 오해하는 사람들이 있었지만, 당신은 그들 곁에서 길을 찾아주었다.<br>더 많은 사람이 당신을 염려하고 걱정한다. 그들은 고통에 직면해 고뇌하는 사람을 위해 치료법을 찾는다.<br>결국 그들은 당신 곁으로 온다<br><br>한파 속에서 당신은 화염 덩어리처럼 이 세계의 영혼을 보존한다<br>——밤낮으로 자신을 불태울지라도"
-        }
-    ],
-    "8006": [
-        {
-            "_id": 11,
-            "Story": "스텔라론이 가져온 위기를 해결하기 위해, {F#소녀}{M#소년} {NICKNAME}은(는) 은하열차와의 동행을 선택한다"
-        },
-        {
-            "_id": 12,
-            "Story": "기억나는 게 많지 않다.<br>당신은 이곳에서도 온 것도, 다른 곳에서 온 것도 아니다. 당신은 아무데도 가고 싶지 않다——<br>그때 흐릿한 목소리가 귓가에 들려온다. 그 가련하면서도 사랑스러운 설득, 긴가민가한 재촉……<br>씨가 뿌리내린다. 눈을 떠보니 목소리의 주인은 이미 사리지고 없다<br><br>하지만 목소리는 점점 뚜렷해진다.<br>느긋한 보살핌, 차분한 충고, 의연한 끈기, 친절한 안내……<br>당신은 비단실이 내일을 엮는 것을 본다<br><br>거대한 야수가 한없이 추락한다.<br>금빛 눈동자가 어둠속에서 반짝이고, 당신도 더이상 과거에 버려지지 않는다.<br>당신도 기나긴 여정을 개척할 것이고, 당신이 지나온 가시덤불은 길이 되었다<br><br>열차의 출발 경적은 당신이 다가올 미래로 향하길 원한다<br>——당신 자신의 의지로"
-        },
-        {
-            "_id": 13,
-            "Story": "당신은 「보존의 도시」에 당도한다.<br>눈보라 뒤 바람은 칼날 같지만 불씨는 살아있다.<br>먼 곳에서는 듣지 않을 것이다. 대지는 똑같이 흔들리고, 울부짖는 사람들만 바람을 맞으며 올라간다<br><br>외적과 한파, 균혈 후 보루가 썩어 문드러지기 시작한다.<br>당신은 도움의 손길을 내밀지만 버려진다.<br>예전에 당신을 무시하고 오해하는 사람들이 있었지만, 당신은 그들 곁에서 길을 찾아주었다.<br>더 많은 사람이 당신을 염려하고 걱정한다. 그들은 고통에 직면해 고뇌하는 사람을 위해 치료법을 찾는다.<br>결국 그들은 당신 곁으로 온다<br><br>한파 속에서 당신은 화염 덩어리처럼 이 세계의 영혼을 보존한다<br>——밤낮으로 자신을 불태울지라도"
-        }
-    ]
+    "1310": [],
+    "1314": []
 }
 
 var _voice = {
-    "1309": [],
-    "1315": [],
-    "8005": [
-        {
-            "Title": "회상•자신에 대해",
-            "Voice": "선택의 기회가 주어지면 후회할 짓은 하지 말렴……"
-        },
-        {
-            "Title": "회상•열차",
-            "Voice": "열차에 오르지 않았으면, 난 어떤 삶을 살았을까…. 아니, 만약은 없어"
-        },
-        {
-            "Title": "회상•폼폼",
-            "Voice": "말로는 안 기쁘다고 하지만 몸에서 드러나는걸. 폼폼에게 자주 찾아가자!"
-        },
-        {
-            "Title": "회상•우주정거장 「헤르타」",
-            "Voice": "내 무기도 우주정거장의 기물 중 하나야. 유래는 모르지만——헤르타 씨의 눈에 든 물건이니 중요한 구석이 있겠지"
-        },
-        {
-            "Title": "회상•「파멸」",
-            "Voice": "「파멸」의 의지는 대체 어디서 왔을까. 정말로 체내의 스텔라론 때문인 걸까……"
-        },
-        {
-            "Title": "회상•벨로보그",
-            "Voice": "벨로보그 사람도 나처럼 이 행성의 원래 하늘을 처음 본 거야"
-        },
-        {
-            "Title": "회상•「보존」",
-            "Voice": "「보존」의 씨앗은 처음부터 벨로보그에 있었어. 난 이 도시의 생존 의지를 다시 불러일으켰을 뿐이지…. 아무리 미약해도 아직 꺼질 때는 아니야"
-        },
-        {
-            "Title": "「파멸」 성혼 활성화",
-            "Voice": "선택은 보이는 것처럼 그렇게 멀리 있지 않아"
-        },
-        {
-            "Title": "「보존」 성혼 활성화",
-            "Voice": "선택의 가치는 확고한 의지로 높아지지"
-        },
-        {
-            "Title": "캐릭터 승급",
-            "Voice": "아직 멈출 때가 아니야"
-        },
-        {
-            "Title": "캐릭터 최고 레벨",
-            "Voice": "여정은… 끝나지 않을 거야"
-        },
-        {
-            "Title": "「파멸」 행적 활성화",
-            "Voice": "이게 바로… 내 의지야"
-        },
-        {
-            "Title": "「보존」 행적 활성화",
-            "Voice": "「보존」은… 행동으로 결정되지"
-        },
-        {
-            "Title": "파티 편성•Mar. 7th",
-            "Voice": "반격은 네가 맡아, Mar. 7th. 난 널 믿어"
-        },
-        {
-            "Title": "파티 편성•단항",
-            "Voice": "단항, 속전속결로 처리하자"
-        },
-        {
-            "Title": "파티 편성•단항•음월",
-            "Voice": "평소처럼, 단항, 속전속결로 처리하자"
-        },
-        {
-            "Title": "파티 편성•히메코",
-            "Voice": "이번에도 마무리를 부탁해요, 히메코 씨"
-        },
-        {
-            "Title": "파티 편성•웰트",
-            "Voice": "걱정 말고 제게 맡기세요. 웰트 아저씨… 크음, 웰트 씨"
-        },
-        {
-            "Title": "「파멸」 전투 시작•약점 격파",
-            "Voice": "절호의 기회"
-        },
-        {
-            "Title": "「파멸」 전투 시작•위험 경보",
-            "Voice": "경계태세"
-        },
-        {
-            "Title": "「파멸」 턴 시작•1",
-            "Voice": "시작하지"
-        },
-        {
-            "Title": "「파멸」 턴 시작•2",
-            "Voice": "속전속결로 끝내자고"
-        },
-        {
-            "Title": "「파멸」 턴 대기",
-            "Voice": "다음은 누구지?"
-        },
-        {
-            "Title": "「파멸」 일반 공격",
-            "Voice": "네 차례야"
-        },
-        {
-            "Title": "「파멸」 전투 스킬",
-            "Voice": "맛 좀 봐라!"
-        },
-        {
-            "Title": "「파멸」 약공격 피격",
-            "Voice": "간지럽지도 않군"
-        },
-        {
-            "Title": "「파멸」 강공격 피격",
-            "Voice": "아직 멀었어"
-        },
-        {
-            "Title": "「파멸」 필살기•활성화",
-            "Voice": "규칙은 깨라고 있는 거야"
-        },
-        {
-            "Title": "「파멸」 필살기•발동•1",
-            "Voice": "넌 아웃이야!"
-        },
-        {
-            "Title": "「파멸」 필살기•발동•2",
-            "Voice": "저 세상으로 보내주마"
-        },
-        {
-            "Title": "「파멸」 필살기•발동•3",
-            "Voice": "필승의 일격!"
-        },
-        {
-            "Title": "「파멸」 전투 불능",
-            "Voice": "내가… 졌어……"
-        },
-        {
-            "Title": "「파멸」 전투 복귀",
-            "Voice": "2라운드를 시작하지"
-        },
-        {
-            "Title": "「파멸」 HP 회복",
-            "Voice": "많이 나아졌어"
-        },
-        {
-            "Title": "「파멸」 비술",
-            "Voice": "조금만 더 버텨"
-        },
-        {
-            "Title": "「보존」 전투 시작•약점 격파",
-            "Voice": "공격할 때가 왔군"
-        },
-        {
-            "Title": "「보존」 전투 시작•위험 경보",
-            "Voice": "경계태세"
-        },
-        {
-            "Title": "「보존」 턴 시작•1",
-            "Voice": "랜스, 전투 준비"
-        },
-        {
-            "Title": "「보존」 턴 시작•2",
-            "Voice": "내가 수호하지"
-        },
-        {
-            "Title": "「보존」 턴 대기",
-            "Voice": "전세를 너무 오래 끌었어"
-        },
-        {
-            "Title": "「보존」 일반 공격",
-            "Voice": "관통!"
-        },
-        {
-            "Title": "「보존」 일반 공격 강화",
-            "Voice": "지면 균열!"
-        },
-        {
-            "Title": "「보존」 전투 스킬•1",
-            "Voice": "난공불락"
-        },
-        {
-            "Title": "「보존」 전투 스킬•2",
-            "Voice": "약자를 돕는 강자"
-        },
-        {
-            "Title": "「보존」 약공격 피격",
-            "Voice": "지장 없어"
-        },
-        {
-            "Title": "「보존」 강공격 피격",
-            "Voice": "난… 괜찮아"
-        },
-        {
-            "Title": "「보존」 필살기•활성화",
-            "Voice": "랜스가 불타고 있어"
-        },
-        {
-            "Title": "「보존」 필살기•발동",
-            "Voice": "화염의 랜스! 돌격!"
-        },
-        {
-            "Title": "「보존」 전투 불능",
-            "Voice": "버… 버텨야 해…"
-        },
-        {
-            "Title": "「보존」 전투 복귀",
-            "Voice": "후퇴는 없어"
-        },
-        {
-            "Title": "「보존」 HP 회복",
-            "Voice": "괜찮은 호흡인걸"
-        },
-        {
-            "Title": "「보존」 비술",
-            "Voice": "보존의 의지!"
-        },
-        {
-            "Title": "전투 승리",
-            "Voice": "네 의지로 결말에 도달해 봐"
-        },
-        {
-            "Title": "전리품 오픈•1",
-            "Voice": "꽤 괜찮아 보이네"
-        },
-        {
-            "Title": "전리품 오픈•2",
-            "Voice": "이게 끝인가?"
-        },
-        {
-            "Title": "진귀한 전리품 오픈",
-            "Voice": "좋아, 다다익선이지"
-        },
-        {
-            "Title": "수수께끼 풀이 성공•1",
-            "Voice": "그런 거였구나……"
-        },
-        {
-            "Title": "수수께끼 풀이 성공•2",
-            "Voice": "이 정도는 거뜬해"
-        },
-        {
-            "Title": "적 발견",
-            "Voice": "어떻게 대적해야 할지 생각해 봐야겠어"
-        },
-        {
-            "Title": "도시로 복귀",
-            "Voice": "아직 이른데 이제 어디 가지?"
-        }
-    ],
-    "8006": [
-        {
-            "Title": "회상•자신에 대해",
-            "Voice": "선택의 기회가 주어지면 후회할 짓은 하지 말렴……"
-        },
-        {
-            "Title": "회상•열차",
-            "Voice": "열차에 오르지 않았으면, 난 어떤 삶을 살았을까…. 아니, 만약은 없어"
-        },
-        {
-            "Title": "회상•폼폼",
-            "Voice": "말로는 안 기쁘다고 하지만 몸에서 드러나는걸. 폼폼에게 자주 찾아가자!"
-        },
-        {
-            "Title": "회상•우주정거장 「헤르타」",
-            "Voice": "내 무기도 우주정거장의 기물 중 하나야. 유래는 모르지만——헤르타 씨의 눈에 든 물건이니 중요한 구석이 있겠지"
-        },
-        {
-            "Title": "회상•「파멸」",
-            "Voice": "「파멸」의 의지는 대체 어디서 왔을까. 정말로 체내의 스텔라론 때문인 걸까……"
-        },
-        {
-            "Title": "회상•벨로보그",
-            "Voice": "벨로보그 사람도 나처럼 이 행성의 원래 하늘을 처음 본 거야"
-        },
-        {
-            "Title": "회상•「보존」",
-            "Voice": "「보존」의 씨앗은 처음부터 벨로보그에 있었어. 난 이 도시의 생존 의지를 다시 불러일으켰을 뿐이지…. 아무리 미약해도 아직 꺼질 때는 아니야"
-        },
-        {
-            "Title": "「파멸」 성혼 활성화",
-            "Voice": "선택은 보이는 것처럼 그렇게 멀리 있지 않아"
-        },
-        {
-            "Title": "「보존」 성혼 활성화",
-            "Voice": "선택의 가치는 확고한 의지로 높아지지"
-        },
-        {
-            "Title": "캐릭터 승급",
-            "Voice": "아직 멈출 때가 아니야"
-        },
-        {
-            "Title": "캐릭터 최고 레벨",
-            "Voice": "여정은… 끝나지 않을 거야"
-        },
-        {
-            "Title": "「파멸」 행적 활성화",
-            "Voice": "이게 바로… 내 의지야"
-        },
-        {
-            "Title": "「보존」 행적 활성화",
-            "Voice": "「보존」은… 행동으로 결정되지"
-        },
-        {
-            "Title": "파티 편성•Mar. 7th",
-            "Voice": "반격은 네가 맡아, Mar. 7th. 난 널 믿어"
-        },
-        {
-            "Title": "파티 편성•단항",
-            "Voice": "단항, 속전속결로 처리하자"
-        },
-        {
-            "Title": "파티 편성•단항•음월",
-            "Voice": "평소처럼, 단항, 속전속결로 처리하자"
-        },
-        {
-            "Title": "파티 편성•히메코",
-            "Voice": "이번에도 마무리를 부탁해요, 히메코 씨"
-        },
-        {
-            "Title": "파티 편성•웰트",
-            "Voice": "걱정 말고 제게 맡기세요. 웰트 아저씨… 크음, 웰트 씨"
-        },
-        {
-            "Title": "「파멸」 전투 시작•약점 격파",
-            "Voice": "절호의 기회"
-        },
-        {
-            "Title": "「파멸」 전투 시작•위험 경보",
-            "Voice": "경계태세"
-        },
-        {
-            "Title": "「파멸」 턴 시작•1",
-            "Voice": "시작하지"
-        },
-        {
-            "Title": "「파멸」 턴 시작•2",
-            "Voice": "속전속결로 끝내자고"
-        },
-        {
-            "Title": "「파멸」 턴 대기",
-            "Voice": "다음은 누구지?"
-        },
-        {
-            "Title": "「파멸」 일반 공격",
-            "Voice": "네 차례야"
-        },
-        {
-            "Title": "「파멸」 전투 스킬",
-            "Voice": "맛 좀 봐라!"
-        },
-        {
-            "Title": "「파멸」 약공격 피격",
-            "Voice": "간지럽지도 않군"
-        },
-        {
-            "Title": "「파멸」 강공격 피격",
-            "Voice": "아직 멀었어"
-        },
-        {
-            "Title": "「파멸」 필살기•활성화",
-            "Voice": "규칙은 깨라고 있는 거야"
-        },
-        {
-            "Title": "「파멸」 필살기•발동•1",
-            "Voice": "넌 아웃이야!"
-        },
-        {
-            "Title": "「파멸」 필살기•발동•2",
-            "Voice": "저 세상으로 보내주마"
-        },
-        {
-            "Title": "「파멸」 필살기•발동•3",
-            "Voice": "필승의 일격!"
-        },
-        {
-            "Title": "「파멸」 전투 불능",
-            "Voice": "내가… 졌어……"
-        },
-        {
-            "Title": "「파멸」 전투 복귀",
-            "Voice": "2라운드를 시작하지"
-        },
-        {
-            "Title": "「파멸」 HP 회복",
-            "Voice": "많이 나아졌어"
-        },
-        {
-            "Title": "「파멸」 비술",
-            "Voice": "조금만 더 버텨"
-        },
-        {
-            "Title": "「보존」 전투 시작•약점 격파",
-            "Voice": "공격할 때가 왔군"
-        },
-        {
-            "Title": "「보존」 전투 시작•위험 경보",
-            "Voice": "경계태세"
-        },
-        {
-            "Title": "「보존」 턴 시작•1",
-            "Voice": "랜스, 전투 준비"
-        },
-        {
-            "Title": "「보존」 턴 시작•2",
-            "Voice": "내가 수호하지"
-        },
-        {
-            "Title": "「보존」 턴 대기",
-            "Voice": "전세를 너무 오래 끌었어"
-        },
-        {
-            "Title": "「보존」 일반 공격",
-            "Voice": "관통!"
-        },
-        {
-            "Title": "「보존」 일반 공격 강화",
-            "Voice": "지면 균열!"
-        },
-        {
-            "Title": "「보존」 전투 스킬•1",
-            "Voice": "난공불락"
-        },
-        {
-            "Title": "「보존」 전투 스킬•2",
-            "Voice": "약자를 돕는 강자"
-        },
-        {
-            "Title": "「보존」 약공격 피격",
-            "Voice": "지장 없어"
-        },
-        {
-            "Title": "「보존」 강공격 피격",
-            "Voice": "난… 괜찮아"
-        },
-        {
-            "Title": "「보존」 필살기•활성화",
-            "Voice": "랜스가 불타고 있어"
-        },
-        {
-            "Title": "「보존」 필살기•발동",
-            "Voice": "화염의 랜스! 돌격!"
-        },
-        {
-            "Title": "「보존」 전투 불능",
-            "Voice": "버… 버텨야 해…"
-        },
-        {
-            "Title": "「보존」 전투 복귀",
-            "Voice": "후퇴는 없어"
-        },
-        {
-            "Title": "「보존」 HP 회복",
-            "Voice": "괜찮은 호흡인걸"
-        },
-        {
-            "Title": "「보존」 비술",
-            "Voice": "보존의 의지!"
-        },
-        {
-            "Title": "전투 승리",
-            "Voice": "네 의지로 결말에 도달해 봐"
-        },
-        {
-            "Title": "전리품 오픈•1",
-            "Voice": "꽤 괜찮아 보이네"
-        },
-        {
-            "Title": "전리품 오픈•2",
-            "Voice": "이게 끝인가?"
-        },
-        {
-            "Title": "진귀한 전리품 오픈",
-            "Voice": "좋아, 다다익선이지"
-        },
-        {
-            "Title": "수수께끼 풀이 성공•1",
-            "Voice": "그런 거였구나……"
-        },
-        {
-            "Title": "수수께끼 풀이 성공•2",
-            "Voice": "이 정도는 거뜬해"
-        },
-        {
-            "Title": "적 발견",
-            "Voice": "어떻게 대적해야 할지 생각해 봐야겠어"
-        },
-        {
-            "Title": "도시로 복귀",
-            "Voice": "아직 이른데 이제 어디 가지?"
-        }
-    ]
+    "1310": [],
+    "1314": []
 }
 
 var _changelog2 = {
-    "1309": [
-        "Eidolon #1's RES PEN effect: An ally gains 1 stack for themselves before performing an attack, lasting until the end of Concerto. Each ally's effects are independent.",
-        "When a new enemy wave spawns, Concerto countdown's Action Value will be reset.",
-        "During Concerto, Robin is not immune to Force Controls. (Svarog \"Restrain\", Something Unto Death \"Morbid Dream\", etc.)<br>If Robin is Force Controlled, Concerto will end immediately.",
-        "When casting her Ultimate, she will not cause allies' summons to take action immediately.",
-        "During Concerto, when Robin deals Additional DMG, she is not considered to have performed an attack.",
-        "Concerto does not account for secondary conversion: If Robin received an ATK boost from anyone based on a percentage of some stat, this ATK boost will be ignored by Concerto."
-    ],
-    "1315": [
-        "Pocket Trickshot's Toughness Reduction boost <b>is an independent multiplier</b>.<br>It is not additive with Weakness Break Efficiency, but multiplicative.",
-        "Enhanced Basic ATK with 3 stacks Pocket Trickshot will deal ``5` Toughness Reduction, the highest in the game.",
-        "After breaking Weakness, Standoff will only be dispelled after all DMG is dealt. Therefore the ATK that triggered Weakness Break, and the Break DMG that was triggered, will both be boosted by the DMG increase provided by Standoff."
-    ],
-    "8005": [
-        "Trace #1 Dance With the One's DMG increase is an <b>independent multiplier</b>.",
-        "How is Super Break DMG calculated? It is:<br><b>``(Break Base DMG) * (Attack's Toughness Reduction) * (1 + Break Effect) * (Trace #1 Boost)`</b><br>Ordinary Break DMG is<br><b>``(Break Base DMG) * (Type Multiplier) * (2 + Enemy Toughness)/4 * (1 + Break Effect)`</b><br>Break Base DMG is determined by level only: ``Lv80 3767.553`<br>Toughness unit is 1, not 30"
-    ],
-    "8006": [
-        "Trace #1 Dance With the One's DMG increase is an <b>independent multiplier</b>.",
-        "How is Super Break DMG calculated? It is:<br><b>``(Break Base DMG) * (Attack's Toughness Reduction) * (1 + Break Effect) * (Trace #1 Boost)`</b><br>Ordinary Break DMG is<br><b>``(Break Base DMG) * (Type Multiplier) * (2 + Enemy Toughness)/4 * (1 + Break Effect)`</b><br>In the above formula, Toughness DMG's unit is 1, not 30. Break Base DMG is only related to character level."
-    ]
+    "1310": [],
+    "1314": []
 }
 
 var _notes = {}
@@ -15352,138 +7668,42 @@ var _notes = {}
 var _adiff = {}
 
 var _weapondesc = {
-    "23027": "그는 깊은 바다에 떨어진 것 같았다. 모든 것이 그를 떠났고, 텅 빈 사고만이 날뛰며 몸부림쳤다.<br><br>공포, 불안, 고독, 어둠, 분노… 그 감정들은 육신과 함께 사라지지 않았고, 오히려 또 다른 방식으로 기계의 껍데기에 남아 점점 무거워졌다.<br><br>그는 죽은 자의 부름을 듣고, 타는 냄새를 맡았다. 기계의 윙윙 소리가 그의 귓가에 맴돌았고, 푸른 피가 그의 굶주린 심장으로 흘러들었다…. 잔인한 기억들이 다시 떠올랐고, 뼈에 새긴 원한이 어둠 속에서 희미한 빛으로 변했다. 그는 빛을 따라 끝으로 걸어갔고, 온 힘을 다해 수면 위로 떠올랐다.<br><br>그는 눈을 떴다. 불꽃이 번쩍이며 지나갔고, 그는 의사의 축하 인사를 들었다——<br><i>「이 세상에 다시 오신 걸 환영합니다」</i><br>그는 두 손을 꼭 쥐었다. 지금의 강철로 만들어진, 차가운 두 손을…<br>그는 더 이상 자신을 위해 살지 않을 것이다",
-    "23026": "거울 속에서 세월이 흘러, 풋풋한 소녀는 여유를 지닌 가수로 변모했다.<br>그녀는 거울 속의 자신을 들여다봤다. 시간이 모든 것을 바꿔놓았지만, 그 초록빛 눈은 변치 않는 신념을 말해주듯 여전히 호수처럼 고요했다.<br><br><i>「오늘은 기분이 좋아 보이시네요」</i><br><i>「맞아… 아주 중요한 『공연』이 있잖아」</i><br><i>「그렇죠, 조화의 축제 리허설이 곧 시작되니 준비실로 이동해주세요」</i><br>……<br><br>그녀는 분장실을 나와 등불이 찬란하게 빛나는 극장과 멀어졌다.<br><i>「내 무대는 여기에 있지 않아」</i><br>그녀는 두 눈을 감고 밤이 그녀의 그림자를 집어삼키도록 두었다.<br><i>「과거부터 지금까지, 내 노랫소리는 오직……」</i><br><i>「희망을 잃은 사람들을 위한 거야」</i>",
-    "22002": "나침반의 바늘이 끊임없이 회전하며 결국 꿈의 순간을 가리켰다.<br>차창밖, 기억 물질이 넘쳐나는 아스다나 은하계는 몽롱한 빛을 뿜고 있으며, 그곳에 위치한 변방 감옥은 전쟁의 불길이 끊이지 않는다.<br><br><i>「있잖아, 꿈속 세계는 어떤 모습일까? 완전한 지도를 꼼꼼하게 그려야겠어!」</i><br>소녀는 측정기를 거두고, 동경에 가득 찬 눈빛으로 손에 닿을 수 있는 새로운 세계를 바라봤다.<br><i>「그곳은 엉망진창이야. 너희 둘, 도착하면 함부로 돌아다니지 마. 또 저번처럼 납치당하면, 난……」 </i><br>카우보이 차림의 남자는 무기를 닦고는 음료 한 잔을 들고 소파로 걸어갔다. 그는 어쩔 수 없다는 듯 고개를 저었다.<br><i>「꿈의 땅에는 무한한 가능성이 존재해. 우린 반드시 엄청난 일을 해낼 거야…. 차장, 우리가 이곳에 반해버려서 돌아오지 않으면 우리를 그리워할 거야?」</i><br>신사적인 차림의 무명객이 폼폼을 향해 눈을 깜빡이며 미소 짓는다.<br><i>「차장을 함부로 놀리면 안 돼! 차장, 하고 싶은 말이 이거지?」</i>소녀가 교활한 미소를 지었다.<br><i>「젠장! 너희들!」</i><br>기포가 음료 속에서 떠오르고, 열차 안은 웃음소리로 가득했다.<br>……<br><br>젊은 무명객의 뒷모습이 점차 기억 물질에 삼켜졌다.<br><i>「조심히… 가……」</i><br>뒤를 돌아봤을 때, 열차 칸은 텅 비어 있었다.<br>그는 멍하니 있었다…. 그는 이런 광경을 이미 무수히 겪은 듯했다",
-    "21044": "경쾌한 스텝에 따라 빛과 그림자가 교차했다. 그녀는 상대방의 손을 잡고 미소를 띠며 냉담한 두 눈을 바라봤다.<br><i>「아름다운 레인저… 『기억』의 무대에 온 걸 환영해. 이 거리에서 보니까… 더 매력적인걸」</i><br><br>주변이 점점 어두워지고, 한 줄기의 빛이 돔에서 쏟아져 내려와 두 사람의 끊임없이 바뀌는 스텝을 쫓아갔다.<br><i>「하지만 원래 우리와 함께 춤을 춰야 할 사람들은 아직 오지 않았어……」</i><br><br>회전하는 순간, 그녀는 무표정한 얼굴에 가까이 다가가 차가운 손을 꼭 잡고 조용히 물었다——<br><i>「뭘 했는지 내게 알려주겠어?」</i><br><br>점점 촉박해지는 스텝 속에서, 산산조각 난 과거의 파편들이 손끝을 타고 그녀의 머릿속으로 흘러들어왔다.<br>점점 멀어지는 과거에서 그녀는 빗소리와 생명이 사라지기 전 울부짖는 소리를 들었고, 눈앞의 춤추는 자가 가느다란 빗줄기 속에서 핏빛 종이 우산을 쥐고 있는 것을 보았다. 그리고 그녀의 시선이 닿는 곳에는——<br><br>수많은 익사자의 시체가 홍수 속에서 떠다니고 있었다.<br><br>그녀는 당황하며 손을 빼려고 했다가 뒤로 넘어졌다.<br>주변이 다시 밝아졌고, 연회의 시끌벅적한 소리가 다시 들려왔다. 상대방은 방금 무슨 일이 있었는지 전혀 모르는 듯 그녀의 허리를 부드럽게 받쳤다.<br><i>「기억하는 자, 정말 우아하고 아름다운 춤이야. 한 번 더 출까?」</i>"
+    "23028": "<i>\"Lady Bonajade, if it weren't for your continuous supply of goods and donations, the orphanage would probably...\"</i><br>She gently stroked the children's heads, cutting off the director's words.<br><i>\"As long as I'm here, there's no need to worry about the days ahead... And there's no need to say these things to the children, it only adds to their worries.\"</i><br><br>The children looked up, chattering with her about recent happenings, their worries, and their dreams.<br><i>\"Lady Bonajade, when will you come next time?\"</i><br><i>\"Don't overwork yourself, make sure to get enough rest...\"</i><br><i>\"Lady Bonajade, when I grow up, I want to be someone like you!\"</i><br>She looked at the children's clear eyes and paused for a moment.<br><i>\"Someone like me...\"</i><br>The child handed her an apple, <i>\"Yes! Someone who brings light and hope to others!\"</i><br><br>Poverty, demerits, sorrow, suffering... She walked among the galaxies, taking others' pledges and giving equivalent returns.<br>Life exists because of desire, runs because of desire, and dies because of desire — this is an unrefutable law, as well as an inevitability of life.<br>A philanthropist with a hidden agenda, a villain who mortgages souls... She was given various identities by the world, but only she understood the morality behind these actions.",
+    "23025": "The gray cryosleep pod drifted silently amidst the cosmos, specks of starlight escaping through its seams, only to be swallowed by the boundless darkness.<br><br><i>\"How does one die?\"</i><br>In the deeper reaches of the universe, the faint starlight resembled distant eyes, indifferent as they gazed upon her.<br><br>Dreams remained too distant for her, as she gazed into the infinite darkness. Even as she sensed her consciousness slipping away, her mind replayed the same lingering memories over and over again...<br>The Swarm broke through the frontlines, her flame-enveloped body soared towards them. The ashes of the Swarm fell like snow, blanketing the blackened remains of the knights below.<br>She hadn't even had time to hold a bouquet, to offer a final tribute to her fallen comrades as they fall one after another. Their lives flickered briefly, then extinguished, like a string of genetic codes, only digits, never having their own names.<br><br><i>\"How does one live?\"</i><br>In the deathly silence, only the sound of meteoric particles striking the cryosleep pod echoed in her ears<br>Until a voice reached her.<br>She opened her eyes.<br><i>\"Journey with us, with 'Destiny's Slave,' until you find the answers you seek... until you find your own 'dream'...\"</i>",
+    "24004": "Eternally suspended in the void,<br>Streams of shimmering data flood into THEIR mind.<br>Turning all things past and future into symbols,<br>THEY deduce the end from the beginning.<br>Knowledge, answers, truths...<br>In the mist of information, a brilliant light arises,<br>And everything becomes clear to THEM.",
+    "21045": "The eternal dream he longed for vanished in an instant. As he plummeted towards the earth, he felt no sadness, only the desire to close his eyes.<br><br>The old path he treaded upon has now crumbled, yet the future remains shrouded in mist.<br><i>\"After awakening, the world continues its cycle of suffering, with no escape, as before...\"</i><br>With burdens of the past on his shoulders, he turns his back to his homeland, continuing to move towards that nonexistent paradise.<br><br>So, why do people sleep? Why do they wake up?<br>...As planets streak past outside the window, this answer now needs to be given new meaning.<br><i>\"Perhaps... perhaps I can still...\"</i>"
 }
 
 var _weaponskill = {
-    "23027": {
+    "23028": {
         "v1": {
-            "Name": "고된 항해",
+            "Name": "Promise",
             "Desc": [
-                "장착한 캐릭터의 격파 특수효과가  <color style='color:#f29e38;'>60.0%</color> / <color style='color:#f29e38;'>70.0%</color> / <color style='color:#f29e38;'>80.0%</color> / <color style='color:#f29e38;'>90.0%</color> / <color style='color:#f29e38;'>100.0%</color>  증가하고, 가하는 격파 피해는 목표의 방어력을  <color style='color:#f29e38;'>20.0%</color> / <color style='color:#f29e38;'>23.0%</color> / <color style='color:#f29e38;'>26.0%</color> / <color style='color:#f29e38;'>29.0%</color> / <color style='color:#f29e38;'>32.0%</color>  무시한다. 장착한 캐릭터가 적 명중 시 목표가 받는 피해가  <color style='color:#f29e38;'>1.0%</color> / <color style='color:#f29e38;'>1.15%</color> / <color style='color:#f29e38;'>1.3%</color> / <color style='color:#f29e38;'>1.45%</color> / <color style='color:#f29e38;'>1.6%</color>  증가한다, 해당 상태 최대 중첩수: <b>6.0</b>스택, 장착한 캐릭터가 마지막으로 명중한 목표에게만 적용된다"
-            ]
-        },
-        "v2": {
-            "Name": "고된 항해",
-            "Desc": [
-                "장착한 캐릭터의 격파 특수효과가  <color style='color:#f29e38;'>60.0%</color> / <color style='color:#f29e38;'>70.0%</color> / <color style='color:#f29e38;'>80.0%</color> / <color style='color:#f29e38;'>90.0%</color> / <color style='color:#f29e38;'>100.0%</color>  증가하고, 가하는 격파 피해는 목표의 방어력을  <color style='color:#f29e38;'>20.0%</color> / <color style='color:#f29e38;'>23.0%</color> / <color style='color:#f29e38;'>26.0%</color> / <color style='color:#f29e38;'>29.0%</color> / <color style='color:#f29e38;'>32.0%</color>  무시한다. 장착한 캐릭터가 적 명중 시 목표가 받는 피해가  <color style='color:#f29e38;'>1.0%</color> / <color style='color:#f29e38;'>1.15%</color> / <color style='color:#f29e38;'>1.3%</color> / <color style='color:#f29e38;'>1.45%</color> / <color style='color:#f29e38;'>1.6%</color>  증가한다, 해당 상태 최대 중첩수: <b>6.0</b>스택, 장착한 캐릭터가 마지막으로 명중한 목표에게만 적용된다"
-            ]
-        },
-        "v3": {
-            "Name": "고된 항해",
-            "Desc": [
-                "장착한 캐릭터의 격파 특수효과가  <color style='color:#f29e38;'>60.0%</color> / <color style='color:#f29e38;'>70.0%</color> / <color style='color:#f29e38;'>80.0%</color> / <color style='color:#f29e38;'>90.0%</color> / <color style='color:#f29e38;'>100.0%</color>  증가하고, 가하는 격파 피해는 목표의 방어력을  <color style='color:#f29e38;'>20.0%</color> / <color style='color:#f29e38;'>23.0%</color> / <color style='color:#f29e38;'>26.0%</color> / <color style='color:#f29e38;'>29.0%</color> / <color style='color:#f29e38;'>32.0%</color>  무시한다. 장착한 캐릭터가 적 명중 시 목표가 받는 피해가  <color style='color:#f29e38;'>150.0%</color> / <color style='color:#f29e38;'>150.0%</color> / <color style='color:#f29e38;'>150.0%</color> / <color style='color:#f29e38;'>150.0%</color> / <color style='color:#f29e38;'>150.0%</color>  증가한다, 해당 상태 최대 중첩수: <b>0.2</b>스택, 장착한 캐릭터가 마지막으로 명중한 목표에게만 적용된다"
-            ]
-        },
-        "v4": {
-            "Name": "고된 항해",
-            "Desc": [
-                "장착한 캐릭터의 격파 특수효과가  <color style='color:#f29e38;'>60.0%</color> / <color style='color:#f29e38;'>70.0%</color> / <color style='color:#f29e38;'>80.0%</color> / <color style='color:#f29e38;'>90.0%</color> / <color style='color:#f29e38;'>100.0%</color>  증가하고, 가하는 격파 피해는 목표의 방어력을  <color style='color:#f29e38;'>20.0%</color> / <color style='color:#f29e38;'>23.0%</color> / <color style='color:#f29e38;'>26.0%</color> / <color style='color:#f29e38;'>29.0%</color> / <color style='color:#f29e38;'>32.0%</color>  무시한다. 장착한 캐릭터가 적 명중 시 목표가 받는 피해가  <color style='color:#f29e38;'>150.0%</color> / <color style='color:#f29e38;'>150.0%</color> / <color style='color:#f29e38;'>150.0%</color> / <color style='color:#f29e38;'>150.0%</color> / <color style='color:#f29e38;'>150.0%</color>  증가한다, 해당 상태 최대 중첩수: <b>0.2</b>스택, 장착한 캐릭터가 마지막으로 명중한 목표에게만 적용된다"
-            ]
-        },
-        "v5": {
-            "Name": "고된 항해",
-            "Desc": [
-                "장착한 캐릭터의 격파 특수효과가  <color style='color:#f29e38;'>60.0%</color> / <color style='color:#f29e38;'>70.0%</color> / <color style='color:#f29e38;'>80.0%</color> / <color style='color:#f29e38;'>90.0%</color> / <color style='color:#f29e38;'>100.0%</color>  증가하고, 가하는 격파 피해는 목표의 방어력을  <color style='color:#f29e38;'>20.0%</color> / <color style='color:#f29e38;'>23.0%</color> / <color style='color:#f29e38;'>26.0%</color> / <color style='color:#f29e38;'>29.0%</color> / <color style='color:#f29e38;'>32.0%</color>  무시한다. 전투 중 장착한 캐릭터의 격파 특수효과가 <b>150.0%</b> 이상일 경우 속도가  <color style='color:#f29e38;'>12.0%</color> / <color style='color:#f29e38;'>14.0%</color> / <color style='color:#f29e38;'>16.0%</color> / <color style='color:#f29e38;'>18.0%</color> / <color style='color:#f29e38;'>20.0%</color>  증가한다"
+                "Increases the wearer's CRIT Rate by <color style='color:#f29e38;'>16.0%</color> / <color style='color:#f29e38;'>19.0%</color> / <color style='color:#f29e38;'>22.0%</color> / <color style='color:#f29e38;'>25.0%</color> / <color style='color:#f29e38;'>28.0%</color> . While the wearer is in battle, for every <b>20.0%</b> CRIT DMG that exceeds <b>120.0%</b>, the DMG of the wearer's follow-up attack is increased by <color style='color:#f29e38;'>16.0%</color> / <color style='color:#f29e38;'>19.0%</color> / <color style='color:#f29e38;'>22.0%</color> / <color style='color:#f29e38;'>25.0%</color> / <color style='color:#f29e38;'>28.0%</color> . This effect can stack up to <b>4.0</b> time(s). When the battle starts or after the wearer uses their Basic ATK, enables the Ultimate and the follow-up attack to ignore <color style='color:#f29e38;'>16.0%</color> / <color style='color:#f29e38;'>19.0%</color> / <color style='color:#f29e38;'>22.0%</color> / <color style='color:#f29e38;'>25.0%</color> / <color style='color:#f29e38;'>28.0%</color>  of the target's DEF, lasting for <b>2.0</b> turn(s)."
             ]
         }
     },
-    "23026": {
+    "23025": {
         "v1": {
-            "Name": "위로",
+            "Name": "Metamorphosis",
             "Desc": [
-                "아군 캐릭터가 공격할 때마다 장착한 캐릭터가 [노래]를 1스택 획득한다. [노래] 스택마다 장착한 캐릭터의 에너지 회복효율이  <color style='color:#f29e38;'>3.0%</color> / <color style='color:#f29e38;'>3.5%</color> / <color style='color:#f29e38;'>4.0%</color> / <color style='color:#f29e38;'>4.5%</color> / <color style='color:#f29e38;'>5.0%</color>  증가한다, 최대 중첩수: <b>5.0</b>스택. 장착한 캐릭터가 필살기를 발동하면 [노래]가 해제되고 [화려한 색채]를 획득한다. [화려한 색채]는 장착한 캐릭터의 공격력을  <color style='color:#f29e38;'>48.0%</color> / <color style='color:#f29e38;'>56.0%</color> / <color style='color:#f29e38;'>64.0%</color> / <color style='color:#f29e38;'>72.0%</color> / <color style='color:#f29e38;'>80.0%</color>  증가시키고, 모든 아군이 가하는 피해를  <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>28.0%</color> / <color style='color:#f29e38;'>32.0%</color> / <color style='color:#f29e38;'>36.0%</color> / <color style='color:#f29e38;'>40.0%</color>  증가시킨다, 지속 시간: <b>1.0</b>턴"
-            ]
-        },
-        "v2": {
-            "Name": "위로",
-            "Desc": [
-                "아군 캐릭터가 공격할 때마다 장착한 캐릭터가 [노래]를 1스택 획득한다. [노래] 스택마다 장착한 캐릭터의 에너지 회복효율이  <color style='color:#f29e38;'>3.0%</color> / <color style='color:#f29e38;'>3.5%</color> / <color style='color:#f29e38;'>4.0%</color> / <color style='color:#f29e38;'>4.5%</color> / <color style='color:#f29e38;'>5.0%</color>  증가한다, 최대 중첩수: <b>5.0</b>스택. 장착한 캐릭터가 필살기를 발동하면 [노래]가 해제되고 [화려한 색채]를 획득한다. [화려한 색채]는 장착한 캐릭터의 공격력을  <color style='color:#f29e38;'>48.0%</color> / <color style='color:#f29e38;'>56.0%</color> / <color style='color:#f29e38;'>64.0%</color> / <color style='color:#f29e38;'>72.0%</color> / <color style='color:#f29e38;'>80.0%</color>  증가시키고, 모든 아군이 가하는 피해를  <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>28.0%</color> / <color style='color:#f29e38;'>32.0%</color> / <color style='color:#f29e38;'>36.0%</color> / <color style='color:#f29e38;'>40.0%</color>  증가시킨다, 지속 시간: <b>1.0</b>턴"
-            ]
-        },
-        "v3": {
-            "Name": "위로",
-            "Desc": [
-                "아군 캐릭터가 공격할 때마다 장착한 캐릭터가 [노래]를 1스택 획득한다. [노래] 스택마다 장착한 캐릭터의 에너지 회복효율이  <color style='color:#f29e38;'>3.0%</color> / <color style='color:#f29e38;'>3.5%</color> / <color style='color:#f29e38;'>4.0%</color> / <color style='color:#f29e38;'>4.5%</color> / <color style='color:#f29e38;'>5.0%</color>  증가한다, 최대 중첩수: <b>5.0</b>스택. 장착한 캐릭터가 필살기를 발동하면 [노래]가 해제되고 [화려한 색채]를 획득한다. [화려한 색채]는 장착한 캐릭터의 공격력을  <color style='color:#f29e38;'>48.0%</color> / <color style='color:#f29e38;'>60.0%</color> / <color style='color:#f29e38;'>72.0%</color> / <color style='color:#f29e38;'>84.0%</color> / <color style='color:#f29e38;'>96.0%</color>  증가시키고, 모든 아군이 가하는 피해를  <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>28.0%</color> / <color style='color:#f29e38;'>32.0%</color> / <color style='color:#f29e38;'>36.0%</color> / <color style='color:#f29e38;'>40.0%</color>  증가시킨다, 지속 시간: <b>1.0</b>턴"
-            ]
-        },
-        "v4": {
-            "Name": "위로",
-            "Desc": [
-                "아군 캐릭터가 공격할 때마다 장착한 캐릭터가 [합창]을 1스택 획득한다. [합창] 스택마다 장착한 캐릭터의 에너지 회복효율이  <color style='color:#f29e38;'>3.0%</color> / <color style='color:#f29e38;'>3.5%</color> / <color style='color:#f29e38;'>4.0%</color> / <color style='color:#f29e38;'>4.5%</color> / <color style='color:#f29e38;'>5.0%</color>  증가한다, 최대 중첩수: <b>5.0</b>스택. 장착한 캐릭터가 필살기를 발동하면 [합창]이 해제되고 [카덴차]를 획득한다. [카덴차]는 장착한 캐릭터의 공격력을  <color style='color:#f29e38;'>48.0%</color> / <color style='color:#f29e38;'>60.0%</color> / <color style='color:#f29e38;'>72.0%</color> / <color style='color:#f29e38;'>84.0%</color> / <color style='color:#f29e38;'>96.0%</color>  증가시키고, 모든 아군이 가하는 피해를  <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>28.0%</color> / <color style='color:#f29e38;'>32.0%</color> / <color style='color:#f29e38;'>36.0%</color> / <color style='color:#f29e38;'>40.0%</color>  증가시킨다, 지속 시간: <b>1.0</b>턴"
-            ]
-        },
-        "v5": {
-            "Name": "위로",
-            "Desc": [
-                "아군 캐릭터가 공격할 때마다 장착한 캐릭터가 [노래]를 1스택 획득한다. [노래] 스택마다 장착한 캐릭터의 에너지 회복효율이  <color style='color:#f29e38;'>3.0%</color> / <color style='color:#f29e38;'>3.5%</color> / <color style='color:#f29e38;'>4.0%</color> / <color style='color:#f29e38;'>4.5%</color> / <color style='color:#f29e38;'>5.0%</color>  증가한다. 최대 중첩수: <b>5.0</b>스택. 장착한 캐릭터가 필살기를 발동하면 [노래]가 해제되고 [카덴차]를 획득한다. [카덴차]는 장착한 캐릭터의 공격력을  <color style='color:#f29e38;'>48.0%</color> / <color style='color:#f29e38;'>60.0%</color> / <color style='color:#f29e38;'>72.0%</color> / <color style='color:#f29e38;'>84.0%</color> / <color style='color:#f29e38;'>96.0%</color>  증가시키고, 모든 아군이 가하는 피해를  <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>28.0%</color> / <color style='color:#f29e38;'>32.0%</color> / <color style='color:#f29e38;'>36.0%</color> / <color style='color:#f29e38;'>40.0%</color>  증가시킨다. 지속 시간: <b>1.0</b>턴"
+                "Increases the wearer's Break Effect by <color style='color:#f29e38;'>60.0%</color> / <color style='color:#f29e38;'>70.0%</color> / <color style='color:#f29e38;'>80.0%</color> / <color style='color:#f29e38;'>90.0%</color> / <color style='color:#f29e38;'>100.0%</color> . When the wearer deals Break DMG to an enemy target, inflicts Routed on the enemy, lasting for <b>2.0</b> turn(s). Targets afflicted with Routed receive <color style='color:#f29e38;'>15.0%</color> / <color style='color:#f29e38;'>17.5%</color> / <color style='color:#f29e38;'>20.0%</color> / <color style='color:#f29e38;'>22.5%</color> / <color style='color:#f29e38;'>25.0%</color>  increased DMG, and their SPD reduces by <b>15.0%</b>. Effects of the same type cannot stack."
             ]
         }
     },
-    "22002": {
+    "24004": {
         "v1": {
-            "Name": "연결",
+            "Name": "Boundless Thought",
             "Desc": [
-                "장착한 캐릭터의 공격력이  <color style='color:#f29e38;'>16.0%</color> / <color style='color:#f29e38;'>20.0%</color> / <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>28.0%</color> / <color style='color:#f29e38;'>32.0%</color>  증가한다. 장착한 캐릭터가 필살기를 발동한 후 가하는 피해가  <color style='color:#f29e38;'>18.0%</color> / <color style='color:#f29e38;'>21.0%</color> / <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>27.0%</color> / <color style='color:#f29e38;'>30.0%</color>  증가한다, 지속 시간: <b>1.0</b>턴"
-            ]
-        },
-        "v2": {
-            "Name": "연결",
-            "Desc": [
-                "장착한 캐릭터의 공격력이  <color style='color:#f29e38;'>16.0%</color> / <color style='color:#f29e38;'>20.0%</color> / <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>28.0%</color> / <color style='color:#f29e38;'>32.0%</color>  증가한다. 장착한 캐릭터가 필살기를 발동한 후 가하는 피해가  <color style='color:#f29e38;'>18.0%</color> / <color style='color:#f29e38;'>21.0%</color> / <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>27.0%</color> / <color style='color:#f29e38;'>30.0%</color>  증가한다, 지속 시간: <b>1.0</b>턴"
-            ]
-        },
-        "v3": {
-            "Name": "연결",
-            "Desc": [
-                "장착한 캐릭터의 공격력이  <color style='color:#f29e38;'>16.0%</color> / <color style='color:#f29e38;'>20.0%</color> / <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>28.0%</color> / <color style='color:#f29e38;'>32.0%</color>  증가한다. 장착한 캐릭터가 필살기를 발동한 후 가하는 피해가  <color style='color:#f29e38;'>18.0%</color> / <color style='color:#f29e38;'>21.0%</color> / <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>27.0%</color> / <color style='color:#f29e38;'>30.0%</color>  증가한다, 지속 시간: <b>1.0</b>턴"
-            ]
-        },
-        "v4": {
-            "Name": "연결",
-            "Desc": [
-                "장착한 캐릭터의 공격력이  <color style='color:#f29e38;'>16.0%</color> / <color style='color:#f29e38;'>20.0%</color> / <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>28.0%</color> / <color style='color:#f29e38;'>32.0%</color>  증가한다. 장착한 캐릭터가 필살기를 발동한 후 가하는 피해가  <color style='color:#f29e38;'>18.0%</color> / <color style='color:#f29e38;'>21.0%</color> / <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>27.0%</color> / <color style='color:#f29e38;'>30.0%</color>  증가한다, 지속 시간: <b>1.0</b>턴"
-            ]
-        },
-        "v5": {
-            "Name": "연결",
-            "Desc": [
-                "장착한 캐릭터의 공격력이  <color style='color:#f29e38;'>16.0%</color> / <color style='color:#f29e38;'>20.0%</color> / <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>28.0%</color> / <color style='color:#f29e38;'>32.0%</color>  증가한다. 장착한 캐릭터가 필살기를 발동한 후 가하는 피해가  <color style='color:#f29e38;'>18.0%</color> / <color style='color:#f29e38;'>21.0%</color> / <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>27.0%</color> / <color style='color:#f29e38;'>30.0%</color>  증가한다, 지속 시간: <b>1.0</b>턴"
+                "Increases the wearer's ATK by <color style='color:#f29e38;'>8.0%</color> / <color style='color:#f29e38;'>9.0%</color> / <color style='color:#f29e38;'>10.0%</color> / <color style='color:#f29e38;'>11.0%</color> / <color style='color:#f29e38;'>12.0%</color> . After using an attack, for each enemy target hit, additionally increases ATK by <color style='color:#f29e38;'>4.0%</color> / <color style='color:#f29e38;'>5.0%</color> / <color style='color:#f29e38;'>6.0%</color> / <color style='color:#f29e38;'>7.0%</color> / <color style='color:#f29e38;'>8.0%</color> . This effect can stack 5 times and lasts until the next attack. If there are <b>3.0</b> or more enemy targets hit, this unit's SPD increases by <color style='color:#f29e38;'>8.0%</color> / <color style='color:#f29e38;'>10.0%</color> / <color style='color:#f29e38;'>12.0%</color> / <color style='color:#f29e38;'>14.0%</color> / <color style='color:#f29e38;'>16.0%</color> , lasting for <b>1.0</b> turn(s)."
             ]
         }
     },
-    "21044": {
+    "21045": {
         "v1": {
-            "Name": "모색",
+            "Name": "Quiescence",
             "Desc": [
-                "장착한 캐릭터의 치명타 확률이  <color style='color:#f29e38;'>8.0%</color> / <color style='color:#f29e38;'>10.0%</color> / <color style='color:#f29e38;'>12.0%</color> / <color style='color:#f29e38;'>14.0%</color> / <color style='color:#f29e38;'>16.0%</color>  증가한다. 장착한 캐릭터가 방어력 감소 혹은 감속 상태의 적에게 가하는 치명타 피해가  <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>30.0%</color> / <color style='color:#f29e38;'>36.0%</color> / <color style='color:#f29e38;'>42.0%</color> / <color style='color:#f29e38;'>48.0%</color>  증가한다"
-            ]
-        },
-        "v2": {
-            "Name": "모색",
-            "Desc": [
-                "장착한 캐릭터의 치명타 확률이  <color style='color:#f29e38;'>8.0%</color> / <color style='color:#f29e38;'>10.0%</color> / <color style='color:#f29e38;'>12.0%</color> / <color style='color:#f29e38;'>14.0%</color> / <color style='color:#f29e38;'>16.0%</color>  증가한다. 장착한 캐릭터가 방어력 감소 혹은 감속 상태의 적에게 가하는 치명타 피해가  <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>30.0%</color> / <color style='color:#f29e38;'>36.0%</color> / <color style='color:#f29e38;'>42.0%</color> / <color style='color:#f29e38;'>48.0%</color>  증가한다"
-            ]
-        },
-        "v3": {
-            "Name": "모색",
-            "Desc": [
-                "장착한 캐릭터의 치명타 확률이  <color style='color:#f29e38;'>8.0%</color> / <color style='color:#f29e38;'>10.0%</color> / <color style='color:#f29e38;'>12.0%</color> / <color style='color:#f29e38;'>14.0%</color> / <color style='color:#f29e38;'>16.0%</color>  증가한다. 장착한 캐릭터가 방어력 감소 혹은 감속 상태의 적에게 가하는 치명타 피해가  <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>30.0%</color> / <color style='color:#f29e38;'>36.0%</color> / <color style='color:#f29e38;'>42.0%</color> / <color style='color:#f29e38;'>48.0%</color>  증가한다"
-            ]
-        },
-        "v4": {
-            "Name": "모색",
-            "Desc": [
-                "장착한 캐릭터의 치명타 확률이  <color style='color:#f29e38;'>8.0%</color> / <color style='color:#f29e38;'>10.0%</color> / <color style='color:#f29e38;'>12.0%</color> / <color style='color:#f29e38;'>14.0%</color> / <color style='color:#f29e38;'>16.0%</color>  증가한다. 장착한 캐릭터가 방어력 감소 혹은 감속 상태의 적에게 가하는 치명타 피해가  <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>30.0%</color> / <color style='color:#f29e38;'>36.0%</color> / <color style='color:#f29e38;'>42.0%</color> / <color style='color:#f29e38;'>48.0%</color>  증가한다"
-            ]
-        },
-        "v5": {
-            "Name": "탐색",
-            "Desc": [
-                "장착한 캐릭터의 치명타 확률이  <color style='color:#f29e38;'>8.0%</color> / <color style='color:#f29e38;'>10.0%</color> / <color style='color:#f29e38;'>12.0%</color> / <color style='color:#f29e38;'>14.0%</color> / <color style='color:#f29e38;'>16.0%</color>  증가한다. 장착한 캐릭터가 방어력 감소 혹은 감속 상태의 적에게 가하는 치명타 피해가  <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>30.0%</color> / <color style='color:#f29e38;'>36.0%</color> / <color style='color:#f29e38;'>42.0%</color> / <color style='color:#f29e38;'>48.0%</color>  증가한다"
+                "Increases the wearer's Break Effect by <color style='color:#f29e38;'>28.0%</color> / <color style='color:#f29e38;'>35.0%</color> / <color style='color:#f29e38;'>42.0%</color> / <color style='color:#f29e38;'>49.0%</color> / <color style='color:#f29e38;'>56.0%</color> . After the wearer uses their Ultimate, increases their SPD by <color style='color:#f29e38;'>8.0%</color> / <color style='color:#f29e38;'>10.0%</color> / <color style='color:#f29e38;'>12.0%</color> / <color style='color:#f29e38;'>14.0%</color> / <color style='color:#f29e38;'>16.0%</color> , lasting for <b>2.0</b> turn(s)."
             ]
         }
     }

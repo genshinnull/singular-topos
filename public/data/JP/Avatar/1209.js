@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "120901": {
         "Pre": {
-            "Name": "寒光刺す霜鋒",
+            "Name": "Frost Thorn",
             "MaxLevel": 9,
-            "Type": "通常攻撃",
-            "Tag": "単体攻撃",
-            "Desc": "指定した敵単体に彦卿の攻撃力@ <b>#1[p]</b> #分の氷属性ダメージを与える。",
+            "Type": "Basic ATK",
+            "Tag": "Single Target",
+            "Desc": "Deals Ice DMG equal to @ <b>#1[p]</b> # of Yanqing's ATK to a single enemy.",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "120902": {
         "Pre": {
-            "Name": "三尺秋水",
+            "Name": "Darting Ironthorn",
             "MaxLevel": 15,
-            "Type": "戦闘スキル",
-            "Tag": "単体攻撃",
-            "Desc": "指定した敵単体に彦卿の攻撃力@ <b>#1[p]</b> #分の氷属性ダメージを与え、彦卿に「智剣連心」を付与する、1ターン継続。",
+            "Type": "Skill",
+            "Tag": "Single Target",
+            "Desc": "Deals Ice DMG equal to @ <b>#1[p]</b> # of Yanqing's ATK to a single enemy and activates Soulsteel Sync for 1 turn.",
             "Params": [
                 [
                     1.1
@@ -115,11 +115,11 @@ var _avatarskill_ = {
     },
     "120903": {
         "Pre": {
-            "Name": "快雨に戯れる燕",
+            "Name": "Amidst the Raining Bliss",
             "MaxLevel": 15,
-            "Type": "必殺技",
-            "Tag": "単体攻撃",
-            "Desc": "自身の会心率+ <b>#1[p]</b> 、彦卿に「智剣連心」がある場合、さらに会心ダメージ+@ <b>#2[p]</b> #、<u>バフ</u>は1ターン継続。その後、指定した敵単体に彦卿の攻撃力@ <b>#3[p]</b> #分の氷属性ダメージを与える。<br><br>@<b>バフ</b>#<br>戦闘に有益な効果をもたらす持続状態。特殊な説明がない限り解除可能。",
+            "Type": "Ultimate",
+            "Tag": "Single Target",
+            "Desc": "Increases Yanqing's CRIT Rate by  <b>#1[p]</b> . When Soulsteel Sync is active, increases Yanqing's CRIT DMG by an extra @ <b>#2[p]</b> #. This <u>buff</u> lasts for one turn. Afterwards, deals Ice DMG equal to @ <b>#3[p]</b> # of Yanqing's ATK to a single enemy.<br><br>@<b>Buff</b>#<br>Can buff combat ability for a period of time, which can be dispelled unless otherwise specified.",
             "Params": [
                 [
                     0.6,
@@ -199,7 +199,6 @@ var _avatarskill_ = {
             ],
             "BP": 0,
             "SPAdd": 5.0,
-            "SPNeed": 140.0,
             "AttackType": "Ultra",
             "Stance": [
                 3.0,
@@ -211,11 +210,11 @@ var _avatarskill_ = {
     },
     "120904": {
         "Pre": {
-            "Name": "呼影剣",
+            "Name": "One With the Sword",
             "MaxLevel": 15,
-            "Type": "天賦",
-            "Tag": "単体攻撃",
-            "Desc": "彦卿に「智剣連心」がある場合、攻撃を受ける確率ダウン、自身の会心率+@ <b>#1[p]</b> #、会心ダメージ+@ <b>#2[p]</b> #。敵に攻撃を行った後、@ <b>#3[p]</b> #の<u>固定確率</u>で<u>追加攻撃</u>を行い、敵に彦卿の攻撃力@ <b>#4[p]</b> #分の氷属性ダメージを与え、 <b>#6[p]</b> の<u>基礎確率</u>で敵を凍結状態にする、1ターン継続。<br>凍結状態の敵は行動できず、ターンが回ってくるたびに彦卿の攻撃力@ <b>#5[p]</b> #分の氷属性<u>付加ダメージ</u>を受ける。<br>彦卿がダメージを受けると「智剣連心」が解除される。<br><br>@<b>追加攻撃</b>#<br>条件を満たした時に自動で発動し、さらにターゲットに攻撃を1回行う。<br><br>@<b>付加ダメージ</b>#<br>攻撃を受けたターゲットがさらにダメージを1回受ける。このダメージは攻撃とは見なされない。",
+            "Type": "Talent",
+            "Tag": "Single Target",
+            "Desc": "When Soulsteel Sync is active, Yanqing is less likely to be attacked by enemies. Yanqing's CRIT Rate increases by @ <b>#1[p]</b> # and his CRIT DMG increases by @ <b>#2[p]</b> #. After Yanqing attacks an enemy, there is a @ <b>#3[p]</b> # <u>fixed chance</u> to perform a <u>follow-up attack</u>, dealing Ice DMG equal to @ <b>#4[p]</b> # of Yanqing's ATK to the enemy, which has a  <b>#6[p]</b>  <u>base chance</u> to Freeze the enemy for 1 turn.<br>The Frozen target cannot take action and receives <u>Additional</u> Ice DMG equal to @ <b>#5[p]</b> # of Yanqing's ATK at the beginning of each turn.<br>When Yanqing receives DMG, the Soulsteel Sync effect will disappear.<br><br>@<b>Follow-Up Attack</b>#<br>Unleashes an extra attack on the target. This effect is triggered automatically when requirements are met.<br><br>@<b>Additional DMG</b>#<br>Causes the target being hit to take extra DMG, which is not considered an attack.",
             "Params": [
                 [
                     0.15,
@@ -350,11 +349,11 @@ var _avatarskill_ = {
     },
     "120906": {
         "Pre": {
-            "Name": "攻撃",
+            "Name": "Attack",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "敵を攻撃。戦闘に入った後、敵の対応する属性の靭性を削る。",
+            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
             "Params": [
                 []
             ],
@@ -371,11 +370,11 @@ var _avatarskill_ = {
     },
     "120907": {
         "Pre": {
-            "Name": "御剣真訣",
+            "Name": "The One True Sword",
             "MaxLevel": 1,
-            "Type": "秘技",
-            "Tag": "強化",
-            "Desc": "秘技を使用した後、次の戦闘開始時、残りHPが <b>#1[p]</b> 以上の敵に対して、彦卿の与ダメージ+ <b>#2[p]</b> 、 <b>#3[f]</b> ターン継続。",
+            "Type": "Technique",
+            "Tag": "Enhance",
+            "Desc": "After using his Technique, at the start of the next battle, Yanqing deals  <b>#2[p]</b>  more DMG for  <b>#3[f]</b>  turn(s) to enemies whose current HP is  <b>#1[p]</b>  or higher.",
             "Params": [
                 [
                     0.5,
@@ -405,18 +404,18 @@ var _avatarskilltree_ = {
                 "HPAddedRatio": 0.1
             },
             "Tree1": {
-                "Name": "頒氷",
-                "Desc": "攻撃を行った後、氷属性の弱点がある敵に、彦卿の攻撃力 <b><color style='color:#f29e38'>30.0%</color></b> 分の氷属性付加ダメージを与える。",
+                "Name": "Icing on the Kick",
+                "Desc": "When Yanqing attacks, deals Additional Ice DMG equal to  <b><color style='color:#f29e38'>30.0%</color></b>  of Yanqing's ATK to enemies with Ice Weakness.",
                 "Icon": "SkillIcon_1209_SkillTree1"
             },
             "Tree2": {
-                "Name": "凌霜",
-                "Desc": "「智剣連心」がある場合、効果抵抗+ <b><color style='color:#f29e38'>20.0%</color></b> 。",
+                "Name": "Frost Favors the Brave",
+                "Desc": "When Soulsteel Sync is active, Effect RES increases by  <b><color style='color:#f29e38'>20.0%</color></b> .",
                 "Icon": "SkillIcon_1209_SkillTree2"
             },
             "Tree3": {
-                "Name": "軽呂",
-                "Desc": "会心が発生した時、速度+ <b><color style='color:#f29e38'>10.0%</color></b> 、 <b><color style='color:#f29e38'>2.0</color></b> ターン継続。",
+                "Name": "Gentle Blade",
+                "Desc": "When a CRIT Hit is triggered, increases SPD by  <b><color style='color:#f29e38'>10.0%</color></b>  for  <b><color style='color:#f29e38'>2.0</color></b>  turn(s).",
                 "Icon": "SkillIcon_1209_SkillTree3"
             }
         }
@@ -427,48 +426,48 @@ var _avatarrank_ = {
     "120901": {
         "Pre": {
             "Rank": 1,
-            "Name": "素刃",
-            "Desc": "彦卿が敵に攻撃を行う時、その敵が凍結状態の場合、敵に彦卿の攻撃力 <b><color style='color:#f29e38'>60.0%</color></b> 分の氷属性付加ダメージを与える。",
+            "Name": "Svelte Saber",
+            "Desc": "When Yanqing attacks a Frozen enemy, he deals Additional Ice DMG equal to  <b><color style='color:#f29e38'>60.0%</color></b>  of his ATK.",
             "Icon": "SkillIcon_1209_Rank1"
         }
     },
     "120902": {
         "Pre": {
             "Rank": 2,
-            "Name": "空明",
-            "Desc": "彦卿に「智剣連心」がある場合、さらにEP回復効率+ <b><color style='color:#f29e38'>10.0%</color></b> 。",
+            "Name": "Supine Serenade",
+            "Desc": "When Soulsteel Sync is active, Energy Regeneration Rate increases by an extra  <b><color style='color:#f29e38'>10.0%</color></b> .",
             "Icon": "SkillIcon_1209_Rank2"
         }
     },
     "120903": {
         "Pre": {
             "Rank": 3,
-            "Name": "剣胎",
-            "Desc": "戦闘スキルのLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。通常攻撃のLv.+1、最大Lv. <b><color style='color:#f29e38'>10</color></b> まで。",
+            "Name": "Sword Savant",
+            "Desc": "Skill Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .<br>Basic ATK Lv. +1, up to a maximum of Lv.  <b><color style='color:#f29e38'>10</color></b> .",
             "Icon": "SkillIcon_1209_BP"
         }
     },
     "120904": {
         "Pre": {
             "Rank": 4,
-            "Name": "霜厲",
-            "Desc": "残りHPが <b><color style='color:#f29e38'>80.0%</color></b> 以上の時、自身の氷属性耐性貫通+ <b><color style='color:#f29e38'>12.0%</color></b> 。",
+            "Name": "Searing Sting",
+            "Desc": "When the current HP percentage is  <b><color style='color:#f29e38'>80.0%</color></b>  or higher, Ice RES PEN increases by  <b><color style='color:#f29e38'>12.0%</color></b> .",
             "Icon": "SkillIcon_1209_Rank4"
         }
     },
     "120905": {
         "Pre": {
             "Rank": 5,
-            "Name": "武骨",
-            "Desc": "必殺技のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。天賦のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。",
+            "Name": "Surging Strife",
+            "Desc": "Ultimate Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .<br>Talent Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .",
             "Icon": "SkillIcon_1209_Ultra"
         }
     },
     "120906": {
         "Pre": {
             "Rank": 6,
-            "Name": "自在",
-            "Desc": "敵を倒した時、「智剣連心」または必殺技のバフがある場合、それらの継続時間+1ターン。",
+            "Name": "Swift Swoop",
+            "Desc": "If the buffs from Soulsteel Sync or the Ultimate are in effect when an enemy is defeated, the duration of these buffs is extended by 1 turn.",
             "Icon": "SkillIcon_1209_Rank6"
         }
     }

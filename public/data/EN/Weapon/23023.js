@@ -1,7 +1,7 @@
 // Auto Generated
 
 var _weapondesc_ = {
-    "23023": "With the final card revealed, despondency, rage, acceptance, and sangfroid... A cascade of emotions drops onto the faces of his opponents.<br>\"Now that we're all here, why don't we spice things up a bit?\"<br>He puts in all his chips. Those who have cut their losses leave the table, cursing profanities and secretly hoping that he would lose.<br><br>Victories, reputation, fortune... He cares not for any of that. Instead, he's enthralled only by those moments that make his very life quiver —<br>After all, hell is but one choice away from heaven.<br><br>The chips are cast, sorrow fills the air, and the illusory sense of satisfaction dissipates in an instant when the dust finally settles.<br>\"All or nothing, I have not the luxury of choice...\""
+    "23023": "With the final card revealed, despondency, rage, acceptance, and sangfroid... A cascade of emotions drops onto the faces of his opponents.<br><i>\"Now that we're all here, why don't we spice things up a bit?\"</i><br>He puts in all his chips. Those who have cut their losses leave the table, cursing profanities and secretly hoping that he would lose.<br><br>Victories, reputation, fortune... He cares not for any of that. Instead, he's enthralled only by those moments that make his very life quiver —<br>After all, hell is but one choice away from heaven.<br><br>The chips are cast, sorrow fills the air, and the illusory sense of satisfaction dissipates in an instant when the dust finally settles.<br><i>\"All or nothing, I have not the luxury of choice...\"</i>"
 }
 
 var _weaponskill_ = {

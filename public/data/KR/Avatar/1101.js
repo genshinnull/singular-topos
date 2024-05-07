@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "110101": {
         "Pre": {
-            "Name": "바람의 탄환",
+            "Name": "Windrider Bullet",
             "MaxLevel": 9,
-            "Type": "일반 공격",
-            "Tag": "단일 공격",
-            "Desc": "지정된 단일 적에게 브로냐 공격력 @<b>#1[p]</b>#만큼의 바람 속성 피해를 가한다",
+            "Type": "Basic ATK",
+            "Tag": "Single Target",
+            "Desc": "Deals Wind DMG equal to @<b>#1[p]</b># of Bronya's ATK to a single enemy.",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "110102": {
         "Pre": {
-            "Name": "작전 재배치",
+            "Name": "Combat Redeployment",
             "MaxLevel": 15,
-            "Type": "전투 스킬",
-            "Tag": "서포트",
-            "Desc": "지정된 단일 아군의 <u>디버프 효과</u>를 1개 해제하며, 해당 목표는 즉시 행동하고, 가하는 피해가 @<b>#1[p]</b># 증가한다. 지속 시간: <b>#3[f]</b>턴.<br>자신에게 해당 스킬을 발동하면 즉시 행동 효과는 발동되지 않는다<br><br>@<b>디버프 효과</b>#<br>전투 중 디버프 효과가 있는 모든 지속 상태는 특별 설명이 없다면 해제할 수 있다",
+            "Type": "Skill",
+            "Tag": "Support",
+            "Desc": "Dispels a <u>debuff</u> from a single ally, allows them to immediately take action, and increases their DMG by @<b>#1[p]</b># for <b>#3[f]</b> turn(s).<br>When this Skill is used on Bronya herself, she cannot immediately take action again.<br><br>@<b>Debuff</b>#<br>Debuffs are negative status effects that render units weaker. Unless otherwise specified, debuffs can be dispelled.",
             "Params": [
                 [
                     0.33,
@@ -160,11 +160,11 @@ var _avatarskill_ = {
     },
     "110103": {
         "Pre": {
-            "Name": "벨로보그 행진곡",
+            "Name": "The Belobog March",
             "MaxLevel": 15,
-            "Type": "필살기",
-            "Tag": "서포트",
-            "Desc": "모든 아군의 공격력이 @<b>#1[p]</b># 증가하고, 동시에 브로냐 치명타 피해 @<b>#2[p]</b>#+@<b>#3[p]</b>#만큼의 치명타 피해가 증가한다. 지속 시간: <b>#4[f]</b>턴",
+            "Type": "Ultimate",
+            "Tag": "Support",
+            "Desc": "Increases the ATK of all allies by @<b>#1[p]</b>#, and increases their CRIT DMG equal to @<b>#2[p]</b># of Bronya's CRIT DMG plus @<b>#3[p]</b># for <b>#4[f]</b> turn(s).",
             "Params": [
                 [
                     0.33,
@@ -259,7 +259,6 @@ var _avatarskill_ = {
             ],
             "BP": 0,
             "SPAdd": 5.0,
-            "SPNeed": 120.0,
             "AttackType": "Ultra",
             "Stance": [
                 0.0,
@@ -271,11 +270,11 @@ var _avatarskill_ = {
     },
     "110104": {
         "Pre": {
-            "Name": "앞선 한 발",
+            "Name": "Leading the Way",
             "MaxLevel": 15,
-            "Type": "특성",
-            "Tag": "강화",
-            "Desc": "일반 공격 발동 후 브로냐의 다음번 <u>행동 게이지</u>가 @<b>#1[p]</b># 증가한다<br><br>@<b>행동 게이지 증가</b>#<br>목표의 다음 행동 전 대기 간격을 줄인다",
+            "Type": "Talent",
+            "Tag": "Enhance",
+            "Desc": "After using her Basic ATK, Bronya's next action will be <u>Advanced Forward</u> by @<b>#1[p]</b>#.<br><br>@<b>Action advanced</b>#<br>Reduces the target's waiting interval before the next action.",
             "Params": [
                 [
                     0.15
@@ -335,11 +334,11 @@ var _avatarskill_ = {
     },
     "110106": {
         "Pre": {
-            "Name": "공격",
+            "Name": "Attack",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "적을 공격하며, 전투 진입 후 적에게 대응하는 속성의 강인성을 소모시킨다",
+            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
             "Params": [
                 []
             ],
@@ -356,11 +355,11 @@ var _avatarskill_ = {
     },
     "110107": {
         "Pre": {
-            "Name": "깃발 아래",
+            "Name": "Banner of Command",
             "MaxLevel": 1,
-            "Type": "비술",
-            "Tag": "서포트",
-            "Desc": "비술 발동 후 다음 전투 시작 시 모든 아군의 공격력이 <b>#1[p]</b> 증가한다. 지속 시간: <b>#2[f]</b>턴",
+            "Type": "Technique",
+            "Tag": "Support",
+            "Desc": "After using Bronya's Technique, at the start of the next battle, all allies' ATK increases by <b>#1[p]</b> for <b>#2[f]</b> turn(s).",
             "Params": [
                 [
                     0.15,
@@ -389,18 +388,18 @@ var _avatarskilltree_ = {
                 "StatusResistanceBase": 0.1
             },
             "Tree1": {
-                "Name": "호령",
-                "Desc": "일반 공격의 치명타 확률이 <b><color style='color:#f29e38'>100%</color></b>까지 증가한다",
+                "Name": "Command",
+                "Desc": "The CRIT Rate for Basic ATK increases to <b><color style='color:#f29e38'>100%</color></b>.",
                 "Icon": "SkillIcon_1101_SkillTree1"
             },
             "Tree2": {
-                "Name": "진영",
-                "Desc": "전투 시작 시 모든 아군의 방어력이 <b><color style='color:#f29e38'>20.0%</color></b> 증가한다. 지속 시간: <b><color style='color:#f29e38'>2.0</color></b>턴",
+                "Name": "Battlefield",
+                "Desc": "At the start of the battle, all allies' DEF increases by <b><color style='color:#f29e38'>20.0%</color></b> for <b><color style='color:#f29e38'>2.0</color></b> turn(s).",
                 "Icon": "SkillIcon_1101_SkillTree2"
             },
             "Tree3": {
-                "Name": "군세",
-                "Desc": "브로냐가 필드에 있으면 모든 아군이 가하는 피해가 <b><color style='color:#f29e38'>10.0%</color></b> 증가한다",
+                "Name": "Military Might",
+                "Desc": "When Bronya is on the field, all allies deal <b><color style='color:#f29e38'>10.0%</color></b> more DMG.",
                 "Icon": "SkillIcon_1101_SkillTree3"
             }
         }
@@ -411,48 +410,48 @@ var _avatarrank_ = {
     "110101": {
         "Pre": {
             "Rank": 1,
-            "Name": "정신 무장, 전투력 비축",
-            "Desc": "전투 스킬 발동 시 <b><color style='color:#f29e38'>50.0%</color></b> 고정 확률로 전투 스킬 포인트를 1pt 회복하며, 해당 효과의 재발동 대기시간은 1턴이다",
+            "Name": "Hone Your Strength",
+            "Desc": "When using Skill, there is a <b><color style='color:#f29e38'>50.0%</color></b> fixed chance of recovering 1 Skill Point. This effect has a 1-turn cooldown.",
             "Icon": "SkillIcon_1101_Rank1"
         }
     },
     "110102": {
         "Pre": {
             "Rank": 2,
-            "Name": "빠른 행군",
-            "Desc": "전투 스킬 발동 시 지정된 아군은 행동 후 속도가 <b><color style='color:#f29e38'>30.0%</color></b> 증가한다. 지속 시간: 1턴",
+            "Name": "Quick March",
+            "Desc": "When using Skill, the target ally's SPD increases by <b><color style='color:#f29e38'>30.0%</color></b> after taking action, lasting for 1 turn.",
             "Icon": "SkillIcon_1101_Rank2"
         }
     },
     "110103": {
         "Pre": {
             "Rank": 3,
-            "Name": "포격 개시",
-            "Desc": "필살기 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 특성 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>",
+            "Name": "Bombardment",
+            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
             "Icon": "SkillIcon_1101_Ultra"
         }
     },
     "110104": {
         "Pre": {
             "Rank": 4,
-            "Name": "허점 공격",
-            "Desc": "다른 아군 캐릭터가 바람 속성 약점을 보유한 적에게 일반 공격을 발동하면, 브로냐는 즉시 추가 공격을 1회 발동하여 해당 목표에게 일반 공격 피해 <b><color style='color:#f29e38'>80.0%</color></b>만큼의 바람 속성 피해를 가한다. 해당 효과는 턴마다 1회 발동할 수 있다",
+            "Name": "Take by Surprise",
+            "Desc": "After an ally other than Bronya uses Basic ATK on an enemy with Wind Weakness, Bronya immediately launches a follow-up attack on the target, dealing Wind DMG equal to <b><color style='color:#f29e38'>80.0%</color></b> of Bronya's Basic ATK DMG. This effect can only be triggered 1 time per turn.",
             "Icon": "SkillIcon_1101_Rank4"
         }
     },
     "110105": {
         "Pre": {
             "Rank": 5,
-            "Name": "승승장구",
-            "Desc": "전투 스킬 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 일반 공격 레벨+1, 최대 Lv.<b><color style='color:#f29e38'>10</color></b>",
+            "Name": "Unstoppable",
+            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
             "Icon": "SkillIcon_1101_BP"
         }
     },
     "110106": {
         "Pre": {
             "Rank": 6,
-            "Name": "드높은 기세",
-            "Desc": "전투 스킬이 지정한 아군이 가하는 피해 증가 효과 지속 시간이 <b><color style='color:#f29e38'>1.0</color></b>턴 증가한다",
+            "Name": "Piercing Rainbow",
+            "Desc": "The duration of the DMG Boost effect placed by the Skill on the target ally increases by <b><color style='color:#f29e38'>1.0</color></b> turn(s).",
             "Icon": "SkillIcon_1101_Rank6"
         }
     }

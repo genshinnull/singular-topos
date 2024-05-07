@@ -184,7 +184,6 @@ var _avatarskill_ = {
             ],
             "BP": 0,
             "SPAdd": 5.0,
-            "SPNeed": 140.0,
             "AttackType": "Ultra",
             "Stance": [
                 3.0,
@@ -315,7 +314,7 @@ var _avatarskill_ = {
             "MaxLevel": 1,
             "Type": "Technique",
             "Tag": "Impair",
-            "Desc": "After using Technique, creates a dimension that Taunts nearby enemies, lasting for <b>#1[f]</b> second(s). After entering battle with enemies in this dimension, there is a <b>#2[p]</b> <u>base chance</u> to reduce each single enemy target's SPD by <b>#3[p]</b> for <b>#4[f]</b> turn(s). Only 1 dimension created by allies can exist at the same time.",
+            "Desc": "After using Technique, creates a special dimension that Taunts nearby enemies, lasting for <b>#1[f]</b> second(s). After entering battle with enemies in this special dimension, there is a <b>#2[p]</b> <u>base chance</u> to reduce each single enemy target's SPD by <b>#3[p]</b> for <b>#4[f]</b> turn(s). Only 1 dimension created by allies can exist at the same time.",
             "Params": [
                 [
                     10.0,

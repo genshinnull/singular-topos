@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "121301": {
         "Pre": {
-            "Name": "水華",
+            "Name": "Beneficent Lotus",
             "MaxLevel": 9,
-            "Type": "通常攻撃",
-            "Tag": "単体攻撃",
-            "Desc": "2段の攻撃を行い、指定した敵単体に丹恒・飲月の攻撃力@ <b>#1[p]</b> #分の虚数属性ダメージを与える。",
+            "Type": "Basic ATK",
+            "Tag": "Single Target",
+            "Desc": "Uses a 2-hit attack and deals Imaginary DMG equal to @ <b>#1[p]</b> # of Dan Heng • Imbibitor Lunae's ATK to a single enemy target.",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "121308": {
         "Pre": {
-            "Name": "瞬華",
+            "Name": "Transcendence",
             "MaxLevel": 9,
-            "Type": "通常攻撃",
-            "Tag": "単体攻撃",
-            "Desc": "3段の攻撃を行い、指定した敵単体に丹恒・飲月の攻撃力@ <b>#1[p]</b> #分の虚数属性ダメージを与える。",
+            "Type": "Basic ATK",
+            "Tag": "Single Target",
+            "Desc": "Uses a 3-hit attack and deals Imaginary DMG equal to @ <b>#1[p]</b> # of Dan Heng • Imbibitor Lunae's ATK to a single enemy target.",
             "Params": [
                 [
                     1.3
@@ -97,11 +97,11 @@ var _avatarskill_ = {
     },
     "121310": {
         "Pre": {
-            "Name": "天矢陰",
+            "Name": "Divine Spear",
             "MaxLevel": 9,
-            "Type": "通常攻撃",
-            "Tag": "拡散攻撃",
-            "Desc": "5段の攻撃を行い、指定した敵単体に丹恒・飲月の攻撃力@ <b>#1[p]</b> #分の虚数属性ダメージを与える。4段目以降の攻撃は隣接する敵にも丹恒・飲月の攻撃力@ <b>#2[p]</b> #分の虚数属性ダメージを与える。",
+            "Type": "Basic ATK",
+            "Tag": "Blast",
+            "Desc": "Uses a 5-hit attack and deals Imaginary DMG equal to @ <b>#1[p]</b> # of Dan Heng • Imbibitor Lunae's ATK to a single enemy target. From the fourth hit onward, simultaneously deals Imaginary DMG equal to @ <b>#2[p]</b> # of Dan Heng • Imbibitor Lunae's ATK to adjacent targets.",
             "Params": [
                 [
                     1.9,
@@ -153,11 +153,11 @@ var _avatarskill_ = {
     },
     "121312": {
         "Pre": {
-            "Name": "躍動せし耀鱗",
+            "Name": "Fulgurant Leap",
             "MaxLevel": 9,
-            "Type": "通常攻撃",
-            "Tag": "拡散攻撃",
-            "Desc": "7段の攻撃を行い、指定した敵単体に丹恒・飲月の攻撃力@ <b>#1[p]</b> #分の虚数属性ダメージを与える。4段目以降の攻撃は隣接する敵にも丹恒・飲月の攻撃力@ <b>#2[p]</b> #分の虚数属性ダメージを与える。",
+            "Type": "Basic ATK",
+            "Tag": "Blast",
+            "Desc": "Uses a 7-hit attack and deals Imaginary DMG equal to @ <b>#1[p]</b> # of Dan Heng • Imbibitor Lunae's ATK to a single enemy target. From the fourth hit onward, simultaneously deal Imaginary DMG equal to @ <b>#2[p]</b> # of Dan Heng • Imbibitor Lunae's ATK to adjacent targets.",
             "Params": [
                 [
                     2.5,
@@ -209,11 +209,11 @@ var _avatarskill_ = {
     },
     "121302": {
         "Pre": {
-            "Name": "龍力自在",
+            "Name": "Dracore Libre",
             "MaxLevel": 15,
-            "Type": "戦闘スキル",
-            "Tag": "強化",
-            "Desc": "このスキルは通常攻撃を強化できる。このスキルを使用してもSPは消費されず、戦闘スキルを発動したとも見なされない。強化通常攻撃を行った後に、SPが消費される。通常攻撃は最大で3回まで強化できる。<br>1回強化、「水華」が「瞬華」に強化される。<br>2回強化、「水華」が「天矢陰」に強化される。<br>3回強化、「水華」が「躍動せし耀鱗」に強化される。<br>「天矢陰」または「躍動せし耀鱗」を発動した時、4段目以降の攻撃の前に、それぞれ「叱咤」を1層獲得し、丹恒・飲月の会心ダメージ+@ <b>#1[p]</b> #。この効果は最大で <b>#2[f]</b> 層累積でき、自身のターンが終了するまで継続。",
+            "Type": "Skill",
+            "Tag": "Enhance",
+            "Desc": "Enhances Basic ATK. Enhancements may be applied up to 3 times consecutively. Using this ability does not consume Skill Points and is not considered as using a Skill.<br>Enhanced once, Beneficent Lotus becomes Transcendence.<br>Enhanced twice, Beneficent Lotus becomes Divine Spear.<br>Enhanced thrice, Beneficent Lotus becomes Fulgurant Leap.<br>When using Divine Spear or Fulgurant Leap, starting from the fourth hit, 1 stack of Outroar is gained before every hit. Each stack of Outroar increases Dan Heng • Imbibitor Lunae's CRIT DMG by @ <b>#1[p]</b> #, for a max of  <b>#2[f]</b>  stacks. These stacks last until the end of his turn.",
             "Params": [
                 [
                     0.06,
@@ -289,11 +289,11 @@ var _avatarskill_ = {
     },
     "121303": {
         "Pre": {
-            "Name": "傲睨せし蒼龍、世を濯ぐ劫水",
+            "Name": "Azure's Aqua Ablutes All",
             "MaxLevel": 15,
-            "Type": "必殺技",
-            "Tag": "拡散攻撃",
-            "Desc": "3段の攻撃を行い、指定した敵単体に丹恒・飲月の攻撃力@ <b>#1[p]</b> #分の虚数属性ダメージを与え、隣接する敵に丹恒・飲月の攻撃力@ <b>#2[p]</b> #分の虚数属性ダメージを与える。自身は「逆鱗」を <b>#3[f]</b> 獲得する。<br>「逆鱗」は最大で <b>#4[f]</b> まで所持でき、丹恒・飲月のSPの代わりとして消費できる。また、「逆鱗」の消費はSP消費と見なされる。",
+            "Type": "Ultimate",
+            "Tag": "Blast",
+            "Desc": "Uses a 3-hit attack and deals Imaginary DMG equal to @ <b>#1[p]</b> # of Dan Heng • Imbibitor Lunae's ATK to a single enemy target. At the same time, deals Imaginary DMG equal to @ <b>#2[p]</b> # of Dan Heng • Imbibitor Lunae's ATK to adjacent targets. Then, obtains  <b>#3[f]</b>  Squama Sacrosancta.<br>It's possible to hold up to  <b>#4[f]</b>  Squama Sacrosancta, which can be used to offset Dan Heng • Imbibitor Lunae's consumption of skill points. Consuming Squama Sacrosancta is considered equivalent to consuming skill points.",
             "Params": [
                 [
                     1.8,
@@ -388,7 +388,6 @@ var _avatarskill_ = {
             ],
             "BP": 0,
             "SPAdd": 5.0,
-            "SPNeed": 140.0,
             "AttackType": "Ultra",
             "Stance": [
                 2.0,
@@ -400,11 +399,11 @@ var _avatarskill_ = {
     },
     "121304": {
         "Pre": {
-            "Name": "亢心",
+            "Name": "Righteous Heart",
             "MaxLevel": 15,
-            "Type": "天賦",
-            "Tag": "強化",
-            "Desc": "丹恒・飲月は1段の攻撃を行うたびに「亢心」を1層獲得する。「亢心」1層につき自身の与ダメージ+@ <b>#1[p]</b> #、この効果は最大で <b>#2[f]</b> 層獲得できる。「亢心」の効果は自身のターンが終了するまで継続。",
+            "Type": "Talent",
+            "Tag": "Enhance",
+            "Desc": "After each hit dealt during an attack, Dan Heng • Imbibitor Lunae gains 1 stack of Righteous Heart, increasing his DMG by @ <b>#1[p]</b> #. This effect can stack up to  <b>#2[f]</b>  time(s), lasting until the end of his turn.",
             "Params": [
                 [
                     0.05,
@@ -479,11 +478,11 @@ var _avatarskill_ = {
     },
     "121306": {
         "Pre": {
-            "Name": "攻撃",
+            "Name": "Attack",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "敵を攻撃。戦闘に入った後、敵の対応する属性の靭性を削る。",
+            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
             "Params": [
                 []
             ],
@@ -500,11 +499,11 @@ var _avatarskill_ = {
     },
     "121307": {
         "Pre": {
-            "Name": "掣空、虹の如し",
+            "Name": "Heaven-Quelling Prismadrakon",
             "MaxLevel": 1,
-            "Type": "秘技",
-            "Tag": "強化",
-            "Desc": "秘技を使用した後、 <b>#2[f]</b> 秒間継続する「遊龍」状態に入る。「遊龍」状態で攻撃すると、素早く前方に一定距離移動し、触れた敵を攻撃する。その間、敵のすべての攻撃を防げる。「遊龍」状態で敵を先制攻撃して戦闘に入った後、敵全体に丹恒・飲月の攻撃力 <b>#3[p]</b> 分の虚数属性ダメージを与え、自身は「逆鱗」を <b>#1[f]</b> 獲得する。",
+            "Type": "Technique",
+            "Tag": "Enhance",
+            "Desc": "After using his Technique, Dan Heng • Imbibitor Lunae enters the Leaping Dragon state for  <b>#2[f]</b>  seconds. While in the Leaping Dragon state, using his attack enables him to move forward rapidly for a set distance, attacking all enemies he touches and blocking all incoming attacks. After entering combat via attacking enemies in the Leaping Dragon state, Dan Heng • Imbibitor Lunae deals Imaginary DMG equal to  <b>#3[p]</b>  of his ATK to all enemies, and gains  <b>#1[f]</b>  Squama Sacrosancta.",
             "Params": [
                 [
                     1.0,
@@ -525,11 +524,11 @@ var _avatarskill_ = {
     },
     "121309": {
         "Pre": {
-            "Name": "キャンセル",
+            "Name": "Cancel",
             "MaxLevel": 1,
-            "Type": "戦闘スキル",
-            "Tag": "キャンセル",
-            "Desc": "強化をキャンセルする。",
+            "Type": "Skill",
+            "Tag": "Cancel",
+            "Desc": "Cancel Enhancement",
             "Params": [
                 []
             ],
@@ -555,18 +554,18 @@ var _avatarskilltree_ = {
                 "HPAddedRatio": 0.1
             },
             "Tree1": {
-                "Name": "伏辰",
-                "Desc": "戦闘開始時、EPを <b><color style='color:#f29e38'>15.0</color></b> 回復する。",
+                "Name": "Star Veil",
+                "Desc": "At the start of the battle, immediately regenerates  <b><color style='color:#f29e38'>15.0</color></b>  Energy.",
                 "Icon": "SkillIcon_1213_SkillTree1"
             },
             "Tree2": {
-                "Name": "修禹",
-                "Desc": "行動制限系デバフに抵抗する確率+ <b><color style='color:#f29e38'>35.0%</color></b> 。",
+                "Name": "Aqua Reign",
+                "Desc": "Increases the chance to resist Crowd Control debuffs by  <b><color style='color:#f29e38'>35.0%</color></b> .",
                 "Icon": "SkillIcon_1213_SkillTree2"
             },
             "Tree3": {
-                "Name": "啓蟄",
-                "Desc": "虚数属性が弱点の敵にダメージを与える時、会心ダメージ+ <b><color style='color:#f29e38'>24.0%</color></b> 。",
+                "Name": "Jolt Anew",
+                "Desc": "When dealing DMG to enemy targets with Imaginary Weakness, CRIT DMG increases by  <b><color style='color:#f29e38'>24.0%</color></b> .",
                 "Icon": "SkillIcon_1213_SkillTree3"
             }
         }
@@ -577,48 +576,48 @@ var _avatarrank_ = {
     "121301": {
         "Pre": {
             "Rank": 1,
-            "Name": "九天",
-            "Desc": "「亢心」の累積可能層数+ <b><color style='color:#f29e38'>4.0</color></b> 。1段の攻撃を行うたび、さらに「亢心」を1層獲得する。",
+            "Name": "Tethered to Sky",
+            "Desc": "Increases the stackable Righteous Heart count by  <b><color style='color:#f29e38'>4.0</color></b> , and gains 1 extra stack of Righteous Heart for each hit during an attack.",
             "Icon": "SkillIcon_1213_Rank1"
         }
     },
     "121302": {
         "Pre": {
             "Rank": 2,
-            "Name": "九旒",
-            "Desc": "必殺技を発動した後、丹恒・飲月の行動順が <b><color style='color:#f29e38'>100%</color></b> 早まり、さらに「逆鱗」を1獲得する。",
+            "Name": "Imperium On Cloud Nine",
+            "Desc": "After using his Ultimate, Dan Heng • Imbibitor Lunae's action is Advanced Forward by  <b><color style='color:#f29e38'>100%</color></b>  and gains 1 extra Squama Sacrosancta.",
             "Icon": "SkillIcon_1213_Rank2"
         }
     },
     "121303": {
         "Pre": {
             "Rank": 3,
-            "Name": "雲旗",
-            "Desc": "戦闘スキルのLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。通常攻撃のLv.+1、最大Lv. <b><color style='color:#f29e38'>10</color></b> まで。",
+            "Name": "Clothed in Clouds",
+            "Desc": "Skill Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .<br>Basic ATK Lv. +1, up to a maximum of Lv.  <b><color style='color:#f29e38'>10</color></b> .",
             "Icon": "SkillIcon_1213_BP"
         }
     },
     "121304": {
         "Pre": {
             "Rank": 4,
-            "Name": "嘲風",
-            "Desc": "「叱咤」のバフ効果が、自身の次のターンが終了するまで継続するようになる。",
+            "Name": "Zephyr's Bliss",
+            "Desc": "The buff effect granted by Outroar lasts until the end of this character's next turn.",
             "Icon": "SkillIcon_1213_Rank4"
         }
     },
     "121305": {
         "Pre": {
             "Rank": 5,
-            "Name": "凌雲",
-            "Desc": "必殺技のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。天賦のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。",
+            "Name": "Fall is the Pride",
+            "Desc": "Ultimate Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .<br>Talent Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .",
             "Icon": "SkillIcon_1213_Ultra"
         }
     },
     "121306": {
         "Pre": {
             "Rank": 6,
-            "Name": "黄龍",
-            "Desc": "丹恒・飲月以外の味方が必殺技を発動した後、丹恒・飲月が発動する次の「躍動せし耀鱗」の虚数属性耐性貫通+ <b><color style='color:#f29e38'>20.0%</color></b> 。この効果は最大で <b><color style='color:#f29e38'>3.0</color></b> 層累積できる。",
+            "Name": "Reign, Returned",
+            "Desc": "After any other ally uses their Ultimate, the Imaginary RES PEN of Dan Heng • Imbibitor Lunae's next Fulgurant Leap attack increases by  <b><color style='color:#f29e38'>20.0%</color></b> . This effect can stack up to  <b><color style='color:#f29e38'>3.0</color></b>  time(s).",
             "Icon": "SkillIcon_1213_Rank6"
         }
     }

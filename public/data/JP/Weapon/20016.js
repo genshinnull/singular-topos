@@ -1,15 +1,15 @@
 // Auto Generated
 
 var _weapondesc_ = {
-    "20016": "凝縮された時間から得られる希薄な力。一瞬にも満たない刹那が、壮絶な運命を織りなす。<br><br><i>「どうすれば星の過去がより完璧になる？今、すぐ、その星を砕け」</i>"
+    "20016": "A drop of strength condensed from time itself. All the seemingly insignificant moments come together to form the magnificent choir of fate.<br><br><i>\"How does one make perfect the past of a planet? Now — immediately — rend the planet asunder.\"</i>"
 }
 
 var _weaponskill_ = {
     "20016": {
         "Live": {
-            "Name": "レギオン",
+            "Name": "Legion",
             "Desc": [
-                "装備キャラの残りHPが <b>80.0%</b> 未満の場合、会心率+ <color style='color:#f29e38;'>12.0%</color> / <color style='color:#f29e38;'>15.0%</color> / <color style='color:#f29e38;'>18.0%</color> / <color style='color:#f29e38;'>21.0%</color> / <color style='color:#f29e38;'>24.0%</color> 。"
+                "If the wearer's current HP is lower than  <b>80.0%</b> , CRIT Rate increases by <color style='color:#f29e38;'>12.0%</color> / <color style='color:#f29e38;'>15.0%</color> / <color style='color:#f29e38;'>18.0%</color> / <color style='color:#f29e38;'>21.0%</color> / <color style='color:#f29e38;'>24.0%</color> ."
             ]
         }
     }

@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "110701": {
         "Pre": {
-            "Name": "나도 도움이 되고 싶어",
+            "Name": "I Want to Help",
             "MaxLevel": 9,
-            "Type": "일반 공격",
-            "Tag": "단일 공격",
-            "Desc": "지정된 단일 적에게 클라라 공격력 @<b>#1[p]</b>#만큼의 물리 속성 피해를 준다",
+            "Type": "Basic ATK",
+            "Tag": "Single Target",
+            "Desc": "Deals Physical DMG equal to @<b>#1[p]</b># of Clara's ATK to a single enemy.",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "110702": {
         "Pre": {
-            "Name": "스바로그 씨가 보고 있어",
+            "Name": "Svarog Watches Over You",
             "MaxLevel": 15,
-            "Type": "전투 스킬",
-            "Tag": "범위 공격",
-            "Desc": "모든 적에게 클라라 공격력 @<b>#1[p]</b>#만큼의 물리 속성 피해를 주며 스바로그에게 [반격 표식]이 부여된 모든 적에게 추가로 클라라 공격력 @<b>#2[p]</b>#만큼의 물리 속성 피해를 준다.<br>전투 스킬 발동 후 모든 [반격 표식]이 무효화된다",
+            "Type": "Skill",
+            "Tag": "AoE",
+            "Desc": "Deals Physical DMG equal to @<b>#1[p]</b># of Clara's ATK to all enemies, and additionally deals Physical DMG equal to @<b>#2[p]</b># of Clara's ATK to enemies marked by Svarog with a Mark of Counter.<br>All Marks of Counter will be removed after this Skill is used.",
             "Params": [
                 [
                     0.6,
@@ -130,11 +130,11 @@ var _avatarskill_ = {
     },
     "110703": {
         "Pre": {
-            "Name": "명령 아닌 약속",
+            "Name": "Promise, Not Command",
             "MaxLevel": 15,
-            "Type": "필살기",
-            "Tag": "강화",
-            "Desc": "필살기 발동 후 클라라가 적에게 받는 피해가 추가로 @<b>#4[p]</b># 감소하고, 적에게 피격될 확률이 대폭 증가한다. 지속 시간: <b>#3[f]</b>턴.<br>동시에 스바로그의 <u>반격</u>이 강화되어 임의의 아군이 피격 후 스바로그는 바로 <u>반격</u>하며, 적에게 가하는 피해 배율이 @<b>#2[p]</b># 증가하고 인접한 목표에게 주목표에게 가하는 <b>50%</b>만큼의 피해를 준다. 강화 효과는 <b>#5[f]</b>회 적용된다<br><br>@<b>반격</b>#<br>목표가 공격을 받으면 자동으로 발동되는 효과. 공격자에게 추가로 공격을 1회 발동한다.\\n반격은 추가 공격으로 간주한다",
+            "Type": "Ultimate",
+            "Tag": "Enhance",
+            "Desc": "After Clara uses Ultimate, DMG dealt to her is reduced by an extra @<b>#4[p]</b>#, and she has greatly increased chances of being attacked by enemies for <b>#3[f]</b> turn(s).<br>In addition, Svarog's <u>Counter</u> is enhanced. When an ally is attacked, Svarog immediately launches a <u>Counter</u>, and its DMG multiplier against the enemy increases by @<b>#2[p]</b>#. Enemies adjacent to it take <b>50%</b> of the DMG dealt to the target enemy. Enhanced <u>Counter(s)</u> can take effect <b>#5[f]</b> time(s).<br><br>@<b>Counter</b>#<br>An effect that automatically triggers when the target is attacked, which unleashes an extra attack on the attacker.<br>Counter is also considered a follow-up attack.",
             "Params": [
                 [
                     5.0,
@@ -244,7 +244,6 @@ var _avatarskill_ = {
             ],
             "BP": 0,
             "SPAdd": 5.0,
-            "SPNeed": 110.0,
             "AttackType": "Ultra",
             "Stance": [
                 0.0,
@@ -256,11 +255,11 @@ var _avatarskill_ = {
     },
     "110704": {
         "Pre": {
-            "Name": "우리는 가족이니까",
+            "Name": "Because We're Family",
             "MaxLevel": 15,
-            "Type": "특성",
-            "Tag": "단일 공격",
-            "Desc": "스바로그의 가호하에 클라라가 적에게 받는 피해가 <b>#3[p]</b> 감소한다. 스바로그는 클라라를 공격한 적에게 [반격 표식]을 남기고 스바로그의 <u>반격</u>을 받아 클라라 공격력 @<b>#2[p]</b>#만큼의 물리 속성 피해를 가한다",
+            "Type": "Talent",
+            "Tag": "Single Target",
+            "Desc": "Under the protection of Svarog, DMG taken by Clara when hit by enemy attacks is reduced by <b>#3[p]</b>. Svarog will mark enemies who attack Clara with his Mark of Counter and retaliate with a <u>Counter</u>, dealing Physical DMG equal to @<b>#2[p]</b># of Clara's ATK.",
             "Params": [
                 [
                     1.0,
@@ -350,11 +349,11 @@ var _avatarskill_ = {
     },
     "110706": {
         "Pre": {
-            "Name": "공격",
+            "Name": "Attack",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "적을 공격하며, 전투 진입 후 적에게 대응하는 속성의 강인성을 소모시킨다",
+            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
             "Params": [
                 []
             ],
@@ -371,11 +370,11 @@ var _avatarskill_ = {
     },
     "110707": {
         "Pre": {
-            "Name": "승리를 위한 작은 대가",
+            "Name": "A Small Price for Victory",
             "MaxLevel": 1,
-            "Type": "비술",
+            "Type": "Technique",
             "Tag": "",
-            "Desc": "적을 바로 공격하며, 전투 진입 후 클라라가 적에게 피격될 확률이 증가한다. 지속 시간: <b>#1[f]</b>턴",
+            "Desc": "Immediately attacks the enemy. Upon entering battle, the chance Clara will be attacked by enemies increases for <b>#1[f]</b> turn(s).",
             "Params": [
                 [
                     2.0,
@@ -404,18 +403,18 @@ var _avatarskilltree_ = {
                 "HPAddedRatio": 0.1
             },
             "Tree1": {
-                "Name": "가족",
-                "Desc": "피격 시 <b><color style='color:#f29e38'>35.0%</color></b>의 고정 확률로 자신의 디버프 효과 1개가 해제된다",
+                "Name": "Kinship",
+                "Desc": "When attacked, this character has a <b><color style='color:#f29e38'>35.0%</color></b> fixed chance to remove a debuff placed on them.",
                 "Icon": "SkillIcon_1107_SkillTree1"
             },
             "Tree2": {
-                "Name": "수호",
-                "Desc": "제어류 디버프 상태 저항 확률이 <b><color style='color:#f29e38'>35.0%</color></b> 증가한다",
+                "Name": "Under Protection",
+                "Desc": "The chance to resist Crowd Control Debuffs increases by <b><color style='color:#f29e38'>35.0%</color></b>.",
                 "Icon": "SkillIcon_1107_SkillTree2"
             },
             "Tree3": {
-                "Name": "복수",
-                "Desc": "스바로그의 반격이 가하는 피해가 <b><color style='color:#f29e38'>30.0%</color></b> 증가한다",
+                "Name": "Revenge",
+                "Desc": "Increases Svarog's Counter DMG by <b><color style='color:#f29e38'>30.0%</color></b>.",
                 "Icon": "SkillIcon_1107_SkillTree3"
             }
         }
@@ -426,48 +425,48 @@ var _avatarrank_ = {
     "110701": {
         "Pre": {
             "Rank": 1,
-            "Name": "거대한 뒷모습",
-            "Desc": "전투 스킬 발동 후 적의 [반격 표식]을 해제하지 않는다",
+            "Name": "A Tall Figure",
+            "Desc": "Using Skill will not remove Marks of Counter on the enemy.",
             "Icon": "SkillIcon_1107_Rank1"
         }
     },
     "110702": {
         "Pre": {
             "Rank": 2,
-            "Name": "꼭 껴안아주기",
-            "Desc": "필살기 발동 후 공격력이 <b><color style='color:#f29e38'>30.0%</color></b> 증가한다. 지속 시간: <b><color style='color:#f29e38'>2.0</color></b>턴",
+            "Name": "A Tight Embrace",
+            "Desc": "After using the Ultimate, ATK increases by <b><color style='color:#f29e38'>30.0%</color></b> for <b><color style='color:#f29e38'>2.0</color></b> turn(s).",
             "Icon": "SkillIcon_1107_Rank2"
         }
     },
     "110703": {
         "Pre": {
             "Rank": 3,
-            "Name": "차가운 강철 갑옷",
-            "Desc": "전투 스킬 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 일반 공격 레벨+1, 최대 Lv.<b><color style='color:#f29e38'>10</color></b>",
+            "Name": "Cold Steel Armor",
+            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
             "Icon": "SkillIcon_1107_BP"
         }
     },
     "110704": {
         "Pre": {
             "Rank": 4,
-            "Name": "가족의 따스함",
-            "Desc": "피격 후 클라라가 받는 피해가 <b><color style='color:#f29e38'>30.0%</color></b> 감소하며, 해당 효과는 자신의 다음번 턴까지 지속된다",
+            "Name": "Family's Warmth",
+            "Desc": "After Clara is hit, the DMG taken by Clara is reduced by <b><color style='color:#f29e38'>30.0%</color></b>. This effect lasts until the start of her next turn.",
             "Icon": "SkillIcon_1107_Rank4"
         }
     },
     "110705": {
         "Pre": {
             "Rank": 5,
-            "Name": "아주 작은 약속",
-            "Desc": "필살기 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 특성 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>",
+            "Name": "A Small Promise",
+            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
             "Icon": "SkillIcon_1107_Ultra"
         }
     },
     "110706": {
         "Pre": {
             "Rank": 6,
-            "Name": "오랜 단짝",
-            "Desc": "다른 아군이 피격 후 스바로그는 <b><color style='color:#f29e38'>50.0%</color></b>의 고정 확률로 공격자에게 반격하며 공격 목표에게 [반격 표식]을 부여한다. 필살기 발동 시 반격 강화 횟수가 추가로 <b><color style='color:#f29e38'>1.0</color></b>회 증가한다",
+            "Name": "Long Company",
+            "Desc": "After other allies are hit, Svarog also has a <b><color style='color:#f29e38'>50.0%</color></b> fixed chance to trigger a Counter on the attacker and mark them with a Mark of Counter. When using Ultimate, the number of Enhanced Counters increases by <b><color style='color:#f29e38'>1.0</color></b>.",
             "Icon": "SkillIcon_1107_Rank6"
         }
     }

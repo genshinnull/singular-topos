@@ -1,15 +1,15 @@
 // Auto Generated
 
 var _weapondesc_ = {
-    "21037": "<i>「僕が信じられないのかい？」</i><br>彼は挑発的な顔で目の前の男を見つめると、銃を取り出した。そして虚空に向け、弾が最後の1発になるまで引き金を引く。<br><br><i>「どうやら協力関係を築くためには、僕のやり方を見せないといけないらしい」</i><br>彼は銃を相手に握らせてからシリンダーを回し、そのまま銃口を自分に向けた。<br><br>そして引き金を連続で引くと、カチッという音が3回鳴った後、彼は笑みをこぼした。<br><i>「人生とは壮大なギャンブルであり、最後の勝者はいつだってこの僕なんだ」</i>"
+    "21037": "<i>\"You don't believe me?\"</i><br>He provocatively looks at the man before him, then draws out a revolver, empties its cylinder, and leaves a single shot in the chamber.<br><br><i>\"Seems like I'll need to get you up to speed on how I do things if our cooperation were to remain amicable.\"</i><br>He pushes the gun into his opponent's hand, spins the cylinder, and points the barrel to his own chest.<br><br>He pulls the trigger repeatedly, and the smile on his face remains the same after three empty clicks.<br><i>\"Life is a grand gamble, and I'll always be the final victor.\"</i>"
 }
 
 var _weaponskill_ = {
     "21037": {
         "Live": {
-            "Name": "ベット",
+            "Name": "Wager",
             "Desc": [
-                "装備キャラの攻撃力+ <color style='color:#f29e38;'>12.0%</color> / <color style='color:#f29e38;'>14.0%</color> / <color style='color:#f29e38;'>16.0%</color> / <color style='color:#f29e38;'>18.0%</color> / <color style='color:#f29e38;'>20.0%</color> 。装備キャラが敵に攻撃を行い、会心が発生した後、「好運」を1層獲得する、最大で <b>4.0</b> 層累積できる。「好運」1層につき、装備キャラの会心ダメージ+ <color style='color:#f29e38;'>8.0%</color> / <color style='color:#f29e38;'>9.0%</color> / <color style='color:#f29e38;'>10.0%</color> / <color style='color:#f29e38;'>11.0%</color> / <color style='color:#f29e38;'>12.0%</color> 。「好運」は装備キャラのターン終了時に解除される。"
+                "Increases the wearer's ATK by <color style='color:#f29e38;'>12.0%</color> / <color style='color:#f29e38;'>14.0%</color> / <color style='color:#f29e38;'>16.0%</color> / <color style='color:#f29e38;'>18.0%</color> / <color style='color:#f29e38;'>20.0%</color> . When the wearer lands a CRIT hit on enemies, gains 1 stack of Good Fortune. This can stack up to  <b>4.0</b>  time(s). Every stack of Good Fortune increases the wearer's CRIT DMG by <color style='color:#f29e38;'>8.0%</color> / <color style='color:#f29e38;'>9.0%</color> / <color style='color:#f29e38;'>10.0%</color> / <color style='color:#f29e38;'>11.0%</color> / <color style='color:#f29e38;'>12.0%</color> . Good Fortune will be removed at the end of the wearer's turn."
             ]
         }
     }

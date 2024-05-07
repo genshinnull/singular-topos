@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "800201": {
         "Pre": {
-            "Name": "サヨナラ安打",
+            "Name": "Farewell Hit",
             "MaxLevel": 9,
-            "Type": "通常攻撃",
-            "Tag": "単体攻撃",
-            "Desc": "指定した敵単体に開拓者の攻撃力@ <b>#1[p]</b> #分の物理ダメージを与える。",
+            "Type": "Basic ATK",
+            "Tag": "Single Target",
+            "Desc": "Deals Physical DMG equal to @ <b>#1[p]</b> # of the Trailblazer's ATK to a single enemy.",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "800202": {
         "Pre": {
-            "Name": "安息ホームラン",
+            "Name": "RIP Home Run",
             "MaxLevel": 15,
-            "Type": "戦闘スキル",
-            "Tag": "拡散攻撃",
-            "Desc": "指定した敵単体および隣接する敵に開拓者の攻撃力@ <b>#1[p]</b> #分の物理ダメージを与える。",
+            "Type": "Skill",
+            "Tag": "Blast",
+            "Desc": "Deals Physical DMG equal to @ <b>#1[p]</b> # of the Trailblazer's ATK to a single enemy and enemies adjacent to it.",
             "Params": [
                 [
                     0.625
@@ -115,11 +115,11 @@ var _avatarskill_ = {
     },
     "800203": {
         "Pre": {
-            "Name": "スターダストエース",
+            "Name": "Stardust Ace",
             "MaxLevel": 15,
-            "Type": "必殺技",
-            "Tag": "強化",
-            "Desc": "2つの攻撃モードの内の1つを選択し全力のバッティングをお見舞いする。<br>「全勝・サヨナラ安打」：指定した敵単体に開拓者の攻撃力@ <b>#1[p]</b> #分の物理ダメージを与える。<br>「全勝・安息ホームラン」：指定した敵単体に開拓者の攻撃力@ <b>#2[p]</b> #分の物理ダメージを与え、隣接する敵に開拓者の攻撃力@ <b>#3[p]</b> #分の物理ダメージを与える。",
+            "Type": "Ultimate",
+            "Tag": "Enhance",
+            "Desc": "Choose between two attack modes to deliver a full strike.<br>Blowout: Farewell Hit deals Physical DMG equal to @ <b>#1[p]</b> # of the Trailblazer's ATK to a single enemy.<br>Blowout: RIP Home Run deals Physical DMG equal to @ <b>#2[p]</b> # of the Trailblazer's ATK to a single enemy, and Physical DMG equal to @ <b>#3[p]</b> # of the Trailblazer's ATK to enemies adjacent to it.",
             "Params": [
                 [
                     3.0,
@@ -199,7 +199,6 @@ var _avatarskill_ = {
             ],
             "BP": 0,
             "SPAdd": 5.0,
-            "SPNeed": 120.0,
             "AttackType": "Ultra",
             "Stance": [
                 0.0,
@@ -211,11 +210,11 @@ var _avatarskill_ = {
     },
     "800204": {
         "Pre": {
-            "Name": "盗塁牽制",
+            "Name": "Perfect Pickoff",
             "MaxLevel": 15,
-            "Type": "天賦",
-            "Tag": "強化",
-            "Desc": "敵を弱点撃破した後、攻撃力+@ <b>#1[p]</b> #、最大で <b>#2[f]</b> 回累積できる。",
+            "Type": "Talent",
+            "Tag": "Enhance",
+            "Desc": "Each time after this character inflicts Weakness Break on an enemy, ATK increases by @ <b>#1[p]</b> #. This effect stacks up to  <b>#2[f]</b>  time(s).",
             "Params": [
                 [
                     0.1,
@@ -290,11 +289,11 @@ var _avatarskill_ = {
     },
     "800206": {
         "Pre": {
-            "Name": "攻撃",
+            "Name": "Attack",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "敵を攻撃。戦闘に入った後、敵の対応する属性の靭性を削る。",
+            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
             "Params": [
                 []
             ],
@@ -311,11 +310,11 @@ var _avatarskill_ = {
     },
     "800207": {
         "Pre": {
-            "Name": "不滅三振",
+            "Name": "Immortal Third Strike",
             "MaxLevel": 1,
-            "Type": "秘技",
-            "Tag": "回復",
-            "Desc": "秘技を使用した後、味方全体のHPをそれぞれの最大HP <b>#1[p]</b> 分回復する。",
+            "Type": "Technique",
+            "Tag": "Restore",
+            "Desc": "Immediately heals all allies for  <b>#1[p]</b>  of their respective Max HP after using this Technique.",
             "Params": [
                 [
                     0.15
@@ -334,11 +333,11 @@ var _avatarskill_ = {
     },
     "800208": {
         "Pre": {
-            "Name": "全勝・サヨナラ安打",
+            "Name": "Blowout: Farewell Hit",
             "MaxLevel": 15,
-            "Type": "必殺技",
-            "Tag": "単体攻撃",
-            "Desc": "指定した敵単体に開拓者の攻撃力@ <b>#1[p]</b> #分の物理ダメージを与える。",
+            "Type": "Ultimate",
+            "Tag": "Single Target",
+            "Desc": "Deals Physical DMG equal to @ <b>#1[p]</b> # of the Trailblazer's ATK to a single enemy.",
             "Params": [
                 [
                     3.0
@@ -388,7 +387,6 @@ var _avatarskill_ = {
             ],
             "BP": 0,
             "SPAdd": 5.0,
-            "SPNeed": 120.0,
             "AttackType": "Ultra",
             "Stance": [
                 3.0,
@@ -400,11 +398,11 @@ var _avatarskill_ = {
     },
     "800209": {
         "Pre": {
-            "Name": "全勝・安息ホームラン",
+            "Name": "Blowout: RIP Home Run",
             "MaxLevel": 15,
-            "Type": "必殺技",
-            "Tag": "拡散攻撃",
-            "Desc": "指定した敵単体に開拓者の攻撃力@ <b>#1[p]</b> #分の物理ダメージを与え、隣接する敵に開拓者の攻撃力@ <b>#2[p]</b> #分の物理ダメージを与える。",
+            "Type": "Ultimate",
+            "Tag": "Blast",
+            "Desc": "Deals Physical DMG equal to @ <b>#1[p]</b> # of Trailblazer's ATK to a single enemy and Physical DMG equal to @ <b>#2[p]</b> # of Trailblazer's ATK to enemies adjacent to it.",
             "Params": [
                 [
                     1.8,
@@ -469,7 +467,6 @@ var _avatarskill_ = {
             ],
             "BP": 0,
             "SPAdd": 5.0,
-            "SPNeed": 120.0,
             "AttackType": "Ultra",
             "Stance": [
                 2.0,
@@ -490,18 +487,18 @@ var _avatarskilltree_ = {
                 "DefenceAddedRatio": 0.125
             },
             "Tree1": {
-                "Name": "力溜め",
-                "Desc": "戦闘開始時、EPを <b><color style='color:#f29e38'>15.0</color></b> 回復する。",
+                "Name": "Ready for Battle",
+                "Desc": "At the start of the battle, immediately regenerates  <b><color style='color:#f29e38'>15.0</color></b>  Energy.",
                 "Icon": "SkillIcon_8001_SkillTree1"
             },
             "Tree2": {
-                "Name": "堅靭",
-                "Desc": "天賦効果1層につき、開拓者の防御力+ <b><color style='color:#f29e38'>10.0%</color></b> 。",
+                "Name": "Perseverance",
+                "Desc": "Each Talent stack increases the Trailblazer's DEF by  <b><color style='color:#f29e38'>10.0%</color></b> .",
                 "Icon": "SkillIcon_8001_SkillTree2"
             },
             "Tree3": {
-                "Name": "闘志",
-                "Desc": "戦闘スキルまたは必殺技「全勝・安息ホームラン」を発動した時、指定した敵に対して与ダメージ+ <b><color style='color:#f29e38'>25.0%</color></b> 。",
+                "Name": "Fighting Will",
+                "Desc": "When using Skill or Ultimate \"Blowout: RIP Home Run,\" DMG dealt to the target enemy is increased by  <b><color style='color:#f29e38'>25.0%</color></b> .",
                 "Icon": "SkillIcon_8001_SkillTree3"
             }
         }
@@ -512,48 +509,48 @@ var _avatarrank_ = {
     "800201": {
         "Pre": {
             "Rank": 1,
-            "Name": "万界に墜臨した星芒",
-            "Desc": "必殺技で敵を倒した時、さらに開拓者のEPを <b><color style='color:#f29e38'>10.0</color></b> 回復する。この効果は1回の攻撃で1回まで発動できる。",
+            "Name": "A Falling Star",
+            "Desc": "When enemies are defeated due to the Trailblazer's Ultimate, the Trailblazer regenerates  <b><color style='color:#f29e38'>10.0</color></b>  extra Energy. This effect can only be triggered once per attack.",
             "Icon": "SkillIcon_8001_Rank1"
         }
     },
     "800202": {
         "Pre": {
             "Rank": 2,
-            "Name": "縁の下假合した人身",
-            "Desc": "攻撃を行った後、攻撃が命中した敵の弱点が物理の場合、開拓者の攻撃力 <b><color style='color:#f29e38'>5.0%</color></b> 分のHPを回復する。",
+            "Name": "An Unwilling Host",
+            "Desc": "Attacking enemies with Physical Weakness restores the Trailblazer's HP equal to  <b><color style='color:#f29e38'>5.0%</color></b>  of the Trailblazer's ATK.",
             "Icon": "SkillIcon_8001_Rank2"
         }
     },
     "800203": {
         "Pre": {
             "Rank": 3,
-            "Name": "前路を示す言霊",
-            "Desc": "戦闘スキルのLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。天賦のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。",
+            "Name": "A Leading Whisper",
+            "Desc": "Skill Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .<br>Talent Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .",
             "Icon": "SkillIcon_8001_BP"
         }
     },
     "800204": {
         "Pre": {
             "Rank": 4,
-            "Name": "毀滅の瞬間を凝視する瞳",
-            "Desc": "弱点撃破状態の敵に攻撃が命中した時、会心率+ <b><color style='color:#f29e38'>25.0%</color></b> 。",
+            "Name": "A Destructing Glance",
+            "Desc": "When attacking an enemy with Weakness Break, CRIT Rate is increased by  <b><color style='color:#f29e38'>25.0%</color></b> .",
             "Icon": "SkillIcon_8001_Rank4"
         }
     },
     "800205": {
         "Pre": {
             "Rank": 5,
-            "Name": "災劫に燃える再生の希望",
-            "Desc": "必殺技のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。通常攻撃のLv.+1、最大Lv. <b><color style='color:#f29e38'>10</color></b> まで。",
+            "Name": "A Surviving Hope",
+            "Desc": "Ultimate Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .<br>Basic ATK Lv. +1, up to a maximum of Lv.  <b><color style='color:#f29e38'>10</color></b> .",
             "Icon": "SkillIcon_8001_Ultra"
         }
     },
     "800206": {
         "Pre": {
             "Rank": 6,
-            "Name": "拓宇行天の意志",
-            "Desc": "開拓者が敵を倒した時も、天賦が発動する。",
+            "Name": "A Trailblazing Will",
+            "Desc": "The Trailblazer's Talent is also triggered when they defeat an enemy.",
             "Icon": "SkillIcon_8001_Rank6"
         }
     }

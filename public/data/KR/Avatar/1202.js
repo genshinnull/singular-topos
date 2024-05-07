@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "120201": {
         "Pre": {
-            "Name": "축객령",
+            "Name": "Dislodged",
             "MaxLevel": 9,
-            "Type": "일반 공격",
-            "Tag": "단일 공격",
-            "Desc": "지정된 단일 적에게 정운 공격력 @<b>#1[p]</b>#의 번개 속성 피해를 준다",
+            "Type": "Basic ATK",
+            "Tag": "Single Target",
+            "Desc": "Tingyun deals Lightning DMG equal to @<b>#1[p]</b># of her ATK to a single enemy.",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "120202": {
         "Pre": {
-            "Name": "정다운 화음",
+            "Name": "Soothing Melody",
             "MaxLevel": 15,
-            "Type": "전투 스킬",
-            "Tag": "서포트",
-            "Desc": "지정된 단일 아군에게 [축복]을 제공한다. 대상의 공격력을 @<b>#2[p]</b># 증가시키며 현재 정운 공격력의 @<b>#4[p]</b>#을 넘지 않는다.<br>[축복]을 획득한 대상은 공격 발동 후 추가로 자신의 공격력 @<b>#1[p]</b>#만큼의 번개 속성 <u>추가 피해</u>를 1회 가한다.<br>[축복] 지속 시간: <b>#3[f]</b>턴. 최근 정운의 전투 스킬 대상이 된 아군에게만 적용된다<br><br>@<b>추가 피해</b>#<br>피격자에게 추가로 1회 피해를 가한다. 이번 피해는 1회 공격을 가한 것으로 간주하지 않는다",
+            "Type": "Skill",
+            "Tag": "Support",
+            "Desc": "Grants a single ally with Benediction to increase their ATK by @<b>#2[p]</b>#, up to @<b>#4[p]</b># of Tingyun's current ATK.<br>When the ally with Benediction attacks, they will deal <u>Additional</u> Lightning DMG equal to @<b>#1[p]</b># of that ally's ATK for 1 time.<br>Benediction lasts for <b>#3[f]</b> turn(s) and is only effective on the most recent receiver of Tingyun's Skill.<br><br>@<b>Additional DMG</b>#<br>Causes the target being hit to take extra DMG, which is not considered an attack.",
             "Params": [
                 [
                     0.2,
@@ -160,11 +160,11 @@ var _avatarskill_ = {
     },
     "120203": {
         "Pre": {
-            "Name": "상서로운 구름의 기원",
+            "Name": "Amidst the Rejoicing Clouds",
             "MaxLevel": 15,
-            "Type": "필살기",
-            "Tag": "서포트",
-            "Desc": "지정된 단일 아군의 에너지를 <b>#1[f]</b>pt 회복하고, 목표가 가하는 피해가 @<b>#3[p]</b># 증가한다. 지속 시간: <b>#2[f]</b>턴",
+            "Type": "Ultimate",
+            "Tag": "Support",
+            "Desc": "Regenerates <b>#1[f]</b> Energy for a single ally and increases the target's DMG by @<b>#3[p]</b># for <b>#2[f]</b> turn(s).",
             "Params": [
                 [
                     50.0,
@@ -244,7 +244,6 @@ var _avatarskill_ = {
             ],
             "BP": 0,
             "SPAdd": 5.0,
-            "SPNeed": 130.0,
             "AttackType": "Ultra",
             "Stance": [
                 0.0,
@@ -256,11 +255,11 @@ var _avatarskill_ = {
     },
     "120204": {
         "Pre": {
-            "Name": "자전 폭풍",
+            "Name": "Violet Sparknado",
             "MaxLevel": 15,
-            "Type": "특성",
-            "Tag": "강화",
-            "Desc": "적이 정운의 공격을 받으면 [축복]을 획득한 목표는 즉시 해당 대상에게 자신 공격력 @<b>#1[p]</b>#만큼의 번개 속성 <u>추가 피해</u>를 가한다<br><br>@<b>추가 피해</b>#<br>피격자에게 추가로 1회 피해를 가한다. 이번 피해는 1회 공격을 가한 것으로 간주하지 않는다",
+            "Type": "Talent",
+            "Tag": "Enhance",
+            "Desc": "When an enemy is attacked by Tingyun, the ally with Benediction immediately deals <u>Additional</u> Lightning DMG equal to @<b>#1[p]</b># of that ally's ATK to the same enemy.<br><br>@<b>Additional DMG</b>#<br>Causes the target being hit to take extra DMG, which is not considered an attack.",
             "Params": [
                 [
                     0.3
@@ -320,11 +319,11 @@ var _avatarskill_ = {
     },
     "120206": {
         "Pre": {
-            "Name": "공격",
+            "Name": "Attack",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "적을 공격하며, 전투 진입 후 적에게 대응하는 속성의 강인성을 소모시킨다",
+            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
             "Params": [
                 []
             ],
@@ -341,11 +340,11 @@ var _avatarskill_ = {
     },
     "120207": {
         "Pre": {
-            "Name": "산들바람",
+            "Name": "Gentle Breeze",
             "MaxLevel": 1,
-            "Type": "비술",
-            "Tag": "서포트",
-            "Desc": "비술을 발동하는 즉시 자신의 에너지를 <b>#1[f]</b>pt 회복한다",
+            "Type": "Technique",
+            "Tag": "Support",
+            "Desc": "Tingyun immediately regenerates <b>#1[f]</b> Energy upon using her Technique.",
             "Params": [
                 [
                     50.0
@@ -373,18 +372,18 @@ var _avatarskilltree_ = {
                 "ThunderAddedRatio": 0.08
             },
             "Tree1": {
-                "Name": "청명",
-                "Desc": "전투 스킬 발동 시 정운의 속도가 <b><color style='color:#f29e38'>20.0%</color></b> 증가한다. 지속 시간: 1턴",
+                "Name": "Nourished Joviality",
+                "Desc": "Tingyun's SPD increases by <b><color style='color:#f29e38'>20.0%</color></b> for 1 turn after using Skill.",
                 "Icon": "SkillIcon_1202_SkillTree1"
             },
             "Tree3": {
-                "Name": "형통",
-                "Desc": "정운의 턴 시작 시 즉시 자신의 에너지를 <b><color style='color:#f29e38'>5.0</color></b>pt 회복한다",
+                "Name": "Jubilant Passage",
+                "Desc": "Tingyun immediately regenerates <b><color style='color:#f29e38'>5.0</color></b> Energy at the start of her turn.",
                 "Icon": "SkillIcon_1202_SkillTree3"
             },
             "Tree2": {
-                "Name": "재액 방지",
-                "Desc": "일반 공격이 가하는 피해가 <b><color style='color:#f29e38'>40.0%</color></b> 증가한다",
+                "Name": "Knell Subdual",
+                "Desc": "Increases Basic ATK DMG by <b><color style='color:#f29e38'>40.0%</color></b>.",
                 "Icon": "SkillIcon_1202_SkillTree2"
             }
         }
@@ -395,48 +394,48 @@ var _avatarrank_ = {
     "120201": {
         "Pre": {
             "Rank": 1,
-            "Name": "봄바람과 함께 불어오는 행운",
-            "Desc": "[축복] 효과를 획득한 단일 아군은 필살기 발동 후 속도가 <b><color style='color:#f29e38'>20.0%</color></b> 증가한다. 지속 시간:1턴",
+            "Name": "Windfall of Lucky Springs",
+            "Desc": "After using their Ultimate, the ally with Benediction gains a <b><color style='color:#f29e38'>20.0%</color></b> increase in SPD for 1 turn.",
             "Icon": "SkillIcon_1202_Rank1"
         }
     },
     "120202": {
         "Pre": {
             "Rank": 2,
-            "Name": "군자의 은혜에는 미소로 화답을",
-            "Desc": "[축복] 효과를 보유 중인 단일 아군이 적을 처치할 경우 에너지를 <b><color style='color:#f29e38'>5.0</color></b>pt 회복한다. 해당 효과는 턴당 1회만 발동한다",
+            "Name": "Gainfully Gives, Givingly Gains",
+            "Desc": "The ally with Benediction regenerates <b><color style='color:#f29e38'>5.0</color></b> Energy after defeating an enemy. This effect can only be triggered once per turn.",
             "Icon": "SkillIcon_1202_Rank2"
         }
     },
     "120203": {
         "Pre": {
             "Rank": 3,
-            "Name": "푸른 언덕의 유산",
-            "Desc": "필살기 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 일반 공격 레벨+1, 최대 Lv.<b><color style='color:#f29e38'>10</color></b>",
+            "Name": "Halcyon Bequest",
+            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
             "Icon": "SkillIcon_1202_Ultra"
         }
     },
     "120204": {
         "Pre": {
             "Rank": 4,
-            "Name": "명화는 변화하며 형세를 읽나니",
-            "Desc": "[축복] 효과로 인한 피해 배율이 <b><color style='color:#f29e38'>20.0%</color></b> 증가한다",
+            "Name": "Jovial Versatility",
+            "Desc": "The DMG multiplier provided by Benediction increases by <b><color style='color:#f29e38'>20.0%</color></b>.",
             "Icon": "SkillIcon_1202_Rank4"
         }
     },
     "120205": {
         "Pre": {
             "Rank": 5,
-            "Name": "여우의 태연함",
-            "Desc": "전투 스킬 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 특성 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>",
+            "Name": "Sauntering Coquette",
+            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
             "Icon": "SkillIcon_1202_BP"
         }
     },
     "120206": {
         "Pre": {
             "Rank": 6,
-            "Name": "평화는 모두를 부유하게 할지니",
-            "Desc": "필살기로 회복하는 아군 대상의 에너지가 <b><color style='color:#f29e38'>10.0</color></b>pt 증가한다",
+            "Name": "Peace Brings Wealth to All",
+            "Desc": "Ultimate regenerates <b><color style='color:#f29e38'>10.0</color></b> more Energy for the target ally.",
             "Icon": "SkillIcon_1202_Rank6"
         }
     }

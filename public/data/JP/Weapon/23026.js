@@ -1,7 +1,7 @@
 // Auto Generated
 
 var _weapondesc_ = {
-    "23026": "鏡の中で歳月が流れ、未熟だった少女は余裕のある歌手へと成長した。<br>彼女は鏡の中の自分を見つめる。時間はすべてを変えてしまったが、その緑色の両目だけは、依然として湖のように穏やかで、揺るぎない信念を語っているかのようだ。<br><br><i>「何だか機嫌がよさそうですね」</i><br><i>「ええ…今日は大事な『公演』があるから」</i><br><i>「そうですね…もうすぐ調和セレモニーのリハーサルが始まりますので、そろそろ楽屋に移動しましょう」</i><br>……<br><br>彼女は楽屋を出て、光り輝く劇場から離れていく。<br><i>「私の舞台はここではないわ」</i><br>そう言った彼女は、目を閉じて夜の闇の中に溶けていった。<br><i>「今までも、これからも、私の歌は……」</i><br><i>「希望を失った人々のためにある」</i>"
+    "23026": "Time flows through the mirror, metamorphosing the once inexperienced little girl into a seasoned songstress.<br>She studies her reflection in the mirror. Time has altered all but her green eyes, which still remain as serene as a lake, as if recounting an unshakable faith.<br><br><i>\"You seem in high spirits today.\"</i><br><i>\"Yes... after all, there's a very important 'performance'.\"</i><br><i>\"Indeed. The Charmony Festival's rehearsal is about to start. Please head to the preparation room.\"</i><br>...<br><br>She steps out from the dressing room, leaving behind the brilliant lights of the theater, fading into the distance.<br><i>\"My stage lies not here.\"</i><br>She closes her eyes, letting the night swallow her silhouette.<br><i>\"From the past to the present, my song has always been for...\"</i><br><i>\"For those who have lost hope.\"</i>"
 }
 
 var _weaponskill_ = {

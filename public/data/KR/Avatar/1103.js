@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "110301": {
         "Pre": {
-            "Name": "뇌명의 음계",
+            "Name": "Roaring Thunderclap",
             "MaxLevel": 9,
-            "Type": "일반 공격",
-            "Tag": "단일 공격",
-            "Desc": "지정된 단일 적에게 서벌 공격력 @<b>#1[p]</b>#만큼의 번개 속성 피해를 가한다",
+            "Type": "Basic ATK",
+            "Tag": "Single Target",
+            "Desc": "Deals Lightning DMG equal to @<b>#1[p]</b># of Serval's ATK to a single enemy.",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "110302": {
         "Pre": {
-            "Name": "전광석화의 순간",
+            "Name": "Lightning Flash",
             "MaxLevel": 15,
-            "Type": "전투 스킬",
-            "Tag": "확산",
-            "Desc": "지정된 단일 적에게 서벌 공격력 @<b>#1[p]</b>#만큼의 번개 속성 피해를 가하고, 인접한 목표에게 서벌 공격력 @<b>#2[p]</b>#만큼의 번개 속성 피해를 가한다. 또한, 피격된 적은 <b>#3[p]</b>의 <u>기본 확률</u>로 감전 상태에 빠진다. 지속 시간: <b>#4[f]</b>턴.<br>감전 상태의 적은 턴이 시작될 때마다 서벌 공격력 @<b>#5[p]</b>#만큼의 번개 속성 지속 피해를 받는다",
+            "Type": "Skill",
+            "Tag": "Blast",
+            "Desc": "Deals Lightning DMG equal to @<b>#1[p]</b># of Serval's ATK to a single enemy and Lightning DMG equal to @<b>#2[p]</b># of Serval's ATK to enemies adjacent to it, with a <b>#3[p]</b> <u>base chance</u> for enemies hit to become Shocked for <b>#4[f]</b> turn(s).<br>While Shocked, enemies take Lightning DoT equal to @<b>#5[p]</b># of Serval's ATK at the beginning of each turn.",
             "Params": [
                 [
                     0.7,
@@ -175,11 +175,11 @@ var _avatarskill_ = {
     },
     "110303": {
         "Pre": {
-            "Name": "매커니컬 피버 등장!",
+            "Name": "Here Comes the Mechanical Fever",
             "MaxLevel": 15,
-            "Type": "필살기",
-            "Tag": "범위 공격",
-            "Desc": "모든 적에게 서벌 공격력 @<b>#1[p]</b>#만큼의 번개 속성 피해를 가하고, 감전 상태의 적은 감전 상태 지속 시간이 <b>#2[f]</b>턴 증가한다",
+            "Type": "Ultimate",
+            "Tag": "AoE",
+            "Desc": "Deals Lightning DMG equal to @<b>#1[p]</b># of Serval's ATK to all enemies. Enemies already Shocked will extend the duration of their Shock state by <b>#2[f]</b> turn(s).",
             "Params": [
                 [
                     1.08,
@@ -244,7 +244,6 @@ var _avatarskill_ = {
             ],
             "BP": 0,
             "SPAdd": 5.0,
-            "SPNeed": 100.0,
             "AttackType": "Ultra",
             "Stance": [
                 0.0,
@@ -256,11 +255,11 @@ var _avatarskill_ = {
     },
     "110304": {
         "Pre": {
-            "Name": "타오르는 화음",
+            "Name": "Galvanic Chords",
             "MaxLevel": 15,
-            "Type": "특성",
-            "Tag": "강화",
-            "Desc": "공격 발동 후 모든 감전 상태의 적에게 서벌 공격력 @<b>#1[p]</b>#만큼의 번개 속성 <u>추가 피해</u>를 가한다<br><br>@<b>추가 피해</b>#<br>피격자에게 추가로 1회 피해를 가한다. 이번 피해는 1회 공격을 가한 것으로 간주하지 않는다",
+            "Type": "Talent",
+            "Tag": "Enhance",
+            "Desc": "After Serval attacks, deals <u>Additional</u> Lightning DMG equal to @<b>#1[p]</b># of Serval's ATK to all Shocked enemies.<br><br>@<b>Additional DMG</b>#<br>Causes the target being hit to take extra DMG, which is not considered an attack.",
             "Params": [
                 [
                     0.36
@@ -320,11 +319,11 @@ var _avatarskill_ = {
     },
     "110306": {
         "Pre": {
-            "Name": "공격",
+            "Name": "Attack",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "적을 공격하며, 전투 진입 후 적에게 대응하는 속성의 강인성을 소모시킨다",
+            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
             "Params": [
                 []
             ],
@@ -341,11 +340,11 @@ var _avatarskill_ = {
     },
     "110307": {
         "Pre": {
-            "Name": "굿나잇, 벨로보그",
+            "Name": "Good Night, Belobog",
             "MaxLevel": 1,
-            "Type": "비술",
+            "Type": "Technique",
             "Tag": "",
-            "Desc": "적을 바로 공격하며, 전투 진입 후 임의의 단일 적에게 서벌 공격력 <b>#4[p]</b>만큼의 번개 속성 피해를 가하고, <b>#1[p]</b>의 <u>기본 확률</u>로 각 단일 적을 감전 상태에 빠트린다. 지속 시간: <b>#3[f]</b>턴.<br>감전 상태의 적은 새로운 턴이 시작될 때마다 서벌 공격력 <b>#2[p]</b>만큼의 번개 속성 지속 피해를 받는다",
+            "Desc": "Immediately attacks the enemy. After entering battle, deals Lightning DMG equal to <b>#4[p]</b> of Serval's ATK to a random enemy, with a <b>#1[p]</b> <u>base chance</u> for all enemies to become Shocked for <b>#3[f]</b> turn(s).<br>While Shocked, enemies will take Lightning DoT equal to <b>#2[p]</b> of Serval's ATK at the beginning of each turn.",
             "Params": [
                 [
                     1.0,
@@ -376,18 +375,18 @@ var _avatarskilltree_ = {
                 "StatusResistanceBase": 0.1
             },
             "Tree1": {
-                "Name": "로큰롤",
-                "Desc": "전투 스킬 발동 시 피격된 적이 감전 상태에 빠질 기본 확률이 <b><color style='color:#f29e38'>20.0%</color></b> 증가한다",
+                "Name": "Rock 'n' Roll",
+                "Desc": "Skill has a <b><color style='color:#f29e38'>20.0%</color></b> increased base chance to Shock enemies.",
                 "Icon": "SkillIcon_1103_SkillTree1"
             },
             "Tree2": {
-                "Name": "전자음",
-                "Desc": "전투 시작 시 즉시 에너지를 <b><color style='color:#f29e38'>15.0</color></b>pt 회복한다",
+                "Name": "String Vibration",
+                "Desc": "At the start of the battle, immediately regenerates <b><color style='color:#f29e38'>15.0</color></b> Energy.",
                 "Icon": "SkillIcon_1103_SkillTree2"
             },
             "Tree3": {
-                "Name": "열광",
-                "Desc": "적 처치 후 공격력이 <b><color style='color:#f29e38'>20.0%</color></b> 증가한다. 지속 시간: <b><color style='color:#f29e38'>2.0</color></b>턴",
+                "Name": "Mania",
+                "Desc": "Upon defeating an enemy, ATK is increased by <b><color style='color:#f29e38'>20.0%</color></b> for <b><color style='color:#f29e38'>2.0</color></b> turn(s).",
                 "Icon": "SkillIcon_1103_SkillTree3"
             }
         }
@@ -398,48 +397,48 @@ var _avatarrank_ = {
     "110301": {
         "Pre": {
             "Rank": 1,
-            "Name": "귓가에 맴도는 소리",
-            "Desc": "일반 공격이 지정된 적에 인접한 임의의 적 1기에게 일반 공격 피해 <b><color style='color:#f29e38'>60.0%</color></b>만큼의 번개 속성 피해를 가한다",
+            "Name": "Echo Chamber",
+            "Desc": "Basic ATK deals Lightning DMG equal to <b><color style='color:#f29e38'>60.0%</color></b> of the Basic ATK's DMG to a random enemy adjacent to the target of the Basic ATK.",
             "Icon": "SkillIcon_1103_Rank1"
         }
     },
     "110302": {
         "Pre": {
             "Rank": 2,
-            "Name": "앵콜!",
-            "Desc": "특성의 추가 피해를 발동할 때마다 서벌이 에너지를 <b><color style='color:#f29e38'>4.0</color></b>pt 회복한다",
+            "Name": "Encore!",
+            "Desc": "Every time Serval's Talent is triggered to deal Additional DMG, she regenerates <b><color style='color:#f29e38'>4.0</color></b> Energy.",
             "Icon": "SkillIcon_1103_Rank2"
         }
     },
     "110303": {
         "Pre": {
             "Rank": 3,
-            "Name": "톱니바퀴의 심장 소리를 들어봐",
-            "Desc": "전투 스킬 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 일반 공격 레벨+1, 최대 Lv.<b><color style='color:#f29e38'>10</color></b>",
+            "Name": "Listen, the Heartbeat of the Gears",
+            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
             "Icon": "SkillIcon_1103_BP"
         }
     },
     "110304": {
         "Pre": {
             "Rank": 4,
-            "Name": "소리 질러!",
-            "Desc": "필살기 발동 시 <b><color style='color:#f29e38'>100.0%</color></b>의 기본 확률로 비감전 상태의 적이 전투 스킬과 동일한 감전 상태에 빠진다",
+            "Name": "Make Some Noise!",
+            "Desc": "Ultimate has a <b><color style='color:#f29e38'>100.0%</color></b> base chance to apply Shock to any enemies not currently Shocked. This Shock has the same effects as the one applied by Skill.",
             "Icon": "SkillIcon_1103_Rank4"
         }
     },
     "110305": {
         "Pre": {
             "Rank": 5,
-            "Name": "벨로보그 가수다!",
-            "Desc": "필살기 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 특성 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>",
+            "Name": "Belobog's Loudest Roar!",
+            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
             "Icon": "SkillIcon_1103_Ultra"
         }
     },
     "110306": {
         "Pre": {
             "Rank": 6,
-            "Name": "천공을 가르는 노래!",
-            "Desc": "서벌이 감전 상태의 적에게 가하는 피해가 <b><color style='color:#f29e38'>30.0%</color></b> 증가한다",
+            "Name": "This Song Rocks to Heaven!",
+            "Desc": "Serval deals <b><color style='color:#f29e38'>30.0%</color></b> more DMG to Shocked enemies.",
             "Icon": "SkillIcon_1103_Rank6"
         }
     }

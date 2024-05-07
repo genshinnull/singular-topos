@@ -1,15 +1,15 @@
 // Auto Generated
 
 var _weapondesc_ = {
-    "21001": "静謐な光が微かに舞う埃を照らす。<br>穏やかな寝息の中には、少女の甘い夢がある。<br>彼女の背後に、何の気配もなく人影が現れた。<br><i>「ふふふ、やっぱり眼鏡を取った方が可愛い」</i><br>ギタリストは彼女の寝顔や寝言をつぶさに観察し<br><i>「おやすみ、世話焼きな天才少女ちゃん」と言った。</i>"
+    "21001": "The dim light outlines the dust tracks,<br>As a young girl mumbles sweetly in her sleep.<br>A silent figure appears behind her.<br><i>\"Well, well, well, you're cuter without those glasses — I knew it.\"</i><br>The guitarist stares at her sleeping face, muttering to herself:<br><i>\"Good night, the genius girl that worries a lot.\"</i>"
 }
 
 var _weaponskill_ = {
     "21001": {
         "Live": {
-            "Name": "奔走者",
+            "Name": "Toiler",
             "Desc": [
-                "敵に付与されたデバフが1つにつき、その敵に対する装備キャラの与ダメージ+ <color style='color:#f29e38;'>12.0%</color> / <color style='color:#f29e38;'>15.0%</color> / <color style='color:#f29e38;'>18.0%</color> / <color style='color:#f29e38;'>21.0%</color> / <color style='color:#f29e38;'>24.0%</color> 、最大で <b>3.0</b> 層累積できる。この効果は持続ダメージにも有効。"
+                "For every debuff the target enemy has, the DMG dealt by the wearer increases by <color style='color:#f29e38;'>12.0%</color> / <color style='color:#f29e38;'>15.0%</color> / <color style='color:#f29e38;'>18.0%</color> / <color style='color:#f29e38;'>21.0%</color> / <color style='color:#f29e38;'>24.0%</color> , stacking up to  <b>3.0</b>  time(s). This effect also applies to DoT."
             ]
         }
     }

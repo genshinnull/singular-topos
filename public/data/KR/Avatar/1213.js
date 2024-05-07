@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "121301": {
         "Pre": {
-            "Name": "연화",
+            "Name": "Beneficent Lotus",
             "MaxLevel": 9,
-            "Type": "일반 공격",
-            "Tag": "단일 공격",
-            "Desc": "지정된 단일 적에게 2단 공격을 발동하여 단항•음월 공격력의 @<b>#1[p]</b>#만큼 허수 속성 피해를 준다",
+            "Type": "Basic ATK",
+            "Tag": "Single Target",
+            "Desc": "Uses a 2-hit attack and deals Imaginary DMG equal to @<b>#1[p]</b># of Dan Heng • Imbibitor Lunae's ATK to a single enemy target.",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "121308": {
         "Pre": {
-            "Name": "순간",
+            "Name": "Transcendence",
             "MaxLevel": 9,
-            "Type": "일반 공격",
-            "Tag": "단일 공격",
-            "Desc": "지정된 단일 적에게 3단 공격을 발동하여 단항•음월 공격력의 @<b>#1[p]</b>#만큼 허수 속성 피해를 준다",
+            "Type": "Basic ATK",
+            "Tag": "Single Target",
+            "Desc": "Uses a 3-hit attack and deals Imaginary DMG equal to @<b>#1[p]</b># of Dan Heng • Imbibitor Lunae's ATK to a single enemy target.",
             "Params": [
                 [
                     1.3
@@ -97,11 +97,11 @@ var _avatarskill_ = {
     },
     "121310": {
         "Pre": {
-            "Name": "신성의 창",
+            "Name": "Divine Spear",
             "MaxLevel": 9,
-            "Type": "일반 공격",
-            "Tag": "확산",
-            "Desc": "지정된 단일 적에게 5단 공격을 발동해 단항•음월 공격력의 @<b>#1[p]</b>#만큼 허수 속성 피해를 준다. 4번째 공격부터 인접한 목표에게 단항•음월 공격력의 @<b>#2[p]</b>#만큼 허수 속성 피해를 준다",
+            "Type": "Basic ATK",
+            "Tag": "Blast",
+            "Desc": "Uses a 5-hit attack and deals Imaginary DMG equal to @<b>#1[p]</b># of Dan Heng • Imbibitor Lunae's ATK to a single enemy target. From the fourth hit onward, simultaneously deals Imaginary DMG equal to @<b>#2[p]</b># of Dan Heng • Imbibitor Lunae's ATK to adjacent targets.",
             "Params": [
                 [
                     1.9,
@@ -153,11 +153,11 @@ var _avatarskill_ = {
     },
     "121312": {
         "Pre": {
-            "Name": "빛나는 도약",
+            "Name": "Fulgurant Leap",
             "MaxLevel": 9,
-            "Type": "일반 공격",
-            "Tag": "확산",
-            "Desc": "지정된 단일 적에게 7단 공격을 발동해 단항•음월 공격력의 @<b>#1[p]</b>#만큼 허수 속성 피해를 준다. 4번째 공격부터 인접한 목표에게 단항•음월 공격력의 @<b>#2[p]</b>#만큼 허수 속성 피해를 준다",
+            "Type": "Basic ATK",
+            "Tag": "Blast",
+            "Desc": "Uses a 7-hit attack and deals Imaginary DMG equal to @<b>#1[p]</b># of Dan Heng • Imbibitor Lunae's ATK to a single enemy target. From the fourth hit onward, simultaneously deal Imaginary DMG equal to @<b>#2[p]</b># of Dan Heng • Imbibitor Lunae's ATK to adjacent targets.",
             "Params": [
                 [
                     2.5,
@@ -209,11 +209,11 @@ var _avatarskill_ = {
     },
     "121302": {
         "Pre": {
-            "Name": "자유로운 용의 힘",
+            "Name": "Dracore Libre",
             "MaxLevel": 15,
-            "Type": "전투 스킬",
-            "Tag": "강화",
-            "Desc": "일반 공격의 효과가 강화되며, 최대 3회 연속 강화할 수 있다. 해당 스킬 발동 시 전투 스킬 포인트가 소모되지 않으며, 전투 스킬을 사용하지 않은 것으로 간주한다.<br>강화 1회: [연화]에서 [순간]으로 전환<br>강화 2회: [연화]에서 [신성의 창]으로 전환<br>강화 3회: [연화]에서 [빛나는 도약]으로 전환<br>[신성의 창] 또는 [빛나는 도약] 발동 시, 4단 공격부터 공격 단수마다 공격하기 전에 [노호]를 1스택 획득한다. [노호] 1스택마다 단항•음월의 치명타 피해가 @<b>#1[p]</b># 증가한다. 해당 효과는 최대 <b>#2[f]</b>스택 중첩 가능하며, 자신의 턴이 종료될 때까지 지속된다",
+            "Type": "Skill",
+            "Tag": "Enhance",
+            "Desc": "Enhances Basic ATK. Enhancements may be applied up to 3 times consecutively. Using this ability does not consume Skill Points and is not considered as using a Skill.<br>Enhanced once, Beneficent Lotus becomes Transcendence.<br>Enhanced twice, Beneficent Lotus becomes Divine Spear.<br>Enhanced thrice, Beneficent Lotus becomes Fulgurant Leap.<br>When using Divine Spear or Fulgurant Leap, starting from the fourth hit, 1 stack of Outroar is gained before every hit. Each stack of Outroar increases Dan Heng • Imbibitor Lunae's CRIT DMG by @<b>#1[p]</b>#, for a max of <b>#2[f]</b> stacks. These stacks last until the end of his turn.",
             "Params": [
                 [
                     0.06,
@@ -289,11 +289,11 @@ var _avatarskill_ = {
     },
     "121303": {
         "Pre": {
-            "Name": "창룡의 굽어살핌, 정화된 세상",
+            "Name": "Azure's Aqua Ablutes All",
             "MaxLevel": 15,
-            "Type": "필살기",
-            "Tag": "확산",
-            "Desc": "지정된 단일 적에게 3단 공격을 발동하여 단항•음월 공격력의 @<b>#1[p]</b>#만큼 허수 속성 피해를 주고, 인접한 목표에게 단항•음월 공격력의 @<b>#2[p]</b>#만큼 허수 속성 피해를 주며 동시에 [역린]을 <b>#3[f]</b>개 획득한다.<br>[역린]은 최대 <b>#4[f]</b>개 보유할 수 있으며, 단항•음월의 전투 스킬 포인트를 대체하여 소모할 수 있다. [역린] 소모는 전투 스킬 포인트 소모로 간주한다",
+            "Type": "Ultimate",
+            "Tag": "Blast",
+            "Desc": "Uses a 3-hit attack and deals Imaginary DMG equal to @<b>#1[p]</b># of Dan Heng • Imbibitor Lunae's ATK to a single enemy target. At the same time, deals Imaginary DMG equal to @<b>#2[p]</b># of Dan Heng • Imbibitor Lunae's ATK to adjacent targets. Then, obtains <b>#3[f]</b> Squama Sacrosancta.<br>It's possible to hold up to <b>#4[f]</b> Squama Sacrosancta, which can be used to offset Dan Heng • Imbibitor Lunae's consumption of skill points. Consuming Squama Sacrosancta is considered equivalent to consuming skill points.",
             "Params": [
                 [
                     1.8,
@@ -388,7 +388,6 @@ var _avatarskill_ = {
             ],
             "BP": 0,
             "SPAdd": 5.0,
-            "SPNeed": 140.0,
             "AttackType": "Ultra",
             "Stance": [
                 2.0,
@@ -400,11 +399,11 @@ var _avatarskill_ = {
     },
     "121304": {
         "Pre": {
-            "Name": "긍지",
+            "Name": "Righteous Heart",
             "MaxLevel": 15,
-            "Type": "특성",
-            "Tag": "강화",
-            "Desc": "단항•음월의 공격 단수마다 [긍지] 효과를 1스택 획득하고, 스택당 자신이 가하는 피해가 @<b>#1[p]</b># 증가한다. 해당 효과는 <b>#2[f]</b>스택 중첩 가능하며, 자신의 턴이 종료될 때까지 지속된다",
+            "Type": "Talent",
+            "Tag": "Enhance",
+            "Desc": "After each hit dealt during an attack, Dan Heng • Imbibitor Lunae gains 1 stack of Righteous Heart, increasing his DMG by @<b>#1[p]</b>#. This effect can stack up to <b>#2[f]</b> time(s), lasting until the end of his turn.",
             "Params": [
                 [
                     0.05,
@@ -479,11 +478,11 @@ var _avatarskill_ = {
     },
     "121306": {
         "Pre": {
-            "Name": "공격",
+            "Name": "Attack",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "적을 공격하며, 전투 진입 후 적에게 대응하는 속성의 강인성을 소모시킨다",
+            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
             "Params": [
                 []
             ],
@@ -500,11 +499,11 @@ var _avatarskill_ = {
     },
     "121307": {
         "Pre": {
-            "Name": "천공을 가르는 용오름",
+            "Name": "Heaven-Quelling Prismadrakon",
             "MaxLevel": 1,
-            "Type": "비술",
-            "Tag": "강화",
-            "Desc": "비술을 사용하면 <b>#2[f]</b>초 동안 [용의 도약] 상태에 진입한다. [용의 도약] 상태에서 공격을 사용하면 빠른 속도로 전방을 향해 일정 거리 이동하고 접촉한 적을 공격한다. 빠른 이동 중에는 적의 모든 공격을 막을 수 있다. [용의 도약] 상태에서 적을 공격해 전투에 진입하면 모든 적에게 단항•음월 공격력의 <b>#3[p]</b>만큼 허수 속성 피해를 주고, [역린]을 <b>#1[f]</b>개 획득한다",
+            "Type": "Technique",
+            "Tag": "Enhance",
+            "Desc": "After using his Technique, Dan Heng • Imbibitor Lunae enters the Leaping Dragon state for <b>#2[f]</b> seconds. While in the Leaping Dragon state, using his attack enables him to move forward rapidly for a set distance, attacking all enemies he touches and blocking all incoming attacks. After entering combat via attacking enemies in the Leaping Dragon state, Dan Heng • Imbibitor Lunae deals Imaginary DMG equal to <b>#3[p]</b> of his ATK to all enemies, and gains <b>#1[f]</b> Squama Sacrosancta.",
             "Params": [
                 [
                     1.0,
@@ -525,11 +524,11 @@ var _avatarskill_ = {
     },
     "121309": {
         "Pre": {
-            "Name": "취소",
+            "Name": "Cancel",
             "MaxLevel": 1,
-            "Type": "전투 스킬",
-            "Tag": "취소",
-            "Desc": "강화를 취소한다",
+            "Type": "Skill",
+            "Tag": "Cancel",
+            "Desc": "Cancel Enhancement",
             "Params": [
                 []
             ],
@@ -555,18 +554,18 @@ var _avatarskilltree_ = {
                 "HPAddedRatio": 0.1
             },
             "Tree1": {
-                "Name": "자취를 감춘 성신",
-                "Desc": "전투 시작 시 즉시 에너지를 <b><color style='color:#f29e38'>15.0</color></b>pt 회복한다",
+                "Name": "Star Veil",
+                "Desc": "At the start of the battle, immediately regenerates <b><color style='color:#f29e38'>15.0</color></b> Energy.",
                 "Icon": "SkillIcon_1213_SkillTree1"
             },
             "Tree2": {
-                "Name": "치수",
-                "Desc": "제어류 디버프 상태 저항 확률이 <b><color style='color:#f29e38'>35.0%</color></b> 증가한다",
+                "Name": "Aqua Reign",
+                "Desc": "Increases the chance to resist Crowd Control debuffs by <b><color style='color:#f29e38'>35.0%</color></b>.",
                 "Icon": "SkillIcon_1213_SkillTree2"
             },
             "Tree3": {
-                "Name": "계칩(啓蟄)",
-                "Desc": "허수 속성 약점을 보유한 적에게 피해를 가할 시 치명타 피해가 <b><color style='color:#f29e38'>24.0%</color></b> 증가한다",
+                "Name": "Jolt Anew",
+                "Desc": "When dealing DMG to enemy targets with Imaginary Weakness, CRIT DMG increases by <b><color style='color:#f29e38'>24.0%</color></b>.",
                 "Icon": "SkillIcon_1213_SkillTree3"
             }
         }
@@ -577,48 +576,48 @@ var _avatarrank_ = {
     "121301": {
         "Pre": {
             "Rank": 1,
-            "Name": "휘감긴 하늘",
-            "Desc": "[긍지]의 중첩 가능 스택 수가 <b><color style='color:#f29e38'>4.0</color></b>스택 증가하며, 공격 단수마다 [긍지]를 1스택 추가로 획득한다",
+            "Name": "Tethered to Sky",
+            "Desc": "Increases the stackable Righteous Heart count by <b><color style='color:#f29e38'>4.0</color></b>, and gains 1 extra stack of Righteous Heart for each hit during an attack.",
             "Icon": "SkillIcon_1213_Rank1"
         }
     },
     "121302": {
         "Pre": {
             "Rank": 2,
-            "Name": "구유(九斿)",
-            "Desc": "필살기 발동 후 단항•음월의 행동 게이지가 <b><color style='color:#f29e38'>100%</color></b> 증가하고 [역린]을 1개 추가로 획득한다",
+            "Name": "Imperium On Cloud Nine",
+            "Desc": "After using his Ultimate, Dan Heng • Imbibitor Lunae's action is Advanced Forward by <b><color style='color:#f29e38'>100%</color></b> and gains 1 extra Squama Sacrosancta.",
             "Icon": "SkillIcon_1213_Rank2"
         }
     },
     "121303": {
         "Pre": {
             "Rank": 3,
-            "Name": "구름 깃발",
-            "Desc": "전투 스킬 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 일반 공격 레벨+1, 최대 Lv.<b><color style='color:#f29e38'>10</color></b>",
+            "Name": "Clothed in Clouds",
+            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
             "Icon": "SkillIcon_1213_BP"
         }
     },
     "121304": {
         "Pre": {
             "Rank": 4,
-            "Name": "조풍(嘲風)",
-            "Desc": "[노호]의 버프 효과가 자신의 다음 턴이 종료되기 전까지 지속된다",
+            "Name": "Zephyr's Bliss",
+            "Desc": "The buff effect granted by Outroar lasts until the end of this character's next turn.",
             "Icon": "SkillIcon_1213_Rank4"
         }
     },
     "121305": {
         "Pre": {
             "Rank": 5,
-            "Name": "오만한 기세",
-            "Desc": "필살기 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 특성 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>",
+            "Name": "Fall is the Pride",
+            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
             "Icon": "SkillIcon_1213_Ultra"
         }
     },
     "121306": {
         "Pre": {
             "Rank": 6,
-            "Name": "용의 강림",
-            "Desc": "다른 아군 캐릭터가 필살기를 발동하면 단항•음월이 다음 번에 [빛나는 도약] 발동 시 허수 속성 저항 관통이 <b><color style='color:#f29e38'>20.0%</color></b> 증가한다. 해당 효과 최대 중첩수: <b><color style='color:#f29e38'>3.0</color></b>스택",
+            "Name": "Reign, Returned",
+            "Desc": "After any other ally uses their Ultimate, the Imaginary RES PEN of Dan Heng • Imbibitor Lunae's next Fulgurant Leap attack increases by <b><color style='color:#f29e38'>20.0%</color></b>. This effect can stack up to <b><color style='color:#f29e38'>3.0</color></b> time(s).",
             "Icon": "SkillIcon_1213_Rank6"
         }
     }

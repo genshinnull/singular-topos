@@ -1,15 +1,15 @@
 // Auto Generated
 
 var _weapondesc_ = {
-    "23000": "足元が心配なら、もう一度頭を上げて見渡せばいい、<br>星々が優しく注目する時、心は既に風に乗り飛び上がっている。<br>全ての想念、全ての囁きが、<br>命の支えとなり、いつまでも付き添ってくれる。"
+    "23000": "If you are concerned for the road, just look up again.<br>When the stars look gently down, the heart would already be soaring.<br>Every thought and every whisper,<br>becomes a life experience that would never leave."
 }
 
 var _weaponskill_ = {
     "23000": {
         "Live": {
-            "Name": "流星群",
+            "Name": "Meteor Swarm",
             "Desc": [
-                "フィールド上にいる敵1体につき、装備キャラの攻撃力+ <color style='color:#f29e38;'>9.0%</color> / <color style='color:#f29e38;'>10.5%</color> / <color style='color:#f29e38;'>12.0%</color> / <color style='color:#f29e38;'>13.5%</color> / <color style='color:#f29e38;'>15.0%</color> 、この効果は最大で5層累積できる。敵が弱点撃破された時、装備キャラの与ダメージ+ <color style='color:#f29e38;'>30.0%</color> / <color style='color:#f29e38;'>35.0%</color> / <color style='color:#f29e38;'>40.0%</color> / <color style='color:#f29e38;'>45.0%</color> / <color style='color:#f29e38;'>50.0%</color> 、1ターン継続。"
+                "For every enemy on the field, increases the wearer's ATK by <color style='color:#f29e38;'>9.0%</color> / <color style='color:#f29e38;'>10.5%</color> / <color style='color:#f29e38;'>12.0%</color> / <color style='color:#f29e38;'>13.5%</color> / <color style='color:#f29e38;'>15.0%</color> , up to 5 stacks. When an enemy is inflicted with Weakness Break, the DMG dealt by the wearer increases by <color style='color:#f29e38;'>30.0%</color> / <color style='color:#f29e38;'>35.0%</color> / <color style='color:#f29e38;'>40.0%</color> / <color style='color:#f29e38;'>45.0%</color> / <color style='color:#f29e38;'>50.0%</color>  for 1 turn."
             ]
         }
     }

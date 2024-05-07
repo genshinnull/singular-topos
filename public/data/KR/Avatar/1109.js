@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "110901": {
         "Pre": {
-            "Name": "이봐! 불조심!",
+            "Name": "Hehe! Don't Get Burned!",
             "MaxLevel": 9,
-            "Type": "일반 공격",
-            "Tag": "단일 공격",
-            "Desc": "지정된 단일 적에게 후크 공격력 @<b>#1[p]</b>#만큼의 화염 속성 피해를 준다",
+            "Type": "Basic ATK",
+            "Tag": "Single Target",
+            "Desc": "Deals Fire DMG equal to @<b>#1[p]</b># of Hook's ATK to a single enemy.",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "110902": {
         "Pre": {
-            "Name": "헤이! 후크 기억해?",
+            "Name": "Hey! Remember Hook?",
             "MaxLevel": 15,
-            "Type": "전투 스킬",
-            "Tag": "단일 공격",
-            "Desc": "지정된 단일 적에게 후크 공격력 @<b>#1[p]</b>#만큼의 화염 속성 피해를 주고, 피격된 적은 <b>#2[p]</b>의 <u>기본 확률</u>로 연소 상태에 빠진다. 지속 시간: <b>#3[f]</b>턴.<br>연소 상태의 적은 새로운 턴이 시작될 때마다 후크 공격력 @<b>#4[p]</b>#만큼의 화염 속성 지속 피해를 받는다",
+            "Type": "Skill",
+            "Tag": "Single Target",
+            "Desc": "Deals Fire DMG equal to @<b>#1[p]</b># of Hook's ATK to a single enemy. In addition, there is a <b>#2[p]</b> <u>base chance</u> to inflict Burn for <b>#3[f]</b> turn(s).<br>When afflicted with Burn, enemies will take Fire DoT equal to @<b>#4[p]</b># of Hook's ATK at the beginning of each turn.",
             "Params": [
                 [
                     1.2,
@@ -160,11 +160,11 @@ var _avatarskill_ = {
     },
     "110903": {
         "Pre": {
-            "Name": "펑! 날아드는 불꽃",
+            "Name": "Boom! Here Comes the Fire!",
             "MaxLevel": 15,
-            "Type": "필살기",
-            "Tag": "단일 공격",
-            "Desc": "지정된 단일 적에게 후크 공격력 @<b>#1[p]</b>#만큼의 화염 속성 피해를 준다.<br>필살기 발동 후 다음 발동 전투 스킬이 강화된다. 강화 후의 전투 스킬은 지정된 단일 적과 인접한 목표에게 동시에 피해를 준다",
+            "Type": "Ultimate",
+            "Tag": "Single Target",
+            "Desc": "Deals Fire DMG equal to @<b>#1[p]</b># of Hook's ATK to a single enemy.<br>After using Ultimate, the next Skill to be used is Enhanced, which deals DMG to a single enemy and enemies adjacent to it.",
             "Params": [
                 [
                     2.4
@@ -214,7 +214,6 @@ var _avatarskill_ = {
             ],
             "BP": 0,
             "SPAdd": 5.0,
-            "SPNeed": 120.0,
             "AttackType": "Ultra",
             "Stance": [
                 3.0,
@@ -226,11 +225,11 @@ var _avatarskill_ = {
     },
     "110904": {
         "Pre": {
-            "Name": "하! 불난 집에 부채질",
+            "Name": "Ha! Oil to the Flames!",
             "MaxLevel": 15,
-            "Type": "특성",
-            "Tag": "강화",
-            "Desc": "연소 상태의 적 공격 시, 추가로 후크 공격력 @<b>#1[p]</b>#만큼의 화염 속성 <u>추가 피해</u>를 주고, 에너지를 추가로 <b>#2[f]</b>pt 회복한다<br><br>@<b>추가 피해</b>#<br>피격자에게 추가로 1회 피해를 가한다. 이번 피해는 1회 공격을 가한 것으로 간주하지 않는다",
+            "Type": "Talent",
+            "Tag": "Enhance",
+            "Desc": "When attacking a target afflicted with Burn, deals <u>Additional</u> Fire DMG equal to @<b>#1[p]</b># of Hook's ATK and regenerates <b>#2[f]</b> extra Energy.<br><br>@<b>Additional DMG</b>#<br>Causes the target being hit to take extra DMG, which is not considered an attack.",
             "Params": [
                 [
                     0.5,
@@ -305,11 +304,11 @@ var _avatarskill_ = {
     },
     "110906": {
         "Pre": {
-            "Name": "공격",
+            "Name": "Attack",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "적을 공격하며, 전투 진입 후 적에게 대응하는 속성의 강인성을 소모시킨다",
+            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
             "Params": [
                 []
             ],
@@ -326,11 +325,11 @@ var _avatarskill_ = {
     },
     "110907": {
         "Pre": {
-            "Name": "윽! 완전 난장판",
+            "Name": "Ack! Look at This Mess!",
             "MaxLevel": 1,
-            "Type": "비술",
+            "Type": "Technique",
             "Tag": "",
-            "Desc": "적을 바로 공격하며, 전투 진입 후 임의의 단일 적에게 후크 공격력 <b>#4[p]</b>만큼의 화염 속성 피해를 주고, 각 단일 적을 <b>#1[p]</b>의 <u>기본 확률</u>로 연소 상태에 빠트린다. 지속 시간: <b>#3[f]</b>턴.<br>연소 상태의 적은 새로운 턴이 시작될 때마다 후크 공격력 <b>#2[p]</b>만큼의 화염 속성 지속 피해를 받는다",
+            "Desc": "Immediately attacks the enemy. Upon entering battle, Hook deals Fire DMG equal to <b>#4[p]</b> of her ATK to a random enemy. In addition, there is a <b>#1[p]</b> <u>base chance</u> to inflict Burn on every enemy for <b>#3[f]</b> turn(s).<br>When afflicted with Burn, enemies will take Fire DoT equal to <b>#2[p]</b> of Hook's ATK at the beginning of each turn.",
             "Params": [
                 [
                     1.0,
@@ -352,11 +351,11 @@ var _avatarskill_ = {
     },
     "110909": {
         "Pre": {
-            "Name": "헤이! 후크 기억해?",
+            "Name": "Hey! Remember Hook?",
             "MaxLevel": 15,
-            "Type": "전투 스킬",
-            "Tag": "확산",
-            "Desc": "지정된 단일 적에게 후크 공격력 @<b>#1[p]</b>#만큼의 화염 속성 피해를 주고, 피격된 적은 <b>#2[p]</b>의 <u>기본 확률</u>로 연소 상태에 빠진다. 지속 시간: <b>#3[f]</b>턴. 또한, 인접한 목표에게 후크 공격력 @<b>#5[p]</b>#만큼의 화염 속성 피해를 준다.<br>연소 상태의 적은 새로운 턴이 시작될 때마다 후크 공격력 @<b>#4[p]</b>#만큼의 화염 속성 지속 피해를 받는다",
+            "Type": "Skill",
+            "Tag": "Blast",
+            "Desc": "Deals Fire DMG equal to @<b>#1[p]</b># of Hook's ATK to a single enemy, with a <b>#2[p]</b> <u>base chance</u> to Burn them for <b>#3[f]</b> turn(s). Additionally, deals Fire DMG equal to @<b>#5[p]</b># of Hook's ATK to enemies adjacent to it.<br>When afflicted with Burn, enemies will take Fire DoT equal to @<b>#4[p]</b># of Hook's ATK at the beginning of each turn.",
             "Params": [
                 [
                     1.4,
@@ -486,18 +485,18 @@ var _avatarskilltree_ = {
                 "CriticalDamageBase": 0.133
             },
             "Tree1": {
-                "Name": "천진",
-                "Desc": "특성 발동 시 후크 HP 최대치 <b><color style='color:#f29e38'>5.0%</color></b>만큼의 HP를 회복한다",
+                "Name": "Innocence",
+                "Desc": "Hook restores HP equal to <b><color style='color:#f29e38'>5.0%</color></b> of her Max HP whenever her Talent is triggered.",
                 "Icon": "SkillIcon_1109_SkillTree1"
             },
             "Tree2": {
-                "Name": "난만",
-                "Desc": "제어류 디버프 상태 저항 확률이 <b><color style='color:#f29e38'>35.0%</color></b> 증가한다",
+                "Name": "Naivete",
+                "Desc": "The chance to resist Crowd Control Debuffs increases by <b><color style='color:#f29e38'>35.0%</color></b>.",
                 "Icon": "SkillIcon_1109_SkillTree2"
             },
             "Tree3": {
-                "Name": "불장난",
-                "Desc": "필살기 발동 후 후크의 행동 게이지가 <b><color style='color:#f29e38'>20.0%</color></b> 증가하고, 추가로 에너지를 <b><color style='color:#f29e38'>5.0</color></b>pt 회복한다",
+                "Name": "Playing With Fire",
+                "Desc": "When using her Ultimate, Hook has her action Advanced Forward by <b><color style='color:#f29e38'>20.0%</color></b> and Hook additionally regenerates <b><color style='color:#f29e38'>5.0</color></b> Energy.",
                 "Icon": "SkillIcon_1109_SkillTree3"
             }
         }
@@ -508,48 +507,48 @@ var _avatarrank_ = {
     "110901": {
         "Pre": {
             "Rank": 1,
-            "Name": "건강한 수면 사이클",
-            "Desc": "전투 스킬 강화 후 가하는 피해가 <b><color style='color:#f29e38'>20.0%</color></b> 증가한다",
+            "Name": "Early to Bed, Early to Rise",
+            "Desc": "Enhanced Skill deals <b><color style='color:#f29e38'>20.0%</color></b> increased DMG.",
             "Icon": "SkillIcon_1109_Rank1"
         }
     },
     "110902": {
         "Pre": {
             "Rank": 2,
-            "Name": "건강한 식습관",
-            "Desc": "전투 스킬은 적의 연소 상태 지속 시간을 <b><color style='color:#f29e38'>1.0</color></b>턴 증가시킨다",
+            "Name": "Happy Tummy, Happy Body",
+            "Desc": "Extends the duration of Burn caused by Skill by <b><color style='color:#f29e38'>1.0</color></b> turn(s).",
             "Icon": "SkillIcon_1109_Rank2"
         }
     },
     "110903": {
         "Pre": {
             "Rank": 3,
-            "Name": "가리지 않고 전부",
-            "Desc": "전투 스킬 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 일반 공격 레벨+1, 최대 Lv.<b><color style='color:#f29e38'>10</color></b>",
+            "Name": "Don't Be Picky, Nothing's Icky",
+            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
             "Icon": "SkillIcon_1109_BP"
         }
     },
     "110904": {
         "Pre": {
             "Rank": 4,
-            "Name": "얼렁뚱땅해도 이상 무",
-            "Desc": "특성 발동 시 <b><color style='color:#f29e38'>100.0%</color></b>의 기본 확률로 지정된 적에 인접한 목표를 전투 스킬만큼의 연소 상태에 빠트린다",
+            "Name": "It's Okay to Not Know",
+            "Desc": "When Talent is triggered, there is a <b><color style='color:#f29e38'>100.0%</color></b> base chance to Burn enemies adjacent to the target enemy, equivalent to that of Skill.",
             "Icon": "SkillIcon_1109_Rank4"
         }
     },
     "110905": {
         "Pre": {
             "Rank": 5,
-            "Name": "이름 날린 두더지파",
-            "Desc": "필살기 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 특성 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>",
+            "Name": "Let the Moles' Deeds Be Known",
+            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
             "Icon": "SkillIcon_1109_Ultra"
         }
     },
     "110906": {
         "Pre": {
             "Rank": 6,
-            "Name": "항시 악에 맞설 준비",
-            "Desc": "후크가 연소 상태를 보유한 적에게 가하는 피해가 <b><color style='color:#f29e38'>20.0%</color></b> 증가한다",
+            "Name": "Always Ready to Punch and Kick",
+            "Desc": "Hook deals <b><color style='color:#f29e38'>20.0%</color></b> more DMG to enemies afflicted with Burn.",
             "Icon": "SkillIcon_1109_Rank6"
         }
     }

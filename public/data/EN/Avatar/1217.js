@@ -259,7 +259,6 @@ var _avatarskill_ = {
             ],
             "BP": 0,
             "SPAdd": 5.0,
-            "SPNeed": 140.0,
             "AttackType": "Ultra",
             "Stance": [
                 0.0,
@@ -275,7 +274,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Talent",
             "Tag": "Restore",
-            "Desc": "After using her Skill, Huohuo gains Divine Provision, lasting for <b>#1[f]</b> turn(s). This duration decreases by 1 turn at the start of each Huohuo's turn. If Huohuo has Divine Provision when an ally's turn starts or when an ally uses their Ultimate, restores HP for that ally by an amount equal to @<b>#3[p]</b># of Huohuo's Max HP plus @<b>#5[f]</b>#. At the same time, every ally with <b>#6[p]</b> HP or lower receives healing once.<br>When Divine Provision is triggered to heal an ally, dispel <b>#2[f]</b> <u>debuff(s)</u> from that ally. This effect can be triggered up to <b>#7[f]</b> time(s). Using the skill again resets the effect's trigger count.<br>Hidden Stat: #4[f]",
+            "Desc": "After using her Skill, Huohuo gains Divine Provision, lasting for <b>#1[f]</b> turn(s). This duration reduces by 1 turn at the start of Huohuo's every turn. If Huohuo has Divine Provision when an ally's turn starts or when an ally uses their Ultimate, restores HP for that ally by an amount equal to @<b>#3[p]</b># of Huohuo's Max HP plus @<b>#5[f]</b>#. At the same time, every ally with <b>#6[p]</b> HP or lower receives healing once.<br>When Divine Provision is triggered to heal an ally, dispel <b>#2[f]</b> <u>debuff(s)</u> from that ally. This effect can be triggered up to <b>#7[f]</b> time(s). Using the skill again resets the effect's trigger count.<br>Hidden Stat: #4[f]",
             "Params": [
                 [
                     2.0,

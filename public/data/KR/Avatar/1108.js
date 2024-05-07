@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "110801": {
         "Pre": {
-            "Name": "화려한 도흔",
+            "Name": "Dazzling Blades",
             "MaxLevel": 9,
-            "Type": "일반 공격",
-            "Tag": "단일 공격",
-            "Desc": "지정된 단일 적에게 삼포 공격력 @<b>#1[p]</b>#만큼의 바람 속성 피해를 준다",
+            "Type": "Basic ATK",
+            "Tag": "Single Target",
+            "Desc": "Deals Wind DMG equal to @<b>#1[p]</b># of Sampo's ATK to a single enemy.",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "110802": {
         "Pre": {
-            "Name": "변덕스러운 사랑",
+            "Name": "Ricochet Love",
             "MaxLevel": 15,
-            "Type": "전투 스킬",
-            "Tag": "바운스",
-            "Desc": "지정된 단일 적에게 삼포 공격력 @<b>#2[p]</b>#만큼의 바람 속성 피해를 주고, 추가로 <b>#1[f]</b>회 피해를 가한다. 피해마다 임의의 단일 적에게 삼포 공격력 @<b>#2[p]</b>#만큼의 바람 속성 피해를 가한다",
+            "Type": "Skill",
+            "Tag": "Bounce",
+            "Desc": "Deals Wind DMG equal to @<b>#2[p]</b># of Sampo's ATK to a single enemy, and further deals DMG for <b>#1[f]</b> extra time(s), with each time dealing Wind DMG equal to @<b>#2[p]</b># of Sampo's ATK to a random enemy.",
             "Params": [
                 [
                     4.0,
@@ -130,11 +130,11 @@ var _avatarskill_ = {
     },
     "110803": {
         "Pre": {
-            "Name": "서프라이즈 선물 상자",
+            "Name": "Surprise Present",
             "MaxLevel": 15,
-            "Type": "필살기",
-            "Tag": "범위 공격",
-            "Desc": "모든 적에게 삼포 공격력 @<b>#1[p]</b>#만큼의 바람 속성 피해를 주고, <b>#4[p]</b>의 <u>기본 확률</u>로 피격된 적이 받는 지속 피해가 @<b>#2[p]</b># 증가한다. 지속 시간: <b>#3[f]</b>턴",
+            "Type": "Ultimate",
+            "Tag": "AoE",
+            "Desc": "Deals Wind DMG equal to @<b>#1[p]</b># of Sampo's ATK to all enemies, with a <b>#4[p]</b> <u>base chance</u> to increase the targets' DoT taken by @<b>#2[p]</b># for <b>#3[f]</b> turn(s).",
             "Params": [
                 [
                     0.96,
@@ -229,7 +229,6 @@ var _avatarskill_ = {
             ],
             "BP": 0,
             "SPAdd": 5.0,
-            "SPNeed": 120.0,
             "AttackType": "Ultra",
             "Stance": [
                 0.0,
@@ -241,11 +240,11 @@ var _avatarskill_ = {
     },
     "110804": {
         "Pre": {
-            "Name": "바람을 찢는 비수",
+            "Name": "Windtorn Dagger",
             "MaxLevel": 15,
-            "Type": "특성",
-            "Tag": "강화",
-            "Desc": "삼포는 적 공격 후 <b>#1[p]</b>의 <u>기본 확률</u>로 적을 풍화 상태에 빠트린다. 지속 시간: <b>#3[f]</b>턴.<br>풍화 상태의 적은 새로운 턴이 시작될 때마다 삼포 공격력 @<b>#2[p]</b>#만큼의 바람 속성 지속 피해를 받는다. 풍화 상태 최대 중첩수: <b>#4[f]</b>스택",
+            "Type": "Talent",
+            "Tag": "Enhance",
+            "Desc": "Sampo's attacks have a <b>#1[p]</b> <u>base chance</u> to inflict Wind Shear for <b>#3[f]</b> turn(s).<br>Enemies inflicted with Wind Shear will take Wind DoT equal to @<b>#2[p]</b># of Sampo's ATK at the beginning of each turn. Wind Shear can stack up to <b>#4[f]</b> time(s).",
             "Params": [
                 [
                     0.65,
@@ -350,11 +349,11 @@ var _avatarskill_ = {
     },
     "110806": {
         "Pre": {
-            "Name": "공격",
+            "Name": "Attack",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "적을 공격하며, 전투 진입 후 적에게 대응하는 속성의 강인성을 소모시킨다",
+            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
             "Params": [
                 []
             ],
@@ -371,11 +370,11 @@ var _avatarskill_ = {
     },
     "110807": {
         "Pre": {
-            "Name": "네가 가장 빛나",
+            "Name": "Shining Bright",
             "MaxLevel": 1,
-            "Type": "비술",
-            "Tag": "방해",
-            "Desc": "비술 사용 후 일정 영역 내의 적을 <b>#1[f]</b>초 동안 실명 상태에 빠트린다. 실명 상태에 진입한 적은 아군을 발견할 수 없다.<br>실명 상태의 적을 선공하여 전투 진입 시 <b>#2[p]</b>의 <u>고정 확률</u>로 각 단일 적의 행동 게이지가 <b>#3[p]</b> 감소한다",
+            "Type": "Technique",
+            "Tag": "Impair",
+            "Desc": "After Sampo uses his Technique, enemies in a set area are inflicted with Blind for <b>#1[f]</b> second(s). Blinded enemies cannot detect your team.<br>When initiating combat against a Blinded enemy, there is a <b>#2[p]</b> <u>fixed chance</u> to delay all enemies' action by <b>#3[p]</b>.",
             "Params": [
                 [
                     10.0,
@@ -405,18 +404,18 @@ var _avatarskilltree_ = {
                 "StatusResistanceBase": 0.1
             },
             "Tree2": {
-                "Name": "후공",
-                "Desc": "필살기 발동 시 추가로 에너지를 <b><color style='color:#f29e38'>10.0</color></b>pt 회복한다",
+                "Name": "Defensive Position",
+                "Desc": "Using Ultimate additionally regenerates <b><color style='color:#f29e38'>10.0</color></b> Energy.",
                 "Icon": "SkillIcon_1108_SkillTree2"
             },
             "Tree3": {
-                "Name": "첨가",
-                "Desc": "풍화 상태의 적이 삼포에게 가하는 피해가 <b><color style='color:#f29e38'>15.0%</color></b> 감소한다",
+                "Name": "Spice Up",
+                "Desc": "Enemies with Wind Shear effect deal <b><color style='color:#f29e38'>15.0%</color></b> less DMG to Sampo.",
                 "Icon": "SkillIcon_1108_SkillTree3"
             },
             "Tree1": {
-                "Name": "올가미",
-                "Desc": "특성으로 적이 풍화 상태에 빠지는 지속 시간이 <b><color style='color:#f29e38'>1.0</color></b>턴 증가한다",
+                "Name": "Trap",
+                "Desc": "Extends the duration of Wind Shear caused by Talent by <b><color style='color:#f29e38'>1.0</color></b> turn(s).",
                 "Icon": "SkillIcon_1108_SkillTree1"
             }
         }
@@ -427,48 +426,48 @@ var _avatarrank_ = {
     "110801": {
         "Pre": {
             "Rank": 1,
-            "Name": "곱절의 사랑",
-            "Desc": "전투 스킬 발동 시 임의의 단일 적에게 추가로 <b><color style='color:#f29e38'>1.0</color></b>회 피해를 가한다",
+            "Name": "Rising Love",
+            "Desc": "When using Skill, deals DMG for <b><color style='color:#f29e38'>1.0</color></b> extra time(s) to a random enemy.",
             "Icon": "SkillIcon_1108_Rank1"
         }
     },
     "110802": {
         "Pre": {
             "Rank": 2,
-            "Name": "전염되는 열정",
-            "Desc": "풍화 상태의 적 처치 시 모든 적은 <b><color style='color:#f29e38'>100.0%</color></b>의 기본 확률로 특성만큼의 풍화 상태를 <b><color style='color:#f29e38'>1.0</color></b>스택 중첩한다",
+            "Name": "Infectious Enthusiasm",
+            "Desc": "Defeating an enemy with Wind Shear has a <b><color style='color:#f29e38'>100.0%</color></b> base chance to inflict all enemies with <b><color style='color:#f29e38'>1.0</color></b> stack(s) of Wind Shear, equivalent to the Talent's Wind Shear.",
             "Icon": "SkillIcon_1108_Rank2"
         }
     },
     "110803": {
         "Pre": {
             "Rank": 3,
-            "Name": "큰 돈!",
-            "Desc": "전투 스킬 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 일반 공격 레벨+1, 최대 Lv.<b><color style='color:#f29e38'>10</color></b>",
+            "Name": "Big Money!",
+            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
             "Icon": "SkillIcon_1108_BP"
         }
     },
     "110804": {
         "Pre": {
             "Rank": 4,
-            "Name": "사랑할수록 커지는 증오",
-            "Desc": "전투 스킬이 풍화 상태를 <b><color style='color:#f29e38'>5.0</color></b>스택 이상 보유한 적을 명중할 시 보유한 풍화 상태는 즉시 기존 피해 <b><color style='color:#f29e38'>8.0%</color></b>만큼의 피해를 준다",
+            "Name": "The Deeper the Love, the Stronger the Hate",
+            "Desc": "When Skill hits an enemy with <b><color style='color:#f29e38'>5.0</color></b> or more stack(s) of Wind Shear, the enemy immediately takes <b><color style='color:#f29e38'>8.0%</color></b> of current Wind Shear DMG.",
             "Icon": "SkillIcon_1108_Rank4"
         }
     },
     "110805": {
         "Pre": {
             "Rank": 5,
-            "Name": "엄청난 돈!",
-            "Desc": "필살기 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 특성 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>",
+            "Name": "Huuuuge Money!",
+            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
             "Icon": "SkillIcon_1108_Ultra"
         }
     },
     "110806": {
         "Pre": {
             "Rank": 6,
-            "Name": "커진 씀씀이",
-            "Desc": "특성이 부여한 풍화 상태의 피해 배율이 <b><color style='color:#f29e38'>15.0%</color></b> 증가한다",
+            "Name": "Increased Spending",
+            "Desc": "Talent's Wind Shear DMG multiplier increases by <b><color style='color:#f29e38'>15.0%</color></b>.",
             "Icon": "SkillIcon_1108_Rank6"
         }
     }

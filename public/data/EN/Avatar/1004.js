@@ -259,7 +259,6 @@ var _avatarskill_ = {
             ],
             "BP": 0,
             "SPAdd": 5.0,
-            "SPNeed": 120.0,
             "AttackType": "Ultra",
             "Stance": [
                 0.0,
@@ -360,7 +359,7 @@ var _avatarskill_ = {
             "MaxLevel": 1,
             "Type": "Technique",
             "Tag": "Impair",
-            "Desc": "After using Welt's Technique, create a dimension that lasts for <b>#4[f]</b> second(s). Enemies in this dimension have their Movement SPD reduced by <b>#5[p]</b>. After entering battle with enemies in the dimension, there is a <b>#1[p]</b> <u>base chance</u> to Imprison the enemies for 1 turn.<br>Imprisoned enemies have their <u>actions delayed</u> by <b>#2[p]</b> and SPD reduced by <b>#3[p]</b>. Only 1 dimension created by allies can exist at the same time.<br><br>@<b>Action delayed</b>#<br>Increases the target's waiting interval before the next action.",
+            "Desc": "After using Welt's Technique, create a special dimension that lasts for <b>#4[f]</b> second(s). Enemies in this special dimension have their Movement SPD reduced by <b>#5[p]</b>. After entering battle with enemies in the special dimension, there is a <b>#1[p]</b> <u>base chance</u> to Imprison the enemies for 1 turn.<br>Imprisoned enemies have their <u>actions delayed</u> by <b>#2[p]</b> and SPD reduced by <b>#3[p]</b>. Only 1 dimension created by allies can exist at the same time.<br><br>@<b>Action delayed</b>#<br>Increases the target's waiting interval before the next action.",
             "Params": [
                 [
                     1.0,

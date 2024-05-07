@@ -183,11 +183,11 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1304_Normal"
         },
         "Live": {
-            "Name": "ストレートべット",
+            "Name": "Straight Bet",
             "MaxLevel": 9,
-            "Type": "通常攻撃",
-            "Tag": "単体攻撃",
-            "Desc": "指定した敵単体にアベンチュリンの防御力@ <b>#1[p]</b> #分の虚数属性ダメージを与える。",
+            "Type": "Basic ATK",
+            "Tag": "Single Target",
+            "Desc": "Deals Imaginary DMG equal to @ <b>#1[p]</b> # of Aventurine's DEF to a single target enemy.",
             "Params": [
                 [
                     0.5
@@ -692,11 +692,11 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1304_BP"
         },
         "Live": {
-            "Name": "繁栄の基石",
+            "Name": "Cornerstone Deluxe",
             "MaxLevel": 15,
-            "Type": "戦闘スキル",
-            "Tag": "防御",
-            "Desc": "味方全体にアベンチュリンの防御力@ <b>#1[p]</b> #+@ <b>#2[f]</b> #の耐久値を持つ「堅固なチップ」バリアを付与する、 <b>#3[f]</b> ターン継続。「堅固なチップ」を重複して獲得する時、バリア耐久値は累積される。「堅固なチップ」の耐久値は、戦闘スキルが付与できるバリア耐久値の <b>#4[p]</b> を超えない。",
+            "Type": "Skill",
+            "Tag": "Defense",
+            "Desc": "Provides all allies with a Fortified Wager shield that can block DMG equal to @ <b>#1[p]</b> # of Aventurine's DEF plus @ <b>#2[f]</b> #, lasting for  <b>#3[f]</b>  turn(s). When Fortified Wager is gained repeatedly, the Shield effect can stack, up to  <b>#4[p]</b>  of the current Shield effect provided by the Skill.",
             "Params": [
                 [
                     0.16,
@@ -1238,11 +1238,11 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1304_Ultra"
         },
         "Live": {
-            "Name": "ロード・オブ・ルーレット",
+            "Name": "Roulette Shark",
             "MaxLevel": 15,
-            "Type": "必殺技",
-            "Tag": "単体攻撃",
-            "Desc": "ランダムで「ブラインドベット」を1～ <b>#1[f]</b> 獲得し、指定した敵単体を「動揺」状態にする、 <b>#4[f]</b> ターン継続。指定した敵単体にアベンチュリンの防御力@ <b>#2[p]</b> #分の虚数属性ダメージを与える。味方の攻撃が「動揺」状態の敵に命中する時、与える会心ダメージ+@ <b>#3[p]</b> #。",
+            "Type": "Ultimate",
+            "Tag": "Single Target",
+            "Desc": "Randomly gains 1 to  <b>#1[f]</b>  points of Blind Bet. Then, inflicts Unnerved on a single target enemy for  <b>#4[f]</b>  turn(s) and deals Imaginary DMG equal to @ <b>#2[p]</b> # of Aventurine's DEF to the single target enemy. When an ally hits an Unnerved enemy target, the CRIT DMG dealt increases by @ <b>#3[p]</b> #.",
             "Params": [
                 [
                     7.0,
@@ -1337,7 +1337,6 @@ var _avatarskill_ = {
             ],
             "BP": 0,
             "SPAdd": 5.0,
-            "SPNeed": 110.0,
             "AttackType": "Ultra",
             "Stance": [
                 3.0,
@@ -1837,11 +1836,11 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1304_Passive"
         },
         "Live": {
-            "Name": "銃口の右には…",
+            "Name": "Shot Loaded Right",
             "MaxLevel": 15,
-            "Type": "天賦",
-            "Tag": "バウンド",
-            "Desc": "「堅固なチップ」を持つ味方単体の効果抵抗+@ <b>#4[p]</b> #、攻撃を受けた後にアベンチュリンの「ブラインドベット」+1。<br>アベンチュリンに「堅固なチップ」がある時、<u>行動制限系デバフ</u>に1回抵抗できる。この効果は <b>#5[f]</b> ターン後に再度発動できる。また、アベンチュリンが攻撃を受けた後、さらに「ブラインドベット」+ <b>#1[f]</b> 。<br>「ブラインドベット」が7に到達した後、アベンチュリンは「ブラインドベット」を7消費して <b>#2[f]</b> 段の<u>追加攻撃</u>を行い、1段の攻撃につき、ランダムな敵単体にアベンチュリンの防御力@ <b>#3[p]</b> #分の虚数属性ダメージを与える。「ブラインドベット」の上限は <b>10</b> 。<br><br>@<b>追加攻撃</b>#<br>条件を満たした時に自動で発動し、さらにターゲットに攻撃を1回行う。<br><br>@<b>行動制限系デバフ</b>#<br>凍結、もつれ、禁錮、支配、怒噪、強烈震とう、異夢。",
+            "Type": "Talent",
+            "Tag": "Bounce",
+            "Desc": "For any single ally with Fortified Wager, their Effect RES increases by @ <b>#4[p]</b> #, and when they get attacked, Aventurine gains 1 point of Blind Bet. When Aventurine has Fortified Wager, he can resist <u>Crowd Control debuffs</u>. This effect can trigger again after  <b>#5[f]</b>  turn(s). Aventurine additionally gains  <b>#1[f]</b>  point(s) of Blind Bet after getting attacked. Upon reaching 7 points of Blind Bet, Aventurine consumes the 7 points to launch a  <b>#2[f]</b> -hit <u>follow-up attack</u>, with each hit dealing Imaginary DMG equal to @ <b>#3[p]</b> # of Aventurine's DEF to a single random enemy. Blind Bet is capped at  <b>10</b>  points.<br><br>@<b>Follow-Up Attack</b>#<br>Unleashes an extra attack on the target. This effect is triggered automatically when requirements are met.<br><br>@<b>Crowd Control debuff</b>#<br>Freeze, Entanglement, Imprisonment, Dominated, Outrage, Strong Reverberation, and Alien Dream.",
             "Params": [
                 [
                     1.0,
@@ -2037,11 +2036,11 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1304_Normal"
         },
         "Live": {
-            "Name": "攻撃",
+            "Name": "Attack",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "敵を攻撃。戦闘に入った後、敵の対応する属性の靭性を削る。",
+            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
             "Params": [
                 []
             ],
@@ -2154,11 +2153,11 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1304_Maze"
         },
         "Live": {
-            "Name": "赤と黒の狭間で",
+            "Name": "The Red or the Black",
             "MaxLevel": 1,
-            "Type": "秘技",
-            "Tag": "防御",
-            "Desc": "秘技を使用すると以下の効果の中からランダムで1つ獲得する：<br>確率で防御力+ <b>#1[p]</b> 。<br>高確率で防御力+ <b>#2[p]</b> 。<br>低確率で防御力+ <b>#3[p]</b> 。<br>繰り返し使用した時、獲得した最高数値の効果のみ保留される。<br>次の戦闘開始時、味方全体の防御力を対応する数値分アップさせる、 <b>#4[f]</b> ターン継続。",
+            "Type": "Technique",
+            "Tag": "Defense",
+            "Desc": "After using the Technique, 1 of the following effects will be granted:<br>There is a chance for DEF to increase by  <b>#1[p]</b> .<br>There is a high chance for DEF to increase by  <b>#2[p]</b> .<br>There is a small chance for DEF to increase by  <b>#3[p]</b> .<br><br>When this Technique is used repeatedly, the acquired effect with the highest buff value is retained.<br>When the next battle starts, increases all allies' DEF by the corresponding value, lasting for  <b>#4[f]</b>  turn(s).",
             "Params": [
                 [
                     0.24,
@@ -2277,18 +2276,18 @@ var _avatarskilltree_ = {
                 "StatusResistanceBase": 0.1
             },
             "Tree1": {
-                "Name": "レバレッジ",
-                "Desc": "アベンチュリンの防御力が <b><color style='color:#f29e38'>1600.0</color></b> を超えた場合、超過した防御力 <b><color style='color:#f29e38'>100</color></b> につき、自身の会心率+ <b><color style='color:#f29e38'>2.0%</color></b> 、最大で+ <b><color style='color:#f29e38'>48.0%</color></b> 。",
+                "Name": "Leverage",
+                "Desc": "For every  <b><color style='color:#f29e38'>100</color></b>  of Aventurine's DEF that exceeds  <b><color style='color:#f29e38'>1600.0</color></b> , increases his own CRIT Rate by  <b><color style='color:#f29e38'>2.0%</color></b> , up to a maximum increase of  <b><color style='color:#f29e38'>48.0%</color></b> .",
                 "Icon": "SkillIcon_1304_SkillTree1"
             },
             "Tree2": {
-                "Name": "ホットハンド",
-                "Desc": "戦闘開始時、味方全体に「堅固なチップ」バリアを付与する、 <b><color style='color:#f29e38'>3.0</color></b> ターン継続。バリア耐久値は戦闘スキルで付与できるバリア耐久値の <b><color style='color:#f29e38'>100.0%</color></b> 。",
+                "Name": "Hot Hand",
+                "Desc": "When battle starts, grants all allies a Fortified Wager shield, whose Shield effect is equal to  <b><color style='color:#f29e38'>100.0%</color></b>  of the one provided by the Skill, lasting for  <b><color style='color:#f29e38'>3.0</color></b>  turn(s).",
                 "Icon": "SkillIcon_1304_SkillTree2"
             },
             "Tree3": {
-                "Name": "ビンゴ！",
-                "Desc": "「堅固なチップ」を持つ自身以外の味方が追加攻撃を行った後、アベンチュリンは「ブラインドベット」を1獲得する。この効果は最大で <b><color style='color:#f29e38'>3.0</color></b> 回発動できる。アベンチュリンのターンが回ってきた時に、この効果の発動可能回数がリセットされる。<br>アベンチュリンが天賦の追加攻撃を行った後、味方全体にアベンチュリンの防御力 <b><color style='color:#f29e38'>7.2%</color></b> + <b><color style='color:#f29e38'>96.0</color></b> の耐久値を持つ「堅固なチップ」を付与し、さらにバリア耐久値が最も低い味方にアベンチュリンの防御力 <b><color style='color:#f29e38'>7.2%</color></b> + <b><color style='color:#f29e38'>96.0</color></b> の耐久値を持つ「堅固なチップ」を付与する、3ターン継続。",
+                "Name": "Bingo!",
+                "Desc": "After an ally with Fortified Wager launches a follow-up attack, Aventurine accumulates 1 Blind Bet point. This effect can trigger up to  <b><color style='color:#f29e38'>3.0</color></b>  time(s). And its trigger count resets at the start of Aventurine's turn. After Aventurine launches his Talent's follow-up attack, provides all allies with a Fortified Wager that can block DMG equal to  <b><color style='color:#f29e38'>7.2%</color></b>  of Aventurine's DEF plus  <b><color style='color:#f29e38'>96.0</color></b> , and additionally grants a Fortified Wager that can block DMG equal to  <b><color style='color:#f29e38'>7.2%</color></b>  of Aventurine's DEF plus  <b><color style='color:#f29e38'>96.0</color></b>  to the ally with the lowest Shield effect, lasting for 3 turns.",
                 "Icon": "SkillIcon_1304_SkillTree3"
             }
         }
@@ -2323,8 +2322,8 @@ var _avatarrank_ = {
         },
         "Live": {
             "Rank": 1,
-            "Name": "囚人のジレンマ",
-            "Desc": "「堅固なチップ」を持つ味方の会心ダメージ+ <b><color style='color:#f29e38'>20.0%</color></b> 。必殺技を発動した後、味方全体に「堅固なチップ」バリアを付与する、 <b><color style='color:#f29e38'>3.0</color></b> ターン継続。バリア耐久値は戦闘スキルで付与できるバリア耐久値の <b><color style='color:#f29e38'>100.0%</color></b> 。",
+            "Name": "Prisoner's Dilemma",
+            "Desc": "Increases CRIT DMG by  <b><color style='color:#f29e38'>20.0%</color></b>  for allies with Fortified Wager. After using the Ultimate, provides all allies with a Fortified Wager shield, whose Shield effect is equal to  <b><color style='color:#f29e38'>100.0%</color></b>  of the one provided by the Skill, lasting for  <b><color style='color:#f29e38'>3.0</color></b>  turn(s).",
             "Icon": "SkillIcon_1304_Rank1"
         }
     },
@@ -2355,8 +2354,8 @@ var _avatarrank_ = {
         },
         "Live": {
             "Rank": 2,
-            "Name": "限定合理性",
-            "Desc": "通常攻撃を行う時、ターゲットの全耐性- <b><color style='color:#f29e38'>12.0%</color></b> 、 <b><color style='color:#f29e38'>3.0</color></b> ターン継続。",
+            "Name": "Bounded Rationality",
+            "Desc": "When using the Basic ATK, reduces the target's All-Type RES by  <b><color style='color:#f29e38'>12.0%</color></b>  for  <b><color style='color:#f29e38'>3.0</color></b>  turn(s).",
             "Icon": "SkillIcon_1304_Rank2"
         }
     },
@@ -2387,8 +2386,8 @@ var _avatarrank_ = {
         },
         "Live": {
             "Rank": 3,
-            "Name": "最高倍率",
-            "Desc": "必殺技のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。通常攻撃のLv.+1、最大Lv. <b><color style='color:#f29e38'>10</color></b> まで。",
+            "Name": "Droprate Maxing",
+            "Desc": "Ultimate Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .<br>Basic ATK Lv. +1, up to a maximum of Lv.  <b><color style='color:#f29e38'>10</color></b> .",
             "Icon": "SkillIcon_1304_Ultra"
         }
     },
@@ -2419,8 +2418,8 @@ var _avatarrank_ = {
         },
         "Live": {
             "Rank": 4,
-            "Name": "予期せぬ絞首刑",
-            "Desc": "天賦の追加攻撃を発動する前にアベンチュリンの防御力+ <b><color style='color:#f29e38'>40.0%</color></b> 、 <b><color style='color:#f29e38'>2.0</color></b> ターン継続。さらに天賦の追加攻撃の攻撃段数+ <b><color style='color:#f29e38'>3.0</color></b> 。",
+            "Name": "Unexpected Hanging Paradox",
+            "Desc": "When triggering his Talent's follow-up attack, first increases Aventurine's DEF by  <b><color style='color:#f29e38'>40.0%</color></b>  for  <b><color style='color:#f29e38'>2.0</color></b>  turn(s), and additionally increases the Hits Per Action for his talent's follow-up attack by  <b><color style='color:#f29e38'>3.0</color></b> .",
             "Icon": "SkillIcon_1304_Rank4"
         }
     },
@@ -2451,8 +2450,8 @@ var _avatarrank_ = {
         },
         "Live": {
             "Rank": 5,
-            "Name": "曖昧性忌避",
-            "Desc": "戦闘スキルのLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。天賦のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。",
+            "Name": "Ambiguity Aversion",
+            "Desc": "Skill Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .<br>Talent Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .",
             "Icon": "SkillIcon_1304_BP"
         }
     },
@@ -2483,8 +2482,8 @@ var _avatarrank_ = {
         },
         "Live": {
             "Rank": 6,
-            "Name": "スタグハントゲーム",
-            "Desc": "バリアを持つ自身以外の味方1名につき、アベンチュリンの与ダメージ+ <b><color style='color:#f29e38'>50.0%</color></b> 、最大で+ <b><color style='color:#f29e38'>150.0%</color></b> 。",
+            "Name": "Stag Hunt Game",
+            "Desc": "For every ally that holds a Shield, the DMG dealt by Aventurine increases by  <b><color style='color:#f29e38'>50.0%</color></b> , up to a maximum of  <b><color style='color:#f29e38'>150.0%</color></b> .",
             "Icon": "SkillIcon_1304_Rank6"
         }
     }

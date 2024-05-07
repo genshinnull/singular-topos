@@ -1,15 +1,15 @@
 // Auto Generated
 
 var _weapondesc_ = {
-    "21010": "少女は納得できないといった顔で、手にした細い剣を振る。<br>自分の剣は、両手でやっと振り回せるものだ。それなのに、この剣は剣と言えるのだろうか？そんな剣で敵を倒せるのだろうか？<br><br>しかし剣の主は、それを気にしていない、何しろ――<br>敵を殺めるのは剣ではなく、その心であるからだ。<br>重かろうと細かろうと、何の変わりもない。"
+    "21010": "Looking rather skeptical, the girl thrust the small sword at her imaginary enemy in an attempt to convince herself that this thing was useful.<br>How can something so feeble compete with my two-handed sword? Do enemies even notice when they get stabbed?<br><br>The owner of the sword did not seem to care about its size.<br>After all, enemies are defeated by strategy, not swords.<br>It doesn't matter whether the sword is heavy or light, as long as you use the pointy end."
 }
 
 var _weaponskill_ = {
     "21010": {
         "Live": {
-            "Name": "それぞれの答え",
+            "Name": "Answers of Their Own",
             "Desc": [
-                "装備キャラの攻撃が連続で同じ敵に命中するたびに、与ダメージ+ <color style='color:#f29e38;'>8.0%</color> / <color style='color:#f29e38;'>10.0%</color> / <color style='color:#f29e38;'>12.0%</color> / <color style='color:#f29e38;'>14.0%</color> / <color style='color:#f29e38;'>16.0%</color> 、この効果は最大で <b>5.0</b> 層累積できる。ターゲットが変わると、バフはリセットされる。"
+                "For each time the wearer hits the same target, DMG dealt increases by <color style='color:#f29e38;'>8.0%</color> / <color style='color:#f29e38;'>10.0%</color> / <color style='color:#f29e38;'>12.0%</color> / <color style='color:#f29e38;'>14.0%</color> / <color style='color:#f29e38;'>16.0%</color> , stacking up to  <b>5.0</b>  time(s). This effect will be dispelled when the wearer changes targets."
             ]
         }
     }

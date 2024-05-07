@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "110101": {
         "Pre": {
-            "Name": "疾風の弾丸",
+            "Name": "Windrider Bullet",
             "MaxLevel": 9,
-            "Type": "通常攻撃",
-            "Tag": "単体攻撃",
-            "Desc": "指定した敵単体にブローニャの攻撃力@ <b>#1[p]</b> #分の風属性ダメージを与える。",
+            "Type": "Basic ATK",
+            "Tag": "Single Target",
+            "Desc": "Deals Wind DMG equal to @ <b>#1[p]</b> # of Bronya's ATK to a single enemy.",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "110102": {
         "Pre": {
-            "Name": "作戦再展開",
+            "Name": "Combat Redeployment",
             "MaxLevel": 15,
-            "Type": "戦闘スキル",
-            "Tag": "サポート",
-            "Desc": "指定した味方単体の<u>デバフ</u>を1つ解除し、その味方を即座に行動させ、与ダメージ+@ <b>#1[p]</b> #、 <b>#3[f]</b> ターン継続。<br>自身に対してこのスキルを発動した時、即時行動の効果は発動しない。<br><br>@<b>デバフ</b>#<br>戦闘に不利な効果をもたらす持続状態。特殊な説明がない限り解除可能。",
+            "Type": "Skill",
+            "Tag": "Support",
+            "Desc": "Dispels a <u>debuff</u> from a single ally, allows them to immediately take action, and increases their DMG by @ <b>#1[p]</b> # for  <b>#3[f]</b>  turn(s).<br>When this Skill is used on Bronya herself, she cannot immediately take action again.<br><br>@<b>Debuff</b>#<br>Debuffs are negative status effects that render units weaker. Unless otherwise specified, debuffs can be dispelled.",
             "Params": [
                 [
                     0.33,
@@ -160,11 +160,11 @@ var _avatarskill_ = {
     },
     "110103": {
         "Pre": {
-            "Name": "ベロブルグ行進曲",
+            "Name": "The Belobog March",
             "MaxLevel": 15,
-            "Type": "必殺技",
-            "Tag": "サポート",
-            "Desc": "味方全体の攻撃力+@ <b>#1[p]</b> #、会心ダメージがブローニャの会心ダメージの@ <b>#2[p]</b> #+@ <b>#3[p]</b> #アップする、 <b>#4[f]</b> ターン継続。",
+            "Type": "Ultimate",
+            "Tag": "Support",
+            "Desc": "Increases the ATK of all allies by @ <b>#1[p]</b> #, and increases their CRIT DMG equal to @ <b>#2[p]</b> # of Bronya's CRIT DMG plus @ <b>#3[p]</b> # for  <b>#4[f]</b>  turn(s).",
             "Params": [
                 [
                     0.33,
@@ -259,7 +259,6 @@ var _avatarskill_ = {
             ],
             "BP": 0,
             "SPAdd": 5.0,
-            "SPNeed": 120.0,
             "AttackType": "Ultra",
             "Stance": [
                 0.0,
@@ -271,11 +270,11 @@ var _avatarskill_ = {
     },
     "110104": {
         "Pre": {
-            "Name": "先人一歩",
+            "Name": "Leading the Way",
             "MaxLevel": 15,
-            "Type": "天賦",
-            "Tag": "強化",
-            "Desc": "通常攻撃を行った後、ブローニャの<u>行動順</u>が@ <b>#1[p]</b> #<u>早まる</u>。<br><br>@<b>行動前倒し</b>#<br>対象の次の行動までの間隔が短くなる。",
+            "Type": "Talent",
+            "Tag": "Enhance",
+            "Desc": "After using her Basic ATK, Bronya's next action will be <u>Advanced Forward</u> by @ <b>#1[p]</b> #.<br><br>@<b>Action advanced</b>#<br>Reduces the target's waiting interval before the next action.",
             "Params": [
                 [
                     0.15
@@ -335,11 +334,11 @@ var _avatarskill_ = {
     },
     "110106": {
         "Pre": {
-            "Name": "攻撃",
+            "Name": "Attack",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "敵を攻撃。戦闘に入った後、敵の対応する属性の靭性を削る。",
+            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
             "Params": [
                 []
             ],
@@ -356,11 +355,11 @@ var _avatarskill_ = {
     },
     "110107": {
         "Pre": {
-            "Name": "旗の下で",
+            "Name": "Banner of Command",
             "MaxLevel": 1,
-            "Type": "秘技",
-            "Tag": "サポート",
-            "Desc": "秘技を使用した後、次の戦闘開始時、味方全体の攻撃力+ <b>#1[p]</b> 、 <b>#2[f]</b> ターン継続。",
+            "Type": "Technique",
+            "Tag": "Support",
+            "Desc": "After using Bronya's Technique, at the start of the next battle, all allies' ATK increases by  <b>#1[p]</b>  for  <b>#2[f]</b>  turn(s).",
             "Params": [
                 [
                     0.15,
@@ -389,18 +388,18 @@ var _avatarskilltree_ = {
                 "StatusResistanceBase": 0.1
             },
             "Tree1": {
-                "Name": "号令",
-                "Desc": "通常攻撃の会心率が <b><color style='color:#f29e38'>100%</color></b> まで上がる。",
+                "Name": "Command",
+                "Desc": "The CRIT Rate for Basic ATK increases to  <b><color style='color:#f29e38'>100%</color></b> .",
                 "Icon": "SkillIcon_1101_SkillTree1"
             },
             "Tree2": {
-                "Name": "陣地",
-                "Desc": "戦闘開始時、味方全体の防御力+ <b><color style='color:#f29e38'>20.0%</color></b> 、 <b><color style='color:#f29e38'>2.0</color></b> ターン継続。",
+                "Name": "Battlefield",
+                "Desc": "At the start of the battle, all allies' DEF increases by  <b><color style='color:#f29e38'>20.0%</color></b>  for  <b><color style='color:#f29e38'>2.0</color></b>  turn(s).",
                 "Icon": "SkillIcon_1101_SkillTree2"
             },
             "Tree3": {
-                "Name": "軍勢",
-                "Desc": "ブローニャがフィールド上にいる時、味方全体の与ダメージ+ <b><color style='color:#f29e38'>10.0%</color></b> 。",
+                "Name": "Military Might",
+                "Desc": "When Bronya is on the field, all allies deal  <b><color style='color:#f29e38'>10.0%</color></b>  more DMG.",
                 "Icon": "SkillIcon_1101_SkillTree3"
             }
         }
@@ -411,48 +410,48 @@ var _avatarrank_ = {
     "110101": {
         "Pre": {
             "Rank": 1,
-            "Name": "英気を養う",
-            "Desc": "戦闘スキルを発動した時、 <b><color style='color:#f29e38'>50.0%</color></b> の固定確率でSPを1回復する、クールタイムは1ターン。",
+            "Name": "Hone Your Strength",
+            "Desc": "When using Skill, there is a  <b><color style='color:#f29e38'>50.0%</color></b>  fixed chance of recovering 1 Skill Point. This effect has a 1-turn cooldown.",
             "Icon": "SkillIcon_1101_Rank1"
         }
     },
     "110102": {
         "Pre": {
             "Rank": 2,
-            "Name": "急行軍",
-            "Desc": "戦闘スキルを発動した時、指定された味方は行動した後に速度+ <b><color style='color:#f29e38'>30.0%</color></b> 、1ターン継続。",
+            "Name": "Quick March",
+            "Desc": "When using Skill, the target ally's SPD increases by  <b><color style='color:#f29e38'>30.0%</color></b>  after taking action, lasting for 1 turn.",
             "Icon": "SkillIcon_1101_Rank2"
         }
     },
     "110103": {
         "Pre": {
             "Rank": 3,
-            "Name": "一斉射撃",
-            "Desc": "必殺技のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。天賦のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。",
+            "Name": "Bombardment",
+            "Desc": "Ultimate Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .<br>Talent Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .",
             "Icon": "SkillIcon_1101_Ultra"
         }
     },
     "110104": {
         "Pre": {
             "Rank": 4,
-            "Name": "不意打ち",
-            "Desc": "他の味方が、弱点が風属性の敵に通常攻撃を行った後、ブローニャは追加攻撃を行い、その敵に通常攻撃のダメージ <b><color style='color:#f29e38'>80.0%</color></b> 分の風属性ダメージを与える、この効果はターンが回ってくるたびに1回発動できる。",
+            "Name": "Take by Surprise",
+            "Desc": "After an ally other than Bronya uses Basic ATK on an enemy with Wind Weakness, Bronya immediately launches a follow-up attack on the target, dealing Wind DMG equal to  <b><color style='color:#f29e38'>80.0%</color></b>  of Bronya's Basic ATK DMG. This effect can only be triggered 1 time per turn.",
             "Icon": "SkillIcon_1101_Rank4"
         }
     },
     "110105": {
         "Pre": {
             "Rank": 5,
-            "Name": "向かう所敵なし",
-            "Desc": "戦闘スキルのLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。通常攻撃のLv.+1、最大Lv. <b><color style='color:#f29e38'>10</color></b> まで。",
+            "Name": "Unstoppable",
+            "Desc": "Skill Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .<br>Basic ATK Lv. +1, up to a maximum of Lv.  <b><color style='color:#f29e38'>10</color></b> .",
             "Icon": "SkillIcon_1101_BP"
         }
     },
     "110106": {
         "Pre": {
             "Rank": 6,
-            "Name": "気勢貫天",
-            "Desc": "戦闘スキルが付与する、指定した味方の与ダメージアップ効果の継続時間+ <b><color style='color:#f29e38'>1.0</color></b> ターン。",
+            "Name": "Piercing Rainbow",
+            "Desc": "The duration of the DMG Boost effect placed by the Skill on the target ally increases by  <b><color style='color:#f29e38'>1.0</color></b>  turn(s).",
             "Icon": "SkillIcon_1101_Rank6"
         }
     }
