@@ -840,6 +840,430 @@ var _curio = [
         "Story": "\"I've seen Emperor Rubert!\" Following the machine era calendar, on this day at nine in the evening, the invasive \"Wildminder\" entered the thoughts of a certain brain-in-a-jar in the Machine City. It was unable to distinguish whether itself was organic, inorganic, or just a gaseous lifeform. It claimed to have met the emperor, only to break away from the \"Wildminder\" in its head — The thought slammed the limits of its brain, overloading its thoughts to the point of exhaustion. But after Rubert fixed a single line of unmarkable code, it awakened from this haze, coming to realize that none of this had happened, that it had only been another illusion.",
         "Icon": "1076.png",
         "Ver": "1.6"
+    },
+    {
+        "_id": 6120,
+        "Name": "Rubert Empire Mechanical Lever",
+        "Desc": "You obtain  1.0  random Blessing(s) needed for the Equation and discard  1.0  random Blessing(s) unneeded by the Equation each time you enter a domain. If you don't have any Blessings that can be discarded in this way, this Curio will be destroyed. Obtaining the Curio when simultaneously carrying all Rubert Empire-series Curios will trigger the Anti-Organic Equation's Regional Resonance",
+        "Story": "...",
+        "Icon": "1089.png",
+        "Ver": "2.3"
+    },
+    {
+        "_id": 6121,
+        "Name": "Rubert Empire Mechanical Piston",
+        "Desc": "Obtain  2.0  random Curio(s) (with a possibility of gaining negative Curios) and discard  1.0  random Curio(s) each time you enter a domain. If you discard this Curio in this way, lose all Curios. Obtaining the Curio when simultaneously carrying all Rubert Empire-series Curios will trigger the Anti-Organic Equation's Regional Resonance",
+        "Story": "...",
+        "Icon": "1090.png",
+        "Ver": "2.3"
+    },
+    {
+        "_id": 6131,
+        "Name": "Self-Consciousness Relaxation",
+        "Desc": "When entering battle, automatically enters auto-battle that cannot be turned off. The DMG dealt by all allies increases by  30.0% , and Max DMG increases by  30.0% .",
+        "Story": "...",
+        "Icon": "1100.png",
+        "Ver": "2.3"
+    },
+    {
+        "_id": 6132,
+        "Name": "Shatterbone Blade ◎",
+        "Desc": "In the First and Second Planes, DMG received by all allies increases by  20.0% . In the Third Plane, DMG received by all allies reduces by  20.0% .",
+        "Story": "...",
+        "Icon": "1085.png",
+        "Ver": "2.3"
+    },
+    {
+        "_id": 6133,
+        "Name": "Temporary Stake",
+        "Desc": "Immediately obtain  300.0  Cosmic Fragments. After entering a total of  4.0  domain(s), this Curio will be destroyed, and  600.0  Cosmic Fragments will be lost.",
+        "Story": "...",
+        "Icon": "1087.png",
+        "Ver": "2.3"
+    },
+    {
+        "_id": 6134,
+        "Name": "Struggling Color",
+        "Desc": "When entering this domain, increases the chance for treasures to appear, and ensures that a Chaos Medicine Box will appear",
+        "Story": "...",
+        "Icon": "1099.png",
+        "Ver": "2.3"
+    },
+    {
+        "_id": 6135,
+        "Name": "Celesticomet Alloy",
+        "Desc": "When obtaining this Curio, immediately obtain the Curios Celesticomet Alloy Type-I, Celesticomet Alloy Type-II, and Celesticomet Alloy Type-III.",
+        "Story": "...",
+        "Icon": "1109.png",
+        "Ver": "2.3"
+    },
+    {
+        "_id": 6136,
+        "Name": "Celesticomet Alloy Type-I",
+        "Desc": "No effect. Only 1 copy of this item can be possessed at any time",
+        "Story": "...",
+        "Icon": "1109.png",
+        "Ver": "2.3"
+    },
+    {
+        "_id": 6230,
+        "Name": "Punklordian Regards",
+        "Desc": "When entering battle, the ally positioned first in the team lineup has their SPD increased by  50.0% , and the ally positioned last has their SPD decreased by  50.0% .",
+        "Story": "...",
+        "Icon": "1104.png",
+        "Ver": "2.3"
+    },
+    {
+        "_id": 6231,
+        "Name": "Joyous Incense",
+        "Desc": "Gains  2.0  random Equation(s) after obtaining this Curio. When entering a battle in a Boss Domain, increases all enemies' Max HP by  10.0%  and ATK by  10.0%  for every inactive Equation",
+        "Story": "...",
+        "Icon": "1110.png",
+        "Ver": "2.3"
+    },
+    {
+        "_id": 6232,
+        "Name": "Celesticomet Alloy Type-II",
+        "Desc": "No effect. Only 1 copy of this item can be possessed at any time",
+        "Story": "...",
+        "Icon": "1109.png",
+        "Ver": "2.3"
+    },
+    {
+        "_id": 6234,
+        "Name": "Talow Cards",
+        "Desc": "Upon entering battle, all enemies have their actions delayed by  200.0% . This Curio is destroyed after entering a total of  3.0  domains",
+        "Story": "...",
+        "Icon": "1114.png",
+        "Ver": "2.3"
+    },
+    {
+        "_id": 6235,
+        "Name": "Talow Cards",
+        "Desc": "Upon entering battle, increases all allies' SPD by  30.0% . This Curio is destroyed after entering a total of  3.0  domains",
+        "Story": "...",
+        "Icon": "1114.png",
+        "Ver": "2.3"
+    },
+    {
+        "_id": 6236,
+        "Name": "Talow Cards",
+        "Desc": "Upon entering battle and after a character is attacked, restores their HP equal to  15.0%  of their Max HP. This Curio is destroyed after entering a total of  3.0  domains",
+        "Story": "...",
+        "Icon": "1114.png",
+        "Ver": "2.3"
+    },
+    {
+        "_id": 6237,
+        "Name": "Talow Cards",
+        "Desc": "Upon entering battle and after a character is attacked, consumes  10.0  Energy, lasting for  5.0  turn(s). This Curio is destroyed after entering a total of  3.0 domains",
+        "Story": "...",
+        "Icon": "1114.png",
+        "Ver": "2.3"
+    },
+    {
+        "_id": 6238,
+        "Name": "Talow Cards",
+        "Desc": "Increases the amount of Cosmic Fragments received by  50.0% . This Curio is destroyed after entering a total of  4.0 domains",
+        "Story": "...",
+        "Icon": "1114.png",
+        "Ver": "2.3"
+    },
+    {
+        "_id": 6239,
+        "Name": "Talow Cards",
+        "Desc": "Increases the amount of Cosmic Fragments received by  100.0% . This Curio is destroyed after entering a total of  3.0 domains",
+        "Story": "...",
+        "Icon": "1114.png",
+        "Ver": "2.3"
+    },
+    {
+        "_id": 6240,
+        "Name": "Talow Cards",
+        "Desc": "Increases the amount of Cosmic Fragments received by  200.0% . This Curio is destroyed after entering a total of  2.0 domains",
+        "Story": "...",
+        "Icon": "1114.png",
+        "Ver": "2.3"
+    },
+    {
+        "_id": 6241,
+        "Name": "Talow Cards",
+        "Desc": "Decreases the amount of Cosmic Fragments received by  30.0% . This Curio is destroyed after entering a total of  3.0 domains",
+        "Story": "...",
+        "Icon": "1114.png",
+        "Ver": "2.3"
+    },
+    {
+        "_id": 6242,
+        "Name": "Talow Cards",
+        "Desc": "After winning a battle, receive  1.0  random Blessing(s). This Curio is destroyed after this effect is triggered  2.0  time(s)",
+        "Story": "...",
+        "Icon": "1114.png",
+        "Ver": "2.3"
+    },
+    {
+        "_id": 6243,
+        "Name": "Talow Cards",
+        "Desc": "After consecutively entering the same kind of Domains, receive  1.0  random Blessing(s). This Curio is destroyed after this effect is triggered  3.0  time(s)",
+        "Story": "...",
+        "Icon": "1114.png",
+        "Ver": "2.3"
+    },
+    {
+        "_id": 6244,
+        "Name": "Talow Cards",
+        "Desc": "After expanding  1.0  Equations, receive  2.0  random Curio(s). This Curio is destroyed after this effect is triggered  2.0  time(s)",
+        "Story": "...",
+        "Icon": "1114.png",
+        "Ver": "2.3"
+    },
+    {
+        "_id": 6245,
+        "Name": "Talow Cards",
+        "Desc": "This Curio is destroyed after entering a total of  3.0  domains, and lose  2.0  random Curio(s)",
+        "Story": "...",
+        "Icon": "1114.png",
+        "Ver": "2.3"
+    },
+    {
+        "_id": 16234,
+        "Name": "Talow Cards",
+        "Desc": "Depending on your choice, The Talow Cards will reveal different fates to you",
+        "Story": "...",
+        "Icon": "1114.png",
+        "Ver": "2.3"
+    },
+    {
+        "_id": 6305,
+        "Name": "Memory Cycle",
+        "Desc": "Immediately obtains  2.0  random Equation(s). When entering a domain, all Equations are replaced with random Equations. When entering battle, obtains the effects of all Equations that have not been expanded.",
+        "Story": "...",
+        "Icon": "1086.png",
+        "Ver": "2.3"
+    },
+    {
+        "_id": 6306,
+        "Name": "Plaguenest",
+        "Desc": "For every Negative Curio in possession, increases all allies' DMG dealt by  30.0% . When you possess  2.0  or more Negative Curios, boosts from each Negative Curio becomes  40.0% . When you possess  6.0 or more Negative Curios, boosts from each Negative Curio becomes  50.0% .",
+        "Story": "...",
+        "Icon": "1096.png",
+        "Ver": "2.3"
+    },
+    {
+        "_id": 6307,
+        "Name": "Rubert Empire Difference Machine",
+        "Desc": "Upon obtaining this Curio and every time you enter a domain, receive  300.0  Cosmic Fragments,  3.0  random Blessing(s), and  3.0  random Curio(s). When entering battle, increase all allies' CRIT Rate by  60.0%  and CRIT DMG by  16.0% ",
+        "Story": "...",
+        "Icon": "1088.png",
+        "Ver": "2.3"
+    },
+    {
+        "_id": 6308,
+        "Name": "Reunion With Death",
+        "Desc": "Immediately obtains  1.0 Equation(s) that cannot be expanded currently. After expanding 1 Equation, immediately obtain 1 random Equation that cannot be expanded currently. A maximum of  5.0  Equations can be obtained in this way. For every expanded Equation, increases all allies' DMG by 20.0% ",
+        "Story": "...",
+        "Icon": "1112.png",
+        "Ver": "2.3"
+    },
+    {
+        "_id": 6415,
+        "Name": "Talot Doll",
+        "Desc": "Upon entering battle, there's a  50.0%  chance to select the wrong target when any ally uses their abilities on enemy targets. This Curio is destroyed after  4.0  battle(s).",
+        "Story": "...",
+        "Icon": "1093.png",
+        "Ver": "2.3"
+    },
+    {
+        "_id": 6416,
+        "Name": "Celesticomet Alloy Type-III",
+        "Desc": "No effect. Only 1 copy of this item can be possessed at any time",
+        "Story": "...",
+        "Icon": "1109.png",
+        "Ver": "2.3"
+    },
+    {
+        "_id": 6417,
+        "Name": "Absolute Failure Prescription",
+        "Desc": "In order to halt the continuation of the war, prescriptions will be tailored to induce varying degrees of hallucinations and disruptions based on the patients' etiology.",
+        "Story": "...",
+        "Icon": "1103.png",
+        "Ver": "2.3"
+    },
+    {
+        "_id": 6418,
+        "Name": "Absolute Failure Prescription",
+        "Desc": "Upon entering battle, all enemies' actions are Advanced Forward by  100.0% ",
+        "Story": "...",
+        "Icon": "1103.png",
+        "Ver": "2.3"
+    },
+    {
+        "_id": 6419,
+        "Name": "Absolute Failure Prescription",
+        "Desc": "Upon entering battle, all allies have a  150.0%  base chance to become Frozen for  1.0  turn(s)",
+        "Story": "...",
+        "Icon": "1103.png",
+        "Ver": "2.3"
+    },
+    {
+        "_id": 6420,
+        "Name": "Absolute Failure Prescription",
+        "Desc": "Upon entering battle, all allies have a  150.0%  base chance to become afflicted with Bleed for  5.0  turn(s). While Bleeding, receive Physical DoT equal to  20.0%  of their respective Max HP at the start of the turn",
+        "Story": "...",
+        "Icon": "1103.png",
+        "Ver": "2.3"
+    },
+    {
+        "_id": 6421,
+        "Name": "Absolute Failure Prescription",
+        "Desc": "Upon entering battle, after allies are attacked for the first time, additionally consume HP equal to  50.0%  of the character's current HP",
+        "Story": "...",
+        "Icon": "1103.png",
+        "Ver": "2.3"
+    },
+    {
+        "_id": 6422,
+        "Name": "Absolute Failure Prescription",
+        "Desc": "Upon entering battle, all allies consume HP equal to  30.0%  of their current HP",
+        "Story": "...",
+        "Icon": "1103.png",
+        "Ver": "2.3"
+    },
+    {
+        "_id": 6423,
+        "Name": "Absolute Failure Prescription",
+        "Desc": "Upon entering battle, DMG dealt by all allies decreases by  99.0%  for  2.0  turn(s)",
+        "Story": "...",
+        "Icon": "1103.png",
+        "Ver": "2.3"
+    },
+    {
+        "_id": 6424,
+        "Name": "Absolute Failure Prescription",
+        "Desc": "Upon entering battle, all allies' Weakness Break efficiency decreases by  100.0% for  2.0  turn(s)",
+        "Story": "...",
+        "Icon": "1103.png",
+        "Ver": "2.3"
+    },
+    {
+        "_id": 6425,
+        "Name": "Absolute Failure Prescription",
+        "Desc": "Upon entering battle, all allies lose all their Energy and consume all Skill Points",
+        "Story": "...",
+        "Icon": "1103.png",
+        "Ver": "2.3"
+    },
+    {
+        "_id": 6501,
+        "Name": "Excess Nutrition",
+        "Desc": "When characters receive healing from characters that follow the Path of <color style='color:#f29e38;'>Abundance</color>, receive a stackable Shield equal to  100.0%  of any excess healing. This Shield has a max strength of  100.0%  of the Shielded character's Max HP. The Shield is removed at the end of the turn.",
+        "Story": "...",
+        "Icon": "1103.png",
+        "Ver": "2.3"
+    },
+    {
+        "_id": 6502,
+        "Name": "Dignity and Passion",
+        "Desc": "When there are characters following the Path of <color style='color:#f29e38;'>Preservation</color> in the team, if any character is attacked and their HP is above  50.0% , prioritizes consuming their HP instead of Shield and converts  80.0%  of their lost HP into Shield after getting attacked, lasting for  2.0  turn(s)",
+        "Story": "...",
+        "Icon": "1101.png",
+        "Ver": "2.3"
+    },
+    {
+        "_id": 6503,
+        "Name": "Cumulous Steak",
+        "Desc": "After characters following the Path of <color style='color:#f29e38;'>Destruction</color> attack enemy targets that are currently Weakness Broken, there is a  100.0%  ratio to trigger the Fire, Wind, Lightning, and Physical Break effects. The effect can be triggered up to  1.0  time(s) every time the enemy target is Weakness Broken. When characters consume or restore health, their Break Effect increases by  50.0% , lasting for  1.0  turn(s)",
+        "Story": "...",
+        "Icon": "1113.png",
+        "Ver": "2.3"
+    },
+    {
+        "_id": 6504,
+        "Name": "Lapispeakers' Flakes",
+        "Desc": "Characters following the Paths of <color style='color:#f29e38;'>Destruction</color> or <<color style='color:#f29e38;'>Erudition</color> will resist all effects that cast Crowd Control debuffs on them. When this effect is triggered, Advance the character's action by  100.0% ",
+        "Story": "...",
+        "Icon": "1108.png",
+        "Ver": "2.3"
+    },
+    {
+        "_id": 6505,
+        "Name": "Revitalization -310 ",
+        "Desc": "After <color style='color:#f29e38;'>Nihility</color> characters inflict a debuff, there is a  100.0%  base chance to cause the target to gain  1.0  stack(s) of <u>Embrittlement</u>. This effect triggers a max of  1.0  time(s) on a single enemy target with each action<br><br><b>Embrittlement<br>SPD decreases by  10.0% . When  10.0  stack(s) of Embrittlement is present, remove Embrittlement and become Frozen, lasting for  1.0  turn(s).",
+        "Story": "...",
+        "Icon": "1097.png",
+        "Ver": "2.3"
+    },
+    {
+        "_id": 6506,
+        "Name": "Dreamdive Can",
+        "Desc": "After non-Harmony characters perform their attacks, they will provide  1.0  stack(s) of <u>Chord</u> to random allied <color style='color:#f29e38;'>Harmony</color> characters, up to a max of  15.0  stack(s)<br><br><b>Chord<br>Removed after using a Basic Attack and deal DMG to the attacked target based on the number of stacks.",
+        "Story": "...",
+        "Icon": "1106.png",
+        "Ver": "2.3"
+    },
+    {
+        "_id": 6507,
+        "Name": "Parallel Universe Walkie-Talkie",
+        "Desc": "When <color style='color:#f29e38;'>Erudition</color> characters and <color style='color:#f29e38;'>The Hunt</color> characters use Ultimate to deal DMG to the enemy target, it will be considered as a follow-up attack",
+        "Story": "...",
+        "Icon": "1105.png",
+        "Ver": "2.3"
+    },
+    {
+        "_id": 6508,
+        "Name": "Most Raucous",
+        "Desc": "When enemy targets are attacked by <color style='color:#f29e38;'>Fire</color> characters and become Weakness Broken, their Toughness will regenerate  50.0%  less when they recover from the Weakness Broken state.",
+        "Story": "...",
+        "Icon": "1098.png",
+        "Ver": "2.3"
+    },
+    {
+        "_id": 6509,
+        "Name": "Delicious Marimo Candy",
+        "Desc": "After <color style='color:#f29e38;'>Physical</color> characters use an attack and deal Ultimate DMG, restores all allies' HP equal to  20.0%  of their respective Max HP. The attacking character's SPD also increases by  20.0% , lasting for  1.0  turn(s), up to  3.0  stack(s)",
+        "Story": "...",
+        "Icon": "1091.png",
+        "Ver": "2.3"
+    },
+    {
+        "_id": 6510,
+        "Name": "First Journey",
+        "Desc": "<color style='color:#f29e38;'>Lightning</color> character's Weakness Break Efficiency increases by  50.0% . After using an attack, the character's action will be advanced forward based on the actual Toughness reduced by this attack.",
+        "Story": "...",
+        "Icon": "1092.png",
+        "Ver": "2.3"
+    },
+    {
+        "_id": 6511,
+        "Name": "Divine Visage",
+        "Desc": "After <color style='color:#f29e38;'>Physical or Fire</color> characters deal Break DMG, they will deal a set amount of Additional DMG equal to  100.0%  of the original DMG after the attack",
+        "Story": "...",
+        "Icon": "1107.png",
+        "Ver": "2.3"
+    },
+    {
+        "_id": 6512,
+        "Name": "Genius' Confusion",
+        "Desc": "When <color style='color:#f29e38;'>Quantum</color> characters attack enemy targets without Quantum Weakness with Ultimate and follow-up attack, they can still reduce the target's Toughness where the effect is equal to  50.0%  of the original Toughness Reduction. The maximum stacks of Entanglement state applied by Break increases to  99.0  stacks. For every enemy target attacked, the Entanglement state stacks on all attacked targets increase by  1.0 .",
+        "Story": "...",
+        "Icon": "1094.png",
+        "Ver": "2.3"
+    },
+    {
+        "_id": 6513,
+        "Name": "Bud in the Wind",
+        "Desc": "Wind Shear from <color style='color:#f29e38;'>Wind</color> Weakness Break can no longer be dispelled and will last until the end of the battle, stacking up to  10.0  stacks. Every stack additionally reduces the afflicted target's DMG dealt by  3.0% ",
+        "Story": "...",
+        "Icon": "1102.png",
+        "Ver": "2.3"
+    },
+    {
+        "_id": 6514,
+        "Name": "Road to Comets",
+        "Desc": "When <color style='color:#f29e38;'>Ice</color> or <color style='color:#f29e38;'>Imaginary</color> characters trigger the Weakness Break effect, additionally delay the enemy target's action by  50.0%  and the DMG it receives increases by  20.0% , lasting until they recover from Weakness Break",
+        "Story": "...",
+        "Icon": "1095.png",
+        "Ver": "2.3"
     }
 ]
 
@@ -847,5 +1271,11 @@ var _verlist = [
     "1.0",
     "1.3",
     "1.4",
-    "1.6"
+    "1.6",
+    "2.3",
+    "2.3",
+    "2.3",
+    "2.3",
+    "2.3",
+    "2.3"
 ]
