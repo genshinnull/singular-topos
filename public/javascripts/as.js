@@ -457,7 +457,8 @@ $(function () {
                 p: '<b>' + v.Name + '</b><br>' + v.Desc.replaceAll("#f29e38", "#c00"),
                 style: {
                     'line-height': '1.5',
-                    'margin-bottom': '0'
+                    'margin-bottom': '0',
+                    'font-size': '0.9em'
                 }
             })
         })
@@ -476,7 +477,8 @@ $(function () {
                 p: '<b>' + v.Name + '</b><br>' + v.Desc.replaceAll("#f29e38", "#c00"),
                 style: {
                     'line-height': '1.5',
-                    'margin-bottom': '0'
+                    'margin-bottom': '0',
+                    'font-size': '0.9em'
                 }
             })
         })
