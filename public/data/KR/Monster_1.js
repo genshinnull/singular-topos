@@ -966,8 +966,8 @@ var _monster = {
         "Figure": "monsterfigure/Monster_1004010.png",
         "IsIllusion": 1
     },
-    "100401401": {
-        "_id": 100401401,
+    "100401404": {
+        "_id": 100401404,
         "Key": "Monster_W1_CocoliaP1_00_IF_02_Config",
         "Name": "Annihilator of Desolation Mistral",
         "Desc": "The Guardian of Belobog, and the indisputable ruler of the Towering Citadel, Belobog.<br>The Annihilator of Desolation Mistral possesses the divine authority passed down through the generations of Guardians, giving her command over ice and snow to freeze her enemies in battle.",
@@ -977,9 +977,6 @@ var _monster = {
             "DEF": 1.0,
             "SPD": 144.0,
             "Stance": 10.0
-        },
-        "StatsExtra": {
-            "Stance": -4.0
         },
         "Weak": [
             "Fire",
@@ -1320,6 +1317,45 @@ var _monster = {
     },
     "1004026": {
         "_id": 1004026,
+        "Key": "Monster_W1_Gepard_00_IF_04_Config",
+        "Name": "Gepard",
+        "Desc": "Captain of the Silvermane Guards.<br>Gepard will provide soldiers with a shield that can block DMG taken.",
+        "Stats": {
+            "HP": 30.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 125.0,
+            "Stance": 20.0
+        },
+        "Weak": [
+            "Elec",
+            "Quantum",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Fire": 0.2,
+            "Ice": 0.2,
+            "Wind": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "DebuffRES": {
+            "CTRL": 1.0
+        },
+        "Skills": [
+            100402601,
+            100402602,
+            100402603,
+            100402608,
+            100402607
+        ],
+        "Rank": "LittleBoss",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_1003020.png",
+        "Figure": "monsterfigure/Monster_1004020.png"
+    },
+    "100402604": {
+        "_id": 100402604,
         "Key": "Monster_W1_Gepard_00_IF_04_Config",
         "Name": "Gepard",
         "Desc": "Captain of the Silvermane Guards.<br>Gepard will provide soldiers with a shield that can block DMG taken.",
@@ -1726,8 +1762,8 @@ var _monster = {
         "Figure": "monsterfigure/Monster_1005010.png",
         "IsIllusion": 1
     },
-    "100501401": {
-        "_id": 100501401,
+    "100501404": {
+        "_id": 100501404,
         "Key": "Monster_W1_CocoliaP2_00_IF_02_Config",
         "Name": "Annihilator of Desolation Mistral: Mother of Deception",
         "Desc": "After being assimilated by the overflowing Fragmentum energy of the Stellaron, the Supreme Guardian transforms into a chantress able to control Imaginary Energy and the mouthpiece of the Stellaron's promised \"new world.\"",
@@ -1737,9 +1773,6 @@ var _monster = {
             "DEF": 1.0,
             "SPD": 125.0,
             "Stance": 10.0
-        },
-        "StatsExtra": {
-            "Stance": -4.0
         },
         "Weak": [
             "Fire",
@@ -5434,6 +5467,7 @@ var _monster = {
         "Rank": "MinionLv2",
         "Camp": 0,
         "Icon": "mostericon/Monster_3002052.png",
+        "Figure": "monsterfigure/Monster_3002052.png",
         "New": true
     },
     "3002089": {
@@ -7223,6 +7257,66 @@ var _monster = {
     },
     "3024013": {
         "_id": 3024013,
+        "Key": "Monster_W2_Argenti_00_Config_IF",
+        "Name": "Silver Knight of Virtuous Gallantry",
+        "Desc": "A paragon knight of the Knights of Beauty who is piously seeking his missing Aeon, Idrila the Beauty.<br>Forthright and candid, he wanders the cosmos espousing the virtues of Idrila's good name.",
+        "Stats": {
+            "HP": 62.5,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 105.0,
+            "Stance": 28.0
+        },
+        "Weak": [
+            "Phys",
+            "Fire",
+            "Ice",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.3,
+        "DebuffRES": {
+            "CTRL": 1.0
+        },
+        "HPCount": 2,
+        "Skills": [
+            302401301,
+            302401302,
+            302401305,
+            302401311,
+            302401312,
+            302401313,
+            302401314,
+            302401315,
+            302401316,
+            302401317,
+            302401319,
+            302401303,
+            302401304,
+            302401306,
+            302401307,
+            302401308,
+            302401310,
+            302401318,
+            302401320,
+            302401321,
+            302401322,
+            302401323,
+            302401324,
+            302401325,
+            302401326
+        ],
+        "Rank": "LittleBoss",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_3024010.png",
+        "Figure": "monsterfigure/Monster_3024010.png"
+    },
+    "302401304": {
+        "_id": 302401304,
         "Key": "Monster_W2_Argenti_00_Config_IF",
         "Name": "Silver Knight of Virtuous Gallantry",
         "Desc": "A paragon knight of the Knights of Beauty who is piously seeking his missing Aeon, Idrila the Beauty.<br>Forthright and candid, he wanders the cosmos espousing the virtues of Idrila's good name.",
@@ -10990,10 +11084,10 @@ var _monster = {
 }
 
 var _monsterlist = [
-    3024013,
-    100401401,
-    100501401,
-    1004026,
+    302401304,
+    100401404,
+    100501404,
+    100402604,
     3024023,
     8034011,
     3004011,
@@ -11189,9 +11283,9 @@ var _monsterlist = [
     1004011,
     1004012,
     1004013,
+    100401401,
     100401402,
     100401403,
-    100401404,
     1004020,
     100402001,
     100402002,
@@ -11209,10 +11303,10 @@ var _monsterlist = [
     1004023,
     1004024,
     1004025,
+    1004026,
     100402601,
     100402602,
     100402603,
-    100402604,
     1004027,
     100402701,
     100402702,
@@ -11231,9 +11325,9 @@ var _monsterlist = [
     1005011,
     1005012,
     1005013,
+    100501401,
     100501402,
     100501403,
-    100501404,
     1012010,
     101201001,
     101201002,
@@ -11792,10 +11886,10 @@ var _monsterlist = [
     302401201,
     302401202,
     302401203,
+    3024013,
     302401301,
     302401302,
     302401303,
-    302401304,
     3024020,
     302402001,
     302402002,

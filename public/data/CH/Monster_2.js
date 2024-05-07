@@ -6199,6 +6199,57 @@ var _monster_2 = {
         ],
         "Csxylic": "SCJarilo-VI/1004010"
     },
+    "100401401": {
+        "_id": 100401401,
+        "Key": "Monster_W1_CocoliaP1_00_IF_02_Config",
+        "Name": "无望冽风的幻灭者",
+        "Desc": "贝洛伯格的守护者，永屹之城贝洛伯格无可质疑的统治者。<br>无望冽风的幻灭者秉持传承自历代守护者的神迹权能，在战斗中号令冰雪的力量冻结敌人。",
+        "Stats": {
+            "HP": 65.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 144.0,
+            "Stance": 10.0
+        },
+        "StatsExtra": {
+            "Stance": -4.0
+        },
+        "Weak": [
+            "Fire",
+            "Elec",
+            "Wind",
+            "Quantum"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.3,
+        "DebuffRES": {
+            "CTRL": 1.0
+        },
+        "HPCount": 2,
+        "Skills": [
+            100401401,
+            100401402,
+            100401403,
+            100401404,
+            100401405,
+            100401406,
+            100401407,
+            100401409,
+            100401410,
+            100401411,
+            100401412,
+            100401413,
+            100401414
+        ],
+        "Rank": "LittleBoss",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_1004010.png",
+        "Figure": "monsterfigure/Monster_1004010.png"
+    },
     "100401402": {
         "_id": 100401402,
         "Key": "Monster_W1_CocoliaP1_00_IF_02_Config",
@@ -6252,54 +6303,6 @@ var _monster_2 = {
     },
     "100401403": {
         "_id": 100401403,
-        "Key": "Monster_W1_CocoliaP1_00_IF_02_Config",
-        "Name": "无望冽风的幻灭者",
-        "Desc": "贝洛伯格的守护者，永屹之城贝洛伯格无可质疑的统治者。<br>无望冽风的幻灭者秉持传承自历代守护者的神迹权能，在战斗中号令冰雪的力量冻结敌人。",
-        "Stats": {
-            "HP": 65.0,
-            "ATK": 18.0,
-            "DEF": 1.0,
-            "SPD": 144.0,
-            "Stance": 10.0
-        },
-        "Weak": [
-            "Fire",
-            "Elec",
-            "Wind",
-            "Quantum"
-        ],
-        "RESBase": {
-            "Phys": 0.2,
-            "Ice": 0.2,
-            "Imaginary": 0.2
-        },
-        "StatusRESBase": 0.3,
-        "DebuffRES": {
-            "CTRL": 1.0
-        },
-        "HPCount": 2,
-        "Skills": [
-            100401401,
-            100401402,
-            100401403,
-            100401404,
-            100401405,
-            100401406,
-            100401407,
-            100401409,
-            100401410,
-            100401411,
-            100401412,
-            100401413,
-            100401414
-        ],
-        "Rank": "LittleBoss",
-        "Camp": 0,
-        "Icon": "mostericon/Monster_1004010.png",
-        "Figure": "monsterfigure/Monster_1004010.png"
-    },
-    "100401404": {
-        "_id": 100401404,
         "Key": "Monster_W1_CocoliaP1_00_IF_02_Config",
         "Name": "无望冽风的幻灭者",
         "Desc": "贝洛伯格的守护者，永屹之城贝洛伯格无可质疑的统治者。<br>无望冽风的幻灭者秉持传承自历代守护者的神迹权能，在战斗中号令冰雪的力量冻结敌人。",
@@ -6999,45 +7002,6 @@ var _monster_2 = {
         "Icon": "mostericon/Monster_1003020.png",
         "Figure": "monsterfigure/Monster_1004020.png"
     },
-    "100402604": {
-        "_id": 100402604,
-        "Key": "Monster_W1_Gepard_00_IF_04_Config",
-        "Name": "杰帕德",
-        "Desc": "银鬃铁卫的戍卫长。<br>杰帕德会为士兵提供抵挡攻击伤害的护盾。",
-        "Stats": {
-            "HP": 30.0,
-            "ATK": 18.0,
-            "DEF": 1.0,
-            "SPD": 125.0,
-            "Stance": 20.0
-        },
-        "Weak": [
-            "Elec",
-            "Quantum",
-            "Imaginary"
-        ],
-        "RESBase": {
-            "Phys": 0.2,
-            "Fire": 0.2,
-            "Ice": 0.2,
-            "Wind": 0.2
-        },
-        "StatusRESBase": 0.2,
-        "DebuffRES": {
-            "CTRL": 1.0
-        },
-        "Skills": [
-            100402601,
-            100402602,
-            100402603,
-            100402608,
-            100402607
-        ],
-        "Rank": "LittleBoss",
-        "Camp": 0,
-        "Icon": "mostericon/Monster_1003020.png",
-        "Figure": "monsterfigure/Monster_1004020.png"
-    },
     "100402701": {
         "_id": 100402701,
         "Key": "Monster_W1_Gepard_01_Config",
@@ -7465,6 +7429,60 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_1004030.png",
         "IsComplete": 1
     },
+    "100501401": {
+        "_id": 100501401,
+        "Key": "Monster_W1_CocoliaP2_00_IF_02_Config",
+        "Name": "无望冽风的幻灭者 · 虚妄之母",
+        "Desc": "受「星核」漫溢的裂界能量同化之后，大守护者幻化为操控虚数能量的歌者，亦是祂所承诺的「新世界」的代言人。",
+        "Stats": {
+            "HP": 65.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 125.0,
+            "Stance": 10.0
+        },
+        "StatsExtra": {
+            "Stance": -4.0
+        },
+        "Weak": [
+            "Fire",
+            "Elec",
+            "Wind",
+            "Quantum"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.0,
+        "DebuffRES": {
+            "CTRL": 1.0
+        },
+        "HPCount": 2,
+        "Skills": [
+            100501402,
+            100501403,
+            100501405,
+            100501407,
+            100501408,
+            100501409,
+            100501411,
+            100501401,
+            100501404,
+            100501406,
+            100501410,
+            100501413,
+            100501414,
+            100501415,
+            100501416,
+            100501417
+        ],
+        "Rank": "BigBoss",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_1005010.png",
+        "Figure": "monsterfigure/Monster_1005010.png"
+    },
     "100501402": {
         "_id": 100501402,
         "Key": "Monster_W1_CocoliaP2_00_IF_02_Config",
@@ -7521,57 +7539,6 @@ var _monster_2 = {
     },
     "100501403": {
         "_id": 100501403,
-        "Key": "Monster_W1_CocoliaP2_00_IF_02_Config",
-        "Name": "无望冽风的幻灭者 · 虚妄之母",
-        "Desc": "受「星核」漫溢的裂界能量同化之后，大守护者幻化为操控虚数能量的歌者，亦是祂所承诺的「新世界」的代言人。",
-        "Stats": {
-            "HP": 65.0,
-            "ATK": 18.0,
-            "DEF": 1.0,
-            "SPD": 125.0,
-            "Stance": 10.0
-        },
-        "Weak": [
-            "Fire",
-            "Elec",
-            "Wind",
-            "Quantum"
-        ],
-        "RESBase": {
-            "Phys": 0.2,
-            "Ice": 0.2,
-            "Imaginary": 0.2
-        },
-        "StatusRESBase": 0.0,
-        "DebuffRES": {
-            "CTRL": 1.0
-        },
-        "HPCount": 2,
-        "Skills": [
-            100501402,
-            100501403,
-            100501405,
-            100501407,
-            100501408,
-            100501409,
-            100501411,
-            100501401,
-            100501404,
-            100501406,
-            100501410,
-            100501413,
-            100501414,
-            100501415,
-            100501416,
-            100501417
-        ],
-        "Rank": "BigBoss",
-        "Camp": 0,
-        "Icon": "mostericon/Monster_1005010.png",
-        "Figure": "monsterfigure/Monster_1005010.png"
-    },
-    "100501404": {
-        "_id": 100501404,
         "Key": "Monster_W1_CocoliaP2_00_IF_02_Config",
         "Name": "无望冽风的幻灭者 · 虚妄之母",
         "Desc": "受「星核」漫溢的裂界能量同化之后，大守护者幻化为操控虚数能量的歌者，亦是祂所承诺的「新世界」的代言人。",
@@ -25343,66 +25310,6 @@ var _monster_2 = {
     },
     "302401303": {
         "_id": 302401303,
-        "Key": "Monster_W2_Argenti_00_Config_IF",
-        "Name": "芒寒色正的银骑士",
-        "Desc": "「纯美骑士团」的古典骑士，虔诚地仰慕着已失踪的「纯美」星神伊德莉拉。<br>为人正直、光明磊落，于宇宙中漫游，宣扬伊德莉拉美名。",
-        "Stats": {
-            "HP": 62.5,
-            "ATK": 18.0,
-            "DEF": 1.0,
-            "SPD": 105.0,
-            "Stance": 28.0
-        },
-        "Weak": [
-            "Phys",
-            "Fire",
-            "Ice",
-            "Imaginary"
-        ],
-        "RESBase": {
-            "Elec": 0.2,
-            "Wind": 0.2,
-            "Quantum": 0.2
-        },
-        "StatusRESBase": 0.3,
-        "DebuffRES": {
-            "CTRL": 1.0
-        },
-        "HPCount": 2,
-        "Skills": [
-            302401301,
-            302401302,
-            302401305,
-            302401311,
-            302401312,
-            302401313,
-            302401314,
-            302401315,
-            302401316,
-            302401317,
-            302401319,
-            302401303,
-            302401304,
-            302401306,
-            302401307,
-            302401308,
-            302401310,
-            302401318,
-            302401320,
-            302401321,
-            302401322,
-            302401323,
-            302401324,
-            302401325,
-            302401326
-        ],
-        "Rank": "LittleBoss",
-        "Camp": 0,
-        "Icon": "mostericon/Monster_3024010.png",
-        "Figure": "monsterfigure/Monster_3024010.png"
-    },
-    "302401304": {
-        "_id": 302401304,
         "Key": "Monster_W2_Argenti_00_Config_IF",
         "Name": "芒寒色正的银骑士",
         "Desc": "「纯美骑士团」的古典骑士，虔诚地仰慕着已失踪的「纯美」星神伊德莉拉。<br>为人正直、光明磊落，于宇宙中漫游，宣扬伊德莉拉美名。",
