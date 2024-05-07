@@ -6199,57 +6199,6 @@ var _monster_2 = {
         ],
         "Csxylic": "SCJarilo-VI/1004010"
     },
-    "100401401": {
-        "_id": 100401401,
-        "Key": "Monster_W1_CocoliaP1_00_IF_02_Config",
-        "Name": "Annihilator of Desolation Mistral",
-        "Desc": "The Guardian of Belobog, and the indisputable ruler of the Towering Citadel, Belobog.<br>The Annihilator of Desolation Mistral possesses the divine authority passed down through the generations of Guardians, giving her command over ice and snow to freeze her enemies in battle.",
-        "Stats": {
-            "HP": 65.0,
-            "ATK": 18.0,
-            "DEF": 1.0,
-            "SPD": 144.0,
-            "Stance": 10.0
-        },
-        "StatsExtra": {
-            "Stance": -4.0
-        },
-        "Weak": [
-            "Fire",
-            "Elec",
-            "Wind",
-            "Quantum"
-        ],
-        "RESBase": {
-            "Phys": 0.2,
-            "Ice": 0.2,
-            "Imaginary": 0.2
-        },
-        "StatusRESBase": 0.3,
-        "DebuffRES": {
-            "CTRL": 1.0
-        },
-        "HPCount": 2,
-        "Skills": [
-            100401401,
-            100401402,
-            100401403,
-            100401404,
-            100401405,
-            100401406,
-            100401407,
-            100401409,
-            100401410,
-            100401411,
-            100401412,
-            100401413,
-            100401414
-        ],
-        "Rank": "LittleBoss",
-        "Camp": 0,
-        "Icon": "mostericon/Monster_1004010.png",
-        "Figure": "monsterfigure/Monster_1004010.png"
-    },
     "100401402": {
         "_id": 100401402,
         "Key": "Monster_W1_CocoliaP1_00_IF_02_Config",
@@ -7515,60 +7464,6 @@ var _monster_2 = {
         "Icon": "mostericon/Monster_1004030.png",
         "Figure": "monsterfigure/Monster_1004030.png",
         "IsComplete": 1
-    },
-    "100501401": {
-        "_id": 100501401,
-        "Key": "Monster_W1_CocoliaP2_00_IF_02_Config",
-        "Name": "Annihilator of Desolation Mistral: Mother of Deception",
-        "Desc": "After being assimilated by the overflowing Fragmentum energy of the Stellaron, the Supreme Guardian transforms into a chantress able to control Imaginary Energy and the mouthpiece of the Stellaron's promised \"new world.\"",
-        "Stats": {
-            "HP": 65.0,
-            "ATK": 18.0,
-            "DEF": 1.0,
-            "SPD": 125.0,
-            "Stance": 10.0
-        },
-        "StatsExtra": {
-            "Stance": -4.0
-        },
-        "Weak": [
-            "Fire",
-            "Elec",
-            "Wind",
-            "Quantum"
-        ],
-        "RESBase": {
-            "Phys": 0.2,
-            "Ice": 0.2,
-            "Imaginary": 0.2
-        },
-        "StatusRESBase": 0.0,
-        "DebuffRES": {
-            "CTRL": 1.0
-        },
-        "HPCount": 2,
-        "Skills": [
-            100501402,
-            100501403,
-            100501405,
-            100501407,
-            100501408,
-            100501409,
-            100501411,
-            100501401,
-            100501404,
-            100501406,
-            100501410,
-            100501413,
-            100501414,
-            100501415,
-            100501416,
-            100501417
-        ],
-        "Rank": "BigBoss",
-        "Camp": 0,
-        "Icon": "mostericon/Monster_1005010.png",
-        "Figure": "monsterfigure/Monster_1005010.png"
     },
     "100501402": {
         "_id": 100501402,
@@ -25806,6 +25701,58 @@ var _monster_2 = {
         "Camp": 0,
         "Icon": "mostericon/Monster_3024020.png",
         "Figure": "monsterfigure/Monster_3024020.png"
+    },
+    "302501001": {
+        "_id": 302501001,
+        "Key": "Monster_W3_Sunday_00_Config",
+        "Name": "\"Embryo of Philosophy\" Sunday",
+        "Desc": "Using the Harmonious Choir as a foundation, the power of Order and Harmony intertwine to form the shell of an egg, within which the newborn god slumbers. The metaphysical embryo mumbles the olden dreams of childhood as the fetal movement of Paths throbs in the long night, futilely resisting the rising dawn.",
+        "Stats": {
+            "HP": 60.0,
+            "ATK": 19.565279999999998,
+            "DEF": 1.0,
+            "SPD": 144.0,
+            "Stance": 6.0
+        },
+        "Weak": [
+            "Fire",
+            "Elec",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.3,
+        "DebuffRES": {
+            "CTRL": 1.0
+        },
+        "HPCount": 3,
+        "Skills": [
+            302501001,
+            302501002,
+            302501003,
+            302501004,
+            302501005,
+            302501006,
+            302501008,
+            302501009,
+            302501011,
+            302501012,
+            302501013,
+            302501014,
+            302501007,
+            302501010
+        ],
+        "Rank": "BigBoss",
+        "Camp": 7,
+        "Icon": "mostericon/Monster_3025010.png",
+        "Figure": "monsterfigure/Monster_3025011.png",
+        "Status": [
+            230250105
+        ]
     },
     "800101001": {
         "_id": 800101001,

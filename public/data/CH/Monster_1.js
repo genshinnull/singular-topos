@@ -966,6 +966,58 @@ var _monster = {
         "Figure": "monsterfigure/Monster_1004010.png",
         "IsIllusion": 1
     },
+    "100401401": {
+        "_id": 100401401,
+        "Key": "Monster_W1_CocoliaP1_00_IF_02_Config",
+        "Name": "无望冽风的幻灭者",
+        "Desc": "贝洛伯格的守护者，永屹之城贝洛伯格无可质疑的统治者。<br>无望冽风的幻灭者秉持传承自历代守护者的神迹权能，在战斗中号令冰雪的力量冻结敌人。",
+        "Stats": {
+            "HP": 65.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 144.0,
+            "Stance": 10.0
+        },
+        "StatsExtra": {
+            "Stance": -4.0
+        },
+        "Weak": [
+            "Fire",
+            "Elec",
+            "Wind",
+            "Quantum"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.3,
+        "DebuffRES": {
+            "CTRL": 1.0
+        },
+        "HPCount": 2,
+        "Skills": [
+            100401401,
+            100401402,
+            100401403,
+            100401404,
+            100401405,
+            100401406,
+            100401407,
+            100401409,
+            100401410,
+            100401411,
+            100401412,
+            100401413,
+            100401414
+        ],
+        "Rank": "LittleBoss",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_1004010.png",
+        "Figure": "monsterfigure/Monster_1004010.png",
+        "New": true
+    },
     "1004020": {
         "_id": 1004020,
         "Key": "Monster_W1_Gepard_00_Config",
@@ -1303,7 +1355,8 @@ var _monster = {
         "Rank": "LittleBoss",
         "Camp": 0,
         "Icon": "mostericon/Monster_1003020.png",
-        "Figure": "monsterfigure/Monster_1004020.png"
+        "Figure": "monsterfigure/Monster_1004020.png",
+        "New": true
     },
     "1004027": {
         "_id": 1004027,
@@ -1672,6 +1725,61 @@ var _monster = {
         "Icon": "mostericon/Monster_1005010.png",
         "Figure": "monsterfigure/Monster_1005010.png",
         "IsIllusion": 1
+    },
+    "100501401": {
+        "_id": 100501401,
+        "Key": "Monster_W1_CocoliaP2_00_IF_02_Config",
+        "Name": "无望冽风的幻灭者 · 虚妄之母",
+        "Desc": "受「星核」漫溢的裂界能量同化之后，大守护者幻化为操控虚数能量的歌者，亦是祂所承诺的「新世界」的代言人。",
+        "Stats": {
+            "HP": 65.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 125.0,
+            "Stance": 10.0
+        },
+        "StatsExtra": {
+            "Stance": -4.0
+        },
+        "Weak": [
+            "Fire",
+            "Elec",
+            "Wind",
+            "Quantum"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.0,
+        "DebuffRES": {
+            "CTRL": 1.0
+        },
+        "HPCount": 2,
+        "Skills": [
+            100501402,
+            100501403,
+            100501405,
+            100501407,
+            100501408,
+            100501409,
+            100501411,
+            100501401,
+            100501404,
+            100501406,
+            100501410,
+            100501413,
+            100501414,
+            100501415,
+            100501416,
+            100501417
+        ],
+        "Rank": "BigBoss",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_1005010.png",
+        "Figure": "monsterfigure/Monster_1005010.png",
+        "New": true
     },
     "1012010": {
         "_id": 1012010,
@@ -4967,6 +5075,7 @@ var _monster = {
         "Camp": 2,
         "Icon": "mostericon/Monster_2024010.png",
         "Figure": "monsterfigure/Monster_2024010.png",
+        "New": true,
         "IsComplete": 1
     },
     "2024020": {
@@ -5025,6 +5134,7 @@ var _monster = {
         "Camp": 0,
         "Icon": "mostericon/Monster_2024020.png",
         "Figure": "monsterfigure/Monster_2024020.png",
+        "New": true,
         "IsComplete": 1
     },
     "3001010": {
@@ -5171,7 +5281,6 @@ var _monster = {
         "Camp": 10,
         "Icon": "mostericon/Monster_3002020.png",
         "Figure": "monsterfigure/Monster_3002020.png",
-        "New": true,
         "Csxylic": "SCDreamjoltTroupe/3002020"
     },
     "3002030": {
@@ -5324,7 +5433,8 @@ var _monster = {
         ],
         "Rank": "MinionLv2",
         "Camp": 0,
-        "Icon": "mostericon/Monster_3002052.png"
+        "Icon": "mostericon/Monster_3002052.png",
+        "New": true
     },
     "3002089": {
         "_id": 3002089,
@@ -5634,8 +5744,7 @@ var _monster = {
         "Rank": "Elite",
         "Camp": 10,
         "Icon": "mostericon/Monster_3003030.png",
-        "Figure": "monsterfigure/Monster_3003030.png",
-        "New": true
+        "Figure": "monsterfigure/Monster_3003030.png"
     },
     "3003031": {
         "_id": 3003031,
@@ -5716,6 +5825,7 @@ var _monster = {
         "Camp": 0,
         "Icon": "mostericon/Monster_3003030.png",
         "Figure": "monsterfigure/Monster_3003030.png",
+        "New": true,
         "IsBug": 1
     },
     "3003033": {
@@ -5797,8 +5907,7 @@ var _monster = {
         "Rank": "Elite",
         "Camp": 10,
         "Icon": "mostericon/Monster_3003040.png",
-        "Figure": "monsterfigure/Monster_3003040.png",
-        "New": true
+        "Figure": "monsterfigure/Monster_3003040.png"
     },
     "3003041": {
         "_id": 3003041,
@@ -5880,6 +5989,7 @@ var _monster = {
         "Camp": 0,
         "Icon": "mostericon/Monster_3003040.png",
         "Figure": "monsterfigure/Monster_3003040.png",
+        "New": true,
         "IsBug": 1
     },
     "3003043": {
@@ -5962,8 +6072,7 @@ var _monster = {
         "Rank": "Elite",
         "Camp": 10,
         "Icon": "mostericon/Monster_3003050.png",
-        "Figure": "monsterfigure/Monster_3003050.png",
-        "New": true
+        "Figure": "monsterfigure/Monster_3003050.png"
     },
     "3003051": {
         "_id": 3003051,
@@ -6044,6 +6153,7 @@ var _monster = {
         "Camp": 0,
         "Icon": "mostericon/Monster_3003050.png",
         "Figure": "monsterfigure/Monster_3003050.png",
+        "New": true,
         "IsBug": 1
     },
     "3003053": {
@@ -6119,8 +6229,7 @@ var _monster = {
         "HPForTrend": [
             33,
             11
-        ],
-        "New": true
+        ]
     },
     "3004011": {
         "_id": 3004011,
@@ -6150,6 +6259,7 @@ var _monster = {
         "Camp": 0,
         "Icon": "mostericon/BattleEvent_Marionette.png",
         "Figure": "monsterfigure/Monster_Marionette.png",
+        "New": true,
         "IsComplete": 1
     },
     "3011010": {
@@ -6365,8 +6475,7 @@ var _monster = {
         "Rank": "MinionLv2",
         "Camp": 11,
         "Icon": "mostericon/Monster_3012040.png",
-        "Figure": "monsterfigure/Monster_3012040.png",
-        "New": true
+        "Figure": "monsterfigure/Monster_3012040.png"
     },
     "3013010": {
         "_id": 3013010,
@@ -6642,7 +6751,8 @@ var _monster = {
         "Rank": "LittleBoss",
         "Camp": 11,
         "Icon": "mostericon/Monster_3014020.png",
-        "Figure": "monsterfigure/Monster_3014020.png"
+        "Figure": "monsterfigure/Monster_3014020.png",
+        "New": true
     },
     "3021020": {
         "_id": 3021020,
@@ -6979,8 +7089,7 @@ var _monster = {
         "Rank": "MinionLv2",
         "Camp": 0,
         "Icon": "mostericon/Monster_3022010.png",
-        "Figure": "monsterfigure/Monster_3022010.png",
-        "New": true
+        "Figure": "monsterfigure/Monster_3022010.png"
     },
     "3024010": {
         "_id": 3024010,
@@ -7170,7 +7279,8 @@ var _monster = {
         "Rank": "LittleBoss",
         "Camp": 0,
         "Icon": "mostericon/Monster_3024010.png",
-        "Figure": "monsterfigure/Monster_3024010.png"
+        "Figure": "monsterfigure/Monster_3024010.png",
+        "New": true
     },
     "3024020": {
         "_id": 3024020,
@@ -7353,6 +7463,7 @@ var _monster = {
         "Camp": 0,
         "Icon": "mostericon/Monster_3024020.png",
         "Figure": "monsterfigure/Monster_3024020.png",
+        "New": true,
         "IsComplete": 1
     },
     "3025010": {
@@ -7406,59 +7517,6 @@ var _monster = {
         "Status": [
             230250105
         ]
-    },
-    "302501001": {
-        "_id": 302501001,
-        "Key": "Monster_W3_Sunday_00_Config",
-        "Name": "「哲学的胎儿」星期日",
-        "Desc": "以「齐响诗班」为基质，「秩序」与「同谐」的力量交织形成卵壳，新生的神安眠于其中。形而上的胎儿喃喃着童年的旧梦，命途于长夜胎动，徒劳抗拒显著的黎明。",
-        "Stats": {
-            "HP": 60.0,
-            "ATK": 19.565279999999998,
-            "DEF": 1.0,
-            "SPD": 144.0,
-            "Stance": 6.0
-        },
-        "Weak": [
-            "Fire",
-            "Elec",
-            "Imaginary"
-        ],
-        "RESBase": {
-            "Phys": 0.2,
-            "Ice": 0.2,
-            "Wind": 0.2,
-            "Quantum": 0.2
-        },
-        "StatusRESBase": 0.3,
-        "DebuffRES": {
-            "CTRL": 1.0
-        },
-        "HPCount": 3,
-        "Skills": [
-            302501001,
-            302501002,
-            302501003,
-            302501004,
-            302501005,
-            302501006,
-            302501008,
-            302501009,
-            302501011,
-            302501012,
-            302501013,
-            302501014,
-            302501007,
-            302501010
-        ],
-        "Rank": "BigBoss",
-        "Camp": 7,
-        "Icon": "mostericon/Monster_3025010.png",
-        "Figure": "monsterfigure/Monster_3025011.png",
-        "Status": [
-            230250105
-        ],
-        "New": true
     },
     "3025011": {
         "_id": 3025011,
@@ -7551,8 +7609,7 @@ var _monster = {
         "Figure": "monsterfigure/Monster_3025010.png",
         "Status": [
             230250105
-        ],
-        "New": true
+        ]
     },
     "8001010": {
         "_id": 8001010,
@@ -10927,20 +10984,26 @@ var _monster = {
         "Camp": 9,
         "Icon": "mostericon/Monster_8034010.png",
         "Figure": "monsterfigure/Monster_8034010.png",
+        "New": true,
         "IsComplete": 1
     }
 }
 
 var _monsterlist = [
-    3004010,
-    3003030,
-    3003040,
-    3003050,
-    3002020,
-    3012040,
-    3025012,
-    302501001,
-    3022010,
+    3024013,
+    100401401,
+    100501401,
+    1004026,
+    3024023,
+    8034011,
+    3004011,
+    3003032,
+    3003052,
+    3003042,
+    3002052,
+    2024015,
+    2024021,
+    3014024,
     1000042,
     1002011,
     100201101,
@@ -11126,7 +11189,6 @@ var _monsterlist = [
     1004011,
     1004012,
     1004013,
-    100401401,
     100401402,
     100401403,
     100401404,
@@ -11147,7 +11209,6 @@ var _monsterlist = [
     1004023,
     1004024,
     1004025,
-    1004026,
     100402601,
     100402602,
     100402603,
@@ -11170,7 +11231,6 @@ var _monsterlist = [
     1005011,
     1005012,
     1005013,
-    100501401,
     100501402,
     100501403,
     100501404,
@@ -11599,7 +11659,6 @@ var _monsterlist = [
     202401402,
     202401403,
     202401404,
-    2024015,
     2024020,
     202402001,
     202402002,
@@ -11607,7 +11666,6 @@ var _monsterlist = [
     202402004,
     202402005,
     202402006,
-    2024021,
     3001010,
     300101001,
     300101002,
@@ -11627,6 +11685,7 @@ var _monsterlist = [
     300201006,
     300201007,
     300201008,
+    3002020,
     3002030,
     300203001,
     300203002,
@@ -11646,7 +11705,6 @@ var _monsterlist = [
     300205003,
     300205004,
     3002051,
-    3002052,
     3002089,
     3003010,
     300301001,
@@ -11663,23 +11721,23 @@ var _monsterlist = [
     300302004,
     3003021,
     3003022,
+    3003030,
     300303001,
     3003031,
     300303101,
-    3003032,
     3003033,
+    3003040,
     3003041,
     300304101,
-    3003042,
     3003043,
+    3003050,
     300305001,
     300305002,
     3003051,
     300305101,
-    3003052,
     3003053,
+    3004010,
     300401001,
-    3004011,
     3011010,
     3012010,
     301201001,
@@ -11688,6 +11746,7 @@ var _monsterlist = [
     301202002,
     3012030,
     3012031,
+    3012040,
     3013010,
     301301001,
     301301002,
@@ -11702,7 +11761,6 @@ var _monsterlist = [
     3014021,
     3014022,
     301402201,
-    3014024,
     3021020,
     302102001,
     302102002,
@@ -11718,6 +11776,7 @@ var _monsterlist = [
     302104002,
     3021041,
     3021042,
+    3022010,
     3024010,
     302401001,
     302401002,
@@ -11733,7 +11792,6 @@ var _monsterlist = [
     302401201,
     302401202,
     302401203,
-    3024013,
     302401301,
     302401302,
     302401303,
@@ -11746,9 +11804,10 @@ var _monsterlist = [
     3024021,
     3024022,
     302402201,
-    3024023,
     3025010,
+    302501001,
     3025011,
+    3025012,
     8001010,
     800101001,
     800101002,
@@ -12180,8 +12239,7 @@ var _monsterlist = [
     8034010,
     803401001,
     803401002,
-    803401003,
-    8034011
+    803401003
 ]
 
 var _status = {

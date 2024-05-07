@@ -6199,57 +6199,6 @@ var _monster_2 = {
         ],
         "Csxylic": "SCJarilo-VI/1004010"
     },
-    "100401401": {
-        "_id": 100401401,
-        "Key": "Monster_W1_CocoliaP1_00_IF_02_Config",
-        "Name": "无望冽风的幻灭者",
-        "Desc": "贝洛伯格的守护者，永屹之城贝洛伯格无可质疑的统治者。<br>无望冽风的幻灭者秉持传承自历代守护者的神迹权能，在战斗中号令冰雪的力量冻结敌人。",
-        "Stats": {
-            "HP": 65.0,
-            "ATK": 18.0,
-            "DEF": 1.0,
-            "SPD": 144.0,
-            "Stance": 10.0
-        },
-        "StatsExtra": {
-            "Stance": -4.0
-        },
-        "Weak": [
-            "Fire",
-            "Elec",
-            "Wind",
-            "Quantum"
-        ],
-        "RESBase": {
-            "Phys": 0.2,
-            "Ice": 0.2,
-            "Imaginary": 0.2
-        },
-        "StatusRESBase": 0.3,
-        "DebuffRES": {
-            "CTRL": 1.0
-        },
-        "HPCount": 2,
-        "Skills": [
-            100401401,
-            100401402,
-            100401403,
-            100401404,
-            100401405,
-            100401406,
-            100401407,
-            100401409,
-            100401410,
-            100401411,
-            100401412,
-            100401413,
-            100401414
-        ],
-        "Rank": "LittleBoss",
-        "Camp": 0,
-        "Icon": "mostericon/Monster_1004010.png",
-        "Figure": "monsterfigure/Monster_1004010.png"
-    },
     "100401402": {
         "_id": 100401402,
         "Key": "Monster_W1_CocoliaP1_00_IF_02_Config",
@@ -7515,60 +7464,6 @@ var _monster_2 = {
         "Icon": "mostericon/Monster_1004030.png",
         "Figure": "monsterfigure/Monster_1004030.png",
         "IsComplete": 1
-    },
-    "100501401": {
-        "_id": 100501401,
-        "Key": "Monster_W1_CocoliaP2_00_IF_02_Config",
-        "Name": "无望冽风的幻灭者 · 虚妄之母",
-        "Desc": "受「星核」漫溢的裂界能量同化之后，大守护者幻化为操控虚数能量的歌者，亦是祂所承诺的「新世界」的代言人。",
-        "Stats": {
-            "HP": 65.0,
-            "ATK": 18.0,
-            "DEF": 1.0,
-            "SPD": 125.0,
-            "Stance": 10.0
-        },
-        "StatsExtra": {
-            "Stance": -4.0
-        },
-        "Weak": [
-            "Fire",
-            "Elec",
-            "Wind",
-            "Quantum"
-        ],
-        "RESBase": {
-            "Phys": 0.2,
-            "Ice": 0.2,
-            "Imaginary": 0.2
-        },
-        "StatusRESBase": 0.0,
-        "DebuffRES": {
-            "CTRL": 1.0
-        },
-        "HPCount": 2,
-        "Skills": [
-            100501402,
-            100501403,
-            100501405,
-            100501407,
-            100501408,
-            100501409,
-            100501411,
-            100501401,
-            100501404,
-            100501406,
-            100501410,
-            100501413,
-            100501414,
-            100501415,
-            100501416,
-            100501417
-        ],
-        "Rank": "BigBoss",
-        "Camp": 0,
-        "Icon": "mostericon/Monster_1005010.png",
-        "Figure": "monsterfigure/Monster_1005010.png"
     },
     "100501402": {
         "_id": 100501402,
@@ -25806,6 +25701,58 @@ var _monster_2 = {
         "Camp": 0,
         "Icon": "mostericon/Monster_3024020.png",
         "Figure": "monsterfigure/Monster_3024020.png"
+    },
+    "302501001": {
+        "_id": 302501001,
+        "Key": "Monster_W3_Sunday_00_Config",
+        "Name": "「哲学的胎儿」星期日",
+        "Desc": "以「齐响诗班」为基质，「秩序」与「同谐」的力量交织形成卵壳，新生的神安眠于其中。形而上的胎儿喃喃着童年的旧梦，命途于长夜胎动，徒劳抗拒显著的黎明。",
+        "Stats": {
+            "HP": 60.0,
+            "ATK": 19.565279999999998,
+            "DEF": 1.0,
+            "SPD": 144.0,
+            "Stance": 6.0
+        },
+        "Weak": [
+            "Fire",
+            "Elec",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.3,
+        "DebuffRES": {
+            "CTRL": 1.0
+        },
+        "HPCount": 3,
+        "Skills": [
+            302501001,
+            302501002,
+            302501003,
+            302501004,
+            302501005,
+            302501006,
+            302501008,
+            302501009,
+            302501011,
+            302501012,
+            302501013,
+            302501014,
+            302501007,
+            302501010
+        ],
+        "Rank": "BigBoss",
+        "Camp": 7,
+        "Icon": "mostericon/Monster_3025010.png",
+        "Figure": "monsterfigure/Monster_3025011.png",
+        "Status": [
+            230250105
+        ]
     },
     "800101001": {
         "_id": 800101001,
