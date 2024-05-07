@@ -423,6 +423,11 @@ input[type=number] {
     margin-top: 11px;
 }
 
+.u_b p, .lb p {
+    margin-left: -5px;
+    margin-right: -5px;
+}
+
 .target_c {
     margin-top: 6px;
     margin-bottom: 6px;
