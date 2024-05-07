@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "100101": {
         "Pre": {
-            "Name": "Frigid Cold Arrow",
+            "Name": "極寒の弓矢",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Ice DMG equal to @ <b>#1[p]</b> # of March 7th's ATK to a single enemy.",
+            "Type": "通常攻撃",
+            "Tag": "単体攻撃",
+            "Desc": "指定した敵単体に三月なのかの攻撃力@ <b>#1[p]</b> #分の氷属性ダメージを与える。",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "100102": {
         "Pre": {
-            "Name": "The Power of Cuteness",
+            "Name": "可愛いは正義",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Defense",
-            "Desc": "Provides a single ally with a Shield that can absorb DMG equal to @ <b>#1[p]</b> # of March 7th's DEF plus @ <b>#4[f]</b> # for  <b>#2[f]</b>  turn(s).<br>If the ally's current HP percentage is  <b>#3[p]</b>  or higher, greatly increases the chance of enemies attacking that ally.",
+            "Type": "戦闘スキル",
+            "Tag": "防御",
+            "Desc": "指定した味方単体に三月なのかの防御力@ <b>#1[p]</b> #+@ <b>#4[f]</b> #の耐久値を持つバリアを与える、 <b>#2[f]</b> ターン継続。<br>その味方の残りHPが <b>#3[p]</b> 以上の場合、敵に攻撃される確率が大幅にアップする。",
             "Params": [
                 [
                     0.38,
@@ -175,11 +175,11 @@ var _avatarskill_ = {
     },
     "100103": {
         "Pre": {
-            "Name": "Glacial Cascade",
+            "Name": "氷刻矢雨の時",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "AoE",
-            "Desc": "Deals Ice DMG equal to @ <b>#1[p]</b> # of March 7th's ATK to all enemies. Hit enemies have a  <b>#2[p]</b>  <u>base chance</u> to be Frozen for  <b>#3[f]</b>  turn(s).<br>While Frozen, enemies cannot take action and will receive <u>Additional</u> Ice DMG equal to @ <b>#4[p]</b> # of March 7th's ATK at the beginning of each turn.<br><br>@<b>Additional DMG</b>#<br>Causes the target being hit to take extra DMG, which is not considered an attack.",
+            "Type": "必殺技",
+            "Tag": "全体攻撃",
+            "Desc": "敵全体に三月なのかの攻撃力@ <b>#1[p]</b> #分の氷属性ダメージを与える。攻撃を受けた敵は <b>#2[p]</b> の<u>基礎確率</u>で凍結状態になる、 <b>#3[f]</b> ターン継続。<br>凍結状態の敵は行動できなくなり、ターンが回ってくるたびに三月なのかの攻撃力@ <b>#4[p]</b> #分の氷属性<u>付加ダメージ</u>を受ける。<br><br>@<b>付加ダメージ</b>#<br>攻撃を受けたターゲットがさらにダメージを1回受ける。このダメージは攻撃とは見なされない。",
             "Params": [
                 [
                     0.9,
@@ -285,11 +285,11 @@ var _avatarskill_ = {
     },
     "100104": {
         "Pre": {
-            "Name": "Girl Power",
+            "Name": "少女の特権",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "Single Target",
-            "Desc": "After a Shielded ally is attacked by an enemy, March 7th immediately <u>Counters</u>, dealing Ice DMG equal to @ <b>#1[p]</b> # of her ATK. This effect can be triggered  <b>#2[f]</b>  time(s) each turn.<br><br>@<b>Counter</b>#<br>An effect that automatically triggers when the target is attacked, which unleashes an extra attack on the attacker.<br>Counter is also considered a follow-up attack.",
+            "Type": "天賦",
+            "Tag": "単体攻撃",
+            "Desc": "バリアを持つ味方が敵に攻撃された後、三月なのかは攻撃者に<u>カウンター</u>を発動し、三月なのかの攻撃力@ <b>#1[p]</b> #分の氷属性ダメージを与える。この効果はターンが回ってくるたびに <b>#2[f]</b> 回発動できる。<br><br>@<b>カウンター</b>#<br>対象が攻撃を受けた後に自動で効果を発動する。攻撃者に対し、さらに攻撃を1回行う。<br>カウンターも追加攻撃と見なされる。",
             "Params": [
                 [
                     0.5,
@@ -364,11 +364,11 @@ var _avatarskill_ = {
     },
     "100106": {
         "Pre": {
-            "Name": "Attack",
+            "Name": "攻撃",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "敵を攻撃。戦闘に入った後、敵の対応する属性の靭性を削る。",
             "Params": [
                 []
             ],
@@ -385,11 +385,11 @@ var _avatarskill_ = {
     },
     "100107": {
         "Pre": {
-            "Name": "Freezing Beauty",
+            "Name": "凍る瞬間",
             "MaxLevel": 1,
-            "Type": "Technique",
+            "Type": "秘技",
             "Tag": "",
-            "Desc": "Immediately attacks the enemy. After entering battle, there is a  <b>#1[p]</b>  <u>base chance</u> to Freeze a random enemy for  <b>#2[f]</b>  turn(s).<br>While Frozen, the enemy cannot take action and will take <u>Additional</u> Ice DMG equal to  <b>#3[p]</b>  of March 7th's ATK at the beginning of each turn.",
+            "Desc": "敵を攻撃。戦闘に入った後、 <b>#1[p]</b> の<u>基礎確率</u>でランダムな敵単体を凍結状態にする、 <b>#2[f]</b> ターン継続。<br>凍結状態の敵は行動できなくなり、ターンが回ってくるたびに三月なのかの攻撃力 <b>#3[p]</b> 分の氷属性<u>付加ダメージ</u>を受ける。",
             "Params": [
                 [
                     1.0,
@@ -419,18 +419,18 @@ var _avatarskilltree_ = {
                 "StatusResistanceBase": 0.1
             },
             "Tree1": {
-                "Name": "Purify",
-                "Desc": "Skill removes 1 debuff from an ally.",
+                "Name": "純潔",
+                "Desc": "戦闘スキルを発動した時、指定した味方単体のデバフを1つ解除する。",
                 "Icon": "SkillIcon_1001_SkillTree1"
             },
             "Tree2": {
-                "Name": "Reinforce",
-                "Desc": "The duration of the Shield generated from Skill is extended for  <b><color style='color:#f29e38'>1.0</color></b>  turn(s).",
+                "Name": "加護",
+                "Desc": "戦闘スキルで付与したバリアの継続時間+ <b><color style='color:#f29e38'>1.0</color></b> ターン。",
                 "Icon": "SkillIcon_1001_SkillTree2"
             },
             "Tree3": {
-                "Name": "Ice Spell",
-                "Desc": "Increases Ultimate's base chance to Freeze enemies by  <b><color style='color:#f29e38'>15.0%</color></b> .",
+                "Name": "氷呪",
+                "Desc": "必殺技を発動した時、敵を凍結状態にする基礎確率+ <b><color style='color:#f29e38'>15.0%</color></b> 。",
                 "Icon": "SkillIcon_1001_SkillTree3"
             }
         }
@@ -441,48 +441,48 @@ var _avatarrank_ = {
     "100101": {
         "Pre": {
             "Rank": 1,
-            "Name": "Memory of You",
-            "Desc": "Every time March 7th's Ultimate Freezes a target, she regenerates  <b><color style='color:#f29e38'>6.0</color></b>  Energy.",
+            "Name": "記憶の中の君",
+            "Desc": "必殺技が敵1体を凍結状態にするたび、三月なのかはEPを <b><color style='color:#f29e38'>6.0</color></b> 回復する。",
             "Icon": "SkillIcon_1001_Rank1"
         }
     },
     "100102": {
         "Pre": {
             "Rank": 2,
-            "Name": "Memory of It",
-            "Desc": "Upon entering battle, grants a Shield equal to  <b><color style='color:#f29e38'>24.0%</color></b>  of March 7th's DEF plus  <b><color style='color:#f29e38'>320.0</color></b>  to the ally with the lowest HP percentage, lasting for  <b><color style='color:#f29e38'>3.0</color></b>  turn(s).",
+            "Name": "記憶の中のあの子",
+            "Desc": "戦闘に入る時、残りHP割合が最も低い味方に、三月なのかの防御力 <b><color style='color:#f29e38'>24.0%</color></b> + <b><color style='color:#f29e38'>320.0</color></b> の耐久値を持つバリアを付与する、 <b><color style='color:#f29e38'>3.0</color></b> ターン継続。",
             "Icon": "SkillIcon_1001_Rank2"
         }
     },
     "100103": {
         "Pre": {
             "Rank": 3,
-            "Name": "Memory of Everything",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .<br>Basic ATK Lv. +1, up to a maximum of Lv.  <b><color style='color:#f29e38'>10</color></b> .",
+            "Name": "記憶の中の全て",
+            "Desc": "必殺技のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。通常攻撃のLv.+1、最大Lv. <b><color style='color:#f29e38'>10</color></b> まで。",
             "Icon": "SkillIcon_1001_Ultra"
         }
     },
     "100104": {
         "Pre": {
             "Rank": 4,
-            "Name": "Never Forfeit Again",
-            "Desc": "The Talent's Counter effect can be triggered 1 more time in each turn. The DMG dealt by Counter increases by an amount that is equal to  <b><color style='color:#f29e38'>30.0%</color></b>  of March 7th's DEF.",
+            "Name": "もう失いたくない",
+            "Desc": "ターンが回ってくるたび、天賦のカウンター効果を発動できる回数+1。カウンターのダメージ基礎値が、三月なのかの防御力 <b><color style='color:#f29e38'>30.0%</color></b> 分アップする。",
             "Icon": "SkillIcon_1001_Rank4"
         }
     },
     "100105": {
         "Pre": {
             "Rank": 5,
-            "Name": "Never Forget Again",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .<br>Talent Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .",
+            "Name": "もう忘れたくない",
+            "Desc": "戦闘スキルのLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。天賦のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。",
             "Icon": "SkillIcon_1001_BP"
         }
     },
     "100106": {
         "Pre": {
             "Rank": 6,
-            "Name": "Just Like This, Always...",
-            "Desc": "Allies under the protection of the Shield granted by the Skill restore HP equal to  <b><color style='color:#f29e38'>4.0%</color></b>  of their Max HP plus  <b><color style='color:#f29e38'>106.0</color></b>  at the beginning of each turn.",
+            "Name": "このまま、ずっと…",
+            "Desc": "戦闘スキルによるバリアで守られている味方は、ターンが回ってくるたびにHPをそれぞれの最大HP <b><color style='color:#f29e38'>4.0%</color></b> + <b><color style='color:#f29e38'>106.0</color></b> 回復する。",
             "Icon": "SkillIcon_1001_Rank6"
         }
     }

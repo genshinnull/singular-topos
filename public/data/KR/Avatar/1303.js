@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "130301": {
         "Pre": {
-            "Name": "Threading Fragrance",
+            "Name": "一针幽兰",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Ice DMG equal to @<b>#1[p]</b># of Ruan Mei's ATK to a single target enemy.",
+            "Type": "普攻",
+            "Tag": "单攻",
+            "Desc": "对指定敌方单体造成等同于阮•梅@<b>#1[p]</b>#攻击力的冰属性伤害。",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "130302": {
         "Pre": {
-            "Name": "String Sings Slow Swirls",
+            "Name": "慢捻抹复挑",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Support",
-            "Desc": "After using her Skill, Ruan Mei gains Overtone, lasting for <b>#3[f]</b> turn(s). This duration reduces by 1 at the start of Ruan Mei's every turn. When Ruan Mei has Overtone, all allies' DMG increases by @<b>#1[p]</b># and Weakness Break Efficiency increases by <b>#2[p]</b>.",
+            "Type": "战技",
+            "Tag": "辅助",
+            "Desc": "施放战技后阮•梅获得【弦外音】，持续<b>#3[f]</b>回合，阮•梅每回合开始时持续回合数减1。当阮•梅拥有【弦外音】时，我方全体伤害提高@<b>#1[p]</b>#，弱点击破效率提高<b>#2[p]</b>。",
             "Params": [
                 [
                     0.16,
@@ -145,11 +145,11 @@ var _avatarskill_ = {
     },
     "130303": {
         "Pre": {
-            "Name": "Petals to Stream, Repose in Dream",
+            "Name": "摇花缎水，沾衣不摘",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "Support",
-            "Desc": "Ruan Mei deploys a field that lasts for <b>#2[f]</b> turns. The field's duration decreases by 1 at the start of her turn.<br>While inside the field, all allies' All-Type RES PEN increases by @<b>#1[p]</b># and their attacks apply Thanatoplum Rebloom to the enemies hit.<br>When these enemies attempt to recover from <u>Weakness Break</u>, Thanatoplum Rebloom is triggered, extending the duration of their <u>Weakness Break</u>, <u>delaying their action</u> by an amount equal to <b>#3[p]</b> of Ruan Mei's Break Effect plus <b>#4[p]</b>, and dealing Break DMG equal to @<b>#5[p]</b># of Ruan Mei's Ice <u>Break DMG</u>.<br>Enemy targets cannot have Thanatoplum Rebloom re-applied to them until they recover from <u>Weakness Break</u>.<br><br>@<b>Weakness Break State</b>#<br>When enemy targets' Toughness is reduced to 0, they will enter the Weakness Break State, which delays their actions.<br><br>@<b>Action delayed</b>#<br>Increases the target's waiting interval before the next action.<br><br>@<b>Break DMG</b>#<br>Break DMG increases with higher Break Effect, higher target max Toughness, and higher character levels.<br>Break DMG cannot CRIT Hit and is not affected by DMG Boost effects.",
+            "Type": "终结技",
+            "Tag": "辅助",
+            "Desc": "阮•梅展开结界，持续<b>#2[f]</b>回合，自身每回合开始时结界持续回合数减1。<br>处于结界中时我方全体全属性抗性穿透提高@<b>#1[p]</b>#，且攻击后会对敌方目标施加【残梅绽】。<br>【残梅绽】会在敌方目标尝试从<u>弱点击破状态</u>恢复时触发，延长目标的<u>弱点击破状态</u>并使其<u>行动延后</u>，延后数值等同于阮•梅<b>#3[p]</b>的击破特攻+<b>#4[p]</b>，并对其造成等同于阮•梅@<b>#5[p]</b>#冰属性击破伤害的<u>击破伤害</u>。<br>敌方目标从<u>弱点击破状态</u>恢复前不可被再次附加【残梅绽】。<br><br>@<b>弱点击破状态</b>#<br>当敌方目标的韧性被削减至0时进入的特殊状态，进入该状态的目标行动会被延后。<br><br>@<b>行动延后</b>#<br>使目标在下次行动前的等待间隔延长。<br><br>@<b>击破伤害</b>#<br>击破特攻、目标韧性上限、角色等级越高，造成的击破伤害越高。<br>击破伤害无法暴击，不受伤害提高类效果所影响。",
             "Params": [
                 [
                     0.15,
@@ -270,11 +270,11 @@ var _avatarskill_ = {
     },
     "130304": {
         "Pre": {
-            "Name": "Somatotypical Helix",
+            "Name": "分型的螺旋",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "Support",
-            "Desc": "Increases SPD by @<b>#1[p]</b># for the team (excluding this character). When allies Break an enemy target's Weakness, Ruan Mei deals to this enemy target Break DMG equal to @<b>#2[p]</b># of her Ice <u>Break DMG</u>.",
+            "Type": "天赋",
+            "Tag": "辅助",
+            "Desc": "使除自身以外的队友速度提高@<b>#1[p]</b>#。我方全体击破敌方目标弱点时，阮•梅对其造成等同于自身@<b>#2[p]</b>#冰属性击破伤害的<u>击破伤害</u>。",
             "Params": [
                 [
                     0.08,
@@ -349,11 +349,11 @@ var _avatarskill_ = {
     },
     "130306": {
         "Pre": {
-            "Name": "Attack",
+            "Name": "攻击",
             "MaxLevel": 1,
-            "Type": "",
+            "Type": "dev_连携",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "攻击敌人，进入战斗后削弱敌方目标对应属性韧性。",
             "Params": [
                 []
             ],
@@ -370,11 +370,11 @@ var _avatarskill_ = {
     },
     "130307": {
         "Pre": {
-            "Name": "Silken Serenade",
+            "Name": "拭琴抚罗袂",
             "MaxLevel": 1,
-            "Type": "Technique",
-            "Tag": "Enhance",
-            "Desc": "After using the Technique, gains Silken Serenade. At the start of the next battle, automatically triggers the Skill for <b>#1[f]</b> time(s) without consuming Skill Points.<br>In Simulated Universe or Divergent Universe, when Ruan Mei has Silken Serenade, the team actively attacking enemies will always be regarded as attacking their Weakness to enter battle, and this attack can reduce all enemies' Toughness regardless of Weakness types. When breaking Weakness, triggers Weakness Break Effect corresponding to the attacker's Type. For every Blessing in possession (up to a maximum of <b>#4[f]</b> Blessings), additionally increases the Toughness Reduction of this attack by <b>#2[p]</b>. After breaking an enemy target's Weakness, additionally deals to the enemy target Break DMG equal to <b>#3[p]</b> of Ruan Mei's Ice Break DMG.",
+            "Type": "秘技",
+            "Tag": "强化",
+            "Desc": "使用秘技后，获得【拭琴抚罗袂】，使下一次战斗开始时自动触发<b>#1[f]</b>次战技，此次触发不消耗战技点。<br>在模拟宇宙、差分宇宙中，当阮•梅拥有【拭琴抚罗袂】时，我方主动攻击敌人时总会视为利用弱点进入战斗，且本次攻击可以无视弱点属性削减敌方全体的韧性。击破弱点时，触发攻击者自身属性的弱点击破效果。每拥有1个祝福，本次攻击的削韧值额外提高<b>#2[p]</b>，且击破敌方目标弱点后对其额外造成等同于阮•梅<b>#3[p]</b>冰属性击破伤害的击破伤害，最多计入<b>#4[f]</b>个祝福。",
             "Params": [
                 [
                     1.0,
@@ -405,18 +405,18 @@ var _avatarskilltree_ = {
                 "SpeedDelta": 5.0
             },
             "Tree1": {
-                "Name": "Inert Respiration",
-                "Desc": "Increases Break Effect by <b><color style='color:#f29e38'>20.0%</color></b> for all allies.",
+                "Name": "物体呼吸中",
+                "Desc": "我方全体击破特攻提高<b><color style='color:#f29e38'>20.0%</color></b>。",
                 "Icon": "SkillIcon_1303_SkillTree1"
             },
             "Tree2": {
-                "Name": "Days Wane, Thoughts Wax",
-                "Desc": "Ruan Mei regenerates <b><color style='color:#f29e38'>5.0</color></b> Energy at the start of her turn.",
+                "Name": "日消遐思长",
+                "Desc": "阮•梅的回合开始时，自身恢复<b><color style='color:#f29e38'>5.0</color></b>点能量。",
                 "Icon": "SkillIcon_1303_SkillTree2"
             },
             "Tree3": {
-                "Name": "Candle Lights on Still Waters",
-                "Desc": "In battle, for every <b><color style='color:#f29e38'>10.0%</color></b> of Ruan Mei's Break Effect that exceeds <b><color style='color:#f29e38'>120.0%</color></b>, her Skill additionally increases allies' DMG by <b><color style='color:#f29e38'>6.0%</color></b>, up to a maximum of <b><color style='color:#f29e38'>36.0%</color></b>.",
+                "Name": "落烛照水燃",
+                "Desc": "战斗中阮•梅的击破特攻大于<b><color style='color:#f29e38'>120.0%</color></b>时，每超过<b><color style='color:#f29e38'>10.0%</color></b>，则战技使我方全体伤害提高的效果额外提高<b><color style='color:#f29e38'>6.0%</color></b>，最高不超过<b><color style='color:#f29e38'>36.0%</color></b>。",
                 "Icon": "SkillIcon_1303_SkillTree3"
             }
         }
@@ -427,48 +427,48 @@ var _avatarrank_ = {
     "130301": {
         "Pre": {
             "Rank": 1,
-            "Name": "Neuronic Embroidery",
-            "Desc": "While the Ultimate's field is deployed, the DMG dealt by all allies ignores <b><color style='color:#f29e38'>20.0%</color></b> of the target's DEF.",
+            "Name": "神经仿绣图",
+            "Desc": "终结技展开结界期间，我方全体造成伤害时无视目标<b><color style='color:#f29e38'>20.0%</color></b>的防御力。",
             "Icon": "SkillIcon_1303_Rank1"
         }
     },
     "130302": {
         "Pre": {
             "Rank": 2,
-            "Name": "Reedside Promenade",
-            "Desc": "With Ruan Mei on the field, all allies increase their ATK by <b><color style='color:#f29e38'>40.0%</color></b> when dealing DMG to enemies with Weakness Break.",
+            "Name": "芦前漫步",
+            "Desc": "阮•梅在场时，我方全体对处于弱点击破状态的敌方目标造成伤害时，攻击力提高<b><color style='color:#f29e38'>40.0%</color></b>。",
             "Icon": "SkillIcon_1303_Rank2"
         }
     },
     "130303": {
         "Pre": {
             "Rank": 3,
-            "Name": "Viridescent Pirouette",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Name": "彩缎烟衫绿婆娑",
+            "Desc": "终结技等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级；天赋等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级。",
             "Icon": "SkillIcon_1303_Ultra"
         }
     },
     "130304": {
         "Pre": {
             "Rank": 4,
-            "Name": "Chatoyant Éclat",
-            "Desc": "When an enemy target's Weakness is Broken, Ruan Mei's Break Effect increases by <b><color style='color:#f29e38'>100.0%</color></b> for <b><color style='color:#f29e38'>3.0</color></b> turn(s).",
+            "Name": "寻神铜镜前",
+            "Desc": "当敌方目标的弱点被击破时，阮•梅自身击破特攻提高<b><color style='color:#f29e38'>100.0%</color></b>，持续<b><color style='color:#f29e38'>3.0</color></b>回合。",
             "Icon": "SkillIcon_1303_Rank4"
         }
     },
     "130305": {
         "Pre": {
             "Rank": 5,
-            "Name": "Languid Barrette",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Name": "手弄慵鬟玲珑钗",
+            "Desc": "战技等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级；普攻等级+1，最多不超过<b><color style='color:#f29e38'>10</color></b>级。",
             "Icon": "SkillIcon_1303_BP"
         }
     },
     "130306": {
         "Pre": {
             "Rank": 6,
-            "Name": "Sash Cascade",
-            "Desc": "Extends the duration of the Ultimate's field by <b><color style='color:#f29e38'>1.0</color></b> turn(s). The Talent's Break DMG multiplier additionally increases by <b><color style='color:#f29e38'>200.0%</color></b>.",
+            "Name": "半脱纱巾落团扇",
+            "Desc": "终结技展开的结界持续时间延长<b><color style='color:#f29e38'>1.0</color></b>回合。天赋造成的击破伤害倍率额外提高<b><color style='color:#f29e38'>200.0%</color></b>。",
             "Icon": "SkillIcon_1303_Rank6"
         }
     }

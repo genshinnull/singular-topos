@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "130301": {
         "Pre": {
-            "Name": "Threading Fragrance",
+            "Name": "幽蘭の調べ",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Ice DMG equal to @ <b>#1[p]</b> # of Ruan Mei's ATK to a single target enemy.",
+            "Type": "通常攻撃",
+            "Tag": "単体攻撃",
+            "Desc": "指定した敵単体にルアン・メェイの攻撃力@ <b>#1[p]</b> #分の氷属性ダメージを与える。",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "130302": {
         "Pre": {
-            "Name": "String Sings Slow Swirls",
+            "Name": "緩く捻りて",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Support",
-            "Desc": "After using her Skill, Ruan Mei gains Overtone, lasting for  <b>#3[f]</b>  turn(s). This duration reduces by 1 at the start of Ruan Mei's every turn. When Ruan Mei has Overtone, all allies' DMG increases by @ <b>#1[p]</b> # and Weakness Break Efficiency increases by  <b>#2[p]</b> .",
+            "Type": "戦闘スキル",
+            "Tag": "サポート",
+            "Desc": "戦闘スキルを発動した後、ルアン・メェイは <b>#3[f]</b> ターン継続する「弦外の音」を獲得する。ルアン・メェイのターンが回ってくるたびに、「弦外の音」の継続時間-1ターン。ルアン・メェイに「弦外の音」がある時、味方全体の与ダメージ+@ <b>#1[p]</b> #、弱点撃破効率+ <b>#2[p]</b> 。",
             "Params": [
                 [
                     0.16,
@@ -145,11 +145,11 @@ var _avatarskill_ = {
     },
     "130303": {
         "Pre": {
-            "Name": "Petals to Stream, Repose in Dream",
+            "Name": "花に濡れても雫は払わず",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "Support",
-            "Desc": "Ruan Mei deploys a field that lasts for  <b>#2[f]</b>  turns. The field's duration decreases by 1 at the start of her turn.<br>While inside the field, all allies' All-Type RES PEN increases by @ <b>#1[p]</b> # and their attacks apply Thanatoplum Rebloom to the enemies hit.<br>When these enemies attempt to recover from <u>Weakness Break</u>, Thanatoplum Rebloom is triggered, extending the duration of their <u>Weakness Break</u>, <u>delaying their action</u> by an amount equal to  <b>#3[p]</b>  of Ruan Mei's Break Effect plus  <b>#4[p]</b> , and dealing Break DMG equal to @ <b>#5[p]</b> # of Ruan Mei's Ice <u>Break DMG</u>.<br>Enemy targets cannot have Thanatoplum Rebloom re-applied to them until they recover from <u>Weakness Break</u>.<br><br>@<b>Weakness Break State</b>#<br>When enemy targets' Toughness is reduced to 0, they will enter the Weakness Break State, which delays their actions.<br><br>@<b>Action delayed</b>#<br>Increases the target's waiting interval before the next action.<br><br>@<b>Break DMG</b>#<br>Break DMG increases with higher Break Effect, higher target max Toughness, and higher character levels.<br>Break DMG cannot CRIT Hit and is not affected by DMG Boost effects.",
+            "Type": "必殺技",
+            "Tag": "サポート",
+            "Desc": "ルアン・メェイが結界を展開する、 <b>#2[f]</b> ターン継続。ルアン・メェイのターンが回ってくるたびに結界の継続時間-1ターン。<br>結界が存在する時、味方全体の全耐性貫通+@ <b>#1[p]</b> #、かつ味方が攻撃を行った後、敵に「残梅」を付与する。<br>敵が<u>弱点撃破状態</u>から回復しようとする時に「残梅」が発動する。敵の<u>弱点撃破状態</u>を<u>延長</u>し、行動順をルアン・メェイの撃破特効 <b>#3[p]</b> + <b>#4[p]</b> 遅延させ、ルアン・メェイの氷属性弱点撃破ダメージ@ <b>#5[p]</b> #分の<u>弱点撃破ダメージ</u>を与える。<br>敵が<u>弱点撃破状態</u>から回復するまで、再度「残梅」を付与することはできない。<br><br>@<b>弱点撃破状態</b>#<br>敵の靭性が0まで削られた時に入る特殊状態。この状態になった敵は行動順が遅延する。<br><br>@<b>行動遅延</b>#<br>対象の次の行動までの間隔が長くなる。<br><br>@<b>弱点撃破ダメージ</b>#<br>撃破特効、ターゲットの最大靭性またはキャラクターのレベルが高いほど、与える弱点撃破ダメージがアップする。<br>弱点撃破ダメージは会心が発生せず、ダメージアップ系効果の影響を受けない。",
             "Params": [
                 [
                     0.15,
@@ -270,11 +270,11 @@ var _avatarskill_ = {
     },
     "130304": {
         "Pre": {
-            "Name": "Somatotypical Helix",
+            "Name": "フラクタルの螺旋",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "Support",
-            "Desc": "Increases SPD by @ <b>#1[p]</b> # for the team (excluding this character). When allies Break an enemy target's Weakness, Ruan Mei deals to this enemy target Break DMG equal to @ <b>#2[p]</b> # of her Ice <u>Break DMG</u>.",
+            "Type": "天賦",
+            "Tag": "サポート",
+            "Desc": "自身を除く味方全体の速度@+ <b>#1[p]</b> #。敵を弱点撃破した後、その敵にルアン・メェイの氷属性弱点撃破ダメージ@ <b>#2[p]</b> #分の<u>弱点撃破ダメージ</u>を与える。",
             "Params": [
                 [
                     0.08,
@@ -349,11 +349,11 @@ var _avatarskill_ = {
     },
     "130306": {
         "Pre": {
-            "Name": "Attack",
+            "Name": "攻撃",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "敵を攻撃。戦闘に入った後、敵の対応する属性の靭性を削る。",
             "Params": [
                 []
             ],
@@ -370,11 +370,11 @@ var _avatarskill_ = {
     },
     "130307": {
         "Pre": {
-            "Name": "Silken Serenade",
+            "Name": "琴拭い、霓裳撫でる",
             "MaxLevel": 1,
-            "Type": "Technique",
-            "Tag": "Enhance",
-            "Desc": "After using the Technique, gains Silken Serenade. At the start of the next battle, automatically triggers the Skill for  <b>#1[f]</b>  time(s) without consuming Skill Points.<br>In Simulated Universe or Divergent Universe, when Ruan Mei has Silken Serenade, the team actively attacking enemies will always be regarded as attacking their Weakness to enter battle, and this attack can reduce all enemies' Toughness regardless of Weakness types. When breaking Weakness, triggers Weakness Break Effect corresponding to the attacker's Type. For every Blessing in possession (up to a maximum of  <b>#4[f]</b>  Blessings), additionally increases the Toughness Reduction of this attack by  <b>#2[p]</b> . After breaking an enemy target's Weakness, additionally deals to the enemy target Break DMG equal to  <b>#3[p]</b>  of Ruan Mei's Ice Break DMG.",
+            "Type": "秘技",
+            "Tag": "強化",
+            "Desc": "秘技を使用した後、「琴拭い、霓裳撫でる」を獲得し、次の戦闘開始時に自動で戦闘スキルを <b>#1[f]</b> 回発動する。この効果発動はSPを消費しない。<br>模擬宇宙、差分宇宙の中で、ルアン・メェイが「琴拭い、霓裳撫でる」を所有し、味方が敵を先制攻撃して戦闘に入った場合、弱点属性を攻撃して戦闘に入ったと見なされる。また、その回の攻撃は弱点属性を無視して敵全体の靭性を削る。敵を弱点撃破した場合、攻撃者の属性に対応する弱点撃破効果を触発する。所持する祝福1つにつき、さらにその回の攻撃の削靭値+ <b>#2[p]</b> 、敵を弱点撃破した後、さらにルアン・メェイの氷属性弱点撃破ダメージ <b>#3[p]</b> 分の弱点撃破ダメージを与える。祝福は最大で <b>#4[f]</b> つまでカウントされる。",
             "Params": [
                 [
                     1.0,
@@ -405,18 +405,18 @@ var _avatarskilltree_ = {
                 "SpeedDelta": 5.0
             },
             "Tree1": {
-                "Name": "Inert Respiration",
-                "Desc": "Increases Break Effect by  <b><color style='color:#f29e38'>20.0%</color></b>  for all allies.",
+                "Name": "呼吸の中",
+                "Desc": "味方全体の撃破特効+ <b><color style='color:#f29e38'>20.0%</color></b> 。",
                 "Icon": "SkillIcon_1303_SkillTree1"
             },
             "Tree2": {
-                "Name": "Days Wane, Thoughts Wax",
-                "Desc": "Ruan Mei regenerates  <b><color style='color:#f29e38'>5.0</color></b>  Energy at the start of her turn.",
+                "Name": "広がる想像",
+                "Desc": "ルアン・メェイのターンが回ってきた時、自身のEPを <b><color style='color:#f29e38'>5.0</color></b> 回復する。",
                 "Icon": "SkillIcon_1303_SkillTree2"
             },
             "Tree3": {
-                "Name": "Candle Lights on Still Waters",
-                "Desc": "In battle, for every  <b><color style='color:#f29e38'>10.0%</color></b>  of Ruan Mei's Break Effect that exceeds  <b><color style='color:#f29e38'>120.0%</color></b> , her Skill additionally increases allies' DMG by  <b><color style='color:#f29e38'>6.0%</color></b> , up to a maximum of  <b><color style='color:#f29e38'>36.0%</color></b> .",
+                "Name": "水面を照らす燭火",
+                "Desc": "戦闘中、ルアン・メェイの撃破特効が <b><color style='color:#f29e38'>120.0%</color></b> を超えた時、 <b><color style='color:#f29e38'>10.0%</color></b> 超過するにつき、戦闘スキルによる味方全体の与ダメージアップ効果+ <b><color style='color:#f29e38'>6.0%</color></b> 、最大で+ <b><color style='color:#f29e38'>36.0%</color></b> 。",
                 "Icon": "SkillIcon_1303_SkillTree3"
             }
         }
@@ -427,48 +427,48 @@ var _avatarrank_ = {
     "130301": {
         "Pre": {
             "Rank": 1,
-            "Name": "Neuronic Embroidery",
-            "Desc": "While the Ultimate's field is deployed, the DMG dealt by all allies ignores  <b><color style='color:#f29e38'>20.0%</color></b>  of the target's DEF.",
+            "Name": "神経刺繍図",
+            "Desc": "必殺技の結界が発動している間、味方全体がダメージを与える時、敵の防御力を <b><color style='color:#f29e38'>20.0%</color></b> 無視する。",
             "Icon": "SkillIcon_1303_Rank1"
         }
     },
     "130302": {
         "Pre": {
             "Rank": 2,
-            "Name": "Reedside Promenade",
-            "Desc": "With Ruan Mei on the field, all allies increase their ATK by  <b><color style='color:#f29e38'>40.0%</color></b>  when dealing DMG to enemies with Weakness Break.",
+            "Name": "通りし芒の道",
+            "Desc": "ルアン・メェイがフィールド上にいる場合、弱点撃破状態の敵に対する味方全体の攻撃力+ <b><color style='color:#f29e38'>40.0%</color></b> 。",
             "Icon": "SkillIcon_1303_Rank2"
         }
     },
     "130303": {
         "Pre": {
             "Rank": 3,
-            "Name": "Viridescent Pirouette",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .<br>Talent Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .",
+            "Name": "煙衫を綾取る緑意",
+            "Desc": "必殺技のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。天賦のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。",
             "Icon": "SkillIcon_1303_Ultra"
         }
     },
     "130304": {
         "Pre": {
             "Rank": 4,
-            "Name": "Chatoyant Éclat",
-            "Desc": "When an enemy target's Weakness is Broken, Ruan Mei's Break Effect increases by  <b><color style='color:#f29e38'>100.0%</color></b>  for  <b><color style='color:#f29e38'>3.0</color></b>  turn(s).",
+            "Name": "銅鏡前にて神を探す",
+            "Desc": "敵が弱点撃破された時、ルアン・メェイの撃破特効+ <b><color style='color:#f29e38'>100.0%</color></b> 、 <b><color style='color:#f29e38'>3.0</color></b> ターン継続。",
             "Icon": "SkillIcon_1303_Rank4"
         }
     },
     "130305": {
         "Pre": {
             "Rank": 5,
-            "Name": "Languid Barrette",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .<br>Basic ATK Lv. +1, up to a maximum of Lv.  <b><color style='color:#f29e38'>10</color></b> .",
+            "Name": "気怠く弄る玲瓏釵",
+            "Desc": "戦闘スキルのLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。通常攻撃のLv.+1、最大Lv. <b><color style='color:#f29e38'>10</color></b> まで。",
             "Icon": "SkillIcon_1303_BP"
         }
     },
     "130306": {
         "Pre": {
             "Rank": 6,
-            "Name": "Sash Cascade",
-            "Desc": "Extends the duration of the Ultimate's field by  <b><color style='color:#f29e38'>1.0</color></b>  turn(s). The Talent's Break DMG multiplier additionally increases by  <b><color style='color:#f29e38'>200.0%</color></b> .",
+            "Name": "紗巾脱ぎかけ団扇に落ちる",
+            "Desc": "必殺技を発動して展開する結界の継続時間+ <b><color style='color:#f29e38'>1.0</color></b> ターン。天賦による弱点撃破ダメージ倍率+ <b><color style='color:#f29e38'>200.0%</color></b> 。",
             "Icon": "SkillIcon_1303_Rank6"
         }
     }

@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "111201": {
         "Pre": {
-            "Name": "Deficit...",
+            "Name": "赤字…",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Fire DMG equal to @<b>#1[p]</b># of Topaz's ATK to a single enemy.",
+            "Type": "普攻",
+            "Tag": "单攻",
+            "Desc": "对指定敌方单体造成等同于托帕@<b>#1[p]</b>#攻击力的火属性伤害。",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "111202": {
         "Pre": {
-            "Name": "Difficulty Paying?",
+            "Name": "支付困难？",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Single Target",
-            "Desc": "Inflicts a single target enemy with a Proof of Debt status, increasing the DMG it takes from <u>follow-up attacks</u> by @<b>#2[p]</b>#. Proof of Debt only takes effect on the most recent target it is applied to. If there are no enemies inflicted with Proof of Debt on the field when an ally's turn starts or when an ally takes action, Topaz will inflict a random enemy with Proof of Debt.<br>Numby deals Fire DMG equal to @<b>#1[p]</b># of Topaz's ATK to this target. Using this Skill to deal DMG is considered as launching a <u>follow-up attack</u>.<br><br>@<b>Follow-Up Attack</b>#<br>Unleashes an extra attack on the target. This effect is triggered automatically when requirements are met.",
+            "Type": "战技",
+            "Tag": "单攻",
+            "Desc": "使指定敌方单体陷入【负债证明】状态，使其受到的<u>追加攻击</u>伤害提高@<b>#2[p]</b>#。【负债证明】仅对最新被施加的目标生效，我方目标回合开始或行动时，若场上不存在陷入【负债证明】状态的敌方目标，托帕使随机敌方目标陷入【负债证明】状态。<br>使账账对该目标造成等同于托帕@<b>#1[p]</b>#攻击力的火属性伤害。施放此战技造成伤害时，被视为发动了<u>追加攻击</u>。<br><br>@<b>追加攻击</b>#<br>满足条件时自动触发的效果，对目标施放1次额外的攻击。",
             "Params": [
                 [
                     0.75,
@@ -130,11 +130,11 @@ var _avatarskill_ = {
     },
     "111203": {
         "Pre": {
-            "Name": "Turn a Profit!",
+            "Name": "扭亏为盈！",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "Enhance",
-            "Desc": "Numby enters the Windfall Bonanza! state and its DMG multiplier increases by @<b>#1[p]</b># and CRIT DMG increases by @<b>#2[p]</b>#. Also, when enemies with Proof of Debt are hit by an ally's Basic ATK, Skill, or Ultimate, Numby's action is Advanced Forward by <b>#3[p]</b>. Numby exits the Windfall Bonanza! state after using <b>#4[f]</b> attacks.",
+            "Type": "终结技",
+            "Tag": "强化",
+            "Desc": "使账账进入【涨幅惊人！】状态，伤害倍率提高@<b>#1[p]</b>#，暴击伤害提高@<b>#2[p]</b>#，且当陷入【负债证明】状态下的敌方目标受到我方的普攻、战技或终结技的攻击时，账账行动提前<b>#3[p]</b>。账账施放<b>#4[f]</b>次攻击后退出【涨幅惊人！】状态。",
             "Params": [
                 [
                     0.75,
@@ -240,11 +240,11 @@ var _avatarskill_ = {
     },
     "111204": {
         "Pre": {
-            "Name": "Trotter Market!?",
+            "Name": "猪市？！",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "Single Target",
-            "Desc": "Summons Numby at the start of battle. Numby has <b>#1[f]</b> SPD by default. When taking action, Numby launches <u>follow-up attacks</u> on a single enemy target afflicted with Proof of Debt, dealing Fire DMG equal to @<b>#2[p]</b># of Topaz's ATK.<br>When enemies afflicted with Proof of Debt receive an ally's follow-up attacks, Numby's action is Advanced Forward by <b>#3[p]</b>. The action Advance Forward effect cannot be triggered during Numby's own turn.<br>When Topaz is <u>downed</u>, Numby disappears.<br><br>@<b>Downed State</b>#<br>An ally will be incapacitated once their HP is reduced to 0.",
+            "Type": "天赋",
+            "Tag": "单攻",
+            "Desc": "战斗开始时召唤账账。账账初始拥有<b>#1[f]</b>点速度，行动时发动<u>追加攻击</u>，对陷入【负债证明】状态下的敌方单体造成等同于托帕@<b>#2[p]</b>#攻击力的火属性伤害。<br>陷入【负债证明】状态下的敌方目标受到我方的追加攻击时，账账行动提前<b>#3[p]</b>。在账账自身回合内，无法触发行动提前效果。<br>当托帕陷入<u>无法战斗状态</u>时账账消失。<br><br>@<b>无法战斗状态</b>#<br>当我方目标的当前生命值被削减至0时进入的特殊状态，处于该状态的目标无法继续战斗。",
             "Params": [
                 [
                     80.0,
@@ -334,11 +334,11 @@ var _avatarskill_ = {
     },
     "111206": {
         "Pre": {
-            "Name": "Attack",
+            "Name": "攻击",
             "MaxLevel": 1,
-            "Type": "",
+            "Type": "dev_连携",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "攻击敌人，进入战斗后削弱敌方目标对应属性韧性。",
             "Params": [
                 []
             ],
@@ -355,11 +355,11 @@ var _avatarskill_ = {
     },
     "111207": {
         "Pre": {
-            "Name": "Explicit Subsidy",
+            "Name": "明补",
             "MaxLevel": 1,
-            "Type": "Technique",
-            "Tag": "Enhance",
-            "Desc": "Summons Numby when Topaz enters the overworld. Numby will automatically search for Basic Treasures and Trotters within a set radius.<br>Using her Technique will regenerate <b>#1[f]</b> Energy for Topaz after Numby's first attack in the next battle.<br>If Topaz is still in the team after using her Technique and defeating overworld enemies, a small bonus amount of credits will be added to the earned credits. A maximum of <b>#2[f]</b> bonus credits can be received per calendar day.<br>After using her Technique and defeating enemies in Simulated Universe or Divergent Universe, additionally receive a small amount of Cosmic Fragments with a small chance to obtain 1 random Curio.",
+            "Type": "秘技",
+            "Tag": "强化",
+            "Desc": "托帕入场时召唤账账，账账会自动搜寻一定范围内的普通战利品与扑满。<br>主动施放秘技使下一场战斗中账账施放首次攻击后，托帕恢复<b>#1[f]</b>点能量。<br>主动施放秘技与大地图内的敌人战斗胜利后，若托帕仍在队伍中，则在获取信用点时额外获取少量信用点，每个地球日内最多额外获取<b>#2[f]</b>点。<br>主动施放秘技与模拟宇宙、差分宇宙内的敌人战斗胜利后，额外获取少量宇宙碎片并有小概率获得1个随机奇物。",
             "Params": [
                 [
                     60.0,
@@ -388,18 +388,18 @@ var _avatarskilltree_ = {
                 "HPAddedRatio": 0.1
             },
             "Tree1": {
-                "Name": "Overdraft",
-                "Desc": "When Topaz uses Basic ATK to deal DMG, it will be considered as a follow-up attack.",
+                "Name": "透支",
+                "Desc": "托帕施放普攻造成伤害时，被视为发动了追加攻击。",
                 "Icon": "SkillIcon_1112_SkillTree1"
             },
             "Tree2": {
-                "Name": "Financial Turmoil",
-                "Desc": "Increases Topaz & Numby's DMG dealt to enemy targets with Fire Weakness by <b><color style='color:#f29e38'>15.0%</color></b>.",
+                "Name": "金融动荡",
+                "Desc": "托帕和账账对拥有火属性弱点的敌方目标造成的伤害提高<b><color style='color:#f29e38'>15.0%</color></b>。",
                 "Icon": "SkillIcon_1112_SkillTree2"
             },
             "Tree3": {
-                "Name": "Stonks Market",
-                "Desc": "After Numby uses an attack while in the Windfall Bonanza! state, Topaz additionally regenerates <b><color style='color:#f29e38'>10.0</color></b> Energy.",
+                "Name": "技术性调整",
+                "Desc": "当账账处于【涨幅惊人！】状态施放攻击后，额外使托帕恢复<b><color style='color:#f29e38'>10.0</color></b>点能量。",
                 "Icon": "SkillIcon_1112_SkillTree3"
             }
         }
@@ -410,48 +410,48 @@ var _avatarrank_ = {
     "111201": {
         "Pre": {
             "Rank": 1,
-            "Name": "Future Market",
-            "Desc": "When enemies afflicted with Proof of Debt receive follow-up attacks, they will enter the Debtor state. This can take effect only once within a single attack.<br>The Debtor state increases the CRIT DMG of follow-up attacks inflicted on the target enemies by <b><color style='color:#f29e38'>25.0%</color></b>, stacking up to <b><color style='color:#f29e38'>2.0</color></b> time(s). When Proof of Debt is removed, the Debtor state is also removed.",
+            "Name": "未来市场",
+            "Desc": "陷入【负债证明】状态下的敌方目标受到追加攻击时，将会陷入【被执行】状态，单次攻击内最多生效1次。<br>【被执行】使敌方目标受到的追加攻击的暴击伤害提高<b><color style='color:#f29e38'>25.0%</color></b>，最多叠加<b><color style='color:#f29e38'>2.0</color></b>层。【负债证明】被移除时，【被执行】也会被移除。",
             "Icon": "SkillIcon_1112_Rank1"
         }
     },
     "111202": {
         "Pre": {
             "Rank": 2,
-            "Name": "Bona Fide Acquisition",
-            "Desc": "After Numby takes action and launches an attack, Topaz regenerates <b><color style='color:#f29e38'>5.0</color></b> Energy.",
+            "Name": "善意收购",
+            "Desc": "账账自身行动并发动攻击后，托帕恢复<b><color style='color:#f29e38'>5.0</color></b>点能量。",
             "Icon": "SkillIcon_1112_Rank2"
         }
     },
     "111203": {
         "Pre": {
             "Rank": 3,
-            "Name": "Seize the Big and Free the Small",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Name": "抓大放小",
+            "Desc": "战技等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级；普攻等级+1，最多不超过<b><color style='color:#f29e38'>10</color></b>级。",
             "Icon": "SkillIcon_1112_BP"
         }
     },
     "111204": {
         "Pre": {
             "Rank": 4,
-            "Name": "Agile Operation",
-            "Desc": "After Numby's turn begins, Topaz's action is Advanced Forward by <b><color style='color:#f29e38'>20.0%</color></b>.",
+            "Name": "敏捷处理",
+            "Desc": "账账自身回合开始时，托帕的行动提前<b><color style='color:#f29e38'>20.0%</color></b>。",
             "Icon": "SkillIcon_1112_Rank4"
         }
     },
     "111205": {
         "Pre": {
             "Rank": 5,
-            "Name": "Inflationary Demand",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Name": "需求膨胀",
+            "Desc": "终结技等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级；天赋等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级。",
             "Icon": "SkillIcon_1112_Ultra"
         }
     },
     "111206": {
         "Pre": {
             "Rank": 6,
-            "Name": "Incentive Mechanism",
-            "Desc": "Numby's attack count during the Windfall Bonanza! state increases by <b><color style='color:#f29e38'>1.0</color></b>, and its Fire RES PEN increases by <b><color style='color:#f29e38'>10.0%</color></b> when it attacks.",
+            "Name": "激励机制",
+            "Desc": "账账处于【涨幅惊人！】状态的攻击次数增加<b><color style='color:#f29e38'>1.0</color></b>次，且攻击时火属性抗性穿透提高<b><color style='color:#f29e38'>10.0%</color></b>。",
             "Icon": "SkillIcon_1112_Rank6"
         }
     }

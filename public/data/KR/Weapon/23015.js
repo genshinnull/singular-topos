@@ -1,15 +1,15 @@
 // Auto Generated
 
 var _weapondesc_ = {
-    "23015": "From birth, all that ever lay before him was but a lightless dungeon.<br>To this darkness, irrelevant sins bound him... irrelevant memories engulfed him.<br>He writhed, gasping for breath with every fiber of his being,<br>attempting to clasp a sliver of light in this fathomless ocean.<br><br>Until the day the general stepped into the lightless depths of this prison,<br>he beheld a radiance shining brighter than the sun — the gaze of a young man."
+    "23015": "自他生时，眼前便只有无光的地牢，<br>无关的罪孽将他缚于此地，无关的记忆将他浸没。<br>他挣扎着，尽其所能地呼吸，<br>试图在无边的海洋中抓住一束光的缝隙。<br><br>直到将军进入这不见天日的牢时，<br>他看到比阳光更明亮的，是少年的眼神。"
 }
 
 var _weaponskill_ = {
     "23015": {
         "Live": {
-            "Name": "Defiant Till Death",
+            "Name": "抵死",
             "Desc": [
-                "Increases the wearer's CRIT Rate by <color style='color:#f29e38;'>18.0%</color> / <color style='color:#f29e38;'>21.0%</color> / <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>27.0%</color> / <color style='color:#f29e38;'>30.0%</color> . When the wearer uses their Basic ATK, they will gain 1 stack of Dragon's Call, lasting for <b>2.0</b> turns. Each stack of Dragon's Call increases the wearer's ATK by <color style='color:#f29e38;'>18.0%</color> / <color style='color:#f29e38;'>21.0%</color> / <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>27.0%</color> / <color style='color:#f29e38;'>30.0%</color>  and Energy Regeneration Rate by <color style='color:#f29e38;'>6.0%</color> / <color style='color:#f29e38;'>7.0%</color> / <color style='color:#f29e38;'>8.0%</color> / <color style='color:#f29e38;'>9.0%</color> / <color style='color:#f29e38;'>10.0%</color> . Dragon's Call can be stacked up to <b>2.0</b> times."
+                "使装备者的暴击率提高 <color style='color:#f29e38;'>18.0%</color> / <color style='color:#f29e38;'>21.0%</color> / <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>27.0%</color> / <color style='color:#f29e38;'>30.0%</color> 。当装备者施放普攻时，获得1层【龙吟】，持续<b>2.0</b>回合。每层【龙吟】使装备者的攻击力提高 <color style='color:#f29e38;'>18.0%</color> / <color style='color:#f29e38;'>21.0%</color> / <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>27.0%</color> / <color style='color:#f29e38;'>30.0%</color> ，能量恢复效率提高 <color style='color:#f29e38;'>6.0%</color> / <color style='color:#f29e38;'>7.0%</color> / <color style='color:#f29e38;'>8.0%</color> / <color style='color:#f29e38;'>9.0%</color> / <color style='color:#f29e38;'>10.0%</color> 。【龙吟】最多叠加<b>2.0</b>层。"
             ]
         }
     }

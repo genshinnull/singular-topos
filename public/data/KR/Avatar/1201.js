@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "120101": {
         "Pre": {
-            "Name": "Flower Pick",
+            "Name": "门前清",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Tosses 1 jade tile from the suit with the fewest tiles in hand to deal Quantum DMG equal to @<b>#1[p]</b># of Qingque's ATK to a single enemy.",
+            "Type": "普攻",
+            "Tag": "单攻",
+            "Desc": "使用1张当前花色最少的琼玉牌，对指定敌方单体造成等同于青雀@<b>#1[p]</b>#攻击力的量子属性伤害。",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "120108": {
         "Pre": {
-            "Name": "Cherry on Top!",
+            "Name": "杠上开花！",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Blast",
-            "Desc": "Deals Quantum DMG equal to @<b>#1[p]</b># of Qingque's ATK to a single enemy, and deals Quantum DMG equal to @<b>#2[p]</b># of Qingque's ATK to enemies adjacent to it.<br>\"Cherry on Top!\" cannot recover Skill Points.",
+            "Type": "普攻",
+            "Tag": "扩散",
+            "Desc": "对指定敌方单体造成等同于青雀@<b>#1[p]</b>#攻击力的量子属性伤害，并对其相邻目标造成等同于青雀@<b>#2[p]</b>#攻击力的量子属性伤害。<br>【杠上开花！】无法恢复战技点。",
             "Params": [
                 [
                     1.2,
@@ -106,11 +106,11 @@ var _avatarskill_ = {
     },
     "120102": {
         "Pre": {
-            "Name": "A Scoop of Moon",
+            "Name": "海底捞月",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Enhance",
-            "Desc": "Immediately draws <b>#1[f]</b> jade tile(s) and increases DMG by @<b>#2[p]</b># until the end of the current turn. This effect can stack up to <b>#3[f]</b> time(s). The turn will not end after this Skill is used.",
+            "Type": "战技",
+            "Tag": "强化",
+            "Desc": "立即抽取<b>#1[f]</b>张琼玉牌，使自身造成的伤害提高@<b>#2[p]</b>#，持续至本回合结束。该效果可以叠加<b>#3[f]</b>层。施放该战技后，本回合不会结束。",
             "Params": [
                 [
                     2.0,
@@ -201,11 +201,11 @@ var _avatarskill_ = {
     },
     "120103": {
         "Pre": {
-            "Name": "A Quartet? Woo-hoo!",
+            "Name": "四幺暗刻？和！",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "AoE",
-            "Desc": "Deals Quantum DMG equal to @<b>#1[p]</b># of Qingque's ATK to all enemies, and obtains 4 jade tiles of the same suit.",
+            "Type": "终结技",
+            "Tag": "群攻",
+            "Desc": "对敌方全体造成等同于青雀@<b>#1[p]</b>#攻击力的量子属性伤害，并获得4张相同花色的琼玉牌。",
             "Params": [
                 [
                     1.2
@@ -266,11 +266,11 @@ var _avatarskill_ = {
     },
     "120104": {
         "Pre": {
-            "Name": "Celestial Jade",
+            "Name": "帝垣琼玉",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "Enhance",
-            "Desc": "When an ally's turn starts, Qingque randomly draws 1 tile from 3 different suits and can hold up to 4 tiles at one time.<br>If Qingque starts her turn with 4 tiles of the same suit, she consumes all tiles to enter the \"Hidden Hand\" state.<br>While in this state, Qingque cannot use her Skill again. At the same time, Qingque's ATK increases by @<b>#1[p]</b>#, and her Basic ATK \"Flower Pick\" is enhanced, becoming \"Cherry on Top!\" The \"Hidden Hand\" state ends after using \"Cherry on Top!\".",
+            "Type": "天赋",
+            "Tag": "强化",
+            "Desc": "我方目标回合开始时，青雀会从3种不同花色的琼玉牌中随机抽取1张，最多持有4张琼玉牌。<br>青雀回合开始时，若持有的琼玉牌数为4且花色相同，青雀消耗所有琼玉牌进入【暗杠】状态。<br>处于【暗杠】状态时无法再次施放战技，同时使自身攻击力提高@<b>#1[p]</b>#，普攻【门前清】强化为【杠上开花！】，【暗杠】状态会在施放【杠上开花！】后结束。",
             "Params": [
                 [
                     0.36
@@ -330,11 +330,11 @@ var _avatarskill_ = {
     },
     "120106": {
         "Pre": {
-            "Name": "Attack",
+            "Name": "攻击",
             "MaxLevel": 1,
-            "Type": "",
+            "Type": "dev_连携",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "攻击敌人，进入战斗后削弱敌方目标对应属性韧性。",
             "Params": [
                 []
             ],
@@ -351,11 +351,11 @@ var _avatarskill_ = {
     },
     "120107": {
         "Pre": {
-            "Name": "Game Solitaire",
+            "Name": "独弈之乐",
             "MaxLevel": 1,
-            "Type": "Technique",
-            "Tag": "Enhance",
-            "Desc": "After using Technique, Qingque draws <b>#1[f]</b> jade tile(s) when the battle starts.",
+            "Type": "秘技",
+            "Tag": "强化",
+            "Desc": "使用秘技后，进入战斗时青雀会抽取<b>#1[f]</b>张琼玉牌。",
             "Params": [
                 [
                     2.0
@@ -383,18 +383,18 @@ var _avatarskilltree_ = {
                 "DefenceAddedRatio": 0.125
             },
             "Tree1": {
-                "Name": "Tile Battle",
-                "Desc": "Restores 1 Skill Point when using the Skill. This effect can only be triggered 1 time per battle.",
+                "Name": "争番",
+                "Desc": "施放战技时，恢复1个战技点。该效果单场战斗中只能触发1次。",
                 "Icon": "SkillIcon_1201_SkillTree1"
             },
             "Tree2": {
-                "Name": "Bide Time",
-                "Desc": "Using the Skill increases DMG Boost effect of attacks by an extra <b><color style='color:#f29e38'>10.0%</color></b>.",
+                "Name": "听牌",
+                "Desc": "战技使自身造成的伤害提高效果额外提高<b><color style='color:#f29e38'>10.0%</color></b>。",
                 "Icon": "SkillIcon_1201_SkillTree2"
             },
             "Tree3": {
-                "Name": "Winning Hand",
-                "Desc": "Qingque's SPD increases by <b><color style='color:#f29e38'>10.0%</color></b> for 1 turn after using the Enhanced Basic ATK.",
+                "Name": "抢杠",
+                "Desc": "施放强化普攻后，青雀的速度提高<b><color style='color:#f29e38'>10.0%</color></b>，持续1回合。",
                 "Icon": "SkillIcon_1201_SkillTree3"
             }
         }
@@ -405,48 +405,48 @@ var _avatarrank_ = {
     "120101": {
         "Pre": {
             "Rank": 1,
-            "Name": "Rise Through the Tiles",
-            "Desc": "Ultimate deals <b><color style='color:#f29e38'>10.0%</color></b> more DMG.",
+            "Name": "散勇化骁摸幺鱼",
+            "Desc": "施放终结技造成的伤害提高<b><color style='color:#f29e38'>10.0%</color></b>。",
             "Icon": "SkillIcon_1201_Rank1"
         }
     },
     "120102": {
         "Pre": {
             "Rank": 2,
-            "Name": "Sleep on the Tiles",
-            "Desc": "Every time Draw Tile is triggered, Qingque immediately regenerates <b><color style='color:#f29e38'>1.0</color></b> Energy.",
+            "Name": "棋枰作枕好入眠",
+            "Desc": "青雀每次触发抽牌时，立即恢复<b><color style='color:#f29e38'>1.0</color></b>点能量。",
             "Icon": "SkillIcon_1201_Rank2"
         }
     },
     "120103": {
         "Pre": {
             "Rank": 3,
-            "Name": "Read Between the Tiles",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Name": "观琼视茕门前清",
+            "Desc": "终结技等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级；天赋等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级。",
             "Icon": "SkillIcon_1201_Ultra"
         }
     },
     "120104": {
         "Pre": {
             "Rank": 4,
-            "Name": "Right on the Tiles",
-            "Desc": "After this character's Skill is used, there is a <b><color style='color:#f29e38'>24.0%</color></b> fixed chance to gain Self-Sufficer, which lasts until the end of the current turn. <br>With Self-Sufficer, using Basic ATK or Enhanced Basic ATK immediately launches 1 follow-up attack on the same target, dealing Quantum DMG equal to <b><color style='color:#f29e38'>100%</color></b> of the previous Basic ATK (or Enhanced Basic ATK)'s DMG.",
+            "Name": "帝垣翔鳞和绝张",
+            "Desc": "施放战技后，有<b><color style='color:#f29e38'>24.0%</color></b>的固定概率获得【不求人】状态，持续至本回合结束。<br>【不求人】状态下，施放普攻或施放强化普攻后立即进行1次追加攻击，对该目标造成等同于普攻或强化普攻伤害<b><color style='color:#f29e38'>100%</color></b>的量子属性伤害。",
             "Icon": "SkillIcon_1201_Rank4"
         }
     },
     "120105": {
         "Pre": {
             "Rank": 5,
-            "Name": "Gambit for the Tiles",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Name": "七星流离全不靠",
+            "Desc": "战技等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级；普攻等级+1，最多不超过<b><color style='color:#f29e38'>10</color></b>级。",
             "Icon": "SkillIcon_1201_BP"
         }
     },
     "120106": {
         "Pre": {
             "Rank": 6,
-            "Name": "Prevail Beyond the Tiles",
-            "Desc": "Recovers 1 Skill Point after using Enhanced Basic ATK.",
+            "Name": "虚心平意候枭卢",
+            "Desc": "施放强化普攻后，恢复1个战技点。",
             "Icon": "SkillIcon_1201_Rank6"
         }
     }

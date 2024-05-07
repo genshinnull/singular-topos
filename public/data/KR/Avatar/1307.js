@@ -66,11 +66,11 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1307_Normal"
         },
         "Live": {
-            "Name": "Percipience, Silent Dawn",
+            "Name": "洞见，缄默的黎明",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Wind DMG equal to @<b>#1[p]</b># of Black Swan's ATK to a single target enemy, with a @<b>#2[p]</b># <u>base chance</u> of inflicting 1 stack of <u>Arcana</u> on the target. Additionally, when attacking a target that suffers Wind Shear, Bleed, Burn, or Shock, there is respectively a @<b>#3[p]</b># <u>base chance</u> of inflicting 1 extra stack of <u>Arcana</u> on the target.<br><br>@<b>Arcana</b>#<br>Arcana is a debuff that deals DMG over time. This debuff cannot be dispelled.<br>While in the Arcana state, the unit is also considered to be in the Wind Shear state and takes Wind DoT at the start of each turn.<br>The infliction of Arcana ignores the target's Wind Shear RES, Bleed RES, Burn RES, and Shock RES.",
+            "Type": "普攻",
+            "Tag": "单攻",
+            "Desc": "对指定敌方单体造成等同于黑天鹅@<b>#1[p]</b>#攻击力的风属性伤害，有@<b>#2[p]</b>#的<u>基础概率</u>使目标陷入1层【<u>奥迹</u>】，且攻击陷入风化、裂伤、灼烧、触电状态的目标后，分别各有@<b>#3[p]</b>#的<u>基础概率</u>额外使目标陷入1层【<u>奥迹</u>】。<br><br>@<b>奥迹</b>#<br>【奥迹】属于持续伤害类负面状态，该状态无法被解除。<br>处于【奥迹】状态时，也会被视为陷入了风化状态。【奥迹】状态下，目标每回合开始受到风属性持续伤害。<br>施加【奥迹】状态时无视目标的风化抵抗、裂伤抵抗、灼烧抵抗、触电抵抗。",
             "Params": [
                 [
                     0.3,
@@ -254,11 +254,11 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1307_BP"
         },
         "Live": {
-            "Name": "Decadence, False Twilight",
+            "Name": "失坠，伪神的黄昏",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Blast",
-            "Desc": "Deals Wind DMG equal to @<b>#1[p]</b># of Black Swan's ATK to a single target enemy and any adjacent targets. At the same time, there is a <b>#2[p]</b> <u>base chance</u> of inflicting 1 stack of <u>Arcana</u> on the target enemy and the adjacent targets. Additionally, there is a <b>#3[p]</b> <u>base chance</u> of reducing the DEF of the target enemy and the adjacent targets by @<b>#4[p]</b>#, lasting for <b>#5[f]</b> turn(s).",
+            "Type": "战技",
+            "Tag": "扩散",
+            "Desc": "对指定敌方单体及其相邻目标造成等同于黑天鹅@<b>#1[p]</b>#攻击力的风属性伤害，同时有<b>#2[p]</b>的<u>基础概率</u>使目标与相邻目标陷入1层【<u>奥迹</u>】，此外有<b>#3[p]</b>的<u>基础概率</u>使目标与相邻目标防御力降低@<b>#4[p]</b>#，持续<b>#5[f]</b>回合。",
             "Params": [
                 [
                     0.45,
@@ -488,11 +488,11 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1307_Ultra"
         },
         "Live": {
-            "Name": "Bliss of Otherworld's Embrace",
+            "Name": "沉醉于彼界的臂湾",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "AoE",
-            "Desc": "Inflicts Epiphany on all enemies for <b>#2[f]</b> turn(s).<br>While afflicted with Epiphany, enemies take @<b>#3[p]</b># increased DMG in their turn. Additionally, if enemies are also inflicted with <u>Arcana</u>, they are considered to be simultaneously afflicted with Wind Shear, Bleed, Burn, and Shock. After <u>Arcana</u> causes DMG at the start of each turn, its stacks are not reset. This non-reset effect of <u>Arcana</u> stacks can be triggered up to <b>#4[f]</b> time(s) for the duration of Epiphany. And the trigger count resets when Epiphany is applied again.<br>Deals Wind DMG equal to @<b>#1[p]</b># of Black Swan's ATK to all enemies.",
+            "Type": "终结技",
+            "Tag": "群攻",
+            "Desc": "使敌方全体陷入【揭露】状态，持续<b>#2[f]</b>回合。<br>【揭露】状态下，敌方目标自身回合内受到的伤害提高@<b>#3[p]</b>#，且当敌方目标处于【<u>奥迹</u>】状态时，也会被视为同时陷入了风化、裂伤、灼烧、触电状态，并且【<u>奥迹</u>】每回合开始造成伤害后不会重置层数。【<u>奥迹</u>】不会重置层数的效果在【揭露】状态持续时间内最多触发<b>#4[f]</b>次，再次陷入【揭露】状态会刷新触发次数。<br>对敌方全体造成等同于黑天鹅@<b>#1[p]</b>#攻击力的风属性伤害。",
             "Params": [
                 [
                     0.72,
@@ -765,11 +765,11 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1307_Passive"
         },
         "Live": {
-            "Name": "Loom of Fate's Caprice",
+            "Name": "无端命运的机杼",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "Impair",
-            "Desc": "Every time an enemy target receives DoT at the start of each turn, there is a @<b>#2[p]</b># <u>base chance</u> for it to be inflicted with 1 stack of <u>Arcana</u>.<br>While afflicted with <u>Arcana</u>, enemy targets receive Wind DoT equal to @<b>#1[p]</b># of Black Swan's ATK at the start of each turn. Each stack of <u>Arcana</u> increases this DMG multiplier by @<b>#3[p]</b>#. Then <u>Arcana</u> resets to 1 stack. <u>Arcana</u> can stack up to <b>#8[f]</b> times.<br>Only when <u>Arcana</u> causes DMG at the start of an enemy target's turn, Black Swan triggers additional effects based on the number of <u>Arcana</u> stacks inflicted on the target:<br>When there are <b>#4[f]</b> or more <u>Arcana</u> stacks, deals Wind DoT equal to @<b>#5[p]</b># of Black Swan's ATK to adjacent targets, with a @<b>#2[p]</b># <u>base chance</u> of inflicting 1 stack of <u>Arcana</u> on adjacent targets.<br>When there are <b>#6[f]</b> or more <u>Arcana</u> stacks, enables the current DoT dealt this time to ignore <b>#7[p]</b> of the target's and adjacent targets' DEF.",
+            "Type": "天赋",
+            "Tag": "妨害",
+            "Desc": "敌方目标每回合开始时每受到1次持续伤害，有@<b>#2[p]</b>#的<u>基础概率</u>陷入1层【<u>奥迹</u>】。<br>【<u>奥迹</u>】状态下，敌方目标每回合开始时受到等同于黑天鹅@<b>#1[p]</b>#攻击力的风属性持续伤害，每层【<u>奥迹</u>】使此伤害倍率提高@<b>#3[p]</b>#，随后重置为1层。【<u>奥迹</u>】最多叠加<b>#8[f]</b>层。<br>仅在敌方目标回合开始【<u>奥迹</u>】造成伤害时，黑天鹅根据目标陷入的【<u>奥迹</u>】层数触发额外效果：<br>大于等于<b>#4[f]</b>层：对相邻目标造成等同于黑天鹅@<b>#5[p]</b>#攻击力的风属性持续伤害，并且有@<b>#2[p]</b>#的<u>基础概率</u>使相邻目标陷入1层【<u>奥迹</u>】。<br>大于等于<b>#6[f]</b>层：使本次造成的持续伤害无视该目标及其相邻目标<b>#7[p]</b>的防御力。",
             "Params": [
                 [
                     0.96,
@@ -953,11 +953,11 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1307_Normal"
         },
         "Live": {
-            "Name": "Attack",
+            "Name": "攻击",
             "MaxLevel": 1,
-            "Type": "",
+            "Type": "dev_连携",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "攻击敌人，进入战斗后削弱敌方目标对应属性韧性。",
             "Params": [
                 []
             ],
@@ -996,11 +996,11 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1307_Maze"
         },
         "Live": {
-            "Name": "From Façade to Vérité",
+            "Name": "取此真相，弃舍表征",
             "MaxLevel": 1,
-            "Type": "Technique",
-            "Tag": "Enhance",
-            "Desc": "After this Technique is used, there is a <b>#1[p]</b> <u>base chance</u> for each enemy to be inflicted with 1 stack of <u>Arcana</u> at the start of the next battle. For each successful application of <u>Arcana</u> on a target, inflicts another stack of <u>Arcana</u> on the same target. This process repeats until <u>Arcana</u> fails to be inflicted on this target. For each successive application of <u>Arcana</u> on a target, its <u>base chance</u> of success is equal to <b>#2[p]</b> of the <u>base chance</u> of the previous successful infliction of <u>Arcana</u> on that target.",
+            "Type": "秘技",
+            "Tag": "强化",
+            "Desc": "使用秘技后，下一次战斗开始时有<b>#1[p]</b>的<u>基础概率</u>使敌方每个单体目标陷入1层【<u>奥迹</u>】。使其中每个成功陷入【<u>奥迹</u>】的目标再次陷入1层【<u>奥迹</u>】，重复此效果直到未能成功使该目标陷入【<u>奥迹</u>】。每次使目标陷入【<u>奥迹</u>】的<u>基础概率</u>等同于上一次成功使该目标陷入【<u>奥迹</u>】时的<u>基础概率</u>的<b>#2[p]</b>。",
             "Params": [
                 [
                     1.5,
@@ -1051,18 +1051,18 @@ var _avatarskilltree_ = {
                 "StatusProbabilityBase": 0.1
             },
             "Tree1": {
-                "Name": "Viscera's Disquiet",
-                "Desc": "After using the Skill to attack a single target enemy that has Wind Shear, Bleed, Burn, or Shock, each of these debuffs respectively has a <b><color style='color:#f29e38'>65.0%</color></b> base chance of inflicting 1 extra stack of Arcana.",
+                "Name": "脏中躁动",
+                "Desc": "施放战技攻击陷入风化、裂伤、灼烧、触电状态的指定敌方单体后，分别各有<b><color style='color:#f29e38'>65.0%</color></b>的基础概率额外使目标陷入1层【奥迹】。",
                 "Icon": "SkillIcon_1307_SkillTree1"
             },
             "Tree2": {
-                "Name": "Goblet's Dredges",
-                "Desc": "When an enemy target enters battle, there is a <b><color style='color:#f29e38'>65.0%</color></b> base chance for it to be inflicted with 1 stack of Arcana.<br>Every time an enemy target receives DoT during a single attack by an ally, there is a <b><color style='color:#f29e38'>65.0%</color></b> base chance for the target to be inflicted with 1 stack of Arcana. The maximum number of stacks that can be inflicted during 1 single attack is <b><color style='color:#f29e38'>3.0</color></b>.",
+                "Name": "杯底端倪",
+                "Desc": "在敌方目标进入战斗时，有<b><color style='color:#f29e38'>65.0%</color></b>的基础概率陷入1层【奥迹】。<br>敌方目标在我方单次攻击内每受到1次持续伤害，有<b><color style='color:#f29e38'>65.0%</color></b>的基础概率陷入1层【奥迹】，单次攻击内最多陷入<b><color style='color:#f29e38'>3.0</color></b>层。",
                 "Icon": "SkillIcon_1307_SkillTree2"
             },
             "Tree3": {
-                "Name": "Candleflame's Portent",
-                "Desc": "Increases this unit's DMG by an amount equal to <b><color style='color:#f29e38'>60.0%</color></b> of Effect Hit Rate, up to a maximum DMG increase of <b><color style='color:#f29e38'>72.0%</color></b>.",
+                "Name": "烛影朕兆",
+                "Desc": "使自身造成的伤害提高，提高数值等同于效果命中的<b><color style='color:#f29e38'>60.0%</color></b>，最多使造成的伤害提高<b><color style='color:#f29e38'>72.0%</color></b>。",
                 "Icon": "SkillIcon_1307_SkillTree3"
             }
         }
@@ -1079,8 +1079,8 @@ var _avatarrank_ = {
         },
         "Live": {
             "Rank": 1,
-            "Name": "Seven Pillars of Wisdom",
-            "Desc": "While Black Swan is active in battle, enemies afflicted with Wind Shear, Bleed, Burn, or Shock will have their corresponding Wind, Physical, Fire, or Lightning RES respectively reduced by <b><color style='color:#f29e38'>25.0%</color></b>.",
+            "Name": "三磅石，七阶柱",
+            "Desc": "当黑天鹅处于可战斗状态时，处于风化、裂伤、灼烧、触电状态下的敌方目标对应的风、物理、火、雷属性抗性分别降低<b><color style='color:#f29e38'>25.0%</color></b>。",
             "Icon": "SkillIcon_1307_Rank1"
         }
     },
@@ -1093,8 +1093,8 @@ var _avatarrank_ = {
         },
         "Live": {
             "Rank": 2,
-            "Name": "Weep Not For Me, My Lamb",
-            "Desc": "When an enemy target afflicted with Arcana is defeated, there is a <b><color style='color:#f29e38'>100.0%</color></b> base chance of inflicting <b><color style='color:#f29e38'>6.0</color></b> stack(s) of Arcana on adjacent targets.",
+            "Name": "羔羊，请勿为我恸哭",
+            "Desc": "【奥迹】状态下的敌方目标被消灭时，有<b><color style='color:#f29e38'>100.0%</color></b>的基础概率使相邻目标陷入<b><color style='color:#f29e38'>6.0</color></b>层【奥迹】。",
             "Icon": "SkillIcon_1307_Rank2"
         }
     },
@@ -1107,8 +1107,8 @@ var _avatarrank_ = {
         },
         "Live": {
             "Rank": 3,
-            "Name": "As Above, So Below",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Name": "上界如此，下界亦然",
+            "Desc": "战技等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级，天赋等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级。",
             "Icon": "SkillIcon_1307_BP"
         }
     },
@@ -1121,8 +1121,8 @@ var _avatarrank_ = {
         },
         "Live": {
             "Rank": 4,
-            "Name": "In Tears We Gift",
-            "Desc": "While in the Epiphany state, enemy targets have their Effect RES reduced by <b><color style='color:#f29e38'>10.0%</color></b> and Black Swan regenerates <b><color style='color:#f29e38'>8.0</color></b> Energy at the start of these targets' turns or when they are defeated. This Energy Regeneration effect can only trigger up to 1 time while Epiphany lasts. The trigger count is reset when Epiphany is applied again.",
+            "Name": "泪水，亦是礼物",
+            "Desc": "【揭露】状态下，敌方目标效果抵抗降低<b><color style='color:#f29e38'>10.0%</color></b>，且每回合开始时或被消灭时使黑天鹅恢复<b><color style='color:#f29e38'>8.0</color></b>点能量。能量恢复效果在【揭露】状态持续时间内最多触发1次，再次陷入【揭露】状态会刷新触发次数。",
             "Icon": "SkillIcon_1307_Rank4"
         }
     },
@@ -1135,8 +1135,8 @@ var _avatarrank_ = {
         },
         "Live": {
             "Rank": 5,
-            "Name": "Linnutee Flyway",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Name": "候鸟之路",
+            "Desc": "终结技等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级，普攻等级+1，最多不超过<b><color style='color:#f29e38'>10</color></b>级。",
             "Icon": "SkillIcon_1307_Ultra"
         }
     },
@@ -1149,8 +1149,8 @@ var _avatarrank_ = {
         },
         "Live": {
             "Rank": 6,
-            "Name": "Pantheon Merciful, Masses Pitiful",
-            "Desc": "When an enemy target gets attacked by Black Swan's allies, Black Swan has a <b><color style='color:#f29e38'>65.0%</color></b> base chance of inflicting 1 stack of Arcana on the target.<br>Every time Black Swan inflicts Arcana on an enemy target, there is a <b><color style='color:#f29e38'>50.0%</color></b> fixed chance to additionally increase the number of Arcana stacked this time by <b><color style='color:#f29e38'>1.0</color></b>.",
+            "Name": "万神皆善，苦役者未知",
+            "Desc": "当敌方目标受到黑天鹅的队友的攻击时，黑天鹅有<b><color style='color:#f29e38'>65.0%</color></b>的基础概率使目标陷入1层【奥迹】。<br>每当黑天鹅使敌方目标陷入【奥迹】时，有<b><color style='color:#f29e38'>50.0%</color></b>的固定概率使本次叠加的【奥迹】层数额外提高<b><color style='color:#f29e38'>1.0</color></b>层。",
             "Icon": "SkillIcon_1307_Rank6"
         }
     }

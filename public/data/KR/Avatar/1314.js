@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "131401": {
         "v1": {
-            "Name": "Lash of Riches",
+            "Name": "挞楚抽薪",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Blast",
-            "Desc": "Deals Quantum DMG equal to @<b>#1[p]</b># of Jade's ATK to a single target enemy, and Quantum DMG equal to @<b>#2[p]</b># of Jade's ATK to adjacent enemies.",
+            "Type": "普攻",
+            "Tag": "扩散",
+            "Desc": "对指定敌方单体造成等同于翡翠@<b>#1[p]</b>#攻击力的量子属性伤害，同时对其相邻目标造成等同于翡翠@<b>#2[p]</b>#攻击力的量子属性伤害。",
             "Params": [
                 [
                     0.45,
@@ -59,11 +59,11 @@ var _avatarskill_ = {
     },
     "131402": {
         "v1": {
-            "Name": "Acquisition Surety",
+            "Name": "恣肆吞併的担保",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Enhance",
-            "Desc": "Makes a single target ally become a Debt Collector and increases their SPD by <b>#1[f]</b>, lasting for <b>#4[f]</b> turn(s).<br>After a Debt Collector attacks, deals 1 instance of <u>Additional</u> Quantum DMG equal to @<b>#3[p]</b># of Jade's ATK to each enemy target hit, and consumes the Debt Collector's HP by an amount equal to <b>#2[p]</b> of their Max HP. If their current HP is insufficient, reduces their HP to 1.<br>If Jade becomes a Debt Collector, she cannot gain the SPD boost effect, and her attacks do not consume HP.<br>When a Debt Collector exists on the field, Jade cannot use her Skill. At the start of Jade's every turn, the Debt Collector's duration reduces by 1.",
+            "Type": "战技",
+            "Tag": "强化",
+            "Desc": "指定我方单体成为【收债人】，使其速度提高<b>#1[f]</b>点，持续<b>#4[f]</b>回合。<br>【收债人】施放攻击后，对每个击中的敌方目标造成1次等同于翡翠@<b>#3[p]</b>#攻击力的量子属性<u>附加伤害</u>，并消耗【收债人】生命上限<b>#2[p]</b>的生命值，若当前生命值不足，当前生命值降至1点。<br>若翡翠成为【收债人】时，无法获得速度提高效果且攻击后不消耗生命值。<br>当场上存在【收债人】时，翡翠无法施放战技，翡翠每回合开始时【收债人】状态持续回合数减1。",
             "Params": [
                 [
                     30.0,
@@ -169,11 +169,11 @@ var _avatarskill_ = {
     },
     "131403": {
         "v1": {
-            "Name": "Vow of the Deep",
+            "Name": "堕此欲渊，立此狱契",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "AoE",
-            "Desc": "Deals Quantum DMG equal to @<b>#3[p]</b># of Jade's ATK to all enemies. At the same time, enhances <u>follow-up attack</u> from Jade's Talent, increasing the follow-up attack's DMG multiplier by @<b>#1[p]</b>#. This enhancing effect can activate <b>#2[f]</b> time(s).<br><br>@<b>Follow-Up Attack</b>#<br>Unleashes an extra attack on the target. This effect is triggered automatically when requirements are met.",
+            "Type": "终结技",
+            "Tag": "群攻",
+            "Desc": "对敌方全体造成等同于翡翠@<b>#3[p]</b>#攻击力的量子属性伤害。同时使翡翠天赋的<u>追加攻击</u>获得强化，追加攻击造成的伤害倍率提高@<b>#1[p]</b>#。强化效果可生效<b>#2[f]</b>次。<br><br>@<b>追加攻击</b>#<br>满足条件时自动触发的效果，对目标施放1次额外的攻击。",
             "Params": [
                 [
                     0.4,
@@ -264,11 +264,11 @@ var _avatarskill_ = {
     },
     "131404": {
         "v1": {
-            "Name": "Fang of Flare Flaying",
+            "Name": "剔烁之牙",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "Talent",
-            "Desc": "After Jade or an ally that had become the Debt Collector attacks, Jade gains 1 Charge for each enemy target attacked. When the Charge reaches <b>#3[f]</b>, consume <b>#3[f]</b> Charges to launch <u>follow-up attack</u> 1 time, dealing Quantum DMG equal to @<b>#5[p]</b># of Jade's ATK to all enemies. This <u>follow-up attack</u> does not generate Charge.<br>Jade immediately gains <b>#4[f]</b> stack(s) of Pawned Asset when launching her Talent's <u>follow-up attack</u>, with each stack of Pawned Asset increasing her CRIT DMG by @<b>#1[p]</b>#. This effect can stack up to <b>#2[f]</b> times.",
+            "Type": "天赋",
+            "Tag": "天赋",
+            "Desc": "翡翠或成为【收债人】的目标施放攻击后，每击中1名敌方目标均可获得1点充能。当充能到达<b>#3[f]</b>点后，消耗<b>#3[f]</b>点充能，发动1次<u>追加攻击</u>，对敌方全体目标造成等同于翡翠@<b>#5[p]</b>#攻击力的量子属性伤害，本次<u>追加攻击</u>无法获得充能。<br>翡翠发动天赋的<u>追加攻击</u>时立即获得<b>#4[f]</b>层【当品】，每层【当品】使暴击伤害提高@<b>#1[p]</b>#，最多叠加<b>#2[f]</b>层。",
             "Params": [
                 [
                     0.012,
@@ -388,11 +388,11 @@ var _avatarskill_ = {
     },
     "131406": {
         "v1": {
-            "Name": "Attack",
+            "Name": "攻击",
             "MaxLevel": 1,
-            "Type": "",
+            "Type": "dev_连携",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "攻击敌人，进入战斗后削弱敌方目标对应属性韧性。",
             "Params": [
                 []
             ],
@@ -409,11 +409,11 @@ var _avatarskill_ = {
     },
     "131407": {
         "v1": {
-            "Name": "Visionary Predation",
+            "Name": "猎手的视界",
             "MaxLevel": 1,
-            "Type": "Technique",
+            "Type": "秘技",
             "Tag": "",
-            "Desc": "After using the Technique, inflicts enemies within a set area with Blind Fealty for <b>#1[f]</b> second(s). Enemies inflicted with Blind Fealty will not actively attack allies. When entering battle via actively attacking enemies inflicted with Blind Fealty, all enemies with Blind Fealty will enter combat simultaneously. Deals Quantum DMG equal to <b>#2[p]</b> of Jade's ATK to all enemies, and immediately gains <b>#3[f]</b> stack(s) of Pawned Asset.",
+            "Desc": "使用秘技后使一定区域内的敌人陷入<b>#1[f]</b>秒【盲从】。【盲从】状态下敌人不会主动攻击我方目标。主动攻击陷入【盲从】的敌人进入战斗时，使所有处于【盲从】状态的敌人同时进入战斗。进入战斗后对敌方全体造成等同于翡翠<b>#2[p]</b>攻击力的量子属性伤害，立即获得<b>#3[f]</b>层【当品】。",
             "Params": [
                 [
                     10.0,
@@ -443,18 +443,18 @@ var _avatarskilltree_ = {
                 "StatusResistanceBase": 0.1
             },
             "Tree1": {
-                "Name": "Reverse Repo",
-                "Desc": "When enemy targets enter combat, Jade gains <b><color style='color:#f29e38'>1.0</color></b> stack(s) of Pawned Asset. When a Debt Collector ally's turn starts, Jade additionally gains <b><color style='color:#f29e38'>3.0</color></b> stack(s) of Pawned Asset.",
+                "Name": "逆回购",
+                "Desc": "在敌方目标进入战斗时，翡翠获得<b><color style='color:#f29e38'>1.0</color></b>层【当品】。处于【收债人】状态的角色回合开始时，额外获得<b><color style='color:#f29e38'>3.0</color></b>层【当品】。",
                 "Icon": "SkillIcon_1314_SkillTree1"
             },
             "Tree2": {
-                "Name": "Collateral Ticket",
-                "Desc": "When the battle starts, Jade's action is advanced forward by <b><color style='color:#f29e38'>50.0%</color></b>.",
+                "Name": "折牙票",
+                "Desc": "战斗开始时，翡翠的行动提前<b><color style='color:#f29e38'>50.0%</color></b>。",
                 "Icon": "SkillIcon_1314_SkillTree2"
             },
             "Tree3": {
-                "Name": "Asset Forfeiture",
-                "Desc": "Each stack of the Talent's Pawned Asset additionally increases Jade's ATK by <b><color style='color:#f29e38'>0.5%</color></b>.",
+                "Name": "绝当品",
+                "Desc": "天赋中每层【当品】额外使翡翠的攻击力提高<b><color style='color:#f29e38'>0.5%</color></b>。",
                 "Icon": "SkillIcon_1314_SkillTree3"
             }
         }
@@ -465,48 +465,48 @@ var _avatarrank_ = {
     "131401": {
         "v1": {
             "Rank": 1,
-            "Name": "Altruism? Nevertheless Tradable",
-            "Desc": "The follow-up attack DMG from Jade's Talent increases by <b><color style='color:#f29e38'>20.0%</color></b>. Every time Jade gets Charged, she additionally gains <b><color style='color:#f29e38'>1.0</color></b> point(s) of Charge.",
+            "Name": "无私？亦可交割",
+            "Desc": "翡翠天赋的追加攻击伤害提高<b><color style='color:#f29e38'>20.0%</color></b>，翡翠每次获得充能时，额外获得<b><color style='color:#f29e38'>1.0</color></b>点充能。",
             "Icon": "SkillIcon_1314_Rank1"
         }
     },
     "131402": {
         "v1": {
             "Rank": 2,
-            "Name": "Morality? Herein Authenticated",
-            "Desc": "When there are <b><color style='color:#f29e38'>15.0</color></b> stacks of Pawned Asset, Jade's CRIT Rate increases by <b><color style='color:#f29e38'>18.0%</color></b>.",
+            "Name": "道德？谨此核押",
+            "Desc": "【当品】叠加至<b><color style='color:#f29e38'>15.0</color></b>层时，翡翠暴击率提高<b><color style='color:#f29e38'>18.0%</color></b>。",
             "Icon": "SkillIcon_1314_Rank2"
         }
     },
     "131403": {
         "v1": {
             "Rank": 3,
-            "Name": "Honesty? Soon Mortgaged",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Name": "坦率？只待典当",
+            "Desc": "战技等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级，天赋等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级。",
             "Icon": "SkillIcon_1314_BP"
         }
     },
     "131404": {
         "v1": {
             "Rank": 4,
-            "Name": "Sincerity? Put Option Only",
-            "Desc": "When using Ultimate, the DMG Jade deals ignores <b><color style='color:#f29e38'>12.0%</color></b> of enemy targets' DEF, lasting for <b><color style='color:#f29e38'>3.0</color></b> turn(s).",
+            "Name": "真诚？唯凭认沽",
+            "Desc": "施放终结技时，使翡翠造成的伤害无视敌方目标<b><color style='color:#f29e38'>12.0%</color></b>的防御力，持续<b><color style='color:#f29e38'>3.0</color></b>回合。",
             "Icon": "SkillIcon_1314_Rank4"
         }
     },
     "131405": {
         "v1": {
             "Rank": 5,
-            "Name": "Hope? Hitherto Forfeited",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Name": "希冀？已然绝卖",
+            "Desc": "终结技等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级，普攻等级+1，最多不超过<b><color style='color:#f29e38'>10</color></b>级。",
             "Icon": "SkillIcon_1314_Ultra"
         }
     },
     "131406": {
         "v1": {
             "Rank": 6,
-            "Name": "Equity? Pending Sponsorship",
-            "Desc": "When there are Debt Collector allies on the field, Jade's Quantum RES PEN increases by <b><color style='color:#f29e38'>20.0%</color></b>, and Jade gains the Debt Collector state.",
+            "Name": "公平？仍须保荐",
+            "Desc": "场上有【收债人】状态的角色时，翡翠量子属性抗性穿透提高<b><color style='color:#f29e38'>20.0%</color></b>，同时翡翠获得【收债人】状态。",
             "Icon": "SkillIcon_1314_Rank6"
         }
     }

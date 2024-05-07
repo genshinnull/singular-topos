@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "100401": {
         "Pre": {
-            "Name": "Gravity Suppression",
+            "Name": "重力制圧",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Imaginary DMG equal to @ <b>#1[p]</b> # of Welt's ATK to a single enemy.",
+            "Type": "通常攻撃",
+            "Tag": "単体攻撃",
+            "Desc": "指定した敵単体にヴェルトの攻撃力@ <b>#1[p]</b> #分の虚数属性ダメージを与える。",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "100402": {
         "Pre": {
-            "Name": "Edge of the Void",
+            "Name": "虚空断界",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Bounce",
-            "Desc": "Deals Imaginary DMG equal to @ <b>#1[p]</b> # of Welt's ATK to a single enemy and further deals DMG 2 extra times, with each time dealing Imaginary DMG equal to @ <b>#1[p]</b> # of Welt's ATK to a random enemy. On hit, there is a @ <b>#2[p]</b> # <u>base chance</u> to reduce the enemy's SPD by  <b>#3[p]</b>  for  <b>#4[f]</b>  turn(s).",
+            "Type": "戦闘スキル",
+            "Tag": "バウンド",
+            "Desc": "指定した敵単体にヴェルトの攻撃力@ <b>#1[p]</b> #分の虚数属性ダメージを与え、さらに2ヒットする。1ヒットごとに、ランダムな敵単体にヴェルトの攻撃力@ <b>#1[p]</b> #分の虚数属性ダメージを与える。攻撃が命中すると、@ <b>#2[p]</b> #の<u>基礎確率</u>で攻撃を受けた敵の速度- <b>#3[p]</b> 、 <b>#4[f]</b> ターン継続。",
             "Params": [
                 [
                     0.36,
@@ -160,11 +160,11 @@ var _avatarskill_ = {
     },
     "100403": {
         "Pre": {
-            "Name": "Synthetic Black Hole",
+            "Name": "疑似ブラックホール",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "AoE",
-            "Desc": "Deals Imaginary DMG equal to @ <b>#1[p]</b> # of Welt's ATK to all enemies, with a  <b>#3[p]</b>  <u>base chance</u> for enemies hit by this ability to be Imprisoned for 1 turn.<br>Imprisoned enemies have their <u>actions delayed</u> by @ <b>#2[p]</b> # and SPD reduced by  <b>#4[p]</b> .<br><br>@<b>Action delayed</b>#<br>Increases the target's waiting interval before the next action.",
+            "Type": "必殺技",
+            "Tag": "全体攻撃",
+            "Desc": "敵全体にヴェルトの攻撃力@ <b>#1[p]</b> #分の虚数属性ダメージを与え、 <b>#3[p]</b> の<u>基礎確率</u>で攻撃を受けた敵を禁錮状態にする、1ターン継続。<br>禁錮状態の敵の<u>行動順</u>は@ <b>#2[p]</b> #<u>遅延し</u>、速度- <b>#4[p]</b> 。<br><br>@<b>行動遅延</b>#<br>対象の次の行動までの間隔が長くなる。",
             "Params": [
                 [
                     0.9,
@@ -270,11 +270,11 @@ var _avatarskill_ = {
     },
     "100404": {
         "Pre": {
-            "Name": "Time Distortion",
+            "Name": "時空の歪み",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "Enhance",
-            "Desc": "When hitting an enemy that is already Slowed, Welt deals <u>Additional</u> Imaginary DMG equal to @ <b>#1[p]</b> # of his ATK to the enemy.<br><br>@<b>Additional DMG</b>#<br>Causes the target being hit to take extra DMG, which is not considered an attack.",
+            "Type": "天賦",
+            "Tag": "強化",
+            "Desc": "攻撃が減速状態の敵に命中した時、さらにヴェルトの攻撃力@ <b>#1[p]</b> #分の虚数属性<u>付加ダメージ</u>を1回与える。<br><br>@<b>付加ダメージ</b>#<br>攻撃を受けたターゲットがさらにダメージを1回受ける。このダメージは攻撃とは見なされない。",
             "Params": [
                 [
                     0.3
@@ -334,11 +334,11 @@ var _avatarskill_ = {
     },
     "100406": {
         "Pre": {
-            "Name": "Attack",
+            "Name": "攻撃",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "敵を攻撃。戦闘に入った後、敵の対応する属性の靭性を削る。",
             "Params": [
                 []
             ],
@@ -355,11 +355,11 @@ var _avatarskill_ = {
     },
     "100407": {
         "Pre": {
-            "Name": "Gravitational Imprisonment",
+            "Name": "画地為牢",
             "MaxLevel": 1,
-            "Type": "Technique",
-            "Tag": "Impair",
-            "Desc": "After using Welt's Technique, create a special dimension that lasts for  <b>#4[f]</b>  second(s). Enemies in this special dimension have their Movement SPD reduced by  <b>#5[p]</b> . After entering battle with enemies in the special dimension, there is a  <b>#1[p]</b>  <u>base chance</u> to Imprison the enemies for 1 turn.<br>Imprisoned enemies have their <u>actions delayed</u> by  <b>#2[p]</b>  and SPD reduced by  <b>#3[p]</b> . Only 1 dimension created by allies can exist at the same time.<br><br>@<b>Action delayed</b>#<br>Increases the target's waiting interval before the next action.",
+            "Type": "秘技",
+            "Tag": "妨害",
+            "Desc": "秘技を使用した後、 <b>#4[f]</b> 秒間継続する特殊領域を作り出す、特殊領域内にいる敵の移動速度- <b>#5[p]</b> 。特殊領域内にいる敵と戦闘に入った後、 <b>#1[p]</b> の<u>基礎確率</u>で敵を禁錮状態にする、1ターン継続。<br>禁錮状態の敵は<u>行動順</u>が <b>#2[p]</b> <u>遅延し</u>、速度- <b>#3[p]</b> 。味方が作り出した領域は1つまで存在できる。<br><br>@<b>行動遅延</b>#<br>対象の次の行動までの間隔が長くなる。",
             "Params": [
                 [
                     1.0,
@@ -391,18 +391,18 @@ var _avatarskilltree_ = {
                 "StatusResistanceBase": 0.1
             },
             "Tree1": {
-                "Name": "Retribution",
-                "Desc": "When using Ultimate, there is a  <b><color style='color:#f29e38'>100.0%</color></b>  base chance to increase the DMG received by the targets by  <b><color style='color:#f29e38'>12.0%</color></b>  for  <b><color style='color:#f29e38'>2.0</color></b>  turn(s).",
+                "Name": "懲戒",
+                "Desc": "必殺技を発動した時、 <b><color style='color:#f29e38'>100.0%</color></b> の基礎確率で敵の被ダメージ+ <b><color style='color:#f29e38'>12.0%</color></b> 、 <b><color style='color:#f29e38'>2.0</color></b> ターン継続。",
                 "Icon": "SkillIcon_1004_SkillTree1"
             },
             "Tree2": {
-                "Name": "Judgment",
-                "Desc": "Using Ultimate additionally regenerates  <b><color style='color:#f29e38'>10.0</color></b>  Energy.",
+                "Name": "審判",
+                "Desc": "必殺技を発動した時、さらにEPを <b><color style='color:#f29e38'>10.0</color></b> 回復する。",
                 "Icon": "SkillIcon_1004_SkillTree2"
             },
             "Tree3": {
-                "Name": "Punishment",
-                "Desc": "Deals  <b><color style='color:#f29e38'>20.0%</color></b>  more DMG to enemies inflicted with Weakness Break.",
+                "Name": "裁決",
+                "Desc": "弱点撃破された敵に対して与ダメージ+ <b><color style='color:#f29e38'>20.0%</color></b> 。",
                 "Icon": "SkillIcon_1004_SkillTree3"
             }
         }
@@ -413,48 +413,48 @@ var _avatarrank_ = {
     "100401": {
         "Pre": {
             "Rank": 1,
-            "Name": "Legacy of Honor",
-            "Desc": "After Welt uses his Ultimate, his abilities are enhanced. The next  <b><color style='color:#f29e38'>2.0</color></b>  time(s) he uses his Basic ATK or Skill, deals Additional DMG to the target equal to  <b><color style='color:#f29e38'>50.0%</color></b>  of his Basic ATK's DMG multiplier or  <b><color style='color:#f29e38'>80.0%</color></b>  of his Skill's DMG multiplier respectively.",
+            "Name": "名の継承",
+            "Desc": "必殺技を発動した後、ヴェルトは強化を獲得、以後 <b><color style='color:#f29e38'>2.0</color></b> 回の通常攻撃/戦闘スキルはさらに敵に付加ダメージを1回与える。通常攻撃の付加ダメージは通常攻撃のダメージ倍率の <b><color style='color:#f29e38'>50.0%</color></b> 、戦闘スキルの付加ダメージは戦闘スキルのダメージ倍率の <b><color style='color:#f29e38'>80.0%</color></b> となる。",
             "Icon": "SkillIcon_1004_Rank1"
         }
     },
     "100402": {
         "Pre": {
             "Rank": 2,
-            "Name": "Conflux of Stars",
-            "Desc": "When his Talent is triggered, Welt regenerates  <b><color style='color:#f29e38'>3.0</color></b>  Energy.",
+            "Name": "星の凝集",
+            "Desc": "天賦発動時、ヴェルトはEPを <b><color style='color:#f29e38'>3.0</color></b> 回復する。",
             "Icon": "SkillIcon_1004_Rank2"
         }
     },
     "100403": {
         "Pre": {
             "Rank": 3,
-            "Name": "Prayer of Peace",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .<br>Basic ATK Lv. +1, up to a maximum of Lv.  <b><color style='color:#f29e38'>10</color></b> .",
+            "Name": "平和の願い",
+            "Desc": "戦闘スキルのLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。通常攻撃のLv.+1、最大Lv. <b><color style='color:#f29e38'>10</color></b> まで。",
             "Icon": "SkillIcon_1004_BP"
         }
     },
     "100404": {
         "Pre": {
             "Rank": 4,
-            "Name": "Appellation of Justice",
-            "Desc": "Base chance for Skill to inflict SPD Reduction increases by  <b><color style='color:#f29e38'>35.0%</color></b> .",
+            "Name": "義の旗標",
+            "Desc": "戦闘スキルを発動した時、攻撃を受けた敵の速度をダウンさせる基礎確率+ <b><color style='color:#f29e38'>35.0%</color></b> 。",
             "Icon": "SkillIcon_1004_Rank4"
         }
     },
     "100405": {
         "Pre": {
             "Rank": 5,
-            "Name": "Power of Kindness",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .<br>Talent Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .",
+            "Name": "善の力",
+            "Desc": "必殺技のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。天賦のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。",
             "Icon": "SkillIcon_1004_Ultra"
         }
     },
     "100406": {
         "Pre": {
             "Rank": 6,
-            "Name": "Prospect of Glory",
-            "Desc": "When using Skill, deals DMG for 1 extra time to a random enemy.",
+            "Name": "光ある未来",
+            "Desc": "戦闘スキルを発動した時、さらにランダムな敵単体にダメージを1回与える。",
             "Icon": "SkillIcon_1004_Rank6"
         }
     }

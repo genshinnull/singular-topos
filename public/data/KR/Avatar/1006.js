@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "100601": {
         "Pre": {
-            "Name": "System Warning",
+            "Name": "|系统警告|",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Quantum DMG equal to @<b>#1[p]</b># of Silver Wolf's ATK to a single enemy.",
+            "Type": "普攻",
+            "Tag": "单攻",
+            "Desc": "对指定敌方单体造成等同于银狼@<b>#1[p]</b>#攻击力的量子属性伤害。",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "100602": {
         "Pre": {
-            "Name": "Allow Changes?",
+            "Name": "是否允许更改？",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Single Target",
-            "Desc": "There is a @<b>#2[p]</b># <u>base chance</u> to add 1 Weakness of an on-field character's Type to the target enemy. This also reduces the enemy's DMG RES to that Weakness Type by <b>#4[p]</b> for <b>#3[f]</b> turn(s). If the enemy already has that Type Weakness, the effect of DMG RES reduction to that Weakness Type will not be triggered.<br>Each enemy can only have 1 Weakness implanted by Silver Wolf. When Silver Wolf implants another Weakness to the target, only the most recent implanted Weakness will be kept.<br>In addition, there is a <b>#5[p]</b> <u>base chance</u> to further reduce the All-Type RES of the enemy by @<b>#6[p]</b># for <b>#7[f]</b> turn(s).<br>Deals Quantum DMG equal to @<b>#1[p]</b># of Silver Wolf's ATK to this enemy.",
+            "Type": "战技",
+            "Tag": "单攻",
+            "Desc": "有@<b>#2[p]</b>#的<u>基础概率</u>为指定敌方单体目标添加1个场上我方目标持有属性的弱点，且该弱点对应属性的抗性降低<b>#4[p]</b>，持续<b>#3[f]</b>回合。若添加的是敌方目标原有属性的弱点，则不会触发对应属性的抗性降低效果。<br>单个敌方目标仅能被银狼添加1个弱点，当银狼对其再次添加弱点时，仅保留最新添加的弱点。<br>有<b>#5[p]</b>的<u>基础概率</u>额外使该目标的全属性抗性降低@<b>#6[p]</b>#，持续<b>#7[f]</b>回合。<br>对该目标造成等同于银狼@<b>#1[p]</b>#攻击力的量子属性伤害。",
             "Params": [
                 [
                     0.98,
@@ -205,11 +205,11 @@ var _avatarskill_ = {
     },
     "100603": {
         "Pre": {
-            "Name": "User Banned",
+            "Name": "|账号已封禁|",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "Single Target",
-            "Desc": "There's a @<b>#2[p]</b># <u>base chance</u> to decrease the target enemy's DEF by @<b>#3[p]</b># for <b>#4[f]</b> turn(s). And at the same time, deals Quantum DMG equal to @<b>#1[p]</b># of Silver Wolf's ATK to the target enemy.",
+            "Type": "终结技",
+            "Tag": "单攻",
+            "Desc": "有@<b>#2[p]</b>#的<u>基础概率</u>使指定敌方单体防御力降低@<b>#3[p]</b>#，持续<b>#4[f]</b>回合，同时对该目标造成等同于银狼@<b>#1[p]</b>#攻击力的量子属性伤害。",
             "Params": [
                 [
                     2.28,
@@ -315,11 +315,11 @@ var _avatarskill_ = {
     },
     "100604": {
         "Pre": {
-            "Name": "Awaiting System Response...",
+            "Name": "等待程序响应…",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "Impair",
-            "Desc": "Silver Wolf can create three types of Bugs: reduce ATK by @<b>#1[p]</b>#, reduce DEF by @<b>#2[p]</b>#, and reduce SPD by @<b>#3[p]</b>#.<br>Every time Silver Wolf attacks, she has a @<b>#4[p]</b># <u>base chance</u> to implant a random Bug that lasts for <b>#5[f]</b> turn(s) in an enemy target.",
+            "Type": "天赋",
+            "Tag": "妨害",
+            "Desc": "银狼能够制造：攻击力降低@<b>#1[p]</b>#、防御力降低@<b>#2[p]</b>#、速度降低@<b>#3[p]</b>#3种【缺陷】。<br>银狼每次施放攻击后有@<b>#4[p]</b>#的<u>基础概率</u>给受到攻击的敌方目标植入1个随机【缺陷】，持续<b>#5[f]</b>回合。",
             "Params": [
                 [
                     0.05,
@@ -439,11 +439,11 @@ var _avatarskill_ = {
     },
     "100606": {
         "Pre": {
-            "Name": "Attack",
+            "Name": "攻击",
             "MaxLevel": 1,
-            "Type": "",
+            "Type": "dev_连携",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "攻击敌人，进入战斗后削弱敌方目标对应属性韧性。",
             "Params": [
                 []
             ],
@@ -460,11 +460,11 @@ var _avatarskill_ = {
     },
     "100607": {
         "Pre": {
-            "Name": "Force Quit Program",
+            "Name": "|强制结束进程|",
             "MaxLevel": 1,
-            "Type": "Technique",
+            "Type": "秘技",
             "Tag": "",
-            "Desc": "Immediately attacks the enemy. After entering battle, deals Quantum DMG equal to <b>#1[p]</b> of Silver Wolf's ATK to all enemies, and ignores Weakness Types and reduces Toughness from all enemies. Enemies with their Weakness Broken in this way will trigger the Quantum Weakness Break effect.",
+            "Desc": "立即攻击敌人，进入战斗后对敌方全体造成等同于银狼<b>#1[p]</b>攻击力的量子属性伤害，并无视弱点属性削减敌方全体的韧性，击破弱点时，触发量子属性的弱点击破效果。",
             "Params": [
                 [
                     0.8
@@ -492,18 +492,18 @@ var _avatarskilltree_ = {
                 "QuantumAddedRatio": 0.08
             },
             "Tree1": {
-                "Name": "Generate",
-                "Desc": "Bug's duration is extended for <b><color style='color:#f29e38'>1.0</color></b> turn(s). Every time an enemy is inflicted with Weakness Break, Silver Wolf has a <b><color style='color:#f29e38'>65.0%</color></b> base chance of implanting a random Bug in the enemy.",
+                "Name": "生成",
+                "Desc": "【缺陷】的持续时间增加<b><color style='color:#f29e38'>1.0</color></b>回合。每当有敌方目标的弱点被击破时，银狼有<b><color style='color:#f29e38'>65.0%</color></b>的基础概率对该目标植入1个随机【缺陷】。",
                 "Icon": "SkillIcon_1006_SkillTree1"
             },
             "Tree2": {
-                "Name": "Inject",
-                "Desc": "The duration of the Weakness implanted by Silver Wolf's Skill increases by <b><color style='color:#f29e38'>1.0</color></b> turn(s).",
+                "Name": "注入",
+                "Desc": "施放战技时，为敌方目标添加的弱点持续时间增加<b><color style='color:#f29e38'>1.0</color></b>回合。",
                 "Icon": "SkillIcon_1006_SkillTree2"
             },
             "Tree3": {
-                "Name": "Side Note",
-                "Desc": "If there are <b><color style='color:#f29e38'>3.0</color></b> or more debuff(s) affecting the enemy when the Skill is used, then the Skill decreases the enemy's All-Type RES by an additional <b><color style='color:#f29e38'>3.0%</color></b>.",
+                "Name": "旁注",
+                "Desc": "施放战技时，若敌方目标的负面效果数量大于等于<b><color style='color:#f29e38'>3.0</color></b>个，则战技使目标全属性抗性降低的效果额外降低<b><color style='color:#f29e38'>3.0%</color></b>。",
                 "Icon": "SkillIcon_1006_SkillTree3"
             }
         }
@@ -514,48 +514,48 @@ var _avatarrank_ = {
     "100601": {
         "Pre": {
             "Rank": 1,
-            "Name": "Social Engineering",
-            "Desc": "After using her Ultimate to attack enemies, Silver Wolf regenerates <b><color style='color:#f29e38'>7.0</color></b> Energy for every debuff that the target enemy currently has. This effect can be triggered up to <b><color style='color:#f29e38'>5.0</color></b> time(s) in each use of her Ultimate.",
+            "Name": "社会工程",
+            "Desc": "施放终结技攻击敌方目标后，目标每有1个负面效果，银狼恢复<b><color style='color:#f29e38'>7.0</color></b>点能量。该效果在每次终结技攻击中最多生效<b><color style='color:#f29e38'>5.0</color></b>次。",
             "Icon": "SkillIcon_1006_Rank1"
         }
     },
     "100602": {
         "Pre": {
             "Rank": 2,
-            "Name": "Zombie Network",
-            "Desc": "When an enemy enters battle, reduces their Effect RES by <b><color style='color:#f29e38'>20.0%</color></b>.",
+            "Name": "僵尸网络",
+            "Desc": "在敌方目标进入战斗时，使其效果抵抗降低<b><color style='color:#f29e38'>20.0%</color></b>。",
             "Icon": "SkillIcon_1006_Rank2"
         }
     },
     "100603": {
         "Pre": {
             "Rank": 3,
-            "Name": "Payload",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Name": "攻击载荷",
+            "Desc": "战技等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级；天赋等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级。",
             "Icon": "SkillIcon_1006_BP"
         }
     },
     "100604": {
         "Pre": {
             "Rank": 4,
-            "Name": "Bounce Attack",
-            "Desc": "After using her Ultimate to attack enemies, deals Additional Quantum DMG equal to <b><color style='color:#f29e38'>20.0%</color></b> of Silver Wolf's ATK for every debuff currently on the enemy target. This effect can be triggered for a maximum of <b><color style='color:#f29e38'>5.0</color></b> time(s) during each use of her Ultimate.",
+            "Name": "反弹端口",
+            "Desc": "施放终结技攻击敌方目标后，目标每有1个负面效果，则额外造成等同于银狼<b><color style='color:#f29e38'>20.0%</color></b>攻击力的量子属性附加伤害。该效果在每次终结技攻击中最多触发<b><color style='color:#f29e38'>5.0</color></b>次。",
             "Icon": "SkillIcon_1006_Rank4"
         }
     },
     "100605": {
         "Pre": {
             "Rank": 5,
-            "Name": "Brute Force Attack",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Name": "暴力破解",
+            "Desc": "终结技等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级；普攻等级+1，最多不超过<b><color style='color:#f29e38'>10</color></b>级。",
             "Icon": "SkillIcon_1006_Ultra"
         }
     },
     "100606": {
         "Pre": {
             "Rank": 6,
-            "Name": "Overlay Network",
-            "Desc": "For every debuff the target enemy has, the DMG dealt by Silver Wolf increases by <b><color style='color:#f29e38'>20.0%</color></b>, up to a limit of <b><color style='color:#f29e38'>100.0%</color></b>.",
+            "Name": "重叠网络",
+            "Desc": "敌方目标每有1个负面效果，银狼对其造成的伤害提高<b><color style='color:#f29e38'>20.0%</color></b>，最多提高<b><color style='color:#f29e38'>100.0%</color></b>。",
             "Icon": "SkillIcon_1006_Rank6"
         }
     }

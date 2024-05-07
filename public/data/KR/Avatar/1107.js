@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "110701": {
         "Pre": {
-            "Name": "I Want to Help",
+            "Name": "我也想帮上忙",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Physical DMG equal to @<b>#1[p]</b># of Clara's ATK to a single enemy.",
+            "Type": "普攻",
+            "Tag": "单攻",
+            "Desc": "对指定敌方单体造成等同于克拉拉@<b>#1[p]</b>#攻击力的物理属性伤害。",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "110702": {
         "Pre": {
-            "Name": "Svarog Watches Over You",
+            "Name": "史瓦罗在看着你",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "AoE",
-            "Desc": "Deals Physical DMG equal to @<b>#1[p]</b># of Clara's ATK to all enemies, and additionally deals Physical DMG equal to @<b>#2[p]</b># of Clara's ATK to enemies marked by Svarog with a Mark of Counter.<br>All Marks of Counter will be removed after this Skill is used.",
+            "Type": "战技",
+            "Tag": "群攻",
+            "Desc": "对敌方全体造成等同于克拉拉@<b>#1[p]</b>#攻击力的物理属性伤害，并对所有被史瓦罗标上【反击标记】的敌方目标额外造成等同于克拉拉@<b>#2[p]</b>#攻击力物理属性伤害。<br>战技施放后所有【反击标记】失效。",
             "Params": [
                 [
                     0.6,
@@ -130,11 +130,11 @@ var _avatarskill_ = {
     },
     "110703": {
         "Pre": {
-            "Name": "Promise, Not Command",
+            "Name": "是约定不是命令",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "Enhance",
-            "Desc": "After Clara uses Ultimate, DMG dealt to her is reduced by an extra @<b>#4[p]</b>#, and she has greatly increased chances of being attacked by enemies for <b>#3[f]</b> turn(s).<br>In addition, Svarog's <u>Counter</u> is enhanced. When an ally is attacked, Svarog immediately launches a <u>Counter</u>, and its DMG multiplier against the enemy increases by @<b>#2[p]</b>#. Enemies adjacent to it take <b>50%</b> of the DMG dealt to the target enemy. Enhanced <u>Counter(s)</u> can take effect <b>#5[f]</b> time(s).<br><br>@<b>Counter</b>#<br>An effect that automatically triggers when the target is attacked, which unleashes an extra attack on the attacker.<br>Counter is also considered a follow-up attack.",
+            "Type": "终结技",
+            "Tag": "强化",
+            "Desc": "施放终结技后克拉拉受到的伤害额外降低@<b>#4[p]</b>#且被敌方目标攻击的概率大幅提高，持续<b>#3[f]</b>回合。<br>同时史瓦罗的<u>反击</u>得到强化，当任意我方目标受到攻击后史瓦罗立即施放<u>反击</u>，对敌方目标造成的伤害倍率提高@<b>#2[p]</b>#，并对其相邻目标造成相当于主目标<b>50%</b>的伤害。强化效果可生效<b>#5[f]</b>次。<br><br>@<b>反击</b>#<br>当目标受到攻击后自动触发的效果，对攻击者施放1次额外的攻击。<br>反击也属于追加攻击。",
             "Params": [
                 [
                     5.0,
@@ -255,11 +255,11 @@ var _avatarskill_ = {
     },
     "110704": {
         "Pre": {
-            "Name": "Because We're Family",
+            "Name": "因为我们是家人",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "Single Target",
-            "Desc": "Under the protection of Svarog, DMG taken by Clara when hit by enemy attacks is reduced by <b>#3[p]</b>. Svarog will mark enemies who attack Clara with his Mark of Counter and retaliate with a <u>Counter</u>, dealing Physical DMG equal to @<b>#2[p]</b># of Clara's ATK.",
+            "Type": "天赋",
+            "Tag": "单攻",
+            "Desc": "克拉拉在史瓦罗的保护下受到敌方目标攻击的伤害降低<b>#3[p]</b>。攻击克拉拉的敌方目标会被史瓦罗标上【反击标记】，并遭到史瓦罗的<u>反击</u>，对其造成等同于克拉拉@<b>#2[p]</b>#攻击力的物理属性伤害。",
             "Params": [
                 [
                     1.0,
@@ -349,11 +349,11 @@ var _avatarskill_ = {
     },
     "110706": {
         "Pre": {
-            "Name": "Attack",
+            "Name": "攻击",
             "MaxLevel": 1,
-            "Type": "",
+            "Type": "dev_连携",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "攻击敌人，进入战斗后削弱敌方目标对应属性韧性。",
             "Params": [
                 []
             ],
@@ -370,11 +370,11 @@ var _avatarskill_ = {
     },
     "110707": {
         "Pre": {
-            "Name": "A Small Price for Victory",
+            "Name": "胜利的小小代价",
             "MaxLevel": 1,
-            "Type": "Technique",
+            "Type": "秘技",
             "Tag": "",
-            "Desc": "Immediately attacks the enemy. Upon entering battle, the chance Clara will be attacked by enemies increases for <b>#1[f]</b> turn(s).",
+            "Desc": "立即攻击敌人，进入战斗后克拉拉受到敌方攻击的概率提高，持续<b>#1[f]</b>回合。",
             "Params": [
                 [
                     2.0,
@@ -403,18 +403,18 @@ var _avatarskilltree_ = {
                 "HPAddedRatio": 0.1
             },
             "Tree1": {
-                "Name": "Kinship",
-                "Desc": "When attacked, this character has a <b><color style='color:#f29e38'>35.0%</color></b> fixed chance to remove a debuff placed on them.",
+                "Name": "家人",
+                "Desc": "受到攻击时有<b><color style='color:#f29e38'>35.0%</color></b>的固定概率解除自身1个负面效果。",
                 "Icon": "SkillIcon_1107_SkillTree1"
             },
             "Tree2": {
-                "Name": "Under Protection",
-                "Desc": "The chance to resist Crowd Control Debuffs increases by <b><color style='color:#f29e38'>35.0%</color></b>.",
+                "Name": "守护",
+                "Desc": "抵抗控制类负面状态的概率提高<b><color style='color:#f29e38'>35.0%</color></b>。",
                 "Icon": "SkillIcon_1107_SkillTree2"
             },
             "Tree3": {
-                "Name": "Revenge",
-                "Desc": "Increases Svarog's Counter DMG by <b><color style='color:#f29e38'>30.0%</color></b>.",
+                "Name": "复仇",
+                "Desc": "史瓦罗的反击造成的伤害提高<b><color style='color:#f29e38'>30.0%</color></b>。",
                 "Icon": "SkillIcon_1107_SkillTree3"
             }
         }
@@ -425,48 +425,48 @@ var _avatarrank_ = {
     "110701": {
         "Pre": {
             "Rank": 1,
-            "Name": "A Tall Figure",
-            "Desc": "Using Skill will not remove Marks of Counter on the enemy.",
+            "Name": "高大的背影",
+            "Desc": "施放战技后，不会清除敌方目标的【反击标记】。",
             "Icon": "SkillIcon_1107_Rank1"
         }
     },
     "110702": {
         "Pre": {
             "Rank": 2,
-            "Name": "A Tight Embrace",
-            "Desc": "After using the Ultimate, ATK increases by <b><color style='color:#f29e38'>30.0%</color></b> for <b><color style='color:#f29e38'>2.0</color></b> turn(s).",
+            "Name": "紧紧的拥抱",
+            "Desc": "施放终结技后攻击力提高<b><color style='color:#f29e38'>30.0%</color></b>，持续<b><color style='color:#f29e38'>2.0</color></b>回合。",
             "Icon": "SkillIcon_1107_Rank2"
         }
     },
     "110703": {
         "Pre": {
             "Rank": 3,
-            "Name": "Cold Steel Armor",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Name": "冰冷的钢甲",
+            "Desc": "战技等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级；普攻等级+1，最多不超过<b><color style='color:#f29e38'>10</color></b>级。",
             "Icon": "SkillIcon_1107_BP"
         }
     },
     "110704": {
         "Pre": {
             "Rank": 4,
-            "Name": "Family's Warmth",
-            "Desc": "After Clara is hit, the DMG taken by Clara is reduced by <b><color style='color:#f29e38'>30.0%</color></b>. This effect lasts until the start of her next turn.",
+            "Name": "家人的温暖",
+            "Desc": "受到攻击后，克拉拉受到的伤害降低<b><color style='color:#f29e38'>30.0%</color></b>，效果持续到自己的下个回合开始。",
             "Icon": "SkillIcon_1107_Rank4"
         }
     },
     "110705": {
         "Pre": {
             "Rank": 5,
-            "Name": "A Small Promise",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Name": "小小的承诺",
+            "Desc": "终结技等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级；天赋等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级。",
             "Icon": "SkillIcon_1107_Ultra"
         }
     },
     "110706": {
         "Pre": {
             "Rank": 6,
-            "Name": "Long Company",
-            "Desc": "After other allies are hit, Svarog also has a <b><color style='color:#f29e38'>50.0%</color></b> fixed chance to trigger a Counter on the attacker and mark them with a Mark of Counter. When using Ultimate, the number of Enhanced Counters increases by <b><color style='color:#f29e38'>1.0</color></b>.",
+            "Name": "长久的陪伴",
+            "Desc": "我方其他目标遭到攻击后，史瓦罗也有<b><color style='color:#f29e38'>50.0%</color></b>的固定概率触发对攻击者的反击，并对攻击目标添加【反击标记】。施放终结技时，额外增加<b><color style='color:#f29e38'>1.0</color></b>次强化反击的次数。",
             "Icon": "SkillIcon_1107_Rank6"
         }
     }

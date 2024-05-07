@@ -1,15 +1,15 @@
 // Auto Generated
 
 var _weapondesc_ = {
-    "23003": "<i>\"Remember, the war with the monsters cannot be won by retreating.\"<br>\"We are the last defense, the final iron wall between them and Belobog...\"<br>\"We cannot retreat under any circumstances!\"</i><br><br>She looks up to see the frozen earth and endless winter ahead.<br>Business as usual.<br>Only that... the figure at which she had been gazing is gone."
+    "23003": "<i>「记住，和那些怪物的战争，是不能靠撤退打赢的。」<br>「我们的身后就是贝洛伯格，我们就是最后一道钢铁防线，……」<br>「只有我们，绝不能退！」</i><br><br>她抬起头，前方是寒天，是冻土，是一望无际的风雪。<br>一切如常。<br>唯独那个她一直注视着的背影，不在了。"
 }
 
 var _weaponskill_ = {
     "23003": {
         "Live": {
-            "Name": "Heir",
+            "Name": "继承人",
             "Desc": [
-                "Increases the wearer's Energy Regeneration Rate by <color style='color:#f29e38;'>10.0%</color> / <color style='color:#f29e38;'>12.0%</color> / <color style='color:#f29e38;'>14.0%</color> / <color style='color:#f29e38;'>16.0%</color> / <color style='color:#f29e38;'>18.0%</color>  and regenerates 1 Skill Point when the wearer uses their Ultimate on an ally. This effect can be triggered once after every 2 uses of the wearer's Ultimate. When the wearer uses their Skill, the next ally taking action (except the wearer) deals <color style='color:#f29e38;'>30.0%</color> / <color style='color:#f29e38;'>35.0%</color> / <color style='color:#f29e38;'>40.0%</color> / <color style='color:#f29e38;'>45.0%</color> / <color style='color:#f29e38;'>50.0%</color>  more DMG for <b>1.0</b> turn(s)."
+                "使装备者的能量恢复效率提高 <color style='color:#f29e38;'>10.0%</color> / <color style='color:#f29e38;'>12.0%</color> / <color style='color:#f29e38;'>14.0%</color> / <color style='color:#f29e38;'>16.0%</color> / <color style='color:#f29e38;'>18.0%</color> ，并在对我方目标施放终结技时恢复1个战技点。该效果每施放2次终结技可触发1次。当装备者施放战技后，使下一个行动的我方其他目标造成的伤害提高 <color style='color:#f29e38;'>30.0%</color> / <color style='color:#f29e38;'>35.0%</color> / <color style='color:#f29e38;'>40.0%</color> / <color style='color:#f29e38;'>45.0%</color> / <color style='color:#f29e38;'>50.0%</color> ，持续<b>1.0</b>回合。"
             ]
         }
     }

@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "100401": {
         "Pre": {
-            "Name": "Gravity Suppression",
+            "Name": "重力压制",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Imaginary DMG equal to @<b>#1[p]</b># of Welt's ATK to a single enemy.",
+            "Type": "普攻",
+            "Tag": "单攻",
+            "Desc": "对指定敌方单体造成等同于瓦尔特@<b>#1[p]</b>#攻击力的虚数属性伤害。",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "100402": {
         "Pre": {
-            "Name": "Edge of the Void",
+            "Name": "虚空断界",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Bounce",
-            "Desc": "Deals Imaginary DMG equal to @<b>#1[p]</b># of Welt's ATK to a single enemy and further deals DMG 2 extra times, with each time dealing Imaginary DMG equal to @<b>#1[p]</b># of Welt's ATK to a random enemy. On hit, there is a @<b>#2[p]</b># <u>base chance</u> to reduce the enemy's SPD by <b>#3[p]</b> for <b>#4[f]</b> turn(s).",
+            "Type": "战技",
+            "Tag": "弹射",
+            "Desc": "对指定敌方单体造成等同于瓦尔特@<b>#1[p]</b>#攻击力的虚数属性伤害，并额外造成2次伤害。每次伤害对敌方随机单体造成等同于瓦尔特@<b>#1[p]</b>#攻击力的虚数属性伤害。攻击命中时有@<b>#2[p]</b>#的<u>基础概率</u>使受到攻击的敌方目标速度降低<b>#3[p]</b>，持续<b>#4[f]</b>回合。",
             "Params": [
                 [
                     0.36,
@@ -160,11 +160,11 @@ var _avatarskill_ = {
     },
     "100403": {
         "Pre": {
-            "Name": "Synthetic Black Hole",
+            "Name": "拟似黑洞",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "AoE",
-            "Desc": "Deals Imaginary DMG equal to @<b>#1[p]</b># of Welt's ATK to all enemies, with a <b>#3[p]</b> <u>base chance</u> for enemies hit by this ability to be Imprisoned for 1 turn.<br>Imprisoned enemies have their <u>actions delayed</u> by @<b>#2[p]</b># and SPD reduced by <b>#4[p]</b>.<br><br>@<b>Action delayed</b>#<br>Increases the target's waiting interval before the next action.",
+            "Type": "终结技",
+            "Tag": "群攻",
+            "Desc": "对敌方全体造成等同于瓦尔特@<b>#1[p]</b>#攻击力的虚数属性伤害，有<b>#3[p]</b>的<u>基础概率</u>使受到攻击的敌方目标陷入禁锢状态，持续1回合。<br>禁锢状态下，敌方目标<u>行动延后</u>@<b>#2[p]</b>#，速度降低<b>#4[p]</b>。<br><br>@<b>行动延后</b>#<br>使目标在下次行动前的等待间隔延长。",
             "Params": [
                 [
                     0.9,
@@ -270,11 +270,11 @@ var _avatarskill_ = {
     },
     "100404": {
         "Pre": {
-            "Name": "Time Distortion",
+            "Name": "时空扭曲",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "Enhance",
-            "Desc": "When hitting an enemy that is already Slowed, Welt deals <u>Additional</u> Imaginary DMG equal to @<b>#1[p]</b># of his ATK to the enemy.<br><br>@<b>Additional DMG</b>#<br>Causes the target being hit to take extra DMG, which is not considered an attack.",
+            "Type": "天赋",
+            "Tag": "强化",
+            "Desc": "击中处于减速状态的敌方目标时，额外造成1次等同于瓦尔特@<b>#1[p]</b>#攻击力的虚数属性<u>附加伤害</u>。<br><br>@<b>附加伤害</b>#<br>使受击者额外受到1次伤害，本次伤害不视为造成了1次攻击。",
             "Params": [
                 [
                     0.3
@@ -334,11 +334,11 @@ var _avatarskill_ = {
     },
     "100406": {
         "Pre": {
-            "Name": "Attack",
+            "Name": "攻击",
             "MaxLevel": 1,
-            "Type": "",
+            "Type": "dev_连携",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "攻击敌人，进入战斗后削弱敌方目标对应属性韧性。",
             "Params": [
                 []
             ],
@@ -355,11 +355,11 @@ var _avatarskill_ = {
     },
     "100407": {
         "Pre": {
-            "Name": "Gravitational Imprisonment",
+            "Name": "画地为牢",
             "MaxLevel": 1,
-            "Type": "Technique",
-            "Tag": "Impair",
-            "Desc": "After using Welt's Technique, create a special dimension that lasts for <b>#4[f]</b> second(s). Enemies in this special dimension have their Movement SPD reduced by <b>#5[p]</b>. After entering battle with enemies in the special dimension, there is a <b>#1[p]</b> <u>base chance</u> to Imprison the enemies for 1 turn.<br>Imprisoned enemies have their <u>actions delayed</u> by <b>#2[p]</b> and SPD reduced by <b>#3[p]</b>. Only 1 dimension created by allies can exist at the same time.<br><br>@<b>Action delayed</b>#<br>Increases the target's waiting interval before the next action.",
+            "Type": "秘技",
+            "Tag": "妨害",
+            "Desc": "使用秘技后，制造1片持续<b>#4[f]</b>秒的特殊领域。处于特殊领域内的敌人移动速度降低<b>#5[p]</b>。与处于特殊领域内的敌人进入战斗后，有<b>#1[p]</b>的<u>基础概率</u>使敌方目标陷入禁锢状态，持续1回合。<br>禁锢状态下，敌方目标<u>行动延后</u><b>#2[p]</b>，速度降低<b>#3[p]</b>。我方制造的领域效果最多存在1个。<br><br>@<b>行动延后</b>#<br>使目标在下次行动前的等待间隔延长。",
             "Params": [
                 [
                     1.0,
@@ -391,18 +391,18 @@ var _avatarskilltree_ = {
                 "StatusResistanceBase": 0.1
             },
             "Tree1": {
-                "Name": "Retribution",
-                "Desc": "When using Ultimate, there is a <b><color style='color:#f29e38'>100.0%</color></b> base chance to increase the DMG received by the targets by <b><color style='color:#f29e38'>12.0%</color></b> for <b><color style='color:#f29e38'>2.0</color></b> turn(s).",
+                "Name": "惩戒",
+                "Desc": "施放终结技时，有<b><color style='color:#f29e38'>100.0%</color></b>基础概率使目标受到的伤害提高<b><color style='color:#f29e38'>12.0%</color></b>，持续<b><color style='color:#f29e38'>2.0</color></b>回合。",
                 "Icon": "SkillIcon_1004_SkillTree1"
             },
             "Tree2": {
-                "Name": "Judgment",
-                "Desc": "Using Ultimate additionally regenerates <b><color style='color:#f29e38'>10.0</color></b> Energy.",
+                "Name": "审判",
+                "Desc": "施放终结技时，额外恢复<b><color style='color:#f29e38'>10.0</color></b>点能量。",
                 "Icon": "SkillIcon_1004_SkillTree2"
             },
             "Tree3": {
-                "Name": "Punishment",
-                "Desc": "Deals <b><color style='color:#f29e38'>20.0%</color></b> more DMG to enemies inflicted with Weakness Break.",
+                "Name": "裁决",
+                "Desc": "对被弱点击破的敌方目标造成的伤害提高<b><color style='color:#f29e38'>20.0%</color></b>。",
                 "Icon": "SkillIcon_1004_SkillTree3"
             }
         }
@@ -413,48 +413,48 @@ var _avatarrank_ = {
     "100401": {
         "Pre": {
             "Rank": 1,
-            "Name": "Legacy of Honor",
-            "Desc": "After Welt uses his Ultimate, his abilities are enhanced. The next <b><color style='color:#f29e38'>2.0</color></b> time(s) he uses his Basic ATK or Skill, deals Additional DMG to the target equal to <b><color style='color:#f29e38'>50.0%</color></b> of his Basic ATK's DMG multiplier or <b><color style='color:#f29e38'>80.0%</color></b> of his Skill's DMG multiplier respectively.",
+            "Name": "名的传承",
+            "Desc": "施放终结技后，瓦尔特获得强化，在随后<b><color style='color:#f29e38'>2.0</color></b>次施放普攻或战技时额外对敌方目标造成1次附加伤害。施放普攻造成的附加伤害等同于普攻伤害倍率的<b><color style='color:#f29e38'>50.0%</color></b>，施放战技造成的附加伤害等同于战技伤害倍率的<b><color style='color:#f29e38'>80.0%</color></b>。",
             "Icon": "SkillIcon_1004_Rank1"
         }
     },
     "100402": {
         "Pre": {
             "Rank": 2,
-            "Name": "Conflux of Stars",
-            "Desc": "When his Talent is triggered, Welt regenerates <b><color style='color:#f29e38'>3.0</color></b> Energy.",
+            "Name": "星的凝聚",
+            "Desc": "触发天赋时，瓦尔特恢复<b><color style='color:#f29e38'>3.0</color></b>点能量。",
             "Icon": "SkillIcon_1004_Rank2"
         }
     },
     "100403": {
         "Pre": {
             "Rank": 3,
-            "Name": "Prayer of Peace",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Name": "和平的祈愿",
+            "Desc": "战技等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级；普攻等级+1，最多不超过<b><color style='color:#f29e38'>10</color></b>级。",
             "Icon": "SkillIcon_1004_BP"
         }
     },
     "100404": {
         "Pre": {
             "Rank": 4,
-            "Name": "Appellation of Justice",
-            "Desc": "Base chance for Skill to inflict SPD Reduction increases by <b><color style='color:#f29e38'>35.0%</color></b>.",
+            "Name": "义的名号",
+            "Desc": "施放战技时，使受到攻击的敌方目标速度降低的基础概率提高<b><color style='color:#f29e38'>35.0%</color></b>。",
             "Icon": "SkillIcon_1004_Rank4"
         }
     },
     "100405": {
         "Pre": {
             "Rank": 5,
-            "Name": "Power of Kindness",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Name": "善的力量",
+            "Desc": "终结技等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级；天赋等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级。",
             "Icon": "SkillIcon_1004_Ultra"
         }
     },
     "100406": {
         "Pre": {
             "Rank": 6,
-            "Name": "Prospect of Glory",
-            "Desc": "When using Skill, deals DMG for 1 extra time to a random enemy.",
+            "Name": "光明的未来",
+            "Desc": "施放战技时，对随机敌方单体额外造成1次伤害。",
             "Icon": "SkillIcon_1004_Rank6"
         }
     }

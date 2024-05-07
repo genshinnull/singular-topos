@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "100301": {
         "Pre": {
-            "Name": "Sawblade Tuning",
+            "Name": "武装调律",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Fire DMG equal to @<b>#1[p]</b># of Himeko's ATK to a single enemy.",
+            "Type": "普攻",
+            "Tag": "单攻",
+            "Desc": "对指定敌方单体造成等同于姬子@<b>#1[p]</b>#攻击力的火属性伤害。",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "100302": {
         "Pre": {
-            "Name": "Molten Detonation",
+            "Name": "熔核爆裂",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Blast",
-            "Desc": "Deals Fire DMG equal to @<b>#1[p]</b># of Himeko's ATK to a single enemy and Fire DMG equal to @<b>#2[p]</b># of Himeko's ATK to enemies adjacent to it.",
+            "Type": "战技",
+            "Tag": "扩散",
+            "Desc": "对指定敌方单体造成等同于姬子@<b>#1[p]</b>#攻击力的火属性伤害，同时对其相邻目标造成等同于姬子@<b>#2[p]</b>#攻击力的火属性伤害。",
             "Params": [
                 [
                     1.0,
@@ -130,11 +130,11 @@ var _avatarskill_ = {
     },
     "100303": {
         "Pre": {
-            "Name": "Heavenly Flare",
+            "Name": "天坠之火",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "AoE",
-            "Desc": "Deals Fire DMG equal to @<b>#1[p]</b># of Himeko's ATK to all enemies. Himeko regenerates <b>#2[f]</b> extra Energy for each enemy defeated.",
+            "Type": "终结技",
+            "Tag": "群攻",
+            "Desc": "对敌方全体造成等同于姬子@<b>#1[p]</b>#攻击力的火属性伤害，每消灭1个敌方目标额外恢复姬子<b>#2[f]</b>点能量。",
             "Params": [
                 [
                     1.38,
@@ -210,11 +210,11 @@ var _avatarskill_ = {
     },
     "100304": {
         "Pre": {
-            "Name": "Victory Rush",
+            "Name": "乘胜追击",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "AoE",
-            "Desc": "When an enemy is inflicted with Weakness Break, Himeko gains 1 point of Charge (max <b>#2[f]</b> points).<br>If Himeko is fully Charged when an ally performs an attack, Himeko immediately performs 1 <u>follow-up attack</u> and deals Fire DMG equal to @<b>#1[p]</b># of her ATK to all enemies, consuming all Charge points.<br>At the start of the battle, Himeko gains 1 point of Charge.<br><br>@<b>Follow-Up Attack</b>#<br>Unleashes an extra attack on the target. This effect is triggered automatically when requirements are met.",
+            "Type": "天赋",
+            "Tag": "群攻",
+            "Desc": "当有敌方目标的弱点被击破时，姬子获得充能，上限<b>#2[f]</b>点。<br>当我方目标施放攻击后，若姬子的充能达到上限则立即发动1次<u>追加攻击</u>，对敌方全体目标造成等同于姬子@<b>#1[p]</b>#攻击力的火属性伤害，并消耗全部充能。<br>战斗开始时获得1点充能。<br><br>@<b>追加攻击</b>#<br>满足条件时自动触发的效果，对目标施放1次额外的攻击。",
             "Params": [
                 [
                     0.7,
@@ -289,11 +289,11 @@ var _avatarskill_ = {
     },
     "100306": {
         "Pre": {
-            "Name": "Attack",
+            "Name": "攻击",
             "MaxLevel": 1,
-            "Type": "",
+            "Type": "dev_连携",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "攻击敌人，进入战斗后削弱敌方目标对应属性韧性。",
             "Params": [
                 []
             ],
@@ -310,11 +310,11 @@ var _avatarskill_ = {
     },
     "100307": {
         "Pre": {
-            "Name": "Incomplete Combustion",
+            "Name": "不完全燃烧",
             "MaxLevel": 1,
-            "Type": "Technique",
-            "Tag": "Impair",
-            "Desc": "After using Technique, creates a special dimension that lasts for <b>#4[f]</b> second(s). After entering battle with enemies in the special dimension, there is a <b>#1[p]</b> <u>base chance</u> to increase Fire DMG taken by enemies by <b>#2[p]</b> for <b>#3[f]</b> turn(s). Only 1 dimension created by allies can exist at the same time.",
+            "Type": "秘技",
+            "Tag": "妨害",
+            "Desc": "使用秘技后，制造1片持续<b>#4[f]</b>秒的特殊领域。与处于特殊领域内的敌人进入战斗后，有<b>#1[p]</b>的<u>基础概率</u>使敌方目标受到的火属性伤害提高<b>#2[p]</b>，持续<b>#3[f]</b>回合。我方制造的领域效果最多存在1个。",
             "Params": [
                 [
                     1.0,
@@ -345,18 +345,18 @@ var _avatarskilltree_ = {
                 "StatusResistanceBase": 0.1
             },
             "Tree1": {
-                "Name": "Starfire",
-                "Desc": "After using an attack, there is a <b><color style='color:#f29e38'>50.0%</color></b> base chance to inflict Burn on enemies for <b><color style='color:#f29e38'>2.0</color></b> turn(s).<br>When afflicted with Burn, enemies take Fire DoT equal to <b><color style='color:#f29e38'>30.0%</color></b> of Himeko's ATK at the start of each turn.",
+                "Name": "星火",
+                "Desc": "施放攻击后，有<b><color style='color:#f29e38'>50.0%</color></b>的基础概率使敌方目标陷入灼烧状态，持续<b><color style='color:#f29e38'>2.0</color></b>回合。<br>灼烧状态下，敌方目标每回合开始时受到等同于姬子<b><color style='color:#f29e38'>30.0%</color></b>攻击力的火属性持续伤害。",
                 "Icon": "SkillIcon_1003_SkillTree1"
             },
             "Tree2": {
-                "Name": "Magma",
-                "Desc": "Skill deals <b><color style='color:#f29e38'>20.0%</color></b> more DMG to enemies currently afflicted with Burn.",
+                "Name": "灼热",
+                "Desc": "战技对灼烧状态下的敌方目标造成的伤害提高<b><color style='color:#f29e38'>20.0%</color></b>。",
                 "Icon": "SkillIcon_1003_SkillTree2"
             },
             "Tree3": {
-                "Name": "Benchmark",
-                "Desc": "When current HP percentage is <b><color style='color:#f29e38'>80.0%</color></b> or higher, CRIT Rate increases by <b><color style='color:#f29e38'>15.0%</color></b>.",
+                "Name": "道标",
+                "Desc": "若当前生命值百分比大于等于<b><color style='color:#f29e38'>80.0%</color></b>，则暴击率提高<b><color style='color:#f29e38'>15.0%</color></b>。",
                 "Icon": "SkillIcon_1003_SkillTree3"
             }
         }
@@ -367,48 +367,48 @@ var _avatarrank_ = {
     "100301": {
         "Pre": {
             "Rank": 1,
-            "Name": "Childhood",
-            "Desc": "After \"Victory Rush\" is triggered, Himeko's SPD increases by <b><color style='color:#f29e38'>20.0%</color></b> for <b><color style='color:#f29e38'>2.0</color></b> turn(s).",
+            "Name": "童年",
+            "Desc": "【乘胜追击】触发后，姬子的速度提高<b><color style='color:#f29e38'>20.0%</color></b>，持续<b><color style='color:#f29e38'>2.0</color></b>回合。",
             "Icon": "SkillIcon_1003_Rank1"
         }
     },
     "100302": {
         "Pre": {
             "Rank": 2,
-            "Name": "Convergence",
-            "Desc": "Deals <b><color style='color:#f29e38'>15.0%</color></b> more DMG to enemies whose HP percentage is <b><color style='color:#f29e38'>50.0%</color></b> or less.",
+            "Name": "邂逅",
+            "Desc": "对当前生命值百分比小于等于<b><color style='color:#f29e38'>50.0%</color></b>的敌方目标造成的伤害提高<b><color style='color:#f29e38'>15.0%</color></b>。",
             "Icon": "SkillIcon_1003_Rank2"
         }
     },
     "100303": {
         "Pre": {
             "Rank": 3,
-            "Name": "Poised",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Name": "自我",
+            "Desc": "战技等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级；普攻等级+1，最多不超过<b><color style='color:#f29e38'>10</color></b>级。",
             "Icon": "SkillIcon_1003_BP"
         }
     },
     "100304": {
         "Pre": {
             "Rank": 4,
-            "Name": "Dedication",
-            "Desc": "When Himeko's Skill inflicts Weakness Break on an enemy, she gains <b><color style='color:#f29e38'>1.0</color></b> extra point(s) of Charge.",
+            "Name": "投入",
+            "Desc": "施放战技对敌方目标造成弱点击破时，姬子额外获得<b><color style='color:#f29e38'>1.0</color></b>点充能。",
             "Icon": "SkillIcon_1003_Rank4"
         }
     },
     "100305": {
         "Pre": {
             "Rank": 5,
-            "Name": "Aspiration",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Name": "梦想",
+            "Desc": "终结技等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级；天赋等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级。",
             "Icon": "SkillIcon_1003_Ultra"
         }
     },
     "100306": {
         "Pre": {
             "Rank": 6,
-            "Name": "Trailblaze!",
-            "Desc": "Ultimate deals DMG 2 extra times, each of which deals Fire DMG equal to <b><color style='color:#f29e38'>40.0%</color></b> of the original DMG to a random enemy.",
+            "Name": "开拓！",
+            "Desc": "终结技额外造成2次伤害，对随机敌方单体各造成等同于原伤害<b><color style='color:#f29e38'>40.0%</color></b>的火属性伤害。",
             "Icon": "SkillIcon_1003_Rank6"
         }
     }

@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "120201": {
         "Pre": {
-            "Name": "Dislodged",
+            "Name": "逐客令",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Tingyun deals Lightning DMG equal to @<b>#1[p]</b># of her ATK to a single enemy.",
+            "Type": "普攻",
+            "Tag": "单攻",
+            "Desc": "对指定敌方单体造成等同于停云@<b>#1[p]</b>#攻击力的雷属性伤害。",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "120202": {
         "Pre": {
-            "Name": "Soothing Melody",
+            "Name": "祥音和韵",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Support",
-            "Desc": "Grants a single ally with Benediction to increase their ATK by @<b>#2[p]</b>#, up to @<b>#4[p]</b># of Tingyun's current ATK.<br>When the ally with Benediction attacks, they will deal <u>Additional</u> Lightning DMG equal to @<b>#1[p]</b># of that ally's ATK for 1 time.<br>Benediction lasts for <b>#3[f]</b> turn(s) and is only effective on the most recent receiver of Tingyun's Skill.<br><br>@<b>Additional DMG</b>#<br>Causes the target being hit to take extra DMG, which is not considered an attack.",
+            "Type": "战技",
+            "Tag": "辅助",
+            "Desc": "为指定我方单体提供【赐福】，使其攻击力提高@<b>#2[p]</b>#，最高不超过停云当前攻击力的@<b>#4[p]</b>#。<br>获得【赐福】的目标施放攻击后，会额外造成1次等同于其自身@<b>#1[p]</b>#攻击力的雷属性<u>附加伤害</u>。<br>【赐福】持续<b>#3[f]</b>回合且仅对停云战技最新的施放目标生效。<br><br>@<b>附加伤害</b>#<br>使受击者额外受到1次伤害，本次伤害不视为造成了1次攻击。",
             "Params": [
                 [
                     0.2,
@@ -160,11 +160,11 @@ var _avatarskill_ = {
     },
     "120203": {
         "Pre": {
-            "Name": "Amidst the Rejoicing Clouds",
+            "Name": "庆云光覆仪祷",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "Support",
-            "Desc": "Regenerates <b>#1[f]</b> Energy for a single ally and increases the target's DMG by @<b>#3[p]</b># for <b>#2[f]</b> turn(s).",
+            "Type": "终结技",
+            "Tag": "辅助",
+            "Desc": "为指定我方单体恢复<b>#1[f]</b>点能量，同时使目标造成的伤害提高@<b>#3[p]</b>#，持续<b>#2[f]</b>回合。",
             "Params": [
                 [
                     50.0,
@@ -255,11 +255,11 @@ var _avatarskill_ = {
     },
     "120204": {
         "Pre": {
-            "Name": "Violet Sparknado",
+            "Name": "紫电扶摇",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "Enhance",
-            "Desc": "When an enemy is attacked by Tingyun, the ally with Benediction immediately deals <u>Additional</u> Lightning DMG equal to @<b>#1[p]</b># of that ally's ATK to the same enemy.<br><br>@<b>Additional DMG</b>#<br>Causes the target being hit to take extra DMG, which is not considered an attack.",
+            "Type": "天赋",
+            "Tag": "强化",
+            "Desc": "敌方目标受到停云攻击后，获得【赐福】的目标立即对其造成等同于自身@<b>#1[p]</b>#攻击力的雷属性<u>附加伤害</u>。<br><br>@<b>附加伤害</b>#<br>使受击者额外受到1次伤害，本次伤害不视为造成了1次攻击。",
             "Params": [
                 [
                     0.3
@@ -319,11 +319,11 @@ var _avatarskill_ = {
     },
     "120206": {
         "Pre": {
-            "Name": "Attack",
+            "Name": "攻击",
             "MaxLevel": 1,
-            "Type": "",
+            "Type": "dev_连携",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "攻击敌人，进入战斗后削弱敌方目标对应属性韧性。",
             "Params": [
                 []
             ],
@@ -340,11 +340,11 @@ var _avatarskill_ = {
     },
     "120207": {
         "Pre": {
-            "Name": "Gentle Breeze",
+            "Name": "惠风和畅",
             "MaxLevel": 1,
-            "Type": "Technique",
-            "Tag": "Support",
-            "Desc": "Tingyun immediately regenerates <b>#1[f]</b> Energy upon using her Technique.",
+            "Type": "秘技",
+            "Tag": "辅助",
+            "Desc": "使用秘技后立即为自身恢复<b>#1[f]</b>点能量。",
             "Params": [
                 [
                     50.0
@@ -372,18 +372,18 @@ var _avatarskilltree_ = {
                 "ThunderAddedRatio": 0.08
             },
             "Tree1": {
-                "Name": "Nourished Joviality",
-                "Desc": "Tingyun's SPD increases by <b><color style='color:#f29e38'>20.0%</color></b> for 1 turn after using Skill.",
+                "Name": "驻晴",
+                "Desc": "施放战技时，停云自身速度提高<b><color style='color:#f29e38'>20.0%</color></b>，持续1回合。",
                 "Icon": "SkillIcon_1202_SkillTree1"
             },
             "Tree3": {
-                "Name": "Jubilant Passage",
-                "Desc": "Tingyun immediately regenerates <b><color style='color:#f29e38'>5.0</color></b> Energy at the start of her turn.",
+                "Name": "亨通",
+                "Desc": "停云的回合开始时，自身立即恢复<b><color style='color:#f29e38'>5.0</color></b>点能量。",
                 "Icon": "SkillIcon_1202_SkillTree3"
             },
             "Tree2": {
-                "Name": "Knell Subdual",
-                "Desc": "Increases Basic ATK DMG by <b><color style='color:#f29e38'>40.0%</color></b>.",
+                "Name": "止厄",
+                "Desc": "普攻造成的伤害提高<b><color style='color:#f29e38'>40.0%</color></b>。",
                 "Icon": "SkillIcon_1202_SkillTree2"
             }
         }
@@ -394,48 +394,48 @@ var _avatarrank_ = {
     "120201": {
         "Pre": {
             "Rank": 1,
-            "Name": "Windfall of Lucky Springs",
-            "Desc": "After using their Ultimate, the ally with Benediction gains a <b><color style='color:#f29e38'>20.0%</color></b> increase in SPD for 1 turn.",
+            "Name": "春风得意，时运驰骋",
+            "Desc": "得到【赐福】的我方单体施放终结技后速度提高<b><color style='color:#f29e38'>20.0%</color></b>，持续1回合。",
             "Icon": "SkillIcon_1202_Rank1"
         }
     },
     "120202": {
         "Pre": {
             "Rank": 2,
-            "Name": "Gainfully Gives, Givingly Gains",
-            "Desc": "The ally with Benediction regenerates <b><color style='color:#f29e38'>5.0</color></b> Energy after defeating an enemy. This effect can only be triggered once per turn.",
+            "Name": "君子惠渥，晏笑承之",
+            "Desc": "得到【赐福】的我方单体在消灭敌方目标时恢复<b><color style='color:#f29e38'>5.0</color></b>点能量，该效果每回合只能触发1次。",
             "Icon": "SkillIcon_1202_Rank2"
         }
     },
     "120203": {
         "Pre": {
             "Rank": 3,
-            "Name": "Halcyon Bequest",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Name": "青丘遗泽",
+            "Desc": "终结技等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级；普攻等级+1，最多不超过<b><color style='color:#f29e38'>10</color></b>级。",
             "Icon": "SkillIcon_1202_Ultra"
         }
     },
     "120204": {
         "Pre": {
             "Rank": 4,
-            "Name": "Jovial Versatility",
-            "Desc": "The DMG multiplier provided by Benediction increases by <b><color style='color:#f29e38'>20.0%</color></b>.",
+            "Name": "鸣火机变，度时察势",
+            "Desc": "【赐福】附加的伤害倍率提高<b><color style='color:#f29e38'>20.0%</color></b>。",
             "Icon": "SkillIcon_1202_Rank4"
         }
     },
     "120205": {
         "Pre": {
             "Rank": 5,
-            "Name": "Sauntering Coquette",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Name": "绥绥狐魅",
+            "Desc": "战技等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级；天赋等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级。",
             "Icon": "SkillIcon_1202_BP"
         }
     },
     "120206": {
         "Pre": {
             "Rank": 6,
-            "Name": "Peace Brings Wealth to All",
-            "Desc": "Ultimate regenerates <b><color style='color:#f29e38'>10.0</color></b> more Energy for the target ally.",
+            "Name": "和气生财，泽盈四方",
+            "Desc": "终结技为我方目标恢复的能量提高<b><color style='color:#f29e38'>10.0</color></b>点。",
             "Icon": "SkillIcon_1202_Rank6"
         }
     }

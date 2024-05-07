@@ -1,15 +1,15 @@
 // Auto Generated
 
 var _weapondesc_ = {
-    "21016": "The planet is receiving a revaluation...<br><br><i>\"Will this project show that it's mutually beneficial to collect any outstanding debts?\"<br>\"But we only need to convey one message — our existence.\"</i><br><br>\"If it were to have a value of its own, then it must create value for the corporation.\""
+    "21016": "星球的价值正在被重新计算……<br><br><i>「这个项目是否会说明，追回债务的益处是相互的？」<br>「但我们只需传达一个信息，就是宣告我们的存在。」</i><br><br>「它若是要有自己的价值，就得为公司增添价值。」"
 }
 
 var _weaponskill_ = {
     "21016": {
         "Live": {
-            "Name": "A New Round of Shuffling",
+            "Name": "新一轮洗牌",
             "Desc": [
-                "Increases the wearer's DEF by <color style='color:#f29e38;'>16.0%</color> / <color style='color:#f29e38;'>20.0%</color> / <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>28.0%</color> / <color style='color:#f29e38;'>32.0%</color> . When the wearer is attacked, there is a <color style='color:#f29e38;'>100.0%</color> / <color style='color:#f29e38;'>105.0%</color> / <color style='color:#f29e38;'>110.0%</color> / <color style='color:#f29e38;'>115.0%</color> / <color style='color:#f29e38;'>120.0%</color>  base chance to Burn the enemy. For each turn, the wearer deals DoT that is equal to <color style='color:#f29e38;'>40.0%</color> / <color style='color:#f29e38;'>50.0%</color> / <color style='color:#f29e38;'>60.0%</color> / <color style='color:#f29e38;'>70.0%</color> / <color style='color:#f29e38;'>80.0%</color>  of the wearer's DEF for <b>2.0</b> turn(s)."
+                "使装备者的防御力提高 <color style='color:#f29e38;'>16.0%</color> / <color style='color:#f29e38;'>20.0%</color> / <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>28.0%</color> / <color style='color:#f29e38;'>32.0%</color> 。当装备者受到攻击后，有 <color style='color:#f29e38;'>100.0%</color> / <color style='color:#f29e38;'>105.0%</color> / <color style='color:#f29e38;'>110.0%</color> / <color style='color:#f29e38;'>115.0%</color> / <color style='color:#f29e38;'>120.0%</color> 的基础概率使敌方目标陷入灼烧状态，每回合造成等同于装备者 <color style='color:#f29e38;'>40.0%</color> / <color style='color:#f29e38;'>50.0%</color> / <color style='color:#f29e38;'>60.0%</color> / <color style='color:#f29e38;'>70.0%</color> / <color style='color:#f29e38;'>80.0%</color> 防御力的持续伤害，持续<b>2.0</b>回合。"
             ]
         }
     }

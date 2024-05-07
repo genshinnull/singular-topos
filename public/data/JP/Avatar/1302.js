@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "130201": {
         "Pre": {
-            "Name": "Fleeting Fragrance",
+            "Name": "刹那の芬芳",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Physical DMG equal to @ <b>#1[p]</b> # of Argenti's ATK to a single target enemy.",
+            "Type": "通常攻撃",
+            "Tag": "単体攻撃",
+            "Desc": "指定した敵単体にアルジェンティの攻撃力@ <b>#1[p]</b> #分の物理ダメージを与える。",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "130202": {
         "Pre": {
-            "Name": "Justice, Hereby Blooms",
+            "Name": "公正、ここに咲き誇る",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "AoE",
-            "Desc": "Deals Physical DMG equal to @ <b>#1[p]</b> # of Argenti's ATK to all enemies.",
+            "Type": "戦闘スキル",
+            "Tag": "全体攻撃",
+            "Desc": "敵全体にアルジェンティの攻撃力@ <b>#1[p]</b> #分の物理ダメージを与える。",
             "Params": [
                 [
                     0.6
@@ -115,11 +115,11 @@ var _avatarskill_ = {
     },
     "130203": {
         "Pre": {
-            "Name": "For In This Garden, Supreme Beauty Bestows",
+            "Name": "花園にて捧げる美の際限",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "AoE",
-            "Desc": "Consumes  <b>#2[f]</b>  Energy and deals Physical DMG equal to @ <b>#1[p]</b> # of Argenti's ATK to all enemies.",
+            "Type": "必殺技",
+            "Tag": "全体攻撃",
+            "Desc": "EPを <b>#2[f]</b> 消費し、敵全体にアルジェンティの攻撃力@ <b>#1[p]</b> #分の物理ダメージを与える。",
             "Params": [
                 [
                     0.96,
@@ -195,11 +195,11 @@ var _avatarskill_ = {
     },
     "130204": {
         "Pre": {
-            "Name": "Sublime Object",
+            "Name": "崇高なる客体",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "Enhance",
-            "Desc": "For every enemy hit when Argenti uses his Basic Attack, Skill, or Ultimate, regenerates Argenti's Energy by  <b>#1[f]</b> , and grants him a stack of Apotheosis, increasing his CRIT Rate by @ <b>#2[p]</b> #. This effect can stack up to  <b>#3[f]</b>  time(s).",
+            "Type": "天賦",
+            "Tag": "強化",
+            "Desc": "通常攻撃、戦闘スキル、または必殺技を発動した時、攻撃が敵1体に命中するごとにアルジェンティのEPを <b>#1[f]</b> 回復し、「栄達」を1層獲得する。「栄達」1層につき、アルジェンティの会心率+@ <b>#2[p]</b> #、この効果は最大で <b>#3[f]</b> 層累積できる。",
             "Params": [
                 [
                     3.0,
@@ -289,11 +289,11 @@ var _avatarskill_ = {
     },
     "130206": {
         "Pre": {
-            "Name": "Attack",
+            "Name": "攻撃",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "敵を攻撃。戦闘に入った後、敵の対応する属性の靭性を削る。",
             "Params": [
                 []
             ],
@@ -310,11 +310,11 @@ var _avatarskill_ = {
     },
     "130207": {
         "Pre": {
-            "Name": "Manifesto of Purest Virtue",
+            "Name": "純粋で高潔なる宣言",
             "MaxLevel": 1,
-            "Type": "Technique",
-            "Tag": "Impair",
-            "Desc": "After using the Technique, enemies in a set area are inflicted with Daze for  <b>#1[f]</b>  second(s). Dazed enemies will not actively attack the team.<br>When attacking a Dazed enemy to enter combat, deals Physical DMG to all enemies equal to  <b>#2[p]</b>  of Argenti's ATK and regenerates his Energy by  <b>#3[f]</b> .",
+            "Type": "秘技",
+            "Tag": "妨害",
+            "Desc": "秘技を使用した後、一定区域内の敵を <b>#1[f]</b> 秒間の目眩状態にする。目眩状態の敵は味方を攻撃しない。<br>目眩状態の敵を先制攻撃して戦闘に入った時、敵全体にアルジェンティの攻撃力 <b>#2[p]</b> 分の物理ダメージを与え、アルジェンティのEPを <b>#3[f]</b> 回復する。",
             "Params": [
                 [
                     10.0,
@@ -335,11 +335,11 @@ var _avatarskill_ = {
     },
     "130214": {
         "Pre": {
-            "Name": "Merit Bestowed in \"My\" Garden",
+            "Name": "「我」が授けし至上の勲章",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "AoE",
-            "Desc": "Consumes  <b>#4[f]</b>  Energy and deals Physical DMG equal to @ <b>#1[p]</b> # of Argenti's ATK to all enemies. And further deals DMG for  <b>#2[f]</b>  extra time(s), with each time dealing Physical DMG equal to @ <b>#3[p]</b> # of Argenti's ATK to a random enemy.",
+            "Type": "必殺技",
+            "Tag": "全体攻撃",
+            "Desc": "EPを <b>#4[f]</b> 消費し、敵全体にアルジェンティの攻撃力@ <b>#1[p]</b> #分の物理ダメージを与え、さらに <b>#2[f]</b> ヒットする。1ヒットごとに、ランダムな敵単体にアルジェンティの攻撃力@ <b>#3[p]</b> #分の物理ダメージを与える。",
             "Params": [
                 [
                     1.68,
@@ -454,18 +454,18 @@ var _avatarskilltree_ = {
                 "HPAddedRatio": 0.1
             },
             "Tree1": {
-                "Name": "Piety",
-                "Desc": "At the start of a turn, immediately gains  <b><color style='color:#f29e38'>1.0</color></b>  stack(s) of Apotheosis.",
+                "Name": "敬虔",
+                "Desc": "ターンが回ってきた時、「栄達」を <b><color style='color:#f29e38'>1.0</color></b> 層獲得する。",
                 "Icon": "SkillIcon_1302_SkillTree1"
             },
             "Tree2": {
-                "Name": "Generosity",
-                "Desc": "When enemy targets enter battle, immediately regenerates  <b><color style='color:#f29e38'>2.0</color></b>  Energy for self.",
+                "Name": "慷慨",
+                "Desc": "敵が戦闘に入った時、自身のEPを <b><color style='color:#f29e38'>2.0</color></b> 回復する。",
                 "Icon": "SkillIcon_1302_SkillTree2"
             },
             "Tree3": {
-                "Name": "Courage",
-                "Desc": "Deals  <b><color style='color:#f29e38'>15.0%</color></b>  more DMG to enemies whose HP percentage is  <b><color style='color:#f29e38'>50.0%</color></b>  or less.",
+                "Name": "勇気",
+                "Desc": "残りHPが <b><color style='color:#f29e38'>50.0%</color></b> 以下の敵に対して与ダメージ+ <b><color style='color:#f29e38'>15.0%</color></b> 。",
                 "Icon": "SkillIcon_1302_SkillTree3"
             }
         }
@@ -476,48 +476,48 @@ var _avatarrank_ = {
     "130201": {
         "Pre": {
             "Rank": 1,
-            "Name": "A Lacuna in Kingdom of Aesthetics",
-            "Desc": "Each stack of Apotheosis additionally increases CRIT DMG by  <b><color style='color:#f29e38'>4.0%</color></b> .",
+            "Name": "審美王国の欠陥",
+            "Desc": "「栄達」1層につき、さらに会心ダメージ+ <b><color style='color:#f29e38'>4.0%</color></b> 。",
             "Icon": "SkillIcon_1302_Rank1"
         }
     },
     "130202": {
         "Pre": {
             "Rank": 2,
-            "Name": "Agate's Humility",
-            "Desc": "If the number of enemies on the field equals to  <b><color style='color:#f29e38'>3.0</color></b>  or more when the Ultimate is used, ATK increases by  <b><color style='color:#f29e38'>40.0%</color></b>  for  <b><color style='color:#f29e38'>1.0</color></b>  turn(s).",
+            "Name": "メノウの謙遜",
+            "Desc": "必殺技を発動した時、フィールド上の敵が <b><color style='color:#f29e38'>3.0</color></b> 体以上の場合、攻撃力+ <b><color style='color:#f29e38'>40.0%</color></b> 、 <b><color style='color:#f29e38'>1.0</color></b> ターン継続。",
             "Icon": "SkillIcon_1302_Rank2"
         }
     },
     "130203": {
         "Pre": {
             "Rank": 3,
-            "Name": "Thorny Road's Glory",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .<br>Talent Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .",
+            "Name": "荊棘の道の栄光",
+            "Desc": "戦闘スキルのLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。天賦のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。",
             "Icon": "SkillIcon_1302_BP"
         }
     },
     "130204": {
         "Pre": {
             "Rank": 4,
-            "Name": "Trumpet's Dedication",
-            "Desc": "At the start of battle, gains  <b><color style='color:#f29e38'>2.0</color></b>  stack(s) of Apotheosis and increases the maximum stack limit of the Talent's effect by  <b><color style='color:#f29e38'>2.0</color></b> .",
+            "Name": "トランペットの奉献",
+            "Desc": "戦闘開始時、「栄達」を <b><color style='color:#f29e38'>2.0</color></b> 層獲得し、天賦の累積可能層数+ <b><color style='color:#f29e38'>2.0</color></b> 。",
             "Icon": "SkillIcon_1302_Rank4"
         }
     },
     "130205": {
         "Pre": {
             "Rank": 5,
-            "Name": "Snow, From Somewhere in Cosmos",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .<br>Basic ATK Lv. +1, up to a maximum of Lv.  <b><color style='color:#f29e38'>10</color></b> .",
+            "Name": "宇宙のどこかで降る雪",
+            "Desc": "必殺技のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。通常攻撃のLv.+1、最大Lv. <b><color style='color:#f29e38'>10</color></b> まで。",
             "Icon": "SkillIcon_1302_Ultra"
         }
     },
     "130206": {
         "Pre": {
             "Rank": 6,
-            "Name": "\"Your\" Resplendence",
-            "Desc": "When using Ultimate, ignores  <b><color style='color:#f29e38'>30.0%</color></b>  of enemy targets' DEF.",
+            "Name": "「貴女」の輝き",
+            "Desc": "必殺技を発動した時、敵の防御力を <b><color style='color:#f29e38'>30.0%</color></b> 無視する。",
             "Icon": "SkillIcon_1302_Rank6"
         }
     }

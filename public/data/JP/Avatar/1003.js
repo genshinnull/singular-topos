@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "100301": {
         "Pre": {
-            "Name": "Sawblade Tuning",
+            "Name": "武装調律",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Fire DMG equal to @ <b>#1[p]</b> # of Himeko's ATK to a single enemy.",
+            "Type": "通常攻撃",
+            "Tag": "単体攻撃",
+            "Desc": "指定した敵単体に姫子の攻撃力@ <b>#1[p]</b> #分の炎属性ダメージを与える。",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "100302": {
         "Pre": {
-            "Name": "Molten Detonation",
+            "Name": "溶核爆裂",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Blast",
-            "Desc": "Deals Fire DMG equal to @ <b>#1[p]</b> # of Himeko's ATK to a single enemy and Fire DMG equal to @ <b>#2[p]</b> # of Himeko's ATK to enemies adjacent to it.",
+            "Type": "戦闘スキル",
+            "Tag": "拡散攻撃",
+            "Desc": "指定した敵単体に姫子の攻撃力@ <b>#1[p]</b> #分の炎属性ダメージを与え、隣接する敵に姫子の攻撃力@ <b>#2[p]</b> #分の炎属性ダメージを与える。",
             "Params": [
                 [
                     1.0,
@@ -130,11 +130,11 @@ var _avatarskill_ = {
     },
     "100303": {
         "Pre": {
-            "Name": "Heavenly Flare",
+            "Name": "天墜の火",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "AoE",
-            "Desc": "Deals Fire DMG equal to @ <b>#1[p]</b> # of Himeko's ATK to all enemies. Himeko regenerates  <b>#2[f]</b>  extra Energy for each enemy defeated.",
+            "Type": "必殺技",
+            "Tag": "全体攻撃",
+            "Desc": "敵全体に姫子の攻撃力@ <b>#1[p]</b> #分の炎属性ダメージを与える。敵を1体倒すごとに、さらに姫子のEPを <b>#2[f]</b> 回復する。",
             "Params": [
                 [
                     1.38,
@@ -210,11 +210,11 @@ var _avatarskill_ = {
     },
     "100304": {
         "Pre": {
-            "Name": "Victory Rush",
+            "Name": "乗勝追撃",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "AoE",
-            "Desc": "When an enemy is inflicted with Weakness Break, Himeko gains 1 point of Charge (max  <b>#2[f]</b>  points).<br>If Himeko is fully Charged when an ally performs an attack, Himeko immediately performs 1 <u>follow-up attack</u> and deals Fire DMG equal to @ <b>#1[p]</b> # of her ATK to all enemies, consuming all Charge points.<br>At the start of the battle, Himeko gains 1 point of Charge.<br><br>@<b>Follow-Up Attack</b>#<br>Unleashes an extra attack on the target. This effect is triggered automatically when requirements are met.",
+            "Type": "天賦",
+            "Tag": "全体攻撃",
+            "Desc": "敵が弱点撃破された時、姫子はチャージを獲得する、最大で <b>#2[f]</b> 層まで。<br>味方が攻撃を行った後、姫子のチャージが最大に達した場合、チャージを全部消費して<u>追加攻撃</u>を1回発動し、敵全体に姫子の攻撃力@ <b>#1[p]</b> #分の炎属性ダメージを与える。<br>戦闘開始時にチャージを1層獲得。<br><br>@<b>追加攻撃</b>#<br>条件を満たした時に自動で発動し、さらにターゲットに攻撃を1回行う。",
             "Params": [
                 [
                     0.7,
@@ -289,11 +289,11 @@ var _avatarskill_ = {
     },
     "100306": {
         "Pre": {
-            "Name": "Attack",
+            "Name": "攻撃",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "敵を攻撃。戦闘に入った後、敵の対応する属性の靭性を削る。",
             "Params": [
                 []
             ],
@@ -310,11 +310,11 @@ var _avatarskill_ = {
     },
     "100307": {
         "Pre": {
-            "Name": "Incomplete Combustion",
+            "Name": "不完全燃焼",
             "MaxLevel": 1,
-            "Type": "Technique",
-            "Tag": "Impair",
-            "Desc": "After using Technique, creates a special dimension that lasts for  <b>#4[f]</b>  second(s). After entering battle with enemies in the special dimension, there is a  <b>#1[p]</b>  <u>base chance</u> to increase Fire DMG taken by enemies by  <b>#2[p]</b>  for  <b>#3[f]</b>  turn(s). Only 1 dimension created by allies can exist at the same time.",
+            "Type": "秘技",
+            "Tag": "妨害",
+            "Desc": "秘技を使用した後、 <b>#4[f]</b> 秒間継続する特殊領域を作り出す。特殊領域内にいる敵と戦闘に入った後、 <b>#1[p]</b> の<u>基礎確率</u>で敵の炎属性被ダメージ+ <b>#2[p]</b> 、 <b>#3[f]</b> ターン継続。味方が作り出した領域は1つまで存在できる。",
             "Params": [
                 [
                     1.0,
@@ -345,18 +345,18 @@ var _avatarskilltree_ = {
                 "StatusResistanceBase": 0.1
             },
             "Tree1": {
-                "Name": "Starfire",
-                "Desc": "After using an attack, there is a  <b><color style='color:#f29e38'>50.0%</color></b>  base chance to inflict Burn on enemies for  <b><color style='color:#f29e38'>2.0</color></b>  turn(s).<br>When afflicted with Burn, enemies take Fire DoT equal to  <b><color style='color:#f29e38'>30.0%</color></b>  of Himeko's ATK at the start of each turn.",
+                "Name": "星火",
+                "Desc": "攻撃を行った時、 <b><color style='color:#f29e38'>50.0%</color></b> の基礎確率で敵を燃焼状態にする、 <b><color style='color:#f29e38'>2.0</color></b> ターン継続。<br>燃焼状態の敵はターンが回ってくるたびに、姫子の攻撃力 <b><color style='color:#f29e38'>30.0%</color></b> 分の炎属性持続ダメージを受ける。",
                 "Icon": "SkillIcon_1003_SkillTree1"
             },
             "Tree2": {
-                "Name": "Magma",
-                "Desc": "Skill deals  <b><color style='color:#f29e38'>20.0%</color></b>  more DMG to enemies currently afflicted with Burn.",
+                "Name": "灼熱",
+                "Desc": "燃焼状態の敵に対する戦闘スキルの与ダメージ+ <b><color style='color:#f29e38'>20.0%</color></b> 。",
                 "Icon": "SkillIcon_1003_SkillTree2"
             },
             "Tree3": {
-                "Name": "Benchmark",
-                "Desc": "When current HP percentage is  <b><color style='color:#f29e38'>80.0%</color></b>  or higher, CRIT Rate increases by  <b><color style='color:#f29e38'>15.0%</color></b> .",
+                "Name": "道標",
+                "Desc": "残りHPが <b><color style='color:#f29e38'>80.0%</color></b> 以上の場合、会心率+ <b><color style='color:#f29e38'>15.0%</color></b> 。",
                 "Icon": "SkillIcon_1003_SkillTree3"
             }
         }
@@ -367,48 +367,48 @@ var _avatarrank_ = {
     "100301": {
         "Pre": {
             "Rank": 1,
-            "Name": "Childhood",
-            "Desc": "After \"Victory Rush\" is triggered, Himeko's SPD increases by  <b><color style='color:#f29e38'>20.0%</color></b>  for  <b><color style='color:#f29e38'>2.0</color></b>  turn(s).",
+            "Name": "子供時代",
+            "Desc": "「乗勝追撃」発動後、姫子の速度+ <b><color style='color:#f29e38'>20.0%</color></b> 、 <b><color style='color:#f29e38'>2.0</color></b> ターン継続。",
             "Icon": "SkillIcon_1003_Rank1"
         }
     },
     "100302": {
         "Pre": {
             "Rank": 2,
-            "Name": "Convergence",
-            "Desc": "Deals  <b><color style='color:#f29e38'>15.0%</color></b>  more DMG to enemies whose HP percentage is  <b><color style='color:#f29e38'>50.0%</color></b>  or less.",
+            "Name": "邂逅",
+            "Desc": "残りHPが <b><color style='color:#f29e38'>50.0%</color></b> 以下の敵に対して与ダメージ+ <b><color style='color:#f29e38'>15.0%</color></b> 。",
             "Icon": "SkillIcon_1003_Rank2"
         }
     },
     "100303": {
         "Pre": {
             "Rank": 3,
-            "Name": "Poised",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .<br>Basic ATK Lv. +1, up to a maximum of Lv.  <b><color style='color:#f29e38'>10</color></b> .",
+            "Name": "自我",
+            "Desc": "戦闘スキルのLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。通常攻撃のLv.+1、最大Lv. <b><color style='color:#f29e38'>10</color></b> まで。",
             "Icon": "SkillIcon_1003_BP"
         }
     },
     "100304": {
         "Pre": {
             "Rank": 4,
-            "Name": "Dedication",
-            "Desc": "When Himeko's Skill inflicts Weakness Break on an enemy, she gains  <b><color style='color:#f29e38'>1.0</color></b>  extra point(s) of Charge.",
+            "Name": "没頭",
+            "Desc": "戦闘スキルで敵を弱点撃破した時、姫子はさらにチャージを <b><color style='color:#f29e38'>1.0</color></b> 獲得する。",
             "Icon": "SkillIcon_1003_Rank4"
         }
     },
     "100305": {
         "Pre": {
             "Rank": 5,
-            "Name": "Aspiration",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .<br>Talent Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .",
+            "Name": "夢",
+            "Desc": "必殺技のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。天賦のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。",
             "Icon": "SkillIcon_1003_Ultra"
         }
     },
     "100306": {
         "Pre": {
             "Rank": 6,
-            "Name": "Trailblaze!",
-            "Desc": "Ultimate deals DMG 2 extra times, each of which deals Fire DMG equal to  <b><color style='color:#f29e38'>40.0%</color></b>  of the original DMG to a random enemy.",
+            "Name": "開拓！",
+            "Desc": "必殺技を発動した時、さらに2ヒットし、1ヒットごとにランダムな敵単体に本来のダメージ <b><color style='color:#f29e38'>40.0%</color></b> 分の炎属性ダメージを与える。",
             "Icon": "SkillIcon_1003_Rank6"
         }
     }

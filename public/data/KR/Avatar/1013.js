@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "101301": {
         "Pre": {
-            "Name": "What Are You Looking At?",
+            "Name": "看什么看",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Ice DMG equal to @<b>#1[p]</b># of Herta's ATK to a single enemy.",
+            "Type": "普攻",
+            "Tag": "单攻",
+            "Desc": "对指定敌方单体造成等同于黑塔@<b>#1[p]</b>#攻击力的冰属性伤害。",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "101302": {
         "Pre": {
-            "Name": "One-Time Offer",
+            "Name": "一锤子买卖",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "AoE",
-            "Desc": "Deals Ice DMG equal to @<b>#1[p]</b># of Herta's ATK to all enemies. If the enemy's HP percentage is <b>#2[p]</b> or higher, DMG dealt to this target increases by <b>#3[p]</b>.",
+            "Type": "战技",
+            "Tag": "群攻",
+            "Desc": "对敌方全体造成等同于黑塔@<b>#1[p]</b>#攻击力的冰属性伤害。若敌方目标当前生命值百分比大于等于<b>#2[p]</b>，则对该目标造成的伤害提高<b>#3[p]</b>。",
             "Params": [
                 [
                     0.5,
@@ -145,11 +145,11 @@ var _avatarskill_ = {
     },
     "101303": {
         "Pre": {
-            "Name": "It's Magic, I Added Some Magic",
+            "Name": "是魔法，我加了魔法",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "AoE",
-            "Desc": "Deals Ice DMG equal to @<b>#1[p]</b># of Herta's ATK to all enemies.",
+            "Type": "终结技",
+            "Tag": "群攻",
+            "Desc": "对敌方全体造成等同于黑塔@<b>#1[p]</b>#攻击力的冰属性伤害。",
             "Params": [
                 [
                     1.2
@@ -210,11 +210,11 @@ var _avatarskill_ = {
     },
     "101304": {
         "Pre": {
-            "Name": "Fine, I'll Do It Myself",
+            "Name": "还是我来吧",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "AoE",
-            "Desc": "When an ally's attack causes an enemy's HP percentage to fall to <b>#1[p]</b> or lower, Herta will launch a <u>follow-up attack</u>, dealing Ice DMG equal to @<b>#2[p]</b># of Herta's ATK to all enemies.<br><br>@<b>Follow-Up Attack</b>#<br>Unleashes an extra attack on the target. This effect is triggered automatically when requirements are met.",
+            "Type": "天赋",
+            "Tag": "群攻",
+            "Desc": "当任意我方目标的攻击使敌方目标的当前生命值百分比小于等于<b>#1[p]</b>时，黑塔发动<u>追加攻击</u>，对敌方全体造成等同于黑塔@<b>#2[p]</b>#攻击力的冰属性伤害。<br><br>@<b>追加攻击</b>#<br>满足条件时自动触发的效果，对目标施放1次额外的攻击。",
             "Params": [
                 [
                     0.5,
@@ -289,11 +289,11 @@ var _avatarskill_ = {
     },
     "101306": {
         "Pre": {
-            "Name": "Attack",
+            "Name": "攻击",
             "MaxLevel": 1,
-            "Type": "",
+            "Type": "dev_连携",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "攻击敌人，进入战斗后削弱敌方目标对应属性韧性。",
             "Params": [
                 []
             ],
@@ -310,11 +310,11 @@ var _avatarskill_ = {
     },
     "101307": {
         "Pre": {
-            "Name": "It Can Still Be Optimized",
+            "Name": "可以优化一下",
             "MaxLevel": 1,
-            "Type": "Technique",
-            "Tag": "Enhance",
-            "Desc": "After using her Technique, Herta's ATK increases by <b>#1[p]</b> for <b>#2[f]</b> turn(s) at the beginning of the next battle.",
+            "Type": "秘技",
+            "Tag": "强化",
+            "Desc": "使用秘技后，下一次战斗开始时黑塔攻击力提高<b>#1[p]</b>，持续<b>#2[f]</b>回合。",
             "Params": [
                 [
                     0.4,
@@ -343,18 +343,18 @@ var _avatarskilltree_ = {
                 "CriticalChanceBase": 0.067
             },
             "Tree1": {
-                "Name": "Efficiency",
-                "Desc": "When Skill is used, the DMG Boost effect on target enemies increases by an extra <b><color style='color:#f29e38'>25.0%</color></b>.",
+                "Name": "效率",
+                "Desc": "施放战技时，对目标造成的伤害提高效果额外再提高<b><color style='color:#f29e38'>25.0%</color></b>。",
                 "Icon": "SkillIcon_1013_SkillTree1"
             },
             "Tree2": {
-                "Name": "Puppet",
-                "Desc": "The chance to resist Crowd Control Debuffs increases by <b><color style='color:#f29e38'>35.0%</color></b>.",
+                "Name": "人偶",
+                "Desc": "抵抗控制类负面状态的概率提高<b><color style='color:#f29e38'>35.0%</color></b>。",
                 "Icon": "SkillIcon_1013_SkillTree2"
             },
             "Tree3": {
-                "Name": "Icing",
-                "Desc": "When Ultimate is used, deals <b><color style='color:#f29e38'>20.0%</color></b> more DMG to Frozen enemies.",
+                "Name": "冰结",
+                "Desc": "施放终结技时，对冻结状态下的敌人造成的伤害提高<b><color style='color:#f29e38'>20.0%</color></b>。",
                 "Icon": "SkillIcon_1013_SkillTree3"
             }
         }
@@ -365,48 +365,48 @@ var _avatarrank_ = {
     "101301": {
         "Pre": {
             "Rank": 1,
-            "Name": "Kick You When You're Down",
-            "Desc": "If the enemy's HP percentage is at <b><color style='color:#f29e38'>50.0%</color></b> or less, Herta's Basic ATK deals Additional Ice DMG equal to <b><color style='color:#f29e38'>40.0%</color></b> of Herta's ATK.",
+            "Name": "落井当下石",
+            "Desc": "施放普攻时，若指定敌方单体生命值百分比小于等于<b><color style='color:#f29e38'>50.0%</color></b>，则额外造成等同于黑塔<b><color style='color:#f29e38'>40.0%</color></b>攻击力的冰属性附加伤害。",
             "Icon": "SkillIcon_1013_Rank1"
         }
     },
     "101302": {
         "Pre": {
             "Rank": 2,
-            "Name": "Keep the Ball Rolling",
-            "Desc": "Every time Talent is triggered, this character's CRIT Rate increases by <b><color style='color:#f29e38'>3.0%</color></b>. This effect can stack up to <b><color style='color:#f29e38'>5.0</color></b> time(s).",
+            "Name": "得胜必追击",
+            "Desc": "天赋每触发1次，自身暴击率提高<b><color style='color:#f29e38'>3.0%</color></b>，该效果最多叠加<b><color style='color:#f29e38'>5.0</color></b>层。",
             "Icon": "SkillIcon_1013_Rank2"
         }
     },
     "101303": {
         "Pre": {
             "Rank": 3,
-            "Name": "That's the Kind of Girl I Am",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Name": "我就是这样女子",
+            "Desc": "战技等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级；普攻等级+1，最多不超过<b><color style='color:#f29e38'>10</color></b>级。",
             "Icon": "SkillIcon_1013_BP"
         }
     },
     "101304": {
         "Pre": {
             "Rank": 4,
-            "Name": "Hit Where It Hurts",
-            "Desc": "When Talent is triggered, DMG increases by <b><color style='color:#f29e38'>10.0%</color></b>.",
+            "Name": "打人要打脸",
+            "Desc": "触发天赋时造成的伤害提高<b><color style='color:#f29e38'>10.0%</color></b>。",
             "Icon": "SkillIcon_1013_Rank4"
         }
     },
     "101305": {
         "Pre": {
             "Rank": 5,
-            "Name": "Cuss Big or Cuss Nothing",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Name": "骂人不留口",
+            "Desc": "终结技等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级；天赋等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级。",
             "Icon": "SkillIcon_1013_Ultra"
         }
     },
     "101306": {
         "Pre": {
             "Rank": 6,
-            "Name": "No One Can Betray Me",
-            "Desc": "After using Ultimate, this character's ATK increases by <b><color style='color:#f29e38'>25.0%</color></b> for <b><color style='color:#f29e38'>1.0</color></b> turn(s).",
+            "Name": "世上没人能负我",
+            "Desc": "施放终结技后，攻击力提高<b><color style='color:#f29e38'>25.0%</color></b>，持续<b><color style='color:#f29e38'>1.0</color></b>回合。",
             "Icon": "SkillIcon_1013_Rank6"
         }
     }

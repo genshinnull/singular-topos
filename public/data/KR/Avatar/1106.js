@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "110601": {
         "Pre": {
-            "Name": "Frost Shot",
+            "Name": "冰点射击",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Ice DMG equal to @<b>#1[p]</b># of Pela's ATK to a single target enemy.",
+            "Type": "普攻",
+            "Tag": "单攻",
+            "Desc": "对指定敌方单体造成等同于佩拉@<b>#1[p]</b>#攻击力的冰属性伤害。",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "110602": {
         "Pre": {
-            "Name": "Frostbite",
+            "Name": "低温妨害",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Single Target",
-            "Desc": "Removes <b>#2[f]</b> <u>buff(s)</u> and deals Ice DMG equal to @<b>#1[p]</b># of Pela's ATK to a single target enemy.<br><br>@<b>Buff</b>#<br>Can buff combat ability for a period of time, which can be dispelled unless otherwise specified.",
+            "Type": "战技",
+            "Tag": "单攻",
+            "Desc": "解除指定敌方单体的<b>#2[f]</b>个<u>增益效果</u>，同时造成等同于佩拉@<b>#1[p]</b>#攻击力的冰属性伤害。<br><br>@<b>增益效果</b>#<br>对战斗有增益效果的所有持续状态，若无特殊说明则可以被解除。",
             "Params": [
                 [
                     1.05,
@@ -130,11 +130,11 @@ var _avatarskill_ = {
     },
     "110603": {
         "Pre": {
-            "Name": "Zone Suppression",
+            "Name": "领域压制",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "AoE",
-            "Desc": "Deals Ice DMG equal to @<b>#4[p]</b># of Pela's ATK to all enemies, with a <b>#1[p]</b> <u>base chance</u> to inflict Exposed on all enemies.<br>When Exposed, enemies' DEF is reduced by @<b>#2[p]</b># for <b>#3[f]</b> turn(s).",
+            "Type": "终结技",
+            "Tag": "群攻",
+            "Desc": "有<b>#1[p]</b>的<u>基础概率</u>使敌方每个单体目标陷入【通解】状态，同时对敌方全体造成等同于佩拉@<b>#4[p]</b>#攻击力的冰属性伤害。<br>【通解】状态下，敌方目标防御力降低@<b>#2[p]</b>#，持续<b>#3[f]</b>回合。",
             "Params": [
                 [
                     1.0,
@@ -240,11 +240,11 @@ var _avatarskill_ = {
     },
     "110604": {
         "Pre": {
-            "Name": "Data Collecting",
+            "Name": "数据采集",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "Support",
-            "Desc": "If the enemy is <u>debuffed</u> after Pela's attack, Pela will restore @<b>#1[f]</b># additional Energy. This effect can only be triggered 1 time per attack.<br><br>@<b>Debuff</b>#<br>Debuffs are negative status effects that render units weaker. Unless otherwise specified, debuffs can be dispelled.",
+            "Type": "天赋",
+            "Tag": "辅助",
+            "Desc": "施放攻击后若敌方目标处于<u>负面效果</u>状态，则佩拉额外恢复@<b>#1[f]</b>#点能量。该效果每次攻击只能触发1次。<br><br>@<b>负面效果</b>#<br>对战斗有负面效果的所有持续状态，若无特殊说明则可以被解除。",
             "Params": [
                 [
                     5.0
@@ -304,11 +304,11 @@ var _avatarskill_ = {
     },
     "110606": {
         "Pre": {
-            "Name": "Attack",
+            "Name": "攻击",
             "MaxLevel": 1,
-            "Type": "",
+            "Type": "dev_连携",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "攻击敌人，进入战斗后削弱敌方目标对应属性韧性。",
             "Params": [
                 []
             ],
@@ -325,11 +325,11 @@ var _avatarskill_ = {
     },
     "110607": {
         "Pre": {
-            "Name": "Preemptive Strike",
+            "Name": "先发制人",
             "MaxLevel": 1,
-            "Type": "Technique",
+            "Type": "秘技",
             "Tag": "",
-            "Desc": "Immediately attacks the enemy. Upon entering battle, Pela deals Ice DMG equal to <b>#4[p]</b> of her ATK to a random enemy, with a <b>#1[p]</b> <u>base chance</u> of lowering the DEF of all enemies by <b>#2[p]</b> for <b>#3[f]</b> turn(s).",
+            "Desc": "立即攻击敌人，进入战斗后对敌方随机单体造成等同于佩拉<b>#4[p]</b>攻击力的冰属性伤害，同时有<b>#1[p]</b>的<u>基础概率</u>使敌方每个单体目标防御力降低<b>#2[p]</b>，持续<b>#3[f]</b>回合。",
             "Params": [
                 [
                     1.0,
@@ -360,18 +360,18 @@ var _avatarskilltree_ = {
                 "StatusProbabilityBase": 0.1
             },
             "Tree1": {
-                "Name": "Bash",
-                "Desc": "Deals <b><color style='color:#f29e38'>20.0%</color></b> more DMG to debuffed enemies.",
+                "Name": "痛击",
+                "Desc": "对处于负面效果的敌方目标造成的伤害提高<b><color style='color:#f29e38'>20.0%</color></b>。",
                 "Icon": "SkillIcon_1106_SkillTree1"
             },
             "Tree2": {
-                "Name": "The Secret Strategy",
-                "Desc": "When Pela is on the battlefield, all allies' Effect Hit Rate increases by <b><color style='color:#f29e38'>10.0%</color></b>.",
+                "Name": "秘策",
+                "Desc": "佩拉在场时，我方全体的效果命中提高<b><color style='color:#f29e38'>10.0%</color></b>。",
                 "Icon": "SkillIcon_1106_SkillTree2"
             },
             "Tree3": {
-                "Name": "Wipe Out",
-                "Desc": "Using Skill to remove buff(s) increases the DMG of the next attack by <b><color style='color:#f29e38'>20.0%</color></b>.",
+                "Name": "追歼",
+                "Desc": "施放战技解除增益效果时，下一次攻击造成的伤害提高<b><color style='color:#f29e38'>20.0%</color></b>。",
                 "Icon": "SkillIcon_1106_SkillTree3"
             }
         }
@@ -382,48 +382,48 @@ var _avatarrank_ = {
     "110601": {
         "Pre": {
             "Rank": 1,
-            "Name": "Victory Report",
-            "Desc": "When an enemy is defeated, Pela regenerates <b><color style='color:#f29e38'>5.0</color></b> Energy.",
+            "Name": "胜利反馈",
+            "Desc": "敌方目标被消灭时，佩拉恢复<b><color style='color:#f29e38'>5.0</color></b>点能量。",
             "Icon": "SkillIcon_1106_Rank1"
         }
     },
     "110602": {
         "Pre": {
             "Rank": 2,
-            "Name": "Adamant Charge",
-            "Desc": "Using Skill to remove buff(s) increases SPD by <b><color style='color:#f29e38'>10.0%</color></b> for <b><color style='color:#f29e38'>2.0</color></b> turn(s).",
+            "Name": "疾进不止",
+            "Desc": "施放战技解除增益效果时，速度提高<b><color style='color:#f29e38'>10.0%</color></b>，持续<b><color style='color:#f29e38'>2.0</color></b>回合。",
             "Icon": "SkillIcon_1106_Rank2"
         }
     },
     "110603": {
         "Pre": {
             "Rank": 3,
-            "Name": "Suppressive Force",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Name": "压制升级",
+            "Desc": "战技等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级；普攻等级+1，最多不超过<b><color style='color:#f29e38'>10</color></b>级。",
             "Icon": "SkillIcon_1106_BP"
         }
     },
     "110604": {
         "Pre": {
             "Rank": 4,
-            "Name": "Full Analysis",
-            "Desc": "When Skill is used, there is a <b><color style='color:#f29e38'>100.0%</color></b> base chance to reduce the target enemy's Ice RES by <b><color style='color:#f29e38'>12.0%</color></b> for <b><color style='color:#f29e38'>2.0</color></b> turn(s).",
+            "Name": "完全剖析",
+            "Desc": "施放战技时，有<b><color style='color:#f29e38'>100.0%</color></b>的基础概率使敌方目标冰属性抗性降低<b><color style='color:#f29e38'>12.0%</color></b>，持续<b><color style='color:#f29e38'>2.0</color></b>回合。",
             "Icon": "SkillIcon_1106_Rank4"
         }
     },
     "110605": {
         "Pre": {
             "Rank": 5,
-            "Name": "Absolute Jeopardy",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Name": "零度妨害",
+            "Desc": "终结技等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级；天赋等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级。",
             "Icon": "SkillIcon_1106_Ultra"
         }
     },
     "110606": {
         "Pre": {
             "Rank": 6,
-            "Name": "Feeble Pursuit",
-            "Desc": "When Pela attacks a debuffed enemy, she deals Additional Ice DMG equal to <b><color style='color:#f29e38'>40.0%</color></b> of Pela's ATK to the enemy.",
+            "Name": "疲弱追击",
+            "Desc": "施放攻击后，若敌方目标处于负面效果，则对其造成等同于佩拉<b><color style='color:#f29e38'>40.0%</color></b>攻击力的冰属性附加伤害。",
             "Icon": "SkillIcon_1106_Rank6"
         }
     }

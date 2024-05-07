@@ -1,15 +1,15 @@
 // Auto Generated
 
 var _weapondesc_ = {
-    "21018": "<i>\"Why couldn't Hook do a spinning dance move, just like how Clara does?\"</i><br>She clenched her tiny fists and pouted her cute lips, her chubby little face looking redder than ever under her signature felt hat.<br><i>\"Please, Mr. Svarog, can you please help Hook with this?\"</i><br>Without saying any words, Mr. Svarog began to hold out his robotic arm.<br><br><i>\"I'm g—gonna be sick!!! Put me down now! Please!\"</i>"
+    "21018": "<i>「为什么虎克不能像克拉拉一样跳舞转圈圈呢…」</i><br>她握紧拳头，嘟囔起嘴，圆乎乎的面颊被毛毡帽烘得红润。<br><i>「史瓦罗先生，可以帮帮虎克么？」</i><br>不苟言笑的大机器人，一言不发地伸出机械手。<br><br><i>「要、要转晕啦！！可恶…快放我下来！」</i>"
 }
 
 var _weaponskill_ = {
     "21018": {
         "Live": {
-            "Name": "Cannot Stop It!",
+            "Name": "停不下来啦！",
             "Desc": [
-                "When the wearer uses their Ultimate, all allies' actions are Advanced Forward by <color style='color:#f29e38;'>16.0%</color> / <color style='color:#f29e38;'>18.0%</color> / <color style='color:#f29e38;'>20.0%</color> / <color style='color:#f29e38;'>22.0%</color> / <color style='color:#f29e38;'>24.0%</color> ."
+                "当装备者施放终结技后，我方全体行动提前 <color style='color:#f29e38;'>16.0%</color> / <color style='color:#f29e38;'>18.0%</color> / <color style='color:#f29e38;'>20.0%</color> / <color style='color:#f29e38;'>22.0%</color> / <color style='color:#f29e38;'>24.0%</color> 。"
             ]
         }
     }

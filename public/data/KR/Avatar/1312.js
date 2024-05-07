@@ -48,11 +48,11 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1312_Normal"
         },
         "Live": {
-            "Name": "E—Excuse Me, Please!",
+            "Name": "请…请让一下！",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Ice DMG equal to @<b>#1[p]</b># of Misha's ATK to a single target enemy.",
+            "Type": "普攻",
+            "Tag": "单攻",
+            "Desc": "对指定敌方单体造成等同于米沙@<b>#1[p]</b>#攻击力的冰属性伤害。",
             "Params": [
                 [
                     0.5
@@ -188,11 +188,11 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1312_BP"
         },
         "Live": {
-            "Name": "R—Room Service!",
+            "Name": "客…客房服务！",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Blast",
-            "Desc": "Increases the Hits Per Action for Misha's next Ultimate by <b>#3[f]</b> hit(s). Deals Ice DMG equal to @<b>#1[p]</b># of Misha's ATK to a single target enemy, and Ice DMG equal to @<b>#2[p]</b># of Misha's ATK to adjacent targets.",
+            "Type": "战技",
+            "Tag": "扩散",
+            "Desc": "增加<b>#3[f]</b>段米沙下一次终结技的攻击段数。对指定敌方单体造成等同于米沙@<b>#1[p]</b>#攻击力的冰属性伤害，并对其相邻目标造成等同于米沙@<b>#2[p]</b>#攻击力的冰属性伤害。",
             "Params": [
                 [
                     1.0,
@@ -407,11 +407,11 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1312_Ultra"
         },
         "Live": {
-            "Name": "G—Gonna Be Late!",
+            "Name": "要…要迟到了！",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "Bounce",
-            "Desc": "Has <b>#1[f]</b> Hits Per Action by default. First, uses 1 hit to deal Ice DMG equal to @<b>#2[p]</b># of Misha's ATK to a single target enemy. Then, the rest of the hits each deals Ice DMG equal to @<b>#2[p]</b># of Misha's ATK to a single random enemy. Just before each hit lands, there is a @<b>#3[p]</b># <u>base chance</u> to Freeze the target, lasting for 1 turn.<br>While Frozen, enemy targets cannot take any actions, and at the start of their turn, they receive <u>Additional Ice DMG</u> equal to @<b>#4[p]</b># of Misha's ATK.<br>This Ultimate can possess up to <b>#5[f]</b> Hits Per Action. After the Ultimate is used, its Hits Per Action will be reset to the default level.<br><br>@<b>Additional DMG</b>#<br>Causes the target being hit to take extra DMG, which is not considered an attack.",
+            "Type": "终结技",
+            "Tag": "弹射",
+            "Desc": "初始拥有<b>#1[f]</b>段攻击段数。首先施放1段攻击对指定敌方单体造成等同于米沙@<b>#2[p]</b>#攻击力的冰属性伤害，其余每段攻击对敌方随机单体造成等同于米沙@<b>#2[p]</b>#攻击力的冰属性伤害。每段攻击前有@<b>#3[p]</b>#的<u>基础概率</u>使目标陷入冻结状态，持续1回合。<br>冻结状态下，敌方目标不能行动，同时每回合开始时受到等同于米沙@<b>#4[p]</b>#攻击力的冰属性<u>附加伤害</u>。<br>终结技最多累计<b>#5[f]</b>段攻击段数，施放终结技后攻击段数恢复至初始状态。<br><br>@<b>附加伤害</b>#<br>使受击者额外受到1次伤害，本次伤害不视为造成了1次攻击。",
             "Params": [
                 [
                     3.0,
@@ -609,11 +609,11 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1312_Passive"
         },
         "Live": {
-            "Name": "Horological Escapement",
+            "Name": "擒纵机构",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "Enhance",
-            "Desc": "For every 1 Skill Point allies consume, Misha's next Ultimate delivers <b>#2[f]</b> more Hit(s) Per Action, and Misha regenerates @<b>#1[f]</b># Energy.",
+            "Type": "天赋",
+            "Tag": "强化",
+            "Desc": "我方全体每消耗1个战技点，增加<b>#2[f]</b>段米沙下一次终结技的攻击段数，同时米沙恢复@<b>#1[f]</b>#点能量。",
             "Params": [
                 [
                     1.0,
@@ -707,11 +707,11 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1312_Normal"
         },
         "Live": {
-            "Name": "Attack",
+            "Name": "攻击",
             "MaxLevel": 1,
-            "Type": "",
+            "Type": "dev_连携",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "攻击敌人，进入战斗后削弱敌方目标对应属性韧性。",
             "Params": [
                 []
             ],
@@ -750,11 +750,11 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1312_Maze"
         },
         "Live": {
-            "Name": "Wait, You Are So Beautiful!",
+            "Name": "停一停吧，你真美丽！",
             "MaxLevel": 1,
-            "Type": "Technique",
-            "Tag": "Impair",
-            "Desc": "After using the Technique, creates a special dimension that lasts for <b>#1[f]</b> seconds. Enemies caught in the special dimension are inflicted with Dream Prison and stop all their actions. Upon entering battle against enemies afflicted with Dream Prison, increases the Hits Per Action for Misha's next Ultimate by <b>#2[f]</b> hit(s). Only 1 dimension created by allies can exist at the same time.",
+            "Type": "秘技",
+            "Tag": "妨害",
+            "Desc": "使用秘技后，制造1片持续<b>#1[f]</b>秒的特殊领域。处于特殊领域内的敌人陷入【梦境监牢】状态。【梦境监牢】状态下的敌人会停止所有行动。与处于【梦境监牢】状态下的敌人进入战斗后，增加<b>#2[f]</b>段米沙下一次终结技的攻击段数。我方制造的领域效果最多存在1个。",
             "Params": [
                 [
                     15.0,
@@ -805,18 +805,18 @@ var _avatarskilltree_ = {
                 "CriticalChanceBase": 0.067
             },
             "Tree1": {
-                "Name": "Release",
-                "Desc": "Before the Ultimate's first hit lands, increases the base chance of Freezing the target by <b><color style='color:#f29e38'>80.0%</color></b>.",
+                "Name": "释放",
+                "Desc": "终结技首段攻击前，使目标陷入冻结状态的基础概率提高<b><color style='color:#f29e38'>80.0%</color></b>。",
                 "Icon": "SkillIcon_1312_SkillTree1"
             },
             "Tree2": {
-                "Name": "Interlock",
-                "Desc": "When using the Ultimate, increases the Effect Hit Rate by <b><color style='color:#f29e38'>60.0%</color></b>, lasting until the end of the current Ultimate's action.",
+                "Name": "锁接",
+                "Desc": "施放终结技时，效果命中提高<b><color style='color:#f29e38'>60.0%</color></b>，持续至本次终结技行动结束。",
                 "Icon": "SkillIcon_1312_SkillTree2"
             },
             "Tree3": {
-                "Name": "Transmission",
-                "Desc": "When dealing DMG to Frozen enemies, increases CRIT DMG by <b><color style='color:#f29e38'>30.0%</color></b>.",
+                "Name": "传冲",
+                "Desc": "对陷入冻结状态的敌方目标造成伤害时，暴击伤害提升<b><color style='color:#f29e38'>30.0%</color></b>。",
                 "Icon": "SkillIcon_1312_SkillTree3"
             }
         }
@@ -833,8 +833,8 @@ var _avatarrank_ = {
         },
         "Live": {
             "Rank": 1,
-            "Name": "Whimsicality of Fancy",
-            "Desc": "When using the Ultimate, for every enemy on the field, additionally increases the Hits Per Action for the current Ultimate by <b><color style='color:#f29e38'>1.0</color></b> hit(s), up to a maximum increase of <b><color style='color:#f29e38'>5.0</color></b> hit(s).",
+            "Name": "飘忽的幻影",
+            "Desc": "施放终结技时，场上每有1个敌方目标，本次终结技的攻击段数额外增加<b><color style='color:#f29e38'>1.0</color></b>段，最多额外增加<b><color style='color:#f29e38'>5.0</color></b>段。",
             "Icon": "SkillIcon_1312_Rank1"
         }
     },
@@ -847,8 +847,8 @@ var _avatarrank_ = {
         },
         "Live": {
             "Rank": 2,
-            "Name": "Yearning of Youth",
-            "Desc": "Before each hit of the Ultimate lands, there is a <b><color style='color:#f29e38'>24.0%</color></b> base chance of reducing the target's DEF by <b><color style='color:#f29e38'>16.0%</color></b> for <b><color style='color:#f29e38'>3.0</color></b> turn(s).",
+            "Name": "青春的怅望",
+            "Desc": "终结技每段攻击前，有<b><color style='color:#f29e38'>24.0%</color></b>的基础概率使目标防御力降低<b><color style='color:#f29e38'>16.0%</color></b>，持续<b><color style='color:#f29e38'>3.0</color></b>回合。",
             "Icon": "SkillIcon_1312_Rank2"
         }
     },
@@ -861,8 +861,8 @@ var _avatarrank_ = {
         },
         "Live": {
             "Rank": 3,
-            "Name": "Vestige of Happiness",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Name": "欢乐年光的影子",
+            "Desc": "终结技等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级，普攻等级+1，最多不超过<b><color style='color:#f29e38'>10</color></b>级。",
             "Icon": "SkillIcon_1312_Ultra"
         }
     },
@@ -875,8 +875,8 @@ var _avatarrank_ = {
         },
         "Live": {
             "Rank": 4,
-            "Name": "Visage of Kinship",
-            "Desc": "Increases the DMG multiplier for each hit of the Ultimate by <b><color style='color:#f29e38'>6.0%</color></b>.",
+            "Name": "亲挚的音容",
+            "Desc": "终结技每段攻击的伤害倍率提高<b><color style='color:#f29e38'>6.0%</color></b>。",
             "Icon": "SkillIcon_1312_Rank4"
         }
     },
@@ -889,8 +889,8 @@ var _avatarrank_ = {
         },
         "Live": {
             "Rank": 5,
-            "Name": "Genesis of First Love",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Name": "最初的爱与友谊",
+            "Desc": "战技等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级，天赋等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级。",
             "Icon": "SkillIcon_1312_BP"
         }
     },
@@ -903,8 +903,8 @@ var _avatarrank_ = {
         },
         "Live": {
             "Rank": 6,
-            "Name": "Estrangement of Dream",
-            "Desc": "When using the Ultimate, increases own DMG by <b><color style='color:#f29e38'>30.0%</color></b>, lasting until the end of the turn. In addition, the next time the Skill is used, recovers <b><color style='color:#f29e38'>1.0</color></b> Skill Point(s) for the team.",
+            "Name": "久已生疏的憧憬",
+            "Desc": "施放终结技时，使自身造成的伤害提高<b><color style='color:#f29e38'>30.0%</color></b>，持续至自身回合结束，且下一次施放战技后为我方恢复<b><color style='color:#f29e38'>1.0</color></b>个战技点。",
             "Icon": "SkillIcon_1312_Rank6"
         }
     }

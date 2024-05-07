@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "110801": {
         "Pre": {
-            "Name": "Dazzling Blades",
+            "Name": "眩い刃紋",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Wind DMG equal to @ <b>#1[p]</b> # of Sampo's ATK to a single enemy.",
+            "Type": "通常攻撃",
+            "Tag": "単体攻撃",
+            "Desc": "指定した敵単体にサンポの攻撃力@ <b>#1[p]</b> #分の風属性ダメージを与える。",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "110802": {
         "Pre": {
-            "Name": "Ricochet Love",
+            "Name": "反復横跳びの愛",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Bounce",
-            "Desc": "Deals Wind DMG equal to @ <b>#2[p]</b> # of Sampo's ATK to a single enemy, and further deals DMG for  <b>#1[f]</b>  extra time(s), with each time dealing Wind DMG equal to @ <b>#2[p]</b> # of Sampo's ATK to a random enemy.",
+            "Type": "戦闘スキル",
+            "Tag": "バウンド",
+            "Desc": "指定した敵単体にサンポの攻撃力@ <b>#2[p]</b> #分の風属性ダメージを与え、さらに <b>#1[f]</b> ヒットする。1ヒットごとにランダムな敵単体にサンポの攻撃力@ <b>#2[p]</b> #分の風属性ダメージを与える。",
             "Params": [
                 [
                     4.0,
@@ -130,11 +130,11 @@ var _avatarskill_ = {
     },
     "110803": {
         "Pre": {
-            "Name": "Surprise Present",
+            "Name": "サプライズボックス",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "AoE",
-            "Desc": "Deals Wind DMG equal to @ <b>#1[p]</b> # of Sampo's ATK to all enemies, with a  <b>#4[p]</b>  <u>base chance</u> to increase the targets' DoT taken by @ <b>#2[p]</b> # for  <b>#3[f]</b>  turn(s).",
+            "Type": "必殺技",
+            "Tag": "全体攻撃",
+            "Desc": "敵全体にサンポの攻撃力@ <b>#1[p]</b> #分の風属性ダメージを与え、 <b>#4[p]</b> の<u>基礎確率</u>で攻撃を受けた敵の持続被ダメージ+@ <b>#2[p]</b> #、 <b>#3[f]</b> ターン継続。",
             "Params": [
                 [
                     0.96,
@@ -240,11 +240,11 @@ var _avatarskill_ = {
     },
     "110804": {
         "Pre": {
-            "Name": "Windtorn Dagger",
+            "Name": "風を切り裂く匕首",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "Enhance",
-            "Desc": "Sampo's attacks have a  <b>#1[p]</b>  <u>base chance</u> to inflict Wind Shear for  <b>#3[f]</b>  turn(s).<br>Enemies inflicted with Wind Shear will take Wind DoT equal to @ <b>#2[p]</b> # of Sampo's ATK at the beginning of each turn. Wind Shear can stack up to  <b>#4[f]</b>  time(s).",
+            "Type": "天賦",
+            "Tag": "強化",
+            "Desc": "サンポの攻撃が敵に命中した後、 <b>#1[p]</b> の<u>基礎確率</u>で敵を風化状態にする、 <b>#3[f]</b> ターン継続。<br>風化状態の敵はターンが回ってくるたびに、サンポの攻撃力@ <b>#2[p]</b> #分の風属性持続ダメージを受ける。風化状態は最大で <b>#4[f]</b> 層累積できる。",
             "Params": [
                 [
                     0.65,
@@ -349,11 +349,11 @@ var _avatarskill_ = {
     },
     "110806": {
         "Pre": {
-            "Name": "Attack",
+            "Name": "攻撃",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "敵を攻撃。戦闘に入った後、敵の対応する属性の靭性を削る。",
             "Params": [
                 []
             ],
@@ -370,11 +370,11 @@ var _avatarskill_ = {
     },
     "110807": {
         "Pre": {
-            "Name": "Shining Bright",
+            "Name": "一番の輝きをあなたへ",
             "MaxLevel": 1,
-            "Type": "Technique",
-            "Tag": "Impair",
-            "Desc": "After Sampo uses his Technique, enemies in a set area are inflicted with Blind for  <b>#1[f]</b>  second(s). Blinded enemies cannot detect your team.<br>When initiating combat against a Blinded enemy, there is a  <b>#2[p]</b>  <u>fixed chance</u> to delay all enemies' action by  <b>#3[p]</b> .",
+            "Type": "秘技",
+            "Tag": "妨害",
+            "Desc": "秘技を使用した後、一定区域内の敵を <b>#1[f]</b> 秒間のブラインド状態にする。ブラインド状態の敵は味方を発見できない。<br>ブラインド状態の敵を先制攻撃して戦闘に入った時、 <b>#2[p]</b> の<u>固定確率</u>で、敵単体それぞれの行動順を <b>#3[p]</b> 遅延させる。",
             "Params": [
                 [
                     10.0,
@@ -404,18 +404,18 @@ var _avatarskilltree_ = {
                 "StatusResistanceBase": 0.1
             },
             "Tree2": {
-                "Name": "Defensive Position",
-                "Desc": "Using Ultimate additionally regenerates  <b><color style='color:#f29e38'>10.0</color></b>  Energy.",
+                "Name": "予備プラン",
+                "Desc": "必殺技を発動した時、さらにEPを <b><color style='color:#f29e38'>10.0</color></b> 回復する。",
                 "Icon": "SkillIcon_1108_SkillTree2"
             },
             "Tree3": {
-                "Name": "Spice Up",
-                "Desc": "Enemies with Wind Shear effect deal  <b><color style='color:#f29e38'>15.0%</color></b>  less DMG to Sampo.",
+                "Name": "火に油",
+                "Desc": "風化状態の敵に対する、サンポの被ダメージ- <b><color style='color:#f29e38'>15.0%</color></b> 。",
                 "Icon": "SkillIcon_1108_SkillTree3"
             },
             "Tree1": {
-                "Name": "Trap",
-                "Desc": "Extends the duration of Wind Shear caused by Talent by  <b><color style='color:#f29e38'>1.0</color></b>  turn(s).",
+                "Name": "ワナ",
+                "Desc": "天賦による敵の風化状態の継続時間+ <b><color style='color:#f29e38'>1.0</color></b> ターン。",
                 "Icon": "SkillIcon_1108_SkillTree1"
             }
         }
@@ -426,48 +426,48 @@ var _avatarrank_ = {
     "110801": {
         "Pre": {
             "Rank": 1,
-            "Name": "Rising Love",
-            "Desc": "When using Skill, deals DMG for  <b><color style='color:#f29e38'>1.0</color></b>  extra time(s) to a random enemy.",
+            "Name": "値上げする愛",
+            "Desc": "戦闘スキルを発動した時、さらにランダムな敵単体にダメージを <b><color style='color:#f29e38'>1.0</color></b> 回与える。",
             "Icon": "SkillIcon_1108_Rank1"
         }
     },
     "110802": {
         "Pre": {
             "Rank": 2,
-            "Name": "Infectious Enthusiasm",
-            "Desc": "Defeating an enemy with Wind Shear has a  <b><color style='color:#f29e38'>100.0%</color></b>  base chance to inflict all enemies with  <b><color style='color:#f29e38'>1.0</color></b>  stack(s) of Wind Shear, equivalent to the Talent's Wind Shear.",
+            "Name": "熱情はうつる",
+            "Desc": "風化状態の敵が倒された時、 <b><color style='color:#f29e38'>100.0%</color></b> の基礎確率で敵全体に、天賦と同じ風化状態を <b><color style='color:#f29e38'>1.0</color></b> 層付与する。",
             "Icon": "SkillIcon_1108_Rank2"
         }
     },
     "110803": {
         "Pre": {
             "Rank": 3,
-            "Name": "Big Money!",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .<br>Basic ATK Lv. +1, up to a maximum of Lv.  <b><color style='color:#f29e38'>10</color></b> .",
+            "Name": "大儲け！",
+            "Desc": "戦闘スキルのLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。通常攻撃のLv.+1、最大Lv. <b><color style='color:#f29e38'>10</color></b> まで。",
             "Icon": "SkillIcon_1108_BP"
         }
     },
     "110804": {
         "Pre": {
             "Rank": 4,
-            "Name": "The Deeper the Love, the Stronger the Hate",
-            "Desc": "When Skill hits an enemy with  <b><color style='color:#f29e38'>5.0</color></b>  or more stack(s) of Wind Shear, the enemy immediately takes  <b><color style='color:#f29e38'>8.0%</color></b>  of current Wind Shear DMG.",
+            "Name": "愛する程恨む",
+            "Desc": "戦闘スキルが風化状態 <b><color style='color:#f29e38'>5.0</color></b> 層以上の敵に命中した時、その敵が受けている風化状態が本来のダメージ <b><color style='color:#f29e38'>8.0%</color></b> 分のダメージを発生する。",
             "Icon": "SkillIcon_1108_Rank4"
         }
     },
     "110805": {
         "Pre": {
             "Rank": 5,
-            "Name": "Huuuuge Money!",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .<br>Talent Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .",
+            "Name": "超大儲け！",
+            "Desc": "必殺技のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。天賦のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。",
             "Icon": "SkillIcon_1108_Ultra"
         }
     },
     "110806": {
         "Pre": {
             "Rank": 6,
-            "Name": "Increased Spending",
-            "Desc": "Talent's Wind Shear DMG multiplier increases by  <b><color style='color:#f29e38'>15.0%</color></b> .",
+            "Name": "消費のアップグレード",
+            "Desc": "天賦が付与した風化状態のダメージ倍率+ <b><color style='color:#f29e38'>15.0%</color></b> 。",
             "Icon": "SkillIcon_1108_Rank6"
         }
     }

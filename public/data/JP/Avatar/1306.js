@@ -48,11 +48,11 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1306_Normal"
         },
         "Live": {
-            "Name": "Monodrama",
+            "Name": "独り芝居",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Quantum DMG equal to @ <b>#1[p]</b> # of Sparkle's ATK to a single target enemy.",
+            "Type": "通常攻撃",
+            "Tag": "単体攻撃",
+            "Desc": "指定した敵単体に花火の攻撃力@ <b>#1[p]</b> #分の量子属性ダメージを与える。",
             "Params": [
                 [
                     0.5
@@ -203,11 +203,11 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1306_BP"
         },
         "Live": {
-            "Name": "Dreamdiver",
+            "Name": "夢を泳ぐ魚",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Support",
-            "Desc": "Increases the CRIT DMG of a single target ally by @ <b>#1[p]</b> # of Sparkle's CRIT DMG plus @ <b>#2[p]</b> #, lasting for  <b>#3[f]</b>  turn(s). And at the same time, Advances Forward this ally's action by  <b>#4[p]</b> .<br>When Sparkle uses this ability on herself, the Action Advance effect will not trigger.",
+            "Type": "戦闘スキル",
+            "Tag": "サポート",
+            "Desc": "指定した味方単体の会心ダメージを、花火の会心ダメージ@ <b>#1[p]</b> #+@ <b>#2[p]</b> #分アップする、 <b>#3[f]</b> ターン継続。その味方の行動順を <b>#4[p]</b> 早める。<br>自身に対してこのスキルを発動した時、行動順を早める効果は発動しない。",
             "Params": [
                 [
                     0.12,
@@ -422,11 +422,11 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1306_Ultra"
         },
         "Live": {
-            "Name": "The Hero with a Thousand Faces",
+            "Name": "一人千役",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "Support",
-            "Desc": "Recovers  <b>#2[f]</b>  Skill Points for the team and grants all allies Cipher. For allies with Cipher, each stack of the DMG Boost effect provided by Sparkle's Talent additionally increases by @ <b>#3[p]</b> #, lasting for  <b>#4[f]</b>  turns.",
+            "Type": "必殺技",
+            "Tag": "サポート",
+            "Desc": "SPを <b>#2[f]</b> 回復し、味方全体に「奇怪な謎」を付与する。「奇怪な謎」が付与されている味方は、花火の天賦の与ダメージアップ効果がさらに各層@ <b>#3[p]</b> #アップする、 <b>#4[f]</b> ターン継続。",
             "Params": [
                 [
                     2.0,
@@ -639,11 +639,11 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1306_Passive"
         },
         "Live": {
-            "Name": "Red Herring",
+            "Name": "叙述トリック",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "Support",
-            "Desc": "While Sparkle is on the battlefield, additionally increases the max number of Skill Points by  <b>#3[f]</b> . Whenever an ally consumes 1 Skill Point, all allies' DMG dealt increases by @ <b>#2[p]</b> #. This effect lasts for  <b>#1[f]</b>  turn(s) and can stack up to  <b>#4[f]</b>  time(s).",
+            "Type": "天賦",
+            "Tag": "サポート",
+            "Desc": "花火がフィールド上にいる時、最大SP+ <b>#3[f]</b> 。味方がSPを1消費するたびに、味方全体の与ダメージ+@ <b>#2[p]</b> #、 <b>#1[f]</b> ターン継続、最大で <b>#4[f]</b> 層累積できる。",
             "Params": [
                 [
                     2.0,
@@ -767,11 +767,11 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1306_Normal"
         },
         "Live": {
-            "Name": "Attack",
+            "Name": "攻撃",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "敵を攻撃。戦闘に入った後、敵の対応する属性の靭性を削る。",
             "Params": [
                 []
             ],
@@ -810,11 +810,11 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1306_Maze"
         },
         "Live": {
-            "Name": "Unreliable Narrator",
+            "Name": "信用できない語り手",
             "MaxLevel": 1,
-            "Type": "Technique",
-            "Tag": "Support",
-            "Desc": "Using the Technique grants all allies Misdirect for  <b>#2[f]</b>  seconds. Characters with Misdirect will not be detected by enemies, and entering battle in the Misdirect state recovers  <b>#1[f]</b>  Skill Point(s) for the team.",
+            "Type": "秘技",
+            "Tag": "サポート",
+            "Desc": "秘技を使用した後、味方全体は <b>#2[f]</b> 秒の「ミスリード」状態になる。「ミスリード」状態になると敵に発見されなくなり、敵を先制攻撃して戦闘に入る時、SPを <b>#1[f]</b> 回復する。",
             "Params": [
                 [
                     3.0,
@@ -865,18 +865,18 @@ var _avatarskilltree_ = {
                 "StatusResistanceBase": 0.1
             },
             "Tree1": {
-                "Name": "Almanac",
-                "Desc": "When using Basic ATK, additionally regenerates  <b><color style='color:#f29e38'>10.0</color></b>  Energy.",
+                "Name": "歳時記",
+                "Desc": "通常攻撃を行う時、EPを <b><color style='color:#f29e38'>10.0</color></b> 回復する。",
                 "Icon": "SkillIcon_1306_SkillTree1"
             },
             "Tree2": {
-                "Name": "Artificial Flower",
-                "Desc": "The CRIT DMG Boost effect provided by the Skill will be extended until the start of the target's next turn.",
+                "Name": "人造の花",
+                "Desc": "戦闘スキルの会心ダメージアップ効果の継続時間が、ターゲットの次のターンが回ってくるまで延長される。",
                 "Icon": "SkillIcon_1306_SkillTree2"
             },
             "Tree3": {
-                "Name": "Nocturne",
-                "Desc": "Increases all allies' ATK by  <b><color style='color:#f29e38'>15.0%</color></b> . When there are 1/2/3 Quantum-Type allies in the team, additionally increases Quantum-Type allies' ATK by  <b><color style='color:#f29e38'>5.0%</color></b> / <b><color style='color:#f29e38'>15.0%</color></b> / <b><color style='color:#f29e38'>30.0%</color></b> .",
+                "Name": "夜想曲",
+                "Desc": "味方全体の攻撃力+ <b><color style='color:#f29e38'>15.0%</color></b> 。パーティに量子属性キャラが1名/2名/3名いる時、さらに味方量子属性キャラの攻撃力+ <b><color style='color:#f29e38'>5.0%</color></b> / <b><color style='color:#f29e38'>15.0%</color></b> / <b><color style='color:#f29e38'>30.0%</color></b> 。",
                 "Icon": "SkillIcon_1306_SkillTree3"
             }
         }
@@ -893,8 +893,8 @@ var _avatarrank_ = {
         },
         "Live": {
             "Rank": 1,
-            "Name": "Suspension of Disbelief",
-            "Desc": "The Cipher effect granted by the Ultimate lasts for 1 extra turn. All allies with Cipher have their ATK increased by  <b><color style='color:#f29e38'>40.0%</color></b> .",
+            "Name": "捨て置かれた疑念",
+            "Desc": "必殺技が付与する「奇怪な謎」の継続時間+1ターン。「奇怪な謎」を持つ味方の攻撃力+ <b><color style='color:#f29e38'>40.0%</color></b> 。",
             "Icon": "SkillIcon_1306_Rank1"
         }
     },
@@ -907,8 +907,8 @@ var _avatarrank_ = {
         },
         "Live": {
             "Rank": 2,
-            "Name": "Purely Fictitious",
-            "Desc": "Every stack of the Talent's effect allows allies to additionally ignore  <b><color style='color:#f29e38'>8.0%</color></b>  of the target's DEF when dealing DMG.",
+            "Name": "謂れなき虚構",
+            "Desc": "天賦の効果1層につき、味方がダメージを与える時、さらに敵の防御力を <b><color style='color:#f29e38'>8.0%</color></b> 無視する。",
             "Icon": "SkillIcon_1306_Rank2"
         }
     },
@@ -921,8 +921,8 @@ var _avatarrank_ = {
         },
         "Live": {
             "Rank": 3,
-            "Name": "Pipedream",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .<br>Basic ATK Lv. +1, up to a maximum of Lv.  <b><color style='color:#f29e38'>10</color></b> .",
+            "Name": "夢幻泡影",
+            "Desc": "戦闘スキルのLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。通常攻撃のLv.+1、最大Lv. <b><color style='color:#f29e38'>10</color></b> まで。",
             "Icon": "SkillIcon_1306_BP"
         }
     },
@@ -935,8 +935,8 @@ var _avatarrank_ = {
         },
         "Live": {
             "Rank": 4,
-            "Name": "Life Is a Gamble",
-            "Desc": "The Ultimate recovers 1 more Skill Point. The Talent additionally increases the Max Skill Points by 1.",
+            "Name": "俗世遊興",
+            "Desc": "必殺技がさらにSPを1回復する。天賦の最大SPアップ効果がさらに1アップする。",
             "Icon": "SkillIcon_1306_Rank4"
         }
     },
@@ -949,8 +949,8 @@ var _avatarrank_ = {
         },
         "Live": {
             "Rank": 5,
-            "Name": "Parallax Truth",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .<br>Talent Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .",
+            "Name": "裏表の真相",
+            "Desc": "必殺技のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。天賦のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。",
             "Icon": "SkillIcon_1306_Ultra"
         }
     },
@@ -963,8 +963,8 @@ var _avatarrank_ = {
         },
         "Live": {
             "Rank": 6,
-            "Name": "Narrative Polysemy",
-            "Desc": "The CRIT DMG Boost effect provided by the Skill additionally increases by an amount equal to  <b><color style='color:#f29e38'>30.0%</color></b>  of Sparkle's CRIT DMG. When Sparkle uses Skill, her Skill's CRIT DMG Boost effect will apply to all allies with Cipher. When Sparkle uses her Ultimate, any single ally who benefits from her Skill's CRIT DMG Boost will spread that effect to allies with Cipher.",
+            "Name": "重なる解答",
+            "Desc": "戦闘スキルの会心ダメージアップ効果が、さらに花火の会心ダメージ <b><color style='color:#f29e38'>30.0%</color></b> 分アップする。花火が戦闘スキルを発動する時、戦闘スキルの会心ダメージアップ効果が、「奇怪な謎」を持つすべての味方に対して有効になる。花火が必殺技を発動する時、花火の戦闘スキルによる会心ダメージアップ効果を持つ味方が存在する場合、「奇怪な謎」を持つ味方にその効果を拡散する。",
             "Icon": "SkillIcon_1306_Rank6"
         }
     }

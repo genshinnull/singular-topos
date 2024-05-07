@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "100101": {
         "Pre": {
-            "Name": "Frigid Cold Arrow",
+            "Name": "极寒的弓矢",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Ice DMG equal to @<b>#1[p]</b># of March 7th's ATK to a single enemy.",
+            "Type": "普攻",
+            "Tag": "单攻",
+            "Desc": "对指定敌方单体造成等同于三月七@<b>#1[p]</b>#攻击力的冰属性伤害。",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "100102": {
         "Pre": {
-            "Name": "The Power of Cuteness",
+            "Name": "可爱即是正义",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Defense",
-            "Desc": "Provides a single ally with a Shield that can absorb DMG equal to @<b>#1[p]</b># of March 7th's DEF plus @<b>#4[f]</b># for <b>#2[f]</b> turn(s).<br>If the ally's current HP percentage is <b>#3[p]</b> or higher, greatly increases the chance of enemies attacking that ally.",
+            "Type": "战技",
+            "Tag": "防御",
+            "Desc": "为指定我方单体提供能够抵消等同于三月七@<b>#1[p]</b>#防御力+@<b>#4[f]</b>#伤害的护盾，持续<b>#2[f]</b>回合。<br>若该目标当前生命值百分比大于等于<b>#3[p]</b>，被敌方攻击的概率大幅提高。",
             "Params": [
                 [
                     0.38,
@@ -175,11 +175,11 @@ var _avatarskill_ = {
     },
     "100103": {
         "Pre": {
-            "Name": "Glacial Cascade",
+            "Name": "冰刻箭雨之时",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "AoE",
-            "Desc": "Deals Ice DMG equal to @<b>#1[p]</b># of March 7th's ATK to all enemies. Hit enemies have a <b>#2[p]</b> <u>base chance</u> to be Frozen for <b>#3[f]</b> turn(s).<br>While Frozen, enemies cannot take action and will receive <u>Additional</u> Ice DMG equal to @<b>#4[p]</b># of March 7th's ATK at the beginning of each turn.<br><br>@<b>Additional DMG</b>#<br>Causes the target being hit to take extra DMG, which is not considered an attack.",
+            "Type": "终结技",
+            "Tag": "群攻",
+            "Desc": "对敌方全体造成等同于三月七@<b>#1[p]</b>#攻击力的冰属性伤害。受到攻击的敌方目标有<b>#2[p]</b><u>基础概率</u>陷入冻结状态，持续<b>#3[f]</b>回合。<br>冻结状态下，敌方目标不能行动同时每回合开始时受到等同于三月七@<b>#4[p]</b>#攻击力的冰属性<u>附加伤害</u>。<br><br>@<b>附加伤害</b>#<br>使受击者额外受到1次伤害，本次伤害不视为造成了1次攻击。",
             "Params": [
                 [
                     0.9,
@@ -285,11 +285,11 @@ var _avatarskill_ = {
     },
     "100104": {
         "Pre": {
-            "Name": "Girl Power",
+            "Name": "少女的特权",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "Single Target",
-            "Desc": "After a Shielded ally is attacked by an enemy, March 7th immediately <u>Counters</u>, dealing Ice DMG equal to @<b>#1[p]</b># of her ATK. This effect can be triggered <b>#2[f]</b> time(s) each turn.<br><br>@<b>Counter</b>#<br>An effect that automatically triggers when the target is attacked, which unleashes an extra attack on the attacker.<br>Counter is also considered a follow-up attack.",
+            "Type": "天赋",
+            "Tag": "单攻",
+            "Desc": "当持有护盾的我方目标受到敌方目标攻击后，三月七立即向攻击者发起<u>反击</u>，对其造成等同于三月七@<b>#1[p]</b>#攻击力的冰属性伤害，该效果每回合可触发<b>#2[f]</b>次。<br><br>@<b>反击</b>#<br>当目标受到攻击后自动触发的效果，对攻击者施放1次额外的攻击。<br>反击也属于追加攻击。",
             "Params": [
                 [
                     0.5,
@@ -364,11 +364,11 @@ var _avatarskill_ = {
     },
     "100106": {
         "Pre": {
-            "Name": "Attack",
+            "Name": "攻击",
             "MaxLevel": 1,
-            "Type": "",
+            "Type": "dev_连携",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "攻击敌人，进入战斗后削弱敌方目标对应属性韧性。",
             "Params": [
                 []
             ],
@@ -385,11 +385,11 @@ var _avatarskill_ = {
     },
     "100107": {
         "Pre": {
-            "Name": "Freezing Beauty",
+            "Name": "冻人的瞬间",
             "MaxLevel": 1,
-            "Type": "Technique",
+            "Type": "秘技",
             "Tag": "",
-            "Desc": "Immediately attacks the enemy. After entering battle, there is a <b>#1[p]</b> <u>base chance</u> to Freeze a random enemy for <b>#2[f]</b> turn(s).<br>While Frozen, the enemy cannot take action and will take <u>Additional</u> Ice DMG equal to <b>#3[p]</b> of March 7th's ATK at the beginning of each turn.",
+            "Desc": "立即攻击敌人，进入战斗后有<b>#1[p]</b>的<u>基础概率</u>使随机敌方单体陷入冻结状态，持续<b>#2[f]</b>回合。<br>冻结状态下，敌方目标不能行动同时每回合开始时受到等同于三月七<b>#3[p]</b>攻击力的冰属性<u>附加伤害</u>。",
             "Params": [
                 [
                     1.0,
@@ -419,18 +419,18 @@ var _avatarskilltree_ = {
                 "StatusResistanceBase": 0.1
             },
             "Tree1": {
-                "Name": "Purify",
-                "Desc": "Skill removes 1 debuff from an ally.",
+                "Name": "纯洁",
+                "Desc": "施放战技时，解除指定我方单体的1个负面效果。",
                 "Icon": "SkillIcon_1001_SkillTree1"
             },
             "Tree2": {
-                "Name": "Reinforce",
-                "Desc": "The duration of the Shield generated from Skill is extended for <b><color style='color:#f29e38'>1.0</color></b> turn(s).",
+                "Name": "加护",
+                "Desc": "战技提供的护盾持续时间增加<b><color style='color:#f29e38'>1.0</color></b>回合。",
                 "Icon": "SkillIcon_1001_SkillTree2"
             },
             "Tree3": {
-                "Name": "Ice Spell",
-                "Desc": "Increases Ultimate's base chance to Freeze enemies by <b><color style='color:#f29e38'>15.0%</color></b>.",
+                "Name": "冰咒",
+                "Desc": "施放终结技时，冻结敌方目标的基础概率提高<b><color style='color:#f29e38'>15.0%</color></b>。",
                 "Icon": "SkillIcon_1001_SkillTree3"
             }
         }
@@ -441,48 +441,48 @@ var _avatarrank_ = {
     "100101": {
         "Pre": {
             "Rank": 1,
-            "Name": "Memory of You",
-            "Desc": "Every time March 7th's Ultimate Freezes a target, she regenerates <b><color style='color:#f29e38'>6.0</color></b> Energy.",
+            "Name": "记忆中的你",
+            "Desc": "终结技每冻结1个目标，为三月七恢复<b><color style='color:#f29e38'>6.0</color></b>点能量。",
             "Icon": "SkillIcon_1001_Rank1"
         }
     },
     "100102": {
         "Pre": {
             "Rank": 2,
-            "Name": "Memory of It",
-            "Desc": "Upon entering battle, grants a Shield equal to <b><color style='color:#f29e38'>24.0%</color></b> of March 7th's DEF plus <b><color style='color:#f29e38'>320.0</color></b> to the ally with the lowest HP percentage, lasting for <b><color style='color:#f29e38'>3.0</color></b> turn(s).",
+            "Name": "记忆中的它",
+            "Desc": "进入战斗时，为当前生命值百分比最低的我方目标提供等同于三月七<b><color style='color:#f29e38'>24.0%</color></b>防御力+<b><color style='color:#f29e38'>320.0</color></b>的护盾，持续<b><color style='color:#f29e38'>3.0</color></b>回合。",
             "Icon": "SkillIcon_1001_Rank2"
         }
     },
     "100103": {
         "Pre": {
             "Rank": 3,
-            "Name": "Memory of Everything",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Name": "记忆中的一切",
+            "Desc": "终结技等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级；普攻等级+1，最多不超过<b><color style='color:#f29e38'>10</color></b>级。",
             "Icon": "SkillIcon_1001_Ultra"
         }
     },
     "100104": {
         "Pre": {
             "Rank": 4,
-            "Name": "Never Forfeit Again",
-            "Desc": "The Talent's Counter effect can be triggered 1 more time in each turn. The DMG dealt by Counter increases by an amount that is equal to <b><color style='color:#f29e38'>30.0%</color></b> of March 7th's DEF.",
+            "Name": "不愿再失去",
+            "Desc": "天赋的反击效果每回合可触发的次数增加1次。使反击造成的伤害值提高，提高数值等同于三月七防御力的<b><color style='color:#f29e38'>30.0%</color></b>。",
             "Icon": "SkillIcon_1001_Rank4"
         }
     },
     "100105": {
         "Pre": {
             "Rank": 5,
-            "Name": "Never Forget Again",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Name": "不想再忘却",
+            "Desc": "战技等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级；天赋等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级。",
             "Icon": "SkillIcon_1001_BP"
         }
     },
     "100106": {
         "Pre": {
             "Rank": 6,
-            "Name": "Just Like This, Always...",
-            "Desc": "Allies under the protection of the Shield granted by the Skill restore HP equal to <b><color style='color:#f29e38'>4.0%</color></b> of their Max HP plus <b><color style='color:#f29e38'>106.0</color></b> at the beginning of each turn.",
+            "Name": "就这样，一直…",
+            "Desc": "在战技提供的护盾保护下的我方目标，每回合开始时回复等同于各自<b><color style='color:#f29e38'>4.0%</color></b>生命上限+<b><color style='color:#f29e38'>106.0</color></b>的生命值。",
             "Icon": "SkillIcon_1001_Rank6"
         }
     }

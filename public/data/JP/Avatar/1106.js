@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "110601": {
         "Pre": {
-            "Name": "Frost Shot",
+            "Name": "氷点狙撃",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Ice DMG equal to @ <b>#1[p]</b> # of Pela's ATK to a single target enemy.",
+            "Type": "通常攻撃",
+            "Tag": "単体攻撃",
+            "Desc": "指定した敵単体にペラの攻撃力@ <b>#1[p]</b> #分の氷属性ダメージを与える。",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "110602": {
         "Pre": {
-            "Name": "Frostbite",
+            "Name": "低温妨害",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Single Target",
-            "Desc": "Removes  <b>#2[f]</b>  <u>buff(s)</u> and deals Ice DMG equal to @ <b>#1[p]</b> # of Pela's ATK to a single target enemy.<br><br>@<b>Buff</b>#<br>Can buff combat ability for a period of time, which can be dispelled unless otherwise specified.",
+            "Type": "戦闘スキル",
+            "Tag": "単体攻撃",
+            "Desc": "指定した敵単体の<u>バフ</u>を <b>#2[f]</b> つ解除し、ペラの攻撃力@ <b>#1[p]</b> #分の氷属性ダメージを与える。<br><br>@<b>バフ</b>#<br>戦闘に有益な効果をもたらす持続状態。特殊な説明がない限り解除可能。",
             "Params": [
                 [
                     1.05,
@@ -130,11 +130,11 @@ var _avatarskill_ = {
     },
     "110603": {
         "Pre": {
-            "Name": "Zone Suppression",
+            "Name": "領域制圧",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "AoE",
-            "Desc": "Deals Ice DMG equal to @ <b>#4[p]</b> # of Pela's ATK to all enemies, with a  <b>#1[p]</b>  <u>base chance</u> to inflict Exposed on all enemies.<br>When Exposed, enemies' DEF is reduced by @ <b>#2[p]</b> # for  <b>#3[f]</b>  turn(s).",
+            "Type": "必殺技",
+            "Tag": "全体攻撃",
+            "Desc": " <b>#1[p]</b> の<u>基礎確率</u>で敵単体それぞれを「一般解」状態にし、敵全体にペラの攻撃力@ <b>#4[p]</b> #分の氷属性ダメージを与える。<br>「一般解」状態の敵の防御力-@ <b>#2[p]</b> #、 <b>#3[f]</b> ターン継続。",
             "Params": [
                 [
                     1.0,
@@ -240,11 +240,11 @@ var _avatarskill_ = {
     },
     "110604": {
         "Pre": {
-            "Name": "Data Collecting",
+            "Name": "データ採取",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "Support",
-            "Desc": "If the enemy is <u>debuffed</u> after Pela's attack, Pela will restore @ <b>#1[f]</b> # additional Energy. This effect can only be triggered 1 time per attack.<br><br>@<b>Debuff</b>#<br>Debuffs are negative status effects that render units weaker. Unless otherwise specified, debuffs can be dispelled.",
+            "Type": "天賦",
+            "Tag": "サポート",
+            "Desc": "攻撃を行った後、敵に<u>デバフ</u>がある場合、ペラはさらにEPを@ <b>#1[f]</b> #回復する。この効果は1回の攻撃で1回まで発動できる。<br><br>@<b>デバフ</b>#<br>戦闘に不利な効果をもたらす持続状態。特殊な説明がない限り解除可能。",
             "Params": [
                 [
                     5.0
@@ -304,11 +304,11 @@ var _avatarskill_ = {
     },
     "110606": {
         "Pre": {
-            "Name": "Attack",
+            "Name": "攻撃",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "敵を攻撃。戦闘に入った後、敵の対応する属性の靭性を削る。",
             "Params": [
                 []
             ],
@@ -325,11 +325,11 @@ var _avatarskill_ = {
     },
     "110607": {
         "Pre": {
-            "Name": "Preemptive Strike",
+            "Name": "先手必勝",
             "MaxLevel": 1,
-            "Type": "Technique",
+            "Type": "秘技",
             "Tag": "",
-            "Desc": "Immediately attacks the enemy. Upon entering battle, Pela deals Ice DMG equal to  <b>#4[p]</b>  of her ATK to a random enemy, with a  <b>#1[p]</b>  <u>base chance</u> of lowering the DEF of all enemies by  <b>#2[p]</b>  for  <b>#3[f]</b>  turn(s).",
+            "Desc": "敵を攻撃。戦闘に入った後、ランダムな敵単体にペラの攻撃力 <b>#4[p]</b> 分の氷属性ダメージを与え、 <b>#1[p]</b> の<u>基礎確率</u>で敵単体それぞれの防御力- <b>#2[p]</b> 、 <b>#3[f]</b> ターン継続。",
             "Params": [
                 [
                     1.0,
@@ -360,18 +360,18 @@ var _avatarskilltree_ = {
                 "StatusProbabilityBase": 0.1
             },
             "Tree1": {
-                "Name": "Bash",
-                "Desc": "Deals  <b><color style='color:#f29e38'>20.0%</color></b>  more DMG to debuffed enemies.",
+                "Name": "痛撃",
+                "Desc": "デバフ状態の敵に対して与ダメージ+ <b><color style='color:#f29e38'>20.0%</color></b> 。",
                 "Icon": "SkillIcon_1106_SkillTree1"
             },
             "Tree2": {
-                "Name": "The Secret Strategy",
-                "Desc": "When Pela is on the battlefield, all allies' Effect Hit Rate increases by  <b><color style='color:#f29e38'>10.0%</color></b> .",
+                "Name": "秘策",
+                "Desc": "ペラがフィールド上にいる時、味方全体の効果命中+ <b><color style='color:#f29e38'>10.0%</color></b> 。",
                 "Icon": "SkillIcon_1106_SkillTree2"
             },
             "Tree3": {
-                "Name": "Wipe Out",
-                "Desc": "Using Skill to remove buff(s) increases the DMG of the next attack by  <b><color style='color:#f29e38'>20.0%</color></b> .",
+                "Name": "追撃殲滅",
+                "Desc": "戦闘スキルを発動してバフを解除した時、次の攻撃の与ダメージ+ <b><color style='color:#f29e38'>20.0%</color></b> 。",
                 "Icon": "SkillIcon_1106_SkillTree3"
             }
         }
@@ -382,48 +382,48 @@ var _avatarrank_ = {
     "110601": {
         "Pre": {
             "Rank": 1,
-            "Name": "Victory Report",
-            "Desc": "When an enemy is defeated, Pela regenerates  <b><color style='color:#f29e38'>5.0</color></b>  Energy.",
+            "Name": "勝利のフィードバック",
+            "Desc": "敵が倒された時、ペラはEPを <b><color style='color:#f29e38'>5.0</color></b> 回復する。",
             "Icon": "SkillIcon_1106_Rank1"
         }
     },
     "110602": {
         "Pre": {
             "Rank": 2,
-            "Name": "Adamant Charge",
-            "Desc": "Using Skill to remove buff(s) increases SPD by  <b><color style='color:#f29e38'>10.0%</color></b>  for  <b><color style='color:#f29e38'>2.0</color></b>  turn(s).",
+            "Name": "止まぬ行進",
+            "Desc": "戦闘スキルを発動してバフを解除する時、速度+ <b><color style='color:#f29e38'>10.0%</color></b> 、 <b><color style='color:#f29e38'>2.0</color></b> ターン継続。",
             "Icon": "SkillIcon_1106_Rank2"
         }
     },
     "110603": {
         "Pre": {
             "Rank": 3,
-            "Name": "Suppressive Force",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .<br>Basic ATK Lv. +1, up to a maximum of Lv.  <b><color style='color:#f29e38'>10</color></b> .",
+            "Name": "制圧エスカレート",
+            "Desc": "戦闘スキルのLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。通常攻撃のLv.+1、最大Lv. <b><color style='color:#f29e38'>10</color></b> まで。",
             "Icon": "SkillIcon_1106_BP"
         }
     },
     "110604": {
         "Pre": {
             "Rank": 4,
-            "Name": "Full Analysis",
-            "Desc": "When Skill is used, there is a  <b><color style='color:#f29e38'>100.0%</color></b>  base chance to reduce the target enemy's Ice RES by  <b><color style='color:#f29e38'>12.0%</color></b>  for  <b><color style='color:#f29e38'>2.0</color></b>  turn(s).",
+            "Name": "完全解析",
+            "Desc": "戦闘スキルを発動した時、 <b><color style='color:#f29e38'>100.0%</color></b> の基礎確率で敵の氷属性耐性- <b><color style='color:#f29e38'>12.0%</color></b> 、 <b><color style='color:#f29e38'>2.0</color></b> ターン継続。",
             "Icon": "SkillIcon_1106_Rank4"
         }
     },
     "110605": {
         "Pre": {
             "Rank": 5,
-            "Name": "Absolute Jeopardy",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .<br>Talent Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .",
+            "Name": "零度妨害",
+            "Desc": "必殺技のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。天賦のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。",
             "Icon": "SkillIcon_1106_Ultra"
         }
     },
     "110606": {
         "Pre": {
             "Rank": 6,
-            "Name": "Feeble Pursuit",
-            "Desc": "When Pela attacks a debuffed enemy, she deals Additional Ice DMG equal to  <b><color style='color:#f29e38'>40.0%</color></b>  of Pela's ATK to the enemy.",
+            "Name": "疲弱追撃",
+            "Desc": "攻撃を行った後、敵がデバフ状態の場合、ペラの攻撃力 <b><color style='color:#f29e38'>40.0%</color></b> 分の氷属性付加ダメージを与える。",
             "Icon": "SkillIcon_1106_Rank6"
         }
     }

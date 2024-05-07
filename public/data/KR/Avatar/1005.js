@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "100501": {
         "Pre": {
-            "Name": "Midnight Tumult",
+            "Name": "夜间喧嚣不止",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Lightning DMG equal to @<b>#1[p]</b># of Kafka's ATK to a single enemy.",
+            "Type": "普攻",
+            "Tag": "单攻",
+            "Desc": "对指定敌方单体造成等同于卡芙卡@<b>#1[p]</b>#攻击力的雷属性伤害。",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "100502": {
         "Pre": {
-            "Name": "Caressing Moonlight",
+            "Name": "月光摩挲连绵",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Blast",
-            "Desc": "Deals Lightning DMG equal to @<b>#1[p]</b># of Kafka's ATK to a target enemy and Lightning DMG equal to @<b>#3[p]</b># of Kafka's ATK to enemies adjacent to it.<br>If the target enemy is currently receiving DoT, all DoTs currently placed on that enemy immediately produce DMG equal to @<b>#2[p]</b># of their original DMG.",
+            "Type": "战技",
+            "Tag": "扩散",
+            "Desc": "对指定敌方单体造成等同于卡芙卡@<b>#1[p]</b>#攻击力的雷属性伤害，同时对其相邻目标造成等同于卡芙卡@<b>#3[p]</b>#攻击力的雷属性伤害。<br>若指定敌方单体处于持续伤害状态，其当前承受的所有持续伤害立即产生相当于原伤害@<b>#2[p]</b>#的伤害。",
             "Params": [
                 [
                     0.8,
@@ -145,11 +145,11 @@ var _avatarskill_ = {
     },
     "100503": {
         "Pre": {
-            "Name": "Twilight Trill",
+            "Name": "悲剧尽头的颤音",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "AoE",
-            "Desc": "Deals Lightning DMG equal to @<b>#1[p]</b># of Kafka's ATK to all enemies, with a <b>#2[p]</b> <u>base chance</u> for enemies hit to become Shocked and immediately take DMG from their current Shock state, equal to @<b>#5[p]</b># of its original DMG. Shock lasts for <b>#3[f]</b> turn(s).<br>While Shocked, enemies receive Lightning DoT equal to @<b>#4[p]</b># of Kafka's ATK at the beginning of each turn.",
+            "Type": "终结技",
+            "Tag": "群攻",
+            "Desc": "对敌方全体造成等同于卡芙卡@<b>#1[p]</b>#攻击力的雷属性伤害，有<b>#2[p]</b>的<u>基础概率</u>使受到攻击的敌方目标陷入触电状态，并使其当前承受的触电状态立即产生相当于原伤害@<b>#5[p]</b>#的伤害。触电状态持续<b>#3[f]</b>回合。<br>触电状态下，敌方目标每回合开始时受到等同于卡芙卡@<b>#4[p]</b>#攻击力的雷属性持续伤害。",
             "Params": [
                 [
                     0.48,
@@ -270,11 +270,11 @@ var _avatarskill_ = {
     },
     "100504": {
         "Pre": {
-            "Name": "Gentle but Cruel",
+            "Name": "温柔亦同残酷",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "Single Target",
-            "Desc": "After an ally of Kafka's uses Basic ATK on an enemy target, Kafka immediately launches 1 <u>follow-up attack</u> and deals Lightning DMG equal to @<b>#1[p]</b># of her ATK to that target, with a <b>#2[p]</b> <u>base chance</u> to inflict Shock equivalent to that applied by her Ultimate to the attacked enemy target, lasting for <b>#3[f]</b> turns. This effect can only be triggered 1 time per turn.<br><br>@<b>Follow-Up Attack</b>#<br>Unleashes an extra attack on the target. This effect is triggered automatically when requirements are met.",
+            "Type": "天赋",
+            "Tag": "单攻",
+            "Desc": "当卡芙卡的队友对敌方目标施放普攻后，卡芙卡立即发动<u>追加攻击</u>，对该目标造成等同于卡芙卡@<b>#1[p]</b>#攻击力的雷属性伤害，并有<b>#2[p]</b>的<u>基础概率</u>使受到攻击的敌方目标陷入与终结技相同的触电状态，持续<b>#3[f]</b>回合，该效果每回合只能触发1次。<br><br>@<b>追加攻击</b>#<br>满足条件时自动触发的效果，对目标施放1次额外的攻击。",
             "Params": [
                 [
                     0.42,
@@ -364,11 +364,11 @@ var _avatarskill_ = {
     },
     "100506": {
         "Pre": {
-            "Name": "Attack",
+            "Name": "攻击",
             "MaxLevel": 1,
-            "Type": "",
+            "Type": "dev_连携",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "攻击敌人，进入战斗后削弱敌方目标对应属性韧性。",
             "Params": [
                 []
             ],
@@ -385,11 +385,11 @@ var _avatarskill_ = {
     },
     "100507": {
         "Pre": {
-            "Name": "Mercy Is Not Forgiveness",
+            "Name": "宽恕无关慈悲",
             "MaxLevel": 1,
-            "Type": "Technique",
+            "Type": "秘技",
             "Tag": "",
-            "Desc": "Immediately attacks all enemies within a set range. After entering battle, deals Lightning DMG equal to <b>#3[p]</b> of Kafka's ATK to all enemies, with a <b>#1[p]</b> <u>base chance</u> to inflict Shock equivalent to that applied by her Ultimate on every enemy target for <b>#2[f]</b> turn(s).",
+            "Desc": "立即攻击一定范围内的所有敌人，进入战斗后对敌方全体造成等同于卡芙卡<b>#3[p]</b>攻击力的雷属性伤害，同时有<b>#1[p]</b>的<u>基础概率</u>使敌方每个单体目标陷入与终结技相同的触电状态，持续<b>#2[f]</b>回合。",
             "Params": [
                 [
                     1.0,
@@ -419,18 +419,18 @@ var _avatarskilltree_ = {
                 "HPAddedRatio": 0.1
             },
             "Tree1": {
-                "Name": "Torture",
-                "Desc": "When the Ultimate is used, enemy targets will now receive DMG immediately from all currently applied DoT sources instead of just receiving DMG immediately from the currently applied Shock state.",
+                "Name": "折磨",
+                "Desc": "施放终结技时，敌方目标由「其当前承受的触电状态立即产生伤害」变更为「其当前承受的所有持续伤害类负面状态立即产生伤害」。",
                 "Icon": "SkillIcon_1005_SkillTree1"
             },
             "Tree2": {
-                "Name": "Plunder",
-                "Desc": "If an enemy is defeated while Shocked, Kafka additionally regenerates <b><color style='color:#f29e38'>5.0</color></b> Energy.",
+                "Name": "掠夺",
+                "Desc": "触电状态下的敌方目标被消灭时，卡芙卡额外恢复<b><color style='color:#f29e38'>5.0</color></b>点能量。",
                 "Icon": "SkillIcon_1005_SkillTree2"
             },
             "Tree3": {
-                "Name": "Thorns",
-                "Desc": "The base chance for target enemies to get Shocked by the Ultimate, the Technique, or the Talent-triggered follow-up attack increases by <b><color style='color:#f29e38'>30.0%</color></b>.",
+                "Name": "荆棘",
+                "Desc": "终结技、秘技与天赋触发的追加攻击使敌方目标陷入的触电状态的基础概率提高<b><color style='color:#f29e38'>30.0%</color></b>。",
                 "Icon": "SkillIcon_1005_SkillTree3"
             }
         }
@@ -441,48 +441,48 @@ var _avatarrank_ = {
     "100501": {
         "Pre": {
             "Rank": 1,
-            "Name": "Da Capo",
-            "Desc": "When the Talent triggers a follow-up attack, there is a <b><color style='color:#f29e38'>100.0%</color></b> base chance to increase the DoT received by the target by <b><color style='color:#f29e38'>30.0%</color></b> for <b><color style='color:#f29e38'>2.0</color></b> turn(s).",
+            "Name": "无穷动！无穷",
+            "Desc": "天赋触发追加攻击时，有<b><color style='color:#f29e38'>100.0%</color></b>的基础概率使目标受到的持续伤害提高<b><color style='color:#f29e38'>30.0%</color></b>，持续<b><color style='color:#f29e38'>2.0</color></b>回合。",
             "Icon": "SkillIcon_1005_Rank1"
         }
     },
     "100502": {
         "Pre": {
             "Rank": 2,
-            "Name": "Fortississimo",
-            "Desc": "While Kafka is on the field, DoT dealt by all allies increases by <b><color style='color:#f29e38'>25.0%</color></b>.",
+            "Name": "狂想者，呜咽",
+            "Desc": "卡芙卡在场时，我方全体造成的持续伤害提高<b><color style='color:#f29e38'>25.0%</color></b>。",
             "Icon": "SkillIcon_1005_Rank2"
         }
     },
     "100503": {
         "Pre": {
             "Rank": 3,
-            "Name": "Capriccio",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Name": "我赞美，即兴",
+            "Desc": "战技等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级；普攻等级+1，最多不超过<b><color style='color:#f29e38'>10</color></b>级。",
             "Icon": "SkillIcon_1005_BP"
         }
     },
     "100504": {
         "Pre": {
             "Rank": 4,
-            "Name": "Recitativo",
-            "Desc": "When an enemy target takes DMG from the Shock status inflicted by Kafka, Kafka additionally regenerates <b><color style='color:#f29e38'>2.0</color></b> Energy.",
+            "Name": "把宣叙呈献给",
+            "Desc": "当敌方目标承受的由卡芙卡造成的触电状态产生伤害时，额外为卡芙卡恢复<b><color style='color:#f29e38'>2.0</color></b>点能量。",
             "Icon": "SkillIcon_1005_Rank4"
         }
     },
     "100505": {
         "Pre": {
             "Rank": 5,
-            "Name": "Doloroso",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Name": "只有今晚奏鸣",
+            "Desc": "终结技等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级；天赋等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级。",
             "Icon": "SkillIcon_1005_Ultra"
         }
     },
     "100506": {
         "Pre": {
             "Rank": 6,
-            "Name": "Leggiero",
-            "Desc": "The Shock inflicted on the enemy target by the Ultimate, the Technique, or the Talent-triggered follow-up attack has a DMG multiplier increase of <b><color style='color:#f29e38'>156.0%</color></b> and lasts <b><color style='color:#f29e38'>1.0</color></b> turn(s) longer.",
+            "Name": "回旋，悄悄地",
+            "Desc": "终结技、秘技与天赋触发的追加攻击使敌方目标陷入的触电状态的伤害倍率提高<b><color style='color:#f29e38'>156.0%</color></b>，并使触电状态的持续时间增加<b><color style='color:#f29e38'>1.0</color></b>回合。",
             "Icon": "SkillIcon_1005_Rank6"
         }
     }

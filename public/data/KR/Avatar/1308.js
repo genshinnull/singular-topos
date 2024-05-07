@@ -183,11 +183,11 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1308_Normal"
         },
         "Live": {
-            "Name": "Trilateral Wiltcross",
+            "Name": "三途枯榷",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Lightning DMG equal to @<b>#1[p]</b># of Acheron's ATK to a single target enemy.",
+            "Type": "普攻",
+            "Tag": "单攻",
+            "Desc": "对指定敌方单体造成等同于黄泉@<b>#1[p]</b>#攻击力的雷属性伤害。",
             "Params": [
                 [
                     0.5
@@ -602,11 +602,11 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1308_BP"
         },
         "Live": {
-            "Name": "Octobolt Flash",
+            "Name": "八雷飞渡",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Blast",
-            "Desc": "Gains <b>#3[f]</b> point(s) of Slashed Dream. Inflicts <b>#3[f]</b> stack(s) of Crimson Knot on a single target enemy, dealing Lightning DMG equal to @<b>#1[p]</b># of Acheron's ATK to this target, as well as Lightning DMG equal to @<b>#2[p]</b># of Acheron's ATK to adjacent targets.",
+            "Type": "战技",
+            "Tag": "扩散",
+            "Desc": "获得<b>#3[f]</b>点【残梦】，为指定敌方单体附上<b>#3[f]</b>层【集真赤】，对其造成等同于黄泉@<b>#1[p]</b>#攻击力的雷属性伤害，同时对其相邻目标造成等同于黄泉@<b>#2[p]</b>#攻击力的雷属性伤害。",
             "Params": [
                 [
                     0.8,
@@ -1268,11 +1268,11 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1308_Ultra"
         },
         "Live": {
-            "Name": "Slashed Dream Cries in Red",
+            "Name": "残梦尽染，一刀缭断",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "AoE",
-            "Desc": "Sequentially unleash Rainblade 3 times and Stygian Resurge 1 time, dealing Lightning DMG up to @<b>#6[p]</b># of Acheron's ATK to a single target enemy, as well as Lightning DMG up to @<b>#7[p]</b># of Acheron's ATK to other targets.<br><br>Rainblade: Deals Lightning DMG equal to @<b>#1[p]</b># of Acheron's ATK to a single target enemy and removes up to 3 stacks of Crimson Knot from the target. When Crimson Knot is removed, immediately deals Lightning DMG equal to @<b>#2[p]</b># of Acheron's ATK to all enemies. For every stack of Crimson Knot removed, this DMG Multiplier is additionally increased, up to a maximum of @<b>#5[p]</b>#.<br><br>Stygian Resurge: Deals Lightning DMG equal to @<b>#3[p]</b># of Acheron's ATK to all enemies and remove all Crimson Knots.<br><br>Crimson Knot cannot be applied to enemies during the Ultimate.",
+            "Type": "终结技",
+            "Tag": "群攻",
+            "Desc": "依次发动3次【啼泽雨斩】和1次【黄泉返渡】，对指定敌方单体最多造成等同于黄泉@<b>#6[p]</b>#攻击力的雷属性伤害，对其他目标最多造成等同于黄泉@<b>#7[p]</b>#攻击力的雷属性伤害。<br>【啼泽雨斩】：对指定敌方单体造成等同于黄泉攻击力@<b>#1[p]</b>#的雷属性伤害，并消去目标最多3层【集真赤】。消去【集真赤】时，立即对敌方全体造成等同于黄泉@<b>#2[p]</b>#攻击力的雷属性伤害，每消去1层【集真赤】本次伤害倍率额外提高，最多提高至@<b>#5[p]</b>#。<br>【黄泉返渡】：对敌方全体造成等同于黄泉@<b>#3[p]</b>#攻击力的雷属性伤害并移除所有【集真赤】。<br>终结技期间无法为敌方附上【集真赤】。",
             "Params": [
                 [
                     0.144,
@@ -1731,11 +1731,11 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1308_Passive"
         },
         "Live": {
-            "Name": "Atop Rainleaf Hangs Oneness",
+            "Name": "红叶时雨，万倾一空",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "Enhance",
-            "Desc": "When Slashed Dream reaches <b>#1[f]</b> point(s), the Ultimate can be activated. During the Ultimate, reduces enemies' Toughness regardless of Weakness Types and reduces all enemies' All-Type RES by @<b>#2[p]</b>#, lasting until the end of the Ultimate.<br>When any unit inflicts debuffs on an enemy target while using their ability, Acheron gains 1 point of Slashed Dream and inflicts 1 stack of Crimson Knot on a target. If debuffs are inflicted on multiple targets, then the 1 stack of Crimson Knot will be inflicted on the enemy target with the most Crimson Knot stacks. This effect can only trigger once for every ability use.<br>After an enemy target exits the field or gets defeated by any unit while Acheron is on the field, their Crimson Knot stacks will be transferred to the enemy target with the most Crimson Knot stacks on the whole field.",
+            "Type": "天赋",
+            "Tag": "强化",
+            "Desc": "【残梦】达到<b>#1[f]</b>点时可激活终结技。终结技期间可无视弱点属性削减敌方韧性，并使敌方全体全属性抗性降低@<b>#2[p]</b>#，持续至终结技结束。<br>任意单位施放技能期间使敌方目标陷入负面效果，黄泉获得1点【残梦】并为目标附上1层【集真赤】，若使多个目标陷入负面效果，则为其中【集真赤】最多的敌方目标附上1层【集真赤】。该效果每次施放技能最多触发1次。<br>黄泉在场时，敌方目标离场或被任意单位消灭后，其持有的【集真赤】会转移至全场【集真赤】最多的敌方目标。",
             "Params": [
                 [
                     9.0,
@@ -2182,10 +2182,10 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1308_Ultra"
         },
         "Live": {
-            "Name": "Rainblade",
+            "Name": "啼泽雨斩",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "AoE",
+            "Type": "终结技",
+            "Tag": "群攻",
             "Desc": "",
             "Params": [
                 [
@@ -2649,10 +2649,10 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1308_Ultra"
         },
         "Live": {
-            "Name": "Rainblade",
+            "Name": "啼泽雨斩",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "AoE",
+            "Type": "终结技",
+            "Tag": "群攻",
             "Desc": "",
             "Params": [
                 [
@@ -3116,10 +3116,10 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1308_Ultra"
         },
         "Live": {
-            "Name": "Rainblade",
+            "Name": "啼泽雨斩",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "AoE",
+            "Type": "终结技",
+            "Tag": "群攻",
             "Desc": "",
             "Params": [
                 [
@@ -3463,10 +3463,10 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1308_Ultra"
         },
         "Live": {
-            "Name": "Stygian Resurge",
+            "Name": "黄泉返渡",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "AoE",
+            "Type": "终结技",
+            "Tag": "群攻",
             "Desc": "",
             "Params": [
                 [
@@ -3604,11 +3604,11 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1308_Normal"
         },
         "Live": {
-            "Name": "Attack",
+            "Name": "攻击",
             "MaxLevel": 1,
-            "Type": "",
+            "Type": "dev_连携",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "攻击敌人，进入战斗后削弱敌方目标对应属性韧性。",
             "Params": [
                 []
             ],
@@ -3713,11 +3713,11 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1308_Maze"
         },
         "Live": {
-            "Name": "Quadrivalent Ascendance",
+            "Name": "四相断我",
             "MaxLevel": 1,
-            "Type": "Technique",
+            "Type": "秘技",
             "Tag": "",
-            "Desc": "Immediately attacks the enemy. At the start of each wave, gains Quadrivalent Ascendance, dealing Lightning DMG equal to <b>#1[p]</b> of Acheron's ATK to all enemies and reducing Toughness of all enemies irrespective of Weakness Types. When breaking Weaknesses, triggers the Lightning Weakness Break effect.<br>Quadrivalent Ascendance: After using the Ultimate, Acheron gains <b>#2[f]</b> point(s) of Slashed Dream and inflicts <b>#2[f]</b> stack(s) of Crimson Knot on a single random enemy.<br>If attacking a normal enemy, immediately defeats them without entering combat. When not hitting enemies, no Technique Points are consumed.",
+            "Desc": "立即攻击敌人，每个波次开始时获得【四相断我】，对敌方全体造成等同于黄泉<b>#1[p]</b>攻击力的雷属性伤害，且无视弱点属性削减敌方全体的韧性，击破弱点时，触发雷属性的弱点击破效果。<br>【四相断我】：施放终结技后黄泉获得<b>#2[f]</b>点【残梦】，并为敌方随机单体附上<b>#2[f]</b>层【集真赤】。<br>若攻击普通敌人则立即将其消灭，不会进入战斗。未击中敌人时不消耗秘技点。",
             "Params": [
                 [
                     2.0,
@@ -3848,18 +3848,18 @@ var _avatarskilltree_ = {
                 "ThunderAddedRatio": 0.08
             },
             "Tree1": {
-                "Name": "Red Oni",
-                "Desc": "When battle starts, immediately gains <b><color style='color:#f29e38'>5.0</color></b> point(s) of Slashed Dream and applies <b><color style='color:#f29e38'>5.0</color></b> stack(s) of Crimson Knot to a random enemy. When Slashed Dream reaches its upper limit, for every point of Slashed Dream that exceeds the limit, gains 1 stack of Quadrivalent Ascendance. Enables Quadrivalent Ascendance to stack up to <b><color style='color:#f29e38'>3.0</color></b> time(s).",
+                "Name": "赤鬼",
+                "Desc": "战斗开始时，立即获得<b><color style='color:#f29e38'>5.0</color></b>点【残梦】，并为随机1名敌方附上<b><color style='color:#f29e38'>5.0</color></b>层【集真赤】。当【残梦】达到上限时，每溢出1点【残梦】获得1层【四相断我】，使【四相断我】最多可以叠加至<b><color style='color:#f29e38'>3.0</color></b>层。",
                 "Icon": "SkillIcon_1308_SkillTree1"
             },
             "Tree2": {
-                "Name": "The Abyss",
-                "Desc": "When there are 1 or 2 Nihility characters other than Acheron in the team, the DMG dealt by Acheron's Basic ATK, Skill, and Ultimate increases to <b><color style='color:#f29e38'>115.0%</color></b> or <b><color style='color:#f29e38'>160.0%</color></b> of the original DMG respectively.",
+                "Name": "奈落",
+                "Desc": "我方队伍中存在1名/2名除黄泉之外的「虚无」命途角色时，使黄泉普攻、战技、终结技造成的伤害为原伤害的<b><color style='color:#f29e38'>115.0%</color></b>/<b><color style='color:#f29e38'>160.0%</color></b>。",
                 "Icon": "SkillIcon_1308_SkillTree2"
             },
             "Tree3": {
-                "Name": "Thunder Core",
-                "Desc": "When the Rainblade from Acheron's Ultimate hits enemy targets with Crimson Knot, her DMG increases by <b><color style='color:#f29e38'>30.0%</color></b>, stacking up to <b><color style='color:#f29e38'>3.0</color></b> time(s) and lasting for <b><color style='color:#f29e38'>3.0</color></b> turn(s). And when Stygian Resurge triggers, additionally deals DMG for <b><color style='color:#f29e38'>6.0</color></b> times. Each time deals Lightning DMG equal to <b><color style='color:#f29e38'>25.0%</color></b> of Acheron's ATK to a single random enemy and is viewed as part of the Ultimate DMG.",
+                "Name": "雷心",
+                "Desc": "终结技的【啼泽雨斩】击中持有【集真赤】的敌方目标时，使黄泉造成的伤害提高<b><color style='color:#f29e38'>30.0%</color></b>，该效果最多叠加<b><color style='color:#f29e38'>3.0</color></b>层，持续<b><color style='color:#f29e38'>3.0</color></b>回合，并在发动【黄泉返渡】时额外造成<b><color style='color:#f29e38'>6.0</color></b>次伤害，每次伤害对敌方随机单体造成等同于黄泉<b><color style='color:#f29e38'>25.0%</color></b>攻击力的雷属性伤害，该伤害视为终结技伤害。",
                 "Icon": "SkillIcon_1308_SkillTree3"
             }
         }
@@ -3894,8 +3894,8 @@ var _avatarrank_ = {
         },
         "Live": {
             "Rank": 1,
-            "Name": "Silenced Sky Spake Sooth",
-            "Desc": "When dealing DMG to debuffed enemies, increases the CRIT Rate by <b><color style='color:#f29e38'>18.0%</color></b>.",
+            "Name": "高天寥落真言始",
+            "Desc": "对处于负面效果的敌方目标造成伤害时暴击率提高<b><color style='color:#f29e38'>18.0%</color></b>。",
             "Icon": "SkillIcon_1308_Rank1"
         }
     },
@@ -3926,8 +3926,8 @@ var _avatarrank_ = {
         },
         "Live": {
             "Rank": 2,
-            "Name": "Mute Thunder in Still Tempest",
-            "Desc": "The number of Nihility characters required for the Trace \"The Abyss\" to achieve its highest possible effect is reduced by 1. When this unit's turn starts, gains 1 point of Slashed Dream and inflicts 1 stack of Crimson Knot on the enemy with the most Crimson Knot stacks.",
+            "Name": "霆鼓俱寂，瑟风亦止",
+            "Desc": "行迹【奈落】最高数值所需求「虚无」命途角色的数量减少1名，自身回合开始时获得1点【残梦】，同时为【集真赤】最多的敌方附上1层【集真赤】。",
             "Icon": "SkillIcon_1308_Rank2"
         }
     },
@@ -3958,8 +3958,8 @@ var _avatarrank_ = {
         },
         "Live": {
             "Rank": 3,
-            "Name": "Frost Bites in Death",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Name": "寒肃惊永蛰",
+            "Desc": "终结技等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级，普攻等级+1，最多不超过<b><color style='color:#f29e38'>10</color></b>级。",
             "Icon": "SkillIcon_1308_Ultra"
         }
     },
@@ -3990,8 +3990,8 @@ var _avatarrank_ = {
         },
         "Live": {
             "Rank": 4,
-            "Name": "Shrined Fire for Mirrored Soul",
-            "Desc": "When enemy targets enter combat, inflicts them with the Ultimate DMG Vulnerability, increasing the amount of Ultimate DMG they take by <b><color style='color:#f29e38'>8.0%</color></b>.",
+            "Name": "亘焰燎照镜中人",
+            "Desc": "在敌方目标进入战斗时，使其陷入终结技伤害易伤状态，受到的终结技伤害提高<b><color style='color:#f29e38'>8.0%</color></b>。",
             "Icon": "SkillIcon_1308_Rank4"
         }
     },
@@ -4022,8 +4022,8 @@ var _avatarrank_ = {
         },
         "Live": {
             "Rank": 5,
-            "Name": "Strewn Souls on Erased Earths",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Name": "崇岩支离，千身飘零",
+            "Desc": "战技等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级，天赋等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级。",
             "Icon": "SkillIcon_1308_BP"
         }
     },
@@ -4054,8 +4054,8 @@ var _avatarrank_ = {
         },
         "Live": {
             "Rank": 6,
-            "Name": "Apocalypse, the Emancipator",
-            "Desc": "Increases the All-Type RES PEN for the Ultimate DMG dealt by Acheron by <b><color style='color:#f29e38'>20.0%</color></b>. The DMG dealt by Basic ATK and Skill will also be considered as Ultimate DMG and can reduce enemy toughness regardless of Weakness Types. When breaking Weaknesses, triggers the Lightning Weakness Break effect.",
+            "Name": "灾咎解桎梏",
+            "Desc": "黄泉造成的终结技伤害全属性抗性穿透提高<b><color style='color:#f29e38'>20.0%</color></b>，施放普攻、战技造成的伤害同时视为终结技伤害，并无视弱点属性削减敌方韧性。击破弱点时，触发雷属性的弱点击破效果。",
             "Icon": "SkillIcon_1308_Rank6"
         }
     }

@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "100901": {
         "Pre": {
-            "Name": "Spectrum Beam",
+            "Name": "スペクトル光線",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Fire DMG equal to @ <b>#1[p]</b> # of Asta's ATK to a single enemy.",
+            "Type": "通常攻撃",
+            "Tag": "単体攻撃",
+            "Desc": "指定した敵単体にアスターの攻撃力@ <b>#1[p]</b> #分の炎属性ダメージを与える。",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "100902": {
         "Pre": {
-            "Name": "Meteor Storm",
+            "Name": "スターフォール",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Bounce",
-            "Desc": "Deals Fire DMG equal to @ <b>#1[p]</b> # of Asta's ATK to a single enemy and further deals DMG for 4 extra times, with each time dealing Fire DMG equal to @ <b>#1[p]</b> # of Asta's ATK to a random enemy.",
+            "Type": "戦闘スキル",
+            "Tag": "バウンド",
+            "Desc": "指定した敵単体にアスターの攻撃力@ <b>#1[p]</b> #分の炎属性ダメージを与え、さらに4ヒットする。1ヒットごとに、ランダムな敵単体にアスターの攻撃力@ <b>#1[p]</b> #分の炎属性ダメージを与える。",
             "Params": [
                 [
                     0.25
@@ -115,11 +115,11 @@ var _avatarskill_ = {
     },
     "100903": {
         "Pre": {
-            "Name": "Astral Blessing",
+            "Name": "星空祝言",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "Support",
-            "Desc": "Increases SPD of all allies by @ <b>#1[f]</b> # for  <b>#2[f]</b>  turn(s).",
+            "Type": "必殺技",
+            "Tag": "サポート",
+            "Desc": "味方全体の速度+@ <b>#1[f]</b> #、 <b>#2[f]</b> ターン継続。",
             "Params": [
                 [
                     36.0,
@@ -195,11 +195,11 @@ var _avatarskill_ = {
     },
     "100904": {
         "Pre": {
-            "Name": "Astrometry",
+            "Name": "天象学",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "Support",
-            "Desc": "Gains 1 stack of Charging for every different enemy hit by Asta plus an extra stack if the enemy hit has Fire Weakness.<br>For every stack of Charging Asta has, all allies' ATK increases by @ <b>#1[p]</b> #, up to  <b>#2[f]</b>  time(s).<br>Starting from her second turn, Asta's Charging stack count is reduced by  <b>#3[f]</b>  at the beginning of every turn.",
+            "Type": "天賦",
+            "Tag": "サポート",
+            "Desc": "異なる敵に攻撃が命中するごとに蓄エネを1層獲得する。攻撃を受けた敵の弱点が炎属性の場合、さらに蓄エネを1層獲得する。<br>アスターが持つ蓄エネ1層につき、味方全体の攻撃力+@ <b>#1[p]</b> #、最大で <b>#2[f]</b> 回累積できる。<br>自身の2ターン目から、アスターのターンが回ってくるたびに蓄エネ層数- <b>#3[f]</b> 。",
             "Params": [
                 [
                     0.07,
@@ -289,11 +289,11 @@ var _avatarskill_ = {
     },
     "100906": {
         "Pre": {
-            "Name": "Attack",
+            "Name": "攻撃",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "敵を攻撃。戦闘に入った後、敵の対応する属性の靭性を削る。",
             "Params": [
                 []
             ],
@@ -310,11 +310,11 @@ var _avatarskill_ = {
     },
     "100907": {
         "Pre": {
-            "Name": "Miracle Flash",
+            "Name": "着想の一閃",
             "MaxLevel": 1,
-            "Type": "Technique",
+            "Type": "秘技",
             "Tag": "",
-            "Desc": "Immediately attacks the enemy. After entering battle, deals Fire DMG equal to  <b>#1[p]</b>  of Asta's ATK to all enemies.",
+            "Desc": "敵を攻撃。戦闘に入った後、敵全体にアスターの攻撃力 <b>#1[p]</b> 分の炎属性ダメージを与える。",
             "Params": [
                 [
                     0.5
@@ -342,18 +342,18 @@ var _avatarskilltree_ = {
                 "CriticalChanceBase": 0.067
             },
             "Tree1": {
-                "Name": "Sparks",
-                "Desc": "Asta's Basic ATK has a  <b><color style='color:#f29e38'>80.0%</color></b>  base chance to Burn an enemy target for  <b><color style='color:#f29e38'>3.0</color></b>  turn(s).<br>Burned enemies take Fire DoT equal to  <b><color style='color:#f29e38'>50.0%</color></b>  of DMG dealt by Asta's Basic ATK at the start of each turn.",
+                "Name": "火花",
+                "Desc": "通常攻撃を行った時、 <b><color style='color:#f29e38'>80.0%</color></b> の基礎確率で敵を燃焼状態にする、 <b><color style='color:#f29e38'>3.0</color></b> ターン継続。<br>燃焼状態の敵はターンが回ってくるたびに、アスターの通常攻撃ダメージ <b><color style='color:#f29e38'>50.0%</color></b> 分の炎属性持続ダメージを受ける。",
                 "Icon": "SkillIcon_1009_SkillTree1"
             },
             "Tree2": {
-                "Name": "Ignite",
-                "Desc": "When Asta is on the field, all allies' Fire DMG increases by  <b><color style='color:#f29e38'>18.0%</color></b> .",
+                "Name": "点火",
+                "Desc": "アスターがフィールド上にいる時、味方全体の炎属性ダメージ+ <b><color style='color:#f29e38'>18.0%</color></b> 。",
                 "Icon": "SkillIcon_1009_SkillTree2"
             },
             "Tree3": {
-                "Name": "Constellation",
-                "Desc": "Asta's DEF increases by  <b><color style='color:#f29e38'>6.0%</color></b>  for every current Charging stack she possesses.",
+                "Name": "星座",
+                "Desc": "アスターが持つ蓄エネ1層につき、自身の防御力+ <b><color style='color:#f29e38'>6.0%</color></b> 。",
                 "Icon": "SkillIcon_1009_SkillTree3"
             }
         }
@@ -364,48 +364,48 @@ var _avatarrank_ = {
     "100901": {
         "Pre": {
             "Rank": 1,
-            "Name": "Star Sings Sans Verses or Vocals",
-            "Desc": "When using Skill, deals DMG for 1 extra time to a random enemy.",
+            "Name": "星に無言の歌あり",
+            "Desc": "戦闘スキルを発動した時、さらにランダムな敵単体にダメージを1回与える。",
             "Icon": "SkillIcon_1009_Rank1"
         }
     },
     "100902": {
         "Pre": {
             "Rank": 2,
-            "Name": "Moon Speaks in Wax and Wane",
-            "Desc": "After using her Ultimate, Asta's Charging stacks will not be reduced in the next turn.",
+            "Name": "月は盈虚の意を現す",
+            "Desc": "必殺技を発動した時、アスターの次のターンの蓄エネ層数が減少しなくなる。",
             "Icon": "SkillIcon_1009_Rank2"
         }
     },
     "100903": {
         "Pre": {
             "Rank": 3,
-            "Name": "Meteor Showers for Wish and Want",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .<br>Talent Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .",
+            "Name": "黄道隕石の変",
+            "Desc": "戦闘スキルのLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。天賦のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。",
             "Icon": "SkillIcon_1009_BP"
         }
     },
     "100904": {
         "Pre": {
             "Rank": 4,
-            "Name": "Aurora Basks in Beauty and Bliss",
-            "Desc": "Asta's Energy Regeneration Rate increases by  <b><color style='color:#f29e38'>15.0%</color></b>  when she has  <b><color style='color:#f29e38'>2.0</color></b>  or more Charging stacks.",
+            "Name": "極光が顕現する時",
+            "Desc": "天賦の蓄エネが <b><color style='color:#f29e38'>2.0</color></b> 層以上の時、アスターのEP回復効率+ <b><color style='color:#f29e38'>15.0%</color></b> 。",
             "Icon": "SkillIcon_1009_Rank4"
         }
     },
     "100905": {
         "Pre": {
             "Rank": 5,
-            "Name": "Nebula Secludes in Runes and Riddles",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .<br>Basic ATK Lv. +1, up to a maximum of Lv.  <b><color style='color:#f29e38'>10</color></b> .",
+            "Name": "深空座す天体の謎",
+            "Desc": "必殺技のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。通常攻撃のLv.+1、最大Lv. <b><color style='color:#f29e38'>10</color></b> まで。",
             "Icon": "SkillIcon_1009_Ultra"
         }
     },
     "100906": {
         "Pre": {
             "Rank": 6,
-            "Name": "Cosmos Dreams in Calm and Comfort",
-            "Desc": "Charging stack(s) lost in each turn is reduced by  <b><color style='color:#f29e38'>1.0</color></b> .",
+            "Name": "銀河の下に眠る",
+            "Desc": "ターンが回ってくるたびに天賦の蓄エネ層数減少値- <b><color style='color:#f29e38'>1.0</color></b> 。",
             "Icon": "SkillIcon_1009_Rank6"
         }
     }

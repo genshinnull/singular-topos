@@ -48,11 +48,11 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1306_Normal"
         },
         "Live": {
-            "Name": "Monodrama",
+            "Name": "独角戏",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Quantum DMG equal to @<b>#1[p]</b># of Sparkle's ATK to a single target enemy.",
+            "Type": "普攻",
+            "Tag": "单攻",
+            "Desc": "对指定敌方单体造成等同于花火@<b>#1[p]</b>#攻击力的量子属性伤害。",
             "Params": [
                 [
                     0.5
@@ -203,11 +203,11 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1306_BP"
         },
         "Live": {
-            "Name": "Dreamdiver",
+            "Name": "梦游鱼",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Support",
-            "Desc": "Increases the CRIT DMG of a single target ally by @<b>#1[p]</b># of Sparkle's CRIT DMG plus @<b>#2[p]</b>#, lasting for <b>#3[f]</b> turn(s). And at the same time, Advances Forward this ally's action by <b>#4[p]</b>.<br>When Sparkle uses this ability on herself, the Action Advance effect will not trigger.",
+            "Type": "战技",
+            "Tag": "辅助",
+            "Desc": "使指定我方单体的暴击伤害提高，提高数值等同于花火@<b>#1[p]</b>#暴击伤害+@<b>#2[p]</b>#，持续<b>#3[f]</b>回合，并使该目标行动提前<b>#4[p]</b>。<br>当花火对自身施放该技能时，无法触发行动提前效果。",
             "Params": [
                 [
                     0.12,
@@ -422,11 +422,11 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1306_Ultra"
         },
         "Live": {
-            "Name": "The Hero with a Thousand Faces",
+            "Name": "一人千役",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "Support",
-            "Desc": "Recovers <b>#2[f]</b> Skill Points for the team and grants all allies Cipher. For allies with Cipher, each stack of the DMG Boost effect provided by Sparkle's Talent additionally increases by @<b>#3[p]</b>#, lasting for <b>#4[f]</b> turns.",
+            "Type": "终结技",
+            "Tag": "辅助",
+            "Desc": "为我方恢复<b>#2[f]</b>个战技点，并使我方全体获得【谜诡】。持有【谜诡】的我方目标触发花火天赋造成的伤害提高效果每层额外提高@<b>#3[p]</b>#，持续<b>#4[f]</b>回合。",
             "Params": [
                 [
                     2.0,
@@ -639,11 +639,11 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1306_Passive"
         },
         "Live": {
-            "Name": "Red Herring",
+            "Name": "叙述性诡计",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "Support",
-            "Desc": "While Sparkle is on the battlefield, additionally increases the max number of Skill Points by <b>#3[f]</b>. Whenever an ally consumes 1 Skill Point, all allies' DMG dealt increases by @<b>#2[p]</b>#. This effect lasts for <b>#1[f]</b> turn(s) and can stack up to <b>#4[f]</b> time(s).",
+            "Type": "天赋",
+            "Tag": "辅助",
+            "Desc": "花火在场时，战技点上限额外增加<b>#3[f]</b>点。当我方目标每消耗1点战技点，则使我方全体造成的伤害提高@<b>#2[p]</b>#，该效果持续<b>#1[f]</b>回合，最多可叠加<b>#4[f]</b>层。",
             "Params": [
                 [
                     2.0,
@@ -767,11 +767,11 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1306_Normal"
         },
         "Live": {
-            "Name": "Attack",
+            "Name": "攻击",
             "MaxLevel": 1,
-            "Type": "",
+            "Type": "dev_连携",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "攻击敌人，进入战斗后削弱敌方目标对应属性韧性。",
             "Params": [
                 []
             ],
@@ -810,11 +810,11 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1306_Maze"
         },
         "Live": {
-            "Name": "Unreliable Narrator",
+            "Name": "不可靠叙事者",
             "MaxLevel": 1,
-            "Type": "Technique",
-            "Tag": "Support",
-            "Desc": "Using the Technique grants all allies Misdirect for <b>#2[f]</b> seconds. Characters with Misdirect will not be detected by enemies, and entering battle in the Misdirect state recovers <b>#1[f]</b> Skill Point(s) for the team.",
+            "Type": "秘技",
+            "Tag": "辅助",
+            "Desc": "使用秘技后，我方全体进入持续<b>#2[f]</b>秒的【迷误】状态。【迷误】状态下不会被敌人发现。【迷误】状态期间进入战斗时为我方恢复<b>#1[f]</b>个战技点。",
             "Params": [
                 [
                     3.0,
@@ -865,18 +865,18 @@ var _avatarskilltree_ = {
                 "StatusResistanceBase": 0.1
             },
             "Tree1": {
-                "Name": "Almanac",
-                "Desc": "When using Basic ATK, additionally regenerates <b><color style='color:#f29e38'>10.0</color></b> Energy.",
+                "Name": "岁时记",
+                "Desc": "施放普攻时额外恢复<b><color style='color:#f29e38'>10.0</color></b>点能量。",
                 "Icon": "SkillIcon_1306_SkillTree1"
             },
             "Tree2": {
-                "Name": "Artificial Flower",
-                "Desc": "The CRIT DMG Boost effect provided by the Skill will be extended until the start of the target's next turn.",
+                "Name": "人造花",
+                "Desc": "战技提供的暴击伤害提高效果会延长到目标下一个回合开始。",
                 "Icon": "SkillIcon_1306_SkillTree2"
             },
             "Tree3": {
-                "Name": "Nocturne",
-                "Desc": "Increases all allies' ATK by <b><color style='color:#f29e38'>15.0%</color></b>. When there are 1/2/3 Quantum-Type allies in the team, additionally increases Quantum-Type allies' ATK by <b><color style='color:#f29e38'>5.0%</color></b>/<b><color style='color:#f29e38'>15.0%</color></b>/<b><color style='color:#f29e38'>30.0%</color></b>.",
+                "Name": "夜想曲",
+                "Desc": "我方全体的攻击力提高<b><color style='color:#f29e38'>15.0%</color></b>。当我方队伍中存在1名/2名/3名量子属性的角色时，我方量子属性的角色的攻击力额外提高<b><color style='color:#f29e38'>5.0%</color></b>/<b><color style='color:#f29e38'>15.0%</color></b>/<b><color style='color:#f29e38'>30.0%</color></b>。",
                 "Icon": "SkillIcon_1306_SkillTree3"
             }
         }
@@ -893,8 +893,8 @@ var _avatarrank_ = {
         },
         "Live": {
             "Rank": 1,
-            "Name": "Suspension of Disbelief",
-            "Desc": "The Cipher effect granted by the Ultimate lasts for 1 extra turn. All allies with Cipher have their ATK increased by <b><color style='color:#f29e38'>40.0%</color></b>.",
+            "Name": "悬置怀疑",
+            "Desc": "终结技施加的【谜诡】的持续时间额外增加1回合，持有【谜诡】的我方目标攻击力提高<b><color style='color:#f29e38'>40.0%</color></b>。",
             "Icon": "SkillIcon_1306_Rank1"
         }
     },
@@ -907,8 +907,8 @@ var _avatarrank_ = {
         },
         "Live": {
             "Rank": 2,
-            "Name": "Purely Fictitious",
-            "Desc": "Every stack of the Talent's effect allows allies to additionally ignore <b><color style='color:#f29e38'>8.0%</color></b> of the target's DEF when dealing DMG.",
+            "Name": "虚构无端",
+            "Desc": "天赋每层效果额外使我方目标造成伤害时无视目标<b><color style='color:#f29e38'>8.0%</color></b>的防御力。",
             "Icon": "SkillIcon_1306_Rank2"
         }
     },
@@ -921,8 +921,8 @@ var _avatarrank_ = {
         },
         "Live": {
             "Rank": 3,
-            "Name": "Pipedream",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Name": "梦幻泡影",
+            "Desc": "战技等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级；普攻等级+1，最多不超过<b><color style='color:#f29e38'>10</color></b>级。",
             "Icon": "SkillIcon_1306_BP"
         }
     },
@@ -935,8 +935,8 @@ var _avatarrank_ = {
         },
         "Live": {
             "Rank": 4,
-            "Name": "Life Is a Gamble",
-            "Desc": "The Ultimate recovers 1 more Skill Point. The Talent additionally increases the Max Skill Points by 1.",
+            "Name": "游戏人间",
+            "Desc": "终结技可以额外恢复1点战技点，天赋的战技点上限增加效果额外增加1点。",
             "Icon": "SkillIcon_1306_Rank4"
         }
     },
@@ -949,8 +949,8 @@ var _avatarrank_ = {
         },
         "Live": {
             "Rank": 5,
-            "Name": "Parallax Truth",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Name": "双面真相",
+            "Desc": "终结技等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级；天赋等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级。",
             "Icon": "SkillIcon_1306_Ultra"
         }
     },
@@ -963,8 +963,8 @@ var _avatarrank_ = {
         },
         "Live": {
             "Rank": 6,
-            "Name": "Narrative Polysemy",
-            "Desc": "The CRIT DMG Boost effect provided by the Skill additionally increases by an amount equal to <b><color style='color:#f29e38'>30.0%</color></b> of Sparkle's CRIT DMG. When Sparkle uses Skill, her Skill's CRIT DMG Boost effect will apply to all allies with Cipher. When Sparkle uses her Ultimate, any single ally who benefits from her Skill's CRIT DMG Boost will spread that effect to allies with Cipher.",
+            "Name": "多重解答",
+            "Desc": "战技的暴击伤害提高效果额外提高，提高数值等同于花火暴击伤害的<b><color style='color:#f29e38'>30.0%</color></b>，花火施放战技时，使战技的暴击伤害提高效果对持有【谜诡】的队友都会生效，花火施放终结技时，若我方单体中有目标持有战技的暴击伤害提高效果，使该效果扩散至持有【谜诡】的队友。",
             "Icon": "SkillIcon_1306_Rank6"
         }
     }

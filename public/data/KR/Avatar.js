@@ -4,8 +4,8 @@ var _avatar = [
     {
         "_id": 1310,
         "Ver": "2.3v1",
-        "Name": "Firefly",
-        "Desc": "A member of the Stellaron Hunters, wearing a set of mechanized armor known as \"SAM.\" Her character is marked by unwavering loyalty and determination.<br>Engineered as a weapon against the Swarm, she experiences accelerated growth, but a tragically shortened lifespan.<br>She joined the Stellaron Hunters in search of a way to defy her fated demise.",
+        "Name": "流萤",
+        "Desc": "星核猎手成员，身着机械装甲「萨姆」战斗。忠于任务，性格坚强。<br>作为战胜虫群的兵器而诞生，其生长速度异于常人，但生命非常短暂。<br>为了找寻「生」的机会而加入星核猎手，找寻违抗命运的方式。",
         "Rarity": 5,
         "Element": "Fire",
         "Path": "Destruction",
@@ -59,8 +59,8 @@ var _avatar = [
     {
         "_id": 1314,
         "Ver": "2.3v1",
-        "Name": "Jade",
-        "Desc": "A senior manager in the IPC Strategic Investment Department and one of the Ten Stonehearts, known for her cornerstone \"Jade of Credit.\"<br>A cold and elegant moneylender, she is skilled at understanding the human heart, with a personal hobby called \"Bonajade Exchange.\"<br>She's willing to wait patiently for high-value acquisitions and adept at extracting value from seemingly destitute clients.",
+        "Name": "翡翠",
+        "Desc": "星际和平公司「战略投资部」的高级干部，「石心十人」之一，基石为「典贷翡翠」。<br>冷艳优雅的放贷人，善于洞悉人心，有着名为「慈玉典押」的个人爱好。<br>愿意为获取高价值的事物耐心等待，也擅长从看似一无所有的客户身上榨取价值。",
         "Rarity": 5,
         "Element": "Quantum",
         "Path": "Erudition",
@@ -112,8 +112,8 @@ var _avatar = [
     {
         "_id": 1309,
         "Ver": "2.2v5",
-        "Name": "Robin",
-        "Desc": "A Halovian singer who was born in Penacony and has risen to cosmic fame. An elegant and demure young lady.<br>This time, she has been invited home by The Family to grace everyone with song during the Charmony Festival.<br>She can use the power of \"Harmony\" to broadcast her music, manifesting \"resonance\" among not only her fans but all manner of lifeforms.",
+        "Name": "知更鸟",
+        "Desc": "出生于匹诺康尼，闻名银河的天环族歌者，举止从容优雅的少女。<br>此次受家族宴请回到故乡，在「谐乐大典」为众宾献歌一曲。<br>可以依靠「同谐」的力量传递歌声，在歌迷乃至万界生灵之中展现「共鸣」。",
         "Rarity": 5,
         "Element": "Phys",
         "Path": "Harmony",
@@ -169,8 +169,8 @@ var _avatar = [
     {
         "_id": 1315,
         "Ver": "2.2v5",
-        "Name": "Boothill",
-        "Desc": "A cyborg cowboy drifting among the stars. Extremely optimistic and unrestrained.<br>He is a member of the Galaxy Rangers who swore to punish the wretched by any and all means...<br>His flamboyant and brash actions were all to draw the attention of the Interastral Peace Corporation — the target of his revenge.",
+        "Name": "波提欧",
+        "Desc": "浪迹银河的改造人牛仔，极度乐观、放荡不羁。<br>身为「巡海游侠」的一员，为惩奸除恶，可以无所不用其极——<br>高调行事的背后，渴望以此引起复仇对象「星际和平公司」的注意。",
         "Rarity": 5,
         "Element": "Phys",
         "Path": "Hunt",
@@ -227,8 +227,8 @@ var _avatar = [
     {
         "_id": 8005,
         "Ver": "2.2v5",
-        "Name": "Trailblazer",
-        "Desc": "A {F#girl}{M#boy} who boarded the Astral Express.<br>They chose to travel with the Astral Express to eliminate the dangers posed by the Stellaron.",
+        "Name": "{NICKNAME}",
+        "Desc": "登上星穹列车的{F#少女}{M#少年}。<br>为了消除星核带来的危机，选择与星穹列车同行。",
         "Rarity": 5,
         "Element": "Imaginary",
         "Path": "Harmony",
@@ -284,8 +284,8 @@ var _avatar = [
     {
         "_id": 8006,
         "Ver": "2.2v5",
-        "Name": "Trailblazer",
-        "Desc": "A {F#girl}{M#boy} who boarded the Astral Express.<br>They chose to travel with the Astral Express to eliminate the dangers posed by the Stellaron.",
+        "Name": "{NICKNAME}",
+        "Desc": "登上星穹列车的{F#少女}{M#少年}。<br>为了消除星核带来的危机，选择与星穹列车同行。",
         "Rarity": 5,
         "Element": "Imaginary",
         "Path": "Harmony",
@@ -341,8 +341,8 @@ var _avatar = [
     {
         "_id": 1301,
         "Ver": "2.1",
-        "Name": "Gallagher",
-        "Desc": "A security officer of the Bloodhound Family at Penacony. He is always courteous toward visiting guests but keeps his vigilance about him. He seems to carry a weight of a complicated past, yet he never voluntarily divulges any details.",
+        "Name": "加拉赫",
+        "Desc": "匹诺康尼猎犬家系的治安官，对来访宾客以礼相待，但保有戒心。似乎有着诸多往事，却从不主动提及。",
         "Rarity": 4,
         "Element": "Fire",
         "Path": "Abundance",
@@ -399,8 +399,8 @@ var _avatar = [
     {
         "_id": 1304,
         "Ver": "2.1",
-        "Name": "Aventurine",
-        "Desc": "A high-ranking executive of the IPC's Strategic Investment Department.<br>A risk-taker, his constant smile makes it difficult for people to discern his true feelings.",
+        "Name": "砂金",
+        "Desc": "星际和平公司「战略投资部」的高层成员。<br>风险爱好者，常面带笑容，真心却难以揣测。",
         "Rarity": 5,
         "Element": "Imaginary",
         "Path": "Preservation",
@@ -456,8 +456,8 @@ var _avatar = [
     {
         "_id": 1308,
         "Ver": "2.1",
-        "Name": "Acheron",
-        "Desc": "A drifter claiming to be a Galaxy Ranger. Her true name is unknown.<br>She walks the cosmos alone, carrying with her a long sword.",
+        "Name": "黄泉",
+        "Desc": "自称「巡海游侠」的旅人，本名不详。<br>身佩一柄长刀，独行银河。",
         "Rarity": 5,
         "Element": "Elec",
         "Path": "Nihility",
@@ -517,8 +517,8 @@ var _avatar = [
     {
         "_id": 1306,
         "Ver": "2.0",
-        "Name": "Sparkle",
-        "Desc": "A member of the Masked Fools. Inscrutable and unscrupulous.<br>A dangerous maestro of theatrics, utterly engrossed in the art of performance. Adorned with innumerable masks, she is the hero with a thousand faces.<br>Wealth, status, power... None of those matters to Sparkle. The only thing that can get her attention is \"amusement.\"",
+        "Name": "花火",
+        "Desc": "「假面愚者」的成员之一，难以捉摸，不择手段。<br>危险的戏剧大师，沉迷于扮演，身怀千张假面，能化万种面相。<br>财富、地位、权利…于花火而言都不重要，能让她出手的，唯有「乐趣」。",
         "Rarity": 5,
         "Element": "Quantum",
         "Path": "Harmony",
@@ -571,8 +571,8 @@ var _avatar = [
     {
         "_id": 1307,
         "Ver": "2.0",
-        "Name": "Black Swan",
-        "Desc": "A Memokeeper of the Garden of Recollection. An indolent and mysterious soothsayer.<br>\"Remembrance\" of men are hers to heed, threads of fate are hers to tug.",
+        "Name": "黑天鹅",
+        "Desc": "流光忆庭的忆者，慵懒神秘的占卜师。<br>耐心聆听他人「记忆」，诸般命运尽在掌握。",
         "Rarity": 5,
         "Element": "Wind",
         "Path": "Nihility",
@@ -625,8 +625,8 @@ var _avatar = [
     {
         "_id": 1312,
         "Ver": "2.0",
-        "Name": "Misha",
-        "Desc": "A well-behaved young man serving as a hotel bellboy in Penacony.<br>Misha has a great longing for the Nameless and dreams of one day embarking on a journey of his own.",
+        "Name": "米沙",
+        "Desc": "匹诺康尼酒店的门童侍应，乖巧懂事的小男孩。<br>对无名客抱有极大憧憬，梦想有朝一日自己也能踏上旅途。",
         "Rarity": 4,
         "Element": "Ice",
         "Path": "Destruction",
@@ -679,8 +679,8 @@ var _avatar = [
     {
         "_id": 1214,
         "Ver": "1.6",
-        "Name": "Xueyi",
-        "Desc": "Judge of the Ten-Lords Commission, which presides over the jurisdiction of life and death on the Luofu.<br>For years after her death, she inhabited a puppet body and returned to the world to fulfill her mission.",
+        "Name": "雪衣",
+        "Desc": "仙舟「罗浮」上监察生死的机构「十王司」的判官。<br>早已身死道消多年，借偃偶身躯「还阳」，履行使命。",
         "Rarity": 4,
         "Element": "Quantum",
         "Path": "Destruction",
@@ -732,8 +732,8 @@ var _avatar = [
     {
         "_id": 1303,
         "Ver": "1.6",
-        "Name": "Ruan Mei",
-        "Desc": "A member of the Genius Society and an expert in life sciences. She teamed up with Herta and others to develop the Simulated Universe.",
+        "Name": "阮•梅",
+        "Desc": "天才俱乐部会员，生命科学领域专家，与黑塔等人联手研发模拟宇宙。",
         "Rarity": 5,
         "Element": "Ice",
         "Path": "Harmony",
@@ -785,8 +785,8 @@ var _avatar = [
     {
         "_id": 1305,
         "Ver": "1.6",
-        "Name": "Dr. Ratio",
-        "Desc": "Member of the Intelligentsia Guild.<br>Eccentric temperament, sharp-tongued but with an elegant demeanor.<br>The face under the strange alabaster head sculpture is apparently unexpectedly handsome.",
+        "Name": "真理医生",
+        "Desc": "博识学会学者。<br>性情古怪、言辞刻薄却又风度翩翩。<br>奇异石膏头雕下的面容似乎出人意料的俊美。",
         "Rarity": 5,
         "Element": "Imaginary",
         "Path": "Hunt",
@@ -838,8 +838,8 @@ var _avatar = [
     {
         "_id": 1215,
         "Ver": "1.5",
-        "Name": "Hanya",
-        "Desc": "One of the judges of the Xianzhou Luofu's Ten-Lords Commission.<br>Ordained by the Ten-Lords and wielding the authority of the Oracle Brush, she reads the multitudes of human sins and transgressions, then issues punishments and karmic retribution.",
+        "Name": "寒鸦",
+        "Desc": "仙舟「罗浮」十王司的判官之一。<br>受命十王，执掌冥谶天笔，读取罪业种种，并下达业报判罚。",
         "Rarity": 4,
         "Element": "Phys",
         "Path": "Harmony",
@@ -891,8 +891,8 @@ var _avatar = [
     {
         "_id": 1217,
         "Ver": "1.5",
-        "Name": "Huohuo",
-        "Desc": "A trainee Ten-Lords Commission Judge of the Xianzhou Luofu, she is a young foxian girl possessed by a heliobus.<br>She is a timid and weak girl who is afraid of all kinds of strange things, but is responsible for luring and subduing evil spirits.",
+        "Name": "藿藿",
+        "Desc": "仙舟罗浮的十王司见习判官，被岁阳附身的狐人小女孩。<br>性格怯懦，弱小可怜，害怕种种怪异之事却肩负起勾摄邪魔的职责。",
         "Rarity": 5,
         "Element": "Wind",
         "Path": "Abundance",
@@ -944,8 +944,8 @@ var _avatar = [
     {
         "_id": 1302,
         "Ver": "1.5",
-        "Name": "Argenti",
-        "Desc": "A paragon knight of the Knights of Beauty who is piously seeking his missing Aeon, Idrila the Beauty.<br>Forthright and candid, he wanders the cosmos espousing the virtues of Idrila's good name.",
+        "Name": "银枝",
+        "Desc": "「纯美骑士团」的古典骑士，虔诚地仰慕着已失踪的「纯美」星神伊德莉拉。<br>为人正直、光明磊落，于宇宙中漫游，宣扬伊德莉拉的美名。",
         "Rarity": 5,
         "Element": "Phys",
         "Path": "Erudition",
@@ -998,8 +998,8 @@ var _avatar = [
     {
         "_id": 1112,
         "Ver": "1.4",
-        "Name": "Topaz & Numby",
-        "Desc": "Topaz is the Leader of the Special Debts Picket Team and high-level manager of the Strategic Investment Department under the Interastral Peace Corporation.<br>A member of the \"Ten Stonehearts\" at a young age, Topaz's foundational expertise is \"debt retrieval.\"<br>Her partner, the Warp Trotter \"Numby,\" is also capable of keenly perceiving where \"riches\" are located, ensuring that jobs based in security, debt collection, and actuarial varieties are of no great challenge.<br>At presently they are traveling the cosmos together, seeking all manner of liability disputes that might be affecting the stable progression of the IPC's businesses.",
+        "Name": "托帕&账账",
+        "Desc": "星际和平公司旗下「战略投资部」高级干部托帕，领导特殊债务纠察小组。<br>年纪轻轻便已成为「石心十人」之一，基石为「催讨黄玉」。<br>搭档次元扑满「账账」则能敏锐感知「财富」所在，即便是安保、催债、精算等工作也不在话下。<br>如今他们正一同巡行银河，追究各类影响公司业务开展的债务纠纷。",
         "Rarity": 5,
         "Element": "Fire",
         "Path": "Hunt",
@@ -1051,8 +1051,8 @@ var _avatar = [
     {
         "_id": 1210,
         "Ver": "1.4",
-        "Name": "Guinaifen",
-        "Desc": "A performance artist visiting the Xianzhou Luofu — in other words, a street performer.<br>She's chasing a new life on the Luofu when not concerned with food and shelter.",
+        "Name": "桂乃芬",
+        "Desc": "客居仙舟「罗浮」的行为艺术家——或者说，街头艺人。<br>在三餐温饱之余，追逐着自己在罗浮的新生活。",
         "Rarity": 4,
         "Element": "Fire",
         "Path": "Nihility",
@@ -1104,8 +1104,8 @@ var _avatar = [
     {
         "_id": 1212,
         "Ver": "1.4",
-        "Name": "Jingliu",
-        "Desc": "Former Sword Champion of the Luofu, and the creator of the Cloud Knights' legends of undefeated might.<br>Now, her name has been wiped from the records, and she is a traitor of the Xianzhou walking on the fine line between sanity and mara-struck.",
+        "Name": "镜流",
+        "Desc": "曾经的罗浮剑首，云骑军不败盛名的缔造者。<br>而今其名字已被抹去，成为行走于魔阴身边缘的仙舟叛徒。",
         "Rarity": 5,
         "Element": "Ice",
         "Path": "Destruction",
@@ -1158,8 +1158,8 @@ var _avatar = [
     {
         "_id": 1110,
         "Ver": "1.3",
-        "Name": "Lynx",
-        "Desc": "A Belobogian Snow Plains Explorer, and the youngest of the Landau siblings.<br>Calm and collected, with a strong drive for action. Often embarks on solo adventures to explore the snowy wilderness.",
+        "Name": "玲可",
+        "Desc": "贝洛伯格的雪原探险家，朗道家的小妹妹。<br>性格淡定，行动力极强。常常孤身前往雪原探险。",
         "Rarity": 4,
         "Element": "Quantum",
         "Path": "Abundance",
@@ -1211,8 +1211,8 @@ var _avatar = [
     {
         "_id": 1208,
         "Ver": "1.3",
-        "Name": "Fu Xuan",
-        "Desc": "Head of the Divination Commission on the Luofu.<br>The person who uses the third eye and Matrix of Prescience to foretell the route of Xianzhou and the outcomes of events.",
+        "Name": "符玄",
+        "Desc": "仙舟「罗浮」太卜司之首。<br>凭借第三眼与穷观阵为仙舟占算航路，预卜事务吉凶。",
         "Rarity": 5,
         "Element": "Quantum",
         "Path": "Preservation",
@@ -1264,8 +1264,8 @@ var _avatar = [
     {
         "_id": 1213,
         "Ver": "1.3",
-        "Name": "Dan Heng • Imbibitor Lunae",
-        "Desc": "Dan Heng's true form from his Vidyadhara lineage carries the residual power left behind by his past incarnation, the Imbibitor Lunae.<br>Upon accepting the majestic horns atop his crown, he must accept all the merits and faults attributed to that sinner.",
+        "Name": "丹恒•饮月",
+        "Desc": "丹恒身为持明族的本相，其上一世「饮月君」所遗存的力量。<br>接受了额顶的峥嵘角冠，就要接受那罪人所立的一切功过。",
         "Rarity": 5,
         "Element": "Imaginary",
         "Path": "Destruction",
@@ -1321,8 +1321,8 @@ var _avatar = [
     {
         "_id": 1005,
         "Ver": "1.2",
-        "Name": "Kafka",
-        "Desc": "A member of the Stellaron Hunters. A dashing, collected, and professional beauty.<br>Used the enchantment of Spirit Whisper to set up Trailblazer to absorb the Stellaron.<br>Her hobby is shopping for and organizing her collection of coats.",
+        "Name": "卡芙卡",
+        "Desc": "「星核猎手」的成员，潇洒从容的职业装丽人。<br>利用言灵术，设计令{NICKNAME}吸收星核。<br>爱好是购买及整理大衣。",
         "Rarity": 5,
         "Element": "Elec",
         "Path": "Nihility",
@@ -1365,8 +1365,8 @@ var _avatar = [
             "사문영"
         ],
         "Camp": 101,
-        "ISN": "",
-        "ISD": "",
+        "ISN": "test_暂未创作",
+        "ISD": "test_暂未创作",
         "V": [
             "Pre"
         ]
@@ -1374,8 +1374,8 @@ var _avatar = [
     {
         "_id": 1111,
         "Ver": "1.2",
-        "Name": "Luka",
-        "Desc": "The boxing champion in Belobog's Underworld, and one of Wildfire's most capable fighters.<br>The consecutive reigning champion of the Fight Club, whose enthusiasm inspires children of the Underworld to dream big.",
+        "Name": "卢卡",
+        "Desc": "贝洛伯格下层区的冠军拳手，「地火」的得力干将之一。<br>搏击俱乐部的蝉联冠军，以自身的热情激励着下层区有梦想的孩子们。",
         "Rarity": 4,
         "Element": "Phys",
         "Path": "Nihility",
@@ -1428,8 +1428,8 @@ var _avatar = [
     {
         "_id": 1205,
         "Ver": "1.2",
-        "Name": "Blade",
-        "Desc": "A member of the Stellaron Hunters, and a swordsman who abandoned his body to become a blade.<br>Pledges loyalty to \"Destiny's Slave,\" and possesses a terrifying self-healing ability.",
+        "Name": "刃",
+        "Desc": "「星核猎手」的成员，弃身锋刃的剑客。<br>效忠于「命运的奴隶」，拥有可怖的自愈能力。",
         "Rarity": 5,
         "Element": "Wind",
         "Path": "Destruction",
@@ -1482,8 +1482,8 @@ var _avatar = [
     {
         "_id": 1006,
         "Ver": "1.1",
-        "Name": "Silver Wolf",
-        "Desc": "A member of the Stellaron Hunters and a genius hacker.<br>She sees the universe as a massive immersive simulation game and has fun with it.<br>She's mastered the skill known as \"aether editing,\" which can be used to tamper with the data of reality.",
+        "Name": "银狼",
+        "Desc": "「星核猎手」的成员，骇客高手。<br>将宇宙视作大型沉浸式模拟游戏，玩乐其中。<br>掌握了能够修改现实数据的「以太编辑」。",
         "Rarity": 5,
         "Element": "Quantum",
         "Path": "Nihility",
@@ -1535,8 +1535,8 @@ var _avatar = [
     {
         "_id": 1203,
         "Ver": "1.1",
-        "Name": "Luocha",
-        "Desc": "Carrying a coffin wherever he goes, he is a foreign trader who came from beyond the stellar seas.<br>Has excellent medical skills.",
+        "Name": "罗刹",
+        "Desc": "随身携带着棺椁，自天之外海而来的化外行商。<br>医术精湛。",
         "Rarity": 5,
         "Element": "Imaginary",
         "Path": "Abundance",
@@ -1588,8 +1588,8 @@ var _avatar = [
     {
         "_id": 1207,
         "Ver": "1.1",
-        "Name": "Yukong",
-        "Desc": "Head of the Sky-Faring Commission on the Xianzhou Luofu. Yukong was a seasoned pilot and a deadshot.<br>Since heading up the commission, she's been buried under mountains of paperwork.",
+        "Name": "驭空",
+        "Desc": "仙舟「罗浮」天舶司的首领，久历战阵的飞行士与射手。<br>而今却陷于繁冗公务，难以抽身。",
         "Rarity": 4,
         "Element": "Imaginary",
         "Path": "Harmony",
@@ -1641,8 +1641,8 @@ var _avatar = [
     {
         "_id": 1001,
         "Ver": "1.0",
-        "Name": "March 7th",
-        "Desc": "A girl who once slumbered in eternal ice and knows nothing about her past.<br>To find out the truth about her origins, she decided to travel with the Astral Express.<br>As of right now, she has prepared about 67 different versions of her life story for herself.",
+        "Name": "三月七",
+        "Desc": "一度沉睡于恒冰，对过去一无所知的少女。<br>为了寻找身世的真相，选择与星穹列车同行。<br>目前为自己准备了约六十七种「身世故事」。",
         "Rarity": 4,
         "Element": "Ice",
         "Path": "Preservation",
@@ -1685,8 +1685,8 @@ var _avatar = [
             "정혜원"
         ],
         "Camp": 100,
-        "ISN": "",
-        "ISD": "",
+        "ISN": "test_今日穿搭",
+        "ISD": "test_她望着镜子中的自己，认真打量着服饰的每一处细节。<br>衣领熨烫平整，袖子没有褶皱，最后是相机检查——全部搞定！<br>果然这样的穿搭，才是最适合自己，也是最「还原」自己的嘛。<br>虽然不知道曾经的自己会做些什么，但是今天的自己要做的事情，已经确定啦：<br>「出发前，再拍个照吧！」",
         "V": [
             "Pre"
         ]
@@ -1694,8 +1694,8 @@ var _avatar = [
     {
         "_id": 1002,
         "Ver": "1.0",
-        "Name": "Dan Heng",
-        "Desc": "A cold and reserved young man who is reticent about his past.<br>To avoid his kin, he decided to travel with the Astral Express.",
+        "Name": "丹恒",
+        "Desc": "对自己的过去讳莫如深，清冷寡言的青年。<br>为了躲避血裔同族，选择与星穹列车同行。",
         "Rarity": 4,
         "Element": "Wind",
         "Path": "Hunt",
@@ -1747,8 +1747,8 @@ var _avatar = [
     {
         "_id": 1003,
         "Ver": "1.0",
-        "Name": "Himeko",
-        "Desc": "The one who repaired the Astral Express.<br>To witness the vast starry sky, she decided to travel with the Astral Express.<br>Her hobby is brewing hand-made coffee.",
+        "Name": "姬子",
+        "Desc": "星穹列车的修复者。<br>为了见证广阔的星空，选择与星穹列车同行。<br>爱好是制作手调咖啡。",
         "Rarity": 5,
         "Element": "Fire",
         "Path": "Erudition",
@@ -1800,8 +1800,8 @@ var _avatar = [
     {
         "_id": 1004,
         "Ver": "1.0",
-        "Name": "Welt",
-        "Desc": "A seasoned member of the Express Crew.<br>The passion buried in his heart burns anew as he enjoys this fresh adventure.<br>Occasionally, he would sketch the experiences in a notebook.",
+        "Name": "瓦尔特",
+        "Desc": "老成持重的列车组前辈。<br>享受着久违的冒险奇遇，心底埋藏的热血再度燃烧。<br>偶尔还会将经历的冒险旅程画在本子里。",
         "Rarity": 5,
         "Element": "Imaginary",
         "Path": "Nihility",
@@ -1853,8 +1853,8 @@ var _avatar = [
     {
         "_id": 1008,
         "Ver": "1.0",
-        "Name": "Arlan",
-        "Desc": "The head of Herta Space Station's Security Department.<br>This quiet boy hopes to protect the researchers who value their pursuit of knowledge, and to help them to complete their work.",
+        "Name": "阿兰",
+        "Desc": "空间站「黑塔」的防卫科负责人。<br>不善言辞，希望保护珍视研究的人们顺利完成他们的研究。",
         "Rarity": 4,
         "Element": "Elec",
         "Path": "Destruction",
@@ -1906,8 +1906,8 @@ var _avatar = [
     {
         "_id": 1009,
         "Ver": "1.0",
-        "Name": "Asta",
-        "Desc": "The lead researcher of Herta Space Station and a lady from a renowned family.<br>She's an astronomer overflowing with curiosity, and excels at managing the disparate staff of the space station.",
+        "Name": "艾丝妲",
+        "Desc": "空间站「黑塔」的站长，出身名门的大小姐。<br>好奇心旺盛的天文研究者，擅长管理空间站各抒己见的科员。",
         "Rarity": 4,
         "Element": "Fire",
         "Path": "Harmony",
@@ -1959,8 +1959,8 @@ var _avatar = [
     {
         "_id": 1013,
         "Ver": "1.0",
-        "Name": "Herta",
-        "Desc": "Member 83 of the Genius Society. The real master of the space station.<br>An incredibly intelligent yet unsympathetic scientist.",
+        "Name": "黑塔",
+        "Desc": "「天才俱乐部」#83号会员，空间站的真正主人。<br>智慧过人却毫无同理心的大科学家。",
         "Rarity": 4,
         "Element": "Ice",
         "Path": "Erudition",
@@ -2012,8 +2012,8 @@ var _avatar = [
     {
         "_id": 1101,
         "Ver": "1.0",
-        "Name": "Bronya",
-        "Desc": "Heir apparent to the Supreme Guardian of Belobog.<br>She possesses pride befitting of a princess, but also the determination and integrity of a soldier.",
+        "Name": "布洛妮娅",
+        "Desc": "贝洛伯格「大守护者」的继承人。<br>兼有公主的高傲和军人的坚贞。",
         "Rarity": 5,
         "Element": "Wind",
         "Path": "Harmony",
@@ -2065,8 +2065,8 @@ var _avatar = [
     {
         "_id": 1102,
         "Ver": "1.0",
-        "Name": "Seele",
-        "Desc": "A resident of the Underworld and the backbone of Wildfire. She goes by the alias \"Babochka.\"<br>She has a frank personality, but there is a delicate and sensitive hidden side to her deep in her heart.",
+        "Name": "希儿",
+        "Desc": "地底反抗组织「地火」的骨干，别号「蝴蝶」。<br>性格率真直爽，内心隐藏着细腻敏锐的一面。",
         "Rarity": 5,
         "Element": "Quantum",
         "Path": "Hunt",
@@ -2118,8 +2118,8 @@ var _avatar = [
     {
         "_id": 1103,
         "Ver": "1.0",
-        "Name": "Serval",
-        "Desc": "A Belobog mechanic who used to be a researcher for the Technology Division of the Architects.<br>As Gepard Landau's elder sister, her personality stands in stark contrast to her brother's.<br>She loves an ancient form of music known as \"rock 'n' roll\" that was popular before the Eternal Freeze.",
+        "Name": "希露瓦",
+        "Desc": "贝洛伯格的机械师，曾任筑城者技术部研究员。<br>身为杰帕德•朗道的姐姐，性格却与弟弟截然不同。<br>钟爱大寒潮前一种名为「摇滚」的古老音乐艺术。",
         "Rarity": 4,
         "Element": "Elec",
         "Path": "Erudition",
@@ -2171,8 +2171,8 @@ var _avatar = [
     {
         "_id": 1104,
         "Ver": "1.0",
-        "Name": "Gepard",
-        "Desc": "A captain in the Silvermane Guards and an outstanding warrior of Belobog.<br>He is meticulous and vigilant to the core and is always true to himself.",
+        "Name": "杰帕德",
+        "Desc": "银鬃铁卫的戍卫官，贝洛伯格数一数二的战士。<br>表里如一，一丝不苟，从不懈怠。",
         "Rarity": 5,
         "Element": "Ice",
         "Path": "Preservation",
@@ -2224,8 +2224,8 @@ var _avatar = [
     {
         "_id": 1105,
         "Ver": "1.0",
-        "Name": "Natasha",
-        "Desc": "A doctor from the Underworld and a caregiver of children.<br>Alongside her kindness and caring, she also has a hidden dangerous side.",
+        "Name": "娜塔莎",
+        "Desc": "贝洛伯格下层区的医生，也是孩子们的照料者。<br>性格温柔可亲、又藏着危险的一面。",
         "Rarity": 4,
         "Element": "Phys",
         "Path": "Abundance",
@@ -2277,8 +2277,8 @@ var _avatar = [
     {
         "_id": 1106,
         "Ver": "1.0",
-        "Name": "Pela",
-        "Desc": "An intelligence officer for the Silvermane Guards.<br>She has a serious personality and is revered by other members of the Silvermane Guards.",
+        "Name": "佩拉",
+        "Desc": "银鬃铁卫的情报官。<br>性格认真，深受铁卫成员们敬畏。",
         "Rarity": 4,
         "Element": "Ice",
         "Path": "Nihility",
@@ -2330,8 +2330,8 @@ var _avatar = [
     {
         "_id": 1107,
         "Ver": "1.0",
-        "Name": "Clara",
-        "Desc": "A vagrant girl who lives with robots.<br>She is introverted, gentle, and has a pure heart.<br>She wishes for all Underworlders to become a family.",
+        "Name": "克拉拉",
+        "Desc": "与机械生活在一起的流浪少女。<br>内向、温柔，有一颗纯粹的心。<br>渴望下层区的大家都能成为彼此的「家人」。",
         "Rarity": 5,
         "Element": "Phys",
         "Path": "Destruction",
@@ -2383,8 +2383,8 @@ var _avatar = [
     {
         "_id": 1108,
         "Ver": "1.0",
-        "Name": "Sampo",
-        "Desc": "A merchant who freely travels between the Overworld and the Underworld.<br>He acts like he is everyone's friend, is enthusiastically humorous, and is good at bantering.",
+        "Name": "桑博",
+        "Desc": "地表和地底之间来去自如的行商。<br>自来熟，热情幽默，习惯插科打诨。",
         "Rarity": 4,
         "Element": "Wind",
         "Path": "Nihility",
@@ -2436,8 +2436,8 @@ var _avatar = [
     {
         "_id": 1109,
         "Ver": "1.0",
-        "Name": "Hook",
-        "Desc": "Boss (self-proclaimed) of an Underworld adventure squad, The Moles.<br>She loves freedom and sees life as a series of adventures.",
+        "Name": "虎克",
+        "Desc": "地底冒险团队「鼹鼠党」的老大（自封）。<br>热爱自由，将生活视为一场又一场冒险。",
         "Rarity": 4,
         "Element": "Fire",
         "Path": "Destruction",
@@ -2490,8 +2490,8 @@ var _avatar = [
     {
         "_id": 1201,
         "Ver": "1.0",
-        "Name": "Qingque",
-        "Desc": "Diviner of the Divination Commission on the Xianzhou Luofu, and a librarian.<br>Always slacks off and is about to be demoted to a \"door guardian.\"",
+        "Name": "青雀",
+        "Desc": "仙舟「罗浮」太卜司的卜者，兼书库管理员。<br>因工作一再偷闲摸鱼，即将贬无可贬成为「掌门人」。",
         "Rarity": 4,
         "Element": "Quantum",
         "Path": "Erudition",
@@ -2544,8 +2544,8 @@ var _avatar = [
     {
         "_id": 1202,
         "Ver": "1.0",
-        "Name": "Tingyun",
-        "Desc": "Amicassador of the Sky-Faring Commission of the Xianzhou Luofu.<br>She travels with business delegates, forging trade relationships and alliances with many worlds.",
+        "Name": "停云",
+        "Desc": "仙舟「罗浮」天舶司的接渡使。<br>随商团出使过众多世界，缔结贸易与盟谊。",
         "Rarity": 4,
         "Element": "Elec",
         "Path": "Harmony",
@@ -2597,8 +2597,8 @@ var _avatar = [
     {
         "_id": 1204,
         "Ver": "1.0",
-        "Name": "Jing Yuan",
-        "Desc": "The Divine Foresight, one of the Seven Arbiter-Generals of the Xianzhou Alliance, leads the Cloud Knights of the Xianzhou Luofu.<br>A student of the Luofu's previous Sword Champion, though not known for his martial prowess.",
+        "Name": "景元",
+        "Desc": "仙舟联盟帝弓七天将之一，负责节制罗浮云骑军的「神策将军」。<br>师从前代「罗浮」剑首，但并不显名于武力。",
         "Rarity": 5,
         "Element": "Elec",
         "Path": "Erudition",
@@ -2650,8 +2650,8 @@ var _avatar = [
     {
         "_id": 1206,
         "Ver": "1.0",
-        "Name": "Sushang",
-        "Desc": "Born on the Xianzhou Yaoqing, sent to the Cloud Knights of the Luofu for military training.<br>She wields her family sword, a gift from her mother, and longs for the future she will go on to write.",
+        "Name": "素裳",
+        "Desc": "出生于仙舟「曜青」，前往「罗浮」云骑军接受历练的新兵。<br>身佩母亲赠予的家传剑器，憧憬着自己即将书写的未来。",
         "Rarity": 4,
         "Element": "Phys",
         "Path": "Hunt",
@@ -2703,8 +2703,8 @@ var _avatar = [
     {
         "_id": 1209,
         "Ver": "1.0",
-        "Name": "Yanqing",
-        "Desc": "General Jing Yuan's retainer. A gifted swordsman who hasn't even come of age.<br>No one can best Yanqing when he holds a sword in hand.",
+        "Name": "彦卿",
+        "Desc": "将军景元的侍卫，不过总角之年的御剑天才。<br>手中握剑，即立于不败之地。",
         "Rarity": 5,
         "Element": "Ice",
         "Path": "Hunt",
@@ -2756,8 +2756,8 @@ var _avatar = [
     {
         "_id": 1211,
         "Ver": "1.0",
-        "Name": "Bailu",
-        "Desc": "The High Elder of the Vidyadhara, who is also known as the \"Healer Lady\" on the Luofu.<br>She uses her unique medical science and the medical treatment that can only be provided by the Vidyadhara dragon race to save lives.",
+        "Name": "白露",
+        "Desc": "仙舟「罗浮」持明族的尊长，有「衔药龙女」之称的医士。<br>以独门医理和唯有龙脉方可施行的「医疗手段」救死扶伤。",
         "Rarity": 5,
         "Element": "Elec",
         "Path": "Abundance",
@@ -2809,8 +2809,8 @@ var _avatar = [
     {
         "_id": 8001,
         "Ver": "1.0",
-        "Name": "Trailblazer",
-        "Desc": "A {F#girl}{M#boy} who boarded the Astral Express.<br>{F#She}{M#He} chose to travel with the Astral Express to eliminate the dangers posed by the Stellaron.",
+        "Name": "{NICKNAME}",
+        "Desc": "登上星穹列车的{F#少女}{M#少年}。<br>为了消除星核带来的危机，选择与星穹列车同行。",
         "Rarity": 5,
         "Element": "Phys",
         "Path": "Destruction",
@@ -2864,8 +2864,8 @@ var _avatar = [
     {
         "_id": 8002,
         "Ver": "1.0",
-        "Name": "Trailblazer",
-        "Desc": "A {F#girl}{M#boy} who boarded the Astral Express.<br>{F#She}{M#He} chose to travel with the Astral Express to eliminate the dangers posed by the Stellaron.",
+        "Name": "{NICKNAME}",
+        "Desc": "登上星穹列车的{F#少女}{M#少年}。<br>为了消除星核带来的危机，选择与星穹列车同行。",
         "Rarity": 5,
         "Element": "Phys",
         "Path": "Destruction",
@@ -2919,8 +2919,8 @@ var _avatar = [
     {
         "_id": 8003,
         "Ver": "1.0",
-        "Name": "Trailblazer",
-        "Desc": "A {F#girl}{M#boy} who boarded the Astral Express.<br>{F#She}{M#He} chose to travel with the Astral Express to eliminate the dangers posed by the Stellaron.",
+        "Name": "{NICKNAME}",
+        "Desc": "登上星穹列车的{F#少女}{M#少年}。<br>为了消除星核带来的危机，选择与星穹列车同行。",
         "Rarity": 5,
         "Element": "Fire",
         "Path": "Preservation",
@@ -2973,8 +2973,8 @@ var _avatar = [
     {
         "_id": 8004,
         "Ver": "1.0",
-        "Name": "Trailblazer",
-        "Desc": "A {F#girl}{M#boy} who boarded the Astral Express.<br>{F#She}{M#He} chose to travel with the Astral Express to eliminate the dangers posed by the Stellaron.",
+        "Name": "{NICKNAME}",
+        "Desc": "登上星穹列车的{F#少女}{M#少年}。<br>为了消除星核带来的危机，选择与星穹列车同行。",
         "Rarity": 5,
         "Element": "Fire",
         "Path": "Preservation",
@@ -3028,363 +3028,363 @@ var _avatar = [
 
 var _item = {
     "110111": {
-        "Name": "Shattered Blade",
+        "Name": "破碎残刃",
         "Icon": "itemicon/110111.png"
     },
     "110112": {
-        "Name": "Lifeless Blade",
+        "Name": "无生残刃",
         "Icon": "itemicon/110112.png"
     },
     "110113": {
-        "Name": "Worldbreaker Blade",
+        "Name": "净世残刃",
         "Icon": "itemicon/110113.png"
     },
     "110121": {
-        "Name": "Arrow of the Beast Hunter",
+        "Name": "猎兽之矢",
         "Icon": "itemicon/110121.png"
     },
     "110122": {
-        "Name": "Arrow of the Demon Slayer",
+        "Name": "屠魔之矢",
         "Icon": "itemicon/110122.png"
     },
     "110123": {
-        "Name": "Arrow of the Starchaser",
+        "Name": "逐星之矢",
         "Icon": "itemicon/110123.png"
     },
     "110131": {
-        "Name": "Key of Inspiration",
+        "Name": "灵感之钥",
         "Icon": "itemicon/110131.png"
     },
     "110132": {
-        "Name": "Key of Knowledge",
+        "Name": "启迪之钥",
         "Icon": "itemicon/110132.png"
     },
     "110133": {
-        "Name": "Key of Wisdom",
+        "Name": "智识之钥",
         "Icon": "itemicon/110133.png"
     },
     "110141": {
-        "Name": "Endurance of Bronze",
+        "Name": "青铜的执着",
         "Icon": "itemicon/110141.png"
     },
     "110142": {
-        "Name": "Oath of Steel",
+        "Name": "寒铁的誓言",
         "Icon": "itemicon/110142.png"
     },
     "110143": {
-        "Name": "Safeguard of Amber",
+        "Name": "琥珀的坚守",
         "Icon": "itemicon/110143.png"
     },
     "110151": {
-        "Name": "Obsidian of Dread",
+        "Name": "黯淡黑曜",
         "Icon": "itemicon/110151.png"
     },
     "110152": {
-        "Name": "Obsidian of Desolation",
+        "Name": "虚空黑曜",
         "Icon": "itemicon/110152.png"
     },
     "110153": {
-        "Name": "Obsidian of Obsession",
+        "Name": "沉沦黑曜",
         "Icon": "itemicon/110153.png"
     },
     "110161": {
-        "Name": "Harmonic Tune",
+        "Name": "谐乐小调",
         "Icon": "itemicon/110161.png"
     },
     "110162": {
-        "Name": "Ancestral Hymn",
+        "Name": "家族颂歌",
         "Icon": "itemicon/110162.png"
     },
     "110163": {
-        "Name": "Stellaris Symphony",
+        "Name": "群星乐章",
         "Icon": "itemicon/110163.png"
     },
     "110171": {
-        "Name": "Seed of Abundance",
+        "Name": "丰饶之种",
         "Icon": "itemicon/110171.png"
     },
     "110172": {
-        "Name": "Sprout of Life",
+        "Name": "生命之芽",
         "Icon": "itemicon/110172.png"
     },
     "110173": {
-        "Name": "Flower of Eternity",
+        "Name": "永恒之花",
         "Icon": "itemicon/110173.png"
     },
     "110181": {
-        "Name": "Borisin Teeth",
+        "Name": "步离犬牙",
         "Icon": "itemicon/110181.png"
     },
     "110182": {
-        "Name": "Lupitoxin Sawteeth",
+        "Name": "狼毒锯牙",
         "Icon": "itemicon/110182.png"
     },
     "110183": {
-        "Name": "Moon Madness Fang",
+        "Name": "月狂獠牙",
         "Icon": "itemicon/110183.png"
     },
     "110191": {
-        "Name": "Meteoric Bullet",
+        "Name": "陨铁弹丸",
         "Icon": "itemicon/110191.png"
     },
     "110192": {
-        "Name": "Destined Expiration",
+        "Name": "命定死因",
         "Icon": "itemicon/110192.png"
     },
     "110193": {
-        "Name": "Countertemporal Shot",
+        "Name": "逆时一击",
         "Icon": "itemicon/110193.png"
     },
     "110201": {
-        "Name": "Rough Sketch",
+        "Name": "凌乱草图",
         "Icon": "itemicon/110201.png"
     },
     "110202": {
-        "Name": "Dynamic Outlining",
+        "Name": "动态线稿",
         "Icon": "itemicon/110202.png"
     },
     "110203": {
-        "Name": "Exquisite Colored Draft",
+        "Name": "精致色稿",
         "Icon": "itemicon/110203.png"
     },
     "110211": {
-        "Name": "Scattered Stardust",
+        "Name": "散逸星砂",
         "Icon": "itemicon/110211.png"
     },
     "110212": {
-        "Name": "Crystal Meteorites",
+        "Name": "流星棱晶",
         "Icon": "itemicon/110212.png"
     },
     "110213": {
-        "Name": "Divine Amber",
+        "Name": "神体琥珀",
         "Icon": "itemicon/110213.png"
     },
     "110221": {
-        "Name": "Fiery Spirit",
+        "Name": "炽情之灵",
         "Icon": "itemicon/110221.png"
     },
     "110222": {
-        "Name": "Starfire Essence",
+        "Name": "星火之精",
         "Icon": "itemicon/110222.png"
     },
     "110223": {
-        "Name": "Heaven Incinerator",
+        "Name": "焚天之魔",
         "Icon": "itemicon/110223.png"
     },
     "110231": {
-        "Name": "Firmament Note",
+        "Name": "云际音符",
         "Icon": "itemicon/110231.png"
     },
     "110232": {
-        "Name": "Celestial Section",
+        "Name": "空际小节",
         "Icon": "itemicon/110232.png"
     },
     "110233": {
-        "Name": "Heavenly Melody",
+        "Name": "天外乐章",
         "Icon": "itemicon/110233.png"
     },
     "110241": {
-        "Name": "Alien Tree Seed",
+        "Name": "异木种籽",
         "Icon": "itemicon/110241.png"
     },
     "110242": {
-        "Name": "Nourishing Honey",
+        "Name": "滋长花蜜",
         "Icon": "itemicon/110242.png"
     },
     "110243": {
-        "Name": "Myriad Fruit",
+        "Name": "万相果实",
         "Icon": "itemicon/110243.png"
     },
     "110400": {
-        "Name": "Enigmatic Ectostella",
+        "Name": "深邃的星外质",
         "Icon": "itemicon/110400.png"
     },
     "110401": {
-        "Name": "Broken Teeth of Iron Wolf",
+        "Name": "铁狼碎齿",
         "Icon": "itemicon/110401.png"
     },
     "110402": {
-        "Name": "Endotherm Chitin",
+        "Name": "恒温晶壳",
         "Icon": "itemicon/110402.png"
     },
     "110403": {
-        "Name": "Horn of Snow",
+        "Name": "风雪之角",
         "Icon": "itemicon/110403.png"
     },
     "110404": {
-        "Name": "Lightning Crown of the Past Shadow",
+        "Name": "往日之影的雷冠",
         "Icon": "itemicon/110404.png"
     },
     "110405": {
-        "Name": "Storm Eye",
+        "Name": "暴风之眼",
         "Icon": "itemicon/110405.png"
     },
     "110406": {
-        "Name": "Void Cast Iron",
+        "Name": "虚幻铸铁",
         "Icon": "itemicon/110406.png"
     },
     "110407": {
-        "Name": "Golden Crown of the Past Shadow",
+        "Name": "往日之影的金饰",
         "Icon": "itemicon/110407.png"
     },
     "110411": {
-        "Name": "Netherworld Token",
+        "Name": "幽府通令",
         "Icon": "itemicon/110411.png"
     },
     "110412": {
-        "Name": "Searing Steel Blade",
+        "Name": "过热钢刃",
         "Icon": "itemicon/110412.png"
     },
     "110413": {
-        "Name": "Gelid Chitin",
+        "Name": "苦寒晶壳",
         "Icon": "itemicon/110413.png"
     },
     "110414": {
-        "Name": "Shape Shifter's Lightning Staff",
+        "Name": "炼形者雷枝",
         "Icon": "itemicon/110414.png"
     },
     "110415": {
-        "Name": "Ascendant Debris",
+        "Name": "天人遗垢",
         "Icon": "itemicon/110415.png"
     },
     "110416": {
-        "Name": "Nail of the Ape",
+        "Name": "苍猿之钉",
         "Icon": "itemicon/110416.png"
     },
     "110417": {
-        "Name": "Suppressing Edict",
+        "Name": "镇灵敕符",
         "Icon": "itemicon/110417.png"
     },
     "114002": {
-        "Name": "Dream Flow Valve",
+        "Name": "流梦阀门",
         "Icon": "itemicon/114002.png"
     },
     "114003": {
-        "Name": "Dream Making Engine",
+        "Name": "造梦马达",
         "Icon": "itemicon/114003.png"
     },
     "114001": {
-        "Name": "Dream Collection Component",
+        "Name": "蓄梦元件",
         "Icon": "itemicon/114001.png"
     },
     "110421": {
-        "Name": "IPC Work Permit",
+        "Name": "星际和平工作证",
         "Icon": "itemicon/110421.png"
     },
     "110422": {
-        "Name": "Raging Heart",
+        "Name": "忿火之心",
         "Icon": "itemicon/110422.png"
     },
     "110423": {
-        "Name": "Dream Fridge",
+        "Name": "冷藏梦箱",
         "Icon": "itemicon/110423.png"
     },
     "110426": {
-        "Name": "Dream Flamer",
+        "Name": "炙梦喷枪",
         "Icon": "itemicon/110426.png"
     },
     "114011": {
-        "Name": "Tatters of Thought",
+        "Name": "思绪末屑",
         "Icon": "itemicon/114011.png"
     },
     "114012": {
-        "Name": "Fragments of Impression",
+        "Name": "印象残晶",
         "Icon": "itemicon/114012.png"
     },
     "114013": {
-        "Name": "Shards of Desires",
+        "Name": "欲念碎镜",
         "Icon": "itemicon/114013.png"
     },
     "113001": {
-        "Name": "Immortal Scionette",
+        "Name": "永寿幼芽",
         "Icon": "itemicon/113001.png"
     },
     "113002": {
-        "Name": "Immortal Aeroblossom",
+        "Name": "永寿天华",
         "Icon": "itemicon/113002.png"
     },
     "113003": {
-        "Name": "Immortal Lumintwig",
+        "Name": "永寿荣枝",
         "Icon": "itemicon/113003.png"
     },
     "113011": {
-        "Name": "Artifex's Module",
+        "Name": "工造机杼",
         "Icon": "itemicon/113011.png"
     },
     "113012": {
-        "Name": "Artifex's Cogwheel",
+        "Name": "工造迴轮",
         "Icon": "itemicon/113012.png"
     },
     "113013": {
-        "Name": "Artifex's Gyreheart",
+        "Name": "工造浑心",
         "Icon": "itemicon/113013.png"
     },
     "112001": {
-        "Name": "Silvermane Badge",
+        "Name": "铁卫扣饰",
         "Icon": "itemicon/112001.png"
     },
     "112002": {
-        "Name": "Silvermane Insignia",
+        "Name": "铁卫军徽",
         "Icon": "itemicon/112002.png"
     },
     "112003": {
-        "Name": "Silvermane Medal",
+        "Name": "铁卫勋章",
         "Icon": "itemicon/112003.png"
     },
     "112011": {
-        "Name": "Ancient Part",
+        "Name": "古代零件",
         "Icon": "itemicon/112011.png"
     },
     "112012": {
-        "Name": "Ancient Spindle",
+        "Name": "古代转轴",
         "Icon": "itemicon/112012.png"
     },
     "112013": {
-        "Name": "Ancient Engine",
+        "Name": "古代引擎",
         "Icon": "itemicon/112013.png"
     },
     "111001": {
-        "Name": "Extinguished Core",
+        "Name": "熄灭原核",
         "Icon": "itemicon/111001.png"
     },
     "111002": {
-        "Name": "Glimmering Core",
+        "Name": "微光原核",
         "Icon": "itemicon/111002.png"
     },
     "111003": {
-        "Name": "Squirming Core",
+        "Name": "蠢动原核",
         "Icon": "itemicon/111003.png"
     },
     "111011": {
-        "Name": "Thief's Instinct",
+        "Name": "掠夺的本能",
         "Icon": "itemicon/111011.png"
     },
     "111012": {
-        "Name": "Usurper's Scheme",
+        "Name": "篡改的野心",
         "Icon": "itemicon/111012.png"
     },
     "110501": {
-        "Name": "Destroyer's Final Road",
+        "Name": "毁灭者的末路",
         "Icon": "itemicon/110501.png"
     },
     "111013": {
-        "Name": "Conqueror's Will",
+        "Name": "践踏的意志",
         "Icon": "itemicon/111013.png"
     },
     "110503": {
-        "Name": "Regret of Infinite Ochema",
+        "Name": "无穷假身的遗恨",
         "Icon": "itemicon/110503.png"
     },
     "110502": {
-        "Name": "Guardian's Lament",
+        "Name": "守护者的悲愿",
         "Icon": "itemicon/110502.png"
     },
     "110504": {
-        "Name": "Past Evils of the Borehole Planet Disaster",
+        "Name": "蛀星孕灾的旧恶",
         "Icon": "itemicon/110504.png"
     },
     "110505": {
-        "Name": "Boss Materials",
+        "Name": "Boss材料",
         "Icon": "itemicon/110505.png"
     }
 }
@@ -3409,38 +3409,38 @@ var _propiconname = {
 }
 
 var _propname = {
-    "IceAddedRatio": "DMG Boost: Ice",
-    "DefenceAddedRatio": "DEF Boost",
-    "StatusResistanceBase": "Effect RES Boost",
-    "WindAddedRatio": "DMG Boost: Wind",
-    "AttackAddedRatio": "ATK Boost",
-    "FireAddedRatio": "DMG Boost: Fire",
-    "ImaginaryAddedRatio": "DMG Boost: Imaginary",
-    "StatusProbabilityBase": "Effect Hit Rate Boost",
-    "HPAddedRatio": "HP Boost",
-    "QuantumAddedRatio": "DMG Boost: Quantum",
-    "CriticalChanceBase": "CRIT Rate Boost",
-    "CriticalDamageBase": "CRIT DMG Boost",
-    "PhysicalAddedRatio": "DMG Boost: Physical",
-    "ThunderAddedRatio": "DMG Boost: Lightning",
-    "BreakDamageAddedRatioBase": "Break Enhance",
-    "SpeedDelta": "SPD Boost"
+    "IceAddedRatio": "伤害强化•冰",
+    "DefenceAddedRatio": "防御强化",
+    "StatusResistanceBase": "效果抵抗强化",
+    "WindAddedRatio": "伤害强化•风",
+    "AttackAddedRatio": "攻击强化",
+    "FireAddedRatio": "伤害强化•火",
+    "ImaginaryAddedRatio": "伤害强化•虚数",
+    "StatusProbabilityBase": "效果命中强化",
+    "HPAddedRatio": "生命强化",
+    "QuantumAddedRatio": "伤害强化•量子",
+    "CriticalChanceBase": "暴击率强化",
+    "CriticalDamageBase": "暴击伤害强化",
+    "PhysicalAddedRatio": "伤害强化•物理",
+    "ThunderAddedRatio": "伤害强化•雷",
+    "BreakDamageAddedRatioBase": "击破强化",
+    "SpeedDelta": "速度强化"
 }
 
 var _camp = {
-    "100": "Astral Express",
-    "101": "Stellaron Hunters",
-    "102": "Herta Space Station",
-    "103": "Belobog",
-    "104": "The Xianzhou Luofu",
-    "105": "Interastral Peace Corporation",
-    "106": "The Knights of Beauty",
-    "107": "Intelligentsia Guild",
-    "108": "Penacony",
-    "109": "Garden of Recollection",
-    "110": "Masked Fools",
-    "111": "Galaxy Ranger",
-    "112": "Self-Annihilator"
+    "100": "星穹列车",
+    "101": "星核猎手",
+    "102": "空间站「黑塔」",
+    "103": "贝洛伯格",
+    "104": "仙舟「罗浮」",
+    "105": "星际和平公司",
+    "106": "纯美骑士团",
+    "107": "博识学会",
+    "108": "匹诺康尼",
+    "109": "流光忆庭",
+    "110": "假面愚者",
+    "111": "巡海游侠",
+    "112": "自灭者"
 }
 
 var _search_avatar = {
@@ -4150,6 +4150,86 @@ var _changelog_veradd = {
 
 var _hidden = [
     {
+        "Name": "Jiaoqiu",
+        "Date": "2024/03/22",
+        "Ver": "2.0v5",
+        "Color": "Fire",
+        "Notes": [
+            {
+                "Title": "Basic ATK",
+                "Desc": "Deals Fire DMG to a single target, and has a Base Chance to apply 1 stack of Flavour to the target."
+            },
+            {
+                "Title": "Skill",
+                "Desc": "Deals Fire DMG to a single target and adjacent targets, and has a Base Chance to apply 1 stack of Flavour to the targets.<br>The Base Chance on the central target is higher. The Base Chance on adjacent targets is equal to the chance in Basic ATK."
+            },
+            {
+                "Title": "Ultimate",
+                "Desc": "Applies Aura to delf, lasting for some turns.<br>Deals Fire DMG to all targets, and has a Base Chance to apply 1 stack of Flavour to the targets. The Base Chance is equal to the chance in Basic ATK.<br>After the application, the Flavour stack of all enemy targets will be set to the maximum number of stacks of Flavour held by enemy targets. This effect ignores RES."
+            },
+            {
+                "Title": "Talent",
+                "Desc": "<b>Flavour: </b>Decreases DEF, stackable, has upper limit. When stacking more than 1 stack, the increase in DEF reduction will be lower than the DEF reduction of the first stack.<br><b>Aura: </b>The remaining duration decreases by 1 at the start of Jiaoqiu's turn. During Aura, at the start of every ally's turn, this ally heals a percentage of their Max HP plus a fixed amount of HP. During Aura, all enemies take increased Ultimate DMG.<br><b>Extra Effect: </b>When Jiaoqiu is on field, all enemies will be inflicted with an unknown debuff."
+            },
+            {
+                "Title": "Trace #1",
+                "Desc": "During Aura, at the start of any enemy's turn, Jiaoqiu deals Additional Fire DMG to this target.<br>During Aura, when any enemy takes action, Jiaoqiu has a Base Chance to apply 1 stack of Flavour to this target."
+            },
+            {
+                "Title": "Trace #2",
+                "Desc": "When casting Skill, regenerate some extra Energy."
+            },
+            {
+                "Title": "Trace #3",
+                "Desc": "During Aura, when a new enemy enters the battle:<br>- If no enemy has Flavour, or if the Flavour stack of every enemy is lower than some number, the Flavour stack of all enemy targets will be set to this number. This effect ignores RES.<br>- Otherwise, the Flavour stack of all enemy targets will be set to the maximum number of stacks of Flavour held by enemy targets. This effect ignores RES."
+            },
+            {
+                "Title": "Technique",
+                "Desc": "After using this technique, creats a dimension. After entering battle with enemies in the dimension, will ???"
+            }
+        ]
+    },
+    {
+        "Name": "Jade",
+        "Date": "2024/03/21",
+        "Ver": "2.0v5",
+        "Color": "Quantum",
+        "Notes": [
+            {
+                "Title": "Basic ATK",
+                "Desc": "Deals Quantum DMG to a single target and adjacent targets. "
+            },
+            {
+                "Title": "Skill",
+                "Desc": "Applies the Nephrite effect to a single ally. At the start of Jade's own turn, Nephrite's remaining duration decreases by 1. At most 1 ally can have the Nephrite effect.<br>When the ally with Nephrite attacks an enemy, Jade deals Additional Quantum DMG to the attacked target(s).<br>If the ally with Nephrite is not Jade, Nephrite will also increase this ally's SPD, and will consume a percentage of this ally's Max HP when Nephrite is applied, draining to 1 HP if HP is insufficient.<br>In auto combat, this skill will prioritize Erudition path characters."
+            },
+            {
+                "Title": "Ultimate",
+                "Desc": "Deals Quantum DMG to all enemies and gains a certain number of Enhanced Follow-Up charges.<br>When Jade performs a follow-up attack, if Jade has Enhanced Follow-Up charges, she will consume 1 charge to make this attack deal extra DMG."
+            },
+            {
+                "Title": "Talent",
+                "Desc": "When allies with Nephrite attacks enemies, every enemy attacked will provide Jade with a certain number of Credits. When Jade uses Basic ATK or Ultimate, every enemy attacked will provide Jade with 1 Credit. These two effects can be triggered simultaneously, but every enemy can only trigger each of them once in every attack event.<br>When Jade reaches a certain number of Credits, she will consume this number of Credits to unleash a follow-up attack, dealing Quantum DMG to all enemy targets.<br>For every enemy that appears on field, Jade will gain 1 stack of Jadeite, increasing her ATK. This effect persists even after the enemy is defeated or leaves. When Jade performs a follow-up attack, she will gain a certain number of stacks of Jadeite. The number of Jadeite stacks has an upper limit."
+            },
+            {
+                "Title": "Trace #1",
+                "Desc": "When allies with Nephrite performs an attack, Jade will regenerate some Energy."
+            },
+            {
+                "Title": "Trace #2",
+                "Desc": "Upon entering battle, Jade's action is advanced by a certain amount."
+            },
+            {
+                "Title": "Trace #3",
+                "Desc": "Every stack of Jadeite will also increase Jade's Crit DMG.<br>After any enemy is defeated by any entity, Jade's Crit DMG will be increased. This effect has an upper limit."
+            },
+            {
+                "Title": "Technique",
+                "Desc": "When Jade enters the overworld, will summon an following entity. This entity will inflict Blind to nearby enemies. Blinded enemies cannot detect your team.<br>Upon using this technique, Jade will shoot a bullet at an enemy. If the bullet hit an enemy with Blind, will apply an effect to Jade and another effect to all enemies after entering battle."
+            }
+        ]
+    },
+    {
         "Name": "Firefly / Sam",
         "Date": "2024/03/28",
         "Ver": "2.2v1",
@@ -4289,86 +4369,6 @@ var _hidden = [
                 "Desc": "Upon entering combat this way, has a fixed chance to insert a Fire Weakness to all enemies without Fire Weakness and reduce their Fire RES, lasting for some turns. Then, deals Fire DMG to all enemies."
             }
         ]
-    },
-    {
-        "Name": "Jiaoqiu",
-        "Date": "2024/03/22",
-        "Ver": "2.0v5",
-        "Color": "Fire",
-        "Notes": [
-            {
-                "Title": "Basic ATK",
-                "Desc": "Deals Fire DMG to a single target, and has a Base Chance to apply 1 stack of Flavour to the target."
-            },
-            {
-                "Title": "Skill",
-                "Desc": "Deals Fire DMG to a single target and adjacent targets, and has a Base Chance to apply 1 stack of Flavour to the targets.<br>The Base Chance on the central target is higher. The Base Chance on adjacent targets is equal to the chance in Basic ATK."
-            },
-            {
-                "Title": "Ultimate",
-                "Desc": "Applies Aura to delf, lasting for some turns.<br>Deals Fire DMG to all targets, and has a Base Chance to apply 1 stack of Flavour to the targets. The Base Chance is equal to the chance in Basic ATK.<br>After the application, the Flavour stack of all enemy targets will be set to the maximum number of stacks of Flavour held by enemy targets. This effect ignores RES."
-            },
-            {
-                "Title": "Talent",
-                "Desc": "<b>Flavour: </b>Decreases DEF, stackable, has upper limit. When stacking more than 1 stack, the increase in DEF reduction will be lower than the DEF reduction of the first stack.<br><b>Aura: </b>The remaining duration decreases by 1 at the start of Jiaoqiu's turn. During Aura, at the start of every ally's turn, this ally heals a percentage of their Max HP plus a fixed amount of HP. During Aura, all enemies take increased Ultimate DMG.<br><b>Extra Effect: </b>When Jiaoqiu is on field, all enemies will be inflicted with an unknown debuff."
-            },
-            {
-                "Title": "Trace #1",
-                "Desc": "During Aura, at the start of any enemy's turn, Jiaoqiu deals Additional Fire DMG to this target.<br>During Aura, when any enemy takes action, Jiaoqiu has a Base Chance to apply 1 stack of Flavour to this target."
-            },
-            {
-                "Title": "Trace #2",
-                "Desc": "When casting Skill, regenerate some extra Energy."
-            },
-            {
-                "Title": "Trace #3",
-                "Desc": "During Aura, when a new enemy enters the battle:<br>- If no enemy has Flavour, or if the Flavour stack of every enemy is lower than some number, the Flavour stack of all enemy targets will be set to this number. This effect ignores RES.<br>- Otherwise, the Flavour stack of all enemy targets will be set to the maximum number of stacks of Flavour held by enemy targets. This effect ignores RES."
-            },
-            {
-                "Title": "Technique",
-                "Desc": "After using this technique, creats a dimension. After entering battle with enemies in the dimension, will ???"
-            }
-        ]
-    },
-    {
-        "Name": "Jade",
-        "Date": "2024/03/21",
-        "Ver": "2.0v5",
-        "Color": "Quantum",
-        "Notes": [
-            {
-                "Title": "Basic ATK",
-                "Desc": "Deals Quantum DMG to a single target and adjacent targets. "
-            },
-            {
-                "Title": "Skill",
-                "Desc": "Applies the Nephrite effect to a single ally. At the start of Jade's own turn, Nephrite's remaining duration decreases by 1. At most 1 ally can have the Nephrite effect.<br>When the ally with Nephrite attacks an enemy, Jade deals Additional Quantum DMG to the attacked target(s).<br>If the ally with Nephrite is not Jade, Nephrite will also increase this ally's SPD, and will consume a percentage of this ally's Max HP when Nephrite is applied, draining to 1 HP if HP is insufficient.<br>In auto combat, this skill will prioritize Erudition path characters."
-            },
-            {
-                "Title": "Ultimate",
-                "Desc": "Deals Quantum DMG to all enemies and gains a certain number of Enhanced Follow-Up charges.<br>When Jade performs a follow-up attack, if Jade has Enhanced Follow-Up charges, she will consume 1 charge to make this attack deal extra DMG."
-            },
-            {
-                "Title": "Talent",
-                "Desc": "When allies with Nephrite attacks enemies, every enemy attacked will provide Jade with a certain number of Credits. When Jade uses Basic ATK or Ultimate, every enemy attacked will provide Jade with 1 Credit. These two effects can be triggered simultaneously, but every enemy can only trigger each of them once in every attack event.<br>When Jade reaches a certain number of Credits, she will consume this number of Credits to unleash a follow-up attack, dealing Quantum DMG to all enemy targets.<br>For every enemy that appears on field, Jade will gain 1 stack of Jadeite, increasing her ATK. This effect persists even after the enemy is defeated or leaves. When Jade performs a follow-up attack, she will gain a certain number of stacks of Jadeite. The number of Jadeite stacks has an upper limit."
-            },
-            {
-                "Title": "Trace #1",
-                "Desc": "When allies with Nephrite performs an attack, Jade will regenerate some Energy."
-            },
-            {
-                "Title": "Trace #2",
-                "Desc": "Upon entering battle, Jade's action is advanced by a certain amount."
-            },
-            {
-                "Title": "Trace #3",
-                "Desc": "Every stack of Jadeite will also increase Jade's Crit DMG.<br>After any enemy is defeated by any entity, Jade's Crit DMG will be increased. This effect has an upper limit."
-            },
-            {
-                "Title": "Technique",
-                "Desc": "When Jade enters the overworld, will summon an following entity. This entity will inflict Blind to nearby enemies. Blinded enemies cannot detect your team.<br>Upon using this technique, Jade will shoot a bullet at an enemy. If the bullet hit an enemy with Blind, will apply an effect to Jade and another effect to all enemies after entering battle."
-            }
-        ]
     }
 ]
 
@@ -4393,7 +4393,7 @@ var _diff_weapon = [
 var _weapon = [
     {
         "_id": 23028,
-        "Name": "Yet Hope Is Priceless",
+        "Name": "偏偏希望无价",
         "Rarity": 5,
         "Path": "Erudition",
         "Skill": 23028,
@@ -4410,7 +4410,7 @@ var _weapon = [
     },
     {
         "_id": 23025,
-        "Name": "Whereabouts Should Dreams Rest",
+        "Name": "梦应归于何处",
         "Rarity": 5,
         "Path": "Destruction",
         "Skill": 23025,
@@ -4427,7 +4427,7 @@ var _weapon = [
     },
     {
         "_id": 24004,
-        "Name": "Eternal Calculus",
+        "Name": "不息的演算",
         "Rarity": 5,
         "Path": "Erudition",
         "Skill": 24004,
@@ -4444,7 +4444,7 @@ var _weapon = [
     },
     {
         "_id": 21045,
-        "Name": "After the Charmony Fall",
+        "Name": "谐乐静默之后",
         "Rarity": 4,
         "Path": "Erudition",
         "Skill": 21045,
@@ -4461,7 +4461,7 @@ var _weapon = [
     },
     {
         "_id": 23027,
-        "Name": "Sailing Towards a Second Life",
+        "Name": "驶向第二次生命",
         "Rarity": 5,
         "Path": "Hunt",
         "Skill": 23027,
@@ -4478,7 +4478,7 @@ var _weapon = [
     },
     {
         "_id": 23026,
-        "Name": "Flowing Nightglow",
+        "Name": "夜色流光溢彩",
         "Rarity": 5,
         "Path": "Harmony",
         "Skill": 23026,
@@ -4495,7 +4495,7 @@ var _weapon = [
     },
     {
         "_id": 23024,
-        "Name": "Along the Passing Shore",
+        "Name": "行于流逝的岸",
         "Rarity": 5,
         "Path": "Nihility",
         "Skill": 23024,
@@ -4512,7 +4512,7 @@ var _weapon = [
     },
     {
         "_id": 23023,
-        "Name": "Inherently Unjust Destiny",
+        "Name": "命运从未公平",
         "Rarity": 5,
         "Path": "Preservation",
         "Skill": 23023,
@@ -4529,7 +4529,7 @@ var _weapon = [
     },
     {
         "_id": 23022,
-        "Name": "Reforged Remembrance",
+        "Name": "重塑时光之忆",
         "Rarity": 5,
         "Path": "Nihility",
         "Skill": 23022,
@@ -4546,7 +4546,7 @@ var _weapon = [
     },
     {
         "_id": 23021,
-        "Name": "Earthly Escapade",
+        "Name": "游戏尘寰",
         "Rarity": 5,
         "Path": "Harmony",
         "Skill": 23021,
@@ -4563,7 +4563,7 @@ var _weapon = [
     },
     {
         "_id": 23020,
-        "Name": "Baptism of Pure Thought",
+        "Name": "纯粹思维的洗礼",
         "Rarity": 5,
         "Path": "Hunt",
         "Skill": 23020,
@@ -4580,7 +4580,7 @@ var _weapon = [
     },
     {
         "_id": 23019,
-        "Name": "Past Self in Mirror",
+        "Name": "镜中故我",
         "Rarity": 5,
         "Path": "Harmony",
         "Skill": 23019,
@@ -4597,7 +4597,7 @@ var _weapon = [
     },
     {
         "_id": 23018,
-        "Name": "An Instant Before A Gaze",
+        "Name": "片刻，留在眼底",
         "Rarity": 5,
         "Path": "Erudition",
         "Skill": 23018,
@@ -4614,7 +4614,7 @@ var _weapon = [
     },
     {
         "_id": 23017,
-        "Name": "Night of Fright",
+        "Name": "惊魂夜",
         "Rarity": 5,
         "Path": "Abundance",
         "Skill": 23017,
@@ -4631,7 +4631,7 @@ var _weapon = [
     },
     {
         "_id": 23016,
-        "Name": "Worrisome, Blissful",
+        "Name": "烦恼着，幸福着",
         "Rarity": 5,
         "Path": "Hunt",
         "Skill": 23016,
@@ -4648,7 +4648,7 @@ var _weapon = [
     },
     {
         "_id": 23015,
-        "Name": "Brighter Than the Sun",
+        "Name": "比阳光更明亮的",
         "Rarity": 5,
         "Path": "Destruction",
         "Skill": 23015,
@@ -4665,7 +4665,7 @@ var _weapon = [
     },
     {
         "_id": 23014,
-        "Name": "I Shall Be My Own Sword",
+        "Name": "此身为剑",
         "Rarity": 5,
         "Path": "Destruction",
         "Skill": 23014,
@@ -4682,7 +4682,7 @@ var _weapon = [
     },
     {
         "_id": 23013,
-        "Name": "Time Waits for No One",
+        "Name": "时节不居",
         "Rarity": 5,
         "Path": "Abundance",
         "Skill": 23013,
@@ -4699,7 +4699,7 @@ var _weapon = [
     },
     {
         "_id": 23012,
-        "Name": "Sleep Like the Dead",
+        "Name": "如泥酣眠",
         "Rarity": 5,
         "Path": "Hunt",
         "Skill": 23012,
@@ -4716,7 +4716,7 @@ var _weapon = [
     },
     {
         "_id": 23011,
-        "Name": "She Already Shut Her Eyes",
+        "Name": "她已闭上双眼",
         "Rarity": 5,
         "Path": "Preservation",
         "Skill": 23011,
@@ -4733,7 +4733,7 @@ var _weapon = [
     },
     {
         "_id": 23010,
-        "Name": "Before Dawn",
+        "Name": "拂晓之前",
         "Rarity": 5,
         "Path": "Erudition",
         "Skill": 23010,
@@ -4750,7 +4750,7 @@ var _weapon = [
     },
     {
         "_id": 23009,
-        "Name": "The Unreachable Side",
+        "Name": "到不了的彼岸",
         "Rarity": 5,
         "Path": "Destruction",
         "Skill": 23009,
@@ -4767,7 +4767,7 @@ var _weapon = [
     },
     {
         "_id": 23008,
-        "Name": "Echoes of the Coffin",
+        "Name": "棺的回响",
         "Rarity": 5,
         "Path": "Abundance",
         "Skill": 23008,
@@ -4784,7 +4784,7 @@ var _weapon = [
     },
     {
         "_id": 23007,
-        "Name": "Incessant Rain",
+        "Name": "雨一直下",
         "Rarity": 5,
         "Path": "Nihility",
         "Skill": 23007,
@@ -4801,7 +4801,7 @@ var _weapon = [
     },
     {
         "_id": 23006,
-        "Name": "Patience Is All You Need",
+        "Name": "只需等待",
         "Rarity": 5,
         "Path": "Nihility",
         "Skill": 23006,
@@ -4818,7 +4818,7 @@ var _weapon = [
     },
     {
         "_id": 23005,
-        "Name": "Moment of Victory",
+        "Name": "制胜的瞬间",
         "Rarity": 5,
         "Path": "Preservation",
         "Skill": 23005,
@@ -4835,7 +4835,7 @@ var _weapon = [
     },
     {
         "_id": 23004,
-        "Name": "In the Name of the World",
+        "Name": "以世界之名",
         "Rarity": 5,
         "Path": "Nihility",
         "Skill": 23004,
@@ -4852,7 +4852,7 @@ var _weapon = [
     },
     {
         "_id": 23003,
-        "Name": "But the Battle Isn't Over",
+        "Name": "但战斗还未结束",
         "Rarity": 5,
         "Path": "Harmony",
         "Skill": 23003,
@@ -4869,7 +4869,7 @@ var _weapon = [
     },
     {
         "_id": 23002,
-        "Name": "Something Irreplaceable",
+        "Name": "无可取代的东西",
         "Rarity": 5,
         "Path": "Destruction",
         "Skill": 23002,
@@ -4886,7 +4886,7 @@ var _weapon = [
     },
     {
         "_id": 23001,
-        "Name": "In the Night",
+        "Name": "于夜色中",
         "Rarity": 5,
         "Path": "Hunt",
         "Skill": 23001,
@@ -4903,7 +4903,7 @@ var _weapon = [
     },
     {
         "_id": 23000,
-        "Name": "Night on the Milky Way",
+        "Name": "银河铁道之夜",
         "Rarity": 5,
         "Path": "Erudition",
         "Skill": 23000,
@@ -4920,7 +4920,7 @@ var _weapon = [
     },
     {
         "_id": 24003,
-        "Name": "Solitary Healing",
+        "Name": "孤独的疗愈",
         "Rarity": 5,
         "Path": "Nihility",
         "Skill": 24003,
@@ -4937,7 +4937,7 @@ var _weapon = [
     },
     {
         "_id": 24002,
-        "Name": "Texture of Memories",
+        "Name": "记忆的质料",
         "Rarity": 5,
         "Path": "Preservation",
         "Skill": 24002,
@@ -4954,7 +4954,7 @@ var _weapon = [
     },
     {
         "_id": 24001,
-        "Name": "Cruising in the Stellar Sea",
+        "Name": "星海巡航",
         "Rarity": 5,
         "Path": "Hunt",
         "Skill": 24001,
@@ -4971,7 +4971,7 @@ var _weapon = [
     },
     {
         "_id": 24000,
-        "Name": "On the Fall of an Aeon",
+        "Name": "记一位星神的陨落",
         "Rarity": 5,
         "Path": "Destruction",
         "Skill": 24000,
@@ -4988,7 +4988,7 @@ var _weapon = [
     },
     {
         "_id": 22002,
-        "Name": "For Tomorrow's Journey",
+        "Name": "为了明日的旅途",
         "Rarity": 4,
         "Path": "Harmony",
         "Skill": 22002,
@@ -5005,7 +5005,7 @@ var _weapon = [
     },
     {
         "_id": 22001,
-        "Name": "Hey, Over Here",
+        "Name": "嘿，我在这儿",
         "Rarity": 4,
         "Path": "Abundance",
         "Skill": 22001,
@@ -5022,7 +5022,7 @@ var _weapon = [
     },
     {
         "_id": 22000,
-        "Name": "Before the Tutorial Mission Starts",
+        "Name": "新手任务开始前",
         "Rarity": 4,
         "Path": "Nihility",
         "Skill": 22000,
@@ -5039,7 +5039,7 @@ var _weapon = [
     },
     {
         "_id": 21044,
-        "Name": "Boundless Choreo",
+        "Name": "无边曼舞",
         "Rarity": 4,
         "Path": "Nihility",
         "Skill": 21044,
@@ -5056,7 +5056,7 @@ var _weapon = [
     },
     {
         "_id": 21043,
-        "Name": "Concert for Two",
+        "Name": "两个人的演唱会",
         "Rarity": 4,
         "Path": "Preservation",
         "Skill": 21043,
@@ -5073,7 +5073,7 @@ var _weapon = [
     },
     {
         "_id": 21042,
-        "Name": "Indelible Promise",
+        "Name": "铭记于心的约定",
         "Rarity": 4,
         "Path": "Destruction",
         "Skill": 21042,
@@ -5090,7 +5090,7 @@ var _weapon = [
     },
     {
         "_id": 21041,
-        "Name": "It's Showtime",
+        "Name": "好戏开演",
         "Rarity": 4,
         "Path": "Nihility",
         "Skill": 21041,
@@ -5107,7 +5107,7 @@ var _weapon = [
     },
     {
         "_id": 21040,
-        "Name": "The Day The Cosmos Fell",
+        "Name": "银河沦陷日",
         "Rarity": 4,
         "Path": "Erudition",
         "Skill": 21040,
@@ -5124,7 +5124,7 @@ var _weapon = [
     },
     {
         "_id": 21039,
-        "Name": "Destiny's Threads Forewoven",
+        "Name": "织造命运之线",
         "Rarity": 4,
         "Path": "Preservation",
         "Skill": 21039,
@@ -5141,7 +5141,7 @@ var _weapon = [
     },
     {
         "_id": 21038,
-        "Name": "Flames Afar",
+        "Name": "在火的远处",
         "Rarity": 4,
         "Path": "Destruction",
         "Skill": 21038,
@@ -5158,7 +5158,7 @@ var _weapon = [
     },
     {
         "_id": 21037,
-        "Name": "Final Victor",
+        "Name": "最后的赢家",
         "Rarity": 4,
         "Path": "Hunt",
         "Skill": 21037,
@@ -5175,7 +5175,7 @@ var _weapon = [
     },
     {
         "_id": 21036,
-        "Name": "Dreamville Adventure",
+        "Name": "美梦小镇大冒险",
         "Rarity": 4,
         "Path": "Harmony",
         "Skill": 21036,
@@ -5192,7 +5192,7 @@ var _weapon = [
     },
     {
         "_id": 21035,
-        "Name": "What Is Real?",
+        "Name": "何物为真",
         "Rarity": 4,
         "Path": "Abundance",
         "Skill": 21035,
@@ -5209,7 +5209,7 @@ var _weapon = [
     },
     {
         "_id": 21034,
-        "Name": "Today Is Another Peaceful Day",
+        "Name": "今日亦是和平的一日",
         "Rarity": 4,
         "Path": "Erudition",
         "Skill": 21034,
@@ -5226,7 +5226,7 @@ var _weapon = [
     },
     {
         "_id": 21033,
-        "Name": "Nowhere to Run",
+        "Name": "无处可逃",
         "Rarity": 4,
         "Path": "Destruction",
         "Skill": 21033,
@@ -5243,7 +5243,7 @@ var _weapon = [
     },
     {
         "_id": 21032,
-        "Name": "Carve the Moon, Weave the Clouds",
+        "Name": "镂月裁云之意",
         "Rarity": 4,
         "Path": "Harmony",
         "Skill": 21032,
@@ -5260,7 +5260,7 @@ var _weapon = [
     },
     {
         "_id": 21031,
-        "Name": "Return to Darkness",
+        "Name": "重返幽冥",
         "Rarity": 4,
         "Path": "Hunt",
         "Skill": 21031,
@@ -5277,7 +5277,7 @@ var _weapon = [
     },
     {
         "_id": 21030,
-        "Name": "This Is Me!",
+        "Name": "这就是我啦！",
         "Rarity": 4,
         "Path": "Preservation",
         "Skill": 21030,
@@ -5294,7 +5294,7 @@ var _weapon = [
     },
     {
         "_id": 21029,
-        "Name": "We Will Meet Again",
+        "Name": "后会有期",
         "Rarity": 4,
         "Path": "Nihility",
         "Skill": 21029,
@@ -5311,7 +5311,7 @@ var _weapon = [
     },
     {
         "_id": 21028,
-        "Name": "Warmth Shortens Cold Nights",
+        "Name": "暖夜不会漫长",
         "Rarity": 4,
         "Path": "Abundance",
         "Skill": 21028,
@@ -5328,7 +5328,7 @@ var _weapon = [
     },
     {
         "_id": 21027,
-        "Name": "The Seriousness of Breakfast",
+        "Name": "早餐的仪式感",
         "Rarity": 4,
         "Path": "Erudition",
         "Skill": 21027,
@@ -5345,7 +5345,7 @@ var _weapon = [
     },
     {
         "_id": 21026,
-        "Name": "Woof! Walk Time!",
+        "Name": "汪！散步时间！",
         "Rarity": 4,
         "Path": "Destruction",
         "Skill": 21026,
@@ -5362,7 +5362,7 @@ var _weapon = [
     },
     {
         "_id": 21025,
-        "Name": "Past and Future",
+        "Name": "过往未来",
         "Rarity": 4,
         "Path": "Harmony",
         "Skill": 21025,
@@ -5379,7 +5379,7 @@ var _weapon = [
     },
     {
         "_id": 21024,
-        "Name": "River Flows in Spring",
+        "Name": "春水初生",
         "Rarity": 4,
         "Path": "Hunt",
         "Skill": 21024,
@@ -5396,7 +5396,7 @@ var _weapon = [
     },
     {
         "_id": 21023,
-        "Name": "We Are Wildfire",
+        "Name": "我们是地火",
         "Rarity": 4,
         "Path": "Preservation",
         "Skill": 21023,
@@ -5413,7 +5413,7 @@ var _weapon = [
     },
     {
         "_id": 21022,
-        "Name": "Fermata",
+        "Name": "延长记号",
         "Rarity": 4,
         "Path": "Nihility",
         "Skill": 21022,
@@ -5430,7 +5430,7 @@ var _weapon = [
     },
     {
         "_id": 21021,
-        "Name": "Quid Pro Quo",
+        "Name": "等价交换",
         "Rarity": 4,
         "Path": "Abundance",
         "Skill": 21021,
@@ -5447,7 +5447,7 @@ var _weapon = [
     },
     {
         "_id": 21020,
-        "Name": "Geniuses' Repose",
+        "Name": "天才们的休憩",
         "Rarity": 4,
         "Path": "Erudition",
         "Skill": 21020,
@@ -5464,7 +5464,7 @@ var _weapon = [
     },
     {
         "_id": 21019,
-        "Name": "Under the Blue Sky",
+        "Name": "在蓝天下",
         "Rarity": 4,
         "Path": "Destruction",
         "Skill": 21019,
@@ -5481,7 +5481,7 @@ var _weapon = [
     },
     {
         "_id": 21018,
-        "Name": "Dance! Dance! Dance!",
+        "Name": "舞！舞！舞！",
         "Rarity": 4,
         "Path": "Harmony",
         "Skill": 21018,
@@ -5498,7 +5498,7 @@ var _weapon = [
     },
     {
         "_id": 21017,
-        "Name": "Subscribe for More!",
+        "Name": "点个关注吧！",
         "Rarity": 4,
         "Path": "Hunt",
         "Skill": 21017,
@@ -5515,7 +5515,7 @@ var _weapon = [
     },
     {
         "_id": 21016,
-        "Name": "Trend of the Universal Market",
+        "Name": "宇宙市场趋势",
         "Rarity": 4,
         "Path": "Preservation",
         "Skill": 21016,
@@ -5532,7 +5532,7 @@ var _weapon = [
     },
     {
         "_id": 21015,
-        "Name": "Resolution Shines As Pearls of Sweat",
+        "Name": "决心如汗珠般闪耀",
         "Rarity": 4,
         "Path": "Nihility",
         "Skill": 21015,
@@ -5549,7 +5549,7 @@ var _weapon = [
     },
     {
         "_id": 21014,
-        "Name": "Perfect Timing",
+        "Name": "此时恰好",
         "Rarity": 4,
         "Path": "Abundance",
         "Skill": 21014,
@@ -5566,7 +5566,7 @@ var _weapon = [
     },
     {
         "_id": 21013,
-        "Name": "Make the World Clamor",
+        "Name": "别让世界静下来",
         "Rarity": 4,
         "Path": "Erudition",
         "Skill": 21013,
@@ -5583,7 +5583,7 @@ var _weapon = [
     },
     {
         "_id": 21012,
-        "Name": "A Secret Vow",
+        "Name": "秘密誓心",
         "Rarity": 4,
         "Path": "Destruction",
         "Skill": 21012,
@@ -5600,7 +5600,7 @@ var _weapon = [
     },
     {
         "_id": 21011,
-        "Name": "Planetary Rendezvous",
+        "Name": "与行星相会",
         "Rarity": 4,
         "Path": "Harmony",
         "Skill": 21011,
@@ -5617,7 +5617,7 @@ var _weapon = [
     },
     {
         "_id": 21010,
-        "Name": "Swordplay",
+        "Name": "论剑",
         "Rarity": 4,
         "Path": "Hunt",
         "Skill": 21010,
@@ -5634,7 +5634,7 @@ var _weapon = [
     },
     {
         "_id": 21009,
-        "Name": "Landau's Choice",
+        "Name": "朗道的选择",
         "Rarity": 4,
         "Path": "Preservation",
         "Skill": 21009,
@@ -5651,7 +5651,7 @@ var _weapon = [
     },
     {
         "_id": 21008,
-        "Name": "Eyes of the Prey",
+        "Name": "猎物的视线",
         "Rarity": 4,
         "Path": "Nihility",
         "Skill": 21008,
@@ -5668,7 +5668,7 @@ var _weapon = [
     },
     {
         "_id": 21007,
-        "Name": "Shared Feeling",
+        "Name": "同一种心情",
         "Rarity": 4,
         "Path": "Abundance",
         "Skill": 21007,
@@ -5685,7 +5685,7 @@ var _weapon = [
     },
     {
         "_id": 21006,
-        "Name": "The Birth of the Self",
+        "Name": "「我」的诞生",
         "Rarity": 4,
         "Path": "Erudition",
         "Skill": 21006,
@@ -5702,7 +5702,7 @@ var _weapon = [
     },
     {
         "_id": 21005,
-        "Name": "The Moles Welcome You",
+        "Name": "鼹鼠党欢迎你",
         "Rarity": 4,
         "Path": "Destruction",
         "Skill": 21005,
@@ -5719,7 +5719,7 @@ var _weapon = [
     },
     {
         "_id": 21004,
-        "Name": "Memories of the Past",
+        "Name": "记忆中的模样",
         "Rarity": 4,
         "Path": "Harmony",
         "Skill": 21004,
@@ -5736,7 +5736,7 @@ var _weapon = [
     },
     {
         "_id": 21003,
-        "Name": "Only Silence Remains",
+        "Name": "唯有沉默",
         "Rarity": 4,
         "Path": "Hunt",
         "Skill": 21003,
@@ -5753,7 +5753,7 @@ var _weapon = [
     },
     {
         "_id": 21002,
-        "Name": "Day One of My New Life",
+        "Name": "余生的第一天",
         "Rarity": 4,
         "Path": "Preservation",
         "Skill": 21002,
@@ -5770,7 +5770,7 @@ var _weapon = [
     },
     {
         "_id": 21001,
-        "Name": "Good Night and Sleep Well",
+        "Name": "晚安与睡颜",
         "Rarity": 4,
         "Path": "Nihility",
         "Skill": 21001,
@@ -5787,7 +5787,7 @@ var _weapon = [
     },
     {
         "_id": 21000,
-        "Name": "Post-Op Conversation",
+        "Name": "一场术后对话",
         "Rarity": 4,
         "Path": "Abundance",
         "Skill": 21000,
@@ -5804,7 +5804,7 @@ var _weapon = [
     },
     {
         "_id": 20020,
-        "Name": "Sagacity",
+        "Name": "睿见",
         "Rarity": 3,
         "Path": "Erudition",
         "Skill": 20020,
@@ -5821,7 +5821,7 @@ var _weapon = [
     },
     {
         "_id": 20019,
-        "Name": "Mediation",
+        "Name": "调和",
         "Rarity": 3,
         "Path": "Harmony",
         "Skill": 20019,
@@ -5838,7 +5838,7 @@ var _weapon = [
     },
     {
         "_id": 20018,
-        "Name": "Hidden Shadow",
+        "Name": "匿影",
         "Rarity": 3,
         "Path": "Nihility",
         "Skill": 20018,
@@ -5855,7 +5855,7 @@ var _weapon = [
     },
     {
         "_id": 20017,
-        "Name": "Pioneering",
+        "Name": "开疆",
         "Rarity": 3,
         "Path": "Preservation",
         "Skill": 20017,
@@ -5872,7 +5872,7 @@ var _weapon = [
     },
     {
         "_id": 20016,
-        "Name": "Mutual Demise",
+        "Name": "俱殁",
         "Rarity": 3,
         "Path": "Destruction",
         "Skill": 20016,
@@ -5889,7 +5889,7 @@ var _weapon = [
     },
     {
         "_id": 20015,
-        "Name": "Multiplication",
+        "Name": "蕃息",
         "Rarity": 3,
         "Path": "Abundance",
         "Skill": 20015,
@@ -5906,7 +5906,7 @@ var _weapon = [
     },
     {
         "_id": 20014,
-        "Name": "Adversarial",
+        "Name": "相抗",
         "Rarity": 3,
         "Path": "Hunt",
         "Skill": 20014,
@@ -5923,7 +5923,7 @@ var _weapon = [
     },
     {
         "_id": 20013,
-        "Name": "Passkey",
+        "Name": "灵钥",
         "Rarity": 3,
         "Path": "Erudition",
         "Skill": 20013,
@@ -5940,7 +5940,7 @@ var _weapon = [
     },
     {
         "_id": 20012,
-        "Name": "Meshing Cogs",
+        "Name": "轮契",
         "Rarity": 3,
         "Path": "Harmony",
         "Skill": 20012,
@@ -5957,7 +5957,7 @@ var _weapon = [
     },
     {
         "_id": 20011,
-        "Name": "Loop",
+        "Name": "渊环",
         "Rarity": 3,
         "Path": "Nihility",
         "Skill": 20011,
@@ -5974,7 +5974,7 @@ var _weapon = [
     },
     {
         "_id": 20010,
-        "Name": "Defense",
+        "Name": "戍御",
         "Rarity": 3,
         "Path": "Preservation",
         "Skill": 20010,
@@ -5991,7 +5991,7 @@ var _weapon = [
     },
     {
         "_id": 20009,
-        "Name": "Shattered Home",
+        "Name": "乐圮",
         "Rarity": 3,
         "Path": "Destruction",
         "Skill": 20009,
@@ -6008,7 +6008,7 @@ var _weapon = [
     },
     {
         "_id": 20008,
-        "Name": "Fine Fruit",
+        "Name": "嘉果",
         "Rarity": 3,
         "Path": "Abundance",
         "Skill": 20008,
@@ -6025,7 +6025,7 @@ var _weapon = [
     },
     {
         "_id": 20007,
-        "Name": "Darting Arrow",
+        "Name": "离弦",
         "Rarity": 3,
         "Path": "Hunt",
         "Skill": 20007,
@@ -6042,7 +6042,7 @@ var _weapon = [
     },
     {
         "_id": 20006,
-        "Name": "Data Bank",
+        "Name": "智库",
         "Rarity": 3,
         "Path": "Erudition",
         "Skill": 20006,
@@ -6059,7 +6059,7 @@ var _weapon = [
     },
     {
         "_id": 20005,
-        "Name": "Chorus",
+        "Name": "齐颂",
         "Rarity": 3,
         "Path": "Harmony",
         "Skill": 20005,
@@ -6076,7 +6076,7 @@ var _weapon = [
     },
     {
         "_id": 20004,
-        "Name": "Void",
+        "Name": "幽邃",
         "Rarity": 3,
         "Path": "Nihility",
         "Skill": 20004,
@@ -6093,7 +6093,7 @@ var _weapon = [
     },
     {
         "_id": 20003,
-        "Name": "Amber",
+        "Name": "琥珀",
         "Rarity": 3,
         "Path": "Preservation",
         "Skill": 20003,
@@ -6110,7 +6110,7 @@ var _weapon = [
     },
     {
         "_id": 20002,
-        "Name": "Collapsing Sky",
+        "Name": "天倾",
         "Rarity": 3,
         "Path": "Destruction",
         "Skill": 20002,
@@ -6127,7 +6127,7 @@ var _weapon = [
     },
     {
         "_id": 20001,
-        "Name": "Cornucopia",
+        "Name": "物穰",
         "Rarity": 3,
         "Path": "Abundance",
         "Skill": 20001,
@@ -6144,7 +6144,7 @@ var _weapon = [
     },
     {
         "_id": 20000,
-        "Name": "Arrows",
+        "Name": "锋镝",
         "Rarity": 3,
         "Path": "Hunt",
         "Skill": 20000,
@@ -6164,310 +6164,310 @@ var _weapon = [
 var _relic = [
     {
         "_id": 316,
-        "Name": "Forge of the Kalpagni Lantern",
+        "Name": "劫火莲灯铸炼宫",
         "Icon": "71035.png",
         "Skills": [
-            "Increase the wearer's SPD by <b>6.0%</b>. When the wearer hits enemy targets with Fire Weakness, the wearer's Break Effect increases by <b>40.0%</b>, lasting for <b>1.0</b> turn(s)."
+            "使装备者的速度提高<b>6.0%</b>。当装备者击中拥有火属性弱点的敌方目标时，击破特攻提高<b>40.0%</b>，持续<b>1.0</b>回合。"
         ]
     },
     {
         "_id": 315,
-        "Name": "Duran, Dynasty of Running Wolves",
+        "Name": "奔狼的都蓝王朝",
         "Icon": "71034.png",
         "Skills": [
-            "When allies use follow-up attacks, the wearer receives 1 stack of Merit, stacking up to <b>6.0</b> times. Every stack of Merit increases the DMG dealt by the wearer's follow-up attacks by <b>4.0%</b>. When there are <b>6.0</b> stacks, additionally increases the wearer's CRIT DMG by <b>24.0%</b>."
+            "我方角色施放追加攻击时，装备者获得一层【功勋】，最多叠加<b>6.0</b>层，每层【功勋】使装备者追加攻击造成的伤害提高<b>4.0%</b>，叠满<b>6.0</b>层时，额外使装备者的暴击伤害提高<b>24.0%</b>。"
         ]
     },
     {
         "_id": 314,
-        "Name": "Izumo Gensei and Takama Divine Realm",
+        "Name": "出云显世与高天神国",
         "Icon": "71031.png",
         "Skills": [
-            "Increases the wearer's ATK by <b>12.0%</b>. When entering battle, if at least one other ally follows the same Path as the wearer, then the wearer's CRIT Rate increases by <b>12.0%</b>."
+            "使装备者的攻击力提高<b>12.0%</b>。进入战斗时，若至少存在一名与装备者命途相同的队友，装备者的暴击率提高<b>12.0%</b>。"
         ]
     },
     {
         "_id": 313,
-        "Name": "Sigonia, the Unclaimed Desolation",
+        "Name": "无主荒星茨冈尼亚",
         "Icon": "71030.png",
         "Skills": [
-            "Increases the wearer's CRIT Rate by <b>4.0%</b>. When an enemy target gets defeated, the wearer's CRIT DMG increases by <b>4.0%</b>, stacking up to <b>10.0</b> time(s)."
+            "使装备者的暴击率提高<b>4.0%</b>。当敌方目标被消灭时，装备者暴击伤害提高<b>4.0%</b>，最多叠加<b>10.0</b>层。"
         ]
     },
     {
         "_id": 312,
-        "Name": "Penacony, Land of the Dreams",
+        "Name": "梦想之地匹诺康尼",
         "Icon": "71027.png",
         "Skills": [
-            "Increases wearer's Energy Regeneration Rate by <b>5.0%</b>. Increases DMG by <b>10.0%</b> for all other allies that are of the same Type as the wearer."
+            "使装备者的能量恢复效率提高<b>5.0%</b>。使队伍中与装备者属性相同的我方其他角色造成的伤害提高<b>10.0%</b>。"
         ]
     },
     {
         "_id": 311,
-        "Name": "Firmament Frontline: Glamoth",
+        "Name": "苍穹战线格拉默",
         "Icon": "71026.png",
         "Skills": [
-            "Increases the wearer's ATK by <b>12.0%</b>. When the wearer's SPD is equal to or higher than <b>135.0</b>/<b>160.0</b>, the wearer deals <b>12.0%</b>/<b>18.0%</b> more DMG."
+            "使装备者的攻击力提高<b>12.0%</b>。当装备者的速度大于等于<b>135.0</b>/<b>160.0</b>时，使装备者造成的伤害提高<b>12.0%</b>/<b>18.0%</b>。"
         ]
     },
     {
         "_id": 310,
-        "Name": "Broken Keel",
+        "Name": "折断的龙骨",
         "Icon": "71023.png",
         "Skills": [
-            "Increases the wearer's Effect RES by <b>10.0%</b>. When the wearer's Effect RES is at <b>30.0%</b> or higher, all allies' CRIT DMG increases by <b>10.0%</b>."
+            "使装备者的效果抵抗提高<b>10.0%</b>。当装备者的效果抵抗大于等于<b>30.0%</b>时，我方全体暴击伤害提高<b>10.0%</b>。"
         ]
     },
     {
         "_id": 309,
-        "Name": "Rutilant Arena",
+        "Name": "繁星竞技场",
         "Icon": "71022.png",
         "Skills": [
-            "Increases the wearer's CRIT Rate by <b>8.0%</b>. When the wearer's current CRIT Rate reaches <b>70.0%</b> or higher, the wearer's Basic ATK and Skill DMG increase by <b>20.0%</b>."
+            "使装备者的暴击率提高<b>8.0%</b>。当装备者的当前暴击率大于等于<b>70.0%</b>时，普攻和战技造成的伤害提高<b>20.0%</b>。"
         ]
     },
     {
         "_id": 308,
-        "Name": "Sprightly Vonwacq",
+        "Name": "生命的翁瓦克",
         "Icon": "71019.png",
         "Skills": [
-            "Increases the wearer's Energy Regeneration Rate by <b>5.0%</b>. When the wearer's SPD reaches <b>120.0</b> or higher, the wearer's action is Advanced Forward by <b>40.0%</b> immediately upon entering battle."
+            "使装备者的能量恢复效率提高<b>5.0%</b>。当装备者的速度大于等于<b>120.0</b>时，进入战斗时立刻使行动提前<b>40.0%</b>。"
         ]
     },
     {
         "_id": 307,
-        "Name": "Talia: Kingdom of Banditry",
+        "Name": "盗贼公国塔利亚",
         "Icon": "71018.png",
         "Skills": [
-            "Increases the wearer's Break Effect by <b>16.0%</b>. When the wearer's SPD reaches <b>145.0</b> or higher, the wearer's Break Effect increases by an extra <b>20.0%</b>."
+            "使装备者的击破特攻提高<b>16.0%</b>。当装备者的速度大于等于<b>145.0</b>时，击破特攻额外提高<b>20.0%</b>。"
         ]
     },
     {
         "_id": 306,
-        "Name": "Inert Salsotto",
+        "Name": "停转的萨尔索图",
         "Icon": "71017.png",
         "Skills": [
-            "Increases the wearer's CRIT Rate by <b>8.0%</b>. When the wearer's current CRIT Rate reaches <b>50.0%</b> or higher, the wearer's Ultimate and follow-up attack DMG increases by <b>15.0%</b>."
+            "使装备者的暴击率提高<b>8.0%</b>。当装备者当前暴击率大于等于<b>50.0%</b>时，终结技和追加攻击造成的伤害提高<b>15.0%</b>。"
         ]
     },
     {
         "_id": 305,
-        "Name": "Celestial Differentiator",
+        "Name": "星体差分机",
         "Icon": "71016.png",
         "Skills": [
-            "Increases the wearer's CRIT DMG by <b>16.0%</b>. When the wearer's current CRIT DMG reaches <b>120.0%</b> or higher, after entering battle, the wearer's CRIT Rate increases by <b>60.0%</b> until the end of their first attack."
+            "使装备者的暴击伤害提高<b>16.0%</b>。当装备者的暴击伤害大于等于<b>120.0%</b>时，进入战斗后装备者的暴击率提高<b>60.0%</b>，持续到施放首次攻击后结束。"
         ]
     },
     {
         "_id": 304,
-        "Name": "Belobog of the Architects",
+        "Name": "筑城者的贝洛伯格",
         "Icon": "71015.png",
         "Skills": [
-            "Increases the wearer's DEF by <b>15.0%</b>. When the wearer's Effect Hit Rate is <b>50.0%</b> or higher, the wearer gains an extra <b>15.0%</b> DEF."
+            "使装备者的防御力提高<b>15.0%</b>。当装备者的效果命中大于等于<b>50.0%</b>时，防御力额外提高<b>15.0%</b>。"
         ]
     },
     {
         "_id": 303,
-        "Name": "Pan-Cosmic Commercial Enterprise",
+        "Name": "泛银河商业公司",
         "Icon": "71014.png",
         "Skills": [
-            "Increases the wearer's Effect Hit Rate by <b>10.0%</b>. Meanwhile, the wearer's ATK increases by an amount that is equal to <b>25.0%</b> of the current Effect Hit Rate, up to a maximum of <b>25.0%</b>."
+            "使装备者的效果命中提高<b>10.0%</b>。同时提高装备者等同于当前效果命中<b>25.0%</b>的攻击力，最多提高<b>25.0%</b>。"
         ]
     },
     {
         "_id": 302,
-        "Name": "Fleet of the Ageless",
+        "Name": "不老者的仙舟",
         "Icon": "71013.png",
         "Skills": [
-            "Increases the wearer's Max HP by <b>12.0%</b>. When the wearer's SPD reaches <b>120.0</b> or higher, all allies' ATK increases by <b>8.0%</b>."
+            "使装备者的生命上限提高<b>12.0%</b>。当装备者的速度大于等于<b>120.0</b>时，我方全体攻击力提高<b>8.0%</b>。"
         ]
     },
     {
         "_id": 301,
-        "Name": "Space Sealing Station",
+        "Name": "太空封印站",
         "Icon": "71012.png",
         "Skills": [
-            "Increases the wearer's ATK by <b>12.0%</b>. When the wearer's SPD reaches <b>120.0</b> or higher, the wearer's ATK increases by an extra <b>12.0%</b>."
+            "使装备者的攻击力提高<b>12.0%</b>。当装备者的速度大于等于<b>120.0</b>时，攻击力额外提高<b>12.0%</b>。"
         ]
     },
     {
         "_id": 120,
-        "Name": "The Wind-Soaring Valorous",
+        "Name": "风举云飞的勇烈",
         "Icon": "71033.png",
         "Skills": [
-            "ATK increases by <b>12.0%</b>.",
-            "When the wearer uses an Ultimate or launches follow-up attacks, increases the wearer's DMG dealt by <b>20.0%</b>. This effect stacks up to <b>2.0</b> time(s) and will be dispelled at the end of the wearer's turn."
+            "攻击力提高<b>12.0%</b>。",
+            "装备者施放终结技或发动追加攻击时，使装备者造成的伤害提高<b>20.0%</b>，该效果最多叠加<b>2.0</b>层，在装备者的回合结束时解除。"
         ]
     },
     {
         "_id": 119,
-        "Name": "Iron Cavalry Against the Scourge",
+        "Name": "荡除蠹灾的铁骑",
         "Icon": "71032.png",
         "Skills": [
-            "Increases Break Effect by <b>16.0%</b>.",
-            "If the wearer's Break Effect is <b>150.0%</b>/<b>250.0%</b> or higher, ignores <b>10.0%</b>/<b>18.0%</b> of the enemy target's DEF when dealing Break DMG to them."
+            "击破特攻提高<b>16.0%</b>。",
+            "当装备者的击破特攻大于等于<b>150.0%</b>/<b>250.0%</b>时，对敌方目标造成击破伤害时无视其<b>10.0%</b>/<b>18.0%</b>的防御力。"
         ]
     },
     {
         "_id": 118,
-        "Name": "Watchmaker, Master of Dream Machinations",
+        "Name": "机心戏梦的钟表匠",
         "Icon": "71029.png",
         "Skills": [
-            "Increases Break Effect by <b>16.0%</b>.",
-            "When the wearer uses their Ultimate on an ally, all allies' Break Effect increases by <b>30.0%</b> for <b>2.0</b> turn(s). This effect cannot be stacked."
+            "击破特攻提高<b>16.0%</b>。",
+            "当装备者对我方目标施放终结技时，我方全体击破特攻提高<b>30.0%</b>，持续<b>2.0</b>回合，该效果无法叠加。"
         ]
     },
     {
         "_id": 117,
-        "Name": "Pioneer Diver of Dead Waters",
+        "Name": "死水深潜的先驱",
         "Icon": "71028.png",
         "Skills": [
-            "Increases DMG dealt to enemies with debuffs by <b>12.0%</b>.",
-            "Increases CRIT Rate by <b>4.0%</b>. The wearer deals <b>8.0%</b>/<b>12.0%</b> increased CRIT DMG to enemies with at least <b>2.0</b>/<b>3.0</b> debuffs. After the wearer inflicts a debuff on enemy targets, the aforementioned effects increase by <b>100%</b>, lasting for <b>1.0</b> turn(s)."
+            "对受负面状态影响的敌人造成的伤害提高<b>12.0%</b>。",
+            "暴击率提高<b>4.0%</b>，装备者对陷入不少于<b>2.0</b>/<b>3.0</b>个负面效果的敌方目标造成的暴击伤害提高<b>8.0%</b>/<b>12.0%</b>。装备者对敌方目标施加负面效果后，上述效果提高<b>100%</b>，持续<b>1.0</b>回合。"
         ]
     },
     {
         "_id": 116,
-        "Name": "Prisoner in Deep Confinement",
+        "Name": "幽锁深牢的系囚",
         "Icon": "71025.png",
         "Skills": [
-            "ATK increases by <b>12.0%</b>.",
-            "For every DoT the target enemy is afflicted with, the wearer will ignore <b>6.0%</b> of its DEF when dealing DMG to it. This effect is valid for a max of <b>3.0</b> DoTs."
+            "攻击力提高<b>12.0%</b>。",
+            "敌方目标每承受1个持续伤害效果，装备者对其造成伤害时就无视其<b>6.0%</b>的防御力，最多计入<b>3.0</b>个持续伤害效果。"
         ]
     },
     {
         "_id": 115,
-        "Name": "The Ashblazing Grand Duke",
+        "Name": "毁烬焚骨的大公",
         "Icon": "71024.png",
         "Skills": [
-            "Increases the DMG dealt by follow-up attacks by <b>20.0%</b>.",
-            "When the wearer uses follow-up attacks, increases the wearer's ATK by <b>6.0%</b> for every time the follow-up attack deals DMG. This effect can stack up to <b>8.0</b> time(s) and lasts for <b>3.0</b> turn(s). This effect is removed the next time the wearer uses a follow-up attack."
+            "追加攻击造成的伤害提高<b>20.0%</b>。",
+            "装备者施放追加攻击时，根据追加攻击造成伤害的次数，每次造成伤害时使装备者的攻击力提高<b>6.0%</b>，最多叠加<b>8.0</b>次，持续<b>3.0</b>回合。该效果在装备者下一次施放追加攻击时移除。"
         ]
     },
     {
         "_id": 114,
-        "Name": "Messenger Traversing Hackerspace",
+        "Name": "骇域漫游的信使",
         "Icon": "71021.png",
         "Skills": [
-            "Increases SPD by <b>6.0%</b>.",
-            "When the wearer uses their Ultimate on an ally, SPD for all allies increases by <b>12.0%</b> for <b>1.0</b> turn(s). This effect cannot be stacked."
+            "速度提高<b>6.0%</b>。",
+            "当装备者对我方目标施放终结技时，我方全体速度提高<b>12.0%</b>，持续<b>1.0</b>回合，该效果无法叠加。"
         ]
     },
     {
         "_id": 113,
-        "Name": "Longevous Disciple",
+        "Name": "宝命长存的莳者",
         "Icon": "71020.png",
         "Skills": [
-            "Increases Max HP by <b>12.0%</b>.",
-            "When the wearer is hit or has their HP consumed by an ally or themselves, their CRIT Rate increases by <b>8.0%</b> for <b>2.0</b> turn(s) and up to <b>2.0</b> stacks."
+            "生命上限提高<b>12.0%</b>。",
+            "当装备者受到攻击或被我方目标消耗生命值后，暴击率提高<b>8.0%</b>，持续<b>2.0</b>回合，该效果最多叠加<b>2.0</b>层。"
         ]
     },
     {
         "_id": 112,
-        "Name": "Wastelander of Banditry Desert",
+        "Name": "盗匪荒漠的废土客",
         "Icon": "71011.png",
         "Skills": [
-            "Increases Imaginary DMG by <b>10.0%</b>.",
-            "When attacking debuffed enemies, the wearer's CRIT Rate increases by <b>10.0%</b>, and their CRIT DMG increases by <b>20.0%</b> against Imprisoned enemies."
+            "虚数属性伤害提高<b>10.0%</b>。",
+            "装备者对陷入负面效果的敌方目标造成伤害时暴击率提高<b>10.0%</b>，对陷入禁锢状态的敌方目标造成伤害时暴击伤害提高<b>20.0%</b>。"
         ]
     },
     {
         "_id": 111,
-        "Name": "Thief of Shooting Meteor",
+        "Name": "流星追迹的怪盗",
         "Icon": "71010.png",
         "Skills": [
-            "Increases Break Effect by <b>16.0%</b>.",
-            "Increases the wearer's Break Effect by <b>16.0%</b>. After the wearer inflicts Weakness Break on an enemy, regenerates <b>3.0</b> Energy."
+            "击破特攻提高<b>16.0%</b>。",
+            "使装备者的击破特攻提高<b>16.0%</b>。当装备者击破敌方目标弱点后，恢复<b>3.0</b>点能量。"
         ]
     },
     {
         "_id": 110,
-        "Name": "Eagle of Twilight Line",
+        "Name": "晨昏交界的翔鹰",
         "Icon": "71009.png",
         "Skills": [
-            "Increases Wind DMG by <b>10.0%</b>.",
-            "After the wearer uses their Ultimate, their action is Advanced Forward by <b>25.0%</b>."
+            "风属性伤害提高<b>10.0%</b>。",
+            "当装备者施放终结技后，使其行动提前<b>25.0%</b>。"
         ]
     },
     {
         "_id": 109,
-        "Name": "Band of Sizzling Thunder",
+        "Name": "激奏雷电的乐队",
         "Icon": "71008.png",
         "Skills": [
-            "Increases Lightning DMG by <b>10.0%</b>.",
-            "When the wearer uses their Skill, increases the wearer's ATK by <b>20.0%</b> for <b>1.0</b> turn(s)."
+            "雷属性伤害提高<b>10.0%</b>。",
+            "当装备者施放战技时，使装备者的攻击力提高<b>20.0%</b>，持续<b>1.0</b>回合。"
         ]
     },
     {
         "_id": 108,
-        "Name": "Genius of Brilliant Stars",
+        "Name": "繁星璀璨的天才",
         "Icon": "71007.png",
         "Skills": [
-            "Increases Quantum DMG by <b>10.0%</b>.",
-            "When the wearer deals DMG to the target enemy, ignores <b>10.0%</b> DEF. If the target enemy has Quantum Weakness, the wearer additionally ignores <b>10.0%</b> DEF."
+            "量子属性伤害提高<b>10.0%</b>。",
+            "当装备者对敌方目标造成伤害时，无视其<b>10.0%</b>的防御力。若目标拥有量子属性弱点，额外无视其<b>10.0%</b>的防御力。"
         ]
     },
     {
         "_id": 107,
-        "Name": "Firesmith of Lava-Forging",
+        "Name": "熔岩锻铸的火匠",
         "Icon": "71006.png",
         "Skills": [
-            "Increases Fire DMG by <b>10.0%</b>.",
-            "Increases the wearer's Skill DMG by <b>12.0%</b>. After unleashing Ultimate, increases the wearer's Fire DMG by <b>12.0%</b> for the next attack."
+            "火属性伤害提高<b>10.0%</b>。",
+            "使装备者战技造成的伤害提高<b>12.0%</b>，并使施放终结技后的下一次攻击造成的火属性伤害提高<b>12.0%</b>。"
         ]
     },
     {
         "_id": 106,
-        "Name": "Guard of Wuthering Snow",
+        "Name": "戍卫风雪的铁卫",
         "Icon": "71005.png",
         "Skills": [
-            "Reduces DMG taken by <b>8.0%</b>.",
-            "At the beginning of the turn, if the wearer's HP is equal to or less than <b>50.0%</b>, restores HP equal to <b>8.0%</b> of their Max HP and regenerates <b>5.0</b> Energy."
+            "受到伤害降低<b>8.0%</b>。",
+            "回合开始时，如果装备者当前生命值百分比小于等于<b>50.0%</b>，则回复等同于自身生命上限<b>8.0%</b>的生命值，并恢复<b>5.0</b>点能量。"
         ]
     },
     {
         "_id": 105,
-        "Name": "Champion of Streetwise Boxing",
+        "Name": "街头出身的拳王",
         "Icon": "71004.png",
         "Skills": [
-            "Increases Physical DMG by <b>10.0%</b>.",
-            "After the wearer attacks or is hit, their ATK increases by <b>5.0%</b> for the rest of the battle. This effect can stack up to <b>5.0</b> time(s)."
+            "物理属性伤害提高<b>10.0%</b>。",
+            "当装备者施放攻击或受到攻击后，其在本场战斗中攻击力提高<b>5.0%</b>，最多叠加<b>5.0</b>层。"
         ]
     },
     {
         "_id": 104,
-        "Name": "Hunter of Glacial Forest",
+        "Name": "密林卧雪的猎人",
         "Icon": "71003.png",
         "Skills": [
-            "Increases Ice DMG by <b>10.0%</b>.",
-            "After the wearer uses their Ultimate, their CRIT DMG increases by <b>25.0%</b> for <b>2.0</b> turn(s)."
+            "冰属性伤害提高<b>10.0%</b>。",
+            "当装备者施放终结技时，暴击伤害提高<b>25.0%</b>，持续<b>2.0</b>回合。"
         ]
     },
     {
         "_id": 103,
-        "Name": "Knight of Purity Palace",
+        "Name": "净庭教宗的圣骑士",
         "Icon": "71002.png",
         "Skills": [
-            "Increases DEF by <b>15.0%</b>.",
-            "Increases the max DMG that can be absorbed by the Shield created by the wearer by <b>20.0%</b>."
+            "防御力提高<b>15.0%</b>。",
+            "使装备者提供的护盾量提高<b>20.0%</b>。"
         ]
     },
     {
         "_id": 102,
-        "Name": "Musketeer of Wild Wheat",
+        "Name": "野穗伴行的快枪手",
         "Icon": "71001.png",
         "Skills": [
-            "ATK increases by <b>12.0%</b>.",
-            "The wearer's SPD increases by <b>6.0%</b> and Basic ATK DMG increases by <b>10.0%</b>."
+            "攻击力提高<b>12.0%</b>。",
+            "使装备者的速度提高<b>6.0%</b>，普攻造成的伤害提高<b>10.0%</b>。"
         ]
     },
     {
         "_id": 101,
-        "Name": "Passerby of Wandering Cloud",
+        "Name": "云无留迹的过客",
         "Icon": "71000.png",
         "Skills": [
-            "Increases Outgoing Healing by <b>10.0%</b>.",
-            "At the start of the battle, immediately regenerates 1 Skill Point."
+            "治疗量提高<b>10.0%</b>。",
+            "在战斗开始时，立即为我方恢复1个战技点。"
         ]
     }
 ]
@@ -6475,11 +6475,11 @@ var _relic = [
 var _avatarskill = {
     "131001": {
         "v1": {
-            "Name": "Order: Flare Propulsion",
+            "Name": "指令-闪燃推进",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Fire DMG equal to @<b>#1[p]</b># of SAM's ATK to a single target enemy.",
+            "Type": "普攻",
+            "Tag": "单攻",
+            "Desc": "对指定敌方单体造成等同于装甲「萨姆」@<b>#1[p]</b>#攻击力的火属性伤害。",
             "Params": [
                 [
                     0.5
@@ -6522,11 +6522,11 @@ var _avatarskill = {
     },
     "131002": {
         "v1": {
-            "Name": "Order: Aerial Bombardment",
+            "Name": "指令-天火轰击",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Single Target",
-            "Desc": "Consumes SAM's HP equal to <b>#2[p]</b> of SAM's Max HP and regenerates a fixed amount of Energy equal to <b>#2[p]</b> of SAM's Max Energy. Deals Fire DMG equal to @<b>#1[p]</b># of SAM's ATK to a single target enemy. If the current HP is not sufficient, then SAM's HP is reduced to 1 when using this Skill.",
+            "Type": "战技",
+            "Tag": "单攻",
+            "Desc": "消耗等同于自身生命上限<b>#2[p]</b>的生命值固定恢复等同于自身<b>#2[p]</b>能量上限的能量，对指定敌方单体造成等同于装甲「萨姆」@<b>#1[p]</b>#攻击力的火属性伤害。若当前生命值不足，施放战技时装甲「萨姆」的当前生命值降至1点。",
             "Params": [
                 [
                     1.25,
@@ -6602,11 +6602,11 @@ var _avatarskill = {
     },
     "131003": {
         "v1": {
-            "Name": "Firefly Type-IV: Complete Combustion",
+            "Name": "火萤Ⅳ型-完全燃烧",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "Enhance",
-            "Desc": "Upon entering the Complete Combustion state, Advances SAM's Action by <b>100%</b> and gains Enhanced Basic ATK and Enhanced Skill. While in Complete Combustion, increases SPD by @<b>#3[f]</b>#, and when using the Enhanced Basic ATK or Enhanced Skill, increases SAM's Weakness Break efficiency by <b>#2[p]</b>, increases the DMG the <u>Weakness Broken</u> enemy target receives by @<b>#1[p]</b>#, lasting until the current attack ends.<br>A countdown timer for the Complete Combustion state appears on the Action Order. When the countdown turn starts, SAM exits the Complete Combustion state. The countdown has a fixed SPD of <b>#4[f]</b>.<br>SAM cannot use Ultimate while in Complete Combustion.<br><br>@<b>Weakness Break State</b>#<br>When enemy targets' Toughness is reduced to 0, they will enter the Weakness Break State, which delays their actions.",
+            "Type": "终结技",
+            "Tag": "强化",
+            "Desc": "进入「完全燃烧」状态，自身行动提前<b>100%</b>并获得强化普攻和强化战技。「完全燃烧」状态下速度提高@<b>#3[f]</b>#点，且施放强化普攻、强化战技时对处于<u>弱点击破状态</u>下的敌方目标造成的伤害提高@<b>#1[p]</b>#、自身弱点击破效率提高<b>#2[p]</b>，持续至本次攻击结束。<br>行动序列上出现「完全燃烧」倒计时，倒计时回合开始时装甲「萨姆」解除「完全燃烧」状态，倒计时固定拥有<b>#4[f]</b>速度。<br>「完全燃烧」状态下装甲「萨姆」无法施放终结技。<br><br>@<b>弱点击破状态</b>#<br>当敌方目标的韧性被削减至0时进入的特殊状态，进入该状态的目标行动会被延后。",
             "Params": [
                 [
                     0.072,
@@ -6712,11 +6712,11 @@ var _avatarskill = {
     },
     "131004": {
         "v1": {
-            "Name": "Chrysalid Pyronexus",
+            "Name": "茧式源火中枢",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "Talent",
-            "Desc": "The lower the HP, the lower the DMG received. When HP is <b>#3[p]</b> or lower, the DMG Reduction reaches its maximum effect, reducing up to a maximum of @<b>#1[p]</b>#. During the Complete Combustion, the DMG Reduction remains at its maximum effect, and the Effect RES increases by @<b>#4[p]</b>#.<br>If Energy is lower than <b>#2[p]</b> when the battle starts, regenerates Energy to <b>#2[p]</b>. Once Energy is regenerated to its maximum, dispels all <u>debuffs</u> on SAM.<br><br>@<b>Debuff</b>#<br>Debuffs are negative status effects that render units weaker. Unless otherwise specified, debuffs can be dispelled.",
+            "Type": "天赋",
+            "Tag": "天赋",
+            "Desc": "生命值越低受到的伤害越低，生命值小于等于<b>#3[p]</b>时减伤效果达到最大值，最多降低@<b>#1[p]</b>#。「完全燃烧」状态下减伤效果维持最大值，效果抵抗提高@<b>#4[p]</b>#。<br>战斗开始时若能量不足<b>#2[p]</b>则使其恢复至<b>#2[p]</b>。当能量恢复至上限时解除自身所有<u>负面效果</u>。<br><br>@<b>负面效果</b>#<br>对战斗有负面效果的所有持续状态，若无特殊说明则可以被解除。",
             "Params": [
                 [
                     0.2,
@@ -6821,11 +6821,11 @@ var _avatarskill = {
     },
     "131006": {
         "v1": {
-            "Name": "Attack",
+            "Name": "攻击",
             "MaxLevel": 1,
-            "Type": "",
+            "Type": "dev_连携",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "攻击敌人，进入战斗后削弱敌方目标对应属性韧性。",
             "Params": [
                 []
             ],
@@ -6842,11 +6842,11 @@ var _avatarskill = {
     },
     "131007": {
         "v1": {
-            "Name": "Δ Order: Meteoric Incineration",
+            "Name": "Δ指令-焦土陨击",
             "MaxLevel": 1,
-            "Type": "Technique",
+            "Type": "秘技",
             "Tag": "",
-            "Desc": "Leaps into the air and moves without restrictions for <b>#1[f]</b> seconds, which can be ended early by launching a Plunging Attack. When this duration ends, SAM descends and immediately attacks all enemies within a set area. At the start of each wave, applies a Fire Weakness to enemies without one, lasting for <b>#3[f]</b> turn(s). Then, deals Fire DMG equal to <b>#2[p]</b> of SAM's ATK to all enemies.",
+            "Desc": "跳跃至空中并进行自由移动，持续<b>#1[f]</b>秒，此时施放普攻可以提前结束持续时间。持续时间结束后，下落并立即攻击一定范围内的所有敌人，每个波次开始时为没有火属性弱点的敌方目标添加火属性弱点，持续<b>#3[f]</b>回合，此后对敌方全体造成等同于装甲「萨姆」<b>#2[p]</b>攻击力的火属性伤害。",
             "Params": [
                 [
                     5.0,
@@ -6867,11 +6867,11 @@ var _avatarskill = {
     },
     "131009": {
         "v1": {
-            "Name": "Firefly Type-IV: Deathstar Overload",
+            "Name": "火萤Ⅳ型-死星过载",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Blast",
-            "Desc": "Restores HP by an amount equal to <b>#3[p]</b> of this unit's Max HP. Applies Fire Weakness to a single target enemy if it does not already have one, lasting for <b>#4[f]</b> turn(s). Deals Fire DMG equal to <b>#5[f]</b> × Break Effect + @<b>#1[p]</b># of SAM's ATK to the target enemy. At the same time, deals Fire DMG equal to <b>#6[f]</b> × Break Effect + @<b>#2[p]</b># of SAM's ATK to adjacent targets. The Break Effect taken into the calculation is capped at <b>#7[p]</b>.",
+            "Type": "战技",
+            "Tag": "扩散",
+            "Desc": "回复等同于自身<b>#3[p]</b>生命上限的生命值。当指定敌方单体没有火属性弱点时为其添加火属性弱点，持续<b>#4[f]</b>回合。对该目标造成等同于装甲「萨姆」（<b>#5[f]</b>*击破特攻+@<b>#1[p]</b>#）攻击力的火属性伤害。同时对其相邻目标造成等同于装甲「萨姆」（<b>#6[f]</b>*击破特攻+@<b>#2[p]</b>#）攻击力的火属性伤害。最多计算<b>#7[p]</b>击破特攻。",
             "Params": [
                 [
                     2.4,
@@ -7022,11 +7022,11 @@ var _avatarskill = {
     },
     "131008": {
         "v1": {
-            "Name": "Firefly Type-IV: Pyrogenic Decimation",
+            "Name": "火萤Ⅳ型-底火斩击",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Restores HP by an amount equal to <b>#2[p]</b> of this unit's Max HP. Deals Fire DMG equal to @<b>#1[p]</b># of SAM's ATK to a single target enemy.",
+            "Type": "普攻",
+            "Tag": "单攻",
+            "Desc": "回复等同于自身<b>#2[p]</b>生命上限的生命值。对指定敌方单体造成等同于装甲「萨姆」@<b>#1[p]</b>#攻击力的火属性伤害。",
             "Params": [
                 [
                     1.5,
@@ -7078,11 +7078,11 @@ var _avatarskill = {
     },
     "131401": {
         "v1": {
-            "Name": "Lash of Riches",
+            "Name": "挞楚抽薪",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Blast",
-            "Desc": "Deals Quantum DMG equal to @<b>#1[p]</b># of Jade's ATK to a single target enemy, and Quantum DMG equal to @<b>#2[p]</b># of Jade's ATK to adjacent enemies.",
+            "Type": "普攻",
+            "Tag": "扩散",
+            "Desc": "对指定敌方单体造成等同于翡翠@<b>#1[p]</b>#攻击力的量子属性伤害，同时对其相邻目标造成等同于翡翠@<b>#2[p]</b>#攻击力的量子属性伤害。",
             "Params": [
                 [
                     0.45,
@@ -7134,11 +7134,11 @@ var _avatarskill = {
     },
     "131402": {
         "v1": {
-            "Name": "Acquisition Surety",
+            "Name": "恣肆吞併的担保",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Enhance",
-            "Desc": "Makes a single target ally become a Debt Collector and increases their SPD by <b>#1[f]</b>, lasting for <b>#4[f]</b> turn(s).<br>After a Debt Collector attacks, deals 1 instance of <u>Additional</u> Quantum DMG equal to @<b>#3[p]</b># of Jade's ATK to each enemy target hit, and consumes the Debt Collector's HP by an amount equal to <b>#2[p]</b> of their Max HP. If their current HP is insufficient, reduces their HP to 1.<br>If Jade becomes a Debt Collector, she cannot gain the SPD boost effect, and her attacks do not consume HP.<br>When a Debt Collector exists on the field, Jade cannot use her Skill. At the start of Jade's every turn, the Debt Collector's duration reduces by 1.",
+            "Type": "战技",
+            "Tag": "强化",
+            "Desc": "指定我方单体成为【收债人】，使其速度提高<b>#1[f]</b>点，持续<b>#4[f]</b>回合。<br>【收债人】施放攻击后，对每个击中的敌方目标造成1次等同于翡翠@<b>#3[p]</b>#攻击力的量子属性<u>附加伤害</u>，并消耗【收债人】生命上限<b>#2[p]</b>的生命值，若当前生命值不足，当前生命值降至1点。<br>若翡翠成为【收债人】时，无法获得速度提高效果且攻击后不消耗生命值。<br>当场上存在【收债人】时，翡翠无法施放战技，翡翠每回合开始时【收债人】状态持续回合数减1。",
             "Params": [
                 [
                     30.0,
@@ -7244,11 +7244,11 @@ var _avatarskill = {
     },
     "131403": {
         "v1": {
-            "Name": "Vow of the Deep",
+            "Name": "堕此欲渊，立此狱契",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "AoE",
-            "Desc": "Deals Quantum DMG equal to @<b>#3[p]</b># of Jade's ATK to all enemies. At the same time, enhances <u>follow-up attack</u> from Jade's Talent, increasing the follow-up attack's DMG multiplier by @<b>#1[p]</b>#. This enhancing effect can activate <b>#2[f]</b> time(s).<br><br>@<b>Follow-Up Attack</b>#<br>Unleashes an extra attack on the target. This effect is triggered automatically when requirements are met.",
+            "Type": "终结技",
+            "Tag": "群攻",
+            "Desc": "对敌方全体造成等同于翡翠@<b>#3[p]</b>#攻击力的量子属性伤害。同时使翡翠天赋的<u>追加攻击</u>获得强化，追加攻击造成的伤害倍率提高@<b>#1[p]</b>#。强化效果可生效<b>#2[f]</b>次。<br><br>@<b>追加攻击</b>#<br>满足条件时自动触发的效果，对目标施放1次额外的攻击。",
             "Params": [
                 [
                     0.4,
@@ -7339,11 +7339,11 @@ var _avatarskill = {
     },
     "131404": {
         "v1": {
-            "Name": "Fang of Flare Flaying",
+            "Name": "剔烁之牙",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "Talent",
-            "Desc": "After Jade or an ally that had become the Debt Collector attacks, Jade gains 1 Charge for each enemy target attacked. When the Charge reaches <b>#3[f]</b>, consume <b>#3[f]</b> Charges to launch <u>follow-up attack</u> 1 time, dealing Quantum DMG equal to @<b>#5[p]</b># of Jade's ATK to all enemies. This <u>follow-up attack</u> does not generate Charge.<br>Jade immediately gains <b>#4[f]</b> stack(s) of Pawned Asset when launching her Talent's <u>follow-up attack</u>, with each stack of Pawned Asset increasing her CRIT DMG by @<b>#1[p]</b>#. This effect can stack up to <b>#2[f]</b> times.",
+            "Type": "天赋",
+            "Tag": "天赋",
+            "Desc": "翡翠或成为【收债人】的目标施放攻击后，每击中1名敌方目标均可获得1点充能。当充能到达<b>#3[f]</b>点后，消耗<b>#3[f]</b>点充能，发动1次<u>追加攻击</u>，对敌方全体目标造成等同于翡翠@<b>#5[p]</b>#攻击力的量子属性伤害，本次<u>追加攻击</u>无法获得充能。<br>翡翠发动天赋的<u>追加攻击</u>时立即获得<b>#4[f]</b>层【当品】，每层【当品】使暴击伤害提高@<b>#1[p]</b>#，最多叠加<b>#2[f]</b>层。",
             "Params": [
                 [
                     0.012,
@@ -7463,11 +7463,11 @@ var _avatarskill = {
     },
     "131406": {
         "v1": {
-            "Name": "Attack",
+            "Name": "攻击",
             "MaxLevel": 1,
-            "Type": "",
+            "Type": "dev_连携",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "攻击敌人，进入战斗后削弱敌方目标对应属性韧性。",
             "Params": [
                 []
             ],
@@ -7484,11 +7484,11 @@ var _avatarskill = {
     },
     "131407": {
         "v1": {
-            "Name": "Visionary Predation",
+            "Name": "猎手的视界",
             "MaxLevel": 1,
-            "Type": "Technique",
+            "Type": "秘技",
             "Tag": "",
-            "Desc": "After using the Technique, inflicts enemies within a set area with Blind Fealty for <b>#1[f]</b> second(s). Enemies inflicted with Blind Fealty will not actively attack allies. When entering battle via actively attacking enemies inflicted with Blind Fealty, all enemies with Blind Fealty will enter combat simultaneously. Deals Quantum DMG equal to <b>#2[p]</b> of Jade's ATK to all enemies, and immediately gains <b>#3[f]</b> stack(s) of Pawned Asset.",
+            "Desc": "使用秘技后使一定区域内的敌人陷入<b>#1[f]</b>秒【盲从】。【盲从】状态下敌人不会主动攻击我方目标。主动攻击陷入【盲从】的敌人进入战斗时，使所有处于【盲从】状态的敌人同时进入战斗。进入战斗后对敌方全体造成等同于翡翠<b>#2[p]</b>攻击力的量子属性伤害，立即获得<b>#3[f]</b>层【当品】。",
             "Params": [
                 [
                     10.0,
@@ -7518,18 +7518,18 @@ var _avatarskilltree = {
                 "SpeedDelta": 5.0
             },
             "Tree1": {
-                "Name": "Module α: Antilag Outburst",
-                "Desc": "While in Complete Combustion, attacking enemies without Fire Weakness can also reduce Toughness by an amount equal to <b><color style='color:#f29e38'>55.0%</color></b> of the original ability's Toughness Reduction.",
+                "Name": "α模组-偏时迸发",
+                "Desc": "「完全燃烧」状态下，攻击没有火属性弱点的敌人也能削减韧性，效果等同于原技能削韧值的<b><color style='color:#f29e38'>55.0%</color></b>。",
                 "Icon": "SkillIcon_1310_SkillTree1"
             },
             "Tree2": {
-                "Name": "Module β: Autoreactive Armor",
-                "Desc": "For every <b><color style='color:#f29e38'>100.0</color></b> of SAM's ATK that exceeds <b><color style='color:#f29e38'>2400.0</color></b>, increases SAM's Break Effect by <b><color style='color:#f29e38'>6.0%</color></b>, up to a maximum increase of <b><color style='color:#f29e38'>60.0%</color></b>.",
+                "Name": "β模组-自限装甲",
+                "Desc": "若装甲「萨姆」的攻击力高于<b><color style='color:#f29e38'>2400.0</color></b>点，每超过<b><color style='color:#f29e38'>100.0</color></b>点攻击力可使自身击破特攻提高<b><color style='color:#f29e38'>6.0%</color></b>，最多提高<b><color style='color:#f29e38'>60.0%</color></b>。",
                 "Icon": "SkillIcon_1310_SkillTree2"
             },
             "Tree3": {
-                "Name": "Module γ: Core Overload",
-                "Desc": "If SAM is in Complete Combustion with a Break Effect that is <b><color style='color:#f29e38'>250.0%</color></b>/<b><color style='color:#f29e38'>360.0%</color></b> or higher, additionally ignores <b><color style='color:#f29e38'>30.0%</color></b>/<b><color style='color:#f29e38'>40.0%</color></b> of the target's DEF when attacking.",
+                "Name": "γ模组-过载核心",
+                "Desc": "「完全燃烧」状态下，当装甲「萨姆」的击破特攻大于等于<b><color style='color:#f29e38'>250.0%</color></b>/<b><color style='color:#f29e38'>360.0%</color></b>时，攻击时额外无视目标<b><color style='color:#f29e38'>30.0%</color></b>/<b><color style='color:#f29e38'>40.0%</color></b>防御。",
                 "Icon": "SkillIcon_1310_SkillTree3"
             }
         }
@@ -7542,18 +7542,18 @@ var _avatarskilltree = {
                 "StatusResistanceBase": 0.1
             },
             "Tree1": {
-                "Name": "Reverse Repo",
-                "Desc": "When enemy targets enter combat, Jade gains <b><color style='color:#f29e38'>1.0</color></b> stack(s) of Pawned Asset. When a Debt Collector ally's turn starts, Jade additionally gains <b><color style='color:#f29e38'>3.0</color></b> stack(s) of Pawned Asset.",
+                "Name": "逆回购",
+                "Desc": "在敌方目标进入战斗时，翡翠获得<b><color style='color:#f29e38'>1.0</color></b>层【当品】。处于【收债人】状态的角色回合开始时，额外获得<b><color style='color:#f29e38'>3.0</color></b>层【当品】。",
                 "Icon": "SkillIcon_1314_SkillTree1"
             },
             "Tree2": {
-                "Name": "Collateral Ticket",
-                "Desc": "When the battle starts, Jade's action is advanced forward by <b><color style='color:#f29e38'>50.0%</color></b>.",
+                "Name": "折牙票",
+                "Desc": "战斗开始时，翡翠的行动提前<b><color style='color:#f29e38'>50.0%</color></b>。",
                 "Icon": "SkillIcon_1314_SkillTree2"
             },
             "Tree3": {
-                "Name": "Asset Forfeiture",
-                "Desc": "Each stack of the Talent's Pawned Asset additionally increases Jade's ATK by <b><color style='color:#f29e38'>0.5%</color></b>.",
+                "Name": "绝当品",
+                "Desc": "天赋中每层【当品】额外使翡翠的攻击力提高<b><color style='color:#f29e38'>0.5%</color></b>。",
                 "Icon": "SkillIcon_1314_SkillTree3"
             }
         }
@@ -7564,96 +7564,96 @@ var _avatarrank = {
     "131001": {
         "v1": {
             "Rank": 1,
-            "Name": "In Reddened Chrysalis, I Once Rest",
-            "Desc": "When using the Enhanced Skill, ignores <b><color style='color:#f29e38'>15.0%</color></b> of the target's DEF. And the Enhanced Skill does not consume Skill Points.",
+            "Name": "我曾安眠，赤染之茧",
+            "Desc": "施放强化战技时无视目标<b><color style='color:#f29e38'>15.0%</color></b>的防御，且强化战技不消耗战技点。",
             "Icon": "SkillIcon_1310_Rank1"
         }
     },
     "131002": {
         "v1": {
             "Rank": 2,
-            "Name": "From Shattered Sky, I Free Fall",
-            "Desc": "When using the Enhanced Basic ATK or the Enhanced Skill in Complete Combustion state to defeat an enemy target or cause them to be Weakness Broken, SAM immediately gains 1 extra turn. This effect can trigger again after <b><color style='color:#f29e38'>1.0</color></b> turn(s).",
+            "Name": "自破碎的天空坠落",
+            "Desc": "「完全燃烧」状态下施放强化普攻、强化战技消灭敌方目标或使目标陷入弱点击破状态时，装甲「萨姆」立即获得1个额外回合。该效果在<b><color style='color:#f29e38'>1.0</color></b>回合后可再次触发。",
             "Icon": "SkillIcon_1310_Rank2"
         }
     },
     "131003": {
         "v1": {
             "Rank": 3,
-            "Name": "Amidst Silenced Stars, I Deep Sleep",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Name": "沉睡在静默的星河",
+            "Desc": "战技等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级，普攻等级+1，最多不超过<b><color style='color:#f29e38'>10</color></b>级。",
             "Icon": "SkillIcon_1310_BP"
         }
     },
     "131004": {
         "v1": {
             "Rank": 4,
-            "Name": "Upon Lighted Firefly, I Soon Gaze",
-            "Desc": "While in Complete Combustion, SAM is immune to Crowd Control debuffs. This effect can only trigger <b><color style='color:#f29e38'>2.0</color></b> time(s) during each Complete Combustion.",
+            "Name": "我会看见，飞萤之火",
+            "Desc": "「完全燃烧」状态下，装甲「萨姆」免疫控制类负面状态。该效果在每次「完全燃烧」期间只能触发<b><color style='color:#f29e38'>2.0</color></b>次。",
             "Icon": "SkillIcon_1310_Rank4"
         }
     },
     "131005": {
         "v1": {
             "Rank": 5,
-            "Name": "From Undreamt Night, I Thence Shine",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Name": "自无梦的长夜亮起",
+            "Desc": "终结技等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级，天赋等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级。",
             "Icon": "SkillIcon_1310_Ultra"
         }
     },
     "131006": {
         "v1": {
             "Rank": 6,
-            "Name": "In Finalized Morrow, I Full Bloom",
-            "Desc": "While in Complete Combustion, increases SAM's Fire RES PEN by <b><color style='color:#f29e38'>12.0%</color></b>. When using the Enhanced Basic ATK or Enhanced Skill, increases the Weakness Break efficiency by <b><color style='color:#f29e38'>50.0%</color></b>.",
+            "Name": "绽放在终竟的明天",
+            "Desc": "「完全燃烧」状态下装甲「萨姆」的火属性抗性穿透提高<b><color style='color:#f29e38'>12.0%</color></b>。施放强化普攻、强化战技时弱点击破效率提高<b><color style='color:#f29e38'>50.0%</color></b>。",
             "Icon": "SkillIcon_1310_Rank6"
         }
     },
     "131401": {
         "v1": {
             "Rank": 1,
-            "Name": "Altruism? Nevertheless Tradable",
-            "Desc": "The follow-up attack DMG from Jade's Talent increases by <b><color style='color:#f29e38'>20.0%</color></b>. Every time Jade gets Charged, she additionally gains <b><color style='color:#f29e38'>1.0</color></b> point(s) of Charge.",
+            "Name": "无私？亦可交割",
+            "Desc": "翡翠天赋的追加攻击伤害提高<b><color style='color:#f29e38'>20.0%</color></b>，翡翠每次获得充能时，额外获得<b><color style='color:#f29e38'>1.0</color></b>点充能。",
             "Icon": "SkillIcon_1314_Rank1"
         }
     },
     "131402": {
         "v1": {
             "Rank": 2,
-            "Name": "Morality? Herein Authenticated",
-            "Desc": "When there are <b><color style='color:#f29e38'>15.0</color></b> stacks of Pawned Asset, Jade's CRIT Rate increases by <b><color style='color:#f29e38'>18.0%</color></b>.",
+            "Name": "道德？谨此核押",
+            "Desc": "【当品】叠加至<b><color style='color:#f29e38'>15.0</color></b>层时，翡翠暴击率提高<b><color style='color:#f29e38'>18.0%</color></b>。",
             "Icon": "SkillIcon_1314_Rank2"
         }
     },
     "131403": {
         "v1": {
             "Rank": 3,
-            "Name": "Honesty? Soon Mortgaged",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Name": "坦率？只待典当",
+            "Desc": "战技等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级，天赋等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级。",
             "Icon": "SkillIcon_1314_BP"
         }
     },
     "131404": {
         "v1": {
             "Rank": 4,
-            "Name": "Sincerity? Put Option Only",
-            "Desc": "When using Ultimate, the DMG Jade deals ignores <b><color style='color:#f29e38'>12.0%</color></b> of enemy targets' DEF, lasting for <b><color style='color:#f29e38'>3.0</color></b> turn(s).",
+            "Name": "真诚？唯凭认沽",
+            "Desc": "施放终结技时，使翡翠造成的伤害无视敌方目标<b><color style='color:#f29e38'>12.0%</color></b>的防御力，持续<b><color style='color:#f29e38'>3.0</color></b>回合。",
             "Icon": "SkillIcon_1314_Rank4"
         }
     },
     "131405": {
         "v1": {
             "Rank": 5,
-            "Name": "Hope? Hitherto Forfeited",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Name": "希冀？已然绝卖",
+            "Desc": "终结技等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级，普攻等级+1，最多不超过<b><color style='color:#f29e38'>10</color></b>级。",
             "Icon": "SkillIcon_1314_Ultra"
         }
     },
     "131406": {
         "v1": {
             "Rank": 6,
-            "Name": "Equity? Pending Sponsorship",
-            "Desc": "When there are Debt Collector allies on the field, Jade's Quantum RES PEN increases by <b><color style='color:#f29e38'>20.0%</color></b>, and Jade gains the Debt Collector state.",
+            "Name": "公平？仍须保荐",
+            "Desc": "场上有【收债人】状态的角色时，翡翠量子属性抗性穿透提高<b><color style='color:#f29e38'>20.0%</color></b>，同时翡翠获得【收债人】状态。",
             "Icon": "SkillIcon_1314_Rank6"
         }
     }
@@ -7679,42 +7679,42 @@ var _notes = {}
 var _adiff = {}
 
 var _weapondesc = {
-    "23028": "<i>\"Lady Bonajade, if it weren't for your continuous supply of goods and donations, the orphanage would probably...\"</i><br>She gently stroked the children's heads, cutting off the director's words.<br><i>\"As long as I'm here, there's no need to worry about the days ahead... And there's no need to say these things to the children, it only adds to their worries.\"</i><br><br>The children looked up, chattering with her about recent happenings, their worries, and their dreams.<br><i>\"Lady Bonajade, when will you come next time?\"</i><br><i>\"Don't overwork yourself, make sure to get enough rest...\"</i><br><i>\"Lady Bonajade, when I grow up, I want to be someone like you!\"</i><br>She looked at the children's clear eyes and paused for a moment.<br><i>\"Someone like me...\"</i><br>The child handed her an apple, <i>\"Yes! Someone who brings light and hope to others!\"</i><br><br>Poverty, demerits, sorrow, suffering... She walked among the galaxies, taking others' pledges and giving equivalent returns.<br>Life exists because of desire, runs because of desire, and dies because of desire — this is an unrefutable law, as well as an inevitability of life.<br>A philanthropist with a hidden agenda, a villain who mortgages souls... She was given various identities by the world, but only she understood the morality behind these actions.",
-    "23025": "The gray cryosleep pod drifted silently amidst the cosmos, specks of starlight escaping through its seams, only to be swallowed by the boundless darkness.<br><br><i>\"How does one die?\"</i><br>In the deeper reaches of the universe, the faint starlight resembled distant eyes, indifferent as they gazed upon her.<br><br>Dreams remained too distant for her, as she gazed into the infinite darkness. Even as she sensed her consciousness slipping away, her mind replayed the same lingering memories over and over again...<br>The Swarm broke through the frontlines, her flame-enveloped body soared towards them. The ashes of the Swarm fell like snow, blanketing the blackened remains of the knights below.<br>She hadn't even had time to hold a bouquet, to offer a final tribute to her fallen comrades as they fall one after another. Their lives flickered briefly, then extinguished, like a string of genetic codes, only digits, never having their own names.<br><br><i>\"How does one live?\"</i><br>In the deathly silence, only the sound of meteoric particles striking the cryosleep pod echoed in her ears<br>Until a voice reached her.<br>She opened her eyes.<br><i>\"Journey with us, with 'Destiny's Slave,' until you find the answers you seek... until you find your own 'dream'...\"</i>",
-    "24004": "Eternally suspended in the void,<br>Streams of shimmering data flood into THEIR mind.<br>Turning all things past and future into symbols,<br>THEY deduce the end from the beginning.<br>Knowledge, answers, truths...<br>In the mist of information, a brilliant light arises,<br>And everything becomes clear to THEM.",
-    "21045": "The eternal dream he longed for vanished in an instant. As he plummeted towards the earth, he felt no sadness, only the desire to close his eyes.<br><br>The old path he treaded upon has now crumbled, yet the future remains shrouded in mist.<br><i>\"After awakening, the world continues its cycle of suffering, with no escape, as before...\"</i><br>With burdens of the past on his shoulders, he turns his back to his homeland, continuing to move towards that nonexistent paradise.<br><br>So, why do people sleep? Why do they wake up?<br>...As planets streak past outside the window, this answer now needs to be given new meaning.<br><i>\"Perhaps... perhaps I can still...\"</i>"
+    "23028": "<i>「慈玉女士，要不是您一直送来物资和善款，福利院恐怕……」</i><br>她轻轻抚摸着孩子们的头，制止了院长的话头。<br><i>「只要我在，不用担心以后的日子…至于这些话，也不必说给孩子们听，增添他们的忧虑。」</i><br><br>孩子们仰起头，叽叽喳喳与她谈着最近的趣事，烦恼和梦想。<br><i>「慈玉女士，下次来是什么时候？」</i><br><i>「平时工作不要太累了哦，要早点睡觉……」</i><br><i>「慈玉女士，长大了我一定要成为和你一样的人！」</i><br>她望着孩子们清澈的双眼，突然愣了一下。<br><i>「和我一样的人……」</i><br>孩子将苹果递给她，<i>「嗯！给别人带来光和希望的人！」</i><br><br>贫乏、过失、忧愁、苦难…她行走在银河之间，收取他人的抵押，给予等价的回报。<br>生命因欲望而存在，因欲望而奔走，因欲望而死去——这是无可抵抗的规律，亦是生命的必然。<br>表里不一的慈善家，抵押灵魂的恶商…她被世人赋予诸般身份，也只有她自己才明白这些举止背后的道义。",
+    "23025": "灰色的休眠舱静静地在银河之中漂流，星星点点的萤火从缝隙处逸散，旋即被无边的黑暗吞没。<br><br><i> 「如何死去？」</i><br>在更深邃的宇宙中，点点星光犹如遥远的眼睛，淡漠地瞥视着她。<br><br>梦对她而言仍旧是太过遥远的事，她空望着无际的黑暗，即使察觉到自己的意识逐渐远去，脑海中仍旧只有那些残存的记忆一遍遍重演——<br>遮天蔽日的虫群冲破前线，她包裹在火焰中朝向虫群飞去，虫群的灰烬如雪般飘落，下面尽是骑士们漆黑的残骸。<br>她还来不及手捧花束，为一位又一位牺牲的铁骑献上最后的纪念。他们的生命瞬息绽放，旋即熄灭，就像一串基因编码，只有数字，未曾拥有自己的姓名。<br><br><i> 「如何活着？」</i><br>死一般的寂静中，只有陨石微粒撞击休眠舱的声音回荡在她的耳边<br>——直到一个声音传来。<br>她睁开眼——<br><i> 「与我们，与『命运的奴隶』同行吧，直到你找到渴求的答案…找到属于你自己的『梦』……」</i>",
+    "24004": "永恒地悬停于虚空之中，<br>闪耀的数据如洪流般涌入祂的脑海。<br>将过去未来的万物化作符号，<br>祂于初始之刻推演终末之时。<br>知识，答案，真相……<br>信息的迷雾中升腾起璀璨的光，<br>于是一切对祂都已澄明。",
+    "21045": "所愿的永恒美梦于一瞬消散。向大地坠落之时，他并不悲伤，只是想闭上双眼。<br><br>踏上的旧路已然破碎，而前程依旧笼罩于一片迷雾之中。<br><i>「清醒之后，世界依然在历经痛苦的循环，无物可逃，一如往常……」</i><br>他肩负过往，背朝故土，继续朝那尚不存在的乐园挪动脚步。<br><br>所以，人们为何入睡？人们为何醒来？<br>——一颗又一颗星球在窗外掠过，这个答案如今需被赋予新的意义。<br><i>「也许——也许我还能……」</i>"
 }
 
 var _weaponskill = {
     "23028": {
         "v1": {
-            "Name": "Promise",
+            "Name": "承诺",
             "Desc": [
-                "Increases the wearer's CRIT Rate by <color style='color:#f29e38;'>16.0%</color> / <color style='color:#f29e38;'>19.0%</color> / <color style='color:#f29e38;'>22.0%</color> / <color style='color:#f29e38;'>25.0%</color> / <color style='color:#f29e38;'>28.0%</color> . While the wearer is in battle, for every <b>20.0%</b> CRIT DMG that exceeds <b>120.0%</b>, the DMG of the wearer's follow-up attack is increased by <color style='color:#f29e38;'>16.0%</color> / <color style='color:#f29e38;'>19.0%</color> / <color style='color:#f29e38;'>22.0%</color> / <color style='color:#f29e38;'>25.0%</color> / <color style='color:#f29e38;'>28.0%</color> . This effect can stack up to <b>4.0</b> time(s). When the battle starts or after the wearer uses their Basic ATK, enables the Ultimate and the follow-up attack to ignore <color style='color:#f29e38;'>16.0%</color> / <color style='color:#f29e38;'>19.0%</color> / <color style='color:#f29e38;'>22.0%</color> / <color style='color:#f29e38;'>25.0%</color> / <color style='color:#f29e38;'>28.0%</color>  of the target's DEF, lasting for <b>2.0</b> turn(s)."
+                "使装备者的暴击率提高 <color style='color:#f29e38;'>16.0%</color> / <color style='color:#f29e38;'>19.0%</color> / <color style='color:#f29e38;'>22.0%</color> / <color style='color:#f29e38;'>25.0%</color> / <color style='color:#f29e38;'>28.0%</color> 。当装备者在战斗中暴击伤害大于<b>120.0%</b>时，每超过<b>20.0%</b>，追加攻击造成的伤害提高 <color style='color:#f29e38;'>16.0%</color> / <color style='color:#f29e38;'>19.0%</color> / <color style='color:#f29e38;'>22.0%</color> / <color style='color:#f29e38;'>25.0%</color> / <color style='color:#f29e38;'>28.0%</color> ，该效果可叠加<b>4.0</b>层。战斗开始时和装备者施放普攻后，使终结技和追加攻击无视目标 <color style='color:#f29e38;'>16.0%</color> / <color style='color:#f29e38;'>19.0%</color> / <color style='color:#f29e38;'>22.0%</color> / <color style='color:#f29e38;'>25.0%</color> / <color style='color:#f29e38;'>28.0%</color> 的防御，持续<b>2.0</b>回合。"
             ]
         }
     },
     "23025": {
         "v1": {
-            "Name": "Metamorphosis",
+            "Name": "蜕变",
             "Desc": [
-                "Increases the wearer's Break Effect by <color style='color:#f29e38;'>60.0%</color> / <color style='color:#f29e38;'>70.0%</color> / <color style='color:#f29e38;'>80.0%</color> / <color style='color:#f29e38;'>90.0%</color> / <color style='color:#f29e38;'>100.0%</color> . When the wearer deals Break DMG to an enemy target, inflicts Routed on the enemy, lasting for <b>2.0</b> turn(s). Targets afflicted with Routed receive <color style='color:#f29e38;'>15.0%</color> / <color style='color:#f29e38;'>17.5%</color> / <color style='color:#f29e38;'>20.0%</color> / <color style='color:#f29e38;'>22.5%</color> / <color style='color:#f29e38;'>25.0%</color>  increased DMG, and their SPD reduces by <b>15.0%</b>. Effects of the same type cannot stack."
+                "使装备者的击破特攻提高 <color style='color:#f29e38;'>60.0%</color> / <color style='color:#f29e38;'>70.0%</color> / <color style='color:#f29e38;'>80.0%</color> / <color style='color:#f29e38;'>90.0%</color> / <color style='color:#f29e38;'>100.0%</color> 。当装备者对敌方目标造成击破伤害时，使敌方陷入【溃败】状态，持续<b>2.0</b>回合。【溃败】状态下目标受到的伤害提高 <color style='color:#f29e38;'>15.0%</color> / <color style='color:#f29e38;'>17.5%</color> / <color style='color:#f29e38;'>20.0%</color> / <color style='color:#f29e38;'>22.5%</color> / <color style='color:#f29e38;'>25.0%</color> ，速度降低<b>15.0%</b>。同类技能无法重复生效。"
             ]
         }
     },
     "24004": {
         "v1": {
-            "Name": "Boundless Thought",
+            "Name": "无界之思",
             "Desc": [
-                "Increases the wearer's ATK by <color style='color:#f29e38;'>8.0%</color> / <color style='color:#f29e38;'>9.0%</color> / <color style='color:#f29e38;'>10.0%</color> / <color style='color:#f29e38;'>11.0%</color> / <color style='color:#f29e38;'>12.0%</color> . After using an attack, for each enemy target hit, additionally increases ATK by <color style='color:#f29e38;'>4.0%</color> / <color style='color:#f29e38;'>5.0%</color> / <color style='color:#f29e38;'>6.0%</color> / <color style='color:#f29e38;'>7.0%</color> / <color style='color:#f29e38;'>8.0%</color> . This effect can stack 5 times and lasts until the next attack. If there are <b>3.0</b> or more enemy targets hit, this unit's SPD increases by <color style='color:#f29e38;'>8.0%</color> / <color style='color:#f29e38;'>10.0%</color> / <color style='color:#f29e38;'>12.0%</color> / <color style='color:#f29e38;'>14.0%</color> / <color style='color:#f29e38;'>16.0%</color> , lasting for <b>1.0</b> turn(s)."
+                "使装备者的攻击力提高 <color style='color:#f29e38;'>8.0%</color> / <color style='color:#f29e38;'>9.0%</color> / <color style='color:#f29e38;'>10.0%</color> / <color style='color:#f29e38;'>11.0%</color> / <color style='color:#f29e38;'>12.0%</color> 。施放攻击后，每击中一名敌方目标，使攻击力额外提高 <color style='color:#f29e38;'>4.0%</color> / <color style='color:#f29e38;'>5.0%</color> / <color style='color:#f29e38;'>6.0%</color> / <color style='color:#f29e38;'>7.0%</color> / <color style='color:#f29e38;'>8.0%</color> ，该效果最多叠加5次，持续至下次攻击后，若击中大于等于<b>3.0</b>名敌方目标，使自身速度提高 <color style='color:#f29e38;'>8.0%</color> / <color style='color:#f29e38;'>10.0%</color> / <color style='color:#f29e38;'>12.0%</color> / <color style='color:#f29e38;'>14.0%</color> / <color style='color:#f29e38;'>16.0%</color> ，持续<b>1.0</b>回合。"
             ]
         }
     },
     "21045": {
         "v1": {
-            "Name": "Quiescence",
+            "Name": "沉寂",
             "Desc": [
-                "Increases the wearer's Break Effect by <color style='color:#f29e38;'>28.0%</color> / <color style='color:#f29e38;'>35.0%</color> / <color style='color:#f29e38;'>42.0%</color> / <color style='color:#f29e38;'>49.0%</color> / <color style='color:#f29e38;'>56.0%</color> . After the wearer uses their Ultimate, increases their SPD by <color style='color:#f29e38;'>8.0%</color> / <color style='color:#f29e38;'>10.0%</color> / <color style='color:#f29e38;'>12.0%</color> / <color style='color:#f29e38;'>14.0%</color> / <color style='color:#f29e38;'>16.0%</color> , lasting for <b>2.0</b> turn(s)."
+                "使装备者的击破特攻提高 <color style='color:#f29e38;'>28.0%</color> / <color style='color:#f29e38;'>35.0%</color> / <color style='color:#f29e38;'>42.0%</color> / <color style='color:#f29e38;'>49.0%</color> / <color style='color:#f29e38;'>56.0%</color> 。装备者施放终结技后，速度提高 <color style='color:#f29e38;'>8.0%</color> / <color style='color:#f29e38;'>10.0%</color> / <color style='color:#f29e38;'>12.0%</color> / <color style='color:#f29e38;'>14.0%</color> / <color style='color:#f29e38;'>16.0%</color> ，持续<b>2.0</b>回合。"
             ]
         }
     }

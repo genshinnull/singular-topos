@@ -1,15 +1,15 @@
 // Auto Generated
 
 var _weapondesc_ = {
-    "21034": "There is the new book borrowed for lunch and she just figured out a new way to play tiles.<br>If she works slowly, the rest of her job should last exactly till the end of day.<br>She ducks easily into a corner.<br><br>No one must disturb her in her wonderful off time<br>— not even diviner Fu.<br>Just on the off chance that she does show up...<br><br><i>\"Then I'll give this milk candy ball to Diviner Fu. She can't be angry after having sweets!\"</i>"
+    "21034": "牌の新しい遊び方を思い付いたばかりだし、昼休みに雑書も借りてきた。<br>計算したところ、残りの仕事はのんびりやれば、ちょうどよく退勤までに終わるだろう。<br>彼女は急がず焦らず、人のいない隅っこに潜り込んだ。<br><br>美しく長閑な時間に、邪魔が入らぬようにしなければ<br>――たとえ太卜であっても許すわけにはいかない。<br>だが万が一、万が一の時は……<br><br><i>「この飴玉団子を太卜様にあげよう。甘いものを食べれば、怒りも収まるはずだよね！」</i>"
 }
 
 var _weaponskill_ = {
     "21034": {
         "Live": {
-            "Name": "A Storm Is Coming",
+            "Name": "風雨、間もなく至る",
             "Desc": [
-                "After entering battle, increases the wearer's DMG based on their Max Energy. DMG increases by <color style='color:#f29e38;'>0.2%</color> / <color style='color:#f29e38;'>0.25%</color> / <color style='color:#f29e38;'>0.3%</color> / <color style='color:#f29e38;'>0.35%</color> / <color style='color:#f29e38;'>0.4%</color>  per point of Energy, up to  <b>160.0</b>  Energy."
+                "戦闘に入った後、装備キャラの最大EPに応じて、装備キャラの与ダメージをアップする。1EPにつき+ <color style='color:#f29e38;'>0.2%</color> / <color style='color:#f29e38;'>0.25%</color> / <color style='color:#f29e38;'>0.3%</color> / <color style='color:#f29e38;'>0.35%</color> / <color style='color:#f29e38;'>0.4%</color> 、最大で <b>160.0</b> までカウントされる。"
             ]
         }
     }

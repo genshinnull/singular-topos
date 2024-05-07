@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "121501": {
         "Pre": {
-            "Name": "Oracle Brush",
+            "Name": "冥谶天笔",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Physical DMG equal to @<b>#1[p]</b># of Hanya's ATK to a single enemy.",
+            "Type": "普攻",
+            "Tag": "单攻",
+            "Desc": "对指定敌方单体造成等同于寒鸦@<b>#1[p]</b>#攻击力的物理属性伤害。",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "121502": {
         "Pre": {
-            "Name": "Samsara, Locked",
+            "Name": "生灭系缚",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Single Target",
-            "Desc": "Deals Physical DMG equal to @<b>#1[p]</b># of Hanya's ATK to a single target enemy, then applies Burden to them.<br>For every 2 Basic ATKs, Skills, or Ultimates allies use on an enemy with Burden, allies will immediately recover 1 Skill Point. Burden is only active on the latest target it is applied to, and will be dispelled automatically after the Skill Point recovery effect has been triggered <b>#2[f]</b> times.",
+            "Type": "战技",
+            "Tag": "单攻",
+            "Desc": "对指定敌方单体造成等同于寒鸦@<b>#1[p]</b>#攻击力的物理属性伤害，并使其陷入【承负】状态。<br>每当我方目标对【承负】状态下的敌方目标施放2次普攻、战技、终结技后，立即为我方恢复1个战技点。【承负】仅对最新被施加的目标生效，并会在触发<b>#2[f]</b>次战技点恢复效果后自动解除。",
             "Params": [
                 [
                     1.2,
@@ -130,11 +130,11 @@ var _avatarskill_ = {
     },
     "121503": {
         "Pre": {
-            "Name": "Ten-Lords' Decree, All Shall Obey",
+            "Name": "十王敕令，遍土遵行",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "Enhance",
-            "Desc": "Increases the SPD of a target ally by @<b>#3[p]</b># of Hanya's SPD and increases the same target ally's ATK by @<b>#1[p]</b>#, lasting for <b>#2[f]</b> turn(s).",
+            "Type": "终结技",
+            "Tag": "强化",
+            "Desc": "使指定我方单体速度提高，提高数值等同于寒鸦速度的@<b>#3[p]</b>#，并使该目标攻击力提高@<b>#1[p]</b>#，持续<b>#2[f]</b>回合。",
             "Params": [
                 [
                     0.36,
@@ -225,11 +225,11 @@ var _avatarskill_ = {
     },
     "121504": {
         "Pre": {
-            "Name": "Sanction",
+            "Name": "罚恶",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "Support",
-            "Desc": "When an ally uses a Basic ATK, Skill, or Ultimate on an enemy inflicted with Burden, the DMG dealt increases by @<b>#1[p]</b>#, lasting for <b>#2[f]</b> turn(s).",
+            "Type": "天赋",
+            "Tag": "辅助",
+            "Desc": "我方目标对陷入【承负】状态下的敌方目标施放普攻、战技、终结技时，造成的伤害提高@<b>#1[p]</b>#，持续<b>#2[f]</b>回合。",
             "Params": [
                 [
                     0.15,
@@ -304,11 +304,11 @@ var _avatarskill_ = {
     },
     "121506": {
         "Pre": {
-            "Name": "Attack",
+            "Name": "攻击",
             "MaxLevel": 1,
-            "Type": "",
+            "Type": "dev_连携",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "攻击敌人，进入战斗后削弱敌方目标对应属性韧性。",
             "Params": [
                 []
             ],
@@ -325,11 +325,11 @@ var _avatarskill_ = {
     },
     "121507": {
         "Pre": {
-            "Name": "Netherworld Judgment",
+            "Name": "判冥",
             "MaxLevel": 1,
-            "Type": "Technique",
+            "Type": "秘技",
             "Tag": "",
-            "Desc": "Immediately attacks the enemy. After entering battle, applies Burden equivalent to that applied by the Skill to a random enemy.",
+            "Desc": "立即攻击敌人，进入战斗后对敌方随机单体附上等同于战技效果的【承负】。",
             "Params": [
                 []
             ],
@@ -355,18 +355,18 @@ var _avatarskilltree_ = {
                 "HPAddedRatio": 0.1
             },
             "Tree1": {
-                "Name": "Scrivener",
-                "Desc": "Allies triggering Burden's Skill Point recovery effect have their ATK increased by <b><color style='color:#f29e38'>10.0%</color></b> for <b><color style='color:#f29e38'>1.0</color></b> turn(s).",
+                "Name": "录事",
+                "Desc": "触发【承负】战技点回复效果的我方单位攻击力提高<b><color style='color:#f29e38'>10.0%</color></b>，持续<b><color style='color:#f29e38'>1.0</color></b>回合。",
                 "Icon": "SkillIcon_1215_SkillTree1"
             },
             "Tree2": {
-                "Name": "Netherworld",
-                "Desc": "If the trigger count for the Burden's Skill Point recovery effect is <b><color style='color:#f29e38'>1.0</color></b> or lower when an enemy with Burden is defeated, then additionally recovers <b><color style='color:#f29e38'>1.0</color></b> Skill Point(s).",
+                "Name": "幽府",
+                "Desc": "持有【承负】的敌方目标被消灭时，如果【承负】为全队回复战技点的触发次数小于等于<b><color style='color:#f29e38'>1.0</color></b>，则额外回复<b><color style='color:#f29e38'>1.0</color></b>点战技点。",
                 "Icon": "SkillIcon_1215_SkillTree2"
             },
             "Tree3": {
-                "Name": "Reanimated",
-                "Desc": "When Burden's Skill Point recovery effect is triggered, this character regenerates <b><color style='color:#f29e38'>2.0</color></b> Energy.",
+                "Name": "还阳",
+                "Desc": "当【承负】战技点恢复效果被触发时，自身恢复<b><color style='color:#f29e38'>2.0</color></b>点能量。",
                 "Icon": "SkillIcon_1215_SkillTree3"
             }
         }
@@ -377,48 +377,48 @@ var _avatarrank_ = {
     "121501": {
         "Pre": {
             "Rank": 1,
-            "Name": "One Heart",
-            "Desc": "When an ally with Hanya's Ultimate's effect defeats an enemy, Hanya's action is Advanced Forward by <b><color style='color:#f29e38'>15.0%</color></b>. This effect can only be triggered <b><color style='color:#f29e38'>1.0</color></b> time(s) per turn.",
+            "Name": "一心",
+            "Desc": "持有终结技效果的我方目标消灭敌方目标时，寒鸦行动提前<b><color style='color:#f29e38'>15.0%</color></b>，该效果每回合只能触发<b><color style='color:#f29e38'>1.0</color></b>次。",
             "Icon": "SkillIcon_1215_Rank1"
         }
     },
     "121502": {
         "Pre": {
             "Rank": 2,
-            "Name": "Two Views",
-            "Desc": "After using the Skill, this character's SPD increases by <b><color style='color:#f29e38'>20.0%</color></b> for <b><color style='color:#f29e38'>1.0</color></b> turn(s).",
+            "Name": "二观",
+            "Desc": "施放战技后，速度提高<b><color style='color:#f29e38'>20.0%</color></b>，持续<b><color style='color:#f29e38'>1.0</color></b>回合。",
             "Icon": "SkillIcon_1215_Rank2"
         }
     },
     "121503": {
         "Pre": {
             "Rank": 3,
-            "Name": "Three Temptations",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Name": "三尘",
+            "Desc": "战技等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级；普攻等级+1，最多不超过<b><color style='color:#f29e38'>10</color></b>级。",
             "Icon": "SkillIcon_1215_BP"
         }
     },
     "121504": {
         "Pre": {
             "Rank": 4,
-            "Name": "Four Truths",
-            "Desc": "The Ultimate's duration is additionally extended for <b><color style='color:#f29e38'>1.0</color></b> turn(s).",
+            "Name": "四谛",
+            "Desc": "终结技的持续时间额外增加<b><color style='color:#f29e38'>1.0</color></b>回合。",
             "Icon": "SkillIcon_1215_Rank4"
         }
     },
     "121505": {
         "Pre": {
             "Rank": 5,
-            "Name": "Five Skandhas",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Name": "五阴",
+            "Desc": "终结技等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级；天赋等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级。",
             "Icon": "SkillIcon_1215_Ultra"
         }
     },
     "121506": {
         "Pre": {
             "Rank": 6,
-            "Name": "Six Reverences",
-            "Desc": "Increase the DMG Boost effect of the Talent by an additional <b><color style='color:#f29e38'>10.0%</color></b>.",
+            "Name": "六正",
+            "Desc": "天赋的伤害提高效果额外提高<b><color style='color:#f29e38'>10.0%</color></b>。",
             "Icon": "SkillIcon_1215_Rank6"
         }
     }

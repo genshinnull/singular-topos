@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "121101": {
         "Pre": {
-            "Name": "Diagnostic Kick",
+            "Name": "望 、闻、问…蹴！",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Lightning DMG equal to @<b>#1[p]</b># of Bailu's ATK to a single enemy.",
+            "Type": "普攻",
+            "Tag": "单攻",
+            "Desc": "对指定敌方单体造成等同于白露@<b>#1[p]</b>#攻击力的雷属性伤害。",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "121102": {
         "Pre": {
-            "Name": "Singing Among Clouds",
+            "Name": "云吟乍涌坠珠露",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Restore",
-            "Desc": "Heals a single ally for @<b>#1[p]</b># of Bailu's Max HP plus @<b>#2[f]</b>#. Bailu then heals random allies <b>#4[f]</b> time(s). After each healing, HP restored from the next healing is reduced by <b>#3[p]</b>.",
+            "Type": "战技",
+            "Tag": "回复",
+            "Desc": "立即为指定我方单体回复等同于白露@<b>#1[p]</b>#生命上限+@<b>#2[f]</b>#的生命值，然后白露随机为我方单体进行<b>#4[f]</b>次治疗，每提供1次治疗，下一次治疗回复的生命值会降低<b>#3[p]</b>。",
             "Params": [
                 [
                     0.078,
@@ -160,11 +160,11 @@ var _avatarskill_ = {
     },
     "121103": {
         "Pre": {
-            "Name": "Felicitous Thunderleap",
+            "Name": "匏蛟跃渊先雷音",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "Restore",
-            "Desc": "Heals all allies for @<b>#1[p]</b># of Bailu's Max HP plus @<b>#2[f]</b>#.<br>Bailu applies Invigoration to allies that are not already Invigorated. For those already Invigorated, Bailu extends the duration of their Invigoration by 1 turn.<br>The effect of Invigoration can last for <b>#3[f]</b> turn(s). This effect cannot stack.",
+            "Type": "终结技",
+            "Tag": "回复",
+            "Desc": "立即为我方全体回复等同于白露@<b>#1[p]</b>#生命上限+@<b>#2[f]</b>#的生命值。<br>对于没有【生息】的我方目标，白露使其附上【生息】，对于已拥有【生息】的我方目标，白露使其已有的【生息】持续时间延长1回合。<br>【生息】可持续<b>#3[f]</b>回合，该效果不可叠加。",
             "Params": [
                 [
                     0.09,
@@ -255,11 +255,11 @@ var _avatarskill_ = {
     },
     "121104": {
         "Pre": {
-            "Name": "Gourdful of Elixir",
+            "Name": "奔走悬壶济世长",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "Restore",
-            "Desc": "After an ally with Invigoration is hit, restores the ally's HP for @<b>#1[p]</b># of Bailu's Max HP plus @<b>#2[f]</b>#. This effect can trigger <b>#5[f]</b> time(s).<br>When an ally receives a killing blow, they will not be <u>knocked down</u>. Bailu immediately heals the ally for @<b>#3[p]</b># of Bailu's Max HP plus @<b>#4[f]</b># HP. This effect can be triggered 1 time per battle.<br><br>@<b>Downed State</b>#<br>An ally will be incapacitated once their HP is reduced to 0.",
+            "Type": "天赋",
+            "Tag": "回复",
+            "Desc": "拥有【生息】的我方目标，在受到攻击后会回复等同于白露@<b>#1[p]</b>#生命上限+@<b>#2[f]</b>#的生命值，该效果可以触发<b>#5[f]</b>次。<br>当白露的队友受到致命攻击时，不会陷入<u>无法战斗状态</u>，白露会立即为其提供治疗，回复等同于白露@<b>#3[p]</b>#生命上限+@<b>#4[f]</b>#的生命值。该效果单场战斗中可以触发1次。<br><br>@<b>无法战斗状态</b>#<br>当我方目标的当前生命值被削减至0时进入的特殊状态，处于该状态的目标无法继续战斗。",
             "Params": [
                 [
                     0.036,
@@ -379,11 +379,11 @@ var _avatarskill_ = {
     },
     "121106": {
         "Pre": {
-            "Name": "Attack",
+            "Name": "攻击",
             "MaxLevel": 1,
-            "Type": "",
+            "Type": "dev_连携",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "攻击敌人，进入战斗后削弱敌方目标对应属性韧性。",
             "Params": [
                 []
             ],
@@ -400,11 +400,11 @@ var _avatarskill_ = {
     },
     "121107": {
         "Pre": {
-            "Name": "Saunter in the Rain",
+            "Name": "徜徉灵泽病恙短",
             "MaxLevel": 1,
-            "Type": "Technique",
-            "Tag": "Restore",
-            "Desc": "After Technique is used, at the start of the next battle, all allies are granted Invigoration for <b>#1[f]</b> turn(s).",
+            "Type": "秘技",
+            "Tag": "回复",
+            "Desc": "使用秘技后，下一次战斗开始时为我方全体附上【生息】，持续<b>#1[f]</b>回合。",
             "Params": [
                 [
                     2.0
@@ -432,18 +432,18 @@ var _avatarskilltree_ = {
                 "StatusResistanceBase": 0.1
             },
             "Tree1": {
-                "Name": "Qihuang Analects",
-                "Desc": "When Bailu heals a target ally above their normal Max HP, the target's Max HP increases by <b><color style='color:#f29e38'>10.0%</color></b> for <b><color style='color:#f29e38'>2.0</color></b> turns.",
+                "Name": "岐黄精义",
+                "Desc": "白露对我方目标造成过量治疗时会提高目标<b><color style='color:#f29e38'>10.0%</color></b>的生命上限，持续<b><color style='color:#f29e38'>2.0</color></b>回合。",
                 "Icon": "SkillIcon_1211_SkillTree1"
             },
             "Tree2": {
-                "Name": "Vidyadhara Ichor Lines",
-                "Desc": "Invigoration can trigger <b><color style='color:#f29e38'>1.0</color></b> more time(s).",
+                "Name": "持明龙脉",
+                "Desc": "【生息】效果的触发次数增加<b><color style='color:#f29e38'>1.0</color></b>次。",
                 "Icon": "SkillIcon_1211_SkillTree2"
             },
             "Tree3": {
-                "Name": "Aquatic Benediction",
-                "Desc": "Characters with Invigoration receive <b><color style='color:#f29e38'>10.0%</color></b> less DMG.",
+                "Name": "鳞渊福泽",
+                "Desc": "拥有【生息】的角色受到的伤害降低<b><color style='color:#f29e38'>10.0%</color></b>。",
                 "Icon": "SkillIcon_1211_SkillTree3"
             }
         }
@@ -454,48 +454,48 @@ var _avatarrank_ = {
     "121101": {
         "Pre": {
             "Rank": 1,
-            "Name": "Ambrosial Aqua",
-            "Desc": "If the target ally's current HP is equal to their Max HP when Invigoration ends, regenerates <b><color style='color:#f29e38'>8.0</color></b> extra Energy for this target.",
+            "Name": "百脉甘津宁神久",
+            "Desc": "【生息】结束时若我方目标当前生命值等于其生命上限，则额外恢复目标<b><color style='color:#f29e38'>8.0</color></b>点能量。",
             "Icon": "SkillIcon_1211_Rank1"
         }
     },
     "121102": {
         "Pre": {
             "Rank": 2,
-            "Name": "Sylphic Slumber",
-            "Desc": "After using her Ultimate, Bailu's Outgoing Healing increases by an additional <b><color style='color:#f29e38'>15.0%</color></b> for <b><color style='color:#f29e38'>2.0</color></b> turn(s).",
+            "Name": "壶中洞天云螭眠",
+            "Desc": "施放终结技后，白露的治疗量提高<b><color style='color:#f29e38'>15.0%</color></b>，持续<b><color style='color:#f29e38'>2.0</color></b>回合。",
             "Icon": "SkillIcon_1211_Rank2"
         }
     },
     "121103": {
         "Pre": {
             "Rank": 3,
-            "Name": "Omniscient Opulence",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Name": "掌间乾坤便通玄",
+            "Desc": "战技等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级；天赋等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级。",
             "Icon": "SkillIcon_1211_BP"
         }
     },
     "121104": {
         "Pre": {
             "Rank": 4,
-            "Name": "Evil Excision",
-            "Desc": "Every healing provided by the Skill makes the recipient deal <b><color style='color:#f29e38'>10.0%</color></b> more DMG for <b><color style='color:#f29e38'>2.0</color></b> turn(s). This effect can stack up to <b><color style='color:#f29e38'>3.0</color></b> time(s).",
+            "Name": "肘后备急除外障",
+            "Desc": "战技提供的每1次治疗会额外使受治疗者造成的伤害提高<b><color style='color:#f29e38'>10.0%</color></b>，最多叠加<b><color style='color:#f29e38'>3.0</color></b>层，持续<b><color style='color:#f29e38'>2.0</color></b>回合。",
             "Icon": "SkillIcon_1211_Rank4"
         }
     },
     "121105": {
         "Pre": {
             "Rank": 5,
-            "Name": "Waning Worries",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Name": "方定一倾浣俗尘",
+            "Desc": "终结技等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级；普攻等级+1，最多不超过<b><color style='color:#f29e38'>10</color></b>级。",
             "Icon": "SkillIcon_1211_Ultra"
         }
     },
     "121106": {
         "Pre": {
             "Rank": 6,
-            "Name": "Drooling Drop of Draconic Divinity",
-            "Desc": "Bailu can heal allies who received a killing blow <b><color style='color:#f29e38'>1.0</color></b> more time(s) in a single battle.",
+            "Name": "龙漦吐哺胜金丹",
+            "Desc": "白露在单场战斗中累计可以对受到致命攻击的我方目标提供治疗的效果触发次数增加<b><color style='color:#f29e38'>1.0</color></b>次。",
             "Icon": "SkillIcon_1211_Rank6"
         }
     }

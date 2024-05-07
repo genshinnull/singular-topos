@@ -1,15 +1,15 @@
 // Auto Generated
 
 var _weapondesc_ = {
-    "23019": "She once loved to seal the moment when plum blossoms were on the verge of wilting and keep them close to her.<br>It has been many years since then. Many lifeforms — rambunctious, sweet, and everything in between — have bloomed from her hands, but the plum blossoms still wilt at their preordained times.<br>It has been many years since then. Her visage in the mirror seems untouched by time. But, in the grand scheme of the cosmos, is she too destined to last for but a fleeting moment?<br><br><i>\"If all is set for eventual demise, what purpose, then, does creation serve?\"</i><br>After a silence that seems to stretch to eternity, the winds blow, the petals fall, and the reflection in the mirror tenders the same answer as always.<br><i>\"For the day when plum blossoms are no longer kept.\"</i><br>She deftly caresses the icy surface of the mirror. Such soliloquies have happened too many times for her to count."
+    "23019": "梅花将谢未谢时，她曾喜欢将这时刻封存，留于身边。<br>许多年过去，聒噪的、甜美的、各式各样的生命诞生于她的手下，但梅花依旧如期凋落。<br>许多年过去，镜中容颜未变，但于宇宙的尺度间，她是否也只能于短短的一瞬保持鲜活?<br><br><i>「既然一切难逃逝去，创造还有何意义？」</i><br>不知沉默了多久，风吹花落，镜中人的回答一如旧时。<br><i>「为了有一天，不再留住梅花。」</i><br>她轻抚冰冷的镜面，如这样的自语，已不知发生过多少次了。"
 }
 
 var _weaponskill_ = {
     "23019": {
         "Live": {
-            "Name": "The Plum Fragrance In My Bones",
+            "Name": "彻骨梅香",
             "Desc": [
-                "Increases the wearer's Break Effect by <color style='color:#f29e38;'>60.0%</color> / <color style='color:#f29e38;'>70.0%</color> / <color style='color:#f29e38;'>80.0%</color> / <color style='color:#f29e38;'>90.0%</color> / <color style='color:#f29e38;'>100.0%</color> . When the wearer uses their Ultimate, increases all allies' DMG by <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>28.0%</color> / <color style='color:#f29e38;'>32.0%</color> / <color style='color:#f29e38;'>36.0%</color> / <color style='color:#f29e38;'>40.0%</color> , lasting for <b>3.0</b> turn(s). Should the wearer's Break Effect exceed or equal <b>150.0%</b>, 1 Skill Point will be recovered.<br>At the start of each wave, all allies regenerate <color style='color:#f29e38;'>10.0</color> / <color style='color:#f29e38;'>12.5</color> / <color style='color:#f29e38;'>15.0</color> / <color style='color:#f29e38;'>17.5</color> / <color style='color:#f29e38;'>20.0</color>  Energy immediately. Effects of the same type cannot stack."
+                "使装备者击破特攻提高 <color style='color:#f29e38;'>60.0%</color> / <color style='color:#f29e38;'>70.0%</color> / <color style='color:#f29e38;'>80.0%</color> / <color style='color:#f29e38;'>90.0%</color> / <color style='color:#f29e38;'>100.0%</color> 。装备者施放终结技后，使我方全体造成的伤害提高 <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>28.0%</color> / <color style='color:#f29e38;'>32.0%</color> / <color style='color:#f29e38;'>36.0%</color> / <color style='color:#f29e38;'>40.0%</color> ，持续<b>3.0</b>回合，并且若装备者击破特攻大于等于<b>150.0%</b>，则恢复1个战技点。<br>每个波次开始时，我方全体立即恢复 <color style='color:#f29e38;'>10.0</color> / <color style='color:#f29e38;'>12.5</color> / <color style='color:#f29e38;'>15.0</color> / <color style='color:#f29e38;'>17.5</color> / <color style='color:#f29e38;'>20.0</color> 点能量，同类技能无法重复生效。"
             ]
         }
     }

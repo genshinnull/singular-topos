@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "120301": {
         "Pre": {
-            "Name": "Thorns of the Abyss",
+            "Name": "黒淵の棘",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Imaginary DMG equal to @ <b>#1[p]</b> # of Luocha's ATK to a single enemy.",
+            "Type": "通常攻撃",
+            "Tag": "単体攻撃",
+            "Desc": "指定した敵単体に羅刹の攻撃力@ <b>#1[p]</b> #分の虚数属性ダメージを与える。",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "120302": {
         "Pre": {
-            "Name": "Prayer of Abyss Flower",
+            "Name": "白花の祈望",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Restore",
-            "Desc": "After using his Skill, Luocha immediately restores the target ally's HP equal to @ <b>#1[p]</b> # of Luocha's ATK plus @ <b>#2[f]</b> #. Meanwhile, Luocha gains 1 stack of Abyss Flower.<br>When any ally's HP percentage drops to  <b>#3[p]</b>  or lower, an effect equivalent to Luocha's Skill will immediately be triggered and applied to this ally for one time (without consuming Skill Points). This effect can be triggered again after  <b>#4[f]</b>  turn(s).",
+            "Type": "戦闘スキル",
+            "Tag": "回復",
+            "Desc": "戦闘スキルを発動した後、指定した味方単体のHPを、羅刹の攻撃力@ <b>#1[p]</b> #+@ <b>#2[f]</b> #回復し、羅刹は「白花の刻」を1層獲得する。<br>任意の味方単体の残りHPが <b>#3[p]</b> 以下の時、その味方をターゲットとして、羅刹の戦闘スキルと同等の効果が1回発動される、この行動はSPを消費しない。この効果は <b>#4[f]</b> ターン後に再度発動できる。",
             "Params": [
                 [
                     0.4,
@@ -160,11 +160,11 @@ var _avatarskill_ = {
     },
     "120303": {
         "Pre": {
-            "Name": "Death Wish",
+            "Name": "帰葬の成就",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "AoE",
-            "Desc": "Removes  <b>#2[f]</b>  <u>buff(s)</u> from all enemies and deals all enemies Imaginary DMG equal to @ <b>#1[p]</b> # of Luocha's ATK. At the same time, Luocha gains 1 stack of Abyss Flower.<br><br>@<b>Buff</b>#<br>Can buff combat ability for a period of time, which can be dispelled unless otherwise specified.",
+            "Type": "必殺技",
+            "Tag": "全体攻撃",
+            "Desc": "敵全体の<u>バフ</u>を <b>#2[f]</b> つ解除し、敵全体に羅刹の攻撃力@ <b>#1[p]</b> #分の虚数属性ダメージを与える。羅刹は「白花の刻」を1層獲得する。<br><br>@<b>バフ</b>#<br>戦闘に有益な効果をもたらす持続状態。特殊な説明がない限り解除可能。",
             "Params": [
                 [
                     1.2,
@@ -240,11 +240,11 @@ var _avatarskill_ = {
     },
     "120304": {
         "Pre": {
-            "Name": "Cycle of Life",
+            "Name": "生命の輪廻",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "Restore",
-            "Desc": "When Abyss Flower reaches  <b>#1[f]</b>  stacks, Luocha consumes all stacks of Abyss Flower to deploy a Field against the enemy.<br>When any enemy in the Field is attacked by an ally, the attacking ally's HP is immediately restored by an amount equal to @ <b>#2[p]</b> # of Luocha's ATK plus @ <b>#4[f]</b> #.<br>The Field's effect lasts for  <b>#3[f]</b>  turns. When Luocha is <u>knocked down</u>, the Field will be dispelled.<br><br>@<b>Downed State</b>#<br>An ally will be incapacitated once their HP is reduced to 0.",
+            "Type": "天賦",
+            "Tag": "回復",
+            "Desc": "「白花の刻」が <b>#1[f]</b> 層に達した時、羅刹が「白花の刻」をすべて消費し、結界を張る。<br>結界内の任意の敵が攻撃を受けた後、攻撃を行った味方は羅刹の攻撃力@ <b>#2[p]</b> #+@ <b>#4[f]</b> #のHPを回復する。<br>結界は <b>#3[f]</b> ターン継続する。羅刹が<u>戦闘不能状態</u>になった時、結界は解除される。<br><br>@<b>戦闘不能状態</b>#<br>味方の残りHPが0になるとこの特殊状態に入る。この状態のキャラは戦闘を続けることができない。",
             "Params": [
                 [
                     2.0,
@@ -349,11 +349,11 @@ var _avatarskill_ = {
     },
     "120306": {
         "Pre": {
-            "Name": "Attack",
+            "Name": "攻撃",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "敵を攻撃。戦闘に入った後、敵の対応する属性の靭性を削る。",
             "Params": [
                 []
             ],
@@ -370,11 +370,11 @@ var _avatarskill_ = {
     },
     "120307": {
         "Pre": {
-            "Name": "Mercy of a Fool",
+            "Name": "愚者の悲哀",
             "MaxLevel": 1,
-            "Type": "Technique",
-            "Tag": "Restore",
-            "Desc": "After the Technique is used, the Talent will be immediately triggered at the start of the next battle.",
+            "Type": "秘技",
+            "Tag": "回復",
+            "Desc": "秘技を使用した後、次の戦闘開始時、天賦を発動する。",
             "Params": [
                 []
             ],
@@ -400,18 +400,18 @@ var _avatarskilltree_ = {
                 "DefenceAddedRatio": 0.125
             },
             "Tree1": {
-                "Name": "Cleansing Revival",
-                "Desc": "When the Skill's effect is triggered, removes  <b><color style='color:#f29e38'>1.0</color></b>  debuff(s) from a target ally.",
+                "Name": "滴水蘇生",
+                "Desc": "戦闘スキルの効果が発動された時、ターゲットとなった味方単体のデバフを <b><color style='color:#f29e38'>1.0</color></b> つ解除する。",
                 "Icon": "SkillIcon_1203_SkillTree1"
             },
             "Tree2": {
-                "Name": "Sanctified",
-                "Desc": "When any enemy in the Field is attacked by an ally, all allies (except the attacker) restore HP equal to  <b><color style='color:#f29e38'>7.0%</color></b>  of Luocha's ATK plus  <b><color style='color:#f29e38'>93.0</color></b> .",
+                "Name": "清めし塵の身",
+                "Desc": "結界内の任意の敵が味方の攻撃を受けた後、攻撃者以外の味方も羅刹の攻撃力 <b><color style='color:#f29e38'>7.0%</color></b> + <b><color style='color:#f29e38'>93.0</color></b> のHPを回復する。",
                 "Icon": "SkillIcon_1203_SkillTree2"
             },
             "Tree3": {
-                "Name": "Through the Valley",
-                "Desc": "The chance to resist Crowd Control debuffs increases by  <b><color style='color:#f29e38'>70.0%</color></b> .",
+                "Name": "幽谷を越え",
+                "Desc": "行動制限系デバフに抵抗する確率+ <b><color style='color:#f29e38'>70.0%</color></b> 。",
                 "Icon": "SkillIcon_1203_SkillTree3"
             }
         }
@@ -422,48 +422,48 @@ var _avatarrank_ = {
     "120301": {
         "Pre": {
             "Rank": 1,
-            "Name": "Ablution of the Quick",
-            "Desc": "While the Field is active, ATK of all allies increases by  <b><color style='color:#f29e38'>20.0%</color></b> .",
+            "Name": "生者の浄化",
+            "Desc": "結界が発動している間、味方全体の攻撃力+ <b><color style='color:#f29e38'>20.0%</color></b> 。",
             "Icon": "SkillIcon_1203_Rank1"
         }
     },
     "120302": {
         "Pre": {
             "Rank": 2,
-            "Name": "Bestowal From the Pure",
-            "Desc": "When his Skill is triggered, if the target ally's HP is lower than  <b><color style='color:#f29e38'>50%</color></b> , Luocha's Outgoing Healing increases by  <b><color style='color:#f29e38'>30.0%</color></b> . If the target ally's HP is at  <b><color style='color:#f29e38'>50%</color></b>  or higher, the ally receives a Shield that can absorb DMG equal to  <b><color style='color:#f29e38'>18.0%</color></b>  of Luocha's ATK plus  <b><color style='color:#f29e38'>240.0</color></b> , lasting for  <b><color style='color:#f29e38'>2.0</color></b>  turns.",
+            "Name": "純庭の礼賜",
+            "Desc": "戦闘スキルの効果が発動された時、指定した味方の残りHPが <b><color style='color:#f29e38'>50%</color></b> 未満の場合、羅刹の治癒量+ <b><color style='color:#f29e38'>30.0%</color></b> 。指定した味方の残りHPが <b><color style='color:#f29e38'>50%</color></b> 以上の場合、その味方に羅刹の攻撃力 <b><color style='color:#f29e38'>18.0%</color></b> + <b><color style='color:#f29e38'>240.0</color></b> の耐久値を持つバリアを付与する、 <b><color style='color:#f29e38'>2.0</color></b> ターン継続。",
             "Icon": "SkillIcon_1203_Rank2"
         }
     },
     "120303": {
         "Pre": {
             "Rank": 3,
-            "Name": "Surveyal by the Fool",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .<br>Basic ATK Lv. +1, up to a maximum of Lv.  <b><color style='color:#f29e38'>10</color></b> .",
+            "Name": "愚者の模索",
+            "Desc": "戦闘スキルのLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。通常攻撃のLv.+1、最大Lv. <b><color style='color:#f29e38'>10</color></b> まで。",
             "Icon": "SkillIcon_1203_BP"
         }
     },
     "120304": {
         "Pre": {
             "Rank": 4,
-            "Name": "Heavy Lies the Crown",
-            "Desc": "When Luocha's Field is active, enemies become Weakened and deal  <b><color style='color:#f29e38'>12.0%</color></b>  less DMG.",
+            "Name": "荊の審判",
+            "Desc": "結界が存在する間、敵を虚弱状態にし、敵の与ダメージ- <b><color style='color:#f29e38'>12.0%</color></b> 。",
             "Icon": "SkillIcon_1203_Rank4"
         }
     },
     "120305": {
         "Pre": {
             "Rank": 5,
-            "Name": "Cicatrix 'Neath the Pain",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .<br>Talent Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .",
+            "Name": "受難の痕",
+            "Desc": "必殺技のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。天賦のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。",
             "Icon": "SkillIcon_1203_Ultra"
         }
     },
     "120306": {
         "Pre": {
             "Rank": 6,
-            "Name": "Reunion With the Dust",
-            "Desc": "When Ultimate is used, there is a  <b><color style='color:#f29e38'>100.0%</color></b>  fixed chance to reduce all enemies' All-Type RES by  <b><color style='color:#f29e38'>20.0%</color></b>  for  <b><color style='color:#f29e38'>2.0</color></b>  turn(s).",
+            "Name": "皆灰燼に帰す",
+            "Desc": "必殺技を発動した時、 <b><color style='color:#f29e38'>100.0%</color></b> の固定確率で敵全体の全耐性- <b><color style='color:#f29e38'>20.0%</color></b> 、 <b><color style='color:#f29e38'>2.0</color></b> ターン継続。",
             "Icon": "SkillIcon_1203_Rank6"
         }
     }

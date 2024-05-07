@@ -1,15 +1,15 @@
 // Auto Generated
 
 var _weapondesc_ = {
-    "21025": "The wings of the paper kite in her hands were broken, brutally reminding her of her beloved's tragic passing.<br>She kneeled next to the fire of war, eyes full of sorrow.<br><br><i>\"If you are the only one left to do this, then our sacrifice would...\"</i><br><br>Gunfire raged on, painting the sky red without dampening its majesty.<br>She looked up at the sky, eyes full of fury."
+    "21025": "手中的纸鸢双翼折断，就如那最珍贵之人的陨落。<br>她跪坐在战火里，眼里满是悲伤。<br><br><i>「如果只能被你所救，那我们的牺牲…」</i><br><br>炮火染红天际，苍穹依然宏伟。<br>她抬头望向天空，眼里满是愤怒。"
 }
 
 var _weaponskill_ = {
     "21025": {
         "Live": {
-            "Name": "Kites From the Past",
+            "Name": "旧日纸鸢",
             "Desc": [
-                "When the wearer uses their Skill, the next ally taking action (except the wearer) deals <color style='color:#f29e38;'>16.0%</color> / <color style='color:#f29e38;'>20.0%</color> / <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>28.0%</color> / <color style='color:#f29e38;'>32.0%</color>  increased DMG for <b>1.0</b> turn(s)."
+                "当装备者施放战技后，使下一个行动的我方其他目标造成的伤害提高 <color style='color:#f29e38;'>16.0%</color> / <color style='color:#f29e38;'>20.0%</color> / <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>28.0%</color> / <color style='color:#f29e38;'>32.0%</color> ，持续<b>1.0</b>回合。"
             ]
         }
     }
