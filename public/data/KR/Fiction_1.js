@@ -2,24 +2,972 @@
 
 var _fiction = [
     {
-        "_id": 2006,
-        "Name": "흐릿한 새말",
+        "_id": 2007,
+        "Name": "Out of Thin Air (2.3)",
         "Blessing": {
-            "Name": "무딘 악담의 날",
-            "Desc": "적이 받는 지속 피해가 <color style='color:#f29e38;'>50.0%</color> 증가한다. 지속 피해를 받은 적이 가하는 피해가 <color style='color:#f29e38;'>35.0%</color> 감소하고, 피격 후 행동 게이지가 <color style='color:#f29e38;'>35.0%</color> 증가한다"
+            "Name": "Whimsicality",
+            "Desc": "After an ally attacks an enemy with a follow-up attack, charges the Whimsicality based on the number of targets attacked. When charged to <color style='color:#f29e38;'>10.0</color> points, deals a set amount of DMG to random enemies <color style='color:#f29e38;'>10.0</color> time(s)."
         },
         "Buffs": [
             {
-                "Name": "반론",
-                "Desc": "적이 처치될 때, 보유한 지속 피해가 <color style='color:#f29e38;'>100.0%</color>의 기본 확률로 모든 적에게 이전된다"
+                "Name": "Distortion",
+                "Desc": "Reduces charging points required to trigger the Whimsicality by <color style='color:#f29e38;'>4.0</color> and deals DMG <color style='color:#f29e38;'>4.0</color> more time(s)."
             },
             {
-                "Name": "입론",
-                "Desc": "적이 전투에 진입한 후 풍화 상태에 빠진다. 턴이 시작될 때마다 고정 수치의 바람 속성 지속 피해를 받으며, 자신과 인접한 적을 풍화 상태에 빠트린다"
+                "Name": "Chicanery",
+                "Desc": "Increases Ultimate DMG from allies by <color style='color:#f29e38;'>30.0%</color>. After using an Ultimate, charges the Whimsicality for an extra <color style='color:#f29e38;'>2.0</color> point(s)."
             },
             {
-                "Name": "판별",
-                "Desc": "아군 파티 내 [공허] 운명의 길 캐릭터가 3명 이상 존재 시, 모든 아군이 가하는 피해가 <color style='color:#f29e38;'>60.0%</color> 증가하고, 속도가 <color style='color:#f29e38;'>30.0%</color> 증가한다"
+                "Name": "Exaggerate",
+                "Desc": "After allies attack enemy targets, charges the Whimsicality for an extra <color style='color:#f29e38;'>1.0</color> point(s)."
+            }
+        ],
+        "Floors": [
+            {
+                "Floor": 1,
+                "ElemUpper": [
+                    "Phys",
+                    "Quantum"
+                ],
+                "ElemLower": [
+                    "Fire",
+                    "Ice"
+                ],
+                "Targets": [
+                    "",
+                    "",
+                    ""
+                ],
+                "T": 5,
+                "Upper": [
+                    {
+                        "Level": 55,
+                        "Waves": [
+                            {
+                                "KeepNum": 4,
+                                "EliteGroup": {
+                                    "ID": 57,
+                                    "ATK": 0.7
+                                },
+                                "Monsters": [
+                                    {
+                                        "ID": 8002010,
+                                        "Num": 6,
+                                        "Score": 500,
+                                        "HP": 6614,
+                                        "SPD": 120,
+                                        "Stance": 2
+                                    },
+                                    {
+                                        "ID": 1022010,
+                                        "Num": 6,
+                                        "Score": 500,
+                                        "HP": 5222,
+                                        "SPD": 100,
+                                        "Stance": 2
+                                    },
+                                    {
+                                        "ID": 8003030,
+                                        "Num": 1,
+                                        "Score": 4000,
+                                        "HP": 38293,
+                                        "SPD": 120,
+                                        "Stance": 10
+                                    }
+                                ]
+                            },
+                            {
+                                "KeepNum": 4,
+                                "EliteGroup": {
+                                    "ID": 57,
+                                    "ATK": 0.7
+                                },
+                                "Monsters": [
+                                    {
+                                        "ID": 2022110,
+                                        "Num": 6,
+                                        "Score": 500,
+                                        "HP": 9747,
+                                        "SPD": 100,
+                                        "Stance": 3
+                                    },
+                                    {
+                                        "ID": 3002030,
+                                        "Num": 6,
+                                        "Score": 500,
+                                        "HP": 10966,
+                                        "SPD": 100,
+                                        "Stance": 3
+                                    },
+                                    {
+                                        "ID": 300205003,
+                                        "Num": 2,
+                                        "Score": 500,
+                                        "HP": 21931,
+                                        "SPD": 144,
+                                        "Stance": 3
+                                    }
+                                ]
+                            },
+                            {
+                                "KeepNum": 4,
+                                "EliteGroup": {
+                                    "ID": 57,
+                                    "ATK": 0.7
+                                },
+                                "Monsters": [
+                                    {
+                                        "ID": 8002010,
+                                        "Num": 12,
+                                        "Score": 500,
+                                        "HP": 14551,
+                                        "SPD": 120,
+                                        "Stance": 2
+                                    },
+                                    {
+                                        "ID": 1022010,
+                                        "Num": 12,
+                                        "Score": 500,
+                                        "HP": 11488,
+                                        "SPD": 100,
+                                        "Stance": 2
+                                    },
+                                    {
+                                        "ID": 8003030,
+                                        "Num": 2,
+                                        "Score": 4000,
+                                        "HP": 84245,
+                                        "SPD": 120,
+                                        "Stance": 10
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ],
+                "Lower": [
+                    {
+                        "Level": 55,
+                        "Waves": [
+                            {
+                                "KeepNum": 5,
+                                "EliteGroup": {
+                                    "ID": 57,
+                                    "ATK": 0.7
+                                },
+                                "Monsters": [
+                                    {
+                                        "ID": 8032010,
+                                        "Num": 6,
+                                        "Score": 500,
+                                        "HP": 5570,
+                                        "SPD": 118,
+                                        "Stance": 2
+                                    },
+                                    {
+                                        "ID": 8032020,
+                                        "Num": 6,
+                                        "Score": 500,
+                                        "HP": 7659,
+                                        "SPD": 100,
+                                        "Stance": 3
+                                    },
+                                    {
+                                        "ID": 8033010,
+                                        "Num": 1,
+                                        "Score": 4000,
+                                        "HP": 55699,
+                                        "SPD": 120,
+                                        "Stance": 12
+                                    }
+                                ]
+                            },
+                            {
+                                "KeepNum": 5,
+                                "EliteGroup": {
+                                    "ID": 57,
+                                    "ATK": 0.7
+                                },
+                                "Monsters": [
+                                    {
+                                        "ID": 3012020,
+                                        "Num": 6,
+                                        "Score": 500,
+                                        "HP": 6823,
+                                        "SPD": 100,
+                                        "Stance": 2
+                                    },
+                                    {
+                                        "ID": 8012030,
+                                        "Num": 6,
+                                        "Score": 500,
+                                        "HP": 10235,
+                                        "SPD": 100,
+                                        "Stance": 3
+                                    },
+                                    {
+                                        "ID": 300205003,
+                                        "Num": 2,
+                                        "Score": 500,
+                                        "HP": 21931,
+                                        "SPD": 144,
+                                        "Stance": 3
+                                    }
+                                ]
+                            },
+                            {
+                                "KeepNum": 5,
+                                "EliteGroup": {
+                                    "ID": 57,
+                                    "ATK": 0.7
+                                },
+                                "Monsters": [
+                                    {
+                                        "ID": 8032010,
+                                        "Num": 12,
+                                        "Score": 500,
+                                        "HP": 12254,
+                                        "SPD": 118,
+                                        "Stance": 2
+                                    },
+                                    {
+                                        "ID": 8032020,
+                                        "Num": 12,
+                                        "Score": 500,
+                                        "HP": 16849,
+                                        "SPD": 100,
+                                        "Stance": 3
+                                    },
+                                    {
+                                        "ID": 8033010,
+                                        "Num": 2,
+                                        "Score": 4000,
+                                        "HP": 122538,
+                                        "SPD": 120,
+                                        "Stance": 12
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "Floor": 2,
+                "ElemUpper": [
+                    "Ice",
+                    "Quantum"
+                ],
+                "ElemLower": [
+                    "Phys",
+                    "Fire"
+                ],
+                "Targets": [
+                    "",
+                    "",
+                    ""
+                ],
+                "T": 5,
+                "Upper": [
+                    {
+                        "Level": 65,
+                        "Waves": [
+                            {
+                                "KeepNum": 4,
+                                "EliteGroup": {
+                                    "ID": 57,
+                                    "ATK": 0.7
+                                },
+                                "Monsters": [
+                                    {
+                                        "ID": 2022040,
+                                        "Num": 4,
+                                        "Score": 500,
+                                        "HP": 10990,
+                                        "SPD": 118,
+                                        "Stance": 3
+                                    },
+                                    {
+                                        "ID": 8012030,
+                                        "Num": 8,
+                                        "Score": 500,
+                                        "HP": 14424,
+                                        "SPD": 100,
+                                        "Stance": 3
+                                    },
+                                    {
+                                        "ID": 8003020,
+                                        "Num": 1,
+                                        "Score": 4000,
+                                        "HP": 68686,
+                                        "SPD": 120,
+                                        "Stance": 10
+                                    }
+                                ]
+                            },
+                            {
+                                "KeepNum": 4,
+                                "EliteGroup": {
+                                    "ID": 57,
+                                    "ATK": 0.7
+                                },
+                                "Monsters": [
+                                    {
+                                        "ID": 2022010,
+                                        "Num": 6,
+                                        "Score": 500,
+                                        "HP": 11539,
+                                        "SPD": 83,
+                                        "Stance": 2
+                                    },
+                                    {
+                                        "ID": 2022110,
+                                        "Num": 6,
+                                        "Score": 500,
+                                        "HP": 19232,
+                                        "SPD": 100,
+                                        "Stance": 3
+                                    },
+                                    {
+                                        "ID": 300205003,
+                                        "Num": 2,
+                                        "Score": 500,
+                                        "HP": 43272,
+                                        "SPD": 144,
+                                        "Stance": 3
+                                    }
+                                ]
+                            },
+                            {
+                                "KeepNum": 4,
+                                "EliteGroup": {
+                                    "ID": 57,
+                                    "ATK": 0.7
+                                },
+                                "Monsters": [
+                                    {
+                                        "ID": 2022040,
+                                        "Num": 8,
+                                        "Score": 500,
+                                        "HP": 24177,
+                                        "SPD": 118,
+                                        "Stance": 3
+                                    },
+                                    {
+                                        "ID": 8012030,
+                                        "Num": 16,
+                                        "Score": 500,
+                                        "HP": 31733,
+                                        "SPD": 100,
+                                        "Stance": 3
+                                    },
+                                    {
+                                        "ID": 8003020,
+                                        "Num": 2,
+                                        "Score": 4000,
+                                        "HP": 151109,
+                                        "SPD": 120,
+                                        "Stance": 10
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ],
+                "Lower": [
+                    {
+                        "Level": 65,
+                        "Waves": [
+                            {
+                                "KeepNum": 5,
+                                "EliteGroup": {
+                                    "ID": 57,
+                                    "ATK": 0.7
+                                },
+                                "Monsters": [
+                                    {
+                                        "ID": 3002020,
+                                        "Num": 4,
+                                        "Score": 500,
+                                        "HP": 15454,
+                                        "SPD": 120,
+                                        "Stance": 2
+                                    },
+                                    {
+                                        "ID": 3002030,
+                                        "Num": 8,
+                                        "Score": 500,
+                                        "HP": 15454,
+                                        "SPD": 100,
+                                        "Stance": 3
+                                    },
+                                    {
+                                        "ID": 3003050,
+                                        "Num": 1,
+                                        "Score": 4000,
+                                        "HP": 82423,
+                                        "SPD": 120,
+                                        "Stance": 10
+                                    }
+                                ]
+                            },
+                            {
+                                "KeepNum": 5,
+                                "EliteGroup": {
+                                    "ID": 57,
+                                    "ATK": 0.7
+                                },
+                                "Monsters": [
+                                    {
+                                        "ID": 8032020,
+                                        "Num": 6,
+                                        "Score": 500,
+                                        "HP": 21155,
+                                        "SPD": 100,
+                                        "Stance": 3
+                                    },
+                                    {
+                                        "ID": 1022010,
+                                        "Num": 6,
+                                        "Score": 500,
+                                        "HP": 14424,
+                                        "SPD": 100,
+                                        "Stance": 2
+                                    },
+                                    {
+                                        "ID": 300205003,
+                                        "Num": 2,
+                                        "Score": 500,
+                                        "HP": 43272,
+                                        "SPD": 144,
+                                        "Stance": 3
+                                    }
+                                ]
+                            },
+                            {
+                                "KeepNum": 5,
+                                "EliteGroup": {
+                                    "ID": 57,
+                                    "ATK": 0.7
+                                },
+                                "Monsters": [
+                                    {
+                                        "ID": 3002020,
+                                        "Num": 8,
+                                        "Score": 500,
+                                        "HP": 33999,
+                                        "SPD": 120,
+                                        "Stance": 2
+                                    },
+                                    {
+                                        "ID": 3002030,
+                                        "Num": 16,
+                                        "Score": 500,
+                                        "HP": 33999,
+                                        "SPD": 100,
+                                        "Stance": 3
+                                    },
+                                    {
+                                        "ID": 3003050,
+                                        "Num": 2,
+                                        "Score": 4000,
+                                        "HP": 181330,
+                                        "SPD": 120,
+                                        "Stance": 10
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "Floor": 3,
+                "ElemUpper": [
+                    "Phys",
+                    "Quantum"
+                ],
+                "ElemLower": [
+                    "Fire",
+                    "Ice"
+                ],
+                "Targets": [
+                    "",
+                    "",
+                    ""
+                ],
+                "T": 4,
+                "Upper": [
+                    {
+                        "Level": 75,
+                        "Waves": [
+                            {
+                                "KeepNum": 4,
+                                "EliteGroup": {
+                                    "ID": 57,
+                                    "ATK": 0.7
+                                },
+                                "Monsters": [
+                                    {
+                                        "ID": 8002010,
+                                        "Num": 6,
+                                        "Score": 500,
+                                        "HP": 21469,
+                                        "SPD": 132,
+                                        "Stance": 2
+                                    },
+                                    {
+                                        "ID": 1022010,
+                                        "Num": 6,
+                                        "Score": 500,
+                                        "HP": 16949,
+                                        "SPD": 110,
+                                        "Stance": 2
+                                    },
+                                    {
+                                        "ID": 8003030,
+                                        "Num": 1,
+                                        "Score": 4000,
+                                        "HP": 124294,
+                                        "SPD": 132,
+                                        "Stance": 10
+                                    }
+                                ]
+                            },
+                            {
+                                "KeepNum": 4,
+                                "EliteGroup": {
+                                    "ID": 57,
+                                    "ATK": 0.7
+                                },
+                                "Monsters": [
+                                    {
+                                        "ID": 2022110,
+                                        "Num": 6,
+                                        "Score": 500,
+                                        "HP": 31638,
+                                        "SPD": 110,
+                                        "Stance": 3
+                                    },
+                                    {
+                                        "ID": 3002030,
+                                        "Num": 6,
+                                        "Score": 500,
+                                        "HP": 35593,
+                                        "SPD": 110,
+                                        "Stance": 3
+                                    },
+                                    {
+                                        "ID": 300205003,
+                                        "Num": 2,
+                                        "Score": 500,
+                                        "HP": 71186,
+                                        "SPD": 158,
+                                        "Stance": 3
+                                    }
+                                ]
+                            },
+                            {
+                                "KeepNum": 4,
+                                "EliteGroup": {
+                                    "ID": 57,
+                                    "ATK": 0.7
+                                },
+                                "Monsters": [
+                                    {
+                                        "ID": 8002010,
+                                        "Num": 12,
+                                        "Score": 500,
+                                        "HP": 47232,
+                                        "SPD": 132,
+                                        "Stance": 2
+                                    },
+                                    {
+                                        "ID": 1022010,
+                                        "Num": 12,
+                                        "Score": 500,
+                                        "HP": 37288,
+                                        "SPD": 110,
+                                        "Stance": 2
+                                    },
+                                    {
+                                        "ID": 8003030,
+                                        "Num": 2,
+                                        "Score": 4000,
+                                        "HP": 273446,
+                                        "SPD": 132,
+                                        "Stance": 10
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ],
+                "Lower": [
+                    {
+                        "Level": 75,
+                        "Waves": [
+                            {
+                                "KeepNum": 5,
+                                "EliteGroup": {
+                                    "ID": 57,
+                                    "ATK": 0.7
+                                },
+                                "Monsters": [
+                                    {
+                                        "ID": 8032010,
+                                        "Num": 6,
+                                        "Score": 500,
+                                        "HP": 18079,
+                                        "SPD": 130,
+                                        "Stance": 2
+                                    },
+                                    {
+                                        "ID": 8032020,
+                                        "Num": 6,
+                                        "Score": 500,
+                                        "HP": 24859,
+                                        "SPD": 110,
+                                        "Stance": 3
+                                    },
+                                    {
+                                        "ID": 8033010,
+                                        "Num": 1,
+                                        "Score": 4000,
+                                        "HP": 180791,
+                                        "SPD": 132,
+                                        "Stance": 12
+                                    }
+                                ]
+                            },
+                            {
+                                "KeepNum": 5,
+                                "EliteGroup": {
+                                    "ID": 57,
+                                    "ATK": 0.7
+                                },
+                                "Monsters": [
+                                    {
+                                        "ID": 3012020,
+                                        "Num": 6,
+                                        "Score": 500,
+                                        "HP": 22147,
+                                        "SPD": 110,
+                                        "Stance": 2
+                                    },
+                                    {
+                                        "ID": 8012030,
+                                        "Num": 6,
+                                        "Score": 500,
+                                        "HP": 33220,
+                                        "SPD": 110,
+                                        "Stance": 3
+                                    },
+                                    {
+                                        "ID": 300205003,
+                                        "Num": 2,
+                                        "Score": 500,
+                                        "HP": 71186,
+                                        "SPD": 158,
+                                        "Stance": 3
+                                    }
+                                ]
+                            },
+                            {
+                                "KeepNum": 5,
+                                "EliteGroup": {
+                                    "ID": 57,
+                                    "ATK": 0.7
+                                },
+                                "Monsters": [
+                                    {
+                                        "ID": 8032010,
+                                        "Num": 12,
+                                        "Score": 500,
+                                        "HP": 39774,
+                                        "SPD": 130,
+                                        "Stance": 2
+                                    },
+                                    {
+                                        "ID": 8032020,
+                                        "Num": 12,
+                                        "Score": 500,
+                                        "HP": 54689,
+                                        "SPD": 110,
+                                        "Stance": 3
+                                    },
+                                    {
+                                        "ID": 8033010,
+                                        "Num": 2,
+                                        "Score": 4000,
+                                        "HP": 397739,
+                                        "SPD": 132,
+                                        "Stance": 12
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "Floor": 4,
+                "ElemUpper": [
+                    "Phys",
+                    "Imaginary"
+                ],
+                "ElemLower": [
+                    "Fire",
+                    "Quantum"
+                ],
+                "Targets": [
+                    "",
+                    "",
+                    ""
+                ],
+                "T": 4,
+                "Upper": [
+                    {
+                        "Level": 85,
+                        "Waves": [
+                            {
+                                "KeepNum": 4,
+                                "EliteGroup": {
+                                    "ID": 57,
+                                    "ATK": 0.7
+                                },
+                                "Monsters": [
+                                    {
+                                        "ID": 2012010,
+                                        "Num": 6,
+                                        "Score": 500,
+                                        "HP": 26263,
+                                        "SPD": 120,
+                                        "Stance": 2
+                                    },
+                                    {
+                                        "ID": 2022060,
+                                        "Num": 6,
+                                        "Score": 500,
+                                        "HP": 38519,
+                                        "SPD": 100,
+                                        "Stance": 3
+                                    },
+                                    {
+                                        "ID": 2013020,
+                                        "Num": 1,
+                                        "Score": 4000,
+                                        "HP": 210102,
+                                        "SPD": 144,
+                                        "Stance": 10
+                                    }
+                                ]
+                            },
+                            {
+                                "KeepNum": 4,
+                                "EliteGroup": {
+                                    "ID": 57,
+                                    "ATK": 0.7
+                                },
+                                "Monsters": [
+                                    {
+                                        "ID": 3012010,
+                                        "Num": 6,
+                                        "Score": 500,
+                                        "HP": 39219,
+                                        "SPD": 144,
+                                        "Stance": 2
+                                    },
+                                    {
+                                        "ID": 8022020,
+                                        "Num": 6,
+                                        "Score": 500,
+                                        "HP": 77213,
+                                        "SPD": 173,
+                                        "Stance": 4
+                                    },
+                                    {
+                                        "ID": 300205003,
+                                        "Num": 2,
+                                        "Score": 500,
+                                        "HP": 110304,
+                                        "SPD": 173,
+                                        "Stance": 3
+                                    }
+                                ]
+                            },
+                            {
+                                "KeepNum": 5,
+                                "EliteGroup": {
+                                    "ID": 57,
+                                    "ATK": 0.7
+                                },
+                                "Monsters": [
+                                    {
+                                        "ID": 1002030,
+                                        "Num": 12,
+                                        "Score": 500,
+                                        "HP": 80889,
+                                        "SPD": 120,
+                                        "Stance": 3
+                                    },
+                                    {
+                                        "ID": 1012010,
+                                        "Num": 12,
+                                        "Score": 500,
+                                        "HP": 53926,
+                                        "SPD": 120,
+                                        "Stance": 2
+                                    },
+                                    {
+                                        "ID": 100402004,
+                                        "Num": 1,
+                                        "Score": 8000,
+                                        "HP": 1251859,
+                                        "SPD": 144,
+                                        "Stance": 10
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ],
+                "Lower": [
+                    {
+                        "Level": 85,
+                        "Waves": [
+                            {
+                                "KeepNum": 5,
+                                "EliteGroup": {
+                                    "ID": 57,
+                                    "ATK": 0.7
+                                },
+                                "Monsters": [
+                                    {
+                                        "ID": 1022010,
+                                        "Num": 6,
+                                        "Score": 500,
+                                        "HP": 26263,
+                                        "SPD": 120,
+                                        "Stance": 2
+                                    },
+                                    {
+                                        "ID": 1002040,
+                                        "Num": 6,
+                                        "Score": 500,
+                                        "HP": 22761,
+                                        "SPD": 100,
+                                        "Stance": 2
+                                    },
+                                    {
+                                        "ID": 8003010,
+                                        "Num": 1,
+                                        "Score": 4000,
+                                        "HP": 175085,
+                                        "SPD": 120,
+                                        "Stance": 10
+                                    }
+                                ]
+                            },
+                            {
+                                "KeepNum": 5,
+                                "EliteGroup": {
+                                    "ID": 57,
+                                    "ATK": 0.7
+                                },
+                                "Monsters": [
+                                    {
+                                        "ID": 8012030,
+                                        "Num": 6,
+                                        "Score": 500,
+                                        "HP": 51475,
+                                        "SPD": 120,
+                                        "Stance": 3
+                                    },
+                                    {
+                                        "ID": 2022110,
+                                        "Num": 6,
+                                        "Score": 500,
+                                        "HP": 49024,
+                                        "SPD": 120,
+                                        "Stance": 3
+                                    },
+                                    {
+                                        "ID": 300205003,
+                                        "Num": 2,
+                                        "Score": 500,
+                                        "HP": 110304,
+                                        "SPD": 173,
+                                        "Stance": 3
+                                    }
+                                ]
+                            },
+                            {
+                                "KeepNum": 5,
+                                "EliteGroup": {
+                                    "ID": 57,
+                                    "ATK": 0.7
+                                },
+                                "Monsters": [
+                                    {
+                                        "ID": 2022070,
+                                        "Num": 4,
+                                        "Score": 500,
+                                        "HP": 61630,
+                                        "SPD": 120,
+                                        "Stance": 3
+                                    },
+                                    {
+                                        "ID": 2022080,
+                                        "Num": 16,
+                                        "Score": 500,
+                                        "HP": 77037,
+                                        "SPD": 144,
+                                        "Stance": 3
+                                    },
+                                    {
+                                        "ID": 2024014,
+                                        "Num": 1,
+                                        "Score": 8000,
+                                        "HP": 1251859,
+                                        "SPD": 138,
+                                        "Stance": 14
+                                    },
+                                    {
+                                        "ID": 2022090,
+                                        "Num": 4,
+                                        "Score": 500,
+                                        "HP": 77037,
+                                        "SPD": 120,
+                                        "Stance": 3
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "_id": 2006,
+        "Name": "Lexical Enigma (2.2)",
+        "Blessing": {
+            "Name": "Sharp Words, Blunt Knife",
+            "Desc": "Increases DoT taken by enemy targets by <color style='color:#f29e38;'>50.0%</color>. Enemy targets that receive DoT have their DMG dealt reduced by <color style='color:#f29e38;'>35.0%</color>. After they are attacked, their action is Advanced Forward by <color style='color:#f29e38;'>35.0%</color>."
+        },
+        "Buffs": [
+            {
+                "Name": "Rebuttal",
+                "Desc": "When enemy targets are defeated, the DoTs on them have a <color style='color:#f29e38;'>100.0%</color> base chance to be transferred to all enemies."
+            },
+            {
+                "Name": "Argument",
+                "Desc": "After enemy targets enter battle, they become afflicted by Wind Shear. At the start of every turn, they receive a set amount of Wind DoT and inflict Wind Shear on themselves and adjacent enemy targets."
+            },
+            {
+                "Name": "Verification",
+                "Desc": "When 3 or more characters following the Path of Nihility are in the team, increases all allies' DMG dealt by <color style='color:#f29e38;'>60.0%</color> and SPD by <color style='color:#f29e38;'>30.0%</color>."
             }
         ],
         "Floors": [
@@ -34,9 +982,9 @@ var _fiction = [
                     "Wind"
                 ],
                 "Targets": [
-                    "40000점 획득",
-                    "50000점 획득",
-                    "60000점 획득"
+                    "",
+                    "",
+                    ""
                 ],
                 "T": 5,
                 "Upper": [
@@ -263,9 +1211,9 @@ var _fiction = [
                     "Wind"
                 ],
                 "Targets": [
-                    "40000점 획득",
-                    "50000점 획득",
-                    "60000점 획득"
+                    "",
+                    "",
+                    ""
                 ],
                 "T": 5,
                 "Upper": [
@@ -492,9 +1440,9 @@ var _fiction = [
                     "Wind"
                 ],
                 "Targets": [
-                    "40000점 획득",
-                    "50000점 획득",
-                    "60000점 획득"
+                    "",
+                    "",
+                    ""
                 ],
                 "T": 4,
                 "Upper": [
@@ -721,9 +1669,9 @@ var _fiction = [
                     "Wind"
                 ],
                 "Targets": [
-                    "40000점 획득",
-                    "50000점 획득",
-                    "60000점 획득"
+                    "",
+                    "",
+                    ""
                 ],
                 "T": 4,
                 "Upper": [
@@ -943,23 +1891,23 @@ var _fiction = [
     },
     {
         "_id": 2005,
-        "Name": "꾸며낸 이야기",
+        "Name": "Fictitious Wordsmithing",
         "Blessing": {
-            "Name": "교언영색",
-            "Desc": "아군이 발동한 추가 공격이 피해를 가하면 피해량이 누적된다. 피해량이 100%까지 누적되면 모든 적에게 고정 수치 피해를 가한다"
+            "Name": "Devious Flattery",
+            "Desc": "Accumulate the amount of DMG dealt by allies' follow-up attacks. When this DMG amount reaches 100%, deal a set amount of DMG to all enemies."
         },
         "Buffs": [
             {
-                "Name": "추궁",
-                "Desc": "[기이한 일화] 효과는 더 이상 추가 공격으로 가한 피해량이 누적되어 발동되지 않고, 아군이 추가 공격을 <color style='color:#f29e38;'>3.0</color>회 가할 때마다 발동되며, 해당 효과로 가하는 피해가 <color style='color:#f29e38;'>60.0%</color> 증가한다"
+                "Name": "Examination",
+                "Desc": "Whimsicality no longer requires accumulated DMG from follow-up attacks. Instead, the effect's DMG Boost is increased by <color style='color:#f29e38;'>60.0%</color> after every time an ally launches <color style='color:#f29e38;'>3.0</color> follow-up attack(s)."
             },
             {
-                "Name": "파생",
-                "Desc": "[기이한 일화] 효과 발동 시 모든 아군의 에너지를 에너지 최대치의 <color style='color:#f29e38;'>35.0%</color>만큼 회복한다. 해당 효과로 회복되는 에너지는 목표의 에너지 최대치를 초과할 수 있다"
+                "Name": "Extrapolation",
+                "Desc": "When the Whimsicality effect is triggered, regenerates Energy for all allies equal to <color style='color:#f29e38;'>35.0%</color> of their respective Max Energy. Energy recovered via this effect can exceed the ally's Max Energy."
             },
             {
-                "Name": "귀류",
-                "Desc": "아군이 가한 추가 공격을 제외한 다른 모든 유형의 피해도 기존 수치의 <color style='color:#f29e38;'>18.0%</color>만큼 진도를 누적할 수 있다"
+                "Name": "Reductio ad Absurdum",
+                "Desc": "Apart from follow-up attacks, all other kinds of DMG dealt by allies can also accumulate progress equal to <color style='color:#f29e38;'>18.0%</color> of the original DMG amount."
             }
         ],
         "Floors": [
@@ -974,9 +1922,9 @@ var _fiction = [
                     "Imaginary"
                 ],
                 "Targets": [
-                    "40000점 획득",
-                    "50000점 획득",
-                    "60000점 획득"
+                    "",
+                    "",
+                    ""
                 ],
                 "T": 5,
                 "Upper": [
@@ -1203,9 +2151,9 @@ var _fiction = [
                     "Imaginary"
                 ],
                 "Targets": [
-                    "40000점 획득",
-                    "50000점 획득",
-                    "60000점 획득"
+                    "",
+                    "",
+                    ""
                 ],
                 "T": 5,
                 "Upper": [
@@ -1347,7 +2295,7 @@ var _fiction = [
                                         "Score": 3000,
                                         "HP": 41211,
                                         "SPD": 110,
-                                        "Stance": 5
+                                        "Stance": 6
                                     }
                                 ]
                             },
@@ -1413,7 +2361,7 @@ var _fiction = [
                                         "Score": 3000,
                                         "HP": 76928,
                                         "SPD": 110,
-                                        "Stance": 5
+                                        "Stance": 6
                                     }
                                 ]
                             }
@@ -1432,9 +2380,9 @@ var _fiction = [
                     "Wind"
                 ],
                 "Targets": [
-                    "40000점 획득",
-                    "50000점 획득",
-                    "60000점 획득"
+                    "",
+                    "",
+                    ""
                 ],
                 "T": 4,
                 "Upper": [
@@ -1661,9 +2609,9 @@ var _fiction = [
                     "Imaginary"
                 ],
                 "Targets": [
-                    "40000점 획득",
-                    "50000점 획득",
-                    "60000점 획득"
+                    "",
+                    "",
+                    ""
                 ],
                 "T": 4,
                 "Upper": [
@@ -1763,7 +2711,7 @@ var _fiction = [
                                         "ID": 100403004,
                                         "Num": 1,
                                         "Score": 5000,
-                                        "HP": 892934,
+                                        "HP": 1050511,
                                         "SPD": 144,
                                         "Stance": 7
                                     }
@@ -1869,7 +2817,7 @@ var _fiction = [
                                         "ID": 302402001,
                                         "Num": 1,
                                         "Score": 5000,
-                                        "HP": 945460,
+                                        "HP": 1181825,
                                         "SPD": 144,
                                         "Stance": 20
                                     }
@@ -1883,23 +2831,23 @@ var _fiction = [
     },
     {
         "_id": 2004,
-        "Name": "새빨간 거짓말",
+        "Name": "Deceitful Chaos",
         "Blessing": {
-            "Name": "단어 폭발",
-            "Desc": "아군이 필살기로 적 공격 시 목표에게 [폭발]을 부여한다. 최대 중첩수: <color style='color:#f29e38;'>6.0</color>스택. 목표의 턴 시작 또는 목표가 처치될 시 [폭발] 스택 수에 따라 해당 목표 및 인접한 목표에게 고정 수치 피해를 가한다"
+            "Name": "Word Shatter",
+            "Desc": "When allies use their Ultimate to attack an enemy target, inflicts the target with Shatter, stacking up to <color style='color:#f29e38;'>6.0</color> time(s). At the start of the target's turn or when the target is defeated, deals a set amount of DMG to the target and adjacent targets based on the number of Shatter stacks."
         },
         "Buffs": [
             {
-                "Name": "유발",
-                "Desc": "아군이 전투 스킬을 발동해 적 공격 시 <color style='color:#f29e38;'>80.0%</color>의 고정 확률로 목표에게 [폭발]을 부여한다"
+                "Name": "Inducement",
+                "Desc": "When allies use a Skill to attack enemy targets, there is a <color style='color:#f29e38;'>80.0%</color> fixed chance to inflict Shatter to the target."
             },
             {
-                "Name": "순폭",
-                "Desc": "적이 스킬 발동 시 자신 및 인접한 목표를 [화상] 1스택에 빠트린다. [화상] 상태의 목표는 받는 피해가 <color style='color:#f29e38;'>10.0%</color> 증가한다. 해당 효과는 최대 <color style='color:#f29e38;'>3.0</color>스택 중첩되며, 기이한 일화 효과 발동으로 인한 고정 피해에도 적용된다"
+                "Name": "Sympathetic Detonation",
+                "Desc": "When enemy targets use their abilities, inflicts 1 stack of Scalded on them and adjacent units. While in the Scalded state, targets receive <color style='color:#f29e38;'>10.0%</color> more DMG, stacking up to <color style='color:#f29e38;'>3.0</color> stack(s). This effect is effective on the set amount of DMG from the Whimsicality effect."
             },
             {
-                "Name": "용출",
-                "Desc": "캐릭터가 필살기를 발동해 공격하면 행동 게이지가 <color style='color:#f29e38;'>25.0%</color> 증가하고, 가하는 피해가 <color style='color:#f29e38;'>100.0%</color> 증가한다. 지속 시간: <color style='color:#f29e38;'>1.0</color>턴"
+                "Name": "Splash",
+                "Desc": "After characters use an Ultimate to attack, their action is Advanced Forward by <color style='color:#f29e38;'>25.0%</color> and deals <color style='color:#f29e38;'>100.0%</color> more DMG, lasting for <color style='color:#f29e38;'>1.0</color> turn(s)."
             }
         ],
         "Floors": [
@@ -1914,9 +2862,9 @@ var _fiction = [
                     "Elec"
                 ],
                 "Targets": [
-                    "40000점 획득",
-                    "50000점 획득",
-                    "60000점 획득"
+                    "",
+                    "",
+                    ""
                 ],
                 "T": 5,
                 "Upper": [
@@ -2143,9 +3091,9 @@ var _fiction = [
                     "Elec"
                 ],
                 "Targets": [
-                    "40000점 획득",
-                    "50000점 획득",
-                    "60000점 획득"
+                    "",
+                    "",
+                    ""
                 ],
                 "T": 5,
                 "Upper": [
@@ -2372,9 +3320,9 @@ var _fiction = [
                     "Imaginary"
                 ],
                 "Targets": [
-                    "40000점 획득",
-                    "50000점 획득",
-                    "60000점 획득"
+                    "",
+                    "",
+                    ""
                 ],
                 "T": 4,
                 "Upper": [
@@ -2601,9 +3549,9 @@ var _fiction = [
                     "Wind"
                 ],
                 "Targets": [
-                    "40000점 획득",
-                    "50000점 획득",
-                    "60000점 획득"
+                    "",
+                    "",
+                    ""
                 ],
                 "T": 4,
                 "Upper": [
@@ -2703,7 +3651,7 @@ var _fiction = [
                                         "ID": 100402006,
                                         "Num": 1,
                                         "Score": 5000,
-                                        "HP": 892934,
+                                        "HP": 1050511,
                                         "SPD": 144,
                                         "Stance": 10
                                     }
@@ -2809,1069 +3757,9 @@ var _fiction = [
                                         "ID": 100401005,
                                         "Num": 1,
                                         "Score": 5000,
-                                        "HP": 952463,
+                                        "HP": 1120545,
                                         "SPD": 144,
                                         "Stance": 12
-                                    }
-                                ]
-                            }
-                        ]
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "_id": 2003,
-        "Name": "찬란한 감언",
-        "Blessing": {
-            "Name": "교언영색",
-            "Desc": "아군이 발동한 추가 공격이 피해를 가하면 피해량이 누적된다. 피해량이 100%까지 누적되면 모든 적에게 고정 수치 피해를 가한다"
-        },
-        "Buffs": [
-            {
-                "Name": "아첨",
-                "Desc": "캐릭터의 추가 공격으로 가하는 피해가 <color style='color:#f29e38;'>50.0%</color> 증가한다. [기이한 일화] 효과 발동 후 효과가 추가로 1회 발동된다"
-            },
-            {
-                "Name": "알랑",
-                "Desc": "필살기를 발동해 적에게 피해를 가하면 추가 공격을 발동한 것으로 간주한다"
-            },
-            {
-                "Name": "아부",
-                "Desc": "캐릭터가 발동한 추가 공격이 적을 명중하면 모든 아군의 행동 게이지가 <color style='color:#f29e38;'>14.0%</color> 증가한다. 해당 효과는 공격마다 1회만 발동할 수 있다"
-            }
-        ],
-        "Floors": [
-            {
-                "Floor": 1,
-                "ElemUpper": [
-                    "Phys",
-                    "Ice"
-                ],
-                "ElemLower": [
-                    "Elec",
-                    "Wind"
-                ],
-                "Targets": [
-                    "40000점 획득",
-                    "50000점 획득",
-                    "60000점 획득"
-                ],
-                "T": 5,
-                "Upper": [
-                    {
-                        "Level": 55,
-                        "Waves": [
-                            {
-                                "KeepNum": 5,
-                                "EliteGroup": {
-                                    "ID": 56,
-                                    "ATK": 0.6
-                                },
-                                "Monsters": [
-                                    {
-                                        "ID": 1002050,
-                                        "Num": 6,
-                                        "Score": 500,
-                                        "HP": 3829,
-                                        "SPD": 100,
-                                        "Stance": 2
-                                    },
-                                    {
-                                        "ID": 1002030,
-                                        "Num": 6,
-                                        "Score": 500,
-                                        "HP": 7310,
-                                        "SPD": 100,
-                                        "Stance": 3
-                                    },
-                                    {
-                                        "ID": 100301016,
-                                        "Num": 1,
-                                        "Score": 4000,
-                                        "HP": 34812,
-                                        "SPD": 120,
-                                        "Stance": 8
-                                    }
-                                ]
-                            },
-                            {
-                                "KeepNum": 5,
-                                "EliteGroup": {
-                                    "ID": 56,
-                                    "ATK": 0.6
-                                },
-                                "Monsters": [
-                                    {
-                                        "ID": 2022060,
-                                        "Num": 4,
-                                        "Score": 500,
-                                        "HP": 7659,
-                                        "SPD": 83,
-                                        "Stance": 3
-                                    },
-                                    {
-                                        "ID": 2002030,
-                                        "Num": 4,
-                                        "Score": 500,
-                                        "HP": 5222,
-                                        "SPD": 120,
-                                        "Stance": 2
-                                    },
-                                    {
-                                        "ID": 800205020,
-                                        "Num": 2,
-                                        "Score": 2000,
-                                        "HP": 15317,
-                                        "SPD": 120,
-                                        "Stance": 3
-                                    },
-                                    {
-                                        "ID": 8001010,
-                                        "Num": 4,
-                                        "Score": 500,
-                                        "HP": 2089,
-                                        "SPD": 83,
-                                        "Stance": 1
-                                    }
-                                ]
-                            },
-                            {
-                                "KeepNum": 5,
-                                "EliteGroup": {
-                                    "ID": 56,
-                                    "ATK": 0.6
-                                },
-                                "Monsters": [
-                                    {
-                                        "ID": 1002050,
-                                        "Num": 12,
-                                        "Score": 500,
-                                        "HP": 6893,
-                                        "SPD": 100,
-                                        "Stance": 2
-                                    },
-                                    {
-                                        "ID": 1002030,
-                                        "Num": 12,
-                                        "Score": 500,
-                                        "HP": 13159,
-                                        "SPD": 100,
-                                        "Stance": 3
-                                    },
-                                    {
-                                        "ID": 100301016,
-                                        "Num": 2,
-                                        "Score": 4000,
-                                        "HP": 62661,
-                                        "SPD": 120,
-                                        "Stance": 8
-                                    }
-                                ]
-                            }
-                        ]
-                    }
-                ],
-                "Lower": [
-                    {
-                        "Level": 55,
-                        "Waves": [
-                            {
-                                "KeepNum": 4,
-                                "EliteGroup": {
-                                    "ID": 56,
-                                    "ATK": 0.6
-                                },
-                                "Monsters": [
-                                    {
-                                        "ID": 1012021,
-                                        "Num": 4,
-                                        "Score": 500,
-                                        "HP": 2611,
-                                        "SPD": 83,
-                                        "Stance": 2
-                                    },
-                                    {
-                                        "ID": 1012030,
-                                        "Num": 4,
-                                        "Score": 500,
-                                        "HP": 4874,
-                                        "SPD": 100,
-                                        "Stance": 2
-                                    },
-                                    {
-                                        "ID": 8003040,
-                                        "Num": 1,
-                                        "Score": 4000,
-                                        "HP": 34812,
-                                        "SPD": 172,
-                                        "Stance": 10
-                                    },
-                                    {
-                                        "ID": 8001020,
-                                        "Num": 4,
-                                        "Score": 500,
-                                        "HP": 2089,
-                                        "SPD": 83,
-                                        "Stance": 1
-                                    }
-                                ]
-                            },
-                            {
-                                "KeepNum": 4,
-                                "EliteGroup": {
-                                    "ID": 56,
-                                    "ATK": 0.6
-                                },
-                                "Monsters": [
-                                    {
-                                        "ID": 3002030,
-                                        "Num": 4,
-                                        "Score": 500,
-                                        "HP": 7833,
-                                        "SPD": 100,
-                                        "Stance": 3
-                                    },
-                                    {
-                                        "ID": 3001010,
-                                        "Num": 4,
-                                        "Score": 500,
-                                        "HP": 3481,
-                                        "SPD": 83,
-                                        "Stance": 1
-                                    },
-                                    {
-                                        "ID": 800205021,
-                                        "Num": 2,
-                                        "Score": 2000,
-                                        "HP": 15317,
-                                        "SPD": 120,
-                                        "Stance": 3
-                                    },
-                                    {
-                                        "ID": 3001020,
-                                        "Num": 4,
-                                        "Score": 500,
-                                        "HP": 3481,
-                                        "SPD": 83,
-                                        "Stance": 1
-                                    }
-                                ]
-                            },
-                            {
-                                "KeepNum": 4,
-                                "EliteGroup": {
-                                    "ID": 56,
-                                    "ATK": 0.6
-                                },
-                                "Monsters": [
-                                    {
-                                        "ID": 1012021,
-                                        "Num": 8,
-                                        "Score": 500,
-                                        "HP": 4700,
-                                        "SPD": 83,
-                                        "Stance": 2
-                                    },
-                                    {
-                                        "ID": 1012030,
-                                        "Num": 8,
-                                        "Score": 500,
-                                        "HP": 8773,
-                                        "SPD": 100,
-                                        "Stance": 2
-                                    },
-                                    {
-                                        "ID": 8003040,
-                                        "Num": 2,
-                                        "Score": 4000,
-                                        "HP": 62661,
-                                        "SPD": 172,
-                                        "Stance": 10
-                                    },
-                                    {
-                                        "ID": 8001020,
-                                        "Num": 8,
-                                        "Score": 500,
-                                        "HP": 3760,
-                                        "SPD": 83,
-                                        "Stance": 1
-                                    }
-                                ]
-                            }
-                        ]
-                    }
-                ]
-            },
-            {
-                "Floor": 2,
-                "ElemUpper": [
-                    "Fire",
-                    "Quantum"
-                ],
-                "ElemLower": [
-                    "Ice",
-                    "Elec"
-                ],
-                "Targets": [
-                    "40000점 획득",
-                    "50000점 획득",
-                    "60000점 획득"
-                ],
-                "T": 5,
-                "Upper": [
-                    {
-                        "Level": 65,
-                        "Waves": [
-                            {
-                                "KeepNum": 5,
-                                "EliteGroup": {
-                                    "ID": 56,
-                                    "ATK": 0.6
-                                },
-                                "Monsters": [
-                                    {
-                                        "ID": 1022010,
-                                        "Num": 6,
-                                        "Score": 500,
-                                        "HP": 10303,
-                                        "SPD": 100,
-                                        "Stance": 2
-                                    },
-                                    {
-                                        "ID": 8002010,
-                                        "Num": 6,
-                                        "Score": 500,
-                                        "HP": 13050,
-                                        "SPD": 120,
-                                        "Stance": 2
-                                    },
-                                    {
-                                        "ID": 8003010,
-                                        "Num": 1,
-                                        "Score": 4000,
-                                        "HP": 68686,
-                                        "SPD": 100,
-                                        "Stance": 10
-                                    }
-                                ]
-                            },
-                            {
-                                "KeepNum": 5,
-                                "EliteGroup": {
-                                    "ID": 56,
-                                    "ATK": 0.6
-                                },
-                                "Monsters": [
-                                    {
-                                        "ID": 2022010,
-                                        "Num": 4,
-                                        "Score": 500,
-                                        "HP": 8242,
-                                        "SPD": 83,
-                                        "Stance": 2
-                                    },
-                                    {
-                                        "ID": 1002020,
-                                        "Num": 4,
-                                        "Score": 500,
-                                        "HP": 10303,
-                                        "SPD": 100,
-                                        "Stance": 2
-                                    },
-                                    {
-                                        "ID": 800205022,
-                                        "Num": 2,
-                                        "Score": 2000,
-                                        "HP": 30222,
-                                        "SPD": 120,
-                                        "Stance": 3
-                                    },
-                                    {
-                                        "ID": 8001030,
-                                        "Num": 4,
-                                        "Score": 500,
-                                        "HP": 6869,
-                                        "SPD": 100,
-                                        "Stance": 1
-                                    }
-                                ]
-                            },
-                            {
-                                "KeepNum": 5,
-                                "EliteGroup": {
-                                    "ID": 56,
-                                    "ATK": 0.6
-                                },
-                                "Monsters": [
-                                    {
-                                        "ID": 1022010,
-                                        "Num": 12,
-                                        "Score": 500,
-                                        "HP": 20606,
-                                        "SPD": 100,
-                                        "Stance": 2
-                                    },
-                                    {
-                                        "ID": 8002010,
-                                        "Num": 12,
-                                        "Score": 500,
-                                        "HP": 26101,
-                                        "SPD": 120,
-                                        "Stance": 2
-                                    },
-                                    {
-                                        "ID": 8003010,
-                                        "Num": 2,
-                                        "Score": 4000,
-                                        "HP": 137372,
-                                        "SPD": 100,
-                                        "Stance": 10
-                                    }
-                                ]
-                            }
-                        ]
-                    }
-                ],
-                "Lower": [
-                    {
-                        "Level": 65,
-                        "Waves": [
-                            {
-                                "KeepNum": 4,
-                                "EliteGroup": {
-                                    "ID": 56,
-                                    "ATK": 0.6
-                                },
-                                "Monsters": [
-                                    {
-                                        "ID": 3012020,
-                                        "Num": 4,
-                                        "Score": 500,
-                                        "HP": 9616,
-                                        "SPD": 100,
-                                        "Stance": 2
-                                    },
-                                    {
-                                        "ID": 2022110,
-                                        "Num": 4,
-                                        "Score": 500,
-                                        "HP": 13737,
-                                        "SPD": 100,
-                                        "Stance": 3
-                                    },
-                                    {
-                                        "ID": 2023030,
-                                        "Num": 1,
-                                        "Score": 4000,
-                                        "HP": 75554,
-                                        "SPD": 120,
-                                        "Stance": 14
-                                    },
-                                    {
-                                        "ID": 8001050,
-                                        "Num": 4,
-                                        "Score": 500,
-                                        "HP": 4121,
-                                        "SPD": 83,
-                                        "Stance": 1
-                                    }
-                                ]
-                            },
-                            {
-                                "KeepNum": 4,
-                                "EliteGroup": {
-                                    "ID": 56,
-                                    "ATK": 0.6
-                                },
-                                "Monsters": [
-                                    {
-                                        "ID": 3002010,
-                                        "Num": 4,
-                                        "Score": 500,
-                                        "HP": 18889,
-                                        "SPD": 100,
-                                        "Stance": 3
-                                    },
-                                    {
-                                        "ID": 8002010,
-                                        "Num": 4,
-                                        "Score": 500,
-                                        "HP": 13050,
-                                        "SPD": 120,
-                                        "Stance": 2
-                                    },
-                                    {
-                                        "ID": 800205023,
-                                        "Num": 2,
-                                        "Score": 2000,
-                                        "HP": 30222,
-                                        "SPD": 120,
-                                        "Stance": 3
-                                    },
-                                    {
-                                        "ID": 3011010,
-                                        "Num": 4,
-                                        "Score": 500,
-                                        "HP": 6869,
-                                        "SPD": 100,
-                                        "Stance": 1
-                                    }
-                                ]
-                            },
-                            {
-                                "KeepNum": 4,
-                                "EliteGroup": {
-                                    "ID": 56,
-                                    "ATK": 0.6
-                                },
-                                "Monsters": [
-                                    {
-                                        "ID": 3012020,
-                                        "Num": 8,
-                                        "Score": 500,
-                                        "HP": 19232,
-                                        "SPD": 100,
-                                        "Stance": 2
-                                    },
-                                    {
-                                        "ID": 2022110,
-                                        "Num": 8,
-                                        "Score": 500,
-                                        "HP": 27474,
-                                        "SPD": 100,
-                                        "Stance": 3
-                                    },
-                                    {
-                                        "ID": 2023030,
-                                        "Num": 2,
-                                        "Score": 4000,
-                                        "HP": 151109,
-                                        "SPD": 120,
-                                        "Stance": 14
-                                    },
-                                    {
-                                        "ID": 8001050,
-                                        "Num": 8,
-                                        "Score": 500,
-                                        "HP": 8242,
-                                        "SPD": 83,
-                                        "Stance": 1
-                                    }
-                                ]
-                            }
-                        ]
-                    }
-                ]
-            },
-            {
-                "Floor": 3,
-                "ElemUpper": [
-                    "Phys",
-                    "Fire"
-                ],
-                "ElemLower": [
-                    "Elec",
-                    "Wind"
-                ],
-                "Targets": [
-                    "40000점 획득",
-                    "50000점 획득",
-                    "60000점 획득"
-                ],
-                "T": 4,
-                "Upper": [
-                    {
-                        "Level": 75,
-                        "Waves": [
-                            {
-                                "KeepNum": 5,
-                                "EliteGroup": {
-                                    "ID": 56,
-                                    "ATK": 0.6
-                                },
-                                "Monsters": [
-                                    {
-                                        "ID": 3002030,
-                                        "Num": 6,
-                                        "Score": 500,
-                                        "HP": 25424,
-                                        "SPD": 110,
-                                        "Stance": 3
-                                    },
-                                    {
-                                        "ID": 8012030,
-                                        "Num": 6,
-                                        "Score": 500,
-                                        "HP": 23729,
-                                        "SPD": 110,
-                                        "Stance": 3
-                                    },
-                                    {
-                                        "ID": 300302001,
-                                        "Num": 1,
-                                        "Score": 4000,
-                                        "HP": 203389,
-                                        "SPD": 158,
-                                        "Stance": 10
-                                    }
-                                ]
-                            },
-                            {
-                                "KeepNum": 5,
-                                "EliteGroup": {
-                                    "ID": 56,
-                                    "ATK": 0.6
-                                },
-                                "Monsters": [
-                                    {
-                                        "ID": 1022010,
-                                        "Num": 4,
-                                        "Score": 500,
-                                        "HP": 16949,
-                                        "SPD": 110,
-                                        "Stance": 2
-                                    },
-                                    {
-                                        "ID": 8002010,
-                                        "Num": 4,
-                                        "Score": 500,
-                                        "HP": 21469,
-                                        "SPD": 132,
-                                        "Stance": 2
-                                    },
-                                    {
-                                        "ID": 800205024,
-                                        "Num": 2,
-                                        "Score": 2000,
-                                        "HP": 49717,
-                                        "SPD": 128,
-                                        "Stance": 3
-                                    },
-                                    {
-                                        "ID": 8001020,
-                                        "Num": 4,
-                                        "Score": 500,
-                                        "HP": 6780,
-                                        "SPD": 91,
-                                        "Stance": 1
-                                    }
-                                ]
-                            },
-                            {
-                                "KeepNum": 5,
-                                "EliteGroup": {
-                                    "ID": 56,
-                                    "ATK": 0.6
-                                },
-                                "Monsters": [
-                                    {
-                                        "ID": 3002030,
-                                        "Num": 12,
-                                        "Score": 500,
-                                        "HP": 50847,
-                                        "SPD": 110,
-                                        "Stance": 3
-                                    },
-                                    {
-                                        "ID": 8012030,
-                                        "Num": 12,
-                                        "Score": 500,
-                                        "HP": 47458,
-                                        "SPD": 110,
-                                        "Stance": 3
-                                    },
-                                    {
-                                        "ID": 300302001,
-                                        "Num": 2,
-                                        "Score": 4000,
-                                        "HP": 406779,
-                                        "SPD": 158,
-                                        "Stance": 10
-                                    }
-                                ]
-                            }
-                        ]
-                    }
-                ],
-                "Lower": [
-                    {
-                        "Level": 75,
-                        "Waves": [
-                            {
-                                "KeepNum": 4,
-                                "EliteGroup": {
-                                    "ID": 56,
-                                    "ATK": 0.6
-                                },
-                                "Monsters": [
-                                    {
-                                        "ID": 3002030,
-                                        "Num": 4,
-                                        "Score": 500,
-                                        "HP": 25424,
-                                        "SPD": 110,
-                                        "Stance": 3
-                                    },
-                                    {
-                                        "ID": 3002010,
-                                        "Num": 4,
-                                        "Score": 500,
-                                        "HP": 31073,
-                                        "SPD": 110,
-                                        "Stance": 3
-                                    },
-                                    {
-                                        "ID": 3003010,
-                                        "Num": 1,
-                                        "Score": 4000,
-                                        "HP": 203389,
-                                        "SPD": 110,
-                                        "Stance": 16
-                                    },
-                                    {
-                                        "ID": 3001010,
-                                        "Num": 4,
-                                        "Score": 500,
-                                        "HP": 11299,
-                                        "SPD": 91,
-                                        "Stance": 1
-                                    }
-                                ]
-                            },
-                            {
-                                "KeepNum": 4,
-                                "EliteGroup": {
-                                    "ID": 56,
-                                    "ATK": 0.6
-                                },
-                                "Monsters": [
-                                    {
-                                        "ID": 1012021,
-                                        "Num": 4,
-                                        "Score": 500,
-                                        "HP": 8475,
-                                        "SPD": 91,
-                                        "Stance": 2
-                                    },
-                                    {
-                                        "ID": 1012010,
-                                        "Num": 4,
-                                        "Score": 500,
-                                        "HP": 15819,
-                                        "SPD": 110,
-                                        "Stance": 2
-                                    },
-                                    {
-                                        "ID": 800205025,
-                                        "Num": 2,
-                                        "Score": 2000,
-                                        "HP": 49717,
-                                        "SPD": 128,
-                                        "Stance": 3
-                                    },
-                                    {
-                                        "ID": 8001040,
-                                        "Num": 4,
-                                        "Score": 500,
-                                        "HP": 6780,
-                                        "SPD": 91,
-                                        "Stance": 1
-                                    }
-                                ]
-                            },
-                            {
-                                "KeepNum": 4,
-                                "EliteGroup": {
-                                    "ID": 56,
-                                    "ATK": 0.6
-                                },
-                                "Monsters": [
-                                    {
-                                        "ID": 3002030,
-                                        "Num": 8,
-                                        "Score": 500,
-                                        "HP": 50847,
-                                        "SPD": 110,
-                                        "Stance": 3
-                                    },
-                                    {
-                                        "ID": 3002010,
-                                        "Num": 8,
-                                        "Score": 500,
-                                        "HP": 62147,
-                                        "SPD": 110,
-                                        "Stance": 3
-                                    },
-                                    {
-                                        "ID": 3003010,
-                                        "Num": 2,
-                                        "Score": 4000,
-                                        "HP": 406779,
-                                        "SPD": 110,
-                                        "Stance": 16
-                                    },
-                                    {
-                                        "ID": 3001010,
-                                        "Num": 8,
-                                        "Score": 500,
-                                        "HP": 22599,
-                                        "SPD": 91,
-                                        "Stance": 1
-                                    }
-                                ]
-                            }
-                        ]
-                    }
-                ]
-            },
-            {
-                "Floor": 4,
-                "ElemUpper": [
-                    "Fire",
-                    "Ice"
-                ],
-                "ElemLower": [
-                    "Elec",
-                    "Imaginary"
-                ],
-                "Targets": [
-                    "40000점 획득",
-                    "50000점 획득",
-                    "60000점 획득"
-                ],
-                "T": 4,
-                "Upper": [
-                    {
-                        "Level": 85,
-                        "Waves": [
-                            {
-                                "KeepNum": 5,
-                                "EliteGroup": {
-                                    "ID": 56,
-                                    "ATK": 0.6
-                                },
-                                "Monsters": [
-                                    {
-                                        "ID": 1002020,
-                                        "Num": 6,
-                                        "Score": 500,
-                                        "HP": 26263,
-                                        "SPD": 120,
-                                        "Stance": 2
-                                    },
-                                    {
-                                        "ID": 3012020,
-                                        "Num": 6,
-                                        "Score": 500,
-                                        "HP": 24512,
-                                        "SPD": 120,
-                                        "Stance": 2
-                                    },
-                                    {
-                                        "ID": 8003050,
-                                        "Num": 1,
-                                        "Score": 4000,
-                                        "HP": 192594,
-                                        "SPD": 120,
-                                        "Stance": 10
-                                    }
-                                ]
-                            },
-                            {
-                                "KeepNum": 5,
-                                "EliteGroup": {
-                                    "ID": 56,
-                                    "ATK": 0.6
-                                },
-                                "Monsters": [
-                                    {
-                                        "ID": 8032020,
-                                        "Num": 6,
-                                        "Score": 500,
-                                        "HP": 38519,
-                                        "SPD": 120,
-                                        "Stance": 3
-                                    },
-                                    {
-                                        "ID": 8032010,
-                                        "Num": 6,
-                                        "Score": 500,
-                                        "HP": 28014,
-                                        "SPD": 142,
-                                        "Stance": 2
-                                    },
-                                    {
-                                        "ID": 800205026,
-                                        "Num": 2,
-                                        "Score": 2000,
-                                        "HP": 77037,
-                                        "SPD": 137,
-                                        "Stance": 3
-                                    }
-                                ]
-                            },
-                            {
-                                "KeepNum": 5,
-                                "EliteGroup": {
-                                    "ID": 56,
-                                    "ATK": 0.6
-                                },
-                                "Monsters": [
-                                    {
-                                        "ID": 2022070,
-                                        "Num": 6,
-                                        "Score": 500,
-                                        "HP": 56027,
-                                        "SPD": 120,
-                                        "Stance": 3
-                                    },
-                                    {
-                                        "ID": 2022080,
-                                        "Num": 12,
-                                        "Score": 500,
-                                        "HP": 70034,
-                                        "SPD": 144,
-                                        "Stance": 3
-                                    },
-                                    {
-                                        "ID": 2024014,
-                                        "Num": 1,
-                                        "Score": 8000,
-                                        "HP": 962968,
-                                        "SPD": 138,
-                                        "Stance": 14
-                                    },
-                                    {
-                                        "ID": 2022090,
-                                        "Num": 6,
-                                        "Score": 500,
-                                        "HP": 70034,
-                                        "SPD": 120,
-                                        "Stance": 3
-                                    }
-                                ]
-                            }
-                        ]
-                    }
-                ],
-                "Lower": [
-                    {
-                        "Level": 85,
-                        "Waves": [
-                            {
-                                "KeepNum": 4,
-                                "EliteGroup": {
-                                    "ID": 56,
-                                    "ATK": 0.6
-                                },
-                                "Monsters": [
-                                    {
-                                        "ID": 1012030,
-                                        "Num": 4,
-                                        "Score": 500,
-                                        "HP": 24512,
-                                        "SPD": 120,
-                                        "Stance": 2
-                                    },
-                                    {
-                                        "ID": 2012010,
-                                        "Num": 4,
-                                        "Score": 500,
-                                        "HP": 26263,
-                                        "SPD": 120,
-                                        "Stance": 2
-                                    },
-                                    {
-                                        "ID": 1023010,
-                                        "Num": 1,
-                                        "Score": 4000,
-                                        "HP": 192594,
-                                        "SPD": 120,
-                                        "Stance": 10
-                                    },
-                                    {
-                                        "ID": 2011020,
-                                        "Num": 4,
-                                        "Score": 500,
-                                        "HP": 15758,
-                                        "SPD": 100,
-                                        "Stance": 1
-                                    }
-                                ]
-                            },
-                            {
-                                "KeepNum": 4,
-                                "EliteGroup": {
-                                    "ID": 56,
-                                    "ATK": 0.6
-                                },
-                                "Monsters": [
-                                    {
-                                        "ID": 3002010,
-                                        "Num": 4,
-                                        "Score": 500,
-                                        "HP": 48148,
-                                        "SPD": 120,
-                                        "Stance": 3
-                                    },
-                                    {
-                                        "ID": 3002030,
-                                        "Num": 4,
-                                        "Score": 500,
-                                        "HP": 39394,
-                                        "SPD": 120,
-                                        "Stance": 3
-                                    },
-                                    {
-                                        "ID": 800205027,
-                                        "Num": 2,
-                                        "Score": 2000,
-                                        "HP": 77037,
-                                        "SPD": 137,
-                                        "Stance": 3
-                                    },
-                                    {
-                                        "ID": 3001020,
-                                        "Num": 4,
-                                        "Score": 500,
-                                        "HP": 17509,
-                                        "SPD": 100,
-                                        "Stance": 1
-                                    }
-                                ]
-                            },
-                            {
-                                "KeepNum": 5,
-                                "EliteGroup": {
-                                    "ID": 56,
-                                    "ATK": 0.6
-                                },
-                                "Monsters": [
-                                    {
-                                        "ID": 202402004,
-                                        "Num": 1,
-                                        "Score": 8000,
-                                        "HP": 525255,
-                                        "SPD": 120,
-                                        "Stance": 0
-                                    },
-                                    {
-                                        "ID": 2012010,
-                                        "Num": 12,
-                                        "Score": 500,
-                                        "HP": 52526,
-                                        "SPD": 120,
-                                        "Stance": 2
-                                    },
-                                    {
-                                        "ID": 2022110,
-                                        "Num": 12,
-                                        "Score": 500,
-                                        "HP": 70034,
-                                        "SPD": 120,
-                                        "Stance": 3
                                     }
                                 ]
                             }
@@ -3885,33 +3773,38 @@ var _fiction = [
 
 var _fictionschedule = [
     {
+        "_id": 2007,
+        "Name": "Out of Thin Air (2.3)",
+        "Time": "2024/07/08 - 2024/08/19"
+    },
+    {
         "_id": 2006,
-        "Name": "흐릿한 새말",
+        "Name": "Lexical Enigma (2.2)",
         "Time": "2024/05/27 - 2024/07/08"
     },
     {
         "_id": 2005,
-        "Name": "꾸며낸 이야기",
+        "Name": "Fictitious Wordsmithing",
         "Time": "2024/04/29 - 2024/06/10"
     },
     {
         "_id": 2004,
-        "Name": "새빨간 거짓말",
+        "Name": "Deceitful Chaos",
         "Time": "2024/04/01 - 2024/05/13"
     },
     {
         "_id": 2003,
-        "Name": "찬란한 감언",
+        "Name": "An Expression of Eloquence",
         "Time": "2024/03/04 - 2024/04/15"
     },
     {
         "_id": 2002,
-        "Name": "새장 속 새 이야기",
+        "Name": "Tales of a Tethered Bird",
         "Time": "2024/02/05 - 2024/03/18"
     },
     {
         "_id": 2001,
-        "Name": "유사의 허황된 이야기",
+        "Name": "Youci's Wandering Words",
         "Time": "2024/01/08 - 2024/02/19"
     }
 ]
@@ -3919,12 +3812,13 @@ var _fictionschedule = [
 var _fictionhp = {
     "1": {
         "Name": [
-            "유사의 허황된 이야기",
-            "새장 속 새 이야기",
-            "찬란한 감언",
-            "새빨간 거짓말",
-            "꾸며낸 이야기",
-            "흐릿한 새말"
+            "Youci's Wandering Words",
+            "Tales of a Tethered Bird",
+            "An Expression of Eloquence",
+            "Deceitful Chaos",
+            "Fictitious Wordsmithing",
+            "Lexical Enigma (2.2)",
+            "Out of Thin Air (2.3)"
         ],
         "HP": [
             1101866,
@@ -3932,7 +3826,8 @@ var _fictionhp = {
             984202,
             1206441,
             1336637,
-            1436373
+            1436373,
+            1634000
         ],
         "Index": {
             "2001": 0,
@@ -3940,17 +3835,19 @@ var _fictionhp = {
             "2003": 2,
             "2004": 3,
             "2005": 4,
-            "2006": 5
+            "2006": 5,
+            "2007": 6
         }
     },
     "2": {
         "Name": [
-            "유사의 허황된 이야기",
-            "새장 속 새 이야기",
-            "찬란한 감언",
-            "새빨간 거짓말",
-            "꾸며낸 이야기",
-            "흐릿한 새말"
+            "Youci's Wandering Words",
+            "Tales of a Tethered Bird",
+            "An Expression of Eloquence",
+            "Deceitful Chaos",
+            "Fictitious Wordsmithing",
+            "Lexical Enigma (2.2)",
+            "Out of Thin Air (2.3)"
         ],
         "HP": [
             2268004,
@@ -3958,7 +3855,8 @@ var _fictionhp = {
             2349053,
             3093607,
             2926838,
-            3022998
+            3022998,
+            3249111
         ],
         "Index": {
             "2001": 0,
@@ -3966,17 +3864,19 @@ var _fictionhp = {
             "2003": 2,
             "2004": 3,
             "2005": 4,
-            "2006": 5
+            "2006": 5,
+            "2007": 6
         }
     },
     "3": {
         "Name": [
-            "유사의 허황된 이야기",
-            "새장 속 새 이야기",
-            "찬란한 감언",
-            "새빨간 거짓말",
-            "꾸며낸 이야기",
-            "흐릿한 새말"
+            "Youci's Wandering Words",
+            "Tales of a Tethered Bird",
+            "An Expression of Eloquence",
+            "Deceitful Chaos",
+            "Fictitious Wordsmithing",
+            "Lexical Enigma (2.2)",
+            "Out of Thin Air (2.3)"
         ],
         "HP": [
             4237281,
@@ -3984,7 +3884,8 @@ var _fictionhp = {
             5368352,
             4687676,
             4721122,
-            5113438
+            5113438,
+            5303720
         ],
         "Index": {
             "2001": 0,
@@ -3992,25 +3893,28 @@ var _fictionhp = {
             "2003": 2,
             "2004": 3,
             "2005": 4,
-            "2006": 5
+            "2006": 5,
+            "2007": 6
         }
     },
     "4": {
         "Name": [
-            "유사의 허황된 이야기",
-            "새장 속 새 이야기",
-            "찬란한 감언",
-            "새빨간 거짓말",
-            "꾸며낸 이야기",
-            "흐릿한 새말"
+            "Youci's Wandering Words",
+            "Tales of a Tethered Bird",
+            "An Expression of Eloquence",
+            "Deceitful Chaos",
+            "Fictitious Wordsmithing",
+            "Lexical Enigma (2.2)",
+            "Out of Thin Air (2.3)"
         ],
         "HP": [
-            5931885,
+            6106970,
             6282615,
-            6639229,
-            7675032,
-            7964623,
-            9126138
+            6814314,
+            8000691,
+            8358565,
+            9126138,
+            8719590
         ],
         "Index": {
             "2001": 0,
@@ -4018,7 +3922,8 @@ var _fictionhp = {
             "2003": 2,
             "2004": 3,
             "2005": 4,
-            "2006": 5
+            "2006": 5,
+            "2007": 6
         }
     }
 }
@@ -4029,7 +3934,8 @@ var _fictiondict = {
     "2003": -3,
     "2004": -4,
     "2005": -5,
-    "2006": -6
+    "2006": -6,
+    "2007": -7
 }
 
 var _monster = {
@@ -4041,7 +3947,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "자동 기갑병•비틀"
+        "4": "Automaton Beetle"
     },
     "1012021": {
         "1": "mostericon/Monster_1012020.png",
@@ -4050,7 +3956,7 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "자동 기갑병•스파이더"
+        "4": "Automaton Spider"
     },
     "1023010": {
         "1": "mostericon/Monster_1023010.png",
@@ -4060,7 +3966,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "화염의 부랑자"
+        "4": "Searing Prowler"
     },
     "8001050": {
         "1": "mostericon/Monster_8001050.png",
@@ -4069,7 +3975,7 @@ var _monster = {
             "Elec"
         ],
         "3": 1,
-        "4": "바람 조물"
+        "4": "Windspawn"
     },
     "8012010": {
         "1": "mostericon/Monster_8012010.png",
@@ -4078,7 +3984,7 @@ var _monster = {
             "Elec"
         ],
         "3": 1,
-        "4": "허졸•약탈자"
+        "4": "Voidranger: Reaver"
     },
     "8012020": {
         "1": "mostericon/Monster_8012020.png",
@@ -4087,7 +3993,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "허졸•변조자"
+        "4": "Voidranger: Distorter"
     },
     "800205005": {
         "1": "mostericon/Monster_8002050.png",
@@ -4096,7 +4002,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "서열 저금통"
+        "4": "Sequence Trotter"
     },
     "2022110": {
         "1": "mostericon/Monster_2022110.png",
@@ -4106,7 +4012,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 1,
-        "4": "마각 무관"
+        "4": "Mara-Struck Warden"
     },
     "2022060": {
         "1": "mostericon/Monster_2022060.png",
@@ -4116,7 +4022,7 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "「약왕의 비전」 기원사"
+        "4": "Disciples of Sanctus Medicus: Ballistarius"
     },
     "2023020": {
         "1": "mostericon/Monster_2023020.png",
@@ -4126,7 +4032,7 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "풍요의 요수•장우"
+        "4": "Abundance Sprite: Malefic Ape"
     },
     "2022040": {
         "1": "mostericon/Monster_2022040.png",
@@ -4136,7 +4042,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 1,
-        "4": "풍요의 요수•누금"
+        "4": "Abundance Sprite: Golden Hound"
     },
     "2002030": {
         "1": "mostericon/Monster_2002030.png",
@@ -4146,7 +4052,7 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "명부 무관"
+        "4": "Wraith Warden"
     },
     "2002010": {
         "1": "mostericon/Monster_2002010.png",
@@ -4156,7 +4062,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "운기군 순찰병"
+        "4": "Cloud Knights Patroller"
     },
     "800205006": {
         "1": "mostericon/Monster_8002050.png",
@@ -4165,7 +4071,7 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "서열 저금통"
+        "4": "Sequence Trotter"
     },
     "2011010": {
         "1": "mostericon/Monster_2011010.png",
@@ -4174,7 +4080,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "신들린 기교 • 온순한 산예"
+        "4": "Entranced Ingenium: Obedient Dracolion"
     },
     "8002010": {
         "1": "mostericon/Monster_8002010.png",
@@ -4184,7 +4090,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 1,
-        "4": "허수 방직꾼"
+        "4": "Imaginary Weaver"
     },
     "1022010": {
         "1": "mostericon/Monster_9002400.png",
@@ -4194,7 +4100,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 1,
-        "4": "영원한 겨울의 재난"
+        "4": "Everwinter Shadewalker"
     },
     "8003020": {
         "1": "mostericon/Monster_8003020.png",
@@ -4204,7 +4110,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 1,
-        "4": "외우주의 화염"
+        "4": "Blaze Out of Space"
     },
     "8001040": {
         "1": "mostericon/Monster_8001040.png",
@@ -4213,7 +4119,7 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "우레 조물"
+        "4": "Thunderspawn"
     },
     "2022010": {
         "1": "mostericon/Monster_2022010.png",
@@ -4223,7 +4129,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 1,
-        "4": "마각의 몸 병사"
+        "4": "Mara-Struck Soldier"
     },
     "800205003": {
         "1": "mostericon/Monster_8002050.png",
@@ -4232,7 +4138,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 1,
-        "4": "서열 저금통"
+        "4": "Sequence Trotter"
     },
     "2012010": {
         "1": "mostericon/Monster_2012010.png",
@@ -4242,7 +4148,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "신들린 기교 • 불빛 용물고기"
+        "4": "Entranced Ingenium: Illumination Dragonfish"
     },
     "1002020": {
         "1": "mostericon/Monster_1002020.png",
@@ -4252,7 +4158,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "방랑자"
+        "4": "Vagrant"
     },
     "8032020": {
         "1": "mostericon/Monster_8032020.png",
@@ -4262,7 +4168,7 @@ var _monster = {
             "Ice"
         ],
         "3": 1,
-        "4": "일반 직원•보안 요원"
+        "4": "Grunt: Security Personnel"
     },
     "8003050": {
         "1": "mostericon/Monster_8003050.png",
@@ -4272,7 +4178,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "바람 소환사"
+        "4": "Stormbringer"
     },
     "8001020": {
         "1": "mostericon/Monster_9001030.png",
@@ -4281,7 +4187,7 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "서리 조물"
+        "4": "Frostspawn"
     },
     "8032010": {
         "1": "mostericon/Monster_8032010.png",
@@ -4290,7 +4196,7 @@ var _monster = {
             "Ice"
         ],
         "3": 1,
-        "4": "일반 직원•현장 요원"
+        "4": "Grunt: Field Personnel"
     },
     "800205004": {
         "1": "mostericon/Monster_8002050.png",
@@ -4299,7 +4205,7 @@ var _monster = {
             "Ice"
         ],
         "3": 1,
-        "4": "서열 저금통"
+        "4": "Sequence Trotter"
     },
     "2023030": {
         "1": "mostericon/Monster_2023030.png",
@@ -4309,7 +4215,7 @@ var _monster = {
             "Elec"
         ],
         "3": 1,
-        "4": "승로천인"
+        "4": "The Ascended"
     },
     "800205007": {
         "1": "mostericon/Monster_8002050.png",
@@ -4318,7 +4224,7 @@ var _monster = {
             "Elec"
         ],
         "3": 1,
-        "4": "서열 저금통"
+        "4": "Sequence Trotter"
     },
     "8001010": {
         "1": "mostericon/Monster_9001020.png",
@@ -4327,7 +4233,7 @@ var _monster = {
             "Ice"
         ],
         "3": 1,
-        "4": "염화 조물"
+        "4": "Flamespawn"
     },
     "803301001": {
         "1": "mostericon/Monster_8033010.png",
@@ -4337,7 +4243,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "베테랑 직원•팀장"
+        "4": "Senior Staff: Team Leader"
     },
     "8012030": {
         "1": "mostericon/Monster_8012030.png",
@@ -4347,7 +4253,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 1,
-        "4": "허졸•말살자"
+        "4": "Voidranger: Eliminator"
     },
     "800205008": {
         "1": "mostericon/Monster_8002050.png",
@@ -4356,7 +4262,7 @@ var _monster = {
             "Ice"
         ],
         "3": 1,
-        "4": "서열 저금통"
+        "4": "Sequence Trotter"
     },
     "8011010": {
         "1": "mostericon/Monster_8011010.png",
@@ -4365,7 +4271,7 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "중입자"
+        "4": "Baryon"
     },
     "1002050": {
         "1": "mostericon/Monster_1001020.png",
@@ -4374,7 +4280,7 @@ var _monster = {
             "Ice"
         ],
         "3": 1,
-        "4": "실버메인 사격병"
+        "4": "Silvermane Gunner"
     },
     "1002030": {
         "1": "mostericon/Monster_1002030.png",
@@ -4384,7 +4290,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "실버메인 포격병"
+        "4": "Silvermane Cannoneer"
     },
     "100301016": {
         "1": "mostericon/Monster_1003010.png",
@@ -4394,7 +4300,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 1,
-        "4": "실버메인 사관"
+        "4": "Silvermane Lieutenant"
     },
     "1012010": {
         "1": "mostericon/Monster_1012010.png",
@@ -4403,7 +4309,7 @@ var _monster = {
             "Elec"
         ],
         "3": 1,
-        "4": "자동 기갑병•워하운드"
+        "4": "Automaton Hound"
     },
     "1022020": {
         "1": "mostericon/Monster_9002410.png",
@@ -4413,7 +4319,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "불의 재난"
+        "4": "Incineration Shadewalker"
     },
     "800205009": {
         "1": "mostericon/Monster_8002050.png",
@@ -4422,7 +4328,7 @@ var _monster = {
             "Ice"
         ],
         "3": 1,
-        "4": "서열 저금통"
+        "4": "Sequence Trotter"
     },
     "100402004": {
         "1": "mostericon/Monster_1003020.png",
@@ -4432,7 +4338,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "게파드"
+        "4": "Gepard"
     },
     "101301018": {
         "1": "mostericon/Monster_1013010.png",
@@ -4442,7 +4348,7 @@ var _monster = {
             "Elec"
         ],
         "3": 1,
-        "4": "자동 기갑병•그리즐리"
+        "4": "Automaton Grizzly"
     },
     "800205010": {
         "1": "mostericon/Monster_8002050.png",
@@ -4451,7 +4357,7 @@ var _monster = {
             "Elec"
         ],
         "3": 1,
-        "4": "서열 저금통"
+        "4": "Sequence Trotter"
     },
     "101401008": {
         "1": "mostericon/Monster_1004020.png",
@@ -4461,7 +4367,7 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "스바로그"
+        "4": "Svarog"
     },
     "202204004": {
         "1": "mostericon/Monster_2022040.png",
@@ -4471,7 +4377,7 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "풍요의 요수•누금"
+        "4": "Abundance Sprite: Golden Hound"
     },
     "800205012": {
         "1": "mostericon/Monster_8002050.png",
@@ -4480,7 +4386,7 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "서열 저금통"
+        "4": "Sequence Trotter"
     },
     "2011020": {
         "1": "mostericon/Monster_2011020.png",
@@ -4489,7 +4395,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 1,
-        "4": "신들린 기교 • 구름 금두꺼비"
+        "4": "Entranced Ingenium: Golden Cloud Toad"
     },
     "800205013": {
         "1": "mostericon/Monster_8002050.png",
@@ -4498,7 +4404,7 @@ var _monster = {
             "Elec"
         ],
         "3": 1,
-        "4": "서열 저금통"
+        "4": "Sequence Trotter"
     },
     "8003040": {
         "1": "mostericon/Monster_8003040.png",
@@ -4508,7 +4414,7 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "잠식자의 그림자"
+        "4": "Decaying Shadow"
     },
     "800205014": {
         "1": "mostericon/Monster_8002050.png",
@@ -4517,7 +4423,7 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "서열 저금통"
+        "4": "Sequence Trotter"
     },
     "8003010": {
         "1": "mostericon/Monster_8003010.png",
@@ -4527,7 +4433,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 1,
-        "4": "외우주의 얼음"
+        "4": "Ice Out of Space"
     },
     "800205015": {
         "1": "mostericon/Monster_8002050.png",
@@ -4536,7 +4442,7 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "서열 저금통"
+        "4": "Sequence Trotter"
     },
     "8011020": {
         "1": "mostericon/Monster_8011020.png",
@@ -4545,7 +4451,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 1,
-        "4": "반중입자"
+        "4": "Antibaryon"
     },
     "8003030": {
         "1": "mostericon/Monster_8003030.png",
@@ -4555,7 +4461,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 1,
-        "4": "수호자의 그림자"
+        "4": "Guardian Shadow"
     },
     "800205016": {
         "1": "mostericon/Monster_8002050.png",
@@ -4564,7 +4470,7 @@ var _monster = {
             "Elec"
         ],
         "3": 1,
-        "4": "서열 저금통"
+        "4": "Sequence Trotter"
     },
     "2013020": {
         "1": "mostericon/Monster_2013020.png",
@@ -4574,7 +4480,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "금 조각상•저승사자"
+        "4": "Aurumaton Spectral Envoy"
     },
     "800205017": {
         "1": "mostericon/Monster_8002050.png",
@@ -4583,7 +4489,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "서열 저금통"
+        "4": "Sequence Trotter"
     },
     "1002040": {
         "1": "mostericon/Monster_1001010.png",
@@ -4592,7 +4498,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 1,
-        "4": "실버메인 근위병"
+        "4": "Silvermane Soldier"
     },
     "800205018": {
         "1": "mostericon/Monster_8002050.png",
@@ -4601,7 +4507,7 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "서열 저금통"
+        "4": "Sequence Trotter"
     },
     "200402005": {
         "1": "mostericon/Monster_2004020.png",
@@ -4611,7 +4517,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "운기 효위(驍衛)•연경"
+        "4": "Cloud Knight Lieutenant: Yanqing"
     },
     "800205019": {
         "1": "mostericon/Monster_8002050.png",
@@ -4620,7 +4526,7 @@ var _monster = {
             "Ice"
         ],
         "3": 1,
-        "4": "서열 저금통"
+        "4": "Sequence Trotter"
     },
     "3021020": {
         "1": "mostericon/Monster_3021020.png",
@@ -4629,7 +4535,7 @@ var _monster = {
             "Ice"
         ],
         "3": 1,
-        "4": "「수훈」"
+        "4": "\"The Honored\""
     },
     "3021030": {
         "1": "mostericon/Monster_3021030.png",
@@ -4638,7 +4544,7 @@ var _monster = {
             "Fire"
         ],
         "3": 1,
-        "4": "「창끝」"
+        "4": "\"Speartip\""
     },
     "3024012": {
         "1": "mostericon/Monster_3024010.png",
@@ -4648,7 +4554,7 @@ var _monster = {
             "Ice"
         ],
         "3": 1,
-        "4": "아젠티"
+        "4": "Argenti"
     },
     "3021040": {
         "1": "mostericon/Monster_3021040.png",
@@ -4657,7 +4563,7 @@ var _monster = {
             "Elec"
         ],
         "3": 1,
-        "4": "「방패」"
+        "4": "\"The Shield\""
     },
     "800205020": {
         "1": "mostericon/Monster_8002050.png",
@@ -4666,7 +4572,7 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "서열 저금통"
+        "4": "Sequence Trotter"
     },
     "3002030": {
         "1": "mostericon/Monster_3002030.png",
@@ -4676,7 +4582,7 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "나쁜꿈 극단의 버블 도그"
+        "4": "Dreamjolt Troupe's Bubble Hound"
     },
     "3001010": {
         "1": "mostericon/Monster_3001010.png",
@@ -4685,7 +4591,7 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "나쁜꿈 극단의 스프링 딜러"
+        "4": "Dreamjolt Troupe's Spring Loader"
     },
     "800205021": {
         "1": "mostericon/Monster_8002050.png",
@@ -4694,7 +4600,7 @@ var _monster = {
             "Elec"
         ],
         "3": 1,
-        "4": "서열 저금통"
+        "4": "Sequence Trotter"
     },
     "3001020": {
         "1": "mostericon/Monster_3001020.png",
@@ -4703,7 +4609,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "나쁜꿈 극단의 버드 스컬"
+        "4": "Dreamjolt Troupe's Birdskull"
     },
     "800205022": {
         "1": "mostericon/Monster_8002050.png",
@@ -4712,7 +4618,7 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "서열 저금통"
+        "4": "Sequence Trotter"
     },
     "8001030": {
         "1": "mostericon/Monster_8001030.png",
@@ -4721,7 +4627,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 1,
-        "4": "무상의 가면"
+        "4": "Mask of No Thought"
     },
     "3012020": {
         "1": "mostericon/Monster_3012020.png",
@@ -4731,7 +4637,7 @@ var _monster = {
             "Elec"
         ],
         "3": 1,
-        "4": "기억의 영역 밈 「산산조각난 내 마음」"
+        "4": "Memory Zone Meme \"Heartbreaker\""
     },
     "3002010": {
         "1": "mostericon/Monster_3002010.png",
@@ -4741,7 +4647,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "나쁜꿈 극단의 Mr. 라운드 스크린"
+        "4": "Dreamjolt Troupe's Mr. Domescreen"
     },
     "800205023": {
         "1": "mostericon/Monster_8002050.png",
@@ -4750,7 +4656,7 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "서열 저금통"
+        "4": "Sequence Trotter"
     },
     "3011010": {
         "1": "mostericon/Monster_3011010.png",
@@ -4759,7 +4665,7 @@ var _monster = {
             "Elec"
         ],
         "3": 1,
-        "4": "기억의 영역 밈 「어디에나 존재하는 시선」"
+        "4": "Memory Zone Meme \"Allseer\""
     },
     "300302001": {
         "1": "mostericon/Monster_3003020.png",
@@ -4769,7 +4675,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "나쁜꿈 극단의 스위트 고릴라"
+        "4": "Dreamjolt Troupe's Sweet Gorilla"
     },
     "800205024": {
         "1": "mostericon/Monster_8002050.png",
@@ -4778,7 +4684,7 @@ var _monster = {
             "Elec"
         ],
         "3": 1,
-        "4": "서열 저금통"
+        "4": "Sequence Trotter"
     },
     "3003010": {
         "1": "mostericon/Monster_3003010.png",
@@ -4788,7 +4694,7 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "나쁜꿈 극단의 오버쿡"
+        "4": "Dreamjolt Troupe's Beyond Overcooked"
     },
     "800205025": {
         "1": "mostericon/Monster_8002050.png",
@@ -4797,7 +4703,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "서열 저금통"
+        "4": "Sequence Trotter"
     },
     "800205026": {
         "1": "mostericon/Monster_8002050.png",
@@ -4806,7 +4712,7 @@ var _monster = {
             "Ice"
         ],
         "3": 1,
-        "4": "서열 저금통"
+        "4": "Sequence Trotter"
     },
     "2022070": {
         "1": "mostericon/Monster_2022070.png",
@@ -4816,7 +4722,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "소슬바람의 가지"
+        "4": "Twig of Wintry Wind"
     },
     "2022080": {
         "1": "mostericon/Monster_2022080.png",
@@ -4825,7 +4731,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 1,
-        "4": "담황색 잎의 가지"
+        "4": "Twig of Marple Leaf"
     },
     "2024014": {
         "1": "mostericon/Monster_2024010.png",
@@ -4835,7 +4741,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 1,
-        "4": "풍요 현록"
+        "4": "Abundant Ebon Deer"
     },
     "2022090": {
         "1": "mostericon/Monster_2022090.png",
@@ -4844,7 +4750,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "무성한 꽃의 가지"
+        "4": "Twig of Glorious Blooms"
     },
     "800205027": {
         "1": "mostericon/Monster_8002050.png",
@@ -4853,13 +4759,13 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "서열 저금통"
+        "4": "Sequence Trotter"
     },
     "202402004": {
         "1": "mostericon/Monster_2024020.png",
         "2": [],
         "3": 1,
-        "4": "부연"
+        "4": "Cirrus"
     },
     "2022020": {
         "1": "mostericon/Monster_2022020.png",
@@ -4868,7 +4774,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "「약왕의 비전」 내단사"
+        "4": "Disciples of Sanctus Medicus: Internal Alchemist"
     },
     "201302006": {
         "1": "mostericon/Monster_2013020.png",
@@ -4878,7 +4784,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "금 조각상•저승사자"
+        "4": "Aurumaton Spectral Envoy"
     },
     "800205028": {
         "1": "mostericon/Monster_8002050.png",
@@ -4887,7 +4793,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "서열 저금통"
+        "4": "Sequence Trotter"
     },
     "101301023": {
         "1": "mostericon/Monster_1013010.png",
@@ -4897,7 +4803,7 @@ var _monster = {
             "Elec"
         ],
         "3": 1,
-        "4": "자동 기갑병•그리즐리"
+        "4": "Automaton Grizzly"
     },
     "800205029": {
         "1": "mostericon/Monster_8002050.png",
@@ -4906,7 +4812,7 @@ var _monster = {
             "Elec"
         ],
         "3": 1,
-        "4": "서열 저금통"
+        "4": "Sequence Trotter"
     },
     "800303015": {
         "1": "mostericon/Monster_8003030.png",
@@ -4916,7 +4822,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 1,
-        "4": "수호자의 그림자"
+        "4": "Guardian Shadow"
     },
     "3002040": {
         "1": "mostericon/Monster_3002040.png",
@@ -4925,7 +4831,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 1,
-        "4": "나쁜꿈 극단의 태엽 폭도"
+        "4": "Dreamjolt Troupe's Winder Goon"
     },
     "800205030": {
         "1": "mostericon/Monster_8002050.png",
@@ -4934,7 +4840,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 1,
-        "4": "서열 저금통"
+        "4": "Sequence Trotter"
     },
     "202303009": {
         "1": "mostericon/Monster_2023030.png",
@@ -4944,7 +4850,7 @@ var _monster = {
             "Elec"
         ],
         "3": 1,
-        "4": "승로천인"
+        "4": "The Ascended"
     },
     "800205031": {
         "1": "mostericon/Monster_8002050.png",
@@ -4953,7 +4859,7 @@ var _monster = {
             "Elec"
         ],
         "3": 1,
-        "4": "서열 저금통"
+        "4": "Sequence Trotter"
     },
     "300302003": {
         "1": "mostericon/Monster_3003020.png",
@@ -4963,7 +4869,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "나쁜꿈 극단의 스위트 고릴라"
+        "4": "Dreamjolt Troupe's Sweet Gorilla"
     },
     "800205032": {
         "1": "mostericon/Monster_8002050.png",
@@ -4972,7 +4878,7 @@ var _monster = {
             "Fire"
         ],
         "3": 1,
-        "4": "서열 저금통"
+        "4": "Sequence Trotter"
     },
     "101302028": {
         "1": "mostericon/Monster_1013020.png",
@@ -4982,7 +4888,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "자동 기갑병•다이어울프"
+        "4": "Automaton Direwolf"
     },
     "800205033": {
         "1": "mostericon/Monster_8002050.png",
@@ -4991,7 +4897,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "서열 저금통"
+        "4": "Sequence Trotter"
     },
     "100301019": {
         "1": "mostericon/Monster_1003010.png",
@@ -5001,7 +4907,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 1,
-        "4": "실버메인 사관"
+        "4": "Silvermane Lieutenant"
     },
     "800205034": {
         "1": "mostericon/Monster_8002050.png",
@@ -5010,7 +4916,7 @@ var _monster = {
             "Ice"
         ],
         "3": 1,
-        "4": "서열 저금통"
+        "4": "Sequence Trotter"
     },
     "800101017": {
         "1": "mostericon/Monster_9001020.png",
@@ -5019,7 +4925,7 @@ var _monster = {
             "Ice"
         ],
         "3": 1,
-        "4": "염화 조물"
+        "4": "Flamespawn"
     },
     "100402006": {
         "1": "mostericon/Monster_1003020.png",
@@ -5029,7 +4935,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "게파드"
+        "4": "Gepard"
     },
     "800304010": {
         "1": "mostericon/Monster_8003040.png",
@@ -5039,7 +4945,7 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "잠식자의 그림자"
+        "4": "Decaying Shadow"
     },
     "800205035": {
         "1": "mostericon/Monster_8002050.png",
@@ -5048,7 +4954,7 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "서열 저금통"
+        "4": "Sequence Trotter"
     },
     "800102015": {
         "1": "mostericon/Monster_9001030.png",
@@ -5057,7 +4963,7 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "서리 조물"
+        "4": "Frostspawn"
     },
     "100401005": {
         "1": "mostericon/Monster_1004010.png",
@@ -5067,7 +4973,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 1,
-        "4": "쿠쿠리아"
+        "4": "Cocolia"
     },
     "800205036": {
         "1": "mostericon/Monster_8002050.png",
@@ -5076,7 +4982,7 @@ var _monster = {
             "Ice"
         ],
         "3": 1,
-        "4": "서열 저금통"
+        "4": "Sequence Trotter"
     },
     "102301017": {
         "1": "mostericon/Monster_1023010.png",
@@ -5086,7 +4992,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "화염의 부랑자"
+        "4": "Searing Prowler"
     },
     "800205037": {
         "1": "mostericon/Monster_8002050.png",
@@ -5095,7 +5001,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "서열 저금통"
+        "4": "Sequence Trotter"
     },
     "202302008": {
         "1": "mostericon/Monster_2023020.png",
@@ -5105,7 +5011,7 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "풍요의 요수•장우"
+        "4": "Abundance Sprite: Malefic Ape"
     },
     "800205038": {
         "1": "mostericon/Monster_8002050.png",
@@ -5114,7 +5020,7 @@ var _monster = {
             "Ice"
         ],
         "3": 1,
-        "4": "서열 저금통"
+        "4": "Sequence Trotter"
     },
     "301301001": {
         "1": "mostericon/Monster_3013010.png",
@@ -5124,7 +5030,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "기억의 영역 밈 「사그라진 분노의 껍데기」"
+        "4": "Memory Zone Meme \"Shell of Faded Rage\""
     },
     "800205039": {
         "1": "mostericon/Monster_8002050.png",
@@ -5133,7 +5039,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "서열 저금통"
+        "4": "Sequence Trotter"
     },
     "801301019": {
         "1": "mostericon/Monster_8013010.png",
@@ -5143,7 +5049,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "허졸•유린자"
+        "4": "Voidranger: Trampler"
     },
     "800205040": {
         "1": "mostericon/Monster_8002050.png",
@@ -5152,7 +5058,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "서열 저금통"
+        "4": "Sequence Trotter"
     },
     "800205041": {
         "1": "mostericon/Monster_8002050.png",
@@ -5161,7 +5067,7 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "서열 저금통"
+        "4": "Sequence Trotter"
     },
     "202205004": {
         "1": "mostericon/Monster_2022050.png",
@@ -5171,7 +5077,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "풍요의 요수•규목"
+        "4": "Abundance Sprite: Wooden Lupus"
     },
     "800205042": {
         "1": "mostericon/Monster_8002050.png",
@@ -5180,7 +5086,7 @@ var _monster = {
             "Ice"
         ],
         "3": 1,
-        "4": "서열 저금통"
+        "4": "Sequence Trotter"
     },
     "100403004": {
         "1": "mostericon/Monster_1004030.png",
@@ -5190,7 +5096,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "브로냐"
+        "4": "Bronya"
     },
     "800205043": {
         "1": "mostericon/Monster_8002050.png",
@@ -5199,7 +5105,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "서열 저금통"
+        "4": "Sequence Trotter"
     },
     "302402001": {
         "1": "mostericon/Monster_3024020.png",
@@ -5209,7 +5115,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "「스텔라론 헌터」 샘"
+        "4": "Stellaron Hunter: Sam"
     },
     "800205056": {
         "1": "mostericon/Monster_8002050.png",
@@ -5218,7 +5124,7 @@ var _monster = {
             "Elec"
         ],
         "3": 1,
-        "4": "서열 저금통"
+        "4": "Sequence Trotter"
     },
     "3002020": {
         "1": "mostericon/Monster_3002020.png",
@@ -5227,7 +5133,7 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "나쁜꿈 극단의 럭키 세일즈맨"
+        "4": "Dreamjolt Troupe's Fortune Seller"
     },
     "800205057": {
         "1": "mostericon/Monster_8002050.png",
@@ -5236,7 +5142,7 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "서열 저금통"
+        "4": "Sequence Trotter"
     },
     "800305017": {
         "1": "mostericon/Monster_8003050.png",
@@ -5246,7 +5152,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "바람 소환사"
+        "4": "Stormbringer"
     },
     "800205058": {
         "1": "mostericon/Monster_8002050.png",
@@ -5255,7 +5161,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "서열 저금통"
+        "4": "Sequence Trotter"
     },
     "800205059": {
         "1": "mostericon/Monster_8002050.png",
@@ -5264,7 +5170,7 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "서열 저금통"
+        "4": "Sequence Trotter"
     },
     "800205060": {
         "1": "mostericon/Monster_8002050.png",
@@ -5273,7 +5179,7 @@ var _monster = {
             "Elec"
         ],
         "3": 1,
-        "4": "서열 저금통"
+        "4": "Sequence Trotter"
     },
     "800205061": {
         "1": "mostericon/Monster_8002050.png",
@@ -5282,7 +5188,7 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "서열 저금통"
+        "4": "Sequence Trotter"
     },
     "300305001": {
         "1": "mostericon/Monster_3003050.png",
@@ -5292,7 +5198,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "「축제에 취한 현재」"
+        "4": "\"Present Inebriated in Revelry\""
     },
     "800205062": {
         "1": "mostericon/Monster_8002050.png",
@@ -5301,7 +5207,7 @@ var _monster = {
             "Fire"
         ],
         "3": 1,
-        "4": "서열 저금통"
+        "4": "Sequence Trotter"
     },
     "200401006": {
         "1": "mostericon/Monster_2004010.png",
@@ -5311,7 +5217,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "「스텔라론 헌터」 카프카"
+        "4": "Stellaron Hunter: Kafka"
     },
     "300301004": {
         "1": "mostericon/Monster_3003010.png",
@@ -5321,7 +5227,7 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "나쁜꿈 극단의 오버쿡"
+        "4": "Dreamjolt Troupe's Beyond Overcooked"
     },
     "800205063": {
         "1": "mostericon/Monster_8002050.png",
@@ -5330,7 +5236,7 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "서열 저금통"
+        "4": "Sequence Trotter"
     },
     "101401011": {
         "1": "mostericon/Monster_1004020.png",
@@ -5340,7 +5246,53 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "스바로그"
+        "4": "Svarog"
+    },
+    "300205003": {
+        "1": "mostericon/Monster_3002050.png",
+        "2": [],
+        "3": 1,
+        "4": "Lordly Trashcan"
+    },
+    "8033010": {
+        "1": "mostericon/Monster_8033010.png",
+        "2": [
+            "Fire",
+            "Ice",
+            "Imaginary"
+        ],
+        "3": 1,
+        "4": "Senior Staff: Team Leader"
+    },
+    "3003050": {
+        "1": "mostericon/Monster_3003050.png",
+        "2": [
+            "Phys",
+            "Fire",
+            "Imaginary"
+        ],
+        "3": 1,
+        "4": "\"Present Inebriated in Revelry\""
+    },
+    "3012010": {
+        "1": "mostericon/Monster_3012010.png",
+        "2": [
+            "Phys",
+            "Wind",
+            "Imaginary"
+        ],
+        "3": 1,
+        "4": "Memory Zone Meme \"Something In The Mirror\""
+    },
+    "8022020": {
+        "1": "mostericon/Monster_8022020.png",
+        "2": [
+            "Phys",
+            "Fire",
+            "Imaginary"
+        ],
+        "3": 1,
+        "4": "Lesser Sting"
     }
 }
 

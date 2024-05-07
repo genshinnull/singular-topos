@@ -2,8 +2,1367 @@
 
 var _chaos = [
     {
+        "_id": 1016,
+        "Name": "曲尽梦散( 2.3 )",
+        "Buff": {
+            "Name": "记忆紊流",
+            "Desc": "我方目标施放追加攻击或终结技进行攻击后，为【记忆紊流】增加<color style='color:#f29e38;'> 1.0 </color>段攻击段数，最多叠加<color style='color:#f29e38;'> 10.0 </color>段。<br>每个轮开始时，每段攻击对随机敌方目标造成1次基于目标生命上限的伤害。"
+        },
+        "Floors": [
+            {
+                "Floor": 1,
+                "ElemUpper": [
+                    "Ice",
+                    "Imaginary"
+                ],
+                "ElemLower": [
+                    "Fire",
+                    "Elec"
+                ],
+                "TurnNum": 30,
+                "PerfectTurnNum": 10,
+                "Targets": [
+                    "取得胜利时，剩余 10 轮以上",
+                    "取得胜利时，剩余 20 轮以上",
+                    "无法战斗角色不超过 0 名"
+                ],
+                "HPSingle": 64945,
+                "HPMulti": 37019,
+                "Upper": [
+                    {
+                        "Level": 68,
+                        "HardLevelGroup": 3,
+                        "Monsters": [
+                            [
+                                {
+                                    "ID": 1002020,
+                                    "HP": 12072,
+                                    "SPD": 110,
+                                    "Stance": 2
+                                },
+                                {
+                                    "ID": 8003050,
+                                    "HP": 88525,
+                                    "SPD": 110,
+                                    "Stance": 10
+                                },
+                                {
+                                    "ID": 1002020,
+                                    "HP": 12072,
+                                    "SPD": 110,
+                                    "Stance": 2
+                                },
+                                {
+                                    "ID": 1012030,
+                                    "HP": 11267,
+                                    "SPD": 110,
+                                    "Stance": 2
+                                }
+                            ],
+                            [
+                                {
+                                    "ID": 1012030,
+                                    "HP": 11267,
+                                    "SPD": 110,
+                                    "Stance": 2
+                                },
+                                {
+                                    "ID": 8003050,
+                                    "HP": 88525,
+                                    "SPD": 110,
+                                    "Stance": 10
+                                },
+                                {
+                                    "ID": 1013020,
+                                    "HP": 88525,
+                                    "SPD": 158,
+                                    "Stance": 10
+                                },
+                                {
+                                    "ID": 1012030,
+                                    "HP": 11267,
+                                    "SPD": 110,
+                                    "Stance": 2
+                                }
+                            ]
+                        ]
+                    }
+                ],
+                "Lower": [
+                    {
+                        "Level": 68,
+                        "HardLevelGroup": 3,
+                        "Monsters": [
+                            [
+                                {
+                                    "ID": 3002010,
+                                    "HP": 22131,
+                                    "SPD": 110,
+                                    "Stance": 3
+                                },
+                                {
+                                    "ID": 3003030,
+                                    "HP": 96573,
+                                    "SPD": 110,
+                                    "Stance": 10
+                                },
+                                {
+                                    "ID": 3002040,
+                                    "HP": 14084,
+                                    "SPD": 88,
+                                    "Stance": 3
+                                }
+                            ],
+                            [
+                                {
+                                    "ID": 3003040,
+                                    "HP": 96573,
+                                    "SPD": 110,
+                                    "Stance": 10
+                                },
+                                {
+                                    "ID": 3003030,
+                                    "HP": 96573,
+                                    "SPD": 110,
+                                    "Stance": 10
+                                }
+                            ]
+                        ]
+                    }
+                ]
+            },
+            {
+                "Floor": 2,
+                "ElemUpper": [
+                    "Phys"
+                ],
+                "ElemLower": [
+                    "Fire",
+                    "Wind"
+                ],
+                "TurnNum": 30,
+                "PerfectTurnNum": 10,
+                "Targets": [
+                    "取得胜利时，剩余 10 轮以上",
+                    "取得胜利时，剩余 20 轮以上",
+                    "无法战斗角色不超过 0 名"
+                ],
+                "HPSingle": 68020,
+                "HPMulti": 40636,
+                "Upper": [
+                    {
+                        "Level": 70,
+                        "HardLevelGroup": 3,
+                        "Monsters": [
+                            [
+                                {
+                                    "ID": 1002030,
+                                    "HP": 18551,
+                                    "SPD": 110,
+                                    "Stance": 3
+                                },
+                                {
+                                    "ID": 1003010,
+                                    "HP": 88338,
+                                    "SPD": 132,
+                                    "Stance": 8
+                                },
+                                {
+                                    "ID": 1002030,
+                                    "HP": 18551,
+                                    "SPD": 110,
+                                    "Stance": 3
+                                }
+                            ],
+                            [
+                                {
+                                    "ID": 1003010,
+                                    "HP": 88338,
+                                    "SPD": 132,
+                                    "Stance": 8
+                                },
+                                {
+                                    "ID": 3003050,
+                                    "HP": 106006,
+                                    "SPD": 132,
+                                    "Stance": 10
+                                }
+                            ]
+                        ]
+                    }
+                ],
+                "Lower": [
+                    {
+                        "Level": 70,
+                        "HardLevelGroup": 3,
+                        "Monsters": [
+                            [
+                                {
+                                    "ID": 2022040,
+                                    "HP": 14134,
+                                    "SPD": 130,
+                                    "Stance": 3
+                                },
+                                {
+                                    "ID": 2023020,
+                                    "HP": 106006,
+                                    "SPD": 158,
+                                    "Stance": 12
+                                },
+                                {
+                                    "ID": 2022040,
+                                    "HP": 14134,
+                                    "SPD": 130,
+                                    "Stance": 3
+                                },
+                                {
+                                    "ID": 2022050,
+                                    "HP": 17668,
+                                    "SPD": 110,
+                                    "Stance": 3
+                                }
+                            ],
+                            [
+                                {
+                                    "ID": 8003010,
+                                    "HP": 88338,
+                                    "SPD": 110,
+                                    "Stance": 10
+                                },
+                                {
+                                    "ID": 2023020,
+                                    "HP": 106006,
+                                    "SPD": 158,
+                                    "Stance": 12
+                                },
+                                {
+                                    "ID": 2022040,
+                                    "HP": 14134,
+                                    "SPD": 130,
+                                    "Stance": 3
+                                }
+                            ]
+                        ]
+                    }
+                ]
+            },
+            {
+                "Floor": 3,
+                "ElemUpper": [
+                    "Elec",
+                    "Imaginary"
+                ],
+                "ElemLower": [
+                    "Phys",
+                    "Elec"
+                ],
+                "TurnNum": 30,
+                "PerfectTurnNum": 10,
+                "Targets": [
+                    "取得胜利时，剩余 10 轮以上",
+                    "取得胜利时，剩余 20 轮以上",
+                    "无法战斗角色不超过 0 名"
+                ],
+                "HPSingle": 121898,
+                "HPMulti": 96207,
+                "Upper": [
+                    {
+                        "Level": 73,
+                        "HardLevelGroup": 3,
+                        "Monsters": [
+                            [
+                                {
+                                    "ID": 3012010,
+                                    "HP": 17492,
+                                    "SPD": 132,
+                                    "Stance": 2
+                                },
+                                {
+                                    "ID": 3013010,
+                                    "HP": 153056,
+                                    "SPD": 121,
+                                    "Stance": 12
+                                },
+                                {
+                                    "ID": 3012010,
+                                    "HP": 17492,
+                                    "SPD": 132,
+                                    "Stance": 2
+                                },
+                                {
+                                    "ID": 3012010,
+                                    "HP": 17492,
+                                    "SPD": 132,
+                                    "Stance": 2
+                                }
+                            ],
+                            [
+                                {
+                                    "ID": 3012010,
+                                    "HP": 17492,
+                                    "SPD": 132,
+                                    "Stance": 2
+                                },
+                                {
+                                    "ID": 3013010,
+                                    "HP": 153056,
+                                    "SPD": 121,
+                                    "Stance": 12
+                                },
+                                {
+                                    "ID": 1023010,
+                                    "HP": 120259,
+                                    "SPD": 110,
+                                    "Stance": 10
+                                },
+                                {
+                                    "ID": 3012010,
+                                    "HP": 17492,
+                                    "SPD": 132,
+                                    "Stance": 2
+                                }
+                            ]
+                        ]
+                    }
+                ],
+                "Lower": [
+                    {
+                        "Level": 73,
+                        "HardLevelGroup": 3,
+                        "Monsters": [
+                            [
+                                {
+                                    "ID": 2012010,
+                                    "HP": 16399,
+                                    "SPD": 110,
+                                    "Stance": 2
+                                },
+                                {
+                                    "ID": 2013020,
+                                    "HP": 131191,
+                                    "SPD": 132,
+                                    "Stance": 10
+                                },
+                                {
+                                    "ID": 2012010,
+                                    "HP": 16399,
+                                    "SPD": 110,
+                                    "Stance": 2
+                                },
+                                {
+                                    "ID": 2002030,
+                                    "HP": 16399,
+                                    "SPD": 132,
+                                    "Stance": 2
+                                }
+                            ],
+                            [
+                                {
+                                    "ID": 8034010,
+                                    "HP": 262382,
+                                    "HPCount": 2,
+                                    "SPD": 132,
+                                    "Stance": 15
+                                }
+                            ]
+                        ]
+                    }
+                ]
+            },
+            {
+                "Floor": 4,
+                "ElemUpper": [
+                    "Wind",
+                    "Imaginary"
+                ],
+                "ElemLower": [
+                    "Fire"
+                ],
+                "TurnNum": 30,
+                "PerfectTurnNum": 10,
+                "Targets": [
+                    "取得胜利时，剩余 10 轮以上",
+                    "取得胜利时，剩余 20 轮以上",
+                    "无法战斗角色不超过 0 名"
+                ],
+                "HPSingle": 102354,
+                "HPMulti": 69058,
+                "Upper": [
+                    {
+                        "Level": 75,
+                        "HardLevelGroup": 3,
+                        "Monsters": [
+                            [
+                                {
+                                    "ID": 2022060,
+                                    "HP": 27130,
+                                    "SPD": 91,
+                                    "Stance": 3
+                                },
+                                {
+                                    "ID": 2023010,
+                                    "HP": 147982,
+                                    "SPD": 132,
+                                    "Stance": 12
+                                },
+                                {
+                                    "ID": 2022060,
+                                    "HP": 27130,
+                                    "SPD": 91,
+                                    "Stance": 3
+                                }
+                            ],
+                            [
+                                {
+                                    "ID": 2023010,
+                                    "HP": 147982,
+                                    "SPD": 132,
+                                    "Stance": 12
+                                },
+                                {
+                                    "ID": 8013010,
+                                    "HP": 135650,
+                                    "SPD": 110,
+                                    "Stance": 10
+                                }
+                            ]
+                        ]
+                    }
+                ],
+                "Lower": [
+                    {
+                        "Level": 75,
+                        "HardLevelGroup": 3,
+                        "Monsters": [
+                            [
+                                {
+                                    "ID": 8032010,
+                                    "HP": 19731,
+                                    "SPD": 130,
+                                    "Stance": 2
+                                },
+                                {
+                                    "ID": 8033010,
+                                    "HP": 197309,
+                                    "SPD": 132,
+                                    "Stance": 12
+                                }
+                            ],
+                            [
+                                {
+                                    "ID": 8003040,
+                                    "HP": 123318,
+                                    "SPD": 189,
+                                    "Stance": 10
+                                },
+                                {
+                                    "ID": 8033010,
+                                    "HP": 197309,
+                                    "SPD": 132,
+                                    "Stance": 12
+                                }
+                            ]
+                        ]
+                    }
+                ]
+            },
+            {
+                "Floor": 5,
+                "ElemUpper": [
+                    "Fire",
+                    "Elec"
+                ],
+                "ElemLower": [
+                    "Ice",
+                    "Quantum"
+                ],
+                "TurnNum": 30,
+                "PerfectTurnNum": 10,
+                "Targets": [
+                    "取得胜利时，剩余 10 轮以上",
+                    "取得胜利时，剩余 20 轮以上",
+                    "无法战斗角色不超过 0 名"
+                ],
+                "HPSingle": 140337,
+                "HPMulti": 98128,
+                "Upper": [
+                    {
+                        "Level": 78,
+                        "HardLevelGroup": 3,
+                        "Monsters": [
+                            [
+                                {
+                                    "ID": 3002030,
+                                    "HP": 32469,
+                                    "SPD": 120,
+                                    "Stance": 3
+                                },
+                                {
+                                    "ID": 3003010,
+                                    "HP": 259751,
+                                    "SPD": 120,
+                                    "Stance": 16
+                                },
+                                {
+                                    "ID": 3002040,
+                                    "HP": 25254,
+                                    "SPD": 96,
+                                    "Stance": 3
+                                },
+                                {
+                                    "ID": 3002030,
+                                    "HP": 32469,
+                                    "SPD": 120,
+                                    "Stance": 3
+                                }
+                            ],
+                            [
+                                {
+                                    "ID": 1013010,
+                                    "HP": 187598,
+                                    "SPD": 144,
+                                    "Stance": 14
+                                },
+                                {
+                                    "ID": 3003010,
+                                    "HP": 259751,
+                                    "SPD": 120,
+                                    "Stance": 16
+                                }
+                            ]
+                        ]
+                    }
+                ],
+                "Lower": [
+                    {
+                        "Level": 78,
+                        "HardLevelGroup": 3,
+                        "Monsters": [
+                            [
+                                {
+                                    "ID": 8003020,
+                                    "HP": 144306,
+                                    "SPD": 144,
+                                    "Stance": 10
+                                },
+                                {
+                                    "ID": 1003010,
+                                    "HP": 144306,
+                                    "SPD": 144,
+                                    "Stance": 8
+                                }
+                            ],
+                            [
+                                {
+                                    "ID": 2024010,
+                                    "HP": 158736,
+                                    "HPCount": 2,
+                                    "SPD": 138,
+                                    "Stance": 14
+                                }
+                            ]
+                        ]
+                    }
+                ]
+            },
+            {
+                "Floor": 6,
+                "ElemUpper": [
+                    "Ice",
+                    "Imaginary"
+                ],
+                "ElemLower": [
+                    "Fire",
+                    "Elec"
+                ],
+                "TurnNum": 30,
+                "PerfectTurnNum": 10,
+                "Targets": [
+                    "取得胜利时，剩余 10 轮以上",
+                    "取得胜利时，剩余 20 轮以上",
+                    "无法战斗角色不超过 0 名"
+                ],
+                "HPSingle": 127746,
+                "HPMulti": 72817,
+                "Upper": [
+                    {
+                        "Level": 80,
+                        "HardLevelGroup": 3,
+                        "Monsters": [
+                            [
+                                {
+                                    "ID": 1002020,
+                                    "HP": 23745,
+                                    "SPD": 120,
+                                    "Stance": 2
+                                },
+                                {
+                                    "ID": 8003050,
+                                    "HP": 174128,
+                                    "SPD": 120,
+                                    "Stance": 10
+                                },
+                                {
+                                    "ID": 1002020,
+                                    "HP": 23745,
+                                    "SPD": 120,
+                                    "Stance": 2
+                                },
+                                {
+                                    "ID": 1012030,
+                                    "HP": 22162,
+                                    "SPD": 120,
+                                    "Stance": 2
+                                }
+                            ],
+                            [
+                                {
+                                    "ID": 1012030,
+                                    "HP": 22162,
+                                    "SPD": 120,
+                                    "Stance": 2
+                                },
+                                {
+                                    "ID": 8003050,
+                                    "HP": 174128,
+                                    "SPD": 120,
+                                    "Stance": 10
+                                },
+                                {
+                                    "ID": 1013020,
+                                    "HP": 174128,
+                                    "SPD": 173,
+                                    "Stance": 10
+                                },
+                                {
+                                    "ID": 1012030,
+                                    "HP": 22162,
+                                    "SPD": 120,
+                                    "Stance": 2
+                                }
+                            ]
+                        ]
+                    }
+                ],
+                "Lower": [
+                    {
+                        "Level": 80,
+                        "HardLevelGroup": 3,
+                        "Monsters": [
+                            [
+                                {
+                                    "ID": 3002010,
+                                    "HP": 43532,
+                                    "SPD": 120,
+                                    "Stance": 3
+                                },
+                                {
+                                    "ID": 3003030,
+                                    "HP": 189957,
+                                    "SPD": 120,
+                                    "Stance": 10
+                                },
+                                {
+                                    "ID": 3002040,
+                                    "HP": 27702,
+                                    "SPD": 96,
+                                    "Stance": 3
+                                }
+                            ],
+                            [
+                                {
+                                    "ID": 3003040,
+                                    "HP": 189957,
+                                    "SPD": 120,
+                                    "Stance": 10
+                                },
+                                {
+                                    "ID": 3003030,
+                                    "HP": 189957,
+                                    "SPD": 120,
+                                    "Stance": 10
+                                }
+                            ]
+                        ]
+                    }
+                ]
+            },
+            {
+                "Floor": 7,
+                "ElemUpper": [
+                    "Phys"
+                ],
+                "ElemLower": [
+                    "Fire",
+                    "Wind"
+                ],
+                "TurnNum": 30,
+                "PerfectTurnNum": 10,
+                "Targets": [
+                    "取得胜利时，剩余 10 轮以上",
+                    "取得胜利时，剩余 20 轮以上",
+                    "无法战斗角色不超过 0 名"
+                ],
+                "HPSingle": 135851,
+                "HPMulti": 81158,
+                "Upper": [
+                    {
+                        "Level": 82,
+                        "HardLevelGroup": 3,
+                        "Monsters": [
+                            [
+                                {
+                                    "ID": 1002030,
+                                    "HP": 37050,
+                                    "SPD": 120,
+                                    "Stance": 3
+                                },
+                                {
+                                    "ID": 1003010,
+                                    "HP": 176430,
+                                    "SPD": 144,
+                                    "Stance": 8
+                                },
+                                {
+                                    "ID": 1002030,
+                                    "HP": 37050,
+                                    "SPD": 120,
+                                    "Stance": 3
+                                }
+                            ],
+                            [
+                                {
+                                    "ID": 1003010,
+                                    "HP": 176430,
+                                    "SPD": 144,
+                                    "Stance": 8
+                                },
+                                {
+                                    "ID": 3003050,
+                                    "HP": 211716,
+                                    "SPD": 144,
+                                    "Stance": 10
+                                }
+                            ]
+                        ]
+                    }
+                ],
+                "Lower": [
+                    {
+                        "Level": 82,
+                        "HardLevelGroup": 3,
+                        "Monsters": [
+                            [
+                                {
+                                    "ID": 2022040,
+                                    "HP": 28229,
+                                    "SPD": 142,
+                                    "Stance": 3
+                                },
+                                {
+                                    "ID": 2023020,
+                                    "HP": 211716,
+                                    "SPD": 173,
+                                    "Stance": 12
+                                },
+                                {
+                                    "ID": 2022040,
+                                    "HP": 28229,
+                                    "SPD": 142,
+                                    "Stance": 3
+                                },
+                                {
+                                    "ID": 2022050,
+                                    "HP": 35286,
+                                    "SPD": 120,
+                                    "Stance": 3
+                                }
+                            ],
+                            [
+                                {
+                                    "ID": 8003010,
+                                    "HP": 176430,
+                                    "SPD": 120,
+                                    "Stance": 10
+                                },
+                                {
+                                    "ID": 2023020,
+                                    "HP": 211716,
+                                    "SPD": 173,
+                                    "Stance": 12
+                                },
+                                {
+                                    "ID": 2022040,
+                                    "HP": 28229,
+                                    "SPD": 142,
+                                    "Stance": 3
+                                }
+                            ]
+                        ]
+                    }
+                ]
+            },
+            {
+                "Floor": 8,
+                "ElemUpper": [
+                    "Elec",
+                    "Imaginary"
+                ],
+                "ElemLower": [
+                    "Phys",
+                    "Elec"
+                ],
+                "TurnNum": 30,
+                "PerfectTurnNum": 10,
+                "Targets": [
+                    "取得胜利时，剩余 10 轮以上",
+                    "取得胜利时，剩余 20 轮以上",
+                    "无法战斗角色不超过 0 名"
+                ],
+                "HPSingle": 230996,
+                "HPMulti": 182311,
+                "Upper": [
+                    {
+                        "Level": 85,
+                        "HardLevelGroup": 3,
+                        "Monsters": [
+                            [
+                                {
+                                    "ID": 3012010,
+                                    "HP": 33147,
+                                    "SPD": 144,
+                                    "Stance": 2
+                                },
+                                {
+                                    "ID": 3013010,
+                                    "HP": 290040,
+                                    "SPD": 132,
+                                    "Stance": 12
+                                },
+                                {
+                                    "ID": 3012010,
+                                    "HP": 33147,
+                                    "SPD": 144,
+                                    "Stance": 2
+                                },
+                                {
+                                    "ID": 3012010,
+                                    "HP": 33147,
+                                    "SPD": 144,
+                                    "Stance": 2
+                                }
+                            ],
+                            [
+                                {
+                                    "ID": 3012010,
+                                    "HP": 33147,
+                                    "SPD": 144,
+                                    "Stance": 2
+                                },
+                                {
+                                    "ID": 3013010,
+                                    "HP": 290040,
+                                    "SPD": 132,
+                                    "Stance": 12
+                                },
+                                {
+                                    "ID": 1023010,
+                                    "HP": 227889,
+                                    "SPD": 120,
+                                    "Stance": 10
+                                },
+                                {
+                                    "ID": 3012010,
+                                    "HP": 33147,
+                                    "SPD": 144,
+                                    "Stance": 2
+                                }
+                            ]
+                        ]
+                    }
+                ],
+                "Lower": [
+                    {
+                        "Level": 85,
+                        "HardLevelGroup": 3,
+                        "Monsters": [
+                            [
+                                {
+                                    "ID": 2012010,
+                                    "HP": 31076,
+                                    "SPD": 120,
+                                    "Stance": 2
+                                },
+                                {
+                                    "ID": 2013020,
+                                    "HP": 248606,
+                                    "SPD": 144,
+                                    "Stance": 10
+                                },
+                                {
+                                    "ID": 2012010,
+                                    "HP": 31076,
+                                    "SPD": 120,
+                                    "Stance": 2
+                                },
+                                {
+                                    "ID": 2002030,
+                                    "HP": 31076,
+                                    "SPD": 144,
+                                    "Stance": 2
+                                }
+                            ],
+                            [
+                                {
+                                    "ID": 8034010,
+                                    "HP": 497211,
+                                    "HPCount": 2,
+                                    "SPD": 144,
+                                    "Stance": 15
+                                }
+                            ]
+                        ]
+                    }
+                ]
+            },
+            {
+                "Floor": 9,
+                "ElemUpper": [
+                    "Wind",
+                    "Imaginary"
+                ],
+                "ElemLower": [
+                    "Fire"
+                ],
+                "TurnNum": 30,
+                "PerfectTurnNum": 10,
+                "Targets": [
+                    "取得胜利时，剩余 10 轮以上",
+                    "取得胜利时，剩余 20 轮以上",
+                    "无法战斗角色不超过 0 名"
+                ],
+                "HPSingle": 201490,
+                "HPMulti": 135945,
+                "Upper": [
+                    {
+                        "Level": 88,
+                        "HardLevelGroup": 3,
+                        "Monsters": [
+                            [
+                                {
+                                    "ID": 2022060,
+                                    "HP": 53407,
+                                    "SPD": 110,
+                                    "Stance": 3
+                                },
+                                {
+                                    "ID": 2023010,
+                                    "HP": 291310,
+                                    "SPD": 158,
+                                    "Stance": 12
+                                },
+                                {
+                                    "ID": 2022060,
+                                    "HP": 53407,
+                                    "SPD": 110,
+                                    "Stance": 3
+                                }
+                            ],
+                            [
+                                {
+                                    "ID": 2023010,
+                                    "HP": 291310,
+                                    "SPD": 158,
+                                    "Stance": 12
+                                },
+                                {
+                                    "ID": 8013010,
+                                    "HP": 267034,
+                                    "SPD": 132,
+                                    "Stance": 10
+                                }
+                            ]
+                        ]
+                    }
+                ],
+                "Lower": [
+                    {
+                        "Level": 88,
+                        "HardLevelGroup": 3,
+                        "Monsters": [
+                            [
+                                {
+                                    "ID": 8032010,
+                                    "HP": 38841,
+                                    "SPD": 156,
+                                    "Stance": 2
+                                },
+                                {
+                                    "ID": 8033010,
+                                    "HP": 388414,
+                                    "SPD": 158,
+                                    "Stance": 12
+                                }
+                            ],
+                            [
+                                {
+                                    "ID": 8003040,
+                                    "HP": 242759,
+                                    "SPD": 227,
+                                    "Stance": 10
+                                },
+                                {
+                                    "ID": 8033010,
+                                    "HP": 388414,
+                                    "SPD": 158,
+                                    "Stance": 12
+                                }
+                            ]
+                        ]
+                    }
+                ]
+            },
+            {
+                "Floor": 10,
+                "ElemUpper": [
+                    "Fire",
+                    "Elec"
+                ],
+                "ElemLower": [
+                    "Ice",
+                    "Quantum"
+                ],
+                "TurnNum": 30,
+                "PerfectTurnNum": 10,
+                "Targets": [
+                    "取得胜利时，剩余 10 轮以上",
+                    "取得胜利时，剩余 20 轮以上",
+                    "无法战斗角色不超过 0 名"
+                ],
+                "HPSingle": 262135,
+                "HPMulti": 183293,
+                "Upper": [
+                    {
+                        "Level": 90,
+                        "HardLevelGroup": 3,
+                        "Monsters": [
+                            [
+                                {
+                                    "ID": 3002030,
+                                    "HP": 60648,
+                                    "SPD": 132,
+                                    "Stance": 3
+                                },
+                                {
+                                    "ID": 3003010,
+                                    "HP": 485186,
+                                    "SPD": 132,
+                                    "Stance": 16
+                                },
+                                {
+                                    "ID": 3002040,
+                                    "HP": 47171,
+                                    "SPD": 106,
+                                    "Stance": 3
+                                },
+                                {
+                                    "ID": 3002030,
+                                    "HP": 60648,
+                                    "SPD": 132,
+                                    "Stance": 3
+                                }
+                            ],
+                            [
+                                {
+                                    "ID": 1013010,
+                                    "HP": 350412,
+                                    "SPD": 158,
+                                    "Stance": 14
+                                },
+                                {
+                                    "ID": 3003010,
+                                    "HP": 485186,
+                                    "SPD": 132,
+                                    "Stance": 16
+                                }
+                            ]
+                        ]
+                    }
+                ],
+                "Lower": [
+                    {
+                        "Level": 90,
+                        "HardLevelGroup": 3,
+                        "Monsters": [
+                            [
+                                {
+                                    "ID": 8003020,
+                                    "HP": 269548,
+                                    "SPD": 158,
+                                    "Stance": 10
+                                },
+                                {
+                                    "ID": 1003010,
+                                    "HP": 269548,
+                                    "SPD": 158,
+                                    "Stance": 8
+                                }
+                            ],
+                            [
+                                {
+                                    "ID": 2024010,
+                                    "HP": 296503,
+                                    "HPCount": 2,
+                                    "SPD": 152,
+                                    "Stance": 14
+                                }
+                            ]
+                        ]
+                    }
+                ]
+            },
+            {
+                "Floor": 11,
+                "ElemUpper": [
+                    "Fire",
+                    "Elec"
+                ],
+                "ElemLower": [
+                    "Phys",
+                    "Imaginary"
+                ],
+                "TurnNum": 30,
+                "PerfectTurnNum": 10,
+                "Targets": [
+                    "取得胜利时，剩余 10 轮以上",
+                    "取得胜利时，剩余 20 轮以上",
+                    "无法战斗角色不超过 0 名"
+                ],
+                "HPSingle": 481314,
+                "HPMulti": 207265,
+                "Upper": [
+                    {
+                        "Level": 92,
+                        "HardLevelGroup": 3,
+                        "EliteGroup": {
+                            "ID": 223,
+                            "HP": 1.1
+                        },
+                        "Monsters": [
+                            [
+                                {
+                                    "ID": 3012020,
+                                    "HP": 46059,
+                                    "SPD": 132,
+                                    "Stance": 2
+                                },
+                                {
+                                    "ID": 3003040,
+                                    "HP": 394790,
+                                    "SPD": 132,
+                                    "Stance": 10
+                                },
+                                {
+                                    "ID": 3003030,
+                                    "HP": 394790,
+                                    "SPD": 132,
+                                    "Stance": 10
+                                },
+                                {
+                                    "ID": 3012020,
+                                    "HP": 46059,
+                                    "SPD": 132,
+                                    "Stance": 2
+                                }
+                            ],
+                            [
+                                {
+                                    "ID": 3004010,
+                                    "HP": 1085671,
+                                    "HPCount": 2,
+                                    "SPD": 0,
+                                    "Stance": 0
+                                },
+                                {
+                                    "ID": 3003051,
+                                    "HP": 361890,
+                                    "SPD": 145,
+                                    "Stance": 6
+                                },
+                                {
+                                    "ID": 3003041,
+                                    "HP": 361890,
+                                    "SPD": 119,
+                                    "Stance": 8
+                                },
+                                {
+                                    "ID": 3003031,
+                                    "HP": 361890,
+                                    "SPD": 119,
+                                    "Stance": 6
+                                }
+                            ]
+                        ]
+                    }
+                ],
+                "Lower": [
+                    {
+                        "Level": 92,
+                        "HardLevelGroup": 3,
+                        "EliteGroup": {
+                            "ID": 223,
+                            "HP": 1.1
+                        },
+                        "Monsters": [
+                            [
+                                {
+                                    "ID": 2002030,
+                                    "HP": 49349,
+                                    "SPD": 158,
+                                    "Stance": 2
+                                },
+                                {
+                                    "ID": 2013020,
+                                    "HP": 394790,
+                                    "SPD": 158,
+                                    "Stance": 10
+                                },
+                                {
+                                    "ID": 8013010,
+                                    "HP": 361890,
+                                    "SPD": 132,
+                                    "Stance": 10
+                                }
+                            ],
+                            [
+                                {
+                                    "ID": 200401006,
+                                    "HP": 559285,
+                                    "SPD": 157,
+                                    "Stance": 15
+                                },
+                                {
+                                    "ID": 2013020,
+                                    "HP": 394790,
+                                    "SPD": 158,
+                                    "Stance": 10
+                                }
+                            ]
+                        ]
+                    }
+                ]
+            },
+            {
+                "Floor": 12,
+                "ElemUpper": [
+                    "Fire",
+                    "Quantum"
+                ],
+                "ElemLower": [
+                    "Phys"
+                ],
+                "TurnNum": 30,
+                "PerfectTurnNum": 10,
+                "Targets": [
+                    "取得胜利时，剩余 10 轮以上",
+                    "取得胜利时，剩余 20 轮以上",
+                    "无法战斗角色不超过 0 名"
+                ],
+                "HPSingle": 456698,
+                "HPMulti": 305862,
+                "Upper": [
+                    {
+                        "Level": 95,
+                        "HardLevelGroup": 3,
+                        "EliteGroup": {
+                            "ID": 224,
+                            "HP": 1.2
+                        },
+                        "Monsters": [
+                            [
+                                {
+                                    "ID": 1023020,
+                                    "HP": 502787,
+                                    "SPD": 132,
+                                    "Stance": 10
+                                },
+                                {
+                                    "ID": 8003010,
+                                    "HP": 418989,
+                                    "SPD": 132,
+                                    "Stance": 10
+                                }
+                            ],
+                            [
+                                {
+                                    "ID": 100401004,
+                                    "HP": 837979,
+                                    "SPD": 158,
+                                    "Stance": 14
+                                },
+                                {
+                                    "ID": 1023020,
+                                    "HP": 502787,
+                                    "SPD": 132,
+                                    "Stance": 10
+                                }
+                            ]
+                        ]
+                    }
+                ],
+                "Lower": [
+                    {
+                        "Level": 95,
+                        "HardLevelGroup": 3,
+                        "EliteGroup": {
+                            "ID": 224,
+                            "HP": 1.2
+                        },
+                        "Monsters": [
+                            [
+                                {
+                                    "ID": 1022010,
+                                    "HP": 62848,
+                                    "SPD": 132,
+                                    "Stance": 2
+                                },
+                                {
+                                    "ID": 8003030,
+                                    "HP": 460888,
+                                    "SPD": 158,
+                                    "Stance": 10
+                                },
+                                {
+                                    "ID": 2023030,
+                                    "HP": 460888,
+                                    "SPD": 158,
+                                    "Stance": 14
+                                },
+                                {
+                                    "ID": 1022010,
+                                    "HP": 62848,
+                                    "SPD": 132,
+                                    "Stance": 2
+                                }
+                            ],
+                            [
+                                {
+                                    "ID": 3024010,
+                                    "HP": 628484,
+                                    "HPCount": 2,
+                                    "SPD": 190,
+                                    "Stance": 16
+                                }
+                            ]
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    {
         "_id": 1015,
-        "Name": "弦外之声",
+        "Name": "弦外之声( 2.2 )",
         "Buff": {
             "Name": "记忆紊流",
             "Desc": "每个波次或轮开始时，召唤1只扑满到场上，扑满的弱点被击破时会立刻被消灭。<br>扑满被消灭后，使攻击者行动提前<color style='color:#f29e38;'> 100.0% </color>，随后为我方全体施加【记忆印记】。每层【记忆印记】使目标的攻击力提高<color style='color:#f29e38;'> 15.0% </color>，击破特攻提高<color style='color:#f29e38;'> 30.0% </color>，最多叠加<color style='color:#f29e38;'> 5.0 </color>层。",
@@ -2279,7 +3638,6 @@ var _chaos = [
             {
                 "Floor": 11,
                 "ElemUpper": [
-                    "Fire",
                     "Elec",
                     "Wind"
                 ],
@@ -3766,1305 +5124,18 @@ var _chaos = [
                 ]
             }
         ]
-    },
-    {
-        "_id": 1012,
-        "Name": "一晌荒宴",
-        "Buff": {
-            "Name": "记忆紊流",
-            "Desc": "每个波次或轮开始时，召唤1只扑满到场上，该扑满受到的普攻和持续伤害提高<color style='color:#f29e38;'> 200.0% </color>。<br>在消灭扑满后，若敌方目标处于<color style='color:#f29e38;'>裂伤</color>、<color style='color:#f29e38;'>触电</color>、<color style='color:#f29e38;'>灼烧</color>或<color style='color:#f29e38;'>风化</color>状态，使其当前承受的对应状态立即产生相当于原伤害<color style='color:#f29e38;'> 50.0% </color>的伤害，并对敌方全体大概率施加裂伤、触电、灼烧、风化状态，持续<color style='color:#f29e38;'> 3.0 </color>回合。",
-            "Extra": [
-                {
-                    "Name": "裂伤 ≤",
-                    "DMG": 1.25,
-                    "Color": "Phys"
-                },
-                {
-                    "Name": "触电",
-                    "DMG": 0.75,
-                    "Color": "Elec"
-                },
-                {
-                    "Name": "灼烧",
-                    "DMG": 0.5,
-                    "Color": "Fire"
-                },
-                {
-                    "Name": "风化",
-                    "DMG": 0.5,
-                    "Color": "Wind"
-                }
-            ]
-        },
-        "Floors": [
-            {
-                "Floor": 1,
-                "ElemUpper": [
-                    "Fire",
-                    "Elec",
-                    "Wind"
-                ],
-                "ElemLower": [
-                    "Ice",
-                    "Imaginary"
-                ],
-                "TurnNum": 30,
-                "PerfectTurnNum": 10,
-                "Targets": [
-                    "取得胜利时，剩余 10 轮以上",
-                    "取得胜利时，剩余 20 轮以上",
-                    "无法战斗角色不超过 0 名"
-                ],
-                "HPSingle": 74643,
-                "HPMulti": 48286,
-                "Upper": [
-                    {
-                        "Level": 68,
-                        "HardLevelGroup": 3,
-                        "Monsters": [
-                            [
-                                {
-                                    "ID": 3002010,
-                                    "HP": 22131,
-                                    "SPD": 110,
-                                    "Stance": 3
-                                },
-                                {
-                                    "ID": 3003010,
-                                    "HP": 144859,
-                                    "SPD": 110,
-                                    "Stance": 16
-                                },
-                                {
-                                    "ID": 3002030,
-                                    "HP": 18107,
-                                    "SPD": 110,
-                                    "Stance": 3
-                                },
-                                {
-                                    "ID": 3002010,
-                                    "HP": 22131,
-                                    "SPD": 110,
-                                    "Stance": 3
-                                }
-                            ],
-                            [
-                                {
-                                    "ID": 3003010,
-                                    "HP": 144859,
-                                    "SPD": 110,
-                                    "Stance": 16
-                                },
-                                {
-                                    "ID": 8003040,
-                                    "HP": 80477,
-                                    "SPD": 189,
-                                    "Stance": 10
-                                }
-                            ]
-                        ]
-                    }
-                ],
-                "Lower": [
-                    {
-                        "Level": 68,
-                        "HardLevelGroup": 3,
-                        "Monsters": [
-                            [
-                                {
-                                    "ID": 2022110,
-                                    "HP": 16095,
-                                    "SPD": 110,
-                                    "Stance": 3
-                                },
-                                {
-                                    "ID": 2023010,
-                                    "HP": 96573,
-                                    "SPD": 132,
-                                    "Stance": 12
-                                },
-                                {
-                                    "ID": 2022110,
-                                    "HP": 16095,
-                                    "SPD": 110,
-                                    "Stance": 3
-                                }
-                            ],
-                            [
-                                {
-                                    "ID": 2023010,
-                                    "HP": 96573,
-                                    "SPD": 132,
-                                    "Stance": 12
-                                },
-                                {
-                                    "ID": 8003050,
-                                    "HP": 88525,
-                                    "SPD": 110,
-                                    "Stance": 10
-                                }
-                            ]
-                        ]
-                    }
-                ]
-            },
-            {
-                "Floor": 2,
-                "ElemUpper": [
-                    "Elec"
-                ],
-                "ElemLower": [
-                    "Ice",
-                    "Quantum"
-                ],
-                "TurnNum": 30,
-                "PerfectTurnNum": 10,
-                "Targets": [
-                    "取得胜利时，剩余 10 轮以上",
-                    "取得胜利时，剩余 20 轮以上",
-                    "无法战斗角色不超过 0 名"
-                ],
-                "HPSingle": 66077,
-                "HPMulti": 46819,
-                "Upper": [
-                    {
-                        "Level": 70,
-                        "HardLevelGroup": 3,
-                        "Monsters": [
-                            [
-                                {
-                                    "ID": 2011010,
-                                    "HP": 7950,
-                                    "SPD": 91,
-                                    "Stance": 1
-                                },
-                                {
-                                    "ID": 2013010,
-                                    "HP": 88338,
-                                    "SPD": 110,
-                                    "Stance": 10
-                                },
-                                {
-                                    "ID": 2011010,
-                                    "HP": 7950,
-                                    "SPD": 91,
-                                    "Stance": 1
-                                }
-                            ],
-                            [
-                                {
-                                    "ID": 2013010,
-                                    "HP": 88338,
-                                    "SPD": 110,
-                                    "Stance": 10
-                                },
-                                {
-                                    "ID": 1013020,
-                                    "HP": 97172,
-                                    "SPD": 158,
-                                    "Stance": 10
-                                }
-                            ]
-                        ]
-                    }
-                ],
-                "Lower": [
-                    {
-                        "Level": 70,
-                        "HardLevelGroup": 3,
-                        "Monsters": [
-                            [
-                                {
-                                    "ID": 8003020,
-                                    "HP": 88338,
-                                    "SPD": 132,
-                                    "Stance": 10
-                                },
-                                {
-                                    "ID": 8003020,
-                                    "HP": 88338,
-                                    "SPD": 132,
-                                    "Stance": 10
-                                }
-                            ],
-                            [
-                                {
-                                    "ID": 2024010,
-                                    "HP": 97172,
-                                    "HPCount": 2,
-                                    "SPD": 127,
-                                    "Stance": 14
-                                }
-                            ]
-                        ]
-                    }
-                ]
-            },
-            {
-                "Floor": 3,
-                "ElemUpper": [
-                    "Ice",
-                    "Elec"
-                ],
-                "ElemLower": [
-                    "Wind",
-                    "Quantum"
-                ],
-                "TurnNum": 30,
-                "PerfectTurnNum": 10,
-                "Targets": [
-                    "取得胜利时，剩余 10 轮以上",
-                    "取得胜利时，剩余 20 轮以上",
-                    "无法战斗角色不超过 0 名"
-                ],
-                "HPSingle": 85165,
-                "HPMulti": 52476,
-                "Upper": [
-                    {
-                        "Level": 73,
-                        "HardLevelGroup": 3,
-                        "Monsters": [
-                            [
-                                {
-                                    "ID": 1002020,
-                                    "HP": 16399,
-                                    "SPD": 110,
-                                    "Stance": 2
-                                },
-                                {
-                                    "ID": 1013010,
-                                    "HP": 142124,
-                                    "SPD": 132,
-                                    "Stance": 14
-                                },
-                                {
-                                    "ID": 1002030,
-                                    "HP": 22958,
-                                    "SPD": 110,
-                                    "Stance": 3
-                                }
-                            ],
-                            [
-                                {
-                                    "ID": 1013010,
-                                    "HP": 142124,
-                                    "SPD": 132,
-                                    "Stance": 14
-                                },
-                                {
-                                    "ID": 2023030,
-                                    "HP": 120259,
-                                    "SPD": 132,
-                                    "Stance": 14
-                                }
-                            ]
-                        ]
-                    }
-                ],
-                "Lower": [
-                    {
-                        "Level": 73,
-                        "HardLevelGroup": 3,
-                        "Monsters": [
-                            [
-                                {
-                                    "ID": 8002010,
-                                    "HP": 20772,
-                                    "SPD": 132,
-                                    "Stance": 2
-                                },
-                                {
-                                    "ID": 8003030,
-                                    "HP": 120259,
-                                    "SPD": 132,
-                                    "Stance": 10
-                                },
-                                {
-                                    "ID": 8002010,
-                                    "HP": 20772,
-                                    "SPD": 132,
-                                    "Stance": 2
-                                },
-                                {
-                                    "ID": 1022010,
-                                    "HP": 16399,
-                                    "SPD": 110,
-                                    "Stance": 2
-                                }
-                            ],
-                            [
-                                {
-                                    "ID": 8003030,
-                                    "HP": 120259,
-                                    "SPD": 132,
-                                    "Stance": 10
-                                },
-                                {
-                                    "ID": 8003010,
-                                    "HP": 109326,
-                                    "SPD": 110,
-                                    "Stance": 10
-                                }
-                            ]
-                        ]
-                    }
-                ]
-            },
-            {
-                "Floor": 4,
-                "ElemUpper": [
-                    "Fire",
-                    "Elec"
-                ],
-                "ElemLower": [
-                    "Imaginary"
-                ],
-                "TurnNum": 30,
-                "PerfectTurnNum": 10,
-                "Targets": [
-                    "取得胜利时，剩余 10 轮以上",
-                    "取得胜利时，剩余 20 轮以上",
-                    "无法战斗角色不超过 0 名"
-                ],
-                "HPSingle": 128559,
-                "HPMulti": 88789,
-                "Upper": [
-                    {
-                        "Level": 75,
-                        "HardLevelGroup": 3,
-                        "Monsters": [
-                            [
-                                {
-                                    "ID": 3002030,
-                                    "HP": 27747,
-                                    "SPD": 110,
-                                    "Stance": 3
-                                },
-                                {
-                                    "ID": 3003010,
-                                    "HP": 221972,
-                                    "SPD": 110,
-                                    "Stance": 16
-                                },
-                                {
-                                    "ID": 3001010,
-                                    "HP": 12332,
-                                    "SPD": 91,
-                                    "Stance": 1
-                                },
-                                {
-                                    "ID": 3001010,
-                                    "HP": 12332,
-                                    "SPD": 91,
-                                    "Stance": 1
-                                }
-                            ],
-                            [
-                                {
-                                    "ID": 3003010,
-                                    "HP": 221972,
-                                    "SPD": 110,
-                                    "Stance": 16
-                                },
-                                {
-                                    "ID": 1023020,
-                                    "HP": 147982,
-                                    "SPD": 110,
-                                    "Stance": 10
-                                }
-                            ]
-                        ]
-                    }
-                ],
-                "Lower": [
-                    {
-                        "Level": 75,
-                        "HardLevelGroup": 3,
-                        "Monsters": [
-                            [
-                                {
-                                    "ID": 3002030,
-                                    "HP": 27747,
-                                    "SPD": 110,
-                                    "Stance": 3
-                                },
-                                {
-                                    "ID": 3003020,
-                                    "HP": 221972,
-                                    "SPD": 158,
-                                    "Stance": 10
-                                },
-                                {
-                                    "ID": 3002010,
-                                    "HP": 33912,
-                                    "SPD": 110,
-                                    "Stance": 3
-                                }
-                            ],
-                            [
-                                {
-                                    "ID": 1023010,
-                                    "HP": 135650,
-                                    "SPD": 110,
-                                    "Stance": 10
-                                },
-                                {
-                                    "ID": 3003020,
-                                    "HP": 221972,
-                                    "SPD": 158,
-                                    "Stance": 10
-                                }
-                            ]
-                        ]
-                    }
-                ]
-            },
-            {
-                "Floor": 5,
-                "ElemUpper": [
-                    "Wind"
-                ],
-                "ElemLower": [
-                    "Quantum"
-                ],
-                "TurnNum": 30,
-                "PerfectTurnNum": 10,
-                "Targets": [
-                    "取得胜利时，剩余 10 轮以上",
-                    "取得胜利时，剩余 20 轮以上",
-                    "无法战斗角色不超过 0 名"
-                ],
-                "HPSingle": 133050,
-                "HPMulti": 79368,
-                "Upper": [
-                    {
-                        "Level": 78,
-                        "HardLevelGroup": 3,
-                        "Monsters": [
-                            [
-                                {
-                                    "ID": 2022040,
-                                    "HP": 23089,
-                                    "SPD": 142,
-                                    "Stance": 3
-                                },
-                                {
-                                    "ID": 2023020,
-                                    "HP": 173167,
-                                    "SPD": 173,
-                                    "Stance": 12
-                                },
-                                {
-                                    "ID": 2022040,
-                                    "HP": 23089,
-                                    "SPD": 142,
-                                    "Stance": 3
-                                },
-                                {
-                                    "ID": 2022050,
-                                    "HP": 28861,
-                                    "SPD": 120,
-                                    "Stance": 3
-                                }
-                            ],
-                            [
-                                {
-                                    "ID": 8013010,
-                                    "HP": 158736,
-                                    "SPD": 120,
-                                    "Stance": 10
-                                },
-                                {
-                                    "ID": 2023020,
-                                    "HP": 173167,
-                                    "SPD": 173,
-                                    "Stance": 12
-                                }
-                            ]
-                        ]
-                    }
-                ],
-                "Lower": [
-                    {
-                        "Level": 78,
-                        "HardLevelGroup": 3,
-                        "Monsters": [
-                            [
-                                {
-                                    "ID": 8003030,
-                                    "HP": 158736,
-                                    "SPD": 144,
-                                    "Stance": 10
-                                },
-                                {
-                                    "ID": 2013010,
-                                    "HP": 144306,
-                                    "SPD": 120,
-                                    "Stance": 10
-                                }
-                            ],
-                            [
-                                {
-                                    "ID": 100401004,
-                                    "HP": 288612,
-                                    "SPD": 144,
-                                    "Stance": 14
-                                },
-                                {
-                                    "ID": 8003030,
-                                    "HP": 158736,
-                                    "SPD": 144,
-                                    "Stance": 10
-                                }
-                            ]
-                        ]
-                    }
-                ]
-            },
-            {
-                "Floor": 6,
-                "ElemUpper": [
-                    "Fire",
-                    "Elec",
-                    "Wind"
-                ],
-                "ElemLower": [
-                    "Ice",
-                    "Imaginary"
-                ],
-                "TurnNum": 30,
-                "PerfectTurnNum": 10,
-                "Targets": [
-                    "取得胜利时，剩余 10 轮以上",
-                    "取得胜利时，剩余 20 轮以上",
-                    "无法战斗角色不超过 0 名"
-                ],
-                "HPSingle": 146821,
-                "HPMulti": 94979,
-                "Upper": [
-                    {
-                        "Level": 80,
-                        "HardLevelGroup": 3,
-                        "Monsters": [
-                            [
-                                {
-                                    "ID": 3002010,
-                                    "HP": 43532,
-                                    "SPD": 120,
-                                    "Stance": 3
-                                },
-                                {
-                                    "ID": 3003010,
-                                    "HP": 284936,
-                                    "SPD": 120,
-                                    "Stance": 16
-                                },
-                                {
-                                    "ID": 3002030,
-                                    "HP": 35617,
-                                    "SPD": 120,
-                                    "Stance": 3
-                                },
-                                {
-                                    "ID": 3002010,
-                                    "HP": 43532,
-                                    "SPD": 120,
-                                    "Stance": 3
-                                }
-                            ],
-                            [
-                                {
-                                    "ID": 3003010,
-                                    "HP": 284936,
-                                    "SPD": 120,
-                                    "Stance": 16
-                                },
-                                {
-                                    "ID": 8003040,
-                                    "HP": 158298,
-                                    "SPD": 206,
-                                    "Stance": 10
-                                }
-                            ]
-                        ]
-                    }
-                ],
-                "Lower": [
-                    {
-                        "Level": 80,
-                        "HardLevelGroup": 3,
-                        "Monsters": [
-                            [
-                                {
-                                    "ID": 2022110,
-                                    "HP": 31660,
-                                    "SPD": 120,
-                                    "Stance": 3
-                                },
-                                {
-                                    "ID": 2023010,
-                                    "HP": 189957,
-                                    "SPD": 144,
-                                    "Stance": 12
-                                },
-                                {
-                                    "ID": 2022110,
-                                    "HP": 31660,
-                                    "SPD": 120,
-                                    "Stance": 3
-                                }
-                            ],
-                            [
-                                {
-                                    "ID": 2023010,
-                                    "HP": 189957,
-                                    "SPD": 144,
-                                    "Stance": 12
-                                },
-                                {
-                                    "ID": 8003050,
-                                    "HP": 174128,
-                                    "SPD": 120,
-                                    "Stance": 10
-                                }
-                            ]
-                        ]
-                    }
-                ]
-            },
-            {
-                "Floor": 7,
-                "ElemUpper": [
-                    "Elec"
-                ],
-                "ElemLower": [
-                    "Ice",
-                    "Quantum"
-                ],
-                "TurnNum": 30,
-                "PerfectTurnNum": 10,
-                "Targets": [
-                    "取得胜利时，剩余 10 轮以上",
-                    "取得胜利时，剩余 20 轮以上",
-                    "无法战斗角色不超过 0 名"
-                ],
-                "HPSingle": 131970,
-                "HPMulti": 93508,
-                "Upper": [
-                    {
-                        "Level": 82,
-                        "HardLevelGroup": 3,
-                        "Monsters": [
-                            [
-                                {
-                                    "ID": 2011010,
-                                    "HP": 15879,
-                                    "SPD": 100,
-                                    "Stance": 1
-                                },
-                                {
-                                    "ID": 2013010,
-                                    "HP": 176430,
-                                    "SPD": 120,
-                                    "Stance": 10
-                                },
-                                {
-                                    "ID": 2011010,
-                                    "HP": 15879,
-                                    "SPD": 100,
-                                    "Stance": 1
-                                }
-                            ],
-                            [
-                                {
-                                    "ID": 2013010,
-                                    "HP": 176430,
-                                    "SPD": 120,
-                                    "Stance": 10
-                                },
-                                {
-                                    "ID": 1013020,
-                                    "HP": 194073,
-                                    "SPD": 173,
-                                    "Stance": 10
-                                }
-                            ]
-                        ]
-                    }
-                ],
-                "Lower": [
-                    {
-                        "Level": 82,
-                        "HardLevelGroup": 3,
-                        "Monsters": [
-                            [
-                                {
-                                    "ID": 8003020,
-                                    "HP": 176430,
-                                    "SPD": 144,
-                                    "Stance": 10
-                                },
-                                {
-                                    "ID": 8003020,
-                                    "HP": 176430,
-                                    "SPD": 144,
-                                    "Stance": 10
-                                }
-                            ],
-                            [
-                                {
-                                    "ID": 2024010,
-                                    "HP": 194073,
-                                    "HPCount": 2,
-                                    "SPD": 138,
-                                    "Stance": 14
-                                }
-                            ]
-                        ]
-                    }
-                ]
-            },
-            {
-                "Floor": 8,
-                "ElemUpper": [
-                    "Ice",
-                    "Elec"
-                ],
-                "ElemLower": [
-                    "Wind",
-                    "Quantum"
-                ],
-                "TurnNum": 30,
-                "PerfectTurnNum": 10,
-                "Targets": [
-                    "取得胜利时，剩余 10 轮以上",
-                    "取得胜利时，剩余 20 轮以上",
-                    "无法战斗角色不超过 0 名"
-                ],
-                "HPSingle": 161387,
-                "HPMulti": 99442,
-                "Upper": [
-                    {
-                        "Level": 85,
-                        "HardLevelGroup": 3,
-                        "Monsters": [
-                            [
-                                {
-                                    "ID": 1002020,
-                                    "HP": 31076,
-                                    "SPD": 120,
-                                    "Stance": 2
-                                },
-                                {
-                                    "ID": 1013010,
-                                    "HP": 269323,
-                                    "SPD": 144,
-                                    "Stance": 14
-                                },
-                                {
-                                    "ID": 1002030,
-                                    "HP": 43506,
-                                    "SPD": 120,
-                                    "Stance": 3
-                                }
-                            ],
-                            [
-                                {
-                                    "ID": 1013010,
-                                    "HP": 269323,
-                                    "SPD": 144,
-                                    "Stance": 14
-                                },
-                                {
-                                    "ID": 2023030,
-                                    "HP": 227889,
-                                    "SPD": 144,
-                                    "Stance": 14
-                                }
-                            ]
-                        ]
-                    }
-                ],
-                "Lower": [
-                    {
-                        "Level": 85,
-                        "HardLevelGroup": 3,
-                        "Monsters": [
-                            [
-                                {
-                                    "ID": 8002010,
-                                    "HP": 39363,
-                                    "SPD": 144,
-                                    "Stance": 2
-                                },
-                                {
-                                    "ID": 8003030,
-                                    "HP": 227889,
-                                    "SPD": 144,
-                                    "Stance": 10
-                                },
-                                {
-                                    "ID": 8002010,
-                                    "HP": 39363,
-                                    "SPD": 144,
-                                    "Stance": 2
-                                },
-                                {
-                                    "ID": 1022010,
-                                    "HP": 31076,
-                                    "SPD": 120,
-                                    "Stance": 2
-                                }
-                            ],
-                            [
-                                {
-                                    "ID": 8003030,
-                                    "HP": 227889,
-                                    "SPD": 144,
-                                    "Stance": 10
-                                },
-                                {
-                                    "ID": 8003010,
-                                    "HP": 207171,
-                                    "SPD": 120,
-                                    "Stance": 10
-                                }
-                            ]
-                        ]
-                    }
-                ]
-            },
-            {
-                "Floor": 9,
-                "ElemUpper": [
-                    "Fire",
-                    "Elec"
-                ],
-                "ElemLower": [
-                    "Imaginary"
-                ],
-                "TurnNum": 30,
-                "PerfectTurnNum": 10,
-                "Targets": [
-                    "取得胜利时，剩余 10 轮以上",
-                    "取得胜利时，剩余 20 轮以上",
-                    "无法战斗角色不超过 0 名"
-                ],
-                "HPSingle": 253076,
-                "HPMulti": 174786,
-                "Upper": [
-                    {
-                        "Level": 88,
-                        "HardLevelGroup": 3,
-                        "Monsters": [
-                            [
-                                {
-                                    "ID": 3002030,
-                                    "HP": 54621,
-                                    "SPD": 132,
-                                    "Stance": 3
-                                },
-                                {
-                                    "ID": 3003010,
-                                    "HP": 436965,
-                                    "SPD": 132,
-                                    "Stance": 16
-                                },
-                                {
-                                    "ID": 3001010,
-                                    "HP": 24276,
-                                    "SPD": 110,
-                                    "Stance": 1
-                                },
-                                {
-                                    "ID": 3001010,
-                                    "HP": 24276,
-                                    "SPD": 110,
-                                    "Stance": 1
-                                }
-                            ],
-                            [
-                                {
-                                    "ID": 3003010,
-                                    "HP": 436965,
-                                    "SPD": 132,
-                                    "Stance": 16
-                                },
-                                {
-                                    "ID": 1023020,
-                                    "HP": 291310,
-                                    "SPD": 132,
-                                    "Stance": 10
-                                }
-                            ]
-                        ]
-                    }
-                ],
-                "Lower": [
-                    {
-                        "Level": 88,
-                        "HardLevelGroup": 3,
-                        "Monsters": [
-                            [
-                                {
-                                    "ID": 3002030,
-                                    "HP": 54621,
-                                    "SPD": 132,
-                                    "Stance": 3
-                                },
-                                {
-                                    "ID": 3003020,
-                                    "HP": 436965,
-                                    "SPD": 190,
-                                    "Stance": 10
-                                },
-                                {
-                                    "ID": 3002010,
-                                    "HP": 66759,
-                                    "SPD": 132,
-                                    "Stance": 3
-                                }
-                            ],
-                            [
-                                {
-                                    "ID": 1023010,
-                                    "HP": 267034,
-                                    "SPD": 132,
-                                    "Stance": 10
-                                },
-                                {
-                                    "ID": 3003020,
-                                    "HP": 436965,
-                                    "SPD": 190,
-                                    "Stance": 10
-                                }
-                            ]
-                        ]
-                    }
-                ]
-            },
-            {
-                "Floor": 10,
-                "ElemUpper": [
-                    "Wind"
-                ],
-                "ElemLower": [
-                    "Phys",
-                    "Elec"
-                ],
-                "TurnNum": 30,
-                "PerfectTurnNum": 10,
-                "Targets": [
-                    "取得胜利时，剩余 10 轮以上",
-                    "取得胜利时，剩余 20 轮以上",
-                    "无法战斗角色不超过 0 名"
-                ],
-                "HPSingle": 249871,
-                "HPMulti": 142860,
-                "Upper": [
-                    {
-                        "Level": 90,
-                        "HardLevelGroup": 3,
-                        "Monsters": [
-                            [
-                                {
-                                    "ID": 2022040,
-                                    "HP": 43128,
-                                    "SPD": 156,
-                                    "Stance": 3
-                                },
-                                {
-                                    "ID": 2023020,
-                                    "HP": 323457,
-                                    "SPD": 190,
-                                    "Stance": 12
-                                },
-                                {
-                                    "ID": 2022040,
-                                    "HP": 43128,
-                                    "SPD": 156,
-                                    "Stance": 3
-                                },
-                                {
-                                    "ID": 2022050,
-                                    "HP": 53910,
-                                    "SPD": 132,
-                                    "Stance": 3
-                                }
-                            ],
-                            [
-                                {
-                                    "ID": 8013010,
-                                    "HP": 296503,
-                                    "SPD": 132,
-                                    "Stance": 10
-                                },
-                                {
-                                    "ID": 2023020,
-                                    "HP": 323457,
-                                    "SPD": 190,
-                                    "Stance": 12
-                                }
-                            ]
-                        ]
-                    }
-                ],
-                "Lower": [
-                    {
-                        "Level": 90,
-                        "HardLevelGroup": 3,
-                        "Monsters": [
-                            [
-                                {
-                                    "ID": 2023030,
-                                    "HP": 296503,
-                                    "SPD": 158,
-                                    "Stance": 14
-                                },
-                                {
-                                    "ID": 2013020,
-                                    "HP": 323457,
-                                    "SPD": 158,
-                                    "Stance": 10
-                                },
-                                {
-                                    "ID": 2012010,
-                                    "HP": 40432,
-                                    "SPD": 132,
-                                    "Stance": 2
-                                }
-                            ],
-                            [
-                                {
-                                    "ID": 2023030,
-                                    "HP": 296503,
-                                    "SPD": 158,
-                                    "Stance": 14
-                                },
-                                {
-                                    "ID": 100402005,
-                                    "HP": 458231,
-                                    "SPD": 158,
-                                    "Stance": 12
-                                }
-                            ]
-                        ]
-                    }
-                ]
-            },
-            {
-                "Floor": 11,
-                "ElemUpper": [
-                    "Quantum"
-                ],
-                "ElemLower": [
-                    "Fire",
-                    "Elec",
-                    "Wind"
-                ],
-                "TurnNum": 30,
-                "PerfectTurnNum": 10,
-                "Targets": [
-                    "取得胜利时，剩余 10 轮以上",
-                    "取得胜利时，剩余 20 轮以上",
-                    "无法战斗角色不超过 0 名"
-                ],
-                "HPSingle": 337534,
-                "HPMulti": 209956,
-                "Upper": [
-                    {
-                        "Level": 92,
-                        "HardLevelGroup": 3,
-                        "EliteGroup": {
-                            "ID": 221,
-                            "HP": 0.975
-                        },
-                        "Monsters": [
-                            [
-                                {
-                                    "ID": 8003030,
-                                    "HP": 320767,
-                                    "SPD": 158,
-                                    "Stance": 10
-                                },
-                                {
-                                    "ID": 2013010,
-                                    "HP": 291606,
-                                    "SPD": 132,
-                                    "Stance": 10
-                                }
-                            ],
-                            [
-                                {
-                                    "ID": 100401004,
-                                    "HP": 583212,
-                                    "SPD": 158,
-                                    "Stance": 14
-                                },
-                                {
-                                    "ID": 8003030,
-                                    "HP": 320767,
-                                    "SPD": 158,
-                                    "Stance": 10
-                                }
-                            ]
-                        ]
-                    }
-                ],
-                "Lower": [
-                    {
-                        "Level": 92,
-                        "HardLevelGroup": 3,
-                        "EliteGroup": {
-                            "ID": 221,
-                            "HP": 0.975
-                        },
-                        "Monsters": [
-                            [
-                                {
-                                    "ID": 3003010,
-                                    "HP": 524891,
-                                    "SPD": 132,
-                                    "Stance": 16
-                                },
-                                {
-                                    "ID": 8003040,
-                                    "HP": 291606,
-                                    "SPD": 227,
-                                    "Stance": 10
-                                },
-                                {
-                                    "ID": 3002010,
-                                    "HP": 80192,
-                                    "SPD": 132,
-                                    "Stance": 3
-                                }
-                            ],
-                            [
-                                {
-                                    "ID": 101401009,
-                                    "HP": 670694,
-                                    "SPD": 158,
-                                    "Stance": 12
-                                },
-                                {
-                                    "ID": 8003040,
-                                    "HP": 291606,
-                                    "SPD": 227,
-                                    "Stance": 10
-                                }
-                            ]
-                        ]
-                    }
-                ]
-            },
-            {
-                "Floor": 12,
-                "ElemUpper": [
-                    "Wind",
-                    "Imaginary"
-                ],
-                "ElemLower": [
-                    "Elec"
-                ],
-                "TurnNum": 30,
-                "PerfectTurnNum": 10,
-                "Targets": [
-                    "取得胜利时，剩余 10 轮以上",
-                    "取得胜利时，剩余 20 轮以上",
-                    "无法战斗角色不超过 0 名"
-                ],
-                "HPSingle": 433842,
-                "HPMulti": 317880,
-                "Upper": [
-                    {
-                        "Level": 95,
-                        "HardLevelGroup": 3,
-                        "EliteGroup": {
-                            "ID": 222,
-                            "HP": 0.929
-                        },
-                        "Monsters": [
-                            [
-                                {
-                                    "ID": 8013010,
-                                    "HP": 356804,
-                                    "SPD": 132,
-                                    "Stance": 10
-                                },
-                                {
-                                    "ID": 2023010,
-                                    "HP": 389241,
-                                    "SPD": 158,
-                                    "Stance": 12
-                                }
-                            ],
-                            [
-                                {
-                                    "ID": 200402006,
-                                    "HP": 810919,
-                                    "SPD": 158,
-                                    "Stance": 16
-                                }
-                            ]
-                        ]
-                    }
-                ],
-                "Lower": [
-                    {
-                        "Level": 95,
-                        "HardLevelGroup": 3,
-                        "EliteGroup": {
-                            "ID": 222,
-                            "HP": 0.929
-                        },
-                        "Monsters": [
-                            [
-                                {
-                                    "ID": 1013020,
-                                    "HP": 356804,
-                                    "SPD": 190,
-                                    "Stance": 10
-                                },
-                                {
-                                    "ID": 2023030,
-                                    "HP": 356804,
-                                    "SPD": 158,
-                                    "Stance": 14
-                                },
-                                {
-                                    "ID": 3002010,
-                                    "HP": 89201,
-                                    "SPD": 132,
-                                    "Stance": 3
-                                }
-                            ],
-                            [
-                                {
-                                    "ID": 1013020,
-                                    "HP": 356804,
-                                    "SPD": 190,
-                                    "Stance": 10
-                                },
-                                {
-                                    "ID": 3024020,
-                                    "HP": 1621838,
-                                    "SPD": 158,
-                                    "Stance": 20
-                                }
-                            ]
-                        ]
-                    }
-                ]
-            }
-        ]
     }
 ]
 
 var _chaosschedule = [
     {
+        "_id": 1016,
+        "Name": "曲尽梦散( 2.3 )",
+        "Time": "2024/07/22 - 2024/09/02"
+    },
+    {
         "_id": 1015,
-        "Name": "弦外之声",
+        "Name": "弦外之声( 2.2 )",
         "Time": "2024/06/10 - 2024/07/22"
     },
     {
@@ -5202,7 +5273,8 @@ var _chaoshp = {
             "一晌荒宴",
             "白夜梦国记",
             "梦中之梦",
-            "弦外之声"
+            "弦外之声( 2.2 )",
+            "曲尽梦散( 2.3 )"
         ],
         "Single": [
             38428,
@@ -5225,7 +5297,8 @@ var _chaoshp = {
             74643,
             60841,
             63899,
-            61002
+            61002,
+            64945
         ],
         "Multi": [
             29508,
@@ -5248,7 +5321,8 @@ var _chaoshp = {
             48286,
             35410,
             38629,
-            37824
+            37824,
+            37019
         ],
         "Index": {
             "110": 0,
@@ -5271,7 +5345,8 @@ var _chaoshp = {
             "1012": 17,
             "1013": 18,
             "1014": 19,
-            "1015": 20
+            "1015": 20,
+            "1016": 21
         }
     },
     "2": {
@@ -5296,7 +5371,8 @@ var _chaoshp = {
             "一晌荒宴",
             "白夜梦国记",
             "梦中之梦",
-            "弦外之声"
+            "弦外之声( 2.2 )",
+            "曲尽梦散( 2.3 )"
         ],
         "Single": [
             44611,
@@ -5319,7 +5395,8 @@ var _chaoshp = {
             66077,
             87101,
             81757,
-            68904
+            68904,
+            68020
         ],
         "Multi": [
             33127,
@@ -5342,7 +5419,8 @@ var _chaoshp = {
             46819,
             60070,
             53886,
-            44169
+            44169,
+            40636
         ],
         "Index": {
             "110": 0,
@@ -5365,7 +5443,8 @@ var _chaoshp = {
             "1012": 17,
             "1013": 18,
             "1014": 19,
-            "1015": 20
+            "1015": 20,
+            "1016": 21
         }
     },
     "3": {
@@ -5390,7 +5469,8 @@ var _chaoshp = {
             "一晌荒宴",
             "白夜梦国记",
             "梦中之梦",
-            "弦外之声"
+            "弦外之声( 2.2 )",
+            "曲尽梦散( 2.3 )"
         ],
         "Single": [
             46495,
@@ -5413,7 +5493,8 @@ var _chaoshp = {
             85165,
             105773,
             108670,
-            104680
+            104680,
+            121898
         ],
         "Multi": [
             38674,
@@ -5436,7 +5517,8 @@ var _chaoshp = {
             52476,
             76528,
             89647,
-            77621
+            77621,
+            96207
         ],
         "Index": {
             "110": 0,
@@ -5459,7 +5541,8 @@ var _chaoshp = {
             "1012": 17,
             "1013": 18,
             "1014": 19,
-            "1015": 20
+            "1015": 20,
+            "1016": 21
         }
     },
     "4": {
@@ -5484,7 +5567,8 @@ var _chaoshp = {
             "一晌荒宴",
             "白夜梦国记",
             "梦中之梦",
-            "弦外之声"
+            "弦外之声( 2.2 )",
+            "曲尽梦散( 2.3 )"
         ],
         "Single": [
             53296,
@@ -5507,7 +5591,8 @@ var _chaoshp = {
             128559,
             112898,
             120543,
-            101861
+            101861,
+            102354
         ],
         "Multi": [
             42373,
@@ -5530,7 +5615,8 @@ var _chaoshp = {
             88789,
             69058,
             78923,
-            59193
+            59193,
+            69058
         ],
         "Index": {
             "110": 0,
@@ -5553,7 +5639,8 @@ var _chaoshp = {
             "1012": 17,
             "1013": 18,
             "1014": 19,
-            "1015": 20
+            "1015": 20,
+            "1016": 21
         }
     },
     "5": {
@@ -5578,7 +5665,8 @@ var _chaoshp = {
             "一晌荒宴",
             "白夜梦国记",
             "梦中之梦",
-            "弦外之声"
+            "弦外之声( 2.2 )",
+            "曲尽梦散( 2.3 )"
         ],
         "Single": [
             57930,
@@ -5601,7 +5689,8 @@ var _chaoshp = {
             133050,
             169199,
             160179,
-            187237
+            187237,
+            140337
         ],
         "Multi": [
             45791,
@@ -5624,7 +5713,8 @@ var _chaoshp = {
             79368,
             128432,
             119774,
-            134204
+            134204,
+            98128
         ],
         "Index": {
             "110": 0,
@@ -5647,7 +5737,8 @@ var _chaoshp = {
             "1012": 17,
             "1013": 18,
             "1014": 19,
-            "1015": 20
+            "1015": 20,
+            "1016": 21
         }
     },
     "6": {
@@ -5672,7 +5763,8 @@ var _chaoshp = {
             "一晌荒宴",
             "白夜梦国记",
             "梦中之梦",
-            "弦外之声"
+            "弦外之声( 2.2 )",
+            "曲尽梦散( 2.3 )"
         ],
         "Single": [
             67879,
@@ -5695,7 +5787,8 @@ var _chaoshp = {
             146821,
             119673,
             125688,
-            119990
+            119990,
+            127746
         ],
         "Multi": [
             49468,
@@ -5718,7 +5811,8 @@ var _chaoshp = {
             94979,
             69651,
             75983,
-            74400
+            74400,
+            72817
         ],
         "Index": {
             "110": 0,
@@ -5741,7 +5835,8 @@ var _chaoshp = {
             "1012": 17,
             "1013": 18,
             "1014": 19,
-            "1015": 20
+            "1015": 20,
+            "1016": 21
         }
     },
     "7": {
@@ -5766,7 +5861,8 @@ var _chaoshp = {
             "一晌荒宴",
             "白夜梦国记",
             "梦中之梦",
-            "弦外之声"
+            "弦外之声( 2.2 )",
+            "曲尽梦散( 2.3 )"
         ],
         "Single": [
             79496,
@@ -5789,7 +5885,8 @@ var _chaoshp = {
             131970,
             173960,
             163286,
-            137615
+            137615,
+            135851
         ],
         "Multi": [
             47787,
@@ -5812,7 +5909,8 @@ var _chaoshp = {
             93508,
             119972,
             107622,
-            88215
+            88215,
+            81158
         ],
         "Index": {
             "110": 0,
@@ -5835,7 +5933,8 @@ var _chaoshp = {
             "1012": 17,
             "1013": 18,
             "1014": 19,
-            "1015": 20
+            "1015": 20,
+            "1016": 21
         }
     },
     "8": {
@@ -5860,7 +5959,8 @@ var _chaoshp = {
             "一晌荒宴",
             "白夜梦国记",
             "梦中之梦",
-            "弦外之声"
+            "弦外之声( 2.2 )",
+            "曲尽梦散( 2.3 )"
         ],
         "Single": [
             85135,
@@ -5883,7 +5983,8 @@ var _chaoshp = {
             161387,
             200438,
             205928,
-            198367
+            198367,
+            230996
         ],
         "Multi": [
             50665,
@@ -5906,7 +6007,8 @@ var _chaoshp = {
             99442,
             145020,
             169881,
-            147092
+            147092,
+            182311
         ],
         "Index": {
             "110": 0,
@@ -5929,7 +6031,8 @@ var _chaoshp = {
             "1012": 17,
             "1013": 18,
             "1014": 19,
-            "1015": 20
+            "1015": 20,
+            "1016": 21
         }
     },
     "9": {
@@ -5954,7 +6057,8 @@ var _chaoshp = {
             "一晌荒宴",
             "白夜梦国记",
             "梦中之梦",
-            "弦外之声"
+            "弦外之声( 2.2 )",
+            "曲尽梦散( 2.3 )"
         ],
         "Single": [
             87652,
@@ -5977,7 +6081,8 @@ var _chaoshp = {
             253076,
             203068,
             237297,
-            200519
+            200519,
+            201490
         ],
         "Multi": [
             54883,
@@ -6000,7 +6105,8 @@ var _chaoshp = {
             174786,
             126234,
             155366,
-            116524
+            116524,
+            135945
         ],
         "Index": {
             "110": 0,
@@ -6023,7 +6129,8 @@ var _chaoshp = {
             "1012": 17,
             "1013": 18,
             "1014": 19,
-            "1015": 20
+            "1015": 20,
+            "1016": 21
         }
     },
     "10": {
@@ -6048,7 +6155,8 @@ var _chaoshp = {
             "一晌荒宴",
             "白夜梦国记",
             "梦中之梦",
-            "弦外之声"
+            "弦外之声( 2.2 )",
+            "曲尽梦散( 2.3 )"
         ],
         "Single": [
             83041,
@@ -6071,7 +6179,8 @@ var _chaoshp = {
             249871,
             378041,
             312676,
-            349738
+            349738,
+            262135
         ],
         "Multi": [
             55104,
@@ -6094,7 +6203,8 @@ var _chaoshp = {
             142860,
             261461,
             237202,
-            250680
+            250680,
+            183293
         ],
         "Index": {
             "110": 0,
@@ -6117,7 +6227,8 @@ var _chaoshp = {
             "1012": 17,
             "1013": 18,
             "1014": 19,
-            "1015": 20
+            "1015": 20,
+            "1016": 21
         }
     },
     "11": {
@@ -6128,7 +6239,8 @@ var _chaoshp = {
             "一晌荒宴",
             "白夜梦国记",
             "梦中之梦",
-            "弦外之声"
+            "弦外之声( 2.2 )",
+            "曲尽梦散( 2.3 )"
         ],
         "Single": [
             279942,
@@ -6137,7 +6249,8 @@ var _chaoshp = {
             337534,
             367648,
             355311,
-            442493
+            442493,
+            481314
         ],
         "Multi": [
             180796,
@@ -6146,7 +6259,8 @@ var _chaoshp = {
             209956,
             233584,
             256613,
-            263193
+            263193,
+            207265
         ],
         "Index": {
             "1009": 0,
@@ -6155,7 +6269,8 @@ var _chaoshp = {
             "1012": 3,
             "1013": 4,
             "1014": 5,
-            "1015": 6
+            "1015": 6,
+            "1016": 7
         }
     },
     "12": {
@@ -6166,7 +6281,8 @@ var _chaoshp = {
             "一晌荒宴",
             "白夜梦国记",
             "梦中之梦",
-            "弦外之声"
+            "弦外之声( 2.2 )",
+            "曲尽梦散( 2.3 )"
         ],
         "Single": [
             363292,
@@ -6175,7 +6291,8 @@ var _chaoshp = {
             433842,
             565636,
             540496,
-            611305
+            611305,
+            456698
         ],
         "Multi": [
             256250,
@@ -6184,7 +6301,8 @@ var _chaoshp = {
             317880,
             410610,
             318432,
-            318432
+            318432,
+            305862
         ],
         "Index": {
             "1009": 0,
@@ -6193,35 +6311,37 @@ var _chaoshp = {
             "1012": 3,
             "1013": 4,
             "1014": 5,
-            "1015": 6
+            "1015": 6,
+            "1016": 7
         }
     }
 }
 
 var _chaosdict = {
-    "1015": 0,
-    "1014": 1,
-    "1013": 2,
-    "1012": 3,
-    "1011": 4,
-    "1010": 5,
-    "1009": 6,
-    "1008": 7,
-    "1007": 8,
-    "1006": 9,
-    "1005": 10,
-    "1004": 11,
-    "1003": 12,
-    "1002": 13,
-    "1001": 14,
-    "115": 15,
-    "114": 16,
-    "113": 17,
-    "112": 18,
-    "111": 19,
-    "110": 20,
-    "100": 21,
-    "900": 22
+    "1016": 0,
+    "1015": 1,
+    "1014": 2,
+    "1013": 3,
+    "1012": 4,
+    "1011": 5,
+    "1010": 6,
+    "1009": 7,
+    "1008": 8,
+    "1007": 9,
+    "1006": 10,
+    "1005": 11,
+    "1004": 12,
+    "1003": 13,
+    "1002": 14,
+    "1001": 15,
+    "115": 16,
+    "114": 17,
+    "113": 18,
+    "112": 19,
+    "111": 20,
+    "110": 21,
+    "100": 22,
+    "900": 23
 }
 
 var _monster = {
@@ -7291,5 +7411,16 @@ var _monster = {
         ],
         "3": 1,
         "4": "「身陷樊笼的往昔」"
+    },
+    "200401006": {
+        "1": "monsterfigure/Monster_2004010.png",
+        "2": [
+            "Phys",
+            "Wind",
+            "Imaginary"
+        ],
+        "3": 1,
+        "4": "「星核猎手」卡芙卡",
+        "5": 1.21429
     }
 }
