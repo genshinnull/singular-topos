@@ -17,9 +17,9 @@ var _chaos = [
                     "Imaginary"
                 ],
                 "Targets": [
-                    "",
-                    "",
-                    ""
+                    "Gain 4000 points",
+                    "Gain 5200 points",
+                    "Gain 6400 points"
                 ],
                 "HPSingle": 349363,
                 "HPMulti": 312588,
@@ -116,9 +116,9 @@ var _chaos = [
                     "Imaginary"
                 ],
                 "Targets": [
-                    "",
-                    "",
-                    ""
+                    "Gain 4000 points",
+                    "Gain 5200 points",
+                    "Gain 6400 points"
                 ],
                 "HPSingle": 755290,
                 "HPMulti": 675786,
@@ -214,9 +214,9 @@ var _chaos = [
                     "Imaginary"
                 ],
                 "Targets": [
-                    "",
-                    "",
-                    ""
+                    "Gain 4000 points",
+                    "Gain 5200 points",
+                    "Gain 6400 points"
                 ],
                 "HPSingle": 4511487,
                 "HPMulti": 4036594,
@@ -315,9 +315,9 @@ var _chaos = [
                     "Imaginary"
                 ],
                 "Targets": [
-                    "",
-                    "",
-                    ""
+                    "Gain 4000 points",
+                    "Gain 5200 points",
+                    "Gain 6400 points"
                 ],
                 "HPSingle": 6269353,
                 "HPMulti": 5609421,
@@ -484,7 +484,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 2,
-        "4": "Annihilator of Desolation Mistral"
+        "4": "无望冽风的幻灭者"
     },
     "100402601": {
         "1": "monsterfigure/Monster_1004020.png",
@@ -494,7 +494,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Gepard"
+        "4": "杰帕德"
     },
     "302401301": {
         "1": "monsterfigure/Monster_3024010.png",
@@ -505,7 +505,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 2,
-        "4": "Silver Knight of Virtuous Gallantry"
+        "4": "芒寒色正的银骑士"
     },
     "100401402": {
         "1": "monsterfigure/Monster_1004010.png",
@@ -516,7 +516,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 2,
-        "4": "Annihilator of Desolation Mistral"
+        "4": "无望冽风的幻灭者"
     },
     "100402602": {
         "1": "monsterfigure/Monster_1004020.png",
@@ -526,7 +526,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Gepard"
+        "4": "杰帕德"
     },
     "302401302": {
         "1": "monsterfigure/Monster_3024010.png",
@@ -537,7 +537,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 2,
-        "4": "Silver Knight of Virtuous Gallantry"
+        "4": "芒寒色正的银骑士"
     },
     "100401403": {
         "1": "monsterfigure/Monster_1004010.png",
@@ -548,7 +548,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 2,
-        "4": "Annihilator of Desolation Mistral"
+        "4": "无望冽风的幻灭者"
     },
     "100402603": {
         "1": "monsterfigure/Monster_1004020.png",
@@ -558,7 +558,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Gepard"
+        "4": "杰帕德"
     },
     "302401303": {
         "1": "monsterfigure/Monster_3024010.png",
@@ -569,7 +569,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 2,
-        "4": "Silver Knight of Virtuous Gallantry"
+        "4": "芒寒色正的银骑士"
     },
     "100401404": {
         "1": "monsterfigure/Monster_1004010.png",
@@ -580,7 +580,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 2,
-        "4": "Annihilator of Desolation Mistral"
+        "4": "无望冽风的幻灭者"
     },
     "100402604": {
         "1": "monsterfigure/Monster_1004020.png",
@@ -590,7 +590,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Gepard"
+        "4": "杰帕德"
     },
     "302401304": {
         "1": "monsterfigure/Monster_3024010.png",
@@ -601,6 +601,6 @@ var _monster = {
             "Imaginary"
         ],
         "3": 2,
-        "4": "Silver Knight of Virtuous Gallantry"
+        "4": "芒寒色正的银骑士"
     }
 }

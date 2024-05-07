@@ -3,7 +3,7 @@
 var _fiction = [
     {
         "_id": 2007,
-        "Name": "Out of Thin Air (2.3)",
+        "Name": "Out of Thin Air ( 2.3 )",
         "Blessing": {
             "Name": "Whimsicality",
             "Desc": "After an ally attacks an enemy with a follow-up attack, charges the Whimsicality based on the number of targets attacked. When charged to <color style='color:#f29e38;'> 10.0 </color> points, deals a set amount of DMG to random enemies <color style='color:#f29e38;'> 10.0 </color> time(s)."
@@ -34,9 +34,9 @@ var _fiction = [
                     "Ice"
                 ],
                 "Targets": [
-                    "",
-                    "",
-                    ""
+                    "Gain 40000 points",
+                    "Gain 50000 points",
+                    "Gain 60000 points"
                 ],
                 "T": 5,
                 "Upper": [
@@ -102,7 +102,7 @@ var _fiction = [
                                     {
                                         "ID": 300205003,
                                         "Num": 2,
-                                        "Score": 500,
+                                        "Score": 2000,
                                         "HP": 21931,
                                         "SPD": 144,
                                         "Stance": 3
@@ -208,7 +208,7 @@ var _fiction = [
                                     {
                                         "ID": 300205003,
                                         "Num": 2,
-                                        "Score": 500,
+                                        "Score": 2000,
                                         "HP": 21931,
                                         "SPD": 144,
                                         "Stance": 3
@@ -263,9 +263,9 @@ var _fiction = [
                     "Fire"
                 ],
                 "Targets": [
-                    "",
-                    "",
-                    ""
+                    "Gain 40000 points",
+                    "Gain 50000 points",
+                    "Gain 60000 points"
                 ],
                 "T": 5,
                 "Upper": [
@@ -331,7 +331,7 @@ var _fiction = [
                                     {
                                         "ID": 300205003,
                                         "Num": 2,
-                                        "Score": 500,
+                                        "Score": 2000,
                                         "HP": 43272,
                                         "SPD": 144,
                                         "Stance": 3
@@ -437,7 +437,7 @@ var _fiction = [
                                     {
                                         "ID": 300205003,
                                         "Num": 2,
-                                        "Score": 500,
+                                        "Score": 2000,
                                         "HP": 43272,
                                         "SPD": 144,
                                         "Stance": 3
@@ -492,9 +492,9 @@ var _fiction = [
                     "Ice"
                 ],
                 "Targets": [
-                    "",
-                    "",
-                    ""
+                    "Gain 40000 points",
+                    "Gain 50000 points",
+                    "Gain 60000 points"
                 ],
                 "T": 4,
                 "Upper": [
@@ -560,7 +560,7 @@ var _fiction = [
                                     {
                                         "ID": 300205003,
                                         "Num": 2,
-                                        "Score": 500,
+                                        "Score": 2000,
                                         "HP": 71186,
                                         "SPD": 158,
                                         "Stance": 3
@@ -666,7 +666,7 @@ var _fiction = [
                                     {
                                         "ID": 300205003,
                                         "Num": 2,
-                                        "Score": 500,
+                                        "Score": 2000,
                                         "HP": 71186,
                                         "SPD": 158,
                                         "Stance": 3
@@ -721,9 +721,9 @@ var _fiction = [
                     "Quantum"
                 ],
                 "Targets": [
-                    "",
-                    "",
-                    ""
+                    "Gain 40000 points",
+                    "Gain 50000 points",
+                    "Gain 60000 points"
                 ],
                 "T": 4,
                 "Upper": [
@@ -789,7 +789,7 @@ var _fiction = [
                                     {
                                         "ID": 300205003,
                                         "Num": 2,
-                                        "Score": 500,
+                                        "Score": 2000,
                                         "HP": 110304,
                                         "SPD": 173,
                                         "Stance": 3
@@ -895,7 +895,7 @@ var _fiction = [
                                     {
                                         "ID": 300205003,
                                         "Num": 2,
-                                        "Score": 500,
+                                        "Score": 2000,
                                         "HP": 110304,
                                         "SPD": 173,
                                         "Stance": 3
@@ -951,7 +951,7 @@ var _fiction = [
     },
     {
         "_id": 2006,
-        "Name": "Lexical Enigma (2.2)",
+        "Name": "Lexical Enigma ( 2.2 )",
         "Blessing": {
             "Name": "Sharp Words, Blunt Knife",
             "Desc": "Increases DoT taken by enemy targets by <color style='color:#f29e38;'> 50.0% </color>. Enemy targets that receive DoT have their DMG dealt reduced by <color style='color:#f29e38;'> 35.0% </color>. After they are attacked, their action is Advanced Forward by <color style='color:#f29e38;'> 35.0% </color>."
@@ -982,9 +982,9 @@ var _fiction = [
                     "Wind"
                 ],
                 "Targets": [
-                    "",
-                    "",
-                    ""
+                    "Gain 40000 points",
+                    "Gain 50000 points",
+                    "Gain 60000 points"
                 ],
                 "T": 5,
                 "Upper": [
@@ -1211,9 +1211,9 @@ var _fiction = [
                     "Wind"
                 ],
                 "Targets": [
-                    "",
-                    "",
-                    ""
+                    "Gain 40000 points",
+                    "Gain 50000 points",
+                    "Gain 60000 points"
                 ],
                 "T": 5,
                 "Upper": [
@@ -1440,9 +1440,9 @@ var _fiction = [
                     "Wind"
                 ],
                 "Targets": [
-                    "",
-                    "",
-                    ""
+                    "Gain 40000 points",
+                    "Gain 50000 points",
+                    "Gain 60000 points"
                 ],
                 "T": 4,
                 "Upper": [
@@ -1669,9 +1669,9 @@ var _fiction = [
                     "Wind"
                 ],
                 "Targets": [
-                    "",
-                    "",
-                    ""
+                    "Gain 40000 points",
+                    "Gain 50000 points",
+                    "Gain 60000 points"
                 ],
                 "T": 4,
                 "Upper": [
@@ -1922,9 +1922,9 @@ var _fiction = [
                     "Imaginary"
                 ],
                 "Targets": [
-                    "",
-                    "",
-                    ""
+                    "Gain 40000 points",
+                    "Gain 50000 points",
+                    "Gain 60000 points"
                 ],
                 "T": 5,
                 "Upper": [
@@ -2151,9 +2151,9 @@ var _fiction = [
                     "Imaginary"
                 ],
                 "Targets": [
-                    "",
-                    "",
-                    ""
+                    "Gain 40000 points",
+                    "Gain 50000 points",
+                    "Gain 60000 points"
                 ],
                 "T": 5,
                 "Upper": [
@@ -2380,9 +2380,9 @@ var _fiction = [
                     "Wind"
                 ],
                 "Targets": [
-                    "",
-                    "",
-                    ""
+                    "Gain 40000 points",
+                    "Gain 50000 points",
+                    "Gain 60000 points"
                 ],
                 "T": 4,
                 "Upper": [
@@ -2609,9 +2609,9 @@ var _fiction = [
                     "Imaginary"
                 ],
                 "Targets": [
-                    "",
-                    "",
-                    ""
+                    "Gain 40000 points",
+                    "Gain 50000 points",
+                    "Gain 60000 points"
                 ],
                 "T": 4,
                 "Upper": [
@@ -2862,9 +2862,9 @@ var _fiction = [
                     "Elec"
                 ],
                 "Targets": [
-                    "",
-                    "",
-                    ""
+                    "Gain 40000 points",
+                    "Gain 50000 points",
+                    "Gain 60000 points"
                 ],
                 "T": 5,
                 "Upper": [
@@ -3091,9 +3091,9 @@ var _fiction = [
                     "Elec"
                 ],
                 "Targets": [
-                    "",
-                    "",
-                    ""
+                    "Gain 40000 points",
+                    "Gain 50000 points",
+                    "Gain 60000 points"
                 ],
                 "T": 5,
                 "Upper": [
@@ -3320,9 +3320,9 @@ var _fiction = [
                     "Imaginary"
                 ],
                 "Targets": [
-                    "",
-                    "",
-                    ""
+                    "Gain 40000 points",
+                    "Gain 50000 points",
+                    "Gain 60000 points"
                 ],
                 "T": 4,
                 "Upper": [
@@ -3549,9 +3549,9 @@ var _fiction = [
                     "Wind"
                 ],
                 "Targets": [
-                    "",
-                    "",
-                    ""
+                    "Gain 40000 points",
+                    "Gain 50000 points",
+                    "Gain 60000 points"
                 ],
                 "T": 4,
                 "Upper": [
@@ -3774,12 +3774,12 @@ var _fiction = [
 var _fictionschedule = [
     {
         "_id": 2007,
-        "Name": "Out of Thin Air (2.3)",
+        "Name": "Out of Thin Air ( 2.3 )",
         "Time": "2024/07/08 - 2024/08/19"
     },
     {
         "_id": 2006,
-        "Name": "Lexical Enigma (2.2)",
+        "Name": "Lexical Enigma ( 2.2 )",
         "Time": "2024/05/27 - 2024/07/08"
     },
     {
@@ -3817,8 +3817,8 @@ var _fictionhp = {
             "An Expression of Eloquence",
             "Deceitful Chaos",
             "Fictitious Wordsmithing",
-            "Lexical Enigma (2.2)",
-            "Out of Thin Air (2.3)"
+            "Lexical Enigma ( 2.2 )",
+            "Out of Thin Air ( 2.3 )"
         ],
         "HP": [
             1101866,
@@ -3846,8 +3846,8 @@ var _fictionhp = {
             "An Expression of Eloquence",
             "Deceitful Chaos",
             "Fictitious Wordsmithing",
-            "Lexical Enigma (2.2)",
-            "Out of Thin Air (2.3)"
+            "Lexical Enigma ( 2.2 )",
+            "Out of Thin Air ( 2.3 )"
         ],
         "HP": [
             2268004,
@@ -3875,8 +3875,8 @@ var _fictionhp = {
             "An Expression of Eloquence",
             "Deceitful Chaos",
             "Fictitious Wordsmithing",
-            "Lexical Enigma (2.2)",
-            "Out of Thin Air (2.3)"
+            "Lexical Enigma ( 2.2 )",
+            "Out of Thin Air ( 2.3 )"
         ],
         "HP": [
             4237281,
@@ -3904,8 +3904,8 @@ var _fictionhp = {
             "An Expression of Eloquence",
             "Deceitful Chaos",
             "Fictitious Wordsmithing",
-            "Lexical Enigma (2.2)",
-            "Out of Thin Air (2.3)"
+            "Lexical Enigma ( 2.2 )",
+            "Out of Thin Air ( 2.3 )"
         ],
         "HP": [
             6106970,
@@ -3947,7 +3947,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Automaton Beetle"
+        "4": "自動機兵・ジューク"
     },
     "1012021": {
         "1": "mostericon/Monster_1012020.png",
@@ -3956,7 +3956,7 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "Automaton Spider"
+        "4": "自動機兵・パウーク"
     },
     "1023010": {
         "1": "mostericon/Monster_1023010.png",
@@ -3966,7 +3966,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Searing Prowler"
+        "4": "灼焔徘徊者"
     },
     "8001050": {
         "1": "mostericon/Monster_8001050.png",
@@ -3975,7 +3975,7 @@ var _monster = {
             "Elec"
         ],
         "3": 1,
-        "4": "Windspawn"
+        "4": "風の造物"
     },
     "8012010": {
         "1": "mostericon/Monster_8012010.png",
@@ -3984,7 +3984,7 @@ var _monster = {
             "Elec"
         ],
         "3": 1,
-        "4": "Voidranger: Reaver"
+        "4": "ヴォイドレンジャー・略奪"
     },
     "8012020": {
         "1": "mostericon/Monster_8012020.png",
@@ -3993,7 +3993,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Voidranger: Distorter"
+        "4": "ヴォイドレンジャー・改ざん"
     },
     "800205005": {
         "1": "mostericon/Monster_8002050.png",
@@ -4002,7 +4002,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Sequence Trotter"
+        "4": "序列プーマン"
     },
     "2022110": {
         "1": "mostericon/Monster_2022110.png",
@@ -4012,7 +4012,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 1,
-        "4": "Mara-Struck Warden"
+        "4": "魔陰武弁"
     },
     "2022060": {
         "1": "mostericon/Monster_2022060.png",
@@ -4022,7 +4022,7 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "Disciples of Sanctus Medicus: Ballistarius"
+        "4": "薬王秘伝・器元士"
     },
     "2023020": {
         "1": "mostericon/Monster_2023020.png",
@@ -4032,7 +4032,7 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "Abundance Sprite: Malefic Ape"
+        "4": "豊穣の霊獣・長右"
     },
     "2022040": {
         "1": "mostericon/Monster_2022040.png",
@@ -4042,7 +4042,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 1,
-        "4": "Abundance Sprite: Golden Hound"
+        "4": "豊穣の霊獣・婁金"
     },
     "2002030": {
         "1": "mostericon/Monster_2002030.png",
@@ -4052,7 +4052,7 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "Wraith Warden"
+        "4": "幽府武弁"
     },
     "2002010": {
         "1": "mostericon/Monster_2002010.png",
@@ -4062,7 +4062,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Cloud Knights Patroller"
+        "4": "雲騎軍・見廻兵士"
     },
     "800205006": {
         "1": "mostericon/Monster_8002050.png",
@@ -4071,7 +4071,7 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "Sequence Trotter"
+        "4": "序列プーマン"
     },
     "2011010": {
         "1": "mostericon/Monster_2011010.png",
@@ -4080,7 +4080,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Entranced Ingenium: Obedient Dracolion"
+        "4": "入魔機巧・統率狻猊"
     },
     "8002010": {
         "1": "mostericon/Monster_8002010.png",
@@ -4090,7 +4090,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 1,
-        "4": "Imaginary Weaver"
+        "4": "虚数の葉を織る者"
     },
     "1022010": {
         "1": "mostericon/Monster_9002400.png",
@@ -4100,7 +4100,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 1,
-        "4": "Everwinter Shadewalker"
+        "4": "永冬の災影"
     },
     "8003020": {
         "1": "mostericon/Monster_8003020.png",
@@ -4110,7 +4110,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 1,
-        "4": "Blaze Out of Space"
+        "4": "宇宙からの炎"
     },
     "8001040": {
         "1": "mostericon/Monster_8001040.png",
@@ -4119,7 +4119,7 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "Thunderspawn"
+        "4": "雷の造物"
     },
     "2022010": {
         "1": "mostericon/Monster_2022010.png",
@@ -4129,7 +4129,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 1,
-        "4": "Mara-Struck Soldier"
+        "4": "魔陰の身・兵卒"
     },
     "800205003": {
         "1": "mostericon/Monster_8002050.png",
@@ -4138,7 +4138,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 1,
-        "4": "Sequence Trotter"
+        "4": "序列プーマン"
     },
     "2012010": {
         "1": "mostericon/Monster_2012010.png",
@@ -4148,7 +4148,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Entranced Ingenium: Illumination Dragonfish"
+        "4": "入魔機巧・灯火龍魚"
     },
     "1002020": {
         "1": "mostericon/Monster_1002020.png",
@@ -4158,7 +4158,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Vagrant"
+        "4": "流浪者"
     },
     "8032020": {
         "1": "mostericon/Monster_8032020.png",
@@ -4168,7 +4168,7 @@ var _monster = {
             "Ice"
         ],
         "3": 1,
-        "4": "Grunt: Security Personnel"
+        "4": "平社員・警備"
     },
     "8003050": {
         "1": "mostericon/Monster_8003050.png",
@@ -4178,7 +4178,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Stormbringer"
+        "4": "ストーム"
     },
     "8001020": {
         "1": "mostericon/Monster_9001030.png",
@@ -4187,7 +4187,7 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "Frostspawn"
+        "4": "霜の造物"
     },
     "8032010": {
         "1": "mostericon/Monster_8032010.png",
@@ -4196,7 +4196,7 @@ var _monster = {
             "Ice"
         ],
         "3": 1,
-        "4": "Grunt: Field Personnel"
+        "4": "平社員・外勤"
     },
     "800205004": {
         "1": "mostericon/Monster_8002050.png",
@@ -4205,7 +4205,7 @@ var _monster = {
             "Ice"
         ],
         "3": 1,
-        "4": "Sequence Trotter"
+        "4": "序列プーマン"
     },
     "2023030": {
         "1": "mostericon/Monster_2023030.png",
@@ -4215,7 +4215,7 @@ var _monster = {
             "Elec"
         ],
         "3": 1,
-        "4": "The Ascended"
+        "4": "承露天人"
     },
     "800205007": {
         "1": "mostericon/Monster_8002050.png",
@@ -4224,7 +4224,7 @@ var _monster = {
             "Elec"
         ],
         "3": 1,
-        "4": "Sequence Trotter"
+        "4": "序列プーマン"
     },
     "8001010": {
         "1": "mostericon/Monster_9001020.png",
@@ -4233,7 +4233,7 @@ var _monster = {
             "Ice"
         ],
         "3": 1,
-        "4": "Flamespawn"
+        "4": "炎の造物"
     },
     "803301001": {
         "1": "mostericon/Monster_8033010.png",
@@ -4243,7 +4243,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Senior Staff: Team Leader"
+        "4": "ベテラン社員・チームリーダー"
     },
     "8012030": {
         "1": "mostericon/Monster_8012030.png",
@@ -4253,7 +4253,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 1,
-        "4": "Voidranger: Eliminator"
+        "4": "ヴォイドレンジャー・抹消"
     },
     "800205008": {
         "1": "mostericon/Monster_8002050.png",
@@ -4262,7 +4262,7 @@ var _monster = {
             "Ice"
         ],
         "3": 1,
-        "4": "Sequence Trotter"
+        "4": "序列プーマン"
     },
     "8011010": {
         "1": "mostericon/Monster_8011010.png",
@@ -4271,7 +4271,7 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "Baryon"
+        "4": "バリオン"
     },
     "1002050": {
         "1": "mostericon/Monster_1001020.png",
@@ -4280,7 +4280,7 @@ var _monster = {
             "Ice"
         ],
         "3": 1,
-        "4": "Silvermane Gunner"
+        "4": "シルバーメイン・狙撃手"
     },
     "1002030": {
         "1": "mostericon/Monster_1002030.png",
@@ -4290,7 +4290,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Silvermane Cannoneer"
+        "4": "シルバーメイン・砲兵"
     },
     "100301016": {
         "1": "mostericon/Monster_1003010.png",
@@ -4300,7 +4300,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 1,
-        "4": "Silvermane Lieutenant"
+        "4": "シルバーメイン・尉官"
     },
     "1012010": {
         "1": "mostericon/Monster_1012010.png",
@@ -4309,7 +4309,7 @@ var _monster = {
             "Elec"
         ],
         "3": 1,
-        "4": "Automaton Hound"
+        "4": "自動機兵・サバーカ"
     },
     "1022020": {
         "1": "mostericon/Monster_9002410.png",
@@ -4319,7 +4319,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Incineration Shadewalker"
+        "4": "焚火の災影"
     },
     "800205009": {
         "1": "mostericon/Monster_8002050.png",
@@ -4328,7 +4328,7 @@ var _monster = {
             "Ice"
         ],
         "3": 1,
-        "4": "Sequence Trotter"
+        "4": "序列プーマン"
     },
     "100402004": {
         "1": "mostericon/Monster_1003020.png",
@@ -4338,7 +4338,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Gepard"
+        "4": "ジェパード"
     },
     "101301018": {
         "1": "mostericon/Monster_1013010.png",
@@ -4348,7 +4348,7 @@ var _monster = {
             "Elec"
         ],
         "3": 1,
-        "4": "Automaton Grizzly"
+        "4": "自動機兵・グリズリー"
     },
     "800205010": {
         "1": "mostericon/Monster_8002050.png",
@@ -4357,7 +4357,7 @@ var _monster = {
             "Elec"
         ],
         "3": 1,
-        "4": "Sequence Trotter"
+        "4": "序列プーマン"
     },
     "101401008": {
         "1": "mostericon/Monster_1004020.png",
@@ -4367,7 +4367,7 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "Svarog"
+        "4": "スヴァローグ"
     },
     "202204004": {
         "1": "mostericon/Monster_2022040.png",
@@ -4377,7 +4377,7 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "Abundance Sprite: Golden Hound"
+        "4": "豊穣の霊獣・婁金"
     },
     "800205012": {
         "1": "mostericon/Monster_8002050.png",
@@ -4386,7 +4386,7 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "Sequence Trotter"
+        "4": "序列プーマン"
     },
     "2011020": {
         "1": "mostericon/Monster_2011020.png",
@@ -4395,7 +4395,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 1,
-        "4": "Entranced Ingenium: Golden Cloud Toad"
+        "4": "入魔機巧・黒雲金ガマ"
     },
     "800205013": {
         "1": "mostericon/Monster_8002050.png",
@@ -4404,7 +4404,7 @@ var _monster = {
             "Elec"
         ],
         "3": 1,
-        "4": "Sequence Trotter"
+        "4": "序列プーマン"
     },
     "8003040": {
         "1": "mostericon/Monster_8003040.png",
@@ -4414,7 +4414,7 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "Decaying Shadow"
+        "4": "蚕食者の影"
     },
     "800205014": {
         "1": "mostericon/Monster_8002050.png",
@@ -4423,7 +4423,7 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "Sequence Trotter"
+        "4": "序列プーマン"
     },
     "8003010": {
         "1": "mostericon/Monster_8003010.png",
@@ -4433,7 +4433,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 1,
-        "4": "Ice Out of Space"
+        "4": "宇宙からの氷"
     },
     "800205015": {
         "1": "mostericon/Monster_8002050.png",
@@ -4442,7 +4442,7 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "Sequence Trotter"
+        "4": "序列プーマン"
     },
     "8011020": {
         "1": "mostericon/Monster_8011020.png",
@@ -4451,7 +4451,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 1,
-        "4": "Antibaryon"
+        "4": "反バリオン"
     },
     "8003030": {
         "1": "mostericon/Monster_8003030.png",
@@ -4461,7 +4461,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 1,
-        "4": "Guardian Shadow"
+        "4": "守護者の影"
     },
     "800205016": {
         "1": "mostericon/Monster_8002050.png",
@@ -4470,7 +4470,7 @@ var _monster = {
             "Elec"
         ],
         "3": 1,
-        "4": "Sequence Trotter"
+        "4": "序列プーマン"
     },
     "2013020": {
         "1": "mostericon/Monster_2013020.png",
@@ -4480,7 +4480,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Aurumaton Spectral Envoy"
+        "4": "金人・勾魂"
     },
     "800205017": {
         "1": "mostericon/Monster_8002050.png",
@@ -4489,7 +4489,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Sequence Trotter"
+        "4": "序列プーマン"
     },
     "1002040": {
         "1": "mostericon/Monster_1001010.png",
@@ -4498,7 +4498,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 1,
-        "4": "Silvermane Soldier"
+        "4": "シルバーメイン・近衛"
     },
     "800205018": {
         "1": "mostericon/Monster_8002050.png",
@@ -4507,7 +4507,7 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "Sequence Trotter"
+        "4": "序列プーマン"
     },
     "200402005": {
         "1": "mostericon/Monster_2004020.png",
@@ -4517,7 +4517,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Cloud Knight Lieutenant: Yanqing"
+        "4": "雲騎驍衛・彦卿"
     },
     "800205019": {
         "1": "mostericon/Monster_8002050.png",
@@ -4526,7 +4526,7 @@ var _monster = {
             "Ice"
         ],
         "3": 1,
-        "4": "Sequence Trotter"
+        "4": "序列プーマン"
     },
     "3021020": {
         "1": "mostericon/Monster_3021020.png",
@@ -4535,7 +4535,7 @@ var _monster = {
             "Ice"
         ],
         "3": 1,
-        "4": "\"The Honored\""
+        "4": "「叙勲」"
     },
     "3021030": {
         "1": "mostericon/Monster_3021030.png",
@@ -4544,7 +4544,7 @@ var _monster = {
             "Fire"
         ],
         "3": 1,
-        "4": "\"Speartip\""
+        "4": "「槍先」"
     },
     "3024012": {
         "1": "mostericon/Monster_3024010.png",
@@ -4554,7 +4554,7 @@ var _monster = {
             "Ice"
         ],
         "3": 1,
-        "4": "Argenti"
+        "4": "アルジェンティ"
     },
     "3021040": {
         "1": "mostericon/Monster_3021040.png",
@@ -4563,7 +4563,7 @@ var _monster = {
             "Elec"
         ],
         "3": 1,
-        "4": "\"The Shield\""
+        "4": "「盾」"
     },
     "800205020": {
         "1": "mostericon/Monster_8002050.png",
@@ -4572,7 +4572,7 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "Sequence Trotter"
+        "4": "序列プーマン"
     },
     "3002030": {
         "1": "mostericon/Monster_3002030.png",
@@ -4582,7 +4582,7 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "Dreamjolt Troupe's Bubble Hound"
+        "4": "ナイトメア劇団・ソーダドッグ"
     },
     "3001010": {
         "1": "mostericon/Monster_3001010.png",
@@ -4591,7 +4591,7 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "Dreamjolt Troupe's Spring Loader"
+        "4": "ナイトメア劇団・スプリングディーラー"
     },
     "800205021": {
         "1": "mostericon/Monster_8002050.png",
@@ -4600,7 +4600,7 @@ var _monster = {
             "Elec"
         ],
         "3": 1,
-        "4": "Sequence Trotter"
+        "4": "序列プーマン"
     },
     "3001020": {
         "1": "mostericon/Monster_3001020.png",
@@ -4609,7 +4609,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Dreamjolt Troupe's Birdskull"
+        "4": "ナイトメア劇団・踊る仮面の鳥"
     },
     "800205022": {
         "1": "mostericon/Monster_8002050.png",
@@ -4618,7 +4618,7 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "Sequence Trotter"
+        "4": "序列プーマン"
     },
     "8001030": {
         "1": "mostericon/Monster_8001030.png",
@@ -4627,7 +4627,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 1,
-        "4": "Mask of No Thought"
+        "4": "無想仮面"
     },
     "3012020": {
         "1": "mostericon/Monster_3012020.png",
@@ -4637,7 +4637,7 @@ var _monster = {
             "Elec"
         ],
         "3": 1,
-        "4": "Memory Zone Meme \"Heartbreaker\""
+        "4": "記憶域ミーム「砕け散った心」"
     },
     "3002010": {
         "1": "mostericon/Monster_3002010.png",
@@ -4647,7 +4647,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Dreamjolt Troupe's Mr. Domescreen"
+        "4": "ナイトメア劇団・Mr.円幕"
     },
     "800205023": {
         "1": "mostericon/Monster_8002050.png",
@@ -4656,7 +4656,7 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "Sequence Trotter"
+        "4": "序列プーマン"
     },
     "3011010": {
         "1": "mostericon/Monster_3011010.png",
@@ -4665,7 +4665,7 @@ var _monster = {
             "Elec"
         ],
         "3": 1,
-        "4": "Memory Zone Meme \"Allseer\""
+        "4": "記憶域ミーム「遍在する視線」"
     },
     "300302001": {
         "1": "mostericon/Monster_3003020.png",
@@ -4675,7 +4675,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Dreamjolt Troupe's Sweet Gorilla"
+        "4": "ナイトメア劇団・スウィート・ゴリラ"
     },
     "800205024": {
         "1": "mostericon/Monster_8002050.png",
@@ -4684,7 +4684,7 @@ var _monster = {
             "Elec"
         ],
         "3": 1,
-        "4": "Sequence Trotter"
+        "4": "序列プーマン"
     },
     "3003010": {
         "1": "mostericon/Monster_3003010.png",
@@ -4694,7 +4694,7 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "Dreamjolt Troupe's Beyond Overcooked"
+        "4": "ナイトメア劇団・エクセスウェルダン"
     },
     "800205025": {
         "1": "mostericon/Monster_8002050.png",
@@ -4703,7 +4703,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Sequence Trotter"
+        "4": "序列プーマン"
     },
     "800205026": {
         "1": "mostericon/Monster_8002050.png",
@@ -4712,7 +4712,7 @@ var _monster = {
             "Ice"
         ],
         "3": 1,
-        "4": "Sequence Trotter"
+        "4": "序列プーマン"
     },
     "2022070": {
         "1": "mostericon/Monster_2022070.png",
@@ -4722,7 +4722,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Twig of Wintry Wind"
+        "4": "厳風の梢"
     },
     "2022080": {
         "1": "mostericon/Monster_2022080.png",
@@ -4731,7 +4731,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 1,
-        "4": "Twig of Marple Leaf"
+        "4": "黄葉の梢"
     },
     "2024014": {
         "1": "mostericon/Monster_2024010.png",
@@ -4741,7 +4741,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 1,
-        "4": "Abundant Ebon Deer"
+        "4": "豊穣の玄鹿"
     },
     "2022090": {
         "1": "mostericon/Monster_2022090.png",
@@ -4750,7 +4750,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Twig of Glorious Blooms"
+        "4": "万花の梢"
     },
     "800205027": {
         "1": "mostericon/Monster_8002050.png",
@@ -4759,13 +4759,13 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Sequence Trotter"
+        "4": "序列プーマン"
     },
     "202402004": {
         "1": "mostericon/Monster_2024020.png",
         "2": [],
         "3": 1,
-        "4": "Cirrus"
+        "4": "浮煙"
     },
     "2022020": {
         "1": "mostericon/Monster_2022020.png",
@@ -4774,7 +4774,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Disciples of Sanctus Medicus: Internal Alchemist"
+        "4": "薬王秘伝・内丹士"
     },
     "201302006": {
         "1": "mostericon/Monster_2013020.png",
@@ -4784,7 +4784,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Aurumaton Spectral Envoy"
+        "4": "金人・勾魂"
     },
     "800205028": {
         "1": "mostericon/Monster_8002050.png",
@@ -4793,7 +4793,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Sequence Trotter"
+        "4": "序列プーマン"
     },
     "101301023": {
         "1": "mostericon/Monster_1013010.png",
@@ -4803,7 +4803,7 @@ var _monster = {
             "Elec"
         ],
         "3": 1,
-        "4": "Automaton Grizzly"
+        "4": "自動機兵・グリズリー"
     },
     "800205029": {
         "1": "mostericon/Monster_8002050.png",
@@ -4812,7 +4812,7 @@ var _monster = {
             "Elec"
         ],
         "3": 1,
-        "4": "Sequence Trotter"
+        "4": "序列プーマン"
     },
     "800303015": {
         "1": "mostericon/Monster_8003030.png",
@@ -4822,7 +4822,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 1,
-        "4": "Guardian Shadow"
+        "4": "守護者の影"
     },
     "3002040": {
         "1": "mostericon/Monster_3002040.png",
@@ -4831,7 +4831,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 1,
-        "4": "Dreamjolt Troupe's Winder Goon"
+        "4": "ナイトメア劇団・ゼンマイ暴徒"
     },
     "800205030": {
         "1": "mostericon/Monster_8002050.png",
@@ -4840,7 +4840,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 1,
-        "4": "Sequence Trotter"
+        "4": "序列プーマン"
     },
     "202303009": {
         "1": "mostericon/Monster_2023030.png",
@@ -4850,7 +4850,7 @@ var _monster = {
             "Elec"
         ],
         "3": 1,
-        "4": "The Ascended"
+        "4": "承露天人"
     },
     "800205031": {
         "1": "mostericon/Monster_8002050.png",
@@ -4859,7 +4859,7 @@ var _monster = {
             "Elec"
         ],
         "3": 1,
-        "4": "Sequence Trotter"
+        "4": "序列プーマン"
     },
     "300302003": {
         "1": "mostericon/Monster_3003020.png",
@@ -4869,7 +4869,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Dreamjolt Troupe's Sweet Gorilla"
+        "4": "ナイトメア劇団・スウィート・ゴリラ"
     },
     "800205032": {
         "1": "mostericon/Monster_8002050.png",
@@ -4878,7 +4878,7 @@ var _monster = {
             "Fire"
         ],
         "3": 1,
-        "4": "Sequence Trotter"
+        "4": "序列プーマン"
     },
     "101302028": {
         "1": "mostericon/Monster_1013020.png",
@@ -4888,7 +4888,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Automaton Direwolf"
+        "4": "自動機兵・ヴォルク"
     },
     "800205033": {
         "1": "mostericon/Monster_8002050.png",
@@ -4897,7 +4897,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Sequence Trotter"
+        "4": "序列プーマン"
     },
     "100301019": {
         "1": "mostericon/Monster_1003010.png",
@@ -4907,7 +4907,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 1,
-        "4": "Silvermane Lieutenant"
+        "4": "シルバーメイン・尉官"
     },
     "800205034": {
         "1": "mostericon/Monster_8002050.png",
@@ -4916,7 +4916,7 @@ var _monster = {
             "Ice"
         ],
         "3": 1,
-        "4": "Sequence Trotter"
+        "4": "序列プーマン"
     },
     "800101017": {
         "1": "mostericon/Monster_9001020.png",
@@ -4925,7 +4925,7 @@ var _monster = {
             "Ice"
         ],
         "3": 1,
-        "4": "Flamespawn"
+        "4": "炎の造物"
     },
     "100402006": {
         "1": "mostericon/Monster_1003020.png",
@@ -4935,7 +4935,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Gepard"
+        "4": "ジェパード"
     },
     "800304010": {
         "1": "mostericon/Monster_8003040.png",
@@ -4945,7 +4945,7 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "Decaying Shadow"
+        "4": "蚕食者の影"
     },
     "800205035": {
         "1": "mostericon/Monster_8002050.png",
@@ -4954,7 +4954,7 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "Sequence Trotter"
+        "4": "序列プーマン"
     },
     "800102015": {
         "1": "mostericon/Monster_9001030.png",
@@ -4963,7 +4963,7 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "Frostspawn"
+        "4": "霜の造物"
     },
     "100401005": {
         "1": "mostericon/Monster_1004010.png",
@@ -4973,7 +4973,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 1,
-        "4": "Cocolia"
+        "4": "カカリア"
     },
     "800205036": {
         "1": "mostericon/Monster_8002050.png",
@@ -4982,7 +4982,7 @@ var _monster = {
             "Ice"
         ],
         "3": 1,
-        "4": "Sequence Trotter"
+        "4": "序列プーマン"
     },
     "102301017": {
         "1": "mostericon/Monster_1023010.png",
@@ -4992,7 +4992,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Searing Prowler"
+        "4": "灼焔徘徊者"
     },
     "800205037": {
         "1": "mostericon/Monster_8002050.png",
@@ -5001,7 +5001,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Sequence Trotter"
+        "4": "序列プーマン"
     },
     "202302008": {
         "1": "mostericon/Monster_2023020.png",
@@ -5011,7 +5011,7 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "Abundance Sprite: Malefic Ape"
+        "4": "豊穣の霊獣・長右"
     },
     "800205038": {
         "1": "mostericon/Monster_8002050.png",
@@ -5020,7 +5020,7 @@ var _monster = {
             "Ice"
         ],
         "3": 1,
-        "4": "Sequence Trotter"
+        "4": "序列プーマン"
     },
     "301301001": {
         "1": "mostericon/Monster_3013010.png",
@@ -5030,7 +5030,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Memory Zone Meme \"Shell of Faded Rage\""
+        "4": "記憶域ミーム「怒りの抜け殻」"
     },
     "800205039": {
         "1": "mostericon/Monster_8002050.png",
@@ -5039,7 +5039,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Sequence Trotter"
+        "4": "序列プーマン"
     },
     "801301019": {
         "1": "mostericon/Monster_8013010.png",
@@ -5049,7 +5049,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Voidranger: Trampler"
+        "4": "ヴォイドレンジャー・蹂躙"
     },
     "800205040": {
         "1": "mostericon/Monster_8002050.png",
@@ -5058,7 +5058,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Sequence Trotter"
+        "4": "序列プーマン"
     },
     "800205041": {
         "1": "mostericon/Monster_8002050.png",
@@ -5067,7 +5067,7 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "Sequence Trotter"
+        "4": "序列プーマン"
     },
     "202205004": {
         "1": "mostericon/Monster_2022050.png",
@@ -5077,7 +5077,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Abundance Sprite: Wooden Lupus"
+        "4": "豊穣の霊獣・奎木"
     },
     "800205042": {
         "1": "mostericon/Monster_8002050.png",
@@ -5086,7 +5086,7 @@ var _monster = {
             "Ice"
         ],
         "3": 1,
-        "4": "Sequence Trotter"
+        "4": "序列プーマン"
     },
     "100403004": {
         "1": "mostericon/Monster_1004030.png",
@@ -5096,7 +5096,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Bronya"
+        "4": "ブローニャ"
     },
     "800205043": {
         "1": "mostericon/Monster_8002050.png",
@@ -5105,7 +5105,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Sequence Trotter"
+        "4": "序列プーマン"
     },
     "302402001": {
         "1": "mostericon/Monster_3024020.png",
@@ -5115,7 +5115,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Stellaron Hunter: Sam"
+        "4": "「星核ハンター」サム"
     },
     "800205056": {
         "1": "mostericon/Monster_8002050.png",
@@ -5124,7 +5124,7 @@ var _monster = {
             "Elec"
         ],
         "3": 1,
-        "4": "Sequence Trotter"
+        "4": "序列プーマン"
     },
     "3002020": {
         "1": "mostericon/Monster_3002020.png",
@@ -5133,7 +5133,7 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "Dreamjolt Troupe's Fortune Seller"
+        "4": "ナイトメア劇団・ラッキーショップ"
     },
     "800205057": {
         "1": "mostericon/Monster_8002050.png",
@@ -5142,7 +5142,7 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "Sequence Trotter"
+        "4": "序列プーマン"
     },
     "800305017": {
         "1": "mostericon/Monster_8003050.png",
@@ -5152,7 +5152,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Stormbringer"
+        "4": "ストーム"
     },
     "800205058": {
         "1": "mostericon/Monster_8002050.png",
@@ -5161,7 +5161,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Sequence Trotter"
+        "4": "序列プーマン"
     },
     "800205059": {
         "1": "mostericon/Monster_8002050.png",
@@ -5170,7 +5170,7 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "Sequence Trotter"
+        "4": "序列プーマン"
     },
     "800205060": {
         "1": "mostericon/Monster_8002050.png",
@@ -5179,7 +5179,7 @@ var _monster = {
             "Elec"
         ],
         "3": 1,
-        "4": "Sequence Trotter"
+        "4": "序列プーマン"
     },
     "800205061": {
         "1": "mostericon/Monster_8002050.png",
@@ -5188,7 +5188,7 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "Sequence Trotter"
+        "4": "序列プーマン"
     },
     "300305001": {
         "1": "mostericon/Monster_3003050.png",
@@ -5198,7 +5198,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "\"Present Inebriated in Revelry\""
+        "4": "「宴に酔いしれる現在」"
     },
     "800205062": {
         "1": "mostericon/Monster_8002050.png",
@@ -5207,7 +5207,7 @@ var _monster = {
             "Fire"
         ],
         "3": 1,
-        "4": "Sequence Trotter"
+        "4": "序列プーマン"
     },
     "200401006": {
         "1": "mostericon/Monster_2004010.png",
@@ -5217,7 +5217,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Stellaron Hunter: Kafka"
+        "4": "「星核ハンター」カフカ"
     },
     "300301004": {
         "1": "mostericon/Monster_3003010.png",
@@ -5227,7 +5227,7 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "Dreamjolt Troupe's Beyond Overcooked"
+        "4": "ナイトメア劇団・エクセスウェルダン"
     },
     "800205063": {
         "1": "mostericon/Monster_8002050.png",
@@ -5236,7 +5236,7 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "Sequence Trotter"
+        "4": "序列プーマン"
     },
     "101401011": {
         "1": "mostericon/Monster_1004020.png",
@@ -5246,13 +5246,13 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "Svarog"
+        "4": "スヴァローグ"
     },
     "300205003": {
         "1": "mostericon/Monster_3002050.png",
         "2": [],
         "3": 1,
-        "4": "Lordly Trashcan"
+        "4": "王のゴミ箱"
     },
     "8033010": {
         "1": "mostericon/Monster_8033010.png",
@@ -5262,7 +5262,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Senior Staff: Team Leader"
+        "4": "ベテラン社員・チームリーダー"
     },
     "3003050": {
         "1": "mostericon/Monster_3003050.png",
@@ -5272,7 +5272,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "\"Present Inebriated in Revelry\""
+        "4": "「宴に酔いしれる現在」"
     },
     "3012010": {
         "1": "mostericon/Monster_3012010.png",
@@ -5282,7 +5282,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Memory Zone Meme \"Something In The Mirror\""
+        "4": "記憶域ミーム「鏡に潜むのは何物」"
     },
     "8022020": {
         "1": "mostericon/Monster_8022020.png",
@@ -5292,7 +5292,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Lesser Sting"
+        "4": "次蟄虫"
     }
 }
 

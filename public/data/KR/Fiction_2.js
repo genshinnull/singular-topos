@@ -34,9 +34,9 @@ var _fiction_2 = [
                     "Wind"
                 ],
                 "Targets": [
-                    "",
-                    "",
-                    ""
+                    "Gain 40000 points",
+                    "Gain 50000 points",
+                    "Gain 60000 points"
                 ],
                 "T": 5,
                 "Upper": [
@@ -295,9 +295,9 @@ var _fiction_2 = [
                     "Elec"
                 ],
                 "Targets": [
-                    "",
-                    "",
-                    ""
+                    "Gain 40000 points",
+                    "Gain 50000 points",
+                    "Gain 60000 points"
                 ],
                 "T": 5,
                 "Upper": [
@@ -556,9 +556,9 @@ var _fiction_2 = [
                     "Wind"
                 ],
                 "Targets": [
-                    "",
-                    "",
-                    ""
+                    "Gain 40000 points",
+                    "Gain 50000 points",
+                    "Gain 60000 points"
                 ],
                 "T": 4,
                 "Upper": [
@@ -817,9 +817,9 @@ var _fiction_2 = [
                     "Imaginary"
                 ],
                 "Targets": [
-                    "",
-                    "",
-                    ""
+                    "Gain 40000 points",
+                    "Gain 50000 points",
+                    "Gain 60000 points"
                 ],
                 "T": 4,
                 "Upper": [
@@ -1094,9 +1094,9 @@ var _fiction_2 = [
                     "Elec"
                 ],
                 "Targets": [
-                    "",
-                    "",
-                    ""
+                    "Gain 40000 points",
+                    "Gain 50000 points",
+                    "Gain 60000 points"
                 ],
                 "T": 5,
                 "Upper": [
@@ -1363,9 +1363,9 @@ var _fiction_2 = [
                     "Quantum"
                 ],
                 "Targets": [
-                    "",
-                    "",
-                    ""
+                    "Gain 40000 points",
+                    "Gain 50000 points",
+                    "Gain 60000 points"
                 ],
                 "T": 5,
                 "Upper": [
@@ -1632,9 +1632,9 @@ var _fiction_2 = [
                     "Imaginary"
                 ],
                 "Targets": [
-                    "",
-                    "",
-                    ""
+                    "Gain 40000 points",
+                    "Gain 50000 points",
+                    "Gain 60000 points"
                 ],
                 "T": 4,
                 "Upper": [
@@ -1893,9 +1893,9 @@ var _fiction_2 = [
                     "Ice"
                 ],
                 "Targets": [
-                    "",
-                    "",
-                    ""
+                    "Gain 40000 points",
+                    "Gain 50000 points",
+                    "Gain 60000 points"
                 ],
                 "T": 4,
                 "Upper": [
@@ -2171,9 +2171,9 @@ var _fiction_2 = [
                     "Wind"
                 ],
                 "Targets": [
-                    "",
-                    "",
-                    ""
+                    "Gain 40000 points",
+                    "Gain 50000 points",
+                    "Gain 60000 points"
                 ],
                 "T": 5,
                 "Upper": [
@@ -2440,9 +2440,9 @@ var _fiction_2 = [
                     "Ice"
                 ],
                 "Targets": [
-                    "",
-                    "",
-                    ""
+                    "Gain 40000 points",
+                    "Gain 50000 points",
+                    "Gain 60000 points"
                 ],
                 "T": 5,
                 "Upper": [
@@ -2709,9 +2709,9 @@ var _fiction_2 = [
                     "Ice"
                 ],
                 "Targets": [
-                    "",
-                    "",
-                    ""
+                    "Gain 40000 points",
+                    "Gain 50000 points",
+                    "Gain 60000 points"
                 ],
                 "T": 4,
                 "Upper": [
@@ -2970,9 +2970,9 @@ var _fiction_2 = [
                     "Elec"
                 ],
                 "Targets": [
-                    "",
-                    "",
-                    ""
+                    "Gain 40000 points",
+                    "Gain 50000 points",
+                    "Gain 60000 points"
                 ],
                 "T": 4,
                 "Upper": [

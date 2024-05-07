@@ -6352,7 +6352,7 @@ var _monster = {
             "Elec"
         ],
         "3": 1,
-        "4": "Voidranger: Reaver"
+        "4": "虚卒•掠夺者"
     },
     "8012020": {
         "1": "monsterfigure/Monster_8012020.png",
@@ -6361,7 +6361,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Voidranger: Distorter"
+        "4": "虚卒•篡改者"
     },
     "8011020": {
         "1": "monsterfigure/Monster_8011020.png",
@@ -6370,7 +6370,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 1,
-        "4": "Antibaryon"
+        "4": "反重子"
     },
     "8013010": {
         "1": "monsterfigure/Monster_8013010.png",
@@ -6380,7 +6380,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Voidranger: Trampler"
+        "4": "虚卒•践踏者"
     },
     "8011010": {
         "1": "monsterfigure/Monster_8011010.png",
@@ -6389,7 +6389,7 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "Baryon"
+        "4": "重子"
     },
     "1012020": {
         "1": "monsterfigure/Monster_1012020.png",
@@ -6398,7 +6398,7 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "Automaton Spider"
+        "4": "自动机兵•蜘蛛"
     },
     "1012010": {
         "1": "monsterfigure/Monster_1012010.png",
@@ -6407,7 +6407,7 @@ var _monster = {
             "Elec"
         ],
         "3": 1,
-        "4": "Automaton Hound"
+        "4": "自动机兵•战犬"
     },
     "1002050": {
         "1": "monsterfigure/Monster_1002050.png",
@@ -6416,7 +6416,7 @@ var _monster = {
             "Ice"
         ],
         "3": 1,
-        "4": "Silvermane Gunner"
+        "4": "银鬃射手"
     },
     "1013020": {
         "1": "monsterfigure/Monster_1013020.png",
@@ -6426,7 +6426,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Automaton Direwolf"
+        "4": "自动机兵•齿狼"
     },
     "8001010": {
         "1": "monsterfigure/Monster_8001010.png",
@@ -6435,7 +6435,7 @@ var _monster = {
             "Ice"
         ],
         "3": 1,
-        "4": "Flamespawn"
+        "4": "炎华造物"
     },
     "1022010": {
         "1": "monsterfigure/Monster_1022010.png",
@@ -6445,7 +6445,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 1,
-        "4": "Everwinter Shadewalker"
+        "4": "永冬灾影"
     },
     "8001020": {
         "1": "monsterfigure/Monster_8001020.png",
@@ -6454,7 +6454,7 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "Frostspawn"
+        "4": "霜晶造物"
     },
     "8003010": {
         "1": "monsterfigure/Monster_8003010.png",
@@ -6464,7 +6464,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 1,
-        "4": "Ice Out of Space"
+        "4": "外宇宙之冰"
     },
     "1002040": {
         "1": "monsterfigure/Monster_1002040.png",
@@ -6473,7 +6473,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 1,
-        "4": "Silvermane Soldier"
+        "4": "银鬃近卫"
     },
     "1004030": {
         "1": "monsterfigure/Monster_1004030.png",
@@ -6483,7 +6483,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Bronya"
+        "4": "布洛妮娅"
     },
     "1012030": {
         "1": "monsterfigure/Monster_1012030.png",
@@ -6493,7 +6493,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Automaton Beetle"
+        "4": "自动机兵•甲虫"
     },
     "1013010": {
         "1": "monsterfigure/Monster_1013010.png",
@@ -6503,7 +6503,7 @@ var _monster = {
             "Elec"
         ],
         "3": 1,
-        "4": "Automaton Grizzly"
+        "4": "自动机兵•灰熊"
     },
     "1022020": {
         "1": "monsterfigure/Monster_1022020.png",
@@ -6513,7 +6513,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Incineration Shadewalker"
+        "4": "火焚灾影"
     },
     "1023010": {
         "1": "monsterfigure/Monster_1023010.png",
@@ -6523,7 +6523,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Searing Prowler"
+        "4": "炽燃徘徊者"
     },
     "8003020": {
         "1": "monsterfigure/Monster_8003020.png",
@@ -6533,7 +6533,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 1,
-        "4": "Blaze Out of Space"
+        "4": "外宇宙之炎"
     },
     "1003010": {
         "1": "monsterfigure/Monster_1003010.png",
@@ -6543,7 +6543,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 1,
-        "4": "Silvermane Lieutenant"
+        "4": "银鬃尉官"
     },
     "8002010": {
         "1": "monsterfigure/Monster_8002010.png",
@@ -6553,7 +6553,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 1,
-        "4": "Imaginary Weaver"
+        "4": "虚数织叶者"
     },
     "8003030": {
         "1": "monsterfigure/Monster_8003030.png",
@@ -6563,7 +6563,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 1,
-        "4": "Guardian Shadow"
+        "4": "守护者之影"
     },
     "1002030": {
         "1": "monsterfigure/Monster_1002030.png",
@@ -6573,7 +6573,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Silvermane Cannoneer"
+        "4": "银鬃炮手"
     },
     "8012030": {
         "1": "monsterfigure/Monster_8012030.png",
@@ -6583,7 +6583,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 1,
-        "4": "Voidranger: Eliminator"
+        "4": "虚卒•抹消者"
     },
     "1023020": {
         "1": "monsterfigure/Monster_1023020.png",
@@ -6593,7 +6593,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 1,
-        "4": "Frigid Prowler"
+        "4": "深寒徘徊者"
     },
     "1002020": {
         "1": "monsterfigure/Monster_1002020.png",
@@ -6603,7 +6603,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Vagrant"
+        "4": "流浪者"
     },
     "1014010": {
         "1": "monsterfigure/Monster_1014010.png",
@@ -6613,7 +6613,7 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "Svarog"
+        "4": "史瓦罗"
     },
     "1004020": {
         "1": "monsterfigure/Monster_1004020.png",
@@ -6623,7 +6623,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Gepard"
+        "4": "杰帕德"
     },
     "1004010": {
         "1": "monsterfigure/Monster_1004010.png",
@@ -6633,7 +6633,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 1,
-        "4": "Cocolia"
+        "4": "可可利亚"
     },
     "8001050": {
         "1": "monsterfigure/Monster_8001050.png",
@@ -6642,7 +6642,7 @@ var _monster = {
             "Elec"
         ],
         "3": 1,
-        "4": "Windspawn"
+        "4": "巽风造物"
     },
     "2012010": {
         "1": "monsterfigure/Monster_2012010.png",
@@ -6652,7 +6652,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Entranced Ingenium: Illumination Dragonfish"
+        "4": "入魔机巧 • 灯昼龙鱼"
     },
     "8001040": {
         "1": "monsterfigure/Monster_8001040.png",
@@ -6661,7 +6661,7 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "Thunderspawn"
+        "4": "鸣雷造物"
     },
     "2022050": {
         "1": "monsterfigure/Monster_2022050.png",
@@ -6671,7 +6671,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Abundance Sprite: Wooden Lupus"
+        "4": "丰饶灵兽•奎木"
     },
     "2002010": {
         "1": "monsterfigure/Monster_2002010.png",
@@ -6681,7 +6681,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Cloud Knights Patroller"
+        "4": "云骑巡防士卒"
     },
     "2022060": {
         "1": "monsterfigure/Monster_2022060.png",
@@ -6691,7 +6691,7 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "Disciples of Sanctus Medicus: Ballistarius"
+        "4": "「药王秘传」器元士"
     },
     "2013010": {
         "1": "monsterfigure/Monster_2013010.png",
@@ -6701,7 +6701,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 1,
-        "4": "Aurumaton Gatekeeper"
+        "4": "金人司阍"
     },
     "2004020": {
         "1": "monsterfigure/Monster_2004020.png",
@@ -6711,7 +6711,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Cloud Knight Lieutenant: Yanqing"
+        "4": "云骑骁卫•彦卿"
     },
     "202202003": {
         "1": "monsterfigure/Monster_2022020.png",
@@ -6720,7 +6720,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 1,
-        "4": "Disciples of Sanctus Medicus: Internal Alchemist",
+        "4": "「药王秘传」内丹士",
         "5": 1.16667
     },
     "201301002": {
@@ -6731,7 +6731,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 1,
-        "4": "Aurumaton Gatekeeper",
+        "4": "金人司阍",
         "5": 1.7
     },
     "202302001": {
@@ -6742,7 +6742,7 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "Abundance Sprite: Malefic Ape",
+        "4": "丰饶灵兽•长右",
         "5": 0.75
     },
     "800101006": {
@@ -6752,7 +6752,7 @@ var _monster = {
             "Ice"
         ],
         "3": 1,
-        "4": "Flamespawn",
+        "4": "炎华造物",
         "5": 2.75
     },
     "800105001": {
@@ -6762,7 +6762,7 @@ var _monster = {
             "Elec"
         ],
         "3": 1,
-        "4": "Windspawn",
+        "4": "巽风造物",
         "5": 2.75
     },
     "800104001": {
@@ -6772,7 +6772,7 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "Thunderspawn",
+        "4": "鸣雷造物",
         "5": 2.75
     },
     "800102008": {
@@ -6782,7 +6782,7 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "Frostspawn",
+        "4": "霜晶造物",
         "5": 2.75
     },
     "2022070": {
@@ -6793,7 +6793,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Twig of Wintry Wind"
+        "4": "肃风之杪"
     },
     "2022090": {
         "1": "monsterfigure/Monster_2022090.png",
@@ -6802,7 +6802,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Twig of Glorious Blooms"
+        "4": "繁花之杪"
     },
     "2024010": {
         "1": "monsterfigure/Monster_2024010.png",
@@ -6812,7 +6812,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 2,
-        "4": "Abundant Ebon Deer"
+        "4": "丰饶玄鹿"
     },
     "2022010": {
         "1": "monsterfigure/Monster_2022010.png",
@@ -6822,7 +6822,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 1,
-        "4": "Mara-Struck Soldier"
+        "4": "魔阴身士卒"
     },
     "202301008": {
         "1": "monsterfigure/Monster_2023010.png",
@@ -6832,7 +6832,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Disciples of Sanctus Medicus: Shape Shifter"
+        "4": "「药王秘传」炼形者"
     },
     "2022040": {
         "1": "monsterfigure/Monster_2022040.png",
@@ -6842,7 +6842,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 1,
-        "4": "Abundance Sprite: Golden Hound"
+        "4": "丰饶灵兽•娄金"
     },
     "2023020": {
         "1": "monsterfigure/Monster_2023020.png",
@@ -6852,7 +6852,7 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "Abundance Sprite: Malefic Ape"
+        "4": "丰饶灵兽•长右"
     },
     "201201003": {
         "1": "monsterfigure/Monster_2012010.png",
@@ -6862,7 +6862,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Entranced Ingenium: Illumination Dragonfish",
+        "4": "入魔机巧 • 灯昼龙鱼",
         "5": 1.2
     },
     "202303001": {
@@ -6873,7 +6873,7 @@ var _monster = {
             "Elec"
         ],
         "3": 1,
-        "4": "The Ascended",
+        "4": "承露天人",
         "5": 2.72727
     },
     "201102001": {
@@ -6883,7 +6883,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 1,
-        "4": "Entranced Ingenium: Golden Cloud Toad",
+        "4": "入魔机巧 • 浓云金蟾",
         "5": 27.77778
     },
     "200401003": {
@@ -6894,7 +6894,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Stellaron Hunter: Kafka",
+        "4": "「星核猎手」卡芙卡",
         "5": 1.60714
     },
     "201101001": {
@@ -6904,7 +6904,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Entranced Ingenium: Obedient Dracolion",
+        "4": "入魔机巧 • 率从狻猊",
         "5": 27.77778
     },
     "8003040": {
@@ -6915,7 +6915,7 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "Decaying Shadow"
+        "4": "蚕食者之影"
     },
     "8003050": {
         "1": "monsterfigure/Monster_8003050.png",
@@ -6925,7 +6925,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Stormbringer"
+        "4": "兴风者"
     },
     "8001030": {
         "1": "monsterfigure/Monster_8001030.png",
@@ -6934,7 +6934,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 1,
-        "4": "Mask of No Thought"
+        "4": "无想面具"
     },
     "2023010": {
         "1": "monsterfigure/Monster_2023010.png",
@@ -6944,7 +6944,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Disciples of Sanctus Medicus: Shape Shifter"
+        "4": "「药王秘传」炼形者"
     },
     "2011010": {
         "1": "monsterfigure/Monster_2011010.png",
@@ -6953,7 +6953,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Entranced Ingenium: Obedient Dracolion"
+        "4": "入魔机巧 • 率从狻猊"
     },
     "2011020": {
         "1": "monsterfigure/Monster_2011020.png",
@@ -6962,7 +6962,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 1,
-        "4": "Entranced Ingenium: Golden Cloud Toad"
+        "4": "入魔机巧 • 浓云金蟾"
     },
     "2004010": {
         "1": "monsterfigure/Monster_2004010.png",
@@ -6972,7 +6972,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Stellaron Hunter: Kafka"
+        "4": "「星核猎手」卡芙卡"
     },
     "1012021": {
         "1": "monsterfigure/Monster_1012020.png",
@@ -6981,7 +6981,7 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "Automaton Spider"
+        "4": "自动机兵•蜘蛛"
     },
     "2022020": {
         "1": "monsterfigure/Monster_2022020.png",
@@ -6990,7 +6990,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Disciples of Sanctus Medicus: Internal Alchemist"
+        "4": "「药王秘传」内丹士"
     },
     "2023030": {
         "1": "monsterfigure/Monster_2023030.png",
@@ -7000,7 +7000,7 @@ var _monster = {
             "Elec"
         ],
         "3": 1,
-        "4": "The Ascended"
+        "4": "承露天人"
     },
     "200402002": {
         "1": "monsterfigure/Monster_2004020.png",
@@ -7010,7 +7010,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Cloud Knight Lieutenant: Yanqing",
+        "4": "云骑骁卫•彦卿",
         "5": 1.5
     },
     "8032020": {
@@ -7021,7 +7021,7 @@ var _monster = {
             "Ice"
         ],
         "3": 1,
-        "4": "Grunt: Security Personnel"
+        "4": "基层员工•安保"
     },
     "8033010": {
         "1": "monsterfigure/Monster_8033010.png",
@@ -7031,7 +7031,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Senior Staff: Team Leader"
+        "4": "资深员工•组长"
     },
     "8032010": {
         "1": "monsterfigure/Monster_8032010.png",
@@ -7040,7 +7040,7 @@ var _monster = {
             "Ice"
         ],
         "3": 1,
-        "4": "Grunt: Field Personnel"
+        "4": "基层员工•外勤"
     },
     "8024011": {
         "1": "monsterfigure/Monster_8024010.png",
@@ -7050,7 +7050,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 2,
-        "4": "Swarm: True Sting"
+        "4": "虫群•真蛰虫"
     },
     "2022110": {
         "1": "monsterfigure/Monster_2022110.png",
@@ -7060,7 +7060,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 1,
-        "4": "Mara-Struck Warden"
+        "4": "魔阴武弁"
     },
     "2002030": {
         "1": "monsterfigure/Monster_2002030.png",
@@ -7070,7 +7070,7 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "Wraith Warden"
+        "4": "幽府武弁"
     },
     "2013020": {
         "1": "monsterfigure/Monster_2013020.png",
@@ -7080,7 +7080,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Aurumaton Spectral Envoy"
+        "4": "金人勾魂使"
     },
     "3024010": {
         "1": "monsterfigure/Monster_3024010.png",
@@ -7090,7 +7090,7 @@ var _monster = {
             "Ice"
         ],
         "3": 2,
-        "4": "Argenti"
+        "4": "银枝"
     },
     "200401004": {
         "1": "monsterfigure/Monster_2004010.png",
@@ -7100,7 +7100,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Stellaron Hunter: Kafka",
+        "4": "「星核猎手」卡芙卡",
         "5": 1.42857
     },
     "3002010": {
@@ -7111,7 +7111,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Dreamjolt Troupe's Mr. Domescreen"
+        "4": "惊梦剧团的圆幕先生"
     },
     "3003010": {
         "1": "monsterfigure/Monster_3003010.png",
@@ -7121,7 +7121,7 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "Dreamjolt Troupe's Beyond Overcooked"
+        "4": "惊梦剧团的十七分熟"
     },
     "3002030": {
         "1": "monsterfigure/Monster_3002030.png",
@@ -7131,7 +7131,7 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "Dreamjolt Troupe's Bubble Hound"
+        "4": "惊梦剧团的气泡锂犬"
     },
     "8022010": {
         "1": "monsterfigure/Monster_8022010.png",
@@ -7140,7 +7140,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Juvenile Sting"
+        "4": "幼蛰虫"
     },
     "8022020": {
         "1": "monsterfigure/Monster_8022020.png",
@@ -7150,7 +7150,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Lesser Sting"
+        "4": "次蛰虫"
     },
     "3001010": {
         "1": "monsterfigure/Monster_3001010.png",
@@ -7159,7 +7159,7 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "Dreamjolt Troupe's Spring Loader"
+        "4": "惊梦剧团的弹簧荷官"
     },
     "3003020": {
         "1": "monsterfigure/Monster_3003020.png",
@@ -7169,7 +7169,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Dreamjolt Troupe's Sweet Gorilla"
+        "4": "惊梦剧团的甜猿泰山"
     },
     "101401009": {
         "1": "monsterfigure/Monster_1014010.png",
@@ -7179,7 +7179,7 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "Svarog",
+        "4": "史瓦罗",
         "5": 1.4375
     },
     "3024020": {
@@ -7190,7 +7190,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Stellaron Hunter: Sam"
+        "4": "「星核猎手」萨姆"
     },
     "100402005": {
         "1": "monsterfigure/Monster_1004020.png",
@@ -7200,7 +7200,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Gepard",
+        "4": "杰帕德",
         "5": 1.54546
     },
     "3014020": {
@@ -7211,7 +7211,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 2,
-        "4": "Memory Zone Meme \"Something Unto Death\""
+        "4": "忆域迷因「何物朝向死亡」"
     },
     "100401004": {
         "1": "monsterfigure/Monster_1004010.png",
@@ -7221,7 +7221,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 1,
-        "4": "Cocolia",
+        "4": "可可利亚",
         "5": 1.14286
     },
     "200402006": {
@@ -7232,7 +7232,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Cloud Knight Lieutenant: Yanqing",
+        "4": "云骑骁卫•彦卿",
         "5": 1.66667
     },
     "3013010": {
@@ -7243,7 +7243,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Memory Zone Meme \"Shell of Faded Rage\""
+        "4": "忆域迷因「狂怒褪去之壳」"
     },
     "3002040": {
         "1": "monsterfigure/Monster_3002040.png",
@@ -7252,7 +7252,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 1,
-        "4": "Dreamjolt Troupe's Winder Goon"
+        "4": "惊梦剧团的发条暴徒"
     },
     "100403002": {
         "1": "monsterfigure/Monster_1004030.png",
@@ -7262,7 +7262,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Bronya",
+        "4": "布洛妮娅",
         "5": 1.41667
     },
     "8034010": {
@@ -7273,7 +7273,7 @@ var _monster = {
             "Elec"
         ],
         "3": 2,
-        "4": "Ten Stonehearts: Aventurine of Stratagems"
+        "4": "「石心十人」诡弈砂金"
     },
     "3003050": {
         "1": "monsterfigure/Monster_3003050.png",
@@ -7283,7 +7283,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "\"Present Inebriated in Revelry\""
+        "4": "「醉于盛会的此刻」"
     },
     "3012010": {
         "1": "monsterfigure/Monster_3012010.png",
@@ -7293,7 +7293,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Memory Zone Meme \"Something In The Mirror\""
+        "4": "忆域迷因「何物藏于镜中」"
     },
     "3003030": {
         "1": "monsterfigure/Monster_3003030.png",
@@ -7303,7 +7303,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "\"Past Confined and Caged\""
+        "4": "「身陷樊笼的往昔」"
     },
     "3003040": {
         "1": "monsterfigure/Monster_3003040.png",
@@ -7313,7 +7313,7 @@ var _monster = {
             "Elec"
         ],
         "3": 1,
-        "4": "\"Tomorrow in Harmonious Chords\""
+        "4": "「同音共律的来日」"
     },
     "101401012": {
         "1": "monsterfigure/Monster_1014010.png",
@@ -7323,7 +7323,7 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "Svarog",
+        "4": "史瓦罗",
         "5": 1.625
     },
     "100402010": {
@@ -7334,7 +7334,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Gepard",
+        "4": "杰帕德",
         "5": 2.18182
     },
     "200401007": {
@@ -7345,7 +7345,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Stellaron Hunter: Kafka",
+        "4": "「星核猎手」卡芙卡",
         "5": 2.0
     },
     "3011010": {
@@ -7355,7 +7355,7 @@ var _monster = {
             "Elec"
         ],
         "3": 1,
-        "4": "Memory Zone Meme \"Allseer\""
+        "4": "忆域迷因「视线无处不在」"
     },
     "3012040": {
         "1": "monsterfigure/Monster_3012040.png",
@@ -7364,7 +7364,7 @@ var _monster = {
             "Fire"
         ],
         "3": 1,
-        "4": "Memory Zone Meme \"Insatiable Vanity\""
+        "4": "忆域迷因「虚荣永无餍足」"
     },
     "3012020": {
         "1": "monsterfigure/Monster_3012020.png",
@@ -7374,13 +7374,13 @@ var _monster = {
             "Elec"
         ],
         "3": 1,
-        "4": "Memory Zone Meme \"Heartbreaker\""
+        "4": "忆域迷因「我心支离破碎」"
     },
     "3004010": {
         "1": "monsterfigure/Monster_Marionette.png",
         "2": [],
         "3": 2,
-        "4": "The Past, Present, and Eternal Show"
+        "4": "昔在、今在、永在的剧目"
     },
     "3003051": {
         "1": "monsterfigure/Monster_3003050.png",
@@ -7390,7 +7390,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "\"Present Inebriated in Revelry\""
+        "4": "「醉于盛会的此刻」"
     },
     "3003041": {
         "1": "monsterfigure/Monster_3003040.png",
@@ -7400,7 +7400,7 @@ var _monster = {
             "Elec"
         ],
         "3": 1,
-        "4": "\"Tomorrow in Harmonious Chords\""
+        "4": "「同音共律的来日」"
     },
     "3003031": {
         "1": "monsterfigure/Monster_3003030.png",
@@ -7410,7 +7410,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "\"Past Confined and Caged\""
+        "4": "「身陷樊笼的往昔」"
     },
     "200401006": {
         "1": "monsterfigure/Monster_2004010.png",
@@ -7420,7 +7420,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Stellaron Hunter: Kafka",
+        "4": "「星核猎手」卡芙卡",
         "5": 1.21429
     }
 }

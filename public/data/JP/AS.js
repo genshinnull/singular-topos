@@ -3,7 +3,7 @@
 var _chaos = [
     {
         "_id": 3001,
-        "Name": "Stormwind Knight (2.3)",
+        "Name": "Stormwind Knight ( 2.3 )",
         "Floors": [
             {
                 "Floor": 1,
@@ -17,9 +17,9 @@ var _chaos = [
                     "Imaginary"
                 ],
                 "Targets": [
-                    "",
-                    "",
-                    ""
+                    "Gain 4000 points",
+                    "Gain 5200 points",
+                    "Gain 6400 points"
                 ],
                 "HPSingle": 349363,
                 "HPMulti": 312588,
@@ -116,9 +116,9 @@ var _chaos = [
                     "Imaginary"
                 ],
                 "Targets": [
-                    "",
-                    "",
-                    ""
+                    "Gain 4000 points",
+                    "Gain 5200 points",
+                    "Gain 6400 points"
                 ],
                 "HPSingle": 755290,
                 "HPMulti": 675786,
@@ -214,9 +214,9 @@ var _chaos = [
                     "Imaginary"
                 ],
                 "Targets": [
-                    "",
-                    "",
-                    ""
+                    "Gain 4000 points",
+                    "Gain 5200 points",
+                    "Gain 6400 points"
                 ],
                 "HPSingle": 4511487,
                 "HPMulti": 4036594,
@@ -315,9 +315,9 @@ var _chaos = [
                     "Imaginary"
                 ],
                 "Targets": [
-                    "",
-                    "",
-                    ""
+                    "Gain 4000 points",
+                    "Gain 5200 points",
+                    "Gain 6400 points"
                 ],
                 "HPSingle": 6269353,
                 "HPMulti": 5609421,
@@ -406,7 +406,7 @@ var _chaos = [
 var _chaosschedule = [
     {
         "_id": 3001,
-        "Name": "Stormwind Knight (2.3)",
+        "Name": "Stormwind Knight ( 2.3 )",
         "Time": "2024/06/24 - 2024/08/05"
     }
 ]
@@ -414,7 +414,7 @@ var _chaosschedule = [
 var _chaoshp = {
     "1": {
         "Name": [
-            "Stormwind Knight (2.3)"
+            "Stormwind Knight ( 2.3 )"
         ],
         "Single": [
             349363
@@ -428,7 +428,7 @@ var _chaoshp = {
     },
     "2": {
         "Name": [
-            "Stormwind Knight (2.3)"
+            "Stormwind Knight ( 2.3 )"
         ],
         "Single": [
             755290
@@ -442,7 +442,7 @@ var _chaoshp = {
     },
     "3": {
         "Name": [
-            "Stormwind Knight (2.3)"
+            "Stormwind Knight ( 2.3 )"
         ],
         "Single": [
             4511487
@@ -456,7 +456,7 @@ var _chaoshp = {
     },
     "4": {
         "Name": [
-            "Stormwind Knight (2.3)"
+            "Stormwind Knight ( 2.3 )"
         ],
         "Single": [
             6269353
@@ -484,7 +484,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 2,
-        "4": "Annihilator of Desolation Mistral"
+        "4": "望みなき凛冽たる風の幻滅者"
     },
     "100402601": {
         "1": "monsterfigure/Monster_1004020.png",
@@ -494,7 +494,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Gepard"
+        "4": "ジェパード"
     },
     "302401301": {
         "1": "monsterfigure/Monster_3024010.png",
@@ -505,7 +505,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 2,
-        "4": "Silver Knight of Virtuous Gallantry"
+        "4": "高潔で公正な銀騎士"
     },
     "100401402": {
         "1": "monsterfigure/Monster_1004010.png",
@@ -516,7 +516,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 2,
-        "4": "Annihilator of Desolation Mistral"
+        "4": "望みなき凛冽たる風の幻滅者"
     },
     "100402602": {
         "1": "monsterfigure/Monster_1004020.png",
@@ -526,7 +526,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Gepard"
+        "4": "ジェパード"
     },
     "302401302": {
         "1": "monsterfigure/Monster_3024010.png",
@@ -537,7 +537,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 2,
-        "4": "Silver Knight of Virtuous Gallantry"
+        "4": "高潔で公正な銀騎士"
     },
     "100401403": {
         "1": "monsterfigure/Monster_1004010.png",
@@ -548,7 +548,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 2,
-        "4": "Annihilator of Desolation Mistral"
+        "4": "望みなき凛冽たる風の幻滅者"
     },
     "100402603": {
         "1": "monsterfigure/Monster_1004020.png",
@@ -558,7 +558,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Gepard"
+        "4": "ジェパード"
     },
     "302401303": {
         "1": "monsterfigure/Monster_3024010.png",
@@ -569,7 +569,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 2,
-        "4": "Silver Knight of Virtuous Gallantry"
+        "4": "高潔で公正な銀騎士"
     },
     "100401404": {
         "1": "monsterfigure/Monster_1004010.png",
@@ -580,7 +580,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 2,
-        "4": "Annihilator of Desolation Mistral"
+        "4": "望みなき凛冽たる風の幻滅者"
     },
     "100402604": {
         "1": "monsterfigure/Monster_1004020.png",
@@ -590,7 +590,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Gepard"
+        "4": "ジェパード"
     },
     "302401304": {
         "1": "monsterfigure/Monster_3024010.png",
@@ -601,6 +601,6 @@ var _monster = {
             "Imaginary"
         ],
         "3": 2,
-        "4": "Silver Knight of Virtuous Gallantry"
+        "4": "高潔で公正な銀騎士"
     }
 }

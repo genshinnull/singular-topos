@@ -102,7 +102,7 @@ var _fiction = [
                                     {
                                         "ID": 300205003,
                                         "Num": 2,
-                                        "Score": 500,
+                                        "Score": 2000,
                                         "HP": 21931,
                                         "SPD": 144,
                                         "Stance": 3
@@ -208,7 +208,7 @@ var _fiction = [
                                     {
                                         "ID": 300205003,
                                         "Num": 2,
-                                        "Score": 500,
+                                        "Score": 2000,
                                         "HP": 21931,
                                         "SPD": 144,
                                         "Stance": 3
@@ -331,7 +331,7 @@ var _fiction = [
                                     {
                                         "ID": 300205003,
                                         "Num": 2,
-                                        "Score": 500,
+                                        "Score": 2000,
                                         "HP": 43272,
                                         "SPD": 144,
                                         "Stance": 3
@@ -437,7 +437,7 @@ var _fiction = [
                                     {
                                         "ID": 300205003,
                                         "Num": 2,
-                                        "Score": 500,
+                                        "Score": 2000,
                                         "HP": 43272,
                                         "SPD": 144,
                                         "Stance": 3
@@ -560,7 +560,7 @@ var _fiction = [
                                     {
                                         "ID": 300205003,
                                         "Num": 2,
-                                        "Score": 500,
+                                        "Score": 2000,
                                         "HP": 71186,
                                         "SPD": 158,
                                         "Stance": 3
@@ -666,7 +666,7 @@ var _fiction = [
                                     {
                                         "ID": 300205003,
                                         "Num": 2,
-                                        "Score": 500,
+                                        "Score": 2000,
                                         "HP": 71186,
                                         "SPD": 158,
                                         "Stance": 3
@@ -789,7 +789,7 @@ var _fiction = [
                                     {
                                         "ID": 300205003,
                                         "Num": 2,
-                                        "Score": 500,
+                                        "Score": 2000,
                                         "HP": 110304,
                                         "SPD": 173,
                                         "Stance": 3
@@ -895,7 +895,7 @@ var _fiction = [
                                     {
                                         "ID": 300205003,
                                         "Num": 2,
-                                        "Score": 500,
+                                        "Score": 2000,
                                         "HP": 110304,
                                         "SPD": 173,
                                         "Stance": 3
