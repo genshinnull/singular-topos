@@ -2349,7 +2349,8 @@ $(function () {
                             ],
                             class: 'a_section',
                             style: {
-                                position: 'relative'
+                                position: 'relative',
+                                display: 'none'
                             }
                         },
                         {
